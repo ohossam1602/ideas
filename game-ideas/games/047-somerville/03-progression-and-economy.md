@@ -34,10 +34,10 @@ Three things about this curve:
 
 | Stretch | Feeling according to players and press |
 |---|---|
-| Chapter 2 to early 3 | Fast, rich, the best part for most |
+| Chapter 2 to early 3 | Fast and rich; 56 reviews praise the beginning by itself (08-6) |
 | 4 | Slow, pretty, first deaths |
 | 5 | Long and mixed; the best single ideas, but many handling steps |
-| 6 and 7 | The deep hole: dark, grey, long. "The poor man's sewer level" (player); up to half of the time by feeling |
+| 6 and 7 | The deep hole: dark, grey, long. "The poor man's sewer level" (P365). By feeling this part takes between a third and at least half of the game (four reviews, 09-14) |
 | 8 | A short breath on the river |
 | 9 to 11 | Rises to the peak: reunion, chase, tower |
 | 12 | A lesson that comes too late |
@@ -57,11 +57,11 @@ Walking speed is part of the pace. "You could shave 30% of the time off easily a
 | First year sale | 50 % off until 20 November 2023 | Steam news, 2023-11-15 |
 | Later sales | often 80 to 90 % off, says a player in 2026; bundle offers seen at 55 % and 75 % off | review; Steam, 2026-12-25 |
 | Bundles on Steam | "Planetary Puzzle" with Planet of Lana; "Sci-Fi Stories" with The Gunk and Industria; "Deluxe Edition" with the soundtrack | Steam, 2026-12-25 |
-| Soundtrack | sold separately, 14 pieces; 5.79 USD in this PC's region | Steam, 2026-12-25 |
+| Soundtrack | sold separately, 14 pieces; US price not found (the saved shop page shows only the price of another region) | Steam, 2026-12-25 |
 | Paid extras, ads, purchases inside the game | none | Steam |
 | Game Pass | in it from day one; the sum paid was not published | Xbox Wire 2021 |
 
-What Dino Patti said about Game Pass (GamingBolt, 12 May 2023): the deal was "pretty good", but such services also hurt sales. There a game must win people in the first ten minutes, because leaving costs nothing. He prefers a game that must "earn your $30". It fits what happened: the first ten minutes of Somerville are its best.
+What Dino Patti said about Game Pass (GamingBolt, 12 May 2023): the deal was "pretty good", but such services also hurt sales. There a game must win people in the first ten minutes, because leaving costs nothing. He prefers a game that must "earn your $30". It fits what happened: the beginning of Somerville is the part that 56 reviews praise by itself (08-6).
 
 ## 5. Sales and life after release
 
@@ -75,9 +75,9 @@ What Dino Patti said about Game Pass (GamingBolt, 12 May 2023): the deal was "pr
 
 | Fair | Unfair |
 |---|---|
-| One price, everything in it, no traps | 20 to 30 USD for about 4 hours: 49 of 533 negative and about 110 of 1,260 positive reviews mention price or length |
+| One price, everything in it, no traps | 20 to 30 USD for about 4 hours: 89 of 533 negative and 164 of 1,260 positive reviews find it too short or too dear (09-12) |
 | Short enough for one evening: "The duration of the game is perfect" | Slow walking and repeated tasks feel like stretching |
 | Missed things can be picked up by chapter | No sign of what is missing |
-| On sale or in Game Pass most call it worth it | 62 of the 533 negative reviewers with a text had given it back for a refund |
+| On sale or in Game Pass it is worth it: 117 positive reviews find the full price too high and still recommend the game | 62 of the 533 negative reviewers with a text had given it back for a refund |
 
 **Lesson for us:** a short game may be short. But then every ten minutes needs something new, and a small list of "what you found" costs little and lifts the value.

@@ -38,6 +38,7 @@ So the whole game needs **one stick and three buttons**. That is its best point 
 |---|---|---|
 | Small sign for the use button | Only at the first things in the prologue, once | none found |
 | "LT \| RT" at the bottom | Cannon in chapter 12 | `074-trigger-prompt-in-the-cannon.jpg` |
+| A command to hold two buttons at once | Air strip in chapter 13, when the soldier in purple gives the power. Only one guide tells of it: "Hold both bumpers, the one screen command will pop up" (Gamer Journalist) | none found |
 | Names of the makers | On the kitchen wall, as part of the room | `008-credits-on-the-kitchen-wall.jpg` |
 
 **What takes the place of signs**
@@ -54,7 +55,7 @@ So the whole game needs **one stick and three buttons**. That is its best point 
 
 ## 4. Menus
 
-- **Start:** a main menu whose few buttons hold the only texts of the game (player, March 2025). Single chapters can be started from there (Prima Games). A new game goes straight into the opening film. After an ending you load part 14-1 from the chapter menu and answer differently (Gameranx).
+- **Start:** a main menu with a few text buttons. One player calls them the only texts of the game (P888, March 2025), but the chapter menu has a title and a "BACK" button too (`091-chapter-select-menu.jpg`). Single chapters can be started from there (Prima Games). A new game goes straight into the opening film. After an ending you load part 14-1 from the chapter menu and answer differently (Gameranx).
 - **Chapter choice:** 14 narrow upright strips side by side, one picture each, small squares for the parts already reached (`091-chapter-select-menu.jpg`). You can restart from any part. The menu doesn't tell what is still missing: no count of drones, no hint at endings.
 - **Options known:** pad or keyboard and mouse; graphics quality low, medium, high; edge smoothing SMAA in three steps; vertical sync full or half (wrongly labelled as 60 and 30 frames); full screen (only since Patch 1!); individual audio volumes (PlayStation shop); on PlayStation 5 Quality or Performance.
 - **Not there:** brightness, field of view, black bars off, key change, colours for the colour-blind, stronger signs, choice of language (it follows the setting of Windows, not that of Steam; one player asked for his money back because of that, July 2024), rumble strength (not found), skipping the end titles.

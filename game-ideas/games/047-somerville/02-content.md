@@ -23,7 +23,7 @@ The chapter menu shows only pictures, no names. The names below are descriptions
 | 13 | False home, dark ship, copies of earlier places, flooded motorway, air strip, three "eyes" | Loop: walk, melt, fall, start elsewhere | Break out of the dream | No powers at first: blue and then red are given back; places come back changed, cars turned to stone, then the purple power | 076 to 085 |
 | 14 | Plain before three giants | A line of people, one path in the middle | Answer them | The talk in colours, the endings | 086 to 090 |
 
-Our own mapping of the praised and blamed scenes to chapters (no review ranks chapters by number; guess): the best parts fall in chapters 2, 5, 11 and 13, the weakest in 6 and 7. Three reviews give the mine and caves a share of the game: at least 50 % (N166), 40 % (P365) and a third (P187, in Portuguese). One player said "Way too much of the game is spent in underground tunnels".
+Our own mapping of the praised and blamed scenes to chapters (no review ranks chapters by number; guess): the best parts fall in chapters 2, 5, 11 and 13, the weakest in 6 and 7. Four reviews give the mine and caves a share of the game: at least half (N166), half (P1241), 40 % (P365) and a third (P187, in Portuguese). One player said "Way too much of the game is spent in underground tunnels".
 
 ## 2. Puzzles, in order
 
@@ -41,7 +41,7 @@ Our own mapping of the praised and blamed scenes to chapters (no review ranks ch
 | 5 | Two light strings at a round table | Pull the strings free, lead them round the table, melt; a lever drops a pole as a bridge; free the ladder of a red van |
 | 5 | Generator and car | Pull the cord 3 times, clamp the car, send blue through its headlights |
 | 5 | Car alarm | Hide in a portable toilet |
-| 5 | Yard with parasols | They are closed at first; the sweeping beam itself pulls them open, and then you wait in their shade (sound director, 2023). Close shutters with a generator |
+| 5 | Yard with parasols | They are closed at first; the sweeping beam itself pulls them open, and then you wait in their shade (audio director, 2023). Close shutters with a generator |
 | 5 | Light string on a pole and palm trees | Melt between the trees, wind the string round one trunk so the light climbs (`032-beach-bar-with-warm-bulbs.jpg`, `033-bulb-string-melts-the-wall.jpg`) |
 | 5 | Roof | Balance over a pole, switch the generator on, melt with the switch box |
 | 5 | Stage saucer | See 01, section 11 |
@@ -85,7 +85,7 @@ Our own mapping of the praised and blamed scenes to chapters (no review ranks ch
 
 ## 4. Light sources
 
-Toy lamp (chapters 2, 9 to 11, 13), desk lamp, hanging lamp, power box with fence lamps, stand lamp, lamp post at the lake, camp lamp post, light strings, car headlights through clamps, mine and yard generators, bulb string on a pole, roof switch box, stage control box, big screen, stage saucer, flare (green light, red when it is used with the red power), ceiling lamps with levers, police car and other parked cars (as light in the street), arena lever lamps, street lamps in the dream. Picture examples: 004, 013, 020, 033, 034, 035, 042, 048, 058.
+Toy lamp (chapters 2, 9 to 11, 13), desk lamp, hanging lamp, power box with fence lamps, stand lamp, lamp post at the lake, camp lamp post, light strings, car headlights through clamps, mine and yard generators, bulb string on a pole, roof switch box, stage control box, big screen, stage saucer, flare (green light; probably red when it is used with the red power, as the hanging lamp in 048 is; no picture or text was found that shows it), ceiling lamps with levers, police car and other parked cars (as light in the street), arena lever lamps, street lamps in the dream. Picture examples: 004, 013, 020, 033, 034, 035, 042, 048, 058.
 
 ## 5. Things to handle
 

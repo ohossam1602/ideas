@@ -11,7 +11,7 @@
 | Voices | no understandable word; gasps, coughs, crying, laughter, invented babble | reviews |
 | Soundtrack | 14 pieces, 26 and a half minutes in all | Steam soundtrack page, added up |
 | Award | nominated for Outstanding Achievement in Audio Design, D.I.C.E. Awards 2023 | Wikipedia, PSU |
-| Podcast with the sound director | 39 minutes, September 2023; only its page could be read, not the talk itself | Cane and Rinse |
+| Podcast with the audio director | 39 minutes, September 2023; only its page could be read, not the talk itself | Cane and Rinse |
 | Conference talk | "I Know What You Did Last 'Somerville'" by Cerquone and Steen; only its page was read, not the talk | GDC Vault |
 
 Where "Cerquone" is named as the source, it means the audio director's interview on A Sound Effect, 29 September 2023.
@@ -22,7 +22,19 @@ Where "Cerquone" is named as the source, it means the audio director's interview
 
 **Style:** slow, bare piano with electronic pads (Finger Guns: "a fusion of piano and synths"). Our reading (guess): the piano stands for the family and for rest, low electronic pulses and noise for the aliens and for flight. A player writing in Spanish hears much the same (P10, translated): piano in the few sad moments, muffled electronic noises in hunts and chases. Press Start hears "an unsettling thrum" under "hopeful piano melodies".
 
-**Dosage:** very sparing. Long stretches have only surroundings and footsteps. The sources name music at two places: the drive home at the start (TheGamer, Finger Guns; a player calls "the opening theme especially" a masterpiece, P377) and a piano in the shelter of chapter 9 (Gamer Journalist, see under the table). Where the other pieces play: not found in the saved pages or in a search of the reviews, and the track titles alone do not show it. One reviewer wrote: "I put my controller down a couple of times to just breathe it in." (Finger Guns)
+**Dosage:** very sparing. Long stretches have only surroundings and footsteps. One reviewer wrote: "I put my controller down a couple of times to just breathe it in." (Finger Guns)
+
+**Where it plays,** as far as sources and reviews tell:
+
+| Place | Music | Who says it |
+|---|---|---|
+| Drive home and opening titles | sombre, serene piano; the main theme, heard again in the end titles | TheGamer, Finger Guns; N108. "the opening theme especially is a masterpiece" (P377) |
+| Start of a chapter, now and then | a quiet ambient piece | N79 |
+| On the way | calm and beautiful, or slightly tense; melancholy synthesizers that give way to a piano | P883, P1157 (both translated from Russian) |
+| Chases and action | driving electronic music (P883); muffled electronic noises (P10, translated from Spanish); it raises the tension where a beam can kill you (WorthPlaying) | as named. Against it: N436 heard none in the action scenes, N158 misses it in intense moments |
+| Shelter of chapter 9 | a piano while you walk through the camp | Gamer Journalist; N113 likes the music there |
+
+Which of the 14 pieces belongs to which scene was not found in the saved pages or the reviews.
 
 | No. | Title | Length |
 |---|---|---|
@@ -41,9 +53,7 @@ Where "Cerquone" is named as the source, it means the audio director's interview
 | 13 | Teaser | 1:18 |
 | 14 | Abduction | 1:20 |
 
-There is also a piano in the shelter of chapter 9 (heard while you walk through the camp, Gamer Journalist).
-
-**Two camps.** For some the silence is right: "Actual music is used rarely, so it stands out at the times when it does appear" (player). For others it is a lack: "too many scenes are simply too quiet" (GameSpew); chases without music feel flat to several players.
+**Two camps.** For some the silence is right: "Actual music is used rarely, so it stands out at the times when it does appear" (player). For others it is a lack: "too many scenes are simply too quiet" (GameSpew), and 21 reviews of both groups want more music (11 negative, 10 positive). Only three of them speak of action scenes (N158, N436, P966).
 
 ## 3. Key sounds
 
@@ -79,7 +89,7 @@ Sources where none is named: Steam news 30 June 2023 (melting), Press Start and 
 
 ## 5. What people say
 
-Sound is the second most praised thing after the look: about 252 of 1,260 positive reviews (20 %) name it, and even many negative ones do.
+Sound is the third most praised thing, after the look (46 %) and the story with its telling (32 %): 295 of 1,260 positive reviews (23 %) praise it, and 73 of 533 negative ones do too (14 %).
 
 - "the sound design was actually FANTASTIC and probably the best aspect of the game" (player who does not recommend the game)
 - "Best and most creative sound design I have heard in a game in years" (another one who does not)
@@ -93,10 +103,10 @@ Sound is the second most praised thing after the look: about 252 of 1,260 positi
 |---|---|
 | The father's cough repeats in the same way for a long time; "the only time you wish he was silent" | PC Gamer, Flickering Myth, players |
 | Breathing too loud over everything else | player |
-| Too little music, above all in chases | GameSpew, several players |
+| Too little music | GameSpew; 21 reviews, three of them for action scenes |
 | Errors: sounds stop or go on in the next scene, wind of falling that never ends, water at double volume, loops with a hard cut | GameSkinny, Gamer Journalist, Finger Guns, a German player |
 | No captions for sounds were found, though a clue may be only audible (PCGamingWiki leaves the entry empty; the PlayStation shop lists "basic subtitles") | own finding |
-| Pad trembles without end near the last chapter | several players at release; improved in Patch 1 and 4 |
+| Pad trembles without end near the last chapter | three players (N21, P108, P260); improved in Patch 1 and 4 |
 
 ## 7. Lessons for a new game
 

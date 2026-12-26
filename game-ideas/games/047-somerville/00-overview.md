@@ -16,7 +16,7 @@ Spoilers for the whole game stand in all files. Picture names such as `022-drone
 | Art director | Georgi Simeonov, credited as artist; his concept paintings stand in the makers' art article | Wikipedia; Develop Conference speaker page; Steam news 24 February 2023 |
 | Team size | About 30 developers (GamesRadar/Edge, March 2022); the press kit names 20 people besides the two founders | GamesRadar, press kit |
 | Making time | From 2014 (spare-time project), 2 full-time people in July 2017, finished in 2022: about 8 years | GamesBeat 2017, Edge 2022 |
-| Engine | Unity 2020.3; sound tool Wwise | Steam article on "sediment"; PCGamingWiki, interview with the sound director (A Sound Effect, 2023) |
+| Engine | Unity 2020.3; sound tool Wwise | Steam article on "sediment"; PCGamingWiki, interview with the audio director (A Sound Effect, 2023) |
 | Platforms | Windows (Steam, Epic, Microsoft shop), Xbox One, Xbox Series X and S, Xbox cloud play, PlayStation 4 and 5. **No phone version, no Switch, no Mac** | Steam, press kit, PlayStation shop, Wikipedia |
 | Price | 19.99 USD on Steam, 24.99 USD on PlayStation. In Xbox Game Pass from the first day | Steam and PlayStation shop, 2026-12-25; Xbox Wire, June 2021 |
 | Genre | Story adventure with light puzzles, hiding and flight; science fiction | own judgement from play descriptions |
@@ -25,7 +25,7 @@ Spoilers for the whole game stand in all files. Picture names such as `022-drone
 | Age rating | USA: Everyone 10+, Mild Violence; Europe: PEGI 7, Implied Violence, Fear | Slant, Game Informer, PlayStation shop; XboxEra, PSU |
 | Languages | 24 for menus (the store lists 22 entries); nobody speaks a real language in the game | Steam news 2023-08-31, Steam |
 | Size | 12 GB | Steam |
-| Length | Makers: 4 to 6 hours. Press: 2.5 to 6 hours, mostly about 4. Everything found: 5 to 8 hours | GamesRadar; GGRecon, GBAtemp, Prima Games; players |
+| Length | A preview: 4 to 6 hours. Press: 2.5 to 6 hours, mostly about 4. Everything found: 5 to 8 hours | GamesRadar; GGRecon, GBAtemp, Prima Games; players |
 | Achievements | 11 | Steam |
 
 The owner's list puts the game in the group Atmospheric, Psychological and Stealth Horror. That fits only in part: there is dread, hiding and sudden death, but no gore, no monsters that jump out and no shock scenes. Steam's players use the tag "Horror" only near the end of the list, after Atmospheric, Emotional, Adventure, Story Rich and Cinematic (Steam, 2026-12-25).
@@ -60,16 +60,16 @@ The scores say one thing clearly: critics and players are split. The same game i
 
 - **One rule carries the whole game.** Light plus blue power melts, red power hardens. Every lamp, car headlight, flare, stage screen and string of bulbs is a tool. See `013-lamp-melts-the-blocked-stairs.jpg` and `033-bulb-string-melts-the-wall.jpg`.
 - **No words at all.** No talk, no text, no map, no health bar, no task list. Story and rules come through pictures, sound and gestures.
-- **The view is built like a film.** Tiny people in huge landscapes; most players mention the look first (about half of all positive reviews, own count of 1,260).
+- **The view is built like a film.** Tiny people in huge landscapes. The look is what players praise most: 574 of 1,260 positive reviews (own count, 08-1).
 - **You begin as the toddler.** The first minutes are a small climb through your own kitchen, and later you tidy up the mess as the father.
-- **The ending is a talk.** The colour sentences that small drones flash along the way are the language of the last scene. Few players notice this without help; that is the game's best idea and its biggest failure at the same time.
+- **The ending is a talk.** The colour sentences that small drones flash along the way are the language of the last scene. Few players notice this without help (138 reviews say that the good end needs a guide, 09-10); in our eyes that is the game's best idea and its biggest failure at the same time.
 - **An unheroic hero.** He is thin, slow, coughs, is afraid and never fights with a weapon.
 
 ## The loops
 
 **One minute.** Look at the picture and read where the way goes (it is usually to the left). Walk there slowly. Find the marked thing (yellow paint, a light). Hold the use button and pull, turn or lift it. Hold the blue trigger to melt the matter in the lamp's beam. Go on.
 
-**Ten minutes.** Enter a new kind of place. Enjoy a calm wide view. Solve one or two small tasks with lamp and matter, or find a hidden drone in a side corner. A threat arrives: a purple beam from above or a walking machine with a red light. Hide, wait, run. Rest at a quiet picture: a bench, a camp fire, a boat ride.
+**Ten minutes.** Enter a new kind of place. Enjoy a calm wide view. Solve one or two small tasks with lamp and matter, or find a hidden drone in a side corner. A threat arrives: a purple beam from above or a walking machine with a red light. Hide, wait, run. Rest at a quiet picture: a bench, a camp fire, a ride on a log down the river.
 
 **Whole game.** Lose the family, gain blue. Search, gain red. Find the family; now the power works only while holding the wife's hand. Lose them again. Be tested, be shot into the ship, live through a false dream, gain purple, talk with the aliens, see an ending. Then pick single chapters from a menu to see the other endings and collect the ten drones.
 
@@ -87,4 +87,4 @@ The scores say one thing clearly: critics and players are split. The same game i
 | November 2024 | Thunderful lays off the team and closes Jumpship in the middle of its work on a sequel to Somerville | Yardbarker (Video Games on SI), 18 November 2024; GamesBeat |
 | 12 February 2025 | Dino Patti takes Jumpship back, without any staff, and announces a new direction | Game Developer, GamesBeat |
 
-One warning about calling it a game by the makers of Limbo and Inside: Playdead told one magazine by e-mail that Dino Patti "was not a creative contributor to Limbo or Inside" (Stevivor, November 2022). Olsen said it is neither a platform game nor a follower of those two, and spoke of "reductive comments" (GamesRadar and Edge, March 2022). Still, 143 of 533 negative reviews compare it with them, and it loses each time (own count).
+One warning about calling it a game by the makers of Limbo and Inside: Playdead told one magazine by e-mail that Dino Patti "was not a creative contributor to Limbo or Inside" (Stevivor, November 2022). Olsen said it is neither a platform game nor a follower of those two, and spoke of "reductive comments" (GamesRadar and Edge, March 2022). Still, 168 of 533 negative reviews compare it with them, and it loses each time (own count, 09-3).

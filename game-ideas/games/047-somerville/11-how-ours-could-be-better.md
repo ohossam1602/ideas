@@ -9,13 +9,13 @@ Numbers in this file are our own targets, not facts about Somerville. "08-3" mea
 | Idea | Why | Point |
 |---|---|---|
 | One physical rule with two opposite actions, bound to lamps everybody knows | Understood at sight, good to hear and touch | 08-7 |
-| Strong, simple pictures: few faces, layers of fog, one light, one accent | Half of all praise | 08-1 |
+| Strong, simple pictures: few faces, layers of fog, one light, one accent | Praised more than anything else: 574 of 1,260 kind reviews | 08-1 |
 | No spoken or written words in play | Works in every country and with children | 08-2, 08-12 |
-| Ordinary home first, disaster second | Best-loved part | 08-6 |
+| Ordinary home first, disaster second | 56 reviews and six magazines praise the beginning by itself | 08-6 |
 | The richest sound belongs to the most frequent action | Repeating stays pleasant | 08-3 |
 | A nobody as hero, family as goal | Clear at once | 08-13 |
 | A finale by listening instead of shooting | Rare and moving | 08-10 |
-| Small and finished in one evening | Praised by busy adults | 08-11 |
+| Small and finished in one evening | 36 kind reviews call the length just right | 08-11 |
 | Bright means danger, dark means rest | Turns seeing into play | 04, section 5 |
 
 ## Drop
@@ -89,8 +89,8 @@ Brightness with a test picture, rumble, hold or press once, change of all button
 ### 19. A chapter list that respects your time (answers 09-10 and 09-16)
 Each chapter shows how many words and visitors you have found, with empty circles for the rest. After the end you can go straight back to the last talk. End titles can be skipped.
 
-### 20. Music that thinks along (answers 09, "What people miss", builds on 08-3)
-Silence for looking, a pulse for flight. Every word of the visitors has its notes, and these notes hide in the theme of the family from the first minute. In the finale the melody you know turns out to be a sentence.
+### 20. Music that thinks along (answers 09, "What people miss": more music; builds on 08-3)
+Silence for looking, a quiet theme for walking, a pulse for flight. Every word of the visitors has its notes, and these notes hide in the theme of the family from the first minute. In the finale the melody you know turns out to be a sentence.
 
 ### 21. A price that fits (answers 09-12)
 About four dense hours for 12 to 15 dollars, and a free second way through: the same night as the dog, one hour long, with other paths.

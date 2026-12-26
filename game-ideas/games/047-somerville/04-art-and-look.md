@@ -30,7 +30,7 @@ Texture is only hinted at: a dry-brush stain, a crack, a wet patch. The makers n
 - **Soldiers:** same people-size, told apart by outline and by small lights in their own colour (`085-kneeling-before-three-soldiers.jpg`).
 - **Giants:** three outlines that work even as black shapes: open wings, round disc, broken blocks (`086-three-giants-and-the-false-house.jpg`).
 
-**Size on the screen** (height of the father, 1080 lines): 23 % of the screen in a close room (057), 19 % in the street (065), 15 % in the field (016), only about 10 % in wide views (028, 042, 046). That is the reason for many "I lost him" complaints. His red pullover helps in grey places and fails in red or dark ones.
+**Size on the screen** (height of the father, 1080 lines): 23 % of the screen in a close room (057), 19 % in the street (065), 15 % in the field (016), only about 10 % in wide views (028, 042, 046). That is one reason for the complaints about camera and depth (71 negative and 82 kind reviews, 09-9). His red pullover helps in grey places and fails in red or dark ones.
 
 ## 4. Colour
 
@@ -46,13 +46,14 @@ One rule: **the world is grey, blue-green and brown; strong colour belongs to li
 | Ship | White with violet edge | `031-festival-in-the-purple-light.jpg` |
 | Hero | Dark red pullover | everywhere |
 
-One weakness is built in: **red has two meanings**, a friend's power and the enemy's eye. Players noticed.
+One weakness is built in: **red has two meanings**, a friend's power and the enemy's eye (own observation).
 
 **Measured main colours** (the most common ones; black bars left out)
 
 | Place | Colours |
 |---|---|
-| Cottage at night (006) | `#010101` `#100F0A` `#3C3426` |
+| Kitchen at night (006) | `#010101` `#100F0A` `#3C3426` |
+| Outside the cottage at night (007) | `#080E0F` `#141B1E` `#1F2A2E` |
 | Fire at the car (011) | `#684039` `#573730` `#8E594D` `#232122` |
 | Fields in the morning (016) | `#8B9CA9` `#798B99` `#445563` `#1A1C1C` |
 | Forest (018) | `#27373F` `#212E33` `#1B2427` `#374C57` |
@@ -90,7 +91,7 @@ Apart from the few flooded scenes, hardly any colour is strongly saturated. That
 What to learn from the table:
 
 1. **Rest is dark, danger is bright.** Most games do the opposite. Here you wait in the black corner while the world turns white.
-2. **Caves are about three-quarters black, and they last long** (three reviews put the mine and caves at a third, 40 % and at least half of the game: P187, P365, N166). That is beautiful for ten minutes. Together with the missing brightness setting it causes real complaints.
+2. **Caves are about three-quarters black, and they last long** (four reviews put the mine and caves at a third, 40 %, half and at least half of the game: P187, P365, P1241, N166). That is beautiful for ten minutes. Then it wears off: 17 reviews find this part too long or dull (09-14), and 7 complain of darkness (09-17); there is no brightness setting.
 3. **A bright, wide picture always follows a dark, narrow one:** cave to hilltop, mine to river, ship to air strip.
 
 Lamps stand where the eye should go: cones of street lamps, tail lights, a lit window. They are signpost and tool at once (`026-campsite-lamp-and-red-car.jpg`).
@@ -114,7 +115,7 @@ Lamps stand where the eye should go: cones of street lamps, tail lights, a lit w
 
 ## 7. Camera and picture building
 
-- **Staged by the director.** Three kinds of camera: on a tripod (it only turns towards the hero), on a rail (it slides along a planned line) or loose (it follows). Each area sets position, distance and lens, and one setting glides into the next (sound director, A Sound Effect, 2023); now and then it cuts. The player never turns it.
+- **Staged by the director.** Three kinds of camera: on a tripod (it only turns towards the hero), on a rail (it slides along a planned line) or loose (it follows). Each area sets position, distance and lens, and one setting glides into the next (audio director, A Sound Effect, 2023); now and then it cuts. The player never turns it.
 - **Always very wide.** The picture is a cinema band of about 2.4 to 1; on a normal screen there are bars above and below. It can't be switched off.
 - **Three layers:** a black shape very near (branch, tent, shop dummy, `063-shop-window-with-dummies.jpg`), the stage with the hero, and far shapes in fog.
 - **Hero small, goal lit.** The church spire shows on the skyline from chapter 4 to 11, on the hill, at the river, even as the shape of the dead soldier's stone (`024-valley-view-from-the-bench.jpg`, `052-river-with-bridge-and-spire.jpg`, `040-soldiers-grave-like-a-church.jpg`).
@@ -127,7 +128,7 @@ The price of this staging: branches and rocks hide the hero, soft focus blurs pa
 
 - Weight and fear in the body: he limps after falls, coughs, holds his belly, sinks to his knees, and breathes harder the longer he runs.
 - Many movements are made for one single moment (hugging the child, lifting the beam, holding on to a crane, `038-held-by-the-red-soldier.jpg`).
-- Alien things move by unfolding plates; drones roll and wobble. The walkers have no ready-made animations: code turns orders such as go, wait, look and attack into movement (sound director, 2023).
+- Alien things move by unfolding plates; drones roll and wobble. The walkers have no ready-made animations: code turns orders such as go, wait, look and attack into movement (audio director, 2023).
 - Weak side: turning on the spot, sliding feet, snapping into place at levers, carried things that shake in the hand, people who pop in and out (GameSkinny, TechRaptor). Deaths are mostly hidden by a cut to black.
 
 ## 9. Weather and time
@@ -150,7 +151,7 @@ The makers chose winter for its "simplicity of colour" and its discomfort: some 
 | Subject | State |
 |---|---|
 | Needed PC | Very low on paper: GT 630 at least, GTX 660 advised (Steam) |
-| At release | Stutter, crashes and wrong low setting even on strong cards (RTX 3060 Ti to 3080 named); one player's frame rate fell from 100 to 1 with the red power. 28 of the first 85 negative reviews name it |
+| At release | Stutter, crashes and wrong low setting even on strong cards (RTX 3060 Ti to 3080 named); one player's frame rate fell from 100 to 1 with the red power. 37 of the 106 negative reviews of the first week name it (09-6) |
 | After Patch 1 and 2 (December 2022) | Much better; full screen option added, light raised for readability |
 | Steam Deck | 12 to 20 frames at release, 40 to 50 in February 2023, 30 to 40 in April 2026; details very small |
 | Xbox Series X | Aims at 4K and 60 frames; "full of screen tearing" at release (Gamerheadquarters) |

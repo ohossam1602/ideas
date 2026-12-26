@@ -114,7 +114,7 @@ Enemies are part of the staging, not a system. They stand where the scene needs 
 | 3, cellar after waking | Nothing tells you that you have a power, or which way the lamp should point |
 | 4, lake | You must pull a post, then use the boat as cover at once; the boat has a bug |
 | 4, well | Carry a bucket of liquid and lay a trail for the drones |
-| 5, light string and palm trees | The string must be wound round a trunk; several players call it the least logical puzzle |
+| 5, light string and palm trees | The string must be wound round a trunk. Six reviews complain of it: three can't make it work (N157, N265, N500), three find it badly made or hard to see through (N208, N331, P1019) |
 | 6, mine door | Wheel springs back when it is turned a little too far |
 | 7, cart, ladder, lever | Several steps while two walkers watch |
 | 10, bus | Lift it with a jack, then crawl under it through the dark hole of the missing wheel |
@@ -159,7 +159,7 @@ This opening is the best-loved part of the game in the press (PC Gamer, GameSpew
 - **Yellow marks usable things:** cloths, bars, handles, clasps. It works at first and becomes unsure later (see 09).
 - **Show the danger on somebody else.** Before you must cross the camp, a woman tries to flee and her car is pulled up (`027-beam-takes-the-womans-car.jpg`).
 - **Animals and people as signs:** the dog hides first; the wife looks at the way out.
-- **Things call you by sound:** a lamp you can use sounds and flickers more, the nearer you come, and more again at your touch. Trees, tents and shutters shake louder as a beam comes closer (sound director, A Sound Effect, 2023).
+- **Things call you by sound:** a lamp you can use sounds and flickers more, the nearer you come, and more again at your touch. Trees, tents and shutters shake louder as a beam comes closer (audio director, A Sound Effect, 2023).
 - **Tests as staging:** the arena in chapter 12 is a clear examination of blue, red and lamp, only very late and very easy.
 - **What it doesn't teach:** that signals are words, that you can crawl under a bus, that the stick changes with the camera.
 
@@ -173,7 +173,7 @@ This opening is the best-loved part of the game in the press (PC Gamer, GameSpew
 
 ## 11. Three puzzles taken apart
 
-**The mine door (6-8), the most praised one** (TechRaptor describes it as the "aha" moment).
+**The mine door (6-8)** (TechRaptor praises it as an "aha" moment; two players blame it, N4 and N213).
 1. A wheel lifts a door and lowers a hook at the same time. Let go and the door falls.
 2. In the next room start a generator and boost its lamp, so matter melts into the water below.
 3. Push a mine cart under the outflow and fill it with liquid.
@@ -182,11 +182,11 @@ This opening is the best-loved part of the game in the press (PC Gamer, GameSpew
 6. Push the cart downhill; its weight holds the door open.
 Why it works: every part was learned before, all parts are in sight, and the last step reverses the first problem.
 
-**The stage saucer (5-6), the most original one.** A switch lights a big screen. A camera on a cart films what you point it at. Point it at the hanging stage saucer, whose lamp shines on the screen, and the light of the *picture* melts the heap below the screen (`035-saucer-on-the-big-screen.jpg`). Then climb to the roof, free three yellow clasps, fall down with the saucer, plug it in and ride it.
+**The stage saucer (5-6), in our eyes the most original one.** A switch lights a big screen. A camera on a cart films what you point it at. Point it at the hanging stage saucer, whose lamp shines on the screen, and the light of the *picture* melts the heap below the screen (`035-saucer-on-the-big-screen.jpg`). Then climb to the roof, free three yellow clasps, fall down with the saucer, plug it in and ride it.
 Why it works: a surprising but true use of the rule. Weak point: many small handling steps between two ideas.
 
-**The bus (10), the most looked-up one.** Melt the heap, pump a jack five times, crawl under the bus, open the back door from inside.
-Why it fails for many: the way is a black hole in a dark wheel arch, and nothing says that he can crawl there (`062-lifting-the-bus-with-the-jack.jpg`).
+**The bus (10).** Melt the heap, pump a jack five times, crawl under the bus, open the back door from inside.
+Where it fails: the way is a black hole in a dark wheel arch, and nothing says that he can crawl there (`062-lifting-the-bus-with-the-jack.jpg`). Three reviews name the bus as the place where they got stuck (N226, P437, P1055), and Prima Games wrote a guide for it alone.
 
 ## 12. Not in the game
 

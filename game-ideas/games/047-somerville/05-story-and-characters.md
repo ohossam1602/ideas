@@ -6,9 +6,9 @@ Full spoilers. Nobody has a name, nobody speaks a real word, and the game explai
 
 - **Place:** the south of England, near a small town with a steep high street, a river bridge and a church with a tall spire. The makers used Guildford, Marlow and Godalming as models (Steam news, 24 February 2023). One guide puts the story in Massachusetts; that is wrong: number plates, police cars, cottage and red bus are English. What the name "Somerville" means is not told. According to a player who followed the makers' statements, they denied any link with the Oxford college and with the US city; he takes it for the family's surname (guess).
 - **Time:** today, one winter. The forest chapter plays at about four in the morning (makers). How long the father lay unconscious is open: a few days (player's guide), about a week (guess of Gamer Journalist).
-- **The visitors:** huge upright slabs, which the makers call the Monolith. The director described the beings themselves as made of light, like a core that burns for ever; the dark matter, soft or hard, is their shell and their way to act in our world (sound director, A Sound Effect, 2023). Smaller parts act as ships, as four-legged walkers and as shy ball drones.
-- **What the visitors want** can be guessed in one place only. In the ship the taken children sit in false homes. According to the sound director, Olsen wanted this place to feel "very sacred since those kids are actually being kept safe and protected" (same interview). So the aliens mean to rescue while they frighten (conclusion); the last talk says the same: "aliens help children".
-- **The other side:** a secret human force with a base under the sea, the "resistance" for the sound director. It has learned to put alien power into people and builds weapons and machines from the alien matter.
+- **The visitors:** huge upright slabs, which the makers call the Monolith. The director described the beings themselves as made of light, like a core that burns for ever; the dark matter, soft or hard, is their shell and their way to act in our world (audio director, A Sound Effect, 2023). Smaller parts act as ships, as four-legged walkers and as shy ball drones.
+- **What the visitors want** can be guessed in one place only. In the ship the taken children sit in false homes. According to the audio director, Olsen wanted this place to feel "very sacred since those kids are actually being kept safe and protected" (same interview). So the aliens mean to rescue while they frighten (conclusion); the last talk says the same: "aliens help children".
+- **The other side:** a secret human force with a base under the sea, the "resistance" for the audio director. It has learned to put alien power into people and builds weapons and machines from the alien matter.
 - **What started the war** is never told. A reading by a player who decoded the colour signs: a small ship was lost and fell into the sea, humans took three grown aliens from it, moved their three colours into three soldiers and burned drones as fuel; the mother ship comes to get its own back. The cannon in chapter 12, fed with drones, supports this.
 
 ## 2. The story from start to end
@@ -47,7 +47,7 @@ The makers push you towards the sad ones first: copying what you hear leads into
 | **Father** (you) | Very tall, thin, dark beard, red pullover | Tired, careful, helpful; coughs, stumbles, never gives up; hardly shows feelings | Bridge between people and aliens, by accident | He tidies the kitchen, takes a dying hand, shares his fear with us through posture |
 | **Toddler** (you for 5 minutes) | Red hair, orange dungarees | Curious, fearless, attached to a toy lamp; walks towards danger | Reason for the journey; his lamp becomes the family's tool | First hero of the game; claps at the television |
 | **Mother** | Red hair, later green jacket | Quick, practical, braver than the father; finds the way, opens doors with him, looks for medicine | Second half of the hero in 9 to 11 | Built a castle of boxes to keep the child calm (`056-reunion-in-the-cardboard-den.jpg`) |
-| **Dog** | White terrier type with tan patches, collar | Loyal, afraid of beams, finds own ways, brings his bowl | Company, signpost | Many players' favourite, and the loudest regret: he can do nothing and is missing in most endings |
+| **Dog** | White terrier type with tan patches, collar | Loyal, afraid of beams, finds own ways, brings his bowl | Company, signpost | 19 kind reviews like him, but 35 of both groups complain about him: no use in play, he comes and goes as if by magic, he is left behind without a look. Three players miss him in the endings (N111, N305, P660), though he stands in at least three of the five (02, section 9) |
 | **Blue soldier** | Slim figure in torn blue-lit armour | Only the last breath | Gives the first power | The hand from the broken ceiling. Sources differ whether it is a man (Wikipedia) or a woman (Gamer Journalist) |
 | **Red soldier** | Huge, heavy armour, red lights | Protects without a word | Saves the father twice, gives the second power | His stone looks like a church tower and points to the next goal |
 | **Purple soldier** | Woman, dark hair over one eye, purple lights | Fast, hard, decides alone | Saves the family, then tears it apart; gives the third power | First person who shoots back |
@@ -57,7 +57,7 @@ The makers push you towards the sad ones first: copying what you hear leads into
 | **Survivors** | Plain, few details | Sit, stare, hide, share | Show the loss of all | Candles before photographs (`054-wall-of-missing-people.jpg`) |
 | **Scientists** | Dark outlines, one older person with a cane | Watch from above, use others | A cold human side | They never once ask him |
 
-**Relations.** Marriage is shown as team work: he pushes, she pulls. That is one of the warm points. But he doesn't look back at the dog when he leaves him at the water (many players, "shows absolutely no concern"), and after the tower nobody mourns.
+**Relations.** Marriage is shown as team work: he pushes, she pulls. That is one of the warm points. But he doesn't look back at the dog when he leaves him behind (9 reviews complain of it; "He shows absolutely no concern", N71), and after the tower nobody mourns.
 
 ## 4. Themes
 
@@ -65,7 +65,7 @@ The makers push you towards the sad ones first: copying what you hear leads into
 - **Soft and hard.** The director says the matter stands for "the fluidity and rigidity of ideas, and the cost of one or the other" (Edge, 2022).
 - **The helpless father.** He is not chosen and not strong. "Our protagonist was not chosen, nor special" (Gamer Journalist).
 - **Home as bait.** Everything he wants is offered to him as a copy.
-- **Who is the pet?** A player's reading: the aliens treat us as we treat dogs and toddlers, kindly and without asking. You must prove that you can speak. The sound director's words about the children (section 1) fit this well.
+- **Who is the pet?** A player's reading: the aliens treat us as we treat dogs and toddlers, kindly and without asking. You must prove that you can speak. The audio director's words about the children (section 1) fit this well.
 - **Time loop.** One critic sees the story as a closed circle, because small things from the start mean something at the end (Niche Gamer). Not confirmed by the makers.
 
 ## 5. Tone and humour
@@ -81,7 +81,7 @@ Quiet, sad, a little absurd. The jokes are small and never break the mood: the c
 4. Known places return changed in chapter 13.
 
 **Breaks**
-1. The language is too well hidden. Most players never learn that a language exists; the finale then feels like a guessing game.
+1. The language is too well hidden: 138 reviews say that the good end or the last talk can't be found without a guide (09-10). That most players never learn that a language exists is our guess. The finale then feels like a guessing game.
 2. The best emotional goal, finding the family, is reached after about two thirds. "the game should've ended after finding your family" (player).
 3. The dream in 13 repeats its trick too often.
 4. The hero shows almost nothing. "he doesn't emote in any way shape or form" (player).
