@@ -1,6 +1,6 @@
 # Pets Hotel: what players disliked
 
-**Basis.** All 435 Steam reviews read in full (357 positive, 78 negative; Steam, 2026-12-25); 394 hold real text. Counts are my own, rounded, over positive and negative reviews together, because most complaints stand inside positive reviews. One review can count for several points. Press is kept apart further down.
+**Basis.** All 435 Steam reviews read in full (357 positive, 78 negative; Steam, 2026-12-25); 394 hold real text. Counts are my own, rounded, over positive and negative reviews together, because most complaints stand inside positive reviews. One review can count for several points. Some counts were put right later and the numbers of the points kept, so the order doesn't follow the counts everywhere. Press is kept apart further down.
 
 **The short version.** The idea is loved, the finish is not. The same three things come back for four years: helpers and guests get stuck, every day is the same, and the staff you pay do too little. The last patch that changed the game came on 9 June 2023 (Steam news); since then the share of positive reviews has fallen every year.
 
@@ -19,22 +19,22 @@
 | 2 | Every day is the same | about 63 |
 | 3 | Hired staff don't take work off you | about 55 |
 | 4 | Slow animations that lock you in place | about 35 |
-| 5 | No care after the launch | about 35 mention updates |
+| 5 | No care after the launch | about 23, and about 35 more ask or hope for updates |
 | 6 | Typing in bookings by hand | 6, but half of the press reviews |
 | 7 | Too few animals, breeds and things to do | about 27 |
 | 8 | Building is awkward and costs you the day | about 14 |
-| 9 | Vet, groomer and masseur | about 25 |
-| 10 | Full price too high | about 23 |
+| 9 | Vet, groomer and masseur | about 31 |
+| 10 | Full price too high | about 30 |
 | 11 | Menus, icons and hints are unclear | about 22 |
-| 12 | Big hotels slow the PC down | about 16 |
+| 12 | Big hotels slow the PC down | about 20 on stutter, freezes or crashes, six of them about a big hotel |
 | 13 | Challenges that feel unfair or broken | about 11 |
-| 14 | Ratings and happiness make no sense | about 6, but at the heart of the game |
+| 14 | Ratings and happiness make no sense | about 9, but at the heart of the game |
 | 15 | No own pet, no co-op, no surprises | 3, 7 and 4 |
-| 16 | Mini-games that can't be left | about 14, four of them about the rabbit game |
-| 17 | The day ends with a black screen | about 4 |
-| 18 | Flashes and glaring lamps | about 5, two about epilepsy |
+| 16 | Mini-games that can't be left | about 24 against the small games, ten of them about the rabbit game |
+| 17 | The day ends with a black screen | 2, and eight more about the length of the day or skipping it |
+| 18 | Flashes and glaring lamps | 3, two of them about epilepsy |
 | 19 | No cloud save, lost saves | about 6 |
-| 20 | Stiff people, brown rooms | about 6, and nearly every magazine |
+| 20 | Stiff people, brown rooms | about 12, and nearly every magazine |
 
 ---
 
@@ -70,7 +70,7 @@
 
 ### 5. No care after the launch
 - **What exactly:** five patches and one update with difficulty levels between 18 April and 9 June 2023; since then only sales and greetings, while bugs from the first week are still there. Meanwhile the same company released Pet Shop Simulator (2024) and Animal Shelter 2 (2025).
-- **How often:** about 35 reviews talk about updates; about 17 say that nothing has been fixed or added for a long time, three of them use the word "abandoned".
+- **How often:** about 23 reviews say that nothing has been fixed or added for a long time, three of them use the word "abandoned"; about 35 more ask or hope for updates.
 - **Why:** players like the idea and wanted to see it finished; some feel that the company moved on to new games instead of mending this one.
 - **Quotes:** "it doesn't feel like a complete product yet" (3 h, Jul 2025; 8 helpful). "There are so many ideas that could be added to this game." (68 h, Jul 2025, positive).
 - **For a new game:** plan the first year of small updates before the launch, and fix the top ten bugs in public. The posts of November 2024, 2025 and 2026 ask players to choose the game for the "Labor of Love" prize (Steam news), a prize for long care, while no patch had come since June 2023. That is a bad look.
@@ -85,7 +85,7 @@
 
 ### 7. Too few animals, breeds and things to do
 - **What exactly:** five species, no birds, hamsters, guinea pigs, lizards or snakes. Dogs have real breeds, cats are one body with different coats. Each species has one or two games. Players also miss ceiling lamps, more kennels and outdoor items, raised bowls for tall dogs, a catalogue of decorations that grows.
-- **How often:** about 27 reviews ask for more animals or breeds, about 11 for more decorations.
+- **How often:** about 27 reviews ask for more animals or breeds, about 14 for more decorations.
 - **Why:** the same few guests and requests soon come round again, so the game feels repetitive, and players who love animals want new ones to look after.
 - **Quote:** "The dogs have different breeds but the cats are all the same, just a few different colours." (43 h, Nov 2023; 11 helpful).
 - **For a new game:** start with four species that behave really differently, then add one at a time as an event.
@@ -99,7 +99,7 @@
 
 ### 9. Vet, groomer and masseur
 - **What exactly:** they come only when called from the reception phone, one at a time, for $200 a visit. They then circle around the pet, stand in the corridor or stay outside the door. While they are "treating", the pet is locked for everybody else, so it gets hungrier and sadder until closing time.
-- **How often:** about 25 reviews, from the first month to 2026; eleven of the 73 negative ones with text.
+- **How often:** about 31 reviews, from the first month to 2026; eleven of the 73 negative ones with text.
 - **Why:** the player loses through a fault that is not theirs: while the stuck specialist holds the pet nobody can feed it, the service is not done and the guest ends the day unhappy.
 - **Quotes:** "be prepared to run after the vet to try and help him possibly not get terminally stuck for the day" (54 h, Jun 2024). They "walk in circles around any animal they need to treat" (11 h, Apr 2026; 13 helpful).
 - **Wish:** hire them for good, or do the work yourself at the table (11).
@@ -107,7 +107,7 @@
 
 ### 10. Full price too high
 - **What exactly:** 17.99 US dollars on PC, 21.99 on consoles (Steam and Xbox, 2026-12-25). Discounts went from 30% (May 2023) to 86% (December 2026).
-- **How often:** about 23 reviews; the usual advice is to wait for a sale.
+- **How often:** about 30 reviews; the usual advice is to wait for a sale.
 - **Why:** they weigh the price against a game that soon repeats itself and still has many faults; one finds it very repetitive and clunky for 17 dollars.
 - **Quote:** "17 dollars is too steep" (2 h, May 2025; 13 helpful; bought for about 5 dollars).
 - **For a new game:** weigh price and content together. Four players would accept this game at about 5 dollars or euros (2 h, Apr 2023; 55 h, Sep 2023; 2 h, May 2025; German, 7 h, Oct 2024). That is not what such games cost: in `10-similar-games.md` the three other first-person pet games cost $14.99 to $24.99 at full price, the pixel-art Pawsome Resort for $11.99, the small 2D Puppy Park for $4.99. Our own price is a proposal (11-23).
@@ -120,7 +120,7 @@
 
 ### 12. Big hotels slow the PC down
 - **What exactly:** many pets, clients and helpers at once bring freezes and memory use up. One player reports about 15 pictures a second with more than 50 animals and 20 people in the morning (46 h, Jan 2025); another measured 5.1 GB of video memory and lows of 35 (14 h, Sep 2026). A few report crashes to the desktop.
-- **How often:** about 16 reviews.
+- **How often:** about 20 reviews tell of stutter, freezes or crashes. Six of them tie it to a big or growing hotel; the others had it early or don't name the size.
 - **Why:** the game asks you to grow the hotel, and growing is exactly what makes it stutter, so the most devoted builders are hit hardest.
 - **Quotes:** "I've advanced my hotel so much the game simply cannot keep up" (55 h, Sep 2023). "the game actively punishes you for engaging with its primary mechanic" (14 h, Sep 2026; meant is building, which costs pictures per second).
 - **For a new game:** decide the largest hotel first (for example 40 guests) and test that on a weak PC from day one. The best customers are the ones who build the biggest.
@@ -134,7 +134,7 @@
 
 ### 14. Ratings and happiness make no sense
 - **What exactly:** only the mood on the last day counts, so eight neglected days and one busy evening give the same result as eight good days. Players also got bad opinions for happy pets. Needs fall when a day is skipped but are never filled by the staff on duty. No pet can really be lost.
-- **How often:** only about 6 reviews, but it is the core of the game, and PS4Blog found the same.
+- **How often:** only about 9 reviews, but it is the core of the game, and PS4Blog found the same.
 - **Example:** a Ukrainian player lets the owner wait one or two game hours and cheers the pet up in that time (20 h, May 2023; 10 helpful).
 - **For a new game:** keep a small diary of the stay: good days, bad days, favourite moment. The owner reacts to the diary, and the player sees why.
 
@@ -147,19 +147,19 @@
 
 ### 16. Mini-games that can't be left
 - **What exactly:** a carrot is hidden under one of three cups, the cups are moved five times, then you choose. You can only leave just before the choice, and a second round follows by itself. Bubbles (fish) feel out of place. The turtle's berry game divides players: "rapide et efficace" (quick and good) for a French one, hard to aim for a Chinese one.
-- **How often:** about 14 reviews, four are angry about the rabbit game; one says it "really hurts your eyes".
+- **How often:** about 24 reviews find the small games slow, dull or childish. Ten of them name the rabbit game, eight of these because it can't be left or skipped; one says it "really hurts your eyes".
 - **Note:** the cup game is a memory game with carrots, without stakes, so it is clean. Its look comes from the street "shell game". For our studio a sniffing or hiding game in the grass is a better picture.
 - **For a new game:** every small game needs an exit button and must be over in 15 seconds.
 
 ### 17. The day ends with a black screen
-- **What exactly:** at 22:00 the picture goes black, the summary comes, and you stand on the driveway in the morning, whatever you were doing.
+- **What exactly:** at 22:00 the picture goes black, the summary comes, and you stand on the driveway in the morning, whatever you were doing. Two reviews complain of this cut; eight more of the length of the day or of what skipping it does to the pets.
 - **Why:** the cut comes in the middle of a job and takes it out of your hands; players want to finish what they are doing.
 - **Quote:** "Let me finish my task and don't do the sudden black screen" (5 h, Apr 2023; 7 helpful).
 - **For a new game:** let the player end the day: last round with the torch, lights off, one look at sleeping animals. That is a scene, not a cut.
 
 ### 18. Flashes and glaring lamps
 - **What exactly:** thunderstorms make the whole screen flash and can't be switched off. Lamps are too bright and can't be dimmed.
-- **How often:** about 5 reviews, two of them by people with epilepsy.
+- **How often:** 3 reviews: two about the flashes, both naming epilepsy, and one about the lamps.
 - **Why:** the flashes are a health risk for people with epilepsy and the lamps hurt some eyes; with no switch and no dimmer one player simply leaves the lamps out.
 - **Quote:** "I have epilepsy and can get an seizure when my pc-screen flashes up like that." (44 h, Mar 2024).
 - **For a new game:** a switch for flashes is a must, not an extra. Dimmers for every lamp also help decorators.
@@ -173,7 +173,7 @@
 
 ### 20. Stiff people, brown rooms
 - **What exactly:** customers and staff have empty faces, slide and stare; one player found job applicants without eyes. The default colours are brown, grey and dark yellow; textures are blurred.
-- **How often:** about 6 players, but nearly every magazine.
+- **How often:** about 12 players, and nearly every magazine.
 - **Why:** the pets are meant to feel warm and cosy, and empty faces, stiff movement and dull colours work against that (guess); one player finds the colours subdued or dirty.
 - **For a new game:** simple, friendly, stylised people age better than cheap realistic ones; put a bright standard palette on the first room.
 
@@ -206,20 +206,20 @@
 | Oct 2024 | nothing in the game; Animal Week on Steam with a gift to WWF Poland | best month since the release: 266 players at once (SteamCharts), 19 positive and 4 negative reviews |
 | later | nothing but sales, crossover news and award posts | from 2024 on the word "abandoned" appears in reviews |
 
-No update was found that made the game clearly worse. The silence after June 2023 probably did more harm (guess): about 17 reviews complain that nothing was fixed or added (point 5).
+No update was found that made the game clearly worse. The silence after June 2023 probably did more harm (guess): about 23 reviews complain that nothing was fixed or added (point 5).
 
 ## The warning came early: 367 reviews of the free Prologue
 The free first part (*Pets Hotel: Prologue*, since 25 January 2023) has its own reviews: 329 positive, 38 negative. All were read as well (Steam, 2026-12-25). 206 of the 367 were written in January and February 2023, before the full game came out on 17 April. Counts are my own, rounded.
 
 | What Prologue players reported | Reviews | What became of it in the full game |
 |---|---|---|
-| Something is stuck or can't be used: dogs on the leash inside walls, owners in the entrance, a guest that can't be taken in | about 43 | still the first complaint (point 1) |
+| Bugs, mostly things that are stuck or can't be used: dogs on the leash inside walls, owners in the entrance, a guest that can't be taken in | about 43 | still the first complaint (point 1) |
 | The same tasks again; nothing left to do once all are fed | about 22 | second complaint (point 2) |
-| Jerks, endless loading, crashes at the start | about 17, among them 12 of the 38 negative ones: the most common reason for a bad review | small hotels run, big ones don't (point 12) |
-| Hired people rest, sweep somewhere or stand beside waiting clients | about 12 | unchanged (point 3) |
-| Hand and arm go through the animals | about 9 | still told by about 7 |
+| Jerks, endless loading, crashes at the start | about 17, among them 12 of the 38 negative ones: the most common reason for a bad review | still told by about 20 reviews, six of them about a big hotel (point 12) |
+| Hired people rest, sweep somewhere, get stuck or leave work undone | about 12 | unchanged (point 3) |
+| Hand and arm go through the animals, bodies go through walls, movements look odd | about 9, three of them about the hand | the hand still told by 4 |
 | The phone never stops ringing | about 8 | since patch 1.0.1 it rings only for kinds you have a place for |
-| Odd machine translation (Japanese, Korean) | 5 | no complaint found any more; a Chinese player praises the translation |
+| Odd machine translation (Japanese, Korean) | 5 | four more complaints: Korean and Japanese (Apr 2023), Chinese (May 2024), clumsy English (Dec 2024); one Chinese player praises the translation |
 | Sick or dizzy from the view | 3 | one more |
 | A room stands empty on the day a guest leaves, because nobody can be booked in | 2 | unchanged (`01-gameplay.md`, section 12) |
 

@@ -69,7 +69,7 @@ There is also a memo on PC. It can't be moved freely and can disappear behind a 
 - Main menu: a camera view of a desk with a leather book (`images/002-main-menu-desk-book.jpg`). Tutorial, challenge, free play. The arrows for choosing were so faint that the first patch made them clearer.
 - New game: choose one of the places, name, emblem, difficulty, sandbox tick. One player looked for the difficulty and did not find it.
 - Settings known from sources: key bindings (section 1), mouse sensitivity (a Prologue player turned it to zero, March 2023; a Chinese player of the full game says it goes back every new day), automatic saving every few minutes, picture quality, resolution. The starting option `-resetsettings` in Steam repairs a broken setting (patch 1.0.1).
-- 13 languages, speech only in English.
+- 13 languages, speech only in English. Players complain of weak Korean and Japanese texts (Apr 2023; the Japanese command to dismiss staff reads as a fire that burns), Chinese ones (May 2024) and clumsy English (Dec 2024); another Chinese player praises the Chinese.
 
 ## 5. Tutorial
 Six chapters from the main menu, about an hour. Black and gold task box, green arrow, uncle on the phone. Nearly every magazine advises to play it first. Weak points: too long for some, separate from the real game, no help page later, broken on PS5 for one tester who could not place walls.

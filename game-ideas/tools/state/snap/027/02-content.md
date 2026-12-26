@@ -43,7 +43,7 @@ Told without a number:
 - One hotel wants 10 cat rooms and 10 dog rooms; the counter for medium and big rooms jumps up and down (Korean player, 2026).
 - One start text says "Our hotel is going bankrupt, please fix us in 60 days"; then an advertising company calls and offers a free two-day trial (player, 2025).
 - Some houses have no rooms for animals yet, and you choose what goes where (player, 2023).
-- "Hire 3-5 employees" means 5, "return 16-20 animals" means 20 (player, 111 h).
+- "Hire 3-5 employees" means 5, "return 16-20 animals" means 20 (player, 54 h).
 - Many begin with a full house: one player restarted four times because most animals had low needs on the first morning (2023; 53 helpful votes).
 
 After the last day a screen says "You made it", and only the way to the main menu is left.
@@ -145,7 +145,7 @@ The owner books the first three during the call. A yellow icon under the need ic
 | Building parts | walls, floors, inner ceilings, roofs, glass ceilings, pillars, stairs and gates in at least two kinds, railings, windows, glass fronts, doors, number plates; a second plate beside the door shows name, kind and days left (`077-employee-by-room-plate.jpg`) | the house |
 | Surfaces | wood, stone, brick, tiles, carpets, wallpapers with leaves, fish, paws, hearts and damask patterns | looks |
 
-Nearly everything can be coloured in layers and saved as a template (`images/065-tablet-material-change.jpg`). At least three emblems for the sign exist: a paw in a ring, a dog on a green shield, a blue house with stars. The number of objects: not found; one player finds decoration "reichlich" (plenty, German, 6 h), another says "It feels like an incomplete list" (45 h).
+Nearly everything can be coloured in layers and saved as a template (`images/065-tablet-material-change.jpg`). At least three emblems for the sign exist: a paw in a ring, a dog on a green shield, a blue house with stars. The number of objects: not found; one player finds decoration "reichlich" (plenty, German, 6 h), another says "It feels like an incomplete list" (43 h).
 
 **Announced in 2021, not seen later:** brushing cats, changing the bulb of a turtle lamp, building a cat tower from single posts, food with brand, amount and times per day (Automaton, 24 August 2021). These ideas are still free.
 
@@ -264,7 +264,7 @@ Percent = share of players on Steam who have it (Steam, 2026-12-25). For 21 of t
 | 46 | Rabbits | 10 rabbits at once | - |
 | 47 | An experienced hotelier | 100 days | - |
 
-What the list tells a designer: one player in five never receives a guest, more than half never hire anybody, only one in ten buys land. Only 29.1% have the achievement for the tenth day (play in the sandbox counts for no achievement), so a new game should show its best things early (guess).
+What the list tells a designer: one player in five has no achievement for a first guest, more than half have none for hiring, only one in ten has the one for buying land, and only 29.1% have the one for the tenth day. Play in the sandbox counts for no achievement, so some of the others may have done it there. Still, a new game should show its best things early (guess).
 
 ## 14. What could not be found
 - The full shop list with prices; the number of foods, objects, wallpapers and emblems.

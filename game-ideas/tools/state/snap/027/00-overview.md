@@ -71,14 +71,14 @@ A first-person simulation in which you run a small hotel for other people's pets
 | Xbox store | 2 of 5 (told by Playground.ru) | 2026-12-25 |
 | Metacritic, players | no ratings | 2026-12-25 |
 
-The pattern: PC players who chose it are friendly, magazines on consoles are lukewarm, and the mood sinks every year because nothing was mended after June 2023.
+The pattern: PC players who chose it are friendly, most magazines on consoles are lukewarm, and the share of good reviews falls every year (91% in 2023, 81%, 73%, 65% in 2026). A likely reason is that no patch came after June 2023 (guess): 5 of the 17 negative reviews of 2026 speak of missing fixes.
 
 ## The game in five sentences
 You own a hotel for pets on a green plot beside a town street. People telephone, tell you what their animal needs, and bring it next morning; you type the booking into the computer and lead the guest to its room, pen or tank. Until pick-up you fill bowls, stroke, wash, walk, cut claws and play small games so that up to seven icons over its head (an eighth in weather it fears) stay green. A happy guest brings money and stars; with these you build rooms, colour everything, place adverts and hire staff. It is calm, warm and good for the first evening, and then the same day comes again and again, with helpers who get stuck in the doors.
 
 ## What makes it special
 1. **The hand.** You stroke with your own visible hand and search for the spot the animal loves. Dogs give their paw and roll over.
-2. **Small guests count too.** Rabbits, turtles and fish have their own homes, needs and games, which almost no rival offers.
+2. **Small guests count too.** Rabbits, turtles and fish have their own homes, needs and games. Of the thirteen games compared in `10-similar-games.md`, six have only dogs, or only dogs and cats, in the main game; others do have small animals, such as House Flipper: Pets (rabbits, turtles) and Pet World (hamsters, chinchillas, rats).
 3. **A real house to build.** Walls, floors, roofs, stairs, any colour on nearly any thing.
 4. **Every guest is a small file:** likes, allergy, fear, length of stay, extra services.
 5. **Real desk work:** ring, note, type, hand over. Loved by some, hated by others.
@@ -88,7 +88,7 @@ You own a hotel for pets on a green plot beside a town street. People telephone,
 
 **One hotel day (15 to 40 minutes, sources differ):** 08:00 the doors open: hand back guests who leave, take in new ones; then a round through all rooms; the phone rings in between; a booked massage or claw cut; buy food on the tablet; dogs out on the lawn; 22:00 the day ends and the bill comes.
 
-**The whole game:** tutorial, then challenges or free play; from two or three rooms and 10,000 in the till to a house with up to 50 guests, staff and five stars; from then on only decoration and achievements remain.
+**The whole game:** tutorial, then challenges or free play. The start differs from house to house: a ready hotel with a few rooms, an empty plot, or a challenge house that may be full of guests or have no animal room at all; the till shows 10,000 in the one picture of a first morning. From there it goes to a big house with staff and five stars. No upper limit for guests was found: one achievement asks for 50 pets at once, and players write of 50 (57 h, Nov 2025) and "50+ animals" (46 h, Jan 2025). After that only decoration and achievements remain.
 
 ## Not for ours
 Some client figures wear revealing clothes: a thin-strapped top with a leaf print and short shorts, shoulders and legs bare (`images/025-busy-reception.jpg`, `images/075-employee-carries-rabbit-box.jpg`), and a short top that shows a strip of waist behind the door glass (`images/079-clients-pug-fish-box.jpg`); one man wears a sleeveless shirt. **Not for ours**; clean replacement: clients in clothes that cover waist, shoulders and knees. Whether they count is the owner's call.

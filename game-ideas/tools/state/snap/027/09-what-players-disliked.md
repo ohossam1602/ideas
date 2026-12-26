@@ -20,7 +20,7 @@
 | 3 | Hired staff don't take work off you | about 55 |
 | 4 | Slow animations that lock you in place | about 35 |
 | 5 | No care after the launch | about 35 mention updates |
-| 6 | Typing in bookings that are told only once | 6, but half of the press reviews |
+| 6 | Typing in bookings by hand | 6, but half of the press reviews |
 | 7 | Too few animals, breeds and things to do | about 27 |
 | 8 | Building is awkward and costs you the day | about 14 |
 | 9 | Vet, groomer and masseur | about 25 |
@@ -75,12 +75,12 @@
 - **Quotes:** "it doesn't feel like a complete product yet" (3 h, Jul 2025; 8 helpful). "There are so many ideas that could be added to this game." (68 h, Jul 2025, positive).
 - **For a new game:** plan the first year of small updates before the launch, and fix the top ten bugs in public. The posts of November 2024, 2025 and 2026 ask players to choose the game for the "Labor of Love" prize (Steam news), a prize for long care, while no patch had come since June 2023. That is a bad look.
 
-### 6. Typing in bookings that are told only once
-- **What exactly:** the caller names the pet, species, number of days, room size and services. When you hang up, the information is gone. Then you type it into the computer; one wrong letter and the pet does not appear in the list when it arrives.
-- **How often:** six reviews of 394 with text complain about it, and three more say that the computer would not take a booking. It keeps sixth place because half of the ten press reviews name it too (Games Asylum, TheXboxHub, GameGrin and both MKAU Gaming reviews).
-- **Why it hurts:** it tests memory and spelling, not hotel skill, and it is worst for children, for players with another alphabet and on a controller.
+### 6. Typing in bookings by hand
+- **What exactly:** the caller names the pet, species, number of days, room size and services. After the call you type all that into the computer; one wrong letter and the pet does not appear in the list when it arrives. On consoles the details are not shown again after the call (GameGrin and MKAU Gaming on PS5, Games Asylum and MKAU Gaming on Xbox). On PC there is a memo; whether it keeps the call is not known (`07-controls-and-interface.md`, section 3), and no player review was found that says the details are lost.
+- **How often:** six reviews of 394 with text complain about the typing, and three more say that the computer would not take a booking. It keeps sixth place because half of the ten press reviews name it too (Games Asylum, TheXboxHub, GameGrin and both MKAU Gaming reviews).
+- **Why it hurts:** it tests spelling, and on consoles memory too, not hotel skill. It is hard for children (a parent; Games Asylum), on a console's on-screen keyboard (Games Asylum) and probably for players with another alphabet (guess).
 - **Quotes:** "Watching my daughter try to find the keys to key in the names of pets all the while phone is ringing off the hook is painful" (21 h, Apr 2025). A Chinese-speaking beginner asks why two animals do not exist after he typed them in (0.5 h, Jun 2023).
-- **Cures:** no player review names paper or a photo of the screen. The magazines advise a notepad (GameGrin) or a screenshot (MKAU Gaming); a Japanese player types the names while looking at a memo and enjoys it (10 h).
+- **Cures:** one player registers a dog "from my notes" (3 h, Apr 2023; on paper or in the game is not told). The magazines advise a notepad (GameGrin) or a screenshot (MKAU Gaming); a Japanese player types the names while looking at a memo and enjoys it (10 h).
 - **For a new game:** the booking slip writes itself during the call; the player only decides: which room, which date, yes or no.
 
 ### 7. Too few animals, breeds and things to do
@@ -94,7 +94,7 @@
 - **What exactly:** the clock runs and the phone rings while you build; you can't answer in build mode or open doors there; at 22:00 the day ends even in the middle of a wall. A room only counts when it has inner ceiling tiles (a roof is not enough), and a red mark does not say what is missing. The view from above can't be turned, stairs can't be put back where they were, rooms can't be copied.
 - **How often:** about 14 reviews, among them many of the longest ones.
 - **Why:** building is where players want to take their time, but the clock, the phone and doors that stay shut keep breaking in; one calls leaving build mode just to open a door a huge waste of time.
-- **Quotes:** "the game actively punishes you for engaging with its primary mechanic" (14 h, Sep 2026). A player with 1.5 hours wished to be able to "clone" finished rooms (Jul 2023; 7 helpful).
+- **Quotes:** "Construction and decorating mode does not freeze the daily simulation clock." (14 h, Sep 2026). A player with 1.5 hours wished to be able to "clone" finished rooms (Jul 2023; 7 helpful).
 - **For a new game:** building time is free time: stop the clock, or build in the evening after closing. Say in words what a room still needs. Copy and paste a room.
 
 ### 9. Vet, groomer and masseur
@@ -110,7 +110,7 @@
 - **How often:** about 23 reviews; the usual advice is to wait for a sale.
 - **Why:** they weigh the price against a game that soon repeats itself and still has many faults; one finds it very repetitive and clunky for 17 dollars.
 - **Quote:** "17 dollars is too steep" (2 h, May 2025; 13 helpful; bought for about 5 dollars).
-- **For a new game:** a game of this size sells for 5 to 10 dollars, or it must bring more content.
+- **For a new game:** weigh price and content together. Four players would accept this game at about 5 dollars or euros (2 h, Apr 2023; 55 h, Sep 2023; 2 h, May 2025; German, 7 h, Oct 2024). That is not what such games cost: in `10-similar-games.md` the three other first-person pet games cost $14.99 to $24.99 at full price, the pixel-art Pawsome Resort for $11.99, the small 2D Puppy Park for $4.99. Our own price is a proposal (11-23).
 
 ### 11. Menus, icons and hints are unclear
 - **What exactly:** icons without words; three computers with different jobs (reception computer, laptop, tablet); the main career hides behind the words "Free Play"; nothing explains that the sandbox switches off achievements; no booking calendar, no list of free rooms per date, no sorting of door numbers; allergies only in the tablet. For one player the mouse sensitivity reset itself every day.
@@ -122,7 +122,7 @@
 - **What exactly:** many pets, clients and helpers at once bring freezes and memory use up. One player reports about 15 pictures a second with more than 50 animals and 20 people in the morning (46 h, Jan 2025); another measured 5.1 GB of video memory and lows of 35 (14 h, Sep 2026). A few report crashes to the desktop.
 - **How often:** about 16 reviews.
 - **Why:** the game asks you to grow the hotel, and growing is exactly what makes it stutter, so the most devoted builders are hit hardest.
-- **Quote:** "I've advanced my hotel so much the game simply cannot keep up" (55 h, Sep 2023).
+- **Quotes:** "I've advanced my hotel so much the game simply cannot keep up" (55 h, Sep 2023). "the game actively punishes you for engaging with its primary mechanic" (14 h, Sep 2026; meant is building, which costs pictures per second).
 - **For a new game:** decide the largest hotel first (for example 40 guests) and test that on a weak PC from day one. The best customers are the ones who build the biggest.
 
 ### 13. Challenges that feel unfair or broken
@@ -206,7 +206,7 @@
 | Oct 2024 | nothing in the game; Animal Week on Steam with a gift to WWF Poland | best month since the release: 266 players at once (SteamCharts), 19 positive and 4 negative reviews |
 | later | nothing but sales, crossover news and award posts | from 2024 on the word "abandoned" appears in reviews |
 
-No update was found that made the game clearly worse. What made it worse was silence.
+No update was found that made the game clearly worse. The silence after June 2023 probably did more harm (guess): about 17 reviews complain that nothing was fixed or added (point 5).
 
 ## The warning came early: 367 reviews of the free Prologue
 The free first part (*Pets Hotel: Prologue*, since 25 January 2023) has its own reviews: 329 positive, 38 negative. All were read as well (Steam, 2026-12-25). 206 of the 367 were written in January and February 2023, before the full game came out on 17 April. Counts are my own, rounded.
@@ -242,7 +242,7 @@ The free first part (*Pets Hotel: Prologue*, since 25 January 2023) has its own 
 | Point | Who | In short |
 |---|---|---|
 | Monotony | GameGrin, TheXboxHub, Comunidad Xbox, PS4Blog, Games Asylum | "mostly mindless busywork and generic tasks" (GameGrin, 2025); after the first hours very repetitive (Comunidad Xbox, 2024) |
-| Bookings told once, typed by hand | GameGrin, Games Asylum, TheXboxHub, MKAU Gaming | "needlessly complex" (Games Asylum, 2024) |
+| Bookings told once, typed by hand | GameGrin, Games Asylum, MKAU Gaming; TheXboxHub only the typing | "needlessly complex" (Games Asylum, 2024) |
 | Old look, blurred textures, flickering light | nearly all; only the animals are spared | "reminiscent of PlayStation 2 graphics" (PS4Blog, 2025) |
 | No personality | Games Asylum, Gaming.net, MKAU Gaming | "soulless and, more damningly, a bit pointless" (Games Asylum, 2024); "muddy brown and yellow" (Gaming.net) |
 | Controls on consoles | PS4Blog, Movies Games and Tech, Comunidad Xbox, XboxAddict | made for mouse and keyboard; the tablet opens with the cursor on the music player |

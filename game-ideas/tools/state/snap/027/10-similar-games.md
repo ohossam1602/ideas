@@ -31,7 +31,7 @@ By the same company, Games Incubator, released 23 July 2025. You take in stray d
 Games Incubator's first success, 23 March 2022, with three add-ons (Puppies and Kittens, Horse Shelter, Vet Clinic).
 - **Better:** the needs hang on a sheet at the cage, exactly what Pets Hotel players ask for ("Why not put this on the door"); the start unlocks things one by one, so the player "was constantly rewarded with new things" (GameGrin, 2022); a photo room; a real aim for every animal.
 - **Worse:** GameGrin (5 of 10) found no personality in the animals and nothing new after a few hours; one computer in the office means a lot of walking. A Pets Hotel player notes that there the breeds were only skins on one body, while here a pug is a pug.
-- **Worth learning:** opening step by step. Pets Hotel gives everything at once and runs dry after five hours.
+- **Worth learning:** opening step by step. Pets Hotel gives everything at once and, by its reviews, runs dry after 2 to 10 hours.
 
 ### 3. Pawsome Resort
 Pixel Puffs, four people, early access since 22 June 2026. You run an animal hotel in a small town, grow crops and cook the feed.
@@ -107,6 +107,6 @@ The Sims (building; Gaming.net, players), Hotel: A Resort Simulator, Supermarket
 
 ## What this table tells us
 1. No game in this group has both touch-close animals **and** a business that keeps growing. Pets Hotel comes nearest and fails in the finish.
-2. The rating falls where helpers and objects misbehave, not where the look is simple. Pawsome Resort with pixel art is rated like Pets Hotel.
+2. The rating falls where helpers and objects misbehave, not where the look is simple (guess). Pawsome Resort with pixel art is rated like Pets Hotel.
 3. A story or a character per animal exists only in the games for children (My Pet Hotel, Dog Hotel, Dog Hotel Tycoon). In the grown-up ones it is an open place.
 4. The phone games carry the higher star ratings although they are simpler: few guests, touch, own animals. Their weak point is always the same one, too: after some weeks nothing new comes.

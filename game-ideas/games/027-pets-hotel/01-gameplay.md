@@ -81,7 +81,7 @@ Rules around the needs:
 - The food of the last guest stays in the bowl for the next one, a sure way to an allergy attack (Japanese and Russian players).
 - Pens and tanks get dirty overnight, all at once; there is nothing between clean and dirty (Russian player).
 - Needs are only filled while you are in the house. Skipped hours only empty them.
-- A known fault: animals freeze and starve until you click them or look at them, mostly in big hotels (three players).
+- A known fault: animals freeze and starve until you click them or look at them, mostly in big hotels (four players).
 - Treats can be bought and given to dogs and cats (guide). What they change: not found.
 
 ### What the animals do by themselves

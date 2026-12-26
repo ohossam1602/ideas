@@ -1,6 +1,6 @@
 # Progress
 
-**Now:** 41 waiting, 0 researching, 29 checking, 31 repairing, 4 done, 0 stuck (2026-12-26 13:48)
+**Now:** 41 waiting, 0 researching, 29 checking, 31 repairing, 4 done, 0 stuck (2026-12-26 13:55)
 
 **How this run works** (after an interruption read `../START-HERE.md` and `CONTINUE-PROMPT.md` first; `START-HERE.md` wins, then `CONTINUE-PROMPT.md`, this file, `instructions.md`):
 1. Up to four people at once, each on a game of their own (`../START-HERE.md`); each has one teammate at a time, a fresh one for each step; whoever wrote or repaired a manual never checks it. Work only on the game you claimed; when it is `done` or `stuck`: push, tell the owner, then claim the next free one.
@@ -35,7 +35,7 @@
 | 024 | Slime Rancher | games/024-slime-rancher | repairing | acbd2f8df80922ef6 | 2026-12-25 | Steam 433340; finished 25.12. 10:40, 1,994 reviews read; check round 1; check 1: 15 gaps; KEPT BACK, nobody works on it yet |
 | 025 | Espresso Tycoon | games/025-espresso-tycoon | repairing | ae89dafefcf4da73d | 2026-12-25 | Steam 1543280; finished 25.12. 11:34, 1,351 reviews read; check round 1; check 1: 11 gaps; KEPT BACK, nobody works on it yet |
 | 026 | Garden Life: A Cozy Simulator | games/026-garden-life-a-cozy-simulator | checking | a41b3a158c1a21ea2 | 2026-12-25 | Steam 1915380; finished 25.12. 10:02, 1,650 reviews read; check round 1; check 1: 7 gaps; check 1: 7 gaps, all mended; next: check round 2; KEPT BACK, nobody works on it yet |
-| 027 | Pets Hotel | games/027-pets-hotel | checking | duet-027-c4 | 2026-12-26 | Steam 1714250; check 1: 12 gaps; check 1: 12 gaps, all mended; check round 2; check 2: 8 gaps (second repair); KEPT BACK, nobody works on it yet; began: second repair; check 2: 8 gaps, all mended; next: check round 3; began: check 3; check 3: 1 gap (own pet counted too high), mended with the checker's own 15 rows; next: a last look at these changes (check 4) |
+| 027 | Pets Hotel | games/027-pets-hotel | checking | duet-027-c5 | 2026-12-26 | Steam 1714250; check 1: 12 gaps; check 1: 12 gaps, all mended; check round 2; check 2: 8 gaps (second repair); KEPT BACK, nobody works on it yet; began: second repair; check 2: 8 gaps, all mended; next: check round 3; began: check 3; check 3: 1 gap (own pet counted too high), mended with the checker's own 15 rows; next: a last look at these changes (check 4); check 4: 4 gaps (mostly how-often figures), mended with the checker's own 42 rows; next: a look at these rows (check 5) |
 | 028 | Animal Shelter Simulator | games/028-animal-shelter-simulator | checking | ab3b4d2a32352e4dd | 2026-12-25 | Steam 1239320; check 1: 13 gaps; check 1: 13 gaps, 12 mended, 1 proven wrong by the repairer; next: check round 2; KEPT BACK, nobody works on it yet |
 | 029 | Zoo Simulator | games/029-zoo-simulator | checking | a836f7ce1a27f511a | 2026-12-25 | Steam 2129220; finished 25.12. 10:03, all 197 reviews read; check round 1; check 1: 9 gaps; check 1: 9 gaps, all mended; next: check round 2; KEPT BACK, nobody works on it yet |
 | 030 | ContractVille | games/030-contractville | repairing | a61f7df78ca89d7b6 | 2026-12-25 | Steam 2698780; finished 25.12. 10:44, 1,987 reviews read; check round 1; check 1: 7 gaps; KEPT BACK, nobody works on it yet |
