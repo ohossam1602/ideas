@@ -74,3 +74,7 @@ Portions as read: `p/neg-NN.txt`, `p/pos-NN.txt` (full text, only line breaks re
 - w1 wish to play together (co-op).
 - f2 also counts in positive reviews.
 - p11b widened: the reviewer says they played it on the phone before (or still do) and plays the PC version too, whatever the reason.
+
+## Put right after the third check
+- c31 also holds: settings that are forgotten at every start, the closed kitchen, pop-up windows in the way.
+- 26 single codes corrected (checks/011-3.md).

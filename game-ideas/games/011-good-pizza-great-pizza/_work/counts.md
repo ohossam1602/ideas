@@ -4,7 +4,7 @@
 
 **Base.** Negative: all 857 negative reviews Steam had on 2026-12-25 (815 with a number N1 to N815, 42 without words enough for a number, here M1 to M42). Positive: a **sample** of 1,055 of 6,149, the most helpful ones of ten equal periods (1,018 with a number P1 to P1018, 37 here M43 to M79). So the negative figures are the whole; the positive ones hold for this sample and lean to longer, liked reviews. 69 of the 857 negative reviews name no usable reason, 154 of the 1,055 positive ones only say that the game is good.
 
-**How exact.** The sums are exact, the judgement is one reader's; where a remark is half a joke or half a complaint another reader could decide differently. A cross-check by key words in about ten languages followed the reading. Read differences of a few reviews as none.
+**How exact.** The sums are exact, the judgement is one reader's; where a remark is half a joke or half a complaint another reader could decide differently. A cross-check by key words in about ten languages followed the reading. Read differences of a few reviews as none. After the third check 26 codes were put right (11 for menus, 13 for "played it on the phone before", 2 for helpers) and the jokes about orders are no longer added to the praise of 08-5.
 
 ## Complaints by number (points of file 09)
 
@@ -23,7 +23,7 @@
 | 11 | 11 | Waiting for real hours, end dates | 59 | 7% | 25 |
 | 12 | 7 | Sold as cosy, felt as stress | 55 | 6% | 16 |
 | 13 | 10 | Achievements | 55 | 6% | 21 |
-| 14 | 19 | Small walls in the menus | 30 | 4% | 10 |
+| 14 | 19 | Small walls in the menus | 41 | 5% | 10 |
 | 15 | 18 | The hand does not land where it aims | 29 | 3% | 24 |
 | 16 | 20 | A studio that seems not to listen | 27 | 3% | 2 |
 | 17 | 21 | Stuck, or too hard to go on | 21 | 2% | 1 |
@@ -36,14 +36,14 @@
 
 | Rank | Point | Name | positive of 1,055 | share | negative of 857 |
 |---|---|---|---|---|---|
-| 1 | 5 | The order is a riddle, and a joke | 211 | 20% | 15 |
-| 2 | 1 | It calms you down | 209 | 20% | 17 |
-| 3 | 2 | The look | 209 | 20% | 58 |
-| 4 | 3 | People and story | 177 | 17% | 18 |
-| 5 | 7 | Just one more day | 149 | 14% | 5 |
+| 1 | 1 | It calms you down | 209 | 20% | 17 |
+| 2 | 2 | The look | 209 | 20% | 58 |
+| 3 | 3 | People and story | 177 | 17% | 18 |
+| 4 | 7 | Just one more day | 149 | 14% | 5 |
+| 5 | 5 | The order is a riddle, and a joke | 137 | 13% | 15 |
 | 6 | 10 | New things for years | 104 | 10% | 2 |
 | 7 | 9 | A room of your own | 72 | 7% | 4 |
-| 8 | 8 | Growing, helpers | 64 | 6% | 3 |
+| 8 | 8 | Growing, helpers | 62 | 6% | 3 |
 | 9 | 16 | Understood in a minute | 62 | 6% | 1 |
 | 10 | 6 | The slap, the brush, the cut | 53 | 5% | 14 |
 | 11 | 15 | It makes you hungry | 47 | 4% | 3 |
@@ -154,7 +154,7 @@
 
 - **Negative 74:** N2, N5, N9, N13, N15, N16, N17, N20, N25, N27, N32, N34, N35, N38, N39, N48, N49, N61, N70, N73, N79, N90, N102, N110, N112, N114, N120, N124, N125, N127, N131, N150, N160, N174, N181, N191, N198, N199, N200, N269, N286, N300, N307, N319, N334, N390, N395, N405, N409, N446, N452, N465, N475, N487, N524, N553, N563, N573, N579, N582, N583, N600, N643, N680, N681, N685, N722, N725, N742, N767, N772, N776, N790, N798
 - **Positive 47:** P3, P6, P7, P12, P27, P48, P59, P65, P67, P116, P138, P155, P157, P161, P170, P171, P212, P231, P244, P249, P252, P267, P276, P312, P358, P391, P420, P427, P460, P465, P479, P489, P510, P525, P544, P550, P558, P560, P571, P591, P617, P842, P854, P917, P949, P997, P1007
-- of these, too dear (without naming the free phone game): negative 45 (N2, N5, N9, N15, N16, N25, N27, N32, N34, N35, N38, N39, N48, N61, N70, N79, N90, N102, N112, N114, N120, N124, N125, N131, N150, N181, N199, N200, N269, N286, N334, N390, N395, N446, N452, N465, N524, N553, N573, N579, N680, N681, N685, N772, N790); positive 38 (P3, P7, P12, P48, P59, P65, P67, P116, P138, P155, P157, P161, P170, P212, P231, P244, P249, P267, P276, P312, P358, P391, P420, P427, P460, P465, P479, P510, P525, P544, P558, P560, P571, P591, P617, P842, P854, P917)
+- of these, too dear: negative 45 (N2, N5, N9, N15, N16, N25, N27, N32, N34, N35, N38, N39, N48, N61, N70, N79, N90, N102, N112, N114, N120, N124, N125, N131, N150, N181, N199, N200, N269, N286, N334, N390, N395, N446, N452, N465, N524, N553, N573, N579, N680, N681, N685, N772, N790); positive 38 (P3, P7, P12, P48, P59, P65, P67, P116, P138, P155, P157, P161, P170, P212, P231, P244, P249, P267, P276, P312, P358, P391, P420, P427, P460, P465, P479, P510, P525, P544, P558, P560, P571, P591, P617, P842, P854, P917)
 - of these, too little, too simple: negative 37 (N5, N13, N17, N20, N25, N27, N32, N34, N49, N73, N90, N110, N127, N160, N174, N181, N191, N198, N300, N307, N319, N405, N409, N446, N475, N487, N563, N582, N583, N600, N643, N722, N725, N742, N767, N776, N798); positive 11 (P6, P27, P48, P171, P252, P489, P525, P550, P949, P997, P1007)
 
 ### 09-18 The hand does not land where it aims
@@ -164,7 +164,7 @@
 
 ### 09-19 Small walls in the menus
 
-- **Negative 30:** N96, N110, N128, N135, N199, N223, N265, N365, N412, N413, N513, N516, N532, N540, N549, N552, N584, N590, N637, N659, N667, N671, N675, N679, N700, N706, N709, N722, N731, N806
+- **Negative 41:** N25, N82, N96, N110, N128, N135, N199, N223, N265, N365, N412, N413, N465, N513, N516, N529, N532, N537, N540, N549, N552, N584, N590, N620, N637, N655, N659, N667, N671, N675, N679, N684, N700, N702, N706, N709, N722, N731, N754, N769, N806
 - **Positive 10:** P39, P170, P235, P738, P847, P982, P988, P993, P1002, P1012
 
 ### 09-20 A studio that seems not to listen
@@ -213,10 +213,9 @@
 
 ### 08-5 The order is a riddle, and a joke
 
-- **Positive 211:** P6, P7, P8, P9, P12, P16, P23, P24, P31, P34, P35, P40, P44, P47, P53, P54, P56, P61, P63, P64, P65, P66, P67, P74, P76, P81, P83, P84, P85, P87, P90, P92, P93, P96, P98, P99, P103, P122, P135, P137, P142, P147, P148, P163, P169, P171, P173, P179, P185, P191, P201, P210, P212, P218, P226, P230, P232, P233, P247, P248, P250, P267, P270, P271, P272, P274, P287, P289, P297, P299, P302, P306, P308, P312, P313, P323, P324, P327, P334, P341, P343, P344, P345, P356, P357, P361, P367, P373, P377, P381, P394, P402, P408, P409, P424, P427, P440, P441, P444, P445, P448, P450, P453, P466, P469, P470, P471, P475, P477, P492, P493, P496, P501, P502, P507, P517, P521, P526, P530, P538, P540, P544, P551, P554, P557, P563, P575, P580, P581, P582, P583, P592, P593, P597, P610, P612, P618, P634, P641, P646, P648, P650, P657, P658, P661, P665, P669, P679, P682, P696, P701, P703, P710, P711, P716, P717, P721, P722, P724, P729, P740, P741, P744, P749, P751, P755, P765, P768, P774, P789, P792, P794, P796, P797, P798, P801, P804, P817, P818, P821, P830, P831, P841, P844, P847, P868, P869, P875, P887, P888, P894, P899, P915, P918, P925, P927, P940, P947, P953, P962, P964, P967, P970, P975, P983, P990, P994, P999, P1001, M44, M46
+- **Positive 137:** P6, P7, P8, P9, P12, P16, P23, P24, P34, P47, P53, P54, P56, P61, P63, P65, P67, P74, P76, P83, P85, P90, P96, P103, P122, P135, P137, P147, P148, P163, P169, P171, P173, P179, P185, P191, P201, P210, P212, P218, P226, P230, P232, P247, P248, P250, P267, P270, P271, P272, P274, P299, P302, P306, P312, P323, P327, P334, P341, P343, P345, P356, P402, P409, P424, P427, P441, P444, P448, P450, P453, P466, P470, P475, P477, P492, P501, P502, P517, P526, P530, P544, P557, P563, P575, P580, P581, P582, P583, P592, P593, P597, P610, P612, P618, P634, P646, P648, P650, P657, P669, P682, P696, P703, P710, P717, P721, P724, P729, P740, P741, P749, P765, P768, P789, P794, P796, P797, P798, P801, P804, P817, P818, P830, P841, P847, P888, P894, P899, P918, P927, P940, P964, P970, P990, P999, P1001
 - **Negative 15:** N13, N25, N32, N88, N128, N178, N206, N385, N517, N520, N534, N544, N606, N647, N768
-- says so: positive 137 (P6, P7, P8, P9, P12, P16, P23, P24, P34, P47, P53, P54, P56, P61, P63, P65, P67, P74, P76, P83, P85, P90, P96, P103, P122, P135, P137, P147, P148, P163, P169, P171, P173, P179, P185, P191, P201, P210, P212, P218, P226, P230, P232, P247, P248, P250, P267, P270, P271, P272, P274, P299, P302, P306, P312, P323, P327, P334, P341, P343, P345, P356, P402, P409, P424, P427, P441, P444, P448, P450, P453, P466, P470, P475, P477, P492, P501, P502, P517, P526, P530, P544, P557, P563, P575, P580, P581, P582, P583, P592, P593, P597, P610, P612, P618, P634, P646, P648, P650, P657, P669, P682, P696, P703, P710, P717, P721, P724, P729, P740, P741, P749, P765, P768, P789, P794, P796, P797, P798, P801, P804, P817, P818, P830, P841, P847, P888, P894, P899, P918, P927, P940, P964, P970, P990, P999, P1001); negative 15 (N13, N25, N32, N88, N128, N178, N206, N385, N517, N520, N534, N544, N606, N647, N768)
-- is itself only a joke about a guest or an order: positive 75 (P31, P34, P35, P40, P44, P64, P66, P81, P84, P87, P92, P93, P98, P99, P142, P233, P287, P289, P297, P308, P313, P324, P344, P357, P361, P367, P373, P377, P381, P394, P408, P440, P445, P469, P471, P493, P496, P507, P521, P538, P540, P551, P554, P641, P658, P661, P665, P679, P701, P711, P716, P722, P744, P751, P755, P774, P792, P821, P831, P844, P868, P869, P875, P887, P915, P925, P947, P953, P962, P967, P975, P983, P994, M44, M46); negative 0 (none)
+- beside it, not counted as praise: only a joke or a groan about a guest or an order: positive 75 (P31, P34, P35, P40, P44, P64, P66, P81, P84, P87, P92, P93, P98, P99, P142, P233, P287, P289, P297, P308, P313, P324, P344, P357, P361, P367, P373, P377, P381, P394, P408, P440, P445, P469, P471, P493, P496, P507, P521, P538, P540, P551, P554, P641, P658, P661, P665, P679, P701, P711, P716, P722, P744, P751, P755, P774, P792, P821, P831, P844, P868, P869, P875, P887, P915, P925, P947, P953, P962, P967, P975, P983, P994, M44, M46); negative 0 (none)
 
 ### 08-6 The slap, the brush, the cut
 
@@ -232,7 +231,7 @@
 
 ### 08-8 Growing, helpers
 
-- **Positive 64:** P22, P34, P36, P67, P76, P122, P145, P163, P169, P185, P192, P196, P226, P234, P252, P267, P270, P306, P312, P315, P321, P337, P358, P366, P406, P423, P434, P437, P456, P460, P466, P491, P506, P522, P533, P543, P625, P636, P638, P650, P681, P686, P712, P749, P761, P765, P773, P785, P797, P799, P808, P826, P838, P847, P853, P888, P908, P927, P945, P971, P975, P985, P987, P1008
+- **Positive 62:** P22, P34, P36, P67, P76, P122, P145, P163, P169, P185, P192, P196, P226, P234, P252, P267, P270, P306, P312, P315, P321, P337, P358, P366, P406, P423, P437, P456, P460, P466, P491, P506, P522, P543, P625, P636, P638, P650, P681, P686, P712, P749, P761, P765, P773, P785, P797, P799, P808, P826, P838, P847, P853, P888, P908, P927, P945, P971, P975, P985, P987, P1008
 - **Negative 3:** N13, N91, N102
 
 ### 08-9 A room of your own
@@ -249,7 +248,7 @@
 
 - **Positive 28:** P9, P59, P135, P170, P192, P261, P268, P325, P358, P455, P460, P483, P490, P508, P579, P582, P585, P666, P703, P728, P737, P813, P859, P905, P922, P959, P999, P1009
 - **Negative 3:** N6, N27, N512
-- beside it: played it on the phone first (or still does): positive 101 (P1, P5, P9, P22, P33, P43, P52, P53, P68, P90, P103, P117, P141, P148, P164, P167, P168, P170, P181, P216, P226, P234, P261, P268, P283, P321, P329, P341, P346, P349, P411, P422, P425, P427, P434, P464, P466, P470, P476, P477, P504, P517, P527, P530, P556, P557, P559, P564, P565, P575, P590, P596, P598, P599, P603, P626, P630, P634, P635, P651, P662, P666, P681, P715, P732, P746, P752, P758, P760, P761, P762, P768, P770, P777, P783, P787, P812, P814, P820, P848, P849, P854, P863, P871, P873, P896, P906, P910, P911, P922, P926, P931, P938, P950, P952, P955, P995, P998, P1001, P1010, P1011); negative 0 (none)
+- beside it: played it on the phone first (or still does): positive 114 (P1, P5, P9, P22, P33, P43, P52, P53, P68, P90, P103, P117, P141, P148, P164, P167, P168, P170, P181, P216, P226, P234, P261, P268, P283, P321, P329, P341, P346, P349, P411, P421, P422, P425, P427, P434, P447, P464, P466, P470, P476, P477, P504, P517, P527, P530, P556, P557, P559, P560, P564, P565, P573, P575, P590, P596, P598, P599, P603, P605, P626, P627, P630, P634, P635, P651, P662, P666, P681, P702, P715, P732, P737, P746, P752, P758, P760, P761, P762, P768, P770, P777, P783, P787, P812, P814, P820, P848, P849, P854, P857, P862, P863, P871, P873, P896, P906, P910, P911, P922, P926, P931, P938, P950, P952, P955, P971, P995, P998, P1000, P1001, P1010, P1011, P1015); negative 0 (none)
 - beside it: handles better on PC than on the phone: positive 30 (P6, P52, P90, P104, P162, P205, P255, P259, P264, P272, P312, P318, P443, P463, P592, P595, P627, P634, P680, P681, P702, P709, P737, P760, P823, P870, P873, P895, P922, P945); negative 1 (N39)
 
 ### 08-12 This is my job

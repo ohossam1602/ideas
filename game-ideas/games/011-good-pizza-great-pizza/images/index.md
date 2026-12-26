@@ -1,6 +1,6 @@
 # Pictures
 
-For study only: never use these in a game, a shop page or anything public.
+For study only: never use these in a game, a shop page or anything public. The jackal-headed figure on the counter in 053, 054, 056, 063 to 068, 070 to 072 and 076 (darkened in 069, 084 and 087) is an old god: not for ours; clean: a figure of a pizza chef.
 
 | File | Kind | What it shows | What an artist or designer can learn | Source |
 |---|---|---|---|---|

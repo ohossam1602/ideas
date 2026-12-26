@@ -171,6 +171,6 @@ Steam's "more like this" page gave no links. The App Store and steamcommunity.co
 ## 11. Limits of this manual
 - The game itself was not played and no video was watched; movement and sound are taken from texts.
 - The shared web search budget was used up early in the research (about 01:17 on 2026-12-25). Later pages were reached by their addresses only; the limit was not worked around. (The later repair used four searches.)
-- All 1,912 collected reviews were read in full a second time on 26 December 2026 and given codes; the counts in files 08 and 09 come from these codes by script (`_work/counts.md`, codes in `_work/tmp/r2/`). They replace the keyword counts and estimates of the first research. The sums are exact, the judgement is one reader's.
+- All 1,912 collected reviews were read in full a second time on 26 December 2026 and given codes; the counts in files 08 and 09 come from these codes by script (`_work/counts.md`, codes in `_work/tmp/r2/`). They replace the keyword counts and estimates of the first research. The sums are exact, the judgement is one reader's. In the third check a second reader read 593 of the reviews against their codes: for the large points hardly any code was wrong or missing; small points are lower limits (`checks/011-3.md`).
 - The negative reviews are all there were on 25 December 2026; the positive ones are a sample of 1,055 of 6,149, the most helpful of ten equal periods.
 - The repair of 26 December 2026 used only pages saved on 25 December; what could not be checked online is listed in `checks/011-2.md`.

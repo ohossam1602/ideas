@@ -6,20 +6,20 @@
 
 | Rank | Point | Positive of 1,055 | Negative of 857 |
 |---|---|---|---|
-| 1 | 5 The order is a riddle, and a joke | 211 (20%) | 15 |
-| 2 | 1 It calms you down | 209 (20%) | 17 |
-| 2 | 2 The look | 209 (20%) | 58 |
-| 4 | 3 People and story | 177 (17%) | 18 |
-| 5 | 7 Just one more day | 149 (14%) | 5 |
+| 1 | 1 It calms you down | 209 (20%) | 17 |
+| 1 | 2 The look | 209 (20%) | 58 |
+| 3 | 3 People and story | 177 (17%) | 18 |
+| 4 | 7 Just one more day | 149 (14%) | 5 |
+| 5 | 5 The order is a riddle, and a joke | 137 (13%); 74 more only joke or groan about an order | 15 |
 | 6 | 10 New things for years | 104 (10%) | 2 |
 | 7 | 9 A room of your own | 72 (7%) | 4 |
-| 8 | 8 Growing, helpers | 64 (6%) | 3 |
-| 9 | 16 Understood in a minute | 62 (6%) | 1 |
+| 8 | 8 Growing, helpers | 62 (6%) | 3 |
+| 8 | 16 Understood in a minute | 62 (6%) | 1 |
 | 10 | 6 Handwork, sound and music | 53 (5%) | 14 |
 | 11 | 15 hunger 47, 12 my job 39, 14 childhood 35, 17 worth its money 35, 4 feeding the poor 32 | 3 to 4% each | 3, 2, 3, 0, 1 |
 | 16 | 11 bought once 28, 18 the studio 27, 19 challenge 21, 13 everybody is there 16 | 2 to 3% each | 3, 1, 0, 1 |
 
-The first three are equal within the error of any such count: riddles, calm and the look carry the game together.
+Calm and the look lead, the people follow. The orders are spoken of just as often (211 of 1,055), but 74 of these reviews only joke or groan about a guest, and many sound as angry as amused. So point 5 is ranked by its 137 reviews of real praise.
 
 ### 1. It calms you down
 - **What:** wash, spread, lay, bake, cut: small movements in a fixed order, soft colours, nobody dies, a mistake costs a few dollars.
@@ -52,7 +52,7 @@ The first three are equal within the error of any such count: riddles, calm and 
 
 ### 5. The order is a riddle, and a joke
 - **What:** puns, rhymes, sums, hints; you must think what the person means.
-- **How often:** 211 of 1,055 positive reviews (20%): 137 praise the humour or the puzzling, 75 are themselves nothing but a joke about a guest or an order (one does both). The most frequent praise, side by side with calm and look.
+- **How often:** 137 of 1,055 positive reviews (13%) praise the humour or the puzzling. 74 more consist only of a joke or a groan about a guest or an order: no praise, but a sign of how much the orders occupy people. Together that is 211 (20%), as many as praise the calm or the look.
 - **Why:** it turns the dullest part of such games, reading an order, into the best one. Solving it alone feels clever. And it gives people a story to tell: many write their review as such a joke.
 - **Voices:** "Why does nobody in this God-forsaken town know how to order a damn pizza?" (P711, 150 helpful). "it's also satisfying to myself when I can guess them correctly without one!", meaning a guide (P582). "I would have my legs broken if I walked into a real pizzeria and described my order like these people do" (P915, 37 helpful, translated from Russian).
 - **Careful:** 138 negative reviews are angry at the same orders (file 09, point 6).
@@ -74,7 +74,7 @@ The first three are equal within the error of any such count: riddles, calm and 
 
 ### 8. Growing from bare hands to a kitchen that works by itself
 - **What:** from 18 clicks to one, from 3 pizzas a day to more than 10.
-- **How often:** 64 of 1,055 positive reviews (6%).
+- **How often:** 62 of 1,055 positive reviews (6%).
 - **Why:** the player has felt the old labour in the fingers, so relief is real.
 - **Voices:** "it makes it way more satisfying when you actually do get the upgrades" (P681). "Automatic sauce, cheese, toppings and cutting help a great deal" (P847, translated from Japanese).
 - **For a new game:** the best idea of the whole economy; only the pace is wrong (file 09, point 3).
@@ -96,10 +96,10 @@ The first three are equal within the error of any such count: riddles, calm and 
 
 ### 11. Bought once, no adverts
 - **What:** on PC nothing interrupts the work; on phones adverts are a choice.
-- **How often:** 28 of 1,055 positive reviews (3%) name it. Around it stands a larger group: 101 had played it on the phone before (some still do), 30 find that it handles better on PC (big screen, keys), and 17 find the PC the faster or fairer version (file 09, point 2, tells the other side).
+- **How often:** 28 of 1,055 positive reviews (3%) name it. Around it stands a larger group: at least 114 had played it on the phone or tablet before (some still do), 30 find that it handles better on PC (big screen, keys), and 17 find the PC the faster or fairer version (file 09, point 2, tells the other side).
 - **Why:** many knew the phone game and wanted to own it, to play it on a big screen, or to thank the studio.
 - **Voices:** "Finally NO micro-transactions, just a pure unadulterated game." (P59, 34 helpful, 2019). A phone player of 2022 finds it good that adverts only come when you ask for gems (App Store).
-- **Careful:** this praise has grown old. Paid packs and the Pizza Pass have turned it round: 218 negative reviews now complain of selling inside a paid game, 193 of them written since 2024 (file 09, point 1), though single players complained of paid items before (N36, 2021).
+- **Careful:** this praise has grown old. Paid packs and the Pizza Pass have turned it round: 218 negative reviews now complain of selling inside a paid game, 193 of them written since 2024 (file 09, point 1), though single players complained of paid items before (N36, 2021). **For a new game:** this praise lasts only as long as it stays true, so whoever promises that nothing is for sale inside must keep it with every update (file 11, improvement 11).
 
 ### 12. This is my job
 - **What:** the strange wishes of guests are true to life.
@@ -130,12 +130,11 @@ The first three are equal within the error of any such count: riddles, calm and 
 - **For a new game:** food needs warm yellow and red, steam and a brown edge. If testers do not get hungry, the drawing is not ready.
 
 ### 16. Understood in a minute
-*(Points 16 to 19 were added after the count of 26 December 2026.)*
 - **What:** one button, one guest, one pizza; what to do next is always clear.
 - **How often:** 62 of 1,055 positive reviews (6%).
 - **Why:** everybody knows how a pizza is made, so the working order needs no explaining; the hard part is the talk, not the handling (guess).
 - **Voices:** "addictive yet simple cooking simulator" (P192, 33 helpful). "Simple and intuitive handling" (P27, 113 helpful, translated from Korean).
-- **Careful:** for 37 negative reviews it stays too simple (file 09, point 17).
+- **Careful:** 37 negative reviews find too little in it or find it too simple (file 09, point 17).
 - **For a new game:** a dish everybody has eaten, made in the order everybody expects; depth comes later and by choice.
 
 ### 17. Worth its money
@@ -163,7 +162,7 @@ The first three are equal within the error of any such count: riddles, calm and 
 | Paper | Point | Words |
 |---|---|---|
 | Nintendo Insider, Switch, 8 of 10 | mix of shop and riddle, wish to do better; controls easy | "achieving greater success is just a day away" |
-| Gaming Cypher, Switch, 9 of 10 | written by a former assistant manager of a pizzeria; no adverts, small children can play | "this game is strangely relaxing" |
+| Gaming Cypher, Switch, 9 of 10 | written by a former assistant manager of a pizzeria; "really cute" graphics; no adverts, small children can play | "this game is strangely relaxing" |
 | LadiesGamers, Switch, "I Like it a Lot!" | poor guests who come back with thanks; one-more-day pull; controls that "quickly become routine" | helpers are "expensive but oh so worth it" |
 | Confreaks & Geeks, Switch | urgency (falling money, falling mood) balanced with frequent small rewards; clean screens; the sauce helper is "a lifesaver" | big orders are "similar to completing minor puzzles in RPGs" |
 | Everything Action, Switch preview | puns, "simple and addictive" | "first challenge ... is understanding what the customers are actually requesting" |
@@ -171,4 +170,4 @@ The first three are equal within the error of any such count: riddles, calm and 
 | TheGamer | realism of guests | "surprisingly quite realistic" |
 | Game Rant | calm | "perfect game to play to relax and unwind" |
 
-Press and players agree on the calm, the riddles and the look. Two papers also name what players value later: LadiesGamers the poor guests who come back and the helpers, Confreaks & Geeks the helper for the sauce. On the greatest complaint of the PC players, the selling, the first five papers of the table could say nothing: they tested the Switch version, which has neither events nor purchases.
+Press and players agree on the calm, the riddles and the look. Two papers also name what players value later: LadiesGamers the poor guests who come back and the helpers, Confreaks & Geeks the helper for the sauce. On one of the two greatest complaints of the PC players, the selling, the first five papers of the table could say nothing: they tested the Switch version, which has neither events nor purchases.

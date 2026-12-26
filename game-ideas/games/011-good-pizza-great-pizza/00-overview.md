@@ -52,9 +52,9 @@ The two download figures (250 and 300 million) come from the studio itself and d
 
 The years add up to 7,155 reviews (Steam's monthly review graph), a little more than the 7,006 that Steam's review interface counts; Steam does not say why the two differ.
 
-The mood falls after 1.0. The likeliest reason is the selling inside the paid game: 3 of the 43 negative reviews of 2022 complain of it, 20 of 180 in 2023, 73 of 221 in 2024, 72 of 208 in 2025 and 48 of 146 in 2026 (own reading of all negative reviews, `_work/counts.md`). The paid Pizza Pass came to Steam in March 2023, but paid packs and their critics are older (N36, March 2021), so that one caused the other stays a guess.
+The mood falls after 1.0. The likeliest reason is the selling inside the paid game: 3 of the 43 negative reviews of 2022 complain of it, but about a third of them every year since 2024 (file 09, point 1). The paid Pizza Pass came to Steam in March 2023, but paid packs and their critics are older (N36, March 2021), so that one caused the other stays a guess.
 
-The weakest months with more than 50 reviews: August 2026 (76.5% of only 51), October 2026 (76.8% of 82), April 2026 (77.4% of 84), January to April 2025 (78 to 82%; two hundred new achievements added and taken away again), March 2023 (79% of 81; first paid pass) and July and August 2025 (79% each; no single cause seen). What the bad reviews of these months name stands in file 09, section Updates that made it worse.
+The weakest months with more than 50 reviews: August 2026 (76.5% of only 51), October 2026 (76.8% of 82), April 2026 (77.4% of 84), January to April 2025 (78 to 82%; two hundred new achievements added and taken away again), March 2023 (79% of 81; first paid pass), July and August 2025 (79% each; no single cause seen), December 2026 (80% of 59, up to the 25th) and May 2024 (80% of 125; second season of the paid pass). What the bad reviews of these months name stands in file 09, section Updates that made it worse.
 
 ## Scores
 

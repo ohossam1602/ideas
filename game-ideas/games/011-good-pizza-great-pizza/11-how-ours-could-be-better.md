@@ -289,7 +289,7 @@ All values are targets; the sums work out if nothing is wasted and leave a littl
 - **Keys:** 1 to 9 for ingredients, space for finishing, Z for undo, all of them changeable and kept through updates (N778 lost his).
 - **Controller and Steam Deck** from the first day: the stick moves a hand that pulls gently towards the dish. The Switch version of GPGP was called "too clumsy" (Gaming Route); so this needs its own month of work.
 - **Proper window, second screen, no mouse trap. Decide this first of all.** The makers of GPGP wrote in January 2025 that a window mode had "proven unfeasible due to the game's core layering structure", more than six years after the first PC version, and players still ask for it (N777). So the first prototype already runs in a window of any size, at 16:9, 21:9 and on the Steam Deck. Many play it beside a series or a podcast, so the game must be fine in half a screen.
-- **Free demo** of the first day. The angriest reviews come from people who played for less than half an hour (09, section Why people stopped playing); a demo would have spared them the purchase.
+- **Free demo** of the first day. 141 of the 857 negative reviews were written within the first half hour (09, section Why people stopped playing); a demo would have spared these people the purchase.
 
 ## Fresh ideas
 None of the eleven games in file 10 has one of these, as far as their store pages and the texts I read show.

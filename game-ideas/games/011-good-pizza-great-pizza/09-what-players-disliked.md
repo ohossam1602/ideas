@@ -1,6 +1,6 @@
 # Good Pizza, Great Pizza: What players disliked
 
-**Basis:** all 857 negative reviews that Steam had on 25 December 2026 (2018 to 2026, about 15 languages), every one read in full; 69 of them name no usable reason. Each review was given codes for the complaints it holds and the codes were counted, so the figures below are exact counts of one reader's judgement and no longer estimates; one review can count at several points. "In positive reviews" means the sample of 1,055 (of 6,149) collected positive ones, read the same way. The review numbers behind each figure stand in `_work/counts.md`. "333 helpful" = 333 people marked the review as helpful. The press has its own section. Median playing time of those who wrote a negative review: 4.3 hours when writing, 6.6 hours in all; of those who wrote a positive one: 7.7 and 18.5 hours.
+**Basis:** all 857 negative reviews that Steam had on 25 December 2026 (2018 to 2026, about 15 languages), every one read in full; 69 of them name no usable reason. Each review was given codes for the complaints it holds and the codes were counted, so the figures below are exact counts of one reader's judgement and no longer estimates; one review can count at several points. "In positive reviews" means the sample of 1,055 (of 6,149) collected positive ones, read the same way. The review numbers behind each figure stand in `_work/counts.md`. "333 helpful" = 333 people marked the review as helpful. The press has its own section. Median playing time of those who wrote a negative review: 4.3 hours when writing, 6.7 hours in all; of those who wrote a positive one: 7.7 and 18.7 hours.
 
 **The numbers of the points are names, not ranks.** They stayed as they were, so that other files can point to them; points 17 to 21 were added after the count. By number of negative reviews the order is:
 
@@ -18,7 +18,7 @@
 | 10 | 9 Progress gone, one save | 71 (8%) | 29 |
 | 11 | 11 Waiting for real hours, end dates | 59 (7%) | 25 |
 | 12 | 7 stress, 10 achievements | 55 each (6%) | 16, 21 |
-| 14 | 19 menus 30, 18 aiming 29, 20 the studio 27, 21 stuck 21 | 2 to 4% each | 10, 24, 2, 1 |
+| 14 | 19 menus 41, 18 aiming 29, 20 the studio 27, 21 stuck 21 | 2 to 5% each | 10, 24, 2, 1 |
 | 18 | 15 translation 13, 16 no help 7, 12 chapter 5 6, 14 nothing matters 2 | under 2% each | 12, 2, 9, 4 |
 
 Points 1, 2 and 13 are three sides of one disappointment (a free phone game, sold on the PC, that goes on selling): 393 of the 857 (46%) name at least one of them. Point 3 is as large as the first two and comes later, after some hours of play.
@@ -50,7 +50,7 @@ Points 1, 2 and 13 are three sides of one disappointment (a free phone game, sol
 
 ### 3. Money comes too slowly
 - **What:** 5 to 70 dollars a day in chapter 1, about 30 in chapters 1 and 2; one helper 500; a topping 20 to 125 where the price is known (file 02); repairs in between.
-- **How often:** 220 of 857 negative reviews (26%), 88 positive ones: with point 1 the most frequent complaint. It is the first one between 3 and 13 hours of play (113 of the 305 reviews written then). 12 of the negative ones name break-ins and repairs as well.
+- **How often:** 220 of 857 negative reviews (26%), 88 positive ones: with point 1 the most frequent complaint. It is the first one between 3 and 13 hours of play (113 of the 305 reviews written then). 11 of the negative ones name break-ins and repairs as well.
 - **Reason:** the thing people want most (relief) is the most expensive; the story asks for toppings at the same time, and these bring more work. More work hardly pays: by a player's price table a plain cheese pizza leaves 3.80 and a supreme with 108 topping clicks 4.70 (file 03, section 2).
 - **Voices:** "500 dollars per upgrade, when you make 30 a day" (N107). "Expect to grind 30 minutes IRL for a single wallpaper." (N667). "You barely make anything at the end of the day. $250-$500 for mostly basic upgrades when I make $15 each shift" (P984, 25 helpful).
 - **For a new game:** first relief in the first hour; every evening one purchase possible.
@@ -65,17 +65,17 @@ Points 1, 2 and 13 are three sides of one disappointment (a free phone game, sol
 
 ### 5. Every day is the same day
 - **What:** same strip, same hand movements, same lines; new toppings change only the picture.
-- **How often:** 118 of 857 negative reviews (14%), 87 positive ones. 12 of the negative ones name the repeated lines of the guests or the thin story.
+- **How often:** 118 of 857 negative reviews (14%), 87 positive ones. Repeated lines of the guests or a thin story are named by 12 negative reviews in all, but only by three of these 118 (N20, N188, N695).
 - **Reason:** toppings differ in name, not in handling. All go in the same 18 places.
 - **Voices:** "I made a pepperoni pizza on the first day, I make it on the tenth." (N177, 148 helpful, translated from Russian, shortened). "doing the same thing over and over without much payoff" (N462, 40 helpful).
 - **For a new game:** each new ingredient brings its own small movement (tear, grate, drizzle, slice), so that growth is felt in the hand.
 
 ### 6. Orders that cannot be known, refunds that are not explained
 - **What:** puns, categories nobody expects (eggplant is a fruit, anchovy is meat), contradictions between guests; then the whole money back.
-- **How often:** 138 of 857 negative reviews (16%), 72 positive ones. The same riddles are the most frequent praise (file 08, point 5), so the idea is right and the punishment is wrong.
+- **How often:** 138 of 857 negative reviews (16%), 72 positive ones. 137 positive reviews praise the same riddles (file 08, point 5), about as many as complain here, so the idea is right and the punishment is wrong.
 - **Reason:** the punishment is full and the reason stays vague. Asking costs mood. One order cannot be solved by asking at all: red and green fruits only, which also wants pesto and never says so, not even after "What?" (TV Tropes).
 - **Voices:** "Sometimes a customer does not even tell you what went wrong, so you can't learn." (N506). "it feels more like guessing than actually trying to meet their needs" (N462, 40 helpful). "as an autistic person I get overwhelmed with the amount of assuming I have to make. I wish there was an option to switch to clear instructions" (P698, 171 helpful).
-- **Studio:** answered N608 in July 2025 (in Turkish): press "What?"; if that does not help, send a picture of the order and the pizza through "Help/Support" in the settings.
+- **Studio:** answered N608, a review of July 2025 (in Turkish; the day of the answer is not shown): press "What?"; if that does not help, send a picture of the order and the pizza through "Help/Support" in the settings.
 - **For a new game:** a riddle may be hard, but the answer must be learnable, and the judgement must say what was wrong.
 
 ### 7. Sold as cosy, felt as stress
@@ -116,7 +116,7 @@ Points 1, 2 and 13 are three sides of one disappointment (a free phone game, sol
 - **How often:** 55 of 857 negative reviews (6%), 21 positive ones; 26 of the 55 fall in 2025.
 - **Reason:** achievements are the last goal of the most loyal players; the rework took back what they had earned, and the 200 new ones asked for years of play (500 days of logging in, N456).
 - **Voices:** "The developers introduced changes that axed alot of the original achievements. Things I had previously accomplished no longer counted." (N610, 62 helpful).
-- **Studio, and whether it held:** declared mended in December 2019 (answer to P112), on 23 April 2020 ("no problems unlocking any of the achievements now.(Finally!)") and on 22 December 2023 (two repaired, the rest explained). Reports that they do not unlock are newer than all of these: N631 (August 2025), N779 and N789 (October 2026). Staff remedy of 2025 and 2026: open the settings and press the button for the keys, which also sends the achievements to Steam (Steam discussions). The quick step back of January 2025 won some of the angry ones over (N456, N483).
+- **Studio, and whether it held:** declared mended in an answer to P112 (review of December 2019; the day of the answer is not shown), on 23 April 2020 ("no problems unlocking any of the achievements now.(Finally!)") and on 22 December 2023 (two repaired, the rest explained). Reports that they do not unlock are newer than all of these: N631 (August 2025), N779 and N789 (October 2026). Staff remedy of 2025 and 2026: open the settings and press the button for the keys, which also sends the achievements to Steam (Steam discussions). The quick step back of January 2025 won some of the angry ones over (N456, N483).
 - **Effect:** January to April 2025 fell to 78 to 82% positive (Steam).
 - **For a new game:** never touch an achievement that somebody has earned.
 
@@ -166,7 +166,6 @@ Points 1, 2 and 13 are three sides of one disappointment (a free phone game, sol
 - **For a new game:** four simple switches solve all of it (file 11, improvement 6).
 
 ### 17. Too little in it for the price
-*(Points 17 to 21 were added after the count of 26 December 2026.)*
 - **What:** the price is called too high for a small game (14.99 USD at the start in 2018, 9.99 now), or the play too thin: one guest at a time, no planning, no challenge that grows.
 - **How often:** 74 of 857 negative reviews (9%), 47 positive ones; 45 of the 74 name the price, 37 the thinness. 35 positive reviews say the opposite, that it is worth its money (file 08, point 17).
 - **Reason:** the free phone version sets the measure for the price (point 2), and other cooking games let several guests wait at once.
@@ -175,14 +174,14 @@ Points 1, 2 and 13 are three sides of one disappointment (a free phone game, sol
 
 ### 18. The hand does not land where it aims
 - **What:** you want to paint sauce and lift the dough instead; pieces fall beside the pizza and are paid for; small zones that answer unevenly; a tired wrist on a laptop's touch pad.
-- **How often:** 29 of 857 negative reviews (3%), 24 positive ones.
+- **How often:** 29 of 857 negative reviews (3%), 24 positive ones. Seven of the 29 tell of just such slips (N3, N251, N279, N365, N385, N427, N747); the others call the handling clumsy or say that it works better on a touch screen.
 - **Reason:** one mouse button does everything (paint, carry, move the view), and the zones are made for a finger.
 - **Voices:** "Really fed up of trying to put sauce on my pizza base and picking it up and wiggling it around instead" (N3, 11 helpful). "the mouse controls and clickable zones are not consistent enough" (N747, 46 helpful). Several play with a drawing pen instead (N110, P801, P816, P858).
 - **For a new game:** two different actions never share one gesture in one place; a piece that misses the dish goes back into its bowl and costs nothing.
 
 ### 19. Small walls in the menus
 - **What:** offers and messages that must be clicked away, a red mark that never goes, an order slip that hides while you work, a kitchen you may not enter until a guest has ordered, and language, volume or keys that some must set again at every start (N620, N655, N702, N769, P922).
-- **How often:** 30 of 857 negative reviews (4%), 10 positive ones.
+- **How often:** 41 of 857 negative reviews (5%), 10 positive ones.
 - **Reason:** each is small; together they break the flow of a game that lives on flow.
 - **Voices:** "having paid decoration items show up in your face after every level as default is really annoying" (N637). With deliveries waiting, one player calls the closed kitchen "entirely stupid" (N722).
 - **Studio:** on the forgotten settings staff asked for a picture and a video in August 2025 (Steam discussions); N702 and N769 still report them in March and August 2026.
@@ -196,8 +195,8 @@ Points 1, 2 and 13 are three sides of one disappointment (a free phone game, sol
 - **For a new game:** a short public list of what is known, in work and mended, kept up to date; it costs an hour a week.
 
 ### 21. Stuck, or too hard to go on
-- **What:** the day closes with money below zero and must be played again, or the profit is too small for the goods the next chapter demands.
-- **How often:** 21 of 857 negative reviews (2%), 1 positive one. The PC lacks the phone's way out, an advert for some quick help (N385).
+- **What:** the day closes with money below zero and must be played again, the profit is too small for the goods the next chapter demands, or a guest turns down every pizza.
+- **How often:** 21 of 857 negative reviews (2%), 1 positive one. Five tell of the day in the red (N153, N385, N506, N590, N671), five of too little profit to go on (N58, N102, N103, N120, N151), three of an order that is refused again and again (N488, N701, N755); most of the others simply find the game too hard. The PC lacks the phone's way out, an advert for some quick help (N385).
 - **Reason:** the game lets you give away or invest money you do not have and tells you only at night that this means bankruptcy. Helping Rufus on day 40 is the best-known trap (N153, N671; N506 and N590 tell the same of their investments). One player gave up because a story order was refused every time and the day began anew (N488).
 - **Voices:** "now my funds are in the red and it will not let me proceed to the next day" (N153, 27 helpful).
 - **For a new game:** no choice of the story may be offered when it would end the day in loss, or the person says openly: *you cannot afford that today, I'll come again*.
@@ -205,7 +204,7 @@ Points 1, 2 and 13 are three sides of one disappointment (a free phone game, sol
 ## Updates that made it worse
 | Date | Change | Effect |
 |---|---|---|
-| 6 Jan 2023 | version 1.0: no more transfer between phone and PC, e-mail accounts cut off; a new pack for 7.99 USD (a gift only for early buyers) | players who came from the phone lost their way back; negative reviews that name a lost save rise from 3 in 2022 to 8 in 2023 and 14 in 2024 |
+| 6 Jan 2023 | version 1.0: no more transfer between phone and PC, e-mail accounts cut off; a new pack for 7.99 USD (a gift only for early buyers) | players who came from the phone lost their way back; negative reviews that name a lost save rise from 3 in 2022 to 8 in 2023 and 14 in 2024, but so do all negative reviews (43, 180, 221): the share did not grow |
 | 6 March 2023 | first paid Pizza Pass on Steam, many new packs | March and April 2023 at 79 and 82% |
 | Sept 2023 | chapter 5 | long-time players tired or stuck |
 | May 2024 | pass season 2 | 80%; one quest asked for 40 days without a mistake (N314) |
@@ -217,7 +216,7 @@ Points 1, 2 and 13 are three sides of one disappointment (a free phone game, sol
 | Oct 2026 | Halloween event with new kitchen set; no single cause | 77% of 82 reviews; a phone game with shop (N783, 112 helpful; N784), save gone (N779, 34 helpful), garden crash (N792), achievements (N789), no window mode (N777) |
 | Nov 2026 | autumn event stopped "until further notice" after less than a day because of a fault (staff, 19 November, Steam discussions); it came back | the month itself was good (91%); the new topping that must be grown is found a burden (N803) |
 
-The link between date and mood is my reading of the review texts of those months (guess where no review names the update).
+December 2026 stands at 80% of 59 reviews up to the 25th: selling and the phone game again (N806, N807, N812, N814), a game that does not start (N808, N809), saves and accounts (N810, N811, N813). The link between date and mood is my reading of the review texts of those months (guess where no review names the update).
 
 ## Why people stopped playing
 | When | Reason | Sign |
@@ -226,7 +225,7 @@ The link between date and mood is my reading of the review texts of those months
 | Half an hour to 3 hours | selling still leads, money and sameness begin | 213 reviews; N167 and N151: clicking hurts, too slow for the clock |
 | 3 to 13 hours | chapter 2: ten toppings, no helper, 30 dollars a day | 305 reviews: money 113, orders 78, clicks 62. 24.5% of owners have the chapter 1 achievement, 9.8% that of chapter 2 (Steam, counted since January 2025) |
 | 13 to 40 hours | money, then lost or locked saves | 122 reviews: money 36, saves 26 |
-| over 40 hours | everything automated, days alike, events, achievements taken away | 76 reviews; P523 (a positive review): after day 200 it gets "boring and monotonous" (translated); N610: updates took away what had been won |
+| over 40 hours | selling and the free phone game again, then money, events with an end date, achievements taken away | 76 reviews: selling 22, phone game 21, money 18, waiting and end dates 17, achievements 16; the sameness of the days only 8. P523 (a positive review): after day 200 it gets "boring and monotonous" (translated); N610: updates took away what had been won |
 | any time | save lost | N741, N774, N810 |
 
 ## What the press disliked
