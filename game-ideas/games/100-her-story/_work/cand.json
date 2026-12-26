@@ -1,0 +1,57 @@
+[
+ {
+  "id": "c001",
+  "w": 1440,
+  "h": 900,
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368370/ss_47f0e58df778d9f10b3df40ddce8bba8e592b1fb.1920x1080.jpg?t=1684962832",
+  "page": "https://store.steampowered.com/app/368370/",
+  "title": "Steam store",
+  "hash": 17637957531907573472,
+  "sheet": 1,
+  "date": "2026-12-25"
+ },
+ {
+  "id": "c002",
+  "w": 1440,
+  "h": 900,
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368370/ss_0d88d85f2797f769c51a56d236ed4449d103401e.1920x1080.jpg?t=1684962832",
+  "page": "https://store.steampowered.com/app/368370/",
+  "title": "Steam store",
+  "hash": 17354844119127869156,
+  "sheet": 1,
+  "date": "2026-12-25"
+ },
+ {
+  "id": "c003",
+  "w": 1440,
+  "h": 900,
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368370/ss_9a5538329a233de7c86e14e331c3894a942b1693.1920x1080.jpg?t=1684962832",
+  "page": "https://store.steampowered.com/app/368370/",
+  "title": "Steam store",
+  "hash": 16784006295730318562,
+  "sheet": 1,
+  "date": "2026-12-25"
+ },
+ {
+  "id": "c004",
+  "w": 1440,
+  "h": 900,
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368370/ss_eb901afe41d8680530960809e7a7196288f29793.1920x1080.jpg?t=1684962832",
+  "page": "https://store.steampowered.com/app/368370/",
+  "title": "Steam store",
+  "hash": 17353159718786615012,
+  "sheet": 1,
+  "date": "2026-12-25"
+ },
+ {
+  "id": "c005",
+  "w": 1440,
+  "h": 900,
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368370/ss_ace1c258138f39bf3eacbe7a976f765134289cd6.1920x1080.jpg?t=1684962832",
+  "page": "https://store.steampowered.com/app/368370/",
+  "title": "Steam store",
+  "hash": 16774926554007783140,
+  "sheet": 1,
+  "date": "2026-12-25"
+ }
+]
