@@ -21,13 +21,13 @@ The product of this game is beer, and that is **not for ours**. The steps are de
 | Mastery | Points for the player's own rank |
 | Reputation | Points with one of the four client companies |
 
-## 2. Who the player is and what he does
+## 2. Who the player is and what the player does
 
-The player is a nameless beginner. No voice, no face, no hands on the screen. He lives alone in a large house and gets letters from friends. He walks through a few rooms, takes things out of cupboards, fills, heats, pours, connects, waits, reads the result, designs a label and sends the product off. That is the whole job, repeated about 50 to 100 times by a dedicated player (guess, based on the achievements for 25 and 50 finished jobs).
+The player is a nameless beginner. No voice, no face, no hands on the screen. The player lives alone in a large house, gets letters from friends, walks through a few rooms, takes things out of cupboards, fills, heats, pours, connects, waits, reads the result, designs a label and sends the product off. That is the whole job, repeated about 50 to 100 times by a dedicated player (guess, based on the achievements for 25 and 50 finished jobs).
 
-**What he sees:** first person view. Vessels float freely in front of him when he picks them up (012). Top left a wrist watch with time and date, top right a blue notebook with the tracked job, bottom centre eight slots, bottom right the possible actions, beside the target a panel with name, amount and temperature (004).
+**What one sees:** first person view. Vessels float freely in front of the view when they are picked up (012). Top left a wrist watch with time and date, top right a blue notebook with the tracked job, bottom centre eight slots, bottom right the possible actions, beside the target a panel with name, amount and temperature (004).
 
-**What he decides:**
+**What one decides:**
 
 | Moment | Decision |
 |---|---|
@@ -73,11 +73,11 @@ The recipes share one pattern. The numbers below belong to the first recipes of 
 | 12. Sugar | A little corn sugar, 170 to 200 g | Food for the bubbles | Very much sugar cools the liquid like ice (bug) |
 | 13. Move again | Tube to a barrel that stands lower | Gravity pulls the liquid | Target too high: nothing flows |
 | 14. Mature | About 21 days | Bubbles build up. Spoilage first rises, then falls again | None |
-| 15. Taste and pack | Carry the barrel to the rack or use the prompt | The style check runs | A batch of 16 L was refused as too small until water was added (Steam review, 2022-10-11); where the limit lies is not known (guess: about 20 L) |
+| 15. Taste and pack | Carry the barrel to the rack or use the prompt | The style check runs | A batch of 16 L was refused as too small until water was added (Steam review, 2022-10-11); the studio's own tip is to add water until the batch is "closer to 20L" (Steam post, 2022-06-15; official FAQ) |
 
 ### Long way ("all grain")
 
-Steps 2 and 3 are replaced by soaking grain. This is the hardest part of the game (GameGrin, 2022-12-17), and the point where many beginners stop (09, points 8 and 17).
+Steps 2 and 3 are replaced by soaking grain. This is the hardest part of the game (GameGrin, 2022-12-17), and the point where some beginners stop (09, points 8 and 17).
 
 1. Put about 3 to 9 kg of grain into the mash tun (2.95 kg in the English-Style Mild, 9.15 kg in the Wheatwine; 077, 041). The first tun is a picnic cooler (player guide, 2023); the pictures 013, 016 and 017 show a ribbed orange tub, which the screen of 017 calls Basic Mash Tun.
 2. Heat 21 L of water in the pot to 73 to 90 °C, depending on the recipe.
@@ -128,9 +128,9 @@ Rules that players and pictures confirm:
 
 - Hops boiled too long lose their taste. The X-ray view shows it while it happens.
 - A product can be tasted a few days after fermentation; full maturing is not required.
-- Sugar added before maturing raises strength and bubbles a little. Corn sugar only sweetens; burnt sugar, molasses and honey add tastes of their own.
+- Sugar added before maturing raises strength and bubbles a little. Corn sugar brings no taste of its own (it is food for the yeast); burnt sugar, molasses and honey add tastes of their own.
 - A batch cannot be destroyed. Only a wrong yeast temperature leaves it without alcohol, and then it is not accepted. (The second guide below names one more way: grain soaked too hot.)
-- If a job asks for no special style, the player may enter the product under any style it matches.
+- The style match does not change the reward of a job; only the job's own requirements count (Traditional Chinese guide, 2023, translated). If a job asks for no special style, the player may enter the product under any style it matches.
 - A closed pot left standing as fermenter gives very strong bubbles.
 - For little spoilage: move by tube, cool with the coil, use good vessels. To get 20 % on purpose (there is an achievement): ferment without a lid, pour half away, top up with water, pour back and forth.
 - The counterflow cooler needs four tubes: tap to water in, water out to the sink, and the liquid from the pot through the cooler back into the same pot. No pump (comment of 2025).
@@ -139,9 +139,11 @@ Rules that players and pictures confirm:
 **What a second guide adds (Traditional Chinese, 2023; translated):**
 
 - Grain gives up sugar only between 61 and 69 °C, so 62 to 68 °C is good enough. While the soak lasts, 80 °C or more ruins it for good: what is left is porridge. The soak is finished when the "undissolved" value stops falling. The boiling water of step 5 comes after that and lifts the tun only to about 80 to 82 °C, which does no harm.
-- Boil with the lid off: spoilage then falls, but only down to a floor, and after that an open pot picks it up again. Batches from grain keep a small rest; batches from extract can reach 0.
-- Spoilage grows at 30 to 50 °C, so fast cooling matters. Tubes and pumps spoil less than tipping a pot, which lets air in.
+- Tap water itself brings about 1 % spoilage; a French guide boils the water first to get rid of it (Steam, November 2024, translated).
+- Boil with the lid off: spoilage then falls, but only down to a floor, and after that an open pot picks it up again: once the value stops falling, the lid goes back on, unless a bag or a tube hangs over the rim. It stays on while the pot cools without a cooler. Batches from grain keep a small rest; batches from extract can reach 0.
+- Spoilage grows between about 30 and 50 °C, lid or no lid (the guide's part on cooling says 30 to 60 °C), so fast cooling matters. Tubes and pumps spoil less than tipping a pot, which lets air in.
 - In the fermenter spoilage rises while there is sugar, rests, then rises again when the sugar is gone. In the maturing barrel it rests, falls, rests and rises; with care it can end below 1 %. Experts skip day by day and stop at the right moment.
+- Bubbles come from the sugar added before maturing: more sugar, more bubbles and also more strength. Without any sugar a barrel ends at about 0.7 volumes. A steel keg with a gas tank sets the bubbles directly, with no sugar.
 - Hop taste fades after 10 to 18 minutes of boiling. Between 83 and 93 °C it stays while bitterness still comes out. Hops added cold give taste and no bitterness.
 - Several yeasts may go into one batch, and a heat mat can switch which of them works.
 
@@ -153,15 +155,15 @@ Rules that players and pictures confirm:
 | Calendar on the kitchen counter | Skips whole days, for fermenting and maturing |
 | Front door | Ends the season. Works only after the newest magazine was opened and at least one product was tasted (patch of 2022-12-15, Steam review 2022-10-06) |
 
-There is no limit. A season lasts as long as the player likes: a Chinese reviewer reports from "day 137 of winter" (our translation, Steam review, 2022-10). Jobs have no deadline inside the season. The only penalty of the watch is one's own hurry: at 200 times speed a minute too long ruins the plan. There is no timer, no alarm and no *stop at 50 minutes* button, which is one of the most common wishes (09).
+There is no limit. A season lasts as long as the player likes: a Chinese reviewer reports from "day 137 of winter" (our translation, Steam review, 2022-10). Jobs have no deadline inside the season. The only penalty of the watch is one's own hurry: at 200 times speed a minute too long ruins the plan. There is no timer, no alarm and no *stop at 50 minutes* button, which 13 reviewers miss (own count, of 1,185 texts).
 
 ## 7. Handling and physics
 
 - **Picking up:** look at a thing, press the button, and it floats in front of the view. Eight slots hold tubes, bags and even whole barrels.
 - **Lids:** a lid can only be taken off or put on while the vessel stands somewhere.
-- **Pouring:** the vessel tilts step by step. On PC the mouse wheel does it, on a controller the shoulder buttons. A counter shows how much is left and how much was poured. One step pours more than many want. The accessibility menu has a slider for pouring sensitivity which starts at 2x; turning it down solves much of this, but hardly anybody finds it (Steam review, 2026-10-05).
+- **Pouring:** the vessel tilts step by step. On PC the mouse wheel does it, on a controller the shoulder buttons. A counter shows how much is left and how much was poured. One step pours more than many want. The accessibility menu has a slider for pouring sensitivity which starts at 2x; one player writes that turning it down solves this (Steam review, 2026-10-05); no other review names the slider.
 - **Gravity:** a tube carries liquid only from a higher to a lower vessel. A pump is meant to remove this limit.
-- **Heat:** gas ring, floor burners, electric kettles with thermostat, heat mats under the fermenter. Lids and better tubs hold the heat longer. A fermenter in front of the fireplace stays at 20 °C, says one player. Another saw "no effect" when he put his beside the heating (Steam review, 2022-10-05).
+- **Heat:** gas ring, floor burners, electric kettles with thermostat, heat mats under the fermenter. Lids and better tubs hold the heat longer. A fermenter in front of the fireplace stays at 20 °C, says one player. Another saw "no effect" with a vessel beside the heating (N40, 2022-10-05).
 - **Cooling:** waiting, a metal coil placed in the pot with cold water running through it, later two kinds of through-flow coolers (all five in 095).
 - **Spilling:** overflow makes puddles that fade away. Fire, injuries or broken glass were not found in any picture or review.
 - **Furniture:** a build mode freezes the normal rules, shows a blue frame and paints the piece red when it cannot stand there (046).
@@ -177,9 +179,9 @@ When a barrel is ready, the scene changes to a dark table with bottle, glass, gr
 3. A further page of values (not found as a picture).
 4. **Summary:** the five closest styles with percentages, a stamp "Recipe match", all key values (024).
 
-The style percentage is the share of ticks in a checklist: key ingredient, density at start and end, strength, bitterness, colour, bubbles, standard flavours, notes, clarity, body. It opens when the pointer rests on a style on the result page (026); the same ranges can be looked up beforehand in the Brewpedia (in the story mode only once its articles are unlocked; patch of 2022-10-14). The player then chooses under which style he wants to enter the product. This was a deliberate idea, because real styles overlap (Auroch Digital blog, 2023-01-16).
+The style percentage is the share of ticks in a checklist: key ingredient, density at start and end, strength, bitterness, colour, bubbles, standard flavours, notes, clarity, body. It opens when the pointer rests on a style on the result page (026); the same ranges can be looked up beforehand in the Brewpedia (in the story mode only once its articles are unlocked; patch of 2022-10-14). The player then chooses under which style to enter the product. This was a deliberate idea, because real styles overlap (Auroch Digital blog, 2023-01-16).
 
-After that he gives it a **name**, picks one of the unlocked **bottles** and **glasses**, and builds a **label** from background, picture, banner and texts with sliders for place, size, colours and gradient (027, 028). A sample bottle can be taken along and placed on any shelf (030). No one ever drinks on screen; the store page states this as a rule.
+After that the player gives it a **name**, picks one of the unlocked **bottles** and **glasses**, and builds a **label** from background, picture, banner and texts with sliders for place, size, colours and gradient (027, 028). A sample bottle can be taken along and placed on any shelf (030). No one ever drinks on screen; the store page states this as a rule.
 
 ## 9. Goals
 
@@ -198,9 +200,9 @@ Two per season, in the magazine and in the journal (035, 036, 037). A job has a 
 | Flavour note | "Contains the Flavor Note Citrus" |
 | Number range | "ABV is between 1.0% and 3.0%" |
 | Style | "Beer Style is Piwo Grodziskie" |
-| Pattern of flavours | "Contains at least 5.0 Flavors of strength 5.0 or above"; all flavours between 3 and 7, and at least five of them; one named flavour strongest and another weakest, at most 1 point apart (the last two from Chinese reviews, translated) |
+| Pattern of flavours | "Contains at least 5.0 Flavors of strength 5.0 or above", where notes and standard flavours both count (037); all flavours between 3 and 7, and at least five of them; one named flavour strongest and another weakest, at most 1 point apart (the last two from Chinese reviews, translated) |
 
-The last kind leads to strange tricks. For the "small difference" job a player simply made something close to plain water, because then all flavours are near zero (Steam review, 2022-10-06). Whether a skipped job comes back was not found in the guides, patch notes or reviews; the guide says it only of contests.
+The last kind leads to strange tricks. For the "small difference" job a player simply made something close to plain water, because then all flavours are near zero (Steam review, 2022-10-06). A skipped job costs only its pay and comes back in another season, writes one reviewer (Steam review, 2022-10, translated); the guides say it only of contests.
 
 ### Contests
 
@@ -219,22 +221,22 @@ At least 50 styles can be collected, 77 hops (by a player's list), at least 50 g
 - **Winning:** the story has an end but no final scene that any source shows. When all five letter chains are finished, Jeff offers one last job, to brew anything one likes ("The Joy of Brewing", achievement "Brewer's Journey"). After that the seasons go on.
 - **Losing:** impossible. A bad batch costs only time, because ingredients never run out. One player left every lid off for weeks and still got a passable result (Steam review, 2022). The worst failure named is grain soaked too hot (above).
 - **Difficulty settings:** none that change the simulation were found. Steam lists "Adjustable Difficulty". The options menu has tips in three steps: all, advanced only, off.
-- **How it gets harder:** first the recipe fits the job, then it fits almost, then no recipe fits and the player must build one from the ingredient data. Players describe a wall in the middle: official recipes stop reaching the needed percentage (09, points 6 and 16).
+- **How it gets harder:** first the recipe fits the job, then it fits almost, then no recipe fits and the player must build one from the ingredient data. Some players describe a wall in the middle: official recipes stop reaching the needed percentage (09, points 6 and 16: 43 and 21 texts).
 - **Labels:** Straightforward, Average, Challenging, Very Difficult.
 
 ## 11. Other people
 
-Nobody ever appears. No customer enters, no friend calls. People exist as letters, job texts, contest cards and ratings. Judges and companies "behave" only through fixed preferences. This keeps the calm, but it is also the reason why many call the game empty (09, points 10 and 12).
+Nobody ever appears. No customer enters, no friend calls. People exist as letters, job texts, contest cards and ratings. Judges and companies "behave" only through fixed preferences. This keeps the calm, but some miss people, customers and a reason to go on (09, points 10 and 12).
 
 ## 12. Playing with others
 
-There is no multiplayer. Recipes can be shared through the Steam Workshop (PC only). Three reviewers ask for playing together; one of them wants home brewers to help each other with missing ingredients (Steam reviews, 2022, 2023 and 2024).
+There is no multiplayer. Recipes can be shared through the Steam Workshop (PC only). Five reviewers ask for playing together; one of them wants home brewers to help each other with their batches (Steam reviews, 2022 to 2026).
 
 ## 13. Free mode ("Creative" or "Free Play")
 
 Everything is unlocked: 160 recipe pages (two pages per recipe, so about 80 recipes; own count from the page numbers in the pictures), all vessels, all furniture, all articles. The tap and the stove work faster than in the story mode (Steam review, 2025-04-09). The date runs from 1 January instead of seasons. There are no jobs and no letters. Real home brewers use this mode to try their own recipes.
 
-**Warning for our own design:** one player reports that starting a new free game overwrote his story save without a warning (Steam review, 2026).
+**Warning for our own design:** two players lost their story save when they tried the free game (Steam reviews, 2022-10 and 2026-02); one of them adds that there was no warning.
 
 ## 14. The first 15 minutes
 
@@ -257,7 +259,7 @@ Put together from pictures 002, 003, 020, 035, 036, two more pictures of the fir
 
 So the whole first season is one guided batch, and the freedom begins with the second season. That is a good order: first the hands learn, then the head gets choices.
 
-Reviewers report this opening very differently. One complete beginner calls it a simple step-by-step lesson. Others got stuck after ten minutes, because an ingredient could not be bought or the message "not enough room" blocked the pouring step (09, point 9). One player waited a whole real hour for the water to boil, because he had not seen that time can be sped up (Steam review, 2022-10-03).
+Reviewers report this opening very differently. One complete beginner calls it a simple step-by-step lesson. Others got stuck after ten minutes, because an ingredient could not be bought or the message "not enough room" blocked the pouring step (09, point 9). One player waited a whole real hour for the water to boil, because they had not seen that time can be sped up (Steam review, 2022-10-03).
 
 ## 15. How the game teaches itself
 
@@ -278,18 +280,18 @@ Reviewers report this opening very differently. One complete beginner calls it a
 
 **Laughter** comes from the players, not from the game. It lets them do nonsense and answers with a serious face:
 
-- A honey drink instead of the ordered product: "I gave them a bucket of mead instead of beer and got the job completed."
-- Too little coffee taste in a finished batch? One player boiled coffee and poured it into the keg: "Don't tell anyone, but I think I got away with it."
+- A honey drink instead of the ordered product: "I gave them a bucket of mead instead of beer and got the job completed." (P191)
+- Too little coffee taste in a finished batch? One player boiled coffee and poured it into the keg: "Don't tell anyone, but I think I got away with it." (P721)
 - About twenty 100-litre pots boiling side by side in the workshop (055).
 - Names and labels with puns, from "BananaRama" to "Mug O' Joe" (030).
 
-**Satisfaction** has four sources: the look of the liquid (032, 034), the green stamp and the rising percentage (024), the full shelf of own bottles (030), and the feeling of having understood something real. "I felt so accomplished finally making an American Pale Ale," writes one player.
+**Satisfaction** has four sources: the look of the liquid (032, 034), the green stamp and the rising percentage (024), the full shelf of own bottles (030), and the feeling of having understood something real. "I felt so accomplished finally making an American Pale Ale," writes one player (P184).
 
 **Boredom** comes from the same place: water that boils in real time, walking for each ingredient, scrolling for each gram, and the hundredth batch that needs the same clicks as the first.
 
 ## 17. What a designer should keep in mind
 
 1. The core is a chain of small physical acts with exact numbers. It is satisfying the first ten times and needs help or variety after that.
-2. The simulation is deep, but the player sees it as a table. The best moments are the ones where he can see, hear or almost smell it.
+2. The simulation is deep, but the player sees it as a table. The best moments are the ones where one can see, hear or almost smell it.
 3. Free ingredients and no failure make people brave. The price is that nothing feels precious.
 4. The result comes as a report. A face that tastes and smiles is missing.

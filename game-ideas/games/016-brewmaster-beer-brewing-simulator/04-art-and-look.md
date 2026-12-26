@@ -79,7 +79,7 @@ What stays empty: large walls, table tops and floors at the beginning. This is o
 
 - First person at standing height, wide view. No hands, no body.
 - A held object floats in the lower middle, large and always fully visible (`012-hot-liquid-into-the-fermenter.jpg`, `051-living-room-at-night.jpg`). It turns with the mouse wheel.
-- The view cannot be widened. There is no field-of-view slider. Several players feel locked in or sick (09, point 15).
+- The view cannot be widened. There is no field-of-view slider. 16 review texts complain about the narrow view or about wide screens (09, point 15).
 - For the result the camera leaves the player and shows a fixed, slightly tilted table with long focal length, as in a photo studio (`024-result-page-with-style-match.jpg` to `029-packaging-page-early-version.jpg`).
 - Large objects fade when the camera is inside them (patch of 2022-10-07).
 
@@ -117,7 +117,7 @@ The label is the only part of the product which the player designs (`027-packagi
 
 | Platform | What is known |
 |---|---|
-| PC | Unreal Engine 4, Direct3D 11 (PCGamingWiki, 2026-02-14). Minimum card GTX 260, recommended GTX 660. Yet reviewers with modern cards report stutter, loud fans and falling frame rate, above all with many bottles in the room and after long sessions |
+| PC | Unreal Engine 4, Direct3D 11 (PCGamingWiki, 2026-02-14). Minimum card GTX 260, recommended GTX 660. Yet 27 review texts report stutter, loud fans or a falling frame rate, some with modern cards; three say that it grows with the hours or with the bottles in the room (09, point 18). 14 call the game smooth (08, point 16) |
 | Xbox Series | "60 fps+" on the store page (2026-12-25). GameGrin saw short freezes when menus open (2022-12-17) |
 | PlayStation | No measurement found |
 | Switch | Simpler light, blurrier textures, small text (`016-switch-pouring-into-the-tub.jpg`, `017-switch-xray-on-the-orange-tub.jpg`, `048-switch-decorated-kitchen-corner.jpg`). The game takes 3.9 GB (Nintendo UK, 2026-12-25) |
@@ -129,9 +129,9 @@ The label is the only part of the product which the player designs (`027-packagi
 2. Tubes which are only hinted at, float in the air after loading, or turn invisible.
 3. Objects and tubes that pass through tables and through each other (Steam reviews, 2022-09).
 4. Tables, shelves and boards share one wood texture in one scale.
-5. By day the outside world is only a white glow behind the roof windows. Seasons change on the calendar, but no picture shows snow, rain or autumn leaves. One reviewer likes the "lovely visuals, even without any windows on the walls" (Steam review, 2022-10).
-6. No sign of life: no visitor, no pet, no bird at the window. "Graphics is somewhat nice, but also a bit sterile" (Steam review, 2022-10). The pet photos make this even more visible.
-7. The text and the pictures sometimes do not match: a tin says "Light Malt" while the item is wheat extract (`005-pouring-extract-from-a-tin.jpg`), a dark drink is shown as a pale one (`038-magazine-recipe-with-steps.jpg`).
+5. By day the outside world is only a white glow behind the roof windows. Seasons change on the calendar, but no picture shows snow, rain or autumn leaves. One reviewer likes the "lovely visuals, even without any windows on the walls" (N19, 2022-10).
+6. No sign of life: no visitor, no pet, no bird at the window. "Graphics is somewhat nice, but also a bit sterile" (N40, 2022-10). The pet photos make this even more visible.
+7. The text and the pictures sometimes do not match: a tin says "Light Malt" while the item is wheat extract (`005-pouring-extract-from-a-tin.jpg`; the studio's own list of known faults names it), a dark drink is shown as a pale one (`038-magazine-recipe-with-steps.jpg`, from before release; the studio improved several recipe photos on 2022-10-14).
 
 ## 14. What an artist can take from it (as an idea, never as a copy)
 

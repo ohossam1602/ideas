@@ -30,7 +30,7 @@ Facts come from the Steam store pages of these games, all read on 2026-12-25 (ad
 - **What it is:** Run a small computer workshop, diagnose, repair and build with real parts (The Irregular Corporation, 2019-01-29).
 - **Better:** Letters from customers give a face and a budget to every job. Real, licensed parts help players who want to know the real thing. Step-by-step lessons explain in what order parts go and what each one does. 94% positive over almost 20,000 English reviews.
 - **Worse:** One Brewmaster fan writes that its tasks repeat more than those in Brewmaster. It has less room for free invention, because a computer either works or does not (judged from the store page).
-- **Worth learning:** Diagnose first, then act. A customer who describes a symptom (*it is too sour and a bit flat*) is a better job than a list of numbers. Brewmaster's own studio describes its game as "PC Building Simulator or House Flipper, but for beer" (official FAQ, read 2026-12-25). Players also miss its option to play one's own music.
+- **Worth learning:** Diagnose first, then act. A customer who describes a symptom (*it is too sour and a bit flat*) is a better job than a list of numbers. Brewmaster's own studio describes its game as "PC Building Simulator or House Flipper, but for beer" (official FAQ, read 2026-12-25). One Brewmaster player also misses its option to play one's own music (P612).
 
 ### 3. House Flipper
 
@@ -77,7 +77,7 @@ Facts come from the Steam store pages of these games, all read on 2026-12-25 (ad
 ### 9. Brewpub Simulator
 
 - **What it is:** Inherit a run-down pub, brew, serve, clean, decorate, play darts and pool (Star Drifters, 2023-07-21).
-- **Better:** Guests, star ratings and a bar full of life, all the things Brewmaster players ask for.
+- **Better:** Guests, star ratings and a bar full of life, things that some Brewmaster players miss (09, point 12).
 - **Worse:** Only 56% positive. Probably too many small activities and none of them deep (guess).
 - **Worth learning:** Adding customers alone does not make a good game. Do one thing deeply first, then add people. Pub and beer are **not for ours**.
 

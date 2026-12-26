@@ -1,10 +1,10 @@
 # Brewmaster: Beer Brewing Simulator: Sound and music
 
-No video or sound file was downloaded for this manual. The file is based on posts of the studio, press texts and all reviews that speak about sound (34 positive and 18 negative reviews contain such words, own search in 1,185 texts). A podcast episode of the studio about the "perfect pour" exists, but only as audio without a text version.
+No video or sound file was downloaded for this manual. The file is based on posts of the studio, press texts and all reviews that speak about sound: 21 texts praise the music or the sounds, 17 report a tool that never stops sounding, three find the game too quiet (own count in 1,185 texts). A podcast episode of the studio about the "perfect pour" exists, but only as audio without a text version.
 
 ## 1. The idea
 
-The sound shall do two things: calm the player and help his hands. The studio wanted gentle, repeating music with an easy rhythm, similar to "lo-fi" playlists for studying (Auroch Digital blog, 2022-05-12). As a mood the lead designer and the producer named one quiet folk song with guitar and soft voices (Steam post, 2022-09-22).
+The sound shall do two things: calm the player and help the hands. The studio wanted gentle, repeating music with an easy rhythm, similar to "lo-fi" playlists for studying (Auroch Digital blog, 2022-05-12). As a mood the lead designer and the producer named one quiet folk song with guitar and soft voices (Steam post, 2022-09-22).
 
 ## 2. Music
 
@@ -13,14 +13,14 @@ The sound shall do two things: calm the player and help his hands. The studio wa
 | The music comes from a small red radio which stands on the kitchen counter (002, 006). It is a sound source in the room, not a normal background track | Pictures; several reviews |
 | It plays different pieces: calm guitar or piano tunes (guess from the words "calm melody"), also classical music | Steam reviews, 2022-09, 2024-11, 2025-12 |
 | GameGrin calls it royalty-free music "that I rather liked" | GameGrin, 2022-12-17 |
-| At the tasting, music and pictures together give one reviewer "a nice sense of satisfaction"; whether a special piece plays there was not found | Steam review, 2022-12-16 |
+| At the tasting, music and pictures together give one reviewer "a nice sense of satisfaction"; whether a special piece plays there was not found | P436, 2022-12-16 |
 | No composer and no soundtrack for sale were found | Looked in Steam store, studio blog, Wikipedia |
 | Own music or other radio stations are not possible | Steam review, 2024-05 |
 
 **What players say:**
 
-- Loved: "the music is so calming i almost fell asleep" (2022-09). "Music is just great while you're working" (2023-01). One Chinese player says that the songs are the same as in his playlist for sleeping (2024-05).
-- Criticised: after some hours it repeats (2024-01). It feels "like an afterthought", and because the radio stands in one corner, people with headphones hear it only in one ear (2022-10). In other rooms it is hardly heard (2025-12). One player finds the whole game much too quiet even at full volume (2022-10).
+- Loved: "the music is so calming i almost fell asleep" (P63, 2022-09). "Music is just great while you're working" (P461, 2023-01). One Chinese player says that the songs are the same as in their playlist for sleeping (2024-05).
+- Criticised: after some hours it repeats (2024-01). It feels "like an afterthought", and because the radio stands in one corner, people with headphones hear it only in one ear (P300, 2022-10). One finds the radio too soft to hear (P805, 2025-12), and three find the whole game too quiet, one of them even at full volume (P8, N46, N167).
 
 **Lesson:** music from a real radio is charming, but it needs a rule: near the radio it comes from the radio, further away it slowly turns into a full stereo background.
 
@@ -44,7 +44,7 @@ The sound shall do two things: calm the player and help his hands. The studio wa
 
 The pouring sound got its own place in the studio's podcast: an episode led by its audio designer promises the secrets of the audio work and "Brewmaster's perfect pour" (Auroch Digital, year review 2023; only sound, no text). GameGrin adds that no sound is out of step with the action (2022-12-17).
 
-**A nice point:** the sounds are quiet and close, like in a video for relaxing. One player writes only about the sound of the poured liquid, its smell and its colour, as if he could sense them (Steam review in Chinese, 2022-10).
+**A nice point:** the sounds are quiet and close, like in a video for relaxing. One player writes only about the sound of the poured liquid, its smell and its colour, as if they could sense them (Steam review in Chinese, 2022-10).
 
 ## 5. Voices
 
@@ -52,15 +52,15 @@ None. Letters are not read aloud. The PlayStation store lists "English" as voice
 
 ## 6. The pump that never stops
 
-This is the best-known fault of the game. About 20 reviewers describe it, from 2023 to 2026:
+Seventeen reviewers describe this fault, 14 of them for the pump by name (own count). All wrote between April 2023 and October 2026; none of the 521 texts of 2022 mentions it. So it probably came with the last patch of 2022-12-15, which among other things added "Various audio SFX" (guess).
 
 - If a pump is picked up while running, its hum never ends, not even in the cupboard.
-- Switched on again, it hums twice, "with twice the volume" (Steam review, 2024-05).
-- One player compares his kitchen to "an aircraft engine" (Steam review, 2025-06).
-- A tap that is opened and closed quickly can leave the sound of running water behind (Steam reviews, 2025-05, 2026-07).
+- Switched on again, it hums twice, "with twice the volume" (N161, 2024-05).
+- One player compares the kitchen to "an aircraft engine" (N223, 2025-06).
+- The sound of running water can stay behind in the same way (P742, 2025-05). A tap that is opened and closed quickly may go on showing water while it is shut (P854, 2026-07).
 - Only closing the game helps.
 
-It was never repaired, because support had ended. For a game that sells calm, one endless hum destroys the main promise. This shows how much a small sound fault can cost.
+It was never repaired; no patch followed. For a game that sells calm, one endless hum destroys the main promise. This shows how much a small sound fault can cost.
 
 ## 7. What is missing
 

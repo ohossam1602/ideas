@@ -11,7 +11,7 @@ No complete official list of the content exists. The only fan wiki refuses progr
 | Letter writers | 5 | Steam post, 2022-08-25 |
 | Letter tasks (story) | 26, then one last job | Player guide on Steam, October 2022 (chains in 05) |
 | Client companies | 4 | Achievement list |
-| Jobs | At least 43 different names found (section 4) | Pictures, Steam guide of 2024-09-25, reviews |
+| Jobs | 44 names found, two of them only in translation, which may be doubles (section 4) | Pictures, Steam guide of 2024-09-25, reviews |
 | Contests | 7 | Player guide on Steam, October 2022 |
 | Families of the product | 10 | Same guide |
 | Official recipes | About 80 (160 pages in the free mode, two pages each; own calculation) | Page numbers in 039 and two similar pictures |
@@ -53,7 +53,7 @@ Stone wall, wood stove, wide floor boards, patterned rug, sofas, plants, sliding
 Not a place but a screen: a list of all finished products with a card of values, the label picture and buttons to submit, repackage, take a sample bottle or bring the barrel back (045).
 
 ### Places that never appear
-Shop, street, contest hall, client's building, garden. Contests and clients exist only on paper. Several players ask for exactly these places (09, point 12).
+Shop, street, contest hall, client's building, garden. Contests and clients exist only on paper. Players ask for customers and selling (09, point 12), which would need such places.
 
 ## 4. Jobs
 
@@ -74,7 +74,7 @@ The order of the companies (1 to 4) is a guess from the word play in the four un
 |---|---|---|---|---|---|
 | Dark Matter | A band wants a drink "as dark as the depths of the universe" for its space album | Small batch, uses Dark Malt Extract | Colour at least 20 | 1 mastery, 50 tokens; bonus 1 mastery | Straightforward |
 | Sensational Citrus | A food festival has a citrus theme | Small batch, contains the note Citrus | Bitterness at least 20 | 1 mastery, a bottle type; bonus 25 tokens | Straightforward |
-| Flavor Hit | Wild Vale wants many flavours in a light drink | Strength 1 to 3 %, at least 5 flavours of strength 5 or more | At least 8 flavours of strength 8 or more | 2 mastery, 20 reputation, a bottle type; bonus 50 tokens | Average |
+| Flavor Hit | Wild Vale wants many flavours in a light drink | Strength 1 to 3 %, at least 5 flavours of strength 5 or more (notes and standard flavours both count, 037) | At least 8 flavours of strength 8 or more | 2 mastery, 20 reputation, a bottle type; bonus 50 tokens | Average |
 | Heart of Oak | Ascent wants an old smoked wheat style | Style must be Piwo Grodziskie | Strength 2.5 to 3.3 % | 3 mastery, 30 reputation, 150 tokens; bonus 15 reputation | Challenging |
 | Good as Gold | Not found | A British golden ale | Not found | Not found | Not found |
 | An Oarsome Brew | Not found | Medium batch, strength 1 to 4 % | Strength 3 to 4 % | Not found | Not found |
@@ -93,7 +93,7 @@ The titles are nearly all puns. This gives each job a face and a mood with two o
 | Hop on Board! | Won with an American IPA with cocoa in it |
 | Wheat from the Chaff | Wheat product. The Russian text mixes up "not more" and "not less" |
 | Stout Heart | Name from a Steam guide title |
-| A contest sponsored by the real company Moor Beer | Amber style. First prize 4 mastery, 200 tokens, a glass and a trophy (044) |
+| "All that glitters is not amber" (translated from the Russian card), sponsored by the real company Moor Beer | Amber style. First prize 4 mastery, 200 tokens, a glass and a trophy (044) |
 | A contest of Home & Hearth (title in Chinese only) | Any style of the pale ale family; the judge wants it pale and dislikes biscuit taste; difficulty Average; hand in by winter; prizes for three places (072) |
 
 Real partners give their name to some of them: Moor Beer, Hop Culture and BeerAdvocate (Auroch Digital blog, 2022-09-29).
@@ -146,7 +146,7 @@ Sugars also have a yield and a colour value. Lactose gives no sugar that yeast c
 
 ### Hops: the seven families
 
-From a player's list of 8 April 2023, after the last patch; its author says it may need corrections. In brackets the real hop the player takes each name to stand for; "?" means he is not sure.
+From a player's list of 8 April 2023, after the last patch; its author says it may need corrections. In brackets the real hop the player takes each name to stand for; "?" means that the author is not sure.
 
 | Family | Count | Game names (real hop) |
 |---|---|---|
@@ -176,8 +176,8 @@ That makes 77. The fridge picture 081 shows eleven packs on the bittering shelf,
 
 | Recipe | Family | Method | Strength % | Bitterness | Colour | Bubbles | Clarity / body | Picture |
 |---|---|---|---|---|---|---|---|---|
-| American Pale Ale (Extract) | not shown | Short | not shown | not shown | not shown | not shown | not shown | 021 |
-| American Stout (Extract) | Stout | Short | 6.64 | 49.6 | 187 (as printed; here the pale glass on the photo is the wrong part) | 2.48 | not shown | 038 |
+| American Pale Ale (Extract) | not shown | Short | not shown | not shown | not shown | not shown | not shown | 021, 071 |
+| American Stout (Extract) | Stout | Short | 6.64 | 49.6 | 187 (as printed; the pale glass on the photo is wrong. The picture is from before release; recipe photos were improved on 2022-10-14) | 2.48 | not shown | 038 |
 | Best Bitter | Amber Ale | Long | 4.45 | 34.0 | 9.5 | 1.25 | Clear / Light | 039 |
 | English-Style Mild | Brown Ale | Long | 3.70 | 23.2 | 15.4 | 1.38 | Brilliantly Clear / Light | 077 |
 | Dunkles Weissbier | Wheat Beer | Long | 5.00 | 17.4 | 16.2 | 2.66 | Slightly Hazy / Medium | 078 |
@@ -195,14 +195,14 @@ That makes 77. The fridge picture 081 shows eleven packs on the bittering shelf,
 | Dunkles Weissbier | British Six-Row Pilsner 1.20 kg, German Pale Ale 500 g, Brown 500 g, Crystal Amber 600 g, Munich 850 g, Flaked Wheat 500 g | Holledau 5 g, Holledauer Tradition 15 g, Skanadario 15 g | Bayern Weizen Ale II | corn sugar 220 g | 76 °C |
 | Wheatwine | American Pale Ale 3.50 kg, German Pale Ale 3.50 kg, Flaked Wheat 800 g, Amber 700 g, Smoked Malted Wheat 650 g | Pride of Abingdon 30 g, Ruggle Green 45 g | San Diego Ale | corn sugar 160 g | 90 °C |
 | Belgian Blond Ale (087) | Belgian Pale Ale 3.80 kg, American Pale Ale 1.70 kg | 10, 40 and 25 g (names not shown) | one kind | two items, not shown | 80 °C |
-| American Pale Ale (Extract), 021 | not shown | Troeh 20 g, Wenatchi 50 g for 10 min | So-Cal Ale I | not shown | boil |
+| American Pale Ale (Extract), 021 and 071 | Light Malt Extract 2.50 kg, Ultra Pale Crystal 400 g steeped | Troeh 20 g for 50 min, Wenatchi 50 g for 10 min | So-Cal Ale I | not shown | boil |
 | Dunkles Weissbier (Extract), 005 | Wheat Malt Extract 2.50 kg, Vienna Crystal 150 g steeped | not shown | not shown | not shown | boil |
 | American Stout (Extract) | Dark Malt Extract 3 kg, Black Patent 800 g steeped | Cluster 20 g for 50 min, Ruggle Green 50 g for 10 min | So-Cal Ale I | corn sugar 200 g | boil |
 
 **Recipes players worked out** (not the game's own):
 
 - American Stout, first magazine (French guide, November 2024): 22.5 L water, 250 g dark malt, 2 L light malt (as the guide writes it), 800 g Black Patent, Cluster 20 g for 50 minutes, then Ruggle Green 50 g for 10, So-Cal Ale I 150 g, 9 days and then time at top speed until no sugar is left, corn sugar 200 g, 18 days of rest.
-- *Bière Blonde Américaine "Agrumes"*, first magazine (same guide; *agrumes* means citrus). Guess: the player's version of the game's American Pale Ale (Extract) for the job Sensational Citrus, since hops and yeast match picture 021. 22.8 L water, 2 L light malt, 400 g Ultra Pale Crystal, Troeh 10 g for 50 minutes, Wenatchi 70 g for 10, So-Cal Ale I 150 g, 9 days, corn sugar 150 g, 18 days.
+- *Bière Blonde Américaine "Agrumes"*, first magazine (same guide; *agrumes* means citrus). It is the player's version of the game's American Pale Ale (Extract): the steeped grain and hops match picture 071, where the job Sensational Citrus is tracked, and the yeast matches 021. 22.8 L water, 2 L light malt, 400 g Ultra Pale Crystal, Troeh 10 g for 50 minutes, Wenatchi 70 g for 10, So-Cal Ale I 150 g, 9 days, corn sugar 150 g, 18 days.
 - Good as Gold, a job recipe and more than a small batch (guide 3333338874, September 2024): British Pale 7.50 kg, Floor-malted Kladsko Pilsner 3.00 kg, Biscuit 1.65 kg; Blackwood 75 g, Wightman 110 g, Strisselspalt 130 g; Capital Ale II 600 g; 8 days, then 21 days at 2.25 volumes of gas.
 
 Other recipe or style names found: American Barleywine, American IPA, American Pale Ale, American Pilsener, American Porter, American Stout, American Wheat Beer, Belgian IPA, Belgian Pale Ale, Belgian-Style Witbier, Blonde Ale, British Golden Ale, California Common, Contemporary Gose, Double IPA, English Brown Porter, English-Style Bitter, Irish Red Ale, Kellerbier, New England IPA, Piwo Grodziskie, Sahti, Scottish Strong Ale.
@@ -218,7 +218,7 @@ Three more style names from the guide: Berliner Weisse, Roggenbier, Scottish Lig
 - **Bottles:** several shapes, unlocked as rewards. Found by name: Belgian (long neck with a bulge). Seen: slim long-neck bottle, short wide bottle, 2 L jug of brown glass with a small ring handle and screw cap (029, 030, 045). All are brown glass with a golden cap or a screw cap. Sizes printed on the labels: 375 ml, 568 ml, 2 L.
 - **Glasses:** pint, tulip, weizen; a dimpled mug (034); a wide goblet on a thick stem (028); special glasses of Moor Beer, BeerAdvocate, Hop Culture and Untappd.
 - **Label parts:** background shape (shield, pointed arch, oval, diamond, notched square), texture and gradient, picture (animals, plants, tools, food), banner, several text fields. Each part has sliders for position, size and colours (028).
-- **Players' wishes:** save own label templates, more fonts, more pictures, own images (08, point 8).
+- **Players' wishes:** save own label templates, more fonts, more pictures, own images (09, point 20).
 
 ## 10. Furniture and decoration
 
@@ -233,7 +233,9 @@ Bought with tokens in the Catalogue or won. Found in pictures:
 | Fridge | Magnets: 4 as gifts for reputation, 8 in the catalogue (Decorative Items), more from jobs. Giant bottle caps come as rewards and can also be bought in build mode (player guide) |
 | Pets | 18 framed photos of the team's own animals (054) |
 
-The posters also include flags and slogans that some reviewers dislike; for us the simple rule is: neutral, clean decoration only.
+The posters also include flags and slogans that four reviewers dislike; for us the simple rule is: neutral, clean decoration only.
+
+Neon "BEER" signs, tankards, kegs and bottle caps of breweries are **not for ours**. Clean pieces with the same charm: crates of lemons, copper kettles, storage jars, a shop sign with fruit, syrup bottles in the window.
 
 ## 11. Things to read
 
@@ -306,6 +308,7 @@ Percentages: share of Steam players (Steam, 2026-12-25). For the lower half Stea
 **What the list tells a designer:**
 
 - Of the players whom Steam counts, one in four never finishes the first product (74.0 % do).
+- These are shares of all players, not steps of one road: the free mode has no jobs, letters or contests, so whoever plays only there never gets those entries.
 - Fewer than half finish a job (45.8 %), one in five finishes a batch with the long method (19.8 %), one in ten finishes the first of five story lines (10.0 %).
 - So large batches, the third and fourth companies and the ends of four of the five story lines (Rosa 4.0 %, Pat 2.8 %, Mei and Kristoff about 1 %) are reached by fewer than 5 of 100 players. The second company is unlocked by 6.9 % (the first by 17.3 %), and 5.3 % have won a contest, so more than that have met contests. The good content comes late.
 
@@ -322,7 +325,7 @@ The first pictures of March 2021 show ideas that did not survive (057 to 062):
 | See-through boiler | 062 | Perhaps too fanciful for a true simulation (guess) |
 | Sales page with short customer reviews | 058 | A weaker form lives on as public rating |
 
-Several of these ideas are the very things that reviewers miss today: customers, selling, pouring for a guest.
+Two of these ideas are the very things that 26 reviewers miss today: customers and selling (09, point 12).
 
 ## 14. Content after launch
 
@@ -331,4 +334,4 @@ Several of these ideas are the very things that reviewers miss today: customers,
 | 2022-10-14 | Options for tips, all articles open in the free mode |
 | 2022-10-27 | 16 posters of other games, new hints |
 | 2022-12-15 | New sounds, pound labels, time skip fixes. Last patch |
-| After that | Nothing. No add-on is listed in the saved store page (Steam store, 2026-12-25) |
+| After that | No patch and no add-on (Steam news and store, 2026-12-25). A "modding" branch without copy protection can be chosen on Steam (official FAQ); one player thanks the studio for "mod support" in a note of 2024-11-25 (P425), others still call the game closed to modders in 2025 (09, point 1) |

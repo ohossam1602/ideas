@@ -1,16 +1,18 @@
 # Brewmaster: Beer Brewing Simulator: Controls and interface
 
+What the hands do here serves beer, which is **not for ours**. The same keys and menus fit pressing lemons, cooking syrup or blending tea.
+
 All keys were read from pictures of the game and from the studio's posts. Where a key was not seen, the table says so.
 
 ## 1. Controls
 
 | Action | PC (keyboard and mouse) | Xbox | PlayStation | Switch |
 |---|---|---|---|---|
-| Walk, look | W A S D and mouse (guess, standard) | Sticks | Sticks | Sticks |
+| Walk, look | W A S D and mouse (063) | Sticks | Sticks | Sticks |
 | Run | Not in the game | Not in the game | Not in the game | Not in the game |
 | Pick up, put down, use | Left mouse button | A | Cross | A |
 | Tilt or rotate, pour more or less | Mouse wheel | LB / RB | L1 / R1 | L / R |
-| Start and stop pouring | Right mouse button | B stops | Circle stops | B stops |
+| Start and stop pouring | E starts, right mouse button stops (064, 067) | B stops | Circle stops | B stops |
 | Lid on or off | V | Y | Triangle | X |
 | Open, connect a tube | E | Not seen | Not seen | Not seen |
 | Stow the held item | F | B | Circle | B (guess) |
@@ -33,7 +35,7 @@ All keys were read from pictures of the game and from the studio's posts. Where 
 
 A screen for changing keys exists; a patch note even mentions a second binding for each action (2022-10-14). One reviewer did not find it (2022-10). Controllers work on PC through Steam. The Steam page lists "Mouse Only Option" and "Playable without Timed Input" (2026-12-25).
 
-**How it feels:** TheXboxHub calls the controls "intuitive and forgiving" (2022-11-27). Play Watch Read says that the buttons are not always natural, but always shown on the screen (2022-10-29). Yet about 66 reviews complain about clumsy handling or menus (09, point 5).
+**How it feels:** TheXboxHub calls the controls "intuitive and forgiving" (2022-11-27). Play Watch Read says that the buttons are not always natural, but always shown on the screen (2022-10-29). In the reviews 12 texts praise the controls or menus, and 94 call them clumsy (09, point 5).
 
 ## 2. What is on the screen while working
 
@@ -66,7 +68,7 @@ The screen carries up to nine separate text areas. On a big monitor it is tidy. 
 |---|---|---|---|
 | Magazine | Printed double page (036) | A pleasure to read. Requirements, tip and reward in fixed places | Buttons at the bottom are cut off on wide screens |
 | Journal | Ring binder with tabs (035, 039) | Everything about the own career in one book | Up to 160 pages are turned one by one. No list, no search |
-| Catalogue | Shop with cart and a filter "pinned recipe" | The filter shows exactly what is missing | Double click buys twice. No refund |
+| Catalogue | Shop with cart and a filter "pinned recipe" | The filter shows exactly what is missing | A double click buys at once and often twice (P139, P189). No refund |
 | Cupboards and fridge | Two screens with three tabs each; look-alike packs on shelves headed by family; a side panel for the selected pack (081 to 085) | The panel gives name, family, values, flavours with strengths and a sentence; packs stand by family and then by name | The grid itself has no names and no search was seen; the header names the pinned recipe but none of its amounts; fixed pack sizes |
 | Recipe Creator | Own recipe with steps, can be saved, edited, shared, deleted | Powerful | So hidden that one player found it after 60 hours by accident (2022-12-16). It does not forecast the result |
 | Tasting | Four quiet pages (024, 025) | Beautiful, clear radar chart | The tick list of a style's ranges opens on these pages (026), after the work. Before that a job's own rules stand on its magazine page (036, 072) and the style ranges in the Brewpedia (in the story mode only once unlocked), not beside the pot |
@@ -78,7 +80,7 @@ No picture was found of the catalogue, the Recipe Creator, the Brewpedia or the 
 ## 5. Learning aids
 
 - Lesson box with one goal at a time in the first season.
-- Tips in three steps: all, advanced only, off. On Xbox and PlayStation the tips stood on a low setting at launch; the studio itself advised players to switch them to "All Tips" (Auroch Digital blog, 2022-10-27). A default that hides the help is a bad start.
+- Tips in three steps: all, advanced only, off. On Xbox and PlayStation the tips stood on a low setting at launch; the studio itself advised players to switch them to "All Tips" (Auroch Digital blog, 2022-10-27). On the Switch "All Tips" was already on, and the default was repaired in the patch of 2022-10-27. A default that hides the help is a bad start.
 - Orange words open an explanation in every text.
 - Encyclopaedia with search by tab only.
 - No help video, no practice task for the long method, no "show me" button for a tool.
@@ -90,33 +92,33 @@ No picture was found of the catalogue, the Recipe Creator, the Brewpedia or the 
 | Text size and scale of the interface | Adjustable. Large values made some articles disappear at first (patch of 2022-10-27) |
 | Dyslexia-friendly fonts and soft contrasts | Part of the design (Auroch Digital blog, 2022-05-12) |
 | Colour alternatives | Listed on Steam (2026-12-25) |
-| Pouring sensitivity | Slider in the accessibility menu. Starts at 2x. Lower values make exact pouring easy, but almost nobody knows it (Steam review, 2026-10-05) |
+| Pouring sensitivity | Slider in the accessibility menu. Starts at 2x. One player found that lower values make exact pouring easier (Steam review, 2026-10-05); no other review names the slider |
 | Safe zone for TVs | Yes (patch of 2022-10-07) |
 | Delay of hints | Adjustable |
 | Metric and imperial units | Yes, in the pause menu (studio FAQ) |
 | Time pressure | None |
 | Voice output, subtitles | Nothing is spoken, so nothing to subtitle. No reader for menus found |
 | Width of view (field of view) | Not adjustable; some players feel sick |
-| 21:9 screens | Not supported properly |
+| 21:9 screens | Not supported properly. The safe-zone slider (patch of 2022-10-07) did not cure it for one player in July 2024 (09, point 15) |
 | Left-handed play | One reviewer complains (2022-10) |
-| Languages | 8. Players ask for Japanese, Korean, Ukrainian, Italian and Turkish; one Italian gave the game back for this reason (Steam reviews, 2022 to 2026) |
+| Languages | 8. 19 review texts miss their own (Turkish, Japanese, Korean, Ukrainian, Italian), and three of these players gave the game back for it; 14 find the translation bad or cut off (09, point 21) |
 
 ## 7. Saving
 
 - Free saving at any time and several automatic saves (Steam category "Save Anytime"; patch notes). A tip in the game says so too. Saves can be named; the list shows date, tokens, current job, pinned recipe and last product (074). Players use this to test: save, submit, look at the marks, load again.
-- Weak points: tubes float after loading; ticks in the pinned recipe can be lost; a new free game may overwrite the story (Steam review, 2026); Steam cloud was added four days after launch (patch of 2022-10-03).
+- Weak points: tubes float after loading; ticks in the pinned recipe can be lost; a new free game may overwrite the story (Steam reviews, 2022 and 2026); Steam cloud was added four days after launch (patch of 2022-10-03).
 
-## 8. Clumsy points, in order of pain
+## 8. Clumsy points, in order of pain (our own judgement)
 
-1. **Remembering a recipe.** At the open cupboard or fridge only the name of the recipe stays at the top; its amounts are gone (081). People take photos of the screen or write on paper: "I started taking recipe notes on a notepad" (Steam review, 2026).
+1. **Remembering a recipe.** At the open cupboard or fridge only the name of the recipe stays at the top; its amounts are gone (081). People take photos of the screen or write on paper: "I started taking recipe notes on a notepad" (P828, 2026).
 2. **Exact amounts.** Pour a bit, stop, look, pour a bit. No spoon, no scale, no "take 35 g".
 3. **Hands full.** The lid cannot be taken off in the air, a hidden rule that costs seconds each time.
 4. **Tap without view.** While one looks at the tap, the level in the pot is not shown.
-5. **Ticking steps by hand.** The game knows that 21 L are in the pot, but the player has to tick it himself.
+5. **Ticking steps by hand.** The game knows that 21 L are in the pot, but the player has to tick the step by hand.
 6. **Similar packs.** Finding "Ruggle Green" among 50 equal bags.
-7. **"Not enough room"** without the reason (too close to a wall, wrong angle).
+7. **"Not enough room"** without the reason. For several players it helped to move the vessel away from shelves and walls (09, point 9).
 8. **Nameless vessels.** With three products at work nobody knows which barrel holds what. Players wish to stick a note on it.
-9. **Slow walking.** "Your character walks like a geriatic moose with a walker" (Steam review, 2024-07; spelling as in the original).
+9. **Slow walking.** "Your character walks like a geriatic moose with a walker" (N170, 2024-07; spelling as in the original).
 
 ## 9. Ideas for our interface
 

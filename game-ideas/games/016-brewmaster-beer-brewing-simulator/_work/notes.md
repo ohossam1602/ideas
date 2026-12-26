@@ -253,3 +253,9 @@ DONE: wrote the facts of guide 2871251941 (story 26 letters, ranks, reputation, 
 NEXT: gm advisor 016, mend what it says, check + quotes, hand back.
 - PRICE CORRECTION (third teammate, 10:10): the similar-game prices read earlier were regional. US prices (cc=us pages): Potion Craft 19.99 (sale 7.99), PC Building Sim 19.99, House Flipper 24.99 (2.49), Cooking Sim 19.99 (4.99), Hundred Days 24.99 (7.49), Chocolate Factory 19.99 (4.99), Drink Factory 9.99 (6.99), Beer Manufacture 9.99 (6.39), Brewpub 17.99 (2.69), Travellers Rest 17.99 (12.59), Kombucha 0.99, VR Brewing 2.99. Brewmaster 17.99 (2.69) was right. The PRICES line above is wrong.
 FINISHED (third teammate, 10:11): one advisor consultation done (the "before hand-in" one) and its points mended; prices corrected; gm check 016 = form complete; gm quotes 016 = 11 left, all texts seen on pictures 002/005/035/036/037/043/063. NEXT: nothing, hand back.
+
+## 2026-12-26, second repair
+- All 1,185 review texts read in full and coded by hand; 113 short ones apart (M1-M113). Codes, rules and scripts in `_work/tmp/r2/`, result in `_work/counts.md` (written by `count.py`, never by hand). 08 and 09 are built from `_work/tmp/r2/tpl/` by `build.py`: change the template or run nothing, otherwise a later edit in 08/09 is overwritten.
+- 08 has new points 17 to 19 (idea, look of the house, easy start), 09 new points 21 to 23 (language, one product only, unfinished). Old numbers kept. 11 has a new improvement 33 (few words, every language) and a small table on what to do first.
+- All 12 gaps of checks/016-2.md mended; what changed and what only a live page could settle stands there ("Repaired", "Needs a page"). No page fetched, no web search.
+- New finding: the never-ending pump sound is named only from April 2023 on, so it probably came with the last patch of 2022-12-15 (guess).

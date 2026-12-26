@@ -33,7 +33,7 @@
 |---|---|
 | Valve's review interface, https://api.steampowered.com/IUserReviewsService/GetAppReviews/v1/ (app 1569200) | 1,298 reviews collected (979 positive, 319 negative) of 1,303 counted by Steam. 1,185 have a readable text (884 positive, 301 negative); all of these were read. The other 113 are only a word, a number or a sign. Languages: English, Chinese, Russian, German, French, Spanish, Portuguese, Ukrainian, Japanese, Korean, Italian, Turkish and others |
 
-Own counts (share per year, hours, how often a point is named) were made from these texts. Names of reviewers were never stored. Translations from other languages are our own.
+Own counts (share per year, hours, how often a point is named) were made from these texts: each text was read in full and coded by hand, then every code was tested with word lists in many languages. All figures with their review numbers stand in `_work/counts.md`. Names of reviewers were never stored. Translations from other languages are our own.
 
 ## 3. Press
 
@@ -41,7 +41,7 @@ Own counts (share per year, hours, how often a point is named) were made from th
 |---|---|
 | https://www.gamegrin.com/reviews/brewmaster-beer-brewing-simulator-review/ | Review 9/10 (Xbox Series, 2022-12-17): places, storage, sounds, freezes; pictures |
 | https://www.cgmagonline.com/review/game/brewmaster-beer-brewing-simulator-review/ | Review 7/10 (PC, 2022-10-07): water trick, blocked progress, hollow end; picture |
-| https://www.thexboxhub.com/brewmaster-beer-brewing-simulator-review/ | Review 3.5/5 (Xbox, 2022-11-27): controls, story as tutorial; pictures |
+| https://www.thexboxhub.com/brewmaster-beer-brewing-simulator-review/ | Review 3.5/5 (Xbox, 2022-11-27): controls, missing taste, story as tutorial; pictures |
 | https://www.playwatchread.nl/play/brewmaster-beer-brewing-simulator/ | Review 5.5/10 (PlayStation, Dutch, 2022-10-29): teaching, boredom; pictures |
 | https://www.nindiespotlight.com/game_profile.cfm?game=brewmaster-beer-brewing-simulator-switch | Review 6.8/10 (Switch, 2022-11-03): pace, price history |
 | https://www.nindiespotlight.com | Front page, only used to find the review |

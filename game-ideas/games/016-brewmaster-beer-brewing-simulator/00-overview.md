@@ -2,6 +2,8 @@
 
 **Before you read on:** the whole game is about making beer. That theme is **not for ours**. Beer appears in these files only so that you can understand how the game works. Clean themes that can carry the same play are soda and lemonade, syrup, tea blending, hot sauce, chocolate, cheese and sourdough bread. The full plan for a clean version is in `11-how-ours-could-be-better.md`.
 
+N and P numbers behind a quote, here and in all other files, are the numbers of negative and positive Steam reviews (list in `_work/counts.md`).
+
 ## Facts
 
 | Question | Answer | Source |
@@ -20,6 +22,7 @@
 | Camera | First person, no visible body, floating items in front of the player | own look at the pictures |
 | Players | One | Steam |
 | Age rating | PEGI 18 ("Use of Alcohol/Tobacco"), ESRB Mature 17+ | Xbox store, Nintendo store, Fireshine website |
+| Warning at the start | A black screen before the menu: "Do not try to replicate anything seen in-game in real life", with a note that alcohol can be hazardous to health | player's picture on Steam (steamcommunity.com, id 3387240491), read 2026-12-25, not kept |
 | Languages | English, French, German, Spanish, Brazilian Portuguese, Russian, Simplified and Traditional Chinese | Steam |
 | Modes | Brewmaster (story and progress) and Creative, also called Free Play (everything unlocked) | Steam, Wikipedia |
 | Achievements | 54 | Steam |
@@ -67,7 +70,7 @@
 | Play Watch Read (Netherlands) | 5.5/10 | 2022-10-29 |
 | Metacritic | no total score, fewer than four critics per platform | 2026-12-25 |
 
-Why the share on Steam falls (own reading of the reviews): there are hardly any new faults. The old bugs stayed, and later buyers find a game that nobody repairs any more (see 09, point 1).
+Why the share on Steam falls (own reading of the reviews): there are hardly any new faults since the last patch. The old bugs stayed, and later buyers find a game that nobody repairs any more (see 09, point 1).
 
 The game was a finalist, not a winner, at two award shows in 2023: Gee! Awards (informal learning) and TIGA Awards (best educational, serious or simulation game) (Auroch Digital blog, 2023).
 
@@ -81,14 +84,14 @@ The game was a finalist, not a winner, at two award shows in 2023: Gee! Awards (
 
 ## What makes it special
 
-- **Honest simulation.** The studio based its code on real brewing equations (TechRadar, 2022-10-03) and sent team members to a certificate course (Auroch Digital blog, 2023-01-16). Many real home brewers confirm that the process is right (08, point 3).
+- **Honest simulation.** The studio based its code on real brewing equations (TechRadar, 2022-10-03) and sent team members to a certificate course (Auroch Digital blog, 2023-01-16). 71 positive reviewers say that they brew or have brewed themselves, and 40 of them praise how true it is; 13 miss methods (08, point 3).
 - **No stress.** No timer, no debts, no angry guests, no game over. Even the season waits until the player opens the front door.
 - **Ingredients never run out.** Buy once, use for ever. That makes trying things free.
 - **A magazine instead of a mission list.** Every season a new issue lies by the door with two jobs, two recipes and articles about history.
 - **A product with your own face.** Name, label, bottle and glass are chosen by the player and can stand on a shelf at home.
 - **The studio says clearly what it is not:** no business management, no slapstick, no throwaway joke simulator (Steam post, 2022-09-22). In its own words: "PC Building Simulator or House Flipper, but for beer" (official FAQ).
 
-What holds it back is just as clear: bugs that were never repaired, slow and coarse handling, and nothing to work for once the story is over (09).
+What holds it back is just as clear, in the order in which the reviews name it: bugs that were never repaired, a studio that stopped, long waiting, clumsy menus and coarse pouring (09).
 
 ## The loops
 
@@ -111,7 +114,7 @@ The best pictures to look at first are listed in `images/index.md` under "Start 
 
 ## Who it is for
 
-- People who like to learn how things are really made (the largest group in the reviews).
+- People who like to learn how things are really made. True detail (189 of 884) and learning (163) are the two things that positive review texts praise most (08).
 - Real home brewers who want to try out recipes.
-- Tired people in the evening. About one of seven positive reviews calls the game calm or relaxing (own count).
+- Tired people in the evening. About one of seven positive review texts calls the game calm or relaxing (128 of 884, own count).
 - It is **not** for people who want goals, speed, laughter or company.

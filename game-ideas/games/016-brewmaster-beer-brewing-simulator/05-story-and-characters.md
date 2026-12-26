@@ -6,7 +6,7 @@ This file contains the whole story as far as it could be found. The theme (makin
 
 A friendly, slightly idealised British countryside of today. The sockets are British, the units can be metric or imperial, the clock and radio look like 1970. In this world everyone knows the local paper for home brewers, four small companies compete politely, festivals ask readers for special products, and nobody is ever angry, poor or in a hurry.
 
-The player owns a beautiful old house and has a new hobby. Why he is alone, where the house comes from and who he is stays open. The game never names him. Everyone calls him "brewer".
+The player owns a beautiful old house and has a new hobby. Why this person is alone, where the house comes from and who they are stays open. The game never names them. Everyone calls them "brewer".
 
 There is no danger and no enemy. The studio calls it "a very chill game" with a "cosy and positive" mood, and wanted to show the "diverse and independent spirit of homebrewing" (Steam post, 2022-09-22).
 
@@ -43,7 +43,7 @@ Shares: the first three from Steam, the other three from users of the tool WeMod
 2. **The magazine.** From the second season it prints requests from readers, and the hobby becomes useful to others.
 3. **An autumn.** A story goal asks for a product of the IPA family (005 shows it on "Day 1 of Fall").
 4. **Rosa writes.** There will be a competition every year, with results at the end of winter. She gives away that the judge loves caramel.
-5. **Growth.** The long method, then companies, then larger vessels. One goal asks for the basic wort plate chiller (translated). It counts only when no pump is in the line; one player was stuck on it until the author of a guide told him so (comments under that Steam guide, January 2026, and the player's own review, 2026-10-15).
+5. **Growth.** The long method, then companies, then larger vessels. One goal asks for the basic wort plate chiller (translated). It counts only when no pump is in the line; one player was stuck on it until the author of a guide told them so (comments under that Steam guide, January 2026, and the player's own review, 2026-10-15).
 6. **The end.** When all five chains are done, Jeff offers the last job: brew whatever you like. After it the seasons simply go on.
 
 **Is there an ending?** Yes, a quiet one (the last job above). No source shows or describes a final scene. One player with 65 hours writes that after the story there is little left except making more, collecting furniture and own recipes (Steam review, 2025-05).
@@ -82,12 +82,12 @@ The studio's own picture "Meet our team" shows all five as head-and-shoulders po
 
 | Opinion | Examples from Steam reviews |
 |---|---|
-| Pleasant and useful | "a bit of story sprinkled in there to make you try things out" (2023-02); "story with interesting characters, some sort of beer club and magazine" (2025-08) |
+| Pleasant and useful | "a bit of story sprinkled in there to make you try things out" (P465, 2023-02); "story with interesting characters, some sort of beer club and magazine" (P761, 2025-08) |
 | Glad about women in the cast | A Russian reviewer notes that brewing was women's work for centuries and is happy to meet women here (2026-07) |
-| Only a frame | "almost like a very long tutorial" (2025-05). A Russian and a Chinese reviewer call the story a mere excuse for recipes (2024-01, 2026-10) |
-| Annoying | "I don't know Jeff and I don't want to know Jeff" (2022-10) |
+| Only a frame | "almost like a very long tutorial" (P742, 2025-05). A Russian and a Chinese reviewer call the story a mere excuse for recipes (2024-01, 2026-10) |
+| Annoying | "I don't know Jeff and I don't want to know Jeff" (N19, 2022-10) |
 
-The strongest wish in the reviews is not a better plot, but **people who react**: faces at a fair, guests at the table, a local paper that writes about the player's product (09, points 10 and 12).
+15 positive review texts and one negative one like the story, the letters or the friends (own count). What others miss is not a better plot, but **people who react**: 26 texts ask for customers, guests or selling, one even for a local paper that writes about the player's product (09, point 12).
 
 ## 7. Why it works and where it fails
 
