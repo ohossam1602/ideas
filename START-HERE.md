@@ -14,10 +14,12 @@ Games from 065 on aren't written yet: their first step is writing, from what is 
 
 `game-ideas/progress.md` shows which games are `done` or `stuck`: nobody takes those, although they have no file in `claims/`. `claims/` shows which are being worked on now.
 
+**On 26 December 2026 the owner took 39 games off the list** (top of `game-ideas/games.md`; state `removed` in `progress.md`, a file "Removed from the list ..." in `claims/`). Nobody takes them; leave those files where they are. If you are in the middle of one, finish the step in hand, push, delete your claim and take the next free game.
+
 ## Take a game (before any work)
 
 1. `git pull --rebase`, then look into the folder `claims/`. A game with a file there is taken, also when the file says "Kept for …": those are worked on by people without GitHub, whose results come in later. Never touch them.
-2. If the owner named your game, take that one; otherwise the **highest number** that has no file in `claims/` and isn't `done` or `stuck`.
+2. If the owner named your game, take that one; otherwise the **highest number** that has no file in `claims/` and isn't `done`, `stuck` or `removed`.
 3. Make `claims/NNN.md` (for example `claims/041.md`) with one line: a first name or nickname, and the date. Commit that file alone and push.
 4. **If the push is refused,** somebody was faster: `git pull --rebase`. If your game's file now exists from somebody else (or the pull stops with a conflict on it), drop yours with `git rebase --skip` and take the next free game. The game is yours only once your push went through.
 
@@ -35,7 +37,7 @@ Games from 065 on aren't written yet: their first step is writing, from what is 
 
 Push everything and tell the owner in one line. Then read this page again and take the next free game, from the bottom up. Leave the `_work` folder where it is, but **delete your file in `claims/`** in the same push that sets the state in `progress.md`: `claims/` shows only games that are being worked on.
 
-**A finished game is finished, even with open points.** Write them into its `_work/notes.md` and go on. Nobody takes up a `done` or `stuck` game again before all 105 are through; then the owner says when the open points are looked at.
+**A finished game is finished, even with open points.** Write them into its `_work/notes.md` and go on. Nobody takes up a `done` or `stuck` game again before all games still on the list are through; then the owner says when the open points are looked at.
 
 ## What is different from the old PC
 

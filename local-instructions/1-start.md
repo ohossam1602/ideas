@@ -17,7 +17,7 @@ The person sends you the same prompt every time, word for word. **Each prompt me
 2. **Otherwise start afresh.** Download the repository anew (below), even if you have an older copy: claims, progress and these rules may have changed. Leave older folders and ZIPs as they are.
 3. You work **from the top to the bottom of the list: 001, 002, 003 and so on.** Take the **lowest** number that fits. A game fits if all three are true:
    - it has no file `claims/NNN.md`, or that file begins with `Kept for the one Claude without GitHub`;
-   - `game-ideas/progress.md` doesn't show it as `done` or `stuck`;
+   - `game-ideas/progress.md` doesn't show it as `done`, `stuck` or `removed` (the owner took 39 games off the list on 26 December 2026);
    - you haven't handed it over already: it isn't in `DELIVERED.txt`, there is no `NNN-result.zip` of yours, and you didn't deliver it earlier in this chat. (`DELIVERED.txt` is your own list and lies beside the download folders, not in them. Make it if it is missing. GitHub shows your games as `done` only some time after the ZIP.)
 4. Those with GitHub access work from 105 backwards (104, 103 ...) towards you. A game with any other file in `claims/` is theirs: leave it out, even if it seems to stand still. If no game fits, say so and stop.
 

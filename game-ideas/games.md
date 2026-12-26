@@ -1,5 +1,51 @@
 # The games
 
+## Taken off the list by the owner, 26 December 2026 (39)
+
+Nobody works on these any more. The numbers of the other 66 stay as they are. Folders and finished manuals stay where they are.
+
+- 007 Fast Food Simulator
+- 010 Lawn Mowing Simulator
+- 013 Bakery Simulator
+- 014 Firefighting Simulator – The Squad
+- 015 Farming Simulator 25
+- 016 Brewmaster: Beer Brewing Simulator
+- 017 Hotel Renovator
+- 018 Chef Life: A Restaurant Simulator
+- 019 Aquarist
+- 020 Electrician Simulator
+- 025 Espresso Tycoon
+- 026 Garden Life: A Cozy Simulator
+- 027 Pets Hotel
+- 028 Animal Shelter Simulator
+- 029 Zoo Simulator
+- 030 ContractVille
+- 031 House Builder
+- 032 Kebab Chefs! Restaurant Simulator
+- 033 Coffee Caravan
+- 034 Food Truck Simulator
+- 044 Madison
+- 047 Somerville
+- 048 Pools
+- 049 Gylt
+- 050 White Shadows
+- 053 Hello Neighbor 2
+- 054 Granny
+- 060 Squirrel with a Gun
+- 063 DEEEER Simulator
+- 064 I Am Bread
+- 065 I Am Fish
+- 071 Moving Out
+- 075 Only Up!
+- 076 A Difficult Game About Climbing
+- 077 Party Animals
+- 082 Unravel Two
+- 086 Stranded Deep
+- 092 Survival: Fountain of Youth
+- 104 Sackboy: A Big Adventure
+
+## The whole list as it was (105)
+
 ### Tactile Job, Food, Renovation, Animal & Craft Simulators (34)
 
 1. Supermarket Simulator

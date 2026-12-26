@@ -11,7 +11,7 @@ If it stops, open the same task again and write **continue**.
 
 ## 1. The goal
 
-For each of the 105 games in `games.md` we want one extremely detailed manual: 13 files, `00-overview.md` to `12-sources.md`, plus 50 to 100 pictures with `images/index.md`. We are a game studio. Our designers and artists must never have to research that game again. Quality comes before speed. Nothing is invented: what can't be found is written as "not found", with where you looked.
+For each game still on the list in `games.md` (66 of 105 since 26 December 2026) we want one extremely detailed manual: 13 files, `00-overview.md` to `12-sources.md`, plus 50 to 100 pictures with `images/index.md`. We are a game studio. Our designers and artists must never have to research that game again. Quality comes before speed. Nothing is invented: what can't be found is written as "not found", with where you looked.
 
 **Where it stands (25 December 2026):** 64 manuals are written and checked at least once, 37 of them repaired, 10 checked twice. None has passed yet. 41 are not written, but their Steam facts, reviews and pictures are already collected in `_work`.
 
@@ -71,7 +71,7 @@ Everything else in `instructions.md` stays in force, above all sections 4 to 7: 
 5. **Begun, not written:** 065 (its `_work/handover.md` tells how far it came)
 6. **Not begun:** 066 to 105, by number
 
-Skip whatever `progress.md` shows as `done`.
+Skip whatever `progress.md` shows as `done` or `removed`.
 
 ## 8. The loop for one game
 
@@ -134,10 +134,10 @@ If your memory was shortened in between, do the same: read this file and `progre
 
 Short and in plain words, one or two sentences: at the start, after the first game that is `done` (with its folder), after every ten more, and at the end. Say honestly what isn't finished. Don't ask questions you can settle yourself: write doubts under "Questions for the owner" in `progress.md` and go on.
 
-## 12. At the very end (only when all 105 games are through and the owner says so)
+## 12. At the very end (only when all games still on the list are through and the owner says so)
 
 1. Take every `stuck` game once more, one at a time: set it to `repairing`, then `start.py NNN` prepares a further repair, then a further check. Add to that checker's message: "Treat this round like round 3." If it still doesn't pass, it stays `stuck`.
-2. `games/INDEX.md`, `games/LESSONS.md` and `games/GAPS.md` exist, but cover only the first 64 games. Have one fresh teammate per file extend them to all 105, one after the other, and correct what the repairs have changed.
+2. `games/INDEX.md`, `games/LESSONS.md` and `games/GAPS.md` exist, but cover only the first 64 games. Have one fresh teammate per file extend them to all games still on the list, one after the other, and correct what the repairs have changed.
 3. Bring `progress-report.md` up to date. Clear nothing away: the owner decides about the `_work` folders.
 4. Stop the watches. Tell the owner it is finished: how many are done, how many are stuck and why, and how big `games` is.
 
