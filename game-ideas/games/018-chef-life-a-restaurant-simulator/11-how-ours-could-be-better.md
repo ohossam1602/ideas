@@ -4,12 +4,15 @@ Numbers such as 09-4 point to the headings in `09-what-players-disliked.md`, 08-
 
 ## Keep as an idea
 - Cooking in the real order with one small action per step, in a still close-up (08-1, 08-8).
-- Separate switches for pressure and help, changeable any time, with no lost rewards (08-3).
+- Separate switches for pressure and help, with no lost rewards (08-3). In ours they can be changed at any time; there only in the morning, from day 4.
 - A free plating desk whose saved designs are served to guests (08-2).
 - Dishes that grow in depth: the same dish, later made from scratch (08-4).
 - A day with a calm morning (menu, goods, preparation) and a tense evening (08-6).
-- Walking the room in third person, working in close-up: comfortable for many (08-7, 08-12).
+- Walking the room in third person, working in a still close-up: it spares some players motion sickness (08-12). Others get dizzy from turning between the stations (09-21), so the camera needs care (improvement 22).
 - Rewards in looks: walls, furniture, plates, the chef's clothes (08-2).
+- A big goal with two opposite roads: honest dishes at the lowest price, or fine dishes at a high one (01, section 2). Both are good; the player says with the menu what kind of house this is. Its weak side is improvement 26.
+- Evening training with no clock, and a bench for own recipes (08-16).
+- Cooking in the middle, with buying, planning, team and room around it (08-14).
 
 ## Drop
 - **Food that disappears at opening** and prepared work that is lost without warning (09-9).
@@ -21,6 +24,18 @@ Numbers such as 09-4 point to the headings in `09-what-players-disliked.md`, 08-
 - **Not for ours:** pork (bacon, ham, sausage), wine and other alcohol in recipes and flambé, beer taps and bottle shelves as décor. Replacements: turkey or beef bacon, smoked chicken sausage, stock with grape juice and vinegar for wine, a torch or smoke finish for flambé, a juice and coffee bar with shelves of syrups and jars.
 
 ## Improvements
+
+The numbers are fixed names, not an order. By what the reviews say, this is the order of work (N of the 476 negative reviews, P of the 1,000 positive ones read):
+
+| First | Improvements | Why |
+|---|---|---|
+| 1 | 1, 2, 3 (way out, saving, no dead ends) | Faults are the most frequent complaint of both groups (N 216, P 165), and they weigh so much because a day cannot be loaded again |
+| 2 | 4, 5, 25 (one key, short lesson, two depths) | Controls (N 119, P 94) and teaching (N 80, P 77) stand in 38 % and 25 % of the negative reviews written in the first two hours |
+| 3 | 8 (a whole meal) | The most frequent wish for content among those who like the game (P 82) |
+| 4 | 9, 10, 14 (team, quiet staff, fair patience) | Staff (N 34, P 75) and time pressure (N 44, P 63) spoil the calm that 93 positive reviews praise |
+| 5 | 6, 7, 23, 24, 26 (late game, changing days, freedom, award) | Sameness (N 47, P 46), little freedom (N 38, P 55) and the dull late game (N 9, P 53) end the long play |
+| 6 | 12, 13, 19, 21 (nothing lost, dishwasher, all versions, speed) | Single rules that annoy and should be cheap to do better (guess) |
+| 7 | 11, 15 to 18, 20, 22, 27 | Co-op (N 9, P 48) is a real wish but probably the most costly of all to build (guess); the rest rounds off |
 
 ### 1. A way out of every screen (answers 09-1)
 Every close-up has one fixed back button that cannot fail. A pause-menu entry "reset the kitchen" lifts fallen pots, frees staff and keeps the day's progress. The game logs which state it had to leave, so faults can be found.
@@ -88,6 +103,21 @@ A run button, skip for seen scenes, "wait until opening" from the door, and a pr
 ### 22. Room for every screen and stomach (answers 09-13, 09-21)
 Ultrawide support, camera speed, field of view, a centred chef option, no forced camera swings.
 
+### 23. Days that differ (answers 09-22, 09-4)
+Each day has one thing the player did not plan: a market with only half the goods, rain that brings soup eaters, a school class at noon, an old guest's birthday. The daily task asks for a decision, such as what to cook when the fish comes late, not for the same dish five times. A mastered step gets quicker by itself.
+
+### 24. Your menu, your hours, your kitchen (answers 09-23)
+The player sets how many dishes are on the card, when the doors open and how long, and can rebuild the kitchen at any time outside service, also at night when a new dish shows what is missing. A house without meat or without fish works from the first lesson to the last goal.
+
+### 25. Two depths for every dish (answers 09-24, keeps 08-1)
+Each dish exists in full craft and in a short form with fewer steps, chosen dish by dish on the menu board. The full form earns a better mark, the short one is no shame. After a break of some weeks the game offers a one-minute refresher at the board.
+
+### 26. An award of our own (answers 09-22, 09-4)
+In this game the way to the award is 10 to 15 good evenings with one kind of menu; one player needed a video beside it to get through (N57). In ours each good evening on the road is a different test: a table for one, a full house, a guest who sends a plate back, a menu from the leftovers of the week. The two roads stay, and after the first award the other one opens as a new season of the house. **Warning:** the guide in Chef Life is a real, licensed brand. Its name, its red sign, its star and the names of its awards must not be used or imitated; we need a guide, a sign and award names of our own.
+
+### 27. Say how long you look after it (answers 09-8)
+A list of known faults inside the game, with "being mended", "mended" or "will stay". Faults that lock the player or cost a saved game come before every add-on. When the work on the game ends, say so openly, with a last patch for what still blocks.
+
 ## On phones
 - **Gestures:** tap to chop on a moving guide, swipe to turn, draw a circle to stir, pinch and drag to plate. Big targets, portrait for the close-up, optional landscape.
 - **Sessions:** split the day into two saves, "morning" (3 to 5 minutes) and "evening" (5 to 8 minutes, two or three tables). Pause any moment.
@@ -107,7 +137,7 @@ Ultrawide support, camera speed, field of view, a centred chef option, no forced
 Each was checked against the nine games in `10-similar-games.md`; none of them does it (our judgement).
 
 ### 1. Apprentices who copy your hands
-A helper learns a dish by watching the player cook it: the amount of salt, the order, the shape of the plate, and sometimes the mistake. The player can correct him by cooking it again beside him. Automation becomes something the player has built, and the brigade cooks in the player's style (answers 09-4).
+A helper learns a dish by watching the player cook it: the amount of salt, the order, the shape of the plate, and sometimes the mistake. The player can correct the helper by cooking it again side by side. Automation becomes something the player has built, and the brigade cooks in the player's style (answers 09-4).
 
 ### 2. The plate comes back
 No score pops up. The returned plate is the review: sauce left means too salty, a picked-out herb means too strong, bread wiping the plate clean means success. Regulars leave a note on the napkin. Reading plates becomes a skill (answers 09-12).

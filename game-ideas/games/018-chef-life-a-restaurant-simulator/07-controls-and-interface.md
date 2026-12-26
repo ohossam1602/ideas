@@ -4,7 +4,7 @@ Keys and buttons are read from the pictures named beside them or from player rev
 
 ## 1. In short
 
-- **With a gamepad it is good, with keyboard and mouse it is the second most named reason for bad reviews** (about 106 of 476 negative reviews, own rough count).
+- **With a gamepad it is good, with keyboard and mouse it is the second most named complaint of the bad reviews, after faults** (106 of the 476 negative reviews name keys, mouse, camera or pad, 119 with menus and icons; 77 and 94 of the 1,000 positive ones read).
 - The studio thought in pad buttons first. On a keyboard each kind of action got its own key, and the player never knows whether the next step wants E, F, Space, an arrow or the mouse.
 - Hand movements themselves (cut, turn, stir) feel right. The trouble lies in all that comes between them.
 
@@ -66,7 +66,7 @@ The Xbox button for "Chef sense" was not found.
 - **Switch:** ZL and ZR zoom at the plate, L turns the meat over, R switches the stove, B leaves the view, X cancels the piece in hand, Y goes to the next step (`011-steak-being-flipped.jpg`, `044-plating-editor-four-steps.jpg`).
 - **PS5:** vibration and the resistance of the triggers are used (PlayStation store).
 - **Press:** GameGrin, WayTooManyGames, But Why Tho and ActuGaming all advise a pad. "Using a controller, on the other hand, removes these issues almost completely" (WayTooManyGames).
-- **Steam Deck:** made better with patch 4 in June 2023.
+- **Steam Deck:** made better with patch 4 in June 2023. The Steam page lists only "Partial Controller Support".
 - **Touch:** no phone version exists.
 
 ## 4. What lies on the screen during work
@@ -110,7 +110,7 @@ Pause menu: "Codex" (all lessons to read again), "Preferences" (help switches) a
 
 | Tab | What is known |
 |---|---|
-| Game | "Respawn character" to free a stuck chef (added in March 2023 as a temporary option, Steam news) |
+| Game | "Respawn character" to free a stuck chef: Esc, Options, at the bottom of the first tab; it puts the chef down near the place and nothing is lost (added on 10 March 2023 as a temporary option, Steam news; explained in the studio's answers of March and July 2024, which call the tab "General") |
 | Accessibility | Hold buttons, larger voice subtitles, subtitles shown longer, voice positions, dialog background animations (section 7) |
 | Controls | Keys can be changed, though not all (players); mouse sensitivity options, tuned on 3 March 2023 (Steam news) |
 | Graphics | Contents not found. The developers point owners of ultrawide screens to borderless mode (answer to a Steam review), so there is a window setting |
@@ -123,12 +123,12 @@ Since February 2024 there are also settings that make some texts larger (Steam n
 
 ## 6. Learning the game
 
-- **Length:** three game days with Kassim, for many two hours, for one three (players). That is as long as the time in which Steam gives the money back, so some buyers never see the real game. Since June 2023 "Quick start" skips the lessons.
+- **Length:** three game days with Kassim, for several players about two hours, for one three. 18 negative and 8 positive reviews call it too long or dislike being held in it. That is as long as the time in which Steam gives the money back, so some buyers never see the real game. Since June 2023 "Quick start" skips the lessons.
 - **Good:** you learn by cooking three real dishes; each new station brings a short lesson. "very thorough and helpful" (player, 16 helpful votes).
 - **Weak:**
   1. "After the tutorial, you are completely on your own" (Finger Guns). Many rules appear nowhere: that the heat lamps are emptied at the opening, that the bell calls the waiter back, that assistants can wash dishes. One player found this last one only when the third helper came.
   2. Lessons are texts that vanish. Who clicks too fast must know that the Codex exists.
-  3. Until patches in 2023 the plating lesson could trap the player; at least nine negative reviews describe it.
+  3. The plating lesson can trap the player, in reviews from March 2023 to January 2025; 14 negative reviews and 1 positive one tell of it, one of these of the photo view of the plating screen, in August 2026 (N426). The studio's way out (answer to N53, March 2023): put down the smallest amount of every ingredient, confirm, then choose "use this plating" (translated).
   4. Some words don't say what to do: "Instructions are very very vague" (player), and "the game doesn’t explain the packaging concept of the game at all" (player, 16 helpful votes).
 
 ## 7. Help and access
@@ -149,7 +149,7 @@ Since February 2024 there are also settings that make some texts larger (Steam n
 | Dialog background animations | Off for calm eyes |
 
 - From day 4 they can be changed every morning until the goods are stored (player guide), and achievements stay open.
-- **In the players' praise the switches come third, after the hands-on cooking and the plating** (08, point 3). A review with 114 helpful votes praises them as friendly for autistic players.
+- **In the players' praise the switches come fourth, close behind the plating and the pull of "one more day"** (149 of the 1,000 positive reviews read; 08, point 3). A review with 114 helpful votes praises them as friendly for autistic players.
 - **Missing:** colour-blind mode, timers on the screen, one-hand play, a left-handed layout (none found). Larger text came late and only for some texts (February 2024, section 5).
 - **Badly drawn:** the switches read "O" and "I" like on a power button, and others only change from orange to grey. A Korean player had them the wrong way round for ten hours.
 
@@ -157,17 +157,19 @@ Since February 2024 there are also settings that make some texts larger (Steam n
 
 - Only automatic, three places, cloud on Steam. You can't save by hand.
 - Leaving during an evening throws you back to before the opening; a warning came in June 2023.
-- One faulty save can cost everything: "ALL goes away in an instant" (player, 25 h). About 14 negative reviews are about saving or dead ends (09, point 15), and a word search finds at least five that ask to save by hand.
+- One faulty save can cost everything: "ALL goes away in an instant" (player, 25 h, May 2023, before patch 4 repaired the save system on 22 June 2023; lost or broken saves were still reported in 2024 and in January and April 2025). 26 negative and 25 positive reviews are about saving or dead ends (09, point 15); 20 and 16 of them miss saving by hand or have to replay a whole day.
 - "Respawn character" in the options frees a stuck figure since March 2023.
 
 ## 9. Comfort and screens
 
-- No ultrawide support; a player quotes the developers' answer that it was not a priority. 29 reviews name it (22 negative, 7 positive).
-- Quiet third-person view: 13 positive reviews are thankful that they feel no motion sickness; 11 reviews (6 negative, 5 positive) still do (fast camera, narrow kitchen).
+- No ultrawide support; a player quotes the developers' answer that it was not a priority (N171, February 2024). 24 negative and 6 positive reviews miss it. The studio's answers of 24 February 2023: play in borderless mode (N11, N13).
+- Quiet third-person view: 14 positive reviews are thankful that it spares them motion sickness; 5 negative and 7 positive ones feel it all the same (fast camera, narrow kitchen).
 - The look speed was far too high at launch; patched on 3 March 2023.
 - Letters are small on a television and on the Switch screen (guess from pictures); since February 2024 a setting enlarges some texts (Steam news).
 
 ## 10. What is clumsy, most important first
+
+The order is our own judgement; the reviews were counted only as a whole (09, points 2 and 18).
 
 | # | Problem | Voice | Better |
 |---|---|---|---|
@@ -186,6 +188,6 @@ Since February 2024 there are also settings that make some texts larger (Steam n
 
 1. **Design for mouse, pad and finger from the first week,** and test each action with all three.
 2. **The object is the button.** The outlined thing with one word beside it works without any lesson.
-3. **Pin a recipe** is a great little tool: it lets the player learn at his own speed. Let it fade as he improves.
+3. **Pin a recipe** is a great little tool: it lets players learn at their own speed. Let it fade as they improve.
 4. **Help switches without shame:** no word such as "easy", no loss of rewards, changeable in the middle of work.
 5. **Explain a rule at the moment it bites,** for example a note at the lamp that it empties at opening, with a button to move the food to the fridge.

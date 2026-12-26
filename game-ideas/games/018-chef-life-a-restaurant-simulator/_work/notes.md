@@ -446,3 +446,9 @@ DISLIKES (N of 476 / P of 1000): bugs 170-210 / ~130 · controls+UI 106-116 / ~6
 - Facts re-looked up in saved pages: review totals, SteamCharts peaks, review history months, console dates, studio facts, stations table, add-on prices and contents, press scores, system needs, PlayStation rating.
 - Also reopened: 011 012 015 016 017 018 024 025 028 033 038 040 044 057 065 069 070 076 077 081 082 (45 pictures in all this session).
 - Advisor's second list mended: rounded month percentages, saltimbocca P A (057 shows ham and a wine bottle), note on hidden pork/wine, improve "bar", save-by-hand count, Switch cancel, Deku 19 March, "positive" marks in 09. OpenCritic 56th percentile is on the reviews page. hours.py: 71 hour claims, 0 mismatches. Manual is ready to hand in.
+
+## 2026-12-26 SECOND REPAIR (after checks/018-2.md)
+- All 1,495 fetched reviews read in full and coded by hand: N1 to N476, P1 to P1000, M1 to M19 (only a word or a sign). Rules `_work/tmp/r2/scheme.md`, codes `codes-neg.tsv` and `codes-pos.tsv`, script `count.py` (run it from the game's folder or r2; it writes `_work/counts.md`). The counts in the older sections of these notes are out of date: use counts.md.
+- 08 and 09 written anew: old numbers kept, new points 08-13 to 08-18 and 09-22 to 09-24, tables by frequency, studio answers and patches beside each complaint. 11 has improvements 23 to 27 and an order of work.
+- All 389 studio answers and 17 news posts read; the answers carry no date, so the review's date is given.
+- No page opened, no web search used. What needs a page is in checks/018-2.md, "Needs a page".

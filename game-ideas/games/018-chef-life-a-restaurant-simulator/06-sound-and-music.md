@@ -4,10 +4,10 @@ We could read and look, but not listen: this file rests on press, player reviews
 
 ## 1. In short
 
-- **Best:** the kitchen noises. Cutting, sizzling and the chatter of guests are praised by nearly everyone who speaks of sound.
-- **Middling:** the music. It is modern, lively and cheerful, gets repetitive, and does not fit everybody's idea of a French kitchen.
-- **Worst:** the short calls of the helpers, repeated all evening, and faults that let the sound vanish.
-- About 65 of the 1,476 collected reviews say something about sound, few for a game that players otherwise describe in detail (own count).
+- **Best:** the kitchen noises: the cutting, the sizzling and the chatter of guests. 10 of the 1,000 positive reviews read (a sample of 2,540) praise them.
+- **Middling:** the music. It is modern, lively and cheerful, gets repetitive, and does not fit everybody's idea of a French kitchen. 12 positive reviews like the music or the sound as a whole; 8 positive and 4 negative ones dislike the music or a single noise.
+- **Worst:** the short calls of the helpers, repeated all evening (nagging and sulking are named by 40 positive and 15 negative reviews: 09, point 6), and faults that let the sound vanish (6 and 15).
+- Leaving the helpers' calls aside, sound is a side matter in the reviews: about 20 of the 476 negative and about 30 of the 1,000 positive ones read judge it (own count).
 
 ## 2. Music
 
@@ -29,7 +29,7 @@ We could read and look, but not listen: this file rests on press, player reviews
 | "understated but pleasant" (player) | "might want to put on your own music" (3rd-strike) |
 | "decent" (WayTooManyGames, sound 6.5 of 10) | "After a while you want to make it eat its own notes" (player, translated) |
 
-One player asks for blues and jazz. At least five say that they play their own music or a video beside the game, which shows two things: the songs don't hold for 50 hours, and the game leaves the head free.
+One player asks for blues and jazz. Five play their own music, a video or an audiobook beside the game, or wish to (P204, P506, P552, P776, P811), which suggests two things: the songs don't hold for 50 hours, and the game leaves the head free (our reading).
 
 ## 3. Kitchen sounds
 
@@ -37,7 +37,7 @@ One player asks for blues and jazz. At least five say that they play their own m
 - "You get your sizzles, your satisfying chops" (player). Another names the hiss of pans, the hum of the fridges and the chatter of guests as the three things that make the room believable.
 - A Korean player sums up: "There's no story, but the sound is delicious."
 - 3rd-strike hears "exactly" what one expects from a restaurant and names the talking guests as the reason why the room feels alive.
-- **Known weak spots:** the grater is "too darn loud and too bloody weird"; an old man's cough comes back many times a day; the plate lands a moment before its sound (three players).
+- **Known weak spots:** the grater is "too darn loud and too bloody weird"; an old man's cough comes back many times a day; the plate lands a moment before its sound (one player each: P148, N448, N132).
 
 ## 4. Voices
 
@@ -53,14 +53,14 @@ One player asks for blues and jazz. At least five say that they play their own m
 | Hiss of the pan | Tells that the fat is hot and food cooks (guess from descriptions) |
 | Alarm of pots and machines | Says that something is ready or about to burn |
 | Small bell at the pass | You press it when plates are ready; the waiter comes (`058-at-the-pass-with-bell.jpg`) |
-| Call of a helper | He is free or something is missing |
+| Call of a helper | The helper is free or something is missing |
 | Guests' chatter | Tells how full the house is (guess) |
 
 **Weakness:** the alarm is partly sound only. "you have to play with sound on or else you miss the alarms completely" (player). There is no list of running timers on the screen. Deaf players, people on a bus and people with their own music lose food without knowing why. The option "Show voice positions" (`076-accessibility-options.jpg`) helps with calls, not with pots.
 
 ## 6. Technical faults
 
-At least sixteen reviews from all four years report missing or broken sound: no music from the start, silence after some hours, nothing after plugging in a headset, chopping heard late. A restart usually helps, for one player not even a new installation did. No patch note names a repair.
+21 reviews (15 negative, 6 positive, from 2023 to 2026) report missing or broken sound: no music from the start, silence after some hours, nothing after plugging in a headset, chopping heard late. A restart usually helps, for one player not even a new installation did. No patch note names a repair.
 
 ## 7. What a new game can learn
 

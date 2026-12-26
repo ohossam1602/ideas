@@ -6,8 +6,8 @@ Full spoilers. "Player" means a Steam review; "translated" means put into Englis
 
 - **Idea:** two friends from cooking school bring an old, closed restaurant back to life and lead it from steak with fries to a star.
 - **Weight:** the story is a thin thread through a game about work. "that's as far as the story goes" (3rd-strike). It gives goals and faces, not surprise or feeling.
-- **Length:** players who write about the award had played 80, 109 and 126 hours; one names game day 62. One very keen player was through in under 15 days of real time.
-- **The best "story"** is the one the player lives: a helper who could only clean on day 1 serves gastronomic plates on day 40.
+- **Length:** players who write that they won the award had played 109, 126 and about 170 hours by then (P843, N57, P77, P679); P843 names game day 62. One very keen player was through in under 15 days of real time.
+- **The best "story"** is the one the player lives: a helper who could only clean at first ends up cooking whole fine dishes alone (our reading).
 
 ## 2. The world
 
@@ -22,12 +22,12 @@ A nameless French-looking town of today. You see one street: pale house fronts, 
 | **3. First evening** | Day 4 | Two tables, three guests. Kassim has hired the waiters without asking you |
 | **4. Faces come in** | about days 5 to 30 | The star chef Hyppolite wants to see regular guests. Horace, a building foreman, knows the house from old times. Camila, an influencer and a man from the city hall look in. Each leaves a card on your cork board |
 | **5. The team** | about days 7 to 35 | Kassim starts to cook. Adele joins, later Jiro. Each has personal task sets, one every five levels (a player guide lists four for Kassim, three for Adele, two for Jiro), and grows with them |
-| **6. Three friendship dishes** | at the end of each task line | Each helper creates a dish of his own and gives you the recipe: Kassim tuna with herbs, Adele lamb chops with honey, Jiro a tower of vegetables |
+| **6. Three friendship dishes** | at the end of each task line | Each helper creates a dish of their own and gives you the recipe: Kassim tuna with herbs, Adele lamb chops with honey, Jiro a tower of vegetables |
 | **7. The guide** | from the middle of the game | First you are only mentioned. Then you choose your way: fair prices and dishes everybody likes for the Bib Gourmand, or high prices and fine dishes for a star. You must hold the right menu for 10 to 15 evenings |
 | **8. Celebration Service** | when all story lines are done | One private evening for the people you met. No helpers, no waiters: you alone cook the three friendship dishes, at least seven plates |
 | **9. After** | | You stand in a very dirty restaurant, and the game goes on without end. No new story follows |
 
-**What is good in this:** the last evening turns the game round. For weeks your helpers have cooked for you; now you cook their dishes for them. It is the one scene in which work and story say the same thing. **What is weak:** the way there. Part 7 asks to repeat one menu for a dozen evenings, which a player calls dull (translated), and until patch 5 of March 2024 a fault could stop the last evening.
+**What is good in this:** the last evening turns the game round. For weeks your helpers have cooked for you; now you cook their dishes for them. It is the one scene in which work and story say the same thing. **What is weak:** the way there. Part 7 asks for 10 to 15 good evenings with one kind of menu; one player found the end of that road so dull that a video ran beside it (N57, 126 h), and a fault could stop the last evening. Patch 5 of 21 March 2024 names the repair; a review of the next day still can't place the seventh dish (P279, perhaps played before the patch).
 
 ## 4. The people
 
@@ -47,7 +47,7 @@ Whether Camila and the influencer are the same person was not found.
 
 ### Kassim, the most talked-about person
 
-No other figure gets so many lines in the reviews, and opinions are split.
+8 negative and 24 positive reviews name him, against 6 and 10 for Adele and 2 and 7 for Jiro (word search), and opinions are split.
 
 - **For him:** "very endearing" (player, translated), "your buddy" (player). Players enjoy that the friend who could only sweep on day 1 becomes an equal cook.
 - **Against him:**
@@ -60,7 +60,7 @@ No other figure gets so many lines in the reviews, and opinions are split.
 
 ### Adele and Jiro
 
-They come late, have few lines and are known mostly by what they cook and what they refuse to do. Adele hates making fries, so one player joked that he orders fries from her every evening. Three players name Jiro kindly: he is useful, silent and, one adds, the only good-looking one.
+They come late, have few lines and are known mostly by what they cook and what they refuse to do. Adele hates making fries, so one player jokes about ordering fries from her every evening. Three players name Jiro kindly: he is useful, silent and, one adds, the only good-looking one.
 
 ## 5. How the story is told
 
@@ -87,7 +87,7 @@ They come late, have few lines and are known mostly by what they cook and what t
 | Player | "the minor story elements are generic and poorly written" |
 | Player, 100 h | No story that stays in the heart, but fun without end in cooking (translated) |
 
-**Pattern:** almost nobody buys or leaves the game because of the story. But about 25 reviews complain that an improved dish replaces the old one (09, point 14), and where a story task asks for the old version, the thin story becomes a wall.
+**Pattern:** story is a side matter. 30 of the 1,000 positive reviews read like the people and the small tales; 6 other positive reviews and 2 negative ones find the story thin. But 13 negative and 21 positive reviews complain that an improved dish replaces the old one (09, point 14), and where a helper's task asks for the old version, the thin story can become a wall; reports on that differ.
 
 ## 8. What a new game can learn
 

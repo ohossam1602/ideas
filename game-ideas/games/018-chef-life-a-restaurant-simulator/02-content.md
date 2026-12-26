@@ -123,7 +123,7 @@ Everything that is in the game, as tables. Sources: the recipe list of a player 
 
 ### Specialities: which dishes each assistant makes faster
 
-A helper cooks his or her own speciality faster (a yellow mark at the end of the bar over the head, a player says). The lists come from a player guide of June 2026 that cooked each dish at the highest tier (Steam guide "Sous Chef Dish Compatibility"); some dishes, and all pizzas, belong to nobody. Dishes with pork or alcohol keep their marks from the tables above (boeuf bourguignon or veal shank, for example) and are **not for ours**.
+A helper cooks his or her own speciality faster (a yellow mark at the end of the bar over the head, a player says). The lists come from a player guide of June 2026 that cooked each dish at the highest tier (Steam guide "Sous Chef Dish Compatibility"); some dishes, and all pizzas, belong to nobody. The guide "From Rags to Riches" adds that some dishes are "bugged": the fitting helper is not faster with them. Dishes with pork or alcohol keep their marks from the tables above (boeuf bourguignon or veal shank, for example) and are **not for ours**.
 
 | Assistant | Dishes of the base game |
 |---|---|
@@ -142,7 +142,7 @@ Of the add-on dishes, the guide ticks one helper each for cassoulet, fish soup a
 | Tokyo Delight (up to three improvements each) | Eight dishes: assorted maki · assorted nigiri · tempura and gunkan maki · gyoza and chahan (fried rice) · Japanese curry · miso ramen · "Tokotsu" ramen (so spelled in the game's recipe book) · okonomiyaki (Steam guide, 2026) |
 | Cooking Lab | No fixed dishes: the player's own combinations, "thousands" by the studio's words |
 
-The flags above come from the dish names (SteamAH) and from the few ingredient lists seen in pictures: the veal and ham roll shows a ham leg and a wine bottle (`057-assistant-works-during-service.jpg`), so a sauce elsewhere may hide wine too. By general cooking knowledge, not from a source on this game, tonkotsu is a pork-bone broth, gyoza, ramen and curry are often made with pork, a cordon bleu is usually filled with ham and stuffed cabbage with pork. The game's own ingredients for the Japanese dishes, for the sea bass cordon bleu and for the green cabbage with two meats (level 29) were not found: treat them as **not for ours** until checked.
+The flags above come from the dish names (SteamAH) and from the few ingredient lists seen in pictures: the veal and ham roll shows a ham leg and a wine bottle (`057-assistant-works-during-service.jpg`), so a sauce elsewhere may hide wine too. By general cooking knowledge, not from a source on this game, tonkotsu is a pork-bone broth, gyoza, ramen and curry are often made with pork, a cordon bleu is usually filled with ham, stuffed cabbage and stuffed tomatoes "with two meats" often hold pork, and mussels marinière, osso buco and white butter sauce are usually made with white wine. The game's own ingredients for the Japanese dishes, for the sea bass cordon bleu, the green cabbage (level 29) and the tomatoes with two meats (level 15), and for the sauces just named, were not found: treat them as **not for ours** until checked.
 
 ### Not for ours, and clean replacements
 
@@ -161,7 +161,7 @@ The flags above come from the dish names (SteamAH) and from the few ingredient l
 
 - **Every improvement keeps the idea and changes one or two things:** a better main good, a new side, a new technique, a finer shape. The player recognises the dish and still has something new to learn.
 - A few foods in several versions feel like a career; many foods in one version each would feel like a list (our reading). In the game only five dish lines have four versions (beef and potatoes, caprese, sole in butter, summer soup, pasta with cheese).
-- The cuisines of the base game are French and Italian (the store page adds "international"), with single dishes from elsewhere such as Welsh rabbit from Britain; asked for most by players: desserts, drinks, Asian, Chinese, Mexican, American food.
+- The cuisines of the base game are French and Italian (the store page adds "international"), with single dishes from elsewhere such as Welsh rabbit from Britain; what players ask for most: desserts, baking and drinks (54 of the 1,000 positive reviews read, 7 negative ones), then other cuisines (44 and 2), about half of these Chinese, then Japanese (an add-on brought it in March 2024), Indian and Mexican.
 
 ## 3. Goods
 
@@ -257,7 +257,7 @@ Kitchen: more than one size, grows by level; the number of sizes was not found. 
 | Codex | All lesson cards to read again |
 | Boombox | Next song (`075-boombox-next-song.jpg`) |
 
-No sandbox, no endless rush, no mission list. A free mode is a frequent wish.
+No sandbox, no endless rush, no mission list. 28 of the 1,000 positive reviews read and 10 negative ones ask for free practice or a free mode, 28 of these 38 before night training came in February 2024 (09, point 19).
 
 ## 9. People
 
@@ -291,7 +291,7 @@ A helper stays at a level until the task set is done (the cards hang on the cork
 | Adele | Learning on the job | 5 beef steaks (1), 5 beef cubes (8), 5 pieces of lean beef (7), 5 of beef for grinding (tartare 9 or meatballs 5); then 1 each of bourguignon (**A**), beef and potatoes, carpaccio and tartare |
 | Adele | Steeper learning curve | For improved dishes: 3 marinated beef cubes (8, **A**), 3 pork and veal meatballs (5, **P**), 3 sliced pancetta (4, **P**) |
 | Adele | All rounder | Improved dishes: 1 steak each rare, medium rare and well done (1); 1 rare rack of lamb in rosemary crust (16); 1 rare veal with olives (7, **P A**) |
-| Jiro | Vegetarian gourmet | 1 each of these improved dishes: pickled winter vegetable carpaccio with walnut bread (17), grilled aubergine with porcini in red wine (24, **A**), stuffed zucchini with Comté, mushroom and truffle (25) |
+| Jiro | Vegetarian gourmet | With his help (so a comment under the guide), 1 each of these improved dishes: pickled winter vegetable carpaccio with walnut bread (17), grilled aubergine with porcini in red wine (24, **A**), stuffed zucchini with Comté, mushroom and truffle (25) |
 | Jiro | High standards and high quality | With 3 Gastronomic vegetarian dishes on the menu and Jiro cooking, 5 services with "Great service!"; 7 vegetarian dishes served with grade A or better, "Excellent" goods and Jiro helping with the preparation |
 
 **P** pork, **A** alcohol: **not for ours** (replacements in section 2).
@@ -300,7 +300,7 @@ A helper stays at a level until the task set is done (the cards hang on the cork
 
 | Kind | Examples |
 |---|---|
-| Horace | Dishes with duck and orange (bug: some players can't finish) |
+| Horace | Serve a dish with boned duck and orange three times. Some players could not finish it (reviews of July 2023); a patch of 7 August 2023 names a "Fix on Horace's quest", yet one review of April 2024 is still stuck |
 | Hyppolite | "Loyal customers": win five regular guests |
 | Influencer | Pictures of new platings |
 | Daily challenges | "Favorite Recipe": cook a dish twice. "Regular Customer": buy five units in one shop. "Cordon Bleu": cook a dish five times. Others: four guests eat the same dish; three tables served in Bistro style; theme evenings; daytime deliveries |
@@ -350,7 +350,7 @@ Share of Steam players in brackets where Steam shows it (Steam, 2026-12-25).
 | Leaning Tower of Pizza | Plate with everything stacked high (4.7 %) |
 | Perfectionist | Own plating for 20 dishes (4.2 %) |
 
-Good habit: most of them ask for a **menu idea** (five pasta dishes, all cuts of beef), so they send the player to dishes he would not have cooked. Bad habit: some can be lost for ever because an improved dish replaces the old one.
+Good habit: most of them ask for a **menu idea** (five pasta dishes, all cuts of beef), so they send the player to dishes they would not have cooked. Bad habit: an improved dish replaces the old one, so some menus become hard to put together; one player could not finish "Holy Cow!" for this reason (November 2023), two others did it with own dishes from the Lab (September 2025, November 2026).
 
 ## 12. Add-ons and larger updates
 

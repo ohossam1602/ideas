@@ -29,15 +29,15 @@ Sources in brackets are short; full addresses are in `12-sources.md`. "Player" m
 - **Middle goals:** level 30, a higher style of cooking, three assistants at full strength, the largest house, 40 achievements.
 - **Small goals:** story requests without a time limit, daily challenges with one.
 - **You can't lose a day.** Bad dishes and angry guests only cost points and tips. There is no "game over" screen.
-- **But you can get stuck for good:** if no coins are left for the next order, the restaurant can't open, and there are no loans. At least six players met this, on the first days or after buying a dear machine (the pasta machine costs 100 coins). Then only a new game helps.
+- **But you can get stuck for good:** if no coins are left for the next order, the restaurant can't open, and there are no loans. Eight reviews tell of it (three negative, five of the 1,000 positive ones read), on the first days or after buying a dear machine (the pasta machine costs 100 coins). Then only a new game helps.
 
 ## 3. One day, phase by phase
 
-A day takes 40 to 60 minutes for most players, up to two hours if everything is done by hand (players). The clock runs on while you read the board, decorate or shop (But Why Tho).
+Players report 40 to 60 minutes for a day, up to two hours if everything is done by hand. The clock runs on while you read the board, decorate or shop (But Why Tho).
 
 | Phase | What happens | What you can still change |
 |---|---|---|
-| **1. Morning, alone** | Office: read requests and challenges on the cork board. Choose the menu at the blackboard. Order goods by phone. A crate arrives in the store room; carry it to the kitchen and fill the four stores (vegetables, meat, fish, other goods) | Menu until the goods are stored. Walls, floors and the size of the room only now |
+| **1. Morning, alone** | Office: read requests and challenges on the cork board. Choose the menu at the blackboard. Order goods by phone. A crate arrives in the store room; carry it to the kitchen and fill the four stores (vegetables, meat, fish, other goods) | Menu until the goods are stored. Walls, floors and the size of the room only now (TheGamer says more loosely "during off-hours, in the prepping phase"; several players confirm that it is closed after the evening) |
 | **2. Preparation, midday to evening** | Cook parts of dishes, learn new dishes, improve old ones. Assistants arrive around noon and get jobs. Sometimes someone drops in with news or a wish | Everything in the kitchen |
 | **3. Opening** | You turn the sign at the front door. Players name 18:00 and 19:00 as the hour. A short scene shows the guests coming in | The kitchen is reset (see section 7) |
 | **4. Evening service** | Stores and spice rack are locked. Orders come in, you finish, plate and serve. You can't leave the kitchen side | Who cooks and who washes is now fixed |
@@ -56,7 +56,7 @@ Typical good day: about 5 to 7 minutes of office and shopping, 20 to 40 minutes 
 | **Experience, level 1 to 30** | The evening's bill (101 or 102 points seen, whatever the number of guests; less after a poor rating, says one player), challenges (`03-progression-and-economy.md`, section 4) | never | Opens dishes, stations, better goods, larger rooms, decor |
 | **Knowledge points** | Every dish you cook yourself | Spent on new dishes (2 points for one dish; 3 or 5 for a bundle card of two or three) | Choice of what to learn next |
 | **Mastery of a dish** | Cooking it yourself, or plating what a helper prepared up to the last step; about three times or more | never | The dish can be improved to the next version |
-| **Responsibility** (how fair and green the house is) | Local suppliers, some answers in dilemmas | Cheap international suppliers, the rubbish bin, throwing stock away, other answers | High: assistants happy and on time. Low: they come late, sulk or strike. No effect: national suppliers, the packing station, freezing stock |
+| **Responsibility** (how fair and green the house is) | Local suppliers, some answers in dilemmas | Cheap international suppliers, the rubbish bin, throwing stock away, other answers | High: assistants happy and on time. Low: they come late, sulk or strike (Steam guide, players). TheGamer says it the other way round: Responsibility "affects your customers", cleanliness the staff. No effect: national suppliers, the packing station, freezing stock |
 | **Hygiene** | An assistant who cleans (one a day is enough) | Every morning by itself; an overfull store room | Brown spots or green sparkles on the floor. Too low: "sanitary emergency", pests in the store room, one assistant must clean it |
 | **Morale of each assistant** | Changing jobs, own speciality, fulfilled wishes, high Responsibility | Dishwashing and cleaning again and again, disliked dishes | Speed and arrival time |
 | **Reputation** | Good services, dishes of a higher style | | Name of your style: Casual, Restaurant, Bistronomic, Gastronomic. Guests of a simple place "forgive your mistakes", later they expect more (`016-choosing-a-dish-for-the-menu.jpg`) |
@@ -84,13 +84,13 @@ Typical good day: about 5 to 7 minutes of office and shopping, 20 to 40 minutes 
 - On top of that comes a fixed "basic need" of one unit per class each day. The game multiplies by the expected guests.
 - Several shops: price per unit, quality (stars) and origin. Cheap and international costs Responsibility, local and dear raises it. Example day 1: 20 units cost 60, minus 25 % for a large order = 45 coins and Responsibility -100.
 - Four levels of quality; at the start only the first is open.
-- **Once stored, goods never run out that day.** You may ruin ten steaks and nothing is missing (many players). Buying is only a matter of money and Responsibility, not of counting.
+- **Once stored, goods never run out that day.** You may ruin ten steaks and nothing is missing (players). Buying is only a matter of money and Responsibility, not of counting.
 - What you carry into the kitchen is used up by the evening, so you buy again every morning. Extra stock stays in the store room and goes stale; a stock list there lets you freeze it (one star less, `022-fish-shelf-early-build.jpg`) or throw it away. Expired goods can't be frozen (Steam guide).
 - Since June 2023 a market shortcut repeats the previous order, and at the fridge the button "Fill with previous day's order" puts it away (`020-filling-the-fridge.jpg`).
 
 ## 7. Preparing, and what survives the opening
 
-At opening the whole kitchen is set back to clean in one moment. No other rule costs new players so many tears.
+At opening the whole kitchen is set back to clean in one moment. 32 of the 476 negative reviews and 25 of the 1,000 positive ones read complain of it (09, point 9).
 
 | Where the food is | After opening |
 |---|---|
@@ -135,14 +135,14 @@ Every hot dish shows a bar at the top with a **start** part and two or three **s
 2. Each stage has its own small picture of what goes in: steak at the start, chopped shallots in stage I.
 3. Turn meat and fish about half-way. Each side browns by itself.
 4. Stir about once in each stage, or the food sticks.
-5. **Lid:** an arrow above stage II alone means the lid goes on for stage II and comes off for stage III; an arrow above both stages means the lid stays on to the end. Many players read it wrongly.
+5. **Lid:** an arrow above stage II alone means the lid goes on for stage II and comes off for stage III; an arrow above both stages means the lid stays on to the end. Easy to read wrongly (our reading).
 6. **Seasoning** is only possible inside the stages. The action "Chef sense" (triangle on PlayStation, `013-seasoning-with-chef-sense.jpg`; its button on PC, Xbox and Switch was not found) lets the chef smell the food for about two seconds. Answers: fine, lacking (one more), very lacking (two or three more). The right amount changes each time.
 7. **Rest:** some meats rest after the last stage. The bar goes on and shows the right moment to take them off.
 8. **Baste:** some oven dishes want fat spooned over them in the middle.
 9. When a stage is over you can't go back. A pan taken off, or a stove switched off, can't be started again with the same food (players).
 10. The timer stops while you season or turn, so a calm hand is not punished in that second (player).
 
-**Doneness of a steak:** if a guest asks for "well done", leave it on the stove after the normal end. A second small gauge appears; stop at the wished level (Finger Guns readers). The game hardly explains it, and many never understood it.
+**Doneness of a steak:** if a guest asks for "well done", leave it on the stove after the normal end. A second small gauge appears; stop at the wished level (Finger Guns readers). The game hardly explains it.
 
 ### 8.3 Grades
 
@@ -172,7 +172,7 @@ In service steps 2 and 3 should already be done; then the dish needs only the pa
 
 - **Learn:** choose it at the research table in the kitchen, pay 2 knowledge points (a bundle card of two or three dishes costs 3 or 5), cook it once with help on screen.
 - **Improve:** cook it well several times until the bar of the dish is full, then the message "You have mastered this dish" comes (`047-dish-mastered-level-up.jpg`). The improved dish has better parts, more steps, a higher price. Orange, carrot and mint soup becomes cold tomato soup with mint oil and celery.
-- **The new version replaces the old one for ever.** This blocks quests that ask for the old one (see 09, point 14).
+- **The new version replaces the old one for ever.** It can block a helper's task or a daily task that asks for the old one; reports differ (see 09, point 14).
 - Mastery grows only when you finish a dish yourself. Plating what the helpers prepared up to the last step counts, also before the service and without serving it; a dish they make from start to finish gives nothing (player guide "Chefs upgrade guide"). The "+50 XP" on the finish screen is this dish experience (`046-finished-steak-own-plating.jpg`). Leaving all to the assistants stops your growth.
 
 ### 8.6 Your own dish: the Lab (free add-on, February 2024)
@@ -197,16 +197,16 @@ Pick one core element, side parts, one sauce or garnish and the "chef's touch", 
 | How many | First days about 5, later about 10, up to 20 a day on 8 tables. Groups of 1 to 4, even at six-seat tables |
 | How they come | One table, seldom two at once. The next group comes when the first is served; players hold back a finished plate to win time |
 | What they notice | Waiting time, technical grade, quality of goods, temperature, wished doneness, and the price: at the lowest step they expect less and rate higher (one player guide) |
-| What they don't notice | Decor, your clothes, empty tables, a dirty kitchen (players; TheGamer); whether plating counts is disputed (section 9) |
+| What they don't notice | Decor, your clothes, empty tables (players; TheGamer). Whether a dirty kitchen lowers their mark is unclear: TheGamer writes in one place that cleanliness "affects customer satisfaction", in another that it "affects your staff"; the long Steam guide names only the pests; whether plating counts is disputed (section 9) |
 | Patience | One bar per table, the same length for one guest and for four. Below about half the mark falls (player, 126 h) |
-| When it is empty | Most players say guests stay and only mark you down. GameGrin writes they may leave |
+| When it is empty | Two players say that guests stay however long they wait (N168, P516), the mark falls. GameGrin writes they may leave |
 | Mark | Up to 100 per table; tips 3 coins early, 8 later (`060-day-four-recap.jpg`, `061-day-thirty-three-recap.jpg`) |
 | Wishes | Only doneness of meat. "No cheese" or allergies don't exist (But Why Tho) |
 | Life | They sit, chat, eat, leave. They don't pay visibly, don't talk to you, don't walk past outside |
 
 ### Waiters
 
-They bring guests to the table, take about one minute to walk and write, then a ticket with a small picture of the dish appears. You put **all** plates of a table on the pass, choose the table, ring the bell. Waiters can't be hired, trained, dressed or spoken to. If their walk is blocked, the evening can freeze (many reports, see 09).
+They bring guests to the table, take about one minute to walk and write, then a ticket with a small picture of the dish appears. You put **all** plates of a table on the pass, choose the table, ring the bell. Waiters can't be hired, trained, dressed or spoken to. At times one stands still and the evening freezes (17 negative and 7 positive reviews, 21 of the 24 from 2023; see 09, point 1).
 
 ### Assistants (up to three)
 
@@ -248,7 +248,7 @@ Failing a challenge costs nothing. During service the board can't be read.
 
 ## 12. Difficulty
 
-Offered as four fuse switches (`077-four-help-switches.jpg`); a fifth came in June 2023. They open on day 4, after the introduction, and can then be changed every morning before the goods are stored (Steam guide). Many players of the hard first days never learn that relief is coming.
+Offered as four fuse switches (`077-four-help-switches.jpg`); a fifth came in June 2023. They open on day 4, after the introduction, and can then be changed every morning before the goods are stored (Steam guide). So the hardest days come before the relief.
 
 | Switch | Effect |
 |---|---|
@@ -258,9 +258,9 @@ Offered as four fuse switches (`077-four-help-switches.jpg`); a fifth came in Ju
 | Cooking assist | Nothing fails or burns |
 | Automatic techniques | Cutting, stirring and other movements run by themselves |
 
-Also: a purely vegetarian restaurant can be chosen (XboxEra). Achievements stay open with every switch on. The game has no "hard" mode; good players ask for one.
+Also: a purely vegetarian restaurant can be chosen (XboxEra). Achievements stay open with every switch on. The game has no "hard" mode; 10 of the 1,000 positive reviews read find it too easy.
 
-**Difficulty curve** (our reading of the reviews): hard on days 1 to 5 (many rules, little money), best on days 10 to 30, too easy later because the assistants cook faster than you.
+**Difficulty curve** (our reading of the reviews): hard on days 1 to 5 (many rules, little money), best on days 10 to 30, too easy later because the assistants cook faster than you (53 of the 1,000 positive reviews read and 9 negative ones describe such a dull late game; 09, point 4).
 
 ## 13. Physics, tools, building
 
@@ -271,7 +271,7 @@ Also: a purely vegetarian restaurant can be chosen (XboxEra). Achievements stay 
 
 ## 14. Multiplayer
 
-None: no co-op, no visiting, no rankings. It is one of the most frequent wishes (about 53 reviews: 44 positive, 9 negative).
+None: no co-op, no visiting, no rankings. 48 of the 1,000 positive reviews read (a sample) and 9 of the 476 negative ones ask for co-op. More ask for desserts, drinks and other cuisines (82 and 9).
 
 ## 15. The first 15 minutes, step by step
 
@@ -283,15 +283,15 @@ None: no co-op, no visiting, no rankings. It is one of the most frequent wishes 
 6. **Potatoes and shallots**, then **fryer** and **pan**: heat, stages, turning, "Chef sense", salt and pepper.
 7. **Serve up.** The chef presents the first steak, you get your first grade.
 8. **Wash the pan.** Then the same again more freely: caprese salad, sole.
-9. After that come menu, ordering, plating editor (a famous trap: some players could not leave it), the help switches and the first evening. The opening is on day 4.
+9. After that come menu, ordering, plating editor (a trap: 14 negative reviews and 1 positive one tell that it could not be left), the help switches and the first evening. The opening is on day 4.
 
-Players need about two hours for this whole introduction, longer than Steam's time limit for giving a game back, as some note angrily. Since June 2023 it can be skipped: you then start on day 4, the opening day.
+Several players need about two hours for this whole introduction, as long as Steam's time limit for giving a game back, as some note angrily. Since June 2023 it can be skipped: you then start on day 4, the opening day.
 
 ## 16. How the game teaches
 
 | Means | Works well | Works badly |
 |---|---|---|
-| Cards with one picture, one sentence, one key | First cooking steps; all cards can be read again in the "Codex" of the pause menu | Few players find the Codex; it doesn't explain the small icons (player) |
+| Cards with one picture, one sentence, one key | First cooking steps; all cards can be read again in the "Codex" of the pause menu | Easy to miss (our reading); it doesn't explain the small icons (player) |
 | Kassim as teacher | Warm, natural | Lessons drip on for ten hours |
 | Recipe book with every step, tips, storage note | Best manual in the genre for some players | Tips are missing in the pinned short form |
 | Pinned recipe and glowing stores | Saves memory | Small icons without words (lid arrows, thermometers) |
@@ -303,7 +303,7 @@ Players need about two hours for this whole introduction, longer than Steam's ti
 - **Tension:** the last half hour before opening, a pot still on the stove. Three tickets, one free pan, and it is dirty. Leaving the stove to fetch salt you forgot (PC Gamer).
 - **Release:** a pot of meatballs from the warmer, one key, bell: a table served in seconds. A Korean player calls this the thrill of the game: everything is ready and the order goes out at once.
 - **Pride:** seeing your own plating arrive at the table; "I've never been so proud of steak and chips" (Thumb Culture).
-- **Appetite:** onions turning glassy, a stew slowly taking the colour of its sauce. More than fifteen reviews say that the food made them hungry.
+- **Appetite:** onions turning glassy, a stew slowly taking the colour of its sauce. 26 of the 1,000 positive reviews read say that it makes them hungry.
 - **Laughter:** Kassim gravely staring at a blender beside you; the chef's folded arms like a noodle-shop owner (Famitsu); assistants complaining about their work; a wife who cooks the real dinner while her husband "pretends to" (player).
-- **"One more day":** evening ends, the bill is good, a dish has just been mastered, three new challenges wait. About 95 of 1,000 positive reviews speak of lost hours; one cooked for 15.5 hours in one go.
+- **"One more day":** evening ends, the bill is good, a dish has just been mastered, three new challenges wait. 152 of the 1,000 positive reviews read (a sample of 2,540) call it hard to put down or speak of lost hours; one cooked for 15.5 hours in one go.
 - **Boredom:** the late state that players describe: three assistants at stage 4, one or two tables, and little left to buy.

@@ -75,7 +75,7 @@ Every statement was checked on the pictures in `images/`; colour values are read
 | Talking | Two half figures from the side, room out of focus, one white card | `007-kassim-greets-you-in-new-uniform.jpg` |
 | Presenting | From the guest's side over the counter, arms spread behind the plate | `014-presenting-the-first-steak.jpg` |
 
-The change between free walking and quiet fixed close-ups is praised: 13 of the 1,000 positive reviews say it spares them the motion sickness of first-person cooking games.
+The change between free walking and quiet fixed close-ups helps some players: 14 of the 1,000 positive reviews read (a sample of 2,540) say it spares them motion sickness. Others get dizzy all the same, from turning between the stations (5 negative and 7 positive reviews; 09, point 21).
 
 ## 7. How a place is built
 
@@ -90,7 +90,7 @@ The change between free walking and quiet fixed close-ups is praised: 13 of the 
 
 - Two body types with sliders for muscles, weight and skin tone, three ready faces to start from; then hair, face, clothes, hat (`005-creator-body-tab.jpg`). Tattoos show on the lower arms, which are always in view.
 - The three assistants wear the same white jacket and differ by hair, colour and pose: Jiro black hair, round glasses, hand at the chin; Kassim short curls, broad shoulders; Adele a red bun, crossed arms (`062-the-three-assistants.jpg`).
-- The player's own logo on back and chest gives him a mark of his own in the walking view (`051-brown-dining-room-evening.jpg`).
+- The player's own logo on back and chest gives the figure a mark of its own in the walking view (`051-brown-dining-room-evening.jpg`).
 - Guests are built from the same parts in everyday clothes, some with bright hair (`050-dining-room-in-service-red.jpg`). None has a trait you would know again the next day (own look at the pictures).
 - **Weak side:** faces hardly move and bodies walk stiffly. "a stilted animation style" and talks "like chatting with robots" (PSU); characters without expression (ActuGaming); "ugly" (one Chinese player, translated).
 
@@ -111,7 +111,7 @@ The change between free walking and quiet fixed close-ups is praised: 13 of the 
 
 - Food has the best movement: slices fall aside, noodles turn with the stick, balsamic runs in a thin thread.
 - People have the worst: menus appear in guests' hands from nowhere (ActuGaming preview), cut food trembles, one waiter stood with stiff open arms for a whole day (GameGrin).
-- The proud pose after each plate takes about two seconds. Charming ten times, a waste of time after a hundred (players).
+- The proud pose after each plate takes about two seconds. Charming ten times, a waste of time after a hundred (players; poses, scenes and waiting are named by 28 negative and 41 positive reviews: 09, point 18).
 
 ## 10. Interface look
 
@@ -129,7 +129,7 @@ The change between free walking and quiet fixed close-ups is praised: 13 of the 
 ## 12. How the look carries the mood
 
 - **Cosy in the morning, theatre at dusk.** The same room turns from an empty stage into a lit one. The player feels the opening before any text says it.
-- **Appetite.** Red, orange and yellow food in violet-grey surroundings. At least fifteen reviews say the game made them hungry.
+- **Appetite.** Red, orange and yellow food in violet-grey surroundings. 26 of the 1,000 positive reviews read say that it makes them hungry.
 - **Order.** Calm fronts and clean light quiet the player even when three tickets wait.
 - **Loneliness.** Large rooms with two guests and an empty street work against the warm intention: "like a ghost town" (player).
 
@@ -137,8 +137,8 @@ The change between free walking and quiet fixed close-ups is praised: 13 of the 
 
 | Platform | What is known |
 |---|---|
-| PC | Asks only for a Core i3-2100 and a GTS 450 (Steam). Steady 60 pictures a second (GameGrin); up to 4K, low to high settings (Thumb Culture). Most players find it smooth; since 2025 a few report that it slows down after hours or stutters on the lowest settings |
-| Wide screens (21:9, 32:9) | Not supported; 22 negative and 7 positive reviews name it |
+| PC | Asks only for a Core i3-2100 and a GTS 450 (Steam). Steady 60 pictures a second (GameGrin); up to 4K, low to high settings (Thumb Culture). 31 of the 1,000 positive reviews read praise that it runs well; 20 negative and 11 positive ones, from every year, report crashes, stutter or slowing down after hours |
+| Wide screens (21:9, 32:9) | Not supported; 24 negative and 6 positive reviews miss it, one player says that default settings work. The studio's answer (24 February 2023): play in borderless mode |
 | Switch | Flatter light, plate and pan edges clearly angular (`044-plating-editor-four-steps.jpg`, `011-steak-being-flipped.jpg`) |
 | Steam Deck | Made better in June 2023 (Steam news); players report good running |
 | Small faults | Cut food trembles; surfaces "grainy if you look too closely" (GameGrin); noodles sometimes invisible (player) |
@@ -151,7 +151,7 @@ The change between free walking and quiet fixed close-ups is praised: 13 of the 
 4. Straight pieces in round pans and plates, although the camera is always close to them.
 5. Flat steel without reflections in a game about kitchens.
 
-WayTooManyGames wrote already in 2023 that the visual side "feels a bit dated", close to The Sims 2, "but the dishes and ingredients look good enough". Hardly anybody complains about the food.
+WayTooManyGames wrote already in 2023 that the visual side "feels a bit dated", close to The Sims 2, "but the dishes and ingredients look good enough". Among players 11 negative and 5 positive reviews call the graphics plain or dated; 83 of the 1,000 positive ones read praise the look (08, point 15), and hardly anybody complains about the food. The studio's answer to such a review of the launch day: the cartoon style is meant (N1).
 
 ## 15. Notes for our own artists
 

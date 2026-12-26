@@ -6,9 +6,9 @@ All pages were read on **2026-12-25** with the shared fetch tool (robots.txt obe
 | Address | What came from it |
 |---|---|
 | https://store.steampowered.com/app/1122340/ | Name, maker, publisher, date, price, languages, system needs, achievement and add-on count, review totals by month |
-| https://api.steampowered.com/IUserReviewsService/GetAppReviews/v1/ | 1,476 review texts (476 negative, 1,000 positive) used in 08, 09 and the counts |
+| https://api.steampowered.com/IUserReviewsService/GetAppReviews/v1/ | 1,495 fetched reviews: 476 negative ones with text (19 more hold only a word or a sign; 495 of the 496 there were) and 1,000 positive ones, a sample of 2,540. All read in full and coded on 2026-12-26 for 08, 09 and every count (`_work/counts.md`). 389 carry an answer of the studio, from February 2023 to August 2024 |
 | https://steamcommunity.com/achievements/1122340 | All 40 achievements with shares of players |
-| https://store.steampowered.com/news/app/1122340 and https://store.steampowered.com/feeds/news/app/1122340 | All 17 news posts and patch notes, including the full text of patch 4 |
+| https://store.steampowered.com/news/app/1122340 and https://store.steampowered.com/feeds/news/app/1122340 | All 17 news posts and patch notes, including the full text of patch 4; laid beside the complaints in 09 |
 | https://store.steampowered.com/app/1788351/ | Al Forno pizza add-on: contents and US price |
 | https://store.steampowered.com/app/1788350/ | Bon Appétit add-on: contents and US price |
 | https://store.steampowered.com/app/2608330/ | Free Cooking Lab add-on |
@@ -104,4 +104,4 @@ All pages were read on **2026-12-25** with the shared fetch tool (robots.txt obe
 | IGN, Eurogamer, Fandom, GOG, StrategyWiki, YouTube | known to refuse programs; not tried | Video footage, so sound and movement are described from text only |
 
 ## Not found anywhere
-Sales figures, team size for this game, a developer interview or making-of, the full decor list with prices, prices of the higher qualities of goods, the list of spices. Two web searches in this last pass (composer, interview) found the composer only.
+Sales figures, team size for this game, a developer interview or making-of, the full decor list with prices, prices of the higher qualities of goods, the list of spices. Two web searches (composer, interview) found the composer only. Two more on 2026-12-26 found the publisher's insolvency, but only as headlines (Euronext press releases of 25 February and 23 March 2026, Gematsu, PC Gamer, gameworldobserver, wccftech); none of these pages was opened.

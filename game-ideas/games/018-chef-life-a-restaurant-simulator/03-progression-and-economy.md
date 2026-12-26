@@ -31,7 +31,7 @@ The ladders pull each other. An assistant's quest asks for an improved dish, the
 | 26 | Style "Gastronomic"; largest house |
 | 27 to 30 | The last 13 Gastronomic cards; at 30 nothing new comes any more |
 
-Sources: recipe list (SteamAH), shop picture (`069-catalogue-kitchen-stations.jpg`), player guide on Steam. Better qualities of goods also open by level; the exact levels were not found. Hair styles open at levels 10 and 20 (`070-catalogue-hair-and-tattoos.jpg`). The level counter itself seems to go on after 30: a reader of Finger Guns writes that he "got to level 32" before the save broke.
+Sources: recipe list (SteamAH), shop picture (`069-catalogue-kitchen-stations.jpg`), player guide on Steam. Better qualities of goods also open by level; the exact levels were not found. Hair styles open at levels 10 and 20 (`070-catalogue-hair-and-tattoos.jpg`). The level counter itself seems to go on after 30: a reader of Finger Guns "got to level 32" before the save broke.
 
 **Good:** a new station always comes together with dishes that need it. **Weak:** from 16 to 25 no new station arrives, mainly new dishes, and in that stretch players start to write about grind (our reading).
 
@@ -46,12 +46,12 @@ Put together from the pictures and from players who named their day and hours.
 | 7 to 8 | Kassim starts to cut and cook simple parts | TheGamer, PC Gamer |
 | about 15 | Two assistants; "you will have enough money to buy anything" | two players |
 | 20 | Level 15 after 39 hours | player who plays slowly |
-| 28 | One player stops cooking for good: the assistants prepare everything, he learns dishes and changes the decor | player, 90 h |
+| 28 | One player stops cooking for good: the assistants prepare everything, the player learns dishes and changes the decor | player, 90 h |
 | 33 | Level 20 after 25 hours; another save on the same day: five tables, twelve guests, 506 coins, 96 more from extras, level 20 | player; `061-day-thirty-three-recap.jpg` |
 | 35 | Jiro, the third assistant, arrives; now everything can be handed over | player |
 | 62 | Michelin star with the three signature dishes of the assistants | player, 109 h |
 
-**How far owners really get** (share of all Steam owners who played, Steam achievements, 2026-12-25): learned 10 dishes 21.1 %, improved 10 dishes 10.7 %, learned 30 dishes 9.7 %, learned 60 dishes 4.6 %, largest house 4.2 %. Four of five never learned ten dishes. Deep sales bring many curious buyers (guess), but it also shows how much the first five hours decide.
+**How many dishes owners have learned** (share of all Steam owners who played, Steam achievements, 2026-12-25): learned and served 10 dishes 21.1 %, improved 10 dishes 10.7 %, learned and served 30 dishes 9.7 %, 60 dishes 4.6 %, largest house 4.2 %. So about four of five have not yet learned and served ten dishes. The share counts dishes, not days: somebody can play long with few dishes. Deep sales also bring many curious buyers (guess).
 
 ## 4. The level curve
 
@@ -61,7 +61,7 @@ Put together from the pictures and from players who named their day and hours.
 - Some challenges give 50 chef experience (`024-daily-challenges-board.jpg`).
 - Result: at the start one evening is one level. At level 20 one level takes three to four evenings. From 20 to 30 you need about 4,200 points, about 41 evenings at 102 (own sum, guess); each 50-point challenge saves half an evening.
 
-This is the grind players describe: "too much money, too little experience" (translated from Chinese; player, 30 h) after level 20, the same few dishes cooked for many days.
+This is the grind some players describe: "too much money, too little experience" (translated from Chinese; player, 30 h) after level 20, the same few dishes cooked for many days.
 
 **Lesson:** a fixed reward and a growing price are fine as long as the evenings themselves change. Here they don't change after about day 30.
 
@@ -94,11 +94,11 @@ Per guest without tips: 17 coins on day 4, about 39 on day 33 (own sum). Finer d
 
 ### The margin decides the first week
 
-A steak needs 3 units and sells for 15. Bought in the cheapest shop it costs 6 coins, in the local shop, which players need for a good conscience, 12. So on day 5 the honest way earns almost nothing, on day 30 it is easy. The game never says this; the player only sees that he is poor.
+A steak needs 3 units and sells for 15. Bought in the cheapest shop it costs 6 coins, in the local shop, which players need for a good conscience, 12. So on day 5 the honest way earns almost nothing, on day 30 it is easy. The game never says this; the player only sees an empty purse.
 
 ### The curve in three parts
 
-1. **Days 4 to 10, tight.** One day-4 bill shows 57 coins. Another player pays 150 for goods and takes 170 with five guests. One dear machine (the pasta machine costs 100) or a too large order can end the save, because without goods the house can't open. At least six players met this dead end.
+1. **Days 4 to 10, tight.** One day-4 bill shows 57 coins. Another player pays 150 for goods and takes 170 with five guests. One dear machine (the pasta machine costs 100) or a too large order can end the save, because without goods the house can't open. Eight reviews tell of this dead end (three negative, five of the 1,000 positive ones read).
 2. **Days 10 to 15, free.** Five dishes on the menu, more guests, finer versions.
 3. **After day 15, without meaning.** On day 33 one evening brings 602 coins; three such evenings pay for one of every station. 5.4 % of Steam players hold more than 10,000 coins at once. You can't buy faster pans, more patience or people, only decor and looks (player).
 
@@ -107,7 +107,7 @@ A steak needs 3 units and sells for 15. Bought in the cheapest shop it costs 6 c
 | Date | Change | Effect |
 |---|---|---|
 | 23 February 2023 | Launch | About 800 coins profit a day at day 20 (one Japanese player) |
-| 3 March 2023 | "Balanced dish pricing" | The same player: 120 a day, prices about a quarter of before (his estimate). Another writes that the new version makes him no money |
+| 3 March 2023 | "Balanced dish pricing" | The same player: 120 a day, prices about a quarter of before (the player's own estimate). Another writes that the new version earns them no money |
 | 10 March 2023 | "Dishes are now sold at higher prices" | Later reviews complain about too little money only in the first days (own reading) |
 
 TheGamer's prices from the first weeks (meatballs 60, improved caprese 66) are therefore out of date.
@@ -135,11 +135,11 @@ TheGamer's prices from the first weeks (meatballs 60, improved caprese 66) are t
 | Paid add-ons | 4.99 (Bon Appétit) + 12.99 (Al Forno) + 12.99 (Tokyo Delight) = 30.97 USD, on Steam and on Switch |
 | Free add-on | Cooking Lab, one year after release |
 | Sales | Steam on 2026-12-25: game 2.99 (90 % off), Al Forno Edition 3.99, add-ons 2.49, 3.89 and 3.89. Consoles: game 7.99 |
-| Adverts, paid boxes, bought coins, season pass | none found |
+| Adverts, paid boxes, bought coins, season pass | none found. The labels "In-App Purchases" (Steam) and "In-Game Purchases" (ESRB) mean the add-ons (guess) |
 
 - At full price the three paid add-ons cost 30.97 USD together, more than the game (29.99). In the sale of 2026-12-25 they cost 10.27, about 3.4 times the 2.99 game. A player with nine helpful votes asks for a bundle with all add-ons for this reason; the Al Forno Edition holds only the pizza add-on.
 - PC Gamer was "a little disappointed" that pizza, "a pretty standard restaurant meal", costs extra.
-- Most players at once: 1,429 in October 2026 and 1,305 in November 2024, only 809 in the launch month (SteamCharts). Deep sales keep an old game alive (guess on the cause). The maker stopped updating in April 2024, so this late wave meets old bugs.
+- Most players at once: 1,429 in October 2026 and 1,305 in November 2024, only 809 in the launch month (SteamCharts). Deep sales keep an old game alive (guess on the cause). The maker stopped updating in April 2024, so this late wave meets old bugs. The publisher's insolvency of February 2026 (00, "Publisher") came almost two years after that, so it was not the first cause.
 
 ## 9. What players find fair and unfair
 
@@ -147,10 +147,10 @@ TheGamer's prices from the first weeks (meatballs 60, improved caprese 66) are t
 |---|---|
 | A failed challenge or open request costs nothing | Bankruptcy without a way out |
 | Help switches don't close achievements | One thing in the bin hurts Responsibility "like a truck" (Steam guide) |
-| Everything can be earned by play | A dish improved too early closes quests and achievements for good |
+| Everything can be earned by play | A dish improved too early can block a helper's task (reports from 2023 to 2026, see 09, point 14) |
 | The larger house is free | Assistants sulk because of the origin of the goods |
 | Goods never run out during the day | A bug can cost the whole save, and there is no saving by hand |
-| The best goods pay for themselves later | Assistants stay at their level until you have the right dish, however good they work |
+| The best goods pay for themselves later | Assistants stay at their level until you have the right dish, however well they work |
 
 ## 10. What a new game can learn
 

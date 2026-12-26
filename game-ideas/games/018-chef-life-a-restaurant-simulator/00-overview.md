@@ -12,8 +12,8 @@ This is the right game: Steam number 1122340, one main game with four add-ons. T
 | Developer | Cyanide Studio, Nanterre near Paris, founded 2000, owned by Nacon since May 2018. Also made Blood Bowl, Pro Cycling Manager, Styx | Wikipedia; Thumb Culture |
 | Designers | Patrick Pligersdorffer, Antoine Cazayus | Wikipedia |
 | Team size | For this game: not found (looked at the studio site, Wikipedia, press; MobyGames refuses programs). The whole studio had 110 people in 2018 | Wikipedia |
-| Publisher | Nacon; in Japan 3goo | Steam; Famitsu |
-| Partner | MICHELIN Guide: its red sign, its star and its "Bib Gourmand" award are in the game | Steam news, 2023-01-12 |
+| Publisher | Nacon; in Japan 3goo. Nacon filed for insolvency on 25 February 2026, four of its studios, Cyanide reported among them, followed in March 2026 (news headlines only, pages not read) | Steam; Famitsu; web search |
+| Partner | MICHELIN Guide: its red sign, its star and its "Bib Gourmand" award are in the game. A licensed brand: name, sign, star and award names are not free for ours (see 11, improvement 26) | Steam news, 2023-01-12 |
 | Engine | Unity | Wikipedia |
 | Platforms | Windows PC, PS4, PS5, Xbox One, Xbox Series X and S, Nintendo Switch. Runs on Steam Deck (made better by patch 04, June 2023). No phone version | Wikipedia; Steam news |
 | Price | PC 29.99 USD, 2.99 in the sale on 2026-12-25 (90 % off). Consoles 39.99 USD, in sales 7.99. Al Forno Edition (game and pizza add-on) 39.99 USD on Steam (3.99 in the sale), 49.99 on consoles. Xbox UK 33.49 GBP | Steam; Deku Deals; PlayStation Store; Xbox store, 2026-12-25 |
@@ -57,7 +57,7 @@ This is the right game: Steam number 1122340, one main game with four add-ons. T
 | Metacritic PS5 | 71 | 5 critics | 2026-12-25 |
 | Metacritic players | 6.1 of 10 | 7 ratings | 2026-12-25 |
 
-Single press scores: 3rd-strike 8.2; GameSpace, Finger Guns, XboxEra, Use a Potion, Play Watch Read, Softpedia 8; Nindie Spotlight 7.9; GameGrin, PSU, WayTooManyGames 7.5; But Why Tho, Gaming Nexus, KeenGamer, Movies Games and Tech, Games.cz 7; ActuGaming 6.5; Push Square 6. So the press agrees: a good, uneven game.
+Single press scores: 3rd-strike 8.2; GameSpace, Finger Guns, XboxEra, Use a Potion, Play Watch Read, Softpedia 8; Nindie Spotlight 7.9; GameGrin, PSU, WayTooManyGames 7.5; But Why Tho, Gaming Nexus, KeenGamer, Movies Games and Tech, Games.cz 7; ActuGaming 6.5; Push Square 6. Most outlets give 7 to 8; the range runs from 6 to 8.2.
 
 ## The game in five sentences
 
@@ -69,9 +69,11 @@ Single press scores: 3rd-strike 8.2; GameSpace, Finger Guns, XboxEra, Use a Poti
 
 ## What makes it special
 
+Our own choice and order. What players praise most is counted in 08: the step-by-step cooking, then plating and decorating.
+
 1. **Prep before service.** The evening is won in the afternoon. A professional cook called it the "first game that got the principle of doing preparation work" (Steam review, marked helpful 322 times).
 2. **Real recipes, light hands.** The order of steps is true to a real kitchen, but every step is one short stick movement. Nothing falls on the floor, no knife slips. "cutting realism right where it becomes frustrating" (Steam review).
-3. **You choose your stress.** Four (later five) switches remove impatience, failure, remembering and crowds. They do not block achievements (Steam reviews).
+3. **You choose your stress.** Four (since June 2023 five) switches take away impatience, failure, remembering, crowds and hand movements. They do not block achievements (Steam reviews).
 4. **Your own plates.** Each dish can be laid out freely in an editor, and from then on the restaurant serves it that way.
 5. **The same dish grows up.** A steak with fries has four versions, from simple to fine dining. The dish, its price and the style of the house rise together.
 
@@ -81,14 +83,16 @@ Single press scores: 3rd-strike 8.2; GameSpace, Finger Guns, XboxEra, Use a Poti
 
 **Ten minutes (planning).** Before opening: look at which dish needs which part, make the slow parts first, fill nine fridge places and three warmers, give the assistants work. In service: read the order, start the slow thing first, finish two or three dishes at the same moment, ring the bell. Reward: the bill of each table, tips, "Great service!".
 
-**The whole game (career).** Day after day: experience and knowledge points → new or better dishes → higher style of cooking (Casual, Restaurant, Bistronomic, Gastronomic) → bigger kitchen and room, stronger assistants → the choice between two awards. After the award and level 30 there is no new goal, and that is where many players stop (see 09, point 4).
+**The whole game (career).** Day after day: experience and knowledge points → new or better dishes → higher style of cooking (Casual, Restaurant, Bistronomic, Gastronomic) → bigger kitchen and room, stronger assistants → the choice between two awards. After the award and level 30 the game sets no new goal, and some players stop there (see 09, point 4).
 
 ## One look at the strengths and weaknesses
+
+The counts behind this are in 08 and 09.
 
 | Strong | Weak |
 |---|---|
 | Cooking that feels true | Bugs that lock the player in a view or block a quest, never fully repaired |
-| Prep, menu choice and service fit together | Keyboard controls and menus are awkward |
+| Prep, menu choice and service fit together (our reading; 36 of the 1,000 positive reviews read name it) | Keyboard controls and menus are awkward |
 | Free choice of difficulty | The late game plays itself: assistants are faster than the player |
 | Plating and decorating | Prepared food on tables vanishes at opening, badly explained |
 | Warm, tidy look that runs on old PCs | Few guests, silent street, no desserts or drinks |

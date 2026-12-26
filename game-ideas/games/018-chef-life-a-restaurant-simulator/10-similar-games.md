@@ -17,7 +17,7 @@ Nine neighbours. Review shares are Steam's (English reviews where the page shows
 ### 1. Cooking Simulator
 By Big Cheese Studio. Over 80 dishes and 140 ingredients, a career mode and a free sandbox (Steam page).
 - **Better than Chef Life:** full freedom; food behaves physically; own experiments are possible; far more ingredients.
-- **Worse:** reviewers named hard controls, repetitiveness, physics bugs and a weak career mode (Wikipedia). About 42 of Chef Life's positive reviews call Chef Life calmer, easier or less fiddly.
+- **Worse:** reviewers named hard controls, repetitiveness, physics bugs and a weak career mode (Wikipedia). 72 of the 1,000 positive reviews of Chef Life read (a sample of 2,540) place it above a named rival, about two thirds of them above this one; 40 of the 72 because it is calmer, easier or less fiddly.
 - **Worth learning:** offer a free kitchen beside the guided career.
 
 ### 2. Cooking Simulator 2: Better Together
@@ -36,7 +36,7 @@ Ghost Town Games and Team17. Couch and online co-op for up to four; chefs can th
 Up to four build a restaurant from nothing; appliances can be chained into automatic kitchens; a run lasts 15 days (Steam page). Over 2 million copies sold on Steam (Wikipedia).
 - **Better:** late game stays fresh because each run adds rules and the player designs the automation.
 - **Worse:** critics called the controls "imprecise" and "clunky" and the interface "cluttered" (Wikipedia). Dishes are far simpler.
-- **Worth learning:** automation is fun when the player builds it, not when helpers simply outgrow him (Chef Life's late-game fault).
+- **Worth learning:** automation is fun when the player builds it, not when helpers simply outgrow the player (Chef Life's late-game fault).
 
 ### 5. Cook, Serve, Delicious! 3?!
 By Vertigo Gaming: a food truck on a road trip, played by pressing the keys of each ingredient; a second player can join on one screen.
@@ -71,4 +71,4 @@ Enlight's management game: several restaurants, coffee shops and dessert houses 
 ## What the neighbours show together
 - Nobody in this list joins Chef Life's exact cooking with a living room, a growing business and co-op. That is the open place.
 - Co-op sells (Overcooked! 2, PlateUp!, Kebab Chefs!) but needs a short session; Chef Life's day is an hour long.
-- Personality of guests (Good Pizza) and rules that change the late game (PlateUp!) answer its two weakest points.
+- Personality of guests (Good Pizza) and rules that change the late game (PlateUp!) answer two complaints of its long-time players: the empty, silent room (09, point 12) and the dull late game (09, point 4). Its two most frequent complaints, faults and controls, are matters of craft that no neighbour's idea solves.
