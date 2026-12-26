@@ -15,9 +15,7 @@ The person sends you the same prompt every time, word for word. **Each prompt me
 
 1. **Is a game of yours still open?** If you began one earlier here and haven't handed over its ZIP, go on with that one, in the folder where it lies. Take no new one.
 2. **Otherwise start afresh.** Download the repository anew (below), even if you have an older copy: claims, progress and these rules may have changed. Leave older folders and ZIPs as they are.
-3. Go through this order and take the **first** game that fits:
-   063, 062, 060, 058, 057, 056, 054, 051, 049, 023, 036, 024, 032, 006, 004
-   Further games that are kept for the ZIP line come after these, by number. A game fits if all three are true:
+3. Make the list of all games that fit, then **draw one of them at random with a command**, never by your own choice and never simply the first: several Claudes work from this same prompt, can't see each other, and would otherwise all take the same game. For example, with the numbers that fit: `python3 -c "import random; print(random.SystemRandom().choice('063 062 060'.split()))"`. Take what comes out and don't draw again. A game fits if all three are true:
    - `claims/NNN.md` exists and begins with `Kept for the ZIP line`;
    - `game-ideas/progress.md` doesn't show it as `done` or `stuck`;
    - you haven't handed it over already: it isn't in `DELIVERED.txt`, there is no `NNN-result.zip` of yours, and you didn't deliver it earlier in this chat. (`DELIVERED.txt` is your own list and lies beside the download folders, not in them. Make it if it is missing. GitHub shows your games as `done` only some time after the ZIP.)
