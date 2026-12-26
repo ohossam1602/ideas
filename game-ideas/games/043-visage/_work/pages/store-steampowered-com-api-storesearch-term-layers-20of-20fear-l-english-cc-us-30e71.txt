@@ -1,0 +1,188 @@
+ADDRESS: https://store.steampowered.com/api/storesearch/?term=Layers%20of%20Fear&l=english&cc=US
+READ ON: 2026-12-25
+
+{
+ "total": 10,
+ "items": [
+  {
+   "type": "app",
+   "name": "Layers of Fear",
+   "id": 1946700,
+   "price": {
+    "currency": "USD",
+    "initial": 2999,
+    "final": 1049
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1946700/5e69e8d47cb8624882299ffabacde62428a14fe7/capsule_231x87.jpg?t=1773944498",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Layers of Fear (2016)",
+   "id": 391720,
+   "price": {
+    "currency": "USD",
+    "initial": 1999,
+    "final": 199
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/391720/d4111ee7692c809e7991a52e26ca5026bee1ca03/capsule_231x87.jpg?t=1771008004",
+   "metascore": "73",
+   "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": true
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Layers of Fear 2 (2019)",
+   "id": 1029890,
+   "price": {
+    "currency": "USD",
+    "initial": 1999,
+    "final": 199
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1029890/6d442a0a112da942a1016eb6655ee4710feb78c3/capsule_231x87.jpg?t=1771007594",
+   "metascore": "70",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  },
+  {
+   "type": "app",
+   "name": "Layers of Fear VR",
+   "id": 1183030,
+   "price": {
+    "currency": "USD",
+    "initial": 1999,
+    "final": 799
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1183030/322d30947aaa0f50caa72e7e304ae72819d8cc1f/capsule_231x87.jpg?t=1772457830",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Layers of Fear: Inheritance",
+   "id": 493530,
+   "price": {
+    "currency": "USD",
+    "initial": 2299,
+    "final": 344
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/493530/12b1e46adeb1ac7726790d230d8a4cc35ef3fa44/capsule_231x87.jpg?t=1777278170",
+   "metascore": "70",
+   "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": true
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  },
+  {
+   "type": "app",
+   "name": "Layers of Fear 2－Original Soundtrack",
+   "id": 1089320,
+   "price": {
+    "currency": "USD",
+    "initial": 999,
+    "final": 999
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1089320/06e7ac2050b6e244e60763c1eee016ebb2ca8db9/capsule_231x87.jpg?t=1777278577",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": true
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  },
+  {
+   "type": "app",
+   "name": "Layers of Fear - Soundtrack (2016)",
+   "id": 550210,
+   "price": {
+    "currency": "USD",
+    "initial": 499,
+    "final": 499
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/550210/1d430cdae6ea8ceee90608480853852ac7488e42/capsule_231x87.jpg?t=1777278534",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": true
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  },
+  {
+   "type": "app",
+   "name": "Layers of Fear Soundtrack",
+   "id": 2402240,
+   "price": {
+    "currency": "USD",
+    "initial": 499,
+    "final": 499
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2402240/937309f6765bb52c045de8a4970095a16ae9bb69/capsule_231x87.jpg?t=1776164408",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": true
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "The Art of Layers of Fear",
+   "id": 2402250,
+   "price": {
+    "currency": "USD",
+    "initial": 499,
+    "final": 499
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2402250/38fd79a6b9bca5196bbd792a8b4b64498190b12d/capsule_231x87.jpg?t=1776164404",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "One Shell Straight to Hell X Layers of Fear",
+   "id": 1383600,
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1383600/capsule_231x87.jpg?t=1612889607",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  }
+ ]
+}

@@ -1,0 +1,144 @@
+ADDRESS: https://api.steampowered.com/IUserReviewsService/GetAppReviews/v1/?input_json=%7B%22appid%22%3A3348130%2C%22filter%22%3A0%2C%22languages%22%3A%5B%22all%22%5D%2C%22day_range%22%3A0%2C%22review_type%22%3A0%2C%22purchase_type%22%3A1%2C%22num_per_page%22%3A100%2C%22cursor%22%3A%22%2A%22%7D
+READ ON: 2026-12-25
+
+{
+ "response": {
+  "query_summary": {
+   "num_reviews": 5,
+   "review_score": 0,
+   "review_score_desc": "5 user reviews",
+   "total_positive": 3,
+   "total_negative": 2,
+   "total_reviews": 5
+  },
+  "reviews": [
+   {
+    "recommendationid": "191044340",
+    "author": {
+     "steamid": "76561198238063632",
+     "num_reviews": 11,
+     "playtime_forever": 0,
+     "playtime_last_two_weeks": 0,
+     "last_played": 0
+    },
+    "language": "turkish",
+    "review": "Gayet güzel ve eğlenceli bir dlc olmuş biraz kısa ama özellikle elektrik dlc sonrası ilaç gibi geldi yenilerini dört gözle bekliyorum",
+    "timestamp_created": 1742784108,
+    "timestamp_updated": 1742784108,
+    "voted_up": true,
+    "votes_up": 2,
+    "votes_funny": 0,
+    "weighted_vote_score": 0.52173912525177,
+    "comment_count": 0,
+    "steam_purchase": true,
+    "received_for_free": false,
+    "written_during_early_access": false,
+    "developer_response": "Olumlu yorumunuz için çok teşekkür ederiz! \n\nDLC'yi beğendiğinize sevindik. Elbette bir sonrakini planlıyoruz ve sizin de memnun kalacağınızı düşünüyoruz :D\n\nSaygılarımla\nAdam",
+    "timestamp_dev_responded": 1742912612,
+    "primarily_steam_deck": false,
+    "refunded": false
+   },
+   {
+    "recommendationid": "219748852",
+    "author": {
+     "steamid": "76561198272881466",
+     "num_reviews": 21,
+     "playtime_forever": 0,
+     "playtime_last_two_weeks": 0,
+     "last_played": 0
+    },
+    "language": "german",
+    "review": "mission eins ist buggy und mission 2 hat zu viele aufgaben die kaum was mache die die spiel zeit nur zum lange ziehen warn",
+    "timestamp_created": 1772580214,
+    "timestamp_updated": 1772580214,
+    "voted_up": false,
+    "votes_up": 0,
+    "votes_funny": 0,
+    "weighted_vote_score": 0.5,
+    "comment_count": 0,
+    "steam_purchase": true,
+    "received_for_free": false,
+    "written_during_early_access": false,
+    "primarily_steam_deck": false,
+    "refunded": false
+   },
+   {
+    "recommendationid": "191960782",
+    "author": {
+     "steamid": "76561198335050545",
+     "num_reviews": 19,
+     "playtime_forever": 0,
+     "playtime_last_two_weeks": 0,
+     "last_played": 0
+    },
+    "language": "german",
+    "review": "Am Anfang gab es ein paar Probleme die aber komplett bereinigt wurden. Deshalb ist es für mich jetzt, ebenso wie das Hauptspiel, empfehlenswert.",
+    "timestamp_created": 1743776052,
+    "timestamp_updated": 1745411035,
+    "voted_up": true,
+    "votes_up": 1,
+    "votes_funny": 0,
+    "weighted_vote_score": 0.5,
+    "comment_count": 4,
+    "steam_purchase": true,
+    "received_for_free": false,
+    "written_during_early_access": false,
+    "primarily_steam_deck": false,
+    "refunded": false
+   },
+   {
+    "recommendationid": "198645931",
+    "author": {
+     "steamid": "76561198138319932",
+     "num_reviews": 28,
+     "playtime_forever": 0,
+     "playtime_last_two_weeks": 0,
+     "last_played": 0
+    },
+    "language": "polish",
+    "review": "polecam najpierw zająć sie błędami z poprzednich DLC i w grze a później zastanawiać się nad wydawaniem nowych. DODATEK NIE JEST GRYWALNY. NIE POLECAM",
+    "timestamp_created": 1751378002,
+    "timestamp_updated": 1751378002,
+    "voted_up": false,
+    "votes_up": 0,
+    "votes_funny": 0,
+    "weighted_vote_score": 0.5,
+    "comment_count": 3,
+    "steam_purchase": false,
+    "received_for_free": true,
+    "written_during_early_access": false,
+    "primarily_steam_deck": false,
+    "refunded": false
+   },
+   {
+    "recommendationid": "190935519",
+    "author": {
+     "steamid": "76561198122556789",
+     "num_reviews": 36,
+     "playtime_forever": 0,
+     "playtime_last_two_weeks": 0,
+     "last_played": 0
+    },
+    "language": "bulgarian",
+    "review": "Поредното добро DLC! Благодаря за осъщественото партньорство!",
+    "timestamp_created": 1742684215,
+    "timestamp_updated": 1742684215,
+    "voted_up": true,
+    "votes_up": 3,
+    "votes_funny": 0,
+    "weighted_vote_score": 0.54356849193573,
+    "comment_count": 0,
+    "steam_purchase": false,
+    "received_for_free": false,
+    "written_during_early_access": false,
+    "developer_response": "Много Ви благодарим за положителния преглед! :D \n\nРадваме се, че играта ви е харесала.\n\nС най-добри пожелания\nАдам",
+    "timestamp_dev_responded": 1742912794,
+    "primarily_steam_deck": false,
+    "refunded": false
+   }
+  ],
+  "cursor": "AoMFQFoIO6AAAAAFP+Fk6MAAAAB/na7YBQ==",
+  "day_range_used": 0,
+  "total_matching": 5
+ }
+}

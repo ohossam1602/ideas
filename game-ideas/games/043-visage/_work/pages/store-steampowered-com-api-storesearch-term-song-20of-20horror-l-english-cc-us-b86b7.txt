@@ -1,0 +1,117 @@
+ADDRESS: https://store.steampowered.com/api/storesearch/?term=Song%20of%20Horror&l=english&cc=US
+READ ON: 2026-12-25
+
+{
+ "total": 6,
+ "items": [
+  {
+   "type": "app",
+   "name": "SONG OF HORROR COMPLETE EDITION",
+   "id": 1096570,
+   "price": {
+    "currency": "USD",
+    "initial": 2999,
+    "final": 749
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1096570/capsule_231x87.jpg?t=1788345845",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  },
+  {
+   "type": "app",
+   "name": "SONG OF HORROR - Episode 2",
+   "id": 1151730,
+   "price": {
+    "currency": "USD",
+    "initial": 799,
+    "final": 199
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151730/capsule_231x87.jpg?t=1654792666",
+   "metascore": "78",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  },
+  {
+   "type": "app",
+   "name": "Song of Horror: Enhanced Edition",
+   "id": 5528520,
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5528520/98673aa1a49f14f84df39fb31b8c9ebca3c8f06c/capsule_231x87.jpg?t=1795516519",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  },
+  {
+   "type": "app",
+   "name": "SONG OF HORROR - Episode 3",
+   "id": 1157230,
+   "price": {
+    "currency": "USD",
+    "initial": 799,
+    "final": 199
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1157230/capsule_231x87.jpg?t=1654792725",
+   "metascore": "71",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  },
+  {
+   "type": "app",
+   "name": "SONG OF HORROR - Episode 4",
+   "id": 1158110,
+   "price": {
+    "currency": "USD",
+    "initial": 799,
+    "final": 199
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158110/capsule_231x87.jpg?t=1654792756",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  },
+  {
+   "type": "app",
+   "name": "SONG OF HORROR - Episode 5",
+   "id": 1158111,
+   "price": {
+    "currency": "USD",
+    "initial": 799,
+    "final": 199
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158111/capsule_231x87.jpg?t=1728401142",
+   "metascore": "66",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  }
+ ]
+}

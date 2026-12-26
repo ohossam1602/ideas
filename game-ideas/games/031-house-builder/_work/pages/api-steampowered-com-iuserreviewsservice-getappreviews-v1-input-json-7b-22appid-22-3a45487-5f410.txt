@@ -1,0 +1,98 @@
+ADDRESS: https://api.steampowered.com/IUserReviewsService/GetAppReviews/v1/?input_json=%7B%22appid%22%3A4548780%2C%22filter%22%3A0%2C%22languages%22%3A%5B%22all%22%5D%2C%22day_range%22%3A0%2C%22review_type%22%3A0%2C%22purchase_type%22%3A1%2C%22num_per_page%22%3A100%2C%22cursor%22%3A%22%2A%22%7D
+READ ON: 2026-12-25
+
+{
+ "response": {
+  "query_summary": {
+   "num_reviews": 3,
+   "review_score": 0,
+   "review_score_desc": "3 user reviews",
+   "total_positive": 1,
+   "total_negative": 2,
+   "total_reviews": 3
+  },
+  "reviews": [
+   {
+    "recommendationid": "226126301",
+    "author": {
+     "steamid": "76561199153239945",
+     "num_reviews": 1757,
+     "playtime_forever": 0,
+     "playtime_last_two_weeks": 0,
+     "last_played": 0
+    },
+    "language": "english",
+    "review": "House Builder - Paving & Driveways DLC\n\npaving the way brick by brick to the house or garage\n\nthe game-play & mechanics is quite good\n",
+    "timestamp_created": 1779439996,
+    "timestamp_updated": 1779439996,
+    "voted_up": true,
+    "votes_up": 3,
+    "votes_funny": 0,
+    "weighted_vote_score": 0.5534505844116211,
+    "comment_count": 0,
+    "steam_purchase": true,
+    "received_for_free": false,
+    "written_during_early_access": false,
+    "developer_response": "Thank You Raving Mad :D This review helps us a lot. \nHave a nice day!\n\nAdam",
+    "timestamp_dev_responded": 1779555003,
+    "primarily_steam_deck": false,
+    "refunded": false
+   },
+   {
+    "recommendationid": "229491543",
+    "author": {
+     "steamid": "76561198287134450",
+     "num_reviews": 13,
+     "playtime_forever": 0,
+     "playtime_last_two_weeks": 0,
+     "last_played": 0
+    },
+    "language": "english",
+    "review": "This DLC was not worth it the money, to be honest. The same repeated mechanics on every single house with no variety besides choosing the color of tiles.",
+    "timestamp_created": 1783076773,
+    "timestamp_updated": 1783076773,
+    "voted_up": false,
+    "votes_up": 1,
+    "votes_funny": 0,
+    "weighted_vote_score": 0.5007112622261047,
+    "comment_count": 0,
+    "steam_purchase": true,
+    "received_for_free": false,
+    "written_during_early_access": false,
+    "developer_response": "Hi Selynara! On each level, you can choose from 3 different ways of arranging the tiles (easy, normal and advanced!), which means you can enjoy some variety on every level. Why not give the different options a go? It should add some variety to your gameplay.\n\nIf you want to support us, please try DLC second time and if you like it, i encourage you to re-verify your opinion. It helps us a lot. Thank you!\n",
+    "timestamp_dev_responded": 1783446913,
+    "primarily_steam_deck": false,
+    "refunded": false
+   },
+   {
+    "recommendationid": "234009471",
+    "author": {
+     "steamid": "76561198162106029",
+     "num_reviews": 125,
+     "playtime_forever": 0,
+     "playtime_last_two_weeks": 0,
+     "last_played": 0
+    },
+    "language": "english",
+    "review": "Probably  the worst DLC.  It's  just  laying  some  gravel  and   paving  stones.  Really  not  worth  buying  if  i'm honest.",
+    "timestamp_created": 1788026829,
+    "timestamp_updated": 1788026829,
+    "voted_up": false,
+    "votes_up": 1,
+    "votes_funny": 0,
+    "weighted_vote_score": 0.5007112622261047,
+    "comment_count": 1,
+    "steam_purchase": true,
+    "received_for_free": false,
+    "written_during_early_access": false,
+    "developer_response": "Hi Irish Spud! On each level, you can choose from 3 different ways of arranging the tiles (easy, normal and advanced!), which means you can enjoy some variety on every level. Why not give the different options a go? It should add some variety to your gameplay.\n\nIf you want to support us, please try DLC second time and if you like it, i encourage you to re-verify your opinion. It helps us a lot. Thank you!",
+    "timestamp_dev_responded": 1788529162,
+    "primarily_steam_deck": false,
+    "refunded": false
+   }
+  ],
+  "cursor": "AoMFQGF/i4AAAAAFP+AF0yAAAAB/t9b8Bg==",
+  "day_range_used": 0,
+  "total_matching": 3
+ }
+}

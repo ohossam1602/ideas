@@ -1,0 +1,128 @@
+ADDRESS: https://github.com/playdeadgames/temporal
+READ ON: 2026-12-25
+
+# GitHub - playdeadgames/temporal: Temporal Reprojection Anti-Aliasing for Unity 5.0+ · GitHub
+
+## Repository navigation
+
+temporal
+Public
+- NotificationsYou must be signed in to change notification settings
+- Fork190 (190)
+- Star1.9k (1.9k)You must be signed in to star a repository
+
+## About
+
+Temporal Reprojection Anti-Aliasing for Unity 5.0+
+
+### Resources
+
+Readme
+
+MIT license
+
+Activity
+
+Custom properties
+
+### Stars
+
+1.9k stars
+
+### Watchers
+
+148 watching
+
+### Forks
+
+190 forks
+
+Report repository
+
+BranchesTags
+
+Open more actions menu
+
+## Latest commit
+
+## History
+9 Commits
+
+9 Commits
+
+## Folders and files
+| Name | Name | Last commit message | Last commit date
+| Assets | Assets | |
+| ProjectSettings | ProjectSettings | |
+| .gitignore | .gitignore | |
+| GDC2016_Temporal_Reprojection_AA_INSIDE.pdf | GDC2016_Temporal_Reprojection_AA_INSIDE.pdf | |
+| LICENSE.txt | LICENSE.txt | |
+| README.md | README.md | |
+
+## Repository files navigation
+
+# Temporal Reprojection Anti-Aliasing
+
+Source code release of the anti-aliasing solution used in Playdead's INSIDE.
+
+#### LICENSE
+
+MIT (see LICENSE.txt)
+
+#### REQUIRES
+
+Unity 5.0+
+
+#### INSTRUCTIONS
+- copy Assets/* to your project
+- disable MSAA under 'Project Settings/Quality' (optional)
+- add the TemporalReprojection component to your cameras
+- add the VelocityBufferTag component to individual moving meshes (if you want correct motion vectors)
+- tagging skinned meshes is expensive
+
+#### AUTHOR
+
+Lasse Jon Fuglsang Pedersen <lasse@playdead.com>
+
+#### THANKS TO
+- Mikkel Gjøl (suggestions and feedback, noise distributions, motion blur tweaks)
+- Tiago Sousa (neighbourhood clamping in SMAA 1tx; http://www.crytek.com/download/Sousa_Graphics_Gems_CryENGINE3.pdf)
+- Brian Karis (YCoCg clipping, neighbourhood rounding; http://advances.realtimerendering.com/s2014/epic/TemporalAA.pptx)
+- Timothy Lottes (weighing by unbiased luminance diff; http://www.youtube.com/watch?v=WzpLWzGvFK4&t=18m)
+- Morgan McGuire (motion blur reconstruction filter; http://graphics.cs.williams.edu/papers/MotionBlurI3D12/McGuire12Blur.pdf)
+
+## About
+
+Temporal Reprojection Anti-Aliasing for Unity 5.0+
+
+### Resources
+
+Readme
+
+MIT license
+
+Activity
+
+Custom properties
+
+### Stars
+
+1.9k stars
+
+### Watchers
+
+148 watching
+
+### Forks
+
+190 forks
+
+Report repository
+
+## Releases
+
+## Packages
+
+## Contributors
+
+## Languages

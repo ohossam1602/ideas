@@ -1,0 +1,62 @@
+ADDRESS: https://store.steampowered.com/api/storesearch/?term=luto&l=english&cc=US
+READ ON: 2026-12-25
+
+{
+ "total": 3,
+ "items": [
+  {
+   "type": "app",
+   "name": "Luto",
+   "id": 1729740,
+   "price": {
+    "currency": "USD",
+    "initial": 1999,
+    "final": 1199
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1729740/c985b1725956e2dd28ff59bbec652d6a622bfaee/capsule_231x87.jpg?t=1793007171",
+   "metascore": "83",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Luto - Original Soundtrack",
+   "id": 4075240,
+   "price": {
+    "currency": "USD",
+    "initial": 299,
+    "final": 179
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4075240/fcac64737134c6598e3079c0742cddc5e980a91e/capsule_231x87.jpg?t=1784213718",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": true
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Gardens Of Lutonia",
+   "id": 4213810,
+   "price": {
+    "currency": "USD",
+    "initial": 299,
+    "final": 299
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4213810/21dd3bbfaebbd9aa9553678d01a18fb064c49f9e/capsule_231x87.jpg?t=1795957422",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  }
+ ]
+}

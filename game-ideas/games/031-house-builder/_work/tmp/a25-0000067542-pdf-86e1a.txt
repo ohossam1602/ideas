@@ -1,0 +1,874 @@
+sprawozdanie finansowe
+
+                 dla:
+
+FREEMIND SPÓŁKA AKCYJNA
+
+            za okres:
+
+01.01.2025  -          31.12.2025
+
+Data sporządzenia: 23.03.2026
+Wprowadzenie do sprawozdania finansowego
+
+      Nazwa jednostki FREEMIND SPÓŁKA AKCYJNA
+
+Dokładny adres siedziby                                 Nr lokalu
+                            w Polsce:
+                                                                   Kod pocztowy 30-056                   Kod kraju PL
+                     Ulica BYDGOSKA                                                                      Kod kraju
+                Nr domu 6                                                   Gmina KRAKÓW
+           Miejscowość KRAKÓW                                               Powiat KRAKÓW
+                                                                   Województwo MAŁOPOLSKIE
+                            lub za granicą:
+                     Ulica                              Nr lokalu
+                Nr domu
+           Miejscowość                                             Kod pocztowy
+
+Forma prawna jednostki:                                 none 1                           Spółka Akcyjna
+                                                    28
+                                                                   PKD 2007:
+Podstawowy przedmiot działalności:
+                                kod(y) PKD:
+
+                            5821Z
+
+Identyfikator podmiotu:                                 Pole wymagane przez system eKRS
+
+              nnuummeerr NNIIPP 6772442296
+             numer KRS 0000774982
+
+Czas trwania działalności jednostki (jeśli2ograniczony):
+                 Od dnia
+
+                       Do
+
+Wskazanie okresu objętego sprawozdan2iem finansowym:
+                               (w pola tej sekcji jest kopiowany okres wpisany w nagłówku sprawozdania)
+
+                                   Od dnia                             Do dnia
+                               01.01.2025                          31.12.2025
+
+Włączenie danych wewnętrznych jednos2tek organizacyjnych:
+                               Wskazanie, że sprawozdanie finansowe zawiera dane łączne, jeżeli w skład jednostki wchodzą
+                               wewnętrzne jednostki organizacyjne sporządzające samodzielne sprawozdania finansowe:
+
+                            Czy sprawozdanie zawiera także łączne dane samodzielnych jednostek organizacyjnych?
+                                     Nie
+
+Założenie kontynuacji działalności jednostki:
+
+Wydrukowano: 23.03.2026 12:17                                      Strona 2 z 19                         e-sprawozdanie finansowe dla KRS (podgląd)
+Wprowadzenie do sprawozdania finansowego
+
+                               Czy sprawozdanie finansowe zostało sporządzone przy założeniu kontynuowania działalności
+                               gospodarczej przez jednostkę w dającej się przewidzieć przyszłości?
+
+                                       Tak
+
+                               Czy brak jest okoliczności wskazujących na zagrożenie kontynuowania przez nią
+
+                               działalności?
+
+                               Tak            odpowiedź "Nie" oznacza, że ISTNIEJĄ takie okoliczności
+
+                               Opis okoliczności zagrażających kontynuacji działalności:
+
+Łączenie spółek:
+
+                               Czy to sprawozdanie finansowe sporządzono za okres, w ciągu którego nastąpiło połączenie
+                               spółek?
+
+                                       Nie
+                               Czy sprawozdanie sporządzono po połączeniu spółek?
+
+                               Zastosowana metoda rozliczenia połączenia (nabycia, łączenia udziałów)
+
+Zasady (polityka) rachunkowości:
+                            metody wyceny aktywów i pasywów:
+
+                                  Metody wyceny aktywów i pasywów znajdują się w załączniku nr 1 w omówieniu przyjetych zasad polityki
+                                  rachunkowości.
+
+                               ustalenia wyniku finansowego:
+
+                               Jednostka ustala wynik finansowy w wariancie porównawczym., to oznacza, że od sumy przychodów netto ze
+                               sprzedaży produktów, towarów i materiałów skorygowanych o zmianę stanu produktu (zwiększeie stanu produktów
+                               występuje ze znakiem plus, a zmniejszenie ze znakiem minus) i zwiększonych o koszt wytworzenia produktów na
+                               własne potrzeby odejmowana jest suma kosztów dzialalności operacyjnej według rodzaju oraz wartość sprzedanych
+                               towarów i materiałów. Kolejne elementy, które są ujmowane w rachunku zysków i strat to pozycje pozostałe
+                               przychody i koszty operacyjne, przychody i koszty finansowe oraz podatek dochdowy od osób prawnych i pozostałe
+                               obowiązkowe zmniejszenia zysku lub zwiększenia straty.
+
+                               ustalenia sposobu sporządzania sprawozdania finansowego:
+
+                               Zgodnie z zasadą ciągłości, przyjęte zasady rachunkowości Spółka stosuje w sposób ciągły, dokonując w kolejnych
+                               latach obrotowych jednakowego grupowania operacji gospodarczych, wyceny aktywów i pasywów, w tym także
+                               dokonywania odpisów amortyzacyjnych lub umorzeniowych, ustalania wyniku finansowego i sporządzania
+                               sprawozdań finansowych, tak aby za kolejne lata informacje z nich wynikające były porównywalne.
+
+                               pozostałe:
+
+Średnioroczne zatrudnienie (w przeliczeniu na pełne etaty):
+                                            1,00
+
+Sprawozdanie podlega wynikającemu z przepisów prawa obowiązkowi badania przez biegłego rewidenta:
+                                     Tak
+
+Wydrukowano: 23.03.2026 12:17                 Strona 3 z 19                                            e-sprawozdanie finansowe dla KRS (podgląd)
+Wprowadzenie do sprawozdania finansowego
+
+Informacja uszczegóławiająca:
+          Nazwa pozycji
+                     Opis
+
+          Nazwa pozycji
+                     Opis
+
+          Nazwa pozycji
+                     Opis
+
+          Nazwa pozycji
+                     Opis
+
+Wydrukowano: 23.03.2026 12:17  Strona 4 z 19  e-sprawozdanie finansowe dla KRS (podgląd)
+Bilans                                                                                                                 wszystkie kwoty w złotych
+
+  FREEMIND SPÓŁKA AKCYJNA
+
+                               Aktywa                                      Stan na:  31.12.2025       31.12.2024       Przekszt. dane porów. za
+                                                                                          16 965,79          2 304,97       poprzedni okres
+                                                                                                0,00
+A Aktywa trwałe
+                                                                                          12 682,79
+I Wartości niematerialne i prawne                                                         12 682,79   0,00
+
+1 Koszty zakończonych prac rozwojowych                                                    12 682,79
+                                                                                                0,00
+2 Wartość firmy
+                                                                                                0,00
+3 Inne wartości niematerialne i prawne                                                          0,00
+                                                                                                0,00
+4 Zaliczki na wartości niematerialne i prawne
+
+II Rzeczowe aktywa trwałe                                                                             279,57
+                                                                                                      279,57
+1 Środki trwałe
+
+a) grunty (w tym prawo użytkowania wieczystego gruntu)
+
+b) budynki, lokale, prawa do lokali i obiekty inżynierii lądowej i wodnej
+
+c) urządzenia techniczne i maszyny
+
+d) środki transportu
+
+e) inne środki trwałe                                                                                   279,57
+                                                                                                          0,00
+2 Środki trwałe w budowie
+                                                                                                      2 025,40
+3 Zaliczki na środki trwałe w budowie                                                                 2 025,40
+
+III Należności długoterminowe                                                                             0,00
+
+1 Od jednostek powiązanych
+2 Od pozostałych jednostek, w których jednostka posiada zaangażowanie w kapitale
+3 Od pozostałych jednostek
+
+IV Inwestycje długoterminowe
+
+1 Nieruchomości
+
+2 Wartości niematerialne i prawne
+
+3 Długoterminowe aktywa finansowe
+
+a) w jednostkach powiązanych
+   1) udziały lub akcje
+   2) inne papiery wartościowe
+   3) udzielone pożyczki
+   4) inne długoterminowe aktywa finansowe
+
+Wydrukowano: 23.03.2026 12:17                           Strona 5 z 19                                 e-sprawozdanie finansowe dla KRS (podgląd)
+Bilans                                                                                                                wszystkie kwoty w złotych
+
+  FREEMIND SPÓŁKA AKCYJNA
+
+Aktywa (c.d. "Długoterminowe aktywa finansowe")    Stan na:                         31.12.2025       31.12.2024       Przekszt. dane porów. za
+                                                                                               0,00             0,00       poprzedni okres
+                                                                                               0,00             0,00
+b) w pozostałych jednostkach, w których jednostka posiada zaangażowanie w kapitale
+   1) udziały lub akcje                                                                        0,00
+                                                                                               0,00
+2) inne papiery wartościowe
+                                                                                           4 283,00
+3) udzielone pożyczki                                                                      4 283,00
+
+4) inne długoterminowe aktywa finansowe                                               3 544 751,19
+                                                                                      1 643 811,51
+c) w pozostałych jednostkach                                                                         2 025,40
+                                                                                        879 590,79   2 025,40
+1) udziały lub akcje                                                                    764 220,72
+2) inne papiery wartościowe
+3) udzielone pożyczki                                                                   966 980,55
+4) inne długoterminowe aktywa finansowe                                                  34 998,85
+                                                                                         34 998,85
+4 Inne inwestycje długoterminowe                                                         34 998,85
+
+V Długoterminowe rozliczenia międzyokresowe                                                                   0,00
+                                                                                                              0,00
+1 Aktywa z tytułu odroczonego podatku dochodowego
+                                                                                                     2 804 409,51
+2 Inne rozliczenia międzyokresowe                                                                    1 067 281,41
+
+B Aktywa obrotowe                                                                                      539 792,03
+                                                                                                       527 489,38
+I Zapasy
+                                                                                                       553 009,51
+1 Materiały                                                                                             79 937,79
+                                                                                                        79 937,79
+2 Półprodukty i produkty w toku                                                                         79 937,79
+     w tym: obiekty w zabudowie
+
+3 Produkty gotowe
+
+4 Towary
+
+5 Zaliczki na dostawy i usługi
+
+II Należności krótkoterminowe
+
+1 Należności od jednostek powiązanych
+
+a) z tytułu dostaw i usług, o okresie spłaty:
+   1) do 12 miesięcy
+   2) powyżej 12 miesięcy
+
+b) inne
+
+Wydrukowano: 23.03.2026 12:17                      Strona 6 z 19                                     e-sprawozdanie finansowe dla KRS (podgląd)
+Bilans                                                                                                                                             wszystkie kwoty w złotych
+
+  FREEMIND SPÓŁKA AKCYJNA
+
+  Aktywa (c.d. "Należności krótkoterminowe")                                                 Stan na:            31.12.2025       31.12.2024       Przekszt. dane porów. za
+2 Należności od pozostałych jednostek, w których jednostka posiada zaangażowanie w kapitale                                 0,00             0,00       poprzedni okres
+                                                                                                                            0,00
+  a) z tytułu dostaw i usług, o okresie spłaty:                                                                             0,00  0,00
+     1) do 12 miesięcy                                                                                                            0,00
+     2) powyżej 12 miesięcy                                                                                          931 981,70
+                                                                                                                     739 108,39
+  b) inne                                                                                                            739 108,39
+                                                                                                                     189 787,10
+3 Należności od pozostałych jednostek                                                                                               473 071,72
+                                                                                                                        3 086,21    270 925,05
+a) z tytułu dostaw i usług, o okresie spłaty:                                                                        933 825,70     270 925,05
+                                                                                                                     933 825,70
+   1) do 12 miesięcy                                                                                                                199 198,75
+   2) powyżej 12 miesięcy                                                                                                   0,00      2 947,92
+b) z tytułu podatków, dotacji, ceł, ubezpieczeń społecznych i zdrowotnych oraz innych tytułów publicznoprawnych
+c) inne                                                                                                                     0,00  1 175 154,99
+                                                                                                                                  1 175 154,99
+d) dochodzone na drodze sądowej                                                                                             0,00
+                                                                                                                     933 825,70            0,00
+III Inwestycje krótkoterminowe                                                                                       933 825,70
+
+1 Krótkoterminowe aktywa finansowe                                                                                        133,43
+
+  a) w jednostkach powiązanych                                                                                     3 561 716,98      85 843,52
+     1) udziały lub akcje                                                                                                            85 843,52
+     2) inne papiery wartościowe                                                                                                  1 089 311,47
+     3) udzielone pożyczki                                                                                                        1 089 311,47
+     4) inne krótkoterminowe aktywa finansowe
+                                                                                                                                      8 963,60
+  b) w pozostałych jednostkach
+     1) udziały lub akcje                                                                                                         2 806 714,48
+     2) inne papiery wartościowe
+     3) udzielone pożyczki
+     4) inne krótkoterminowe aktywa finansowe
+
+  c) środki pieniężne i inne aktywa pieniężne
+     1) środki pieniężne w kasie i na rachunkach
+     2) inne środki pieniężne
+     3) inne aktywa pieniężne
+
+2 Inne inwestycje krótkoterminowe
+
+IV Krótkoterminowe rozliczenia międzyokresowe
+      w tym: aktywa z tytułu niezakończonych umów budowlanych
+
+C Należne wpłaty na kapitał (fundusz) podstawowy
+
+D Udziały (akcje) własne
+
+                               Aktywa razem (suma pozycji A, B, C i D)
+
+Wydrukowano: 23.03.2026 12:17                                           Strona 7 z 19                                             e-sprawozdanie finansowe dla KRS (podgląd)
+Bilans                                                                                                                   wszystkie kwoty w złotych
+
+  FREEMIND SPÓŁKA AKCYJNA
+
+                   Pasywa                                           Stan na:            31.12.2025       31.12.2024      Przekszt. dane porów. za
+                                                                                          3 146 282,81     2 452 243,26       poprzedni okres
+A Kapitał (fundusz) własny                                                                  110 700,00
+                                                                                          3 477 997,78
+I Kapitał (fundusz) podstawowy                                                            1 785 401,28   110 700,00
+
+II Kapitał (fundusz) zapasowy, w tym:                                                    -1 136 454,52   2 978 147,50
+       – nadwyżka wartości sprzedaży (wartości emisyjnej) nad wartością nominalną
+      udziałów (akcji)                                                                      694 039,55   1 285 551,00
+       – kwota zysku wypracowanego w latach przed opodatkowaniem ryczałtem                  415 434,17
+       – kwota zysku wypracowanego w latach opodatkowania ryczałtem                          22 340,00   -1 136 454,52
+
+III Kapitał (fundusz) z aktualizacji wyceny, w tym:                                                0,00    499 850,28
+       – z tytułu aktualizacji wartości godziwej                                                   0,00    354 471,22
+                                                                                             22 340,00       27 407,00
+IV Pozostałe kapitały (fundusze) rezerwowe, w tym:                                           22 340,00
+       – tworzone zgodnie z umową (statutem) spółki                                                           5 067,00
+       – na udziały (akcje) własne                                                                                 0,00
+       – kwota zysku wypracowanego w latach przed opodatkowaniem ryczałtem
+       – kwota zysku wypracowanego w latach opodatkowania ryczałtem                                          22 340,00
+                                                                                                             22 340,00
+V Zysk (strata) z lat ubiegłych, w tym:
+       – kwota niepodzielonych zysków w latach przed opodatkowaniem ryczałtem
+       – kwota niepokrytych strat poniesionych w latach przed opodatkowaniem ryczałtem
+       – kwota niepodzielonych zysków z lat opodatkowania ryczałtem
+       – kwota niepokrytych strat poniesionych w latach opodatkowania ryczałtem
+
+VI Zysk (strata) netto
+
+VII Odpisy z zysku netto w ciągu roku obrotowego (wielkość ujemna)
+
+B Zobowiązania i rezerwy na zobowiązania
+
+I Rezerwy na zobowiązania
+
+1 Rezerwa z tytułu odroczonego podatku dochodowego
+
+2 Rezerwa na świadczenia emerytalne i podobne
+      – długoterminowa
+      – krótkoterminowa
+
+3 Pozostałe rezerwy
+      – długoterminowe
+      – krótkoterminowe
+
+Wydrukowano: 23.03.2026 12:17                       Strona 8 z 19                                        e-sprawozdanie finansowe dla KRS (podgląd)
+Bilans                                                                                                                                        wszystkie kwoty w złotych
+
+  FREEMIND SPÓŁKA AKCYJNA
+
+Pasywa (c.d. "Zobowiązania i rezerwy na zobowiązania")                                            Stan na:  31.12.2025       31.12.2024       Przekszt. dane porów. za
+                                                                                                                       0,00             0,00       poprzedni okres
+
+II Zobowiązania długoterminowe                                                                                         0,00
+                                                                                                                       0,00
+1 Wobec jednostek powiązanych                                                                                                0,00
+2 Wobec pozostałych jednostek, w których jednostka posiada zaangażowanie w kapitale                             393 094,17   0,00
+3 Wobec pozostałych jednostek                                                                                          0,00
+                                                                                                                       0,00
+a) kredyty i pożyczki                                                                                                  0,00
+
+b) z tytułu emisji dłużnych papierów wartościowych                                                                     0,00
+                                                                                                                       0,00
+c) inne zobowiązania finansowe
+                                                                                                                       0,00
+d) zobowiązania wekslowe                                                                                        393 094,17
+
+e) inne                                                                                                                0,00
+
+III Zobowiązania krótkoterminowe                                                                                306 645,66   327 064,22
+                                                                                                                306 645,66          0,00
+1 Zobowiązania wobec jednostek powiązanych                                                                                          0,00
+                                                                                                                 40 850,23          0,00
+  a) z tytułu dostaw i usług, o okresie wymagalności:                                                            43 998,28
+     1) do 12 miesięcy                                                                                             1 600,00         0,00
+     2) powyżej 12 miesięcy                                                                                                         0,00
+
+  b) inne                                                                                                                           0,00
+2 Zobowiązania wobec pozostałych jednostek, w których jednostka posiada zaangażowanie w kapitale                             327 064,22
+
+  a) z tytułu dostaw i usług, o okresie wymagalności:                                                                               0,00
+     1) do 12 miesięcy
+     2) powyżej 12 miesięcy                                                                                                  228 196,92
+                                                                                                                             228 196,92
+  b) inne
+                                                                                                                              46 204,11
+3 Zobowiązania wobec pozostałych jednostek                                                                                    52 644,00
+
+a) kredyty i pożyczki                                                                                                              19,19
+
+b) z tytułu emisji dłużnych papierów wartościowych
+
+c) inne zobowiązania finansowe
+
+d) z tytułu dostaw i usług, o okresie wymagalności:
+   1) do 12 miesięcy
+   2) powyżej 12 miesięcy
+
+e) zaliczki otrzymane na dostawy i usługi
+
+f) zobowiązania wekslowe
+g) z tytułu podatków, ceł, ubezpieczeń społecznych i zdrowotnych oraz innych tytułów publicznoprawnych
+h) z tytułu wynagrodzeń
+
+i) inne
+
+4 Fundusze specjalne
+
+Wydrukowano: 23.03.2026 12:17                           Strona 9 z 19                                                        e-sprawozdanie finansowe dla KRS (podgląd)
+Bilans                                                                                                                       wszystkie kwoty w złotych
+
+  FREEMIND SPÓŁKA AKCYJNA                                                  Stan na:        31.12.2025       31.12.2024       Przekszt. dane porów. za
+                                                                                                      0,00             0,00       poprzedni okres
+       Pasywa (c.d. "Zobowiązania i rezerwy na zobowiązania")
+    IV Rozliczenia międzyokresowe                                                                   0,00             0,00
+     1 Ujemna wartość firmy                                                                         0,00             0,00
+     2 Inne rozliczenia międzyokresowe                                                     3 561 716,98     2 806 714,48
+
+            – długoterminowe
+            – krótkoterminowe
+            – rozliczenia międzyokresowe umów budowlanych
+
+                                        Pasywa razem (suma pozycji A i B)
+
+Wydrukowano: 23.03.2026 12:17                                              Strona 10 z 19                   e-sprawozdanie finansowe dla KRS (podgląd)
+Rachunek zysków i strat                                                                                              wszystkie kwoty w złotych
+
+  FREEMIND SPÓŁKA AKCYJNA
+
+                               wariant porównawczy          za rok:                     2025           2024          Przekszt. dane porów. za
+                                                                                       4 920 177,77   3 468 978,60        poprzedni okres
+
+A Przychody netto ze sprzedaży i zrównane z nimi, w tym:                                 307 127,70     411 105,87
+       – od jednostek powiązanych                                                      4 134 796,42   3 767 263,13
+
+I Przychody netto ze sprzedaży produktów                                                 785 381,35   -298 284,53
+II Zmiana stanu produktów (zwiększenie – kwota dodatnia, zmniejszenie – kwota ujemna)
+                                                                                       3 616 338,95
+       – w tym: obiekty w zabudowie                                                        2 517,63
+III Koszt wytworzenia produktów na własne potrzeby jednostki                                    0,00
+
+IV Przychody netto ze sprzedaży towarów                                                2 403 189,92
+                                                                                          12 175,00
+B Koszty działalności operacyjnej                                                                     2 881 234,17
+                                                                                         992 676,24       1 117,80
+I Amortyzacja                                                                             64 766,20       1 339,46
+
+II Zużycie materiałów i energii                                                                 0,00  2 045 264,46
+                                                                                         141 013,96      12 342,00
+III Usługi obce
+                                                                                       1 303 838,82     721 325,56
+IV Podatki i opłaty, w tym:                                                                     7,98     87 045,69
+       – podatek akcyzowy
+                                                                                                7,98           0,00
+V Wynagrodzenia                                                                          327 027,84      12 799,20
+
+VI Ubezpieczenia społeczne i inne świadczenia, w tym:                                    227 879,59     587 744,43
+       – emerytalne                                                                       99 148,25       1 911,19
+                                                                                         976 818,96
+VII Pozostałe koszty rodzajowe                                                             5 321,65
+
+VIII Wartość sprzedanych towarów
+
+C Zysk (strata) ze sprzedaży (A–B)
+
+D Pozostałe przychody operacyjne
+
+I Zysk z tytułu rozchodu niefinansowych aktywów trwałych
+
+II Dotacje
+
+III Aktualizacja wartości aktywów niefinansowych
+
+IV Inne przychody operacyjne                                                                            1 911,19
+                                                                                                       55 225,33
+E Pozostałe koszty operacyjne
+                                                                                                             0,00
+I Strata z tytułu rozchodu niefinansowych aktywów trwałych                                             55 225,33
+                                                                                                      534 430,29
+II Aktualizacja wartości aktywów niefinansowych                                                        19 627,50
+
+III Inne koszty operacyjne
+
+F Zysk (strata) z działalności operacyjnej (C+D–E)
+
+G Przychody finansowe
+
+Wydrukowano: 23.03.2026 12:17                               Strona 11 z 19                            e-sprawozdanie finansowe dla KRS (podgląd)
+Rachunek zysków i strat                                                                                  wszystkie kwoty w złotych
+
+  FREEMIND SPÓŁKA AKCYJNA                                             za rok:  2025         2024         Przekszt. dane porów. za
+                                                                                                              poprzedni okres
+    wariant porównawczy, c.d. poprzedniej strony
+     I Dywidendy i udziały w zyskach, w tym:                                     5 321,65     5 902,54
+
+       a) od jednostek powiązanych, w tym:                                            0,00   13 724,96
+            – w których jednostka posiada zaangażowanie w kapitale             244 821,06     2 426,51
+                                                                                              2 426,51
+       b) od jednostek pozostałych, w tym:                                         229,42
+            – w których jednostka posiada zaangażowanie w kapitale                                 0,00
+                                                                                93 190,57          0,00
+     II Odsetki, w tym:                                                        151 401,07   551 631,28
+            – od jednostek powiązanych                                         737 319,55    51 781,00
+                                                                                43 280,00       -925,00
+    III Zysk z tytułu rozchodu aktywów finansowych, w tym:                                         0,00
+            – w jednostkach powiązanych                                         -9 350,00   499 850,28
+                                                                                      0,00
+    IV Aktualizacja wartości aktywów finansowych
+     V Inne                                                                    694 039,55
+     H Koszty finansowe
+     I Odsetki, w tym:
+
+            – dla jednostek powiązanych
+     II Strata z tytułu rozchodu aktywów finansowych, w tym:
+
+            – w jednostkach powiązanych
+    III Aktualizacja wartości aktywów finansowych
+    IV Inne
+     I Zysk (strata) brutto (F+G–H)
+     J Podatek dochodowy
+
+            – w tym podatek odroczony:
+     K Pozostałe obowiązkowe zmniejszenia zysku (zwiększenia straty)
+     L Zysk (strata) netto (I–J–K)
+
+Wydrukowano: 23.03.2026 12:17  Strona 12 z 19                                               e-sprawozdanie finansowe dla KRS (podgląd)
+Zestawienie zmian w kapitale (funduszu) własnym
+
+FREEMIND SPÓŁKA AKCYJNA                                                                      wszystkie kwoty w złotycwhszystkie kwoty w złotych
+
+                           wyszczególnienie                          za rok:   2025           2024          Przekszt. dane porów. za
+ I Kapitał (fundusz) własny na początek okresu (BO)                           2 452 243,26   1 952 392,98        poprzedni okres
+
+       – zmiany przyjętych zasad (polityki) rachunkowości                     2 452 243,26   1 952 392,98
+       – korekty błędów                                                         110 700,00     110 700,00
+Ia Kapitał (fundusz) własny na początek okresu (BO), po korektach                      0,00           0,00
+ 1 Kapitał (fundusz) podstawowy na początek okresu                                     0,00           0,00
+1.1 Zmiany kapitału (funduszu) podstawowego                                            0,00           0,00
+   a) zwiększenie (z tytułu)
+       – wydania udziałów (emisji akcji)                                      0,00           0,00
+       –
+       –                                                                        110 700,00     110 700,00
+       –                                                                      2 978 147,50   2 978 147,50
+   b) zmniejszenie (z tytułu)
+       – umorzenia udziałów (akcji)                                             499 850,28            0,00
+       –                                                                        499 850,28            0,00
+       –                                                                                              0,00
+       –                                                                               0,00           0,00
+1.2 Kapitał (fundusz) podstawowy na koniec okresu                               499 850,28
+ 2 Kapitał (fundusz) zapasowy na początek okresu                                                      0,00
+2.1 Zmiany kapitału (funduszu) zapasowego                                              0,00
+   a) zwiększenie (z tytułu)
+       – emisji akcji powyżej wartości nominalnej                             3 477 997,78   2 978 147,50
+       – podziału zysku (ustawowo)
+       – podziału zysku (ponad wymaganą ustawowo minimalną wartość)
+       –
+       –
+       –
+   b) zmniejszenie (z tytułu)
+       – pokrycia straty
+       –
+       –
+       –
+2.2 Stan kapitału (funduszu) zapasowego na koniec okresu
+
+Wydrukowano: 23.03.2026 12:17  Strona 13 z 19                                                e-sprawozdanie finansowe dla KRS (podgląd)
+Zestawienie zmian w kapitale (funduszu) własnym
+
+FREEMIND SPÓŁKA AKCYJNA                                                                                                        wszystkie kwoty w złotycwhszystkie kwoty w złotych
+
+wyszczególnienie, c.d. poprzedniej strony                                     za rok:                            2025          2024          Przekszt. dane porów. za
+                                                                                                                         0,00         0,00        poprzedni okres
+                                                                                                                         0,00
+3 Kapitał (fundusz) z aktualizacji wyceny na początek okresu – zmiany przyjętych zasad (polityki) rachunkowości          0,00
+
+3.1 Zmiany kapitału (funduszu) z aktualizacji wyceny                                                                     0,00  0,00
+
+a) zwiększenie (z tytułu)                                                                                                0,00  0,00
+                                                                                                                         0,00
+–                                                                                                                        0,00
+–                                                                                                                        0,00
+–
+                                                                                                                         0,00
+b) zmniejszenie (z tytułu)                                                                                                     0,00
+                                                                                                                         0,00
+– zbycia środków trwałych                                                                                        -636 604,24
+–                                                                                                                499 850,28
+–
+–
+
+3.2 Kapitał (fundusz) z aktualizacji wyceny na koniec okresu                                                                           0,00
+                                                                                                                                       0,00
+4 Pozostałe kapitały (fundusze) rezerwowe na początek okresu                                                                           0,00
+                                                                                                                                       0,00
+4.1 Zmiany pozostałych kapitałów (funduszy) rezerwowych
+                                                                                                                                       0,00
+a) zwiększenie (z tytułu)
+                                                                                                                                       0,00
+–                                                                                                                              -110 633,81
+–
+–                                                                                                                                      0,00
+
+b) zmniejszenie (z tytułu)
+
+–
+–
+–
+
+4.2 Pozostałe kapitały (fundusze) rezerwowe na koniec okresu
+
+5 Zysk (strata) z lat ubiegłych na początek okresu
+
+5.1 Zysk z lat ubiegłych na początek okresu
+
+– zmiany przyjętych zasad (polityki) rachunkowości
+– korekty błędów
+
+Wydrukowano: 23.03.2026 12:17                                 Strona 14 z 19                                                   e-sprawozdanie finansowe dla KRS (podgląd)
+Zestawienie zmian w kapitale (funduszu) własnym
+
+FREEMIND SPÓŁKA AKCYJNA                                                                                        wszystkie kwoty w złotycwhszystkie kwoty w złotych
+
+wyszczególnienie, c.d. poprzedniej strony                                    za rok:             2025          2024            Przekszt. dane porów. za
+                                                                                                 499 850,28           0,00          poprzedni okres
+
+5.2 Zysk z lat ubiegłych na początek okresu, po korektach                                                0,00
+                                                                                                         0,00
+a) zwiększenie (z tytułu)                                                                                      0,00
+   – podziału zysku z lat ubiegłych                                                              499 850,28    0,00
+   –                                                                                             499 850,28
+   –
+   –                                                                                                     0,00
+                                                                                               1 136 454,52
+b) zmniejszenie (z tytułu)                                                                                              0,00
+   – podział wyniku                                                                            1 136 454,52             0,00
+   –                                                                                                     0,00
+   –                                                                                                     0,00           0,00
+                                                                                                                 110 633,81
+5.3 Zysk z lat ubiegłych na koniec okresu                                                                0,00
+                                                                                                                 110 633,81
+5.4 Strata z lat ubiegłych na początek okresu                                                  1 136 454,52    1 025 820,71
+       – zmiany przyjętych zasad (polityki) rachunkowości                                      -1 136 454,52   1 025 820,71
+       – korekty błędów
+                                                                                                 694 039,55
+5.5 Strata z lat ubiegłych na początek okresu, po korektach                                      694 039,55
+
+a) zwiększenie (z tytułu)                                                                                0,00
+   – przeniesienia straty z lat ubiegłych do pokrycia                                          3 146 282,81
+   –                                                                                           3 146 282,81
+   –
+   –
+
+b) zmniejszenie (z tytułu)                                                                                     0,00
+   –
+   –
+   –
+
+5.6 Strata z lat ubiegłych na koniec okresu                                                                    1 136 454,52
+                                                                                                               -1 136 454,52
+5.7 Zysk (strata) z lat ubiegłych na koniec okresu
+                                                                                                                 499 850,28
+6 Wynik netto                                                                                                    499 850,28
+   a) zysk netto
+   b) strata netto                                                                                                       0,00
+   c) odpisy z zysku
+                                                                                                               2 452 243,26
+II Kapitał (fundusz) własny na koniec okresu (BZ)                                                              2 452 243,26
+III Kapitał (fundusz) własny, po uwzględnieniu proponowanego podziału zysku (pokrycia straty)
+
+Wydrukowano: 23.03.2026 12:17                                Strona 15 z 19                                    e-sprawozdanie finansowe dla KRS (podgląd)
+Rachunek przepływów                                                                                            wszystkie kwoty w złotych
+
+  FREEMIND SPÓŁKA AKCYJNA
+
+                               metoda pośrednia                           za rok:  2025          2024          Przekszt. dane porów. za
+                                                                                   694 039,55                       poprzedni okres
+                                                                                   -834 375,05
+A Przepływy środków pieniężnych z działalności operacyjnej
+                                                                                      2 517,63
+I Zysk (strata) netto                                                                -5 092,23   499 850,28
+                                                                                     93 190,57   146 488,68
+II Korekty razem                                                                     -5 067,00
+                                                                                   -576 530,10     1 117,80
+1 Amortyzacja                                                                      -413 971,04
+                                                                                     66 029,95
+2 Zyski (straty) z tytułu różnic kursowych                                            4 547,17
+                                                                                   -140 335,50
+3 Odsetki i udziały w zyskach (dywidendy)                                                          -3 476,03
+                                                                                           0,00          0,00
+4 Zysk (strata) z działalności inwestycyjnej
+                                                                                           0,00    11 965,00
+5 Zmiana stanu rezerw                                                                      0,00  297 807,57
+                                                                                                 -138 456,13
+6 Zmiana stanu zapasów                                                               14 920,85    -13 677,79
+                                                                                     14 920,85
+7 Zmiana stanu należności                                                                          -8 791,74
+
+8 Zmiana stanu zobowiązań krótkoterminowych, z wyjątkiem pożyczek i kredytów
+
+9 Zmiana stanu rozliczeń międzyokresowych
+
+10 Inne korekty
+
+III Przepływy pieniężne netto z działalności operacyjnej (I±II)                                  646 338,96
+
+B Przepływy środków pieniężnych z działalności inwestycyjnej
+
+I Wpływy                                                                                               0,00
+
+1 Zbycie wartości niematerialnych i prawnych oraz rzeczowych aktywów trwałych
+
+2 Zbycie inwestycji w nieruchomości oraz wartości niematerialne i prawne
+
+3 Z aktywów finansowych, w tym:                                                                        0,00
+                                                                                                       0,00
+a) w jednostkach powiązanych
+
+b) w pozostałych jednostkach
+
+1) zbycie aktywów finansowych
+
+2) dywidendy i udziały w zyskach
+
+3) spłata udzielonych pożyczek długoterminowych
+
+4) odsetki
+
+5) inne wpływy z aktywów finansowych
+
+4 Inne wpływy inwestycyjne
+
+II Wydatki                                                                                             0,00
+                                                                                                       0,00
+1 Nabycie wartości niematerialnych i prawnych oraz rzeczowych aktywów trwałych
+
+Wydrukowano: 23.03.2026 12:17                                    Strona 16 z 19                  e-sprawozdanie finansowe dla KRS (podgląd)
+Rachunek przepływów                                                                                                                                wszystkie kwoty w złotych
+
+  FREEMIND SPÓŁKA AKCYJNA
+
+metoda pośrednia, c.d. poprzedniej strony                                                                    za rok:   2025          2024          Przekszt. dane porów. za
+2 Inwestycje w nieruchomości oraz wartości niematerialne i prawne                                                              0,00                     poprzedni okres
+3 Na aktywa finansowe, w tym:                                                                                                  0,00
+                                                                                                                               0,00        0,00
+  a) w jednostkach powiązanych                                                                                                 0,00
+  b) w pozostałych jednostkach                                                                                                             0,00
+                                                                                                                        -14 920,85         0,00
+      1) nabycie aktywów finansowych                                                                                           0,00
+      2) udzielone pożyczki długoterminowe                                                                                                 0,00
+4 Inne wydatki inwestycyjne                                                                                                 229,42         0,00
+III Przepływy pieniężne netto z działalności inwestycyjnej (I–II)
+C Przepływy środków pieniężnych z działalności finansowej                                                                      0,00        0,00
+I Wpływy
+1 Wpływy netto z wydania udziałów (emisji akcji) i innych instrumentów kapitałowych oraz dopłat do kapitału                 229,42     114 998,21
+2 Kredyty i pożyczki                                                                                                        -229,42
+3 Emisja dłużnych papierów wartościowych                                                                               -155 485,77     110 000,00
+4 Inne wpływy finansowe                                                                                                -155 485,77
+II Wydatki                                                                                                            1 089 311,47       4 998,21
+1 Nabycie udziałów (akcji) własnych                                                                                     933 825,70    -114 998,21
+2 Dywidendy i inne wypłaty na rzecz właścicieli                                                                                        531 340,75
+3 Inne, niż wypłaty na rzecz właścicieli, wydatki z tytułu podziału zysku                                                              531 340,75
+4 Spłaty kredytów i pożyczek                                                                                                           557 970,72
+5 Wykup dłużnych papierów wartościowych                                                                                              1 089 311,47
+6 Z tytułu innych zobowiązań finansowych
+7 Płatności zobowiązań z tytułu umów leasingu finansowego
+8 Odsetki
+9 Inne wydatki finansowe
+III Przepływy pieniężne netto z działalności finansowej (I–II)
+D Przepływy pieniężne netto, razem (A.III±B.III±C.III)
+E Bilansowa zmiana stanu środków pieniężnych, w tym:
+       – zmiana stanu środków pieniężnych z tytułu różnic kursowych
+F Środki pieniężne na początek okresu
+G Środki pieniężne na koniec okresu (F±D), w tym:
+       – o ograniczonej możliwości dysponowania
+
+Wydrukowano: 23.03.2026 12:17  Strona 17 z 19                                                                                        e-sprawozdanie finansowe dla KRS (podgląd)
+Dodatkowe informacje i objaśnienia                                                                                                             wszystkie kwoty w złotych
+
+    FREEMIND SPÓŁKA AKCYJNA
+
+Rozliczenie różnicy pomiędzy podstawą opodatkowania a wynikiem finansowym:
+
+Rozliczenie różnicy pomiędzy podstawą opodatkowania podatkiem                                             Okres bieżący               Okres poprzedni
+dochodowym a wynikiem finansowym (zyskiem, stratą) brutto
+                                                                                                          Ogółem:     w tym z zysków  Ogółem:    w tym z zysków
+A. Zysk (strata) brutto za dany rok                                                                                   kapitałowych:              kapitałowych:
+
+                                                                                                          737 319,55 ___              551 631,28 ___
+
+B. Przychody zwolnione z opodatkowania *                                                                  0,00                        0,00
+
+C. Przychody niepodlegające opodatkowania w roku bieżącym                                                 -24 510,11                  37 194,34
+
+D. Przychody podlegające opodatkowania w roku bieżącym, ujęte w księgach rachunkowych lat ubiegłych       0,00                        0,00
+
+E. Koszty niestanowiące kosztów uzyskania przychodów *, w tym:                                            0,00                        57 342,31
+
+                                       pdst. prawna:                      Art. poz. pkt. lit.             (informacja uszczegóławiająca, wynikająca z potrzeb lub specyfiki jednostki)
+
+1) odpis aktywów                                                          16                              0,00                        57 342,31
+
+                                       pozostałe (mniej niż 20 tys. zł):                                  0,00                        0,00
+
+F. Koszty nieuznawane za koszty uzyskania przychodów w bieżącym roku, w tym:                              489 552,18                  78 010,50
+
+                                       pdst. prawna:                      Art. poz. pkt. lit.             (informacja uszczegóławiająca, wynikająca z potrzeb lub specyfiki jednostki)
+
+1) wynagrodzenia naliczone                                                16                              39 645,17                   54 810,56
+
+2) rezerwa na badanie                                                     16                              22 340,00                   22 340,00
+
+3) niedliczony WHT                                                        16                              92 898,06                   0,00
+
+4) odpis projektów gotowych                                               16                              227 879,59                  0,00
+
+5) odpis aktywów finansowych                                              16                              93 190,57                     0,00
+                                                                                                          13 598,79                   859,94
+                                       pozostałe (mniej niż 20 tys. zł):
+
+G. Koszty uznawane za koszty uzyskania przychodów w roku bieżącym ujęte w księgach lat ubiegłych, w tym:  54 810,56                   64 164,45
+
+                                       pdst. prawna:                      Art. poz. pkt. lit.             (informacja uszczegóławiająca, wynikająca z potrzeb lub specyfiki jednostki)
+
+1) wypłacone wynagrodzenia                                                16  1                           54 810,56                   64 164,45
+
+                                       pozostałe (mniej niż 20 tys. zł):                                               0,00                     0,00
+
+Dochód (A - B - C + D + E + F - G)                                                                        1 196 571,28 ___            585 625,30 ___
+
+H. Strata z lat ubiegłych                                                                                 611 791,26                  0,00
+
+I. Inne zmiany podstawy opodatkowania                                                                     0,00                        0,00
+
+J. Podstawa opodatkowania podatkiem dochodowym                                                            584 780,00 ___              585 625,00 ___
+
+K. Podatek dochodowy                                                                                      52 630,00 ___               52 706,00 ___
+
+* trwałe różnice pomiędzy zyskiem/stratą dla celów rachunkowych a dochodem/stratą dla celów podatkowych
+
+Załączniki i objaśnienia:                                                                                                             Załącznik: omowienie_zasad_polityki.pdf
+
+               polityka rachunkowości                                                                                                                   omowienie zasad
+                                                                                                                                                             polityki.pdf
+               informacja dodatkowa
+                                                                                                                                      Załącznik: Informacja_Dodatkowa_25.pdf
+
+                                                                                                                                                             Informacja
+                                                                                                                                                        Dodatkowa 25.pdf
+
+                                                                                                                                      Załącznik:
+
+Wydrukowano: 23.03.2026 12:17                                                    Strona 18 z 19                                       e-sprawozdanie finansowe dla KRS (podgląd)
+Dodatkowe informacje i objaśnienia                     wszystkie kwoty w złotych
+
+    FREEMIND SPÓŁKA AKCYJNA                    Załącznik:
+                                               Załącznik:
+                                               Załącznik:
+                                               Załącznik:
+                                               Załącznik:
+                                               Załącznik:
+                                               Załącznik:
+
+Wydrukowano: 23.03.2026 12:17  Strona 19 z 19  e-sprawozdanie finansowe dla KRS (podgląd)
+

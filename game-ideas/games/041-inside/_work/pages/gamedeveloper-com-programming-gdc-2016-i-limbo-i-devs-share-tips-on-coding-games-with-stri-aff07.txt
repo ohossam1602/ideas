@@ -1,0 +1,116 @@
+ADDRESS: https://www.gamedeveloper.com/programming/gdc-2016-i-limbo-i-devs-share-tips-on-coding-games-with-striking-art-styles
+READ ON: 2026-12-25
+
+# GDC 2016: Limbo devs share tips on coding games with striking art styles
+
+- Programming
+- News
+
+# GDC 2016: Limbo devs share tips on coding games with striking art styles
+
+At GDC 2016 a pair of Playdead graphics specialists will break down how the studio that made Limbo is actually coding the building blocks of a unique art style for its next game: Inside.
+
+January 4, 2016
+
+schedule2 Min Read
+
+expand_content
+
+It's a new year, and that means the 2016 Game Developers Conference is coming up fast. Today, organizers are excited to highlight a new talk for the March conference from the developers of the critically acclaimed Limbo.
+
+In "Low Complexity, High Fidelity - Inside Rendering," Playdead graphics coder Mikkel Gjoel and visual effects artist Mikkel Svendsen will detail the techniques used to achieve high visual fidelity in the context of the strict simplistic aesthetic of Inside (pictured) -- Playdead's follow-up to the critically acclaimed Limbo.
+
+The pair of Mikkels will describe a variety of effects used to achieve an atmospheric look, including local shadowed volumetrics and a robust water-rendering system.
+
+To explore how a unique art style is created technically they'll also show you how they authored lighting as entirely separate diffuse, specular and bounce-light entities, while focusing on artist-approachable tools meant utilizing analytic primitive-based ambient occlusion and screenspace reflections.
+
+It's a Programming talk first and foremost, and thus the pair will spend a lot of time focusing on the practical realities of coding and implementing the building blocks of a unique art style. Other great Programming track talks at GDC 2016 include Piotr Tomsinksi (CD Projekt Red) "Behind the Scenes of Cinematic Dialogues in The Witcher 3: Wild Hunt," Activision's Benhamin Goyette talking about about "Fighting Latency on Call of Duty: Black Ops III" and Derek Neal and Bruce Hayles from Iron Galaxy discussing "Designing AI for Competitive Games."
+
+Plus, lots more sessions will be announced for GDC 2016 in the coming months. Stay tuned, and don't miss the opportunity to save money by registering for the conference early -- the deadline to register for passes at a discounted rate is Wednesday, February 3rd, 2016.
+
+GDC 2016 itself will take place March 14-18th at the Moscone Center in San Francisco. For more information on GDC 2016, visit the show's official website, or subscribe to regular updates via Facebook, Twitter, or RSS.
+
+Gamasutra and GDC are sibling organizations under parent UBM Tech.
+
+Read more about:
+
+event-gdc
+
+## Daily news, dev blogs, and stories from Game Developer straight to your inbox
+
+### Latest News
+More Newschevron_right
+
+Business
+
+Steam tightens rules around third-party events, eliminates Next Fest replacementsSteam tightens rules around third-party events, eliminates Next Fest replacements
+
+byImran Khan
+
+Dec 22, 2026
+
+2 Min Read
+
+More News
+
+Keep up with the latest News, Interviews, and Talk Coverage from GDC Festival of Gaming right here on Game Developer
+
+READ ON
+
+podcasts
+Latest Podcasts
+
+GDC Side Quest - What Wordle and Connections Taught the New York Times about making Crossplay
+Dec 24, 2026
+
+End-of-year reflections on 2026, ft. Mark DeLoura
+Dec 11, 2026
+
+Is Control Resonant's protagonist a 'sad wet man?' ft. Mikael Kasurinen
+Nov 20, 2026
+
+Development secrets of Dressmaker, ft. Ruan Rothmann & Sara Laubscher
+Nov 13, 2026
+
+A second 2026 State of the Game Industry survey? It can happen! ft. Beth Elderkin & Imran Khan
+Nov 12, 2026
+
+See allchevron_right
+
+### Game Developer Collective
+Morechevron_right
+
+Business
+
+Games that sell DLC and in-app purchases appear to benefit most from subscription servicesGames that sell DLC and in-app purchases appear to benefit most from subscription services
+
+byBryant Francis
+
+Jan 27, 2026
+
+3 Min Read
+
+Business
+
+Devs are more worried than ever that generative AI will lower the quality of gamesDevs are more worried than ever that generative AI will lower the quality of games
+
+byBryant Francis
+
+Sep 16, 2025
+
+4 Min Read
+
+More
+
+### Game Design & Marketing Highlights
+See Morechevron_right
+
+Mobilepodcasts
+
+GDC Side Quest - What Wordle and Connections Taught the New York Times about making CrossplayGDC Side Quest - What Wordle and Connections Taught the New York Times about making Crossplay
+
+Business
+
+Steam tightens rules around third-party events, eliminates Next Fest replacementsSteam tightens rules around third-party events, eliminates Next Fest replacements
+
+See More

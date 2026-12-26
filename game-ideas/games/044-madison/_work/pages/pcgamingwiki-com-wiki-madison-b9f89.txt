@@ -1,0 +1,260 @@
+ADDRESS: https://www.pcgamingwiki.com/wiki/Madison
+READ ON: 2026-12-25
+
+# MADiSON
+
+- Page
+- Discussion
+- Read
+- View source
+- View history
+
+# Madison
+
+From PCGamingWiki, the wiki about fixing PC games
+
+This page is a stub: it lacks content and/or basic article components. You can help to expand this page by adding an image or additional information.
+
+MADiSON
+
+| Developers
+| | Bloodious Games
+| Engines
+| | Unity 2022[Note 1]
+| Release dates
+| Windows | July 8, 2022
+| Reception
+| Metacritic | 75
+| OpenCritic | 74
+| AI usage
+| REAL | Unknown
+| Taxonomy
+| Monetization | One-time game purchase, DLC
+| Microtransactions | Cosmetic, Finite spend
+| Modes | Singleplayer
+| Pacing | Real-time
+| Perspectives | First-person
+| Controls | Direct control
+| Genres | Survival horror
+| Art styles | Realistic
+| Themes | Horror, Supernatural
+| Series | Madison
+
+| Madison
+| Madison | 2022
+| Madison VR | 2024
+| ## Contents; 1 Availability; 2 Monetization; 2.1 Microtransactions; 2.2 DLC and expansion packs; 3 Game data; 3.1 Configuration file(s) location; 3.2 Save game data location; 3.3 Save game cloud syncing; 4 Video; 5 Input; 6 Audio; 6.1 Localizations; 7 Other information; 7.1 AI usage; 7.2 API; 7.3 Middleware; 8 System requirements; 9 Notes; 10 References
+
+MADiSON is a singleplayer first-person survival horror game in the MADiSON series.
+
+General information
+
+Official Discord server for game series
+
+GOG.com Community Discussions
+
+GOG.com Support Page
+
+Steam Community Discussions
+
+## Availability
+| Source | DRM | Notes | Keys | OS
+| GOG.com | | | |
+| Steam | | DRM-free when launched directly from the executable. | |
+
+## Monetization
+| Type | Notes
+| One-time game purchase | The game requires an upfront purchase to access.
+
+### Microtransactions
+| Type | Notes
+| Cosmetic | The Possessed Camera DLC consists of skins for the player character's camera. It has no effect on gameplay.
+| Finite spend | The Possessed Camera DLC can only be bought once.
+
+### DLC and expansion packs
+| Name | Notes |
+| Possessed Camera | Includes 7 skins for the player character's camera. |
+| The Maxwells' Curse | Story DLC. Coming in 2027. |
+
+## Game data
+
+### Configuration file(s) location
+| System | Location
+| Windows | %USERPROFILE%\AppData\LocalLow\BLOODIOUS GAMES LLC\MADiSON\Data\*.dat
+| Steam Play (Linux) | <SteamLibrary-folder>/steamapps/compatdata/1670870/pfx/[Note 2]
+
+### Save game data location
+| System | Location
+| Windows | %USERPROFILE%\AppData\LocalLow\BLOODIOUS GAMES LLC\MADiSON\Data\
+| Steam Play (Linux) | <SteamLibrary-folder>/steamapps/compatdata/1670870/pfx/[Note 2]
+
+### Save game cloud syncing
+| System | Native | Notes
+| GOG Galaxy | |
+| Steam Cloud | |
+
+## Video
+| Graphics feature | State | Notes
+| Widescreen resolution | |
+| Multi-monitor | |
+| Ultra-widescreen | |
+| 4K Ultra HD | |
+| Field of view (FOV) | |
+| Windowed | |
+| Borderless fullscreen windowed | |
+| Anisotropic filtering (AF) | |
+| Anti-aliasing (AA) | | Off, FXAA, SMAA, TAA
+| High-fidelity upscaling | | See the glossary page for potential workarounds.
+| Frame generation | | See the glossary page for potential workarounds.
+| Vertical sync (Vsync) | |
+| 60 FPS and 120+ FPS | | 30, 60, 120, or Unlimited FPS
+| High dynamic range display (HDR) | | See the glossary page for potential alternatives.
+| Ray tracing (RT) | |
+| Color blind mode | | See the glossary page for potential alternatives.
+
+The game engine may allow for manual configuration of the game via its variables. See the Unity page for more details.
+
+## Input
+| Keyboard and mouse | State | Notes
+| Remapping | | See the glossary page for potential workarounds.
+| Mouse sensitivity | |
+| Mouse acceleration | |
+| Mouse input in menus | |
+| Keyboard and mouse prompts | |
+| Mouse Y-axis inversion | |
+| Controller | |
+| Controller support | |
+| Full controller support | |
+| Controller remapping | | See the glossary page for potential workarounds.
+| Controller sensitivity | |
+| Controller Y-axis inversion | |
+| Controller types | |
+| XInput-compatible controllers | |
+| Xbox button prompts | |
+| Impulse Trigger support | |
+| DirectInput-compatible controllers | |
+| Directinput button prompts | |
+| PlayStation controllers | |
+| PlayStation button prompts | |
+| Motion sensors support | |
+| Light bar support | |
+| Adaptive trigger support | |
+| DualSense haptic feedback support | |
+| Connection modes |
+| Nintendo controllers | |
+| Nintendo button prompts | |
+| Face button layout support | |
+| Motion sensors support | |
+| Connection modes |
+| Other controller(s) | |
+| Peripheral devices support | |
+| Additional button prompts | |
+| Additional information | |
+| Controller hotplugging | |
+| Input prompt override | |
+| Haptic feedback | |
+| Simultaneous controller+KB/M | |
+
+## Audio
+| Audio feature | State | Notes
+| Separate volume controls | | Master only.
+| Surround sound | |
+| Subtitles | |
+| Closed captions | |
+| Mute on focus lost | |
+| Royalty free audio | |
+
+### Localizations
+| Language | UI | Audio | Sub | Notes
+| English | | | |
+| Arabic | | | |
+| Simplified Chinese | | | |
+| Traditional Chinese | | | | Added on October 26, 2026.
+| Czech | | | | Added on October 26, 2026.
+| Dutch | | | | Added on October 26, 2026.
+| French | | | |
+| German | | | |
+| Greek | | | | Added on October 26, 2026.
+| Hungarian | | | | Added on October 26, 2026.
+| Indonesian | | | | Fan translation by IGTC Team, download.
+| Italian | | | |
+| Japanese | | | |
+| Korean | | | |
+| Polish | | | |
+| Polish | | | | AI Dubbing
+| Brazilian Portuguese | | | |
+| Romanian | | | |
+| Russian | | | | Fan voice-over by POLEGAV Inc., download.
+| Spanish | | | | Added on October 26, 2026.
+| Latin American Spanish | | | |
+| Swedish | | | | Added on October 26, 2026.
+| Thai | | | |
+| Turkish | | | |
+| Ukrainian | | | | Added on October 26, 2026.
+
+## Other information
+
+### AI usage
+| Rating | Explanation
+| | It is not known whether, or to what extent, this game uses AI.
+
+### API
+| Technical specs | Supported | Notes
+| Direct3D | 11 |
+| Executable | 32-bit | 64-bit | Notes
+| Windows | | |
+
+### Middleware
+
+No middleware information; you can edit this page to add it.
+
+## System requirements
+| Windows
+| | Minimum | Recommended
+| Operating system (OS) | 7, 8, 8.1 | 10
+| Processor (CPU) | Intel Core i3 AMD Ryzen 3 | Intel Core i5 AMD Ryzen 5
+| System memory (RAM) | 6 GB | 8 GB
+| Storage drive (HDD/SSD) | 10 GB |
+| Video card (GPU) | Nvidia GeForce GTX 950 AMD Radeon R7 370 DirectX 10 compatible | Nvidia GeForce GTX 1060 AMD Radeon RX 480
+
+A 64-bit operating system is required.
+
+## Notes
+- ↑ Unity engine build: 2022.3.62f3
+- ↑ 2.0 2.1 Notes regarding Steam Play (Linux) data:
+- File/folder structure within this directory reflects the path(s) listed for Windows and/or Steam game data.
+- Games with Steam Cloud support may also store data in ~/.steam/steam/userdata/<user-id>/1670870/.
+- Use Wine's registry editor to access any Windows registry paths.
+- The app ID (1670870) may differ in some cases.
+- Treat backslashes as forward slashes.
+- See the glossary page for details on Windows data paths.
+
+## References
+- ↑ Verified by User:Liwsy on 2026-10-27
+- ↑ Verified by User:Liwsy on 2026-10-27
+- ↑ 3.0 3.1 3.2 3.3 3.4 3.5 3.6 MADiSON: POSSESSION Mode is here, new DLC coming and a movie in the works! - last accessed on 2026-10-27
+- ↑ Verified by User:Liwsy on 2026-10-27
+- ↑ LoreSpeak - MADiSON - Polski lektor LoreSpeak - last accessed on 2026-11-07
+
+"Silnik TTS - ElevenLabs"
+- ↑ Verified by User:Liwsy on 2026-10-27
+
+Verified with RTSS.
+
+Categories:
+- Stubs
+- Windows
+- AI usage rating unknown
+- One-time game purchase
+- DLC
+- Cosmetic
+- Finite spend
+- Singleplayer
+- Real-time
+- First-person
+- Direct control
+- Survival horror
+- Realistic
+- Horror
+- Supernatural
+- Games

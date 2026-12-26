@@ -1,0 +1,35 @@
+ADDRESS: https://playdead.com/support/inside/faqandroid.php
+READ ON: 2026-12-25
+
+# Playdead
+
+# INSIDE Support and FAQ
+
+Have you experienced anything odd with INSIDE?
+
+Please go through the list of known issues below and see if we already have a solution for you. If that doesn't help, please contact us on [email protected] and tell us about your problem.
+| PC/Mac/Console | Android | iOS
+
+INSIDE requires Android version 13 or newer.
+
+Yes, we tested the game with most major gamepad brands and it works well with all tested gamepads. If you have a gamepad that doesn't work well with the game, please let us know what gamepad you're using at [email protected].
+
+Yes, you can disable the Sidekick by following the steps on Google’s support page.
+
+INSIDE was originally made for PC and consoles and is more demanding to run than many other mobile games. Some devices are not able to run the game in a satisfactory way and because of this, the game cannot be installed on these devices.
+
+If you have a high performing device and the store still says that it is unsupported, send us an email at [email protected] and let us know the device model so we can have a look and possibly add support for it.
+
+We have done extensive work to optimise the game. The resolution of the game is set individually per device model and is balanced to be as high as it can while still maintaining a consistent framerate.
+
+Please send us an email at [email protected] and let us know what model your device is and what version of Android it is running. If you want to be refunded for your purchase, also include the Google account that was used to purchase the game or the Google purchase ID from your receipt.
+
+Please send us an email at [email protected] with as much information about the problem as possible. Include things like device model, Android version and if there is an error message displayed when the problem happens.
+
+Since we're not handling the sales ourselves and Google Play store is a completely different platform from where the game has been published previously (Xbox Live, PSN, Steam, Apple App Store for example), there's no way for Google to know that you've purchased the game elsewhere in the past.
+
+Try closing the Google Play Store app completely and/or rebooting your device and check again. If that doesn't solve the issue, please make sure that the purchase actually went through before contacting us at [email protected].
+
+Yes, you can write us an email at [email protected] and we'll issue a refund. Please include the Google account that was used to purchase the game or the Google purchase ID that can be found in the receipt from the store.
+
+Please forward detailed information about your problem or issue and your device model to [email protected].

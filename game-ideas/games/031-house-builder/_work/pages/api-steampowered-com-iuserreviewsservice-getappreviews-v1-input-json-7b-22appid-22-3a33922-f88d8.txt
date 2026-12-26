@@ -1,0 +1,18 @@
+ADDRESS: https://api.steampowered.com/IUserReviewsService/GetAppReviews/v1/?input_json=%7B%22appid%22%3A3392290%2C%22filter%22%3A0%2C%22languages%22%3A%5B%22all%22%5D%2C%22day_range%22%3A0%2C%22review_type%22%3A0%2C%22purchase_type%22%3A1%2C%22num_per_page%22%3A100%2C%22cursor%22%3A%22%2A%22%7D
+READ ON: 2026-12-25
+
+{
+ "response": {
+  "query_summary": {
+   "num_reviews": 0,
+   "review_score": 0,
+   "review_score_desc": "No user reviews",
+   "total_positive": 0,
+   "total_negative": 0,
+   "total_reviews": 0
+  },
+  "cursor": "*",
+  "day_range_used": 0,
+  "total_matching": 0
+ }
+}

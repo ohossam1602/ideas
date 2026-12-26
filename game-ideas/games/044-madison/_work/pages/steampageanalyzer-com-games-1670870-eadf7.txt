@@ -1,0 +1,175 @@
+ADDRESS: https://www.steampageanalyzer.com/games/1670870
+READ ON: 2026-12-25
+
+# MADiSON Steam Sales Estimate: 62K–125K Copies
+
+# How many copies has MADiSON sold?
+
+Copies sold
+
+MADiSON has sold an estimated 62K–125K copies on Steam. That is 3,116 reviews × 20–40 copies per review, read Dec 6, 2026: an estimate, since Valve publishes no sales data, and it can miss by 2x or more either way. Copies sold outside Steam are not counted.
+
+Money made
+
+About $2.2M–$4.4M gross on Steam, at the $34.99 US list price, before Steam’s cut, discounts, refunds and regional pricing. The developer’s share is well below this.
+
+Cost to make
+
+We have no verified budget figure for MADiSON.Documented budgets for 12 indie games
+
+Making a game like MADiSON? Paste your Steam App ID and see how your page compares.
+
+MADiSON ships 12 screenshots, 3 trailers, a 298-character short description and a 5,015-character About This Game section. Below is where each of those four numbers sits among the 54 released Simulation pages in our corpus, and what those pages most often get flagged for.
+
+ReleasedActionAdventureIndieSimulationWindows
+
+## The four numbers, in context
+
+These four are raw Steam facts, counted from the store page itself. Everything else on this page is a comparison against other pages, never a judgement of the game.
+
+### Screenshots
+Above the cohort median
+
+12
+
+About 61% of the released Simulation pages we analyzed carry fewer screenshots. The median is 11.
+
+Our analyzer reads the first ten images of a gallery, so this page reports the count as a Steam fact and makes no claim about what the eleventh image onward does.
+
+### Trailers and videos
+Above the cohort median
+
+3
+
+About 75% of the released Simulation pages we analyzed carry fewer videos. The median is 2.
+
+Steam plays the first video before the screenshot carousel. Across the whole corpus, released pages average 2.4 videos and pages that are not out yet average 1.2.
+
+### Short description
+Above the cohort median
+
+298 characters
+
+About 95% of the released Simulation pages we analyzed have a shorter short description. The median is 231 characters.
+
+Steam’s short description field holds up to 300 characters and is the text shown in search, on wishlists and in the app. Longer is not automatically better: across our corpus we could not separate pages above and below 250 characters on any measure we trust.
+
+### About This Game text
+Above the cohort median
+
+5,015 characters
+
+About 51% of the released Simulation pages we analyzed have a shorter About This Game section. The median is 4,869 characters.
+
+This is the character count of the About This Game block exactly as Steam’s API returns it, markup included, which is how every page in the cohort was measured.
+
+A percentile here describes what other store pages do; it is not a score, and this page does not publish one. Steam does not rank games on screenshot count, video count or description length, so a number below the median is a difference, not a fault.
+
+## Estimated sales and revenue
+
+An estimate, not a fact: Valve publishes no sales numbers, so this is the Boxleiter method -- review count times a copies-per-review range -- applied to the review count Steam reports for MADiSON. The honest output is a wide range.
+
+### Estimated copies sold
+
+62K–125K
+
+3,116 Steam reviews × 20–40 copies per review, our working range.
+
+### Estimated gross revenue
+
+$2.2M–$4.4M
+
+That range of copies at the $34.99 US list price, before Steam's cut, discounts, refunds, returns and regional pricing -- the developer's take is well below this.
+
+Method in one line: on Steam, total reviews track total sales closely enough that a copies-per-review multiplier turns one into a rough range of the other. We use 20–40 for every game, because no study measures the multiplier by genre. Why that range · How the Boxleiter method works · Run the estimate for any Steam game
+
+### What did games like MADiSON sell?
+
+We're putting together a comparable-games pack: 15 to 20 recent Steam launches like it, each with estimated revenue, launch price and how fast reviews came in. Want it when it's ready?
+
+One email when it's ready.
+
+## Which pages MADiSON is measured against
+
+Steam lists this page under Action, Adventure, Indie and Simulation, and the game is released, so the comparison set is every Simulation page in our corpus at the same release stage.
+
+Cohort size: 54 pages. Based on 54 of 405 Steam store pages analyzed by Steam Page Analyzer, 2026-02-10 to 2026-07-30.
+
+Percentiles are read as the lowest position consistent with a number, so a value shared by many pages -- five screenshots, one trailer -- reads low rather than being flattered by the tie. That is why every line above says how many pages carry fewer, never how many carry more.
+
+## Similar pages, same measurements
+
+Other released Simulation pages from the corpus MADiSON is measured against, each with the same four numbers published in full.
+- Lobotomy Corporation | Monster Management Simulation9 screenshots · 1 video · 6,544-char description
+- Low-Budget Repairs12 screenshots · 1 video · 4,101-char description
+- Lured In11 screenshots · 2 videos · 4,731-char description
+- Maltese's Fluffy Onsen6 screenshots · 4 videos · 6,202-char description
+- Meltdown6 screenshots · 2 videos · 7,401-char description
+- Microsoft Flight Simulator 202416 screenshots · 2 videos · 13,227-char description
+
+## What pages like this most often get told to fix
+
+These are the issues our analyzer raised most often across the 113 Simulation pages in the corpus. They describe the cohort, not MADiSON -- we do not publish the findings from any individual page here.
+
+Between 68% and 84%Weak or buried opening hook in the short description
+
+Between 42% and 84%Capsule text unreadable at thumbnail scale
+
+Between 48% and 61%Missing high-traffic discovery tags / unused tag slots
+
+The two numbers are the rates our issue generator produced before and after it changed on 2026-07-01. The change moved some rates by more than 40 points, so we publish the range instead of an average that would describe neither.
+
+These rates come from a wider set than the percentiles above: the narrower cohort had pages from only one version of the issue generator, which cannot be published as a range. Based on 113 of 405 Steam store pages analyzed by Steam Page Analyzer, 2026-02-10 to 2026-07-30.
+
+## Page details
+
+Release status
+
+Released (Jul 7, 2022)
+
+Steam genres
+
+Action, Adventure, Indie and Simulation
+
+Platforms
+
+Windows
+
+Developer
+
+BLOODIOUS GAMES
+
+Publisher
+
+BLOODIOUS GAMES
+
+Steam app ID
+
+1670870 · find another game's ID with the Steam App ID finder
+
+Store page read
+
+October 19, 2026
+
+On Steam
+
+store.steampowered.com/app/1670870
+
+## What this page does not say
+
+No score. We do score pages inside the product, but the scores stored across this corpus come from three different versions of the instrument: two rubric fixes shipped on 2026-07-26, and an issue-generator change around 2026-07-01 that moved the corpus mean by more than six points. A number from March and a number from July do not mean the same thing, so publishing either one here would be publishing a number we cannot stand behind.
+
+No tag counts. The stored user-tag list came back empty on all 405 pages in this corpus, so we cannot say how many tags MADiSON uses, which ones, or how that compares. The only tag-related number on this page is how often our analyzer raised a tag problem across the cohort, which is a different measurement.
+
+No exact sales figure. Valve does not publish sales, and the estimate above is a range built from a public review count and our working copies-per-review range, not sales data. The true number can sit outside the range. The only price on this page is Steam's US list price before discounts; the discounted price at the moment of the read is never used.
+
+Nothing about the game. Everything here describes a store page. It is not a review, and a page that differs from its cohort is not thereby worse.
+
+## Run the same read on your own page
+
+Paste a Steam URL and get your own media counts, description lengths and cohort position, plus the specific issues our analyzer finds on the page. Free, no account needed.
+Analyze your Steam page free
+
+## Keep reading
+
+All Steam page benchmarksEvery page in this dataset, grouped by genre and release stage.Steam page leaderboardThe public ranking of pages developers have left visible.Simulation page optimization guideWhat tends to matter on Simulation store pages.Screenshot checkerCheck a gallery against the order and coverage Steam shoppers scan for.

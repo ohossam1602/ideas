@@ -1,0 +1,27 @@
+ADDRESS: https://store.steampowered.com/api/storesearch/?term=Phasmophobia&l=english&cc=US
+READ ON: 2026-12-25
+
+{
+ "total": 1,
+ "items": [
+  {
+   "type": "app",
+   "name": "Phasmophobia",
+   "id": 739630,
+   "price": {
+    "currency": "USD",
+    "initial": 1999,
+    "final": 1399
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/4814771240d5cf6b531ba43a0c40baa590f03f92/capsule_231x87_alt_assets_16.jpg?t=1797955639",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  }
+ ]
+}

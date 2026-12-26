@@ -1,0 +1,46 @@
+ADDRESS: https://steamspy.com/api.php?request=appdetails&appid=594330
+READ ON: 2026-12-25
+
+{
+ "appid": 594330,
+ "name": "Visage",
+ "developer": "SadSquare Studio",
+ "publisher": "SadSquare Studio",
+ "score_rank": 70,
+ "positive": 7544,
+ "negative": 1353,
+ "userscore": 84,
+ "owners": "500,000 .. 1,000,000",
+ "average_forever": 344,
+ "average_2weeks": 0,
+ "median_forever": 190,
+ "median_2weeks": 0,
+ "price": "3499",
+ "initialprice": "3499",
+ "discount": "0",
+ "ccu": 47,
+ "languages": "English, French, Italian, Spanish - Spain, Arabic, Bulgarian, Dutch, Greek, Portuguese - Portugal, Portuguese - Brazil, Russian, Spanish - Latin America, Swedish, Ukrainian, German, Japanese, Korean, Simplified Chinese, Turkish, Hungarian, Polish",
+ "genre": "Action, Adventure, Indie, Simulation",
+ "tags": {
+  "Horror": 457,
+  "Psychological Horror": 347,
+  "Survival Horror": 207,
+  "Dark": 188,
+  "First-Person": 167,
+  "Multiplayer": 166,
+  "Singleplayer": 146,
+  "Atmospheric": 133,
+  "Adventure": 111,
+  "Indie": 96,
+  "Walking Simulator": 90,
+  "Realistic": 89,
+  "Violent": 87,
+  "Exploration": 86,
+  "Surreal": 73,
+  "Story Rich": 68,
+  "Simulation": 54,
+  "Early Access": 42,
+  "VR": 41,
+  "Action": 40
+ }
+}

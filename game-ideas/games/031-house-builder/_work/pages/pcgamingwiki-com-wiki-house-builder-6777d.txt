@@ -1,0 +1,240 @@
+ADDRESS: https://www.pcgamingwiki.com/wiki/House_Builder
+READ ON: 2026-12-25
+
+# House Builder
+
+- Page
+- Discussion
+- Read
+- View source
+- View history
+
+# House Builder
+
+From PCGamingWiki, the wiki about fixing PC games
+
+This page is a stub: it lacks content and/or basic article components. You can help to expand this page by adding an image or additional information.
+
+House Builder
+
+| Developers
+| | FreeMind
+| Publishers
+| | PlayWay
+| | FreeMind
+| Engines
+| | Unity
+| Release dates
+| Windows | January 15, 2024
+| Taxonomy
+| Monetization | One-time game purchase
+| Microtransactions | None
+| Modes | Singleplayer
+| Perspectives | First-person
+| Controls | Direct control
+| Genres | Simulation
+| Art styles | Realistic
+| Themes | Contemporary
+| Series | House Builder
+
+| House Builder
+| House Builder | 2024
+| House Builder 2 | 2025
+| ## Contents; 1 Availability; 2 Monetization; 2.1 Microtransactions; 2.2 DLC and expansion packs; 3 Game data; 3.1 Configuration file(s) location; 3.2 Save game data location; 3.3 Save game cloud syncing; 4 Video; 5 Input; 6 Audio; 6.1 Localizations; 7 Other information; 7.1 API; 7.2 Middleware; 8 System requirements; 9 Notes; 10 References
+
+House Builder is a singleplayer first-person simulation game in the House Builder series.
+
+General information
+
+Steam Community Discussions
+
+## Availability
+| Source | DRM | Notes | Keys | OS
+| Steam | | | |
+
+A demo is available from Steam.
+
+## Monetization
+| Type | Notes
+| One-time game purchase | The game requires an upfront purchase to access.
+
+### Microtransactions
+| Type | Notes
+| No microtransactions | The game does not contain microtransactions.
+
+### DLC and expansion packs
+| Name | Notes |
+| The Atomic Age DLC | |
+| Medieval DLC | |
+| Electric City Expansion Pack | |
+| Garden DLC | |
+| Deconstruction DLC | |
+| Plumbing DLC | |
+| Mechitecture Edition DLC | |
+| Egyptian DLC | |
+
+## Game data
+
+### Configuration file(s) location
+| System | Location
+| Windows |
+| Steam Play (Linux) | <SteamLibrary-folder>/steamapps/compatdata/1244630/pfx/[Note 1]
+
+### Save game data location
+| System | Location
+| Windows |
+| Steam Play (Linux) | <SteamLibrary-folder>/steamapps/compatdata/1244630/pfx/[Note 1]
+
+### Save game cloud syncing
+| System | Native | Notes
+| Steam Cloud | |
+
+## Video
+| Graphics feature | State | Notes
+| Widescreen resolution | |
+| Multi-monitor | |
+| Ultra-widescreen | |
+| 4K Ultra HD | |
+| Field of view (FOV) | |
+| Windowed | |
+| Borderless fullscreen windowed | |
+| Anisotropic filtering (AF) | |
+| Anti-aliasing (AA) | |
+| Vertical sync (Vsync) | |
+| 60 FPS and 120+ FPS | |
+| High dynamic range display (HDR) | |
+| Color blind mode | | See the glossary page for potential alternatives.
+
+The game engine may allow for manual configuration of the game via its variables. See the Unity page for more details.
+
+## Input
+| Keyboard and mouse | State | Notes
+| Remapping | |
+| Mouse sensitivity | |
+| Mouse acceleration | |
+| Mouse input in menus | |
+| Keyboard and mouse prompts | |
+| Mouse Y-axis inversion | |
+| Controller | |
+| Controller support | |
+| Full controller support | |
+| Controller remapping | |
+| Controller sensitivity | |
+| Controller Y-axis inversion | |
+| Controller types | |
+| XInput-compatible controllers | |
+| Xbox button prompts | |
+| Impulse Trigger support | |
+| DirectInput-compatible controllers | |
+| Directinput button prompts | |
+| PlayStation controllers | |
+| PlayStation button prompts | |
+| Motion sensors support | |
+| Light bar support | |
+| Adaptive trigger support | |
+| DualSense haptic feedback support | |
+| Connection modes |
+| Nintendo controllers | |
+| Nintendo button prompts | |
+| Face button layout support | |
+| Motion sensors support | |
+| Connection modes |
+| Other controller(s) | |
+| Peripheral devices support | |
+| Additional button prompts | |
+| Additional information | |
+| Controller hotplugging | |
+| Input prompt override | |
+| Haptic feedback | |
+| Simultaneous controller+KB/M | |
+
+## Audio
+| Audio feature | State | Notes
+| Separate volume controls | |
+| Surround sound | |
+| Subtitles | |
+| Closed captions | |
+| Mute on focus lost | |
+| Royalty free audio | |
+
+### Localizations
+| Language | UI | Audio | Sub | Notes
+| English | | | |
+| Arabic | | | |
+| Bulgarian | | | |
+| Simplified Chinese | | | |
+| Traditional Chinese | | | |
+| Croatian | | | |
+| Czech | | | |
+| Danish | | | |
+| Dutch | | | |
+| Estonian | | | |
+| Finnish | | | |
+| French | | | |
+| German | | | |
+| Greek | | | |
+| Hindi | | | |
+| Hungarian | | | |
+| Italian | | | |
+| Japanese | | | |
+| Korean | | | |
+| Lithuanian | | | |
+| Mongolian | | | |
+| Norwegian | | | |
+| Polish | | | |
+| Portuguese | | | |
+| Brazilian Portuguese | | | |
+| Romanian | | | |
+| Russian | | | |
+| Slovak | | | |
+| Spanish | | | |
+| Latin American Spanish | | | |
+| Swedish | | | |
+| Thai | | | |
+| Turkish | | | |
+| Ukrainian | | | |
+| Vietnamese | | | |
+
+## Other information
+
+### API
+| Executable | 32-bit | 64-bit | Notes
+| Windows | | |
+
+### Middleware
+
+No middleware information; you can edit this page to add it.
+
+## System requirements
+| Windows
+| | Minimum | Recommended
+| Operating system (OS) | 7 | 10
+| Processor (CPU) | Intel Core i5 | Intel Core i7
+| System memory (RAM) | 8 GB |
+| Storage drive (HDD/SSD) | |
+| Video card (GPU) | Nvidia GeForce GTX 750 | Nvidia GeForce GTX 1050
+
+A 64-bit operating system is required.
+
+## Notes
+- ↑ 1.0 1.1 Notes regarding Steam Play (Linux) data:
+- File/folder structure within this directory reflects the path(s) listed for Windows and/or Steam game data.
+- Use Wine's registry editor to access any Windows registry paths.
+- The app ID (1244630) may differ in some cases.
+- Treat backslashes as forward slashes.
+- See the glossary page for details on Windows data paths.
+
+## References
+
+Categories:
+- Stubs
+- Windows
+- One-time game purchase
+- No microtransactions
+- Singleplayer
+- First-person
+- Direct control
+- Simulation
+- Realistic
+- Contemporary
+- Games

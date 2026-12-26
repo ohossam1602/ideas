@@ -1,0 +1,630 @@
+ADDRESS: https://www.pcgamingwiki.com/wiki/Madison?action=raw
+READ ON: 2026-12-25
+
+{{stub}}
+{{Infobox game
+|title        = MADiSON
+|cover        = MADiSON cover.jpg
+|developers   = 
+{{Infobox game/row/developer|Bloodious Games}}
+|publishers   = 
+|engines      = 
+{{Infobox game/row/engine|Unity|name=Unity 2022|build=2022.3.62f3|ref=<ref>{{Refcheck|user=Liwsy|date=2026-10-27}}</ref>}}
+|release dates= 
+{{Infobox game/row/date|Windows|July 8, 2022}}
+|reception    = 
+{{Infobox game/row/reception|Metacritic|madison|75}}
+{{Infobox game/row/reception|OpenCritic|12420/madison|74}}
+{{Infobox game/row/reception|IGDB|madison|rating}}
+|real ai level= unknown
+|taxonomy     =
+{{Infobox game/row/taxonomy/monetization      | One-time game purchase, DLC }}
+{{Infobox game/row/taxonomy/microtransactions | Cosmetic, Finite spend }}
+{{Infobox game/row/taxonomy/modes             | Singleplayer }}
+{{Infobox game/row/taxonomy/pacing            | Real-time }}
+{{Infobox game/row/taxonomy/perspectives      | First-person }}
+{{Infobox game/row/taxonomy/controls          | Direct control }}
+{{Infobox game/row/taxonomy/genres            | Survival horror }}
+{{Infobox game/row/taxonomy/sports            | }}
+{{Infobox game/row/taxonomy/vehicles          | }}
+{{Infobox game/row/taxonomy/art styles        | Realistic }}
+{{Infobox game/row/taxonomy/themes            | Horror, Supernatural }}
+{{Infobox game/row/taxonomy/series            | Madison }}
+|steam appid  = 1670870
+|steam appid side = 1949860, 2624150
+|gogcom id    = 1920689614
+|gogcom id side = 
+|official site= https://madisongame.com/
+|hltb         = 56893
+|lutris       = madison
+|mobygames    = 187450
+|strategywiki = 
+|wikipedia    = Madison (video game)
+|winehq       = 
+|license      = commercial
+}}
+
+{{Introduction
+|introduction      = '''''MADiSON''''' is a {{Glossary:Singleplayer}} {{Glossary:First-person}} {{Glossary:Survival horror}} game in the [[Series:Madison|MADiSON]] series.
+
+|release history   = 
+
+|current state     =
+}}
+
+'''General information'''
+{{mm}} [https://discord.gg/madison Official Discord server] for game series
+{{GOG.com links|1920689614|madison}}
+{{mm}} [https://steamcommunity.com/app/1670870/discussions/ Steam Community Discussions]
+
+==Availability==
+{{Availability|
+{{Availability/row| GOG.com | madison | DRM-free | | | Windows }}
+{{Availability/row| Steam | 1670870 | DRM-free | DRM-free when launched directly from the executable.<ref>{{Refcheck|user=Liwsy|date=2026-10-27}}</ref> | | Windows }}
+}}
+
+==Monetization==
+{{Monetization
+|ad-supported                = 
+|cross-game bonus            = 
+|dlc                         = 
+|expansion pack              = 
+|freeware                    = 
+|free-to-play                = 
+|one-time game purchase      = The game requires an upfront purchase to access.
+|subscription                = 
+|subscription gaming service = 
+}}
+
+===Microtransactions===
+{{Microtransactions
+|boost               = 
+|cosmetic            = The '''Possessed Camera''' DLC consists of skins for the player character's camera. It has no effect on gameplay.
+|currency            = 
+|finite spend        = The '''Possessed Camera''' DLC can only be bought once.
+|infinite spend      = 
+|free-to-grind       = 
+|loot box            = 
+|none                = 
+|player trading      = 
+|time-limited        = 
+|unlock              = 
+}}
+
+{{DLC|
+{{DLC/row| Possessed Camera | Includes 7 skins for the player character's camera. | Windows }}
+{{DLC/row| The Maxwells' Curse | Story DLC. Coming in 2027. | Windows }}
+}}
+
+==Game data==
+===Configuration file(s) location===
+{{Game data|
+{{Game data/config|Windows|{{p|userprofile\appdata\locallow}}\BLOODIOUS GAMES LLC\MADiSON\Data\*.dat}}
+}}
+
+===Save game data location===
+{{Game data|
+{{Game data/saves|Windows|{{p|userprofile\appdata\locallow}}\BLOODIOUS GAMES LLC\MADiSON\Data\}}
+}}
+
+===[[Glossary:Save game cloud syncing|Save game cloud syncing]]===
+{{Save game cloud syncing
+|epic games launcher       = 
+|epic games launcher notes = 
+|gog galaxy                = true
+|gog galaxy notes          = 
+|ea app                    = 
+|ea app notes              = 
+|icloud                    = 
+|icloud notes              = 
+|steam cloud               = true
+|steam cloud notes         = 
+|ubisoft connect           = 
+|ubisoft connect notes     = 
+|xbox cloud                = 
+|xbox cloud notes          = 
+}}
+
+==Video==
+{{Video
+|wsgf link                  = 
+|widescreen wsgf award      = 
+|multimonitor wsgf award    = 
+|ultrawidescreen wsgf award = 
+|4k ultra hd wsgf award     = 
+|widescreen resolution      = true
+|widescreen resolution notes= 
+|multimonitor               = unknown
+|multimonitor notes         = 
+|ultrawidescreen            = unknown
+|ultrawidescreen notes      = 
+|4k ultra hd                = true
+|4k ultra hd notes          = 
+|fov                        = false
+|fov notes                  = 
+|windowed                   = true
+|windowed notes             = 
+|borderless windowed        = unknown
+|borderless windowed notes  = 
+|anisotropic                = unknown
+|anisotropic notes          = 
+|antialiasing               = true
+|antialiasing notes         = Off, [[FXAA]], [[SMAA]], [[TAA]]
+|upscaling                  = false
+|upscaling tech             = 
+|upscaling notes            = 
+|framegen                   = false
+|framegen tech              = 
+|framegen notes             = 
+|vsync                      = true
+|vsync notes                = 
+|60 fps                     = true
+|60 fps notes               = 
+|120 fps                    = true
+|120 fps notes              = 30, 60, 120, or Unlimited FPS
+|hdr                        = false
+|hdr notes                  = 
+|ray tracing                = false
+|ray tracing notes          = 
+|color blind                = false
+|color blind notes          = 
+}}
+
+==Input==
+{{Input
+|key remap                     = false
+|key remap notes               = 
+|mouse sensitivity             = true
+|mouse sensitivity notes       = 
+|acceleration option           = unknown
+|acceleration option notes     = 
+|mouse menu                    = true
+|mouse menu notes              = 
+|keyboard and mouse prompts    = unknown
+|keyboard and mouse prompts notes = 
+|invert mouse y-axis           = true
+|invert mouse y-axis notes     = 
+|touchscreen                   = unknown
+|touchscreen notes             = 
+|controller support            = true
+|controller support notes      = 
+|full controller               = true
+|full controller notes         = 
+|controller remap              = false
+|controller remap notes        = 
+|controller sensitivity        = unknown
+|controller sensitivity notes  = 
+|invert controller y-axis      = unknown
+|invert controller y-axis notes= 
+|xinput controllers            = true
+|xinput controllers notes      = 
+|xbox prompts                  = unknown
+|xbox prompts notes            = 
+|impulse triggers              = unknown
+|impulse triggers notes        = 
+|directinput controllers       = unknown
+|directinput controllers notes = 
+|directinput prompts           = unknown
+|directinput prompts notes     = 
+|playstation controllers       = unknown
+|playstation controller models = 
+|playstation controllers notes = 
+|playstation prompts           = unknown
+|playstation prompts notes     = 
+|playstation motion sensors    = unknown
+|playstation motion sensors modes = 
+|playstation motion sensors notes = 
+|light bar support             = unknown
+|light bar support notes       = 
+|dualsense adaptive trigger support = unknown
+|dualsense adaptive trigger support modes = 
+|dualsense adaptive trigger support notes = 
+|dualsense haptics support     = unknown
+|dualsense haptics support notes = 
+|playstation connection modes  = 
+|playstation connection modes notes = 
+|nintendo controllers          = unknown
+|nintendo controller models    = 
+|nintendo controllers notes    = 
+|nintendo prompts              = unknown
+|nintendo prompts notes        = 
+|nintendo button layout        = unknown
+|nintendo button layout notes  = 
+|nintendo motion sensors       = unknown
+|nintendo motion sensors modes = 
+|nintendo motion sensors notes = 
+|nintendo connection modes     = 
+|nintendo connection modes notes = 
+|tracked motion controllers    = unknown
+|tracked motion controllers notes = 
+|tracked motion prompts        = unknown
+|tracked motion prompts notes  = 
+|other controllers             = unknown
+|other controllers notes       = 
+|peripheral devices            = unknown
+|peripheral device types       = 
+|peripheral devices notes      = 
+|other button prompts          = unknown
+|other button prompts notes    = 
+|controller hotplug            = unknown
+|controller hotplug notes      = 
+|input prompt override         = unknown
+|input prompt override notes   = 
+|haptic feedback               = unknown
+|haptic feedback notes         = 
+|haptic feedback hd            = unknown
+|haptic feedback hd notes      = 
+|haptic feedback hd controller models = 
+|digital movement supported    = unknown
+|digital movement supported notes = 
+|simultaneous input            = unknown
+|simultaneous input notes      = 
+|steam input api               = unknown
+|steam input api notes         = 
+|steam hook input              = unknown
+|steam hook input notes        = 
+|steam input prompts           = unknown
+|steam input prompts icons     = 
+|steam input prompts styles    = 
+|steam input prompts notes     = 
+|steam deck prompts            = unknown
+|steam deck prompts notes      = 
+|steam controller prompts      = unknown
+|steam controller prompts notes= 
+|steam input motion sensors    = unknown
+|steam input motion sensors modes = 
+|steam input motion sensors notes = 
+|steam input presets           = unknown
+|steam input presets notes     = 
+|steam cursor detection        = unknown
+|steam cursor detection notes  = 
+}}
+
+==Audio==
+{{Audio
+|separate volume           = false
+|separate volume notes     = Master only.
+|surround sound            = unknown
+|surround sound notes      = 
+|subtitles                 = true
+|subtitles notes           = 
+|closed captions           = false
+|closed captions notes     = 
+|mute on focus lost        = always on
+|mute on focus lost notes  = 
+|eax support               = 
+|eax support notes         = 
+|royalty free audio        = unknown
+|royalty free audio notes  = 
+|red book cd audio         = 
+|red book cd audio notes   = 
+|general midi audio        = 
+|general midi audio notes  = 
+}}
+
+{{L10n|content=
+{{L10n/switch
+ |language  = English
+ |interface = true
+ |audio     = true
+ |subtitles = true
+ |notes     = 
+ |fan       = 
+ |ref       = 
+}}
+{{L10n/switch
+ |language  = Arabic
+ |interface = true
+ |audio     = false
+ |subtitles = true
+ |notes     = 
+ |fan       = 
+ |ref       = 
+}}
+{{L10n/switch
+ |language  = Simplified Chinese
+ |interface = true
+ |audio     = false
+ |subtitles = true
+ |notes     = 
+ |fan       = 
+ |ref       = 
+}}
+{{L10n/switch
+ |language  = Traditional Chinese
+ |interface = true
+ |audio     = false
+ |subtitles = true
+ |notes     = Added on October 26, 2026.
+ |fan       = 
+ |ref       = <ref name="2026-10-26">{{Refurl|url=https://store.steampowered.com/news/app/1670870/view/742688880388473922|title=MADiSON: POSSESSION Mode is here, new DLC coming and a movie in the works!|date=2026-10-27}}</ref>
+}}
+{{L10n/switch
+ |language  = Czech
+ |interface = true
+ |audio     = false
+ |subtitles = true
+ |notes     = Added on October 26, 2026.
+ |fan       = 
+ |ref       = <ref name="2026-10-26"/>
+}}
+{{L10n/switch
+ |language  = Dutch
+ |interface = true
+ |audio     = false
+ |subtitles = true
+ |notes     = Added on October 26, 2026.
+ |fan       = 
+ |ref       = <ref name="2026-10-26"/>
+}}
+{{L10n/switch
+ |language  = French
+ |interface = true
+ |audio     = false
+ |subtitles = true
+ |notes     = 
+ |fan       = 
+ |ref       = 
+}}
+{{L10n/switch
+ |language  = German
+ |interface = true
+ |audio     = false
+ |subtitles = true
+ |notes     = 
+ |fan       = 
+ |ref       = 
+}}
+{{L10n/switch
+ |language  = Greek
+ |interface = true
+ |audio     = false
+ |subtitles = true
+ |notes     = Added on October 26, 2026.
+ |fan       = 
+ |ref       = <ref name="2026-10-26"/>
+}}
+{{L10n/switch
+ |language  = Hungarian
+ |interface = true
+ |audio     = false
+ |subtitles = true
+ |notes     = Added on October 26, 2026.
+ |fan       = 
+ |ref       = <ref>{{Refcheck|user=Liwsy|date=2026-10-27}}</ref>
+}}
+{{L10n/switch
+ |language  = Indonesian
+ |interface = hackable
+ |audio     = false
+ |subtitles = hackable
+ |fan       = true
+ |notes     = Fan translation by IGTC Team, [https://igtcid.blogspot.com/2022/12/madison-bahasa-indonesia-mod.html download].
+}}
+{{L10n/switch
+ |language  = Italian
+ |interface = true
+ |audio     = false
+ |subtitles = true
+ |notes     = 
+ |fan       = 
+ |ref       = 
+}}
+{{L10n/switch
+ |language  = Japanese
+ |interface = true
+ |audio     = false
+ |subtitles = true
+ |notes     = 
+ |fan       = 
+ |ref       = 
+}}
+{{L10n/switch
+ |language  = Korean
+ |interface = true
+ |audio     = false
+ |subtitles = true
+ |notes     = 
+ |fan       = 
+ |ref       = 
+}}
+{{L10n/switch
+ |language  = Polish
+ |interface = true
+ |audio     = false
+ |subtitles = true
+ |notes     = 
+ |fan       = 
+ |ref       = 
+}}
+{{L10n/switch
+ |language  = Polish
+ |interface = true
+ |audio     = hackable
+ |subtitles = true
+ |notes     = AI Dubbing [https://lorespeak.pl/games/madison]{{AI note|level=5|ref=<ref>{{Refurl|url=https://https://lorespeak.pl/games/madison|title=LoreSpeak - MADiSON - Polski lektor LoreSpeak|snippet=Silnik TTS - ElevenLabs|date=2026-11-07}}</ref>}}
+ |fan       = true
+ |ref       = 
+}}
+{{L10n/switch
+ |language  = Brazilian Portuguese
+ |interface = true
+ |audio     = false
+ |subtitles = true
+ |notes     = 
+ |fan       = 
+ |ref       = 
+}}
+{{L10n/switch
+ |language  = Romanian
+ |interface = true
+ |audio     = false
+ |subtitles = true
+ |notes     = 
+ |fan       = 
+ |ref       = 
+}}
+{{L10n/switch
+ |language  = Russian
+ |interface = true
+ |audio     = hackable
+ |subtitles = true
+ |notes     = Fan voice-over by POLEGAV Inc., [https://www.zoneofgames.ru/games/madison/files/7724.html download].
+ |fan       = true
+ |ref       = 
+}}
+{{L10n/switch
+ |language  = Spanish
+ |interface = true
+ |audio     = false
+ |subtitles = true
+ |notes     = Added on October 26, 2026.
+ |fan       = 
+ |ref       = <ref name="2026-10-26"/>
+}}
+{{L10n/switch
+ |language  = Latin American Spanish
+ |interface = true
+ |audio     = false
+ |subtitles = true
+ |notes     = 
+ |fan       = 
+ |ref       = 
+}}
+{{L10n/switch
+ |language  = Swedish
+ |interface = true
+ |audio     = false
+ |subtitles = true
+ |notes     = Added on October 26, 2026.
+ |fan       = 
+ |ref       = <ref name="2026-10-26"/>
+}}
+{{L10n/switch
+ |language  = Thai
+ |interface = true
+ |audio     = false
+ |subtitles = true
+ |notes     = 
+ |fan       = 
+ |ref       = 
+}}
+{{L10n/switch
+ |language  = Turkish
+ |interface = true
+ |audio     = false
+ |subtitles = true
+ |notes     = 
+ |fan       = 
+ |ref       = 
+}}
+{{L10n/switch
+ |language  = Ukrainian
+ |interface = true
+ |audio     = false
+ |subtitles = true
+ |notes     = Added on October 26, 2026.
+ |fan       = 
+ |ref       = <ref name="2026-10-26"/>
+}}
+}}
+
+==Other information==
+===AI usage===
+{{AI usage
+|code         = 
+|2d graphics  = 
+|3d graphics  = 
+|animation    = 
+|audio        = 
+|speech       = 
+|video        = 
+|text         = 
+|localization = 
+|concept      = 
+}}
+
+===API===
+{{API
+|direct3d versions      = 11
+|direct3d notes         = <ref>{{Refcheck|user=Liwsy|date=2026-10-27|comment=Verified with RTSS.}}</ref>
+|directdraw versions    = 
+|directdraw notes       = 
+|wing                   = 
+|wing notes             = 
+|opengl versions        = 
+|opengl notes           = 
+|glide versions         = 
+|glide notes            = 
+|software mode          = 
+|software mode notes    = 
+|mantle support         = 
+|mantle support notes   = 
+|metal support          = 
+|metal support notes    = 
+|vulkan versions        = 
+|vulkan notes           = 
+|dos modes              = 
+|dos modes notes        = 
+|windows 32-bit exe     = false
+|windows 64-bit exe     = true
+|windows arm app        = unknown
+|windows exe notes      = 
+|mac os x powerpc app   = unknown
+|macos intel 32-bit app = unknown
+|macos intel 64-bit app = unknown
+|macos arm app          = unknown
+|macos app notes        = 
+|linux powerpc app      = unknown
+|linux 32-bit executable= unknown
+|linux 64-bit executable= unknown
+|linux arm app          = unknown
+|linux 68k app          = unknown
+|linux executable notes = 
+|mac os powerpc app     = unknown
+|mac os 68k app         = unknown
+|mac os executable notes= 
+}}
+
+===Middleware===
+{{Middleware
+|physics          = 
+|physics notes    = 
+|audio            = 
+|audio notes      = 
+|interface        = 
+|interface notes  = 
+|input            = 
+|input notes      = 
+|cutscenes        = 
+|cutscenes notes  = 
+|multiplayer      = 
+|multiplayer notes= 
+|anticheat        = 
+|anticheat notes  = 
+}}
+
+==System requirements==
+{{System requirements
+|OSfamily = Windows
+
+|minOS    = 7, 8, 8.1
+|minCPU   = Intel Core i3
+|minCPU2  = AMD Ryzen 3
+|minRAM   = 6 GB
+|minHD    = 10 GB
+|minGPU   = Nvidia GeForce GTX 950
+|minGPU2  = AMD Radeon R7 370
+|minDX    = 10
+
+|recOS    = 10
+|recCPU   = Intel Core i5
+|recCPU2  = AMD Ryzen 5
+|recRAM   = 8 GB
+|recHD    = 
+|recGPU   = Nvidia GeForce GTX 1060
+|recGPU2  = AMD Radeon RX 480
+|notes    = 
+}}
+
+{{References}}

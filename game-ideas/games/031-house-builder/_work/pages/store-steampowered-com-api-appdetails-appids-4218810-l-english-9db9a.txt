@@ -1,0 +1,278 @@
+ADDRESS: https://store.steampowered.com/api/appdetails?appids=4218810&l=english
+READ ON: 2026-12-25
+
+{
+ "4218810": {
+  "success": true,
+  "data": {
+   "type": "dlc",
+   "name": "House Builder - Tiny Houses DLC",
+   "steam_appid": 4218810,
+   "required_age": 0,
+   "is_free": false,
+   "controller_support": "full",
+   "detailed_description": "<p class=\"bb_paragraph\" >Discover the charms of minimalism and clever design in the new DLC for <strong>House Builder: Tiny Houses!</strong> Build capsule houses, mobile marvels, and restore a classic camper van. From compact spaces to homes on wheels, each project will transport you to a world of smart solutions, mobility, and living in harmony with nature 🌱</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >Learn the secrets of efficient space management, eco-friendly thinking, and the freedom that comes with living on a smaller scale. Discover innovations, sustainable construction, and the symbolism of owning a home you can take with you anywhere 🌏</p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >🏠 <strong>Capsule houses</strong> – a compact oasis</h2><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline crossorigin=\"anonymous\" poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4218810/extras/60c9d11ba85e72337733c03ab8457660.poster.avif?t=1791743868\" width=800 height=300 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4218810/extras/60c9d11ba85e72337733c03ab8457660.webm?t=1791743868\" type=\"video/webm; codecs=vp9\"></video></span></p><p class=\"bb_paragraph\" >Build modular capsule houses (three on one level), designed for maximum functionality in a minimum of space. See how advanced materials and smart solutions create comfortable micro-apartments, ideal for urban living or as a base for travelling. It's a lesson in ingenuity, modernity and proof that less is more.</p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >🚗 <strong>Mobile home</strong> – freedom on wheels</h2><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4218810/extras/61bb7f27e09d149e93fc5077b03422db.poster.avif?t=1791743868\" width=800 height=300 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4218810/extras/61bb7f27e09d149e93fc5077b03422db.webm?t=1791743868\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4218810/extras/61bb7f27e09d149e93fc5077b03422db.mp4?t=1791743868\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" >Create a portable home that you can tow behind your car! Learn the secrets of lightweight construction, weight optimisation and secure mounting. Equip it with everything you need to live on the road, experiencing true independence and the opportunity to change the view outside your window every day.</p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >🚐 <strong>Camper van</strong> – a new life on the road</h2><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline crossorigin=\"anonymous\" poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4218810/extras/f9d1dde76495bbf803138b01fd924926.poster.avif?t=1791743868\" width=800 height=300 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4218810/extras/f9d1dde76495bbf803138b01fd924926.webm?t=1791743868\" type=\"video/webm; codecs=vp9\"></video></span></p><p class=\"bb_paragraph\" >Renovate a classic camper van, restoring it to its former glory and functionality. Discover the secrets of space adaptation, maintenance and interior modernisation. Transform an old vehicle into a cosy, mobile refuge, ready for new adventures and long journeys.</p><p class=\"bb_paragraph\" ></p>",
+   "about_the_game": "<p class=\"bb_paragraph\" >Discover the charms of minimalism and clever design in the new DLC for <strong>House Builder: Tiny Houses!</strong> Build capsule houses, mobile marvels, and restore a classic camper van. From compact spaces to homes on wheels, each project will transport you to a world of smart solutions, mobility, and living in harmony with nature 🌱</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >Learn the secrets of efficient space management, eco-friendly thinking, and the freedom that comes with living on a smaller scale. Discover innovations, sustainable construction, and the symbolism of owning a home you can take with you anywhere 🌏</p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >🏠 <strong>Capsule houses</strong> – a compact oasis</h2><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline crossorigin=\"anonymous\" poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4218810/extras/60c9d11ba85e72337733c03ab8457660.poster.avif?t=1791743868\" width=800 height=300 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4218810/extras/60c9d11ba85e72337733c03ab8457660.webm?t=1791743868\" type=\"video/webm; codecs=vp9\"></video></span></p><p class=\"bb_paragraph\" >Build modular capsule houses (three on one level), designed for maximum functionality in a minimum of space. See how advanced materials and smart solutions create comfortable micro-apartments, ideal for urban living or as a base for travelling. It's a lesson in ingenuity, modernity and proof that less is more.</p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >🚗 <strong>Mobile home</strong> – freedom on wheels</h2><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4218810/extras/61bb7f27e09d149e93fc5077b03422db.poster.avif?t=1791743868\" width=800 height=300 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4218810/extras/61bb7f27e09d149e93fc5077b03422db.webm?t=1791743868\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4218810/extras/61bb7f27e09d149e93fc5077b03422db.mp4?t=1791743868\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" >Create a portable home that you can tow behind your car! Learn the secrets of lightweight construction, weight optimisation and secure mounting. Equip it with everything you need to live on the road, experiencing true independence and the opportunity to change the view outside your window every day.</p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >🚐 <strong>Camper van</strong> – a new life on the road</h2><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline crossorigin=\"anonymous\" poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4218810/extras/f9d1dde76495bbf803138b01fd924926.poster.avif?t=1791743868\" width=800 height=300 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4218810/extras/f9d1dde76495bbf803138b01fd924926.webm?t=1791743868\" type=\"video/webm; codecs=vp9\"></video></span></p><p class=\"bb_paragraph\" >Renovate a classic camper van, restoring it to its former glory and functionality. Discover the secrets of space adaptation, maintenance and interior modernisation. Transform an old vehicle into a cosy, mobile refuge, ready for new adventures and long journeys.</p><p class=\"bb_paragraph\" ></p>",
+   "short_description": "Discover the charms of minimalism and clever design in the new DLC for House Builder: Tiny Houses! Build capsule houses, mobile marvels, and restore a classic camper van. Each project will transport you to a world of smart solutions, mobility, and living in harmony with nature.",
+   "fullgame": {
+    "appid": "1244630",
+    "name": "House Builder"
+   },
+   "supported_languages": "English<strong>*</strong>, French, Italian, German, Spanish - Spain, Polish, Russian, Simplified Chinese, Arabic, Bulgarian, Traditional Chinese, Czech, Danish, Finnish, Greek, Spanish - Latin America, Dutch, Japanese, Korean, Norwegian, Portuguese - Portugal, Portuguese - Brazil, Romanian, Swedish, Thai, Turkish, Ukrainian, Vietnamese, Hungarian, Croatian, Estonian, Hindi, Lithuanian, Mongolian, Slovak<br><strong>*</strong>languages with full audio support",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4218810/be3147bbb5f35f9265164771344e6ca4a7b80c58/header.jpg?t=1791743868",
+   "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4218810/446be89e6c3eb9ebb0364f896c835bc80eb083da/capsule_231x87.jpg?t=1791743868",
+   "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4218810/446be89e6c3eb9ebb0364f896c835bc80eb083da/capsule_184x69.jpg?t=1791743868",
+   "website": "http://www.freemind.games",
+   "pc_requirements": {
+    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system</li></ul>",
+    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system</li></ul>"
+   },
+   "mac_requirements": {
+    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"></ul>",
+    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"></ul>"
+   },
+   "linux_requirements": {
+    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"></ul>",
+    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"></ul>"
+   },
+   "developers": [
+    "FreeMind S.A."
+   ],
+   "publishers": [
+    "FreeMind S.A.",
+    "PlayWay S.A."
+   ],
+   "price_overview": {
+    "currency": "USD",
+    "initial": 359,
+    "final": 215,
+    "discount_percent": 40,
+    "initial_formatted": "$3.59",
+    "final_formatted": "$2.15 USD"
+   },
+   "packages": [
+    1477243
+   ],
+   "package_groups": [
+    {
+     "name": "default",
+     "title": "Buy House Builder - Tiny Houses DLC",
+     "description": "",
+     "selection_text": "Select a purchase option",
+     "save_text": "",
+     "display_type": 0,
+     "is_recurring_subscription": "false",
+     "subs": [
+      {
+       "packageid": 1477243,
+       "percent_savings_text": "-40% ",
+       "percent_savings": 0,
+       "option_text": "House Builder - Tiny Houses DLC - <span class=\"discount_original_price\">$3.59</span> $2.15 USD",
+       "option_description": "",
+       "can_get_free_license": "0",
+       "is_free_license": false,
+       "price_in_cents_with_discount": 215
+      }
+     ]
+    }
+   ],
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "categories": [
+    {
+     "id": 2,
+     "description": "Single-player"
+    },
+    {
+     "id": 21,
+     "description": "Downloadable Content"
+    },
+    {
+     "id": 22,
+     "description": "Steam Achievements"
+    },
+    {
+     "id": 28,
+     "description": "Full controller support"
+    },
+    {
+     "id": 29,
+     "description": "Steam Trading Cards"
+    },
+    {
+     "id": 30,
+     "description": "Steam Workshop"
+    },
+    {
+     "id": 67,
+     "description": "Camera Comfort"
+    },
+    {
+     "id": 68,
+     "description": "Custom Volume Controls"
+    },
+    {
+     "id": 79,
+     "description": "Save Anytime"
+    },
+    {
+     "id": 69,
+     "description": "Stereo Sound"
+    },
+    {
+     "id": 62,
+     "description": "Family Sharing"
+    }
+   ],
+   "genres": [
+    {
+     "id": "25",
+     "description": "Adventure"
+    },
+    {
+     "id": "4",
+     "description": "Casual"
+    },
+    {
+     "id": "23",
+     "description": "Indie"
+    },
+    {
+     "id": "28",
+     "description": "Simulation"
+    }
+   ],
+   "screenshots": [
+    {
+     "id": 0,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4218810/07b907302d0e76d3227b007f865b67b7ff07de8f/ss_07b907302d0e76d3227b007f865b67b7ff07de8f.600x338.jpg?t=1791743868",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4218810/07b907302d0e76d3227b007f865b67b7ff07de8f/ss_07b907302d0e76d3227b007f865b67b7ff07de8f.1920x1080.jpg?t=1791743868"
+    },
+    {
+     "id": 1,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4218810/953259dce2a7764b5bdd154af000dd1bbbdd5cb1/ss_953259dce2a7764b5bdd154af000dd1bbbdd5cb1.600x338.jpg?t=1791743868",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4218810/953259dce2a7764b5bdd154af000dd1bbbdd5cb1/ss_953259dce2a7764b5bdd154af000dd1bbbdd5cb1.1920x1080.jpg?t=1791743868"
+    },
+    {
+     "id": 2,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4218810/8450de1bbf29d5be98d762b48eb4ba8481d0c811/ss_8450de1bbf29d5be98d762b48eb4ba8481d0c811.600x338.jpg?t=1791743868",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4218810/8450de1bbf29d5be98d762b48eb4ba8481d0c811/ss_8450de1bbf29d5be98d762b48eb4ba8481d0c811.1920x1080.jpg?t=1791743868"
+    },
+    {
+     "id": 3,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4218810/0142705ad1768c86e7ddb75bf29b5bbc643816f8/ss_0142705ad1768c86e7ddb75bf29b5bbc643816f8.600x338.jpg?t=1791743868",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4218810/0142705ad1768c86e7ddb75bf29b5bbc643816f8/ss_0142705ad1768c86e7ddb75bf29b5bbc643816f8.1920x1080.jpg?t=1791743868"
+    },
+    {
+     "id": 4,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4218810/6aaf4430a0b4334546496ce5791ec39dc6739485/ss_6aaf4430a0b4334546496ce5791ec39dc6739485.600x338.jpg?t=1791743868",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4218810/6aaf4430a0b4334546496ce5791ec39dc6739485/ss_6aaf4430a0b4334546496ce5791ec39dc6739485.1920x1080.jpg?t=1791743868"
+    },
+    {
+     "id": 5,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4218810/c4c5fcd7c31d9dce533d37a931104fe2fc0e142b/ss_c4c5fcd7c31d9dce533d37a931104fe2fc0e142b.600x338.jpg?t=1791743868",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4218810/c4c5fcd7c31d9dce533d37a931104fe2fc0e142b/ss_c4c5fcd7c31d9dce533d37a931104fe2fc0e142b.1920x1080.jpg?t=1791743868"
+    },
+    {
+     "id": 6,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4218810/bc99b61159ab7e33ad2a55d6ab7adfcdbd2bb6d9/ss_bc99b61159ab7e33ad2a55d6ab7adfcdbd2bb6d9.600x338.jpg?t=1791743868",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4218810/bc99b61159ab7e33ad2a55d6ab7adfcdbd2bb6d9/ss_bc99b61159ab7e33ad2a55d6ab7adfcdbd2bb6d9.1920x1080.jpg?t=1791743868"
+    },
+    {
+     "id": 7,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4218810/a7a0d80d3c4a3776b7e57e990ac805bc668c286e/ss_a7a0d80d3c4a3776b7e57e990ac805bc668c286e.600x338.jpg?t=1791743868",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4218810/a7a0d80d3c4a3776b7e57e990ac805bc668c286e/ss_a7a0d80d3c4a3776b7e57e990ac805bc668c286e.1920x1080.jpg?t=1791743868"
+    },
+    {
+     "id": 8,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4218810/610ab55340a42db8890fc652814086978a6a10a4/ss_610ab55340a42db8890fc652814086978a6a10a4.600x338.jpg?t=1791743868",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4218810/610ab55340a42db8890fc652814086978a6a10a4/ss_610ab55340a42db8890fc652814086978a6a10a4.1920x1080.jpg?t=1791743868"
+    },
+    {
+     "id": 9,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4218810/481e262fb271668571d95d08c426001ec4b9d839/ss_481e262fb271668571d95d08c426001ec4b9d839.600x338.jpg?t=1791743868",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4218810/481e262fb271668571d95d08c426001ec4b9d839/ss_481e262fb271668571d95d08c426001ec4b9d839.1920x1080.jpg?t=1791743868"
+    },
+    {
+     "id": 10,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4218810/6b2f6733f04ac8a5a7becd1256613aaeca28cc81/ss_6b2f6733f04ac8a5a7becd1256613aaeca28cc81.600x338.jpg?t=1791743868",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4218810/6b2f6733f04ac8a5a7becd1256613aaeca28cc81/ss_6b2f6733f04ac8a5a7becd1256613aaeca28cc81.1920x1080.jpg?t=1791743868"
+    },
+    {
+     "id": 11,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4218810/351f9e36132d8f0c1460d6fd7185c06bcc217a3c/ss_351f9e36132d8f0c1460d6fd7185c06bcc217a3c.600x338.jpg?t=1791743868",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4218810/351f9e36132d8f0c1460d6fd7185c06bcc217a3c/ss_351f9e36132d8f0c1460d6fd7185c06bcc217a3c.1920x1080.jpg?t=1791743868"
+    },
+    {
+     "id": 12,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4218810/6e1f361828256964c29ca545c946aef5fe38c1eb/ss_6e1f361828256964c29ca545c946aef5fe38c1eb.600x338.jpg?t=1791743868",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4218810/6e1f361828256964c29ca545c946aef5fe38c1eb/ss_6e1f361828256964c29ca545c946aef5fe38c1eb.1920x1080.jpg?t=1791743868"
+    },
+    {
+     "id": 13,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4218810/df5c0f39e4e39dc013e16cf93e29ca054f1a1c5e/ss_df5c0f39e4e39dc013e16cf93e29ca054f1a1c5e.600x338.jpg?t=1791743868",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4218810/df5c0f39e4e39dc013e16cf93e29ca054f1a1c5e/ss_df5c0f39e4e39dc013e16cf93e29ca054f1a1c5e.1920x1080.jpg?t=1791743868"
+    },
+    {
+     "id": 14,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4218810/d5187cad25846c97f80e4f1bfaafb215032671a7/ss_d5187cad25846c97f80e4f1bfaafb215032671a7.600x338.jpg?t=1791743868",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4218810/d5187cad25846c97f80e4f1bfaafb215032671a7/ss_d5187cad25846c97f80e4f1bfaafb215032671a7.1920x1080.jpg?t=1791743868"
+    },
+    {
+     "id": 15,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4218810/3431804803b9baa05028d7428c77b8bed28a37f5/ss_3431804803b9baa05028d7428c77b8bed28a37f5.600x338.jpg?t=1791743868",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4218810/3431804803b9baa05028d7428c77b8bed28a37f5/ss_3431804803b9baa05028d7428c77b8bed28a37f5.1920x1080.jpg?t=1791743868"
+    }
+   ],
+   "movies": [
+    {
+     "id": 257251341,
+     "name": "House Builder - Tiny Houses DLC Release Trailer",
+     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257251341/a1b697b79a2541d3a5370abf6858f329b5a69398/movie_600x337.jpg?t=1767786660",
+     "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/4218810/1920741120/588f19943f8fd78f53dcb6fd656e26576b92ccc4/1767724286/dash_av1.mpd?t=1767786660",
+     "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/4218810/1920741120/588f19943f8fd78f53dcb6fd656e26576b92ccc4/1767724286/dash_h264.mpd?t=1767786660",
+     "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/4218810/1920741120/588f19943f8fd78f53dcb6fd656e26576b92ccc4/1767724286/hls_264_master.m3u8?t=1767786660",
+     "highlight": true
+    }
+   ],
+   "release_date": {
+    "coming_soon": false,
+    "date": "7 Jan, 2026"
+   },
+   "support_info": {
+    "url": "freemind.games",
+    "email": "info@freemind.games"
+   },
+   "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/4218810?t=1791743868",
+   "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4218810/b4821a53fd3ef1fad80d5b47e3bd6674083c538a/page_bg_raw.jpg?t=1791743868",
+   "content_descriptors": {
+    "ids": [],
+    "notes": null
+   },
+   "ratings": {
+    "dejus": {
+     "rating": "l"
+    },
+    "steam_germany": {
+     "rating_generated": "1",
+     "rating": "0",
+     "required_age": "0",
+     "banned": "0",
+     "use_age_gate": "0",
+     "descriptors": ""
+    },
+    "igrs": {
+     "rating_generated": "1",
+     "rating": "3",
+     "required_age": "0",
+     "banned": "0",
+     "use_age_gate": "0",
+     "descriptors": ""
+    }
+   }
+  }
+ }
+}

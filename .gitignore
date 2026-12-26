@@ -1,6 +1,9 @@
-# Work folders stay out, except the open game's (START-HERE.md)
+# Work folders stay out, except the open games' (START-HERE.md)
 _work/
-!/game-ideas/games/035-outlast/_work/
+!/game-ideas/games/041-inside/_work/
+!/game-ideas/games/043-visage/_work/
+!/game-ideas/games/044-madison/_work/
+!/game-ideas/games/031-house-builder/_work/
 # Saved web pages, locks and leftovers
 /game-ideas/tools/state/cache/
 /game-ideas/tools/state/mates-*.txt

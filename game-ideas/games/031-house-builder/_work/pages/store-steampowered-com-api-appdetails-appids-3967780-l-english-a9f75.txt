@@ -1,0 +1,247 @@
+ADDRESS: https://store.steampowered.com/api/appdetails?appids=3967780&l=english
+READ ON: 2026-12-25
+
+{
+ "3967780": {
+  "success": true,
+  "data": {
+   "type": "dlc",
+   "name": "House Builder - Egyptian DLC",
+   "steam_appid": 3967780,
+   "required_age": 0,
+   "is_free": false,
+   "controller_support": "full",
+   "detailed_description": "<p class=\"bb_paragraph\" >Discover the secrets of ancient Egypt in the new DLC for House Builder! Build the peasant's house, the wealthy merchant's mansion, and the monumental temple of the gods. From simple mud huts to stone wonders, each project will transport you to a world of sand, the Nile, and eternity.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3967780/extras/e1034754db47d498007d5c257b802aa3.avif?t=1791744131\" width=1560 height=504 /></span></p><p class=\"bb_paragraph\" >Learn about the everyday life, social contrasts, and spirituality of one of the oldest civilisations. Learn about ingenuity, engineering, and symbolism by building structures that have stood the test of time.</p><p class=\"bb_paragraph\" >Because in Egypt, every stone has a story to tell, and every house has the soul of its inhabitants. ✨</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >🏠 <strong><u>Peasant's house – shelter in the sun</u></strong></p><p class=\"bb_paragraph\" >A simple mud hut of an Egyptian peasant, built of clay, reeds, and wood. One room, a hearth, and a small courtyard show how much can be created with few resources. It is a lesson in patience, resourcefulness, and the everyday life of ordinary people on the Nile.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3967780/extras/9dccb2c917107e97c8a9db88ad751665.avif?t=1791744131\" width=1560 height=878 /></span></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >🏛️ <strong><u>The villa of a wealthy townsman</u></strong> – luxury under the palm trees. The residence of an Egyptian official is full of decorations, rooms, and also with a garden and a swimming pool. Ventilation, a water tank and the coolness of the walls allow you to survive the heat, and the building itself contrasts with the simple peasant's houses in Egypt.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3967780/extras/80588139d42f50176a297aaa35c9b1ed.avif?t=1791744131\" width=1560 height=878 /></span></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >⛪ <strong><u>Egyptian temple – home of the gods</u></strong></p><p class=\"bb_paragraph\" >A monumental stone structure, decorated with columns, pylons, and hieroglyphs. Dedicated to the gods, it exudes an aura of mysticism. Its orientation and construction teach astronomy, spirituality, and the power of Egyptian engineering.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3967780/extras/77df59a5da96d821de3437eeb7406f50.avif?t=1791744131\" width=1560 height=878 /></span></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >HOW TO ACCESS Egyptian DLC houses</p><p class=\"bb_paragraph\" >You must complete 3 houses:</p><p class=\"bb_paragraph\" >- Igloo</p><p class=\"bb_paragraph\" >- Japan Tea House</p><p class=\"bb_paragraph\" >- Mansonry House (European House)</p><p class=\"bb_paragraph\" >before the Egyptian houses to appear.</p>",
+   "about_the_game": "<p class=\"bb_paragraph\" >Discover the secrets of ancient Egypt in the new DLC for House Builder! Build the peasant's house, the wealthy merchant's mansion, and the monumental temple of the gods. From simple mud huts to stone wonders, each project will transport you to a world of sand, the Nile, and eternity.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3967780/extras/e1034754db47d498007d5c257b802aa3.avif?t=1791744131\" width=1560 height=504 /></span></p><p class=\"bb_paragraph\" >Learn about the everyday life, social contrasts, and spirituality of one of the oldest civilisations. Learn about ingenuity, engineering, and symbolism by building structures that have stood the test of time.</p><p class=\"bb_paragraph\" >Because in Egypt, every stone has a story to tell, and every house has the soul of its inhabitants. ✨</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >🏠 <strong><u>Peasant's house – shelter in the sun</u></strong></p><p class=\"bb_paragraph\" >A simple mud hut of an Egyptian peasant, built of clay, reeds, and wood. One room, a hearth, and a small courtyard show how much can be created with few resources. It is a lesson in patience, resourcefulness, and the everyday life of ordinary people on the Nile.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3967780/extras/9dccb2c917107e97c8a9db88ad751665.avif?t=1791744131\" width=1560 height=878 /></span></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >🏛️ <strong><u>The villa of a wealthy townsman</u></strong> – luxury under the palm trees. The residence of an Egyptian official is full of decorations, rooms, and also with a garden and a swimming pool. Ventilation, a water tank and the coolness of the walls allow you to survive the heat, and the building itself contrasts with the simple peasant's houses in Egypt.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3967780/extras/80588139d42f50176a297aaa35c9b1ed.avif?t=1791744131\" width=1560 height=878 /></span></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >⛪ <strong><u>Egyptian temple – home of the gods</u></strong></p><p class=\"bb_paragraph\" >A monumental stone structure, decorated with columns, pylons, and hieroglyphs. Dedicated to the gods, it exudes an aura of mysticism. Its orientation and construction teach astronomy, spirituality, and the power of Egyptian engineering.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3967780/extras/77df59a5da96d821de3437eeb7406f50.avif?t=1791744131\" width=1560 height=878 /></span></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >HOW TO ACCESS Egyptian DLC houses</p><p class=\"bb_paragraph\" >You must complete 3 houses:</p><p class=\"bb_paragraph\" >- Igloo</p><p class=\"bb_paragraph\" >- Japan Tea House</p><p class=\"bb_paragraph\" >- Mansonry House (European House)</p><p class=\"bb_paragraph\" >before the Egyptian houses to appear.</p>",
+   "short_description": "Discover the secrets of ancient Egypt in the new DLC for House Builder! Build the peasant's house, the wealthy merchant's mansion, and the monumental temple of the gods. From simple mud huts to stone wonders, each project will transport you to a world of sand, the Nile, and eternity.",
+   "fullgame": {
+    "appid": "1244630",
+    "name": "House Builder"
+   },
+   "supported_languages": "English<strong>*</strong>, French, Italian, German, Spanish - Spain, Polish, Russian, Simplified Chinese, Arabic, Bulgarian, Traditional Chinese, Czech, Danish, Finnish, Greek, Spanish - Latin America, Dutch, Japanese, Korean, Norwegian, Portuguese - Portugal, Portuguese - Brazil, Romanian, Swedish, Thai, Turkish, Ukrainian, Vietnamese, Hungarian, Croatian, Estonian, Hindi, Lithuanian, Mongolian, Slovak<br><strong>*</strong>languages with full audio support",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3967780/30e775b51cde0d5506d1788b4907fbb54f04f9f9/header.jpg?t=1791744131",
+   "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3967780/73900d5bd454115b7caeabee5898374c6d45d171/capsule_231x87.jpg?t=1791744131",
+   "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3967780/73900d5bd454115b7caeabee5898374c6d45d171/capsule_184x69.jpg?t=1791744131",
+   "website": "http://www.freemind.games",
+   "pc_requirements": [],
+   "mac_requirements": [],
+   "linux_requirements": [],
+   "developers": [
+    "FreeMind S.A."
+   ],
+   "publishers": [
+    "PlayWay S.A.",
+    "FreeMind S.A."
+   ],
+   "price_overview": {
+    "currency": "USD",
+    "initial": 359,
+    "final": 179,
+    "discount_percent": 50,
+    "initial_formatted": "$3.59",
+    "final_formatted": "$1.79 USD"
+   },
+   "packages": [
+    1393165
+   ],
+   "package_groups": [
+    {
+     "name": "default",
+     "title": "Buy House Builder - Egyptian DLC",
+     "description": "",
+     "selection_text": "Select a purchase option",
+     "save_text": "",
+     "display_type": 0,
+     "is_recurring_subscription": "false",
+     "subs": [
+      {
+       "packageid": 1393165,
+       "percent_savings_text": "-50% ",
+       "percent_savings": 0,
+       "option_text": "House Builder - Egyptian DLC - <span class=\"discount_original_price\">$3.59</span> $1.79 USD",
+       "option_description": "",
+       "can_get_free_license": "0",
+       "is_free_license": false,
+       "price_in_cents_with_discount": 179
+      }
+     ]
+    }
+   ],
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "categories": [
+    {
+     "id": 2,
+     "description": "Single-player"
+    },
+    {
+     "id": 21,
+     "description": "Downloadable Content"
+    },
+    {
+     "id": 22,
+     "description": "Steam Achievements"
+    },
+    {
+     "id": 28,
+     "description": "Full controller support"
+    },
+    {
+     "id": 29,
+     "description": "Steam Trading Cards"
+    },
+    {
+     "id": 30,
+     "description": "Steam Workshop"
+    },
+    {
+     "id": 67,
+     "description": "Camera Comfort"
+    },
+    {
+     "id": 68,
+     "description": "Custom Volume Controls"
+    },
+    {
+     "id": 79,
+     "description": "Save Anytime"
+    },
+    {
+     "id": 59,
+     "description": "Steam Input API Support"
+    },
+    {
+     "id": 69,
+     "description": "Stereo Sound"
+    },
+    {
+     "id": 62,
+     "description": "Family Sharing"
+    }
+   ],
+   "genres": [
+    {
+     "id": "25",
+     "description": "Adventure"
+    },
+    {
+     "id": "4",
+     "description": "Casual"
+    },
+    {
+     "id": "23",
+     "description": "Indie"
+    },
+    {
+     "id": "28",
+     "description": "Simulation"
+    }
+   ],
+   "screenshots": [
+    {
+     "id": 0,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3967780/17334769e4ee46f8a40b165667d3b95190323a4b/ss_17334769e4ee46f8a40b165667d3b95190323a4b.600x338.jpg?t=1791744131",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3967780/17334769e4ee46f8a40b165667d3b95190323a4b/ss_17334769e4ee46f8a40b165667d3b95190323a4b.1920x1080.jpg?t=1791744131"
+    },
+    {
+     "id": 1,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3967780/ccd31876c245fcceae9a813a14be45b461a6af72/ss_ccd31876c245fcceae9a813a14be45b461a6af72.600x338.jpg?t=1791744131",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3967780/ccd31876c245fcceae9a813a14be45b461a6af72/ss_ccd31876c245fcceae9a813a14be45b461a6af72.1920x1080.jpg?t=1791744131"
+    },
+    {
+     "id": 2,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3967780/d0788cab3b4186329c5b52b2871bfae879fad05a/ss_d0788cab3b4186329c5b52b2871bfae879fad05a.600x338.jpg?t=1791744131",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3967780/d0788cab3b4186329c5b52b2871bfae879fad05a/ss_d0788cab3b4186329c5b52b2871bfae879fad05a.1920x1080.jpg?t=1791744131"
+    },
+    {
+     "id": 3,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3967780/63b6ddb24f8969c0cc3f79710128081d7808e029/ss_63b6ddb24f8969c0cc3f79710128081d7808e029.600x338.jpg?t=1791744131",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3967780/63b6ddb24f8969c0cc3f79710128081d7808e029/ss_63b6ddb24f8969c0cc3f79710128081d7808e029.1920x1080.jpg?t=1791744131"
+    },
+    {
+     "id": 4,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3967780/7f51a329b73fb13c6b758b7ff34d712509700006/ss_7f51a329b73fb13c6b758b7ff34d712509700006.600x338.jpg?t=1791744131",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3967780/7f51a329b73fb13c6b758b7ff34d712509700006/ss_7f51a329b73fb13c6b758b7ff34d712509700006.1920x1080.jpg?t=1791744131"
+    },
+    {
+     "id": 5,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3967780/8187e60b91b8ea99822b877698a7d6582732c4dd/ss_8187e60b91b8ea99822b877698a7d6582732c4dd.600x338.jpg?t=1791744131",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3967780/8187e60b91b8ea99822b877698a7d6582732c4dd/ss_8187e60b91b8ea99822b877698a7d6582732c4dd.1920x1080.jpg?t=1791744131"
+    },
+    {
+     "id": 6,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3967780/57fcf45ecc385f304a52714ade818509ea98a140/ss_57fcf45ecc385f304a52714ade818509ea98a140.600x338.jpg?t=1791744131",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3967780/57fcf45ecc385f304a52714ade818509ea98a140/ss_57fcf45ecc385f304a52714ade818509ea98a140.1920x1080.jpg?t=1791744131"
+    },
+    {
+     "id": 7,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3967780/71641d60505db45d57c7ae99a1e7f17ea4159130/ss_71641d60505db45d57c7ae99a1e7f17ea4159130.600x338.jpg?t=1791744131",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3967780/71641d60505db45d57c7ae99a1e7f17ea4159130/ss_71641d60505db45d57c7ae99a1e7f17ea4159130.1920x1080.jpg?t=1791744131"
+    },
+    {
+     "id": 8,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3967780/f8d4b0f353c936bff19a2f4331c21f5d2c3677d6/ss_f8d4b0f353c936bff19a2f4331c21f5d2c3677d6.600x338.jpg?t=1791744131",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3967780/f8d4b0f353c936bff19a2f4331c21f5d2c3677d6/ss_f8d4b0f353c936bff19a2f4331c21f5d2c3677d6.1920x1080.jpg?t=1791744131"
+    }
+   ],
+   "movies": [
+    {
+     "id": 257197639,
+     "name": "House Builder - Egyptian DLC Launch Trailer",
+     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257197639/372324aac7a52be71b9aa22f9b19544306eab4fc/movie_600x337.jpg?t=1757952886",
+     "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/3967780/924058959/9776fba795dace0c8b3544754b6ba21b08384cc7/1757865873/dash_av1.mpd?t=1757952886",
+     "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/3967780/924058959/9776fba795dace0c8b3544754b6ba21b08384cc7/1757865873/dash_h264.mpd?t=1757952886",
+     "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/3967780/924058959/9776fba795dace0c8b3544754b6ba21b08384cc7/1757865873/hls_264_master.m3u8?t=1757952886",
+     "highlight": true
+    },
+    {
+     "id": 257192100,
+     "name": "House Builder - Egyptian DLC Trailer",
+     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257192100/8d304c296fdf09ae70a23d859bc355de33ff055d/movie_600x337.jpg?t=1756809566",
+     "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/3967780/1044934773/db0d219a30460b7186baf3297f544c2923f50452/1756807095/dash_av1.mpd?t=1756809566",
+     "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/3967780/1044934773/db0d219a30460b7186baf3297f544c2923f50452/1756807095/dash_h264.mpd?t=1756809566",
+     "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/3967780/1044934773/db0d219a30460b7186baf3297f544c2923f50452/1756807095/hls_264_master.m3u8?t=1756809566",
+     "highlight": true
+    }
+   ],
+   "release_date": {
+    "coming_soon": false,
+    "date": "15 Sep, 2025"
+   },
+   "support_info": {
+    "url": "freemind.games",
+    "email": "info@freemind.games"
+   },
+   "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/3967780?t=1791744131",
+   "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3967780/462056a0d3655236bb28624b36039029ce50b7c0/page_bg_raw.jpg?t=1791744131",
+   "content_descriptors": {
+    "ids": [],
+    "notes": null
+   },
+   "ratings": {
+    "dejus": {
+     "rating": "l"
+    },
+    "steam_germany": {
+     "rating_generated": "1",
+     "rating": "0",
+     "required_age": "0",
+     "banned": "0",
+     "use_age_gate": "0",
+     "descriptors": ""
+    },
+    "igrs": {
+     "rating_generated": "1",
+     "rating": "3",
+     "required_age": "0",
+     "banned": "0",
+     "use_age_gate": "0",
+     "descriptors": ""
+    }
+   }
+  }
+ }
+}

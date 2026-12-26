@@ -1,0 +1,114 @@
+ADDRESS: https://gamedeveloper.com/audio/video-designing-the-audio-for-i-inside-i-a-game-that-listens
+READ ON: 2026-12-25
+
+# Video: Designing the audio for Inside, a game that listens
+
+- Audio
+- News
+
+# Video: Designing the audio for Inside, a game that listens
+
+At GDC 2016, Playdead audio wizard Martin Stig Andersen describes various approaches to feedback loops between game and audio that have resulted in an atmospheric experience for Inside players.
+
+July 22, 2016
+
+schedule2 Min Read
+
+expand_content
+
+Communication between a game and an audio engine is often a one-way street. The game passes information to the audio engine whereby audio is played back.
+
+With no information going the other way around, suggests Playdead's Martin Stig Andersen, the game resembles a dancer unable to hear and respond to the sound playing. In order to retain continuity in such temporal experiences, and transition seamlessly from one temporal quality to another, the game needs to listen and adapt to the sound playing.
+
+At GDC 2016, Andersen -- who did much of the audio work on Playdead's latest game, Inside -- described various approaches to feedback loops between game and audio that have resulted in a refined experience for Inside players.
+
+It was a good talk, packed with useful examples of audio-driven gameplay, situations in which sound conducts in-game actions, and seamless incorporation of death-respawn situations in the overall sound structure.
+
+Now, you can watch the whole thing for free via the official GDC YouTube channel.
+
+# About the GDC Vault
+
+In addition to this presentation, the GDC Vault and its new YouTube channel offers numerous other free videos, audio recordings, and slides from many of the recent Game Developers Conference events, and the service offers even more members-only content for GDC Vault subscribers.
+
+Those who purchased All Access passes to recent events like GDC, GDC Europe, and GDC Next already have full access to GDC Vault, and interested parties can apply for the individual subscription via a GDC Vault subscription page. Group subscriptions are also available: game-related schools and development studios who sign up for GDC Vault Studio Subscriptions can receive access for their entire office or company by contacting staff via the GDC Vault group subscription page. Finally, current subscribers with access issues can contact GDC Vault technical support.
+
+Gamasutra and GDC are sibling organizations under parent UBM Tech
+
+## Daily news, dev blogs, and stories from Game Developer straight to your inbox
+
+### Latest News
+More Newschevron_right
+
+Business
+
+Steam tightens rules around third-party events, eliminates Next Fest replacementsSteam tightens rules around third-party events, eliminates Next Fest replacements
+
+byImran Khan
+
+Dec 22, 2026
+
+2 Min Read
+
+More News
+
+Keep up with the latest News, Interviews, and Talk Coverage from GDC Festival of Gaming right here on Game Developer
+
+READ ON
+
+podcasts
+Latest Podcasts
+
+GDC Side Quest - What Wordle and Connections Taught the New York Times about making Crossplay
+Dec 24, 2026
+
+End-of-year reflections on 2026, ft. Mark DeLoura
+Dec 11, 2026
+
+Is Control Resonant's protagonist a 'sad wet man?' ft. Mikael Kasurinen
+Nov 20, 2026
+
+Development secrets of Dressmaker, ft. Ruan Rothmann & Sara Laubscher
+Nov 13, 2026
+
+A second 2026 State of the Game Industry survey? It can happen! ft. Beth Elderkin & Imran Khan
+Nov 12, 2026
+
+See allchevron_right
+
+### Game Developer Collective
+Morechevron_right
+
+Business
+
+Games that sell DLC and in-app purchases appear to benefit most from subscription servicesGames that sell DLC and in-app purchases appear to benefit most from subscription services
+
+byBryant Francis
+
+Jan 27, 2026
+
+3 Min Read
+
+Business
+
+Devs are more worried than ever that generative AI will lower the quality of gamesDevs are more worried than ever that generative AI will lower the quality of games
+
+byBryant Francis
+
+Sep 16, 2025
+
+4 Min Read
+
+More
+
+### Game Design & Marketing Highlights
+See Morechevron_right
+
+Mobilepodcasts
+
+GDC Side Quest - What Wordle and Connections Taught the New York Times about making CrossplayGDC Side Quest - What Wordle and Connections Taught the New York Times about making Crossplay
+
+Business
+
+Steam tightens rules around third-party events, eliminates Next Fest replacementsSteam tightens rules around third-party events, eliminates Next Fest replacements
+
+See More

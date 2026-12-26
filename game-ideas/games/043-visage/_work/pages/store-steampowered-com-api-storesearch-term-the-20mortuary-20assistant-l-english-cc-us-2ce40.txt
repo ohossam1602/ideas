@@ -1,0 +1,58 @@
+ADDRESS: https://store.steampowered.com/api/storesearch/?term=The%20Mortuary%20Assistant&l=english&cc=US
+READ ON: 2026-12-25
+
+{
+ "total": 3,
+ "items": [
+  {
+   "type": "app",
+   "name": "The Mortuary Assistant",
+   "id": 1295920,
+   "price": {
+    "currency": "USD",
+    "initial": 2499,
+    "final": 1249
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1295920/capsule_231x87.jpg?t=1772040295",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  },
+  {
+   "type": "app",
+   "name": "The Mortuary Assistant Soundtrack",
+   "id": 2080860,
+   "price": {
+    "currency": "USD",
+    "initial": 299,
+    "final": 149
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2080860/capsule_231x87.jpg?t=1659448869",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": true
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "The Mortuary Assistant Demo",
+   "id": 1295940,
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1295940/capsule_231x87.jpg?t=1634751152",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  }
+ ]
+}

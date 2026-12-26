@@ -1,0 +1,118 @@
+ADDRESS: https://blog.playdead.com/articles/inside_presentations/inside_publications.html
+READ ON: 2026-12-25
+
+# Playdead Articles
+
+# INSIDE Presentations
+
+These are presentations and publications made by Playdead relating to the game INSIDE.
+
+## Low Complexity, High Fidelity: The Rendering of INSIDE
+
+GDC/GDCE 2016
+
+This talk details the techniques used to achieve high visual fidelity in the context of the uncompromisingly simplistic aesthetic of INSIDE.
+
+PDF PPT YouTube (GDC) YouTube (GDCE)
+
+## TOOLS, TRICKS AND TECHNOLOGIES FOR REACHING STUTTER FREE 60 FPS IN INSIDE. TOOLS, TRICKS AND TECHNOLOGIES
+
+Unite 2016
+
+This talk is for Unity developers who are interested in the performance of continuously loading and unloading game assets during active gameplay, without stutters.
+
+YouTube gdocs
+
+## A Game That Listens
+
+GDC 2016
+
+This presentation describes various approaches to feedback loops between game and audio, that have resulted in a refined temporal flow of the gameplay experience.
+
+GDC YouTube
+
+## Temporal Reprojection AntiAliasing in INSIDE
+
+GDC 2016
+
+This presentation details Temporal Reprojection Anti-Aliasing in the context of INSIDE, touching on the process, the initial research, and the pleasant side-effects.
+
+PDF YouTube GitHub
+
+## Huddle Up! Making the [spoiler] of INSIDE
+
+GDC2017
+
+This presentation peels apart the layers woven together to make INSIDE's horrific [SPOILER], showing how its dynamic arms are imposed on a sack of physics bodies, moved by physics and animation as one unit, and glued together by specialized shading.
+
+PDF YouTube
+
+## Subtleties of INSIDE
+
+Konsoll 2017
+
+This talk presents a closeup look at a number of barely noticeable elements from the game INSIDE.
+
+YouTube
+
+## Banding in Games
+
+DTU VisionDay 2014
+
+This presentation deals with the problem of visual banding in games, and describes an approach to solving it using dithering.
+
+PDF
+
+## Custom Pixels
+
+GGJ2015
+
+Presented at the Global Game Jame, this presents some of the techniques possible in Unity when doing entirely custom rendering by replacing all shaders in Unity.
+
+PPT
+
+## INSIDE Shipping on iOS
+
+Digital Dragons 2018
+
+This is not a sexy talk about pretty graphics. It is about how to ship a game for the 4th time, while making sure everything works and the graphics remain pretty. It is also a little bit about optimizing Tiled Rendering on iOS. And maybe about raytracing on mobile. Not much though.
+
+PDF PPT YouTube
+
+## The Boy From INSIDE
+
+AES 2016
+
+This talk describes the background of the sounddesign of the main character in INSIDE.
+
+PDF
+
+## The Playdead Approach to Audio
+
+ITU 2016
+
+This presentation details the audio setup used for INSIDE, relying on Wwise integrated with Unity and integrating with animation and gameplay
+
+PDF
+
+## Unbreaking Immersion
+
+WWise 2016
+
+Details how an audio-sequencer was used and integrated with gameplay in INSIDE, using the breathing of the main character and the shockwave sequence of the game as examples
+
+PDF YouTube 1/3 YouTube 2/3 YouTube 3/3
+
+## Turn it Down 90% - INSIDE VFX
+
+Control Conference 2016
+
+INSIDE is visually minimalist and characterized by it’s clean shapes, muted colors, and zero added sugar. This presentation looks at how these choices affected VFX, and what it took to carry them out.
+
+PPT YouTube
+
+## Animation-talk (danish)
+
+This talk describes the high-level animation needs of a game like INSIDE, and the different areas considered when building an interactive experience.
+
+gdocs

@@ -3,7 +3,7 @@
 **Now:** 41 waiting, 0 researching, 30 checking, 33 repairing, 1 done, 0 stuck (2026-12-26 07:03)
 
 **How this run works** (after an interruption read `../START-HERE.md` and `CONTINUE-PROMPT.md` first; `START-HERE.md` wins, then `CONTINUE-PROMPT.md`, this file, `instructions.md`):
-1. One game at a time, one teammate at a time, a fresh one for each step; whoever wrote or repaired a manual never checks it. Work only on the game whose `_work` folder is here; when it is `done` or `stuck`: push, tell the owner, wait for the next `_work`.
+1. Up to four people at once, each on a game of their own (`../START-HERE.md`); each has one teammate at a time, a fresh one for each step; whoever wrote or repaired a manual never checks it. Work only on the game you claimed; when it is `done` or `stuck`: push, tell the owner, wait for the next `_work`.
 2. Owner's order of 2026-12-26: the teammates may run on Opus, and the 50 % limit of the week no longer holds; the owner names the budget in the chat.
 3. The repository is the only master copy: pull before a step, push to `main` after it, never force. The tools here are the Windows originals; the check of 035 ran on Linux with patched copies outside the repository.
 

@@ -1,0 +1,185 @@
+ADDRESS: https://androidexperto.com/madison-beginners-guide-how-to-solve-puzzles-use-the-camera-and-survive/
+READ ON: 2026-12-25
+
+# MADiSON Beginner’s Guide: Camera, Puzzle and Survival Tips
+
+# MADiSON beginner’s guide: How to solve puzzles, use the camera, and survive
+
+Android Experto Team Published 30 Oct 2026 · 10 min read
+
+Start MADiSON in Normal Mode if this is your first playthrough. The October 26, 2026 update added optional puzzle hints, while the separate POSSESSION Mode removes much of that assistance and makes death end the run. Your most important tool is Luca’s instant camera: developing a photograph can reveal hidden information, alter an object, or open a route that ordinary interaction cannot.
+
+Search every drawer and marked object, inspect each developed print, and leave space in your inventory. Puzzle values can change between playthroughs, so use the clues in your game rather than copying a safe code or clock setting from a video. This guide explains the underlying methods, the camera’s rules, and the survival decisions that matter most.
+
+## What should a beginner know before starting MADiSON?
+
+MADiSON is a first-person psychological-horror game in which Luca explores a changing house and connected supernatural locations while trying to survive a ritual. The instant camera is a core mechanic, not a decorative prop: its photographs connect ordinary rooms with hidden or altered versions of those spaces. The developer describes the game and its setting, while the current store description confirms the camera, manual film development and changing puzzles.
+
+Expect exploration, environmental riddles, hostile encounters and disturbing imagery rather than a conventional combat-focused horror game. The ESRB rates it Mature 17+ for blood and gore, partial nudity, strong language and violence, and notes a first-person hanging sequence; consider that content before buying or handing the game to a younger player (ESRB rating details).
+
+The game’s creator, Alexis Di Stefano, said in the October 26, 2026 developer update, “We built MADiSON to be felt, not just played.” Treat that as a useful expectation: the environment is designed to make you observe, reconsider and sometimes wait, not simply collect a key and move on.
+
+## How should I handle the first minutes?
+
+Search before you solve. Walk through each accessible room slowly, open drawers and cabinets, and interact with objects that have a visible prompt. Pick up every clue, photograph, key item and piece of film you can find, but do not fill every inventory slot with objects you cannot yet place.
+- Read and examine new items. Rotate notes, inspect the backs of portraits and look for ages, dates, symbols or names. A clue that appears to be flavor text often supplies the relationship needed for a later puzzle.
+- Revisit changed spaces. Doors, corridors and furniture can change after an event, a photograph or a trip through another room. If a familiar route looks different, search it again rather than assuming you have already cleared it.
+- Photograph unusual, clue-supported subjects. A strange light, marked portrait or object that the clues emphasize may react to a shot. Do not waste film by flashing every wall; the useful target is normally suggested by the room’s evidence.
+- Develop and inspect the print. The camera does not automatically explain what it found. Wait for the instant photograph to develop, then examine it for numbers, symbols, changed architecture or a new interaction.
+
+An early walkthrough shows photographs of an unusual light and a hanging portrait opening a path, but those examples illustrate the type of interaction rather than a universal checklist. The publisher’s walkthrough material also stresses searching and picking up environmental elements.
+
+## How does the camera work in MADiSON?
+
+The camera has two jobs: it can reveal information that is invisible in the normal view, and it can cause a physical change in the world. A shot may expose a number on a wall, reveal a clue in a print, open a door or complete a puzzle whose objects are already arranged correctly.
+
+### A reliable camera routine
+- Identify a subject supported by a note, symbol, unusual visual effect or partially solved mechanism.
+- Frame it and take one photograph rather than repeatedly firing at random surfaces.
+- Allow the print to develop manually.
+- Inspect the developed image from your inventory.
+- Return to the photographed object and check for a changed state, new opening or interaction.
+
+If a mechanism looks solved but nothing moves, ask whether the game expects a photograph of the finished arrangement or its target. This is especially important for doors, cages, mirrors and other objects that can remain inert until the camera confirms the solution.
+
+Film is a gameplay resource. You do not need to buy a real instant camera or physical film to progress; the in-game camera and cartridges provide everything required. Keep collecting film when you see it, particularly if you intend to attempt the stricter POSSESSION Mode.
+
+## Are MADiSON puzzle codes and arrangements randomized?
+
+Often, yes. The official store copy says puzzles can change, and published walkthroughs warn that example values may differ between playthroughs. Learn how each puzzle derives its answer instead of treating a code, portrait order or clock time from another run as guaranteed.
+
+When a puzzle presents numbers, first identify what they refer to: an age, date, position, sequence or arithmetic result. Write the relationship down, then verify it against the room’s physical layout. If a result does not work, recheck whether you photographed the required target and whether the clue describes an order from smallest to largest, oldest to youngest, clockwise or by location.
+
+## How do I solve the main puzzle types without copying fixed answers?
+
+The following methods cover the best-known early and middle-game puzzles. They deliberately avoid universal code tables because the game may generate different values.
+
+### Attic portraits
+
+Collect the portraits and inspect the information on their backs, especially the ages. Look for marked spots in the attic and photograph them to reveal wall numbers. Use the arithmetic or ordering relationship stated in the room to connect each portrait’s age with the revealed values. Arrange the portraits according to that relationship, then photograph the relevant completed setup if the route does not open immediately.
+
+### Clock room
+
+Compare each movable clock face with the fixed clocks behind or around it. The goal is to match the faces using the room’s visual relationship, not to enter a memorized time. After the faces are aligned, photograph the changed door or other target; the arrangement can be correct while the passage remains closed until the camera registers it.
+
+### Weight and animal clue
+
+Read the animal clue as a height or size ordering. Translate that ordering into the weights, placing heavier or lighter pieces where the clue indicates. When the cage rises only partly, treat that as progress rather than failure and photograph the cage or its mechanism if the next state does not trigger.
+
+### Mausoleum rings and mirror
+
+Photograph the sides of the mausoleum rings to rotate them. Use the victims’ sequence and burial locations to determine the order; the names and positions matter more than a solution image from another save. The final mirror also requires a photograph, so complete the physical arrangement first and then use the camera on the mirror.
+
+These puzzles reward a written evidence trail. Note each clue’s source and what it constrains, cross out interpretations that contradict the room, and only then enter a combination or move an object.
+
+## Why did the puzzle not open after I placed everything?
+
+The most common reason is that placement is only half of the trigger. MADiSON frequently requires a photograph of the completed arrangement, a revealed number or a newly changed object.
+- Confirm that every component is in the position indicated by the clue, not merely in a visually plausible order.
+- Check your inventory for an unexamined note, portrait back or photograph.
+- Look for a marked point, changed door, cage, mirror or wall that should be photographed.
+- Develop and inspect the print; a shot that appears blank can still contain the next clue.
+- Leave the room and return if the environment has not visibly updated, then search for a newly accessible interaction.
+
+Do not assume the puzzle is broken because an online guide’s value failed. The store description and GameSpot’s published clock-puzzle guide both caution that values can vary across playthroughs (GameSpot’s method-focused example).
+
+## How should I manage the inventory?
+
+Inventory space is a practical survival resource. When carrying objects blocks a new pickup, use the storage safe and leave the room with at least one or two open slots. The safe is for making room, not for discarding items permanently; if a route calls for a tool you stored, retrieve it before setting out.
+
+A mausoleum route, for example, specifically calls for a hammer. Before leaving the safe area, check the next objective and bring the tool it names. Published walkthrough guidance also warns against assuming every object can be discarded on demand (GamesRadar’s walkthrough).
+
+Keep clues until you have extracted their information. A note’s wording, a portrait’s age or a photograph’s symbol may be needed several rooms later, and the game does not guarantee that you can recover every discarded object.
+
+## How do I survive hostile encounters?
+
+MADiSON is not only a sequence of passive jump scares. Hostile entities can interrupt objectives, alter your route and punish frantic movement. When the environment changes, stop and observe before running: identify the sound, check nearby exits and keep the camera ready.
+
+Use the camera on an entity only when the game’s clues or encounter design indicate that it is the intended defense. A photograph may provide a temporary reprieve rather than permanently defeating anything. Conserve film and avoid blind shots when you are not under immediate pressure.
+
+### Spoiler-light Blue Knees advice
+
+Later-game, lightly spoilery: when Blue Knees approaches, aim and photograph the creature. The flash drives it away temporarily, giving you time to continue the gramophone objective. Use that interval to complete the required recordings, locate the two eyeballs and return them to the appropriate hole. The Gamespew encounter guide describes the timing and objective sequence.
+
+Do not carry older guides’ respawn assumptions into POSSESSION Mode. In that mode, the developer states that death ends the run rather than returning you to a normal autosave.
+
+## Should I choose Normal or POSSESSION Mode?
+
+Choose Normal Mode for a first playthrough. As of the October 2026 update, Normal includes optional puzzle hints. POSSESSION is a separate expert-oriented challenge, not simply a second name for a harder difficulty slider.
+| Feature | Normal Mode | POSSESSION Mode
+| Puzzle help | Optional hints added in the October 26, 2026 update | No visual hints
+| Photography guidance | Photography zones and normal guidance remain available | No photography zones
+| Enemies | Standard behavior | Harder enemies
+| Film | Use the normal supply and search for additional film | The developer announcement says 43 photographs are available in this mode and also advises searching for film that can yield an extra photo; that figure is not a universal limit
+| Saving and death | Normal autosaving and ordinary death recovery | No autosave; a death ends the run
+
+The mode rules come from the October 26 developer update reproduced by SteamDB. Because the announcement’s 43-photo statement is specifically about POSSESSION Mode, do not tell beginners that every playthrough allows only 43 shots.
+
+The same update adds an option to increase subtitle size. Enable it from the game’s settings if standard subtitles are difficult to read, and remember that the option does not change puzzle logic or enemy behavior.
+
+## What should I know about editions and future content?
+
+Platform choice is separate from puzzle strategy. Physical editions have been documented for PlayStation 4, PlayStation 5 and Nintendo Switch; check the exact listing because extras differ by edition. A PlayStation retail-copy description mentions physical photographs, a Blue Knees story book, art cards and a song sheet, but those items should not be assumed in every box. The developer currently marks its collector’s edition as sold out. Launch information is available through publisher materials.
+
+The Maxwells’ Curse is announced as a free expansion for owners, arriving in 2027. It is future content, not part of the current beginner route, so do not wait for it to start or assume its mechanics apply to the main campaign.
+
+## A practical checklist for every difficult room
+- Search containers, shelves and corners for a clue, film or tool.
+- Inspect item backs, photographs and notes for relationships rather than isolated numbers.
+- Write down the order, arithmetic or location rule in your own words.
+- Arrange the physical objects and verify every position.
+- Photograph the clue-supported subject or completed mechanism.
+- Develop and inspect the print.
+- Recheck the room for a changed door, wall, cage, mirror or route.
+- Store nonessential items before moving into an area likely to provide new pickups.
+- Save film for an indicated interaction or hostile encounter.
+- If an online solution disagrees with your result, trust the evidence in your playthrough and derive the value again.
+
+Following that loop prevents the two most common beginner errors: treating the camera as optional and treating a walkthrough’s example number as a permanent answer.
+
+## Frequently Asked Questions
+
+### Can I replay a puzzle to get a different code in MADiSON?
+
+The game’s changing-puzzle design means a new playthrough can present different values or arrangements. Starting a fresh run is the practical way to see another instance; reloading the same save generally does not turn a solved clue into a new puzzle.
+
+### Does the camera have unlimited photographs in Normal Mode?
+
+Normal Mode does not use the POSSESSION announcement’s specific 43-photo figure. Search for film, take only clue-supported shots and keep a reserve for encounters; the update’s 43 number applies to POSSESSION Mode and is accompanied by advice that extra film may provide another photo.
+
+### How can I make MADiSON subtitles easier to read?
+
+Open the game’s settings and use the subtitle-size option added in the October 2026 update. It changes readability without altering the puzzle hints, camera mechanics or difficulty rules.
+
+### Is Blue Knees optional or required for the story?
+
+The Blue Knees encounter is tied to a later gramophone objective rather than an optional collectible hunt. When it appears, a photograph gives temporary safety; use that window to finish the recordings and return the two eyeballs.
+
+### Will the 2027 expansion change my current save?
+
+The developer has announced The Maxwells’ Curse as a free 2027 expansion for owners, but it is separate future content. Your current campaign and its puzzle logic remain the relevant preparation for a first playthrough.
+
+Sponsor this article · for app makers
+
+Selling to people who read about MADiSON beginner’s guide? Get your brand mentioned in this article.
+
+Our editors write it in, in the article's own voice. One email and we reply with a proposal, usually within one working day.
+
+Sponsor this articleadvertise@androidexperto.com · Every way to sponsor it
+
+AndroidExperto newsletter
+
+AndroidExperto’s best guides, by e-mail
+
+Free, no spam — unsubscribe in one click.
+
+Your address stays with us — privacy.
+
+## Latest Posts
+
+## More from the Feed
+- AndroidExpertoHow to Check Whether Your PC Can Run an Open-World Simulation Game19 Oct 2026 · 11 min read
+- AndroidExpertoHow to Back Up and Protect Your Digital Game Library (PC, PS5 and Nintendo Switch)19 Oct 2026 · 11 min read
+- AndroidExpertoHow to Set Up a Hexxit Updated Server in 2026: Server Pack, Java 8 and Matching Versions11 Oct 2026 · 7 min read
+
+## Start the conversation Cancel reply

@@ -1,0 +1,112 @@
+ADDRESS: https://gamedeveloper.com/programming/video-how-playdead-rendered-the-unique-visuals-of-i-inside-i-
+READ ON: 2026-12-25
+
+# Video: How Playdead rendered the unique visuals of Inside
+
+- Programming
+- News
+
+# Video: How Playdead rendered the unique visuals of Inside
+
+At GDC 2016 Playdead's Mikkel Gjoel and Mikkel Svendsen explain the techniques used to achieve high visual fidelity in the context of the strict simplistic aesthetic of Inside.
+
+December 21, 2016
+
+schedule2 Min Read
+
+expand_content
+
+Playdead's 2016 game Inside has a striking visual aesthetic that's easily recognizable from across the room. How did they do it?
+
+At GDC 2016 Playdead graphics coder Mikkel Gjoel and visual effects artist Mikkel Svendsen took the stage to explain just that, detailing the techniques used to achieve high visual fidelity in the context of the strict simplistic aesthetic of Inside.
+
+The pair of Mikkels explained a variety of effects used to achieve an atmospheric look, including local shadowed volumetrics and a robust water-rendering system. The also explored how a unique art style is created technically, how they authored lighting as entirely separate diffuse, specular and bounce-light entities, while focusing on artist-approachable tools meant utilizing analytic primitive-based ambient occlusion and screenspace reflections.
+
+It's a talk that's both intriguing and technically detailed, making it well worth a watch. If you'd like to do so, good news: you can now watch the whole thing for free via the official GDC YouTube channel.
+
+# About the GDC Vault
+
+In addition to this presentation, the GDC Vault and its new YouTube channel offers numerous other free videos, audio recordings, and slides from many of the recent Game Developers Conference events, and the service offers even more members-only content for GDC Vault subscribers.
+
+Those who purchased All Access passes to recent events like GDC, GDC Europe, and GDC Next already have full access to GDC Vault, and interested parties can apply for the individual subscription via a GDC Vault subscription page. Group subscriptions are also available: game-related schools and development studios who sign up for GDC Vault Studio Subscriptions can receive access for their entire office or company by contacting staff via the GDC Vault group subscription page. Finally, current subscribers with access issues can contact GDC Vault technical support.
+
+Gamasutra and GDC are sibling organizations under parent UBM Americas
+
+## Daily news, dev blogs, and stories from Game Developer straight to your inbox
+
+### Latest News
+More Newschevron_right
+
+Business
+
+Steam tightens rules around third-party events, eliminates Next Fest replacementsSteam tightens rules around third-party events, eliminates Next Fest replacements
+
+byImran Khan
+
+Dec 22, 2026
+
+2 Min Read
+
+More News
+
+Keep up with the latest News, Interviews, and Talk Coverage from GDC Festival of Gaming right here on Game Developer
+
+READ ON
+
+podcasts
+Latest Podcasts
+
+GDC Side Quest - What Wordle and Connections Taught the New York Times about making Crossplay
+Dec 24, 2026
+
+End-of-year reflections on 2026, ft. Mark DeLoura
+Dec 11, 2026
+
+Is Control Resonant's protagonist a 'sad wet man?' ft. Mikael Kasurinen
+Nov 20, 2026
+
+Development secrets of Dressmaker, ft. Ruan Rothmann & Sara Laubscher
+Nov 13, 2026
+
+A second 2026 State of the Game Industry survey? It can happen! ft. Beth Elderkin & Imran Khan
+Nov 12, 2026
+
+See allchevron_right
+
+### Game Developer Collective
+Morechevron_right
+
+Business
+
+Games that sell DLC and in-app purchases appear to benefit most from subscription servicesGames that sell DLC and in-app purchases appear to benefit most from subscription services
+
+byBryant Francis
+
+Jan 27, 2026
+
+3 Min Read
+
+Business
+
+Devs are more worried than ever that generative AI will lower the quality of gamesDevs are more worried than ever that generative AI will lower the quality of games
+
+byBryant Francis
+
+Sep 16, 2025
+
+4 Min Read
+
+More
+
+### Game Design & Marketing Highlights
+See Morechevron_right
+
+Mobilepodcasts
+
+GDC Side Quest - What Wordle and Connections Taught the New York Times about making CrossplayGDC Side Quest - What Wordle and Connections Taught the New York Times about making Crossplay
+
+Business
+
+Steam tightens rules around third-party events, eliminates Next Fest replacementsSteam tightens rules around third-party events, eliminates Next Fest replacements
+
+See More
