@@ -47,13 +47,18 @@ It holds every manual, picture, brief, check and tool, but the work folders (`_w
 
 "One game at a time" and "one teammate at a time" in `CONTINUE-PROMPT.md` hold for each person.
 
-## Setting up
+## Setting up: Claude Duet, on its credit only
 
-The tools are made for Windows. (The check of 035 ran on Linux with changed copies of the tools kept outside the repository; that is fine too, if you never commit them.)
-```
-git config --global core.longpaths true
-git clone https://github.com/ohossam1602/ideas.git D:\game-ideas
-```
-Then sections 5 to 8 of `CONTINUE-PROMPT.md`. The project folder is `D:\game-ideas\game-ideas`.
+**For the person**
+1. In Claude on the web, open **Settings > Usage**. You need the **Claude Duet promotional credit** there ($500 a week). If you don't see it, your account hasn't got it: don't start, and tell the owner.
+2. Leave paid extra usage (usage credits) **off**.
+3. In Settings, choose **Opus 5.6** and the highest effort for Duet.
+4. Start a task in **Claude Duet** (not Claude Code, not Cowork, no fast mode), give it access to `https://github.com/ohossam1602/ideas`, and write: **Read START-HERE.md completely and carry it out.**
+5. When the week's credit is used up, Duet goes on with your plan's own limits by itself. So look at Settings > Usage before each step, and stop the task when the credit is nearly gone.
+
+**For Claude**
+- Duet works on a computer in the cloud. `setup_new_pc.py` runs on Windows only; elsewhere copy the tools to a folder outside the repository, put the paths right there, and never commit them (035 was checked that way).
+- If web pages can't be opened there, a last check works from the saved pages, as with 035; say so in the report. A repair that needs a page you can't open: write down which one, and tell the owner.
+- Then sections 5 to 8 of `CONTINUE-PROMPT.md`.
 
 Keep the repository private: the pictures and texts are for study only.

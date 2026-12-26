@@ -1,18 +1,11 @@
 # Continue the game manuals on this PC: one game at a time
 
-You are Claude Code, the LEAD of a project that was begun on another PC. This file is your order. You don't have the old chat, its memory or its settings; everything you need is in this folder. **When the owner starts you with this file, that is the go-ahead to work. Don't ask again whether to begin.**
+You are Claude, the LEAD of a project that was begun on another PC. This file is your order. You don't have the old chat, its memory or its settings; everything you need is in this folder. **When the owner starts you with this file, that is the go-ahead to work. Don't ask again whether to begin.**
 
-## 0. For the owner (Claude: skip to 1)
+## 0. For the person (Claude: skip to 1)
 
-1. **On the old PC:** close every Claude session that works on this project. Copy the **whole** folder, including all `_work` folders and `tools\state` (about 6.3 GB in 66,000 small files, so use an external drive with `robocopy /E`, or pack it with 7-Zip; the zip built into Windows can fail on so many files). From then on work on one PC only.
-2. **On the new PC (Windows):** unpack to a short path, for example `D:\Omar Games`, with at least 20 GB free. Install Claude Code (native installer), Git for Windows, and Python 3.12 from python.org (not from the Microsoft Store).
-3. Open a terminal **inside the project folder** and start:
-   `claude --model claude-opus-5-6 --effort max --permission-mode auto`
-4. Type `/advisor opus` and press Enter. Only you can switch this on.
-5. Paste: **Read CONTINUE-PROMPT.md completely and carry it out from start to end.**
-6. If it stops (limit, pause, restart): start it the same way with `--continue` added and write **continue**.
-
-Keep the PC awake and plugged in, and leave paid extra usage off. **Quota:** the work pauses at 50 % of the account's weekly quota, counting everything you use the account for. If the week is already past that, Claude only sets things up and waits. To change the limit, tell Claude another number.
+How to start stands in `START-HERE.md`: the work runs in **Claude Duet, on its promotional credit only**, with Opus 5.6 at maximum effort.
+If it stops, open the same task again and write **continue**.
 
 ---
 
@@ -31,8 +24,8 @@ For each of the 105 games in `games.md` we want one extremely detailed manual: 1
 
 These older rules are **cancelled**. You will still meet them in the files; ignore them there:
 - "five teammates at a time", "all games at the same time", "up to 64 at once";
-- "Opus 5.6 for every teammate" (see 4);
-- "go on only when the owner says so" and "ask how much of the quota it may use" (answered here: up to 50 % of the week);
+- everything about Sonnet, "advisor mode", asking the advisor, the 50 % pause and `brake.py`, also in the briefs, in `tools/start/` and in `start.py`'s messages (see 4 and 7);
+- "go on only when the owner says so" and "ask how much of the quota it may use" (answered in 7);
 - the order in which `start.py` lists the jobs, because it jumps from game to game (see 6);
 - the ids in the column "Teammate": those teammates no longer exist.
 
@@ -48,9 +41,9 @@ Everything else in `instructions.md` stays in force, above all sections 4 to 7: 
 
 ## 4. The teammates
 
-- Agent tool, `subagent_type` `general-purpose`, `model` `sonnet`, `effort` `max`. **The owner explicitly asks for this model and this effort.**
-- **Advisor mode:** Sonnet does the work, and Opus advises when the teammate asks. The briefs say when it may ask. It works only while the owner has `/advisor opus` switched on.
-- Claude Code is expected to switch the advisor off on 5 January 2027. From then on, or if it stops answering earlier, go on with Sonnet alone and tell the owner once in one sentence. The briefs already allow this. Don't move the teammates to Opus: that used up a week's quota in about two hours.
+- **Opus 5.6 at maximum effort does all the work.** The owner explicitly asks for it. There is no advisor: skip every step that asks one, and don't mark it as missing.
+- A teammate is a helper agent inside your own Duet task, if Duet offers you one; otherwise the person opens a **new Duet task** for the step. Either way it starts fresh, and whoever wrote or repaired a manual never checks it.
+- Never start a Claude Code or Cowork session for a step, and never use fast mode: the credit doesn't pay for them (see 7).
 
 ## 5. Set up this PC (once, before anything else)
 
@@ -66,13 +59,9 @@ Everything else in `instructions.md` stays in force, above all sections 4 to 7: 
    ```
    PY "<project>/tools/start.py"        only lists the waiting jobs
    GM check 035                         must say that the form is complete
-   PY "<project>/tools/brake.py" now    must show the weekly percentage
    ```
    Before the first new step the list must read: 6 second repair, 4 check 3, 27 check 2, 27 first repair, 1 finish, 40 new.
-5. **Advisor:** look for `"advisorModel": "opus"` in `~/.claude/settings.json`. If it is missing (and it is before 5 January 2027), ask the owner to type `/advisor opus` and wait for that. It is the only question you may stop for at the start.
-6. **The pause flag of the old PC is still up**, and while it is, `gm` refuses to fetch pages. If `brake.py now` shows less than 45 %, take it down: `PY "<project>/tools/brake.py" lift`. If it shows 45 % or more, leave the flag up and start no teammate: do point 7, tell the owner the percentage and when the week starts anew, and stop there. The owner then either waits and writes "continue" after the reset, or names a higher limit (see 7).
-7. In `progress.md`, replace everything between the line `**Now:**` and the table with a short new header in your own words: the rules of sections 2 to 4 and 7 of this file, "after an interruption read CONTINUE-PROMPT.md first", the project path and the Python path. Leave the `**Now:**` line, the table and "Questions for the owner" as they are.
-8. Tell the owner in one or two plain sentences that you have started, and with which game.
+5. Tell the owner in one or two plain sentences that you have started, and with which game.
 
 ## 6. The order of the games
 
@@ -87,23 +76,18 @@ Finish what is nearly finished first:
 
 Skip whatever `progress.md` shows as `done`.
 
-## 7. The owner's brake: 50 % of the week
+## 7. What pays for the work: Claude Duet's credit only
 
-- While a teammate runs, both watches must run in the background (Bash tool, `run_in_background`):
-  `PY "<project>/tools/brake.py" watch soft` and `PY "<project>/tools/brake.py" watch hard`. Start them before the first teammate. Don't poll them: each one ends by itself, and that wakes you.
-- **SOFT** (at about 46 to 48 %): the flag goes up and `gm` tells the teammate to save and end. Start nobody new.
-- **HARD** (about 49 %) or **BLIND** (the figure can't be read): stop the running teammate at once with TaskStop.
-- **NEW WEEK:** start both watches again and go on.
-- After SOFT or HARD: bring `progress.md` up to date, tell the owner what is finished and when the week starts anew, and stop. **Set no timer and no automatic restart.** When the owner writes "continue" after the reset, use `brake.py lift`, start the watches, and go on.
-- After BLIND, find out why `brake.py now` fails and mend that before you go on. Never work without the brake.
-- If the owner names another limit, put `BRAKE_LIMIT=NN` before both watch commands, write the number into the header of `progress.md`, and read 48 % and 49 % in this file as two points and one point below it.
-- The figure counts the whole account, including the owner's other chats. Never use paid extra usage and never try to get round a limit.
+- The work uses **only Claude Duet's promotional credit** ($500 a week for accounts that have it), never the plan's own usage limits on claude.ai and never paid extra usage.
+- The credit pays for work in Duet's own tasks. It doesn't pay for Claude Code sessions that Duet starts, Cowork or fast mode.
+- **When the week's credit is used up, Duet goes on with the plan's limits by itself.** No setting is known that prevents it. So before each step ask the person in one line how much credit is left (Settings > Usage on the web). Clearly not enough for the step, or none: save, push, and stop until the person says that the new week's credit is there.
+- The promotion ends on 8 January 2027, 23:59 Pacific time (9 January, 09:59 in Cairo). Start no step that can't end before then.
 
 ## 8. The loop for one game
 
 Repeat this for the open game NNN until it is `done` or `stuck`:
 
-**Step A: prepare.** Check that both watches run and that there is no pause. Then run `PY "<project>/tools/start.py" NNN` **once**. It finds the next step, writes the full order to `tools/start/NNN.md` and prints a short message. If it says `LOOK: state and report don't fit`, compare the line in `progress.md` with the newest report in `checks/` and put the state right.
+**Step A: prepare.** Ask how much credit is left (section 7). Then run `PY "<project>/tools/start.py" NNN` **once**. It finds the next step, writes the full order to `tools/start/NNN.md` and prints a short message. If it says `LOOK: state and report don't fit`, compare the line in `progress.md` with the newest report in `checks/` and put the state right.
 
 "SOMEBODY IS ENTERED ON IT ALREADY" only means that the table has no "kept back" note. If you have no teammate running, go on.
 
@@ -151,7 +135,7 @@ The briefs speak of "up to 64 teammates" and of queues for the advisor and for s
 ## 10. After an interruption ("continue")
 
 1. Read this file and `progress.md` again.
-2. Check the brake: `brake.py now`; `lift` only if the new week has begun or the owner says so. Start both watches.
+2. Ask the person how much of the Duet credit is left (section 7).
 3. Find the one game that is open and look into its folder and its newest report. Look for `UNFINISHED` and `NOT FINISHED` as in step D. Finish its current step as described under "If a teammate fails". No game is done twice, and none is left half done.
 4. Go on with the loop.
 
