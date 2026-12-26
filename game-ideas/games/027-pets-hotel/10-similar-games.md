@@ -60,7 +60,7 @@ Games Incubator, 21 June 2024. You sell pets and the right cage, food, brush and
 
 ### 7. House Flipper: Pets DLC
 Frozen Way and Empyrean, 12 May 2022, an add-on for the renovation game.
-- **Better:** you own a pet that lives with you, the most helpful wish in Pets Hotel's reviews; 13 dog and cat breeds plus rabbits, turtles, parrots and guinea pigs; more than 800 new items; one of its 11 orders is to set up an animal hotel with a checklist (play area, water, food dispensers).
+- **Better:** you own a pet that lives with you, a wish of three Pets Hotel reviews, one of them with 69 helpful votes; 13 dog and cat breeds plus rabbits, turtles, parrots and guinea pigs; more than 800 new items; one of its 11 orders is to set up an animal hotel with a checklist (play area, water, food dispensers).
 - **Worse:** hardly any care or daily business; the animal is mostly company.
 - **Worth learning:** the checklist for a finished room. Pets Hotel shows only a red mark when a room is not accepted.
 
@@ -98,7 +98,7 @@ From the same maker, 2016. Cats, dogs, hamsters, chinchillas and rats; ponies, a
 Fil Games (App Store, read 2026-12-25; only the text of the page was read, so nothing is said here about the look).
 - **Better:** you create your own dogs, choose breed, age and character, and they live in the hotel for good; a daily dog show; a daily quiz with true facts about dogs; more than 80 dogs to collect. Highest star rating of the three phone games.
 - **Worse:** progress takes time and adverts double the rewards, one player could not close such an advert; new dogs come out of packs opened with gems. Paid random packs are **not for ours**; clean replacement: a dog arrives when the hotel has earned it, and you see beforehand which one.
-- **Worth learning:** the hotel's own dog greets you every morning, the wish of about ten Pets Hotel reviews. And knowledge as a reward: players praise that they learn real facts.
+- **Worth learning:** the hotel's own dog greets you every morning, the wish of three Pets Hotel reviews. And knowledge as a reward: players praise that they learn real facts.
 
 ---
 

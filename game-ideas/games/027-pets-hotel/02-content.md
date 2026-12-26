@@ -192,7 +192,7 @@ All six are shown in `images/014-six-weathers.jpg`. The tablet tells the weather
 ## 11. Screens and programs
 | Device | Programs |
 |---|---|
-| Tablet | builder, inventory, animals, shop, camera; music, weather, notes, messages, end of day |
+| Tablet | builder, inventory, animals, shop, camera; music, weather, an empty box under the day number (use not known), messages, end of day |
 | Reception computer | Booking |
 | Laptop | money, settings, statistics with opinions, homes and prices, people, adverts (meaning of the symbols: partly guess) |
 | Telephone or headset | bookings, specialists |
