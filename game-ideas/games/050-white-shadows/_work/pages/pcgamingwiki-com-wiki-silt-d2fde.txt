@@ -1,0 +1,199 @@
+ADDRESS: https://www.pcgamingwiki.com/wiki/Silt
+READ ON: 2026-12-25
+
+# Silt
+
+- Page
+- Discussion
+- Read
+- View source
+- View history
+
+# Silt
+
+From PCGamingWiki, the wiki about fixing PC games
+
+This page is a stub: it lacks content and/or basic article components. You can help to expand this page by adding an image or additional information.
+
+Silt
+
+| Developers
+| | Spiral Circus Games
+| Publishers
+| | Fireshine Games
+| Engines
+| | Unity
+| Release dates
+| Windows | June 1, 2022
+| Taxonomy
+| Monetization | One-time game purchase
+| Modes | Singleplayer
+| Perspectives | Side view
+| Genres | Adventure, Puzzle
+| Sports | Water sports
+
+| ## Contents; 1 Availability; 2 Game data; 2.1 Configuration file(s) location; 2.2 Save game data location; 2.3 Save game cloud syncing; 3 Video; 4 Input; 5 Audio; 5.1 Localizations; 6 VR support; 7 Other information; 7.1 API; 7.2 Middleware; 8 System requirements; 9 Notes; 10 References
+
+Silt is a singleplayer side view adventure and puzzle game.
+
+General information
+
+GOG.com Community Discussions
+
+GOG.com Support Page
+
+Steam Community Discussions
+
+## Availability
+| Source | DRM | Notes | Keys | OS
+| Epic Games Store | | | |
+| GamersGate | | | |
+| GOG.com | | | |
+| Green Man Gaming | | | |
+| Humble Store | | | |
+| Steam | | | |
+
+## Game data
+
+### Configuration file(s) location
+| System | Location
+| Windows |
+| Steam Play (Linux) | <SteamLibrary-folder>/steamapps/compatdata/1325890/pfx/[Note 1]
+
+### Save game data location
+| System | Location
+| Windows |
+| Steam | %USERPROFILE%\AppData\LocalLow\Spiral Circus\Silt\STEAMUSER<user-id>\Saved Games
+| Steam Play (Linux) | <SteamLibrary-folder>/steamapps/compatdata/1325890/pfx/[Note 1]
+
+### Save game cloud syncing
+| System | Native | Notes
+| Epic Games Launcher | |
+| GOG Galaxy | |
+| Steam Cloud | |
+
+## Video
+| Graphics feature | State | Notes
+| Widescreen resolution | | Cutscenes are slightly letterboxed.
+| Multi-monitor | |
+| Ultra-widescreen | | Hor+ gameplay and cutscenes. Cutscenes are slightly letterboxed.
+| 4K Ultra HD | |
+| Field of view (FOV) | |
+| Windowed | |
+| Borderless fullscreen windowed | |
+| Anisotropic filtering (AF) | |
+| Anti-aliasing (AA) | |
+| Vertical sync (Vsync) | |
+| 60 FPS and 120+ FPS | |
+| High dynamic range display (HDR) | |
+| Color blind mode | | See the glossary page for potential alternatives.
+
+The game engine may allow for manual configuration of the game via its variables. See the Unity page for more details.
+
+## Input
+| Keyboard and mouse | State | Notes
+| Remapping | |
+| Mouse sensitivity | |
+| Mouse acceleration | |
+| Mouse input in menus | |
+| Keyboard and mouse prompts | |
+| Mouse Y-axis inversion | |
+| Controller | |
+| Controller support | |
+| Full controller support | |
+| Controller remapping | |
+| Controller sensitivity | |
+| Controller Y-axis inversion | |
+| Controller types | |
+| XInput-compatible controllers | |
+| Xbox button prompts | |
+| Impulse Trigger support | |
+| DirectInput-compatible controllers | |
+| Directinput button prompts | |
+| PlayStation controllers | |
+| PlayStation button prompts | |
+| Motion sensors support | |
+| Light bar support | |
+| Adaptive trigger support | |
+| DualSense haptic feedback support | |
+| Connection modes |
+| Nintendo controllers | |
+| Nintendo button prompts | |
+| Face button layout support | |
+| Motion sensors support | |
+| Connection modes |
+| Other controller(s) | |
+| Peripheral devices support | |
+| Additional button prompts | |
+| Additional information | |
+| Controller hotplugging | |
+| Input prompt override | |
+| Haptic feedback | |
+| Simultaneous controller+KB/M | |
+
+## Audio
+| Audio feature | State | Notes
+| Separate volume controls | |
+| Surround sound | |
+| Subtitles | |
+| Closed captions | |
+| Mute on focus lost | |
+| Royalty free audio | |
+
+### Localizations
+| Language | UI | Audio | Sub | Notes
+| English | | | |
+| Traditional Chinese | | | |
+| French | | | |
+| German | | | |
+| Spanish | | | |
+
+## VR support
+| 3D modes | State | Notes
+| Native 3D | | Dual-View Rendering Use Geo-11 fix in 3D Fix Manager for SBS, TAB, Interleaved and Anaglyph. Or Geo-11 fix with 3D Game Bridge GUI for Eye-Tracked Lightfield displays.
+| Nvidia 3D Vision | | Dual-View Rendering Use Geo-11 fix for Frame Sequential or Row Interleaved.
+
+## Other information
+
+### API
+| Executable | 32-bit | 64-bit | Notes
+| Windows | | |
+
+### Middleware
+
+No middleware information; you can edit this page to add it.
+
+## System requirements
+| Windows
+| | Minimum | Recommended
+| Operating system (OS) | 10 |
+| Processor (CPU) | Intel Core i5-8300H 2.3 GHz | Intel Core i5-9300H 2.4 GHz
+| System memory (RAM) | 8 GB |
+| Storage drive (HDD/SSD) | |
+| Video card (GPU) | Nvidia GeForce GTX 1050 4 GB of VRAM | Nvidia GeForce GTX 1650
+
+A 64-bit operating system is required.
+
+A 64-bit operating system is required.
+
+## Notes
+- ↑ 1.0 1.1 Notes regarding Steam Play (Linux) data:
+- File/folder structure within this directory reflects the path(s) listed for Windows and/or Steam game data.
+- Games with Steam Cloud support may also store data in ~/.steam/steam/userdata/<user-id>/1325890/.
+- Use Wine's registry editor to access any Windows registry paths.
+- The app ID (1325890) may differ in some cases.
+- Treat backslashes as forward slashes.
+- See the glossary page for details on Windows data paths.
+
+## References
+
+Categories:
+- Stubs
+- Windows
+- One-time game purchase
+- Singleplayer
+- Side view
+- Adventure
+- Puzzle
+- Water sports
+- Games

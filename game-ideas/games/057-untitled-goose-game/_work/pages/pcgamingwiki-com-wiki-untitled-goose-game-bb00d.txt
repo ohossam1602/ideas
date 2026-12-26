@@ -1,0 +1,241 @@
+ADDRESS: https://www.pcgamingwiki.com/wiki/Untitled_Goose_Game
+READ ON: 2026-12-25
+
+# Untitled Goose Game
+
+- Page
+- Discussion
+- Read
+- View source
+- View history
+
+# Untitled Goose Game
+
+From PCGamingWiki, the wiki about fixing PC games
+
+Untitled Goose Game
+
+| Developers
+| | House House
+| Publishers
+| | Panic
+| Engines
+| | Unity 2018[Note 1]
+| Release dates
+| Windows | September 20, 2019
+| macOS (OS X) | September 20, 2019
+| Reception
+| Metacritic | 79
+| OpenCritic | 80
+| IGDB | 82
+| Taxonomy
+| Monetization | One-time game purchase
+| Microtransactions | None
+| Modes | Singleplayer
+| Pacing | Real-time
+| Perspectives | Bird's-eye view
+| Controls | Direct control
+| Genres | Puzzle, Stealth
+| Art styles | Stylized
+| Themes | Comedy, Europe
+
+| ## Contents; 1 Availability; 2 Game data; 2.1 Configuration file(s) location; 2.2 Save game data location; 2.3 Save game cloud syncing; 3 Video; 4 Input; 5 Audio; 5.1 Localizations; 6 Network; 6.1 Multiplayer types; 7 Other information; 7.1 API; 7.2 Middleware; 8 System requirements; 9 Notes; 10 References
+
+Untitled Goose Game is a singleplayer bird's-eye view puzzle and stealth game.
+
+General information
+
+Steam Community Discussions
+
+## Availability
+| Source | DRM | Notes | Keys | OS
+| Epic Games Store | | DRM-free when launched directly from executable. | |
+| itch.io | | | |
+| Steam | | DRM-free when launched directly from its executable. | |
+
+## Game data
+
+### Configuration file(s) location
+| System | Location
+| Windows | HKEY_CURRENT_USER\Software\House House\Untitled Goose Game\ %USERPROFILE%\AppData\LocalLow\House House\Untitled Goose Game\ControlBinding_*.xml
+| macOS (OS X) | $HOME/Library/Application Support/House House/Untitled Goose Game/ $HOME/Library/Application Support/se.househou.untitled-goose-game/ $HOME/Library/Preferences/se.househou.untitled-goose-game.plist
+| Steam Play (Linux) | <SteamLibrary-folder>/steamapps/compatdata/837470/pfx/[Note 2]
+
+### Save game data location
+| System | Location
+| Windows | %USERPROFILE%\AppData\LocalLow\House House\Untitled Goose Game\savegame0.save %USERPROFILE%\AppData\LocalLow\House House\Untitled Goose Game\savegame1.save %USERPROFILE%\AppData\LocalLow\House House\Untitled Goose Game\savegame2.save
+| macOS (OS X) | $HOME/Library/Application Support/House House/Untitled Goose Game/ $HOME/Library/Application Support/se.househou.untitled-goose-game/
+| Steam Play (Linux) | <SteamLibrary-folder>/steamapps/compatdata/837470/pfx/[Note 2]
+
+### Save game cloud syncing
+| System | Native | Notes
+| Epic Games Launcher | |
+| Steam Cloud | | 1.86 GiB available.
+
+## Video
+
+Video Settings
+| Graphics feature | State | WSGF | Notes
+| Widescreen resolution | | |
+| Multi-monitor | | |
+| Ultra-widescreen | | | Hor+ scaling.
+| 4K Ultra HD | | |
+| Field of view (FOV) | |
+| Windowed | |
+| Borderless fullscreen windowed | | Enable windowed mode and use the -popupwindow parameter (or see the glossary page).
+| Anisotropic filtering (AF) | | There are no in-game textures, thus no need to use any type of texture filtering.
+| Anti-aliasing (AA) | | Can be disabled by setting graphics quality preset to Fastest
+| Vertical sync (Vsync) | | See the glossary page for potential workarounds.
+| 60 FPS and 120+ FPS | | FPS capped at display refresh rate.
+| High dynamic range display (HDR) | | See the glossary page for potential alternatives.
+| Color blind mode | | See the glossary page for potential alternatives.
+
+The game engine may allow for manual configuration of the game via its variables. See the Unity page for more details.
+
+## Input
+
+Mouse and Keyboard Settings
+
+Controller Settings
+| Keyboard and mouse | State | Notes
+| Remapping | |
+| Mouse sensitivity | |
+| Mouse acceleration | |
+| Mouse input in menus | |
+| Keyboard and mouse prompts | |
+| Mouse Y-axis inversion | |
+| Controller | |
+| Controller support | |
+| Full controller support | |
+| Controller remapping | |
+| Controller sensitivity | |
+| Controller Y-axis inversion | |
+| Controller types | |
+| XInput-compatible controllers | |
+| Xbox button prompts | |
+| Impulse Trigger support | |
+| DirectInput-compatible controllers | |
+| Directinput button prompts | |
+| PlayStation controllers | |
+| PlayStation button prompts | |
+| Motion sensors support | |
+| Light bar support | | Static blue
+| Adaptive trigger support | |
+| DualSense haptic feedback support | |
+| Connection modes |
+| Nintendo controllers | |
+| Nintendo button prompts | |
+| Face button layout support | |
+| Motion sensors support | |
+| Connection modes |
+| Other controller(s) | |
+| Peripheral devices support | |
+| Additional button prompts | |
+| Additional information | |
+| Controller hotplugging | |
+| Input prompt override | |
+| Haptic feedback | |
+| Simultaneous controller+KB/M | |
+
+## Audio
+| Audio feature | State | Notes
+| Separate volume controls | |
+| Surround sound | |
+| Subtitles | |
+| Closed captions | |
+| Mute on focus lost | |
+| Royalty free audio | |
+
+### Localizations
+| Language | UI | Audio | Sub | Notes
+| English | | | |
+| Arabic | | | | Fan translation, download.
+| Simplified Chinese | | | |
+| French | | | |
+| German | | | |
+| Italian | | | |
+| Japanese | | | |
+| Korean | | | |
+| Polish | | | |
+| Brazilian Portuguese | | | |
+| Russian | | | |
+| Spanish | | | |
+
+## Network
+
+### Multiplayer types
+| Type | Native | Players | Notes
+| Local play | | 2 | Co-op
+| LAN play | |
+| Online play | | See the Local play glossary page for potential workarounds.
+
+## Other information
+
+### API
+| Technical specs | Supported | Notes
+| Direct3D | 11 |
+| Executable | 32-bit | 64-bit | Notes
+| Windows | | |
+| macOS (OS X) | | |
+
+### Middleware
+| | Middleware | Notes
+| Audio | FMOD |
+
+## System requirements
+| Windows | macOS (OS X)
+| Windows
+| | Minimum
+| Operating system (OS) | 7 SP1
+| Processor (CPU) | Intel Core i5-6600 AMD Ryzen 3 1300
+| System memory (RAM) | 8 GB
+| Storage drive (HDD/SSD) | 830 MB
+| Video card (GPU) | DirectX 10 compatible Shader model 4 support
+
+A 64-bit operating system is required.
+| macOS (OS X)
+| | Minimum
+| Operating system (OS) | 10.12
+| Processor (CPU) | Intel Core i5 2.0 GHz
+| System memory (RAM) | 8 GB
+| Storage drive (HDD/SSD) | 833 MB
+
+A 64-bit operating system is required.
+
+## Notes
+- ↑ Unity engine build: 2018.4.1f1
+- ↑ 2.0 2.1 Notes regarding Steam Play (Linux) data:
+- File/folder structure within this directory reflects the path(s) listed for Windows and/or Steam game data.
+- Games with Steam Cloud support may also store data in ~/.steam/steam/userdata/<user-id>/837470/.
+- Use Wine's registry editor to access any Windows registry paths.
+- The app ID (837470) may differ in some cases.
+- Treat backslashes as forward slashes.
+- See the glossary page for details on Windows data paths.
+
+## References
+- ↑ Verified by User:Jwillikers on 2025-10-21
+
+Confirmed that Untitled.exe can be launched directly from the game folder without the Steam client running or launching.
+- ↑ Verified by User:Unavailable on 2019-09-19
+
+Tested with custom resolution 1920x800
+- ↑ 3.0 3.1 3.2 3.3 3.4 3.5 Verified by User:Unavailable on 2019-09-19
+
+Tested with Xbox One controller
+
+Categories:
+- Windows
+- OS X
+- One-time game purchase
+- No microtransactions
+- Singleplayer
+- Real-time
+- Bird's-eye view
+- Direct control
+- Puzzle
+- Stealth
+- Stylized
+- Comedy
+- Europe
+- Games
+- Local multiplayer games

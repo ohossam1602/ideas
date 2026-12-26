@@ -1,0 +1,157 @@
+ADDRESS: https://www.pcgamingwiki.com/wiki/Granny
+READ ON: 2026-12-25
+
+# Granny
+
+- Page
+- Discussion
+- Read
+- View source
+- View history
+
+# Granny
+
+From PCGamingWiki, the wiki about fixing PC games
+
+This page is a stub: it lacks content and/or basic article components. You can help to expand this page by adding an image or additional information.
+
+AI usage disclosure: This product incorporates moderate generative artificial intelligence.
+
+Granny
+
+| Developers
+| | DVloper
+| Engines
+| | Unity
+| Release dates
+| Windows | November 20, 2018
+| AI usage
+| REAL | AI Level: 3 (Moderate AI)
+| Taxonomy
+| Modes | Singleplayer
+| Series | Granny
+
+| Granny
+| Granny | 2018
+| Granny: Chapter Two | 2019
+| Granny 3 | 2021
+| Granny Remake | 2023
+| Granny: Escape Together | 2024
+| ## Contents; 1 Availability; 2 Game data; 2.1 Configuration file(s) location; 2.2 Save game data location; 2.3 Save game cloud syncing; 3 Video; 4 Input; 5 Audio; 5.1 Localizations; 6 Other information; 6.1 AI usage; 6.2 API; 7 System requirements; 8 Notes; 9 References
+
+Granny is a singleplayer game in the Granny series.
+
+General information
+
+Steam Community Discussions
+
+## Availability
+| Source | DRM | Notes | Keys | OS
+| Steam | | | |
+
+All versions require Steam DRM.
+
+## Game data
+
+### Configuration file(s) location
+| System | Location
+| Windows |
+| Steam Play (Linux) | <SteamLibrary-folder>/steamapps/compatdata/962400/pfx/[Note 1]
+
+### Save game data location
+| System | Location
+| Windows |
+| Steam Play (Linux) | <SteamLibrary-folder>/steamapps/compatdata/962400/pfx/[Note 1]
+
+### Save game cloud syncing
+| System | Native | Notes
+| Steam Cloud | |
+
+## Video
+| Graphics feature | State | Notes
+| Widescreen resolution | |
+| Multi-monitor | |
+| Ultra-widescreen | |
+| 4K Ultra HD | |
+| Field of view (FOV) | | No option to change it
+| Windowed | | See the glossary page for potential workarounds.
+| Borderless fullscreen windowed | | No option to change it
+| Anisotropic filtering (AF) | |
+| Anti-aliasing (AA) | | See the glossary page for potential workarounds.
+| High-fidelity upscaling | | See the glossary page for potential workarounds.
+| Vertical sync (Vsync) | | Use SpecialK
+| 60 FPS and 120+ FPS | |
+| High dynamic range display (HDR) | | See the glossary page for potential alternatives.
+| Ray tracing (RT) | |
+| Color blind mode | | See the glossary page for potential alternatives.
+
+The game engine may allow for manual configuration of the game via its variables. See the Unity page for more details.
+
+## Input
+| Keyboard and mouse | State | Notes
+| Remapping | | See the glossary page for potential workarounds.
+| Mouse sensitivity | |
+| Mouse acceleration | |
+| Mouse input in menus | |
+| Keyboard and mouse prompts | |
+| Mouse Y-axis inversion | |
+| Controller | |
+| Controller support | |
+
+## Audio
+| Audio feature | State | Notes
+| Separate volume controls | |
+| Surround sound | |
+| Subtitles | |
+| Closed captions | |
+| Mute on focus lost | | Use SpecialK
+| Royalty free audio | |
+
+### Localizations
+| Language | UI | Audio | Sub | Notes
+| English | | | |
+
+## Other information
+
+### AI usage
+| Rating | Explanation
+| | AI generation of building block components (even if edited or traced). If any AI generation reaches the final product, it is at least this level. AI generation likely does not change the overall content or meaning of the work and can include tasks such as cleaning up small components of background with AI generative fill or AI enhancement of voice.
+| Implementation |
+| 3D graphics | Certain 3D objects were createdd with Meshy.ai.
+
+### API
+| Technical specs | Supported | Notes
+| Direct3D | 11 |
+| Executable | 32-bit | 64-bit | Notes
+| Windows | | |
+
+## System requirements
+| Windows
+| | Minimum
+| Operating system (OS) | 7, 8, 10
+| Processor (CPU) | Intel Core i5-750
+| System memory (RAM) | 4 GB
+| Storage drive (HDD/SSD) | 1 GB
+| Video card (GPU) | ATI Radeon HD 5770 1 GB of VRAM DirectX 11 compatible
+
+A 64-bit operating system is required.
+
+## Notes
+- ↑ 1.0 1.1 Notes regarding Steam Play (Linux) data:
+- File/folder structure within this directory reflects the path(s) listed for Windows and/or Steam game data.
+- Use Wine's registry editor to access any Windows registry paths.
+- The app ID (962400) may differ in some cases.
+- Treat backslashes as forward slashes.
+- See the glossary page for details on Windows data paths.
+
+## References
+- ↑ Granny on Steam - last accessed on 2026-10-13
+
+"The latest Halloween update includes 3D objects that are AI generated using Meshy.ai."
+
+Categories:
+- Stubs
+- Windows
+- REAL AI Level 3 games
+- Singleplayer
+- Games

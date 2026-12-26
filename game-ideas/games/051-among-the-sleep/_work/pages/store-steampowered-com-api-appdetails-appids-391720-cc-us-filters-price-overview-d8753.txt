@@ -1,0 +1,18 @@
+ADDRESS: https://store.steampowered.com/api/appdetails?appids=391720&cc=us&filters=price_overview
+READ ON: 2026-12-25
+
+{
+ "391720": {
+  "success": true,
+  "data": {
+   "price_overview": {
+    "currency": "USD",
+    "initial": 1999,
+    "final": 199,
+    "discount_percent": 90,
+    "initial_formatted": "$19.99",
+    "final_formatted": "$1.99"
+   }
+  }
+ }
+}

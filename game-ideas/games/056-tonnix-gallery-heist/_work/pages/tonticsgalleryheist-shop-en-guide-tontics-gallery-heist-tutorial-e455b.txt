@@ -1,0 +1,113 @@
+ADDRESS: https://www.tonticsgalleryheist.shop/en/guide/tontics-gallery-heist-tutorial
+READ ON: 2026-12-25
+
+# Tontics Gallery Heist Tutorial: How to Play, Win, and Rank Up — Tontics: Gallery Heist Wiki
+
+# Tontics Gallery Heist Tutorial: How to Play, Win, and Rank Up
+
+Updated: December 18, 2026
+
+Master the Tontics Gallery Heist tutorial with step-by-step tips for thieves and guards, tool locations, and stealth strategies to win every round.
+
+## Why a Solid Tontics Gallery Heist Tutorial Matters
+
+If you have ever joined a lobby of Tontics: Gallery Heist and wandered the museum aimlessly for ninety seconds, you already know why a proper Tontics Gallery Heist tutorial is worth your time. This fast-paced social stealth party game drops two to eight players into a busy gallery filled with one hundred AI visitors, and the difference between a smooth getaway and a panicked arrest often comes down to preparation. A solid Tontics Gallery Heist tutorial helps you understand the five-step swap, the guard patrol rules, and the communication habits that keep your crew out of the dungeon. Whether you are hosting your first private match or trying to sharpen your forgery speed, the right Tontics Gallery Heist tutorial turns chaotic rounds into coordinated wins.
+
+The core appeal of the game is simple: thieves hide in plain sight among dozens of identical guests, while security hunts for the one person who does not belong. That premise sounds straightforward, but the execution demands patience, timing, and a willingness to play the part of a normal museum-goer. Without a plan, teams quickly waste time searching the same corridors, cutting canvases without tape, or whispering plans that guards can hear through the walls. A structured Tontics Gallery Heist tutorial gives every player a clear job from the moment the doors open.
+
+## Tontics Gallery Heist How to Play: The Core Loop
+
+Every round of the game follows a predictable rhythm that both teams need to understand before they split up. You are not just running around a museum; you are executing a multi-stage operation against a timer while an opposing team tries to read your tells. The following table breaks down the three main roles and what each side is trying to accomplish.
+| Team | Primary Goal | Key Advantage | Main Failure Risk
+| Thieves | Steal target paintings, hang forgeries, and deliver canvases to the getaway van | Blending into one hundred identical NPC visitors and using bathroom stalls for cover | Running, jumping, or acting strange in view of guards, missing tools, or loud proximity chat
+| Security | Identify real players, arrest thieves, and protect paintings until the timer ends | Long-range guard radio, locked security doors, and shoulder-carry arrests | Using a wrong arrest on an innocent NPC triggers gallery-wide panic
+| Ghosts | Track guard routes and keep talking after elimination or mid-round rejoin | Unrestricted camera view and continued team voice comms | Cannot physically interact with tools, paintings, or cell doors
+
+A typical Tontics Gallery Heist how-to-play breakdown splits the match into five clear phases: blend in and scout, gather tools, photograph and paint, cut and swap, then roll and escape. New crews frequently lose time because everyone searches the same hallway or tries to cut a canvas before someone finishes painting the fake. Assigning roles early prevents that wasted effort.
+
+Roles are dealt at random before each round, so one match might put you in a tourist disguise hunting for tools while the next hands you a security badge and a radio. That randomness is part of the fun, but it also means you need to be ready to switch between mindsets. If you are serious about improving, treat every round as a learning opportunity and review what worked and what got your team caught.
+
+## Tontics Gallery Heist Step by Step Guide for Thieves
+
+The thief side is the most involved role in the game, and a reliable Tontics Gallery Heist step by step guide keeps the whole crew moving in the right order. Before you spawn, pick an NPC visitor appearance such as Tony, Rosie, Gus, Nora, or Bert, then match the normal walking pace of the AI guests around you. Your goal is to blend seamlessly into the crowd while you locate the five tools you need for a clean swap.
+
+The five core tools are the Camera, Paint Supplies, Utility Knife, Tape, and Canvas Roll. You can also pick up keypad sticky notes and, if you are bold, a guard keycard to unlock restricted rooms. The table below outlines the standard sequence for a thief crew.
+| Step | Action | Tips
+| 1 | Blend in and scout target paintings | Walk at normal NPC speed, pause on benches, and inspect walls without staring at guards
+| 2 | Gather all five heist tools | Split up and sweep drawers, the Director Room, and security offices
+| 3 | Snap a reference photo and hide to paint | Frame the target with the camera, then slip into a bathroom stall
+| 4 | Cut the original and tape the forgery | Trace the frame border cleanly with the utility knife, then apply tape
+| 5 | Roll the canvas and reach the getaway van | Escort the carrier out while a teammate holds CHARGE ready
+
+When painting your forgery, focus on large color regions first. Use the thick brush to block in the background and the main silhouette, since those broad strokes push your Likeness percentage up faster than fine details. Watch the threshold mark on your screen and click FINISH the moment your bar clears the required line. Lingering in the stall only increases the chance a guard wanders past and notices the door is occupied.
+
+The cutting mechanic is where many crews stumble, according to community reports and player experience. Trace the red inner frame outline steadily until it turns green, then apply tape immediately. If you start cutting without tape ready, you leave an empty frame on the wall that instantly alerts patrolling guards. Communicate clearly with your team so the person holding the forgery and the person holding the tape are both in position before you make the cut.
+
+Proximity voice chat is one of the most important tools on the thief side, but it is also a trap. Anyone nearby can hear you, including guards on the other team. Whisper brief callouts or step outside earshot before discussing your swap. A good Tontics Gallery Heist tutorial always emphasizes communication discipline, because a guard standing on the other side of a bathroom wall can hear you asking for tape just as clearly as your teammates can.
+
+## Tontics Gallery Heist Getting Started Guide: Playing Security
+
+Playing guard feels simpler on the surface, but a strong Tontics Gallery Heist getting started guide will tell you that the role rewards patience and observation above all else. Security teams have only three arrests per round, and using one on an innocent visitor triggers a gallery-wide panic that gives thieves the chaos they were hoping for. That penalty makes every grab count.
+
+Before you make an arrest, shadow the suspect for at least five seconds. Watch for the classic human tells: sudden stops, sprinting, camera shutter clicks, strange diagonal movement, or whispered proximity chat. NPCs never jump over benches, never sprint diagonally down stairs, and never stare directly at a guard while backing away. If a visitor does something unnatural, you have a strong reason to intervene.
+| Guard Rule | What It Means | Why It Matters
+| Confirm human tells first | Watch movement and voice before grabbing | Prevents wasting one of three arrests on a normal NPC
+| Never trigger crowd panic | Grabbing an innocent visitor causes chaos | Panic unlocks free movement for thieves and ruins your defensive position
+| Split floors on radio | One guard anchors atrium, restrooms, and cell; another sweeps upstairs | Keeps eyes on key areas and coordinates across the gallery
+
+The guard radio is your most reliable communication tool. Coordinate with your partner so one of you covers the main floor and the other patrols the Renaissance halls upstairs. If you hear a crash, a whisper, or a suspicious sound on the radio, converge on that wing together rather than splitting up to chase shadows.
+
+When you do arrest a thief, carry them straight to the dungeon cell. Teammates of the captured player can hit the CHARGE tackle to knock you back and drop their friend, so be ready for a rescue attempt. You can also defend the cell by staying near it, but be careful not to leave your patrol route unattended. A good Tontics Gallery Heist tutorial reminds guards that protecting the paintings and managing your three arrests often matters more than chasing down every suspicious visitor.
+
+## Advanced Tips, Troubleshooting, and Common Mistakes
+
+Once you have the basics down, the finer details start to separate winning crews from frustrated ones. One major pitfall is treating the gallery like a sprint race. NPCs walk at a steady, predictable pace, and running or jumping immediately separates you from the crowd in the open. Walk smoothly, use benches and statues to break line of sight, and save your speed for the final dash to the getaway van.
+
+The table below covers the mistakes that most often cost teams a round.
+| Common Mistake | Why It Costs the Round | Better Habit
+| Sprinting across the main atrium | Instantly separates you from walking NPCs in plain view | Walk at steady speed until you break line of sight
+| Cutting without tape ready | Leaves an empty frame that alerts guards immediately | Verify tape and forgery before making the cut
+| Talking loudly near locked doors | Proximity chat lets guards hear plans through walls | Whisper briefly or wait until footsteps move away
+| Arresting the first suspicious tourist | Wrong arrest burns one charge and triggers panic | Shadow for five seconds and confirm erratic behavior
+
+Community reports also flag a few technical friction points worth knowing before you buy. Player experience suggests that the painting cutout mechanic can feel fiddly, and some players have noted that the in-game tutorial is long and occasionally laggy. If you run into microphone issues, set your headset as the default communication device in Windows and make sure the MICROPHONE OFF alert in the bottom-left corner is cleared. You can also adjust the in-game audio sliders to balance music, voice, and sound effects.
+
+For thieves who want to shave time off every swap, practice the forgery mini-game in low-pressure rounds. Memorize which brush sizes fill the most likeness, and learn the frame-cutting rhythm so you do not fumble during a live swap. For guards, practice reading the crowd from a distance and resist the urge to grab the first person who pauses near a painting. The players who improve fastest are usually the ones who treat every round as a chance to test one small habit.
+
+If you get arrested, do not give up. You can break out by completing the cell stacking mini-game, and your teammates can rescue you with a well-timed CHARGE tackle. Even if you are eliminated, you rejoin as a ghost and keep talking with your team while watching the rest of the heist unfold. That spectator mode is a great way to learn guard routes and spot the patterns that get players caught.
+
+## FAQ
+
+What is a Tontics Gallery Heist tutorial useful for?
+
+A Tontics Gallery Heist tutorial helps you understand the core loop, tool order, guard rules, and communication habits before you jump into a live match. It is especially helpful for first-time players who want to avoid common mistakes like sprinting in the open or cutting a painting without tape.
+
+How many players do you need for Tontics: Gallery Heist?
+
+You can start an online lobby with as few as two players and up to eight players total. Community reports and player experience suggest that four to six players hits the best balance between thief teamwork and tense guard patrols, giving each side enough to do without overwhelming the match.
+
+Can you play Tontics: Gallery Heist solo?
+
+No, the game is designed strictly as an online multiplayer experience through Steam. You need at least one other player in the lobby to split into thief and security roles, so gather a friend or join a public lobby before you start.
+
+What happens if a thief gets caught by security?
+
+A guard throws the thief over their shoulder and carries them to the dungeon cell. Teammates can tackle the guard with the CHARGE ability to free the captured player, or the thief can complete the cell stacking mini-game to break out on their own. Check the official Steam page for the latest details and grab the game at the official Tontics: Gallery Heist Steam store page.
+
+## Related Guides
+
+#### Tontics Gallery Heist Controls: Master the Button Layout & Mechanics
+
+Master Tontics Gallery Heist controls with our complete guide. Learn the button layout, inventory slots, stealth movement, and tactical tips to win every round.
+
+#### Tontics Gallery Heist Stealth Tips: Master the Perfect Museum Heist
+
+Master Tontics Gallery Heist stealth tips to blend in, gather tools, and escape with the masterpieces. Essential strategies for thieves.
+
+#### Tontics Gallery Heist Museum Heist: Full Stealth Party Game Guide
+
+Master the Tontics Gallery Heist museum heist with roles, mechanics, tips, and strategies for thieves and security in this multiplayer guide.
+
+#### Tontics Gallery Heist npc disguise: The Ultimate Stealth Guide
+
+Master the Tontics Gallery Heist NPC disguise with expert tips on costumes, blending in, and avoiding security to win every heist.

@@ -1,0 +1,84 @@
+ADDRESS: https://tontics.org/review/
+READ ON: 2026-12-25
+
+# Tontics: Gallery Heist Review — Is It Worth It?
+
+# Tontics: Gallery Heist review: is it worth it?
+
+Checked 2026-12-21 · sources at the bottom of the page
+
+Steam showed Mostly Negative on 20 Dec 2026 (116 reviews, 39% positive), after earlier snapshots of Mixed on 18 Dec (64 reviews, 42% positive) and Mostly Negative on 17 Dec (36 reviews, 38% positive). Early negative reviews criticised the lack of public matchmaking. The developer added public lobbies on day one. If you have 3–7 friends with microphones and a 16 GB PC, it is a cheap, chaotic party game; solo buyers should wait and watch the score.
+
+Two security guards patrol the green gallery among thieves disguised as visitors. Screenshot from the Steam store page.
+
+## Review snapshot
+
+Each figure with its own date; none are merged.
+| Source | What it shows | Read on
+| Steam store summary — latest | Mostly Negative — 116 reviews, 39% positive | 2026-12-20
+| Steam store summary — historical | Mixed — 64 reviews, 42% positive | 2026-12-18
+| Steam store summary — historical | Mostly Negative — 36 reviews, 14 positive (38%) | 2026-12-17
+| Steam filter counts, same page | 26 positive / 22 negative (48 total; filter basis not labelled) | 2026-12-17
+| goood.games aggregator — latest | "Mediocre", Steam 53 from 47 reviews (aggregator display, separate from Steam store summary) | 2026-12-18
+| goood.games aggregator — historical | "Mediocre", from 31 Steam reviews | 2026-12-16
+| Metacritic | Metascore TBD, user score TBD; no critic or user reviews listed | 2026-12-18
+| Fan wiki review | Worth it for 3–8 friends with mics, especially at $5.24 | launch build
+
+## What players like
+- The idea. Hiding in a crowd while painting a fake is unlike other heist games; even critical reviews call it a good idea.
+- Funny, tense rounds. One Steam player called it "very very nice game, very funny", difficult for both sides.
+- Price. $6.99, or $5.24 with the launch discount, with a 4 GB available-storage requirement (download size not published).
+- A responsive developer. Public lobbies arrived on launch day after player requests; one commenter wrote "Nice dev who listened to the users".
+
+## What players criticise
+- No matchmaking at launch. The top complaints were "no public server" and that you cannot play unless friends buy it. Fixed by the 16 Dec public lobbies post; the score may lag.
+- Rough edges. Feedback threads mention jail drop difficulty, cut sensitivity, item visibility, a paint-pickup bug and a 60 FPS cap question.
+- Hardware bar. 16 GB RAM even at minimum, Windows only.
+- AI-assisted art. The store discloses AI help for gallery paintings, two cinematics and translations, which puts some buyers off.
+
+A messy 43% forgery — the painting minigame is where many funny moments happen. Screenshot from the Steam store page.
+
+## Pros and cons
+
+Every row is backed by a source listed below.
+| Pros | Cons
+| Original five-step forgery heist | 39% positive on the Steam summary, 20 Dec 2026
+| $6.99 / $5.24 | Matchmaking only added after the first reviews
+| 2–8 players, random roles every round | Windows only, no solo mode, 16 GB RAM
+| 43 achievements, 12 languages | Microphone recommended for proximity bluffing
+
+## Who should buy it
+
+Buy if you already have a Discord group of four or more who like social deduction games and will all pay $5.24. Wait if you play alone and depend on public lobbies, or if your PC has 8 GB of RAM. For other options see Games like Tontics; for the price clock see download.
+
+## Questions people ask
+
+Is Tontics: Gallery Heist good?
+
+Steam showed Mostly Negative (39% positive across 116 reviews) on 20 Dec 2026. Early reviews criticised missing public matchmaking; public lobbies were added on 16 Dec.
+
+Is it worth $5.24?
+
+For a friend group with microphones, the concept and price make it an easy try. Solo players should watch whether public lobbies stay busy.
+
+Does it have a Metacritic score?
+
+Not yet. Metacritic showed TBD for both scores on 18 Dec 2026.
+
+## Sources
+
+This is a source-based launch-window buying guide, updated with the Steam summary on 20 Dec 2026; it is not a hands-on score. The historical 17 Dec capture showed two different totals on the same Steam page — 36 reviews at 38% on the summary, 26 positive and 22 negative in the filter counts — and I print both rather than blending them into one number. I also keep the fan wiki's upbeat verdict as one opinion next to the Steam score, since the two disagree.
+
+Limitation: the current Steam summary was read on 20 Dec 2026; older snapshots retain their own dates and review totals change quickly.
+- Steam store page, Tontics: Gallery Heist — review summary and filter counts, AI disclosure (checked 2026-12-18)
+- Steam store data for app 5644030 (US region) — price and available-storage requirement (not download size) (checked 2026-12-18)
+- Developer post: "PUBLIC LOBBIES ARE NOW LIVE!" — public lobbies and player comment (checked 2026-12-18)
+- Developer reply: "No AI is used while you play" — AI-assisted art details (checked 2026-12-18)
+- Player thread: "Nice game, some thoughts" (with public-lobbies reply) — player feedback on jail drop, cutting and item visibility (checked 2026-12-18)
+- Metacritic page — Metacritic TBD, rechecked 18 Dec 2026 (checked 2026-12-18)
+- goood.games aggregator page — launch-day review quotes (checked 2026-12-18)
+- tonticsgalleryheist.wiki (independent fan wiki) — fan wiki verdict (checked 2026-12-18)
+
+## Keep reading
+
+Price & download Sale deadline and where to buy. Updates Fixes since launch. Games like Tontics Perfect Heist 2, Haunted Heist and more.

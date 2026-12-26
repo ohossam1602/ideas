@@ -1,0 +1,76 @@
+ADDRESS: https://tontics.org/guides/security/
+READ ON: 2026-12-25
+
+# Tontics: Gallery Heist Security Guard Guide
+
+# Tontics: Gallery Heist security guard guide
+
+Checked 2026-12-17 · sources at the bottom of the page
+
+As Security you get three arrests per round, and grabbing an innocent visitor sends the whole gallery into a panic that covers the thieves. So watch first, arrest second: look for running, jumping, a camera shutter, whispering, an empty frame, or someone carrying a rolled canvas.
+
+Two guards in yellow security vests stand in the green gallery; the HUD reads "Arrests left: 3". Screenshot from the Steam store page.
+
+## The rules that bind a guard
+
+Security rules from Steam, the developer's Shorts and achievements.
+| Rule | Detail | Status
+| Arrest budget | Three arrests per round | 2 sources
+| Wrong arrest | Grabbing an innocent visitor panics the gallery ("False Alarm") | 2 sources
+| Getting fired | Three wrong arrests and you are fired ("Unemployed Security") | 1 source
+| Carrying | Throw the caught thief over your shoulder and haul them to the cell | 2 sources
+| Radio | Guards share a private radio; thieves still hear you nearby | 2 sources
+| Keycard | You carry a keycard thieves can pickpocket | 2 sources
+
+Meet Rocco: three arrests, zero room for mistakes The security reveal: Rocco gets three arrests per round and a wrong call panics the gallery. Posted 2026-12-15 on the developer's YouTube channel @tonticsgame. Watch on YouTube
+
+## Six tells that a visitor is a thief
+- Movement: running, jumping or turning sharply. NPCs stroll.
+- The camera click: the shutter is audible, and a visitor lowering a camera is not an NPC.
+- Lingering where tools are: drawers, offices, the security room, bathroom doors (wiki).
+- Voice: proximity chat leaks plans. If you hear whispering, the speaker is a player.
+- The wall itself: an empty frame, or a painting whose brushwork looks rough up close (wiki).
+- Cargo: anyone carrying a rolled canvas toward the exit.
+
+## When to arrest: the catch windows
+
+The achievement list doubles as a map of the safest arrest moments, because each one happens when a thief is doing something no NPC does: "Red-Handed" (taking a tool), "Flash Went Off" (photographing), "Can't Cut It" (cutting), "Can't Hang It" (hanging a fake), "Cargo Cancelled" (carrying a roll) and "Delivery Cancelled" (at the exit door). Catch someone mid-action and the arrest is never wrong.
+
+The wiki's habit is to shadow a suspect for a few seconds and wait for a second tell before you grab. One odd step is noise; two is a thief.
+
+Guards in the security office; prompts read "[E] Drop" and "[F] Hold: Throw". Screenshot from the Steam store page.
+
+## A two-guard patrol plan
+- Split floors on the radio: one guard anchors the entrance, bathrooms and exit lane, the other sweeps the upper wing (wiki).
+- Check tool rooms early — the Director Room, security storage, locked offices (wiki).
+- Walk the walls for empty or crude frames, and call them out on the radio immediately.
+- Late in the round, hold the lane to the van; a thief with a roll has to come to you.
+- When carrying a prisoner, keep away from crowds where a teammate can CHARGE you; "The Trap Closed" rewards catching the rescuer at the cell.
+
+## Questions people ask
+
+How many arrests do guards get?
+
+Three per round, per the developer's "Meet Rocco" Short and the fan wiki.
+
+What happens if you arrest an innocent NPC?
+
+The gallery panics, which gives thieves cover, and three wrong arrests get you fired.
+
+Who is Rocco?
+
+The security guard character the developer introduced in its "Meet Rocco" Short.
+
+## Sources
+
+I anchored this guide on the developer's "Meet Rocco" Short, which states the three-arrest rule, and on the Steam achievement list, which names every moment a guard can catch a thief — taking a tool, photographing, cutting, hanging a fake, carrying a roll, at the exit door. Patrol splits and the "watch for two tells" habit come from the fan wiki, and I present them as tactics.
+
+Limitation: guard counts are set by the host, so patrol advice here assumes a two-guard lobby.
+- Steam store page, Tontics: Gallery Heist — wrong-arrest panic, carrying, radio, behaviour tells (checked 2026-12-18)
+- Steam achievement stats (historical table captured 17 Dec 2026) — catch-window achievements, Unemployed Security, Pickpocket (checked 2026-12-18)
+- YouTube Short: Meet Rocco — three arrests per round, Rocco (checked 2026-12-17)
+- tonticsgalleryheist.wiki (independent fan wiki) — patrol split, tool rooms, brushwork tell (wiki only) (checked 2026-12-18)
+
+## Keep reading
+
+Thief guide Learn what thieves are trying to do. Jailbreak What prisoners try once they are in the cell. Security achievements Filter to the 21 security-side unlocks.

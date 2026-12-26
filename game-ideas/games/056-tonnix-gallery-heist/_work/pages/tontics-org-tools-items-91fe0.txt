@@ -1,0 +1,61 @@
+ADDRESS: https://tontics.org/tools-items/
+READ ON: 2026-12-25
+
+# Tontics: Gallery Heist Tools & Items List
+
+# Tontics: Gallery Heist tools and items
+
+Checked 2026-12-18 · sources at the bottom of the page
+
+A heist needs five tools, one per step — Camera, Paint Supplies, Utility Knife, Tape and the Canvas Roll — plus three access items for locked rooms: Brass Keys, Keypad sticky notes and a Guard Keycard. The full table is below; filter it by type if JavaScript is on.
+
+A thief's item bar shows a canvas roll, tape, camera, paint tubes, a utility knife and a brass key. Screenshot from the Steam store page.
+
+## How the items fit the heist
+
+Thieves start empty-handed and search drawers, side desks and offices for tools. The order of use follows the five steps: Camera for the reference photo, Paint Supplies for the forgery, the Utility Knife to cut the original out, Tape to hang the fake, and the Canvas Roll — created when you cut — to carry the original to the van.
+
+Locked rooms often hold tools. Brass keys open ordinary doors, sticky notes give the three digits of the keypad door (they pin to your HUD and take no slot), and a guard's keycard opens security rooms — but you have to lift it from the guard's pocket. The Steam screenshot at the top of this page shows a full item bar with a roll, tape, camera, paints, knife and key.
+
+## All 8 tools and items
+
+Sort
+
+Historical tool details captured 2026-12-17. Status is conservative for the whole row: locations, slot counts and tactics often come from the fan wiki alone; Steam descriptions and achievements count as one source group.
+| Item | Type | Heist step | What it does | Where to find it | Risk | Uses a slot | Sources
+| Camera | Heist tool | 1 Photo | Frames a target painting (mouse wheel) and snaps a reference photo (left click) | Drawers, side desks, the Director Room, and security offices (wiki); any job tool spawn (achievement First Tool) | Audible shutter click can alert nearby guards (wiki) | Yes | 1 source
+| Paint Supplies | Heist tool | 2 Forgery | Opens the hand-painting canvas with Thin/Normal/Thick/Eraser brushes and the Likeness % bar | Drawers, side desks, the Director Room, and security offices (wiki) | Pins the player in the painting UI; wiki advises hiding in a bathroom stall | Yes | 1 source
+| Utility Knife | Heist tool | 3 Cut | Trace the frame outline with the yellow utility knife to cut the original painting out | Drawers, side desks, the Director Room, and security offices (wiki) | Visible wall animation; wiki advises bringing a lookout and Tape | Yes | 1 source
+| Tape | Heist tool | 4 Hang | Tapes the finished painted forgery into the empty frame and triggers Forgery Hung | Drawers, side desks, the Director Room, and security offices (wiki) | Without Tape the cut frame stays empty and tips off patrolling guards (wiki) | Yes | 1 source
+| Canvas Roll | Heist tool | 5 Extract | Carries the rolled original painting so a thief can throw it into the getaway van | Created by cutting the target painting out of its frame | Carrier becomes the prime arrest target during extraction (wiki) | Yes | 1 source
+| Brass Key | Access item | — | Opens standard locked gallery and storage doors | Office drawers, side cabinets, backroom tables (wiki) | Uses one of three inventory slots; wiki advises dropping spent keys with X | Yes | 1 source
+| Keypad Sticky Notes | Access item | — | Reveals individual keypad digits and pins DIGIT 1 / DIGIT 2 to the top-right HUD | Desks, corkboards, upper and lower corridors (wiki) | Individual notes are only partial clues; the code door has 3 digits (achievement Collector) | No | 1 source
+| Guard Keycard | Access item | — | Unlocks restricted security rooms and doors without hunting every brass key | Pickpocketed directly from a patrolling Security guard | Forces proximity to a guard; guards can call out a missing keycard (wiki) | Yes | 1 source
+
+## Questions people ask
+
+How many items can you carry?
+
+The fan wiki says three slots (1, 2, 3) with X to drop. One Steam screenshot shows a longer item row, the sources disagree on the inventory limit.
+
+Where do you find tools?
+
+In drawers, side desks, offices and security rooms, per the fan wiki. Locked rooms need a key, keypad code or keycard.
+
+How do you get the guard keycard?
+
+Pickpocket it from a security guard. The "Pickpocket" achievement rewards doing it.
+
+## Sources
+
+I list eight items recorded in the cited material. Steam descriptions and Steam achievements count as one primary-source group; the independent wiki supplies a separate historical comparison, while the brass key rests on that wiki alone. I keep item spawn spots general ("drawers, offices") because no loot table has been published and room names come only from the wiki.
+
+Limitation: spawn locations and the inventory limit come from one fan wiki and are not a published loot table.
+- Steam store page, Tontics: Gallery Heist — the steps each tool belongs to; item bar screenshot (checked 2026-12-18)
+- Steam achievement stats (historical table captured 17 Dec 2026) — achievements confirming each tool and the keycard and keypad (checked 2026-12-18)
+- YouTube Short: How to steal a painting in 5 steps — the five steps (checked 2026-12-18)
+- tonticsgalleryheist.wiki (independent fan wiki) — item names, spawn spots, brass key, slots (wiki only) (checked 2026-12-18)
+
+## Keep reading
+
+Thief guide Who on your team carries what. Forgery guide Using Paint Supplies well. Achievements First Tool, Photographer, Pickpocket and more.

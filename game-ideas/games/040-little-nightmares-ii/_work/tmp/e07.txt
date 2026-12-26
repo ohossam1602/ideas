@@ -1,0 +1,13 @@
+<<<Nothing: no health, no map, no goals, no counters, no button for "use". I found only three signs:
+
+1. **Short button hints** in the first minutes, and later when a new tool is found. They show the button, never the reason.
+2. **A pale eye** at the edge for a second when the game saves (`026-rain-hat-found-and-eye-save-sign.jpg`).
+3. **One line of text** when something special is found, for example "Equip collected hats in the pause menu" (`095-message-hats-in-the-pause-menu.jpg`).
+===
+Almost nothing: no health, no map, no goals, no counters, no button for "use". I found four kinds of sign:
+
+1. **Short button hints** when something new can be done: "Hold X to sprint" at the first run from a rolling log (`101-button-hint-hold-x-to-sprint.jpg`), a hint for switching the torch on and off (review N315), one for the call (review N615), one for holding hands (a Chinese review, translated: the hint to take Mono's and Six's hands melted something in the writer). They show the button, never the reason.
+2. **A vague tip after trouble.** When a player has died in one place again and again or takes very long, a short line may appear, for example "Use L toggle to push items" (review P173). A Chinese player learnt only after a first death that the torch beam can be moved (N207, translated).
+3. **A pale eye** at the edge for a second when the game saves (`026-rain-hat-found-and-eye-save-sign.jpg`).
+4. **One line of text** when something special is found, for example "Equip collected hats in the pause menu" (`095-message-hats-in-the-pause-menu.jpg`).
+>>>

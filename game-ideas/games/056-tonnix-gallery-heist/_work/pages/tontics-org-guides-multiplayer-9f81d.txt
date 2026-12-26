@@ -1,0 +1,82 @@
+ADDRESS: https://tontics.org/guides/multiplayer/
+READ ON: 2026-12-25
+
+# Tontics: Gallery Heist Multiplayer & Lobby Rules
+
+# Tontics: Gallery Heist multiplayer and lobby rules
+
+Checked 2026-12-17 · sources at the bottom of the page
+
+Tontics is online-only for 2 to 8 players. Since the developer's 16 Dec 2026 update you can join public lobbies with strangers, or share a lobby code with friends. The host sets the number of guards, the number of target paintings, the round clock and how closely forgeries must match.
+
+The end-of-round "Winners" screen showing two celebrating security guards. Screenshot from the Steam store page.
+
+## The basics
+
+Checked 2026-12-17.
+| Question | Answer | Status
+| Players per lobby | 2 minimum, 8 maximum | 2 sources for 8 max; 1 for minimum
+| Mode | Online PvP and online co-op on Steam | 2 sources
+| Roles | Thief or Security, dealt at random every round | 2 sources
+| Single-player | None listed; you need at least one other person | 2 sources
+| Crossplay | Not applicable: Windows on Steam is the only version | 2 sources
+| Public lobbies | Live since 16 Dec 2026; restart Steam if you do not see them | 1 source (developer post)
+| Rejoin after a drop | You return as a ghost for the rest of the heist | 2 sources
+
+## Playing with friends vs strangers
+
+Friends: the host creates a lobby and shares its code through Steam chat or Discord; the others join with that code. Before the 16 Dec update this was the only way in, which is why early reviews complain you could not play "unless your friends buy this".
+
+Strangers: the developer's pinned post "PUBLIC LOBBIES ARE NOW LIVE!" announced public rooms the same day. Close and reopen Steam to get the update. The community Discord (discord.gg/tontics) also has a looking-for-group channel — see community.
+
+A full lobby in action: players hidden among dozens of visitors in a long gallery. Screenshot from the Steam store page.
+
+## Custom rules the host can set
+- Number of guards — more guards make thieving harder.
+- Number of target paintings the thieves must steal.
+- Round clock — how long the heist lasts.
+- Forgery similarity — how high the Likeness % must be before a fake can be hung (forgery guide).
+- The fan wiki also mentions a toggle for seeing teammates' outlines (1 source).
+
+## Suggested settings by lobby size
+
+Presets suggested by the fan wiki (1 source). Tune to taste.
+| Players | Guards | Target paintings
+| 2–3 | 1 | 1–2
+| 4–5 | 1–2 | 2–3
+| 6–8 | 2–3 | 3 or more
+
+## Questions people ask
+
+How many players can play Tontics: Gallery Heist?
+
+Two to eight, online.
+
+Can I play solo?
+
+No single-player mode is listed. Join a public lobby if you have no friends online.
+
+Does it have matchmaking?
+
+Public lobbies were added on 16 Dec 2026. How rooms are matched has not been described.
+
+Does Tontics have crossplay?
+
+There is only one platform (Windows on Steam), so crossplay does not come up.
+
+## Sources
+
+Launch-day reviews hammered the game for having no matchmaking, and the developer answered within hours with public lobbies. I put that timeline up front because it changes the buying decision for anyone without a ready-made friend group. The lobby-size presets below come only from the fan wiki, so I offer them as a starting point for hosts.
+
+Limitation: the developer's post does not describe how public matchmaking picks regions or fills rooms, so those details stay blank here.
+- Steam store page, Tontics: Gallery Heist — online PvP/co-op, random roles, custom rules, ghost rejoin, Family Sharing (checked 2026-12-18)
+- Developer post: "PUBLIC LOBBIES ARE NOW LIVE!" — public lobbies post, restart Steam (checked 2026-12-18)
+- Pinned Steam thread: Discord server — Discord server and LFG (checked 2026-12-18)
+- Player thread: "Nice game, some thoughts" (with public-lobbies reply) — pre-update lobby-code-only feedback (checked 2026-12-18)
+- YouTube Short: Meet Rocco — 2–8 players (checked 2026-12-17)
+- goood.games aggregator page — launch-day "no matchmaking" reviews (checked 2026-12-18)
+- tonticsgalleryheist.wiki (independent fan wiki) — lobby codes, presets, teammate outline toggle (wiki only) (checked 2026-12-18)
+
+## Keep reading
+
+How to play What happens once the lobby starts. Community Discord LFG, Reddit and streams. Updates The public lobbies patch in context.

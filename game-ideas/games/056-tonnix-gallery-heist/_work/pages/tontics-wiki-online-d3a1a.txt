@@ -1,0 +1,115 @@
+ADDRESS: https://tontics.wiki/online/
+READ ON: 2026-12-25
+
+# Room code, invite, and public lobbies
+
+# Join with a room code
+
+Join with a room code or a Steam invitation. Anyone standing nearby can hear you, including the other team, and the guards also have the radio.
+
+Jump to a lobby factRoom codePublic lobbiesVoiceEight players
+
+Advertisement
+
+Code
+
+Or a Steam invitation
+
+8
+
+Players in one room
+
+V
+
+Default mic toggle
+
+On
+
+Mic when you enter
+
+## Room code and public lobbies
+
+Private
+
+### Room code
+
+A room code or a Steam invitation is how players join. You need a Steam account and an internet connection. The code is for a room that already exists. The invitation is the same join when a friend sends it through Steam instead of reading the code aloud.
+
+The host of that room can remove players. If you are organizing friends, send the invitation or the code after the host is in, not before. A code for a room that has already closed will not open a new one on its own.
+
+Host clock and wins
+
+16 Dec 2026
+
+### Public lobbies
+
+Petrikor Studios posted PUBLIC LOBBIES ARE NOW LIVE! on 16 Dec 2026, the night of release. The note tells you to close and reopen Steam so the update is there. Strangers can then share a round, steal a painting, and argue when security shows up.
+
+That post does not retire room codes or Steam invitations. Friends can still join a private room the same way. A player pin also points people at discord.gg/tontics and the looking-for-group section when they want a group outside the public list.
+
+Public lobbies post
+
+Use a room code or a Steam invitation when you already know the group. Use the public lobbies when you do not. The public-lobby post does not name a new button, so reopen Steam and then join the way the license already describes. Either path still puts you in a room on somebody's computer, with proximity voice already live. Do not say the plan out loud until you know who is standing next to you.
+
+## Who can hear you
+
+Mic
+
+### Proximity and the radio
+
+Proximity voice chat lets anyone nearby hear you, even the other team. A plan spoken at a frame is a plan for whoever is standing there. Guards stay in touch over the radio, so security can coordinate without packing into the same corner. Thieves do not get that channel.
+
+The microphone is on when you enter a room. The default toggle is the V key, and you can lower or mute another player in settings. The corner can read MICROPHONE OFF once you have closed it. Voice goes out through Steam. The developer does not record it. Other players might. Do not put personal details on an open mic.
+
+Mic and the PC spec
+
+Cap
+
+### Up to eight, one computer
+
+A room holds up to 8 players. The hall around them is full of gallery visitors, so a crowd on the floor is not the player list. The portraits along the top are the players in that room. Names under those portraits are Steam names for that round, not a cast.
+
+Each room is hosted on one player's computer. The developer does not operate game servers. Everyone else connects through Steam. If that computer leaves, the room leaves with it. Drop out and you can come back as a ghost, watch, and keep talking, which means a ghost mic is still a mic.
+
+Frames and the van
+
+Proximity voice is the trap in a crowded hall. Visitors fill the floor, but the players are the portraits, and any of those players who are close enough hear the mic, whichever side they drew. Guards add a radio on top of that, so a vest can pass a call the thieves do not get. The mic starts on. Press V, or mute a person in settings, before you describe a frame, a pocket, or the van.
+
+## Join path and who hears the mic
+| You want | Use this | Who is listening
+| Friends only | Room code or Steam invitation | Players near you, plus guard radio
+| Strangers | Public lobbies after a Steam restart | Same proximity rules as a private room
+| A closed mic | V, or mute in settings | Nobody, until you open it again
+| A guard call | The radio | Other guards, not the nearby thieves
+| A dropped player | Ghost, still in the room | Whoever the ghost talks to
+| A full group | Up to 8 players | One host computer runs the room
+
+Match the join to the group, then set the mic before you talk tactics. A room code keeps the round with people who have the code. Public lobbies fill the empty seats with strangers who still hear proximity voice. Restart Steam for that update, and keep the code handy for the friends who should not be in the public list. Eight is the player cap. The visitors in the hall do not take those seats.
+
+Two portraits for the players in the room, MICROPHONE OFF in the corner, and a guard carrying a suspect.
+
+Visitors fill the hall. The portraits are the players. MICROPHONE OFF means proximity voice is closed.
+
+## Frequently asked questions
+
+Do public lobbies replace the room code?
+
+No. Public lobbies went live on release night, 16 Dec 2026, and the post tells you to close and reopen Steam. A room code or a Steam invitation still joins a room. The post does not name a new button, so those two joins remain the ones the license describes.
+
+Can the other team hear me?
+
+Yes, if they are nearby. Proximity voice does not stop at the role split. Guards also have the radio, which the thieves do not share. The mic is on at entry. V toggles it, and settings can mute a single player. A corner label of MICROPHONE OFF means you closed it.
+
+Whose computer is the room?
+
+One player's. The developer does not run game servers, and the other players connect through Steam. Up to 8 people fit. If you drop, you can return as a ghost, watch, and keep talking. The host can also remove someone from the room.
+
+## Sources
+- Steam store page for Tontics: Gallery Heist
+- Steam EULA for Tontics: Gallery Heist
+- Petrikor Studios on public lobbies
+
+## Keep going
+- Roles are dealt at random
+- Windows 10/11 64-bit
+- What a wrong arrest does

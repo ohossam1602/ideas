@@ -1,0 +1,8 @@
+ADDRESS: https://store.steampowered.com/api/appdetails?appids=1000670&cc=us&l=english
+READ ON: 2026-12-25
+
+{
+ "1000670": {
+  "success": false
+ }
+}

@@ -1,0 +1,7 @@
+exec(open("D:/Omar Games/games/051-among-the-sleep/_work/tmp/patch1.py", encoding="utf-8").read().split('patch("07-controls')[0])
+patch("06-sound-and-music.md", [("Sound is the part that nearly everybody praises, friends and enemies of the game alike.", "Sound is praised by friends and enemies of the game alike.")])
+patch("08-what-players-liked.md", [("Sound is the cheapest fear and the most praised.", "Sound is a cheap fear and a much praised one.")])
+patch("11-how-ours-could-be-better.md", [("| Sound first | the most praised craft in the game (08-4) |", "| Sound first | much praised, also by people who dislike the game (08-4) |")])
+patch("03-progression-and-economy.md", [("No achievement, no sound of success. Among the most quoted moments.", "No achievement, no sound of success. Few tell of it (three reviews found, 2021 to 2026).")])
+patch("04-art-and-look.md", [("Here it got too little, and everybody noticed.", "Here it got too little, and players noticed.")])
+patch("07-controls-and-interface.md", [("This works for nearly everybody with a mouse. With a pad it does not:", "With a mouse this seems to be enough (guess). With a pad it is not always:")])

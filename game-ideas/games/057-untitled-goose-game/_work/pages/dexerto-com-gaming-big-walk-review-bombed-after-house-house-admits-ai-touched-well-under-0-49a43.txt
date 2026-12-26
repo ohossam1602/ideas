@@ -1,0 +1,95 @@
+ADDRESS: https://www.dexerto.com/gaming/big-walk-review-bombed-after-house-house-admits-ai-touched-well-under-0-1-of-code-3427480/
+READ ON: 2026-12-25
+
+# Big Walk review bombed after House House admits AI touched “well under 0.1%” of code - Dexerto
+
+Gaming
+
+# Big Walk review bombed after House House admits AI touched “well under 0.1%” of code
+
+byZackerie Fairfax
+
+Published: Nov 11, 2026, 17:41
+
+Add as a preferred source on GoogleFollow on Google News
+
+Big Walk, the co-op adventure from Untitled Goose Game developer House House, has been hit by a wave of negative Steam reviews after the studio disclosed that large language models were used during the final stretch of development.
+
+House House added an AI section to Big Walk’s FAQ explaining that chatbot responses were occasionally used as starting points for modified game code. The studio estimates that “well under 0.1%” of the game’s code had anything to do with that usage and says generative AI was not used in any other part of development.
+
+Article continues after ad
+
+Big Walk launched on August 4 and remains rated Very Positive overall on Steam. However, its review history changed sharply after the disclosure spread. Steam recorded 135 positive reviews and three negative reviews on November 9.
+
+A screenshot of the review history for House House’s Big Walk
+
+The following day, that shifted to 426 positive and 366 negative reviews. The November 11 figures were 358 positive and 90 negative when checked.
+
+## House House explains how AI was used
+
+House House said its primary use of LLMs involved researching problems with third-party code. The studio gave one example involving Unity’s Universal Render Pipeline, where shadow casters behind the player were reportedly rendered at an infinite distance.
+
+Article continues after ad
+
+Article continues after ad
+
+TLDR on the Big Walk article. Some awards judges say they won’t vote for games that used gen AI during development. House House used a chatbot to help fix bugs. The studio says it didn’t use AI to make the game’s art.
+
+The example they gave was a bug in Unity’s graphics system.… https://t.co/yzD2R2nTM2
+— Naya Torinko 💛🐥 (@nayatorinko) November 10, 2026
+
+According to House House, the issue made Big Walk run around 50% slower for approximately 20 seconds during sunrise and sunset scenes. The developers said they investigated the problem themselves, spoke with a Unity engineer and eventually asked a chatbot for another possible solution.
+
+The chatbot suggested a fix that House House then modified extensively. The studio said the final change represented around 10 lines of code inside URP.
+
+House House said it did not disclose the coding assistance on Steam because Valve does not request disclosure of code or chatbot usage. It said the FAQ statement was originally prepared for its Independent Games Festival submission and was published after the matter became public.
+
+## Related
+
+Indie game platform itch.io says it deleted “a couple terabytes” of AI slop
+
+Publisher blames “AI-slop” on Steam as their game only gets 15 players at launch
+
+Epic Games offers $50,000 for AI games made in vibe-coding competition
+
+Article continues after ad
+
+-Big Walk used AI
+
+-looks inside
+
+-It was used to alter 10 lines of code to fix a bug a human engineer and coder said would be impossible for a human to fix
+
+-Never used AI to generate anything
+
+-Game and Devs still get hate
+
+If you are one of the dumbasses attacking them, stfu. https://t.co/tdbEwt2hPY
+— 𝓕𝓲𝓷𝓽𝓪𝓷 𝓜𝓪𝓳𝓸𝓻𝓪 (@FintanMajora) November 10, 2026
+
+The studio stressed that the statement was not an endorsement of AI tools, apologized that the use might not meet some people’s standards and called the lack of an internal AI policy a failure. House House said it plans to create a more comprehensive policy going forward.
+
+Article continues after ad
+
+The debate began after 19 IGF jurors said they would decline to vote for any game that used generative AI during development. Their statement included AI-generated code and said it did not speak for the entire IGF organization or every juror.
+
+Article continues after ad
+
+House House disclosed the AI use as part of its IGF submission, but no official announcement has confirmed that Big Walk was disqualified from the awards.
+
+## Featured Articles
+
+GamingDrunken Goddess Reflux is already being cloned on Roblox after devs’ copying fears
+
+GTAGTA 6 players are modding Jason and Lucia’s body but could risk bans
+
+GamingBioShock creator’s new FPS Judas finally gets a 2027 release window
+
+Escape from TarkovEscape from Tarkov dev responds as game taken offline “indefinitely”
+
+GTAGTA 6 boss says focusing story on a romance was a “rebellious act”
+
+Sign up to DexertoFor The latest News, Views & Reviews
+Better Reading Experience|Save Your Favourite Items
+
+## For You↓

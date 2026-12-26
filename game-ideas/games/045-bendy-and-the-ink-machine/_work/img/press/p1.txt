@@ -1,0 +1,12 @@
+     ?  og:image  ->  https://www.pcgamingwiki.com/w/index.php?title=Special:Redirect/file/Bendy and the Ink Machine cover.jpg&width=200&height=200
+     ?  linked picture  ->  https://www.pcgamingwiki.com/wiki/File:Bendy_and_the_Ink_Machine_cover.jpg
+   300  Bendy and the Ink Machine cover  ->  https://thumbnails.pcgamingwiki.com/6/6a/Bendy_and_the_Ink_Machine_cover.jpg/300px-Bendy_and_the_Ink_Machine_cover.jpg
+     2  Bendy and the Ink Machine cover  ->  https://images.pcgamingwiki.com/6/6a/Bendy_and_the_Ink_Machine_cover.jpg
+    24  -  ->  https://images.pcgamingwiki.com/0/04/Icon_overlay.png
+     ?  linked picture  ->  https://www.pcgamingwiki.com/wiki/File:Bendy_and_the_Ink_Machine_advanced_settings.jpg
+   300  Advanced settings  ->  https://thumbnails.pcgamingwiki.com/b/b9/Bendy_and_the_Ink_Machine_advanced_settings.jpg/300px-Bendy_and_the_Ink_Machine_advanced_settings.jpg
+     2  Advanced settings  ->  https://thumbnails.pcgamingwiki.com/b/b9/Bendy_and_the_Ink_Machine_advanced_settings.jpg/600px-Bendy_and_the_Ink_Machine_advanced_settings.jpg
+     ?  linked picture  ->  https://www.pcgamingwiki.com/wiki/File:Bendy_and_the_Ink_Machine_settings.jpg
+   300  Audio, controls and graphics settings  ->  https://thumbnails.pcgamingwiki.com/e/ea/Bendy_and_the_Ink_Machine_settings.jpg/300px-Bendy_and_the_Ink_Machine_settings.jpg
+     2  Audio, controls and graphics settings  ->  https://thumbnails.pcgamingwiki.com/e/ea/Bendy_and_the_Ink_Machine_settings.jpg/600px-Bendy_and_the_Ink_Machine_settings.jpg
+[11 pictures; fetch good ones with: gm add NNN https://www.pcgamingwiki.com/wiki/Bendy_and_the_Ink_Machine ADDRESS ...]

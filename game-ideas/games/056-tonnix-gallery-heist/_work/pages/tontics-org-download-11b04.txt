@@ -1,0 +1,73 @@
+ADDRESS: https://tontics.org/download/
+READ ON: 2026-12-25
+
+# Tontics: Gallery Heist Price, Download & Where to Play
+
+# Tontics: Gallery Heist price, download and where to play
+
+Checked 2026-12-21 · sources at the bottom of the page
+
+Tontics: Gallery Heist costs $6.99 USD, and the launch discount brings it to $5.24 (-25%) until 2026-12-26 18:00:38 UTC. It is sold only on Steam for Windows PC; there is no free version and no demo listed.
+
+The bright atrium with a purple statue, a staircase and visitors walking between galleries. Screenshot from the Steam store page.
+
+## Price at a glance
+
+US store prices rechecked on 2026-12-18.
+| Item | Value | Status
+| List price | $6.99 USD | 2 sources
+| Launch sale | $5.24 USD (-25%) | 2 sources
+| Sale ends | 2026-12-26 18:00:38 UTC (the fan wiki writes "through Dec 27" without a time zone) | 2 sources; dates differ
+| Free to play? | No — paid game | 2 sources
+| Demo | None listed on the store page | 2 sources
+| DLC / microtransactions | None listed on the store page at launch | 1 source
+| Family Sharing | Listed as a Steam feature | 1 source
+
+## Where to download it safely
+
+The only storefront is Steam: store.steampowered.com/app/5644030, published by Petrikor Studios. Buy it there, and the Steam client handles the download and updates. Steam lists 4 GB of available storage (the compressed download size is not published) and a broadband connection, because every round is online.
+
+Sites offering a "free download", "crack" or APK are not distributing a legitimate build. Steam lists a Windows release (see mobile); it does not distribute an Android APK or iOS IPA. The Steam listing describes online multiplayer, not an offline single-player mode.
+
+## Is it worth $5.24?
+
+On 20 Dec 2026 the Steam store front showed Mostly Negative (116 reviews, 39% positive); it had read Mixed (64 reviews, 42% positive) on 18 Dec and Mostly Negative (36 reviews, 38% positive) on 17 Dec. One recurring launch complaint in the cited reviews was that you could only play by sharing a lobby code with friends. On 16 Dec 2026 the developer posted that public lobbies are now live, so solo buyers can now join strangers; close and reopen Steam if you do not see them. The review page keeps the dated numbers and the pros and cons side by side.
+
+A crowd of chubby AI visitors and players shuffling through a white gallery. Screenshot from the Steam store page.
+
+## Before you buy: three checks
+- Your PC runs Windows 10/11 64-bit with 16 GB RAM and a GPU supporting OpenGL 3.3 with 2 GB VRAM — full table on system requirements.
+- You have at least one friend to play with, or you are fine joining public lobbies. There is no single-player mode.
+- A microphone is recommended. Bluffing over proximity voice chat is half the game.
+
+## Questions people ask
+
+Is Tontics: Gallery Heist free?
+
+No. It is $6.99 USD on Steam, $5.24 during the launch sale that ends 2026-12-26 18:00:38 UTC.
+
+Is there a demo or free weekend?
+
+No demo is listed on the Steam page as of 17 Dec 2026, and no free weekend has been announced.
+
+Can I buy it outside Steam?
+
+No other store sells it. Steam is the only place to buy and download it.
+
+Does it work with Steam Family Sharing?
+
+Family Sharing is listed among the game's Steam features. Each player in a lobby still needs access to the game.
+
+## Sources
+
+I read the Steam price block for the US region and the store page's sale timer again on 18 Dec 2026. The fan wiki says the sale runs "through Dec 27"; I keep Steam's exact UTC timestamp as the deadline while the wiki does not give a time zone; the disagreement remains visible. I also keep regional prices out of the headline, since Steam showed S$7.59 / S$5.69 from a Singapore capture and your own currency will differ again.
+
+Limitation: prices change with Steam sales, so treat these numbers as a reading from 18 Dec 2026.
+- Steam store page, Tontics: Gallery Heist — sale timer, review summary, Family Sharing (checked 2026-12-18)
+- Steam store data for app 5644030 (US region) — USD list and sale price, storage and network requirements (checked 2026-12-18)
+- Developer post: "PUBLIC LOBBIES ARE NOW LIVE!" — public lobbies update (checked 2026-12-18)
+- tonticsgalleryheist.wiki (independent fan wiki) — second source for the sale and the "through Dec 27" date (checked 2026-12-18)
+
+## Keep reading
+
+Which platforms? Windows only. Every other platform in one table. Review: worth it? Dated Steam numbers, praise and complaints. System requirements Minimum and recommended specs, Steam Deck status.

@@ -1,0 +1,202 @@
+ADDRESS: https://www.pcgamingwiki.com/wiki/Black_the_Fall
+READ ON: 2026-12-25
+
+# Black the Fall
+
+- Page
+- Discussion
+- Read
+- View source
+- View history
+
+# Black the Fall
+
+From PCGamingWiki, the wiki about fixing PC games
+
+Black the Fall
+
+| Developers
+| | Sand Sailor Studio
+| Publishers
+| | Square Enix
+| Engines
+| | Unity 5[Note 1]
+| Release dates
+| Windows | July 11, 2017
+| Reception
+| Metacritic | 72
+| OpenCritic | 70
+| IGDB | 71
+| Taxonomy
+| Monetization | One-time game purchase
+| Modes | Singleplayer
+| Pacing | Real-time
+| Perspectives | Side view, Scrolling
+| Genres | Platform
+| Themes | Sci-fi
+
+| ## Contents; 1 Availability; 2 Game data; 2.1 Configuration file(s) location; 2.2 Save game data location; 2.3 Save game cloud syncing; 3 Video; 4 Input; 5 Audio; 5.1 Localizations; 6 VR support; 7 Other information; 7.1 API; 8 System requirements; 9 Notes; 10 References
+
+General information
+
+Steam Community Discussions
+
+## Availability
+| Source | DRM | Notes | Keys | OS
+| Publisher website | | Collector's Edition also available. | |
+| Green Man Gaming | | Collector's Edition also available. | |
+| Humble Store | | Collector's Edition also available. | |
+| Steam | | Collector's Edition also available. | |
+| Amazon.com (unavailable) | | | |
+
+All versions require Steam DRM.
+
+## Game data
+
+### Configuration file(s) location
+| System | Location
+| Windows | HKEY_CURRENT_USER\Software\Sand Sailor Studio\BlackTheFall\
+| Steam Play (Linux) | <SteamLibrary-folder>/steamapps/compatdata/308060/pfx/[Note 2]
+
+### Save game data location
+| System | Location
+| Windows | %USERPROFILE%\AppData\LocalLow\Sand Sailor Studio\BlackTheFall\SpawnData.bson
+| Steam | <Steam-folder>\userdata\<user-id>\308060\remote\
+| Steam Play (Linux) | <SteamLibrary-folder>/steamapps/compatdata/308060/pfx/[Note 2]
+
+### Save game cloud syncing
+| System | Native | Notes
+| Steam Cloud | | 100,00 MB
+
+## Video
+
+General settings.
+| Graphics feature | State | WSGF | Notes
+| Widescreen resolution | | |
+| Multi-monitor | | | See the WSGF entry.
+| Ultra-widescreen | | | See the WSGF entry.
+| 4K Ultra HD | | |
+| Field of view (FOV) | |
+| Windowed | | Press Alt+↵ Enter.
+| Borderless fullscreen windowed | | Fullscreen acts like borderless windowed.
+| Anisotropic filtering (AF) | | See the glossary page for potential workarounds.
+| Anti-aliasing (AA) | | See the glossary page for potential workarounds.
+| Vertical sync (Vsync) | |
+| 60 FPS and 120+ FPS | |
+| High dynamic range display (HDR) | | See the glossary page for potential alternatives.
+| Color blind mode | | See the glossary page for potential alternatives.
+
+The game engine may allow for manual configuration of the game via its variables. See the Unity page for more details.
+
+## Input
+| Keyboard and mouse | State | Notes
+| Remapping | | See the glossary page for potential workarounds.
+| Mouse sensitivity | |
+| Mouse acceleration | |
+| Mouse input in menus | |
+| Keyboard and mouse prompts | |
+| Mouse Y-axis inversion | |
+| Controller | |
+| Controller support | |
+| Full controller support | |
+| Controller remapping | | See the glossary page for potential workarounds.
+| Controller sensitivity | |
+| Controller Y-axis inversion | |
+| Controller types | |
+| XInput-compatible controllers | |
+| Xbox button prompts | | Xbox One variant.
+| Impulse Trigger support | |
+| DirectInput-compatible controllers | |
+| Directinput button prompts | |
+| PlayStation controllers | |
+| PlayStation button prompts | |
+| Motion sensors support | |
+| Light bar support | | Static light cyan.
+| Adaptive trigger support | |
+| DualSense haptic feedback support | |
+| Connection modes | V2 and Bluetooth untested.
+| Nintendo controllers | |
+| Nintendo button prompts | |
+| Face button layout support | |
+| Motion sensors support | |
+| Connection modes |
+| Other controller(s) | |
+| Peripheral devices support | |
+| Additional button prompts | |
+| Additional information | |
+| Controller hotplugging | |
+| Input prompt override | |
+| Haptic feedback | | At least XInput and Dualshock 4. 4 levels and off.
+| Simultaneous controller+KB/M | |
+
+## Audio
+| Audio feature | State | Notes
+| Separate volume controls | | Master only.
+| Surround sound | |
+| Subtitles | | No dialogues or monologues.
+| Closed captions | |
+| Mute on focus lost | |
+| Royalty free audio | |
+
+### Localizations
+| Language | UI | Audio | Sub | Notes
+| English | | | |
+| Simplified Chinese | | | |
+| French | | | |
+| German | | | |
+| Italian | | | |
+| Japanese | | | |
+| Korean | | | |
+| Portuguese | | | |
+| Brazilian Portuguese | | | |
+| Romanian | | | |
+| Russian | | | |
+| Spanish | | | |
+
+## VR support
+| 3D modes | State | Notes
+| Native 3D | | Dual-View Rendering Use Geo-11 fix in 3D Fix Manager for SBS, TAB, Interleaved and Anaglyph. Or Geo-11 fix with 3D Game Bridge GUI for Eye-Tracked Lightfield displays.
+| Nvidia 3D Vision | | Dual-View Rendering Use Geo-11 fix for Frame Sequential or Row Interleaved.
+| vorpX | | Dual-View Rendering (G3D) See User created profile.
+
+## Other information
+
+### API
+| Technical specs | Supported | Notes
+| Direct3D | 11 |
+| Executable | 32-bit | 64-bit | Notes
+| Windows | | |
+
+## System requirements
+| Windows
+| | Minimum | Recommended
+| Operating system (OS) | 7, 8, 10 |
+| Processor (CPU) | Intel Core 2 Duo E8400 3,0 GHz AMD Phenom II X4 940 3,0 GHz | Intel i7 920 2,7 Ghz AMD Phenom II 945 3,0 GHz
+| System memory (RAM) | 3 GB | 8 GB
+| Storage drive (HDD/SSD) | 4 GB |
+| Video card (GPU) | Nvidia GeForce 550 Ti AMD Radeon R7 250 1 GB of VRAM DirectX 11 compatible | Nvidia GTX 680 AMD Radeon R9 280X
+
+## Notes
+- ↑ Unity engine build: 5.5.2p3
+- ↑ 2.0 2.1 Notes regarding Steam Play (Linux) data:
+- File/folder structure within this directory reflects the path(s) listed for Windows and/or Steam game data.
+- Games with Steam Cloud support may also store data in ~/.steam/steam/userdata/<user-id>/308060/.
+- Use Wine's registry editor to access any Windows registry paths.
+- The app ID (308060) may differ in some cases.
+- Treat backslashes as forward slashes.
+- See the glossary page for details on Windows data paths.
+
+## References
+- ↑ Verified by User:Vetle on 2018-03-19
+- ↑ Black The Fall Releases on July 11th - Steam Community :: Group Announcements :: Black The Fall - last accessed on 17 May 2023
+
+Categories:
+- Windows
+- One-time game purchase
+- Singleplayer
+- Real-time
+- Side view
+- Scrolling
+- Platform
+- Sci-fi
+- Games

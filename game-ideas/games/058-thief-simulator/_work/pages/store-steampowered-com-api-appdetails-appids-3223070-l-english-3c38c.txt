@@ -1,0 +1,203 @@
+ADDRESS: https://store.steampowered.com/api/appdetails?appids=3223070&l=english
+READ ON: 2026-12-25
+
+{
+ "3223070": {
+  "success": true,
+  "data": {
+   "type": "game",
+   "name": "Thief Simulator 3",
+   "steam_appid": 3223070,
+   "required_age": 0,
+   "is_free": false,
+   "controller_support": "full",
+   "detailed_description": "The Thief is back in a new style – and this time, he’s not alone!<br>Start your underworld career with petty heists to earn your first gadgets, then expand your operations! Watch your targets’ routines, plan your hits, and if things don’t go according to plan… make a run for it!<br>But you’re not working alone: play solo or team up in co-op mode, where you and another player form a duo of thieves. Work together to study your marks, split the roles, and decide who creates the distraction and who makes off with the loot.<br><br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3223070/extras/9d67e7207c08b777f6cbdadded980ca8.poster.avif?t=1791192032\" width=580 height=262 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3223070/extras/9d67e7207c08b777f6cbdadded980ca8.webm?t=1791192032\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3223070/extras/9d67e7207c08b777f6cbdadded980ca8.mp4?t=1791192032\" type=\"video/mp4\"></video></span><br><br>Now you don’t have to sneak alone. Join forces in two-player co-op, where you and your partner can split roles, create distractions, and pull off daring jobs together. Experience new bonding time: stalking neighbours to discover their weak security spots. Working together can make the getaway go smoother… or much harder.<br><br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3223070/extras/ddd0da909223b82ceee446fa34c4250a.poster.avif?t=1791192032\" width=580 height=262 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3223070/extras/ddd0da909223b82ceee446fa34c4250a.webm?t=1791192032\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3223070/extras/ddd0da909223b82ceee446fa34c4250a.mp4?t=1791192032\" type=\"video/mp4\"></video></span><br><br>Outsmart tenants with sneaky gadgets and improvised tools. Sneak around in a cardboard box, smash a light source with a slingshot for mood light, or even throw down a banana peel and observe your victim's humiliating fall. Get creative with distractions - blast a love song outside someone’s window with a bluetooth speaker, or when things go south, use pepper spray for “self defense&quot;.<br><br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3223070/extras/9644d6854004de647e14bfbce627d0d0.poster.avif?t=1791192032\" width=580 height=262 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3223070/extras/9644d6854004de647e14bfbce627d0d0.webm?t=1791192032\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3223070/extras/9644d6854004de647e14bfbce627d0d0.mp4?t=1791192032\" type=\"video/mp4\"></video></span><br><br>Upgrade your stats and skills with new tools and gear. Dress the part — because even thieves like to impress.<br>You can run now much faster and more in style with your new kicks and other garments. Dress to impress (your poor victims and the police).<br><br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3223070/extras/d5fbbd3fbee712d70be71ad8fb05548d.poster.avif?t=1791192032\" width=580 height=262 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3223070/extras/d5fbbd3fbee712d70be71ad8fb05548d.webm?t=1791192032\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3223070/extras/d5fbbd3fbee712d70be71ad8fb05548d.mp4?t=1791192032\" type=\"video/mp4\"></video></span><br><br>Four sandbox maps packed with opportunities. <br>From bustling city streets to serene golf clubs, every area hides valuables fitting for their setting, just waiting for the right person to sweep them. <br><br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3223070/extras/69edcfc95ae013ad25ed012a7bbda6f3.poster.avif?t=1791192032\" width=580 height=262 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3223070/extras/69edcfc95ae013ad25ed012a7bbda6f3.webm?t=1791192032\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3223070/extras/69edcfc95ae013ad25ed012a7bbda6f3.mp4?t=1791192032\" type=\"video/mp4\"></video></span><br><br>Strip vehicles for parts, wipe devices clean, and get jewellery ready to sell in your hideout before flipping it for profit. People got so comfortable these days, they make shops deliver their packages to their doorstep! It’s like they want you to take them.<br><br>",
+   "about_the_game": "The Thief is back in a new style – and this time, he’s not alone!<br>Start your underworld career with petty heists to earn your first gadgets, then expand your operations! Watch your targets’ routines, plan your hits, and if things don’t go according to plan… make a run for it!<br>But you’re not working alone: play solo or team up in co-op mode, where you and another player form a duo of thieves. Work together to study your marks, split the roles, and decide who creates the distraction and who makes off with the loot.<br><br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3223070/extras/9d67e7207c08b777f6cbdadded980ca8.poster.avif?t=1791192032\" width=580 height=262 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3223070/extras/9d67e7207c08b777f6cbdadded980ca8.webm?t=1791192032\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3223070/extras/9d67e7207c08b777f6cbdadded980ca8.mp4?t=1791192032\" type=\"video/mp4\"></video></span><br><br>Now you don’t have to sneak alone. Join forces in two-player co-op, where you and your partner can split roles, create distractions, and pull off daring jobs together. Experience new bonding time: stalking neighbours to discover their weak security spots. Working together can make the getaway go smoother… or much harder.<br><br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3223070/extras/ddd0da909223b82ceee446fa34c4250a.poster.avif?t=1791192032\" width=580 height=262 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3223070/extras/ddd0da909223b82ceee446fa34c4250a.webm?t=1791192032\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3223070/extras/ddd0da909223b82ceee446fa34c4250a.mp4?t=1791192032\" type=\"video/mp4\"></video></span><br><br>Outsmart tenants with sneaky gadgets and improvised tools. Sneak around in a cardboard box, smash a light source with a slingshot for mood light, or even throw down a banana peel and observe your victim's humiliating fall. Get creative with distractions - blast a love song outside someone’s window with a bluetooth speaker, or when things go south, use pepper spray for “self defense&quot;.<br><br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3223070/extras/9644d6854004de647e14bfbce627d0d0.poster.avif?t=1791192032\" width=580 height=262 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3223070/extras/9644d6854004de647e14bfbce627d0d0.webm?t=1791192032\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3223070/extras/9644d6854004de647e14bfbce627d0d0.mp4?t=1791192032\" type=\"video/mp4\"></video></span><br><br>Upgrade your stats and skills with new tools and gear. Dress the part — because even thieves like to impress.<br>You can run now much faster and more in style with your new kicks and other garments. Dress to impress (your poor victims and the police).<br><br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3223070/extras/d5fbbd3fbee712d70be71ad8fb05548d.poster.avif?t=1791192032\" width=580 height=262 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3223070/extras/d5fbbd3fbee712d70be71ad8fb05548d.webm?t=1791192032\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3223070/extras/d5fbbd3fbee712d70be71ad8fb05548d.mp4?t=1791192032\" type=\"video/mp4\"></video></span><br><br>Four sandbox maps packed with opportunities. <br>From bustling city streets to serene golf clubs, every area hides valuables fitting for their setting, just waiting for the right person to sweep them. <br><br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3223070/extras/69edcfc95ae013ad25ed012a7bbda6f3.poster.avif?t=1791192032\" width=580 height=262 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3223070/extras/69edcfc95ae013ad25ed012a7bbda6f3.webm?t=1791192032\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3223070/extras/69edcfc95ae013ad25ed012a7bbda6f3.mp4?t=1791192032\" type=\"video/mp4\"></video></span><br><br>Strip vehicles for parts, wipe devices clean, and get jewellery ready to sell in your hideout before flipping it for profit. People got so comfortable these days, they make shops deliver their packages to their doorstep! It’s like they want you to take them.<br><br>",
+   "short_description": "The Thief is back! Play solo or team up in CO-OP as a duo of thieves, plan the perfect hits, or improvise when things go wrong. From pickpocket to crime boss – only the best gangs will make it to the top.",
+   "supported_languages": "English<strong>*</strong>, French, Italian, German, Spanish - Spain, Polish, Simplified Chinese, Japanese, Korean, Russian, Turkish, Portuguese - Brazil<br><strong>*</strong>languages with full audio support",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3223070/432fbe670fe99d153f86c1b6c461ef6ea72f5f2b/header.jpg?t=1791192032",
+   "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3223070/8ff4bbc13a073a6aa4209ef3c68f372b90c14ded/capsule_231x87.jpg?t=1791192032",
+   "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3223070/8ff4bbc13a073a6aa4209ef3c68f372b90c14ded/capsule_184x69.jpg?t=1791192032",
+   "website": null,
+   "pc_requirements": {
+    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system<br></li><li><strong>OS:</strong> Windows 10 64-bit<br></li><li><strong>Processor:</strong> Intel Core i3-6100 or equivalent<br></li><li><strong>Memory:</strong> 16 GB RAM<br></li><li><strong>Graphics:</strong> NVidia GeForce RTX 2060 6GB or equivalent<br></li><li><strong>DirectX:</strong> Version 10<br></li><li><strong>Network:</strong> Broadband Internet connection<br></li><li><strong>Storage:</strong> 20 GB available space<br></li><li><strong>Sound Card:</strong> DirectX compatible<br></li><li><strong>Additional Notes:</strong>  Internet connection required for Online CO-OP</li></ul>",
+    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system<br></li><li><strong>OS:</strong> Windows 11 64-bit<br></li><li><strong>Processor:</strong> Intel Core i5-8400 or equivalent<br></li><li><strong>Memory:</strong> 16 GB RAM<br></li><li><strong>Graphics:</strong> NVidia GeForce RTX 3060 12GB or equivalent<br></li><li><strong>DirectX:</strong> Version 10<br></li><li><strong>Network:</strong> Broadband Internet connection<br></li><li><strong>Storage:</strong> 20 GB available space<br></li><li><strong>Sound Card:</strong> DirectX compatible<br></li><li><strong>Additional Notes:</strong>  Internet connection required for Online CO-OP</li></ul>"
+   },
+   "mac_requirements": {
+    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"></ul>",
+    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"></ul>"
+   },
+   "linux_requirements": {
+    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"></ul>",
+    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"></ul>"
+   },
+   "developers": [
+    "Noble Muffins"
+   ],
+   "publishers": [
+    "PlayWay S.A."
+   ],
+   "package_groups": [],
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "categories": [
+    {
+     "id": 2,
+     "description": "Single-player"
+    },
+    {
+     "id": 1,
+     "description": "Multi-player"
+    },
+    {
+     "id": 9,
+     "description": "Co-op"
+    },
+    {
+     "id": 38,
+     "description": "Online Co-op"
+    },
+    {
+     "id": 22,
+     "description": "Steam Achievements"
+    },
+    {
+     "id": 28,
+     "description": "Full controller support"
+    },
+    {
+     "id": 68,
+     "description": "Custom Volume Controls"
+    },
+    {
+     "id": 74,
+     "description": "Playable without Timed Input"
+    },
+    {
+     "id": 55,
+     "description": "DualShock Controller Support"
+    },
+    {
+     "id": 56,
+     "description": "DualShock Controller Support"
+    },
+    {
+     "id": 57,
+     "description": "DualSense Controller Support"
+    },
+    {
+     "id": 58,
+     "description": "DualSense Controller Support"
+    },
+    {
+     "id": 69,
+     "description": "Stereo Sound"
+    },
+    {
+     "id": 23,
+     "description": "Steam Cloud"
+    },
+    {
+     "id": 62,
+     "description": "Family Sharing"
+    }
+   ],
+   "genres": [
+    {
+     "id": "1",
+     "description": "Action"
+    },
+    {
+     "id": "25",
+     "description": "Adventure"
+    },
+    {
+     "id": "23",
+     "description": "Indie"
+    },
+    {
+     "id": "28",
+     "description": "Simulation"
+    }
+   ],
+   "screenshots": [
+    {
+     "id": 0,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3223070/099ff60929081d2d6c3b6d69fb6ceb759e2667f2/ss_099ff60929081d2d6c3b6d69fb6ceb759e2667f2.600x338.jpg?t=1791192032",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3223070/099ff60929081d2d6c3b6d69fb6ceb759e2667f2/ss_099ff60929081d2d6c3b6d69fb6ceb759e2667f2.1920x1080.jpg?t=1791192032"
+    },
+    {
+     "id": 1,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3223070/8c26357ce5a5f20d5908b1c562df40e58111ca13/ss_8c26357ce5a5f20d5908b1c562df40e58111ca13.600x338.jpg?t=1791192032",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3223070/8c26357ce5a5f20d5908b1c562df40e58111ca13/ss_8c26357ce5a5f20d5908b1c562df40e58111ca13.1920x1080.jpg?t=1791192032"
+    },
+    {
+     "id": 2,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3223070/239223d378cad57532dd9b062fcd2e7557a6963f/ss_239223d378cad57532dd9b062fcd2e7557a6963f.600x338.jpg?t=1791192032",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3223070/239223d378cad57532dd9b062fcd2e7557a6963f/ss_239223d378cad57532dd9b062fcd2e7557a6963f.1920x1080.jpg?t=1791192032"
+    },
+    {
+     "id": 3,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3223070/2787f7c5f3d3e6a3f7c980f376e8cf788c39b18c/ss_2787f7c5f3d3e6a3f7c980f376e8cf788c39b18c.600x338.jpg?t=1791192032",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3223070/2787f7c5f3d3e6a3f7c980f376e8cf788c39b18c/ss_2787f7c5f3d3e6a3f7c980f376e8cf788c39b18c.1920x1080.jpg?t=1791192032"
+    },
+    {
+     "id": 4,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3223070/ea9b28981c4d5411397f790461a39aaed30de338/ss_ea9b28981c4d5411397f790461a39aaed30de338.600x338.jpg?t=1791192032",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3223070/ea9b28981c4d5411397f790461a39aaed30de338/ss_ea9b28981c4d5411397f790461a39aaed30de338.1920x1080.jpg?t=1791192032"
+    },
+    {
+     "id": 5,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3223070/c98d1c43caa0c5c3129eb555a9eddda109a0afb5/ss_c98d1c43caa0c5c3129eb555a9eddda109a0afb5.600x338.jpg?t=1791192032",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3223070/c98d1c43caa0c5c3129eb555a9eddda109a0afb5/ss_c98d1c43caa0c5c3129eb555a9eddda109a0afb5.1920x1080.jpg?t=1791192032"
+    }
+   ],
+   "movies": [
+    {
+     "id": 257209982,
+     "name": "Announcement",
+     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257209982/e2b016f4ea0003bbf5b3a91fa62b32780237ed78/movie_600x337.jpg?t=1764597376",
+     "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/3223070/638159997/b4d15e545f2c0c2a8dfab6391959bbace61a55f9/1759319277/dash_av1.mpd?t=1764597376",
+     "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/3223070/638159997/b4d15e545f2c0c2a8dfab6391959bbace61a55f9/1759319277/dash_h264.mpd?t=1764597376",
+     "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/3223070/638159997/b4d15e545f2c0c2a8dfab6391959bbace61a55f9/1759319277/hls_264_master.m3u8?t=1764597376",
+     "highlight": true
+    }
+   ],
+   "release_date": {
+    "coming_soon": true,
+    "date": "To be announced"
+   },
+   "support_info": {
+    "url": "",
+    "email": "support@noblemuffins.com"
+   },
+   "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/3223070?t=1791192032",
+   "background_raw": "https://store.akamai.steamstatic.com/images/storepagebackground/app/3223070?t=1791192032",
+   "content_descriptors": {
+    "ids": [],
+    "notes": null
+   },
+   "ratings": {
+    "dejus": {
+     "rating_generated": "1",
+     "rating": "14",
+     "required_age": "14",
+     "banned": "0",
+     "use_age_gate": "0",
+     "descriptors": "Linguagem imprópria\nViolência"
+    },
+    "steam_germany": {
+     "rating_generated": "1",
+     "rating": "12",
+     "required_age": "12",
+     "banned": "0",
+     "use_age_gate": "0",
+     "descriptors": "Gewalt\nSchimpfwörte"
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,76 @@
+ADDRESS: https://tontics.org/guides/how-to-play/
+READ ON: 2026-12-25
+
+# How to Play Tontics: Gallery Heist — Beginner Guide
+
+# How to play Tontics: Gallery Heist
+
+Checked 2026-12-18 · sources at the bottom of the page
+
+Each round you are dealt Thief or Security at random. Thieves win by swapping paintings for hand-made fakes and getting the originals to the getaway van in five steps; Security wins by arresting the thieves first, with only three arrests to spend. Act like an AI visitor and nobody can tell you apart.
+
+A thief strolls through the green gallery among visitors, with a timer of 44:45 at the top. Screenshot from the Steam store page.
+
+## The five steps to steal a painting
+- Take a photo. Find a Camera, frame the target painting (mouse wheel) and snap it (left click). The shutter makes a sound.
+- Hide and paint the fake. With Paint Supplies, go somewhere quiet and paint a copy by hand until the Likeness bar passes the lobby's threshold. Details on forgery.
+- Cut out the original. Use the Utility Knife to trace around the canvas inside the frame.
+- Tape the fake in. Tape your forgery into the empty frame so the wall looks untouched.
+- Take the roll to the van. Roll up the original and carry or throw it into the getaway van.
+
+Tontics: Gallery Heist is OUT TODAY — How to steal a painting in 5 steps The launch-day Short that lists the five thief steps: photo, paint, cut, tape, van. Posted 2026-12-16 on the developer's YouTube channel @tonticsgame. Watch on YouTube
+
+## How each side wins
+
+Win conditions as described on Steam and in the achievement list.
+| Side | Goal | Watch out for | Status
+| Thieves | Deliver stolen rolls to the van; hang fakes so the theft is not obvious | Running, jumping, odd behaviour; talking near guards | 2 sources
+| Security | Arrest every thief, ideally before a single painting leaves | Wrong arrests panic the gallery; 3 wrong arrests gets you fired | 2 sources
+
+## What happens when you get caught
+
+A guard throws a caught thief over one shoulder and hauls them to a holding cell. On the way, a teammate can shoulder-charge the guard to make them drop you. In the cell you can work through a minigame to escape, and if you disconnect you come back as a ghost who can watch and talk to your team. The full breakdown is on jailbreak and ghost mode.
+
+Inside a dark holding cell, a caught thief peers out through the bars. Screenshot from the Steam store page.
+
+## Six beginner mistakes
+- Sprinting or jumping near guards. Steam's own description warns that running, jumping or acting strange puts every guard onto you.
+- Cutting without Tape in your inventory. You leave an empty frame on the wall, which is the loudest clue in the game (wiki advice).
+- Hoarding every tool. The wiki says you carry three items at once (one Steam screenshot shows a longer item row, the sources disagree); either way, splitting tools across the team is faster.
+- Planning out loud next to a guard. Voice is proximity-based and the other team hears you.
+- Arresting on a hunch as Security. Each wrong grab panics the crowd and costs one of your three arrests.
+- Ignoring the clock. The host sets the round length; check it in the lobby before you start painting.
+
+## Your first round, step by step
+
+Join a lobby (public lobbies have been live since 16 Dec 2026, or use a friend's code), wait for your role card, and spend the first minute walking like a visitor: slow, pausing at paintings, sitting on benches. As a thief, the next job is finding tools in drawers and offices; see the tools table for what each does. As a guard, start by learning what normal NPC movement looks like so the oddballs stand out.
+
+## Questions people ask
+
+How many players do you need?
+
+Two minimum, eight maximum, all online. See multiplayer.
+
+Can you choose Thief or Security?
+
+No role menu is documented; roles are dealt at random each round.
+
+Is there a tutorial?
+
+No separate tutorial mode is documented. This page and the developer's five-step Short are the fastest way in.
+
+## Sources
+
+I built this guide around the five steps the developer lists in its launch Short and the rules on the Steam page, then compared the matching Steam achievements — "The Great Swap" for taping, "Delivery Complete" for the van — within the same primary-source group; the independent fan wiki supplies the second publisher, not the achievements. Beginner advice that only the fan wiki gives, like the three-slot inventory, I flag as wiki advice.
+
+Limitation: round timers and guard counts are host settings, so I give no default round length.
+- Steam store page, Tontics: Gallery Heist — roles, behaviour warning, cell minigames, ghost, custom rules (checked 2026-12-18)
+- Steam achievement stats (historical table captured 17 Dec 2026) — achievements that confirm each step (checked 2026-12-18)
+- Developer post: "PUBLIC LOBBIES ARE NOW LIVE!" — public lobbies (checked 2026-12-18)
+- YouTube Short: Meet Rocco — three arrests per round (checked 2026-12-17)
+- YouTube Short: How to steal a painting in 5 steps — the five steps (checked 2026-12-18)
+- tonticsgalleryheist.wiki (independent fan wiki) — inventory slots and beginner tips (wiki advice) (checked 2026-12-18)
+
+## Keep reading
+
+Thief guide Blend in, collect tools, reach the van. Security guide Spot fakes without wasting arrests. Forgery & Likeness Paint faster and pass the threshold.

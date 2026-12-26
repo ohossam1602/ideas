@@ -1,0 +1,18 @@
+ADDRESS: https://store.steampowered.com/api/appdetails?appids=860510&cc=us&filters=price_overview
+READ ON: 2026-12-25
+
+{
+ "860510": {
+  "success": true,
+  "data": {
+   "price_overview": {
+    "currency": "USD",
+    "initial": 2999,
+    "final": 989,
+    "discount_percent": 67,
+    "initial_formatted": "$29.99",
+    "final_formatted": "$9.89"
+   }
+  }
+ }
+}

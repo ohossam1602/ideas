@@ -1,0 +1,67 @@
+@@01-gameplay.md
+<<<
+| "This is a comedy." |
+===
+| This is a comedy |
+>>>
+@@03-progression-and-economy.md
+<<<
+for example "deliver a painting while carried by a friend", and give it for certain.
+===
+for example *deliver a painting while a friend carries you*, and give it for certain.
+>>>
+@@04-art-and-look.md
+<<<
+The bright rooms say "nothing can happen here", and that makes every theft cheekier.
+===
+The bright rooms promise that nothing can happen here, and that makes every theft cheekier.
+>>>
+@@05-story-and-characters.md
+<<<
+Keep the principle "everybody in this world has the same silly body, even the statues". It binds
+===
+Keep the principle that everybody in this world has the same silly body, even the statues. It binds
+>>>
+@@07-controls-and-interface.md
+<<<
+| Content | the thief's whole chain in numbered parts ("Part 3 — how to steal a painting", `052`), then a part as security (P49) | first the thief, then an arrest as a guard |
+===
+| Content | in numbered parts (screen heading "Part 3 — how to steal a painting", `052`): the thief's whole chain, and a part as security (review P49) | first the thief, then an arrest as a guard |
+>>>
+@@10-similar-games.md
+<<<
+the purest version of "pretend to be a computer person".
+===
+the purest version of pretending to be a computer person.
+>>>
+<<<
+Tontics' most helpful early complaints were all "I can't play because my friends don't own it".
+===
+several of Tontics' most helpful early complaints were about not being able to play without friends who own the game (N1, N7, N14).
+>>>
+<<<
+a guard tool that moves the crowd is the best answer to "the guard only walks around and stares".
+===
+a guard tool that moves the crowd is the best answer to a guard who only walks around and stares.
+>>>
+@@11-how-ours-could-be-better.md
+<<<
+Each player gets one single task ("You take the photo"), shown when it is needed.
+===
+Each player gets one single task (*you take the photo*), shown when it is needed.
+>>>
+<<<
+The question is no longer "do I tremble?" but "do I dare one more edge while he is coming?"
+===
+The question is no longer *do I tremble?* but *do I dare one more edge while he is coming?*
+>>>
+<<<
+Each small job gives a hint ("The lady in the café saw somebody with a tube").
+===
+Each small job gives a hint (*the lady in the café saw somebody with a tube*).
+>>>
+<<<
+### 20. "How it really was"
+===
+### 20. A film of how it really was
+>>>

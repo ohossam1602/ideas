@@ -1,0 +1,40 @@
+     ?  og:image  ->  https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/dpr_2.0/store/software/switch/70010000014141/e3549b645ea3dc77411280ba4a83f018235bbdb6f0b32039a5519cee985f0f4f
+     ?  -  ->  https://assets.nintendo.com/image/upload/c_scale,w_24,q_auto/ncom/global/flags-change-region/FlagUsaIconRegionSelect.webp
+     ?  Region and language selector. Currently: USA.  ->  https://assets.nintendo.com/image/upload/c_scale,w_24,q_auto/ncom/global/flags-change-region/FlagUsaIconRegionSelect.png
+     ?  -  ->  https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_2.0/ccb3e8ca3c296e21a8c933e8369031511589d0ef6b079cf5bb3667b09893482c/Global%20Nav/Explore/Nintendo-Switch-2
+     ?  -  ->  https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_2.0/Global%20Nav/Explore/Explore-Nintendo-Switch-alt
+     ?  -  ->  https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_2.0/ccb3e8ca3c296e21a8c933e8369031511589d0ef6b079cf5bb3667b09893482c/Global%20Nav/Explore/Games
+     ?  -  ->  https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_2.0/Global%20Nav/Explore/Explore-Nintendo-Switch-Online
+     ?  -  ->  https://assets.nintendo.com/image/upload/ar_1:1,b_transparent,c_lpad/f_auto/q_auto/dpr_2.0/Global%20Nav/Explore/Characters-Super-Mario
+     ?  -  ->  https://assets.nintendo.com/image/upload/ar_1:1,b_transparent,c_lpad/f_auto/q_auto/dpr_2.0/Global%20Nav/Explore/Characters-The-Legend-of-Zelda
+     ?  -  ->  https://assets.nintendo.com/image/upload/ar_1:1,b_transparent,c_lpad/f_auto/q_auto/dpr_2.0/Global%20Nav/Explore/Characters-Splatoon
+     ?  -  ->  https://assets.nintendo.com/image/upload/ar_1:1,b_transparent,c_lpad/f_auto/q_auto/dpr_2.0/Global%20Nav/Explore/Characters-Kirby
+     ?  -  ->  https://assets.nintendo.com/image/upload/ar_1:1,b_transparent,c_lpad/f_auto/q_auto/dpr_2.0/Global%20Nav/Explore/Characters-Pikmin
+     ?  -  ->  https://assets.nintendo.com/image/upload/ar_1:1,b_transparent,c_lpad/f_auto/q_auto/dpr_2.0/Global%20Nav/Explore/Characters-Animal-Crossing
+     ?  -  ->  https://assets.nintendo.com/image/upload/ar_1:1,b_transparent,c_lpad/f_auto/q_auto/dpr_2.0/Global%20Nav/Explore/Characters-Metroid
+     ?  Untitled Goose Game 1  ->  https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch/70010000014141/e3549b645ea3dc77411280ba4a83f018235bbdb6f0b32039a5519cee985f0f4f
+     ?  Untitled Goose Game 6  ->  https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch/70010000014141/2e4c4524ab4328f5fb876fbaca4e297ea21409bd23fe8eeb6c98c0947f9b93a4
+     ?  Untitled Goose Game 7  ->  https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch/70010000014141/459ceb6dd52b57eb7a52817797ffa51fe6d119464cb7052c695fc6cb0281c68f
+     ?  Untitled Goose Game 8  ->  https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch/70010000014141/b708d9fac480d00aec54203fb719cd24cfaaf98fa6263199192bf75166291f93
+     ?  Untitled Goose Game 9  ->  https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch/70010000014141/c6ea3c85d24df6eb6472a80c728b28bfeb43530bb519ffd956f91db2cb5256dc
+     ?  Untitled Goose Game 10  ->  https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch/70010000014141/c4881fe6cde2ccad9fa5ae639696b0a4eed9c258bde00d79616da09aca665887
+     ?  Untitled Goose Game 11  ->  https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch/70010000014141/d1d941cbebd355ecf7e766bb875f55d4562453182d928d9b5f3df10d64ac85cb
+     ?  Untitled Goose Game 1  ->  https://assets.nintendo.com/image/upload/ar_16:9,c_lpad,w_1240/b_white/f_auto/q_auto/store/software/switch/70010000014141/e3549b645ea3dc77411280ba4a83f018235bbdb6f0b32039a5519cee985f0f4f
+     ?  Untitled Goose Game  ->  https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_2.0/store/software/switch/70010000014141/e3549b645ea3dc77411280ba4a83f018235bbdb6f0b32039a5519cee985f0f4f
+     ?  -  ->  https://assets.nintendo.com/image/fetch/q_auto/f_auto/c_scale,w_260/dpr_2.0/https://atum-img-lp1.cdn.nintendo.net/i/c/e5f435988b744532bbcdde24d90f3148_1024
+     ?  -  ->  https://assets.nintendo.com/image/fetch/q_auto/f_auto/c_scale,w_260/dpr_2.0/https://atum-img-lp1.cdn.nintendo.net/i/c/aaaf5efc505b43c388e394661b4834d2_1024
+     ?  -  ->  https://assets.nintendo.com/image/fetch/q_auto/f_auto/c_scale,w_260/dpr_2.0/https://atum-img-lp1.cdn.nintendo.net/i/c/1f4b8ca09606454eabed7187c9945155_1024
+     ?  -  ->  https://assets.nintendo.com/image/fetch/q_auto/f_auto/c_scale,w_260/dpr_2.0/https://atum-img-lp1.cdn.nintendo.net/i/c/1962bd0bb1d54593a9e9905497882603_1024
+     ?  -  ->  https://assets.nintendo.com/image/fetch/q_auto/f_auto/c_scale,w_260/dpr_2.0/https://atum-img-lp1.cdn.nintendo.net/i/c/ec49441983334a26b4f504be1817fc59_1024
+     ?  -  ->  https://assets.nintendo.com/image/fetch/q_auto/f_auto/c_scale,w_260/dpr_2.0/https://atum-img-lp1.cdn.nintendo.net/i/c/301b59af3d7040fa9eaceb122268f723_1024
+     ?  -  ->  https://assets.nintendo.com/image/fetch/q_auto/f_auto/c_scale,w_260/dpr_2.0/https://atum-img-lp1.cdn.nintendo.net/i/c/a27c8c8172d046be93453a334f819a16_1024
+     ?  -  ->  https://assets.nintendo.com/image/fetch/q_auto/f_auto/c_scale,w_260/dpr_2.0/https://atum-img-lp1.cdn.nintendo.net/i/c/560fdc487ba94b468277797395b1e4e0_1024
+     ?  -  ->  https://assets.nintendo.com/image/fetch/q_auto/f_auto/c_scale,w_260/dpr_2.0/https://atum-img-lp1.cdn.nintendo.net/i/c/ab1da1a12ed94bc59ec2e384e166346d_1024
+     ?  -  ->  https://assets.nintendo.com/image/fetch/q_auto/f_auto/c_scale,w_260/dpr_2.0/https://atum-img-lp1.cdn.nintendo.net/i/c/f0f6236e811c4cbf85bb849403105b38_1024
+     ?  -  ->  https://assets.nintendo.com/image/fetch/q_auto/f_auto/c_scale,w_260/dpr_2.0/https://atum-img-lp1.cdn.nintendo.net/i/c/3e2aa4bcd5434b5785f0351defa9c210_1024
+     ?  -  ->  https://assets.nintendo.com/image/fetch/q_auto/f_auto/c_scale,w_260/dpr_2.0/https://atum-img-lp1.cdn.nintendo.net/i/c/1df4b7beb2c54faf80ddc1f4a5213fa0_1024
+     ?  -  ->  https://assets.nintendo.com/image/fetch/q_auto/f_auto/c_scale,w_260/dpr_2.0/https://atum-img-lp1.cdn.nintendo.net/i/c/88a9bc394b954ce7b3e8faf401359f1b_1024
+     ?  -  ->  https://assets.nintendo.com/image/fetch/q_auto/f_auto/c_scale,w_260/dpr_2.0/https://atum-img-lp1.cdn.nintendo.net/i/c/942975564ab84b2bae7324b6dad56d81_1024
+     ?  -  ->  https://assets.nintendo.com/image/fetch/q_auto/f_auto/c_scale,w_260/dpr_2.0/https://atum-img-lp1.cdn.nintendo.net/i/c/2c307f08be464d45a7884c5a7593a8ea_1024
+     ?  -  ->  https://assets.nintendo.com/image/fetch/q_auto/f_auto/c_scale,w_260/dpr_2.0/https://atum-img-lp1.cdn.nintendo.net/i/c/6d567bf9040c45eb9c28fc493cc0cda3_1024
+[39 pictures; fetch good ones with: gm add NNN https://www.nintendo.com/us/store/products/untitled-goose-game-switch/ ADDRESS ...]

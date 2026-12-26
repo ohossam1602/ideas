@@ -1,0 +1,69 @@
+@@03-progression-and-economy.md
+<<<
+The achievements work like a funnel. Share of all owners on day two (Steam statistics via tontics.org, 2026-12-17):
+
+| Step reached | Share |
+|---|---|
+| Picked up a tool | 51.5% |
+| Took a photo | 22.1% |
+| Painted a forgery | 8.8% |
+| Cut out a painting | 7.0% |
+| Hung the forgery | 5.8% |
+| Threw a roll into the van | 0.4% |
+
+First win as a guard: 37.6%. First win as a thief: 33.3%. So a third of the players had won as a thief, but only one in 250 had ever brought a painting out with the throw that the game is about. There are two honest readings: many thief wins came from guards who ran out of arrests or left (guess), and jumping into the van with the roll did not count as a delivery until 22 December. Either way, the best part of the game was almost never seen in the first two days.
+===
+The achievements work like a funnel. Share of players on day two (Steam statistics via tontics.org, 2026-12-17) and nine days after release (Steam's achievement page, 2026-12-25):
+
+| Step reached | 17 Dec | 25 Dec |
+|---|---|---|
+| Picked up a tool | 51.5% | 58.9% |
+| Took a photo | 22.1% | 27.9% |
+| Painted a forgery | 8.8% | 13.4% |
+| Cut out a painting | 7.0% | 12.2% |
+| Hung the forgery | 5.8% | 10.3% |
+| Threw a roll into the van | 0.4% | 5.3% |
+| First win as a guard | 37.6% | 40.4% |
+| First win as a thief | 33.3% | 53.1% |
+
+On day two a third of the players had won as a thief, but only one in 250 had ever thrown a roll into the van, the act the game is about. Many early thief wins probably came from guards who ran out of arrests or left (guess). Nine days in, after the update of 22 December made the cut easier and counted a jump into the van as a delivery, the throw had reached one player in 19. Still about seven in ten had never taken a photo and nine in ten had never hung a copy.
+>>>
+<<<
+| Shortest quoted full win for guards | all thieves within 5 minutes, done by 9.7% of players | achievement "Impenetrable Wall", 2026-12-17 |
+===
+| Shortest quoted full win for guards | all thieves within 5 minutes, done by 9.7% of players (17 Dec) and 11.1% (25 Dec) | achievement "Impenetrable Wall" |
+>>>
+<<<
+3. Look at the funnel table before adding content. If 7% cut a painting, ten new maps help 7% of the players.
+===
+3. Look at the funnel table before adding content. If only one player in eight has ever cut a painting, ten new maps help that one in eight.
+>>>
+@@01-gameplay.md
+<<<
+On 17 December, one day after release, 33.3% of players had won at least once as a thief and 37.6% as a guard (Steam statistics via tontics.org).
+===
+On 17 December, one day after release, 33.3% of players had won at least once as a thief and 37.6% as a guard (Steam statistics via tontics.org); by 25 December it was 53.1% and 40.4% (Steam).
+>>>
+<<<
+In the first two days only 5.8% of players hung a copy and 0.4% threw a roll into the van (whole funnel in `03-progression-and-economy.md`).
+===
+In the first two days only 5.8% of players hung a copy and 0.4% threw a roll into the van; nine days in it was still only 10.3% and 5.3% (whole funnel in `03-progression-and-economy.md`).
+>>>
+<<<
+58% had the achievement for it by 17 December, one day after release
+===
+58% had the achievement for it by 17 December, 72.8% by 25 December
+>>>
+@@09-what-players-disliked.md
+<<<
+On the second day only 5.8% had hung one and 0.4% had delivered a roll (Steam statistics).
+===
+On the second day only 5.8% had hung one and 0.4% had thrown a roll into the van; nine days in, still only 10.3% and 5.3% (Steam statistics).
+>>>
+@@12-sources.md
+<<<
+| https://steamcommunity.com/app/5644030 | players online |
+===
+| https://steamcommunity.com/app/5644030 | players online |
+| https://steamcommunity.com/achievements/5644030 | share of players for each of the 43 achievements on 25 December (in the page's data) |
+>>>

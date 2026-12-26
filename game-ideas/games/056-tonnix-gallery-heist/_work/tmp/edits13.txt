@@ -1,0 +1,13 @@
+@@images/index.md
+<<<
+| 011-guard-view-arrests-left.jpg | play | The same hall seen by a guard: three handcuffs as chances, a second guard throws a visitor up, a man touches the Mona Lisa |
+===
+| 011-guard-view-arrests-left.jpg | play | The same hall seen by a guard: three handcuffs as chances, a second guard tosses a visitor into the air, and right beside him a man with a yellow craft knife is cutting out the Mona Lisa |
+>>>
+@@01-gameplay.md
+<<<
+- The copies. A scrawl that is 43% right passes the test, hangs in the frame, and nobody notices.
+===
+- The copies. A scrawl that is 43% right passes the test, hangs in the frame, and nobody notices.
+- The hunter looking the wrong way: in one store picture a guard tosses a visitor into the air while a thief right beside him cuts out the Mona Lisa (`011`).
+>>>

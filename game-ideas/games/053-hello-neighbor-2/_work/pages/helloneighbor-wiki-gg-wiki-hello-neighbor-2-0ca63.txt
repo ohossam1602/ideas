@@ -1,0 +1,403 @@
+ADDRESS: https://helloneighbor.wiki.gg/wiki/Hello_Neighbor_2
+READ ON: 2026-12-25
+
+# Hello Neighbor 2 - Hello Neighbor Wiki
+
+From Hello Neighbor Wiki
+
+Jump to navigation Jump to search
+| Games | Patch Notes | Concept Art
+
+## Hello Neighbor 2
+
+### Release
+
+December 1st, 2022 (Deluxe Edition)
+
+December 6th, 2022 (Standard Edition)
+
+### Engine
+
+Unreal Engine 4.27
+
+### Genre(s)
+
+Horror, Puzzle, Stealth
+
+### Developer(s)
+
+Eerie Guest Studios (main game)
+Steel Wool Studios (DLCs)
+
+Madorium (porting to consoles)
+
+### Publisher(s)
+
+tinyBuild
+Gearbox Publishing (consoles)
+
+### Ports
+
+Xbox Series X, Xbox One, PS4, PS5, PC, Nintendo Switch, Nintendo Switch 2 (Backwards Compatibility)
+
+Release Chronology
+| Previous | Next
+
+Hello Neighbor 2 (formerly Hello Guest, and its prototype codename Late Night Shift) is a stealth horror thriller game from the Hello Neighbor game series. It released on December 6th, 2022, to mixed reception, with praise directed at the visuals and music and criticism towards the story, gameplay, and various technical issues. The game has since seen multiple content updates, aimed to improve all aspects of the game.
+
+In Hello Neighbor 2, you play as a local journalist named Quentin. He is suspicious of his creepy neighbor, Mr. Peterson. A bunch of people have gone missing and there's just something strange about Mr. Peterson. Everyone is afraid of him. There have been rumors of children going to his house and never being heard from again. Some say he likes to lock people up in his basement, but no one has any proof. So people just try to avoid Mr. Peterson, his odd house, and ignore the strange sounds coming from his basement at night. You have a feeling that Mr. Peterson is behind all the neighborhood disappearances, but no one believes in your ideas and theories. And while you normally wouldn't break into someone's house, you're the only one who believes something is wrong and has the guts to uncover the truth.
+
+This game was revealed as part of an ARG that tinyBuild had mixed in with Secret Neighbor. To solve the ARG, the community had to complete in-game events (Secret Neighbor Mayak Event) and piece together codes until on June 13, 2020, Alpha 1 of Hello Guest released. Later on July 23, 2020, tinyBuild renamed Hello Guest to Hello Neighbor 2, and on that exact same day, Alpha 1 of Hello Neighbor 2 released. In October 2020, tinyBuild revealed Hello Neighbor 2 Alpha 1.5 would release that month, with Halloween related events, more story, and a revamped ending and intro. It released as planned on Monday, October 26th along with the Secret Neighbor Halloween Update.
+
+On April 7th, 2022, pre-orders for Hello Neighbor 2 went live. The Standard edition Pre-Order came only with the Beta and the Release on December 6th. The Deluxe edition Pre-Order came with the Exclusive Beta, as well as the Back to School, Late Fees, and Hello-Copter DLCs. It also came with Early Access to the full game, which was unlocked on December 1, 2022.
+
+Hello Neighbor 2 went through many developmental iterations, many of which were released publicly. A list of all Hello Neighbor 2 versions is documented here.
+
+## Contents
+- 1 Summary
+- 1.1 Deluxe Summary
+- 2 Plot
+- 2.1 Act 1: The Neighborhood
+- 2.2 Act 2: The Forest
+- 3 History
+- 3.1 Hello Neighbor 2 Announcement
+- 3.2 Diary Site
+- 3.3 Alpha 1.5 Announcement
+- 3.4 Alpha 1.5 Launch
+- 3.5 Pre-New Year Gifts
+- 3.6 The Hello Neighbor Showcase
+- 3.7 E3 2021
+- 3.8 Devlog 1
+- 3.9 Lead Developer Steps Down (Estimated)
+- 3.10 Deep Dive
+- 3.11 Beta & Pre-Orders Announcement
+- 3.12 PlayStation Port Announcement
+- 3.13 Beta & Pre-Orders Launch
+- 3.14 Demo Announcement
+- 3.15 Demo Launch
+- 3.16 Early Access
+- 3.17 Deluxe Edition Launch
+- 3.18 Standard Edition Launch
+- 3.19 Patches
+- 3.20 Patch 9
+- 3.21 Cancellation
+- 3.21.1 Nintendo Switch
+- 4 Trivia
+- 5 Gallery
+- 5.1 Trailers
+- 5.2 Key Arts
+- 5.3 Logos
+- 5.4 Screenshots
+
+## Summary
+
+Not everything is as it seems in Raven Brooks. Picking up directly after the events of the original game, the police show up at Mr. Peterson’s house — where he had kids locked up in his basement.
+
+As Quentin, an investigative journalist, you sneak into crime scenes and people’s houses to find clues and evidence. It’s up to you to piece this puzzle together. Building upon the formula of Hello Neighbor 1, you play in a larger open world with multiple houses inhabited by suspicious characters.
+- Sneak into suspicious characters' houses, because that’s what investigative journalists do
+- The town of Raven Brooks is your playground, with AI-driven residents inhabiting its houses
+- Track down Mr. Peterson - the infamous creepy Neighbor
+
+### Deluxe Summary
+
+Get the Hello Neighbor 2 Deluxe Edition, which includes the game and the Deluxe Edition Content, offering you three DLCs available at launch. Think you can trust your neighbors? Think again.
+
+Features of the Deluxe Edition
+| Feature | Description
+| Early Access | Get the game 5 days before the official release date, on December 1st, 2022.
+| Back to School DLC | Long forgotten rumors of children going missing up at the abandoned schoolhouse have begun to resurface, but the only one still there is the cranky old caretaker and his mean watch dogs! He must be hiding something, and it's up to you to investigate. But be careful… breaking into the school won’t be easy and the caretaker doesn’t like trespassers!
+| Late Fees DLC | Have you heard the rumors about the Raven Brooks Library? They say the Librarian there won’t let anyone into the restricted section. Could one of the books there hold the answers to any of the town's bizarre mysteries?
+| Hello-Copter DLC | Explore Raven Brooks in a whole new way - from the sky! Take flight with the Hello-copter, a remote controlled flying drone equipped with a camera and grappling hook; discover new solutions to old puzzles and experience previously unreachable heights!
+
+## Plot
+
+### Act 1: The Neighborhood
+
+The game opens with Quentin arriving in the town of Raven Brooks, stopping for a moment to make a note in his journal about the cases he's come to investigate. After a brief coffee-cup transition, Quentin is now in front of the Peterson household at night, trying to spy for anything suspicious. He comes across Imbir hiding in a bush, before the sounds of a struggle catch Quentin's attention - the sounds coming from none other than Mr. Peterson, struggling to drag Aaron Peterson back inside. Quentin snaps a few photos as evidence, but not without Mr. Peterson noticing before seemingly disappearing back into his house.
+
+As soon as he left, however, Mr. Peterson steps back outside with a shovel in hand, menacingly walking towards Quentin. Quentin fumbles with his keys and manages to escape just as Mr. Peterson smashes his window open. Quentin is seemingly home free, until the Guest appears in the middle of the road, startling Quentin and sending his van hurtling into the wall of a nearby barn. Quentin manages to survive the accident and escapes the barn, but Mr. Peterson was waiting outside and knocks Quentin out with a shovel, stealing his camera in the process.
+
+The next morning, Quentin mysteriously wakes up in the nearby Raven Brooks Banner office, one of the rooms having been converted into a bedroom. He finds his head mysteriously bandaged, right before the CCTV system suddenly fires on as a strange clicking noise is heard outside the window. Investigating the CCTV system, Quentin discovers that the police have arrived at the Peterson household, with Peterson himself nowhere to be found. Curious, Quentin decides to go out and investigate.
+
+At the Peterson household, Quentin finds it to be guarded by a large, mustached cop named Keith Nielsen, who attempts to guard whatever lies behind the strangely locked-up basement door. After a little bit of puzzle-solving, Quentin manages to break into the basement. Within, he finds sheets, toys, and a newspaper clipping about the closing of the local Raven Brooks Museum. Underneath the newspaper clipping is a red key, which opens up the cellar door to the basement. When Quentin leaves, however, he is hit by a paper airplane made from one of Aaron's missing posters. Said paper airplane contains a cry for help written on the back, with a trail of even more airplanes leading Quentin directly to the Museum.
+
+Inside the Museum, however, Quentin finds that the door to the museum's inside has been locked shut by a strange lock, as well as a misplaced shovel sitting by the entrance. When Quentin grabs the shovel, he suddenly begins to feel dizzy, and passes out on the floor - before seemingly waking back up in the Banner, at nighttime. However, the light seemingly won't turn on, and something is outside. Quentin grabs a flashlight to investigate, before a loud bang on the door startles him and causes him to drop the flashlight. Quentin frantically tries to grab the flashlight from under the bed as the pounding grows more intense, eventually looking under the bed - only to find Mr. Peterson waiting, jumping out to grab him.
+
+However, Quentin then proceeds to wake back up in the Banner as usual, revealing the previous Banner sequence to have been some sort of nightmare. As Quentin gets back up, he notices that the CCTV footage has changed to display an interaction between Nielsen and the local baker, Gerda. Suspicious, Quentin decides to head to the Bakery to investigate. Yet again, he finds Gerda's bakery to be rigged with various puzzles, designed to protect the code to her register. Said code opens the register, to reveal that Gerda was in possession of one of the Museum keys.
+
+Returning to the Museum that night, Quentin opens the entrance with the Bakery key, and is greeted by none other than Mr. Peterson once again. Mr. Peterson had moved into the Museum after Quentin arrived, now hiding out from the Police attempting to find him. Within the Museum, Quentin discovers strange paintings and artifacts that depict people wearing black feathered robes and white, crow-like masks, as well as an attic door that has been protected by three missing taxidermy heads. Upon further exploration, Quentin finds the key to the bedroom, and inside lies a Peterson family photo that Quentin picks up.
+
+When Quentin picks up the family photo, however, he is suddenly launched into another nightmare. This time, he finds himself on the other end of the camera, photographing Aaron and Mr. Peterson standing in front of the Peterson household. Suddenly, dark clouds begin to form in the sky as Quentin notices another plea for help scrawled across Aaron's shirt as the boy begins to cry. As the rain begins to pour, Mr. Peterson grabs Aaron and begins to drag him off into the house, with Quentin attempting to follow suit through the raging storm. However, before he can reach them, a bright flash of lightning throws Quentin off his feet and catapulting back into his bed.
+
+After waking back up in the Banner for a third time, Quentin discovers the CCTV footage to have changed again. This time, it displays the local taxidermist Mr. Otto having buried a strange something in his front yard. Believing this to be another key, Quentin goes to investigate Mr. Otto as well. Once again, he finds a house rigged with puzzles - this time, to protect the code to the safe Otto had buried in his yard. As suspected, Quentin finds yet another key to the Museum inside of said safe.
+
+That night, Quentin returns to the Museum once more. After solving a few puzzles to find another code to a safe, Quentin finally discovers his lost camera waiting inside. Accidentally flashing himself with the camera sends Quentin into another nightmare, beginning with him opening the doors to the Museum. Inside, he finds a strange gold coin inscribed with an apple that seemingly fell from out of nowhere. After investigating, more gold coins start to fall, and Quentin notices that the coins are falling from the large crow figure in the middle of the room. Quentin backs up as the crow begins to come alive, twitching and squirming until it finally comes off its hinges and comes flying directly at Quentin.
+
+Waking up on the fourth and final day, the CCTV has changed to footage of the Mayor of Raven Brooks, turning a strange wheel in his bedroom to access an off-camera hidden room. Immediately heading to investigate, Quentin discovers even more puzzles revolving around trophies in order to unlock the wheel. After spinning it in just the right way, a hidden door in the wall swings open to reveal the Mayor's study. Inside said study is both the final key to the Museum, and the same strange crow mask and robe clothing as depicted in the Museum.
+
+Returning to the Museum that night, Quentin unlocks the final room and finishes up all of the Museum's puzzles, gathering up all of the animal heads in order to unlock the Attic door. Inside of the Attic, Quentin discovers a jail cell, with the key conveniently hung up outside of it. Unlocking the cell and moving some boxes, Quentin discovers Aaron inside. Aaron is initially afraid of Quentin until Quentin shows him the paper airplane from earlier, which earns him Aaron's trust.
+
+Just as they are about to escape, however, Mr. Peterson blocks the way. After surveilling the situation, he approaches Quentin and picks him up by the neck, choking Quentin. Quentin motions to Aaron to run, before Mr. Peterson throws Quentin inside of the cell and slamming the door shut. When Quentin wakes up, he finds the cell having been secured with a reverse number lock, with the code scattered around the cell. Opening the lock and making his way back into the Museum, he finds himself against a far more aggressive Mr. Peterson, determined to prevent Quentin from leaving at all costs. Quentin persists, however, and manages to get the items needed to unlock the front door to the Museum.
+
+As the door is opened, Quentin motions to Aaron - who was hiding under one of the displays - to come out and follow him. However, just as they're about to leave, Mr. Peterson comes thundering down the steps, furious. Just as he's about to reach Quentin, the crow statue hanging from the ceiling suddenly comes off its hinge, crushing Mr. Peterson under its weight. Aaron is horrified, and despite Quentin's attempt to console him and leave, Aaron runs to his father and embraces him. As Quentin tries to reach out to Aaron, a strange figure in shadow appears behind Quentin and knocks him to the floor. In a brief moment of consciousness as he's being dragged out, Quentin sees Aaron attempting to lift the crow statue up, as Mr. Peterson gives Quentin one final cold, angry glare, before Quentin passes out.
+
+### Act 2: The Forest
+
+Quentin wakes up in the office and goes for a walk. He finds a bridge leading to another part of the town, in which he discovers a tunnel leading to the Raven Brooks forest. At the other side of the tunnel, he finds a shed in which there is a generator, a single fuse on a table, a box with some boards in it, a crowbar and a hammer on the wall that he will soon find out the use of... As he goes outside of the shed, he finds a lever and pulls it making the lights turn on, catching a bird-like creature wearing a black cloak's attention while running around the forest. It spots Quentin and runs very aggressively toward him, and he closes the door and boards it up using the hammer and the boards. As the creature tries to break it down, Quentin uses another door to escape and runs away from the shed and inside a different building. He finds some more boards, some logs and a lever. Once he pulls the lever a wall opens, dropping the logs on the ground. The creature chases him inside the building, and he runs away into another building which is a control room for the crane. He boards up the door and tries pulling some of the levers, but nothing seems to happen so he jumps out of a window and runs back to the shed. He boards up the doors and notices some symbols on the generator: A saw, a crane and a trolley. He puts the fuse in the crane and box, uses the crowbar to remove the boards from a door, and escapes right as the creature breaks the door down. He runs to the crane room and uses the crane to put the logs in the wood cutter, replaces the fuse in the shed and cuts the logs into boards via the saw, causing them to fall into the trolley. Quentin replaces the fuse again and drives around in the trolley, until he sees a church and a graveyard, and decides to check it out. Inside the church he finds some platforms that he can get onto using the boards from earlier to make bridges. Once he is at the top tower he finds a wheel that he decides to spin, causing the bell to ring at first, then to fall down crushing the floor beneath it. As he goes down to investigate, he finds a secret underground passage leading to a nearby chapel, and once he gets in there two graves suddenly open, and Mya and Diane Peterson comes out of them as mannequins. At first Quentin is afraid of them, as they are walking towards him, but when they get close to him they hug him right before retreating to their coffins. Quentin passes out and wakes up in the office again.
+
+## History
+
+### Hello Neighbor 2 Announcement
+
+On July 23, 2020, the trailer for Hello Neighbor 2 was released, which caused a lot of questions among fans. It was also shown in the broadcast. Alex also revealed that, in fact, Hello Guest is Hello Neighbor 2. On the same day, Alpha 1 was later released.
+
+### Diary Site
+
+In the announced trailer for Hello Neighbor 2, a forward slash and 5 letters ("d", "i", "a", "r" and "y") were found that make up "/ diary". As in the case with "/ hgp" - this is a part of the link, which must also be inserted at the end of the link. But in this case - at the end of the link to the official website of Hello Neighbor 2. And it turned out the following: https://www.helloneighbor2.com/diary
+
+Diary site view at the moment
+
+Initially, the page had a black background, and on it - black letters, forming the word "tomorrow". Later, the black background and letters were replaced with a background similar to the texture of plywood. Even later on the page from above and below appeared wood, because of which the site resembled wallboard. Also appeared: a piece of wallpaper with the inscription "Observations" and some scrap of a photo of Quentin. Later, they added: another piece of wallpaper with the inscription "These guys are planning something"; sticker with the image of a crow; Hello Neighbor 2 logo, buttoned; A screenshot taken from the game's official website; A screenshot is taken from the trailer for the game; previously, nowhere used picture, on which the Neighbor with a pitchfork in his hand climbs the stairs and, above it, lies the shadow of the Guest.
+
+This is a developer diary.
+
+Logo
+
+Quentin photograph
+
+Screenshot of the Guest's jump scare
+
+The raven sticker
+
+Screenshot of the Neighbor with a pitchfork in his hand as he climbs the stairs, and above is the shadow of the Guest.
+
+Another photograph of Quentin
+
+Imbir sitting gracefully
+
+Bus stop
+
+Mailbox for a house numbered 120
+
+Officer Keith in the grass
+
+### Alpha 1.5 Announcement
+
+On October 8, 2020, during tinyBuild's Shocktober Special, it was announced that a Halloween-themed alpha for Hello Neighbor 2, Hello Neighbor 2 Alpha 1.5, would be releasing around Halloween, and a small teaser showcasing a snippet of the alpha's intro was shown during the event.
+
+### Alpha 1.5 Launch
+
+On October 26, 2020, Hello Neighbor 2 Alpha 1.5 was released.
+
+### Pre-New Year Gifts
+
+On December 22, 2020, the following news was provided:
+- Hello Neighbor 2 Pre-Alpha (Hello Guest) was released on Xbox, iOS and re-released on Steam.
+- A small New Year (December) update for Hello Neighbor 2 Alpha 1.5 has been released .
+- Hello Neighbor 2 Alpha 1 has been re-released.
+
+### The Hello Neighbor Showcase
+
+On March 25, 2021 (10PM EST), the Hello Neighbor Showcase stream began. The pre-show was a 16 hour event lasting until 1PM EST the next day. The pre-show showed various shots of Raven Brooks. We saw both the Neighbor's house and Theodore in idle mode from a few perspectives. Later in the stream, Theodore drives away, escaping the police. For the last hour of the pre-stream, the Guest was shaking a TV. The showcase began, and Hello Neighbor 2 got an AI trailer.
+
+### E3 2021
+
+At the 2021 PC Gaming Show, tinyBuild released a new Hello Neighbor 2 trailer. In this trailer, The Museum was shown for the first time and it was shown that Mr. Peterson would the NPC at the location. This trailer also showed that you can set up paint bucket traps for the AIs to fall for.
+
+### Devlog 1
+
+On July 16th, 2021, Hello Neighbor 2's first devlog was released. This devlog talked more about the AI and its neutral network, as well as giving us more details on the gameplay, such as that it was going to be an "Open-World Investigative Journalist Simulator" where you could do any case whenever you wanted to.
+
+This devlog also showed concept art for 4 new characters: The Mayor, The Taxidermist, The Baker, and The Farmer.
+
+### Lead Developer Steps Down (Estimated)
+
+Sometime around this time, the lead developer, Nikita Kolesnikov stepped down from Hello Neighbor 2's development due to burnout and stress. A new lead developer, Alexus Kravchenko, would take over the project, leading future builds to be drastically different from the alphas.
+
+### Deep Dive
+
+On September 14, 2021, during a tinyBuild Connect, a deep dive for Hello Neighbor 2 was released. This deep dive showed gameplay for the museum.
+
+### Beta & Pre-Orders Announcement
+
+On December 10th, 2021, during an ID@Xbox Showcase livestream, the first trailer for the Hello Neighbor 2 Beta was released. This trailer showed five of the NPCs that are in the beta: the Taxidermist, Keith, Skipper, Mr. Peterson, and the Mayor. The Taxidermist and the Mayor are two of the characters that were shown in the devlog. The houses of these two NPCs were also shown in the trailer, along with more of the museum. In this trailer, it was announced that the beta was going to be released on April 7th, 2022, and that it would be available to players who pre-ordered Hello Neighbor 2.
+
+### PlayStation Port Announcement
+
+On February 10, 2022, an extended beta trailer was released alongside the announcement that Hello Neighbor 2 and its beta would be coming to PlayStation 4 and PlayStation 5.
+
+### Beta & Pre-Orders Launch
+
+On April 7th, 2022, pre-orders went live for 2 editions of Hello Neighbor 2, the Standard Edition and the Deluxe Edition. If you pre-ordered the Standard Edition, you would get access to the beta, and if you pre-ordered the Deluxe Edition, you would get access to the beta, 5 days of early access to the full game, and 3 DLCs: Late Fees, Back to School, and Hello-Copter.
+
+### Demo Announcement
+
+On August 31, 2022, tinyBuild Community Manager Ira accidentally showed some Hello Neighbor 2 gameplay on her Twitch channel while making another video for tinyBuild's TikTok channel. The city in the video looks more alive, but is still small like in Beta. Some buildings have been changed. Later that day, the demo of the game was updated, according to SteamDB. When tinyBuild arrived at PAX West 2022 (September 2, 2022), they announced that there would be a playable demo of the game at the event.
+
+On September 15th, 2022, it was announced that a Steam exclusive demo for Hello Neighbor 2 would be releasing on September 20th, 2022, and that it would be available for a limited time.
+
+A teaser was shown that day and a stream was announced. On September 18, the stream was launched. It showed a countdown to the demo's release. When the demo version was released, the video producer Adam and the game's community managers Ari and Ira played this version of the game on the stream.
+
+### Demo Launch
+
+On September 20th, 2022, the Demo for Hello Neighbor 2 was released. Unlike the Beta, it only has 1 NPC, Mr. Peterson. Your objective in the demo is to break into Mr. Peterson's house and enter Mr. Peterson's basement. When you enter the basement, you get a screen thanking you for playing the demo. The demo also contained some leaks for the Full Game.
+
+### Early Access
+
+On November 29, 2022, some YouTubers got early access to Hello Neighbor 2 (two days earlier than Deluxe Edition owners).
+
+### Deluxe Edition Launch
+
+On December 1st, 2022, the Deluxe Edition for Hello Neighbor 2 was released.
+
+### Standard Edition Launch
+
+On December 6th, 2022, the Standard Edition for Hello Neighbor 2 was released.
+
+### Patches
+
+Two hotfixes, named Patches 1 and 2, were released in the two weeks after Hello Neighbor 2's release. They focused on bug fixes and re-adding cut content, such as Paint Cans and some NPC's placing Bear Traps.
+
+Throughout the first half of 2023, five more patches were released. These were larger updates, which focused on improving AI, adding several new animations, collectibles, and quality-of-life improvements. The full patch notes for these updates can be viewed here.
+
+These updates were also added in Xbox and PlayStation later in the year. In August, the Nintendo Switch edition got a minor update, which only included patches 1-2.
+
+### Patch 9
+
+On October 31st, 2023, Hello Neighbor 2 Patch 9 was released, which was the largest update yet, adding an entirely new act of the game, the forest. This also teased another update, named "Patch 10."
+
+### Cancellation
+
+On December 17th, 2024, Hello Neighbor 2, and Patch 10, were officially cancelled, with all of Eerie Guest Studios workforce being put onto Hello Neighbor 3, and it's associated dev cycle. This was announced in the Hello Neighbor 3 Devlog 1.5 video, as well as that Nikita had left HN2's development due to burnout and stress.
+
+As it stands, Patch 10 is no more, it never was, and all that remains are the leaks that still are up for debate.
+
+#### Nintendo Switch
+
+As of 2026, it is highly unlikely the switch build will ever receive any new updates. This means Switch has:
+- Nothing added from Patch 3-9.
+- No new catch animations.
+- Unfinished Animations.
+- No Trash bags, and has some Paint cans, but very rarely (IE. Hideout Garage).
+- Tapes, but without the Recorder.
+- Placeholders galore.
+- Unbeatable paid DLC.
+
+## Trivia
+- The archive password consists of four-digit hex codes that can be obtained by activating the secret in Secret Neighbor after version 1.0.7.3.
+- Hello Guest Prototype used a Patch Kit launcher, just like some of the Hide and Seek builds.
+- Hello Guest Prototype (HGP) is the second developmental build released by the developers to not be on Steam or Epic Games (the first is Hello Neighbor: Hide & Seek Alpha).
+- At the end of the video tinyBuild Year 9: The Trailer, shown in honor of the 9th anniversary of tinyBuild, flashed footage of the room in which the "Guest" was located. Most likely, this was the footage for the Hello Neighbor 2 trailer.
+- In the prototype's menu, on the tent behind the tree, you can see the Guest.
+- It was revealed that the game's original name was Late Night Shift, which was then changed to Hello Neighbor 2 to be finally changed to Hello Guest, and then back to Hello Neighbor 2.
+- The game originally had a 2021 release date.
+- On September 28th, 2021, the game's release date was changed from 2021 to "When New Neighbors Move In".
+- The area that the Alpha's take place is known as The Outskirts according to Nikita.
+- Hello Neighbor 2 is the first "cancelled" Hello Neighbor title.
+- This means that Nintendo Switch will forever be stuck outdated, and unfinished.
+- The game was developed by 100+ people across 6 different teams.
+
+## Gallery
+
+### Trailers
+| Title & Link | Announcement Trailer | AI Trailer | E3 2021 | Pre-orders Announcement Trailer | Launch Trailer | Halloween Update
+| Video | Load video YouTube YouTube might collect personal data. Privacy Policy | Load video YouTube YouTube might collect personal data. Privacy Policy | Load video YouTube YouTube might collect personal data. Privacy Policy | Load video YouTube YouTube might collect personal data. Privacy Policy | Load video YouTube YouTube might collect personal data. Privacy Policy | Load video YouTube YouTube might collect personal data. Privacy Policy
+
+### Key Arts
+
+DLCs key art
+
+Patch #2 Key Art
+
+Patch #3 Key Art
+
+Patch #4 Key Art
+
+Patch #5 Key Art
+
+Patch #6 Key Art
+
+Patch #7 Key Art
+
+Patch #8 Key Art
+
+Ditto, with no logo.
+
+Patch #9 (Halloween Update) Key Art
+
+Patch #9 (Halloween Update) Hotfix 2 Key Art
+
+Patch #9 (Halloween Update) Hotfix 4 Key Art
+
+### Logos
+
+Logo
+
+Alternative logo #1
+
+Alternative logo #2
+
+Alpha 1
+
+Old Logo
+
+Pinned Logo
+
+Alpha 1.5
+
+### Screenshots
+
+View or edit this template
+
+Games in the Hello Neighbor Franchise
+
+Main Games
+
+Hello Neighbor (Alphas) • Hello Neighbor: Hide & Seek • Hello Neighbor 2 (Alphas) • Hello Neighbor 3
+
+Spin-offs
+
+Secret Neighbor (Roblox) • Hello Engineer • Hello Neighbor: Search and Rescue • Hello Neighbor: Nicky's Diaries • Hello Neighbor: Feather Cage
+
+Add-ons
+
+Hello Bendy • Back to School • Late Fees • Hello-Copter • Hello Mod Kit
+
+View or edit this template
+
+Builds of Hello Neighbor 2
+
+Hello Guest
+
+Hello Guest Prototype • Hello Guest Early Alpha 1 • Hello Guest Alpha 1
+
+Alpha
+
+Hello Neighbor 2 Alpha 1 • Hello Neighbor 2 Alpha 1.5 • Hello Neighbor 2 Alpha 2
+
+Beta
+
+Hello Neighbor 2 Beta
+
+Demo
+
+Hello Neighbor 2 Demo
+
+Release
+
+Standard Edition • Deluxe Edition
+
+Other / Misc
+
+Rumble on the Mill • Hello Neighbor 2 2020 Gameplay Prototype
+- ↑ DevGAMM, Alex Nichiporchik (July 24, 2023) Hello Neighbor 2: Post-Mortem / Alex Nichiporchik (tinyBuild)
+
+Retrieved from "https://helloneighbor.wiki.gg/wiki/Hello_Neighbor_2?oldid=57868"
+
+Categories:
+- Games
+- Hello Neighbor 2
+- Hello Neighbor series
+
+Hidden category:
+- Pages with navboxes

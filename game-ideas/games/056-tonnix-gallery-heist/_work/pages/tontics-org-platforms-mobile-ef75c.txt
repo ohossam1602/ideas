@@ -1,0 +1,70 @@
+ADDRESS: https://tontics.org/platforms/mobile/
+READ ON: 2026-12-25
+
+# Is Tontics: Gallery Heist on Mobile (iOS / Android)?
+
+# Is Tontics: Gallery Heist on mobile?
+
+Checked 2026-12-18 · sources at the bottom of the page
+
+No. As of 17 Dec 2026 Tontics: Gallery Heist is a Windows PC game sold only on Steam. There is no iOS or Android app, no App Store or Google Play listing, and no mobile price. The one way a phone gets involved is Steam Link, which streams the game from your own Windows PC.
+
+A thief examines a framed portrait while the inventory bar shows camera, knife and tape. Screenshot from the Steam store page.
+
+## Why it looks like a phone game
+
+Most people meet Tontics through vertical clips: a chubby visitor freezes next to a statue, a guard walks past, the clip cuts to a frantic sprint for the van. That format lives on TikTok and YouTube Shorts, where phone games dominate, so "tontics mobile" and "tontics ios" are natural searches. Even the developer's own channel posts mostly Shorts.
+
+The game itself is built around mouse and keyboard on a Windows PC. You frame paintings with the mouse wheel, paint a forgery stroke by stroke, and trace a knife around a frame. Steam lists no controller support, which is a good hint that a touch version is not a quick port.
+
+## Playing on a phone through Steam Link
+
+Steam Link is Valve's free streaming app for iPhone, iPad, Android, Apple TV and some TVs. It does not install Tontics on the phone. It mirrors a game running on a PC in your home, sending your touches or controller input back to that PC.
+- Buy and install Tontics: Gallery Heist on a Windows 10/11 64-bit PC that meets the system requirements.
+- Keep Steam running and logged in on that PC, on the same home network as the phone.
+- Install Steam Link from the App Store or Google Play and pair it with the PC.
+- Launch the game from the phone. External mouse and keyboard support depends on the phone; no Tontics-specific touch-control layout is documented.
+
+The forgery painting screen: colour blobs on the left, the canvas on the right, Likeness at 61%. Screenshot from the Steam store page.
+
+## What about cloud gaming?
+
+Cloud services would let a phone play without a gaming PC, but the developer replied on Steam on 15 Dec 2026 that the game will not be on GeForce NOW at launch and that they may look into it after release. No other cloud service has been mentioned. If that changes, the platforms table is where it will show first.
+
+## Avoid "Tontics APK" downloads
+
+Because no Android build exists, an APK or IPA using the title is not a Windows Steam release; its contents and safety are not established by the game listing. The same goes for "free mobile download" pages. The only seller is Steam.
+
+## Questions people ask
+
+Is Tontics: Gallery Heist on iPhone or iPad?
+
+No. There is no iOS app. You can stream it with Steam Link from a Windows PC that owns and runs the game.
+
+Is there an Android version or APK?
+
+No Android version exists, so any APK using the name is not the game.
+
+How much is Tontics on mobile?
+
+There is no mobile price because there is no mobile version. The only price is on Steam: $6.99, or $5.24 on the launch sale.
+
+Will a mobile version come out?
+
+Nothing has been announced as of 17 Dec 2026.
+
+## Sources
+
+The Steam listing names Windows as the only platform, and I found no App Store or Google Play listing under the game's title or the developer's name. I chose to explain Steam Link here because it is the one legitimate phone route, and I say plainly that your PC still does the work so nobody buys expecting a phone port.
+
+Limitation: I describe Steam Link from Valve's own help page; how comfortable the mouse-heavy painting minigame feels on a touchscreen is something I can only describe from that page.
+- Steam store page, Tontics: Gallery Heist — Steam-only distribution (checked 2026-12-18)
+- Steam store data for app 5644030 (US region) — Windows-only platform flags and empty controller list (checked 2026-12-18)
+- Developer reply: GeForce NOW at launch — GeForce NOW not at launch (checked 2026-12-18)
+- Developer YouTube channel @tonticsgame — the Shorts-heavy channel (checked 2026-12-17)
+- tonticsgalleryheist.wiki (independent fan wiki) — second source for no mobile build (checked 2026-12-18)
+- Steam Remote Play and Steam Link — what Steam Link does and which devices it supports (checked 2026-12-18)
+
+## Keep reading
+
+All platforms The full status table, including Steam Deck. PS5, Xbox & Switch The console side of the same question. Price & download What it costs on Steam and when the sale ends.

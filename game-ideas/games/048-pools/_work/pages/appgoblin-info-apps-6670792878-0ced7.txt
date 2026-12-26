@@ -1,0 +1,109 @@
+ADDRESS: https://appgoblin.info/apps/6670792878
+READ ON: 2026-12-25
+
+# POOLS™ iOS Analytics
+
+# POOLS™
+
+Developer: 🇫🇮 Tensori
+
+Add to Compare
+
+225K installs
+
+4.5K ratings
+
+12K monthly active users
+
+$<10K monthly revenue est.
+
+IAP 100% · Ad 0%
+
+Install Trends
+
+Weekly +1.8K
+Steady
+
+Monthly +6K
+Steady
+
+## POOLS™ Summary
+
+POOLS™ is a free, with in-app purchases iOS app in Games by Tensori. Released in Nov 2025 (1 year ago). It has 4.5K ratings with a 4.54★ (excellent) average. Based on AppGoblin estimates, it reaches roughly 12K monthly active users and generates around $<10K monthly revenue (100% IAP / 0% ads). Store last updated Nov 5, 2026
+
+Recent activity: 29 new ratings this week View trends →
+
+SDK intelligence: AppGoblin detected 1 development tools(e.g. Unity) integrated into POOLS™. View full SDK list →
+
+## POOLS™ SDKs Summary
+
+POOLS™ was last scanned for SDKs on 2026-12-02. Below is the overview of third-party companies detected in the app. The full list of SDKs, permissions and unknowns is available here.
+
+### POOLS™ has 1 Development Tools SDKs
+
+Unity
+
+### App Details
+
+Store ID: 6670792878
+
+First Released: 2025-11-06
+
+Store Last Updated: 2026-11-05
+
+App Store Category: Games
+
+In-App Purchases: Yes
+
+Ads: No
+
+Price: Free
+
+Website: poolsthegame.com
+
+### App Store
+
+Crawl Status: Success
+
+AppGoblin First Crawled: 2025-11-08
+
+AppGoblin Last Crawled: 2026-12-16
+
+### Ads & App-Ads.txt
+
+App does not have ads.
+
+4.54★
+
+Ratings: 4.5K
+
+5★
+
+4★
+
+3★
+
+2★
+
+1★
+
+#### Screenshots
+
+#### App Description
+
+Explore, admire and listen. That’s it.
+
+Uncanny. Relaxing. Unnerving. Eerie. Immersive.
+
+POOLS isn’t a traditional game. it’s slow, reflective, and intentionally uneventful, perhaps a bit like virtual museum.
+So take your time. Breathe. POOLS unfolds slowly, rewarding patience and quiet attention.
+
+No monsters chasing you or jumping at your screen. Yet it can feel oppressive at times by invoking quiet fears of getting lost, the dark, tight spaces and the strange beauty of liminal space architecture.
+
+There's no typical story. But as you explore and advance further, you start to notice that the game's world changes around you, deeper you go… Rooms look and feel… different.
+
+Base game features six chapters, each lasting 10-30 minutes.
+
+Inspired by the internet phenomena Liminal spaces, Found footage and The Backrooms, especially the Poolrooms concept. One of the original artists behind the Poolrooms concept is Jared Pike.
+
+Data also available via the AppGoblin MCP and API (/api/v1/apps/{store_id}).

@@ -1,0 +1,314 @@
+ADDRESS: https://www.pcgamingwiki.com/wiki/Oddworld:_New_%27n%27_Tasty
+READ ON: 2026-12-25
+
+# Oddworld: New 'n' Tasty!
+
+- Page
+- Discussion
+- Read
+- View source
+- View history
+
+# Oddworld: New 'n' Tasty!
+
+From PCGamingWiki, the wiki about fixing PC games
+
+(Redirected from Oddworld: New 'n' Tasty)
+
+This page is for the remake of Oddworld: Abe's Oddysee. For the original game, see Oddworld: Abe's Oddysee.
+
+Oddworld: New 'n' Tasty!
+
+| Developers
+| | Just Add Water
+| Publishers
+| | Oddworld Inhabitants
+| Engines
+| | Unity 4[Note 1]
+| Release dates
+| Windows | February 25, 2015
+| macOS (OS X) | February 25, 2015
+| Linux | February 25, 2015
+| Reception
+| Metacritic | 86
+| OpenCritic | 81
+| IGDB | 81
+| AI usage
+| REAL | AI Level: 0 (No AI)
+| Taxonomy
+| Monetization | One-time game purchase, DLC
+| Microtransactions | None
+| Modes | Singleplayer
+| Perspectives | Side view
+| Controls | Direct control
+| Genres | Stealth, Platform
+| Themes | Sci-fi
+| Series | Oddworld
+
+| Oddworld
+| Oddworld: Abe's Oddysee | 1997
+| Oddworld: Abe's Exoddus | 1998
+| Oddworld: Munch's Oddysee | 2010
+| Oddworld: Stranger's Wrath | 2010
+| Oddworld: Stranger's Wrath HD | 2012
+| Oddworld: New 'n' Tasty! | 2015
+| Oddworld: Munch's Oddysee (2016) | 2016
+| Oddworld: Soulstorm Enhanced Edition | 2021
+| ## Contents; 1 Availability; 2 Monetization; 2.1 DLC and expansion packs; 3 Essential improvements; 3.1 Skip intro videos; 4 Game data; 4.1 Configuration file(s) location; 4.2 Save game data location; 4.3 Save game cloud syncing; 5 Video; 5.1 Widescreen resolution; 5.2 Post-processing; 6 Input; 6.1 Use default preset for a generic gamepad; 7 Audio; 7.1 Localizations; 8 VR support; 9 Issues fixed; 9.1 Low framerate during cutscenes; 10 Other information; 10.1 AI usage; 10.2 API; 10.3 Middleware; 11 System requirements; 12 Notes; 13 References
+
+Warnings
+
+The macOS (OS X) release of this game does not work on macOS Catalina (version 10.15) or later due to the removal of support for 32-bit-only apps.
+
+Oddworld: New 'n' Tasty! is a singleplayer side view stealth and platform game in the Oddworld series.
+
+It is a remake of the 1997 Oddworld: Abe's Oddysee.
+
+General information
+
+Oddworld Wiki
+
+GOG.com Community Discussions for game series
+
+GOG.com Support Page
+
+Steam Community Discussions
+
+## Availability
+| Source | DRM | Notes | Keys | OS
+| Epic Games Store | | DRM-free when launched from the executable. | |
+| GOG.com | | | |
+| Humble Store | | | |
+| Steam | | | |
+| ZOOM Platform | | | |
+
+## Monetization
+
+### DLC and expansion packs
+| Name | Notes |
+| Scrub Abe Costume | |
+| Alf's Escape | |
+
+## Essential improvements
+
+### Skip intro videos
+| Move, delete or rename files
+| Go to <path-to-game>\NNT_Data\StreamingAssets\Movies.; Delete or rename Legal.bk2 and Logo.bk2.
+
+## Game data
+
+### Configuration file(s) location
+| System | Location
+| Windows |
+| macOS (OS X) |
+| Linux | <path-to-game>/Settings
+| Steam | <path-to-game>/Settings/<user-id>/
+
+This game does not follow the XDG Base Directory Specification on Linux.
+
+### Save game data location
+| System | Location
+| Windows | <path-to-game>\SaveGame[Note 2]
+| macOS (OS X) |
+| Linux | <path-to-game>/SaveGame
+
+### Save game cloud syncing
+| System | Native | Notes
+| Epic Games Launcher | |
+| GOG Galaxy | |
+| Steam Cloud | |
+
+## Video
+
+Video settings.
+| Graphics feature | State | WSGF | Notes
+| Widescreen resolution | | | Resolutions other than 16:9 are letterboxed
+| Multi-monitor | | | See the WSGF entry.
+| Ultra-widescreen | | | See the WSGF entry.
+| 4K Ultra HD | | |
+| Field of view (FOV) | |
+| Windowed | |
+| Borderless fullscreen windowed | | Enable windowed mode and use the -popupwindow parameter (or see the glossary page).
+| Anisotropic filtering (AF) | |
+| Anti-aliasing (AA) | | Likely FXAA.
+| Vertical sync (Vsync) | |
+| 60 FPS and 120+ FPS | | Gameplay issues caused by high frame rate fixed as of 1.02 patch.
+| High dynamic range display (HDR) | | See the glossary page for potential alternatives.
+| Color blind mode | | See the glossary page for potential alternatives.
+
+The game engine may allow for manual configuration of the game via its variables. See the Unity page for more details.
+
+### Widescreen resolution
+| Custom aspect ratio
+| Download CivilWolf's Oddworld Aspect Ratio Tool.; Type your aspect ratio (decimal form) into the box.; Run the game.; Press F1 as much as you want.; Pause the game, then unpause the game.
+
+### Post-processing
+| Disable post-process effects
+| Go to the configuration file(s) location.; Open PostProcessingSettings.cfg (if the file doesn't exist, create it).; Set the settings you want to disable to False: Bloom = True Glow = True LensDirt = True
+
+## Input
+
+Input settings.
+| Keyboard and mouse | State | Notes
+| Remapping | |
+| Mouse sensitivity | | Aim sensitivity slider available for weapons.
+| Mouse acceleration | |
+| Mouse input in menus | |
+| Keyboard and mouse prompts | |
+| Mouse Y-axis inversion | |
+| Controller | |
+| Controller support | | XInput and RawInput (Direct HID). Has some controller compatibility issues.
+| Full controller support | |
+| Controller remapping | | Presets for Xbox 360, Xbox One and DualShock 4 controllers. Can also be set in KeyMapCustomController.cfg (see <path-to-game>/Help/).
+| Controller sensitivity | | Aim sensitivity slider available for weapons.
+| Controller Y-axis inversion | |
+| Controller types | |
+| XInput-compatible controllers | |
+| Xbox button prompts | |
+| Impulse Trigger support | |
+| DirectInput-compatible controllers | |
+| Directinput button prompts | |
+| PlayStation controllers | |
+| PlayStation button prompts | |
+| Motion sensors support | |
+| Light bar support | |
+| Adaptive trigger support | |
+| DualSense haptic feedback support | |
+| Connection modes |
+| Nintendo controllers | |
+| Nintendo button prompts | |
+| Face button layout support | |
+| Motion sensors support | |
+| Connection modes |
+| Other controller(s) | |
+| Peripheral devices support | |
+| Additional button prompts | |
+| Additional information | |
+| Controller hotplugging | |
+| Input prompt override | |
+| Haptic feedback | | There are issues enabling vibration
+| Simultaneous controller+KB/M | | You need to switch input method in the menu
+| Steam Input | |
+| Steam Input API support | |
+| Steam Input prompt modes | |
+| Steam Deck button prompts | |
+| Steam Controller (1st gen) button prompts | |
+| Motion sensors support | |
+| Official controller preset(s) | |
+
+### Use default preset for a generic gamepad
+
+If you don't have one of the very few gamepads supported officially, all keybindings will be blank and you'll need to map every action manually. That is very tedious. Instead, you can download and use a preset configuration that should work reasonably well for most gamepads (and just fine-tune if needed).
+| Edit configuration files
+| Go to the configuration file(s) location.; Back up InputSettings.dat, perhaps as InputSettings.dat_orig.; Download new configuration file from this Steam community post.; Save it as InputSettings.dat replacing the original file.; Run the game, check that default gamepad bindings are present, fine-tune if needed.
+
+## Audio
+
+Audio settings.
+| Audio feature | State | Notes
+| Separate volume controls | | Master, sound effects, music, and voices
+| Surround sound | | Supports 5.1
+| Subtitles | |
+| Closed captions | |
+| Mute on focus lost | |
+| Royalty free audio | |
+
+### Localizations
+| Language | UI | Audio | Sub | Notes
+| English | | | |
+| Czech | | | | Fan translation - v1.0 ⠀ v1.01 ⠀ v1.02 ⠀ v1.06
+| French | | | | Original dubbing from the 1997 game, download.
+| German | | | | Original dubbing from the 1997 game, download.
+| Hungarian | | | | Fan translation.
+| Italian | | | |
+| Japanese | | | |
+| Polish | | | |
+| Brazilian Portuguese | | | |
+| Russian | | | |
+| Slovak | | | | Fan translation, download.
+| Spanish | | | |
+| Turkish | | | |
+
+## VR support
+| 3D modes | State | Notes
+| vorpX | | G3D User created game profile, see vorpx forum profile introduction.
+
+## Issues fixed
+
+### Low framerate during cutscenes
+| Install the free 720p Movies Pack DLC (Steam)
+| In your Steam client put a check next to the Oddworld: New'n'Tasty - 720p Movies Pack DLC. This will install lower quality cutscenes in <path-to-game>\NNT_Data\StreamingAssets\Movies\720\
+
+## Other information
+
+### AI usage
+| Rating | Explanation
+| | No intentional AI usage in production. Programs with AI features ok if those features are not used. Note that this is not just generative AI, but ALL AI. You may be surprised what features are supported by AI, such as automatic transcription, automated green screen effects, etc.
+
+This game was released before the existence of generative AI.
+
+### API
+| Technical specs | Supported | Notes
+| Direct3D | 9.0c |
+| Executable | 32-bit | 64-bit | Notes
+| Windows | | | 32-bit executables may need the LAA flag applied to work properly on modern machines.
+| macOS (OS X) | | | This 32-bit-only macOS game does not work on macOS Catalina (10.15) or later.
+| Linux | | |
+
+### Middleware
+| | Middleware | Notes
+| Audio | Wwise |
+| Cutscenes | Bink Video |
+
+## System requirements
+| Windows | macOS (OS X) | Linux
+| Windows
+| | Minimum | Recommended
+| Operating system (OS) | 7 | 7 SP1, 8
+| Processor (CPU) | Intel Core i3-3220 3.30 GHz | Intel Core i5
+| System memory (RAM) | 4 GB |
+| Storage drive (HDD/SSD) | 10 GB |
+| Video card (GPU) | ATI Radeon HD 5770 Nvidia GeForce GTX 260 | AMD Radeon HD 6850 Nvidia GeForce GTX 560
+| macOS (OS X)
+| | Minimum | Recommended
+| Operating system (OS) | 10.8.5 | 10.10
+| Processor (CPU) | Intel Core i3 | Intel Core i5
+| System memory (RAM) | 4 GB |
+| Storage drive (HDD/SSD) | 10 GB |
+| Video card (GPU) | Dedicated desktop GPU |
+| Linux
+| | Minimum
+| Operating system (OS) | Ubuntu 14.04 or similar
+| Processor (CPU) | AMD Athlon X4 750K
+| System memory (RAM) | 4 GB
+| Storage drive (HDD/SSD) | 10 GB
+| Video card (GPU) | AMD Radeon R7 200
+
+## Notes
+- ↑ Unity engine build: 4.3.4f1
+- ↑ When running this game without elevated privileges (Run as administrator option), write operations against a location below %PROGRAMFILES%, %PROGRAMDATA%, or %WINDIR% might be redirected to %LOCALAPPDATA%\VirtualStore on Windows Vista and later (more details).
+
+## References
+- ↑ Verified by User:Anonymous on 2016-07-19
+- ↑ Oddworld: New ’n’ Tasty - skip intro videos, page 1 - Forum - GOG.com - last accessed on 2025-03-02
+- ↑ 3.0 3.1 Oddworld: New 'n' Tasty Patch 1.02 Released
+- ↑ WSGF CivilWolf Oddworld AR Fix - last accessed on May 2023
+- ↑ How to switch off lens dirt, bloom and glow in New 'n' Tasty - last accessed on May 2023
+- ↑ Oddworld: New 'n' Tasty Patch 1.06 Released On Steam - last accessed on May 2023
+
+Categories:
+- Windows
+- OS X
+- Linux
+- REAL AI Level 0 games
+- One-time game purchase
+- DLC
+- No microtransactions
+- Singleplayer
+- Side view
+- Direct control
+- Stealth
+- Platform
+- Sci-fi
+- Games
+- Pages needing references

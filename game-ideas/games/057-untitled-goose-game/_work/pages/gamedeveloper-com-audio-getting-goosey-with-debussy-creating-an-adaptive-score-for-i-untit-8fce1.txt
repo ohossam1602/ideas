@@ -1,0 +1,124 @@
+ADDRESS: https://www.gamedeveloper.com/audio/getting-goosey-with-debussy-creating-an-adaptive-score-for-i-untitled-goose-game-i-
+READ ON: 2026-12-25
+
+# Getting goosey with Debussy: Creating an adaptive score for Untitled Goose Game
+
+- Audio
+- News
+
+# Getting goosey with Debussy: Creating an adaptive score for Untitled Goose Game
+
+Untitled Goose Game composer Dan Golding explains how Debussy's Preludes were broken down and reworked to create a charming adaptive score.
+
+Chris Kerr,Contributor
+September 24, 2019
+
+schedule2 Min Read
+
+expand_content
+
+There's a lot to love about Untitled Goose Game, but we're particularly enamored with it for giving us the chance to honk fear into the hearts of unwitting villagers while listening to the marvelous compositions of Debussy.
+
+Yep, for those of you who weren't aware, those flavorsome piano jingles that react to your every waddle, honk, and flap in Untitled Goose Game have been adapted from Debussy's Preludes. By turning some of the classic solo piano pieces into an adaptive soundtrack, developer House House manages to elevate the entire experience by gifting players their very own musical narrator.
+
+How though, did the studio manage to deconstruct and re-shape the Preludes into such a wonderfully responsive score? In a recent interview with The Verge, Goose Game composer Dan Golding explained the process involved creating two versions of each Prelude used (six in total) to create a 'low energy' version and a normal version.
+
+Those two tracks were then divided into sections or 'stems' and given a healthy dose of reverb to allow them to be blended together more easily. "I exported each of these stems so that the reverb rings out as much as it can," commented Golding, explaining how different stems were tweaked. "Each of these stems, they’re not the same length, even though they’re the same musical length. You can play them over the top of each other, and it just sounds like the piano is holding down the sustain pedal."
+
+Golding then matched each stem to different in-game states: a silent state, which occurs when the Goose is just mulling about; a low-energy state, performed when our feathered friend is planning sweet hijinks; and finally an active state, which comes into play when the rambunctious gosling is being chased.
+
+As shown in the tweet below, it's a technique that allows the soundtrack to switch-up in an instant, bringing personality and humor to each encounter. According to Golding, it's also a practice that means every single player will hear their own slightly unique version of Goose Game's soundtrack.
+
+To learn more about the process, be sure to check out the full article over on The Verge.
+
+Reactive soundtrack of the year. pic.twitter.com/b58WxkILRF
+— Gareth Damian Martin (@JumpOvertheAge) September 23, 2019
+
+## About the Author
+
+Chris Kerr
+
+Contributor
+
+Game Developer's former news editor Chris Kerr is an award-winning reporter with over a decade of experience in the game industry. His byline has appeared in notable print and digital publications including Edge, Stuff, Wireframe, International Business Times, andPocketGamer.biz. Throughout his career, Chris has covered major industry events including GDC, PAX Australia, Gamescom, Paris Games Week, and Develop Brighton.
+
+See more from Chris Kerrchevron_right
+
+## Daily news, dev blogs, and stories from Game Developer straight to your inbox
+
+### Latest News
+More Newschevron_right
+
+Business
+
+Steam tightens rules around third-party events, eliminates Next Fest replacementsSteam tightens rules around third-party events, eliminates Next Fest replacements
+
+byImran Khan
+
+Dec 22, 2026
+
+2 Min Read
+
+More News
+
+Keep up with the latest News, Interviews, and Talk Coverage from GDC Festival of Gaming right here on Game Developer
+
+READ ON
+
+podcasts
+Latest Podcasts
+
+GDC Side Quest - What Wordle and Connections Taught the New York Times about making Crossplay
+Dec 24, 2026
+
+End-of-year reflections on 2026, ft. Mark DeLoura
+Dec 11, 2026
+
+Is Control Resonant's protagonist a 'sad wet man?' ft. Mikael Kasurinen
+Nov 20, 2026
+
+Development secrets of Dressmaker, ft. Ruan Rothmann & Sara Laubscher
+Nov 13, 2026
+
+A second 2026 State of the Game Industry survey? It can happen! ft. Beth Elderkin & Imran Khan
+Nov 12, 2026
+
+See allchevron_right
+
+### Game Developer Collective
+Morechevron_right
+
+Business
+
+Games that sell DLC and in-app purchases appear to benefit most from subscription servicesGames that sell DLC and in-app purchases appear to benefit most from subscription services
+
+byBryant Francis
+
+Jan 27, 2026
+
+3 Min Read
+
+Business
+
+Devs are more worried than ever that generative AI will lower the quality of gamesDevs are more worried than ever that generative AI will lower the quality of games
+
+byBryant Francis
+
+Sep 16, 2025
+
+4 Min Read
+
+More
+
+### Game Design & Marketing Highlights
+See Morechevron_right
+
+Mobilepodcasts
+
+GDC Side Quest - What Wordle and Connections Taught the New York Times about making CrossplayGDC Side Quest - What Wordle and Connections Taught the New York Times about making Crossplay
+
+Business
+
+Steam tightens rules around third-party events, eliminates Next Fest replacementsSteam tightens rules around third-party events, eliminates Next Fest replacements
+
+See More

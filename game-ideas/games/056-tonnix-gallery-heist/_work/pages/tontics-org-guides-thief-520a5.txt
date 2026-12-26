@@ -1,0 +1,72 @@
+ADDRESS: https://tontics.org/guides/thief/
+READ ON: 2026-12-25
+
+# Tontics: Gallery Heist Thief Guide — NPC Disguises
+
+# Tontics: Gallery Heist thief and NPC disguise guide
+
+Checked 2026-12-17 · sources at the bottom of the page
+
+As a thief your disguise is your behaviour: walk at visitor pace, stop at paintings, sit on benches, and never run where a guard can see. Split the jobs across your team — photographer, painter, cutter, runner — and keep sprinting for the final dash to the van.
+
+A long white gallery packed with visitors; any one of them could be a thief. Screenshot from the Steam store page.
+
+## Blend in: how NPCs move
+
+The gallery holds a hundred computer-controlled visitors. They wander slowly, stop to look at art, sit down, and drift between rooms. Security cannot see names or outlines, so the only thing that gives you away is acting unlike them. The fan wiki lists the visitor models as Tony, Rosie, Gus, Nora and Bert, all cosmetic and all the same speed, so no disguise is faster than another.
+
+Good habits: pause in front of a painting before you photograph it, walk away from the camera instead of snapping it shut, and let a crowd pass between you and a guard before you open a drawer.
+
+Where will she hide? A thief looks for a quiet spot among the visitors before the guards close in. Posted 2026-12-13 on the developer's YouTube channel @tonticsgame. Watch on YouTube
+
+## A four-person heist plan
+
+Team split suggested by the fan wiki (1 source); adapt it to your lobby size.
+| Role in the team | Carries | Job
+| Scout / photographer | Camera | Finds the target, takes the reference photo, watches guard routes
+| Forger | Paint Supplies | Hides somewhere quiet and paints the copy past the Likeness line
+| Cutter | Utility Knife + Tape | Cuts the original and tapes the fake in one visit
+| Runner / escort | Canvas roll | Carries the roll to the van; keeps CHARGE ready for a rescue
+
+## Getting into locked rooms
+- Keycard: lift it from a guard's pocket. The Steam achievement "Pickpocket" confirms this exists.
+- Code door: the keypad needs 3 digits; sticky notes around the gallery reveal them, and the "Collector" achievement rewards finding all three yourself.
+- Brass keys open ordinary locked doors and take an inventory slot (wiki, 1 source).
+- All items and where they turn up are in the tools & items table.
+
+A thief examines a portrait; the HUD shows sticky-note digits 7, 3 and 9 on the right. Screenshot from the Steam store page.
+
+## The run to the van
+
+Once the fake is taped in, the roll is the hot item. Steam describes throwing the rolled original into the getaway van, and the "Last-Second Heist" achievement rewards doing it in the final 10 seconds, so late deliveries are allowed. This is the one moment where running is worth the risk.
+
+If a guard grabs a teammate, shoulder-charge the guard to make them drop your friend ("Dirty Harry" achievement). The wiki gives the key as T or middle mouse with a cooldown of roughly 28 seconds. More on rescues in jailbreak and ghost mode.
+
+## Questions people ask
+
+How do thieves win in Tontics?
+
+By getting stolen paintings' rolled canvases into the getaway van before Security arrests them. Hanging a fake keeps the theft hidden longer.
+
+Can guards see who the thieves are?
+
+Not by name or outline. Thieves look like the AI visitors; behaviour and noise give them away.
+
+What gives a thief away fastest?
+
+Running, jumping, the camera shutter sound, talking near a guard, and an empty frame on the wall.
+
+## Sources
+
+I separated hard rules from tactics on purpose. The rules — 100 AI visitors, "run, jump or act strange and every guard is onto you", the five steps, the van — come from Steam and the developer's Shorts. The team split, room names and the CHARGE cooldown come from the fan wiki alone, so I mark those "1 source" and treat them as a starting plan, not gospel.
+
+Limitation: route and timing advice is wiki-sourced tactics, and gallery layouts may shift with updates.
+- Steam store page, Tontics: Gallery Heist — blending rule, van, crowd of 100 (checked 2026-12-18)
+- Steam achievement stats (historical table captured 17 Dec 2026) — Pickpocket, Collector, Dirty Harry, Last-Second Heist achievements (checked 2026-12-18)
+- Developer YouTube channel @tonticsgame — the "Where will she hide?" Short (checked 2026-12-17)
+- YouTube Short: How to steal a painting in 5 steps — the five steps (checked 2026-12-18)
+- tonticsgalleryheist.wiki (independent fan wiki) — team split, visitor model names, brass keys, CHARGE key and cooldown (wiki only) (checked 2026-12-18)
+
+## Keep reading
+
+Forgery & Likeness % Paint the fake fast enough to matter. Security guide Know what the other side looks for. Thief achievements Filter the table to the 22 thief-side unlocks.

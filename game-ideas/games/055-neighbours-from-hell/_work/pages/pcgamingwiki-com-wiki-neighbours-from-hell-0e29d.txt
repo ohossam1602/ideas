@@ -1,0 +1,237 @@
+ADDRESS: https://www.pcgamingwiki.com/wiki/Neighbours_from_Hell
+READ ON: 2026-12-25
+
+# Neighbours from Hell
+
+- Page
+- Discussion
+- Read
+- View source
+- View history
+
+# Neighbours from Hell
+
+From PCGamingWiki, the wiki about fixing PC games
+
+Neighbours from Hell
+
+| Developers
+| | JoWood Vienna
+| Publishers
+| 2003-2011 | JoWood Productions
+| 2011-2016 | Nordic Games
+| 2016-2020 | THQ Nordic
+| 2020-present | HandyGames
+| Retail (North America) | Encore
+| 2003 Retail (Russia) | Buka Entertainment
+| 2006 Retail (Russia) | Russobit-M
+| Release dates
+| Windows | June 20, 2003
+| macOS (OS X) | June 22, 2017
+| Reception
+| Metacritic | 69
+| IGDB | 72
+| AI usage
+| REAL | AI Level: 0 (No AI)
+| Taxonomy
+| Monetization | One-time game purchase
+| Microtransactions | None
+| Modes | Singleplayer
+| Pacing | Real-time
+| Perspectives | Side view
+| Controls | Point and select
+| Genres | Adventure, Stealth
+| Art styles | Cartoon
+| Themes | Comedy
+| Series | Neighbours from Hell
+
+| Neighbours from Hell
+| Neighbours from Hell | 2003
+| Neighbours from Hell 2: On Vacation | 2004
+| Neighbours Back from Hell | 2020
+| ## Contents; 1 Availability; 1.1 Demo; 2 Game data; 2.1 Configuration file(s) location; 2.2 Save game data location; 2.3 Save game cloud syncing; 3 Video; 4 Input; 5 Audio; 5.1 Localizations; 6 Issues fixed; 6.1 Game hangs at intro screen; 6.2 Low sound quality despite the "High sound quality" setting; 7 Other information; 7.1 AI usage; 7.2 API; 7.3 Middleware; 7.4 Modding; 8 System requirements; 9 Notes; 10 References
+
+Neighbours from Hell is a singleplayer side view adventure and stealth game in the Neighbours from Hell series.
+
+General information
+
+Official website
+
+GOG.com Community Discussions for game series
+
+GOG.com Support Page
+
+Steam Community Discussions
+
+## Availability
+| Source | DRM | Notes | Keys | OS
+| Retail | | SecuROM DRM | |
+| Epic Games Store | | Packaged with Neighbours from Hell 2: On Vacation and Neighbours Back from Hell. Original versions are located in <path-to-game>/NFH Originals. DRM-free when launched directly from executable. | |
+| GOG.com | | Packaged with Neighbours from Hell 2: On Vacation and Neighbours Back from Hell. | |
+| Steam | | Packaged with Neighbours from Hell 2: On Vacation and Neighbours Back from Hell. | |
+| GamersGate (unavailable) | | | |
+| Humble Store (unavailable) | | Includes Neighbours from Hell 2: On Vacation. | |
+| Mac App Store (unavailable) | | | |
+
+### Demo
+
+A free demo is available here.
+
+It includes the tutorial and two episodes from the first season.
+
+## Game data
+
+### Configuration file(s) location
+| System | Location
+| Windows | %USERPROFILE%\Documents\JoWooD\NFH1\gameoptions.xml %USERPROFILE%\Documents\JoWooD\Neighbours From Hell 1\gameoptions.xml
+| macOS (OS X) |
+| Steam Play (Linux) | <SteamLibrary-folder>/steamapps/compatdata/260750/pfx/[Note 1]
+
+### Save game data location
+| System | Location
+| Windows | %USERPROFILE%\Documents\JoWooD\NFH1\userdata.ngh %USERPROFILE%\Documents\JoWooD\Neighbours From Hell 1\userdata.ngh
+| macOS (OS X) |
+| Steam Play (Linux) | <SteamLibrary-folder>/steamapps/compatdata/260750/pfx/[Note 1]
+
+### Save game cloud syncing
+| System | Native | Notes
+| Epic Games Launcher | |
+| GOG Galaxy | |
+| OneDrive | | Requires enabling backup of the Documents folder in OneDrive on all computers.
+| Steam Cloud | |
+
+## Video
+
+In-game options menu
+| Graphics feature | State | Notes
+| Widescreen resolution | | Only 800x600 supported.
+| Multi-monitor | |
+| Ultra-widescreen | |
+| 4K Ultra HD | |
+| Field of view (FOV) | |
+| Windowed | | Edit %USERPROFILE%\Documents\JoWooD\NFH1\gameoptions.xml and set fullscreen="false"
+| Borderless fullscreen windowed | | See the glossary page for potential workarounds.
+| Anisotropic filtering (AF) | | See the glossary page for potential workarounds.
+| Anti-aliasing (AA) | | See the glossary page for potential workarounds.
+| High-fidelity upscaling | | See the glossary page for potential workarounds.
+| Frame generation | | See the glossary page for potential workarounds.
+| Vertical sync (Vsync) | | See the glossary page for potential workarounds.
+| 60 FPS and 120+ FPS | | Uncapped. Animations vinculated to low framerate.
+| High dynamic range display (HDR) | |
+| Color blind mode | | See the glossary page for potential alternatives.
+
+## Input
+| Keyboard and mouse | State | Notes
+| Remapping | | See the glossary page for potential workarounds.
+| Mouse sensitivity | |
+| Mouse acceleration | |
+| Mouse input in menus | |
+| Keyboard and mouse prompts | |
+| Mouse Y-axis inversion | |
+| Controller | |
+| Controller support | |
+
+## Audio
+| Audio feature | State | Notes
+| Separate volume controls | | Overall, music
+| Surround sound | |
+| Subtitles | | Gibberish for speech.
+| Closed captions | |
+| Mute on focus lost | |
+| Royalty free audio | |
+
+### Localizations
+| Language | UI | Audio | Sub | Notes
+| English | | | |
+| Simplified Chinese | | | | Retail only.
+| Czech | | | | Retail only; download
+| French | | | |
+| German | | | |
+| Hungarian | | | |
+| Polish | | | |
+| Russian | | | |
+| Spanish | | | |
+| Brazilian Portuguese | | | | Fan translation by GameVicio; download.
+| Ukrainian | | | | Fan translation by ripper1692, download.
+
+## Issues fixed
+
+### Game hangs at intro screen
+| Edit game configuration
+| Open %USERPROFILE%\Documents\JoWooD\NFH1\gameoptions.xml.; Set backbuffer="1"
+
+### Low sound quality despite the "High sound quality" setting
+| Replace the sfxdata.bnd file
+| Go to <path-to-game>\data.; Delete or rename the sfxdata.bnd file.; Copy the sfxdatahigh.bnd file and paste it in the same location.; Rename the copy file to sfxdata.bnd. Notes Regardless of the settings, the sound quality will be high.
+
+## Other information
+
+### AI usage
+| Rating | Explanation
+| | No intentional AI usage in production. Programs with AI features ok if those features are not used. Note that this is not just generative AI, but ALL AI. You may be surprised what features are supported by AI, such as automatic transcription, automated green screen effects, etc.
+
+This game was released before the existence of generative AI.
+
+### API
+| Technical specs | Supported | Notes
+| DirectDraw | |
+| Executable | 32-bit | 64-bit | Notes
+| Windows | | | 32-bit executables may need the LAA flag applied to work properly on modern machines.
+| macOS (OS X) | | |
+
+### Middleware
+| | Middleware | Notes
+| Audio | Miles Sound System | 6.5b
+
+### Modding
+
+The game data is stored in <path-to-game>\data\gamedata.bnd. This file is actually a ZIP archive with XML game data inside.
+
+## System requirements
+| Windows | macOS (OS X)
+| Windows
+| | Minimum | Recommended
+| Operating system (OS) | 95, 98, ME | 2000, XP
+| Processor (CPU) | Intel Pentium MMX 166 MHz | Intel Pentium II 266 MHz
+| System memory (RAM) | 64 MB | 128 MB
+| Storage drive (HDD/SSD) | 130 MB |
+| Video card (GPU) | 16 MB of VRAM DirectX 8 compatible |
+| Sound (audio device) | DirectX 8 compatible |
+| macOS (OS X)
+| | Minimum
+| Operating system (OS) | 10.6.6
+| Processor (CPU) |
+| System memory (RAM) |
+| Storage drive (HDD/SSD) | 227.9 MB
+
+## Notes
+- ↑ 1.0 1.1 Notes regarding Steam Play (Linux) data:
+- File/folder structure within this directory reflects the path(s) listed for Windows and/or Steam game data.
+- Games with Steam Cloud support may also store data in ~/.steam/steam/userdata/<user-id>/260750/.
+- Use Wine's registry editor to access any Windows registry paths.
+- The app ID (260750) may differ in some cases.
+- Treat backslashes as forward slashes.
+- See the glossary page for details on Windows data paths.
+
+## References
+- ↑ GOG.com Community Discussions - Windows 7 compatible? - last accessed on May 2023
+- ↑ Verified by User:Orzelek303 on 2018-02-11
+- ↑ Verified by User:Orzelek303 on 2018-02-09
+
+Official README file.
+
+Categories:
+- Windows
+- OS X
+- REAL AI Level 0 games
+- One-time game purchase
+- No microtransactions
+- Singleplayer
+- Real-time
+- Side view
+- Point and select
+- Adventure
+- Stealth
+- Cartoon
+- Comedy
+- Games

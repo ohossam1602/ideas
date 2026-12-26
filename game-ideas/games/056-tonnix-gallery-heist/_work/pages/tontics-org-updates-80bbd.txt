@@ -1,0 +1,79 @@
+ADDRESS: https://tontics.org/updates/
+READ ON: 2026-12-25
+
+# Tontics: Gallery Heist Updates & Patch Notes
+
+# Tontics: Gallery Heist updates and patch notes
+
+Checked 2026-12-18 · sources at the bottom of the page
+
+The game launched on 16 Dec 2026. The only post-launch update so far is public lobbies, announced by the developer the same day — restart Steam to get it. Steam's news feed had no numbered patch notes as of 18 Dec 2026.
+
+The gallery reception area, where every round begins. Screenshot from the Steam store page.
+
+## Timeline
+
+Developer posts and store events, newest last.
+| Date | Event | Status
+| 9 Dec 2026 | Countdown Short "Did you hear the news? December 16" on the developer's YouTube channel | 1 source
+| 11–15 Dec 2026 | Daily Shorts: NPC disguise, ghost, "Meet Rocco", hide-and-seek teasers | 1 source group (developer channel)
+| 14 Dec 2026 | Gameplay trailer (about 1 minute 12 seconds) on the Steam page | 2 sources
+| 15 Dec 2026 | Developer replies: not on GeForce NOW at launch; AI-assisted art explained | 1 source each
+| 16 Dec 2026 | Steam launch — Windows PC, $6.99 with 25% off, 43 achievements, 12 languages | 2 sources
+| 16 Dec 2026 | Public lobbies update — "PUBLIC LOBBIES ARE NOW LIVE!"; close and reopen Steam | 1 source (developer post)
+| 26 Dec 2026, 18:00:38 UTC | Steam launch-discount deadline; fan wiki says Dec 27 without specifying a time zone | 2 sources
+
+## The public lobbies update
+
+At launch the only way in was a lobby code shared between friends, and launch-day reviews said so bluntly. The developer's pinned post the same day announced public lobbies so you can team up with strangers, and asked players to close and reopen Steam to receive the update. It did not describe how rooms are matched or which regions are used. For how lobbies work now, see multiplayer.
+
+A busy gallery round — public lobbies make full 8-player rooms easier to fill. Screenshot from the Steam store page.
+
+## Open player reports
+
+Threads on the Steam forums, 16–17 Dec 2026, without developer replies at the time.
+| Report | Where | More
+| 60 FPS cap | Steam discussions | System requirements
+| Windows 11 error 0x11C7 at launch | Steam discussions | System requirements
+| Paint on the floor cannot be picked up after cutting | Steam discussions | Forgery guide
+| Jail drop difficulty, cut sensitivity, item visibility | Steam feedback thread | Review
+
+## Where updates will appear
+- Pinned posts in the Steam discussions.
+- The game's Steam news hub.
+- The Discord server linked from Steam and r/tontics — see community.
+
+## Questions people ask
+
+When did Tontics: Gallery Heist come out?
+
+16 Dec 2026, on Steam for Windows PC.
+
+Are there patch notes?
+
+No numbered patch notes yet. The only post-launch change announced is public lobbies (16 Dec 2026).
+
+Is there a roadmap?
+
+None has been published as of 18 Dec 2026.
+
+## Sources
+
+I treat the developer's pinned Steam post as the patch record because the Steam news feed was empty on 18 Dec 2026, and SteamDB's build history sits behind a bot check I chose to respect. Player bug threads go in their own table, separate from the developer timeline, so a forum report is never mistaken for an acknowledged issue.
+
+Limitation: build numbers are unavailable, so this timeline lists dates and announcements only.
+- Developer post: "PUBLIC LOBBIES ARE NOW LIVE!" — public lobbies post (checked 2026-12-18)
+- Developer reply: GeForce NOW at launch — GeForce NOW reply (checked 2026-12-18)
+- Developer reply: "No AI is used while you play" — AI-art reply (checked 2026-12-18)
+- Steam news hub for the game — empty news feed (checked 2026-12-18)
+- Developer YouTube channel @tonticsgame — countdown and teaser Shorts (checked 2026-12-17)
+- Steam store page, Tontics: Gallery Heist — launch, trailers, discount timer (checked 2026-12-18)
+- Player thread: 60 FPS limit — 60 FPS thread (checked 2026-12-18)
+- Player thread: 0x11C7 launch block on Windows 11 — 0x11C7 thread (checked 2026-12-18)
+- Player thread: paint on the floor after cutting — paint pickup thread (checked 2026-12-18)
+- Player thread: "Nice game, some thoughts" (with public-lobbies reply) — feedback thread (checked 2026-12-18)
+- tonticsgalleryheist.wiki (independent fan wiki) — trailer length and discount date (wiki) (checked 2026-12-18)
+
+## Keep reading
+
+Multiplayer Public lobbies and codes. Review How the update may shift the score. Price Discount deadline in your time zone.

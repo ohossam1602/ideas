@@ -1,0 +1,355 @@
+ADDRESS: https://en.wikipedia.org/wiki/The_Last_Guardian
+READ ON: 2026-12-25
+
+# The Last Guardian - Wikipedia
+
+From Wikipedia, the free encyclopedia
+
+2016 video game
+
+For other uses, see The Last Guardian (disambiguation).
+
+2016 video game
+| The Last Guardian
+
+| Developers | Japan Studio; GenDesign
+| Publisher | Sony Interactive Entertainment
+| Director | Fumito Ueda
+| Producers | Kazunobu Sato; Fumito Ueda
+| Designer | Masanobu Tanaka
+| Programmer | Makoto Izawa
+| Artists | Shunpei Suzuki; Yutaro Sakai
+| Writers | Fumito Ueda; Masami Tanji; Yuta Kimura
+| Composer | Takeshi Furukawa
+| Platform | PlayStation 4
+| Release | 6 December 2016
+| Genre | Action-adventure
+| Mode | Single-player
+
+The Last Guardian[a] is a 2016 action-adventure game developed by Japan Studio and GenDesign and published by Sony Interactive Entertainment for the PlayStation 4. Players control a boy who befriends a giant legendary creature named Trico; the two must work together to escape the dangerous ruins of an ancient civilization.
+
+Team Ico began developing The Last Guardian in 2007. It was designed and directed by Fumito Ueda, and shares stylistic, thematic, and gameplay elements with his previous games, Ico (2001) and Shadow of the Colossus (2005). He employed the "design through subtraction" approach he had used for his previous games, removing elements that did not contribute to the core theme of the connection between the boy and Trico.
+
+Sony announced The Last Guardian at E3 2009 with a planned release in 2011 for the PlayStation 3. It suffered numerous delays; Ueda and other Team Ico members departed Sony, forming the studio GenDesign, and hardware difficulties moved the game to the PlayStation 4 in 2012, drawing speculation that it would not see release. Ueda and GenDesign remained as creative consultants, with Ueda as director and Sony's Japan Studio handling technical development. The Last Guardian was reintroduced at E3 2015. Upon release, it received praise for its art direction, story, and depiction of Trico, though some criticized the gameplay.
+
+## Gameplay
+
+The player controls the boy, who must care for and work with the large creature, Trico, using its animal instincts to solve puzzles.
+
+Like its predecessors Ico (2001) and Shadow of the Colossus (2005), The Last Guardian is a third-person game that combines action-adventure and puzzle elements. The player controls an unnamed boy who must cooperate with a half-bird-half-mammal creature the boy calls "Trico" to solve puzzles and explore areas.
+
+The boy can climb on structures, carry objects such as barrels, and operate mechanisms such as levers. Trico's size and agility allow it to reach areas that the boy cannot reach alone, and fight off guards who attempt to capture the boy. Conversely, certain obstacles, such as gates, or glass eyes that frighten Trico, prevent Trico from progressing, and must be removed by the boy. The boy must locate barrels to feed Trico when it is hungry, pet Trico to calm it after a battle, and remove spears thrown at Trico by enemies.
+
+Though the player initially has little command over Trico, the boy learns to command Trico to leap onto ledges or head in a certain direction, among other actions. Although players are encouraged to train Trico to move in the right direction, new areas can be discovered by letting Trico wander independently. At various points, the boy wields a reflective mirror that summons lightning from Trico's tail, which can be used to break certain objects.
+
+The player is returned to the last checkpoint if the boy is captured by guards, or if he falls from too great a height. Multiple playthroughs unlock additional costumes based on previous Ueda games.
+
+## Plot
+
+The Last Guardian's story is framed as a flashback told by an older man (voiced by Hiroshi Shirokuma) recounting his experience as a boy.
+
+The boy (voiced by Tatsuki Ishikawa [ja]) awakens in a ruined castle in a deep valley known as the Nest. He discovers an enormous creature called a Trico, chained and wounded. Though Trico is hostile, after the boy removes the spears from its body and feeds it, it begins to accept him. The boy unchains Trico and they explore the area, discovering a mirror-like shield that summons lightning-like energy from Trico's tail. The pair make their way through the castle ruins, evading the ghostly soldiers, and Trico's broken horns and wings slowly regrow.
+
+In a flashback, Trico flies to the boy's village and steals him from his dormitory. It flies back to the Nest, but is struck by lightning and chained up by the soldiers. In the present, Trico resuscitates the boy after a cave collapse. After fending off an attack from a second, armored creature, Trico and the boy enter a mysterious tower and discover a malevolent force, the "master of the valley", which manipulates creatures and soldiers. It summons several creatures of the same kind as Trico, which regurgitate stolen children into the tower and savage Trico, tearing off the end of its tail. The boy uses the mirror to summon energy from the severed tail segment and destroy the master of the valley, causing the creatures to plummet from the sky.
+
+Wounded, Trico takes the boy, near-death, and flies to his village. When the terrified villagers attack him the boy instructs Trico to leave. Years later, the boy, now grown, discovers the shield and raises it to the sky, sending a beam of light to the Nest, where Trico resides and appears to have had a child since.
+
+## Development
+
+In his previous game, Shadow of the Colossus, director Fumito Ueda recalled that he had expected players of Shadow of the Colossus to concentrate on Wander's relationship with Mono, the girl he sought to save. He was surprised by accounts of how much the players cared for Wander's horse, Agro, instead of the emotional interaction between Mono and the colossi that Wander must fight to save her. Ueda wanted to make the relationship between a human and a beast the central concept for his next game.
+
+As Trico functions similarly to the colossi the player climbs in Shadow of the Colossus, initial feedback from video game journalists described The Last Guardian to be a combination of Ico and Shadow of the Colossus; Ueda stated there was "a bit of each of those [games] in there". He described the relationship between the boy, Trico, and the guards as a game of rock-paper-scissors that changes throughout the game; at times, the boy needs Trico to protect him, while at others the situation is reversed. Though Ico and Shadow of the Colossus have a similar changing connection between pairs of characters, Ueda said there was more "dynamic range" in The Last Guardian.
+
+The Last Guardian is the first Team Ico game to use voice-over narration. As much of the game relies on non-verbal communication between the boy and Trico, Ueda felt the voice-over helped immerse the player in the mindset of the boy. It also provided a way to provide gameplay hints and other context to the player.
+
+During production, the developers considered an alternative ending in which Trico would fall from a cliff after being attacked by another creature, leaving the boy to make his way back to the village alone. Ueda ultimately chose an ending in which Trico returned the boy to his village. He also considered showing Trico running towards the camera in the final scene in response to a signal from the now-adult protagonist. The scene was instead darkened because of limited time to refine the animation and a preference for leaving the details to the player's imagination.
+
+### Design
+
+Ueda found that people were drawn to games with lifelike creatures, and felt The Last Guardian needed something similar to attract a broad audience. He wanted to create a virtual creature that behaved as realistically as possible, avoiding the unnatural behavior of other virtual animals. He based much of Trico's behavior on his childhood experiences growing up in a home full of animals. The final version of Trico is an amalgam of several creatures; the design was "deliberately unbalanced because looking strange was important", according to Ueda. The team wanted to avoid making the animal cute, and instead focused on realistic-looking behavior with "animal-like expressions". Trico's ears react with a cat-like "twitch" if they touch ceilings or other tall features, using mesh-based collision detection. The team added the ability to summon lightning from Trico's tail to have players understand Trico's "force and ferocity". Ueda described Trico as "adolescent", allowing the developers to add humor through its actions. The team used programmed key frame animations instead of more common motion capture techniques, allowing them to capture subtleties that would be difficult using live animal subjects.
+
+Whereas the team had designed the areas of previous games for the characters they had designed in advance, for The Last Guardian they made Trico as flexible as possible, allowing them to create levels and have Trico adapt to them. The size difference and interactions between the boy and Trico were informed by the limitations of the PlayStation; if the characters were of the same size, the team would have needed to determine the animation interactions for both, whereas Trico's size meant the boy's animations would not need to affect him much.
+
+Although the boy is less detailed than Trico, he was animated via key frame animation. He places hands on nearby walls, and reaches to pet Trico without player interaction. Ueda felt these animations were necessary to help convince the player of the game world. The animation system uses layers of animation that mimic real-life physics, taking advantage of the greater processing power of the PlayStation 4. The team considered making the player character a girl, but felt it would not be realistic that a female character would have enough stamina to climb Trico.
+
+To create the art and architecture, the team used the same "design through subtraction" method they had used to develop Ico and Shadow of the Colossus, removing elements they felt distracted from the core experience. Music is used sparingly to highlight key emotional moments, such as when Trico uses his tail to catch the boy as he falls from a collapsing platform. The game uses vertical space to emphasize the boy's small size.
+
+### Technical development
+
+Ueda had ideas for The Last Guardian around 2005 after completing Shadow of the Colossus. it entered active development in 2007, a year after the release of the PlayStation 3. The working title was Project Trico, revealed to the public due to a leaked video posted at PlayStation Lifestyle in 2008 that showed the current "Target Render" of the game at that time. Ueda had long considered the development time for Ico and Shadow of the Colossus, and had anticipated being able "to create something good in a short period of time" with The Last Guardian at the onset. By 2009, the development team had completed enough of the game for it to be showcased during the E3 2009, using an improved render of the same set pieces previously seen in the Target Render and later provided a short vertical slice of the game to the press for the Game Developers Conference in early March 2011. Ueda had considered including this demo on the then-upcoming remastered The Ico & Shadow of the Colossus Collection, though it was ultimately not included.
+
+The Last Guardian game engine builds on the team's previous development of A.I. processing from Ico and transformative collisions from Shadow of the Colossus. It is the first Team Ico game to use a full physics engine, Havok. According to Ueda, the effect of wind was modeled separately for each of Trico's feathers. Yasuhide Kobayashi, vice president of Japan Studio, stated that the title The Last Guardian was chosen to appeal to the larger demographic markets in the United States and Europe for the PlayStation 3, hoping to avoid the cultural problems in title and artwork blamed for Ico's low sales in western countries.
+
+Behind the scenes, the development of The Last Guardian was considered slow by Shuhei Yoshida, the president of Sony Computer Entertainment Worldwide. Yoshida explained that the vision for The Last Guardian was based on a video prepared by Ueda to demonstrate the concepts and style, a process Ueda had used for Ico, and Sony wanted to stay true to that vision. Team Ico, which is a small studio compared to other Sony studios in Japan or other Western developers, were struggling with achieving Ueda's vision for the game on the PlayStation 3 hardware. In 2015 Yoshida revealed that the previous 2009 trailer was "specced up", running at a much lower frame rate on the PlayStation 3 and sped up for the presentation. Around 2011, Sony brought in many of their core development teams such as Santa Monica Studios to review the code and try to improve the performance. In 2012, with Sony preparing to announce the PlayStation 4 and still recognizing the sluggish development of the PlayStation 3 version of the game, it was decided to change the target platform to the PlayStation 4 so that Ueda's concept could be fully realized. Ueda stated that this choice was primarily Sony's decision, speculating that the PlayStation 3 version of the game at this point would still have been sufficient to convey his concept. Following the target platform switch, Ueda and other members of Team Ico were not as involved with the process, as other teams worked to take the highly customized PlayStation 3 code to adapt it to the PlayStation 4; this included the help of PlayStation 4 lead architect Mark Cerny. With the reintroduction of the game at the E3 2015, Yoshida explained that the game engine is now fully running at speed on the PlayStation 4 and that the remainder of the development lies with the game designers to complete.
+
+Development was hampered by Ueda's departure from Sony in December 2011. With Sony's decision to delay the release early that year, Ueda and other Sony and Team Ico employees opted to leave Sony. Ueda stated in 2013 interview that his departure from Sony was due to feeling "a sense of crisis within myself about a lot of things" on news of the delay. Some of those that departed Sony went on to other projects. For example, executive producer Yoshifusa Hayama joined Bossa Studios to work on social/mobile games, while two Team Ico artists joined an indie startup studio Friends & Foes to develop their first game, Vane, which has been compared visually to The Last Guardian. Ueda and other former Team Ico members, including Jinji Horagai, the lead programmer from Ico and Shadow of the Colossus, created a new studio, GenDesign. In founding the studio, they were faced with a choice, according to Ueda: "Do we try to create something new, or do we keep going, providing support on The Last Guardian?" GenDesign opted to commit themselves to helping Sony complete The Last Guardian through contract and working alongside Sony's internal studio, Japan Studio. Under this arrangement, GenDesign developed the creative content, such as character design and animation and level design, which was then put into place via Japan Studio, with Ueda maintaining oversight on the completed project.
+
+Ueda stated that the final game, as of June 2016, still represents the initial vision he had for The Last Guardian at its onset. The transition from the PlayStation 3 to 4 only improved how the game looked, but did not change how it played. Ueda stressed it was important during the extended development cycle to keep the question "what kind of game do I want to play?" at the forefront, and to remember that the game needed to be targeted at players experiencing it for the first time rather than developers that had played it through over and over. However, the version of Trico the developers were creating for the PlayStation 3 platform actually had more motion patterns than the PlayStation 4 version did, as they were unable to transfer everything due to transition time issues.
+
+In a post-release symposium, lead animator Masanobu Tanaka said the team had experimented with procedural animation in Shadow of the Colossus. Greater processing power allowed the developers to make more complex adjustments to movement during play.
+
+### Music
+
+The Last Guardian's original score was written, orchestrated, conducted, and co-produced by Takeshi Furukawa. Furukawa had joined the soundtrack development around 2011, near the same time that the game was being transitioned to the PlayStation 4. Furukawa had been invited to participate by Tommy Kikuchi, the music director for Shadow of the Colossus. During the platform transition, much of the creative work had been put on hold, and Furukawa did not spend extensive effort on the composition until about 2013, three years prior to release. He completed his compositions in early 2016.
+
+Furakawa stated that Ueda trusted him with freedom to compose the music and providing only a broad direction of a cinematic soundtrack and some specific directorial notes. While he was aware of the reputation of the soundtracks by Michiru Oshima and Kow Otani for Ico and Shadow of the Colossus, respectively, and wanted to have The Last Guardian's soundtrack to be similarly unique, Furukawa opted to avoid using these previous works and instead drew his own inspirations primarily from works with a "muted aesthetic", such as Impressionist art and music and French cinema. Furakawa wanted to avoid overstating the emotional aspect, which he felt was already sufficiently conveyed through the gameplay and animation, and instead kept the music restrained except during key narrative elements or in specific locales. Furukawa did not have to adapt his score significantly to account for changes in story and game direction since these elements were still made within Ueda's vision. He worked with audio lead Tsubasa Ito frequently to review the status and use of his scored compositions.
+
+In a 2023 interview with The Guardian, composer Takeshi Furukawa said the production team hoped a Western orchestral sound would appeal to a wider audience. He recalled leaving some of the boy's exchanges with Trico unscored because he thought accompanying their actions with music could make them seem childish.
+
+The performance of the soundtrack was conducted by Furukawa with the London Symphony Orchestra, the Trinity Boys Choir, and London Voices, and was recorded at Lyndhurst Hall. The 19-track Composer's Choice Edition soundtrack was released digitally alongside the game on the PlayStation 4 Music App, and later on other digital retailers. A 24-track CD version of the soundtrack was released by TEAM Entertainment on 21 December 2016. In addition, a two-disc vinyl LP edition was published by iam8bit in 2017.
+
+## Release
+
+Shawn Layden formally reintroduced The Last Guardian at the beginning of Sony's E3 2015 conference. Sony affirmed that that game was now slated for release on the PlayStation 4 with a 2016 release date. Sony also assured fans that Ueda remained a main developer despite his prior departure from Sony. According to Chris Plante of Polygon, the gameplay presented shows the same gameplay from previous demos, where the young boy and the large creature work together to solve various platforming puzzles. The presentation at E3 2015 was based on the milestone of the game being fully playable, affirmed by selected members of the press, though Yoshida stated they did not do a live gameplay demo as the artificial intelligence behavior of the animal creature could be sporadic and impact the demonstration. Ueda said that the fundamentals of the gameplay had not changed from the original PlayStation 3 version to the PlayStation 4, only that with the more-powerful PlayStation 4, they were able to put more detail into the characters and the environment.
+
+Though the demo was not playable at the 2015 Tokyo Game Show, visitors could interact with a projected Trico. Part of Sony's display for the game including a full-screen version of Trico that would respond in real time to the actions of the attendees as captured by a PlayStation Move camera. Tanaka recalled that the first version of the installation responded to colours because the team had not had time to prepare physical props.Yoshida stated that they had not shown much additional footage since the E3 2015 announcement as they believed that The Last Guardian is story-heavy and feared showing too much beyond that the game does exist and is playable.
+
+The Last Guardian was announced for a 25 October 2016 release in Japan and North America during Sony's presentation at E3 2016 in June, and was available in a playable form to attendees. In an interview with Kotaku during E3 2016, Ueda said the game was fully complete, and the only work remaining was fine-tuning visuals and cut-scenes. In September 2016, it was delayed to December, as the developers needed more time to fix bugs that had come up during the final production, according to Yoshida. By 21 October 2016, development concluded and the game was submitted for manufacturing. A patch for the PlayStation 4 Pro enabled high dynamic range and 4K resolution.
+
+In addition to regular retail copies, Sony released a "collector's edition" including an artbook, a soundtrack, and a statue of a resting Trico and the boy. The week prior to release, Sony's Joe Palmer stated that pre-order numbers were "exceeding expectations", including high interest in the collector's edition. A standalone demo version of The Last Guardian was released for the PlayStation VR on 12 December 2017; the virtual reality version allows the player to experience interacting with Trico from the viewpoint of the boy. After the launch of the PlayStation 5 in November 2020, players discovered that this game runs at 60 frames per second when playing an unpatched version from the PlayStation 4 disc.
+
+## Reception
+
+### Critical reception
+
+Reception
+
+Aggregate score
+| Aggregator | Score
+| Metacritic | 82/100
+
+Review scores
+| Publication | Score
+| Destructoid | 8.5/10
+| Edge | 9/10
+| Electronic Gaming Monthly | 7.5/10
+| Famitsu | 38/40
+| Game Informer | 8/10
+| GameRevolution | 3.5/5
+| GameSpot | 9/10
+| GamesRadar+ | 4.5/5
+| IGN | 7/10
+| Polygon | 7.5/10
+| USgamer | 4/5
+| VideoGamer.com | 9/10
+| The Guardian | 5/5
+| Time | 5/5
+
+The Last Guardian received "generally favorable" reviews, according to the video game review aggregator website Metacritic. Most reviewers praised the environment and story as some of its strongest elements, while the realism of the animal behavior that Trico exhibits was praised by some critics, yet others felt that the realism also hampered the gameplay causing impatience and frustration due to lack of immediate action by Trico when giving commands.
+
+GameSpot's Pete Brown praised the characters, their relationship and the story as important aspects, noting interactions with Trico and acting very independently at times by not knowing "if it's a concerted effort to test your patience for a lovable-yet-stubborn creature". However Brown felt that it added personality to Trico and "sympathy for both characters" in addition to their development within the story and for the player, "culminating in an enrapturing series of revelations that cements your attachment to their personalities". Tom Senior of GamesRadar called Trico "the greatest AI companion in games", in addition to the subtle use of visual and audio cues to add more character and its effect on the gameplay itself.
+
+Reviewing for The Guardian, Simon Parkin praised the design of Trico and its interactions with the world and puzzles, adding further emotional investment. He likened Trico to an "abuse survivor" due to being scared and imprisoned at the start of the game and the thoughtfulness and relationship development of its characters making it "a game, as much as anything, about rehabilitation through kindness and companionship". Chris Carter of Destructoid felt that the detail and realistic behavior of Trico and the boy were "emotive in a way that most developers wouldn't even attempt", potentially being the reason behind the long development, praising the effort put in by Fumito Ueda and the developers nonetheless. US Gamer's Jermey Parish believed that Trico as an in-game character with its own apparent volition was revolutionary in character design, and that the emotional relationship between Trico and the boy was something that could only be effectively done with the interactivity of a video game.
+
+In contrast, Marty Sliva of IGN was critical of Trico's behavior during puzzles combined with camera controls making sections more frustrating, particularly during interiors due to the cramped nature of certain levels and the size of Trico detracting from the experience, calling it "rare to even have to think about the camera in a third-person game in 2016, but I found myself constantly being pulled out of the experience trying to wrestle with my point of view". Sliva however still felt that the game succeeded in the attachment with its characters and delivered memorable moments despite its issues. Game Revolution's James Kozanitis found that there were moments that Trico would continue with traversing the environment and performing tasks even without player input, making the act of controlling Trico at times "ineffective and unnecessary".
+
+Reviewers also noted performance problems on default PlayStation 4 hardware. Eurogamer's Digital Foundry determined that the game ran into rendering issues and framerate drops on the PlayStation 4, while running at 1080p on the newer PlayStation 4 Pro provided a stable framerate. Philip Kollar of Polygon compared technical aspects to its predecessors release on the PlayStation 2 due to the long development across multiple generations of Sony consoles, stating that the game at times did take advantage of the PlayStation 4 hardware while in others, such as framerate and control issues made its age more noticeable. Sam Byford of The Verge commented that while framerate drops were common in Shadow of the Colossus, they were more acceptable based on the PlayStation 2 hardware of the time and the extent the game maximized out the console's hardware, while such issues on PlayStation 4 for The Last Guardian were less forgivable, making it feel like "a PS3 game that never really came together until the brute force of new hardware allowed the team to ship"; he contrasted this to Final Fantasy XV which had the game's engine rebuilt after its target platform was switched to eighth-generation consoles.
+
+The game was named on several year-end Game of the Year lists, including The New Yorker, Engadget, GameSpot, VG247, and Polygon. The Last Guardian received the Entertainment Division Grand Prize at the 21st Japan Media Arts Festival. Juror Masanobu Endo credited the camera with anticipating events and argued that even imperfectly timed slow motion could heighten their effect. He also described how Trico's familiar movements helped the player trust a fictional animal.
+
+In a retrospective first published in Edge, Chris Schilling compared the demands the game made on the player's patience with the resistance to player control in Ueda's earlier games. A 2023 poll conducted by GQ which surveyed video game journalists across the industry listed the title as the 88th best video game of all time.
+
+### Themes and analysis
+
+Heather Alexandra of Kotaku interpreted the need to leave Trico to find food and later climb onto its back as a way of showing how trust develops through distance and physical contact. Kaelan Doyle-Myerscough examined the different routes the same ruins offered the boy and Trico and the way the camera prolonged the boy's exposure to danger as he crossed a gap.
+
+Ida Broni Christensen contrasted the speed with which players gain control over a mechanical companion in Titanfall 2 with the gradual increase in the instructions the boy can give Trico. She argued that learning how to communicate with the creature lets the player participate in the development of trust between the characters. In recordings of four German-speaking players, linguist Hiloko Kato found that all four spoke more to Trico as they played. She interpreted their talk during roughly the first half hour as evidence of attachment, although the players continued to address Trico both as a pet and as a partner.
+
+### Reaction to delays
+
+Because of the lengthy development cycle and lack of updates from Sony, The Last Guardian was once considered to have been in development hell over its eight-year development period. Ueda and Yoshida would regularly report progress, but the title was notably absent from major video game conventions, including E3 and the Tokyo Game Show.
+
+Journalists also expressed concern about the potential release when The Last Guardian trademark had hit some critical milestones. In August 2012, about three years after the trademark had been filed in the United States, Sony had yet to produce a viable product under trademark law, and in February 2015, Sony failed to renew the North American trademark for The Last Guardian. Sony re-registered the trademark, noting that lack of a renewal was an administrative oversight, and the game was still in development.
+
+Prior to the reintroduction in 2015, some journalists expressed concern if The Last Guardian would be as much a landmark game as initially seen. Evan Narcisse for the website Kotaku opined that the lengthy delay of The Last Guardian's release since the 2009 reveal may have been harming the game's relevance on the contemporary market. Narcisse considered that the landscape of games had vastly changed since 2009, during which "by-the-numbers racers, shooters and action-adventure games dominated" the market and the expected emotional impact of The Last Guardian would have made it a stand-out game. Since then, the rise of more independent games such as Papo & Yo, Bastion, The Walking Dead, and Journey had created similar experiences to The Last Guardian, according to Narcisse. Leigh Alexander of Boing Boing agreed, noting that the delay of The Last Guardian had spanned a console generation, and other emotionally filled games have been offered in lieu of The Last Guardian. GamesIndustry.biz's Rob Fahey considered that both The Last Guardian and Final Fantasy XV, which also had a protracted development cycle lasting nearly a decade, represent the last remnants of game development practices from the early 2000s, challenged by the rise of mobile gaming, independent game development, and more efficient software development practices that change the nature and role of auteurs like Ueda and Final Fantasy's Tetsuya Nomura in game development.
+
+News writers were able to play The Last Guardian at E3 2016 and the 2016 Tokyo Game Show in the months before the release, and several expressed further concerns about the nature of the lengthy development period. Patrick Garrett, writing for VG247, found that the visuals felt flat and aged considering modern hardware capabilities, and expressed concern that while older gamers would readily purchase the game, The Last Guardian may not draw in enough newer gamers to be a commercial success. Digital Foundry, comparing the game from its initial Target Render from 2008, the 2009 trailer, the 2015 trailer, and the final game, found very few changes in the structure and nature, while observing several improvements and changes made to the rendering systems. Philip Kollar for Polygon, though still impressed with the characters, graphics, and core gameplay, found controlling the character difficult and managing the game's camera tricky, elements that made the game feel like a PlayStation 2 game rather than something on modern hardware. Wired's Chris Kohler found much of the demo to require patient observation of Trico's movements and puzzle solving, which, he commented, some players would appreciate but were elements that have slowly been phased out of action games over the last console generation, and other players may not have the patience for these. Brian Ashcraft of Kotaku also noted that the demo's pace was often set by how fast Trico would respond or react, which may test the patience of players looking for a more action-based experience.
+
+### Sales
+
+In the UK, The Last Guardian suffered lower than expected sales, debuting at number 7 in the weekly game sales charts. It debuted at number four in the Japanese video game sales charts, with 82,260 copies sold. The following week, it sold an additional 10,754 copies in Japan, bringing the total number of copies sold in the country to 93,014.
+
+### Awards
+| Year | Award | Category | Result | Ref.
+| 2015 | The Game Awards 2015 | Most Anticipated Game | Nominated |
+| 2017 | 20th Annual D.I.C.E. Awards | Adventure Game of the Year | Nominated |
+| Outstanding Achievement in Game Direction | Nominated
+| Outstanding Achievement in Animation | Nominated
+| Outstanding Achievement in Art Direction | Nominated
+| Outstanding Achievement in Character (Trico) | Won
+| Outstanding Achievement in Original Music Composition | Nominated
+| Outstanding Achievement in Sound Design | Nominated
+| 17th Game Developers Choice Awards | Best Narrative | Nominated |
+| Best Visual Art | Nominated
+| SXSW Gaming Awards | Excellence in Musical Score | Nominated |
+| Excellence in Animation | Nominated
+| Most Memorable Character (Trico) | Nominated
+| Excellence in Narrative | Nominated
+| 13th British Academy Games Awards | Artistic Achievement | Nominated |
+| Audio Achievement | Won
+| Music | Nominated
+| Original Property | Nominated
+
+## Notes
+- ↑ Known as Hitokui no Ōwashi Trico (人喰いの大鷲トリコ, Hitokui no Ōwashi Toriko; "Trico the Large Man-Eating Eagle") in Japan
+
+## References
+- ↑ John, Tracey (25 March 2009). "New Game From Team ICO Will Be Like 『Ico' [GDC 2009]". MTV Multiplayer. Archived from the original on 28 March 2009. Retrieved 2 June 2009.
+- ↑ Juba, Joe (5 December 2016). "Six Things The Last Guardian Borrows From Its Predecessors". Game Informer. Archived from the original on 27 June 2017. Retrieved 5 December 2016.
+- ↑ Famitsū staff (2009). "Hitokue no Ōwashi Trico". Shūkan Famitsū (in Japanese). Enterbrain.
+- 1 2 3 Stuart, Keith (19 June 2015). "The Last Guardian: Fumito Ueda's quest for epic minimalism". The Guardian. Archived from the original on 22 June 2015. Retrieved 22 June 2015.
+- 1 2 3 Miller, Ross (14 June 2016). "I fell in love with The Last Guardian's big friendly cat-dog-bird in less than a minute". The Verge. Archived from the original on 15 June 2016. Retrieved 14 June 2016.
+- 1 2 3 4 5 6 Takana, John (3 June 2016). "Fumito Ueda Talks Trico". IGN. Archived from the original on 13 September 2017. Retrieved 8 December 2016.
+- 1 2 3 4 Grifford, Kevin (2 March 2011). "Fumito Ueda Talks About Last Guardian's Impeccable Animation". 1UP.com. Archived from the original on 16 July 2016. Retrieved 2 March 2011.
+- 1 2 3 4 5 6 Maxwell, Ben (July 2016). "Altered Beast". Edge. No. 294. pp. 64–77.
+- ↑ Kollar, Phil (2 March 2011). "The Last Guardian". Game Informer. Archived from the original on 5 March 2011. Retrieved 2 March 2011.
+- ↑ Martin, Matt (7 December 2016). "The Last Guardian: how to unlock secret Ico, Shadow of the Colossus outfits and more". VG247. Archived from the original on 7 December 2016. Retrieved 7 December 2016.
+- ↑ Shuman, Sid (24 September 2010). "Team Ico Talks: Fumito Ueda on The Last Guardian, Shadow of The Colossus". Sony Computer Entertainment. Archived from the original on 20 August 2016. Retrieved 24 September 2010.
+- 1 2 3 Nutt, Christian (16 September 2010). "TGS: Reawakening The Last Guardian". Gamasutra. Archived from the original on 4 March 2016. Retrieved 16 September 2010.
+- ↑ Severino, Anthony (19 May 2009). "Project Trico Screenshots". PlayStation LifeStyle blog. Archived from the original on 21 May 2009. Retrieved 20 May 2009.
+- ↑ Matulef, Jeffrey (20 December 2016). "Can we talk about the ending of The Last Guardian?". Eurogamer. Archived from the original on 21 December 2016. Retrieved 20 December 2016.
+- 1 2 3 4 5 Klepek, Patrick (22 June 2016). "The Last Guardian's Designer Explains How He Stayed Motivated For Nine Years". Kotaku. Archived from the original on 22 June 2016. Retrieved 22 June 2016.
+- 1 2 3 4 Welsh, Oli (2 March 2011). "The Last Guardian". Eurogamer. Archived from the original on 7 March 2011. Retrieved 2 March 2011.
+- 1 2 Gallagher, James (16 September 2010). "Fumito Ueda Interview". Sony Computer Entertainment Europe. Archived from the original on 20 September 2010. Retrieved 16 September 2010.
+- 1 2 Brotherson, Corey (21 June 2016). "The Last Guardian: 5 Storytelling Secrets". PlayStation Blog. Archived from the original on 22 June 2016. Retrieved 21 June 2016.
+- ↑ Tanji, Masami (2018). "Special symposium with the staff of The Last Guardian Part 3: Fumito Ueda × Masanobu Tanaka". genDESIGN.
+- ↑ Shuman, Sid (18 November 2016). "The Last Guardian: New CG Trailer, Q&A". PlayStation Blog. Archived from the original on 18 November 2016. Retrieved 18 November 2016.
+- 1 2 Gonzalez, Annette (16 September 2010). "Ueda Provides Details On The Last Guardian". Game Informer. Archived from the original on 20 September 2010. Retrieved 16 September 2010.
+- 1 2 3 Stuart, Keith (19 June 2015). "The Last Guardian: Fumito Ueda's quest for epic minimalism". The Guardian. Archived from the original on 18 August 2015. Retrieved 11 August 2015.
+- 1 2 Kohler, Chris (4 July 2016). "After 11 Years, We Can Almost Play The Last Guardian". Wired. Retrieved 5 July 2016.
+- 1 2 3 4 5 6 Sarkar, Samit; Crecente, Brian (18 June 2015). "The Last Guardian's incredible eight-year journey to the PlayStation 4". Polygon. Archived from the original on 19 May 2016. Retrieved 19 June 2015.
+- ↑ Neltz, András (13 December 2012). "Kotaku Timeline: The Last Guardian". Kotaku. Archived from the original on 15 December 2012. Retrieved 13 December 2012.
+- 1 2 Robson, Daniel (19 November 2013). "Ueda 'terribly sorry' for The Last Guardian delay". Edge. Archived from the original on 21 November 2013. Retrieved 19 November 2013.
+- 1 2 Macy, Seth (28 November 2016). "Everything You Needed to Know about The Last Guardian". IGN. Archived from the original on 3 December 2016. Retrieved 8 December 2016.
+- 1 2 3 The Last Guardian Tech Analysis: Nine Years of Development in 14 Minutes. Digital Foundry. 10 December 2016 – via YouTube.
+- 1 2 3 4 Shae, Cam (30 May 2016). "Creating a Legend: The Inside Story of the Last Guardian". IGN. Archived from the original on 31 May 2016. Retrieved 30 May 2016.
+- ↑ Clements, Ryan (2 June 2009). "E3 2009: Team ICO Presents The Last Guardian". IGN. Archived from the original on 5 November 2012. Retrieved 2 June 2009.
+- ↑ Yin-Poole, Wesley (20 April 2011). "The Last Guardian suffers delay". Eurogamer. Archived from the original on 12 November 2020. Retrieved 22 May 2011.
+- ↑ Cullen, Johnny (3 March 2011). "Ueda "considering" Last Guardian demo inclusion with ICO and Shadow Collection". VG247. Archived from the original on 21 December 2016. Retrieved 8 December 2016.
+- ↑ Tanaka, John (3 June 2009). "Fumito Ueda Talks Trico". IGN. Archived from the original on 21 October 2012. Retrieved 3 June 2009.
+- ↑ Elliot, Phil (17 September 2009). "Last Guardian game 'named for US, Europe' - Kobayashi". GamesIndustry.biz. Archived from the original on 3 March 2016. Retrieved 17 September 2009.
+- ↑ "The Method of Developing ICO". 1UP. 10 October 2000. Archived from the original on 24 May 2011. Retrieved 7 October 2008.
+- 1 2 3 4 Welsh, Oli (26 June 2015). "Shuhei Yoshida on saving The Last Guardian and PS4 in Japan". Eurogamer. Archived from the original on 27 June 2015. Retrieved 26 June 2015.
+- 1 2 Tolito, Stephan (16 June 2015). "What Happened To The Last Guardian". Kotaku. Archived from the original on 17 June 2015. Retrieved 16 June 2015.
+- ↑ Kohler, Chris (21 February 2012). "Q&A: Sony's Game Design Chief Talks PlayStation Vita". Wired. Retrieved 25 May 2026.
+- ↑ Kato, Matthew (23 June 2015). "The Last Guardian's Long Journey: An Interview With Fumito Ueda". Game Informer. Archived from the original on 25 June 2015. Retrieved 26 June 2015.
+- ↑ Rose, Mike (7 December 2011). "The Last Guardian Producer Leaves Sony For Social Games". Gamasutra. Archived from the original on 9 December 2011. Retrieved 13 December 2011.
+- ↑ Matulef, Jeffery (24 June 2014). "Ex-The Last Guardian artists reveal Shadow of the Colossus-like adventure Vane". Eurogamer. Archived from the original on 25 June 2014. Retrieved 24 June 2014.
+- ↑ Futter, Mike (19 June 2015). "Sony Clarifies Mark Cerny's Role With The Last Guardian". Game Informer. Archived from the original on 20 June 2015. Retrieved 23 June 2015.
+- ↑ Curtis, Tom (12 December 2011). "Confirmed: Ico Creator Fumito Ueda Leaves Sony". Gamasutra. Archived from the original on 6 July 2018. Retrieved 13 December 2011.
+- ↑ Calvin, Alex (16 June 2015). "Last Guardian's Ueda has set up a new studio". MCV. Archived from the original on 18 June 2015. Retrieved 16 June 2015.
+- ↑ Taylor, Jay (27 August 2019). "Interview Extra: Fumito Ueda (Ico, Shadow of the Colossus, The Last Guardian)". Cane and Rinse. Archived from the original on 28 August 2019. Retrieved 28 August 2019.
+- ↑ Tanji, Masami. "Special symposium with the staff of The Last Guardian Part 4: Fumito Ueda × Masanobu Tanaka". genDESIGN.
+- 1 2 3 4 5 6 7 Kerr, Chris (7 December 2016). "Q&A: Weaving together The Last Guardian's emotional score". Gamasutra. Archived from the original on 9 December 2016. Retrieved 7 December 2016.
+- ↑ Peppiatt, Dom (21 April 2023). "'Muted, soft, like watercolours': The Last Guardian's soundtrack was an appeal to the heart". The Guardian. Retrieved 12 December 2026.
+- ↑ "Hitokui No Oowashi Torico Original Soundtrack CDJapan page". CDJapan. Archived from the original on 9 December 2016. Retrieved 8 December 2016.
+- ↑ Kawaguchi, Dais (27 October 2016). "The Sounds and Music of The Last Guardian". PlayStation Blog. Archived from the original on 28 October 2016. Retrieved 27 October 2016.
+- ↑ Ewalt, David M. (25 June 2015). "What You Didn't Hear At E3: PlayStation's Shawn Layden On TV, VR, And Vita". Forbes. Archived from the original on 29 June 2015. Retrieved 1 July 2015.
+- ↑ Kohler, Chris (15 June 2015). "Sony Finally Re-Reveals The Last Guardian". Wired. Retrieved 15 June 2015.
+- ↑ Plante, Chris (15 June 2015). "The Last Guardian is real and here's what it looks like on PS4". Polygon. Archived from the original on 16 June 2015. Retrieved 15 June 2015.
+- ↑ Kohler, Chris (23 June 2015). "The Last Guardian Looks Like It Was Worth Waiting For". Wired. Retrieved 24 June 2015.
+- ↑ McWheator, Michael (19 September 2015). "The Last Guardian isn't playable at TGS, but Sony will let you play with Trico". Polygon. Archived from the original on 19 September 2015. Retrieved 19 September 2015.
+- ↑ Tanji, Masami. "Special symposium with the staff of The Last Guardian Part 1: Fumito Ueda × Masanobu Tanaka". genDESIGN.
+- ↑ Makuch, Eddie (2 November 2015). "Last Guardian Footage Purposefully Being Held Back, Here's Why". GameSpot. Archived from the original on 3 November 2015. Retrieved 2 November 2015.
+- ↑ Bohn, Dieter (13 June 2016). "The Last Guardian is coming to PlayStation 4 on October 25th". The Verge. Archived from the original on 6 July 2018. Retrieved 13 June 2016.
+- ↑ Copeland, Wesley (12 September 2016). "The Last Guardian Delayed until December". IGN. Archived from the original on 13 September 2016. Retrieved 12 September 2016.
+- ↑ Matulef, Jeffrey (21 October 2016). "After nearly a decade The Last Guardian has gone gold". Eurogamer. Archived from the original on 22 October 2016. Retrieved 21 October 2016.
+- ↑ Robinson, Martin (10 November 2016). "The Last Guardian is getting PS4 Pro support". Eurogamer. Archived from the original on 11 November 2016. Retrieved 10 November 2016.
+- ↑ Judge, Alysia (14 June 2016). "The Last Guardian Collector's Edition Available for Pre-Order on Amazon". IGN. Archived from the original on 15 June 2016. Retrieved 14 June 2016.
+- ↑ Dealessandri, Marie (2 December 2016). "Pre-order for The Last Guardian exceed Sony's expectations". MCV. Archived from the original on 3 December 2016. Retrieved 2 December 2016.
+- ↑ Frank, Allegra (8 December 2017). "The Last Guardian returns with free VR experience". Polygon. Archived from the original on 9 December 2017. Retrieved 9 December 2017.
+- ↑ Yin-Poole, Wesley (9 November 2020). "The Last Guardian on PS5 runs at 60fps - but only if you have the disc". Eurogamer.net. Archived from the original on 30 November 2020. Retrieved 8 April 2021.
+- 1 2 "The Last Guardian for PlayStation 4 Reviews". Metacritic. Archived from the original on 27 February 2020. Retrieved 5 December 2016.
+- 1 2 Carter, Chris (5 December 2016). "Review: The Last Guardian". Destructoid. Archived from the original on 6 December 2016. Retrieved 5 December 2016.
+- ↑ "The Last Guardian". Edge. No. 301. Future. January 2017.
+- ↑ Schaefer, Emma (5 December 2016). "The Last Guardian review". Electronic Gaming Monthly. Retrieved 5 December 2016.
+- ↑ Romano, Sal (6 December 2016). "Famitsu Review Scores: Issue 1462". Gematsu. Archived from the original on 10 December 2016. Retrieved 12 December 2016.
+- ↑ Juba, Joe (5 December 2016). "A Giant On Unstable Ground - The Last Guardian - PlayStation 4". Game Informer. Archived from the original on 6 December 2016. Retrieved 5 December 2016.
+- 1 2 Kozanitis, James (5 December 2016). "The Last Guardian Review". Game Revolution. Archived from the original on 6 December 2016. Retrieved 5 December 2016.
+- 1 2 Brown, Peter (5 December 2016). "The Last Guardian Review". GameSpot. Archived from the original on 7 December 2016. Retrieved 5 December 2016.
+- 1 2 Senior, Tom (5 December 2016). "The Last Guardian review: 'A fulfilling adventure, but framerate issues intrude'". GamesRadar. Archived from the original on 8 December 2016. Retrieved 7 December 2016.
+- 1 2 Sliva, Marty (5 December 2016). "The Last Guardian Review". IGN. Archived from the original on 5 December 2016. Retrieved 5 December 2016.
+- 1 2 Kollar, Philip (5 December 2016). "The Last Guardian review". Polygon. Archived from the original on 6 December 2016. Retrieved 5 December 2016.
+- ↑ Parish, Jeremy (5 December 2016). "The Last Guardian PlayStation 4 Review: A Powerful Spirit Trapped in a Frail Vessel". US Gamer. Archived from the original on 5 December 2016. Retrieved 5 December 2016.
+- ↑ Orry, Tom (5 December 2016). "The Last Guardian Review". VideoGamer.com. Archived from the original on 6 December 2016. Retrieved 5 December 2016.
+- 1 2 Parkin, Simon (5 December 2016). "The Last Guardian review – a joyous meditation on companionship". The Guardian. Archived from the original on 5 December 2016. Retrieved 5 December 2016.
+- ↑ Peckham, Matt (5 December 2016). "Review: After Years in Development, The Last Guardian Is a Thing of Wonder". Time. Retrieved 5 December 2016.
+- ↑ Brightman, James (5 December 2016). "The Last Guardian once again asks for your patience". GamesIndustry.biz. Archived from the original on 6 December 2016. Retrieved 5 December 2016.
+- ↑ Parish, Jeremy (8 December 2016). "The Last Guardian Won't Change Game Design — But It's a Revolution in Character Design". US Gamer. Archived from the original on 11 December 2016. Retrieved 8 December 2016.
+- ↑ Morgan, Thomas (6 December 2016). "Face-Off: The Last Guardian". Eurogamer. Archived from the original on 5 December 2016. Retrieved 6 December 2016.
+- ↑ Byford, Sam (8 December 2016). "First Click: The Last Guardian proves that the technical side of video games still matters". The Verge. Archived from the original on 8 December 2016. Retrieved 8 December 2016.
+- ↑ Parkin, Simon (24 December 2016). "The Best Video Games of 2016". The New Yorker. Retrieved 27 December 2016.
+- ↑ "The best games of 2016". Engadget. 22 December 2016. Archived from the original on 27 December 2016. Retrieved 28 December 2016.
+- ↑ Espineli, Matt (21 December 2016). "Game of the Year 2016 Countdown - #5 through #2". GameSpot. Archived from the original on 14 September 2017. Retrieved 27 December 2016.
+- ↑ "VG247 Games of the Year Awards, part 1: The Obvious Picks We're Not Even Sorry For". VG247. 26 December 2016. Archived from the original on 29 December 2016. Retrieved 27 December 2016.
+- ↑ Leone, Matt (2 January 2017). "Polygon's 2016 Games of the Year #10: The Last Guardian". Polygon. Archived from the original on 3 January 2017. Retrieved 2 January 2017.
+- ↑ "21st Japan Media Arts Festival – Announcement of Award-winning Works" (PDF) (Press release). Japan Media Arts Festival. 16 March 2018.
+- ↑ "The Last Guardian". 21st Japan Media Arts Festival. Agency for Cultural Affairs. Outline and Reason for Award, 21st Entertainment Division Grand Prize.
+- ↑ Schilling, Chris (29 December 2018). "The Last Guardian's divisive design is precisely what makes it Team Ico's best work to date". GamesRadar+.
+- ↑ White, Sam; Leedham, Robert (10 May 2023). "The 100 greatest video games of all time, ranked by experts". British GQ. Archived from the original on 10 May 2023. Retrieved 14 May 2023.
+- ↑ Alexandra, Heather (23 January 2017). "How The Last Guardian Makes You Care About A Bird Dog". Kotaku.
+- ↑ Doyle-Myerscough, Kaelan (18 April 2019). "The Monster Has Kind Eyes: Intimacy and Frustration in The Last Guardian". InVisible Culture (30). doi:10.47761/494a02f6.470f399d.
+- ↑ Christensen, Ida Broni (May 2022). ""Right-hand Pixels": Controlling Companions and Employing Haptic Storytelling Techniques in Single-Player Quest-Based Videogames". Narrative. 30 (2): 187.
+- ↑ Kato, Hiloko (2021). "Gefährte, Haustier oder Spielobjekt? Analysen des Umgangs mit virtuellen Tieren an und ausgehend vom digitalen Spiel The Last Guardian". In Lind, Miriam (ed.). Mensch – Tier – Maschine: Sprachliche Praktiken an und jenseits der Außengrenze des Humanen (in German). Bielefeld: transcript Verlag. pp. 245–283. doi:10.14361/9783839453131-011. ISBN 978-3-8394-5313-1.
+- ↑ Hillier, Brenna (16 June 2015). "The Last Guardian E3 2015 screens looks much better than 2009′s". VG247. Archived from the original on 16 June 2015. Retrieved 16 June 2015.
+- ↑ Kain, Erik (9 August 2012). "Sony Isn't Abandoning 'The Last Guardian'". Forbes. Archived from the original on 15 August 2012. Retrieved 15 August 2012.
+- ↑ Yin-Poole, Wesley (15 August 2012). "Sony had to "re-do" work on The Last Guardian, still a PS3 game". Eurogamer. Archived from the original on 17 August 2012. Retrieved 15 August 2012.
+- ↑ Te, Zorine (16 February 2015). "The Last Guardian Trademark Abandoned". GameSpot. Archived from the original on 17 February 2015. Retrieved 16 February 2015.
+- ↑ Crossley, Rob (17 February 2015). "The Last Guardian Still in Development, Sony Assures". GameSpot. Archived from the original on 17 February 2015. Retrieved 17 February 2015.
+- ↑ Narcisse, Eric (10 June 2014). "Maybe I Don't Need The Last Guardian Anymore". Kotaku. Archived from the original on 12 June 2014. Retrieved 10 June 2014.
+- ↑ Alexander, Leigh (9 March 2015). "A game you can only dream of playing". Boing Boing. Archived from the original on 9 March 2015. Retrieved 9 March 2013.
+- ↑ Fahey, Rob (9 December 2016). "Final Fantasy XV and The Last Guardian: The Last of their Kind". GamesIndustry.biz. Archived from the original on 23 August 2017. Retrieved 9 December 2016.
+- ↑ Garrett, Patrick (22 June 2016). "Hands-on with The Last Guardian: this is not the game you thought it would be". VG247. Archived from the original on 23 June 2016. Retrieved 22 June 2016.
+- ↑ Kollar, Philip (15 September 2016). "After half an hour with The Last Guardian, I'm concerned". Polygon. Archived from the original on 16 September 2016. Retrieved 15 September 2016.
+- ↑ Kohler, Chris (15 September 2016). "When You Finally Play The Last Guardian, Take Your Time". Wired. Retrieved 15 September 2016.
+- ↑ Ashcroft, Brian (15 September 2016). "I Played The Last Guardian For 45 Minutes". Kotaku. Archived from the original on 15 September 2016. Retrieved 15 September 2016.
+- ↑ Tamburro, Paul (12 December 2016). "THE LAST GUARDIAN'S SALES ARE A DISAPPOINTMENT". Craveonline. EvolvemediaLLC. Archived from the original on 2 January 2017. Retrieved 1 January 2017.
+- ↑ Dunning, Jason (12 December 2016). "UK Sales Chart: The Last Guardian Can't Beat Dead Rising 4, Debuts in 7th". Archived from the original on 13 December 2016. Retrieved 12 December 2016.
+- ↑ Sato (16 December 2016). "This Week In Sales: Yakuza 6 Pummels Its Way To The Top". Siliconera. Archived from the original on 17 December 2016. Retrieved 29 September 2017.
+- ↑ Sato (23 December 2016). "This Week In Sales: Yo-kai Watch 3 Cooks Up Its Sukiyaki Version". Siliconera. Archived from the original on 24 December 2016. Retrieved 29 September 2017.
+- ↑ Sarkar, Samit (13 November 2015). "Here are the nominees for The Game Awards 2015". Polygon. Archived from the original on 11 January 2016. Retrieved 13 November 2015.
+- ↑ Makuch, Eddie; Imms, Jason (23 February 2017). "Overwatch Wins DICE Game of the Year, Full Nominees List". GameSpot. Archived from the original on 25 February 2017. Retrieved 23 February 2017.
+- ↑ "Inside, Overwatch & Firewatch lead GDC 2017 Choice Awards nominees". Gamasutra. 4 January 2017. Archived from the original on 5 January 2017. Retrieved 4 January 2017.
+- ↑ Makuch, Eddie (25 January 2017). "All The 2017 SXSW Game Award Nominees". GameSpot. Archived from the original on 16 April 2017. Retrieved 5 March 2017.
+- ↑ Webber, Jordan Erica (9 March 2017). "Bafta games awards 2017: Inside and Uncharted 4 lead the way". The Guardian. Archived from the original on 10 March 2017. Retrieved 9 March 2017.
+- ↑ "Uncharted 4 wins best game at Bafta awards". BBC. 6 April 2017. Archived from the original on 6 April 2017. Retrieved 6 April 2017.
+
+## External links
+- Official website
+| v; t; e Fumito Ueda
+| Games directed | Ico; Shadow of the Colossus; The Last Guardian; Gen Atlas
+| Related | Shadow of the Colossus remake; The Ico & Shadow of the Colossus Collection; Trico
+| Authority control databases: National | France; BnF data
+
+Retrieved from "https://en.wikipedia.org/w/index.php?title=The_Last_Guardian&oldid=1391409212"
+
+Categories:
+- 2016 video games
+- Action-adventure games
+- Art games
+- BAFTA winners (video games)
+- Fantasy video games
+- Japan Game Award winners
+- Japan Studio games
+- PlayStation 4 games
+- PlayStation 4 Pro enhanced games
+- PlayStation 4-only games
+- Single-player video games
+- Sony Interactive Entertainment games
+- Video games about animals
+- Video games about children
+- Video games developed in Japan
+- Video games scored by Takeshi Furukawa
+- Video games set in abandoned buildings and structures
+
+Hidden categories:
+- Articles with short description
+- Short description matches Wikidata
+- Use dmy dates from January 2018
+- Articles using Infobox video game using locally defined parameters
+- Articles using Wikidata infoboxes with locally defined images
+- Articles containing Japanese-language text
+- CS1 Japanese-language sources (ja)
+- Articles using Video game reviews template in single platform mode
+- CS1 German-language sources (de)
+- Official website different in Wikidata and Wikipedia

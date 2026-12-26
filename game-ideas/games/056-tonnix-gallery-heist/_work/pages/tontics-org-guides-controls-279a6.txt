@@ -1,0 +1,81 @@
+ADDRESS: https://tontics.org/guides/controls/
+READ ON: 2026-12-25
+
+# Tontics: Gallery Heist Controls & Settings
+
+# Tontics: Gallery Heist controls and settings
+
+Checked 2026-12-17 · sources at the bottom of the page
+
+Tontics is played with mouse and keyboard: WASD to move, the mouse wheel to frame a photo, left click to shoot, paint and cut, 1–3 for item slots (historical fan-wiki reading; the Steam screenshot shows a longer bar), X to drop, T or middle mouse to CHARGE. Steam lists no controller support and no VR mode.
+
+Camera viewfinder framing a portrait; prompts read "Left Click: Shoot, Wheel: Frame, Walk: Lower". Screenshot from the Steam store page.
+
+## Keyboard and mouse
+
+Default controls. "On screen" = printed in a Steam screenshot; "wiki" = 1 fan-wiki source; "on screen" = 1 Steam source.
+| Action | Input | Status
+| Move | W A S D | 1 source (fan wiki)
+| Look | Mouse | 1 source (fan wiki)
+| Take photo | Left click (camera raised) | 1 source (Steam screenshot)
+| Frame the shot | Mouse wheel | 1 source (Steam screenshot)
+| Lower the camera | Walk away | 1 source (Steam screenshot)
+| Paint / cut | Left click | 1 source (fan wiki)
+| Select item | 1 / 2 / 3 | 1 source (fan wiki)
+| Drop held item | X | 2 sources (Steam and fan wiki)
+| CHARGE (shoulder tackle) | T or middle mouse, ~28 s cooldown | 1 source (fan wiki)
+| Guard: drop / throw a prisoner | E to drop, hold F to throw | 1 source (Steam screenshot)
+| Examine a painting | E | 1 source (Steam screenshot)
+
+## Reading the HUD
+- Top left: your team's portraits — a cell icon over a face means that player is locked up.
+- Top centre: the round timer.
+- Top right: yellow sticky notes with keypad digits you have found.
+- Bottom centre: your item slots. The wiki says three; one Steam screenshot shows a longer row of seven frames holding a roll, tape, camera, paints, knife and key, the sources disagree on slot count and do not explain why.
+- Bottom right: the CHARGE badge and its cooldown.
+- Guards: an "Arrests left" counter in the top-left corner.
+
+The HUD: team portraits top left, timer 24:32 top centre, sticky-note digits top right, prompts "[E] Examine the painting" and "[X] Drop". Screenshot from the Steam store page.
+
+## Controller, VR and Steam Deck
+
+Steam's store page lists no controller support at all — not full, not partial — and the fan wiki describes only mouse-and-keyboard play. The painting minigame is built around precise mouse strokes, which is why a gamepad is a poor fit. VR is not listed either. Steam Deck has no compatibility rating yet; see system requirements.
+
+## Accessibility and audio options listed on Steam
+
+Graphics options beyond V-Sync are not documented. If your mic misbehaves, the fix list is on voice chat.
+- Camera Comfort
+- Custom Volume Controls (the wiki mentions Master and Voice sliders)
+- Adjustable Difficulty
+- Stereo and Surround Sound
+
+## Questions people ask
+
+Does Tontics: Gallery Heist support controllers?
+
+Steam lists no controller support. The game is designed for mouse and keyboard.
+
+Is there a VR mode?
+
+No VR support is listed on Steam.
+
+How do I drop an item?
+
+Select its slot with 1–3, then press X (per the fan wiki).
+
+Can I rebind keys?
+
+Not documented by Steam or the developer as of 17 Dec 2026.
+
+## Sources
+
+The Steam screenshots print some controls right on screen — "Left Click: Shoot, Wheel: Frame, Walk: Lower" on the camera, "[E] Drop" and "[F] Hold: Throw" for guards — so I treat those as confirmed. The rest of the key list comes from the fan wiki, and I mark it that way. I leave key rebinding as an open question because nothing I read says whether it exists.
+
+Limitation: keys beyond the on-screen prompts are from one fan wiki and could be remapped or changed in an update.
+- Steam store page, Tontics: Gallery Heist — on-screen prompts in screenshots (checked 2026-12-18)
+- Steam store data for app 5644030 (US region) — no controller category, no VR, accessibility features (checked 2026-12-18)
+- tonticsgalleryheist.wiki (independent fan wiki) — key list, HUD layout, CHARGE cooldown (wiki only) (checked 2026-12-18)
+
+## Keep reading
+
+Voice chat Mic settings and fixes. System requirements Specs, FPS cap and Steam Deck. Tools & items Tools and the source disagreement on slot count.

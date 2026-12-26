@@ -1,0 +1,49 @@
+music/sound                neg   77/408 = 18.9%   pos  348/1789 = 19.5%
+music only                 neg   40/408 =  9.8%   pos  249/1789 = 13.9%
+look/atmosphere            neg  144/408 = 35.3%   pos  682/1789 = 38.1%
+short                      neg   73/408 = 17.9%   pos  366/1789 = 20.5%
+price/sale                 neg   67/408 = 16.4%   pos  294/1789 = 16.4%
+bugs/crash                 neg   43/408 = 10.5%   pos   94/1789 =  5.3%
+performance                neg   52/408 = 12.7%   pos   66/1789 =  3.7%
+boring                     neg   70/408 = 17.2%   pos   33/1789 =  1.8%
+controls                   neg   75/408 = 18.4%   pos  130/1789 =  7.3%
+puzzles                    neg  100/408 = 24.5%   pos  310/1789 = 17.3%
+easy                       neg   70/408 = 17.2%   pos  234/1789 = 13.1%
+walking sim/little play    neg   27/408 =  6.6%   pos   20/1789 =  1.1%
+ending                     neg   50/408 = 12.3%   pos  164/1789 =  9.2%
+story                      neg  132/408 = 32.4%   pos  499/1789 = 27.9%
+chicks                     neg   11/408 =  2.7%   pos   25/1789 =  1.4%
+trains                     neg   15/408 =  3.7%   pos   26/1789 =  1.5%
+politics/theme             neg   47/408 = 11.5%   pos  303/1789 = 16.9%
+camera                     neg   18/408 =  4.4%   pos   81/1789 =  4.5%
+ladders                    neg    7/408 =  1.7%   pos    9/1789 =  0.5%
+phone                      neg   10/408 =  2.5%   pos   25/1789 =  1.4%
+checkpoint                 neg   14/408 =  3.4%   pos   24/1789 =  1.3%
+eyes/light                 neg   12/408 =  2.9%   pos   26/1789 =  1.5%
+sequel/debut               neg   15/408 =  3.7%   pos   95/1789 =  5.3%
+flying                     neg    9/408 =  2.2%   pos   32/1789 =  1.8%
+
+hours when writing 0-1: 164 reviews, 48% positive
+hours when writing 1-2: 111 reviews, 61% positive
+hours when writing 2-3: 693 reviews, 81% positive
+hours when writing 3-4: 650 reviews, 88% positive
+hours when writing 4-6: 402 reviews, 87% positive
+hours when writing 6-10: 143 reviews, 89% positive
+hours when writing 10-9999: 43 reviews, 88% positive
+total hours median 3.3 90th 6.5 max 811.7
+english 794 82% positive
+russian 546 80% positive
+schinese 270 77% positive
+brazilian 149 87% positive
+german 85 87% positive
+spanish 82 85% positive
+french 59 88% positive
+koreana 40 52% positive
+turkish 34 76% positive
+ukrainian 26 88% positive
+latam 23 96% positive
+polish 22 95% positive
+italian 16 88% positive
+japanese 11 82% positive
+czech 10 100% positive
+tchinese 8 38% positive

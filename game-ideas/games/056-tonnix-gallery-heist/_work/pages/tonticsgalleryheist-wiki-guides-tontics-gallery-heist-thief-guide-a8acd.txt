@@ -1,0 +1,78 @@
+ADDRESS: https://tonticsgalleryheist.wiki/guides/tontics-gallery-heist-thief-guide/
+READ ON: 2026-12-25
+
+# Tontics: Gallery Heist Thief Guide — 5-Step Heist
+
+# Tontics: Gallery Heist Thief Guide: Stealth Routes, Swaps & Van Escape
+
+A sloppy thief crew gets boxed into the upstairs hallway before a single painting leaves its frame. This Tontics: Gallery Heist thief guide breaks down how to split gear searches, exploit gallery panic, finish clean five-step swaps, and escort your canvas safely to the getaway van.
+
+THIEF STRATEGY GUIDE·December 16, 2026·Launch Build (Dec 2026)·Steam·Tontics Wiki Editorial Team
+
+ON THIS PAGE
+
+i
+
+## Quick Guide
+- Split your crew at round start: one player locates the target artworks while others sweep drawers for the Camera, Paint, Knife, Tape, and Canvas Roll.
+- Collect numbered sticky notes (DIGIT 1, DIGIT 2) for locked keypads or steal a guard keycard to open security rooms fast.
+- Use bathroom stalls and low-traffic side alcoves to paint forgeries without being watched.
+- Never leave a frame empty—cut with the utility knife only when the finished forgery and tape are standing right next to you.
+
+## Opening Two Minutes: Splitting Crew Roles Efficiently
+
+With 160 artworks spread across the main atrium, modern color rooms, and the upstairs Renaissance wing, wandering together as a tight cluster is the fastest way to run out the clock or hand Security a multi-arrest. Every successful run in this Tontics: Gallery Heist thief guide starts with an immediate role split.
+
+Assign one Scout to check the target list and locate an accessible painting near a side corridor or staircase. Meanwhile, two Loot Runners sweep desks, drawers, the Director Room, and side offices for the five mandatory tools listed in our tools and items guide.
+
+Keep an eye out for yellow sticky notes pinned to desks or walls. Each note pins a keypad digit (DIGIT 1, DIGIT 2, and so on) to the top-right corner of your HUD so your team can unlock restricted storage rooms without guessing combinations blindly.
+| Crew Role | Primary Gear to Hold | Core Responsibility | Backup Job
+| Target Scout / Photographer | Camera + Key | Locate target paintings, snap reference photos, and watch guard rotations | Collect keypad sticky notes on the upper floor
+| Forger (Painter) | Paint Supplies | Hide in a bathroom stall or quiet room to paint the forgery past Likeness % | Hold completed fake canvas until the cutter arrives
+| Cutter & Taper | Utility Knife + Tape | Cut the original canvas cleanly and immediately tape the fake into the frame | Trigger the Forgery Hung confirmation
+| Escort / Bruiser | Canvas Roll + CHARGE ready | Carry the rolled masterpiece to the getaway van and tackle chasing guards | Act as decoy if security suspects the painter
+
+Recommended Thief Crew Role Split (3–6 Thieves)
+
+## Blending Into 100 NPCs and Exploiting Wrong-Arrest Chaos
+
+Frame the target painting cleanly with the mouse wheel, snap the reference photo, and immediately lower the camera by walking.
+
+Your strongest defense is boring movement. NPC visitors walk in straight lines, pause smoothly in front of paintings, sit on benches, and never snap their camera toward a guard. Whenever a blue-vested guard enters your hall, resist the urge to turn around abruptly—stop in front of the nearest artwork and wait two seconds.
+
+Watch the top-left team portraits and listen for crowd screaming. The moment a guard arrests an innocent NPC visitor, the entire gallery erupts into panic. That chaos window is pure gold for thieves: sprint across halls, haul tools through open sightlines, or rush the cutting mini-game while guards lose visual control of the crowd.
+
+Remember that you can also steal a security guard keycard to bypass locked security doors. Pair that with our NPC disguises guide so your crew avoids picking identical outfits that make it easy for guards to camp one visitor model.
+
+## Executing the Swap and Escaping to the Getaway Van
+
+The most dangerous thirty seconds of any Tontics: Gallery Heist thief guide run happen right at the painting wall. Taking a photo creates an audible shutter click, cutting the frame locks you into tracing the yellow utility knife around the edges, and leaving an empty frame tips off guards immediately.
+
+Coordinate the swap in one tight sequence: have the Forger finish the painting first (see our painting forgery guide for fast Likeness % tips), bring the Utility Knife and Tape to the wall together, cut out the original, tape the fake until the blue FORGERY HUNG banner appears, and hand the rolled canvas to the Escort.
+
+During the final dash to the getaway van, keep one teammate trailing behind the canvas carrier with CHARGE ([T]) off cooldown. If a guard grabs the carrier, shoulder-tackle them from behind to force a drop, or break free later using our jailbreak and ghost mode strategies.
+| Action | Exposure Risk | How to Stay Safe
+| Snapping a reference photo | Camera shutter sound alerts nearby guards | Wait until guard footsteps fade upstairs before clicking Left Click
+| Hand-painting the forgery | Locked in painting UI for 20–45 seconds | Paint inside a bathroom stall with a teammate watching the door
+| Cutting the original canvas | Visible box-cutter animation at the wall | Have a lookout call guard movements and bring Tape to the wall first
+| Running canvas to the van | Sprinting breaks NPC cover instantly | Save sprinting for the final exit corridor with a CHARGE escort behind you
+
+High-Risk Thief Actions and How to Cover Them
+
+## Frequently Asked Questions
+
+### Where is the best place to hide while painting a forgery?
+
+Bathroom stalls and quiet corner alcoves away from the main staircase give you the safest window to finish the painting mini-game. Post one teammate outside to warn you if a guard checks the hallway.
+
+### Can a single thief carry all five heist tools at once?
+
+No. Your inventory bar holds three active slots (1, 2, 3), so thieves must either split gear across teammates or drop (X) and rotate tools near the target wing.
+
+### What happens if we cut out a painting without having tape?
+
+You cannot hang the painted forgery without tape, leaving an obvious empty frame on the gallery wall that immediately tips off Security guards.
+
+### How do keypad codes work for locked rooms?
+
+Scattered yellow sticky notes reveal individual digits (DIGIT 1, DIGIT 2) that pin to your top-right HUD. Collect the notes or steal a guard keycard to access restricted rooms.

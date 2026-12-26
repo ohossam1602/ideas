@@ -1,0 +1,41 @@
+ADDRESS: https://bendy.wiki.gg/wiki/Version_1.5.1.2_(Bendy_and_the_Ink_Machine)
+READ ON: 2026-12-25
+
+# Version 1.5.1.2 (Bendy and the Ink Machine) - The Bendy Wiki
+
+From Bendy Wiki
+
+Jump to navigation Jump to search
+
+"If you expect me to take care of your work while you take FIVE, you're crazy!" - Your annoyed co-worker
+This article requires cleanup to bring higher quality to the article's standards. Please make sure to read the Manual of Style when editing.
+
+Version 1.5.1.2 is the second hotfix released for v1.5.1.0 of Bendy and the Ink Machine and was released on October 25th, 2024, this update finally fixed the long-standing issue of the game being capped at 60fps, and fixed a lot of crashes.
+
+## Update log
+- Player can now move while using the Seeing Tool
+- Removed FPS cap when vsync is off
+- Resolved many Null References between loading chapters
+- Remove Saving while in Chapter Select (Chapter Select does not save your progress, use Continue instead)
+- Updated several floating models and decals
+- Fixed several light sources that were on when they should be off
+- Fixed several mode clipping or z-fighting issues
+- Fixed soft lock spot in Chapter 3 where the player can get stuck
+- Fixed many Null References when using the Lift in Chapter 3
+- Minor update to prop texture
+- Fixed soft lock spot in Chapter 5 where the player can get stuck
+- Update collision where the player can clip through models in various areas
+- Re-added missing Lost Ones in Chapter 5 ending area
+
+## Navigation
+| Update patches for Bendy and the Ink Machine
+
+| Version 1.0.0 (Remastered Edition 1) • Version 1.0.1 • Version 1.0.2 • Version 1.3.0 (Remastered Edition 2) • Version 1.3.1 • Version 1.3.2 (Hello Bendy) • Version 1.3.3 • Version 1.3.1.3 • Version 1.4.0.0 (Remastered Edition 3) • Version 1.4.0.1 • Version 1.4.0.2 • Version 1.4.0.3 • Version 1.4.0.4 • Version 1.4.1.0 • Version 1.5.0.0 (Full release) • Version 1.5.1.0 (Ink Demon's Eve) • Version 1.5.1.1 • Version 1.5.1.2 • Version 2.1.0
+
+| Category • List of update patches • List of pre-updated builds
+
+Retrieved from "https://bendy.wiki.gg/wiki/Version_1.5.1.2_(Bendy_and_the_Ink_Machine)?oldid=22940"
+
+Categories:
+- Update patches
+- Update patches for Bendy and the Ink Machine

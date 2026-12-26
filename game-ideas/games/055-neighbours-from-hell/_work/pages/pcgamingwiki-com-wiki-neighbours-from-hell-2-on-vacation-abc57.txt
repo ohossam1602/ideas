@@ -1,0 +1,236 @@
+ADDRESS: https://www.pcgamingwiki.com/wiki/Neighbours_from_Hell_2:_On_Vacation
+READ ON: 2026-12-25
+
+# Neighbours from Hell 2: On Vacation
+
+- Page
+- Discussion
+- Read
+- View source
+- View history
+
+# Neighbours from Hell 2: On Vacation
+
+From PCGamingWiki, the wiki about fixing PC games
+
+Neighbours from Hell 2: On Vacation
+
+| Developers
+| | JoWood Vienna
+| Publishers
+| 2004-2011 | JoWood Productions
+| 2011-2016 | Nordic Games
+| 2016-2020 | THQ Nordic
+| 2020-present | HandyGames
+| Retail (North America) | Cinemaware
+| Retail (Russia) | Russobit-M
+| Release dates
+| Windows | February 20, 2004
+| macOS (OS X) | June 22, 2017
+| AI usage
+| REAL | AI Level: 0 (No AI)
+| Taxonomy
+| Monetization | One-time game purchase
+| Microtransactions | None
+| Modes | Singleplayer
+| Pacing | Real-time
+| Perspectives | Side view
+| Controls | Point and select
+| Genres | Adventure, Stealth
+| Art styles | Cartoon
+| Themes | Comedy
+| Series | Neighbours from Hell
+
+| Neighbours from Hell
+| Neighbours from Hell | 2003
+| Neighbours from Hell 2: On Vacation | 2004
+| Neighbours Back from Hell | 2020
+| ## Contents; 1 Availability; 1.1 Demo; 2 Essential improvements; 2.1 Patches; 3 Game data; 3.1 Configuration file(s) location; 3.2 Save game data location; 3.3 Save game cloud syncing; 4 Video; 5 Input; 6 Audio; 6.1 Localizations; 7 Issues fixed; 7.1 Game hangs at intro screen; 8 Other information; 8.1 AI usage; 8.2 API; 8.3 Middleware; 8.4 Modding; 9 System requirements; 10 Notes; 11 References
+
+Neighbours from Hell 2: On Vacation is a singleplayer side view adventure and stealth game in the Neighbours from Hell series.
+
+General information
+
+GOG.com Community Discussions for game series
+
+GOG.com Support Page
+
+Steam Community Discussions
+
+## Availability
+| Source | DRM | Notes | Keys | OS
+| Retail | | SecuROM DRM | |
+| Epic Games Store | | Packaged with Neighbours from Hell and Neighbours Back from Hell. | |
+| GOG.com | | Packaged with Neighbours from Hell and Neighbours Back from Hell. | |
+| Steam | | Packaged with Neighbours from Hell and Neighbours Back from Hell. | |
+| GamersGate (unavailable) | | | |
+| Humble Store (unavailable) | | Includes Neighbours from Hell. | |
+| Mac App Store (unavailable) | | | |
+
+### Demo
+
+A free demo is available here.
+
+## Essential improvements
+
+### Patches
+
+An official SP2 Patch for the retail version is available here.
+
+Restores missing audience sound effects from the initial release.
+
+Cannot be applied to digital versions which are not patched. Use the unofficial SP2 Patch for Digital versions instead.
+
+## Game data
+
+### Configuration file(s) location
+| System | Location
+| Windows | %USERPROFILE%\Documents\JoWooD\NFH2\gameoptions.xml
+| macOS (OS X) |
+| Steam Play (Linux) | <SteamLibrary-folder>/steamapps/compatdata/260770/pfx/[Note 1]
+
+### Save game data location
+| System | Location
+| Windows | %USERPROFILE%\Documents\JoWooD\NFH2\userdata.ngh
+| macOS (OS X) |
+| Steam Play (Linux) | <SteamLibrary-folder>/steamapps/compatdata/260770/pfx/[Note 1]
+
+### Save game cloud syncing
+| System | Native | Notes
+| Epic Games Launcher | |
+| GOG Galaxy | |
+| OneDrive | | Requires enabling backup of the Documents folder in OneDrive on all computers.
+| Steam Cloud | |
+
+## Video
+
+In-game options menu
+| Graphics feature | State | Notes
+| Widescreen resolution | | Only 800x600 supported.
+| Multi-monitor | |
+| Ultra-widescreen | |
+| 4K Ultra HD | |
+| Field of view (FOV) | |
+| Windowed | | Edit configuration file and set fullscreen="false"
+| Borderless fullscreen windowed | | See the glossary page for potential workarounds.
+| Anisotropic filtering (AF) | |
+| Anti-aliasing (AA) | |
+| High-fidelity upscaling | | See the glossary page for potential workarounds.
+| Frame generation | | See the glossary page for potential workarounds.
+| Vertical sync (Vsync) | | See the glossary page for potential workarounds.
+| 60 FPS and 120+ FPS | | Uncapped. Animations vinculated to low framerate. Frame counter can be enabled by setting showfps="true" in the configuration file.
+| High dynamic range display (HDR) | |
+| Color blind mode | | See the glossary page for potential alternatives.
+
+## Input
+| Keyboard and mouse | State | Notes
+| Remapping | | See the glossary page for potential workarounds.
+| Mouse sensitivity | |
+| Mouse acceleration | |
+| Mouse input in menus | |
+| Keyboard and mouse prompts | |
+| Mouse Y-axis inversion | |
+| Controller | |
+| Controller support | |
+
+## Audio
+| Audio feature | State | Notes
+| Separate volume controls | | Overall, music
+| Surround sound | |
+| Subtitles | | Gibberish for speech.
+| Closed captions | |
+| Mute on focus lost | |
+| Royalty free audio | |
+
+### Localizations
+| Language | UI | Audio | Sub | Notes
+| English | | | |
+| Simplified Chinese | | | | Retail only.
+| Czech | | | | Retail only; download
+| French | | | |
+| German | | | |
+| Hungarian | | | |
+| Polish | | | |
+| Russian | | | |
+| Slovak | | | | Fan translation; download
+| Spanish | | | |
+| Brazilian Portuguese | | | | Fan translation by GameVicio; download.
+| Ukrainian | | | | Fan translation; download
+
+## Issues fixed
+
+### Game hangs at intro screen
+| Edit game configuration
+| Open %USERPROFILE%\Documents\JoWooD\NFH2\gameoptions.xml.; Set backbuffer="1"
+
+## Other information
+
+### AI usage
+| Rating | Explanation
+| | No intentional AI usage in production. Programs with AI features ok if those features are not used. Note that this is not just generative AI, but ALL AI. You may be surprised what features are supported by AI, such as automatic transcription, automated green screen effects, etc.
+
+This game was released before the existence of generative AI.
+
+### API
+| Technical specs | Supported | Notes
+| DirectDraw | |
+| Executable | 32-bit | 64-bit | Notes
+| Windows | | | 32-bit executables may need the LAA flag applied to work properly on modern machines.
+| macOS (OS X) | | |
+
+### Middleware
+| | Middleware | Notes
+| Audio | Miles Sound System | 6.5b
+| Cutscenes | Bink Video | 1.8g. No .bik files or binkw32.dll, only an EXE. Used for intro
+
+### Modding
+
+The game data is stored in <path-to-game>\data\gamedata.bnd. This file is actually a ZIP archive with XML game data inside.
+
+## System requirements
+| Windows | macOS (OS X)
+| Windows
+| | Minimum | Recommended
+| Operating system (OS) | 98, Me | 2000, XP
+| Processor (CPU) | Intel Pentium II 233 MHz | Intel Pentium III 300 MHz
+| System memory (RAM) | 128 MB | 256 MB
+| Storage drive (HDD/SSD) | 310 MB |
+| Video card (GPU) | 8 MB of VRAM DirectX 8 compatible | 16 MB of VRAM
+| Sound (audio device) | DirectX 8 compatible |
+| macOS (OS X)
+| | Minimum
+| Operating system (OS) |
+| Processor (CPU) |
+| System memory (RAM) |
+| Storage drive (HDD/SSD) |
+
+## Notes
+- ↑ 1.0 1.1 Notes regarding Steam Play (Linux) data:
+- File/folder structure within this directory reflects the path(s) listed for Windows and/or Steam game data.
+- Games with Steam Cloud support may also store data in ~/.steam/steam/userdata/<user-id>/260770/.
+- Use Wine's registry editor to access any Windows registry paths.
+- The app ID (260770) may differ in some cases.
+- Treat backslashes as forward slashes.
+- See the glossary page for details on Windows data paths.
+
+## References
+- ↑ GOG.com Community Discussions - Windows 7 compatible? - last accessed on May 2023
+- ↑ Verified by User:Orzelek303 on 2018-02-09
+
+Official README file.
+
+Categories:
+- Windows
+- OS X
+- REAL AI Level 0 games
+- One-time game purchase
+- No microtransactions
+- Singleplayer
+- Real-time
+- Side view
+- Point and select
+- Adventure
+- Stealth
+- Cartoon
+- Comedy
+- Games

@@ -1,0 +1,679 @@
+ADDRESS: https://tensori.itch.io/pools
+READ ON: 2026-12-25
+
+# POOLS by tensori
+
+- Follow tensoriFollowFollowing tensoriFollowing
+- Add To CollectionCollection
+- Comments
+- Devlog
+- Related gamesRelated
+
+# POOLS
+
+A downloadable game for Windows, macOS, and Linux
+
+Buy Now$9.79 USD or more
+
+One could say POOLS is like an art gallery where you look around and listen to the sounds. There are very few things to solve, practically a few mazes. Sometimes the game can challenge your navigation skills. But mostly you're just... there.
+
+Note: There are no monsters chasing you or jumping suddenly towards you, but the game can feel oppressive. POOLS plays on fears of getting lost, the dark, and tight spaces.
+
+The game has no user-interface and no dialogue. No background music. Instead, the game uses sounds to make you feel like you're really there. The sounds and echo change depending on the room you're in. Walking in water is slower. All of these things makes the game feel more real and creates a tense atmosphere.
+
+There's no typical story, no characters to meet, and you won't find any notes in game. But as you explore and advance further, you start to notice that the game's world changes around you. Rooms look and feel different. Each chapter has something unique. Constantly you're exploring new places, each with its own kind of mystery.
+
+Steam | Discord | Website
+
+More information
+| Status | Released
+| Platforms | Windows, macOS, Linux
+| Rating | Rated 4.6 out of 5 stars (34 total ratings)
+| Author | tensori
+| Genre | Adventure
+| Made with | Unity
+| Tags | Atmospheric, Creepy, First-Person, Liminal space, Mystery, Psychological Horror, Spooky, Surreal, Walking simulator, weird
+| Average session | About a half-hour
+| Inputs | Keyboard, Mouse, Xbox controller, Gamepad (any)
+| Accessibility | Textless
+| Links | Steam, Homepage, Discord, YouTube, Twitter/X, Patreon, Steam
+
+## Purchase
+
+Buy Now$9.79 USD or more
+
+In order to download this game you must purchase it at or above the minimum price of $9.79 USD. You will get access to the following files:
+
+pools-windows.zip 5.8 GB
+
+Version 10
+
+pools-mac.zip 4.7 GB
+
+Version 6
+
+pools-linux.zip 2.7 GB
+
+Version 9
+
+## Also available on
+
+## Download demo
+
+Download
+
+pools-windows-demo.zip 1.6 GB
+
+Version 2
+
+Download
+
+pools-linux-demo.zip 597 MB
+
+Version 3
+
+Download
+
+pools-mac-demo.zip 554 MB
+
+Version 3
+
+## Development log
+- Chapter 0 is Here – A Free New Level
+Apr 22, 2025
+- Update notes (14th Nov 2024) - Fixes and tweaks
+Nov 18, 2024
+- Update notes (23rd Oct 2024) - Going underwater
+Oct 25, 2024
+- Patch notes
+Jun 16, 2024
+- Mac and Linux versions available!
+May 22, 2024
+- Update notes
+May 21, 2024
+- Patch notes
+May 02, 2024
+- POOLS is now available to purchase!
+Apr 28, 2024
+
+View all posts
+
+## Comments
+
+Log in with itch.io to leave a comment.
+
+Viewing most recent comments 1 to 40 of 64 · Next page · Last page
+
+m_klixx51 days ago
+
+fucking duck
+
+Reply
+
+HITALLDOGS174 days ago
+
+Android tv version i want this in hotels
+
+Reply
+
+ANEGEL212 days ago
+
+Please make it for Android
+
+Reply
+
+GordonFreeman86174 days ago
+
+Yeah, should be so great to have in android.
+
+Reply
+
+HauntedRaptor257 days ago(+1)
+
+one of the best liminal/backrooms games i have ever played... honestly, the sound design? the atmosphere? the visuals? all fantastic and stunning. great work Tensori & Team 💚
+
+Reply
+
+Hmpf1998277 days ago (1 edit) (+1)
+
+Just discovered the new chapter (from last August). Amazing! Esp. enjoyed the city-like environment of the beginning.
+
+Reply
+
+BLINXERIZER1 year ago(+1)
+
+Is the latest update from December going to come to itch?
+
+Reply
+
+reina1 year ago
+
+Hi, I played the demo on Steam and am instantly hooked to the concept! While I have a lot of thoughts on the demo itself, here I want to ask: is the itch io version available with the soundtrack? Or do I have to buy on Steam for that? Thank you!
+
+Reply
+
+@RealHindSight1 year ago
+
+What an amazing game. Thank you so much for the experience! I noticed that the steam page now lists a VR version. Is this available to those of us that purchased the game on itch.io as well?
+
+Reply
+
+SmallBigSquare1 year ago(-1)
+
+Hi, can you tell what Asset Store plugins were used to get this quality of lighting and reflections in Unity?
+
+Reply
+
+tensori1 year ago(+2)
+
+Actually, I'd like to challenge the assumption that you need asset store plugins in the first place. In our humble opinion you don't need Asset Store plugins for Unity to look fantastic. We have achieved near photorealistic lighting and reflections in Unity, both in URP and HDRP (haven't tried built-in for a while) without using any Asset store plugins, in Unity versions 2021, 2022, 2023 and now in Unity 6.
+
+I recommend to check out Unity tutorials and free samples, https://unity.com/blog/unity-6-graphics-learning-resources. Additionally, I recommend to learn about these keywords
+- Baked lighting
+- Light probes and adaptive probe volumes
+- Reflection probes
+- Post-Processing (bloom, tone mapping etc)
+
+Good luck on your game development!
+
+Reply
+
+SmallBigSquare1 year ago(+1)
+
+Thank you for your answer. Your game looks incredible! It is even more impressive that such high quality is possible without third party plugins. I am still learning Unity so your recommended keywords will be very helpful.
+
+Reply
+
+o1s1n1 year ago
+
+Just finished this on Steam, As a unity dev I suspected it would be possible to achieve this look in Unity but I was fully onboard with assuming it was unreal I'm ashamed to admit. I can't believe did the thing that everyone else has been doing for years! I made assumptions about Unity's graphics!
+
+Would love to see any dev vids from you on your Youtube, from PBR setup, the way you block out levels to your thoughts on keeping a "walking sim" entertaining.
+
+Reply
+
+Deleted post1 year ago
+
+Deleted 63 days ago
+
+Reply
+
+tensori1 year ago
+
+Thank you for reporting these issues.
+
+If you have high resolution display, for example 4k or 2k, I'd recommend to lower resolution to for example 1920x1080. You can do this from the settings (gear icon) > visuals, under "FOV"
+
+The white pixelated circle of light is caused by the motion blur setting. Also settings > visuals
+
+As for the controller - what controller do you have? Game has universal gamepad support, so controllers should work - but there might be issues with specific controllers. I have tested with a PS5 controller on my MacBook.
+
+Reply
+
+Copy_Bara1 year ago(+2)
+
+퀄리티 높게 만들어 논 걷기 시뮬게임 처음에는 뭐하는 건가 했다가 이 넓은 공간에 나 혼자인가?를 상상하면서 게임하면 더욱 몰입되니까 한번 이런 방식으로 플레이해보는 것도 좋다고 봅니다.
+
+Make it high-quality and play a walking simulation game. At first, I was wondering what I was doing, but I thought, "Am I alone in this large space?" If you play the game, you will be more immersed, so I think it's good to play it this way.
+
+クオリティ高く作ったウォーキングシミュレーションゲーム、最初は何をするんだろうと思ったが、この広い空間に自分一人なのか？を想像しながらゲームをするとさらに没頭するので、一度このような方式でプレイしてみるのも良いと思います。
+
+Reply
+
+tensori1 year ago
+
+Thank you for playing!
+
+Reply
+
+Eclipsy Sun & Moon1 year ago(+2)
+
+good game
+
+Reply
+
+tensori1 year ago
+
+Thank you!
+
+Reply
+
+TheWolfBeast20001 year ago(+2)
+
+Wow this was really good game 5/5 stars and when I first played demo version 10 month ago and now full version I really like the all lvl section and also the game just wow I cannot wait maybe more pools or just some liminal game and you did really excellent job for working this game anyway well done keep it up!
+
+Reply
+
+tensori1 year ago
+
+Thank you!
+
+Reply
+
+YedraGG2 years ago
+
+🩳🩴POOLS | Demo First Look Gameplay | No Commentary
+
+Reply
+
+tensori2 years ago
+
+Thank you for playing!
+
+Reply
+
+YedraGG2 years ago (1 edit) (+1)
+
+My pleasure! 🩱🩴
+
+Toivotan teille kaikille hyvää joulua ja onnellista uutta vuotta. 🌲☃️
+
+Reply
+
+Reyold2 years ago (1 edit)
+
+Is there anyone who can give me a hint on where to go to finish the fourth level? I'm totally lost.
+
+Reply
+
+tensori2 years ago(+1)
+
+If you are still lost, here's cool maps that might help: https://steamcommunity.com/sharedfiles/filedetails/?id=3241370355 (although chapter 4 is still pretty complex)
+
+Reply
+
+Reyold2 years ago
+
+I actually already got the answer via YouTube, but thanks anyway! I was not expecting a hidden wall.
+
+Reply
+
+MxSelfDestruct2 years ago(+2)
+
+Great mood piece, huge thanks to the developers for selling it without DRM!
+
+Reply
+
+tensori2 years ago
+
+Thank you!
+
+Reply
+
+CoCoVERDE1222 years ago
+
+any chance of the game coming to Nintendo switch?
+
+Reply
+
+tensori2 years ago(+1)
+
+Well, it would be awesome. No promises though, getting game optimized enough so it can run on Nintendo Switch and still look decent can be challenging. Perhaps after console ports and VR
+
+Reply
+
+Fletcher2 years ago
+
+This game would ROCK in VR if there's any chance?
+
+Reply
+
+tensori2 years ago (1 edit) (+2)
+
+Working on VR right now! (Update: VR is now available on Steam Beta as of Dec 2024 - coming to itch.io when ready)
+
+Reply
+
+BonjourL2 years ago
+
+Will the mainframe version still be available? I bought the game on steam, and I'm looking forward to the immersion on the console!
+
+Reply
+
+tensori2 years ago(+1)
+
+We are porting POOLS to consoles!
+
+Reply
+
+PublicLewdness2 years ago(+1)
+
+The store page on Itch shows Pools as "in development" but on Steam shows as fully released. Is Pools still in early access of some kind ?
+
+Reply
+
+tensori2 years ago(+2)
+
+Thank you for pointing this out, simply forgot to update the itch.io release status. I now updated POOLS release status to "Released", like in Steam. We'll still continue to do updates here and there.
+
+Reply
+
+Celthar2 years ago(+1)
+
+This game is stressing me out ! That's an awesome thing you created there
+
+Reply
+
+tensori2 years ago
+
+Thank you!
+
+Reply
+
+Retro Xalenders2 years ago(+1)
+
+Great Game !
+
+Reply
+
+tensori2 years ago
+
+Thank you!
+
+Reply
+
+Saga_Regen2 years ago(+1)
+
+I really like this game and the design is amazing!
+
+Reply
+
+tensori2 years ago
+
+Thank you!
+
+Reply
+
+Jasonrewalt.io2 years ago
+
+Hey guys it's me again check this out please liminal space tips and tricks pools game
+
+Reply
+
+tensori2 years ago
+
+Thank you for playing
+
+Reply
+
+Deleted account2 years ago
+
+Deleted post
+
+Reply
+
+tensori2 years ago(+3)
+
+We are currently waiting for confirmation from GOG to release POOLS there!
+
+Reply
+
+Deleted account2 years ago
+
+Deleted post
+
+Reply
+
+fit2 years ago(+1)(-1)
+
+The game was so amazing good. Please make a part 2 :-)
+
+Reply
+
+tensori2 years ago(+1)
+
+Thank you!
+
+Reply
+
+Philnemba2 years ago(+1)
+
+Play this on my Steam Deck a few weeks back and its a cool liminal space horror game based mainly on the Backrooms pools :)
+
+Reply
+
+tensori2 years ago(+2)
+
+Thank you!
+
+Reply
+
+NotSpookyStuffs2 years ago
+
+Highly entertaining! Enjoyed every chapter! Thank you!
+
+Reply
+
+tensori2 years ago(+2)
+
+Thank you!
+
+Reply
+
+Deleted post2 years ago
+
+Deleted 2 years ago
+
+Reply
+
+tensori2 years ago(+1)
+
+Hi, we just updated the game. Does this still happen?
+What operating system and version do you have? Windows 10 or 11?
+
+it would help a ton if you could send your "Player.log" text files to us via email to support@tensori.fi. There could be error messages in those log files that could point us towards finding the cause of these problems.
+
+You can find the log files from here in Windows: C:\Users\[YOUR USER NAME]\AppData\LocalLow\Tensori\Pools
+
+Reply
+
+melikkagames2 years ago(+1)
+
+My new favorite game
+
+Reply
+
+tensori2 years ago(+1)
+
+Thank you
+
+Reply
+
+wante2 years ago(+1)
+
+Great Liminal Space Horror Game, love how the environments were as beautiful as they were uneasy
+
+Reply
+
+tensori2 years ago(+2)
+
+Thank you
+
+Reply
+
+Hoyio2 years ago
+
+I CAN NOT RUN THE GAME LIKE WHEN I JUST START A VIDEO IT CRASH
+
+Reply
+
+tensori2 years ago(+1)
+
+Hi, apologies for your inconvenience.
+
+One possible solution is to add this to the launch options
+-force-d3d11
+
+If this doesn't help, I have heard that for some it's possible to get to the menu but after trying to play one of the chapters the game crashes. If this is the case, we could test few settings - in the settings menu there are several settings that increase graphics performance:
+- "resolution" to lower, for example 3840x2160 -> 1920x1080
+- "image-upscaling" to "FSR" (or "DLSS" also works if you have it available)
+- "lighting quality" to "none"/"low"
+- "reflection quality" to "off"/"low"
+- "anti-aliasing" to "off"
+
+If these things don't help, it would help a ton if you could send your "Player.log" text files to us via email to support@tensori.fi. There could be error messages in those log files that could point us towards finding the cause of these problems.
+
+You can find the log files from here in Windows:
+C:\Users\[YOUR USER NAME]\AppData\LocalLow\Tensori\Pools
+
+Furthermore, could you share following details about your hardware:
+- GPU
+- CPU
+- RAM
+
+If you are using a laptop, the laptop model would be also very useful.
+
+Thanks
+
+Reply
+
+Hoyio2 years ago
+
+this is helpful
+
+Reply
+
+Ultimate Gamer Br2 years ago(+1)
+
+VAI TER MAIS QUANDO?
+
+Reply
+
+tensori2 years ago(+1)
+
+Obrigado. Lançaremos mais conteúdo este ano
+
+---
+
+Thank you. We will release more content this year
+
+Reply
+
+Ultimate Gamer Br2 years ago
+
+<3
+
+Reply
+
+Dweeb Gaming2 years ago(+1)
+
+I have to say this was one of the creepiest Liminal space games Ive played so far. The ambiance was so perfect in this game and I did have a few jumpscares within the demo !
+
+Reply
+
+tensori2 years ago(+2)
+
+Thank you
+
+Reply
+
+WorldHatter2 years ago(+1)
+
+I watched someone playing it on twitch, and I love this game, no horror at all, just liminal spaces, I LOVE it <3
+
+Reply
+
+tensori2 years ago(+1)
+
+Thank you!
+
+Reply
+
+Jadon Alphonso2 years ago
+
+Bro you saw my picture
+
+Reply
+
+Jadon Alphonso2 years ago
+
+i in guyana bro
+
+Reply
+
+Rat's Ass2 years ago
+
+amazing
+
+Reply
+
+spade272 years ago (1 edit)
+
+Ummm.. Tensori did you know that you left the debug console in the game?
+
+https://player.vimeo.com/video/943030122
+
+https://player.vimeo.com/video/943029830
+
+Reply
+
+ieatdogs692 years ago
+
+how you do dis
+
+Reply
+
+spade272 years ago
+
+press the backtick key `
+
+Reply
+
+Deleted post2 years ago
+
+Deleted 2 years ago
+
+Reply
+
+tensori2 years ago(+3)
+
+Nice find! We left it on purpose. Feel free to use it, it's fun! :D
+
+Reply
+
+spade272 years ago(+2)
+
+For those Linux users hesitant to buy... I can confirm this game runs perfectly with Wine despite not having an official Linux build.
+
+Reply
+
+tensori2 years ago(+2)
+
+Thanks for this information!
+
+Reply
+
+ButtaMilkBiscuits2 years ago
+
+Awesome game! Put it up on my channel this morning.Come to ButtaMilkBiscuitsGaming on Youtube you guys wanna see the First 3 Chapters.One thing you might wanna update is when you are on the playload screen the music doesnt loop and stops after few minutes keep it looping!
+
+Reply
+
+tensori2 years ago(+1)
+
+Thank you
+
+Reply
+
+ButtaMilkBiscuits2 years ago
+
+You're very welcome.
+
+Reply
+
+GlowingMist2 years ago(+1)
+
+Incredibly fun game! Thanks for the experience :3 can't wait for more!
+
+Reply
+
+tensori2 years ago(+2)
+
+Thank you
+
+Reply
+
+Viewing most recent comments 1 to 40 of 64 · Next page · Last page
+
+itch.io·View all by tensori·Report·Embed
+Games › Adventure › $15 or less

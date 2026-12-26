@@ -1,0 +1,214 @@
+ADDRESS: https://www.pcgamingwiki.com/wiki/Monochroma
+READ ON: 2026-12-25
+
+# Monochroma
+
+- Page
+- Discussion
+- Read
+- View source
+- View history
+
+# Monochroma
+
+From PCGamingWiki, the wiki about fixing PC games
+
+This page is a stub: it lacks content and/or basic article components. You can help to expand this page by adding an image or additional information.
+
+Monochroma
+
+| Developers
+| | Nowhere Studios
+| Engines
+| | Unity
+| Release dates
+| Windows | May 28, 2014
+| macOS (OS X) | May 28, 2014
+| Linux | May 28, 2014
+| Taxonomy
+| Monetization | One-time game purchase
+
+| ## Contents; 1 Availability; 1.1 DLC and expansion packs; 2 Game data; 2.1 Configuration file(s) location; 2.2 Save game data location; 2.3 Save game cloud syncing; 3 Video; 3.1 Depth of field; 4 Input; 5 Audio; 5.1 Localizations; 6 VR support; 7 Other information; 7.1 API; 8 System requirements; 9 References
+
+General information
+
+Steam Community Discussions
+
+## Availability
+| Source | DRM | Notes | Keys | OS
+| Humble Store | | | |
+| Steam | | | |
+
+### DLC and expansion packs
+| Name | Notes |
+| Collector's Edition DLC | Design Book, Soundtrack, Comic, Wallpapers, Hint Book |
+
+## Game data
+
+### Configuration file(s) location
+| System | Location
+| Windows |
+| macOS (OS X) |
+| Linux |
+
+It's unknown whether this game follows the XDG Base Directory Specification on Linux. Please fill in this information.
+
+### Save game data location
+| System | Location
+| Windows | HKEY_CURRENT_USER/Software/Nowhere Studios/Monochroma
+| macOS (OS X) |
+| Linux |
+
+### Save game cloud syncing
+| System | Native | Notes
+| Steam Cloud | | 128 Byte available
+
+## Video
+| Graphics feature | State | Notes
+| Widescreen resolution | |
+| Multi-monitor | |
+| Ultra-widescreen | |
+| 4K Ultra HD | |
+| Field of view (FOV) | |
+| Windowed | |
+| Borderless fullscreen windowed | |
+| Anisotropic filtering (AF) | |
+| Anti-aliasing (AA) | |
+| Vertical sync (Vsync) | |
+| 60 FPS | |
+| 120+ FPS | |
+| High dynamic range display (HDR) | | See the glossary page for potential alternatives.
+| Color blind mode | | See the glossary page for potential alternatives.
+
+The game engine may allow for manual configuration of the game via its variables. See the Unity page for more details.
+
+### Depth of field
+| Disable DOF and some ambient occlusion
+| Download Monochroma 3D Vision Fix.; Extract the contents to the installation folder. Notes Press X to toggle depth of field (off by default).
+
+## Input
+| Keyboard and mouse | State | Notes
+| Remapping | | See the glossary page for potential workarounds.
+| Mouse sensitivity | |
+| Mouse acceleration | |
+| Mouse input in menus | |
+| Keyboard and mouse prompts | |
+| Mouse Y-axis inversion | |
+| Controller | |
+| Controller support | |
+| Full controller support | | As with the update from 12th June 2014
+| Controller remapping | | See the glossary page for potential workarounds.
+| Controller sensitivity | |
+| Controller Y-axis inversion | |
+| Controller types | |
+| XInput-compatible controllers | |
+| Xbox button prompts | |
+| Impulse Trigger support | |
+| DirectInput-compatible controllers | |
+| Directinput button prompts | |
+| PlayStation controllers | |
+| PlayStation button prompts | |
+| Motion sensors support | |
+| Light bar support | |
+| Adaptive trigger support | |
+| DualSense haptic feedback support | |
+| Connection modes |
+| Nintendo controllers | |
+| Nintendo button prompts | |
+| Face button layout support | |
+| Motion sensors support | |
+| Connection modes |
+| Other controller(s) | |
+| Peripheral devices support | |
+| Additional button prompts | |
+| Additional information | |
+| Controller hotplugging | |
+| Input prompt override | |
+| Haptic feedback | |
+| Simultaneous controller+KB/M | |
+
+## Audio
+| Audio feature | State | Notes
+| Separate volume controls | |
+| Surround sound | |
+| Subtitles | |
+| Closed captions | |
+| Mute on focus lost | |
+| Royalty free audio | |
+
+### Localizations
+| Language | UI | Audio | Sub | Notes
+| English | | | |
+| Bulgarian | | | |
+| Simplified Chinese | | | |
+| Czech | | | |
+| Danish | | | |
+| Dutch | | | |
+| Finnish | | | |
+| French | | | |
+| German | | | |
+| Greek | | | |
+| Hungarian | | | |
+| Italian | | | |
+| Japanese | | | |
+| Korean | | | |
+| Norwegian | | | |
+| Polish | | | |
+| Portuguese | | | |
+| Romanian | | | |
+| Russian | | | |
+| Spanish | | | |
+| Swedish | | | |
+| Thai | | | |
+| Turkish | | | |
+
+## VR support
+| 3D modes | State | Notes
+| vorpX | | G3D, Z3D User created game profile, see vorpx forum profile introduction.
+
+## Other information
+
+### API
+| Technical specs | Supported | Notes
+| Direct3D | 9.0c | Only on Windows
+| OpenGL | 3 | Only on Linux and Mac
+| Executable | 32-bit | 64-bit | Notes
+| Windows | | | 32-bit executables may need the LAA flag applied to work properly on modern machines.
+| macOS (OS X) | | |
+| Linux | | |
+
+## System requirements
+| Windows | macOS (OS X) | Linux
+| Windows
+| | Minimum | Recommended
+| Operating system (OS) | |
+| Processor (CPU) | 2 GHz | Intel Core 2 Duo 2 GHz or better
+| System memory (RAM) | 2 GB | 4 GB
+| Storage drive (HDD/SSD) | 5 GB |
+| Video card (GPU) | DirectX 9.0 compatible | 512 MB of VRAM
+| macOS (OS X)
+| | Minimum | Recommended
+| Operating system (OS) | 10.5 |
+| Processor (CPU) | 2 GHz | Intel Core 2 Duo 2 GHz or better
+| System memory (RAM) | 2 GB | 4 GB
+| Storage drive (HDD/SSD) | 5 GB |
+| Video card (GPU) | Shader model 3.0 support | 512 MB of VRAM Shader model 3.0 support
+| Linux
+| | Minimum | Recommended
+| Operating system (OS) | Ubuntu 12.04 |
+| Processor (CPU) | 2 GHz | Intel Core 2 Duo 2 GHz or better
+| System memory (RAM) | 2 GB | 4 GB
+| Storage drive (HDD/SSD) | 5 GB |
+| Video card (GPU) | Shader model 3.0 support | 512 MB of VRAM Shader model 3.0 support
+
+## References
+- ↑ Monochroma DOF Fix : Screenshot Comparison - last accessed on 2017-05-05
+
+Categories:
+- Stubs
+- Windows
+- OS X
+- Pages needing references
+- Linux
+- One-time game purchase
+- Games

@@ -1,0 +1,7 @@
+ADDRESS: https://store.steampowered.com/api/storesearch/?term=prank%20neighbor&cc=us&l=english
+READ ON: 2026-12-25
+
+{
+ "total": 0,
+ "items": []
+}

@@ -1,0 +1,70 @@
+ADDRESS: https://tontics.org/platforms/console/
+READ ON: 2026-12-25
+
+# Tontics: Gallery Heist on PS5, Xbox & Switch — Status
+
+# Tontics: Gallery Heist on PS5, Xbox and Switch
+
+Checked 2026-12-17 · sources at the bottom of the page
+
+There is no PS5, PS4, Xbox or Nintendo Switch version of Tontics: Gallery Heist. It launched on 16 Dec 2026 as a Windows PC game on Steam, and no console port has been announced as of 17 Dec 2026.
+
+Two guards in a blue office; on-screen prompts read "[E] Drop" and "[F] Hold: Throw". Screenshot from the Steam store page.
+
+## Console status
+
+Checked 2026-12-17.
+| Console | Version? | Price | Status
+| PlayStation 5 / 4 | No | None | 2 sources
+| Xbox Series X|S / One | No | None | 2 sources
+| Nintendo Switch / Switch 2 | No | None | 2 sources
+| Windows PC (for comparison) | Yes, Steam | $6.99 ($5.24 on sale) — details | 2 sources
+
+## "Tontics PS5 price" and "PS5 review" do not exist
+
+Search suggestions such as "tontics gallery heist ps5 price", "ps5 review", "console price", "tonics gallery heist on xbox" and even "robotics gallery heist ps5" are misspellings and guesses piled on top of each other. Because there is no console build, there is no console price to quote. The only price anywhere is the Steam price.
+
+Reviews work the same way. The Steam user reviews you see quoted belong to the PC game, and critics have not scored it: Metacritic lists both the Metascore and the user score as TBD (rechecked 18 Dec 2026). Any page promising a "PS5 review" of Tontics is reviewing something else.
+
+## Can you use a controller on PC instead?
+
+Steam lists no controller support for the game, and the fan wiki describes mouse-and-keyboard controls: WASD to move, the mouse wheel to frame a photo, left click to shoot, paint and cut. The painting minigame in particular is built for a mouse. If you were hoping to play from the couch, see controls and settings before buying.
+
+Camera viewfinder framing a portrait; prompts read Left Click: Shoot, Wheel: Frame, Walk: Lower. Screenshot from the Steam store page.
+
+## What console players can do right now
+- Play on a Windows PC or laptop that meets the system requirements — the bar is 16 GB RAM and a GTX 1060-class GPU.
+- Watch the Twitch category and YouTube Shorts to see how rounds play out before committing to PC.
+- Look at heist party games that do run on other systems in Games like Tontics.
+
+## Questions people ask
+
+Is Tontics: Gallery Heist coming to PS5?
+
+Nothing has been announced. As of 17 Dec 2026 it is Windows PC on Steam only.
+
+Is Tontics on Xbox Game Pass?
+
+No. There is no Xbox or PC Game Pass version; it is sold on Steam.
+
+Is it on Nintendo Switch or Switch 2?
+
+No Switch version exists or has been announced.
+
+Does Tontics have crossplay with consoles?
+
+No, because there are no console versions to play with.
+
+## Sources
+
+I grouped PS5, Xbox and Switch on one page because every one of those searches has the same answer, and three near-identical pages would only waste your clicks. I checked whether a console price or console review exists anywhere; Metacritic has a page for the game but shows "TBD" for both scores, so I report that instead of quoting a number that belongs to the PC version.
+
+Limitation: a console port could be announced later, and this page only reflects listings up to 17 Dec 2026.
+- Steam store page, Tontics: Gallery Heist — release and storefront (checked 2026-12-18)
+- Steam store data for app 5644030 (US region) — Windows-only platform flags, empty controller list (checked 2026-12-18)
+- Metacritic page — Metascore and user score both TBD (checked 2026-12-18)
+- tonticsgalleryheist.wiki (independent fan wiki) — second source for PC-only release and mouse-and-keyboard controls (checked 2026-12-18)
+
+## Keep reading
+
+All platforms Mac, Linux, Steam Deck and cloud play in one table. Mobile No phone version; Steam Link explained. Review What PC players say, with dates.

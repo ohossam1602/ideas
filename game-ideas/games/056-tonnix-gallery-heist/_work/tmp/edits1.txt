@@ -1,0 +1,170 @@
+@@00-overview.md
+<<<
+It rests on the shop page, the makers' update notes, 50 official pictures, all 182 written Steam reviews, 20 forum threads and three guide sites.
+===
+It rests on the shop page, the makers' update notes, 50 official pictures, six players' screenshots, all 182 written Steam reviews, 20 forum threads and four guide sites.
+>>>
+@@01-gameplay.md
+<<<
+State: update of 22 December 2026, with the launch version of 16 December where it differs. "Pictures" means the makers' own store and update pictures.
+===
+State: update of 22 December 2026, with the launch version of 16 December where it differs. "Pictures" means the makers' own store and update pictures; players' screenshots are files 051 to 056.
+>>>
+<<<
+- Walk, run, crouch, jump, somersault. Only walking is safe.
+===
+- Walk, run, crouch, jump, somersault. Only walking is safe.
+- **Look like a visitor:** at a painting, E ("Examine the painting") makes the figure strike a connoisseur's pose, one finger at the chin, until E is pressed again ("Stop examining"; player's screenshot `054`). The shop page also names sitting down: "Stroll, sit down, stare at the art like you mean it."
+>>>
+<<<
+In the makers' menu scene a visitor also lifts another one, but whether thieves can do this in play was not found.
+===
+In the makers' animation the guard walks up from behind, tosses the suspect into the air with both hands and catches her across his shoulders, about 0.6 seconds from grab to catch. In the makers' menu scene a visitor also lifts another one, but whether thieves can do this in play was not found.
+>>>
+<<<
+The missing public rooms on the first day cost the game eleven bad reviews.
+===
+The missing public rooms on the first day cost the game ten bad reviews.
+>>>
+<<<
+58% had the achievement for it on the first day
+===
+58% had the achievement for it by 17 December, one day after release
+>>>
+<<<
+Length of the chaos, range of the voice, walking speeds, number of floors with a plan, what exactly the inventory box does, how the likeness is calculated, whether you choose your look or get one, the average length of a round.
+===
+Length of the chaos, range of the voice, walking speeds, number of floors with a plan, what exactly the inventory box does, how the likeness is calculated, whether you choose your look or get one, which key lifts a person, what a dismissed guard does afterwards, the host's default settings, the average length of a round.
+>>>
+@@02-content.md
+<<<
+| Looks like | one of the six visitors | navy uniform, yellow vest |
+===
+| Looks like | one of the six visitors | cap, yellow vest, navy trousers; a navy jacket, or in one screenshot a white shirt |
+>>>
+<<<
+| Tutorial gallery | Steam news | One teal-green hall with white floor, four chests of drawers, two pictures, one exit, one small blue security room | Only for learning |
+===
+| Tutorial gallery (since 22 Dec) | Steam news | One teal-green hall with white floor, four chests of drawers, two pictures, one exit, one small blue security room | Only for learning |
+| Tutorial rooms at launch (16 to 22 Dec) | players' screenshots | An orange wall beside a dark green one, brown parquet: Klimt's Kiss, the Girl with a Pearl Earring as the target, a big table scene. The three digit notes read 5, 1, 5 in four screenshots | Only for learning; probably part of the real gallery (guess) |
+>>>
+<<<
+The key slot is missing in `001`, `002` and `015`, so it probably appears only when somebody has the key (guess).
+===
+The key slot is missing in `001`, `002` and `015`, so it probably appears only when somebody has the key (guess). Screenshots of the launch tutorial show five numbered slots plus the key, the tools in a different order each time (`052`, `054`), so a slot is not tied to one tool.
+>>>
+<<<
+| | Girl with blue and yellow headscarf and pearl | Girl with a Pearl Earring (Vermeer) |
+===
+| | Girl with blue and yellow headscarf and pearl (the target in the launch tutorial) | Girl with a Pearl Earring (Vermeer) |
+>>>
+@@03-progression-and-economy.md
+<<<
+In the same week never more than 925 people played at once, so many watched and few bought.
+===
+In the same week never more than 925 people played at once, so far more watched than played.
+>>>
+@@04-art-and-look.md
+<<<
+| Guard | navy `#2F4192`, cap, neon vest `#D8E108` with grey stripes and "Security" on the back, headset | `014-security-room-with-cell.jpg` |
+===
+| Guard | navy `#2F4192`, cap, neon vest `#D8E108` with grey stripes and "Security" on the back, headset. Head and shirt can differ: brown hair and navy jacket in `018`, blond bob and white shirt in `055-winners-screen-two-blond-guards.jpg` | `014-security-room-with-cell.jpg` |
+>>>
+<<<
+- Being lifted: arms and legs shoot out, then hang limp over the shoulder (`032-guard-lifts-visitor.jpg`, `033-carrying-into-security-room.jpg`).
+===
+- Being lifted: the guard tosses the suspect up with both hands and catches her across his shoulders in about 0.6 seconds (timed in the animation); arms and legs shoot out, then hang limp (`032-guard-lifts-visitor.jpg`, `033-carrying-into-security-room.jpg`).
+>>>
+<<<
+- Poses of visitors: hand on the chin, hands on the hips, head tilted back before a picture. Few poses, clearly readable.
+===
+- Poses of visitors: hand on the chin, hands on the hips, head tilted back before a picture. Few poses, clearly readable. A thief takes the first one with a key (`054-examine-pose-before-forged-painting.jpg`).
+>>>
+<<<
+- The shop page shows the green hall tinted completely blue; one tint makes night (`028-store-background-blue-hall.jpg`).
+===
+- The shop page shows the green hall tinted completely blue; one tint makes night (`028-store-background-blue-hall.jpg`).
+- **Weather and time of day:** none seen. The gallery is indoors in flat daylight; behind the open exit there is only plain blue sky (`042-exit-door-with-van-in-the-sky.jpg`; the update of 22 December added a new sky).
+>>>
+<<<
+- For copying by hand many are **too rich**: veils, raindrops, moss. A picture that is to be copied with five fingers in a minute should consist of five to eight big areas.
+===
+- For copying by hand many are **too rich**: veils, raindrops, moss. A picture that is to be copied with five fingers in a minute should consist of five to eight big areas.
+- **The players' copies:** flat blobs with hard edges, eyes and mouths out of place, on a ragged black canvas held by four strips of tape. All three scores seen pass, from 34 to 82 percent (`051-paint-screen-turkish-34-percent.jpg`, `056-paint-screen-copy-82-percent.jpg`, `052-tutorial-taped-copy-and-roll.jpg`).
+>>>
+@@05-story-and-characters.md
+<<<
+All guards look the same.
+===
+The drawn portrait in the corner is the same for every guard, but the bodies differ: brown hair and a navy jacket in the store picture of a victory dance (`018`), blond hair and a white short-sleeved shirt in a player's screenshot of the same screen (`055`). What decides it was not found.
+>>>
+<<<
+He lifts a grown visitor over his head with one hand, and
+===
+He tosses a grown visitor into the air with both hands and catches him across his shoulders, and
+>>>
+@@07-controls-and-interface.md
+<<<
+| Use: examine a painting (what that opens is described nowhere; probably the close view for cutting, guess), open a door, arrest on the ring, lower the camera | E | pictures and new tutorial |
+===
+| Use: examine a painting (the figure strikes a connoisseur's pose, finger at the chin; E again stops it), open a door, arrest on the ring, lower the camera | E | pictures, new tutorial, player's screenshot `054` |
+| Grab and lift a person (guard) | not shown on screen; probably F (guess: the F prompts appear at the moment of the grab) | makers' animation |
+| Sit down | key not found | named on the shop page |
+>>>
+<<<
+| Bottom left | Red "MICROPHONE OFF" | Only when it is off |
+===
+| Bottom left | Red "MICROPHONE OFF"; on the end screen a green microphone sign with the letter V (`055`) | Microphone off, or on |
+>>>
+<<<
+- "Cancel" in grey, "Finish" in green.
+===
+- "Cancel" in grey, "Finish" in green.
+- The labels change with the language (screenshots in Turkish, German and English: `051`, `053`, `056`). The reference photo shows whatever the camera framed, also a bare close-up of the face (`053`).
+>>>
+<<<
+| Rejoin last lobby | After a lost connection | 22 Dec |
+===
+| Rejoin last lobby | After a lost connection | 22 Dec |
+| Back to lobby | After a round the host returns with the same group and can change the settings | 22 Dec |
+>>>
+<<<
+| Content | the thief's whole chain, then a part as security (P49) | first the thief, then an arrest as a guard |
+===
+| Content | the thief's whole chain in numbered parts ("Part 3 — how to steal a painting", `052`), then a part as security (P49) | first the thief, then an arrest as a guard |
+>>>
+@@08-what-players-liked.md
+<<<
+Eight positive reviewers had already played more than twelve hours in the first nine days.
+===
+Eight of the 83 who wrote a text (eleven of all 93 positive) had already played more than twelve hours in the first nine days.
+>>>
+@@09-what-players-disliked.md
+<<<
+- **How often:** 16 of 99, and 8 of the 83 positive reviews.
+===
+- **How often:** 15 of 99, and 8 of the 83 positive reviews.
+>>>
+@@10-similar-games.md
+<<<
+| MECCHA CHAMELEON | Jun 2026 | 2-10 advised | 3.99, US about 6 |
+===
+| MECCHA CHAMELEON | Jun 2026 | 2-10 advised | 3.99, US 5.99 |
+>>>
+<<<
+Police look for them with cameras, identity checks and heat vision.
+===
+Police look for them with cameras, identity checks and heat vision (from a web search summary; the shop page does not say so).
+>>>
+<<<
+Tricksters hunt and prank them with disguises, voice swaps, muting and traps.
+===
+Tricksters sabotage and attack them with disguises, invisibility, voice swapping and muting (Steam).
+>>>
+@@11-how-ours-could-be-better.md
+<<<
+- **Being caught is a new task, not the end.**
+===
+- **Being caught is a new task, not the end.**
+- **One key that acts for you:** at a picture, "Examine" puts the thief into a connoisseur's pose (08-3). Ready acting poses help shy and new players.
+>>>

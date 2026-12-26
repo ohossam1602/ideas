@@ -1,0 +1,164 @@
+ADDRESS: https://store.steampowered.com/api/appdetails?appids=4835600&l=english
+READ ON: 2026-12-25
+
+{
+ "4835600": {
+  "success": true,
+  "data": {
+   "type": "dlc",
+   "name": "Thief Simulator - Business District DLC",
+   "steam_appid": 4835600,
+   "required_age": 0,
+   "is_free": false,
+   "controller_support": "full",
+   "detailed_description": "<h2 class=\"bb_tag\" ><strong>Find a way in</strong></h2><p class=\"bb_paragraph\" >A tech startup, an accounting office, a security company, and a technical facility. Four buildings to break into, each with its own staff routines to learn. Watch the employees, pick your moment, and use suction cups to scale glass walls and reach upper-floor windows.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4835600/extras/336cbee72beac824b66d01548f1f5961.poster.avif?t=1796291109\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4835600/extras/336cbee72beac824b66d01548f1f5961.webm?t=1796291109\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4835600/extras/336cbee72beac824b66d01548f1f5961.mp4?t=1796291109\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" ><strong>Get past corporate security</strong></h2><p class=\"bb_paragraph\" >Sweep the office with a UV flashlight to find fingerprints, then use the Fingerprint Duplicator to get past biometric locks. Take on three new minigames as you copy fingerprints, bypass magnetic locks with the Magnetic Lock Unlocker, and steal sensitive files with the USB Data Stealer.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4835600/extras/2e5e44a7abd58805c8242f1a71bc20be.poster.avif?t=1796291109\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4835600/extras/2e5e44a7abd58805c8242f1a71bc20be.webm?t=1796291109\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4835600/extras/2e5e44a7abd58805c8242f1a71bc20be.mp4?t=1796291109\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" ><strong>Make off with the loot</strong></h2><p class=\"bb_paragraph\" >Take on new missions and search the district for valuables, from everyday office equipment to specialized gear tucked away in restricted areas. There’s a new vehicle to steal, too. Get it back to your garage and strip it for parts.</p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4835600/extras/1ef243454666245ac520edcdfa3998fc.poster.avif?t=1796291109\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4835600/extras/1ef243454666245ac520edcdfa3998fc.webm?t=1796291109\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4835600/extras/1ef243454666245ac520edcdfa3998fc.mp4?t=1796291109\" type=\"video/mp4\"></video></span><br><br><strong>The Thief Simulator – Business District DLC includes:</strong></h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >4 buildings in the Business District to break into, featuring companies from the technology, accounting, and security industries</p></li><li><p class=\"bb_paragraph\" >Numerous office employees with complex and unpredictable routines</p></li><li><p class=\"bb_paragraph\" >1 new car to steal and dismantle for parts</p></li><li><p class=\"bb_paragraph\" >New tools – USB Data Stealer, glass climbing suction cups, and Fingerprint Duplicator</p></li><li><p class=\"bb_paragraph\" >New types of locks – magnetic and biometric</p></li><li><p class=\"bb_paragraph\" >Additional missions!</p></li><li><p class=\"bb_paragraph\" >New items to steal!</p></li></ul>",
+   "about_the_game": "<h2 class=\"bb_tag\" ><strong>Find a way in</strong></h2><p class=\"bb_paragraph\" >A tech startup, an accounting office, a security company, and a technical facility. Four buildings to break into, each with its own staff routines to learn. Watch the employees, pick your moment, and use suction cups to scale glass walls and reach upper-floor windows.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4835600/extras/336cbee72beac824b66d01548f1f5961.poster.avif?t=1796291109\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4835600/extras/336cbee72beac824b66d01548f1f5961.webm?t=1796291109\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4835600/extras/336cbee72beac824b66d01548f1f5961.mp4?t=1796291109\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" ><strong>Get past corporate security</strong></h2><p class=\"bb_paragraph\" >Sweep the office with a UV flashlight to find fingerprints, then use the Fingerprint Duplicator to get past biometric locks. Take on three new minigames as you copy fingerprints, bypass magnetic locks with the Magnetic Lock Unlocker, and steal sensitive files with the USB Data Stealer.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4835600/extras/2e5e44a7abd58805c8242f1a71bc20be.poster.avif?t=1796291109\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4835600/extras/2e5e44a7abd58805c8242f1a71bc20be.webm?t=1796291109\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4835600/extras/2e5e44a7abd58805c8242f1a71bc20be.mp4?t=1796291109\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" ><strong>Make off with the loot</strong></h2><p class=\"bb_paragraph\" >Take on new missions and search the district for valuables, from everyday office equipment to specialized gear tucked away in restricted areas. There’s a new vehicle to steal, too. Get it back to your garage and strip it for parts.</p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4835600/extras/1ef243454666245ac520edcdfa3998fc.poster.avif?t=1796291109\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4835600/extras/1ef243454666245ac520edcdfa3998fc.webm?t=1796291109\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4835600/extras/1ef243454666245ac520edcdfa3998fc.mp4?t=1796291109\" type=\"video/mp4\"></video></span><br><br><strong>The Thief Simulator – Business District DLC includes:</strong></h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >4 buildings in the Business District to break into, featuring companies from the technology, accounting, and security industries</p></li><li><p class=\"bb_paragraph\" >Numerous office employees with complex and unpredictable routines</p></li><li><p class=\"bb_paragraph\" >1 new car to steal and dismantle for parts</p></li><li><p class=\"bb_paragraph\" >New tools – USB Data Stealer, glass climbing suction cups, and Fingerprint Duplicator</p></li><li><p class=\"bb_paragraph\" >New types of locks – magnetic and biometric</p></li><li><p class=\"bb_paragraph\" >Additional missions!</p></li><li><p class=\"bb_paragraph\" >New items to steal!</p></li></ul>",
+   "short_description": "Steal the most closely guarded secrets and equipment from companies in the Business District!",
+   "fullgame": {
+    "appid": "704850",
+    "name": "Thief Simulator"
+   },
+   "supported_languages": "English, French, Italian, German, Spanish - Spain, Czech, Japanese, Korean, Polish, Portuguese - Portugal, Turkish, Hungarian, Simplified Chinese, Russian",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4835600/a9673e7a57a08e4fa05551865c5248da051f2857/header.jpg?t=1796291109",
+   "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4835600/2b768d8393cb5b0c93082ccb70cc2b7e74a0af00/capsule_231x87.jpg?t=1796291109",
+   "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4835600/2b768d8393cb5b0c93082ccb70cc2b7e74a0af00/capsule_184x69.jpg?t=1796291109",
+   "website": "https://cleversan.com/",
+   "pc_requirements": [],
+   "mac_requirements": [],
+   "linux_requirements": [],
+   "developers": [
+    "Cleversan Games"
+   ],
+   "publishers": [
+    "PlayWay S.A."
+   ],
+   "package_groups": [],
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "categories": [
+    {
+     "id": 2,
+     "description": "Single-player"
+    },
+    {
+     "id": 21,
+     "description": "Downloadable Content"
+    },
+    {
+     "id": 28,
+     "description": "Full controller support"
+    },
+    {
+     "id": 69,
+     "description": "Stereo Sound"
+    },
+    {
+     "id": 23,
+     "description": "Steam Cloud"
+    },
+    {
+     "id": 62,
+     "description": "Family Sharing"
+    }
+   ],
+   "genres": [
+    {
+     "id": "23",
+     "description": "Indie"
+    },
+    {
+     "id": "28",
+     "description": "Simulation"
+    }
+   ],
+   "screenshots": [
+    {
+     "id": 0,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4835600/e734b170e22728522a2b743f2116f2dd651d167a/ss_e734b170e22728522a2b743f2116f2dd651d167a.600x338.jpg?t=1796291109",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4835600/e734b170e22728522a2b743f2116f2dd651d167a/ss_e734b170e22728522a2b743f2116f2dd651d167a.1920x1080.jpg?t=1796291109"
+    },
+    {
+     "id": 1,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4835600/67b868c47a18af02de53880a29d7c71a7f5dbd6f/ss_67b868c47a18af02de53880a29d7c71a7f5dbd6f.600x338.jpg?t=1796291109",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4835600/67b868c47a18af02de53880a29d7c71a7f5dbd6f/ss_67b868c47a18af02de53880a29d7c71a7f5dbd6f.1920x1080.jpg?t=1796291109"
+    },
+    {
+     "id": 2,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4835600/f73b6f9b8226b1565857ad2f5905aa5ff87c398d/ss_f73b6f9b8226b1565857ad2f5905aa5ff87c398d.600x338.jpg?t=1796291109",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4835600/f73b6f9b8226b1565857ad2f5905aa5ff87c398d/ss_f73b6f9b8226b1565857ad2f5905aa5ff87c398d.1920x1080.jpg?t=1796291109"
+    },
+    {
+     "id": 3,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4835600/dbb5602e764d5bdf1d918a54c89a40e323f47ba8/ss_dbb5602e764d5bdf1d918a54c89a40e323f47ba8.600x338.jpg?t=1796291109",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4835600/dbb5602e764d5bdf1d918a54c89a40e323f47ba8/ss_dbb5602e764d5bdf1d918a54c89a40e323f47ba8.1920x1080.jpg?t=1796291109"
+    },
+    {
+     "id": 4,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4835600/ddda13b8eab7810e306bcbf11347107b7aabb4d6/ss_ddda13b8eab7810e306bcbf11347107b7aabb4d6.600x338.jpg?t=1796291109",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4835600/ddda13b8eab7810e306bcbf11347107b7aabb4d6/ss_ddda13b8eab7810e306bcbf11347107b7aabb4d6.1920x1080.jpg?t=1796291109"
+    },
+    {
+     "id": 5,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4835600/7b303679bc6baee209bc984f0b2fda256d0ff6f9/ss_7b303679bc6baee209bc984f0b2fda256d0ff6f9.600x338.jpg?t=1796291109",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4835600/7b303679bc6baee209bc984f0b2fda256d0ff6f9/ss_7b303679bc6baee209bc984f0b2fda256d0ff6f9.1920x1080.jpg?t=1796291109"
+    },
+    {
+     "id": 6,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4835600/3e8987aa9f23e3f896895710b1f25fb59bab7612/ss_3e8987aa9f23e3f896895710b1f25fb59bab7612.600x338.jpg?t=1796291109",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4835600/3e8987aa9f23e3f896895710b1f25fb59bab7612/ss_3e8987aa9f23e3f896895710b1f25fb59bab7612.1920x1080.jpg?t=1796291109"
+    },
+    {
+     "id": 7,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4835600/3f5d3dc992a91a4b9a6cca2515a521c308e6d39e/ss_3f5d3dc992a91a4b9a6cca2515a521c308e6d39e.600x338.jpg?t=1796291109",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4835600/3f5d3dc992a91a4b9a6cca2515a521c308e6d39e/ss_3f5d3dc992a91a4b9a6cca2515a521c308e6d39e.1920x1080.jpg?t=1796291109"
+    },
+    {
+     "id": 8,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4835600/ae0ee9f1267192347e1046db6525c7c9c0ecf8e5/ss_ae0ee9f1267192347e1046db6525c7c9c0ecf8e5.600x338.jpg?t=1796291109",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4835600/ae0ee9f1267192347e1046db6525c7c9c0ecf8e5/ss_ae0ee9f1267192347e1046db6525c7c9c0ecf8e5.1920x1080.jpg?t=1796291109"
+    }
+   ],
+   "movies": [
+    {
+     "id": 257439682,
+     "name": "Official Trailer",
+     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257439682/ed3fa6b59a3981a7aba4a10c304a2e4d6d5ed327/movie_600x337.jpg?t=1796152465",
+     "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/4835600/2086237577/fc52dcce376b6b788497cc3fdefae43cc3afabc0/1794923815/dash_av1.mpd?t=1796152465",
+     "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/4835600/2086237577/fc52dcce376b6b788497cc3fdefae43cc3afabc0/1794923815/dash_h264.mpd?t=1796152465",
+     "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/4835600/2086237577/fc52dcce376b6b788497cc3fdefae43cc3afabc0/1794923815/hls_264_master.m3u8?t=1796152465",
+     "highlight": true
+    }
+   ],
+   "release_date": {
+    "coming_soon": true,
+    "date": "Coming soon"
+   },
+   "support_info": {
+    "url": "support@cleversan.com",
+    "email": ""
+   },
+   "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/4835600?t=1796291109",
+   "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4835600/c7c820d56035d926d3d2e477391b01442e0110c6/page_bg_raw.jpg?t=1796291109",
+   "content_descriptors": {
+    "ids": [],
+    "notes": null
+   },
+   "ratings": {
+    "dejus": {
+     "rating": "l"
+    },
+    "steam_germany": {
+     "rating_generated": "1",
+     "rating": "12",
+     "required_age": "12",
+     "banned": "0",
+     "use_age_gate": "0",
+     "descriptors": "Verbrechen"
+    }
+   }
+  }
+ }
+}

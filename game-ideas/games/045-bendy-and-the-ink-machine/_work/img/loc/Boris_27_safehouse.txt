@@ -1,0 +1,22 @@
+     ?  og:image  ->  https://bendy.wiki.gg/images/thumb/SafehouseBLW.jpg/1200px-SafehouseBLW.jpg?8fd2c8
+     ?  -  ->  https://commons.wiki.gg/images/Network_indiedeals_logo.png?f0e20f
+    28  Canon-header.png  ->  https://bendy.wiki.gg/images/thumb/Canon-header.png/28px-Canon-header.png?d248ab
+     2  Canon-header.png  ->  https://bendy.wiki.gg/images/thumb/Canon-header.png/56px-Canon-header.png?d248ab
+    55  NoticeTemplate-icon.png  ->  https://bendy.wiki.gg/images/thumb/NoticeTemplate-icon.png/55px-NoticeTemplate-icon.png?b41f17
+     2  NoticeTemplate-icon.png  ->  https://bendy.wiki.gg/images/thumb/NoticeTemplate-icon.png/110px-NoticeTemplate-icon.png?b41f17
+     ?  linked picture  ->  https://bendy.wiki.gg/wiki/File:SafehouseBLW.jpg
+   270  B:LW  ->  https://bendy.wiki.gg/images/thumb/SafehouseBLW.jpg/300px-SafehouseBLW.jpg?8fd2c8
+     2  B:LW  ->  https://bendy.wiki.gg/images/thumb/SafehouseBLW.jpg/600px-SafehouseBLW.jpg?8fd2c8
+     ?  linked picture  ->  https://bendy.wiki.gg/wiki/File:SafehouseBATDS.jpg
+   270  BatDS  ->  https://bendy.wiki.gg/images/thumb/SafehouseBATDS.jpg/300px-SafehouseBATDS.jpg?221c8a
+     2  BatDS  ->  https://bendy.wiki.gg/images/thumb/SafehouseBATDS.jpg/600px-SafehouseBATDS.jpg?221c8a
+     ?  linked picture  ->  https://bendy.wiki.gg/wiki/File:Safehouse.jpg
+   270  BatIM  ->  https://bendy.wiki.gg/images/thumb/Safehouse.jpg/300px-Safehouse.jpg?51952b
+     2  BatIM  ->  https://bendy.wiki.gg/images/thumb/Safehouse.jpg/600px-Safehouse.jpg?51952b
+    20  BATIM Icon.png  ->  https://bendy.wiki.gg/images/thumb/BATIM_Icon.png/20px-BATIM_Icon.png?73fd8e
+     1  BATIM Icon.png  ->  https://bendy.wiki.gg/images/BATIM_Icon.png?73fd8e
+    20  BATDS Icon.png  ->  https://bendy.wiki.gg/images/thumb/BATDS_Icon.png/20px-BATDS_Icon.png?ed33bd
+     1  BATDS Icon.png  ->  https://bendy.wiki.gg/images/BATDS_Icon.png?ed33bd
+    20  Youtube Icon.png  ->  https://bendy.wiki.gg/images/thumb/Youtube_Icon.png/20px-Youtube_Icon.png?324d34
+     1  Youtube Icon.png  ->  https://bendy.wiki.gg/images/Youtube_Icon.png?324d34
+[21 pictures; fetch good ones with: gm add NNN https://bendy.wiki.gg/wiki/Boris%27_safehouse ADDRESS ...]

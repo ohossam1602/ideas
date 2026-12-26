@@ -1,0 +1,90 @@
+ADDRESS: https://tensori.itch.io/pools/devlog/821650/update-notes-23rd-oct-2024-going-underwater
+READ ON: 2026-12-25
+
+# Update notes (23rd Oct 2024) - Going underwater - POOLS by tensori
+
+- Follow tensoriFollowFollowing tensoriFollowing
+- Add To CollectionCollection
+- Comments
+- Devlog
+- Related gamesRelated
+
+# POOLS
+
+# Update notes (23rd Oct 2024) - Going underwater
+
+POOLS » Devlog
+
+2024-10-23 by antja0
+Share this post:
+Share on BlueskyShare on TwitterShare on Facebook
+
+Apart from new settings and features, this update includes a lot of internal changes for VR, such as improving on how the game looks on lowest graphics settings and adding underwater effects for every pool.
+
+There's now crouching (control key) so feel free to dive underwater where ever you see fit!
+
+VR-beta will begin later this week (hopefully) on our Discord server.
+
+Full changelog:
+- Ensure cursor is always visible when its moved
+- Add bubbles effect when going underwater
+- Add lens wet effects after exiting underwater
+- Fix issue with alt-tab sometimes crashing the game
+- Add new audio setting called footstep panning, to adjust distance of left/right footsteps from player
+- Add console commands for manual saving: "save" and "load"
+- Automatically lower resolution and graphics quality if poor performance (for new installs only)
+- Update translations
+- Add language selection to accessibility settings
+- Add "move with mouse click" setting
+- Add crouching
+- Add walking and running speed sliders to settings
+- Unlock post-processing effects to settings after completing the game
+- Add "delete" console command to delete spawned objects
+- Add underwater view to every pool in game
+- Fix rare issue where achievements are not unlocked
+
+PS. New chapter is progressing nicely, and will be likely released with VR later this year
+
+## Get POOLS
+
+Buy Now$9.79 USD or more
+
+### POOLS
+
+Experimental exploration game. Game is about walking around, looking around and listening to the sounds.
+
+Add Game To Collection
+| Status | Released
+| Author | tensori
+| Genre | Adventure
+| Tags | Atmospheric, Creepy, First-Person, Liminal space, Mystery, Psychological Horror, Spooky, Surreal, Walking simulator, weird
+| Accessibility | Textless
+
+### More posts
+- Chapter 0 is Here – A Free New Level
+Apr 22, 2025
+- Update notes (14th Nov 2024) - Fixes and tweaks
+Nov 18, 2024
+- Patch notes
+Jun 16, 2024
+- Mac and Linux versions available!
+May 22, 2024
+- Update notes
+May 21, 2024
+- Patch notes
+May 02, 2024
+- POOLS is now available to purchase!
+Apr 28, 2024
+- Patch notes
+Feb 22, 2024
+- Patch notes
+Feb 16, 2024
+
+See all posts
+
+## Leave a comment
+
+Log in with itch.io to leave a comment.
+
+itch.io·View all by tensori·Report
+POOLS › Blog

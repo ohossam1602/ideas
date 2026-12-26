@@ -1,0 +1,40 @@
+ADDRESS: https://store.steampowered.com/api/storesearch/?term=neighbours%20from%20hell&cc=us&l=english
+READ ON: 2026-12-25
+
+{
+ "total": 2,
+ "items": [
+  {
+   "type": "app",
+   "name": "Neighbours from Hell Compilation",
+   "id": 260750,
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/260750/bb51a55b893089ba2d198f7b9052903ce4106c9b/capsule_231x87.jpg?t=1793708110",
+   "metascore": "69",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Neighbours back From Hell",
+   "id": 1283190,
+   "price": {
+    "currency": "USD",
+    "initial": 1499,
+    "final": 494
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1283190/b91d08b8622407acc675332b15f4086dca3a0abc/capsule_231x87.jpg?t=1793708074",
+   "metascore": "69",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  }
+ ]
+}

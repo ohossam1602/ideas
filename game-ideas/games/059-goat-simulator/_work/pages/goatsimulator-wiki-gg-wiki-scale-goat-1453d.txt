@@ -1,0 +1,181 @@
+ADDRESS: https://goatsimulator.wiki.gg/wiki/Scale_Goat
+READ ON: 2026-12-25
+
+# Scale Goat - Official Goat Simulator Wiki
+
+From Goat Simulator Wiki
+
+Jump to navigation Jump to search
+
+the Scale Goat on Mobile
+
+“Do you want to be bigger? Do you want to be smaller? Well, here you go.”
+
+The Scale Goat is a mutator that allows the goat to change its size.
+
+## Contents
+- 1 Unlock Requirement
+- 2 Abilities
+- 3 Bugs
+- 4 Navigation
+
+## Unlock Requirement
+
+Collect 15 PAYDAY trophies.
+
+## Abilities
+
+The Scale Goat allows the goat to change its size. Odd numbers will increase the size, even the numbers will decrease the size.
+
+## Bugs
+- Ragdolling will deform your model very heavily depending on your size, streching you if small and compressing you if big, since the ragdoll skeleton stays the same.
+- Making yourself too small while ragdolled will cause your game to go in "blackscreen", making you unable to play until you go to the main menu and restart.
+
+## Navigation
+
+View or edit this template
+Mutators
+
+Goatville
+- Angel Goat
+- Blue Streak
+- Devil Goat
+- Double Jump
+- Easter Goat
+- Egg Goat
+- Feather Goat
+- Giant Goat
+- Goat Queen
+- Goatborn
+- I Am Bread
+- I Am Toaster
+- Italian Dinosaur Goat
+- Jet Pack
+- Power Pitcher Goat
+- Ripped Goat
+- Robot Goat
+- Space Goat
+- Sweet Autumn Goat
+- Tall Goat
+- VR Mutator
+
+Goat City Bay
+- Builder Goat
+- Classy Goat
+- Deadgoa7
+- Goat Rider
+- Hitchhiker Goat
+- I Am Baguette
+- Repulsive Goat
+- Rocket-Skate Goat
+- Shopping Goat
+- Tornado Goat
+- Uncle Goat
+
+MMO
+- Anti-Gravity Goat
+- Burger Goat
+- Elf
+- Epic Goat
+- ExcaliGoat
+- Flappy Goat
+- Goast
+- Hunter
+- Inventory
+- Jörgen
+- Jouster
+- Magician
+- Mermaid Goat
+- Microwave
+- Old Goat
+- Rouge
+- Scandinavian Goat
+- Snail Goat
+- Tank
+- Wheel Goat
+- Zeus
+
+Waste of Space
+- Accountant Goat
+- Alien Queen Goat
+- Censored Goat
+- Crazy In Love Goat
+- Father Goat
+- Goat of Many Hats
+- Good Goat
+- Half a Goat
+- Hitch Goat
+- Juvenile Goat
+- Married Goat
+- Milky Way Goat
+- Pirated Goat
+- Professor Goat
+- Sneaky Goat
+- Swindler Goat
+- Tether Goat
+
+PAYDAY
+- Babushka
+- Bag
+- Balloon Goat
+- Cat
+- Dolph Spaghetti
+- Don Pastrami
+- Drillicopter
+- DynamiteGoat
+- Helicopterkin
+- Hogtie
+- Humphrey Ciabatta
+- Limb Ragdoller
+- Magical Headbutt
+- Oil Spill
+- Rocket Attacher
+- Scale Goat
+- Slap Stick
+- Sugar Cloud
+- Valentino Salami
+
+GoatZ
+- Casual Goat
+- Clown Goat
+- Fake Goat
+- Fireman Goat
+- Goat Goat
+- Goat Zero
+- Molten Goat
+- No Hunger Goat
+- Paraglider
+- Plastic Goat
+- Prototype Goat
+- Spitting Goat
+- Static Goat
+- Voodoo Goat
+- Witch Goat
+
+GoatVille High
+- Artsy Goat
+- Cheer Goat
+- Hex Goat
+- Prom Goat
+- Stoned Goat
+
+Mobile Exclusive
+- Car Goat?
+- Chad
+- Chocolate Goat
+- Cool Goat
+- Doctor Goat
+- Gobble Goat
+- McGoat
+- Midas Goat
+- Midnight Goast
+- Pioneer Goat
+- Splashy Goat
+
+Retrieved from "https://goatsimulator.wiki.gg/wiki/Scale_Goat?oldid=11121"
+
+Category:
+- Mutators
+
+Hidden category:
+- Pages with navboxes

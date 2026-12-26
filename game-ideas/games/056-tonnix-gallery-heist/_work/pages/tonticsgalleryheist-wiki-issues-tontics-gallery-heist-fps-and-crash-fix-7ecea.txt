@@ -1,0 +1,94 @@
+ADDRESS: https://tonticsgalleryheist.wiki/issues/tontics-gallery-heist-fps-and-crash-fix/
+READ ON: 2026-12-25
+
+# Tontics: Gallery Heist FPS Drops & Crash Fix Guide
+
+# Tontics: Gallery Heist FPS and Crash Fix: Solve FPS Drops, 60 FPS Cap & OpenGL 3.3 Errors
+
+Sudden FPS drops in a 100-NPC crowd or hitting a black screen on launch ruins a stealth heist before it begins. This Tontics: Gallery Heist fps and crash fix guide targets the exact technical bottlenecks on PC—OpenGL 3.3 graphics drivers, V-Sync / 60 FPS limits, 16 GB RAM headroom, and Steam file integrity—ahead of Petrikor Studios’ upcoming performance patch.
+
+PERFORMANCE & CRASH FIX·December 22, 2026·Launch + Public Lobbies (Dec 2026)·Steam·Tontics Wiki Editorial Team
+
+ON THIS PAGE
+
+i
+
+## Quick Guide
+- Tontics: Gallery Heist requires a 64-bit Windows 10/11 PC with an OpenGL 3.3 GPU (at least 2 GB VRAM) and 16 GB RAM.
+- If your frame rate feels locked at 60 FPS, check in-game V-Sync / frame cap settings and your NVIDIA/AMD control panel Max Frame Rate.
+- On laptops with dual GPUs, force Tontics: Gallery Heist to run on your dedicated NVIDIA or AMD GPU instead of integrated graphics.
+- Verify integrity of game files in Steam after any crash to repair corrupted launch assets.
+
+## Fixing Startup Crashes, Black Screens, and OpenGL 3.3 Errors
+
+Unlike DirectX-only releases, the official Steam listing specifies that Tontics: Gallery Heist requires a graphics card with OpenGL 3.3 support and at least 2 GB of VRAM. Outdated GPU drivers or laptops accidentally defaulting to an older integrated display adapter are the top causes of immediate startup crashes.
+
+Before tweaking game files, confirm your rig meets the baseline in our PC system requirements guide, then apply the targeted fixes below.
+| Issue | Root Cause | Verified Fix
+| Crash on launch / OpenGL error | Outdated GPU driver or wrong laptop GPU selected | Update NVIDIA/AMD/Intel drivers; set game exe to High Performance GPU in Windows Graphics settings
+| Stuttering around 100 NPCs | Background apps saturating 16 GB RAM or CPU threads | Close browser tabs/recorders; lower shadow and crowd-heavy visual settings
+| Locked at 60 FPS on 144 Hz monitor | In-game V-Sync / default frame limiter or driver cap | Disable V-Sync in Video settings and verify monitor refresh rate in Windows Display settings
+| Mid-round disconnect to menu | Brief Wi-Fi packet loss during Steam lobby sync | Switch to Ethernet if possible; rejoin immediately with the same lobby code as a Ghost
+
+Startup Crash & Stability Troubleshooting Table
+
+## Step-by-Step Performance Optimization for Smooth Museum Crowds
+
+Rendering 100 animated gallery visitors alongside 160 framed artworks puts steady load on both CPU and memory. Follow this clean four-step checklist to stabilize frame pacing without sacrificing visual clarity when spotting fake paintings.
+
+If you run into voice issues right after fixing your frame rate, jump over to our voice chat troubleshooting guide, or check multiplayer lobby tips if a friend drops out mid-match.
+- 01
+
+### 1. Verify Steam Game Files
+
+Right-click Tontics: Gallery Heist in Steam → Properties → Installed Files → Verify integrity of game files.
+- 02
+
+### 2. Force Dedicated GPU on Windows 10/11
+
+Open Windows Settings → System → Display → Graphics → add the Tontics: Gallery Heist executable and choose High performance.
+- 03
+
+### 3. Check V-Sync and Monitor Refresh Rate
+
+Confirm Windows Advanced Display is set to your monitor’s native Hz, then toggle V-Sync and fullscreen mode in-game to test frame pacing.
+- 04
+
+### 4. Free RAM Headroom Before Hosting
+
+Because the game lists 16 GB RAM for both minimum and recommended specs, close heavy browser sessions before hosting an 8-player room.
+
+## Recommended Driver & Display Settings
+
+Keep your driver-level settings clean so OpenGL rendering stays predictable across Windows 10 and Windows 11. Avoid forcing third-party overlays or aggressive anti-aliasing overrides on top of the game. Following this Tontics: Gallery Heist fps and crash fix routine ensures your GPU stays focused on smooth museum crowds instead of fighting background hooks.
+
+Players on gaming laptops with both integrated graphics and an NVIDIA or AMD chip should double-check their GPU assignment after any Windows update. Windows occasionally resets newly installed Steam titles back to power-saving integrated graphics, which can trigger OpenGL 3.3 startup errors or lock performance below playable levels.
+
+If frame pacing still dips specifically when all 100 NPCs panic after a wrong security arrest, lower shadow quality one notch and cap background recording bitrates in OBS or Discord. For hardware baselines and store availability, see our Platforms hub and Steam download guide.
+
+Finally, keep Windows Game Mode enabled and avoid running GPU overclocking or third-party FPS overlay utilities alongside Steam when launching the museum build. OpenGL 3.3 titles are occasionally sensitive to aggressive overlay injectors, so disabling extra overlays and testing a clean fullscreen launch resolves stubborn black screens and mid-round freezes in just a few clicks.
+| Setting | Recommended Value | Why It Helps
+| Display Mode | Fullscreen / Borderless Native | Prevents desktop compositor frame pacing hiccups
+| GPU Preference (Laptops) | Dedicated NVIDIA / AMD GPU | Ensures full OpenGL 3.3 compliance and >=2 GB VRAM
+| Background Overlays | Steam Overlay only (disable extras) | Eliminates hook crashes during camera and painting UI transitions
+| Storage Space | At least 4 GB free on SSD | Speeds up museum asset loading and reduces round-start hitches
+
+Clean PC Display & Driver Checklist
+
+## Frequently Asked Questions
+
+### Can you unlock or raise the 60 FPS cap in Tontics: Gallery Heist?
+
+Check in-game Video settings for V-Sync or frame-rate limiter options and confirm your Windows display refresh rate matches your monitor. If an engine-level 60 FPS cap applies in the launch build, keep V-Sync matched cleanly to avoid screen tearing.
+
+### Why does Tontics: Gallery Heist require OpenGL 3.3?
+
+The game engine uses OpenGL 3.3 rendering with at least 2 GB VRAM. Updating your GPU driver and forcing your dedicated graphics card fixes most OpenGL startup errors.
+
+### Does Tontics: Gallery Heist run on GeForce NOW?
+
+No. Petrikor Studios confirmed on the Steam Discussions forum that Tontics: Gallery Heist is not available on GeForce NOW at launch, though they noted player requests for future review.
+
+### What happens if my game crashes during an online match?
+
+Relaunch the game and enter your host’s exact same lobby code to rejoin the match immediately as a Ghost spectator until the next round begins.

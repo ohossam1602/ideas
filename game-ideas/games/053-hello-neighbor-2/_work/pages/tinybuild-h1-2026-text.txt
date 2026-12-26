@@ -1,0 +1,688 @@
+
+=== object 5 page 1
+
+H1 2026
+RESULTS PRESENTATION
+
+
+=== object 22 page 2
+
+DISCLAIMER
+IMPORTANT: You must read the following disclaimer before continuing. The following disclaimer applies to the following presentation and you are therefore advised to read this disclaimer carefully before reading, assessing or making any other use of the presentation. In accessing the presentation, you agree to be bound by the following terms and conditions, including 
+any 
+modiﬁcations to them from time to time, each time you receive any information as a result of such access. You acknowledge that this document and the delivery of the presentation is conﬁdential and intended for you only and you agree you will not forward, distribute, reproduce or publish this document to any other person, in particular to any address in the United States 
+of America or to U.S. Persons (as deﬁned below).
+NOT FOR RELEASE, PUBLICATION OR DISTRIBUTION, DIRECTLY OR INDIRECTLY, IN WHOLE OR IN PART, IN, INTO OR WITHIN THE UNITED STATES, AUSTRALIA, CANADA, JAPAN OR SOUTH AFRICA OR ANY OTHER JURISDICTION WHERE IT IS UNLAWFUL TO DISTRIBUTE THIS PRESENTATION OR TO U.S. PERSONS (AS DEFINED BELOW).
+The following presentation, including a hard copy of these slides/the talks given by the presenters, the information communicated during any delivery of the presentation and any question and answer session and any document or material distributed at or in connection with the presentation (together, the "Presentation"), has been prepared by tinyBuild Inc. (the "Company") 
+on behalf of itself and its subsidiaries (together the "Group"). The information in the Presentation is not intended to form the basis of any contract. Making this Presentation available in no circumstances whatsoever implies the existence of a commitment or contract by or with the Company, or any of its affiliated entities, or any of its or their respective subsidiaries, 
+directors, officers, representatives, employees, advisers or agents ("Affiliates") for any purpose.
+This Presentation does not constitute or form part of an offer or invitation to issue or sell, or the solicitation of an offer to subscribe for or purchase, any securities to any person in any jurisdiction to whom or in which such offer or solicitation is unlawful. This document is not an admission document or prospectus. Investors should not subscribe for any shares referred to 
+in this Presentation, except on the basis of any admission document that is published in connection with those shares. Should any such admission document be published it will be available on the Company's website.
+The information and any opinions contained in this Presentation are being provided as at the date of this Presentation and are subject to updating, completion, revision, amendment. This Presentation as well as any other related documents or information do not purport to be all inclusive or to contain all the information that you may need. There is no obligation of any kind 
+on the Company or any of its Affiliates to update or revise this Presentation. No undertaking, representation or warranty or other assurance, express or implied, is or will be made or given in relation to, and no responsibility or liability is or will be accepted by the Company or their respective Affiliates as to, or in relation to, the accuracy, reliability, or completeness of any 
+information or opinions contained in this Presentation and the Company (for itself and on behalf of its affiliates) hereby expressly disclaims any and all responsibility or liability, whether arising in tort, contract or otherwise (other than in respect of a fraudulent misrepresentation), for the accuracy, reliability and completeness of such information. Information contained in 
+this Presentation may relate to an arrangement, commitment or transaction that is not suitable for you personally.
+The content of this Presentation has not been approved by an authorised person within the meaning of the Financial Services and Markets Act 2000 ("FSMA"). The Presentation is for background purposes only and is not intended to be relied upon as advice to investors or potential investors, and does not contain all information relevant or necessary for an investment 
+decision. Reliance on this Presentation for the purpose of engaging in any investment activity may expose an individual to a signiﬁcant risk of losing all of the property or other assets invested. This Presentation does not constitute or form part of any offer for sale or solicitation of any offer to buy or subscribe for any securities (including, without limitation, to any person 
+or 
+in any jurisdiction to whom or in which such offer or solicitation is unlawful) nor shall it or any part of it form the basis of or be relied on in connection with, or act as any inducement to enter into, any contract or commitment whatsoever or constitute an invitation or inducement to engage in investment activity under section 21 of FSMA. This Presentation and the 
+information contained herein is restricted and is not for release, publication or distribution, in whole or in part, directly or indirectly, and may not be taken or transmitted, in Australia, Canada, Japan or South Africa and may not be copied, forwarded, distributed or transmitted in or into Australia, Canada, Japan, South Africa, or any other jurisdiction in which such release, 
+publication or distribution would be unlawful. The distribution of this Presentation in other jurisdictions may be restricted by law, and persons into whose possession this Presentation comes should inform themselves about, and observe, any such restrictions. Any failure to comply with these restrictions may constitute a violation of the laws of the relevant jurisdiction.
+The distribution of this Presentation may, in certain jurisdictions, be restricted by law. Persons in possession of this Presentation are required to inform themselves about and to observe any such restrictions. No action has been taken or will be taken in any jurisdiction by the Company that would permit the possession or distribution of any documents or any amendment 
+or 
+supplement thereto (including but not limited to this Presentation) in any country or jurisdiction where speciﬁc action for that purpose is required. In no event is this Presentation or any copy of it intended to be distributed into the United States of America or its territories and possessions, any state of the United States, or the District of Columbia (the "United States" or 
+"U.S.") or to any U.S. persons within the meaning of that term as it is used in Regulation S of the U.S. Securities Act of 1933, as amended ("U.S. Persons").
+Neither this Presentation nor any copy of it may be taken or transmitted into the United States or distributed, directly or indirectly, in the United States, or to any U.S. Persons. This Presentation (and the information contained herein) is not for release, publication or distribution, directly or indirectly, in whole or in part, in, into or within the United States. This Presentation 
+is 
+for informational purposes only and is not an offer of securities for sale in the United States. The securities referred to herein have not been and will not be registered under the U.S. Securities Act of 1933, as amended (the "U.S. Securities Act"), or under the securities laws of any state or other jurisdiction of the United States, and may not be offered or sold, resold, 
+transferred or delivered, directly or indirectly, in the United States or to, or for the account or beneﬁt of, U.S. Persons, except pursuant to an exemption from, or in a transaction not subject to, the registration requirements of the U.S. Securities Act and in accordance with any applicable securities laws of any state or other jurisdiction of the United States. Any securities 
+that may be offered outside of the United States to non-U.S. persons will be subject to the conditions listed under Section 903(6)(3), or Category 3, of Regulation S under the U.S. Securities Act. Such securities will also be "restricted securities" as deﬁned in Rule 144 under the U.S. Securities Act. There will be no offer of the securities referred to herein in the United States 
+nor any public offering of such securities under the U.S. Securities Act. The securities have not been approved or disapproved by the U.S. Securities and Exchange Commission, any state securities commission in the United States or any U.S. regulatory authority, nor have any of the foregoing authorities passed upon or endorsed the merits of any proposed offering of the 
+securities, or the accuracy or adequacy of this document. Any representation to the contrary is a criminal offence in the United States. Hedging transactions in securities may not be conducted unless in compliance with the U.S. Securities Act. Neither this Presentation nor any copy of it may be taken or transmitted into or distributed in Canada, Australia, Japan or South 
+Africa, or any other jurisdiction which prohibits the same except in compliance with applicable securities laws. Any failure to comply with these restrictions may constitute a violation of United States or other national securities law. If you are a U.S. Person or are located into any such jurisdictions (i) you should not have received this Presentation and (ii) please return this 
+Presentation to the Company as soon as possible and take no other action.
+The Presentation is provided for general information only and does not purport to contain all the information that may be required to evaluate the Company. The information in the Presentation is provided as at the date of the Presentation (unless stated otherwise) and is subject to updating, completion, revision and further veriﬁcation. In furnishing the Presentation, the 
+Company does not undertake or agree to any obligation to provide the recipient with access to any additional information or to update the Presentation or to correct any inaccuracies in, or omissions from the Presentation which may become apparent. No reliance may be placed for any purpose whatsoever on the information or opinions contained or expressed in the 
+Presentation or on the accuracy, completeness, correctness or fairness of such information and opinions.
+Nothing in the Presentation is, or should be relied on as, a promise or representation as to the future. This Presentation contains certain forward-looking statements relating to the business, ﬁnancial performance and results of the Company and/or the industry in which it operates. Forward-looking statements concern future circumstances, not historical facts and are 
+sometimes identiﬁed by the words "believes", expects", "predicts", "intends", "projects", "plans", "estimates", "aims", "foresees", "anticipates", "targets", and similar expressions. The forward-looking statements contained in this Presentation (including, without limitation, assumptions, opinions and views of the Group or opinions cited from third party sources) are subject to 
+risks, uncertainties and other factors that may cause actual events to differ materially from any anticipated development. None of the Company, any member of the Group or any of their respective officers, directors, employees, representatives or agents provides any assurance that the assumptions underlying such forward looking statements are free from errors, nor 
+does any of them accept any responsibility for the future accuracy of the opinions expressed in this Presentation or the actual occurrence of the forecasted developments described herein. No representations or warranties of any kind are made by any person as to the accuracy of such statements, estimates or projections, or that any of the events expressed or implied in 
+any such statements, estimates or projections will actually occur. The Company is not under any obligation, and expressly disclaims any intention, to update or revise any such statements, estimates or projections. No statement in the Presentation is intended as a proﬁt forecast or a proﬁt estimate.
+This Presentation and its contents are conﬁdential and you and your directors, officers, employees, agents and affiliates must hold this Presentation and any oral information provided in connection with this Presentation in strict conﬁdence. This Presentation must not be distributed, published, copied or reproduced (in whole or in part) or disclosed by recipients, directly 
+or indirectly, to any other person.
+By accepting this Presentation, you agree to be bound by the provisions, the limitations and conditions set out in this disclaimer and, in particular, you represent, warrant and undertake that: (i) you are a relevant person and you will observe the foregoing provisions, limitations and conditions, (ii) you are located outside of the United States and are not a U.S. Person, or 
+acting for the account or beneﬁt of a U.S. Person, (iii) you have read and agree to comply with the contents of this disclaimer; and (iv) you agree to keep permanently conﬁdential the information contained in the Presentation or made available in connection with further enquiries to the extent such information is not made publicly available (otherwise than through a breach 
+by you of this provision).
+2
+
+
+=== object 41 page 3
+
+PRESENTING TODAY
+3
+Alex Nichiporchik
+ - 
+CEO, Founder
+20+ years' industry experience. Pro-gamer, 
+shipped tens of titles as Producer, 
+discovered pillar titles and built 
+relationships with key inﬂuencers.
+Giasone (Jaz) Salati
+ - 
+CFO
+20+ years’ ﬁnance experience. Top ranked 
+equity research analyst, and Chief 
+Innovation Officer for tech and media 
+companies.
+
+
+=== object 64 page 4
+
+AGENDA - H1 2026
+4
+OPERATIONAL REVIEW
+FINANCIAL REVIEW
+STRATEGY
+APPENDIX
+
+
+=== object 74 page 5
+
+OPERATIONAL REVIEW
+Alex Nichiporchik, CEO
+
+
+=== object 84 page 6
+
+H1 2026 - STRONG PUBLISHING PERFORMANCE
+▪
+Impressive series of new launches and 
+announcements (e.g. SAND, GK2)
+▪
+Back catalogue performance above 
+expectations (e.g. HN and tKiW)
+▪
+Continued investments into new own-IP 
+(3 
+games in Steam top 100 wishlists)
+▪
+Cost management and focus on cash 
+generation here to stay
+6
+
+
+=== object 94 page 7
+
+7
+$20.0m
+ 
+consolidated revenues
+85%
+of sales from Own-IP
+>100 
+games portfolio
+$4.7m
+cash at the end of June ‘26
+HY 26 HIGHLIGHTS
+$3.2m
+Adj. EBITDA
+1
+68%
+of sales from catalogue
+1 Adjusted EBITDA is presented net of amortisation of development costs, excluding impairment of intangible 
+assets, depreciation, share-based compensation expenses, releases of accrued royalties and other signiﬁcant 
+one-off other income or expense items
+
+
+=== object 101 page 8
+
+MULTI-FRANCHISE OF OWN-IP
+* Gaming revenue excludes revenues from Development Services and Events
+85% 
+OWN-IP 
+As % of gaming revenue*
+FY25
+OVER 
+100
+ GAMES 
+Top 3 titles less than 40% of revs
+8
+HY26
+
+
+=== object 119 page 9
+
+BACK CATALOGUE / FRONT LIST 
+68%
+ BACK CATALOGUE*
+AS % OF GAMING REVENUES**
+* Back catalogue is deﬁned as any games released in the prior ﬁnancial year and before
+** Gaming revenues exclude revenues from Development Services and Events
+9
+
+
+=== object 148 page 10
+
+FINANCIAL REVIEW
+Giasone (Jaz) Salati, CFO
+
+
+=== object 157 page 11
+
+HY 26 FINANCIALS - SUMMARY
+▪
+Investments in software development 
+remained broadly ﬂat at $6.4m ($6.2m y-o-y) 
+or slightly less as a % of revenue (32%  Vs 
+37% in HY 25)
+From FY2024, ﬁgures exclude Red Cerberus, disposed of in April 2025.
+1  Net Game Revenues exclude Events revenues.
+2 Adjusted EBITDA excludes expenses related to the IPO, one-off legal fees and share based compensation expenses; 
+includes amortisation of Development costs 
+Software Development
+▪
+Adj. EBITDA was $3.2m in HY 2026 ($4.2m 
+in H1 2025) due to a less favourable 
+revenue mix (lower share of ﬁrst party 
+title). 
+Adj. EBITDA
+2
+Net Game Revenues
+1
+▪
+Net game revenue grew 18% organic in H1 
+2026 to $19.1m ($16.2M H1 2025) thanks to 
+strong new launches and catalogue 
+performance.
+11
+
+
+=== object 168 page 12
+
+ADJ. EBITDA and OPERATING PROFIT
+12
+▪
+Adj. EBITDA was positive $3.2m in H1 26, 
+after deducting:
+- $6.8m on cost of sales that includes 
+royalties paid to development studios 
+- $3.4m in amortisation of development 
+costs, and
+- $6.6m SG&A costs, that include 
+marketing and expenses dev costs
+▪
+Operating proﬁt was $1.1m, after 
+deducting:
+- $1.4m in depreciation and 
+amortisations, and
+- $0.8m in share-based compensation
+$3.2m
+ Adj. EBITDA in HY 2026
+
+
+=== object 177 page 13
+
+(6m to 06/30/2026, unaudited, $'000)
+H1 25
+H1 26
+Change
+Game and merchandise royalties
+16,129
+19,096
+18%
+Development Services
+100
+0
+-100%
+Events
+751
+925
+23%
+Total Revenue
+16,980
+20,021
+18%
+Growth
+1%
+18%
+Cost of Sales
+(5,535)
+(10,194)
+84%
+Impairments of development costs
+(1,081)
+0
+-100%
+Administrative Expenses
+(7,255)
+(8,739)
+20%
+Impairments of intangible assets
+0
+0
+0%
+Other operating income
+500
+0
+-100%
+Operating proﬁt
+3,610
+1,088
+-69%
+Margin
+21.3%
+5.4%
+Add back:
+Impairments
+1,081
+0
+-100%
+Other Operating Income
+0
+0
+0%
+Share-based payment expenses
+110
+750
+582%
+Amortisation of purchased IP & Intangibles
+1,736
+1,394
+-20%
+Other
+(2,307)
+0
+-98%
+Adj. EBITDA
+4,230
+3,232
+-24%
+Margin
+24.9%
+16.1%
+▪
+Revenues from game sales increased 18%, with zero 
+contribution from development services.
+▪
+Cost of sales increased 84%, mostly due to 
+unfavourable revenue mix with a lower contribution 
+from ﬁrst party titles (H1 25 which beneﬁted from 
+the success of Deadside console launch). 
+▪
+SG&A costs increased broadly in line with revenues 
+(20% y-o-y) due to higher marketing costs (three 
+new releases compared to one in H1 25) and higher 
+share of software development costs being 
+expensed.
+▪
+Impairments were zero in the ﬁrst part of the year 
+and there were no exceptional costs.
+PROFIT & LOSS
+13
+
+
+=== object 183 page 14
+
+DEVELOPMENT COSTS
+14
+▪
+Software development investments were broadly ﬂat in 
+H1 26, including higher budget for games with strong 
+audience validation and new titles signed
+▪
+4 projects have an annual spend of over $500k, including catalogue 
+and 
+unreleased titles.  Spending on a single game rarely accounts for over 
+10% of the total, maintaining a well diversiﬁed pipeline of new games
+30+ 
+PROJECTS UNDER DEVELOPMENT
+$6.4m 
+DEVELOPMENT INVESTMENTS
+
+
+=== object 196 page 15
+
+CASH FLOW
+▪
+Net cash generated from operations decreased 
+slightly to $6.4m ($6.8m in H1.2025) primarily due to 
+less favourable revenue mix.
+▪
+Changes to NWC in H1 26 were relatively minor 
+compared to H1 25 which beneﬁted from a non-cash 
+decrease in payables.
+▪
+Investments in software development increased 
+slightly to $6.4m ($6.2m in H1.25) with continued 
+investment for back catalogue and front list.
+(6m to 06/30/2026, unaudited, $'000)
+H1 25
+H1 26
+Change
+Proﬁt/ Loss for the period
+2,720
+1,031
+-62%
+Share-based payments
+110
+750
+582%
+Amortisation of intangible assets
+5,525
+4,966
+-10%
+Impairment of goodwill & intangible assets
+1,081
+0
+-100%
+Depreciation of tangible ﬁxed assets
+86
+68
+-21%
+Finance costs/ Interest received
+0
+2
+na
+Income Tax (credit)/ expense
+309
+56
+-82%
+(Increase)/ decrease in receivables
+2,698
+(181)
+-107%
+Increase/ (decrease) in payables
+(5,709)
+(179)
+-97%
+(Proﬁt)/loss on disposal of operations
+482
+0
+-100%
+Income tax paid
+(468)
+(93)
+-80%
+Other
+0
+(2)
+na
+Net Cash Generated from operations
+6,834
+6,418
+-6%
+Software development
+(6,245)
+(6,387)
+2%
+Proceeds from disposal of subsidiaries
+988
+0
+-100%
+Purchase of property plant and equipment
+(26)
+(33)
+27%
+Net cash used in investing activities
+(5,283)
+(6,420)
+22%
+Proceeds from non-controlling interest
+0
+153
+na
+Lease Payments
+(21)
+(47)
+124%
+Net cash used in ﬁnancing activities
+(21)
+106
+na
+Cash (at end of period)
+4,620
+4,720
+2%
+
+
+=== object 201 page 16
+
+CASH UTILISATION
+$4.7m 
+CASH
+ 
+AT 30 June 2026
+16
+▪
+Cash position at the end of June 2026 
+was broadly stable ($4.7m Vs $4.6m at 
+the end of 2025) 
+ 
+▪
+Cash proﬁt was nearly entirely 
+reinvested in new growth opportunities 
+($6.4m development investments)
+
+
+=== object 210 page 17
+
+BALANCE SHEET
+17
+▪
+Receivables/
+payables
+ remained broadly unchanged
+ 
+compared to H2 25.
+▪
+There were no HY 2026 impairments that impacted
+ 
+intangible assets.
+▪
+H1 26 deferred revenue increased +26% to $2.4m
+ 
+including some platform deals for future releases.
+▪
+Net cash position was broadly stable at $4.7m at 30
+ 
+June 2026, reﬂecting continued focus on cash
+ 
+generation and strong operational performance
+(6m to 06/30/2026, unaudited, $'000)
+12/2025
+H1 26
+Change
+Intangible Assets
+35,301
+36,721
+4%
+Property, Plant and Equipment
+133
+98
+-27%
+Other Assets
+412
+414
+0%
+Total non-current assets
+35,847
+37,233
+4%
+Trade and Other Receivables
+6,031
+6,206
+3%
+Cash
+4,615
+4,720
+2%
+Total Current Assets
+10,646
+10,927
+3%
+Total Assets
+46,492
+48,160
+4%
+Provisions for Liabilities
+236
+167
+-29%
+Total Non-Current Liabilities
+236
+167
+-29%
+Accounts Payable
+9,320
+8,703
+-7%
+Other Current liabilities
+71
+24
+-67%
+Deferred Revenue
+1,878
+2,373
+26%
+Total current Liabilities
+11,268
+11,099
+-1%
+Total Liabilities
+11,504
+11,266
+-2%
+Equity
+34,989
+36,893
+5%
+Total liabilities & Equity
+46,492
+48,160
+4%
+Net Cash Position
+4,615
+4,720
+2%
+
+
+=== object 215 page 18
+
+STRATEGIC REVIEW
+Alex Nichiporchik (CEO, Founder)
+
+
+=== object 224 page 19
+
+CASE STUDY: GRAVEYARD KEEPER 2
+▪
+Successful single player franchise
+▪
+Truly innovative marketing, record wishlists
+▪
+Pre-orders and demo
+ ->  #1 tinyBuild game by peak CCUs
+
+
+=== object 233 page 20
+
+CASE STUDY: SAND
+▪
+New own-IP GaaS developed in-house
+▪
+Solving complex back-end issues one at a time in EA
+▪
+Major content update boosted CCUs in September
+▪
+Working on v1.0 and porting to console 
+-> Most successful game launch ever for tinyBuild 
+20
+
+
+=== object 242 page 21
+
+CASE STUDY: ReStory
+21
+▪
+Highly replayable narrative driven game
+▪
+Long-term relation with dev studios
+▪
+Growing a niche into mass market
+->  Fastest wishlist progression to date
+
+
+=== object 251 page 22
+
+ANNOUNCED PIPELINE
+22
+1.
+Hello Neighbor 3
+ (#694) – an open-world stealth sandbox from the creator of Hello Neighbor.
+2.
+Hull Rupture
+ (#590) – a spaceship management and tower defence roguelite from the developers of Despot’s Game.
+3.
+Kingmakers
+ (#8) – an action and strategy sandbox combining modern weapons, medieval battles and time travel.
+4.
+Last Harbor
+ (#120) – an open-world multiplayer zombie survival game built around exploring islands and upgrading your boat.
+5.
+Probably Stolen
+ (#260) – a cyberpunk shopkeeping simulator featuring trading, crafting and smuggling on a space station.
+6.
+Road to Jukai
+ (#1,620) – a psychological horror game following a night-shift taxi driver through haunted Japanese forests.
+7.
+Streets of Rogue 2
+ (#89) – an immersive RPG sandbox set in a vast, randomly generated open world.
+8.
+The Crab is Walking
+ (#2,336) – a roguelite city builder set atop giant creatures, from the developers of The King is Watching.
+9.
+The Lift
+ (#95) – a supernatural handyman simulator combining renovation, exploration and a mysterious story.
+10.
+Trainfort
+ (#1,397) – a co-op survival crafting game featuring dwarf nomads and a mobile steam-powered base. 
+
+
+=== object 257 page 23
+
+CLOSING REMARKS
+Alex Nichiporchik (CEO, Founder)
+
+
+=== object 266 page 24
+
+CORE STRATEGY
+Integrated 
+developer 
+publisher…
+…focused on IP 
+ownership…
+…creating long 
+term scalable 
+franchises… 
+…across 
+multiple 
+media 
+formats
+24
+
+
+=== object 271 page 25
+
+OUTLOOK
+25
+The Board remains conﬁdent the Company has adopted 
+the right strategy and is on track to deliver
+full year results above expectations
+
+
+=== object 276 page 26
+
+Q&A
+

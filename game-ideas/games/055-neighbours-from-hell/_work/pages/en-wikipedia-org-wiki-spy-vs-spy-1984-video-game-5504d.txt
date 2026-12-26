@@ -1,0 +1,118 @@
+ADDRESS: https://en.wikipedia.org/wiki/Spy_vs._Spy_(1984_video_game)
+READ ON: 2026-12-25
+
+# Spy vs. Spy (1984 video game) - Wikipedia
+
+From Wikipedia, the free encyclopedia
+
+This article is about the 1984 video game. For the 2005 game, see Spy vs. Spy (2005 video game).
+
+1984 video game
+| Spy vs. Spy
+| European C64 cover art
+| Developers | First Star Software Compile (PC-88, X1) Kemco (NES) Sega (Master System)
+| Publishers | Beyond Software (UK) Tynesoft (BBC, Electron) Wicked Software (Amiga, ST) Kemco (NES, GBC) Sega (Master System)
+| Designers | Mike Riedel PC-88, X1 Satoshi Fujishima
+| Programmers | C64 Mike Riedel Atari 8-bit Jim Nangano PC-88, X1 Takayuki Hirono
+| Composers | C64 Nick Scarim NES Hiroyuki Masuno PC-88, X1 Masatomo Miyamoto
+| Platforms | Atari 8-bit, Commodore 64; Apple II; Amstrad CPC; ZX Spectrum; Nintendo Entertainment System; Master System; PC-88; Sharp X1; Acorn Electron; BBC Micro; Commodore 16; Amiga; Atari ST; Game Boy Color
+| Release | November 1984; Atari 8-bit, Commodore 64; NA: November 1984; Apple II; NA: January 1985; Amstrad CPC, ZX Spectrum; NA: 1985; Nintendo Entertainment System; JP: April 26, 1986; NA: October 1988; PAL: July 27, 1990; Master System; JP: September 20, 1986; EU: August 1987; NA: October 1988; PC-88; JP: August 1986; Sharp X1; JP: 1986; Acorn Electron, BBC Micro, Commodore 16; UK: 1987; Amiga, Atari ST; NA: 1989; Game Boy; NA: September 1992; Game Boy Color; NA: August 1, 1999
+| Modes | Single-player, multiplayer
+
+Spy vs. Spy is a 1984 video game written by Mike Riedel for the Commodore 64 and published by First Star Software. A port for the Atari 8-bit computers was released simultaneously. It is a two-player, split-screen game, based on Mad magazine's long-running cartoon strip Spy vs. Spy, about the slapstick antics of two spies trying to kill each other with improbably elaborate traps and weapons.
+
+It was ported to the Apple II, ZX Spectrum, Acorn Electron, Atari ST, BBC Micro, Commodore 16, Amstrad CPC, Amiga, Master System, Game Boy, Game Boy Color, and Nintendo Entertainment System. A 3D remake/remaster of the same name was released for the Xbox and PlayStation 2 in 2005.
+
+## Gameplay
+
+White Spy has just found the briefcase (Atari 8-bit).
+
+The object of the game is to collect various secret items in a briefcase and exit the building through a door to the airport, either before the opposing player exits or before the timer runs out. During the search, traps can be laid to kill whoever triggers them, whether the opponent or the player who set them. Each spy has a personal countdown timer which depletes by 30 seconds upon each death.
+
+The arena is an embassy, constructed from a series of interconnected rooms laid out on a grid pattern. Higher levels have more rooms and therefore a larger play area. The spies can engage in hand-to-hand combat (achieved by wiggling the joystick or directional pad left and right or up and down when the spies are in proximity to each other) as well as place traps on the furniture and doors which occupy the playing area. These traps are triggered when a spy searches a piece of furniture or opens a booby trapped door, resulting in a cartoon-style animation showing the subject being shot, blown up, etc., and floating up to heaven as an angel.
+
+Strategy is introduced by limiting the numbers of each trap a spy can use and by allowing the traps to be triggered by either spy. Some pieces of furniture also contain 'remedies' which match up to specific traps; these allow a trap to be defused, but can only be fetched one at a time.
+
+## Reception
+
+Reception
+
+Award
+| Publication | Award
+| Crash | Crash Smash
+
+Video magazine described it as "a rousing action-strategy contest" and praised the game's "excellent" graphics as "befit[ting] a game so rooted in a visual medium." The reviewer also noted that "no one has more successfully captured the original feel of the source nor offered a more satisfying result". Ahoy! agreed in the Commodore 64 version's faithfulness to the original, and praised both the simultaneous two-player and one-player options. The magazine later praised the game's graphics, theme song, and humorous fatalities. Antic called it "one of the most original and clever games for the Atari computers yet". The magazine praised the simultaneous two-player display and concluded, "I cannot recommend this game highly enough." The ZX Spectrum version was rated number 20 in the Your Sinclair Official Top 100 Games of All Time, and awarded a Crash Smash in the August 1985 issue.
+
+Computer and Video Games scored the Master System version 90% in 1989 and 88% in 1990.
+
+The NES version sold 300,000 units in North America.
+
+## Legacy
+
+Two sequels to the original 1984 game were produced: Spy vs. Spy II: The Island Caper and Spy vs. Spy III: Arctic Antics. The third game was also released for the IBM PC. These kept the basic gameplay while tweaking some core features.
+
+A remake, including the original version, was released for iOS in 2012, but is no longer available.
+
+## References
+- 1 2 3 4 Hague, James. "The Giant List of Classic Game Programmers".
+- ↑ "Availability Update". Computer Entertainer. Vol. 3, no. 8. November 1984. p. 128. Retrieved April 1, 2026.
+- ↑ "Availability Update". Computer Entertainer. Vol. 3, no. 10. January 1985. p. 160. Retrieved April 1, 2026.
+- ↑ "NES Games" (PDF). Nintendo of America. Archived from the original (PDF) on June 11, 2014. Retrieved August 9, 2015.
+- ↑ "The Official Game Pak Directory". Nintendo Power. Nintendo of America. May 1993.
+- ↑ "Software List". Sega Hardware Encyclopedia (in Japanese). Sega Corporation. Archived from the original on 2019-06-21. Retrieved May 15, 2023.
+- ↑ "Sega Release Schedule to November 1987 - UK". Computer and Video Games. No. 73. November 1987. p. 132.
+- ↑ "Availability Update". Computer Entertainer. Vol. 7, no. 8. November 1988. p. 13.
+- ↑ Game review, Crash magazine issue 19, Newsfield Publications August 1985
+- ↑ Kunkel, Bill (February 1985). "Random Access: Spy vs. Spy". Video. Vol. 8, no. 11. Reese Communications. p. 35. ISSN 0147-8907.
+- ↑ Fried, Greg (March 1985). "Spy vs. Spy". Ahoy!. pp. 33–34. Retrieved 27 June 2014.
+- ↑ Kunkel, Bill; Katz, Arnie (April 1986). "Think Fast! Action-Strategy Games for the Commodore 64". Ahoy!. pp. 41–45. Retrieved 2024-09-04.
+- ↑ Bernstein, Harvey (May 1985). "Spy vs. Spy". Antic. p. 81. Retrieved 8 January 2015.
+- ↑ "Readers' Top 100 Games of All Time". Your Sinclair. September 1993.
+- ↑ "Complete Games Guide" (PDF). Computer and Video Games (Complete Guide to Consoles): 46–77. 16 October 1989.
+- ↑ "Guide: Sega". Computer and Video Games (Complete Guide to Consoles: Volume IV): 108–10. November 1990.
+- ↑ "Spy vs. Spy History". firststarsoftware.com. Archived from the original on September 9, 2007. Retrieved March 16, 2023.
+- ↑ Farrell, Andrew. "Spy vs Spy II Review". The Australian Commodore Review. 2 (7). Saturday Magazine Pty: 6. ISSN 0816-5874. OCLC 217544012.
+
+## External links
+- Spy vs. Spy at MobyGames
+- Spy vs. Spy at SpectrumComputing.co.uk
+- Spy vs. Spy at Lemon 64
+- Video from the C64 version on archive.org
+| Authority control databases | MusicBrainz work
+
+Retrieved from "https://en.wikipedia.org/w/index.php?title=Spy_vs._Spy_(1984_video_game)&oldid=1376674703"
+
+Categories:
+- 1984 video games
+- Amiga games
+- Amstrad CPC games
+- Apple II games
+- Atari 8-bit computer games
+- Atari ST games
+- BBC Micro and Acorn Electron games
+- Commodore 16 and Plus/4 games
+- Commodore 64 games
+- First Star Software games
+- Game Boy Color games
+- Game Boy games
+- IOS games
+- Kemco games
+- Master System games
+- Multiplayer and single-player video games
+- NEC PC-8801 games
+- Nintendo Entertainment System games
+- PlayStation 2 games
+- Sharp X1 games
+- Split-screen multiplayer games
+- Tynesoft games
+- Video games based on Spy vs. Spy
+- Video games developed in the United States
+- ZX Spectrum games
+
+Hidden categories:
+- CS1 Japanese-language sources (ja)
+- Articles with short description
+- Short description matches Wikidata
+- Articles using Infobox video game using locally defined parameters
+- Articles using Wikidata infoboxes with locally defined images
+- Articles using Video game reviews template in single platform mode

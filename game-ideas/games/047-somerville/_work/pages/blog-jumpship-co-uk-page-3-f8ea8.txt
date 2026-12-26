@@ -1,0 +1,103 @@
+ADDRESS: https://blog.jumpship.co.uk/page/3
+READ ON: 2026-12-25
+
+# JUMPSHIP Blog
+
+Development Blog
+- Archive
+- Random
+- RSS
+
+Sorry I haven’t posted for a few weeks. Stuck in crunch mode on all fronts. Working on UI, room transitions and enemy mechanics. Begging for tumblr to update it’s gif size limit to over 2mb, had to compress them horribly to fit.
+- #somervillegame
+- #devlog
+- #madewithunity
+- #unity3d
+- #animation
+
+11th Apr 2016 235 notes
+
+Some audio reference for the little guys
+- #somervillegame
+- #gamedev
+- #unity3d
+
+14th Mar 2016 95 notes
+
+Loads of little bits refining these guys. Fun adding some personality to them with some place holder audio too.
+- #somervillegame
+- #gamedev
+- #unity3d
+
+14th Mar 2016 88 notes
+
+Just some more env work from the last few days.
+- #somervillegame
+- #gamedev
+- #indiedev
+- #animation
+- #unity3d
+
+1st Mar 2016 156 notes
+
+Working in the attic this weekend. Oh, what’s this?
+- #somervillegame
+- #gamedev
+- #indiedev
+
+27th Feb 2016 68 notes
+
+Another weekend another room…THREE TO GO!
+- #somervillegame
+- #gamedev
+- #indiedev
+- #unity3d
+
+21st Feb 2016 200 notes
+
+Some environment work in ten eighty peee’s!
+- #somervillegame
+- #gamedev
+- #indiedev
+- #unity3d
+
+18th Feb 2016 42 notes
+
+Working on room transitions, detailing etc this weekend.
+- #somervillegame
+- #gamedev
+- #indiedev
+- #unity3d
+
+15th Feb 2016 56 notes
+
+That’s downstairs done. Now to the LOFT!
+- #somervillegame
+- #gamedev
+- #indiedev
+- #unity3d
+
+11th Feb 2016 111 notes
+
+mocking up UI stuff and modelling props. It’s my intent to have zero UI and have everything indicated in anim or environment. It seems, however, that it’s not going to be feasible to indicate every single interactive hotspot without an indicator for interactive spots in a scene. They’ll be subtle and fade with distance.
+- #somervillegame
+- #gamedev
+- #madewithunity
+
+9th Feb 2016 33 notes
+- Newer
+- 1
+- 2
+- 3
+- 4
+- 5
+- 6
+- 7
+- 8
+- 9
+- 10
+- Older
+
+Â© 2014–2026 - JUMPSHIP Blog - Powered by Tumblr
+
+UltraZen Theme by UltraLinx

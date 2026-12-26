@@ -1,0 +1,18 @@
+ADDRESS: https://store.steampowered.com/api/appdetails?appids=609320&cc=us&filters=price_overview
+READ ON: 2026-12-25
+
+{
+ "609320": {
+  "success": true,
+  "data": {
+   "price_overview": {
+    "currency": "USD",
+    "initial": 1499,
+    "final": 149,
+    "discount_percent": 90,
+    "initial_formatted": "$14.99",
+    "final_formatted": "$1.49"
+   }
+  }
+ }
+}

@@ -1,0 +1,11 @@
+     ?  og:image  ->  https://bendy.wiki.gg/images/Menu_ch2.png?cae78e
+     ?  -  ->  https://commons.wiki.gg/images/Network_indiedeals_logo.png?f0e20f
+     ?  linked picture  ->  https://bendy.wiki.gg/wiki/File:Menu_ch2.png
+   270  Menu ch2.png  ->  https://bendy.wiki.gg/images/thumb/Menu_ch2.png/300px-Menu_ch2.png?cae78e
+     2  Menu ch2.png  ->  https://bendy.wiki.gg/images/thumb/Menu_ch2.png/600px-Menu_ch2.png?cae78e
+     ?  linked picture  ->  https://bendy.wiki.gg/wiki/File:BATIM_CH2_map_(@43492449).png
+   360  BATIM CH2 map (@43492449).png  ->  https://bendy.wiki.gg/images/thumb/BATIM_CH2_map_%28%4043492449%29.png/360px-BATIM_CH2_map_%28%4043492449%29.png?4575d7
+     2  BATIM CH2 map (@43492449).png  ->  https://bendy.wiki.gg/images/thumb/BATIM_CH2_map_%28%4043492449%29.png/720px-BATIM_CH2_map_%28%4043492449%29.png?4575d7
+   150  BATIM-NewLogo.png  ->  https://bendy.wiki.gg/images/thumb/BATIM-NewLogo.png/150px-BATIM-NewLogo.png?a0d9af
+     2  BATIM-NewLogo.png  ->  https://bendy.wiki.gg/images/thumb/BATIM-NewLogo.png/300px-BATIM-NewLogo.png?a0d9af
+[10 pictures; fetch good ones with: gm add NNN https://bendy.wiki.gg/wiki/Bendy_and_the_Ink_Machine:_Chapter_2_-_The_Old_Song ADDRESS ...]

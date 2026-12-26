@@ -1,0 +1,132 @@
+ADDRESS: https://tontics.wiki/gallery/
+READ ON: 2026-12-25
+
+# Getaway van, keycard, and code door
+
+# The getaway van and the frames
+
+The rolled canvas has to reach the getaway van. On the way you use the frames, a keycard from a guard's pocket, three digit cards, a code door, a dark bunk, and an upstairs door.
+
+Jump to an objectFramesKeycardCode doorDark bunkUpstairsVan
+
+Advertisement
+
+3
+
+Digits on the code door
+
+Pocket
+
+Where the keycard starts
+
+Jump
+
+Upstairs door escape
+
+Van
+
+Where the roll must go
+
+## Frames, doors, and the van
+
+Wall
+
+### Frames
+
+Every swap starts and ends on a frame. Examine the painting, cut the original out, and tape the fake back into that same frame. When the tape job lands, a blue note in the room reads PAINTING 3 FORGERY HUNG. That note is the room telling everyone painting 3's fake is up.
+
+Leave the frame looking occupied before you walk the roll. An empty frame is the tell. If the host put more than one painting in the round, one hung note is only that canvas. The other frames are still live work, and the roll from this frame is still in your hands until it reaches the van.
+
+How to paint the fakeThe Great Swap
+
+Pocket
+
+### Keycard
+
+The keycard starts in a guard's pocket. The lift is the whole trick: get beside that guard, take the card, and get it into the hotbar. A key icon can sit in the hotbar afterward, including while you are crouched on the dark bunk.
+
+Security still has a shutout if no painting is stolen and the keycard stays in the pocket. Taking the card closes that shutout. Leaving it there keeps the shutout open and leaves you without the key. Take it when the door or the hotbar key is part of your plan. Skip it when the only job left is the roll.
+
+PickpocketFacility Secured
+
+3 digits
+
+### Code door
+
+The code door wants 3 digits. The solo mark is finding all 3 yourself. As you find them, yellow cards labeled DIGIT 1, DIGIT 2, and DIGIT 3 sit in the corner. Those numerals belong to this round.
+
+A picture of someone else's cards is not a combination you can reuse. The digits change with what that round has found. Split the search with a friend only when you do not need the solo mark. If the van is the urgent object, the door is a detour you can drop.
+
+Collector
+
+Cover
+
+### Dark bunk
+
+A dark room with a bunk is a hiding spot, and it is also where a guard can catch a thief in the dark. The room is nearly black. A guard has to come in close to make that catch.
+
+Sitting on the bunk with a key still in the hotbar is a pause. You are off the path to the van while you are on the bed. Use the dark to break a chase, then leave before the clock makes the carry impossible. A guard who steps in gets the catch.
+
+What a wrong arrest doesPeek-a-boo
+
+Exit
+
+### Upstairs door
+
+An upstairs door is the jump that shakes a guard. The jump is a real way out of a chase. It can also cost the items you are carrying, so a roll or a keycard can go with you out the door.
+
+Take the jump when the guard is on you and the carry is already lost. Keep your feet on the floor when you still have the canvas. The van does not count a jump as a delivery, and a dropped roll does not finish the heist.
+
+Parachute
+
+Exit
+
+### Getaway van
+
+The getaway van is where the rolled original has to go. The first throw of a stolen roll into the van is one mark. Carrying that roll past a guard without dropping it is another. Throwing it in while a guard is chasing you is a third. Getting a roll in during the last 10 seconds is a fourth. They are all the same van.
+
+Thieves win the round by finishing the heist, which means this carry has to land. A frame with the blue hung note and the roll still in your hands is half done. Drop the roll, or lose it on the upstairs jump, and that trip does not count.
+
+Delivery CompleteHeavy LoadSpecial DeliveryLast-Second Heist
+
+Pick the stop that changes the round, not the nearest prop. The frame pays off when the fake is taped and the blue note reads PAINTING 3 FORGERY HUNG. The keycard pays off in a pocket, and lifting it is what shuts the shutout win. Three digit cards pay off only if you still need the code door, and the solo mark wants that search done alone. The bunk and the upstairs door are escapes with a bill: a catch if a guard follows you in, and a lost roll if you jump. The getaway van is the stop the clock is counting down to.
+
+## What each object costs
+| Object | You use it for | The cost
+| Frames | Cut the original, tape the fake | An empty frame if the tape is skipped
+| Keycard | Lift it from a guard's pocket | The guards' shutout win
+| Code door | Three digit cards, ideally alone | Clock time the van is also spending
+| Dark bunk | Break a line of sight | A close catch if a guard comes in
+| Upstairs door | Jump away from a guard | Whatever you are carrying
+| Getaway van | Throw the roll in | A failed heist if the roll never arrives
+
+The two expensive stops are the keycard and the upstairs door. The keycard is optional for a thief who only needs the van, and it is the object that closes the guards' shutout. The jump is how you shed a guard, and it is also how a finished roll gets lost. When the clock is the tight one, skip the door and the bunk and walk the roll. When the guards are playing for a clean building, the pocket is the stop that matters.
+
+Frames on the wall, a key in the hotbar, and a blue note that reads PAINTING 3 FORGERY HUNG.
+
+The hall of frames, with DIGIT cards in the corner and a key slot in the hotbar.
+
+The dark bunk. Digit cards are up, and the hotbar still holds a key.
+
+## Frequently asked questions
+
+Where does the keycard start?
+
+In a guard's pocket. You lift it from there, and a key can then show in the hotbar, which is what the dark bunk view keeps in the bar. The guards' clean win stays open only while that card has not been lifted and no painting has been stolen.
+
+Can I reuse a code from a picture?
+
+No. The corner cards are labeled DIGIT 1, DIGIT 2, and DIGIT 3, and the numerals are the ones found in the round you are playing. The solo mark is finding all 3 yourself. Numbers from another round do not open this door.
+
+What has to reach the getaway van?
+
+The rolled original, after the fake is taped into the frame. The first throw into the van, a carry past a guard with no drop, a throw during a chase, and a throw in the last 10 seconds are separate marks on that same door. Thieves win when the heist finishes, so the roll has to arrive.
+
+## Sources
+- Steam store page for Tontics: Gallery Heist
+- Steam achievements for Tontics: Gallery Heist
+
+## Keep going
+- How to paint the fake
+- Roles are dealt at random
+- Collector

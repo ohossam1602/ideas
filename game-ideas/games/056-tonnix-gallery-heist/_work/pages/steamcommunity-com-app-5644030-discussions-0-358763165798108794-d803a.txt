@@ -1,0 +1,99 @@
+ADDRESS: https://steamcommunity.com/app/5644030/discussions/0/358763165798108794/
+READ ON: 2026-12-25
+
+# Problem :: Tontics: Gallery Heist General Discussions
+
+Store Page
+
+Tontics: Gallery Heist
+
+All Discussions Screenshots Artwork Broadcasts Videos News Guides Reviews
+
+### Tontics: Gallery Heist
+
+Store Page
+
+View Stats:
+
+Global Achievements
+
+Tontics: Gallery Heist > General Discussions > Topic Details
+
+Putana
+
+View Profile View Posts
+
+8 hours ago
+
+Report this post
+
+Problem
+
+Hello! Everything was great for the first 2 hours of gameplay, but then my microphone stopped working.
+The microphone works perfectly everywhere else—just not in the game. I’ve tried restarting my PC, reinstalling drivers, reinstalling the game, and so on.
+It’s impossible to reach out to technical support, so I’m posting here instead. Could you please help? Thanks!
+
+< >
+
+Showing 1-2 of 2 comments
+
+Syke
+
+View Profile View Posts
+
+7 hours ago
+
+Report this post
+
+im having issue when i first lunched the game it was fine but the second i loaded into a lobby completely mute sound and impossible to fix
+
+#1
+
+Putana
+
+View Profile View Posts
+
+6 hours ago
+
+Report this post
+
+I managed to fix it!
+1) In Windows settings, you need to remove and DISABLE all third-party microphones.
+2) Set your primary microphone as the default device.
+3) In the game's audio settings, click on "Steam microphone settings."
+4) In the Steam settings, go to the "Voice" section and set the "Voice input device" to "Default."
+After doing this, everything started working—give it a try!
+
+#2
+
+< >
+
+Showing 1-2 of 2 comments
+
+Per page: 1530 50
+
+Tontics: Gallery Heist > General Discussions > Topic Details
+
+Date Posted: 24 Dec @ 6:31am
+
+Posts: 2
+
+Discussions Rules and Guidelines
+
+More discussions
+
+0
+
+Game-breaking issue with the guard mechanics
+
+0
+
+Chinese Localization — Discussion & Resources
+
+3
+
+GeForce Now?
+
+0
+
+Security Improvements

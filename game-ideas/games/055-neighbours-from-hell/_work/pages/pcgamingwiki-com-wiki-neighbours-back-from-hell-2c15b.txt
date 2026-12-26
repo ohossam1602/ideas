@@ -1,0 +1,248 @@
+ADDRESS: https://www.pcgamingwiki.com/wiki/Neighbours_Back_from_Hell
+READ ON: 2026-12-25
+
+# Neighbours Back from Hell
+
+- Page
+- Discussion
+- Read
+- View source
+- View history
+
+# Neighbours Back from Hell
+
+From PCGamingWiki, the wiki about fixing PC games
+
+Neighbours Back from Hell
+
+| Developers
+| | Farbworks
+| | THQ Nordic
+| Publishers
+| | HandyGames
+| Engines
+| | Unity 2019[Note 1]
+| Release dates
+| Windows | October 8, 2020
+| Reception
+| Metacritic | 69
+| OpenCritic | 66
+| AI usage
+| REAL | AI Level: 0 (No AI)
+| Taxonomy
+| Monetization | One-time game purchase
+| Microtransactions | None
+| Modes | Singleplayer
+| Pacing | Real-time
+| Perspectives | Side view
+| Controls | Point and select, Direct control
+| Genres | Adventure, Stealth
+| Art styles | Cartoon
+| Themes | Comedy
+| Series | Neighbours from Hell
+
+| Neighbours from Hell
+| Neighbours from Hell | 2003
+| Neighbours from Hell 2: On Vacation | 2004
+| Neighbours Back from Hell | 2020
+| ## Contents; 1 Availability; 2 Game data; 2.1 Configuration file(s) location; 2.2 Save game data location; 2.3 Save game cloud syncing; 3 Video; 4 Input; 5 Audio; 5.1 Localizations; 6 Issues fixed; 6.1 Game does not run on system with AMD Terascale APU + GCN Dual Graphics; 7 Other information; 7.1 AI usage; 7.2 API; 7.3 Middleware; 8 System requirements; 9 Notes; 10 References
+
+Neighbours Back from Hell is a remaster of Neighbours from Hell and Neighbours from Hell 2: On Vacation. The game was remastered by Farbworks, which recreated the game's graphics and animations increasing their framerate as well as ported entire game to Unity.
+
+The game was released on October 8, 2020 with free copies granted to everyone who owned Neighbours from Hell Compilation on GOG or Steam. For entirely new owners, the Neighbours from Hell Compilation is added as a bonus, as it is no longer available separately on most digital stores.
+
+The 1.0.5 patch from December 8, 2020, incorporated the 3 missions that were missing from the original release (Laundry Day, One Little Piggy, Night of the Hunter).
+
+General information
+
+GOG.com Community Discussions for game series
+
+GOG.com Support Page
+
+Steam Community Discussions
+
+## Availability
+| Source | DRM | Notes | Keys | OS
+| Epic Games Store | | DRM-free when launched directly from executable. | |
+| GamersGate | | | |
+| GOG.com | | | |
+| Green Man Gaming | | | |
+| Humble Store | | | |
+| Steam | | | |
+
+## Game data
+
+### Configuration file(s) location
+| System | Location
+| Windows | %APPDATA%\Neighbours back From Hell\NFHSettings.json
+| Steam Play (Linux) | <SteamLibrary-folder>/steamapps/compatdata/1283190/pfx/[Note 2]
+
+### Save game data location
+| System | Location
+| Windows | %APPDATA%\Neighbours back From Hell\savegame.sav
+| Steam Play (Linux) | <SteamLibrary-folder>/steamapps/compatdata/1283190/pfx/[Note 2]
+
+### Save game cloud syncing
+| System | Native | Notes
+| Epic Games Launcher | |
+| GOG Galaxy | |
+| Steam Cloud | |
+
+## Video
+
+General settings
+
+Game settings
+| Graphics feature | State | Notes
+| Widescreen resolution | |
+| Multi-monitor | |
+| Ultra-widescreen | |
+| 4K Ultra HD | |
+| Field of view (FOV) | |
+| Windowed | |
+| Borderless fullscreen windowed | | Enable windowed mode and use the -popupwindow parameter (or see the glossary page).
+| Anisotropic filtering (AF) | |
+| Anti-aliasing (AA) | |
+| High-fidelity upscaling | | See the glossary page for potential workarounds.
+| Frame generation | | See the glossary page for potential workarounds.
+| Vertical sync (Vsync) | | See the glossary page for potential workarounds.
+| 60 FPS and 120+ FPS | |
+| High dynamic range display (HDR) | | See the glossary page for potential alternatives.
+| Color blind mode | | See the glossary page for potential alternatives.
+
+The game engine may allow for manual configuration of the game via its variables. See the Unity page for more details.
+
+## Input
+| Keyboard and mouse | State | Notes
+| Remapping | | See the glossary page for potential workarounds.
+| Mouse sensitivity | |
+| Mouse acceleration | |
+| Mouse input in menus | |
+| Keyboard and mouse prompts | |
+| Mouse Y-axis inversion | |
+| Controller | |
+| Controller support | |
+| Full controller support | |
+| Controller remapping | | See the glossary page for potential workarounds.
+| Controller sensitivity | |
+| Controller Y-axis inversion | |
+| Controller types | |
+| XInput-compatible controllers | |
+| Xbox button prompts | |
+| Impulse Trigger support | |
+| DirectInput-compatible controllers | |
+| Directinput button prompts | |
+| PlayStation controllers | |
+| PlayStation button prompts | |
+| Motion sensors support | |
+| Light bar support | |
+| Adaptive trigger support | |
+| DualSense haptic feedback support | |
+| Connection modes |
+| Nintendo controllers | |
+| Nintendo button prompts | |
+| Face button layout support | |
+| Motion sensors support | |
+| Connection modes |
+| Other controller(s) | |
+| Peripheral devices support | |
+| Additional button prompts | |
+| Additional information | |
+| Controller hotplugging | |
+| Input prompt override | |
+| Haptic feedback | |
+| Simultaneous controller+KB/M | |
+
+## Audio
+
+Audio settings
+| Audio feature | State | Notes
+| Separate volume controls | | Master, Music, Effects. The music slider doesn't affect intro and outro level music.
+| Surround sound | |
+| Subtitles | | Gibberish for speech.
+| Closed captions | |
+| Mute on focus lost | |
+| Royalty free audio | |
+
+### Localizations
+| Language | UI | Audio | Sub | Notes
+| English | | | |
+| Arabic | | | |
+| Simplified Chinese | | | |
+| French | | | |
+| German | | | |
+| Hungarian | | | |
+| Italian | | | |
+| Japanese | | | |
+| Polish | | | |
+| Russian | | | |
+| Slovak | | | | Fan translation; download
+| Spanish | | | |
+| Ukrainian | | | | Fan translation; download
+
+## Issues fixed
+
+### Game does not run on system with AMD Terascale APU + GCN Dual Graphics
+| Use Catalyst DirectX 10.0-12.0 15.6 dlls
+| Download 15.6 dlls from DirectX 10.0-12.0.; Extract the contents from the .zip file into <path-to-game>.
+
+## Other information
+
+### AI usage
+| Rating | Explanation
+| | No intentional AI usage in production. Programs with AI features ok if those features are not used. Note that this is not just generative AI, but ALL AI. You may be surprised what features are supported by AI, such as automatic transcription, automated green screen effects, etc.
+
+This game was released before the existence of generative AI.
+
+No AI usage is disclosed on the game's Steam store page, which is required in order for any game to be listed on the platform.
+
+### API
+| Technical specs | Supported | Notes
+| Direct3D | 11 |
+| Executable | 32-bit | 64-bit | Notes
+| Windows | | |
+
+### Middleware
+| | Middleware | Notes
+| Input | Microsoft XNA/Xinput Library |
+
+## System requirements
+| Windows
+| | Minimum | Recommended
+| Operating system (OS) | 10 |
+| Processor (CPU) | Any x64 processor |
+| System memory (RAM) | 4 GB |
+| Storage drive (HDD/SSD) | 4 GB |
+| Video card (GPU) | Intel HD 4000 Nvidia GeForce GT 330M AMD Radeon HD 4670 DirectX 11 compatible | Nvidia GeForce GT 560 AMD Radeon HD 5830
+
+A 64-bit operating system is required.
+
+## Notes
+- ↑ Unity engine build: 2019.4.2
+- ↑ 2.0 2.1 Notes regarding Steam Play (Linux) data:
+- File/folder structure within this directory reflects the path(s) listed for Windows and/or Steam game data.
+- Games with Steam Cloud support may also store data in ~/.steam/steam/userdata/<user-id>/1283190/.
+- Use Wine's registry editor to access any Windows registry paths.
+- The app ID (1283190) may differ in some cases.
+- Treat backslashes as forward slashes.
+- See the glossary page for details on Windows data paths.
+
+## References
+- ↑ Neighbours back From Hell on Steam - last accessed on 2026-10-07
+
+Categories:
+- Windows
+- REAL AI Level 0 games
+- One-time game purchase
+- No microtransactions
+- Singleplayer
+- Real-time
+- Side view
+- Point and select
+- Direct control
+- Adventure
+- Stealth
+- Cartoon
+- Comedy
+- Games
+- Pages needing references

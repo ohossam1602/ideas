@@ -1,0 +1,424 @@
+ADDRESS: https://gamersvora.com/guides/granny-main-door-escape/
+READ ON: 2026-12-25
+
+# Granny Main Door Escape Guide: All Keys and Locks
+
+# Granny Main Door Escape Guide: Every Lock, Key and Puzzle Explained
+
+Anil Kumar Updated October 22, 2026 0 Comments
+
+Walkthroughs
+Short Description: A complete guide to escaping through the front entrance in the original Granny, covering essential tools, hidden mechanisms, Master Key locations and difficulty-specific locks. Excerpt: The main door is your way out, but finding the Master Key alone won’t save you. Learn how Granny’s entrance works, what items to collect and which puzzles […]
+
+GUIDE
+
+## Walkthroughs
+
+In This Guide Show Hide ▾
+
+Short Description: A complete guide to escaping through the front entrance in the original Granny, covering essential tools, hidden mechanisms, Master Key locations and difficulty-specific locks.
+
+Excerpt: The main door is your way out, but finding the Master Key alone won’t save you. Learn how Granny’s entrance works, what items to collect and which puzzles to finish before making your escape.
+
+## Introduction
+
+Finding a useful key in Granny feels like progress. Finding three keys and realizing the front door is still locked feels considerably less encouraging.
+
+The problem isn’t simply that the house contains too many hidden objects. It’s that several apparently unrelated puzzles are connected to the same exit. A wire in the basement, a switch outside and a small battery can matter just as much as the locks you can see from the hallway.
+
+A successful Granny main door escape comes down to understanding those connections. Once you know what each obstruction needs, searching the house becomes a series of smaller objectives rather than an endless hunt through drawers.
+
+Difficulty settings also make a difference. Someone following an Easy-mode walkthrough on Extreme can reach the entrance with the right basic items and still discover another barrier waiting overhead.
+
+This guide explains how the original game’s main entrance works, where its essential items can appear, and how to approach the escape without wasting valuable days.
+
+## Granny Main Door Escape: Quick Overview
+| Detail | Information
+| Game | Granny (original game)
+| Developer | DVloper
+| Genre | First-person survival horror
+| Main objective | Escape from the locked house
+| Starting time limit | Five in-game days
+| Main-door obstacles | 4–7, depending on settings
+| Essential finishing item | Master Key
+| Alternative exits | Car and Escape Pipe in applicable versions
+
+The basic premise sounds simple enough: investigate the house, recover useful objects and create a way out without being caught. What complicates that objective is Granny’s response to noise.
+
+You may understand exactly which item is required, yet still have to decide whether crossing the hallway to use it is worth the risk.
+
+For general gameplay details and official mobile store links, see the Granny game profile on GamersVora.
+
+## What Actually Keeps Granny’s Main Door Locked?
+
+Before opening another cupboard, visit the entrance and examine what is blocking it.
+
+The most recognizable obstacles are physical: a plank across the doorway and a regular padlock. Others rely on mechanisms that cannot be solved entirely from the entrance.
+
+Four barriers form the basic escape puzzle. Depending on your selected settings, another three may appear.
+| Door obstacle | Solution
+| Wooden barricade | Hammer
+| Electrified locking mechanism | Cutting Pliers or compatible Chain Cutter
+| Regular padlock | Padlock Key
+| Final door lock | Master Key
+| Number-operated padlock | Padlock Code
+| Battery-operated mechanism | Small Battery
+| Upper metal bar | Backyard switch, accessed with Screwdriver
+
+The distinction between an item and the obstacle it affects is important.
+
+For example, the Screwdriver is not used to turn a lock on the front door itself. It opens a panel somewhere else in the house. Similarly, the Cutting Pliers must be used at two separate points to deal with the electrical system.
+
+You don’t have to remove every obstruction in a rigid sequence. Most can be handled as soon as you acquire the appropriate tool.
+
+The Master Key is different. It is the finishing step, not a shortcut around the remaining locks.
+
+## Begin With the Obstacles That Connect to Other Rooms
+
+Two of the door’s mechanisms deserve particular attention because solving them involves leaving the entrance.
+
+### The Electrical Lock Has Two Connections
+
+Cutting the visible wire beside the entrance is only part of the job.
+
+A second connection is located in the basement, at the electrical circuit breaker. Both must be disconnected to neutralize the corresponding locking mechanism.
+
+Use Cutting Pliers, or the compatible Chain Cutter where available, to deal with the two connections.
+
+The game doesn’t require you to discover both wires during the same trip. If you find the appropriate cutting tool near the basement, dealing with the basement connection first can be convenient.
+
+The important thing is remembering that there are two locations involved.
+
+A player who has already cut one wire should not assume the electrical obstruction is gone until the other has been handled.
+
+### The Upper Door Bar Is Controlled From the Backyard
+
+On Extreme difficulty, or when Extra Locks is enabled, a metal barrier above the entrance adds another task.
+
+The release mechanism is outside, in the backyard.
+
+Look for the covered control panel near the Playhouse area. The Screwdriver allows you to remove its cover and reach the switch inside. Operating that switch withdraws the bar at the front entrance.
+
+This puzzle changes how you should think about the Screwdriver.
+
+Finding it isn’t enough, and carrying it to the main door won’t solve anything. Its immediate destination is the backyard panel.
+
+If your chosen difficulty doesn’t include the upper bar and Extra Locks is off, you can ignore this task for the front-door escape.
+
+## Clear the Locks You Can Reach From the Entrance
+
+Once the remote mechanisms are understood, the remaining jobs are easier to organize.
+
+### Free the Wooden Barricade
+
+The Hammer is needed for the board fastened across the front entrance.
+
+Use the tool at both ends of the plank to remove the attachments holding it in place. Removing only one side won’t finish the task.
+
+This interaction happens in a particularly exposed part of the house. If Granny is nearby, it may be better to lead her elsewhere or create a safe opening before returning.
+
+Don’t abandon the Hammer without considering whether you still need it for another puzzle, though its job at the main entrance ends once the board is removed.
+
+### Deal With the Regular Padlock
+
+This lock accepts the Padlock Key.
+
+Despite its name, the Master Key won’t open it. The two keys serve entirely separate purposes.
+
+Whenever you locate the Padlock Key, you can bring it to the entrance and remove this obstruction. There’s no advantage in carrying it around indefinitely once its purpose is clear.
+
+### Check Whether the Number Lock Is Present
+
+Easy mode ordinarily omits the numeric padlock, but it appears on Practice, Normal, Hard and Extreme.
+
+To release it, locate the item called the Padlock Code and apply it to the lock.
+
+Don’t spend time trying to guess a fixed code from an unrelated playthrough. The item arrangement depends on the game’s preset, and finding the relevant object is part of the puzzle.
+
+### Insert the Small Battery If Required
+
+Hard and Extreme add a battery-powered lock to the front entrance. Extra Locks also activates it on easier settings.
+
+The required object is the small Battery associated with the door mechanism.
+
+It is not the Car Battery.
+
+That distinction matters because both items exist in the house, but they belong to different escape systems. The larger battery is used for repairing the vehicle in the garage.
+
+When the correct Battery is installed, its corresponding front-door lock disengages.
+
+## The Master Key Is the Last Move, Not the First
+
+There is a reason the Master Key can feel misleading.
+
+Its name suggests something powerful enough to open the whole house, but its actual purpose is much narrower: it operates the final lock built into the main entrance.
+
+It does not remove the plank, release the electrical mechanism or replace the Padlock Key.
+
+Even if you discover it early, the rest of the escape puzzle remains.
+
+The sensible approach is to remember where the Master Key is—or place it somewhere recoverable—while completing the outstanding tasks. Return for it when you know the entrance is ready.
+
+Once the other barriers are cleared, use the Master Key on the door’s final lock to complete the escape.
+
+## Where Can the Master Key Appear in Granny?
+
+The original game uses item presets that change the placement of important objects.
+
+That explains a common frustration: a walkthrough sends you to a specific drawer or container, but the object you’re searching for isn’t there.
+
+The instructions may describe a different preset or an older game version.
+
+For the commonly documented version 1.8-era item presets, the Master Key appears in the following places:
+| Preset | Master Key location
+| 1 | Car trunk
+| 2 | Inside the Melon
+| 3 | Playhouse Cogwheel Safe
+| 4 | Spider Cellar Screwdriver Safe
+| 5 | Crow Cage
+
+These are documented preset locations, not a promise that every older or modified version uses the same arrangement.
+
+The table also reveals something useful about Granny’s puzzle design: finding the Master Key may require completing an entirely different task first.
+
+If it is inside the car trunk, you must gain access to the trunk. If it’s hidden in the Melon, the guillotine becomes relevant. A key placed in the Playhouse Cogwheel Safe introduces the Playhouse puzzle into your escape plan.
+
+In other words, the obstacle between you and the Master Key is sometimes more complicated than the final door lock.
+
+### How to Search Without Knowing Your Preset
+
+Rather than committing to one online location list, build your search around what you discover.
+
+A Playhouse Key suggests investigating the Playhouse. Cogwheels belong to another specific puzzle. A Car Key may let you inspect the vehicle’s storage compartment, even if you have no intention of escaping by car.
+
+This style of exploration is more practical than repeatedly checking the same handful of famous item locations.
+
+One object often tells you which part of the house deserves attention next.
+
+## Which Difficulty Has the Most Main Door Locks?
+
+The difficulty setting affects both Granny’s threat level and the amount of work needed at the entrance.
+| Difficulty | Locks | What changes
+| Easy | 4 | The basic door obstacles
+| Practice | 5 | Adds the numeric padlock; Granny is absent
+| Normal | 5 | Includes the numeric padlock
+| Hard | 6 | Adds the Battery lock
+| Extreme | 7 | Includes the Battery lock and backyard-controlled bar
+
+These counts apply with Extra Locks disabled where that option is available. Extreme includes all seven obstacles.
+
+Turning on Extra Locks gives the entrance its full set of seven barriers, even when the selected difficulty would otherwise have fewer.
+
+This is worth checking before following any walkthrough. Two players might both be on Easy yet face different door requirements because one has enabled Extra Locks.
+
+Practice mode deserves a separate mention. Granny isn’t patrolling the house, so it is a useful environment for studying rooms and puzzles. However, the house can still contain other dangers.
+
+Practice also isn’t identical to Easy in its standard door setup: Practice retains the numeric padlock.
+
+## A Smarter Way to Plan the Main Door Escape
+
+The most reliable strategy isn’t to collect every key before touching the front entrance.
+
+That creates an unnecessary problem: you have to remember where all those objects were left, then transport them back through a house where Granny can intercept you.
+
+A more manageable approach is to work in phases.
+
+### First, Understand Your Immediate Objective
+
+Look at the entrance and identify the locks that belong to your selected difficulty.
+
+You now have a finite set of problems to solve.
+
+On Easy without Extra Locks, the Hammer, wire-cutting tool, Padlock Key and Master Key are enough to cover the basic door requirements.
+
+On Extreme, your search must also account for the code, Battery and backyard switch.
+
+This simple check prevents you from spending time on a mechanism your run doesn’t require.
+
+### Next, Let Discovered Items Determine Your Route
+
+Suppose you find the Hammer before either key.
+
+You already know exactly what the Hammer can accomplish, so removing the front-door plank is a reasonable next objective when the hallway is safe.
+
+If you later discover the Cutting Pliers, the entrance and basement become the priority.
+
+A useful object should lead to a specific task. It shouldn’t simply become another item you carry while opening unrelated drawers.
+
+### Keep Track of Granny’s Movements Before Choosing Your Route
+
+A direct route is not always a safe route.
+
+Granny can investigate dropped objects and movement on noisy flooring. Charging through a corridor immediately after creating a disturbance may place you directly in her path.
+
+Before interacting with an object, identify a nearby escape route in case Granny suddenly enters the area.
+
+A nearby hiding space can help, but only if she hasn’t watched you enter it.
+
+I would prioritise familiarity with the house’s connecting passages over memorizing a perfect sequence of item pickups. A familiar route gives you more options when your original plan becomes unsafe.
+
+### Use Temporary Protection for Important Interactions
+
+The Crossbow and Shotgun can interrupt Granny long enough to perform certain tasks or move through a dangerous location.
+
+Neither weapon permanently removes her from the game.
+
+Treat any interruption as a limited opportunity rather than permission to explore the entire house without caution.
+
+This becomes particularly important on harder difficulties, where the time available before Granny returns is shorter.
+
+### Make Your Final Visit Deliberate
+
+Once the entrance is nearly ready, inspect the remaining mechanisms before retrieving the Master Key.
+
+If only the final door lock remains, the escape is straightforward.
+
+If you still see the numeric padlock or Battery lock, solve that problem first.
+
+The goal is to avoid arriving at the front entrance with the Master Key while Granny approaches and discovering that one more trip across the house is necessary.
+
+## What I Would Recommend for a First Main Door Escape
+
+For someone learning Granny’s original house, Easy without Extra Locks is the most reasonable starting point.
+
+Four obstacles provide enough variety to teach the central puzzle mechanics without introducing every additional dependency.
+
+A sensible objective-based plan is:
+- Inspect the main entrance so you can recognize the four basic barriers.
+- Explore nearby rooms and learn how to reach the basement.
+- Remove the wooden plank when you find the Hammer and have a safe opportunity.
+- Use the Cutting Pliers or compatible cutter on both electrical connections.
+- Unlock the regular padlock after recovering its key.
+- Find the Master Key and return when the entrance is clear.
+
+This isn’t a guaranteed item-location route. The order of discoveries can change.
+
+What matters is keeping your escape objective clear while allowing the house’s item arrangement to determine the journey.
+
+Once Easy feels familiar, Normal adds the code-based lock. Hard introduces another item dependency, while Extreme requires handling every front-door mechanism.
+
+That progression makes more sense than immediately attempting the most difficult setup and trying to memorize a long chain of movements.
+
+## Why Your Granny Main Door Escape Might Still Fail
+
+Sometimes the final key is in your possession, but the entrance refuses to open. The cause is usually an unfinished requirement.
+
+The electrical mechanism still blocks the door: Check whether you disconnected both the door wire and the basement breaker connection.
+
+A bar remains above the entrance: Your run requires the backyard switch. Open its panel with the Screwdriver and operate the control.
+
+The numeric padlock is still attached: Find the Padlock Code. The Master Key cannot bypass this lock.
+
+The Battery lock has not disengaged: You need the small door Battery, not the vehicle’s larger battery.
+
+The wooden barricade remains in place: Use the Hammer on both attachment points.
+
+You have already removed everything except the final lock: This is when the Master Key becomes useful.
+
+It helps to diagnose the remaining obstruction instead of searching the entire house again without a clear purpose.
+
+## Should You Choose the Main Door or Another Escape Route?
+
+The front-door route has one considerable advantage: its progress is visible. As barriers disappear, you can see how much of the entrance remains secured.
+
+But it also demands several different items, and some of them are locked behind secondary puzzles.
+
+The car escape shifts the objective toward restoring the vehicle and opening the garage. The Escape Pipe route, introduced in later versions of the original game, has its own requirements.
+
+Neither alternative automatically becomes easier in every run.
+
+The best choice often depends on which useful objects you discover and how confidently you can move between the relevant areas.
+
+For players who enjoy mastering an escape puzzle, the main entrance is particularly satisfying because the objective is easy to understand even when solving it is not.
+
+If you enjoy this type of horror experience, GamersVora’s horror games collection includes other games built around exploration, tension and survival. You can also explore Granny: Chapter Two, which introduces Grandpa and changes the threats you must manage.
+
+## Final Thoughts
+
+The most useful thing to understand about Granny’s front door is that it represents several separate puzzles sharing one destination.
+
+After identifying the locks blocking your escape, you can focus on finding the items needed to remove each obstacle. The Hammer handles the barricade, the cutting tool deals with the electrical connections, and the other keys and mechanisms gradually remove the remaining obstacles.
+
+The Master Key doesn’t solve those problems for you. It simply finishes the work.
+
+I think that’s why learning the main-door escape is valuable even if you eventually prefer the car or another route. It teaches you to connect discoveries with their purpose, recognize when an area deserves another visit and make progress without depending entirely on luck.
+
+You don’t need to know where every object is hidden before entering the house. You need to understand what you’ll do when you find one.
+
+## Frequently Asked Questions
+
+### What do you need for the main door in Granny?
+
+At minimum, the route requires a Hammer, Cutting Pliers or compatible Chain Cutter, Padlock Key and Master Key. Additional items are needed on higher difficulties or with Extra Locks enabled.
+
+### Is the Master Key enough to escape Granny?
+
+No. It operates the final front-door lock, but every other active obstruction must already be cleared.
+
+### How do you remove the electrical lock?
+
+Disconnect the wire at the entrance and the corresponding connection in the basement using the appropriate cutting tool.
+
+### Where is the Screwdriver used for the main door?
+
+The Screwdriver opens a covered control panel in the backyard. The switch inside releases the upper locking bar when that obstacle is present.
+
+### Does the main door need a Battery on Normal?
+
+Not with the usual Normal settings. The Battery becomes necessary on Hard, Extreme or when Extra Locks is enabled.
+
+### Why can’t I find the Master Key in the same place as a video walkthrough?
+
+Granny uses different item presets, and some versions have changed item locations. A walkthrough may demonstrate a different preset from yours.
+
+### Can I learn the escape puzzles without Granny chasing me?
+
+Practice mode removes Granny from the house, letting you investigate its layout and mechanisms. It doesn’t eliminate every possible hazard.
+
+## Trusted Source
+- DVloper — Granny Official Steam Store Page
+https://store.steampowered.com/app/962400/Granny/
+- DVloper — Granny on Google Play
+https://play.google.com/store/apps/details?id=com.dvloper.granny
+- Granny Wiki — Main Door Escape Route and Requirements
+https://granny.fandom.com/wiki/Main_Door_Escape_Route
+- Granny Wiki — Extra Locks and Difficulty Differences
+https://granny.fandom.com/wiki/Extra_locks
+- Granny Wiki — Item Locations and Presets
+https://granny.fandom.com/wiki/Item_Locations
+- BlueStacks — Granny Door and Car Escape Checklists
+https://www.bluestacks.com/blog/game-guides/granny/guide-escape-routes-doors-en.html
+
+My Library
+
+Written by
+
+### Anil Kumar
+
+Anil Kumar is a software engineer with more than 20 years of experience, but gaming has always been one of his biggest passions. From story-driven adventures and open worlds to horror and action games, he loves exploring different genres and discovering what makes each game special. That love for gaming led him to create GamersVora—a place to share what he enjoys with other gamers. He follows new releases, upcoming games, industry news, updates, and gaming technology closely, bringing both a gamer’s enthusiasm and a technical perspective to his work. At GamersVora, Anil writes about gaming news, reviews, guides, features, and upcoming games. For him, gaming isn’t just something to do after work—it’s something he genuinely loves, and GamersVora is where he gets to share that passion.
+
+JOIN THE CONVERSATION
+
+## Sign in to Comment
+
+### Join the Gamersvora community
+
+Create a free account or sign in to comment and reply. This keeps conversations safer and reduces spam.
+
+GUIDE INFO
+TypeWalkthroughs
+
+### Latest Reviews
+View All
+
+#### Resident Evil Requiem Review: Two Survivors, Two Kinds of Fear
+
+#### Marvel’s Wolverine Review Roundup: Logan Has the Claws, but Does the Game Cut Deep Enough?
+
+#### 007 First Light Review Analysis — IO Interactive May Be the Right Studio for Bond
+
+KEEP READING
+
+## More Guides
+
+Gears of War: E-Day Campaign Length — How Long to Beat, 5 Acts & 26 Chapters Oct 6, 2026

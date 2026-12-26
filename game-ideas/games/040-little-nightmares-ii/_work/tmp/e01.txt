@@ -1,0 +1,24 @@
+<<<| 1 | Axe | Break one door with three blows | Knife stuck in a block cannot be taken, the axe beside it can |
+===
+| 1 | Axe | Break one door with three blows | A cleaver stuck in a chest by the stairs will not come out (gamepressure); the axe in the next room will |
+>>>
+<<<| 1 | Shotgun | Once, together | Hangs on the wall behind the barred door |
+===
+| 1 | Shotgun | Once, together | Waits behind the door that Six bars (on the wall in one guide, on the floor in the other) |
+>>>
+<<<| 2 | Chess pieces | Place four loose tops by a chalk plan | Plan behind a drawing in the next room |
+===
+| 2 | Chess pieces | Place three loose tops by a chalk plan | The plan is hidden behind a big drawing on the wall |
+>>>
+<<<The player moves one small boy, Mono, mostly from left to right through a chain of rooms. There is no map, no list of tasks, no health bar, no ammunition and no text that explains the goal. The screen stays empty apart from a small pale eye while the game saves.
+===
+The player moves one small boy, Mono, mostly from left to right through a chain of rooms. There is no map, no list of tasks, no health bar, no ammunition and no text that explains the goal. The screen stays almost empty: a small pale eye while the game saves, a short button hint when something new can be done ("Hold X to sprint"), a line when a hat is found, and after many deaths in one place sometimes a vague tip (`07-controls-and-interface.md`, part 3).
+>>>
+<<<- **Difficulty:** one level for everybody. No easier mode, no slower chases, no hints.
+===
+- **Difficulty:** one level for everybody. No easier mode, no slower chases, no hint button. Only vague tips can appear after a player has died in one place again and again.
+>>>
+<<<What is strong here: eight verbs in fifteen minutes (run, jump, grab, crouch, swing, climb, throw, strike), one single line of text, the enemy is only felt (bags, traps, stuffed people), and the first human contact is the end of the lesson.
+===
+What is strong here: eight verbs in fifteen minutes (run, jump, grab, crouch, swing, climb, throw, strike), almost no text (a few short button hints such as "Hold X to sprint" and the line about the hats), the enemy is only felt (bags, traps, stuffed people), and the first human contact is the end of the lesson.
+>>>

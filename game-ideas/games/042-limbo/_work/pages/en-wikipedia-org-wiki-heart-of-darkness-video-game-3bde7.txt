@@ -1,0 +1,179 @@
+ADDRESS: https://en.wikipedia.org/wiki/Heart_of_Darkness_(video_game)
+READ ON: 2026-12-25
+
+# Heart of Darkness (video game) - Wikipedia
+
+From Wikipedia, the free encyclopedia
+
+1998 video game
+| | This article needs more citations. Please help improve this article by adding citations to reliable sources. Unsourced material may be challenged and removed. Find sources: "Heart of Darkness" video game – news · newspapers · books · scholar · JSTOR (March 2010) (Learn how and when to remove this message)
+
+1998 video game
+| Heart of Darkness
+
+| Developer | Amazing Studio
+| Publishers | PAL: Infogrames Multimedia[a]; NA: Interplay Productions[b]
+| Directors | Éric Chahi Fabrice Visserot
+| Producer | Jon Norledge
+| Designers | Éric Chahi; Frédéric Savoir; Fabrice Visserot; Christian Robert; Daniel Morais
+| Writers | Éric Chahi Christian Robert Frédéric Savoir Fabrice Visserot
+| Composer | Bruce Broughton
+| Platforms | PlayStation, Windows
+| Release | EU: 3 July 1998 (PS); EU: 24 July 1998 (PC); AU: August 1998; NA: 8 September 1998
+| Genre | Cinematic platformer
+| Mode | Single-player
+
+Heart of Darkness is a cinematic platform video game developed by French developer Amazing Studio for the PlayStation and Microsoft Windows.
+
+The game places players in the role of a child named Andy as he attempts to rescue his dog who has been kidnapped by shadow-like spectres. The game has about half an hour of storytelling cinematic sequences and thousands of 2D animated frames, and uses pre-rendered background scenery. The game was supervised by game developer Éric Chahi, known for Another World, this time with a team of artists and developers. The game also features an original score by film and television composer Bruce Broughton.
+
+The game is completely unrelated to the Joseph Conrad novel of the same name.
+
+## Gameplay
+
+Heart of Darkness is a cinematic platformer in the vein of Éric Chahi's previous game Another World. The player controls Andy, who faces various dangers in search of his dog, Whisky. The player progresses through the game's linear storyline by navigating various environments and solving puzzles, all whilst attempting to keep Andy from being killed by evil shadows, hungry wildlife, and perilous obstacles. Along with basic movement, such as running, jumping, and climbing, certain sections of the game give Andy additional abilities. The plasma cannon allows Andy to shoot lightning at shadows in order to disintegrate them. The special powers, which can also be used offensively against enemies, can additionally be used to grow and destroy trees born from seeds. The player has unlimited tries, with Andy returning to the most recent checkpoint when he is killed, similar to Another World.
+
+## Plot
+
+The game begins with the protagonist; a young boy known as Andy, being berated by his teacher for sleeping in class, where it is revealed that he has nyctophobia (fear of the dark). Being instructed that same day by his teacher to watch the solar eclipse, Andy takes his beloved dog Whisky to the park where dark forces steal Whisky away, prompting Andy to use his assortment of inventions and machines to get him back. Andy travels to another world called the Darkland in a homemade spaceship which promptly crashes and he has to face an assortment of obstacles to rescue Whisky and find his way home.
+
+Throughout the game, Andy is tasked with fighting living shadow creatures and dark monsters while traversing several hostile alien environments such as a canyon, swamp, underwater cave, and lava river. He receives help in this quest from a peaceful alien race called Amigos whom he befriends, and from magic powers he obtains from a meteor referred to as the "magic rock" that can kill all the shadows of fear. These shadows can be killed with the magic rocks power, or by Andy's plasma cannon. However, the plasma cannon is quickly destroyed at the beginning of the game, forcing you to use the magic rocks power for the majority of the game. The main antagonist is an evil sorcerer known as the Master of Darkness who intended to capture Andy instead of his dog. Somewhat resembling Andy's teacher from the beginning of the game, the Master of Darkness has an interest in capturing Andy and sends his minions to pursue him. Another major antagonist is the Vicious Servant; a sniveling pink creature that serves the Master but is quick to betray him for personal benefit.
+
+After traveling across the varying alien environments and fighting alongside the Amigos, Andy finds himself inside the Master of Darkness' lair where he proceeds to free Whisky and join forces with the Vicious Servant to help overthrow the Master of Darkness, planning to use the magic rock's power to destroy the black hole at the lair's center. However, Andy is double-crossed by the Servant who kicks Whisky into the black hole and sends Andy into an ambush. Andy ends up fending off droves of shadow creatures and successfully following through with his plan, but falls into the black hole himself along with the Master of Darkness as the structure around him collapses.
+
+The black hole's center is the heart of darkness and there Andy must fight the Master and face his fears once and for all. Upon succeeding the darkness dissipates and Andy awakens in his treehouse, believing the experience was all just a dream but after Andy and Whisky go to sleep and it is shown Andy has likely gotten over his fear of the dark, the player is shown the Amigos cleaning up the wreckage of Andy's ship and proving the adventure was perhaps real.
+
+## Development and release
+
+Heart of Darkness suffered a protracted development cycle marked by numerous delays and changes in platform. Development began in 1992, with the PC as the lead platform. The game was not publicly unveiled until the March 1995 European Computer Trade Show, at which time the developers said it was near completion. A version for the 3DO Interactive Multiplayer was announced, but the game spent so long in development hell that by the time it was finished, the 3DO (which was not even launched until a year after development on the game began) was no longer commercially viable. A version for the Amiga CD32 was also in development but never released. An Atari Jaguar CD version was also announced in July 1994, with internal documents from Virgin Interactive Entertainment stating that Amazing Studio showed interest in starting development on the conversion, but work on the port never moved forward beyond proposition. A version for the Panasonic M2 was also in the works. A Game Boy Advance port was announced in 2001 but it was never released.
+
+In 1996 Sega signed a deal for the console version to be a Sega Saturn exclusive, with the PC version to be held off until after the Saturn version was released. A release date of October 1996 was announced with the Saturn version, but as this date approached, the publisher announced that the game would not be ready until late 1997. Sega Saturn Magazine commented at the time that "this is quickly becoming a joke of a situation. The game looked absolutely amazing when it was first sighted at an ECTS trade show a year or three ago, but unless it has radically changed from its sighting at E3 [in May 1996], it's going to be out-dated and out-quaffed by its contemporary software." With further delays, the Saturn was also no longer a commercially viable platform by the time Heart of Darkness was finished.
+
+In a 2015 interview with Eurogamer, Éric Chahi said Heart of Darkness was one of his most difficult projects due to the transitions "from working alone to working with a team in the context where the industry was really changing with the CD-Rom coming, the PC and with 3D arriving." Virgin Interactive dropped funding for the project in December 1996, but the team chose to persevere with making the game. Frederic Savoir explained that "we couldn't throw away four years of our life. We didn't care what it took." After nine months of work without funding, the game was demoed at the September 1997 European Computer Trade Show, leading Interplay to adopt it.
+
+The game's cutscenes were rendered using 3D Studio (later known as 3DS Max). According to Chahi, the team did consider using Silicon Graphics workstations, but found that the improvement over 3D Studio was not enough to justify the expense of the workstations or having to restart the work on the cutscenes. Chahi and Chris Delaporte created the game's textures themselves rather than using the 3D Studio texture library. The characters were sketched in different poses, then built with both 3D Studio and different paint programs on a PC. Then the characters were rendered for the cutscenes and scaled down as game sprites. The sprites were animated with Deluxe Paint and Deluxe Animator.
+
+Chahi admitted in 2007 that the 6-year development of Heart of Darkness had completely exhausted him. After the game's completion, he took a hiatus on game development and pursued travelling and other interests. He made a return to the games industry in 2011 with the release of From Dust.
+
+## Reception
+
+Reception
+
+Aggregate score
+| Aggregator | Score
+| PC | PS
+| GameRankings | 72% | 75%
+
+Review scores
+| Publication | Score
+| PC | PS
+| CNET Gamecenter | 4/10 | 7/10
+| Computer Games Strategy Plus | 2.5/5 | N/A
+| Computer Gaming World | 4.5/5 | N/A
+| Edge | N/A | 4/10
+| Electronic Gaming Monthly | N/A | 6.125/10[c]
+| Game Informer | N/A | 8.25/10
+| GameSpot | 7.1/10 | 7.8/10
+| IGN | 5.8/10 | 7.8/10
+| Next Generation | N/A | 2/5
+| Official U.S. PlayStation Magazine | N/A | 4/5
+| PC Gamer (US) | 78% | N/A
+
+The PlayStation version received favorable reviews, while the PC version received above-average reviews, according to the review aggregation website GameRankings. CNET Gamecenter, Computer Games Strategy Plus and Game Informer gave the game favourable to mixed reviews, over a month before the game was released Stateside. Next Generation, however, said that the PlayStation version was "very much a visual title that relies heavily on the storyline to keep a player's interest. And while the story is good, the gameplay isn't anything revolutionary, or even that interesting. After five [sic] years of waiting, the wait simply wasn't worth it."
+
+Scary Larry of GamePro called the PlayStation version "a new, more whimsical game that's just as clever as Out of This World".[d] Jason D'Aprile said of the PC version, "It's not for everyone, and its age is beginning to show, but Heart of Darkness still offers superb animation, music, graphics, and atmosphere."[e]
+
+Heart of Darkness was a finalist at the AIAS' 2nd Annual Interactive Achievement Awards for "Outstanding Achievement in Sound and Music", which was ultimately given to Road Rash 3D.
+
+## Notes
+- ↑ Branded under Ocean in Europe.
+Distributed in Australia by Roadshow Interactive.
+- ↑ Branded under Tantrum Entertainment label
+- ↑ Four critics of Electronic Gaming Monthly gave the game each a score of 8/10, 2/10, 7/10, and 7.5/10.
+- ↑ GamePro gave the PlayStation version two 5/5 scores for graphics and sound, 4/5 for control, and 4.5/5 for fun factor.
+- ↑ GamePro gave the PC version 4.5/5 for graphics, 5/5 for sound, 3.5/5 for control, and 4/5 for fun factor.
+
+## References
+- ↑ Clarke, Stuart (August 15, 1998). "Eat your heart out". The Sydney Morning Herald. p. 207. Retrieved April 21, 2024. Heart of Darkness//Distributor: Roadshow Interactive
+- ↑ "Have a Heart". Daily Mirror. June 27, 1998. p. 49. Retrieved April 21, 2024. Heart of Darkness, out on PlayStation and PC, will be on the shelves July 3, and to celebrate we have some great prizes to give away, courtesy of Ocean.
+- ↑ "Latest PC Software". Daily Mirror. July 24, 1998. p. 21. Retrieved March 31, 2024. Heart of Darkness/Latest Release/£34.99
+- ↑ "Action". The Sydney Morning Herald. June 27, 1998. pp. June 27, 1998. Retrieved April 21, 2024. And folks, the title that's been five years in the making, the French-made Heart of Darkness, is due out in Australia in August.
+- ↑ "THE SEARCH IS OVER! HEART OF DARKNESS HITS RETAIL!". Interplay Entertainment. 8 September 1998. Archived from the original on 10 September 1999. Retrieved 26 November 2021.
+- ↑ "Master of Darkness". Heart of Darkness. Archived from the original on 7 September 2005. Retrieved 6 October 2015.
+- ↑ "Games time forgot: Heart of Darkness - Destructoid". 13 May 2009. Archived from the original on 19 June 2021. Retrieved 12 August 2026.
+- 1 2 3 Hickman, Sam (June 1996). "One Man and His Dog". Sega Saturn Magazine. No. 8. EMAP. pp. 36–42. Retrieved 26 November 2021.
+- 1 2 3 "NG Alphas: Heart of Darkness". Next Generation. No. 6. Imagine Media. June 1995. pp. 82–89. Retrieved 25 November 2021.
+- ↑ "Special - Release Schedule ECTS-Messe". Mega Fun (in German). No. 21. Computec. June 1994. p. 16. Archived from the original on 12 September 2018. Retrieved 24 September 2018.
+- ↑ The Ripper (April 1994). "Europa!". GameFan. Vol. 2, no. 5. DieHard Gamers Club. pp. 136–37. Retrieved 26 November 2021.
+- ↑ "Warpzone - Jaguar - Angekündigte Jaguar-Spiele". Video Games (in German). No. 32. Future-Verlag. July 1994. p. 32. Archived from the original on 4 August 2018. Retrieved 24 September 2018.
+- ↑ LD (5 July 2017). "Heart of Darkness". AssemblerGames. Archived from the original on 24 September 2018. Retrieved 24 September 2018.
+- ↑ "News - E3 '96: 3DO? - M2 Dream List". 3DO Magazine. No. 12. Paragon Publishing. July 1996. p. 4.
+- ↑ Strohm, Alex (February 16, 2001). "Heart of Darkness announced for the GBA". GameSpot. Archived from the original on November 9, 2013. Retrieved February 29, 2024.
+- ↑ "Saturn's Heart of Darkness". Next Generation. No. 18. Imagine Media. June 1996. p. 19. Retrieved 26 November 2021.
+- ↑ "In the Studio". Next Generation. No. 23. Imagine Media. November 1996. p. 17. Retrieved 26 November 2021.
+- ↑ "Tonight We're Going to Party like it's 1996!". Sega Saturn Magazine. No. 16. EMAP. February 1997. pp. 10–11. Retrieved 26 November 2021.
+- ↑ Robinson, Martin (15 November 2015). "Another World: the eccentricities of Eric Chahi". Eurogamer. Gamer Network. Archived from the original on 29 March 2018. Retrieved 2 April 2018.
+- 1 2 Perry, Douglass C. (28 August 1998). "Interview with Amazing Studio, Pt.2". IGN. Ziff Davis. Archived from the original on 29 March 2018. Retrieved 2 April 2018.
+- ↑ "Feature - Heart of Darkness". PC Zone. No. 26. Dennis Publishing. May 1995. pp. 60–62.
+- ↑ Reed, Kristan (30 January 2007). "Another World: 15th Anniversary Edition". Eurogamer.net. Archived from the original on 7 March 2022. Retrieved 6 March 2022.
+- 1 2 "Heart of Darkness for PC". GameRankings. CBS Interactive. Archived from the original on 26 May 2019. Retrieved 26 November 2021.
+- 1 2 "Heart of Darkness for PlayStation". GameRankings. CBS Interactive. Archived from the original on 1 May 2019. Retrieved 26 November 2021.
+- ↑ Rausch, Allen (29 September 1998). "Heart of Darkness (PC)". Gamecenter. CNET. Archived from the original on 16 August 2000. Retrieved 26 November 2021.
+- 1 2 Mahood, Andy (18 August 1998). "Heart of Darkness (PS)". Gamecenter. CNET. Archived from the original on 16 August 2000. Retrieved 26 November 2021.
+- 1 2 Bauman, Steve (11 August 1998). "Heart of Darkness". Computer Games Strategy Plus. Strategy Plus, Inc. Archived from the original on 23 May 2003. Retrieved 26 November 2021.
+- ↑ Nguyen, Thierry (November 1998). "Short but Sweet Heart (Heart of Darkness Review)" (PDF). Computer Gaming World. No. 172. Ziff Davis. pp. 269, 272. Archived (PDF) from the original on 5 April 2020. Retrieved 26 November 2021.
+- ↑ Edge staff (August 1998). "Heart of Darkness (PS)" (PDF). Edge. No. 61. Future Publishing. p. 92. Archived (PDF) from the original on 28 August 2023. Retrieved 26 November 2021.
+- ↑ Smith, Shawn; Davison, John; Boyer, Crispin; Hager, Dean (October 1998). "Heart of Darkness" (PDF). Electronic Gaming Monthly. No. 111. Ziff Davis. p. 263. Archived (PDF) from the original on 27 November 2021. Retrieved 27 November 2021.
+- 1 2 "Heart of Darkness (PS)". Game Informer. No. 64. FuncoLand. August 1998. p. 10.
+- ↑ Dulin, Ron (1 October 1998). "Heart of Darkness Review (PC) [date mislabeled as "May 1, 2000"]". GameSpot. Red Ventures. Archived from the original on 11 February 2005. Retrieved 26 November 2021.
+- ↑ Fielder, Joe (28 August 1998). "Heart of Darkness Review (PS)". GameSpot. Red Ventures. Archived from the original on 5 June 2019. Retrieved 29 June 2019.
+- ↑ Ward, Trent C. (29 September 1998). "Heart of Darkness (PC)". IGN. Ziff Davis. Archived from the original on 26 November 2021. Retrieved 26 November 2021.
+- ↑ Perry, Douglass C. (8 September 1998). "Heart of Darkness (PS)". IGN. Archived from the original on 26 November 2021. Retrieved 26 November 2021.
+- 1 2 "Heart of Darkness (PS)". Next Generation. No. 47. Imagine Media. November 1998. p. 156. Retrieved 26 November 2021.
+- ↑ "Heart of Darkness". Official U.S. PlayStation Magazine. Vol. 2, no. 1. Ziff Davis. October 1998.
+- ↑ Williamson, Colin (November 1998). "Heart of Darkness". PC Gamer. Vol. 5, no. 11. Imagine Media. Archived from the original on 4 March 2000. Retrieved 26 November 2021.
+- ↑ Scary Larry (October 1998). "Heart of Darkness (PS)". GamePro. No. 121. IDG. p. 168. Retrieved 26 November 2021.
+- ↑ D'Aprile, Jason (1998). "Heart of Darkness Review for PC on GamePro.com". GamePro. IDG. Archived from the original on 26 December 2004. Retrieved 26 November 2021.
+- ↑ "Second Interactive Achievement Awards: Craft Award". Academy of Interactive Arts & Sciences. Archived from the original on 11 October 1999. Retrieved 26 November 2021.
+
+## External links
+- Official website (archived)
+- Heart of Darkness at MobyGames
+- Heart of Darkness at IMDb
+- Heart of Darkness on PCGamingWiki
+
+Retrieved from "https://en.wikipedia.org/w/index.php?title=Heart_of_Darkness_(video_game)&oldid=1390710610"
+
+Categories:
+- 1998 video games
+- Cancelled 3DO Interactive Multiplayer games
+- Cancelled Amiga CD32 games
+- Cancelled Atari Jaguar games
+- Cancelled Game Boy Advance games
+- Cancelled Panasonic M2 games
+- Cancelled Sega Saturn games
+- Cinematic platformers
+- Infogrames games
+- Interplay Entertainment games
+- Ocean Software games
+- Platformers
+- PlayStation (console) games
+- Single-player video games
+- Video games about children
+- Video games about dogs
+- Video games developed in France
+- Video games with pre-rendered 3D graphics
+- Video games with stereoscopic 3D graphics
+- Windows games
+
+Hidden categories:
+- Articles with short description
+- Short description is different from Wikidata
+- Articles needing additional references from March 2010
+- All articles needing additional references
+- Articles using Infobox video game using locally defined parameters
+- Articles using Wikidata infoboxes with locally defined images
+- CS1 German-language sources (de)
+- CS1: unfit URL
+- Articles using Video game reviews template in multiple platform mode
+- Official website not in Wikidata

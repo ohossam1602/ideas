@@ -1,0 +1,170 @@
+ADDRESS: https://store.steampowered.com/api/appdetails?appids=2215322&cc=us&l=english
+READ ON: 2026-12-25
+
+{
+ "2215322": {
+  "success": true,
+  "data": {
+   "type": "dlc",
+   "name": "Hello Neighbor 2: Late Fees DLC",
+   "steam_appid": 2215322,
+   "required_age": 0,
+   "is_free": false,
+   "detailed_description": "Enrich your Hello Neighbor 2 experience with the Hello Neighbor 2: Late Fees DLC!<br />\r\n<br />\r\nHave you heard the rumors about the Raven Brooks Library? They say the Librarian there won’t let anyone into the restricted section. Could one of the books there hold the answers to any of the town's bizarre mysteries?",
+   "about_the_game": "Enrich your Hello Neighbor 2 experience with the Hello Neighbor 2: Late Fees DLC!<br />\r\n<br />\r\nHave you heard the rumors about the Raven Brooks Library? They say the Librarian there won’t let anyone into the restricted section. Could one of the books there hold the answers to any of the town's bizarre mysteries?",
+   "short_description": "Have you heard the rumors about the Raven Brooks Library? They say the Librarian there won’t let anyone into the restricted section. Enrich your Hello Neighbor 2 experience with the Hello Neighbor 2: Late Fees DLC!",
+   "fullgame": {
+    "appid": "1321680",
+    "name": "Hello Neighbor 2"
+   },
+   "supported_languages": "English, French, Italian, German, Spanish - Spain, Japanese, Korean, Simplified Chinese, Traditional Chinese, Russian",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215322/header.jpg?t=1670617128",
+   "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215322/capsule_231x87.jpg?t=1670617128",
+   "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215322/capsule_184x69.jpg?t=1670617128",
+   "website": "https://helloneighbor2.com",
+   "pc_requirements": {
+    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li><strong>OS:</strong> Windows 10/11 x64<br></li><li><strong>Processor:</strong> Intel i3 4th gen / AMD Athlon X4 880K<br></li><li><strong>Memory:</strong> 6 GB RAM<br></li><li><strong>Graphics:</strong> GeForce GTX 750 Ti / AMD Radeon HD 7850<br></li><li><strong>DirectX:</strong> Version 12<br></li><li><strong>Additional Notes:</strong> HDD</li></ul>",
+    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li><strong>OS:</strong> Windows 10/11 x64<br></li><li><strong>Processor:</strong> Intel i5-4760 / AMD FX 9370<br></li><li><strong>Memory:</strong> 16 GB RAM<br></li><li><strong>Graphics:</strong> GeForce GTX 1660 Ti / AMD  Radeon RX Vega 56<br></li><li><strong>DirectX:</strong> Version 12<br></li><li><strong>Additional Notes:</strong> SSD</li></ul>"
+   },
+   "mac_requirements": [],
+   "linux_requirements": [],
+   "developers": [
+    "Eerie Guest",
+    "tinyBuild"
+   ],
+   "publishers": [
+    "tinyBuild"
+   ],
+   "price_overview": {
+    "currency": "USD",
+    "initial": 1499,
+    "final": 374,
+    "discount_percent": 75,
+    "initial_formatted": "$14.99",
+    "final_formatted": "$3.74"
+   },
+   "packages": [
+    793501
+   ],
+   "package_groups": [
+    {
+     "name": "default",
+     "title": "Buy Hello Neighbor 2: Late Fees DLC",
+     "description": "",
+     "selection_text": "Select a purchase option",
+     "save_text": "",
+     "display_type": 0,
+     "is_recurring_subscription": "false",
+     "subs": [
+      {
+       "packageid": 793501,
+       "percent_savings_text": "-75% ",
+       "percent_savings": 0,
+       "option_text": "Hello Neighbor 2: Late Fees DLC - <span class=\"discount_original_price\">$14.99</span> $3.74",
+       "option_description": "",
+       "can_get_free_license": "0",
+       "is_free_license": false,
+       "price_in_cents_with_discount": 374
+      }
+     ]
+    }
+   ],
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "categories": [
+    {
+     "id": 2,
+     "description": "Single-player"
+    },
+    {
+     "id": 21,
+     "description": "Downloadable Content"
+    },
+    {
+     "id": 62,
+     "description": "Family Sharing"
+    }
+   ],
+   "genres": [
+    {
+     "id": "25",
+     "description": "Adventure"
+    },
+    {
+     "id": "23",
+     "description": "Indie"
+    },
+    {
+     "id": "2",
+     "description": "Strategy"
+    }
+   ],
+   "screenshots": [
+    {
+     "id": 0,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215322/ss_04a5a9a4b25e4cc5dbd1d0026cece651d41c7f07.600x338.jpg?t=1670617128",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215322/ss_04a5a9a4b25e4cc5dbd1d0026cece651d41c7f07.1920x1080.jpg?t=1670617128"
+    },
+    {
+     "id": 1,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215322/ss_bcc2bba68800f7ce65ccf8d2cdc19fa51448b52d.600x338.jpg?t=1670617128",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215322/ss_bcc2bba68800f7ce65ccf8d2cdc19fa51448b52d.1920x1080.jpg?t=1670617128"
+    },
+    {
+     "id": 2,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215322/ss_21e8514fabf9e6f331ff9d1da29dc1092136987f.600x338.jpg?t=1670617128",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215322/ss_21e8514fabf9e6f331ff9d1da29dc1092136987f.1920x1080.jpg?t=1670617128"
+    },
+    {
+     "id": 3,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215322/ss_fd5b3dd6d774d0467092d8104c4f4b01bc10cf41.600x338.jpg?t=1670617128",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215322/ss_fd5b3dd6d774d0467092d8104c4f4b01bc10cf41.1920x1080.jpg?t=1670617128"
+    },
+    {
+     "id": 4,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215322/ss_d46a5bf0e49f4e397fd27bf8a2f209cf82960ebd.600x338.jpg?t=1670617128",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215322/ss_d46a5bf0e49f4e397fd27bf8a2f209cf82960ebd.1920x1080.jpg?t=1670617128"
+    },
+    {
+     "id": 5,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215322/ss_b5bd2e92211adf1030a58e903a0674e4e00c9bfa.600x338.jpg?t=1670617128",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215322/ss_b5bd2e92211adf1030a58e903a0674e4e00c9bfa.1920x1080.jpg?t=1670617128"
+    }
+   ],
+   "recommendations": {
+    "total": 121
+   },
+   "release_date": {
+    "coming_soon": false,
+    "date": "Dec 6, 2022"
+   },
+   "support_info": {
+    "url": "https://tinybuildgames.zendesk.com/hc/en-us",
+    "email": "support@tinybuild.com"
+   },
+   "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/2215322?t=1670617128",
+   "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215322/page_bg_raw.jpg?t=1670617128",
+   "content_descriptors": {
+    "ids": [],
+    "notes": null
+   },
+   "ratings": {
+    "esrb": {
+     "rating": "e10"
+    },
+    "pegi": {
+     "rating": "12"
+    },
+    "dejus": {
+     "rating": "14",
+     "descriptors": "Violência fantasiosa\r\nViolência\r\nMedo",
+     "use_age_gate": "true",
+     "required_age": "14"
+    }
+   }
+  }
+ }
+}

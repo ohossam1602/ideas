@@ -1,0 +1,201 @@
+ADDRESS: https://en.wikipedia.org/wiki/Hello_Neighbor_2
+READ ON: 2026-12-25
+
+# Hello Neighbor 2 - Wikipedia
+
+From Wikipedia, the free encyclopedia
+
+2022 stealth horror game
+
+This article is about the 2022 stealth horror game. For other uses, see Hello Neighbor (disambiguation).
+
+2022 video game
+| Hello Neighbor 2
+| Cover art
+| Developer | Eerie Guest Studios
+| Publisher | tinyBuild
+| Designer | Nikita Kolesnikov
+| Artist | Nikita Kolesnikov
+| Series | Hello Neighbor
+| Engine | Unreal Engine 4
+| Platforms | Windows; Xbox One; Nintendo Switch; PlayStation 4; Xbox Series X/S; PlayStation 5
+| Release | December 6, 2022
+| Genre | Stealth horror
+| Mode | Single-player
+
+Hello Neighbor 2 (originally Hello Guest) is a 2022 stealth horror game developed by Dutch video game developer Eerie Guest Studios and published by American video game publisher tinyBuild. It is the second main entry in the Hello Neighbor franchise and the fifth entry overall. It is also the sequel to 2017's Hello Neighbor.
+
+Following the release of Hello Neighbor: Hide & Seek, development for Hello Neighbor 2 started in the Netherlands.[a] Announced in July 2020 for Microsoft Windows, Xbox Series X/S, and Xbox One, a free-to-play Alpha 1 was released on the same day as the announcement. It was later announced for PlayStation 4 and PlayStation 5 in February 2022 and for the Nintendo Switch later that year.
+
+The game was officially released across all platforms on December 6, 2022. The story follows a journalist named Quentin who investigates his neighbor, Theodore Peterson, on suspicion of having ties to missing-person cases. Quentin then goes around town solving clues about Peterson's family, which leads him to a museum where, when trying to escape, he is knocked out by an unknown figure. Hello Neighbor 2 improves its artificial intelligence significantly from the first Hello Neighbor, notably having five different neighbor AIs across the game.
+
+Focusing on certain open-world-like aspects, Hello Neighbor 2 features an entire neighborhood for the player to explore, with several different non-player characters (NPCs) to interact with. Hello Neighbor 2 received mixed reviews from review aggregators upon release for its artificial intelligence errors and the cartoonish look conflicting with the horror aspects, but it was also praised for its upgrade in graphics and puzzle designs. Three DLCs released alongside the game, with two of them expanding the story and one of them being a game mechanic. For Halloween 2023, a free update that expanded the plot and added new locations was released. Its sequel, Hello Neighbor 3, is in development and has no release date.
+
+## Gameplay
+
+The neighbor Theodore Peterson's house as it appears in Act 1
+
+Hello Neighbor 2 is a stealth horror game where the player plays from a first-person view and must solve puzzles to reveal things about the town Raven Brooks. Throughout a lot of the gameplay, the player is never exactly told what the objective is and must discover it themselves.
+
+Unlike the 2017 Hello Neighbor, Hello Neighbor 2 features five main "neighbor" antagonists the player must avoid across town, Officer Nielsen, the Baker, Mr. Otto, the Mayor, and Theodore Peterson.[b] When the player is unnoticed, the neighbor(s) will follow their own routine, doing chores like cooking and cleaning. The main house, which is Theodore Peterson's, consists of two stories. Alongside being spotted, the game relies on noise detection, where if the player makes too much noise, such as their footsteps, the neighbor(s) will hear it. In Act 1, if caught, the player is sent outside the house with their item(s) taken and sent back to their original spot.[c] Hello Neighbor 2 features an open-world-like neighborhood for the player to explore, with several enterable homes.
+
+## Plot
+
+After a reporter goes missing, a journalist named Quentin, hired by Raven Brooks Banner, arrives in the town of Raven Brooks to solve the missing-person cases and investigate Theodore Peterson, a suspicious local in the town. He stops in his van for a moment to write something down in his notepad about the cases while drinking a cup of coffee. At night, Quentin spies on Peterson and watches from afar as Peterson drags his son, Aaron, into the house and takes a photograph. Peterson spots Quentin and smashes his van window with a shovel, chasing him off. A figure with a masked crow figure (the Guest) runs in front of Quentin's van, causing him to swerve and crash into a nearby barn.
+
+After waking up and escaping the barn, Quentin is knocked out by Peterson and has his camera stolen, waking up with bandages around him inside the Wayron Croobs Nebnar (WCN4TV) station. Quentin sees on surveillance cameras that law enforcement has shown up at Peterson's house, although Peterson has already left his home, and police officers now occupy the inside of it. After leaving the station, Quentin sees an opportunity to sneak into Peterson's house, which he does, and after avoiding the police officer, he finds missing posters for Aaron and Maya. He also finds evidence that links Peterson to the missing person cases. Throughout the town Quentin pieces clues about Peterson's family together, learning about the tragedy that killed Diane and Maya and led to Aaron's imprisonment. He also investigates locals like the baker (Gerda), a police officer (Keith), the mayor, and the taxidermist (Mr. Otto). He learns about a group called the Forest Protectors, which the Peterson family has ties with.
+
+Camera footage leads Quentin to the mayor's mansion, where he solves a trophy and steering-wheel puzzle that unlocks a hidden room that contains a crow mask, robe, and a key for the town's abandoned museum, which now serves as Peterson's hideout. Quentin enters the museum using the key and has to solve more puzzles to do with animal statues, an antenna, and a TV code to reach the attic. He manages to recover his camera and accidentally flashes himself and experiences a nightmare inside the museum about gold coins falling from a crow statue, which then comes to life and attacks him. After solving the puzzles, Quentin finds Aaron locked in the attic and tries to help him escape to the exit, which is when Peterson catches them and locks them in the attic cell; he then locks up the exit. Quentin breaks open the cell, unlocks the door, and signals to Aaron to leave with him. As they are escaping, Peterson catches them and tries to stop them, but then a crow statue falls onto Peterson. Instead of running with Quentin, Aaron heads back towards Peterson to help lift the statue off him. Out of nowhere a mysterious figure attacks and knocks out Quentin from behind.
+
+### "Patch 9" plot expansion
+
+A free bonus update titled Hello Guest (also called "Patch 9") was released for Halloween, which expanded the plot, featuring The Guest as the main focus.
+
+Act 2 takes place across multiple areas, including the sawmill and the church and the dark forest. It starts with Quentin having to cross a bridge, which leads him to a cave that takes him to the dark forest. When Quentin enters the forest, he notices a shed with a generator. He heads over to the shed and turns on the lights, only to find out doing so will make The Guest more aggressive. Quentin uses a crane to load logs onto the sawmill, cuts them into boards, and puts them into a cart that is along the rails heading towards the church. Once at the church, Quentin climbs it and turns a valve to drop the church bell, smashing the floor below it. Quentin jumps down through the broken floor and lands in a catacomb where he solves more puzzles. He uses a shovel to dig up a grave, which he then digs tunnels through a crypt. Once into the crypt, several mannequins resembling Diane and Mya Peterson appear and grab Quentin, which makes him fall unconscious.
+
+### "Back to School" and "Late Fees" DLCs
+
+In the DLC titled "Back to School", Quentin investigates the abandoned Raven Brooks Middle School to figure out why it shut down and looks for leads on the missing person cases. In the DLC titled "Late Fees", Quentin breaks into the Raven Brooks Library to steal the Raven Brooks Banner Archive book that is heavily restricted. He steals it in hope that it has answers to the town's mysteries. After getting past the librarian and unlocking the underground section, grabbing the book floods the entire library with black ink, prompting Quentin to escape.
+
+## Development and release
+
+Cover art for Hello Guest.
+
+The game was originally titled Hello Guest and officially announced by tinyBuild via an announcement trailer posted to tinyBuild's YouTube channel, with an alpha being released for the game before it was renamed and revealed to be Hello Neighbor 2. On June 13, 2020, tinyBuild showcased Hello Guest at their "non-E3" event. Development for Hello Neighbor 2 began in the Netherlands after the release of Hello Neighbor: Hide & Seek, with the game being announced on July 23, 2020, for Microsoft Windows, Xbox Series X/S and Xbox One. That same day, a free-to-play Alpha 1 was released, with Alpha 1.5 releasing on October 26, 2020. According to the lead designer Nikita Kolesnikov, the artificial intelligence in Hello Neighbor 2 was improved significantly from the first game, addressing several issues with the game. Eerie Guest Studios took the critical reception from the first Hello Neighbor and used it to create a new AI system called "AI-Neural Network", which allowed the AI to learn from the player's tactics and collect data. Although marketed, this system wasn't featured in the full game but rather only showcased in the Alpha 2 build.
+
+It was teased that players would be able to give the AI status effects that change their daily routine until they fix it by doing things like taking a shower or heating themselves up. These effects could've also caused the AI to hand over a key by mistake needed to unlock a new section, although these features were cut from the final release. In an interview with Nikita Kolesnikov, he said that instead of linear gameplay like the original Hello Neighbor game, Eerie Guest Studios wanted to go for a more non-linear progression, although this was also cut from the final product. It was reported by GamesBeat that Alpha 1 had around four million downloads. Earlier that year, tinyBuild showcased the game in a trailer at Xbox Games Showcase on July 23, 2020. Gameplay of the AI system was shown off at IGN's Summer of Gaming on June 12, 2021. Hello Neighbor 2 was originally planned to be released in 2021, but it was announced that the game would be delayed till late 2022; pre-orders were also announced to start in April alongside this delay.
+
+During the development phase for Alpha 2, Nikita Kolesnikov stepped down from developing Hello Neighbor 2 due to burnout, although he later returned to work on Hello Neighbor 3. On December 10, 2021, it was revealed that a closed beta only for those who pre-ordered the game would release on April 7, 2022 for PC and console. A trailer was also released for the beta. On February 10, 2022, Hello Neighbor 2 was announced to be releasing on PlayStation 5 and PlayStation 4. Before the game's full release, tinyBuild released a demo for people to try ahead of the game's launch. When pre-orders went live, people were able to pre-order the standard edition and the deluxe edition, with the deluxe edition having three DLCs alongside the main game. The deluxe also unlocked the game five days early for people who bought it, with the full game publicly releasing on December 6, 2022. Hello Neighbor 2 was added to Xbox Game Pass in December 2022 following its release.
+
+## Reception
+
+Reception
+
+Aggregate scores
+| Aggregator | Score
+| Metacritic | (PC) 59/100; (XSXS) 56/100
+| OpenCritic | 22%
+
+Review score
+| Publication | Score
+| Shacknews | 6/10
+
+According to the review aggregator website Metacritic, Hello Neighbor 2 received "Mixed or Average" based on seven critic reviews and a score of 59/100 on PC and a score of 56/100 on Xbox Series X. Olof Westerberg of Gamereactor said that the game had "Awful AI, boring and ill-conceived puzzles, empty world with no direction, flawed and incomprehensible story, neither fun nor scary, buggy".Game Rant said that Hello Neighbor 2 did feel "empty" although it had "better puzzles."
+
+Donovan Erskine of Shacknews described the game as an "updated version of the first game", but also said there was "very little separating the two games". IGN praised its graphics saying that they look, "stunning too". Also saying that the game has had an "impressive jump in scale when compared to its predecessor". Jhaan Elker of The Washington Post disliked its cartoonish style, saying that the style conflicted with the horror aspect of the game and that it was hard to find scary with its characters that look "straight out of a Saturday morning cartoon lineup." GamingBolt said that the game had "Fantastic art direction and world-building; Solid gameplay formula."
+
+## Sequel
+
+Main article: Hello Neighbor § Hello Neighbor 3
+
+Hello Neighbor 3 was announced for PC in November 2024 as the sequel to Hello Neighbor 2. It will be the third main entry in the Hello Neighbor franchise and the eighth entry overall.
+
+## Notes
+- ↑ At the beginning of development, tinyBuild had not purchased Dynamic Pixels, therefore, the game was under development by Dynamic Pixels until July 2020, when they were transformed into Eerie Guest Studios.
+- ↑ Includes seven if the player has the two DLCs, which include the Librarian and the Janitor.
+- ↑ This does not include basic items like crowbars or scissors, and any puzzle pieces already put together do not reset.
+
+## References
+- ↑ Reiner, Andrew (December 6, 2022). "Hello Neighbor 2 Pits You Against A Mysterious Creature". Game Informer. Archived from the original on January 20, 2026. Retrieved December 13, 2026.
+- ↑ bio, See full (December 10, 2021). "Hello Neighbor 2 balances rising tension with small town weirdness - CNET". Archived from the original on February 8, 2022. Retrieved December 13, 2026.
+- 1 2 3 Elker, Jhaan (December 6, 2022). "'Hello Neighbor 2' is more weird and frustrating than it is scary". The Washington Post. Archived from the original on December 10, 2022. Retrieved December 7, 2022.
+- ↑ Nabiilah, Nahda (December 28, 2022). "Hello Neighbor 2: All Guards Ranked By Difficulty". GameRant. Archived from the original on January 11, 2023. Retrieved December 15, 2026.
+- ↑ "Hello Neighbor 2 trailer shows off sneaking, showering, and new gameplay". GamesRadar+. June 13, 2021. Archived from the original on March 8, 2026. Retrieved December 13, 2026.
+- 1 2 Moss, Gabriel (September 26, 2022). "Hello Neighbor 2 offers impressive open-ended puzzling and one creepy villain". Digital Trends. Archived from the original on August 10, 2025. Retrieved December 14, 2026.
+- 1 2 3 Moore, Jared (December 10, 2021). "A Neural Network Will Help Hello Neighbor 2's Enemies Surprise You". IGN. Archived from the original on July 22, 2026. Retrieved December 14, 2026.
+- ↑ "Hello Neighbor 2 Takes The Series Open-World In 2021". GameSpot. Archived from the original on November 23, 2021. Retrieved December 14, 2026.
+- ↑ Rodriguez, Jason (December 21, 2022). "Hello Neighbor 2 impressions — Is it worth it". Prima Games. Archived from the original on April 15, 2026. Retrieved December 14, 2026.
+- ↑ "Hello Neighbor 2 - Patch 9 - Hotfix 4 and DLC update Out Now! - Steam News". store.steampowered.com. November 23, 2023. Retrieved December 17, 2026.
+- ↑ Whritenour, Jacob (June 13, 2020). "Hello Neighbor-Inspired Title 'Hello Guest' Gets Trailer". Hardcore Gamer. Retrieved December 14, 2026.
+- ↑ Clayton, Natalie (June 14, 2020). "TinyBuild unveil Hello Neighbor follow-up Hello Guest with a free alpha". Rock, Paper, Shotgun. Archived from the original on February 8, 2025. Retrieved December 13, 2026.
+- ↑ Guglielmo, Samuel (July 24, 2020). "Surprise! Hello Guest Was Actually Me, Hello Neighbor 2, All Along!". Dread Central. Archived from the original on December 9, 2024. Retrieved December 14, 2026.
+- ↑ "Hello Guest - Announcement Trailer". IGN. June 15, 2020. Archived from the original on June 17, 2020. Retrieved December 13, 2026.
+- ↑ Allen, Joseph (June 10, 2020). "TinyBuild Announces Hello Neighbor Spinoff Hello Guest And "Not E3" Event". TechRaptor. Archived from the original on November 11, 2024. Retrieved December 14, 2026.
+- ↑ Nichiporchik, Alex (July 23, 2020). "Announcing Hello Neighbor 2". tinyBuild. Archived from the original on January 20, 2023. Retrieved December 16, 2026.
+- ↑ Hello Neighbor 2 Announced for Xbox Series X, 2022 Release - IGN, July 23, 2020, archived from the original on July 25, 2020, retrieved July 25, 2020
+- ↑ Spandl, Ariana (October 26, 2020). "Hello Neighbor 2 Alpha 1.5: Spooky Scary Raven Brooks". Xbox Wire. Archived from the original on November 1, 2020. Retrieved October 26, 2020.
+- ↑ Reporter, Imogen Beckhelling Former News; Beckhelling, Imogen (July 24, 2020). "Hello Neighbor 2 coming to PC and Xbox next year". Rock, Paper, Shotgun. Archived from the original on February 11, 2025. Retrieved December 13, 2026.
+- ↑ "Hello Neighbor 2 announced, alpha available now". Shacknews. July 23, 2020. Archived from the original on August 27, 2025. Retrieved December 13, 2026.
+- ↑ Sheehan, Gavin (July 24, 2020). "TinyBuild Games Officially Announces Hello Neighbor 2". Bleeding Cool. Archived from the original on September 2, 2025. Retrieved December 13, 2026.
+- ↑ "Hello Neighbor 2 Announced; Free Alpha Available Now". Gamepressure.com. July 24, 2020. Archived from the original on December 10, 2022. Retrieved December 14, 2026.
+- ↑ Parijat, Shubhankar. "Hello Neighbor 2 Interview – AI Improvements, Open World, Emergent Narrative, and More". GamingBolt. Archived from the original on February 9, 2026. Retrieved December 13, 2026.
+- ↑ Chalk, Andy (June 13, 2021). "Watch the Neighbor take a shower in a new Hello Neighbor 2 trailer". PC Gamer. Archived from the original on May 16, 2026. Retrieved December 13, 2026.
+- ↑ Chalk, Andy (July 23, 2020). "Hello Neighbor 2 is coming in 2021 with a bigger game world and 'self-learning AI'". PC Gamer. Archived from the original on December 26, 2022. Retrieved December 13, 2026.
+- ↑ "'Hello Neighbor' sequel coming in 2021, will feature "self-learning AI"". NME. July 25, 2020. Archived from the original on August 2, 2025. Retrieved December 13, 2026.
+- 1 2 3 Hawkins, Cameron (June 15, 2022). "Hello Neighbor 2: The First Preview". IGN. Archived from the original on July 30, 2025. Retrieved December 14, 2026.
+- ↑ "Hello Neighbor 2 Trailer Shows How the Game Will Learn Our Behavior". Gamepressure.com. March 29, 2021. Retrieved December 17, 2026.
+- ↑ Calandra, Nick (November 20, 2020). "How Hello Neighbor 2 Is Building on the Surprise Success of the Original - Interview". The Escapist. Archived from the original on March 18, 2026. Retrieved December 14, 2026.
+- ↑ Takahashi, Dean (March 10, 2021). "Hello Neighbor indie publisher TinyBuild goes public with $474M valuation". GamesBeat. Archived from the original on April 13, 2026. Retrieved December 15, 2026.
+- ↑ Takahashi, Dean (July 23, 2020). "TinyBuild's Hello Neighbor 2 is coming in 2021". GamesBeat. Retrieved December 13, 2026.
+- ↑ "Hello Neighbor 2 AI Gameplay Trailer - Summer of Gaming 2021". IGN. June 12, 2021. Archived from the original on December 12, 2022. Retrieved December 14, 2026.
+- ↑ "Hello Neighbor 2 announced, set to release in 2021". Gamereactor. July 23, 2020. Archived from the original on August 16, 2026. Retrieved December 13, 2026.
+- ↑ "Hello Neighbor 2 - Pre-Order Trailer". IGN. April 8, 2022. Archived from the original on December 12, 2022. Retrieved December 13, 2026.
+- ↑ Moore, Jared (December 10, 2021). "Hello Neighbor 2 Delayed Into 2022, Beta Will Show Off Open World". IGN. Archived from the original on October 21, 2025. Retrieved December 13, 2026.
+- ↑ Sheehan, Gavin (April 17, 2026). "Hello Neighbor 3: Pre-Alpha Test Launches on Steam Today". Bleeding Cool News. Archived from the original on May 16, 2026. Retrieved December 16, 2026.
+- ↑ LeBlanc, Wesley (December 6, 2022). "Hello Neighbor 2 Beta | New Gameplay Today". Game Informer. Archived from the original on December 12, 2025. Retrieved December 13, 2026.
+- ↑ "Hello Neighbor 2 releases in December and a beta is live now". The Loadout. April 7, 2022. Archived from the original on August 12, 2026. Retrieved December 14, 2026.
+- ↑ Usaid. "Hello Neighbor 2 Launches December 6, Pre-Order Beta is Available Now". GamingBolt. Archived from the original on November 14, 2025. Retrieved December 13, 2026.
+- ↑ "Hello Neighbor 2 Beta Trailer". IGN. December 10, 2021. Archived from the original on December 12, 2022.
+- ↑ "Hello Neighbor 2 announced for PS4 and PS5". PlayStation.Blog. February 10, 2022. Archived from the original on January 20, 2023. Retrieved December 14, 2026.
+- ↑ Wilson, Mike (September 21, 2022). "Stealth Horror Returns in Time-Limited 'Hello Neighbor 2' Demo [Trailer]". Bloody Disgusting!. Archived from the original on October 1, 2022. Retrieved December 13, 2026.
+- ↑ LeBlanc, Wesley (December 6, 2022). "Hello Neighbor 2 Gets December Release Date". Game Informer. Archived from the original on December 12, 2025. Retrieved December 13, 2026.
+- ↑ "Hello Neighbor 2 Early Access Starts Today for Deluxe Edition Pre-orders". XBOX Wire. December 1, 2022. Archived from the original on August 12, 2026. Retrieved December 14, 2026.
+- ↑ Wilson, Mike (December 2, 2022). "Early Access to 'Hello Neighbor 2' Now Available for Deluxe Edition Owners". Bloody Disgusting!. Archived from the original on December 8, 2022. Retrieved December 13, 2026.
+- ↑ Gilbert, Fraser (April 7, 2022). "Hello Neighbor 2 Sneaks Onto Xbox Game Pass At Launch This December". Pure Xbox. Archived from the original on April 21, 2026. Retrieved December 14, 2026.
+- ↑ "Hello Neighbor 2 Critic Reviews". OpenCritic. December 5, 2022. Archived from the original on February 16, 2026. Retrieved December 14, 2026.
+- ↑ "Hello Neighbor 2 Reviews". Metacritic. Archived from the original on December 26, 2024. Retrieved December 13, 2026.
+- ↑ "Hello Neighbor 2 PC Critic Reviews". Metacritic. Archived from the original on October 23, 2025. Retrieved December 13, 2026.
+- ↑ "Hello Neighbor 2 Xbox Series X Critic Reviews". Metacritic. Archived from the original on December 26, 2024. Retrieved December 13, 2026.
+- ↑ Westerberg, Olof (December 20, 2022). "Hello Neighbor 2 Review". Gamereactor. Archived from the original on April 12, 2026. Retrieved December 13, 2026.
+- ↑ Croce, Diana (December 24, 2022). "6 Things Hello Neighbor 2 Does Differently Than Hello Neighbor 1". GameRant. Archived from the original on March 31, 2023. Retrieved December 13, 2026.
+- ↑ "Hello Neighbor 2 review: The house that Mr. Peterson built". Shacknews. December 16, 2022. Archived from the original on December 4, 2026. Retrieved December 13, 2026.
+- ↑ Alexander, Mike. "Hello Neighbor 2 Review – Prying Eyes". GamingBolt. Retrieved December 16, 2026.
+- ↑ "Hello Neighbor 3 has been revealed". Gamereactor. November 11, 2024. Archived from the original on December 23, 2024. Retrieved December 16, 2026.
+- ↑ Sheehan, Gavin (November 10, 2024). "Hello Neighbor 3 Announced During Animated Series Season Finale". Bleeding Cool News. Archived from the original on July 22, 2026. Retrieved December 14, 2026.
+- ↑ Romano, Sal (November 10, 2024). "Hello Neighbor 3 announced for PC". Gematsu. Archived from the original on November 11, 2024. Retrieved December 16, 2026.
+
+## External links
+- Official website
+| v; t; e tinyBuild
+| Game Franchises |
+| Hello Neighbor | Hello Neighbor; Hello Neighbor: Hide & Seek; Secret Neighbor; Hello Neighbor 2; Hello Neighbor Nicky's Diaries; Hello Engineer; Hello Neighbor: Search and Rescue; Hello Neighbor 3; Hello Neighbor: Feather Cage
+| Kill It with Fire | Kill It with Fire; Kill It with Fire VR; Kill It with Fire 2
+| Party Hard | Party Hard; Party Hard Go; Party Tycoon; Party Hard 2
+| Other Games (by release year) |
+| 2011–2014 | No Time to Explain; Fearless Fantasy; Lovely Planet
+| 2015–2018 | Punch Club; SpeedRunners; The Final Station; Diaries of a Spaceport Janitor; Clustertruck; Mr. Shifty; Streets of Rogue; Guts and Glory; Graveyard Keeper; Rapture Rejects
+| 2019–2022 | Pathologic 2; Lovely Planet 2: April Skies; Totally Reliable Delivery Service; Not For Broadcast; Hellpoint; Black Skylands; Potion Craft; Tinykin; Asterigos: Curse of the Stars; Despot's Game
+| 2023–2025 | The Bookwalker: Thief of Tales; The King Is Watching; Of Ash and Steel
+| 2026–2028 | ReStory
+| TBA | Kingmakers
+
+Retrieved from "https://en.wikipedia.org/w/index.php?title=Hello_Neighbor_2&oldid=1393163085"
+
+Categories:
+- Hello Neighbor
+- 2020s horror video games
+- 2022 video games
+- Fiction about child abduction
+- Fiction about domestic violence
+- First-person video games
+- Horror games
+- Nintendo Switch games
+- Open-world video games
+- PlayStation 4 games
+- PlayStation 5 games
+- Single-player video games
+- Stealth video games
+- TinyBuild games
+- Unreal Engine 4 games
+- Windows games
+- Xbox One games
+- Xbox Series X and Series S games
+
+Hidden categories:
+- Articles with short description
+- Short description is different from Wikidata
+- Use mdy dates from December 2026
+- Short description matches Wikidata
+- Articles using Infobox video game using locally defined parameters
+- Articles using Wikidata infoboxes with locally defined images
+- Articles using Video game reviews template in single platform mode

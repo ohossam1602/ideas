@@ -1,0 +1,269 @@
+ADDRESS: https://goatsimulator.wiki.gg/wiki/Mobile_Version
+READ ON: 2026-12-25
+
+# Mobile Version - Official Goat Simulator Wiki
+
+From Goat Simulator Wiki
+
+Jump to navigation Jump to search
+
+The Mobile Version of Goat Simulator is a version which can only be accessed normally on iOS, Android and ChromeOS. There are three Mobile Versions of the game, Goat Simulator, Goat Simulator: Pocket Edition, and Goat Simulator+ on Apple Arcade.
+
+## Contents
+- 1 Differences
+- 1.1 GoatVille and Goat City Bay
+- 1.2 Goat MMO
+- 1.3 GoatZ
+- 1.4 PAYDAY
+- 1.5 Waste of Space
+- 2 Shared Differences
+- 3 Exclusive Features
+- 3.1 Mutators
+- 3.2 Maps
+- 3.3 Items
+- 3.4 Locations
+- 3.5 Events
+- 3.6 Other Features
+- 4 Version history
+- 4.1 Goat Simulator
+- 4.2 Goat Simulator: Pocket Edition
+- 4.3 Goat Simulator +
+- 5 Trivia
+
+## Differences
+
+### GoatVille and Goat City Bay
+- All cars are blue.
+- All goats have the same model.
+- The NPCs have different models.
+- However Old NPCs from Ragdoll Dispencer, Paraglider and Helicopter in Gas Station (GoatVille) and Concert from Goat City Bay and in older mobile versions.
+- Less goat trophies.
+- New mutators were added.
+- A bus that takes you to the Buck to School map was added.
+- The NPCs have less lines and they only makes sounds when hurt
+- Some details are removed, such as the house at the back of the world spawn only having one floor instead of two or the construction site having three floors instead of six.
+- You can't destroy top part of the gas station.
+- You can't enter a house in Goat City Bay.
+- The way to enter the Low Gravity Testing Facility was changed, you need to find a black hole in the construction site, then bring it to the green tube beside the train track.
+- GoatVille has a train track that goes between two tunnels, and the tunnel into the Low Gravity Testing Facility lies beyond the tracks. The tracks also have a lever which can be interacted with to make the train go on another path that is still under construction, causing it to crash. This train is absent from every other version, and appears in the map select screen of Goat Simulator: Remastered riding below Goat City Bay, but does not have an appearance in the actual game.
+
+### Goat MMO
+- A new map, Winter or Whatever, was added.
+- You cannot type in the chat.
+- Giant Mermaid were removed if you observe further out of the map.
+
+### GoatZ
+- A new map, Trick or Bleat, was added.
+- New mutators were added.
+- Before outbreak was removed.
+- The Fireman Goat was removed.
+
+### PAYDAY
+- Dolph Spaghetti's wheelchair parts are white.
+- A lot of the desert was removed.
+- Goatball was removed.
+- The switching is different. You can only play as 1 crewmate at a time instead of 4.
+- Cows are removed.
+- The Space Cow Prank was removed.
+
+### Waste of Space
+- The Test Chambers are different.
+- A new map, Lover Fair was added.
+- The Minimap has been removed.
+- You can't see what's inside the interior, such as the Academy Dome, Research Dome, and Museum.
+- A loading screen was also created for when the player tries to enter these zones.
+
+## Shared Differences
+- Explicit Content is off by default, and you can't turn it back on. This is probably due to Google Play's Developer Policies.
+- The Game Graphics have been critically decreased in order to increase performance. Listed below is a full list of removed/changed graphics:
+- Textures
+- Motion Blur
+- Bloom/Gamma
+- MSAA (Anti-Aliasing)
+- Dynamic Shadows
+- Window Doors (WoS)
+- Particles
+- Vegetation
+- Shading
+
+## Exclusive Features
+
+While the Mobile Version did remove some features, it also added some exclusive ones.
+
+### Mutators
+- Artsy Goat
+- Chad
+- Cheer Goat
+- Chocolate Goat
+- Clown Goat
+- Cool Goat
+- Crazy In Love Goat
+- Doctor Goat
+- Easter Goat
+- Egg Goat
+- Elf
+- Epic Goat
+- French Goat
+- Hex Goat
+- Married Goat
+- McGoat
+- Midas Goat (exclusive to Goat Simulator +)
+- Midnight Goast
+- Molten Goat
+- Pioneer Goat
+- Pitching Machine (Can be used in the PC Version, Console Version or the Old-Gen Console Version of the game, but not selectable in Main Menu)
+- Prom Goat
+- Pumpkin Goat (Secret mutator)
+- Scandinavian Goat
+- Spider Goat
+- Splashy Goat
+- Static Goat
+- Stoned Goat
+- Swindler Goat
+- Witch Goat
+
+### Maps
+- GoatVille High
+- Winter or Whatever
+- Lover Fair
+- Trick or Bleat
+
+### Items
+- Pig
+- Energy Ring
+
+### Locations
+- Alien Resurrection Device
+- Cinema
+- Dating Center
+- Fishing Rod and Chair
+- Football Field
+- Gymnasium
+- Kissing Zone
+- Landing Pad
+- Love Lab
+- 'Love Me Do?'
+- Lover Fair
+- Lover Fair Center
+- MΣTΛ House
+- Minefield
+- Pointless Pipe
+- Schoolyard
+- Swing Club
+- The Grump's Lair
+- Wedding Chapel
+
+### Events
+- Lover Fair 2019
+- Goat MMO: Winter or Whatever
+- Trick or Bleat
+
+### Other Features
+- Goat Bucks
+- Challenges
+- Mystery Boxes
+- Adventure Zones
+
+## Version history
+
+### Goat Simulator
+- 2.0.7 - Bug fixes and minor improvements
+- 2.0.6 - Bug fixes and minor improvements
+- 2.0.5 - NEW User Interface which we built from scratch (mostly) Improved localisation in all languages
+- 2.0.4 - NEW User Interface which we built from scratch (mostly) Improved localisation in all languages
+- 1.9.7 - This app has been updated by Apple to display the Apple Watch icon. - Bug Fixes
+- 1.9.6 - - Support for iPhone 8 and iPhone 8 Plus
+- 1.9.5 - Crossover goats are here! Want fantasy goats in space? YEAH! Want regular old goats in the zombie apocalypse? We sure hope so! - Get the crossover packs for the Goat Simulator Apps you own FOR FREE - Use money to get the rest
+- 1.9.4 - * Bug Fixes
+- 1.9.3 - * Level select updated to include ALL NEW app Goat Simulator: Payday * Bug Fixes
+- 1.9.2 - * Level select updated to include a NEW LEVEL added for owners of Goat Simulator: Waste of Space * Bug Fixes
+- 1.9.1 - * Free Goat Simulator sticker pack for iMessage added! * Level select updated to include a NEW LEVEL added for owners of Goat MMO Simulator. * It’s winter themed, which makes it a perfect gift. Don’t take our word for it. Just do it. * Bug Fixes
+- 1.9 - * Level select updated to include a NEW LEVEL added for owners of GoatZ. * There are even zombies dressed up as other monsters. That’s gotta count for something? * Bug Fixes
+- 1.8 - Bug fixes * You no longer get stuck in ragdoll with certain goats * ReplayKit fixes for iOS10
+- 1.7 - NEW FREE LEVEL! Nervous about your first day in school? Don’t worry, we’ve got you covered. Practice schooling with this A grade high school simulation. Available NOW for all owners of Goat Simulator. Even you. * All new simulated high school campus area * Dethrone the prom queen, get home schooled and score with a cheerleader (literally) * More mutators that I can count. 1, 3, 4. * Lots of challenges and secrets. Just like in real school. But fun. NEW MENUS Bling bling. We’re pimpin’ out menus to look nice. Like in real videogames. * Improved goat selector with hints for how to unlock all goats. Because using YouTube is cheating. * Swipe to move between goat apps. Even a monkey could do it. * New better looking NPC people. Just as fun to headbutt. Maybe even more.
+- 1.6.1 - * Easter is here, celebrate it Goat-style!
+- 1.4 - * ReplayKit! Do we need to say more? * Controller support! Wow!
+- 1.3 - * Optimizations * Bug fixes?
+- 1.2 - 1.2 released! Aka “The Grass Patch” * Super secret Low Grav Testing Facility Added! Go find it * New mutator added. Get rid of that boring gravity * Fancy Schmancy grass added for fancy devices * Optimized it for not so fancy devices * Kamcord crash fixed * Relax, it’s spring now
+- 1.1.1 - * Fixed font issues (Japanese, Russian) * Kamcord integration - Now you can record and share your crazy goat antics! * App is a little smaller
+- 1.1.0 - * A whole new map: Goat City Bay! * Lots of new goats * Lickable helicopter * Pigs that are stuck * Hyper realistic water physics
+- 1.0.3 - * Performance improvements * Bug fixes
+- 1.0.2 - * Bug fixes * Added language support for: - Arabic - Portuguese ( Brazilian ) - Chinese Traditional - Chinese Simplified - German - Spanish - French - Italian - Japanese - Korean - Russian - Turkish
+- 1.0.1
+
+### Goat Simulator: Pocket Edition
+- 2.19.0 - Check out the Pioneer Goat which is now obtainable through the Satisfactory 1.0 promotion! This goat is all about minimizing manual labor.
+- 2.18.3 - We improved the player experience and fixed bugs - but kept the fun ones!
+- 2.18.2 - We improved the player experience and fixed bugs - but kept the fun ones!
+- 2.18.1 - We improved the player experience and fixed bugs - but kept the fun ones!
+- 2.18.0 - NEW EASTER UPDATE! The Easter Bunny has come to Goatville! Easter eggs have been hidden all over the level and if you find them all in this limited-time event, you will unlock the mouth-watering Chocolate Goat.
+- 2.17.6 - NEW VALENTINE’S UPDATE Play the Mass Affection level from Waste of Space for free during the time-limited Valentine’s event! Unlock Chad, the most elegant and romantic goat, who’s ready to be YOUR valentine!
+- 2.17.5 - We improved the player experience and fixed bugs - but kept the fun ones!
+- 2.17.4 - We improved the player experience and fixed bugs - but kept the fun ones!
+- 2.17.2 - NEW HALLOWEEN UPDATE! Play the Halloween level from GoatZ for free during the time-limited Halloween event! Unlock the Midnight Goast by collecting the hidden treasures!
+- 2.17.1 - We improved the player experience and fixed bugs - but kept the fun ones!
+- 2.17.0 - We improved the player experience and fixed bugs - but kept the fun ones!
+- 2.16.8 - We improved the player experience and fixed bugs - but kept the fun ones!
+- 2.16.7 - Prepare for the summer event: Find all the summer treasures hidden in Goat City Bay to unlock Splashy Goat!
+- 2.16.6 - We improved the player experience and fixed bugs - but kept the fun ones!
+- 2.16.5 - We improved the player experience and fixed bugs - but kept the fun ones!
+- 2.16.4 - We improved the player experience and fixed bugs - but kept the fun ones!
+- 2.16.3 - We improved the player experience and fixed bugs - but kept the fun ones!
+- 2.16.2 - We improved the player experience and fixed bugs - but kept the fun ones!
+- 2.16.0 - NEW VALENTINE’S UPDATE Play the Mass Affection level from Waste of Space for free during the time-limited Valentine’s event! Unlock Chad, the most elegant and romantic goat, who’s ready to be YOUR valentine!
+- 2.15.1 - “NEW WINTER UPDATE! Play the Winter level from MMO for free during this time-limited Winter event! Unlock Cool Goat by collecting all the hidden treasures!”
+- 2.15.0 - “NEW WINTER UPDATE! Play the Winter level from MMO for free during this time-limited Winter event! Unlock Cool Goat by collecting all the hidden treasures!”
+- 2.14.0 - NEW HALLOWEEN UPDATE! Play the Halloween level from GoatZ for free during the time-limited Halloween event! Unlock the Midnight Goast by collecting the hidden treasures!
+- 2.13.1 - Bug fixes and minor improvements
+- 2.13.0 - NEW UPDATE! NEW: Unlock the new Summer Special Goat! NEW: Added new optional control scheme!
+- 2.12.0 - NEW UPDATE! NEW: Improved the user experience for new players! NEW: Unlock a random goat by watching the Goat Simulator 3 trailer!
+- 2.11.1 - Minor improvements
+- 2.11.0 - NEW EASTER UPDATE! NEW Get the new Chocolate Goat! NEW Participate in the Easter Event and Collect Eggs in Goatville!
+- 2.10.0 - NEW UPDATE! NEW Get the Midnight Goat to take control of any prop in the game! LIMITED TIME ONLY Watch the ""Midnight Ghost Hunt"" release trailer and get the NEW Midnight Goat for FREE! NEW Collect Ghost Shards in the Midnight Ghost Hunt Event!
+- 2.9 - NEW UPDATE! NEW Challenges updated! NEW Valentine goat! NEW Score multiplier interface! Mass Affection level FREE for LIMITED time! Fixed bugs but kept the fun ones!
+- 2.7.1 - NEW UPDATE! GOAT SIMULATOR WITH A FRESH COAT OF PAINT! Updated Graphics! Updated User Interface! A ton of new features! NEW Find the ADVENTURE ZONES in-game! NEW Complete daily CHALLENGES! NEW Collect GIFTS every day! NEW Get rewards in the SCORE HUNT Event! Don’t forget the SCORE MULTIPLIER! NEW GOATBUCKS that you can spend! NEW GOATS can now be purchased individually! NEW MCGOAT added to the game! Collect TOKENS to unlock!
+- 2.7 - NEW UPDATE! GOAT SIMULATOR WITH A FRESH COAT OF PAINT! Updated Graphics! Updated User Interface! A ton of new features! NEW Find the ADVENTURE ZONES in-game! NEW Complete daily CHALLENGES! NEW Collect GIFTS every day! NEW Get rewards in the SCORE HUNT Event! Don’t forget the SCORE MULTIPLIER! NEW GOATBUCKS that you can spend! NEW GOATS can now be purchased individually! NEW MCGOAT added to the game! Collect TOKENS to unlock!
+- 2.0.10 - localization fixes
+- 2.0.9 - bug fixes
+- Game Launched
+
+### Goat Simulator +
+- 1.8.3 - We improved the player experience and fixed bugs - but kept the fun ones!
+- 1.8.2 - We improved the player experience and fixed bugs - but kept the fun ones!
+- 1.8.1 - Time to Play Together! Challenge friends and family to reach the highest possible score in our daily event challenges: A random goat and level will be revealed each day and provide a new opportunity to create fun experiences together. Embark on a collective score hunt to unlock the brand new Midas Goat: Each score you earn in the daily event challenges will be collected together with each other play in Goat Simulator+ and if you collaborate to reach the final target, the Midas Goat will be added and unlocked for all players.
+- 1.7.2 - NEW EASTER UPDATE! The Easter Bunny has come to Goatville! Easter eggs have been hidden all over the level and if you find them all in this limited-time event, you will unlock the mouth-watering Chocolate Goat.
+- 1.17.1 - Our scientists have been cooking a new technology UNRIVALLED by any goat simulation the world has EVER seen! We now present to you the ability to fight zombies, fly spaceships and cause chaos with your controller of choice! New in this version: * Added controller support
+- 1.7 - NEW VALENTINE’S DAY UPDATE Play the Mass Affection level from Waste of Space for free during the time-limited Valentine’s event! Unlock Chad, the most elegant and romantic goat, who’s ready to be YOUR valentine!
+- 1.6.0 - NEW WINTER UPDATE! Play the Winter level from MMO for free during this time-limited Winter event! Unlock Cool Goat by collecting all the hidden treasures!
+- 1.5.1 - NEW HALLOWEEN UPDATE! Play the Halloween level from GoatZ for free during the time-limited Halloween event! Unlock the Midnight Goast by collecting the hidden treasures!
+- 1.5.0 - NEW HALLOWEEN UPDATE! Play the Halloween level from GoatZ for free during the time-limited Halloween event! Unlock the Midnight Goast by collecting the hidden treasures!
+- 1.4 - Payday DLC added to the game! Payday is the most criminally realistic goat simulation yet! Starring 4 new main thugs - A flying flamingo, a wheelchairing dolphin, a spitting camel and a goat that’s just really handsome. Use PRANKNET © to find your new crew some smash & grab heists, then blast away your stolen cash on different things. Mostly masks. Okay only masks. Dodge the police by stealing and driving people’s cars, because it’s too expensive to buy your own. KEY FEATURES * FOUR AWESOME NEW MAIN GOATS, seriously these guys are like they’re from an Ai Pancake movie. * One can fly and control people’s brains, another can climb any surface with a wheelchair and a third can spit water that it stored in its back. Disgusting. * PRANKNET - a database filled with stupid “jobs” for your crew to do. But who cares. They pay well. * Buy masks to disguise your identity so that the police won’t catch you. Or just to look cool. * There are 14 new mutators to unlock. I’m not even kidding. So many. * Did I say that you can steal and drive cars?
+- 1.3 - Waste of Space DLC was added to the game!! This Valentine’s season, find love in the most unexpected of places with the newest free Goat Simulator+ mobile update ‘Waste of Space’. Pilgor the Goat is back and looking for love… in space! Fans can enjoy the Goat Simulator+ free mobile content expansion from this Valentine’s Day on Apple Arcade.
+- 1.2 - “NEW UPDATE! MMO has been added to Arcade! Coffee Stain Studios brings next-gen Goat MMO simulation to mobile devices. You no longer have to fantasize about being a simulated goat in a simulated MMO, your dreams have finally come true! Features * Five different classes: Warrior, Rouge, Magician, Hunter, and Microwave * Complete dozens of quests, level up a hundred times and play five different classes that’s a ton of content you do the math”
+- 1.1 - NEW UPDATE! GoatZ has been added to Arcade! This is GoatZ, this is your story. GoatZ is the latest official addition to the Goat Simulator universe, and is a fine contender for the dumbest thing to come from Coffee Stain Studios yet - GOATS AND ZOMBIES IN THE SAME GAME! Well if you’re not already yelling at your mom to buy the game for you right away, maybe this will impress you a bit more: * Mandatory crafting system - Craft anything in the world, as long as it’s one of the half dozen weapons in the game * Zombies, zombies are everywhere because this is a zombie game, remember? * A pretty big map with some stuff on it. * Fully fledged survival mode where you have to eat every five minutes to survive, just like your grandmother. * Turn humans into Zombies and loot some crates. Just like your grandmother. * Also a casual mode for people who don’t like feeding their goat every five minutes * Tons of new unlockable goats with special powers - shrink people’s heads, hang glide, wreak havoc, spit and be a goat. For real.
+- 1.0.2 - Bug fixes and minor improvements
+- 1.0.1 - Bug fixes and minor improvements
+- 1.0
+
+## Trivia
+- There is only one sound effect for licking.
+- The goat you unlock in a DLC cannot be used in other map (For example, you unlock Old Goat (Mutator) in MMO, it can't be used in Goat City Bay), this was added in free (a.k.a pocket) version of goat simulator
+- Under the Goat City Bay map you can find a secret pink Placeholder Cube.
+- If you hit Npc’s it has Names. Like Males names are Steve, Stephen, Ahmed, Chuck, Vin, Drick, Benedict, Luca, Luke, Lucas, Frifjof, Philip, Simple, Simon, Rafi, Peter, Paul, George, Sylvester, Notch, Nizam, David, Man, Drake, Kanye, Big Boss, Vince, Vincent H., Deva, William, Terry, Bennie, Chuck, Mr., Steve, Joel, Noel, Daniel, Simon, Stefan, Willie, Scotty, Zlatan, Kian, Angle, Santino, Santiago, Petir, Petr, Larry, Kevin, Armin, Spencer, Buzz, Anton, Benny, Lenny, Zachary, Abbas, Darius, Bennie, Kristoffer, Johnasses, Joshua, Gustav, Gustaf, Jonasses, Oliver, Ailosha, Robert, Lars, Tiny, Sebastian, Alan, Alen, Joakim, Keyser, and Mikael.
+- Woman Names Are. Lantia, Moa, Vanilla, Xoe, Eiln, Amethyst, Jemine, Aurora, Cat, Woman, Mrs, Miss, And Many More.*
+- Last Names. Smith, Anderson, Linderman, Lag, Xonju, Best, Page, Ermandkönich, Man, Woman, Falcon, Best, Abraxo, Lucas, Shepard, Leboita, Corona, Merryweather, O’Connor O’Leary, Neal, Nash, Ziege, Stiller, Disicardo, Hecks, Macintosh, Wolfe, Bear, Ravioli, Urban, Krueger, Bach, Koch, Söze, McDonald, Warlith, Fabio, Bones, Phelps, Lorielle, Jets, Richie, Doubles, Lee, Retro, Bosch, Birch, O’Neal, Conchord, Stillwater, Cherokee, Skip, Desmon, Greyson, Gnocchi, Linguini, Schnep, Setherus, Zetherus, Mapadaz, Guido, Aldrin, Frost, Kalo, Diesel, Hamberg, Fuch, Focker, The Situation, and Andromedon.
+- Krueger is a last name, That Came From Nightmare on Elm Street.”
+- Theres a 50% You Get A Celebrity Names like Vin Diesel, or Cat Woman.”
+- There’s 25% you get the Apollo Crew Names Like Buzz Aldrin, or Alan Shepard.”
+- Stillwater And Cherokee is a Last name from Goat Simulator Mobile that Came from Oklahoma.”
+- Theres a Good Chance you get a Good Name Like Joshua Greyson, Simon Smith, or Kevin Anderson.”
+- Focker, and Fuch is Almost a Swear Word.”
+- Light Blue Car is A Honda Civic.”
+- All the Names Can be Sweden, Mexican, Chinese, French, Italy, or American Names.”
+- Goat Simulator takes place in the Netherlands, but the license plate number is from New York.
+
+Retrieved from "https://goatsimulator.wiki.gg/wiki/Mobile_Version?oldid=17465"
+
+Categories:
+- Citation needed
+- Versions

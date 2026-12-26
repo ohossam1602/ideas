@@ -1,0 +1,7 @@
+import re,glob,os
+def norm(s): return re.sub(r'[^\w]+',' ',s.lower().replace('’',"'"),flags=re.U).strip()
+pages={os.path.basename(p):norm(open(p,encoding='utf-8',errors='replace').read()) for p in glob.glob('_work/pages/*.txt')}
+def where(q): 
+    n=norm(q); return [k.split('-com')[0][:28] for k,v in pages.items() if n in v]
+for q in ["more Coraline than Resident Evil","threatening and actually scary at first","horrifying voices","nightmare fuel","mostly thanks to the abundance of faceless mannequins","packed with lore and detail","a little bit tone-deaf","light on horror and heavy on themes","Two of the boss sections are fun; two of them are agonizing","uninspired and dull","robs you of all your tools during its finale","anticlimactic way to end","Sally's punishment is disproportionate to her crime","of the easiest 'fuse box' teasers of recent times","a game from 2011 in shinier clothes","nothing here you haven't seen before","linear and predictable","lame motion comics","lively and reckless","like a cat following a laser pointer","creepy noises off in the distance","masterfully","leaves a lot to be desired","intimate orchestral textures to suspenseful atonal cues","death costs little","You think you're invisible","Feeling depression syndromes","disquieting","hide and seek","wasn't holding my hand","a sick hide and seek game","silent hill","Young Adult Silent Hill"]:
+    print(f"{q[:55]!r}: {where(q)[:4]}")

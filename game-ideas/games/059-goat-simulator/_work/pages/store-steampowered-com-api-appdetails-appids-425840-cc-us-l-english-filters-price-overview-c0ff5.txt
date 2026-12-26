@@ -1,0 +1,49 @@
+ADDRESS: https://store.steampowered.com/api/appdetails?appids=425840&cc=us&l=english&filters=price_overview,basic
+READ ON: 2026-12-25
+
+{
+ "425840": {
+  "success": true,
+  "data": {
+   "type": "dlc",
+   "name": "Goat Simulator: PAYDAY",
+   "steam_appid": 425840,
+   "required_age": 0,
+   "is_free": false,
+   "controller_support": "full",
+   "detailed_description": "You've crashed into people's windows with a jetpack, you've hit level 101 in the Goat MMO Simulator, you've survived the zombie apocalypse. How do you even top that?<br><br>Introducing Goat Simulator: PAYDAY, the latest in goat simulation technology. Being a goat has never been this realistic. <br><br><ul class=\"bb_ul\"><li>Beat people up and take their money - use your goat crew to smash &amp; grab, then blast away all your money at Mahatma Gambling, the Indian casino - just like in that Al Cappuccino movie<br></li><li>PRANKNET - The static contract database lets goats pick and choose from available jobs by connecting with local contacts such as Vlad the Crimean, and you get to run his errands<br></li><li>Buy things - use your easy-earned cash to buy different things. Mostly masks. Okay only masks.<br></li><li>More masks - because obviously we haven’t been clear enough. You can even wear that mask with the American flag on it, whatever that character is called i don’t know, i just write the damn text<br></li><li>FOUR AWESOME GOATS, seriously these guys are like they’re from an Al Pancake movie<br></li><li>Be a camel, or even a dolphin in a wheelchair, there are no limits here (except the 4 playable goats)<br></li><li>Unlock new, even dumber stuff. Because this is friggin’ Goat Simulator.</li></ul>",
+   "about_the_game": "You've crashed into people's windows with a jetpack, you've hit level 101 in the Goat MMO Simulator, you've survived the zombie apocalypse. How do you even top that?<br><br>Introducing Goat Simulator: PAYDAY, the latest in goat simulation technology. Being a goat has never been this realistic. <br><br><ul class=\"bb_ul\"><li>Beat people up and take their money - use your goat crew to smash &amp; grab, then blast away all your money at Mahatma Gambling, the Indian casino - just like in that Al Cappuccino movie<br></li><li>PRANKNET - The static contract database lets goats pick and choose from available jobs by connecting with local contacts such as Vlad the Crimean, and you get to run his errands<br></li><li>Buy things - use your easy-earned cash to buy different things. Mostly masks. Okay only masks.<br></li><li>More masks - because obviously we haven’t been clear enough. You can even wear that mask with the American flag on it, whatever that character is called i don’t know, i just write the damn text<br></li><li>FOUR AWESOME GOATS, seriously these guys are like they’re from an Al Pancake movie<br></li><li>Be a camel, or even a dolphin in a wheelchair, there are no limits here (except the 4 playable goats)<br></li><li>Unlock new, even dumber stuff. Because this is friggin’ Goat Simulator.</li></ul>",
+   "short_description": "Introducing Goat Simulator: PAYDAY - the latest in goat simulation technology. Rob banks, buy masks, and become a friggin' camel, man.",
+   "fullgame": {
+    "appid": "265930",
+    "name": "Goat Simulator"
+   },
+   "supported_languages": "English<strong>*</strong>, French, Italian, German, Spanish - Spain, Arabic, Japanese, Korean, Polish, Portuguese - Brazil, Russian, Simplified Chinese, Traditional Chinese, Turkish<br><strong>*</strong>languages with full audio support",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/425840/header.jpg?t=1501884986",
+   "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/425840/capsule_231x87.jpg?t=1501884986",
+   "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/425840/capsule_184x69.jpg?t=1501884986",
+   "website": "http://goat-simulator.com/",
+   "pc_requirements": {
+    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li><strong>OS *:</strong> Windows XP (SP3), Windows Vista (SP2), Windows 7, Windows 8<br></li><li><strong>Processor:</strong> 2.0 GHz Dual Core Processor<br></li><li><strong>Memory:</strong> 2 GB RAM<br></li><li><strong>Graphics:</strong> Shader Model 3.0, 256 MB VRAM<br></li><li><strong>Storage:</strong> 2 GB available space<br></li><li><strong>Sound Card:</strong> DirectX 9.0c-compatible, 16-bit</li></ul>",
+    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li><strong>OS *:</strong> Windows 7 or 8<br></li><li><strong>Processor:</strong> QuadCore 2.0 GHz +<br></li><li><strong>Memory:</strong> 4 GB RAM<br></li><li><strong>Graphics:</strong> DirectX 9.0c-compatible, SM 3.0-compatible, 512MB VRAM+; NVIDIA GeForce 8800 GTS or better<br></li><li><strong>Storage:</strong> 4 GB available space<br></li><li><strong>Sound Card:</strong> DirectX 9.0c-compatible, 16-bit</li></ul>"
+   },
+   "mac_requirements": {
+    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li><strong>OS:</strong> OS X 10.7<br></li><li><strong>Processor:</strong> 1,4 GHz Intel i5, 2.0 GHz Dual Core<br></li><li><strong>Memory:</strong> 4 GB RAM<br></li><li><strong>Graphics:</strong> Intel HD Graphics 4000<br></li><li><strong>Storage:</strong> 2 GB available space</li></ul>",
+    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li><strong>OS:</strong> OS X 10.8<br></li><li><strong>Processor:</strong> 2 GHz Intel i5 Processor<br></li><li><strong>Memory:</strong> 4 GB RAM<br></li><li><strong>Graphics:</strong> Intel HD Graphics 5000<br></li><li><strong>Storage:</strong> 2 GB available space<br></li><li><strong>Additional Notes:</strong> 2013 models or better</li></ul>"
+   },
+   "linux_requirements": {
+    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li><strong>OS:</strong> Ubuntu 12.04 LTS<br></li><li><strong>Processor:</strong> 2.0 GHz Dual Core Processor<br></li><li><strong>Memory:</strong> 4 GB RAM<br></li><li><strong>Graphics:</strong> Shader Model 3.0, 256 MB VRAM<br></li><li><strong>Storage:</strong> 2 GB available space<br></li><li><strong>Additional Notes:</strong> We recommend using proprietary NVIDIA/AMD drivers</li></ul>",
+    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li><strong>OS:</strong> Ubuntu 12.04 LTS<br></li><li><strong>Processor:</strong> 2.0 GHz Quad Core Processor<br></li><li><strong>Memory:</strong> 4 GB RAM<br></li><li><strong>Graphics:</strong> Shader Model 3.0, 512 MB VRAM<br></li><li><strong>Storage:</strong> 2 GB available space<br></li><li><strong>Additional Notes:</strong> We recommend using proprietary NVIDIA/AMD drivers</li></ul>"
+   },
+   "legal_notice": "Goat Simulator PAYDAY game code, audio materials, and visual materials © Coffee Stain Publishing AB.",
+   "price_overview": {
+    "currency": "USD",
+    "initial": 499,
+    "final": 99,
+    "discount_percent": 80,
+    "initial_formatted": "$4.99",
+    "final_formatted": "$0.99"
+   }
+  }
+ }
+}

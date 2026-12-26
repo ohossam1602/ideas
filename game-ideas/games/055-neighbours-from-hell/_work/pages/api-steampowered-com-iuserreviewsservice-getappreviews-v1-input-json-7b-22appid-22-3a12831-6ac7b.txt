@@ -1,0 +1,45 @@
+ADDRESS: https://api.steampowered.com/IUserReviewsService/GetAppReviews/v1/?input_json=%7B%22appid%22%3A1283190%2C%22filter%22%3A0%2C%22languages%22%3A%5B%22all%22%5D%2C%22day_range%22%3A0%2C%22review_type%22%3A0%2C%22purchase_type%22%3A1%2C%22num_per_page%22%3A1%2C%22cursor%22%3A%22%2A%22%7D
+READ ON: 2026-12-25
+
+{
+ "response": {
+  "query_summary": {
+   "num_reviews": 1,
+   "review_score": 9,
+   "review_score_desc": "Overwhelmingly Positive",
+   "total_positive": 5254,
+   "total_negative": 266,
+   "total_reviews": 5520
+  },
+  "reviews": [
+   {
+    "recommendationid": "81414298",
+    "author": {
+     "steamid": "76561198025445358",
+     "num_reviews": 34,
+     "playtime_forever": 21028,
+     "playtime_last_two_weeks": 0,
+     "playtime_at_review": 11961,
+     "last_played": 1680390339
+    },
+    "language": "english",
+    "review": "[b] If you have neighbors? And do you feel? that they are children of Hell ... then maybe it's time to return them to Hell ?! [/b]\n\nThis game is full of scary humor and fun from the first minutes to the end!\nThere are no difficult puzzles or big plot! These are just 2 parts of your favorite game in one HD edition that will bring you smiles and positive emotions in difficult times around you!\n\n[b] In the first part: [/b]\nWe are neighbors with a Terrible Person! He chomps at the table and picks his nose! He's always rude and noisy! He is so terrible that he is ready to take the lollipop from the child and eat it in complete selfish loneliness!\nBut in reality he is not so lonely ... he has a Mother who is scary as death, and maybe that's why he is afraid of her so much;) and, of course, there is us! To bring him the moments of Hell on Earth!\n\n[b] The second part of: [/b]\nIf your Neighbor thinks he can run away from us on a cruise ship and hide on the island, then there is a big surprise for him!\nWe'll be like a cherry on his big cake! But this time he found himself a worthy match ... this is a Woman - a Snake! She is ready to endure him for the sake of money and hates us! And this is not his Mom! This is his Girlfriend! But we will try to relax with him on this island and enjoy each of our tricks that we will do to bring him a Hell Vacation !!\n\n[b] The graphics and music [/b] in this game are at a good level, since the developers have reworked everything that was in the old versions, and at the same time they did not break anything from what we loved so much in the past! Maybe because they also have neighbors? =)\n\n[b] The atmosphere [/b] of fun and humor will haunt you until the end of this game and will not let you get bored! A light plot will be as pleasant as the waves of the ocean or sea that caress you in good times!\n\n[b] If everything is bad in your life, and you think that this is the end ... then open this game and get laughter in the Hell that is around you! [/b]\n\n10/10 smiles on your face and your neighbor's fits of rage!",
+    "timestamp_created": 1606849578,
+    "timestamp_updated": 1606849756,
+    "voted_up": true,
+    "votes_up": 94,
+    "votes_funny": 1,
+    "weighted_vote_score": 0.8834879994392395,
+    "comment_count": 0,
+    "steam_purchase": false,
+    "received_for_free": false,
+    "written_during_early_access": false,
+    "primarily_steam_deck": false,
+    "refunded": false
+   }
+  ],
+  "cursor": "AoMFQFSVIqAAAAAFP+xFiKAAAAB6icm2Ag==",
+  "day_range_used": 0,
+  "total_matching": 5520
+ }
+}

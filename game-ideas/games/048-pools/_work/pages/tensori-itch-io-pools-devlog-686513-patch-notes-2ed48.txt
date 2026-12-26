@@ -1,0 +1,77 @@
+ADDRESS: https://tensori.itch.io/pools/devlog/686513/patch-notes
+READ ON: 2026-12-25
+
+# Patch notes - POOLS by tensori
+
+- Follow tensoriFollowFollowing tensoriFollowing
+- Add To CollectionCollection
+- Comments
+- Devlog
+- Related gamesRelated
+
+# POOLS
+
+# Patch notes
+
+POOLS » Devlog
+
+2024-02-22 by tensori (@Tensori_ltd)
+Share this post:
+Share on BlueskyShare on TwitterShare on Facebook
+- Fixed a bug where player can get stuck in the bottom of the large hole
+- Added air vents around the level
+- Exit signs are spawned after a while to help navigate if lost
+- Unusable ladders get visually broken now
+- Duck in labyrinth is now a floating object, previously stationary
+- Added "back" button to in-game settings menu
+- Added colliders to prevent player from going out of bounds
+
+## Files
+
+PoolsDemo2024-02-22.zip 189 MB
+
+Feb 22, 2024
+
+## Get POOLS
+
+Buy Now$9.79 USD or more
+
+### POOLS
+
+Experimental exploration game. Game is about walking around, looking around and listening to the sounds.
+
+Add Game To Collection
+| Status | Released
+| Author | tensori
+| Genre | Adventure
+| Tags | Atmospheric, Creepy, First-Person, Liminal space, Mystery, Psychological Horror, Spooky, Surreal, Walking simulator, weird
+| Accessibility | Textless
+
+### More posts
+- Chapter 0 is Here – A Free New Level
+Apr 22, 2025
+- Update notes (14th Nov 2024) - Fixes and tweaks
+Nov 18, 2024
+- Update notes (23rd Oct 2024) - Going underwater
+Oct 25, 2024
+- Patch notes
+Jun 16, 2024
+- Mac and Linux versions available!
+May 22, 2024
+- Update notes
+May 21, 2024
+- Patch notes
+May 02, 2024
+- POOLS is now available to purchase!
+Apr 28, 2024
+- Patch notes
+Feb 16, 2024
+
+See all posts
+
+## Leave a comment
+
+Log in with itch.io to leave a comment.
+
+itch.io·View all by tensori·Report
+POOLS › Blog

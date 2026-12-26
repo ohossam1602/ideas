@@ -1,0 +1,288 @@
+ADDRESS: https://www.pcgamingwiki.com/wiki/Among_the_Sleep
+READ ON: 2026-12-25
+
+# Among the Sleep - Enhanced Edition
+
+- Page
+- Discussion
+- Read
+- View source
+- View history
+
+# Among the Sleep
+
+From PCGamingWiki, the wiki about fixing PC games
+
+Among the Sleep - Enhanced Edition
+
+| Developers
+| | Krillbite Studio
+| Engines
+| | Unity 5[Note 1]
+| Release dates
+| Windows | May 29, 2014
+| macOS (OS X) | May 29, 2014
+| Linux | May 29, 2014
+| Reception
+| Metacritic | 66
+| OpenCritic | 66
+| IGDB | 66
+| Taxonomy
+| Monetization | One-time game purchase
+| Microtransactions | None
+| Modes | Singleplayer
+| Pacing | Real-time
+| Perspectives | First-person
+| Controls | Direct control
+| Genres | Adventure
+| Art styles | Stylized
+| Themes | Horror
+
+| ## Contents; 1 Availability; 1.1 Demo; 2 Monetization; 2.1 Microtransactions; 2.2 DLC and expansion packs; 3 Game data; 3.1 Configuration file location; 3.2 Save game data location; 3.3 Save game cloud syncing; 4 Video; 4.1 Field of view (FOV); 5 Input; 6 Audio; 6.1 Localizations; 7 VR support; 8 Other information; 8.1 API; 9 System requirements; 10 Notes; 11 References
+
+General information
+
+Developer Discord server
+
+GOG.com Community Discussions
+
+GOG.com Support Page
+
+Steam Community Discussions
+
+## Availability
+| Source | DRM | Notes | Keys | OS
+| Epic Games Store | | Enhanced Edition. Can only be played offline via launching EGS, otherwise it requires an online connection to link to EGS once to enable offline access temporarily. | |
+| GamersGate | | Enhanced Edition. | |
+| | | Enhanced Edition. | |
+| GOG.com | | Enhanced Edition. | |
+| Green Man Gaming | | Enhanced Edition. | |
+| Humble Store | | Enhanced Edition. | |
+| itch.io | | | |
+| Steam | | Enhanced Edition. Won't trigger steam if steam_xxx.dll files deleted. | |
+
+### Demo
+
+A demo is available on Steam.
+
+## Monetization
+| Type | Notes
+| One-time game purchase | The game requires an upfront purchase to access.
+
+### Microtransactions
+| Type | Notes
+| No microtransactions | The game does not contain microtransactions.
+
+### DLC and expansion packs
+| Name | Notes |
+| Prologue | The Prologue is a free update that is automatically included in Among the Sleep on Steam. |
+
+## Game data
+
+### Configuration file location
+| System | Location
+| Windows | %USERPROFILE%\AppData\LocalLow\Krillbite Studio\Among The Sleep\
+| macOS (OS X) |
+| Linux | $XDG_CONFIG_HOME/unity3d/Krillbite Studio/Among The Sleep/prefs
+
+This game follows the XDG Base Directory Specification on Linux.
+
+Most settings are stored in the save file.
+
+### Save game data location
+| System | Location
+| Windows | %USERPROFILE%\AppData\LocalLow\Krillbite Studio\Among The Sleep\
+| macOS (OS X) |
+| Linux | $XDG_CONFIG_HOME/unity3d/Krillbite Studio/Among The Sleep/*/profile.json
+
+### Save game cloud syncing
+| System | Native | Notes
+| Epic Games Launcher | |
+| GOG Galaxy | |
+| Steam Cloud | | Does not sync between Windows, Mac and Linux.
+
+## Video
+
+Video settings.
+
+General settings.
+| Graphics feature | State | WSGF | Notes
+| Widescreen resolution | | |
+| Multi-monitor | | |
+| Ultra-widescreen | | |
+| 4K Ultra HD | | |
+| Field of view (FOV) | | Scales from 60° to 90°. For higher see Field of view (FOV).
+| Windowed | | Can also toggle with Alt+↵ Enter.
+| Borderless fullscreen windowed | | Borderless is default. To enable exclusive, see Unity/Exclusive fullscreen mode.
+| Anisotropic filtering (AF) | | See the glossary page for potential workarounds.
+| Anti-aliasing (AA) | | FXAA on/off toggle.
+| Vertical sync (Vsync) | |
+| 60 FPS and 120+ FPS | |
+| High dynamic range display (HDR) | | See the glossary page for potential alternatives.
+| Color blind mode | | See the glossary page for potential alternatives.
+
+The game engine may allow for manual configuration of the game via its variables. See the Unity page for more details.
+
+### Field of view (FOV)
+| Set FOV in console
+| Go to the in-game control options.; Disable the Use Joystick option.; Scroll to the bottom and bind a key to Console.; With the console open, type in fov X where X is the desired FOV value.
+
+## Input
+
+Controls settings.
+| Keyboard and mouse | State | Notes
+| Remapping | |
+| Mouse sensitivity | |
+| Mouse acceleration | | Look Smoothing option is available, but acceleration is always off.
+| Mouse input in menus | |
+| Keyboard and mouse prompts | |
+| Mouse Y-axis inversion | |
+| Controller | |
+| Controller support | | Enabled through the Use Joystick toggle.
+| Full controller support | | Controller operates menus even when Use Joystick is disabled, that option only switches character control between Controller and Keyboard/Mouse.
+| Controller remapping | |
+| Controller sensitivity | |
+| Controller Y-axis inversion | |
+| Controller types | |
+| XInput-compatible controllers | |
+| Xbox button prompts | |
+| Impulse Trigger support | |
+| DirectInput-compatible controllers | |
+| Directinput button prompts | |
+| PlayStation controllers | |
+| PlayStation button prompts | |
+| Motion sensors support | |
+| Light bar support | |
+| Adaptive trigger support | |
+| DualSense haptic feedback support | |
+| Connection modes |
+| Nintendo controllers | |
+| Nintendo button prompts | |
+| Face button layout support | |
+| Motion sensors support | |
+| Connection modes |
+| Tracked motion controllers | |
+| Button/gesture prompts | |
+| Other controller(s) | |
+| Peripheral devices support | |
+| Additional button prompts | |
+| Additional information | |
+| Controller hotplugging | |
+| Input prompt override | |
+| Haptic feedback | |
+| Simultaneous controller+KB/M | |
+
+## Audio
+
+Audio settings.
+| Audio feature | State | Notes
+| Separate volume controls | | Effects, Ambient, Music
+| Surround sound | | Up to 7.1 with distortion issues.
+| Subtitles | |
+| Closed captions | |
+| Mute on focus lost | |
+| Royalty free audio | |
+
+### Localizations
+| Language | UI | Audio | Sub | Notes
+| English | | | |
+| Arabic | | | |
+| Simplified Chinese | | | |
+| Traditional Chinese | | | |
+| Czech | | | |
+| Dutch | | | |
+| French | | | |
+| German | | | |
+| Hungarian | | | |
+| Italian | | | |
+| Japanese | | | |
+| Kazakh | | | | Unofficial localization by SemantiKa Team. VoiceOver by KAZDOG.
+| Korean | | | | Fan translation.
+| Norwegian | | | |
+| Polish | | | | Added in 2.0.0 update.
+| Russian | | | | UI and subtitles are included. Audio requires fan voice-over by «R.G. MVO»
+| Slovak | | | | Fan - 1
+| Spanish | | | |
+| Turkish | | | |
+| Brazilian Portuguese | | | |
+| Ukrainian | | | |
+
+## VR support
+| 3D modes | State | Notes
+| Nvidia 3D Vision | | Use Helix Mod: Among The Sleep.
+| Headsets | |
+| SteamVR | |
+| Oculus VR (LibOVR) | | DK1 support, no DK2 or CV1 support LibOVRWrapper might work for this game.
+| Windows Mixed Reality | |
+| OSVR | |
+| Devices | |
+| Tracked motion controllers | |
+| Traditional controller | | See Input for details.
+| Keyboard/Mouse | |
+| Tobii Eye Tracking | | Use Tobii Game Hub Supports head tracking.
+
+## Other information
+
+### API
+| Technical specs | Supported | Notes
+| Direct3D | 11 |
+| OpenGL | | OS X and Linux only.
+| Executable | 32-bit | 64-bit | Notes
+| Windows | | | 32-bit executables may need the LAA flag applied to work properly on modern machines.
+| macOS (OS X) | | |
+| Linux | | | Steam always runs 32-bit executable, though both are present.
+
+## System requirements
+| Windows | macOS (OS X) | Linux
+| Windows
+| | Minimum | Recommended
+| Operating system (OS) | XP SP2 | 7
+| Processor (CPU) | 2.4 GHz Dual Core | 2.5 GHz Quad Core
+| System memory (RAM) | 2 GB | 4 GB
+| Storage drive (HDD/SSD) | 2 GB |
+| Video card (GPU) | ATI Radeon X1600 Nvidia GeForce 6800 512 MB of VRAM DirectX 9.0 compatible | ATI Radeon HD 3560 Nvidia GeForce 8800 1 GB of VRAM DirectX 9.0c compatible
+| macOS (OS X)
+| | Minimum
+| Operating system (OS) | 10.6 Snow Leopard
+| Processor (CPU) |
+| System memory (RAM) |
+| Storage drive (HDD/SSD) |
+
+A 64-bit operating system is required.
+| Linux
+| | Minimum
+| Operating system (OS) | glibc 2.11
+| Processor (CPU) |
+| System memory (RAM) |
+| Storage drive (HDD/SSD) |
+
+## Notes
+- ↑ Unity engine build: 5.6.6f2
+
+## References
+- ↑ Among the Sleep Patch 2.0.0 is out! - Steam Community :: Group Announcements :: Among the Sleep - last accessed on May 2023
+- ↑ Verified by User:Mastan on 2021-07-16
+- ↑ PC Gaming Surround Sound Round-up - last accessed on May 2023
+- ↑ Surround sound and resolution problems - last accessed on 2019-07-28
+- ↑ Strange Sound - Sometimes it sounds like the Audio comes out of a toilett .. - last accessed on 2019-07-28
+- ↑ WE LEARNED A LOT ABOUT VR, SO HERE IS WHY WE ARE RETHINKING AMONG THE SLEEP - last accessed on May 2023
+- ↑ Verified by User:Rose on 2019-07-28
+
+RivaTuner showed DX11 in the latest version.
+
+Categories:
+- Windows
+- OS X
+- Linux
+- One-time game purchase
+- No microtransactions
+- Singleplayer
+- Real-time
+- First-person
+- Direct control
+- Adventure
+- Stylized
+- Horror
+- Games
+- Pages needing references
+- VR games

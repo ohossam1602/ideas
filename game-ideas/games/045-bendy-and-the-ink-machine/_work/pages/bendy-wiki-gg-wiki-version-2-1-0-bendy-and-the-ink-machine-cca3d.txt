@@ -1,0 +1,146 @@
+ADDRESS: https://bendy.wiki.gg/wiki/Version_2.1.0_(Bendy_and_the_Ink_Machine)
+READ ON: 2026-12-25
+
+# Version 2.1.0 (Bendy and the Ink Machine) - The Bendy Wiki
+
+From Bendy Wiki
+
+Jump to navigation Jump to search
+
+## Version 1.0.2
+
+## Information
+
+### ID
+
+TBA
+
+### Game
+- Bendy and the Ink Machine
+
+### Update type
+
+Major update
+
+### Release date
+
+August 30, 2026
+
+## Navigation
+
+### Previous update
+
+Version 1.5.1.2
+
+### Next update
+
+N/A
+
+Version 2.1.0 is an update patch released for Bendy and the Ink Machine on all platforms on 2026, bringing out a handful of quality-of-life improvements and bug fixes.
+
+## Contents
+- 1 Update log
+- 1.1 Documented changes
+- 1.1.1 Main changes
+- 1.1.2 Localization/text
+- 1.1.3 Audio/art
+- 1.1.4 Gameplay
+- 1.1.5 Menu/UI
+- 1.2 Undocumented changes
+- 2 Navigation
+
+## Update log
+
+### Documented changes
+
+#### Main changes
+- Achievements added to mobile ports, matching the achievement sets for console ports.
+- Archives updated, adding the Projectionist (model, description, and concept art) and descriptions for the Alice Angel, Allison Angel, and Tom. (All ports)
+- All chapters except Archives unlocked regardless of progress. (All ports but mobile)
+- Resolved issue with black screen in the Archives on Steam. (Steam only)
+- Steam Deck verified. (Steam only)
+- Steam Cloud enabled. (Steam only)
+- Unity Upgrade to version 2022.3.62f2. (All ports)
+
+#### Localization/text
+- Traditional Chinese added and localization for all languages reviewed and updated. (All ports)
+- fonts standardized to remove font changes mid-word (temporary measure while fonts are updated/new fonts sourced). (All ports)
+- Resolved issue where some text did not update localization immediately when language was changed in Settings. (All ports)
+- Updated credits for PHS and copyright dates.
+- Resolved issue where language setting was not visible if the language was set to Spanish or Russian by system settings. (Nintendo Switch only)
+
+#### Audio/art
+- Various fixes for collision and item positions. (All ports)
+- Various fixes for objects being visibly culled. (PlayStation 5 and Xbox Series X/S only)
+- Various fixes for static items that were not meant to be static. (All ports but mobile)
+- Lost Ones are back in the walls in Chapter 5. (Mobile ports only)
+- Ink shader quality improved. (PlayStation 5 only)
+- Impact decals now display. (All console ports)
+- Ink splats no longer display brokenly while dynamic resolution is active in performance mode. (PlayStation 5 and Xbox Series X/S only)
+- Volumetric lighting coming through the exit in Chapter 1 no longer shines through the wall. (PlayStation 5 and Xbox Series X/S only)
+- Glass in the recording studio location no longer flickers. (PlayStation 5 and Xbox Series X/S only)
+- Adjusted distance of view fog in the giant Ink Machine room. (PC only)
+- Ending video quality improved. (PlayStation 5 and Xbox Series X/S only)
+- Improved light bake on benches and window vents in Administration. (Nintendo Switch only)
+- Markings on ink tube puzzles now display correctly at all quality levels. (All ports but Nintendo Switch and mobile)
+- Black screens at the end of chapters remain active until the chapter completely ends. (PlayStation 5 and Xbox Series X/S only)
+- Added sounds to the break room door in Chapter 1. (All ports)
+- Audio of spilling ink does not loop indefinitely when hitting barrels with the plunger. (All ports)
+- Swollen Searcher audio no longer triggers multiple times when collecting extra-thick ink. (All ports)
+
+#### Gameplay
+- Resolved various softlocks and crashes caused by saving, dying, or becoming stuck while in unintended locations. (All ports)
+- Holding the attack button now continuously performs an attack with all weapons. (All ports)
+- Weapon ranges increased for syringe and plunger. (All ports)
+- A connected Xbox controller can be used in gameplay for all chapters. (Mobile ports only)
+- Seeing Tool can be used while walking. (Mobile ports only)
+- Improved stability of Seeing Tool, particularly when interrupted by cutscenes. (All ports)
+- Camera sensitivity increased to better match other platforms. (Nintendo Switch only)
+- Minigame camera sensitivity now matches player setting. (All ports)
+- Screen no longer flashes when camera control is returned to the player after a scripted transition, e.g. after completing minigames. (All ports)
+- The Ink Demon spawns more frequently in Chapter 3. (All ports)
+- Prevented the Ink Demon from catching player while actively entering the Little Miracle Station. (All ports)
+- Valve for the Archives door in Chapter 4 can be picked up immediately. (All ports)
+- Secret empty Bacon Soup cans in Chapter 4 have been fixed. (Mobile ports only)
+- Gent Pipe no longer becomes unbreakable when fighting Brute Boris. (PC only)
+- The Projectionist does not appear on Level 11 after being killed on Level 14. (All ports)
+- Prevented the Piper from dying before he jumps out from the poster in Chapter 3. (PC only)
+- No longer possible to break the first ink blobs too quickly when the giant Bendy hand appears in Chapter 5 and prevent it from being able to attack. (All ports)
+- The giant Bendy hand no longer clips through the tunnel wall. (All ports)
+- Sammy Lawrence can no longer push the player out of the map in Chapter 5. (All ports)
+- The Butcher Gang no longer gets stuck as easily inside rooms in Administration. (All ports)
+- Made it easier to collect valve cores from panels. (PlayStation 5 and Xbox Series X/S only)
+- Made it harder to escape the gondola and elevator. (All ports)
+- Pool balls in Chapter 2 and items with physics dropped by Ink Makers behave more realistically. (Nintendo Switch only)
+- Resolved a save error that could occur when triggering Chapter 2's horror vision or disembarking the gondola in Chapter 4. (PlayStation 5 only)
+
+#### Menu/UI
+- Seasonal content last all of October and can be toggled in Options. (PC only)
+- UI scaling adjustments for Steam Deck. (Steam only)
+- Save icon now appears again when doing manual saves. (PC only)
+- Brightness setting now applies fully when first changed. (PC only)
+- Menu navigation stability improved with controller. (PC only)
+- Interact button is not visible while unusable in Sammy's scenes. (Mobile ports only)
+- Moved pause button to be easier to use on devices with rounded corners. (Mobile ports)
+- Objective UI improvements: No objective is displayed while in the Archives, UI updates when finding Wally's keys, and tips are not displayed anywhere when disabled in Options. (All ports but mobile)
+- Resolved issue where controller prompts were always displayed in tutorials with a controller connected but inactive. (PC only)
+- Resolved issue where excess resolution options were displayed in Options. (PC only)
+- Resolved issue where options menu may be unusable with invalid registry keys. (PC only)
+
+### Undocumented changes
+- The S3 Vault sign is re-added in Chapter 2.
+- The Lost One and Bertrum Piedmont's descriptions are added in The Archives.
+- The Ink Demon's name on his Archive description was renamed from "Ink Bendy" to his current name.
+
+## Navigation
+| Update patches for Bendy and the Ink Machine
+
+| Version 1.0.0 (Remastered Edition 1) • Version 1.0.1 • Version 1.0.2 • Version 1.3.0 (Remastered Edition 2) • Version 1.3.1 • Version 1.3.2 (Hello Bendy) • Version 1.3.3 • Version 1.3.1.3 • Version 1.4.0.0 (Remastered Edition 3) • Version 1.4.0.1 • Version 1.4.0.2 • Version 1.4.0.3 • Version 1.4.0.4 • Version 1.4.1.0 • Version 1.5.0.0 (Full release) • Version 1.5.1.0 (Ink Demon's Eve) • Version 1.5.1.1 • Version 1.5.1.2 • Version 2.1.0
+
+| Category • List of update patches • List of pre-updated builds
+
+Retrieved from "https://bendy.wiki.gg/wiki/Version_2.1.0_(Bendy_and_the_Ink_Machine)?oldid=28635"
+
+Categories:
+- Update patches
+- Update patches for Bendy and the Ink Machine

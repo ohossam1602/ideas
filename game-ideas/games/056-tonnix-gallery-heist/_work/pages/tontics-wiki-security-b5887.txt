@@ -1,0 +1,103 @@
+ADDRESS: https://tontics.wiki/security/
+READ ON: 2026-12-25
+
+# What a wrong arrest does
+
+# What a wrong arrest does
+
+Security carries a suspect to the cell. One wrong arrest panics the gallery.
+
+Jump to a stepCarryWrong grabCellChargeRadioWin
+
+Advertisement
+
+Shoulder
+
+How a suspect is moved
+
+3
+
+Wrong arrests before the firing
+
+Ghost
+
+What a dropout becomes
+
+Radio
+
+Guard channel besides voice
+
+## From the grab to the cell
+
+### Haul the suspect to the cell
+
+A correct arrest is a carry, not a tag. You throw the suspect over your shoulder and walk them to the cell. First Patrol is the first time you throw a thief into that cell. Later marks on the security list count more arrests in one round, a clean patrol, and a longer hunt. The carry itself is the move that starts all of them.
+
+Pick the person who has been at a frame, at the desk, or on the way to the van. A visitor who is only looking at a statue is the wrong weight on your shoulder. The walk to the cell is public, so other players see who you chose. If you chose well, the thief is out of the swap. If you chose badly, the gallery reacts.
+
+### What a wrong arrest does
+
+Grabbing an innocent visitor panics the gallery. That panic is the cost of the mistake, not a small warning. False Alarm is the first wrong arrest and the chaos that follows it. You do not get a quiet undo. The visitors move, the thieves get a louder room to hide in, and the rest of the guard team has to work in that noise.
+
+Three wrong arrests get the guard fired. The achievement for that firing is Unemployed Security. Count your mistakes in the round, because the third one removes you from the job even if the other guards are still working. A single bad grab is recoverable only in the sense that you are still employed. It is not recoverable in the sense that the room stays calm.
+
+### The cell and the ghost
+
+A player who reaches the cell is not deleted from the round. They crack mini games to try to get out. The Trap Closed is the security mark for the arrest that sticks. On the thief side, a cell can still be opened by a teammate, including a rescue that frees every teammate in the cell at once. Treat a delivered suspect as contained, not as finished, until the round actually ends.
+
+If a player drops from the match, they return as a ghost. A ghost can watch and can keep talking. They are not a new guard and they are not a new thief with hands. Talk from a ghost is still voice in the room. Do not expect a dropped teammate to pick up a suspect for you.
+
+### When a thief charges you
+
+While you are carrying someone, a thief can shoulder-charge you and set that teammate down. Dirty Harry is the thief achievement for that rescue. The charge is the reason a long walk across an open room is riskier than a short walk with another guard nearby. If you feel the hit, the suspect is loose again and your trip did not count.
+
+You cannot treat the charge as a reason to grab faster and ask later. A faster grab of the wrong person is still the panic. Call the carry on the radio if another guard can walk with you. Two guards on one suspect make the charge a worse trade for the thieves than one guard alone in a stairwell.
+
+### Radio, voice, and what you can hear
+
+Guards have a radio in addition to proximity voice. Proximity voice means a thief standing next to you can hear what you say, and you can hear them. The radio is the guard channel. The microphone is on when you enter the room. V is the default toggle, and any player can mute. Say the frame and the direction on the radio, not a speech the thief beside you can use.
+
+A thief who runs, jumps, or acts strange alerts every guard. That alert is your cue to look up, not a cue to grab the nearest body. The person sprinting may be the carrier, or the sprint may be a distraction while the roll is on someone who is walking. Check the hands. A rolled canvas is the object. A person with empty hands may still be the one who just taped a frame, but the roll is the thing that has to reach the van.
+
+### How security wins the round
+
+Security wins by catching the thieves. Museum Safe is the first win on the security side. You can also win a round in which no painting was stolen and no keycard was lifted. Facility Secured is that result. Stopping the swap early is a win even when you never filled the cell, as long as the canvas never left and the keycard stayed in a pocket.
+
+The host still sets the guard count, the painting count, the clock, and the likeness. More paintings give the thieves more frames to split across. More guards give you more shoulders and more radio calls. A long clock gives a careful thief time to walk. Use the time to watch the desk and the van door instead of clearing the same empty room twice.
+
+## Arrest outcomes
+| Grab | What you did | What the gallery does
+| Right person | Shoulder-carry a thief to the cell | That thief is out of the swap until a rescue
+| Wrong person | Shoulder-carry a visitor | The gallery panics
+| Third mistake | Three wrong arrests in the round | That guard is fired
+| Charge hit | A thief knocks you during the carry | The suspect is put down
+| Quiet round | No painting leaves and no keycard is lifted | Security can win without a full cell
+| Dropout | A player leaves the match | They return as a ghost who can watch and talk
+
+A gallery room from the security side of the Steam media set.
+
+A second gallery room from the security side of the Steam media set.
+
+Security clip from the Steam store media. Press play to load the file.
+
+## Frequently asked questions
+
+What does one wrong arrest do?
+
+It panics the gallery. Visitors react, and the room gets harder to read. False Alarm is the name of the first mistake. You are still on the job after one, but the calm round is gone. The third wrong arrest fires you.
+
+Can a thief get out of the cell?
+
+Yes. The player in the cell works mini games, and a teammate can break the carry with a charge before you arrive. A stuck arrest is The Trap Closed. Plan on the walk being interrupted if you cross a room alone with a suspect on your shoulder.
+
+Do I have to catch someone to win?
+
+Catching the thieves wins the round. A round where no painting is stolen and no keycard is lifted can also be a security win. Watching the frames until the clock ends is a real result, not a failed patrol, when nothing left the wall and nothing left a pocket.
+
+## Sources
+- Steam store page for Tontics: Gallery Heist
+
+## Keep going
+- How to paint the fake
+- Photographer and the other 42
+- Tontics: Gallery Heist

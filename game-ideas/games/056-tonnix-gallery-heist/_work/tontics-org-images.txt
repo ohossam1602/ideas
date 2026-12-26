@@ -1,0 +1,163 @@
+== /
+     ?  og:image  ->  https://tontics.org/og-image.jpg
+   572  Tontics: Gallery Heist logo from the Steam store capsule  ->  https://tontics.org/brand/logo.webp
+  1536  Illustration: two gallery visitors run off with a framed portrait and a rolled canvas while a security guard chases them  ->  https://tontics.org/art/hero.webp
+   640  Illustration of a thief in a beanie hugging a rolled-up canvas  ->  https://tontics.org/art/thief.webp
+   640  Illustration of a mustached security guard in a yellow hi-vis vest  ->  https://tontics.org/art/security.webp
+   640  Illustration of a forger with round glasses holding a brush and palette  ->  https://tontics.org/art/forgery.webp
+   640  Illustration of a player whispering into a headset microphone  ->  https://tontics.org/art/voice.webp
+  1600  First-person view cutting a painting out of its frame with a yellow utility knife.  ->  https://tontics.org/shots/knife.webp
+   540  Video poster: Tontics: Gallery Heist is OUT TODAY — How to steal a painting in 5 steps  ->  https://tontics.org/video/FSv3QScA3FI.webp
+   480  The bright atrium with a purple statue, a staircase and visitors walking between galleries.  ->  https://tontics.org/shots/atrium-480.webp
+   480  A thief strolls through the green gallery among visitors, with a timer of 44:45 at the top.  ->  https://tontics.org/shots/hall-480.webp
+   480  A thief passes the reception desk while a guard walks the white gallery.  ->  https://tontics.org/shots/reception-480.webp
+   480  A scribbly first attempt at a forgery on the painting screen, Likeness 43%.  ->  https://tontics.org/shots/paintScribble-480.webp
+   480  A long white gallery packed with visitors; any one of them could be a thief.  ->  https://tontics.org/shots/crowd-480.webp
+   480  Two guards in yellow security vests stand in the green gallery; the HUD reads "Arrests left: 3".  ->  https://tontics.org/shots/guardHall-480.webp
+   480  Painting a copy of a girl in a red scarf; the Likeness bar at the top reads 43%.  ->  https://tontics.org/shots/paint43-480.webp
+   480  Looking down on the holding cells; a prompt reads "Locked — access card needed".  ->  https://tontics.org/shots/cellTop-480.webp
+   480  Camera viewfinder framing a portrait; prompts read "Left Click: Shoot, Wheel: Frame, Walk: Lower".  ->  https://tontics.org/shots/camera-480.webp
+   480  The end-of-round "Winners" screen showing two celebrating security guards.  ->  https://tontics.org/shots/winners-480.webp
+   480  A thief examines a framed portrait while the inventory bar shows camera, knife and tape.  ->  https://tontics.org/shots/examine-480.webp
+   480  Two guards in a blue office; on-screen prompts read "[E] Drop" and "[F] Hold: Throw".  ->  https://tontics.org/shots/guardsCarry-480.webp
+   480  A blueprint pop-up reads "Painting 3 — Forgery hung" while visitors walk past a wall of portraits.  ->  https://tontics.org/shots/forgeryHung-480.webp
+[22 pictures; fetch good ones with: gm add NNN https://tontics.org/ ADDRESS ...]
+== /guides/how-to-play/
+     ?  og:image  ->  https://tontics.org/og-image.jpg
+   572  Tontics: Gallery Heist logo from the Steam store capsule  ->  https://tontics.org/brand/logo.webp
+  1600  A thief strolls through the green gallery among visitors, with a timer of 44:45 at the top.  ->  https://tontics.org/shots/hall.webp
+   540  Video poster: Tontics: Gallery Heist is OUT TODAY — How to steal a painting in 5 steps  ->  https://tontics.org/video/FSv3QScA3FI.webp
+  1600  Inside a dark holding cell, a caught thief peers out through the bars.  ->  https://tontics.org/shots/cell.webp
+[5 pictures; fetch good ones with: gm add NNN https://tontics.org/guides/how-to-play/ ADDRESS ...]
+== /guides/thief/
+     ?  og:image  ->  https://tontics.org/og-image.jpg
+   572  Tontics: Gallery Heist logo from the Steam store capsule  ->  https://tontics.org/brand/logo.webp
+  1600  A long white gallery packed with visitors; any one of them could be a thief.  ->  https://tontics.org/shots/crowd.webp
+   540  Video poster: Where will she hide?  ->  https://tontics.org/video/HB7at_A8Y20.webp
+  1600  A thief examines a portrait; the HUD shows sticky-note digits 7, 3 and 9 on the right.  ->  https://tontics.org/shots/examine.webp
+[5 pictures; fetch good ones with: gm add NNN https://tontics.org/guides/thief/ ADDRESS ...]
+== /guides/security/
+     ?  og:image  ->  https://tontics.org/og-image.jpg
+   572  Tontics: Gallery Heist logo from the Steam store capsule  ->  https://tontics.org/brand/logo.webp
+  1600  Two guards in yellow security vests stand in the green gallery; the HUD reads "Arrests left: 3".  ->  https://tontics.org/shots/guardHall.webp
+   540  Video poster: Meet Rocco: three arrests, zero room for mistakes  ->  https://tontics.org/video/nacOr9jBoYw.webp
+  1600  Guards in the security office; prompts read "[E] Drop" and "[F] Hold: Throw".  ->  https://tontics.org/shots/guardsCarry.webp
+[5 pictures; fetch good ones with: gm add NNN https://tontics.org/guides/security/ ADDRESS ...]
+== /guides/forgery/
+     ?  og:image  ->  https://tontics.org/og-image.jpg
+   572  Tontics: Gallery Heist logo from the Steam store capsule  ->  https://tontics.org/brand/logo.webp
+  1600  Painting a copy of a girl in a red scarf; the Likeness bar at the top reads 43%.  ->  https://tontics.org/shots/paint43.webp
+  1600  Painting a hooded figure; Likeness reads 61% and the Finish button is green.  ->  https://tontics.org/shots/paint61.webp
+  1600  The yellow utility knife traces a green outline around a portrait inside its frame.  ->  https://tontics.org/shots/knife.webp
+[5 pictures; fetch good ones with: gm add NNN https://tontics.org/guides/forgery/ ADDRESS ...]
+== /guides/jailbreak-ghost-mode/
+     ?  og:image  ->  https://tontics.org/og-image.jpg
+   572  Tontics: Gallery Heist logo from the Steam store capsule  ->  https://tontics.org/brand/logo.webp
+  1600  Looking down on the holding cells; a prompt reads "Locked — access card needed".  ->  https://tontics.org/shots/cellTop.webp
+  1600  Two guards in the security wing next to the cells, with Drop and Throw prompts on screen.  ->  https://tontics.org/shots/guardsCarry.webp
+  1600  A slide puzzle screen: "Click the pieces to slide them and complete the picture", with a portrait scrambled into tiles.  ->  https://tontics.org/shots/slidePuzzle.webp
+   540  Video poster: Why is he a ghost?  ->  https://tontics.org/video/zU4VD2qxVgI.webp
+[6 pictures; fetch good ones with: gm add NNN https://tontics.org/guides/jailbreak-ghost-mode/ ADDRESS ...]
+== /guides/controls/
+     ?  og:image  ->  https://tontics.org/og-image.jpg
+   572  Tontics: Gallery Heist logo from the Steam store capsule  ->  https://tontics.org/brand/logo.webp
+  1600  Camera viewfinder framing a portrait; prompts read "Left Click: Shoot, Wheel: Frame, Walk: Lower".  ->  https://tontics.org/shots/camera.webp
+  1600  The HUD: team portraits top left, timer 24:32 top centre, sticky-note digits top right, prompts "[E] Examine the paintin  ->  https://tontics.org/shots/examine.webp
+[4 pictures; fetch good ones with: gm add NNN https://tontics.org/guides/controls/ ADDRESS ...]
+== /guides/multiplayer/
+     ?  og:image  ->  https://tontics.org/og-image.jpg
+   572  Tontics: Gallery Heist logo from the Steam store capsule  ->  https://tontics.org/brand/logo.webp
+  1600  The end-of-round "Winners" screen showing two celebrating security guards.  ->  https://tontics.org/shots/winners.webp
+  1600  A full lobby in action: players hidden among dozens of visitors in a long gallery.  ->  https://tontics.org/shots/crowd.webp
+[4 pictures; fetch good ones with: gm add NNN https://tontics.org/guides/multiplayer/ ADDRESS ...]
+== /guides/voice-chat/
+     ?  og:image  ->  https://tontics.org/og-image.jpg
+   572  Tontics: Gallery Heist logo from the Steam store capsule  ->  https://tontics.org/brand/logo.webp
+  1600  The busy atrium: thieves and guards mingle within earshot of each other.  ->  https://tontics.org/shots/atrium.webp
+  1600  A thief walks past the reception desk while a guard approaches from across the room.  ->  https://tontics.org/shots/reception.webp
+[4 pictures; fetch good ones with: gm add NNN https://tontics.org/guides/voice-chat/ ADDRESS ...]
+== /guides/system-requirements/
+     ?  og:image  ->  https://tontics.org/og-image.jpg
+   572  Tontics: Gallery Heist logo from the Steam store capsule  ->  https://tontics.org/brand/logo.webp
+  1600  The atrium with a purple sculpture, a glass staircase and dozens of visitors — the busiest scene for your GPU.  ->  https://tontics.org/shots/atrium.webp
+  1600  A rough scribbled forgery at 43% Likeness on the painting screen.  ->  https://tontics.org/shots/paintScribble.webp
+[4 pictures; fetch good ones with: gm add NNN https://tontics.org/guides/system-requirements/ ADDRESS ...]
+== /tools-items/
+     ?  og:image  ->  https://tontics.org/og-image.jpg
+   572  Tontics: Gallery Heist logo from the Steam store capsule  ->  https://tontics.org/brand/logo.webp
+  1600  A thief's item bar shows a canvas roll, tape, camera, paint tubes, a utility knife and a brass key.  ->  https://tontics.org/shots/examine.webp
+[3 pictures; fetch good ones with: gm add NNN https://tontics.org/tools-items/ ADDRESS ...]
+== /achievements/
+     ?  og:image  ->  https://tontics.org/og-image.jpg
+   572  Tontics: Gallery Heist logo from the Steam store capsule  ->  https://tontics.org/brand/logo.webp
+  1600  The "Winners" screen after a round, with two security guards celebrating.  ->  https://tontics.org/shots/winners.webp
+  1600  A "Painting 3 — Forgery hung" pop-up, the moment The Great Swap unlocks.  ->  https://tontics.org/shots/forgeryHung.webp
+[4 pictures; fetch good ones with: gm add NNN https://tontics.org/achievements/ ADDRESS ...]
+== /updates/
+     ?  og:image  ->  https://tontics.org/og-image.jpg
+   572  Tontics: Gallery Heist logo from the Steam store capsule  ->  https://tontics.org/brand/logo.webp
+  1600  The gallery reception area, where every round begins.  ->  https://tontics.org/shots/reception.webp
+  1600  A busy gallery round — public lobbies make full 8-player rooms easier to fill.  ->  https://tontics.org/shots/crowd.webp
+[4 pictures; fetch good ones with: gm add NNN https://tontics.org/updates/ ADDRESS ...]
+== /review/
+     ?  og:image  ->  https://tontics.org/og-image.jpg
+   572  Tontics: Gallery Heist logo from the Steam store capsule  ->  https://tontics.org/brand/logo.webp
+  1600  Two security guards patrol the green gallery among thieves disguised as visitors.  ->  https://tontics.org/shots/guardHall.webp
+  1600  A messy 43% forgery — the painting minigame is where many funny moments happen.  ->  https://tontics.org/shots/paintScribble.webp
+[4 pictures; fetch good ones with: gm add NNN https://tontics.org/review/ ADDRESS ...]
+== /alternatives/
+     ?  og:image  ->  https://tontics.org/og-image.jpg
+   572  Tontics: Gallery Heist logo from the Steam store capsule  ->  https://tontics.org/brand/logo.webp
+  1600  A crowd of look-alike visitors in Tontics — the hide-in-a-crowd idea other heist games share.  ->  https://tontics.org/shots/crowd.webp
+  1600  The Tontics painting minigame: copying a family portrait, Likeness 35%.  ->  https://tontics.org/shots/paint35.webp
+[4 pictures; fetch good ones with: gm add NNN https://tontics.org/alternatives/ ADDRESS ...]
+== /faq/
+     ?  og:image  ->  https://tontics.org/og-image.jpg
+   572  Tontics: Gallery Heist logo from the Steam store capsule  ->  https://tontics.org/brand/logo.webp
+  1600  The green main hall of the gallery, with a marble statue and gold-framed portraits.  ->  https://tontics.org/shots/hall.webp
+   540  Video poster: Meet Rocco: three arrests, zero room for mistakes  ->  https://tontics.org/video/nacOr9jBoYw.webp
+[4 pictures; fetch good ones with: gm add NNN https://tontics.org/faq/ ADDRESS ...]
+== /community/
+     ?  og:image  ->  https://tontics.org/og-image.jpg
+   572  Tontics: Gallery Heist logo from the Steam store capsule  ->  https://tontics.org/brand/logo.webp
+  1600  The "Winners" screen with Statistics, Main Menu and New Round buttons.  ->  https://tontics.org/shots/winners.webp
+   540  Video poster: Where will she hide?  ->  https://tontics.org/video/HB7at_A8Y20.webp
+  1600  The atrium scene often seen in streams, with the purple statue and staircase.  ->  https://tontics.org/shots/atrium.webp
+[5 pictures; fetch good ones with: gm add NNN https://tontics.org/community/ ADDRESS ...]
+== /download/
+     ?  og:image  ->  https://tontics.org/og-image.jpg
+   572  Tontics: Gallery Heist logo from the Steam store capsule  ->  https://tontics.org/brand/logo.webp
+  1600  The bright atrium with a purple statue, a staircase and visitors walking between galleries.  ->  https://tontics.org/shots/atrium.webp
+  1600  A crowd of chubby AI visitors and players shuffling through a white gallery.  ->  https://tontics.org/shots/crowd.webp
+[4 pictures; fetch good ones with: gm add NNN https://tontics.org/download/ ADDRESS ...]
+== /platforms/
+     ?  og:image  ->  https://tontics.org/og-image.jpg
+   572  Tontics: Gallery Heist logo from the Steam store capsule  ->  https://tontics.org/brand/logo.webp
+  1600  A thief passes the reception desk while a guard walks the white gallery.  ->  https://tontics.org/shots/reception.webp
+  1600  Two security guards in yellow vests patrol the green gallery; the HUD reads "Arrests left: 3".  ->  https://tontics.org/shots/guardHall.webp
+[4 pictures; fetch good ones with: gm add NNN https://tontics.org/platforms/ ADDRESS ...]
+== /platforms/mobile/
+     ?  og:image  ->  https://tontics.org/og-image.jpg
+   572  Tontics: Gallery Heist logo from the Steam store capsule  ->  https://tontics.org/brand/logo.webp
+  1600  A thief examines a framed portrait while the inventory bar shows camera, knife and tape.  ->  https://tontics.org/shots/examine.webp
+  1600  The forgery painting screen: colour blobs on the left, the canvas on the right, Likeness at 61%.  ->  https://tontics.org/shots/paint61.webp
+[4 pictures; fetch good ones with: gm add NNN https://tontics.org/platforms/mobile/ ADDRESS ...]
+== /platforms/console/
+     ?  og:image  ->  https://tontics.org/og-image.jpg
+   572  Tontics: Gallery Heist logo from the Steam store capsule  ->  https://tontics.org/brand/logo.webp
+  1600  Two guards in a blue office; on-screen prompts read "[E] Drop" and "[F] Hold: Throw".  ->  https://tontics.org/shots/guardsCarry.webp
+  1600  Camera viewfinder framing a portrait; prompts read Left Click: Shoot, Wheel: Frame, Walk: Lower.  ->  https://tontics.org/shots/camera.webp
+[4 pictures; fetch good ones with: gm add NNN https://tontics.org/platforms/console/ ADDRESS ...]
+== /guides/
+     ?  og:image  ->  https://tontics.org/og-image.jpg
+   572  Tontics: Gallery Heist logo from the Steam store capsule  ->  https://tontics.org/brand/logo.webp
+  1600  A scribbly first attempt at a forgery on the painting screen, Likeness 43%.  ->  https://tontics.org/shots/paintScribble.webp
+  1600  Top-down view of the holding cells; a prompt reads "Locked — access card needed".  ->  https://tontics.org/shots/cellTop.webp
+   540  Video poster: Hide as an NPC or Hunt as Security?  ->  https://tontics.org/video/_e_yRYKFx7M.webp
+[5 pictures; fetch good ones with: gm add NNN https://tontics.org/guides/ ADDRESS ...]
+== /about/
+     ?  og:image  ->  https://tontics.org/og-image.jpg
+   572  Tontics: Gallery Heist logo from the Steam store capsule  ->  https://tontics.org/brand/logo.webp
+  1600  The green main hall of the gallery in Tontics: Gallery Heist.  ->  https://tontics.org/shots/hall.webp
+  1600  The atrium of the gallery with its purple statue.  ->  https://tontics.org/shots/atrium.webp
+[4 pictures; fetch good ones with: gm add NNN https://tontics.org/about/ ADDRESS ...]

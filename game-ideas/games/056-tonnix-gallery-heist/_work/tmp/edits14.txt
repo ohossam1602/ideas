@@ -1,0 +1,6 @@
+@@images/index.md
+<<<
+| 019-menu-display-settings.jpg | interface | Main menu with logo, cream strip, glossy blue buttons; behind it a visitor scratches his chin and a woman lifts a man |
+===
+| 019-menu-display-settings.jpg | interface | The display page of the menu with logo, cream strip and glossy blue buttons; behind it a visitor scratches his chin and a woman lifts a man |
+>>>

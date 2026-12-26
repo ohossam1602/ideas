@@ -1,0 +1,59 @@
+ADDRESS: https://www.gamepressure.com/thief-simulator/system-requirements/zdba64
+READ ON: 2026-12-25
+
+# Thief Simulator: System Requirements - gamepressure.com
+
+# Thief Simulator: System Requirements
+
+Guides
+
+Last update: 03 December 2018
+
+Download Guide
+
+
+Table of Contents
+
+
+
+
+Download Guide
+
+Thief Simulator runs on the Unity engine, so it can boast an eye-pleasing graphical design and quite detailed textures. It does not require a high-end computer to run smoothly. In order to enjoy smooth gameplay in 60 frames per second and settings at the highest level, a middle class PC will be enough. However, it is worthwhile to install the game on an SSD - the game requires only a few GB of space and this will significantly shorten the time of loadings between zones.
+
+### Our hardware
+
+This guide was prepared on the PC version of the game and on a PC with the following configuration:
+- Operating system: Windows 10 (64bit)
+- Processor: Intel Core i5-3470 (3.2 GHz)
+- RAM: 16GB
+- GPU: GeForce GTX 970 (4GB)
+- HDD/SDD: game installed on SSD
+
+Note: Most of the time, the game was running smoothly at 1080p resolution, with the highest graphics settings. Some frame drops were very sporadic (it is rather related to errors in the game).
+
+
+
+Thief Simulator: Controls game
+
+Thief Simulator: Achievements game
+
+
+
+### Thief Simulator
+
+November 9, 2018
+
+Rate It!
+- Overview
+- Guide
+- Thief Simulator Guide
+- Thief Simulator: Game guide
+- Thief Simulator: Appendix
+- Thief Simulator: Controls game
+- Thief Simulator: System Requirements
+- Thief Simulator: Achievements game
+
+You are not permitted to copy any image, text or info from this page. This site is not associated with and/or endorsed by the developers and the publishers. All logos and images are copyrighted by their respective owners.
+
+Copyright © 2000 - 2026 Webedia Polska SA for gamepressure.com, unofficial game guides, walkthroughs, secrets, game tips, maps & strategies for top games.

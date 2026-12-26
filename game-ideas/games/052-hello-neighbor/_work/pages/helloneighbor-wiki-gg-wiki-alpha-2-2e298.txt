@@ -1,0 +1,211 @@
+ADDRESS: https://helloneighbor.wiki.gg/wiki/Alpha_2
+READ ON: 2026-12-25
+
+# Hello Neighbor Alpha 2 - Hello Neighbor Wiki
+
+From Hello Neighbor Wiki
+
+(Redirected from Alpha 2)
+
+Jump to navigation Jump to search
+| | You've found the Lost and Found bin! The content on this page is cut or otherwise unused from it's intended product/media DO NOT TREAT IT AS CANON!
+
+## Hello Neighbor Alpha 2
+
+## Version Facts
+
+### Release Date
+
+November 22, 2016
+
+### Features
+- Two accessible floors
+- Basement accessible and explorable (partially)
+- Final chase music
+- Ladder
+- Electromagnet
+- Wrench
+- Hiding in wardrobes now works when The Neighbor is in attack mode
+- Player can stun The Neighbor using objects
+- Usable developer command console
+- Eternal day
+
+### Build Number
+
+5
+
+Release Chronology
+| Previous | Next
+| Hello Neighbor Early Alpha 2 |
+
+Hello Neighbor Alpha 2 is an alpha version of Hello Neighbor.
+
+## Contents
+- 1 Plot
+- 2 Gameplay
+- 3 Ending
+- 4 Trivia
+- 5 Gallery
+- 5.1 Nicky Roth's House
+- 5.2 The Neighbor's House
+- 5.3 Basement
+- 5.4 Other
+
+## Plot
+
+Nicky Roth is in his car driving to a new neighborhood. He parks in front of a derelict-looking blue house. Nicky opens the boarded-up front door, moves his belongings inside, and then takes a nap on a covered up couch. Nicky experiences distorted visions of the Neighbor taking over the house, and barricading and locking multiple doors. Nicky wakes up outside his actual house on a blue couch, startled after hearing a scream. After seeing the Neighbor struggle with what is most likely a hostage, Nicky quickly runs over to the house. Keeping a low profile, Nicky views the Neighbor shut and lock the basement door. Intrigued, Nicky enters the Neighbor's house.
+
+## Gameplay
+
+You open the front door, a hat stand falls, and the Neighbor will hear it. You hide in a wardrobe to prevent him from seeing you. After he goes back into the living room, hide in the wardrobe which is down the hallway by the false wall. The Neighbor will start in Idle Mode and this seems to be the easiest as he doesn't go in Hunt Mode that much. However, once the Neighbor is in Attack Mode, it is very hard to get away from him as he is extremely fast in this version. You can explore the Neighbor's house but the only way for the game to start getting interesting is by getting the red key The Neighbor has on him. There are multiple ways you can do it. Tactic 1: This one is very cheap as you can just steal it off him while he is just in front of you. Tactic 2: This one is less cheap as you can take it off him while he is looking away. Tactic 3: The Neighbor loves milk, so you can get sleeping pills in the bathroom cabinet and put it in the milk bottle. After he drinks the poisoned milk, he will soon fall asleep. Tactic 4: Don't get the red key. Instead, turn the generator in the backyard on, go to the "Open" switch, hurry up the stairs after activating it and grab the electromagnet. Bring the electromagnet to the backyard to the window in the tool room and use it to get the lockpick. Tactic 5: If you break into the Neighbor's kitchen, and search the cabinets, you will eventually find a lockpick. You may use this lockpick to unlock the red door. After doing one of these, you can open the red lock. You find a crowbar and (if you haven't used the electromagnet route) a lockpick. The lockpick is used to open the shed located in the backyard (If you did the electromagnet route, you can use the lockpick that you would usually find doing the cabinet route on the shed, and the other way around). You can pick up the toy rifle and use it to stun the Neighbor or to break windows as a distraction. The wrench is used to open the locked ladder. Tactic 1: Do the stairway opening puzzle again and remove the boards on the children room door and grab the keycard and get to the basement. Tactic 2: Climb up the ladder and fall into a hole in the roof. Pick up the keycard. Break out of the room to get The Neighbor distracted. If there is enough time, unlock the basement door with the crowbar and the keycard. Enter the basement for the ending.
+
+## Ending
+
+The player enters the basement with intense carnival like music. The shadow of what most likely a child, can be seen for a split second down the stairs. After running down the stairs, the player will enter a room. The room is littered with candles surrounding a mannequin, a baby crib, a mattress/bed that someone was most likely sleeps in, a teddy bear and a few toy bricks. The walls are covered with children's drawings. If the player attempts to go through the slightly open door, the game will end with a black screen displaying the text "HELLONEIGHBORGAME.COM.”
+
+## Trivia
+- Alpha 2 was the first to demonstrate the new, cartoonish art style, which remained as the final look in the full game.
+- The map is much more developed and includes a graveyard and a small lake. Versions of the player’s house from Alpha 1 can also be seen around the map as background props.
+- If the player moves a television, The Neighbor will put it back in its proper place.
+- If The Neighbor is disturbed while he's drinking milk, he will continue to hold the bottle until he either catches the player, or the player runs away.
+- Pressing 0 activates a scripted task sequence for The Neighbor which might've been used during the creation of the Alpha 1.5 walkthrough video.
+- An unused pause menu can be discovered by pressing the M key while in-game. It's a left-over from Alpha 1, but the menu will appear in Russian and is mostly functionless.
+- The command console was deliberately left in by the developers and can be activated by pressing the tilde key ( ~ ). (`)
+- By using the console, the player can go to a test map called Neighbor_3.
+- As well as this you can get access to the Alpha 1's start menu, which remained in the game. However, the Alpha 1 main level did not stay in and is nowhere to be found.
+- The basement in Alpha 2 is the same one used in Alpha 1.5. Unfortunately, the rest of the basement past the ending door cannot be seen unless using the ghost command to phase through the door. The rest of the basement can be explored by walking. It's unknown exactly why the whole basement was not used in Alpha 2. However, it's most likely because the basement chase with the Neighbor in Alpha 1.5 was a scripted sequence that was easy to cheese.
+- The Alpha 1.5 section of the basement past the door that ends the game is quite broken, with many things no longer working.
+- Many objects such as the keys can be picked up, yet no longer unlock the locks the doors have, making doors impossible to get past without the use of the debug console.
+- Many decoration objects such as wardrobes are now clipping into the walls and floors due to their model's pivot's getting changed in between Alpha 2 and Alpha 1.5.
+- The generators in the basement can no longer be turned on, making it impossible to get through the gates without using commands.
+- The shadow of the "child" in the basement is cast by another version of The Neighbor.
+- This copy of The Neighbor teleports under the basement after it passes by.
+- The house featured in this build was later remastered and updated for Act 1 in the final game. (likely using as reference, the old version of the house known as Ladder + house in the hello neighbor modkit resources)
+- This is the last build where objects can fling you if you uncrouch while standing on top of them.
+- A beeping sound can occasionally be heard during gameplay, from an unknown source, no matter where the player is.
+- It has been theorized to be the player's watch, since there is a watch on Nicky's model.
+- This beeping sound is the same heard from the keycard terminal when The Neighbor locks the basement door at the start.
+- This is the first build of the game that has The Neighbor set traps and cameras in real-time, instead of only after the player gets caught, or in Pre-Alpha and Alpha 1's case, resetting via sleeping.
+- Inside of the walls of The Neighbor's home, some unused objects from Alpha 1.5 can be found.
+- By jumping out of the window on the second floor in the room with the crow, the player can get onto the roof and completely skip needing to get the crowbar to get the board off the children's room door.
+- This is an oversight.
+- This is likely why when the Alpha 2 house was remastered for Act 1 in the final game, the roof was made much taller.
+- Underneath the map, many unused objects and cutscene exclusive objects can be found.
+- If The Neighbor enters hunt or attack mode after drinking milk that has been spiked with the sleeping pills, the pills will have no effect, and he will not go to sleep.
+- Fr0sty was the first to decompile Alpha 2 and get it into a fully working Unreal Engine Project which was fully editable including source code.
+- The Basement Chase from Alpha 1.5 still exists in the files, this can be triggered using commands and keybinds.
+
+## Gallery
+
+### Nicky Roth's House
+
+Exterior
+
+Entrance hall
+
+Bathroom
+
+Empty room
+
+Main room
+
+Staircase to the second floor
+
+### The Neighbor's House
+
+Exterior front
+
+Front porch
+
+Exterior left side
+
+Exterior right side
+
+Backyard
+
+Backyard shed
+
+Entrance hall
+
+Living room
+
+Basement door
+
+Basement door (open)
+
+Kitchen
+
+Bathroom
+
+Bedroom
+
+Lost and found box
+
+Tool room
+
+Stairs to the second floor blocked by a false wall
+
+Second floor (attic)
+
+Ditto
+
+Children room
+
+### Basement
+
+Stairs descend downwards into the basement
+
+First room in the basement
+
+Mattress/bed and teddy
+
+Door that ends the game
+
+Ending screen
+
+### Other
+
+Main menu
+
+Tutorial house
+
+Unused pause menu
+
+Graveyard
+
+Lake
+
+Version of player house from Alpha 1
+
+View or edit this template
+
+Builds of Hello Neighbor
+
+Alpha
+
+Hello Neighbor Early Pre-Alpha • Hello Neighbor Pre-Alpha • Hello Neighbor Alpha 1 • Hello Neighbor Alpha 1.5 • Hello Neighbor Early Alpha 2 • Hello Neighbor Alpha 2 • Hello Neighbor Alpha 3 • Hello Neighbor Alpha 3.5 • Hello Neighbor Alpha 4
+
+Beta
+
+Hello Neighbor Beta 1 • Hello Neighbor Beta 2 • Hello Neighbor Beta 3
+
+Full Release
+
+Hello Neighbor Xbox Disc Build • Hello Neighbor Pre-release Build
+
+Other / Misc
+
+DevGamm (Hello Neighbor) • Trailer Test • Hello Neighbor Early Prototype • Hello Neighbor Prototype • Hello Bendy
+
+Retrieved from "https://helloneighbor.wiki.gg/wiki/Hello_Neighbor_Alpha_2?oldid=57891"
+
+Categories:
+- Alpha 2
+- Hello Neighbor
+- Versions
+- Gameplay
+- Games
+- Cut content
+
+Hidden category:
+- Pages with navboxes

@@ -1,0 +1,30 @@
+ADDRESS: https://goatsimulator.wiki.gg/wiki/Controls
+READ ON: 2026-12-25
+
+# Controls - Official Goat Simulator Wiki
+
+From Goat Simulator Wiki
+
+Jump to navigation Jump to search
+| Action | PC | Xbox | Playstation | Notes
+| Movement | W, A, S, D | | | Controls movement
+| Sprint | Left Shift | None, automatic | None, automatic | Will increase the goat's movement speed, will automatically activate after some time on console.
+| Jump | Space | | File:PS4 X.png | Causes the goat to jump
+| Special | R | | | Triggers the goat's special
+| Zoom | | | File:PS4 Dpad Up.png | Changes location of the camera
+| Headbutt | | | | Will knock nearby objects away
+| Kick | S + | backwards + | backwards + | Will knock objects behind the goat away
+| Lick | E | | | Will cause the goat to lick targeted object, press again to release target object
+| Baa | 1 | | | Will cause the goat to baa, in GoatZ it will cause the goat to infect nearby NPCs
+| Ragdoll | Q | | | Will cause the goat to fall over
+| Slow Motion | F | | File:PS4 Dpad Left.png | Slows down time
+| Rotate camera/Flip | | | | Will allow the camera to rotate while the goat won't turn towards that direction. Holding in a certain direction midair will cause the goat to do a flip
+| Mutator Menu | M | | File:PS4 Dpad Down.png | Will allow players to change mutators in-game. This is neither available on the Xbox 360 , PS3 version, nor the Steam version.
+
+Retrieved from "https://goatsimulator.wiki.gg/wiki/Controls?oldid=13900"
+
+Category:
+- Goat Simulator
+
+Hidden category:
+- Pages with broken file links

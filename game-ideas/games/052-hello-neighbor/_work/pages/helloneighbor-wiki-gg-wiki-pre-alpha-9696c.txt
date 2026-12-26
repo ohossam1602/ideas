@@ -1,0 +1,272 @@
+ADDRESS: https://helloneighbor.wiki.gg/wiki/Pre-Alpha
+READ ON: 2026-12-25
+
+# Hello Neighbor Pre-Alpha - Hello Neighbor Wiki
+
+From Hello Neighbor Wiki
+
+(Redirected from Pre-Alpha)
+
+Jump to navigation Jump to search
+| | You've found the Lost and Found bin! The content on this page is cut or otherwise unused from it's intended product/media DO NOT TREAT IT AS CANON!
+
+## Pre-Alpha
+- Steam
+- Steam Demo
+
+## Version Facts
+
+### Release Date
+
+September 29th, 2016
+
+### Engine
+
+Unreal Engine 4.08
+
+### Features
+- First puzzle elements
+- One accessible floor
+- Hiding works in wardrobes but not under beds
+- Ultraviolet lamp
+- Combination lock
+- Hammer is a key object
+- Giant Neighbor Nightmare
+- Old art style
+
+### Build Number
+
+2
+
+Release Chronology
+| Previous | Next
+| Hello Neighbor Early Pre-Alpha |
+
+Hello Neighbor Pre-Alpha is the first alpha version of Hello Neighbor.
+
+## Contents
+- 1 Plot
+- 2 Gameplay
+- 2.1 Stages
+- 2.1.1 Stage Zero
+- 2.1.2 Stage One
+- 2.1.3 Stage Two
+- 2.1.4 Stage Three
+- 3 Walkthrough
+- 4 Trivia
+- 5 Related Videos
+- 6 Music
+- 6.1 Music that was used in the AI Rundown video:
+- 6.1.1 Tandee — The Dream
+- 6.1.2 Tandee — The Beginning (Album Version)
+- 7 Gallery
+- 7.1 The Player's House
+- 7.2 The Neighbor's House
+- 7.3 Other
+- 7.4 Early Screenshots
+- 7.5 GIFs
+- 7.6 Promo
+
+## Plot
+
+The player is awake in their house after dark. Across the street they can see a strange orange glow coming from the house across the street's open basement door. Intrigued, the player walks over to the mysterious house. Upon attempting to enter the basement, The Neighbor appears behind the player and catches them.
+
+## Gameplay
+
+The main goal is to get into the basement, which is open from the very beginning.
+
+If you approach the half-open door of the basement in The Neighbor's house, The Neighbor will appear from behind and catch the player. After that, the game itself begins.
+
+All the rooms of his house become accessible, and the door to the basement is boarded up, locked with a copper lock, and a combination lock. The Neighbor himself watches TV, occasionally goes into other rooms, and is distracted only by noise. After each capture, doors will be locked with chairs, cameras and beartraps will begin appearing (commonly in places the player goes to frequently), and windows will be boarded up.
+
+If the player either sees the nightmare with the Giant Neighbor or gets the lock off the basement door, The Neighbor's house will change, and The Neighbor will no longer sit in one place.
+
+After the player gets the board off the basement door the house will change again, and The Neighbor's behavior will change once more.
+
+After this point the house will stay in the current state, as the alpha is unfinished.
+
+There are 4 Neighbor modes in the game:
+- Offline — The Neighbor sets traps around his house.
+- Idle — The Neighbor's everyday life.
+- Hunt — The Neighbor is searching for the player throughout his house.
+- Attack — The Neighbor pursues you until he catches you, loses sight of you for long enough, or you reset in your bed.
+
+For some reason, the Idle mode is fully activated only after getting the board off the basement door.
+
+### Stages
+
+This version of the game is divided into stages (there are 4 of them). The stages of the game are responsible for the placement of objects and the general behavior of The Neighbor.
+
+#### Stage Zero
+
+Starts immediately after the game starts. At this stage, all the rooms of The Neighbor's house will be closed, except for the main hall, where the door to the basement will be slightly open. To move on to the next stage of the game, you need to go to the basement and get caught by The Neighbor when he appears behind you.
+
+#### Stage One
+
+At this stage, The Neighbor will constantly watch TV in the main living room. The player must distract The Neighbor and make him go to another room to take the key on the nightstand. To move on to the next stage, you need to open the lock, or go through a nightmare with the Giant Neighbor.
+
+#### Stage Two
+
+At this stage, the player must find a hammer or a crowbar. The Neighbor at this stage spawns outside of his house, near the main living room window. He can use the box to break the window and enter the house, or he may use the front door to go inside. At home, The Neighbor no longer constantly watches TV, he moves around the house more often, visits the garage and often goes out into the yard to fix the wheel of the car. To move on to the next stage, you need to remove the board from the door to the basement.
+
+#### Stage Three
+
+This is the very last stage of the game, upon reaching which a green light comes on on the roof of The Neighbor's house. The Neighbor often moves along the long corridor near the back of his house and becomes overall more unpredictable. The Neighbor will no longer respond to the doorbell. At this stage, the player can enter the code for the basement combination lock (if this has not been done before) and open the door to the basement. After this, this stage continues indefinitely, since the ending in this version of the game did not yet exist, and the game is unfinished.
+
+## Walkthrough
+
+The player appears inside his house. To proceed to the first stage of the game, you need to go into the empty house of The Neighbor and approach the basement with an orange glow. As the player approaches the door to the basement, the Neighbor will suddenly appear and catch the player.
+
+Then the main game begins. The player needs to come up with a way to distract the neighbor from the main room, where he is watching TV. The Neighbor can be distracted in other rooms by a TV, an alarm clock or a radio. You don't have to worry about being stealthy, as The Neighbor is unable to hear your footsteps and most sounds in this alpha. When the Neighbor leaves the main living room, the player can take the copper key that opens the lock on the door to the basement on the stand behind the TV, or open the lock with a lockpick in the stand (it is worth noting that the lockpick opens the lock slower than the key).
+
+If The Neighbor catches you multiple times, the first stage of the game may change to the second. If the player does not have the key by this time, the key will disappear from the nightstand, and the lockpick will end up in The Neighbor's garage. If the necessary items are missing due to a bug or they clip into a place where you cannot reach them, the game should be restarted. Also, to open the door to the basement, the player will need to remove the board blocking the door. There are two ways to do this.
+- First Way: Remove the boards with a crowbar. To do this, go to the backyard and take the crowbar from the closet. In the second stage of the game, the crowbar will be moved to the garage of The Neighbor's house, where it will be attached to the wall, along with other tools and beartraps.
+- Second Way: Remove the boards with a hammer. You need to go to the boiler room , where the hammer is on the boiler. At the first stage of the game, the window in the boiler room is already broken by default, and at the second stage of the game, the window closes and the hammer moves to the garage, where it is hidden behind a pile of boxes.
+
+At the end, you need to find out the code for the combination lock. In the first stage, you must go to The Neighbor's bedroom to do this. There will be an ultraviolet lamp on the nightstand, which you need to pick up. If you have already moved on to the second stage, go to the bathroom instead. There will be an ultraviolet lamp in the sink. If you have already taken the lamp, then go to the long corridor, at the end of which there is a back entrance. Here, behind the tilted picture, there is a code written in invisible ink: 4785. To see the inscription on the wall, you need to illuminate the place with an ultraviolet lamp. The code always remains unchanged, so the basement can be opened even at the first stage of the game if the player knows the code in advance.
+
+Enter the code on the electronic lock, remove the board and the lock so that the door becomes available for opening. After that, you will be able to enter the basement. The game can be considered completed.
+
+## Trivia
+- Although it was released publicly in 2016, Pre-Alpha was created by Dynamic Pixels and was shown off during their Kickstarter campaign in October 2015.
+- Back in 2015, this build was only meant for internal playtesting and had no plans to be made publically available. It was only after their partnership with tinyBuild a year later that they decided to publish it.
+- This build is also known as the Hello Neighbor Demo.
+- Pre-Alpha's 10 minute gameplay was recorded in 2015 and first posted on the Dynamic Pixels YouTube channel. It was later reposted in 2016 on the tinyBuild channel for its release.
+- Some light bulbs have different colors (green, red and orange).
+- The player can hide small objects like the hammer, light bulbs, alarm clocks, apples and tomatoes by pressing 'Tab'.
+- This is a leftover from the Prototype.
+- Holding 'Tab' brings up the inventory.
+- The player can lean left or right by pressing "Z" or "C" in order to look around corners.
+- This feature was removed in Alpha 1 due to being incredibly broken and allowing the player to see through walls and doors. (Potentially too due to the migration to a new Project)
+- The Neighbor has two idle modes: Idle and "Advanced" Idle. Idle is when the Neighbor watches television, guarding the copper key/lockpick. However, this is not the only thing he does. When the television is turned off, the Neighbor will do other activities usually including: doing exercises in the sitting room, opening the fridge in the kitchen, making toast in the toaster, sitting on the chair in the storage room, or sitting at the kitchen table. After doing these activities, the Neighbor will just go back to the living room to watch television. Advanced Idle only happens after the nightmare or after the player unlocks the basement door. In Advanced Idle, the Neighbor mops the floor, works on his car, waters his flowers, sleeps, and rarely watches television.
+- The Neighbor can be distracted by throwing objects, which will lure him to that location, or by ringing the doorbell or breaking a window.
+- In order to throw objects, you must press both right click and left click at the same time, or press left click while holding right click. This was changed in Alpha 1 to simply holding down right click before releasing, (Done possibly for accesibility)
+- During a chase, The Neighbor will throw bear traps at the player, and tomatoes, which will tint the player's screen red and obscure their vision.
+- The Neighbor also does this in Alpha 1.
+- At the back end of the Neighbor's house is a strange room with upside down furniture on the ceiling. A small upside down door is also present in the room. While usually locked, it can be opened if you escape your house through the ceiling during the Giant Neighbor Nightmare, but it leads to nowhere,
+- In the Modkit Resources folder, in the Blend file for the house, the upside down room is reffered as the bedroom, alongside the bedroom room in-game being reffered as a Dining room in the Blend file, its debated if this change was done before or after Pre alpha.
+- The only known appearance of the player in Pre-Alpha was their shadow as seen during gameplay. Its internal name is "player_shadow.uasset" and appears to be a modified version of The Neighbor's model, with a potentially stock Default character head,
+- Notably, it is not textured, as the model is not meant to be seen besides the shadow.
+- This player model is also used in the Prototype.
+- When triggered, the security cameras make a 1kHz tone instead of a buzz like in Alpha 1 and onwards.
+- The televisions and radios have the same sound, a fast talking Spanish announcer advertising a bank.
+- This sound was never heard in any other build.
+- After taking the board off the basement door, a bright green light will activate on one of the balconies on the roof.
+- The game designer (Nikita Kolesnikov) confirmed in the FAQ livestream that this was testing Unreal Engine blueprints.
+- Both Pre-Alpha and the Prototype share the same project files, and because of this share many similarities, features, and left-overs.
+- Some left-overs include the unused latch model, the entire Prototype house model, pressing TAB to hide the item you're holding, making the Neighbor clean splattered tomatoes and them sharing the same inventory UI.
+- Outside the playable area is a house on the top of a hill which is on fire.
+- Its completely unknown what role this House on fire had on the Old Story
+- Pre-Alpha is the the only released version that doesn't have a main menu, ending or cutscenes, and the only version that has house variations.
+- The best way to speedrun this build is by grabbing the radio out by the players car, put it in the backyard of Theodore's home, distracting him. then get the crowbar, then go inside. Get the key, then enter the code 4785, and unlock the basement door.
+- The ability to drag furniture seen in the DevGamm animation, and seen very briefly in the Announcement Trailer was partially worked on for this build, although it was never finished.
+
+## Related Videos
+| Title | Hello Neighbor - 10 Minute Pre-Alpha Gameplay, Unedited | Hello Neighbor: AI Rundown | Hello Neighbor Developer Q&A & Alphas Playthrough | Hello Neighbor! - Kickstarter video
+| Video | Load video YouTube YouTube might collect personal data. Privacy Policy | | Load video YouTube YouTube might collect personal data. Privacy Policy | English Russian
+
+## Music
+
+### Music that was used in the AI Rundown video:
+
+#### Tandee — The Dream
+
+#### Tandee — The Beginning (Album Version)
+
+## Gallery
+
+### The Player's House
+
+Exterior.
+
+Entrance hall.
+
+Bedroom.
+
+### The Neighbor's House
+
+Exterior.
+
+Entrance hall.
+
+Garage.
+
+Sidehall.
+
+Storage room.
+
+Main kiving room.
+
+Basement door.
+
+Second living room/sitting room.
+
+Kitchen.
+
+Hallway.
+
+Sidehall.
+
+Back entrance.
+
+Bedroom.
+
+Bathroom.
+
+Boiler room.
+
+Upside down room.
+
+### Other
+
+The basement door slightly open in the beginning.
+
+The Giant Neighbor nightmare.
+
+The "basement".
+
+The green light activated.
+
+Small door in the upside down room.
+
+Burning house on the hill.
+
+### Early Screenshots
+
+### GIFs
+
+### Promo
+
+View or edit this template
+
+Builds of Hello Neighbor
+
+Alpha
+
+Hello Neighbor Early Pre-Alpha • Hello Neighbor Pre-Alpha • Hello Neighbor Alpha 1 • Hello Neighbor Alpha 1.5 • Hello Neighbor Early Alpha 2 • Hello Neighbor Alpha 2 • Hello Neighbor Alpha 3 • Hello Neighbor Alpha 3.5 • Hello Neighbor Alpha 4
+
+Beta
+
+Hello Neighbor Beta 1 • Hello Neighbor Beta 2 • Hello Neighbor Beta 3
+
+Full Release
+
+Hello Neighbor Xbox Disc Build • Hello Neighbor Pre-release Build
+
+Other / Misc
+
+DevGamm (Hello Neighbor) • Trailer Test • Hello Neighbor Early Prototype • Hello Neighbor Prototype • Hello Bendy
+
+Retrieved from "https://helloneighbor.wiki.gg/wiki/Hello_Neighbor_Pre-Alpha?oldid=57883"
+
+Categories:
+- Hello Neighbor
+- Versions
+- Pre-Alpha
+- Gameplay
+- Games
+- SECRETS
+- Cut content
+
+Hidden category:
+- Pages with navboxes

@@ -1,0 +1,63 @@
+ADDRESS: https://tontics.org/guides/
+READ ON: 2026-12-25
+
+# Tontics: Gallery Heist Guides — Start Here
+
+# Tontics: Gallery Heist guides
+
+Checked 2026-12-17 · sources at the bottom of the page
+
+New to the game? Read How to play first, then whichever side you got dealt: Thief or Security. Everything else on this page is reference you can dip into between rounds.
+
+A scribbly first attempt at a forgery on the painting screen, Likeness 43%. Screenshot from the Steam store page.
+
+## Start here
+
+Read in this order for a first session.
+| Guide | Answers | Best for
+| How to play | Roles, the five steps, who wins, rookie mistakes | Everyone, before round one
+| Thief guide | Blending in as an NPC, tool runs, getting to the van | When you are dealt Thief
+| Security guide | Reading tells, the three-arrest budget, guarding the van lane | When you are dealt Security
+
+## Mechanics in depth
+
+One mechanic per page.
+| Guide | What you will learn
+| Forgery & Likeness % | Brush order that raises Likeness fast; cutting and taping cleanly
+| Jailbreak & ghost mode | Breaking out of the cell, freeing teammates, what ghosts can do
+| Voice chat | Who hears whom, guard radio, and a microphone fix checklist
+| Controls & settings | Keys, HUD layout, controller and VR questions
+
+## Setting up a game
+
+Lobbies, hardware and the reference tables.
+| Page | What it covers
+| Multiplayer & custom rules | Player count, public lobbies, lobby codes, every host setting
+| System requirements | Specs, Steam Deck status, FPS cap and launch errors
+| Tools & items | All 8 tools and access items in one table
+| Achievements | All 43 Steam achievements with unlock rates
+
+Top-down view of the holding cells; a prompt reads "Locked — access card needed". Screenshot from the Steam store page.
+
+## The game in one paragraph
+
+Two to eight players join a lobby and are split at random into Thieves and Security. The gallery fills with 100 AI visitors and 160 paintings and photos. Thieves photograph a target, sneak somewhere quiet to paint a copy by hand, cut the real canvas out of its frame, tape the fake in, and run the rolled original to a getaway van. Guards watch for anyone running, jumping or acting oddly, carry suspects to a cell, and talk on a private radio — but each wrong arrest panics the crowd. Arrested thieves can break out through cell minigames or be tackled free by a teammate, and anyone who drops out comes back as a ghost only their own team can see.
+
+Hide as an NPC or Hunt as Security? The two sides of every round, shown back to back. Posted 2026-12-11 on the developer's YouTube channel @tonticsgame. Watch on YouTube
+
+## Sources
+
+I ordered these guides the way a first session unfolds: you learn the loop, you get a role, you hit the painting minigame, someone gets arrested, and then the voice and lobby questions start. Every guide marks which details come from Steam or the developer's Shorts and which come only from the fan wiki, so you can tell a rule from a tip.
+
+Limitation: no developer-written guide exists yet, so the deeper tactics lean on one fan wiki and are labelled as such.
+- Steam store page, Tontics: Gallery Heist — game loop, roles, custom rules, ghost and cell minigames (checked 2026-12-18)
+- Steam achievement stats (historical table captured 17 Dec 2026) — achievement list (checked 2026-12-18)
+- Developer reply: "No AI is used while you play" — 160 paintings and photos (checked 2026-12-18)
+- YouTube Short: Meet Rocco — three arrests per round (checked 2026-12-17)
+- YouTube Short: How to steal a painting in 5 steps — the five thief steps (checked 2026-12-18)
+- YouTube Short: Why is he a ghost? — ghost visible only to own team (checked 2026-12-17)
+- tonticsgalleryheist.wiki (independent fan wiki) — tactics and keybind-level detail, labelled per guide (checked 2026-12-18)
+
+## Keep reading
+
+FAQ Short answers to the most searched questions. Updates What changed since launch day. Review What players think so far.

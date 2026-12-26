@@ -1,0 +1,104 @@
+ADDRESS: https://tensori.itch.io/pools/devlog
+READ ON: 2026-12-25
+
+# Devlog - POOLS by tensori
+
+- Follow tensoriFollowFollowing tensoriFollowing
+- Add To CollectionCollection
+- Comments
+- Devlog
+- Related gamesRelated
+
+# POOLS
+
+← Return to POOLS
+
+## Devlog
+
+Chapter 0 is Here – A Free New Level
+
+April 22, 2025 by tensori
+4
+
+Hello everyone, The waters of POOLS just got deeper. Chapter 0 - a brand-new free level, is now available! This free content update is our way of saying “thank you” to all of you here. Over the pa... Continue reading
+
+Update notes (14th Nov 2024) - Fixes and tweaks
+
+November 18, 2024 by tensori
+4
+
+Full changelog: Fix issue with the lighting, where lighting looked bad especially from the distance Fix falling / ground hit sound constantly playing on stairs with high movement speed Add missing ele... Continue reading
+
+Update notes (23rd Oct 2024) - Going underwater
+
+October 25, 2024 by antja0
+4
+
+Apart from new settings and features, this update includes a lot of internal changes for VR, such as improving on how the game looks on lowest graphics settings and adding underwater effects for every... Continue reading
+
+Patch notes
+
+June 16, 2024 by tensori
+2
+
+Another batch of bug fixes and improvements is here! General changes Added graphical presets dropdown to settings menu Fixed a bug where chapter 6 autosave would not get deleted when finishing the cha... Continue reading
+
+Mac and Linux versions available!
+
+May 22, 2024 by tensori
+2
+
+Mac and Linux versions are now available to download... Continue reading
+
+Update notes
+
+May 21, 2024 by tensori
+2
+
+New additions Rebuilt the settings menu with categories, reset to default functionality and more Added a volume slider for player character's breathing sounds Added a slider for player movement accele... Continue reading
+
+Patch notes
+
+May 02, 2024 by tensori
+2
+
+Added dynamic ambient water surface movement / wave sounds Slight adjustments to audio mixing for some environmental sounds in chapter 2 and chapter 6 Fixed a bug where saved screen resolution setting... Continue reading
+
+POOLS is now available to purchase!
+
+April 28, 2024 by tensori
+1
+
+Available here on itch.io and Steam !... Continue reading
+
+Patch notes
+
+February 22, 2024 by tensori
+
+Fixed a bug where player can get stuck in the bottom of the large hole Added air vents around the level Exit signs are spawned after a while to help navigate if lost Unusable ladders get visually brok... Continue reading
+
+Patch notes
+
+February 16, 2024 by tensori
+
+Fixed VSYNC setting Added camera bobbing setting Added invert Y axis setting Added FOV setting Player can now sit on chairs... Continue reading
+
+Patch notes
+
+February 16, 2024 by tensori
+
+Updated itch.io build today, here's all the patch notes from past Steam updates. New audio system including dynamic reverb & sound occlusion: echoes are dependent on room size and sounds from other ro... Continue reading
+
+Devlog 2
+
+February 13, 2024 by tensori
+
+Chapters 2 and 3 are now fully complete. We are working on Chapter 4 at the moment. We are planning release on April 2024. Also includes footage from many systems we are working on to enhance immersio... Continue reading
+
+Devlog 1
+
+February 13, 2024 by tensori
+
+Chapter 2 is ready and we are currently working on Chapter 3. Sorry for bad video quality... Continue reading
+
+itch.io·View all by tensori·Report·Embed

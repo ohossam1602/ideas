@@ -1,0 +1,47 @@
+<<<- **Quote:** "lazy game design decisions to extend the gameplay" (18 votes).
+===
+- **Reason:** the same trick fills several rooms, and each death plays the whole chain again (guess).
+- **Quote:** "lazy game design decisions to extend the gameplay" (18 votes).
+>>>
+<<<- **Quote:** no skip button "in 20xx": 
+===
+- **Reason:** after a strong end one waits for minutes with nothing to do, and the last prize and the extra scene lie behind the names.
+- **Quote:** no skip button "in 20xx": 
+>>>
+<<<- **Who suffers:** people with pain in the hands
+===
+- **Reason:** the game knows one way of playing only. Helps of this kind came with the third part (`07-controls-and-interface.md`).
+- **Who suffers:** people with pain in the hands
+>>>
+<<<- **Quote:** "Stand up animation is too slow when level reloads."
+===
+- **Reason:** the waking scene is played in full after each death, and some saving points lie far back.
+- **Quote:** "Stand up animation is too slow when level reloads."
+>>>
+<<<- **Reason:** only chapters can be chosen, not scenes; achievements hang on a counter that Steam sometimes misses.
+===
+- **Reason:** only chapters can be chosen, not scenes; achievements hang on a counter that Steam sometimes misses.
+- **Quote:** "I collected all the pieces, and the counter stays at 8/18" (translated from Chinese).
+>>>
+<<<- **What exactly:** only the ear shows the way; slow walking; four blows with the same trick.
+===
+- **Reason:** the clue is sound alone, and exact timing is asked after hours of slow play (guess).
+- **What exactly:** only the ear shows the way; slow walking; four blows with the same trick.
+>>>
+<<<- **What exactly:** Six stands in the vent,
+===
+- **Reason:** she moves by a script that sometimes lags or stops in a narrow place (guess).
+- **Quote:** "Six got me killed multiple times."
+- **What exactly:** Six stands in the vent,
+>>>
+<<<- **What exactly:** about five minutes, one hat; needed for a full hat menu. In a sale it costs more than the game.
+===
+- **What exactly:** about five minutes, one hat; needed for a full hat menu. In a sale it costs more than the game.
+- **Reason:** very little play for an own price, while the first game had a real extra story.
+- **Quote:** one hat of the add-on "costs more than the whole game after the discount" (translated from Chinese).
+>>>
+<<<- **What exactly:** "only blue and black", brown and grey, too dark to see a hole.
+===
+- **What exactly:** "only blue and black", brown and grey, too dark to see a hole.
+- **Reason:** all chapters but the last share one cold night light, and the dark parts hide what can be used (guess from the pictures).
+>>>

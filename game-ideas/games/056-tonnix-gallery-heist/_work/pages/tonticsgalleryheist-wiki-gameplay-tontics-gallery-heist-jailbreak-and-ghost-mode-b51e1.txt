@@ -1,0 +1,78 @@
+ADDRESS: https://tonticsgalleryheist.wiki/gameplay/tontics-gallery-heist-jailbreak-and-ghost-mode/
+READ ON: 2026-12-25
+
+# Tontics: Gallery Heist Jailbreak & Ghost Mode Guide
+
+# Tontics: Gallery Heist Jailbreak and Ghost Mode: Cell Escape, CHARGE & Rejoin
+
+Getting hoisted over a security guard’s shoulder does not mean your round is over. Mastering Tontics: Gallery Heist jailbreak and ghost mode lets your crew turn arrests into clutch CHARGE rescues, crack the dungeon cell stacking mini-game, and stay active on comms even after a mid-round disconnect.
+
+ESCAPE & SPECTATOR GUIDE·December 16, 2026·Launch Build (Dec 2026)·Steam·Tontics Wiki Editorial Team
+
+ON THIS PAGE
+
+i
+
+## Quick Guide
+- When a guard carries a captured thief toward the cell, a teammate can press CHARGE ([T] or middle mouse, ~28s cooldown) to tackle the guard and force an instant drop.
+- Inside the dungeon cell, busted thieves can complete a timing-based button-stacking mini-game to break out—missing a stack resets your progress.
+- Eliminated thieves or players who disconnect and rejoin with the same lobby code return as glowing cyan Ghosts (SPECTATOR) who can watch the heist and talk with teammates.
+- Wrong-arrest gallery chaos creates the safest window to sprint out of the cell corridor unspotted.
+
+## How to Rescue Captured Teammates With CHARGE Tackles
+
+The fastest way to avoid a cell trip altogether is a coordinated teammate intercept. When Security catches a thief, the guard throws them over one shoulder and physically hauls them down to the dungeon cell. During that carry, the guard moves predictably toward the cell doorway.
+
+Every thief carries a CHARGE ability in the bottom-right corner of the HUD (triggered with [T] or the middle mouse button, with roughly a 28-second cooldown). Sprinting into the carrying guard and landing a CHARGE shoulder-tackle knocks the guard back and drops your teammate straight to the floor so both of you can scatter into the crowd.
+
+Time your tackle around corners or staircases rather than charging head-on down a wide hallway where a second guard can spot you. For full button mappings, check our controls reference.
+| Recovery Method | Who Executes It | Cooldown / Constraint | Best Situation
+| CHARGE Shoulder Tackle | Free teammate nearby | ~28 second cooldown on CHARGE ([T] / Middle Mouse) | Guard is hauling your canvas carrier or painter toward the cell
+| Cell Stacking Mini-Game | Captured thief inside the cage | Mistiming a click resets the stack progress | Guards leave the dungeon cell unguarded to patrol upstairs
+| Doorway Breakout Sprint | Captured thief as guard opens cell | Requires guard to unlock cage for a second prisoner | Guard brings another suspect to the cell—bolt past them immediately
+| Ghost Spectator Comms | Eliminated or rejoined player | Cannot touch tools or doors until next round | Track guard patrols and call safe halls for surviving thieves
+
+Recovery Options When a Thief Gets Caught
+
+## Beating the Dungeon Cell Jailbreak Mini-Game
+
+If no teammate reaches you in time and the cell gate shuts, immediately move to the jailbreak prompt inside the cage. In Tontics: Gallery Heist jailbreak and ghost mode, breaking out requires finishing a rhythmic block-stacking mini-game ("click the button to stack below").
+
+Do not spam-click blindly—if you misalign a stack, the mini-game resets from the bottom and wastes precious seconds while a guard might return. Find a steady cadence, clear the stack cleanly, and pause for one second at the cell bars to listen for guard footsteps before slipping back into normal NPC walking pace.
+
+Remember that your top-left team portrait shows bars over your icon while you are imprisoned, so your surviving teammates always know whether to stall the swap or swing by the cell corridor to help you escape.
+
+## Ghost Mode, Mid-Round Lobby Code Rejoin, and Spectator Comms
+
+Even if you drop out of active play—or your Wi-Fi hiccups mid-match—Tontics: Gallery Heist keeps you in the fun. Players who disconnect can rejoin the active match using the exact same lobby code and spawn back into the museum as a glowing cyan Ghost (SPECTATOR under their top-left portrait).
+
+As a Ghost, you can drift through the gallery, watch the entire heist unfold up close, and keep talking with your teammates until roles deal again on the next round. Check our multiplayer and custom rules guide to learn how lobby codes work, or visit our Security Guard guide to see how guards defend the cell.
+
+Smart crews turn Ghost spectators into an informal morale and awareness boost without breaking immersion. Watching from the ceiling or behind marble statues shows you exactly how Security patrols the upstairs Renaissance wing and where guards drop their guard when chasing a decoy, helping you play sharper once the next round deals fresh roles.
+
+If your team is planning a late-round rescue, combine a CHARGE intercept outside the dungeon corridor with a quick check of the top-left team portraits so you never burn your 28-second cooldown right before your canvas carrier actually needs an escort to the getaway van.
+| Action | Allowed as Ghost? | Practical Impact
+| Move freely around the gallery | Yes | Watch painting swaps, guard chases, and dungeon escapes from any angle
+| Talk with teammates in voice chat | Yes | Stay in the party conversation and celebrate clutch deliveries
+| Rejoin after Wi-Fi disconnect via lobby code | Yes | Re-enter immediately as a Ghost instead of waiting in the main menu
+| Pick up tools, paint, or tackle guards | No | Physical heist interaction resumes when the next round starts
+
+What Ghosts Can and Cannot Do Mid-Round
+
+## Frequently Asked Questions
+
+### How do you break out of jail in Tontics: Gallery Heist?
+
+When locked in the dungeon cell, interact with the jailbreak prompt and complete the timing-based button-stacking mini-game without missing, or bolt through the door if a guard opens it to drop off another thief.
+
+### How do you tackle a security guard carrying your friend?
+
+Press CHARGE ([T] or middle mouse button) while moving into the guard to shoulder-tackle them and force them to drop your teammate. CHARGE has roughly a 28-second cooldown.
+
+### Can you rejoin a Tontics: Gallery Heist match if you disconnect?
+
+Yes. Enter the same lobby code to rejoin the ongoing match immediately; you will spawn as a Ghost spectator until the next round begins.
+
+### Can ghosts still talk to teammates?
+
+Yes. Ghosts remain connected to watch the whole heist unfold and keep talking with teammates while waiting for the next round.

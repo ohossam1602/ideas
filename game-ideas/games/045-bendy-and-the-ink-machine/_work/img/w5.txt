@@ -1,0 +1,10 @@
+     ?  og:image  ->  https://bendy.wiki.gg/images/Menu_ch5.png?86083d
+     ?  -  ->  https://commons.wiki.gg/images/Network_indiedeals_logo.png?f0e20f
+    55  NoticeTemplate-icon.png  ->  https://bendy.wiki.gg/images/thumb/NoticeTemplate-icon.png/55px-NoticeTemplate-icon.png?b41f17
+     2  NoticeTemplate-icon.png  ->  https://bendy.wiki.gg/images/thumb/NoticeTemplate-icon.png/110px-NoticeTemplate-icon.png?b41f17
+     ?  linked picture  ->  https://bendy.wiki.gg/wiki/File:Menu_ch5.png
+   270  Menu ch5.png  ->  https://bendy.wiki.gg/images/thumb/Menu_ch5.png/300px-Menu_ch5.png?86083d
+     2  Menu ch5.png  ->  https://bendy.wiki.gg/images/thumb/Menu_ch5.png/600px-Menu_ch5.png?86083d
+   150  BATIM-NewLogo.png  ->  https://bendy.wiki.gg/images/thumb/BATIM-NewLogo.png/150px-BATIM-NewLogo.png?a0d9af
+     2  BATIM-NewLogo.png  ->  https://bendy.wiki.gg/images/thumb/BATIM-NewLogo.png/300px-BATIM-NewLogo.png?a0d9af
+[9 pictures; fetch good ones with: gm add NNN https://bendy.wiki.gg/wiki/Bendy_and_the_Ink_Machine:_Chapter_5_-_The_Last_Reel ADDRESS ...]

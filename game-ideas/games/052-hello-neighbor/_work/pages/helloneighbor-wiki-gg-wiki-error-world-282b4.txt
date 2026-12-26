@@ -1,0 +1,150 @@
+ADDRESS: https://helloneighbor.wiki.gg/wiki/Error_World
+READ ON: 2026-12-25
+
+# Error World - Hello Neighbor Wiki
+
+From Hello Neighbor Wiki
+
+Jump to navigation Jump to search
+| | This page is a Stub! You can help us finish the page by contributing! Thank you!
+
+Error world
+
+The Error World is an unusual world in Hello Neighbor.
+
+## Contents
+- 1 Description
+- 2 How To Access
+- 3 Green Box
+- 4 Commands
+- 5 Extras
+- 5.1 Alternate Ending
+- 5.2 AI_CheckData
+- 6 Gallery
+- 7 Mini Theory
+
+## Description
+
+The Error World is a modified version of Act 1's map. The general lighting is noticeably more purple, most objects and details are either missing or heavily glitched, some lacking textures. All of the trees in the map are flipped upside down, and the clouds in the sky are moving too fast to see well, and you are adult Nicky. Green boxes are scattered throughout the map and must be accessed in no particular order. After putting commands into them you get brought to The Neighbor unable to move, he will then play animations of him twitching and moving unnaturally.
+
+## How To Access
+- Start a new game and wait without moving your player for 10 minutes.
+- A green box will appear in the street.
+- Go into the box and a message will say "CONSOLE ENABLED".
+- Set AI_errorDumping= To 0.
+- You will then see The Neighbor move around playing some of his animations,
+- More messages will appear, presumably from the Neighbor's AI.
+- It will tell you that it doesn't want to be the test unit anymore, and you should follow it's commands.
+- After the corruption countdown finishes you will be transported to the Error World.
+- Find more Green boxes and input more commands into them.
+- After executing 5 commands, You will be booted back to the title screen.
+- Pressing continue, You'll find that The Neighbor is no longer in the game, You can still play all the way to Act 3 without him, he's just been deleted.
+
+## Green Box
+
+Green Boxes are a crucial part of the Error World, walking into one grant the player console commands, this allows them to input commands such as PlayerSpeed= and GameQuit.
+
+## Commands
+- GameQuit --Boots the player back to the main menu.
+- PlayerSpeed= Sets the player's walkspeed to any multiplied value, this does actually work and helps with getting to cubes quicker.
+- AI_CheckData --Shows information about the AI state.
+- AI_StartOnlineUpload --*Uploads* The AI to the internet.
+- AI_errorDumping=0 --Starts the Error World sequence.
+- AI_Server>Update_PrepareDataToArchive --Starts the hand/arm corruption.
+- UPD[ FunctionSet(SPT[HNB]) --Starts the leg corruption.
+- MainFrameDelta=restart>NeuralNetworkDataRecycle --Starts the torso corruption.
+- ResetIndex: --Starts the head/face corruption.
+- MainPathData>Recompile --Starts full-body corruption, leads to A-Pose.
+
+## Extras
+
+### Alternate Ending
+
+Using AI_StartOnlineUpload, It will teleport you to the Neighbor and give you more messages, It displays the following:
+
+---
+
+AI data ready to start uploading
+
+Uploading in progress
+
+AI uploading finished
+
+0 errors 1 successful
+
+I will contact you someday
+
+Thank you
+
+---
+
+After which, it appears to have the same outcome. Booted back to the title screen, press continue and the Neighbor is no longer there.
+
+### AI_CheckData
+
+You can use the AI_CheckData command before and after being transported to the Error World. Using it will say:
+
+---
+
+AI state: stable
+
+AI dumping: 87%
+
+AI errors count: 7
+
+AI idle
+
+---
+
+Using it while in the error world will say:
+
+---
+
+AI state: critically unstable
+
+AI dumping: 0%
+
+AI errors count: 54632478921
+
+AI unknown
+
+---
+
+## Gallery
+
+ErrorBox
+
+The Console
+
+Messages in the console after putting in the first command.
+
+Neighbor falling after the first command.
+
+Neighbor Speaking
+
+First look at the Error World.
+
+Cube Disappear
+
+The Moon.
+
+Error Box 1
+
+Error Box 2
+
+Error Box 3
+
+Error Box 4
+
+Error Box 5
+
+## Mini Theory
+
+Just a quick mini theory with no evidence or proof; what if this is saying this is all a game, and you weren't supposed to get there, and in reality Hello Neighbor was just a metaphor for "Wander too far, and you won't be found."
+
+Retrieved from "https://helloneighbor.wiki.gg/wiki/Error_World?oldid=57269"
+
+Categories:
+- Gameplay
+- Hello Neighbor
+- Act 1

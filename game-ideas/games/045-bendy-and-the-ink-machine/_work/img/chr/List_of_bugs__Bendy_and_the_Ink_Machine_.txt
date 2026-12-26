@@ -1,0 +1,16 @@
+     ?  -  ->  https://commons.wiki.gg/images/Network_indiedeals_logo.png?f0e20f
+     ?  linked picture  ->  https://bendy.wiki.gg/wiki/File:TheItsyBitsyStriker-BugScreenshot.jpg
+   250  -  ->  https://bendy.wiki.gg/images/thumb/TheItsyBitsyStriker-BugScreenshot.jpg/250px-TheItsyBitsyStriker-BugScreenshot.jpg?4f0dad
+     2  -  ->  https://bendy.wiki.gg/images/thumb/TheItsyBitsyStriker-BugScreenshot.jpg/500px-TheItsyBitsyStriker-BugScreenshot.jpg?4f0dad
+     ?  linked picture  ->  https://bendy.wiki.gg/wiki/File:Floating_seeing_tool_bug.png
+   250  -  ->  https://bendy.wiki.gg/images/thumb/Floating_seeing_tool_bug.png/250px-Floating_seeing_tool_bug.png?bd355b
+     2  -  ->  https://bendy.wiki.gg/images/thumb/Floating_seeing_tool_bug.png/500px-Floating_seeing_tool_bug.png?bd355b
+     ?  linked picture  ->  https://bendy.wiki.gg/wiki/File:VoidWall.jpg
+   250  -  ->  https://bendy.wiki.gg/images/thumb/VoidWall.jpg/250px-VoidWall.jpg?18e37b
+     2  -  ->  https://bendy.wiki.gg/images/thumb/VoidWall.jpg/500px-VoidWall.jpg?18e37b
+     ?  linked picture  ->  https://bendy.wiki.gg/wiki/File:Studioless_Elevator_Shaft.jpg
+   250  -  ->  https://bendy.wiki.gg/images/thumb/Studioless_Elevator_Shaft.jpg/250px-Studioless_Elevator_Shaft.jpg?179c45
+     2  -  ->  https://bendy.wiki.gg/images/thumb/Studioless_Elevator_Shaft.jpg/500px-Studioless_Elevator_Shaft.jpg?179c45
+   150  BATIM-NewLogo.png  ->  https://bendy.wiki.gg/images/thumb/BATIM-NewLogo.png/150px-BATIM-NewLogo.png?a0d9af
+     2  BATIM-NewLogo.png  ->  https://bendy.wiki.gg/images/thumb/BATIM-NewLogo.png/300px-BATIM-NewLogo.png?a0d9af
+[15 pictures; fetch good ones with: gm add NNN https://bendy.wiki.gg/wiki/List_of_bugs_(Bendy_and_the_Ink_Machine) ADDRESS ...]

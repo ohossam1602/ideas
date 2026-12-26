@@ -1,0 +1,94 @@
+<<<| Place | Black to light (measured) | Average brightness | Share of almost black area | Warm or strong colour |
+|---|---|---|---|---|
+===
+| Place | Black to light (measured) | Average brightness | Share of almost black area | Warm or strong colour | One picture of it |
+|---|---|---|---|---|---|
+>>>
+<<<yellowed grass `#677469`, lamp, warm hut light `#60554a` |
+===
+yellowed grass `#677469`, lamp, warm hut light `#60554a` | `013-forest-mono-on-television.jpg` |
+>>>
+<<<| lamp over table and sewing machine |
+===
+| lamp over table and sewing machine | `019-stuffed-family-at-dinner.jpg` |
+>>>
+<<<| brown wood, cream tiles, a red toy |
+===
+| brown wood, cream tiles, a red toy | `034-school-locker-corridor.jpg` |
+>>>
+<<<| red control lamps `#864a42`, torch |
+===
+| red control lamps `#864a42`, torch | `054-hospital-corridor-fuse-box.jpg` |
+>>>
+<<<| white screens, yellow coat |
+===
+| white screens, yellow coat | `072-pale-city-and-signal-tower.jpg` |
+>>>
+<<<| violet light `#9232ca`, skin pink |
+===
+| violet light `#9232ca`, skin pink | `088-tower-stairs-in-violet-light.jpg` |
+>>>
+<<<- **Everything is old and touched by hands:** chipped paint with two layers of colour, cracked plaster, scratched wood grain, dull tin, greasy enamel, wrinkled paper, thick wool, waxy skin. No clean plastic, no glass towers.
+===
+- **Everything is old and touched by hands:** peeling paint on a door (`019-stuffed-family-at-dinner.jpg`), dented lockers and scratched floor boards (`034-school-locker-corridor.jpg`), sacks and loose cloth (`017-dragging-the-axe.jpg`), fine cracks in porcelain heads (`006-porcelain-bullies-boy-and-girl.jpg`). No clean plastic, no glass towers.
+>>>
+<<<- **Hero props are bigger than logic:** torch as long as the hero's arm, axe as long as his body.
+===
+- **Hero props are bigger than logic:** torch as long as the hero's arm (`002-mono-paper-bag-coat-and-torch.jpg`), axe as long as his body (`017-dragging-the-axe.jpg`).
+>>>
+<<<- **Detail sits where the light is.** Dark areas hold only large simple shapes. This saves work and keeps the picture calm.
+===
+- **Detail sits where the light is.** Dark areas hold only large simple shapes (`017-dragging-the-axe.jpg`). This saves work and keeps the picture calm (guess).
+>>>
+<<<`093-six-holds-mono-at-the-bridge.jpg`) and before the duel raises his hands to his face in the rain (`102-duel-starts-thin-man-in-the-rain.jpg`).
+===
+`093-six-holds-mono-at-the-bridge.jpg`).
+>>>
+<<<the Teacher's body stands still while the neck flows; Patients jerk in small broken steps and freeze in twisted poses; the Doctor slides over the ceiling like a fat spider; Viewers sway, then rush head first; the Thin Man walks slowly while the picture around him jumps.
+===
+the Teacher's body stands still while the neck flows (`040-neck-reaches-through-the-door.jpg`); Patients jerk in small broken steps and freeze in twisted poses (`062-patients-frozen-around-mono.jpg`); the Doctor slides over the ceiling like a fat spider (`008-doctor-seen-upside-down.jpg`); Viewers sway, then rush to the next lit screen (`077-viewers-before-a-bright-screen.jpg`); the Thin Man walks slowly while the picture around him jumps (`085-thin-man-flickers-into-the-room.jpg`).
+>>>
+<<<let it rule the body, then look for a personality and for everyday clothes. In practice each enemy has:
+===
+let it rule the body, then look for a personality and for everyday clothes. As I read the finished enemies (`004-hunter-sack-mask-shotgun-lamp.jpg`, `005-teacher-smile-and-stretched-neck.jpg`, `008-doctor-seen-upside-down.jpg`, `009-viewers-with-smoothed-faces.jpg`, `010-thin-man-suit-hat-long-limbs.jpg`), each has:
+>>>
+<<<4. one friendly or sad detail: the Teacher plays the piano, the Hunter has set a table for a family, the Doctor runs to a sick man;
+===
+4. one friendly or sad detail: the Teacher plays the piano (`050-teacher-at-the-piano.jpg`), the Hunter has set a table for a family (`019-stuffed-family-at-dinner.jpg`), the Doctor hurries to a patient whose machine stops (`02-content.md`, 3.15);
+>>>
+<<<## 10. How a place is built
+
+===
+## 10. How a place is built
+
+A recipe read from the pictures, for example `034-school-locker-corridor.jpg`, `052-hospital-beds-over-the-chasm.jpg` and `040-neck-reaches-through-the-door.jpg`.
+
+>>>
+<<<| Xbox Series S | 1440p, lowest 972p |
+| Switch | 30 frames, blurry in the hand |
+===
+| Xbox Series S | 1440p at 30 or 60 frames, lowest 972p (same source) |
+| Switch | 30 frames, soft picture that makes things hard to see, docked and in the hand (Nintendo Everything; Twisted Voxel) |
+>>>
+<<<1. One colour family for four of five chapters.
+===
+1. One colour family for four of five chapters (table in point 3).
+>>>
+<<<3. Depth: no helping shadow under the jumping hero.
+4. The camera is sometimes blocked by a table cloth or a wall in front.
+5. Very dark on normal screens; the exits and tools get lost in it.
+6. No setting for wide screens or real HDR.
+===
+3. Depth is hard to judge in jumps (`09-what-players-disliked.md`, point 1).
+4. The view is sometimes blocked by something in front, for example a table cloth (one player, Steam review).
+5. Very dark for some; things that can be used get lost in it (Inverse; Nintendo Everything).
+6. No built-in ultra-wide support and no built-in HDR switch on PC (PCGamingWiki).
+>>>
+<<<| Bullies | 3.2 |
+===
+| Bullies | 3.8 |
+>>>
+<<<a bit less than half of a Patient (`062-patients-frozen-around-mono.jpg`)
+===
+about a third of a Patient (`062-patients-frozen-around-mono.jpg`)
+>>>

@@ -1,0 +1,175 @@
+ADDRESS: https://tontics.wiki/
+READ ON: 2026-12-25
+
+# Tontics: Gallery Heist wiki
+
+# Tontics: Gallery Heist
+
+Up to eight players share one gallery. Thieves paint a forgery and try to reach the van. Security has to arrest the right person.
+
+Find an achievement
+
+## Start on the painting desk
+
+1
+
+### Photograph the original
+
+Put the camera on the painting you plan to replace. The shot you take is the reference the easel copies.
+
+The camera frame sits on a portrait before the forgery work starts.
+
+2
+
+### Copy it with the brush
+
+Paint that reference by hand. Brush size and the palette are on the desk, next to the canvas.
+
+3
+
+### Check the likeness
+
+A percentage on the easel tells you how close the fake is. Leave only after it clears the bar the host chose.
+
+The painting desk shows how close the fake is to the original.
+
+Open the achievement catalog
+
+Advertisement
+
+Header art for a gallery round with thieves and security in the same rooms.
+
+8
+
+Players in one round
+
+16 Dec 2026
+
+Steam release day
+
+$5.24
+
+US price after the cut
+
+43
+
+Achievements on the list
+
+## How a round works
+
+### One gallery, two jobs
+
+Tontics: Gallery Heist is an online party game from Petrikor Studios for Windows. A round holds up to eight players, split into thieves and security. The host deals those jobs again each round, so a player who painted last time can be carrying suspects this time. The rooms, the frames, and the van stay the shared space.
+
+Thieves have to look like visitors. Walking, sitting, and looking at the art keeps them in the crowd. Running, jumping, or doing something strange alerts every guard at once. Security does not need a disguise. Their job is to pick the thief out of that crowd and move the right person.
+
+### The swap in one pass
+
+A thief photographs a painting, paints a fake by hand at the desk, cuts the original out of the frame, tapes the forgery in its place, rolls the canvas, and carries that roll to the getaway van. The desk shows a likeness percentage while the painting is still on the easel. The host decides how close that percentage must be before the fake is allowed.
+
+The roll is a single carry. Dropping it, or letting a guard stop it, breaks the trip to the van. Security wins the exchange by catching the carrier or by stopping the theft before a painting leaves. Thieves win when the heist itself is finished.
+
+### What the host sets
+
+Before the clock starts, the host picks the number of guards and the number of paintings, sets the length of the round, and sets the likeness the forgery has to reach. A short clock with several paintings pushes the thieves to split up. More guards make a slow walk through the rooms safer than a sprint.
+
+Players join with a room code or a Steam invitation. The room runs on the host computer. Petrikor Studios does not host that room. Voice is proximity voice, so the other team can hear you when you are close. Guards also have a radio. The microphone is on when you enter, the default toggle is V, and a player can mute.
+
+### Arrests, the cell, and a ghost
+
+Security throws a suspect over the shoulder and hauls that person to the cell. Grabbing an innocent visitor panics the gallery. A player in the cell cracks mini games to get out. If someone drops from the match, that player comes back as a ghost who can watch and keep talking.
+
+A carried thief can still be freed. The charge control lets a teammate hit the guard who is walking them to the cell. Three wrong arrests are enough to get a guard fired. The catalog names that result Unemployed Security, and the first bad grab is False Alarm.
+
+### Price, reviews, and the release
+
+The Steam release date is 16 December 2026. The US price is $6.99, reduced to $5.24. The European listing is 6,79€, reduced to 5,09€. Of 36 user reviews, 38 percent are positive, and the review label is Mostly Negative. Those figures are the ones sitting with the game on Steam.
+
+The EULA is for players aged 13 and over. The Brazilian rating is 14 and the German rating is 12. The tone is a cartoon heist: theft is rewarded, the slapstick is mild, there are fart sounds, and the voice chat is not moderated. The game runs on the Godot Engine. Music and effects are licensed from Envato Elements, with extra effects from Krotos Studio.
+
+### Paintings, photos, and the two films
+
+Paintings, photographs, and two end-of-round cinematics were made with AI tools, then selected and edited. Translations used an AI assistant and were reviewed. A round does not add AI while you play. The frames you photograph are the pictures already in the gallery.
+
+None of the 43 achievements is hidden. Each one has an icon and a one-line description, and the catalog below the fold on the achievement page can filter thief and security or search by name. The six cards here are only a way in. Photographer, Heavy Load, and The Great Swap are thief marks. False Alarm and First Patrol are security marks.
+
+Photographer
+The first photo of a painting starts the swap.
+
+Heavy Load
+A full roll has to reach the van in one carry.
+
+Delivery Complete
+The canvas is in the van and the round's theft is done.
+
+The Great Swap
+The forgery is taped into the frame.
+
+False Alarm
+The first grab of an innocent visitor.
+
+First Patrol
+The first thief thrown into the cell.
+
+No name on this short list matches.
+
+## Thief and security at a glance
+| Question | Thief | Security
+| What you are trying to finish | A forgery in the frame and the canvas in the van | The right suspect in the cell
+| What gives you away | Running, jumping, or acting strange | Grabbing a visitor who is not a thief
+| How you move a person | You walk with the crowd | You carry the suspect on a shoulder
+| How the round can end for you | The heist is finished | The thieves are caught, or nothing was stolen
+
+Developer
+
+Petrikor Studios develops and publishes the game.
+
+Platform
+
+The release is a Windows build on Steam.
+
+Voice
+
+Proximity voice, a guard radio, and a mute. V toggles the mic.
+
+Engine
+
+Godot Engine, with licensed music and effects.
+
+Visitors fill the gallery while the round timer is still running.
+
+The renaissance wing stairs and the statue sit on the way through the rooms.
+
+Library capsule art used as the small store mark on this page.
+
+Store intro clip. Press play to load the Steam video file.
+
+Gameplay trailer. The file stays unloaded until you press play.
+
+Announcement trailer. Playback uses the Steam video file for that clip.
+
+## Frequently asked questions
+
+How many people can join a round?
+
+A round takes up to eight players. The host splits them into thieves and security and can deal those jobs again on the next round. A smaller group still uses the same gallery, the same van, and the same arrest.
+
+What makes every guard notice you?
+
+Running, jumping, or acting strange alerts every guard. Strolling, sitting, and looking at the paintings is how a thief stays in the crowd. Security does not use that cover, because the guards are supposed to be seen.
+
+Where do I look up an achievement?
+
+Use the box at the top of this page for the six featured names, or open the full catalog. The catalog has all 43 rows, a name search, and a side filter for thief or security. Each row keeps the official one-line description.
+
+Who made the paintings?
+
+Paintings, photographs, and two end-of-round cinematics were made with AI tools, then selected and edited. Translations used an AI assistant and were reviewed. Play itself does not add a new picture while the round is running.
+
+## Sources
+- Steam store page for Tontics: Gallery Heist
+
+## Keep going
+- How to paint the fake
+- What a wrong arrest does
+- Photographer and the other 42

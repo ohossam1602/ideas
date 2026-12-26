@@ -1,0 +1,19 @@
+     ?  og:image  ->  https://bendy.wiki.gg/images/thumb/BATDR-BLW_Male_Lost_One_Render_with_Pipe_%28%40MLSpence3D%29.png/788px-BATDR-BLW_Male_Lost_One_Render_with_Pipe_%28%40MLSpence3D%29.png?9089f7
+     ?  -  ->  https://commons.wiki.gg/images/Network_indiedeals_logo.png?f0e20f
+    28  Canon-header.png  ->  https://bendy.wiki.gg/images/thumb/Canon-header.png/28px-Canon-header.png?d248ab
+     2  Canon-header.png  ->  https://bendy.wiki.gg/images/thumb/Canon-header.png/56px-Canon-header.png?d248ab
+     ?  linked picture  ->  https://bendy.wiki.gg/wiki/File:BATDR-BLW_Male_Lost_One_Render_with_Pipe_(@MLSpence3D).png
+   270  BatDR & B:LW (Male)  ->  https://bendy.wiki.gg/images/thumb/BATDR-BLW_Male_Lost_One_Render_with_Pipe_%28%40MLSpence3D%29.png/300px-BATDR-BLW_Male_Lost_One_Render_with_Pipe_%28%40MLSpence3D%29.png?9089f7
+     2  BatDR & B:LW (Male)  ->  https://bendy.wiki.gg/images/thumb/BATDR-BLW_Male_Lost_One_Render_with_Pipe_%28%40MLSpence3D%29.png/599px-BATDR-BLW_Male_Lost_One_Render_with_Pipe_%28%40MLSpence3D%29.png?9089f7
+     ?  linked picture  ->  https://bendy.wiki.gg/wiki/File:BATDR_Female_Lost_One_Render_with_Pipe_(@MLSpence3D).png
+   270  BatDR (Female)  ->  https://bendy.wiki.gg/images/thumb/BATDR_Female_Lost_One_Render_with_Pipe_%28%40MLSpence3D%29.png/300px-BATDR_Female_Lost_One_Render_with_Pipe_%28%40MLSpence3D%29.png?e9417e
+     2  BatDR (Female)  ->  https://bendy.wiki.gg/images/thumb/BATDR_Female_Lost_One_Render_with_Pipe_%28%40MLSpence3D%29.png/600px-BATDR_Female_Lost_One_Render_with_Pipe_%28%40MLSpence3D%29.png?e9417e
+     ?  linked picture  ->  https://bendy.wiki.gg/wiki/File:BATIM_Lost_One_Gent_Pipe_Render_(@Kal-el).png
+   236  BatIM  ->  https://bendy.wiki.gg/images/thumb/BATIM_Lost_One_Gent_Pipe_Render_%28%40Kal-el%29.png/300px-BATIM_Lost_One_Gent_Pipe_Render_%28%40Kal-el%29.png?7b67b6
+     2  BatIM  ->  https://bendy.wiki.gg/images/thumb/BATIM_Lost_One_Gent_Pipe_Render_%28%40Kal-el%29.png/600px-BATIM_Lost_One_Gent_Pipe_Render_%28%40Kal-el%29.png?7b67b6
+    55  NoticeTemplate-icon.png  ->  https://bendy.wiki.gg/images/thumb/NoticeTemplate-icon.png/55px-NoticeTemplate-icon.png?b41f17
+     2  NoticeTemplate-icon.png  ->  https://bendy.wiki.gg/images/thumb/NoticeTemplate-icon.png/110px-NoticeTemplate-icon.png?b41f17
+     ?  linked picture  ->  https://bendy.wiki.gg/wiki/File:BATDR_Steam_Achievement_Icon_-_Back_To_The_Puddles.jpg
+    50  BATDR Steam Achievement Icon - Back To The Puddles.jpg  ->  https://bendy.wiki.gg/images/thumb/BATDR_Steam_Achievement_Icon_-_Back_To_The_Puddles.jpg/50px-BATDR_Steam_Achievement_Icon_-_Back_To_The_Puddles.jpg?b0d0c6
+     2  BATDR Steam Achievement Icon - Back To The Puddles.jpg  ->  https://bendy.wiki.gg/images/thumb/BATDR_Steam_Achievement_Icon_-_Back_To_The_Puddles.jpg/100px-BATDR_Steam_Achievement_Icon_-_Back_To_The_Puddles.jpg?b0d0c6
+[18 pictures; fetch good ones with: gm add NNN https://bendy.wiki.gg/wiki/Lost_Ones_(enemies) ADDRESS ...]

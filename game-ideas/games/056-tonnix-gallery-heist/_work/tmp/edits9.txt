@@ -1,0 +1,55 @@
+@@00-overview.md
+<<<
+all 182 written Steam reviews, 20 forum threads and four guide sites.
+===
+all 182 written Steam reviews, 22 forum threads and four guide sites.
+>>>
+@@06-sound-and-music.md
+<<<
+three of the 20 forum threads read are about it.
+===
+three of the 22 forum threads read are about it.
+>>>
+@@08-what-players-liked.md
+<<<
+(83 positive, 99 negative) and 20 forum threads.
+===
+(83 positive, 99 negative) and 22 forum threads.
+>>>
+@@09-what-players-disliked.md
+<<<
+(all read) and 20 forum threads.
+===
+(all read) and 22 forum threads.
+>>>
+@@12-sources.md
+<<<
+| Sure | 182 player reviews, 20 forum threads |
+===
+| Sure | 182 player reviews, 22 forum threads |
+>>>
+<<<
+Read: 20 threads at `https://steamcommunity.com/app/5644030/discussions/0/NUMBER/` with these numbers:
+===
+Read: 22 threads at `https://steamcommunity.com/app/5644030/discussions/0/NUMBER/` with these numbers:
+>>>
+<<<
+358762728126657593, 358762988944027594, 358762988943993177
+===
+358762728126657593, 358762988944027594, 358762988943993177, 358762728126679709, 563676416987710043
+>>>
+<<<
+From them: public rooms on 16 December, freezes, microphone help, lock-in bug, wish for a hide-and-seek mode, criticism of the new arrest ring, no inverted camera, AI debate, a big streamer's visit.
+===
+From them: public rooms on 16 December, freezes, microphone help, lock-in bug, wish for a hide-and-seek mode, criticism of the new arrest ring, no inverted camera, AI debate, a big streamer's visit, a wish for guards' jobs, the long cell tasks, the lost-items box, the developer's list of ideas.
+>>>
+<<<
+**Not read: 21 threads and the comments under the two posts.** The site asked for long pauses, because many readers use it at once.
+===
+**Not read: 19 threads and the comments under the two posts.** The site asked for long pauses, because many readers use it at once.
+>>>
+<<<
+| steamcommunity.com | long pauses | 21 threads, players' screenshots |
+===
+| steamcommunity.com | long pauses | 19 threads; only a handful of the players' screenshots were fetched |
+>>>

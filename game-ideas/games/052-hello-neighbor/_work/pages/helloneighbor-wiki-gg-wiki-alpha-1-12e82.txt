@@ -1,0 +1,244 @@
+ADDRESS: https://helloneighbor.wiki.gg/wiki/Alpha_1
+READ ON: 2026-12-25
+
+# Hello Neighbor Alpha 1 - Hello Neighbor Wiki
+
+From Hello Neighbor Wiki
+
+(Redirected from Alpha 1)
+
+Jump to navigation Jump to search
+| | You've found the Lost and Found bin! The content on this page is cut or otherwise unused from it's intended product/media DO NOT TREAT IT AS CANON!
+
+## Hello Neighbor Alpha 1
+
+## Version Facts
+
+### Release Date
+
+October 26, 2016
+
+### Features
+- Intro cutscene
+- Basement cutscene
+- Carnival tutorial
+- Train and tracks
+- Two accessible floors
+- Elevator
+- Sharkotron
+- No entry to the basement
+- Hammer is a key object
+- Hiding works unless the Neighbor is in attack mode
+- Old art style
+
+### Build Number
+
+3
+
+Release Chronology
+| Previous | Next
+| | Hello Neighbor Alpha 1.5
+
+Hello Neighbor Alpha 1 is an alpha version of Hello Neighbor.
+
+## Contents
+- 1 Plot
+- 2 Gameplay
+- 2.1 Lockpick Method
+- 2.2 Copper Key Method
+- 3 Ending
+- 4 Trivia
+- 5 Gallery
+- 5.1 The Player's House
+- 5.2 The Neighbor's House
+- 5.3 Ending
+- 5.4 Other
+- 5.5 Early Screenshots
+- 5.6 Concept Art
+
+## Plot
+
+The player is in their car, driving to their new house. The Neighbor picks up a pair of binoculars and goes upstairs before observing the player through a window. The player unlocks their house, moves their belongings inside, and then takes a nap.
+
+## Gameplay
+
+The Neighbor's house in this version was designed with the Neighbor's AI in mind. The Neighbor will not hesitate to utilize shortcuts and make predictions to attempt to cut the player off, making completing Alpha 1 a challenge. Notably, the Neighbor can see through walls and obstacles while chasing the player, making it impossible to hide while he is directly in pursuit.
+
+Once the player has been caught or slept several times, the player is transported to one of two cutscenes:
+
+The first is a cutscene in which the Neighbor is shown entering his basement into what looks and sounds like a city street. Out of view there is the sound of a car crash and a wheel rolls out from the door. The Neighbor then walks out and shuts the door, seemingly unfazed from the incident.
+
+The second is a tutorial "nightmare" sequence, where they will find themself in what appears to be a carnival. The Neighbor is nearby, covering his face. The player is given the option to hide in one of two places: inside of a wardrobe, or under a bed. After some time passes, the Neighbor will check the other hiding spot, failing to find the player, before the screen fades to white and the player returns to the regular game.
+
+Below are the two primary strategies for getting into the basement.
+
+### Lockpick Method
+
+Break the front window in The Neighbor's house and let him chase you into your own house, quickly run out and close your front door and he should get stuck in there, so that you will have the whole house for yourself (optional). Go in through the back entrance and turn the valve on the large furnace. This will freeze the water and disarm the Sharkotron in the flooded room upstairs. You don't have to close the back door when exiting the room because the Neighbor will become suspicious and will go to the boiler room, after realizing the valve has been tampered with (closing the door will make him go the other way). It is also recommended to turn off the electricity to neutralize any security cameras which get the Neighbor's attention (you don't have to do this). Go upstairs, walk across the frozen ice, reach the door, and keep exploring. After a while, you will find the CCTV control room (it is adjacent to the second floor living room). Take the lockpick on the control room desk and retrieve the hammer inside the garage, or the crowbar under the Neighbor's bed in the bedroom (not recommended). Go to the basement door and use either the hammer or the crowbar to take off the wooden boards and the lockpick on the copper lock. Open the door to reveal the ending.
+
+### Copper Key Method
+
+Turn the valve on the furnace and do NOT turn off the electricity (you will find out why). Go upstairs and take the bell on the half-sunken drawer in the flooded room. Bring it to the pole that requires the bell in the grave room downstairs. Take the shovel from the open compartment on the wall, dig up the dirt to find a coffin. Remove the coffin lid and pick up the mannequin teacher. Take the mannequin teacher to the classroom upstairs and place it near the blackboard. Solve the math equations with the numbers on the teacher's desk and in the drawers. After solving the equations, you will receive the toy rifle that can be used to break windows like in the other alphas (but in this case, plays the most important role). Make sure the electricity is not turned off as it is needed for the rifle range. Go to the rifle range (it is the room after the flooded room). Try to get at least 3-4 points to obtain the silver key, then use it on the silver lock on the gate. Open the wooden door to find yourself in the storage room. At the end of the storage room is a wall of exposed bricks. Find the jackhammer in the upstairs bathroom with the large hole in the floor. Go back to the exposed wall and use the jackhammer to drill through the bricks then proceed through the door. You will find yourself in the children room. The room is filled with different objects like a teddy, a mannequin, toy blocks, and children’s drawings pinned onto the walls. In the middle of the room is a baby crib. In it, you will find a copper heart-shaped key. A door on one of the walls leads out the side of the house, jump out of this door. Go to the basement door and take off the wooden boards with either the crowbar or the hammer and use the copper heart-shaped key on the copper lock. Open the door to reveal the ending.
+
+## Ending
+
+When the player opens the basement door, a cutscene will begin. The door slowly opens revealing a bright light coming from inside. Before the player can enter the basement, The Neighbor intervenes and slams the door shut, before rushing into the player and seemingly knocking them out. The player soon wakes up in an open coffin buried in the ground, before the Neighbor drops the coffin lid and the game abruptly ends.
+
+## Trivia
+- Alpha 1 was the first version to have a second floor and working inventory.
+- Alpha 1 is the first version to feature an elevator.
+- It is the only version to feature a working elevator.
+- The Neighbor's running speed in Alpha 1 is the slowest out of all versions. He is slower than the player even when the player is walking.
+- A hidden pause menu can be discovered by pressing the M key while in-game. This menu is mostly functional aside from some graphics settings.
+- All four types of bulbs that are found in the player's and Neighbor's lights can be picked up and placed into any light. This includes the three tube lightbulbs (long white, short white, red)
+- All gameplay takes place in the same map. The hiding tutorial is hidden under the ground, and the car crash cutscene occurs in a duplicate of the player's and Neighbor's houses out of bounds. These can both be seen by leaving the playable area using the trash can flying glitch.
+- Many development concepts from this version of the game have been revealed by the game designer (Nikita Kolesnikov) since release.
+- The train, which would not appear again until Alpha 4 and subsequent versions, was planned to be used by the player to access different parts of the Neighbor's house.
+- Based on a concept floor plan of the Alpha 1 house, there were plans for six floors. In the playable game, access to the third floor is entirely obstructed by furniture.
+- The coffin would have been a portal that transported the player to the third floor.
+- The teacher mannequin would have been located on the third floor in the "room with mannequins".
+- Alpha 1 was the first version to include the Sharkotron. It can be found in the flooded room upstairs, quickly swimming around in circles and patrolling the room. If the player approaches the water, the Sharkotron will swim around more erratically and pay special attention to their location. If the player goes into the water, the Sharkotron will instantly turn around and make a beeline for them, and should it catch them, it will send them out of the Neighbor's house.
+- Eating a banana triggers an unused function to make the player and the Neighbor slip on banana peels. This function is incredibly broken and unfinished, and it can cause many strange and game-breaking glitches depending on when and where you slip.
+- An odd glitch can occur in which the Neighbor chases the player into their house. He will remain stationary until the player sleeps, or gets caught by the Sharkotron.
+- The ending in Alpha 1 is very similar to the Prototype ending where the player attempts to open the basement door only to be caught by the Neighbor and buried alive.
+- For a while, it was theorized that the player was going to have a model in Alpha 1, as you can find an early model in the Mod Kit listed as "player_body_old". However, this theory has been proven false. For more information on this player model, please visit Pre-Nicky Player.
+- There is a very buggy and unfinished version of saving and loading present in Alpha 1. You can save by pressing 7, and when loading the game next time, a "Load" button will be present on the title screen. It causes many strange bugs and glitches and can even cause the game to crash every time you load the save file.
+- You can delete the save file by going to the "localappdata" folder for the game and deleting the .dat file found inside.
+- In the modkit resources, inside the blend file for the alpha 2 basement corridor (and the ladder) 2 image files, which because of how images work in blender, its previews are the only thing that can be seen, are most likely updated versions of the alpha 1 concept floor plans dating from the 21 of April of 2016 this due to their directories being set in "E:PROJECTS\Hello_Neighbour\graphics\objects\lena\NEW house neigbour\ref\".
+- this would also confirm of why the layout from the models doesn't quite match the layout from the concept floor plans, as its possible the house used as reference a newer version of the concept floor plans.
+
+## Gallery
+
+### The Player's House
+
+Exterior.
+
+Entrance hall.
+
+Bedroom.
+
+### The Neighbor's House
+
+Exterior.
+
+Front porch and double doors.
+
+Entrance hall.
+
+Garage.
+
+Living room.
+
+Basement door.
+
+Side hall adjacent to garage.
+
+Side hall adjacent to grave room.
+
+Main hallway.
+
+Elevator doors on the first floor.
+
+Elevator cab.
+
+Dining room.
+
+Kitchen.
+
+Bedroom.
+
+Bathroom.
+
+Boiler room.
+
+Side door.
+
+Grave room.
+
+Flooded room.
+
+Hallway adjacent to rifle range and classroom.
+
+Rifle range.
+
+Classroom.
+
+Side hall adjacent to classroom.
+
+Staircase to the third floor.
+
+Hallway adjacent to storage room.
+
+Elevator doors on the second floor.
+
+Second floor living room.
+
+CCTV control room.
+
+Second floor bathroom.
+
+Storage room.
+
+Exposed brick wall in the storage room.
+
+Children's room.
+
+### Ending
+
+A bright light coming from the open basement door.
+
+The Neighbor shutting the basement door before the player can enter.
+
+The Neighbor burying the player alive.
+
+### Other
+
+Basement cutscene.
+
+Carnival tutorial.
+
+The unused pause menu.
+
+Duplicate houses. (before cutscene)
+
+(Very Old) Concept floor plan for the rest of the floors.
+
+labeled as "HOUSE" this is a texture-less old version of the first floor.
+
+### Early Screenshots
+
+### Concept Art
+
+View or edit this template
+
+Builds of Hello Neighbor
+
+Alpha
+
+Hello Neighbor Early Pre-Alpha • Hello Neighbor Pre-Alpha • Hello Neighbor Alpha 1 • Hello Neighbor Alpha 1.5 • Hello Neighbor Early Alpha 2 • Hello Neighbor Alpha 2 • Hello Neighbor Alpha 3 • Hello Neighbor Alpha 3.5 • Hello Neighbor Alpha 4
+
+Beta
+
+Hello Neighbor Beta 1 • Hello Neighbor Beta 2 • Hello Neighbor Beta 3
+
+Full Release
+
+Hello Neighbor Xbox Disc Build • Hello Neighbor Pre-release Build
+
+Other / Misc
+
+DevGamm (Hello Neighbor) • Trailer Test • Hello Neighbor Early Prototype • Hello Neighbor Prototype • Hello Bendy
+
+Retrieved from "https://helloneighbor.wiki.gg/wiki/Hello_Neighbor_Alpha_1?oldid=57150"
+
+Categories:
+- Alpha 1
+- Hello Neighbor
+- Versions
+- Gameplay
+- Games
+- Cut content
+- Neighbors house
+
+Hidden category:
+- Pages with navboxes

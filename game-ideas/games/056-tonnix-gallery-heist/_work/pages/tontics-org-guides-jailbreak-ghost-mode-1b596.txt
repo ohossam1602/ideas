@@ -1,0 +1,69 @@
+ADDRESS: https://tontics.org/guides/jailbreak-ghost-mode/
+READ ON: 2026-12-25
+
+# Tontics: Gallery Heist Jailbreak & Ghost Mode
+
+# Tontics: Gallery Heist jailbreak and ghost mode
+
+Checked 2026-12-17 · sources at the bottom of the page
+
+Getting caught is not the end of your round. A teammate can shoulder-charge the guard carrying you so they drop you; in the cell you can work a mini-game to escape; and if you drop out of the match you return as a ghost that only your own team can see and hear.
+
+Looking down on the holding cells; a prompt reads "Locked — access card needed". Screenshot from the Steam store page.
+
+## From arrest to cell
+- A guard grabs you and throws you over a shoulder.
+- On the way to the holding cell, any teammate who reaches the guard can CHARGE (shoulder-tackle) them, and the guard drops you. This is the "Dirty Harry" achievement. The wiki gives the key as T or middle mouse.
+- If nobody stops the guard, you are locked in the cell with any other caught thieves.
+
+Two guards in the security wing next to the cells, with Drop and Throw prompts on screen. Screenshot from the Steam store page.
+
+## Breaking out of the cell
+
+Steam's description says to "crack the mini games in the cell and escape in the chaos". The fan wiki describes one as a rhythm block-stacking game: press the button to drop each block onto the one below, and a misaligned stack resets your progress. The Steam store page also shows a slide-the-pieces picture puzzle screen; which situations trigger which puzzle is not documented.
+
+Teammates can also free you from outside. "Companion" unlocks the first time you free a teammate from the cell, and "The Great Escape" for freeing every teammate at once — so a group rescue is possible.
+
+A slide puzzle screen: "Click the pieces to slide them and complete the picture", with a portrait scrambled into tiles. Screenshot from the Steam store page.
+
+## Guards: defending the cell
+
+A full cell is bait. "The Trap Closed" is the Security achievement for catching a thief who came to free a friend, so a guard who waits near the cells can turn a rescue into another arrest. Remember each catch still uses one of your three arrests. More in the Security guide.
+
+## Ghost mode
+
+If you drop out of a match, Steam's description says you "come back as a ghost, watch the whole heist unfold and keep talking with your teammates". The developer's "Why is he a ghost?" Short adds that only your own team can see you. The wiki says ghosts can move freely and talk but cannot pick up tools, paint or tackle until the next round. Ghost mode is a spectator state, not a separate game mode.
+
+Why is he a ghost? Ghost mode in one clip: only your own team can see you after you drop out. Posted 2026-12-12 on the developer's YouTube channel @tonticsgame. Watch on YouTube
+
+## Questions people ask
+
+How do I break out of jail in Tontics?
+
+Complete the cell mini-game, or have a teammate free you. Steam confirms the cell mini-games; the fan wiki describes a block-stacking one.
+
+How do I save a teammate who is being carried?
+
+Shoulder-charge the guard carrying them (the "Dirty Harry" achievement). The wiki lists T or middle mouse for CHARGE.
+
+Can ghosts talk?
+
+Yes, to their own team, according to the Steam description and the developer's ghost Short.
+
+Can I rejoin after disconnecting?
+
+You come back as a ghost for the rest of the heist. The wiki says to rejoin with the same lobby code.
+
+## Sources
+
+Steam's description gives me the outline — carried to a cell, crack the mini games, escape in the chaos, return as a ghost — and four achievements pin down the details: Dirty Harry, Companion, The Great Escape and The Trap Closed. For the mini-game mechanics I only have the fan wiki's description, so I keep that part short and label it, rather than inventing controls.
+
+Limitation: the cell mini-game details and the CHARGE cooldown come from one fan wiki and may change with patches.
+- Steam store page, Tontics: Gallery Heist — carrying, cell mini-games, ghost description, slide puzzle screenshot (checked 2026-12-18)
+- Steam achievement stats (historical table captured 17 Dec 2026) — Dirty Harry, Companion, The Great Escape, The Trap Closed (checked 2026-12-18)
+- YouTube Short: Why is he a ghost? — ghost visible only to own team (checked 2026-12-17)
+- tonticsgalleryheist.wiki (independent fan wiki) — block-stacking mini-game, CHARGE key, ghost abilities, rejoin by code (wiki only) (checked 2026-12-18)
+
+## Keep reading
+
+Thief guide Avoid the cell in the first place. Voice chat How ghosts and teammates stay in touch. Achievements Companion, The Great Escape and more.

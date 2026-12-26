@@ -1,0 +1,14 @@
+import json,io,sys,re
+sys.stdout=io.TextIOWrapper(sys.stdout.buffer,encoding='utf-8')
+R=[json.loads(l) for l in open('reviews/raw.jsonl',encoding='utf-8')]
+def show(label,pat,n=5,mx=240):
+    rx=re.compile(pat,re.I)
+    c=[r for r in R if r["kind"]=="positive" and r["language"]=="english" and rx.search(r["text"]) and 25<len(r["text"])<mx]
+    c.sort(key=lambda r:-r["helpful"])
+    print("==",label,len(c))
+    for r in c[:n]: print(r["n"],r["helpful"],r["text"].replace("\n"," ")[:mx])
+show("story",r"\bstory\b.{0,40}(good|great|love|interesting|amazing)|(good|great|love|interesting|amazing).{0,30}\bstory\b")
+show("patch",r"(patch|update)(es|s|d)?\b.{0,60}(better|good|great|fixed|improv)|(better|fixed).{0,40}(patch|update)")
+show("mods",r"\bmods?\b")
+show("cutscene",r"cut.?scenes?|animation")
+show("pets",r"pet (the )?(dog|cat)|\bcat\b.{0,30}(love|cute)")

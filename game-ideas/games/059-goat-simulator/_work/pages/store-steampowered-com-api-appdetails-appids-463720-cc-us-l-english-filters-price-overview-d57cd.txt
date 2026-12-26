@@ -1,0 +1,49 @@
+ADDRESS: https://store.steampowered.com/api/appdetails?appids=463720&cc=us&l=english&filters=price_overview,basic
+READ ON: 2026-12-25
+
+{
+ "463720": {
+  "success": true,
+  "data": {
+   "type": "dlc",
+   "name": "Goat Simulator: Waste of Space",
+   "steam_appid": 463720,
+   "required_age": 0,
+   "is_free": false,
+   "controller_support": "full",
+   "detailed_description": "Goat simulation is finally leaving the planet where it was once conceived to explore the endless possibilities of space (Though we only had time to explore some of them)<br><br>You no longer have to fantasize about colonizing space as a simulated goat. Your dreams have finally come true! <br><br>Key features<br><br><ul class=\"bb_ul\"><li>Visit space today or get old waiting for that other space game that you already paid for<br></li><li>Crowdfund a space colony and get other people to pay for it and do all the work!<br></li><li>Endless space full of planets to visit. but seriously it would take forever to go there so why bother<br></li><li>There is one planet nearby though. Go to that one<br></li><li>Fly and shoot stuff in space, because nobody makes games about flying and shooting in space anymore<br></li><li>Learn how to be a real bridge commander like that spock dude from mars or whatever<br></li><li>The biggest map in goat simulator history, filled to the brim with exclusive content. I know PR. Hire me Valve!<br></li><li>No crew member will be left unromanced</li></ul>",
+   "about_the_game": "Goat simulation is finally leaving the planet where it was once conceived to explore the endless possibilities of space (Though we only had time to explore some of them)<br><br>You no longer have to fantasize about colonizing space as a simulated goat. Your dreams have finally come true! <br><br>Key features<br><br><ul class=\"bb_ul\"><li>Visit space today or get old waiting for that other space game that you already paid for<br></li><li>Crowdfund a space colony and get other people to pay for it and do all the work!<br></li><li>Endless space full of planets to visit. but seriously it would take forever to go there so why bother<br></li><li>There is one planet nearby though. Go to that one<br></li><li>Fly and shoot stuff in space, because nobody makes games about flying and shooting in space anymore<br></li><li>Learn how to be a real bridge commander like that spock dude from mars or whatever<br></li><li>The biggest map in goat simulator history, filled to the brim with exclusive content. I know PR. Hire me Valve!<br></li><li>No crew member will be left unromanced</li></ul>",
+   "short_description": "Goat simulation is finally leaving the planet where it was once conceived to explore the endless possibilities of space (Though we only had time to explore some of them)You no longer have to fantasize about colonizing space as a simulated goat. Your dreams have finally come true!",
+   "fullgame": {
+    "appid": "265930",
+    "name": "Goat Simulator"
+   },
+   "supported_languages": "English<strong>*</strong>, French, Italian, German, Spanish - Spain, Arabic, Japanese, Korean, Polish, Portuguese - Brazil, Russian, Simplified Chinese, Traditional Chinese, Turkish<br><strong>*</strong>languages with full audio support",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/463720/header.jpg?t=1501885075",
+   "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/463720/capsule_231x87.jpg?t=1501885075",
+   "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/463720/capsule_184x69.jpg?t=1501885075",
+   "website": "http://goat-simulator.com/",
+   "pc_requirements": {
+    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li><strong>OS *:</strong> Windows XP (SP3), Windows Vista (SP2), Windows 7, Windows 8<br></li><li><strong>Processor:</strong> Intel Core 2 Duo, AMD Athlon X2, or equal at 1.6GHz or better<br></li><li><strong>Graphics:</strong> DirectX 9.0c-compatible, SM 3.0-compatible<br></li><li><strong>Sound Card:</strong> DirectX 9.0c-compatible, 16-bit</li></ul>",
+    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li><strong>OS *:</strong> Windows 7 or 8<br></li><li><strong>Processor:</strong> QuadCore 2.0 GHz +<br></li><li><strong>Graphics:</strong> DirectX 9.0c-compatible, SM 3.0-compatible, 512MB VRAM+; NVIDIA GeForce 8800 GTS or better<br></li><li><strong>Sound Card:</strong> DirectX 9.0c-compatible, 16-bit</li></ul>"
+   },
+   "mac_requirements": {
+    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li><strong>OS:</strong> OS X 10.7<br></li><li><strong>Processor:</strong> 1,4 GHz Intel i5, 2.0 GHz Dual Core<br></li><li><strong>Graphics:</strong> Intel HD Graphics 4000<br></li><li><strong>Additional Notes:</strong> MacBook Pro 2011, iMac 2011, MacBook Air 2012</li></ul>",
+    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li><strong>OS:</strong> OS X 10.8<br></li><li><strong>Processor:</strong> 2 GHz Intel i5 Processor<br></li><li><strong>Graphics:</strong> Intel HD Graphics 5000<br></li><li><strong>Additional Notes:</strong> 2013 models or better</li></ul>"
+   },
+   "linux_requirements": {
+    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li><strong>OS:</strong> Ubuntu 12.04 LTS<br></li><li><strong>Processor:</strong> 2.0 GHz Dual Core Processor<br></li><li><strong>Graphics:</strong> Shader Model 3.0, 256 MB VRAM<br></li><li><strong>Additional Notes:</strong> We recommend using proprietary NVIDIA/AMD drivers</li></ul>",
+    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li><strong>OS:</strong> Ubuntu 12.04 LTS<br></li><li><strong>Processor:</strong> 2.0 GHz Quad Core Processor<br></li><li><strong>Graphics:</strong> Shader Model 3.0, 512 MB VRAM<br></li><li><strong>Additional Notes:</strong> We recommend using proprietary NVIDIA/AMD drivers</li></ul>"
+   },
+   "legal_notice": "Goat Simulator game code, audio materials, and visual materials © Coffee Stain Publishing AB.",
+   "price_overview": {
+    "currency": "USD",
+    "initial": 499,
+    "final": 99,
+    "discount_percent": 80,
+    "initial_formatted": "$4.99",
+    "final_formatted": "$0.99"
+   }
+  }
+ }
+}

@@ -1,0 +1,261 @@
+ADDRESS: https://www.pcgamingwiki.com/wiki/Bramble:_The_Mountain_King
+READ ON: 2026-12-25
+
+# Bramble: The Mountain King
+
+- Page
+- Discussion
+- Read
+- View source
+- View history
+
+# Bramble: The Mountain King
+
+From PCGamingWiki, the wiki about fixing PC games
+
+Bramble: The Mountain King
+
+| Developers
+| | Dimfrost Studio
+| Publishers
+| Current | Maximum Entertainment
+| Former | Merge Games
+| Engines
+| | Unreal Engine 4[Note 1]
+| Release dates
+| Windows | April 27, 2023
+| Reception
+| Metacritic | 77
+| OpenCritic | 79
+| Taxonomy
+| Monetization | One-time game purchase
+| Microtransactions | None
+| Modes | Singleplayer
+| Pacing | Real-time
+| Perspectives | Third-person, Cinematic camera
+| Controls | Direct control
+| Genres | Adventure, Platform, Puzzle
+| Art styles | Realistic, Stylized
+| Themes | Dark, Fantasy, Horror
+
+| ## Contents; 1 Availability; 1.1 Version differences; 1.2 Demo; 2 Monetization; 2.1 Microtransactions; 3 Game data; 3.1 Configuration file(s) location; 3.2 Save game data location; 3.3 Save game cloud syncing; 4 Video; 4.1 Ultra-widescreen; 5 Input; 6 Audio; 6.1 Localizations; 7 VR support; 8 Other information; 8.1 API; 8.2 Middleware; 9 System requirements; 10 Notes; 11 References
+
+Bramble: The Mountain King is a singleplayer third-person and cinematic camera adventure, platform and puzzle game.
+
+General information
+
+Publisher Discord server
+
+GOG.com Community Discussions
+
+GOG.com Support Page
+
+Steam Community Discussions
+
+## Availability
+| Source | DRM | Notes | Keys | OS
+| Epic Games Store | | | |
+| GamersGate | | | |
+| GOG.com | | Digital Deluxe Edition also available. | |
+| Green Man Gaming | | | |
+| Microsoft Store | | Xbox Play Anywhere | |
+| Steam | | Digital Deluxe Edition also available. | |
+
+### Version differences
+
+The Digital Deluxe Edition includes the base game, the digital artbook and soundtrack.
+
+### Demo
+
+A demo is available on Steam.
+
+## Monetization
+| Type | Notes
+| One-time game purchase | The game requires an upfront purchase to access.
+
+### Microtransactions
+| Type | Notes
+| No microtransactions | The game does not contain microtransactions.
+
+## Game data
+
+### Configuration file(s) location
+| System | Location
+| Windows | %LOCALAPPDATA%\Bramble_TMK\Saved\Config\WindowsNoEditor\
+| Steam Play (Linux) | <SteamLibrary-folder>/steamapps/compatdata/1623940/pfx/[Note 2]
+
+### Save game data location
+| System | Location
+| Windows | %LOCALAPPDATA%\Bramble_TMK\Saved\SaveGames\
+| Microsoft Store | %LOCALAPPDATA%\Packages\MergeGamesLimited.BrambleTheMountainKing_j1rzjmssdh5zy\SystemAppData\wgs
+| Steam Play (Linux) | <SteamLibrary-folder>/steamapps/compatdata/1623940/pfx/[Note 2]
+
+### Save game cloud syncing
+| System | Native | Notes
+| Epic Games Launcher | |
+| GOG Galaxy | |
+| Steam Cloud | |
+| Xbox Cloud | |
+
+## Video
+| Graphics feature | State | Notes
+| Widescreen resolution | |
+| Multi-monitor | |
+| Ultra-widescreen | | See Ultra-widescreen. Lyall's fix is another alternative.
+| 4K Ultra HD | |
+| Field of view (FOV) | |
+| Windowed | |
+| Borderless fullscreen windowed | |
+| Anisotropic filtering (AF) | |
+| Anti-aliasing (AA) | | TAA
+| High-fidelity upscaling | | See the glossary page for potential workarounds.
+| Frame generation | | See the glossary page for potential workarounds.
+| Vertical sync (Vsync) | |
+| 60 FPS and 120+ FPS | | Optional FPS Cap from 30 up to 240 FPS (slider complete to the left = unlimited)
+| High dynamic range display (HDR) | | See the engine page to force native HDR output, or the glossary page for other alternatives.
+| Ray tracing (RT) | |
+| Color blind mode | | Deuteranopia, Protanopia, and Tritanopia filters, and a slider for filter intensity.
+
+The game engine may allow for manual configuration of the game via its variables. See the Unreal Engine 4 page for more details.
+
+### Ultra-widescreen
+
+Vert- by default.
+
+Use Universal Unreal Unlocker to remove black bars.
+| Change FOV scaling
+| Add the following to Engine.ini located in %LOCALAPPDATA%\Bramble_TMK\Saved\Config\WindowsNoEditor\: [/script/engine.localplayer] AspectRatioAxisConstraint=AspectRatio_MaintainYFOV
+
+## Input
+| Keyboard and mouse | State | Notes
+| Remapping | |
+| Mouse sensitivity | |
+| Mouse acceleration | |
+| Mouse input in menus | |
+| Keyboard and mouse prompts | |
+| Mouse Y-axis inversion | |
+| Controller | |
+| Controller support | |
+| Full controller support | |
+| Controller remapping | |
+| Controller sensitivity | |
+| Controller Y-axis inversion | | Y-axis inversion for aim and inspection, not for camera movement.
+| Controller types | |
+| XInput-compatible controllers | |
+| Xbox button prompts | |
+| Impulse Trigger support | |
+| DirectInput-compatible controllers | |
+| Directinput button prompts | |
+| PlayStation controllers | | DualShock 4, DualSense
+| PlayStation button prompts | |
+| Motion sensors support | |
+| Light bar support | |
+| Adaptive trigger support | | Wired
+| DualSense haptic feedback support | | Wired only.
+| Connection modes | Wired
+| Nintendo controllers | |
+| Nintendo button prompts | |
+| Face button layout support | |
+| Motion sensors support | |
+| Connection modes |
+| Other controller(s) | |
+| Peripheral devices support | |
+| Additional button prompts | |
+| Additional information | |
+| Controller hotplugging | |
+| Input prompt override | |
+| Haptic feedback | |
+| Simultaneous controller+KB/M | |
+
+## Audio
+| Audio feature | State | Notes
+| Separate volume controls | | Master, Effects, Music, Narration volume sliders.
+| Surround sound | | 7.1 support.
+| Subtitles | |
+| Closed captions | |
+| Mute on focus lost | |
+| Royalty free audio | |
+
+### Localizations
+| Language | UI | Audio | Sub | Notes
+| English | | | |
+| Arabic | | | | Fan translation by AG Group, download.
+| Simplified Chinese | | | |
+| Traditional Chinese | | | |
+| Finnish | | | |
+| French | | | |
+| German | | | |
+| Indonesian | | | | Fan translation by IGTC Team, download.
+| Italian | | | |
+| Japanese | | | |
+| Korean | | | |
+| Norwegian | | | |
+| Persian | | | | Fan translation by Parsi Negar Team, download.
+| Polish | | | |
+| Portuguese | | | |
+| Brazilian Portuguese | | | |
+| Russian | | | |
+| Russian | | | | Fan localization by Mechanics VoiceOver, download.
+| Spanish | | | |
+| Swedish | | | |
+| Turkish | | | |
+| Ukrainian | | | |
+
+## VR support
+| 3D modes | State | Notes
+| Native 3D | | Dual-View Rendering (3D Ultra) and Single-View Depth Reprojection (3D+). Use TrueGame for Acer SpatialLabs and NewAxis for TrueGame mods on other Eye-Tracked Lightfield displays.
+
+## Other information
+
+### API
+| Technical specs | Supported | Notes
+| Direct3D | 11 |
+| Executable | 32-bit | 64-bit | Notes
+| Windows | | |
+
+### Middleware
+| | Middleware | Notes
+| Physics | PhysX |
+
+## System requirements
+| Windows
+| | Minimum | Recommended
+| Operating system (OS) | 10 |
+| Processor (CPU) | Intel Core i5-2300 AMD FX-4350 | Intel Core i5-4590
+| System memory (RAM) | 4 GB | 8 GB
+| Storage drive (HDD/SSD) | 8 GB |
+| Video card (GPU) | Nvidia GeForce GTX 570 AMD Radeon HD 7850 1 GB (Nvidia), 2 GB (AMD) of VRAM DirectX 11 compatible | Nvidia GeForce GTX 1660
+
+A 64-bit operating system is required.
+
+## Notes
+- ↑ Unreal Engine 4 engine build: 4.27.2
+- ↑ 2.0 2.1 Notes regarding Steam Play (Linux) data:
+- File/folder structure within this directory reflects the path(s) listed for Windows and/or Steam game data.
+- Games with Steam Cloud support may also store data in ~/.steam/steam/userdata/<user-id>/1623940/.
+- Use Wine's registry editor to access any Windows registry paths.
+- The app ID (1623940) may differ in some cases.
+- Treat backslashes as forward slashes.
+- See the glossary page for details on Windows data paths.
+
+## References
+- ↑ Verified by User:Baronsmoki on 2024-05-24
+
+Categories:
+- Windows
+- One-time game purchase
+- No microtransactions
+- Singleplayer
+- Real-time
+- Third-person
+- Cinematic camera
+- Direct control
+- Adventure
+- Platform
+- Puzzle
+- Realistic
+- Stylized
+- Dark
+- Fantasy
+- Horror
+- Games

@@ -1,0 +1,53 @@
+     ?  og:image  ->  https://bendy.wiki.gg/images/Menu_archives.png?5c7f13
+     ?  -  ->  https://commons.wiki.gg/images/Network_indiedeals_logo.png?f0e20f
+     ?  linked picture  ->  https://bendy.wiki.gg/wiki/File:Menu_archives.png
+   270  Menu archives.png  ->  https://bendy.wiki.gg/images/thumb/Menu_archives.png/300px-Menu_archives.png?5c7f13
+     2  Menu archives.png  ->  https://bendy.wiki.gg/images/thumb/Menu_archives.png/600px-Menu_archives.png?5c7f13
+    55  NoticeTemplate-icon.png  ->  https://bendy.wiki.gg/images/thumb/NoticeTemplate-icon.png/55px-NoticeTemplate-icon.png?b41f17
+     2  NoticeTemplate-icon.png  ->  https://bendy.wiki.gg/images/thumb/NoticeTemplate-icon.png/110px-NoticeTemplate-icon.png?b41f17
+     ?  linked picture  ->  https://bendy.wiki.gg/wiki/File:BATIM_Ink_Demon_Concept_Art.png
+    92  BATIM Ink Demon Concept Art.png  ->  https://bendy.wiki.gg/images/thumb/BATIM_Ink_Demon_Concept_Art.png/92px-BATIM_Ink_Demon_Concept_Art.png?45ed60
+     2  BATIM Ink Demon Concept Art.png  ->  https://bendy.wiki.gg/images/thumb/BATIM_Ink_Demon_Concept_Art.png/184px-BATIM_Ink_Demon_Concept_Art.png?45ed60
+     ?  linked picture  ->  https://bendy.wiki.gg/wiki/File:BeastBendyBATIM-ConceptArt.png
+   120  BeastBendyBATIM-ConceptArt.png  ->  https://bendy.wiki.gg/images/thumb/BeastBendyBATIM-ConceptArt.png/120px-BeastBendyBATIM-ConceptArt.png?fb1eb7
+     2  BeastBendyBATIM-ConceptArt.png  ->  https://bendy.wiki.gg/images/thumb/BeastBendyBATIM-ConceptArt.png/240px-BeastBendyBATIM-ConceptArt.png?fb1eb7
+     ?  linked picture  ->  https://bendy.wiki.gg/wiki/File:Giant_Bendy_Hand_Concept_Art.png
+   120  Giant Bendy Hand Concept Art.png  ->  https://bendy.wiki.gg/images/thumb/Giant_Bendy_Hand_Concept_Art.png/120px-Giant_Bendy_Hand_Concept_Art.png?19ed1a
+     2  Giant Bendy Hand Concept Art.png  ->  https://bendy.wiki.gg/images/thumb/Giant_Bendy_Hand_Concept_Art.png/240px-Giant_Bendy_Hand_Concept_Art.png?19ed1a
+     ?  linked picture  ->  https://bendy.wiki.gg/wiki/File:Sammy_Lawrence_Concept_Art.png
+    86  Sammy Lawrence Concept Art.png  ->  https://bendy.wiki.gg/images/thumb/Sammy_Lawrence_Concept_Art.png/86px-Sammy_Lawrence_Concept_Art.png?eff798
+     2  Sammy Lawrence Concept Art.png  ->  https://bendy.wiki.gg/images/thumb/Sammy_Lawrence_Concept_Art.png/172px-Sammy_Lawrence_Concept_Art.png?eff798
+     ?  linked picture  ->  https://bendy.wiki.gg/wiki/File:BATIM-PiperConceptArt.png
+   120  BATIM-PiperConceptArt.png  ->  https://bendy.wiki.gg/images/thumb/BATIM-PiperConceptArt.png/120px-BATIM-PiperConceptArt.png?22b5d3
+     2  BATIM-PiperConceptArt.png  ->  https://bendy.wiki.gg/images/thumb/BATIM-PiperConceptArt.png/240px-BATIM-PiperConceptArt.png?22b5d3
+     ?  linked picture  ->  https://bendy.wiki.gg/wiki/File:BATIM-StrikerConceptArt.png
+   120  BATIM-StrikerConceptArt.png  ->  https://bendy.wiki.gg/images/thumb/BATIM-StrikerConceptArt.png/120px-BATIM-StrikerConceptArt.png?60f4a2
+     2  BATIM-StrikerConceptArt.png  ->  https://bendy.wiki.gg/images/thumb/BATIM-StrikerConceptArt.png/240px-BATIM-StrikerConceptArt.png?60f4a2
+     ?  linked picture  ->  https://bendy.wiki.gg/wiki/File:BATIM-FisherConceptArt.png
+   120  BATIM-FisherConceptArt.png  ->  https://bendy.wiki.gg/images/thumb/BATIM-FisherConceptArt.png/120px-BATIM-FisherConceptArt.png?9c94fb
+     2  BATIM-FisherConceptArt.png  ->  https://bendy.wiki.gg/images/thumb/BATIM-FisherConceptArt.png/240px-BATIM-FisherConceptArt.png?9c94fb
+     ?  linked picture  ->  https://bendy.wiki.gg/wiki/File:LostOneBATIM-ConceptArt-2.png
+   120  LostOneBATIM-ConceptArt-2.png  ->  https://bendy.wiki.gg/images/thumb/LostOneBATIM-ConceptArt-2.png/120px-LostOneBATIM-ConceptArt-2.png?6f8c05
+     2  LostOneBATIM-ConceptArt-2.png  ->  https://bendy.wiki.gg/images/thumb/LostOneBATIM-ConceptArt-2.png/240px-LostOneBATIM-ConceptArt-2.png?6f8c05
+     ?  linked picture  ->  https://bendy.wiki.gg/wiki/Special:Upload?wpDestFile=AliceAngelandAllisonAngelBATIM-ConceptArt.png
+     ?  linked picture  ->  https://bendy.wiki.gg/wiki/File:LostOneHutBATIM-ConceptArt.png
+   120  LostOneHutBATIM-ConceptArt.png  ->  https://bendy.wiki.gg/images/thumb/LostOneHutBATIM-ConceptArt.png/120px-LostOneHutBATIM-ConceptArt.png?5f4612
+     2  LostOneHutBATIM-ConceptArt.png  ->  https://bendy.wiki.gg/images/thumb/LostOneHutBATIM-ConceptArt.png/240px-LostOneHutBATIM-ConceptArt.png?5f4612
+     ?  linked picture  ->  https://bendy.wiki.gg/wiki/File:GiantInkMachineBATIM-ConceptArt.png
+   120  GiantInkMachineBATIM-ConceptArt.png  ->  https://bendy.wiki.gg/images/thumb/GiantInkMachineBATIM-ConceptArt.png/120px-GiantInkMachineBATIM-ConceptArt.png?f14c9b
+     2  GiantInkMachineBATIM-ConceptArt.png  ->  https://bendy.wiki.gg/images/thumb/GiantInkMachineBATIM-ConceptArt.png/240px-GiantInkMachineBATIM-ConceptArt.png?f14c9b
+     ?  linked picture  ->  https://bendy.wiki.gg/wiki/File:ThroneBATIM-ConceptArt.png
+   120  ThroneBATIM-ConceptArt.png  ->  https://bendy.wiki.gg/images/thumb/ThroneBATIM-ConceptArt.png/120px-ThroneBATIM-ConceptArt.png?f022ec
+     2  ThroneBATIM-ConceptArt.png  ->  https://bendy.wiki.gg/images/thumb/ThroneBATIM-ConceptArt.png/240px-ThroneBATIM-ConceptArt.png?f022ec
+     ?  linked picture  ->  https://bendy.wiki.gg/wiki/File:BruteBorisBATIM-ConceptArt-3.png
+   120  BruteBorisBATIM-ConceptArt-3.png  ->  https://bendy.wiki.gg/images/thumb/BruteBorisBATIM-ConceptArt-3.png/120px-BruteBorisBATIM-ConceptArt-3.png?57d281
+     2  BruteBorisBATIM-ConceptArt-3.png  ->  https://bendy.wiki.gg/images/thumb/BruteBorisBATIM-ConceptArt-3.png/240px-BruteBorisBATIM-ConceptArt-3.png?57d281
+     ?  linked picture  ->  https://bendy.wiki.gg/wiki/File:ProjectionistBATIM-ConceptArt.png
+   120  ProjectionistBATIM-ConceptArt.png  ->  https://bendy.wiki.gg/images/thumb/ProjectionistBATIM-ConceptArt.png/120px-ProjectionistBATIM-ConceptArt.png?d66733
+     2  ProjectionistBATIM-ConceptArt.png  ->  https://bendy.wiki.gg/images/thumb/ProjectionistBATIM-ConceptArt.png/240px-ProjectionistBATIM-ConceptArt.png?d66733
+     ?  linked picture  ->  https://bendy.wiki.gg/wiki/File:BATIM_Steam_Achievement_Icon_-_Standing_Proud.jpg
+    50  BATIM Steam Achievement Icon - Standing Proud.jpg  ->  https://bendy.wiki.gg/images/thumb/BATIM_Steam_Achievement_Icon_-_Standing_Proud.jpg/50px-BATIM_Steam_Achievement_Icon_-_Standing_Proud.jpg?c8ea9c
+     1  BATIM Steam Achievement Icon - Standing Proud.jpg  ->  https://bendy.wiki.gg/images/BATIM_Steam_Achievement_Icon_-_Standing_Proud.jpg?c8ea9c
+   150  BATIM-NewLogo.png  ->  https://bendy.wiki.gg/images/thumb/BATIM-NewLogo.png/150px-BATIM-NewLogo.png?a0d9af
+     2  BATIM-NewLogo.png  ->  https://bendy.wiki.gg/images/thumb/BATIM-NewLogo.png/300px-BATIM-NewLogo.png?a0d9af
+[52 pictures; fetch good ones with: gm add NNN https://bendy.wiki.gg/wiki/Bendy_and_the_Ink_Machine:_Chapter_%3F_-_The_Archives ADDRESS ...]

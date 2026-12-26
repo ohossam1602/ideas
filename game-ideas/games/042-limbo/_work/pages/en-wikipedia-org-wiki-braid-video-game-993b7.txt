@@ -1,0 +1,327 @@
+ADDRESS: https://en.wikipedia.org/wiki/Braid_(video_game)
+READ ON: 2026-12-25
+
+# Braid (video game) - Wikipedia
+
+From Wikipedia, the free encyclopedia
+
+2008 puzzle platform video game
+
+2008 video game
+| Braid
+| Artwork created by David Hellman for advertising Braid. The broken hourglass and collapsing sandcastle represent some unique game concepts.
+| Developer | Number None[a]
+| Publisher | Number None[b]
+| Designer | Jonathan Blow
+| Artist | David Hellman
+| Composers | Jami Sieber; Shira Kammen; Cheryl Ann Fulton
+| Platforms | Original; Xbox 360; Microsoft Windows; Mac OS X; Linux; PlayStation 3; Anniversary Edition; Microsoft Windows; macOS; Linux; PlayStation 4; PlayStation 5; Nintendo Switch; Nintendo Switch 2; Xbox One; Xbox Series X/S; Android; iOS
+| Release | August 6, 2008; Xbox 360; WW: August 6, 2008 Microsoft Windows; WW: April 10, 2009 Mac OS X; WW: May 20, 2009 PlayStation 3; NA: November 12, 2009; PAL: December 17, 2009 Linux; WW: December 14, 2010 Anniversary Edition; WW: May 14, 2024 Nintendo Switch 2; WW: February 14, 2026
+| Genre | Puzzle-platform
+| Mode | Single-player
+
+Braid is an indie puzzle-platform video game developed by Number None. The game was originally released in August 2008 for the Xbox 360's Xbox Live Arcade service. Ports were developed and released for Microsoft Windows in April 2009, Mac OS X in May 2009, PlayStation 3 in November 2009, and Linux in December 2010. Jonathan Blow designed the game as a personal critique of contemporary trends in video game development. He self-funded the three-year project, working with webcomic artist David Hellman to develop the artwork.
+
+The basic story elements in Braid unfold as the protagonist, Tim, attempts to rescue a princess from a monster. Text passages laid throughout the game reveal a multifaceted narrative, giving clues about Tim's contemplations and motivations. The game features traditionally defining aspects of the platform genre while also integrating various novel powers of time-manipulation. Using these abilities, the player progresses through the game by finding and assembling jigsaw puzzle pieces.
+
+A preliminary version of Braid (without the final artwork) won the "Innovation in Game Design" award at the 2006 Independent Games Festival, while the final version received additional accolades. The game received critical acclaim and praise for its mechanics, puzzles, graphics, and soundtrack. While some criticized the game's price relative to its length of play, it eventually became the highest rated title on Xbox Live, and is considered to be one of the greatest video games ever made. It is seen as a keystone title in the growth of indie game development due to its artistic vision, critical praise, and commercial success via digital distribution, and Blow and the game's production were documented in the 2012 film, Indie Game: The Movie. The game had total revenue nearing $6 million, as of 2015, which Blow used to fund his next game, The Witness, a 3D puzzle game released in 2016.
+
+A remastered version of the game titled Braid, Anniversary Edition, featuring new levels, commentary, overhauled visuals and remixed sound was released in May 2024 for Android, iOS, Nintendo Switch, PlayStation 4, PlayStation 5, Windows, Xbox One, and Xbox Series X/S, and for Nintendo Switch 2 in February 2026.
+
+## Gameplay
+
+Braid is played by solving physical puzzles in a standard platform game environment. The player controls the protagonist Tim as he runs, jumps, and climbs across the game's levels. Tim jumps and stomps on enemies to defeat them, and can collect keys to unlock doors or operate levers to trigger platforms. A defining game element is the player's unlimited ability to reverse time and "rewind" actions, even after dying. The game is divided into six worlds, which are experienced sequentially and can be entered from different rooms of Tim's house; the player can return to any world previously visited to attempt to solve puzzles they missed.
+
+Each world has its own time-based game mechanic:
+- 2. Time and Forgiveness plays as an ordinary platform game, except that the player may rewind time to undo their actions. The section includes several challenges that would be unplayable or unfair in an ordinary platform game, but become feasible when the rewind mechanic is available.
+- 3. Time and Mystery introduces objects surrounded by a green glow that are unaffected by time manipulation; for example, switches will remain flipped even if time is rewound to before the action occurred. Rewinding can thus be used to change the synchronization between objects that can and cannot be rewound, the basis of many puzzles in this section. This theme is also used in later worlds to denote objects unaffected by the player's time manipulation.
+- 4. Time and Place links the passage of time to the player character's location on the horizontal axis. As the player moves toward the right, time flows forward, while moving toward the left reverses the flow; standing still or moving vertically will pause time. The player's location must be carefully managed in relation to enemies and objects.
+- 5. Time and Decision involves a "shadow" of the player character appearing after the player rewinds time and performing the actions that the real player character rewound; if the timeline expires, the shadow will complete any initiated falls and jumps but will otherwise stand still before disappearing. Things coloured in violet can interact both with the main character and his shadow at the same time. Puzzles in this section revolve around using this mechanic to carry out multiple actions at once.
+- 6. Hesitance provides the player with a magic ring which, when dropped, warps the flow of time around itself; the closer moving objects (including Tim) are to it, the slower time passes for them. The regular rewind control remains available.
+- The final world is labeled simply "1." In this world, time flows in reverse. Rewinding time returns the flow of time to its normal state.
+
+Each stage contains puzzle pieces that must be collected to create jigsaw puzzles that tell the story, and to unlock the last stage. On completing the main game, a speedrun mode becomes available for select levels and the entire game. There are also eight stars hidden throughout the world of Braid that correspond to the stars in the constellation of Andromeda just outside the main character's house.
+
+## Plot
+
+Tim is a man searching for a princess who "has been snatched by a horrible and evil monster." His relationship with this princess is vague, but made a mistake which he hopes to reconcile or erase. As one progresses through the six worlds in Braid, storyline text at the beginning of each world provides further insight into Tim's quest for the princess, and alludes to the overarching gameplay mechanic of each level. The themes evoked include forgiveness, desire, and frustration. The final level, in which everything but Tim moves in reverse, depicts the princess escaping from a knight, and working together with Tim to surpass obstacles and meet at her home. Tim is suddenly locked out of the house, and, as time progresses forward, reversing Tim's actions, the events show the princess running from Tim, setting traps that he is able to evade, until she is rescued by the knight. Tim is revealed to be the "monster" from whom the princess is running. Following completion of the game, the player finds additional texts that expand the story.
+
+## Development
+
+Jonathan Blow, the creator of Braid, in 2007
+
+Jonathan Blow created Braid as a game that deconstructed current video games trends, "bringing together the abstract parts of a complex puzzle, revealing deep moral and philosophical questions". Blow came up with the concept of Braid in December 2004 while on a trip to Thailand, and started development work on it in April the following year. By December 2005, a version of the game was completed that had the same number of worlds and puzzles as the final version, but lacked the final artwork; this version won the Independent Games Festival game design award at the 2006 Game Developer's Conference. While working on the art direction, Blow tightened the presentation and mechanics of the puzzles to improve their playability. During the game's three years of development, Blow put about US$200,000 of his own money into its development, most going towards hiring David Hellman for artwork and for living expenses.
+
+Originally, Blow had envisioned the game to be broken into several different worlds as in the final game, each exploring facets of space, time, and causality, but with each world having very different high-level mechanics. One mechanic that he could not develop further was a world with no "arrow of time" that would have required the player to traverse the level in a manner that could be repeated in reverse. For example, the player would have been forbidden to jump down from a tall height while moving in forward time, as they would not be able to jump that height in reverse time. While this idea was not used, Blow discovered the rewind feature could be developed further for other aspects. Another game mechanic that Blow considered was to show the player the expected result of an action they would take; while this concept was informative, he did not find it to be an entertaining game mechanic. Blow had previously explored this in a prototype game called "Oracle Billiards", the game predicting each billiards shot before it was made. He had found the billiards setting too chaotic for this idea and this led him to try out similar ideas in a simpler "Mario-style" setting. After selecting the game mechanics he wanted, he began adding puzzles that made philosophical points on his views on game design in general. After brainstorming more puzzles and concepts, Blow dropped the least interesting puzzles and worlds from the game. Blow wanted to include significant consequences of rewinding time, not found in games such as Prince of Persia: The Sands of Time, Blinx: the Time Sweeper, and TimeShift in which rewinding time creates few or no changes to the game's world. While these games immerse the player with these time-shifting effects using a first- or third-person perspective, he decided to use a 2D presentation. Blow noted that some of the puzzles in Braid would have been more difficult or impossible to solve in any other perspective.
+
+One of Blow's design goals was to achieve gameplay innovation naturally through the artistic expression of the game. He used Rod Humble's The Marriage as an example, in which Humble set out to make a game that related his feelings of being in a marriage, instead of developing game concepts first and adding the story later. As such, Blow noted that while there were no new gameplay mechanics, the gameplay felt different from any other game. Another concept that he used for Braid's development related to the game's presentation to the player. Blow recognized that many games present a complex interface to the player that get in the way of understanding the game, but at times are needed to explain the game's rules to draw in players. Blow referenced Jeff Minter's Space Giraffe, pointing out that the game never communicated the purpose of playing the game upfront to the player, citing that as one of the reasons for the game's poor reception. Braid was developed to promote this non-verbal communication to the player, explaining the fundamental rule of each world at its start and allow the player to interact with that rule throughout the world. Commenting during the development of his following game, The Witness, Blow noted that he would run into difficulty in demonstrating Braid through video footage alone, as it would not show "what happens in the player's mind during the puzzle-solving process", a problem that he had also encountered with The Witness.
+
+Blow recognized that the puzzles in Braid had a range of difficulties, with some puzzles being more difficult for certain players than others, and did not have any set difficulty curve. He designed most of the game's levels to let the player bypass the puzzles, allowing them to experience the rest of the game even if they could not solve a difficult puzzle. Only certain boss fights require the player to defeat the enemy character before continuing on, using a combination of the time mechanics. Blow hoped that players would be able to find solutions to puzzles they had skipped by completing puzzles later in the game. Blow felt that "unearned rewards are false and meaningless", and thus included collectibles earned only after solving a puzzle. He strongly discouraged players from using a walkthrough to work their way through Braid, instead encouraging players to solve them on their own so that they "will feel very good about" completing the puzzles without help; Blow created his own official "walkthrough" that initially appears to guide the player, but then instead restates his insistence that the player work through the puzzles on their own. Some puzzles pay homage to other video games; one level features a Donkey Kong-inspired puzzle, and the ending of most worlds tells the player that "the princess is in another castle", similar to the end of each world in Super Mario Bros.
+
+The game's story was influenced by such works as Italo Calvino's Invisible Cities, Alan Lightman's Einstein's Dreams, Robert A. Heinlein's The Cat Who Walks Through Walls, and David Lynch's Mulholland Drive. Specifically, while Blow took the unique narrative model of Invisible Cities, he did not like the homage to it in Einstein's Dreams, and thus avoided taking the story in that direction. Blow's goal was that Braid would "be mind-expanding" and that "people [would] get experiences from it that they [had] not gotten from anything else". Blow opted to present his story through on-screen text instead of in-game cutscenes, asserting, against criticism of the lack of such cut-scenes, that Braid was "conceived as a videogame with its story presented in the tradition of a few books that I respect".
+
+The ending of the game is purposely ambiguous, and has been subject to multiple interpretations. One theory, based on the inclusion of a hidden event and the famous quotation stated by Kenneth Bainbridge after the detonation of the first atomic bomb—"Now we are all sons of bitches"—is that the princess represents the atomic bomb and Tim is a scientist involved in its development. Some also refer to the name of the game as both reference to the hair braid of the princess Tim seeks as well as the intertwining of time, demonstrated by the various time mechanics explored in the game. Journalists have considered Braid's plot to be interwoven with the game itself, much as the book Dictionary of the Khazars and the films Memento and Eternal Sunshine of the Spotless Mind interweave the narrative into the work's construction. In this sense, some have considered the game to carry a simple credo, such as "You must look back to go forwards" as suggested by Eurogamer's Dan Whitehead. Others have likened Braid to punk rock, designed (as explicitly stated by Blow) specifically as a statement against the status quo of the industry; it is considered to deconstruct traditional gameplay concepts, such as jumping on enemies or rescuing a princess from a castle as borrowed from Super Mario Bros., and rebuild them in the game to force the player to rethink current game design. Blow has stated that there is more than one interpretation of the story; he "would not be capable" of explaining the whole story of the game in words, and said that the central idea is "something big and subtle and resists being looked at directly." Blow considered Braid to be "about the journey, not the destination". He deliberately designed the plot not to be fully revealed to the player unless they completed the game, seeing it as a way to provide "a longer-term challenge".
+
+### Artwork
+
+Blow provided simple drawings of what he envisioned the levels to look like in Braid (top). Hellman created the necessary pieces of artwork to match the drawings as well as the mood and tone of each level; the image here was used for World 3, Time and Mystery.
+
+The game's artwork took more than a year to complete. Background artwork for the game went through initial rough color concepts created by Mike Corriero (creative illustrator and concept artist) and ultimately the final artwork was created by David Hellman, artist of the critically acclaimed webcomic A Lesson Is Learned but the Damage Is Irreversible. Blow gave Hellman rough images of the level's layout and told him to draw over it. Hellman and Blow iterated through several styles before settling on final versions. Through these changes, the two worked to identify and remove elements of the art that could confuse the player, while retaining aesthetic elements that would be generalized by the player as non-functional parts of the level. Once the game's overall artwork was created, Blow and Hellman broke out functional pieces that could be used in Braid's level editor. As each world was built up using these pieces, Blow suggested more changes that reflected the tone of each world and avoided art that distracted from the gameplay. "Time and Forgiveness", the first world the player encounters, was drawn to create a feel of exploration and forgiveness, while artwork for "Time and Decision" used a mix of "luxurious domestic objects (nice furniture and fabrics) with rugged outdoor objects (swampy water, rotting piers and nautical rope)" to create an intentionally "incongruous" look to convey aspects of alternate realities. Several variations on the game's backgrounds were done until they arrived at the concept of blurring the background elements to make them appear out of focus, while keeping the foreground elements sharply in focus and clear to the player. Particle effects were applied to both background and foreground elements to add apparent motion to them, such as the waving of grass blades or the movement of clouds. The character visuals were originally created by Edmund McMillen, but were later redrawn by Hellman "to better match the now-predominant style of the backgrounds".
+
+### Music
+
+Braid features licensed music from Magnatune artists Cheryl Ann Fulton, Shira Kammen and Jami Sieber. Part of Blow's decision to use licensed music was to reduce development costs. He also felt that those who regularly compose video game music did not have the necessary skills needed to create the mood he wanted for the game. He ultimately selected eight tracks that were sufficiently long to avoid notable looping while a player attempted to solve a difficult puzzle, and that provided a "different and interesting" sound when played in reverse to match the reverse time mechanic of the gameplay. Blow also selected tracks that were "organic and complex" as to help set the game's mood and aimed "to present something that isn't necessarily clear-cut". The selection of the music influenced the creation of the background artwork for the game. Both Kammen and Sieber received favorable feedback from listeners as a result of their works' inclusion in Braid. Magnatune released a soundtrack of the game's music on April 9, 2009, which includes two additional track remixes that incorporate some of the time-shifting elements from the game. The pieces included in Braid are:
+- "Maenam" by Jami Sieber, from Hidden Sky
+- "Undercurrent" by Jami Sieber, from Lush Mechanique
+- "The Darkening Ground" by Jami Sieber, from Lush Mechanique
+- "Tell It by Heart" by Jami Sieber, from Second Sight
+- "Long Past Gone" by Jami Sieber, from Second Sight
+- "Downstream" by Shira Kammen, from Music of Waters (The entire track is actually composed of three pieces of music. The first is "Downstream" itself, composed by Kammen, the second is "O Son do Ar", composed by Luar Na Lubre, and the third is Eric Montbel's "Borrèia d'Aragon")
+- "Lullaby Set" by Shira Kammen and Swan, from Wild Wood
+- "Romanesca" by Cheryl Ann Fulton, from The Once and Future Harp
+
+## Release
+
+Prior to release, Blow withdrew Braid from the 2007 Slamdance Guerrilla Games Competition in protest after the controversial Super Columbine Massacre RPG! was dropped from the competition despite being one of six finalists. Several other developers followed suit and later withdrew their games, including thatgamecompany's flOw and The Behemoth's Castle Crashers.
+
+Braid was originally developed as a Windows title with possible console versions, though Blow was not committed to releasing either a PC or console version first. Blow signed up with Microsoft to release the game on Xbox Live in mid-2007, with that version officially announced at the 2007 Tokyo Game Show. Blow was critical of the Xbox Live certification process, as he believed the effort to meet all the requirements could have been better spent on polishing the game. At the same time, the certification team allowed him to retain certain aspects of his vision for the game that were otherwise contrary to the process, including giving the player immediate control of the game instead of requiring a start-up title screen. Microsoft also requested that Blow include some additional hints to the player based on results of playtesting, but Blow held his ground, refusing to release the game if he was forced to add these. He said he would likely not release a game again on the Xbox Live service under the same business model. Blow later released a Braid theme for Xbox Live; though he wanted to release this theme for free, Microsoft required the theme to be priced at a nominal level.
+
+The Windows version was originally slated for a late 2008 release; but as Blow decided to prevent Braid being overwhelmed by a number of large titles that were scheduled for release in late 2008 it was pushed to early 2009. The PC version benefited from the work by Blow to create Braid on a standardized platform like the Xbox 360 in order to finish the core game before dealing with various compatibility issues inherent in PC development. Prior to the game's release for Microsoft Windows, Blow had priced the game at US$20, using pricing models for other games such as World of Goo and Crayon Physics Deluxe. However, this was priced $5 more than the Xbox Live version, leading many to criticize his pricing choice. Due to this response, Blow reduced the price to meet the Xbox Live cost, stating that he would "rather have people talking about the game itself" than complaining about its cost. Hothead Games ported Braid to both the PlayStation 3 and Macintosh platforms. A Linux port was done by Ryan C. Gordon and released in December 2010 as part of the second Humble Indie Bundle alongside the Windows and Mac version. It was further added as a bonus to the Humble Indie Bundle V. Blow said that a WiiWare version would not be possible under Nintendo's current size restrictions.
+
+Shortly after the game's release, Blow expressed that he had no plans to release more levels or make a sequel; however, he added that "if another developer out there really likes the time mechanics and wants to make a game that uses them, and perhaps some new ones, with their own new level designs, then hey, awesome." Shortly after the PC release, Blow released resources for a level editor for Braid that allow users to import new graphics into the game. Since then, several mods containing new puzzles and story content have been released.
+
+### Anniversary edition
+
+In August 2020, Braid, Anniversary Edition, a remastered edition of Braid, was announced during Sony's State of Play event. The game's art was repainted with significantly more detail, with smoother animations and enhanced sound. The new edition includes detailed and thorough developer commentary from Blow. The commentary also includes interviews, and some of this commentary was released online as the podcast Braid, Anniversary Edition Podcast. Players are able to toggle between the original and upgraded version while playing. Blow said that the remaster would be faithful to the original and not get a "Greedo shoots first" treatment. The remaster would include 40 new levels. The game launched May 14, 2024, for the Nintendo Switch, PlayStation 4 and 5, Windows, Xbox One and Xbox Series X/S, Android, and iOS. The mobile versions were released by Netflix and require an active subscription. They were delisted on July 14, 2025. A Nintendo Switch 2 Edition was released on February 14, 2026.
+
+## Reception
+
+Reception
+
+Aggregate score
+| Aggregator | Score
+| Metacritic | X360: 93/100 PC: 90/100 PS3: 93/100
+
+Review scores
+| Publication | Score
+| 1Up.com | X360: A+
+| Destructoid | 9.7/10
+| Edge | X360: 9/10
+| Eurogamer | X360: 10/10
+| GameSpot | X360: 9.5/10
+| Giant Bomb | 5/5
+| IGN | X360: 8.8/10 PC: 8.8/10
+| PlayStation Official Magazine – UK | 10/10
+| Official Xbox Magazine (US) | X360: 9/10
+| TeamXbox | X360: 9.1/10
+
+Upon its release to Xbox Live Arcade, Braid received critical acclaim, with an aggregate review score of 93/100 at Metacritic, making it the top-rated Xbox Live Arcade and the 10th highest-rated Xbox 360 game. Braid was purchased by more than 55,000 people during the first week of release. According to Blow, Braid was the second-largest selling Xbox Live Arcade title in 2008 and sales were "very profitable", making him more money than if he had been working at a high-paying job for the time it took to develop the game. The game had sold 450,000 copies by April 2012. By 2014, Blow had stated that sales of Braid brought in more than $4 million in revenue, much of which he used towards the development of his 2016 game, The Witness.
+
+Braid has been considered a masterpiece, and was highly praised for the unique puzzles it presented. Dan Whitehead of Eurogamer noted the creative variation on time manipulation and the need to understand the non-linearity of his actions made him feel as if "years of gaming blinders have been ripped away." Jason Hill of The Age stated the puzzles were "elaborate and formidable", but "impeccably designed and hugely satisfying to solve", a point reiterated by Sunday Herald Sun's Paddy Reiley. The connection between the puzzles and the overall presentation of the game was favorably received; Tom McShea of GameSpot stated that Braid was "the rare game that will make you rack your brain trying to solve puzzles one minute while challenging you to come to terms with its mature tale the next". Sam Roberts, game director for the Slamdance Film Festival Guerrilla Gamemaking Competition, was impressed that Braid did not "feel immature" as it "expects [as] much" of the player as any other form of media and "doesn't short you in any respect". Braid's artwork and presentation were given high regards. Nick Suttner of 1UP.com commented that Braid's artwork "juxtapose old-school design sensibilities with impressionist backdrops and lovingly hand-painted environments", while McShea stated that the game's visuals were "eye-catching but never distracting". Wired's Jean Snow wrote that Braid's "beautiful symphonic melodies contribute to what is already an impressive and unique vision", and that "the soothing tunes are probably the reason you never really lose it when facing particularly tough puzzles". Arthouse Games' Jason Rohrer interpreted the ability to rewind time indefinitely as a commentary about traditional platform game design: the fact the player is not forced to restart the level when they die gives greater emphasis to the game's "core challenges".
+
+The game was primarily criticized for its short length. IGN's Hilary Goldstein stated that the game offers "no reason to come back" once all the puzzles have been completed. However, others compared Braid's short experience to similar criticisms with Portal in that its length "can be disregarded in the face of its unique approach to storytelling and expansive ideas". The game's price was also seen as a negative for the game, though McShea wrote that "Braid is worth every penny". Blow later said that he expected the price to be US$10, but Microsoft, in promoting the game as part of its Summer of Arcade, made the price $15. The game has also been described as aimless. Despite otherwise positive commentary, DeAndre Cortez Way noted that there seemed to be "no point to the game." Edge also noted that while Blow had tried to integrate the story and gameplay throughout the game, this only worked well in the final world, and otherwise the story was "a little trite in its self-conscious obscurity". However, others — including new media academics — have disagreed, praising the philosophical complexity of the game, with John Finlay Kerr writing "Jonathan Blow's Braid is the sort of ontological labyrinth that Jorge Luis Borges might have made. Embedded in the simple gameplay design are genuinely huge concepts."
+
+The PC version of the game was considered to be "faithful" to the Xbox 360 version of the game, retaining the same content without adding any new features. Reviewers commented that Braid benefited from keyboard controls. However, as a port of the Xbox 360 version, the lack of initial support for optimizing the graphics display for one's computer, either through larger screen resolutions or turning off certain game effects, was seen as a drawback. Both the PlayStation 3 and Macintosh ports of the game by Hothead Games were found to be easily accessible on the system and retained all the innovation and challenge of the original Xbox Live game.
+
+Anniversary Edition did not receive much media attention or advertising. Jonathan Blow said in a livestream that Anniversary Edition "sold like dogshit" and that Thekla couldn't afford to pay any of its employees after its sales missed expectations by so much.
+
+### Awards
+
+In addition to winning the Independent Games Festival award in 2006 during its design, Braid was selected by GameSpot for their 2008 awards in "Best Original Downloadable Console Game", "Best Platformer", and "Best Licensed Music", and by Official Xbox Magazine for their 2008 awards of "Xbox Live Arcade Game of the Year", "Best Soundtrack", and "Best Ending" and one of their "Indisputably Incredible Runners-ups to Game of the Year". Braid was awarded with "Casual Game of the Year" (along with a nomination for "Outstanding Innovation in Gaming") at the 12th Annual Interactive Achievement Awards. Braid was nominated for five Xbox Live Arcade 2008 awards, winning one award in the category of "Best Innovation". MacWorld included Braid in its 2009 Game Hall of Fame. IGN named Braid the 8th best Xbox Live Arcade game in a September 2010 listing, and the 25th best PlayStation 3 game in a September 2013 listing.
+
+## Legacy
+
+Developers have cited Braid as an influence on their game design. Japanese video game developer Goichi "Suda51" Suda, developer of killer7 and No More Heroes, stated that playing Braid made him want to try making a 2D title. Tim can be unlocked as a playable character in Super Meat Boy, a game designed by independent game developer Edmund McMillen who had previously created Gish and the original character designs for Braid. Braid has also garnered academic interest and acclaim for its complexity, with narratologists saying "Anyone who thinks... the unique constraints of game play cannot possibly be used to best structure a story has probably not encountered Braid, which marries pure mechanics and story into a philosophical platform." Braid's use of narrative elements and puzzle-making has been compared to similar techniques of "imperative storytelling" in novels such as Life: A User's Manual and Through the Looking-Glass.
+
+Braid is considered the definitive title that launched wide interest in independently developed video games starting around 2008 and onward. The Guardian considered the game as the "Sex, Lies, and Videotape of indie gaming, a potent symbol for the saleable potential of non-mainstream productions". Joshuah Bearman for The New York Times called Braid the "Easy Rider moment", showcasing how a small developer can be as successful as a large one. Indie game studios Playdead, Supergiant Games, and Amanita Design stated that Braid was not unique as it was released on newly created digital distribution services alongside other successful indie titles like Castle Crashers, World of Goo, and Super Meat Boy. However, they continued, Braid's financial success without aid of a publisher showed that small teams could achieve mainstream success, paving the way for many future indie games developed out in a similar manner. Others saw Braid's legacy in its art form; Sam Machkovech for Ars Technica compared the game to The Beach Boys' Pet Sounds, a transformative work in the genre that used familiar elements in a new manner. Braid, along with Jonathan Blow's insight on the game, was featured in Indie Game: The Movie.
+
+## Notes
+- ↑ Anniversary Edition developed by Thekla, Inc.
+- ↑ Microsoft Game Studios published the Xbox 360 version. Anniversary Edition published by Thekla, Inc.
+
+## References
+- 1 2 3 Hellman, David. "Braid". Davidhellman.net. Archived from the original on March 29, 2008. Retrieved June 30, 2008.
+- ↑ Meslow, Scott (August 8, 2018). "It's Been 10 Years Since the Best Video Game Plot Twist Ever". GQ. Retrieved November 24, 2026.
+- ↑ Totilo, Stephen (November 16, 2023). "With Braid remake, an influential indie returns". Axios. Retrieved November 24, 2026.
+- 1 2 Suellentrop, Chris (December 14, 2012). "Titans Outpaced by Little Guys". The New York Times. Archived from the original on October 16, 2015. Retrieved September 18, 2015.
+- 1 2 Horti, Samuel (April 23, 2018). "Does Braid deserve its status as the iconic breakthrough indie game?". PC Gamer. Archived from the original on April 24, 2018. Retrieved April 23, 2018.
+- 1 2 Rohrer, Jason (February 7, 2007). "Exclusive Preview: Braid". Arthouse Games. Archived from the original on September 13, 2008. Retrieved August 11, 2008.
+- 1 2 3 4 5 6 Whitehead, Dan (August 6, 2008). "Braid Review". Eurogamer. Retrieved August 7, 2008.
+- 1 2 3 4 5 6 "Review: Braid". Edge. August 7, 2008. Retrieved February 20, 2009.{{cite magazine}}: CS1 maint: deprecated archival service (link)
+- 1 2 3 4 5 6 McShea, Tom (August 7, 2008). "Braid for Xbox 360 Review". GameSpot. Archived from the original on December 17, 2008. Retrieved August 8, 2008.
+- 1 2 3 4 5 "Braid's Ending Explained". Official Xbox Magazine (UK). August 12, 2008. Archived from the original on January 3, 2011. Retrieved August 13, 2008.
+- 1 2 3 Goldstein, Hilary (August 4, 2008). "IGN: Braid Review". IGN. Archived from the original on August 8, 2008. Retrieved August 7, 2008.
+- ↑ Nolan, Richard (August 19, 2008). "Braid - Review". Play.tm. Archived from the original on December 29, 2008. Retrieved March 1, 2009.
+- ↑ Hellman, David (May 8, 2008). "The Art of Braid, Part VIII: Tim's House". David Hellman. Archived from the original on August 7, 2011. Retrieved January 30, 2010.
+- ↑ "Jonathan Blow on future of video game industry". CBS This Morning. CBS. August 13, 2012. Archived from the original on August 15, 2012. Retrieved August 13, 2012.
+- 1 2 3 4 5 6 7 8 9 10 11 12 13 14 Totilo, Stephen (August 8, 2007). ""A Higher Standard" — Game Designer Jonathan Blow Challenges Super Mario's Gold Coins, "Unethical" MMO Design And Everything Else You May Hold Dear About Video Games". MTV. Archived from the original on March 16, 2010. Retrieved February 19, 2009.
+- ↑ Brophy-Warren, Jamin (August 8, 2008). "Video Games: Braid — Advisor". The Wall Street Journal. Archived from the original on December 26, 2008. Retrieved February 19, 2009.
+- ↑ Ng, Keane (March 26, 2009). "Braid Cost $200,000 To Make". The Escapist. Archived from the original on April 23, 2009. Retrieved April 11, 2009.
+- ↑ Fullerton, Tracy (2008). Game Design Workshop. Morgan Koffman. p. 214. ISBN 978-0-240-80974-8.
+- ↑ "Arthouse Games". northcountrynotes.org. Archived from the original on May 24, 2010. Retrieved November 10, 2010.
+- 1 2 3 4 5 Parkin, Simon (September 12, 2008). "Jonathan Blow: The Path to Braid". Gamasutra. Archived from the original on December 21, 2008. Retrieved February 19, 2009.
+- ↑ Blow, Jonathan (August 23, 2007). "In which I compare Space Giraffe to Ulysses". Jonathan Blow. Archived from the original on December 31, 2009. Retrieved January 19, 2010.
+- ↑ Bramwell, Tom (October 22, 2010). "Jonathan Blow asks fans to "have faith"". Eurogamer. Archived from the original on October 25, 2010. Retrieved October 22, 2010.
+- ↑ Thompson, Clive (April 20, 2009). "Clive Thompson on Puzzles and the Hive Mind". Wired. Archived from the original on May 2, 2009. Retrieved April 30, 2009.
+- 1 2 Thomsen, Michael (October 5, 2010). "Spoiled Rotten". The Escapist. Archived from the original on October 8, 2010. Retrieved October 5, 2010.
+- ↑ Blow, Jonathan (August 5, 2008). "Official Braid Walkthrough posted". Jonathan Blow. Archived from the original on April 19, 2009. Retrieved April 30, 2009.
+- ↑ Blow, Jonathan (August 5, 2008). "Braid: Official Walkthrough". Jonathan Blow. Archived from the original on June 27, 2009. Retrieved April 30, 2009.
+- ↑ Workman, Robert (November 8, 2012). "Braid weaves a fantastic tale for Xbox Live Arcade subscribers". Game Daily. Archived from the original on April 25, 2011. Retrieved February 19, 2009.
+- ↑ Bullard-Bates, Daniel (June 26, 2009). "Reflections with Jonathan Blow". Press Pause to Reflect. Archived from the original on July 4, 2009. Retrieved September 30, 2009.
+- 1 2 3 Dahlen, Chris (August 27, 2008). "Game Designer Jonathan Blow: What We All Missed About Braid". The A.V. Club. Archived from the original on May 4, 2009. Retrieved April 29, 2009.
+- 1 2 3 Brophy-Warren, Jamin (August 8, 2008). "Time Out of Mind". The Wall Street Journal. Archived from the original on January 30, 2015. Retrieved January 17, 2010.
+- ↑ Alexander, Leigh (January 12, 2010). "Analysis: Every Day's Not The Same 'Art Game'". Gamasutra. Archived from the original on January 15, 2010. Retrieved January 17, 2010.
+- 1 2 Elliot, Shawn (August 10, 2008). "Unraveling Braid". 1UP.com. Archived from the original on October 12, 2012. Retrieved January 17, 2010.
+- ↑ Sepieha, Chad (August 7, 2008). "Super Mario Bros. for grown-ups". The Globe and Mail. Retrieved January 17, 2010.
+- ↑ Vadukul, Alex (September 4, 2009). "What Made "Braid" a Punk-Rock Video Game? A Look Back at the Innovative Title". Rolling Stone. Retrieved January 17, 2010.
+- 1 2 Benedetti, Winda (August 22, 2008). "Indie game designer earns raves for 'Braid'". NBC News. Archived from the original on January 17, 2014. Retrieved May 27, 2009.
+- ↑ Tolito, Stephan (August 7, 2007). "'Braid' Challenges Meanings Of Life, 'Mario' Coins; Xbox 360 Price Drop; Gamer Homophobia & More, In GameFile". MTV. Archived from the original on March 14, 2010. Retrieved January 30, 2010.
+- ↑ McElroy, Justin (September 25, 2008). "Joystiq interview: Blow unravels Braid in postmortem". Joystiq. Archived from the original on January 28, 2015. Retrieved February 18, 2009.
+- 1 2 3 4 5 Hellman, David (August 5, 2008). "The Art Of Braid: Creating A Visual Identity For An Unusual Game". Gamasutra. Archived from the original on December 21, 2008. Retrieved February 19, 2009.
+- ↑ "Braid video game launches to acclaim with Magnatune music". Magnatune. August 6, 2008. Archived from the original on August 15, 2010. Retrieved August 10, 2008.
+- 1 2 3 4 5 6 7 Tong, Sophia (September 28, 2008). "Spot On: The music of Braid". GameSpot. Archived from the original on October 11, 2015. Retrieved March 1, 2009.
+- ↑ Blow, Jonathan (April 22, 2009). "Braid Soundtrack now available, with new pieces". Jonathan Blow. Archived from the original on April 26, 2009. Retrieved April 22, 2009.
+- ↑ "Sieber, Kammen, Fulton and Schatz - Music from Braid". Magnatune. April 9, 2009. Archived from the original on April 13, 2009. Retrieved April 21, 2009.
+- ↑ Blow, Jonathan (October 6, 2008). "Attributions for Shira Kammen's track "Downstream"". Braid game. Archived from the original on November 27, 2017. Retrieved November 30, 2017.
+- 1 2 McCauley, Dennis (January 7, 2007). "Developer Pulls Out of Festival Competition in Protest over Super Columbine Decision". GamePolitics.com. Archived from the original on December 20, 2008. Retrieved March 3, 2009.
+- ↑ Boyer, Brandon (January 8, 2007). "Developers Leave Slamdance Following Columbine Controversy". Gamasutra. Archived from the original on December 21, 2008. Retrieved February 19, 2009.
+- ↑ Wen, Howard (January 30, 2007). "Welcome to The Escapist First Annual Slammy Awards..." The Escapist. Archived from the original on June 27, 2009. Retrieved February 19, 2009.
+- 1 2 3 Ashton, Leigh Christian (May 11, 2009). "TIGInterview: Jonathan Blow". TIGSource. Archived from the original on May 14, 2009. Retrieved May 18, 2009.
+- ↑ Jenkins, David (September 12, 2007). "Microsoft Unveils Ninja Gaiden II, Rez HD In Japan". Gamasutra. Archived from the original on June 29, 2009. Retrieved February 19, 2009.
+- 1 2 Parkin, Simon; Alexander, Leigh (August 8, 2008). "Blow: 'Unnecessary' XBLA Hurdles Hurt Game Quality". Gamasutra. Archived from the original on December 21, 2008. Retrieved February 19, 2009.
+- ↑ Purchase, Robert (January 12, 2009). "Braid dev wanted theme to be free". Eurogamer. Archived from the original on June 17, 2011. Retrieved January 17, 2010.
+- ↑ Blow, Jonathan (December 22, 2008). "Braid PC Release". Jonathan Blow. Archived from the original on May 19, 2011. Retrieved February 21, 2009.
+- ↑ Chalk, Andy (February 18, 2009). "Braid Creator Responds To PC Pricing Questions". The Escapist. Archived from the original on February 19, 2009. Retrieved February 18, 2009.
+- ↑ Breckon, Nick (February 18, 2009). "Internet Whining Leads to Lower Braid PC Price". Shacknews. Archived from the original on February 21, 2009. Retrieved February 18, 2009.
+- ↑ Reily, Jim (July 31, 2009). "Confirmed: Braid Coming To PSN [Update]". IGN. Archived from the original on September 12, 2011. Retrieved August 1, 2009.
+- ↑ Webster, Andrew (February 25, 2009). "Hothead games to help indie devs port games". Ars Technica. Archived from the original on February 28, 2009. Retrieved March 3, 2009.
+- ↑ Doležel, Luboš (March 8, 2011). "Interview: Ryan C. Gordon". AbcLinuxu.cz. Archived from the original on March 12, 2011. Retrieved March 25, 2011.
+- ↑ Kuchera, Ben (December 14, 2010). "Humble Bundle 2 is live: 5 great games, no DRM, pay what you want". Ars Technica. Archived from the original on December 16, 2010. Retrieved December 14, 2010.
+- ↑ Bramwell, Tom (August 11, 2008). "Braid for PS3 is a possibility". Eurogamer. Retrieved August 13, 2008.
+- ↑ Jackson, Mike (August 12, 2008). "A PS3 version "might happen in the future", says creator". Computer and Video Games. Archived from the original on August 22, 2008. Retrieved August 13, 2008.
+- ↑ Webster, Andrew (August 12, 2008). "Braid on PS3 a possibility, Wii not so much". Ars Technica. Archived from the original on August 14, 2008. Retrieved August 13, 2008.
+- ↑ Blow, Jonathan (August 11, 2008). "Creator has no plans for sequel". Jonathan Blow. Archived from the original on August 28, 2008. Retrieved August 11, 2008.
+- ↑ Blow, Jonathan (April 12, 2009). "Map Editor for Braid?". Valve. Archived from the original on April 15, 2009. Retrieved April 14, 2009.
+- ↑ Blow, Jonathan (April 14, 2009). "The Braid Level Creation Thread". Jonathan Blow. Archived from the original on April 18, 2009. Retrieved April 15, 2009.
+- ↑ Ng, Keane (April 14, 2009). "Braid on PC and Mac Contains Level Editor". The Escapist. Archived from the original on June 13, 2011. Retrieved January 30, 2010.
+- ↑ "Steam Community :: Guide :: Braid mods". steamcommunity.com. Archived from the original on May 19, 2017. Retrieved August 6, 2018.
+- ↑ Hall, Charlie (August 6, 2020). "Braid Anniversary Edition coming in 2021". Polygon. Vox Media. Archived from the original on August 9, 2020. Retrieved May 4, 2022.
+- ↑ Prescott, Shaun (August 7, 2022). "Braid: Anniversary Edition is a 'hand-repainted' remake, coming to PC in 2021". PC Gamer. Future US. Retrieved May 4, 2022.
+- ↑ Pearson, Craig (August 7, 2020). "Braid: Anniversary Edition repaints the classic indie platformer". Rock Paper Shotgun. Gamer Network Limited. Retrieved May 4, 2022.
+- ↑ Carr, James (August 6, 2020). "Braid Anniversary Edition Announced At PlayStation Event". Gamespot. Retrieved May 4, 2022.
+- ↑ "Braid, Anniversary Edition Podcast | RSS.com". Archived from the original on April 26, 2024. Retrieved August 4, 2026.
+- ↑ Wales, Matt (August 6, 2020). "Braid is getting an Anniversary Edition with redrawn art and a developer commentary". Eurogamer. Gamer Network Limited. Retrieved May 4, 2022.
+- 1 2 Makedonski, Brett (August 6, 2020). "Jonathan Blow's next project is Braid: Anniversary Edition". Destructoid. Retrieved May 4, 2022.
+- ↑ "Braid Anniversary Edition Release Date Set for 2024". November 9, 2023.
+- ↑ Wales, Matt (April 17, 2024). "Braid: Anniversary Edition briefly delayed, but it'll feature 40 new levels". Eurogamer. Retrieved April 20, 2024.
+- ↑ Madnani, Mikhail (May 7, 2024). "Netflix New May 2024 Games: Braid, Katana Zero, Paper Trail, Netflix Stories: Virgin River, and Sonic Mania Plus Arrive This Month". TouchArcade. Retrieved June 13, 2024.
+- ↑ Scullion, Chris (June 25, 2025). "Netflix is delisting 20+ mobile games next month, including Hades, Braid and Monument Valley". Video Games Chronicle. Retrieved August 27, 2025.
+- ↑ Hagues, Alana (February 11, 2026). "Surprise! Braid: Anniversary Edition Nintendo Switch 2 Edition Just Dropped". Nintendo Life. Retrieved October 28, 2026.
+- 1 2 "Braid for Xbox 360 Reviews". Metacritic. CBS Interactive. Archived from the original on December 21, 2018. Retrieved December 11, 2018.
+- ↑ "Braid for PC Reviews". Metacritic. CBS Interactive. Archived from the original on April 28, 2019. Retrieved December 11, 2018.
+- ↑ "Braid for PlayStation 3 Reviews". Metacritic. CBS Interactive. Archived from the original on December 16, 2018. Retrieved December 11, 2018.
+- 1 2 3 Suttner, Nick (August 6, 2008). "Braid XBLA Review". 1UP.com. Retrieved August 7, 2008.{{cite web}}: CS1 maint: deprecated archival service (link)
+- ↑ "Braid for Xbox 360 review". Destructoid. Archived from the original on December 4, 2008. Retrieved August 11, 2008.
+- ↑ "Braid review". Giant Bomb. Archived from the original on May 29, 2013. Retrieved August 11, 2008.
+- 1 2 3 Ocampo, Jason (April 13, 2009). "Braid Review". IGN. Archived from the original on April 15, 2009. Retrieved April 14, 2009.
+- ↑ Official PlayStation Managine review, summarised in, for example, page 112, issue 107, March 2015
+- ↑ Lewis, Cameron (August 7, 2008). "Braid". Official Xbox Magazine. Archived from the original on April 21, 2009. Retrieved February 20, 2009.
+- ↑ "Braid Review". TeamXbox. August 5, 2008. Archived from the original on July 4, 2010. Retrieved February 20, 2009.
+- ↑ Cavelli, Earnest (September 26, 2008). "Microsoft: 'Summer Of Arcade' Very Successful". Wired. Archived from the original on October 16, 2009. Retrieved February 3, 2010.
+- ↑ "Xbox 360 Game Reviews from Metacritic". Metacritic. Archived from the original on February 18, 2009. Retrieved February 20, 2009.
+- ↑ Blow, Jonathan (August 13, 2008). "Stats: The First Week of Braid". Jonathan Blow. Archived from the original on September 16, 2014. Retrieved September 16, 2014.
+- 1 2 Reynolds, Christopher (March 18, 2009). "Braid has been "very profitable" for creator". Now Gamer. Archived from the original on March 14, 2014. Retrieved April 11, 2009.
+- ↑ Grubb, Jeffrey (April 14, 2012). "How Fez's first-day sales compare to Braid, Limbo, and other XBLA hits". VentureBeat. Archived from the original on August 9, 2014. Retrieved August 8, 2014.
+- ↑ Parkin, Simon (April 3, 2014). "The Guilt of the Video-Game Millionaires". The New Yorker. Condé Nast. Archived from the original on September 7, 2015. Retrieved September 17, 2015.
+- 1 2 Chaplin, Heather (August 27, 2008). "Xbox's 'Braid' A Surprise Hit, For Surprising Reasons". NPR. Archived from the original on March 27, 2019. Retrieved May 19, 2009.
+- ↑ Quillen, Dustin (February 18, 2009). "Braid PC Listed for March Release on Impulse". 1UP.com. Archived from the original on February 26, 2009. Retrieved May 27, 2009.
+- ↑ Cavalli, Earnest (August 21, 2008). "Review: Braid". The Escapist. Archived from the original on June 9, 2009. Retrieved May 27, 2009.
+- ↑ Hill, Jason (August 21, 2008). "Braid". The Age.
+- ↑ Reiley, Paddy (August 17, 2008). "Braid New Worlds". Sunday Herald Sun.
+- ↑ Snow, Jean (August 13, 2008). "Review: Braid Innovates and Satisfies". Wired. Archived from the original on March 3, 2009. Retrieved February 20, 2009.
+- ↑ Tilley, Steve (August 24, 2008). "Braid your head; Mario-like game will test your skills on the metaphysical level". Toronto Sun.
+- 1 2 Calvin, Alex (February 18, 2016). "The Witness isn't an indie game". MCV. Archived from the original on February 19, 2016. Retrieved February 18, 2016.
+- ↑ Missingcube (February 17, 2009). Soulja Boy Provides His Thoughts On Braid. Retrieved October 22, 2026 – via YouTube.
+- ↑ Kerr, John Finlay (2009) Review: The Pleasures of Computer Gaming, Film-Philosophy, vol. 13, no. 1: pp. 165-175. <http://www.film-philosophy.com/2009v13n1/kerr.pdf Archived March 31, 2012, at the Wayback Machine>
+- ↑ Buckland, Jeff (April 14, 2009). "Braid PC Review". AtomicGamer. Archived from the original on April 15, 2009. Retrieved April 14, 2009.
+- ↑ Clemens, Ryan (November 13, 2009). "Braid Review". IGN. Archived from the original on March 16, 2010. Retrieved January 17, 2010.
+- ↑ McShea, Tom (November 13, 2009). "Braid Review". GameSpot. Retrieved January 17, 2010.
+- ↑ Ochs, Susie (October 29, 2009). "Braid". MacLife. Archived from the original on January 3, 2010. Retrieved January 17, 2010.
+- ↑ Holt, Chris (2009). "Braid". Macworld. Archived from the original on January 17, 2010. Retrieved January 17, 2010.
+- ↑ Nightingale, Ed (July 31, 2024). "Braid: Anniversary Edition "sold like dog s***", says creator Jonathan Blow". Eurogamer. Retrieved July 31, 2024.
+- ↑ "GameSpot's Best Games of 2008: Best Original Downloadable Console Game". GameSpot. Archived from the original on December 23, 2008. Retrieved December 25, 2008.
+- ↑ "GameSpot's Best Games of 2008: Best Platformer". GameSpot. Archived from the original on December 23, 2008. Retrieved December 25, 2008.
+- ↑ "GameSpot's Best Games of 2008: Best Licensed Music". GameSpot. Archived from the original on December 23, 2008. Retrieved December 25, 2008.
+- ↑ "The 2008 Official Xbox Magazine Game of the Year Awards". Official Xbox Magazine #93. February 2009.
+- ↑ Jenkins, David (February 20, 2009). "LittleBigPlanet Dominates At AIAS Awards". Gamasutra. Archived from the original on February 21, 2009. Retrieved February 20, 2009.
+- ↑ Alexander, Leigh (February 27, 2009). "Braid, Capcom Lead 2008 XBLA Award Nominees". Gamasutra. Archived from the original on March 6, 2009. Retrieved May 4, 2009.
+- ↑ Robinson, Andy (March 24, 2009). "GDC: Castle Crashers tops Braid in XBLA Awards". Computer and Video Games. Archived from the original on March 27, 2009. Retrieved May 4, 2009.
+- ↑ Cohen, Peter (December 31, 2009). "Macworld's 2009 Game Hall of Fame". Macworld. Archived from the original on February 3, 2010. Retrieved February 3, 2010.
+- ↑ "The Top 25 Xbox Live Arcade Games". IGN. September 16, 2010. Archived from the original on September 18, 2010. Retrieved September 16, 2010.
+- ↑ "IGN's Top 25 Playstation 3 Games". IGN. September 3, 2013. Archived from the original on August 7, 2016. Retrieved August 8, 2016.
+- ↑ Gifford, Kevin (April 15, 2009). "Goichi Suda, Fumito Ueda's Game Design Seminar". 1UP.com. Archived from the original on June 10, 2016. Retrieved April 15, 2009.
+- ↑ Caoili, Eric (April 28, 2009). "Braid's Tim To Be Unlockable in Super Meat Boy". Game Set Watch. Archived from the original on October 10, 2012. Retrieved April 29, 2009.
+- ↑ Meunier, Nathan (April 4, 2009). "Indie Queue: Meat Boy Gets Supersized". The Escapist. Archived from the original on June 15, 2009. Retrieved April 29, 2009.
+- ↑ ""Second person: Role-playing and story in games and playable media," edited by Pat Harrigan and Noah Wardrip-Fruin - Kerr - Transformative Works and Cultures". transformativeworks.org. Archived from the original on April 2, 2012. Retrieved September 10, 2011.
+- ↑ Arnott, Luke (December 2012). "Unraveling Braid: Puzzle Games and Storytelling in the Imperative Mood". Bulletin of Science, Technology & Society. 32 (6): 433–440. doi:10.1177/0270467612469071. S2CID 147224461.
+- ↑ Webster, Andrew (March 26, 2015). "After a hit game, indie developers struggle to replicate success". The Verge. Archived from the original on April 28, 2015. Retrieved September 18, 2015.
+- ↑ Jarvis, Matthew (July 31, 2015). "What the hell does 'indie' even mean anymore?". MCV. Archived from the original on September 20, 2015. Retrieved September 18, 2015.
+- ↑ Purdom, Clayton (April 4, 2018). "10 years later, Braid remains the definitive indie game". The A.V. Club. Archived from the original on April 24, 2018. Retrieved April 23, 2018.
+- ↑ Stuart, Keith (January 27, 2010). "Back to the bedroom: how indie gaming is reviving the Britsoft spirit". The Guardian. Archived from the original on April 5, 2019. Retrieved February 3, 2010.
+- ↑ Bearman, Joshuah (November 15, 2009). "Can D.I.Y. Supplant the First-Person Shooter?". The New York Times. Archived from the original on September 6, 2015. Retrieved September 23, 2015.
+- ↑ Machkovech, Sam (September 17, 2015). "The man and the island: Wandering through Jonathan Blow's The Witness". Ars Technica. Archived from the original on September 18, 2015. Retrieved September 18, 2015.
+
+## External links
+- Official website
+- Braid at IMDb
+| v; t; e Jonathan Blow
+| Games directed | Braid (2008); The Witness (2016); Order of the Sinking Star (2026)
+| Related | Indie Game: The Movie
+| v; t; e Indie Game: The Movie
+| Braid; Jonathan Blow; Fez; development; Phil Fish; Super Meat Boy; Edmund McMillen; Tommy Refenes
+| Authority control databases
+| National | France; BnF data
+| Other | ELMCIP
+
+Retrieved from "https://en.wikipedia.org/w/index.php?title=Braid_(video_game)&oldid=1393134876"
+
+Categories:
+- 2008 video games
+- Art games
+- Hothead Games games
+- Independent Games Festival winners
+- Indie games
+- Linux games
+- MacOS games
+- Netflix games
+- Nintendo Switch games
+- Nintendo Switch 2 games
+- PlayStation 3 games
+- PlayStation 4 games
+- PlayStation 5 games
+- PlayStation Network games
+- Puzzle-platformers
+- Side-scrolling platformers
+- Single-player video games
+- Video games about nuclear war and weapons
+- Video games developed in the United States
+- Video games with time manipulation
+- Windows games
+- Xbox 360 Live Arcade games
+- Xbox One games
+- Xbox Series X and Series S games
+
+Hidden categories:
+- Articles with short description
+- Short description is different from Wikidata
+- Use mdy dates from March 2016
+- Short description matches Wikidata
+- Articles using Infobox video game using locally defined parameters
+- Articles using Wikidata infoboxes with locally defined images
+- Articles containing potentially dated statements from 2015
+- All articles containing potentially dated statements
+- CS1: unfit URL
+- CS1 maint: deprecated archival service
+- Articles using Video game reviews template in single platform mode
+- Webarchive template wayback links
+- Good articles

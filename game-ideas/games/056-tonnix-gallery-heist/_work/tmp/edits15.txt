@@ -1,0 +1,93 @@
+@@images/index.md
+<<<
+below it the taped copy, in front an ice-blue ghost of a friend who dropped out
+===
+to the left of the note hangs the taped copy, in front an ice-blue ghost of a friend who dropped out
+>>>
+<<<
+full tool bar, three yellow notes with digits
+===
+a tool bar with only one slot empty, three yellow notes with digits
+>>>
+<<<
+towards the cell with low bars
+===
+towards the barred cell
+>>>
+<<<
+Waist-high bars and an open view keep the prisoners part of the action
+===
+Open bars with wide gaps keep the prisoners in sight and part of the action
+>>>
+<<<
+sign, ring on the floor, hole in the ceiling and cell are all in view | One look explains the whole way: sign, arrow, ring, hole, cell
+===
+sign, hole in the ceiling and cell are in view, the ring on the floor is mostly hidden behind him | One look shows the way ahead: sign, arrows, cell and the hole above it
+>>>
+<<<
+The easy cut in a gold frame, the first edge almost finished
+===
+The easy cut in a gold frame, the first edge more than half done
+>>>
+<<<
+The camera may follow the joke: from here you see both fall
+===
+Seen from above the ring reads like the trapdoor that it is
+>>>
+<<<
+A blink of less than a tenth of a second without any interface feels like a shutter and costs nothing
+===
+One frame without any interface reads like a shutter and costs nothing
+>>>
+@@00-overview.md
+<<<
+39% on the 20th, 45% on the 25th | tontics.org; Steam |
+===
+39% on the 20th, 45% on the 25th (the store's score from 170 buyers; all 195 reviews give 48%) | tontics.org; Steam |
+>>>
+@@03-progression-and-economy.md
+<<<
+Estimate: 5,200 to 27,000, middle 11,500 | markan.games, 2026-12-24 |
+===
+Estimate: 5,200 to 27,500, middle 11,500 | markan.games, 2026-12-24 |
+>>>
+<<<
+made the cut easier and counted a jump into the van as a delivery
+===
+made the cut easier and counted a jump into the van with the roll as a delivery
+>>>
+@@07-controls-and-interface.md
+<<<
+| Charge (shoulder barge) | right mouse button | badge on the screen, launch build |
+===
+| Charge (shoulder barge) | right mouse button | mouse icon on the badge (`001`, `012`, `013`, `016`) |
+>>>
+<<<
+- In the test build T meant "charge". Since the update T opens the task menu. Two guide sites still teach the old key.
+===
+- Two official pictures (`002`, `015`) show the badge with the T key instead of the mouse, probably from an earlier test build (guess). Since the update of 22 December T opens the task menu. Guide sites still give T, or a middle button that no picture or note shows.
+>>>
+<<<
+| Main menu | Logo on a cream-coloured strip, big glossy blue buttons, behind them a live scene from the gallery | launch |
+===
+| Main menu (known from its display page, `019`) | Logo on a cream-coloured strip, big glossy blue buttons, behind them a live scene from the gallery | launch |
+| Display | Screen mode (full screen), graphics level (high), frame limit (60), vertical sync (auto), back | store picture `019` |
+>>>
+@@12-sources.md
+<<<
+the button for the charge is the right mouse button, not T or the middle one;
+===
+the charge is on the right mouse button (mouse icon in the store pictures `001`, `012`, `013`, `016`; `002` and `015` show T, probably from an older build (guess), and T now opens the task menu), and no picture or note shows the middle button that guide sites name;
+>>>
+@@05-story-and-characters.md
+<<<
+No figure is named in the game; only the guard gets a name, Rocco, in one of the makers' short films.
+===
+On no screen we found does a figure have a name of its own (the names under the portraits look like players' names); only the guard gets one, Rocco, in one of the makers' short films.
+>>>
+@@02-content.md
+<<<
+**Not for ours:** a few pictures play with bare skin (Bacchus with a bare shoulder, a lying figure of which only the legs are seen). They look like toys and show nothing. The game's own David shows the clean way: he wears a carved cloth.
+===
+**Not for ours:** a few works play with bare skin (Bacchus with a bare shoulder, a lying figure of which only the legs are seen, the bare marble giant on his rock). They look like toys and show nothing. The clean replacement is to dress them all, as the game's own David already is: he wears a carved cloth.
+>>>

@@ -1,0 +1,73 @@
+@@10-similar-games.md
+<<<
+Prices are those shown to this PC's region on 2026-12-25 unless "US" is written.
+===
+Prices are US list prices in dollars (Steam, 2026-12-25); where a sale ran that day, the sale price follows in brackets.
+>>>
+<<<
+| Dec 2026 | up to 8 | 4.99, US 6.99 |
+===
+| Dec 2026 | up to 8 | 6.99 (5.24) |
+>>>
+<<<
+| Jun 2026 | 2-10 advised | 3.99, US 5.99 |
+===
+| Jun 2026 | 2-10 advised | 5.99 (3.59) |
+>>>
+<<<
+| 2018, early access | 2 | 12.49 |
+===
+| 2018, early access | 2 | 24.99 |
+>>>
+<<<
+| Perfect Heist 2 | 2021 | teams, number not stated | 9.99 |
+===
+| Perfect Heist 2 | 2021 | teams, number not stated | 9.99 (3.99) |
+>>>
+<<<
+| West Hunt | 2023 | 1-10 | 9.99 |
+===
+| West Hunt | 2023 | 1-10 | 9.99 (4.99) |
+>>>
+<<<
+| as many as the host's PC takes | 4.99, US 7.99 |
+===
+| as many as the host's PC takes | 7.99 (4.95) |
+>>>
+<<<
+| Sloppy Forgeries | Nov 2026 | 1-8 | 6.99 |
+===
+| Sloppy Forgeries | Nov 2026 | 1-8 | 9.99 (7.49) |
+>>>
+<<<
+| solo or squads of 3 | 19.99 |
+===
+| solo or squads of 3 | 19.99 (1.99) |
+>>>
+<<<
+| Among Us | 2018 | 4-15 | 2.49 |
+===
+| Among Us | 2018 | 4-15 | 4.99 (2.99) |
+>>>
+<<<
+| Haunted Heist | Oct 2026 | 3-8 | 6.29 |
+===
+| Haunted Heist | Oct 2026 | 3-8 | 9.99 (3.99) |
+>>>
+<<<
+| Aug 2026 | 2-8 | 3.99 / 4.69 |
+===
+| Aug 2026 | 2-8 | 5.99 (4.49) / 6.99 (4.19) |
+>>>
+<<<
+| 5 (4 against 1) | 3.59, US 5.99 |
+===
+| 5 (4 against 1) | 5.99 (2.99) |
+>>>
+@@12-sources.md
+<<<
+| https://store.steampowered.com/api/appdetails?appids=4704690,4285690,2355860,5644030&filters=price_overview&cc=us | US prices of three similar games and of this one |
+===
+| https://store.steampowered.com/api/appdetails?appids=4704690,4285690,2355860,5644030&filters=price_overview&cc=us | US prices of three similar games and of this one |
+| https://store.steampowered.com/api/appdetails?appids=329070,3030560,945360,4024440,5061170,4948000,1521580,1570330,820520,327310&filters=price_overview&cc=us | US prices of ten similar games |
+>>>

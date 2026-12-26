@@ -1,0 +1,90 @@
+ADDRESS: https://tontics.org/guides/system-requirements/
+READ ON: 2026-12-25
+
+# Tontics: Gallery Heist System Requirements & Performance
+
+# Tontics: Gallery Heist system requirements and performance
+
+Checked 2026-12-18 · sources at the bottom of the page
+
+To run Tontics: Gallery Heist you need Windows 10/11 64-bit, 16 GB RAM and a GPU at the level of a GTX 1060 or RX 580 with OpenGL 3.3 and 2 GB of video memory, plus 4 GB of disk space and broadband. Mac and Linux are not supported, and Steam Deck is unrated.
+
+The atrium with a purple sculpture, a glass staircase and dozens of visitors — the busiest scene for your GPU. Screenshot from the Steam store page.
+
+## Minimum and recommended specs
+
+From the Steam store page, read 2026-12-17. Status: 2 source publishers agree (Steam and fan wiki).
+| Part | Minimum | Recommended
+| OS | Windows 10/11 64-bit | Windows 10/11 64-bit
+| CPU | Intel Core i5-8400 or AMD Ryzen 5 2600 | AMD Ryzen 5 3500X or Intel Core i5-9400F
+| Memory | 16 GB RAM | 16 GB RAM
+| Graphics | GeForce GTX 1060 or Radeon RX 580 | GeForce RTX 2060 or Radeon RX 5600 XT
+| Graphics API / VRAM | OpenGL 3.3, 2 GB VRAM | OpenGL 3.3, 2 GB VRAM
+| Storage | 4 GB available | 4 GB available
+| Network | Broadband internet | Broadband internet
+| Other | Microphone recommended for voice chat | Microphone recommended
+
+## Can my PC run it?
+
+Two lines decide it. 16 GB of RAM is the floor even at minimum settings, which rules out many older 8 GB laptops. And the GPU must support OpenGL 3.3 with 2 GB of VRAM; the game is built on the Godot engine and renders through OpenGL. Compare your CPU with the named minimum models rather than judging compatibility by its release year.
+
+## Mac, Linux, Steam Deck and cloud
+
+Compatibility as of 2026-12-17.
+| System | Status | Sources
+| macOS | Not supported (Windows only) | 2 sources
+| Linux | Not supported (Windows only) | 2 sources
+| Steam Deck | No Valve rating yet; no developer statement | Open
+| GeForce NOW | Not at launch, per developer reply on 15 Dec 2026; wiki cites the same statement | 1 source (developer statement)
+
+## Reported problems in launch week
+
+Player reports on the Steam forums, 16–17 Dec 2026. None had a developer reply when read.
+| Problem | What was reported | Status
+| 60 FPS limit | A player asked how to remove a 60 FPS cap; the wiki links it to V-Sync | 2 sources
+| Error 0x11C7 | Windows 11 "Application Control policy blocked this file" on launch, even after verifying files | 1 source
+| Paint on the floor | Could not pick up the paint after cutting a painting | 1 source
+
+A rough scribbled forgery at 43% Likeness on the painting screen. Screenshot from the Steam store page.
+
+## General steps worth trying
+- Steam → Library → right-click the game → Properties → Installed Files → Verify integrity of game files.
+- On laptops, force the dedicated GPU for the game in Windows Graphics settings.
+- Check V-Sync and your monitor refresh rate if you are stuck at 60 FPS.
+- Close RAM-hungry apps — the 16 GB floor leaves little headroom.
+- Post your error on the Steam discussions, which Steam lists as the support channel.
+
+## Questions people ask
+
+How much RAM does Tontics need?
+
+16 GB, for both minimum and recommended settings.
+
+Does Tontics: Gallery Heist run on Steam Deck?
+
+Unknown: Valve has not rated it and the developer has not commented as of 17 Dec 2026.
+
+How big is the download?
+
+The compressed download size is not published in the sources checked. Steam lists 4 GB of available storage; this is a disk-space requirement, not a measured download size.
+
+Is it on Mac?
+
+No. Steam lists Windows only.
+
+## Sources
+
+I copied the spec table from the Steam store and checked it against the fan wiki; Steam and the wiki agree; the Steam page and store data count as one source. For problems I only list what players actually reported on Steam in the first two days — a 60 FPS question, a Windows 11 launch block, a paint pickup bug — each with its single-thread status, and I resist turning them into confirmed known issues.
+
+Limitation: none of the reported problems has a developer fix or reply yet, so the workarounds are general PC steps.
+- Steam store page, Tontics: Gallery Heist — spec table, Godot engine, Steam Deck badge absence (checked 2026-12-18)
+- Steam store data for app 5644030 (US region) — spec table, platform flags (checked 2026-12-18)
+- Developer reply: GeForce NOW at launch — GeForce NOW (checked 2026-12-18)
+- Player thread: 60 FPS limit — 60 FPS report (checked 2026-12-18)
+- Player thread: paint on the floor after cutting — paint pickup report (checked 2026-12-18)
+- Player thread: 0x11C7 launch block on Windows 11 — 0x11C7 report (checked 2026-12-18)
+- tonticsgalleryheist.wiki (independent fan wiki) — independent fan-wiki comparison from 17 Dec; V-Sync note and general steps (wiki only) (checked 2026-12-18)
+
+## Keep reading
+
+Platforms Every device question in one table. Controls Keyboard, mouse and controller. Updates Watch for fixes here.

@@ -1,0 +1,29 @@
+@@01-gameplay.md
+<<<
+1. Solve one of three puzzles on the wall: sliding picture, memory, stacking blocks (details in `02-content.md`).
+===
+1. Solve the puzzles on the wall: sliding picture, memory, stacking blocks (details in `02-content.md`). No text says whether one is enough; a forum post of 19 December speaks of "three long, difficult tasks in order to get out", so probably all three were needed (guess).
+>>>
+@@02-content.md
+<<<
+Three machines hang on the cell's back wall. One thief works on one; since 22 December another can go on where the first stopped. A wrong arrest (chaos) resets the progress, but also opens the doors.
+===
+Three machines hang on the cell's back wall. One thief works on one; since 22 December another can go on where the first stopped. A wrong arrest (chaos) resets the progress, but also opens the doors. Probably all three must be solved to get out (guess from a forum post of 19 December: "three long, difficult tasks in order to get out").
+>>>
+@@07-controls-and-interface.md
+<<<
+6. From the security room a guard can probably watch camera pictures: P25 speaks of watching someone from there, and a forum thread calls it the surveillance room. No picture shows them. Another player finds "the swap after a couple of seconds" irritating, because a guard lives from standing and observing (P18). We read this as pictures that change by themselves (guess).
+===
+6. Whether the guard has camera pictures is unclear. P25 speaks of watching someone "from the security room", and P18 finds "the swap after a couple of seconds" irritating for security, but no picture shows a screen with camera views, and a forum post of 19 December asks for a camera room as a new job for guards. Our guess: there are no cameras; P25 means looking through the windows of the security room.
+>>>
+@@09-what-players-disliked.md
+<<<
+- **How often:** N34, N52, N76, N82, N86, P8, P60 find the thieves too weak. The opposite: one guard cannot hold two thieves who keep breaking out (N9), and it is too easy for thieves who carry everything (P77).
+===
+- **How often:** N34, N52, N76, N82, N86, P8, P60 find the thieves too weak. The opposite: one guard cannot hold two thieves who keep breaking out (N9), and it is too easy for thieves who carry everything (P77). A forum post of 19 December asks for jobs for the guards too: a camera room to keep in repair, and things that visitors break.
+>>>
+<<<
+- **How often:** N34, N64, P8, P25, P77.
+===
+- **How often:** N34, N64, P8, P25, P77, and a forum post of 19 December, which finds that the long tasks leave prisoners little reason to try.
+>>>

@@ -1,0 +1,96 @@
+ADDRESS: https://guideworlds.com/guides/tontics-gallery-heist-complete-guide
+READ ON: 2026-12-25
+
+# Tontics: Gallery Heist – Tontics: Gallery Heist Complete Guide — Win as Thief and Security | Guide Worlds
+
+Home / Guides / Tontics: Gallery Heist
+
+Tontics: Gallery Heist / Party & Social Deduction
+
+# Tontics: Gallery Heist Complete Guide — Win as Thief and Security
+
+Win your first online round on either team, from the gallery floor to the van or holding cell. Learn the full forgery sequence, what counts as evidence, how the escape routes work and how to plan the Steam achievements. Covers the full Windows Steam release.
+
+Updated 2026-12-16Steam63 viewsTürkçe çeviri
+
+Chapters 7
+
+Round objective routes
+- Thief — MatchPhotograph the target, collect the job tools and paint a matching copy.
+- Thief — DeliverCut the original, attach the copy, then roll and throw the original into the van.
+- Security — IdentifyCall out a specific thief action and follow the suspect.
+- Security — JailCarry the thief into the cell, protect the approach and repeat.
+
+Figure source
+
+## Set up a round and read the gallery
+
+Tontics divides up to eight online players between thieves and security. The game randomly deals roles each round. For a learning round, set a generous clock, a low painting target and a forgiving forgery similarity requirement in the lobby. Change one setting at a time as everyone learns their role. Read the current painting target and remaining time at the start of each round.
+
+On the gallery floor, orient yourself by the white statue and green painting walls, the bright central staircase with purple sculptures, and the portrait clusters in adjacent rooms. Recognize the blue-floored holding area and where its gate meets the public corridor. Find the gallery exit that leads to the van before carrying your first rolled canvas. On a crowded server, agree on short callouts such as statue, stairs and cell gate before the match.
+
+Proximity voice is audible to both teams within range. Save specific thief callouts for a quiet spot away from guards. Security can use its radio to share a sighting without clustering around a single visitor.
+
+Use the purple sculpture and stairs as fixed callouts when following a suspect or returning to a room.
+
+Chapter reference
+
+## Thief route from the first photo to the forgery
+
+Walk with the crowd and pause where a visitor would plausibly stop. Pick one target and take its photo when a guard's attention moves to another part of the room. Remember the frame by using an adjacent painting or doorway as a landmark. Shooting a second target adds another route and painting to remember. The first successful sequence is easier to learn with one canvas.
+
+Find the job tools in drawers through the in-game interactions. Start the painting minigame and use the reference image beside the canvas. Fill the largest background and silhouette blocks first, then add the face, clothing or other high-contrast shapes. Watch the similarity meter. If it falls short of the lobby's required match, adjust the largest mismatched areas before spending time on fine detail. The official screenshot shows a color palette, brush selector and reference image together on this screen.
+
+Keep the reference in view and match the largest color areas before fine details.
+
+Chapter reference
+
+## Thief route from the frame to the van
+
+Return to the frame you photographed with the matching forgery ready. Wait until the guard leaves your corner, use the cutting interaction on the original and tape your finished forgery into that exact frame. Roll the original, take it through the exit and throw it into the getaway van. The delivered roll is the last step in the game's sequence. Check the round objective and repeat with new paintings until the team reaches the lobby's target.
+
+Map your route out while you are still unburdened. When carrying a roll, keep moving toward the van through a clear corridor. If you are waiting for a safe approach, avoid drawing attention with jumps and sudden movement. An upstairs door can let you escape pursuit at the cost of dropped items. If you use it, check your inventory before returning to the frame or running for the van.
+Chapter reference
+
+## Security route from patrol to a team win
+
+Spread out at the start. Cover the painting rooms, the corridor to the exit and the approach to the cell when team size permits. Use radio to describe the room, suspect and action you actually saw. Running, jumping and flips are reasons to look closer. A suspect taking a job tool from a drawer, photographing the target, cutting the frame, hanging a forgery or carrying a rolled canvas gives you a specific action to follow.
+
+Pick up the confirmed thief and carry them to the holding cell. Check for an approaching teammate while transporting your suspect. A thief can break the carry by shoulder-charging you in the game. Finish the delivery into the cell and return to your patrol. Catch and jail the thieves to win as security. In longer rounds, watch the cell approach as well as the exit so a rescue does not pull everyone off both objectives.
+
+Wrong arrests send visitors into panic. Three mistakes get a guard fired. If your lone clue is a visitor moving oddly, call the sighting and watch for a second action before committing. Check the end-of-round winners screen to confirm the outcome.
+
+A carry must reach the holding area. Another guard can watch the route while the carrier moves.
+
+Chapter reference
+
+## Escaping custody, the code door and dropped items
+
+If a guard carries you, a teammate can free you by shoulder-charging that guard. If you reach the cell, solve the on-screen escape minigame. For the sliding-picture version, use the reference beside the board, move tiles into the free space, and finish one row or edge before working on the remainder. A teammate outside the cell can free detained players. Time your approach when security is occupied elsewhere and regroup before restarting the painting job.
+
+The code-door achievement requires discovering all three digits yourself. Keep track of the digits your own character finds during the round and look for the remaining clues before attempting that door. Lifting the in-game keycard from a guard and finding the code digits have separate achievement triggers. If a captured teammate drops out, the game supports ghost spectating and continued teammate chat. Use the view to stay engaged while your team finishes the round.
+
+Use the finished portrait as a guide when arranging the sliding tiles in the cell.
+
+Chapter reference
+
+## Thief mastery and achievement routes
+
+Complete a clean round for the six introductory actions: take the photo, collect a job tool, make the forgery, cut the original, tape in the copy and deliver a roll to the van. First Heist tracks your first thief win. For Art Thief, deliver three in one round without getting caught. The Gang asks the entire thief team to win without an arrest. Ghost tracks a win without you being picked up. Master Forger tracks copies of ten different paintings.
+
+Use a long clock to practice moving through a watched room for Actor, then try staying within two metres of a guard for twenty seconds for Too Close. Heavy Load requires passing a guard with a roll and delivering it without a drop. Special Delivery requires a delivery while actively chased. Last-Second Heist requires the van delivery in the final ten seconds. Make the timing attempt once your team has learned the exit well enough to make the throw confidently.
+
+Practice the upstairs door for Parachute, lifting a guard's keycard for Pickpocket and finding all three code digits yourself for Collector. Free a teammate in transit for Dirty Harry, free one from the cell for Companion and free all jailed teammates in one action for The Great Escape.
+Chapter reference
+
+## Security mastery and achievement routes
+
+Start with one jail delivery for First Patrol. Arrest two in a round for Thief Hunt and three for Sheriff. Serial Cuffs requires jailing two different thieves within two minutes. Impenetrable Wall requires the security team to catch everyone within five minutes. Museum Guardian requires jailing everyone before a painting is stolen, and Perfect Patrol requires catching everyone without a wrong arrest.
+
+The eight situational catches are tool pickup at a drawer, photography, cutting, hanging the forgery, travelling with a roll, reaching the exit with it, attempting a cell rescue and being caught in a dark room. Sharp Eye requires a catch within five seconds of the thief running, jumping or flipping. Flawless Hunting Dog checks for a chase that makes a thief jump out a door and lose their items.
+
+Museum Safe tracks your first win as security. Facility Secured adds a round with no stolen painting and no lifted keycard. False Alarm and Unemployed Security track one wrong arrest and dismissal after three respectively. If you want those two, agree on a separate practice round so your teammates can still aim for their clean win.
+Chapter reference
+
+## Sources & further reading
+Petrikor Studios on Steam — rules and official screenshotsSteam achievements — exact objective conditions

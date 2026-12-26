@@ -1,0 +1,123 @@
+ADDRESS: https://tontics.org/faq/
+READ ON: 2026-12-25
+
+# Tontics: Gallery Heist FAQ — Price, Players, Platforms
+
+# Tontics: Gallery Heist FAQ
+
+Checked 2026-12-17 · sources at the bottom of the page
+
+The short version: $6.99 on Steam ($5.24 on the launch sale), Windows PC only, 2–8 players online, released 16 Dec 2026. Every other common question is answered below in a sentence or two, with a link to the full guide.
+
+The green main hall of the gallery, with a marble statue and gold-framed portraits. Screenshot from the Steam store page.
+
+## The game in brief
+
+Tontics: Gallery Heist is an online stealth party game by Petrikor Studios. Up to eight players are dealt Thief or Security; thieves blend into 100 AI visitors to swap paintings for hand-painted fakes, and guards try to catch them with three arrests per round. Full loop: How to play.
+
+Meet Rocco: three arrests, zero room for mistakes The security reveal: Rocco gets three arrests per round and a wrong call panics the gallery. Posted 2026-12-15 on the developer's YouTube channel @tonticsgame. Watch on YouTube
+
+## Questions people ask
+
+What is Tontics: Gallery Heist?
+
+A 2–8 player online stealth party game by Petrikor Studios: thieves hide among 100 AI museum visitors to steal paintings while security tries to catch them.
+
+Is Tontics: Gallery Heist free?
+
+No. It is $6.99 USD on Steam, $5.24 during the launch sale ending 2026-12-26 18:00:38 UTC. Price details.
+
+When did it come out?
+
+16 Dec 2026, on Steam for Windows PC.
+
+How many players can play?
+
+Two to eight, online. Roles are dealt at random each round. Multiplayer.
+
+Is there single-player?
+
+No single-player mode is listed; you need at least one other player online.
+
+How do you steal a painting?
+
+Photo, hide and paint a fake, cut out the original, tape the fake in, take the roll to the van. Thief guide.
+
+Is it on mobile, iOS or Android?
+
+No. Steam Link can stream it from a Windows PC. Mobile.
+
+Is it on PS5, Xbox or Switch?
+
+No, Windows PC on Steam only. Consoles.
+
+Is it on Roblox?
+
+No. Roblox results are the Notoriety Art Gallery map. Roblox.
+
+Is there crossplay?
+
+Not applicable: there is only one platform.
+
+Does it run on Steam Deck?
+
+Not confirmed as of 17 Dec 2026; Valve has not rated it.
+
+Is it on GeForce NOW?
+
+Not at launch; the developer said it may look into it after release.
+
+Does it have voice chat?
+
+Yes: proximity voice that nearby players on both teams hear, plus a private guard radio. Voice chat.
+
+Is it first-person or third-person?
+
+Steam does not say. Screenshots show first-person views for the camera and painting, and a third-person view while walking the gallery.
+
+Is there a demo?
+
+No demo is listed on Steam.
+
+How many achievements are there?
+
+43 Steam achievements. Full list.
+
+What languages does it support?
+
+12 interface languages: English, French, Italian, German, Spanish, Simplified Chinese, Brazilian Portuguese, Japanese, Russian, Turkish, Hindi and Maltese.
+
+What engine is it made with?
+
+Godot Engine, per the Steam legal notice.
+
+Does it have microtransactions or DLC?
+
+None are listed on the Steam page as of 17 Dec 2026.
+
+Is there a tutorial?
+
+No separate tutorial mode is documented; start with the five-step Short and our beginner guide.
+
+Is Tontics the same as tontics.com?
+
+No. tontics.com is a US defense and government supply company.
+
+## Sources
+
+I kept each answer short enough to read in one breath and linked the long version. Where the honest answer is "not confirmed" — Steam Deck, a tutorial, a future port — I say that instead of yes or no, and I date the answers that will age, like price and review score.
+
+Limitation: answers reflect public information on 17 Dec 2026 and will drift as the game is patched.
+- Steam store page, Tontics: Gallery Heist — description, features, engine, screenshots (checked 2026-12-18)
+- Steam store data for app 5644030 (US region) — price, platforms, languages, achievements count (checked 2026-12-18)
+- Steam achievement stats (historical table captured 17 Dec 2026) — achievements (checked 2026-12-18)
+- Developer reply: GeForce NOW at launch — GeForce NOW (checked 2026-12-18)
+- YouTube Short: Meet Rocco — players and arrests (checked 2026-12-17)
+- YouTube Short: How to steal a painting in 5 steps — five steps (checked 2026-12-18)
+- tontics.com (Tontics LLC company site) — tontics.com (checked 2026-12-18)
+- Notoriety Wiki: Art Gallery map — Notoriety (checked 2026-12-17)
+- Steam Remote Play and Steam Link — Steam Link (checked 2026-12-18)
+
+## Keep reading
+
+How to play The long answer to most questions. Platforms Device-by-device status. Review Is it worth buying?

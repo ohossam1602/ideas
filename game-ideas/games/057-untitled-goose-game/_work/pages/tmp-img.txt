@@ -1,0 +1,5 @@
+     ?  og:image  ->  https://gamepretty.com/wp-content/uploads/2023/01/capsule_616x353-35.jpg
+   350  GamePretty  ->  https://gamepretty.com/wp-content/uploads/2023/03/cropped-gamepretty_logo.png
+    96  -  ->  https://secure.gravatar.com/avatar/c79d65e88d3255c4d188ae58bc56b3a8?s=96&d=retro&r=g
+     2  -  ->  https://secure.gravatar.com/avatar/c79d65e88d3255c4d188ae58bc56b3a8?s=192&d=retro&r=g
+[4 pictures; fetch good ones with: gm add NNN https://gamepretty.com/?p=83687 ADDRESS ...]

@@ -1,0 +1,60 @@
+ADDRESS: https://www.gogdb.org/product/1207664603/releasenotes
+READ ON: 2026-12-25
+
+# Among the Sleep - Enhanced Edition - Release Notes - GOG Database
+
+Home Products Changelog
+
+# Release Notes for Among the Sleep - Enhanced Edition
+
+#### Patch 3.0.1 Enhanced Edition Update (15 November 2017)
+- The Enhanced Edition of Among the Sleep contains improved visuals, digital art book and soundtrack integrated in the game, selectable pyjamas, enhanced puzzles and gameplay, new dialogue and a brand new museum level where you get to explore behind the scenes and experience never before seen footage and concepts cut from the released game.
+
+#### Patch 2.0.1 (09 June 2016)
+- Added text translations for the following languages:
+- Arabic
+- Dutch
+- Brazilian Portuguese
+- Simplified Chinese
+- Fixed the AI sometimes falling through the ground in the forest level, confusing its re-spawn logic.
+- Fixed some out of control rope physics.
+- It's no longer possible to use resolutions narrower than 800 pixels, unless it's the only valid resolution on your computer.
+
+#### Patch 2.0.0 (01 April 2016)
+
+##### Unity 5 conversion:
+- Slight changes to physics behavior
+- Visual changes and minor improvements
+- Tons of bug fixes and tweaks
+
+##### Performance:
+- Brand new manual occlusion system
+- General optimization
+
+##### Misc:
+- Added commentary track!
+- Bug fixes of audio system
+- Overall tweaks of ambience and soundscapes
+- Minor language tweaks and bug fixes
+- Added Polish subtitles
+
+#### Patch 1.3.2 (04 November 2015)
+
+##### Localization
+- Added Norwegian audio for the entire game
+- Added Neo-Norwegian text language
+- DLC subtitles now available in all languages
+- Added better fonts for Czech and Hungarian languages
+
+##### General
+- Tweaked behaviour of level selection in main menu
+- Fixed mouse stuttering on Linux
+- Mom's hair shader now responds correctly to lights
+- Tweaked the reflection strength of some floor materials
+- Fixed missing normal maps on some materials in level03
+- Some optimization work in level04
+- Fixed issue where screen froze when skipping intro cinematic
+
+##### Audio
+- Fixed bug where the toys in the DLC would sometimes not speak
+- Tweaked audio levels on some dialogue that was hard to hear

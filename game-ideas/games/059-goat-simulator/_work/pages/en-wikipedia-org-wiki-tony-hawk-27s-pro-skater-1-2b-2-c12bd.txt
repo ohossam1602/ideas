@@ -1,0 +1,262 @@
+ADDRESS: https://en.wikipedia.org/wiki/Tony_Hawk%27s_Pro_Skater_1_%2B_2
+READ ON: 2026-12-25
+
+# Tony Hawk's Pro Skater 1 + 2 - Wikipedia
+
+From Wikipedia, the free encyclopedia
+
+2020 video game
+
+2020 video game
+| Tony Hawk's Pro Skater 1 + 2
+
+| Developer | Vicarious Visions[a]
+| Publisher | Activision
+| Producer | Barry Morales
+| Designers | Leo Zuniga; Devin Knudsen
+| Programmer | Thomas Gawrys
+| Artists | John Paul Rhinemiller; John Dobbie
+| Series | Tony Hawk's
+| Engine | Unreal Engine 4
+| Platforms | PlayStation 4; Windows; Xbox One; PlayStation 5; Xbox Series X/S; Nintendo Switch
+| Release | PlayStation 4, Windows, Xbox One September 4, 2020; PlayStation 5, Xbox Series X/S March 26, 2021; Nintendo Switch June 25, 2021
+| Genre | Sports
+| Modes | Single-player, multiplayer
+
+Tony Hawk's Pro Skater 1 + 2 is a 2020 skateboarding video game developed by Vicarious Visions and published by Activision. It was released for PlayStation 4, Windows, and Xbox One on September 4, 2020, PlayStation 5 and Xbox Series X/S on March 26, 2021, and Nintendo Switch on June 25 of the same year. It is a remake[b] of the first two games in the Tony Hawk's series: Tony Hawk's Pro Skater (1999) and Tony Hawk's Pro Skater 2 (2000), which were originally developed by Neversoft. It was the first major console game in the series since Tony Hawk's Pro Skater 5 (2015) and is Vicarious Visions' final work as a subsidiary of Activision before it was merged into Blizzard Entertainment on January 22, 2021.
+
+The game received very positive reviews from critics who praised the graphics, diverse roster, nostalgic soundtrack, and gameplay, though some criticized the multiplayer mode and limited number of levels. The game became the fastest-selling game in the franchise, selling one million copies within the first two weeks. A successor, Tony Hawk's Pro Skater 3 + 4, was released on July 11, 2025 and was developed by Iron Galaxy.
+
+## Gameplay
+
+See also: Tony Hawk's § Gameplay
+
+Tony Hawk's Pro Skater 1 + 2 is a skateboarding video game played in a third-person view with its gameplay oriented towards classic arcade games. The goal of most modes of the game is to achieve a high score or collect certain objects. The player must complete objectives to unlock levels to progress through the game. To score points, the player has to successfully perform and combine aerials, flips, grinds, lips, and manuals, with successful executions adding to the player's score. The point value of the trick is based on time maintained, degrees rotated, number of tricks performed in sequence, performing tricks on specific landmarks on the map, and the number of times the tricks have been used. Successful tricks add to the player's special meter, which, once full, allows for the execution of special tricks which are worth a great deal more than normal tricks. Bails (falling off the skateboard due to poor landing) attain no points for the attempted trick sequence and reset the special bar to empty.
+
+Even though the game is a remake of only the first two entries, Pro Skater 1 + 2 features tricks introduced in later games up to Tony Hawk's Underground such as reverts, spine transfers, wall plants, as well as the abilities to perform enhanced tricks such as double flips and to switch between certain trick types such as grinds, lips and manuals in one sequence. It is possible to set the controls back to only featuring maneuvers possible in the original games. The player can create their own skater and skate park with the Create-A-Skater and Create-A-Park modes. The game includes both local split screen and online multiplayer. The game offers a progression system which allows players to complete specific challenges to reach a higher level and unlock new items in the game's store.
+
+### Featured pro skaters and characters
+
+The game features 21 professional skateboarders, as well as three original characters. All of the pro skateboarders from the first two games have returned for the remake, appearing as their current age; the "Digital Deluxe Edition" offers 1980s-skins for some skaters. The remake includes several new and younger pro skateboarders, some of which, such as Nyjah Huston, Riley Hawk, and Lizzie Armanto, had already appeared in the later Tony Hawk games. When putting together the roster, specific attention was paid to represent ethnic and gender diversity, leading to the inclusion of transgender skater Leo Baker, as well as several other skaters of different ethnicities and sexual orientation. Jack Black provides his likeness and voice as "Officer Dick", a playable secret character who was also in the original games. Additional secret characters include an alien as well as the skeleton Ripper, the mascot of Powell Peralta. Pro Skater 2's original secret character, Spider-Man, did not return due to licensing issues. Skaters marked with "^" are new to the series, while skaters marked with "†" were originally featured in different games of the series.
+| Featured pro skaters | Celebrity guest skaters
+| Lizzie Armanto†; Leo Baker^; Letícia Bufoni†; Bob Burnquist; Steve Caballero; Kareem Campbell; Rune Glifberg | Riley Hawk†; Tony Hawk; Nyjah Huston†; Tyshawn Jones^; Eric Koston; Bucky Lasek; Rodney Mullen | Chad Muska; Aori Nishimura^; Shane O'Neill^; Andrew Reynolds; Geoff Rowley; Elissa Steamer; Jamie Thomas | Officer Dick (Jack Black)a; Ripperb; Roswell-Aliena
+
+#### Notes
+
+^a unlockable ^b Digital Deluxe Edition only
+
+## Development
+
+Pro Skater 1 + 2 is a remake of the first two games of the Tony Hawk's series: Tony Hawk's Pro Skater and Tony Hawk's Pro Skater 2. Trying to capitalize on the growing popularity of skateboarding as a sport, the Tony Hawk's series of video games started in 1999 with Pro Skater, which was followed by Pro Skater 2 in 2000. Both games, especially Pro Skater 2, were extremely well received critically and commercially, spawning one of the most commercially successful video game franchises of the 2000s, releasing games on a yearly basis for over a decade. However, the original licensing deal between Tony Hawk and Activision expired in 2015 after the release of the poorly reviewed Pro Skater 5, abandoning the franchise for almost five years. Pro Skater 1 + 2 is the first game released by Activision since the deal ended, while Hawk partnered with Maple Media to release the independent mobile game Tony Hawk's Skate Jam in 2018.
+
+In May 2020, Activision announced Tony Hawk's Pro Skater 1 + 2 which was developed by Vicarious Visions, who previously worked on ports for several Tony Hawk games, using Unreal Engine 4. According to Vicarious Visions' chief operating officer Simon Ebejer, the studio obtained Neversoft's original handling code and layered it to modernize the handling, as well as consulting with former employees. The team worked on the level geometry to make sure the player's skating lines were the same from the original games. Further, the team had redone all the art assets for the game's 19 levels to prepare it for 4K resolution but otherwise keep the game familiar to players. Vicarious Visions studio head Jen Oneal confirmed that most of the licensed songs from the first two games would return. Three tracks from the original two games are not present,[c] while 37 new tracks have been added.
+
+The game is noted to be Vicarious Visions' final work as a subsidiary of Activision before being merged into Blizzard Entertainment on January 22, 2021. According to both Tony Hawk and former Vicarious developer Andy Gentile, there were plans to remaster the third and fourth games in the Tony Hawk series, but when Vicarious was merged under Blizzard, Activision looked for other third-party developers to pursue the remasters, but found no one else was skilled as the Vicarious team, so these remasters were dropped. Behind the scenes, the project was revived and on March 4, 2025, a new remake titled Tony Hawk's Pro Skater 3 + 4 developed by Iron Galaxy was announced after weeks of teasing on social media, which was released on July 11 of that same year.
+
+The game was released for PlayStation 5 and Xbox Series X/S on March 26, 2021, while a Nintendo Switch version was released on June 25 of that year.
+
+The game changes the name of the "mute grab" aerial trick to the "Weddle grab" so as to honor its original creator, Chris Weddle, according to Hawk.
+
+In keeping with the lockdowns and other preventative measures imposed by the COVID-19 pandemic during the time of its release, the game also incorporated indirect references to COVID-19 and its impact on society, particularly in the reimagined "School" level where the campus is noticeably devoid of any human activity[d] and video billboard messages pertaining to health and safety measures implemented during the pandemic are being played.
+
+## Marketing
+
+Since its announcement trailer in May 2020, the game was extensively marketed by Activision. To achieve this, Activision opened several social media accounts for the game on Instagram and YouTube, among others, where additional trailers and endorsement videos by the featured skaters were published until and after the game's release. Reminiscent of the first entry in the series, a new "Warehouse Demo" was released on August 14 for all people who had pre-ordered the game.
+
+The game was made available with several special editions, including the "Digital Deluxe Edition", which included additional skins, skateboards, clothing options, as well as an additional secret character, Ripper; the "Collector's Edition" also offered an actual skateboard as well as other physical merchandise.
+
+## Reception
+
+Reception
+
+Aggregate scores
+| Aggregator | Score
+| Metacritic | (PC) 88/100 (PS4) 89/100 (PS5) 90/100 (XONE) 88/100 (XBSX) 89/100 (NS) 86/100
+| OpenCritic | 97% recommend
+
+Review scores
+| Publication | Score
+| Destructoid | 8/10
+| Game Informer | 8.75/10
+| GameSpot | 9/10
+| GamesRadar+ | 4/5
+| Hardcore Gamer | 4/5
+| IGN | 9/10
+| Jeuxvideo.com | 15/20
+| PC Gamer (US) | 86/100
+| The Guardian | 4/5
+| USgamer | 4.5/5
+| VG247 | 5/5
+
+### Critical reception
+
+Tony Hawk's Pro Skater 1 + 2 received "generally favorable" reviews, except for the PlayStation 5 version, which received "universal acclaim", according to review aggregator platform Metacritic. OpenCritic determined that 97% of critics recommended the game. IGN called it a "tremendous turnaround" from Tony Hawk's Pro Skater 5, and stated that it was "difficult to believe that they share even a shred of DNA", while Game Informer noted that the newest entry ensured the series had a "bright future" once again.
+
+In his review for Destructoid, Chris Carter lauded Vicarious Visions for their attention to detail and named the game the most accomplished HD release of the series yet, calling it "genius" to introduce all the mechanics from later games all at once and incorporate them into the level, thus far surpassing Tony Hawk's Pro Skater HD, also citing the vastly improved graphics and visual updates to the levels when compared to the latter. Writing for Game Informer, Brian Shea had the same feelings towards the game, claiming that, "by masterfully blending old with new, [the game] lands on a sweet spot", listing its truthfulness to the originals while at the same time adding new content, such as new skaters, songs, and improved controls, as the game's biggest strength. In a detailed comparison of the old games to the remaster, GameSpot also noted the new challenge system, immense amount of unlockable cosmetics, and the omission of unnecessary maneuvers introduced in later games as factors that added immense replay value. Furthermore, the game's soundtrack received universal acclaim for its nostalgic value while at the same time incorporating well-chosen new additions. The diverse roster was also lauded, in which Sports Illustrated called the game "a beacon of diversity and representation".
+
+Several reviews were critical of the multiplayer, citing a lack of options and gameplay modes. Shea noted that the multiplayer "wears thin fast due to repetitive objectives and an inability to play some of the local multiplayer offerings", claiming that due to this he was unable to play more than a few rounds at a time. Carter also named the limited amount of levels as a point of critique, claiming that adding stages from Pro Skater 3 would have added significantly more variety and replay value. Another repeatedly criticized aspect was the long loading times when entering or restarting a level.
+
+### Sales
+
+Tony Hawk's Pro Skater 1 + 2 became the fastest-selling game in the franchise, selling 1 million copies in the first two weeks. In the United Kingdom, the game was the biggest launch for the franchise since 2003's Tony Hawk's Underground and was the second biggest launch in the franchise overall.
+
+### Accolades
+
+The game won the Best Sports/Racing award at the 2020 Gamescom Awards and the 2020 The Game Awards, while at the 24th Annual D.I.C.E. Awards, the game won Sports Game of the Year. It was also nominated for Best Multiplayer Game and Xbox Game of the Year at the 2020 Golden Joystick Awards. The game was nominated for the remake categories "Outstanding Game, Classic Revival" and "Refreshing Revive" at the 2021 NAVGTR Awards, and the 2021 Dreamies, respectively. Furthermore, it was nominated for "Excellence in Audio Design" at the 2021 SXSW Gaming Awards.
+| Award | Year | Category | Result | Ref.
+| Gamescom Awards | 2020 | Best Sports Game | Won |
+| Golden Joystick Awards | 2020 | Best Multiplayer Game | Nominated |
+| Xbox Game of the Year | Nominated
+| The Game Awards | 2020 | Best Sports/Racing Game | Won |
+| D.I.C.E. Awards | 2021 | Sports Game of the Year | Won |
+| NAVGTR Awards | 2021 | Outstanding Game, Classic Revival | Nominated |
+| SXSW Gaming Awards | 2021 | Excellence in Audio Design | Nominated |
+| The Dreamies | 2021 | Refreshing Revive | Nominated |
+
+### Modifications
+
+Following the original cancellation of the remasters of the third and fourth games, a fan-made total conversion called THPSPro was released by modder bAstimc which aimed to port levels from subsequent games in the series to Tony Hawk's Pro Skater 1 + 2. A version of THPSPro for Pro Skater 3 + 4 was released in 2025.
+
+## See also
+- Tony Hawk's Pro Skater 2x, a 2001 Xbox-exclusive enhanced re-release of Tony Hawk's Pro Skater and Pro Skater 2 by Treyarch
+- Tony Hawk's Pro Skater HD, a 2012 remake of Tony Hawk's Pro Skater, Pro Skater 2 and (via downloadable content) Pro Skater 3 by Robomodo
+
+## References
+
+Notes
+- ↑ Additional work by Beenox. Nintendo Switch version developed by Turn Me Up Games. Steam version developed by Iron Galaxy Studios.
+- ↑ Sources vary over its classification as a remake or a remaster. Activision markets the game as a "remaster" in its official literature, but reviews of the game also refer to it as a complete remake as it was redeveloped from the ground up with new assets.
+- ↑ Songs not included from the original releases are "Committed" by Unsane, "B-Boy Document '99" by The High & Mighty, and "Out with the Old" by Alley Life.
+- ↑ This is a carry-over from the original releases which also had almost no non-player characters present in the levels due to hardware limitations.
+
+References
+- ↑ Beenox [@BeenoxTeam] (May 12, 2020). "#THPS is finally back! Congratulations to Vicarious Visions for announcing Tony Hawk's Pro Skater 1 and 2, happy to be a part of the supporting team on the game. Star-struckSparkles" (Tweet). Retrieved May 12, 2020 – via Twitter.
+- ↑ Turn Me Up Games [@TurnMeUpGames] (June 24, 2021). "We did it. Two iconic games. One tiny cart. #THPS 1+2 is now available for #NintendoSwitch! Grind rails, stack combos, or build a Skate Park from the safety of a bus, train, and/or toilet. You COULD skate while you skate -- but we don't recommend it" (Tweet). Retrieved July 5, 2021 – via Twitter.
+- ↑ "Tony Hawk's™ Pro Skater™ 1 + 2 on Steam". Steam. Retrieved November 27, 2023.
+- ↑ Nintendo of America [@NintendoAmerica] (May 5, 2021). "Grab your board and #NintendoSwitch, and get ready to drop in to @TonyHawktheGame 1+2 on June 25th! Skate through all the classic levels with some of your favorite pro skaters and a whole lot more" (Tweet). Retrieved May 5, 2021 – via Twitter.
+- ↑ "Tony Hawk's™ Pro Skater™ & Tony Hawk's™ Pro Skater™ 2". www.tonyhawkthegame.com. Archived from the original on October 15, 2023. Retrieved October 22, 2023.
+- 1 2 3 4 Reilly, Luke (September 3, 2020). "Tony Hawk's Pro Skater 1+2 Remake Review". IGN. Retrieved October 9, 2023.
+- 1 2 3 4 5 Paget, Mat (September 3, 2020). "Tony Hawk's Pro Skater 1 + 2 Review – Lights Out!". GameSpot. CBS Interactive. Retrieved September 3, 2020.
+- ↑ Webster, Andrew (May 12, 2020). "Tony Hawk's Pro Skater 1 and 2 are being remastered for PS4, Xbox One, and PC". The Verge. Retrieved June 21, 2020.
+- ↑ Activision Games Blog Staff (May 12, 2020). "Get Ready To Grind Into Tony Hawk's Pro Skater 1 and 2 – Remastered From Ramp To Rail!". Activision. Retrieved June 21, 2020.
+- ↑ Sheridan, Connor (November 5, 2020). "Tony Hawk's Pro Skater 1 + 2 adds more than 100 new challenges to help you level up". GamesRadar+. Retrieved November 29, 2020.
+- ↑ McWhertor, Michael (May 18, 2020). "Tony Hawk's Pro Skater remaster will be full of rad middle-age dads". Polygon. Retrieved June 20, 2020.
+- 1 2 Hara, Ramon (August 17, 2020). "All Tony Hawk's Pro Skater 1+2 Remake Pre-Order Bonuses and Special Editions". Gamerant. Retrieved November 29, 2020.
+- 1 2 Stedman, Alex (June 23, 2020). "'Tony Hawk's Pro Skater 1 + 2' Remaster Reveals Pro Skaters Getting Added to the Roster". Variety. Retrieved June 23, 2020.
+- 1 2 Zaldivar, Gabe (September 8, 2020). "Tony Hawk's Pro Skater Remains a Shining Beacon of Diversity and Representation". Sports Illustrated. Retrieved January 16, 2021.
+- ↑ Winslow, Jeremy (September 3, 2020). "You Can Play As Jack Black In Tony Hawk's Pro Skater 1 + 2". GameSpot. Retrieved September 3, 2020.
+- ↑ Tailby, Stephen (September 14, 2020). "Tony Hawk's Pro Skater 1 + 2: Bonus Skaters – Stats and How to Unlock Them". Push Square. Retrieved November 29, 2020.
+- ↑ King, Austin (September 14, 2020). "Why Spider-Man Isn't In Tony Hawk's Pro Skater 1 + 2". Screen Rant. Retrieved November 29, 2020.
+- ↑ Mangalindan, JP (December 1, 2016). "Tony Hawk wants his next video game to use VR". Yahoo! Finance. Retrieved January 28, 2017.
+- ↑ "'Tony Hawk's Skate Jam' is the New Tony Hawk Mobile Game, Coming December 13th". Touch Arcade. December 3, 2018. Retrieved March 11, 2021.
+- 1 2 Webster, Andrew (May 12, 2020). "Tony Hawk's Pro Skater 1 and 2 are being remastered for PS4, Xbox One, and PC". The Verge. Retrieved May 14, 2020.
+- ↑ Linneman, John (September 9, 2020). "We're not kidding: Tony Hawk's Pro Skater 1+2 is one of the best games of the generation". Eurogamer. Retrieved September 16, 2020.
+- ↑ Chesler, Josh (September 2, 2020). "Tony Hawk's Pro Skater 1 + 2 Remaster Brings New Energy to Classic Games". Spin. Retrieved September 4, 2020.
+- ↑ Dornbush, Jonathon (May 12, 2020). "Tony Hawk's Pro Skater 1 and 2 Remake Announced for PS4, Xbox One, PC". IGN. Retrieved May 15, 2020.
+- 1 2 T.M. Kim, Matt (July 30, 2020). "Tony Hawk's Pro Skater 1 + 2 Adds 37 New Artists to Soundtrack". IGN. Retrieved August 2, 2020.
+- ↑ Mattone, James (July 28, 2020). "Over three dozen new music tracks added to Tony Hawk's Pro Skater 1 + 2 soundtrack". PlayStation Blog. Retrieved July 28, 2020.
+- ↑ Sinclair, Brendan (January 22, 2021). "Vicarious Visions merged into Blizzard". GamesIndustry.biz. Retrieved January 22, 2021.
+- ↑ Scott-Jones, Richard (June 20, 2022). "Tony Hawk's Pro Skater 3+4 remasters were planned, but scrapped". PCGamesN. Retrieved June 20, 2022.
+- ↑ Reilly, Luke (June 20, 2022). "Tony Hawk Confirms Plans for Pro Skater 3 + 4 Remake Were Abandoned After Blizzard Merger". IGN. Retrieved June 20, 2022.
+- ↑ Taliby, Stephel (March 5, 2025). "Tony Hawk's Pro Skater 3 + 4 Is Finally Official, Ollies onto PS5, PS4 This Summer". Pushsquare. Retrieved March 5, 2025.
+- ↑ Makuch, Eddie (February 23, 2021). "Tony Hawk's Pro Skater 1 + 2 Headed To PS5, Xbox Series X, And Nintendo Switch". GameSpot. Retrieved March 11, 2021.
+- ↑ "Tony Hawk's Pro Skater 1 + 2 Gets Its Nintendo Switch Release Date". Nintendo Life. May 5, 2021. Retrieved June 16, 2021.
+- ↑ Kim, Allen (August 13, 2020). "Tony Hawk's Pro Skater renames the mute grab to honor deaf skater who created it". CNN. Retrieved August 20, 2021.
+- ↑ "School's Out In Tony Hawk's Pro Skater 1+2 Due To Covid-19". September 3, 2020. Retrieved February 3, 2024.
+- ↑ Clayton, Natalie (September 3, 2020). "One of Tony Hawk's Pro Skater's empty schools is still closed for the pandemic". Rock, Paper, Shotgun. Retrieved February 3, 2024.
+- ↑ Bagdasarov, Garri (June 23, 2020). "Tony Hawk Pro Skater Warehouse Demo – Everything You Need To Know". PlayStation Universe. Retrieved November 29, 2020.
+- 1 2 "Tony Hawk's Pro Skater 1 + 2 for PC Reviews". Metacritic. CBS Interactive. Retrieved September 3, 2020.
+- 1 2 "Tony Hawk's Pro Skater 1 + 2 for PlayStation 4 Reviews". Metacritic. CBS Interactive. Retrieved September 3, 2020.
+- 1 2 "Tony Hawk's Pro Skater 1 + 2 for PlayStation 5 Reviews". Metacritic. CBS Interactive. Retrieved March 26, 2021.
+- 1 2 "Tony Hawk's Pro Skater 1 + 2 for Xbox One Reviews". Metacritic. CBS Interactive. Retrieved September 3, 2020.
+- 1 2 "Tony Hawk's Pro Skater 1 + 2 for Xbox Series X Reviews". Metacritic. CBS Interactive. Retrieved March 26, 2021.
+- 1 2 "Tony Hawk's Pro Skater 1 + 2 for Switch Reviews". Metacritic. CBS Interactive. Retrieved July 4, 2021.
+- 1 2 "Tony Hawk's Pro Skater 1 + 2 Reviews". OpenCritic. September 3, 2020.
+- 1 2 3 4 5 Carter, Chris (September 3, 2020). "Review: Tony Hawk's Pro Skater 1 + 2". Destructoid. Enthusiast Gaming. Retrieved September 3, 2020.
+- 1 2 3 4 5 Shea, Brian (September 4, 2020). "Tony Hawk's Pro Skater 1 And 2 Review – Once Again Nailing The Trick". Game Informer. GameStop. Archived from the original on September 4, 2020. Retrieved September 4, 2020.
+- ↑ Tyrer, Ben (September 3, 2020). "Tony Hawk's Pro Skater 1 + 2 Review: "Plenty More To Offer Than Just Trips Back To The Past"". GamesRadar+. Future plc. Retrieved September 3, 2020.
+- 1 2 Helm, Jordan (September 7, 2020). "Review: Tony Hawk's Pro Skater 1 + 2". Hardcore Gamer. Archived from the original on September 7, 2020. Retrieved September 9, 2020.
+- ↑ de Indee, L'avis (September 3, 2020). "Test: Tony Hawk's Pro Skater 1+2: Le skate arcade et culte toujours aussi efficace?". Jeuxvideo.com. Retrieved September 3, 2020.
+- ↑ Towell, Justin (September 7, 2020). "Tony Hawk's Pro Skater 1+2 review". PC Gamer. Future plc. Retrieved September 8, 2020.
+- ↑ Freeman, Will (September 4, 2020). "Tony Hawk's Pro Skater 1+2 review – step into Y2K skating subculture". The Guardian. Retrieved September 4, 2020.
+- ↑ McCarthy, Cathy (September 9, 2020). "Tony Hawk's Pro Skater 1 + 2 Review: Let's Ride". USGamer. Gamer Network. Archived from the original on September 16, 2020. Retrieved September 11, 2020.
+- ↑ Peppiatt, Dom (September 3, 2020). "Tony Hawk's Pro Skater 1 + 2 review: the art of the remaster". VG247. videogaming247 Ltd. Retrieved September 3, 2020.
+- ↑ Cite error: The named reference OC was invoked but never defined (see the help page).
+- ↑ Saed, Sherif (September 15, 2020). "Tony Hawk's Pro Skater 1+2 becomes the fastest ever THPS to reach 1 million sales". VG247. videogaming247 Ltd. Retrieved September 15, 2020.
+- ↑ Dring, Christopher (September 10, 2020). "Tony Hawk's Pro Skater 1 + 2 is the biggest UK launch for the series since 2003". Gamesindustry.biz. Gamer Network. Retrieved September 15, 2020.
+- 1 2 "gamescom award 2020". Gamescom. Retrieved December 12, 2020.
+- 1 2 Bankhurst, Adam (December 10, 2020). "The Game Awards 2020: All the Winners". IGN. Ziff Davis. Retrieved December 10, 2020.
+- 1 2 Rousseau, Jeffrey (April 22, 2021). "Hades wins Game of the Year at DICE Awards 2021". GamesIndustry.biz. Retrieved April 22, 2021.
+- 1 2 Staff, GamesRader (September 30, 2020). "Voting is live for the Golden Joystick Awards 2020 nominations". GamesRadar+. Future US. Retrieved December 10, 2020.
+- 1 2 Allen, Thomas J. "Winners". NAVGTR. Retrieved April 3, 2021.
+- 1 2 Haring, Bruce (May 1, 2021). "The Dreamies Gaming Awards Honor 'Hades' As 'Mind-Melting' Winner". Deadline. Retrieved May 1, 2021.
+- 1 2 Ankers, Adele (March 21, 2021). "SXSW Gaming Awards 2021 Winners Announced, Hades Awarded Video Game of the Year". IGN. Retrieved April 3, 2021.
+- ↑ Bailey, Dustin (December 13, 2022). "Modders give Tony Hawk's Pro Skater 3 the remaster Activision won't". gamesradar. Retrieved March 1, 2024.
+- ↑ Gilbert, Fraser (July 14, 2025). "THPS 3+4 Has Some Amazing Mods If You're Playing On PC". Pure Xbox. Retrieved September 2, 2025.
+
+## External links
+- Official website
+| v; t; e Tony Hawk's series
+
+| Main Series |
+| Pro Skater | Pro Skater; 2; GBA; 2x; 3; 4; 5; HD; 1 + 2; 3 + 4
+| Underground; Underground 2; Remix; American Wasteland; Sk8land; Project 8; Proving Ground
+| Other games | Downhill Jam; Motion; Vert; Ride; Shred; Shred Session; Skate Jam
+| Related |
+| Games | Mat Hoffman's Pro BMX; 2; Shaun Palmer's Pro Snowboarder; Kelly Slater's Pro Surfer; Wakeboarding Unleashed Featuring Shaun Murray; Disney's Extreme Skate Adventure; MTX Mototrax; THUG Pro
+| Figures | Tony Hawk; Neversoft; Vicarious Visions; Robomodo; Iron Galaxy; Activision
+| v; t; e Activision video game compilations
+| Collections | Atari 2600 Action Pack; Activision Anthology
+| Infocom | The Lost Treasures of Infocom; Classic Text Adventure Masterpieces of Infocom
+| Other series | Crash Bandicoot N. Sane Trilogy; Spyro Reignited Trilogy; Tony Hawk's Pro Skater 1 + 2; Tony Hawk's Pro Skater 3 + 4; Zork Anthology
+
+Retrieved from "https://en.wikipedia.org/w/index.php?title=Tony_Hawk%27s_Pro_Skater_1_%2B_2&oldid=1392343475"
+
+Categories:
+- 2020 video games
+- Activision games
+- Activision video game compilations
+- COVID-19 pandemic in popular culture
+- Impact of the COVID-19 pandemic on the video game industry
+- Multiplayer and single-player video games
+- Nintendo Switch games
+- PlayStation 4 games
+- PlayStation 4 Pro enhanced games
+- PlayStation 5 games
+- Skateboarding video games
+- The Game Awards winners
+- Tony Hawk's (series)
+- Unreal Engine 4 games
+- Vicarious Visions games
+- Video game remakes
+- Video games developed in the United States
+- Video games set in Arizona
+- Video games set in California
+- Video games set in Chicago
+- Video games set in France
+- Video games set in Hawaii
+- Video games set in Los Angeles
+- Video games set in Montana
+- Video games set in Minneapolis
+- Video games set in Mexico
+- Video games set in New York City
+- Video games set in New Mexico
+- Video games set in Nevada
+- Video games set in Oregon
+- Video games set in San Francisco
+- Video games set in Philadelphia
+- Video games with user-generated gameplay content
+- Windows games
+- Xbox One games
+- Xbox One X enhanced games
+- Xbox Series X and Series S games
+
+Hidden categories:
+- Articles with short description
+- Short description is different from Wikidata
+- Good articles
+- Use mdy dates from June 2020
+- Articles using Infobox video game using locally defined parameters
+- Articles using Wikidata infoboxes with locally defined images
+- Articles using Video game reviews template in single platform mode
+- Pages with reference errors

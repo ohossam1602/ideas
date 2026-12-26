@@ -1,0 +1,94 @@
+ADDRESS: https://tonticsgalleryheist.wiki/issues/tontics-gallery-heist-voice-chat-not-working/
+READ ON: 2026-12-25
+
+# Tontics: Gallery Heist Voice Chat Not Working Fix
+
+# Tontics: Gallery Heist Voice Chat Not Working: Mic, Proximity & Radio Fixes
+
+When MICROPHONE OFF stays stuck in the bottom-left corner of your screen or teammates cannot hear your proximity whispers, half the fun of a heist vanishes. This Tontics: Gallery Heist voice chat not working guide fixes Windows privacy blocks, Steam default mic mismatches, and guard radio dropouts in minutes.
+
+AUDIO TROUBLESHOOTING·December 16, 2026·Launch Build (Dec 2026)·Steam·Tontics Wiki Editorial Team
+
+ON THIS PAGE
+
+i
+
+## Quick Guide
+- Check the bottom-left HUD first: a red MICROPHONE OFF badge means your in-game mic toggle or push-to-talk input is muted.
+- Set your active headset as both Default Device and Default Communication Device in Windows Sound Settings before launching Steam.
+- Verify Windows 10/11 Microphone Privacy allows desktop apps to access your mic.
+- Proximity chat only carries to nearby players—if you are across the museum as a Thief, teammates will not hear you unless you are close or playing Security on radio.
+
+## Fastest Fixes When Your Mic Is Muted or Undetected
+
+Because Tontics: Gallery Heist relies heavily on proximity voice chat and guard radio, even a minor Windows device mismatch can leave you silent in a lobby. Before restarting the whole lobby, verify whether the game itself is muted (MICROPHONE OFF shown at bottom-left) or whether Windows is routing audio to an unused webcam or monitor microphone.
+
+Work through the troubleshooting matrix below in order—90% of Tontics: Gallery Heist voice chat not working reports resolve at Step 1 or Step 2 without reinstalling the game.
+| Symptom | Most Likely Cause | Exact Fix Path
+| Red MICROPHONE OFF text in bottom-left HUD | In-game mic muted or unbound push-to-talk key | Open in-game Audio settings, confirm Voice Input Device, and toggle mic on
+| No one hears you in lobby or match | Wrong Windows Default Communication Device | Windows Settings → System → Sound → Input → set headset as Default + Communications
+| Mic works in Discord but not in game | Windows desktop app mic permission disabled or Exclusive Mode conflict | Privacy & Security → Microphone → enable Desktop Apps; disable Exclusive Mode in Sound Control Panel
+| Teammates sound silent from another wing | Normal proximity voice chat falloff | Move closer as Thieves; only Security Guards have cross-map radio
+| Crackling or robotic voice audio | Bluetooth Hands-Free profile or sample-rate mismatch | Set mic format to 48000 Hz (DVD Quality) in Sound Control Panel → Advanced
+
+Tontics: Gallery Heist Voice Chat Troubleshooting Matrix
+
+## Configuring Windows 10/11 and Steam Voice Settings Properly
+
+Tontics: Gallery Heist uses Steam online co-op networking, which means Steam’s own Voice settings can override or conflict with a newly plugged-in USB headset. Close the game completely before changing Windows default audio devices so the engine re-initializes the right microphone on launch.
+
+Once your audio is clear, review our multiplayer and custom rules guide and Security Guard radio strategy to get the most out of voice comms without giving away your hiding spot.
+- 01
+
+### 1. Lock your Windows Input Device
+
+Open Windows Settings → System → Sound → More sound settings → Recording tab. Right-click your real microphone and click both Set as Default Device and Set as Default Communication Device.
+- 02
+
+### 2. Disable unused virtual or monitor mics
+
+Right-click unused HDMI, webcam, or virtual audio inputs and select Disable so the game cannot bind to a silent channel.
+- 03
+
+### 3. Verify Steam Voice input
+
+Open Steam → Friends & Chat → Gear icon → Voice → set Voice Input Device to your exact headset and run Start Microphone Test.
+- 04
+
+### 4. Check in-game Custom Volume Controls
+
+Launch Tontics: Gallery Heist, open Audio settings, verify Master and Voice sliders are raised, and confirm MICROPHONE OFF clears in a lobby.
+
+## Proximity Chat vs. Guard Radio: Avoiding False Bug Reports
+
+Many new players assume Tontics: Gallery Heist voice chat not working is a bug when they cannot hear a Thief friend standing upstairs in the Renaissance wing. Proximity voice chat intentionally fades with distance—and anyone standing near you, including opposing Security guards, can overhear every word.
+
+If your game is also stuttering or crashing when loading into lobbies, check our FPS and crash fix guide, browse all PC troubleshooting in our Fixes hub, and verify your hardware against our PC system requirements.
+
+Bluetooth headsets deserve one extra check on Windows 10 and Windows 11. Many wireless earbuds split into two audio profiles: a high-quality "Stereo" output and a lower-bandwidth "Hands-Free AG Audio" mic profile. If your game audio cuts out the moment voice chat activates, switch to a wired headset or disable the unused Hands-Free playback endpoint so Windows does not mute museum footsteps while your mic is live.
+
+Finally, test your microphone inside Steam’s Friends & Chat Voice panel before joining an 8-player lobby. Confirming a green input bar in Steam rules out hardware mute switches on your headset cable and ensures both proximity whispers and guard radio work cleanly from round one.
+| Voice Channel | Who Can Hear You | Range Limit | Common Mistake
+| Proximity Voice Chat | All nearby players (Thieves and Guards) | Short room/corridor distance | Assuming teammates across the museum should hear you
+| Guard Radio | Fellow Security Guards | Full museum building | Forgetting thieves standing right beside you still hear proximity audio
+| Ghost Spectator Chat | Teammates | Active after elimination or code rejoin | Muting mic while dead and forgetting to unmute next round
+
+Expected In-Game Voice Behavior by Role
+
+## Frequently Asked Questions
+
+### Why does MICROPHONE OFF appear in the bottom-left corner?
+
+The red MICROPHONE OFF badge indicates your in-game microphone is currently muted or no active input device is enabled in Audio settings.
+
+### Does Tontics: Gallery Heist require a microphone?
+
+You can play without one, but Petrikor Studios explicitly recommends a microphone on Steam because proximity bluffing and guard radio are central to matches.
+
+### Why does my mic work in Discord but not in Tontics: Gallery Heist?
+
+Windows Exclusive Mode or a mismatched Default Communication Device commonly prevents games from capturing a mic while Discord holds it. Disable Exclusive Mode in Sound Control Panel and relaunch the game.
+
+### Can thieves hear security guards talking on radio?
+
+Guards hear each other over radio across the building, while anyone standing directly next to a speaking guard can still hear proximity voice audio.

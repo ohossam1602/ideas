@@ -1,0 +1,149 @@
+ADDRESS: https://helloneighbor.wiki.gg/wiki/Hello_Mod_Kit
+READ ON: 2026-12-25
+
+# Hello Mod Kit - Hello Neighbor Wiki
+
+From Hello Neighbor Wiki
+
+Jump to navigation Jump to search
+
+## Hello Mod Kit
+
+### Also Known As:
+
+Hello Neighbor Mod Kit
+
+### Release
+
+October 8th, 2017
+
+### Engine
+
+Unreal Engine 4
+
+### Developer(s)
+
+Dynamic Pixels
+
+### Publisher(s)
+
+tinyBuild
+
+### Platform(s)
+
+Windows
+Linux
+
+Release Chronology
+| Previous | Next
+| TBA | TBA
+
+The Hello Neighbor Mod Kit (aka: Hello Mod Kit) is a versatile software tool developed for modding the game Hello Neighbor. Along with its release, a competition was held, for the victory in which one could win money or games from tinyBuild.
+
+## Contents
+- 1 Description
+- 2 Features
+- 3 Mod Creation and Packaging
+- 4 Playing Mods
+- 5 Winners of The Competition
+- 6 Updates
+- 6.1 Update 1
+- 6.2 Update 2
+- 6.3 Update 3
+- 6.4 Update 4
+- 7 Link
+- 8 Trivia
+- 9 Gallery
+
+## Description
+
+Create your own Hello Neighbor mods to share with everyone!
+
+The Hello Neighbor Mod Kit contains all of the game content you need for creating your own creepy neighbor's house, adding new diabolical traps, and whatever else you'll want to hide in his basement.
+
+All content approved by the Raven Brooke Home Owner's Association.
+
+## Features
+
+Unreal Engine v4.20.3 serves as a robust game development engine that provides a solid framework for creating and testing mods. It offers an Integrated Plugin for Hello Neighbor, specifically tailored to enhance the efficiency of modding within the Unreal Engine environment. This integration includes Packaging Tools, allowing users to conveniently package their mods into .pak files. These files can then be distributed and incorporated into the game.
+
+## Mod Creation and Packaging
+
+Creating mods for Hello Neighbor involves leveraging the tools provided by the Mod Kit to develop custom content such as new levels, characters, and gameplay mechanics. This toolkit provides the necessary resources within Unreal Engine. Once mods are created, the next step is packaging them into .pak files. These packaged mods are essential for distribution and can be uploaded to platforms like the Steam Workshop and ModDB.
+
+## Playing Mods
+
+To play mods in Hello Neighbor, you have the option to download files from community mods available online. Loading these mods may take some time depending on their size and complexity. However, once loaded, you can typically start playing and experiencing the new content.
+
+## Winners of The Competition
+
+Here are the winners of the competition and their projects, which were selected by the game developers.
+
+By the way, you can find a video about these projects on the tinyBuild games YouTube channel.
+- Klitan — DrHello
+- slubot — The Subway
+- VideoGameNews — House Designer
+
+## Updates
+
+### Update 1
+- New animations for the Main Character.
+- New animations for the Neighbor.
+- Some BP objects have been changed.
+- Added models, BP objects and textures from the Release.
+
+### Update 2
+- Fixed issues with light assembly.
+- Updated Neighbor spawn (now requires placing a BP_NeighborStart object on the map and specifying which class of Neighbor will spawn).
+- You can now set the Neighbor's spawn location using BP_NeighborSpawnPoint.
+- Also the Neighbor will detect his house area automatically if you use BP_AreaNeighborHouse (and the player area is BP_AreaPlayerHouse).
+- The Neighbor's main electrical switch BP_GeneralSwitch is identified automatically (all electrical appliances in the Neighbor's house must be connected to it).
+
+### Update 3
+- Moved to version 4.19.1.
+- Redesigned and improved user interface for downloading on Steam.
+- Finally, you can upload the icon to the mod workshop.
+- Fixed several bugs when packing mods.
+
+### Update 4
+- Moved to version 4.20.3.
+- For mods to work, don't forget to update them.
+- Has all the changes that were in Hello Neighbor.
+
+## Link
+
+https://store.epicgames.com/en-US/p/hello-neighbor--modkit
+
+## Trivia
+- Eerie Guest Studios wants to make a mod kit for Hello Neighbor 3 once it is finished.
+
+## Gallery
+
+Old page design
+
+New page design
+
+View or edit this template
+
+Games in the Hello Neighbor Franchise
+
+Main Games
+
+Hello Neighbor (Alphas) • Hello Neighbor: Hide & Seek • Hello Neighbor 2 (Alphas) • Hello Neighbor 3
+
+Spin-offs
+
+Secret Neighbor (Roblox) • Hello Engineer • Hello Neighbor: Search and Rescue • Hello Neighbor: Nicky's Diaries • Hello Neighbor: Feather Cage
+
+Add-ons
+
+Hello Bendy • Back to School • Late Fees • Hello-Copter • Hello Mod Kit
+
+Retrieved from "https://helloneighbor.wiki.gg/wiki/Hello_Mod_Kit?oldid=56821"
+
+Categories:
+- Hello Neighbor
+- Mods
+
+Hidden category:
+- Pages with navboxes

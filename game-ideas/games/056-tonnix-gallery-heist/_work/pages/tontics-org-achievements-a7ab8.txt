@@ -1,0 +1,110 @@
+ADDRESS: https://tontics.org/achievements/
+READ ON: 2026-12-25
+
+# All 43 Tontics: Gallery Heist Achievements
+
+# All 43 Tontics: Gallery Heist achievements
+
+Checked 2026-12-17 · sources at the bottom of the page
+
+Tontics: Gallery Heist has 43 Steam achievements, none hidden: 22 for Thieves and 21 for Security. In the historical 17 Dec 2026 snapshot, the most common was Actor (walk past a guard without getting caught, 58%); five were at 0.1%, including Master Forger and Last-Second Heist.
+
+The "Winners" screen after a round, with two security guards celebrating. Screenshot from the Steam store page.
+
+## Quick picture
+
+Grouped from the Steam stats page, 2026-12-17.
+| Group | Count
+| Thief-side | 22
+| Security-side | 21
+| Common (25% or more) | 12
+| Uncommon (10–24.9%) | 6
+| Rare (3–9.9%) | 11
+| Very Rare (under 3%) | 14
+| Hidden | 0
+
+## Five worth planning for
+- Master Forger — paint forgeries of 10 different paintings. Spread across many rounds; see the forgery guide.
+- Last-Second Heist — get a roll into the van in the last 10 seconds of a round. Hold the roll near the van lane and time it.
+- Art Thief — steal 3 paintings in a single round without getting caught. A lobby with three or more target paintings makes it possible in one round (custom rules).
+- Impenetrable Wall — as Security, catch every thief within the first 5 minutes. Easiest in small lobbies.
+- Collector — find all 3 digits of the code door by yourself, using the sticky notes.
+
+A "Painting 3 — Forgery hung" pop-up, the moment The Great Swap unlocks. Screenshot from the Steam store page.
+
+## All 43 achievements
+
+Sort
+
+Unlock rates from the Steam global achievement stats page, read on 2026-12-17. Rarity bands: Common ≥25%, Uncommon 10–24.9%, Rare 3–9.9%, Very Rare under 3%.
+| Achievement | Side | How to unlock (Steam text) | Players with it | Rarity
+| Actor | Thief | Walk right past a guard without getting caught. | 58% | Common
+| First Tool | Thief | Find and pick up your first job tool. | 51.5% | Common
+| First Patrol | Security | Throw your first thief into the cell. | 44.3% | Common
+| Sharp Eye | Security | Catch a thief within 5 seconds of them running, jumping or flipping. | 43.2% | Common
+| False Alarm | Security | Make your first wrong arrest and set off the chaos. | 38% | Common
+| Museum Safe | Security | Win your first round as security. | 37.6% | Common
+| Thief Hunt | Security | Arrest 2 thieves in a single round. | 33.7% | Common
+| First Heist | Thief | Win your first round as a thief. | 33.3% | Common
+| Pickpocket | Thief | Lift the keycard from a guard's pocket. | 32.9% | Common
+| Museum Guardian | Security | Jail every thief before a single painting is stolen. | 31.1% | Common
+| Dirty Harry | Thief | Shoulder-charge a guard who is carrying your teammate away and set them free. | 29.5% | Common
+| Sheriff | Security | Arrest 3 thieves in a single round. | 27.4% | Common
+| Serial Cuffs | Security | Jail two different thieves within 2 minutes. | 24.3% | Uncommon
+| Photographer | Thief | Take your first photo of a painting. | 22.1% | Uncommon
+| Facility Secured | Security | Win a round with no painting stolen and no keycard lifted. | 21.3% | Uncommon
+| Perfect Patrol | Security | Catch every thief without a single wrong arrest. | 20.5% | Uncommon
+| Companion | Thief | Free a teammate from the cell for the first time. | 16.3% | Uncommon
+| Ghost | Thief | Win a round without ever being picked up by a guard. | 13.8% | Uncommon
+| Peek-a-boo | Security | Catch a thief in a dark room. | 9.9% | Rare
+| Impenetrable Wall | Security | As a security team, catch every thief within the first 5 minutes. | 9.7% | Rare
+| The Gang | Thief | Win a round as a team without a single thief being arrested. | 9% | Rare
+| Fake Art | Thief | Paint your first forgery. | 8.8% | Rare
+| Collector | Thief | Find all 3 digits of the code door by yourself. | 8.8% | Rare
+| Art Lover | Thief | Cut a painting out of its frame for the first time. | 7% | Rare
+| The Trap Closed | Security | Catch a thief who came to free a friend from the cell. | 6.5% | Rare
+| The Great Swap | Thief | Tape your forgery into the frame of a painting you cut. | 5.8% | Rare
+| The Great Escape | Thief | Free all your teammates from the cell at once. | 5.8% | Rare
+| Parachute | Thief | Jump out of an upstairs door to escape a guard. | 5% | Rare
+| Unemployed Security | Security | Get fired after 3 wrong arrests. | 3% | Rare
+| Flash Went Off | Security | Catch a thief while they photograph a painting. | 1.9% | Very Rare
+| Too Close | Thief | Stay within 2 metres of a guard for 20 seconds without getting caught. | 1.8% | Very Rare
+| Red-Handed | Security | Catch a thief taking a tool out of a drawer. | 1.8% | Very Rare
+| Cargo Cancelled | Security | Catch a thief on the way to the van with a roll. | 1.6% | Very Rare
+| Flawless Hunting Dog | Security | Chase a thief into jumping out of a door and losing their items. | 1.6% | Very Rare
+| Can't Cut It | Security | Catch a thief in the middle of cutting a painting. | 1.4% | Very Rare
+| Can't Hang It | Security | Catch a thief in the middle of hanging a forgery. | 0.7% | Very Rare
+| Delivery Complete | Thief | Throw a stolen painting's roll into the van for the first time. | 0.4% | Very Rare
+| Delivery Cancelled | Security | Catch a thief at the exit door, steps away from throwing the roll into the van. | 0.4% | Very Rare
+| Art Thief | Thief | Steal 3 paintings in a single round without getting caught. | 0.1% | Very Rare
+| Last-Second Heist | Thief | Get a roll into the van in the last 10 seconds of a round. | 0.1% | Very Rare
+| Master Forger | Thief | Paint forgeries of 10 different paintings. | 0.1% | Very Rare
+| Heavy Load | Thief | Carry a roll past a guard and into the van without dropping it. | 0.1% | Very Rare
+| Special Delivery | Thief | Throw the roll into the van while a guard is chasing you. | 0.1% | Very Rare
+
+## Questions people ask
+
+How many achievements does Tontics: Gallery Heist have?
+
+43, all visible on Steam. None are hidden.
+
+What is the rarest achievement?
+
+Five were tied at 0.1% on 17 Dec 2026: Art Thief, Last-Second Heist, Master Forger, Heavy Load and Special Delivery.
+
+Can you get all achievements playing one side?
+
+No. 22 need a Thief round and 21 need a Security round, and roles are random, so plan for many rounds.
+
+## Sources
+
+I copied every unlock description word for word from Steam's global achievement stats, because the fan wiki's list gets three of them wrong — Art Lover, Art Thief and The Gang. The Thief/Security split and the rarity bands are my own grouping of Steam's text and percentages, and I date the percentages since they shift every day in launch week.
+
+Limitation: unlock rates are a 17 Dec 2026 reading and can rise or fall as more people play.
+- Steam achievement stats (historical table captured 17 Dec 2026) — names, descriptions, unlock percentages (checked 2026-12-18)
+- Steam store data for app 5644030 (US region) — achievement total (checked 2026-12-18)
+- tonticsgalleryheist.wiki (independent fan wiki) — compared and rejected where it disagreed with Steam (checked 2026-12-18)
+
+## Keep reading
+
+Thief guide For the 22 thief-side unlocks. Security guide For the 21 security-side unlocks. Jailbreak Companion, The Great Escape, Dirty Harry.

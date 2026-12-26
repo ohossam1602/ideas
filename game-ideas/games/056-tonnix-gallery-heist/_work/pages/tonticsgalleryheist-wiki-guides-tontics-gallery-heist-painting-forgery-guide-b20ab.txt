@@ -1,0 +1,87 @@
+ADDRESS: https://tonticsgalleryheist.wiki/guides/tontics-gallery-heist-painting-forgery-guide/
+READ ON: 2026-12-25
+
+# Tontics: Gallery Heist Painting & Forgery Guide
+
+# Tontics: Gallery Heist Painting Forgery Guide: Fast Likeness % & Clean Cuts
+
+Spending two full minutes carefully shading eyelashes on a fake portrait is a guaranteed way to get arrested in a bathroom stall. This Tontics: Gallery Heist painting forgery guide shows you how to push the Likeness % meter past the threshold in under thirty seconds and complete the knife-cut swap without triggering alarms.
+
+FORGERY MECHANICS GUIDE·December 16, 2026·Launch Build (Dec 2026)·Steam·Tontics Wiki Editorial Team
+
+ON THIS PAGE
+
+i
+
+## Quick Guide
+- Block in large background and silhouette colors first with the THICK brush—color-region coverage drives Likeness % far faster than fine lines.
+- Use the green threshold line on the top LIKENESS % bar to see the exact minimum score required by your lobby’s custom rules.
+- Switch between target photos with REFERENCE PHOTO - CHANGE if you photographed multiple artworks.
+- Bring both the Utility Knife and Tape to the target frame so you can cut, hang the fake, and leave in one sweep.
+
+## How the Likeness % Bar and Brush Tools Work
+
+Block in the background and main color regions with the THICK brush first to clear the green Likeness % threshold quickly.
+
+Once you snap a reference photo of a target painting with the Camera and open your Paint Supplies in a safe hiding spot, the forgery canvas opens with a color palette on the left, your reference photo tilted at top-left, four brush controls (THIN, NORMAL, THICK, ERASER), Undo/Redo arrows, CLEAR ALL, and the LIKENESS % progress bar across the top.
+
+The key secret in any Tontics: Gallery Heist painting forgery guide is that the game scores regional color accuracy rather than artistic realism. Blocking in the dark background, jacket mass, skin circle, and major accent colors with the THICK brush routinely rockets your score past 45%–60% in twenty seconds.
+
+Check the vertical divider mark on the green LIKENESS % meter—that line represents your lobby’s required accuracy setting configured in custom match rules. The moment your bar clears that mark, click FINISH instead of risking a guard walk-in.
+| Tool / Control | Best Use Case | Speed Impact on Likeness %
+| THICK Brush | Filling the background, clothing blocks, and main silhouette shapes | Highest—provides 60–75% of your needed Likeness score in seconds
+| NORMAL Brush | Adding face circles, scarves, hair masses, and secondary props | Medium—smooths transition zones to cross the threshold line
+| THIN Brush | Eyes, mouth, highlights, or small bright contrast spots | Low—use only if you sit 2–4% short of the finish threshold
+| ERASER / Undo | Fixing accidental smudges over high-contrast regions | Faster than CLEAR ALL when only one stroke went off-target
+| REFERENCE PHOTO - CHANGE | Cycling between photos if your crew snapped multiple targets | Saves a return trip to the gallery wall
+
+Forgery Canvas Tools and When to Use Each
+
+## Cutting the Original Canvas and Taping the Forgery
+
+Trace the inside frame border steadily with the utility knife until the entire red outline turns green, then apply Tape immediately.
+
+Finishing the painting is only half of the swap. Return to the target artwork with a teammate carrying the Utility Knife and Tape (see our tools and items guide if you still need either piece).
+
+Equip the yellow utility knife and trace steadily around the red outline along the inside edge of the painting frame. As your blade follows the edge, the border turns green; stay smooth rather than rushing wildly so you do not have to re-trace missed corners.
+
+Immediately switch to Tape and place your painted forgery into the empty frame. When the blue blueprint banner flashes FORGERY HUNG, grab the rolled-up original canvas and move straight into your getaway van extraction route.
+
+## Fast Forgery Workflow for High-Accuracy Lobbies
+
+If your host raises the required Likeness % threshold in custom rules, sloppy scribbles will stall just shy of the finish line. Follow a consistent four-pass painting routine so every teammate can clear high-accuracy lobbies reliably.
+
+Keep in mind that guards can also visually spot an ugly fake even if it passes the automated Likeness check. Adding one quick pair of eyes and matching the dominant background tone makes your fake pass a casual guard glance from across the hall. You can explore every related stealth tactic in our Tontics: Gallery Heist Guides hub.
+| Pass | Brush Size | Target Area | Time Budget
+| Pass 1: Base Wash | THICK | Cover the entire background color edge-to-edge | 5–8 seconds
+| Pass 2: Main Mass | THICK | Block torso, cloak, head, or primary landscape shape | 8–10 seconds
+| Pass 3: Contrast Zones | NORMAL | Add hair, scarf, dress fold, or bright foreground object | 6–8 seconds
+| Pass 4: Threshold Push | NORMAL / THIN | Dot eyes and top off any blank corner until Likeness clears the line | 4–6 seconds
+
+Four-Pass Speed Forgery Routine
+
+## Avoiding Common Painting and Swap Mistakes
+
+Even strong artists lose rounds when they ignore the museum clock or pick an awkward hiding spot. Never open the painting canvas in an open gallery corridor—even if the room looks empty, a patrolling guard can round the staircase in three seconds and catch you frozen in front of an easel.
+
+Another frequent slip happens when two teammates photograph different artworks and forget to confirm which target the Cutter is heading toward. Always call the wing name—such as the upstairs Renaissance wing or the colorful ground-floor hall—before clicking FINISH so the Forger and Cutter meet at the exact same frame.
+
+If you accidentally smudge a dark stripe across a bright portrait face, click the curved Undo arrow instead of CLEAR ALL. Clearing the whole canvas resets your LIKENESS % to zero and costs another twenty seconds while Security tightens its patrol.
+
+## Frequently Asked Questions
+
+### What Likeness % do you need to finish a forgery in Tontics: Gallery Heist?
+
+The exact percentage depends on the lobby’s custom rules. Watch the vertical divider bar inside the top LIKENESS % meter—once the green fill crosses that line, the FINISH button unlocks.
+
+### Why is my Likeness % stuck even when I draw details?
+
+Fine details cover very few pixels. Switch to the THICK brush and match the large background and clothing colors of the reference photo to jump your Likeness % rapidly.
+
+### Can a guard still tell a painting is fake after it passes Likeness %?
+
+Yes. Passing Likeness % lets you tape the fake onto the wall, but sharp Security players inspecting the frame up close can still recognize hand-drawn brushstrokes.
+
+### Can I change which painting I am forging inside the painting screen?
+
+Yes. Click REFERENCE PHOTO - CHANGE underneath the polaroid thumbnail to cycle through reference photos you have taken.

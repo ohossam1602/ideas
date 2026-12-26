@@ -1,0 +1,86 @@
+ADDRESS: https://tensori.itch.io/pools/devlog/724681/patch-notes
+READ ON: 2026-12-25
+
+# Patch notes - POOLS by tensori
+
+- Follow tensoriFollowFollowing tensoriFollowing
+- Add To CollectionCollection
+- Comments
+- Devlog
+- Related gamesRelated
+
+# POOLS
+
+# Patch notes
+
+POOLS » Devlog
+
+2 years ago by tensori (@Tensori_ltd)
+Share this post:
+Share on BlueskyShare on TwitterShare on Facebook
+- Added dynamic ambient water surface movement / wave sounds
+- Slight adjustments to audio mixing for some environmental sounds in chapter 2 and chapter 6
+- Fixed a bug where saved screen resolution setting would not load correctly when starting the game application
+- Fixed a bug where screen resolution would change to the highest supported refresh rate of the selected resolution when loading into a chapter
+- Fixed a bug in chapter 3 where the player could climb and get stuck on the slide at the start
+- Fixed a bug in chapter 6 where the player could get stuck behind a safety railing
+- Fixed a bug where "Invert y-axis" setting would be ignored when starting a new chapter
+- Fixed a bug where frame rate limit selection would not be saved when modifying the setting from main menu screen
+- Fixed a bug in chapter 2 where players could walk up inside a yellow slide and get stuck
+- Enabled V-sync by default for new players
+- Default lighting quality setting updated from "High" to "Medium" for new players
+- Frame rate limit dropdown menu is now not interactable if V-sync is enabled
+- Adjusted objects positions in chapter 6 to prevent clipping
+
+Notes about V-sync and target frame rate:
+
+In main menu screen, V-sync is disabled by default and target frame is locked to 60. This is intended behavior to prevent unnecessary system load.
+In loading screens, V-sync is disabled by default and target frame is locked to 30.
+
+If V-sync is enabled, the game's target frame rate is determined by the window mode setting and display resolution setting:
+- Fullscreen : target frame rate is current display resolution selection's maximum refresh rate
+- Borderless windowed and windowed : target frame rate is the maximum supported refresh rate of your display regardless of the resolution selection
+
+## Get POOLS
+
+Buy Now$9.79 USD or more
+
+### POOLS
+
+Experimental exploration game. Game is about walking around, looking around and listening to the sounds.
+
+Add Game To Collection
+| Status | Released
+| Author | tensori
+| Genre | Adventure
+| Tags | Atmospheric, Creepy, First-Person, Liminal space, Mystery, Psychological Horror, Spooky, Surreal, Walking simulator, weird
+| Accessibility | Textless
+
+### More posts
+- Chapter 0 is Here – A Free New Level
+Apr 22, 2025
+- Update notes (14th Nov 2024) - Fixes and tweaks
+Nov 18, 2024
+- Update notes (23rd Oct 2024) - Going underwater
+Oct 25, 2024
+- Patch notes
+Jun 16, 2024
+- Mac and Linux versions available!
+May 22, 2024
+- Update notes
+May 21, 2024
+- POOLS is now available to purchase!
+Apr 28, 2024
+- Patch notes
+Feb 22, 2024
+- Patch notes
+Feb 16, 2024
+
+See all posts
+
+## Leave a comment
+
+Log in with itch.io to leave a comment.
+
+itch.io·View all by tensori·Report
+POOLS › Blog

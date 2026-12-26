@@ -1,0 +1,45 @@
+ADDRESS: https://api.steampowered.com/IUserReviewsService/GetAppReviews/v1/?input_json=%7B%22appid%22%3A260750%2C%22filter%22%3A0%2C%22languages%22%3A%5B%22all%22%5D%2C%22day_range%22%3A0%2C%22review_type%22%3A0%2C%22purchase_type%22%3A1%2C%22num_per_page%22%3A1%2C%22cursor%22%3A%22%2A%22%7D
+READ ON: 2026-12-25
+
+{
+ "response": {
+  "query_summary": {
+   "num_reviews": 1,
+   "review_score": 9,
+   "review_score_desc": "Overwhelmingly Positive",
+   "total_positive": 3126,
+   "total_negative": 75,
+   "total_reviews": 3201
+  },
+  "reviews": [
+   {
+    "recommendationid": "17066385",
+    "author": {
+     "steamid": "76561198077938467",
+     "num_reviews": 40,
+     "playtime_forever": 717,
+     "playtime_last_two_weeks": 0,
+     "playtime_at_review": 679,
+     "last_played": 1558724922
+    },
+    "language": "turkish",
+    "review": "Uzun bir yazı olucak ..\n\nYıl 2006 bu oyunu babam almıştı. Sanırım rastgele olarak seçmişti,yükledi bana oyunu ve hayatımı değiştiren 2 oyundan biri oldu.(Conflict Desert Storm ve bu ) Oyun o kadar bana eskileri hatırlattıki şimdi görünce.. Oyunumuzun 2 versiyonu var sezon 1 olan ev bölümleri ve sezon 2 olan tatil bölümleri. Toplam 20 saat gameplay varsa ben 100'lerce saat oynamadıysam ne olayım. İndirimde görünce elim bi boşaldı. Eski günleri çocukluğumu mutluluğumu gördüm baktığımda. Gerçekten bu oyun benim ve birçok incelemeden anlayacağınız üzere çoğu kişi için sadece bir oyun değil .. \n\n-                           -                                     -                                             -                                    -                                 -\n\nOyunun kendisine gelirsek oyun Point and Click. Amacımız komşumuzu deli etmek.Evet gerçekten eğlenceli bir amaç. Evde bulduğumuz aletlerle kombinasyonlar yapıp adamı deli ediyoruz,oyunda streak sistemi var eğer sabırlı olursanız tüm sistemi sıra sıra değil de bir anda uygulatirsaniz streak puanları tavan yapıyor.\n\nOyunun 2. sezonunda ise amaç komşunun tatilini mahvetmek ama bu o kadar kolay değil çünkü flörtü ve annesi de mevcut aman diyim annesine yakalanmayın direk dövüyor görürse. Oyun çok tatlı ve eğlenceli kahkahalar atarak saatleri geçirin! Kesinlikle türünün belki de tek örneği bu oyunu kesinlikle almalısınız.",
+    "timestamp_created": 1436993992,
+    "timestamp_updated": 1533611281,
+    "voted_up": true,
+    "votes_up": 173,
+    "votes_funny": 11,
+    "weighted_vote_score": 0.9179756045341492,
+    "comment_count": 0,
+    "steam_purchase": true,
+    "received_for_free": false,
+    "written_during_early_access": false,
+    "primarily_steam_deck": false,
+    "refunded": false
+   }
+  ],
+  "cursor": "AoMFQFRo/aAAAAAFP+1gD0AAAABxmY1B",
+  "day_range_used": 0,
+  "total_matching": 3201
+ }
+}

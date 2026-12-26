@@ -1,0 +1,136 @@
+# Planet of Lana - Wikipedia
+
+From Wikipedia, the free encyclopedia
+
+2023 puzzle-platform game
+
+2023 video game
+| Planet of Lana
+
+| Developer | Wishfully
+| Publishers | Thunderful Publishing Playdigious (Android, iOS)
+| Directors | Adam Stjärnljus; Klas Martin Eriksson
+| Producer | Adam Stjärnljus
+| Designer | Adam Stjärnljus
+| Programmer | Mattias Wargren
+| Writer | Klas Martin Eriksson
+| Composer | Takeshi Furukawa
+| Engine | Unity
+| Platforms | Windows; Xbox One; Xbox Series X/S; Nintendo Switch; PlayStation 4; PlayStation 5; Android; iOS
+| Release | Windows, Xbox One & Series X/S; May 23, 2023; Switch, PS4, PS5; April 16, 2024; Android, iOS; December 9, 2025
+| Genre | Puzzle-platform
+| Mode | Single-player
+
+Planet of Lana is a 2023 puzzle-platform game developed by Wishfully and published by Thunderful Publishing for Windows, Xbox One, Xbox Series X/S, Nintendo Switch, PlayStation 4, and PlayStation 5, and later by Playdigious for Android and iOS. In the game, the player assumes control of a teenage girl named Lana and her cat-like companion Mui, as they explore a fictional planet invaded by hostile alien machines. The game was inspired by cinematic platformers such as Inside, while its visuals were inspired by films from Studio Ghibli.
+
+Planet of Lana received generally positive reviews upon release. Critics praised the game's art direction, storytelling, music, and sound design, though some criticism was aimed towards the lack of innovation in its puzzles and short length. A sequel, titled Planet of Lana II, was released on March 5, 2026.
+
+## Gameplay
+
+Both Lana and Mui lack any combat abilities, and must avoid being detected by any enemy.
+
+Planet of Lana is a puzzle-platforming game with a side-scrolling perspective. In the game, the player assumes control of Lana, a young girl, as she explores a planet which has been invaded by hostile alien machines in order to rescue her sister who has been abducted. Throughout her adventure, she is accompanied by a cat-like creature named Mui. Both of them must work together in order to traverse the game's world and solve various puzzles. Lana can swim, direct Mui to locations and issue commands to it, while Mui, which is smaller and much more agile, can access out-of-reach places and open up new pathways for Lana. Mui can also hypnotize some hostile creatures, taming them.
+
+Lana and Mui cannot directly attack the alien machines or other hostile creatures, and must rely on stealth tactics to avoid being detected, or use the environment to their advantage to get past any potential threat. As the player progresses in the game, they will gain the ability to temporarily tame creatures and hack into machines.
+
+## Development
+
+Planet of Lana is the debut project of independent developer Wishfully. The game's development originated from a picture that the game's director Adam Stjärnljus drew in 2017. The picture, which sees a girl gazing at a large robot creature, subsequently became the foundations of the game. An adjusted version of the picture was subsequently chosen to be the game's key art. Stjärnljus founded Wishfully in August 2018 with his wife Maria Brunsson to work on the game. The title was inspired by cinematic platformers such as Inside and Limbo, and older adventure video games such as Another World and Oddworld: Abe's Oddysee. Stjärnljus wanted to create a game that features a colorful sci-fi universe, as opposed to the dark and gloomy backdrops found in other games. Films produced by Studio Ghibli, such as Spirited Away and My Neighbor Totoro, and The Legend of Zelda video games such as Wind Waker and Breath of the Wild, influenced the game's visual style. While the team initially planned to have the world and characters in 2D only, it received "harsh" feedback from publishers, prompting the team to switch to a more 2.5D look.
+
+Writer and co-director Klas Martin Eriksson added that the team initially wanted the game to have no dialogue, with emotions communicated through body language alone. The team subsequently decided that the story needed more "emotional expression", and prompted the team to create a fictional language. Composer Takeshi Furukawa, who previously worked on The Last Guardian, reached out to Wishfully and offered to work on the game's soundtracks after looking at its artwork. Ericksson added that the game's music will play a "pretty integral part of the story".
+
+Wishfully and publisher Thunderful Publishing officially announced the game in June 2021 during the Summer Game Fest. Initially set to be released in 2022, the game was delayed to early 2023. The game was released for Windows, Xbox One and Xbox Series X/S on May 23, 2023. It was later launched for Nintendo Switch, PlayStation 4, and PlayStation 5 on April 16, 2024. Playdigious published the Android and iOS versions on December 9, 2025.
+
+## Reception
+
+Reception
+
+Aggregate score
+| Aggregator | Score
+| Metacritic | (PC) 80/100 (XSXS) 80/100
+
+Review scores
+| Publication | Score
+| Digital Trends |
+| Easy Allies | 8/10
+| Game Informer | 7.75/10
+| GamesRadar+ |
+| Hardcore Gamer | 3.5/5
+
+Planet of Lana received "generally favourable" reviews, according to review aggregator platform Metacritic.
+
+Writing for GamesRadar+, Heather Wald described the game as "a beautiful adventure full of mystery, suspense, and charm". She praised the game's story and enjoyed the variety of the puzzles featured in the game, though she remarked that the controls for Mui are unrefined at times. Ravi Sinha from GamingBolt praised the game's presentation and the game's handpainted visual style, calling it "gorgeous". He compared the game favourably to Inside, as the game was "tautly paced with well-executed puzzles but also carried by an undercurrent of mystery". Rachel Watts from Rock, Paper, Shotgun described the story as an "epic odyssey", "one that recalls the scope and drama of Lord of the Rings, but in a setting that feels closer to Star Wars". Despite her praise for the game, in particularly its opening and final act, she wrote that the middle act was "mediocre".
+
+Marcus Stewart from Game Informer strongly praised the game's visuals and music, calling it one of the best in the year, though he was disappointed by the game's puzzles design for not offering new challenges despite the player's progression. Jordan Helms from Hardcore Gamer, while impressed by the game's visuals and music, wrote that the game was "far from the most inventive or unique take on the puzzle-platformer formula".
+
+During the 27th Annual D.I.C.E. Awards, Planet of Lana received a nomination for "Outstanding Achievement in Original Music Composition".
+
+## Sequel
+
+Main article: Planet of Lana II
+
+A sequel, Planet of Lana II: Children of the Leaf, was announced in June 2025 and was released on March 5, 2026.
+
+## References
+- ↑ "Made with Unity Monthly: April 2023 roundup". Unity Technologies. Archived from the original on May 20, 2024. Retrieved August 3, 2023.
+- 1 2 3 Wald, Heather (May 22, 2023). "Planet of Lana review: "A beautiful adventure full of mystery, suspense, and charm"". GamesRadar+. Archived from the original on May 22, 2023. Retrieved May 22, 2023.
+- 1 2 Castle, Katherine (February 6, 2023). "Studio Ghibli's Spirited Away has been a "guiding star" for gorgeous platformer Planet Of Lana". Rock, Paper, Shotgun. Archived from the original on May 26, 2023. Retrieved May 26, 2023.
+- ↑ Skrebels, Joe (August 24, 2022). "Planet of Lana Feels Like a Playdead Game That Doesn't Hate You". IGN. Archived from the original on May 26, 2023. Retrieved May 26, 2023.
+- ↑ Calandra, Nick (December 13, 2019). "Planet of Lana Is a Cinematic Puzzle Adventure with Incredible Handcrafted Art". The Escapist. Archived from the original on October 8, 2024. Retrieved May 26, 2023.
+- 1 2 Kerr, Chris (July 14, 2021). "Exploring the art and animation behind hand-painted odyssey Planet of Lana". Game Developer. Archived from the original on October 8, 2024. Retrieved May 26, 2023.
+- ↑ Kerr, Chris (August 24, 2021). "The benefits of narrative limitations in heartfelt adventure Planet of Lana". Game Developer. Archived from the original on October 8, 2024. Retrieved May 26, 2023.
+- ↑ Donnelly, Joe (September 13, 2022). "The Last Guardian composer took one look at Planet of Lana and reached out on the spot". GamesRadar+. Archived from the original on May 26, 2023. Retrieved May 26, 2023.
+- ↑ Brown, Andy (June 10, 2021). "'Planet Of Lana' receives first trailer and release date". NME. Archived from the original on May 26, 2023. Retrieved May 26, 2023.
+- ↑ Stewart, Marcus (August 17, 2022). "Planet Of Lana Delayed To Spring 2023". Game Informer. Archived from the original on August 17, 2022. Retrieved May 26, 2023.
+- ↑ Romano, Sal (May 3, 2023). "Planet of Lana launches May 23". Gematsu. Archived from the original on May 26, 2023. Retrieved May 26, 2023.
+- ↑ Planet of Lana - Official Release Date Trailer | The MIX | Kinda Funny Spring Showcase 2024 - IGN. March 15, 2024. Retrieved December 27, 2025 – via www.ign.com.
+- ↑ "Inside meets Studio Ghibli in this side-scrolling indie puzzler". Pocket Tactics. December 10, 2025. Retrieved December 27, 2025.
+- 1 2 "Planet of Lana for PC Reviews". Metacritic. Archived from the original on January 17, 2024. Retrieved May 22, 2023.
+- 1 2 "Planet of Lana for Xbox Series X Reviews". Metacritic. Archived from the original on January 27, 2024. Retrieved May 22, 2023.
+- ↑ Colantonio, Giovanni (May 22, 2023). "Planet of Lana review: gentle indie adventure is a fitting Zelda companion". Digital Trends. Archived from the original on May 22, 2023. Retrieved May 22, 2023.
+- ↑ Bloodworth, Daniel (May 22, 2023). "Review: Planet of Lana". Easy Allies. Archived from the original on September 24, 2021. Retrieved May 22, 2023.
+- 1 2 Stewart, Marcus (May 22, 2023). "Planet of Lana Review - Chasing Potential". Game Informer. Archived from the original on May 22, 2023. Retrieved May 22, 2023.
+- 1 2 Helms, Jordan (May 22, 2023). "Review: Planet of Lana". Hardcore Gamer. Archived from the original on May 31, 2023. Retrieved May 22, 2023.
+- ↑ Sinha, Ravi (May 22, 2023). "Planet of Lana Review – Spirited Away". GamingBolt. Archived from the original on May 26, 2023. Retrieved May 26, 2023.
+- ↑ Watts, Rachel (May 22, 2023). "Planet Of Lana review: a gorgeous sci-fi tale that shoots for the stars". Rock, Paper, Shotgun. Archived from the original on May 26, 2023. Retrieved May 26, 2023.
+- ↑ "27th Annual D.I.C.E. Awards Finalist". interactive.org. Academy of Interactive Arts & Sciences. Archived from the original on January 10, 2024. Retrieved January 11, 2024.
+- ↑ Harte, Charles (June 8, 2025). "Planet of Lana II: Children of the Leaf Is An Emotional Puzzle Platformer Out In 2026". Game Informer. Archived from the original on June 10, 2025. Retrieved June 8, 2025.
+
+## External links
+- Official website
+
+Retrieved from "https://en.wikipedia.org/w/index.php?title=Planet_of_Lana&oldid=1390057086"
+
+Categories:
+- 2023 video games
+- Cinematic platformers
+- Indie games
+- Nintendo Switch games
+- PlayStation 4 games
+- PlayStation 5 games
+- Puzzle-platformers
+- Science fiction video games
+- Side-scrolling platformers
+- Single-player video games
+- Thunderful games
+- Video games about alien abduction
+- Video games about extraterrestrial life
+- Video games about robots
+- Video games developed in Sweden
+- Video games featuring female protagonists
+- Video games set on fictional planets
+- Windows games
+- Xbox Cloud Gaming games
+- Xbox One games
+- Xbox Play Anywhere games
+- Xbox Series X and Series S games
+- Pastoral science fiction
+
+Hidden categories:
+- Articles with short description
+- Short description is different from Wikidata
+- Use mdy dates from June 2023
+- Articles using Infobox video game using locally defined parameters
+- Articles using Wikidata infoboxes with locally defined images
+- Articles using Video game reviews template in single platform mode
+- Official website different in Wikidata and Wikipedia

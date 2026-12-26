@@ -1,0 +1,299 @@
+ADDRESS: https://www.pcgamingwiki.com/wiki/Goat_Simulator
+READ ON: 2026-12-25
+
+# Goat Simulator
+
+- Page
+- Discussion
+- Read
+- View source
+- View history
+
+# Goat Simulator
+
+From PCGamingWiki, the wiki about fixing PC games
+
+Goat Simulator
+
+| Developers
+| | Gone North Games
+| macOS (OS X) | Ryan C. Gordon
+| Linux | Ryan C. Gordon
+| Publishers
+| | Coffee Stain Studios
+| Engines
+| | Unreal Engine 3
+| Release dates
+| Windows | April 1, 2014
+| macOS (OS X) | June 27, 2014
+| Linux | June 27, 2014
+| Reception
+| Metacritic | 62
+| OpenCritic | 60
+| IGDB | 52
+| Taxonomy
+| Monetization | One-time game purchase, DLC
+| Microtransactions | None
+| Modes | Singleplayer, Multiplayer
+| Pacing | Real-time
+| Perspectives | Third-person
+| Controls | Direct control
+| Genres | Simulation, Tricks, Open world
+| Art styles | Stylized
+| Themes | Contemporary, Comedy, Fantasy
+| Series | Goat Simulator
+
+| Goat Simulator
+| Goat Simulator | 2014
+| Goat Simulator 3 | 2022
+| Goat Simulator: Remastered | 2024
+| ## Contents; 1 Availability; 2 Monetization; 2.1 Microtransactions; 2.2 DLC and expansion packs; 3 Game data; 3.1 Configuration file(s) location; 3.2 Save game data location; 3.3 Save game cloud syncing; 4 Video; 4.1 High frame rate; 5 Input; 6 Audio; 6.1 Localizations; 7 Network; 7.1 Multiplayer types; 8 VR support; 9 Other information; 9.1 API; 9.2 Middleware; 10 System requirements; 11 Notes; 12 References
+
+Goat Simulator is a singleplayer and multiplayer third-person simulation, tricks and open world game in the Goat Simulator series.
+
+Game will be purposefully buggy for the sake of humor; bugs causing the game to crash are not intentional, and fixes for them should be included here.
+
+General information
+
+Official Discord server for game series
+
+Official wiki
+
+Steam Community Discussions
+
+## Availability
+| Source | DRM | Notes | Keys | OS
+| Retail | | | |
+| GamersGate | | | |
+| Green Man Gaming | | | |
+| Humble Store | | | |
+| Microsoft Store | | | |
+| Steam | | GOATY Edition also available. | |
+| Official website (unavailable) | | | |
+| Amazon.com (unavailable) | | | |
+
+## Monetization
+| Type | Notes
+| DLC | Additional game content.
+| One-time game purchase | The game requires an upfront purchase to access.
+
+### Microtransactions
+| Type | Notes
+| No microtransactions | Game does not contain microtransactions.
+
+### DLC and expansion packs
+| Name | Notes |
+| Goat MMO Simulator | Available for free as part of the base game. |
+| GoatZ | Included in the GOATY Edition |
+| PAYDAY | Included in the GOATY Edition |
+| Waste of Space | Included in the GOATY Edition |
+
+## Game data
+
+### Configuration file(s) location
+| System | Location
+| Windows | %USERPROFILE%\Documents\My Games\GoatSim\GoatGame\Config\*\ <path-to-game>\Engine\Config\*\[Note 1]
+| Microsoft Store |
+| macOS (OS X) | $HOME/Library/Application Support/Steam/steamapps/common/GoatSimulator/GoatSimulator.app/Contents/Resources/GoatGame/Config/*/
+| Linux | $HOME/.steam/steam/steamapps/common/GoatSimulator/GoatGame/Config/*/
+
+* represents a DLC folder name, which may include Zombie, Space, Heist, MMO, Vanilla, and Common. The folder name for configuration files depends on which DLC are owned.
+
+This game does not follow the XDG Base Directory Specification on Linux.
+
+### Save game data location
+| System | Location
+| Microsoft Store |
+| Steam | <Steam-folder>/userdata/<user-id>/265930/remote/
+
+### Save game cloud syncing
+| System | Native | Notes
+| Steam Cloud | | Approx. 600 MB available.
+| Xbox Cloud | |
+
+## Video
+
+In-game options menu.
+
+In-game advanced video settings.
+| Graphics feature | State | WSGF | Notes
+| Widescreen resolution | | |
+| Multi-monitor | | | See the WSGF entry.
+| Ultra-widescreen | | | See the WSGF entry.
+| 4K Ultra HD | | |
+| Field of view (FOV) | | Game has a built-in FOV slider.
+| Windowed | | Windowed is default, can be changed to fullscreen.
+| Borderless fullscreen windowed | | See the glossary page for potential workarounds.
+| Anisotropic filtering (AF) | | 16x by default. Accessible through goatsystemsettings.ini
+| Anti-aliasing (AA) | | Up to 8x MSAA. Anti-aliasing not available on Linux.
+| Vertical sync (Vsync) | |
+| 60 FPS | |
+| 120+ FPS | | 62 FPS default cap; see High frame rate.
+| High dynamic range display (HDR) | | See the glossary page for potential alternatives.
+| Color blind mode | | See the glossary page for potential alternatives.
+
+The game engine may allow for manual configuration of the game via its variables. See the Unreal Engine 3 page for more details.
+
+### High frame rate
+| Change FPS cap
+| Go to the configuration files location.; Open GoatEngine.ini.; Change MaxSmoothedFrameRate= to the frame rate cap you want.; Save your changes.
+
+## Input
+
+In-game key map settings.
+| Keyboard and mouse | State | Notes
+| Remapping | |
+| Mouse sensitivity | |
+| Mouse acceleration | |
+| Mouse input in menus | |
+| Keyboard and mouse prompts | |
+| Mouse Y-axis inversion | |
+| Controller | |
+| Controller support | | XInput only.
+| Full controller support | | The start screen prompt must be answered with controller input in order to navigate the menus with a gamepad.
+| Controller remapping | | See the glossary page for potential workarounds.
+| Controller sensitivity | |
+| Controller Y-axis inversion | |
+| Controller types | |
+| XInput-compatible controllers | |
+| Xbox button prompts | |
+| Impulse Trigger support | |
+| DirectInput-compatible controllers | |
+| Directinput button prompts | |
+| PlayStation controllers | |
+| PlayStation button prompts | |
+| Motion sensors support | |
+| Light bar support | |
+| Adaptive trigger support | |
+| DualSense haptic feedback support | |
+| Connection modes |
+| Nintendo controllers | |
+| Nintendo button prompts | |
+| Face button layout support | |
+| Motion sensors support | |
+| Connection modes |
+| Other controller(s) | |
+| Peripheral devices support | |
+| Additional button prompts | |
+| Additional information | |
+| Controller hotplugging | |
+| Input prompt override | |
+| Haptic feedback | |
+| Simultaneous controller+KB/M | |
+
+## Audio
+| Audio feature | State | Notes
+| Separate volume controls | | Music, sound and voice.
+| Surround sound | | 5.1
+| Subtitles | |
+| Closed captions | |
+| Mute on focus lost | |
+| Royalty free audio | |
+
+### Localizations
+| Language | UI | Audio | Sub | Notes
+| English | | | |
+| Arabic | | | |
+| Simplified Chinese | | | |
+| Traditional Chinese | | | |
+| Czech | | | | Fan - 1 GoatZ PAYDAY
+| French | | | |
+| German | | | |
+| Hungarian | | | | Fan translation by The_Reaper_CooL (TRC), download.
+| Italian | | | |
+| Japanese | | | |
+| Korean | | | |
+| Polish | | | |
+| Brazilian Portuguese | | | | There are some translation errors.
+| Russian | | | |
+| Spanish | | | |
+| Turkish | | | |
+
+## Network
+
+### Multiplayer types
+| Type | Native | Players | Notes
+| Local play | | 4 | Split-screen.
+| LAN play | |
+| Online play | | See the Local play glossary page for potential workarounds.
+
+## VR support
+| 3D modes | State | Notes
+| vorpX | | G3D, Z3D User created game profile, see vorpx forum profile introduction.
+
+## Other information
+
+### API
+| Technical specs | Supported | Notes
+| Direct3D | 9.0c |
+| OpenGL | 2.0 | OS X and Linux only.
+| Executable | 32-bit | 64-bit | Notes
+| Windows | | | Some mods require the 64-bit executable, which can be manually copied from the Development Kit.
+| macOS (OS X) | | |
+| Linux | | |
+
+### Middleware
+| | Middleware | Notes
+| Physics | PhysX |
+| Interface | Scaleform GFx |
+
+## System requirements
+| Windows | macOS (OS X) | Linux
+| Windows
+| | Minimum | Recommended
+| Operating system (OS) | Vista | 7, 8
+| Processor (CPU) | Dual Core 2.0 GHz | Quad Core 2.0 GHz
+| System memory (RAM) | 2 GB | 4 GB
+| Storage drive (HDD/SSD) | 2 GB |
+| Video card (GPU) | 256 MB of VRAM DirectX 9.0c compatible Shader model 3.0 support | 512 MB of VRAM
+| Sound (audio device) | DirectX 9.0c compatible, 16-bit |
+| macOS (OS X)
+| | Minimum | Recommended
+| Operating system (OS) | 10.7 | 10.8
+| Processor (CPU) | Intel Core i5 1.4 GHz Dual Core 2.0 GHz | Intel Core i5 2.0 GHz
+| System memory (RAM) | 4 GB |
+| Storage drive (HDD/SSD) | 2 GB |
+| Video card (GPU) | Intel HD Graphics 4000 256 MB of VRAM Shader model 3.0 support | Intel HD Graphics 5000 512 MB of VRAM
+| Other | | 2013 models or better
+| Linux
+| | Minimum | Recommended
+| Operating system (OS) | Ubuntu 12.04 LTS |
+| Processor (CPU) | Dual Core 2.0 GHz | Quad Core 2.0 GHz
+| System memory (RAM) | 4 GB |
+| Storage drive (HDD/SSD) | 2 GB |
+| Video card (GPU) | 256 MB of VRAM Shader model 3.0 support | 512 MB of VRAM
+| Other | | Nvidia/AMD drivers are recommended
+
+## Notes
+- ↑ When running this game without elevated privileges (Run as administrator option), write operations against a location below %PROGRAMFILES%, %PROGRAMDATA%, or %WINDIR% might be redirected to %LOCALAPPDATA%\VirtualStore on Windows Vista and later (more details).
+
+## References
+- ↑ HERE IS THE FIX FOR ALL LAGS who got Win64bit !!!! :: Goat Simulator General Discussions - last accessed on May 2023
+- ↑ Verified by User:SargeCassidy on 2021-07-23
+
+Tested with a keyboard and a wired Xbox One controller (model 1708). The game allows only the input which responded to the start screen prompt. Pressing the corresponding button on the controller only allowed the controller input in the game and the same follows for the keyboard.
+- ↑ GUIDE: How to install 64-bit version! :: Goat Simulator Support/Bug Reports - last accessed on 2017-05-24
+- ↑ Catalina 64-bit Compatibility - Google Docs - last accessed on 5 May 2023
+
+Categories:
+- Windows
+- OS X
+- Linux
+- One-time game purchase
+- DLC
+- No microtransactions
+- Singleplayer
+- Multiplayer
+- Real-time
+- Third-person
+- Direct control
+- Simulation
+- Tricks
+- Open world
+- Stylized
+- Contemporary
+- Comedy
+- Fantasy
+- Games
+- Pages needing references
+- Local multiplayer games

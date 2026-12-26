@@ -1,0 +1,264 @@
+ADDRESS: https://en.wikipedia.org/wiki/Gone_Home
+READ ON: 2026-12-25
+
+# Gone Home - Wikipedia
+
+From Wikipedia, the free encyclopedia
+
+2013 video game
+| | This article has multiple issues. Please help improve it or discuss these issues on the talk page. (Learn how and when to remove these messages)
+| | You can help expand this article with text translated from the corresponding article in Swedish. (May 2026) Click [show] for important translation instructions.; Machine translation, like DeepL or Google Translate, is a useful starting point for translations, but translators must follow the LLM translation guideline, revise errors as necessary and confirm that the translation is accurate, rather than simply copy-pasting machine-translated text into the English Wikipedia.; Do not translate text that appears unreliable or low-quality. If possible, verify the text with references provided in the foreign-language article.; You must provide copyright attribution in the edit summary accompanying your translation by providing an interlanguage link to the source of your translation. A model attribution edit summary is Content in this edit is translated from the existing Swedish Wikipedia article at [[:sv:Gone Home]]; see its history for attribution.; You may also add the template {{Translated|sv|Gone Home}} to the talk page.; For more guidance, see Wikipedia:Translation.
+| | This article needs more citations. Please help improve this article by adding citations to reliable sources. Unsourced material may be challenged and removed. Find sources: "Gone Home" – news · newspapers · books · scholar · JSTOR (May 2026) (Learn how and when to remove this message)
+
+(Learn how and when to remove this message)
+
+2013 video game
+| Gone Home
+
+| Developers | The Fullbright Company; BlitWorks (Switch)
+| Publishers | The Fullbright Company; Majesco (PS4, Xbox One); Annapurna Interactive (Switch)
+| Designer | Steve Gaynor
+| Programmer | Johnnemann Nordhagen
+| Artists | Karla Zimonja; Kate Craig; E. M. Carroll
+| Composer | Chris Remo
+| Engine | Unity
+| Platforms | Windows; OS X; Linux; PlayStation 4; Xbox One; Nintendo Switch; iOS
+| Release | Windows, OS X, Linux; WW: 15 August 2013 PS4, Xbox One; NA: 12 January 2016; PAL: 12 February 2016 Switch; WW: 6 September 2018 iOS; WW: 11 December 2018
+| Genre | Walking simulator
+| Mode | Single-player
+
+Gone Home is a first-person walking simulator video game developed and published by The Fullbright Company. Gone Home was first released for Microsoft Windows, OS X, and Linux computers in August 2013, followed by console releases for the PlayStation 4 and Xbox One in January 2016, the Nintendo Switch in September 2018, and iOS in December 2018.
+
+Set in the year 1995, Gone Home puts the player in the role of a young woman returning from overseas to her rural Oregon family home to find her family currently absent and the house empty, leaving her to piece together recent events. Gone Home does not feature much interactivity, but instead has the player explore the house at their own pace and determine what has transpired by examining items, journals, and other items left around the various rooms. The Fullbright team, having previously worked on BioShock 2: Minerva's Den, took concepts and ideas from that game to craft an exploration game to engage the player in uncovering the narration by non-linear progression by searching the house, while keeping the project manageable for their small team.
+
+Gone Home received generally positive reviews at release.
+
+## Gameplay
+
+The player takes the role of Katie in the first-person view, who can move around the house and view and interact with objects. There are no defined goals in the game; however, the game encourages and rewards the player when they explore new areas of the house and search for new messages. Much of the interactivity rests upon looking at objects and notes within the house. In order to progress in the game, the player must find certain objects that unlock access to other parts of the house.
+
+## Plot
+
+The launch trailer sets the scene for the game.
+
+On 7 June 1995, 21-year-old Katie Greenbriar (voiced by Sarah Elmaleh) returns home from overseas to her family's new home in fictional Boon County, Oregon. Her family consists of her father, Terry, a failed writer who makes a living reviewing home electronics; her mother, Janice, a wildlife conservationist who recently got promoted to director; and her 17-year-old sister Samantha (voiced by Sarah Grayson). Upon arriving, she finds the house deserted, much of their possessions still in moving boxes, and a note on the door from Sam imploring Katie not to investigate what happened.
+
+Searching the house, Katie begins to piece together what happened during her absence. After moving in, Samantha found it difficult to adjust to her new high school, but eventually made friends with another girl, Yolanda "Lonnie" DeSoto, a JROTC cadet. The two bonded over Street Fighter, punk rock, grunge and the burgeoning riot grrrl movement, and after sneaking off to a concert, the two became romantically involved. After various incidents at school, Sam's parents found out about her relationship, forbade Sam to close her bedroom door while Lonnie was over, and went into denial that their daughter is a lesbian. As Lonnie was set to eventually ship out to begin her service, Sam was left distraught.
+
+Two days after her farewell show, which coincides with the day of Katie's homecoming, and the week of Sam's parents going on a vacation (which is revealed to actually be a counseling trip instead of a camping trip, as they told others), Lonnie departed to her station, but eventually called Sam from a payphone to tell her that she got off the bus in Salem and she wanted them to be together. Sam's final journal entry to Katie explains that she packed up her things and took her car to find Lonnie, hoping to start a new life with her outside of Oregon. But she promises that she will one day see her again.
+
+Optionally, Katie can find various other clues that provide information on additional events that happened during the time: it is implied that Janice was beginning to have romantic feelings towards a subordinate, and that Terry was berated by his father via letter about his failed writing work, as well as Sam and Lonnie's suspicion that the house was haunted by the deceased Oscar Masan, Terry's uncle and former owner of the house. It is also implied that Terry's decision to write about a character traveling back in time to 1963 to stop the Kennedy assassination may have been influenced by his own sexual abuse by Masan, which either occurred or ended in 1963, when he was 13 years old.
+
+## Development
+
+The Fullbright Company at the Game Developers Choice Awards in 2014. From left, Kate Craig, Steve Gaynor, Johnnemann Nordhagen and Karla Zimonja
+
+Fullbright was founded by Steve Gaynor, Karla Zimonja, and Johnnemann Nordhagen as "The Fullbright Company". The three had previously worked together at 2K Games on BioShock 2: Minerva's Den. All three were drawn by the prospect of developing an exploration game influenced by Minerva's Den through a small independent team rather than a large company, and subsequently left 2K Games to form Fullbright. To reduce costs, the team moved into a house together in Portland, Oregon, and set up the office in the basement, with Gone Home being their first game. Gaynor considered their previous work on the BioShock games as effectively the pre-production stage for Gone Home, allowing them to complete it within seventeen months. The rapid development was aided by first prototyping the game in Amnesia: The Dark Descent's HPL Engine 2 (which Gaynor had prior experience with), before completing the game in the Unity 4 game engine. The game's budget was less than $200,000.
+
+The initial concept for Gone Home was for the player to explore a smart house that included a central artificial intelligence running everything with robots running around to complete tasks. The player would have been able to change the state of the house through their actions; Gaynor compared this idea to a non-combative System Shock game. As they explored this idea, and recognizing the small size of their team, they considered what would change if they made the house more like a regular household without any other characters visibly present, which significantly simplified the development into something more manageable for the team. This created the focus of the game as being "no other people, no other characters, [just] you in a single environment". The reduced scope allowed them to complete the game with the three of them for programming, narrative, and 2D art assets, along with remote work from Kate Craig for the game's 3D modeling. Particularly, the smaller scope eliminated the need for any type of character modeler or animator. Craig's spouse E. M. Carroll, a comic artist whom Gaynor was a fan of, also assisted by designing some of the game's art asset and logos.
+
+Narratively, Gone Home was designed around family; Gaynor had stated that for all the science fiction trappings of Minerva's Den, its core narrative was about a man, his wife, and how the man's past was affecting that relationship, and used the same approach for Gone Home. They placed the player as one of the members of the family to remove any type of morality of exploring a house that did not belong to them. Additionally, they established that the family had only recently moved into the home; Gaynor had worried that the player would have difficulty identifying key elements that would be present among all the other objects within a well lived-in home, while within a recent move, only objects of immediate importance would have been unpacked, making it easy for the player to focus on these. Fullbright set the game in 1995 because they considered it the most recent year in which technology had not made the majority of communication digital in nature, so that they did not have to account for how digital communication would affect their storytelling, while still keeping elements of the game familiar to players. Another source of inspiration was urban exploration, particularly Japanese haikyo, homes long abandoned due to industrialization. Gaynor said there were mysteries about its residents that people could put together from examining the state of the abandoned home.
+
+Gaynor stated that Minerva's Den was more focused on environmental storytelling than action-driven gameplay, and set the approach and necessary design elements they needed for Gone Home. Other elements that informed Gone Home from their BioShock experience was non-linear levels to explore, and discovering narrative elements through audio logs that the player would have to actively seek out, both which supported the exploration elements of the game. Gaynor also considered the approach that Looking Glass Studios used for developing immersive sims. One challenge that Fullbright considered was that not every player would necessarily find every narrative clue for the various plot elements, and so it was necessary for them to make the story flexible enough that the player could understand these narratives without necessarily seeing every element they designed. Gaynor was aware this approach to a game would be considered unconventional, so they did not set out to make something avant-garde but instead more as a proof of concept that such games could be immersive to draw the player in to fully explore and come to understand the narrative themselves.
+
+The player explores objects around the house to piece together the story. Much of the game's art is influenced by the riot grrrl movement of the mid-1990s.
+
+The game features music from the riot grrrl bands Heavens to Betsy and Bratmobile; Fullbright knew of their Portland-based label Kill Rock Stars, and worked early on with them to secure the rights to the music once they had settled on the locale and time period. After showing the game at Grrrl Front Fest, a Portland riot grrrl music festival, it attracted the attention of a local band, The Youngins, who went on to provide the music for Girlscout, the fictional band in the game. The game's original musical score was composed by Chris Remo, Gaynor's friend and co-host from the Idle Thumbs podcast, and featuring over 30 minutes of music that accompany the game's main exploration gameplay, with unique music also scored to each of the game's audio logs.
+
+A developer commentary mode was added as a free update to the game in October 2013.
+
+### Ports
+
+A console version of the game was in development by Midnight City; however, this was later cancelled following Midnight City's closure in March 2015. Later, the development of the console port for PlayStation 4 and Xbox One were switched to Majesco, and were released on 12 January 2016. These ports included enhanced graphics and audio, and used the updated Unity 5 game engine.
+
+Gone Home was released for the Nintendo Switch on 6 September 2018 through support of publisher Annapurna Interactive. The Switch version includes licensed Super Nintendo Entertainment System game cartridge artwork on in-game objects, replacing fictional cartridges used in other versions, as part of the game's collaboration with Nintendo. Celebrating the game's fifth anniversary, Annapurna Interactive, in collaboration with iam8bit, announced a limited physical release of the game for the Nintendo Switch, alongside a limited vinyl record release for the game's soundtrack, which launched in 2019.
+
+## Reception
+
+Reception
+
+Aggregate scores
+| Aggregator | Score
+| Metacritic | PC: 86/100 PS4: 85/100 NS: 88/100
+| OpenCritic | 85/100 76% Critics Recommend
+
+Review scores
+| Publication | Score
+| Adventure Gamers | 4.5/5
+| Edge | 9/10
+| Eurogamer | 6/10
+| Game Informer | 8.5/10
+| GameSpot | 9.5/10
+| Giant Bomb | 5/5
+| IGN | 9.5/10
+| PC Gamer (US) | 85/100
+| Polygon | 10/10
+| Financial Post | 10/10
+| The Daily Telegraph | 4/5
+
+Awards
+| Publication | Award
+| BAFTA | Best Debut Game (2013)
+| Polygon | Game of the Year (2013)
+
+Gone Home received "generally favorable" reviews, according to review aggregator website Metacritic.
+
+Emily Morganti for Adventure Gamers commented that Gone Home had a "realistic, engrossing story that's beautifully told through environmental clues and audio narration" and that "many people read books for the opportunity to see life through someone else's eyes, but it's rare for a game to do it as well as this one does." The Financial Post's Matthew Braga also noted that "This is a game that some will hold up as forward-thinking evidence in the ongoing debate of games-as-art", adding that the game was made to "plumb the depths of experience outside of gaming's typically targeted white, male, youthful core." However, Eurogamer editor Oli Welsh stated "The Fullbright Company has built a fine house for intimate storytelling in games, but it hasn't found the story to live in it yet."
+
+The game's LGBT themes were praised. Fullbright reported receiving numerous feedback not only from LGBT players of the game that appreciated how they told the story and how such people have to do deal with rejection by their family, but also from players who had opposed LGBT rights who found the game presented the issues related to LGBT to change their mind on the subject. Fullbright also received some criticism from players for focusing on LGBT themes at the expense of other story elements. Due to statements made by the organizers of PAX Prime that Fullbright considered derogatory towards LGBT, the company pulled out of showing Gone Home at the Indie MEGABOOTH showcase during the 2013 PAX Prime event, stressing the importance of respecting LGBT issues. In the wake of this, PAX announced that it would establish Diversity Hubs at its future events for "attendees to find information related to issues surrounding women, LGBTQ, people of color, disabled people, and mental health issues in gaming".
+
+Some reporters have considered the question of whether Gone Home should be considered a video game, as it lacks the normal interactivity one would normally have with a video game. Gaynor asserted that Gone Home was specifically developed for the video game medium, stating that they considered it an "edited discussion" between Fullbright and the player, as "[t]he content that you encounter appears differently than for someone else. It is unique to each user and their interpretation. The interactivity of it makes the experience unique to yourself." Gaynor used the example of the ability to turn lights on or off in any room in the house as an example of this. They included this interactivity as they had developed the game, they found that this gave a means for players to track if they had been within a room before or not, since the house starts otherwise dark, so he considered this one method by which they know what players would likely want to do and providing them means for them to do that, thus making the experience interactive. The lack of interactivity led to Gone Home to be called "walking simulator" at its release, though since then, the industry has come to accept "walking simulators" to describe similarly contemplative narrative games with little direct interactivity, like The Stanley Parable, Firewatch, and What Remains of Edith Finch. Gone Home's approach to exploratory storytelling was a point of influence for parts of Uncharted 4: A Thief's End and Prey. Polygon named Gone Home among the most important games of the 2010s for its unique approach of conveying plot through examining objects, and its focus on queer relationships.
+
+Due to both the atypical nature of Gone Home and its narrative centered around LGBT issues, it became a central point of discussion at the onset of the Gamergate controversy in August 2014. A portion of video game players, some who supported the Gamergate movement, criticized games like Gone Home and Depression Quest for lacking the qualities of normal video games while earning praise from the gaming press, as well as including topics like LGBT issues. Critics countered that these elements are part of considering video games as an art form, demonstrating how the medium is changing.
+
+### Sales
+
+By September 2013, Fullbright announced that the game had sold more than 50,000 copies. By February 2014, sales had reached 250,000 copies. By the time of release of Tacoma, Fullbright's second game released in October 2017, Gone Home had sold more than 700,000 copies.
+
+### Awards and accolades
+
+The game was also nominated for "Excellence in Narrative" for the Independent Games Festival for 2013.
+
+Polygon named Gone Home their Game of the Year for 2013.
+
+Gone Home was nominated for several categories at the 2014 Game Developers Choice Awards, including "Game of the Year", "Innovation Award", "Best Narrative", and "Best Downloadable Game", while Fullbright won as a studio for "Best Debut" for Gone Home.
+
+During the 17th Annual D.I.C.E. Awards, the Academy of Interactive Arts & Sciences nominated Gone Home for "Downloadable Game of the Year".
+
+The game won the 2013 British Academy Games Awards for best "Debut Game" while nominated for "Best Story".
+
+## See also
+- Video games portal
+- LGBTQ portal
+
+## References
+- 1 2 3 Onyett, Charles (15 November 2012). "Gone Home is Undiluted Adventure". IGN. Archived from the original on 23 October 2013. Retrieved 15 January 2013.
+- ↑ Matulef, Jeffrey (15 November 2012). "Gone Home transports players back to 1995". Eurogamer. Archived from the original on 26 March 2014. Retrieved 15 January 2013.
+- 1 2 3 Mahardy, Mike (13 August 2013). "Meet Me In Portland: The Fullbright Company's Journey Home". Polygon. Archived from the original on 17 August 2018. Retrieved 16 August 2018.
+- 1 2 3 Wilde, Tyler (5 April 2013). "Gone Home interview with Steve Gaynor: BioShock, the '90s, and what makes a "game"". PC Gamer. Archived from the original on 10 November 2019. Retrieved 15 August 2018.
+- 1 2 3 Edge staff (November 2013). "Studio Profile: The Fullbright Company". Edge. No. 259. pp. 114–117.
+- 1 2 Peel, Jeremy (9 August 2017). "The BioShock games were pre-production for Gone Home". PCGamesN. Archived from the original on 9 August 2017. Retrieved 9 August 2017.
+- ↑ Danny Cowen (24 October 2013). "Gone Home began as an Amnesia mod, and you can play it". Joystiq. Archived from the original on 8 July 2014. Retrieved 3 November 2013.
+- ↑ Martens, Todd (4 March 2014). "Game Changers". Los Angeles Times. p. 49. Archived from the original on 14 December 2021. Retrieved 14 December 2021 – via Newspapers.com.
+- 1 2 3 Donnelley, Joe (2 October 2015). "The making of: Gone Home". PCGamesN. Archived from the original on 22 August 2017. Retrieved 15 August 2018.
+- ↑ Alexander, Leigh (15 August 2013). "How Gone Home's design constraints lead to a powerful story". Gamasutra. Archived from the original on 15 August 2018. Retrieved 15 August 2018.
+- ↑ Ashcroft, Brian (16 August 2012). "How Modern Japanese Ruins Inspired a Computer Game". Kotaku. Archived from the original on 16 August 2018. Retrieved 16 August 2018.
+- ↑ Mahardy, Mike (6 April 2018). "The Looking Glass Philosophy Behind Gone Home". Polygon. Archived from the original on 17 August 2018. Retrieved 17 August 2018.
+- ↑ Sullentop, Chris (18 August 2013). "Student's Trip Ends; A Mystery Just Begins". The New York Times. Archived from the original on 17 August 2018. Retrieved 16 August 2018.
+- ↑ Wilde, Tyler (21 March 2013). "Gone Home trailer announces music from '90s riot grrrl bands Heavens to Betsy and Bratmobile". PC Gamer. Archived from the original on 11 April 2013. Retrieved 5 April 2013.
+- ↑ Connelly, Matt (20 September 2013). "Why This Indie Game Studio Chose a Feminist Drama Over Guns and Zombies". Mother Jones. Archived from the original on 16 August 2018. Retrieved 16 August 2018.
+- 1 2 Gaynor, Steve (14 August 2013). "The Music of Gone Home". The Fullbright Company. Archived from the original on 18 August 2013. Retrieved 16 August 2013.
+- ↑ Marty Sliva (24 October 2013). "Gone Home Updated With New Commentary Mode". IGN. Retrieved 3 November 2013.
+- ↑ Matulef, Jeffery (3 March 2015). "Gone Home is no longer in development for consoles". Eurogamer. Archived from the original on 5 March 2015. Retrieved 4 March 2015.
+- ↑ "Gone Home Console Version Canceled". Archived from the original on 8 November 2020. Retrieved 16 March 2021.
+- ↑ Holmes, Jonathan (7 December 2015). "Gone Home going to Xbox One and PS4 in January". Destructoid. ModernMethod. Archived from the original on 10 December 2015. Retrieved 7 December 2015.
+- ↑ Phillips, Tom (15 August 2018). "Gone Home moves to Nintendo Switch next week". Eurogamer. Archived from the original on 15 August 2018. Retrieved 15 August 2018.
+- ↑ McCarthy, Katy (22 August 2018). "Gone Home on Switch Delayed to September". Eurogamer. Archived from the original on 21 October 2020. Retrieved 22 August 2018.
+- ↑ Kuchera, Ben (6 September 2018). "Gone Home and Hyper Light Drifter lead this week's Nintendo eShop update". Polygon. Archived from the original on 7 September 2018. Retrieved 7 September 2018.
+- ↑ Plunkett, Luke (10 September 2018). "Gone Home's Switch Version Has Official SNES Cartridges". Kotaku. Archived from the original on 11 September 2018. Retrieved 10 September 2018.
+- ↑ Doolan, Liam (7 September 2018). "Gone Home Celebrates Fifth Anniversary With Physical Release On Nintendo Switch". Nintendo Life. Archived from the original on 7 September 2018. Retrieved 7 September 2018.
+- 1 2 "Gone Home for PC Reviews". Metacritic. CBS Interactive. Archived from the original on 10 November 2013. Retrieved 4 December 2013.
+- ↑ "Gone Home: Console Edition for PlayStation 4 Reviews". Metacritic. CBS Interactive. Archived from the original on 7 August 2018. Retrieved 15 August 2018.
+- ↑ "Gone Home for Switch Reviews". Metacritic. CBS Interactive. Archived from the original on 25 February 2019. Retrieved 6 December 2018.
+- ↑ "Gone Home Reviews". OpenCritic.
+- 1 2 Morganti, Emily (16 August 2013). "Gone Home review". Adventure Gamers. Archived from the original on 16 August 2014. Retrieved 18 August 2013.
+- ↑ "Gone Home Review". Edge. 15 August 2013. Archived from the original on 6 February 2015. Retrieved 15 August 2013.
+- 1 2 Welsh, Oli (15 August 2013). "Gone Home review". Eurogamer. Archived from the original on 27 May 2014. Retrieved 18 August 2013.
+- ↑ Wallace, Kimberley (15 August 2013). "A Home Can Hold More Than You Think". Game Informer. Archived from the original on 13 March 2014. Retrieved 16 August 2013.
+- ↑ Petit, Carolyn (15 August 2013). "Gone Home Review". GameSpot. Archived from the original on 22 February 2014. Retrieved 2 September 2013.
+- ↑ Klepek, Patrick (15 August 2013). "Gone Home Review". Giant Bomb. Archived from the original on 22 January 2014. Retrieved 16 August 2013.
+- ↑ Sliva, Marty (15 August 2013). "Gone Home Review". IGN. Archived from the original on 31 July 2014. Retrieved 19 August 2013.
+- ↑ Logan Decker (14 September 2013). "Gone Home review". PC Gamer. Archived from the original on 20 July 2014. Retrieved 15 September 2013.
+- ↑ Riendeau, Danielle (15 August 2013). "Gone Home review : Living Room". Polygon. Archived from the original on 2 August 2014. Retrieved 19 August 2013.
+- 1 2 Braga, Matthew (15 August 2013). "Gone Home review – A startling and unexpected storytelling triumph". Financial Post. Archived from the original on 18 August 2013. Retrieved 18 August 2013.
+- ↑ Chris Schilling (26 August 2013). "Gone Home review". The Daily Telegraph. Archived from the original on 26 August 2013. Retrieved 2 September 2013.
+- 1 2 Lee, Dave (12 March 2014). "Bafta games: The Last of Us clears up at awards". BBC. Archived from the original on 13 March 2014. Retrieved 12 March 2014.
+- 1 2 Grant, Christopher (15 January 2014). "Polygon's 2013 Game of the Year: Gone Home". Polygon. Archived from the original on 27 May 2014. Retrieved 15 January 2014.
+- ↑ Riendeau, Danielle (19 August 2013). "Opinion: Finding someone like me in Gone Home". Polygon. Archived from the original on 16 August 2018. Retrieved 15 August 2018.
+- ↑ Mulcahy, Terry (12 November 2013). "The Gaying of Video Games". Slate. Archived from the original on 15 August 2018. Retrieved 15 August 2018.
+- ↑ Bowers, Tim (10 April 2014). "Sharing joysticks: how video games are opening up to LGBT themes". The Guardian. Archived from the original on 15 August 2018. Retrieved 15 August 2018.
+- ↑ Gaynor, Steve (21 June 2013). "Why we are not showing Gone Home at PAX". Archived from the original on 12 August 2013. Retrieved 16 August 2013.
+- ↑ Ligman, Kris (21 June 2013). "Gone Home devs pull out of PAX Indie Megabooth". Gamasutra. Archived from the original on 11 May 2014. Retrieved 16 August 2013.
+- ↑ Makuch, Eddie (4 April 2014). "PAX addresses inclusivity with addition of "Diversity Lounges"". GameSpot. Archived from the original on 15 August 2018. Retrieved 15 August 2018.
+- ↑ Kohler, Chris (15 August 2013). "Gone Home: A Videogame, Without All That Pesky Videogame In The Way". Wired. Retrieved 15 August 2018.
+- ↑ Crecente, Brian (31 March 2014). "When is a game not a game?". Polygon. Archived from the original on 16 August 2018. Retrieved 15 August 2018.
+- ↑ Sheffield, Brandon (20 March 2014). "What makes Gone Home a game?". Gamasutra. Archived from the original on 16 August 2018. Retrieved 15 August 2018.
+- ↑ O'Conner, Alice (28 June 2014). "Self-Interviewing Devs: Proteus And "Walking Simulators"". Rock Paper Shotgun. Archived from the original on 15 August 2018. Retrieved 15 August 2018.
+- ↑ Clark, Nicole (11 November 2017). "A brief history of the "walking simulator," gaming's most detested genre". Salon. Archived from the original on 24 August 2020. Retrieved 15 August 2018.
+- ↑ Sarkar, Samit (4 April 2016). "Uncharted 4 shines by making time for the quiet moments". Polygon. Archived from the original on 16 August 2018. Retrieved 16 August 2018.
+- ↑ Riendeau, Danielle (24 May 2017). "How the Queer Indie Game 'Gone Home' Influenced 'Prey'". Vice. Archived from the original on 16 August 2018. Retrieved 16 August 2018.
+- ↑ Carpenter, Nicole (13 November 2019). "Why Gone Home is the most important game of the decade". Polygon. Archived from the original on 22 April 2023. Retrieved 13 November 2019.
+- ↑ Rosenberg, Alyssa (29 October 2014). "Gamergate reopens the debate over video games as art". The Washington Post. Archived from the original on 20 July 2018. Retrieved 15 August 2018.
+- ↑ Sullentop, Chris (26 October 2014). "Can Video Games Survive?". The New York Times. Archived from the original on 26 October 2014. Retrieved 15 August 2018.
+- ↑ Frank, Allegra (7 September 2018). "As Gone Home turns five, we look back at its polarizing legacy". Polygon. Archived from the original on 7 September 2018. Retrieved 7 September 2018.
+- ↑ Gaynor, Steve (11 September 2013). "Updates: IGN, Fantastic Fest, Indiecade, and initial sales numbers". The Fullbright Company. Archived from the original on 16 September 2013. Retrieved 12 September 2013.
+- ↑ Conditt, Jessica (6 February 2014). "Gone Home finds 250K sales, most on Steam". Joystiq. AOL. Archived from the original on 26 June 2014. Retrieved 7 February 2014.
+- ↑ Donnelley, Joe (3 October 2017). "Gone Home prevented Tacoma from being judged on its own, says creator Steve Gaynor". PC Gamer. Archived from the original on 6 July 2018. Retrieved 15 August 2018.
+- ↑ Alexander, Leigh (20 March 2014). "Road to the IGF: The Fullbright Company's Gone Home". Gamasutra. Archived from the original on 16 August 2018. Retrieved 16 August 2018.
+- ↑ Hinkle, Dave (9 January 2014). "Gone Home, The Last of Us, Tearaway top GDC Award nominations". Engadget. Archived from the original on 17 August 2018. Retrieved 16 August 2018.
+- ↑ Kietzman, Ludwig (20 March 2018). "Papers, Please and The Last of Us honored at GDC awards show". Engadget. Archived from the original on 17 August 2018. Retrieved 16 August 2018.
+- ↑ "D.I.C.E. Awards By Video Game Details Gone Home". interactive.org. Academy of Interactive Arts & Sciences. Retrieved 27 November 2023.
+- ↑ "BAFTA Video Game Awards - Nominations" (PDF). BAFTA. 12 February 2014. Archived from the original (PDF) on 22 February 2014. Retrieved 12 February 2014.
+
+## External links
+- Media related to Gone Home at Wikimedia Commons
+- Official website
+| v; t; e Annapurna Interactive
+| Games released | What Remains of Edith Finch (2017); Flower (2017); Gorogoa (2017); Florence (2018); Donut County (2018); Gone Home (2018); Ashen (2018); Outer Wilds (2019); Journey (2019); Telling Lies (2019); Sayonara Wild Hearts (2019); Wattam (2019); Kentucky Route Zero (2020); If Found... (2020); The Unfinished Swan (2020); I Am Dead (2020); Due Process (2020); The Pathless (2020); Maquette (2021); Last Stop (2021); Twelve Minutes (2021); The Artful Escape (2021); Solar Ash (2021); A Memoir Blue (2022); Neon White (2022); Stray (2022); Hohokum (2022); Hindsight (2022); Storyteller (2023); Mundaun (2023); Cocoon (2023); Thirsty Suitors (2023); Open Roads (2024); Lorelei and the Laser Eyes (2024); Flock (2024); Wanderstop (2025); Lushfoil Photography Sim (2025); To a T (2025); Wheel World (2025); Lego Voyagers (2025); Bounty Star (2025); Morsels (2025); People of Note (2026); Mixtape (2026); D-topia (2026); Silent Hill: Townfall (2026); Forever Ago (2026)
+| Upcoming | Demi and the Fractured Dream (2027); The Lost Wild (2027); Faraway (TBA); We Kill Monsters (TBA)
+| Related | Annapurna Pictures; Blade Runner 2033: Labyrinth (cancelled); Control Resonant (2026)
+
+Retrieved from "https://en.wikipedia.org/w/index.php?title=Gone_Home&oldid=1388632481"
+
+Categories:
+- 2013 video games
+- Adventure games
+- Annapurna Interactive games
+- Art games
+- BlitWorks games
+- British Academy Games Award for Debut Game winners
+- First-person adventure games
+- Immersive sims
+- Indie games
+- IOS games
+- LGBTQ-related video games
+- Linux games
+- MacOS games
+- Nintendo Switch games
+- PlayStation 4 games
+- PlayStation Network games
+- Single-player video games
+- Spike Video Game Award winners
+- Unity (game engine) games
+- Video games about the paranormal
+- Video games developed in the United States
+- Video games featuring female protagonists
+- Video games featuring non-playable protagonists
+- Video games scored by Chris Remo
+- Video games set in 1995
+- Video games set in abandoned buildings and structures
+- Video games set in country houses
+- Video games set in Oregon
+- Video games with commentaries
+- Video games with unreliable narrators
+- Walking simulators
+- Windows games
+- Xbox One games
+- Works about the assassination of John F. Kennedy
+- Video games about assassinations
+
+Hidden categories:
+- Articles with short description
+- Short description is different from Wikidata
+- Culture articles needing translation from Swedish Wikipedia
+- Articles needing additional references from May 2026
+- All articles needing additional references
+- Articles with multiple maintenance issues
+- Use dmy dates from May 2026
+- Articles using Infobox video game using locally defined parameters
+- Articles using Wikidata infoboxes with locally defined images
+- CS1: unfit URL
+- Articles using Video game reviews template in single platform mode
+- Commons category link from Wikidata
+- Official website different in Wikidata and Wikipedia
+- Articles containing video clips

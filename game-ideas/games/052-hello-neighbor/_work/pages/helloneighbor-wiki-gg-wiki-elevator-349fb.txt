@@ -1,0 +1,155 @@
+ADDRESS: https://helloneighbor.wiki.gg/wiki/Elevator
+READ ON: 2026-12-25
+
+# Elevator - Hello Neighbor Wiki
+
+From Hello Neighbor Wiki
+
+Jump to navigation Jump to search
+
+## Elevator
+- Alpha 1
+- Alpha 3
+- Alpha 4 - Beta 2
+- Beta 3 - Full Game; Act 3
+
+## Description
+
+### Object type
+
+Important
+
+### Is it possible to move?
+
+Yes
+
+### Function
+
+To get to different floors or parts of Mr. Peterson's house
+
+### Was first added
+
+Alpha 1
+
+### Has this object been removed?
+
+Yes (Alpha 2);
+Returned (Alpha 3)
+
+### Light level
+
+0
+
+## Usage
+
+### Is it able to break windows?
+
+No
+
+### Is it able to disarm beartraps?
+
+No
+
+### Is it possible to break this object?
+
+No
+
+### Is it attracted by a magnet?
+
+Unknown
+
+The Elevator is one of the ways to get around and quickly move between floors in Mr. Peterson's house in Hello Neighbor.
+
+## Contents
+- 1 Description
+- 1.1 Alpha 1
+- 1.2 Alpha 3
+- 1.3 Alpha 4 - Full Game; Act 3
+- 2 Trivia
+- 3 Gallery
+- 3.1 Alpha 1
+- 3.2 Alpha 3
+- 3.3 Alpha 4 - Beta 2
+- 3.4 Beta 3 - Full Game (Act 3)
+- 3.5 Textures
+- 3.6 Alpha 1
+- 3.7 Concept Art
+
+## Description
+
+### Alpha 1
+
+On the 1st floor of Mr. Peterson's house, there is an elevator in the main hallway. Inside the elevator, the player can select the floor they want to get to by clicking on the button marked with a floor number (floor 1 and 2 only). When the player presses a button, the elevator doors will automatically close and it will rise to the selected level. When the elevator arrives at the right floor, the doors will open again. Mr. Peterson can also use the elevator, but may sometimes get stuck inside of it.
+
+### Alpha 3
+
+Elevator doors are present but are labeled with an "OUT OF ORDER" sign. The doors cannot be opened.
+
+### Alpha 4 - Full Game; Act 3
+
+It is located near the staircase of Mr. Peterson's house on the 1st floor. Unlike the elevator in Alpha 1, there is no actual elevator car. Instead, the elevator shaft contains a ladder which leads to top of Mr. Peterson's house. To get inside, the player needs to go behind the elevator shaft outside and look through the small window. Above the elevator doors is a red lever. The player needs to throw something small at the lever which will then open the elevator doors allowing them to get inside.
+
+In Beta 3 and Act 3, instead of one long ladder, there are three smaller ladders.
+
+Climbing the elevator shaft is required for getting to the flooded room and one of the Subway of the Subconscious stations (if the train hasn’t been started yet).
+
+## Trivia
+- Perhaps the Alpha 1 elevator could go to more floors (3 and 4), but since no floors above floor 2 are present in Alpha 1, the elevator cannot take the player there (there are no buttons). Regardless, the panel has two more spaces for the 3rd and 4th floor buttons.
+- Until Beta 3, Mr. Peterson couldn't climb the ladder in the elevator.
+
+## Gallery
+
+### Alpha 1
+
+Alpha 1's elevator doors open.
+
+The interior of the Alpha 1 elevator.
+
+Alpha 1's call button.
+
+Alpha 1's control panel.
+
+### Alpha 3
+
+The elevator doors in Alpha 3.
+
+Alpha 3 - Beta 2's floor indicator (also present in Alpha 1 files).
+
+### Alpha 4 - Beta 2
+
+Alpha 4's elevator doors open.
+
+The ladder in Alpha 4 - Beta 2's elevator shaft.
+
+### Beta 3 - Full Game (Act 3)
+
+Beta 3 - Act 3's elevator doors open.
+
+The ladder in Beta 3 - Act 3's elevator shaft.
+
+Beta 3 - Act 3's floor indicator.
+
+The flooded room (Beta 3 - Act 3).
+
+Mr. Peterson climbing the ladder.
+
+### Textures
+
+### Alpha 1
+
+### Concept Art
+
+Retrieved from "https://helloneighbor.wiki.gg/wiki/Elevator?oldid=44688"
+
+Categories:
+- Alpha 3
+- Alpha 4
+- Beta 1
+- Beta 2
+- Beta 3
+- Locations
+- Objects
+- Hello Neighbor
+- Act 3
+- Alpha 1
+- Neighbors House

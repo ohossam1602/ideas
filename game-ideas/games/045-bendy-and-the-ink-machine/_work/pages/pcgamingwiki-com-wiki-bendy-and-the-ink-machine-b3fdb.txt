@@ -1,0 +1,277 @@
+ADDRESS: https://www.pcgamingwiki.com/wiki/Bendy_and_the_Ink_Machine
+READ ON: 2026-12-25
+
+# Bendy and the Ink Machine
+
+- Page
+- Discussion
+- Read
+- View source
+- View history
+
+# Bendy and the Ink Machine
+
+From PCGamingWiki, the wiki about fixing PC games
+
+Bendy and the Ink Machine
+
+| Developers
+| | Joey Drew Studios
+| Engines
+| | Unity 2022[Note 1]
+| Release dates
+| Windows | April 27, 2017
+| macOS (OS X) | April 27, 2017
+| Linux | April 27, 2017
+| Reception
+| OpenCritic | 71
+| Taxonomy
+| Monetization | One-time game purchase
+| Microtransactions | None
+| Modes | Singleplayer
+| Pacing | Real-time
+| Perspectives | First-person
+| Controls | Direct control
+| Genres | Action, Adventure, Puzzle
+| Art styles | Cartoon
+| Themes | Horror
+| Series | Bendy
+
+| Bendy
+| Bendy and the Ink Machine | 2017
+| Bendy and the Dark Revival | 2022
+| Bendy: Secrets of the Machine | 2024
+| Bendy: Lone Wolf | 2025
+| Bendy: The Cage | 2026
+| ## Contents; 1 Availability; 2 Game data; 2.1 Configuration file(s) location; 2.2 Save game data location; 2.3 Save game cloud syncing; 3 Video; 3.1 Ultra-widescreen; 4 Input; 5 Audio; 6 Issues fixed; 6.1 Stutter / jittery camera movement; 6.2 Unable to save; 6.3 Localizations; 7 VR support; 8 Issues unresolved; 8.1 Unable to save; 9 Issues fixed; 9.1 Unable to access options; 10 Other information; 10.1 API; 11 System requirements; 12 Notes; 13 References
+
+General information
+
+Steam Community Discussions
+
+## Availability
+| Source | DRM | Notes | Keys | OS
+| Humble Store | | Complete Edition. | |
+| itch.io | | Complete Edition. Has not been updated since 1.5. | |
+| Epic Games Store | | Game can be launched directly from the executable but will show a popup and kick you out in 10 minutes | |
+| GOG.com | | | |
+| Steam | | Complete Edition. Game can be played without Steam running but will load Steam if it is installed. Uninstall Steam or rename the steam.exe file to prevent Steam from being loaded. | |
+
+## Game data
+
+### Configuration file(s) location
+| System | Location
+| Windows | HKEY_CURRENT_USER\Software\Joey Drew Studios\Bendy and the Ink Machine\
+| macOS (OS X) |
+| Linux |
+| Steam Play (Linux) | <SteamLibrary-folder>/steamapps/compatdata/622650/pfx/[Note 2]
+
+It's unknown whether this game follows the XDG Base Directory Specification on Linux. Please fill in this information.
+
+### Save game data location
+| System | Location
+| Windows | %USERPROFILE%\AppData\LocalLow\Joey Drew Studios\Bendy and the Ink Machine\Saves\
+| macOS (OS X) | $HOME/Library/Application Support/unity.TheMeatly Games.Bendy and the Ink Machine/Saves/
+| Linux | $HOME/.config/unity3d/Joey Drew Studios/Bendy and the Ink Machine/Saves/
+| Steam Play (Linux) | <SteamLibrary-folder>/steamapps/compatdata/622650/pfx/[Note 2]
+
+### Save game cloud syncing
+| System | Native | Notes
+| Epic Games Launcher | |
+| GOG Galaxy | |
+| Steam Cloud | |
+
+## Video
+
+Advanced settings
+| Graphics feature | State | Notes
+| Widescreen resolution | |
+| Multi-monitor | |
+| Ultra-widescreen | | No native support. Use the Smooth Bendy mod or see Ultra-widescreen
+| 4K Ultra HD | |
+| Field of view (FOV) | | No native support. Use the Smooth Bendy mod.
+| Windowed | |
+| Borderless fullscreen windowed | | Default fullscreen mode is borderless.
+| Anisotropic filtering (AF) | | See the glossary page for potential workarounds.
+| Anti-aliasing (AA) | |
+| High-fidelity upscaling | | See the glossary page for potential workarounds.
+| Frame generation | | See the glossary page for potential workarounds.
+| Vertical sync (Vsync) | |
+| 60 FPS and 120+ FPS | |
+| High dynamic range display (HDR) | | See the glossary page for potential alternatives.
+| Color blind mode | | See the glossary page for potential alternatives.
+
+The game engine may allow for manual configuration of the game via its variables. See the Unity page for more details.
+
+### Ultra-widescreen
+| Set custom resolution
+| Start the game and set all video settings in-game as desired. Set resolution to the largest available resolution available via in-game settings; Go to HKEY_CURRENT_USER\Software\Joey Drew Studios\Bendy and the Ink Machine in Regedit; Edit the following DWORDS in Decimal Base mode; RESOLUTION_CURRENT_h224788829 to 1 higher than its current value; RESOLUTION_HEIGHT_h1134085259 and Screenmanager Resolution Height_h2627697771 to your resolution height; RESOLUTION_WIDTH_h525689618 and Screenmanager Resolution Width_h182942802 to your resolution width; Game is Hor+. Revisiting the video settings menu will cause the game to reset to a 16:9 resolution.
+
+## Input
+| Keyboard and mouse | State | Notes
+| Remapping | | See the glossary page for potential workarounds.
+| Mouse sensitivity | |
+| Mouse acceleration | |
+| Mouse input in menus | |
+| Keyboard and mouse prompts | |
+| Mouse Y-axis inversion | |
+| Controller | |
+| Controller support | |
+| Full controller support | |
+| Controller remapping | | See the glossary page for potential workarounds.
+| Controller sensitivity | |
+| Controller Y-axis inversion | |
+| Controller types | |
+| XInput-compatible controllers | |
+| Xbox button prompts | |
+| Impulse Trigger support | |
+| DirectInput-compatible controllers | |
+| Directinput button prompts | |
+| PlayStation controllers | | DualShock 4
+| PlayStation button prompts | |
+| Motion sensors support | |
+| Light bar support | |
+| Adaptive trigger support | |
+| DualSense haptic feedback support | |
+| Connection modes |
+| Nintendo controllers | |
+| Nintendo button prompts | |
+| Face button layout support | |
+| Motion sensors support | |
+| Connection modes |
+| Other controller(s) | |
+| Peripheral devices support | |
+| Additional button prompts | |
+| Additional information | |
+| Controller hotplugging | |
+| Input prompt override | |
+| Haptic feedback | |
+| HD haptic feedback | |
+| Simultaneous controller+KB/M | |
+
+## Audio
+
+Audio, controls and graphics settings
+| Audio feature | State | Notes
+| Separate volume controls | | Master, Music, SFX, and Dialog
+| Surround sound | | No native support. Use the Smooth Bendy mod.
+| Subtitles | |
+| Closed captions | |
+| Mute on focus lost | |
+| Royalty free audio | |
+
+## Issues fixed
+
+### Stutter / jittery camera movement
+| Install the Smooth Bendy mod
+| Download the mod from this link and extract the archive; Copy the DLL file within and paste it into your Bendy and the Ink Machine_Data\Managed folder, overwriting existing files; On Steam, this is usually found at C:\Program Files (x86)\Steam\steamapps\common\Bendy and the Ink Machine\Bendy and the Ink Machine_Data\Managed
+
+### Unable to save
+| In Windows 8 or 10, run the game in Windows 7 compatibility mode.
+
+### Localizations
+| Language | UI | Audio | Sub | Notes
+| English | | | |
+| Simplified Chinese | | | |
+| Czech | | | | Fan translation - #1
+| French | | | |
+| German | | | |
+| Italian | | | |
+| Japanese | | | |
+| Brazilian Portuguese | | | |
+| Russian | | | | Fan voice-over by «FaN&C» Family’s
+| Spanish | | | |
+
+## VR support
+| 3D modes | State | Notes
+| Nvidia 3D Vision | | See Helix Mod: Bendy and the Ink Machine (DX11).
+
+## Issues unresolved
+
+### Unable to save
+
+Users have reported being unable to save the game at certain points. Some report saves failing after Chapter 3, while others report never being able to save.
+
+The developers do know of this issue, but have no timetable for a potential fix.
+
+## Issues fixed
+
+### Unable to access options
+
+For some users, attempting to access the options menu yields a black screen, forcing them to close the game.
+| Delete HKEY_CURRENT_USER\Software\Joey Drew Studios\Bendy and the Ink Machine
+
+## Other information
+
+### API
+| Technical specs | Supported | Notes
+| Direct3D | 11 |
+| Executable | 32-bit | 64-bit | Notes
+| Windows | | | 32-bit version is available on itch.io.
+| macOS (OS X) | | |
+| Linux | | |
+
+## System requirements
+| Windows | macOS (OS X) | Linux
+| Windows
+| | Minimum | Recommended
+| Operating system (OS) | 10 | 10
+| Processor (CPU) | |
+| System memory (RAM) | 8 GB | 16 GB
+| Storage drive (HDD/SSD) | 10 GB |
+| Video card (GPU) | 4 GB of VRAM DirectX 12 compatible |
+
+The game also runs in Windows 7.
+| macOS (OS X)
+| | Minimum
+| Operating system (OS) | 10.12
+| Processor (CPU) |
+| System memory (RAM) | 16 GB
+| Storage drive (HDD/SSD) | 2 GB
+| Linux
+| | Minimum
+| Operating system (OS) |
+| Processor (CPU) |
+| System memory (RAM) | 8 GB
+| Storage drive (HDD/SSD) | 2 GB
+
+## Notes
+- ↑ Unity engine build: 2022.3.62f2
+- ↑ 2.0 2.1 Notes regarding Steam Play (Linux) data:
+- File/folder structure within this directory reflects the path(s) listed for Windows and/or Steam game data.
+- Games with Steam Cloud support may also store data in ~/.steam/steam/userdata/<user-id>/622650/.
+- Use Wine's registry editor to access any Windows registry paths.
+- The app ID (622650) may differ in some cases.
+- Treat backslashes as forward slashes.
+- See the glossary page for details on Windows data paths.
+
+## References
+- ↑ Verified by User:Hahalinuxweirdokid on 2026-11-08
+- ↑ Verified by User:Nico 0 on 2021-01-03
+
+Tested at 165 FPS
+- ↑ Mods - High FPS and FoV - last accessed on 2024-07-05
+- ↑ Verified by User:Guidocaffarena on 2026-05-21
+
+Tested in Windows 10
+- ↑ Buyer beware - Support Team confirmed glitch - No saving progress past Chapter 3 :: Bendy and the Ink Machine General Discussions - last accessed on 2019-07-05
+- ↑ Verified by User:Guidocaffarena on 2026-09-24
+
+Tested in Windows 7 Ultimate
+
+Categories:
+- Windows
+- OS X
+- Linux
+- One-time game purchase
+- No microtransactions
+- Singleplayer
+- Real-time
+- First-person
+- Direct control
+- Action
+- Adventure
+- Puzzle
+- Cartoon
+- Horror
+- Games

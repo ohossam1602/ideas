@@ -1,0 +1,60 @@
+ADDRESS: https://steamcharts.com/app/2663530
+READ ON: 2026-12-25
+
+# POOLS - Steam Charts
+
+STEAMCHARTS An ongoing analysis of Steam's concurrent players.
+
+# POOLS
+
+Store | Hub
+
+25
+playing
+
+25
+24-hour peak
+
+350
+all-time peak
+
+Compare with others...
+| Month | Avg. Players | Gain | % Gain | Peak Players
+| Last 30 Days | 17.31 | +1.1 | +6.88% | 41
+| November 2026 | 16.20 | -3.93 | -19.52% | 52
+| October 2026 | 20.13 | 2.11 | +11.73% | 45
+| September 2026 | 18.02 | -6.48 | -26.45% | 37
+| August 2026 | 24.50 | -1.75 | -6.66% | 49
+| July 2026 | 26.24 | -8.64 | -24.76% | 64
+| June 2026 | 34.88 | 12.54 | +56.13% | 69
+| May 2026 | 22.34 | -0.95 | -4.07% | 57
+| April 2026 | 23.29 | -14.57 | -38.48% | 46
+| March 2026 | 37.86 | 18.00 | +90.68% | 136
+| February 2026 | 19.85 | -6.71 | -25.27% | 40
+| January 2026 | 26.57 | -2.28 | -7.90% | 53
+| December 2025 | 28.85 | 6.36 | +28.30% | 62
+| November 2025 | 22.48 | 3.18 | +16.47% | 56
+| October 2025 | 19.30 | 2.91 | +17.74% | 47
+| September 2025 | 16.40 | -2.74 | -14.31% | 34
+| August 2025 | 19.14 | -7.98 | -29.42% | 39
+| July 2025 | 27.11 | -3.49 | -11.40% | 52
+| June 2025 | 30.60 | 1.32 | +4.52% | 68
+| May 2025 | 29.28 | -7.70 | -20.83% | 65
+| April 2025 | 36.98 | 15.09 | +68.95% | 161
+| March 2025 | 21.89 | -0.67 | -2.99% | 42
+| February 2025 | 22.56 | -3.44 | -13.24% | 39
+| January 2025 | 26.00 | -0.45 | -1.69% | 58
+| December 2024 | 26.45 | 2.44 | +10.17% | 51
+| November 2024 | 24.01 | 4.63 | +23.91% | 53
+| October 2024 | 19.38 | -7.23 | -27.18% | 43
+| September 2024 | 26.61 | 5.24 | +24.52% | 110
+| August 2024 | 21.37 | -18.92 | -46.96% | 45
+| July 2024 | 40.29 | 0.61 | +1.54% | 82
+| June 2024 | 39.68 | -61.17 | -60.66% | 92
+| May 2024 | 100.85 | - | - | 328
+
+Tweets by steamcharts
+
+About | Privacy | Consent
+
+All data is powered by Steam. Not affiliated with Valve in any way. All trademarks are property of their respective owners in the US and other countries. Our goal is to provide unique insight into gaming trends. © steamcharts.com

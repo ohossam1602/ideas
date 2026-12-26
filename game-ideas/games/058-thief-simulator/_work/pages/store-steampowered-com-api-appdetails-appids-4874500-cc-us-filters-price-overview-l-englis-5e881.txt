@@ -1,0 +1,18 @@
+ADDRESS: https://store.steampowered.com/api/appdetails?appids=4874500&cc=us&filters=price_overview&l=english
+READ ON: 2026-12-25
+
+{
+ "4874500": {
+  "success": true,
+  "data": {
+   "price_overview": {
+    "currency": "USD",
+    "initial": 699,
+    "final": 629,
+    "discount_percent": 10,
+    "initial_formatted": "$6.99",
+    "final_formatted": "$6.29"
+   }
+  }
+ }
+}

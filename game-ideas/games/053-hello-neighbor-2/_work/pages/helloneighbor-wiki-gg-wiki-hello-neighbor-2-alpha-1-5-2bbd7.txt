@@ -1,0 +1,190 @@
+ADDRESS: https://helloneighbor.wiki.gg/wiki/Hello_Neighbor_2_Alpha_1.5
+READ ON: 2026-12-25
+
+# Hello Neighbor 2 Alpha 1.5 - Hello Neighbor Wiki
+
+From Hello Neighbor Wiki
+
+Jump to navigation Jump to search
+| | You've found the Lost and Found bin! The content on this page is cut or otherwise unused from it's intended product/media DO NOT TREAT IT AS CANON!
+
+## Hello Neighbor 2 Alpha 1.5
+
+## Version Facts
+
+### Release Date
+
+October 26, 2020
+
+### Engine
+
+Unreal Engine 4.25
+
+### Build Number
+
+6
+
+Release Chronology
+| Previous | Next
+| | Hello Neighbor 2 2020 Gameplay Prototype
+
+Hello Neighbor 2 Alpha 1.5 is the 5th developmental version of Hello Neighbor 2. It is an improved version of the first alpha version.
+
+## Contents
+- 1 Plot
+- 2 Ending
+- 3 Patch Notes
+- 3.1 Version 1.1.1.3
+- 3.2 Version 1.1.1.4
+- 3.3 Version 1.1.1.5
+- 3.4 Version 1.1.1.7
+- 4 Walkthrough
+- 5 Trivia
+- 6 Gallery
+- 6.1 Logo
+- 6.2 Screenshots
+
+## Plot
+
+Quentin is in his van, parked not far from what was once the house of Theodore Peterson. He takes a glimpse of a missing poster, with the missing person being Theodore. Quentin sets the poster aside and goes to drink some tea, when he hears a loud shatter from the house. He looks over and grabs his camera display to see what happened. Looking at the feed, Quentin sees the Guest throwing trash into a fire, and eventually the camera as well. Looking back up, Quentin then sees three children dressed for Halloween walk up to the front door of the house. The Guest crawls on top of the roof, and as it goes to grab the kids, a missing poster flies into Quentin's face with each of three kids on it. He brushes it away and sees the Guest with a large trash bag that he takes up into the attic.
+
+## Ending
+
+After solving some puzzles and retrieving the key to the attic door, Quentin opens it and goes inside. In the attic are two fake versions of the Pumpkin Kid and Alien Kid placed around a small sack, and a heavy red metal door which is locked. Behind the door is the Guest Kid. The more candy Quentin puts in the sack, the closer the Guest Kid comes to the door. At some point, the lights start to flicker. The Guest Kid bends over and Theodore runs into the door, first trying the handle then violently banging on the door for help. The feed cuts out and a different cutscene begins. Quentin is now in his office at the Wayron Croobs Rimmor, having watched all the events on his computer. He hears a knock on the door and grabs a little pumpkin basket. Quentin walks over to the door, but stops when the knocking becomes aggressive banging. The Alpha ends with a black screen that says "How is your weather?".
+
+## Patch Notes
+
+### Version 1.1.1.3
+- Changed menu.
+- Changed Guest AI.
+- The map has been slightly changed, some objects have been moved, houses have been changed and added, etc.
+- Neighbor's house has been changed:
+
+The second floor has been almost completely remodeled.
+- Conveyors have been added to the furnace and more - now the furnace ignition is automated.
+- Instead of a bathroom there is now a workshop.
+- And other things.
+- You can now climb the rope by holding Shift.
+- Added Halloween attributes - almost all houses have pumpkins and garlands.
+
+The grappling hook has returned and can now be obtained by adding Hello Neighbor 2 to your wishlist.
+- The ending has been changed.
+- New items have been added - candies, which can be found in secondary houses, and they are also required for completion.
+- New characters have been added - missing children.
+
+### Version 1.1.1.4
+- The roof of the house in the backyard has received updated geometry for easier jumps.
+- Updated decorations inside the house and in the open world.
+- The landline telephone has been moved to a room with a code lock.
+- The crowbar puzzle has been changed.
+
+Optimized lighting and other optimizations.
+- Now the Guest packs the generator if it is in his way or just sees it in his home.
+- The sound is balanced.
+- The guest can no longer notice the player through the main door.
+- Improved one of the puzzles for getting candy using the generator.
+- Candies are now more visible in the basket.
+- The cable now coils correctly when connected to the generator.
+- Now, if a CCTV camera is installed in front of a door, it will be knocked down when it is opened. Previously, it would simply block the door.
+- Fixed a bug where the Guest would freeze after the key was removed from the oven.
+- Fixed a bug where the Guest would open a coded door.
+- Improved Guest behavior in neutral territory.
+- The guest no longer attacks the player while he is in the van.
+- Fixed incorrect Guest indication on the video surveillance display.
+- Fixed incorrect display of candies when thrown into the basket.
+
+### Version 1.1.1.5
+- Added statistics on the time spent on completion.
+- Improved optimization.
+- Added some animations for the Guest.
+- Expanded graphics settings.
+- Fixed bugs related to NPCs getting stuck in houses.
+- Fixed Guest's reaction to the teapot.
+- Fixed a bug where candy in hand would be considered placed in the basket.
+
+### Version 1.1.1.7
+- The crowbar puzzle has been changed.
+- Fixed texture inside the tree house.
+- Imbir now sports horns and a Rudolph-like nose in anticipation of the New Year.
+
+## Walkthrough
+
+The player appears near his van. You can take a camera, a display and a grappling hook from it. To get to the attic, you need to get a crowbar and a key to it, and you will also need candies to get through.
+
+First, you should get the fire extinguisher. It is in the room with the conveyor switch. There are several ways to get there:
+- There is a window leading into the room. You can throw an object through it into the switch, then the conveyor will lead into this room.
+- Shoot a grappling hook through the conveyor hole. If you try to pull yourself in, the player will be pulled into this room.
+
+The key to the attic is in the stove. The stove is guarded by the Guest , and the firebox is automated: garbage enters through the pipe, which goes on a conveyor into the stove. There are two ways to put it out:
+- Switch the lever responsible for the direction of the conveyor (how to get there is written above), then the garbage will stop flowing into the furnace and eventually the furnace will go out. However, as soon as the Guest notices this, he will switch the lever, so it is better to put out the fire with a fire extinguisher after switching.
+- Just put it out with a fire extinguisher. Despite the incoming garbage, even this way the fire extinguisher will be able to put out the stove.
+
+After picking up the key, the Guest will always sit on the chair in front of the house, and not near the stove.
+
+There is no official way to get the claw puller, but it is still possible to get it. You need to either throw an object through the grate on the second floor at the claw puller so that it falls, or you need to direct the flow of foam from the fire extinguisher at the claw puller so that it falls too. Now you need to connect the generator to the switch near the grate with a cable and turn it on. The conveyor will start working, and the grate blocking the path of the object along the conveyor will open. The claw puller will pass along the conveyor and you can pick it up.
+
+There are only five candies, and they are located in secondary houses.
+- One is in the refrigerator, in the big pink house near the burnt house.
+- One is in a locker on the second floor of the green house near the gas station.
+- One is on the second floor of a green boarded-up house near the lake . To get it, you need to tear off the boards from the ceiling, and the candy will fall with the trash.
+- One is on the second floor in a pink house near a fenced area. To get to the second floor, you need to climb using a fire extinguisher or a hook.
+- One is in the refrigerator, in the locked room in the red house near the water tower. To open the locked room, you need to put the generator on the second floor and lower the connected cable into the hole. Then, on the first floor, connect it to the outlet and turn on the generator.
+
+To tear off the boards, open the lock and finally get to the attic, you need to climb onto the roof and tie a rope and, hanging down, tear off the boards and open the lock. In the attic, you need to put candies in the bag and the ending will begin.
+
+## Trivia
+- The three kids, Pumpkin Kid, Alien Kid and Guest Kid only ever appeared living in this version.
+- This was the last Hello Neighbor 2 version to feature the decrepit house, and the Guest as the main antagonist.
+- In the main menu, in the house window, the Guest is visible .
+- If you set the shadows to minimum, the tablet with the inscription Alpha 1.5 in the menu will stop moving.
+- The game folder is called "Hello Neighbor 2 Alpha 1", while Alpha 1 is called "Hello Neighbor 2 Alpha 1 ORIGINAL".
+- For some reason the game uses the Hello Guest Alpha 1 icon.
+- The only publicly available Alpha 1.5 in the entire history of the franchise.
+- It contains remnants of Hello Guest and Rumble on The Mill in its files, as it was created based on them.
+
+## Gallery
+
+### Logo
+
+### Screenshots
+
+View or edit this template
+
+Builds of Hello Neighbor 2
+
+Hello Guest
+
+Hello Guest Prototype • Hello Guest Early Alpha 1 • Hello Guest Alpha 1
+
+Alpha
+
+Hello Neighbor 2 Alpha 1 • Hello Neighbor 2 Alpha 1.5 • Hello Neighbor 2 Alpha 2
+
+Beta
+
+Hello Neighbor 2 Beta
+
+Demo
+
+Hello Neighbor 2 Demo
+
+Release
+
+Standard Edition • Deluxe Edition
+
+Other / Misc
+
+Rumble on the Mill • Hello Neighbor 2 2020 Gameplay Prototype
+
+Retrieved from "https://helloneighbor.wiki.gg/wiki/Hello_Neighbor_2_Alpha_1.5?oldid=56836"
+
+Categories:
+- Stub
+- Hello Neighbor 2
+- Builds
+- Games
+- Gameplay
+- Versions
+
+Hidden category:
+- Pages with navboxes

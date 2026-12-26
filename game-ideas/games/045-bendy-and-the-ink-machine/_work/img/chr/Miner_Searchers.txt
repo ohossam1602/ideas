@@ -1,0 +1,12 @@
+     ?  og:image  ->  https://bendy.wiki.gg/images/thumb/BATIM_Miner_Searcher_Render_%28%40Kal-el%29.png/1200px-BATIM_Miner_Searcher_Render_%28%40Kal-el%29.png?1a389b
+     ?  -  ->  https://commons.wiki.gg/images/Network_indiedeals_logo.png?f0e20f
+    28  Canon-header.png  ->  https://bendy.wiki.gg/images/thumb/Canon-header.png/28px-Canon-header.png?d248ab
+     2  Canon-header.png  ->  https://bendy.wiki.gg/images/thumb/Canon-header.png/56px-Canon-header.png?d248ab
+     ?  linked picture  ->  https://bendy.wiki.gg/wiki/File:BATIM_Miner_Searcher_Render_(@Kal-el).png
+   270  BATIM Miner Searcher Render (@Kal-el).png  ->  https://bendy.wiki.gg/images/thumb/BATIM_Miner_Searcher_Render_%28%40Kal-el%29.png/299px-BATIM_Miner_Searcher_Render_%28%40Kal-el%29.png?1a389b
+     2  BATIM Miner Searcher Render (@Kal-el).png  ->  https://bendy.wiki.gg/images/thumb/BATIM_Miner_Searcher_Render_%28%40Kal-el%29.png/600px-BATIM_Miner_Searcher_Render_%28%40Kal-el%29.png?1a389b
+    55  NoticeTemplate-icon.png  ->  https://bendy.wiki.gg/images/thumb/NoticeTemplate-icon.png/55px-NoticeTemplate-icon.png?b41f17
+     2  NoticeTemplate-icon.png  ->  https://bendy.wiki.gg/images/thumb/NoticeTemplate-icon.png/110px-NoticeTemplate-icon.png?b41f17
+    20  BATIM Icon.png  ->  https://bendy.wiki.gg/images/thumb/BATIM_Icon.png/20px-BATIM_Icon.png?73fd8e
+     1  BATIM Icon.png  ->  https://bendy.wiki.gg/images/BATIM_Icon.png?73fd8e
+[11 pictures; fetch good ones with: gm add NNN https://bendy.wiki.gg/wiki/Miner_Searchers ADDRESS ...]

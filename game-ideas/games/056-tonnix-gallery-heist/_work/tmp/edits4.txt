@@ -1,0 +1,20 @@
+@@12-sources.md
+<<<
+| Very sure | Steam pages, user agreement, update notes, official pictures | rules, dates, prices, keys, looks |
+===
+| Very sure | Steam pages, user agreement, update notes, official pictures | rules, dates, prices, keys, looks |
+| Sure for what they show | eight players' screenshots of the game's own screens (builds of different dates) | launch tutorial, painting screen, examine pose, end screen |
+>>>
+<<<
+| https://store.steampowered.com/curators/curatorsreviewing/?appid=5644030 and https://store.steampowered.com/curator/46777654 | nothing usable |
+===
+| https://store.steampowered.com/curators/curatorsreviewing/?appid=5644030 and https://store.steampowered.com/curator/46777654 | nothing usable |
+| https://steamcommunity.com/sharedfiles/filedetails/?id= with 3857822954, 3857714612, 3858360133, 3860037556, 3859086382, 3858446637 | players' screenshots kept as pictures 051 to 056 |
+| the same address with 3857398217, 3858450862 | two more screenshots of the launch tutorial (same digits 5, 1, 5), not kept |
+| https://store.steampowered.com/api/appdetails?appids=4704690,4285690,2355860,5644030&filters=price_overview&cc=us | US prices of three similar games and of this one |
+>>>
+<<<
+| 16 and 8 bugs | 09-6 | N9 N15 N19 N34 N37 N39 N50 N60 N70 N75 N79 N83 N85 N86 N87 N90; P16 P18 P22 P26 P37 P49 P53 P77 |
+===
+| 15 and 8 bugs | 09-6 | N15 N19 N34 N37 N39 N50 N60 N70 N75 N79 N83 N85 N86 N87 N90; P16 P18 P22 P26 P37 P49 P53 P77 |
+>>>

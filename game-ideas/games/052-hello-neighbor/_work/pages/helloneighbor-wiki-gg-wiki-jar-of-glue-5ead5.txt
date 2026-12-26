@@ -1,0 +1,146 @@
+ADDRESS: https://helloneighbor.wiki.gg/wiki/Jar_of_Glue
+READ ON: 2026-12-25
+
+# Jar of Glue - Hello Neighbor Wiki
+
+From Hello Neighbor Wiki
+
+Jump to navigation Jump to search
+
+## Jar of Glue
+- RBO
+- Nicky's Diaries
+- Current
+- Previous
+- Early
+
+## Description
+
+### Object type
+
+Side
+
+### Is it possible to move?
+
+Yes
+
+### Function
+
+To slow down Nicky Roth or Mr. Peterson (HN)
+Slow down Intruder or Protector (RBO)
+
+### Was first added
+
+Alpha 2
+
+### Has this object been removed?
+
+No
+
+## Usage
+
+### Is it able to break windows?
+
+Yes
+
+### Is it able to disarm beartraps?
+
+Yes
+
+### Is it possible to break this object?
+
+Yes
+
+### Is it attracted by a magnet?
+
+No
+
+## The icon in the inventory
+- RBO
+- Current
+- Previous
+
+Jars of Glue are side objects that are mostly utilized by Mr. Peterson in Hello Neighbor.
+
+## Contents
+- 1 Description
+- 2 Usage
+- 3 Location
+- 3.1 Alpha 2
+- 3.2 Alpha 3 and onwards
+- 3.3 Nicky's Diaries
+- 3.4 Raven Brooks Online
+- 4 Trivia
+- 5 Gallery
+
+## Description
+
+It looks like a large glass jar containing glue, with the inscription "Lgoo" ('Glue' in Wayron Croobian) on a red label and with an orange lid. Before Alpha 3 the label said 'Glue' A jar of glue first appeared in the Neighbor_3 Test House in Alpha 2 as a non-functional object. In Alpha 3, the appearance changed and the item became usable.
+
+In Secret Neighbor, a jar of glue can be placed on a door as a trap, and when the door opens, the jar will fall.
+
+In Hello Neighbor: Nicky's Diaries, the neighbor can't throw a can of glue at the player, but the player can buy it at the store in Nicky's house or in the yard of his house. The can itself has become plastic, and the inscription is now "ULGE". The Neighbor now has an animation of pulling his feet out of the glue. Now, when glue hits the Neighbor, the Neighbor gets white spots on his gloves. Also, you can now throw glue on the stairs, which will also slow down the Neighbor.
+
+In RBO Prototype, the glue has a similar function as in Hello Neighbor. If the jar is thrown away, it will break and a puddle of glue will spill out. If the puddle is stepped on, the player will create traces of glue. The item itself looks like a glass jar with white glue. The jar has the inscription "GLUE". The jar is closed with a blue lid with the same inscription "GLUE". It can be summoned with the command "Summon BP_GlueJar_C"
+
+## Usage
+
+For the most part, Mr. Peterson, when pursuing Nicky Roth, will throw jars of glue at him to slow him down so he can catch up to him easier. However, Nicky can also throw jars of glue in Mr. Peterson's path to slow him down.
+
+## Location
+
+### Alpha 2
+
+Located in the Neighbor_3 Test House in the kitchen.
+
+### Alpha 3 and onwards
+
+Located in the closet room on the shelves in large quantities. One jar can be found among the things of Nicky Roth. Also, Mr. Peterson attacks Nicky with jars of glue throughout the game.
+
+### Nicky's Diaries
+
+Can be purchased in the store in the main menu, in Nicky's room or in the yard of his house.
+
+### Raven Brooks Online
+
+Scattered throughout the Protector's House. Can also be obtained from the item dispenser or purchased from the shop before starting the game.
+
+## Trivia
+- In the Hello Neighbor 2 files , you can find a "glue can", which is a model of a paint can with a different texture and the inscription "Glue". It cannot be picked up and can be summoned with the command "Summon BP_Glue_C". It is unknown what its original purpose was.
+- Alpha 2 also had a jar of glue, but it had a completely different model and texture, it cannot be used or even picked up. It is in the Neighbor_3 Test House in the kitchen on the floor. Perhaps it was planned for use in Alpha 2.
+- Many individuals mistakenly call it sour cream, mayonnaise or milk.
+- There is a bug in which a puddle of glue floats in the air.
+- Sometimes a jar of glue can get stuck in the walls and break after a while.
+- Sometimes a jar of glue floats in the air, but it is noticeable that it slowly falls. Then it can be picked up if it was thrown by Mr. Peterson.
+- Nicky Roth can break a jar of glue with his body or an object.
+- Sometimes when Mr. Peterson throws a jar of glue, it may not break upon contact with the ground.
+- The lid of the jar is a separate model.
+
+## Gallery
+
+Glue puddle.
+
+A jar of glue in the hands of Nicky Roth.
+
+Glue Puddle (RBO Protoype)
+
+Glue Mark (RBO Prototype)
+
+Retrieved from "https://helloneighbor.wiki.gg/wiki/Jar_of_Glue?oldid=50353"
+
+Categories:
+- Objects
+- Hello Neighbor
+- Secret Neighbor
+- Alpha 2
+- Alpha 3
+- Alpha 4
+- Beta 1
+- Beta 2
+- Beta 3
+- Act 1
+- Act 3
+- Raven Brooks Online
+- DevGam
+- Items
+- Item

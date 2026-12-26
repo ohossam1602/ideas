@@ -1,0 +1,74 @@
+ADDRESS: https://tontics.org/guides/voice-chat/
+READ ON: 2026-12-25
+
+# Tontics: Gallery Heist Proximity Voice Chat & Fixes
+
+# Tontics: Gallery Heist proximity voice chat and fixes
+
+Checked 2026-12-17 · sources at the bottom of the page
+
+Voice in Tontics is proximity chat: anyone near you can hear you, including the other team. Guards also share a private radio that works across the map. If your friends cannot hear you, first check whether they are simply too far away — then run the microphone checklist below.
+
+The busy atrium: thieves and guards mingle within earshot of each other. Screenshot from the Steam store page.
+
+## Who hears whom
+
+Voice behaviour from the Steam description and features list.
+| Channel | Who can hear it | Use it for | Status
+| Proximity voice | Every player close to you, on either team | Whispered plans, bluffing a guard | 2 sources
+| Guard radio | Security only, anywhere in the gallery | Calling out suspects and empty frames | 2 sources
+| Ghost voice | Your own team | Spotting for teammates after you drop out | 2 sources
+
+## Using voice as a weapon
+- Thieves: plan in quiet corners, then go silent around guards. A whisper next to a guard is a confession.
+- Bluffing: Steam's pitch is literally "whisper plans, bluff a guard, or catch a loud thief". Talking like a confused visitor can work on a nervous guard.
+- Guards: listen. If a "visitor" near you speaks, that is a player, and probably a thief.
+- Everyone: a microphone is listed as recommended in the system requirements because so much of the game runs on talk.
+
+## Microphone not working: checklist
+- Look for a red MICROPHONE OFF warning in the bottom-left HUD; if it is there, open the game's audio settings and enable the mic (wiki).
+- Windows 11: Settings → System → Sound → Input. Set your headset as both Default Device and Default Communication Device.
+- Disable mics you do not use (webcam, monitor, virtual devices) so the game cannot pick the wrong one.
+- Settings → Privacy & security → Microphone: allow desktop apps to use the mic. In the Sound Control Panel, turn off Exclusive Mode.
+- Steam → Friends & Chat → gear icon → Voice: pick the exact mic and run the mic test.
+- Bluetooth headset: switch to the stereo profile, or disable "Hands-Free AG Audio", so the headset does not mute game audio when the mic opens.
+- Change audio devices with the game closed, then relaunch so it binds the right mic.
+
+## Not a bug: range and the radio
+
+Proximity voice fades with distance by design. A teammate across the map will not hear you unless you are both guards on the radio. Steam's store page also notes that the game has unmoderated online voice chat, so younger players and parents should know that strangers in public lobbies can talk to them; Steam's own voice settings let you mute.
+
+A thief walks past the reception desk while a guard approaches from across the room. Screenshot from the Steam store page.
+
+## Questions people ask
+
+Can the enemy team hear me?
+
+Yes, if they are close. Proximity voice reaches everyone nearby, whichever team they are on.
+
+Do guards have a private channel?
+
+Yes, guards share a private radio that works across the gallery.
+
+Why can my friend not hear me across the map?
+
+Proximity voice fades with distance. Only Security has the map-wide radio.
+
+Is voice chat moderated?
+
+No. The Steam page notes unmoderated online voice chat with other players.
+
+## Sources
+
+I split this page into "how the game behaves", which I take from the Steam description, and a fix checklist, which I adapted from the fan wiki and ordinary Windows and Steam settings. On 17 Dec 2026 Steam had no developer troubleshooting post about voice, so I am clear that the checklist is generic PC housekeeping, not a patch note.
+
+Limitation: the fix steps are general Windows and Steam settings collected by a fan wiki, with no developer fix published yet.
+- Steam store page, Tontics: Gallery Heist — proximity voice, guard radio, bluffing pitch, unmoderated voice notice (checked 2026-12-18)
+- Steam store data for app 5644030 (US region) — microphone recommendation, Custom Volume Controls feature (checked 2026-12-18)
+- Steam Discussions for the game — no voice troubleshooting post on 17 Dec 2026 (checked 2026-12-18)
+- YouTube Short: Why is he a ghost? — ghost visible to own team (checked 2026-12-17)
+- tonticsgalleryheist.wiki (independent fan wiki) — MICROPHONE OFF warning and fix checklist (wiki only) (checked 2026-12-18)
+
+## Keep reading
+
+Controls & settings Keys, HUD and audio settings. Multiplayer Lobbies and playing with strangers. Thief guide When to stay quiet.

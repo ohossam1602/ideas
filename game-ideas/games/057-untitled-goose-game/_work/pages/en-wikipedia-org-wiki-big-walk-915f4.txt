@@ -1,0 +1,229 @@
+ADDRESS: https://en.wikipedia.org/wiki/Big_Walk
+READ ON: 2026-12-25
+
+# Big Walk - Wikipedia
+
+From Wikipedia, the free encyclopedia
+
+2026 video game
+
+2026 video game
+| Big Walk
+
+| Developer | House House
+| Publisher | Panic
+| Designers | Stuart Gillespie-Cook; Nico Disseldorp; Michael McMaster; Jacob Strasser
+| Composers | Sam Gill; Luke Neher
+| Engine | Unity
+| Platforms | macOS; Nintendo Switch 2; PlayStation 5; Windows
+| Release | 4 August 2026
+| Genre | Adventure
+| Mode | Multiplayer
+
+Big Walk is a 2026 cooperative adventure video game developed by Australian studio House House and published by Panic. It is an exploration-focused game in which players trek through an open-world bushland area and solve puzzles, communicating in many different ways.
+
+Following the release of Untitled Goose Game in 2019, developers at House House felt a need for a virtual space during the COVID-19 pandemic lockdowns, creating a prototype of the game in response. The game's full development took six years. Big Walk features a proximity chat system and items which allow players, who appear as colourful segmented humanoid avatars, to communicate. The game's map, plant models and sound design are directly based upon the landscape, flora and fauna of Wilsons Promontory, a national park in Australia. It was released for macOS, Windows, PlayStation 5, and Nintendo Switch 2 on 4 August 2026.
+
+Big Walk received critical acclaim, with praise for its environment, puzzles, creativity, and social interaction. Several critics have discussed the game in relation to the "friendslop" genre, with many differentiating it from the genre on the basis of its tone and design. Big Walk was nominated several times at the Golden Joystick Awards, and won the categories of Games for Impact and Best Multiplayer Game at The Game Awards 2026.
+
+## Gameplay
+
+Big Walk is a multiplayer cooperative adventure video game in which a group of players walk through an open-world environment. Players form a group of two to twelve in an online lobby, with content adjusting with the size of the group. The lobby host maintains save data, allowing other participants to join or leave.
+
+Each player is represented by a humanoid avatar with a segmented head with eyes that glow in the dark, as well as a torso and legs. The game's tutorial area, which takes the form of a playground, contains various objects and a number of signs which teaches players how to jump, crouch, pick up objects such as cowbells, and use them. Players can learn the controls in any order, and are able to leave into the full game at any time.
+
+Big Walk has a proximity chat system. The volume of players' voices changes depending on their location, becoming inaudible when a short distance away. This distance is shorter than many other co-operative games of the same type, meaning that players can become easily separated from one another. A day-night cycle and darkness at night requires players to use torches and other light sources to see each other. When players are too far to speak to each other, they can communicate through using hand signals, making noise, leaving messages on whiteboards, and using flashlights, laser pointers, megaphones, walkie-talkies, static broadcast stations, and flare guns.
+
+Completion of puzzles requires players to use different methods of communication.
+
+The objective of Big Walk is to complete puzzles, most involving teamwork. As a result of many of the puzzles limiting usual forms of communication such as speech, players must use novel methods to communicate with one another, including miming, singing or transmitting codes. Sound is a recurring theme in several puzzles. Upon completing a puzzle, players are rewarded with a purposely unnamed bulbous object with a shape similar to a butternut squash, which can either be red or purple for easier and harder puzzles respectively. These objects are variably referred to by players as "gourds", "peanuts", "beans", "babies", "heads", "nipples", and "Kongs", the latter in reference to a brand of dog toy. Completion of a number of puzzles unlocks features that allow players to further navigate the environment, including a map room to plot travel, a train, and a ski lift that traverses half of the world. A large amount of the game's soundtrack can only be found at various radio stations which players can find across the game world; in these places, there are collections of speakers that create spatial audio experiences. Players can also take radios with them to play the music while moving. Accessibility features include an ability to use text chat and to fully skip puzzles if it is not possible to complete them.
+
+The game has two different endings. The first, nicknamed the Big Goodbye, is gated off by a large wall. Players must complete puzzles to unlock a black key inside a black tower, and using this key proceed past the wall to a giant black sphere, completing further puzzles there. The second ending requires 100% completion of all puzzles to obtain a white key. This unlocks a hidden theatre where the second ending takes place.
+
+## Development and release
+
+Big Walk was developed by Melbourne-based independent studio House House, creators of Untitled Goose Game. Untitled Goose Game had given the studio enough funds to remain afloat through the COVID-19 pandemic lockdowns and afterward. During this time, the developers and their friends used online video games to reduce their isolation from each other. Playing games such as Overwatch, they found inspiration from the waiting lobbies before each match. They wanted an alternative to their large Zoom meetings which would allow for side conversations, and as a solution envisioned a virtual space with proximity chat. They played the survival games Raft and Valheim, though later switched to the platform Roblox on which they played and gained inspiration from Scuba Diving at Quill Lake, the open-world train game Somewhere, Wales, and Theme Park Tycoon 2, developer Michael McMaster having designed a colourful "shape zone" in the latter.
+
+Starting during the COVID-19 pandemic, a prototype for the game was created within one week. Early on, players could be one of two characters, though only one of these remains as the present player character model. The developers initially believed that what they were creating would be a non-commercial project. The full development of Big Walk took six years. House House co-founder Nico Disseldorp said that the development time was initially estimated to only be up to three years, and that "if someone had appeared and told us it'd take six years, we would've pulled the plug". Kalonica Quigley aided with play-testing, later becoming the studio's fifth member and working to design the game landscape alongside developer Jake Strasser. Owing to the COVID-19 lockdowns, team meetings were held in-game.
+
+Big Walk's world is based on Wilsons Promontory.
+
+During development, a small map was initially created using a photo scan of one of the Faroe Islands, though the developers have stated that they wanted something "more local". As such, the completed game's environment is an approximately 1:20 loose scale model of the Wilsons Promontory in south-east Victoria, Australia. Strasser has noted that the promontory had the "isolated video game level feeling that we needed". The team spent time on the promontory and stayed in a cabin at Tidal River, brainstorming, going on walks in the area, and taking reference photos. Strasser's partner proposed to him while on the trip. They used a lidar scan to create a 3D map of the promontory, and based on the research gathered, Quigley created and placed into the game's world 80 to 100 3D models of plants native to the promontory, according to Victoria's ecological vegetation class.
+
+The first puzzle created for the game, according to developer Stuart Gillespie-Cook, was later removed as developers deemed it "un-fun". It involved one player opening doors for another in a tunnel. The large wall which gates off the end of the game was initially created as a way to block off puzzles which had not yet been fully developed, and was added permanently as developers liked the sense of mystery it added.
+
+Sound design was helmed by Vancouver studio A Shell in the Pit. Em Halberstadt spent multiple days recording sounds in Wilsons Promontory such as kookaburras and quartz sand, the latter being recorded by Halberstadt punching the sand on Squeaky Beach with her fists. Halberstadt stated that all of the character sounds were made with a Kong dog toy, whereas the sounds for the bulbous objects were made with a butternut squash. After being recommended to the developers by Halberstadt, Nicholas Zhang joined to work on the technical side of the sound design, implementing features such as an echo when a player shouts from a cliff or when they enter a tunnel. The soundtrack was created in collaboration with artists Sam Gill and Luke Neher under the name AKSFX, the pair having previously created a track in the nightclub expansion for Grand Theft Auto V. The music is diegetic to the world, changing in accordance with the game's day-night cycle.
+
+Big Walk was announced during the Game Awards in December 2023, accompanied by an announcement trailer. An official gameplay trailer was released on 7 June 2025, coinciding with the Steam Day of the Devs showcase. It was released on macOS, Windows, PlayStation 5, and Nintendo Switch 2 on 4 August 2026. Cross-platform play is supported. House House decided not to release Big Walk on Xbox Series X and Series S in accordance with the Palestinian-led campaign group Boycott, Divestment, and Sanctions, which calls to boycott Microsoft and lists Xbox and Microsoft Games as "priority" targets.
+
+Following release, there was criticism that the volume control features made players' voices much quieter than intended "even when very close by". On 8 August, the studio stated they had fixed the issue, which they said was due to individual players' quiet microphone setups, though did not change the in-game distance at which players' voices could no longer be heard. Gillespie-Cook stated in August 2026 that there are "no content plans" for expansions or downloadable content. A mod which turns the game into a virtual reality experience, by indie developer CircuitLord, is available. Development on this mod began as soon as two days after the game's release.
+
+## Reception
+
+Reception
+
+Aggregate scores
+| Aggregator | Score
+| Metacritic | (NS2) 78/100 (PC) 91/100 (PS5) 91/100
+| OpenCritic | 96% recommend
+
+Review scores
+| Publication | Score
+| Eurogamer | 5/5
+| Game Informer | 9/10
+| GameSpot | 9/10
+| Nintendo Life | 8/10
+| PC Gamer (UK) | 90%
+| PCGamesN | 10/10
+| The Guardian | 4/5
+
+Following its announcement, several publications identified Big Walk as one of the best games of the Day of the Devs showcase. Matt Wales of Eurogamer praised the concept as "wonderfully distinctive". Adam Newell of Destructoid stated in 2025 that the puzzles seemed "wonderful" and "feels like a game where no two play sessions are the same".
+
+Big Walk received "universal acclaim" reviews for the Windows and PlayStation 5 reviews while the Nintendo Switch 2 version received "generally favorable", according to review aggregator website Metacritic. Fellow review aggregator OpenCritic assessed that the game was recommended by 96% of critics.
+
+Critics praised the co-operative gameplay design. Nintendo Life described it as the "purest and most rewarding" co-operative game ever played, commending its puzzle design as clever and its "strict reliance on communication", though noted low frame rates and reduced visual quality when playing on the Nintendo Switch 2.
+
+Several reviewers favourably discussed Big Walk's similarities and differences to "friendslop", described as a genre of multiplayer indie games that centre social interactions and proximity chat as part of their gameplay. Although some wrote its co-operative gameplay and proximity chat bore a resemblance to the genre, critics also expressed that it was uniquely differentiated from other co-operative titles in its tone and design. The New York Times and developer Strasser suggested that the sharp increase in the popularity of these games over the course of Big Walk's development primed audiences for the game. Before the game's release, Rock Paper Shotgun included Big Walk in a proposed "hangout game" genre alongside Webfishing. The Wand Report compared Big Walk favourably to other indie games, such as Peak and A Short Hike. PC Gamer noted that the game was part of a rise in video games experimenting with the friction of basic movement, such as Cairn, Baby Steps, and Death Stranding.
+
+The environment design was also praised, with several reviews describing the open world as realistic. Eurogamer stated its "organic elements" did not feel over-designed and helped encourage players to appreciate the natural beauty of its setting.
+
+When Big Walk was being considered by jurors for the Independent Games Festival (IGF), House House disclosed their usage of large language models (LLMs), a form of generative AI, primarily for debugging third-party code during the final stretch of development for the game. This usage was not disclosed until then as Steam did not require disclosure of AI usage through code or chatbots upon a game's release. Because nineteen IGF jurors had stated that they would not vote for any game that used generative AI during its development, this revelation caused "fairly intense discussion and disagreement across the judge and jury pools". IGF jurist Damon Reece stated that even though the game was "seriously special to [them]", not voting for Big Walk "is pain that has to happen [emphasis in original] to try and steer our culture away" from AI usage. House House later stated that it did not have an internal AI policy in place while developing the game, which they described as "a failure". They stated that the "LLMs were used sparingly by House House to help work through difficult technical challenges and bugs", that they "estimate that well under 0.1% of Big Walk's code had anything to do with this usage", and that "generative AI was not used in any other context when making the game".
+
+### Sales
+
+Big Walk sold more than 1 million copies during its first week of release, and 2 million by 25 September.
+
+### Awards
+
+Awards and nominations for Big Walk
+| Year | Award | Category | Result | Ref.
+| 2026 | Golden Joystick Awards | Ultimate Game of the Year | Nominated |
+| Best Audio Design | Nominated
+| Best Game Trailer[a] | Nominated
+| Best Indie Game | Nominated
+| Best Multiplayer Game | Nominated
+| PC Game of the Year | Nominated
+| Critics' Choice | Won
+| The Streamer Awards | Stream Game of the Year | Nominated |
+| The Game Awards 2026 | Best Independent Game | Nominated |
+| Best Family Game | Nominated
+| Best Multiplayer Game | Won
+| Games for Impact | Won
+| 2027 | 16th New York Game Awards | Big Apple Award for Best Game of the Year | Pending |
+| Ebbets Field Award for Best Multiplayer Game | Pending
+| Off Broadway Award for Best Indie Game | Pending
+| 23rd British Academy Games Awards | Best Game | Longlisted |
+| Audio Achievement | Longlisted
+| Family | Longlisted
+| Game Beyond Entertainment | Longlisted
+| Game Design | Longlisted
+| Multiplayer | Longlisted
+| Music | Longlisted
+| New Intellectual Property | Longlisted
+
+## Notes
+- ↑ For release date trailer
+
+## References
+- ↑ Park, Morgan (11 December 2026). "Big Walk developer sounds off at The Game Awards: 'Free Palestine. Cancel your Game Pass subscription, boycott Xbox games'". PC Gamer. Future plc. Archived from the original on 11 December 2026. Retrieved 11 December 2026.
+- ↑ Bouthyus, Darryn (17 November 2026). "All The Game Awards 2026 Nominees Revealed". GameSpot. Archived from the original on 17 November 2026. Retrieved 18 November 2026.
+- 1 2 3 4 5 6 7 8 9 10 11 Delaney, Mark (3 August 2026). "Big Walk Is One Of The Best Co-Op Games Ever". GameSpot. Fandom, Inc. Archived from the original on 5 August 2026. Retrieved 3 August 2026.
+- 1 2 Van Allen, Eric (3 August 2026). "Big Walk Review - A Walk To Remember". Game Informer. Gunzilla Games. Archived from the original on 5 August 2026. Retrieved 3 August 2026.
+- 1 2 3 4 Peel, Jeremy (6 August 2026). "Big Walk simulates the strange, childlike sensation of being unexpectedly separated from your friends, and the joy and relief of finding your way back". Rock Paper Shotgun. Gamer Network. Archived from the original on 8 December 2026. Retrieved 28 September 2026.
+- 1 2 Valentine, Rebekah (5 August 2026). "Big Walk Has The Most Fun Tutorial I've Seen In Years". Kotaku. Archived from the original on 6 August 2026. Retrieved 30 September 2026.
+- 1 2 "Big Walk review: A thoughtful puzzle game that takes co-op communication to new levels". PC Gamer. Future plc. 12 August 2026. Archived from the original on 12 December 2026. Retrieved 29 September 2026.
+- 1 2 3 Valentine, Rebekah (8 December 2023). "Big Walk Is the Next Game From the Developers of Untitled Goose Game". IGN. Ziff Davis. Archived from the original on 10 June 2025. Retrieved 9 June 2025.
+- 1 2 3 4 5 6 Onley, Alex (3 August 2026). "Big Walk Review (Switch 2)". Nintendo Life. Gamer Network. Archived from the original on 5 August 2026. Retrieved 3 August 2026.
+- 1 2 3 4 5 6 7 8 9 Dominguez, Francisco (17 August 2026). "Untitled Goose Game studio turns Victoria into a playground". ABC News. Archived from the original on 12 December 2026. Retrieved 17 August 2026.
+- 1 2 3 4 5 6 7 8 9 10 11 12 Schreier, Jason (25 September 2026). "The Six-Year Journey Behind 'Big Walk,' One of This Year's Best Video Games". Bloomberg. Retrieved 28 September 2026.
+- 1 2 3 4 5 6 Schilling, Chris (3 August 2026). "Big Walk review - House House's collaborative puzzle quest takes the hangout game to a new peak". Eurogamer. Gamer Network. Archived from the original on 6 August 2026. Retrieved 3 August 2026.
+- 1 2 Romano, Sal (6 June 2025). "Big Walk adds console version, delayed to 2026". Gematsu. Archived from the original on 7 June 2025. Retrieved 9 June 2025.
+- 1 2 3 4 5 6 7 8 9 Neill, Alexandra (19 August 2026). "In Big Walk, players just walk and talk – and find joy along the way: 'Some stories we've heard are punch-in-the-gut beautiful'". The Guardian. ISSN 0261-3077. Archived from the original on 21 December 2026. Retrieved 28 September 2026.
+- ↑ Prescott, Shaun (7 June 2025). "Untitled Goose Game studio unpacks its new open world co-op game Big Walk, and it looks like nothing else I've played before". PC Gamer. Future plc. Archived from the original on 7 June 2025. Retrieved 9 June 2025.
+- 1 2 3 4 5 6 7 8 9 10 11 Ryan, Jackson (7 September 2026). "This Joyous Co-op Game Emerged From Pandemic Lockdowns". The New York Times. ISSN 0362-4331. Retrieved 21 September 2026.
+- 1 2 3 4 5 6 7 8 9 10 Valentine, Rebekah (18 August 2026). "The Big Interview With The Developers Of Big Walk". Kotaku (Interview). Archived from the original on 28 September 2026. Retrieved 28 September 2026.
+- ↑ MacLeod, Riley (4 August 2026). "Big Walk Is At Its Best When You Totally Screw Things Up". Aftermath. Archived from the original on 8 December 2026. Retrieved 28 September 2026.
+- ↑ Valentine, Rebekah (4 August 2026). "Hey, What Do You Call This Item?". Kotaku. Archived from the original on 8 December 2026. Retrieved 19 October 2026.
+- 1 2 Taylor, Mollie (13 September 2026). "My favourite soundtrack of 2026 so far is tucked in one of this year's biggest sleeper hits". PC Gamer. Future plc. Archived from the original on 10 December 2026. Retrieved 20 October 2026.
+- 1 2 3 Ali, Usama (30 August 2026). "Think You've Finished Big Walk? There's a Secret Ending Waiting for You". Game Rant. Valnet. Archived from the original on 8 December 2026. Retrieved 15 October 2026.
+- ↑ Castle, Katharine (8 December 2023). "Untitled Goose Game devs go on a Big Walk in 2025". Rock Paper Shotgun. Gamer Network. Archived from the original on 16 October 2026. Retrieved 9 June 2025.
+- ↑ Behind the Sound of Big Walk (Video). ashellinthepit. 22 August 2026. Statements begin at 15:18. Archived from the original on 10 September 2026. Retrieved 8 December 2026.
+- 1 2 Roxburgh, Ewan (3 August 2026). "Big Walk Review — The Best Kind of Lost". Press Start. Archived from the original on 5 August 2026. Retrieved 4 August 2026.
+- ↑ Plant, Logan (8 December 2023). "The Game Awards 2023: Everything Announced". IGN. Ziff Davis. Archived from the original on 8 December 2023. Retrieved 9 June 2025.
+- ↑ "Big Walk Reveal Trailer". IGN. Ziff Davis. 8 December 2023. Archived from the original on 10 June 2025. Retrieved 9 June 2025.
+- ↑ "Big Walk - Official Gameplay Trailer". IGN. Ziff Davis. 7 June 2025. Archived from the original on 8 June 2025. Retrieved 9 June 2025.
+- ↑ Romano, Sal (12 February 2026). "Big Walk confirmed for PS5, coming to PlayStation Plus Monthly Games on day one". Gematsu. Archived from the original on 17 February 2026. Retrieved 13 February 2026.
+- ↑ Romano, Sal (9 June 2026). "Big Walk adds Switch 2 version, launches August 4". Gematsu. Archived from the original on 8 December 2026. Retrieved 28 July 2026.
+- ↑ Yin-Poole, Wesley (15 October 2026). "Developer of 2026 Game of the Year Contender Explains Why It's Boycotting Xbox". IGN. Archived from the original on 19 November 2026. Retrieved 21 October 2026.
+- ↑ House House (15 October 2026). "Regarding Xbox". Archived from the original on 15 October 2026. Retrieved 15 October 2026.
+- ↑ Livingston, Christopher (5 August 2026). "'Sorry about this!' Big Walk is already fixing its biggest complaint". PC Gamer. Future plc. Archived from the original on 9 December 2026. Retrieved 6 August 2026.
+- ↑ Kuhnke, Oisin (8 August 2026). "Big Walk's voice chat volume issue has been resolved with its latest patch, but House House are sticking to their guns on its overall design". Rock Paper Shotgun. Gamer Network. Archived from the original on 14 December 2026. Retrieved 28 September 2026.
+- 1 2 Archer, James (13 August 2026). ""We're not really sure what Big Walk's future looks like," say the waddling co-op puzzler's devs, though it probably doesn't involve DLC". Rock Paper Shotgun. Gamer Network. Archived from the original on 13 December 2026. Retrieved 28 September 2026.
+- ↑ Marnell, Blair (5 August 2026). "Another Way To Play Big Walk Is Already In The Works". GameSpot. Fandom, Inc. Archived from the original on 30 September 2026. Retrieved 29 September 2026.
+- 1 2 "Big Walk for Nintendo Switch 2 Reviews". Metacritic. Archived from the original on 6 August 2026. Retrieved 3 August 2026.
+- 1 2 "Big Walk for PC Reviews". Metacritic. Archived from the original on 6 August 2026. Retrieved 3 August 2026.
+- 1 2 "Big Walk for PlayStation 5 Reviews". Metacritic. Archived from the original on 7 August 2026. Retrieved 3 August 2026.
+- 1 2 "Big Walk". OpenCritic. Valnet. 7 August 2026. Archived from the original on 14 December 2026. Retrieved 16 August 2026.
+- ↑ Kelly, Paul (4 August 2026). "Big Walk review - I think I'm lost again, I can't see you, I've fallen off a cliff". PCGamesN. NetworkN. Archived from the original on 5 August 2026. Retrieved 4 August 2026.
+- 1 2 Gordon, Lewis (4 August 2026). "Big Walk review – larking around with mates elevated to an artform". The Guardian. Archived from the original on 21 December 2026. Retrieved 4 August 2026.
+- ↑ Parrish, Ash (7 June 2025). "The best games we saw during the Day of the Devs showcase". The Verge. Vox Media. Archived from the original on 8 June 2025. Retrieved 9 June 2025.
+- ↑ Wales, Matt (7 June 2025). "Day of the Devs 2025 - everything announced in the big indie showcase". Eurogamer. Gamer Network. Archived from the original on 8 June 2025. Retrieved 9 June 2025.
+- ↑ Newell, Adam (8 June 2025). "Big Walk is my most-anticipated indie game—what's yours?". Destructoid. Gamurs. Archived from the original on 10 June 2025. Retrieved 9 June 2025.
+- 1 2 3 Valentine, Rebekah (3 August 2026). "Big Walk: The Kotaku Review". Kotaku. Archived from the original on 5 August 2026. Retrieved 4 August 2026.
+- ↑ Colantonio, Giovanni; Lee, Julia; Yu, Johnny (3 August 2026). "Big Walk is a bond-building retreat where every puzzle is a trust fall". Polygon. Valnet. Archived from the original on 6 August 2026. Retrieved 4 August 2026.
+- ↑ Attard, Elliot (3 August 2026). "Big Walk Review – All friend, no slop". Checkpoint Gaming. Archived from the original on 5 August 2026. Retrieved 4 August 2026.
+- ↑ Shutler, Ali (4 August 2026). "'Big Walk' is one of the best-reviewed games of 2026". NME. Archived from the original on 5 August 2026. Retrieved 4 August 2026.
+- 1 2 3 Cuevas, Zackery (4 August 2026). "Big Walk Review: Beyond the 'Friendslop' Label, a Quietly Brilliant Game". PCMag. Ziff Davis. Archived from the original on 6 August 2026. Retrieved 6 August 2026.
+- ↑ Castania, Gabrielle (4 August 2026). "Big Walk Is More Than Just Another Friendslop Game". TheGamer. Valnet. Archived from the original on 6 August 2026. Retrieved 6 August 2026.
+- ↑ Park, Morgan (4 August 2026). "Big Walk ignores 'friendslop' trends, and is better for it". PC Gamer. Future plc. Archived from the original on 6 August 2026. Retrieved 6 August 2026.
+- ↑ Caldwell, Brendan (14 February 2025). "What is a "hangout game"?". Rock Paper Shotgun. Gamer Network. Archived from the original on 8 December 2026. Retrieved 28 September 2026.
+- ↑ Khee, Hoon Chan (3 August 2026). "Big Walk Review". The Wand Report. Archived from the original on 9 December 2026. Retrieved 23 August 2026.
+- ↑ Roberts, Samuel (7 October 2026). "2026 is a low-key revolutionary year for player movement in games". PC Gamer. Future plc. Archived from the original on 8 December 2026. Retrieved 12 October 2026.
+- 1 2 Plunkett, Luke (10 November 2026). "Big Walk Used AI In 'The Final Stretch' Of Development, Kicking Off Intense Awards Debate". Aftermath. Archived from the original on 11 December 2026. Retrieved 10 November 2026.
+- 1 2 Purchese, Robert (10 November 2026). "Under pressure, Big Walk developer House House apologises for using generative AI "sparingly" while making its hit 2026 game". Eurogamer. Gamer Network. Archived from the original on 12 December 2026. Retrieved 10 November 2026.
+- ↑ Orland, Kyle (11 November 2026). "Big Walk used AI to fix a bug. Now the indie gaming world is having a reckoning". Ars Technica. Archived from the original on 18 November 2026. Retrieved 13 November 2026.
+- ↑ Purchese, Robert (11 August 2026). "Big Walk strides to sales success, passing an impressive milestone in under one week". Eurogamer. Gamer Network. Archived from the original on 12 December 2026. Retrieved 16 August 2026.
+- ↑ Rowe, Willa (11 November 2026). "Here Are All the Golden Joystick Awards 2006 Winners". Polygon. Archived from the original on 12 November 2026. Retrieved 11 November 2026.
+- ↑ "Streamer Awards 2026: Full list of nominees across 37 categories". Geo News. 17 October 2026. Archived from the original on 18 October 2026. Retrieved 18 October 2026.
+- ↑ Bouthyus, Darryn (17 November 2026). "All The Game Awards 2026 Nominees Revealed". GameSpot. Archived from the original on 17 November 2026. Retrieved 18 November 2026.
+- ↑ Claudino, Ashely (15 December 2026). "New York Videogame Critics Circle Reveals Nominees for 16th Annual New York Game Awards". Polygon. Archived from the original on 16 December 2026. Retrieved 15 December 2026.
+- ↑ Spangler, Todd (9 December 2026). "'GTA 6' Tops 2027 BAFTA Game Awards Longlist With 12 Nods". Variety. Archived from the original on 9 December 2026. Retrieved 9 December 2026.
+
+## External links
+- Official website
+| v; t; e House House games
+| Push Me Pull You (2016); Untitled Goose Game (2019); Big Walk (2026)
+| v; t; e Panic Inc.
+| Software | Audion; CandyBar; Transmit; Coda; Unison
+| Video games | Firewatch; Untitled Goose Game; Thank Goodness You're Here!; Arco; Big Walk
+| Hardware | Playdate
+| Category
+
+Retrieved from "https://en.wikipedia.org/w/index.php?title=Big_Walk&oldid=1392708251"
+
+Categories:
+- 2026 video games
+- Adventure games
+- Cooperative video games
+- House House games
+- Indie games
+- MacOS games
+- Multiplayer video games
+- Nintendo Switch 2 games
+- Open-world video games
+- Panic Inc. games
+- PlayStation 5 games
+- Video games developed in Australia
+- Windows games
+- The Game Awards winners
+
+Hidden categories:
+- Articles with short description
+- Short description matches Wikidata
+- Good articles
+- Use Australian English from July 2026
+- All Wikipedia articles written in Australian English
+- Use dmy dates from June 2025
+- Articles using Infobox video game using locally defined parameters
+- Articles using Wikidata infoboxes with locally defined images
+- Articles using Video game reviews template in single platform mode

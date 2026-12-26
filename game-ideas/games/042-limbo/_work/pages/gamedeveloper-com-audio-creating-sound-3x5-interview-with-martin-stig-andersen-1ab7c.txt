@@ -1,0 +1,191 @@
+ADDRESS: https://gamedeveloper.com/audio/creating-sound-3x5-interview-with-martin-stig-andersen
+READ ON: 2026-12-25
+
+# Creating Sound: 3x5 Interview with Martin Stig Andersen
+
+- Audio
+- Commentary
+
+Featured Blog | This community-written post highlights the best of what the game industry has to offer. Read more like it on the Game Developer Blogs.
+
+# Creating Sound: 3x5 Interview with Martin Stig Andersen
+
+Interview with Martin Stig Andersen, composer and sound designer for Limbo. Reposted from creatingsound.com.
+
+Henrik Namark,Blogger
+May 28, 2012
+
+schedule3 Min Read
+
+expand_content
+
+3x5 Interview with Martin Stig Andersen
+
+Martin Stig Andersen's Website
+
+#### IN FIVES
+
+1) In exactly five sentences, give us what you feel is important biographical information about your sonic background.
+
+My background is primarily in electroacoustic composition, which is music that utilizes electronic media to explore new sonic territory rather than imitating traditional, instrumental performances. At some point I became aware that the tools I was using for composition were quite similar to those used by sound designers, and the questions of aesthetics weren’t that different either.
+
+For example, I’m much more interested in the articulation of space as a means for artistic expression than composing melodies. I’ve never been fond of the traditional Hollywood soundtrack having a clear divide between music and sound design, as purely non-diegetic music tends to take me out of the experience.
+
+Accordingly, in the past years of my career I’ve been exploring whether my approach to composition could encompass both music and sound design, and dismiss the divide between the two.
+
+2) Please state, in exactly five words, your interest in sound.
+
+To trigger the listener’s imagination.
+
+3) Now please state, in exactly five syllables, how you might describe your process of work.
+
+Experimental.
+
+#### IN FOURS
+
+1) Using the rhythm of the famous four-note opening to Beethoven's Fifth Symphony, please tell us a fact about you that we may not know.
+
+Too much a nerd.
+
+2) Who are four people that have influenced your work?
+
+David Lynch, Michel Chion, Denis Smalley, Walter Murch
+
+3) What are four ways you begin work?
+
+Tabula rasa, doubt, improvisation, experimentation
+
+#### IN THREES
+
+1) Name three sounds that make you glad to have ears.
+
+Traffic (for survival), voice, and silence.
+
+2) Name three sounds that cause you physical discomfort.
+
+Anything playing too loud, anything playing for too long, and anything that sounds fake.
+
+3) Address one way to change three of those sounds or three ways to change one of those sounds.
+
+First, put a plum in the mouth of a person and make him lie flat on the floor. Then stack three other people on top of him, and finally have a fifth person jump onto the top of the stack.
+
+#### IN TWOS
+
+1) List and describe two projects on which you're currently working.
+
+That question has to be answered in one as the only project I’m currently working on is our Limbo follow-up. It’s not another Limbo game though but something new, slightly more colorful albeit not that much more cheerful.
+
+2) And how is it going?
+
+I’m sort of in the middle of it now. I’ve been on the project from the very beginning which is great because it allows the sound to get much more integrated with the game. It’s a long process, but I feel we’ve created a foundation for breaking new grounds with the sound and I’m looking forward to the day where we can show our work.
+
+3) How do you feel it is challenging your current skill set?
+
+There’s much more recording going on in this production compared to Limbo, and the amount of source files is way larger. So I’m obviously learning more about field and studio recording, and asset management.
+
+Also, integrating sound more tightly with the game has required me to work more in the game engine, and work closely together with the audio programmer in order to define the tools that enable me to do so.
+
+#### IN ONES
+
+1) Name one environmental element of the creative process that you find essential.
+
+Being surrounded by devoted collaborators.
+
+2) What is one area in which you hope to improve your work?
+
+Dynamic mixing.
+
+3) What is one thing you would like people to know when listening to your work?
+
+That needs to be answered in "zero!"
+
+Read more about:
+
+Featured Blogs
+
+## About the Author
+
+Henrik Namark
+
+Blogger
+
+See more from Henrik Namarkchevron_right
+
+## Daily news, dev blogs, and stories from Game Developer straight to your inbox
+
+### Latest News
+More Newschevron_right
+
+Business
+
+Steam tightens rules around third-party events, eliminates Next Fest replacementsSteam tightens rules around third-party events, eliminates Next Fest replacements
+
+byImran Khan
+
+Dec 22, 2026
+
+2 Min Read
+
+More News
+
+Keep up with the latest News, Interviews, and Talk Coverage from GDC Festival of Gaming right here on Game Developer
+
+READ ON
+
+podcasts
+Latest Podcasts
+
+GDC Side Quest - What Wordle and Connections Taught the New York Times about making Crossplay
+Dec 24, 2026
+
+End-of-year reflections on 2026, ft. Mark DeLoura
+Dec 11, 2026
+
+Is Control Resonant's protagonist a 'sad wet man?' ft. Mikael Kasurinen
+Nov 20, 2026
+
+Development secrets of Dressmaker, ft. Ruan Rothmann & Sara Laubscher
+Nov 13, 2026
+
+A second 2026 State of the Game Industry survey? It can happen! ft. Beth Elderkin & Imran Khan
+Nov 12, 2026
+
+See allchevron_right
+
+### Game Developer Collective
+Morechevron_right
+
+Business
+
+Games that sell DLC and in-app purchases appear to benefit most from subscription servicesGames that sell DLC and in-app purchases appear to benefit most from subscription services
+
+byBryant Francis
+
+Jan 27, 2026
+
+3 Min Read
+
+Business
+
+Devs are more worried than ever that generative AI will lower the quality of gamesDevs are more worried than ever that generative AI will lower the quality of games
+
+byBryant Francis
+
+Sep 16, 2025
+
+4 Min Read
+
+More
+
+### Game Design & Marketing Highlights
+See Morechevron_right
+
+Mobilepodcasts
+
+GDC Side Quest - What Wordle and Connections Taught the New York Times about making CrossplayGDC Side Quest - What Wordle and Connections Taught the New York Times about making Crossplay
+
+Business
+
+Steam tightens rules around third-party events, eliminates Next Fest replacementsSteam tightens rules around third-party events, eliminates Next Fest replacements
+
+See More

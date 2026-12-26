@@ -1,0 +1,224 @@
+ADDRESS: https://en.wikipedia.org/wiki/Hello_Neighbor_(video_game)
+READ ON: 2026-12-25
+
+# Hello Neighbor (video game) - Wikipedia
+
+Checked
+
+From Wikipedia, the free encyclopedia
+
+## Page version status
+
+This is an accepted version of this page
+
+This is the latest accepted revision, reviewed on 24 December 2026.
+
+2017 stealth horror video game
+
+2017 video game
+| Hello Neighbor
+| Cover art
+| Developers | Dynamic Pixels (until 2020) Eerie Guest Studios (since 2020)
+| Publisher | tinyBuild
+| Designer | Nikita Kolesnikov
+| Artist | Nikita Kolesnikov
+| Series | Hello Neighbor
+| Engine | Unreal Engine 4
+| Platforms | Windows; Xbox One; Nintendo Switch; PlayStation 4; iOS; Android; Stadia; Xbox Series X/S; PlayStation 5
+| Release | Windows, Xbox One; 8 December 2017; Switch, PS4, iOS, Android; 26 July 2018; Xbox Series X/S, PS5; 27 March 2026
+| Genre | Stealth horror
+| Mode | Single-player
+
+Hello Neighbor (stylised as Hello, Neighbor!) is a 2017 stealth thriller game and the first main installment originally developed by Dynamic Pixels, now developed by Eerie Guest Studios and published by tinyBuild. It is the first main entry in the Hello Neighbor franchise and the first entry overall. The player controls Nicky Roth, who witnesses strange happenings at the house of his next-door neighbor, Theodore Peterson. His goal is to successfully sneak into the basement of the house to uncover a dark secret while avoiding being caught by Theodore.
+
+One of the main selling points of the game was the neighbor's artificial intelligence (AI) that changed behavior based on the player's past actions, such as setting bear traps along the player's path in a previous attempt, putting water bucket traps above doors the player has used, and setting up surveillance cameras in areas the player has consistently visited.Initially released as public alphas from 2016 to 2017, it received a full release for Windows and Xbox One on 8 December 2017, later for PlayStation 4, Nintendo Switch, iOS, and Android on 26 July 2018, and for Xbox Series X/S and PlayStation 5 on 27 March 2026.
+
+It received negative reviews from critics, with criticism directed at its gameplay, puzzles, control scheme, and technical performance, though the story elements and art style were praised. Despite its reception, the game's commercial success led to the start of a franchise that eventually expanded to other media, with the game becoming the blueprint for future games. Its sequel, Hello Neighbor 2, was released on December 5, 2022. A remake of the game titled Hello Neighbor: Feathercage, was announced by tinyBuild in 2026.
+
+## Gameplay
+[edit | edit source]
+
+Hello Neighbor is a 2017 stealth thriller game in which the player character has moved into an old house across the street from a mysterious neighbor named Theodore Peterson who is behaving abnormally and seems to be keeping a secret in his basement. The player's task is to find the details and brutal secrets of the neighbor's house and solve a series of puzzles to collect the item(s) needed to unlock and access his basement. As the player explores the neighbor's house, they must not be spotted by the neighbor, or they will be chased down, and if the player is not quick enough to hide or escape, they will be captured and be sent back out onto the street. The player can stun the neighbor by throwing objects at him for an easier escape.
+
+If the player is caught or suffers a serious injury, they will be sent back to their own house and will have to break in again. The game is divided into four acts: Act 1 to 3 and Act Finale. The game is played in a first-person perspective; the player must aim a reticle at certain objects to interact with them or to throw or use a held item (for example, throwing a ball at a window or aiming a crowbar at nails to remove them). Up to four items can be kept in an inventory space. Items of the same kind cannot be stacked together in one slot. The controls are, of course, different on different platforms.
+
+### Artificial intelligence
+[edit | edit source]
+
+tinyBuild heavily marketed the neighbor's artificial intelligence and that it could remember your past actions and set up blocks that stop you from getting in, like water buckets, bear traps, or surveillance cameras. The player can use the game settings to turn on "friendly" neighbor mode, preventing the neighbor from setting these traps and causing him to be less aggressive in his pursuits. However, he is still to be avoided. The AI calculates the player's location from sounds the player makes.
+
+## Plot
+[edit | edit source]
+
+Theodore Peterson's house as it appears in Act 1
+
+Act 1 begins in 1996. A 13-year-old boy named Nicky Roth is playing on the street of Raven Brooks when he passes by the home of his neighbor, Theodore Peterson. Nicky hears screaming and approaches Theodore's window to witness him forcing what appears to be a child into his basement, but is caught by Theodore. From here, Nicky manages to sneak into Theodore's house, avoids his pursuit and enters the basement to discover it is a complex maze. Nicky finds a heavily locked door, but is captured by Theodore and locked inside a desolate room.
+
+Two months later, in Act 2, Nicky manages to escape his cell with the help of Theodore's son, Aaron, and escapes the basement only to find that Theodore has erected a massive fence around his property to prevent anyone from entering or escaping. Nicky is forced to solve several puzzles to find a way to escape Theodore's property. After crossing the fence Nicky flees back to his home escaping Theodore, who, hearing a loud crash, does not give chase and instead simply stares at Nicky before locking up his house.
+
+Act 3 takes place in 2015. A now 32-year-old Nicky is evicted from his apartment and he decides to return to his old family home. He discovers that Raven Brooks has heavily decayed in the intervening period: his house is in disrepair while Theodore's home is nothing but a pile of ruins. Returning home Nicky is haunted by a shadowy creature ("The Thing") but believes himself to be hallucinating. After going to sleep, Nicky is awoken by a child's scream and discovers the ruins of Theodore's house has become a massive surreal complex. Nicky navigates the house and is repeatedly forced to confront his fears and The Thing. Eventually, he enters the basement which has also become larger and more exaggerated and is once again chased by Theodore.
+
+Act Finale has Nicky reach the depths of the basement where he finds a cardboard representation of Aaron and a giant version of Theodore with a replica of the house on his back. Nicky knocks over the giant Theodore and enters the house where his younger self is being attacked by The Thing. Nicky is able to defend himself from The Thing, growing larger and ultimately defeating the entity. Afterwards Nicky sees Theodore in a small two-room house where he has barricaded himself in against a smaller Thing.
+
+Theodore sees Nicky and runs desperately towards the window as if to ask for help, but then sighs and turns away from Nicky, leaving his Thing boarded up in the other room. Unable to help Theodore, Nicky leaves through an exit door and wakes up from the dream. Afterwards, Nicky goes outside to unload his car and properly move in to his childhood home.
+
+## Development and release
+[edit | edit source]
+
+Russian studio Dynamic Pixels started development of Hello Neighbor in May 2014 with a team of two people. The game was released as an alpha build in 2015. It was later approved for sale as an early access game by the Steam Greenlight program and a Kickstarter campaign was launched to fund further development but ultimately failed to reach its goal of $100,000, only raising $12,809. However, the studio later signed a deal with tinyBuild to fully fund and publish the project. The pre-Alpha version of the game was released on 29 September 2016. The Alpha 1 version of Hello Neighbor was released on 26 October 2016. Alpha 2 was released on 22 November 2016. Alpha 3 was released on 22 December 2016.[citation needed ] Alpha 4 was released on 4 May 2017.[citation needed ]
+
+The game went into its beta phase on 25 July 2017. For Halloween 2017, a promotional mod was released including multiple elements from the indie game Bendy and the Ink Machine. The mod includes a black and yellow tint, ink, music from the game, and multiple appearances of Bendy. The game was originally set for a full release on 29 August 2017, but was delayed until 8 December 2017. Although originally being developed by two people, from 2014 to 2017, it scaled up to around seven full-time employees by the time the full game was released.
+
+The game was released for Microsoft Windows and Xbox One on 8 December 2017. A timed Microsoft exclusive, Hello Neighbor was later ported to the Nintendo Switch, PlayStation 4 and mobile devices. The mobile versions of the game are only supported on a limited number of devices and come with a free trial that allows players to play through Act 1, with the option to unlock the remaining two Acts and the Finale with an in-game purchase.
+
+Reception
+
+Aggregate score
+| Aggregator | Score
+| Metacritic | PC: 38/100 XONE: 42/100 NS: 39/100
+
+Review scores
+| Publication | Score
+| Game Informer | 3.75/10
+| GameSpot | 3/10
+| IGN | 4.1/10
+| Nintendo Life | 4/10
+| Official Xbox Magazine (UK) | 3/10[citation needed ]
+| PC Gamer (US) | 38/100
+| Push Square | 4/10
+
+## Reception
+[edit | edit source]
+| | This section needs expansion. You can help by adding missing information. (December 2026)
+
+Review aggregator website Metacritic reports "generally unfavorable reviews" for Hello Neighbor on all platforms. Criticism was directed towards the gameplay, control scheme and technical performance, though it was praised for its story aspects and art style. IGN said that "Hello Neighbor is a frustrating slog through a gauntlet of illogical puzzles."
+
+Chris Thursten of PC Gamer said that the game was "Frustrating, buggy and overly dependent on trial-and-error, this is a missed opportunity." Game Informer disliked the chasing mechanic and stated that "I felt like the game had cheated in catching me washed away the appreciation I had for that choice."
+
+## Sequel
+[edit | edit source]
+
+Main article: Hello Neighbor 2
+
+In December 18, 2018, Eerie Guest Studios began production on a second game for the main series. Originally titled Hello Guest, it was eventually renamed to Hello Neighbor 2. Originally slated for release in 2021, it was delayed to late 2022 and was released on December 5.
+
+## Remake
+[edit | edit source]
+
+A remake of the 2017 Hello Neighbor was revealed in 2026 and titled Hello Neighbor: Feather Cage.
+
+## References
+[edit | edit source]
+- ↑ Calandra, Nick (5 October 2016). "Hello, Neighbor – 10 Minutes of Unedited Pre-Alpha Gameplay Footage Released". OnlySP. Archived from the original on 12 April 2022. Retrieved 23 February 2018.
+- ↑ Sheehan, Gavin (10 May 2018). "Hello Neighbor Is Coming to Mobile Devices in July - Bleeding Cool". Bleeding Cool. Archived from the original on 19 July 2018. Retrieved 19 July 2018.
+- ↑ Semenov, Alexander (16 July 2020). "tinyBuild bought the authors of Hello Neighbor and plans to invest $15 million in the franchise". app2top.com (in Russian). Archived from the original on 22 July 2026. Retrieved 22 July 2026. The publisher tinyBuild acquired a development team from the Russian studio Dynamic Pixels, which was engaged in the creation of a series of Hello Neighbor games.
+- ↑ "Hello Neighbor - Stealth Horror Game". Hello Neighbor Game. Archived from the original on 18 May 2019. Retrieved 9 November 2026.
+- ↑ Smith, Adam (15 October 2015). "Hello, Neighbor! Is A Stealth Horror Game With Killer AI". Rock, Paper, Shotgun. Archived from the original on 2 March 2025. Retrieved 22 November 2025.
+- ↑ Smith, Marc (9 August 2020). "How Hello Neighbor Went From Poorly Reviewed Game to Franchise". CBR. Retrieved 13 December 2026.
+- ↑ Pereira, Chris (4 May 2017). "Hello Neighbor, The Game About Sneaking Into Your Neighbor's House, Debuts New Alpha Update". GameSpot. CBS Interactive. Archived from the original on 28 July 2017. Retrieved 28 August 2017.
+- ↑ Pierce, Tanner (10 August 2018). "Hello Neighbor Review -- A Nail-Biting But Aggravating Experience". DualShockers. Retrieved 13 December 2026.
+- ↑ Iwaniuk, Phil (11 December 2017). "Hello Neighbor review". Eurogamer.net. Retrieved 13 December 2026.
+- ↑ Favis, Elise (11 October 2016). "Test Chamber – Trespassing Into A Stranger's Home In Hello Neighbor". Game Informer. Archived from the original on 14 October 2016. Retrieved 28 August 2017.
+- ↑ Cosimano, Mike (1 February 2017). "Hello Neighbor is a horror game for cowards". Destructoid. Archived from the original on 20 September 2020. Retrieved 28 August 2017.
+- ↑ D'Anastasio, Cecilia (29 September 2016). "A Horror Game Where The AI Learns From Your Every Move". Kotaku UK. Future Publishing. Archived from the original on 31 July 2017. Retrieved 20 May 2017.
+- ↑ Chalk, Andy (23 November 2016). "Watch the guy next door get creepy in two new Hello Neighbor trailers". PC Gamer. Archived from the original on 15 July 2017. Retrieved 28 August 2017.
+- ↑ "The more you play 'Hello Neighbor,' the smarter its villain gets". Engadget. 30 September 2016. Archived from the original on 21 October 2025. Retrieved 22 November 2025.
+- ↑ Arthur, Ty (11 December 2017). "Hello Neighbor Friendly Mode Changes". www.gameskinny.com. Archived from the original on 20 August 2019. Retrieved 20 August 2019.
+- 1 2 3 "Designing a domestic hunter-killer thriller the Hello Neighbor way". Game Developer. Retrieved 13 December 2026.
+- ↑ Munger, Karla (1 October 2017). "Hello Neighbor...Not Exactly Welcome Wagon". www.justadventure.com. Archived from the original on 29 July 2017. Retrieved 28 August 2017.
+- ↑ Frank, Allegra (29 September 2016). "Hello Neighbor is a voyeuristic indie home invasion simulator". Polygon. Archived from the original on 8 November 2020. Retrieved 28 August 2017.
+- ↑ Devorre, Jordan (15 October 2015). "Hello, Neighbor! is unexpectedly terrifying". Destructoid. Archived from the original on 8 November 2020. Retrieved 28 August 2017.
+- ↑ Flint, Sean (18 June 2015). "IndieGames.com Hello, Neighbour! Encourages Breaking and Entering". indiegames.com. Archived from the original on 10 March 2019. Retrieved 28 August 2017.
+- ↑ Delahunty-Light, Zoe (6 October 2016). "Are you the villain in Hello, Neighbor? The AI thinks so and learns your tactics to hunt you down". Games Radar. Archived from the original on 10 March 2019. Retrieved 28 August 2017.
+- ↑ Helm, Jordan (29 September 2016). "tinyBuild Officially Announce Stealth Horror Title Hello Neighbor". Hardcore Gamer. Archived from the original on 28 September 2020. Retrieved 28 August 2017.
+- ↑ Chalk, Andy (9 May 2017). "The Humble tinyBuild Bundle includes Punch Club, Clustertruck, and a freebie for everyone". PC Gamer. Archived from the original on 11 November 2020. Retrieved 28 August 2017.
+- ↑ Janca, Ben (22 November 2016). "Hello Neighbor – Alpha 2 Story Gameplay Trailer". GameSpot. Retrieved 24 December 2026.
+- ↑ Bayliss, Ben (24 November 2016). "Hello Neighbor Pushes Out Alpha 2 To Early Access Players". Big Boss Battle. Retrieved 24 December 2026.
+- ↑ tinyBuild (22 November 2016). Hello Neighbor Alpha 2 Story Trailer (Video). Retrieved 24 December 2026 – via YouTube.
+- ↑ Nichiporchik, Alex (25 July 2017). "Hello Neighbor Beta Out Now". tinybuildgames. Archived from the original on 19 July 2022. Retrieved 19 July 2022.
+- ↑ "Hello Neighbor Beta Out Now; Receives New Trailer". DualShockers. 26 July 2017. Archived from the original on 19 July 2022. Retrieved 19 July 2022.
+- ↑ "Hello Neighbor - Hello Bendy Halloween Event - Steam News". store.steampowered.com. 27 October 2017. Archived from the original on 19 July 2022. Retrieved 19 July 2022.
+- ↑ Faller, Patrick (25 May 2017). "Hello Neighbor PC/Xbox One Release Date Announced; New Trailer Highlights The Creepy AI". GameSpot. Archived from the original on 29 July 2017. Retrieved 28 August 2017.
+- ↑ Nichiporchik, Alex (14 August 2017). "Hello Neighbor Beta 3 Launch Producers Update". Archived from the original on 29 September 2020. Retrieved 28 August 2017.
+- ↑ Chalk, Andy (15 August 2017). "Creepy stealth game Hello Neighbor is delayed to December". PC Gamer. Archived from the original on 22 August 2017. Retrieved 28 August 2017.
+- ↑ Eileen, Dayna (3 October 2026). "Gamescom 2026: Hello Neighbor Series Creator Talks the Living Simulations & More in Third Installment". CGMagazine. Retrieved 13 December 2026.
+- ↑ Franzese, Tomas (10 May 2018). "Hello Neighbor is Finally Releasing on Nintendo Switch, PS4, iOS, and Android this July". DualShockers. Archived from the original on 3 June 2019. Retrieved 1 August 2018.
+- ↑ Knight, Shawn (27 July 2018). "Home invasion simulator 'Hello Neighbor' now available on mobile devices". TechSpot. Archived from the original on 1 August 2018. Retrieved 1 August 2018.
+- 1 2 "Hello Neighbor for PC Reviews". Metacritic. CBS Interactive. Archived from the original on 30 August 2018. Retrieved 8 September 2018.
+- 1 2 "Hello Neighbor for Xbox One Reviews". Metacritic. CBS Interactive. Archived from the original on 19 October 2018. Retrieved 8 September 2018.
+- 1 2 "Hello Neighbor for Switch Reviews". Metacritic. CBS Interactive. Archived from the original on 14 September 2018. Retrieved 8 September 2018.
+- ↑ Gwaltney, Javy (21 December 2017). "Hello Neighbor Miserable Stealth Action". Game Informer. Archived from the original on 14 December 2017. Retrieved 31 May 2021.
+- ↑ Clark, Justin (21 December 2017). "Hello Neighbor Review". GameSpot. Archived from the original on 10 April 2022. Retrieved 7 April 2021.
+- ↑ Hafer, Leana (11 December 2017). "Hello Neighbor Review". IGN. Archived from the original on 20 April 2021. Retrieved 7 April 2021.
+- ↑ Mundy, Jon (11 December 2017). "Hello Neighbor Review (Switch)". Nintendo Life. Archived from the original on 2 June 2021. Retrieved 31 May 2021.
+- ↑ Thursten, Chris (11 December 2017). "Hello Neighbor review". PC Gamer. Archived from the original on 24 May 2020. Retrieved 31 May 2021.
+- ↑ Hafer, Leana (2 August 2018). "Hello Neighbor Review (PS4)". Push Square. Archived from the original on 28 April 2021. Retrieved 28 April 2021.
+- ↑ Hafer, Len (8 February 2022). "Hello Neighbor Review". IGN. Archived from the original on 20 April 2021. Retrieved 7 May 2024.
+- ↑ Thursten, Chris (20 December 2017). "Hello Neighbor review". PC Gamer. Archived from the original on 24 May 2020. Retrieved 13 December 2026.
+- ↑ Gwaltney, Javy (8 December 2017). "Hello Neighbor Review: Miserable Stealth Action". Game Informer. Retrieved 13 December 2026.
+- ↑ Elker, Jhaan (6 December 2022). "'Hello Neighbor 2' is more weird and frustrating than it is scary". The Washington Post.
+- ↑ "Hello Neighbor: Feathercage". Gematsu. 5 December 2026. Retrieved 14 December 2026.
+
+## External links
+[edit | edit source]
+- Official website
+| v; t; e tinyBuild
+| Game Franchises |
+| Hello Neighbor | Hello Neighbor; Hello Neighbor: Hide & Seek; Secret Neighbor; Hello Neighbor 2; Hello Neighbor Nicky's Diaries; Hello Engineer; Hello Neighbor: Search and Rescue; Hello Neighbor 3; Hello Neighbor: Feather Cage
+| Kill It with Fire | Kill It with Fire; Kill It with Fire VR; Kill It with Fire 2
+| Party Hard | Party Hard; Party Hard Go; Party Tycoon; Party Hard 2
+| Other Games (by release year) |
+| 2011–2014 | No Time to Explain; Fearless Fantasy; Lovely Planet
+| 2015–2018 | Punch Club; SpeedRunners; The Final Station; Diaries of a Spaceport Janitor; Clustertruck; Mr. Shifty; Streets of Rogue; Guts and Glory; Graveyard Keeper; Rapture Rejects
+| 2019–2022 | Pathologic 2; Lovely Planet 2: April Skies; Totally Reliable Delivery Service; Not For Broadcast; Hellpoint; Black Skylands; Potion Craft; Tinykin; Asterigos: Curse of the Stars; Despot's Game
+| 2023–2025 | The Bookwalker: Thief of Tales; The King Is Watching; Of Ash and Steel
+| 2026–2028 | ReStory
+| TBA | Kingmakers
+
+Retrieved from "https://en.wikipedia.org/w/index.php?title=Hello_Neighbor_(video_game)&oldid=1393163669"
+
+Categories:
+- Hello Neighbor
+- 2010s horror video games
+- 2017 video games
+- Android (operating system) games
+- Fiction about child abduction
+- Fiction about domestic violence
+- First-person video games
+- Indie games
+- Horror games
+- IOS games
+- Nintendo Switch games
+- PlayStation 4 games
+- PlayStation 5 games
+- Single-player video games
+- Stadia games
+- Stealth video games
+- TinyBuild games
+- Unreal Engine 4 games
+- Video games adapted into comics
+- Video games adapted into television shows
+- Video games developed in Russia
+- Video games set in Missouri
+- Video games with Steam Workshop support
+- Windows games
+- Xbox Cloud Gaming games
+- Xbox One games
+- Xbox One X enhanced games
+- Xbox Play Anywhere games
+- Xbox Series X and Series S games
+
+Hidden categories:
+- Articles with short description
+- Short description is different from Wikidata
+- Wikipedia pending changes protected pages
+- Use dmy dates from July 2017
+- Articles using Infobox video game using locally defined parameters
+- Articles using Wikidata infoboxes with locally defined images
+- CS1 Russian-language sources (ru)
+- All articles with unsourced statements
+- Articles with unsourced statements from December 2026
+- Articles using Video game reviews template in single platform mode
+- Articles to be expanded from December 2026
+- All articles to be expanded
+- Official website different in Wikidata and Wikipedia

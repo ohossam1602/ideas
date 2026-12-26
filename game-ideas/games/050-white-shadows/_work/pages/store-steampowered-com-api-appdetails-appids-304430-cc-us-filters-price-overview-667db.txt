@@ -1,0 +1,18 @@
+ADDRESS: https://store.steampowered.com/api/appdetails?appids=304430&cc=us&filters=price_overview
+READ ON: 2026-12-25
+
+{
+ "304430": {
+  "success": true,
+  "data": {
+   "price_overview": {
+    "currency": "USD",
+    "initial": 2499,
+    "final": 249,
+    "discount_percent": 90,
+    "initial_formatted": "$24.99",
+    "final_formatted": "$2.49"
+   }
+  }
+ }
+}

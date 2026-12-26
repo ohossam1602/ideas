@@ -1,0 +1,12 @@
+<<<; picture signs jump between keyboard and pad for another |
+===
+ |
+>>>
+<<<**Gamepad advised:** two reviews say that the game itself recommends a gamepad, and many players repeat it in their first line. The shop text on Steam that I read does not mention it, so keyboard players learn it after they have paid.
+===
+**Gamepad advised:** two reviews say that the game itself recommends a gamepad, and about 30 reviews repeat the advice. The shop description on Steam that I read does not give it, so keyboard players learn it after they have paid.
+>>>
+<<<At least 35 negative reviews (4 %) speak of missing hints.
+===
+Weak guidance, together with rules that change, is named in about 4 % of the negative reviews (`09-what-players-disliked.md`, point 10).
+>>>

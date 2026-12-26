@@ -1,0 +1,76 @@
+ADDRESS: https://tontics.org/platforms/
+READ ON: 2026-12-25
+
+# Tontics: Gallery Heist Platforms — Mobile, Console & PC
+
+# Tontics: Gallery Heist platforms: where can you play it?
+
+Checked 2026-12-17 · sources at the bottom of the page
+
+Tontics: Gallery Heist runs on Windows 10/11 64-bit through Steam, and nothing else. There is no mobile, PlayStation, Xbox, Switch, Mac, Linux or Roblox version, and Steam Deck support is not confirmed either way as of 17 Dec 2026.
+
+A thief passes the reception desk while a guard walks the white gallery. Screenshot from the Steam store page.
+
+## Platform status table
+
+Status as of 2026-12-17. "Sources" counts independent sources that agree.
+| Platform | Playable? | What the evidence says | Status
+| Windows PC (Steam) | Yes | Steam app 5644030; Windows 10/11 64-bit; 2–8 online. Price & download | 2 sources
+| macOS | No | Steam lists Windows only | 2 sources
+| Linux | No | Steam lists Windows only | 2 sources
+| Steam Deck | Not confirmed | No Valve compatibility badge on the store page; no developer statement | Open
+| PS5 / PS4 | No | No PlayStation Store listing — console page | 2 sources
+| Xbox Series X|S / One | No | No Microsoft Store listing — console page | 2 sources
+| Nintendo Switch / Switch 2 | No | No eShop listing — console page | 2 sources
+| iOS / Android | No | No App Store or Google Play listing — mobile page | 2 sources
+| Roblox | No | Roblox results are the Notoriety Art Gallery map — Roblox page | 2 sources
+| GeForce NOW | Not at launch | Developer reply, 15 Dec 2026: may look into it after release; wiki repeats that statement | 1 source (developer statement)
+| VR | No | No VR support listed | 1 source
+| Controller | Not listed | No controller support listed; mouse and keyboard — controls | 2 sources
+
+## Is there crossplay?
+
+There is nothing to cross-play with. Steam on Windows is the only version, so everyone in a lobby is already on the same platform. What changed after launch is public lobbies: since the developer's 16 Dec 2026 update you can join strangers instead of only friends with a lobby code. That is matchmaking within Steam, not crossplay. More on multiplayer and lobbies.
+
+## Why so many people search for console and mobile versions
+
+The game spread through short NPC-disguise clips on TikTok and YouTube Shorts, which look like they could be phone games, and "gallery heist" pulls in console heist titles. Searches such as "tontics ps5 price", "tonics gallery heist on xbox" and "tontics mobile ios" all come from that mix. None of those versions exist, so there is no console price and no PS5 review to find.
+
+If you only have a phone or a console, the honest options are short: Steam Link can stream the game from your own Windows PC to a phone or TV (the PC still runs it), and cloud play through GeForce NOW is not available at launch.
+
+Two security guards in yellow vests patrol the green gallery; the HUD reads "Arrests left: 3". Screenshot from the Steam store page.
+
+## Questions people ask
+
+Is Tontics: Gallery Heist on PS5 or Xbox?
+
+No. It launched on 16 Dec 2026 for Windows PC on Steam only, and no console version has been announced.
+
+Can I play Tontics on Mac?
+
+Not natively. Steam lists Windows only; no macOS or Linux build exists.
+
+Does Tontics work on Steam Deck?
+
+Not confirmed as of 17 Dec 2026. Valve has not posted a compatibility rating and the developer has not commented.
+
+Is there crossplay?
+
+Not needed: Windows on Steam is the only platform, so all players are on the same version.
+
+## Sources
+
+I built this table from the platform flags on the Steam store page, then looked for any console, phone or Roblox listing that would contradict them and found none. Steam Deck is the one row I leave open: Valve shows no compatibility badge yet and the developer has said nothing, so I write "not confirmed" rather than guessing "unsupported".
+
+Limitation: statuses reflect what was listed on 17 Dec 2026; a port announced later would change this table.
+- Steam store page, Tontics: Gallery Heist — platform list and features (checked 2026-12-18)
+- Steam store data for app 5644030 (US region) — platform flags (Windows yes, Mac and Linux no), controller and VR listing (checked 2026-12-18)
+- Developer post: "PUBLIC LOBBIES ARE NOW LIVE!" — public lobbies update (checked 2026-12-18)
+- Developer reply: GeForce NOW at launch — GeForce NOW status (checked 2026-12-18)
+- tonticsgalleryheist.wiki (independent fan wiki) — second source for the PC-only release (checked 2026-12-18)
+- Notoriety Wiki: Art Gallery map — what the Roblox search results are (checked 2026-12-17)
+- Steam Remote Play and Steam Link — how Steam Link streaming works (checked 2026-12-18)
+
+## Keep reading
+
+Mobile (iOS / Android) No phone version. What Steam Link can and cannot do. PS5, Xbox & Switch Why console prices and reviews do not exist. Roblox Tontics vs the Notoriety Art Gallery map.

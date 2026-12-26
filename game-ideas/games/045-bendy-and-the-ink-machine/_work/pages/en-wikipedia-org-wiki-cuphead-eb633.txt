@@ -1,0 +1,513 @@
+ADDRESS: https://en.wikipedia.org/wiki/Cuphead
+READ ON: 2026-12-25
+
+# Cuphead - Wikipedia
+
+From Wikipedia, the free encyclopedia
+
+2017 video game
+
+This article is about the video game. For the titular character, see Cuphead (character).
+
+2017 video game
+| Cuphead
+| Promotional artwork with Cuphead (left) and Mugman (right)
+| Developer | Studio MDHR
+| Publisher | Studio MDHR
+| Directors | Chad Moldenhauer; Jared Moldenhauer
+| Producers | Marija Moldenhauer; Ryan Moldenhauer
+| Designer | Jared Moldenhauer
+| Programmers | Tony Coculuzzi; Eric Billingsley; Kezia Adamo; Thomas Pryde
+| Artists | Chad Moldenhauer; Marija Moldenhauer
+| Writer | Evan Skolnick
+| Composer | Kristofer Maddigan
+| Engine | Unity
+| Platforms | Windows; Xbox One; macOS; Nintendo Switch; PlayStation 4
+| Release | Windows, Xbox One; WW: September 29, 2017; macOS; WW: October 19, 2018; Nintendo Switch; WW: April 18, 2019; PlayStation 4; WW: July 28, 2020
+| Genre | Run and gun
+| Modes | Single-player, multiplayer
+
+Cuphead is a 2017 run and gun game developed and published independently by Studio MDHR. The game follows its titular cup-head character and his brother Mugman, as they make a deal with the Devil to pay casino losses by repossessing the souls of runaway debtors. In the game, up to two players control Cuphead or Mugman to fight through several levels and boss fights; the game does not have a rigid narrative structure. As the game progresses, the protagonist acquires more power and abilities, eventually facing the Devil. Players, however, can only equip a limited number of these abilities at a given time.
+
+The game's creators, brothers Chad and Jared Moldenhauer, took inspiration from the rubber hose animation style from the golden age of American animation and the surrealist qualities of the works of Walt Disney Animation Studios, Fleischer Studios, Warner Bros. Cartoons, MGM Cartoon Studio and Walter Lantz Productions. Reminiscent of the aesthetics of the 1930s and the Jazz Age, the game is noted for its animation and soundtrack. All in-game assets were created through traditional animation with deliberate human imperfections, and the soundtrack was written for and recorded with a full big band.
+
+Cuphead was announced in 2013, had a preview at E3 2014 and was released in 2017 as a timed exclusive for Microsoft's Windows and Xbox One, plus later ports to other systems. The game was a commercial success, selling 2 million copies within 2 weeks of release and 6 million in 2 years. Cuphead received universal acclaim for its art style, gameplay, soundtrack, and difficulty. Multiple outlets extolled it as one of the best video game soundtracks of all time, one of the hardest video games ever made, and one of the best games of 2017. Its many awards include a trio of Game Awards and D.I.C.E. Awards, as well as a British Academy Games Award. A DLC expansion, Cuphead: The Delicious Last Course, was released on June 30, 2022. An animated series adaptation, The Cuphead Show!, premiered in February 2022 on Netflix. An untitled sequel to the video game, as well as a spin-off, Mighty Cuphead Adventure, were announced in June 2026.
+
+## Gameplay
+
+The player, as Cuphead, fighting Captain Brineybeard. The art style is heavily based on rubber hose animation.
+
+Cuphead's gameplay is centred on continual boss fights, interspersed with run and gun levels. Each is housed in one of four worlds, with the final fight against the Devil (has 3 phases). Each boss fight includes simple, regular, and expert difficulty modes (except for the final two bosses, which lack a simple mode). Defeating a boss on regular mode is required to progress through the game and unlocks expert mode for that particular level. Most boss battles take place on land, although some involve player characters piloting aeroplanes and play like a side-scrolling shoot 'em up. The game includes role-playing elements and a branching level sequence. Player characters have infinite lives, maintaining all equipment between deaths.
+
+Equippable weapons and special abilities, referred to as Charms, can be purchased from Porkrind's Emporium, an in-game shop, using coins found in levels and the overworld. Player characters can use a slapping parry attack on objects marked in pink to various effects, the most important of them being a super meter charge that enables more powerful attacks. The super meter is represented by a row of five playing cards, and can also be charged through attacking or Charm effects. An enhanced attack can be executed at the cost of one card, with its particular form determined by the currently equipped weapon. The most powerful strikes, or Super Arts, require the Super Meter to be fully charged and will completely drain it upon use. Three Super Arts are available, one in each of the first three worlds; to earn each one, the player must enter a mausoleum and parry a horde of ghosts to stop them from reaching an urn at the centre of the screen.
+
+After completing a level, the players are ranked with a grade based on performance, determined by the time taken to complete the level, hit points left post-battle, number of parried attacks, and the number of times part of the super meter was used, in addition to the level difficulty. The levels are accessible through a top-down overworld perspective, each with its own secret areas.
+
+The game has a two-player local cooperative mode, in which either player character can return to the game after being killed if the one parries the other's soul before it rises off the screen. Cuphead's brother, Mugman, serves as an alternative skin and a potential co-op partner in the game. The DLC expansion, The Delicious Last Course, adds a new area with its own campaign, including new bosses, weapons and Charms; a third playable character is also added, Ms. Chalice, who replaces either Cuphead or Mugman when equipped with the Astral Cookie Charm. Ms. Chalice has her own unique set of moves, including a double jump, an invincible roll maneuver, and a parry dash.
+
+## Plot
+
+On Inkwell Isle, the game follows Cuphead and Mugman, two fun-loving brothers who live under the watchful eye of Elder Kettle. Against his warnings, the brothers wander off to the Devil's Casino and begin playing craps. When they go on a winning streak, the Devil appears and makes a deal, offering to give them all the money in the casino if they win the next roll and threatening to take their souls if they lose. Cuphead accepts the offer but loses by rolling snake eyes. As he and Mugman beg for mercy, the Devil offers them another deal – if the brothers can collect the "soul contracts" from his runaway debtors by midnight the next day, the Devil might spare them. After returning home and informing Elder Kettle of their predicament, he gives the brothers a potion that allows them to fire blasts of energy from their fingers and warns them that the debtors may not willingly turn in their soul contracts.
+
+The brothers travel across Inkwell Isle, fighting the debtors to obtain their contracts. As they enter the second sector of the island, Elder Kettle notices that the duo is getting stronger from their battles and urges them to make the right choice when they meet the Devil. After Cuphead and Mugman enter the third sector, King Dice, the Devil's right-hand man, reports the brothers' progress to his boss and says he is suspicious of their intentions. The Devil replies that if the brothers were to try anything, he would be ready for them.
+
+The brothers eventually collect all of the soul contracts and return to the Devil's Casino. King Dice stops them, saying that their success has caused him to lose a bet. In retaliation, he sets up an extended casino-style battle in an attempt to exact revenge. After defeating King Dice, the brothers confront the Devil, who tries to tempt them by inviting them to join him if they turn over the soul contracts. If the player chooses to do so, Cuphead and Mugman are transformed into the Devil's demonic lackeys, and the game ends. If they refuse, the Devil becomes furious with the brothers for failing to uphold their end of the bargain and battles them. Cuphead and Mugman defeat the Devil, incinerate the contracts, and return home. Learning that they have nothing to fear from the Devil anymore, the former debtors honour the brothers for their heroism as everyone celebrates.
+
+### The Delicious Last Course
+
+After freeing a spirit known as the Legendary Chalice from one of the main game's mausoleums, Cuphead and Mugman receive a summons from her to visit the distant DLC Island. Once they arrive, Chalice demonstrates an "Astral Cookie" which allows her to trade places with the brother who eats it, turning him into a spirit and temporarily bringing her back to life in a youthful form. The cookie's inventor, Chef Saltbaker, unveils his recipe for a special dessert called the Wondertart, which can give Chalice a permanent body. Saltbaker notes that several antagonistic inhabitants on the island possess the required ingredients, and the brothers set out to collect them with Chalice's help.
+
+Once the trio returns to the bakery with the ingredients, they find Saltbaker in its cellar. He reveals that the Wondertart requires a living soul baked into it to work and that he has kidnapped a member of the trio in their spiritual form, who may be any character not in play upon reaching the bakery, with the intention of using the Wondertart himself to conquer the astral plane. The remaining two engage Saltbaker in battle and defeat him, leading to the bakery's destruction and preventing the Wondertart's creation. Unwilling to let anyone else give up their soul for her benefit, Ms. Chalice decides to remain in her spiritual form until she can find a non-sacrificial way to revive herself while offering to continue helping Cuphead and Mugman when needed via the Astral Cookie.
+
+In an epilogue, Saltbaker is arrested for his crimes and sentenced to a form of community service that involves assisting the inhabitants of DLC Island with their various problems. Saltbaker changes his ways as his sentence nears its end, rebuilds his bakery once it is served, and prepares pastries for everyone, including Cuphead, Mugman, and Chalice, the latter of whom is implied to have found a way to return to life permanently as an apology.
+
+## Development
+
+Cuphead developers Danielle Johnson, Jared and Chad Moldenhauer, Jake Clark, and Hanna Abi-Hanna were at the 2018 Game Developers Conference.
+
+Cuphead is a game by Studio MDHR, a Canadian indie game development studio founded by brothers Chad and Jared Moldenhauer. The game was written by Evan Skolnick; additional animation work was contributed by Jake Clark, with programming led by Tony Coculuzzi. Its development began in 2010 using the Microsoft XNA, later switching to the Unity game engine in 2014, and it was developed from the brothers' homes in Oakville, Ontario and Regina, Saskatchewan, respectively. It was inspired by cartoons from the early days of the golden age of American animation such as those from Disney and Fleischer Studios, along with cartoonists Ub Iwerks, Grim Natwick and Willard Bowsky. Chad Moldenhauer called Fleischer Studios "the magnetic north of his art style", and particularly sought to mimic their "subversive and surrealist" elements.
+
+The Moldenhauers watched many early golden-age cartoons in their youth, largely from VHS compilations their parents supplied. Among other siblings in their Regina, Saskatchewan childhood home, the duo shared an interest in video games. They attempted a game in the style of Cuphead in 2000 but lacked the tools to continue. The brothers decided to try again after the success of the indie game Super Meat Boy, released in 2010. The character that became Cuphead descended from a 1936 Japanese propaganda animated film featuring a character with a teacup for a head. The Moldenhauers emulated the animation because they found it strange, and "right away it stuck". Before settling on him as the main character, the brothers had created many different character designs, including a kappa wearing a top hat and characters with a plate or fork for a head.
+
+Their animation techniques are similar to those of these cartoons. Chad Moldenhauer, who had previously worked in graphic design, hand-drew the animations and painted the backgrounds using watercolours, colourizing them in Photoshop. The gameplay's frame rate is sixty frames per second, while the animation runs at 24 per second, which is the standard in American film. Chad Moldenhauer saw the deliberately included human imperfections of their art design as a reaction to the perfectionism of modern pixel art. Jared Moldenhauer worked on other aspects of the game, and they discussed gameplay design together. Their studio hired a Romanian developer, a Brooklyn animator, and an Ontario jazz musician for the project. They sought to use recording processes vintage to that era. The score was composed by Kristofer Maddigan and consists of fifty-one tracks performed by jazz and big band musicians.
+
+The Moldenhauers described Cuphead as having a difficultly "retro game" core for its emphasis on gameplay over plot. Kill Screen described the developers as "obsessed" with run-and-gun fundamentals of "animations and exploits and hitboxes". They made multiple revisions to many gameplay elements, including how gameplay actions feel at the edges of platforms and how long players are disabled after receiving damage. They planned multiple difficulty levels and chose to abandon a typical damsel in distress plot for one where Cuphead perpetually creates trouble for himself. The developers planned to surpass the Guinness World Record for number of boss battles in a run-and-gun game by having more than 30, compared to the record's 25 in Alien Soldier. The game's implementation and visual design, combined with the limited number of staff, was Studio MDHR's biggest challenge; to finance and complete development, the Moldenhauers remortgaged their house.
+
+## Release
+
+Though the game was shown during the Xbox press event of Electronic Entertainment Expo 2014 to audience approval, it was not available to play and was estimated to be 40 percent complete. It was expected to be extended via expansion packs with 10 to 15 bosses each, similar to how Sonic & Knuckles added atop the Sonic series. Cuphead was released on September 29, 2017, for Windows and Xbox One, and it supports Xbox Play Anywhere. King Features Syndicate has the licensing rights to merchandise and assorted paraphernalia.
+
+The Delicious Last Course is downloadable content adding a new island, boss encounters, and a third playable character (Ms. Chalice), and was revealed at E3 2018 for release in 2019. However, the new content was pushed back into 2020 to avoid putting too much pressure and crunch time on the development team. It was further delayed due to the COVID-19 pandemic and was eventually released on June 30, 2022.
+
+A port of Cuphead for macOS was released on October 19, 2018, and advertised with an animated short titled Crisp Apples.
+
+A port for the Nintendo Switch was released on April 18, 2019. This was made possible when Microsoft approached the development team about it. A PlayStation 4 port was released on July 28, 2020.
+
+In June 2019, Tesla CEO Elon Musk announced a port for the company's Linux-based operating system on select car models, expressing his appreciation for the game. It was released in September 2019 as part of Tesla's software version 10, though only the first level was playable.
+
+## Reception
+
+Reception
+
+Aggregate scores
+| Aggregator | Score
+| Metacritic | PC: 88/100 XONE: 86/100 NS: 87/100 PS4: 86/100
+| OpenCritic | 91% recommend
+
+Review scores
+| Publication | Score
+| Destructoid | 9.5/10
+| Edge | 8/10
+| Electronic Gaming Monthly | 9.5/10
+| Game Informer | 8/10
+| GameSpot | 8/10
+| GamesRadar+ | 5/5
+| Giant Bomb | 5/5
+| IGN | 8.8/10
+| PC Gamer (US) | 86/100
+| Polygon | 8.5/10
+| VideoGamer.com | 8/10
+
+The Delicious Last Course
+
+Aggregate scores
+| Aggregator | Score
+| Metacritic | PC: 89/100 PS4: 86/100 XONE: 92/100 NS: 88/100
+| OpenCritic | 99% recommend
+
+Review scores
+| Publication | Score
+| Destructoid | 9/10
+| Game Informer | 8.8/10
+| GameSpot | 9/10
+| Hardcore Gamer | 4/5
+| IGN | 9/10
+| Nintendo Life | 9/10
+| NME | 4/5
+| PC Gamer (US) | 78/100
+| PCMag | 4/5
+| Push Square | 8
+| The Guardian | 5/5
+
+Ben Kuchera of Polygon wrote that Cuphead was one of the five most interesting reveals at Microsoft's E3 2014 press conference, even though he knew little about the game apart from its aesthetic. He said it "stood out immediately" and that everyone in the website's press room viscerally reacted to the trailer. Cuphead won the IGN Best Xbox One game at E3 award in 2015, and "Best Indie Game" at the Gamescom 2015 Awards. It was nominated as "Best Independent Game" at the E3 2016 Game Critics Awards.
+
+Cuphead received "generally favorable" reviews, according to review aggregator website Metacritic. Its difficulty was noted by several media outlets. Destructoid's Brett Makedonski welcomed the high difficulty, which he noted as "tough but fair". Based on "exhaustive" pattern recognition, he said it ultimately relied on muscle memory, rather than reaction. He thought structuring the game around boss battles was well executed, and that each boss encounter held "different and special and memorable" traits. Praising the 1930s aesthetics as cohesive, he found the jazz-based soundtrack to be "similarly fabulous". He said the "eight-direction firing radius" was "clunky and awkward". Though dying 188 times in his playthrough, Ray Carsillo at EGMNow was not frustrated by the difficulty, but rather was motivated to "dig my heels in deeper". He lauded the "gorgeous" hand-drawn visuals, surpassed only by the gameplay, which goes "beyond pattern recognition". Peter Brown of GameSpot opined that combating enemies provided a considerably rewarding experience. He described the cartoon aesthetic as charming, infusing "color and expression" and a "true recreation" of hand-drawn cel animation. He relished the quick loading times, which support trial-and-error tactics. Though he saw "the fear of the unexpected" as part of Cuphead's thrill, he disparaged its failure to identify progress and capability.
+
+Lucas Sullivan at GamesRadar+ wrote that Cuphead "stands tall among the best 2D shooters of all time", and that the gameplay demands patient pattern recognition, but which is not frustrating and would reward players "tenfold". Sullivan called the animation adorable, with a wealth of detail in the watercolour backdrops, which worked well with the gameplay. Giant Bomb's Ben Pack remarked that playing the game yielded one of his most enjoyable gaming experiences, citing the combination of "brutal" platforming and an "exceptionally well realized" art style. Joe Skrebels of IGN declared every scene a "masterwork" and commended the sound work, calling it an "ideal match" to the aesthetics. He called platforming battles the most imaginative part, and the lack of enemy health bars its "smartest" and "most devilish" feature. He found the battles rewarding and "one of 'Cuphead's greatest strengths". He said the "run 'n' gun, left-to-right platforming" lacked inventiveness, and criticized the "parry system" and control scheme. Chris Schilling of PC Gamer liked the "reliable jump and dash" controls with "nimble and responsive" handling. Schilling explained that certain random elements meant "you can't simply learn patterns by rote and rely entirely on muscle memory". Chris Plante of Polygon said the game educates the player in strategy through trial and error. He enjoyed the "crucial" and "relatively forgiving" parrying system more than the various attacks. He complained that the final bosses diminished the game's greatest features, and that the difficulty "eventually goes too far". Colm Ahern of VideoGamer.com wrote, "Cuphead will best most games in how it looks and sounds, and defeating that boss that you once deemed unbeatable is glorious." He criticized the final bosses, saying that the challenge was "a step too far".
+
+### Sales
+
+In the first two weeks of release, more than one million copies of Cuphead were sold worldwide. Sales reached more than four million by July 2019, and five million by its second anniversary of release. By the time it was released for the PlayStation 4 in July 2020, it had reached 6 million sales.
+
+Cuphead: The Delicious Last Course accumulated a total of one million sales within less than two weeks of its launch. In December, MDHR said that it sold over two million copies.
+
+### Awards
+
+Entertainment Weekly placed Cuphead fifth on the list of its "Best Games of 2017", GamesRadar+ ranked it ninth on its list of the 25 Best Games of 2017", and Polygon ranked it 14th on its list of the "50 best games of 2017". In Game Informer's Reader's Choice Best of 2017 Awards, the game won the "Best Microsoft Game" and "Best Co-op Multiplayer" categories, and got third place for "Best Action Game". The website also gave it the awards for "Best Microsoft Exclusive" in its "Best of 2017 Awards", and for "Best Bosses" in its 2017 Action Game of the Year Awards. EGMNow ranked the game at #2 on its list of the 25 best games of 2017. The Verge named it one of its 15 best video games of 2017.
+
+Cuphead was nominated for "Breakout Game of the Year" in PC Gamer's 2017 Game of the Year Awards, and won the award for "Best Xbox One Game" in Destructoid's Game of the Year Awards 2017. It won "Best Xbox One Game" and "Best Art Direction" in IGN's Best of 2017 Awards, whereas its other nominations were for "Game of the Year", "Best PC Game", "Best Platformer", "Best Original Music", and "Best Multiplayer". It won "Best Looking Game" and "Best Style", and was runner-up for "Best Shopkeeper" for the character Porkrind, "Best Music", "Best Debut", and "Game of the Year" at Giant Bomb's Game of the Year 2017 Awards. The game won all six awards for "Animation, Artistic", "Art Direction, Period Influence", "Character Design", "Control Precision", "Game, Original Family" and "Original Light Mix Score, New IP" at the 17th Annual NAVGTR Awards, while The Delicious Last Course was nominated for the "Outstanding Animation, Artistic", "Outstanding Art Direction, Period Influence", "Outstanding Character Design", "Outstanding Game, Franchise Family", and "Outstanding Original Light Mix Score, Franchise" awards at the 22nd Annual NAVGTR Awards, winning only three of them ("Outstanding Animation, Artistic", "Outstanding Game, Franchise Family", and "Outstanding Original Light Mix Score, Franchise").
+
+In the week of September 14, 2019, the album Selected Tunes from Cuphead topped the Jazz Albums Billboard charts. It became the first video game to do so. It was also ranked #1 on the Billboard Traditional Jazz and #6 on the Billboard Vinyl Charts that week. The game was awarded a Guinness World Record for being the first game to reach first place on a Billboard chart.
+
+List of awards and nominations for Cuphead
+| Year | Award | Category | Result | Ref.
+| 2017 | Golden Joystick Awards | Best Visual Design | Won |
+| Best Xbox Game of the Year | Won
+| The Game Awards 2017 | Best Art Direction | Won |
+| Best Independent Game | Won
+| Best Debut Indie Game | Won
+| Best Score/Music | Nominated
+| Best Action Game | Nominated
+| 2018 | 45th Annie Awards | Outstanding Achievement for Character Animation in a Video Game (Hanna Abi-Hanna) | Won |
+| Outstanding Achievement for Character Animation in a Video Game (Tina Nawrocki) | Nominated
+| 21st Annual D.I.C.E. Awards | Game of the Year | Nominated |
+| Action Game of the Year | Nominated
+| Outstanding Achievement in Animation | Won
+| Outstanding Achievement in Art Direction | Won
+| Outstanding Achievement in Original Music Composition | Won
+| SXSW Gaming Awards | Excellence in Musical Score | Nominated |
+| Excellence in Visual Achievement | Nominated
+| Excellence in Animation | Won
+| Excellence in Art | Won
+| Most Promising New Intellectual Property | Nominated
+| Excellence in Design | Nominated
+| Independent Games Festival Awards | Excellence in Visual Art | Nominated |
+| Excellence in Audio | Nominated
+| Game Developers Choice Awards | Best Audio | Nominated |
+| Best Debut (Studio MDHR) | Won
+| Best Visual Art | Won
+| Cartoons on the Bay Pulcinella Awards 2018 | Interactive Media | Won |
+| 14th British Academy Games Awards | Artistic Achievement | Nominated |
+| Debut Game | Nominated
+| Music | Won
+| Original Property | Nominated
+| 2018 Webby Awards | Action | Nominated |
+| Best Art Direction | Won
+| Best Visual Design (People's Voice) | Won
+| Develop Awards | Sound Design (Sweet Justice Sound) | Nominated |
+| The Independent Game Developers' Association Awards | Best Arcade Game | Nominated |
+| Visual Design | Nominated
+| 2022 | Golden Joystick Awards | Best Game Expansion (The Delicious Last Course) | Won |
+| 2023 | 26th Annual D.I.C.E. Awards | Outstanding Achievement in Animation (The Delicious Last Course) | Nominated |
+| 50th Annie Awards | Best Character Animation - Video Game (The Delicious Last Course) | Won |
+| 19th British Academy Games Awards | Music (The Delicious Last Course) | Nominated |
+
+## Legacy
+
+### Merchandise
+
+Since its release, Cuphead has expanded into a broader brand encompassing various forms of licensed merchandise, including accessories and collectibles. In 2019, McFarlane Toys launched a series of Cuphead-themed construction sets. The following year, in 2020, Arby's released limited-edition toys and papercrafts inspired by Cuphead characters in select locations. In 2022, Youtooz released a line of limited-edition Cuphead figures. That same year, Studio MDHR collaborated with Zara on a Cuphead-themed clothing collection. In 2023, Good Smile Company released Nendoroid figures of Cuphead and Mugman.
+
+### Cultural impact
+
+Cuphead has been referenced and featured in other video games. In 2018, the co-creator of Bendy and the Ink Machine expressed interest in a crossover with Cuphead in an interview. In the 2018 fighting game Super Smash Bros. Ultimate, a Cuphead Mii Fighter costume was added via downloadable content in January 2020, accompanied by the boss level theme "Floral Fury". Four Cuphead-themed "spirits" were added to the game in February 2020. The game Fall Guys released Cuphead and Mugman costumes in 2021. In 2022, a Ms. Chalice costume was released in the game as well.
+
+Cuphead has appeared in exhibitions and promotional media. In 2021, a 3D-printed zoetrope based on the game was displayed at The Story of the Moving Image exhibition at the Australian Centre for the Moving Image in Melbourne. The exhibit, created by Studio MDHR, used strobing light to animate individual character models, depicting scenes such as Cuphead jumping into a bucket of paint, King Dice dancing, and Mugman and Ms. Chalice avoiding attacks from the Devil. In 2022, Cuphead made an appearance in a GEICO advertisement. The Japanese physical release of Cuphead in April 2023 featured cover art by Yoshitaka Amano, who produced an original illustration of the game's characters in his signature style. The release attracted attention online and was well received by fans.
+
+Cuphead has influenced other creative works and is credited with contributing to the revival of rubber hose animation in video games, a loose-limbed, physics-defying style popularized by Fleischer Studios during the Great Depression. Writing for GamingBible, Sam Cawley described Cuphead as one of the titles that helped reintroduce this distinctive aesthetic into the “mainstream”. The Michigan Daily's Isabella Casagrande similarly observed that rubber hose animation experienced a resurgence in the late 2010s following the success of games such as Cuphead. Grant St. Clair of Boing Boing further characterized the game as inspiring a “wave of rubber hose–style games”. PCGamesN‘s Anthony McGlynn described Cuphead as a “standard-bearer” for developers adopting early 20th-century animation styles, particularly in projects with darker or more subversive themes. Following the release of Cuphead, several subsequent titles have drawn direct inspiration from the game. Enchanted Portals (2023), developed by Xixo Games Studio, is a run-and-gun title influenced by Cuphead. Mystic Clockwork Studio’s upcoming title Exil was also inspired by Cuphead during its development. Other games that have drawn comparisons include Acecraft (2025), Bad Cheese (2025), Mouse: P.I. for Hire (2026), and Toonsouls (2026).
+
+## Sequels
+
+### Mighty Cuphead Adventure
+
+In June 2026, Studio MDHR revealed Mighty Cuphead Adventure at Summer Game Fest 2026. According to Studio MDHR, the game was programmed in Assembly language with the original Sega Master System in mind. Mighty Cuphead Adventure is set to be released on the Sega Master System, PlayStation 5, Xbox Series X and Series S, Nintendo Switch 2, and Windows.
+
+According to Video Games Chronicle, Studio MDHR said, "That's right, this is a brand-new, riveting Cuphead video game that will bring the most advanced 8-bit action platforming to life on your television set in 32 dazzling colors."
+
+Chad Moldenhauer said in a statement that, "When it came time to peel back the curtain and share a little bit about what we've been up to, we couldn't imagine a more fun way to do so than with today's Special Bulletin." He also noted that Toronto’s Stop Motion Department and the Continue Agency are playing a part in development.
+
+Unlike the boss-rush structure of the original game, Mighty Cuphead Adventure is planned to be a fast-paced 2D side-scrolling platformer. The player controls Cuphead or Mugman in single-player or local two-player cooperative modes; there is also speculation that other characters such as Ms. Chalice and Elder Kettle will be featured as playable characters.
+
+As shown in teasers, some of the bosses in the 2017 video game Cuphead will return as fights. The game's art style features an arcade style in an 8-bit, 32-colour palette, similar to that of Castle of Illusion.
+
+## Other media
+
+### Books
+
+Since 2019, Dark Horse Comics has been developing Cuphead graphic novels. The first one, Cuphead Volume 1: Comic Capers & Curios, was released in August 2020. Cuphead Vol. 2: Cartoon Chronicles & Calamities was released in March 2021. In August 2024, the third graphic novel Cuphead Volume 3: Colorful Crack-Ups & Chaos was released. A novel was also released in March 2020 by Studio MDHR.
+
+### Tabletop game
+
+A tabletop game, Cuphead: Fast Rolling Dice Game, was released in 2021, featuring a companion app for iOS and Android that plays music and calculates the score.
+
+### The Cuphead Show!
+
+Main article: The Cuphead Show!
+
+The Cuphead Show!, an animated series based on the game and produced by Netflix Animation, was announced in July 2019. The show does not use pen-and-paper animation as the game does; instead, it uses digital animation. Chad and Jared Moldenhauer serve as executive producers alongside CJ Kettler from King Features Syndicate. The series premiered on February 18, 2022. On August 19, 2022, the 13-episode second season was released worldwide. The 11-episode third season was released on November 18, 2022.
+
+## References
+- ↑ "Cuphead in the Delicious Last Course critic reviews". www.metacritic.com. Retrieved March 11, 2024.
+- 1 2 3 4 5 Suszek, Mike (January 4, 2014). "1930s cartoon-inspired Cuphead targeting late 2014 on PC". Engadget (Joystiq). AOL Tech. Archived from the original on August 8, 2014. Retrieved January 16, 2018.
+- 1 2 3 4 5 6 Purdom, Clayton (July 3, 2014). "Cuphead is roughly 40% done, but hey, it's gonna be a trilogy". Kill Screen. Archived from the original on August 8, 2014. Retrieved December 20, 2021.
+- 1 2 3 Pitcher, Jenna (June 9, 2014). "Cuphead is a game. Watch it, view it". Polygon. Vox Media. Archived from the original on August 4, 2014. Retrieved August 2, 2014.
+- ↑ Lada, Jenni (April 19, 2019). "Cuphead Update Lets People Choose Between Being Cuphead Or Mugman". Siliconera. Archived from the original on March 21, 2022. Retrieved March 21, 2022.
+- ↑ "Review: CCuphead-theDelicious Last Course - Short, Sweet, and Utterly Essential". July 4, 2022. Archived from the original on July 9, 2022. Retrieved July 10, 2022.
+- ↑ "Evan Skolnick | University of Silicon Valley". usv.edu. Retrieved October 10, 2023.
+- ↑ "Cuphead Team". StudioMDHR. Archived from the original on April 25, 2016. Retrieved April 25, 2016.
+- ↑ Schmidt, Ryan (April 7, 2017). "Interview with Cuphead's Lead Developer". Game Developer. Archived from the original on August 27, 2021. Retrieved April 7, 2017.
+- ↑ Gilbert, Ben (July 10, 2014). "Cuphead: Bringing 1930s style to 21st century games". Engadget. AOL Tech. Archived from the original on July 10, 2015. Retrieved July 3, 2015.
+- ↑ Dornbush, Jonathon (October 11, 2016). "Cuphead Delayed to 2017". IGN. Ziff Davis. Archived from the original on October 12, 2016. Retrieved October 12, 2016.
+- ↑ "Studio MDHR Presskit". www.studiomdhr.com. Archived from the original on November 20, 2017. Retrieved November 20, 2017.
+- 1 2 3 4 5 6 Purdom, Clayton (July 14, 2014). "Where Did Cuphead Come From?". Kill Screen. Archived from the original on August 8, 2014. Retrieved August 2, 2014.
+- ↑ "See How 'Cuphead's' Incredible Cartoon Graphics Are Made". Time. Retrieved May 27, 2020.
+- ↑ Callaham, John (April 13, 2016). "Check out how the Cuphead team brings its animations to life". Windows Central. Archived from the original on April 16, 2016. Retrieved April 13, 2016.
+- ↑ "High Scores: Kristofer Maddigan's Big Band Soundtrack for "Cuphead"". Bandcamp Daily. January 18, 2018. Archived from the original on April 2, 2019. Retrieved April 2, 2019.
+- ↑ Fillari, Alessandro (November 11, 2017). "How Cuphead's Devs Gambled On A Dream". GameSpot. Archived from the original on November 13, 2017. Retrieved November 13, 2017.
+- ↑ Alexandra, Heather (November 3, 2017). "Cuphead Developers Talk Cut Bosses And What's In The Cups". Kotaku. Archived from the original on November 12, 2017. Retrieved November 13, 2017.
+- ↑ Hall, Charlie (July 4, 2017). "Cuphead won't be coming to PlayStation 4". Polygon. Archived from the original on July 4, 2017. Retrieved July 4, 2017.
+- ↑ "KING FEATURES SYNDICATE TO REPRESENT CUPHEAD FOR LICENSING". King Features Syndicate. April 12, 2017. Archived from the original on June 4, 2018. Retrieved June 4, 2018.
+- ↑ Grant, Christopher (June 10, 2018). "Cuphead DLC, The Delicious Last Course, coming in 2019". Polygon. Archived from the original on June 12, 2018. Retrieved June 10, 2018.
+- ↑ McCafferty, Ryan (July 2, 2019). "Cuphead: The Delicious Last Course DLC Delayed Until 2020, New Trailer Released". IGN. Archived from the original on July 2, 2019. Retrieved July 2, 2019.
+- ↑ Romano, Sal (November 25, 2020). "Cuphead DLC 'The Delicious Last Course' delayed to 2021". Gematsu. Archived from the original on November 25, 2020. Retrieved November 25, 2020.
+- ↑ Purslow, Matt (December 10, 2021). "Cuphead: The Delicious Last Course DLC Release Date Announced". IGN. Archived from the original on December 10, 2021. Retrieved December 10, 2021.
+- ↑ Soto, Fran (October 19, 2018). "Cuphead Celebrates Mac Launch in "Crisp Apples" Short". Hardcore Gamer. Archived from the original on October 21, 2018. Retrieved October 21, 2018.
+- ↑ Plante, Chris (March 20, 2019). "Cuphead is coming to Nintendo Switch in April". Polygon. Archived from the original on March 21, 2019. Retrieved March 20, 2019.
+- ↑ Bloodworth, Daniel (March 21, 2019). "Daniel Bloodworth on Twitter: "Oh yeah , I was talking to one of the Cuphead devs yesterday and he said that it was Microsoft actually approached them and asked if they'd like to make a Switch version. Crazy stuff." / Twitter". Twitter. Archived from the original on May 26, 2022. Retrieved September 14, 2019.
+- ↑ Denzer, TJ (July 28, 2020). "Cuphead gets a surprise launch on PS4 today". Shacknews. Archived from the original on July 28, 2020. Retrieved July 28, 2020.
+- ↑ McCaffrey, Ryan (June 2, 2019). "Cuphead Will Be Playable in Tesla Model 3, Model S, and Model X Cars". IGN. Archived from the original on June 2, 2019. Retrieved June 2, 2019.
+- ↑ Holt, Kris (September 26, 2019). "Tesla update with Netflix, 'Cuphead' and Smart Summon is rolling out now". Engadget. Archived from the original on September 27, 2019. Retrieved September 27, 2019.
+- ↑ Yin-Poole, Wesley (September 28, 2019). "You can now play Cuphead on a Tesla". Eurogamer. Archived from the original on September 28, 2019. Retrieved September 28, 2019.
+- 1 2 "Cuphead for PC Reviews". Metacritic. CBS Interactive. Archived from the original on October 2, 2017. Retrieved October 2, 2017.
+- 1 2 "Cuphead for Xbox One Reviews". Metacritic. CBS Interactive. Archived from the original on September 25, 2017. Retrieved September 29, 2017.
+- 1 2 "Cuphead for Switch Reviews". Metacritic. CBS Interactive. Archived from the original on April 29, 2019. Retrieved April 18, 2019.
+- 1 2 "Cuphead for PlayStation 4 Reviews". Metacritic. CBS Interactive. Archived from the original on January 10, 2021. Retrieved July 28, 2020.
+- ↑ "Cuphead". OpenCritic. Retrieved October 31, 2025.
+- 1 2 Makendonski, Brett (September 29, 2017). "Review: Cuphead". Destructoid. Archived from the original on October 16, 2017. Retrieved September 29, 2017.
+- ↑ "Cuphead". Edge. No. 313. Future. November 9, 2017. pp. 114–115. ISSN 1350-1593.
+- 1 2 Carsillo, Ray (October 4, 2017). "Cuphead review". EGMNow. Archived from the original on October 4, 2017. Retrieved October 4, 2017.
+- ↑ Cork, Jeff (October 2, 2017). "Cuphead". Game Informer. Archived from the original on April 23, 2019. Retrieved March 20, 2019.
+- 1 2 Brown, Peter (September 29, 2017). "Cuphead Review". GameSpot. Archived from the original on September 29, 2017. Retrieved September 29, 2017.
+- 1 2 Sullivan, Lucas (September 29, 2017). "Cuphead review: 'Stands tall among the best 2D shooters of all time'". GamesRadar. Archived from the original on September 29, 2017. Retrieved September 29, 2017.
+- 1 2 Pack, Ben (October 12, 2017). "Review: Cuphead". Giant Bomb. Archived from the original on October 14, 2017. Retrieved October 12, 2017.
+- 1 2 Skrebels, Joe (October 2, 2017). "Cuphead review". IGN. Archived from the original on October 2, 2017. Retrieved October 2, 2017.
+- 1 2 Schilling, Chris (October 2, 2017). "Cuphead review". PC Gamer. Archived from the original on October 2, 2017. Retrieved October 2, 2017.
+- 1 2 Plante, Chris (September 29, 2017). "Cuphead review". Polygon. Archived from the original on September 29, 2017. Retrieved September 29, 2017.
+- 1 2 Ahern, Colm (October 2, 2017). "Cuphead review". VideoGamer.com. Archived from the original on October 5, 2017. Retrieved October 2, 2017.
+- ↑ "Cuphead in the Delicious Last Course for PC Reviews". Metacritic. Archived from the original on November 30, 2022. Retrieved November 30, 2022.
+- ↑ "Cuphead in the Delicious Last Course for PlayStation 4 Reviews". Metacritic. Archived from the original on November 30, 2022. Retrieved November 30, 2022.
+- ↑ "Cuphead in the Delicious Last Course for Xbox One Reviews". Metacritic. Archived from the original on November 30, 2022. Retrieved November 30, 2022.
+- ↑ "Cuphead in the Delicious Last Course for Switch Reviews". Metacritic. Archived from the original on November 30, 2022. Retrieved November 30, 2022.
+- ↑ "Cuphead: The Delicious Last Course". OpenCritic. Retrieved October 31, 2025.
+- ↑ Carter, Chris (June 30, 2022). "Review: Cuphead: The Delicious Last Course". Destructoid. Archived from the original on November 30, 2022. Retrieved November 30, 2022.
+- ↑ Stewart, Marcus (June 30, 2022). "Cuphead: The Delicious Last Course Review - Tasty Sips From A Worthy Grail". Game Informer. Archived from the original on June 30, 2022. Retrieved November 30, 2022.
+- ↑ Petite, Steven (June 30, 2022). "Cuphead: The Delicious Last Course Review - More Than A Cherry On Top". GameSpot. Archived from the original on November 30, 2022. Retrieved November 30, 2022.
+- ↑ LeClair, Kyle (June 30, 2022). "Review: Cuphead: The Delicious Last Course". Hardcore Gamer. Archived from the original on November 30, 2022. Retrieved November 30, 2022.
+- ↑ Saltzman, Mitchell (June 30, 2022). "Cuphead: The Delicious Last Course Review". IGN. Archived from the original on November 30, 2022. Retrieved November 30, 2022.
+- ↑ Scullion, Chris (July 4, 2022). "Review: Cuphead - The Delicious Last Course - Short, Sweet, And Utterly Essential". Nintendo Life. Archived from the original on July 9, 2022. Retrieved November 30, 2022.
+- ↑ Brown, Andy (July 2, 2022). "'Cuphead - The Delicious Last Course' review: a real high-class bout". NME. Archived from the original on November 30, 2022. Retrieved November 30, 2022.
+- ↑ Bailes, Jon (June 30, 2022). "Cuphead: The Delicious Last Course review". PC Gamer. Archived from the original on November 30, 2022. Retrieved November 30, 2022.
+- ↑ Minor, Jordan (July 20, 2022). "Cuphead: The Delicious Last Course (for Nintendo Switch) Review". PCMag. Archived from the original on November 30, 2022. Retrieved November 30, 2022.
+- ↑ Hughes, Elysia (July 13, 2022). "Cuphead: The Delicious Last Course review – a mind-bending feast for the senses". The Guardian. Archived from the original on November 30, 2022. Retrieved November 30, 2022.
+- ↑ Kuchera, Ben (June 9, 2014). "Five of the most interesting reveals of the Xbox press conference". Polygon. Vox Media. Archived from the original on August 4, 2014. Retrieved August 2, 2014.
+- ↑ "IGN's Best of E3 2015 Awards". IGN. Ziff Davis. June 16, 2015. Archived from the original on June 27, 2015. Retrieved July 2, 2015.
+- ↑ Coone, Sharon (August 7, 2015). "Gamescom 2015 Award Winners Announced; Star Wars Battlefront Cleans Up". Twinfinite. Archived from the original on March 16, 2018. Retrieved March 16, 2018.
+- ↑ Hussain, Tamoor (June 29, 2016). "Battlefield 1 Leads E3 Game Critics Nominees". GameSpot. Archived from the original on August 12, 2017. Retrieved November 20, 2017.
+- ↑ White, Sam (October 9, 2017). "Cuphead review: come for the 1930s visuals, stay for the hard-earned thrills". The Guardian. ISSN 0261-3077. Archived from the original on October 16, 2017. Retrieved October 17, 2017.
+- ↑ Webster, Andrew (October 3, 2017). "Cuphead, Ruiner, and the joy of really hard games". The Verge. Vox Media. Archived from the original on October 15, 2017. Retrieved October 17, 2017.
+- 1 2 3 Shanley, Patrick (July 9, 2019). "Netflix to Adapt 'Cuphead' Into Animated Comedy Series". The Hollywood Reporter. Archived from the original on July 9, 2019. Retrieved July 9, 2019.
+- ↑ Boudreau, Ian (September 29, 2019). "Cuphead celebrates 5 million copies sold with a birthday sale". PCGamesN. Archived from the original on September 29, 2019. Retrieved September 29, 2019.
+- ↑ Minotti, Mike (July 28, 2020). "Cuphead launches on PS4". Venture Beat. Archived from the original on July 28, 2020. Retrieved July 28, 2020.
+- ↑ "Cuphead DLC 'The Delicious Last Course' sales top one million". Gematsu. July 12, 2022. Archived from the original on July 16, 2022. Retrieved July 12, 2022.
+- ↑ Norman, Jim (December 14, 2022). "Cuphead - The Delicious Last Course Serves Up Two Million Sales". Nintendo Life. Retrieved April 9, 2025.
+- ↑ "Cuphead: The Delicious Last Course Has Sold Over 2 Million Units". gamingbolt.com. Retrieved April 9, 2025.
+- ↑ Ngan, Liv (December 14, 2022). "Cuphead's Delicious Last Course sells 2m copies". Eurogamer.net. Retrieved April 9, 2025.
+- ↑ Morales, Aaron; Abrams, Natalie (December 29, 2017). "The Year's Best Games". Entertainment Weekly. No. 1496–97. pp. 92–94. Archived from the original on December 28, 2017. Retrieved December 27, 2017.
+- ↑ GamesRadar staff (December 22, 2017). "The best games of 2017: Page 2". GamesRadar+. Archived from the original on January 2, 2018. Retrieved January 2, 2018.
+- ↑ Polygon staff (December 18, 2017). "The 50 best games of 2017". Polygon. Archived from the original on February 26, 2018. Retrieved February 11, 2018.
+- ↑ Cork, Jeff (January 4, 2018). "Reader's Choice Best of 2017 Awards". Game Informer. Archived from the original on January 6, 2018. Retrieved January 6, 2018.
+- ↑ Cork, Jeff (January 4, 2018). "Reader's Choice Best of 2017 Awards (Page 2)". Game Informer. Archived from the original on January 7, 2018. Retrieved January 6, 2018.
+- ↑ Game Informer staff (January 4, 2018). "Game Informer's Best of 2017 Awards". Game Informer. Archived from the original on January 6, 2018. Retrieved January 5, 2018.
+- ↑ Miller, Matt (January 5, 2018). "2017 Action Game of the Year Awards (Page 3)". Game Informer. Archived from the original on January 6, 2018. Retrieved January 5, 2018.
+- ↑ EGM staff (December 31, 2017). "EGM's Best of 2017: Part Five: #5 ~ #1". EGMNow. Archived from the original on January 7, 2018. Retrieved January 12, 2018.
+- ↑ Verge staff (December 15, 2017). "The 15 best games of 2017". The Verge. Archived from the original on December 15, 2017. Retrieved June 30, 2018.
+- ↑ PC Gamer staff (December 8, 2017). "Games of the Year 2017: The nominees". PC Gamer. Archived from the original on January 6, 2018. Retrieved December 31, 2017.
+- ↑ Makedonski, Brett (December 18, 2017). "Destructoid's award for Best Xbox One Game of 2017 goes to..." Destructoid. Archived from the original on January 7, 2018. Retrieved January 3, 2018.
+- ↑ "Best of 2017 Awards: Best Xbox One Game". IGN. November 29, 2017. Archived from the original on December 20, 2017. Retrieved December 21, 2017.
+- ↑ "Best of 2017 Awards: Best Art Direction". IGN. November 30, 2017. Archived from the original on December 16, 2017. Retrieved December 21, 2017.
+- ↑ "Best of 2017 Awards: Game of the Year". IGN. November 28, 2017. Archived from the original on October 6, 2018. Retrieved December 21, 2017.
+- ↑ "Best of 2017 Awards: Best PC Game". IGN. November 30, 2017. Archived from the original on December 25, 2017. Retrieved December 21, 2017.
+- ↑ "Best of 2017 Awards: Best Platformer". IGN. November 30, 2017. Archived from the original on December 31, 2017. Retrieved December 21, 2017.
+- ↑ "Best of 2017 Awards: Best Original Music". IGN. November 30, 2017. Archived from the original on March 27, 2019. Retrieved December 21, 2017.
+- ↑ "Best of 2017 Awards: Best Multiplayer". IGN. November 30, 2017. Archived from the original on December 22, 2017. Retrieved December 21, 2017.
+- ↑ Giant Bomb staff (December 25, 2017). "Game of the Year 2017 Day One: Old, Disappointing, Shopkeepers, and Looks". Giant Bomb. Archived from the original on December 26, 2017. Retrieved December 25, 2017.
+- ↑ Giant Bomb staff (December 26, 2017). "Game of the Year 2017 Day Two: Music, Surprise, Multiplayer, and Mess". Giant Bomb. Archived from the original on March 28, 2019. Retrieved December 27, 2017.
+- ↑ Giant Bomb staff (December 28, 2017). "Game of the Year 2017 Day Four: Debut, New Characters, Story, and Styyyyyyyyyyyyyyyyyle". Giant Bomb. Archived from the original on March 27, 2019. Retrieved December 28, 2017.
+- ↑ Giant Bomb staff (December 29, 2017). "Game of the Year 2017 Day Five: Best, Worst, Cast, and Capture". Giant Bomb. Archived from the original on March 27, 2019. Retrieved December 29, 2017.
+- ↑ "HORIZON ZERO DAWN WINS 7 NAVGTR AWARDS; SUPER MARIO ODYSSEY TAKES GAME OF THE YEAR". NAVGTR. March 13, 2018. Archived from the original on December 23, 2019. Retrieved February 8, 2023.
+- ↑ "Elden Ring wins Game of the Year from NAVGTR®". NAVGTR. February 14, 2023. Archived from the original on February 17, 2023. Retrieved February 17, 2023.
+- ↑ Billboard (September 14, 2019). "Jazz Music: Top Jazz Albums & Songs Chart". Billboard. Archived from the original on September 11, 2019. Retrieved September 19, 2019.
+- ↑ Andy Chalk (September 11, 2019). "Cuphead's soundtrack hits number 1 on the Billboard jazz charts". PC Gamer. Retrieved April 9, 2025.
+- ↑ Jordan Gerblick (September 18, 2019). "Cuphead has the first video game soundtrack to hit number 1 on Billboard's Jazz charts". gamesradar. Retrieved April 9, 2025.
+- ↑ "Cuphead's OST album beats Michael Bublé's Love album on the Billboard charts | ONE Esports". www.oneesports.gg. September 18, 2019. Retrieved April 9, 2025.
+- ↑ "Traditional Jazz Albums (14 September 2019)". Billboard. September 14, 2019. Retrieved April 9, 2025.
+- ↑ "Vinyl Albums (14 September 2019)". Billboard. September 14, 2019. Retrieved April 9, 2025.
+- ↑ Sheehan, Gavin (September 12, 2019). ""Cuphead" Soundtrack Hits #1 On The Billboard Jazz Charts". bleedingcool.com. Retrieved April 9, 2025.
+- ↑ "First videogame soundtrack to reach No.1 on a US Billboard chart". Guinness World Records. Retrieved April 9, 2025.
+- ↑ VideoGamer.com staff (November 17, 2017). "Zelda: Breath of the Wild & Horizon: Zero Dawn among big Golden Joysticks winners". VideoGamer.com. Archived from the original on November 19, 2017. Retrieved November 18, 2017.
+- ↑ Makuch, Eddie (December 8, 2017). "The Game Awards 2017 Winners Headlined By Zelda: Breath Of The Wild's Game Of The Year". GameSpot. Archived from the original on December 9, 2017. Retrieved January 9, 2018.
+- ↑ Grubb, Jeff (December 8, 2017). "Cuphead wins its biggest prize: the praise of Canadian prime minister Justin Trudeau". Venture Beat. Archived from the original on December 9, 2017. Retrieved December 8, 2017.
+- ↑ Giardina, Carolyn (February 4, 2018). "Annie Awards: Coco Tops the Animation Celebration". The Hollywood Reporter. Archived from the original on February 4, 2018. Retrieved April 20, 2023.
+- ↑ Makuch, Eddie (January 14, 2018). "Game Of The Year Nominees Announced for DICE Awards". GameSpot. Archived from the original on January 31, 2018. Retrieved January 17, 2018.
+- ↑ Makuch, Eddie (February 22, 2018). "Legend Of Zelda: Breath Of The Wild Wins Game Of The Year At DICE Awards". GameSpot. Archived from the original on February 23, 2018. Retrieved February 23, 2018.
+- ↑ McNeill, Andrew (January 31, 2018). "Here Are Your 2018 SXSW Gaming Awards Finalists!". SXSW. Archived from the original on February 1, 2018. Retrieved January 31, 2018.
+- ↑ IGN Studios (March 17, 2018). "2018 SXSW Gaming Awards Winners Revealed". IGN. Archived from the original on March 18, 2018. Retrieved March 18, 2018.
+- ↑ Faller, Patrick (January 5, 2018). "Independent Games Festival Awards Nominees Announced". GameSpot. Archived from the original on January 7, 2018. Retrieved January 6, 2018.
+- ↑ Chan, Stephanie (March 21, 2018). "Night in the Woods wins the grand prize at the Independent Games Festival". Venture Beat. Archived from the original on March 22, 2018. Retrieved March 21, 2018.
+- ↑ Gamasutra staff (January 5, 2018). "Breath of the Wild & Horizon Zero Dawn lead GDC 2018 Choice Awards nominees!". Gamasutra. Archived from the original on March 27, 2019. Retrieved January 8, 2018.
+- ↑ Chan, Stephanie (March 21, 2018). "The Legend of Zelda: Breath of the Wild is GDC 2018's game of the year". Venture Beat. Archived from the original on March 28, 2019. Retrieved March 21, 2018.
+- ↑ Milligan, Mercedes (April 25, 2018). "Cartoons on the Bay 2018 Pulcinella Award Winners". Animation Magazine. Retrieved February 6, 2025.
+- ↑ deAlessandri, Marie (March 15, 2018). "Hellblade: Senua's Sacrifice at forefront of BAFTA Games Awards nominations". MCV. Archived from the original on March 22, 2019. Retrieved March 15, 2018.
+- ↑ Makedonski, Brett (April 12, 2018). "BAFTA names What Remains of Edith Finch its best game of 2017". Destructoid. Archived from the original on April 25, 2018. Retrieved April 12, 2018.
+- ↑ "2018 Winners". The Webby Awards. April 24, 2018. Archived from the original on June 25, 2018. Retrieved June 25, 2018.
+- ↑ MCV staff (May 21, 2018). "Announcing the Develop Awards 2018 nominations shortlist". MCV. Archived from the original on June 16, 2021. Retrieved September 4, 2018.
+- ↑ Stephenson, Suzi (September 19, 2018). "TIGA Announces Games Industry Awards 2018 Finalists". The Independent Game Developers' Association. Archived from the original on September 21, 2018. Retrieved September 21, 2018.
+- ↑ "2018 Winners". The Independent Game Developers' Association. November 1, 2018. Archived from the original on November 3, 2018. Retrieved November 2, 2018.
+- ↑ Ali Jones (November 23, 2022). "Cuphead: The Delicious Last Course wins Best Game Expansion at the Golden Joystick Awards". GamesRadar+. Archived from the original on November 22, 2022. Retrieved November 23, 2022.
+- ↑ Matt Kim (January 12, 2023). "26th Annual DICE Awards Game of the Year Nominees Announced". IGN. Archived from the original on January 12, 2023. Retrieved January 17, 2023.
+- ↑ Giardina, Carolyn (February 26, 2023). "'Guillermo Del Toro's Pinocchio' Wins Five Trophies Including the Top Prize at the 50th Annie Awards". The Hollywood Reporter. Archived from the original on February 26, 2023. Retrieved February 26, 2023.
+- ↑ Jessica Howard (March 2, 2023). "God Of War Ragnarok And Stray Among Top Nominees On 2023 BAFTA Games Awards List". GameSpot. Archived from the original on March 2, 2023. Retrieved March 2, 2023.
+- ↑ "2023 BAFTA Games Awards: The Winners". BAFTA. March 30, 2023. Archived from the original on April 2, 2023. Retrieved March 30, 2023.
+- ↑ "9 cool 'Cuphead' collectibles if you're excited about the new Netflix show". Entertainment Weekly. July 10, 2019. Retrieved April 19, 2025.
+- ↑ Farina, Danielle (February 28, 2022). "A Brawl Is Brewing with New 'The Cuphead Show' Merch, Collectibles, and More". The Pop Insider. Retrieved April 19, 2025.
+- ↑ Media, aNb (August 9, 2022). "Cuphead Rolls the Dice with New Partners, Agents, Merch, and Exclusive Social Content Ahead of New Cuphead Show! Episodes". aNb Media, Inc. Retrieved April 19, 2025.
+- ↑ Siwak, Miranda (July 18, 2018). "McFarlane Toys Brings Cuphead Video Game to Life With New Construction Sets". The Pop Insider. Retrieved April 29, 2025.
+- ↑ Staff, B. G. N. (February 19, 2019). "#McFarlaneToys Exclusive: A Look at the Newest McFarlane Toy Prototypes at #ToyFair2019". Black Girl Nerds. Retrieved April 29, 2025.
+- ↑ Fogel, Stefanie (July 17, 2018). "McFarlane Toys Is Making 'Cuphead' Construction Sets". Variety. Retrieved April 29, 2025.
+- ↑ "Cuphead Gets His Own Fast Food Toy Line At Arby's Restaurants". Nintendo Life. September 15, 2020. Retrieved April 19, 2025.
+- ↑ Gerblick, Jordan (September 15, 2020). "Cuphead toys are coming to Arby's kids meals". Games Radar. Retrieved October 12, 2020.
+- ↑ Woodrick, Sam (September 14, 2020). "New Cuphead Toys Are Now Available With Arby's Kids Meals". Game Rant. Retrieved April 29, 2025.
+- ↑ Chu, Gillian (February 24, 2022). "Youtooz Readies Retro Dissected 'Cuphead' Figure". Hypebeast. Retrieved December 26, 2025.
+- ↑ Life, Nintendo (February 23, 2022). "There Will Only Ever Be 500 Of This $120 Cuphead Figurine In Existence". Nintendo Life. Retrieved December 26, 2025.
+- ↑ "CUPHEAD COLLECTION DEBUTS AT ZARA – King Features Syndicate". King Features Syndicate. June 22, 2022. Retrieved February 23, 2026.
+- ↑ Eubanks, Madison (August 8, 2022). "More 'The Cuphead Show!' Merch, Apparel, and Collectibles Are On the Way". The Pop Insider. Retrieved February 23, 2026.
+- ↑ Life, Nintendo (February 21, 2023). "Cuphead Gets The Nendoroid Treatment Later This Year, Pre-Orders Closing Soon". Nintendo Life. Retrieved December 26, 2025.
+- ↑ Roberts, Tyler (January 17, 2023). "Good Smile Company Debuts Cuphead and Mugman Nendoroid Figures". Bleeding Cool. Retrieved December 26, 2025.
+- ↑ "Bendy Co-Creator Talks Cuphead Crossover +MORE, Interview w/ BATIM's Mike Mood". YouTube. The Leaderboard. April 8, 2018. Retrieved April 8, 2018.
+- ↑ Carter, Chris (January 16, 2020). "Cuphead and Assassin's Creed are invading Smash Ultimate in Mii form". Destructoid. Archived from the original on October 27, 2020. Retrieved January 16, 2020.
+- ↑ "Cuphead Gets A Special Spirit Event In Smash Bros. Ultimate Later This Week". NintendoLife. February 12, 2020. Archived from the original on February 12, 2020. Retrieved February 12, 2020.
+- ↑ "Super Smash Bros. Ultimate Cuphead Event Starts This Weekend". GameSpot. February 12, 2020. Retrieved April 19, 2025.
+- ↑ "Fall Guys: Ultimate Knockout - Cuphead and Mugman Costumes Announced". gamingbolt.com. February 22, 2021. Retrieved April 19, 2025.
+- ↑ Gilliam, Ryan (February 22, 2021). "Cuphead and Mugman stumble into Fall Guys later this week". Polygon. Retrieved April 19, 2025.
+- ↑ "Fall Guys Cuphead Skins Are Live Now, Mugman Coming Soon". GameSpot. February 24, 2021. Retrieved April 19, 2025.
+- ↑ "Ms Chalice enters the Fall Guys Store on August 20th, along with Cuphead and Mugman!". www.fallguys.com. August 19, 2022. Retrieved April 19, 2025.
+- ↑ Tu, Trumann (August 19, 2022). "Cuphead Costumes Coming Back To Fall Guys, Includes New Ms. Chalice Costume". Game Rant. Retrieved April 19, 2025.
+- ↑ Nair, Sonia (July 4, 2025). "11 fun things to do in Melbourne". The Age. Archived from the original on July 4, 2025. Retrieved July 5, 2025.
+- ↑ Oddo, Marco Vito (April 13, 2021). "'Cuphead' Comes to Life in a New 3D-Printed Zoetrope Museum Exhibit". Collider. Retrieved July 5, 2025.
+- ↑ McNulty, Thomas (April 13, 2021). "Cuphead's Bringing Its Animation Style To Life At Australia Museum". ScreenRant. Retrieved July 5, 2025.
+- ↑ Parker, Reece (April 5, 2022). "Geico 🅧 Cuphead". REECE ⌁ PARKER. Retrieved April 19, 2025.
+- ↑ "GEICO: The Gecko Meets Cuphead". Daily Commercials. March 29, 2022. Retrieved April 19, 2025.
+- ↑ "Random: Cuphead Gets Limited Edition Art From Final Fantasy Artist Yoshitaka Amano". Nintendo Life. February 15, 2023. Retrieved April 29, 2025.
+- ↑ Plant, Logan (February 15, 2023). "Legendary Final Fantasy Artist Reveals His Take on Cuphead". IGN. Retrieved April 29, 2025.
+- ↑ Ratcliff, James (February 15, 2023). "Cuphead Announces Collaboration with Renowned Final Fantasy Artist". Game Rant. Retrieved April 29, 2025.
+- ↑ Hirun Cryer (February 16, 2023). "Cuphead ships in Japan with amazing art from a Final Fantasy icon, and fans are losing it". GamesRadar+. Retrieved April 29, 2025.
+- ↑ Cawley, Sam (May 12, 2023). "Call Of Duty meets Cuphead in gorgeous new FPS". GAMINGbible. Retrieved November 7, 2025.
+- ↑ Casagranda, Isabella (September 24, 2025). "What is Modern Rubberhose and why is it everywhere?". The Michigan Daily. Retrieved November 6, 2025.
+- ↑ Clair, Grant St (February 11, 2025). "Upcoming 2D-animated FPS looks like Cuphead with guns". Boing Boing. Retrieved November 7, 2025.
+- ↑ McGlynn, Anthony (February 8, 2025). "Horror game inspired by Cuphead is the scariest Disney movie never made". PCGamesN. Retrieved April 21, 2026.
+- ↑ "Enchanted Portals developer addresses Cuphead similarities". Gematsu. October 14, 2019. Retrieved April 13, 2025.
+- ↑ K, Dan (October 9, 2019). "Is "Enchanted Portals" Just Bootleg "Cuphead?"". popdust. Retrieved April 13, 2025.
+- ↑ Marshall, Cass (October 9, 2019). "Indie game Enchanted Portals draws backlash over Cuphead similarities". Polygon. Retrieved April 13, 2025.
+- ↑ Cripe, Michael (October 7, 2022). "Exil Is Hollow Knight Meets Cuphead & Anime, Game on Kickstarter Soon". The Escapist. Retrieved November 7, 2025.
+- ↑ Mastrodicasa, Francesco (May 10, 2023). "Exil is planned to launch on Kickstarter in May". Indie Games Devel. Retrieved November 7, 2025.
+- ↑ Morris, Iwan (August 26, 2025). "Acecraft: Sky Hero to offer hands-on demos at PAX 2025 alongside limited merch". Pocket Gamer. Retrieved November 6, 2025.
+- ↑ Cooper, Dalton (September 6, 2025). "New Free Game is Like Cuphead Meets Vampire Survivors". GameRant. Retrieved August 27, 2026.
+- ↑ McGlynn, Anthony (February 8, 2025). "Horror game inspired by Cuphead is the scariest Disney movie never made". PCGamesN. Retrieved August 27, 2026.
+- ↑ Life, Nintendo (August 18, 2025). "'Bad Cheese' Is Another Survival Horror With Cuphead-Inspired Visuals". Nintendo Life. Retrieved November 6, 2025.
+- ↑ Rose, Danielle (October 24, 2025). "Mouse PI For Hire release date, trailers, gameplay, and news". PCGamesN. Retrieved November 6, 2025.
+- ↑ Danielson, Matthew (March 27, 2026). "Classic FPS & Cuphead Fans Can't Miss This Action-Packed Game in 2026". ComicBook.com. Retrieved August 27, 2026.
+- ↑ Reuben, Nic; Reuben, Nic (August 2, 2024). "Toonsouls is the Dark Souls of Cuphead, in case you've got one of two solid gold games journalism jokes raring to go". Rock, Paper, Shotgun. Retrieved April 21, 2026.
+- ↑ Holiday, Charming (November 12, 2025). "Upcoming Steam Game is Like Dark Souls Meets Cuphead". GameRant. Retrieved August 27, 2026.
+- ↑ Cripe, Michael (June 5, 2026). "Studio MDHR Announces Mighty Cuphead Adventure and New Hand-Animated Follow-up Are in Development". IGN. Retrieved June 6, 2026.
+- ↑ Lynn, Lottie (June 5, 2026). "Everything announced in Summer Game Fest 2026". Eurogamer. Retrieved June 6, 2026.
+- ↑ Campbell, Ian Carlos (June 5, 2026). "Mighty Cuphead Adventure makes the jump from hand-drawn animation to pixel art". Engadget. Retrieved June 6, 2026.
+- ↑ Daniels, Joelle. "Cuphead Sequel Announced, Mighty Cuphead Adventure Showcased With Gameplay Trailer". GamingBolt. Retrieved June 6, 2026.
+- ↑ Grixti, Shannon (June 5, 2026). "Mighty Cuphead Adventure Has Been Revealed And It's A Cute 8-Bit Platformer". Press Start. Retrieved June 6, 2026.
+- ↑ Robinson, Andy (June 5, 2026). "Cuphead studio announces 'Sega Master System' spin-off and confirms sequel is in development". VGC. Retrieved June 6, 2026.
+- 1 2 Takahashi, Dean (June 5, 2026). "Studio MDHR is working on a hand-animated Cuphead game and Mighty Cuphead Adventure". GamesBeat. Retrieved June 6, 2026.
+- ↑ Harte, Charles. "Studio MDHR Announces Two New Games: Mighty Cuphead Adventure And A Cuphead Sequel". Game Informer. Retrieved June 6, 2026.
+- ↑ Romano, Sal (June 5, 2026). "New hand-animated Cuphead game and 8-bit action platformer Mighty Cuphead Adventure announced". Gematsu. Retrieved June 6, 2026.
+- ↑ Laguna, Daniel (June 5, 2026). "Cuphead Is Back With a New Video Game: StudioMDHR Reveals Mighty Cuphead Adventure at Summer Game Fest 2026 | LEVEL UP". LevelUp. Retrieved June 6, 2026.
+- ↑ "Two New Cuphead Adventures Revealed At Summer Game Fest, Including A True Blast From the Past - Hey Poor Player". Hey Poor Player. Archived from the original on June 5, 2026. Retrieved June 6, 2026.
+- ↑ "Mighty Cuphead Adventure - Official Announcement Teaser Trailer | IGN Summer of Gaming 2026". IGN Adria (in Serbian (Latin script)). June 5, 2026. Retrieved June 6, 2026.
+- ↑ Travers, J. J. (September 27, 2019). "Dark Horse Comics to release original Cuphead graphic novel". AIPT. Retrieved April 13, 2025.
+- ↑ Keough, Robert (August 12, 2020). "Cuphead Is Getting The Graphic Novel Treatment". ScreenRant. Retrieved April 13, 2025.
+- ↑ Mahbub, Mufsin (August 24, 2020). "Dark Horse Showcases Cuphead's 2nd Graphic Novel: Cartoon Chronicles & Calamities". TheGamer. Retrieved April 13, 2025.
+- ↑ Sheehan, Gavin (May 27, 2024). "Cuphead Will Get Three New Books From Dark Horse Books". bleedingcool.com. Retrieved April 13, 2025.
+- ↑ Comments, Brittany Vincent | (October 19, 2019). ""Cuphead In Carnival Chaos: A Cuphead Novel" Is Debuting March 2020". bleedingcool.com. Retrieved April 13, 2025.
+- ↑ Adler, Matthew (November 1, 2021). "Cuphead: Fast Rolling Dice Game Review". IGN. Archived from the original on December 26, 2021. Retrieved December 26, 2021.
+- ↑ Huddleston, Rob (May 5, 2022). "'Cuphead: Fast Rolling Dice Game' Brings the Excitement to Your Game Table". GeekDad. Retrieved April 13, 2025.
+- ↑ McCafferty, Ryan (July 9, 2019). "Cuphead Netflix TV Show Details". IGN. Archived from the original on July 9, 2019. Retrieved July 9, 2019.
+- ↑ Welsh, Oli (January 18, 2022). "Netflix's The Cuphead Show! gets a manic trailer and timely release date". Polygon. Archived from the original on January 18, 2022. Retrieved January 18, 2022.
+- ↑ Goslin, Austen; Hall, Charlie (June 10, 2022). "The Cuphead Show! season 2 is coming to Netflix in August". Polygon. Archived from the original on September 13, 2022. Retrieved September 13, 2022.
+- ↑ Cripe, Michael (October 24, 2022). "The Cuphead Show! Season 3 Hits Netflix Next Month, Reveals 'Secret Assassins' (Kind Of)". The Escapist. Archived from the original on November 15, 2022. Retrieved October 26, 2022.
+
+## External links
+
+Wikimedia Commons has media related to Cuphead.
+- Official website
+| v; t; e Cuphead
+| Chad and Jared Moldenhauer
+| Characters | Cuphead; King Dice
+| Other media | The Cuphead Show!; episodes
+| v; t; e Annie Awards for Special Achievement in Animation
+| Bob Clampett's Beany and Cecil: The Special Edition (Robert Clampett Jr.) (2000); Edwin R. Leonard (2007); Martin Meunier and Brian McLean (2009); Depth Analysis (2011); Creative Talent Network (CTN) Animation eXpo (2014); Walt Disney Family Museum (2015); Life, Animated (2016); Cuphead (2017); Howard (2020); Glenn Vilppu (2021); The Artists of Walt Disney Animation (2023); The Original Directors of Walt's Animated Films (Pete Docter and Don Peri) (2024); LightBox Expo (2025)
+| v; t; e Annie Award for Outstanding Achievement for Character Animation in a Video Game
+| Assassin's Creed Unity (2014); Evolve (2015); Uncharted 4: A Thief's End (2016); Cuphead (2017); Gris (2018); Unruly Heroes (2019); Marvel's Spider-Man: Miles Morales (2020); Ratchet & Clank: Rift Apart (2021); Cuphead: The Delicious Last Course (2022); Marvel's Spider-Man 2 (2023); Neva (2024); South of Midnight (2025)
+
+Portals:
+- Video games
+- Animation
+- Cartoon
+- Speculative fiction
+- Canada
+| Authority control databases
+| International | GND
+| Other | MusicBrainz work
+
+Retrieved from "https://en.wikipedia.org/w/index.php?title=Cuphead&oldid=1389791979"
+
+Categories:
+- Cuphead
+- 2017 video games
+- Annie Award–winning video games
+- BAFTA winners (video games)
+- Cooperative video games
+- Fiction about the Devil
+- Indie games
+- MacOS games
+- Multiplayer and single-player video games
+- Nintendo Switch games
+- Platform shooters
+- PlayStation 4 games
+- Retro-style video games
+- Run and gun games
+- Shoot 'em ups
+- Side-scrolling platformers
+- The Game Awards winners
+- Unity (game engine) games
+- Video games about demons
+- Video games about food and drink
+- Video games adapted into comics
+- Video games adapted into novels
+- Video games adapted into television shows
+- Video games developed in Canada
+- Video games featuring female protagonists
+- Video games set in amusement parks
+- Video games set on fictional islands
+- Windows games
+- Xbox One games
+- Xbox Play Anywhere games
+
+Hidden categories:
+- Articles with short description
+- Short description matches Wikidata
+- Wikipedia pages semi-protected from banned users
+- Use mdy dates from November 2025
+- Use Canadian English from November 2025
+- All Wikipedia articles written in Canadian English
+- Articles using Infobox video game using locally defined parameters
+- Articles using Wikidata infoboxes with locally defined images
+- Articles using Video game reviews template in single platform mode
+- CS1 Serbian (Latin script)-language sources (sr-latn)
+- Commons category link is on Wikidata

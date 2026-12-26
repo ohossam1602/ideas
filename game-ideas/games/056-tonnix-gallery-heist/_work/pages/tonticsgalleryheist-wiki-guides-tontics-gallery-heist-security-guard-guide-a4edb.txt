@@ -1,0 +1,94 @@
+ADDRESS: https://tonticsgalleryheist.wiki/guides/tontics-gallery-heist-security-guard-guide/
+READ ON: 2026-12-25
+
+# Tontics: Gallery Heist Security Guard Guide & Tips
+
+# Tontics: Gallery Heist Security Guard Guide: Catching Thieves Without Panic
+
+Playing Security feels intimidating when 100 identical visitors pack every gallery hall, yet one reckless grab hands the entire heist to the thieves. This Tontics: Gallery Heist security guard guide teaches you how to protect your three arrests, read real player tells, and shut down escapes with radio coordination.
+
+SECURITY GUARD GUIDE·December 16, 2026·Launch Build (Dec 2026)·Steam·Tontics Wiki Editorial Team
+
+ON THIS PAGE
+
+i
+
+## Quick Guide
+- Security guards such as Rocco only get three arrests per round—never guess blindly on a crowd.
+- Arresting an innocent NPC visitor triggers a wrong-arrest penalty and sends the gallery into panic, giving thieves free movement.
+- Use guard radio to split floor coverage between the main atrium, upstairs Renaissance wing, bathrooms, and the dungeon cell.
+- Watch for thieves trying to CHARGE-tackle you while you haul a suspect over your shoulder.
+
+## Respecting the Three-Arrest Limit and Panic Penalty
+
+The core rule behind every winning match in this Tontics: Gallery Heist security guard guide is patience. Security guards operate under a strict three-arrest budget per round, and every false arrest on an innocent NPC visitor triggers a penalty that throws the entire gallery into chaos.
+
+Experienced thief crews will intentionally bait impatient guards into grabbing the wrong tourist by darting around corners or sitting beside identical NPCs. Before you commit to an arrest, shadow your suspect for three to five seconds and confirm at least two unmistakable human tells.
+
+Once you confirm a thief, hoist them over your shoulder and take the shortest clear corridor to the dungeon cell. Keep your camera sweeping behind you—if a second tourist sprints straight toward your back, sidestep their CHARGE tackle before they force a drop.
+| Behavior Signal | AI Gallery Visitor | Real Thief Player | Guard Response
+| Movement & Pathing | Steady walking speed along smooth museum lanes | Micro-stutters, sudden 180-degree turns, sprinting, or jumping | Trail quietly and cut off the nearest doorway
+| Room Choice | Stays in main art galleries and benches | Lingers near bathrooms, Director Room, drawers, or Security doors | Check bathroom stalls and listen for painting/shutter cues
+| Audio & Voice | Silent ambient crowd chatter only | Camera shutter clicks or whispered proximity voice callouts | Pinpoint the room on radio and trap the exit
+| Wall Interaction | Stands back admiring paintings naturally | Presses nose right against a frame or leaves an empty/crude fake | Inspect the artwork closely and sweep nearby visitors
+
+Real Player Tells vs. Normal NPC Visitor Behavior
+
+## Optimal Patrol Loops and Guard Radio Callouts
+
+Never patrol shoulder-to-shoulder with your partner guard. If two guards walk the same room, thieves will loot the Director Room, paint in the bathroom, and swap a Renaissance painting uncontested. Use your private guard radio—which thieves cannot hear from across the map—to divide vertical zones.
+
+In two-guard lobbies, keep one guard anchored on the ground-floor atrium, bathrooms, and exit corridor toward the getaway van, while the second guard sweeps the upstairs Renaissance wing and overlooks the central staircase. Knowing the exact thief 5-step heist loop lets you predict where thieves must travel next.
+
+Whenever you spot a suspiciously cartoonish or off-color painting hanging in a frame, call it over radio immediately. That means the swap is already complete and a thief is currently carrying the rolled canvas toward the getaway van.
+- 01
+
+### Sweep high-value tool rooms first
+
+Check the Director Room, Security storage, and locked keypad doors early to spot open drawers and missing gear.
+- 02
+
+### Listen at bathroom doors
+
+Thieves frequently duck into toilet stalls to paint forgeries uninterrupted; pause outside to catch proximity whispers.
+- 03
+
+### Inspect frames for crude fakes
+
+Even when a forgery clears the Likeness % bar, hand-painted brush strokes stand out sharply against museum lighting.
+- 04
+
+### Guard the getaway van lane late-round
+
+Once a painting goes missing or the clock drops low, tighten your patrol around the main exit and van approach.
+
+## Preventing Jailbreaks and Teammate Tackle Rescues
+
+Arresting a thief is only half the job. Inside the dungeon cell, captured players can complete a stacking mini-game to break themselves out, and free teammates can ambush you while you haul a second prisoner down the hall. Read our jailbreak and ghost mode guide to understand exactly how long a solo escape takes.
+
+If your voice comms are muffled or teammates cannot hear your radio callouts during a chase, run through our voice chat troubleshooting guide between rounds so your team stays synced.
+| Thief Tactic | Warning Sign | Best Security Counterplay
+| Bathroom Forgery Camp | Two visitors enter or linger near restrooms | Open stalls methodically and call a second guard to block the hall
+| CHARGE Tackle Rescue | Another visitor sprints directly at you while carrying a thief | Pivot around corners or have your partner intercept the runner
+| Decoy Chaos Bait | One thief runs loudly in the atrium while others stay silent | Do not abandon the target wing—send only one guard to chase
+| Dungeon Cell Breakout | Long silence after locking away a key thief | Swing past the cell periodically during your ground-floor loop
+
+Security Counterplay Against Common Thief Tactics
+
+## Frequently Asked Questions
+
+### How many arrests does a security guard get in Tontics: Gallery Heist?
+
+Security guards have three arrests per round. Wasting an arrest on an innocent NPC visitor penalizes security and sends the gallery crowd into panic.
+
+### Can thieves hear security guard radio?
+
+Guards use radio to communicate across the building, while proximity voice chat is audible to anyone nearby. Keep callouts concise when standing directly beside suspicious visitors.
+
+### How can guards tell if a painting is a forgery?
+
+Look closely at brushwork, proportions, and color edges. Hand-painted forgeries pass the automated Likeness % bar but still look noticeably rougher than the original museum artwork.
+
+### What should I do if a thief steals my keycard?
+
+Call it out over guard radio immediately and increase patrols near locked security doors and the Director Room, where thieves will rush to grab missing tools.

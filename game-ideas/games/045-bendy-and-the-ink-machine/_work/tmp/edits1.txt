@@ -1,0 +1,141 @@
+@@ 01-gameplay.md
+<<<
+| Plunger | 1 | Chapter 3, valve errand; can be carried through chapter 4 | Joke weapon with its own achievement |
+===
+| Plunger | 1 | Chapter 3, valve errand; in chapter 4 the Ink Maker can turn out plungers for the last boss | Joke weapon with its own achievement; for chapter 4 you must first find a hidden dial (Steam achievement guide) |
+>>>
+<<<
+*Sammy* (chapter 5) has 15 health, the fight ends when his mask falls. *Beast Bendy* (chapter 5) is a maze with four levers, then a hall where he must charge into four pipes (wiki).
+===
+*Sammy* (chapter 5) has 15 health, the fight ends when his mask falls. *Beast Bendy* (chapter 5) is a maze with four levers, then a hall where he must charge into four pipes (wiki).
+
+**The harbour fight** (chapter 5) is the only mass battle. Waves of ten Searchers and Lost Ones come without end, every fifth wave is three Miner Searchers. It stops only when the player himself has beaten 25 of them and the last wave is gone; blows of the helpers do not count. Before version 1.5.1 it was 45 (Steam achievement guide, updated Jul 2025). The game never tells this, so players thought it would not end (N442, P604).
+
+**Safe spots that players found:** the barrels under the stairs on level 9, the oil drum in the harbour, the outer ring of the carousel hall. Standing there nothing can hit you (same guide). A new game should close such holes or turn them into a tactic.
+>>>
+@@ 02-content.md
+<<<
+| October decoration | Halloween costumes and signs all October; can be switched off since version 2.1.0 |
+===
+| October decoration | Halloween costumes and signs, at first 23 to 31 October, since version 2.1.0 all October with a switch "Seasonal" in the options |
+>>>
+<<<
+| Recording studio | Stage with orchestra chairs, booth above. Secret: each time you look away one more cutout stands on the stage, nine in all |
+===
+| Recording studio | Stage with orchestra chairs, booth above. Secret: each time you start the film projector before the puzzle is solved, one more cutout stands on the stage, seen only from the booth, nine in all |
+>>>
+<<<
+| Ink Maker disc | 4 | Hidden spare part for an Ink Maker |
+===
+| Ink Maker disc | 4 | Hidden dial in a trunk in the upper part of Maintenance, open only after the haunted house has power; with it the Ink Maker in the boss hall also makes plungers |
+>>>
+<<<
+| Strike Up the Band | All cutouts on the stage | |
+===
+| Strike Up the Band | All nine cutouts on the stage, chapter 2 | |
+>>>
+<<<
+| Bulls Eye / Call the Milk Man | Perfect score in the two booths | |
+| Goldbricking | Let the allies fight | 15.1 |
+| Aggression | "Bathe in violence", chapter 5 | |
+| Valued Employee | "Take a longer walk", chapter 5; by reviews: cross the office maze unseen | |
+===
+| Bulls Eye / Call the Milk Man | Perfect score in the two booths: no shot missed (the targets always come at the same places); nine bottles with three balls | |
+| Goldbricking | Let Allison and Tom beat 15 enemies in the harbour fight (100 before version 1.5.1) | 15.1 |
+| Aggression | End the harbour fight within 2 minutes 30 (3 minutes before version 1.5.1) without dying | |
+| Valued Employee | Fetch all three pipe pieces in the Administration and solve the pipe puzzle without once being seen by the gang | |
+>>>
+<<<
+| Unlikely Victory | Chapter 4 with the plunger | |
+===
+| Unlikely Victory | Beat Brute Boris with plungers from the Ink Maker (hidden dial) | |
+>>>
+<<<
+| Standing Proud | "Find out where you belong", museum | |
+===
+| Standing Proud | Step on the empty stand with Henry's name in the museum | |
+>>>
+<<<
+| Vintage Scares | Visit Heavenly Toys at Halloween | |
+===
+| Vintage Scares | Visit Heavenly Toys at Halloween | |
+
+Conditions of the challenge and hidden ones: Steam achievement guide by a player (updated 17 Jul 2025). All ten tapes of chapter 3 need two runs, because the two ways hold one tape each.
+
+### Where the 120 soup cans stand
+
+| Chapter | Cans by area (same guide) |
+|---|---|
+| 1 | 19 before the machine runs, 2 in the cellar |
+| 2 | 23 before the shutter opens, 6 around the Music Department and below, 2 after the blow on the head |
+| 3 | 4 in the safe house, 4 outside it, 4 on the dark hallway, 2 on K, 2 on 9, 2 on 11, 5 on P, 19 in the staircases |
+| 4 | 2 before the Archives, 1 in the Archives, 1 behind the ink pool, 2 after the cart, 1 after the air duct, 1 in Storage 9, 3 in Research and Design, 4 in Attraction Storage, 2 in Maintenance, 1 in the haunted house, 1 in the boss hall |
+| 5 | 4 in the first room, 3 in the Administration |
+>>>
+<<<
+| Bendy in Nightmare Run | 2018 | Phone runner with boss chases |
+===
+| Bendy in Nightmare Run | 2018; again as Bendy's Nightmare Run, 19 Aug 2026 | Phone runner with boss chases (Wikipedia, "Bendy (franchise)") |
+| Bendy and the Brine Barrel | 1 Apr 2025 | April joke: the first chapter with pickles in place of ink, for one day |
+>>>
+<<<
+| Bendy and the Ink Factory; Bendy: The Cage | announced | Pages on Steam. The Cage has Henry as hero again, with an axe that can block |
+===
+| Bendy and the Ink Factory; Bendy: The Cage | announced | Pages on Steam. The Cage has Henry as hero again, with an axe that can block; since Oct 2025 it is planned as a third-person game (Wikipedia) |
+>>>
+@@ 03-progression-and-economy.md
+<<<
+| Chapter 3, errands | Pipe wrench, syringe, plunger, axe, one after the other | One errand each. The plunger may stay (achievement for finishing chapter 4 with it) |
+===
+| Chapter 3, errands | Pipe wrench, syringe, plunger, axe, one after the other | One errand each |
+>>>
+<<<
+| Achievements (61) | Good for hunters, "100% does not hurt" (P1056) | Luck games, one only in October, one about walking unseen that people hate (P1012, P726) |
+===
+| Achievements (61) | Good for hunters: getting them all "does not wear you out" (P1056, translated) | Luck games, one only in October, one about walking unseen that people hate (P1012, P726) |
+>>>
+<<<
+| Books and comics | Named by Wikipedia; numbers not found |
+===
+| Books | All with Scholastic: handbook (30 Jul 2019), novels Dreams Come to Life (3 Sep 2019), The Illusion of Living (2 Feb 2021), The Lost Ones (7 Dec 2021), Fade to Black (3 Oct 2023), comic strips (1 Sep 2020), graphic novel (6 Aug 2024) (Wikipedia, "Bendy (franchise)"). Copies sold: not found |
+| Short cartoons | Seven on the studio's YouTube channel, 11 Aug 2017 to 17 Dec 2019; the first came with the trailer of chapter 3 (Wikipedia). Free advertising in the style of the game |
+>>>
+@@ 05-story-and-characters.md
+<<<
+Whether the studio ever burnt down like this |
+===
+Whether the studio ever really fell apart like this |
+>>>
+<<<
+**Memorable.** The tape in front of his ride begins as a memory and ends as an answer to you: "I'm still here!" The best boss entrance of the game (P1040, P1008).
+===
+**Memorable.** The tape in front of his ride begins as a memory and ends as an answer to you: "I'm still here!" (wiki). Players call it the best boss entrance of the game (P1040, P1008).
+>>>
+@@ 07-controls-and-interface.md
+<<<
+"It's 2023 and you can't rebind the keys" (N566).
+===
+"It's 2023 and you can't rebind the keys" (N584).
+>>>
+@@ 08-what-players-liked.md
+<<<
+(some "as young as 4", Player.One 2017)
+===
+(some "as young as four", Player.One, 20 Jul 2017)
+>>>
+<<<
+**For a new game:** The formula "beautiful place + proud founder + its price" still carries.
+===
+**For a new game:** The formula of a beautiful place, a proud founder and the price others paid for it still carries.
+>>>
+@@ 09-what-players-disliked.md
+<<<
+Chapter 4 moved "to problem-solving puzzles and boss fights" because fetch quests were unpopular (Newsweek, May 2018).
+===
+Chapter 4 moved to "problem-solving puzzles and high-octane boss fights" because "fetch quests were unpopular in Chapter 3" (Newsweek, May 2018).
+>>>
+<<<
+**Voices:** "The difference between walk/run is the difference between an amble and a mosey" (N573).
+===
+**Voices:** Walk and run differ like "an amble and a mosey" (N573).
+>>>

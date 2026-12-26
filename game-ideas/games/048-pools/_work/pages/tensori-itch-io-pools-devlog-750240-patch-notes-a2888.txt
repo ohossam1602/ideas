@@ -1,0 +1,88 @@
+ADDRESS: https://tensori.itch.io/pools/devlog/750240/patch-notes
+READ ON: 2026-12-25
+
+# Patch notes - POOLS by tensori
+
+- Follow tensoriFollowFollowing tensoriFollowing
+- Add To CollectionCollection
+- Comments
+- Devlog
+- Related gamesRelated
+
+# POOLS
+
+# Patch notes
+
+POOLS » Devlog
+
+2 years ago by tensori (@Tensori_ltd)
+Share this post:
+Share on BlueskyShare on TwitterShare on Facebook
+
+Another batch of bug fixes and improvements is here!
+
+General changes
+- Added graphical presets dropdown to settings menu
+- Fixed a bug where chapter 6 autosave would not get deleted when finishing the chapter
+- Adjusted glass material
+- Updated localizations
+- Changed controller trigger inputs from sprint action to camera zoom in/out actions
+- Added camera look sensitivity multiplier to zoom action. Zooming in reduces the look sensitivity linearly depending on the level of zoom.
+- Fixed a bug where settings menu dropdown elements would not scroll vertically when using a controller
+- Fixed a bug where UI navigation would drop inputs when using a controller's directional pad at low frame rates
+- Fixed positions of some spawned objects using "spawn" command from dev console
+- Fixed a rare bug where water dripping got stuck in a loop when exiting water
+- Loading screen now automatically skips the play button after player has finished chapter 1
+- Adjusted camera behavior in water slides:
+- In bends, the camera now adapts more strongly to the shape of the slide and anticipates the player's future movement path. This improves the visual presentation of those spots where the camera would look straight ahead at a wall instead of the incoming path.
+- Added bloom lens dirt effect toggle to the graphics settings menu
+- Fixed incorrect controller button icons in settings menu when using certain Xbox controllers
+- Fixed a bug where player could get stuck in air when walking on a ledge
+
+Linux
+- Fixed missing audio output on some Linux devices
+- Fixed video file playback (.mp4 format was not supported)
+
+## Get POOLS
+
+Buy Now$9.79 USD or more
+
+### POOLS
+
+Experimental exploration game. Game is about walking around, looking around and listening to the sounds.
+
+Add Game To Collection
+| Status | Released
+| Author | tensori
+| Genre | Adventure
+| Tags | Atmospheric, Creepy, First-Person, Liminal space, Mystery, Psychological Horror, Spooky, Surreal, Walking simulator, weird
+| Accessibility | Textless
+
+### More posts
+- Chapter 0 is Here – A Free New Level
+Apr 22, 2025
+- Update notes (14th Nov 2024) - Fixes and tweaks
+Nov 18, 2024
+- Update notes (23rd Oct 2024) - Going underwater
+Oct 25, 2024
+- Mac and Linux versions available!
+May 22, 2024
+- Update notes
+May 21, 2024
+- Patch notes
+May 02, 2024
+- POOLS is now available to purchase!
+Apr 28, 2024
+- Patch notes
+Feb 22, 2024
+- Patch notes
+Feb 16, 2024
+
+See all posts
+
+## Leave a comment
+
+Log in with itch.io to leave a comment.
+
+itch.io·View all by tensori·Report
+POOLS › Blog

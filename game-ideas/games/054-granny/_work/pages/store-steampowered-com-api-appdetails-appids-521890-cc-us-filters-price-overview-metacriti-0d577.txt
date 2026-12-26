@@ -1,0 +1,18 @@
+ADDRESS: https://store.steampowered.com/api/appdetails?appids=521890&cc=us&filters=price_overview,metacritic
+READ ON: 2026-12-25
+
+{
+ "521890": {
+  "success": true,
+  "data": {
+   "price_overview": {
+    "currency": "USD",
+    "initial": 2999,
+    "final": 599,
+    "discount_percent": 80,
+    "initial_formatted": "$29.99",
+    "final_formatted": "$5.99"
+   }
+  }
+ }
+}

@@ -1,0 +1,118 @@
+ADDRESS: https://tensori.itch.io/pools/devlog/929948/chapter-0-is-here-a-free-new-level
+READ ON: 2026-12-25
+
+# Chapter 0 is Here – A Free New Level - POOLS by tensori
+
+- Follow tensoriFollowFollowing tensoriFollowing
+- Add To CollectionCollection
+- Comments
+- Devlog
+- Related gamesRelated
+
+# POOLS
+
+# Chapter 0 is Here – A Free New Level
+
+POOLS » Devlog
+
+2025-04-21 by tensori (@Tensori_ltd)
+Share this post:
+Share on BlueskyShare on TwitterShare on Facebook
+
+Hello everyone,
+
+The waters of POOLS just got deeper. Chapter 0 - a brand-new free level, is now available!
+
+This free content update is our way of saying “thank you” to all of you here. Over the past year, POOLS has grown beyond our wildest dreams, with over 4,000 Overwhelmingly Positive Steam reviews. Thanks to you, our small team has been able to work on POOLS as a real job. We are a fully-fledged, real studio. So thank you for making our dreams come true. Your support means everything, and Chapter 0 is our way of saying thanks.
+
+But that’s not all. A free PC VR update is coming May 30, 2025, letting you experience POOLS in an entirely new way. Plus, App Store and PS5 releases, along with PS VR2 support, are also planned for later this year.
+
+So whether you're returning to the water or diving in for the first time, POOLS: Chapter 0 is waiting for you to explore.
+
+Note: Chapter 0 is unlocked after all other chapters are completed
+
+Have fun playing Chapter 0 and don’t get lost,
+
+Tensori
+
+Full changelog
+- Add Chapter 0
+- Lower chance of "vent creeps"-sound
+- Chapter 3: player can now take a seat in sauna rooms
+- Added C as alternative crouch key
+- Fix crouch getting stuck when going swimming when crouching
+- Fix right-to-left languages (Arabic, Hebrew) not rendering correctly
+- Fix small hole in a wall in chapter 2
+- Add new lighting / GI system
+- Fix dropdown translations
+- Update translations of several languages
+- Small CPU performance optimization
+- Underwater screen effect
+- Fix user post processing settings not working when sitting on chairs
+- Add different sound for subway chairs (instead of old plastic chair sound)
+- Fix bug where cursor would appear on top of the game sometimes
+- Fix bug where ambient water audio would play at incorrect places
+- Adjusted fall velocity required to spawn splash on water
+- Fix puddles to not be as white or shiny on some surfaces
+- Make VHS film grain more intense when set to highest values (normal otherwise)
+- Add "run in background" setting
+
+## Get POOLS
+
+Buy Now$9.79 USD or more
+
+### POOLS
+
+Experimental exploration game. Game is about walking around, looking around and listening to the sounds.
+
+Add Game To Collection
+| Status | Released
+| Author | tensori
+| Genre | Adventure
+| Tags | Atmospheric, Creepy, First-Person, Liminal space, Mystery, Psychological Horror, Spooky, Surreal, Walking simulator, weird
+| Accessibility | Textless
+
+### More posts
+- Update notes (14th Nov 2024) - Fixes and tweaks
+Nov 18, 2024
+- Update notes (23rd Oct 2024) - Going underwater
+Oct 25, 2024
+- Patch notes
+Jun 16, 2024
+- Mac and Linux versions available!
+May 22, 2024
+- Update notes
+May 21, 2024
+- Patch notes
+May 02, 2024
+- POOLS is now available to purchase!
+Apr 28, 2024
+- Patch notes
+Feb 22, 2024
+- Patch notes
+Feb 16, 2024
+
+See all posts
+
+## Comments
+
+Log in with itch.io to leave a comment.
+
+Patrick H. Lauke1 year ago
+
+great fun, thank you.
+
+two minor bugs I found where surfaces are see-through from the opposite side when they should be opaque:
+- right at the start, going down the blocked off staircase https://steamcommunity.com/sharedfiles/filedetails/?id=3468713981
+- in the submarine cargo hold, when you go into the water https://steamcommunity.com/sharedfiles/filedetails/?id=3468752629
+
+Reply
+
+Patrick H. Lauke1 year ago
+
+also, unless i’ve messed up, i think the secret morse code message is slightly wrong… “AENCHITECT” rather than “ARCHITECT”
+
+Reply
+
+itch.io·View all by tensori·Report
+POOLS › Blog

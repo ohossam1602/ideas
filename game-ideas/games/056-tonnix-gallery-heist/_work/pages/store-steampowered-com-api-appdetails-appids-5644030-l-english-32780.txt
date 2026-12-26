@@ -1,0 +1,379 @@
+ADDRESS: https://store.steampowered.com/api/appdetails?appids=5644030&l=english
+READ ON: 2026-12-25
+
+{
+ "5644030": {
+  "success": true,
+  "data": {
+   "type": "game",
+   "name": "Tontics: Gallery Heist",
+   "steam_appid": 5644030,
+   "required_age": 0,
+   "is_free": false,
+   "detailed_description": "<p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644030/extras/b87f10cc3cec85bd1782c5a02a35a82a.poster.avif?t=1797433239\" width=780 height=324 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644030/extras/b87f10cc3cec85bd1782c5a02a35a82a.webm?t=1797433239\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644030/extras/b87f10cc3cec85bd1782c5a02a35a82a.mp4?t=1797433239\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" ><strong>The perfect heist starts with the perfect disguise</strong></h2><p class=\"bb_paragraph\" >The gallery is packed. A hundred visitors drift past priceless paintings. Somewhere in that crowd, your friends are about to pull off the heist of the century, and they look exactly like everyone else.</p><p class=\"bb_paragraph\" ><strong>Tontics: Gallery Heist</strong> is the action-packed online party game where up to 8 friends split into thieves and security, and nobody can trust their own eyes.</p><h2 class=\"bb_tag\" ><strong>Be the thief, steal it in plain sight</strong></h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>Blend in.</strong> Stroll, sit down, stare at the art like you mean it.</p></li><li><p class=\"bb_paragraph\" ><strong>Swap the masterpiece.</strong> Snap a photo, paint the fake with your own hands, cut out the original and tape the forgery in its place.</p></li><li><p class=\"bb_paragraph\" ><strong>Get out clean.</strong> Roll up the canvas and rush it to the getaway van.</p></li><li><p class=\"bb_paragraph\" ><strong>One slip is all it takes.</strong> Run, jump or act strange, and every guard in the building is onto you.</p></li></ul><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644030/extras/9b6e70ff09e59b3e81a43bb73200b249.poster.avif?t=1797433239\" width=780 height=324 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644030/extras/9b6e70ff09e59b3e81a43bb73200b249.webm?t=1797433239\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644030/extras/9b6e70ff09e59b3e81a43bb73200b249.mp4?t=1797433239\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" ><strong>Be the guard, catch them if you can</strong></h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>Everyone is a suspect.</strong> The thief could be the one admiring the painting right next to you.</p></li><li><p class=\"bb_paragraph\" ><strong>Make your move.</strong> Throw them over your shoulder and haul them to the cell.</p></li><li><p class=\"bb_paragraph\" ><strong>Choose wisely.</strong> Grab an innocent visitor and the whole gallery panics. That chaos is exactly what the thieves were waiting for.</p></li></ul><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644030/extras/cddaa93de25a382fcca81d5174bb289b.poster.avif?t=1797433239\" width=780 height=324 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644030/extras/cddaa93de25a382fcca81d5174bb289b.webm?t=1797433239\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644030/extras/cddaa93de25a382fcca81d5174bb289b.mp4?t=1797433239\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" ><strong>Busted? Break out!</strong></h2><p class=\"bb_paragraph\" >Crack the mini games in the cell and escape in the chaos. Even if you drop out, you come back as a ghost, watch the whole heist unfold and keep talking with your teammates.</p><h2 class=\"bb_tag\" ><strong>Every whisper counts</strong></h2><p class=\"bb_paragraph\" >With proximity voice chat, anyone nearby can hear you, even the other team. Whisper your plan, bluff your way past a guard, or catch a thief who talks too loud. The guards stay in touch over the radio.</p><h2 class=\"bb_tag\" ><strong>Your heist, your rules</strong></h2><p class=\"bb_paragraph\" >Pick the number of guards and paintings, set the clock and decide how closely the forgery has to match the original.</p><h2 class=\"bb_tag\" ><strong>Gather your crew and step into the gallery</strong></h2><p class=\"bb_paragraph\" >Roles are dealt at random every round. One round you are stealing the masterpiece, the next you could be the one hunting the thief.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>Up to 8 players online · 12 languages</strong></p>",
+   "about_the_game": "<p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644030/extras/b87f10cc3cec85bd1782c5a02a35a82a.poster.avif?t=1797433239\" width=780 height=324 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644030/extras/b87f10cc3cec85bd1782c5a02a35a82a.webm?t=1797433239\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644030/extras/b87f10cc3cec85bd1782c5a02a35a82a.mp4?t=1797433239\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" ><strong>The perfect heist starts with the perfect disguise</strong></h2><p class=\"bb_paragraph\" >The gallery is packed. A hundred visitors drift past priceless paintings. Somewhere in that crowd, your friends are about to pull off the heist of the century, and they look exactly like everyone else.</p><p class=\"bb_paragraph\" ><strong>Tontics: Gallery Heist</strong> is the action-packed online party game where up to 8 friends split into thieves and security, and nobody can trust their own eyes.</p><h2 class=\"bb_tag\" ><strong>Be the thief, steal it in plain sight</strong></h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>Blend in.</strong> Stroll, sit down, stare at the art like you mean it.</p></li><li><p class=\"bb_paragraph\" ><strong>Swap the masterpiece.</strong> Snap a photo, paint the fake with your own hands, cut out the original and tape the forgery in its place.</p></li><li><p class=\"bb_paragraph\" ><strong>Get out clean.</strong> Roll up the canvas and rush it to the getaway van.</p></li><li><p class=\"bb_paragraph\" ><strong>One slip is all it takes.</strong> Run, jump or act strange, and every guard in the building is onto you.</p></li></ul><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644030/extras/9b6e70ff09e59b3e81a43bb73200b249.poster.avif?t=1797433239\" width=780 height=324 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644030/extras/9b6e70ff09e59b3e81a43bb73200b249.webm?t=1797433239\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644030/extras/9b6e70ff09e59b3e81a43bb73200b249.mp4?t=1797433239\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" ><strong>Be the guard, catch them if you can</strong></h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>Everyone is a suspect.</strong> The thief could be the one admiring the painting right next to you.</p></li><li><p class=\"bb_paragraph\" ><strong>Make your move.</strong> Throw them over your shoulder and haul them to the cell.</p></li><li><p class=\"bb_paragraph\" ><strong>Choose wisely.</strong> Grab an innocent visitor and the whole gallery panics. That chaos is exactly what the thieves were waiting for.</p></li></ul><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644030/extras/cddaa93de25a382fcca81d5174bb289b.poster.avif?t=1797433239\" width=780 height=324 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644030/extras/cddaa93de25a382fcca81d5174bb289b.webm?t=1797433239\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644030/extras/cddaa93de25a382fcca81d5174bb289b.mp4?t=1797433239\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" ><strong>Busted? Break out!</strong></h2><p class=\"bb_paragraph\" >Crack the mini games in the cell and escape in the chaos. Even if you drop out, you come back as a ghost, watch the whole heist unfold and keep talking with your teammates.</p><h2 class=\"bb_tag\" ><strong>Every whisper counts</strong></h2><p class=\"bb_paragraph\" >With proximity voice chat, anyone nearby can hear you, even the other team. Whisper your plan, bluff your way past a guard, or catch a thief who talks too loud. The guards stay in touch over the radio.</p><h2 class=\"bb_tag\" ><strong>Your heist, your rules</strong></h2><p class=\"bb_paragraph\" >Pick the number of guards and paintings, set the clock and decide how closely the forgery has to match the original.</p><h2 class=\"bb_tag\" ><strong>Gather your crew and step into the gallery</strong></h2><p class=\"bb_paragraph\" >Roles are dealt at random every round. One round you are stealing the masterpiece, the next you could be the one hunting the thief.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>Up to 8 players online · 12 languages</strong></p>",
+   "short_description": "Tontics: Gallery Heist is an action-packed online party game for up to 8 players. Thieves hide among a hundred gallery visitors, paint forgeries by hand and swap them for the masterpieces. Security must spot the fakes in the crowd, but one wrong arrest sends the whole gallery into chaos.",
+   "supported_languages": "English, French, Italian, German, Spanish - Spain, Simplified Chinese, Portuguese - Brazil, Japanese, Russian, Turkish, Hindi, Maltese",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644030/e24afdb84bb96632a43a8b1481c4070631459c30/header.jpg?t=1797433239",
+   "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644030/e2b9f89f90dc9bb346c93b02c156f3dd0e1c67e1/capsule_231x87.jpg?t=1797433239",
+   "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644030/e2b9f89f90dc9bb346c93b02c156f3dd0e1c67e1/capsule_184x69.jpg?t=1797433239",
+   "website": null,
+   "pc_requirements": {
+    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system<br></li><li><strong>OS:</strong> Windows 10/11 64-bit<br></li><li><strong>Processor:</strong> Intel Core i5-8400 or AMD Ryzen 5 2600<br></li><li><strong>Memory:</strong> 16 GB RAM<br></li><li><strong>Graphics:</strong> NVIDIA GeForce GTX 1060 or AMD Radeon RX 580<br></li><li><strong>Network:</strong> Broadband Internet connection<br></li><li><strong>Storage:</strong> 4 GB available space<br></li><li><strong>Additional Notes:</strong> Requires a graphics card with OpenGL 3.3 support and at least 2 GB of video memory. Online co-op through Steam; a microphone is recommended for in-game voice chat.</li></ul>",
+    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system<br></li><li><strong>OS:</strong> Windows 10/11 64-bit<br></li><li><strong>Processor:</strong> \tAMD Ryzen 5 3500X or Intel Core i5-9400F<br></li><li><strong>Memory:</strong> 16 GB RAM<br></li><li><strong>Graphics:</strong> NVIDIA GeForce RTX 2060 or AMD Radeon RX 5600 XT<br></li><li><strong>Network:</strong> Broadband Internet connection<br></li><li><strong>Storage:</strong> 4 GB available space<br></li><li><strong>Additional Notes:</strong> Requires a graphics card with OpenGL 3.3 support and at least 2 GB of video memory. Online co-op through Steam; a microphone is recommended for in-game voice chat.</li></ul>"
+   },
+   "mac_requirements": {
+    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"></ul>",
+    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"></ul>"
+   },
+   "linux_requirements": {
+    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"></ul>",
+    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"></ul>"
+   },
+   "legal_notice": "© 2026 Petrikor Film Medya Yapımcılık Sanayi ve Ticaret Limited Şirketi. Tontics: Gallery Heist is developed and published by Petrikor Studios. All rights reserved.<br />\r\nMusic and sound effects licensed from Envato Elements. Additional sound effects created with Krotos Studio.<br />\r\nBuilt with Godot Engine (MIT License). Third-party licenses are listed in THIRD_PARTY_LICENSES.txt in the game folder.",
+   "developers": [
+    "Petrikor Studios"
+   ],
+   "publishers": [
+    "Petrikor Studios"
+   ],
+   "price_overview": {
+    "currency": "USD",
+    "initial": 499,
+    "final": 374,
+    "discount_percent": 25,
+    "initial_formatted": "$4.99",
+    "final_formatted": "$3.74 USD"
+   },
+   "packages": [
+    1944712
+   ],
+   "package_groups": [
+    {
+     "name": "default",
+     "title": "Buy Tontics: Gallery Heist",
+     "description": "",
+     "selection_text": "Select a purchase option",
+     "save_text": "",
+     "display_type": 0,
+     "is_recurring_subscription": "false",
+     "subs": [
+      {
+       "packageid": 1944712,
+       "percent_savings_text": "-25% ",
+       "percent_savings": 0,
+       "option_text": "Tontics: Gallery Heist - <span class=\"discount_original_price\">$4.99</span> $3.74 USD",
+       "option_description": "",
+       "can_get_free_license": "0",
+       "is_free_license": false,
+       "price_in_cents_with_discount": 374
+      }
+     ]
+    }
+   ],
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "categories": [
+    {
+     "id": 1,
+     "description": "Multi-player"
+    },
+    {
+     "id": 49,
+     "description": "PvP"
+    },
+    {
+     "id": 36,
+     "description": "Online PvP"
+    },
+    {
+     "id": 9,
+     "description": "Co-op"
+    },
+    {
+     "id": 38,
+     "description": "Online Co-op"
+    },
+    {
+     "id": 22,
+     "description": "Steam Achievements"
+    },
+    {
+     "id": 67,
+     "description": "Camera Comfort"
+    },
+    {
+     "id": 68,
+     "description": "Custom Volume Controls"
+    },
+    {
+     "id": 78,
+     "description": "Adjustable Difficulty"
+    },
+    {
+     "id": 69,
+     "description": "Stereo Sound"
+    },
+    {
+     "id": 70,
+     "description": "Surround Sound"
+    },
+    {
+     "id": 62,
+     "description": "Family Sharing"
+    }
+   ],
+   "genres": [
+    {
+     "id": "1",
+     "description": "Action"
+    },
+    {
+     "id": "4",
+     "description": "Casual"
+    },
+    {
+     "id": "23",
+     "description": "Indie"
+    }
+   ],
+   "screenshots": [
+    {
+     "id": 0,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644030/48c51c62ac0f3991f9742130b09d85a51b4760ec/ss_48c51c62ac0f3991f9742130b09d85a51b4760ec.600x338.jpg?t=1797433239",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644030/48c51c62ac0f3991f9742130b09d85a51b4760ec/ss_48c51c62ac0f3991f9742130b09d85a51b4760ec.1920x1080.jpg?t=1797433239"
+    },
+    {
+     "id": 1,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644030/6190dd925a2dada2a65252b37316bd2726d41352/ss_6190dd925a2dada2a65252b37316bd2726d41352.600x338.jpg?t=1797433239",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644030/6190dd925a2dada2a65252b37316bd2726d41352/ss_6190dd925a2dada2a65252b37316bd2726d41352.1920x1080.jpg?t=1797433239"
+    },
+    {
+     "id": 2,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644030/d146e8f99dd7dc1b19ba3415d2cb49de55b00cea/ss_d146e8f99dd7dc1b19ba3415d2cb49de55b00cea.600x338.jpg?t=1797433239",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644030/d146e8f99dd7dc1b19ba3415d2cb49de55b00cea/ss_d146e8f99dd7dc1b19ba3415d2cb49de55b00cea.1920x1080.jpg?t=1797433239"
+    },
+    {
+     "id": 3,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644030/4497c7e46394e75d4d68c8f23e25ac9624d36142/ss_4497c7e46394e75d4d68c8f23e25ac9624d36142.600x338.jpg?t=1797433239",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644030/4497c7e46394e75d4d68c8f23e25ac9624d36142/ss_4497c7e46394e75d4d68c8f23e25ac9624d36142.1920x1080.jpg?t=1797433239"
+    },
+    {
+     "id": 4,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644030/6ca1912e241ba7e18ba5ae479e12cdc9b52f6b94/ss_6ca1912e241ba7e18ba5ae479e12cdc9b52f6b94.600x338.jpg?t=1797433239",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644030/6ca1912e241ba7e18ba5ae479e12cdc9b52f6b94/ss_6ca1912e241ba7e18ba5ae479e12cdc9b52f6b94.1920x1080.jpg?t=1797433239"
+    },
+    {
+     "id": 5,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644030/58ba7b4b12c2aa6de30e3191d0227c5da6bd6766/ss_58ba7b4b12c2aa6de30e3191d0227c5da6bd6766.600x338.jpg?t=1797433239",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644030/58ba7b4b12c2aa6de30e3191d0227c5da6bd6766/ss_58ba7b4b12c2aa6de30e3191d0227c5da6bd6766.1920x1080.jpg?t=1797433239"
+    },
+    {
+     "id": 6,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644030/e9179938182e03bff3de34ba1071137b383d3704/ss_e9179938182e03bff3de34ba1071137b383d3704.600x338.jpg?t=1797433239",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644030/e9179938182e03bff3de34ba1071137b383d3704/ss_e9179938182e03bff3de34ba1071137b383d3704.1920x1080.jpg?t=1797433239"
+    },
+    {
+     "id": 7,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644030/38188059a5be9a530f6e4163ccec105a47593dc8/ss_38188059a5be9a530f6e4163ccec105a47593dc8.600x338.jpg?t=1797433239",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644030/38188059a5be9a530f6e4163ccec105a47593dc8/ss_38188059a5be9a530f6e4163ccec105a47593dc8.1920x1080.jpg?t=1797433239"
+    },
+    {
+     "id": 8,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644030/af0a8a49bb390f51ebbefc9bfea725c2110babfd/ss_af0a8a49bb390f51ebbefc9bfea725c2110babfd.600x338.jpg?t=1797433239",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644030/af0a8a49bb390f51ebbefc9bfea725c2110babfd/ss_af0a8a49bb390f51ebbefc9bfea725c2110babfd.1920x1080.jpg?t=1797433239"
+    },
+    {
+     "id": 9,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644030/d5b2e73daf9205bdde81350312cafb1d18c04567/ss_d5b2e73daf9205bdde81350312cafb1d18c04567.600x338.jpg?t=1797433239",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644030/d5b2e73daf9205bdde81350312cafb1d18c04567/ss_d5b2e73daf9205bdde81350312cafb1d18c04567.1920x1080.jpg?t=1797433239"
+    },
+    {
+     "id": 10,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644030/ffcd1ce48563865a7c2b06a8e806bcb84a8a8f16/ss_ffcd1ce48563865a7c2b06a8e806bcb84a8a8f16.600x338.jpg?t=1797433239",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644030/ffcd1ce48563865a7c2b06a8e806bcb84a8a8f16/ss_ffcd1ce48563865a7c2b06a8e806bcb84a8a8f16.1920x1080.jpg?t=1797433239"
+    },
+    {
+     "id": 11,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644030/8ec4b076878e9bd14e2797fb3fc1f483ad1a8fff/ss_8ec4b076878e9bd14e2797fb3fc1f483ad1a8fff.600x338.jpg?t=1797433239",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644030/8ec4b076878e9bd14e2797fb3fc1f483ad1a8fff/ss_8ec4b076878e9bd14e2797fb3fc1f483ad1a8fff.1920x1080.jpg?t=1797433239"
+    },
+    {
+     "id": 12,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644030/be81b6e5475864ae045d91185352397c6094e6b2/ss_be81b6e5475864ae045d91185352397c6094e6b2.600x338.jpg?t=1797433239",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644030/be81b6e5475864ae045d91185352397c6094e6b2/ss_be81b6e5475864ae045d91185352397c6094e6b2.1920x1080.jpg?t=1797433239"
+    },
+    {
+     "id": 13,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644030/cd3e9653c56a82fbbc2d4a85068058109a7aa5bb/ss_cd3e9653c56a82fbbc2d4a85068058109a7aa5bb.600x338.jpg?t=1797433239",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644030/cd3e9653c56a82fbbc2d4a85068058109a7aa5bb/ss_cd3e9653c56a82fbbc2d4a85068058109a7aa5bb.1920x1080.jpg?t=1797433239"
+    },
+    {
+     "id": 14,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644030/5b7c079dc36bfde14e25353571037133d75e309f/ss_5b7c079dc36bfde14e25353571037133d75e309f.600x338.jpg?t=1797433239",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644030/5b7c079dc36bfde14e25353571037133d75e309f/ss_5b7c079dc36bfde14e25353571037133d75e309f.1920x1080.jpg?t=1797433239"
+    },
+    {
+     "id": 15,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644030/d74af7b3ea3090fc855ddcd6006f0c59085c0ed3/ss_d74af7b3ea3090fc855ddcd6006f0c59085c0ed3.600x338.jpg?t=1797433239",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644030/d74af7b3ea3090fc855ddcd6006f0c59085c0ed3/ss_d74af7b3ea3090fc855ddcd6006f0c59085c0ed3.1920x1080.jpg?t=1797433239"
+    },
+    {
+     "id": 16,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644030/fb51041ed985baba06be612239fa5d8ac816aa61/ss_fb51041ed985baba06be612239fa5d8ac816aa61.600x338.jpg?t=1797433239",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644030/fb51041ed985baba06be612239fa5d8ac816aa61/ss_fb51041ed985baba06be612239fa5d8ac816aa61.1920x1080.jpg?t=1797433239"
+    },
+    {
+     "id": 17,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644030/5e4dee85b3c0a20fd3be548b58a851b4f7c7252f/ss_5e4dee85b3c0a20fd3be548b58a851b4f7c7252f.600x338.jpg?t=1797433239",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644030/5e4dee85b3c0a20fd3be548b58a851b4f7c7252f/ss_5e4dee85b3c0a20fd3be548b58a851b4f7c7252f.1920x1080.jpg?t=1797433239"
+    }
+   ],
+   "movies": [
+    {
+     "id": 257526379,
+     "name": "Tontics: Gallery Heist Gameplay Trailer",
+     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257526379/4abac0ac553544385be6f237c8d1b517df289cb8/movie_600x337.jpg?t=1796229436",
+     "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/5644030/2084956474/7e3ac427a578e92a1d83e6a2838090f303476fa6/1795818970/dash_av1.mpd?t=1796229436",
+     "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/5644030/2084956474/7e3ac427a578e92a1d83e6a2838090f303476fa6/1795818970/dash_h264.mpd?t=1796229436",
+     "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/5644030/2084956474/7e3ac427a578e92a1d83e6a2838090f303476fa6/1795818970/hls_264_master.m3u8?t=1796229436",
+     "highlight": true
+    },
+    {
+     "id": 257526438,
+     "name": "Tontics: Gallery Heist Trailer",
+     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257526438/0a55e16f9da46a1801e3689c42698ada24dced19/movie_600x337.jpg?t=1796229436",
+     "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/5644030/978092480/eeed383438d58598d5a04baaa6ee99516cbe56ca/1795822690/dash_av1.mpd?t=1796229436",
+     "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/5644030/978092480/eeed383438d58598d5a04baaa6ee99516cbe56ca/1795822690/dash_h264.mpd?t=1796229436",
+     "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/5644030/978092480/eeed383438d58598d5a04baaa6ee99516cbe56ca/1795822690/hls_264_master.m3u8?t=1796229436",
+     "highlight": true
+    }
+   ],
+   "recommendations": {
+    "total": 170
+   },
+   "achievements": {
+    "total": 43,
+    "highlighted": [
+     {
+      "icon": "ba240a9ae1eee12fb58bc173ca76f9ccaf424048.jpg",
+      "localized_name": "Photographer",
+      "archived": 0,
+      "hidden": 0,
+      "name": "Photographer",
+      "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5644030/ba240a9ae1eee12fb58bc173ca76f9ccaf424048.jpg"
+     },
+     {
+      "icon": "a6989df06b45e0f5c49f59a414b6c690fce889ba.jpg",
+      "localized_name": "First Tool",
+      "archived": 0,
+      "hidden": 0,
+      "name": "First Tool",
+      "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5644030/a6989df06b45e0f5c49f59a414b6c690fce889ba.jpg"
+     },
+     {
+      "icon": "42cf960e25049047495cbe861e935d0167dbed09.jpg",
+      "localized_name": "Fake Art",
+      "archived": 0,
+      "hidden": 0,
+      "name": "Fake Art",
+      "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5644030/42cf960e25049047495cbe861e935d0167dbed09.jpg"
+     },
+     {
+      "icon": "887b49483085ea8f88b4bfd3c93f8d24db550d4c.jpg",
+      "localized_name": "Art Lover",
+      "archived": 0,
+      "hidden": 0,
+      "name": "Art Lover",
+      "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5644030/887b49483085ea8f88b4bfd3c93f8d24db550d4c.jpg"
+     },
+     {
+      "icon": "080a287b865353e2a77d47e71c71474646f13bcb.jpg",
+      "localized_name": "The Great Swap",
+      "archived": 0,
+      "hidden": 0,
+      "name": "The Great Swap",
+      "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5644030/080a287b865353e2a77d47e71c71474646f13bcb.jpg"
+     },
+     {
+      "icon": "c785ee457cc4e607830d6a2ae8bb15bbe522e0ad.jpg",
+      "localized_name": "Delivery Complete",
+      "archived": 0,
+      "hidden": 0,
+      "name": "Delivery Complete",
+      "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5644030/c785ee457cc4e607830d6a2ae8bb15bbe522e0ad.jpg"
+     },
+     {
+      "icon": "f6852357a9035e8f5b154439ba34d0001bb97c44.jpg",
+      "localized_name": "First Heist",
+      "archived": 0,
+      "hidden": 0,
+      "name": "First Heist",
+      "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5644030/f6852357a9035e8f5b154439ba34d0001bb97c44.jpg"
+     },
+     {
+      "icon": "2528e5267518458485b62c732e1d352e3a3a8638.jpg",
+      "localized_name": "Art Thief",
+      "archived": 0,
+      "hidden": 0,
+      "name": "Art Thief",
+      "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5644030/2528e5267518458485b62c732e1d352e3a3a8638.jpg"
+     },
+     {
+      "icon": "17e9b5fd329d6901ab243d242fb44134b59164e4.jpg",
+      "localized_name": "Last-Second Heist",
+      "archived": 0,
+      "hidden": 0,
+      "name": "Last-Second Heist",
+      "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5644030/17e9b5fd329d6901ab243d242fb44134b59164e4.jpg"
+     },
+     {
+      "icon": "4a32a0901e21fed29ac53d3fccd2cc5cac95964f.jpg",
+      "localized_name": "The Gang",
+      "archived": 0,
+      "hidden": 0,
+      "name": "The Gang",
+      "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5644030/4a32a0901e21fed29ac53d3fccd2cc5cac95964f.jpg"
+     }
+    ]
+   },
+   "release_date": {
+    "coming_soon": false,
+    "date": "16 Dec, 2026"
+   },
+   "support_info": {
+    "url": "https://steamcommunity.com/app/5644030/discussions/",
+    "email": ""
+   },
+   "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5644030?t=1797433239",
+   "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644030/d80c4254e986a2daba4c69b2e02bda2971e5ba7a/page_bg_raw.jpg?t=1797433239",
+   "content_descriptors": {
+    "ids": [
+     5
+    ],
+    "notes": "Tontics: Gallery Heist is a cartoon heist comedy. Players steal paintings, paint forgeries and make off with the originals, and successful thieves are rewarded in the game. It contains mild slapstick violence with no blood or death: guards carry thieves over their shoulders and throw them into a holding cell, and thieves can shove guards to the ground. It also contains crude toilet humor (fart sounds) and unmoderated online voice chat with other players."
+   },
+   "ratings": {
+    "dejus": {
+     "rating_generated": "1",
+     "rating": "14",
+     "required_age": "14",
+     "banned": "0",
+     "use_age_gate": "0",
+     "descriptors": "Nudez\nAtos criminosos\nViolência"
+    },
+    "steam_germany": {
+     "rating_generated": "1",
+     "rating": "12",
+     "required_age": "12",
+     "banned": "0",
+     "use_age_gate": "0",
+     "descriptors": "Verbrechen"
+    }
+   }
+  }
+ }
+}

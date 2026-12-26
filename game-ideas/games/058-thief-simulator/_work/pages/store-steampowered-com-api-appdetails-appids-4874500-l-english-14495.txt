@@ -1,0 +1,210 @@
+ADDRESS: https://store.steampowered.com/api/appdetails?appids=4874500&l=english
+READ ON: 2026-12-25
+
+{
+ "4874500": {
+  "success": true,
+  "data": {
+   "type": "dlc",
+   "name": "Thief Simulator - Private Collection DLC",
+   "steam_appid": 4874500,
+   "required_age": 0,
+   "is_free": false,
+   "detailed_description": "<h2 class=\"bb_tag\" >THE PRIVATE COLLECTION — <i>One is pocket change. The set is a fortune.</i></h2><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >High above the city, four collectors have turned their homes into private museums: a watchmaker, a violinist, a professor and a money man, each owning something they shouldn't. An anonymous client calls it <i>liberating</i>. Your lawyer would object. Good thing you don't have one.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>Every villa is a different heist.</strong> Time a household that runs to the minute. Cross a concert hall during rehearsal. Stay out of the professor's lamplight. Then the finale: laser corridors, armed guards and a camera on backup power.</p><p class=\"bb_paragraph\" ><strong>No pawn shop will touch one-of-a-kind loot.</strong> Complete a collection on your hideout shelves and a buyer appears on BlackBay. Or keep it all to yourself for a permanent bonus in the neighborhood.</p><p class=\"bb_paragraph\" ><strong>Includes:</strong></p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>Raven Hills</strong>, a new area with 4 collectors' estates,</p></li><li><p class=\"bb_paragraph\" >new missions,</p></li><li><p class=\"bb_paragraph\" ><strong>museum-grade security</strong>: display cases, pressure pads, frame alarms, lasers,</p></li><li><p class=\"bb_paragraph\" ><strong>4 new tools of the trade</strong>: Case Cutter, Sensor Spoofer, Conservator's Kit, Art Courier Case: pack a masterpiece into a padded wheeled case and roll it past the neighbors like it's luggage,</p></li><li><p class=\"bb_paragraph\" ><strong>4+1 collections to assemble</strong>: sell a set or collect the masterpieces; drop one and it's damaged for good, at half the price,</p></li><li><p class=\"bb_paragraph\" >extra jobs to do,</p></li><li><p class=\"bb_paragraph\" ><strong>new achievements</strong>.</p></li></ul><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>How to start:</strong> take the contract <strong>&quot;Private viewing&quot;</strong> (The Curators) in Thief Contracts on your PC (min. lvl 27).</p>",
+   "about_the_game": "<h2 class=\"bb_tag\" >THE PRIVATE COLLECTION — <i>One is pocket change. The set is a fortune.</i></h2><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >High above the city, four collectors have turned their homes into private museums: a watchmaker, a violinist, a professor and a money man, each owning something they shouldn't. An anonymous client calls it <i>liberating</i>. Your lawyer would object. Good thing you don't have one.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>Every villa is a different heist.</strong> Time a household that runs to the minute. Cross a concert hall during rehearsal. Stay out of the professor's lamplight. Then the finale: laser corridors, armed guards and a camera on backup power.</p><p class=\"bb_paragraph\" ><strong>No pawn shop will touch one-of-a-kind loot.</strong> Complete a collection on your hideout shelves and a buyer appears on BlackBay. Or keep it all to yourself for a permanent bonus in the neighborhood.</p><p class=\"bb_paragraph\" ><strong>Includes:</strong></p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>Raven Hills</strong>, a new area with 4 collectors' estates,</p></li><li><p class=\"bb_paragraph\" >new missions,</p></li><li><p class=\"bb_paragraph\" ><strong>museum-grade security</strong>: display cases, pressure pads, frame alarms, lasers,</p></li><li><p class=\"bb_paragraph\" ><strong>4 new tools of the trade</strong>: Case Cutter, Sensor Spoofer, Conservator's Kit, Art Courier Case: pack a masterpiece into a padded wheeled case and roll it past the neighbors like it's luggage,</p></li><li><p class=\"bb_paragraph\" ><strong>4+1 collections to assemble</strong>: sell a set or collect the masterpieces; drop one and it's damaged for good, at half the price,</p></li><li><p class=\"bb_paragraph\" >extra jobs to do,</p></li><li><p class=\"bb_paragraph\" ><strong>new achievements</strong>.</p></li></ul><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>How to start:</strong> take the contract <strong>&quot;Private viewing&quot;</strong> (The Curators) in Thief Contracts on your PC (min. lvl 27).</p>",
+   "short_description": "Four collectors. Four private museums. Crack display cases, spoof pressure pads and roll masterpieces out of Raven Hills like it's luggage. One piece is pocket change, the full set is a fortune.",
+   "fullgame": {
+    "appid": "704850",
+    "name": "Thief Simulator"
+   },
+   "supported_languages": "English<strong>*</strong>, Italian, German, Spanish - Spain, Polish, Russian, Simplified Chinese, French, Turkish, Korean, Japanese, Czech, Hungarian, Portuguese - Brazil<br><strong>*</strong>languages with full audio support",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4874500/8806ec99e6c3f88a8a0de2eb21054f3438986514/header.jpg?t=1797370555",
+   "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4874500/160ae1999615c2d07fbc16424d2a2a2729515f24/capsule_231x87.jpg?t=1797370555",
+   "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4874500/160ae1999615c2d07fbc16424d2a2a2729515f24/capsule_184x69.jpg?t=1797370555",
+   "website": "https://outoftheordinary.io/games/thief-private-collection",
+   "pc_requirements": {
+    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li><strong>OS:</strong> Windows 10 64-bit<br></li><li><strong>Processor:</strong> Intel Core i5-2500K / AMD FX-6300<br></li><li><strong>Memory:</strong> 8 GB RAM<br></li><li><strong>Graphics:</strong> NVIDIA GeForce GTX 960 2 GB / AMD Radeon R9 280<br></li><li><strong>DirectX:</strong> Version 11<br></li><li><strong>Storage:</strong> 20 GB available space<br></li><li><strong>Sound Card:</strong> DirectX compatible</li></ul>",
+    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li><strong>OS:</strong> Windows 10 / 11 64-bit<br></li><li><strong>Processor:</strong> Intel Core i5-8600K / AMD Ryzen 5 3600<br></li><li><strong>Memory:</strong> 16 GB RAM<br></li><li><strong>Graphics:</strong> NVIDIA GeForce GTX 1070 / RTX 2060 / AMD Radeon RX 5600 XT<br></li><li><strong>DirectX:</strong> Version 11<br></li><li><strong>Storage:</strong> 20 GB available space<br></li><li><strong>Sound Card:</strong> DirectX compatible<br></li><li><strong>Additional Notes:</strong> SSD recommended.</li></ul>"
+   },
+   "mac_requirements": [],
+   "linux_requirements": [],
+   "developers": [
+    "OUT OF THE ORDINARY"
+   ],
+   "publishers": [
+    "PlayWay S.A."
+   ],
+   "price_overview": {
+    "currency": "USD",
+    "initial": 539,
+    "final": 485,
+    "discount_percent": 10,
+    "initial_formatted": "$5.39",
+    "final_formatted": "$4.85 USD"
+   },
+   "packages": [
+    1692696
+   ],
+   "package_groups": [
+    {
+     "name": "default",
+     "title": "Buy Thief Simulator - Private Collection DLC",
+     "description": "",
+     "selection_text": "Select a purchase option",
+     "save_text": "",
+     "display_type": 0,
+     "is_recurring_subscription": "false",
+     "subs": [
+      {
+       "packageid": 1692696,
+       "percent_savings_text": "-10% ",
+       "percent_savings": 0,
+       "option_text": "Thief Simulator - Private Collection DLC - <span class=\"discount_original_price\">$5.39</span> $4.85 USD",
+       "option_description": "",
+       "can_get_free_license": "0",
+       "is_free_license": false,
+       "price_in_cents_with_discount": 485
+      }
+     ]
+    }
+   ],
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "categories": [
+    {
+     "id": 2,
+     "description": "Single-player"
+    },
+    {
+     "id": 21,
+     "description": "Downloadable Content"
+    },
+    {
+     "id": 22,
+     "description": "Steam Achievements"
+    },
+    {
+     "id": 18,
+     "description": "Partial Controller Support"
+    },
+    {
+     "id": 23,
+     "description": "Steam Cloud"
+    },
+    {
+     "id": 62,
+     "description": "Family Sharing"
+    }
+   ],
+   "genres": [
+    {
+     "id": "1",
+     "description": "Action"
+    },
+    {
+     "id": "25",
+     "description": "Adventure"
+    },
+    {
+     "id": "23",
+     "description": "Indie"
+    },
+    {
+     "id": "28",
+     "description": "Simulation"
+    }
+   ],
+   "screenshots": [
+    {
+     "id": 0,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4874500/d23654c7279f9315cc8ccf008cd6393bd31b002a/ss_d23654c7279f9315cc8ccf008cd6393bd31b002a.600x338.jpg?t=1797370555",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4874500/d23654c7279f9315cc8ccf008cd6393bd31b002a/ss_d23654c7279f9315cc8ccf008cd6393bd31b002a.1920x1080.jpg?t=1797370555"
+    },
+    {
+     "id": 1,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4874500/bf9f4b0070ca0bdcb899f75e0e2c04e414aa1d0f/ss_bf9f4b0070ca0bdcb899f75e0e2c04e414aa1d0f.600x338.jpg?t=1797370555",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4874500/bf9f4b0070ca0bdcb899f75e0e2c04e414aa1d0f/ss_bf9f4b0070ca0bdcb899f75e0e2c04e414aa1d0f.1920x1080.jpg?t=1797370555"
+    },
+    {
+     "id": 2,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4874500/8327b9a33b9ab0b87e3c79deeaec8c906f098961/ss_8327b9a33b9ab0b87e3c79deeaec8c906f098961.600x338.jpg?t=1797370555",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4874500/8327b9a33b9ab0b87e3c79deeaec8c906f098961/ss_8327b9a33b9ab0b87e3c79deeaec8c906f098961.1920x1080.jpg?t=1797370555"
+    },
+    {
+     "id": 3,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4874500/5fb3c83f39ff3e393cc2e1a058c8a89364866b1a/ss_5fb3c83f39ff3e393cc2e1a058c8a89364866b1a.600x338.jpg?t=1797370555",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4874500/5fb3c83f39ff3e393cc2e1a058c8a89364866b1a/ss_5fb3c83f39ff3e393cc2e1a058c8a89364866b1a.1920x1080.jpg?t=1797370555"
+    },
+    {
+     "id": 4,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4874500/4963d04cbf138957a227247cb5d976dde8742f6e/ss_4963d04cbf138957a227247cb5d976dde8742f6e.600x338.jpg?t=1797370555",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4874500/4963d04cbf138957a227247cb5d976dde8742f6e/ss_4963d04cbf138957a227247cb5d976dde8742f6e.1920x1080.jpg?t=1797370555"
+    },
+    {
+     "id": 5,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4874500/12075ce3cf71ec435d281ac657491b70c609b20b/ss_12075ce3cf71ec435d281ac657491b70c609b20b.600x338.jpg?t=1797370555",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4874500/12075ce3cf71ec435d281ac657491b70c609b20b/ss_12075ce3cf71ec435d281ac657491b70c609b20b.1920x1080.jpg?t=1797370555"
+    },
+    {
+     "id": 6,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4874500/9bcc44ed03890e21a87b53c81f0c192233affe55/ss_9bcc44ed03890e21a87b53c81f0c192233affe55.600x338.jpg?t=1797370555",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4874500/9bcc44ed03890e21a87b53c81f0c192233affe55/ss_9bcc44ed03890e21a87b53c81f0c192233affe55.1920x1080.jpg?t=1797370555"
+    },
+    {
+     "id": 7,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4874500/40e0badd382f12d0767f272153fb4267bb1813e3/ss_40e0badd382f12d0767f272153fb4267bb1813e3.600x338.jpg?t=1797370555",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4874500/40e0badd382f12d0767f272153fb4267bb1813e3/ss_40e0badd382f12d0767f272153fb4267bb1813e3.1920x1080.jpg?t=1797370555"
+    }
+   ],
+   "movies": [
+    {
+     "id": 257487091,
+     "name": "Private Collection DLC - Gameplay trailer",
+     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257487091/80df1293fa7bfb7fe063f8b942c9831fc9aa4f59/movie_600x337.jpg?t=1793478104",
+     "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/4874500/1257713390/faa12e4565b7dba42c274c7e31b3fa44474e961f/1793476793/dash_av1.mpd?t=1793478104",
+     "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/4874500/1257713390/faa12e4565b7dba42c274c7e31b3fa44474e961f/1793476793/dash_h264.mpd?t=1793478104",
+     "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/4874500/1257713390/faa12e4565b7dba42c274c7e31b3fa44474e961f/1793476793/hls_264_master.m3u8?t=1793478104",
+     "highlight": true
+    }
+   ],
+   "release_date": {
+    "coming_soon": false,
+    "date": "14 Dec, 2026"
+   },
+   "support_info": {
+    "url": "",
+    "email": "help@playway.com"
+   },
+   "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/4874500?t=1797370555",
+   "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4874500/a769a9668b686ca1a97f05416bcb7f2058a4bf25/page_bg_raw.jpg?t=1797370555",
+   "content_descriptors": {
+    "ids": [],
+    "notes": null
+   },
+   "ratings": {
+    "dejus": {
+     "rating": "l"
+    },
+    "steam_germany": {
+     "rating_generated": "1",
+     "rating": "12",
+     "required_age": "12",
+     "banned": "0",
+     "use_age_gate": "0",
+     "descriptors": "Verbrechen"
+    },
+    "igrs": {
+     "rating_generated": "1",
+     "rating": "3",
+     "required_age": "0",
+     "banned": "0",
+     "use_age_gate": "0",
+     "descriptors": ""
+    }
+   }
+  }
+ }
+}

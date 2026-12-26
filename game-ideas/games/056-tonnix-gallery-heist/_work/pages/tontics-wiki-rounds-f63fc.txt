@@ -1,0 +1,124 @@
+ADDRESS: https://tontics.wiki/rounds/
+READ ON: 2026-12-25
+
+# Roles are dealt at random each round
+
+# Roles are dealt at random
+
+Roles are dealt at random every round. Before that deal, the host picks the number of guards and paintings, can set the clock, and decides how closely the forgery must match.
+
+Jump to a ruleClockLikenessRolesArrestsWins
+
+Advertisement
+
+Host
+
+Sets clock and likeness
+
+Random
+
+How roles are dealt
+
+3
+
+Wrong arrests before firing
+
+2
+
+Sides that can win
+
+## What the host sets
+
+1
+
+### Set the clock
+
+The host sets the clock, and the running time sits at the top of the round. A security view can show a long count such as a fresh round, and a thief view can show a count already well underway. The number on screen is this round's timer, not a single length every lobby uses.
+
+The last 10 seconds are their own thief mark if a roll gets into the van in that window. A tight clock makes that window the plan. A long clock makes the likeness bar and the extra paintings the plan, because you can afford the desk. Tell the room the length before the deal, since nobody picks a side to match it.
+
+Last-Second Heist
+
+2
+
+### Likeness bar
+
+The host decides how closely the forgery has to match before it counts. The painting desk is where that percentage shows, next to the reference photo and the brushes. A high bar means you stay at the desk. A low bar means you leave sooner and spend the clock on the frame and the van.
+
+This setting is not a personal best. It is a rule for every thief in the round. If you draw security, you never touch the percentage, but you still live with the time the thieves spend meeting it. Agree the bar with the clock. A harsh bar plus a short clock is how a round ends on the desk.
+
+Paint at the desk
+
+3
+
+### Random roles
+
+Roles are dealt at random every round. The host's guard count is how many of those deals come up security. Everyone else in the player group is on the thief side, hiding among the gallery visitors. You do not keep a side across rounds.
+
+Prep both jobs. A player who only knows the desk will draw a vest and a pair of cuffs. A player who only knows arrests will draw a camera. The painting count is the other half of the same menu: it is how many masterpieces are in play, not how many thieves you are assigned.
+
+Thief stepsSecurity steps
+
+Change one host knob and the round asks for a different job. A shorter clock punishes a slow desk and a long walk to the van. A stricter likeness keeps the thief at the desk after the photo exists. More guards mean more radios and more eyes on the frames. More paintings mean more canvases, not a longer timer. Because the deal is random, set those four for the round you want, not for the side you hope to draw.
+
+## How a round ends
+
+4
+
+### Arrests left
+
+On the security view the corner reads ARRESTS LEFT: 3, and the hotbar is handcuffs. The firing mark is 3 wrong arrests. That count is the budget on the vest. Spend it on people you have actually watched at a frame, not on the first visitor who stands still.
+
+A wrong arrest does more than tick the counter. One wrong arrest sends the whole gallery into chaos. The panic is immediate. The firing is the third miss. Treat the first grab as the dangerous one, and read the arrest page before you haul someone to the cell.
+
+What a wrong arrest doesUnemployed Security
+
+5
+
+### Two wins
+
+Thieves win a round by the heist. The first time you win on that side is its own mark, and a team win where not a single thief is arrested is a separate one. Both still depend on the roll reaching the van. A hung frame with the canvas in the hall is not a win.
+
+Security wins by catching the thieves. The first win on that side is its own mark. A harder one is a round where no painting is stolen and no keycard is lifted. If your guards are playing for that shutout, every pocket lift and every successful tape job is the thing you are trying to stop, not a later arrest.
+
+First HeistThe GangMuseum SafeFacility Secured
+
+Read the end before you spend the clock. Thieves finish by completing the heist, which is the roll in the van, and a clean team finish is a round where nobody on that side is arrested. Security finishes by catching them, and a stricter finish is a round with nothing stolen and the keycard still in a pocket. Three wrong arrests are the failure on the vest: that is a firing, not a win. One bad grab also throws the gallery into chaos, so the count of 3 is not a license to guess.
+
+## Host settings and what they change
+| Setting | Who sets it | What changes for the round
+| Clock | Host | How long the desk and the van walk have
+| Likeness | Host | How close the fake must be before it counts
+| Guards | Host | How many players draw security
+| Paintings | Host | How many frames the thieves can work
+| Roles | Dealt at random | You may draw either side next round
+| Arrests | Three wrong grabs | Security is fired, and one miss panics the hall
+
+Use the table as the pre-round conversation. If the group wants chases, raise the guard count and shorten the clock. If the group wants painting, lower the guard count, add paintings, and raise the likeness. Do not stack a high likeness on a short clock unless the thieves are supposed to fail at the desk. The deal will not protect the player who wanted the other side.
+
+Security in the green room. The clock is running, ARRESTS LEFT reads 3, and the hotbar is handcuffs.
+
+A thief at the frames. The prompt says examine the painting, the clock is running, and digit cards sit in the corner.
+
+## Frequently asked questions
+
+Who picks the sides?
+
+Nobody picks a side to keep. Roles are dealt at random every round. The host only chooses how many of those deals are guards, plus the painting count, the clock, and the likeness. You can be security one round and the person at the desk the next.
+
+What does a higher likeness do?
+
+It raises the match the fake must reach before the round accepts it. You see that percentage at the painting desk, not as a number the host shouts over the portraits. Pair it with the clock. A strict match needs minutes. A loose match lets you leave the desk and spend those minutes on the frame.
+
+When is security fired?
+
+After 3 wrong arrests. The security view labels the budget ARRESTS LEFT. A single wrong arrest also sends the gallery into chaos, so the third miss is the firing and the first miss is already a panic. Catching a real thief is the win. Guessing is how that budget disappears.
+
+## Sources
+- Steam store page for Tontics: Gallery Heist
+- Steam achievements for Tontics: Gallery Heist
+
+## Keep going
+- How to paint the fake
+- What a wrong arrest does
+- The getaway van and the frames

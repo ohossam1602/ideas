@@ -1,0 +1,204 @@
+ADDRESS: https://en.wikipedia.org/wiki/The_Incredible_Machine_(series)
+READ ON: 2026-12-25
+
+# The Incredible Machine - Wikipedia
+
+From Wikipedia, the free encyclopedia
+
+(Redirected from The Incredible Machine (series))
+
+For the original video game, see The Incredible Machine (1993 video game). For other uses, see The Incredible Machine (disambiguation).
+
+Video game series
+| The Incredible Machine
+| The Incredible Machine 3.0
+| Genre | Puzzle
+| Developers | Kevin Ryan Dynamix
+| Publishers | Dynamix Sierra On-Line
+| Creator | Kevin Ryan
+| Platforms | MS-DOS, 3DO, FM Towns, Windows, Macintosh, iOS
+| First release | The Incredible Machine 1993
+| Latest release | The Incredible Machine 2011
+
+The Incredible Machine (TIM) is a series of computer games in which players create a series of Rube Goldberg devices. They were originally designed and coded by Kevin Ryan and produced by Jeff Tunnell, the now-defunct Jeff Tunnell Productions, and published by Dynamix; the 1993 through 1995 versions had the same development team, but the later 2000–2001 games have different designers. All versions were published by Sierra Entertainment. The entire series and intellectual property were acquired by Jeff Tunnell-founded PushButton Labs in October 2009. PushButton Labs was later acquired by Playdom, itself a division of Disney Interactive; as such, the rights are currently held by The Walt Disney Company.
+
+A new game by Jeff Tunnell, called Contraption Maker, is the spiritual successor to the Incredible Machine series. It was produced by Spotkin Games, a company founded by Jeff Tunnell, and features the same developers of the original Incredible Machine. The game was released through Steam for Windows and OS X on July 7, 2014.
+
+## Gameplay
+
+The general goal of the games is to create a series of Rube Goldberg devices: arrange a given collection of objects in a needlessly complex fashion so as to perform some simple task, such as "put the ball into a box" or "start a mixer and turn on a fan". Available objects range from simple ropes and pulleys to electrical generators, bowling balls, and even cats and mice to humans, most of which have specific interactions with or reactions to other objects: for example, mice will run towards nearby cheese, and light sources placed next to a magnifying glass will ignite wicks. Levels have a set of fixed objects that cannot be moved by the player, and the player must solve the puzzle by carefully arranging a provided set of objects around the fixed items. There is also a "freeform" option that allows the user to "play" with all the objects with no set goal or to also build their own puzzles with goals for other players to attempt to solve.
+
+Notably, the games simulate not only the physical interactions between objects but also ambient effects like varying air pressure and gravity. The engine does not use a random number generator in its physics simulation, ensuring that the results for any given machine are deterministic.
+
+## Games
+
+The series includes four core games and a "Toon" spin-off, with multiple iterations published of the earliest titles:
+- The Incredible Machine (1993, MS-DOS, 3DO)
+- The Even More Incredible Machine (1993, MS-DOS, Windows, Mac)
+- Sid & Al's Incredible Toons (1993, MS-DOS)
+- The Incredible Machine 2 (1994, MS-DOS, Windows, Mac)
+- The Incredible Machine Version 3.0 (1995, Windows, Mac)
+- The Incredible Toon Machine (1994, Windows, Mac)
+- Arthur to Astaroth no Nazomakaimura: Incredible Toons (1996, PlayStation, Saturn)
+- Return of the Incredible Machine: Contraptions (2000, Windows, Mac)
+- The Incredible Machine: Even More Contraptions (2001, Windows, Mac, Palm OS)
+- The Incredible Machine (2011, iPad)
+
+A compilation called The Incredible Machine Mega Pack was released in 2009 on GOG.com for Windows. It included The Even More Incredible Machine, The Incredible Machine Version 3.0, Return of the Incredible Machine: Contraptions, and The Incredible Machine: Even More Contraptions.
+
+### The Incredible Machine and Even More Incredible Machine
+
+Main article: The Incredible Machine (1993 video game)
+
+The Incredible Machine, the first game in the series, was originally going to be developed by Electronic Arts for the Commodore 64 in 1984, but Dynamix worked on Arcticfox for the Amiga instead and work did not start on The Incredible Machine until early 1993. Kevin Ryan programmed The Incredible Machine, in nine months, on a budget of US$36,000 (equivalent to about $80,235 in 2025). The Even More Incredible Machine is an extended version with 160 levels, about twice the original, and has more parts.
+
+### The Incredible Machine 2 and 3.0
+
+Main article: The Incredible Machine 2
+
+The Incredible Machine 2 introduced new levels, an extended assortment of parts, a new interface, significantly improved graphics, sounds, and music, and two player hotseat play. It improved on the "freeform" mode, allowing players to create completely playable puzzles by defining not only the participating parts, but also the set of circumstances under which the puzzle will be considered "solved". In terms of gameplay, this version provided the biggest addition to the series, and subsequent updates were basically only ports of the game to newer operating systems with updated graphics/sounds and sometimes new puzzles, but no new parts.
+
+The Incredible Machine Version 3.0 (1995), on some releases titled Professor Tim's Incredible Machines, contains the same levels as The Incredible Machine 2, but with an improved interface and extra features like CD music tracks.
+
+### Return of the Incredible Machine: Contraptions and Even More Contraptions
+
+Main article: Return of the Incredible Machine: Contraptions
+
+Return of the Incredible Machine: Contraptions was released in 2000. As a full 32-bit Windows 95 game, it has new 800x600 resolution graphics. Although it has a few new levels, the majority of them are levels from The Incredible Machine 2.
+
+Even More Contraptions (2001) started a service allowing players to share their homemade puzzles using a service called "WonSwap". Even More Contraptions also came with a Palm Pilot version of the game that contained its own unique set of parts and puzzles suited for a small screen.
+
+### The Incredible Machine Mega Pack
+
+Released on GOG.com, The Incredible Machine Mega Pack includes Even More Incredible Machine, The Incredible Machine 3 (contains all levels from The Incredible Machine 2), Contraptions, and Even More Contraptions.
+
+### The Incredible Machine (2011)
+
+Released on the iPad in 2011, the game has 64 levels (and 45 more as in-app purchases). It features a similar three-star system as Cut the Rope.
+
+## Reception
+
+Reception
+
+Aggregate scores
+| Aggregator | Score
+| GameRankings | The Incredible Machine Version 3.0 70.00% Return of the Incredible Machine Contraptions 78.33% The Incredible Machine: Even More Contraptions 76.00% The Incredible Machine (2011) 65.00% (iOS)
+| Metacritic | 71/100 (iOS)
+
+Review scores
+| Publication | Score
+| IGN | 8.4/10 (Return of the Incredible Machine: Contraptions)
+| PC Gamer (US) | 90%
+| Gamezebo | 4/5 (iOS)
+
+Neil Harris reported in Computer Gaming World in 1994 that showing The Incredible Machine to an engineer friend caused "a chain reaction that brought productive work to a halt at a major naval yard".
+
+IGN described Return of the Incredible Machine: Contraptions as "a vintage blend of educational and entertainment software at their finest".
+
+By 2000, the series had sold over one million copies.
+
+During the 4th Annual Interactive Achievement Awards, the Academy of Interactive Arts & Sciences honored Return of the Incredible Machine: Contraptions with the "PC Family" award.
+
+## Legacy
+
+The Incredible Machine: Even More Contraptions was included in the 2005 edition of Hoyle Puzzle Games as a bonus game.
+
+A mobile phone version was developed by Mobile Interactions Group and published by Vivendi Games Mobile in 2006.
+
+A new game was announced for a download release on Xbox Live Arcade, but was later canceled.
+
+The Incredible Machine Mega Pack (which includes Even More Incredible Machine, The Incredible Machine 3, Return of the Incredible Machine: Contraptions, and The Incredible Machine: Even More Contraptions) was published by Playdom and released on GOG.com on October 1, 2009.
+
+### iOS
+
+The Incredible Machine for iOS is the first version in the series to be developed and released by Disney for the AppStore. This revamped version contains new art, sounds, and levels, as well as a redesigned user interface. Disney released The Incredible Machine on June 8, 2011, at E3 in Los Angeles, CA. The app has been retired from the app store as a decision made by Disney.
+
+### Contraption Maker
+
+In 2013, Tunnell began the work on a new game, called Contraption Maker, which is billed as a "spiritual successor" to the Incredible Machine series. Kevin Ryan and Brian Hahn, the other two developers on the original game, worked on Contraption Maker as well, along with other developers at Spotkin, a video game development company started by Tunnell.
+
+Contraption Maker features improved "HD" graphics, and has a robust physics engine. The game features over 200 official puzzles and over 100 different parts. It also has Steam Workshop support, so users can create and share their own puzzles.
+
+The game was first released on Steam through its Early Access program on August 28, 2013. Throughout its time in the program, Contraption Maker had 6 Alpha releases, adding features such as multiplayer and copy-and-paste, new parts, and new puzzles, followed by a Beta release in May 2014. The final (1.0) release was made in July the same year, and Contraption Maker left the Steam Early Access program. Since release, three expansion packs have been released, with the latest released in December 2023.
+
+## See also
+- Crazy Machines
+
+## References
+- ↑ "FM Towns ROM Archive". The Incredible Machine FM Towns ROM.
+- ↑ Breckon, Nick (1 October 2009). "PushButton Labs Acquires The Incredible Machine IP, Pushes Series onto GOG". Shacknews. Retrieved 18 October 2014.
+- 1 2 "Goodbye Early Access, Hello 1.0!". Contraption Maker Blog. 7 July 2014. Archived from the original on 27 July 2014. Retrieved 22 July 2014.
+- ↑ Matt Barton (July 14, 2013). "Jeff Tunnell on Software Patents, Betrayal at Krondor, Incredible Machines". Armchair Arcade's Matt Chat. YouTube. Retrieved July 15, 2013.
+- ↑ "Return of the Incredible Machine: Contraptions (PC) System Requirements – VGRequirements Forums". Forums.vgrequirements.info. Archived from the original on 2013-11-05. Retrieved 2013-11-05.
+- ↑ "The Incredible Machine". Hardcore Gaming 101. Retrieved 2013-11-05.
+- ↑ "The Incredible Machine Mega Pack". GOG.com. Retrieved 2021-01-18.
+- ↑ Wilson, Will (16 June 2011). "Game Reviews - The Incredible Machine". Pocket Gamer. Steel Media Ltd. Retrieved 15 February 2024.
+- ↑ "The Incredible Machine 3 for PC". GameRankings. Retrieved 18 October 2014.
+- ↑ "Return of the Incredible Machine Contraptions for PC". GameRankings. Retrieved 18 October 2014.
+- ↑ "The Incredible Machine: Even More Contraptions for PC". GameRankings. Retrieved 18 October 2014.
+- ↑ "The Incredible Machine for iOS (iPhone/iPad)". GameRankings. Retrieved 18 October 2014.
+- ↑ "The Incredible Machine for iPhone/iPad Reviews". Metacritic. Retrieved 18 October 2014.
+- 1 2 "Return of the Incredible Machine: Contraptions". IGN. 15 September 2000. Retrieved 18 October 2014.
+- ↑ Meredith, Gary (January 1995). "Incredible Machine 2". PC Gamer US. Archived from the original on December 23, 1999.
+- ↑ Zuccarelli, Dan (13 June 2011). "The Incredible Machine Review". Gamezebo. Retrieved 18 October 2014.
+- ↑ Harris, Neil (February 1994). "Saturday Morning Fever!". Computer Gaming World. pp. 148–150.
+- ↑ "Return of the Incredible Machine: Contraptions (2000) box cover art". MobyGames. Blue Flame Labs. Retrieved 18 April 2021.
+- ↑ "D.I.C.E. Awards By Video Game Details Return of the Incredible Machine: Contraptions". interactive.org. Academy of Interactive Arts & Sciences. Retrieved 7 August 2023.
+- ↑ "Vivendi Games Mobile - Incredible Machine". Vivendi Games Mobile. Archived from the original on 29 December 2008. Retrieved 18 October 2014.
+- ↑ "The Incredible Machine (2008)". GameSpy. Retrieved 28 January 2021.
+- ↑ Carless, Simon (2006-08-31). "Vivendi Reveals Double Fine Deal, Crash Online, Incredible Machine For XBLA". Gamasutra. Archived from the original on December 23, 2006. Retrieved 2007-09-11.
+- ↑ Holt, Chris (2011-06-08). "The Incredible Machine Preview from GamePro". GamePro. Archived from the original on 2011-12-02. Retrieved 2011-06-11.
+- ↑ "May « 2013 « Make It Big In Games". Makeitbigingames.com. Retrieved 2013-11-05.
+- ↑ Tunnell, Jeff (13 May 2013). "Old Team, Exciting New Product". Contraption Maker Blog. Archived from the original on 27 July 2014. Retrieved 22 July 2014.
+- ↑ Pearson, Craig (13 May 2013). "The Incredible Machine Rebuilt: Contraption Maker". Rock Paper Shotgun. Retrieved 22 July 2014.
+- ↑ "Contraption Maker". Spotkin Games. Retrieved 22 July 2014.
+- ↑ "Official Contraption Maker Teaser Trailer". Spotkin Games. 19 August 2013. Retrieved 22 July 2014.
+- ↑ "Early Access Release Date and Trailer". Contraption Maker Blog. 19 August 2013. Archived from the original on 27 July 2014. Retrieved 22 July 2014.
+- ↑ Pearson, Craig (28 August 2013). "Contraption Maker Rolls Onto Steam Early Access". Rock Paper Shotgun. Retrieved 22 July 2014.
+- ↑ "Save 35% on Contraption Maker: Incredible Puzzles Pack on Steam". store.steampowered.com. Retrieved 2025-12-20.
+
+## External links
+- The Incredible Machine series at MobyGames
+| v; t; e The Incredible Machine series
+| Main series | The Incredible Machine (Even More Incredible Machine); The Incredible Machine 2 (Version 3.0); Return of the Incredible Machine: Contraptions (Even More Contraptions)
+| Incredible Toons | Sid & Al's Incredible Toons; The Incredible Toon Machine; Arthur to Astaroth no Nazomakaimura: Incredible Toons
+| v; t; e Disney franchises and series
+
+| Walt Disney Studios
+
+| Walt Disney Animation Studios× | 101 Dalmatians; Aladdin; Alice in Wonderland; Atlantis; Beauty and the Beast; Cinderella; Donald Duck; Donald & Goofy; The Emperor's New Groove; Fantasia; Frozen; Goofy; Hercules; The Hunchback of Notre Dame; The Jungle Book; Lilo & Stitch; The Lion King; The Little Mermaid; Mickey Mouse; Moana; Mulan; Oswald the Lucky Rabbit⸿; Peter Pan; Tinker Bell; Pluto; Pocahontas; Prep & Landing; Silly Symphonies; Sleeping Beauty; Maleficent; Snow White; Tangled; Tarzan; Winnie the Pooh; Wreck-It Ralph; Zootopia
+| Walt Disney Pictures† | Air Bud⸿; Beverly Hills Chihuahua; The Chronicles of Narnia¶; Dexter Riley; Father of the Bride; Flubber; Freaky Friday; Herbie; Hocus Pocus; Honey, I Shrunk the Kids; The Incredible Journey; The Mighty Ducks; National Treasure; The Parent Trap; Pirates of the Caribbean; The Santa Clause; The Shaggy Dog; Sister Act; Step Up⸿; Tron; True-Life Adventures; Turner & Hooch; Unbreakable⸿; Who Framed Roger Rabbit; Witch Mountain
+| Pixar× | Cars; Coco; Finding Nemo; The Incredibles; Inside Out; Monsters, Inc.; Toy Story
+| Marvel Studios | Marvel Cinematic Universe; Avengers; Captain America; Iron Man; Spider-Man⸿
+| Lucasfilm | Indiana Jones§; Star Wars; films
+| 20th Century Studios‡ | Alien Nation; Alien vs. Predator; Alien; Predator; Alvin and the Chipmunks; Avatar; Behind Enemy Lines; Cheaper by the Dozen§; Diary of a Wimpy Kid§; Die Hard; Dr. Dolittle; Fantastic Four⌀; The Fly; Hercule Poirot; The Hills Have Eyes; Home Alone; Ice Age§; Independence Day; Kingsman; Maze Runner; Night at the Museum§; The Omen; Percy Jackson; Planet of the Apes; Revenge of the Nerds; The Rocky Horror Show; The Sandlot; Taken; Wrong Turn; World of Watches; X-Men⌀
+
+| Disney General Entertainment Content
+
+| Disney Channel | As the Bell Rings; The Cheetah Girls; Descendants; Halloweentown; High School Musical§; Zombies
+| 20th Television$ | 9-1-1; American Story; Buffyverse; Family Guy; Firefly; M*A*S*H; The Simpsons; The X-Files
+| Others | Au Pair; The Muppets; Iron Man in television; Spider-Man in television; X-Men in television
+
+| Disney Experiences
+
+| Disney Parks | Pirates of the Caribbean
+| Disney Consumer Products | Disney Fairies; Disney Princess; Disney Tsum Tsum; Disney Villains; Mickey Mouse & Friends; Donald Duck; The Muppets
+| Disney Publishing Worldwide | A Twisted Tale; Kingdom Keepers; W.I.T.C.H.; Marvel Universe
+| Disney Games | Marvel Games; Hulk; Marvel vs. Capcom⸿; Punisher; Questprobe; Spider-Man; Marvel's Spider-Man⸿; X-Men; Pirates of the Caribbean video games; The Simpsons video games; Star Wars video games; Battlefront; Knights of the Old Republic; Lego; Rogue Squadron; Club Penguin; Disney Infinity; Disney's Activity Center; Disney's Animated Storybook; Disney's Magical Quest; Disney's Print Studio; Illusion; The Incredible Machine; Kim Possible; Kingdom Hearts⸿; Monkey Island; Spectrobes
+| × Franchises also include productions under other studios; † Includes Touchstone Pictures and Hollywood Pictures; ‡ Includes Searchlight Pictures, 20th Century Animation, and related assets; $ Includes FX Networks, 20th Television Animation, and related assets; § Includes productions under Walt Disney Pictures; ¶ Includes productions under 20th Century Studios; ⌀ Includes productions under Marvel Studios; ⸿ Includes productions or co-productions under third-party studios and companies Category
+
+Retrieved from "https://en.wikipedia.org/w/index.php?title=The_Incredible_Machine&oldid=1390061734"
+
+Categories:
+- IOS games
+- Puzzle video games by series
+- Video game franchises
+- Video game franchises introduced in 1993
+- Sierra Entertainment games
+- Video games developed in the United States
+
+Hidden categories:
+- Articles with short description
+- Short description matches Wikidata
+- CS1: unfit URL
+- Articles using Video game reviews template in single platform mode

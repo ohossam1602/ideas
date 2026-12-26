@@ -1,0 +1,49 @@
+@@01-gameplay.md
+<<<
+The screen above the cell shows "..." for a moment, then comes the verdict. Before: you threw him through the open cell door by hand.
+===
+The screen above the cell shows "..." for a moment, then comes the verdict. Before: you threw the suspect in by hand over the bars, which was hard, or opened the door and risked the others running out (forum, 16 and 22 December).
+>>>
+<<<
+4. Until 22 December: slip out while the guard opened the door for the next prisoner. The new ring ended this, and one player in the forum misses exactly this moment.
+===
+4. Until 22 December: time a break for the moment when the guard brought the next prisoner to the bars. The new ring ended this, and one player in the forum misses exactly this moment.
+>>>
+<<<
+You lose your tools when you are caught (N76, N86). They probably go into an "inventory box" from which friends can fetch them (guess; N86 says that in some rounds there was no box and "that was the end of it").
+===
+You lose your tools when you are caught (N76, N86). They drop into a box that the team must find again (the developer calls it the "lost-items box", forum, 19 December); N86 says that in some rounds there was no box and "that was the end of it".
+>>>
+<<<
+- Walk, run, crouch, jump, somersault. Only walking is safe.
+===
+- Walk, run, crouch, jump, somersault. Only walking is safe. At launch running had no stamina limit: a player suggests one, and the developer put it on an ideas list (forum, 16 and 19 December).
+>>>
+@@02-content.md
+<<<
+| Inventory box | not seen | probably holds the tools of caught thieves (guess) | | Named in the update notes and in N86 |
+===
+| Lost-items box (inventory box) | not seen | holds what a thief loses at an arrest or an escape; the team has to find it | | Forum thread of 16 December and the developer's answer; update notes; N86. Where it stands was not found |
+>>>
+<<<
+More maps (10 of 83 positive reviews ask for them), a mode without painting ("Hide & Seek", P75 and a forum thread), outfits (P77, N10), bots (N10), a map of the building (N99), different starting points (P56).
+===
+More maps (10 of 83 positive reviews ask for them), a mode without painting ("Hide & Seek", P75 and a forum thread), outfits (P77, N10), bots (N10), a map of the building (N99), different starting points (P56), ranked play and stamina (forum). The developer put a map showing teammates and the lost-items box, stamina and ranked play on a list of ideas (forum, 19 December).
+>>>
+@@03-progression-and-economy.md
+<<<
+What happens to lost tools is only half clear. Two players complain that all items are gone after an arrest (N76, N86). One of them writes that some rounds had no "inventory box", and then the arrest "was the end of it" (N86). The update notes also mention an "inventory box" that was redrawn. Guess: caught thieves' tools land in a box in the security room and can be fetched back.
+===
+Lost tools drop into a box that the team has to find again: a forum post of 16 December complains how long that takes, and the developer's answer calls it the "lost-items box". The update of 22 December redrew the "inventory box". Two players complain that everything is gone after an arrest (N76, N86); one of them says that some rounds had no box, and then the arrest "was the end of it" (N86). Where the box stands was not found.
+>>>
+@@09-what-players-disliked.md
+<<<
+- **Update:** better. The task menu shows who has what and in which room things lie.
+===
+- **Update:** better. The task menu shows who has what and in which room things lie. A map that shows teammates and the lost-items box is only on the developer's ideas list (forum, 19 December).
+>>>
+<<<
+- **The new arrest ring:** before, a guard had to open the cell to throw somebody in, and the caught could time their break. A forum thread of 22 December ("New update is bad") misses this duel.
+===
+- **The new arrest ring:** before, a guard had to throw the suspect in over the bars, and the caught could time their break. A forum thread of 22 December ("New update is bad") misses this duel.
+>>>

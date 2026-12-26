@@ -1,0 +1,57 @@
+ADDRESS: https://store.steampowered.com/api/appdetails?appids=4704690,4285690,2355860,5644030&filters=price_overview&cc=us
+READ ON: 2026-12-25
+
+{
+ "4704690": {
+  "success": true,
+  "data": {
+   "price_overview": {
+    "currency": "USD",
+    "initial": 599,
+    "final": 359,
+    "discount_percent": 40,
+    "initial_formatted": "$5.99",
+    "final_formatted": "$3.59"
+   }
+  }
+ },
+ "4285690": {
+  "success": true,
+  "data": {
+   "price_overview": {
+    "currency": "USD",
+    "initial": 799,
+    "final": 495,
+    "discount_percent": 38,
+    "initial_formatted": "$7.99",
+    "final_formatted": "$4.95"
+   }
+  }
+ },
+ "2355860": {
+  "success": true,
+  "data": {
+   "price_overview": {
+    "currency": "USD",
+    "initial": 599,
+    "final": 299,
+    "discount_percent": 50,
+    "initial_formatted": "$5.99",
+    "final_formatted": "$2.99"
+   }
+  }
+ },
+ "5644030": {
+  "success": true,
+  "data": {
+   "price_overview": {
+    "currency": "USD",
+    "initial": 699,
+    "final": 524,
+    "discount_percent": 25,
+    "initial_formatted": "$6.99",
+    "final_formatted": "$5.24"
+   }
+  }
+ }
+}

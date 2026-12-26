@@ -1,0 +1,125 @@
+ADDRESS: https://helloneighbor.wiki.gg/wiki/Hello_Neighbor/Patch_Notes
+READ ON: 2026-12-25
+
+# Hello Neighbor/Patch Notes - Hello Neighbor Wiki
+
+From Hello Neighbor Wiki
+
+< Hello Neighbor
+
+Jump to navigation Jump to search
+| Games | Patch Notes | Concept Art | Content Expansion
+
+## Contents
+- 1 Patches
+- 1.1 1.1 - 1.1.2
+- 1.2 1.1.3
+- 1.3 1.1.4
+- 1.4 1.1.5
+- 1.5 1.1.6
+- 1.6 1.1.7
+- 1.7 1.1.8
+- 1.8 1.1.9
+- 1.9 1.2
+- 1.10 1.3
+- 2 2026 Console Next-Gen Update
+
+## Patches
+
+### 1.1 - 1.1.2
+- Added a setting that makes the Neighbor friendly (less fast, not placing cameras and traps).
+- It is now impossible to jump onto the platform in Act 1 from the roof due to the bars blocking the platform in version 1.1; in 1.1.2 due to the satellite dish.
+- Added a new animation for the Neighbor when he catches the player.
+- Some errors and bugs have been fixed.
+- Some empty rooms are filled with unbearable junk.
+
+### 1.1.3
+- Added more unmovable junk to previously empty rooms.
+- Added new teleport locations and two new code rooms.
+- Some errors and bugs have been fixed.
+- Added a "Select Act" section to the menu, where you can select one of four acts.
+- It all depends on whether you have completed this part or not.
+- The loading screen has been changed.
+- Now the Stage with the apartment and moving belongs to Act 3.
+
+### 1.1.4
+- The game has been ported to a new version of the UE4 engine - version 4.18.
+- In connection with this, the physics in the game were improved.
+- Added a large number of items scattered around the city.
+- Changed the animation of the Neighbor when he lost the player and the animation of walking in a peaceful environment.
+- Fixed an issue with receiving achievements via Steam.
+- This change took effect one day after the update.
+
+### 1.1.5
+- Changed the cutscene that occurs after moving in Act 3.
+- Animations have been changed and added.
+- Now when the Neighbor is hammering boards, you can see a hammer in his hands.
+- New items have been added to the game.
+- After turning on the game, a menu is displayed.
+
+### 1.1.6
+- Correction of some bugs.
+- Improved some cutscenes.
+- Some items have been added.
+- A new cutscene has been added to Act 3.
+
+### 1.1.7
+- Added new animations for the Main Character
+- Fixed AI in Friendly mode
+- Fixed the problem with getting the achievement "I had no choice"
+- Some errors and bugs have been fixed.
+
+### 1.1.8
+- DX10 support has been removed due to compatibility issues.
+- Added a new animation for the Main Character when he sits down.
+- Added a new animation for the Neighbor when he interacts with the trap.
+- Added animation for interaction with a new item for the Neighbor.
+- Added a "Modifications" section to the menu, which has built-in Mod Kit support. Now you can import mods into the game client.
+- It is not yet possible to compile standalone mods from the editor, but this will be fixed in a few days.
+- Added two test mods: Neighbor-witch and a map with Act 1 details.
+
+### 1.1.9
+- Fixed issues with "missing plugins".
+- Added "Back to main screen" option.
+- Added the ability to download mods from Steam Workshop.
+
+### 1.2
+- The game has been updated to Unreal Engine 4.19.1
+- The saving system has been completely redesigned.
+- Save manual is now an option. Improved autosave.
+- The AI navigation grid has been optimized so that when you move objects around your home, the CPU impact is significantly reduced.
+- Assets have been reworked and optimized, which also results in reduced CPU usage.
+- Adding multi-materials to objects. That is, several textures in one material.
+- Changing models of objects: wardrobe, chair.
+
+### 1.3
+- Updated to Unreal Engine version 4.20.3.
+- We made additional optimization.
+- The neighbor gets a vacuum cleaner. Now he can catch the Main Character in previously inaccessible places.
+- Fixed an issue with the touchscreen not working properly after using binoculars.
+- Fixed the Neighbor falling asleep in the chair.
+- Added Neighbor hit SFX when you throw objects at him.
+- The inventory system has been improved.
+- Fixed door animation.
+- Fixed artifacts appearing when viewing a keyhole.
+- Fixed animation issues when capturing large objects.
+- Fixed a bug where the player would die on the train.
+- Fixed a bug with teleportation on the train.
+- School splash screen has been fixed.
+- Changed the visual effect for the strong throw.
+- The game now pauses when minimized.
+- Mouse acceleration has been changed.
+- Fixed several places where the Neighbor could get stuck.
+- Now the Neighbor can knock down the door even if the player is looking through the keyhole.
+- Now the Neighbor can grab you in the bathroom and on the beds.
+- Added materials for hot kettles.
+- Fixed issue with player positioning under bed.
+
+## 2026 Console Next-Gen Update
+- 60FPS gameplay
+- 4K and HDR support
+- Improved lighting, shadows and reflections
+- Higher-res textures and dense environments
+- Better post-processing
+
+Retrieved from "https://helloneighbor.wiki.gg/wiki/Hello_Neighbor/Patch_Notes?oldid=55842"

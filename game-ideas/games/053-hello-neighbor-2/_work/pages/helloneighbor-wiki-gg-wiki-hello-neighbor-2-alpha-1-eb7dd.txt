@@ -1,0 +1,224 @@
+ADDRESS: https://helloneighbor.wiki.gg/wiki/Hello_Neighbor_2_Alpha_1
+READ ON: 2026-12-25
+
+# Hello Neighbor 2 Alpha 1 - Hello Neighbor Wiki
+
+From Hello Neighbor Wiki
+
+Jump to navigation Jump to search
+| | You've found the Lost and Found bin! The content on this page is cut or otherwise unused from it's intended product/media DO NOT TREAT IT AS CANON!
+
+## Hello Neighbor 2 Alpha 1
+
+## Version Facts
+
+### Release Date
+
+July 23, 2020
+December 30, 2020 (Steam Re-Release)
+
+### Engine
+
+Unreal Engine 4.25
+
+### Build Number
+
+5
+
+Release Chronology
+| Previous | Next
+| Rumble on The Mill |
+
+Hello Neighbor 2 Alpha 1 is the 4th developmental version of Hello Neighbor 2.
+
+## Contents
+- 1 Description
+- 2 Plot
+- 3 Patch Notes
+- 3.1 Patch 1
+- 3.2 Patch 2
+- 3.3 Patch 3 (even more bugs fixed)
+- 3.4 Patch 4
+- 3.5 Patch 5 (Less Crashes & Other Improvements)
+- 3.6 Patch 6 (Greetings from Imbir)
+- 3.7 Version 1.0.4.2 (Minor fix)
+- 4 Walkthrough
+- 5 Trivia
+- 6 Gallery
+- 6.1 Logo
+- 6.2 Screenshots
+
+## Description
+
+Hello Neighbor 2 is a Stealth Horror Game where you're being stalked by a mysterious creature as you try to track down Mr. Peterson (The Neighbor) who has disappeared after the events of the first game. Play against an advanced, self-learning AI that tracks and adapts to your every move.
+
+Self Learning AI
+- AI explores the environment and constantly seeks ways to ambush the player
+- AI watches player navigation patterns and if these seem to be effective, will replicate them
+- AI has a daily routine that gets disrupted by the player: sleeping, eating, cooking, and possibly going into the woods to dig up bags of non-bodies
+- AI will use the same objects as the player, using them for the same purposes. If the player uses a fire extinguisher to get up top, so will the AI.
+
+Open World
+- Explore the Raven Brooks, there are no limitations and players can go anywhere from the beginning of the game. The AI protects its house when the player is trying to break in, and stalks the player when out in the open world.
+- Players have their own stories. Narrative is emergent, depending on how players decide to play the game.
+- The world changes depending on your actions
+
+Sandbox Experience
+- Players should find creative solutions to solve the puzzle by combining different items, terrain features and platforming skills
+- Many in-game events are persistent and scheduled in random order, that gives a feeling of a living world. Players may examine each random in-game event to find a different outcome
+
+## Plot
+
+Quentin is in Raven Brooks to investigate the current whereabouts of Theodore Peterson, who had disappeared from the public eye. From his binoculars, he spots The Guest locking up (what Quentin presumes is) Mr. Peterson in the attic of his own house. After locking the attic door with a red lock, the Guest, hangs the key to the attic in a furnace before lighting up the fire inside to ensure no one could try and take the key. While evading the Guest, Quentin sneaks into the house and successfully obtains the key from the furnace before using it to gain access to the attic. While exploring the attic, he discovers a costume that resemblance that of the Guest, which is stored in a locker. After picking it up and heading back outside, Mr. Peterson, who somehow managed to escape, can be found staring up at Quentin, while the mysterious man in the hat from Hello Guest can also be seen nearby beside a lamppost as a strong wind mysteriously occurs. After Quentin jumps out, the game ends when the screen cuts to white with a message saying You Win?
+
+## Patch Notes
+
+### Patch 1
+- Fixed a bug with the introductory cutscene.
+- Adjusted some collisions for player and AI navigation.
+- The curtain in the kitchen was removed because it was impossible to get out of it.
+- "Lost" items remain "lost" after loading a save: if you drop an item, it will be returned to your neighbor's house after loading your game.
+- Performance has been slightly improved.
+
+Crows now take into account dropped items after the player has loaded a save.
+
+### Patch 2
+- AI priorities have been fixed.
+
+Improved AI behavior and navigation accuracy.
+- Fixed an issue where AI animations in response to something would not work.
+- Fixed a bug where the key would shrink in size when dropped.
+- Fixed house collision - NPCs should now get stuck less often.
+- Added visual dust effects to indicate Guest movement.
+- AI now correctly opens folding doors.
+- Fixed some terrain elements to prevent players and NPCs from getting stuck.
+- Minor visual improvements and landscape additions.
+- Fixed collision of attic doors.
+- Fixed several holding animations for some items.
+- Hiding behind curtains has become much more convenient and correct.
+- Fixed doors near the gas station that were causing issues with the players' camera.
+- Fixed the phone (now you can always use it while the green light is on).
+- Fixed player position when loading while in the attic.
+
+### Patch 3 (even more bugs fixed)
+- AI behavior adjustments.
+- Fixed navigation data errors for narrow passages.
+- Fixed loss of control that occurred when falling from a height while using binoculars.
+- Fixed a bug where loading into the endgame would cause characters to be duplicated and the game to crash.
+- Fixed the furnace detecting items when throwing them inside.
+- Adjustments to the visual effects of fire and smoke in the stove.
+- The Guest is now much less likely to trip over objects when approaching them to pick them up.
+- It is now easier to knock down a Guest by throwing an object at him.
+- Change of door password for each new game has been activated.
+- Fixed the start of the animation of the Guest flying on the fire extinguisher.
+- Fixed object collisions.
+- Fixed an invisible collision in the doorway leading to the backyard.
+
+### Patch 4
+- Improvement of the visual component of the map.
+- Improved visuals and mechanics of hiding behind curtains.
+- Added sounds to the final cutscene.
+- Added particle effects when throwing boxes.
+- Improved visual effects and sounds when tearing off boards.
+- Optimization of the AI jumping system.
+- AI behavior adjustments.
+- Fixed the ability to enter the boarded up attic door.
+- Added pushing of objects that fall under the feet of AI.
+- Adjustments to the animation for using the crowbar.
+- The door under the combination lock can no longer be opened by throwing an object at it.
+- Fixed a game crash when viewing CCTV cameras.
+- Fixed a freeze in display controls when falling from a height.
+- Fixed the position of the key in the oven.
+- Fixed playback of generator sounds.
+- Added gamma adjustment to the menu.
+
+### Patch 5 (Less Crashes & Other Improvements)
+- Now the bottles break when thrown into the oven and extinguish it.
+- The boxes are now flammable.
+- Fixed the Guest chasing a player who is in neutral territory and does not have any items.
+- Added new animations for holding objects for characters.
+- Fixed Guest crouching animations.
+- Fixed playback of Guest sounds at the end of the game.
+- Fixed the player's position when exiting his car.
+- Fixed a crash when throwing items from the inventory.
+
+### Patch 6 (Greetings from Imbir)
+- The drone that was mistakenly removed Patch 4 as been returned to the map.
+- Improving AI behavior.
+- Added new behavior and animations to Imbir the cat.
+- The control hint in the menu now dynamically switches depending on the input device (keyboard and mouse/controller).
+- Fixed switching items in inventory from controller.
+- Fixed board getting stuck when tearing off.
+- Fixed the possibility of burning an item in the furnace while it is in your hands.
+- Fixed the ability to leave cover while using the display.
+- Fixed the window on the second floor, now you can jump in and out of it.
+- Fixed a bug where the player would get stuck inside house collisions (walls, floor) after being caught by the Guest.
+- Now the gasoline can explodes when thrown into the oven.
+- Fixed a crash when using a rope.
+
+### Version 1.0.4.2 (Minor fix)
+- Correction of some bugs.
+
+## Walkthrough
+
+The player appears near his van. You can take the camera and display from it. To get to the attic, you need to get the crowbar and the key to it. The key is in the stove. But the Guest always looks for and burns boxes, chairs and garbage bags in the stove so that it does not go out. The stove itself can be put out in several ways:
+- Just wait. For example, you can distract the Guest and the stove will go out after a long time.
+- Put it out with a fire extinguisher. However, the Guest hears and follows the sound of the fire extinguisher.
+
+After picking up the key, the Guest will always pursue the player until he throws it away. The claw puller is in a room locked with a combination lock . There are several ways to get there:
+- Hang a camera near the combination lock and watch the code when the Guest enters it. The Guest can go there themselves, but you can also lure them, for example, by throwing an alarm clock through the window into the room.
+- Using a fire extinguisher, fly to the window in the room and climb through it.
+
+In order to tear off the boards , open the lock and finally get into the attic, you need to climb onto the roof and tie a rope to the red beam and, hanging down, tear off the boards and open the lock. After entering the attic, Theodore Peterson will appear on the street and if you leave the attic, the game will end with a screen with the inscription "You Win?".
+
+## Trivia
+- In the main menu, in the house window, the Guest is visible.
+- After completing the game, the Neighbor's car appears in the main menu.
+- It contains remnants of Hello Guest and Rumble on The Mill in its files, as it was created based on them.
+
+## Gallery
+
+### Logo
+
+### Screenshots
+
+View or edit this template
+
+Builds of Hello Neighbor 2
+
+Hello Guest
+
+Hello Guest Prototype • Hello Guest Early Alpha 1 • Hello Guest Alpha 1
+
+Alpha
+
+Hello Neighbor 2 Alpha 1 • Hello Neighbor 2 Alpha 1.5 • Hello Neighbor 2 Alpha 2
+
+Beta
+
+Hello Neighbor 2 Beta
+
+Demo
+
+Hello Neighbor 2 Demo
+
+Release
+
+Standard Edition • Deluxe Edition
+
+Other / Misc
+
+Rumble on the Mill • Hello Neighbor 2 2020 Gameplay Prototype
+
+Retrieved from "https://helloneighbor.wiki.gg/wiki/Hello_Neighbor_2_Alpha_1?oldid=56835"
+
+Categories:
+- Hello Neighbor 2
+- Stub
+- Builds
+- Hello Neighbor series
+- Games
+- Versions
+
+Hidden category:
+- Pages with navboxes

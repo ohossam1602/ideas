@@ -1,0 +1,29 @@
+     ?  og:image  ->  http://worthplaying.com/wpimages/b/e/bendyandtheinkmachine/thumbs/631012.jpg
+     ?  Subscribe to RSS  ->  https://worthplaying.com/images/16x16-rss-feed.png
+     ?  -  ->  https://worthplaying.com/wpimages/r/e/reanimal/thumbs/630147.jpg
+     ?  -  ->  https://worthplaying.com/wpimages/o/c/octopathtravelerii/thumbs/656287.jpg
+     ?  -  ->  https://worthplaying.com/wpimages/p/r/projectoctopathtraveler/thumbs/656285.jpg
+     ?  -  ->  https://worthplaying.com/wpimages/f/a/fables/thumbs/658578.jpg
+     ?  -  ->  https://worthplaying.com/wpimages/h/e/heartsgoneblack/thumbs/661706.jpg
+     ?  -  ->  https://worthplaying.com/wpimages/s/e/seaofremnants/thumbs/633695.jpg
+     ?  -  ->  https://worthplaying.com/wpimages/t/a/tankrat/thumbs/661867.jpg
+     ?  -  ->  https://worthplaying.com/wpimages/e/c/echograph/thumbs/661240.jpg
+   120  -  ->  https://worthplaying.com/wpimages/g/t/gta6/660941.jpg
+   120  -  ->  https://worthplaying.com/wpimages/g/t/gta6/660942.jpg
+     ?  -  ->  https://worthplaying.com/wpimages/b/e/bendyandtheinkmachine/630996.jpg
+     ?  -  ->  https://worthplaying.com/wpimages/b/e/bendyandtheinkmachine/thumbs/631012.jpg
+     ?  -  ->  https://worthplaying.com/wpimages/b/e/bendyandtheinkmachine/thumbs/455864.jpg
+     ?  -  ->  https://worthplaying.com/wpimages/b/e/bendyandtheinkmachine/thumbs/455863.jpg
+     ?  -  ->  https://worthplaying.com/wpimages/b/e/bendyandtheinkmachine/thumbs/455862.jpg
+     ?  -  ->  https://worthplaying.com/wpimages/b/e/bendyandtheinkmachine/thumbs/455861.jpg
+     ?  -  ->  https://worthplaying.com/wpimages/b/e/bendyandtheinkmachine/thumbs/455860.jpg
+     ?  -  ->  https://worthplaying.com/wpimages/b/e/bendyandtheinkmachine/thumbs/455859.jpg
+     ?  -  ->  https://worthplaying.com/wpimages/b/e/bendyandtheinkmachine/thumbs/455858.jpg
+     ?  -  ->  https://worthplaying.com/wpimages/b/e/bendyandtheinkmachine/thumbs/455857.jpg
+     ?  -  ->  https://worthplaying.com/wpimages/b/e/bendyandtheinkmachine/thumbs/455856.jpg
+     ?  -  ->  https://worthplaying.com/wpimages/b/e/bendyandtheinkmachine/thumbs/455855.jpg
+     ?  -  ->  https://worthplaying.com/wpimages/b/e/bendyandtheinkmachine/thumbs/455854.jpg
+     ?  -  ->  https://worthplaying.com/wpimages/b/e/bendyandtheinkmachine/thumbs/455853.jpg
+     ?  -  ->  https://worthplaying.com/wpimages/b/e/bendyandtheinkmachine/thumbs/455852.jpg
+     ?  -  ->  https://worthplaying.com/wpimages/b/e/bendyandtheinkmachine/thumbs/455851.jpg
+[28 pictures; fetch good ones with: gm add NNN https://worthplaying.com/article/2018/12/21/reviews/112298-ps4-review-bendy-and-the-ink-machine/ ADDRESS ...]

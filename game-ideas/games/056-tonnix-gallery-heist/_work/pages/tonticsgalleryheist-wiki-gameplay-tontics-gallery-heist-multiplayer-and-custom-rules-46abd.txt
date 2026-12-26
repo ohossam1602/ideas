@@ -1,0 +1,77 @@
+ADDRESS: https://tonticsgalleryheist.wiki/gameplay/tontics-gallery-heist-multiplayer-and-custom-rules/
+READ ON: 2026-12-25
+
+# Tontics: Gallery Heist Multiplayer & Custom Rules
+
+# Tontics: Gallery Heist Multiplayer: Lobby Codes, 8-Player Setup & Custom Rules
+
+A 3-player lobby and an 8-player lobby play like two completely different games if you leave every match slider on default. This Tontics: Gallery Heist multiplayer guide walks through Steam online lobbies, Public Lobbies for solo matchmaking, lobby codes, and the exact custom rule presets that keep every group size balanced.
+
+MULTIPLAYER & LOBBY GUIDE·December 22, 2026·Launch + Public Lobbies (Dec 2026)·Steam·Tontics Wiki Editorial Team
+
+ON THIS PAGE
+
+i
+
+## Quick Guide
+- Tontics: Gallery Heist supports 2 to 8 players online via Steam PvP and Co-op lobbies.
+- Public Lobbies are now live (Dec 19, 2026): open ONLINE CO-OP → PUBLIC LOBBIES to join random players without a private friend group.
+- Hosts can share a lobby code so friends join directly—and disconnected players can rejoin mid-round as Ghosts using the same code.
+- Custom match rules let you tune the number of guards, target paintings, match timer, forgery Likeness % accuracy, and teammate visibility.
+- Roles deal randomly every round so everyone rotates between Thief and Security automatically.
+
+## How to Host Private Rooms and Join Tontics: Gallery Heist Multiplayer Public Lobbies
+
+Tontics: Gallery Heist multiplayer runs over Steam online co-op and PvP with support for 2 to 8 players per room. Every player needs their own copy of the game on Windows PC (see our download and price guide for current launch pricing, or check console and mobile platform status).
+
+If you want to play without a pre-made friend group, Petrikor Studios added Public Lobbies on December 19, 2026: select ONLINE CO-OP → PUBLIC LOBBIES from the main menu to browse and join open matches directly. For private friend nights, create a room and share the generated lobby code—if anyone disconnects mid-heist, entering the exact same code brings them back into the match as a Ghost spectator until the next round deals new roles.
+
+Before starting your first match, confirm every player’s microphone works in proximity chat and guard radio. If anyone sees MICROPHONE OFF stuck in the bottom-left corner, follow our voice chat fix guide.
+| Lobby Size | Guards | Target Paintings | Teammate Visibility | Recommended Vibe
+| 2–3 Players | 1 Guard | 1–2 Paintings | On (Recommended) | Tight cat-and-mouse stealth; lower Likeness % slightly so 1–2 thieves can finish swaps
+| 4–5 Players | 1–2 Guards | 2–3 Paintings | On for beginners / Off for chaos | Sweet-spot party balance with split tool runners and bathroom lookouts
+| 6–8 Players | 2–3 Guards | 3+ Paintings | Off (Hardcore) or On (Fast) | Full chaotic heist crew with CHARGE rescues, decoy baits, and radio callouts
+
+Recommended Custom Match Presets by Group Size
+
+## Every Custom Rule Setting and How It Changes Matches
+
+One of the strongest features in Tontics: Gallery Heist multiplayer is the host rules panel. Instead of being locked into one rigid ruleset, you can dial match difficulty up or down depending on whether your group wants frantic comedy or tense detective work.
+
+For brand-new crews still learning how to play Tontics: Gallery Heist, turn Teammate Visibility ON and keep forgery Likeness % moderate. Without teammate outlines, thieves cannot tell which Nora or Bert in the crowd is their friend, which creates hilarious bluffing moments for veteran lobbies but can overwhelm first-time players.
+| Rule Setting | Lower Setting Effect | Higher Setting Effect | Who Benefits Most
+| Number of Guards | Easier thief tool gathering and safer swaps | Tighter hallway coverage and faster radio pincers | Higher favors Security; lower favors Thieves
+| Target Paintings | Short, punchy 5–8 minute sprint rounds | Longer multi-wing heists requiring full crew splits | Higher rewards organized Thief crews
+| Match Timer | Forces risky sprints and Last-Second Heist runs | Allows patient NPC blending and careful forgeries | Longer favors patient stealth Thieves
+| Forgery Likeness % | Quick 15-second rough sketches pass easily | Requires careful color matching and longer stall hides | Higher gives Guards more time to sweep restrooms
+| See Teammates Toggle | Off: nobody knows who is who in the crowd | On: clean handoffs for Camera, Knife, and Tape | On is ideal for your first 3–5 matches
+
+Custom Match Settings Impact Guide
+
+## House Rules That Keep 4–8 Player Game Nights Competitive
+
+Once your group has played five or six rounds of Tontics: Gallery Heist multiplayer, you will notice whether your Thieves or Security Guards are winning too easily. Instead of letting one side steamroll the night, tweak one slider at a time between rounds so tension stays high all evening.
+
+If Thieves are finishing swaps in under four minutes, bump the Forgery Likeness % requirement upward by one step or turn Teammate Visibility off so thieves have to rely on whispered proximity callouts to identify each other in the crowd. Conversely, if Security is shutting down every heist before a painting gets cut, reduce the guard count by one or add two extra minutes to the round timer.
+
+Because Steam Family Sharing and 12 interface languages are supported out of the box, international friend groups can hop into the same lobby without compatibility headaches. For a full overview of tools, disguises, and controls before inviting new friends, point them to our Gameplay hub and Fixes hub.
+
+Before starting a multi-round session, agree on whether your group wants to use in-game proximity chat exclusively or keep Discord muted during active rounds. Muting external voice apps makes proximity whispers, bathroom hiding bluffs, and Security guard radio callouts dramatically more suspenseful, because nobody can warn teammates across the building without stepping into earshot or risking an eavesdropping guard.
+
+## Frequently Asked Questions
+
+### What is the max player count in Tontics: Gallery Heist?
+
+Up to 8 players can play together in a single online lobby, with a minimum of 2 players to start a match.
+
+### Does Tontics: Gallery Heist support crossplay or consoles?
+
+At launch on December 16, 2026, Tontics: Gallery Heist is available exclusively on Windows PC via Steam. No console or crossplay versions have been released yet.
+
+### Can you choose whether you play Thief or Security?
+
+Roles are dealt randomly every round so players naturally experience both sneaking as an NPC thief and hunting suspects as Security.
+
+### How do you make it easier to tell who your teammates are?
+
+Toggle teammate visibility on in the lobby custom rules before starting the round so thief crews can coordinate tool handoffs cleanly.

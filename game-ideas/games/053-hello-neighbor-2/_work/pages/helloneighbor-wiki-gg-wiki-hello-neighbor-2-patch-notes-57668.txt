@@ -1,0 +1,93 @@
+ADDRESS: https://helloneighbor.wiki.gg/wiki/Hello_Neighbor_2/Patch_Notes
+READ ON: 2026-12-25
+
+# Hello Neighbor 2/Patch Notes - Hello Neighbor Wiki
+
+From Hello Neighbor Wiki
+
+< Hello Neighbor 2
+
+Jump to navigation Jump to search
+| Games | Patch Notes | Concept Art
+
+## Contents
+- 1 Patches
+- 1.1 Patch 1
+- 1.2 Patch 2
+- 1.3 Patch 3
+- 1.4 Patch 4
+- 1.5 Patch 5
+- 1.6 Patch 6
+- 1.7 Patch 7
+- 1.8 Patch 8
+- 1.9 Patch 9 AKA: The Halloween Update
+
+## Patches
+
+### Patch 1
+- The player can now throw paint cans at the AI or place them on the doors!
+- AI can now hear the player!
+- Other AI improvements
+
+### Patch 2
+- Mr. Peterson can now place beartraps during the bossfight!
+- Mr. Otto can now place beartraps!
+- Improved AI navigation
+- 4 brand new tapes for the player to collect
+
+### Patch 3
+- Added new animations for the AI catching the player!
+- Improved navigation in the inventory!
+- Items in the inventory are now facing the player!
+- A new tape player in the Banner
+
+### Patch 4
+- AI now watches and follows the player if they get to close to the property's boundaries!
+- AI can now catch the player while they're hiding under a table!
+- Garden gnomes with hidden cameras have been added!
+- Brand new garbage bags that the player can throw at the AI
+- Added the pinboard in Quentin's office
+- 2 Brand new tapes for the player to collect
+
+### Patch 5
+- RTX has been added!
+- Paint cans spawns have been improved!
+- New animations!
+- Improvements for AI catching the player under a table!
+
+### Patch 6
+- Revamped the park in front of the Mayor's house with a brand new puzzle
+- New animations for hiding in the closets!
+- The player can now bounce on the umbrellas in front of the bakery!
+- Quentin's office has been rearranged!
+- Added the option to change your FOV!
+
+### Patch 7
+- New slots in the banner to store tools (Crowbar, Drone, Etc)
+- Players now leave footprints after stepping in the trash or paint that the AI can follow!
+- Added new reaction animations for the AI!
+- Added a new 3D main menu!
+- Controls can now be remapped!
+
+### Patch 8
+- The entire second floor of Mr. Peterson's house has been revamped, enjoy the new hiding spots and secret passage way installed on his second floor, but be warned, some puzzle elements have moved too!
+- The umbrellas in front of the bakery had a graphic improvement!
+- New tooltips in the barn.
+- Some UX controller updates.
+
+### Patch 9 AKA: The Halloween Update
+- The Guest is now added with a brand new design and multiple jumpscares!
+- The map is now larger with the bridge being opened and an open world forest featuring the long awaited Guest!
+- Many bug fixes
+- The Chromatic Abberation when being chased by an AI has been replaced for a red blur on the edges of the screen.
+- Addition of more unique Ambience, now every part of the town is bustling with Life!
+- The bug where Imbir is visible before running out of the bush in the Intro Cutscene is now fixed
+- The Intro Cutscene has been re-animated
+- AI improvements (Keith Newsom and Gerda no longer get stuck)
+- Color/Lighting adjustments for The Museum
+- The Menu has been spruced up for the Holidays!
+- The Neighbor's Chair in the Museum is now blue instead of Red.
+- All Locations have had new decor added to them, the biggest being the Neighbor's house and Gerda's Bakery.
+- Brand new cutscenes for the start of the DLC'S.
+
+Retrieved from "https://helloneighbor.wiki.gg/wiki/Hello_Neighbor_2/Patch_Notes?oldid=48169"

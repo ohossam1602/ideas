@@ -1,0 +1,281 @@
+ADDRESS: https://steamcommunity.com/app/250620/discussions/0/1479856439043049946
+READ ON: 2026-12-25
+
+# Enhanced Edition :: Among the Sleep General Discussions
+
+Store Page
+
+Among the Sleep
+
+All Discussions Screenshots Artwork Broadcasts Videos News Guides Reviews
+
+### Among the Sleep
+
+Store Page
+
+View Stats:
+
+Global Achievements
+
+Among the Sleep > General Discussions > Topic Details
+
+mark2
+
+View Profile View Posts
+
+30 Oct, 2017 @ 11:56am
+
+Report this post
+
+Enhanced Edition
+
+https://twitter.com/krillbite/status/924995378755358721
+
+< >
+
+Showing 1-15 of 24 comments
+
+CrumbleCat
+
+View Profile View Posts
+
+31 Oct, 2017 @ 5:12am
+
+Report this post
+
+Haha, I'm glad I saw this thread, because I was just about to play this for the first time here on Halloween. I'll wait a few more days! :P Thanks deeeevs.
+
+#1
+
+iPauloSergio
+
+View Profile View Posts
+
+31 Oct, 2017 @ 8:43am
+
+Report this post
+
+Does the Enhanced Edition have VR support? I remember playing the beta on the DK2 4 years ago, would love to play again in CV1 or Vive :)
+
+#2
+
+randolf
+
+View Profile View Posts
+
+31 Oct, 2017 @ 2:44pm
+
+Report this post
+
+Oooooooooh!
+
+Release date: 2 November 2017
+Free for existing owners
+20EUR/20USD otherwise
+Enhanced graphics
+Additional dialog
+Gameplay improvements
+In-engine "museum" of concept art and models
+No VR support mentioned.
+
+Last edited by randolf; 31 Oct, 2017 @ 3:27pm
+
+#3
+
+guirekito
+
+View Profile View Posts
+
+31 Oct, 2017 @ 11:36pm
+
+Report this post
+
+I guess the VR will never be supported. A lot of work seems to have been done on this expected option, highly "advertised" during the crowdfunding campaign, but the issue of people getting sea-sick while crawling as a baby definitely killed an interesting idea...
+
+#4
+
+Doctor Hades
+
+View Profile View Posts
+
+1 Nov, 2017 @ 12:58am
+
+Report this post
+
+I hope this enhanced version improves controller support because I've just loaded up the original game and found that on starting a new game that while it prompts me to press X on my Xbox One Elite controller (while displaying keyboard controls!!!) that when the game starts that it doesn't register the analogue sticks at all so I can only move my head around using the mouse!
+
+#5
+
+dRoseOFC
+
+View Profile View Posts
+
+2 Nov, 2017 @ 11:38am
+
+Report this post
+
+Would this automatically update once the game is opened? Like, if we downloaded the .exe from the website vs installing it through steam? I paid directly to the site, had an option of exe or steam, took both, but use only the exe
+
+#6
+
+randolf
+
+View Profile View Posts
+
+2 Nov, 2017 @ 11:48am
+
+Report this post
+
+@dRoseOFC Steam version updated today - about 1.5GB, so you'd certainly notice. Not from within the application, using Steam's usual update system. I would go back to the site where you bought it and contact them.
+
+#7
+
+Doctor Hades
+
+View Profile View Posts
+
+2 Nov, 2017 @ 12:07pm
+
+Report this post
+
+It’s pretty disappointing to see this so-called “Enhanced Edition” still does not support the Xbox One controller. In fact, from a quick first glance I am struggling to see what is actually enhanced! What is the point of the Joystick option for example as enabling it does not allow the game to be played with a controller?
+
+Yeah, it’s a free update but that’s just as well when nothing much seems to have changed. Doesn’t Unity already support controllers by default? And isn’t the real point of this edition to release it on the consoles... that use controllers?!?
+
+Last edited by Doctor Hades; 2 Nov, 2017 @ 12:07pm
+
+#8
+
+dRoseOFC
+
+View Profile View Posts
+
+2 Nov, 2017 @ 12:12pm
+
+Report this post
+
+Originally posted by randolf:
+@dRoseOFC Steam version updated today - about 1.5GB, so you'd certainly notice. Not from within the application, using Steam's usual update system. I would go back to the site where you bought it and contact them.
+
+I bought it from the official Among the Sleep website, from the link on the store page. But I will see if I can track down the steam code, thanks
+
+#9
+
+randolf
+
+View Profile View Posts
+
+2 Nov, 2017 @ 12:24pm
+
+Report this post
+
+Email for the devs is contact[at]krillbite[dot]com if that helps :)
+
+#10
+
+randolf
+
+View Profile View Posts
+
+2 Nov, 2017 @ 12:31pm
+
+Report this post
+
+Discussion forums for lots of my games are full of people complaining that XBOX One controllers don't work recently - there is obviously some problem. I don't really understand why Microsoft would make the new model incompatible with old Xbox 360 sdk/implementations and it seems to be up to every developer to go back and rewrite their input code. Hope this fixed for you soon.
+
+#11
+
+Hosscatt
+
+View Profile View Posts
+
+2 Nov, 2017 @ 2:26pm
+
+Report this post
+
+Are the old saves still intact after the update? Had finished the main game but ready to do prologue.
+
+#12
+
+randolf
+
+View Profile View Posts
+
+2 Nov, 2017 @ 2:40pm
+
+Report this post
+
+OK I loaded it. If I had any saves, (having finished the game but perhaps on a previous computer) they're gone - it does not seem to use Steam Cloud Saves.
+
+The new Museum is unlocked from the start - the snowy Prequel/Prologue is also there and unlocked. (& this makes me suspect that devs knew old saves would be incompatible, since first time player should not look at either of those before finishing main game because Spoilerz)
+
+Steam Controller did not work out of the gate but I found an option for Joystick Support that defaults to Off - once ticked, it works fine although the default button mapping for Steam Controller is weird (Action/Use on R1/Right-Shoulder).
+
+Enabling the Use Joystick setting also changes onscreen prompts and hints from keyboard and mouse icons to Xbox ones.
+
+Aside from the Museum level, the only "new content" from what I've read is some additional or changed dialogue, which will probably be hard to notice. We might expect certain "monsters" to behave slightly differently in some levels also. They also teased that Museum has the "original, really crappy" ending but I have not found that yet.
+
+You can change pyjama colour/designs now, without having to pay for loot crate keys or DLC.
+
+Last edited by randolf; 2 Nov, 2017 @ 2:57pm
+
+#13
+
+dRoseOFC
+
+View Profile View Posts
+
+2 Nov, 2017 @ 3:26pm
+
+Report this post
+
+Originally posted by Hosscatt:
+Are the old saves still intact after the update? Had finished the main game but ready to do prologue.
+
+I have a hard time with the right joystick on most games, like it won't look up or down and instead the mouse works for that. I instead use a PS4 controller, oddly enough, with no issues.
+
+#14
+
+DeathsGardener
+
+View Profile View Posts
+
+3 Nov, 2017 @ 4:34am
+
+Report this post
+
+nice
+
+#15
+
+< >
+
+Showing 1-15 of 24 comments
+
+Per page: 1530 50
+
+Among the Sleep > General Discussions > Topic Details
+
+Date Posted: 30 Oct, 2017 @ 11:56am
+
+Posts: 24
+
+Discussions Rules and Guidelines
+
+More discussions
+
+12
+
+Fix lag on laptops?
+
+0
+
+we need a multi player.
+
+4
+
+Achievements not Working
+
+1
+
+Isn't Teddy meant to use his arm to open the vault door every time you are in the Playground?

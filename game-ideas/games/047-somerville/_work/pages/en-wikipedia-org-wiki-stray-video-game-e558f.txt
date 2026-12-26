@@ -1,0 +1,330 @@
+ADDRESS: https://en.wikipedia.org/wiki/Stray_(video_game)
+READ ON: 2026-12-25
+
+# Stray (video game) - Wikipedia
+
+From Wikipedia, the free encyclopedia
+
+2022 video game
+
+2022 video game
+| Stray
+
+| Developer | BlueTwelve Studio
+| Publisher | Annapurna Interactive
+| Directors | Koola and Viv[a]
+| Producer | Swann Martin-Raget
+| Designers | Mathieu Audrain; Alexandre Brodu; Hugo Dunas-Wald
+| Programmers | Rémi Bismuth; Sores Hatipoglu; Antonin Ferret
+| Writer | Steven Lerner
+| Composer | Yann van der Cruyssen
+| Engine | Unreal Engine 4
+| Platforms | PlayStation 4; PlayStation 5; Windows; Xbox One; Xbox Series X/S; macOS; Nintendo Switch; Nintendo Switch 2
+| Release | PS4, PS5, Windows; 19 July 2022; Xbox One, Series X/S; 10 August 2023; macOS; 5 December 2023; Nintendo Switch; 19 November 2024; Nintendo Switch 2; 28 May 2026
+| Genre | Adventure
+| Mode | Single-player
+
+Stray is a 2022 adventure game developed by BlueTwelve Studio and published by Annapurna Interactive. The story follows a stray cat who falls into a walled city populated by robots, machines, and mutant bacteria; the cat sets out to return to the surface with the help of a drone companion, B-12. The game is presented through a third-person perspective. The player traverses the game world by leaping across platforms and climbing up obstacles, and can interact with the environment to open new paths. Using B-12, they can store items found throughout the world and hack technology to solve puzzles. Throughout the game, the player must evade the antagonistic Zurks and Sentinels, which attempt to kill them.
+
+Development began in 2015, led by BlueTwelve Studio founders Koola and Viv,[a] who wanted to pursue an independent project after working at Ubisoft Montpellier. Stray's aesthetics were influenced by Kowloon Walled City, which the developers felt could be appropriately explored by a cat. The gameplay was inspired by the developers' cats, Murtaugh and Riggs, and the team studied images and videos of cats for research. They found playing as a cat led to interesting level design opportunities, though they encountered challenges in balancing design and gameplay. The decision to populate the world with robot characters further influenced the narrative and backstory.
+
+Stray was announced in 2020 and became highly anticipated. It was released for the PlayStation 4, PlayStation 5, and Windows in July 2022, Xbox One and Xbox Series X/S in August 2023, macOS in December 2023, Nintendo Switch in November 2024, and Nintendo Switch 2 in May 2026. It received generally positive reviews, with praise for its artistic design, cat gameplay, narrative, original score, and platforming elements, though critics were divided on the combat and stealth sequences. Stray received accolades at the Game Awards, Game Developers Choice Awards, and Golden Joystick Awards, and appeared on multiple publications' year-end lists. An animated film adaptation is in development.
+
+## Gameplay
+
+In Stray, the player controls a stray cat who traverses the environment by leaping across platforms and climbing up obstacles.
+
+Stray is an adventure game played by a single player in a third-person perspective. The player controls a stray cat, who can leap across platforms, climb up obstacles, and open new paths by interacting with the environment, such as clawing at objects, climbing in buckets, overturning paint cans, and operating a vending machine. The narrative progresses by solving puzzles, often involving moving obstacles. Optional activities include sleeping, meowing, and nuzzling up to non-player characters, most of which elicit a response. Some levels have open-world elements, allowing the player to roam freely.
+
+The player is accompanied by a drone companion, B-12, who assists by translating the language of other characters, storing items found throughout the world, providing light, and hacking into various technologies to open paths and solve puzzles. Throughout the game, the player finds several of B-12's memories, providing more context for the story. Most of these memories are optional, but some are unlocked through story progression. The player can collect badges, including several optional throughout the world, which are displayed on the cat's backpack.
+
+The world is populated by robots, who often employ the player to locate objects that reveal more information and progress the narrative. Some robots provide optional tasks, such as Morusque, who plays songs upon being provided with music sheets found around the slums. The player can interact with most robots in the world. Stray features two types of enemies who can kill the player: Zurks, a large, mutated bacteria that can swarm and devour the cat; and Sentinels, security drones who will attempt to shoot the player upon spotting them. For a portion of the game, the player can attach a Defluxor to B-12 to destroy the Zurks, though it can only be used for a limited time before B-12 overheats and requires a brief period to cool down. The player can evade Sentinels by avoiding their sight lines, indicated by glowing lights.
+
+## Plot
+
+When a group of four stray cats trek through the ruins of an abandoned facility, one falls into a chasm leading to an unpopulated underground city, and is separated. The cat finds a lab where it helps download an artificial intelligence into the body of a small drone, which calls itself B-12. It explains it previously helped a scientist but much of its memory was corrupted and needs time to recover. B-12 promises to help the cat return to the surface and accompanies it further into the city. As they travel farther, the pair discover that, while the city is completely devoid of human life, their robotic servants, known as Companions, remain. With humans absent, the Companions have grown self-aware and have built their own society among the ruins of the city, but they likewise are trapped underground. The ruins are infested with Zurks, mutant bacteria that have evolved to devour both organic life and robots.
+
+The pair meet Momo, a member of the Outsiders, a group of Companions dedicated to finding a way to the surface. The Outsiders help the cat and B-12 proceed to the Midtown sector of the city. There, they locate Clementine, another Outsider who plans to steal an atomic battery to power a subway train leading to the surface. The trio are caught and arrested by the Sentinels, but the cat helps them all escape prison. Clementine stays behind to distract the Sentinels while the cat and B-12 escape on the subway, which takes them to the city control center. B-12 finally recovers all of its memories. It reveals that it was originally a human scientist who attempted to upload their own consciousness into a robot body, but the process went awry until the cat arrived. B-12 remembers that the city, Walled City 99, was built to shelter humanity from a catastrophe on the surface, but a plague eventually wiped out the entire human population. Realising humanity's legacy now lies with the Companions and the cat, B-12 sacrifices itself to override the city's network. This opens the blast doors over the city, exposing it to sunlight which kills the Zurks and deactivates the Sentinels. With the main exit unsealed, the cat leaves the city and reaches the surface, sniffing the air. As the cat leaves, a screen near the exit flickers and activates.
+
+## Development
+
+Stray was influenced aesthetically by Kowloon Walled City, which the developers considered the "perfect playground for a cat".
+
+BlueTwelve Studio founders Koola and Viv[a] began working on Stray in 2015 as they wanted to pursue an independent project after working at Ubisoft Montpellier. They maintained a development blog for the game, then known as HK Project. After seeing footage on Twitter, Annapurna Interactive reached out in April 2016 to publish the project; Koola and Viv had only developed some early scenes but had a strong direction for the final project. Annapurna, which had not published any games by the time the deal was formed, assisted in building the company over the years, providing occasional feedback but largely leaving creative freedom to the developers. Funding for the studio was confirmed in April 2017, and the development team grew to five by the end of 2017. From early in development, Koola and Viv knew they wanted to maintain a small team of developers, as they prefer working with direct communication. The small team meant the game's scope reduced over time, with focus directed towards elements the developers considered important. After revealing the game, the team wanted to focus on production and only begin marketing when development was nearing completion; they found the reception to the reveal added to the pressure of delivering a polished experience.
+
+Stray was heavily influenced aesthetically by Kowloon Walled City; Koola and Viv liked the city's organic construction, and found it interesting to approach as artists. They designed some graphical tests of the environments and buildings, and found the city was the "perfect playground for a cat" due to the various paths and views. The development team found gameplay as a cat led to interesting level design opportunities, particularly regarding platforming and puzzle elements. They encountered artistic and technical challenges in balancing interesting game design with the open world, as typically decorative items—such as pipes and air conditioning units—are explorable paths in Stray. The in-game location Antvillage allowed the team to experiment with vertical game design and provide several path options for the player. The team decided to avoid standard platforming challenges early in development, after watching players consistently miss jumps, which they thought "didn't feel cat-like". According to producer Swann Martin-Raget, the movements of a cat feel smoother, which led the team to create its guided movement system while still allowing for freedom of choice. The team found the DualSense controller's sounds and vibrations added to the physicality and interactivity of playing as a cat, and the low camera angle led to deeper observation of the environment than a human protagonist.
+
+Contrasting elements were important to the developers, such as the "small, organic, and lively" cat contrasted against the "angular and bold" robots. Viv initially created some human non-player characters, but was unsatisfied with the result and realised the high visual quality required would be too time-consuming with a smaller team. After experimenting with robots, they found them easier to place within scenes, and enjoyed the contrast with the cat. The inclusion of robots inspired more of the story, and the team found it fitting because of their fascination with films like Blade Runner (1982). The robots' language printed throughout the world was added to make players feel as though they were in a foreign location; its inclusion led to the development of the world's backstory. B-12 was added as the cat's companion to add additional abilities for the player, such as interacting with technology. Both B-12 and the cat's backpack were conceived early in development, when the game was still known as HK Project.
+
+The gameplay experience was specifically inspired by the founders' cats, Murtaugh and Riggs, and the studio's in-house cats, Oscar and Jun. Murtaugh, a former stray cat found under a car in Montpellier, was the primary inspiration for the protagonist, while Oscar, a furless Sphynx, provided effective reference for animation. The cat animator, Miko, studied several images and videos of cats for research, and worked with cat programmer Rémi Bismuth to find a balance between smooth animations and enjoyable gameplay. Most of the team own cats, providing consistent inspiration and reference material. When the office cats began reacting to and interacting with the in-game cat, the team figured their choices had been successful. While the game is a "love letter" to the team's cats, they intentionally avoided making a simulator game, opting for interesting gameplay over complete realism. The action sequences were added to provide some stress to the player, and the team wanted to build a rhythm to maintain the story's progression. The sequence in which the player can kill the Zurks was seen as revenge by Koola and Viv for a bedbug infestation they underwent. The user interface was kept minimal, with directions integrated in the game world to guide the player. The game uses Unreal Engine 4.
+
+## Release
+
+Stray was announced at PlayStation's Future of Gaming event on 11 June 2020, in development for PlayStation 4, PlayStation 5, and Windows. In a January 2021 Consumer Electronics Show trailer, the release window was printed as October 2021, which was later removed. In July 2021, an early 2022 release window was revealed in a new gameplay trailer, but the game was delayed to a mid-year release in April 2022. During PlayStation's State of Play presentation in June, the release date was announced as 19 July 2022. At launch, it became available for PlayStation Plus's Extra, Deluxe, and Premium tier members. Stray achieved the highest number of players on PlayStation Plus in the twelve months following the service's June 2022 rebranding; it was removed in July 2023, and released as a monthly game to subscribers in November 2025.
+
+Highly anticipated following its announcement, the game topped Steam's wishlist charts before release, broke Annapurna Interactive's record for concurrent Steam players upon release, with over 62,000 players, and became the platform's highest user-rated game of the year. In July, it was the most-downloaded PlayStation 4 and PlayStation 5 game in North America, and the second-most PlayStation 5 and third-most PlayStation 4 in Europe; in August, it was the fifth-most PlayStation 5 and sixth-most PlayStation 4 game in North America, and the fifth-most on both platforms in Europe; and in September, it ranked 19th on PlayStation 5 in Europe. Videos of cats watching footage of Stray went viral, with the dedicated Twitter account @CatsWatchStray garnering over 32,000 followers. Several players inserted their own pets into the game via modding.
+
+Annapurna partnered with charities to raise money for homeless cats by providing giveaways as donation incentives. Two physical versions were released by iam8bit and Skybound Games: the retail version for PlayStation 5 on 20 September, featuring six art cards; and the Exclusive Edition for PlayStation 4 and PlayStation 5 on 12 December, with an additional poster and embroidered patch. A vinyl record of the soundtrack was released in May 2023 by iam8bit, with album art by Fernando Correa. In June 2023, Annapurna announced the game was in development for Xbox One and Xbox Series X and Series S, which was released on 10 August, and for macOS (compatible with Apple M series devices), released on 5 December. During a Nintendo Direct presentation in June 2024, Annapurna announced a Nintendo Switch version, which was released on 19 November; a Nintendo Switch 2 version was announced in April 2026 and released on 28 May. The cat and B-12 are available as a collectible "Bot" in Astro Bot (2024).
+
+## Reception
+
+### Critical response
+
+Reception
+
+Aggregate scores
+| Aggregator | Score
+| Metacritic | 83/100 (PS5 & XBSX) 82/100 (PC) 80/100 (NS)
+| OpenCritic | 85% recommend
+
+Review scores
+| Publication | Score
+| Electronic Gaming Monthly | 4/5
+| Famitsu | 36/40
+| Game Informer | 8/10
+| GameSpot | 9/10
+| GamesRadar+ | 4.5/5
+| IGN | 8/10
+| Jeuxvideo.com | 15/20
+| PC Gamer (US) | 82/100
+| PCGamesN | 9/10
+| The Guardian | 5/5
+| Video Games Chronicle | 5/5
+
+Stray received "generally favorable" reviews, according to review aggregator Metacritic, and 85% of critics recommended the game according to OpenCritic. In Japan, four critics from Famitsu gave the game a total score of 36 out of 40, with one critic awarding the game a perfect 10. Chris Scullion of Video Games Chronicle (VGC) considered it one of Annapurna Interactive's best releases, and Andrew Webster of The Verge named it among the best games of the year to date. VG247's Kelsey Raynor described it as "a touching tale of loss, loneliness, environmental destruction", and Ars Technica's Sam Machkovech declared it a blend of the "eerie, atmospheric exploration" of Half-Life (1998) and the "childlike whimsy of a classic Studio Ghibli film".
+
+Critics praised the graphical quality and art design, especially the use of lighting. The Washington Post's Alyse Stanley described Stray as "a master class in environmental story telling and level design", lauding the subtle directions provided to the player. Shacknews's Bill Lavoy found the world among the most beautifully-designed, praising the detail but criticising the lack of graphical settings. Kotaku's Ari Notis likened the cinematic cutscenes to games by prestigious studios like Naughty Dog. GamesRadar+'s Sam Loveridge found the atmosphere unique among recent releases, describing the world as "a stunning place to just exist in", and Push Square's Stephen Tailby wrote it conveys an atmosphere of melancholy and hope. Wired's Will Bedingfield lauded the imitation of Kowloon Walled City; GameBonfire's Qinyachanghui thought it faithfully restored the city's dark, crowded atmosphere with its compact buildings and makeshift rooms, evoking a surreal feeling through its interplay of the lower-class environment and the nightlife's neon lights. NME's Jordan Oloman considered the worldbuilding the strongest element, though noted it failed to match Nier: Automata's (2017) intelligence or subtlety. VentureBeat's Rachel Kaser found the Zurk-infested levels the worst visually, and some reviewers noted minor glitches. The A.V. Club's William Hughes considered the robot-populated underground city concept a "Lego stack of ready-made video game tropes". Kotaku's Sisi Jiang found Stray a troubling example of techno-orientalism.
+
+The graphical quality and art design of Stray received acclaim from critics, several of whom particularly lauded its use of lighting.
+
+Rock Paper Shotgun's Katharine Castle determined that "at least 50% of the appeal" was playing as a cat. The realistic recreation of cat behaviour received widespread praise; critics lauded the animation and easy controls and the immersion of movement and navigation, though some noted occasionally awkward controls and camera angles. VG247's Raynor was prepared for repetitive gameplay but ultimately found it maintained consistent enjoyment. The Guardian's Keza MacDonald considered Stray "an excellent example of how a change of perspective can enliven a fictional setting to which we've become habituated". VGC's Scullion found the platforming simple but effective, and GameSpot's Alessandro Barbosa commended the balanced pacing between gameplay sequences. Jeuxvideo.com's Pauline Leclercq felt the puzzles generally lacked difficulty but improved in the second half, while The A.V. Club's Hughes found them repetitive over time. PCMag's Gabriel Zamora was disappointed by the lack of choice while platforming, and Electronic Gaming Monthly's Josh Harmon considered the core gameplay loop of objectives and puzzles "distinctly uncatlike".
+
+Hardcore Gamer's Kyle LeClair felt Stray has "a terrific story with profound themes to uncover and great emotional beats along the way". Several reviewers were surprised by the narrative themes, considering the basic gameplay concept: The Washington Post's Stanley found them memorable, and Game Informer's Blake Hester considered them simple but effective. The Verge's Webster recognised "themes ranging from wealth inequality to environmental disaster" and found the ending to be tragic and beautiful. GameSpot's Barbosa similarly found the ending satisfying, noting it allowed reflection on the character relationships. Polygon's Alexis Ong identified themes related to the ongoing democratic development in Hong Kong, particularly regarding police brutality and the 2019–2020 protests, citing the working title HK Project. Reviewers lauded the robot characters in the game world, described by PCGamesN's Nat Smith as "whimsical and strikingly human". Loveridge of GamesRadar+ felt the interactions directed the narrative, which itself touched on themes of hardship and friendship. Raynor of VG247 similarly found the friendships effective and emotional and several reviewers felt strongly about the protagonist and B-12. In the Journal of Games Criticism, Caighlan Smith argued that, despite its nonhuman perspective, Stray reinforced neoliberal, human-centered ideals of individuality shaped by capitalism.
+
+The original score received praise, and was described as among the year's best by Ars Technica's Machkovech, who compared it favourably to Half-Life. VGC's Scullion wrote the score "knows exactly when to evoke awe, when to creep the player out, and when to pluck at our pesky human heartstrings". Kotaku's Notis called it "deliciously jazzy", and Jeuxvideo.com's Leclercq found it appropriate within the game world. Hardcore Gamer's LeClair and Shacknews's Lavoy appreciated the environmental melodies, including those played by the robot Morusque, and some on the in-game radio. Smith of PCGamesN described the music as "gently optimistic and abruptly unsettling", lauding the seamless switching between tracks dependent on the gameplay.
+
+The combat sequences polarised critics; some found them tense and exciting, while others found them tiresome and less interesting than its other elements. The gameplay sequences involving Zurks—compared by several critics to the headcrabs from the Half-Life series—were positively described as "more authentically cat" by Electronic Gaming Monthly's Harmon, while GamesRadar+'s Loveridge found they added balance to the calmer moments. The Escapist's Damien Lawardorn found the sequences an effective example of body horror, and among the most compelling and effective chapters. Webster of The Verge similarly felt they added necessary tension, likening them to the swarms of A Plague Tale: Innocence (2019), but wrote they could become frustrating. This sentiment was echoed by IGN's Tom Marks and PC Gamer's Jon Bailes, the latter of whom described a confrontation as "repeated backpedalling and shooting". NME's Oloman considered the sequences a vast difference from the rest of the game, and Game Informer's Hester found them monotonous, though appreciated their rarity. The stealth mechanics received similarly polarised responses: PC Gamer's Bailes found them entertaining, while they were described by PCMag's Zamora as sufficient but simplistic, and by Vice's Renata Price as ranging "from fine to frustrating".
+
+### Accolades
+
+Stray won Best Debut at the 23rd Game Developers Choice Awards.
+
+Hover over image: Point to identify the person.
+
+Stray won PlayStation Game of the Year at the 40th Golden Joystick Awards and Most Innovative Gameplay at The Steam Awards. It was nominated for six awards at the Game Awards 2022, including Game of the Year and Best Game Direction; it won Best Independent Game and Best Debut Indie Game. From PlayStation Blog, Stray won Best Independent Game of the Year and ranked fourth for Best Art Direction, Best Use of DualSense, PS4 Game of the Year, and PS5 Game of the Year, while the cat was runner-up for Best New Character. It was nominated for Game of the Year, Adventure Game of the Year, and Outstanding Achievement in Art Direction at the 26th Annual D.I.C.E. Awards.
+
+Stray won Best Sound Design for an Indie Game at the 21st Annual Game Audio Network Guild Awards, and the Gayming Magazine Readers' Award at the Gayming Awards 2023. It led the nominees of the 23rd Game Developers Choice Awards with six nominations (tied with Elden Ring), including Game of the Year, and won Best Debut. It had nine nominations at the 19th British Academy Games Awards, including Best Game, and was nominated for Best Game Writing at the 58th Annual Nebula Awards. The game appeared on multiple publications' year-end lists of 2022, including PCGamesN (2nd), GamesRadar+ (3rd), The Guardian (4th), Time (5th), Empire (7th), Vulture (7th), Digital Trends (8th), GQ (10th), Den of Geek (11th), and The Washington Post.
+| Award | Date | Category | Result | Ref.
+| British Academy Games Awards | 30 March 2023 | Best Game | Nominated |
+| Animation | Nominated
+| Audio Achievement | Nominated
+| Debut Game | Nominated
+| Music | Nominated
+| Narrative | Nominated
+| Original Property | Nominated
+| Technical Achievement | Nominated
+| EE Game of the Year | Nominated
+| D.I.C.E. Awards | 23 February 2023 | Game of the Year | Nominated |
+| Adventure Game of the Year | Nominated
+| Outstanding Achievement in Art Direction | Nominated
+| Game Audio Network Guild Awards | 23 March 2023 | Best Sound Design for an Indie Game | Won |
+| Game Developers Choice Awards | 22 March 2023 | Best Debut | Won |
+| Game of the Year | Nominated |
+| Best Audio | Nominated
+| Best Design | Nominated
+| Innovation Award | Nominated
+| Best Visual Art | Nominated
+| Best Technology | Honorable Mention
+| Golden Joystick Awards | 22 November 2022 | PlayStation Game of the Year | Won |
+| The Game Awards | 8 December 2022 | Best Independent Game | Won |
+| Best Debut Indie Game | Won
+| Game of the Year | Nominated |
+| Best Game Direction | Nominated
+| Best Art Direction | Nominated
+| Best Action/Adventure Game | Nominated
+| Nebula Awards | 14 May 2023 | Best Game Writing | Nominated |
+| The Steam Awards | 3 January 2023 | Most Innovative Gameplay | Won |
+| Game of the Year | Nominated
+
+## Film adaptation
+
+On 5 September 2023, Annapurna Animation announced an animated feature film adaptation of Stray is in development after the success of its first film Nimona (2023). Robert Baird, co-head of animation, felt the game was suitable for adaptation due to its popularity, as well as its buddy comedy and hopepunk elements.
+
+## Notes
+- 1 2 3 Colas Koola and Vivien Mermet-Guyenet were credited as Koola and Viv, respectively, opting to forgo their full names and avoid interviews.
+
+## References
+- 1 2 3 4 5 Ong, Alexis (18 July 2022). "Stray review: a triumphant cyberpunk adventure about being a cat". Polygon. Vox Media. Archived from the original on 18 July 2022. Retrieved 22 July 2022.
+- ↑ Romano, Sal (11 June 2020). "Annapurna Interactive and BlueTwelve Studio announce Stray for PS5, PC". Gematsu. Archived from the original on 12 June 2020. Retrieved 15 January 2021.
+- ↑ Kamen, Matt (19 July 2022). "Stray Review". Empire. Bauer Media Group. Archived from the original on 19 July 2022. Retrieved 2 August 2024.
+- 1 2 3 4 Machkovech, Sam (18 July 2022). "Game review: Stray redefines the adventure genre with a cat's-eye view". Ars Technica. Condé Nast. Archived from the original on 18 July 2022. Retrieved 22 July 2022.
+- 1 2 3 4 Price, Renata (20 July 2022). "Stray Is a Cat Adventure Game that Can't Stop Thinking About People". Vice. Vice Media. Archived from the original on 22 July 2022. Retrieved 22 July 2022.
+- 1 2 3 4 5 6 7 8 LeClair, Kyle (18 July 2022). "Review: Stray". Hardcore Gamer. Archived from the original on 18 July 2022. Retrieved 22 July 2022.
+- 1 2 3 4 5 6 7 8 9 10 Oloman, Jordan (18 July 2022). "Stray review: a stunning sci-fi fable that forfeits its full potential". NME. NME Networks. Archived from the original on 18 July 2022. Retrieved 22 July 2022.
+- 1 2 3 4 5 Barbosa, Alessandro (18 July 2022). "Stray Review - Nine Lives". GameSpot. Red Ventures. Archived from the original on 18 July 2022. Retrieved 22 July 2022.
+- 1 2 3 4 5 Stanley, Alyse (18 July 2022). "Stray, a game in which you play as a cute cat, is a meow-sterpiece". The Washington Post. Nash Holdings. Archived from the original on 12 August 2022. Retrieved 22 July 2022.
+- 1 2 3 4 5 6 7 Scullion, Chris (18 July 2022). "Review: Stray is a PlayStation Plus essential". Video Games Chronicle. 1981 Media. Archived from the original on 18 July 2022. Retrieved 22 July 2022.
+- 1 2 3 4 Tailby, Stephen (18 July 2022). "Stray Review (PS5)". Push Square. Hookshot Media. Archived from the original on 18 July 2022. Retrieved 22 July 2022.
+- 1 2 3 Lynn, Lottie (18 July 2022). "Stray review - fantastic cat exploration through a dystopian cybercity". Eurogamer. Gamer Network. Archived from the original on 18 July 2022. Retrieved 22 July 2022.
+- 1 2 3 Tamburro, Paul (18 July 2022). "Stray Review (PS5, PC, PS4): 'It's All Cute Until Alien Headcrabs Latch Onto Your Furry Skull'". GameRevolution. CraveOnline. Archived from the original on 18 July 2022. Retrieved 22 July 2022.
+- 1 2 3 4 5 Raynor, Kelsey (18 July 2022). "Stray review: A touching tale on the importance of pets, hope, and friendship – set in a purrfect playground". VG247. Gamer Network. Archived from the original on 18 July 2022. Retrieved 22 July 2022.
+- 1 2 3 4 5 6 Marks, Tom (18 July 2022). "Stray Review". IGN. Ziff Davis. Archived from the original on 18 July 2022. Retrieved 22 July 2022.
+- ↑ Smith, Nat (20 July 2022). "Stray beginners guide: how to find secrets, fulfil requests, and more". PCGamesN. Network N. Archived from the original on 22 July 2022. Retrieved 22 July 2022.
+- 1 2 3 4 Harmon, Josh (18 July 2022). "Stray review". Electronic Gaming Monthly. EGM Media, LLC. Archived from the original on 18 July 2022. Retrieved 22 July 2022.
+- 1 2 3 4 5 Aubrey, Dave (8 June 2022). "Blue Twelve explains how Kowloon Walled City inspired Stray and why you play as a cat". USA Today. Gannett. Archived from the original on 8 June 2022. Retrieved 21 July 2022.
+- 1 2 Schilling 2021, p. 52.
+- 1 2 3 Scullion, Chris (8 June 2022). "Stray is finally challenging video games' obsession with dogs". Video Games Chronicle. 1981 Media. Archived from the original on 9 June 2022. Retrieved 21 July 2022.
+- 1 2 3 Martin-Raget, Swann (2 June 2022). "Stray comes to PS4 and PS5 on July 19 as part of PlayStation Plus Extra and Premium". PlayStation Blog. Sony Interactive Entertainment. Archived from the original on 5 June 2022. Retrieved 3 June 2022.
+- 1 2 3 Mermet-Guyenet, Vivien (11 June 2020). "Stray is coming to PS5 from BlueTwelve and Annapurna Interactive". PlayStation Blog. Sony Interactive Entertainment. Archived from the original on 11 June 2020. Retrieved 14 June 2020.
+- ↑ "Correction". Edge. No. 366. Future plc. 2 December 2021. p. 14.
+- ↑ O'Connor, Alice (16 May 2016). "Watch A Cybercat Explore A Kowloon-y Cybercity". Rock, Paper, Shotgun. Gamer Network. Archived from the original on 19 April 2021. Retrieved 21 July 2022.
+- 1 2 3 4 Schilling 2021, p. 57.
+- 1 2 3 4 5 6 Madsen, Hayes (24 June 2022). "Stray producer on how a design limitation led to being "utterly inspired"". Inverse. Bustle Digital Group. Archived from the original on 23 June 2022. Retrieved 21 July 2022.
+- 1 2 3 4 5 McClure, Deven (22 June 2022). "Swann Martin-Raget Interview: Stray". Screen Rant. Valnet. Archived from the original on 23 June 2022. Retrieved 21 July 2022.
+- ↑ Martin-Raget, Swann (29 July 2021). "An in-depth look into the mysterious, futuristic world of Stray". PlayStation Blog. Sony Interactive Entertainment. Archived from the original on 29 July 2021. Retrieved 30 July 2021.
+- ↑ Romano, Nick (8 June 2022). "Stray allows you to be 'as annoying as you want' as a cat — and that's part of the fun". Entertainment Weekly. Dotdash Meredith. Archived from the original on 8 June 2022. Retrieved 21 July 2022.
+- ↑ Conditt, Jess (8 June 2022). "Stray preview: Because you're a cat". Engadget. Yahoo. Archived from the original on 8 June 2022. Retrieved 21 July 2022.
+- 1 2 Castle, Katharine (8 June 2022). "Stray wants to show there's no such thing as curiosity killed the cat". Rock, Paper, Shotgun. Gamer Network. Archived from the original on 8 June 2022. Retrieved 21 July 2022.
+- 1 2 Schilling 2021, p. 63.
+- ↑ Raynor, Kelsey (8 June 2022). "Stray is an attentive tribute to cat-like curiosity". VG247. Gamer Network. Archived from the original on 8 June 2022. Retrieved 21 July 2022.
+- ↑ Schilling 2021, p. 54.
+- 1 2 Martin-Raget, Swann (15 July 2022). "Getting to know Stray's leading feline, out July 19". PlayStation Blog. Sony Interactive Entertainment. Archived from the original on 16 July 2022. Retrieved 18 July 2022.
+- 1 2 Schilling 2021, p. 61.
+- ↑ Maher, Cian (13 June 2020). "Most of the games shown at the PS5 reveal run on Unreal Engine". VG247. videogaming247 Ltd. Archived from the original on 14 June 2020. Retrieved 14 June 2020.
+- ↑ DeAngelis, Marc (12 June 2020). "Stray is a futuristic cat simulator for PS4 and PS5". Engadget. Verizon Media. Archived from the original on 14 June 2020. Retrieved 14 June 2020.
+- ↑ Skrebels, Joe (12 June 2020). "Stray Revealed for PS5". IGN. Ziff Davis. Archived from the original on 14 June 2020. Retrieved 13 June 2020.
+- ↑ Hall, Charlie (11 June 2020). "Stray for PlayStation 5 stars an adorable cat lost in a world full of robots". Polygon. Vox Media. Archived from the original on 11 June 2020. Retrieved 13 June 2020.
+- ↑ Yin-Poole, Wesley (16 January 2021). "Sony pulls PS5 game release dates from CES 2021 trailer". Eurogamer. Gamer Network. Archived from the original on 16 January 2021. Retrieved 2 April 2021.
+- ↑ McWhertor, Michael (29 July 2021). "Cyberpunk cat adventure Stray will let you do highly accurate cat stuff". Polygon. Vox Media. Archived from the original on 29 July 2021. Retrieved 30 July 2021.
+- ↑ Peters, Jay (29 April 2022). "Cyberpunk cat simulator Stray has been delayed to summer 2022". The Verge. Vox Media. Archived from the original on 29 April 2022. Retrieved 10 May 2022.
+- ↑ Valentine, Rebekah (3 June 2022). "Stray, PS5's Cyberpunk Cat Game, Gets a Release Date". IGN. Ziff Davis. Archived from the original on 5 June 2022. Retrieved 2 June 2022.
+- ↑ Dring, Christopher (14 June 2023). "PlayStation confident in PS Plus strategy as it readies PS5 game streaming". GamesIndustry.biz. Gamer Network. Archived from the original on 14 June 2023. Retrieved 20 June 2023.
+- ↑ Williams, Hayley (29 June 2023). "PlayStation Plus Premium Tiers Are Losing Ten Games This July". GameSpot. Fandom, Inc. Archived from the original on 29 June 2023. Retrieved 30 June 2023.
+- ↑ Croft, Liam (4 November 2025). "November 2025 PS Plus Essential Games Available to Download Now". Push Square. Hookshot Media. Archived from the original on 5 November 2025. Retrieved 5 November 2025.
+- ↑ "Top 10 Most Anticipated Games of 2022". Hardcore Gamer. 21 December 2021. Archived from the original on 21 December 2021. Retrieved 22 July 2022.
+- ↑ Martin, Garrett (6 January 2022). "The 10 Most Anticipated Games of 2022". Paste. Paste Media Group. Archived from the original on 6 January 2022. Retrieved 22 July 2022.
+- ↑ Arcury, Liz (14 January 2022). "11 most anticipated video games of 2022". The A.V. Club. G/O Media. Archived from the original on 14 January 2022. Retrieved 22 July 2022.
+- ↑ Shutler, Ali (8 July 2022). "Stray is Steam Deck verified as it tops wishlist chart". NME. NME Networks. Archived from the original on 9 July 2022. Retrieved 22 July 2022.
+- ↑ Ivan, Tom (19 July 2022). "Stray has smashed Annapurna's record for concurrent Steam players". Video Games Chronicle. 1981 Media. Archived from the original on 19 July 2022. Retrieved 22 July 2022.
+- ↑ Scullion, Chris (25 July 2022). "Stray is now the 'best user-rated' Steam game of 2022 so far". Video Games Chronicle. 1981 Media. Archived from the original on 25 July 2022. Retrieved 27 July 2022.
+- ↑ Massongill, Justin (12 August 2022). "PlayStation Store: July 2022's top downloads". PlayStation Blog. Sony Interactive Entertainment. Archived from the original on 12 August 2022. Retrieved 2 September 2022.
+- ↑ Zitani, Kirsten (9 September 2022). "PlayStation Store: August 2022's top downloads". PlayStation Blog. Sony Interactive Entertainment. Archived from the original on 9 September 2022. Retrieved 11 October 2022.
+- ↑ Zitani, Kristen (6 October 2022). "PlayStation Store: September 2022's top downloads". PlayStation Blog. Sony Interactive Entertainment. Archived from the original on 6 October 2022. Retrieved 11 October 2022.
+- ↑ Scullion, Chris (20 July 2022). "Cats watching Stray have become the latest Twitter trend". Video Games Chronicle. 1981 Media. Archived from the original on 20 July 2022. Retrieved 27 July 2022.
+- ↑ Bolding, Jonathan (24 July 2022). "There's a Twitter account compiling cats watching their people play Stray". PC Gamer. Future plc. Archived from the original on 27 July 2022. Retrieved 27 July 2022.
+- ↑ Garvey, Marianne (21 July 2022). "Stray has captured the attention of real-life cats". CNN. Archived from the original on 21 July 2022. Retrieved 27 July 2022.
+- ↑ Lee, Jonathan (26 July 2022). "Players are putting their own pets into Stray, the cat video game". The Washington Post. Archived from the original on 26 July 2022. Retrieved 26 January 2025.
+- ↑ Barker, Sammy (16 July 2022). "PS5, PS4's Stray Is Helping to Save Cats' Lives". Push Square. Hookshot Media. Archived from the original on 16 July 2022. Retrieved 21 July 2022.
+- ↑ Yang, John; Rogin, Ali; Mufson, Claire (14 January 2023). "How the video game Stray is helping rescue real-life cats". PBS News Weekend. PBS. Archived from the original on 14 January 2023. Retrieved 26 January 2025.
+- ↑ Beaty, Thalia (4 August 2022). "Stray: How a virtual orange tabby is helping real cats". The Denver Post. Alden Global Capital. Associated Press. Archived from the original on 5 August 2022. Retrieved 26 January 2025.
+- 1 2 Romano, Sal (12 July 2022). "Stray PS5 physical edition launches September 20". Gematsu. Archived from the original on 12 July 2022. Retrieved 13 July 2022.
+- ↑ iam8bit [@iam8bit] (12 December 2022). "Our Exclusive Edition of Stray (PS4/PS5) is now hitting the streets" (Tweet). Archived from the original on 28 June 2023. Retrieved 28 June 2023 – via Twitter.
+- ↑ Cripe, Michael (12 July 2022). "Stray Physical Release, Bonus Goodies, & Vinyl Soundtrack Revealed". Escapist Magazine. Enthusiast Gaming. Archived from the original on 13 July 2022. Retrieved 13 July 2022.
+- ↑ iam8bit [@iam8bit] (3 May 2023). "Stray 2xLP Vinyl Soundtrack orders are shipping now and will continue to ship over the next few weeks" (Tweet). Archived from the original on 28 June 2023. Retrieved 28 June 2023 – via Twitter.
+- ↑ Denzer, TJ (12 July 2022). "Stray's cat adventure gets a physical edition & vinyl soundtrack via iam8bit". Shacknews. Gamerhub. Archived from the original on 13 July 2022. Retrieved 13 July 2022.
+- ↑ Scullion, Chris (29 June 2023). "Stray is coming to Xbox in August". Video Games Chronicle. 1981 Media. Archived from the original on 29 June 2023. Retrieved 30 June 2023.
+- ↑ Faulkner, Cameron (1 June 2023). "Stray is pouncing onto newer Macs". Polygon. Vox Media. Archived from the original on 2 June 2023. Retrieved 2 June 2023.
+- ↑ Holt, Kris (7 November 2023). "Stray is coming to macOS on December 5". Engadget. Yahoo! Inc. Archived from the original on 7 November 2023. Retrieved 9 November 2023.
+- ↑ Middler, Jordan (18 June 2024). "Stray is officially coming to Nintendo Switch". Video Games Chronicle. 1981 Media. Archived from the original on 18 June 2024. Retrieved 19 June 2024.
+- ↑ Romano, Sal (8 August 2024). "Stray for Switch launches November 19". Gematsu. Archived from the original on 8 August 2024. Retrieved 9 August 2024.
+- ↑ Reynolds, Ollie (23 April 2026). "Annapurna Reveals Even More Switch 2 Games, Including A Cosy Critical Darling". Nintendo Life. Hookshot Media. Archived from the original on 23 April 2026. Retrieved 26 April 2026.
+- ↑ Tailby, Stephen (14 February 2025). "Astro Bot: All Special Bots". Push Square. Hookshot Media. Archived from the original on 6 November 2024. Retrieved 10 March 2025.
+- 1 2 3 4 "Stray". Metacritic. Fandom, Inc. Archived from the original on 31 December 2025. Retrieved 31 December 2025.
+- 1 2 "Stray Reviews". OpenCritic. Archived from the original on 11 June 2026. Retrieved 11 June 2026.
+- 1 2 Romano, Sal (15 November 2023). "Famitsu Review Scores: Issue 1824". Gematsu. Retrieved 23 May 2025.
+- 1 2 3 Hester, Blake (18 July 2022). "Stray Review - Furry Friends". Game Informer. GameStop. Archived from the original on 18 July 2022. Retrieved 22 July 2022.
+- 1 2 3 4 5 6 Loveridge, Sam (18 July 2022). "Stray review: "A phenomenal, if compact, feline adventure"". GamesRadar+. Future plc. Archived from the original on 18 July 2022. Retrieved 22 July 2022.
+- 1 2 3 4 5 Leclercq, Pauline (18 July 2022). "Stray: si vous aimez les chats, ne passez pas à côté de ce jeu vidéo !" [Stray: if you like cats, don't miss this video game!]. Jeuxvideo.com (in French). Webedia. Archived from the original on 18 July 2022. Retrieved 22 July 2022.
+- 1 2 3 4 5 6 7 Bailes, Jon (18 July 2022). "Stray review". PC Gamer. Future plc. Archived from the original on 18 July 2022. Retrieved 22 July 2022.
+- 1 2 3 Smith, Nat (18 July 2022). "Stray review – a lost feline becomes a cyberpunk revolutionary". PCGamesN. Network N. Archived from the original on 18 July 2022. Retrieved 22 July 2022.
+- 1 2 3 4 5 MacDonald, Keza (19 July 2022). "Stray review – press paws for adorable life as a post-apocalypse pussycat". The Guardian. Archived from the original on 18 July 2022. Retrieved 22 July 2022.
+- 1 2 3 Webster, Andrew (18 July 2022). "Stray review: improving adventure games by turning you into a cat". The Verge. Vox Media. Archived from the original on 18 July 2022. Retrieved 22 July 2022.
+- 1 2 3 4 Hughes, William (18 July 2022). "Stray is short, sweet, and a must-play for cat lovers". The A.V. Club. G/O Media. Archived from the original on 18 July 2022. Retrieved 22 July 2022.
+- 1 2 3 4 Lavoy, Bill (18 July 2022). "Stray review: Best catformer of 2022". Shacknews. Gamerhub. Archived from the original on 18 July 2022. Retrieved 22 July 2022.
+- 1 2 3 Notis, Ari (18 July 2022). "Stray: The Kotaku Review". Kotaku. G/O Media. Archived from the original on 18 July 2022. Retrieved 22 July 2022.
+- ↑ Bedingfield, Will (19 July 2022). "Stray's Post-Apocalyptic World Evokes the Walled City of Kowloon". Wired. Condé Nast. Archived from the original on 19 July 2022. Retrieved 26 January 2025.
+- ↑ Qinyachanghui (17 July 2022). "《迷失》篝火评测：一款可能「打消养猫念头」的猫咪模拟器" [Stray Bonfire review: A cat simulation game that might 'discourage thoughts of adopting a cat']. GameBonfire (in Chinese). Tencent. Archived from the original on 14 August 2024. Retrieved 9 February 2025.
+- 1 2 3 Kaser, Rachel (19 July 2022). "Stray review: Kitty caper compels, keeps campaign cursory". VentureBeat. Archived from the original on 19 July 2022. Retrieved 22 July 2022.
+- ↑ Jiang, Sisi (25 July 2022). "Stray Falls Into The Usual Orientalism Pitfalls Of The Cyberpunk Genre". Kotaku. G/O Media. Archived from the original on 26 July 2022. Retrieved 27 July 2022.
+- 1 2 3 Castle, Katharine (18 July 2022). "Stray review: one small step for cats, one giant leap for action adventure games". Rock, Paper, Shotgun. Gamer Network. Archived from the original on 18 July 2022. Retrieved 22 July 2022.
+- 1 2 3 Zamora, Gabriel (18 July 2022). "Stray (for PC) - Review 2022". PCMag. Ziff Davis. Archived from the original on 18 July 2022. Retrieved 22 July 2022.
+- ↑ Smith, Caighlan (December 2024). "Of Cyborgs and Cats: Nonhuman Companionship and the Specter of Humanity in Nier: Automata and Stray" (PDF). Journal of Games Criticism. 6 (A). ISSN 2374-202X. Archived (PDF) from the original on 20 December 2024. Retrieved 31 December 2025.
+- ↑ Lawardorn, Damien (24 July 2022). "Stray and Body Horror: The Purposeful Terror of Zurks in a Cute Cat Game". The Escapist. Enthusiast Gaming. Archived from the original on 27 July 2022. Retrieved 27 July 2022.
+- 1 2 3 Ivan, Tom (23 March 2023). "Elden Ring named Game of the Year at the Game Developers Choice Awards". Video Games Chronicle. 1981 Media. Archived from the original on 23 March 2023. Retrieved 24 March 2023.
+- 1 2 Bellingham, Hope (22 November 2022). "Stray is your PlayStation Game of the Year at the Golden Joystick Awards 2022". GamesRadar+. Future plc. Archived from the original on 22 November 2022. Retrieved 24 November 2022.
+- 1 2 Fragen, Jordan (3 January 2023). "The Steam Awards 2022 announces winners". VentureBeat. Archived from the original on 3 January 2023. Retrieved 4 January 2023.
+- 1 2 Dinsdale, Ryan (14 November 2022). "The Game Awards 2022 Nominations Sees God of War: Ragnarok Leading With 10 Awards Nods". IGN. Ziff Davis. Archived from the original on 14 November 2022. Retrieved 15 November 2022.
+- 1 2 Plant, Logan (8 December 2022). "The Game Awards 2022 Winners: The Full List". IGN. Ziff Davis. Archived from the original on 9 December 2022. Retrieved 9 December 2022.
+- ↑ McAllister, Gillen (20 December 2022). "PS.Blog Game of the Year 2022: The Winners". PlayStation Blog. Sony Interactive Entertainment. Archived from the original on 20 December 2022. Retrieved 27 December 2022.
+- 1 2 Bankhurst, Adam (23 February 2023). "DICE Awards 2023 Winners: The Full List". IGN. Ziff Davis. Archived from the original on 24 February 2023. Retrieved 24 February 2023.
+- 1 2 Flam, Charna (23 March 2023). "God of War Ragnarök Leads Game Audio Network Guild Awards With 14 Wins (EXCLUSIVE)". Variety. Penske Media Corporation. Archived from the original on 24 March 2023. Retrieved 24 March 2023.
+- ↑ Dinsdale, Ryan (24 April 2023). "Gayming Awards 2023 Winners: Cult of the Lamb Wins Over Elden Ring and God of War". IGN. Ziff Davis. Archived from the original on 24 April 2023. Retrieved 26 April 2023.
+- 1 2 Mejia, Ozzie (26 January 2023). "Elden Ring & Stray lead Game Developers Choice Awards 2023 nominees". Shacknews. Gamerhub. Archived from the original on 26 January 2023. Retrieved 14 February 2023.
+- 1 2 Wood, Anthony (2 March 2023). "BAFTA Games Awards 2023 Nominations Announced". IGN. Ziff Davis. Archived from the original on 3 March 2023. Retrieved 3 March 2023.
+- 1 2 Rousseau, Jeffrey (8 March 2023). "The SFWA announces 2023 game finalists for Nebula Award". GamesIndustry.biz. Gamer Network. Archived from the original on 8 March 2023. Retrieved 9 March 2023.
+- ↑ Scott-Jones, Richard (25 December 2022). "The PCGamesN Game of the Year 2022: our top ten picks". PCGamesN. Network N. Archived from the original on 25 December 2022. Retrieved 27 December 2022.
+- ↑ "The 25 best games of 2022". GamesRadar+. Future plc. 19 December 2022. Archived from the original on 28 December 2022. Retrieved 4 January 2023.
+- ↑ MacDonald, Keza (22 December 2022). "The 20 best video games of 2022". The Guardian. Archived from the original on 21 December 2022. Retrieved 27 December 2022.
+- ↑ Newby, Richard (27 November 2022). "The 10 Best Video Games of 2022". Time. Archived from the original on 27 November 2022. Retrieved 27 December 2022.
+- ↑ Kamen, Matt (16 December 2022). "The Best Games Of 2022". Empire. Bauer Media Group. Archived from the original on 22 October 2022. Retrieved 27 December 2022.
+- ↑ Winkie, Luke (8 December 2022). "The Best Video Games of 2022". Vulture. New York Media. Archived from the original on 16 December 2022. Retrieved 27 December 2022.
+- ↑ Colantonio, Giovanni; Franzese, Tomas (5 December 2022). "The 10 best video games of 2022". Digital Trends. Archived from the original on 5 December 2022. Retrieved 27 December 2022.
+- ↑ Meslow, Scott (28 December 2022). "The Best Video Games of 2022". GQ. Condé Nast. Archived from the original on 14 September 2022. Retrieved 4 January 2023.
+- ↑ Byrd, Matthew; Greenbaum, Aaron (12 December 2022). "The Best Games of 2022". Den of Geek. Archived from the original on 12 December 2022. Retrieved 4 January 2023.
+- ↑ Stanley, Alyse (12 December 2022). "The best video games of 2022". The Washington Post. Archived from the original on 12 December 2022. Retrieved 27 December 2022.
+- ↑ Romano, Nick (5 September 2023). "Stray movie based on video game, Ice Age director's next film a go at Annapurna". Entertainment Weekly. Dotdash Meredith. Archived from the original on 5 September 2023. Retrieved 6 September 2023.
+
+### Bibliography
+- Schilling, Chris (4 November 2021). "Cat Power". Edge. No. 365. Future plc. pp. 52–65.
+
+## External links
+- Official website
+- Stray at IMDb
+- Stray at MobyGames
+| v; t; e Annapurna Interactive
+| Games released | What Remains of Edith Finch (2017); Flower (2017); Gorogoa (2017); Florence (2018); Donut County (2018); Gone Home (2018); Ashen (2018); Outer Wilds (2019); Journey (2019); Telling Lies (2019); Sayonara Wild Hearts (2019); Wattam (2019); Kentucky Route Zero (2020); If Found... (2020); The Unfinished Swan (2020); I Am Dead (2020); Due Process (2020); The Pathless (2020); Maquette (2021); Last Stop (2021); Twelve Minutes (2021); The Artful Escape (2021); Solar Ash (2021); A Memoir Blue (2022); Neon White (2022); Stray (2022); Hohokum (2022); Hindsight (2022); Storyteller (2023); Mundaun (2023); Cocoon (2023); Thirsty Suitors (2023); Open Roads (2024); Lorelei and the Laser Eyes (2024); Flock (2024); Wanderstop (2025); Lushfoil Photography Sim (2025); To a T (2025); Wheel World (2025); Lego Voyagers (2025); Bounty Star (2025); Morsels (2025); People of Note (2026); Mixtape (2026); D-topia (2026); Silent Hill: Townfall (2026); Forever Ago (2026)
+| Upcoming | Demi and the Fractured Dream (2027); The Lost Wild (2027); Faraway (TBA); We Kill Monsters (TBA)
+| Related | Annapurna Pictures; Blade Runner 2033: Labyrinth (cancelled); Control Resonant (2026)
+
+Retrieved from "https://en.wikipedia.org/w/index.php?title=Stray_(video_game)&oldid=1384348967"
+
+Categories:
+- 2022 video games
+- Adventure games
+- Annapurna Interactive games
+- Cyberpunk video games
+- Fiction about sacrifices
+- The Game Awards winners
+- Game Developers Choice Award winners
+- Golden Joystick Award winners
+- Indie games
+- Life simulation games
+- MacOS games
+- Nintendo Switch games
+- Nintendo Switch 2 games
+- PlayStation 4 games
+- PlayStation 5 games
+- Post-apocalyptic video games
+- Puzzle video games
+- Single-player video games
+- Unreal Engine 4 games
+- Video games about artificial intelligence
+- Video games about cats
+- Video games about robots
+- Video games developed in France
+- Video games set in cities
+- Windows games
+- Xbox One games
+- Xbox Series X and Series S games
+- Xenofiction video games
+
+Hidden categories:
+- Good articles
+- Articles with short description
+- Short description is different from Wikidata
+- Use dmy dates from March 2025
+- Articles using Infobox video game using locally defined parameters
+- Articles using Wikidata infoboxes with locally defined images
+- Articles using Video game reviews template in single platform mode
+- CS1 Chinese-language sources (zh)
+- CS1 French-language sources (fr)

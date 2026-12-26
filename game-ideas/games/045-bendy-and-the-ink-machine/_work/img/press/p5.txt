@@ -1,0 +1,23 @@
+     ?  og:image  ->  https://www.impulsegamer.com/articles/wp-content/uploads/2018/12/Bendy-and-the-Ink-Machine.jpg
+     ?  -  ->  https://www.impulsegamer.com/articles/wp-content/uploads/2026/03/banneramazon.jpg
+     ?  Impulse Gamer logo  ->  https://www.impulsegamer.com/articles/wp-content/uploads/2013/09/2012logoest2001.png
+     ?  -  ->  https://www.impulsegamer.com/articles/wp-content/uploads/2018/12/Bendy-and-the-Ink-Machine-620x350.jpg
+     ?  linked picture  ->  https://www.impulsegamer.com/articles/wp-content/uploads/2018/12/BIM_01.jpg
+     ?  linked picture  ->  https://www.impulsegamer.com/articles/wp-content/uploads/2018/12/622650_screenshots_20170929195633_1.jpg
+     ?  linked picture  ->  https://www.impulsegamer.com/articles/wp-content/uploads/2018/12/bendy-and-the-ink-machine-screenshot.jpg
+     ?  linked picture  ->  https://www.impulsegamer.com/articles/wp-content/uploads/2018/12/BIM_05.jpg
+     ?  linked picture  ->  https://www.impulsegamer.com/articles/wp-content/uploads/2018/12/BIM_03.jpg
+     ?  linked picture  ->  https://www.impulsegamer.com/articles/wp-content/uploads/2018/12/BIM_02.jpg
+     ?  linked picture  ->  https://www.impulsegamer.com/articles/wp-content/uploads/2018/12/4070ac47-47c2-4e2b-a50b-f8fee83f71ae.jpg
+     ?  linked picture  ->  https://www.impulsegamer.com/articles/wp-content/uploads/2018/12/BIM_04.jpg
+     ?  linked picture  ->  https://www.impulsegamer.com/articles/wp-content/uploads/2018/12/270574-L-LO.jpg
+    80  -  ->  https://secure.gravatar.com/avatar/3a7d71d617ef23cae4ab3ef40c56c59a5dfff57ef12ccc2691526733f239e04c?s=80&d=mm&r=g
+     2  -  ->  https://secure.gravatar.com/avatar/3a7d71d617ef23cae4ab3ef40c56c59a5dfff57ef12ccc2691526733f239e04c?s=160&d=mm&r=g
+     ?  -  ->  https://www.impulsegamer.com/articles/wp-content/uploads/2026/10/Poker-Night-At-The-Inventory-The-Heavy-Branden-Zavaleta-290x166.jpg
+     ?  -  ->  https://www.impulsegamer.com/articles/wp-content/uploads/2025/07/KLFeatured-290x166.jpg
+     ?  -  ->  https://www.impulsegamer.com/articles/wp-content/uploads/2025/06/onimusha-2-review-feature-290x166.jpeg
+     ?  -  ->  https://www.impulsegamer.com/articles/wp-content/uploads/2024/09/hdcf-290x166.png
+   295  -  ->  https://www.impulsegamer.com/articles/wp-content/uploads/2026/03/project.jpg
+   167  -  ->  https://www.impulsegamer.com/articles/wp-content/uploads/2020/01/positivessl_trust_seal_md_167x42.png
+     ?  footer logo  ->  https://www.impulsegamer.com/articles/wp-content/uploads/2020/01/greylogo2.png
+[22 pictures; fetch good ones with: gm add NNN https://www.impulsegamer.com/?p=114717 ADDRESS ...]

@@ -1,0 +1,212 @@
+ADDRESS: https://helloneighbor.wiki.gg/wiki/Window
+READ ON: 2026-12-25
+
+# Window - Hello Neighbor Wiki
+
+From Hello Neighbor Wiki
+
+Jump to navigation Jump to search
+
+## Window
+- Current
+- Old
+
+## Description
+
+### Object type
+
+Static breakable
+
+### Function
+
+Can be used as a shortcut to enter/exit the house faster
+
+### Was first added
+
+Prototype
+
+### Has this object been removed?
+
+No
+
+### Light level
+
+2
+
+## Usage
+
+### Is it possible to break this object?
+
+Yes
+
+Windows are one of the gameplay/home decor items in the Hello Neighbor series. You can observe what is happening on the inside of Mr. Peterson's House and if inside, observe what is happening outside. They also make easy entrances/exits when broken.
+
+## Contents
+- 1 Description
+- 2 Apperance
+- 2.1 Prototype
+- 2.2 Pre-Alpha
+- 2.3 Alpha 1
+- 2.4 Alpha 1.5 - Alpha 2
+- 2.5 Alpha 3
+- 2.6 Alpha 4
+- 2.7 Beta 1 - Beta 2
+- 2.8 Beta 3
+- 2.9 Mod-kit
+- 2.10 Full Game
+- 2.11 Hello Guest
+- 2.12 Hello Neighbor 2
+- 3 Trivia
+- 4 Gallery
+- 4.1 Pre-Alpha
+- 4.2 Alpha 1 - Alpha 2
+- 4.3 Alpha 3 and onwards
+- 4.4 Concept art
+
+## Description
+
+If the doors are inaccessible to Nicky Roth, or if Mr. Peterson is pursuing them, another way to escape is needed. Nicky can break the window with almost any object and climb through it, so he will have a new entrance and exit. The sound of a window breaking will attract Mr. Peterson to the window, and he will immediately come to the window to find out what happened and then repair the window.
+
+Alpha 2 introduced a useful feature for automatically jumping through a window. To do this, break it, get as close to it as possible, look at the top of the window and jump, preferably with the W key pressed. Prior to Alpha 2 it was a bit more difficult to climb through broken windows, as you had to use boxes and other objects to reach it.
+
+In Pre-Alpha, after breaking a window, Mr. Peterson will run to it, stand in the window's frame, making sure that there is no intruder nearby and place an open trap under it. Mr. Peterson will run away to look for the protagonist further.
+
+Mr. Peterson can board a window to prevent the player from climbing over it. In Pre-Alpha and Alpha 1, this depends on how many times the player enters his house through a specific window. In other versions it depends on how many times the player breaks a specific window. In Pre-Alpha, Alpha 1, Alpha 2, Alpha 3 and Alpha 4, boards from windows could be torn off with a crowbar or a hammer.
+
+Mr. Peterson also knows how to break windows, but usually he does it while chasing the player. Mr. Peterson does not need to use objects to break the window, as he just jumps through the window and breaks it.
+
+## Apperance
+
+### Prototype
+
+In the Prototype, Theres 2 types of windows, all around mr. Peterson's House, both are the same with only the difference that one of them has hinges for the Shutters, theyre glass is very opaque being very difficult to see things from outside, they use 2k textures, which in terms of design quality look very similar to the old fences around mr. Peterson's House,
+
+### Pre-Alpha
+
+The window has been reworked, they have been made slightly wider, and have received better stylized textures, a new type of window has been added, that being the Small Window, both windows have their own Texture maps, the Hinges variation has been scrapped due to the removal of Shutters
+
+### Alpha 1
+
+The small and big window from Pre-Alpha have been unused/replaced from the game. New window types have been added in their place, with those being small, medium and big window's, There are also mini windows that are connected to a few locations such as Mr. Peterson's garage., These new windows ditch the unique texture Maps and simply use the solid white wood,
+
+### Alpha 1.5 - Alpha 2
+
+All of the windows from Alpha 1 are still in use, but new windows have been added. Brown windows are now present and are on Nicky Roth's House. There are unique windows on Mr. Peterson's shed, however these cannot be broken, and are purely decorative,
+
+### Alpha 3
+
+the windows have been replaced, with the small and big windows receiving new tall models in the newstyle, the medium window however did not receive a newstyle model and was completely removed, The windows on Nicky Roth's house are squished versions of the new windows.
+
+### Alpha 4
+
+New windows were added in Alpha 4 and some existing ones were changed. The window on the attic was changed with a rhombus shaped one and a metal frame window was added for the train control room. windows are also present in Fear School.
+
+### Beta 1 - Beta 2
+
+Several unbreakable windows were added for Nicky Roth's Apartment and Nicky Roth's House.
+
+### Beta 3
+
+The texture of the boards pinned to the window has been changed.
+
+### Mod-kit
+
+The pointy window was added to the release and Secret Neighbor.
+
+### Full Game
+
+The texture of the boards pinned to the window has been changed, and now then nails on them in a cartoon style of drawing. New windows have been added.
+
+### Hello Guest
+
+Windows are similar to full game but are slightly wider and more curved.
+
+### Hello Neighbor 2
+
+Windows look similar to full game but are slightly wider and are made of unbreakable wood.
+
+## Trivia
+- When Mr. Peterson watches TV, he does not pay attention to the windows, so he cannot see the player through them.
+- Items such as a hat or a paper airplane can break a window in any case, despite this is not being technically possible in real life.
+- The fragments from broken glass will soon disappear so as not cause lag.
+- An exception to this is the rhombus shaped window in Mr. Peterson's attic, as it leaves large fragments when broken that remain until the next day in the game.
+- In the Mod Kit you can find a window that has similarities with the windows of the church. This can be found in a dream with slides in the full game. It is also used in Secret Neighbor.
+- Despite the fact that Mr. Peterson breaks windows without objects, in the Prototype he uses a chair to break through the window and in Pre-Alpha he uses a box, however this is only when Mr. Peterson is in advanced idle mode.
+
+## Gallery
+
+### Pre-Alpha
+
+Large window from the Pre-Alpha.
+
+Small window from the Pre-Alpha.
+
+### Alpha 1 - Alpha 2
+
+Double window from Alpha 1 and 2.
+
+Triple window from Alpha 1 and 2.
+
+Small window from Alpha 1 and 2.
+
+Double brown window from Alpha 2.
+
+Triple brown window from Alpha 2.
+
+Shed window from Alpha 2.
+
+### Alpha 3 and onwards
+
+Long window from Alpha 3 and onwards.
+
+Triple window from Alpha 3 and onwards.
+
+Small window from Alpha 3 and onwards.
+
+Attic window from Alpha 3.
+
+Attic window from Alpha 4 and onwards.
+
+### Concept art
+
+Curved window on the Alpha 1 house concept art.
+
+Door with windows on the Alpha 1 house concept art.
+
+Square window on the Alpha 1 house concept art.
+
+Long window on the devil halloween concept art.
+
+Double window on the devil halloween concept art.
+
+Retrieved from "https://helloneighbor.wiki.gg/wiki/Window?oldid=53183"
+
+Categories:
+- DevGam
+- Objects
+- Prototype
+- Pre-Alpha
+- Alpha 1
+- Alpha 1.5
+- Alpha 2
+- Neighbor 3
+- Alpha 3
+- Alpha 4
+- Beta 1
+- Beta 2
+- Beta 3
+- Act 1
+- Act 2
+- Act 3
+- Secret Neighbor
+- Hide & Seek
+- Car crash cutscene
+- Stage 1
+- Stage 2
+- Stage 3
+- Stage 4
+- Stage 5
+- Pre-Prototype
+- Hello Neighbor 2
+- Hello Neighbor
+- Important Objects

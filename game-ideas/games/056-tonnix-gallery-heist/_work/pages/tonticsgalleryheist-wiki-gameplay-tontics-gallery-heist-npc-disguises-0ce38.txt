@@ -1,0 +1,60 @@
+ADDRESS: https://tonticsgalleryheist.wiki/gameplay/tontics-gallery-heist-npc-disguises/
+READ ON: 2026-12-25
+
+# Tontics: Gallery Heist NPC Disguises — Blend-In Tips
+
+# Tontics: Gallery Heist NPC Disguises: Named Visitors & Stealth Habits
+
+A hundred identical art lovers fill the museum floor, yet most new thieves still get spotted within a minute because they move like players instead of tourists. Use this Tontics: Gallery Heist NPC disguises quick guide to pick smart visitor models and fool even sharp security guards.
+
+DISGUISE QUICK GUIDE·December 16, 2026·Launch Build (Dec 2026)·Steam·Tontics Wiki Editorial Team
+
+ON THIS PAGE
+
+i
+
+## Quick Guide
+- Before each round, thieves select from named NPC visitor models—including Tony, Rosie, Gus, Nora, and Bert—who all have dozens of AI lookalikes wandering the museum.
+- Avoid stacking your entire crew on the exact same visitor skin if guards start sweeping every Nora or green-shirted tourist in the building.
+- Mimic AI behavior: stroll in smooth straight paths, sit on benches, pause in front of paintings, and never jump or sprint in sightlines.
+- When Security arrests an innocent lookalike by mistake, use the resulting gallery panic to reposition fast.
+
+## Choosing Your NPC Disguise and Avoiding Skin Clustering
+
+At the start of a Thief round, the lobby lets you pick your visitor appearance from named gallery guests such as Tony, Rosie, Gus, Nora, and Bert. Because 100 AI visitors share these models across the museum, every look gives you instant visual camouflage.
+
+The tactical catch with Tontics: Gallery Heist NPC disguises is crew variety. If a guard catches one thief disguised as Nora, experienced guards immediately start scrutinizing every other Nora walking near locked doors. Spreading your crew across different visitor outfits forces Security to check the whole crowd instead of profiling one model. Pair this with our Thief stealth guide for full route planning.
+| Action in Gallery | Looks Like an AI Visitor? | Why Guards Notice
+| Walking straight along gallery lanes | Yes — Safe | Matches standard museum visitor pathing
+| Sitting calmly on a bench | Yes — Safe | AI guests regularly rest on benches between halls
+| Pausing to stare at a framed painting | Yes — Safe | Natural cover while waiting for guard footsteps to pass
+| Sprinting, jumping, or zigzagging | No — Exposed | AI visitors never sprint or jump unless gallery panic triggers
+| Circling locked doors or bathroom entrances | No — Exposed | Instantly flags you to Security guards watching tool wings
+
+NPC Disguise Blending Checklist
+
+## Using Benches, Statues, and Gallery Panic to Break Line of Sight
+
+Whenever you feel a guard shadowing your back, resist the instinct to run. Walk smoothly past a marble statue, sit down on the nearest turquoise or dark gallery bench, or stop in front of a large classical painting for three seconds. Unless the guard already saw you holding a tool, most will hesitate rather than risk wasting one of their three arrests on an innocent NPC.
+
+Want to understand how Security evaluates suspects? Read our Security Guard guide to see the exact tells guards look for, or review how to play Tontics: Gallery Heist for the full match loop.
+| Situation | Best Disguise Move
+| Guard walks into your room right after a photo | Walk to lower the camera immediately and turn toward an adjacent painting
+| Guard stares directly at you on the stairs | Continue walking smoothly to the landing without looking back or jumping
+| Guard makes a wrong arrest nearby | Use the crowd panic sprint window to carry tools or finish a canvas swap
+
+High-Value Disguise Recovery Moves
+
+## Frequently Asked Questions
+
+### How many NPC visitors are in the museum?
+
+One hundred AI gallery visitors roam the museum alongside the 2 to 8 real players each round.
+
+### Do different NPC disguises have different abilities or speed?
+
+No. Visitor disguises such as Tony, Rosie, Gus, Nora, and Bert are visual camouflages designed to match the AI crowd; all thieves share the same movement speed and CHARGE ability.
+
+### Should my whole team pick the same NPC disguise?
+
+Mixing disguises is usually safer in serious lobbies so Security cannot profile one single outfit after catching your first teammate, though matching outfits can create hilarious confusion in casual rounds.

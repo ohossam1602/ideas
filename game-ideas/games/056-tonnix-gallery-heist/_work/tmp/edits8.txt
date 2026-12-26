@@ -1,0 +1,12 @@
+@@11-how-ours-could-be-better.md
+<<<
+Tontics removed a nuisance (throwing prisoners through the open door) that some players had made into a sport.
+===
+Tontics removed a nuisance (having to throw prisoners in over the cell bars) that some players had turned into a sport of timing their breaks.
+>>>
+@@01-gameplay.md
+<<<
+what exactly the inventory box does,
+===
+where the lost-items box stands,
+>>>

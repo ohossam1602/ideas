@@ -1,0 +1,178 @@
+ADDRESS: https://store.steampowered.com/api/storesearch/?term=ghost%20master&cc=us&l=english
+READ ON: 2026-12-25
+
+{
+ "total": 10,
+ "items": [
+  {
+   "type": "app",
+   "name": "Ghost Master®",
+   "id": 6200,
+   "price": {
+    "currency": "USD",
+    "initial": 499,
+    "final": 499
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/6200/capsule_231x87.jpg?t=1759952256",
+   "metascore": "81",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Ghost Master: Resurrection",
+   "id": 3289090,
+   "price": {
+    "currency": "USD",
+    "initial": 1999,
+    "final": 1399
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3289090/cda50ae9d801095056b18b39401f43c6e961cc32/capsule_231x87.jpg?t=1780337165",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Ghost Master: Resurrection | Ghostly Defence",
+   "id": 4369990,
+   "price": {
+    "currency": "USD",
+    "initial": 499,
+    "final": 399
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4369990/e981877da7cedcfbf031d08d8ba86dade3b2d03c/capsule_231x87.jpg?t=1774628678",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Ghost Master: Resurrection | Frightful Night",
+   "id": 4636240,
+   "price": {
+    "currency": "USD",
+    "initial": 499,
+    "final": 499
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4636240/75a2705b3d5ba8a95757ac1bc08955adf9c3b1d7/capsule_231x87.jpg?t=1797516432",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Ghost Master: Resurrection | Between Worlds",
+   "id": 4636170,
+   "price": {
+    "currency": "USD",
+    "initial": 499,
+    "final": 399
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4636170/134c9eb47a711a8a6aafd566f42a92634bce8182/capsule_231x87.jpg?t=1782413974",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Ghost Master: Resurrection | Ghosts Adrift",
+   "id": 4369980,
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4369980/9b834c5e956e4594d78c32fb03ca09229ca2b0e4/capsule_231x87.jpg?t=1774435911",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Ghost Master: Resurrection | Season Pass",
+   "id": 4552800,
+   "price": {
+    "currency": "USD",
+    "initial": 3999,
+    "final": 2999
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4552800/3313f28ed5e8faebc128a64983b30da00e24c5f1/capsule_231x87.jpg?t=1777300029",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Ghost Master: Resurrection | Until Dawn",
+   "id": 4369970,
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4369970/d0a2c42e072caa5ea244e4aef7898c32705bc4a7/capsule_231x87.jpg?t=1774435896",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Ghost Master: Resurrection | Blood & Stone",
+   "id": 4636210,
+   "price": {
+    "currency": "USD",
+    "initial": 499,
+    "final": 374
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4636210/973f6e043272a4918ffcfd9b5fc1f6742cba5c5a/capsule_231x87.jpg?t=1790270536",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Ghost Master: Resurrection | Ashes & Abyss",
+   "id": 4370000,
+   "price": {
+    "currency": "USD",
+    "initial": 499,
+    "final": 399
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4370000/005672723803c905dc97d7ae847a6ff544abdff8/capsule_231x87.jpg?t=1774628744",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+ADDRESS: https://steamcommunity.com/app/860510/discussions/0/3105765614228494692
+READ ON: 2026-12-25
+
+# PS4 Control Prompts :: Little Nightmares II General Discussions
+
+Store Page
+
+Little Nightmares II
+
+All Discussions Screenshots Artwork Broadcasts Videos News Guides Reviews
+
+### Little Nightmares II
+
+Store Page
+
+View Stats:
+
+Global Achievements
+
+Little Nightmares II > General Discussions > Topic Details
+
+Firesidewizard
+
+View Profile View Posts
+
+21 Feb, 2021 @ 2:02pm
+
+Report this post
+
+PS4 Control Prompts
+
+Is there any way to switch the game over to use the Playstation 4 controller prompts rather than the Xbox ones? I use my Dualshock 4 for playing on Steam, and don't have an Xbox controller.
+
+< >
+
+Showing 1-1 of 1 comments
+
+johnnypearl
+
+View Profile View Posts
+
+1 May, 2023 @ 3:06am
+
+Report this post
+
+Fix Little Nightmares 2 Controller Not Working
+There are a number of reasons why you may be encountering the Fix Little Nightmares 2 controller not working issue, we will address them all in this post.
+
+Change Steam General Controller Settings
+Depending on the controller you are using whether the Xbox controller, Switch, or the Dualshock, you need to set the device on Steam. This can be done via the Controller Settings options. Here are the steps you need to follow.
+
+Launch Steam from the desktop shortcut
+Click Steam on the top-left corner and select Settings
+From the Setting menu, go to Controller
+Click on General Controller Settings
+Depending on the type of controller you wish to use, you can check PlayStation Configuration Support, Xbox Configuration Support, or the Generic Gamepad Configuration Support.
+Press Ok to save changes, exit from the Window and start the Little Nightmares 2.
+Change Steam Big Picture Mode
+Here are the steps to change the Big Picture Mode in Steam.
+
+Launch Steam from the desktop shortcut
+Click View on the top-left corner and select Big Picture Mode
+Click on Library. Click on Games under Browse and select Little Nightmares 2
+Click on Manage Games with the Gear Icon under Your game
+From Steam Input, select Controller Options
+Click on the downward pointing arrow to expand the options for Chang the Steam Input Per-Game Settings, select Forced On and hit OK.
+Relaunch the game after Steam restart and the Little Nightmare 2 controller not working issue should be resolved. If the problem persists, try the next fix.
+
+Disable Steam Input per-game Setting
+After the above process, the Little Nightmares 2 not detecting controller issue should be resolved. If the issue still occurs, go to the Steam Library, locate Little Nightmare 2 and under “Steam Input per-game Setting” select “Forced Off” and press Ok.
+
+We hope the above solutions have resolved the controller issue with Little Nightmare 2. If you have a more effective solution, share them in the comments.
+
+#1
+
+< >
+
+Showing 1-1 of 1 comments
+
+Per page: 1530 50
+
+Little Nightmares II > General Discussions > Topic Details
+
+Date Posted: 21 Feb, 2021 @ 2:02pm
+
+Posts: 1
+
+Discussions Rules and Guidelines

@@ -1,0 +1,325 @@
+ADDRESS: https://helloneighbor.wiki.gg/wiki/Door
+READ ON: 2026-12-25
+
+# Door - Hello Neighbor Wiki
+
+From Hello Neighbor Wiki
+
+Jump to navigation Jump to search
+
+## Door
+- HN2
+- Pre-Alpha - Alpha 1.5
+- Alpha 2 - Alpha 3
+- Alpha 4 - Full Game
+- RBO
+
+## Description
+
+### Object type
+
+Important
+
+### Is it possible to move?
+
+No (Alphas, Betas, Full Game, Secret Neighbor)
+Yes (Alpha 1)
+
+### Function
+
+Separate interior spaces
+
+### Was first added
+
+Prototype
+
+### Has this object been removed?
+
+No
+
+### Light level
+
+0
+
+## Usage
+
+### Is it able to break windows?
+
+No
+
+### Is it able to disarm beartraps?
+
+No
+Yes (Alpha 1)
+
+### Is it possible to break this object?
+
+No (Alphas, Betas, Full Game)
+Yes (Alpha 1, Secret Neighbor)
+
+### Is it attracted by a magnet?
+
+No
+
+## The icon in the inventory
+- Files
+- Alpha 1
+
+Doors are important objects in the Hello Neighbor series.
+
+## Contents
+- 1 Description and History
+- 1.1 Hello Neighbor
+- 1.2 Secret Neighbor
+- 1.3 Hello Neighbor 2
+- 1.4 Hello Neighbor 3
+- 2 Usage
+- 3 Types of Door
+- 3.1 Hello Neighbor
+- 3.1.1 Single Door
+- 3.1.2 Double Door
+- 3.1.3 Iron Door
+- 3.1.4 Orange Door
+- 3.1.5 Nicky's Apartment Door
+- 3.2 Secret Neighbor
+- 3.2.1 Double Barn Door
+- 3.2.2 Keycard Terminal Doors
+- 3.2.3 Basement Door
+- 3.3 Hello Neighbor 2
+- 4 Trivia
+- 5 Gallery
+- 5.1 Hello Neighbor
+- 5.2 DevGamm
+- 5.3 Prototype - Alpha 1.5
+- 5.4 Alpha 2
+- 5.5 Alpha 3
+- 5.6 Alpha 4 and onwards
+- 5.7 Secret Neighbor
+- 5.8 Hello Guest Prototype
+- 5.9 Hello Guest Alpha 1
+- 5.10 Hello Neighbor 2
+- 5.11 RBO Prototype
+- 5.12 Textures
+
+## Description and History
+
+A door is a hinged or otherwise movable barrier that allows ingress into and egress from an enclosure. In the Hello Neighbor series, doors separate rooms in Mr. Peterson's House and many other locations.
+
+### Hello Neighbor
+
+In the DevGamm (Hello Neighbor) animation, single doors were implemented.
+
+In Alpha 1, a unique wooden door was implemented in the rifle range.
+
+In Alpha 2, the appearance of single doors became cartoonish. An iron door and a shed door were introduced.
+
+In Alpha 3, doors were given realistic physics. The sound of doors was changed. Orange and yellow doors were introduced. Red doors and double doors were removed from the game.
+
+In Alpha 4, all doors, including the iron door, became wider. Red doors returned. A new door model for Nicky Roth's Apartment was implemented.
+
+In Beta 1, all doors were missing keyholes (despite this, keyholes can still be looked through).
+
+In Beta 3, all the issues related to doors were fixed.
+
+Two new door models appeared in the full game: a unique double door that can be found in the hospital cutscene, and a wooden door which is the final locked door in the basement in Act 1.
+
+### Secret Neighbor
+
+Three new door models were introduced in Secret Neighbor:
+- Double barn door.
+- keycard terminal door.
+- Basement door.
+
+### Hello Neighbor 2
+
+In Hello Guest Prototype, All doors from previous versions have been removed, but only one new double door has been added, which opens only when we are rolling on a Minecart.
+
+In Hello Guest Alpha 1, Added four new doors: red iron, red wooden, iron lattice (will open if opened with a key or if the Guest opens it himself) and an elevator door (will open if the right combination is entered).
+
+In Hello Neighbor 2 Alpha 1 and Alpha 1.5, New doors added: white door, new iron bar door, double closet door and double attic door. Many doors were removed.
+
+In Hello Neighbor 2 Beta and Full game, All doors from the old versions have been removed and new ones have been added: white door, brown door, red door, white door with window, large double blue door, large double glass blue door, red basement door and iron door.
+
+### Hello Neighbor 3
+
+In RBO Prototype, door began to open with a push.
+
+## Usage
+
+Doors not only separate rooms and other interior spaces, but also act as barriers to players (the basement door for example).
+
+Doors can be used against Theodore Peterson. A chair can be propped on a door to stop Theodore from opening it. In HN Alpha 1, Theodore could knock down doors blocked by chairs.
+
+You can look through the keyholes in doors to observe what's happening on the other side.
+
+Some doors are locked by locks, combination locks or keycard terminals. Depending on the game or build, the player will have to find the key, code or keycard necessary to unlock a locked door.
+
+If Theodore Peterson attempts to open a blocked door, caused by a chair or other objects, he will slam his upper arm forcefully into the door until the barricade on the other side of the door fails and the door swings open.
+
+## Types of Door
+
+### Hello Neighbor
+
+#### Single Door
+
+In the DevGamm (Hello Neighbor) animation, all single doors are wide, low-poly and textureless.
+
+In the Prototype, Pre-Alpha and Alpha 1, all single doors are made out of wood, have brass door handles, and have keyholes.
+
+In Alpha 2, all single doors became larger and wider, are simplified, and are slightly crooked. Like the door model from the Prototype - Alpha 1, the Alpha 2 and onwards door model has a keyhole, but the handle was altered in shape and became silver.
+
+#### Double Door
+
+A double door is two single doors put together.
+
+#### Iron Door
+
+The iron door is a large fortified door which has a small round window and a round vault door handle.
+
+#### Orange Door
+
+Orange doors are single doors but orange.
+
+#### Nicky's Apartment Door
+
+The apartment door is brown and has a mail slot.
+
+### Secret Neighbor
+
+#### Double Barn Door
+
+The double barn door is made of many boards connected by nails with two loops at each door.
+
+#### Keycard Terminal Doors
+
+These are highly secure doors within a wooden door frame, locked by a keycard terminal. The door itself is made of metal and wood.
+
+#### Basement Door
+
+The basement door in SN looks very similar to the locked wooden door in the Act 1 basement in HN. It is chestnut-colored door with boards and iron plates nailed onto it. Six locks are present on the door.
+
+### Hello Neighbor 2
+
+The peculiarity of such doors is that they do not open like ordinary doors. In order to open such a door, you need to hold down the E key on it, then it will start to open. If you look away from the door or press the key, then the door will start to close. Such doors include an iron door and a basement door.
+
+## Trivia
+- In Pre-Alpha there is small locked door in the strange room trying to open it isn't possible but it works same like other doors.
+- In Alpha 1, if you back a door with a chair and Mr. Peterson wants to go into it, he breaks the door with the chair. The door will no longer be able to be used, but it can be picked up and it's icon is the placeholder Golden Apple icon.
+- In subsequent versions, Mr. Peterson's ability to break down doors is replaced by a simple knocking out chair that prevents the door from opening.
+- Mr. Peterson can not break out the door in Pre-Alpha, so if the player locks themselves in the closet room, Mr. Peterson will not be able to get into it.
+- If the player often uses a door, Mr. Peterson will put a trap next to it or put a bucket of water over the door.
+- In the Neighbor_3 Test House there is an old art style door from the Prototype to Alpha 1.
+- The Mod Kit has a door icon that the idea was originally meant to be used in Alpha 1. It is now used in Secret Neighbor as a sign of a secretive door to Mr. Peterson's Secret Room.
+- After the doors were updated, there were cracks between the door and the door itself.
+- When you look into the well, the approximation is animated. Because of it, you can for a moment see the room in a greater angle than through a well.
+- In Secret Neighbor, doors can open in any way (except for the basement door and the double barn door).
+- Previously, for breaking down doors, snouts, Mr. Peterson would beat the door three times. Starting with Beta 3, he does it four times.
+- In Act 2 If you glitched out of the map you are able to go to the player's house. If you opened a door (in the player's house) it would fall over and break.
+- In the first versions of Secret Neighbor, the door, which was snared by a chair, was broken for 8 strokes. By counting this number through the chur large, the developers reduced this number to 4 strokes in both the Beta and Release.
+- In Hello Neighbor 2, doors has crack and can be open in any ways.
+
+## Gallery
+
+### Hello Neighbor
+
+### DevGamm
+
+DevGamm single textureless door.
+
+### Prototype - Alpha 1.5
+
+Prototype - Alpha 1 single door.
+
+Prototype - Alpha 1 double door.
+
+Alpha 1 rifle range door.
+
+### Alpha 2
+
+Alpha 2 single door.
+
+Alpha 2 double door.
+
+Alpha 2 single red door.
+
+Alpha 2 red double door.
+
+Alpha 2 chair-propped door.
+
+Alpha 2 chair-propped double door.
+
+Alpha 2 armchair-propped door.
+
+Alpha 2 armchair-propped double door.
+
+Alpha 2 shed door.
+
+The iron door from Alpha 2.
+
+Door found in the Alpha 2 files (White).
+
+Door found in the Alpha 2 files (Brown).
+
+Door found in the Alpha 2 files (Red).
+
+Unused basement door from Alpha 2.
+
+### Alpha 3
+
+Orange door.
+
+Iron door.
+
+### Alpha 4 and onwards
+
+Wide door.
+
+The basement door from Act 1.
+
+Apartment Door.
+
+Door in the hospital.
+
+### Secret Neighbor
+
+Bricked up door.
+
+### Hello Guest Prototype
+
+Gate door in Hello Guest.
+
+Door from test map.
+
+### Hello Guest Alpha 1
+
+### Hello Neighbor 2
+
+### RBO Prototype
+
+### Textures
+
+Retrieved from "https://helloneighbor.wiki.gg/wiki/Door?oldid=53345"
+
+Categories:
+- Items
+- Gameplay
+- Non-portable objects
+- Prototype
+- Alpha 1
+- Alpha 2
+- Alpha 3
+- Alpha 4
+- Beta
+- Beta 2
+- Beta 3
+- Release
+- Act 1
+- Act 2
+- Act 3
+- Hello Neighbor 3
+- Hello Neighbor 2
+- Raven Brooks Online
+- Secret Neighbor
+- Hide & Seek
+- Stub
+- Important Objects

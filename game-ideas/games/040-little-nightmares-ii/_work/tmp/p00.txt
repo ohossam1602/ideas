@@ -1,0 +1,14 @@
+<<<| Developer | Tarsier Studios, Malmö, Sweden. The Enhanced Edition was made by Supermassive Games | Wikipedia |
+| Publisher | Bandai Namco Entertainment | Steam |
+===
+| Developer | Tarsier Studios, Malmö, Sweden. The Enhanced Edition was made by Supermassive Games | Wikipedia; Steam (Tarsier) |
+| Publisher | Bandai Namco Entertainment | Steam; Wikipedia |
+>>>
+<<<| Engine | Unreal Engine 4 (4.24 in the first version, 4.26 in the Enhanced Edition), sound with Wwise | PCGamingWiki |
+===
+| Engine | Unreal Engine 4 (4.24 in the first version, 4.26 in the Enhanced Edition), sound with Wwise | PCGamingWiki; Wikipedia (Unreal Engine 4) |
+>>>
+<<<Two things stand out. First, the busiest time of the game was not its launch but a sale four years later. Second, the share of good Steam reviews fell slowly with the cheaper, broader audience: 95 % in 2021, 92 to 93 % from 2022 to 2024, 90 % in 2025, 89 % in 2026 (summed from Steam's monthly review history). The game did not change in that time, the buyers did.
+===
+Two things stand out. First, the highest peak (10,484) and the highest monthly average (2,761 in July 2025, against 2,616 in the launch month February 2021) came with deep sales four years later, not at launch (steamcharts.com). Second, the share of good Steam reviews fell slowly: 95 % in 2021, 92 to 93 % from 2022 to 2024, 90 % in 2025, 89 % in 2026 (summed from Steam's monthly review history). A guess at the cause: later buyers came through discounts and were a wider crowd with other hopes, and faults that were never repaired add to it (`09-what-players-disliked.md`, "Updates").
+>>>

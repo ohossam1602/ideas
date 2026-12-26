@@ -1,0 +1,8 @@
+     ?  og:image  ->  https://bendy.wiki.gg/images/thumb/DissectionRoom.jpg/1200px-DissectionRoom.jpg?7de5d1
+     ?  -  ->  https://commons.wiki.gg/images/Network_indiedeals_logo.png?f0e20f
+    28  Canon-header.png  ->  https://bendy.wiki.gg/images/thumb/Canon-header.png/28px-Canon-header.png?d248ab
+     2  Canon-header.png  ->  https://bendy.wiki.gg/images/thumb/Canon-header.png/56px-Canon-header.png?d248ab
+     ?  linked picture  ->  https://bendy.wiki.gg/wiki/File:DissectionRoom.jpg
+   270  DissectionRoom.jpg  ->  https://bendy.wiki.gg/images/thumb/DissectionRoom.jpg/300px-DissectionRoom.jpg?7de5d1
+     2  DissectionRoom.jpg  ->  https://bendy.wiki.gg/images/thumb/DissectionRoom.jpg/600px-DissectionRoom.jpg?7de5d1
+[7 pictures; fetch good ones with: gm add NNN https://bendy.wiki.gg/wiki/Boris%27_room ADDRESS ...]

@@ -1,0 +1,148 @@
+ADDRESS: https://en.wikipedia.org/wiki/Manifold_Garden
+READ ON: 2026-12-25
+
+# Manifold Garden - Wikipedia
+
+From Wikipedia, the free encyclopedia
+
+2019 puzzle video game
+
+2019 video game
+| Manifold Garden
+
+| Developer | William Chyr Studio
+| Director | William Chyr
+| Producers | Kevin Wong Syrenne McNulty
+| Programmers | Arthur Brussee Tyler LaGrange Aaron Mills Sam Blye
+| Composers | Martin Kvale Laryssa Okada
+| Engine | Unity
+| Platforms | Android; iOS; macOS; Windows; PlayStation 4; Nintendo Switch; Xbox One; Xbox Series X/S; PlayStation 5
+| Release | iOS, macOS, android Windows October 18, 2019 Switch, PS4, Xbox One August 18, 2020 Xbox Series X/S November 10, 2020 PlayStation 5 May 20, 2021
+| Genre | Puzzle
+| Mode | Single-player
+
+Manifold Garden is a puzzle video game developed by American artist William Chyr. It was released on Windows, macOS, and iOS android on October 18, 2019. The player must navigate an abstract series of structures that appear to repeat into infinity, while solving a progression of puzzles. Ports for PlayStation 4, Nintendo Switch and Xbox One were released on August 18, 2020. An upgraded version of the game was released for Xbox Series X and Series S as a launch title on November 10, 2020, and an upgraded PlayStation 5 version released on May 20, 2021.
+
+Video of gameplay
+
+## Gameplay
+
+In Manifold Garden, the game environment repeats itself such that players who fall from a platform fall into another instance of the same structure
+
+The game takes place in a "universe with a different set of physical laws" where the player can manipulate gravity, being able to "turn walls into floors". The player must solve puzzles using the world's geometry in addition to devices within the architecture of the world. To aid the player, the world's tone takes on one of six colors depending on which direction they have manipulated gravity. Several facets of the game's world may only be interacted with when the gravity is oriented directly, with these objects sharing one of the six colors.
+
+The game's worlds frequently appear to repeat into infinity into all directions. Because of this, many puzzles revolve around falling off a ledge from a lower part of a structure to land back on the top of the next version of that structure below. Later puzzles will involve growing trees and natural elements to bring life back to the "sterile" world.
+
+## Development
+
+Creator William Chyr had a passion for large-scale artwork and was previously known for massive balloon sculptures. Seeking to change his work with sculptures, and finding other mediums cost-prohibitive, he decided to move to a video game with no space limitations. Work on the game started in November 2012. Further he wanted to make a puzzle game that he felt he could finish as a player, having learned that after playing through The Witness that there had been an entire section of puzzles he had missed there.
+
+The game was originally known as Relativity, after the M.C. Escher print Relativity upon which it was based, before it was re-revealed as Manifold Garden. Chyr observed that some have called the game taking place in non-Euclidean geometry, but he asserts Manifold Garden uses "impossible geometry" in Euclidean space, employing a method of world wrapping in three-dimensional space to make the world appear infinite. This often required rendering more than 500 times the typical geometries that a 3D game engine would provide. The game engine still supports the use and rendering of non-Euclidean portals, with the player able to see through a portal into a different level, and with possible recursion if other portals are in view. Chyr attributes the capabilities of the engine to their graphics programmer Arthur Brussee.
+
+A core part of Chyr's design for the game was to leave it absent of any explicit instructions, using an initial puzzle that required the player, in order to activate a button across a chasm, to jump into the chasm and land on the other side as a result of falling through the game's repeating geometries. His team early on had discovered that playtesters would often become confused in walking around the various levels, combined with the shifting changes in gravity. To help, they designed each outdoor level to appear unique so that players could immediately recognize the setting, and strategic use of windows and other visibility features so that players could have a sense of a reference point with respect to gravity. Chyr had used about 2000 hours of professional playtesting through the game's development to make sure players could navigate the game world and solve the puzzles.
+
+Chyr worked on the game on his own for the first three years, circa 2015, at which point he brought on additional staff to help build out the game with a stronger focus on finishing the game. He had become concerned at this time by industry fears of a possible "indiepocalpse" due to possible oversaturation of indie games and was not sure if Manifold Garden would reach completion. By April 2018, the development of the game had been ongoing for five years. Chyr stated then that he may leave game development after it is released, due to art games not being financially sustainable. He estimated that the game would have to sell at least 40,000 units to be successful and not a "total disaster" financially. He stated that a lack of experience cost him a year or two of development time, and the development time was protracted by its scope, which was realistically large enough to require three developers. At that point, he and the other developers on the game were not taking a salary outside cost-of-living to maximize the amount of funding they had been able to get. Sometime before release, Chyr signed a year-long exclusivity deal with the Epic Games Store, as well as with Apple Inc., which helped to finance the completion of the game as well as seeing it through the period after release.
+
+The game's inspirations include video games Starseed Pilgrim, Antichamber, Infinifactory, Portal, Fez, and The Witness. Chyr was also inspired by the films Inception, Blade Runner, and 2001: A Space Odyssey, the books House of Leaves by Mark Z. Danielewski and Blame! by Tsutomu Nihei, and the architecture of Frank Lloyd Wright and Tadao Ando.
+
+The game was released on October 18, 2019 for Microsoft Windows, macOS, and for iOS devices through Apple Arcade. Versions for Nintendo Switch, PlayStation 4, and Xbox One were released on August 18, 2020.
+
+## Reception
+
+Reception
+
+Aggregate score
+| Aggregator | Score
+| Metacritic | PC: 85/100 NS: 75/100 PS4: 81/100 XONE: 88/100
+
+Review scores
+| Publication | Score
+| Destructoid | 8.5/10
+| Edge | 8/10
+| Eurogamer | Essential
+| GameSpot | 9/10
+| Hardcore Gamer | 4/5
+| PC Gamer (US) | 85%
+| Push Square | 7/10
+
+Manifold Garden received "generally favorable reviews" according to review aggregator Metacritic. The game was called "beautifully hypnotic" by Philippa Warr of Rock, Paper, Shotgun. Nathan Grayson of Kotaku called the game "incredibly pretty" and "damn cool", remarking that the game "broke" his brain. Christian Donlan of Eurogamer named Manifold Garden as a "Eurogamer Essential" title, praising its puzzle design as its "epiphanies are not cheap at all. They are surprisingly frequent, sure, but each one stands for something, a little bit more understanding, a little bit more progress, a fresh way of viewing the world that had been obscured until now." Polygon's Nicole Carpenter called the game a "surreal masterpiece", and also commented favorably on the puzzle design, stating "I often feel like I have no idea what I'm doing, but I never feel despondent or troubled by that confusion."
+
+The game was nominated for "Game of the Year" and "Best Audio/Visual Accomplishment" at the Pocket Gamer Mobile Games Awards, and for "Best Debut" with William Chyr Studios at the Game Developers Choice Awards. It also received honorable mentions for Best Audio Design at the Independent Games Festival, and was also nominated for "Debut Game" at the 16th British Academy Games Awards.
+
+## References
+- 1 2 "Manifold.Garden".
+- ↑ Romano, Sal (August 18, 2020). "Manifold Garden for PS4, Xbox One, and Switch now available". Gematsu. Retrieved October 29, 2020.
+- 1 2 3 Farokhmanesh, Megan (June 23, 2016). "Manifold Garden takes Inception's twisting architecture and turns it into a puzzle". Polygon. Archived from the original on April 11, 2018. Retrieved April 11, 2018.
+- 1 2 Dornbush, Jonathon (August 18, 2020). "Nintendo Indie World August 18 Showcase Highlights 14 Switch Games". IGN. Retrieved August 18, 2020.
+- ↑ "Manifold Garden coming to PS5 on May 20". Gematsu. May 12, 2021.
+- 1 2 3 "Manifold Garden Is So Beautiful Right Now". Rock Paper Shotgun. May 17, 2016. Archived from the original on April 11, 2018. Retrieved April 11, 2018.
+- 1 2 3 4 Cameron, Phill (October 16, 2015). "How Manifold Garden makes reality fold back on itself". Archived from the original on April 11, 2018. Retrieved April 11, 2018.
+- ↑ Smith, Ryan (August 10, 2016). "Video games level up to high art—and Chicago artist William Chyr is at the controls". Chicago Reader. Archived from the original on September 7, 2016. Retrieved October 20, 2019.
+- 1 2 3 4 Klepek, Patrick (August 19, 2020). "'Manifold Garden' Designer Made a Puzzle Game So They Could Be Good at Playing One". Vice. Retrieved August 22, 2020.
+- ↑ Cameron, Phill (September 16, 2015). "The design decisions that turned Relativity into Manifold Garden". Gamasutra. Retrieved October 17, 2019.
+- ↑ "Level Design Workshop: Level Design in Impossible Geometry". Game Developers Conference. 2016. Retrieved October 21, 2019.
+- ↑ Chyr, William (2016). "Level Design with Impossible Geometry" (PDF). Game Developers Conference. Retrieved October 21, 2019.
+- 1 2 3 4 5 6 7 8 Harris, John (January 13, 2020). "Designing Manifold Garden's believably unbelievable world and puzzles". Gamasutra. Retrieved January 13, 2020.[dead link]
+- ↑ "Tending the Manifold Garden". GamesIndustry.biz. Archived from the original on April 11, 2018. Retrieved April 11, 2018.
+- ↑ Peel, Jeremy (August 29, 2019). ""It's a rare and amazing relief" – in a volatile and intimidating market, Epic exclusivity deals offer hope for indies". VG247. Retrieved October 20, 2019.
+- ↑ Good, Owen S. (October 17, 2019). "Long-awaited puzzler gets surprise release date on Epic Games Store, Apple Arcade". Polygon. Retrieved October 17, 2019.
+- 1 2 "Manifold Garden for PC Reviews". Metacritic. Retrieved January 13, 2020.
+- ↑ "Manifold Garden for Switch Reviews". Metacritic. Retrieved October 12, 2020.
+- ↑ "Manifold Garden for PlayStation 4 Reviews". Metacritic. Retrieved October 12, 2020.
+- ↑ "Manifold Garden for Xbox One Reviews". Metacritic. Retrieved October 12, 2020.
+- ↑ Devore, Jordan (October 26, 2019). "Review: Manifold Garden". Destructoid. Retrieved January 13, 2020.
+- ↑ "Manifold Garden Review". Edge. No. 340. December 5, 2019. p. 114.
+- ↑ Donlan, Christian (October 30, 2019). "Manifold Garden review - rewiring strange architecture in the void". Eurogamer. Retrieved August 18, 2020.
+- ↑ Corrigan, Hope (October 29, 2019). "Manifold Garden Review - Stairways To Puzzle Heaven". GameSpot. Retrieved January 13, 2020.
+- ↑ Cunningham, James (November 5, 2019). "Review: Manifold Garden". Hardcore Gamer. Archived from the original on November 6, 2019. Retrieved August 18, 2020.
+- ↑ Watts, Rachel (October 28, 2019). "Manifold Garden review". PC Gamer. Retrieved January 13, 2020.
+- ↑ Croft, Liam (August 18, 2020). "Mini Review: Manifold Garden - A Real Visual Treat". Push Square. Retrieved August 18, 2020.
+- ↑ Grayson, Nathan (December 6, 2015). "Manifold Garden, An Incredibly Pretty Puzzle Game". Kotaku. Archived from the original on April 11, 2018. Retrieved April 11, 2018.
+- ↑ Donlan, Christian (October 30, 2019). "Manifold Garden review - rewiring strange architecture in the void". Eurogamer. Retrieved January 13, 2020.
+- ↑ Carpenter, Nicole (October 25, 2019). "I got lost in Manifold Garden's surreal puzzle of impossible geometry". Polygon. Retrieved January 13, 2020.
+- ↑ "The winners of 2020". Pocket Gamer. Retrieved January 30, 2020.
+- ↑ Shanley, Patrick (January 8, 2020). "'Death Stranding' Leads Game Developers Choice Awards Nominees". The Hollywood Reporter. Retrieved January 9, 2020.
+- ↑ "HERE ARE YOUR FINALISTS FOR THE 2020 INDEPENDENT GAMES FESTIVAL AWARDS!". Independent Games Festival. January 7, 2020. Retrieved January 7, 2020.
+- ↑ Stuart, Keith (March 3, 2020). "Death Stranding and Control dominate Bafta games awards nominations". The Guardian. Retrieved March 4, 2020.
+
+## External links
+
+Media related to Manifold Garden at Wikimedia Commons
+- Official website
+
+Portal:
+- Video games
+
+Retrieved from "https://en.wikipedia.org/w/index.php?title=Manifold_Garden&oldid=1391602849"
+
+Categories:
+- 2019 video games
+- Android (operating system) games
+- Apple Arcade games
+- Art games
+- First-person video games
+- Indie games
+- IOS games
+- MacOS games
+- Nintendo Switch games
+- PlayStation 4 games
+- PlayStation 5 games
+- Puzzle video games
+- Single-player video games
+- Video games developed in the United States
+- Video games inspired by M. C. Escher
+- Windows games
+- Xbox One games
+- Xbox Series X and Series S games
+
+Hidden categories:
+- Articles with short description
+- Short description is different from Wikidata
+- Use mdy dates from December 2023
+- Articles using Infobox video game using locally defined parameters
+- Articles using Wikidata infoboxes with locally defined images
+- All articles with dead external links
+- Articles with dead external links from May 2025
+- Articles using Video game reviews template in single platform mode
+- Commons category link from Wikidata
+- Official website different in Wikidata and Wikipedia

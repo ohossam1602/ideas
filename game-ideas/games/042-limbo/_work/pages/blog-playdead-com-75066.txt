@@ -1,0 +1,64 @@
+ADDRESS: http://blog.playdead.com
+READ ON: 2026-12-25
+
+# Playdead Articles
+
+Filter
+
+Filter
+- animation
+- audio
+- INSIDE
+- lighting
+- LIMBO
+- modelling
+- rendering
+- vfx
+
+Pinned
+
+# INSIDE Presentations
+
+These are presentations and publications made by Playdead relating to the game INSIDE.
+
+Read
+
+Pinned
+
+# LIMBO Presentations
+
+These are presentations and publications made by Playdead relating to the game LIMBO.
+
+Read
+
+Pinned
+
+# The Weight of Detail
+
+While very simple at first glance, INSIDE is in fact crammed with fine environmental detail and technical touches.
+
+Read
+
+Pinned
+
+# The Bits and Pieces
+
+The hows and whys of 3D models in INSIDE
+
+Read
+
+Pinned
+
+# The Lighting of INSIDE
+
+The lighting you see in INSIDE is all about layers of hand-placed decals – there is no global illumination or even automated AO
+
+Read
+
+Pinned
+
+# The Starfish Rig
+
+A short article about how to make a super optimized humanoid rig using only 6 skeletal bones.
+
+Read

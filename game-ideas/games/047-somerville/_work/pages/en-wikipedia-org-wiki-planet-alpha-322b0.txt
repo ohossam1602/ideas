@@ -1,0 +1,171 @@
+ADDRESS: https://en.wikipedia.org/wiki/Planet_Alpha
+READ ON: 2026-12-25
+
+# Team17 - Wikipedia
+
+From Wikipedia, the free encyclopedia
+
+(Redirected from Planet Alpha)
+
+British video game company
+| Team 17 Digital Limited
+
+| Type | Subsidiary
+| Industry | Video games
+| Predecessors | 17-Bit Software; Team 7
+| Founded | 7 December 1990; 36 years ago (1990-12-07)
+| Founders | Michael Robinson; Martyn Brown; Debbie Bestwick; Andreas Tadic; Rico Holmes; Peter Tuleby
+| Headquarters | Wakefield, England
+| Number of locations | 2 studios
+| Key people | Mike Delves (head of studios)
+| Number of employees | 200 (2019)
+| Parent | Everplay (2018–present)
+| Subsidiaries | Mouldy Toof Studios; Yippee Entertainment; Team17 USA; Cover 6 Studios
+| Website | team17.com
+
+Team 17 Digital Limited (Team17) is a British video game developer and publisher based in Wakefield, England. The venture was created in December 1990 through the merger of British publisher 17-Bit Software and Swedish developer Team 7. At the time, the two companies consisted of and were led by Michael Robinson, Martyn Brown and Debbie Bestwick, and Andreas Tadic, Rico Holmes and Peter Tuleby, respectively. Bestwick later became Team17's chief executive officer until 1 January 2024. After its first game, Full Contact (1991) for the Amiga, the studio followed up with multiple number-one releases on that platform and saw major success with Andy Davidson's Worms in 1995, the resulting franchise of which still remains as the company's primary development output, having developed over 20 entries in it.
+
+Through a management buyout performed by Bestwick, both Robinson and Brown departed from Team17 in 2010, leaving Bestwick as the sole manager. In 2013, Team17 initiated a publishing venture focusing on indie games. The first game to release of this venture was Light (2013). Following a large investment from Lloyds Development Capital in September 2016, Team17 sought corporate expansion through various actions, including the acquisition of Mouldy Toof Studios, the developer behind Team17-published The Escapists (2015), and the hiring of multiple new key staff. In May 2018, the company was organized under the Team17 Group (later renamed Everplay), which became a public company listed on the Alternative Investment Market, valued around £230 million. As of 2019, Team17 employs 200 people across its three offices in Wakefield, Manchester and Nottingham.
+
+## History
+
+### Early history (1990–1995)
+
+Debbie Bestwick (pictured in 2018) co-founded the company in 1990 and led it as CEO until January 1, 2024.
+
+In 1990, Wakefield-based entrepreneur Michael Robinson was the manager of Microbyte, a United Kingdom-wide computer retail chain, and 17-Bit Software, a video game publisher. Robinson had created 17-Bit Software as part of Microbyte in 1987 specifically to seek young, independent video game developers whose games he could publish through this label and distribute through his Microbyte stores. One of those developers was Andreas Tadic (a nineteen-year-old hobbyist programmer from Olofström, Sweden), who at the time was developing HalfBright, a shoot 'em up for Amiga systems. According to Tadic, the game was "technically impressive, but shite-looking". Martyn Brown, a Microbyte employee, called up Tadic to introduce him to artist Rico Holmes; Tadic and Holmes subsequently became friends and, alongside another Swedish programmer, Peter Tuleby, founded a development team known as Team 7.
+
+Team 7's first game was Miami Chase, a Miami Vice-inspired racing game that was published by Codemasters in 1990, as a budget title for Amiga systems, and received an 82% review score from British Amiga-centric magazine Amiga Power. Brown had followed the game's development closely, because of which he suggested to Robinson that they should not only publish but also develop games at 17-Bit Software, using Team 7 as their internal development team and himself as project manager. Robinson agreed to undergo the venture and moved Debbie Bestwick from her position as sales manager of Microbyte to commercial support for 17-Bit Software. Eventually, 17-Bit Software and Team 7 agreed to formally merge into one team, amalgamating the two teams' names as "Team17". Team17 was officially created on 7 December 1990.
+
+Using Microbyte's experience in game retailing, Team17 was able to easily determine game genres that would sell well, while Team 7's expertise in game development enabled Team17 to also develop games in those genres. Their first game was 1991's Full Contact, a fighting game that, upon release, reached the top spot on British game sales charts. Further Team17 games followed Full Contact's success; by 1993, 90% of the studio's games, including Alien Breed (1991), Project-X (1992) and Superfrog (1993), reached the top spot on sales charts, while all Team17 products combined generated half of all Amiga game sales. At the 1993 Golden Joystick Awards, Team17 and Electronic Arts jointly received the "Software House of the Year" award.
+
+Starting in 1992, Future Publishing-owned Amiga Power started criticising Team17's products more harshly than other gaming magazines. According to Stuart Campbell, deputy editor for the magazine at the time, Overdrive, Project-X, F17 Challenge and Superfrog were among the games that received negative reception from Amiga Power between 1992 and 1993. As a response to their reviews, Team17 began implementing derogatory Easter eggs into their games, which included the cheat code "AMIGAPOWER" unlocking a critical statement regarding the magazine's review policy in Alien Breed II: The Horror Continues (1993) and the easiest-difficulty bot opponents in Arcade Pool (1994) being named after Amiga Power staff. However, when the magazine awarded Team17's ATR: All Terrain Racing and Kingpin: Arcade Sports Bowling scores of 38% and 47%, respectively, in 1995, Team17 issued a lawsuit against the magazine, demanding the reviews to be retracted and the issue withdrawn from sale. The lawsuit was not successful for the studio, and it instead turned to not sending review copies of their games to Amiga Power and making other Future Publishing-owned magazines not lend their review copies to Amiga Power.
+
+### Worms (1994–2010)
+
+In 1994, programmer Andy Davidson created Artillery, a game in the artillery game genre, for Amiga systems. He entered the game, under the title Wormage or Total Wormage, into a contest held by the Amiga Format magazine. The game failed to make an impact, wherefore Davidson instead opted to take it to the 1994 European Computer Trade Show (ECTS) in London, where he presented it to people at Team17's booth, where the game was signed for development as a commercial title. Bestwick stated they could not stop playing the game and as such realised that the game had potential, although that potential's dimensions were yet unknown. Following the deal struck between the two parties, Team17 promptly lost Davidson's contact details and were forced to call Amiga Format to retrieve them. Once they had retrieved his details, Team17 and Davidson started to jointly develop a commercial version of his game, though retitled Worms, a title that appeared more straightforward.
+
+At the time, Team17 had the strong feeling that the games market for Amiga was dying, therefore they decided to develop Worms across as many platforms as possible. However, the company had no publishing experience outside the Amiga market and needed to seek a third-party publisher; given the choice between Ocean Software and Virgin Interactive, they chose to go with Ocean Software. Worms was released in 1995 for Amiga and later ported to Sega Mega Drive, Super Nintendo Entertainment System, MS-DOS, PlayStation, among various other platforms. Out of the 60,000 total sales estimated by Ocean Software before the game's release, the game shipped millions of copies within its first year. Bestwick considered the game to have saved Team17. However, following the game's success, Team17 became obsessed with replicating it: Between 1995 and 2010, the studio released a total of sixteen new Worms games. With Team17 turning into a "single intellectual property company", many developers felt fatigue and "creative stagnation".
+
+### Restructuring and expansion (2010–2018)
+
+In August 2010, Team17 announced that they had turned away from third-party publishers in favour of releasing their games themselves via digital distribution. The company hired Paul Bray and Alan Perrie to act as finance and operations director, and head of global marketing, respectively. Later that year, Team17 underwent a large internal restructuring, which included the management buyout of co-founders Brown and Robinson, making Bestwick, as chief executive officer, the company's sole manager. Bestwick stated that this move had "placed the company in a secure position for the future". Brown announced his departure in February 2011, stating that he would join handheld game developer Double Eleven.
+
+In December 2011, Team17 acquired Iguana Entertainment, a company founded by Jason Falcus and Darren Falcus in 2009. All Iguana staff, including its founders, were effectively absorbed into Team17's Wakefield offices. In 2013, Bestwick and Bray sparked the idea of returning Team17 to its roots by adding an indie game publishing component to the company. An incubation programme was run that tasked two studios to co-develop what would later become Beyond Eyes (2015) and Sheltered (2016). Light by Brighton-based Just a Pixel became the first game to be announced and released through Team17's new venture. The activity was broadened to mobile game publishing in March 2014, with Hay Ewe by Rocket Rainbow announced to have been slated for a release on iOS in the second quarter of that year. To accommodate the publishing label's growth, Team17 opened a separate publishing office in Nottingham in May 2014. Bestwick stated that she despised the term "publisher" and preferred "label", as "[t]he term 'publisher' represents a way of doing business that's completely at odds with the new world of digital distribution". Team17 won the "Publishing Hero" award at 2015's Develop Awards.
+
+One of the label's most successful titles was The Escapists: The game, designed by Chris Davis, a former roofer and founder of Derby-based Mouldy Toof Studios, sold over a million copies within one year of release. On 1 September 2016, Lloyds Development Capital (LDC), the private equity division of Lloyds Banking Group, announced that they had invested £16.5 million into the development of Team17. In return, LDC was awarded a 33% stake in Team17. Using the investment, Team17 acquired Mouldy Toof Studios and The Escapists franchise for an undisclosed sum. In response to LDC's investment, Chris van der Kuyl of 4J Studios joined Team17 as non-executive chairman. As means of further corporate expansion, Team17 hired multiple new management staff by January 2017, including Justin Berenbaum as head of publishing and business development for Asia and the Americas, Matt Benson as business development manager and Ste Stanley as marketing and sales coordinator.
+
+### IPO and management troubles (2018–present)
+
+In March 2018, Team17 tasked stockbrokers from Berenberg and GCA Altium to prepare an initial public offering (IPO), valuing Team17 at £200 million. The company confirmed its intent to become a public company on 8 May 2018, announcing that a 50% stake of a new holding company, Team17 Group, would be sold over the Alternative Investment Market (AIM), a sub-market of the London Stock Exchange. The flotation was expected to value the group between £200 million and £230 million. Bestwick and LDC would each sell half of their shareholdings in the process, wherein Bestwick was expected to receive £50 million in windfall profit. Chris Bell, formerly the chief executive of Ladbrokes Coral, was appointed chairman of Team17 Group to aid the IPO process. At this time, the company employed 120 people in the Wakefield development studio and another 20 in the Nottingham publishing offices. Team17 was expected to gain £107.5 million in gross profits based on 27,325,482 new shares and 37,849,200 existing shares. The shares became available for purchase via the AIM on 23 May 2018. Following the sale of shareholdings by Bestwick and LDC, they retained 22.2% and 16.6% stake ownerships in the company, respectively.
+
+Through the first half of 2019, Team17's revenue rose significantly; 83% of its revenue was attributed to its publishing activities, of which 80% stemmed from games Team17 had co-developed internally. Notably successful were Hell Let Loose and My Time at Portia, which were the best-performing games for the company in that time frame. Team17 Group announced that, with this funding, it would be looking into acquiring more development studios. The company's headcount also increased from 154 to 182 in that period, because of which Team17 moved its headquarters to new offices within Wakefield in November 2019. The number of staff further increased to 200 by the end of the year. In September 2019, Martin Hellawell was appointed a non-executive director of Team17 Group.
+
+In January 2020, Team17 acquired the Manchester-based developer Yippee Entertainment for £1.4 million, a combination of £922,407 in cash and 114,000 consideration shares, worth £433,200. The company bought out Golf with Your Friends, which it had published, from developers Blacklight Interactive in January 2021, planning to release further downloadable content (DLC) for it. In July 2021, Team17 Group acquired StoryToys, a developer of edutainment apps, for $26.5 million. In January 2022, Team17 Group acquired Astragon, a German publisher focused on simulation video games, for £83 million. In the same month, it also acquired The Label, a San Francisco–based video game publisher focusing on video game subscriptions and known for publishing What the Golf?, eventually renaming the company Team17 USA. Michael Pattison was hired to lead Team17 as CEO in October 2021. In June 2023, Team17 bought the rights for Hell Let Loose from the original developers Black Matter and founded a new studio named Cover 6 Studios to develop the game alongside Manchester-based Expression Games.
+
+In early 2022, Team17 announced MetaWorms, a non-fungible token (NFT) project, to sell procedurally generated images of characters from Worms as digitally owned objects on a blockchain. The reaction to this project was swift and negative; the company cancelled it after multiple game development studios it had partnered with in the past, including Ghost Town Games, Playtonic and Aggro Crab, condemned the project and vowed not to work with the publisher again. Eurogamer reported that many employees were unaware of the project and were blindsided by its announcement, including the social media team, which suffered online abuse and harassment from the public. Others who had knowledge of the project voiced their opposition to NFTs but were ignored by upper management, which went forward anyway.
+
+The conflict between management and employees over MetaWorms also revealed long-term complaints over low pay, long overtime hours, and increasing workloads since the company's 2018 IPO. Under pressure to sign and clear more publishing deals, various teams, including quality assurance (QA) and user research felt that products were being shipped in an incomplete, rushed, or buggy state due to the time crunch. Staff felt underpaid relative to the salaries of equivalent roles at other studios and some complained of unpaid overtime work. They also pointed to their year-end bonus being cut in 2021 despite the company announcing a record profit that year. Another source of conflict was the human resources (HR) department, which was accused of covering for sexual harassers and manipulating the company's reviews on Glassdoor, a job search website. They likewise took issue with Bestwick's management as CEO, for being a major source of overtime pressure and for turning a blind eye to harassment in the company. Fanbyte corroborated these testimonies in its own reporting.
+
+Pattison acknowledged the reports and committed to addressing the issues with underpay, overtime, and harassment in a company-wide meeting in February 2022. In March 2023, Team17 announced a realignment that resulted in the redundancy of employees from the art and design teams as part of the company's focus on publishing and third-party development. Later that month, Bestwick announced that she intended to step down as CEO once a replacement is found. She would transition to a non-executive role while remaining on the board of directors. Steve Bell, the former CEO of the marketing agency Iris, joined the board in September 2023 and replaced Bestwick as the CEO on 1 January 2024.
+
+In October 2023, Team17 laid off 50 jobs from the company's QA, usability, programming, and marketing teams as part of a restructuring effort. Pattison also left the company. Team17 Group rebranded as Everplay to better reflect its structure composed of Team17, StoryToys, and Astragon.
+
+## Games developed and published
+
+Main article: List of video games by Team17
+
+## References
+- 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 Parkin, Simon (12 June 2016). "Worms or bust: The story of Britain's most tenacious indie games company". Ars Technica. Archived from the original on 11 May 2018. Retrieved 10 May 2018.
+- 1 2 3 "IP Profile: Worms". MCV. 29 September 2008. Archived from the original on 16 June 2018. Retrieved 10 May 2018.
+- 1 2 Aston, Bethany (1 December 2015). "Industry Veteran Team17 Turns 25!". Gamasutra. Archived from the original on 11 May 2018. Retrieved 10 May 2018.
+- ↑ Parfitt, Ben (30 August 2010). "Team 17 breaks ties with publishers". MCV. Archived from the original on 16 June 2018. Retrieved 10 May 2018.
+- ↑ Nunneley, Stephany (31 August 2010). "Team 17 shifts focus to digital instead of boxed products". VG247. Archived from the original on 11 May 2018. Retrieved 10 May 2018.
+- ↑ McKeand, Kirk (20 September 2016). "How Worms studio head Debbie Bestwick went from retail to MBE – interview". The Telegraph. Archived from the original on 11 May 2018. Retrieved 10 May 2018.
+- ↑ Purchese, Robert (17 February 2011). "What Team17 founder Brown did next". Eurogamer. Archived from the original on 11 May 2018. Retrieved 10 May 2018.
+- ↑ Weber, Rachel (13 December 2011). "Team17 hires Iguana Entertainment founders". GamesIndustry.biz. Archived from the original on 5 August 2018. Retrieved 5 August 2018.
+- ↑ Caoili, Eric (13 December 2011). "Worms Studio Team17 Amps Up Social Strategy With Iguana Acquisition". Gamasutra. Archived from the original on 5 August 2018. Retrieved 5 August 2018.
+- ↑ Purchese, Robert (13 November 2013). "Worms house Team17 to be a publisher again". Eurogamer. Archived from the original on 11 May 2018. Retrieved 10 May 2018.
+- ↑ Sinclair, Brendan (5 March 2014). "Team 17 gets into mobile publishing". GamesIndustry.biz. Archived from the original on 11 May 2018. Retrieved 10 May 2018.
+- ↑ Batchelor, James (9 May 2014). "Team17 opens European publishing office". MCV. Archived from the original on 16 June 2018. Retrieved 10 May 2018.
+- ↑ Jarvis, Matthew (19 May 2015). "How a 25-year-old studio is reshaping the games industry". MCV. Archived from the original on 16 June 2018. Retrieved 10 May 2018.
+- ↑ Batchelor, James (16 July 2015). "Develop Awards 2015: Team17 wins Publishing Hero". MCV. Archived from the original on 16 June 2018. Retrieved 10 May 2018.
+- ↑ Kerr, Chris (1 September 2016). "Worms creator nets $21.9 million, acquires Escapists dev". Gamasutra. Archived from the original on 11 May 2018. Retrieved 10 May 2018.
+- 1 2 3 4 Sweney, Mark (8 May 2018). "Founder of Worms maker Team17 in line for £50m windfall". The Guardian. Archived from the original on 9 May 2018. Retrieved 10 May 2018.
+- ↑ Handrahan, Matthew (2 September 2016). "Team17 secures £16.5m investment, buys Mouldy Toof". GamesIndustry.biz. Archived from the original on 11 May 2018. Retrieved 10 May 2018.
+- ↑ Dring, Christopher (23 September 2016). "Developer of Minecraft console editions joins Team17 board". MCV. Archived from the original on 16 June 2018. Retrieved 10 May 2018.
+- ↑ Mackie, Gareth (20 September 2016). "Minecraft's Chris van der Kuyl to chair games firm Team17". The Scotsman. Archived from the original on 1 July 2018. Retrieved 1 July 2018.
+- ↑ Dring, Christopher (12 January 2017). "Team17 targets US developers with major hires". GamesIndustry.biz. Archived from the original on 11 May 2018. Retrieved 10 May 2018.
+- ↑ Kerr, Chris (26 March 2018). "Report: Worms creator Team 17 could go public in $280M deal". Gamasutra. Archived from the original on 11 May 2018. Retrieved 10 May 2018.
+- ↑ Kerr, Chris (8 May 2018). "Worms creator Team 17 confirms plans to go public". Gamasutra. Archived from the original on 10 May 2018. Retrieved 10 May 2018.
+- ↑ Bounds, Andy (8 May 2018). "'Worms' video game developer set to float on Aim". Financial Times. Archived from the original on 11 May 2018. Retrieved 10 May 2018.
+- 1 2 3 Handrahan, Matthew (18 May 2018). "Team17 expects gross proceeds of IPO to hit £107.5 million". GamesIndustry.biz. Archived from the original on 18 May 2018. Retrieved 20 May 2018.
+- ↑ "Team 17 floats, and then soars, on its AIM debut". The Yorkshire Post. 23 May 2018. Archived from the original on 23 May 2018. Retrieved 16 September 2019.
+- 1 2 3 4 Dring, Christopher (10 September 2019). "Team17 draws up acquisition hit list as revenue jumps 97%". GamesIndustry.biz. Archived from the original on 13 September 2019. Retrieved 16 September 2019.
+- 1 2 Batchelor, James (10 March 2020). "Team17's full-year profits rise to £30m". GamesIndustry.biz. Archived from the original on 20 March 2020. Retrieved 10 March 2020.
+- ↑ GamesIndustry Staff (24 September 2019). "Jobs roundup: Daniel Clough appointed general studio manager at Bossa". GamesIndustry.biz. Archived from the original on 24 September 2019. Retrieved 24 September 2019.
+- ↑ Batchelor, James (2 January 2020). "Team17 acquires Yippee Entertainment for £1.4m". GamesIndustry.biz. Archived from the original on 21 January 2021. Retrieved 2 January 2020.
+- ↑ Dealessandri, Marie (21 January 2021). "Team17 acquires Golf With Your Friends for £12m". GamesIndustry.biz. Archived from the original on 21 January 2021. Retrieved 21 January 2021.
+- ↑ Dealessandri, Marie (2 July 2021). "Team17 acquires educational games studio StoryToys for $26.5m". GamesIndustry.biz. Archived from the original on 2 July 2021. Retrieved 3 July 2021.
+- ↑ "Team17 to Acquire Astragon Entertainment for Up to EUR100 Mln". MarketWatch. Retrieved 13 January 2022.
+- ↑ Newman, Lucy (23 February 2022). "Team17 acquires leading mobile games publisher The Label". Team17. Retrieved 21 December 2023.
+- ↑ "Farmside Sprouts Up in Apple Arcade". CNET. Retrieved 21 December 2023.
+- 1 2 Batchelor, James (2 October 2023). "Team17's Michael Pattison leaves amidst company restructure". GamesIndustry.biz. Retrieved 3 March 2024.
+- ↑ Batchelor, James (12 June 2023). "Team17 opens Cover 6 Studios to co-develop Hell Let Loose". GamesIndustry.biz. Retrieved 14 January 2024.
+- 1 2 Stanton, Rich (10 February 2022). "Staff turn on Team17 in the wake of its calamitous NFT u-turn". PC Gamer. Retrieved 16 March 2022.
+- 1 2 3 Phillips, Tom (10 February 2022). "Inside Team17, following the Worms NFT firestorm". Eurogamer. Retrieved 16 March 2022.
+- ↑ Yarwood, Jack (15 February 2022). "At Team17, Rapid Expansion Has Staff Stretched to the Breaking Point". Fanbyte. Retrieved 16 March 2022.
+- ↑ Phillips, Tom (14 February 2022). "Team17 exec promises change following last week's report". Eurogamer. Retrieved 16 March 2022.
+- ↑ Phillips, Tom (17 March 2023). "Layoffs reported at Worms maker Team17". Eurogamer.net. Retrieved 3 March 2024.
+- ↑ Dealessandri, Marie (28 March 2023). "Team17 CEO Debbie Bestwick to step down". GamesIndustry.biz. Archived from the original on 28 March 2023. Retrieved 28 March 2023.
+- ↑ Dealessandri, Marie (6 June 2023). "Team17 names new CEO". GamesIndustry.biz. Archived from the original on 6 June 2023. Retrieved 6 June 2023.
+- ↑ Phillips, Tom (2 October 2023). "Significant job losses likely at Worms publisher Team17 - sources". Eurogamer.net. Retrieved 3 March 2024.
+- ↑ "Team17 Group rebrands to Everplay". 23 January 2025.
+
+## External links
+- Official website
+| v; t; e Team17
+| Alien Breed |
+| Alien Breed; II: The Horror Continues; Tower Assault; 3D; 3D II: The Killing Grounds
+| Reboot | Evolution; 2: Assault; 3: Descent
+| Blasphemous | Blasphemous; Blasphemous 2
+| Body Blows | Body Blows; Body Blows Galactic; Ultimate Body Blows
+| The Escapists | The Escapists; The Escapists 2
+| Golf With Your Friends | Golf With Your Friends; Golf With Your Friends 2
+| Moving Out | Moving Out; Moving Out 2
+| Overcooked | Overcooked; Overcooked 2
+| Worms |
+| Main series | Worms (1995); The Director's Cut; Worms 2; Armageddon; World Party; 3D; Forts: Under Siege; 4: Mayhem; Ultimate Mayhem; A Space Oddity; Battle Islands; Revolution; Clan Wars; Battlegrounds; W.M.D
+| Open Warfare/Mobile series | Open Warfare; Worms (2007); Open Warfare 2; 2: Armageddon; Reloaded; Worms 3; Worms 4
+| Spin-offs | Pinball; Blast; Golf; Crazy Golf; Rumble
+| Yooka-Laylee | Yooka-Laylee; Yooka-Laylee and the Impossible Lair
+| Others | Addiction Pinball; Amber Isle; Arcade Pool; Army Men: Major Malfunction; Assassin; ATR: All Terrain Racing; Batora: Lost Haven; Beyond Eyes; Date Everything!; Flockers; Full Contact; Killer Frequency; Leisure Suit Larry: Box Office Bust; Lemmings (2006); LumenTale: Memories of Trey; My Time at Portia; Nightlong: Union City Conspiracy; Project-X; Qwak; Ship of Fools; Stunt GP; Superfrog; The Survivalists; Trepang2; World Rally Fever; X2
+| Category; Video games
+| Authority control databases
+| Artists | MusicBrainz
+| Other | MusicBrainz label
+
+Retrieved from "https://en.wikipedia.org/w/index.php?title=Team17&oldid=1390879682#Games_published"
+
+Categories:
+- Team17
+- 1990 establishments in England
+- 2018 initial public offerings
+- British companies established in 1990
+- Companies based in Wakefield
+- Companies listed on the Alternative Investment Market
+- Golden Joystick Award winners
+- Software companies of England
+- Video game companies established in 1990
+- Video game companies of the United Kingdom
+- Video game development companies
+- Video game publishers
+
+Hidden categories:
+- Articles with short description
+- Short description is different from Wikidata
+- Use British English from September 2019
+- All Wikipedia articles written in British English
+- Use dmy dates from March 2024
+- Pages with non-numeric formatnum arguments
+- Official website different in Wikidata and Wikipedia

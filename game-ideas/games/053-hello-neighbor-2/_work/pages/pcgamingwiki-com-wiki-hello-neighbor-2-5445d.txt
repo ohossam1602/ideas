@@ -1,0 +1,192 @@
+ADDRESS: https://www.pcgamingwiki.com/wiki/Hello_Neighbor_2
+READ ON: 2026-12-25
+
+# Hello Neighbor 2
+
+- Page
+- Discussion
+- Read
+- View source
+- View history
+
+# Hello Neighbor 2
+
+From PCGamingWiki, the wiki about fixing PC games
+
+This page is a stub: it lacks content and/or basic article components. You can help to expand this page by adding an image or additional information.
+
+Hello Neighbor 2
+
+| Developers
+| | Eerie Guest
+| | tinyBuild
+| Publishers
+| | tinyBuild
+| Engines
+| | Unreal Engine 4
+| Release dates
+| Windows | December 6, 2022
+| Reception
+| Metacritic | 55
+| OpenCritic | 57
+| Taxonomy
+| Monetization | One-time game purchase
+| Modes | Singleplayer
+| Series | Hello Neighbor
+
+| ⤏ Go to series page
+| Hello Neighbor Pre-Alpha | 2016
+| Hello Neighbor Alpha 1 | 2016
+| Hello Neighbor Alpha 2 | 2016
+| Hello Neighbor Alpha 3 | 2016
+| Hello Neighbor Alpha 4 | 2016
+| Hello Neighbor | 2017
+| Hello Neighbor: Hide and Seek | 2018
+| Secret Neighbor | 2019
+| Hello Neighbor 2 | 2022
+| Hello Engineer: Scrap Machines Constructor | 2023
+| Hello Neighbor VR: Search and Rescue | 2023
+| Hello Neighbor 3 | TBA
+| ## Contents; 1 Availability; 2 Game data; 2.1 Configuration file(s) location; 2.2 Save game data location; 2.3 Save game cloud syncing; 3 Video; 4 Input; 5 Audio; 5.1 Localizations; 6 Network; 6.1 Multiplayer types; 7 Other information; 7.1 API; 7.2 Middleware; 8 System requirements; 9 Notes; 10 References
+
+Hello Neighbor 2 is a singleplayer game in the Hello Neighbor series.
+
+General information
+
+GOG.com Community Discussions
+
+GOG.com Support Page
+
+Steam Community Discussions
+
+## Availability
+| Source | DRM | Notes | Keys | OS
+| Epic Games Store | | | |
+| GOG.com | | Deluxe Edition also available. | |
+| Microsoft Store | | Xbox Play Anywhere. | |
+| Steam | | | |
+
+## Game data
+
+### Configuration file(s) location
+| System | Location
+| Windows | %LOCALAPPDATA%\HelloNeighbor2\Saved\Config\WindowsNoEditor\
+| Microsoft Store |
+| Steam Play (Linux) | <SteamLibrary-folder>/steamapps/compatdata/1321680/pfx/[Note 1]
+
+### Save game data location
+| System | Location
+| Windows | %LOCALAPPDATA%\HelloNeighbor2\Saved\SaveGames\
+| Microsoft Store |
+| Steam Play (Linux) | <SteamLibrary-folder>/steamapps/compatdata/1321680/pfx/[Note 1]
+
+### Save game cloud syncing
+| System | Native | Notes
+| Epic Games Launcher | |
+| GOG Galaxy | |
+| Steam Cloud | |
+| Xbox Cloud | |
+
+## Video
+| Graphics feature | State | Notes
+| Widescreen resolution | |
+| Multi-monitor | |
+| Ultra-widescreen | | Cutscenes are pillarboxed. Only 16:9 resolutions can be selected in-game, other resolutions must be set manually in GameUserSettings.ini. Image is Vert- and FOV needs to be increased to compensate. Alternatively, use the solution from RoseTheFlower.
+| 4K Ultra HD | |
+| Field of view (FOV) | | 85° to 110°. Default is 95°.
+| Windowed | |
+| Borderless fullscreen windowed | |
+| Anisotropic filtering (AF) | |
+| Anti-aliasing (AA) | |
+| Vertical sync (Vsync) | |
+| 60 FPS and 120+ FPS | |
+| High dynamic range display (HDR) | |
+| Ray tracing (RT) | | Shadows, reflections, global illumination.
+| Color blind mode | | See the glossary page for potential alternatives.
+
+The game engine may allow for manual configuration of the game via its variables. See the Unreal Engine 4 page for more details.
+
+## Input
+| Keyboard and mouse | State | Notes
+| Remapping | | Movement cannot be rebound away from WASD.
+| Mouse sensitivity | |
+| Mouse acceleration | |
+| Mouse input in menus | |
+| Keyboard and mouse prompts | |
+| Mouse Y-axis inversion | |
+| Controller | |
+| Controller support | |
+
+## Audio
+| Audio feature | State | Notes
+| Separate volume controls | |
+| Surround sound | |
+| Subtitles | |
+| Closed captions | |
+| Mute on focus lost | |
+| Royalty free audio | |
+
+### Localizations
+| Language | UI | Audio | Sub | Notes
+| English | | | |
+| Simplified Chinese | | | |
+| Traditional Chinese | | | |
+| Czech | | | |
+| French | | | |
+| German | | | |
+| Italian | | | |
+| Japanese | | | |
+| Korean | | | |
+| Polish | | | |
+| Brazilian Portuguese | | | |
+| Russian | | | |
+| Spanish | | | |
+| Ukrainian | | | |
+
+## Network
+
+### Multiplayer types
+| Type | Native | Notes
+| Local play | |
+| LAN play | |
+| Online play | |
+
+## Other information
+
+### API
+| Executable | 32-bit | 64-bit | Notes
+| Windows | | |
+
+### Middleware
+| | Middleware | Notes
+| Physics | PhysX |
+| Audio | Wwise |
+
+## System requirements
+| Windows
+| | Minimum | Recommended
+| Operating system (OS) | 10, 11 |
+| Processor (CPU) | Intel Core i3 (4th Generation) AMD Athlon X4 880K | Intel Core i5-4760 AMD FX-9370
+| System memory (RAM) | 6 GB | 16 GB
+| Storage drive (HDD/SSD) | 20 GB (HDD) | 20 GB (SSD)
+| Video card (GPU) | Nvidia GeForce GTX 750 Ti AMD Radeon HD 7850 DirectX 12 compatible | Nvidia GeForce GTX 1660 Ti AMD Radeon RX Vega 56
+
+A 64-bit operating system is required.
+
+## Notes
+- ↑ 1.0 1.1 Notes regarding Steam Play (Linux) data:
+- File/folder structure within this directory reflects the path(s) listed for Windows and/or Steam game data.
+- Use Wine's registry editor to access any Windows registry paths.
+- The app ID (1321680) may differ in some cases.
+- Treat backslashes as forward slashes.
+- See the glossary page for details on Windows data paths.
+
+## References
+- ↑ Hello Neighbor 2: Patch #5 is live! - last accessed on 2023-02-20
+
+Categories:
+- Stubs
+- Windows
+- One-time game purchase
+- Singleplayer
+- Games

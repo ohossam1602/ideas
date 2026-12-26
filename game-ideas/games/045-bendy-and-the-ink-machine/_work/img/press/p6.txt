@@ -1,0 +1,20 @@
+     ?  og:image  ->  https://gaming-age.com/wp-content/uploads/2019/10/Switch_BendyAndTheInkMachine_05.jpg
+     ?  Gaming Age  ->  https://i0.wp.com/gaming-age.com/wp-content/uploads/2011/11/ga_logo.png?fit=%2C&ssl=1
+  1010  -  ->  https://gaming-age.com/wp-content/uploads/2019/10/Switch_BendyAndTheInkMachine_05-1010x568.jpg
+  1024  -  ->  https://i0.wp.com/gaming-age.com/wp-content/uploads/2019/10/Switch_BendyAndTheInkMachine_05.jpg?w=1024&ssl=1
+   600  -  ->  https://i0.wp.com/www.gaming-age.com/wp-content/uploads/2019/10/Switch_BendyAndTheInkMachine_05-600x338.jpg?resize=600%2C338&ssl=1
+   600  -  ->  https://i0.wp.com/www.gaming-age.com/wp-content/uploads/2019/10/Switch_BendyAndTheInkMachine_04-600x338.jpg?resize=600%2C338&ssl=1
+  1024  -  ->  https://i0.wp.com/gaming-age.com/wp-content/uploads/2019/10/Switch_BendyAndTheInkMachine_04.jpg?w=1024&ssl=1
+   600  -  ->  https://i0.wp.com/www.gaming-age.com/wp-content/uploads/2019/10/Switch_BendyAndTheInkMachine_02-600x338.jpg?resize=600%2C338&ssl=1
+  1024  -  ->  https://i0.wp.com/gaming-age.com/wp-content/uploads/2019/10/Switch_BendyAndTheInkMachine_02.jpg?w=1024&ssl=1
+    60  007 First Light sequel is officially in development  ->  https://gaming-age.com/wp-content/uploads/2026/12/007-First-Light-sequel-60x60.png
+    60  Hands on with HoYoverse’s Honkai: Anima Nexus  ->  https://gaming-age.com/wp-content/uploads/2026/12/Honkai-Anima-Nexus_1-60x60.jpg
+    60  Toxic Crusaders will finally mop things up when it releases on April 1st, 2027  ->  https://gaming-age.com/wp-content/uploads/2026/12/Toxic-Crusaders-Official-Release-Date-New-Demo-Trailer-60x60.jpg
+    60  Get acquainted with the cast of Bloodstained: The Scarlet Engagement courtesy of IGA himself!  ->  https://gaming-age.com/wp-content/uploads/2026/12/Bloodstained-The-Scarlet-Engagement-5-60x60.jpg
+    60  Stranger Than Heaven Special Show finally gives fans the earworm of a theme song they’ve been clamoring for!  ->  https://gaming-age.com/wp-content/uploads/2026/12/Stranger-Than-Heaven-SpecialShow-60x60.jpg
+    60  Truck-kun is Supporting Me from Another World?! review for PC, Nintendo Switch 2, Xbox Series X  ->  https://gaming-age.com/wp-content/uploads/2026/11/Truck-kun-is-Supporting-Me-from-Another-World-1-60x60.jpg
+    60  Grand Theft Auto VI review for PS5, Xbox Series X  ->  https://gaming-age.com/wp-content/uploads/2026/11/GTAVI-17-60x60.jpg
+    60  Burn With Me review for PC  ->  https://gaming-age.com/wp-content/uploads/2026/11/burn-with-me-2-60x60.jpg
+    60  Low-Budget Repairs review for PC  ->  https://gaming-age.com/wp-content/uploads/2026/10/Low-Budget-Repairs-2-60x60.jpg
+    60  Nintendo Switch Sports Resort review for Nintendo Switch 2  ->  https://gaming-age.com/wp-content/uploads/2026/11/NS2_NintendoSwitchSportsResort_01-60x60.jpg
+[19 pictures; fetch good ones with: gm add NNN https://gaming-age.com/2018/12/bendy-and-the-ink-machine-review-for-switch-pc-xbox-one-ps4/ ADDRESS ...]

@@ -1,0 +1,78 @@
+ADDRESS: https://tonticsgalleryheist.wiki/gameplay/tontics-gallery-heist-tools-and-items/
+READ ON: 2026-12-25
+
+# Tontics: Gallery Heist Tools & Items — Full Guide
+
+# Tontics: Gallery Heist Tools and Items: Every Heist Tool, Key & Keycard
+
+Running around the museum empty-handed burns half your match timer before a single frame gets touched. Knowing all Tontics: Gallery Heist tools and items—plus where keys, keypad sticky notes, and guard keycards hide—lets your crew assemble a complete swap kit in the first three minutes.
+
+TOOLS & ITEMS GUIDE·December 16, 2026·Launch Build (Dec 2026)·Steam·Tontics Wiki Editorial Team
+
+ON THIS PAGE
+
+i
+
+## Quick Guide
+- A complete painting theft requires five core tools: Camera, Paint Supplies, Utility Knife, Tape, and Canvas Roll.
+- Thieves only carry 3 items at once in inventory slots 1, 2, and 3, so crews must divide gear or drop items (X) at meeting points.
+- Locked rooms open with standard Keys, numbered keypad sticky notes (DIGIT 1, DIGIT 2) pinned to your HUD, or a stolen Guard Keycard.
+- Check drawers, side desks, the Director Room, and Security offices first whenever a round begins.
+
+## All Five Core Heist Tools and What Each One Does
+
+Paint Supplies open the forgery palette once your crew snaps a reference photo with the Camera.
+
+Every successful theft in Tontics: Gallery Heist depends on assembling five distinct pieces of heist equipment scattered around the museum. Because you cannot paint a forgery without a reference photo—and you cannot hang that forgery without tape—missing even one item stalls the entire crew.
+
+Before sweeping rooms blindly, coordinate over quick proximity callouts which teammate holds which item. Once your crew gathers the Camera and Paint Supplies, your Forger can immediately duck into a bathroom stall to start the painting forgery mini-game while teammates keep hunting for the Utility Knife and Tape.
+| Item / Tool | Heist Step | Exact Function | Risk When Used
+| Camera | Step 1 (Photo) | Frames and snaps a reference photo of a target painting (Left Click to shoot, Mouse Wheel to frame) | Audible camera shutter can alert nearby security guards
+| Paint Supplies | Step 2 (Forgery) | Opens the hand-painting canvas with Thin/Normal/Thick brushes and Likeness % bar | Locks you in the painting UI; always hide in a bathroom stall
+| Utility Knife | Step 3 (Cut) | Yellow box-cutter used to trace the red frame border and remove the original canvas | Visible wall animation; requires a teammate lookout
+| Tape | Step 4 (Hang) | Tapes the finished painted forgery into the empty frame to trigger Forgery Hung | Without tape, the empty frame immediately tips off patrolling guards
+| Canvas Roll | Step 5 (Extract) | Rolls up the stolen original painting so a thief can carry it out to the getaway van | Makes the carrier the prime arrest target during final extraction
+
+Complete Tontics: Gallery Heist Tools and Items Reference
+
+## Keys, Keypad Sticky Notes, and Stolen Guard Keycards
+
+Not every tool sits out in the open. High-value equipment frequently spawns inside locked offices, restricted storage closets, the Director Room, and Security backrooms. To get inside, your crew relies on three access items alongside the core Tontics: Gallery Heist tools and items.
+
+First, standard brass Keys spawn in unlocked drawers and side rooms and occupy one of your three inventory slots. Second, yellow sticky notes scattered across desks reveal keypad digits (DIGIT 1, DIGIT 2, and so on) that stay pinned to the top-right corner of your HUD—combine notes across teammates to crack keypad doors fast. Third, bold thieves can steal a Security Guard’s Keycard directly to unlock restricted security doors without hunting for every individual key.
+
+Remember to press X to drop keys or spent items once a door is open so you always keep an empty slot ready for the Utility Knife, Tape, or rolled canvas. Check our controls quick guide for exact inventory switching shortcuts.
+| Access Item | Where to Find It | What It Opens | Inventory Slot Used?
+| Brass Key | Office drawers, side cabinets, backroom tables | Standard locked gallery and storage doors | Yes (occupies slot 1–3; press X to drop after use)
+| Keypad Sticky Notes | Desks, corkboards, upper and lower corridors | Electronic keypad doors (pins DIGIT 1, DIGIT 2 to HUD) | No (pins directly to top-right HUD)
+| Guard Keycard | Stolen directly from a patrolling Security Guard | Locked Security rooms and restricted doors | Yes—highest-value bypass item in the museum
+
+Access Items and Locked Room Strategy
+
+## Managing the Three-Slot Inventory Without Getting Caught
+
+Because every player only has three inventory slots (1, 2, 3), hoarding unused keys or duplicate tools slows down your crew. Adopt a clean drop-and-swap habit: whenever you find a tool that another role needs—such as Tape while you are acting as the Photographer—drop it inside a bathroom stall or low-traffic alcove and call the room quietly.
+
+Pair smart inventory handoffs with our complete Thief guide so your Cutter, Forger, and Escort arrive at the target wall with zero missing gear. You can also explore every core mechanic in our Gameplay systems hub.
+
+A reliable meeting-point rule prevents frantic mid-match confusion: designate the nearest ground-floor restroom or an upstairs side alcove as your team’s tool stash. Whenever a runner finds Tape, the Utility Knife, or Paint Supplies they cannot carry right away, they drop it (X) in that stash and whisper the location to the next teammate passing through.
+
+Remember that keys and keycards lose value once their target rooms are unlocked. Drop spent brass keys immediately after opening a storage door so your third inventory slot stays open for the Canvas Roll when the final swap finishes.
+
+## Frequently Asked Questions
+
+### How many items can you hold at once in Tontics: Gallery Heist?
+
+Each thief has three active inventory slots mapped to keys 1, 2, and 3. Press X to drop your currently selected item when trading gear with teammates.
+
+### Where do you find the Camera, Knife, and Tape?
+
+Heist tools spawn across searchable drawers, unlocked side offices, the Director Room, and locked Security rooms. Split your crew across ground and upper floors to locate all five tools quickly.
+
+### Do keypad sticky notes take up an inventory slot?
+
+No. When you pick up a keypad note, its digit (such as DIGIT 1 or DIGIT 2) pins automatically to the top-right corner of your HUD.
+
+### Can thieves steal a guard keycard?
+
+Yes. Thieves can steal a security guard’s keycard to unlock restricted security doors and reach stored heist equipment faster.

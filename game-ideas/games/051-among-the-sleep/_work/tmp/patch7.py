@@ -1,0 +1,2 @@
+exec(open("D:/Omar Games/games/051-among-the-sleep/_work/tmp/patch1.py", encoding="utf-8").read().split('patch("07-controls')[0])
+patch("01-gameplay.md", [("| night hallway, playground |\n", "| night hallway, playground |\n| Pull something out or off | the plug of the washing machine, the cloth off the covered painting, the lock of a grate that lets a long platform spring out | night house, forest, closets |\n")])

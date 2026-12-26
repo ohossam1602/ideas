@@ -1,0 +1,49 @@
+ADDRESS: https://store.steampowered.com/api/appdetails?appids=344450&cc=us&l=english&filters=price_overview,basic
+READ ON: 2026-12-25
+
+{
+ "344450": {
+  "success": true,
+  "data": {
+   "type": "dlc",
+   "name": "Goat Simulator: GoatZ",
+   "steam_appid": 344450,
+   "required_age": 0,
+   "is_free": false,
+   "controller_support": "full",
+   "detailed_description": "That’s right - you’ve found the ONLY SURVIVAL GAME ON STEAM that is NOT in Early Access!*<br><br>You no longer have to fantasize about being a zombie goat in the middle of a zombie apocalypse, your dreams have finally come true!<h2 class=\"bb_tag\" >Key Features</h2><br><ul class=\"bb_ul\"><li>Mandatory crafting system because everyone else is doing it<br></li><li>Zombies that bug out. There’s a pun here about actual living bugs, but we’re not going to bother<br></li><li>You can craft anything in the world, as long as it’s one of the half dozen weapons in the game<br></li><li>Zombies, because this is a zombie game, remember?<br></li><li>A pretty big new map with some stuff in it<br></li><li>Completely realistic survival mode where you have to eat every damn five minutes to survive because Dean Hall &amp; Garry Newman said so<br></li><li>Tons of unlockable new goats with special powers (wow, never thought I’d ever write that sentence a couple of years ago. Also hi mom)</li></ul><br>*not totally sure if this is even true, to be honest we didn’t bother to look it up. But it’s still pretty funny, right?",
+   "about_the_game": "That’s right - you’ve found the ONLY SURVIVAL GAME ON STEAM that is NOT in Early Access!*<br><br>You no longer have to fantasize about being a zombie goat in the middle of a zombie apocalypse, your dreams have finally come true!<h2 class=\"bb_tag\" >Key Features</h2><br><ul class=\"bb_ul\"><li>Mandatory crafting system because everyone else is doing it<br></li><li>Zombies that bug out. There’s a pun here about actual living bugs, but we’re not going to bother<br></li><li>You can craft anything in the world, as long as it’s one of the half dozen weapons in the game<br></li><li>Zombies, because this is a zombie game, remember?<br></li><li>A pretty big new map with some stuff in it<br></li><li>Completely realistic survival mode where you have to eat every damn five minutes to survive because Dean Hall &amp; Garry Newman said so<br></li><li>Tons of unlockable new goats with special powers (wow, never thought I’d ever write that sentence a couple of years ago. Also hi mom)</li></ul><br>*not totally sure if this is even true, to be honest we didn’t bother to look it up. But it’s still pretty funny, right?",
+   "short_description": "GoatZ. Mandatory zombie survival DLC, because that's what everyone is doing now. You even have to eat every damn five minutes to survive because Dean Hall &amp; Garry Newman said so. GoatZ. This is your story. The only aim is to survive.",
+   "fullgame": {
+    "appid": "265930",
+    "name": "Goat Simulator"
+   },
+   "supported_languages": "English<strong>*</strong><br><strong>*</strong>languages with full audio support",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/344450/header.jpg?t=1501884533",
+   "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/344450/capsule_231x87.jpg?t=1501884533",
+   "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/344450/capsule_184x69.jpg?t=1501884533",
+   "website": "http://goat-simulator.com/",
+   "pc_requirements": {
+    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li><strong>OS *:</strong> Windows Vista<br></li><li><strong>Processor:</strong> 2.0 GHz Dual Core Processor<br></li><li><strong>Graphics:</strong> Shader Model 3.0, 256 MB VRAM<br></li><li><strong>Sound Card:</strong> DirectX 9.0c-compatible, 16-bit</li></ul>",
+    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li><strong>OS *:</strong> Windows 7 or Windows 8<br></li><li><strong>Processor:</strong> 2.0 GHz Quad Core Processor<br></li><li><strong>Memory:</strong> 4 GB RAM<br></li><li><strong>Graphics:</strong> Shader Model 3.0, 512 MB VRAM<br></li><li><strong>Storage:</strong> 2 GB available space<br></li><li><strong>Sound Card:</strong> DirectX 9.0c-compatible, 16-bit</li></ul>"
+   },
+   "mac_requirements": {
+    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li><strong>OS:</strong> OS X 10.7<br></li><li><strong>Processor:</strong> 1,4 GHz Intel i5, 2.0 GHz Dual Core<br></li><li><strong>Graphics:</strong> Intel HD Graphics 4000<br></li><li><strong>Storage:</strong> 2 GB available space</li></ul>",
+    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li><strong>OS:</strong> OS X 10.8<br></li><li><strong>Processor:</strong> 2 GHz Intel i5 Processor<br></li><li><strong>Memory:</strong> 4 GB RAM<br></li><li><strong>Graphics:</strong> Intel HD Graphics 5000<br></li><li><strong>Storage:</strong> 2 GB available space</li></ul>"
+   },
+   "linux_requirements": {
+    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li><strong>OS:</strong> Ubuntu 12.04 LTS<br></li><li><strong>Processor:</strong> 2.0 GHz Dual Core Processor<br></li><li><strong>Memory:</strong> 4 GB RAM<br></li><li><strong>Graphics:</strong> Shader Model 3.0, 256 MB VRAM<br></li><li><strong>Storage:</strong> 2 GB available space</li></ul>",
+    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li><strong>OS:</strong> Ubuntu 12.04 LTS<br></li><li><strong>Processor:</strong> 2.0 GHz Quad Core Processor<br></li><li><strong>Memory:</strong> 4 GB RAM<br></li><li><strong>Graphics:</strong> Shader Model 3.0, 512 MB VRAM<br></li><li><strong>Storage:</strong> 2 GB available space</li></ul>"
+   },
+   "legal_notice": "Goat Simulator game code, audio materials, and visual materials © Coffee Stains Publishing AB.",
+   "price_overview": {
+    "currency": "USD",
+    "initial": 499,
+    "final": 99,
+    "discount_percent": 80,
+    "initial_formatted": "$4.99",
+    "final_formatted": "$0.99"
+   }
+  }
+ }
+}

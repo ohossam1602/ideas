@@ -1,0 +1,106 @@
+ADDRESS: https://tonticsgalleryheist.wiki/guides/tontics-gallery-heist-how-to-play/
+READ ON: 2026-12-25
+
+# Tontics: Gallery Heist How to Play — Beginner Guide
+
+# Tontics: Gallery Heist How to Play: Complete Beginner Guide & Core Loop
+
+Your first round of Tontics: Gallery Heist can end in thirty seconds if you sprint straight for a painting in front of Security. Learning Tontics: Gallery Heist how to play starts with slowing down, mimicking the 100 NPC visitors around the museum, and coordinating each heist step with your crew.
+
+BEGINNER GUIDE·December 16, 2026·Launch Build (Dec 2026)·Steam·Tontics Wiki Editorial Team
+
+ON THIS PAGE
+
+i
+
+## Quick Guide
+- Matches support 2 to 8 online players split randomly into Thieves and Security guards each round.
+- Thieves win by photographing a target painting, hand-painting a forgery, cutting out the original, taping the fake in place, and delivering the rolled canvas to the getaway van.
+- Security guards win by spotting abnormal behavior, hauling thieves to the dungeon cell, and running out the clock without burning all three arrests on innocent NPCs.
+- Proximity voice chat carries to nearby opponents, while guards coordinate privately across the map via radio.
+
+## How a Tontics: Gallery Heist Round Works
+
+Every round drops 2 to 8 friends into a sprawling multi-floor museum packed with 100 AI visitors and 160 framed artworks. Roles are assigned at random before the doors open, so one match puts you in a tourist disguise hunting for tools while the next hands you a security badge and a radio.
+
+Before spawning into the crowd as a thief, you select an NPC visitor appearance such as Tony, Rosie, Gus, Nora, or Bert. Your goal is to blend seamlessly into dozens of identical visitors while locating the tools required to pull off a clean swap. If you want a complete breakdown of disguise habits, check our NPC disguises quick reference.
+
+Guards patrol both the colorful ground-floor wings and the upstairs Renaissance halls. Because every visitor looks the same at a glance, security relies on catching unnatural movement, stray camera shutters, or whispers picked up over proximity voice chat.
+| Team | Primary Objective | Key Advantage | Main Failure Risk
+| Thieves | Steal target paintings, hang forgeries, and deliver canvases to the getaway van | 100 identical NPC visitors, bathroom hiding spots, and CHARGE tackle rescues | Running or jumping in view of guards, missing tape, or loud proximity callouts
+| Security | Identify real players, arrest thieves, and protect paintings until the timer ends | Long-range guard radio, locked security doors, and shoulder-carry arrests | Limited to 3 arrests per round; arresting an innocent NPC triggers gallery panic
+| Ghosts (Spectators) | Track guard routes and stay connected after elimination or mid-round rejoin | Unrestricted camera view across rooms and continued team voice comms | Cannot physically interact with tools, paintings, or cell doors until next round
+
+Core Win Conditions and Team Objectives
+
+## Step-by-Step Gameplay Loop for First-Time Players
+
+Understanding Tontics: Gallery Heist how to play becomes effortless once you break the match into five clear phases. New crews frequently lose time because everyone searches the same corridor or cuts a canvas before someone finishes painting the fake.
+
+Assign one teammate to scout the target paintings listed on your objective prompt while the rest of the crew sweeps drawers, unlocked offices, and sticky-note keypad clues. See our tools and items location guide to prioritize the five core pieces of gear.
+- 01
+
+### 1. Blend in and scout the target paintings
+
+Walk at normal NPC pace, pause on benches, and inspect walls to locate your assigned target artworks without drawing a guard gaze.
+- 02
+
+### 2. Gather all five heist tools
+
+Search drawers, locked cabinets, the Director Room, and Security offices for the Camera, Paint supplies, Utility Knife, Tape, and Canvas Roll.
+- 03
+
+### 3. Snap a reference photo and hide to paint
+
+Frame the target painting with the Camera and slip into a bathroom stall or quiet corner to paint a forgery that clears the Likeness % threshold.
+- 04
+
+### 4. Cut the original and tape the forgery
+
+Trace the frame border cleanly with the yellow utility knife, hang your painted fake with tape, and confirm the Forgery Hung blueprint pop-up.
+- 05
+
+### 5. Roll the canvas and reach the getaway van
+
+Roll the stolen masterpiece into your inventory slot and escort the carrier out to the getaway van while a teammate holds CHARGE ready.
+
+## First-Session Priorities and Common Beginner Mistakes
+
+Walk at normal visitor speed near statues and benches so patrolling guards cannot separate you from the 100 AI guests.
+
+The biggest trap in early lobbies is treating the gallery like a sprint race. NPCs never jump over benches, never sprint diagonally down stairs, and never stare directly at a security guard while backing away. Walk smoothly, use your three inventory slots intentionally, and keep your keybinds and controls memorized so you do not fumble items during a chase.
+
+Communication discipline matters just as much as stealth movement. Because proximity voice chat broadcasts to everyone standing nearby, guards can literally hear thieves whisper "we need tape" through a bathroom wall. Keep voice comms brief when security patrols nearby, or step outside earshot before planning your swap.
+
+When a teammate does get hoisted over a guard shoulder, do not scatter in panic. One well-timed CHARGE tackle drops the captive immediately, and anyone locked inside the cell can still escape via the jailbreak and ghost mode mechanics.
+| Common Mistake | Why It Costs the Round | Better Habit
+| Sprinting across the main atrium | Instantly separates you from walking NPCs in plain view of upstairs guards | Walk at steady NPC speed until you break line of sight or start the final van run
+| Cutting a painting without tape ready | Leaves an empty frame on the wall that alerts patrolling guards immediately | Verify one teammate holds the finished forgery and tape before cutting
+| Talking loudly near locked doors | Proximity voice chat lets guards hear plans on the other side of walls | Whisper brief callouts or wait until guard footsteps move to another wing
+| Arresting the first suspicious tourist as Guard | A wrong arrest burns 1 of your 3 charges and triggers gallery-wide panic | Shadow the suspect for 5 seconds and confirm erratic turning, tool use, or voice
+
+Beginner Mistakes vs. Winning Habits
+
+## Where to Go After Your First Match
+
+Once your group finishes two or three rounds, dive deeper into role mastery. Thieves should read our full Thief guide and painting forgery guide to shave minutes off every swap, while players who love hunting fakes can sharpen their reads with our Security Guard guide.
+
+If you are hosting a private lobby for 4 to 8 friends, customize the match timer, guard count, teammate outlines, and likeness accuracy using our multiplayer and custom rules guide. Playing on another device? Check our PS5, Mobile, and Mac platform status guide.
+
+## Frequently Asked Questions
+
+### How many players do you need to play Tontics: Gallery Heist?
+
+You can start an online lobby with as few as 2 players and up to 8 players total. Four to six players hits the best balance between multi-tool thief teamwork and tense guard patrols.
+
+### Can you play Tontics: Gallery Heist solo?
+
+Tontics: Gallery Heist is designed strictly as an online PvP and co-op party game through Steam. You need at least one other player in the lobby to split into Thief and Security roles.
+
+### What happens if you get caught by a security guard?
+
+A guard throws you over their shoulder and carries you to the dungeon cell. Teammates can tackle the guard with CHARGE to free you mid-carry, or you can complete the cell stacking mini-game to break out.
+
+### Can guards hear thieves talking in proximity chat?
+
+Yes. Proximity voice chat is audible to any player standing nearby, including the opposing team. Guards also have a private radio channel to coordinate across different gallery wings.

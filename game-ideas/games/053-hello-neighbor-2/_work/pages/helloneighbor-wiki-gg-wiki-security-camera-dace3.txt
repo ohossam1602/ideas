@@ -1,0 +1,350 @@
+ADDRESS: https://helloneighbor.wiki.gg/wiki/Security_Camera
+READ ON: 2026-12-25
+
+# Security Camera - Hello Neighbor Wiki
+
+From Hello Neighbor Wiki
+
+Jump to navigation Jump to search
+
+## Security Camera
+- HN3
+- RBO
+- HN2
+- HN2 Alphas
+- Current
+- Previous
+
+## Description
+
+### Object type
+
+Minor (HN, RBO)
+Important (HN2 and SN)
+
+### Is it possible to move?
+
+Yes
+
+### Function
+
+Detect Player (HN)
+To spy on the Residents (HN2)
+Detect Intruder (RBO)
+
+### Was first added
+
+Pre-Alpha
+
+### Has this object been removed?
+
+No
+
+## Usage
+
+### Is it able to break windows?
+
+Yes (HN, HN2)
+No (RBO)
+
+### Is it able to disarm beartraps?
+
+Yes (HN, HN2)
+No (RBO)
+
+### Is it possible to break this object?
+
+Yes
+
+### Is it attracted by a magnet?
+
+No
+
+## The icon in the inventory
+- Hello Neighbor 3
+- Hello Guest
+- Current
+- Previous
+
+The Security Camera is a useless object in Hello Neighbor, and an important object in Hello Neighbor 2 and the Secret Neighbor Lucy Event.
+
+## Contents
+- 1 Description
+- 1.1 Hello Neighbor
+- 1.2 Hello Guest
+- 1.3 Hello Neighbor 2 Alpha 1 & Alpha 1.5
+- 1.4 Hello Neighbor 2 Beta
+- 1.5 Hello Neighbor 2 Full Game
+- 1.6 Raven Brooks Online
+- 1.7 Hello Neighbor 3 Prototype 2
+- 2 History
+- 2.1 Pre-Alpha
+- 2.2 Alpha 1
+- 2.3 Alpha 2
+- 2.4 Alpha 3
+- 2.5 Alpha 4
+- 2.6 Beta 3
+- 2.7 Full Game
+- 2.8 Secret Neighbor
+- 2.9 Hello Guest
+- 2.10 Hello Neighbor 2
+- 3 Location
+- 3.1 Pre-Alpha
+- 3.2 Alpha 2
+- 3.3 Alpha 4
+- 3.4 Beta 1 - 2
+- 3.5 Beta 3
+- 3.6 Full Game
+- 3.7 Hello Guest
+- 3.8 Hello Neighbor 2
+- 3.8.1 Alpha 1
+- 3.8.2 Alpha 1.5
+- 3.8.3 Beta
+- 3.8.4 Full Game
+- 3.9 Hello Neighbor 3
+- 3.9.1 RBO Prototype
+- 3.9.2 Hello Neighbor 3 Prototype 2
+- 4 Trivia
+- 5 Bugs
+- 6 Gallery
+- 6.1 Hello Neighbor
+- 6.2 Secret Neighbor
+- 6.3 Hello Guest
+- 7 Sounds
+
+## Description
+
+### Hello Neighbor
+
+In Hello Neighbor, the security camera is an object utilized by Mr. Peterson to track Nicky Roth. Mr. Peterson will install security cameras in his house to assist him in locating Nicky.
+
+It detects Nicky Roth making sounds to which Mr. Peterson goes. Mr. Peterson can install security cameras where he noticed or last caught Nicky Roth. The security cameras do not work if you turn off the electricity to Mr. Peterson's House. You can also deactivate the security camera by throwing something in it (it does not work with non-portable cameras in Pre-Alpha). Mr. Peterson can repair broken security cameras. You can also take it as a normal object and thus render it harmless. If you throw something into the security camera, it will spark with blue flashes.
+
+For Nicky, security cameras are completely useless to him, except that they can be picked up and thrown at Mr. Peterson.
+
+In Pre-Alpha, Alpha 1 and Alpha 2, the security camera looks like a standard camera with a black body on the inside and white on the outside. In the lower left corner is a small red light which illuminates. Also there is an inscription on the side "Video Surveillance System". The lens has a cylindrical shape and it is black. The stand for the security camera itself is gray and has a hinge.
+
+In Alpha 3, the appearance of the security camera changed and became cartoonish and curved. Now the body is completely gray, and the lens is white. The red light is on top and has become larger. Now the stand is the same color as the camera itself and it looks as if the security camera is held on one metal rod. Now you can see that the camera is connected to the wire.
+
+### Hello Guest
+
+In Hello Guest, you can install your security cameras, which you can control by using the security camera device.
+
+### Hello Neighbor 2 Alpha 1 & Alpha 1.5
+
+The regular camera remains the same as in Hello Guest Alpha 1, but now the cameras have an eternal charge, and the green light is always on. The drone now has its own texture.
+
+Since version 1.0.2.0, the drone was removed from the game, and since there is no Mixer in this game anymore, it cannot be made. But since version 1.0.4.0, it has been returned to the same place.
+
+### Hello Neighbor 2 Beta
+
+There is now only one camera in the game, and it hangs on a tool rack . Also, for some reason, the light now glows yellow.
+
+### Hello Neighbor 2 Full Game
+
+The camera has changed again. It looks like the previous camera from Hello Neighbor, the camera body is white, the lens is black. There is a light on the camera, but it never lights up. There is an inscription "Sidplayon" on the side of the body. You can still watch through the camera using the monitor. The camera is in a wooden box, in a secret room on the second floor of the Neighbor's house. The drone is now only available with the purchase of the Hello-Copter add-on, and has changed its model. Now it has a claw on a rope, which can grab objects, and use something, but not objects. The drone is on the table in the surveillance room.
+
+As of Patch 4, there are outdoor security cameras all over Raven Brooks, as well as garden gnomes that you can also look through. To activate a street camera or gnome, you need to get close to them.
+
+Since Patch 7, the drone is in its box along with the display for it. The camera appears in its box after the first pickup.
+
+### Raven Brooks Online
+
+The cameras in the RBO Prototype shine a red light. If the Intruder runs into this red light, the Protector will see it and the Intruder will have to run away. The camera in turn will ring and a red light will light up on the side of it.
+
+### Hello Neighbor 3 Prototype 2
+
+Cameras in Hello Neighbor 3 Prototype 2, shine with a yellow light. If the player runs into this light, the camera will close the bars on the doors and windows (however, if you run through quickly, the bars will not close). The camera can be broken with some tool or by throwing an object at it several times until its durability runs out. You can also disable it by turning off the generator or security system, or blocking the lens with a Plunger.
+
+## History
+
+### Pre-Alpha
+
+Security cameras first appeared in Pre-Alpha. In Pre-Alpha, security cameras cannot be picked up. Due to the fact that there is no fuse box, the protagonist cannot turn security cameras off, but they can be broken by throwing an object into them. When triggered, security cameras make a 1kHz tone.
+
+### Alpha 1
+
+Security Cameras can now be picked up and neutralized by turning off the electricity. The protagonist can also neutralize security cameras by pressing a button in the CCTV room. When triggered, security cameras make a buzz instead of a 1kHz tone like in Pre-Alpha.
+
+### Alpha 2
+
+The stands of the security cameras are now mounted to the wall instead of the ceiling, and the Neighbor can "fix" broken security cameras.
+
+### Alpha 3
+
+The appearance of the security cameras changed. They look cartoonish.
+
+### Alpha 4
+
+Now the Neighbor can place cameras right in front of Nicky Roth, this action has an animation.
+
+### Beta 3
+
+The CCTV room through security cameras was returned with the same functions and changed. Now, to turn off the security cameras, you must disable the special switch.
+
+### Full Game
+
+Mr. Peterson puts security cameras in all acts, not counting the beginning of Act 1 and if friendly mode is enabled.
+
+### Secret Neighbor
+
+The security cameras in Secret Neighbor are very important for the last portion of the Lucy Ghost Event.
+
+### Hello Guest
+
+Now they have made two new cameras at once: a regular one (which can be placed on walls and viewed only within a certain radius) and a drone (a camera with a propeller on top, with which you can fly and view the surrounding area, but within a limited range of the remote control).
+
+### Hello Neighbor 2
+
+The security camera has not changed. You can install 4 cameras and monitor through the screen like Hello Guest
+
+## Location
+
+Starting with Pre-Alpha, the Neighbor can place security cameras throughout his house, even on the walls of the basement.
+
+### Pre-Alpha
+
+Three security cameras at the beginning of the game are located behind the wall of the garage, opposite the door to the closet room. One can be found on a chest of drawers near the command, opposite the kitchen. If you open the basement door with a hammer or crowbar and the copper key, and let the Neighbor catch you in his house many times, then sooner or later security cameras will appear.
+
+### Alpha 2
+
+You can create the summon command in three ways:
+- BP_Camera_C - Camera (with stand)
+- BP_HolderCamera_C - Camera (stand)
+- BP_VideoCamera_C - Camera (Normal)
+
+One of the security camera with a stand can be found on the roof in the Test House.
+
+### Alpha 4
+
+One security camera can be found in Fear Darkness on the floor (at the beginning and end of the level).
+
+### Beta 1 - 2
+
+Large security cameras can be found on the wall, near the window in Fear Supermarket.
+
+### Beta 3
+
+A bunch of security cameras can be found in the basement. It occurs in the same places as in Alpha 4, Beta 1-2.
+
+### Full Game
+
+In the basement there is initially a bunch of security cameras.
+
+### Hello Guest
+
+It can be bought in the supermarket and can be found in one of the abandoned shacks and in the attic of the guard building
+
+### Hello Neighbor 2
+
+#### Alpha 1
+
+It can be found in Quentin's van in the beginning of the game.
+
+#### Alpha 1.5
+
+Same as Alpha 1.
+
+#### Beta
+
+It can be found in the bedroom in the Raven Brooks Banner 4TV office.
+
+#### Full Game
+
+It can be found in a crate in a small room hidden behind a bookshelf in the 2nd floor of Mr. Peterson's house.
+
+### Hello Neighbor 3
+
+#### RBO Prototype
+
+Placed throughout the house and yard.
+
+#### Hello Neighbor 3 Prototype 2
+
+Placed in houses, park and gas station.
+
+## Trivia
+- A security camera with a stand (from Alpha 2; Test House and created by the Summon BP_Camera_C team) can be moved.
+- Interestingly, the old security camera icon was with a stand, although Nicky Roth takes the security camera without the stand itself.
+- Starting with Alpha 4, Mr. Peterson began to place security cameras more often, especially at the entrance to the house. This is affected by the size of Mr. Peterson's House and the number of floors and rooms available for Mr. Peterson.
+- Mr. Peterson is somehow able to tell when the cameras are activated without looking at the screen.
+- If Nicky Roth sits down (if the ability to hide while crouching is obtained), security cameras will detect Nicky Roth in anyway.
+- In Secret Neighbor there is an old security camera model, but it is not used in anyway.
+- Security cameras in Secret Neighbor Roblox still use the original art-style model from the first few Hello Neighbor Alphas.
+
+## Bugs
+- If the security cameras are broken, when there is no electricity at Mr. Peterson's House, some will still work after turning on the electricity.
+- In Alpha 2, Mr. Peterson has access to put security cameras anywhere. On the roof, in glass, behind the wall and even in the basement, on the chandelier.
+
+## Gallery
+
+### Hello Neighbor
+
+Security cameras in Pre-Alpha.
+
+Security camera installed on the wall (previous).
+
+Security camera installed on the wall (current).
+
+The current stand for the security camera.
+
+Broken security camera (previous).
+
+Broken security camera (current).
+
+Security camera taken (previous).
+
+Broken and taken security camera (previous).
+
+Broken and taken security camera (current).
+
+Nicky Roth holding a security camera (previous).
+
+Nicky Roth holding a security camera (current).
+
+A security camera in Fear Darkness (unlight pantry).
+
+A security camera in Fear Darkness (lighted pantry).
+
+A security camera in Fear Supermarket.
+
+Bug with placing security cameras in any places.
+
+### Secret Neighbor
+
+A security camera in Secret Neighbor.
+
+### Hello Guest
+
+A security camera in Hello Guest.
+
+## Sounds
+
+When the camera detects you in Pre-Alpha. When the camera detects you in Alpha 1.
+
+Unused camera sound, heard only once in the AI Rundown video, and in the 10 minutes of Pre Alpha gameplay video.
+
+Retrieved from "https://helloneighbor.wiki.gg/wiki/Security_Camera?oldid=51010"
+
+Categories:
+- Objects
+- Hello Neighbor
+- Pre-Alpha
+- Alpha 1
+- Alpha 2
+- Alpha 1.5
+- Alpha 3
+- Alpha 4
+- Beta 1
+- Beta 2
+- Beta 3
+- Act 1
+- Act 2
+- Act 3
+- Secret Neighbor
+- Fear Darkness
+- Hello Neighbor 2
+- Hello Guest Alpha 1
+- Hello Guest
+- Electronics
+- Important Objects

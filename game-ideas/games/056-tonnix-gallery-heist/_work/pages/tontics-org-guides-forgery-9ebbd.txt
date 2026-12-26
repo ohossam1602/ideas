@@ -1,0 +1,76 @@
+ADDRESS: https://tontics.org/guides/forgery/
+READ ON: 2026-12-25
+
+# Tontics: Gallery Heist Painting & Forgery Guide
+
+# Tontics: Gallery Heist painting and forgery guide
+
+Checked 2026-12-17 · sources at the bottom of the page
+
+You paint the fake by hand from your reference photo, and a Likeness % bar measures how close it is. The target line is not a fixed number: the host sets how closely a forgery must match in the lobby rules. Block in big colour areas first with a thick brush; detail barely moves the bar.
+
+Painting a copy of a girl in a red scarf; the Likeness bar at the top reads 43%. Screenshot from the Steam store page.
+
+## The painting screen, piece by piece
+
+What you see while painting. Brush names and buttons from the fan wiki and the Steam screenshots.
+| Element | What it does | Status
+| Reference photo | Your camera shot of the target; "Change" cycles if you photographed several | 2 sources
+| Colour palette | Blobs of paint to pick from, left of the canvas | 2 sources
+| Brushes | THIN, NORMAL, THICK and ERASER | 2 sources
+| Undo / Redo / CLEAR ALL | Step back or wipe the canvas | 1 source
+| LIKENESS % bar | How close your copy is; a divider marks the lobby's pass line | 2 sources
+| Cancel / Finish | Leave or lock in the painting | 2 sources
+
+Painting a hooded figure; Likeness reads 61% and the Finish button is green. Screenshot from the Steam store page.
+
+## A brush routine that raises Likeness fast
+
+This order is the fan wiki's advice. It matches what the Steam screenshots show: the 61% copy is mostly flat colour areas, while the 43% scribble has detailed lines over the wrong base colours.
+- THICK first: fill the background and the biggest colour masses. They cover the most pixels, so they move the bar the most.
+- Silhouette next: block the main figure's shape and darkest areas, still with THICK.
+- NORMAL for hair, clothes and faces: mid-sized shapes that add a few percent each.
+- THIN only to cross the line: tiny strokes barely register, so stop once you pass the divider.
+
+## Cut, tape, done
+
+Painting is step two of five. With the fake ready, bring the Utility Knife and Tape to the target. The wiki describes tracing the red outline inside the frame until it turns green; the Steam screenshot below shows the knife mid-cut with a green outline. Then tape your fake in — a "Forgery hung" pop-up confirms it, and the "The Great Swap" achievement unlocks the first time.
+
+The yellow utility knife traces a green outline around a portrait inside its frame. Screenshot from the Steam store page.
+
+## Can guards tell it is fake?
+
+Passing the Likeness line only lets you hang the painting. According to the wiki, a guard who walks right up to it can still see rough, hand-painted brushwork. A higher Likeness buys you time; it does not make the fake invisible. If you are on Security, walking the walls is worth it.
+
+## Questions people ask
+
+What Likeness % do you need in Tontics?
+
+It depends on the lobby: the host sets how closely the forgery must match. Watch for the divider on the Likeness bar.
+
+Why is my Likeness stuck?
+
+Fine detail covers few pixels. Go back to THICK and fix the large colour areas and background first.
+
+How many paintings are there?
+
+160 paintings and photographs, according to the developer's reply on Steam. No list of titles has been published.
+
+What achievements are tied to forgery?
+
+Fake Art (first forgery), The Great Swap (tape a fake into a frame you cut), Art Lover (first cut) and Master Forger (forgeries of 10 different paintings).
+
+## Sources
+
+The four Steam screenshots of the painting screen show Likeness readings of 35%, 43%, 43% and 61% on different portraits, and I use them to show what the bar looks like — not as a target. I refuse to quote a universal "you need 50%" because the Steam page says the host chooses the required similarity, and nobody has published a default.
+
+Limitation: brush-by-brush technique here is the fan wiki's advice (1 source), not a rule from the developer.
+- Steam store page, Tontics: Gallery Heist — host-set similarity rule, painting by hand, screenshots (checked 2026-12-18)
+- Steam achievement stats (historical table captured 17 Dec 2026) — Fake Art, The Great Swap, Art Lover, Master Forger (checked 2026-12-18)
+- Developer reply: "No AI is used while you play" — 160 paintings and photographs (checked 2026-12-18)
+- YouTube Short: How to steal a painting in 5 steps — paint step in the five-step Short (checked 2026-12-18)
+- tonticsgalleryheist.wiki (independent fan wiki) — brush names, routine, knife outline, brushwork tell (wiki only) (checked 2026-12-18)
+
+## Keep reading
+
+Tools & items Camera, Paint Supplies, Knife, Tape, Canvas Roll. Thief guide Where to hide while you paint. Jailbreak If you get caught with the brush in hand.

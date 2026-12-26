@@ -1,0 +1,28 @@
+<<<| One single saving point | 09-2 | three, plus "set this room back" |
+===
+| One single saving point | 09-2 | three, plus a *Set this room back* button |
+>>>
+<<<- "Set this room back" stands in the pause menu.
+===
+- *Set this room back* stands in the pause menu.
+>>>
+<<<the screen offers one line: "a little easier here?" with yes or no.
+===
+the screen offers one line, *A little easier here?*, with yes or no.
+>>>
+<<<for example: "Here everybody keeps things for later and nobody lives now."
+===
+for example: *Here everybody keeps things for later and nobody lives now.*
+>>>
+<<<Answers 09, press, "no real play for two", keeps 08-16.
+===
+Answers 09, press (no real play for two), keeps 08-16.
+>>>
+<<<- On the shop page: "Best with a gamepad, also fine with keys" and only if it is true.
+===
+- On the shop page the line *Best with a gamepad, also fine with keys*, and only if it is true.
+>>>
+<<<and fewer than two say "it did not do what I wanted".
+===
+and fewer than two say that the game did not do what they wanted.
+>>>

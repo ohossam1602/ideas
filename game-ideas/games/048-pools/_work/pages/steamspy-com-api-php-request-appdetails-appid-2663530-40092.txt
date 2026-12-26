@@ -1,0 +1,46 @@
+ADDRESS: https://steamspy.com/api.php?request=appdetails&appid=2663530
+READ ON: 2026-12-25
+
+{
+ "appid": 2663530,
+ "name": "POOLS",
+ "developer": "Tensori",
+ "publisher": "Tensori, UNIKAT Label",
+ "score_rank": "",
+ "positive": 0,
+ "negative": 0,
+ "userscore": 0,
+ "owners": "100,000 .. 200,000",
+ "average_forever": 76,
+ "average_2weeks": 1,
+ "median_forever": 84,
+ "median_2weeks": 1,
+ "price": "979",
+ "initialprice": "979",
+ "discount": "0",
+ "ccu": 15,
+ "languages": "English, French, Italian, German, Spanish - Spain, Arabic, Bulgarian, Czech, Danish, Dutch, Finnish, Greek, Hungarian, Indonesian, Japanese, Korean, Norwegian, Polish, Portuguese - Brazil, Portuguese - Portugal, Romanian, Russian, Simplified Chinese, Spanish - Latin America, Swedish, Thai, Traditional Chinese, Turkish, Ukrainian, Vietnamese",
+ "genre": "Adventure",
+ "tags": {
+  "Psychological Horror": 251,
+  "Walking Simulator": 244,
+  "Atmospheric": 223,
+  "Realistic": 207,
+  "Exploration": 197,
+  "First-Person": 190,
+  "Singleplayer": 181,
+  "Immersive": 177,
+  "Surreal": 171,
+  "Relaxing": 152,
+  "Adventure": 127,
+  "Nonlinear": 125,
+  "Minimalist": 108,
+  "3D": 104,
+  "Indie": 86,
+  "Underwater": 71,
+  "Dark": 68,
+  "Escape Room": 67,
+  "Multiplayer": 65,
+  "Mystery": 58
+ }
+}

@@ -1,0 +1,150 @@
+ADDRESS: https://store.steampowered.com/eula/5644030_eula_0
+READ ON: 2026-12-25
+
+# Tontics: Gallery Heist EULA
+
+| Language: |
+
+TONTICS: GALLERY HEIST
+END USER LICENSE AGREEMENT
+
+Last updated: 22 December 2026
+
+This End User License Agreement ("Agreement") is between you and Petrikor Film Medya Yapımcılık Sanayi ve Ticaret Limited Şirketi ("Petrikor Studios", "we", "us"), the developer and publisher of Tontics: Gallery Heist (the "Game").
+
+By installing or playing the Game, you agree to this Agreement. If you do not agree, do not install or play the Game.
+
+The Game includes online voice chat with other players and is intended for players aged 13 and over. If you are under the age of majority where you live, a parent or legal guardian must read and accept this Agreement on your behalf, and should supervise your online play.
+
+This Agreement applies in addition to the Steam Subscriber Agreement, which governs your Steam account and your purchase. Nothing in this Agreement limits the rights you have under the mandatory consumer protection laws of the country where you live.
+
+HEALTH WARNING: PHOTOSENSITIVE SEIZURES
+
+A very small percentage of people may experience a seizure when exposed to certain visual images, including flashing lights or patterns that may appear in video games. Even people who have no history of seizures or epilepsy may have an undiagnosed condition that can cause these "photosensitive epileptic seizures" while playing video games.
+
+The Game contains flashing lights, bright and changing colors and moving patterns, for example the red alarm lights during a chaos event and the dance floor.
+
+If you, or anyone in your family, has ever had seizures or epilepsy, consult a doctor before playing. Stop playing immediately and consult a doctor if you experience any of these symptoms: dizziness, altered vision, eye or face twitching, jerking or shaking of arms or legs, disorientation, confusion, momentary loss of awareness, or loss of consciousness. Parents should watch their children while they play and ask them about these symptoms.
+
+To reduce the risk: play in a well-lit room, sit as far from the screen as is comfortable, do not play when you are tired or have not slept enough, and take a 10 to 15 minute break every hour.
+
+The Game shows this warning every time it starts.
+
+1. LICENSE
+
+1.1 We grant you a personal, non-exclusive, non-transferable and revocable license to install and play the Game for your own non-commercial entertainment, under this Agreement and the Steam Subscriber Agreement.
+
+1.2 The Game is licensed to you, not sold. All rights not expressly granted to you remain with us and our licensors.
+
+2. ONLINE PLAY
+
+2.1 The Game is an online multiplayer game for up to 8 players. You need a Steam account and an internet connection to play. Players join a room with a room code or a Steam invitation.
+
+2.2 We do not operate game servers. Each room is hosted on one player's computer (the "host"), and the other players connect to it through Steam's network. We cannot guarantee that a room, a connection or a round will always be available or work without interruption.
+
+2.3 The host can remove players from the room.
+
+3. VOICE CHAT
+
+3.1 The Game includes voice chat. When you enter a room, your microphone is on. Your voice is sent through Steam's network to other players in the same room, according to the in-game rules (for example team, distance and radio).
+
+3.2 You can turn your microphone on and off at any time (V key by default). You can lower or completely mute any other player's voice in the settings.
+
+3.3 We do not record, store or receive your voice. Voice is transmitted through Steam's network, and Valve's Privacy Policy applies to that transmission. Other players may be able to record what they hear with their own software; we cannot prevent this. Do not share personal information in voice chat.
+
+4. PLAYER CONDUCT
+
+You agree not to:
+
+(a) harass, threaten, insult or discriminate against other players, or use hate speech;
+(b) share anyone's personal information without their permission;
+(c) share sexual, violent, hateful or otherwise illegal content through voice chat, your name or your drawings;
+(d) use cheats, bots, hacks or modified game files, or exploit bugs to gain an unfair advantage or to disrupt other players' games;
+(e) attack, overload or interfere with other players' connections or computers;
+(f) impersonate other people, including us.
+
+You can report a player's behavior to Valve from that player's Steam profile.
+
+5. DRAWINGS AND OTHER PLAYER CONTENT
+
+5.1 The Game lets you paint pictures (for example, the fake painting in a heist). These pictures are shown to the other players in the same round.
+
+5.2 You are responsible for what you draw and what you say. Do not create content that is illegal, sexual or hateful, or that infringes anyone else's rights.
+
+5.3 Your drawings are used only during the round. We do not collect or keep them.
+
+5.4 You keep any rights you have in your drawings. You allow the Game to show them to the other players in your round.
+
+6. VIDEOS, STREAMS AND SCREENSHOTS
+
+6.1 You may stream the Game, record videos, take screenshots and share them, including on channels that earn money (for example through ads, subscriptions or donations).
+
+6.2 Do not present your content as official Petrikor Studios content.
+
+6.3 If other players appear in your content (their voices, names or drawings), you are responsible for respecting their rights.
+
+6.4 Some of the music and sound effects in the Game are licensed from third parties. If a video platform flags your content because of the Game's audio, let us know through the Discussions section of the Game's Steam page.
+
+7. OWNERSHIP
+
+7.1 The Game, including its code, characters, artwork, music, sounds and text, belongs to Petrikor Studios or its licensors and is protected by copyright and other laws.
+
+7.2 Except as permitted by law, you may not copy, sell, rent, sublicense, reverse engineer, decompile or modify the Game. You may not extract the Game's music, sound effects, artwork or other content from the Game's files, or use them separately from the Game or in other products.
+
+7.3 The Game contains third-party software. Its licenses are listed in the file THIRD_PARTY_LICENSES.txt in the Game's installation folder, and they apply to those components.
+
+8. UPDATES
+
+We may update, change or remove parts of the Game, for example to fix bugs or to change the gameplay. Updates are delivered through Steam.
+
+9. PRIVACY
+
+9.1 We do not operate our own servers and we do not collect personal data about you.
+
+9.2 Your Steam name is visible to the other players in your room. Steam also shares your Steam ID with the players you play with.
+
+9.3 The Game writes a connection log (net_log.txt) on your own computer to help diagnose connection problems. It contains the Steam names and Steam IDs of the players you played with. It is not sent to us. If you choose to send it to us when reporting a problem, we use it only to solve that problem.
+
+9.4 Steam's own data processing is covered by Valve's Privacy Policy.
+
+9.5 The Game keeps a separate profile file on your computer for each Steam account. The file name includes the Steam App ID of the Game and your Steam ID. The Game does not automatically send this file to us.
+
+9.6 To help you find recent players, the Game keeps a list in your profile file. It contains the Steam names and Steam IDs of up to 20 different players you most recently started rounds with. The list is updated at the start of each round. When the list is full, new entries replace the oldest ones.
+
+9.7 When you join a lobby hosted by another player, the Game saves the lobby name, lobby ID and the Steam ID of the lobby owner in your profile file so you can rejoin. Only the most recent such lobby is kept.
+
+9.8 To preserve your progress, the Game saves your total experience points (XP) in your profile file. Your XP determines your level and badge. The Game shares your level with other players in the lobby through Steam.
+
+10. TERMINATION
+
+Your license ends automatically if you seriously break this Agreement. You can end it at any time by uninstalling the Game. Sections 7, 11 and 12 continue to apply after the license ends.
+
+11. DISCLAIMER AND LIMITATION OF LIABILITY
+
+11.1 The Game is provided "as is" and "as available". To the extent permitted by law, we give no warranty that the Game will be free of errors or will work without interruption.
+
+11.2 We are not responsible for the behavior of other players, the content they share, or interruptions of Steam's services.
+
+11.3 To the extent permitted by law, we are not liable for indirect or consequential damages, and our total liability to you is limited to the amount you paid for the Game.
+
+11.4 Nothing in this Agreement excludes or limits liability that cannot be excluded or limited by law, including liability for intent or gross negligence, or your statutory rights as a consumer.
+
+12. GOVERNING LAW
+
+This Agreement is governed by the laws of the Republic of Türkiye. If you are a consumer, you also keep the protection of the mandatory laws of the country where you live, and you may bring a claim before the courts or consumer authorities there.
+
+13. CHANGES TO THIS AGREEMENT
+
+We may update this Agreement, for example when the Game gets new features. The new version will be published on Steam, and important changes will be announced on the Game's Steam page. If you do not agree to the new version, stop playing the Game.
+
+14. GENERAL
+
+If any part of this Agreement is found invalid, the rest remains in effect. This Agreement and the Steam Subscriber Agreement are the entire agreement between you and us about the Game.
+
+15. THE GAME IS FICTION
+
+Tontics: Gallery Heist is a comedy and a work of fiction. It shows cartoon characters stealing paintings, hiding in a crowd and being caught by security guards. It does not encourage or approve of theft or any other illegal act in real life.
+
+16. CONTACT
+
+Questions and problem reports: the Discussions section of the Tontics: Gallery Heist page on Steam.

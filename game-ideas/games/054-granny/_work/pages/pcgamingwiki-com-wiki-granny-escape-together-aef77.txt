@@ -1,0 +1,199 @@
+ADDRESS: https://www.pcgamingwiki.com/wiki/Granny:_Escape_Together
+READ ON: 2026-12-25
+
+# Granny: Escape Together
+
+- Page
+- Discussion
+- Read
+- View source
+- View history
+
+# Granny: Escape Together
+
+From PCGamingWiki, the wiki about fixing PC games
+
+This page is a stub: it lacks content and/or basic article components. You can help to expand this page by adding an image or additional information.
+
+Granny: Escape Together
+
+| Developers
+| | CreepyToad
+| Engines
+| | Unreal Engine 5
+| Release dates
+| Windows | December 6, 2024
+| Taxonomy
+| Monetization | One-time game purchase
+| Microtransactions | None
+| Modes | Multiplayer
+| Pacing | Real-time
+| Perspectives | First-person
+| Controls | Direct control
+| Genres | Survival horror
+| Art styles | Realistic
+| Themes | Horror
+| Series | Granny
+
+| Granny
+| Granny | 2018
+| Granny: Chapter Two | 2019
+| Granny 3 | 2021
+| Granny Remake | 2023
+| Granny: Escape Together | 2024
+| ## Contents; 1 Availability; 2 Monetization; 2.1 Microtransactions; 3 Game data; 3.1 Configuration file(s) location; 3.2 Save game data location; 3.3 Save game cloud syncing; 4 Video; 5 Input; 6 Audio; 6.1 Localizations; 7 Network; 7.1 Multiplayer types; 8 Other information; 8.1 API; 8.2 Middleware; 9 System requirements; 10 Notes; 11 References
+
+Granny: Escape Together is a multiplayer first-person survival horror game in the Granny series.
+
+## Availability
+| Source | DRM | Notes | Keys | OS
+| Steam | | | |
+
+## Monetization
+| Type | Notes
+| One-time game purchase | The game requires an upfront purchase to access.
+
+### Microtransactions
+| Type | Notes
+| No microtransactions | None
+
+## Game data
+
+### Configuration file(s) location
+| System | Location
+| Windows |
+| Steam Play (Linux) | <SteamLibrary-folder>/steamapps/compatdata/3070520/pfx/[Note 1]
+
+### Save game data location
+| System | Location
+| Windows |
+| Steam Play (Linux) | <SteamLibrary-folder>/steamapps/compatdata/3070520/pfx/[Note 1]
+
+### Save game cloud syncing
+| System | Native | Notes
+| Steam Cloud | |
+
+## Video
+| Graphics feature | State | Notes
+| Widescreen resolution | |
+| Multi-monitor | |
+| Ultra-widescreen | |
+| 4K Ultra HD | |
+| Field of view (FOV) | |
+| Windowed | |
+| Borderless fullscreen windowed | |
+| Anisotropic filtering (AF) | |
+| Anti-aliasing (AA) | |
+| Vertical sync (Vsync) | |
+| 60 FPS and 120+ FPS | |
+| High dynamic range display (HDR) | |
+| Color blind mode | | See the glossary page for potential alternatives.
+
+The game engine may allow for manual configuration of the game via its variables. See the Unreal Engine 5 page for more details.
+
+## Input
+| Keyboard and mouse | State | Notes
+| Remapping | |
+| Mouse sensitivity | |
+| Mouse acceleration | |
+| Mouse input in menus | |
+| Keyboard and mouse prompts | |
+| Mouse Y-axis inversion | |
+| Controller | |
+| Controller support | |
+| Full controller support | |
+| Controller remapping | |
+| Controller sensitivity | |
+| Controller Y-axis inversion | |
+| Controller types | |
+| XInput-compatible controllers | |
+| Xbox button prompts | |
+| Impulse Trigger support | |
+| DirectInput-compatible controllers | |
+| Directinput button prompts | |
+| PlayStation controllers | |
+| PlayStation button prompts | |
+| Motion sensors support | |
+| Light bar support | |
+| Adaptive trigger support | |
+| DualSense haptic feedback support | |
+| Connection modes |
+| Nintendo controllers | |
+| Nintendo button prompts | |
+| Face button layout support | |
+| Motion sensors support | |
+| Connection modes |
+| Other controller(s) | |
+| Peripheral devices support | |
+| Additional button prompts | |
+| Additional information | |
+| Controller hotplugging | |
+| Input prompt override | |
+| Haptic feedback | |
+| Simultaneous controller+KB/M | |
+
+## Audio
+| Audio feature | State | Notes
+| Separate volume controls | |
+| Surround sound | |
+| Subtitles | |
+| Closed captions | |
+| Mute on focus lost | |
+| Royalty free audio | |
+
+### Localizations
+| Language | UI | Audio | Sub | Notes
+| English | | | |
+
+## Network
+
+### Multiplayer types
+| Type | Native | Notes
+| Local play | |
+| LAN play | |
+| Online play | | Co-op
+
+## Other information
+
+### API
+| Executable | 32-bit | 64-bit | Notes
+| Windows | | |
+
+### Middleware
+
+No middleware information; you can edit this page to add it.
+
+## System requirements
+| Windows
+| | Minimum | Recommended
+| Operating system (OS) | 10, 11 |
+| Processor (CPU) | Intel Core i3 | Intel Core i7-8700 AMD Ryzen 5 3600
+| System memory (RAM) | 8 GB |
+| Storage drive (HDD/SSD) | 5 GB |
+| Video card (GPU) | Nvidia GeForce GTX 960 AMD Radeon RX 470 4 GB of VRAM DirectX 11 compatible | Nvidia GeForce GTX 1070 AMD Radeon RX 5700 DirectX 12 compatible
+
+A 64-bit operating system is required.
+
+## Notes
+- ↑ 1.0 1.1 Notes regarding Steam Play (Linux) data:
+- File/folder structure within this directory reflects the path(s) listed for Windows and/or Steam game data.
+- Use Wine's registry editor to access any Windows registry paths.
+- The app ID (3070520) may differ in some cases.
+- Treat backslashes as forward slashes.
+- See the glossary page for details on Windows data paths.
+
+## References
+
+Categories:
+- Stubs
+- Windows
+- One-time game purchase
+- No microtransactions
+- Multiplayer
+- Real-time
+- First-person
+- Direct control
+- Survival horror
+- Realistic
+- Horror
+- Games

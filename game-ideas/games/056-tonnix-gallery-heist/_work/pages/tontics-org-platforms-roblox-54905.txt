@@ -1,0 +1,66 @@
+ADDRESS: https://tontics.org/platforms/roblox/
+READ ON: 2026-12-25
+
+# Tontics: Gallery Heist Roblox — Is It on Roblox?
+
+# Is Tontics: Gallery Heist on Roblox?
+
+Checked 2026-12-17 · sources at the bottom of the page
+
+No. Tontics: Gallery Heist is a paid Windows game on Steam ($6.99), not a Roblox experience, and it costs no Robux. The Roblox "art gallery heist" that shows up in searches is the Art Gallery map from the Roblox game *Notoriety*, made by a different team.
+
+A blueprint pop-up reads "Painting 3 — Forgery hung" while visitors walk past a wall of portraits. Screenshot from the Steam store page.
+
+## Tontics vs Roblox Notoriety Art Gallery
+
+Two different games. Tontics facts checked on Steam; Notoriety facts from the Notoriety fan wiki (1 source).
+| | Tontics: Gallery Heist | Notoriety — Art Gallery map
+| What it is | A standalone party game | One heist map inside the Roblox game Notoriety
+| Platform | Windows PC via Steam | Roblox
+| Made by | Petrikor Studios | The Notoriety team (unrelated)
+| Cost | $6.99, $5.24 on launch sale | Roblox pricing; contract costs of $60,400–$183,200 in-game cash listed (per that wiki)
+| Players | 2–8 online, random Thief or Security role | A heist crew against 11 BrickTech guards (per that wiki)
+| How you steal | Photograph, paint a forgery, cut, tape, carry the roll to the van | 8 paintings bagged as loot (per that wiki)
+| Guards | Other players, 3 arrests per round | AI guards plus a camera operator (per that wiki)
+
+## Why Google mixes them up
+
+Search for "tontics gallery heist roblox" or "tonic roblox" and you get Roblox pages, because Google reads the query as "art gallery heist" plus "Roblox" and Notoriety is the best-known Roblox game with an art gallery heist. Roblox players then click through expecting a free Tontics experience that was never made.
+
+The resemblance is only the theme. In Tontics the heart of the game is hiding in a crowd of 100 AI visitors and convincing real human guards you are one of them, then painting a copy convincing enough to hang. Notoriety's map, going by its wiki, is a crew heist against computer-controlled guards, with paintings bagged as loot rather than forged.
+
+Painting minigame with a family portrait as reference; Likeness reads 35%. Screenshot from the Steam store page.
+
+## If you only play on Roblox
+- There is no way to play Tontics inside Roblox, and no account link between the two.
+- The closest legit route is a Windows PC — see price and download and system requirements.
+- For other crowd-hiding heist games, see Games like Tontics.
+
+## Questions people ask
+
+Is Tontics: Gallery Heist a Roblox game?
+
+No. It is a Steam game for Windows PC by Petrikor Studios.
+
+What is the Roblox art gallery heist game?
+
+Usually the Art Gallery map in Notoriety, a separate Roblox heist game. It is unrelated to Tontics.
+
+Can I play Tontics free on Roblox?
+
+No. Tontics costs $6.99 on Steam ($5.24 during the launch sale) and has no Roblox version.
+
+## Sources
+
+I kept the Notoriety facts in their own column so none of them leak into the Tontics description: the Notoriety numbers come from that game's fan wiki, which is a single source, and I label them that way. The one claim I am confident about is the headline: Steam distributes Tontics, and no Roblox listing exists for it.
+
+Limitation: Notoriety details are from one fan wiki page and may have changed since it was written.
+- Steam store page, Tontics: Gallery Heist — Tontics price and developer (checked 2026-12-18)
+- Steam store data for app 5644030 (US region) — Windows-only platform list (checked 2026-12-18)
+- YouTube Short: How to steal a painting in 5 steps — the five thief steps (checked 2026-12-18)
+- tonticsgalleryheist.wiki (independent fan wiki) — second source that no Roblox version exists (checked 2026-12-18)
+- Notoriety Wiki: Art Gallery map — Notoriety Art Gallery map details (checked 2026-12-17)
+
+## Keep reading
+
+All platforms Every platform status in one table. Games like Tontics Perfect Heist 2, Haunted Heist and the name mix-ups. How Tontics plays The five-step heist in detail.

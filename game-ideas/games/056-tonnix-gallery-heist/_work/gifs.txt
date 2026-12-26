@@ -1,0 +1,3 @@
+cut=https://clan.fastly.steamstatic.com/images/46784772/480f85f91337b3a1d83ff4f47ea1c1c0c30c6a49.gif
+tut=https://clan.fastly.steamstatic.com/images/46784772/5cb4ced7d8fae82bd391fd16ebb642e04a67eda0.gif
+arr=https://clan.fastly.steamstatic.com/images/46784772/da0b5288da7f7497912e58bc480a6b68b9a70a7e.gif

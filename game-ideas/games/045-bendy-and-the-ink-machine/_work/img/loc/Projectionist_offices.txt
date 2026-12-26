@@ -1,0 +1,8 @@
+     ?  og:image  ->  https://bendy.wiki.gg/images/thumb/ProjectionistOffices.jpg/1200px-ProjectionistOffices.jpg?8143a5
+     ?  -  ->  https://commons.wiki.gg/images/Network_indiedeals_logo.png?f0e20f
+     ?  linked picture  ->  https://bendy.wiki.gg/wiki/File:ProjectionistOffices.jpg
+   270  ProjectionistOffices.jpg  ->  https://bendy.wiki.gg/images/thumb/ProjectionistOffices.jpg/300px-ProjectionistOffices.jpg?8143a5
+     2  ProjectionistOffices.jpg  ->  https://bendy.wiki.gg/images/thumb/ProjectionistOffices.jpg/600px-ProjectionistOffices.jpg?8143a5
+    55  NoticeTemplate-icon.png  ->  https://bendy.wiki.gg/images/thumb/NoticeTemplate-icon.png/55px-NoticeTemplate-icon.png?b41f17
+     2  NoticeTemplate-icon.png  ->  https://bendy.wiki.gg/images/thumb/NoticeTemplate-icon.png/110px-NoticeTemplate-icon.png?b41f17
+[7 pictures; fetch good ones with: gm add NNN https://bendy.wiki.gg/wiki/Projectionist_offices ADDRESS ...]

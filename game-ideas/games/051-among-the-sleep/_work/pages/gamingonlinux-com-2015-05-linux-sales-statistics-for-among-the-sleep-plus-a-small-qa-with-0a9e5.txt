@@ -1,0 +1,135 @@
+ADDRESS: https://gamingonlinux.com/2015/05/linux-sales-statistics-for-among-the-sleep-plus-a-small-qa-with-the-developer
+READ ON: 2026-12-25
+
+# Linux Sales Statistics For 'Among The Sleep', Plus A Small Q&A With The Developer | GamingOnLinux
+
+# Linux Sales Statistics For 'Among The Sleep', Plus A Small Q&A With The Developer
+
+5 May 2015 at 6:00 pm UTC
+By Liam Squires-Hand
+5 comments
+
+I do a fair few articles covering Linux sales statistics with lots of different developers, and today is the day for Among the Sleep from Krillbite.
+
+The game was a bit broken at release which was sad, but it looks like it’s fixed up now. If you have no idea what Among the Sleep is, check out the trailer for a refresher:
+
+Load this video from YouTube?
+YouTube will connect and may use cookies when you accept.
+
+Watch on YouTube (new tab)Cookie preferences
+
+The developers were kind enough to share the below since the game launched on Steam.
+
+Sales numbers
+1.16 % av of the sale of Among the Sleep is on Linux, 7.48 % is on Mac, and the rest is Windows.
+
+Linux sales by the biggest geographical areas looks like this;
+34,12% North America
+34,81% Western Europe
+18,39% Russian territories
+4,33% in Oceania
+And 0,69% in Asia
+
+That looks pretty well in-line with what other developers have been getting, so it’s not unexpected.
+
+The developers also had time for a small Q&A session, so without further rambling:
+
+Q: First of all, can you introduce yourself!
+A: Krillbite is a small indie game company in Norway. We have released two games, first The Plan, which is free, and second is Among the Sleep which is out on Steam, GOG and Humble. And soon Playstation 4! We're 9 people working together and the company started right after university college. Krillbite had a successful Kickstarter with Among the Sleep, and thanks to all the support we have gotten we're still here two years later. We want to continue creating unique gaming experiences, telling stories from new perspectives. We're now working on the console version of Among the Sleep and have just started our next video game project! We have also just hired a community and marketing manager (whom you are talking to) and we're looking for a programmer.
+
+Q: Can you tell us how easy or difficult you found supporting Linux?
+A: Supporting Linux was relatively straightforward, since most of the porting work had been done by the game engine, Unity3D.
+However, we did have to make some changes, mostly related to file paths for configuration and save files, and quite a bit of fixing shaders, many of which didn't work quite right on Linux because of DirectX and OpenGL differences which we had not tested for before we wanted a Linux version.
+
+Q: One thing we did notice with Among the Sleep is that the OpenGL (Mac and Linux) versions were broken for quite some time due to graphical bugs, so what went wrong? Looking at the timeline, it took just over two months after release for the Linux version to be playable due to the issues.
+A: This was problematic because we hadn't tested very much on Linux and Mac. We didn't have anyone on the team who used Linux, so testing opportunities was hard to come by. Eventually we had a few people install Linux on their computers at the office, but most of them had similar hardware setups, so the effectiveness of the testing was somewhat limited because of this (it is a very good idea to test on a wide range of software and hardware configurations).
+
+Q: Do you plan to support Linux with future titles?
+A: We're not 100% sure about this. If we have the means to get someone to do the job done properly, then yes, absolutely! Although we are not that experienced with Linux, we're big supporters of open source, and exploring technological possibilities.
+
+Q: If you were to do it again, what do you plan to do differently?
+A: Test on more platforms earlier. Finding and eliminating these critical issues is something that should have been done long before release.
+
+Q: For other developers thinking of supporting Linux, any words of advice for them?
+A: Use a game engine with mature Linux support. Unity3D and Unreal are both good for this now as far as I know.
+Other than that, remember to test early and test often on as many different hardware configurations as possible.
+
+I would like to thank Krillbite for speaking to me, and for the breakdown per country which was great to look over. Fun fact: I actually emailed them in July of last year, but they only just picked up my email, hah.
+
+If you’re a developer and wish to be featured, just send us an email.
+
+Check out Among the Sleep on Steam. Article taken from GamingOnLinux.com.
+
+Tags: Editorial, Interview
+
+0 Reactions
+
+Share
+
+About the author - Liam Squires-Hand
+
+I am the owner of GamingOnLinux. After discovering Linux back in the days of Mandrake in 2003, I constantly checked on the progress of Linux until Ubuntu appeared on the scene and it helped me to really love it. You can reach me easily by emailing GamingOnLinux directly.
+
+You can follow me personally on my Bluesky [External Link].
+See more from me
+
+Some you may have missed, popular articles from the last month:
+
+Here's the Top 50 most played Steam Deck games for November 2026
+
+W4 Games donated console porting tech to the Godot Engine foundation (so it's now free)
+
+s&box from Facepunch Studios goes free to play on December 15
+
+Heroic Games Launcher 3.0 Beta 3 adds Humble Bundle support, plus improvements for itch.io and Epic Games
+
+The comments on this article are closed.
+
+All posts need to follow our rules. Please hit the Report Flag icon on any post that breaks the rules or contains illegal / harmful content. Readers can also email us for any issues or concerns.
+
+5 comments
+
+Eike S+ 5 May 2015
+- Link
+- Supporter Plus
+
+These guys have been kind to me (even before having their community manager ;o) ).
+Bought their game, but still have to play it.
+
+About testing, they could for sure get some testing done by volunteers. Verde Station did that, and it worked well.
+
+1 Reaction 👍 (1) See more...
+
+Linas 5 May 2015
+- Link
+- View PC info
+
+Excuse me for going off topic, but what the heck are "Russian territories"? There is Russian Federation a.k.a. Russia, and everything else is not Russia.
+
+2 Reactions 👍 (2) See more...
+
+adolson 5 May 2015
+- Link
+
+Fave Game
+NieR Replicant ver.1.22474487139...
+
+I kinda regret buying it, since I bought it with the expectation that it had the advertised Full Controller Support. To this day, the X axis is inverted and there is no option to flip, such as there is for Y axis. It is extremely difficult to get used to this, so I just don't bother.
+
+0 Reactions
+
+aL 5 May 2015
+- Link
+
+So... was it worth it money-wise? Did they lose money?
+
+0 Reactions
+
+wintermute S 6 May 2015
+- Link
+- Supporter
+- View PC info
+
+Are these figures purely for sales post-launch? I would never have backed the Kickstarter if it hadn't offered Linux support.
+
+0 Reactions

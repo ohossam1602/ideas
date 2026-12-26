@@ -1,0 +1,42 @@
+ADDRESS: https://tontics.org/about/
+READ ON: 2026-12-25
+
+# About Tontics.org — A Fan-Made Tontics Guide
+
+# About Tontics.org
+
+Checked 2026-12-17 · sources at the bottom of the page
+
+Tontics.org is a fan-made guide to Tontics: Gallery Heist. It is not run by Petrikor Studios or Valve, and it is not tontics.com. You can reach the editor at [email protected].
+
+The green main hall of the gallery in Tontics: Gallery Heist. Screenshot from the Steam store page.
+
+## What this site covers
+- Price, sale dates and where to buy: download.
+- Platform questions: platforms.
+- Guides for both sides of the heist: guides.
+- Reference tables: tools & items and achievements.
+- Dated reception and update tracking: review, updates.
+
+## About the game
+
+Tontics: Gallery Heist is developed and published by Petrikor Studios (legal name Petrikor Film Medya Yapımcılık Sanayi ve Ticaret Limited Şirketi), built with the Godot Engine, and released on Steam for Windows PC on 16 Dec 2026. Its store page discloses AI assistance for gallery paintings and photos, two end-of-round cinematics and translations, and states that no AI is used while you play. Game names, art and trademarks belong to their owners; screenshots on this site come from the Steam store page and are credited where shown.
+
+The atrium of the gallery with its purple statue. Screenshot from the Steam store page.
+
+## How the site is run and funded
+
+The site may show ads and uses analytics to see which pages help; details are on the privacy page. Ads never decide what a page says, and nobody pays for coverage. How pages are researched and corrected is on the editorial policy. For corrections or questions, use the contact page.
+
+## Sources
+
+I started this site the day after launch because the questions people were searching — is it on mobile, is it free, how do you pass the Likeness bar — had no single place with dated answers. I write every page from public sources, list them at the bottom, and mark single-source details so you can judge them yourself.
+
+Limitation: this is an independent reference built from public pages and videos rather than from developer access or my own play sessions.
+- Steam store page, Tontics: Gallery Heist — developer, legal name, engine, AI disclosure (checked 2026-12-18)
+- Developer reply: "No AI is used while you play" — AI disclosure detail (checked 2026-12-18)
+- tontics.com (Tontics LLC company site) — tontics.com is a different company (checked 2026-12-18)
+
+## Keep reading
+
+Editorial policy Sources, dates and corrections. Contact Email the editor. Privacy Cookies, analytics and ads.

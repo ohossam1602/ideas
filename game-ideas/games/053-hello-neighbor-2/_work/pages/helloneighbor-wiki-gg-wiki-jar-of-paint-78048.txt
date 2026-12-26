@@ -1,0 +1,134 @@
+ADDRESS: https://helloneighbor.wiki.gg/wiki/Jar_of_Paint
+READ ON: 2026-12-25
+
+# Jar of Paint - Hello Neighbor Wiki
+
+From Hello Neighbor Wiki
+
+Jump to navigation Jump to search
+
+## Jar of Paint
+- RBO Prototype
+- HN2
+- HN2 Alpha 2
+
+## Description
+
+### Object type
+
+Side
+
+### Is it possible to move?
+
+Yes
+
+### Function
+
+NPC Trap (HN2)
+
+Trap for a Intruder or Protector (RBO Prototype)
+
+### Was first added
+
+Hello Neighbor 2 Beta
+
+### Has this object been removed?
+
+No
+
+## Usage
+
+### Is it able to break windows?
+
+Yes
+
+### Is it able to disarm beartraps?
+
+Yes
+
+### Is it possible to break this object?
+
+No
+
+### Is it attracted by a magnet?
+
+No
+
+The Jar of Paint is a trap item in Hello Neighbor 2 and the RBO Prototype.
+
+## Contents
+- 1 Description
+- 2 Function
+- 2.1 Hello Neighbor 2
+- 2.2 RBO Prototype
+- 3 Location
+- 3.1 Hello Neighbor 2
+- 3.1.1 Hello Neighbor 2 Beta
+- 3.1.2 Release
+- 3.2 RBO Prototype
+- 4 Trivia
+- 5 Gallery
+- 5.1 Hello Neighbor 2
+- 5.2 RBO Prototype
+
+## Description
+
+First appeared in Hello Neighbor 2 Beta. It looks like a blue can with the inscription in Wayron Croobian Naipt (Paint in English), a black bottom and a black lid. The top of the can is stained with yellow paint.
+
+In the RBO Prototype, looks like a transparent can of blue paint with the inscription "Paint". It is closed with a red lid with the same inscription.
+
+## Function
+
+### Hello Neighbor 2
+
+When you left-click on a door (except for locked and heavy doors) with a can in your hands, Quentin will open the door slightly and place a can of paint on top. When you open the door, the can will fall and spill paint on the person who opened the door. The dirty NPC will go to the bathroom to wash off the paint, leaving footprints along the way. If the player gets dirty in paint, they will also leave footprints until they wash off the paint. Starting with the seventh patch, characters will notice the player's footprints and search for them by them.
+
+The jar of paint also be thrown at a character to dirty them. After use, the jar will be empty, but it can be used to create noise and distract the population.
+
+### RBO Prototype
+
+Here the paint can has 2 functions: a trap and customization of accessories. If you throw it on the floor, it will break and a puddle of paint will spill out. If you step on the paint, the player will leave blue marks. It can also be used to customize accessories before starting the game.
+
+## Location
+
+### Hello Neighbor 2
+
+#### Hello Neighbor 2 Beta
+
+Paint cans, full and empty, are scattered around The Museum in large numbers. There are also boxes with an unlimited number of cans (one on the dresser in the hallway, another opposite the door leading to the garage).
+
+#### Release
+
+They are placed around the city in wooden boxes, mostly near trash cans and secondary houses. They can also be found in small quantities in the houses of the Neighbor, Otto, the Mayor, in the bakery and in the museum.
+
+### RBO Prototype
+
+Scattered throughout the Protector's House.
+
+## Trivia
+- In the Hello Neighbor 2 E3 trailer, the can had a different model and contained black paint.
+- In Hello Neighbor 2, the jar can be picked up from the door, preventing it from being used (meaning it will remain full).
+- Also, the jar will remain full if it doesn't fall on anyone.
+- In the Hello Neighbor 2 launch, paint cans became background objects that could not be picked up. Their functionality was restored in the Patch 2.
+- It can be summon in the RBO Prototype with the summon bp_ painjar_c command.
+- Interestingly enough, the command says Pain instead of Paint
+
+## Gallery
+
+### Hello Neighbor 2
+
+Footprints
+
+Texture
+
+### RBO Prototype
+
+Footprints
+
+Paint puddle
+
+Retrieved from "https://helloneighbor.wiki.gg/wiki/Jar_of_Paint?oldid=54730"
+
+Categories:
+- Hello Neighbor 2
+- Raven Brooks Online

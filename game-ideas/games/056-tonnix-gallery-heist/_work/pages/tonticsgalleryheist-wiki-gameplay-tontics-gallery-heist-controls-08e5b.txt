@@ -1,0 +1,62 @@
+ADDRESS: https://tonticsgalleryheist.wiki/gameplay/tontics-gallery-heist-controls/
+READ ON: 2026-12-25
+
+# Tontics: Gallery Heist Controls & Keybinds Guide
+
+# Tontics: Gallery Heist Controls: PC Keybinds, Camera, Inventory & CHARGE
+
+Fumbling the Drop button or failing to lower your camera when a guard walks around the corner is the fastest way to blow your disguise. Keep this Tontics: Gallery Heist controls reference open so every inventory swap, camera shot, and CHARGE tackle happens on muscle memory.
+
+CONTROLS QUICK GUIDE·December 16, 2026·Launch Build (Dec 2026)·Steam·Tontics Wiki Editorial Team
+
+ON THIS PAGE
+
+i
+
+## Quick Guide
+- Select your three inventory slots with keys 1, 2, and 3, and press X to drop your held item.
+- With the Camera equipped, Left Click shoots a reference photo, Mouse Wheel frames the shot, and Walking lowers the camera.
+- Trigger CHARGE with [T] or the Middle Mouse Button to shoulder-tackle a guard carrying a teammate (~28s cooldown).
+- Check the bottom-left HUD corner for the red MICROPHONE OFF indicator before calling out plans in proximity chat.
+
+## Core PC Keyboard and Mouse Controls
+
+Tontics: Gallery Heist controls are built for mouse-and-keyboard play on Windows PC, combining third-person stealth movement with first-person camera framing, hand-painting, and utility-knife cutting mini-games. Memorize X (Drop) and [T] / Middle Click (CHARGE) first—those two keys decide most clutch rescues and item handoffs.
+| Control / Key | Action | Gameplay Context
+| WASD + Mouse | Walk & Look | Match steady NPC visitor pace across gallery floors
+| 1 / 2 / 3 | Switch Inventory Slots | Cycle between Camera, Paint, Utility Knife, Tape, Keys, or Canvas Roll
+| X | Drop Held Item | Pass heist tools to teammates or free up a slot after unlocking a door
+| Left Click | Shoot Photo / Paint / Cut | Snaps reference photos with Camera; paints strokes; traces utility knife cuts
+| Mouse Wheel | Frame Camera | Adjusts camera framing to fit the target painting cleanly before shooting
+| Walk (Move) | Lower Camera | Immediately drops the camera viewfinder so you blend back into visitors
+| T / Middle Mouse | CHARGE Tackle | Shoulder-tackles a security guard carrying a teammate (~28s cooldown)
+
+Tontics: Gallery Heist PC Controls & Action Reference
+
+## Painting, Cutting, and Audio HUD Indicators
+
+During the forgery canvas mini-game, click the left-side paint blobs to swap colors, select THIN, NORMAL, THICK, or ERASER brushes, and click FINISH once the top LIKENESS % bar crosses the threshold. See our painting forgery guide for speed tips, or check our tools and items guide to plan your 3-slot loadout.
+
+Always glance at the bottom-left corner when entering a lobby: if MICROPHONE OFF appears in red, unmute your mic or inspect our voice chat troubleshooting guide.
+| HUD Location | Element Shown | Why It Matters
+| Top-Left | Team Portraits & Status | Shows active green frames, jailed bars, or cyan SPECTATOR ghost status
+| Top-Center | Round Countdown Timer | Tracks remaining time to hang forgeries and reach the getaway van
+| Top-Right | Keypad Sticky Notes | Displays collected keypad digits (DIGIT 1, DIGIT 2) for locked rooms
+| Bottom-Center | 3 Inventory Slots | Displays active items in slots 1, 2, and 3 plus the X Drop prompt
+| Bottom-Right | CHARGE Icon & Timer | Shows when your tackle is ready or counting down (e.g., 28 S)
+
+Key HUD Elements to Watch During a Round
+
+## Frequently Asked Questions
+
+### How do you drop an item in Tontics: Gallery Heist?
+
+Select the inventory slot (1, 2, or 3) holding the item and press X to drop it on the floor for a teammate.
+
+### What button activates CHARGE to tackle guards?
+
+Press T or click the Middle Mouse Button to trigger CHARGE and shoulder-tackle a guard.
+
+### How do you frame and lower the camera?
+
+Use the Mouse Wheel to frame the painting, Left Click to take the photo, and simply walk to lower the camera back down.
