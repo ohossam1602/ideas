@@ -2,6 +2,8 @@
 
 Read this first, then `game-ideas/CONTINUE-PROMPT.md`. Where the two differ, **this page wins**.
 
+**No access to a GitHub account?** Then `START-HERE-NO-GITHUB.md` is your page, not this one.
+
 **The job:** the owner has given it to you: finish the manuals. **Up to four people work at the same time, each with their own Claude and each on one game.** Nobody works on two games, and no game has two people.
 
 ## The games
@@ -52,4 +54,4 @@ Only `tools/state/cache` (saved copies of web pages for the tool) and empty lock
 - If web pages can't be opened there, a last check works from the saved pages, as with 035; say so in the report. A repair that needs a page you can't open: write down which one, and tell the owner.
 - Then sections 5, 6 and 8 of `CONTINUE-PROMPT.md`.
 
-Keep the repository private: the pictures and texts are for study only.
+The pictures and texts are for study only: never in a game, a store page or anywhere else.
