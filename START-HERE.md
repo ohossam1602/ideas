@@ -8,18 +8,16 @@ Read this first, then `game-ideas/CONTINUE-PROMPT.md`. Where the two differ, **t
 
 ## The games
 
-**Every game's work folder (`_work`) is here now.** Take the games in this order (section 6 of `CONTINUE-PROMPT.md`):
+**Every game's work folder (`_work`) is here now.** With GitHub access you work **from the bottom to the top: 105, 104, 103 and so on.** Always take the highest number that is free. One Claude without GitHub works from the top of the list (001, 002, 003 ...) at the same time, so the two sides don't meet. This order replaces section 6 of `CONTINUE-PROMPT.md` and every older order.
 
-1. Only the last check is missing: 041, 043, 044
-2. Second repair, then the last check: 031, 047, 027, 010, 034, 048
-3. Then groups 3 to 6 of that section.
+Games from 065 on aren't written yet: their first step is writing, from what is collected in `_work`.
 
 `game-ideas/progress.md` shows which games are `done` (035 is), `claims/` which are taken.
 
 ## Take a game (before any work)
 
 1. `git pull --rebase`, then look into the folder `claims/`. A game with a file there is taken, also when the file says "Kept for …": those are worked on by people without GitHub, whose results come in later. Never touch them.
-2. If the owner named your game, take that one; otherwise the first free one in the order above that isn't `done`.
+2. If the owner named your game, take that one; otherwise the **highest number** that has no file in `claims/` and isn't `done` or `stuck`.
 3. Make `claims/NNN.md` (for example `claims/041.md`) with one line: a first name or nickname, and the date. Commit that file alone and push.
 4. **If the push is refused,** somebody was faster: `git pull --rebase`. If your game's file now exists from somebody else (or the pull stops with a conflict on it), drop yours with `git rebase --skip` and take the next free game. The game is yours only once your push went through.
 
@@ -35,7 +33,7 @@ Read this first, then `game-ideas/CONTINUE-PROMPT.md`. Where the two differ, **t
 
 ## When your game is `done` or `stuck`
 
-Push everything and tell the owner in one line. Then take the next free game the same way. Leave the `_work` folder and your file in `claims/` where they are.
+Push everything and tell the owner in one line. Then read this page again and take the next free game, from the bottom up. Leave the `_work` folder and your file in `claims/` where they are.
 
 ## What is different from the old PC
 

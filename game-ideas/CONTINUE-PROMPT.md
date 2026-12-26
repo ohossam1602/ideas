@@ -62,7 +62,7 @@ Everything else in `instructions.md` stays in force, above all sections 4 to 7: 
 
 ## 6. The order of the games
 
-Finish what is nearly finished first:
+**Replaced on 26 December 2026:** with GitHub access from the highest free number down (`../START-HERE.md`), without it from the lowest up (`../local-instructions/1-start.md`). The groups below only tell which step a game is at:
 
 1. **Only the last check is missing:** 035, 041, 043, 044
 2. **Second repair, then the last check:** 031, 047, 027, 010, 034, 048
