@@ -48,7 +48,7 @@ The real Earth, seen as a globe with city lights by night. Each pin is one close
 
 ### The builder (you)
 
-- **Looks:** only two forearms. They change with the place: dark-red knitted mittens in the ice, dark-brown hands in the jungle, light hands elsewhere.
+- **Looks:** only two forearms. They change with the place: dark-red knitted gloves in the ice, dark-brown hands in the jungle, light hands elsewhere.
 - **Personality:** none. No name, no voice, no past.
 - **What is memorable:** the change of hands and clothes. A player praises that tools and clothes always fit place and time. Another dislikes the very yellow skin of the hands in the bamboo level.
 - **Bug that became a joke:** a headless body, your own, falls from the sky when you take the wheelbarrow or scaffold (reviews 2021 and 2022).

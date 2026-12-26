@@ -31,10 +31,10 @@ Keys can be changed, but the help panel goes on showing the old ones, and changi
 
 | Switch | PlayStation | What it does | Picture |
 |---|---|---|---|
-| L | L1 | sits under the tool row, so probably changes the tool (guess) | `012-mud-hut-clay-mixing-gauges.jpg`, `017-log-cabin-start-blue-stumps.jpg`, `011-mud-hut-frame-quick-tips.jpg`, `025-european-house-concrete-mixer.jpg` |
+| L | L1 | sits under the tool row, so probably changes the tool (guess) | `012-mud-hut-clay-mixing-gauges.jpg`, `017-log-cabin-start-blue-stumps.jpg`, `011-mud-hut-frame-quick-tips.jpg`, `025-canadian-house-concrete-mixer.jpg` |
 | D-pad signs | D-pad signs | stand beside "Materials", so probably pick the material (guess) | `012`, `017`, `011`, `025` |
 | ZR | not seen | fill the mould box with clay | `012-mud-hut-clay-mixing-gauges.jpg` |
-| not seen | Square | turn the concrete mixer on and off; clear debris | `025-european-house-concrete-mixer.jpg`, `028-canadian-house-backhoe-demolition.jpg` |
+| not seen | Square | turn the concrete mixer on and off; clear debris | `025-canadian-house-concrete-mixer.jpg`, `028-canadian-house-backhoe-demolition.jpg` |
 | not seen | Triangle | show where debris lies | `028-canadian-house-backhoe-demolition.jpg` |
 
 - **Xbox:** no picture with button signs; layout not found. **Pad on the PC:** a small pad sign stands at the top right (`092-plumbing-manifold-pipes.jpg`, `093-shop-blueprint-scroll.jpg`); which button does what was not found.

@@ -24,7 +24,7 @@ About one in nine of the unhappy players had given the game back, 26% had played
 
 ### 3. Nothing is your own idea
 
-- **What exactly:** one plan, one order, one result. No choice of window, colour, room or garden, apart from red or black roofing now and then.
+- **What exactly:** one plan, one result and, in most houses, one order (exceptions: 01, section 2.2). No choice of window, colour, room or garden, apart from red or black roofing now and then.
 - **How often:** about 48 (10%), pos. about 90 wish for own design, sandbox or decoration.
 - **The reason:** the store text promises that building is "only limited by your imagination"; the game is a model kit. After the third house the brain has nothing left to do.
 - **Quotes:** "I was hoping the game would give me at least some choices, simple things, like where to put windows." - "Its more like assembling, not building." - "I feel like a toddler getting their meal cut into tiny pieces by my mom."
@@ -98,7 +98,7 @@ About one in nine of the unhappy players had given the game back, 26% had played
 
 - **What exactly:** the igloo skills end with the igloo. After house seven hardly any new ones. And no way to switch one off.
 - **How often:** about 8 (2%), pos. about 25.
-- **The reason:** many machines and materials come up in one or two houses only, so a skill bought for them has nowhere else to go (players; GameGrin says the same).
+- **The reason:** many machines and materials come up in one or two houses only, so a skill taken for them has nowhere else to go (players; GameGrin says the same).
 - **Quotes:** "Progression is a lie." - "All the machines you get to use in some of the levels, you get skills for, but you will never see those machines again." - "my biggest gripe ... is not being able to disable skills that make the game to easy after hitting unlock."
 - **For a new game:** skills for movements (cut, carry, stack, mix), not for materials. They return in every house, and each can be switched off.
 
@@ -174,7 +174,7 @@ Mood = share of positive reviews in that month, from the review graph of the Ste
 | Dec 2022 | Christmas event; four hotfixes in Jan 2023 mend many faults in the houses and the sandbox | Dec 2022: 60% |
 | Jan to Feb 2024 | full release; players expected the old faults to be gone | Feb 2024: 62% |
 | 18 Apr 2024 | first add-on; three reviews of 19 Apr report a broken game within the first hour; the add-on's hotfix: "The game refocuses on the igloo level when the game first starts" | Apr 2024: 63% |
-| 30 Oct 2024 | Electric City, sold as an add-on, in truth another program | 19% positive for the add-on |
+| 30 Oct 2024 | Electric City, sold as an add-on, in truth another program | 19% positive for the add-on (26 reviews on its store page) |
 | Dec 2024 | the Christmas event makes loading stop at 89% for some players | fixed on 23 Dec |
 | 30 Sep to Oct 2026 | plumbing add-on and decor update; on the first day the game crashed at launch, a step was blocked in October | Oct 2026: 57% (only 7 reviews) |
 

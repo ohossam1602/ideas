@@ -1,6 +1,6 @@
 # House Builder: what players liked
 
-**Base:** 1,691 positive reviews with text on Steam (all languages, 11 Nov 2021 to Dec 2026), every one read. The numbers say in how many of them a point came up. They are counted by hand while reading and rounded, so take them as sizes, not as exact values. About 600 more only say "fun", "good" or "addictive" without a reason. Points from the press stand at the end, apart from the players.
+**Base:** 1,691 positive reviews with text on Steam (all languages, 11 Nov 2021 to Dec 2026), every one read. The numbers say in how many of them a point came up. They are counted by hand while reading and rounded, so take them as sizes, not as exact values. About 600 of the 1,691 (sum of eight tallies, one for each portion) call the game fun, good or addictive; how many of these give no other reason was mostly not counted. Points from the press stand at the end, apart from the players.
 
 ## The players, most important first
 
@@ -103,8 +103,8 @@
 ### 13. It suits people whom other games shut out
 
 - **What exactly:** no reflexes, no time limit, short clear tasks.
-- **How often:** about 10, but with weight: a player with a physical handicap calls the missing clock "very important" (Dutch, translated); players with ADHD say it holds and calms them; parents play with children.
-- **The reason:** nothing runs against a clock after the first level, which one player with a physical limitation names as very important (Dutch, translated); each task has an end and the steps change often enough to hold attention (a player with ADHD).
+- **How often:** about 10, but with weight: players with ADHD say it holds and calms them; parents play with children.
+- **The reason:** nothing runs against a clock after the first level, and a player with a physical limitation calls that "very important" (review, Dec 2021; translated from Dutch); each task has an end and the steps change often enough to hold attention (a player with ADHD).
 - **Quotes:** "The steps were varied enough my ADHD brain didn't get bored."
 - **For a new game:** plan for them from the first day: hold instead of click, big text, calm camera, everything playable with one hand if possible.
 

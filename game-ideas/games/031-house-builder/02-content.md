@@ -60,7 +60,7 @@ Put together from a player who lists all seven (review, Nov 2021), a builder fro
 
 | # | House | Date | Place | How it is built | What is new or special |
 |---|---|---|---|---|---|
-| 8 | **Alabama Farmhouse** ("Ol' Farmhouse") | 14 Apr | USA | Renovate an old farm: knock down sheds, repair roofs and walls with boards and screws, paint house and barn | A to-do list you work through in any order. The only freer level; players praise exactly that |
+| 8 | **Alabama Farmhouse** ("Ol' Farmhouse") | 14 Apr | USA | Renovate an old farm: knock down sheds, repair roofs and walls with boards and screws, paint house and barn | Several jobs open at once, "nonlinear gameplay" in the studio's words; a few other levels do this too (01, section 2.2). Eleven reviews name the level (key words, read): one praises the freedom, one the tearing down and painting, seven name faults (holes left in the barn roof, sheds that hardly break, no clear task) |
 | 9 | **Container House** | 14 Apr | text says Netherlands, pin sits in Denmark, high mountains in view | Sea containers set as rooms, insulation, dark wood and white plaster outside | Building with ready boxes; teleport to upper parts |
 | 10 | **Bamboo House** | 26 May | Vietnam | Cut bamboo with a machete, house on stilts with a small bridge in a misty bamboo forest | Machete, light material |
 | 11 | **Arabic House** | 26 May | Saudi Arabia, street with palms, a tall white block of flats behind | House with a dome set on top, ornaments, a bower and a pool | Shortened in April 2023 because it dragged. About 45 minutes (GamesHorizon) |
@@ -94,13 +94,15 @@ Put together from a player who lists all seven (review, Nov 2021), a builder fro
 |---|---|---|---|
 | **Raft House** ("House on the Raft") | 15 May 2024 | near the Canary Islands | A lonely castaway builds a house on a raft to visit the neighbour islands. Shortest house: target 18 min; real 17 to 18 |
 | **Cleaning The Pool** | 5 Jun 2024 | next to the Arabic House, opens after it | Clean a pool full of algae, small jobs around it. Made with the team of Pool Cleaning Simulator |
-| **Summer Cleaning** | 9 Jul 2026 | not named | Renovate a neglected house in five jobs in any order: wash the walls, wash the roof from a scaffold, mow the lawn, change the windows, throw the rubbish into the bin |
+| **Summer Cleaning** | 9 Jul 2026 | not named | Renovate a neglected house in five jobs, all open from the start (`064-summer-cleaning-dirty-house.jpg`): wash the walls, wash the roof from a scaffold, mow the lawn, change the windows, throw the rubbish into the bin |
 
 What is missing here: the exact number of building steps and pieces per house. News, press, reviews and stores give single numbers only (712 mud bricks, about 600 roof tiles, 395 shingles needed in Japan).
 
 ## 4. Add-ons (DLC)
 
 Normal US prices (Steam, 2026-12-25); all ten were on sale that day. How the add-ons play: 01, section 2.14.
+
+The column "Reviews" gives the count on the store pages (2026-12-25). Steam's review interface was opened for four of the ten: it holds 27 for Electric City (6 positive, 21 negative) and 5 for Deconstruction (3 and 2); for Paving (3) and Plumbing (none) both counts agree. Why they differ is not stated anywhere (guess: the store page leaves out copies that were not bought on Steam; for Deconstruction that fits exactly, for Electric City it misses by one).
 
 | Add-on | Date | Price | Reviews | Content | When it opens |
 |---|---|---|---|---|---|
@@ -295,7 +297,8 @@ New decorations Jan 2025, pictures May 2025, fences for every level Mar 2026, sh
 | Sledge dog | Igloo | sits by the fire, barks when it dies; cannot be stroked, players mind that |
 | Polar bear | Igloo | scenery, walks in the distance |
 | Reindeer | forest levels | scenery; run away, players chase them for fun |
-| Fox, boar, bears | forest levels | scenery; do not attack, although some players feared the bears |
+| Fox, boar | forest levels | scenery; do not attack |
+| Bears | Tree House | known from the trap you set and the skin you cut; one player feared to meet one at the Trapper's House, but no source tells of an attack (01, 2.10) |
 | Sheep, lambs, cow | Medieval add-on, Cowboy House | scenery |
 | Birds | many levels | fly over; one Polish player minds their noise so much that he turned the sound off |
 | Hyenas, lions | African House | only the reason for the fence |
@@ -307,5 +310,5 @@ New decorations Jan 2025, pictures May 2025, fences for every level Mar 2026, sh
 ## 12. What is missing and where I looked
 
 - A complete price list of the shop, a complete list of decorations, and the amount of material per house: not found in the news, the reviews, the press or the guides that opened.
-- What the Electric City jobs of Mark Wills, Peter West and Anna Novak ask for: not found (store page, news, the add-on's 27 reviews).
+- What the Electric City jobs of Mark Wills, Peter West and Anna Novak ask for: not found (store page, news, the add-on's 27 reviews in Steam's review interface).
 - Names of all hidden finds: not found; only the five helmets are documented.

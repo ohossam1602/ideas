@@ -343,3 +343,12 @@ small corrections of 03/04/06/08/09 done 02:24
 - NOT OPENED: listing document FreeMind_DI_09_2023.pdf on newconnect.pl (over the tool's 12 MB limit), reports of 2023-2025 on bankier.pl (404), gry-online.pl news (403), voxodyssey.com (404), fanatical (JavaScript). Searches used: 6 of 6.
 - PLAYERS AT ONCE (steamcharts.com/app/1244630, 2026-12-25): all-time peak 762 in Nov 2021 (average 269); Jan 2022 457; Apr 2023 352 (Eco House, Lighthouse, Tropical); Jan 2024 full release 376 (average 86); Mar 2025 182 (Deconstruction); Sep 2024 204 (Garden); Jan 2026 212 (Tiny Houses); Apr 2026 183; last 30 days average 15, peak 46.
 - HB2 (store, 2026-12-25): 11 languages, 6 GB RAM, 10 GB disk; early access planned 6-12 months; AI only for dialogue, can be switched off.
+
+## Second repair, 26 December 2026 (looked up in the saved material only)
+- Several jobs open at once, read from task lists: 030 farmhouse (3 open, 4 ticked), 034 Tree House (2 open, 4 ticked), 064 Summer Cleaning (5 at 0%), 065 the same at 46% (3 left), 083 plane house (5 at 0%), 069 Shelter, 076 Manor garden, 088 Capsule (2 each). Only one open: 081, 084, 086. Developer on freedom: answers under N321 (20 Jan 2024, Straw House), N326 (29 Jan 2024), P1245 (25 Feb 2024, "Jungle House" = Treehouse in the Jungle).
+- Farm level named in 11 reviews: praise of freedom P621; of tearing down and painting N254; faults N142, N173, N204, N325, P584, P882, P1104; only named P569, P1116.
+- Animals: wolves nowhere; lions and hyenas only in the news of 2022-08-23. P1561 no animal attacks. P3 (bugs, Nov 2021): a running deer throws you up if you jump on its back, the boar spins on the spot when you walk round it.
+- Skills: taken by hand (banner with key I in c035 Canadian House and c158 Tiny Houses; P1154 saved before each choice), free (N192, N254), no real choice (P3, Xboxygen), P17 and P126 advise leaving some. Automatic only in GamesHorizon; P1369 and N352 can be read that way too.
+- Picture 025 is the Canadian House (street, clapboard houses, fence, backhoe), file renamed. 026 and 098 looked at again: European House, right.
+- Add-on reviews: store pages 26 / 3 / 3 / none, review interface 27 (25 bought on Steam) / 5 (3 bought on Steam) / 3 / none for Electric City, Deconstruction, Paving, Plumbing.
+- P69 built the Canadian House before the European one.

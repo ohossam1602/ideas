@@ -46,8 +46,8 @@ The whole list with thresholds stands in 02, section 8. The rhythm is what matte
 
 - 80% of the skills belong to one trade and are dead afterwards (a player's estimate). After the seventh house hardly any new ones come, although 22 more houses follow.
 - Skills only make things faster. None gives a new way of building or a choice. "Progression is a lie", writes one player.
-- They cannot be switched off. Some liked the slow work and lost it. They even stay when you sell a house and build it again (review, 2021), so nobody can enjoy the first hours twice without wiping the whole game.
-- You cannot plan them: what you do is what you get. In the demo of 2021 you still picked the skill in the tree yourself (news 2021-03-11), but there is nothing to choose between.
+- Once taken they cannot be switched off. Some liked the slow work and lost it; two players advise leaving some skills untaken (reviews, Nov 2021). They even stay when you sell a house and build it again (review, 2021), so nobody can enjoy the first hours twice without wiping the whole game.
+- You cannot plan them: what you do is what you get. You take each skill in the tree yourself, in the demo of 2021 (news 2021-03-11) as in the game of today, and it costs no points, but there is nothing to choose between. Only GamesHorizon writes that "upgrades are automatic" (sources for both: 01, 2.7).
 
 ## 3. Points: where they come from
 
@@ -86,7 +86,7 @@ A complete price list was not found (looked in news, reviews, press, stores and 
 | Measure | Value | Source |
 |---|---|---|
 | First skill | after 4 ice blocks, about minute 5 | trophies, previews |
-| Igloo | about 20 minutes | press, reviews |
+| Igloo | about 20 minutes; about 30 in the French Xbox test | press, reviews; Xboxygen, July 2022 |
 | Mud Hut | 51 min in one picture; first houses 1 to 1.5 hours without skills | picture, review |
 | Log cabin | 55 min and 14 km of walking in one picture; 1.5 h for one critic | picture; GamesHorizon |
 | Arabic House | 45 min | GamesHorizon |
@@ -166,7 +166,7 @@ The developer explained the add-ons openly: only they bring in money now, and th
 - The full price in the first months: five to seven houses, finished in 6 to 8 hours.
 - Add-ons sold while old faults stay: "FIX THE BASE GAME."
 - Things that feel cut out of the main game: garden, pipes, wires. One Turkish player lists them all as things that belong inside.
-- The Electric City add-on, a separate and weaker program: 19% of 26 reviews positive.
+- The Electric City add-on, a separate and weaker program: 19% of the 26 reviews on its store page are positive.
 - The fine for goods left on the lorry. Nobody explains it.
 - An add-on house can be opened as the very first level; three beginners gave up on one day in April 2024.
 
