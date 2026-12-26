@@ -11,7 +11,7 @@ If it stops, open the same task again and write **continue**.
 
 ## 1. The goal
 
-For each game still on the list in `games.md` (66 of 105 since 26 December 2026) we want one extremely detailed manual: 13 files, `00-overview.md` to `12-sources.md`, plus 50 to 100 pictures with `images/index.md`. We are a game studio. Our designers and artists must never have to research that game again. Quality comes before speed. Nothing is invented: what can't be found is written as "not found", with where you looked.
+For each game still on the list in `games.md` (59 of 105 since 26 December 2026) we want one extremely detailed manual: 13 files, `00-overview.md` to `12-sources.md`, plus 50 to 100 pictures with `images/index.md`. We are a game studio. Our designers and artists must never have to research that game again. Quality comes before speed. Nothing is invented: what can't be found is written as "not found", with where you looked.
 
 **Where it stands (25 December 2026):** 64 manuals are written and checked at least once, 37 of them repaired, 10 checked twice. None has passed yet. 41 are not written, but their Steam facts, reviews and pictures are already collected in `_work`.
 

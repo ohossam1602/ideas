@@ -1,11 +1,14 @@
 # The games
 
-## Taken off the list by the owner, 26 December 2026 (39)
+## Taken off the list by the owner, 26 December 2026 (46)
 
-Nobody works on these any more. The numbers of the other 66 stay as they are. Folders and finished manuals stay where they are.
+Nobody works on these any more. The numbers of the other 59 stay as they are. Folders and finished manuals stay where they are.
 
+- 006 Gas Station Simulator
 - 007 Fast Food Simulator
+- 008 PC Building Simulator
 - 010 Lawn Mowing Simulator
+- 012 Cooking Simulator
 - 013 Bakery Simulator
 - 014 Firefighting Simulator – The Squad
 - 015 Farming Simulator 25
@@ -24,6 +27,7 @@ Nobody works on these any more. The numbers of the other 66 stay as they are. Fo
 - 032 Kebab Chefs! Restaurant Simulator
 - 033 Coffee Caravan
 - 034 Food Truck Simulator
+- 037 Five Nights at Freddy's
 - 044 Madison
 - 047 Somerville
 - 048 Pools
@@ -35,7 +39,10 @@ Nobody works on these any more. The numbers of the other 66 stay as they are. Fo
 - 063 DEEEER Simulator
 - 064 I Am Bread
 - 065 I Am Fish
+- 068 Among Us
 - 071 Moving Out
+- 072 Fall Guys
+- 074 Getting Over It with Bennett Foddy
 - 075 Only Up!
 - 076 A Difficult Game About Climbing
 - 077 Party Animals
