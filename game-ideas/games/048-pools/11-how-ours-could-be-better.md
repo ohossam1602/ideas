@@ -57,7 +57,7 @@ Why this and not pools: swimming halls without people are the picture everybody 
 
 **What:** *Calm* (no uneasy sounds, no visitor), *Uneasy* (standard), *Strange* (more traces, lights fail now and then).
 **How:** one question at the start, can be changed at any time in the pause menu, no achievement is lost. Same rooms, different event list: little extra work.
-**Why:** "not scary" is the second most common complaint (73 of 327 negative reviews), while others wanted no frights at all and 215 of 999 happy ones come to relax. One switch can serve both (guess).
+**Why:** "not scary" is the second most common complaint (73 of 327 negative reviews), while others wanted no frights at all and 215 of 999 happy ones say that it relaxes them. One switch can serve both (guess).
 
 ### 4. Traces instead of statues (answers 09-6, 08-9)
 
@@ -81,7 +81,7 @@ Why this and not pools: swimming halls without people are the picture everybody 
 
 **What:** a silent helper notices when somebody goes in circles.
 **How:** same three rooms within four minutes: a lamp near the exit warms up. After six minutes: a sound from there. After nine: the clogs stand at the right door. Can be switched off. For people who want a real maze each area has one, always on a side way and marked as such by its shape.
-**Why:** being lost annoys some (17 negative, 20 positive reviews), others find POOLS too straight (13 negative ones) and 90 happy ones enjoy losing their way: the main way must be kind, the side ways may be hard.
+**Why:** being lost annoys some (17 negative, 20 positive reviews), others find POOLS too straight (13 negative ones) and 90 happy ones enjoy exploring or getting lost: the main way must be kind, the side ways may be hard.
 
 ### 8. A last picture that changes all others (answers 09-9, 09-19)
 
@@ -93,7 +93,7 @@ Why this and not pools: swimming halls without people are the picture everybody 
 
 **What:** first walk about three hours, second walk (improvement 10) about two more.
 **How:** first area free on every device; full game once for 8 to 10 dollars; shop text says: *about three hours, five with everything*. Never paid random boxes, never advertising.
-**Why:** price or length is a complaint in 69 of 327 negative and 44 of 999 positive reviews, mostly as hours against dollars (09-4), while 59 happy ones find ten dollars fair (08-22). More hours alone do not end it: 11 of the 69 had played four hours or more. The hours must also be new.
+**Why:** price or length is a complaint in 69 of 327 negative and 44 of 999 positive reviews, mostly as hours against dollars (09-4), while 59 happy ones call it worth its price (08-22). More hours alone do not end it: 11 of the 69 had played four hours or more. The hours must also be new.
 
 ### 10. A second walk that is another walk (answers 09-15, 09-4)
 
@@ -117,13 +117,13 @@ Why this and not pools: swimming halls without people are the picture everybody 
 
 **What:** the walk starts and stops at once; weight comes from sound, shadow and the small splash.
 **How:** full speed after 0.15 seconds, stop after 0.1; running 1.7 times as fast; edges up to knee height are stepped over by themselves; water slows by a quarter at most; whatever looks climbable can be climbed.
-**Why:** 18 negative and 10 positive reviews complain about the movement (09-8): the figure slides about (N261), starts and stops too slowly (N8) or takes painfully long from one point to the next (N141).
+**Why:** 18 negative and 10 positive reviews complain about the movement (09-8): the figure slides about (N261), starts and stops too slowly (N8) or takes painfully long from one point to the next (N141). POOLS has had sliders for all this since 2024 and the complaint goes on (09-8), so the standard setting itself must feel right.
 
 ### 14. Turning rooms that the player turns (answers 08-15, 09-7)
 
 **What:** in the middle of the game the water stops caring about down: a canal climbs a wall, a pool hangs like a picture. You turn the room yourself with a wheel, while standing safely on a platform.
 **How:** the platform with its rail stays still in the view, so the eye has a hold; people prone to sickness get a short fade instead of the turn.
-**Why:** 27 happy reviews name such rooms as a high point (08-15), and a player who got very sick blames them (P562). The cause is probably that the picture turns without the player's will (guess).
+**Why:** 27 happy reviews speak of such rooms, most of them with praise (08-15), and a player who got very sick blames them (P562). The cause is probably that the picture turns without the player's will (guess).
 
 ### 15. Seven sound sliders and written sounds (answers 09-12, 08-3)
 

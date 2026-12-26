@@ -33,7 +33,7 @@ Made on 2026-12-26 in the second repair, from raw.jsonl. **All 1,326 collected r
 | 09-12 | Steps, doors, hum or breath too loud or annoying | 2 (0.6 %) | 9 (0.9 %) |
 | 09-13 | Lost in the stair maze of chapter 4 or at its hidden passage | 3 (0.9 %) | 6 (0.6 %) |
 | 09-14 | Flicker, shimmer, broken reflections, noise in the picture | 4 (1 %) | 14 (1 %) |
-| 09-15a | Wish for a mode: endless or random rooms, builder, photo mode, free walk, second player | 1 (0.3 %) | 15 (2 %) |
+| 09-15a | Wish for a mode: endless or random rooms, builder, photo mode, free walk, second player | 1 (0.3 %) | 16 (2 %) |
 | 09-16 | Chapters, loading or the demo cut the walk | 3 (0.9 %) | 2 (0.2 %) |
 | 09-17 | Achievements do not trigger | 2 (0.6 %) | 1 (0.1 %) |
 | 09-17b | The rewind after a fall is a let-down | 1 (0.3 %) | 1 (0.1 %) |
@@ -169,7 +169,7 @@ Reviews that name none of the points (a joke, a verdict without a reason): 35 ne
 
 **09-15a Wish for a mode: endless or random rooms, builder, photo mode, free walk, second player**
 - negative (1): N162
-- positive (15): P19 P92 P97 P142 P183 P288 P292 P303 P359 P379 P383 P493 P643 P670 P966
+- positive (16): P19 P48 P92 P97 P142 P183 P288 P292 P303 P359 P379 P383 P493 P643 P670 P966
 
 **09-16 Chapters, loading or the demo cut the walk**
 - negative (3): N21 N64 N103

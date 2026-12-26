@@ -54,5 +54,5 @@ Serious on the outside, silly inside. The place never winks; it only puts a duck
 ## What works and what does not
 
 - **Works:** a frame told only with a machine (tape, play, rewind); objects that come back changed; a ring instead of an end.
-- **Does not work:** most people see only the first ending, and for some it is "a bit of a let down" (App Store). 12 of the 327 negative reviews complain about the end, and 30 miss a story or a meaning (own count; file 09, points 9 and 19); eight positive ones praise the end. The better ending is hidden behind a chapter that only 13.7 % finish.
+- **Does not work:** most of those who reach an end on Steam see only the first one (35.5 % finished chapter 6, 13.7 % Chapter 0), and for some it is "a bit of a let down" (App Store). 12 of the 327 negative reviews complain about the end, and 30 miss a story or a meaning (own count; file 09, points 9 and 19); eight positive ones praise the end. The better ending is hidden behind a chapter that only 13.7 % finish.
 - **For ours:** keep words as rare as here, but plant the end early. Show a trace of the watcher in the first rooms, so that the last picture answers something (file 11, improvement 8).

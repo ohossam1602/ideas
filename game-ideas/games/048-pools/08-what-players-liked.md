@@ -44,7 +44,7 @@ The points keep the numbers they had before the exact count, because other files
 ### 1. Fear without a monster
 
 - **What exactly:** nothing hunts you, nothing jumps at you, and still people look over their shoulder. The empty hall, the black opening and the unexplained noise do the work.
-- **How often:** the number one by far: 716 of 999, about twice as many as the next point, and first in nearly every month and every larger language group. 325 of them speak of the missing monsters or jump scares; that is a third.
+- **How often:** the number one by far: 716 of 999, about twice as many as the next point, and first in nearly every month and every larger language group. 325 of them speak of the missing monsters or jump scares; that is a third of all 999.
 - **Why it works:** because no rule inside the game ever tells you that you are safe. The shop text promises no monsters, so players argue with themselves: they know that nothing comes and still do not dare to go in. Fear made by your own head does not wear out as quickly as a sudden bang (our reading).
 - **Quotes:** "The environment is the monster." (P56, 282 helpful votes). "I don't want to KNOW that I'm not alone, I want to FEEL that I'm not alone" (P715).
 - **For a new game:** build doubt, not danger. Show proof of somebody (a moved chair, a wet hand print) but never the somebody.
@@ -68,7 +68,7 @@ The points keep the numbers they had before the exact count, because other files
 ### 4. It relaxes
 
 - **What exactly:** people play it after work, before sleep, when sad, or leave it running like a bath. The same rooms frighten some and calm others.
-- **How often:** 215 of 999. For most of them it is no contrast to point 1: 153 of the 215 praise the mood too.
+- **How often:** 215 of 999. For most of them it is no contrast to point 1: 153 of the 215 stand under point 1 too (134 praise the mood itself).
 - **Why it works:** no time limit, no failure, no text, no decision that can be wrong; warm light; water sounds.
 - **Quotes:** "less psychological horror and more psychological healing" (P506). "No pressure just pleasure." (P459).
 - **For a new game:** treat calm players as a second audience of equal worth. One switch ("no uneasy events") would serve them; POOLS has none.

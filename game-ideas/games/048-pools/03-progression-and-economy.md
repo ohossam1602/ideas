@@ -30,7 +30,7 @@ How many Steam owners finish each chapter (Steam, 2026-12-25):
 |---|---|---|---|---|---|---|
 | 73.5 % | 57.6 % | 50.1 % | 41.5 % | 38.3 % | 35.5 % | 13.7 % |
 
-The two big losses are the first chapter itself (26 of 100) and chapter 2 (16 of 100). Who reaches chapter 5 nearly always sees the end. So the first hour decides, not the last. Of those who finish chapter 6, nearly four in ten also finish Chapter 0.
+The two big losses are the first chapter itself (26 of 100) and chapter 2 (16 of 100). Who reaches chapter 5 nearly always sees the end. So the first hour decides, not the last. Of those who finish chapter 6 on Steam, nearly four in ten also finish Chapter 0, which came out a year later; on PlayStation, which came out after Chapter 0, it is six in ten (21.0 of 34.6 %).
 
 ## How the game earns money
 

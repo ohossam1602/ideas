@@ -113,7 +113,7 @@ What the table tells us (my reading): among the liminal games POOLS has one of t
 - **What it is:** five official stages (hotel, flood tunnel, metro, pools, office, city) and a builder: players make worlds, share them and visit each other.
 - **Better:** answers the wish for more rooms with rooms made by players; you can jump, crouch, climb, carry and throw.
 - **Worse:** small audience (182 reviews); player-made places vary in quality.
-- **Worth learning:** players can supply new rooms, but only a few POOLS players ask for an editor: three of the 1,326 Steam reviews read want a map editor or Workshop (P19, P292, P493; see file 09, point 15).
+- **Worth learning:** players can supply new rooms, but only a few POOLS players ask for an editor: four of the 1,326 Steam reviews read want a map editor or Workshop (P19, P48, P292, P493; see file 09, point 15).
 
 ### 14. Liminal Shroud
 

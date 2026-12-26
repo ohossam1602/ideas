@@ -58,7 +58,7 @@ There is no tutorial. Chapter 1 teaches by its order: the fall, small bright hal
 |---|---|---|
 | PC | all settings, console, winter mode | small hitches even on the strongest cards (P204) |
 | Steam Deck | own settings for 30, 40 and 60 pictures a second; runs well for others (P840, P912) | crashes and heat for one player in September 2024 (N132); another had 60 pictures a second before and barely 35 in February 2026 (N244, translated; no update named); flicker (P737) |
-| PC VR, PS VR2 | size, hands, fear | no tape look, early reflection faults |
+| PC VR, PS VR2 | size, hands, fear | no tape look; for some players stutter, reflection faults and, on PC in 2026, crashes at the end or at the loading of a chapter (file 09, point 10) |
 | PS5 | trembling of the pad differs by floor and by depth of water (Eneba interview) | menu did not load for some buyers (PlayStation Store comments) |
 | Switch, Switch 2 | in the hand, with headphones | in the hand jagged edges and white dots, clean on the television (DayOne, on Switch 2) |
 | iPhone, iPad | free first chapter, gamepads work | no help for beginners, flatter water |

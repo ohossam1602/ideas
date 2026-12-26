@@ -97,13 +97,13 @@ The other points (11 to 18) are named by four negative reviews or fewer. The poi
 
 - **What exactly:** the figure starts slowly, slides on after you let go, crawls in water and on stairs; no jumping, no stepping over a knee-high rail.
 - **How often:** 18 of 327 negative reviews (6 %) and 10 of 999 positive ones; five positive ones praise the way of moving.
-- **Reason:** meant as weight and realism (our reading). Some love it: "moving through molasses" is praise in one positive review (P17). For others it feels like delay.
+- **Reason:** meant as weight and realism (our reading). A slider for soft start and stop came on 21 May 2024, sliders for walking and running speed on 23 October 2024 (Steam news), yet 16 of these 28 reviews are newer than both, and one of them believes that the speed cannot be changed (P950): who never opens the settings keeps the heavy standard (our reading). Some love it: "moving through molasses" is praise in one positive review (P17). For others it feels like delay.
 - **Quote:** "Why the hell does the character you play as slide around to the highest degree." (N261).
 - **For a new game:** quick start and stop as the standard, weight through sound and camera. If something looks climbable, let people climb it.
 
 ### 9. The end gives nothing
 
-- **What exactly:** chapter 6 ends all of a sudden, with somebody looking at tapes. Chapter 0 hints at more, but many never finish it (Steam: 35.5 % finished chapter 6, 13.7 % chapter 0).
+- **What exactly:** chapter 6 ends all of a sudden, with somebody looking at tapes. Chapter 0 hints at more, but many never finish it (Steam, where it came a year after the rest: 35.5 % finished chapter 6, 13.7 % chapter 0; PlayStation, which came out after it: 34.6 % and 21.0 %).
 - **How often:** 12 of 327 negative reviews (4 %) and 11 of 999 positive ones; eight positive ones praise the ending. Many more miss a story at all: see point 19. Ending or story together: 36 negative (11 %) and 20 positive.
 - **Reason:** for six chapters the game raises the tension, so people expect an answer (N143, P211).
 - **Quotes:** "this game builds up for something and fails to deliver it in the end" (N143). "Then the credits rolled and I was left wondering what the point of it all was." (N301).
@@ -111,15 +111,15 @@ The other points (11 to 18) are named by four negative reviews or fewer. The poi
 
 ### 10. Rough edges in VR
 
-- **What exactly:** reflections only in one eye (UploadVR, June 2025), flat on the water (N235) or stuck to the headset (P574); a menu that cannot be used (N152), stutter (P204, N279), being thrown out of the world (N300), real steps in your room that push the figure about (N272).
-- **How often:** 13 of 327 negative reviews (N148, N149, N152, N181, N188, N189, N211, N235, N268, N272, N273, N279, N300) and 20 of 999 positive ones, spread over two years: from the beta of November 2024 to December 2026. Against that, 68 positive reviews praise the VR mode (file 08, point 7).
-- **Reason:** VR was added a year after release to rooms built for a flat screen (our reading). The update of 19 December 2025 rebuilt the VR picture.
+- **What exactly:** reflections only in one eye (UploadVR, June 2025), flat on the water (N235) or stuck to the headset (P574); a menu that cannot be used (N152), stutter (P204, N279), being thrown out of the world (N300), real steps in your room that push the figure about (N272), crashes at the end or at the loading of a chapter (N268, P746, P969).
+- **How often:** 13 of 327 negative reviews (N148, N149, N152, N181, N188, N189, N211, N235, N268, N272, N273, N279, N300) and 20 of 999 positive ones, spread over two years: from November 2024, days after the beta began, to December 2026. Against that, 68 positive reviews praise the VR mode (file 08, point 7).
+- **Reason:** VR was added a year after release to rooms built for a flat screen (our reading). The update of 19 December 2025 rebuilt the VR picture and promised more speed, but it did not end the complaints: 14 of these 33 reviews were written after it, among them three that report crashes at the end or at the loading of a chapter.
 - **Quote:** "it was impossible to start the game at all in VR as I was stuck in the menu" (N152).
 - **For a new game:** test each room in the headset while it is being built.
 
 ### 11. Chapter 0 is too dark and too long under water
 
-- **What exactly:** the diving maze round a sunken ship; you see almost nothing. The normal way on is a doorway ringed with blue light, a side way is the mouth of a stone face (guide 3234616018); One player reports being stuck for half an hour until the way out turned out to be in that mouth (N254); another saw only black under water and found the mouth only with exposure and contrast at the maximum (P785). One player finds that every new path in this chapter is a short dead end or a loop (N90).
+- **What exactly:** the diving maze round a sunken ship; you see almost nothing. The normal way on is a doorway ringed with blue light, a side way is the mouth of a stone face (guide 3234616018). One player reports being stuck for half an hour until the way out turned out to be in that mouth (N254); another saw only black under water and found the mouth only with exposure and contrast at the maximum (P785). One player finds that every new path in this chapter is a short dead end or a loop (N90).
 - **How often:** seldom: one negative review clearly (N254) and six positive ones (P405, P498, P781, P785, P830, P981). Two more negative ones are about the water for other reasons (N90 objects to the swimming, N300 falls out of the world in VR).
 - **Reason:** darkness that is mood on the maker's screen can be blindness on another one (guess).
 - **Quote:** "Use the video sliders for the underwater section in 0." (P830, positive, advice to others).
@@ -145,14 +145,14 @@ The other points (11 to 18) are named by four negative reviews or fewer. The poi
 
 - **What exactly:** shimmer and white dots on tiles, broken reflections at the picture edge, stair-step edges on metal rails. Several tie it to the light setting (N269, P206, P704) or to picture upscaling (P65, P311). Two were happiest with the lowest light setting (P206, P704).
 - **How often:** 4 negative reviews and 14 positive ones.
-- **Reason:** reflections are taken from what is on the screen; when a thing leaves the view, its mirror image vanishes (P908 describes it well).
+- **Reason:** two effects. The studio blames the shimmer on the calculated bounce light ("global illumination"): on the highest light step it shows least, on the lowest it is switched off (answers to N42 and N153, 2024). The mirror images are taken from what is on the screen; when a thing leaves the view, its reflection vanishes (P908 describes it well).
 - **Quote:** "the only good lighting settings ironically come from changing lighting quality to LOW" (P206).
 - **For a new game:** bake as much light as possible; use fixed mirror images for calm water.
 
 ### 15. Nothing calls you back
 
 - **What exactly:** no free walk, no endless mode, no photo mode in the menu (only a developer command), no builder, no walk for two.
-- **How often:** 1 negative review and 15 positive ones ask for such a mode: to walk with somebody (six: N162, P97, P303, P643, P670, P966), endless or random rooms (five: P142, P183, P359, P379, P383), an editor or shared maps (three: P19, P292, P493), a mode only for calm (P92), a photo mode (P288). Far more, 93 positive ones, simply want more levels or a second part (file 08, point 6).
+- **How often:** 1 negative review and 16 positive ones ask for such a mode: to walk with somebody (six: N162, P97, P303, P643, P670, P966), endless or random rooms (five: P142, P183, P359, P379, P383), an editor or shared maps (four: P19, P48, P292, P493), a mode only for calm (P92), a photo mode (P288). Far more, 93 positive ones, simply want more levels or a second part (file 08, point 6).
 - **Reason:** people like the place more than the route (our reading).
 - **Quote:** "Wonder if its possible to make a random generating backrooms themed game like this game but just generates its own strange worlds forever." (P142).
 - **For a new game:** plan one mode for returning players from the start.
@@ -206,7 +206,7 @@ The other points (11 to 18) are named by four negative reviews or fewer. The poi
 
 ### 22. Too straight, too easy
 
-- **What exactly:** for some it is no maze at all: nearly one line, and one simple rule beats it.
+- **What exactly:** for some it is no maze at all: nearly one line, and one simple rule beats it. The studio itself calls chapter 4 by far the most maze-like and chapters 5 and 6 less so (answer to N167).
 - **How often:** 13 of 327 negative reviews (4 %) and 3 of 999 positive ones; the exact opposite of point 20.
 - **Reason:** ways that always meet again take away the risk, and with it the pride of having found the way out (our reading; N35 says that many forks end in the same place).
 - **Quotes:** "The mazes are easily beaten by just going left" (N53). "I just wanted to get lost." (N103).
@@ -214,7 +214,7 @@ The other points (11 to 18) are named by four negative reviews or fewer. The poi
 
 ### 23. Looks bought or unfinished away from the pools
 
-- **What exactly:** tiles and water convince, but saunas, wood, brick and statues look cheap (N98, N222, N235, N236); some suspect ready-made models (N9, N10, N60, N112) or careless building in the late chapters (N52; P193, positive).
+- **What exactly:** tiles and water convince, but saunas, wood, brick and statues look cheap (N98, N222, N235, N236); some suspect ready-made models (N9, N60, N112; P9, positive, writes from own work with the same building blocks) or careless building in the late chapters (N52; P193, positive). The studio answered that the models are not pre-made: it makes all of them itself and also sells models of its own in the Unity shop (answer to N60, May 2024), so some players may know them from there (guess). Of saunas, wood and brick it says itself that they "could be improved upon" (answer to N235, December 2025).
 - **How often:** 19 of 327 negative reviews (6 %) and 5 of 999 positive ones. Against that, 373 positive and even 78 negative reviews praise the look (file 08, point 2).
 - **Reason:** the first material sets the measure for all others (our reading).
 - **Quote:** "But unfortunately other surfaces like wood or bricks feel very cheap." (N235).
@@ -226,15 +226,15 @@ The other points (11 to 18) are named by four negative reviews or fewer. The poi
 
 | Fault | Where | State |
 |---|---|---|
-| Resolution not kept, crash at start or on every chapter | PC 2024 (N12, N19, N138) | many repaired in 2024 |
-| Chapter 2 stays black | Linux, 2026 (N248, N282) | not found if repaired |
+| Picture size not kept; crash at the start of the game or of a chapter | PC: picture size 2024 (N19, N138); crashes in 2024 (N12, P17), July 2025 (N204) and March 2026 (N245, N250) | the picture size repaired in April 2024 (Steam news), though N138 is later; crashes were still reported two years after the release, not found if repaired |
+| Chapter 2 stays black | Linux, 2026 (N248, N282); on some Macs the game did not start at all or stayed black, June 2025 (N195 and the studio's answer) | not found if repaired |
 | 60 pictures a second before, barely 35 now; no update named | Steam Deck, February 2026 (N244, translated) | not found if repaired |
 | Drop in speed at each new part of a chapter | one PC (N209) | typical for loading (guess); not found if repaired |
 | Stuck: sauna stones in chapter 3, narrow dark gaps, chair at the end, double spiral slide | ch 0, 2, 3, 5, 6 | several repaired (patch notes) |
 | Cannot move after sitting in the tape room | ch 0 (N216, September 2025) | December 2025 repaired a trap in "a room with lots of chairs and a speaker" of Chapter 0, perhaps this one (guess) |
-| Light flickers, white dots | mostly no machine named; one Mac (P647), one Steam Deck (P737), one other handheld PC (P65) | two players: calmest with light on the lowest step (P206, P704) |
+| Light flickers, white dots | mostly no machine named; one Mac (P647), one Steam Deck (P737), one other handheld PC (P65) | two players: calmest with light on the lowest step (P206, P704), where the studio says the effect is off (answer to N153) |
 | Menu does not load | PS5 (Nov 2025, Jan 2026) | not found if repaired |
-| Broken shapes after level 1 (P600), stuck in walls (P379), caught at ladder tops (P414) | VR 2025 | the VR mode was rebuilt in December 2025; not found if each is repaired |
+| Broken shapes after level 1 (P600), stuck in walls (P379), caught at ladder tops (P414); crashes at the end or at the loading of a chapter (N268, P746, P969) | VR, 2025; the crashes May to December 2026 | the VR mode was rebuilt in December 2025; not found if each is repaired; the crashes named here were reported after that |
 
 ## Did an update make it worse?
 
@@ -246,7 +246,7 @@ The other points (11 to 18) are named by four negative reviews or fewer. The poi
 | April 2025 | 98 %, the best of all months | the opposite: the free Chapter 0 came out |
 | September 2025 | 96 % (4 negative; 5 read as text) | four of the five name a technical fault. N214 (Polish): after updates no level would start any more, only an error (translated) |
 | February 2026 | – | N244: the Steam Deck ran at 60 pictures a second before and barely 35 now (translated). It names no update; the one of 19 December 2025 changed the light system (the link is a guess) |
-| December 2026 (until the 25th) | 90 % (7 negative, 6 read as text) | no patch note for a year. Reasons in the texts: nothing to do or boring 4, not scary 2, too many figures and frights late in the game 2 (N298, N299), thrown out of the world in VR 1 (N300) |
+| December 2026 (until the 25th) | 90 % (7 negative, 6 read as text) | no patch note for a year. Reasons in the texts: nothing to do or boring 4, not scary 2, the late part leaves the pools or adds too many frights 2 (N298, N299), thrown out of the world in VR 1 (N300) |
 | Rewritten reviews | keep their first month | so the months above miss them. One of May 2024 turned negative over the Chapter 0 beta: "The new beta is trash" (N90). N213 (September 2025, apparently rewritten after 19 December 2025, as it points to the old version kept as a beta) now says "Graphics removed DLSS removed Nice reflections removed" above an earlier "AMAZING IN VR 11/10" |
 
 The shares come from Steam's own month list; the texts are sorted by the date in the review list, so a few fall into another month there.
@@ -270,4 +270,4 @@ The shares come from Steam's own month list; the texts are sorted by the date in
 1. In the first hour: they have seen what the game is and expect nothing new.
 2. In chapters 2 to 4: tired of rooms that repeat, or sick from the camera.
 3. In the middle chapters: lost, at the hidden passage of chapter 4 or among rooms that look alike.
-4. After chapter 6: many never finish Chapter 0 (its achievement: 13.7 %, against 35.5 % for chapter 6), although some reviewers call it the best part (P592, P639, P641).
+4. After chapter 6: many never finish Chapter 0 (its achievement on Steam: 13.7 %, against 35.5 % for chapter 6; many had stopped playing before it came out a year later (guess), for on PlayStation it is 21.0 against 34.6 %), although some reviewers call it the best part (P592, P639, P641).

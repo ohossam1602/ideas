@@ -153,8 +153,8 @@ Clean, bright, symmetrical and empty suggests that somebody looks after the plac
 ## What looks dated or weak today
 
 1. Mirror images that disappear at the screen edge; in VR they lie flat on the water (N235).
-2. Flickering light grains on wet tiles; players tie them to the light setting or to picture upscaling (P65, P206, P311, P704), and two found the lowest light setting the calmest (P206, P704).
-3. Brick, wood and sauna rooms look cheap next to the tiles (N98, N222, N235, N236; file 09, point 23).
+2. Flickering light grains on wet tiles; players tie them to the light setting or to picture upscaling (P65, P206, P311, P704), and two found the lowest light setting the calmest (P206, P704). The studio names the calculated bounce light as the cause; on the lowest step it is off (answer to N153).
+3. Brick, wood and sauna rooms look cheap next to the tiles (N98, N222, N235, N236; file 09, point 23); the studio agrees that they could be better (answer to N235).
 4. No body, no hands, no mirror image outside VR.
 5. The tape filter is no longer rare; many games in this field use it (file 10).
 
