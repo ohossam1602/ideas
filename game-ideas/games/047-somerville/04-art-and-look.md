@@ -24,7 +24,7 @@ Texture is only hinted at: a dry-brush stain, a crack, a wet patch. The makers n
 
 - **Father:** very tall and thin, small head, narrow shoulders, long legs. In `057-cold-room-window.jpg` he is about nine heads high (a real adult has seven to eight). One reviewer calls him "possibly the tallest protagonist". Black hair, full beard; first a red shirt, later a hooded pullover in dark red and black. Since the touch in the cellar one forearm is pale and carries small blue lights (`051-walker-turned-to-stone.jpg`).
 - **Mother:** red hair, grey jumper with a dark red mark; later an olive green jacket and cap. **Child:** orange dungarees, big head, short legs; later a blue jacket and cap (`058-power-shared-by-holding-hands.jpg`). **Dog:** white with tan patches, hard cut fur edges (`002-the-family-close-up.jpg`).
-- **Faces:** eyes, brows and beard, hardly more. Feeling comes from posture: bent back, hand on the belly, kneeling, holding on. Some critics find the faces empty (Slant, PC Gamer).
+- **Faces:** eyes, brows and beard, hardly more. Feeling comes from posture: bent back, hand on the belly, kneeling, holding on. WorthPlaying names the missing faces, as a matter of taste, and says that the hero shows few emotions; PC Gamer misses crying, screaming and affection.
 - **Drones:** a black ball with one white diamond. Six of them in a ring look like a school class (`022-drones-in-a-meeting.jpg`).
 - **Walkers:** folded dark plates, four legs, long tail, a wedge head whose tip is the lamp. You always see where they look (`037-walker-against-the-red-soldier.jpg`).
 - **Soldiers:** same people-size, told apart by outline and by small lights in their own colour (`085-kneeling-before-three-soldiers.jpg`).

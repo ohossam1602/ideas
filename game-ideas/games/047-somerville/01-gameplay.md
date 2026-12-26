@@ -114,7 +114,7 @@ Enemies are part of the staging, not a system. They stand where the scene needs 
 | 3, cellar after waking | Nothing tells you that you have a power, or which way the lamp should point |
 | 4, lake | You must pull a post, then use the boat as cover at once; the boat has a bug |
 | 4, well | Carry a bucket of liquid and lay a trail for the drones |
-| 5, light string and palm trees | The string must be wound round a trunk. Six reviews complain of it: three can't make it work (N157, N265, N500), three find it badly made or hard to see through (N208, N331, P1019) |
+| 5, light string and palm trees | The string must be wound round a trunk. Six reviews complain of it: three can't make it work (N157, N265, N500), three find it badly made, illogical or not intuitive (N208, N331, P1019) |
 | 6, mine door | Wheel springs back when it is turned a little too far |
 | 7, cart, ladder, lever | Several steps while two walkers watch |
 | 10, bus | Lift it with a jack, then crawl under it through the dark hole of the missing wheel |

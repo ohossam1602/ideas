@@ -718,3 +718,11 @@ Of the ten under "Story or end" only two speak of the end itself: N88 and N127.
 - **Pad trembles without end:** N21 P108 P260.
 - **Sums used in the manual:** the opening 31 + 25 = 56, blamed 11 + 7 = 18 · the end praised 51 + 7 = 58, blamed 58 + 91 = 149, a guide needed 95 + 43 = 138 · complaints about the dog 16 + 19 = 35, left behind 2 + 7 = 9 · scenes 15 + 4 = 19 · invasion praised 8 + 3 = 11 · too little music 10 + 11 = 21 · darkness 2 + 5 = 7 · caves and mine too long or dull 8 + 9 = 17 · stutter in the negative ones since 2024: 14 + 3 + 8 = 25 of 309 · 2022 as a whole (first week and rest, 150 negative ones): comparison with Inside 57 + 19 = 76, steering 49 + 14 = 63.
 
+
+## Corrections from the third check (2026-12-26)
+
+- **09-10, "a guide needed":** the 138 reviews on the list find the good end or the last talk too well hidden. 100 of them needed a guide or say that one is needed; the numbers are in `checks/047-3.md`.
+- **09-x3, yellow marks too loud:** six reviews, not two: N79 N517 P681 P749 P1141 P1247.
+- **Word list family, father, wife or parents, positive:** also P3 P124 P638 P690 P892 P1115 P1245 P1248, so 95.
+- **Word list dog:** also P437 P776 P906 P914 P960 (55 positive) and N66 (43 negative).
+- **Found by the samples, not added to the figures, because no rank and no share changes by more than a point:** 09-1 N233 (N185, N490 doubtful but plain) · 08-3 P494 · 08-4 P449 P959 P1050 P1082 · 08-5 N14 N486 · 08-16 P365 P505 P524 P864 P906.

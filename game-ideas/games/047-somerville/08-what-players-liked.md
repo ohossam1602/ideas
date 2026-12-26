@@ -1,6 +1,6 @@
 # Somerville: What players liked
 
-**Basis.** All reviews on Steam that contain text were read: 1,260 positive and 533 negative (Steam, collected 2026-12-25; 134 more hold only a word, a number or a sign). "How often" is the share of the 1,260 positive ones. Each review was read in full and marked by hand, and the marks were tested with word searches in all languages (second count, 2026-12-26). Only clear cases count; the review numbers behind every figure stand in `_work/counts.md`. "Name" or "use the word" marks a plain word search, which finds praise and blame alike. The press is kept apart: 73 short verdicts of critics on OpenCritic plus 29 full reviews. Quotes from other languages are translated and marked. The points keep their old numbers; by count the order is 1, 2, 3, 4, 5, 16, 10, 7, 11, 6, and then the others.
+**Basis.** All reviews on Steam that contain text were read: 1,260 positive and 533 negative (Steam, collected 2026-12-25; 134 more hold only a word, a number or a sign). "How often" is the share of the 1,260 positive ones. Each review was read in full and marked by hand, and the marks were tested with word searches in all languages (second count, 2026-12-26). Only clear cases count; the review numbers behind every figure stand in `_work/counts.md`. "Name" or "use the word" marks a plain word search, which finds praise and blame alike. The press is kept apart: 73 short verdicts of critics on OpenCritic plus 29 full reviews. Quotes from other languages are translated and marked. The points keep their old numbers; by count the order is 1, 2, 3, 4, 5, 16, 10, 7, 13 (family 19 and dog 19), 11, 6, and then the others.
 
 | Order | Point | Players | Press |
 |---|---|---|---|
@@ -63,7 +63,7 @@
 - **How often:** 56 reviews praise the beginning by itself, 25 of these although they don't recommend the game. 18 find it slow, weak or confusing.
 - **Why it works:** warm everyday life first, small jokes, then loss. You know the house, so its end hurts. And the first hero is a child who may touch everything.
 - **Players:** "That was the sickest intro of any game I've ever played." · "Starting off by playing as a baby" (named as the hook)
-- **Press:** best part for PC Gamer, Hey Poor Player and GameSpew, whose tester calls it one of the favourite openings ever.
+- **Press:** best part for PC Gamer, Hey Poor Player and GameSpew, whose tester calls it perhaps one of the favourite openings of recent years.
 - **For a new game:** the co-founder himself says that the first ten minutes must be amazing. Start with home, not with a catastrophe.
 
 ### 7. One clear, new rule: light melts, light hardens
@@ -96,7 +96,7 @@
 ### 10. The last act and its several endings
 
 - **What exactly:** dream home, own way seen again, talk with giants; five endings, one of them earned by listening.
-- **How often:** 208 positive and 115 negative reviews speak of the end. 58 praise it (51 and 7); 149 call it bad, rushed or too long (58 and 91), and 138 say that the good one can't be found without a guide (95 and 43; 09-2 and 09-10).
+- **How often:** 208 positive and 115 negative reviews speak of the end. 58 praise it (51 and 7); 149 call it bad, rushed or too long (58 and 91), and 138 find the good one too well hidden (95 and 43; 100 of them needed a guide or say that one is needed; 09-2 and 09-10).
 - **Why it works:** it asks a question that suits the whole game: do you shoot or listen? Who solved it, wants to play again with new eyes.
 - **Players:** "Once you understand, replay the game, you will suddenly see everything from a new angle!" · "Towards the ending i think my mouth was stuck open for an hour."
 - **Press:** Slant calls the last act the best of the game: "scary, strange, wondrous, and enthralling".
@@ -123,7 +123,7 @@
 ### 13. Family and dog
 
 - **What exactly:** hugging the child, holding hands to use the power, a dog who waits, whines and can be petted since December 2022.
-- **How often:** 87 positive reviews name family, father or wife, 50 the dog. 19 are moved by the bond of the family and 19 like the dog; 13 of these are glad that he can be petted. One gives the thumb up because of it, and one says that a thumb down is impossible for that reason.
+- **How often:** 95 positive reviews name family, father or wife, 55 the dog. 19 are moved by the bond of the family and 19 like the dog; 13 of these are glad that he can be petted. One gives the thumb up because of it, and one says that a thumb down is impossible for that reason.
 - **Why it works:** a father who looks for his child needs no explanation. Caring for a small animal makes the hero human.
 - **Players:** "I give it a like since now you can pet the dog" · "war of the worlds + dog"
 - **Press:** "The family bond forged in an opening scene, which is easily the highlight" (Hey Poor Player); Wccftech compares the warmth with Brothers.

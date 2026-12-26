@@ -85,6 +85,7 @@
 | Hero floats, falls through the floor | Dream, chapter 13 | November 2022 | Single reports | Load again |
 | Keyboard without function, dead A key | everywhere | November 2022 | Repaired by hotfix and Patch 4 | Choose "Keyboard & Mouse" in the options |
 | Pad trembles without end | Dream, chapter 13 | November 2022 | Better since Patch 1 and 4 | |
+| The last talk may not accept a right answer (not proven: a wrong answer looks the same) | Finale, chapter 14 | N32, N45, N65, N178, TechRaptor | Not settled; P329 failed with a guide in hand | |
 
 - **The reason:** free physics decide over story steps. A boat, a rope and a cart can go wrong in a hundred ways, and no one looks whether the step can still be done.
 - **Players:** "there still is a borderline game breaking bug early on, where broken physics on high FPS prevent you from crossing a river."
@@ -111,9 +112,9 @@
 
 ### 10. Hardly anybody finds the good ending alone
 
-- **What exactly:** the last talk needs nine signs in the right order. Their meaning is hidden in blinking drones and child drawings. Nothing ever tells you that this is a language.
-- **How often:** 43 of 533 (8 %), plus 95 kind ones (8 %), say that the good end or the last talk can't be found without a guide.
-- **The reason:** with one power you can say one word only; the second comes late; there are few drones to try it on; the finale is the first test.
+- **What exactly:** the last talk needs seven to nine signs in the right order, each of three flashes (01, section 3). Their meaning is hidden in blinking drones and child drawings. Nothing ever tells you that this is a language.
+- **How often:** 43 of 533 (8 %), plus 95 kind ones (8 %), find the good end or the last talk too well hidden; 100 of them needed a guide or say that one is needed.
+- **The reason:** with one power you can say one word only; the second comes late; there are few drones to try it on; the finale is the first test. Four players even took it for faulty (N32, N45, N65, N178), and TechRaptor could not get it to work.
 - **Players:** "To get the good ending, you have to understand an alien language" · "I believe most of players will have either Resignation or Resignation Reprise endings"
 - **Press:** TheSixthAxis guesses that nearly all will look it up on the web; Niche Gamer finds the way "unfairly cryptic".
 - **For a new game:** teach the first word in chapter one with a clear reward, and use it in ordinary puzzles.
@@ -121,7 +122,7 @@
 ### 11. The hero, the family and the dog stay cold
 
 - **What exactly:** he shows no joy or fear; the reunion is short; he leaves the dog without a look; the dog comes and goes as if by magic and has no use in play. Three players miss him in the endings (N111, N305, P660), but he stands in at least three of the five (02, section 9).
-- **How often:** 42 of 533 (8 %), plus 31. 32 negative ones find the hero or the family cold; 19 complain about the dog, 7 of them because he is left behind. 42 negative reviews name the dog at all.
+- **How often:** 42 of 533 (8 %), plus 31. 32 negative ones find the hero or the family cold; 19 complain about the dog, 7 of them because he is left behind. 43 negative reviews name the dog at all.
 - **The reason:** no face play, no voice, few shared deeds. The game builds a promise in the first chapter and drops it.
 - **Players:** "He shows absolutely no concern when he leaves his only companion, the dog, behind" · "how the game trains you to ignore the dog"
 - **Press:** "strangely apathetic" (PC Gamer); Geeks & Com would have liked to use the family members in play.
@@ -210,7 +211,7 @@ A run button · a jump or crouch · a use for the dog · a real use of the colou
 
 | Point | Critics | Players |
 |---|---|---|
-| Last act | Split: best part or loss of focus | 58 reviews praise it, 149 blame it, 138 needed a guide or say that one is needed |
+| Last act | Split: best part or loss of focus | 58 reviews praise it, 149 blame it, 138 find the good end too well hidden, 100 of them needed a guide or say that one is needed |
 | Technical state | Judged hard (test copies before Patch 1) | Forgiven later |
 | Slow walking | Seldom a main point | 14 to 22 % of the negative reviews in every year |
 | Price | Hardly named (test copies and Game Pass; guess) | Often named |

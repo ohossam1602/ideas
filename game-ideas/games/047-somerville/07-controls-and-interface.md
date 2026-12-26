@@ -37,7 +37,7 @@ So the whole game needs **one stick and three buttons**. That is its best point 
 | Element | Where | Picture |
 |---|---|---|
 | Small sign for the use button | Only at the first things in the prologue, once | none found |
-| "LT \| RT" at the bottom | Cannon in chapter 12 | `074-trigger-prompt-in-the-cannon.jpg` |
+| "LT \| RT" above the middle vessel | Cannon in chapter 12 | `074-trigger-prompt-in-the-cannon.jpg` |
 | A command to hold two buttons at once | Air strip in chapter 13, when the soldier in purple gives the power. Only one guide tells of it: "Hold both bumpers, the one screen command will pop up" (Gamer Journalist) | none found |
 | Names of the makers | On the kitchen wall, as part of the room | `008-credits-on-the-kitchen-wall.jpg` |
 
@@ -70,7 +70,7 @@ So the whole game needs **one stick and three buttons**. That is its best point 
 3. Each power comes with one table lamp and one heap.
 4. After that there is no text and no help button. Whoever misses the short sign at the start has to try all buttons (players, 2022 and 2025).
 
-Players are split. "90% of the gameplay problems could be solved with UI prompts" (player who does not recommend it); others praise the clean picture and would hate any sign.
+Players are split. "90% of the gameplay problems could be solved with UI prompts" (player who does not recommend it); twelve kind reviews praise the clean picture (08-12), and six of both groups find even the yellow marks too loud (N79, N517, P681, P749, P1141, P1247).
 
 ## 6. Saving
 

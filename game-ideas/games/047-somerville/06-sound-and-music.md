@@ -30,7 +30,7 @@ Where "Cerquone" is named as the source, it means the audio director's interview
 |---|---|---|
 | Drive home and opening titles | sombre, serene piano; the main theme, heard again in the end titles | TheGamer, Finger Guns; N108. "the opening theme especially is a masterpiece" (P377) |
 | Start of a chapter, now and then | a quiet ambient piece | N79 |
-| On the way | calm and beautiful, or slightly tense; melancholy synthesizers that give way to a piano | P883, P1157 (both translated from Russian) |
+| On the way | calm and beautiful, or slightly tense; melancholy synthesizers that give way to a piano | P883; P1157, who names no place (both translated from Russian) |
 | Chases and action | driving electronic music (P883); muffled electronic noises (P10, translated from Spanish); it raises the tension where a beam can kill you (WorthPlaying) | as named. Against it: N436 heard none in the action scenes, N158 misses it in intense moments |
 | Shelter of chapter 9 | a piano while you walk through the camp | Gamer Journalist; N113 likes the music there |
 
@@ -106,7 +106,7 @@ Sound is the third most praised thing, after the look (46 %) and the story with 
 | Too little music | GameSpew; 21 reviews, three of them for action scenes |
 | Errors: sounds stop or go on in the next scene, wind of falling that never ends, water at double volume, loops with a hard cut | GameSkinny, Gamer Journalist, Finger Guns, a German player |
 | No captions for sounds were found, though a clue may be only audible (PCGamingWiki leaves the entry empty; the PlayStation shop lists "basic subtitles") | own finding |
-| Pad trembles without end near the last chapter | three players (N21, P108, P260); improved in Patch 1 and 4 |
+| Pad trembles without end, near the last chapter or all the time | three players (N21 and P260 near the end, P108 all the time); improved in Patch 1 and 4 |
 
 ## 7. Lessons for a new game
 

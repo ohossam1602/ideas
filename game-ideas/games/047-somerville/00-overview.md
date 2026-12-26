@@ -62,7 +62,7 @@ The scores say one thing clearly: critics and players are split. The same game i
 - **No words at all.** No talk, no text, no map, no health bar, no task list. Story and rules come through pictures, sound and gestures.
 - **The view is built like a film.** Tiny people in huge landscapes. The look is what players praise most: 574 of 1,260 positive reviews (own count, 08-1).
 - **You begin as the toddler.** The first minutes are a small climb through your own kitchen, and later you tidy up the mess as the father.
-- **The ending is a talk.** The colour sentences that small drones flash along the way are the language of the last scene. Few players notice this without help (138 reviews say that the good end needs a guide, 09-10); in our eyes that is the game's best idea and its biggest failure at the same time.
+- **The ending is a talk.** The colour sentences that small drones flash along the way are the language of the last scene. Few players notice this without help (138 reviews find the good end too well hidden, 100 of them needed a guide or say that one is needed, 09-10); in our eyes that is the game's best idea and its biggest failure at the same time.
 - **An unheroic hero.** He is thin, slow, coughs, is afraid and never fights with a weapon.
 
 ## The loops

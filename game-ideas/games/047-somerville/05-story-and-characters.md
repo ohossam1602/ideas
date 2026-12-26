@@ -81,7 +81,7 @@ Quiet, sad, a little absurd. The jokes are small and never break the mood: the c
 4. Known places return changed in chapter 13.
 
 **Breaks**
-1. The language is too well hidden: 138 reviews say that the good end or the last talk can't be found without a guide (09-10). That most players never learn that a language exists is our guess. The finale then feels like a guessing game.
+1. The language is too well hidden: 138 reviews say so of the good end or the last talk, and 100 of them needed a guide or say that one is needed (09-10). That most players never learn that a language exists is our guess. The finale then feels like a guessing game.
 2. The best emotional goal, finding the family, is reached after about two thirds. "the game should've ended after finding your family" (player).
 3. The dream in 13 repeats its trick too often.
 4. The hero shows almost nothing. "he doesn't emote in any way shape or form" (player).
