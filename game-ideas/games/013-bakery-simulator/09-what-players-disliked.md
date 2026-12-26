@@ -2,7 +2,7 @@
 
 **Base:** all 786 bad Steam reviews with usable text (861 bad ones in all, May 2022 to December 2026) and the complaints inside the 1,425 good ones, read one by one. Each review was marked with every point it names, and the figures were counted from these marks on 2026-12-26; one review can stand under several points, so they cannot be added up. The 309 reviews of one word or sign are not in the figures. Review numbers behind each figure, years and hours: `_work/counts.md`. "Helpful" is the number of helpful votes on Steam on 2026-12-25. Quotes from other languages are marked as translated. Steam keeps the date and the hours of the first text; some reviews were changed later.
 
-**When people gave a bad mark:** half of the bad reviews were written after less than 4.1 hours of play, 38 percent within the first two hours (the time in which Steam gives the money back), 25 percent after ten hours or more. 69 of the 786 are marked as refunded. So the game loses people at two places: in the first evening, and near the end.
+**When people gave a bad mark:** half of the bad reviews were written after less than 4.1 hours of play, 38 percent within the first two hours (the time in which Steam gives the money back), 25 percent after ten hours or more. 69 of the 786 are marked as refunded. So the game loses people all along the way: 301 of the bad reviews were written in the first two hours, 292 between two and ten hours, 193 later. The reasons change with the hours (see Why people stopped playing, below).
 
 **A bad mark is often no "no" to the game:** 209 of the 786 bad reviews call it good or fun all the same, and 186 of these 209 name a fault, lost work or the studio that left.
 
@@ -14,24 +14,24 @@
 | 6. Always the same, soon at the end | 98 | 200 |
 | 3. Driving | 104 | 188 |
 | 2. Thrown back to the old bakery, lost work | 123 | 86 |
-| 16. Not worth the full price | 96 | 92 |
-| 8. Machines and scores not explained | 64 | 122 |
+| 16. Not worth the full price | 105 | 94 |
+| 8. Machines and scores not explained | 64 | 123 |
 | 5. Left alone by the studio | 122 | 36 |
-| 18. Slow and stuttering | 69 | 69 |
+| 18. Slow and stuttering | 71 | 74 |
 | 4. Tutorial or new game blocked | 93 | 29 |
 | 15. Missing comfort | 69 | 50 |
 | 7. Exact clicking, clumsy handling | 65 | 52 |
 | 12. Bad translation | 39 | 58 |
-| 9. Huge orders by hand | 11 | 70 |
-| 14. Too simple for people who know bread | 33 | 34 |
+| 9. Huge orders by hand | 12 | 71 |
+| 14. Too simple for people who know bread | 33 | 36 |
 | 10. Motion blur, dizziness | 35 | 29 |
 | 11. No shop of your own | 18 | 42 |
 | 19. Too easy, too few orders | 30 | 26 |
-| 20. Feels unfinished | 33 | 14 |
+| 20. Feels unfinished | 34 | 15 |
 | 13. Money | 7 | 22 |
 | 17. The last bakery is badly laid out | 10 | 16 |
 
-Counted in bad reviews alone, faults, lost work, the silence of the studio and the driving lead. The good reviews put repetition and driving right behind the faults: these are probably the things people forgive.
+Counted in bad reviews alone, faults, lost work, the silence of the studio, the price and the driving lead. The good reviews put repetition and driving right behind the faults: these are probably the things people forgive.
 
 **Did it get better?** Share of the bad reviews of each year (141, 131, 214, 156 and 144 reviews) that name the point:
 
@@ -112,7 +112,7 @@ Only the driving was really taken out of the way: the courier has been open from
 
 ### 5. Left alone by the studio
 
-**What:** the last patch with published notes came eight weeks after release. In August 2022 the publisher wrote that the studio had finished its support (quoted in N114). Yet its answers to reviews went on promising: new content and a longer game (to N116, review of September 2022), "working on an update that will fix these bugs" (to N319, review of May 2024), and the game was "not in the status of abandoned, but completed" (to P698, review of May 2024). Players do not agree on the last update: July 2022 (N42, N708) or 2023 (N350, and P1149 names November 2023, the month of the Xbox version); what an update of 2023 changed is not known. P1118 wrote in October 2025 that the crashes of the summer were gone and thanked the makers; whether the game or the computer had changed is not known either. The Steam posts since then are only adverts for other games, while new console versions were sold.
+**What:** the last patch with published notes came eight weeks after release. In August 2022 the publisher wrote that the studio had finished its support (quoted in N114). Yet its answers to reviews went on promising: new content and a longer game (to N116, review of September 2022), "working on an update that will fix these bugs" (to N319, review of May 2024), and the game was "not in the status of abandoned, but completed" (to P698, review of May 2024). Players do not agree on the last update: July 2022 (N42; N708 of May 2026 says "almost 4 years ago") or 2023 (N350, and P1149 names November 2023, the month of the Xbox version); what an update of 2023 changed is not known. P1118 wrote in October 2025 that the crashes of the summer were gone and thanked the makers; whether the game or the computer had changed is not known either. The Steam posts since then only advertise: other games, bundles, sales and the new console versions of this one.
 **How often:** 122 bad and 36 good reviews; 52 of the 122 also call the game good or fun.
 **Reason:** players feel that the money was taken and the work dropped (N124, N346). The publisher gave its own reason: the game was made by "just a few people whose contract ended" (answer to N98, review of August 2022), and with the budget it could not have been made better (answer to N93, translated).
 - N124 mocks the change from "your opinions matter and we want to make a good game" to "Money grab successfull, Abort!"
@@ -123,7 +123,7 @@ Only the driving was really taken out of the way: the courier has been open from
 ### 6. Nothing left to do, and always the same
 
 **What:** each order is the same chain with another flour. At level 30, with all machines bought, no new aim appears. Money keeps growing without a use.
-**How often:** 98 bad and 200 good reviews. That it is always the same stands in 70 bad and 104 good ones, half of those bad ones within about three hours; that nothing is left to do, that it is too short or has no aim in 40 and 119, most of them after ten hours or more. More content of any kind is asked for in 11 and 86, partly the same reviews.
+**How often:** 98 bad and 200 good reviews. That it is always the same stands in 70 bad and 104 good ones, half of those bad ones within about three hours; that nothing is left to do, that it is too short or has no aim in 40 and 120, most of them after ten hours or more. More content of any kind is asked for in 11 and 86, partly the same reviews.
 **Reason:** three things end at the same time: unlocks, client tracks and purchases. The machines also take away the only thing you did by hand (P60, P1197).
 - "bout as deep as a puddle" (N704, 12 helpful)
 - "when you reach full reputation with all restaurants, there isn't much else to do" (P200)
@@ -136,7 +136,7 @@ Only the driving was really taken out of the way: the courier has been open from
 ### 7. Exact clicking and clumsy handling
 
 **What:** tiny hit areas for trays, crates, muffin cups, bins; one click counts twice or not at all; the pointer must be exactly on the small sign. Many only say that the handling is clumsy.
-**How often:** 65 bad and 52 good reviews: exact clicking in 31 and 30, clumsy handling in general in 37 and 25. Seven of the ten magazines name it, too (GameGrin, Indie Game Reviewer, Gamereactor, ZdobywcyGier.eu, TheXboxHub, Cat with Monocle, Gamecell).
+**How often:** 65 bad and 52 good reviews: exact clicking in 31 and 30, clumsy handling in general in 37 and 25. Nine of the ten magazines name it, too, all but Game*Spark.
 **Reason:** the spot that takes a click is tiny, so a piece has to be set down exactly while the clock runs (N503); others put it down to bad hit boxes and haste (N246).
 - "approaching the baking tray from 70 different angles just to get the game to allow me to place my dough" (N635)
 - "LET ME PUT THE DAMN SILVER BIN DOWN WITHOUT HAVING TO CLICK 50 TIMES" (N202)
@@ -148,7 +148,7 @@ Only the driving was really taken out of the way: the courier has been open from
 ### 8. Nobody explains the machines or the score
 
 **What:** after the first day no lesson for silo, press, divider, rounder, liquid arm, doughnut paddles, spices. The result card gives a percentage but no reason.
-**How often:** 64 bad and 122 good reviews. Ten more bad ones and a good one find the tutorial itself wordy or tedious.
+**How often:** 64 bad and 123 good reviews. Ten more bad ones and a good one find the tutorial itself wordy or tedious.
 **Reason:** all teaching was put into the first bun. The studio relied on the help book: key H at a machine opens its page (Steam diary no. 96; answer to N5, review of 4 May 2022). Some are content with it (P1034, P1286), others find it of no use (P1181, TheXboxHub).
 - "poor explanations is the yeast of this game's issues" (N755)
 - "When I buy a new machine it takes me a ten minutes google search just to figure out how to change a setting on it" (N730)
@@ -160,7 +160,7 @@ Only the driving was really taken out of the way: the courier has been open from
 ### 9. Orders for 70 croissants by hand
 
 **What:** orders grow with the level up to 99 pieces, not with your machines. Croissants are hand work, one puzzle for each piece, until the baguette machine rolls them (which the game never says). Bagels and pretzels have no forming machine at all; for bagels the divider can at least cut the dough (guide G1).
-**How often:** 11 bad and 70 good reviews. Too much hand work for one order is named in 9 and 59, the missing machine for bagels and pretzels in 5 and 25. The croissant shock is a running joke.
+**How often:** 12 bad and 71 good reviews. Too much hand work for one order is named in 10 and 60, the missing machine for bagels and pretzels in 5 and 25. The croissant shock is a running joke.
 **Reason:** the size of an order follows your level and not your equipment: late in the game "they only come in HUGE batches" (N63, on croissants).
 - "PLEASE DON'T ACCEPT THE 70 CROISSANTS MISSION WITHOUT THE AUTO ROLLER" (P193, 72 helpful)
 - "you will actually cut them 32 times and then you will do minigame 32 times" (P1415)
@@ -183,7 +183,7 @@ Only the driving was really taken out of the way: the courier has been open from
 ### 11. Not a bakery, but a supplier
 
 **What:** no counter, no shop window, no guests. You work for logos.
-**How often:** 18 bad and 42 good reviews miss it or ask for it, about 30 of the good ones as a plain wish. Twelve more say without blame that you are a supplier or a bread factory. Japanese players call it a subcontractor for bakeries (N9, N15, P770, translated).
+**How often:** 18 bad and 42 good reviews miss it or ask for it, about 30 of the good ones as a plain wish. Thirteen more say without blame that you are a supplier or a bread factory. Japanese players call it a subcontractor for bakeries (N9, N15, P770, translated).
 **Reason:** the title promises a bakery, and everybody carries a picture of one: smell, bell at the door, people.
 - "A bakery simulator in which you do not even have a sales counter" (N8, translated)
 - P255 (translated) feels locked in between three tables and an oven, as in a prison.
@@ -194,7 +194,7 @@ Only the driving was really taken out of the way: the courier has been open from
 ### 12. A translation nobody checked
 
 **What:** machine translation in many languages, worst in Chinese, right in the tutorial.
-**How often:** 39 bad and 58 good reviews, 73 of these 97 in Chinese, the second largest language of the reviews.
+**How often:** 39 bad and 58 good reviews, 73 of these 97 in Chinese, which with English is the most common language of the reviews.
 **Was it mended?** Hardly. The publisher said sorry and promised to check the Chinese text (answer to P57, review of 5 May 2022); nine bad and 13 good reviews of 2026 still name bad or missing translation.
 **Reason:** players call it plain machine translation (N1, N646), so furniture, titles and bread names come out wrong.
 
@@ -222,11 +222,11 @@ Only the driving was really taken out of the way: the courier has been open from
 ### 14. Too simple for people who know bread
 
 **What:** all ingredients in at once, no resting, no folding, no cooling; only the baguette gets cuts in its crust (N308); the shaping puzzle has nothing to do with dough.
-**How often:** 33 bad and 34 good reviews. Steps that are missing or wrong are named in 17 and 16, empty or silly shaping puzzles in 19 and 19. Nine of them miss the resting of the dough (N180, N289, P8, P119, P127, P134, P217, P318, P1074); P86 and P520 see that it is missing and are glad that nobody has to wait for dough in a game.
+**How often:** 33 bad and 36 good reviews. Steps that are missing or wrong are named in 17 and 16, empty or silly shaping puzzles in 19 and 21. Nine of them miss the resting of the dough (N180, N289, P8, P119, P127, P134, P217, P318, P1074); P86 and P520 see that it is missing and are glad that nobody has to wait for dough in a game.
 **Reason:** the game calls itself a simulator, so people who bake measure it against the trade, where the rising of the dough is the heart of the work (P8, P119).
 - P8 (translated, 80 helpful, a working baker): the most important part, letting the dough rise, is simply not there; and nobody takes trays from the oven with bare hands.
 - N289 (translated) calls it bread without fermentation.
-- N65 (60 helpful) calls the puzzles "irrelevant mini games"; Multiplayer.it, TheXboxHub and Gamecell find the puzzles dull, too. The publisher answered N65 that the game is meant as a casual simulator and that a very realistic one would be a much bigger game and cost more (review of 10 June 2022).
+- N65 (60 helpful) calls the puzzles "irrelevant mini games"; Multiplayer.it, SECTOR.sk, TheXboxHub and Gamecell find the puzzles dull, too. The publisher answered N65 that the game is meant as a casual simulator and that a very realistic one would be a much bigger game and cost more (review of 10 June 2022).
 
 **For a new game:** resting time is not empty time. It is the reason to prepare in the evening and to be curious in the morning.
 
@@ -240,7 +240,7 @@ Only the driving was really taken out of the way: the courier has been open from
 ### 16. Not worth the full price
 
 **What:** 15.99 dollars for 6 to 12 hours with many faults. The publisher thinks the price fair and counts it in hours: for a player with 27 hours less than half a dollar each (answer to N98, review of August 2022).
-**How often:** 96 bad and 92 good reviews say so; even a player who recommends it writes "Wait for sale" (P356). The other side of it, 163 good reviews that find it worth the sale price, is 08-12.
+**How often:** 105 bad and 94 good reviews say so; even a player who recommends it writes "Wait for sale" (P356). The other side of it, 160 good reviews that find it worth the sale price, is 08-12.
 **Reason:** players set the full price against the faults (N387) and against the weakest part, the drive (N704).
 - "I couldn't imagine paying full price." (N704)
 - "I would definitely not pay full price for this game" (N714)
@@ -260,7 +260,7 @@ Only the driving was really taken out of the way: the courier has been open from
 ### 18. Slow and stuttering
 
 **What:** the picture stutters, above all in the city and when a loaded cart is moved; long loading between kitchen and city; a computer that runs hot in one small room.
-**How often:** 69 bad and 69 good reviews. 32 of the bad ones were written within two hours.
+**How often:** 71 bad and 74 good reviews. 32 of the bad ones were written within two hours.
 **Was it mended?** In part. The patch of 28 June 2022 names a smoother city and a steadier picture in all three bakeries, and the publisher told N43 that the trouble was fixed. Newer reports are about the city (N418, 2024), a loaded cart that freezes the picture for some seconds in the third bakery (N387, P1314, P1370) and a game that is "almost unplayable" for one player (N441, November 2024).
 **Reason:** many loose things at once, many lamps and shiny floors; nobody outside has measured it (guess).
 - "currently bogged down by constant stuttering when you move the camera at all" (N66, on a very fast graphics card, June 2022)
@@ -277,14 +277,14 @@ Only the driving was really taken out of the way: the courier has been open from
 - "weird mobile game tier time gating for no reason, can only do one order per day" (N422)
 - "I miss the challenge after a while" (P68)
 - P900 (translated) asks for more orders a day: one is too dull.
-- Others want exactly this slowness: P1094 takes one order a day by choice, and point 08-2 shows how many come for the calm.
+- Others want exactly this slowness (see P1094 in 08-3, and point 08-2).
 
 **For a new game:** a second small order from the second day for those who want it. Difficulty is a choice for each order, never a rule for the whole game.
 
 ### 20. It feels unfinished
 
 **What:** players call it a bare frame, an early-access game or a demo: big plans can be seen, but they stop half-way.
-**How often:** 33 bad and 14 good reviews; 14 of the bad ones after ten hours or more.
+**How often:** 34 bad and 15 good reviews; 15 of the bad ones after ten hours or more.
 **Reason:** the last bakery has machines and room for more than the game ever asks (P1034), and it was sold as finished. The publisher holds against it: "completed", not abandoned (answer to P698, review of May 2024).
 - "This game needs more time in the oven." (N73)
 - "it feels like there was bigger plans for this game that never happened" (P1034)
@@ -309,7 +309,7 @@ Only the driving was really taken out of the way: the courier has been open from
 | Timer of the oven stops at 80 seconds (P915) | Rack oven | Watch it yourself |
 | Used muffin tins stay in the air and slow the game (N164) | Large orders | Restart |
 | American units count wrong (N218, N240, N574) | Silos | Use metric |
-| An achievement stays shut (8 bad and 16 good reviews, for example N389, P702, P1209, P1212, P1263), often the one for owning all machines | Late | It can come late, after a restart (P1181). Two have hidden conditions: "all machine upgrades" needs the ingredient shelf at its best, the ones for orders need your own driving (P1243) |
+| An achievement stays shut (10 bad and 16 good reviews, for example N389, P702, P1209, P1212, P1263), often the one for owning all machines | Late | It can come late, after a restart (P1181). Two have hidden conditions: "all machine upgrades" needs the ingredient shelf at its best, the ones for orders need your own driving (P1243) |
 
 Key 6, key 7, "skip day" and "restart the game" are named in review after review as the first aid. That is the clearest sign of all.
 
@@ -331,7 +331,7 @@ Key 6, key 7, "skip day" and "restart the game" are named in review after review
 | Mode without a clock | 3 | 2 |
 | Photo mode, a close look at the bread | 3 | 0 |
 
-The publisher answered some of these wishes in 2022. Own recipes: never promised, "far different mechanic from what is in the game" (to N74). No clock: refused, because it gives challenge and realism (to P271). Bigger things in general: "more like DLC or a sequel" (to P173). To N2 it even spoke of cakes to bake in the late game, which never existed. (Dates of the reviews: June, June and May 2022, 4 May 2022; the answers carry no date of their own.)
+The publisher answered some of these wishes in 2022. Own recipes: never promised, "far different mechanic from what is in the game" (to N74). No clock: refused (see point 15). Bigger things in general: only as an add-on or a second game (see point 6). To N2 it even spoke of cakes to bake in the late game, which never existed. (Dates of the reviews: June, June and May 2022, 4 May 2022; the answers carry no date of their own.)
 
 ## Updates that made it worse
 

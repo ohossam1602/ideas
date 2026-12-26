@@ -4,9 +4,9 @@
 
 **How it was counted.** Each review got a code for every point it names, whether the mark is good or bad. A code is given only for what the review says, not for what can be guessed. "Bad game" without a reason gets no point. Joke-only reviews have a code of their own and belong to no point. One review can stand under many points, so the figures must not be added up. The figures come from the code lists by script.
 
-**How sure.** One reader gave the codes. A word search in many languages was laid over them for calm, driving, price, translation, dizziness, support, addiction, music and sounds, spices, speed, graphics, lost progress, repetition and bakers; every hit without a code was looked at again, and eight codes were changed (for example P1045 and N387, whose carts freeze the picture). A second reader would draw some borders differently, so a difference of a few reviews between two points means nothing.
+**How sure.** One reader gave the codes. In the third check a second reader read 719 of the reviews in full and changed the codes of 69 (`checks/013-3.md`). A word search in many languages was laid over them for calm, driving, price, translation, dizziness, support, addiction, music and sounds, spices, speed, graphics, lost progress, repetition and bakers; every hit without a code was looked at again, and eight codes were changed (for example P1045 and N387, whose carts freeze the picture). A second reader would draw some borders differently, so a difference of a few reviews between two points means nothing.
 
-**Texts that are no independent witnesses.** They are counted like all others, but should not carry a statement alone: P1190 repeats the text of P60 and that of N304; P401 repeats sentences of GameGrin and Indie Game Reviewer; P544, P778 and P1277 share one text; P704 says that its text was made by a machine, and P72, P712, P1197 and P1395 read like that.
+**Texts that are no independent witnesses.** They are counted like all others, but should not carry a statement alone: P1190 repeats the text of P60 and that of N304; P401 repeats sentences of GameGrin and Indie Game Reviewer; P544, P778 and P1277 share one text; P1300 is nearly word for word a translation of P1249; P704 says that its text was made by a machine, and P72, P712, P1197 and P1395 read like that.
 
 **Hours and dates** belong to the day the review was first written. Some texts were changed later (for example P26, P33, P54, P87, P146), so "after X hours" is the time of the first text.
 
@@ -30,24 +30,24 @@ Good reviews of the 1,425, bad reviews of the 786. "Short" is the number among t
 | 09-5 Left alone by the studio | 122 | 15.5 % | 36 | 2.5 % | 0 |
 | 09-6 Always the same, soon at the end | 98 | 12.5 % | 200 | 14.0 % | 4 |
 | - always the same | 70 | 8.9 % | 104 | 7.3 % | 4 |
-| - nothing left, too short, no aim | 40 | 5.1 % | 119 | 8.4 % | 0 |
+| - nothing left, too short, no aim | 40 | 5.1 % | 120 | 8.4 % | 0 |
 | 09-7 Exact clicking, clumsy handling | 65 | 8.3 % | 52 | 3.6 % | 1 |
 | - exact clicking | 31 | 3.9 % | 30 | 2.1 % | 0 |
 | - handling clumsy in general | 37 | 4.7 % | 25 | 1.8 % | 1 |
-| 09-8 Not explained | 64 | 8.1 % | 122 | 8.6 % | 2 |
-| 09-9 Huge orders by hand | 11 | 1.4 % | 70 | 4.9 % | 0 |
-| - orders too big for hand work | 9 | 1.1 % | 59 | 4.1 % | 0 |
+| 09-8 Not explained | 64 | 8.1 % | 123 | 8.6 % | 2 |
+| 09-9 Huge orders by hand | 12 | 1.5 % | 71 | 5.0 % | 0 |
+| - orders too big for hand work | 10 | 1.3 % | 60 | 4.2 % | 0 |
 | - miss a bagel or pretzel machine | 5 | 0.6 % | 25 | 1.8 % | 0 |
 | 09-10 Blur, dizzy, narrow view | 35 | 4.5 % | 29 | 2.0 % | 1 |
 | 09-11 No shop of your own | 18 | 2.3 % | 42 | 2.9 % | 0 |
-| - say it without blame (not counted in the point) | 0 | 0.0 % | 12 | 0.8 % | 0 |
+| - say it without blame (not counted in the point) | 0 | 0.0 % | 13 | 0.9 % | 0 |
 | 09-12 Translation | 39 | 5.0 % | 58 | 4.1 % | 4 |
 | 09-13 Money | 7 | 0.9 % | 22 | 1.5 % | 0 |
 | - stuck without money | 4 | 0.5 % | 5 | 0.4 % | 0 |
 | - too much money, too fast | 3 | 0.4 % | 18 | 1.3 % | 0 |
-| 09-14 Too simple for people who know bread | 33 | 4.2 % | 34 | 2.4 % | 0 |
+| 09-14 Too simple for people who know bread | 33 | 4.2 % | 36 | 2.5 % | 0 |
 | - steps missing or baking not real | 17 | 2.2 % | 16 | 1.1 % | 0 |
-| - shaping puzzles weak | 19 | 2.4 % | 19 | 1.3 % | 0 |
+| - shaping puzzles weak | 19 | 2.4 % | 21 | 1.5 % | 0 |
 | 09-15 Missing comfort | 69 | 8.8 % | 50 | 3.5 % | 0 |
 | - no cloud save | 8 | 1.0 % | 4 | 0.3 % | 0 |
 | - keys, mouse speed | 16 | 2.0 % | 4 | 0.3 % | 0 |
@@ -56,13 +56,13 @@ Good reviews of the 1,425, bad reviews of the 786. "Short" is the number among t
 | - gamepad | 2 | 0.3 % | 5 | 0.4 % | 0 |
 | - play without the clock | 2 | 0.3 % | 3 | 0.2 % | 0 |
 | - other comfort | 35 | 4.5 % | 33 | 2.3 % | 0 |
-| 09-16 Not worth the full price | 96 | 12.2 % | 92 | 6.5 % | 0 |
+| 09-16 Not worth the full price | 105 | 13.4 % | 94 | 6.6 % | 0 |
 | 09-17 Room badly laid out | 10 | 1.3 % | 16 | 1.1 % | 0 |
-| 09-18 Slow and stuttering (new) | 69 | 8.8 % | 69 | 4.8 % | 3 |
+| 09-18 Slow and stuttering (new) | 71 | 9.0 % | 74 | 5.2 % | 3 |
 | 09-19 Too easy, too few orders (new) | 30 | 3.8 % | 26 | 1.8 % | 0 |
 | - too easy | 16 | 2.0 % | 13 | 0.9 % | 0 |
 | - too few orders a day, slow start | 15 | 1.9 % | 14 | 1.0 % | 0 |
-| 09-20 Feels unfinished (new) | 33 | 4.2 % | 14 | 1.0 % | 0 |
+| 09-20 Feels unfinished (new) | 34 | 4.3 % | 15 | 1.1 % | 0 |
 | **Complaints and wishes without a point of their own** | | | | | |
 | - more content | 11 | 1.4 % | 86 | 6.0 % | 0 |
 | - cakes, biscuits, icing | 3 | 0.4 % | 25 | 1.8 % | 0 |
@@ -74,17 +74,17 @@ Good reviews of the 1,425, bad reviews of the 786. "Short" is the number among t
 | - time pressure too hard | 5 | 0.6 % | 8 | 0.6 % | 0 |
 | - poor graphics | 6 | 0.8 % | 9 | 0.6 % | 0 |
 | - music or sound bad | 5 | 0.6 % | 4 | 0.3 % | 0 |
-| - automation takes the play away | 3 | 0.4 % | 9 | 0.6 % | 0 |
+| - automation takes the play away | 3 | 0.4 % | 10 | 0.7 % | 0 |
 | - tutorial wordy or tedious | 10 | 1.3 % | 1 | 0.1 % | 0 |
-| - achievement does not open | 8 | 1.0 % | 16 | 1.1 % | 0 |
+| - achievement does not open | 10 | 1.3 % | 16 | 1.1 % | 0 |
 | - no story, no people | 1 | 0.1 % | 9 | 0.6 % | 0 |
 | - a patch made it worse | 8 | 1.0 % | 0 | 0.0 % | 0 |
 | - too much waiting | 2 | 0.3 % | 0 | 0.0 % | 0 |
 | - no fun, no reason given | 26 | 3.3 % | 5 | 0.4 % | 12 |
-| 08-1 The work itself | 38 | 4.8 % | 131 | 9.2 % | 7 |
-| 08-2 Calm | 19 | 2.4 % | 226 | 15.9 % | 6 |
+| 08-1 The work itself | 38 | 4.8 % | 132 | 9.3 % | 7 |
+| 08-2 Calm | 20 | 2.5 % | 227 | 15.9 % | 6 |
 | 08-3 From two hands to a factory | 14 | 1.8 % | 140 | 9.8 % | 0 |
-| - machines take the play away (the "but") | 3 | 0.4 % | 9 | 0.6 % | 0 |
+| - machines take the play away (the "but") | 3 | 0.4 % | 10 | 0.7 % | 0 |
 | 08-4 Watching dough become bread | 5 | 0.6 % | 74 | 5.2 % | 0 |
 | - look of dough, bread, oven | 5 | 0.6 % | 57 | 4.0 % | 0 |
 | - makes hungry, makes you want to bake | 0 | 0.0 % | 25 | 1.8 % | 0 |
@@ -92,20 +92,20 @@ Good reviews of the 1,425, bad reviews of the 786. "Short" is the number among t
 | 08-6 Several orders | 4 | 0.5 % | 26 | 1.8 % | 0 |
 | 08-7 Secret spice | 3 | 0.4 % | 18 | 1.3 % | 0 |
 | 08-8 Clients give something back | 0 | 0.0 % | 7 | 0.5 % | 0 |
-| 08-9 Forgiving | 3 | 0.4 % | 22 | 1.5 % | 0 |
-| 08-10 True to life | 3 | 0.4 % | 90 | 6.3 % | 0 |
+| 08-9 Forgiving | 3 | 0.4 % | 23 | 1.6 % | 0 |
+| 08-10 True to life | 3 | 0.4 % | 91 | 6.4 % | 0 |
 | - writer works or worked in a bakery or pastry trade (any verdict) | 2 | 0.3 % | 17 | 1.2 % | 0 |
-| 08-11 Easy to finish completely | 6 | 0.8 % | 66 | 4.6 % | 0 |
-| 08-12 The price in a sale | 12 | 1.5 % | 163 | 11.4 % | 1 |
-| - price found fair without speaking of a sale (not counted in the point) | 0 | 0.0 % | 37 | 2.6 % | 1 |
+| 08-11 Easy to finish completely | 5 | 0.6 % | 65 | 4.6 % | 0 |
+| 08-12 The price in a sale | 14 | 1.8 % | 160 | 11.2 % | 1 |
+| - price found fair without speaking of a sale (not counted in the point) | 1 | 0.1 % | 37 | 2.6 % | 1 |
 | 08-13 Small sounds and jokes | 3 | 0.4 % | 15 | 1.1 % | 1 |
 | - music praised (not counted in the point) | 5 | 0.6 % | 21 | 1.5 % | 0 |
 | 08-14 Silly driving | 14 | 1.8 % | 69 | 4.8 % | 0 |
 | 08-15 A studio that listened | 3 | 0.4 % | 32 | 2.2 % | 0 |
-| 08-16 Good to look at (new) | 20 | 2.5 % | 83 | 5.8 % | 0 |
-| 08-17 Hours fly by (new) | 11 | 1.4 % | 93 | 6.5 % | 7 |
+| 08-16 Good to look at (new) | 20 | 2.5 % | 84 | 5.9 % | 0 |
+| 08-17 Hours fly by (new) | 11 | 1.4 % | 95 | 6.7 % | 7 |
 | 08-18 Easy to learn (new) | 4 | 0.5 % | 73 | 5.1 % | 2 |
-| 08-19 The idea (new) | 78 | 9.9 % | 22 | 1.5 % | 0 |
+| 08-19 The idea (new) | 82 | 10.4 % | 38 | 2.7 % | 0 |
 | **Praise without a point of its own** | | | | | |
 | - good or fun in general | 209 | 26.6 % | 1130 | 79.3 % | 141 |
 | - faults are funny | 2 | 0.3 % | 8 | 0.6 % | 0 |
@@ -132,10 +132,10 @@ Number and, behind it, the share of all reviews of that column.
 | 09-5 Left alone by the studio | 34 (24 %) | 26 (20 %) | 25 (12 %) | 27 (17 %) | 10 (7 %) | 2 (1 %) | 5 (2 %) | 14 (4 %) | 8 (3 %) | 7 (4 %) |
 | 09-6 Always the same, soon at the end | 26 (18 %) | 15 (11 %) | 22 (10 %) | 17 (11 %) | 18 (12 %) | 52 (13 %) | 36 (16 %) | 53 (14 %) | 33 (14 %) | 26 (14 %) |
 | - always the same | 19 (13 %) | 9 (7 %) | 13 (6 %) | 14 (9 %) | 15 (10 %) | 19 (5 %) | 19 (9 %) | 28 (7 %) | 19 (8 %) | 19 (10 %) |
-| - nothing left, too short, no aim | 11 (8 %) | 8 (6 %) | 10 (5 %) | 5 (3 %) | 6 (4 %) | 35 (9 %) | 21 (10 %) | 33 (9 %) | 19 (8 %) | 11 (6 %) |
+| - nothing left, too short, no aim | 11 (8 %) | 8 (6 %) | 10 (5 %) | 5 (3 %) | 6 (4 %) | 35 (9 %) | 21 (10 %) | 33 (9 %) | 19 (8 %) | 12 (6 %) |
 | 09-7 Exact clicking, clumsy handling | 10 (7 %) | 12 (9 %) | 16 (7 %) | 10 (6 %) | 17 (12 %) | 11 (3 %) | 10 (5 %) | 10 (3 %) | 11 (5 %) | 10 (5 %) |
-| 09-8 Not explained | 11 (8 %) | 9 (7 %) | 17 (8 %) | 13 (8 %) | 14 (10 %) | 26 (7 %) | 16 (7 %) | 28 (7 %) | 29 (12 %) | 23 (12 %) |
-| 09-9 Huge orders by hand | 2 (1 %) | 1 (1 %) | 4 (2 %) | 4 (3 %) | 0 (0 %) | 20 (5 %) | 13 (6 %) | 17 (4 %) | 13 (5 %) | 7 (4 %) |
+| 09-8 Not explained | 11 (8 %) | 9 (7 %) | 17 (8 %) | 13 (8 %) | 14 (10 %) | 26 (7 %) | 16 (7 %) | 28 (7 %) | 29 (12 %) | 24 (13 %) |
+| 09-9 Huge orders by hand | 2 (1 %) | 1 (1 %) | 4 (2 %) | 4 (3 %) | 1 (1 %) | 21 (5 %) | 13 (6 %) | 17 (4 %) | 13 (5 %) | 7 (4 %) |
 | - miss a bagel or pretzel machine | 1 (1 %) | 1 (1 %) | 3 (1 %) | 0 (0 %) | 0 (0 %) | 7 (2 %) | 6 (3 %) | 3 (1 %) | 5 (2 %) | 4 (2 %) |
 | 09-10 Blur, dizzy, narrow view | 6 (4 %) | 4 (3 %) | 9 (4 %) | 7 (4 %) | 9 (6 %) | 2 (1 %) | 6 (3 %) | 8 (2 %) | 5 (2 %) | 8 (4 %) |
 | 09-11 No shop of your own | 9 (6 %) | 0 (0 %) | 7 (3 %) | 1 (1 %) | 1 (1 %) | 19 (5 %) | 7 (3 %) | 10 (3 %) | 3 (1 %) | 3 (2 %) |
@@ -143,32 +143,32 @@ Number and, behind it, the share of all reviews of that column.
 | 09-13 Money | 1 (1 %) | 1 (1 %) | 2 (1 %) | 1 (1 %) | 2 (1 %) | 10 (3 %) | 3 (1 %) | 3 (1 %) | 5 (2 %) | 1 (1 %) |
 | - stuck without money | 1 (1 %) | 1 (1 %) | 1 (0 %) | 0 (0 %) | 1 (1 %) | 4 (1 %) | 0 (0 %) | 0 (0 %) | 1 (0 %) | 0 (0 %) |
 | - too much money, too fast | 0 (0 %) | 0 (0 %) | 1 (0 %) | 1 (1 %) | 1 (1 %) | 7 (2 %) | 3 (1 %) | 3 (1 %) | 4 (2 %) | 1 (1 %) |
-| 09-14 Too simple for people who know bread | 12 (9 %) | 11 (8 %) | 6 (3 %) | 3 (2 %) | 1 (1 %) | 20 (5 %) | 5 (2 %) | 5 (1 %) | 2 (1 %) | 2 (1 %) |
+| 09-14 Too simple for people who know bread | 12 (9 %) | 11 (8 %) | 6 (3 %) | 3 (2 %) | 1 (1 %) | 21 (5 %) | 6 (3 %) | 5 (1 %) | 2 (1 %) | 2 (1 %) |
 | 09-15 Missing comfort | 12 (9 %) | 14 (11 %) | 18 (8 %) | 14 (9 %) | 11 (8 %) | 22 (6 %) | 9 (4 %) | 6 (2 %) | 8 (3 %) | 5 (3 %) |
-| 09-16 Not worth the full price | 12 (9 %) | 23 (18 %) | 29 (14 %) | 13 (8 %) | 19 (13 %) | 8 (2 %) | 19 (9 %) | 32 (8 %) | 25 (10 %) | 8 (4 %) |
+| 09-16 Not worth the full price | 13 (9 %) | 24 (18 %) | 29 (14 %) | 16 (10 %) | 23 (16 %) | 8 (2 %) | 19 (9 %) | 32 (8 %) | 25 (10 %) | 10 (5 %) |
 | 09-17 Room badly laid out | 3 (2 %) | 3 (2 %) | 0 (0 %) | 4 (3 %) | 0 (0 %) | 6 (2 %) | 0 (0 %) | 5 (1 %) | 2 (1 %) | 3 (2 %) |
-| 09-18 Slow and stuttering (new) | 18 (13 %) | 12 (9 %) | 21 (10 %) | 7 (4 %) | 11 (8 %) | 24 (6 %) | 10 (5 %) | 16 (4 %) | 12 (5 %) | 7 (4 %) |
+| 09-18 Slow and stuttering (new) | 19 (13 %) | 12 (9 %) | 22 (10 %) | 7 (4 %) | 11 (8 %) | 25 (6 %) | 11 (5 %) | 18 (5 %) | 13 (5 %) | 7 (4 %) |
 | 09-19 Too easy, too few orders (new) | 10 (7 %) | 4 (3 %) | 6 (3 %) | 5 (3 %) | 5 (3 %) | 14 (4 %) | 2 (1 %) | 5 (1 %) | 4 (2 %) | 1 (1 %) |
-| 09-20 Feels unfinished (new) | 10 (7 %) | 10 (8 %) | 6 (3 %) | 3 (2 %) | 4 (3 %) | 4 (1 %) | 4 (2 %) | 3 (1 %) | 2 (1 %) | 1 (1 %) |
-| 08-1 The work itself | 11 (8 %) | 5 (4 %) | 6 (3 %) | 10 (6 %) | 6 (4 %) | 41 (10 %) | 9 (4 %) | 25 (7 %) | 21 (9 %) | 35 (19 %) |
-| 08-2 Calm | 4 (3 %) | 2 (2 %) | 6 (3 %) | 4 (3 %) | 3 (2 %) | 60 (15 %) | 28 (13 %) | 62 (16 %) | 36 (15 %) | 40 (22 %) |
+| 09-20 Feels unfinished (new) | 9 (6 %) | 11 (8 %) | 7 (3 %) | 3 (2 %) | 4 (3 %) | 5 (1 %) | 4 (2 %) | 3 (1 %) | 2 (1 %) | 1 (1 %) |
+| 08-1 The work itself | 11 (8 %) | 5 (4 %) | 6 (3 %) | 10 (6 %) | 6 (4 %) | 41 (10 %) | 9 (4 %) | 25 (7 %) | 22 (9 %) | 35 (19 %) |
+| 08-2 Calm | 4 (3 %) | 2 (2 %) | 6 (3 %) | 4 (3 %) | 4 (3 %) | 61 (15 %) | 28 (13 %) | 62 (16 %) | 36 (15 %) | 40 (22 %) |
 | 08-3 From two hands to a factory | 3 (2 %) | 2 (2 %) | 4 (2 %) | 3 (2 %) | 2 (1 %) | 45 (11 %) | 19 (9 %) | 30 (8 %) | 25 (10 %) | 21 (11 %) |
 | 08-4 Watching dough become bread | 4 (3 %) | 0 (0 %) | 0 (0 %) | 1 (1 %) | 0 (0 %) | 21 (5 %) | 11 (5 %) | 18 (5 %) | 10 (4 %) | 14 (8 %) |
 | 08-5 Many recipes | 0 (0 %) | 2 (2 %) | 0 (0 %) | 1 (1 %) | 1 (1 %) | 19 (5 %) | 5 (2 %) | 16 (4 %) | 9 (4 %) | 5 (3 %) |
 | 08-6 Several orders | 0 (0 %) | 1 (1 %) | 0 (0 %) | 2 (1 %) | 1 (1 %) | 8 (2 %) | 1 (0 %) | 6 (2 %) | 6 (2 %) | 5 (3 %) |
 | 08-7 Secret spice | 1 (1 %) | 1 (1 %) | 1 (0 %) | 0 (0 %) | 0 (0 %) | 8 (2 %) | 1 (0 %) | 4 (1 %) | 4 (2 %) | 1 (1 %) |
 | 08-8 Clients give something back | 0 (0 %) | 0 (0 %) | 0 (0 %) | 0 (0 %) | 0 (0 %) | 4 (1 %) | 1 (0 %) | 1 (0 %) | 0 (0 %) | 1 (1 %) |
-| 08-9 Forgiving | 1 (1 %) | 0 (0 %) | 0 (0 %) | 2 (1 %) | 0 (0 %) | 8 (2 %) | 1 (0 %) | 4 (1 %) | 3 (1 %) | 6 (3 %) |
-| 08-10 True to life | 1 (1 %) | 0 (0 %) | 1 (0 %) | 0 (0 %) | 1 (1 %) | 24 (6 %) | 15 (7 %) | 21 (6 %) | 13 (5 %) | 17 (9 %) |
-| 08-11 Easy to finish completely | 0 (0 %) | 1 (1 %) | 2 (1 %) | 1 (1 %) | 2 (1 %) | 2 (1 %) | 12 (5 %) | 22 (6 %) | 17 (7 %) | 13 (7 %) |
-| 08-12 The price in a sale | 0 (0 %) | 0 (0 %) | 5 (2 %) | 3 (2 %) | 4 (3 %) | 1 (0 %) | 15 (7 %) | 55 (15 %) | 49 (20 %) | 43 (23 %) |
+| 08-9 Forgiving | 1 (1 %) | 0 (0 %) | 0 (0 %) | 2 (1 %) | 0 (0 %) | 8 (2 %) | 1 (0 %) | 4 (1 %) | 4 (2 %) | 6 (3 %) |
+| 08-10 True to life | 1 (1 %) | 0 (0 %) | 1 (0 %) | 0 (0 %) | 1 (1 %) | 25 (6 %) | 15 (7 %) | 21 (6 %) | 13 (5 %) | 17 (9 %) |
+| 08-11 Easy to finish completely | 0 (0 %) | 1 (1 %) | 2 (1 %) | 1 (1 %) | 1 (1 %) | 2 (1 %) | 11 (5 %) | 22 (6 %) | 17 (7 %) | 13 (7 %) |
+| 08-12 The price in a sale | 0 (0 %) | 1 (1 %) | 6 (3 %) | 3 (2 %) | 4 (3 %) | 1 (0 %) | 15 (7 %) | 54 (14 %) | 49 (20 %) | 41 (22 %) |
 | 08-13 Small sounds and jokes | 2 (1 %) | 0 (0 %) | 1 (0 %) | 0 (0 %) | 0 (0 %) | 8 (2 %) | 2 (1 %) | 2 (1 %) | 2 (1 %) | 1 (1 %) |
 | 08-14 Silly driving | 7 (5 %) | 0 (0 %) | 4 (2 %) | 3 (2 %) | 0 (0 %) | 31 (8 %) | 8 (4 %) | 13 (3 %) | 9 (4 %) | 8 (4 %) |
 | 08-15 A studio that listened | 3 (2 %) | 0 (0 %) | 0 (0 %) | 0 (0 %) | 0 (0 %) | 30 (8 %) | 0 (0 %) | 0 (0 %) | 2 (1 %) | 0 (0 %) |
-| 08-16 Good to look at (new) | 9 (6 %) | 2 (2 %) | 4 (2 %) | 2 (1 %) | 3 (2 %) | 27 (7 %) | 12 (5 %) | 15 (4 %) | 15 (6 %) | 14 (8 %) |
-| 08-17 Hours fly by (new) | 2 (1 %) | 1 (1 %) | 4 (2 %) | 2 (1 %) | 2 (1 %) | 26 (7 %) | 17 (8 %) | 28 (7 %) | 11 (5 %) | 11 (6 %) |
+| 08-16 Good to look at (new) | 9 (6 %) | 2 (2 %) | 4 (2 %) | 2 (1 %) | 3 (2 %) | 27 (7 %) | 12 (5 %) | 15 (4 %) | 16 (7 %) | 14 (8 %) |
+| 08-17 Hours fly by (new) | 2 (1 %) | 1 (1 %) | 4 (2 %) | 2 (1 %) | 2 (1 %) | 26 (7 %) | 17 (8 %) | 29 (8 %) | 11 (5 %) | 12 (6 %) |
 | 08-18 Easy to learn (new) | 2 (1 %) | 1 (1 %) | 1 (0 %) | 0 (0 %) | 0 (0 %) | 24 (6 %) | 12 (5 %) | 19 (5 %) | 12 (5 %) | 6 (3 %) |
-| 08-19 The idea (new) | 23 (16 %) | 12 (9 %) | 12 (6 %) | 15 (10 %) | 16 (11 %) | 11 (3 %) | 2 (1 %) | 7 (2 %) | 2 (1 %) | 0 (0 %) |
+| 08-19 The idea (new) | 21 (15 %) | 12 (9 %) | 15 (7 %) | 16 (10 %) | 18 (12 %) | 18 (5 %) | 4 (2 %) | 9 (2 %) | 7 (3 %) | 0 (0 %) |
 
 ## By hours played at the first text
 
@@ -188,10 +188,10 @@ Number and, behind it, the share of all reviews of that column.
 | 09-5 Left alone by the studio | 22 (7 %) | 50 (17 %) | 50 (26 %) | 1 (0 %) | 11 (2 %) | 24 (4 %) |
 | 09-6 Always the same, soon at the end | 32 (11 %) | 32 (11 %) | 34 (18 %) | 17 (8 %) | 67 (10 %) | 116 (21 %) |
 | - always the same | 29 (10 %) | 24 (8 %) | 17 (9 %) | 17 (8 %) | 37 (6 %) | 50 (9 %) |
-| - nothing left, too short, no aim | 5 (2 %) | 11 (4 %) | 24 (12 %) | 0 (0 %) | 37 (6 %) | 82 (15 %) |
+| - nothing left, too short, no aim | 5 (2 %) | 11 (4 %) | 24 (12 %) | 0 (0 %) | 37 (6 %) | 83 (15 %) |
 | 09-7 Exact clicking, clumsy handling | 23 (8 %) | 29 (10 %) | 13 (7 %) | 6 (3 %) | 22 (3 %) | 24 (4 %) |
-| 09-8 Not explained | 18 (6 %) | 31 (11 %) | 15 (8 %) | 17 (8 %) | 60 (9 %) | 45 (8 %) |
-| 09-9 Huge orders by hand | 0 (0 %) | 3 (1 %) | 8 (4 %) | 3 (1 %) | 28 (4 %) | 39 (7 %) |
+| 09-8 Not explained | 18 (6 %) | 31 (11 %) | 15 (8 %) | 17 (8 %) | 60 (9 %) | 46 (8 %) |
+| 09-9 Huge orders by hand | 0 (0 %) | 4 (1 %) | 8 (4 %) | 4 (2 %) | 28 (4 %) | 39 (7 %) |
 | - miss a bagel or pretzel machine | 0 (0 %) | 3 (1 %) | 2 (1 %) | 1 (0 %) | 7 (1 %) | 17 (3 %) |
 | 09-10 Blur, dizzy, narrow view | 26 (9 %) | 6 (2 %) | 3 (2 %) | 9 (4 %) | 7 (1 %) | 13 (2 %) |
 | 09-11 No shop of your own | 6 (2 %) | 7 (2 %) | 5 (3 %) | 10 (4 %) | 14 (2 %) | 18 (3 %) |
@@ -199,32 +199,32 @@ Number and, behind it, the share of all reviews of that column.
 | 09-13 Money | 0 (0 %) | 6 (2 %) | 1 (1 %) | 3 (1 %) | 10 (2 %) | 9 (2 %) |
 | - stuck without money | 0 (0 %) | 4 (1 %) | 0 (0 %) | 1 (0 %) | 2 (0 %) | 2 (0 %) |
 | - too much money, too fast | 0 (0 %) | 2 (1 %) | 1 (1 %) | 2 (1 %) | 8 (1 %) | 8 (1 %) |
-| 09-14 Too simple for people who know bread | 21 (7 %) | 5 (2 %) | 7 (4 %) | 11 (5 %) | 12 (2 %) | 11 (2 %) |
+| 09-14 Too simple for people who know bread | 21 (7 %) | 5 (2 %) | 7 (4 %) | 12 (5 %) | 13 (2 %) | 11 (2 %) |
 | 09-15 Missing comfort | 28 (9 %) | 29 (10 %) | 12 (6 %) | 7 (3 %) | 28 (4 %) | 15 (3 %) |
-| 09-16 Not worth the full price | 28 (9 %) | 37 (13 %) | 31 (16 %) | 8 (4 %) | 38 (6 %) | 46 (8 %) |
+| 09-16 Not worth the full price | 31 (10 %) | 40 (14 %) | 34 (18 %) | 9 (4 %) | 38 (6 %) | 47 (9 %) |
 | 09-17 Room badly laid out | 1 (0 %) | 3 (1 %) | 6 (3 %) | 1 (0 %) | 5 (1 %) | 10 (2 %) |
-| 09-18 Slow and stuttering (new) | 32 (11 %) | 19 (7 %) | 18 (9 %) | 15 (7 %) | 23 (4 %) | 31 (6 %) |
+| 09-18 Slow and stuttering (new) | 32 (11 %) | 20 (7 %) | 19 (10 %) | 16 (7 %) | 25 (4 %) | 33 (6 %) |
 | 09-19 Too easy, too few orders (new) | 13 (4 %) | 13 (4 %) | 4 (2 %) | 6 (3 %) | 15 (2 %) | 5 (1 %) |
-| 09-20 Feels unfinished (new) | 8 (3 %) | 11 (4 %) | 14 (7 %) | 2 (1 %) | 5 (1 %) | 7 (1 %) |
-| 08-1 The work itself | 6 (2 %) | 16 (5 %) | 16 (8 %) | 17 (8 %) | 65 (10 %) | 49 (9 %) |
-| 08-2 Calm | 4 (1 %) | 6 (2 %) | 9 (5 %) | 27 (12 %) | 116 (18 %) | 83 (15 %) |
+| 09-20 Feels unfinished (new) | 7 (2 %) | 12 (4 %) | 15 (8 %) | 3 (1 %) | 5 (1 %) | 7 (1 %) |
+| 08-1 The work itself | 6 (2 %) | 16 (5 %) | 16 (8 %) | 17 (8 %) | 66 (10 %) | 49 (9 %) |
+| 08-2 Calm | 4 (1 %) | 7 (2 %) | 9 (5 %) | 27 (12 %) | 116 (18 %) | 84 (15 %) |
 | 08-3 From two hands to a factory | 0 (0 %) | 7 (2 %) | 7 (4 %) | 5 (2 %) | 60 (9 %) | 75 (14 %) |
 | 08-4 Watching dough become bread | 2 (1 %) | 0 (0 %) | 3 (2 %) | 8 (4 %) | 33 (5 %) | 33 (6 %) |
 | 08-5 Many recipes | 0 (0 %) | 2 (1 %) | 2 (1 %) | 4 (2 %) | 27 (4 %) | 23 (4 %) |
 | 08-6 Several orders | 0 (0 %) | 2 (1 %) | 2 (1 %) | 0 (0 %) | 9 (1 %) | 17 (3 %) |
 | 08-7 Secret spice | 0 (0 %) | 1 (0 %) | 2 (1 %) | 0 (0 %) | 10 (2 %) | 8 (1 %) |
 | 08-8 Clients give something back | 0 (0 %) | 0 (0 %) | 0 (0 %) | 0 (0 %) | 3 (0 %) | 4 (1 %) |
-| 08-9 Forgiving | 0 (0 %) | 2 (1 %) | 1 (1 %) | 5 (2 %) | 10 (2 %) | 7 (1 %) |
-| 08-10 True to life | 3 (1 %) | 0 (0 %) | 0 (0 %) | 7 (3 %) | 40 (6 %) | 43 (8 %) |
-| 08-11 Easy to finish completely | 0 (0 %) | 2 (1 %) | 4 (2 %) | 1 (0 %) | 28 (4 %) | 37 (7 %) |
-| 08-12 The price in a sale | 1 (0 %) | 6 (2 %) | 5 (3 %) | 21 (9 %) | 67 (10 %) | 75 (14 %) |
+| 08-9 Forgiving | 0 (0 %) | 2 (1 %) | 1 (1 %) | 5 (2 %) | 11 (2 %) | 7 (1 %) |
+| 08-10 True to life | 3 (1 %) | 0 (0 %) | 0 (0 %) | 7 (3 %) | 40 (6 %) | 44 (8 %) |
+| 08-11 Easy to finish completely | 0 (0 %) | 2 (1 %) | 3 (2 %) | 1 (0 %) | 27 (4 %) | 37 (7 %) |
+| 08-12 The price in a sale | 1 (0 %) | 7 (2 %) | 6 (3 %) | 21 (9 %) | 67 (10 %) | 72 (13 %) |
 | 08-13 Small sounds and jokes | 2 (1 %) | 1 (0 %) | 0 (0 %) | 2 (1 %) | 8 (1 %) | 5 (1 %) |
 | 08-14 Silly driving | 1 (0 %) | 8 (3 %) | 5 (3 %) | 13 (6 %) | 30 (5 %) | 26 (5 %) |
 | 08-15 A studio that listened | 2 (1 %) | 0 (0 %) | 1 (1 %) | 12 (5 %) | 11 (2 %) | 9 (2 %) |
-| 08-16 Good to look at (new) | 7 (2 %) | 6 (2 %) | 7 (4 %) | 12 (5 %) | 34 (5 %) | 37 (7 %) |
-| 08-17 Hours fly by (new) | 1 (0 %) | 4 (1 %) | 6 (3 %) | 4 (2 %) | 48 (7 %) | 41 (8 %) |
+| 08-16 Good to look at (new) | 7 (2 %) | 6 (2 %) | 7 (4 %) | 12 (5 %) | 34 (5 %) | 38 (7 %) |
+| 08-17 Hours fly by (new) | 1 (0 %) | 4 (1 %) | 6 (3 %) | 4 (2 %) | 48 (7 %) | 43 (8 %) |
 | 08-18 Easy to learn (new) | 1 (0 %) | 1 (0 %) | 2 (1 %) | 17 (8 %) | 35 (5 %) | 21 (4 %) |
-| 08-19 The idea (new) | 23 (8 %) | 27 (9 %) | 28 (15 %) | 5 (2 %) | 8 (1 %) | 9 (2 %) |
+| 08-19 The idea (new) | 21 (7 %) | 28 (10 %) | 33 (17 %) | 6 (3 %) | 18 (3 %) | 14 (3 %) |
 
 ## Which reviews stand behind each figure
 
@@ -257,7 +257,7 @@ Number and, behind it, the share of all reviews of that column.
 
 - **all** (98 bad, 200 good, 4 short): every review of the parts below, each once.
 - **always the same** (70 bad, 104 good, 4 short): N2 N3 N10 N15 N17 N19 N22 N32 N39 N49 N54 N56 N82 N90 N93 N98 N107 N115 N139 N143 N172 N182 N188 N196 N204 N230 N255 N266 N285 N308 N337 N388 N399 N419 N421 N430 N461 N467 N472 N473 N474 N494 N517 N535 N536 N544 N551 N554 N558 N561 N571 N574 N582 N610 N636 N655 N656 N659 N669 N671 N690 N704 N714 N720 N721 N750 N769 N772 N777 N784; P21 P122 P127 P155 P194 P196 P200 P207 P210 P225 P255 P285 P290 P295 P303 P315 P356 P363 P373 P411 P450 P454 P464 P470 P487 P490 P497 P498 P502 P528 P534 P551 P561 P562 P574 P579 P597 P617 P632 P635 P641 P648 P651 P671 P673 P697 P709 P712 P723 P725 P732 P737 P738 P747 P765 P767 P768 P782 P816 P884 P886 P900 P903 P918 P952 P964 P1007 P1008 P1009 P1034 P1038 P1051 P1065 P1091 P1097 P1103 P1104 P1134 P1140 P1144 P1158 P1175 P1181 P1197 P1205 P1243 P1249 P1277 P1278 P1300 P1310 P1317 P1320 P1324 P1328 P1351 P1354 P1356 P1372 P1402 P1403 P1413 P1415 P1422; M5 M10 M18 M20.
-- **nothing left, too short, no aim** (40 bad, 119 good, 0 short): N12 N15 N28 N81 N92 N98 N102 N115 N116 N117 N139 N157 N163 N174 N188 N194 N196 N232 N261 N286 N308 N315 N320 N333 N350 N372 N410 N457 N468 N494 N539 N571 N572 N642 N656 N672 N689 N690 N715 N769; P29 P60 P65 P72 P87 P103 P105 P107 P120 P145 P173 P183 P184 P190 P195 P200 P206 P208 P219 P230 P253 P257 P293 P294 P297 P303 P312 P317 P333 P338 P349 P362 P366 P378 P394 P402 P427 P434 P438 P453 P465 P482 P487 P490 P495 P513 P514 P530 P542 P543 P545 P551 P555 P574 P601 P614 P629 P632 P639 P641 P650 P651 P664 P675 P690 P695 P719 P723 P737 P760 P798 P801 P805 P839 P853 P855 P858 P869 P875 P884 P890 P903 P914 P915 P916 P918 P975 P984 P992 P1015 P1025 P1034 P1050 P1062 P1082 P1102 P1104 P1110 P1121 P1134 P1139 P1157 P1175 P1190 P1197 P1218 P1226 P1235 P1249 P1259 P1268 P1278 P1341 P1342 P1351 P1389 P1407 P1422 P1423.
+- **nothing left, too short, no aim** (40 bad, 120 good, 0 short): N12 N15 N28 N81 N92 N98 N102 N115 N116 N117 N139 N157 N163 N174 N188 N194 N196 N232 N261 N286 N308 N315 N320 N333 N350 N372 N410 N457 N468 N494 N539 N571 N572 N642 N656 N672 N689 N690 N715 N769; P29 P60 P65 P72 P87 P103 P105 P107 P120 P145 P173 P183 P184 P190 P195 P200 P206 P208 P219 P230 P253 P257 P293 P294 P297 P303 P312 P317 P333 P338 P349 P362 P366 P378 P394 P402 P427 P434 P438 P453 P465 P482 P487 P490 P495 P513 P514 P530 P542 P543 P545 P551 P555 P574 P601 P614 P629 P632 P639 P641 P650 P651 P664 P675 P690 P695 P719 P723 P737 P760 P798 P801 P805 P839 P853 P855 P858 P869 P875 P884 P890 P903 P914 P915 P916 P918 P975 P984 P992 P1015 P1025 P1034 P1050 P1062 P1082 P1102 P1104 P1110 P1121 P1134 P1139 P1157 P1175 P1190 P1197 P1218 P1226 P1235 P1249 P1259 P1268 P1278 P1300 P1341 P1342 P1351 P1389 P1407 P1422 P1423.
 
 ### 09-7 Exact clicking, clumsy handling
 
@@ -267,12 +267,12 @@ Number and, behind it, the share of all reviews of that column.
 
 ### 09-8 Not explained
 
-- **all** (64 bad, 122 good, 2 short): N1 N3 N22 N24 N33 N35 N46 N63 N82 N102 N137 N149 N156 N158 N184 N191 N218 N239 N242 N269 N280 N294 N295 N298 N309 N342 N347 N350 N385 N388 N389 N404 N425 N458 N462 N470 N485 N487 N496 N498 N518 N525 N535 N561 N583 N588 N600 N602 N612 N615 N646 N647 N671 N673 N703 N709 N730 N734 N735 N739 N755 N756 N760 N766; P19 P26 P28 P30 P36 P59 P86 P107 P112 P122 P128 P133 P136 P164 P180 P187 P203 P217 P236 P251 P297 P304 P319 P322 P384 P389 P431 P463 P471 P490 P499 P538 P542 P549 P551 P560 P562 P570 P574 P597 P607 P617 P623 P629 P640 P645 P657 P665 P675 P696 P718 P726 P744 P746 P777 P803 P808 P820 P823 P840 P854 P867 P873 P877 P898 P919 P922 P981 P993 P996 P1001 P1002 P1005 P1014 P1017 P1027 P1034 P1051 P1065 P1077 P1078 P1084 P1106 P1130 P1139 P1140 P1141 P1150 P1156 P1158 P1175 P1176 P1177 P1181 P1185 P1213 P1218 P1222 P1223 P1240 P1241 P1243 P1247 P1257 P1260 P1263 P1287 P1288 P1297 P1309 P1314 P1316 P1344 P1354 P1363 P1377 P1381 P1394 P1398 P1401 P1413 P1418; M135 M137.
+- **all** (64 bad, 123 good, 2 short): N1 N3 N22 N24 N33 N35 N46 N63 N82 N102 N137 N149 N156 N158 N184 N191 N218 N239 N242 N269 N280 N294 N295 N298 N309 N342 N347 N350 N385 N388 N389 N404 N425 N458 N462 N470 N485 N487 N496 N498 N518 N525 N535 N561 N583 N588 N600 N602 N612 N615 N646 N647 N671 N673 N703 N709 N730 N734 N735 N739 N755 N756 N760 N766; P19 P26 P28 P30 P36 P59 P86 P107 P112 P122 P128 P133 P136 P164 P180 P187 P203 P217 P236 P251 P297 P304 P319 P322 P384 P389 P431 P463 P471 P490 P499 P538 P542 P549 P551 P560 P562 P570 P574 P597 P607 P617 P623 P629 P640 P645 P657 P665 P675 P696 P718 P726 P744 P746 P777 P803 P808 P820 P823 P840 P854 P867 P873 P877 P898 P919 P922 P981 P993 P996 P1001 P1002 P1005 P1014 P1017 P1027 P1034 P1051 P1065 P1077 P1078 P1084 P1106 P1130 P1139 P1140 P1141 P1150 P1156 P1158 P1175 P1176 P1177 P1181 P1185 P1213 P1218 P1222 P1223 P1240 P1241 P1243 P1247 P1257 P1260 P1263 P1287 P1288 P1297 P1309 P1314 P1316 P1344 P1354 P1363 P1372 P1377 P1381 P1394 P1398 P1401 P1413 P1418; M135 M137.
 
 ### 09-9 Huge orders by hand
 
-- **all** (11 bad, 70 good, 0 short): every review of the parts below, each once.
-- **orders too big for hand work** (9 bad, 59 good, 0 short): N35 N63 N387 N462 N468 N518 N567 N615 N634; P33 P47 P49 P62 P70 P87 P107 P108 P127 P133 P136 P139 P193 P280 P297 P333 P384 P405 P406 P490 P502 P504 P519 P525 P548 P561 P574 P580 P593 P667 P707 P727 P770 P800 P814 P818 P840 P854 P897 P930 P956 P966 P968 P996 P1078 P1081 P1102 P1123 P1160 P1181 P1183 P1205 P1222 P1223 P1229 P1251 P1331 P1415 P1419.
+- **all** (12 bad, 71 good, 0 short): every review of the parts below, each once.
+- **orders too big for hand work** (10 bad, 60 good, 0 short): N35 N63 N387 N462 N468 N518 N567 N615 N634 N645; P33 P47 P49 P62 P70 P87 P107 P108 P127 P133 P136 P139 P178 P193 P280 P297 P333 P384 P405 P411 P490 P502 P504 P519 P525 P548 P561 P574 P580 P593 P667 P707 P727 P770 P800 P814 P818 P840 P854 P897 P930 P956 P966 P968 P996 P1078 P1081 P1102 P1123 P1160 P1181 P1183 P1205 P1222 P1223 P1229 P1251 P1331 P1415 P1419.
 - **miss a bagel or pretzel machine** (5 bad, 25 good, 0 short): N63 N163 N350 N387 N462; P33 P87 P133 P184 P190 P256 P384 P490 P504 P520 P525 P574 P580 P626 P710 P996 P1001 P1081 P1121 P1222 P1223 P1287 P1331 P1375 P1405.
 
 ### 09-10 Blur, dizzy, narrow view
@@ -282,7 +282,7 @@ Number and, behind it, the share of all reviews of that column.
 ### 09-11 No shop of your own
 
 - **all** (18 bad, 42 good, 0 short): N8 N9 N15 N18 N22 N32 N35 N56 N111 N274 N388 N411 N412 N421 N459 N471 N567 N654; P30 P41 P52 P60 P63 P86 P149 P161 P173 P178 P184 P190 P210 P221 P255 P318 P362 P368 P378 P401 P408 P420 P432 P438 P505 P543 P622 P634 P641 P718 P757 P767 P782 P810 P830 P839 P1066 P1085 P1190 P1267 P1348 P1415.
-- **say it without blame (not counted in the point)** (0 bad, 12 good, 0 short): P279 P280 P333 P357 P579 P770 P874 P983 P1023 P1225 P1228 P1381.
+- **say it without blame (not counted in the point)** (0 bad, 13 good, 0 short): P75 P279 P280 P333 P357 P579 P770 P874 P983 P1023 P1225 P1228 P1381.
 
 ### 09-12 Translation
 
@@ -296,9 +296,9 @@ Number and, behind it, the share of all reviews of that column.
 
 ### 09-14 Too simple for people who know bread
 
-- **all** (33 bad, 34 good, 0 short): every review of the parts below, each once.
+- **all** (33 bad, 36 good, 0 short): every review of the parts below, each once.
 - **steps missing or baking not real** (17 bad, 16 good, 0 short): N2 N18 N40 N61 N65 N84 N159 N180 N203 N233 N267 N289 N405 N419 N461 N582 N646; P6 P8 P61 P86 P119 P127 P134 P217 P254 P318 P520 P543 P562 P767 P844 P1074.
-- **shaping puzzles weak** (19 bad, 19 good, 0 short): N11 N17 N32 N35 N65 N84 N86 N94 N175 N178 N188 N211 N223 N232 N342 N347 N574 N582 N607; P33 P61 P129 P178 P184 P241 P255 P289 P304 P315 P325 P411 P417 P641 P696 P814 P1081 P1408 P1415.
+- **shaping puzzles weak** (19 bad, 21 good, 0 short): N11 N17 N32 N35 N65 N84 N86 N94 N175 N178 N188 N211 N223 N232 N342 N347 N574 N582 N607; P33 P61 P129 P155 P178 P184 P241 P255 P289 P304 P315 P325 P406 P411 P417 P641 P696 P814 P1081 P1408 P1415.
 
 ### 09-15 Missing comfort
 
@@ -313,7 +313,7 @@ Number and, behind it, the share of all reviews of that column.
 
 ### 09-16 Not worth the full price
 
-- **all** (96 bad, 92 good, 0 short): N15 N18 N38 N45 N69 N78 N86 N97 N98 N117 N120 N139 N142 N143 N144 N149 N152 N157 N193 N198 N201 N211 N213 N214 N218 N230 N232 N237 N238 N241 N242 N255 N259 N261 N266 N299 N308 N309 N318 N333 N342 N347 N352 N363 N367 N375 N376 N381 N387 N389 N394 N401 N403 N410 N412 N418 N422 N423 N442 N445 N468 N471 N479 N486 N497 N503 N531 N535 N539 N553 N554 N567 N583 N584 N594 N615 N638 N646 N649 N654 N656 N669 N672 N677 N704 N709 N714 N715 N736 N737 N752 N767 N772 N782 N783 N786; P3 P87 P165 P277 P284 P317 P356 P379 P402 P405 P410 P420 P465 P466 P472 P486 P491 P504 P524 P534 P557 P561 P592 P597 P601 P604 P615 P624 P632 P638 P639 P669 P689 P698 P707 P747 P774 P777 P789 P791 P800 P806 P833 P847 P848 P873 P877 P896 P908 P910 P916 P918 P919 P925 P933 P936 P941 P958 P967 P1006 P1009 P1025 P1034 P1045 P1046 P1062 P1101 P1120 P1121 P1131 P1144 P1145 P1147 P1158 P1161 P1166 P1170 P1177 P1183 P1194 P1205 P1206 P1214 P1220 P1249 P1310 P1314 P1348 P1354 P1370 P1372 P1381.
+- **all** (105 bad, 94 good, 0 short): N15 N18 N38 N45 N69 N78 N86 N97 N98 N117 N120 N129 N139 N142 N143 N144 N149 N152 N157 N193 N198 N201 N209 N211 N213 N214 N218 N230 N232 N237 N238 N241 N242 N255 N259 N261 N266 N299 N308 N309 N318 N333 N342 N347 N352 N363 N367 N375 N376 N381 N387 N389 N394 N401 N403 N410 N412 N418 N422 N423 N442 N445 N468 N471 N479 N486 N496 N497 N503 N528 N531 N535 N539 N553 N554 N567 N583 N584 N594 N615 N619 N638 N644 N646 N649 N654 N656 N669 N672 N677 N686 N701 N702 N704 N709 N714 N715 N736 N737 N752 N767 N772 N782 N783 N786; P3 P87 P165 P277 P284 P317 P356 P379 P402 P405 P410 P420 P465 P466 P472 P486 P491 P504 P524 P534 P557 P561 P592 P597 P601 P604 P615 P624 P632 P638 P639 P669 P689 P698 P707 P747 P774 P777 P789 P791 P800 P806 P833 P847 P848 P873 P877 P896 P908 P910 P916 P918 P919 P925 P933 P936 P941 P958 P967 P1006 P1009 P1025 P1034 P1045 P1046 P1062 P1101 P1120 P1121 P1131 P1144 P1145 P1147 P1158 P1161 P1166 P1170 P1177 P1183 P1194 P1205 P1206 P1214 P1220 P1249 P1277 P1300 P1310 P1314 P1348 P1354 P1370 P1372 P1381.
 
 ### 09-17 Room badly laid out
 
@@ -321,7 +321,7 @@ Number and, behind it, the share of all reviews of that column.
 
 ### 09-18 Slow and stuttering (new)
 
-- **all** (69 bad, 69 good, 3 short): N6 N9 N15 N26 N28 N30 N39 N43 N48 N61 N63 N66 N70 N88 N93 N94 N115 N139 N145 N164 N165 N166 N168 N193 N211 N224 N231 N248 N258 N267 N296 N351 N355 N375 N376 N378 N387 N388 N389 N401 N411 N416 N418 N432 N440 N441 N444 N455 N459 N460 N465 N519 N561 N568 N587 N623 N632 N634 N649 N683 N692 N695 N725 N741 N760 N765 N766 N768 N773; P3 P4 P11 P24 P33 P43 P73 P74 P76 P87 P109 P112 P113 P128 P132 P139 P142 P144 P178 P188 P264 P272 P297 P349 P398 P417 P456 P464 P480 P490 P504 P508 P528 P597 P618 P624 P674 P720 P769 P795 P823 P833 P854 P868 P873 P917 P936 P959 P969 P988 P1025 P1045 P1097 P1120 P1124 P1140 P1175 P1181 P1184 P1225 P1226 P1238 P1276 P1311 P1314 P1370 P1384 P1413 P1414; M9 M39 M68.
+- **all** (71 bad, 74 good, 3 short): N6 N9 N15 N21 N26 N28 N30 N39 N43 N48 N61 N63 N66 N70 N88 N93 N94 N115 N139 N145 N164 N165 N166 N168 N193 N211 N224 N231 N248 N258 N267 N296 N308 N351 N355 N375 N376 N378 N387 N388 N389 N401 N411 N416 N418 N432 N440 N441 N444 N455 N459 N460 N465 N519 N561 N568 N587 N623 N632 N634 N649 N683 N692 N695 N725 N741 N760 N765 N766 N768 N773; P3 P4 P11 P24 P33 P43 P73 P74 P76 P87 P109 P110 P112 P113 P128 P132 P139 P142 P144 P178 P188 P264 P272 P297 P349 P398 P417 P456 P464 P480 P490 P504 P508 P528 P562 P597 P618 P624 P648 P674 P720 P769 P795 P823 P833 P854 P868 P873 P883 P917 P936 P959 P969 P988 P1025 P1045 P1097 P1120 P1124 P1140 P1175 P1181 P1184 P1197 P1225 P1226 P1238 P1276 P1311 P1314 P1370 P1384 P1413 P1414; M9 M39 M68.
 
 ### 09-19 Too easy, too few orders (new)
 
@@ -331,7 +331,7 @@ Number and, behind it, the share of all reviews of that column.
 
 ### 09-20 Feels unfinished (new)
 
-- **all** (33 bad, 14 good, 0 short): N12 N13 N30 N37 N44 N63 N73 N81 N98 N125 N157 N162 N174 N180 N213 N227 N233 N246 N255 N267 N309 N326 N373 N401 N468 N472 N496 N503 N633 N708 N715 N769 N782; P33 P69 P87 P99 P402 P472 P496 P497 P723 P732 P796 P1005 P1034 P1366.
+- **all** (34 bad, 15 good, 0 short): N12 N30 N37 N44 N63 N73 N81 N98 N125 N142 N157 N162 N174 N180 N213 N227 N233 N246 N255 N267 N286 N309 N326 N373 N401 N468 N472 N496 N503 N633 N708 N715 N769 N782; P33 P47 P69 P87 P99 P402 P472 P496 P497 P723 P732 P796 P1005 P1034 P1366.
 
 ### Complaints and wishes without a point of their own
 
@@ -345,9 +345,9 @@ Number and, behind it, the share of all reviews of that column.
 - **time pressure too hard** (5 bad, 8 good, 0 short): N37 N82 N501 N636 N770; P77 P123 P146 P271 P437 P712 P955 P1414.
 - **poor graphics** (6 bad, 9 good, 0 short): N178 N308 N387 N389 N473 N560; P72 P86 P114 P127 P129 P309 P402 P768 P1025.
 - **music or sound bad** (5 bad, 4 good, 0 short): N308 N419 N422 N610 N772; P35 P241 P648 P1197.
-- **automation takes the play away** (3 bad, 9 good, 0 short): N54 N188 N308; P60 P639 P770 P1023 P1090 P1094 P1190 P1197 P1205.
+- **automation takes the play away** (3 bad, 10 good, 0 short): N54 N188 N308; P60 P639 P770 P1023 P1090 P1094 P1097 P1190 P1197 P1205.
 - **tutorial wordy or tedious** (10 bad, 1 good, 0 short): N254 N316 N337 N486 N612 N647 N716 N734 N757 N767; P1139.
-- **achievement does not open** (8 bad, 16 good, 0 short): N389 N432 N535 N572 N635 N679 N715 N772; P229 P545 P560 P614 P702 P765 P918 P999 P1057 P1181 P1209 P1212 P1263 P1273 P1338 P1371.
+- **achievement does not open** (10 bad, 16 good, 0 short): N125 N240 N389 N432 N535 N572 N635 N679 N715 N772; P229 P545 P560 P614 P702 P765 P918 P999 P1057 P1181 P1209 P1212 P1263 P1273 P1338 P1371.
 - **no story, no people** (1 bad, 9 good, 0 short): N769; P356 P357 P446 P528 P908 P1038 P1131 P1233 P1423.
 - **a patch made it worse** (8 bad, 0 good, 0 short): N6 N45 N49 N56 N87 N98 N131 N540.
 - **too much waiting** (2 bad, 0 good, 0 short): N38 N153.
@@ -355,16 +355,16 @@ Number and, behind it, the share of all reviews of that column.
 
 ### 08-1 The work itself
 
-- **all** (38 bad, 131 good, 7 short): N5 N18 N24 N37 N45 N76 N79 N82 N99 N102 N108 N176 N195 N211 N214 N224 N329 N333 N418 N463 N472 N480 N518 N535 N539 N541 N558 N561 N572 N603 N617 N642 N646 N649 N667 N682 N715 N755; P2 P3 P4 P26 P30 P33 P35 P41 P44 P48 P52 P60 P66 P70 P71 P78 P94 P99 P108 P111 P127 P130 P139 P146 P163 P165 P173 P181 P194 P214 P217 P224 P225 P229 P230 P231 P263 P276 P308 P322 P362 P401 P496 P507 P513 P516 P521 P528 P534 P578 P628 P650 P658 P675 P699 P749 P752 P755 P761 P769 P770 P806 P815 P853 P878 P906 P909 P929 P943 P953 P967 P976 P981 P989 P990 P1001 P1002 P1007 P1029 P1051 P1081 P1094 P1130 P1138 P1139 P1145 P1147 P1148 P1166 P1172 P1190 P1197 P1205 P1220 P1222 P1225 P1246 P1255 P1257 P1263 P1270 P1274 P1283 P1286 P1297 P1306 P1311 P1314 P1317 P1318 P1321 P1324 P1325 P1328 P1331 P1337 P1344 P1345 P1348 P1351 P1355 P1356 P1362 P1369 P1370 P1377 P1378 P1386 P1387 P1389 P1395; M115 M186 M221 M227 M238 M279 M294.
+- **all** (38 bad, 132 good, 7 short): N5 N18 N24 N37 N45 N76 N79 N82 N99 N102 N108 N176 N195 N211 N214 N224 N329 N333 N418 N463 N472 N480 N518 N535 N539 N541 N558 N561 N572 N603 N617 N642 N646 N649 N667 N682 N715 N755; P2 P3 P4 P26 P30 P33 P35 P41 P44 P48 P52 P60 P66 P70 P71 P78 P94 P99 P108 P111 P127 P130 P139 P146 P163 P165 P173 P181 P194 P214 P217 P224 P225 P229 P230 P231 P263 P276 P308 P322 P362 P401 P496 P507 P513 P516 P521 P528 P534 P578 P628 P650 P658 P675 P699 P749 P752 P755 P761 P769 P770 P806 P815 P853 P878 P906 P909 P929 P943 P953 P967 P976 P981 P989 P990 P1001 P1002 P1007 P1029 P1051 P1081 P1094 P1130 P1138 P1139 P1145 P1147 P1148 P1166 P1172 P1184 P1190 P1197 P1205 P1220 P1222 P1225 P1246 P1255 P1257 P1263 P1270 P1274 P1283 P1286 P1297 P1306 P1311 P1314 P1317 P1318 P1321 P1324 P1325 P1328 P1331 P1337 P1344 P1345 P1348 P1351 P1355 P1356 P1362 P1369 P1370 P1377 P1378 P1386 P1387 P1389 P1395; M115 M186 M221 M227 M238 M279 M294.
 
 ### 08-2 Calm
 
-- **all** (19 bad, 226 good, 6 short): N23 N24 N65 N82 N151 N265 N315 N326 N329 N360 N473 N479 N541 N594 N617 N632 N654 N660 N705; P2 P10 P12 P23 P26 P44 P45 P53 P88 P92 P94 P99 P108 P116 P124 P127 P144 P153 P163 P164 P168 P169 P173 P179 P188 P200 P207 P209 P211 P217 P220 P228 P234 P235 P237 P240 P242 P245 P251 P252 P270 P278 P281 P295 P297 P306 P310 P314 P315 P320 P331 P354 P357 P363 P369 P370 P372 P374 P379 P394 P401 P405 P409 P428 P435 P438 P446 P452 P457 P469 P476 P478 P479 P483 P487 P489 P500 P510 P522 P536 P541 P546 P562 P566 P571 P583 P589 P617 P618 P633 P634 P635 P637 P645 P653 P660 P690 P709 P710 P712 P714 P722 P733 P751 P758 P763 P766 P769 P788 P789 P792 P801 P802 P811 P817 P818 P823 P826 P827 P828 P839 P850 P852 P860 P861 P863 P866 P868 P873 P876 P879 P880 P881 P890 P902 P910 P915 P919 P927 P929 P945 P946 P947 P949 P971 P974 P978 P981 P982 P990 P1007 P1019 P1022 P1034 P1040 P1058 P1059 P1061 P1067 P1069 P1072 P1075 P1094 P1097 P1098 P1101 P1104 P1105 P1120 P1124 P1128 P1136 P1138 P1143 P1144 P1163 P1175 P1184 P1191 P1197 P1199 P1201 P1215 P1220 P1233 P1238 P1246 P1250 P1254 P1255 P1263 P1275 P1278 P1281 P1283 P1286 P1293 P1294 P1301 P1303 P1312 P1314 P1317 P1321 P1324 P1328 P1332 P1344 P1345 P1349 P1351 P1354 P1356 P1363 P1374 P1379 P1386 P1387 P1392 P1395 P1396 P1399 P1403 P1404 P1413 P1425; M94 M178 M210 M216 M265 M294.
+- **all** (20 bad, 227 good, 6 short): N23 N24 N65 N82 N151 N265 N315 N326 N329 N360 N473 N479 N541 N594 N617 N632 N654 N660 N667 N705; P2 P10 P12 P23 P26 P44 P45 P53 P87 P88 P92 P94 P99 P108 P116 P124 P127 P144 P153 P163 P164 P168 P169 P173 P179 P188 P200 P207 P209 P211 P217 P220 P228 P234 P235 P237 P240 P242 P245 P251 P252 P270 P278 P281 P295 P297 P306 P310 P314 P315 P320 P331 P354 P357 P363 P369 P370 P372 P374 P379 P394 P401 P405 P409 P428 P435 P438 P446 P452 P457 P469 P476 P478 P479 P483 P487 P489 P500 P510 P522 P536 P541 P546 P562 P566 P571 P583 P589 P617 P618 P633 P634 P635 P637 P645 P653 P660 P690 P709 P710 P712 P714 P722 P733 P751 P758 P763 P766 P769 P788 P789 P792 P801 P802 P811 P817 P818 P823 P826 P827 P828 P839 P850 P852 P860 P861 P863 P866 P868 P873 P876 P879 P880 P881 P890 P902 P910 P915 P919 P927 P929 P945 P946 P947 P949 P971 P974 P978 P981 P982 P990 P1007 P1019 P1022 P1034 P1040 P1058 P1059 P1061 P1067 P1069 P1072 P1075 P1094 P1097 P1098 P1101 P1104 P1105 P1120 P1124 P1128 P1136 P1138 P1143 P1144 P1163 P1175 P1184 P1191 P1197 P1199 P1201 P1215 P1220 P1233 P1238 P1246 P1250 P1254 P1255 P1263 P1275 P1278 P1281 P1283 P1286 P1293 P1294 P1301 P1303 P1312 P1314 P1317 P1321 P1324 P1328 P1332 P1344 P1345 P1349 P1351 P1354 P1356 P1363 P1374 P1379 P1386 P1387 P1392 P1395 P1396 P1399 P1403 P1404 P1413 P1425; M94 M178 M210 M216 M265 M294.
 
 ### 08-3 From two hands to a factory
 
 - **all** (14 bad, 140 good, 0 short): N22 N45 N102 N164 N211 N338 N350 N389 N411 N515 N535 N541 N709 N715; P1 P2 P6 P20 P27 P33 P35 P39 P41 P48 P59 P65 P70 P74 P79 P87 P99 P103 P106 P107 P139 P171 P173 P194 P204 P211 P214 P223 P228 P230 P244 P269 P279 P280 P303 P312 P314 P319 P325 P329 P347 P357 P359 P379 P390 P398 P411 P420 P450 P452 P458 P473 P486 P497 P499 P504 P513 P521 P525 P534 P540 P562 P577 P617 P641 P648 P650 P659 P680 P707 P712 P718 P747 P766 P770 P791 P798 P806 P832 P833 P837 P847 P852 P853 P869 P874 P878 P904 P954 P968 P978 P980 P987 P996 P1001 P1016 P1029 P1059 P1071 P1078 P1080 P1081 P1097 P1103 P1117 P1126 P1127 P1139 P1147 P1169 P1176 P1178 P1197 P1217 P1220 P1222 P1223 P1225 P1238 P1244 P1261 P1273 P1277 P1287 P1300 P1320 P1322 P1345 P1354 P1356 P1375 P1385 P1389 P1395 P1396 P1404 P1408 P1411 P1422 P1423.
-- **machines take the play away (the "but")** (3 bad, 9 good, 0 short): N54 N188 N308; P60 P639 P770 P1023 P1090 P1094 P1190 P1197 P1205.
+- **machines take the play away (the "but")** (3 bad, 10 good, 0 short): N54 N188 N308; P60 P639 P770 P1023 P1090 P1094 P1097 P1190 P1197 P1205.
 
 ### 08-4 Watching dough become bread
 
@@ -390,21 +390,21 @@ Number and, behind it, the share of all reviews of that column.
 
 ### 08-9 Forgiving
 
-- **all** (3 bad, 22 good, 0 short): N18 N518 N535; P30 P47 P173 P217 P295 P319 P333 P363 P516 P636 P840 P922 P964 P1078 P1094 P1220 P1241 P1270 P1303 P1344 P1395 P1399.
+- **all** (3 bad, 23 good, 0 short): N18 N518 N535; P30 P47 P173 P217 P295 P319 P333 P363 P516 P636 P840 P922 P964 P1078 P1094 P1172 P1220 P1241 P1270 P1303 P1344 P1395 P1399.
 
 ### 08-10 True to life
 
-- **all** (3 bad, 90 good, 0 short): N46 N473 N727; P8 P12 P26 P39 P59 P61 P90 P94 P108 P112 P123 P129 P176 P211 P214 P245 P246 P258 P284 P285 P327 P347 P349 P368 P415 P432 P438 P441 P448 P457 P469 P502 P509 P520 P551 P567 P575 P587 P590 P630 P674 P682 P691 P699 P721 P795 P806 P815 P817 P824 P837 P859 P875 P922 P927 P936 P954 P957 P959 P963 P1007 P1029 P1030 P1055 P1063 P1065 P1103 P1110 P1142 P1156 P1163 P1196 P1197 P1250 P1256 P1257 P1289 P1293 P1296 P1297 P1322 P1324 P1328 P1331 P1356 P1362 P1367 P1384 P1395 P1408.
+- **all** (3 bad, 91 good, 0 short): N46 N473 N727; P8 P12 P26 P39 P59 P61 P90 P94 P108 P112 P123 P129 P176 P211 P214 P245 P246 P258 P284 P285 P327 P333 P347 P349 P368 P415 P432 P438 P441 P448 P457 P469 P502 P509 P520 P551 P567 P575 P587 P590 P630 P674 P682 P691 P699 P721 P795 P806 P815 P817 P824 P837 P859 P875 P922 P927 P936 P954 P957 P959 P963 P1007 P1029 P1030 P1055 P1063 P1065 P1103 P1110 P1142 P1156 P1163 P1196 P1197 P1250 P1256 P1257 P1289 P1293 P1296 P1297 P1322 P1324 P1328 P1331 P1356 P1362 P1367 P1384 P1395 P1408.
 - **writer works or worked in a bakery or pastry trade (any verdict)** (2 bad, 17 good, 0 short): N214 N267; P8 P31 P61 P84 P94 P246 P318 P327 P575 P690 P705 P880 P1056 P1095 P1348 P1367 P1408.
 
 ### 08-11 Easy to finish completely
 
-- **all** (6 bad, 66 good, 0 short): N211 N317 N410 N535 N646 N672; P325 P387 P434 P438 P446 P453 P464 P472 P530 P536 P555 P562 P585 P615 P650 P663 P676 P690 P707 P710 P747 P761 P789 P791 P806 P808 P812 P822 P823 P825 P832 P877 P937 P968 P980 P989 P998 P1024 P1034 P1057 P1078 P1083 P1093 P1101 P1123 P1126 P1140 P1144 P1166 P1208 P1219 P1221 P1222 P1243 P1261 P1271 P1314 P1351 P1352 P1360 P1362 P1365 P1378 P1383 P1389 P1396.
+- **all** (5 bad, 65 good, 0 short): N211 N317 N410 N535 N672; P325 P387 P434 P446 P453 P464 P472 P530 P536 P555 P562 P585 P615 P650 P663 P676 P690 P707 P710 P747 P761 P789 P791 P806 P808 P812 P822 P823 P825 P832 P877 P937 P968 P980 P989 P998 P1024 P1034 P1057 P1078 P1083 P1093 P1101 P1123 P1126 P1140 P1144 P1166 P1208 P1219 P1221 P1222 P1243 P1261 P1271 P1314 P1351 P1352 P1360 P1362 P1365 P1378 P1383 P1389 P1396.
 
 ### 08-12 The price in a sale
 
-- **all** (12 bad, 163 good, 1 short): N381 N387 N389 N412 N486 N535 N566 N638 N682 N688 N737 N772; P390 P405 P450 P472 P506 P544 P549 P554 P555 P557 P558 P560 P561 P587 P596 P602 P626 P629 P632 P637 P639 P640 P645 P647 P651 P653 P657 P669 P689 P690 P692 P695 P696 P697 P706 P707 P720 P730 P737 P738 P740 P757 P767 P769 P774 P777 P778 P794 P802 P805 P806 P808 P811 P817 P832 P843 P850 P873 P920 P925 P933 P948 P951 P953 P959 P960 P962 P964 P981 P990 P994 P999 P1001 P1004 P1005 P1009 P1012 P1021 P1041 P1044 P1048 P1051 P1060 P1061 P1062 P1065 P1086 P1101 P1106 P1110 P1115 P1120 P1122 P1126 P1127 P1129 P1140 P1149 P1151 P1152 P1156 P1165 P1166 P1168 P1171 P1173 P1174 P1176 P1181 P1183 P1189 P1203 P1214 P1215 P1216 P1219 P1222 P1227 P1228 P1231 P1250 P1257 P1260 P1261 P1263 P1273 P1274 P1277 P1284 P1285 P1288 P1291 P1294 P1300 P1301 P1303 P1307 P1310 P1314 P1317 P1334 P1339 P1341 P1346 P1347 P1348 P1351 P1354 P1355 P1363 P1366 P1368 P1370 P1376 P1378 P1381 P1384 P1385 P1391 P1394 P1409 P1424 P1425; M220.
-- **price found fair without speaking of a sale (not counted in the point)** (0 bad, 37 good, 1 short): P4 P6 P15 P30 P41 P47 P86 P90 P95 P101 P121 P154 P157 P162 P223 P225 P237 P285 P300 P303 P304 P313 P348 P380 P401 P675 P798 P812 P817 P1038 P1175 P1197 P1232 P1235 P1243 P1276 P1396; M200.
+- **all** (14 bad, 160 good, 1 short): N211 N376 N381 N387 N389 N412 N486 N535 N566 N638 N682 N688 N737 N772; P390 P405 P450 P472 P506 P544 P549 P554 P555 P557 P558 P560 P561 P587 P596 P602 P626 P629 P632 P637 P639 P640 P645 P647 P651 P653 P657 P669 P689 P690 P692 P695 P696 P697 P706 P707 P720 P730 P737 P738 P757 P767 P769 P774 P777 P778 P794 P802 P805 P806 P808 P811 P817 P832 P843 P850 P873 P920 P925 P933 P948 P951 P953 P959 P960 P962 P964 P981 P990 P994 P999 P1001 P1004 P1005 P1009 P1012 P1021 P1041 P1044 P1048 P1051 P1060 P1061 P1062 P1065 P1086 P1101 P1106 P1110 P1115 P1120 P1122 P1126 P1127 P1129 P1140 P1149 P1151 P1152 P1156 P1165 P1166 P1168 P1171 P1173 P1174 P1176 P1181 P1183 P1189 P1203 P1214 P1215 P1216 P1219 P1222 P1227 P1228 P1231 P1250 P1257 P1260 P1261 P1263 P1273 P1274 P1277 P1284 P1285 P1288 P1291 P1294 P1301 P1303 P1307 P1310 P1314 P1317 P1334 P1339 P1341 P1346 P1347 P1351 P1354 P1355 P1363 P1366 P1368 P1370 P1376 P1378 P1381 P1384 P1385 P1391 P1394 P1409 P1424 P1425; M220.
+- **price found fair without speaking of a sale (not counted in the point)** (1 bad, 37 good, 1 short): N102; P4 P6 P15 P30 P41 P47 P86 P90 P95 P101 P121 P154 P157 P162 P223 P225 P237 P285 P300 P303 P304 P313 P348 P380 P401 P675 P798 P812 P817 P1038 P1175 P1197 P1232 P1235 P1243 P1276 P1396; M200.
 
 ### 08-13 Small sounds and jokes
 
@@ -421,11 +421,11 @@ Number and, behind it, the share of all reviews of that column.
 
 ### 08-16 Good to look at (new)
 
-- **all** (20 bad, 83 good, 0 short): N24 N32 N39 N54 N65 N69 N78 N108 N126 N183 N242 N329 N373 N480 N482 N558 N584 N673 N686 N738; P2 P6 P12 P35 P39 P41 P49 P58 P59 P79 P104 P105 P173 P185 P194 P214 P228 P245 P251 P284 P285 P300 P304 P333 P356 P375 P384 P401 P424 P458 P470 P485 P503 P516 P530 P536 P562 P579 P616 P645 P674 P704 P712 P747 P752 P776 P787 P794 P798 P824 P879 P881 P908 P936 P997 P1063 P1071 P1097 P1101 P1105 P1124 P1127 P1131 P1135 P1184 P1202 P1220 P1223 P1232 P1245 P1250 P1276 P1277 P1278 P1282 P1283 P1328 P1331 P1353 P1356 P1384 P1395 P1415.
+- **all** (20 bad, 84 good, 0 short): N24 N32 N39 N54 N65 N69 N78 N108 N126 N183 N242 N329 N373 N480 N482 N558 N584 N673 N686 N738; P2 P6 P12 P35 P39 P41 P49 P58 P59 P79 P104 P105 P173 P185 P194 P214 P228 P245 P251 P284 P285 P300 P304 P333 P356 P375 P384 P401 P424 P458 P470 P485 P503 P516 P530 P536 P562 P579 P616 P645 P674 P704 P712 P747 P752 P776 P787 P794 P798 P824 P879 P881 P908 P936 P997 P1063 P1071 P1081 P1097 P1101 P1105 P1124 P1127 P1131 P1135 P1184 P1202 P1220 P1223 P1232 P1245 P1250 P1276 P1277 P1278 P1282 P1283 P1328 P1331 P1353 P1356 P1384 P1395 P1415.
 
 ### 08-17 Hours fly by (new)
 
-- **all** (11 bad, 93 good, 7 short): N45 N52 N145 N350 N365 N389 N447 N558 N627 N750 N760; P39 P59 P75 P107 P166 P172 P181 P199 P200 P207 P214 P222 P223 P235 P243 P250 P329 P332 P333 P340 P344 P349 P350 P351 P364 P394 P434 P463 P473 P494 P499 P516 P523 P532 P548 P554 P563 P570 P585 P592 P594 P598 P607 P627 P628 P629 P631 P642 P652 P661 P668 P688 P697 P725 P739 P753 P755 P760 P771 P786 P807 P835 P838 P848 P853 P863 P882 P906 P949 P969 P987 P1009 P1024 P1046 P1105 P1142 P1167 P1168 P1194 P1200 P1203 P1221 P1244 P1290 P1312 P1318 P1319 P1324 P1344 P1352 P1384 P1386 P1405; M83 M90 M156 M238 M240 M290 M297.
+- **all** (11 bad, 95 good, 7 short): N45 N52 N145 N350 N365 N389 N447 N558 N627 N750 N760; P39 P59 P75 P107 P166 P172 P181 P199 P200 P207 P214 P222 P223 P235 P243 P250 P329 P332 P333 P340 P344 P349 P350 P351 P364 P394 P434 P463 P473 P494 P499 P516 P523 P532 P548 P554 P563 P570 P585 P592 P594 P598 P607 P627 P628 P629 P631 P642 P652 P661 P668 P688 P697 P725 P730 P739 P753 P755 P760 P771 P786 P807 P835 P838 P848 P853 P863 P882 P906 P949 P969 P987 P1009 P1024 P1046 P1105 P1142 P1167 P1168 P1194 P1200 P1203 P1221 P1244 P1290 P1297 P1312 P1318 P1319 P1324 P1344 P1352 P1384 P1386 P1405; M83 M90 M156 M238 M240 M290 M297.
 
 ### 08-18 Easy to learn (new)
 
@@ -433,7 +433,7 @@ Number and, behind it, the share of all reviews of that column.
 
 ### 08-19 The idea (new)
 
-- **all** (78 bad, 22 good, 0 short): N5 N12 N21 N24 N29 N30 N35 N38 N51 N52 N56 N66 N76 N81 N84 N89 N98 N104 N105 N107 N109 N127 N129 N144 N147 N162 N180 N191 N198 N210 N227 N233 N240 N246 N257 N310 N330 N344 N356 N376 N380 N382 N389 N420 N421 N476 N480 N510 N515 N531 N544 N555 N556 N575 N583 N593 N594 N603 N610 N617 N636 N639 N647 N648 N654 N686 N689 N701 N707 N708 N715 N725 N732 N764 N769 N771 N772 N781; P20 P23 P44 P47 P125 P221 P257 P271 P304 P318 P391 P472 P570 P622 P638 P673 P683 P698 P715 P719 P1103 P1184.
+- **all** (82 bad, 38 good, 0 short): N5 N12 N21 N24 N30 N35 N38 N51 N52 N56 N76 N81 N84 N89 N98 N104 N105 N107 N109 N127 N129 N144 N147 N162 N180 N191 N198 N210 N227 N233 N240 N246 N257 N310 N321 N329 N330 N344 N356 N373 N376 N380 N382 N389 N420 N421 N476 N480 N510 N515 N531 N544 N555 N556 N575 N576 N583 N593 N594 N603 N610 N617 N636 N639 N647 N648 N654 N686 N689 N691 N701 N707 N708 N715 N725 N732 N733 N764 N769 N771 N772 N781; P20 P23 P44 P47 P51 P68 P95 P125 P173 P179 P221 P257 P271 P295 P304 P318 P391 P397 P472 P491 P496 P570 P622 P638 P673 P675 P683 P698 P715 P719 P855 P1025 P1046 P1097 P1100 P1103 P1184 P1197.
 
 ### Praise without a point of its own
 
@@ -456,9 +456,9 @@ Number and, behind it, the share of all reviews of that column.
 | Bad reviews about the left studio that also call the game good or fun | 52 of 122 |
 | Bad reviews that call the game good or fun | 209 of 786; 186 of these name a fault, lost work or the left studio |
 | Writers from the trade who find it true to life | P8 P61 P94 P246 P327 P575 P1367 P1408 (8 of 19); who miss a step or find something wrong: N267 P8 P61 P318 |
-| Cooking Simulator named, or "cooking sims" (word search) | 15 bad, 23 good |
-| GTA named (word search) | 7 bad, 25 good |
-| Music praised or blamed | 10 bad, 25 good |
+| Cooking Simulator named, or "cooking sims" (word search) | 14 bad, 23 good |
+| GTA named (word search) | 6 bad, 25 good |
+| Music praised or blamed | 9 bad, 25 good |
 | "Studio that listened" by month | 30 of 35 first written in May 2022 |
 
 ## Reviews that are cited in a point without carrying its code
@@ -466,6 +466,6 @@ Number and, behind it, the share of all reviews of that column.
 They stand there for another reason, and this is all of them (tested by script):
 
 - the publisher's answer under the review is meant: N116, N319, N93 (09-5), N5 (09-8), P266 (09-3), P698 (09-20), P134 (08-10);
-- the other side or the "But" of a point: N636 (08-2), P1385 (08-5), P497, P1314, N223 (08-7), N389, P1263 (08-11), N473, P86, P114 (08-16), P96, P1059 (09-3), P1118 (09-5), P1286 (09-8), P251, P1222 (09-18), P1094 (09-19);
+- the other side or the "But" of a point: N636 (08-2), P1385 (08-5), P497, P1314, N223 (08-7), N389, N646, P1263 (08-11), N473, P86, P114 (08-16), P96, P1059 (09-3), P1118 (09-5), P1286 (09-8), P251, P1222 (09-18), P1094 (09-19);
 - a plain fact: N308 (09-14, cuts only on the baguette), P1102, N223 (09-17, what can be pushed).
 

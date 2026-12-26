@@ -2,28 +2,28 @@
 
 **Base:** all 1,425 good Steam reviews with usable text (1,663 good ones in all, May 2022 to December 2026) and the friendly parts of the 786 bad ones, read one by one. Each review was marked with every point it praises, and the figures were counted from these marks on 2026-12-26. One review can stand under several points, so they cannot be added up; the 309 reviews of one word or sign are not in the figures. Review numbers behind each figure, years and hours: `_work/counts.md`. "(P761)" is a review number, "helpful" is the number of helpful votes on Steam on 2026-12-25. Quotes from other languages are marked as translated.
 
-Two general remarks. First, praise and complaint stand side by side: 560 of the 1,425 good reviews name faults, too. Second, price colours everything: 163 good reviews say that it was worth the sale price, and 92 say that it is not worth the full one.
+Two general remarks. First, praise and complaint stand side by side: 560 of the 1,425 good reviews name faults, too. Second, price colours everything: 160 good reviews say that it was worth the sale price, and 94 say that it is not worth the full one.
 
-**The points in the order of how often good reviews name them.** The numbers come from the first version of this file and were kept, because other files point to them; 16 to 19 are new. Most reviews give no point at all: 1,130 of the good ones say, among other things, simply that it is good or fun.
+**The points in the order of how often good reviews name them.** The numbers come from the first version of this file and were kept, because other files point to them; 16 to 19 are new. Praise is often general: 1,130 of the good reviews say, alone or beside other things, simply that it is good or fun, and 640 name none of the points below.
 
 | Point | Good reviews (of 1,425) | Bad reviews that praise it, too (of 786) |
 |---|---|---|
-| 2. Calm | 226 | 19 |
-| 12. Worth the sale price | 163 | 12 |
+| 2. Calm | 227 | 20 |
+| 12. Worth the sale price | 160 | 14 |
 | 3. From two hands to a factory | 140 | 14 |
-| 1. The work itself | 131 | 38 |
-| 17. Hours fly by | 93 | 11 |
-| 10. True to life | 90 | 3 |
-| 16. Good to look at | 83 | 20 |
+| 1. The work itself | 132 | 38 |
+| 17. Hours fly by | 95 | 11 |
+| 10. True to life | 91 | 3 |
+| 16. Good to look at | 84 | 20 |
 | 4. Watching dough become bread | 74 | 5 |
 | 18. Easy to learn | 73 | 4 |
 | 14. Silly driving | 69 | 14 |
-| 11. Easy to finish completely | 66 | 6 |
+| 11. Easy to finish completely | 65 | 5 |
 | 5. Many recipes | 54 | 4 |
+| 19. The idea itself | 38 | 82 |
 | 15. A studio that listened | 32 | 3 |
 | 6. Juggling several orders | 26 | 4 |
-| 19. The idea itself | 22 | 78 |
-| 9. Forgiving | 22 | 3 |
+| 9. Forgiving | 23 | 3 |
 | 7. A secret spice | 18 | 3 |
 | 13. Small sounds and jokes | 15 | 3 |
 | 8. Clients who give something back | 7 | 0 |
@@ -31,7 +31,7 @@ Two general remarks. First, praise and complaint stand side by side: 560 of the 
 ### 1. The work itself: weigh, mix, shape, bake, pack
 
 **What:** a clear chain of five hand actions, each with its own small skill and a visible result.
-**How often:** 131 good and 38 bad reviews praise this work itself; it is the praise that bad reviews share most often, apart from the idea (point 19).
+**How often:** 132 good and 38 bad reviews praise this work itself; it is the praise that bad reviews share most often, apart from the idea (point 19).
 **Reason:** every step is short, understandable and ends well; the chain has a rhythm.
 - "It's a satisfying loop of work to do" (P806)
 - "There is something deeply therapeutic about measuring ingredients and kneading dough." (P1345)
@@ -42,7 +42,7 @@ Two general remarks. First, praise and complaint stand side by side: 560 of the 
 ### 2. Calm
 
 **What:** relaxing, cosy, "healing" (the Chinese and Japanese word for it comes up all the time), good after work or before sleep.
-**How often:** 226 good reviews, one in six, and 19 bad ones: the most frequent praise of all. It has not faded: 15 percent of the good reviews of 2022, 22 percent of those of 2026.
+**How often:** 227 good reviews, one in six, and 20 bad ones: the most frequent praise of all. It has not faded: 15 percent of the good reviews of 2022, 22 percent of those of 2026.
 **Reason:** enough time, little to lose, no enemies, warm room, soft music, one thing after the other.
 - "exactly what I need on a busy work day to unwind" (P374)
 - "I find it so satisfying. I have autism and it's just the perfect level of satisfaction." (P478, 17 helpful)
@@ -61,7 +61,7 @@ Two general remarks. First, praise and complaint stand side by side: 560 of the 
 - "Good progression and numbers go up game." (P1411)
 - Each upgrade comes just when you begin to wish for something better, "good game design" (P1225, translated).
 
-**But:** nine good and three bad reviews miss the hand work afterwards. "I would have liked them to leave at least a little of the joy of kneading" (P770, translated, 16 helpful). P1094 stays in the first bakery on purpose, kneads by hand and takes one order a day, and finds money and work best balanced there.
+**But:** ten good and three bad reviews miss the hand work afterwards. "I would have liked them to leave at least a little of the joy of kneading" (P770, translated, 16 helpful). P1094 stays in the first bakery on purpose, kneads by hand and takes one order a day, and finds money and work best balanced there.
 **For a new game:** keep this curve, but let the hand-made way stay worth something to the very end.
 
 ### 4. Watching dough become bread
@@ -123,7 +123,7 @@ Two general remarks. First, praise and complaint stand side by side: 560 of the 
 ### 9. Forgiving
 
 **What:** things snap into place, "pluck" takes back a wrong ingredient, bad bread is still paid, a spoilt day can be skipped.
-**How often:** 22 good and 3 bad reviews name undo, snapping, tolerance or skipping; probably it also stands behind many of those that speak of calm (guess).
+**How often:** 23 good and 3 bad reviews name undo, snapping, tolerance or skipping; probably it also stands behind many of those that speak of calm (guess).
 **Reason:** beginners, children and tired people can play without fear.
 - "I liked how items snap into place so things aren't falling all over the place like in Cooking Simulator." (P295)
 - "Even if you mix the wrong ingredients, you can still remove them." (P636)
@@ -137,7 +137,7 @@ Two general remarks. First, praise and complaint stand side by side: 560 of the 
 ### 10. True to life, bakers say so, too
 
 **What:** the machines and the order of work are those of a real bakery, and you learn something about baking.
-**How often:** 90 good and 3 bad reviews call it realistic or say that it taught them something. 19 writers say that they work or worked in the trade; 17 of them give a good mark, eight say that the game is true to it (P8, P61, P94, P246, P327, P575, P1367, P1408), and four name a step that is missing or wrong (N267, P8, P61, P318).
+**How often:** 91 good and 3 bad reviews call it realistic or say that it taught them something. 19 writers say that they work or worked in the trade; 17 of them give a good mark, eight say that the game is true to it (P8, P61, P94, P246, P327, P575, P1367, P1408), and four name a step that is missing or wrong (N267, P8, P61, P318).
 **Reason:** real tools, real weights and a trade that is seldom shown in games (the last is a guess).
 - P246 (translated, 29 helpful), a working baker: the mechanics are quite exact.
 - P61 (translated, 31 helpful), a former baker: very true to the original, but the puzzles are scrap.
@@ -151,19 +151,19 @@ Two general remarks. First, praise and complaint stand side by side: 560 of the 
 ### 11. Easy to finish completely
 
 **What:** all 25 achievements in 7 to 18 hours (P1314, N646), without special skill.
-**How often:** 66 good and 6 bad reviews like the length, the clear end or the achievements.
+**How often:** 65 good and 5 bad reviews like the length, the clear end or the achievements.
 **Reason:** a clear end in one or two weekends.
 - "This is the only game I have ever 100% completed." (P585)
 - P747 (72 helpful) praises a "short-medium duration gameplay".
 - "It's not super long, but I think if it was, it'd overstay its welcome." (P1243)
 
-**But:** for 24 reviews (8 bad, 16 good) an achievement did not open although everything was done, for example N389 and P1263.
+**But:** for 26 reviews (10 bad, 16 good) an achievement did not open although everything was done, for example N389 and P1263.
 **For a new game:** a real, warm ending after about 12 hours is welcome; offer a free life after it for those who want to stay.
 
 ### 12. The price in a sale
 
 **What:** bought for one to three dollars.
-**How often:** 163 good and 12 bad reviews say that it was worth the sale price, second only to calm. It grew with the depth of the sales: one good review of 2022, 7 percent of those of 2023, 15 percent in 2024, 23 percent in 2026. Another 37 good reviews, most of them of 2022, find the price fair without speaking of a sale.
+**How often:** 160 good and 14 bad reviews say that it was worth the sale price, second only to calm. It grew with the depth of the sales: one good review of 2022, 7 percent of those of 2023, 14 percent in 2024, 22 percent in 2026. Another 37 good reviews, most of them of 2022, find the price fair without speaking of a sale.
 **Reason:** at that price the faults are forgiven and the hours feel like a bargain.
 - P560 (translated, 57 helpful) forgave faults, unclear hints and machine translation at six yuan.
 - "For 1,59€ you can do many things in this Game" (P778, 101 helpful, the most helpful good review)
@@ -204,7 +204,7 @@ Two general remarks. First, praise and complaint stand side by side: 560 of the 
 ### 16. Good to look at
 
 **What:** a clean, bright, detailed bakery, machines that look real, tidy menus.
-**How often:** 83 good and 20 bad reviews praise the graphics or the look of the rooms; 9 and 6 find the graphics poor, often because of the city (for example N473, P86, P114).
+**How often:** 84 good and 20 bad reviews praise the graphics or the look of the rooms; 9 and 6 find the graphics poor, often because of the city (for example N473, P86, P114).
 **Reason:** all the care went into the one room you look at for hours.
 - "The graphics and mechanics are charming, and the process of baking feels immersive and satisfying." (N480, from a bad review)
 - P752 (translated) finds each model very lifelike.
@@ -215,7 +215,7 @@ Two general remarks. First, praise and complaint stand side by side: 560 of the 
 ### 17. Hours fly by
 
 **What:** players call it addictive, sit down for a moment and look up hours later.
-**How often:** 93 good and 11 bad reviews.
+**How often:** 95 good and 11 bad reviews.
 **Reason:** a day is short and complete, the next reward is always near, and the hands are busy (guess; see 03, "Three rails").
 - "you randomly lose track of time while trying to make the perfect batch of bread" (P1318)
 - "Set an alarm before you start if you cant play all day lol!" (P250)
@@ -237,7 +237,7 @@ Two general remarks. First, praise and complaint stand side by side: 560 of the 
 ### 19. The idea itself
 
 **What:** a bakery of your own, from flour to delivery: people like the thought and see how good it could be.
-**How often:** 78 bad and 22 good reviews speak of a good idea or of potential. It is the most frequent friendly word in bad reviews after "good" and "fun".
+**How often:** 82 bad and 38 good reviews speak of a good idea or of potential. It is the most frequent friendly word in bad reviews after "good" and "fun".
 **Reason:** everybody knows bread, and hardly any game is about it (guess).
 - "It has a lot of potential, I will say that." (N636)
 - "Great concept but unfortunately buggy." (N356) Many bad reviews go this way (also N84, N593, N732).
@@ -268,4 +268,4 @@ Two general remarks. First, praise and complaint stand side by side: 560 of the 
 | TheXboxHub, 2024-04-20 | Simple recipes, progress and loyalty tracks |
 | Gamecell, 2024-06-06 | Helpful tutorial, pinned recipes, drifting with the van |
 
-Press and players agree on the bakery, on progress and on calm (Game*Spark, Indie Game Reviewer, ZdobywcyGier.eu, and GameGrin for the music). Two disagree about the calm: SECTOR.sk writes that this is not a game to rest with after a hard day (2022-05-30, translated), and Gamereactor (2023-11-25) calls it "like having another job", often more stressful than the real one. GameGrin likes the calm music, but calls the game as a whole "an intense experience".
+Press and players mostly agree on the bakery, on progress and on calm (Game*Spark, Indie Game Reviewer, ZdobywcyGier.eu, and GameGrin for the music). Cat with Monocle (2024-05-17) likes the baking, the delivery and the upgrades; SECTOR.sk (2022-05-30, translated) likes the many recipes and the idea, but finds the progress weak. Two disagree about the calm: SECTOR.sk writes that this is not a game to rest with after a hard day (2022-05-30, translated), and Gamereactor (2023-11-25) calls it "like having another job", often more stressful than the real one. GameGrin likes the calm music, but calls the game as a whole "an intense experience".

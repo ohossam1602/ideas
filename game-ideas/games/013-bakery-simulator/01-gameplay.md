@@ -74,7 +74,7 @@ Order matters less than in a real bakery: ingredients may go in in any sequence,
 - Small faults in weight cost only a little (N18).
 - A machine can cost quality: the baguette machine (baguettes and croissants) takes about 15 to 30 percent off, depending on the item and the perks earned (guide G3, June 2022). The game gives no reason; players remark on the low score, ask why or count it among the faults (P122 in May 2022, P297 in August 2022, N223 in September 2023).
 - Even a very low score pays back the ingredients (Multiplayer.it, 2022-05-02).
-- The game does not say why points are missing (P1363, N347). Machines, steps and scores that nobody explains are named in 64 bad and 122 good reviews (09-8).
+- The game does not say why points are missing (P1363, N347). Machines, steps and scores that nobody explains are named in 64 bad and 123 good reviews (09-8).
 
 ## Spices, the small secret
 

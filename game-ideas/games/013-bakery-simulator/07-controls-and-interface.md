@@ -82,7 +82,7 @@ Taken from console pictures (Cat with Monocle, Gamecell, ZdobywcyGier.eu, TheXbo
 
 ## How it teaches
 
-The first day is a guided tutorial with text boxes, arrows and frames (minute by minute in 01-gameplay.md). It teaches well what it teaches: P251 finds that it "explains everything perfectly". After it, nothing: silo, liquid arm, press, divider, rounder, doughnut paddles, trolley bowl and spices come without a lesson. 122 of 1,425 good reviews and 64 of 786 bad ones say that machines, steps or scores are not explained (09-8).
+The first day is a guided tutorial with text boxes, arrows and frames (minute by minute in 01-gameplay.md). It teaches well what it teaches: P251 finds that it "explains everything perfectly". After it, nothing: silo, liquid arm, press, divider, rounder, doughnut paddles, trolley bowl and spices come without a lesson. 123 of 1,425 good reviews and 64 of 786 bad ones say that machines, steps or scores are not explained (09-8).
 
 Typical open questions, collected from reviews:
 

@@ -16,7 +16,7 @@ Making something good with your hands, early, before the town wakes up. Bread is
 ## The mood
 
 - **Warm inside, dark outside.** The bakery is lit, tidy and green with plants. The town is empty, dark and a little foggy.
-- **Calm.** 226 of 1,425 good reviews call it relaxing, cosy, calm or healing, more than praise anything else (08-2). One wrote "exactly what I need on a busy work day to unwind" (P374).
+- **Calm.** 227 of 1,425 good reviews call it relaxing, cosy, calm or healing, more than praise anything else (08-2). One wrote "exactly what I need on a busy work day to unwind" (P374).
 - **Lonely.** The other side of the same thing. P952 feels alone in the world with the oven and wishes for people, weather and light outside the windows. P255 compares it to a prison between three tables. The magazine Gamecell (2024-06-06) puts it this way: "my bakery is the loneliest one I've ever seen".
 - **Light humour.** Small joke texts, funny names, a yellow note "Press me" beside the boost button.
 

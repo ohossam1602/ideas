@@ -8,7 +8,7 @@ What follows was collected from written sources and still pictures; nothing here
 
 - Quiet, light background music that repeats. Descriptions: "department store" and lift music, but calming (GameGrin, 2022-05-13); "somewhere between elevator and WII menu music" (P35); lift music (SECTOR.sk, 2022-05-30); "monotonous plinking" (Gamereactor, 2023-11-25); "a 3 second loop that gets irritating almost immediately" (N422); gets on the nerves after some hours (ZdobywcyGier.eu, 2024-04-02, sound 5 of 10).
 - The other side: "chill soundtrack" (P504), cosy (P228), "very relaxing, the music and the atmosphere just add to it" (P281), pleasant (P409, P310). P648 finds the middle: boring, but it fits.
-- Only 35 of 2,211 reviews judge the music: 26 like it, 9 do not. It neither sells nor sinks the game. Several people simply turn it off and play their own music, a podcast or a video (Game*Spark 2022-05-05, Gamereactor, P852). P304 wishes for a folder for own music.
+- Only 34 of 2,211 reviews judge the music: 26 like it, 8 do not. It neither sells nor sinks the game. Several people simply turn it off and play their own music, a podcast or a video (Game*Spark 2022-05-05, Gamereactor, P852). P304 wishes for a folder for own music.
 
 ## Music in the car
 

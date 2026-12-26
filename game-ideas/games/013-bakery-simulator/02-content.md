@@ -177,7 +177,7 @@ Each client has nine steps; steps 3, 6 and 9 give something for the whole busine
 | Donut Dude | pink doughnut with chef's hat | Quality plus 5 percent | Flours arrive at once | New style |
 | Ginger House | red, gingerbread house | 20 percent more pay | Courier for 2 percent | New style |
 
-The limit and the price of the delay call come from the tooltip in `050-book-after-first-day.jpg` and from ZdobywcyGier.eu (2024-04-02). A courier trip without the tip fails in 35 of 100 cases; reports differ on what that means: late with less pay (N646; Cat with Monocle (2024-05-17)) or not at all (P519, translated).
+The limit and the price of the delay call come from the tooltip in `050-book-after-first-day.jpg` and from ZdobywcyGier.eu (2024-04-02). A courier trip without the tip fails in 35 of 100 cases; what that costs you is told in 01-gameplay.md under "Courier".
 
 Being able to run is locked behind the sixth order of a client. In rooms with long ways that is a strange place to hide plain comfort (own judgement).
 

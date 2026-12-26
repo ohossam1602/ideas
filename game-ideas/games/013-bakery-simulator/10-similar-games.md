@@ -4,7 +4,7 @@
 
 The price is always the normal price without a sale, in US dollars (Steam, 2026-12-25).
 
-**The comparison players make themselves:** 38 reviews (23 good, 15 bad) name Cooking Simulator or "cooking sims", 32 (25 good, 7 bad) GTA, because of the wild driving or the city seen from above; House Flipper, Pizza Connection 3, Builder Simulator and the gas station games are named once each (word search, Steam reviews, 2026-12-25). N32 (translated) says it shortest: this is the bread version of Cooking Simulator's cake add-on, and still needs work.
+**The comparison players make themselves:** 37 reviews (23 good, 14 bad) name Cooking Simulator or "cooking sims", 31 (25 good, 6 bad) GTA, because of the wild driving or the city seen from above; House Flipper, Pizza Connection 3, Builder Simulator and the gas station games are named once each (word search, Steam reviews, 2026-12-25). N32 (translated) says it shortest: this is the bread version of Cooking Simulator's cake add-on, and still needs work.
 
 | No. | Game | First sold | Good reviews on Steam | Price | You mostly |
 |---|---|---|---|---|---|

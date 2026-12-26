@@ -136,7 +136,7 @@ There is a loan on the finance page. It must be paid back with interest; Multipl
 ## Business model of the product
 
 - Sold once, 15.99 USD on PC, 16.99 USD on consoles (Steam and DekuDeals, 2026-12-25). No add-ons, no advertising in play, no in-game shop with real money, no random boxes. That is clean and fits our rules.
-- Deep sales carry the game: 25 percent off in June 2022, 70 percent in June 2023, 90 percent in November 2023, 95 percent later (Steam posts, DekuDeals 2026-12-25). 163 of 1,425 good reviews say that it was worth the sale price, and 92 good and 96 bad ones that it is not worth the full one (08-12, 09-16).
+- Deep sales carry the game: 25 percent off in June 2022, 70 percent in June 2023, 90 percent in November 2023, 95 percent later (Steam posts, DekuDeals 2026-12-25). 160 of 1,425 good reviews say that it was worth the sale price, and 94 good and 105 bad ones that it is not worth the full one (08-12, 09-16).
 - About 19 bundles with other job games (DekuDeals). One is built around alcohol: **not for ours**; a bundle with a farm, a flower shop or a mill game does the same work.
 - The Steam news page was used after August 2022 nearly only for advertising other games of the publisher. Players noticed: 122 of 786 bad reviews speak of a deserted game (09-5).
 
