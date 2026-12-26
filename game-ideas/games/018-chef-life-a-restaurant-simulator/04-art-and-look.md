@@ -75,7 +75,7 @@ Every statement was checked on the pictures in `images/`; colour values are read
 | Talking | Two half figures from the side, room out of focus, one white card | `007-kassim-greets-you-in-new-uniform.jpg` |
 | Presenting | From the guest's side over the counter, arms spread behind the plate | `014-presenting-the-first-steak.jpg` |
 
-The change between free walking and quiet fixed close-ups helps some players: 14 of the 1,000 positive reviews read (a sample of 2,540) say it spares them motion sickness. Others get dizzy all the same, from turning between the stations (5 negative and 7 positive reviews; 09, point 21).
+The change between free walking and quiet fixed close-ups helps some players: 14 of the 1,000 positive reviews read (a sample of 2,540) say it spares them motion sickness. Others get dizzy all the same, from turning between the stations (09, point 21).
 
 ## 7. How a place is built
 
@@ -129,7 +129,7 @@ The change between free walking and quiet fixed close-ups helps some players: 14
 ## 12. How the look carries the mood
 
 - **Cosy in the morning, theatre at dusk.** The same room turns from an empty stage into a lit one. The player feels the opening before any text says it.
-- **Appetite.** Red, orange and yellow food in violet-grey surroundings. 26 of the 1,000 positive reviews read say that it makes them hungry.
+- **Appetite.** Red, orange and yellow food in violet-grey surroundings. 26 of the 1,000 positive reviews read say that it makes them hungry or whets the appetite.
 - **Order.** Calm fronts and clean light quiet the player even when three tickets wait.
 - **Loneliness.** Large rooms with two guests and an empty street work against the warm intention: "like a ghost town" (player).
 
@@ -137,8 +137,8 @@ The change between free walking and quiet fixed close-ups helps some players: 14
 
 | Platform | What is known |
 |---|---|
-| PC | Asks only for a Core i3-2100 and a GTS 450 (Steam). Steady 60 pictures a second (GameGrin); up to 4K, low to high settings (Thumb Culture). 31 of the 1,000 positive reviews read praise that it runs well; 20 negative and 11 positive ones, from every year, report crashes, stutter or slowing down after hours |
-| Wide screens (21:9, 32:9) | Not supported; 24 negative and 6 positive reviews miss it, one player says that default settings work. The studio's answer (24 February 2023): play in borderless mode |
+| PC | Asks only for a Core i3-2100 and a GTS 450 (Steam). Steady 60 pictures a second (GameGrin); up to 4K, low to high settings (Thumb Culture). 34 of the 1,000 positive reviews read praise that it runs well; 20 negative and 11 positive ones, from every year, report crashes, stutter or slowing down after hours |
+| Wide screens (21:9, 32:9) | Not supported (07, section 9; 09, point 13) |
 | Switch | Flatter light, plate and pan edges clearly angular (`044-plating-editor-four-steps.jpg`, `011-steak-being-flipped.jpg`) |
 | Steam Deck | Made better in June 2023 (Steam news); players report good running |
 | Small faults | Cut food trembles; surfaces "grainy if you look too closely" (GameGrin); noodles sometimes invisible (player) |
@@ -151,7 +151,7 @@ The change between free walking and quiet fixed close-ups helps some players: 14
 4. Straight pieces in round pans and plates, although the camera is always close to them.
 5. Flat steel without reflections in a game about kitchens.
 
-WayTooManyGames wrote already in 2023 that the visual side "feels a bit dated", close to The Sims 2, "but the dishes and ingredients look good enough". Among players 11 negative and 5 positive reviews call the graphics plain or dated; 83 of the 1,000 positive ones read praise the look (08, point 15), and hardly anybody complains about the food. The studio's answer to such a review of the launch day: the cartoon style is meant (N1).
+WayTooManyGames wrote already in 2023 that the visual side "feels a bit dated", close to The Sims 2, "but the dishes and ingredients look good enough". Among players 11 negative and 5 positive reviews call the graphics plain or dated; 82 of the 1,000 positive ones read praise the look (08, point 15), and hardly anybody complains about the food. The studio's answer to such a review of the launch day: the cartoon style is meant (N1).
 
 ## 15. Notes for our own artists
 

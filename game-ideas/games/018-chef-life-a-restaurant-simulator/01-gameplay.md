@@ -199,7 +199,7 @@ Pick one core element, side parts, one sauce or garnish and the "chef's touch", 
 | What they notice | Waiting time, technical grade, quality of goods, temperature, wished doneness, and the price: at the lowest step they expect less and rate higher (one player guide) |
 | What they don't notice | Decor, your clothes, empty tables (players; TheGamer). Whether a dirty kitchen lowers their mark is unclear: TheGamer writes in one place that cleanliness "affects customer satisfaction", in another that it "affects your staff"; the long Steam guide names only the pests; whether plating counts is disputed (section 9) |
 | Patience | One bar per table, the same length for one guest and for four. Below about half the mark falls (player, 126 h) |
-| When it is empty | Two players say that guests stay however long they wait (N168, P516), the mark falls. GameGrin writes they may leave |
+| When it is empty | Three players say that guests stay however long they wait (N168, P458, P516) and only the mark falls. GameGrin and one player (N443, October 2026) write that they can leave. Not settled |
 | Mark | Up to 100 per table; tips 3 coins early, 8 later (`060-day-four-recap.jpg`, `061-day-thirty-three-recap.jpg`) |
 | Wishes | Only doneness of meat. "No cheese" or allergies don't exist (But Why Tho) |
 | Life | They sit, chat, eat, leave. They don't pay visibly, don't talk to you, don't walk past outside |
@@ -271,7 +271,7 @@ Also: a purely vegetarian restaurant can be chosen (XboxEra). Achievements stay 
 
 ## 14. Multiplayer
 
-None: no co-op, no visiting, no rankings. 48 of the 1,000 positive reviews read (a sample) and 9 of the 476 negative ones ask for co-op. More ask for desserts, drinks and other cuisines (82 and 9).
+None: no co-op, no visiting, no rankings. 48 of the 1,000 positive reviews read (a sample) and 9 of the 476 negative ones ask for co-op. Among the positive reviews more ask for desserts, drinks and other cuisines (82); among the negative ones as many (9).
 
 ## 15. The first 15 minutes, step by step
 
@@ -303,7 +303,7 @@ Several players need about two hours for this whole introduction, as long as Ste
 - **Tension:** the last half hour before opening, a pot still on the stove. Three tickets, one free pan, and it is dirty. Leaving the stove to fetch salt you forgot (PC Gamer).
 - **Release:** a pot of meatballs from the warmer, one key, bell: a table served in seconds. A Korean player calls this the thrill of the game: everything is ready and the order goes out at once.
 - **Pride:** seeing your own plating arrive at the table; "I've never been so proud of steak and chips" (Thumb Culture).
-- **Appetite:** onions turning glassy, a stew slowly taking the colour of its sauce. 26 of the 1,000 positive reviews read say that it makes them hungry.
+- **Appetite:** onions turning glassy, a stew slowly taking the colour of its sauce. 26 of the 1,000 positive reviews read say that it makes them hungry or whets the appetite.
 - **Laughter:** Kassim gravely staring at a blender beside you; the chef's folded arms like a noodle-shop owner (Famitsu); assistants complaining about their work; a wife who cooks the real dinner while her husband "pretends to" (player).
 - **"One more day":** evening ends, the bill is good, a dish has just been mastered, three new challenges wait. 152 of the 1,000 positive reviews read (a sample of 2,540) call it hard to put down or speak of lost hours; one cooked for 15.5 hours in one go.
 - **Boredom:** the late state that players describe: three assistants at stage 4, one or two tables, and little left to buy.

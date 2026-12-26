@@ -452,3 +452,9 @@ DISLIKES (N of 476 / P of 1000): bugs 170-210 / ~130 · controls+UI 106-116 / ~6
 - 08 and 09 written anew: old numbers kept, new points 08-13 to 08-18 and 09-22 to 09-24, tables by frequency, studio answers and patches beside each complaint. 11 has improvements 23 to 27 and an order of work.
 - All 389 studio answers and 17 news posts read; the answers carry no date, so the review's date is given.
 - No page opened, no web search used. What needs a page is in checks/018-2.md, "Needs a page".
+
+## 2026-12-26 LAST CHECK AND OPEN POINTS (game is done)
+- checks/018-3.md: 4 small gaps, all mended; codes of 54 reviews corrected; counts.md is the count that holds.
+- Open, could not be opened online (saved pages only, by the owner's decision): the insolvency of the publisher (known from headlines only); the players' word that support has ended; press pages of Softpedia, Push Square and KeenGamer, the official site and MobyGames.
+- Open, only to be seen in the game: whether today's version still blocks tasks or freezes, whether guests leave when they wait too long, hidden pork or wine in some dishes.
+- No blockers.

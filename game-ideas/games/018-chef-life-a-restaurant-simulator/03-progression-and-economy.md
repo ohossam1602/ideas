@@ -33,7 +33,7 @@ The ladders pull each other. An assistant's quest asks for an improved dish, the
 
 Sources: recipe list (SteamAH), shop picture (`069-catalogue-kitchen-stations.jpg`), player guide on Steam. Better qualities of goods also open by level; the exact levels were not found. Hair styles open at levels 10 and 20 (`070-catalogue-hair-and-tattoos.jpg`). The level counter itself seems to go on after 30: a reader of Finger Guns "got to level 32" before the save broke.
 
-**Good:** a new station always comes together with dishes that need it. **Weak:** from 16 to 25 no new station arrives, mainly new dishes, and in that stretch players start to write about grind (our reading).
+**Good:** a new station always comes together with dishes that need it. **Weak:** after the oven at level 12 no new station arrives; from 16 to 25 there are mainly new dishes, and in that stretch players start to write about grind (our reading).
 
 ## 3. A real timeline
 

@@ -30,9 +30,9 @@ The numbers are fixed names, not an order. By what the reviews say, this is the 
 | First | Improvements | Why |
 |---|---|---|
 | 1 | 1, 2, 3 (way out, saving, no dead ends) | Faults are the most frequent complaint of both groups (N 216, P 165), and they weigh so much because a day cannot be loaded again |
-| 2 | 4, 5, 25 (one key, short lesson, two depths) | Controls (N 119, P 94) and teaching (N 80, P 77) stand in 38 % and 25 % of the negative reviews written in the first two hours |
+| 2 | 4, 5, 25 (one key, short lesson, two depths) | Controls (N 119, P 94) and teaching (N 80, P 77) stand in 38 % and 24 % of the negative reviews written in the first two hours |
 | 3 | 8 (a whole meal) | The most frequent wish for content among those who like the game (P 82) |
-| 4 | 9, 10, 14 (team, quiet staff, fair patience) | Staff (N 34, P 75) and time pressure (N 44, P 63) spoil the calm that 93 positive reviews praise |
+| 4 | 9, 10, 14 (team, quiet staff, fair patience) | Staff (N 34, P 75) and time pressure (N 46, P 63) spoil the calm that 94 positive reviews praise |
 | 5 | 6, 7, 23, 24, 26 (late game, changing days, freedom, award) | Sameness (N 47, P 46), little freedom (N 38, P 55) and the dull late game (N 9, P 53) end the long play |
 | 6 | 12, 13, 19, 21 (nothing lost, dishwasher, all versions, speed) | Single rules that annoy and should be cheap to do better (guess) |
 | 7 | 11, 15 to 18, 20, 22, 27 | Co-op (N 9, P 48) is a real wish but probably the most costly of all to build (guess); the rest rounds off |

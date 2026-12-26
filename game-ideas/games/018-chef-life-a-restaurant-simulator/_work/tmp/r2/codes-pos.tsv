@@ -11,14 +11,14 @@ P10	l9 l7
 P11	d7 d19 d6u xf
 P12	l1 lt l2 d5d l3 lr xf
 P13	lm l9 l2 l5 lp
-P14	lm l7 l3 l2 d1f d2
+P14	lm l7 l3 l2 d1f d2 lf
 P15	l1 l2 l3 l4 lm lc xe
 P16	d1h d1b
 P17	d18w
 P18	lf lg l3 l5
 P19	d1b d1
 P20	l1 xf d5m d16
-P21	l4 l3 l2 l8 lg
+P21	l4 l3 l2 l8 lg lf
 P22	l7 l7c lr l1 l8 l10 l2 xe d17s
 P23	lr l2 lc d2u
 P24	ls d3
@@ -33,7 +33,7 @@ P32	d9
 P33	d13 d11 d19 l4 l2 lg l1 d7
 P34	l9 l2 d3
 P35	l1 l4 l3 l2 d1b
-P36	l3 l6 d19 d2
+P36	l3 l6 d19 d2 dr
 P37	d1q
 P38	d1q l5
 P39	l6 l2 l3 l5 lg d2u d2 d1 d1q d13 d18a d6n d6h d10 xf d20 d9n
@@ -57,7 +57,7 @@ P56	l3 lm d17p d1 r un xm d2 l4
 P57	d19 xf d5d d2 d1q d1b d11 d9 d9n d15m un d20 l5
 P58	l5 d2
 P59	lm l1 dr d15m d3l r d12
-P60	lg lc lp d1
+P60	lc lp d1
 P61	lm d11 d2 d5c d19 l4 l9 lb
 P62	l3 l4 l9 d1
 P63	l5 d5c
@@ -106,7 +106,7 @@ P105	0
 P106	d1 d1w
 P107	l1 d11
 P108	l7 l7c
-P109	d1q
+P109	d1q d14
 P110	d4 d12 d6u
 P111	l4 l3 lr
 P112	l1
@@ -122,7 +122,7 @@ P121	l1 d1c
 P122	l5 d1
 P123	l6 l1 l2 lm d1q xt d3
 P124	l5 d7 d6u l7 l7c l3 d2 d18a l6
-P125	l2 l7c l7 xm r l8
+P125	l2 l7c l7 xm r l8 xh
 P126	d1c
 P127	d7 xe r
 P128	lb l8 l1 l4 l6
@@ -240,7 +240,7 @@ P239	d7 lr l7 l7c
 P240	l7 lf l5 l3
 P241	l1 d2
 P242	ll d18a d6u xf d10
-P243	lp
+P243	lp lc
 P244	l3 l1 d12 li
 P245	d18a d6p d10 d14 xs xr
 P246	l12
@@ -276,7 +276,7 @@ P275	l1 lg d5c
 P276	l1 l2 ll
 P277	d1q
 P278	lg l4 l3
-P279	l5 d1 d8 d1q d15m d14 lg
+P279	l5 d1 d8 d1q d15m d14 lg lf
 P280	l5 l11 d1f
 P281	d1f d21
 P282	lf xf
@@ -362,7 +362,7 @@ P361	l5 l1
 P362	lb lm d1q d9 d18a xf
 P363	l2 l3 lr l4 l9
 P364	0
-P365	lg l4
+P365	lg l4 lc
 P366	l1 r
 P367	lg lp
 P368	d4 d12 d18a d16 xe l2
@@ -421,7 +421,7 @@ P420	l1 l9 r d18a lm
 P421	l2 l3
 P422	j
 P423	d16 d12 d6h d6n d5d
-P424	l7 l7c d2 d1c
+P424	l7 l7c d2 d1c d20
 P425	d1c
 P426	l5 d5d d5c lp
 P427	d1c d5c
@@ -514,7 +514,7 @@ P513	l1 l4 l5
 P514	l4 xf d16
 P515	d5m
 P516	l1 l4 l6 l2 lc d8 d1 d5c d5d d4 d17p un d9 d3 xe
-P517	l1
+P517	l1 xh
 P518	l8 lu
 P519	lm l2 d5d lf
 P520	lg lf
@@ -566,7 +566,7 @@ P565	d5c d5d
 P566	d7 d1
 P567	0
 P568	l3 d11 d9
-P569	r lm
+P569	r lm lr
 P570	l12 d1 d1v
 P571	d4 d5c d5m d1
 P572	lm
@@ -610,12 +610,12 @@ P609	l5 d1c
 P610	lg l3 lr
 P611	l1 l2
 P612	l5 l2 d1
-P613	d11 r d1f d6u
+P613	d11 r d1f d6u xh
 P614	d2
 P615	l10
 P616	d1
 P617	lb lg lu l3 l4 l1 l2 lt lp d7
-P618	l8 lm l2 xf d20
+P618	l8 lm l2 xf d20 d17p
 P619	l7 l7c l2
 P620	l1 d1 d9n d3
 P621	d4 xf
@@ -716,7 +716,7 @@ P715	l1
 P716	d10 l9 d2
 P717	l3 lr
 P718	l1
-P719	l5 d15m d1c
+P719	l5 d15m d1c d20
 P720	l1 l11
 P721	l4
 P722	l5 r d5m d19
@@ -739,7 +739,7 @@ P738	xh
 P739	d2
 P740	r
 P741	d1 d8
-P742	l1 l4 d4 ll
+P742	l1 l4 d4 ll xh
 P743	d1q d3 l4
 P744	lb l1 l2 d8
 P745	l1 d1
@@ -787,7 +787,7 @@ P786	l1 d1 d3 xt d1q d1c d2 l3 l10
 P787	d4 l5
 P788	l1 l10 d2u
 P789	l3 lr
-P790	l1 l3
+P790	l1 l3 xh
 P791	l2 l10
 P792	d1q d2
 P793	l5 l2 l3 lp
@@ -797,7 +797,7 @@ P796	l12 l1
 P797	0
 P798	li
 P799	l7 l7c
-P800	lm l2 l8 d3 l4
+P800	lm l2 l8 d3 l4 xh
 P801	d1 l1 l5
 P802	l5 d8 d4
 P803	l5 l1
@@ -814,7 +814,7 @@ P813	d1c l1
 P814	d10 d7 d5m
 P815	l1 l3
 P816	l3 lf
-P817	dr d12 xf
+P817	d12 xf
 P818	l5
 P819	l2 l9 l4
 P820	l5 d4 r
@@ -870,7 +870,7 @@ P869	l1
 P870	d2u r
 P871	d20
 P872	l5
-P873	l2 d9 d12 d6u lr
+P873	l2 d9 d12 d6u lr xh
 P874	0
 P875	l5 l10
 P876	l5 d6n d6h d1 d12 l6 l1
@@ -906,7 +906,7 @@ P905	l1 l8 d11 d4 l3
 P906	d11
 P907	d1
 P908	xf r
-P909	l1 l12
+P909	l1 l12 xh
 P910	l1 l2 l9 lp
 P911	d11 d6n
 P912	l1 l3
@@ -937,7 +937,7 @@ P936	lb
 P937	l10
 P938	d9 d21
 P939	l3 lm l2
-P940	d10 d6n d4
+P940	d10 d6n d4 xh
 P941	d10 d5c xf d16
 P942	l1 l4 l2 lr ll lp
 P943	l5 lg l8 d7
@@ -953,7 +953,7 @@ P952	d2 xf lg
 P953	l9 lb
 P954	xf
 P955	d21
-P956	d18a d3l d21 l1 lp
+P956	d18a d3l d21 l1 lp xh
 P957	l5
 P958	l5 l1 d6n d1
 P959	lr l3

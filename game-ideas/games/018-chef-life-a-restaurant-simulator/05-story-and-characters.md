@@ -87,7 +87,7 @@ They come late, have few lines and are known mostly by what they cook and what t
 | Player | "the minor story elements are generic and poorly written" |
 | Player, 100 h | No story that stays in the heart, but fun without end in cooking (translated) |
 
-**Pattern:** story is a side matter. 30 of the 1,000 positive reviews read like the people and the small tales; 6 other positive reviews and 2 negative ones find the story thin. But 13 negative and 21 positive reviews complain that an improved dish replaces the old one (09, point 14), and where a helper's task asks for the old version, the thin story can become a wall; reports on that differ.
+**Pattern:** story is a side matter. 32 of the 1,000 positive reviews read and 3 negative ones like the people and the small tales; 6 other positive reviews and 2 negative ones find the story thin. But 13 negative and 22 positive reviews complain that an improved dish replaces the old one (09, point 14), and where a helper's task asks for the old version, the thin story can become a wall; reports on that differ.
 
 ## 8. What a new game can learn
 

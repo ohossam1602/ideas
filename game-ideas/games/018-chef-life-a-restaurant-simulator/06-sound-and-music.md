@@ -4,7 +4,7 @@ We could read and look, but not listen: this file rests on press, player reviews
 
 ## 1. In short
 
-- **Best:** the kitchen noises: the cutting, the sizzling and the chatter of guests. 10 of the 1,000 positive reviews read (a sample of 2,540) praise them.
+- **Best:** the kitchen noises: the cutting, the sizzling and the chatter of guests. Seven of the 1,000 positive reviews read (a sample of 2,540) praise them (P22, P343, P518, P686, P806, P822, P905).
 - **Middling:** the music. It is modern, lively and cheerful, gets repetitive, and does not fit everybody's idea of a French kitchen. 12 positive reviews like the music or the sound as a whole; 8 positive and 4 negative ones dislike the music or a single noise.
 - **Worst:** the short calls of the helpers, repeated all evening (nagging and sulking are named by 40 positive and 15 negative reviews: 09, point 6), and faults that let the sound vanish (6 and 15).
 - Leaving the helpers' calls aside, sound is a side matter in the reviews: about 20 of the 476 negative and about 30 of the 1,000 positive ones read judge it (own count).

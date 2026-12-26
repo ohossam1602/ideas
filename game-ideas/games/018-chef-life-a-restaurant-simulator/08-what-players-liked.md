@@ -10,20 +10,20 @@
 | 2 | Plating, decorating and your own look | 156 | 15 |
 | 3 | You set the pressure yourself | 149 | 5 |
 | 4 | Many dishes that can be improved | 135 | 9 |
-| 5 | "One more day" | 152 | 6 |
+| 5 | "One more day" | 152 | 8 |
 | 6 | Preparing and planning before service | 36 | 3 |
-| 7 | Better than rival cooking games, above all calmer and easier | 72 (40 of them calmer or easier) | 1 |
-| 8 | Food that looks and sounds good | 56 | 0 |
+| 7 | Better than rival cooking games, above all calmer and easier | 72 (40 of them calmer or easier) | 4 |
+| 8 | Food that looks and sounds good | 56 | 1 |
 | 9 | A team that grows | 64 | 1 |
-| 10 | Teaches real cooking | 49 | 2 |
+| 10 | Teaches real cooking | 49 | 3 |
 | 11 | Soothing after a working day | 25 | 0 |
 | 12 | No motion sickness | 14 | 0 |
-| 13 | Relaxing | 93 | 0 |
-| 14 | Cooking and running a restaurant in one | 89 | 0 |
-| 15 | The look of the game | 83 | 11 |
-| 16 | Evening training and the Cooking Lab | 30 | 0 |
-| 17 | Runs well, on weak PCs and handhelds too | 31 | 0 |
-| 18 | People and story | 30 | 0 |
+| 13 | Relaxing | 94 | 0 |
+| 14 | Cooking and running a restaurant in one | 89 | 1 |
+| 15 | The look of the game | 82 | 11 |
+| 16 | Evening training and the Cooking Lab | 30 | 2 |
+| 17 | Runs well, on weak PCs and handhelds too | 34 | 0 |
+| 18 | People and story | 32 | 3 |
 
 The numbers of the points are kept because other files refer to them; 13 to 18 are new in this count. By frequency among the positive reviews the order is:
 
@@ -34,9 +34,9 @@ The numbers of the points are kept because other files refer to them; 13 to 18 a
 | 3 | "One more day" | 152 |
 | 4 | You set the pressure | 149 |
 | 5 | Many dishes that improve | 135 |
-| 6 | Relaxing | 93 |
+| 6 | Relaxing | 94 |
 | 7 | Cooking and running a restaurant in one | 89 |
-| 8 | The look | 83 |
+| 8 | The look | 82 |
 | 9 | Better than rivals | 72 |
 | 10 | The team | 64 |
 
@@ -87,7 +87,7 @@ Another 91 positive reviews call it the best of its kind, or nearly, without nam
 **For a new game.** Grow dishes in depth, not only in number.
 
 ### 5. "One more day"
-**What.** P 152, N 6 call it addictive or tell of lost hours. Each day ends with marks, coins, experience and something new within reach: a recipe, a helper's next level, a decor item.
+**What.** P 152, N 8 call it addictive or tell of lost hours. Each day ends with marks, coins, experience and something new within reach: a recipe, a helper's next level, a decor item.
 
 **Why it works.** Short clear goals, stacked (our reading).
 
@@ -110,7 +110,7 @@ Another 91 positive reviews call it the best of its kind, or nearly, without nam
 **For a new game.** Make preparation a real choice and show its effect during service. (Its flaw here: see `09-what-players-disliked.md`, point 9.)
 
 ### 7. Better than rival cooking games, above all calmer and easier
-**What.** P 72, N 1 place it above a named rival, about two thirds of them above Cooking Simulator. 40 of the 72 give calm or ease as the reason: no free physics to fight, no flying food. The rest name the restaurant around the cooking, the look or that it runs better.
+**What.** P 72, N 4 place it above other cooking games. About two thirds of them name Cooking Simulator, most of the rest speak only of such games in general. 40 of the 72 give calm or ease as the reason: no free physics to fight, no flying food. The rest name the restaurant around the cooking, the look or that it runs better.
 
 **Quotes.**
 - "no crazy kitchen fight, no food throwing, no drop and break dishes" (P658, 21 h)
@@ -121,7 +121,7 @@ Another 91 positive reviews call it the best of its kind, or nearly, without nam
 **For a new game.** Accuracy without physics trouble is its own market. (Twelve negative reviews missed exactly that physics: smaller complaints in 09.)
 
 ### 8. Food that looks and sounds good
-**What.** P 56. Dishes that brown, simmer and soak up colour; a chopping sound for each ingredient; sizzling pans. 26 say that it makes them hungry or whets the appetite, 10 praise the sound.
+**What.** P 56, N 1. Dishes that brown, simmer and soak up colour; a chopping sound for each ingredient; sizzling pans. 26 say that it makes them hungry or whets the appetite, seven praise the sound.
 
 **Quotes.**
 - "There's no story, but the sound is delicious" (P518, 30 h)
@@ -142,7 +142,7 @@ Another 91 positive reviews call it the best of its kind, or nearly, without nam
 **For a new game.** Growth of the team is a strong reward; it must not push the player out of the game.
 
 ### 10. Teaches real cooking
-**What.** P 49, N 2. Players learn from it, want to cook the recipes at home or have done so: baked sea bream for a child (P634), the lemon sole (P972), "some meals" (P169).
+**What.** P 49, N 3. Players learn from it, want to cook the recipes at home or have done so: baked sea bream for a child (P634), the lemon sole (P972), "some meals" (P169).
 
 **Quotes.**
 - "If you know roughly how to cook, it's not hard to implement any of these recipes at home" (P634, 263 h)
@@ -174,7 +174,7 @@ Another 91 positive reviews call it the best of its kind, or nearly, without nam
 **For a new game.** A fixed close-up for hand work and a steady room camera help some; turning between stations must be calm as well.
 
 ### 13. Relaxing (new point)
-**What.** P 93 call the game relaxing, calm or cosy as such, 42 of them in one breath with the switches of point 3. Against them stand 63 positive and 44 negative reviews that feel rushed (09, point 11). Both are right: it depends on the switches.
+**What.** P 94 call the game relaxing, calm or cosy as such, 42 of them in one breath with the switches of point 3. Against them stand 63 positive and 46 negative reviews that feel rushed (09, point 11). Both are right: it depends on the switches.
 
 **Quote.**
 - "I give this game 8.5/10 stars because it's chill and relaxing, a great game about cooking." (P638, 25 h)
@@ -184,7 +184,7 @@ Another 91 positive reviews call it the best of its kind, or nearly, without nam
 **For a new game.** Say on the store page and in the first minute that both moods are there, and let the player choose at once.
 
 ### 14. Cooking and running a restaurant in one (new point)
-**What.** P 89 like that the cook also buys, plans, leads, furnishes and earns. It is the breadth they praise, not the depth: 20 other positive reviews and 9 negative ones find the business side thin (09, point 16).
+**What.** P 89, N 1 like that the cook also buys, plans, leads, furnishes and earns. It is the breadth they praise, not the depth: 20 positive reviews (three of them among the 89) and 9 negative ones find the business side thin (09, point 16).
 
 **Quotes.**
 - "Perfect balance between cooking and managing a restaurant." (P471, 232 h)
@@ -195,7 +195,7 @@ Another 91 positive reviews call it the best of its kind, or nearly, without nam
 **For a new game.** Keep the hands-on cooking in the middle and let every choice around it show on the plate or in the room.
 
 ### 15. The look of the game (new point)
-**What.** P 83, N 11 praise graphics, colours or style in general (food alone is point 8). Words that come back are pretty, clean, cartoon-like, warm. 11 negative and 5 positive reviews call the graphics plain or dated.
+**What.** P 82, N 11 praise graphics, colours or style in general (food alone is point 8). Words that come back are pretty, clean, cartoon-like, warm. 11 negative and 5 positive reviews call the graphics plain or dated.
 
 **Quotes.**
 - "The artwork is amazing" (P499, 8 h)
@@ -206,7 +206,7 @@ Another 91 positive reviews call it the best of its kind, or nearly, without nam
 **For a new game.** A clear, warm style with the detail spent on food, hands and faces.
 
 ### 16. Evening training and the Cooking Lab (new point)
-**What.** P 30, all since the free update of 20 February 2024: staying after closing with no clock and no cost, and making own dishes from given parts. It answered the wish for practice (09, point 19).
+**What.** P 30, N 2, all since the free update of 20 February 2024: staying after closing with no clock and no cost, and making own dishes from given parts. It answered the wish for practice (09, point 19).
 
 **Quotes.**
 - "The \"Lab\" free DLC also makes this game a must for cooking enthusiasts" (P248, 17 h, 11 helpful)
@@ -217,7 +217,7 @@ Another 91 positive reviews call it the best of its kind, or nearly, without nam
 **For a new game.** Have both on the first day.
 
 ### 17. Runs well, on weak PCs and handhelds too (new point)
-**What.** P 31: smooth on old computers, office laptops, Steam Deck (P18, P222, P519, P731) and ROG Ally (P282). 20 negative and 11 positive reviews report crashes or stutter (09, point 1).
+**What.** P 34: smooth on old computers, office laptops, Steam Deck (P18, P222, P519, P731) and ROG Ally (P282). 20 negative and 11 positive reviews report crashes or stutter (09, point 1).
 
 **Quote.**
 - "I play on my steam deck and it works flawlessly with no bugs!" (P519, 42 h)
@@ -227,7 +227,7 @@ Another 91 positive reviews call it the best of its kind, or nearly, without nam
 **For a new game.** Test on a ten-year-old laptop and a handheld from the start.
 
 ### 18. People and story (new point)
-**What.** P 30 like the small stories, the characters and the errands that hang on them; 6 positive and 2 negative reviews find the story thin.
+**What.** P 32, N 3 like the small stories, the characters and the errands that hang on them; 6 positive and 2 negative reviews find the story thin.
 
 **Quotes.**
 - "Good game. Good story." (P339, 103 h)

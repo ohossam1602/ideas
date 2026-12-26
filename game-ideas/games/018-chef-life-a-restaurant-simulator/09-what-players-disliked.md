@@ -13,23 +13,23 @@
 | 5 | No desserts, drinks or other cuisines | 9 | 82 | only a Japanese add-on |
 | 6 | Staff who nag, push or know too little | 34 | 75 | the last in part (2023) |
 | 7 | No co-op | 9 | 48 | no |
-| 8 | Abandoned with its faults | 47 | 32 | no patch since April 2024 |
+| 8 | Abandoned with its faults | 48 | 32 | no patch since April 2024 |
 | 9 | Prepared food vanishes at opening | 32 | 25 | the rule stays; since June 2023 warmers take more dishes |
 | 10 | Washing up and cleaning | 11 | 38 | no |
-| 11 | Time pressure, feels like work | 44 | 63 | help switches exist since launch |
-| 12 | Empty restaurant, dead street | 12 | 33 | no |
+| 11 | Time pressure, feels like work | 46 | 63 | help switches exist since launch |
+| 12 | Empty restaurant, dead street | 11 | 33 | no |
 | 13 | No wide-screen support | 24 | 6 | no, refused |
-| 14 | Improved dish replaces the old one | 13 | 21 | no; tasks partly in 2023, reported again to 2026 |
+| 14 | Improved dish replaces the old one | 13 | 22 | no; tasks partly in 2023, reported again to 2026 |
 | 15 | Saving and dead ends | 26 | 25 | partly (June 2023) |
 | 16 | Thin business side | 9 | 20 | no |
-| 17 | Plain look, stiff people, thin story | 15 | 16 | small additions in June 2023 |
+| 17 | Plain look, stiff people, thin story | 15 | 17 | small additions in June 2023 |
 | 18 | Slow walking, scenes and waiting | 34 | 45 | no |
 | 19 | No practice or free mode | 10 | 28 | practice yes (February 2024), free mode no |
-| 20 | Price and add-ons | 38 | 19 | frequent sales |
+| 20 | Price and add-ons | 44 | 21 | frequent sales |
 | 21 | Motion sickness | 5 | 7 | no |
 | 22 | Repetitive | 47 | 46 | no |
 | 23 | Little freedom, tight limits | 38 | 55 | own recipes and evening learning since February 2024 |
-| 24 | Fussy and hard to keep in mind | 25 | 11 | help switches |
+| 24 | Fussy and hard to keep in mind | 32 | 21 | help switches |
 
 The numbers of the points are kept because other files refer to them; 22 to 24 are new in this count. By frequency the order is:
 
@@ -38,13 +38,13 @@ The numbers of the points are kept because other files refer to them; 22 to 24 a
 | 1 | Bugs (216) | Bugs (165) |
 | 2 | Controls and screens (119) | Controls and screens (94) |
 | 3 | Teaching (80) | Desserts, drinks, cuisines (82) |
-| 4 | Abandoned (47), repetitive (47) | Teaching (77) |
-| 6 | Time pressure (44) | Staff (75) |
-| 7 | Price (38), little freedom (38) | Time pressure (63) |
-| 9 | Staff (34), slow walking and scenes (34) | Little freedom (55) |
-| 11 | Food vanishes at opening (32) | Dull late game (53) |
+| 4 | Abandoned (48) | Teaching (77) |
+| 5 | Repetitive (47) | Staff (75) |
+| 6 | Time pressure (46) | Time pressure (63) |
+| 7 | Price (44) | Little freedom (55) |
+| 8 | Little freedom (38) | Dull late game (53) |
 
-So the two groups agree on faults, controls and teaching. After that they part: those who turned away speak of abandonment, sameness and price, those who stayed want more to cook, better staff and a late game.
+Next among the negative ones are staff (34), slow walking and scenes (34), food that vanishes at opening (32) and fussiness (32). So the two groups agree on faults, controls, teaching and time pressure. For the rest they part: those who turned away speak of abandonment, sameness and price, those who stayed want more to cook, better staff and a late game.
 
 **The studio's voice.** Until August 2024 the support team answered reviews: 389 of the 1,495 fetched ones carry an answer, 318 of them under reviews of 2023, the last one under a review of 22 August 2024. The answers have no date of their own, so the date of the review is given here. Nearly all thank the player and pass the point on; the few that explain, promise or refuse something are named below.
 
@@ -77,7 +77,7 @@ The rest name other faults or only say "buggy". Six more negative reviews could 
 ### 2. Controls and screens
 **What.** N 119, P 94: keys, mouse, camera or pad in 106 and 77 reviews, menus and icons in 24 and 23. Keyboard and mouse feel like a console port: E, F, Space, R and the arrow keys share the work, Tab leaves where players try Esc, stirring is a mouse circle, plating with the mouse drops food from a set height. Menus and the pinned recipe are called clumsy on both devices (see `07-controls-and-interface.md`).
 
-**Studio.** The patch of 3 March 2023 changed the mouse sensitivity and mended a vanishing cursor; the one of 22 June 2023 made more screens clickable and let players switch off holding keys. Answers of spring 2023 grant that "the controls need some improvement" (N68, N94). 80 of the 106 and 61 of the 77 reviews about keys and mouse are later than August 2023.
+**Studio.** The patch of 3 March 2023 changed the mouse sensitivity and mended a vanishing cursor; the one of 22 June 2023 made more screens clickable and let players switch off holding keys. Answers of spring 2023 grant that "the controls need some improvement" (N68, N94). 80 of the 106 and 61 of the 77 reviews about keys and mouse are later than the patch of 7 August 2023.
 
 **Why.** Actions were laid out for a gamepad (our reading); many players and several magazines advise one (07, section 1).
 
@@ -122,7 +122,7 @@ The rest name other faults or only say "buggy". Six more negative reviews could 
 ### 5. No desserts, drinks or other cuisines
 **What.** N 9, P 82, third among the complaints of the positive reviews and their most frequent wish. There is no dessert course, the bar in the dining room does nothing, and the base game is almost all French and Italian. 54 of the positive reviews ask for desserts, baking or drinks, 44 for other cuisines (about half of them Chinese, then Japanese, Indian and Mexican). Another 17 only wish for more dishes or content.
 
-**Studio.** Wishes for desserts, drinks and cuisines were "taken into consideration" from 2023 to 2024 (P129, P152, P189, P390). One cuisine came, the Japanese add-on of March 2024.
+**Studio.** Wishes for desserts, drinks and cuisines were noted or taken "into consideration" from 2023 to 2024 (P129, P152, P189, P390). One cuisine came, the Japanese add-on of March 2024.
 
 **Quotes.**
 - "In a game about food, WHERE IS DESSERT?!" (P423, 43 h, 43 helpful)
@@ -164,7 +164,7 @@ The rest name other faults or only say "buggy". Six more negative reviews could 
 **For a new game.** A calm two-cook mode (one preps, one cooks) is a gap between this game and Overcooked-style chaos.
 
 ### 8. Abandoned with its faults
-**What.** N 47, P 32. The last patch on Steam is from 19 April 2024, the last add-on from 28 March 2024; after that the news page has only a sale (March 2026). Players say that the game is given up, that known faults stay in, or that nobody answers. It is the second heaviest complaint of long players: 21 of the 60 negative reviews written after 40 hours. Eight more negative reviews call the makers slow or silent already in the first months of 2023.
+**What.** N 48, P 32. The last patch on Steam is from 19 April 2024, the last add-on from 28 March 2024; after that the news page has only a sale (March 2026). Players say that the game is given up, that known faults stay in, or that nobody answers. It is the second heaviest complaint of long players: 22 of the 60 negative reviews written after 40 hours. Eight more negative reviews call the makers slow or silent already in the first months of 2023.
 
 **Did the makers say so?** No news post says it. One player writes in an edit of September 2025 that the team had declared the game finished and would mend no more bugs (N165); another reports the same from two years of support mails and adds that the developer gave a gift card for the price (N392). The publisher Nacon filed for insolvency on 25 February 2026 and four of its studios, Cyanide reported among them, followed in March 2026 (news headlines only, pages not read). One review ties the end of support to that (P436, edit of August 2026), but the patches had stopped almost two years earlier.
 
@@ -180,7 +180,7 @@ The rest name other faults or only say "buggy". Six more negative reviews could 
 **For a new game.** Keep a planned patch window and fix lock-ups before selling add-ons. When support ends, say so openly.
 
 ### 9. Prepared food vanishes when the doors open
-**What.** N 32, P 25. At the start of service the kitchen is reset. What lies on counters, under heat lamps or in the chef's bag is gone; only food put in the fridge or kept in pots on the warmers stays. Several learned this only by losing it, some take it for a bug. Four and eleven reviews also want to keep prepared food for the next day.
+**What.** N 32, P 25. At the start of service the kitchen is reset. What lies on counters or under heat lamps is gone, and mostly what is in the chef's bag too (one player kept cold dishes there); food in the fridge, in pots on the warmers and on the helpers' table stays (01, section 7). Several learned this only by losing it, some take it for a bug. Four and eleven reviews also want to keep prepared food for the next day.
 
 **Studio.** 22 June 2023: warmers take more kinds of dishes (Steam news). In an answer to N206 (June 2024) the support team understands the wish and passes it on. The rule itself stayed; 26 of the 32 negative reviews are from 2024 to 2026.
 
@@ -204,7 +204,7 @@ The rest name other faults or only say "buggy". Six more negative reviews could 
 **For a new game.** A dishwasher (person or machine) is a fine early upgrade. Cleaning should be possible for the player but never forced for long.
 
 ### 11. Time pressure: it feels like work
-**What.** N 44, P 63. Guests lose patience; a party of four waits no longer than one guest; long dishes cannot be finished in time unless prepared ahead. The help switches can turn patience off, but the first lesson locks them until day 4 (player guide), and some players find that nothing is left of the game without the clock (N50, N374).
+**What.** N 46, P 63. Guests lose patience; a party of four waits no longer than one guest; long dishes cannot be finished in time unless prepared ahead. The help switches can turn patience off, but the first lesson locks them until day 4 (player guide), and some players find that nothing is left of the game without the clock (N50, N374).
 
 **Studio.** To N148 and P165 (September 2023): choose the more relaxed day.
 
@@ -218,7 +218,7 @@ The rest name other faults or only say "buggy". Six more negative reviews could 
 **For a new game.** Ask for the mood at the start. Make pressure an opt-in with its own reward. Scale patience with party size and dish length.
 
 ### 12. An empty restaurant and a dead street
-**What.** N 12, P 33; 20 of the 33 come from players with over 40 hours. A large dining room with one to three tables in use, groups of at most four, guests who cannot be spoken to, no payment scene, nothing moving outside.
+**What.** N 11, P 33; 20 of the 33 come from players with over 40 hours. A large dining room with one to three tables in use, groups of at most four, guests who cannot be spoken to, no payment scene, nothing moving outside.
 
 **Studio.** The support team understood that the lack of life outside "may be spoiling the immersion" (N120, July 2023) and noted a setting for more guests (P149, September 2023).
 
@@ -243,8 +243,8 @@ The rest name other faults or only say "buggy". Six more negative reviews could 
 **For a new game.** Support any screen shape from the first build.
 
 ### 14. The improved dish replaces the old one
-**What.** N 13, P 21. A dish can be improved up to three times, and the new version replaces the old for good. Players name three kinds of harm:
-- **A helper's story task blocks** and the helper stops levelling (N16, N57, N146, N184, N230, N234, N258, N392, P149, P511; P901 suspects it).
+**What.** N 13, P 22. A dish can be improved up to three times, and the new version replaces the old for good. Players name three kinds of harm:
+- **A helper's story task blocks** and the helper stops levelling (N16, N57, N146, N184, N230, N234, N258, N392, P109, P149, P511; P901 suspects it; for P109 it was solved later, July 2023).
 - **Daily tasks and daytime deliveries still ask for the old version** and cannot be done (N184, N229, N234, N264, P265, P279, P294, P432, P499, P724, P727, P932).
 - **The simple dish is missed** for the menu or for its looks (among others N204, N359, P206, P327, P681, P898), or an achievement seems out of reach (P193, P527).
 
@@ -287,7 +287,7 @@ The rest name other faults or only say "buggy". Six more negative reviews could 
 **For a new game.** Either give money real choices (staff, rent, suppliers, faster pans) or do not call it a restaurant business.
 
 ### 17. Plain look, stiff people, thin story
-**What.** N 15, P 16: a minority of reviews, but common in the press (below). Named are dated or plain graphics (N 11, P 5), ugly or stiff people (N 3, P 7) and a story that adds little (N 2, P 6). Far more reviews praise the look (08, points 8 and 15).
+**What.** N 15, P 17: a minority of reviews, but common in the press (below). Named are dated or plain graphics (N 11, P 5), ugly or stiff people (N 3, P 8) and a story that adds little (N 2, P 6). Far more reviews praise the look (08, points 8 and 15).
 
 **Studio.** To N1 (launch day): the cartoon style is meant, the game is not about cutting-edge graphics. June 2023 brought new gestures in talks, faces, beards and glasses.
 
@@ -327,7 +327,7 @@ The rest name other faults or only say "buggy". Six more negative reviews could 
 **For a new game.** A practice kitchen from day one.
 
 ### 20. Price and add-ons
-**What.** N 38, P 19: half of the negative ones (19) are from 2023, when bugs and full price met. They call the full price too high for what is there, or the add-ons dear and thin. In sales the game costs less than some of its add-ons (2026-12-25: game 2.99 USD, pizza and Japanese add-on 3.89 each; at full price the three paid add-ons cost 30.97, the game 29.99). On the other side 42 of the positive reviews call it worth its price, part of them only in a sale.
+**What.** N 44, P 21; 19 of the 44 are from 2023, when bugs and full price met. They call the full price too high for what is there, or the add-ons dear and thin. In sales the game costs less than some of its add-ons (2026-12-25: game 2.99 USD, pizza and Japanese add-on 3.89 each; at full price the three paid add-ons cost 30.97, the game 29.99). On the other side 42 of the positive reviews call it worth its price, part of them only in a sale.
 
 **Quotes.**
 - "$30 is an insane price for this" (P638, 25 h, who advises to wait for a sale)
@@ -347,20 +347,20 @@ The rest name other faults or only say "buggy". Six more negative reviews could 
 **For a new game.** Camera speed, field of view and centring options.
 
 ### 22. Repetitive (new point)
-**What.** N 47, P 46. Every day has the same course, every dish the same presses, and the daily tasks only change the name of the dish. Unlike point 4 it is felt early too: 17 of the 47 negative reviews were written before 2 hours, 15 more before 10. One positive review calls it the common fault of cooking games (P87).
+**What.** N 47, P 46. Every day has the same course, every dish the same presses, and the daily tasks only change the name of the dish. Unlike point 4 it is felt early too: 17 of the 47 negative reviews were written before 2 hours, 14 more before 10. One positive review calls it the common fault of cooking games (P87).
 
 **Quotes.**
 - "the game play just gets repetitive and boring quickly" (N65, 10 h)
 - "It's like they are confusing tedium for fun/challenge." (N362, 1 h)
 
-**Why.** Cooking is timed presses along a fixed list, so once a dish is known no decision is left in it (our reading). What changes is the next recipe, and from about level 16 no new kind of station comes (03, section 2).
+**Why.** Cooking is timed presses along a fixed list, so once a dish is known no decision is left in it (our reading). What changes is the next recipe, and after the oven at level 12 no new kind of station comes (03, section 2).
 
 **For a new game.** Vary the day, not only the dish: other guests, weather, goods that fail, a request that breaks the routine. Let mastery shorten what is known.
 
 ### 23. Little freedom, tight limits (new point)
-**What.** N 38, P 55. Recipes are fixed, a menu holds at most five dishes, the goods must fit the menu, tasks push the player to certain dishes, the house has one shape and a set number of pots, bags and fridge places. The kitchen can only be rebuilt in the morning, not after closing when a new dish shows what is missing (P11, P724, P726, N426). One player who is disgusted by handling meat found no option to play without it (N322).
+**What.** N 38, P 55. Recipes are fixed, a menu holds at most five dishes, the goods must fit the menu, tasks push the player to certain dishes, the rooms come in a few fixed layouts, with a set number of pots, bag places and fridge places. The kitchen can only be rebuilt in the morning, not after closing when a new dish shows what is missing (P11, P724, P726, N426). One player who is disgusted by handling meat found no option to play without it (N322).
 
-**Studio.** Own recipes, asked for since launch day (N9, N65, P173), came with the free Cooking Lab in February 2024, built from given parts. 21 of the 38 negative reviews are from 2023, but the complaint goes on (N389, N397, N443 in 2026).
+**Studio.** Own recipes, asked for since the first days (N9, N65, P173), came with the free Cooking Lab in February 2024, built from given parts. 21 of the 38 negative reviews are from 2023, but the complaint goes on (N389, N397, N443 in 2026).
 
 **Quotes.**
 - "you can't be creative with recipes at all" (N65, 10 h)
@@ -371,7 +371,7 @@ The rest name other faults or only say "buggy". Six more negative reviews could 
 **For a new game.** Let the player set the size of the menu, the opening hours and the kitchen at any time outside service. A house without meat must be possible from start to end.
 
 ### 24. Fussy and hard to keep in mind (new point)
-**What.** N 25, P 11. Too many small steps, precise times and long recipes that have to be looked up again after a break. 12 of the 25 negative reviews are from 2026. Some of these players wanted to run a restaurant rather than to cook (N44, N439, N467, P412).
+**What.** N 32, P 21. Too many small steps, precise times and long recipes that have to be looked up again after a break. It is felt early: 27 of the 32 negative and 12 of the 21 positive reviews were written before 10 hours. 13 of the 32 are from 2026, a year that holds 112 of all 476. Some of these players wanted to run a restaurant rather than to cook (N44, N439, N467, P412).
 
 **Quotes.**
 - "Too technical for me, I want to manage more and cook less." (N44, under 1 h)
@@ -386,14 +386,14 @@ The rest name other faults or only say "buggy". Six more negative reviews could 
 | Complaint | N | P |
 |---|---|---|
 | Expected free hands and physics like in Cooking Simulator, found fixed steps and key presses | 12 | 2 |
-| Unrealistic portions, times or rules | 12 | 7 |
+| Unrealistic portions, times or rules | 13 | 7 |
 | Feels unfinished | 11 | 4 |
 | Money too tight, dishes earn too little | 6 | 6 |
 | Translation errors (for example wasabi given as mustard greens in Chinese) or a missing language | 6 | 15 |
 | Too easy, no hard setting | 2 | 10 |
 | Music or sounds disliked | 4 | 8 |
 | Seasoning needs a different amount each time | 2 | 6 |
-| The Responsibility rule itself (penalties, moral) | 0 | 6 |
+| The Responsibility rule itself (penalties, moral) | 3 | 6 |
 | Object to the form-of-address question in the character creator (one more wrote only a word) | 6 | 0 |
 
 The studio's answer on the form of address (to N138, August 2023): it is there so that as many people as possible feel comfortable.
@@ -424,10 +424,10 @@ The 476 negative reviews by hours played when written, coded by reading; shares 
 
 | Hours (reviews) | 1st | 2nd | 3rd | 4th | Typical for this group |
 |---|---|---|---|---|---|
-| under 2 (150) | controls 38 % | bugs 26 % | teaching 25 % | wide screen 12 % | repetitive 11 % |
-| 2 to 10 (161) | bugs 46 % | controls 22 % | teaching 16 % | time pressure 13 % | prepared food vanishes 11 % |
+| under 2 (150) | controls 38 % | bugs 26 % | teaching 24 % | wide screen 12 % | repetitive 11 % |
+| 2 to 10 (161) | bugs 46 % | controls 22 % | teaching 16 % | time pressure 14 % | prepared food vanishes 11 %, fussy 11 % |
 | 10 to 40 (105) | bugs 58 % | controls 18 % | staff 17 % | teaching 13 % | abandoned 12 %, scenes and waiting 12 % |
-| over 40 (60) | bugs 70 % | abandoned 35 % | controls 13 % | improved dish 10 % | staff 8 %, saving 8 % |
+| over 40 (60) | bugs 70 % | abandoned 37 % | controls 13 % | improved dish 10 %, price 10 % | staff 8 %, saving 8 % |
 
 - The 67 refunded negative reviews name controls (45 %), bugs (22 %), teaching (21 %), time pressure (12 %) and sameness (12 %).
 - Early leavers blame hands and teaching; long players blame faults and the silence of the makers.

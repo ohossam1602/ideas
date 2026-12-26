@@ -128,7 +128,7 @@ Since February 2024 there are also settings that make some texts larger (Steam n
 - **Weak:**
   1. "After the tutorial, you are completely on your own" (Finger Guns). Many rules appear nowhere: that the heat lamps are emptied at the opening, that the bell calls the waiter back, that assistants can wash dishes. One player found this last one only when the third helper came.
   2. Lessons are texts that vanish. Who clicks too fast must know that the Codex exists.
-  3. The plating lesson can trap the player, in reviews from March 2023 to January 2025; 14 negative reviews and 1 positive one tell of it, one of these of the photo view of the plating screen, in August 2026 (N426). The studio's way out (answer to N53, March 2023): put down the smallest amount of every ingredient, confirm, then choose "use this plating" (translated).
+  3. The plating lesson can trap the player: 14 negative reviews and 1 positive one tell of it (dates in 09, point 1). The studio's way out (answer to N53, March 2023): put down the smallest amount of every ingredient, confirm, then choose "use this plating" (translated).
   4. Some words don't say what to do: "Instructions are very very vague" (player), and "the game doesn’t explain the packaging concept of the game at all" (player, 16 helpful votes).
 
 ## 7. Help and access
