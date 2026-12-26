@@ -12,7 +12,7 @@ Read this first, then `game-ideas/CONTINUE-PROMPT.md`. Where the two differ, **t
 
 Games from 065 on aren't written yet: their first step is writing, from what is collected in `_work`.
 
-`game-ideas/progress.md` shows which games are `done` (035 is), `claims/` which are taken.
+`game-ideas/progress.md` shows which games are `done` or `stuck`: nobody takes those, although they have no file in `claims/`. `claims/` shows which are being worked on now.
 
 ## Take a game (before any work)
 
@@ -33,7 +33,9 @@ Games from 065 on aren't written yet: their first step is writing, from what is 
 
 ## When your game is `done` or `stuck`
 
-Push everything and tell the owner in one line. Then read this page again and take the next free game, from the bottom up. Leave the `_work` folder and your file in `claims/` where they are.
+Push everything and tell the owner in one line. Then read this page again and take the next free game, from the bottom up. Leave the `_work` folder where it is, but **delete your file in `claims/`** in the same push that sets the state in `progress.md`: `claims/` shows only games that are being worked on.
+
+**A finished game is finished, even with open points.** Write them into its `_work/notes.md` and go on. Nobody takes up a `done` or `stuck` game again before all 105 are through; then the owner says when the open points are looked at.
 
 ## What is different from the old PC
 

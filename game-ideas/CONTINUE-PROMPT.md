@@ -134,7 +134,7 @@ If your memory was shortened in between, do the same: read this file and `progre
 
 Short and in plain words, one or two sentences: at the start, after the first game that is `done` (with its folder), after every ten more, and at the end. Say honestly what isn't finished. Don't ask questions you can settle yourself: write doubts under "Questions for the owner" in `progress.md` and go on.
 
-## 12. At the very end
+## 12. At the very end (only when all 105 games are through and the owner says so)
 
 1. Take every `stuck` game once more, one at a time: set it to `repairing`, then `start.py NNN` prepares a further repair, then a further check. Add to that checker's message: "Treat this round like round 3." If it still doesn't pass, it stays `stuck`.
 2. `games/INDEX.md`, `games/LESSONS.md` and `games/GAPS.md` exist, but cover only the first 64 games. Have one fresh teammate per file extend them to all 105, one after the other, and correct what the repairs have changed.
