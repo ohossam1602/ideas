@@ -27,13 +27,13 @@ It is one game without sequel, remake or add-on. Two free early versions existed
 
 ## The game in five sentences
 
-You are the nameless son of a food truck pioneer who has just died, and you bring his old truck back to life in the invented American harbour city of Westside Port. From a garage where you also live you buy ingredients, clean, repair and paint the truck, then drive it yourself through traffic to one of eight selling points. There you stand alone in a cramped kitchen, read orders from a wall screen and do every step by hand: open drawers, cut, toast, grill, fry, roll dough, bake, roll sushi, box, bag and hand over, while each order counts down. Money buys better devices, and "prestige" from good orders opens places, tools and decorations. A rival called Dennis burns your garage down on one of the first nights, and the story ends with beating him at a cooking competition; after that, or from the start if you choose, there is a free mode.
+You are the nameless son of a food truck pioneer who has just died, and you bring his old truck back to life in the invented American harbour city of Westside Port. From a garage where you also live you buy ingredients, clean, repair and paint the truck, then drive it yourself through traffic to one of eight selling points. There you stand alone in a cramped kitchen, read orders from a wall screen and do every step by hand: open drawers, cut, toast, grill, fry, roll dough, bake, roll sushi, box, bag and hand over, while each order counts down. Money buys better devices, and "prestige" from good orders opens places, tools and decorations. Dennis, a childhood friend turned rival, burns your garage down on one of the first nights, and the story ends with beating him at a cooking competition; after that, or from the start if you choose, there is a free mode.
 
 ## What makes it special
 
 - **The whole job, not only the kitchen.** Shopping, stock, driving, cooking, cleaning, fuel and decoration hang together in one day. 32 positive reviews like this change of tasks, while 37 negative and 47 positive ones complain about the driving ("80% of the time driving and only 20% of the time cooking", N106).
 - **Four food families with four different hand movements.** Burgers are grilled and stacked, fries are fried and dressed, pizza is rolled, spread and baked, sushi is cooked, rolled and cut. Destructoid (2022) praises this even in a 3/10 review.
-- **A cramped, physical kitchen in first person** where several things burn at once. 106 of the 928 positive reviews praise the cooking or serving itself; 588 more only say that the game is fun or good.
+- **A cramped, physical kitchen in first person** where several things burn at once. 106 of the 928 positive reviews praise the cooking or serving itself; 588 more call the game fun or good without naming the cooking, 190 of them with another reason.
 - **A told story in a job game**, with voices, phone calls, arson and revenge. It is rare in this genre and splits people: 61 positive and 4 negative reviews praise story, figures or voices, 20 negative and 12 positive ones dislike them.
 - **It belongs to a family.** The rival is the grown-up nuisance child from the studio's hit Gas Station Simulator, and gas station cleaning jobs were carried over from there.
 
@@ -51,7 +51,7 @@ You are the nameless son of a food truck pioneer who has just died, and you brin
 |---|---|
 | 2019-09-17 | Announced: a bored office worker buys an old truck from an advert (strefainwestorow.pl; isthereanydeal.com still shows this text) |
 | 2019-12 to 2020-11 | Devlogs promise car repairs, coffee, soda, beer and wine, 5 to 25 dishes, a route drawn on a map (Steam news). Most of it was cut |
-| 2021-03-15 | Driving the truck yourself is added, because it was "the top request" (Steam news) |
+| 2021-03-15 | Driving the truck yourself is added, because it was "the top request" (Steam news); the studio wrote later that city and driving were decided only halfway through the project (news of 2022-09-13) |
 | 2022-02-21 | First demo; it runs badly, "rough few days" (Steam news) |
 | 2022-09-14 | PC release |
 | 2022-09-16 and 09-21 | Two hotfixes: stutter, sound balance, 20 to 25% more time per order, slower spoiling |
@@ -59,7 +59,7 @@ You are the nameless son of a food truck pioneer who has just died, and you brin
 | 2022-12-15 | Update 2: menu creator, ready-cut ingredients, map zoom |
 | 2023-01-28 | Update 3: repairs, more tutorials |
 | 2023-08-11 | Last update: sushi made easier, its keys can be changed |
-| 2024 | Xbox, PlayStation and Switch versions by another company, all received worse than the PC version |
+| 2024 | Xbox, PlayStation and Switch versions by another company; on Xbox and PlayStation received worse than on PC, for Switch we know only three marks (7 and 5.5 of 10, and 5.4 from Nindie Spotlight on 2024-07-09, a week after that version came out; that it judged this version is our guess) |
 
 ## Sales, players, scores
 
@@ -86,7 +86,7 @@ You are the nameless son of a food truck pioneer who has just died, and you brin
 | GameSpew | 7/10 | PC, 2022-09-13 |
 | Phenixx Gaming | 7/10 | PC, 2025-04-18 |
 | 3rd Strike | 6.8/10 | PC, 2022-12-06 |
-| CD-Action | 50/100 | PC, 2022-09-22 (score from OpenCritic) |
+| CD-Action | 50/100 | PC, 2022-09-22 (score from Metacritic) |
 | The Guardian | 2/5 | PC, 2022-09-23 (only the teaser could be read) |
 | Prima Games / PC Invasion (same text) | 4/10 | PC, 2022 |
 | Destructoid | 3/10 | PC, 2022-09-14 |
@@ -94,15 +94,15 @@ You are the nameless son of a food truck pioneer who has just died, and you brin
 | Games Asylum | 6/10 | Xbox One, 2024-01-30 |
 | Naturalborngamers | 6/10 | Xbox Series X, 2024 |
 | iCrewPlay | 6.0/10 | Xbox, 2024-03-08 |
-| Rectify Gaming | 5/10 | console (OpenCritic) |
+| Rectify Gaming | 5/10 | PC, going by its date of 2022-09-21 (OpenCritic) |
 | Generación Xbox | 47/100 | Xbox Series X, 2024 |
 | Movies Games and Tech | 3/10 | Xbox Series X, 2024-01-22 |
 | Xbox Tavern | 2.5 (25 of 100 on Metacritic) | Xbox, 2024-03-30 |
 | WayTooManyGames | 3/10 | Xbox One, 2024-02-22 |
-| Gaming.net | 7/10 | Switch, 2026-04-02 |
+| Gaming.net | 7/10 | Switch, page updated 2026-04-02 |
 | MKAU Gaming | 5.5/10 | Switch, 2024-06-11 |
 
-**How to read this.** The press judged the launch version of September 2022 or the weaker console versions. Steam players were kinder from the start: 65% positive in the launch month (469 reviews), before the first big update and far above the press's 47; from November 2022 on it is 69%. Even so the share never settled above "mixed": 75% in November 2022 after Update 1, only 30% in April 2023 (7 of 23; of the 18 negative reviews of that month in our collection six blame the sushi, 09, part C), between 55% and 88% per month from May 2023 to August 2025, and since then too few reviews to say (review graph on the Steam store page, copies bought on Steam, read 2026-12-25).
+**How to read this.** Most of the press judged the launch version of September 2022 or a console version. In this table only 3rd Strike (December 2022, 6.8) and Phenixx (2025, 7) wrote later about the PC version, and both are among the kinder ones; OpenCritic's list has a third, Gaming Professors (Czech, 2023-09-03, 5 of 10). Steam players were kinder from the start: 65% positive in the launch month (469 reviews), before the first big update and far above the press's 47; from November 2022 on it is 69%. Even so the share never settled above "mixed": 75% in November 2022 after Update 1, only 30% in April 2023 (7 of 23; of the 18 negative reviews of that month in our collection six blame the sushi, 09, part C), between 55% and 88% per month from May 2023 to August 2025, and since then too few reviews to say (review graph on the Steam store page, copies bought on Steam, read 2026-12-25).
 
 ## What in it is not for ours
 

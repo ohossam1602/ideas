@@ -9,12 +9,12 @@ P8	l1f
 P9	l1f d23?	pizza toppings
 P10	l1f d2	
 P11	l1f	
-P12	l1 l4 l8 l9d l10 l16 l18 d10 d6 d7 d28 d3b d23 d12b? d8?	radio awesome; washing, lock and hacking out of place; pizza looks weird; wants number keys for tools
+P12	l1 l4 l8 l9d l10 l16 l18 d10 d6 d7 d28 d3b d23 d12b? d8? l7v	radio awesome; washing, lock and hacking out of place; pizza looks weird; wants number keys for tools
 P13	d16	
 P14	l1f d4c d8 l13w d2?	just wants to make burgers
 P15	l1f d2 l11 d3b	
 P16	l5 d2 d13 l11 l11r	loves everything of the studio
-P17	l1f l1 l14 l9 l4	
+P17	l1f l1 l14 l9 l4 l7v	
 P18	d33 d23 d17 d26 d25	Italian accent a joke
 P19	l1f l7v l3	
 P20	l1f d17 d16	
@@ -177,7 +177,7 @@ P176	d1
 P177	l1f	
 P178	l7 l11 l11b d6 d7 d9 d36 d12b?	jobs for the other bosses lift the mark
 P179	l12 d3s d2 d16 l4?	stuck behind an invisible wall after the fire
-P180	l1f d1 d15 d10	needed the sushi lesson five times
+P180	l1f d1 d15 d10 l18	needed the sushi lesson five times
 P181	l1f l13 d15 d10	freedom after the first missions
 P182	l1f d1	
 P183	-	
@@ -301,7 +301,7 @@ P300	l1f l11 l11r d7
 P301	d4c d4r w1	
 P302	l1f	
 P303	l1f? pot d10 w1	
-P304	l1f l1 l6 d25 d1 d10 d3b d7 d12b d2 d13 d4c?	pizza boxes, tiny chili slices
+P304	l1f l1 l6 d25 d1 d10 d3b d7 d12b d2 d13 d4c? d31	pizza boxes, tiny chili slices
 P305	-	
 P306	l1f l16 l9d d12b d1 d10	
 P307	l1f d13 d6	
@@ -713,7 +713,7 @@ P712	l1f
 P713	l1 l12 d2 d6 d5?	
 P714	l1f	
 P715	l1f	
-P716	l1f d5 d4c w1 pot	
+P716	l1f d5 d4c w1 pot w2	
 P717	l1f	
 P718	d4r d40 w5	
 P719	l1f	

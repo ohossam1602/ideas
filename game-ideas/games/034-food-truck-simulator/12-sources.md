@@ -23,7 +23,7 @@ All pages were opened on **2026-12-25** with the shared tool `gm` (one request a
 | Stock-exchange message 26/2022 | https://newconnect.pl/komunikat?geru_id=201352 | cost, earned back after 54 hours, 15,000 sold, refunds, countries |
 | Stock-exchange message 1/2023 | https://newconnect.pl/komunikat?geru_id=204393 | who made and paid for the console versions |
 | Stock-exchange messages, dates and list | https://www.gpw.pl/komunikat?geru_id=443137 , https://www.gpw.pl/komunikat?geru_id=442475 , https://www.gpw.pl/komunikat?geru_id=429254 , https://ir.drago-entertainment.com/ (pages 1 to 5, raporty, raporty-espi, raporty-okresowe) | Switch date; the quarterly reports themselves are PDF files we could not read |
-| Interview with the head of the studio, 2022-11-30 | https://strefainwestorow.pl/artykuly/wywiady/20221130/drago-entertainment-wywiad-joanna-tynor | view of sales and ratings |
+| Interview with the head of the studio, 2022-11-30 | https://strefainwestorow.pl/artykuly/wywiady/20221130/drago-entertainment-wywiad-joanna-tynor | view of sales and ratings, the missing prologue, what comes next |
 | Announcement, 2019-09-17 | https://strefainwestorow.pl/wiadomosci/20190917/drago-entertainment-zapowiada-food-truck-simulator | first idea of the game, plan of the studio |
 | Business news 2022 | https://comparic.pl/drago-uzyskalo-zwrot-kosztow-produkcji-gry-food-truck-simulator-na-pc/ , https://www.biznesradar.pl/a/112444,food-truck-simulator-sprzedal-sie-w-liczbie-15-tys-sztuk , https://app2top.com/news/food-truck-simulator-has-paid-off-in-less-than-three-days-since-its-release-202458.html | the same numbers a second time, dollar value |
 | Forum thread, June 2020 | https://steamcommunity.com/app/1160920/discussions/0/1874000952592142161 | answers of the developers on drinks, radio, rivals |
@@ -36,9 +36,9 @@ All pages were opened on **2026-12-25** with the shared tool `gm` (one request a
 | Destructoid, 3/10 | https://www.destructoid.com/reviews/review-food-truck-simulator-pc-simulation-game/ | money, shops, spoiling, tutorials |
 | GameSpew, 7/10 | https://www.gamespew.com/2022/09/food-truck-simulator-review/ | flow, cutting, rival |
 | Prima Games, 4/10 (same text: PC Invasion) | https://primagames.com/gaming/food-truck-simulator-review-undercooked , https://www.pcinvasion.com/food-truck-simulator-review-undercooked/ | menu, spoiling, length, the cooking |
-| CD-Action (Polish, 2022-09-22; 50/100 by OpenCritic, the page text shows no score) | https://cdaction.pl/recenzje/food-truck-simulator-recenzja-grillujemy-symulacje-grillowania | annoyed guests can walk off, stiff knife, awkward tools |
+| CD-Action (Polish, 2022-09-22; 50/100 by Metacritic, the page text shows no score) | https://cdaction.pl/recenzje/food-truck-simulator-recenzja-grillujemy-symulacje-grillowania | annoyed guests can walk off, stiff knife, awkward tools |
 | Impulse Gamer, 3.6/5 | https://www.impulsegamer.com/food-truck-simulator-pc-review/ | overlapping orders |
-| 3rd Strike, 6.8/10 | https://3rd-strike.com/food-truck-simulator-review/ | start, radio, shops |
+| 3rd Strike, 6.8/10 | https://3rd-strike.com/food-truck-simulator-review/ | start, radio, shops, controls, running people over |
 | The Gaming Review | https://www.thegamingreview.com/13652/2022/09/21/review-food-truck-simulator/ | lost saves |
 | Phenixx Gaming, 7/10 (2025) | https://web.phenixxgaming.com/2025/04/18/food-truck-simulator-pc-review | story, voices |
 | GamesRadar | https://www.gamesradar.com/have-you-tried-food-truck-simulator/ | first hour |
@@ -47,12 +47,12 @@ All pages were opened on **2026-12-25** with the shared tool `gm` (one request a
 | Games Asylum, 6/10 | https://www.gamesasylum.com/2024/01/30/food-truck-simulator-review/ | Xbox One, shift length |
 | WayTooManyGames, 3/10 | https://waytoomany.games/2024/02/22/review-food-truck-simulator-xbox-one/ | gamepad, sound, verdict on the whole loop |
 | Generación Xbox, 47/100 | https://generacionxbox.com/analisis-de-food-truck-simulator-para-xbox-series-otro-port-fallido/ | Series X picture, menus |
-| Naturalborngamers, 6/10 | https://naturalborngamers.it/food-truck-simulator-la-recensione | volume, camera |
-| iCrewPlay, 6.0/10 | https://icrewplay.com/?p=472107 | radio, map |
+| Naturalborngamers, 6/10 | https://naturalborngamers.it/food-truck-simulator-la-recensione | volume, camera, keeping stock, Dennis as an old friend |
+| iCrewPlay, 6.0/10 | https://icrewplay.com/?p=472107 | radio, map, orders whose time runs out |
 | Movies Games and Tech, 3/10 | https://moviesgamesandtech.com/2024/01/22/review-food-truck-simulator/ | score, faults and controls on Xbox Series X |
 | Xbox Tavern, 2.5 (25 of 100 on Metacritic) | https://www.xboxtavern.com/food-truck-simulator-review/ | score, small text, controls on Xbox |
-| MKAU Gaming, 5.5/10 | https://www.mkaugaming.com/all-review-list/food-truck-simulator-nintendo-switch-review/ | Switch |
-| Gaming.net, 7/10 | https://www.gaming.net/reviews/food-truck-simulator-review-switch | Switch |
+| MKAU Gaming, 5.5/10 | https://www.mkaugaming.com/all-review-list/food-truck-simulator-nintendo-switch-review/ | Switch, orders whose time runs out |
+| Gaming.net, 7/10 | https://www.gaming.net/reviews/food-truck-simulator-review-switch | Switch, business part, orders whose time runs out |
 | The Guardian, 2/5 (only a teaser) | https://pipedot.org/63ZVF | first two paragraphs |
 | Collections of scores | https://www.metacritic.com/game/food-truck-simulator/ , https://opencritic.com/game/13668/food-truck-simulator , https://opencritic.com/game/13668/food-truck-simulator/reviews , https://www.metacritic.com/game/food-truck-simulator/critic-reviews/?platform=pc , https://www.metacritic.com/game/food-truck-simulator/critic-reviews/?platform=xbox-one | averages, further scores, Xbox One Metascore |
 

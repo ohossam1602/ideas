@@ -119,7 +119,7 @@ N118	l11 l11b ref	fed up after the first burger
 N119	d6	camera while driving
 N120	d2 d4c d4r d6 d10 d15 d13 w1 w4 w10	trees block the lane
 N121	l1f d3b d13	board and knife gone after loading
-N122	d31 d6 d4r l11 l11b	
+N122	d31 d6 d4r l11 l11b l18	
 N123	d3b d3s d7	restarted five times; bread cutting glitch
 N124	d1 d15 d3s	goods spoiled when bought
 N125	d1 d1k d12a d3s d24	

@@ -1,17 +1,17 @@
 # Food Truck Simulator: what players liked
 
-**Basis.** All 1,353 collected Steam reviews (928 positive, 425 negative, 26 languages, 2022-09-14 to 2026-12-13) were read in full, and each was sorted to every point below. This was done anew on 2026-12-26, because the first figures were partly estimates. "Positive" always means of 928, "negative" of 425. The figures count clear cases only; one review can count for several points, every review counts once (also the only word-for-word double, N204 and P739), and general praise ("good game") counts for none. 146 reviews hold only a word or a sign. The review numbers behind every figure, and the doubtful ones, stand in `_work/counts.md`. P and N numbers are places in our collection; names of players are not kept. Votes in brackets are the "helpful" votes shown by Steam. Translated quotes are marked.
+**Basis.** All 1,353 collected Steam reviews (928 positive, 425 negative, 26 languages, 2022-09-14 to 2026-12-13) were read in full, and each was sorted to every point below. This was done anew on 2026-12-26, because the first figures were partly estimates. "Positive" always means of 928, "negative" of 425. The figures count clear cases only; one review can count for several points, every review counts once (also the only word-for-word double, N204 and P739, and those that copy parts of another one, above all P557 from P178, P188 from P76, P351 from P243), and general praise ("good game") counts for none. 146 reviews hold only a word or a sign. The review numbers behind every figure, and the doubtful ones, stand in `_work/counts.md`. P and N numbers are places in our collection; names of players are not kept. Votes in brackets are the "helpful" votes shown by Steam. Translated quotes are marked.
 
 Overall score on 2026-12-25: 929 positive, 425 negative of all languages, 69%. On PlayStation the same game has 2.39 of 5 stars from 375 ratings, so the likes below are mostly the likes of PC players with a mouse.
 
-The points keep their old numbers. By positive reviews the order is now: 1 (106), 3 (61), 16 (57), 5 (54), 4 (43), 12 (41), 11 (40), 6 and 17 (38 each), 18 (36), 8 (34), 7 (32), 19 (31), 2 (29), 9 (22), 14 (17), 10 and 13 (14 each), 15 (3).
+The points keep their old numbers. By positive reviews the order is now: 1 (106), 3 (61), 16 (57), 5 (54), 4 (43), 12 (41), 11 (40), 17 (39), 6 (38), 18 (36), 8 (34), 7 (32), 19 (31), 2 (29), 9 (22), 14 (17), 10 and 13 (14 each), 15 (3).
 
 ## Part A: players
 
 ### 1. The cooking loop itself
 
 - **What exactly:** read the order, start the meat, cut while it fries, take it off at the right colour, stack, box, bag, next one. Several dishes run at once.
-- **How often:** 106 positive reviews praise the cooking, the serving or the loop itself. 588 others only call the game good, fun or gripping without naming the cooking. 14 negative ones like the cooking too ("7/10 before sushi", N106).
+- **How often:** 106 positive reviews praise the cooking, the serving or the loop itself. 588 others call the game good, fun or gripping without naming the cooking; 190 of them give another reason from the points below, 245 say nothing else at all. 14 negative ones like the cooking too ("7/10 before sushi", N106).
 - **Reason behind it:** every action is small, clear and ends with something finished. The hands are always busy, the head has to hold two or three clocks. After an hour it turns into a rhythm.
 - **Quotes:** "The cooking here actually feels like an art form once you get the rhythm down" (P779, 11 votes). "Planed to play for about hour... five hours later after midnight I still can't stop" (P48).
 - **For a new game:** this is the heart. Get ten minutes of cooking perfect before anything else is built.
@@ -35,7 +35,7 @@ The points keep their old numbers. By positive reviews the order is now: 1 (106)
 ### 4. Real challenge for those who want it
 
 - **What exactly:** two dishes in one order, doneness, gas, oil, dirt, badges with short limits.
-- **How often:** 43 positive reviews like the pressure (against 23 negative and 11 positive ones that suffer from it; 09, point 11).
+- **How often:** 43 positive reviews like the challenge or the pressure (against 23 negative and 11 positive ones that suffer from it; 09, point 11).
 - **Reason:** you feel yourself getting better: the first shift is chaos, the tenth is a dance.
 - **Quotes:** "It's not hard, but not easy either because of resource management" (P49). "I love ... the complexity of figuring out how to manage the orders" (P654, 8 votes).
 - **For a new game:** skill must be visible: fewer steps, longer series, faster times shown after the shift.
@@ -59,7 +59,7 @@ The points keep their old numbers. By positive reviews the order is now: 1 (106)
 ### 7. Changes from work: small side jobs
 
 - **What exactly:** wash a gas station, deliver boxes, a shift in another truck, pick a lock.
-- **How often:** 32 positive reviews; 16 others praise variety in general or the many dishes.
+- **How often:** 32 positive reviews; 18 others praise variety in general or the many dishes.
 - **Reason:** another movement for the hands after an hour of burgers.
 - **Quotes:** "The jobs are an interesting way to break up the monotony" (P154). One Chinese review calls it three games for the price of one (P469, translated).
 - **For a new game:** side jobs should feed the main job (a new spice, a new place), or they feel like foreign bodies.
@@ -131,7 +131,7 @@ The points keep their old numbers. By positive reviews the order is now: 1 (106)
 ### 16. Looks, places and mood
 
 - **What exactly:** the picture in general, the city and its districts, light, the charm of the whole.
-- **How often:** 57 positive and 5 negative reviews. Against that, 46 reviews dislike the looks, 13 of them those of the food (09, point 24).
+- **How often:** 57 positive and 5 negative reviews. Against that, 46 reviews dislike the looks, 15 of them those of the food (09, point 24).
 - **Reason:** the city is seen through one window and from one seat, and in that frame it often looks good (our view).
 - **Quotes:** "I love the look and feel of the city" (P691, 13 votes). "Excellent graphics. Cool atmosphere." (P39).
 - **For a new game:** spend the effort on what stands in the frame of the window: a few places, warm light, good-looking food.
@@ -139,7 +139,7 @@ The points keep their old numbers. By positive reviews the order is now: 1 (106)
 ### 17. Runs well, few faults
 
 - **What exactly:** no stutter, no crash, no or hardly any fault met.
-- **How often:** 38 positive and 2 negative reviews, 25 of the 38 from the first seven weeks, when others complained most. 93 negative and 106 positive ones say the opposite about the speed (09, point 2).
+- **How often:** 39 positive and 3 negative reviews, 26 of the 39 from the first seven weeks, when others complained most. 93 negative and 106 positive ones say the opposite about the speed (09, point 2).
 - **Reason:** the trouble depended on the computer: one player praises the smooth run on a high-end machine (P607), another on an older one with low settings (P586).
 - **Quotes:** "People say it is poorly optimized.... maybe for a toaster. Runs smooth." (P352).
 - **For a new game:** nobody praises a game for running well if everybody's does. Here it was worth a sentence, because it was not certain.
@@ -172,9 +172,9 @@ The points keep their old numbers. By positive reviews the order is now: 1 (106)
 | Depth | Gaming.net | "surprising amount of depth" |
 | Warm story | Games Asylum (6/10) | calls it heartfelt |
 | Simple but good story, frantic kitchen | Naturalborngamers (6/10) | both in the list of pros |
-| Side jobs and radio | 3rd Strike (6.8/10) | radio stations "make your job a blast" |
+| Side jobs, radio, controls | 3rd Strike (6.8/10) | radio stations "make your job a blast"; "the controls are especially nice" (no other press review we could read says so; a few players do: P174, P451, P543) |
 
-The harshest critics are split on the kitchen. Destructoid (3/10) praises the hands-on cooking. Prima Games / PC Invasion (4/10) calls "the actual cooking" another awful thing about the game, above all the forced cutting and the spoiling left-overs. WayTooManyGames (3/10, Xbox One) finds that the gameplay cycle "just isn't fun. Or even functional." Driving gets one friendly word (Phenixx, because no rules apply), the business part one (GameSpew: growing the little firm stays fun), and the looks a "somewhat decent" (3rd Strike) and two mixed words: "The graphics are pretty detailed, even if everything looks quite bland" (Prima Games), and a 3D design that is well made in a picture that looks "dirty" (Generación Xbox, translated).
+The harshest critics are split on the kitchen. Destructoid (3/10) praises the hands-on cooking. Prima Games / PC Invasion (4/10) calls "the actual cooking" another awful thing about the game, above all the forced cutting and the spoiling left-overs. WayTooManyGames (3/10, Xbox One) finds that the gameplay cycle "just isn't fun. Or even functional." Driving gets a friendly word from two (Phenixx, because no rules apply; 3rd Strike has "Running people over" among the good points), the business part from three (GameSpew: growing the little firm stays fun; Gaming.net: one of the better business simulations; Naturalborngamers: looking after fridge, freezer and shelves), and the looks a "somewhat decent" (3rd Strike) and two mixed words: "The graphics are pretty detailed, even if everything looks quite bland" (Prima Games), and a 3D design that is well made in a picture that looks "dirty" (Generación Xbox, translated).
 
 ## Part C: the likes in one table
 
@@ -182,15 +182,15 @@ Sorted by number; the point stands in the second column.
 
 | Positive reviews of 928 | Point | Like | Keep for ours? |
 |---|---|---|---|
-| 106 | 1 | cooking, serving, the loop (588 more only say "fun" or "good") | yes, the core |
+| 106 | 1 | cooking, serving, the loop (588 more say "fun" or "good" without naming it) | yes, the core |
 | 61 | 3 | story, figures | yes, shorter |
 | 57 | 16 | looks, mood | yes, on few places |
 | 54 | 5 | team repairs | yes, as a habit |
 | 43 | 4 | challenge | yes, separate mode |
 | 41 | 12 | true steps, detail | yes, then helpers |
 | 40 | 11 | shared world, known maker | later |
+| 39 | 17 | runs well | yes, from day one |
 | 38 | 6 | own truck | yes |
-| 38 | 17 | runs well | yes, from day one |
 | 36 | 18 | building up | yes, felt in the hand |
 | 34 | 8 | city, finds | smaller |
 | 32 | 7 | side jobs | yes, linked to food |

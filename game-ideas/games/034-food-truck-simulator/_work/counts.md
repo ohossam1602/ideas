@@ -69,7 +69,7 @@
 - positive, 47: P 12 56 57 77 87 136 151 153 164 167 174 178 197 242 259 283 307 318 322 336 339 401 402 404 407 423 439 477 531 544 553 557 566 567 587 601 616 636 665 669 670 711 713 744 751 782 793
 - doubtful, not counted: N 183 185 362, P 105 155 251 466 549
 
-**7 Cutting, sushi not counted** (first count: 34 negative)
+**7 Cutting, sushi not counted** (first count: 34 negative) Of these: the result ignores the cut, 30: N 33 38 39 41 61 90 108 112 129 164 173 225 335, P 76 116 158 164 178 188 200 209 243 304 329 337 339 351 361 545 557; the cutting itself fails, 28: N 10 32 63 86 93 101 108 110 112 123 138 143 151 168 174 332, P 110 154 255 263 283 289 299 331 339 348 362 545; only tedious, hard or bad, 19: N 6 12 19 42 51 60 78 87 160 300 331 339, P 12 56 105 123 300 336 453.
 - negative, 39: N 6 10 12 19 32 33 38 39 41 42 51 60 61 63 78 86 87 90 93 101 108 110 112 123 129 138 143 151 160 164 168 173 174 225 300 331 332 335 339
 - positive, 34: P 12 56 76 105 110 116 123 154 158 164 178 188 200 209 243 255 263 283 289 299 300 304 329 331 336 337 339 348 351 361 362 453 545 557
 - doubtful, not counted: P 567 691
@@ -84,12 +84,12 @@
 - positive, 21: P 76 116 159 160 178 188 228 243 268 279 329 348 351 396 397 515 557 573 587 625 691
 - doubtful, not counted: N 391
 
-**10 Storage, shopping, throwing away** (first count: 30 and about 20)
+**10 Storage, shopping, throwing away** (first count: 30 and about 20) Of these, things can't be sorted or moved, 39: N 32 52 56 58 67 87 91 111 120 131 132 154 164 167 178 179 184 246, P 12 24 75 113 133 146 153 168 170 174 180 211 239 241 276 303 306 311 312 360 569.
 - negative, 37: N 6 12 28 32 35 44 52 56 58 62 67 68 78 87 91 106 111 120 131 132 154 164 167 173 178 179 181 184 185 203 246 267 289 295 331 345 348
 - positive, 52: P 12 24 37 75 76 87 105 113 133 146 153 154 168 170 174 180 181 209 211 215 218 226 233 239 241 255 259 268 276 277 279 283 303 304 306 311 312 322 327 336 348 350 360 403 485 531 545 569 603 627 691 760
 - doubtful, not counted: N 182 359, P 461
 
-**11 Rush and stress** (first count: 21 negative)
+**11 Rush and stress** (first count: 21 negative) Of these, too little time for the orders, 21: N 12 17 25 28 37 41 67 68 90 94 139 160 267 278, P 96 148 154 232 339 448 615.
 - negative, 23: N 12 17 25 28 29 37 41 52 61 67 68 90 94 112 139 160 164 167 184 267 278 301 S17
 - positive, 11: P 96 148 154 170 232 276 339 448 453 615 785
 - doubtful, not counted: N 10 35 57 81 140 151 179 394 399, P 76 105 134 188 417 521 560 662 706 742
@@ -114,7 +114,7 @@
 - positive, 23: P 67 102 105 123 124 125 133 148 151 154 158 170 241 283 335 336 350 404 453 567 657 674 793
 - doubtful, not counted: N 94
 
-**15 Food rots too fast** (first count: 17 negative)
+**15 Food rots too fast** (first count: 17 negative) Of these, by the word too fast, 22: N 6 12 63 76 106 143 178 266 278, P 49 174 180 181 211 215 228 233 268 277 627 691 798.
 - negative, 18: N 6 12 33 63 76 78 87 106 120 124 143 178 210 260 266 278 295 348
 - positive, 15: P 49 105 174 180 181 211 215 228 233 255 268 277 627 691 798
 - doubtful, not counted: N 58 68 259
@@ -152,17 +152,17 @@
 - negative, 7: N 220 242 296 366 377 380 407
 - positive, 2: P 461 798
 
-**23 Unfinished, released too early (new)**
+**23 Unfinished, released too early (new)** Not in this figure: has or had potential, said in so many words by 50: N 12 41 58 65 78 91 97 114 131 138 160 183 219 264 284 324 345 359 372 377 382 390 395, P 35 48 56 87 110 123 131 142 146 158 159 164 226 251 298 303 341 348 405 492 665 685 691 716 740 751 779.
 - negative, 40: N 3 27 37 40 41 51 53 54 62 63 65 87 89 92 94 98 100 109 122 135 163 179 189 213 214 217 226 229 235 241 254 260 277 291 340 341 348 371 372 376
-- positive, 10: P 146 158 160 251 283 296 297 543 624 665
+- positive, 11: P 146 158 160 251 283 296 297 304 543 624 665
 - doubtful, not counted: N 7 68 287, P 342 551
 
-**24 Looks (new)** Dated, ugly, blurred, bad models.
+**24 Looks (new)** Dated, ugly, blurred, bad models. Of these, the food, 15: N 35 42 50 65 100 260 266 395, P 12 158 218 227 485 691 710.
 - negative, 21: N 3 4 23 28 33 35 36 42 50 65 100 148 157 242 260 266 310 318 336 395 404
 - positive, 25: P 1 4 12 18 45 58 65 90 96 105 110 119 158 218 227 361 372 382 485 616 691 710 733 766 798
 - doubtful, not counted: N 128, P 9 243 329 429 613
 
-**25 Story, figures, voices (new)**
+**25 Story, figures, voices (new)** Of these, the story itself is thin, worn, boring or badly made, 15: N 28 111 185 242 266 288 291 334 344 348, P 154 197 349 780 798.
 - negative, 20: N 6 10 28 61 111 129 147 185 242 256 266 288 291 293 304 334 335 344 348 386
 - positive, 12: P 18 77 105 154 197 304 349 402 666 691 780 798
 - doubtful, not counted: N 80 98 187, P 200 329 677
@@ -234,7 +234,7 @@
 
 **Drinks** (first count: 15)
 - negative, 4: N 100 221 278 362
-- positive, 12: P 159 243 298 320 333 351 392 403 466 544 575 627
+- positive, 13: P 159 243 298 320 333 351 392 403 466 544 575 627 716
 
 **Two or more players** (first count: 12)
 - negative, 1: N 164
@@ -311,7 +311,7 @@
 
 **7x Varied in general or many dishes, no side job named**
 - negative: none
-- positive, 16: P 19 41 49 53 85 195 314 354 434 573 682 694 703 751 778 785
+- positive, 18: P 12 17 19 41 49 53 85 195 314 354 434 573 682 694 703 751 778 785
 
 **8 Open city, finds** (first count: about 25)
 - negative: none
@@ -379,8 +379,8 @@
 - doubtful, not counted: P 274 375 413
 
 **17 Runs well, no faults met or faults repaired (new)**
-- negative, 2: N 25 302
-- positive, 38: P 12 32 47 52 71 88 94 97 121 122 127 128 140 151 168 174 187 239 322 325 329 333 352 353 370 403 456 468 473 524 533 558 565 586 607 705 720 760
+- negative, 3: N 25 122 302
+- positive, 39: P 12 32 47 52 71 88 94 97 121 122 127 128 140 151 168 174 180 187 239 322 325 329 333 352 353 370 403 456 468 473 524 533 558 565 586 607 705 720 760
 
 **18 Building up, upgrades, managing (new)**
 - negative, 2: N 28 372
@@ -391,4 +391,4 @@
 - positive, 31: P 35 36 50 75 86 136 156 158 187 213 322 327 365 369 439 451 456 469 492 500 506 519 554 561 586 587 622 682 694 705 760
 - doubtful, not counted: P 375 509 530 667 695
 
-**General praise without a named reason (good, fun, addictive, recommended)**: 668 of 928 positive reviews, 588 of them without naming the cooking; 44 of 425 negative ones also call it fun or a good idea. No list, see `l1f` in the code files.
+**General praise without a named reason (good, fun, addictive, recommended)**: 668 of 928 positive reviews, 588 of them without naming the cooking; 44 of 425 negative ones also call it fun or a good idea. No list, see `l1f` in the code files. Of the 588, 190 give a reason from another point of 08, 245 have no other code at all.

@@ -44,7 +44,7 @@ The clock also runs while you shop and drive. 7 negative and 12 positive reviews
 
 - Three places in the truck: **fridge, freezer, shelves**. Each has a number of slots; every upgrade level adds 5 (since Update 1).
 - Everything has a freshness bar from 100% down: Fresh, then worse words, then spoiled. Fridge and freezer slow it. **What low freshness does:** the game's own card says that goods with a low freshness indicator will affect the rating of your order (`098-free-roam-mode-card.jpg`, translated from Russian). One player saw nothing of it: food above 0% can still be served and "it wont change anything" (P561, August 2023). How strong the effect is was not found.
-- Freshness is switched off during the first story hours and starts with free play (P691, Prima Games). P691 calls the sudden change "a bit of a shock"; that food spoils too fast is a complaint in 18 negative and 15 positive reviews.
+- Freshness is switched off during the first story hours and starts with free play (P691, Prima Games). P691 calls the sudden change "a bit of a shock"; that food spoils too fast, or spoils at all, is a complaint in 18 negative and 15 positive reviews.
 - What spoils: meat, vegetables, buns, dough, boxed rice, also soy sauce, but not mayonnaise (Destructoid makes fun of it). **Cooked rice never spoils**, so clever players cook a dozen portions in the garage (guide 3384393528).
 - Spoiled things are thrown away **one by one**, each with a question "Are you sure?" (P259). At launch this was possible only during a shift or in the shop window at Clara's (P255, N106); since Update 1 also in the parked truck in the garage. The tray can be emptied into the fridge but not into the bin (P691).
 - Update 1 and Hotfix 2 made spoiling slower; pizza dough again in Update 2.
@@ -115,7 +115,7 @@ You put one thing on the board, move a blue or dashed line with the mouse and cl
 - Mr. Hurricane gives a better **knife and board** after his lesson. The board holds two things and the knife makes the sushi countdown slower (P227, guide 3384393528).
 - An achievement counts 25 products cut into the largest number of slices; 41% of owners have it (Valve's page, 2026-12-25).
 
-Cutting takes more time than cooking (Prima Games, Games Asylum). GameSpew finds the fun in just this slow handwork (you "painstakingly move the cutting line up and down"). 39 negative and 34 positive reviews complain about the cutting, 64 of the 73 before Update 1 raised the number of slices.
+Cutting takes more time than cooking (Prima Games, Games Asylum). GameSpew finds the fun in just this slow handwork (you "painstakingly move the cutting line up and down"). 39 negative and 34 positive reviews complain about the cutting, 64 of the 73 before Update 1 raised the number of slices. In 28 of them the cutting itself fails: the knife turns its direction round, sticks, is slow or cuts nothing (N93, N108, N168, P154, P299, P339, P348, P362; CD-Action and Prima Games say the same).
 
 ## 10. Hands, tray, drawers
 
@@ -129,7 +129,7 @@ The player holds one thing at a time, even one tomato slice; 24 negative and 21 
 ## 11. Payment, tips, prestige, mistakes
 
 - After each order a card shows price, tip, "Before Time!", prestige points and one word such as GOOD!. A perfect order gave +10 points in all pictures of the final version.
-- Being late or wrong cuts the tip and the points, not the price: a wrong burger still brought its base price of 12 $, with no tip and no points (`097-failed-order-under-a-badge-reward.jpg`), and burnt meat still brought 15 $ (GamesRadar 2022). For a late order nobody pulls you out of the van or shouts (GameSpew). **Whether a guest can give up and leave is open:** CD-Action (2022-09-22) writes that an annoyed guest can simply walk off (translated), while a player writes in the launch week that the guest doesn't run off and only the bonus shrinks with time (P137, translated from German). The store page only calls guests impatient, and no patch note settles it. One player says it plainly: "Even if you goof up on an order, still stick it in a bag ... you will still make money" (P215, 21 helpful votes).
+- Being late or wrong cuts the tip and the points, not the price: a wrong burger still brought its base price of 12 $, with no tip and no points (`097-failed-order-under-a-badge-reward.jpg`), and burnt meat still brought 15 $ (GamesRadar 2022). For a late order nobody pulls you out of the van or shouts (GameSpew). **Whether a guest can give up and leave is open:** CD-Action (2022-09-22) writes that an annoyed guest can simply walk off (translated), while a player writes in the launch week that the guest doesn't run off and only the bonus shrinks with time (P137, translated from German). Three console reviews don't agree either: iCrewPlay (Xbox, 2024, translated) writes that an order whose time has run out only brings a lower rating, Gaming.net (Switch) that a late one costs "a few extra bucks" and the chance of prestige, MKAU (Switch, 2024) that mistakes and long waits can bring "less or no money". The store page only calls guests impatient, and no patch note settles it. One player says it plainly: "Even if you goof up on an order, still stick it in a bag ... you will still make money" (P215, 21 helpful votes).
 - Taking a wrong layer out again is impossible: throw the whole dish away (P348, P796).
 
 Money still comes for poor work, so the clocks hurt less than they look. That may be why 32 reviews call the game relaxing (08, point 2) and Impulse Gamer "Stress Simulator".
@@ -170,7 +170,7 @@ The tasks differ from player to player, so they are drawn by chance from a list 
 - **Shifts for Luciano:** cook in his truck with given goods.
 - Also filling a vending machine (`039-first-person-driving.jpg`).
 
-32 positive reviews like the side jobs and the change of tasks, 16 more the variety in general; 10 negative and 8 positive ones dislike side jobs or other small games.
+32 positive reviews like the side jobs and the change of tasks, 18 more the variety in general or the many dishes; 10 negative and 8 positive ones dislike side jobs or other small games.
 
 ## 16. One-time scenes in the story
 
@@ -196,7 +196,7 @@ There is no choice of difficulty. On 2022-10-07 the studio promised settings "th
 
 The curve: easy burgers, a jump when two orders overlap, a rest while the story teaches pizza, a hard step at sushi (no other single part is blamed by so many negative reviews, 09, point 1), an easy long tail once all devices are bought.
 
-How far the owners come, by Valve's achievement shares (steamcommunity.com/achievements/1160920, read 2026-12-25; list in 02, section 10): 90% learned burgers, 64% lived through the fire, 56% learned pizza, 34% opened the Asian District, 30% learned sushi; about 6% finished the story (this last share from wemod.com). The big losses lie before the fire (90 to 64), between pizza and the Asian District (56 to 34) and after the sushi lesson (30 to 6). The lesson itself loses only about 5 of 100. The shares show where people stopped, not why.
+How far the owners come, by Valve's achievement shares (steamcommunity.com/achievements/1160920, read 2026-12-25; list in 02, section 10): 90% learned burgers, 64% lived through the fire, 56% learned pizza, 34% opened the Asian District, 30% learned sushi; about 6% finished the story (this last share from wemod.com). The big losses lie before the fire (90 to 64), between pizza and the Asian District (56 to 34) and after the sushi lesson (30 to 6). The lesson itself loses only about 5 of 100. The shares show where people stopped, not why, and only roughly: since 2022-10-25 one can start in the free mode, which has no story and so no fire (section 17; N346, P654). Whoever plays only there counts as a loss without having stopped.
 
 ## 19. The first 15 minutes, step by step
 

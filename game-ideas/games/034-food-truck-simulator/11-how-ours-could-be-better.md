@@ -23,7 +23,7 @@ All of this is our own proposal. Nothing is taken over from the game: no names, 
 
 | Drop | Why | Point |
 |---|---|---|
-| Any small game that uses another skill than cooking (numbers, lock picking, password) | the sushi numbers are the single part that most negative reviews blame (74 with the sushi as a whole); side jobs and other small games follow far behind (10) | 09-1, 09 part C |
+| Any small game that uses another skill than cooking (numbers, lock picking, password) | no other single part is blamed by so many negative reviews as the sushi numbers (74 of 425 with the sushi as a whole); side jobs and other small games follow far behind (10) | 09-1, 09 part C |
 | The large open city | costs speed, brings empty minutes | 09-2, 09-6 |
 | Forced lessons of hours | takes the player's game away | 09-8 |
 | Losing goods by age, one by one | punishment and office work | 09-10, 09-15 |
@@ -37,7 +37,7 @@ All of this is our own proposal. Nothing is taken over from the game: no names, 
 
 ### 1. One knife for everything
 
-Answers 09-1 and 09-7, keeps 08-12. You draw the cut yourself: one stroke across the food, one slice. What you cut is what you get, thick or thin. Three results that everybody can see: rough, even, fine. Even slices cook at the same time, fine ones look better, rough ones are quicker. Rolls, bread, cheese, fruit: always the same movement. There is no failure, only a different look and a slightly different tip.
+Answers 09-1 and 09-7, keeps 08-12. You draw the cut yourself: one stroke across the food, one slice. What you cut is what you get, thick or thin. Three results that everybody can see: rough, even, fine. Even slices cook at the same time, fine ones look better, rough ones are quicker. Rolls, bread, cheese, fruit: always the same movement. The blade follows mouse, stick or finger at once and never turns its direction round (28 of the 73 complaints about cutting are about a knife that doesn't obey). There is no failure, only a different look and a slightly different tip.
 
 ### 2. Prepare in peace, then open
 
@@ -72,7 +72,7 @@ Answers 09-9. Pick up by drawing over things: five slices stick to the hand. A t
 
 ### 7. The menu writes the shopping list
 
-Answers 09-10 and 09-26. Choose up to six dishes for tomorrow. The list appears by itself, minus what is still there, with the price and the likely number of guests. One tap buys it. Next to every product: *you have 12, enough for one day*. Lists can be saved (*Friday at the harbour*).
+Answers 09-10 and 09-26. Choose up to six dishes for tomorrow. The list appears by itself, minus what is still there, with the price and the likely number of guests. One tap buys it. Next to every product: *you have 12, enough for one day*. Lists can be saved (*Friday at the harbour*). In fridge, freezer and shelves every box can be moved by hand, and one button sorts them by dish or by age.
 
 ### 8. Fresh is a present, old is soup
 

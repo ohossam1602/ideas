@@ -33,7 +33,7 @@ Keys are read from pictures of the running game (`037-shop-sign-and-key-list.jpg
 | | 1 to 6 | cut |
 | Map | wheel or [ ] | zoom (since December 2022) |
 
-Since 2022-10-25 keys can be changed in groups; since 2023-08-11 also the sushi numbers. **Still fixed or troublesome:** Tab (N313, P625, P750), arrow keys for walking (N22, P498), French keyboards at launch (N26, N179), the number block (N91). Three reviews speak up for left-handed players (N251, N313, P498): "The controls make game hard to play more than 15 minutes if you are left handed" (N313, November 2023).
+Since 2022-10-25 keys can be changed in groups; since 2023-08-11 also the sushi numbers. **Still fixed or troublesome:** Tab (N313, P625, P750), arrow keys for walking (N22, P498), French keyboards (at launch some tasks hard or impossible, N26; the sushi numbers until at least May 2023, N179, P486, N255, N281), the number block (N91). Three reviews speak up for left-handed players (N251, N313, P498): "The controls make game hard to play more than 15 minutes if you are left handed" (N313, November 2023).
 
 ## 2. Gamepad and consoles
 
@@ -108,7 +108,7 @@ A ring notebook with four tabs: Recipes, Photos, Collectibles, Tutorials. Recipe
 
 ## 7. Saving
 
-- At launch only automatic saving, mostly by sleeping. After a crash up to an hour was lost; some saves were deleted (The Gaming Review 2022: four times).
+- At launch only automatic saving, mostly by sleeping. After a crash up to an hour was lost; some saves were deleted (The Gaming Review 2022 gave up after the fourth start).
 - Manual saving since 2022-10-25, but not at a selling point, not in story scenes, not in talks. The studio wrote that these limits would go "in the next update"; no patch note says that they did.
 - "The settings would randomly change during loading screens" (P655, 2024).
 

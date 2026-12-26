@@ -107,7 +107,7 @@ Halloween 2022 gave the same streets a new face only with added things: pumpkins
 | Switch | 720p, blurred edges, 2.3 GB; text just readable |
 | Steam Deck | in October 2022 the sushi numbers were hard to give (P334 speaks of a number pad); the sushi keys can be rebound since 2023-08-11; no later report found |
 
-93 negative and 106 positive reviews name bad speed, 134 of these 199 in September 2022; 38 positive and 2 negative ones say that it runs well or without faults. The main causes by the studio's words: the streaming of the city while driving (Hotfix 1), the number of people (can be switched off since Hotfix 2).
+93 negative and 106 positive reviews name bad speed, 134 of these 199 in September 2022; 39 positive and 3 negative ones say that it runs well or without faults. The main causes by the studio's words: the streaming of the city while driving (Hotfix 1), the number of people (can be switched off since Hotfix 2).
 
 ## 12. What looks dated
 
