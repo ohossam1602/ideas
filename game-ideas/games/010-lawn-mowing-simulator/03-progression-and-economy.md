@@ -52,9 +52,9 @@ So bonuses and fines are only a few per cent of the pay. A tester lost £8 on a 
 | First trimmer | about £250 |
 | Best mower | £38,490 (all prices: `02-content.md`) |
 | Second garage bay | £1,500 (Prima Games, 2021) and seven days of waiting (player review, May 2026) |
-| Next headquarters | More than £100,000; you pay the difference to the value of the old one (Prima Games) |
-| Last headquarters | £200,000 |
-| Staff | About £350 to £500 a week, more when trained |
+| Next headquarters | Only the difference between its price and the value of your present building (Prima Games, 2021). That sum: not found. Full prices named by players: 160,000 (Nov 2021) and "100k+" (July 2022). The first building is worth £150,000, and £154,530 once the second bay is built (089) |
+| Last headquarters | Worth £200,000 (050). So the whole way up from the first building should cost about £50,000 or less (our reckoning) |
+| Staff | £350 a week for the applicant in picture 051; a player names 500 (July 2022); more when trained |
 | Advertising | One player paid $500 for a run |
 | Training | Price not found |
 
@@ -83,7 +83,9 @@ On 16 Aug 2021 the studio changed the rates for new loans (Steam news); players 
 
 Players reach the "end" quite differently: 11 to 16 hours at launch, 18 hours (July 2022), 70 hours for a slow player. HowLongToBeat says 16½ hours for the main part.
 
-**Early grind.** A player's first month: £14,637 earned, about £13,000 spent, £1,262 left; the next building cost £160,000 (Nov 2021). The leap from a £9,000 mower to a six-figure building is the biggest hole in the curve.
+**Early grind.** A player's first month: £14,637 earned, about £13,000 spent, £1,262 left (Nov 2021).
+
+**A wall that is mostly a price tag (our reading).** The same player then saw a price of 160,000 for the next building, reckoned that saving for it would take ten years of the game, and voted the game down. Another, who earned at most 2,000 a week, called "needing 100k+ for a new HQ" discouraging (July 2022). A third gave up after working out how long the next headquarters would take (Jan 2025). But the old building counts as payment. If 160,000 is right, the cash needed is about £10,000, or about £5,500 once the second bay is built (our reckoning): the price of a middle-class mower, not a six-figure sum. The writer at Prima Games found this out late: "I didn't realize this until I was much further in the game" (2021). A German player with nearly 15 hours noted that the biggest building costs hardly more than the smallest and wished for larger steps (Aug 2021). So the fault lies in what the game tells, not in the sum: a goal that is near looks out of reach. **For ours:** show the amount that is really to be paid, and how many jobs that is.
 
 **Late emptiness.** Staff who cost £500 a week and bring £1,000 to £2,000 per job make money pointless soon after (player, July 2022).
 
@@ -125,6 +127,6 @@ About 49 negative reviews from 2022 to 2026 describe this. The studio said in Fe
 
 1. Pay well for the first five jobs and keep them short.
 2. Never let a missing machine close all jobs.
-3. Show what the next rank brings.
+3. Show what the next rank brings and what the next building really costs you.
 4. Let staff be seen and their machines matter.
 5. Give late money a purpose: places, people, community, not only a bigger garage.

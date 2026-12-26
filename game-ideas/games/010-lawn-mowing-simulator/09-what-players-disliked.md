@@ -2,7 +2,7 @@
 
 **Basis:** every negative review on Steam, 922 in all, of which 861 have usable text; read one by one (August 2021 to December 2026, all languages), plus criticism inside the 981 positive ones. Counts are ours and rounded. "Votes" = helpful votes on the review. Press is kept apart. Translations are ours.
 
-Half of those who voted down had played less than 1.7 hours; those who voted up had played 7.5 hours in the middle. 109 of the 922 gave the game back. **So the first two hours decide.**
+Half of those who voted down had played less than 1.7 hours; those who voted up had played 7.5 hours in the middle. 118 of the 922 are marked as refunded. **So the first two hours decide.**
 
 | No. | Point | Of 861 |
 |---|---|---|
@@ -57,7 +57,7 @@ Half of those who voted down had played less than 1.7 hours; those who voted up 
 
 ### 2. Keyboard and mouse
 
-**What exactly:** W is full speed, nothing between. Mouse speed only from 60 to 100%. Until August 2022 no key could be changed. Steering jumps from straight to full lock.
+**What exactly:** W is full speed, nothing between. In 2021 and 2022 the camera speed went only from 60 to 100%, too fast even at 60; in early 2026 two players found it too slow instead, one of them at "140 or 160". Until August 2022 no key could be changed. Steering jumps from straight to full lock.
 
 **The reason:** built and tested with a gamepad; the studio believed few would use a keyboard (Steam news, 2021-07-07). On Steam many do.
 

@@ -84,7 +84,9 @@ All pages were read on **2026-12-25** with the shared tool `gm`, unless another 
 | TV Tropes | https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/LawnMowingSimulator | World without a name |
 | PC Gamer | https://pcgamer.com/showing-the-grass-whos-boss-in-lawn-mowing-simulator ; https://pcgamer.com/lawn-mowing-simulator-steam-reviewers-have-strong-opinions-about-lawn-mowing ; https://pcgamer.com/cut-the-grass-of-ancient-kings-and-druids-with-this-lawn-mowing-simulator-dlc ; https://www.pcgamer.com/games/sim/lawn-mowing-simulator-2-takes-to-kickstarter-with-the-lushest-virtual-grass-ive-ever-seen | Mood of the demo, reviews, judgement on the grass |
 | Guardian via Yahoo | https://uk.finance.yahoo.com/news/impossible-play-more-30-minutes-090014376.html | Why such games calm; ancestors |
-| TheFPSReview | https://www.thefpsreview.com/?p=68360 | Free on Epic |
+| PC-WELT | https://www.pcwelt.de/?p=1206113 | Free on Epic from 28 July 2022; names no end date |
+| Gamer Journalist | https://gamerjournalist.com/lawn-mowing-simulator-tips-how-to-earn-money-and-more/ | An upgrade raises the value of the headquarters and brings the next one nearer |
+| TheFPSReview | https://www.thefpsreview.com/?p=68360 | Only news of the dinosaur add-on (2022-03-14), nothing used |
 | TheSixthAxis (PS Plus) | https://www.thesixthaxis.com/?p=442680 | PlayStation Plus date |
 | TheXboxHub (Game Pass) | https://www.thexboxhub.com/five-games-leave-game-pass-including-tragedy-lawn-mowing-simulator/ | Second source for the end on Game Pass |
 | Real gardening | https://www.rhs.org.uk/lawns/mowing (RHS) ; https://www.plantlife.org.uk/campaigns/nomowmay/ (Plantlife) ; https://en.wikipedia.org/wiki/Corn_crake | One-third rule, stripes, hedgehogs, flower meadows, mowing from the middle outwards; used for the ideas in file 11 |
@@ -114,6 +116,7 @@ The page itself refuses programs, so we saw only the lines a web search showed. 
 | Highest number of Steam players at the same time (2,108) | steamdb.info |
 | Xbox One version about March 2022 | shop lists, different dates |
 | SCAG V-Ride II with a 52-inch deck | search result |
+| Free on Epic until 4 August 2022 | neowin.net and an article of TheFPSReview of 28 July 2022 (not opened) |
 | Challenges are numbered; 8 + 8 + 8; four in Ancient Britain; stripe rating of 95% | trueachievements.com guide |
 
 ## 7. Pages that refused or were gone
@@ -144,7 +147,7 @@ All 922 negative reviews on Steam were fetched, 861 have usable text. Of the 2,1
 ## 10. Still open
 
 - Names of about 11 base lawns; list of all challenges with place, machine and limit.
-- Names and prices of the second and third headquarters; price of training.
+- Names and prices of the second and third headquarters, and what one really pays for them after the old one is counted; price of training.
 - Data of the Patterson RO-A (that it throws grass out at the side is a guess); name of the red battery trimmer; name of one more yellow STIGA.
 - English names of three Heritage Park achievements.
 - Composer, sound designer, full team.

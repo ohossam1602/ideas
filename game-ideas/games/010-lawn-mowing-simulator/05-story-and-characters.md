@@ -22,12 +22,12 @@ The time is the present: the career begins on Monday 1 March 2021. The calendar 
 
 ## 2. The "story" the career tells without words
 
-1. A person with £3,000 rents one small unit in an industrial estate and buys the cheapest mower.
+1. A person with £3,000 has one small unit in an industrial estate and buys the cheapest mower.
 2. First cottage gardens. The first good bill.
 3. The first member of staff.
 4. The riding school and the park call.
 5. The first American machine; the first bad month.
-6. Moving into a bigger building; four people in the firm's colours.
+6. Moving into a bigger building; more and more people in the firm's colours, four staff at most.
 7. The castle.
 8. The Moderna Estate, a glass and grass headquarters with its own garden (`018-last-hq-moderna-estate.jpg`).
 
@@ -45,7 +45,7 @@ Cards, not people (`051-employee-card.jpg`). Each has a portrait in the same cap
 
 > "Hates mainstream media. Believes they invented the internet."
 
-These lines are the funniest writing in the game, but they change nothing: Theo works like everybody else. You see your four people only on the headquarters screen, standing in one row in the same pose (`050-hq-with-four-employees.jpg`). "The NPC helpers all look nearly identical" (player, Sept 2022). How many different cards exist: not found (one is readable in our pictures).
+These lines are the funniest writing in the game, but they change nothing: Theo works like everybody else. You see your people only on the headquarters screen, standing in one row in the same pose; the picture shows three of them and, in front, the player (`050-hq-player-and-three-staff.jpg`). "The NPC helpers all look nearly identical" (player, Sept 2022). How many different cards exist: not found (one is readable in our pictures).
 
 ### The clients
 Never seen, never named, never heard. A client is one or two lines on the job sheet. First job: take care of the flower beds and leave no clippings in them (`082-contract-sheet.jpg`). They never thank you, never complain in person, never come home. Several players miss exactly this: "Contracts magically appear and there is no interaction with other humans" (Sept 2022).
@@ -57,7 +57,7 @@ A few walkers on park paths in jumper and trousers, with stiff steps; they do no
 The only figures with a face and a voice: T-Rex, raptors, Triceratops, Ankylosaurus, Brachiosaurus, Parasaurolophus and others, eight in all. They are models of a theme park; some move head and tail and roar (Gamecell, 2022-04-22). Info boards with a cartoon head explain them. One player who disliked nearly everything called their noises "fantastic" (May 2025). (`032-dino-safari-t-rex.jpg`, `035-dino-safari-triceratops-litter.jpg`, `036-dino-safari-cretaceous-cafe.jpg`)
 
 ### The real main characters: the machines
-Each mower has a name, a colour, a sound and a way of moving. Players describe them almost like people: the slow, calm Knights, the zero-turns that "control insanely well" (a lawn-service owner, Jan 2025), the red Groundsmaster that treats tall grass "like nothing". Two brands are invented for this world: **Knight** (British, black, a crest with a crown) and **Patterson** (teal, American looking). An achievement called *Home game* rewards the use of a Knight in the Ancient Britain sites.
+Each mower has a name, a colour, a sound and a way of moving. Players describe them almost like people: the two Knights, for one player the only "good feeling" mowers (Sept 2022), the zero-turns that "control insanely well" (a lawn-service owner, Jan 2025), the red Groundsmaster that treats tall grass "like nothing". Two brands are invented for this world: **Knight** (British, black, a crest with a crown) and **Patterson** (teal, American looking). An achievement called *Home game* rewards the use of a Knight in the Ancient Britain sites.
 
 ## 4. Humour and tone
 
@@ -66,7 +66,7 @@ The tone is **serious in play, winking at the edges**. The screen talks like a w
 - names of achievements: *Mo mowers, mo problems*, *Lawn & Order*, *Where there's muck there's brass*, *Worked your grass off*;
 - staff cards;
 - objects: a gnome that lies face down in the grass, a golden one as art, the Cretaceous Cafe with its line "It's a mouthful";
-- the news of the studio: "Happy Lawn-ch Day!", "Stay trimmed" (Steam news, March 2022);
+- the news of the studio: "Happy Lawn-ch Day!" (Steam news, 2022-03-10), "Stay trimmed" (Steam news, 2022-05-26);
 - "Lawn on the 4th of July": use an American mower on that day of the calendar.
 
 The biggest joke is the game itself, and the players make it: about 145 of 981 positive reviews are written as a joke. Example: "Well, there's no hackers, no aimbot, no ESP, no wallhacks. Just me, and a lawnmower" (Dec 2021, 126 helpful votes). The game never laughs at the work, and that is right: it lets the player laugh and still feel proud.

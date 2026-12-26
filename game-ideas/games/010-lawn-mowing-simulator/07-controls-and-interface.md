@@ -22,11 +22,11 @@
 | Stripe roller down | not found | not found | R |
 | Drive mode (EGO only) | not found | not found | A |
 | Pick up, get on, empty the box | A | F | A |
-| Run | RB | not found | not found |
+| Run | RB | not found | R |
 | Trim | not found | Hold left mouse button | not found |
 | Menu: back / confirm / options | B / A / Start | Backspace / Enter / ESC | B / A / + |
 
-(Sources: Switch loading screen; prompts in pictures; player reviews. All in-game keys can be changed since 25 Aug 2022. Z for the blades: the game's prompt as a player quoted it (July 2022). A Hungarian player of June 2025 likewise uses one key for both, held to start the engine and pressed again to start cutting (the game shows Z, which is Y on his keyboard). Cut height: E and C is the prompt in a Prima Games picture; players name R and C (Aug 2025) and C and Q (June 2025).)
+(Sources: Switch loading screen; prompts in pictures; for Run on Switch a screenshot at App Trigger; player reviews. All in-game keys can be changed since 25 Aug 2022. Z for the blades: the game's prompt as a player quoted it (July 2022). A Hungarian player of June 2025 likewise uses one key for both, held to start the engine and pressed again to start cutting (the game shows Z, which is Y on his keyboard). Cut height: E and C is the prompt in a Prima Games picture; players name R and C (Aug 2025) and C and Q (June 2025).)
 
 **Steering wheels.** Five Logitech models at launch with force feedback (Steam news, 2021-08-05), all wheels since August 2022, wheel can be switched off so that it does not disturb. Those with a working wheel are very happy. But since September 2025 many report that G29, G920 and G923 no longer work: about 24 negative reviews in 15 months. We found no answer from the studio to them.
 
@@ -46,7 +46,7 @@ Even with a pad it hurts: holding a trigger half pressed for "30 min to 3 hours"
 
 One button steps through the views in a fixed order. We know three kinds: behind the mower, first person, and a fixed view from high above, which comes right after first person (Prima Games, 2021). The high one is best for edges, and one has to click through the others each time. A player of 16 Aug 2021 speaks of "2 separate wide camera modes" with different up-and-down ranges, so there may be a second wide view (not confirmed).
 
-Faults: mouse axes were inverted differently in each view (three separate switches since 16 Aug 2021); mouse speed can only be set from 60 to 100%, in steps of 10; the head turns only in a small angle on the mower; branches cover the view. In 2026 the studio said camera speed is "likely not something we will be able to revisit now" (Steam answer, 2026-01-23). About 35 negative reviews describe motion sickness, mostly on foot or in first person.
+Faults: mouse axes were inverted differently in each view (three separate switches since 16 Aug 2021); in 2021 and 2022 camera speed could only be set from 60 to 100%, in steps of 10, and six reviewers name this limit as a fault (Aug 2021 to Sept 2022); the head turns only in a small angle on the mower; branches cover the view. By 2026 the complaint had turned round: one player had the camera at the maximum and still needed four or more swipes of the mouse to look behind (Jan 2026), another found the default of 100% far too slow and went up to "140 or 160" (Feb 2026). So the scale now goes beyond 100%; the patch notes we have do not say since when. The studio answered the first of the two that this is "likely not something we will be able to revisit now" (Steam answer, 2026-01-23). About 35 negative reviews describe motion sickness, mostly on foot or in first person.
 
 ## 4. On-screen elements while mowing
 

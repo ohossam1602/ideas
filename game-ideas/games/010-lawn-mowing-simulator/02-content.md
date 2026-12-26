@@ -98,7 +98,7 @@ Data: DigiStatement list, 2021-08-25; later machines from patch notes and screen
 
 One player counts 17 mowers, and a screenshot shows one more yellow STIGA behind the ZTA1; its name was not found.
 
-**How they feel:** the two Knights are the slowest and calmest; zero-turns are quick and praised by professionals, but twitchy; the jointed STIGA Park Pro turns well round beds; the Groundsmaster eats tall grass; the ZTA-XL throws clippings everywhere and has no box.
+**How they feel:** the first Knight (OFS1, 4.3 mph) is the slowest mower with a known speed; one player finds the two Knights the only ones easy to hold at a steady pace with a trigger (Sept 2022); zero-turns are quick and praised by professionals, but twitchy; the jointed STIGA Park Pro turns well round beds; the Groundsmaster eats tall grass; the ZTA-XL throws clippings everywhere and has no box.
 
 ## 6. Attachments and trimmers
 
@@ -123,8 +123,8 @@ Three trimmers came with the free update of 23 Nov 2021: the Knight, the red one
 
 | Building | Value | Note |
 |---|---|---|
-| 1 Redwall Building | £150,000 | Unit in an industrial estate (017); one bay; +1 bay costs £1,500 (Prima Games, 2021) and takes seven days (player review, May 2026); picture 089 shows such an upgrade running |
-| 2 and 3 | not found | Players name prices of 100,000 to 160,000 for "the next one"; the value of the old one is paid back |
+| 1 Redwall Building | £150,000 | Unit in an industrial estate (017); one bay; +1 bay costs £1,500 (Prima Games, 2021) and takes seven days (player review, May 2026); picture 089 shows such an upgrade running, after which the building is worth £154,530 |
+| 2 and 3 | not found | Two players name the full price of "the next one": 160,000 (Nov 2021) and "100k+" (July 2022). You pay only the difference to the value of your present building (Prima Games, 2021); that sum was not found. One of the two has six bays (player, Aug 2021) |
 | 4 Moderna Estate | £200,000 | Wave roof, glass front, garden (018); no limit of bays |
 
 ## 8. Hidden valuables
@@ -145,7 +145,7 @@ Three trimmers came with the free update of 23 Nov 2021: the Knight, the red one
 | Hilltop House | Car keys on the sports car; tablet behind the chairs |
 | Orchard Garden Cottage | Wallet on the car |
 | Ancient Britain | Royal Stones: a thing on one stone of the small circle (the guide does not say what). Druid's Tor: the sword Excalibur beside one of the stone structures. Aurochs Hill: an axe on a post by the gate. The Ancient Aurochs: a notebook on one of the tables; its achievement is called "The Wandering Wizard". **The sword of legend and the word "wizard" are not for ours**; the notebook is fine under a plain name, an old tool can stand for the sword |
-| Dino Safari | A claw on a post of the bridge over the lava (Raptor Enclosure); a shell on a rock by the pterodactyl cliff (Cretaceous Canyon); a walking stick or crutch leaning on the playground swing (Herbivore Valley; a test speaks of an amber walking stick); an egg in a crate near the car (T-Rex Paddock) |
+| Dino Safari | A claw on a post of the bridge over the lava (Raptor Enclosure); a shell on a rock by the pterodactyl cliff (Cretaceous Canyon); a walking stick or crutch leaning on the playground swing (Herbivore Valley; a test says it looks like the stick of John Hammond in *Jurassic Park*); an egg in a crate near the car (T-Rex Paddock) |
 | Roskell Quarry Park (Heritage Park) | A camera on the fence by the green hook; a phone on the fence by the stairs to the upper garden |
 | Mill View Park (Heritage Park) | A wallet on the fence of the pond with the gear statues; headphones in the gazebo |
 

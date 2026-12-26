@@ -20,7 +20,7 @@ Four ways to play:
 1. **Pick a job.** Three to five offers a day (PC Invasion says five; players report three or four). The sheet (082) shows place, short text, value, reputation points (RP), one to five stars, completion target, cut type, height range, grass height now, recommended deck width, ground check limit, recommended time and "Eco: yes/no". A job stays on the list until it is done.
 2. **Assign** a worker (you or staff), a mower with attachments and a trimmer. Some jobs demand a grass collector, a mulcher, a stripe roller or an electric machine.
 3. **Briefing.** A view of the garden with the rules of the job in a black bar (004).
-4. **Ground check.** On foot, with a clock of about 4 minutes in small gardens and up to 8 in big ones (App Trigger, 2024). Find five to eight things: sticks, stones, rakes, frisbees, balls, newspapers, gnomes, dog toys (053, 054). You earn a small sum plus a time bonus; example: £20.00 + £7.88 (083). You may skip it by simply getting on the mower and lose only this money, about £20 (Prima Games, 2021). One extra object, a "valuable" such as a wallet or car keys, is hidden on some maps and brings a reward: money, says a test (Geeks Under Grace), and the bill has a line "Valuables Recovered"; a player guide in Russian says it counts only for achievements.
+4. **Ground check.** On foot, with a clock of about 4 minutes in small gardens and up to 8 in big ones (App Trigger, 2024). Find a set number of things: sticks, stones, rakes, frisbees, balls, newspapers, gnomes, dog toys. The counters we saw ask for four (screenshot, App Trigger), five (053, 054) and, in a park with more than seven minutes on the clock, eight (048); whether any job asks for more was not found. Four bills pay £20, £20, £25 and £35 for the finds, which would fit £5 a thing (our reckoning, not confirmed). You earn a small sum plus a time bonus; example: £20.00 + £7.88 (083). You may skip it by simply getting on the mower and lose only this money, about £20 (Prima Games, 2021). One extra object, a "valuable" such as a wallet or car keys, is hidden on some maps and brings a reward: money, says a test (Geeks Under Grace), and the bill has a line "Valuables Recovered"; a player guide in Russian says it counts only for achievements.
 5. **Fetch the mower.** A pillar of light shows the trailer (055). Get on, hold a button to start the engine, raise the throttle, roll down the ramp (056).
 6. **Mow** at the right height until the target is reached: usually 99.0 to 99.9% of the area; a few jobs ask 95% (GamePitt, 2022-05-24).
 7. **Empty** the grass box at the green bags beside the trailer when the bin sign is full, or walk around and pick up clippings that a side-discharge mower threw on beds and paths.
@@ -47,7 +47,7 @@ Four ways to play:
 
 **ProView** is the helper: hold a button and all uncut grass lights up. It works while you stand still and, by one player's account (Aug 2024), also while you drive on cruise control. Several players criticise this limit.
 
-**Mower families** drive differently: tractors with front steering, out-front mowers with the deck before the wheels, one with a joint in the middle, zero-turns that spin on the spot, and one stand-on machine. Decks either collect, throw out at the side or back, or mulch (chop and drop). Mulchers fit nearly every job.
+**Mower families** drive differently: tractors with front steering, out-front mowers with the deck before the wheels, two with a joint in the middle (Knight OFS1, STIGA Park Pro), zero-turns that spin on the spot, and one stand-on machine. Decks either collect, throw out at the side or back, or mulch (chop and drop). Mulchers fit nearly every job.
 
 ## 4. Winning, losing, difficulty
 
@@ -126,4 +126,4 @@ So the first reward comes only after half an hour or more. Several players wrote
 
 ## 11. Multiplayer
 
-None, not even scoreboards. At least 30 positive reviews ask for co-op.
+None, not even scoreboards. About 30 positive reviews ask for co-op.

@@ -91,7 +91,7 @@ No night was seen in any picture or text. We found no sign that weather changes 
 
 Realistic adults in work clothes: cap, big yellow ear defenders, safety glasses, polo shirt with the firm's logo on chest and back, grey work trousers with knee pads, gloves (`089-hq-screen-upgrade-running.jpg`, `045-woman-on-scag-v-ride.jpg`). Glasses and ear defenders hide most of the face, which saves work and makes a strong trademark. Clothes are decent throughout.
 
-Weak: stiff faces, one body type, four staff who look like brothers and sisters (`050-hq-with-four-employees.jpg`). On the mower mostly arms and head move (guess from pictures and one player's note). The one feeling shown is a raised arm, seen at 99.5 % (`049-rider-cheering-99-5-percent.jpg`).
+Weak: stiff faces, one body type, the player and three staff who look like brothers and sisters (`050-hq-player-and-three-staff.jpg`). On the mower mostly arms and head move (guess from pictures and one player's note). The one feeling shown is a raised arm, seen at 99.5 % (`049-rider-cheering-99-5-percent.jpg`).
 
 One fountain figure with a trident is half naked, seen from behind (`005-westwell-castle-formal-garden.jpg`): **not for ours**; a heron, a globe or a water wheel does the same job.
 

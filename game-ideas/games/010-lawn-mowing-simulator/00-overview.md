@@ -30,12 +30,12 @@ Short sources stand in brackets; full addresses are in `12-sources.md`. All mone
 | Number | Source and date |
 |---|---|
 | "played by over 3 million players" on all platforms together | Skyhook in Games Press, 2026-09-01 (the studio's own number; subscription and giveaway players are included, guess) |
-| 100,000 to 200,000 owners on Steam | SteamSpy estimate, 2026-12-15 |
+| 100,000 to 200,000 owners on Steam | SteamSpy estimate, data of 2026-12-15, which the site itself marks "out of date" |
 | Average playing time on Steam 3 h 16 min, middle value 1 h 51 min | SteamSpy, 2026-12-15 |
 | Highest number at the same time on Steam: 2,108 on launch day | SteamDB, seen only in a search result |
 | Demo: more than 250,000 downloads in summer 2021 | Steam news, 2021-07-07 |
 
-Many people got it cheaply or free: Xbox Game Pass from 2 Dec 2021 to 31 May 2023 (Xbox Wire), Humble Choice in July 2022 (player reviews), free on Epic from 28 July to 4 Aug 2022 (TheFPSReview), PlayStation Plus catalogue from 28 Aug 2023 (TheSixthAxis), and five free weekends on Xbox between May 2022 and June 2024 (Xbox Wire).
+Many people got it cheaply or free: Xbox Game Pass from 2 Dec 2021 to 31 May 2023 (Xbox Wire), Humble Choice in July 2022 (player reviews), free on Epic from 28 July 2022 (PC-WELT, 2022-07-28) to 4 August (end date seen only in a web search result), PlayStation Plus catalogue from 28 Aug 2023 (TheSixthAxis), and five free weekends on Xbox between May 2022 and June 2024 (Xbox Wire).
 
 ## Scores
 
@@ -54,12 +54,12 @@ You start a one-person lawn care firm with £3,000 in an invented British town a
 
 ## What makes it special
 
-1. **One small everyday job, taken seriously.** "We wanted to do one thing as well as possible" (NME, 2021-06-30). It was the first big simulation of only this.
+1. **One small everyday job, taken seriously.** "We wanted to do one thing as well as possible" (NME, 2021-06-30).
 2. **Every blade counts.** Grass is made of single blades with real height, so half-cut, bent and missed grass are all real states.
 3. **Real machines.** The makers sent building data and let the team drive and record the mowers (TheXboxHub, 2021-08-15).
 4. **Postcard England.** Thatched cottages, a castle, an orchard; wanted from the start as "a chocolate-box image of the UK" (NME).
 5. **It calms people.** About 300 of the 981 positive reviews we read speak of rest, peace or therapy.
-6. **It also irritates people.** The same reviews show a game that watches, warns and fines the player all the time. This contrast is the most important lesson; see `09-what-players-disliked.md`.
+6. **It also irritates people.** The reviews, above all the negative ones, also show a game that watches, warns and fines the player all the time. This contrast is the most important lesson; see `09-what-players-disliked.md`.
 
 ## The loops
 
@@ -67,7 +67,7 @@ You start a one-person lawn care firm with £3,000 in an invented British town a
 
 **Ten minutes.** Choose a part of the garden, go round its edge, then fill the middle, empty the grass box at the green bags next to the trailer, get off, trim round a bench, and look for tufts you missed.
 
-**Whole game.** Each day about five jobs are on offer. Do one yourself, give the others to staff, read the bill, refuel and repair, wait for rank and money, buy the next mower or building, and open the riding school, the park and the castle. The end is reached with the fourth headquarters, all mowers, the top rank "King of the Hill" and all challenges.
+**Whole game.** Each day three to five jobs are on offer. Do one yourself, give the others to staff, read the bill, refuel and repair, wait for rank and money, buy the next mower or building, and open the riding school, the park and the castle. The end is reached with the fourth headquarters, all mowers, the top rank "King of the Hill" and all challenges.
 
 ## Versions and the sequel
 
