@@ -11,16 +11,18 @@ For people whose Claude has **no access to a GitHub account**. You download one 
 4. If Claude can't download from GitHub: open https://github.com/ohossam1602/ideas/archive/refs/heads/main.zip in your browser (several GB), unpack it, and give Claude the folder.
 5. Keep the task open until the owner says the file is good.
 
+**Several games, one after the other:** see "One game after another" at the end of this page.
+
 ## For Claude
 
-**The job:** take ONE game (its number is NNN here) to `done` or `stuck`, then pack the result. This page wins over every other file. Never push, never sign in to GitHub, and never ask the person to.
+**The job:** take ONE game at a time (its number is NNN here) to `done` or `stuck`, then pack the result. This page wins over every other file. Never push, never sign in to GitHub, and never ask the person to.
 
 ### 1. Download only what you need
 
 ```
 git clone --depth 1 --filter=blob:none --sparse https://github.com/ohossam1602/ideas.git ideas
 cd ideas
-git sparse-checkout set game-ideas/briefs game-ideas/checks game-ideas/tools
+git sparse-checkout set claims game-ideas/briefs game-ideas/checks game-ideas/tools
 git ls-tree --name-only HEAD game-ideas/games/        # find the full name of your game's folder
 git sparse-checkout add game-ideas/games/NNN-name-of-the-game
 git rev-parse HEAD > START-COMMIT.txt
@@ -74,4 +76,22 @@ Only text and pictures go in (`.md`, `.txt`, `.json`, `.jsonl`, `.tsv`, `.jpg`, 
 
 If you have to stop early, pack what is there in the same way with the state `unfinished`. Half a result with a clear `RESULT.md` can be used; a lost one can't.
 
-Don't start a second game. The owner gives the next number.
+Then stop. Don't start another game by yourself: wait for the next number, or for the word **next** if you work through the ZIP line (below).
+
+## One game after another (the ZIP line)
+
+For **one** Claude that works through several games without GitHub. Some games are kept for it: their file `claims/NNN.md` begins with "Kept for the ZIP line". Everybody else leaves those alone. Only one Claude may use this line; a second person asks the owner for a number of their own.
+
+**One "next" is one game.** Each time the person writes **next**:
+
+1. **Download afresh** into a new folder of its own, `ideas-1`, `ideas-2` and so on (step 1 above), and read this page again: it may have changed. Never work on in an older folder, and leave the older folders and ZIPs as they are.
+2. **Choose the game.** Go through this order and take the first one that fits: 063, 062, 060, 058, 057, 056, 054, 051, 049, 023, 036, 024, 032, 006, 004. If more games are kept for the ZIP line than stand here, they come after these, by number. It fits if all three are true:
+   - its file in `claims/` begins with "Kept for the ZIP line";
+   - `game-ideas/progress.md` doesn't show it as `done`;
+   - it isn't in your own list `DELIVERED.txt`, which lies beside the download folders, not in them. GitHub shows your finished games only after the owner has passed them on, so this list counts too. If you are in a new task and have no such list, ask the person once which numbers are already finished, and write it.
+3. Say in one line which game you are starting, then take it through all its steps to `done` or `stuck` without asking in between (sections 2 to 4 above).
+4. Give the person `NNN-result.zip`, write the number into `DELIVERED.txt`, and **stop**. Start nothing until the person writes **next** again.
+
+- **continue** means: go on with the game that is open. It never starts a new one.
+- If no game fits, say "the ZIP line is empty, the owner has to keep more games for it" and stop. Never take a game that isn't kept for this line.
+- Keep your own memory small: give each step to a fresh helper agent, and read only its short answer.
