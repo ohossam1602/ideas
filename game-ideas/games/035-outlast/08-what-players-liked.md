@@ -7,7 +7,7 @@ Half of these reviews were written before 7.4 hours of play. Steam as a whole: 1
 ### 1. It is truly frightening
 
 - **What:** tension that does not stop: fear of the next door, of leaving the locker, of the dark behind.
-- **How often:** about 340 reviews, 34 %. Number one in every period from 2013 to 2026.
+- **How often:** about 340 reviews, 34 %. The first reason in every part of the reading but the earliest (September 2013 to July 2014), where the mood of the house leads; since December 2019 joke reviews (point 15) are often more.
 - **Why it works:** the player is weak, sees little, hears much, and cannot know who is dangerous. Fear is prepared (sound, corpse, writing) before something happens.
 - **Quotes:** "It knows how to not only startle you, but to petrify you." - "every 3 seconds i want to quit so i absolutely recommend it".
 - **For a new game:** fear is a chain: sign, waiting, meeting, flight, rest. Build all five links and never leave out the rest.

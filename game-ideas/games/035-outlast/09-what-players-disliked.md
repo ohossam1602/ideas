@@ -93,7 +93,7 @@ Half of the negative reviews were written before 4.9 hours, a quarter before 2.5
 ### 11. Trial, error, again
 
 - **What:** running into dead ends, dying, learning the way by heart.
-- **How often:** about 44 reviews, 4 %.
+- **How often:** at least 55 reviews, 6 % (counted again in the third check).
 - **Reason:** chases do not show the way clearly enough at speed; the second try is a memory test.
 - **Quotes:** "if you don't do everything exactly perfect, you end up playing through it 30 times". - "Caught. Running away is more bother than fear. Just die and try again" (translated from Japanese, N32).
 - **For a new game:** in chases light must point to the way; after the second death the game should help quietly.
@@ -101,7 +101,7 @@ Half of the negative reviews were written before 4.9 hours, a quarter before 2.5
 ### 12. Too dark, lost, no hints
 
 - **What:** no map, one line of text, green picture with three metres of view, many doors that never open.
-- **How often:** about 44 reviews, 4 %, and about 12 positive ones.
+- **How often:** at least 65 reviews, 7 % (counted again in the third check), and about 12 positive ones.
 - **Reason:** guidance changes from place to place: blood trails here, only a vague goal there.
 - **Quotes:** "I set the brightness to max and i still cant see". - "Checking doorhandle simulator ... more locked doors than unlocked".
 - **Press:** "biggest frustration is its lack of a map" (Game Informer).
@@ -117,7 +117,7 @@ Half of the negative reviews were written before 4.9 hours, a quarter before 2.5
 ### 14. Batteries
 
 - **What:** too few for some, silly for others (a camera that eats a battery in three minutes), too many for the rest.
-- **How often:** at least 46 reviews, 5 % (counted again in the second check; more call collecting them a chore), so it weighs more than points 11 to 13.
+- **How often:** at least 46 reviews, 5 % (counted again in the second check; more call collecting them a chore), about as often as points 10 and 13; points 11, 12 and 15 come up more often.
 - **Reason:** the battery pays for the one sense the game allows, so a shortage hurts at once and a surplus makes the rule meaningless.
 - **Quotes:** "Being able to see should not be a privilage in a game". - "Ultimately a game about finding and using batteries".
 - **For a new game:** the light source should be weak, not dead: a crank, a slow glow, never full black without a way on.
@@ -125,7 +125,7 @@ Half of the negative reviews were written before 4.9 hours, a quarter before 2.5
 ### 15. Blood, bodies and nakedness only disgust
 
 - **What:** torn bodies in every room, naked men, sexual cruelty in the add-on.
-- **How often:** about 28 reviews, 3 %, and 3 positive ones that dislike the naked people.
+- **How often:** at least 70 reviews, 7 % (counted again in the third check), about as often as points 7 and 8, and 3 positive ones that dislike the naked people.
 - **Reason:** too much, too early: "right away so it has no impact whatsoever".
 - **Quotes:** "Gore is like some hot sauce for horror". - "carpet bombed by images ripped from the pages of Gray's Anatomy".
 - **Press:** "Maybe one out of every five toilets is inexplicably plugged up with severed appendages" (Polygon).

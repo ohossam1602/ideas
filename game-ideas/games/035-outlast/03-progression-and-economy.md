@@ -7,7 +7,7 @@ Outlast has no money, no points, no skills, no shop and no unlock tree. Everythi
 | Step | What the player gets or loses | Chapter |
 |---|---|---|
 | 1 | camcorder, 2 batteries, notebook, first document | car |
-| 2 | all moves, taught one by one in about ten minutes | yard, offices |
+| 2 | the basic moves (doors, camera, crouching, climbing, night vision), taught one by one in about ten minutes; squeezing follows at once | yard, offices |
 | 3 | first hiding place, first job (pumps and switch) | security room, cellar |
 | 4 | ledges, first real chase by the giant | Prison Block |
 | 5 | water and total darkness | Sewer |
