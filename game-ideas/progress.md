@@ -1,6 +1,6 @@
 # Progress
 
-**Now:** 41 waiting, 0 researching, 27 checking, 27 repairing, 10 done, 0 stuck (2026-12-26 18:29)
+**Now:** 41 waiting, 0 researching, 26 checking, 28 repairing, 10 done, 0 stuck (2026-12-26 18:41)
 
 **How this run works** (after an interruption read `../START-HERE.md` and `CONTINUE-PROMPT.md` first; `START-HERE.md` wins, then `CONTINUE-PROMPT.md`, this file, `instructions.md`):
 1. Up to four people at once, each on a game of their own (`../START-HERE.md`); each has one teammate at a time, a fresh one for each step; whoever wrote or repaired a manual never checks it. Work only on the game you claimed; when it is `done` or `stuck`: push, tell the owner, then claim the next free one.
@@ -23,7 +23,7 @@
 | 013 | Bakery Simulator | games/013-bakery-simulator | done | ae9fcf76d7164a0e6 | 2026-12-26 | Steam 1031120; finished 25.12. 10:18, 2,211 reviews read; check round 1; check 1: 14 gaps; NO repairer yet (kept back for the 50 % pause); check 1: 14 gaps; check 1: 14 gaps, all mended; next: check round 2; KEPT BACK, nobody works on it yet; check 2: 15 gaps, second repair running; second repair done 2026-12-26, last check running; check 3: 6 small gaps, all mended 2026-12-26 |
 | 014 | Firefighting Simulator – The Squad | games/014-firefighting-simulator-the-squad | repairing | a5d9a0fdae1e0af22 | 2026-12-25 | Steam 420560; finished 25.12. 10:51, 2,086 reviews read; check round 1; check 1: 8 gaps; KEPT BACK, nobody works on it yet |
 | 015 | Farming Simulator 25 | games/015-farming-simulator-25 | repairing | a195f2c334da7270b | 2026-12-25 | Steam 2300320; finished 25.12. 10:35, 2,096 reviews read; check round 1; check 1: 13 gaps; NO repairer yet (kept back for the 50 % pause); check 1: 13 gaps; KEPT BACK, nobody works on it yet |
-| 016 | Brewmaster: Beer Brewing Simulator | games/016-brewmaster-beer-brewing-simulator | checking | afef08dba993c9703 | 2026-12-25 | Steam 1569200; finished 25.12. 10:12, 1,185 reviews read; check round 1; check 1: 11 gaps; check 1: 11 gaps, all mended, 16 pictures added; next: check round 2; KEPT BACK, nobody works on it yet |
+| 016 | Brewmaster: Beer Brewing Simulator | games/016-brewmaster-beer-brewing-simulator | repairing | afef08dba993c9703 | 2026-12-26 | Steam 1569200; finished 25.12. 10:12, 1,185 reviews read; check round 1; check 1: 11 gaps; check 1: 11 gaps, all mended, 16 pictures added; next: check round 2; KEPT BACK, nobody works on it yet; check 2: 12 gaps, second repair running |
 | 017 | Hotel Renovator | games/017-hotel-renovator | repairing | ac04d3d3914697b1f | 2026-12-25 | Steam 1214470; finished 25.12. 10:50, 2,539 reviews read; check round 1; check 1: 11 gaps; KEPT BACK, nobody works on it yet |
 | 018 | Chef Life: A Restaurant Simulator | games/018-chef-life-a-restaurant-simulator | checking | a36af931fb40f2488 | 2026-12-25 | Steam 1122340; finished 25.12. 10:18, 1,476 reviews read; check round 1; check 1: 9 gaps; check 1: 9 gaps, all mended; next: check round 2; KEPT BACK, nobody works on it yet |
 | 019 | Aquarist | games/019-aquarist | checking | adb6e5249c1efdc06 | 2026-12-25 | Steam 1430760; finished 25.12. 10:01, 1,037 reviews read; check round 1; check 1: 12 gaps; check 1: 12 gaps, all mended, how-often figures tested; next: check round 2; KEPT BACK, nobody works on it yet |
