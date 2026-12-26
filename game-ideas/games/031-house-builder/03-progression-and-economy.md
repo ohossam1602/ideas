@@ -14,7 +14,7 @@ The game has two rewards. **Skills** are the real one: they come fast, make the 
 |---|---|---|
 | Start: two pins open, either order | Igloo and Mud Hut (developer's list of houses: "You have 2 houses on start"; GameGrin saw two sites in 2021; the French Xbox review names these two) | cutting, setting, fire; sense, collecting, mixing, firing |
 | Then | Trapper's House, the last house without a shop (one player came to it after the first two; review, Dec 2021) | felling, measuring, sawing |
-| Then | Japanese House and the houses after it. Known from the developer: the Eco House needs the Farmhouse and the Half-Timbered House (answer, May 2025); the Mars House needs seven: Igloo, Mud Hut, Bamboo, Scandinavian, Tree House, Farmhouse and Eco House (answer, May 2023). The other conditions: not found | the shop |
+| Then | Japanese House and the houses after it. Known from the developer: the Eco House needs the Alabama Farmhouse and the Half-Timbered House (answer, May 2025); the Mars House needs seven: Igloo, Mud Hut, Bamboo, Scandinavian, Tree House, Farmhouse and Eco House (answer, May 2023). The other conditions: not found | the shop |
 | After that | finished houses open new pins, and one pin can need several houses; the order gets freer, but is still mostly a line (reviews, 2025 and 2026) | concrete, machines, crane, special ideas |
 | Extra | the pool job opens after the Arabic House; add-on houses open at once or after one to three named base houses; for four add-ons it is not stated (see 02, section 4) | |
 
@@ -92,7 +92,7 @@ A complete price list was not found (looked in news, reviews, press, stores and 
 | Arabic House | 45 min | GamesHorizon |
 | Straw, Roman, Eco House | about 28 to 60 min | answer, October 2024 |
 | Raft House | 17 to 18 min | the same |
-| Base game | 10 h, everything 14.5 h (HowLongToBeat); "a good 20-30 hours of play" (developer, December 2024) | Deku Deals; answer |
+| Base game | 10 h, everything 14.5 h (HowLongToBeat); "a good 20-30 hours of play" (developer, December 2024), "around 30-35 hours of gameplay" (the same, September 2026) | Deku Deals; answer |
 
 **The curve has a break.** Houses 1 to 3 grow in depth. House 4 brings the shop and takes the craft away. From house 8 on every place has one new trick (trap, jetpack, lift, straw), but the basic work stays "order, carry, click". Players feel this as a fall: "The quality drops off SHARPLY after the first few houses."
 

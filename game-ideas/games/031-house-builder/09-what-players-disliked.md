@@ -8,9 +8,9 @@ About one in nine of the unhappy players had given the game back, 26% had played
 
 ### 1. Things fly away, sink, vanish, and the level is stuck
 
-- **What exactly:** loose bricks and planks push each other out of a pile, shoot over the map, fall through the ground or stick in a wall. A step does not count although it is done. What the shop sells can be bought again (reviews, 2022 to 2025), and since May 2024 the key F brings some things back; but a part that the level itself hands out cannot be had again, for example a container of the Container House that lands out of the crane's reach (reviews, July 2022, Feb and June 2025). Crashes and freezes.
+- **What exactly:** loose bricks and planks push each other out of a pile, shoot over the map, fall through the ground or stick in a wall. A step does not count although it is done. What the shop sells can be bought again, and that is most things (reviews, 2022 to 2025; answer, Feb 2025); since May 2024 the key F brings some things back. What only the level hands out cannot be ordered. It can lie ready again when you save, go to the main menu and load the level once more (reviews, July and Oct 2022, Dec 2024), but not always: sticks in the African level stayed away (Oct 2022), and in the Container House parts off the map or out of the crane's reach meant starting anew (Feb and June 2025). Crashes and freezes.
 - **How often:** about 274 of 486 (56%), pos. about 380 (22%). By far the first reason for a bad vote, in every year.
-- **The reason:** each piece is a loose object with its own physics, and the plan needs every single one. So a small fault can become a dead level, and where the shop does not sell the part, the only help is "restart".
+- **The reason:** each piece is a loose object with its own physics, and the plan needs every single one. So a small fault can become a dead level, and when neither the shop nor loading the level again brings the part back, the only help is "restart".
 - **Quotes:** "Oh boy do I love randomly flinging my materials all the way to the other side of the world!" - "the challenge comes from fighting this game to let you do so." - "This game takes a look at Sir Isaac Newton and punches him in the face."
 - **For a new game:** nothing the player needs may ever be lost. Pieces rest in stacks and wake up only when touched; whatever leaves the site comes back to a "lost and found" crate; every part can be had again for free; each step can be undone and repeated.
 
@@ -105,7 +105,7 @@ About one in nine of the unhappy players had given the game back, 26% had played
 ### 13. Noise and the shouting voice
 
 - **What exactly:** a mixer louder than everything (turned down in January 2026), a saw that goes on for ever, one tune on a loop, "Awesome!" after each step.
-- **How often:** about 15 (3%), pos. about 15.
+- **How often:** about 22 (5%), pos. about 15 to 20.
 - **The reason:** the same sounds come back with each of hundreds of actions, and some are far louder than the rest: one player quit over the mixer, a German one names the message after each step (translated).
 - **Quotes:** "what is with the 600% volume on the concrete mixer?" - "gets REALLY OLD really fast."
 - **For a new game:** see 06, section 7.
@@ -184,7 +184,7 @@ How often an update broke older things: two cases are proven by the studio's own
 
 1. **In the first hour:** sick from the camera, crash, ice cutting feels like a chore.
 2. **At house four** (3 to 6 hours): lorry instead of craft (reviews). PlayStation figures cannot place the loss exactly: 71% have the cabin's 20-log skill, 58% the skill for 200 Japanese shingles, earned while the roof is laid (platpursuit.com; 03, section 5).
-3. **When a level dies:** 40 minutes of work, one part gone, restart. Many write their review at exactly this moment.
+3. **When a level dies:** a long piece of work, one part gone for good, restart. Many write their review at exactly this moment.
 4. **After the last house:** no reason to stay.
 
 ## The press (kept apart)

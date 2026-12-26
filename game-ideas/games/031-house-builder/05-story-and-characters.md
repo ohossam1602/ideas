@@ -27,7 +27,7 @@ The real Earth, seen as a globe with city lights by night. Each pin is one close
 | Igloo | alone in the Arctic with a dog and a fire that must not go out | the only place where the situation is also a rule |
 | Mud Hut | a jungle clearing, old idols in the ground | mood only |
 | Tree House | life between bears and rabbits, you need traps and skins | side jobs |
-| Treehouse in the Jungle | stranded on a lonely island, build a shelter and a big sign for rescuers, repair a boat | **the best small story**: need, plan, hope |
+| Treehouse in the Jungle | stranded on a lonely island, build a shelter and a big sign for rescuers, repair a boat; you can also discover what happened to the people who flew the crashed plane (answer, Mar 2025) | **the best small story**: need, plan, hope |
 | Mars House | start in Mexico, first colony, build a base and grow plants | strong idea, good pictures |
 | Raft House | a lonely castaway wants to visit the people on the islands near by | told in the news text; nobody waits on the other side |
 | Underwater House | sunken ships, maybe Atlantis | a place to explore |

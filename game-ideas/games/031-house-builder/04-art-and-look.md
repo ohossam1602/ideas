@@ -123,7 +123,7 @@ Quiet, sunny, a little lonely. You are the only one who works, in postcard place
 | Good reports | runs smoothly on Ultra; laptop stays cool | several positive reviews |
 | Bad reports | drops to 15 frames in places with many objects (2022); jumps from 130 to 40 while shaping mud bricks (Jan 2024); below 30 on some maps with an RTX 3070 Ti (2025) | negative reviews |
 | Feeling | "feels very stuttery" although the counter says 200 frames | negative review, 2023 |
-| Settings | graphic settings that change nothing, motion blur that stays on (three players, Dec 2021 to Feb 2022) | reviews |
+| Settings | graphic settings that change nothing, motion blur that stays on (four players, Dec 2021 to June 2023) | reviews |
 
 The likely reason (guess): thousands of single bricks and loose objects with their own physics.
 

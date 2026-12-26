@@ -1,6 +1,6 @@
 # Progress
 
-**Now:** 41 waiting, 0 researching, 29 checking, 32 repairing, 3 done, 0 stuck (2026-12-26 13:30)
+**Now:** 41 waiting, 0 researching, 28 checking, 32 repairing, 4 done, 0 stuck (2026-12-26 13:32)
 
 **How this run works** (after an interruption read `../START-HERE.md` and `CONTINUE-PROMPT.md` first; `START-HERE.md` wins, then `CONTINUE-PROMPT.md`, this file, `instructions.md`):
 1. Up to four people at once, each on a game of their own (`../START-HERE.md`); each has one teammate at a time, a fresh one for each step; whoever wrote or repaired a manual never checks it. Work only on the game you claimed; when it is `done` or `stuck`: push, tell the owner, then claim the next free one.
@@ -39,7 +39,7 @@
 | 028 | Animal Shelter Simulator | games/028-animal-shelter-simulator | checking | ab3b4d2a32352e4dd | 2026-12-25 | Steam 1239320; check 1: 13 gaps; check 1: 13 gaps, 12 mended, 1 proven wrong by the repairer; next: check round 2; KEPT BACK, nobody works on it yet |
 | 029 | Zoo Simulator | games/029-zoo-simulator | checking | a836f7ce1a27f511a | 2026-12-25 | Steam 2129220; finished 25.12. 10:03, all 197 reviews read; check round 1; check 1: 9 gaps; check 1: 9 gaps, all mended; next: check round 2; KEPT BACK, nobody works on it yet |
 | 030 | ContractVille | games/030-contractville | repairing | a61f7df78ca89d7b6 | 2026-12-25 | Steam 2698780; finished 25.12. 10:44, 1,987 reviews read; check round 1; check 1: 7 gaps; KEPT BACK, nobody works on it yet |
-| 031 | House Builder | games/031-house-builder | checking | duet-031-r2 | 2026-12-26 | Steam 1244630; check 1: 19 gaps; check 1: 19 gaps, all mended; check round 2; check 2: 6 gaps (second repair); KEPT BACK, nobody works on it yet; began: second repair; check 2: 6 gaps, all mended; next: check round 3; check 3: 3 small gaps, all mended with the checker's own 35 rows; next: a last look at these changes (check 4) |
+| 031 | House Builder | games/031-house-builder | done | duet-031-r2 | 2026-12-26 | Steam 1244630; check 1: 19 gaps; check 1: 19 gaps, all mended; check round 2; check 2: 6 gaps (second repair); KEPT BACK, nobody works on it yet; began: second repair; check 2: 6 gaps, all mended; next: check round 3; check 3: 3 small gaps, all mended with the checker's own 35 rows; next: a last look at these changes (check 4); check 4: 1 gap (lost parts), mended with the checker's own 18 rows, tested by the lead; done |
 | 032 | Kebab Chefs! Restaurant Simulator | games/032-kebab-chefs-restaurant-simulator | repairing | a71c51f3b39b13676 | 2026-12-25 | Steam 1001270; finished 25.12. 10:29, 2,081 reviews read; check round 1; check 1: 14 gaps; KEPT BACK, nobody works on it yet |
 | 033 | Coffee Caravan | games/033-coffee-caravan | checking | ad42937ad97665f1a | 2026-12-25 | Steam 2649080; finished 25.12. 10:06, 1,395 reviews read; check round 1; check 1: 12 gaps; check 1: 12 gaps, all mended or answered; next: check round 2; KEPT BACK, nobody works on it yet |
 | 034 | Food Truck Simulator | games/034-food-truck-simulator | repairing | af3fd8d9fa9433fc0 | 2026-12-25 | Steam 1160920; check 1: 14 gaps; check 1: 14 gaps, all mended; check round 2; check 2: 11 gaps (second repair); the advisor wasn't asked, owner's pause; KEPT BACK, nobody works on it yet |

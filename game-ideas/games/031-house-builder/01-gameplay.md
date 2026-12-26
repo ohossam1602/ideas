@@ -54,7 +54,7 @@ The studio says it for the farmhouse and speaks of "the freedom to do stages on 
 | **Order** | open the shop (key O), pay points, the goods come by lorry, raft or donkey cart to the edge of the site | from the Japanese House on |
 | **Mix** | shovel sand and carry cement into the mixer, switch it on, fill the wheelbarrow, pour | European House, Canadian House and later |
 
-Trees grow again quickly, logs at the campfire appear again and again. So material cannot run out.
+Trees grow again quickly, logs at the campfire appear again and again. So wood cannot run out there. What only lies about can: sticks ran short in the African level (review, Oct 2022), and four patches had to mend levels where stones, metal sheets or cardboard boxes did not suffice (news 2023-01-12, 2023-03-16, 2024-05-22, 2026-08-20).
 
 ### 2.4 Carrying
 
@@ -199,7 +199,7 @@ Nobody reacts to your building. That is the biggest empty space in the design.
 
 - **The change at house four.** Until then you turn the place around you into a house. From then on you order, wait, carry and click. Press and players call this the point where the fun drops.
 - **Guessing amounts.** The counter shows only the pieces of the present step. The shop sells single pieces or packs. So people order 15 tiles, then 60, then 31.
-- **A blocked level.** If one needed part is gone and the shop does not sell it, only a restart helps.
+- **A blocked level.** If one needed part is gone and the shop does not sell it, the level stands still. First help: save, go to the main menu and load the level again. At least 15 reviews (Nov 2021 to Dec 2024) cured faults this way, and what lay ready at the start can come back. If that fails, a restart of the house is left, and the work in it is lost. (In the first months laid pipes or goods were sometimes gone after loading; reviews, Nov 2021 and Jan 2022.)
 - **Little to decide.** In a career house the place of each part is fixed and, in most houses, the order too (exceptions in 2.2), so there is nothing to plan or design there; only the sandbox and, by the studio's texts, some add-ons (2.14) leave choices. Decorating is for the eye.
 
 ## 8. Multiplayer

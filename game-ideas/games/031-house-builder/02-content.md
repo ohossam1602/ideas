@@ -278,7 +278,7 @@ Every skill needs one kind of work. When the counter is full a banner appears an
 | Season | What is hidden | How you collect | Reward |
 |---|---|---|---|
 | Halloween (2022, 2024, 2025) | 2022 only shop decorations (pumpkins, candles, coffins); ghosts 2024; skulls 2025 | find them on the maps | decorations |
-| Christmas (2021 to 2026) | snowmen and Santa 2022 and 2023; flying stars 2024; flying gifts 2025; baubles 2026 | find, catch, or break (2026: break baubles; with what, the news does not say) | money and decorations, "REWARD" button in the main menu |
+| Christmas (2021 to 2026) | 2021 only decorations in the shop; snowmen and Santa 2022 and 2023; flying stars 2024; flying gifts 2025; baubles 2026 | find, catch, or break (2026: break baubles; with what, the news does not say) | money and decorations, "REWARD" button in the main menu |
 | Valentine's Day 2026 | chocolates in balloons | pop them with the nail gun | money and items |
 | Easter 2026 | chocolate rabbits in eggs, ten eggs with a prize | crack them with a hammer | money and decorations |
 | Pyramid Mystery, 15 Sep 2025 | small pyramids | find them | Egyptian shop items and money, once all are found (they lie on maps of the main game) |
@@ -300,7 +300,7 @@ New decorations Jan 2025, pictures May 2025, fences for every level Mar 2026, sh
 | Fox, boar | forest levels | scenery; do not attack |
 | Bears | Tree House | known from the trap you set and the skin you cut; one player feared to meet one at the Trapper's House, but no source tells of an attack (01, 2.10) |
 | Sheep, lambs, cow | Medieval add-on, Cowboy House | scenery |
-| Birds | many levels | fly over; one Polish player minds their noise so much that he turned the sound off |
+| Birds | many levels | fly over; one Polish player found the birds and the running mixer so tiring that the sound was off at times |
 | Hyenas, lions | African House | only the reason for the fence |
 | Delivery people | all levels with a shop | sit in the lorry, on the raft or on the donkey cart |
 | Passers-by, traffic | Canadian House | walk and drive by, get stuck in your frame |

@@ -45,7 +45,7 @@ Instruments, number of pieces and composer: not found (looked in store, news, pr
 
 - **Opening speech** in English about the three things a man must do in life.
 - **The praising voice:** a man shouts "Awesome!", "Amazing!", "Congratulations!", "You did it!" after every single step. Players name his accent and loudness; "Casino Man" is one of the nicknames.
-- About 15 of the negative reviews and several positive ones complain about sound, about half of them about this voice: "gets REALLY OLD really fast."
+- About 22 of the 486 negative reviews and 15 to 20 positive ones complain about sound, 7 of the 22 about this voice: "gets REALLY OLD really fast."
 - The story of a switch: complaints from early 2022 at the latest; option in July 2023; again named as new in April 2024; it still turned itself on until a patch in March 2025. So a simple wish took about three years.
 - No talk with people. One player reports an "OK" from the raft man in Japan.
 - Films in the help panel: whether they have a voice was not found.
