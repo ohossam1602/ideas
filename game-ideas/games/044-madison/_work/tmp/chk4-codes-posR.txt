@@ -1,0 +1,342 @@
+R001 -
+R002 F A S 5s 2?
+R003 F S P again
+R004 -
+R005 F
+R006 again W
+R007 F P S
+R008 15b F 15a?
+R009 F
+R010 P A so ok W 15a?
+R011 F
+R012 so 5e 1? L?
+R013 F P S V+ 10 bk- 2?
+R014 A S c F? H? P?
+R015 P F
+R016 again FR $ F
+R017 F P W
+R018 F A so mu W B+?
+R019 S
+R020 F P 1
+R021 F A P? 6b?
+R022 F so 1 2 12d W
+R023 L A P
+R024 F A P C+ 2 3p 6f 7 cl S?
+R025 W F A L
+R026 F A so again
+R027 S A F mu 1 dd?
+R028 C+ A F S L ok B+ 10 1? P?
+R029 F 5e? $?
+R030 S
+R031 P F 9
+R032 B+?
+R033 F B+
+R034 FR F
+R035 A L P?
+R036 A F 1 2 S?
+R037 F so A V+ r-
+R038 A dd? 20?
+R039 A op P 13m 4w 2? 18? v
+R040 A L so F P C+ T 1 2 13c r- 5s 3p 7? ok? v W?
+R041 S F?
+R042 F S 1
+R043 F
+R044 F?
+R045 F FR
+R046 F?
+R047 F S P vo B+ 10?
+R048 F T L P V+
+R049 A
+R050 S C+ 2 A? 13c? 1? 18?
+R051 F 1
+R052 F A L so P
+R053 V+ Ve
+R054 L so F W
+R055 F B+
+R056 F S B+ $ 2 3p 19
+R057 F P W 1?
+R058 F
+R059 F
+R060 F A P
+R061 F
+R062 F
+R063 A P $
+R064 F S A 1
+R065 F A 5s 5e
+R066 A L S P F C+ 18?
+R067 S mu so F A P Ve H?
+R068 -
+R069 1 3p F?
+R070 S F W c
+R071 F?
+R072 FR P F 6b
+R073 S P F A AR W? 15b?
+R074 6f
+R075 F S L
+R076 F L P 1 5s
+R077 F
+R078 again F S
+R079 F A L so P S B+ V+ C+ FR 1 10
+R080 again V+ S P
+R081 F $?
+R082 F S
+R083 V+ L so P ok 9 2? 19? F?
+R084 S A P 1 F
+R085 F A S
+R086 FR F?
+R087 L P F S 5e
+R088 $ AR H?
+R089 L 7 dd?
+R090 L so S B+ F 3p 3s W
+R091 F
+R092 F
+R093 again L so A F
+R094 P S F L so
+R095 S vo L A
+R096 A? P?
+R097 -
+R098 F
+R099 P so L S A FR again F
+R100 F P V+ Ve
+R101 12f A FR bk- 7?
+R102 S L W P?
+R103 F
+R104 F A dd? 12d?
+R105 A ar F?
+R106 b
+R107 F
+R108 dd
+R109 P S L again F B+ W
+R110 F S P AR L so again? B+? 1?
+R111 F L so 1 2 A?
+R112 P S F H
+R113 F A P S C+ L so mu vo
+R114 P? F?
+R115 F AR
+R116 F
+R117 $
+R118 W
+R119 F V-
+R120 C+ P S A F Ve V+ T $ W again r+ b
+R121 A S F B+ 8 9 18 19 dd 2?
+R122 S A F 1 3p?
+R123 vo S so mu W
+R124 A S mu F
+R125 F
+R126 A F P L W
+R127 A F
+R128 F P Ve V+ H C+ A so S W 9 b
+R129 13c
+R130 F c
+R131 F 1
+R132 13m 1
+R133 F L S A B+ $ FR P?
+R134 F A mu L S vo P pl H C+
+R135 c
+R136 F
+R137 F S L P Ve?
+R138 F P
+R139 A cl 6f 18?
+R140 F T?
+R141 S F
+R142 F P?
+R143 L A S V+ Ve F
+R144 F L?
+R145 S P F L ok
+R146 F 1 10 17s
+R147 -
+R148 W
+R149 F
+R150 S 1?
+R151 F
+R152 A so P F S
+R153 F 2 dd?
+R154 A F P
+R155 S F 10
+R156 F C+ 5e
+R157 S
+R158 F S again
+R159 F
+R160 -
+R161 S 1 2 4w 17o
+R162 1 F
+R163 18
+R164 F L S vo C+ 1 dd 19
+R165 F S 1 A?
+R166 3s
+R167 F
+R168 F L ok S 1 2 18? W
+R169 -
+R170 F B+ L S 1 5s 9
+R171 A C+ S P F
+R172 F? W?
+R173 F
+R174 A so vo F P W
+R175 F A 2?
+R176 A P S so mu 2 3p 7 10 lk? F?
+R177 P 1?
+R178 F A P 5s W 3s? cl?
+R179 S A L F so 9? V+ P?
+R180 F A S V+ P c
+R181 F V+ P?
+R182 4b 19
+R183 P? 1?
+R184 P S C+?
+R185 bk- r-
+R186 FR 3p rp 5e A F so 1 S? again
+R187 F
+R188 F B+
+R189 -
+R190 F AR
+R191 F A 5s 1 19 W
+R192 again W
+R193 A P S F? $?
+R194 F A H
+R195 1 S 13m?
+R196 A S P r+ C+ 1 2
+R197 A L so F
+R198 L S F C+ V+ $ ok again 1 2 3s 5e 5s 12d
+R199 F A B+
+R200 -
+R201 13c
+R202 b B+?
+R203 A F FR P?
+R204 S
+R205 L so P A F S H FR $ 17o W
+R206 S P F?
+R207 A so C+ F
+R208 L so S? 2 4i $ V- 20? 1?
+R209 FR $ 15a W
+R210 F P V+
+R211 F b
+R212 F ok L S so 2 9 3s P? 5s?
+R213 F S P?
+R214 F P
+R215 V+ Ve F
+R216 S
+R217 c
+R218 S A F
+R219 vo P S 2
+R220 S A L
+R221 V+ L S F W
+R222 F L A ok C+ V+ Ve 1 3p 4b 4i 5s cl 9? 18?
+R223 F? P?
+R224 S 1
+R225 A B+ 1 2 20? 18?
+R226 A Ve V+ 1 H?
+R227 F
+R228 F L V+ 2 6f 7
+R229 F
+R230 L S ok F A V- 1 dd? 13c? P?
+R231 FR F 13m B+ 12d? 2? 5s?
+R232 F S P L so mu 3s? W?
+R233 P so L? ar
+R234 F 5e?
+R235 F A P
+R236 F
+R237 1?
+R238 FR F?
+R239 A F P H
+R240 S C+ F 2
+R241 F A 1 5e
+R242 P FR
+R243 P 3p 1? 19?
+R244 F 5s 4b
+R245 F
+R246 F $ S W
+R247 F A S so L 5s?
+R248 P 2?
+R249 F
+R250 F
+R251 S c
+R252 A r
+R253 F S P mu B+ W 2 12d?
+R254 -
+R255 F A S L P 2 b cl?
+R256 F P? 5e
+R257 F
+R258 F A S C+ P?
+R259 F L ok 1?
+R260 -
+R261 P F S
+R262 F
+R263 -
+R264 F S
+R265 V+ A F P
+R266 F P A S so
+R267 F
+R268 P S F?
+R269 F 3s
+R270 F?
+R271 F
+R272 F P?
+R273 F P
+R274 S F?
+R275 L so S 9 17w 2
+R276 P F
+R277 A F so L 1 13m 4b dd
+R278 F A so C+ P S L V+
+R279 F
+R280 F 1 so?
+R281 A L S ok mu F 1 2 4b c
+R282 AR F
+R283 b
+R284 A AR F?
+R285 F S L A V+
+R286 -
+R287 F S C+ P so FR
+R288 F ar
+R289 S F $ r
+R290 1 c r
+R291 F so
+R292 S F 1 2
+R293 P so F S B+ W
+R294 A P S L so F
+R295 F S W
+R296 -
+R297 F S P pl B+ 10 A?
+R298 F 2 5s 3p 9 T W P? v
+R299 P A 18
+R300 P F A so S 1
+R301 S F P?
+R302 L so mu S F P ok again V- 7 2 C+
+R303 F S 4w?
+R304 F 2
+R305 5e
+R306 S 3s W
+R307 F A so 1 3p 3s c
+R308 S P 3p 9 c
+R309 F
+R310 V+
+R311 B+
+R312 F S
+R313 W L? pl?
+R314 L 6f $ 3p? C+ ok?
+R315 F L 10
+R316 P?
+R317 A S $ ok 13m bk- dd
+R318 L S P F 1
+R319 F S 1?
+R320 F
+R321 F b
+R322 P F A
+R323 F S A
+R324 $ AR
+R325 F S mu B+ 2 13c?
+R326 L so A 15b 15a
+R327 S F P c
+R328 F 1
+R329 F?
+R330 $ F? L?
+R331 F?
+R332 $ 1
+R333 L mu A F
+R334 -
+R335 -
+R336 20?
+R337 vo A
+R338 F W V+
+R339 A P S $
+R340 F A C+ 3s 1? r Ve W V-? 15a?
+R341 A so 5s 2 7 11 12f 1 9? bk-? F?
+R342 L 1 15c bk-? S?

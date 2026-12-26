@@ -90,7 +90,7 @@ Share of Steam owners with each story achievement (Steam, 2026-12-25). It shows 
 | Finished the game | 43.6 % |
 | Finished in hard mode | 4.9 % |
 
-The big loss, 24 points, lies between the well and the end of the cathedral: attic portraits, planets, tunnels and four coloured mazes. These are the puzzles that negative reviews name again and again.
+The big loss, 24 points, lies between the well and the end of the cathedral: attic portraits, planets, tunnels and four coloured mazes. Of these, the mazes with their candles are what negative reviews name again and again (09-13); the attic portraits, the planets and the tunnels come up only singly.
 
 ## Time line
 

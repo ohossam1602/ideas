@@ -9,7 +9,7 @@ All pages were read on **2026-12-25** with the shared tool. The first column giv
 | Steam | https://store.steampowered.com/app/1670870/ | Title, maker, date, price, languages, system needs, features, description, store pictures |
 | Steam news | https://store.steampowered.com/news/app/1670870/ | All ten announcements and patch notes, October 2021 to October 2026 |
 | Steam achievements | https://steamcommunity.com/achievements/1670870 | Names of achievements and share of owners who have them |
-| Steam reviews | https://api.steampowered.com/IUserReviewsService/GetAppReviews/v1/ | 3,118 positive and 466 negative in all; 1,466 fetched, the 1,433 with text read (441 negative, 992 positive); the maker's answers under five of them (the one under N27 is used in 10) |
+| Steam reviews | https://api.steampowered.com/IUserReviewsService/GetAppReviews/v1/ | 3,118 positive and 466 negative in all; 1,466 fetched, 1,464 saved, the 1,433 of them with text read (441 negative, 992 positive); the maker's answers under five of them (the one under N27 is used in 10) |
 | Steam 2624150 | https://store.steampowered.com/app/2624150/ | The add-on The Maxwells' Curse: state, languages, one picture |
 | Steam 1949860 | https://store.steampowered.com/app/1949860/ ; US price from https://store.steampowered.com/app/1949860/?cc=us | Camera looks, price, one picture. Without ?cc=us the shop shows the prices of the reading computer's region |
 | Steam 2414550 | https://store.steampowered.com/app/2414550/MADiSON_VR/ ; US price from https://store.steampowered.com/app/2414550/?cc=us | VR version: share of good reviews, price, system needs, glasses, picture |
@@ -184,7 +184,7 @@ The shared budget for web searches of all teams was used up during the work, so 
 
 - Pictures of the main menu and the settings; whether the update of October 2026 brought a brightness setting or separate volumes (both were still missed by players in 2025; PCGamingWiki names a master volume only, without a date).
 - A floor plan of the house or the cathedral (the sketch in 02 is our own); the places of all film rolls in Possession Mode.
-- Exact words of the tapes and of the answering machine; names of Luca's mother and sister.
+- Exact words of the tapes and of the answering machine (what is on the silver tape and in the phone message is told by P234 and P744); names of Luca's mother and sister.
 - Real sales figures; price of the collector's box; how to earn the "Bloody Camera".
 - Name of the 32nd achievement (its task is known from a review, P615).
 - A clear picture of Madison Hale.

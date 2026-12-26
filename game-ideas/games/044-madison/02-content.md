@@ -164,16 +164,16 @@ CORRIDOR 1                     CORRIDOR 2
 | Three clippings and the television news | Clippings room | The killer Madison Hale, the sale of her last belongings, a camera among them |
 | Mirror | Big bathroom, back side | "Blue Knees Is Real" (itemlevel) |
 | Tapes 1 to 3 | Dining room recorder | A priest warns Luca's father John: the demon wants to finish something, keep away, it lives in false realities |
-| Silver tape | Dining room recorder | Optional; exact words not found |
+| Silver tape | Dining room recorder | Optional. Elizabeth sings the song of Blue Knees on it: "every single fiber in my body wanted to turn the game off" (P234); further words not found |
 | Elizabeth's diary and lost page, health note | Bedroom; two-lock door | The picture book for her son, visions, blindness |
 | Slides | Projector | Luca explains family pictures while they click by |
 | Police radio | Flooded hall | A policewoman tells of the night Madison was killed there, 17 June 1987 |
 | Confession | Cathedral 1951 | Nancy killed her husband Hans |
 | Candle rhymes | Stands beside the paintings | Two lines each, such as "the color of Mary's tears" for blue |
-| Answering machine | Dining room, second return | New message after the cathedral; exact words not found |
+| Answering machine | Dining room, second return | New message after the cathedral: the priest warns that the demon wants to exchange bodies (P744, Chinese, our translation); exact words not found |
 | Lift radio | Morgue | Police report about the victims by number and age |
 | Poem of the animals | Johnny's room | Hint for the weights |
-| Picture book | Bird cage | Rhymes about a lonely creature without eyes; "make sure to turn on the lights" |
+| Picture book | Bird cage | Rhymes about a lonely creature without eyes; "make sure to turn on the lights". In the changed house a note from Johnny's childhood shows that he and the creature were friends (P744; P443 names the note too; both Chinese, our translation) |
 | Cork board | Office | Instructions for speaking to the dead with a silver locket (**not for ours**; replacement: letters he wrote to his dead wife) |
 
 ## 6. Puzzles
@@ -184,19 +184,19 @@ CORRIDOR 1                     CORRIDOR 2
 | Fuses (three times) | Switches up or down; a wrong one resets | None | Yes | Pure guessing |
 | Well locks | Three symbols | Photo of the triangle drawing | Yes | Easy to forget which photo |
 | Well cover, radio, red doors | Photograph the right thing or direction | Blinking lamp, roaches | Partly | Strong fright (TheSixthAxis: a demon runs at you just when you are bored); very dark |
-| Portraits | Age on the back plus or minus number on the wall = 43 | Number behind the crack; Madison died at 43 | Sources disagree | Clever or absurd, both often said |
+| Portraits | Age on the back plus or minus number on the wall = 43 | Number behind the crack; Madison died at 43 | Sources disagree | Seldom named; long and hard for some (half an hour in P36, an hour in P928), sums in a horror game put others off (N167) |
 | Planets | Turn and place three two-coloured discs | Photo of the slide | Sources disagree | "A standout" (Inverse) |
 | Slides | Photograph the spiral when it flashes up | Black photo beside the screen | No | Few remarks |
 | Tunnels | Follow voice and figure | Voice says "Luca" | Partly | Some walk in circles for long |
 | Candles and mazes | Candle, colour, painting, year | Rhymes, maps | Yes (paintings) | Named often as tiring (09-13) |
 | Letter "i" | Take from one plate, put into the other | The gap in the name | No | Few remarks |
-| Portrait corridor | Try both doors until Hans comes, then run | None | No | Few remarks |
+| Portrait corridor | Try both doors until Hans comes, then turn and run | None | No | Few remarks, but one had to repeat it about 15 times (N164); another was caught by Hans again and again and got away only by running back the other way (P443, Chinese, our translation, who speaks of "1951") |
 | Storeroom | Hit the lamp until the crowbar lies there; then photograph the breathing statue, 1, then 3, then more | Sound | Yes | Rarely named in complaints |
 | Offerings | Four things into any bowls | Ritual book | No | (**not for ours**) |
 | Moonbox | Repair power, saw it open | Rust | No | Few remarks |
 | Morgue | Find the right dead person on floors 1 to 4 and photograph the niche; hammer opens walls | Radio, age and name | No | Slow lift annoys (Inverse) |
 | Green safe | Turn left, right, left by two half notes | Two notes | Yes | Second note is easily missed |
-| Clocks | Dial in the room must show the time of its wall; eight dials change places | The clocks around it | Yes | Much disliked, like the mazes (09-13) |
+| Clocks | Dial in the room must show the time of its wall; eight dials change places | The clocks around it | Yes | Disliked like the mazes, but by fewer: about 20 reviews against 43 (09-13) |
 | Red safe | Count red marks per ring, left, right, left | Drawing in the notebook | Yes | Few understand it at once |
 | Weights | Rabbit unfinished clock, rat small, snake medium, shark large | Poem | No | Few remarks |
 | Gramophones | Hold the crank 30 seconds; two of six hold an eye | Song | Yes | Best loved and most feared part |

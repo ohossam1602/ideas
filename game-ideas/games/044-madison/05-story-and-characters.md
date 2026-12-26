@@ -20,9 +20,9 @@ Three generations of the Maxwell family live with a cursed thing. The grandmothe
 | 1944 | Madison Hale is born | Age 43 and coffin plate |
 | 1951 | In St. Jupiter's Cathedral Nancy confesses that she has killed her husband Hans Goring, a Nazi who ran a gas chamber | Heard in the game; the gas chamber from Game Rant |
 | Years before 1987 | Madison photographs and kills four people: Robert Hale, Judith Hale (her mother, 71), Drake Fletcher (27), Lynn Jamie | Morgue, lift radio, Moonbox |
-| 17 June 1987 | A policewoman finds Madison in the flooded hall under the well, among cut-off limbs, and shoots her. Four of seven sacrifices are done | Police radio |
-| Later | The last belongings of the killer are sold, among them the camera. It comes to the Maxwells; one article says Elizabeth bought it and calls it Albert's camera | Television news (TechRadar); article |
-| Childhood of Luca's father | Grandmother Elizabeth buys the book "Blue Knees" for her little son Johnny. She sees the creature, her jewellery is strewn about, she slowly goes blind. Her husband Albert laughs at it | Diary |
+| 17 June 1987 | A policewoman finds Madison in the flooded hall under the well, among cut-off limbs, and shoots her. Four of seven sacrifices are done. One player adds that a neighbour had called the police and that the officer, named Russell, warned Madison first (P744, Chinese, our translation) | Police radio |
+| Later | The last belongings of the killer are sold, among them the camera. It comes to the Maxwells; one article says Elizabeth bought it and calls it Albert's camera; one player reads the letters so that Albert followed the killer's trail in the hope of getting his wife back (P39, Chinese, our translation) | Television news (TechRadar); article |
+| Childhood of Luca's father (1972 by P744, Chinese) | Grandmother Elizabeth buys the book "Blue Knees" for her little son Johnny. She sees the creature, her jewellery is strewn about, she slowly goes blind. Her husband Albert laughs at it | Diary |
 | After her death | Albert hides the book and regrets not having believed her. In his grief he tries to speak to her through a silver locket | Office, cork board |
 | Before the game | Johnny, also haunted, asks a priest for help. The priest: it wants to finish something, keep away | Tapes 1 to 3 |
 | Shortly before the first scene | Luca gets the camera for his 16th birthday. Possessed, he kills and cuts up mother and sister, offerings five and six | Told in pieces; article |
@@ -56,7 +56,7 @@ Seen from Luca's eyes: the camera stands between two statues, the chair has turn
 | He wakes from a false reality | Priest's words | Nothing after it |
 | All in his head | "Mad son" | Weakens everything; one player is glad it is not told so (P467) |
 
-There is no second ending. About 51 of 441 negative and 38 of 992 positive reviews call story or ending muddled, abrupt or thin.
+There is no second ending. About 76 of 441 negative and 55 of 992 positive reviews call story or ending muddled, abrupt or thin.
 
 **Not for ours: suicide as the player's act, shown from inside, without a warning at the start of the scene.** The ESRB names it, two buyers were hurt by it (N396, N412), and two friendly reviews ask for a notice as well (P364, P893). Replacement: the last photo is the sacrifice. The player must decide whether to look at a picture of himself, burn it, or hand the camera on.
 
@@ -77,7 +77,7 @@ There is no second ending. About 51 of 441 negative and 38 of 992 positive revie
 - **Looks:** bald, white, eyeless, bruised knees, torn mouth (`072-blue-knees-in-the-flash.jpg`).
 - **Story:** a lonely creature fell ill, its eyes fell out and rolled away; from creeping after them its knees turned blue. The eyes are long dust, it does not know.
 - **Habits:** comes when its song is played, hates light, takes the sight of others.
-- **Memorable:** pity and disgust in one figure, a nursery rhyme, a simple name. About 74 of 992 positive reviews name him.
+- **Memorable:** pity and disgust in one figure, a nursery rhyme, a simple name. About 79 of 992 positive reviews name him.
 
 ### Hans Goring
 - **Looks:** gas mask, hood, heavy coat (`047-hans-gas-mask-close.jpg`).
@@ -88,13 +88,13 @@ There is no second ending. About 51 of 441 negative and 38 of 992 positive revie
 Only a voice behind the confessional screen. She tells her story to the end, then a piece of paper slides under the locked door; whoever reads it has Hans on his heels (Knoef). When the door is opened later, she is gone and only the plate with his name is left (GamesRadar).
 
 ### Elizabeth Maxwell, grandmother
-Known from her diary, a page about her failing eyes and her ashes. A mother who bought the wrong book for her child. Portraits of one woman, probably her (guess), hang in several rooms (`031-candle-closet-hexagon-portrait.jpg`, `067-fathers-old-bedroom.jpg`); her ring and her ashes are used in the ritual. She is never seen alive.
+Known from her diary, a page about her failing eyes and her ashes. A mother who bought the wrong book for her child. Portraits of one woman, probably her (guess), hang in several rooms (`031-candle-closet-hexagon-portrait.jpg`, `067-fathers-old-bedroom.jpg`); her ring and her ashes are used in the ritual. She is never seen alive, but heard: on the silver tape she sings the song of Blue Knees (P234).
 
 ### Albert Maxwell, grandfather
 Clocks were his passion (GamesRadar); his office holds two safes; he believed his wife too late. One portrait shows him aged five (`028-portrait-of-albert-aged-five.jpg`). His cork board tells his grief without a word (`075-cork-board-silver-locket.jpg`).
 
 ### Johnny (John), Luca's father
-Fists and voice in the first scene. Later his childhood room with a bird cage and animal hooks, and the priest's tapes that answer his call for help. According to the ending article he tried to free his son and failed, and his head was meant to be offering number seven.
+Fists and voice in the first scene. Later his childhood room with a bird cage and animal hooks, and the priest's tapes that answer his call for help. As a child he was friends with Blue Knees (P744, see 02, section 5); so he knew of it all along (P443; both Chinese, our translation). According to the ending article he tried to free his son and failed, and his head was meant to be offering number seven.
 
 ### Smaller parts
 The priest (tapes), the policewoman (radio), the news speaker (television), Giovinna, Filomina and Pascual (portraits aged 56, 68 and 10), mother and sister (names not found), and the pale figure in the tunnels, who may be Madison (guess).

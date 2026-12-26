@@ -50,7 +50,7 @@ The table shows the strength: many puzzles answer with a sound, so the player he
 |---|---|---|
 | Luca (Jacob Judge) | All the time: comments, panting, whimpering | Splits everybody. "Phenomenal" (Game Rant), companion in the dark (HobbyConsolas); "made me laugh or cringe every single time" (XboxEra) |
 | Father | First scene, later on tape | Strong start |
-| Priest, Nancy, policewoman, news speaker, lift radio | Tapes, confessional, radio, television | Praised: "The other voice actors, though sparsely used, are just as captivating in their delivery." (Game Rant) |
+| Priest, Nancy, Elizabeth (Natalie Hitzel, by P234), policewoman, news speaker, lift radio | Tapes, confessional, radio, television | Praised: "The other voice actors, though sparsely used, are just as captivating in their delivery." (Game Rant) |
 | Madison, Blue Knees | Whisper, scream, song | Praised |
 
 Only English voices exist; texts are in 22 languages (Steam). A fan-made Russian voice version is mentioned in reviews (P591, P665). One player missed Spanish voices in a game from Argentina (P150).
@@ -77,7 +77,7 @@ Only English voices exist; texts are in 22 languages (Steam). A fan-made Russian
 
 | | Good | Bad |
 |---|---|---|
-| Players | Sound praised in 160 to 198 of 992 positive reviews: "Superb sound design!" (P18) | Repeated noises in about 22, Luca's voice or breath in about 19 of 441 negative reviews; a friendly buyer too: "These sounds lost their effect as they played so much!" (P18) |
+| Players | Sound, music or voices praised in about 169 of 992 positive reviews: "Superb sound design!" (P18) | Constant, repeated or senseless noises in about 48, Luca's voice or breath in about 37 of 441 negative reviews; a friendly buyer too: "These sounds lost their effect as they played so much!" (P18) |
 | Press | Praised by Game Rant, GameSpew, Shacknews, PSU, Nintendo World Report, GamingTrend, HobbyConsolas, TheSixthAxis | Seven reviews call the noises used without sense or repeated |
 
 "This game makes me regret having ears and eyes." (P724, meant as praise.)

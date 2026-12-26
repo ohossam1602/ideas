@@ -7,7 +7,7 @@ What the player does, by which rules, and how it feels. Places, items and puzzle
 - **Goal the player believes in:** get out of the house. **Goal the game really has:** finish the ritual. First the way out is blocked, then four offerings (Sunbox, Moonbox, skull, wedding ring) and then four digits for one padlock have to be collected.
 - **Winning:** there is one ending only, reached by everybody who opens the hatch, puts the camera on the stand and uses the chair; in the closing scene Luca climbs onto it and into the noose (GamesRadar).
 - **Losing:** only two beings can really kill in the normal modes: Hans in the cathedral of 1951 and Blue Knees in the changed house. After death the game goes back to the last automatic save and only a small part has to be repeated (Knoef; HobbyConsolas). After Hans the player wakes in 2022, after Blue Knees in the playroom; eyes already found are kept (Knoef; GamesRadar).
-- Death flows so smoothly into the restart that one Japanese player could not tell it from a planned scene (N92). There is no health bar (P324), and no source shows a "game over" picture.
+- Death flows so smoothly into the restart that one Japanese player could not tell it from a planned scene (N92). After each death Luca moans for about half a minute (N36). There is no health bar (P324), and no source shows a "game over" picture.
 - In **Possession Mode** (since 2026-10-26) there is no automatic saving and one death ends the whole run (Steam news).
 
 ## What the player can do
@@ -22,7 +22,7 @@ What the player does, by which rules, and how it feels. Places, items and puzzle
 | Hold up the camera | Hold the button; the camera covers the lower middle of the view |
 | Take a photo | Flash, a short wait, then a black photo comes out |
 | Shake the photo | Same button again and again until the image shows |
-| Look at old photos | All photos stay in an album in the inventory, needed for symbols and numbers |
+| Look at old photos | All photos go into an album in the inventory and stay there until the player deletes them (N129, N190, N202); some are needed again for symbols and numbers. What happens when a needed one is deleted was not found |
 | Store things | Only at one of the three red safes |
 | Not possible | Fight, hide, jump, drop an item, save by hand. A crouch button is named only for VR (UploadVR) |
 
@@ -33,7 +33,7 @@ The whole game hangs on this one thing, so here are all its rules.
 1. **Always there** from about the seventh minute (guess), never lost, takes a place in the inventory together with the photos (Nintendo World Report).
 2. **Film:** without limit in Normal and Hard (XboxEra). In Possession Mode there are only 43 photos in the whole game, and the film for them has to be searched for in corners, furniture and drawers (Steam news). About 30 are needed to finish (Knoef). One experienced player found no more than 37, reckoned with 29 needed ones and so had 8 left for driving off Blue Knees (P953, Chinese, our translation).
 3. **Distance and aim count.** A photo from too far away does nothing and the game does not say why (N51); one player had to repeat the right picture from about 3 cm nearer and only learned that from a guide (N307, Spanish, our translation). Who frames the slide with the planets badly has only half of the answer and cannot take the picture again (N327, Russian, our translation).
-4. **Pause between two photos:** each photo has to come out before the next can be taken (exact time not found). In danger this pause is the price of a missed shot; one player calls it too long (N97).
+4. **Pause between two photos:** each photo has to come out before the next can be taken (exact time not found). In danger this pause is the price of a missed shot; two players call it too long (N97 and P768, both Korean, our translation), and one died of it, because Luca is so slow to raise the camera (N270, Russian, our translation).
 5. **The flash lights the room for a blink.** Outside the tunnels there is no torch, so in dark rooms players flash their way forward.
 6. **The world answers a right photo** with a shake of the room, a bang, a light or an opening lock.
 7. **The shaking can be skipped.** Opened in the album, the picture is finished at once; one player did only that from the middle of the game on (N321). So the best gesture of the game can wear off through sheer repetition (09-17).
@@ -59,15 +59,15 @@ The whole game hangs on this one thing, so here are all its rules.
 ### How the player knows what to photograph
 
 - Small black photos lie on the floor or hang around the thing (`012-statue-beside-antlers.jpg`, `037-two-subtitle-colours.jpg`). GamesRadar's rule: photograph anything framed by such photos, or anything odd.
-- In Normal a sign appears when a photo is wanted; the patch notes call these places "photography zones". Possession Mode has none.
-- Cockroaches on the floor mean a demon is near or the door is the right one (director in the San Antonio Current; well puzzle).
+- In Normal a sign appears when a photo is wanted; the patch notes call these places "photography zones". Possession Mode has none, and by those who played it Hard has none either (N215, N434).
+- Cockroaches on the floor mean a demon is near or the door is the right one (director in the San Antonio Current; well puzzle). A voice in the game says so beforehand: the possessed easily command animals, above all cockroaches (P39, Chinese, our translation).
 - The police radio blinks faster the closer the aim is.
 - The notebook shows the thing as a drawing: horns, clock, eye.
 
 ## Pockets and safes
 
 - 8 places at release, 10 since the patch of 2022-07-12 (Steam news). Camera, photos and notebook use places too, so reviewers counted 3 to 6 really free ones (XboxEra; Nintendo World Report; Inverse).
-- **Nothing can be thrown away.** If the pockets are full, the way leads back to a red safe. There are three: room of clippings (nearly always in reach), cathedral altar in 1987, cellar storeroom.
+- **Nothing but photos can be thrown away.** If the pockets are full, the way leads back to a red safe. There are three: room of clippings (nearly always in reach), cathedral altar in 1987, cellar storeroom.
 - One thing at a time is shown, large, over the blurred room (`046-inventory-yellow-candle.jpg`). The world does not stop meanwhile (N129): a ghost can come while the player looks through his pockets.
 - The game rarely says that a thing will never be needed again. Triangular Key 1 is found in the first hour and used hours later.
 
@@ -87,7 +87,7 @@ The whole game hangs on this one thing, so here are all its rules.
 ## Physics and loose things
 
 - **Doors and drawers are moved by hand:** they are grabbed and pulled with a wide movement of mouse or stick, not clicked open. In VR the hand grabs the latch or knob and pulls or pushes, and a slight nudge with either hand shuts it again (UploadVR).
-- **Things in the hand** are picked up, held large, turned, zoomed and kept in the pockets. Nothing can be dropped or thrown away (GamesRadar). In VR they are put away by flinging them over the shoulder (UploadVR).
+- **Things in the hand** are picked up, held large, turned, zoomed and kept in the pockets. Nothing can be dropped or thrown away (GamesRadar); only photos can be deleted (N129, N190). In VR they are put away by flinging them over the shoulder (UploadVR).
 - **Set pieces answer only where the game wants them to:** the television turns on its post, the blanket comes off, the hammer takes the boards down, a shovel breaks on the well, and crowbar, bolt cutters and saw work only on their own targets (GamesRadar; Knoef). The hammer pulls nails but will not pry up a loose floorboard (Inverse).
 - **Pushing, throwing or knocking things over** as the player likes: not found in the walkthroughs, press reviews and player reviews we read.
 - **Things move without the player,** as a fright: "Objects can move when players are not looking directly at them" (P32); a player writing in Chinese says things nearby move at random and make sounds (P603). Falling things are among the noises that are heard: "a tin bucket falls over" (NME, quoted in Wikipedia), "items dropping to the ground" (XboxEra).
@@ -118,12 +118,12 @@ The director's rule: every being has its own behaviour, and each is a dead perso
 | Being | Where | What it notices and does | What helps | Can it kill? |
 |---|---|---|---|---|
 | Father | First room, behind the door | Bangs and shouts; a voice only | Leaving through the boarded opening | No |
-| Shape under the blanket | Hallway | Stands there when the player turns round, three times in a row (GamesRadar; twice in Knoef's steps); the last time it holds the nail, a stopped clock (Knoef) | Pulling the blanket off | No |
+| Shape under the blanket | Hallway | Stands there when the player turns round, three times in a row (GamesRadar; twice in Knoef's steps); the last time a stopped grandfather clock stands under it, and the nail that blocks its hand has to be pulled out (Knoef) | Pulling the blanket off | No |
 | Madison Hale | Everywhere: photo, radio, dark corners, clock room | Shows herself for seconds, runs at the camera after the radio scene, disturbs the player in the clock room | Nothing needed | No (GamesRadar) |
 | Veiled statues | House, storeroom, ritual room | Stand in new places when the player comes back; in the storeroom one of them breathes | Photograph the one that breathes | No case found |
 | Pale figure | Tunnels | Walks ahead at the crossings, a voice calls "Luca" | Follow it: it is the way out | No |
-| Hans | Cathedral 1951, only after the confession paper has been picked up; then the portrait corridor | Not a hunter with eyes but a clock (guess from the guides): after 1 to 2 minutes in 1951 he appears and grabs. The right candle in place buys time. The clock runs on in 1987, but he cannot kill there (Knoef) | Finish, or leave 1951 by photographing 1987; in the corridor turn and run | **Yes** |
-| Blue Knees | Changed house | Appears by himself, lamps flicker, he is heard; at most 5 seconds until the kill (GamesRadar). In Hard "much more aggressive"; can appear right in front of the player (Knoef) | Flash from 3 to 4 metres; then he is gone for a while (Knoef says a few minutes, several players less) | **Yes** |
+| Hans | Cathedral 1951, only after the confession paper has been picked up; then the portrait corridor | Not a hunter with eyes but a clock (guess from the guides): after 1 to 2 minutes in 1951 he appears and grabs. The right candle in place buys time. The clock runs on in 1987, but he cannot kill there (Knoef) | Finish, or leave 1951 by photographing 1987; in the corridor turn and run. The flash does not stop him (N164). GamesRadar advises to hear the confession as late as possible; who does it early is hunted while the other candles are still to be placed, and has no older save to go back to (our reading of P833, Chinese) | **Yes** |
+| Blue Knees | Changed house | Appears by himself, lamps flicker, he is heard; at most 5 seconds until the kill (GamesRadar). In Hard "much more aggressive"; can appear right in front of the player (Knoef) | Flash from 3 to 4 metres; then he is gone for a while (Knoef says a few minutes, several players less). The flash does not always count (N270, N285, P295, P716) | **Yes** |
 | Cockroaches | Floor | Crawl where something evil is near | Follow them | No |
 
 **No patrol, no line of sight, no noise level.** Compared with stealth games the beings are simple: each has one trigger, one warning and one answer. Players who wanted a hunter were let down (09-8); players who hate hiding were glad (08-10).
@@ -132,7 +132,7 @@ The director's rule: every being has its own behaviour, and each is a dead perso
 
 | Rule | Normal | Hard | Possession Mode (since 2026-10-26) |
 |---|---|---|---|
-| Signs on useful things | Yes | Knoef names them only for Normal; what is left in Hard was not found | None |
+| Signs on useful things | Yes: large signs, and photos lying around (N313, N434) | None, say those who played it; to them this is the only real difference (N215, French, and P122, Spanish, our translation; N434). Two or three settings more differ by the text in the game (N215) | None |
 | Photo signs | Yes, "sometimes" (Knoef) | as above | None |
 | Extra puzzle hints | Optional since 2026-10-26 | not found | None |
 | Beings | Milder | Blue Knees much more aggressive (Knoef) | Harder again (Steam news); they appear more often (P953) |
@@ -140,7 +140,7 @@ The director's rule: every being has its own behaviour, and each is a dead perso
 | Automatic saving | Yes | Yes | No |
 | Death | Back a few minutes | Back a few minutes | The run is over |
 
-Normal and Hard lie close together: two Russian players felt no real difference and wondered what the choice is for (P36, P143, our translation). Finished in Hard or above: 4.9 % of Steam players (Steam, 2026-12-25). Knoef rates the way to all trophies 4 of 10 in difficulty and 10 to 12 hours. One player with 43 hours says of the new mode: "you now have the FEAR OF DYING" (P950).
+Normal and Hard lie close together: two Russian players felt no real difference and wondered what the choice is for (P36, P143, our translation); one who played both found nothing changed but the missing help, and would start in Hard (N434). Finished in Hard or above: 4.9 % of Steam players (Steam, 2026-12-25). Knoef rates the way to all trophies 4 of 10 in difficulty and 10 to 12 hours. One player with 43 hours says of the new mode: "you now have the FEAR OF DYING" (P950).
 
 ## Time limits
 
@@ -184,7 +184,7 @@ One player calls it "One of the most impressively unusual openings to a horror g
 - **By a story object:** before the fight with Blue Knees the picture book says in red letters "make sure to turn on the lights" (`068-blue-knees-book-page.jpg`). That is the tutorial for the flash.
 - **By small signs** in the middle of the screen (eye, magnifier, hand, crossed circle) and a line at the bottom with the keys that work right now.
 - **By tips on the loading picture at the start.** Two are known: Luca's voice can be switched off (Nintendo World Report), and take a break when you feel dizzy or sick (P73).
-- **Where the teaching fails:** the game never says whether a thing is solved, not yet possible or useless. The padlock of the hatch can be turned from the first minutes, and players tried for up to an hour (P256, P438).
+- **Where the teaching fails:** the game never says whether a thing is solved, not yet possible or useless. The padlock of the hatch can be turned from the first minutes, and players tried for 40 minutes (P461, Russian), an hour (P438) or, with a macro, two hours (P256).
 
 ## What creates the feelings
 

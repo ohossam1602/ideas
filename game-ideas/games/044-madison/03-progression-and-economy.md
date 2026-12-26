@@ -57,11 +57,11 @@ So the first deadly danger comes only in chapter 7 of 12, shortly before the mid
 |---|---|
 | First two hours | Best part for many: VGChartz calls them excellent; "One of the most impressively unusual openings" (P224) |
 | Middle | Slack: portraits, planets, mazes, clocks. "strong first third, weak middle, good end" is the sense of P78; P644 calls the first 60 % great and misses hints after that |
-| End | Rises again: about 74 positive reviews name Blue Knees (a mention, not always praise); P327 calls only the last 20 minutes true horror |
+| End | Rises again: about 79 positive reviews name Blue Knees (a mention, not always praise); P327 calls only the last 20 minutes true horror |
 
-- **The game's own count.** The save shows the progress in percent. 48 % stands there when Madison's coffin has fallen, at the end of the cathedral (N40); another player had 48 % after about four hours (N109). Others name 19, 28, 69 and 80 % without a place (N232, N109, N386, N328). So chapters 1 to 7 are one half, chapters 8 to 12 the other.
+- **The game's own count.** The save shows the progress in percent. 48 % stands there when Madison's coffin has fallen, at the end of the cathedral (N40); another player had 48 % after about four hours (N109). At 82 % one was stuck in the clock task (P159), and one gave up the last task at 98 % (P725, German, our translation). Others name 19, 28, 46, 69 and 80 % without a place (N232, N109, P581, N386, N328). So chapters 1 to 7 are one half, chapters 8 to 12 the other.
 - **First run** 6 to 8 hours (developer), with a guide or luck 4 (N24, P21). **Second run** under 2 hours possible (PSU); 2.6 % of Steam players finished in under 2.5 hours, 27.2 % in under 6 (Steam, 2026-12-25).
-- Hours on the clock when the review was written: middle value 7.5 for positive and 5.2 for negative reviews (our count over 1,466 reviews). Unhappy players mostly left before the end or just at it.
+- Hours on the clock when the review was written: middle value 7.5 for positive and 5.2 for negative reviews (our count over the 1,464 saved reviews). Unhappy players mostly left before the end or just at it.
 - The director compares the game with "climbing a staircase of increasing horror" and calls it a very slow experience on purpose (San Antonio Current).
 
 ## Rewards
@@ -78,7 +78,7 @@ So the first deadly danger comes only in chapter 7 of 12, shortly before the mid
 
 ## Grind and walking
 
-No grind in the usual sense. The time-eater is walking: to the safe, back to a room because a thing has now appeared there, around the house with a clock face in the hand. About 52 of 441 negative reviews complain of exactly this (our reading).
+No grind in the usual sense. The time-eater is walking: to the safe, back to a room because a thing has now appeared there, around the house with a clock face in the hand. About 56 of 441 negative reviews complain of exactly this, 76 with the pockets and the slow walk (our reading).
 
 **Pockets as an economy.** 8, later 10 places, of which 3 to 6 are free, no dropping, three safes. In Resident Evil 7 a full bag forces a choice between ammunition and medicine. Here there is nothing to choose: every key is needed, so the limit only costs steps. VGChartz calls it a nuisance without cost or benefit; a player says "Inventory system exists purely as a padding mechanism" (N434).
 
@@ -116,14 +116,14 @@ It hardly did. The share of positive Steam reviews per month stays between 81 an
 
 | Month | Positive | Reviews | Possible reason |
 |---|---|---|---|
-| July 2022, release | 85 % | 676 | Head movement without a switch, no brightness setting, lost saves, price; first patch after five days |
+| July 2022, release | 86 % | 676 | Head movement without a switch, no brightness setting, lost saves, price; first patch on 12 July |
 | September to November 2022 | 90, 85, 93 % | 125, 120, 172 | "Science of Scare" title and the Halloween sale bring new players |
 | March 2024 | 74 % | 31 | No event found |
 | June 2025 | 76 % | 25 | No event found |
-| October 2025 | 79 % | 44 | No event found; more Halloween buyers |
+| October 2025 | 80 % | 44 | No event found; more Halloween buyers |
 | May and June 2026 | 75 and 76 % | 24 and 17 | No event found; the add-on promised since 2023 is still missing |
 | October 2026, big update | 84 % | 58 | New mode and hints, no jump upward |
-| December 2026 | 76 % so far | 26 | No event found; buyers from the winter sale (guess) |
+| December 2026 | 77 % so far | 26 | No event found; buyers from the winter sale (guess) |
 
 So the many patches repaired complaints but did not lift the opinion: the main complaint, puzzles without hints, was touched only in October 2026.
 
@@ -131,7 +131,7 @@ So the many patches repaired complaints but did not lift the opinion: the main c
 
 | Fair | Unfair |
 |---|---|
-| No microtransactions that touch play; looks cost two dollars | 35 dollars for 4 to 8 hours: about 65 of 441 negative and 61 of 992 positive reviews name price or length |
+| No microtransactions that touch play; looks cost two dollars | 35 dollars for 4 to 8 hours: about 100 of 441 negative and 64 of 992 positive reviews call price or length a fault; about 53 positive ones call them right |
 | Add-on will be free | Promised for "very soon" in October 2023, now 2027 (N246: "announced a DLC out of the blue and then completely ghosted their community") |
 | Free updates even four years later | Achievement for a mode that did not exist until October 2026 (N378, N427) |
 | Cloud saves on Steam and Xbox | VR has to be bought again at full price |

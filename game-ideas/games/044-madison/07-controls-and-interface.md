@@ -54,7 +54,7 @@ The signs appear only close to a thing (our reading of the pictures), and HobbyC
 ## Inventory, album, notebook
 
 - **Inventory** (`046-inventory-yellow-candle.jpg`): the room behind is blurred; one thing floats in the middle; arrows left and right; name in capitals; "A Examine"; "5 \ 8" for places used. No overview of all things at once. Time goes on (N129).
-- **Album:** all photos one by one with left and right. A run needs about 30 photos at least and most players take far more, so the one with the three symbols has to be searched for again.
+- **Album:** all photos one by one with left and right; old ones can be deleted there (N129, N190, N202). A run needs about 30 photos at least and most players take far more, so the one with the three symbols has to be searched for again. One lost two hours because a hint lay among useless pictures (P858, Korean, our translation), another never found out that a photo can be looked at again (N158).
 - **Notebook** (`065-notebook-tik-tok-and-safe.jpg`): loose sheets with drawings beside each other. Now and then a few words ("TIK TOK", "The Hanged Son"), no "done" marks.
 - **Safe:** open, choose, put in or take out one by one.
 
@@ -83,7 +83,7 @@ By the help bar and by doing. The first room teaches look, take, use, turn, open
 
 - Only automatic, at fixed points that are not announced apart from the small sign. No saving by hand, one run at a time (XboxEra; P758). In Possession Mode there is none at all.
 - **Where the save lies on PC:** `%USERPROFILE%\AppData\LocalLow\BLOODIOUS GAMES LLC\MADiSON\Data\`; the settings lie in the same folder as `.dat` files. Steam Cloud and GOG Galaxy copy the saves (PCGamingWiki).
-- Leaving the game throws the player back to the last hidden point; one lost progress that way although the save showed 19 % before and after (N232). The menu shows the progress in percent (19, 28, 48, 69, 80 % are named by players).
+- Leaving the game throws the player back to the last hidden point; one lost progress that way although the save showed 19 % before and after (N232). The turning photo of the save sign appears on leaving too, so another believed that all was saved (N59, Chinese, our translation); a third took the same sign as the only proof that a candle stood right (N348, Russian, our translation). The menu shows the progress in percent (19, 28, 46, 48, 69, 80, 82 and 98 % are named by players).
 - **Broken saves** were the worst fault at release: PS5 and PS4 (PSU, HobbyConsolas), TheSixthAxis lost the whole test. Console patch 1.17 on 13 July 2022 (MP1st).
 - A player judges: "it has the most idiotic autosave system I have ever experienced" (N375).
 
@@ -91,7 +91,7 @@ By the help bar and by doing. The first room teaches look, take, use, turn, open
 
 | Need | State today |
 |---|---|
-| Motion sickness | Good since the patch of July 2022: head movement, arm sway, camera shake and "reduced motion" can be changed. At release none of it could be switched off, and about 16 of the first 124 negative reviews complained |
+| Motion sickness | Good since the patch of July 2022: head movement, arm sway, camera shake and "reduced motion" can be changed. At release none of it could be switched off, and about 17 of the first 124 negative reviews complained |
 | Small text | Size option since October 2026 |
 | Hearing | Subtitles for speech, no closed captions for sounds (PCGamingWiki), though statues, tunnels and Blue Knees are solved by ear |
 | Colour | Mazes and candles, and partly the planets, depend on telling colours apart; there is no colour-blind setting (PCGamingWiki). One buyer writes that a colour-blind player cannot solve the planets at all (N307, Spanish, our translation). The maps carry the colour also as a word (`042-four-maze-maps.jpg`), a help worth keeping |

@@ -4,7 +4,7 @@
 
 Everything below is an idea in our own words. No name, figure, picture, text, room plan or puzzle answer of the original may be used. Numbers for our own game are proposals to be tested, so all of them are guesses. "answers 09-1" leads to the dislike, "builds on 08-3" to the like it rests on.
 
-**If only five things can be done:** (1) one new rule for the pictures, shown in the first minute (Fresh ideas, 1); (2) the question is always known and a right picture is confirmed (Improvements 1 and 2); (3) an account for frights with an honest lamp (Improvement 3, Fresh ideas 2); (4) no storage box, brisk feet, doors with one press (Improvements 5, 6 and 12); (5) one story line with three earned endings (Improvement 7).
+**If only five things can be done:** (1) one new rule for the pictures, shown in the first minute (Fresh ideas, 1); (2) the question is always known and a right picture is confirmed (Improvements 1 and 2); (3) an account for frights with an honest lamp, and locks that are solved where something may come (Improvements 3 and 24, Fresh ideas 2); (4) no storage box, brisk feet, doors with one press (Improvements 5, 6 and 12); (5) one story line with three earned endings (Improvement 7).
 
 ## Keep as an idea
 
@@ -32,6 +32,7 @@ Everything below is an idea in our own words. No name, figure, picture, text, ro
 | Four mazes of one kind | 09-13 |
 | A hero who comments on everything | 09-10 |
 | Dragging doors with the mouse | 09-11 |
+| Walks and searches on which nothing new happens | 09-18 |
 | Church, holy pictures and statues of saints as props for fear | Our advice: they hurt believers and add nothing a theatre, a station or a closed school could not give |
 
 **Not for ours, and the clean replacement** (promised in 00):
@@ -115,15 +116,23 @@ Everything below is an idea in our own words. No name, figure, picture, text, ro
 ### 23. Any picture may hold something (play, look)
 **answers 09-17, builds on 08-3.** About one ordinary picture in ten shows a small thing that the eye did not see: a hand on the door frame, a lamp that is out, somebody at the table. No puzzle needs it and nothing announces it, so it is worth looking at one's own pictures. The slow shaking belongs to pictures that matter; all others come up by themselves while the player walks on.
 
+### 24. Puzzle and fear at one table (play)
+**answers 09-19 and 09-20, builds on 08-5.** One bigger task in each part of the game, never two in a row. Some are solved in peace beside an honest lamp (Fresh ideas, 2), others where the being can come: the player hears its steps while he turns the lock, and has to choose between the last turn and the tool in his hands. So thinking becomes part of the danger instead of a break from it. The shop text says in one line how much of the game is searching and thinking (for example half of it), so that nobody buys the wrong game.
+
+### 25. No dull quarter of an hour (play)
+**answers 09-18.** At least every ten minutes there is something the player has not seen, heard or decided before. A way that he walks for the third time has changed, or a shortcut takes him past it (Improvement 6). In tests people press a button whenever they are bored; where many press we cut, we do not decorate.
+
 **How we would notice that it works** (goals are guesses):
 
 | Measure | Madison | Ours |
 |---|---|---|
 | Buyers who see the end | 43.6 % (Steam, 2026-12-25) | 55 % or more |
-| Negative reviews that miss a direction | About half (09-1) | Fewer than one in ten |
+| Negative reviews that miss a direction | About 37 in 100; half with those who find the puzzles dull or too many (09-1) | Fewer than one in ten |
+| Negative reviews that call it slow or boring | About 17 in 100 (09-18) | Fewer than one in twenty |
+| Negative reviews that were not frightened; that find more puzzle box than horror | About 12 in 100 (09-20); about 16 in 100 (09-19) | Each fewer than one in twenty |
 | Fright met twice at the same place | Often (N149) | Never |
-| From "understood" to "solved" | Mazes and clocks: one minute to grasp, about twenty to carry out (09-13, our estimate) | Two minutes |
-| Sick testers in a one-hour test | About 16 of the first 124 negative reviews spoke of it (09-7) | None |
+| From "understood" to "solved" | Mazes and clocks: soon grasped, then more than ten minutes (clocks) to about 40 (church) to carry out (09-13) | Two minutes |
+| Sick testers in a one-hour test | About 17 of the first 124 negative reviews spoke of it (09-7) | None |
 | Runs lost through a save | Still reported in 2026 (09-6) | None |
 
 ## On phones
@@ -170,7 +179,7 @@ None of the games in `10-similar-games.md` has these, as far as our sources tell
 - **Rule:** in every part of the house hangs one small lamp. While it burns, nothing can happen, not even a loud noise. The game never breaks this promise.
 - **What it gives:** the account for frights becomes visible. The player loves the lamp, plans his ways by it, and learns the worst sound of the game: a lamp going out in the room behind him.
 - **Nearest relative:** the street lamps in Alan Wake, which the enemies cannot enter (Wikipedia), and the safe rooms of Resident Evil 7 (10). New is that the promise also covers frights and holds all over the house.
-- **Risk:** hiding beside the lamp is dull. So it burns down slowly, and the tasks lie outside its light.
+- **Risk:** hiding beside the lamp is dull. So it burns down slowly, and most tasks lie outside its light; only some are solved beside it (Improvement 24).
 
 ### 3. The album goes on without you
 - **Rule:** pictures in the album do not stand still. The figure at the end of the corridor is a little nearer each time the album is opened. If he looks too often, it leaves the picture. Burning it is safe, but the hint on it is lost.

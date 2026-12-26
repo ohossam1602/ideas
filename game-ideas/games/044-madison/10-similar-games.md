@@ -25,7 +25,7 @@ Facts from Steam pages and Wikipedia, read on 2026-12-25; shares are positive re
 ### 2. Visage
 - **What:** a big family house of the 1980s, open almost from the start; three inhabitants' stories and one of the hero.
 - **Better:** real threat. Darkness wears down the mind, and a worn mind draws ghosts; being caught is death. A Steam player: "you are never truly safe in Visage" (N440). Metacritic PC 81. Several endings.
-- **Worse:** five pockets and two hands, fiddly handling, faults, saving by hand, little help. About 15 friendly Madison reviews call it harder, vaguer or more stressful than Madison: its puzzles "are extremely difficult to figure out some times" (P277); P14 could finish Madison but not Visage.
+- **Worse:** five pockets and two hands, fiddly handling, faults, saving by hand, little help. About 24 friendly Madison reviews call it harder, vaguer or more stressful than Madison: its puzzles "are extremely difficult to figure out some times" (P277); P14 could finish Madison but not Visage.
 - **Worth learning:** light as something you spend: bulbs, candles, lighter. Each chapter has its own ghost with its own story, told where he lived.
 
 ### 3. Fatal Frame (Project Zero)
@@ -73,7 +73,7 @@ Facts from Steam pages and Wikipedia, read on 2026-12-25; shares are positive re
 ### 10. Infliction
 - **What:** a family home, a hunting spirit; light such as a camera flash stuns it for a moment.
 - **Better:** the spirit really follows; the player hides and buys seconds with light.
-- **Worse:** smaller and rougher, 80 % positive. Two disappointed buyers of Madison still prefer it (N19, N27).
+- **Worse:** smaller and rougher, 80 % positive. Three disappointed buyers of Madison still prefer it (N19, N27, N163).
 - **Worth learning:** flash and flight belong together. (In its answer under review N27 the Madison team points out that its camera was in the demo of 2017, before Infliction.)
 
 ### 11. Viewfinder
