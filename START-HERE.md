@@ -4,24 +4,22 @@ Read this first, then `game-ideas/CONTINUE-PROMPT.md`. Where the two differ, **t
 
 **The job:** the owner has given it to you: finish the manuals. **Up to four people work at the same time, each with their own Claude and each on one game.** Nobody works on two games, and no game has two people.
 
-## The games open now
+## The games
 
-| Game | What is left |
-|---|---|
-| 041 Inside | the last check |
-| 043 Visage | the last check |
-| 044 Madison | the last check |
-| 031 House Builder | second repair, then the last check |
+**Every game's work folder (`_work`) is here now.** Take the games in this order (section 6 of `CONTINUE-PROMPT.md`):
 
-Done: 035 Outlast.
+1. Only the last check is missing: 041, 043, 044
+2. Second repair, then the last check: 031, 047, 027, 010, 034, 048
+3. Then groups 3 to 6 of that section.
+
+`game-ideas/progress.md` shows which games are `done` (035 is), `claims/` which are taken.
 
 ## Take a game (before any work)
 
 1. `git pull --rebase`, then look into the folder `claims/`. A game with a file there is taken.
-2. If the owner named your game, take that one; otherwise the first free one in the table.
+2. If the owner named your game, take that one; otherwise the first free one in the order above that isn't `done`.
 3. Make `claims/NNN.md` (for example `claims/041.md`) with one line: a first name or nickname, and the date. Commit that file alone and push.
 4. **If the push is refused,** somebody was faster: `git pull --rebase`. If your game's file now exists from somebody else (or the pull stops with a conflict on it), drop yours with `git rebase --skip` and take the next free game. The game is yours only once your push went through.
-5. If all four are taken, stop and tell the owner.
 
 ## Save without getting into each other's way
 
@@ -35,15 +33,13 @@ Done: 035 Outlast.
 
 ## When your game is `done` or `stuck`
 
-Push everything, tell the owner, and wait. Its `_work` is taken out and the next game's is put in. Don't start a game that isn't in the table above.
+Push everything and tell the owner in one line. Then take the next free game the same way, if there is credit left for it. Leave the `_work` folder and your file in `claims/` where they are.
 
-## This copy is smaller on purpose
+## What is different from the old PC
 
-It holds every manual, picture, brief, check and tool, but the work folders (`_work`) of the open games only. So these parts of section 5 of `CONTINUE-PROMPT.md` don't hold here:
-- the count of 66,126 files: don't count, and don't stop because of it;
-- "105 with _work": `setup_new_pc.py` will name 105 folders, 64 with all 13 files and only 4 with `_work`. That is right;
-- the list in point 4: it names every waiting game, 065 as new, and no longer 035. Only the table above counts;
-- `tools/state/cache` (saved web pages) is missing. `gm` fetches a page again when it needs it.
+Only `tools/state/cache` (saved copies of web pages for the tool) and empty lock files are missing. So in section 5 of `CONTINUE-PROMPT.md`:
+- don't count the files, and don't stop because of the number;
+- the list in point 4 no longer holds exactly, because games have been finished since.
 
 "One game at a time" and "one teammate at a time" in `CONTINUE-PROMPT.md` hold for each person.
 
