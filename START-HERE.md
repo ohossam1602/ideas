@@ -18,7 +18,7 @@ Read this first, then `game-ideas/CONTINUE-PROMPT.md`. Where the two differ, **t
 
 ## Take a game (before any work)
 
-1. `git pull --rebase`, then look into the folder `claims/`. A game with a file there is taken.
+1. `git pull --rebase`, then look into the folder `claims/`. A game with a file there is taken, also when the file says "Kept for …": those are worked on by people without GitHub, whose results come in later. Never touch them.
 2. If the owner named your game, take that one; otherwise the first free one in the order above that isn't `done`.
 3. Make `claims/NNN.md` (for example `claims/041.md`) with one line: a first name or nickname, and the date. Commit that file alone and push.
 4. **If the push is refused,** somebody was faster: `git pull --rebase`. If your game's file now exists from somebody else (or the pull stops with a conflict on it), drop yours with `git rebase --skip` and take the next free game. The game is yours only once your push went through.
