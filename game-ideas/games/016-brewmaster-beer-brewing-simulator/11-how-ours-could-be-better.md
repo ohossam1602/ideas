@@ -69,15 +69,15 @@ The numbers show the area, not the order of work. If time is short, begin with t
 
 | Fault | Texts | Do first |
 |---|---|---|
-| Bugs | 236 | 6 (few machines, all perfect), 29 |
-| Support stopped | 121 | 32 |
+| Bugs | 237 | 6 (few machines, all perfect), 29 |
+| Support stopped | 122 | 32 |
 | Waiting and repeating | 103 | 4, 5 |
 | Clumsy controls | 94 | 27, 7 |
 | Coarse pouring | 72 | 3 |
 | Real methods missing | 61 | 11 |
 | Tools not explained | 53 | 1, 6 |
 
-The guests (22) stand lower in that count: 45 texts miss a taste or a reward at the end and 26 miss customers. We would still put them among the first, because they answer both with one idea and nobody else in 10 has them in this form (our own judgement).
+The guests (22) stand lower in that count: 46 texts miss a taste or a reward at the end and 26 miss customers. We would still put them among the first, because they answer both with one idea and nobody else in 10 has them in this form (our own judgement).
 
 ### 1. Start with two dials, end with six
 **Answers 09-17 and 09-8, keeps 08-1.** The first five batches know only *sweet* and *sour*. Batch 6 adds *fizz*, batch 10 *bitter*, later come *body* and *smell*. Each new dial arrives with one ingredient that shows it clearly. In Brewmaster the data panel lists up to 12 values at once (13 different ones in all), and the first result adds eight flavours and a list of notes.
@@ -173,10 +173,10 @@ The guests (22) stand lower in that count: 45 texts miss a taste or a reward at 
 **Keeps 08-13 and 08-2.** Time flies in such a game, and that is a gift and a danger. After each batch the light in the window moves on. In the evening there is one sentence and two buttons: "Sleep" or "One more". Every second is saved, even in the middle of pouring, so one can stop at any time.
 
 ### 32. An honest promise
-**Answers 09-1 and 09-23, keeps 08-15.** A smaller first release at a fair price; money and people planned for twelve months of repairs; a public list of known faults; one clear last day with a final clean version and open tools for fans. Nine reviewers of Brewmaster miss exactly these tools: with them the players could have repaired what the studio no longer could (09, point 1). It answers 09-23 as well: what is not finished is cut or is openly called early. Brewmaster shows what silence costs: of the reviews written in 2022, 85 % were positive, of those written in 2026 only 64 % (own count from Steam reviews, 2026-12-25).
+**Answers 09-1 and 09-23, keeps 08-15.** A smaller first release at a fair price; money and people planned for twelve months of repairs; a public list of known faults; one clear last day with a final clean version and open tools for fans. Nine reviewers of Brewmaster miss exactly these tools: with them the players could have repaired what the studio no longer could (09, point 1). It answers 09-23 as well: what is not finished is cut or is openly called early. What silence may cost can be seen in Brewmaster: of the reviews written in 2022, 85 % were positive, of those written in 2026 only 64 % (own count from Steam reviews, 2026-12-25). That the end of support is the reason is a guess.
 
 ### 33. Few words, in every language
-**Answers 09-21, keeps 08-1.** Every lesson works with pictures, colours and hands first; words come second and stay under two lines. One sentence is written once and tested on every screen with its longest translation. Someone who knows the trade reads each language, and labels accept every script. Players see in the shop which languages are finished. In Brewmaster 19 reviewers miss their language and 14 more find text cut off or wrongly translated.
+**Answers 09-21, keeps 08-1.** Every lesson works with pictures, colours and hands first; words come second and stay under two lines. One sentence is written once and tested on every screen with its longest translation. Someone who knows the trade reads each language, and labels accept every script. Players see in the shop which languages are finished. In Brewmaster 18 reviewers miss their language and 15 more find text cut off or wrongly translated.
 
 ### Check: every complaint has an answer
 

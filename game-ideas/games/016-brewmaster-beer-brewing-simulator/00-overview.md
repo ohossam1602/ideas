@@ -84,7 +84,7 @@ The game was a finalist, not a winner, at two award shows in 2023: Gee! Awards (
 
 ## What makes it special
 
-- **Honest simulation.** The studio based its code on real brewing equations (TechRadar, 2022-10-03) and sent team members to a certificate course (Auroch Digital blog, 2023-01-16). 71 positive reviewers say that they brew or have brewed themselves, and 40 of them praise how true it is; 13 miss methods (08, point 3).
+- **Honest simulation.** The studio based its code on real brewing equations (TechRadar, 2022-10-03) and sent team members to a certificate course (Auroch Digital blog, 2023-01-16). 70 positive reviewers say that they brew or have brewed themselves, and 40 of them praise how true it is; 13 miss methods (08, point 3).
 - **No stress.** No timer, no debts, no angry guests, no game over. Even the season waits until the player opens the front door.
 - **Ingredients never run out.** Buy once, use for ever. That makes trying things free.
 - **A magazine instead of a mission list.** Every season a new issue lies by the door with two jobs, two recipes and articles about history.
@@ -114,7 +114,7 @@ The best pictures to look at first are listed in `images/index.md` under "Start 
 
 ## Who it is for
 
-- People who like to learn how things are really made. True detail (189 of 884) and learning (163) are the two things that positive review texts praise most (08).
+- People who like to learn how things are really made. True detail (190 of 884) and learning (164) are the two things that positive review texts praise most (08).
 - Real home brewers who want to try out recipes.
 - Tired people in the evening. About one of seven positive review texts calls the game calm or relaxing (128 of 884, own count).
 - It is **not** for people who want goals, speed, laughter or company.

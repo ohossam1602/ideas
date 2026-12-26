@@ -117,7 +117,7 @@ The label is the only part of the product which the player designs (`027-packagi
 
 | Platform | What is known |
 |---|---|
-| PC | Unreal Engine 4, Direct3D 11 (PCGamingWiki, 2026-02-14). Minimum card GTX 260, recommended GTX 660. Yet 27 review texts report stutter, loud fans or a falling frame rate, some with modern cards; three say that it grows with the hours or with the bottles in the room (09, point 18). 14 call the game smooth (08, point 16) |
+| PC | Unreal Engine 4, Direct3D 11 (PCGamingWiki, 2026-02-14). Minimum card GTX 260, recommended GTX 660. Yet 27 review texts report stutter, loud fans or a falling frame rate, some with modern cards; three say that it grows with the hours or with the bottles in the room (09, point 18). 15 call the game smooth (08, point 16) |
 | Xbox Series | "60 fps+" on the store page (2026-12-25). GameGrin saw short freezes when menus open (2022-12-17) |
 | PlayStation | No measurement found |
 | Switch | Simpler light, blurrier textures, small text (`016-switch-pouring-into-the-tub.jpg`, `017-switch-xray-on-the-orange-tub.jpg`, `048-switch-decorated-kitchen-corner.jpg`). The game takes 3.9 GB (Nintendo UK, 2026-12-25) |

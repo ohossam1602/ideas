@@ -8,21 +8,21 @@ The points keep their old numbers, because file 11 refers to them. **They do not
 
 | Rank | No. | Point | Negative (of 301) | Positive (of 884) | Together (of 1,185) |
 |---|---|---|---|---|---|
-| 1 | 2 | Bugs, above all with pumps, chillers and tubes | 140 | 96 | 236 |
-| 2 | 1 | Support stopped, bugs stay for ever | 101 | 20 | 121 |
+| 1 | 2 | Bugs, above all with pumps, chillers and tubes | 140 | 97 | 237 |
+| 2 | 1 | Support stopped, bugs stay for ever | 102 | 20 | 122 |
 | 3 | 3 | Too much waiting and repeating | 62 | 41 | 103 |
 | 4 | 5 | Clumsy controls and menus | 49 | 45 | 94 |
 | 5 | 4 | No scales, coarse pouring | 31 | 41 | 72 |
 | 6 | 11 | Experts miss real methods | 29 | 32 | 61 |
 | 7 | 8 | Important equipment is not explained | 32 | 21 | 53 |
-| 8 | 13 | The end of all the work is a page of numbers | 7 | 38 | 45 |
-| 9 | 6 | Jobs feel unfair | 22 | 21 | 43 |
-| 10 | 20 | Small comforts are missing | 12 | 30 | 42 |
-| 11 | 23 | It feels unfinished | 34 | 7 | 41 |
+| 8 | 13 | The end of all the work is a page of numbers | 8 | 38 | 46 |
+| 9 | 23 | It feels unfinished | 36 | 8 | 44 |
+| 10 | 6 | Jobs feel unfair | 22 | 21 | 43 |
+| 11 | 20 | Small comforts are missing | 12 | 30 | 42 |
 | 12 | 9 | "Not enough room" and dead ends | 21 | 18 | 39 |
 | 13 | 21 | My language is missing or badly set | 7 | 26 | 33 |
-| 14 | 10 | Nothing left to do, nothing at stake | 17 | 12 | 29 |
-| 15 | 17 | Too much at once for beginners | 17 | 11 | 28 |
+| 14 | 17 | Too much at once for beginners | 17 | 13 | 30 |
+| 15 | 10 | Nothing left to do, nothing at stake | 17 | 12 | 29 |
 | 16 | 18 | It runs slowly or stutters | 13 | 14 | 27 |
 | 17 | 12 | No customers, no selling | 5 | 21 | 26 |
 | 18 | 16 | Official recipes miss their own goal | 9 | 12 | 21 |
@@ -32,13 +32,13 @@ The points keep their old numbers, because file 11 refers to them. **They do not
 | 22 | 7 | The recipe is not where you need it | 10 | 6 | 16 |
 | 22 | 15 | Narrow view, no wide screens | 12 | 4 | 16 |
 
-Three more things are often said but are no points of their own. 26 negative and 10 positive texts call the game boring; the reasons they give are in points 3, 10 and 12. 12 negative ones only say that it is not for them. 6 negative and 3 positive ones find it too dear (see "Price").
+Three more things are often said but are no points of their own. 26 negative and 10 positive texts call the game boring; 17 of these 36 also name waiting, an empty end or missing customers (points 3, 10 and 12). 12 negative ones say that it is not for them; five of these name no other fault. 6 negative and 3 positive ones find it too dear (see "Price").
 
 **Over the years.** The share of positive reviews has fallen every year: 85% of the reviews written in 2022, 72% in 2023, 68% in 2024, 66% in 2025 and 64% in 2026 (own count from 1,298 reviews, 2026-12-25). No patch has come since December 2022. What changed is probably that people learned that nothing will be repaired (guess, from the reasons in the reviews). A review counts in the year in which it was first written, even if it was changed later.
 
 | Negative texts that name it | 2022 (of 77) | 2023 (of 54) | 2024 (of 67) | 2025 (of 54) | 2026 (of 49) |
 |---|---|---|---|---|---|
-| 1 Support stopped | 14 | 23 | 40 | 15 | 9 |
+| 1 Support stopped | 14 | 23 | 41 | 15 | 9 |
 | 2 Bugs of all kinds | 35 | 23 | 38 | 27 | 17 |
 | 3 Waiting and repeating | 11 | 8 | 16 | 15 | 12 |
 | 4 No scales, coarse pouring | 14 | 6 | 6 | 3 | 2 |
@@ -48,8 +48,8 @@ So bugs are named by more than a third of the unhappy in every year. The end of 
 
 ### 1. Support stopped, bugs stay for ever
 
-- **What exactly:** The last patch came on 2022-12-15, eleven weeks after release. Already on 2022-11-30 the studio had written that its team "winds down" (Steam news). Players then waited almost a year for news. About November 2023 the studio wrote (forum and Discord) that more work on the game was "no longer financially possible"; customer service would still help with workarounds, and the FAQ would be kept up (quoted in N145). The saved FAQ still speaks of version 1.0.3.3 of September 2022. Nine of these reviewers miss mods as a way out, three of them in 2025; five say that the studio fought off or silenced modders (N9, N93, N130, N183, N221). Against that stand the FAQ, which names a "modding" branch without copy protection and a modding channel on Discord, and one player who thanked the studio for mod support in November 2024 (P425).
-- **How often:** 101 negative and 20 positive texts. Two happy players answer them: the game is finished, not abandoned (P571, P723).
+- **What exactly:** The last patch came on 2022-12-15, eleven weeks after release. Already on 2022-11-30 the studio had written that its team "winds down" (Steam news). Players then waited almost a year for news. About November 2023 the studio wrote (forum and Discord) that more work on the game was "no longer financially possible"; customer service would still help with workarounds, and the FAQ would be kept up (quoted in N145). The saved FAQ still speaks of version 1.0.3.3 of September 2022. Nine of these reviewers miss mods as a way out, three of them in 2025; four say that the studio fought off or silenced modders (N9, N93, N130, N221), and one that it will not open the game for modding (N183). Against that stand the FAQ, which names a "modding" branch without copy protection and a modding channel on Discord, and one player who thanked the studio for mod support in November 2024 (P425).
+- **How often:** 102 negative and 20 positive texts. Two happy players answer them: the game is finished, not abandoned (P571, P723).
 - **Reason:** People feel left alone with a paid product. The silence made it worse than the decision itself: one writes that the studio took bug reports and promised repairs for eleven months, and then came the full stop (N130).
 - **Quotes:** "The devs gave up supporting this game a little less than a year after release." (N271) And, from a positive review: "It's an interesting game, but abandoned and never got to where people wanted it." (P628)
 - **For a new game:** Plan money and people for a year of repairs before release. Release smaller, finish it, and say openly on what date the work ends and in what state the game will be. On that day hand fans open tools, not a closed door.
@@ -57,7 +57,7 @@ So bugs are named by more than a third of the unhappy in every year. The end of 
 ### 2. Bugs, above all with pumps, chillers and tubes
 
 - **What exactly:** The equipment for which players save their tokens has the most stubborn faults. Pumps keep humming after they are put away. Chillers lose wort or leak water into it. Tubes are drawn only as two end pieces and a dotted line, and they float in the air after loading. The studio repaired a good part between 2022-10-03 and 2022-12-15: coolers that removed all bitterness, transfers broken by a time skip, pumps joined "in a certain way", a sink tap that a pump had put out of order. The table below shows what is mended and what is not. In January 2026 a player could not pass a story goal with the basic wort plate chiller until they took the pump out of the line (comments under a Steam guide, translated).
-- **How often:** bugs of all kinds in 140 negative and 96 positive texts, the most frequent complaint on both sides. 33 negative and 32 positive ones name pumps, chillers or tubes; 14 and 6 report crashes, freezes or a game that does not start. Others say that the coolers work when joined in the right order and without a pump (comments under a Steam guide, 2025 and 2026).
+- **How often:** bugs of all kinds in 140 negative and 97 positive texts, the most frequent complaint on both sides. 29 negative and 33 positive ones name pumps, chillers or tubes; 14 and 6 report crashes, freezes or a game that does not start. Others say that the coolers work when joined in the right order and without a pump (comments under a Steam guide, 2025 and 2026).
 - **Reason:** A better tool that ruins an hour of work turns pride into anger. Some go back to the simplest tool.
 - **Quotes:** "If you don't turn a pump off before picking it up, the sound will keep playing, FOREVER." (P869) And: "a pump adding water to a disconnected tank, ruining the batch" (N177).
 - **For a new game:** Every upgrade must be safer and nicer than the tool before it. Test the last hours of the game as much as the first. Fewer machines, all of them perfect.
@@ -73,7 +73,7 @@ So bugs are named by more than a third of the unhappy in every year. The end of 
 ### 4. No scales, coarse pouring
 
 - **What exactly:** The recipe says 21.00 litres or 45 grams, yet there is no scale and no measuring cup. Pouring is done by tilting with the mouse wheel or shoulder buttons, in coarse steps. A setting called "pouring sensitivity" exists in the accessibility menu and starts at 2x; one reviewer found that lowering it makes pouring much finer (P869). No other review names it.
-- **How often:** 31 negative and 41 positive texts, more than half of them from 2022. Among happy players it is one of the four most frequent complaints, together with bugs, clumsy controls and waiting. 13 texts also miss a timer or an alarm.
+- **How often:** 31 negative and 41 positive texts, more than half of them from 2022. Among happy players it is one of the four most frequent complaints, together with bugs, clumsy controls and waiting. 13 texts miss a timer or an alarm; nine of them complain about pouring as well.
 - **Reason:** The game asks for grams and gives the player a bucket. A miss feels like the fault of the game.
 - **Quotes:** "It lacks very simple equipment, such as scales or any measuring device." (N47) And, from a positive review: "I have frickin measuring cups to prevent this mistake in real life!" (P436)
 - **For a new game:** The tool must be as exact as the target. Give scoops, cups, a scale that slows the flow near the target, and a wide green zone. Then make exact pouring a pleasure in itself.
@@ -88,7 +88,7 @@ So bugs are named by more than a third of the unhappy in every year. The end of 
 
 ### 6. Jobs feel unfair
 
-- **What exactly:** Later jobs ask for very narrow values: at least five flavours of a given strength, two flavours that differ by one point at most, a certain strength and style at once. Hidden decimals decide: the studio mended the rounding on the tasting page (2022-10-27) and in style matches (2022-12-15), but a value shown as 1 and counted as 0.999 was still reported in June 2023. Some jobs could not be finished at all until the patch of 2022-10-14; jobs judged wrongly are still reported in 2024 and 2025. Some of the numbers cannot be seen: flavours too small to be listed still count against a rule that wants all of them inside a band (Steam reviews, 2022 and 2024, translated). One job of this kind, Bold Decision (translated), wants all tastes between 1 and 4; a player writes that their recipe met it and it still did not count (comment under a Steam guide), and another player's save named, in Russian, PLEASE has it as the open job (074).
+- **What exactly:** Later jobs ask for very narrow values: at least five flavours of a given strength, two flavours that differ by one point at most, a certain strength and style at once. Hidden decimals decide: the studio mended the rounding on the tasting page (2022-10-27) and in style matches (2022-12-15), but a value shown as 1 and counted as 0.999 was still reported in June 2023. Some jobs could not be finished at all until the patch of 2022-10-14; jobs judged wrongly are still reported from 2024 to 2026. Some of the numbers cannot be seen: flavours too small to be listed still count against a rule that wants all of them inside a band (Steam reviews, 2022 and 2024, translated). One job of this kind, Bold Decision (translated), wants all tastes between 1 and 4; a player writes that their recipe met it and it still did not count (comment under a Steam guide), and another player's save named, in Russian, PLEASE has it as the open job (074).
 - **How often:** 22 negative and 21 positive texts, mostly from players with many hours: half of the negative ones had played more than 21 hours when they wrote, half of the positive ones more than 40.
 - **Reason:** The jobs stop asking for a good drink and start asking for numbers that no real drink has.
 - **Quotes:** "the game expects you to brew beers that aren't beers" (N72). And: "Following recipes to the letter often results in failed objectives" (N189).
@@ -105,7 +105,7 @@ So bugs are named by more than a third of the unhappy in every year. The end of 
 ### 8. Important equipment is not explained
 
 - **What exactly:** The mash tun, the pumps and the chillers come with a line of text and no demonstration. A few players get stuck in the first tutorial, because it waits for one exact action. Patches of 2022-10-07 and 2022-12-15 mended parts of it; people stuck there at "not enough room" still wrote in 2023, 2024 and 2026.
-- **How often:** 32 negative texts, 7 of them stuck in the first lesson, and 21 positive ones. Almost as often the opposite is praised: 41 positive texts call the first steps easy or well led (08, point 19).
+- **How often:** 32 negative texts, 6 of them stuck in the first lesson, and 21 positive ones. Almost as often the opposite is praised: 41 positive texts call the first steps easy or well led (08, point 19).
 - **Reason:** The first beer is led by the hand, and the second, much harder method is not.
 - **Quotes:** "This is a fun little simulator until you get to the Mash Tun." (N16) And: "it doesnt explain how to use half the equipment" (N43).
 - **For a new game:** Each new machine gets its own two-minute lesson with a small safe test batch. Every tutorial step must also accept the clever way and offer *skip* and *do it again*.
@@ -145,7 +145,7 @@ So bugs are named by more than a third of the unhappy in every year. The end of 
 ### 13. The end of all the work is a page of numbers
 
 - **What exactly:** After an hour of work the glass stands on a table and a sheet lists strength, bitterness and a match in percent. Nobody lifts the glass, and nobody can taste it.
-- **How often:** 7 negative and 38 positive texts. 36 of these 45 are no more than the joke or sigh that one cannot drink it; the others miss a reward at the end.
+- **How often:** 8 negative and 38 positive texts. 34 of these 46 are no more than the joke or sigh that one cannot drink it; the others miss a reward at the end.
 - **Reason:** The result has no witness. The studio also kept drinking out of the picture on purpose.
 - **Quotes:** "This game manages to be more complicated than actually brewing beer, and you don't even get beer at the end." (N267)
 - **For a new game:** With a clean product this problem is solved at once: a child, a neighbour or a grandmother may taste, pull a face, laugh and ask for more.
@@ -177,7 +177,7 @@ So bugs are named by more than a third of the unhappy in every year. The end of 
 ### 17. Too much at once for beginners
 
 - **What exactly:** Eight standard flavours, dozens of notes, gravity, bitterness units, colour units, gas volumes, and two brewing methods within the first hours.
-- **How often:** 17 negative and 11 positive texts. Half of the negative ones were written within the first hour, and five of them are marked as refunded.
+- **How often:** 17 negative and 13 positive texts. Half of the negative ones were written within the first hour, and five of them are marked as refunded.
 - **Reason:** The words come from the trade and appear before the player has a feeling for them.
 - **Quotes:** "my brain went moosh just within the tutorial" (N226).
 - **For a new game:** Start with two values that everybody knows, such as sweet and sour, and add one new value every few batches.
@@ -185,7 +185,7 @@ So bugs are named by more than a third of the unhappy in every year. The end of 
 ### 18. It runs slowly or stutters
 
 - **What exactly:** The picture stutters, fans get loud, menus hang when opened. Three reviewers say that it grows with playing time or with the bottles on display (N145, P532, P854). Patches of 2022-10-07, 2022-10-27 and 2022-12-15 improved the speed, yet complaints go on until December 2026.
-- **How often:** 13 negative and 14 positive texts, and 14 others praise how well it runs (08, point 16). Crashes are counted under point 2.
+- **How often:** 13 negative and 14 positive texts, and 15 others praise how well it runs (08, point 16). Crashes are counted under point 2.
 - **Reason:** Probably every bottle and vessel stays fully simulated (guess).
 - **Quotes:** "the fans on your computer are going to sound like a goddamned jet engine" (N145).
 - **For a new game:** Test a save with 300 finished products on the weakest target machine every week.
@@ -208,8 +208,8 @@ So bugs are named by more than a third of the unhappy in every year. The end of 
 
 ### 21. My language is missing or badly set
 
-- **What exactly:** The game speaks eight languages. Turkish, Korean, Japanese, Ukrainian and Italian players ask for theirs, and all the teaching is text. Those who have their language complain too: Chinese text runs off the page or misses signs, only two label fonts know Chinese, and some trade words are wrong. In one contest the Russian text mixes up "no more than" and "no less than", which cost a player the batch (P689, translated). The patch of 2022-12-15 "fixed various localisation issues"; three of these complaints are newer (P689, N249, P874).
-- **How often:** 7 negative and 26 positive texts, and 3 of the short reviews. Of the texts, 19 miss their own language (seven of them Turkish) and 14 name a bad translation or text that is cut off.
+- **What exactly:** The game speaks eight languages. Turkish, Korean, Japanese, Ukrainian and Italian players ask for theirs, and all the teaching is text. Those who have their language complain too: Chinese text runs off the page or misses signs, only two label fonts know Chinese, and some trade words are wrong. In one contest the Russian text mixes up "no more than" and "no less than", which cost a player the batch (P689, translated). The patch of 2022-12-15 "fixed various localisation issues"; four of these complaints are newer (N80, P689, N249, P874).
+- **How often:** 7 negative and 26 positive texts, and 3 of the short reviews. Of the texts, 18 miss their own language (seven of them Turkish) and 15 name a bad translation or text that is cut off.
 - **Reason:** A game that teaches by reading is closed to those who cannot read it. This hits people who want to like it, as the many positive votes show.
 - **Quotes:** "The game is very meditative, the only thing missing is the Ukrainian language." (P669)
 - **For a new game:** Teach with pictures and colours first and with words second; keep texts short; have a native speaker of the trade read each language, and test every page with the longest text.
@@ -225,8 +225,8 @@ So bugs are named by more than a third of the unhappy in every year. The end of 
 ### 23. It feels unfinished
 
 - **What exactly:** Reviewers write that a full release feels like early access: half-baked, unpolished, too little in it. It is a verdict on the whole and mostly goes with bugs (point 2) or the end of support (point 1).
-- **How often:** 34 negative and 7 positive texts; 26 of the negative ones also name bugs or the end of support.
-- **Reason:** The word "full release" sets the measure. Two say that they would have forgiven the same state in an open early access (N26, N109).
+- **How often:** 36 negative and 8 positive texts; 27 of the negative ones also name bugs or the end of support.
+- **Reason:** The word "full release" sets the measure. Three say that they would have judged the same state more mildly in an open early access (N22, N26, N109).
 - **Quotes:** "It feels more like an Early Access game, rather than a full release." (N23)
 - **For a new game:** Name the state honestly in the shop. Cut content until what remains is polished.
 
@@ -236,7 +236,7 @@ So bugs are named by more than a third of the unhappy in every year. The end of 
 
 | Bug as players describe it | State |
 |---|---|
-| Pump or other tool keeps sounding after it is off, and several add up | 17 texts, all from April 2023 to October 2026 and none of the 521 written in 2022. So it probably came with the last patch of 2022-12-15, which also added "Various audio SFX" (guess). Never repaired |
+| Pump or other tool keeps sounding after it is off, and several add up | 19 texts, all from April 2023 to October 2026 and none of the 521 written in 2022. So it probably came with the last patch of 2022-12-15, which also added "Various audio SFX" (guess). Never repaired |
 | Counterflow and plate chillers remove bitterness and flavour | Fixed in 1.0.4.7 (2022-10-07), reported again in February 2024 |
 | Chiller plus pump: nothing flows, or water runs into the wort | Reported until 2026; no patch note names it |
 | Skipping days during a transfer spoils it | Fixed in 1.0.4.7 (2022-10-07) |
@@ -279,8 +279,8 @@ The middle column is counted: half of the negative reviewers who name the reason
 | Clumsy controls (5) | 1.4 hours | too many clicks, menus that hide each other |
 | Waiting and repeating (3) | 2.2 hours | slow tap, every batch feels the same |
 | Not explained (8), not enough room (9) | 3.5 hours | the mash tun is not explained; pouring is refused |
-| Pumps, chillers, tubes (2) | 12.9 hours | the best equipment ruins batches |
-| Support stopped (1) | 13.2 hours | no repair is coming |
+| Pumps, chillers, tubes (2) | 9.5 hours | the best equipment ruins batches |
+| Support stopped (1) | 13.1 hours | no repair is coming |
 | Jobs unfair (6) | 21.6 hours | numbers get too narrow or are judged wrongly |
 
 That these reasons made them stop is a guess; the reviews say what they disliked and how long they had played.

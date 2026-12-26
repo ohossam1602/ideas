@@ -101,7 +101,7 @@ No picture was found of the catalogue, the Recipe Creator, the Brewpedia or the 
 | Width of view (field of view) | Not adjustable; some players feel sick |
 | 21:9 screens | Not supported properly. The safe-zone slider (patch of 2022-10-07) did not cure it for one player in July 2024 (09, point 15) |
 | Left-handed play | One reviewer complains (2022-10) |
-| Languages | 8. 19 review texts miss their own (Turkish, Japanese, Korean, Ukrainian, Italian), and three of these players gave the game back for it; 14 find the translation bad or cut off (09, point 21) |
+| Languages | 8. 18 review texts miss their own (Turkish, Japanese, Korean, Ukrainian, Italian), and three of these players gave the game back for it; 15 find the translation bad or cut off (09, point 21) |
 
 ## 7. Saving
 

@@ -1,6 +1,6 @@
 # Brewmaster: Beer Brewing Simulator: Sound and music
 
-No video or sound file was downloaded for this manual. The file is based on posts of the studio, press texts and all reviews that speak about sound: 21 texts praise the music or the sounds, 17 report a tool that never stops sounding, three find the game too quiet (own count in 1,185 texts). A podcast episode of the studio about the "perfect pour" exists, but only as audio without a text version.
+No video or sound file was downloaded for this manual. The file is based on posts of the studio, press texts and all reviews that speak about sound: 21 texts praise the music or the sounds, 19 report a tool that never stops sounding, three find the game too quiet (own count in 1,185 texts). A podcast episode of the studio about the "perfect pour" exists, but only as audio without a text version.
 
 ## 1. The idea
 
@@ -52,7 +52,7 @@ None. Letters are not read aloud. The PlayStation store lists "English" as voice
 
 ## 6. The pump that never stops
 
-Seventeen reviewers describe this fault, 14 of them for the pump by name (own count). All wrote between April 2023 and October 2026; none of the 521 texts of 2022 mentions it. So it probably came with the last patch of 2022-12-15, which among other things added "Various audio SFX" (guess).
+Nineteen reviewers describe this fault, 14 of them for the pump by name (own count). All wrote between April 2023 and October 2026; none of the 521 texts of 2022 mentions it. So it probably came with the last patch of 2022-12-15, which among other things added "Various audio SFX" (guess).
 
 - If a pump is picked up while running, its hum never ends, not even in the cupboard.
 - Switched on again, it hums twice, "with twice the volume" (N161, 2024-05).

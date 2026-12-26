@@ -8,32 +8,32 @@ The points keep their old numbers, because file 11 refers to them; they are orde
 
 | Rank | No. | Point | Positive (of 884) | Negative (of 301) | Together (of 1,185) |
 |---|---|---|---|---|---|
-| 1 | 3 | It feels true, even to people who do it for real | 189 | 20 | 209 |
-| 2 | 1 | You learn how a real craft works | 163 | 15 | 178 |
-| 3 | 5 | You may mix anything and something comes out | 131 | 13 | 144 |
+| 1 | 3 | It feels true, even to people who do it for real | 190 | 20 | 210 |
+| 2 | 1 | You learn how a real craft works | 164 | 15 | 179 |
+| 3 | 5 | You may mix anything and something comes out | 132 | 13 | 145 |
 | 4 | 2 | It is calm, nothing hurries you | 128 | 8 | 136 |
 | 5 | 13 | Time flies | 58 | 0 | 58 |
-| 6 | 9 | The magazine with its two jobs, two recipes and articles | 53 | 6 | 59 |
+| 6 | 9 | The magazine with its two jobs, two recipes and articles | 54 | 6 | 60 |
 | 7 | 19 | An easy start | 41 | 1 | 42 |
 | 8 | 18 | The house and the whole picture look good | 40 | 21 | 61 |
 | 8 | 6 | The liquid, the foam and the glass look delicious | 40 | 1 | 41 |
 | 10 | 14 | It brings people to a real hobby | 39 | 2 | 41 |
-| 11 | 7 | Hitting the target after many tries feels great | 34 | 1 | 35 |
+| 11 | 7 | Hitting the target after many tries feels great | 35 | 1 | 36 |
 | 12 | 15 | The price, above all in a sale | 32 | 2 | 34 |
 | 13 | 8 | Your own name, label, bottle and glass | 29 | 6 | 35 |
 | 14 | 10 | The dull and dirty work is left out | 27 | 3 | 30 |
 | 15 | 11 | You cannot really fail | 20 | 2 | 22 |
-| 16 | 17 | The idea itself | 19 | 47 | 66 |
+| 16 | 17 | The idea itself | 19 | 50 | 69 |
 | 17 | 4 | It works even for people who do not like the product | 17 | 1 | 18 |
 | 18 | 12 | A house of your own to furnish | 16 | 0 | 16 |
-| 19 | 16 | It runs well, on small machines too | 14 | 0 | 14 |
+| 19 | 16 | It runs well, on small machines too | 15 | 0 | 15 |
 
 Smaller praise without a point of its own: the variety of ingredients, styles and tools (22 positive texts), music and sound (18, see 06), the studio's care (17), the story and its friends (15, see 05), and the controls (12, against 45 happy players who find them clumsy, see 09, point 5). 272 positive texts recommend or like the game with no reason for it or besides other reasons, and 145 hold only a joke or a remark.
 
 ### 1. You learn how a real craft works
 
 - **What exactly:** The steps are the real ones: water, malt, heat, hops, cooling, yeast, waiting. Each ingredient and each vessel has an effect that shows in numbers (colour, bitterness, strength, sugar, flavour notes). An in-game reference book (Brewpedia) and magazine articles explain the words.
-- **How often:** 163 positive and 15 negative texts, the second most frequent praise, in many languages.
+- **How often:** 164 positive and 15 negative texts, the second most frequent praise, in many languages.
 - **Reason:** People feel that their play time was not wasted. They leave with a new way to look at something they already know from daily life.
 - **Quotes:** "I have probably learned more about Beer in the last hour than I have in the last 20 years drinking it." (P33) And: "the game teaches the process of brewing and what each ingredient and piece of equipment does, rather than just tell you what to do" (P138).
 - **For a new game:** Choose a craft that people see every day but do not understand (soda, chocolate, cheese, hot sauce, tea, bread). Teach by doing: one new fact per batch, shown at the moment when it matters.
@@ -49,7 +49,7 @@ Smaller praise without a point of its own: the variety of ingredients, styles an
 ### 3. It feels true, even to people who do it for real
 
 - **What exactly:** Players call the brewing realistic, detailed and true to life. Home brewers, a former ale brewer, a distiller, a winemaker and a brewing student write that the process, the order of steps and most numbers fit. Some try out their real recipes in the free mode first.
-- **How often:** 189 positive and 20 negative texts, the most frequent praise of all. 71 positive and 17 negative reviewers say that they brew or have brewed themselves; 40 and 4 of them praise the realism, while 13 and 10 miss methods (09, point 11).
+- **How often:** 190 positive and 20 negative texts, the most frequent praise of all. 70 positive and 17 negative reviewers say that they brew or have brewed themselves; 40 and 4 of them praise the realism, while 13 and 10 miss methods (09, point 11).
 - **Reason:** The studio learned the craft first: a certificate course, visits to a brewery, and one team member who tasted about 500 beers (Auroch Digital blog, 2023-01-16). Experts then speak for the game, and beginners trust them.
 - **Quotes:** "As one who has home-brewed as a hobby, this is as realistic as it gets." (P196) And: "I've found it actually useful to test out recipes in free play mode" (P11).
 - **For a new game:** Spend the first weeks with a real confectioner, soda maker or cheese maker. Put the ten things only an insider knows into the game.
@@ -65,7 +65,7 @@ Smaller praise without a point of its own: the variety of ingredients, styles an
 ### 5. You may mix anything and something comes out
 
 - **What exactly:** Any grain, fruit, spice, sugar, honey, coffee or cocoa can go into any vessel at any time. The simulation works out a colour, a strength and flavours, and gives the result a style name or none.
-- **How often:** 131 positive and 13 negative texts.
+- **How often:** 132 positive and 13 negative texts.
 - **Reason:** The rules are systems, not a list of allowed recipes. So players set themselves their own jokes and goals.
 - **Quotes:** "it's also very fun to experiment and see how small changes to things make differences" (P166). And: "I gave them a bucket of mead instead of beer and got the job completed." (P191)
 - **For a new game:** Build a small set of honest rules (sweet, sour, bitter, colour, fizz, thickness) and never forbid a mix. A strange result must still get a name, a picture and a place on the shelf.
@@ -80,8 +80,8 @@ Smaller praise without a point of its own: the variety of ingredients, styles an
 
 ### 7. Hitting the target after many tries feels great
 
-- **What exactly:** A job asks for a colour, a bitterness, a style. The player tunes the recipe and at last all ticks are green. Many also speak simply of the satisfaction when a batch has turned out well.
-- **How often:** 34 positive texts and 1 negative one.
+- **What exactly:** A job asks for a colour, a bitterness, a style. The player tunes the recipe and at last all ticks are green. Others speak simply of the satisfaction when a batch has turned out well.
+- **How often:** 35 positive texts and 1 negative one.
 - **Reason:** The numbers are visible, so progress is visible. The win comes from understanding and not from luck.
 - **Quotes:** "I felt so accomplished finally making an American Pale Ale." (P184) And: "the feeling of accomplishment of getting your brews just right is really great!" (P198)
 - **For a new game:** Show the target and the present value side by side at every moment, so that "nearly" already feels good.
@@ -97,7 +97,7 @@ Smaller praise without a point of its own: the variety of ingredients, styles an
 ### 9. The magazine with its two jobs, two recipes and articles
 
 - **What exactly:** Each season a magazine lies at the front door. It holds two jobs, two recipes, letters, articles on history and craft, later adverts of local breweries and the yearly competitions.
-- **How often:** 53 positive and 6 negative texts praise the jobs, the articles or the reference book.
+- **How often:** 54 positive and 6 negative texts praise the jobs, the articles or the reference book.
 - **Reason:** Menus become a thing in the world that one looks forward to. New content arrives like post.
 - **Quotes:** "i love all the fun facts in the articles that you get in the magazines each season" (P678). And: "I love the little missions you get with the magazine at the beginning of each season" (P314).
 - **For a new game:** Keep the idea of new goals arriving as post, in our own form (for example a crate with a note, or a market board). Keep texts short and with a joke or a surprising fact.
@@ -124,7 +124,7 @@ Smaller praise without a point of its own: the variety of ingredients, styles an
 - **How often:** 16 positive texts.
 - **Reason:** It gives tokens a use and fills the waiting time. The room shows what one has achieved.
 - **Quotes:** "I didn't expect there to be so much decorating and I LOVE decorating" (P113).
-- **For a new game:** Let the workplace itself change too. Players miss moving cupboards, sink and stove, and restyling walls and floors.
+- **For a new game:** Let the workplace itself change too. One player would like to move the appliances and the storage and to change the look of walls and floors (P539); another wants more ways to change the brewhouse (P773).
 
 ### 13. Time flies
 
@@ -146,14 +146,14 @@ Smaller praise without a point of its own: the variety of ingredients, styles an
 
 - **What exactly:** Full price is $17.99. In sales it has gone down to $2.69 (Steam, 2026-12-25).
 - **How often:** 32 positive and 2 negative texts call it a fair price or worth the money. 12 positive and 8 negative ones advise to buy only in a sale (09, "Price"); a few say both.
-- **Reason:** 10 to 25 hours for a few dollars feels fair, bugs and all. At full price fewer people agree.
+- **Reason:** 10 to 25 hours for a few dollars feels fair, bugs and all.
 - **Quotes:** "With the current sale (For roughly $3) I'd say it's certainly worth it." (P784)
 - **For a new game:** Price it honestly for its size. A small game with 15 good hours is better than a dearer one with 30 uneven hours (guess).
 
 ### 16. It runs well, on small machines too
 
 - **What exactly:** Players call the game smooth and well optimised, and some play it on the Steam Deck. The studio also lists it as Deck compatible (Auroch Digital FAQ, read 2026-12-25).
-- **How often:** 14 positive texts; 4 of them name the Steam Deck. One of these could not type names or save there (P137, October 2022). More say the opposite: 14 positive and 13 negative ones report stutter (09, point 18).
+- **How often:** 15 positive texts; 4 of them name the Steam Deck. One of these could not type names or save there (P137, October 2022). More say the opposite: 14 positive and 13 negative ones report stutter (09, point 18).
 - **Reason:** Slow, calm play without quick aiming suits a small screen and a sofa.
 - **Quotes:** "works almost flawlessly on that system" (P187).
 - **For a new game:** This genre fits handhelds and phones well. Test typing, small text and one-hand play early.
@@ -161,7 +161,7 @@ Smaller praise without a point of its own: the variety of ingredients, styles an
 ### 17. The idea itself
 
 - **What exactly:** Reviewers praise the concept or its potential, often in the same breath as their complaint, and some add that no other game does it.
-- **How often:** 19 positive and 47 negative texts. It is the most frequent praise among the unhappy: one in six of them says that the idea is good, and 35 of these 47 also name bugs or the end of support.
+- **How often:** 19 positive and 50 negative texts. It is the most frequent praise among the unhappy: one in six of them says that the idea is good, and 37 of these 50 also name bugs or the end of support.
 - **Reason:** A craft that everybody knows and nobody has made a careful game of sells itself. The buyers came for the idea and were lost by the execution.
 - **Quotes:** "Good idea, terrible implementation." (N260) And: "Brilliant and original concept, worth a buy for that alone" (P630).
 - **For a new game:** The place is still open. A clean craft game with the same depth and without these faults would meet people who have been waiting for it.
