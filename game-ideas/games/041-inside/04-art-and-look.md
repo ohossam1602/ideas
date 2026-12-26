@@ -54,7 +54,7 @@ Our estimates by eye from official and press pictures; read them as about right,
 
 | Colour | Values (measured by us) | Meaning | Picture |
 |---|---|---|---|
-| Dull red | shirt in light #a65650 to #b45d59, in shade #5d191c; logo and menu #581011 | me: hero, title, menu | `018-chicks-follow-the-boy.jpg`, `002-main-menu.jpg` |
+| Dull red | shirt in light #a65650 to #b45d59, in shade #5d191c; logo and menu #581011 | me: hero, title, menu | `025-patch-of-light-in-the-hall.jpg`, `026-pushing-the-safe.jpg`, `002-main-menu.jpg` |
 | Warm yellow | helmet lamps #986720 to #e9b655; walkway #b8c384 | can be used, controls others, or leads to a secret | `048-mine-gate-in-lamplight.jpg`, `037-yellow-walkway.jpg`, `027-orb-4-yellow-cable.jpg` |
 | Bright red-orange | button #c34c3d to #ff7f61; block lamps #ad1d12 to #f34723 | important: press, or beware | `058-red-button-under-water.jpg`, `070-hall-of-tethers.jpg` |
 | Cold white | floodlight #afc7d6 to #d5e9f2 | being seen, death | `013-swimming-under-the-floodlight.jpg`, `033-two-sentry-lamps.jpg` |
@@ -82,7 +82,7 @@ One player writes that the red shirt works like the girl's coat in "Schindler's 
 | Tank window (`075-scientists-at-the-tank.jpg`) | #101419 (30), #010102 (28), #1a1f26 (17), #9ba9b0 (under 1) |
 | Cafeteria (`080-creature-in-the-cafeteria.jpg`) | #2a333a (49), #1f252a (17), #40474a (16), #c6c8c1 (5) |
 
-**Rhythm of colour over the game:** cold night, one warm sunrise after the first helmet, dusty city, cold hall, black water, one green hall (#465546 to #596e5b, `044-rocket-box-in-the-green-hall.jpg`), brown mine, pale bridge, blue-green base, clean cool facility, at last soft green and gold. Each warm or green moment is short and is remembered for it. Some players still find it one long grey (N634, N644, N1073; see 09-9).
+**Rhythm of colour over the game:** cold night, one first warm light with the first helmet, dusty city, cold hall, black water, one green hall (#465546 to #596e5b, `044-rocket-box-in-the-green-hall.jpg`), brown mine, pale bridge, blue-green base, clean cool facility, at last soft green and gold. Each warm or green moment is short and is remembered for it. Some players still find it one long grey (N634, N644, N1073; see 09-9).
 
 ## 5. Light
 

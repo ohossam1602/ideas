@@ -36,7 +36,7 @@
 ## 3. The story from beginning to end
 
 1. **Forest and lake.** A boy of about ten to twelve (Gamepressure) slides down a rock. Masked men drive lorries with people through the night. When they see him, they shoot or let dogs loose. He leaps from a cliff into a lake and slips by under their floodlight.
-2. **Farm.** Cornfield, rain, heaps of dead pigs. Chicks run after him. A mad pig with a worm attacks; when he pulls the worm out, the pig is quiet. Then he hangs in a helmet for the first time and makes four people lift a gate. While he does so, the sun rises over the wasteland.
+2. **Farm.** Cornfield, rain, heaps of dead pigs. Chicks run after him. A mad pig with a worm attacks; when he pulls the worm out, the pig is quiet. Then he hangs in a helmet for the first time and makes four people lift a gate. While he does so, the light behind the hall slowly grows warm, as if the sun came out from behind the clouds (Playdead blog); over the wasteland after it the sky is brighter.
 3. **Dead city.** Empty flats, a safe that breaks the floor. Outside grey people march in a row, far away. A broken sign of big letters stands on the roofs. In a hall two robots with searching lamps guard a lift.
 4. **The queue.** He falls into the middle of the row. Cameras and a lamp count and test: walk, stop, jump, turn. Families look on. He has to be one of them. A dog smells the difference and he runs.
 5. **Factory.** Hats that steer people who steer people. A dock with a submarine.
@@ -44,9 +44,9 @@
 7. **Mine.** The helmet breaks off its cable and stays on his head. Here a crowd is with him for the first time: they walk behind him, catch him, throw him (it happens again in the facility, point 10; 02, scenes 11.6 to 11.9). A door opens only when twenty stand on the scale; he even drags a dead one there. Behind the door he goes on alone, without helmet and friends.
 8. **Bridge.** Every few seconds a wave rolls through a giant hall and tears apart whatever stands in the open. In the room with the blast door the boy passes dummies (Prima); a player describes them as tied to chairs and takes it for a test of how strong the wave is (P150, Chinese). We learn no reason.
 9. **Flooded base.** The being in the water hunts him. At last a chain breaks, it catches him, sinks with him and fastens a device to his body (Wikipedia). One player describes it like a mother: one arm holds him like a child, the other hand brings a glimmering ball near (P299). He lies as if dead, wakes and can breathe under water. From now on he also moves grey people **without** a helmet.
-10. **Entrance.** Clean halls, water above the heads, deformed bodies on cables. At the gate a visitor lets a child look at the cages. The deformed people help him through the last heavy door and gather round him in the lift; whoever waits sees one of them stroke his head (P549, P713, P826).
+10. **Entrance.** Clean halls, water above the heads, deformed bodies on cables. At the gate a visitor lets a child look at the cages. The deformed people help him through the last heavy door and ride in the lift with him. Whoever stands still among the grey people sees one of them stroke his head: P299 tells it of the crowd in the mine (point 7), P549 and P826 of a lift, without saying which.
 11. **Facility.** Nobody hunts him any more. Office workers run past him to a window. Whoever passes behind them sees it too: something floats in a giant tank. He climbs in, dives and pulls off helmets that are fixed to it.
-12. **The Huddle.** The ball of bodies sucks him in. From now on the player is all of them. It breaks out, rolls through offices, breaks walls, crushes a man in a suit. Staff run away; others open doors, light a box, hold a crane. A trap with water catches it once more. It finds the wall behind which daylight waits, breaks it, rolls down a hill and stops on a green shore in a ray of sun. It breathes. The picture stays. Then the names of the makers.
+12. **The Huddle.** The ball of bodies sucks him in. From now on the player is all of them. It breaks out, rolls through offices, breaks walls, crushes the man in the high office. Staff run away; others open doors, light a box, hold a crane. A trap with water catches it once more. It finds the wall behind which daylight waits, breaks it, rolls down a hill and stops on a green shore in a ray of sun. It breathes. The picture stays. Then the names of the makers.
 
 **What makes the end sting:** the same shore stood as a model with a lamp in a glass display inside the building (`078-creature-in-front-of-the-coast-model.jpg` and `084-last-picture-at-the-shore.jpg`; Game Informer, 2016-07-04). Whoever saw it asks whether the freedom is real.
 
@@ -85,7 +85,7 @@ The scene lasts only moments, yet about 17 % of the positive reviews discuss who
 ### The grey people ("husks")
 
 - **Looks:** adults in work clothes, with hanging head and arms (`031-alley-with-marching-people.jpg`). Unmoved they stand or lie like dropped clothes.
-- **Manner:** they walk in step, imitate, lift, throw and catch. Without a helmet near they do nothing. Some small signs of more: they stretch their arms to catch him; the ones from the hanging water stroke his head.
+- **Manner:** they walk in step, imitate, lift, throw and catch. Without a helmet near they do nothing. Some small signs of more: they stretch their arms to catch him, and one strokes his head when he stands still among them (see section 3, point 10).
 - **Role:** first a horror, then a tool, then the only company. Their fall back into nothing after the mine is a quiet blow. "They are tools" writes a player who had felt warm among them a moment earlier (sense of P299).
 - Usual names: zombies, drones, "dull ones" (Gamepressure), humanoids (Prima).
 
@@ -129,7 +129,7 @@ The scene lasts only moments, yet about 17 % of the positive reviews discuss who
 
 ### Chicks and pigs
 
-- The chicks follow the boy, trust him and are shot through a machine by the player. Many players are sorry: "I'm too much of an animal lover" (N310). Others stay with them: one let the boy stand among the chicks for good, so that nobody would steer him any more (P743).
+- The chicks follow the boy, trust him and are shot through a machine by the player. Several players feel sorry or guilty (N310, P150, P299, P868): "I'm too much of an animal lover" (N310). Others stay with them: one let the boy stand among the chicks for good, so that nobody would steer him any more (P743).
 - The pigs show in one scene what the whole game is about: a mad body, something in it that steers, and a calm animal when it has been pulled out.
 
 ### The player
@@ -154,7 +154,7 @@ The title is "Inside"; one player turns it into a motto: "Always INSIDE, never e
 - Earnest, cold, slow; nothing winks at the player.
 - Yet there is a black humour in it: a child hides among zombies by hopping; a ball of flesh gets a door opened politely; a manager behind a potted plant. Kotaku calls the game a "pitch-black joke that takes three and a half hours to tell".
 - Surprise is the second engine: masked men, pig with worm, shooting chicks, dancing with the row, water ghost, ball of flesh. "Everything gets weirder and weirder" writes even a negative reviewer (N9).
-- Warmth comes in tiny amounts: chicks, a hand on the head, little fish that swim with him (P625), the sun after the first helmet. Because it is so rare, players remember it for years.
+- Warmth comes in tiny amounts: chicks, a hand on the head, little fish that swim with him (P625), the sun after the first helmet. Because it is so rare, each of these moments stands out.
 
 ## 9. What players and press make of it
 
@@ -170,7 +170,7 @@ The title is "Inside"; one player turns it into a motto: "Always INSIDE, never e
 
 **Praise:** about 44 % of the positive reviews name the wordless story as a reason (our count). The most helpful review of our collection says the game tells much "without saying anything at all" (P77, 4,422 votes).
 
-**Blame:** about 40 % of the negative reviews name story or ending, more than any other point. "All questions, zero answers!" (N55). The best sentence about it: "A mystery is a promise: Patient and observant players will be rewarded with story and meaning." (N757). Another player calls the world "a thematic stage for a message" rather than a living place (P849).
+**Blame:** about 45 % of the negative reviews name story or ending, more than any other point. "All questions, zero answers!" (N55). The best sentence about it: "A mystery is a promise: Patient and observant players will be rewarded with story and meaning." (N757). Another player calls the world "a thematic stage for a message" rather than a living place (P849).
 
 **Press:** the BAFTA jury gave the game its award for narrative (Wikipedia). But Cubed3 finds the end "defiantly closure-free", God is a Geek missed "a natural end", Destructoid sees places where theme and story do not match, and Time prefers to take it as "a series of vignettes".
 
@@ -192,7 +192,7 @@ Fine for us as they are: darkness, masked guards, dogs, blood-free threat, robot
 ## 11. What our own writers can learn
 
 1. **Build the theme as a rule of play.** Control is told by controlling.
-2. **Let the world change its mind about the hero.** First everyone hunts him, then no one looks. This costs nothing and is remembered (Gamepressure calls it the most memorable turn). But give one visible reason.
+2. **Let the world change its mind about the hero.** First everyone hunts him, then no one looks. This costs nothing and is remembered (the review at Gamepressure: this moment "will occupy a special place in my memory for a long time"). But give one visible reason.
 3. **Show the end in the middle** in a small form: a toy, a painting, a model.
 4. **Turn the worst enemy into a giver**, once, and late.
 5. **Put a tenderness into the horror** that one only gets by standing still.

@@ -24,7 +24,7 @@ Five relatives have a manual of their own in our set, which says more: Little Ni
 
 The Steam shares count English reviews where nothing else is said.
 
-**Whom do the players themselves name?** (word search in our 2,095 reviews, positive / negative): Limbo 354 / 223; Little Nightmares 28 / about 40; Portal 5 / 11, nearly always as the better puzzle game; Oddworld 3 / 1; Another World 2 / 2; Planet of Lana 1 / 2; Monochroma 1 / 2; GRIS 1 / 2; Somerville 4 / 0. So for buyers there are two yardsticks: the studio's own older game and Little Nightmares.
+**Whom do the players themselves name?** (word search in our 2,095 reviews, positive / negative): Limbo 354 / 223; Little Nightmares 28 / about 40; Portal 5 / 11, in the bad ones mostly as the better puzzle game, in the good ones only for its likeness; Oddworld 3 / 1; Another World 2 / 2; Planet of Lana 1 / 2; Monochroma 1 / 2; GRIS 1 / 2; Somerville 4 / 0. So for buyers there are two yardsticks: the studio's own older game and Little Nightmares.
 
 ### Price and length at the start
 

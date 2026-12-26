@@ -45,42 +45,42 @@ What we take over as ideas, what we leave out, twenty concrete improvements, wha
 
 ### 1. Close the facts, leave the meaning open (answers 09-1)
 
-- **Complaint:** the story and ending explain nothing, about 40 % (444 reviews), first place in every period.
+- **Complaint:** the story and ending explain nothing, about 45 % (497 reviews), first place in every period.
 - **Our rule:** before any art, write down three facts the end must settle: does the hero reach what he wants, who was after him, what becomes of those he used. Show each with a picture. Everything else may stay open.
 - **Example:** in the first minute a girl loses one shoe at a checkpoint. In the last picture both shoes stand side by side inside an open door: she is home. Why the city was emptied stays unsaid.
 - **Test:** five new players each tell the end in one sentence; four of five must agree on the three facts.
 
 ### 2. No walk without an event (answers 09-2)
 
-- **Complaint:** long empty walking, about 23 % (248), growing to 28 % in the reviews since January 2025.
+- **Complaint:** long empty walking and boredom, about 27 % (297), a quarter to a third in nearly every period.
 - **Our rule:** a walk of more than about 10 seconds carries one of four things: something seen that matters later, a sound that pulls ahead, a small choice, or a task for the hands. No object is carried the same way twice.
 - **Example:** on a long dike a loose sheet of tin bangs in the wind. Ten minutes later the hero needs it as a screen against a searchlight and remembers where it was.
 - **Test:** walk the whole game with a stopwatch and list every stretch of more than 10 seconds with nothing.
 
 ### 3. Short hands and one great last room (answers 09-3)
 
-- **Complaint:** puzzles too easy, repeated or slow to carry out, about 21 % (234), in 2016 even 44 %.
+- **Complaint:** puzzles too easy, repeated or slow to carry out, about 26 % (283), in 2016 even 55 %.
 - **Our rule:** once the idea is found, doing it takes under 10 seconds; a slip undoes only the last step; each use of an old rule adds a twist; the last room needs at least three earlier rules together.
 - **Example:** the last room is a harbour crane: the player combines the lamp that freezes guards, the signs that move the crowd and the weight of two followers in one machine.
 - **Test:** in think-aloud sessions, time the gap between the moment a tester says the solution and the moment it is done.
 
 ### 4. A price that fits, and a free beginning (answers 09-4)
 
-- **Complaint:** too dear for three hours, about 17 % (183), 45 % in the first half year.
+- **Complaint:** too dear for three hours, about 21 % (235), 62 % in the first half year; 39 more only call it too short.
 - **Our rule:** about 8 to 12 US dollars for three to four hours (our suggestion), and the first 20 to 30 minutes free on PC too. Inside sells this way on iPhone: the start is free, the rest costs 9.99 USD (App Store, 2026-12-25).
 - **Example:** the free part ends just after the first time the hero walks unseen with the crowd, our strongest hook.
 - **Test:** testers name a fair price before we tell them ours.
 
 ### 5. Show the danger first, then widen the window (answers 09-5)
 
-- **Complaint:** exact timing and learning by dying, about 11 % (126), from 4 % in 2016 to 19 % in 2025 and 2026.
+- **Complaint:** exact timing and learning by dying, about 11 % (126), about 7 % up to early 2021 and about 13 % since then.
 - **Our rule:** every new trap acts once on something else before it can act on the hero. After the third failure at one spot the time window quietly grows by about a quarter. This can be switched off.
 - **Example:** a wire that drops a shutter is first set off by a blown-in umbrella. The player sees the snap, then meets the second wire.
 - **Test:** count failures per scene for players who seldom play; any scene above three on average is changed.
 
 ### 6. A hero, weather and direction of our own (answers 09-6)
 
-- **Complaint:** the same again, others do it better, about 10 % (114). Limbo is named in 223 negative reviews (word search).
+- **Complaint:** the same again, others do it better, about 16 % (176). Limbo is named in 223 negative reviews (word search).
 - **Our rule:** no child running to the right through a dark wood. Another age of hero, another light, another direction (up, or home instead of away).
 - **Example:** an old tram driver walks home at noon against the stream of a city that is leaving. Everyone goes one way, she goes the other.
 - **Test:** show one picture to people who know Limbo and Inside; if it reminds them of either, change it.
@@ -115,14 +115,14 @@ What we take over as ideas, what we leave out, twenty concrete improvements, wha
 
 ### 11. A few real themes (answers 09-11)
 
-- **Complaint:** hardly any music, about 20 reviews; silence with nothing happening makes sleepy.
+- **Complaint:** hardly any music, about 30 reviews; silence with nothing happening makes sleepy.
 - **Our rule:** three or four themes, only at turning points (first wonder, first friend, the change, the end); between them the silence keeps its bodily sound.
 - **Example:** the first time strangers fall into step with the heroine, a barrel organ starts somewhere behind the houses and keeps their beat.
 - **Test:** a day later testers are asked to hum what they remember.
 
 ### 12. Slow elements in short pieces (answers 09-12)
 
-- **Complaint:** too much water, about 1 % in words; the water child is named in 33 negative reviews (word search).
+- **Complaint:** too much water, about 2 % (24 reviews); the water child is named in 33 negative reviews (word search).
 - **Our rule:** one pressure at a time: no hunter while air runs out; a place to breathe every few seconds; slow movement (water, mud, snow) for no more than about a tenth of the playing time.
 - **Example:** the heroine crosses a flooded market hall, one stall per breath, with nothing chasing her.
 - **Test:** include testers who fear deep water.
@@ -136,7 +136,7 @@ What we take over as ideas, what we leave out, twenty concrete improvements, wha
 
 ### 14. A second run with other eyes (answers 09-14)
 
-- **Complaint:** no reason to play again (single voices in every period).
+- **Complaint:** no reason to play again (at least 45 reviews, about 4 %).
 - **Our rule:** after the end the same places open once more, on the morning before it all began, played as one of the people the hero met. Old rooms get new doors and answer some questions.
 - **Example:** as the ticket inspector one learns who painted the signs that sent the city away.
 - **Test:** how many who finish start the second run, and where they stop.
@@ -150,7 +150,7 @@ What we take over as ideas, what we leave out, twenty concrete improvements, wha
 
 ### 16. Full settings (answers 09-15)
 
-- **Complaint:** hardly any settings (N88, N474, N481, N530, N564, N624, N839).
+- **Complaint:** hardly any settings (N88, N474, N481, N530, N624, N823, N834, N839, N878).
 - **Our rule:** the list below, reachable from the pause menu.
 
 | Group | Settings |

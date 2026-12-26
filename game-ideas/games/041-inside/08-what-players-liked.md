@@ -6,6 +6,7 @@
 - **"Word search"** means: a plain search for words in many languages. It misses much and also finds texts that only tell the plot, so it shows how often a thing is named, not how often it is praised.
 - Quotes are short pieces from the reviews; "sense of" marks a translation or a shortened sense.
 - Points 1 to 16 come from **players only**. The press follows after them.
+- Points 8 and 9 are level (137 and 140 reviews). The numbers stay as they are, because other files point to them.
 
 ## Overview
 

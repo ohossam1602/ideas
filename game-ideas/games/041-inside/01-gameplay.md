@@ -39,7 +39,7 @@ What the boy does **without** the player: he crouches near danger, squeezes thro
 - **Tripping.** Logs and sticks on the ground in the forest chases make him fall, and then he is caught.
 - **Ropes** touch water and leave a trail of ripples; hanging chains pull or lower what is on their other end.
 - **Breath.** No bar and no number. The boy lets go three clouds of bubbles; soon after the third he drowns (Gamepressure). His movements and the sound get more frantic. After the scene with the water child in area 10 he can stay under for ever.
-- **Exactness.** The controls answer a touch late because each movement is animated in full (Cubed3); most players find them smooth and weighty, about a tenth of the negative reviews complain about exact timing (see 08-6 and 09-5).
+- **Exactness.** The controls answer a touch late because each movement is animated in full (Cubed3); about 17 % of the good reviews praise animation and handling, about 11 % of the bad ones complain about exact timing (see 08-6 and 09-5).
 
 ## 4. Being seen: the hiding rules
 
@@ -93,7 +93,7 @@ Details that matter for design:
 - The steered husks are in the background and look like background until they move. The first time is a surprise.
 - Clear feedback: rising hum, lit eyes of the helmet, ripples in the puddle below it, sun slowly growing stronger (Playdead blog).
 - A group follows blindly, also into a hole. It lands first and then catches the boy.
-- In the lift one of them strokes his head if the player simply waits (P549, P713, P826).
+- When he stands still among them, for example in the lift, one of them strokes his head (P299, P549, P713, P826).
 
 ## 7. The queue
 
@@ -163,7 +163,7 @@ Once the boy is inside the creature the controls stay the same, everything else 
 - The 14th sits inside a giant sphere that opens only when the other 13 are done. A board beside it shows with its lamps which orbs have been pulled; a dark lamp marks a missing one (Shacknews). Picture `076-orb-14-board-of-lamps.jpg` shows 13 burning. After the last plug all go out except the second, which stands for the bunker under the cornfield (Gamepressure).
 - There a locked door needs a code on a lever with three directions: **Up Up Right Left Right Right Right Up Up Up Right Left Left Left** (Prima, Gamepressure and several players). Each direction has its own tone; the tune is played by the tape recorder beside orb 5.
 - Behind it: a tunnel, a room of screens and a hanging mindhat, a plug in the wall. Pulling it makes the boy slump like a husk who has lost his master. All orbs are then reset.
-- Since no text says any of this, most players learn it from others. 14 % of Steam players have the achievement for the last orb (Steam, 2026-12-25).
+- Since no text says any of this, most players probably learn it from others (guess). 14 % of Steam players have the achievement for the last orb (Steam, 2026-12-25).
 
 ## 11. The first 15 minutes, step by step
 
@@ -239,7 +239,7 @@ For designers: the whole game is made of about fifteen blocks.
 - Chicks as ammunition for shooting down a hay bale.
 - Dragging the calmed pig under the helmet and using it as a stool.
 - A dozen men throw the boy through the air and stumble after him.
-- The Huddle runs over the boss of the firm. Kotaku calls the whole game a "pitch-black joke that takes three and a half hours to tell".
+- The Huddle runs over the man in the high office, whom Game Informer calls "the CEO". Kotaku calls the whole game a "pitch-black joke that takes three and a half hours to tell".
 
 **Satisfaction**
 - The shock-wave bridge with its shields is a favourite of some: "My favorite part was the area with the shock waves." (P477). Another player loved that part although he died there again and again (P659, Chinese).

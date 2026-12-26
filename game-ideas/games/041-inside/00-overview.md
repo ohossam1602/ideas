@@ -69,7 +69,7 @@ Sales jump with deep discounts. The biggest months after the start were March 20
 - **Two meanings in every scene.** While you solve something in front, the story goes on behind it: trucks with people, families watching, scientists running (press; review P467).
 - **The hero acts by himself.** He crouches, looks round, pants, stumbles, holds his side. The player does nothing for it and still feels it is his own doing (Famitsu; review P481). One reviewer feels the opposite: because the boy does so much by himself, the player is only an operator and not the boy (P911, from Chinese).
 - **Every rule is played with only two or three times** and then left. That keeps the game short and dense; critics of the game call it "introduced and instantly dropped" (09-13).
-- **A last half hour that nobody forgets.** The hero changes his body, and with it weight, sound and power change.
+- **A last part in which everything changes.** The hero changes his body, and with it weight, sound and power change.
 - **Very high finish.** Six years for about four hours, with each area handed on from artist to artist until nothing disturbed any more (Game Developer 2017; Famitsu 2019).
 
 ## The three loops

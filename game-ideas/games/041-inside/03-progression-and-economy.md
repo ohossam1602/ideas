@@ -22,7 +22,7 @@ No skill points, no equipment, no experience, no currency, no shop inside the ga
 | 6, 7 | prey again, but with a strong machine | respect, then relief in the ball |
 | 8 | leader of a crowd that carries him | strength, warmth, doubt |
 | 9, 10 | small and alone before a big force, then drowned and changed | greatest strain, then freedom under water |
-| 11, 12 | one of "them"; nobody hunts him any more | estrangement |
+| 11, 12 | one of "them"; in 11 a turning lamp and the people at the hangar gate must still not see him, in 12 nobody hunts him any more | estrangement |
 | 13 | the strongest body in the building | release, revenge, pity |
 
 The curve is **not** a straight line upwards: after each gift comes a stretch without it. That is why the mine still feels new although the mindhat was known (players name the tricks with the helmet as the best part and wish for more of it: N164, N716, 08-13).
@@ -111,11 +111,11 @@ After this first 90 % sale we can prove, the yearly number of new Steam reviews 
 
 ## 6. What players find fair and unfair
 
-Of 1,096 negative reviews about 183 (17 %) complain about price against length; in 2016 and 2017 more than every third did (N1 to N150: about 56 of 150). Later they become fewer, because most buyers pay two dollars.
+Of 1,096 negative reviews about 235 (21 %) call the game too dear for what it holds, and 39 more only too short; in 2016 and 2017 every second one named the price (N1 to N150: 74 of 150). Later they become fewer, probably because most buyers pay two dollars.
 
 **Unfair**
 - About 20 dollars for three to four hours: "That is 6.66 dollars an hour?" (N43).
-- 31 unhappy players name a fair price themselves: five say 2 to 3 (for example N137, N152), fifteen say 5 (N2, N25, N131, N217, N939 and others), eleven say 7 to 10 dollars or euros (N3, N17, N36, N54, N695 and others). Nobody says 20.
+- At least 42 unhappy players name a fair price themselves, in dollars, euros or pounds: nine say 1 to 3 (for example N137, N152), eighteen say 5 (N2, N25, N131, N217, N939 and others), four something between 5 and 10 (N120, N163, N313, N962), eleven about 10 (N3, N17, N36, N54, N695 and others). Nobody says 20.
 - Regional prices: 400 roubles, 21,000 won, 130 Turkish lira (which one player calls ten times too much, P688).
 - The price went **up** ten years after release, with nothing new: "$20 was cutting it close for a 3 hour game but $25?" writes somebody who calls it his favourite game of all time (N1091).
 - One purchase on a phone cannot be shared with the family (Playdead FAQ).
@@ -129,7 +129,7 @@ Of 1,096 negative reviews about 183 (17 %) complain about price against length; 
 
 ## 7. What this means for a new game
 
-1. A game of three to five hours for 20 dollars is fought about, for about 10 dollars hardly at all (guess from the prices players name).
+1. A game of three to five hours for 20 dollars is fought about, for about 10 dollars less, for 5 hardly at all (guess from the prices players name: 27 of 42 say 5 or less, eleven about 10; six who had paid 9 to 11 dollars were still not content: N51, N89, N92, N131, N146, N248).
 2. If the price is raised, give something visible with it.
 3. Let the last idea arrive earlier or prepare it: one in five unhappy reviewers (21 %) had played less than three hours when writing and so may never have seen the best part (our count from the hours shown beside all 1,099 fetched negative reviews).
 4. Give finishing itself an achievement; it costs nothing and hurts nobody.

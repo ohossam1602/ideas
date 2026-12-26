@@ -9,7 +9,7 @@ Sources: an interview with the sound director (MCV, 2015-07-23), the report on h
 - **Style:** hardly any music, hardly any silence either. Rooms hum, machines groan, water presses on the ears. Now and then a faint, glassy synthesizer tone rises and disappears.
 - **The one voice** is breath.
 - **Prizes:** best audio at the Game Developers Choice Awards; best audio design from Edge for 2016 (Wikipedia). Nominated for best music and sound at The Game Awards 2016.
-- **Players:** about 28 % of the positive reviews praise the sound (our count, about 283 of 999). About 20 of 1,096 negative reviews complain that there is no or too little music.
+- **Players:** about 28 % of the positive reviews praise the sound (our count, about 283 of 999). About 30 of 1,096 negative reviews complain that there is no or too little music.
 
 ## 2. The music
 

@@ -193,7 +193,7 @@ The complete inventory: places, secrets, machines, figures, animals, vehicles, w
 | 10.7 Propellers | door that opens in a beat, stream, red handles in the ceiling | holds on while they run, goes on when they stop |
 
 - **Secrets:** orbs 9 and 10.
-- For players this is the turning point: "from the moment he breathes under water" he no longer feels human (sense of P595).
+- For one player this is the turning point: "from the moment he breathes under water" he no longer feels human (sense of P595).
 
 ### Stretch 11: entrance of the facility (load 47 to 55)
 
@@ -261,7 +261,7 @@ The percentages say how many Steam players have the achievement (2026-12-25). Th
 
 | Orb | Achievement and its text | Load | Where | How to get it | Found by |
 |---|---|---|---|---|---|
-| 1 | Murky Waters, "Something's not right down here" | 6 | lake, dive to the left, tunnel | rock the stone pillar to and fro until it falls as a bridge | 21.8 % |
+| 1 | Murky Waters, "Something's not right down here" | 6 | lake, dive to the left, tunnel | rock the tall wooden column to and fro until it falls as a bridge | 21.8 % |
 | 2 | Field Research, "Unearthing secrets" | 7 | hatch in the corn, bunker, darkroom to the left | hold grab while running through the corn | 21.1 % |
 | 3 | Wee Wee Wee, "They never made it to market" | 9 | stable beside the barn | pull the cart of pigs to the left, tear off a board, swing on the rope | 17.9 % |
 | 4 | Left Behind, "Safe falling and hard landings" | 14 | hole made by the safe, vent on the left | pull off the grate, follow the yellow cable | 73.4 % |
@@ -289,7 +289,7 @@ The percentages say how many Steam players have the achievement (2026-12-25). Th
 | Metal container | 1.3, 7.6 | cover; lid over a hole |
 | Safe | 3.2 | breaks the floor |
 | Bundle of planks on a crane | 3.2 | bridge that can be moved and lifted |
-| Stone pillar | orb 1 | bridge |
+| Tall wooden column | orb 1 | bridge |
 | Ladder, loose ladder, rope, chain, down-pipe, lamp cable, vines | everywhere | climbing and swinging |
 | Lever (to pull, to hold, with three directions) | from 2.3 | motors, gates, hatches, water, code |
 | Red button | from 3.8 | lift, doors, water level, shelf |
@@ -353,7 +353,7 @@ Looks and meaning of each are in `05-story-and-characters.md`. Bare bodies occur
 | Stretch | Outside | Notes |
 |---|---|---|
 | 1 | deep night, mist, then heavy rain at the lake | picture `013-swimming-under-the-floodlight.jpg` |
-| 2 | rainy grey light, then a low evening sun | rain came into the cornfield because the sound designer had tried it there (interview Buchardt) |
+| 2 | rainy grey light; with the first helmet the sun seems to come out from behind the clouds, and the sky over the wasteland is brighter (Playdead blog) | rain came into the cornfield because the sound designer had tried it there (interview Buchardt) |
 | 3 | sun from a low angle, dusty air; roofs in shadow | the only place with long warm light, `026-pushing-the-safe.jpg` |
 | 4 | daylight only through windows | |
 | 5 | night, floodlights | |
@@ -384,7 +384,7 @@ Whether the journey is meant to last one night and one day is not told anywhere 
 - One photo in the darkroom develops if the player waits; it shows husks in a cage at a later place (Game Informer).
 - The blob of the end can be found on a picture in the same darkroom (Game Informer).
 - The devices on the Huddle are mindhats (Game Informer).
-- The husks stroke the boy's head if he waits in the lift (P549, P713, P826).
+- The husks stroke the boy's head if he stands still among them, for example in the lift (P299, P549, P713, P826).
 - A body twitches from a dart, crates are smashed by the wave, body parts lie in the propeller pipe: each danger is shown on somebody else first (P396).
 - Swinging low on a rope draws a line on the water (P481, N1062).
 
