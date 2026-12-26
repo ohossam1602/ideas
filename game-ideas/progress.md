@@ -1,6 +1,6 @@
 # Progress
 
-**Now:** 41 waiting, 0 researching, 29 checking, 27 repairing, 8 done, 0 stuck (2026-12-26 16:54)
+**Now:** 41 waiting, 0 researching, 28 checking, 28 repairing, 8 done, 0 stuck (2026-12-26 17:06)
 
 **How this run works** (after an interruption read `../START-HERE.md` and `CONTINUE-PROMPT.md` first; `START-HERE.md` wins, then `CONTINUE-PROMPT.md`, this file, `instructions.md`):
 1. Up to four people at once, each on a game of their own (`../START-HERE.md`); each has one teammate at a time, a fresh one for each step; whoever wrote or repaired a manual never checks it. Work only on the game you claimed; when it is `done` or `stuck`: push, tell the owner, then claim the next free one.
@@ -18,7 +18,7 @@
 | 008 | PC Building Simulator | games/008-pc-building-simulator | checking | a6b32f7106ebee6e2 | 2026-12-25 | Steam 621060; finished 25.12. 10:24, 1,988 reviews read; check round 1; check 1: 13 gaps; check 1: 13 gaps, all mended; not re-counted: the how-often figures on lights, crook, runs badly, beginners; next: check round 2; KEPT BACK, nobody works on it yet |
 | 009 | Viscera Cleanup Detail | games/009-viscera-cleanup-detail | checking | aaf97b86c7b57f97d | 2026-12-25 | Steam 246900; finished 25.12. 10:16, 2,006 reviews read; check round 1; check 1: 9 gaps; check 1: 9 gaps, all mended; next: check round 2; KEPT BACK, nobody works on it yet |
 | 010 | Lawn Mowing Simulator | games/010-lawn-mowing-simulator | done | abe502175d2661fce | 2026-12-26 | Steam 1480560; check 1: 16 gaps; check 1: 16 gaps, all mended; check round 2; check 2: 9 gaps (second repair); second repair began; check 2: 9 gaps, all mended; next: check 3; began: check 3; check 3: PASS; check 4 of the last 5 rows: 2 gaps, mended; done; web pages not reachable, see notes.md |
-| 011 | Good Pizza, Great Pizza | games/011-good-pizza-great-pizza | checking | af0d6de1fc34d4394 | 2026-12-25 | Steam 770810; finished 25.12. 10:33, 1,833 reviews read; check round 1; check 1: 10 gaps; check 1: 10 gaps, all mended; next: check round 2; KEPT BACK, nobody works on it yet |
+| 011 | Good Pizza, Great Pizza | games/011-good-pizza-great-pizza | repairing | af0d6de1fc34d4394 | 2026-12-26 | Steam 770810; finished 25.12. 10:33, 1,833 reviews read; check round 1; check 1: 10 gaps; check 1: 10 gaps, all mended; next: check round 2; KEPT BACK, nobody works on it yet; check 2: 19 gaps, second repair running |
 | 012 | Cooking Simulator | games/012-cooking-simulator | repairing | a7479887260744a4c | 2026-12-25 | Steam 641320; finished 25.12. 11:03, 1,996 reviews read; check round 1; check 1: 10 gaps (recipes of most dishes); KEPT BACK, nobody works on it yet |
 | 013 | Bakery Simulator | games/013-bakery-simulator | checking | ae9fcf76d7164a0e6 | 2026-12-25 | Steam 1031120; finished 25.12. 10:18, 2,211 reviews read; check round 1; check 1: 14 gaps; NO repairer yet (kept back for the 50 % pause); check 1: 14 gaps; check 1: 14 gaps, all mended; next: check round 2; KEPT BACK, nobody works on it yet |
 | 014 | Firefighting Simulator – The Squad | games/014-firefighting-simulator-the-squad | repairing | a5d9a0fdae1e0af22 | 2026-12-25 | Steam 420560; finished 25.12. 10:51, 2,086 reviews read; check round 1; check 1: 8 gaps; KEPT BACK, nobody works on it yet |
