@@ -29,11 +29,11 @@
 | 12 | Big hotels slow the PC down | about 16 |
 | 13 | Challenges that feel unfair or broken | about 11 |
 | 14 | Ratings and happiness make no sense | about 6, but at the heart of the game |
-| 15 | No own pet, no co-op, no surprises | about 10, 7 and 4 |
+| 15 | No own pet, no co-op, no surprises | 3, 7 and 4 |
 | 16 | Mini-games that can't be left | about 14, four of them about the rabbit game |
 | 17 | The day ends with a black screen | about 4 |
 | 18 | Flashes and glaring lamps | about 5, two about epilepsy |
-| 19 | No cloud save, lost saves | about 5 |
+| 19 | No cloud save, lost saves | about 6 |
 | 20 | Stiff people, brown rooms | about 6, and nearly every magazine |
 
 ---
@@ -79,7 +79,7 @@
 - **What exactly:** the caller names the pet, species, number of days, room size and services. After the call you type all that into the computer; one wrong letter and the pet does not appear in the list when it arrives. On consoles the details are not shown again after the call (GameGrin and MKAU Gaming on PS5, Games Asylum and MKAU Gaming on Xbox). On PC there is a memo; whether it keeps the call is not known (`07-controls-and-interface.md`, section 3), and no player review was found that says the details are lost.
 - **How often:** six reviews of 394 with text complain about the typing, and three more say that the computer would not take a booking. It keeps sixth place because half of the ten press reviews name it too (Games Asylum, TheXboxHub, GameGrin and both MKAU Gaming reviews).
 - **Why it hurts:** it tests spelling, and on consoles memory too, not hotel skill. It is hard for children (a parent; Games Asylum), on a console's on-screen keyboard (Games Asylum) and probably for players with another alphabet (guess).
-- **Quotes:** "Watching my daughter try to find the keys to key in the names of pets all the while phone is ringing off the hook is painful" (21 h, Apr 2025). A Chinese-speaking beginner asks why two animals do not exist after he typed them in (0.5 h, Jun 2023).
+- **Quotes:** "Watching my daughter try to find the keys to key in the names of pets all the while phone is ringing off the hook is painful" (21 h, Apr 2025). A Chinese-speaking beginner asks why two animals do not exist after being typed in (0.5 h, Jun 2023).
 - **Cures:** one player registers a dog "from my notes" (3 h, Apr 2023; on paper or in the game is not told). The magazines advise a notepad (GameGrin) or a screenshot (MKAU Gaming); a Japanese player types the names while looking at a memo and enjoys it (10 h).
 - **For a new game:** the booking slip writes itself during the call; the player only decides: which room, which date, yes or no.
 
@@ -140,10 +140,10 @@
 
 ### 15. No own pet, no co-op, no surprises
 - **What exactly:** players want one animal of their own that walks around the hotel; want to run the hotel with a friend, partner or child; want something unexpected to happen.
-- **How often:** own pet or adoption about 10, co-op 7, events 4.
+- **How often:** own pet or adoption 3 (one of these reviews has 69 helpful votes), co-op 7, events 4.
 - **Why:** players grow fond of guests that always go home again, want to share the hotel with a friend or a child, and want something to break the daily round.
 - **Quotes:** "There should be an option to adopt your own pet that can free-roam the hotel" (4 h, Apr 2023; 69 helpful). "This really should be a multiplayer game" (0.5 h, Nov 2023; 18 helpful). "Some random events would have helped this game a lot." (16 h, Sep 2025).
-- **For a new game:** the hotel's own cat or dog is the cheapest of these three wishes and the most loved one. Animal Shelter 2 (2025) by the same company brought co-op for up to six players and Steam Cloud (Steam, 2026-12-25), so the wish was heard there.
+- **For a new game:** the hotel's own cat or dog is probably the cheapest of these three wishes (guess); only three reviews ask for it, but one of them is among the most helpful of all. Animal Shelter 2 (2025) by the same company brought co-op for up to six players and Steam Cloud (Steam, 2026-12-25), so the wish was heard there.
 
 ### 16. Mini-games that can't be left
 - **What exactly:** a carrot is hidden under one of three cups, the cups are moved five times, then you choose. You can only leave just before the choice, and a second round follows by itself. Bubbles (fish) feel out of place. The turtle's berry game divides players: "rapide et efficace" (quick and good) for a French one, hard to aim for a Chinese one.
@@ -166,7 +166,7 @@
 
 ### 19. No cloud save, lost saves
 - **What exactly:** the PC version has no Steam Cloud (Steam store, 2026-12-25). Some saves vanish or are not written.
-- **How often:** about 5 reviews, each of them the end of the game for that player.
+- **How often:** about 6 reviews. For the three negative ones it was the end of the game: two lost their saves, one changed computers after nine hours. The three positive ones only regret that there is no cloud save.
 - **Why:** hours of building and care are gone at once, with no cloud copy to fall back on; one player left for two years over it and found the fault still unmended.
 - **Quotes:** "it absolutely will not save any of my progress" (32 h, Oct 2023). "quit when my save file of hourssss disappeared" (17 h, Jan 2026).
 - **For a new game:** three rolling automatic saves and a cloud copy.
@@ -224,7 +224,7 @@ The free first part (*Pets Hotel: Prologue*, since 25 January 2023) has its own 
 | A room stands empty on the day a guest leaves, because nobody can be booked in | 2 | unchanged (`01-gameplay.md`, section 12) |
 
 - **Quote:** "The rooms are practically empty the entire day after they got picked up" (2.8 h, Feb 2023, a recommendation).
-- **A hole that nobody named later:** in January 2023 a Chinese player earned more with neglected guests than with loved ones, because the saved costs were larger than what the owners held back (1.2 h; 10 helpful). His wish: a good name that can be lost, so that nobody comes any more.
+- **A hole that nobody named later:** in January 2023 a Chinese player earned more with neglected guests than with loved ones, because the saved costs were larger than what the owners held back (1.2 h; 10 helpful). The player's wish: a good name that can be lost, so that nobody comes any more.
 - **What was heard:** the wish to move the stroking hand oneself. It came as an update on 24 February 2023.
 - **For a new game:** a free first part is the best test there is, if the date of the release may wait for its result. Here 82 days lay between the two, and the four largest complaints went into the finished game.
 

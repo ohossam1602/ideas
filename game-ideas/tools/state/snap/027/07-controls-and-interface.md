@@ -63,7 +63,7 @@ No controller support, so you need your own key layout (player, 0.7 h). With one
 **Laptop in the manager's office** (`images/061-laptop-rating-opinions.jpg`)
 - Row of icons at the bottom: coins, gear, bar chart (rating and opinions), power button, house with paw, two people, newspaper (adverts for guests and jobs). Players set prices for each kind and size here, switch off calls for single kinds, choose hours of staff. Which icon holds which list is only proven for the chart and the adverts.
 
-There is also a memo on PC. It can't be moved freely and can disappear behind a button until the next day (Chinese player, 11 h, Mar 2024). What it holds is not told: probably the details of a call (guess; a Japanese player types the names while looking at a memo, which may just as well be paper). Whether the game fills it in or the player writes into it: not found (player reviews, Steam news, press, two guides). Console reviewers don't mention it.
+There is also a memo on PC. It can't be moved freely and can disappear behind a button until the next day (Chinese player, 11 h, Mar 2024). What it holds is not told: probably the details of a call (guess; a Japanese player types the names while looking at a memo, which may just as well be paper). Whether the game fills it in or the player writes into it: not found (player reviews, Steam news, press, two guides). Console reviewers don't mention it. Two hints speak for having to note the details on PC as well: MKAU Gaming advises a screenshot "on your console or PC", and a Chinese PC player complains of "spelling and shorthand" (translated; 5 h, Apr 2023).
 
 ## 4. Menus and settings
 - Main menu: a camera view of a desk with a leather book (`images/002-main-menu-desk-book.jpg`). Tutorial, challenge, free play. The arrows for choosing were so faint that the first patch made them clearer.
@@ -76,7 +76,7 @@ Six chapters from the main menu, about an hour. Black and gold task box, green a
 
 ## 6. Saving
 - By hand and automatically; the time between saves can be set, and a German player advises five minutes because of errors.
-- On PC only on the own computer, no Steam Cloud. Three negative reviews tell of lost games. On Xbox the store lists cloud saves.
+- On PC only on the own computer, no Steam Cloud. Two negative reviews tell of lost saves; a third lost nine hours of play by changing computers. On Xbox the store lists cloud saves.
 - Loading a save is also the players' tool against stuck staff and vets.
 - The game stops when you minimise the window; one player would like to switch that off.
 

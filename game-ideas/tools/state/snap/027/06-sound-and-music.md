@@ -19,7 +19,7 @@ The most important sound of the game and the most hated one.
 - It rings for bookings and, in the tutorial, for the uncle; with the same telephone you call the vet, groomer and masseuse. It rings more often after an advert; early in free play it can be one call a day (players).
 - It also rings while you build, and can't be answered there.
 - A picture on the headset line says "Telephone headset: R - Answer", so the phone can be answered from any place in the house (`images/056-shiba-on-massage-table.jpg`).
-- What is said: MKAU Gaming "that damn phone rings and it's still as annoying as ever"; a player calls the ringtones annoying; a mother finds it "stressful to watch" how her daughter types while "phone is ringing off the hook".
+- What is said: MKAU Gaming "that damn phone rings and it's still as annoying as ever"; a player calls the ringtones annoying; a parent finds it "stressful to watch" how a daughter types while "phone is ringing off the hook".
 - Way out: the phone can be muted; on the manager's computer calls can be switched off per kind of animal; a receptionist answers them.
 
 ## Sounds of the animals

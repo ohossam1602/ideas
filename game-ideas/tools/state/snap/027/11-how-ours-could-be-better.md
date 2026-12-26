@@ -103,7 +103,7 @@
 ### 13. The house has its own animal
 - **Answers:** 09-15.
 - **How:** On day 3 an animal from the street stays: you choose which. It walks freely, greets guests, calms frightened ones or steals socks, and learns from you. It never makes work that must be done; it is company.
-- **Result:** the most wanted extra in the reviews, and the face of our game on every picture.
+- **Result:** an answer to a wish of only three reviews, one of them with 69 helpful votes (more kinds of animals and playing together are asked for more often), and the face of our game on every picture (guess).
 
 ### 14. Two people, one hotel
 - **Answers:** 09-15, 08-8.

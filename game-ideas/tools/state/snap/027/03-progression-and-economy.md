@@ -63,7 +63,7 @@ Two steep steps: of those with a first guest, four in ten have no achievement fo
 | Building, furniture, land | at once | not found |
 | Adverts for clients | on the internet or on TV (Brazilian players); one free two-day trial | not found; brings a flood of calls |
 
-You can fall into debt: "how easy it is to go into debt" is the only fault one player names (5 h). A Polish player warns that long stays of up to nine days can ruin you while the costs run on, and ends days early to turn the guests round faster. What happens in debt: not found. No source mentions loans or interest.
+You can fall into debt: "how easy it is to go into debt" is why one player takes off half a star (5 h; the same review also calls the game buggy). A Polish player warns that long stays of up to nine days can ruin you while the costs run on, and ends days early to turn the guests round faster. What happens in debt: not found. No source mentions loans or interest.
 
 **A rough week (calculated from the numbers above):** four employees 8,400, bills 1,000 or more, two specialists 400: nearly 10,000 a week, as much as the starting money of a new game in one picture. So early staff only pays if the rooms are full.
 
@@ -85,7 +85,7 @@ An empty plot gives more than a ready house (Korean player); among the ready hou
 | Medium | rooms a little cheaper | as before June 2023 |
 | Hard | normal income | needs rise much faster, also after a skipped day |
 
-(Developer's post, 9 June 2023.) A Japanese player's verdict: Easy is for people who want to build big, Medium is so busy that he asks what normal means, Hard only works with a small hotel.
+(Developer's post, 9 June 2023.) A Japanese player's verdict: Easy is for people who want to build big, Medium is so busy that the player asks what normal means, Hard only works with a small hotel.
 
 Players do not agree on the speed of money:
 
@@ -163,7 +163,7 @@ The verdict of the reviews follows the price: at full price "too steep" (2 h, 17
 - You pay for other people's errors: staff feed allergy food, the vet takes $200 and gets stuck, and the rating falls.
 - Pens and tanks turn dirty at once in the morning of the pick-up day and spoil the opinion after days of good care (Korean player).
 - Training costs money and changes almost nothing.
-- Bills come without an explanation, and trying out furniture is expensive: "I've spent so much money just placing things to tear it right back down" (34 h).
+- Bills come without an explanation, and trying out furniture is expensive: "I've spent so much money just placing things to tear it right back down" (33 h).
 - Two of the four challenges can hardly be won, because the healing doesn't work.
 - Ending the day early to earn faster punishes the animals.
 

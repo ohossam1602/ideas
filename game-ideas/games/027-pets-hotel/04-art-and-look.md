@@ -104,7 +104,7 @@ Warm lamps, carpets and an animal that looks up at you: this is what players mea
 ## Performance and technical quality
 | Platform | What is reported |
 |---|---|
-| PC | runs well with a small hotel; one player measured short drops from 60 to 35 pictures a second and shimmering lines on a graphics card about 45% faster than the recommended one, because each wall and tile is drawn separately (review of September 2026); another, with a strong PC, saw 15 every morning with more than 50 animals and 20 people at the door (January 2025) |
+| PC | about 20 of the 394 player reviews with text tell of stutter, freezes or crashes, some after only 3 to 5 hours (`09-what-players-disliked.md`, point 12); one player measured short drops from 60 to 35 pictures a second and shimmering lines on a graphics card about 45% faster than the recommended one, because each wall and tile is drawn separately (review of September 2026); another, with a strong PC, saw 15 every morning with more than 50 animals and 20 people at the door (January 2025) |
 | Steam Deck | about 60 pictures a second at 1280x720 on high, with an own control setup (player report) |
 | Xbox Series X | steady, no drops seen, but many long loading screens (Comunidad Xbox, 2024) |
 | PS5 | blurry walls and floors, flickering light (GameGrin, 2025); "reminiscent of PlayStation 2" (PS4Blog, 2025); flatter light than PC (compare `020-welcome-sign-ps5.jpg` and `021-welcome-sign-pc.jpg`) |

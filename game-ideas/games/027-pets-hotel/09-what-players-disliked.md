@@ -120,8 +120,8 @@
 
 ### 12. Big hotels slow the PC down
 - **What exactly:** many pets, clients and helpers at once bring freezes and memory use up. One player reports about 15 pictures a second with more than 50 animals and 20 people in the morning (46 h, Jan 2025); another measured 5.1 GB of video memory and lows of 35 (14 h, Sep 2026). A few report crashes to the desktop.
-- **How often:** about 20 reviews tell of stutter, freezes or crashes. Six of them tie it to a big or growing hotel; the others had it early or don't name the size.
-- **Why:** the game asks you to grow the hotel, and growing is exactly what makes it stutter, so the most devoted builders are hit hardest.
+- **How often:** about 20 reviews tell of stutter, freezes or crashes. Six of them tie it to a big or growing hotel (two of these mean stuck helpers and more bugs, not fewer pictures a second); the others had it early or don't name the size.
+- **Why:** the game asks you to grow the hotel, and for some players growing is what brings the trouble, so devoted builders are hit hard; but a small house is no protection.
 - **Quotes:** "I've advanced my hotel so much the game simply cannot keep up" (55 h, Sep 2023). "the game actively punishes you for engaging with its primary mechanic" (14 h, Sep 2026; meant is building, which costs pictures per second).
 - **For a new game:** decide the largest hotel first (for example 40 guests) and test that on a weak PC from day one. The best customers are the ones who build the biggest.
 
