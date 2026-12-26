@@ -6,7 +6,7 @@ All pages were opened on **2026-12-25** with the shared tool `gm` (one request a
 
 | Source | Address | What came from it |
 |---|---|---|
-| Steam reviews, all languages | https://api.steampowered.com/IUserReviewsService/GetAppReviews/v1/ (app 1160920) | 929 positive, 425 negative; 1,353 texts collected in 26 languages, **1,207 with usable text, all read** (799 positive, 408 negative), 146 hold only a word or a sign; 435 answers of the studio to reviews |
+| Steam reviews, all languages | https://api.steampowered.com/IUserReviewsService/GetAppReviews/v1/ (app 1160920) | 929 positive, 425 negative; 1,353 texts collected in 26 languages (928 positive, 425 negative), **all read**, and read and counted anew on 2026-12-26; 146 of them hold only a word or a sign; 435 answers of the studio to reviews |
 | Review graph on the Steam store page | https://store.steampowered.com/app/1160920/ | share of positive reviews per month, copies bought on Steam |
 | Metacritic, user reviews | https://www.metacritic.com/game/food-truck-simulator/user-reviews/ | a few player opinions |
 | PlayStation Store, stars | https://store.playstation.com/en-us/concept/10010192 | 2.39 of 5 from 375 ratings, price, features, pictures |
@@ -49,6 +49,8 @@ All pages were opened on **2026-12-25** with the shared tool `gm` (one request a
 | Generación Xbox, 47/100 | https://generacionxbox.com/analisis-de-food-truck-simulator-para-xbox-series-otro-port-fallido/ | Series X picture, menus |
 | Naturalborngamers, 6/10 | https://naturalborngamers.it/food-truck-simulator-la-recensione | volume, camera |
 | iCrewPlay, 6.0/10 | https://icrewplay.com/?p=472107 | radio, map |
+| Movies Games and Tech, 3/10 | https://moviesgamesandtech.com/2024/01/22/review-food-truck-simulator/ | score, faults and controls on Xbox Series X |
+| Xbox Tavern, 2.5 (25 of 100 on Metacritic) | https://www.xboxtavern.com/food-truck-simulator-review/ | score, small text, controls on Xbox |
 | MKAU Gaming, 5.5/10 | https://www.mkaugaming.com/all-review-list/food-truck-simulator-nintendo-switch-review/ | Switch |
 | Gaming.net, 7/10 | https://www.gaming.net/reviews/food-truck-simulator-review-switch | Switch |
 | The Guardian, 2/5 (only a teaser) | https://pipedot.org/63ZVF | first two paragraphs |
@@ -62,13 +64,15 @@ All pages were opened on **2026-12-25** with the shared tool `gm` (one request a
 | Guide to sushi (2024) | https://steamcommunity.com/sharedfiles/filedetails/?id=3384393528 | exact rules of the two sushi games, rice trick |
 | Guide 2022 | https://steamcommunity.com/sharedfiles/filedetails/?id=2863018226 | only a title, no text |
 | Achievements, texts | https://vandal.elespanol.com/logros/pc/food-truck-simulator/77818 | all 50 names and conditions |
-| Achievements, share of players | https://www.wemod.com/cheats/food-truck-simulator-trainers/achievements | percentages |
+| Achievements, Valve's own shares | https://steamcommunity.com/achievements/1160920 | percentages of the first 26 of the 50; our saved copy (`_work/steam/achievements.md`) ends there |
+| Achievements, shares on another site | https://www.wemod.com/cheats/food-truck-simulator-trainers/achievements | percentages of the other 24, whole numbers |
 | Player numbers, length | https://isthereanydeal.com/game/food-truck-simulator/info/ , https://gamebrain.co/game/food-truck-simulator-2022 , https://rawg.io/games/food-truck-simulator , https://www.dekudeals.com/items/food-truck-simulator | highest number of players, median time, HowLongToBeat values, Switch size and prices |
 | Console shops | https://www.xbox.com/en-US/games/store/food-truck-simulator/9ph79v6fc1sj , https://store.playstation.com/en-gb/concept/10010192 , https://www.nintendo.com/us/store/products/food-truck-simulator-switch/ | dates, age ratings, pictures |
 | Technical page | https://www.pcgamingwiki.com/wiki/Food_Truck_Simulator | engine |
 | TV Tropes | https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/FoodTruckSimulator | demo date, rival from the sister game |
 | Others | https://gamesdb.launchbox-app.com/games/details/375661-food-truck-simulator , https://discord.com/game/food-truck-simulator-1440541804817809438 | little |
-| Players' pictures with texts read from them (the pictures are not kept in `images/`) | https://steamcommunity.com/sharedfiles/filedetails/?id=3666924240 (card on selling places), https://steamcommunity.com/sharedfiles/filedetails/?id=3666926229 (card on collectibles), https://steamcommunity.com/sharedfiles/filedetails/?id=3667025411 and https://steamcommunity.com/sharedfiles/filedetails/?id=3328757653 (Joe smoking), https://steamcommunity.com/sharedfiles/filedetails/?id=3709197452 (Marina silver badge), https://steamcommunity.com/sharedfiles/filedetails/?id=3667025736 (quest The Westside Port Grand Prix), https://steamcommunity.com/sharedfiles/filedetails/?id=3213671855 (quest La Vita è Bella), https://steamcommunity.com/sharedfiles/filedetails/?id=2863973072 (English name of the revenge quest) | game texts, looks, badge tasks, quest names |
+| Players' pictures with texts read from them (the pictures are not kept in `images/`) | https://steamcommunity.com/sharedfiles/filedetails/?id=3666924240 (card on selling places), https://steamcommunity.com/sharedfiles/filedetails/?id=3666926229 (card on collectibles), https://steamcommunity.com/sharedfiles/filedetails/?id=3667025411 and https://steamcommunity.com/sharedfiles/filedetails/?id=3328757653 (Joe smoking), https://steamcommunity.com/sharedfiles/filedetails/?id=3709197452 (Marina silver badge), https://steamcommunity.com/sharedfiles/filedetails/?id=3667025736 (quest The Westside Port Grand Prix), https://steamcommunity.com/sharedfiles/filedetails/?id=3213671855 (quest La Vita è Bella), https://steamcommunity.com/sharedfiles/filedetails/?id=2863973072 (English name of the revenge quest), https://steamcommunity.com/sharedfiles/filedetails/?id=3086845886 (last words of the hero, Spanish subtitle) | game texts, looks, badge tasks, quest names |
+| Pictures in press reviews with texts read from them (not kept in `images/`) | https://generacionxbox.com/analisis-de-food-truck-simulator-para-xbox-series-otro-port-fallido/ (Serenity Park, 13:48, "Horario: 06:12"), https://waytoomany.games/2024/02/22/review-food-truck-simulator-xbox-one/ (subtitle "Never truly understood what dad loved so much about this, but now... I kinda get it.") | opening hours, words of the hero |
 
 ## 5. Similar games
 
@@ -100,6 +104,8 @@ The web search of this session was used up at 01:17; after that only direct addr
 - names of the radio stations, composer, voice actors
 - team size for this game, total sales until today
 - name of the woman on third place in the final
+- how long rice must cook; what a shift for Luciano pays; what Clara says if you leave Dennis's money; whether places still close in free roam (looked in all reviews, the saved pages and guides, the pictures and by two web searches on 2026-12-26)
+- the English wording of the quest names and lines that we know only from Russian or Spanish screens (marked "translated")
 
 ## 8. How sure are we
 
@@ -107,4 +113,4 @@ The web search of this session was used up at 01:17; after that only direct addr
 - **From the studio's diaries of July 2022 only:** tastes of the park, the Italian District, the Marina and the Beach.
 - **One player only:** prestige 4 opens the truck in the garage, clock speed (checked with four pictures), the 200 points of the final.
 - **Worked out:** the closing times and rush-hour ends in the table of selling places, order of the quests after number 6, start value of the pickup clock.
-- **Counts of likes and dislikes:** made by a word search in all languages with every hit read, or (with the word "about") tallies from reading; the single reviews are listed in `_work/counts.md`.
+- **Counts of likes and dislikes:** on 2026-12-26 all 1,353 collected reviews were read in full again, each sorted to every point of 08 and 09, and every point then tested with a word search in all languages. The figures hold clear cases only. The review numbers behind each figure, and the doubtful ones, are listed in `_work/counts.md`.

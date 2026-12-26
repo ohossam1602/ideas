@@ -33,7 +33,7 @@ Keys are read from pictures of the running game (`037-shop-sign-and-key-list.jpg
 | | 1 to 6 | cut |
 | Map | wheel or [ ] | zoom (since December 2022) |
 
-Since 2022-10-25 keys can be changed in groups; since 2023-08-11 also the sushi numbers. **Still fixed or troublesome:** Tab (N313, P625, P750), arrow keys for walking (N22, P498), French keyboards at launch (N26, N179), the number block (N91). Left-handed players suffer most: "The controls make game hard to play more than 15 minutes if you are left handed" (N313, November 2023).
+Since 2022-10-25 keys can be changed in groups; since 2023-08-11 also the sushi numbers. **Still fixed or troublesome:** Tab (N313, P625, P750), arrow keys for walking (N22, P498), French keyboards at launch (N26, N179), the number block (N91). Three reviews speak up for left-handed players (N251, N313, P498): "The controls make game hard to play more than 15 minutes if you are left handed" (N313, November 2023).
 
 ## 2. Gamepad and consoles
 
@@ -116,7 +116,7 @@ A ring notebook with four tabs: Recipes, Photos, Collectibles, Tutorials. Recipe
 
 13 for text on the Steam page (2026-12-25): English, French, Italian, German, Spanish, Polish, Russian, Ukrainian, simplified and traditional Chinese, Romanian, Turkish, Portuguese of Brazil. The patch notes also name Thai (2022-09-21) and Japanese (2022-12-15), which the page doesn't list. Switch: 10, with Japanese, without Polish, Ukrainian, Romanian and Turkish (dekudeals.com). Voice only English.
 
-Faults: broken letters and mixed texts at launch in Chinese, Russian, Turkish, Portuguese; names of the program such as SLEEPING_AREA in the Spanish console version of 2024 (`033-garage-tab-with-internal-names.jpg`); a sentence about the camera under the light key; "PRESTIEGE GAINED", "dirtyness", "Mozarella". About 15 negative reviews name the translation.
+Faults: broken letters and mixed texts at launch in Chinese, Russian, Turkish, Portuguese; names of the program such as SLEEPING_AREA in the Spanish console version of 2024 (`033-garage-tab-with-internal-names.jpg`); a sentence about the camera under the light key; "PRESTIEGE GAINED", "dirtyness", "Mozarella". 16 negative and 34 positive reviews blame missing or bad translations, 39 of the 50 in September 2022.
 
 ## 9. Options and accessibility
 
@@ -129,13 +129,13 @@ Faults: broken letters and mixed texts at launch in Chinese, Russian, Turkish, P
 | subtitles | switch for the hero's comments |
 | | hold instead of repeated click |
 
-People with motion sickness complain about film grain and jerks (N23, P1, P18). People who need glasses complain about the small print.
+People with motion sickness complain about film grain and jerks (N23, P1, P18); 8 negative and 5 positive reviews report sickness, headache or sore eyes. The writer of guide 3384393528 calls the small print "a real pain" for people with vision issues, and Xbox Tavern says that small text clutters the screen.
 
 ## 10. Clumsy things, counted
 
 1. One slice per click, walk, put, walk back.
 2. A question "are you sure?" for every single piece thrown away.
-3. Drawers must be opened by hand, stay open and stand in the way; pizza box gets stuck in them (P304).
+3. Drawers must be opened by hand and don't always react (P338). Boxes get caught in them when you take them out (P283; P304 calls it clumsy), and an open drawer in front of the board spoils the cutting (P545).
 4. The board must be empty, otherwise nothing works.
 5. The tray collects, but can't take several things out of the fridge or empty itself into the bin (P691).
 6. Buying in two places without seeing the stock.

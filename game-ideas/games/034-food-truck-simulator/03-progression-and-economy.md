@@ -26,7 +26,7 @@ Prestige can't be spent. By the studio's words it falls when guests get wrong fo
 | One mission | about 200 $ | N90 |
 | Cleaning a gas station | a little more than 100 $ | Destructoid 2022 |
 
-Tip and points depend on time and correctness. A late or wrong order still brings the base price. One player calls it the quick way for crooked traders (P469, translated): give everybody the cheapest dish, no tip, but the full base pay. Fries and burgers earn best per minute, because pizza and sushi cost far more handwork (P105).
+Tip and points depend on time and correctness. A late or wrong order still brings the base price. One player calls it the quick way for crooked traders (P469, translated): give everybody the cheapest dish, no tip, but the full base pay. Pizza and sushi bring more money, but so much handwork that one player finds fries the handiest way to earn (P105, translated).
 
 ## 3. Spending
 
@@ -36,11 +36,11 @@ Tip and points depend on time and correctness. A late or wrong order still bring
 | New oven | 80 $ (launch) | P114 |
 | Most single upgrades | around 100 $ | P105 |
 | The whole kitchen at top level | some thousand $ | P105 |
-| Full tank | some tens of $; more than a kitchen upgrade | P105 |
+| Full tank | a good many tens of $; P105 calls that much dearer than a kitchen upgrade, though the same review gives about 100 $ for most upgrades | P105, translated |
 | Fast travel between gas stations | can cost more than 100 $ | Destructoid 2022 |
 | Paint one garage wall | 10 $ | P164 |
 | Truck layouts | free to 150 $ (PlayStation), 25 to 50 $ (Switch) | picture 031, Nintendo store |
-| Garage set for one of six areas | 25, 125 or 150 $ | picture 028 |
+| Garage set for one of six areas | 25, 125 or 150 $ | pictures 027 and 029 |
 | First paint colours | free | picture 030 |
 | Entry to the competition | must own 2,000 $ | quest text in a player's picture |
 | Prices of single ingredients | not found | |
@@ -99,7 +99,7 @@ The pace of new content is very good for four hours and then stops at once. Afte
 
 ## 7. Story mode against sandbox
 
-Sandbox starts with weak devices and little money (P654), all four foods come through prestige. Players who expected "unlimited money" were disappointed (N346). Achievements for prestige 2 and 3 only register here.
+Sandbox starts with weak devices and little money (P654), all four foods come through prestige. One player who expected "unlimited money" was disappointed (N346). Achievements for prestige 2 and 3 often register only here (02, section 10).
 
 ## 8. What the player works for
 
@@ -113,12 +113,12 @@ Sandbox starts with weak devices and little money (P654), all four foods come th
 
 | Point | Reason | Evidence |
 |---|---|---|
-| From about hour 5 money has little use | upgrades cost less than one shift earns | N50, N90, P105, P114 |
-| Upgrades don't change the work | they save gas and give room, no new hand movement, no speed | P528, 16 helpful votes |
-| Every place feels the same | same kitchen, same dishes, only another view | P609, N221 |
-| No risk | late, wrong and burnt food still pays | P215, P561, N386 |
-| Fuel and fast travel cost more than devices | wrong size of prices | Destructoid, P105 |
-| Learning new skills ends at hour 5 | sushi is the last lesson | P740 |
+| From about hour 5 money has little use | upgrades cost less than one shift earns | N28 (all bought in 5.6 hours), N50, N90, P105, P114 |
+| Upgrades don't change the work | they save gas and give slots and room, no new hand movement, no speed | P528 (16 helpful votes), P105; P164 and P354 say that they do save time |
+| Every place feels the same | same kitchen, same dishes, only another view | our view; that the game soon is the same again in general is said by 38 negative and 34 positive reviews (09, point 4) |
+| No risk | late, wrong and burnt food still pays | P561 (late), P215 and `097-failed-order-under-a-badge-reward.jpg` (wrong), GamesRadar 2022 (burnt) |
+| Fuel and fast travel cost as much as devices | wrong size of prices | P105 (fuel), Destructoid (fast travel) |
+| Learning new skills ends after four to five hours | sushi is the last lesson | N270, N291, N323 |
 
 HowLongToBeat averages (10.5 hours story, 22.5 with side work) and the median of 8 hours played (gamebrain.co) show where the pull ends.
 
@@ -127,7 +127,7 @@ HowLongToBeat averages (10.5 hours story, 22.5 with side work) and the median of
 - One price, 19.99 USD, no add-ons, no in-game shop, no ads, no random boxes.
 - Early and deep sales (Steam news): 10% in the first week, 20% in October 2022, 35% in the Black Week and 40% as a bundle on Cyber Monday 2022, 47% in April 2025, 60% in April 2026, 70% now (5.99 USD, Steam store, 2026-12-25). On Switch down to 3.99 USD.
 - About 20 bundles with sister and partner games, for example "Fuel & Food" with Gas Station Simulator for 34.99 USD on Xbox.
-- Many reviews advise to buy it only in a sale.
+- 27 negative and 24 positive reviews find the price too high; 23 of these 51 advise to wait for a sale or name a lower price. 31 positive and 2 negative ones find it worth its price.
 
 ## 11. Lessons in short
 

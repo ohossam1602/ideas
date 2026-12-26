@@ -26,7 +26,7 @@ The sister game: buy a ruined station, renovate it, stock shelves, repair and wa
 
 - **Better:** you see a place of your own grow; staff that you hire and that gets better takes over work; humour and odd figures are loved.
 - **Worse:** faults and low speed, the story holds back upgrades, no reason to go on after it ("14-15 hours of grindy, repetitive gameplay", a player on gamebrain.co), paid add-ons that some call a cash grab.
-- **Worth learning:** let helpers take over a job at the moment it gets boring. Food Truck Simulator has no staff, and players of the sister game miss it (P38).
+- **Worth learning:** let helpers take over a job at the moment it gets boring. Food Truck Simulator has no staff; 11 reviews wish for staff or machines that help, one of them because the sister game has them (P38).
 
 ### 2. Cooking Simulator (Big Cheese Studio, 2019)
 
@@ -52,7 +52,7 @@ Also a food truck: two androids drive it through a broken America of 2042 to a c
 
 ### 5. PlateUp! (It's Happening, 2022)
 
-Made by one developer as his first game, more than two million sold on Steam.
+Made by one developer as a first game, more than two million sold on Steam.
 
 - **Better:** runs of 15 days; after each day new devices to buy and one of two cards that make the next days harder; devices can be joined into an automatic kitchen; one to four players.
 - **Worse:** critics call the controls imprecise and the interface cluttered.
@@ -80,7 +80,7 @@ Made by one developer as his first game, more than two million sold on Steam.
 
 - **Better:** the day has two halves: in the morning plan the menu, buy, prepare; in the evening serve against the clock. Difficulty can be set, other cooks and waiters help, you arrange the plate yourself and put own creations on the menu. Longest playing time of this list.
 - **Worse:** faults, awkward controls, repetition, progress behind quests. Press average 74 (Metacritic).
-- **Worth learning:** *prepare in peace, serve under pressure* answers a loud complaint about Food Truck Simulator (09-14). Arranging the plate gives pride.
+- **Worth learning:** *prepare in peace, serve under pressure* answers a complaint about Food Truck Simulator that 21 negative and 23 positive reviews make (09, point 14). Arranging the plate gives pride.
 
 ### 10. Kebab Chefs! (Biotech Gameworks, early access 2024, full 2026)
 
@@ -104,5 +104,5 @@ Made by one developer as his first game, more than two million sold on Steam.
 2. **None of this saves a faulty game:** Cooking Simulator 2 has co-op and stands at 50%, Cafe Owner Simulator has staff and stands at 63%.
 3. **Nearly all simulators here are blamed for faults** (1, 2, 3, 7, 8, 9, 10). A stable one would stand out at once.
 4. **Preparing apart from serving** and **a setting for pressure** exist in 4 and 9. Food Truck Simulator has the first only in part and the second not at all.
-5. **Driving yourself** is blamed here and in 7, although 15 of our players enjoy it. In 4 the robots drive.
+5. **Driving yourself** is blamed here (37 negative, 47 positive reviews) and in 7, although 20 positive reviews like the driving as such and 22 laugh about what goes wrong on the road (08, point 9). In 4 the robots drive.
 6. **Few dishes in depth can beat many in part:** Kebab Chefs! has one cuisine and 84%. One example is no proof, but it supports starting small.

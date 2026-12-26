@@ -15,7 +15,7 @@ We didn't hear the game; no videos were loaded. Everything comes from reviews, p
 | Where from | part of it is reused from Gas Station Simulator and other games of the studio (N335, P478) |
 | The studio's idea | a player asked for a radio in June 2020, the developer took it to the next design meeting |
 
-**How it is liked:** "The music is chill" (P404, 136 helpful votes), "The radio is awesome" (P12), "quite pleasant" (Naturalborngamers), "decent, not great but decent" (WayTooManyGames). 15 positive reviews praise it, several because it makes driving and cooking pleasant (P150, P193, P558).
+**How it is liked:** "The music is chill" (P404, 136 helpful votes), "The radio is awesome" (P12), "quite pleasant" (Naturalborngamers), "decent, not great but decent" (WayTooManyGames). 14 positive and one negative review praise it, three of them because it makes driving or cooking pleasant (P150, P193, P558).
 
 **What is wrong:**
 
@@ -46,11 +46,11 @@ Sound carries **no useful information**, though. No report mentions that you can
 
 ## 5. Volume: the real problem
 
-"Getting my ear drums blown out by literally anyone talking whilst not being able to hear the main character" (N1). The same is said by N11, P18, P45, N138 and, for the Xbox version 16 months later, by Naturalborngamers (some voices are fired off at a very high volume, players with headphones are warned). Clara on the phone is hard to understand (N170). Patches changed levels three times (2022-09-16, 2022-09-21, 2022-12-15).
+"Getting my ear drums blown out by literally anyone talking whilst not being able to hear the main character" (N1). The same is said by N11, P18, P45, N138 and, for the Xbox version 16 months later, by Naturalborngamers (some voices are fired off at a very high volume, players with headphones are warned). Clara on the phone is hard to understand (N170). Patches changed levels three times (2022-09-16, 2022-09-21, 2022-12-15). With the ringing phone (section 6) and the repeated lines (section 4), noise is a complaint in 15 negative and 7 positive reviews.
 
 ## 6. The ringing phone
 
-Some update after launch added a phone ringing at the selling points; which one is not known. A Chinese player who downloaded the game again after updates found it there (N33, translated), and a German review of 2023-07-10 already describes ringing without a break (N290, written after 1.8 hours of play; the writer says the ringing was the only reason he returned the game). So it did not start with the update of 2023-08-11, whose notes list no sound change. "There is a RINGING PHONE BACKGROUND NOISE ... every 10 seconds, had to turn off sound completely" (N382, 2025). N393 (April 2026): "constant ringing and bells and alarms in the sfx track that just drive me crazy". No patch note names a repair. A small sound fault alone made people stop playing.
+Some update after launch added a phone ringing at the selling points; which one is not known. A Chinese player who downloaded the game again after updates found it there (N33, translated), and a German review of 2023-07-10 already describes ringing without a break (N290, written after 1.8 hours of play; the writer names the ringing as the only reason for returning the game). So it did not start with the update of 2023-08-11, whose notes list no sound change. "There is a RINGING PHONE BACKGROUND NOISE ... every 10 seconds, had to turn off sound completely" (N382, 2025). N393 (April 2026): "constant ringing and bells and alarms in the sfx track that just drive me crazy". No patch note names a repair. A small sound fault alone made people stop playing.
 
 ## 7. Settings
 

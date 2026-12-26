@@ -20,18 +20,18 @@ An invented American harbour city, drawn as a chalkboard map (`026-city-map-as-c
 
 | Place | Where on the map | Taste of the guests | Closing time or rush hour, with version | Look | Pictures |
 |---|---|---|---|---|---|
-| Serenity Park | centre | burgers | countdown ends 20:00 (worked out from an Xbox picture in Spanish whose label says only "Horario": closing or rush hour not clear) | old park, willow, black sculptures, wooden pavilion, red-white umbrellas | 002 to 005 |
+| Serenity Park | centre | burgers | countdown ends 20:00 (worked out from an Xbox picture in Spanish on generacionxbox.com, address in 12, not among the pictures here: 13:48, "Horario: 06:12"; the word says only "hours", so closing or rush hour is not clear) | old park, willow, black sculptures, wooden pavilion, red-white umbrellas | 002 to 005 |
 | Night Clubs | centre south | burgers, fries | launch version: closing 04:00 (TIME TO CLOSE, 045); later versions: rush hour until 04:00 (RUSH HOURS, 040, 066); worked out | neon, red cinema front, dancers, kebab shop, viaduct | 006, 007, 057, 059 |
 | Business Park | south | not proved; burgers were cooked there in a picture, the studio says you "learn the secrets of sushi-making" here | lunch rush (DevLog 8); hours not found | grey towers, picnic tables, steel climbing dome | 008, 009 |
 | Italian District | north-east, on a loop road in the hills | pizza, burgers | later version: rush hour until 02:00 (RUSH HOURS, 050; worked out) | restaurant garden, vines, bulbs, giant white statue | 010, 011, 079 |
-| Marina | west coast | pizza, sushi | later version: closing 18:00 (German ZEIT ZUM SCHLUSS, time to close, 063, posted 2024; worked out) | sand, palms, yachts, WELCOME gate | 012, 013 |
+| Marina | west coast | pizza, sushi | later version: closing 18:00 (German ZEIT ZUM SCHLUSS, time to close, 063, posted 2024; worked out; the picture also shows the OPEN sign of the sandbox, see below) | sand, palms, yachts, WELCOME gate | 012, 013 |
 | Shipyard | south-west | fries, pizza | not found | cranes, containers, tables made of pallets | 014, 015 |
 | Asian District | north-west | fries, sushi | later version: rush hour 08:00 to 20:00 (map card, 069) | red pavilions, dragon roofs, yellow lanterns | 016, 017, 060 |
 | Beach | west coast, north of the Marina | pizza, sushi | closing about sundown: "eating ends just moments before the sundown" (DevLog 9, before release) | pier with Ferris wheel, roller coaster, arcade machines | 018, 019, 020 |
 
 Tastes from DevLogs 8 and 9 (July 2022); Asian District checked with the map card, Night Clubs and the port with Destructoid (2022). "Worked out" = clock in the picture plus the countdown beside it. Numbers such as 045 are the pictures in `images/`.
 
-**Version and mode.** A label shows what a countdown runs to, and the picture's source tells the version, not the mode. That closing times belong to the guided story and rush hours to free roam (what follows the story, or is chosen from the start) is our reading of the game's own cards; 01, section 2 also gives what doesn't fit it.
+**Version and mode.** A label shows what a countdown runs to, and the picture's source tells the version, not the mode. That closing times belong to the guided story and rush hours to free roam (what follows the story, or is chosen from the start) is our reading of the game's own cards, and it is not settled: the Marina picture (063) counts down to closing beside the green OPEN sign, which by the patch note belongs to the sandbox. More in 01, section 2.
 
 ### Badges (three at each selling place, 24 in all)
 
@@ -75,7 +75,7 @@ The names are read from pictures. The order is safe up to number 6; behind that 
 | 3 | Medium Rare at Serenity Park | first burger, then free orders until prestige 1 |
 | 4 | Here We Go Again | back to the garage, to Clara's shop, then choose a new selling place |
 | 5 | A Night to Remember | Night Clubs, fries, three sauces, work until closing, drain the oil |
-| 6 | (fire) and A New Beginning | escape, then renovate "6 points around the garage" |
+| 6 | (fire) and A New Beginning (translated from Spanish) | escape, then renovate "the 6 points around the garage" (translated, `033-garage-tab-with-internal-names.jpg`) |
 | 7 | Big Boss in a Small Town | Luciano: pizza, then "Cook until work ends. (10min)" in his truck |
 | 8 | Business is Business | starts after the first job for Luciano (N278); one step: order and collect all goods for the vending machine (Turkish text in `039-first-person-driving.jpg`) |
 | 9 | Did Someone Order Take-Away Revenge? | Dennis's garage: lock, tyres, computer, safe |
@@ -85,8 +85,8 @@ The names are read from pictures. The order is safe up to number 6; behind that 
 | 13 | Seaside Job | sell at the coast |
 | 14 | Prepare for a Competition | prestige 4 and 2,000 $ |
 | 15 | The Final Countdown | drive to the arena, win |
-| - | One of Many Meetings | Joe's cleaning job at a gas station (`096-washing-the-gas-station.jpg`); place in the order not known |
-| - | The Westside Port Grand Prix | use the computer to register for Clara's job (a player's Russian picture); place in the order not known |
+| - | One of many meetings (translated from Russian) | Joe's cleaning job at a gas station (`096-washing-the-gas-station.jpg`); place in the order not known |
+| - | The Westside Port Grand Prix (translated from Russian) | use the computer to register for Clara's job (a player's picture, 12, section 4); place in the order not known |
 | - | La Vita è Bella | at a selling place, the goal is to go back to the city (a player's Spanish picture); place in the order not known |
 
 ## 4. Food
@@ -141,7 +141,7 @@ No drinks, no desserts, no salad, no spices.
 | Burger Grill Machine | meat, bacon, buns, fish | level 1: 4 slots, 1 unit of gas per second; later room for 6 patties (P353), less gas |
 | Fries Machine | fries, drain knob, oil | more at once |
 | Oven | three racks, 0 to 250 degrees, timer dial to 30 | less gas, room |
-| Rice cooker | cooked or soft rice by amount of water | |
+| Rice cooker | cooked or soft rice; by the reviews by cooking time, there is no step with water (01, section 8) | |
 | Fridge, Freezer, Shelf | storage | each level +5 places |
 | Order Bags Table | place for open orders | more orders at the same time |
 | Screen Display | order and recipe screens | bigger, more orders (guess) |
@@ -151,7 +151,7 @@ No drinks, no desserts, no salad, no spices.
 | Assembly table | work place; a level of it adds containers for slices under the table (five or six sorts) | containers (guide 3384393528) |
 | Radio | music in the truck | |
 
-Number of levels per device: not found. Players agree that better devices mostly save gas and give room, they don't cook faster (P528, 16 helpful votes; one early review, P164, says the opposite).
+Number of levels per device: not found. Whether better devices cook faster is told differently: no, they only save gas (P528, 16 helpful votes) or give more slots and storage (P94, P105); yes, say two reviews of September and October 2022 (P164, P354).
 
 **Tools:** knife, master knife and master board (from Mr. Hurricane), rolling pin, sauce spoon, pizza peel, tray, cleaning brush, sponge, screwdriver and lock pick (story), pressure washer (gas stations), fire extinguisher (story).
 
@@ -181,9 +181,9 @@ Two sub-tabs: walls and decorations. Six areas: sleeping area, map area, neon wa
 | Set | Price seen | Example |
 |---|---|---|
 | 1 | 25 $ | bare |
-| 2 | owned or cheap | plants (`027-garage-office-glass-box.jpg`) |
-| 3 | 125 $ | wood and letters |
-| 4 | 150 $ | arcade machines, ramen neon (`028-garage-arcade-decoration-set.jpg`) |
+| 2 | not seen ("Owned" in all three pictures) | plants (`027-garage-office-glass-box.jpg`), cactus neon (`029-garage-neon-wall-set.jpg`) |
+| 3 | 125 $ | wood (027), letters (029) |
+| 4 | 150 $ | arcade machine (027), ramen neon (029); the arcade set in place: `028-garage-arcade-decoration-set.jpg` |
 
 One neon set holds a beer mug (**not for ours**; use a juice glass or a burger). Single things can't be placed. Painting one wall costs 10 $ (P164).
 
@@ -213,47 +213,44 @@ From the Steam guide 3281084457 (2024-07-20). All 30 there are decorations for t
 
 | Giver | Job | Pay |
 |---|---|---|
-| Joe | clean a gas station to 100% with washer and hands (quest "One of Many Meetings") | a little over 100 $ (Destructoid) + fast travel |
-| Clara | deliver goods in time; stock a vending machine; her job is registered for on the computer (quest "The Westside Port Grand Prix") | not found |
-| Luciano | shift in his truck | about 200 $ per mission (N90) |
+| Joe | clean a gas station to 100% with washer and hands (quest "One of many meetings", translated) | a little over 100 $ (Destructoid) + fast travel |
+| Clara | deliver goods in time; stock a vending machine; her job is registered for on the computer (quest "The Westside Port Grand Prix", translated) | not found |
+| Luciano | shift in his truck | not found ("one mission" pays about 200 $, writes N90, without a name) |
 
 ## 10. All 50 achievements
 
-Names and texts from vandal.elespanol.com, share of all owners who have it from wemod.com (both 2026-12-25). The share is a good picture of how far people play.
+Names and texts from vandal.elespanol.com. Share of all owners who have it: on the left from Valve's own page (steamcommunity.com/achievements/1160920), whose saved copy ends after 26 of the 50; on the right from wemod.com, which gives whole numbers and lies up to 7 points off Valve's where both are known (all read 2026-12-25). The shares give a picture of how far people play.
 
-| Achievement | Condition | % | Achievement | Condition | % |
+| Achievement | Condition | % (Valve) | Achievement | Condition | % (wemod.com) |
 |---|---|---|---|---|---|
-| Arriba! | first discount at the shop | 90 | Local hero | prestige 3 | 14 |
-| Sun's out, buns out | learned burgers | 89 | Round anniversary! | 100 customers | 13 |
-| Steady debut | first customer | 85 | Businessman | 2,500 $ from orders | 9 |
-| Easy money | order with more than 50% time left | 83 | Artist behind the wheel | 50 km driven | 8 |
-| Greenhorn | prestige 1 | 79 | Champion! | won the competition | 6 |
-| Nice to meat you | first pedestrian hit | 72 | Every story has an end | story finished | 6 |
-| It's Fryday, Fryday... | learned fries | 69 | Tips master | 500 $ in tips | 6 |
-| Kitchen veteran | cooked at places 50 times | 67 | Westside Port King | prestige 5 | 6 |
-| Man on fire | survived the arson | 66 | Strider | cooked at every place | 4 |
-| Can we fix it? | garage repaired | 66 | The real deal | all devices at top level | 3 |
-| It happens... | first wrong order | 58 | Life on the edge | delivery with under 5 s left | 2 |
-| Another one bites the crust! | learned pizza | 57 | Hard work pays off! | all fast travel points | 2 |
-| The Boss is proud | job at Luciano's without mistakes | 49 | Italian job | Italian District opened | 2 |
-| Godfather | found Luciano's shop | 47 | Beast needs to eat | 500 gallons of fuel | 1 |
-| Race driver | delivery with over 30 s left | 46 | Lord of the mob | 300 customers | 1 |
-| Pimp my Food Truck | truck changed 5 times | 46 | The meat is back on the menu | 50 pedestrians hit | 1 |
-| Employee of the month | gas station 100% clean | 42 | Last but not least | all hidden things | 0 |
-| Burglar | took Dennis's money | 40 | One for each! | one challenge at every place | 0 |
-| Effective and impressive | most slices from 25 products | 39 | Arghh... fresh meat | 150 pedestrians hit | 0 |
-| The law of series | 20 orders in a row without mistake | 38 | Legendary employee | 25 jobs | 0 |
-| Rush hour | Asian District opened | 35 | Master and commander | gold at every place | 0 |
-| Windy day! | found Mr. Hurricane's shop | 35 | | | |
-| Rice, Rice Baby | learned sushi | 30 | | | |
-| Gathering the fanbase | 50 customers | 30 | | | |
-| Perfect spot | 10 orders at one place | 23 | | | |
-| Serious player | prestige 2 | 19 | | | |
-| Superstar | prestige 4 | 19 | | | |
-| The Great Hot Dog | hidden: find the statue | 18 | | | |
-| Honesty pays | left Dennis's money | 15 | | | |
+| Arriba! | first discount at the shop | 90.4 | Serious player | prestige 2 | 19 |
+| Sun's out, buns out | learned burgers | 89.6 | The Great Hot Dog | hidden: find the statue | 18 |
+| Steady debut | first customer | 85.0 | Honesty pays | left Dennis's money | 15 |
+| Easy money | order with more than 50% time left | 82.5 | Local hero | prestige 3 | 14 |
+| Greenhorn | prestige 1 | 79.6 | Round anniversary! | 100 customers | 13 |
+| Kitchen veteran | cooked at places 50 times | 74.2 | Businessman | 2,500 $ from orders | 9 |
+| Nice to meat you | first pedestrian hit | 71.8 | Artist behind the wheel | 50 km driven | 8 |
+| It's Fryday, Fryday... | learned fries | 67.2 | Champion! | won the competition | 6 |
+| Man on fire | survived the arson | 64.4 | Every story has an end | story finished | 6 |
+| Can we fix it? | garage repaired | 63.7 | Tips master | 500 $ in tips | 6 |
+| It happens... | first wrong order | 57.5 | Westside Port King | prestige 5 | 6 |
+| Another one bites the crust! | learned pizza | 55.7 | Strider | cooked at every place | 4 |
+| The Boss is proud | job at Luciano's without mistakes | 47.8 | The real deal | all devices at top level | 3 |
+| Pimp my Food Truck | truck changed 5 times | 46.6 | Life on the edge | delivery with under 5 s left | 2 |
+| Godfather | found Luciano's shop | 45.8 | Hard work pays off! | all fast travel points | 2 |
+| Race driver | delivery with over 30 s left | 45.1 | Italian job | Italian District opened | 2 |
+| Effective and impressive | most slices from 25 products | 41.1 | Beast needs to eat | 500 gallons of fuel | 1 |
+| Employee of the month | gas station 100% clean | 41.0 | Lord of the mob | 300 customers | 1 |
+| Burglar | took Dennis's money | 39.5 | The meat is back on the menu | 50 pedestrians hit | 1 |
+| The law of series | 20 orders in a row without mistake | 39.1 | Last but not least | all hidden things | 0 |
+| Windy day! | found Mr. Hurricane's shop | 34.3 | One for each! | one challenge at every place | 0 |
+| Rush hour | Asian District opened | 34.3 | Arghh... fresh meat | 150 pedestrians hit | 0 |
+| Gathering the fanbase | 50 customers | 30.9 | Legendary employee | 25 jobs | 0 |
+| Rice, Rice Baby | learned sushi | 29.8 | Master and commander | gold at every place | 0 |
+| Perfect spot | 10 orders at one place | 26.4 | | | |
+| Superstar | prestige 4 | 19.6 | | | |
 
-Prestige 2 and 3, prestige 4 and the Italian District often don't register in story mode; this is probably why "Italian job" stands at 2% although the story leads everybody there. They work in a sandbox game (guide 3281084457, N278, N402).
+Prestige 2 and 3 and the Italian District often fail to register in story mode (09, point 18; N278 also missed prestige 4). The shares show it: the writer of guide 3281084457 read 20% for prestige 4, but 15.9% for prestige 2, 12.1% for prestige 3 and 2.4% for the Italian District, which can't be missed in the story. They work in a sandbox game (the guide, N402), by N278 on a new save there.
 
 ## 11. Halloween content (2022-10-25)
 
@@ -262,6 +259,6 @@ Two pumpkin paintings for the truck, pumpkin on the roof, spider rims, skeleton 
 ## 12. What is missing
 
 - **Promised by the studio and never delivered:** car repairs, drinks (soda, coffee; also beer and wine, not for ours), 25 to 30 dishes, own prices, name for the company, seasons and weather, events, three rivals run by the computer, bankruptcy, difficulty levels (devlogs 2019 to 2020; forum answers June 2020; news 2022-10-07). The shop page still says "create your own recipes" and "various events"; only a choice among fixed recipes exists.
-- **Asked for by players:** more kinds of food such as hot dogs, tacos, kebab, noodles (about 22 reviews), cold drinks (15), playing together (12), staff (7); single wishes: a horn, a woman as hero, special trucks.
+- **Asked for by players:** more kinds of food such as hot dogs, tacos, kebab, noodles (36 reviews), drinks (16), a route line or own marks on the map (16, partly fulfilled), playing together (14), staff or machines that help (11), a setting for difficulty or time (9), own recipes (8), other trucks (7), a horn (4); a single wish: a choice between a man and a woman as hero (P219).
 - **Not found by us:** the tasks of at least 14 of the 24 badges (section 2) and the rules of the password game (01, section 16).
 - **After the story:** nothing new but higher badges. "Once you've mastered the basic loop, there isn't much else to strive for" (P740, 17 helpful votes).

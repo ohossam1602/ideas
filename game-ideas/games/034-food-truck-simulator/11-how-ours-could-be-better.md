@@ -8,7 +8,7 @@ All of this is our own proposal. Nothing is taken over from the game: no names, 
 
 | Keep | Why | Point |
 |---|---|---|
-| Cooking by hand, step by step, with several things at once | the reason why people play until midnight | 08-1 |
+| Cooking by hand, step by step, with several things at once | the part that is praised most often (106 positive reviews) | 08-1 |
 | The kitchen in one short line, everything within two steps | easy to learn, works on a small screen | 04 |
 | Orders and recipes on boards inside the room | no menus over the picture | 04, 07 |
 | The window as a picture frame for each place | ten new places for the price of ten views | 04 |
@@ -16,14 +16,14 @@ All of this is our own proposal. Nothing is taken over from the game: no names, 
 | A warm reason to start, one funny rival | gives weight to a frying pan | 08-3 |
 | Free colours on every painting of the truck | endless results, little work | 08-6 |
 | Jokes on small things | charm at no cost | 04 |
-| Radio while working | half of the mood | 08-10 |
+| Radio while working | cheap, and 14 positive reviews like it | 08-10 |
 | One teacher per kitchen | clear chapters | 08-14 |
 
 ## Drop
 
 | Drop | Why | Point |
 |---|---|---|
-| Any small game that uses another skill than cooking (numbers, lock picking, password) | the most hated part | 09-1 |
+| Any small game that uses another skill than cooking (numbers, lock picking, password) | the sushi numbers are the single part that most negative reviews blame (74 with the sushi as a whole); side jobs and other small games follow far behind (10) | 09-1, 09 part C |
 | The large open city | costs speed, brings empty minutes | 09-2, 09-6 |
 | Forced lessons of hours | takes the player's game away | 09-8 |
 | Losing goods by age, one by one | punishment and office work | 09-10, 09-15 |
@@ -72,7 +72,7 @@ Answers 09-9. Pick up by drawing over things: five slices stick to the hand. A t
 
 ### 7. The menu writes the shopping list
 
-Answers 09-10. Choose up to six dishes for tomorrow. The list appears by itself, minus what is still there, with the price and the likely number of guests. One tap buys it. Next to every product: *you have 12, enough for one day*. Lists can be saved (*Friday at the harbour*).
+Answers 09-10 and 09-26. Choose up to six dishes for tomorrow. The list appears by itself, minus what is still there, with the price and the likely number of guests. One tap buys it. Next to every product: *you have 12, enough for one day*. Lists can be saved (*Friday at the harbour*).
 
 ### 8. Fresh is a present, old is soup
 
@@ -92,11 +92,11 @@ Answers 09-6, keeps 08-8 and 08-9. The town is a small map of districts. A trip 
 
 ### 12. Trucks that are really different
 
-Answers 09-20, keeps 08-6. A tiny three-wheeler (one device, two guests at once, fits into the narrow market), a van, a long trailer with two windows. Place devices, shelves and boards on a simple grid: your own plan of ways is your skill. Every purchase is visible from outside.
+Answers 09-20, keeps 08-6 and 08-18. A tiny three-wheeler (one device, two guests at once, fits into the narrow market), a van, a long trailer with two windows. Place devices, shelves and boards on a simple grid: your own plan of ways is your skill. Every purchase is visible from outside.
 
 ### 13. A rival you meet every day
 
-Answers 09-4, keeps 08-3. No fire, no burglary. The rival parks opposite, copies your sign, steals the shade, praises his own sauce. You see his queue and he sees yours. It ends in a cook-off with a tie that is hard to call, and afterwards the two trucks can share a place at festivals.
+Answers 09-4 and 09-25, keeps 08-3. No fire, no burglary. The rival parks opposite, copies your sign, steals the shade, praises his own sauce. You see his queue and he sees yours. It ends in a cook-off with a tie that is hard to call, and afterwards the two trucks can share a place at festivals.
 
 ### 14. Side jobs that feed the kitchen
 
@@ -112,7 +112,7 @@ Answers 09-3 and 09-13. The game saves after every handed-out bag, in silence, w
 
 ### 17. Light picture, strong style
 
-Answers 09-2. Drawn, warm, with thick shapes and few colours per place, like the best signs of such a truck instead of brown realism. Only one place is loaded at a time, complete, nothing pops up. Aim: 60 pictures per second on a middle-class phone of five years ago and on a notebook without a graphics card. Food is the most beautiful thing on the screen: steam, shine, melting cheese, crumbs.
+Answers 09-2 and 09-24, keeps 08-16. Drawn, warm, with thick shapes and few colours per place, like the best signs of such a truck instead of brown realism. Only one place is loaded at a time, complete, nothing pops up. Aim: 60 pictures per second on a middle-class phone of five years ago and on a notebook without a graphics card. Food is the most beautiful thing on the screen: steam, shine, melting cheese, crumbs.
 
 ### 18. Own dishes with an own name
 
@@ -120,11 +120,11 @@ Answers 09-4, keeps 08-13. Stack what you like: the game reads salty, sour, fres
 
 ### 19. A plan for the time after the story
 
-Answers 09-4 and 09-5. Before release three things must be ready: a year with seasons and weather (soup in rain, ice in heat, both change the queue), a town festival every seventh day with one odd rule, and wish cards that go on for at least 20 hours. When work on the game ends, say it, and let the last update be a pure repair.
+Answers 09-4, 09-5 and 09-23. Before release three things must be ready: a year with seasons and weather (soup in rain, ice in heat, both change the queue), a town festival every seventh day with one odd rule, and wish cards that go on for at least 20 hours. When work on the game ends, say it, and let the last update be a pure repair.
 
 ### 20. Kitchens with respect
 
-Answers 09-19. Each cuisine is made together with people who cook it at home. Teachers have a character instead of an accent. Start with two cuisines in depth, about 15 dishes each, rather than four in part. Drinks belong to it: lemonade, mint tea, ayran, milkshake; they also fill the short waiting times (15 reviews miss drinks, 09 part C).
+Answers 09-19 and 09-25. Each cuisine is made together with people who cook it at home. Teachers have a character instead of an accent. Start with two cuisines in depth, about 15 dishes each, rather than four in part. Drinks belong to it: lemonade, mint tea, ayran, milkshake; they also fill the short waiting times (16 reviews miss drinks, 09 part C).
 
 ### 21. Hands of all kinds
 
@@ -132,7 +132,7 @@ Answers 09-12. Everything can be done with one hand. All keys free, a mirrored k
 
 ### 22. Two in one truck
 
-Answers 09 part C (12 reviews wish for it, one of them has 57 votes). One stands at the grill, one at the window: the seller hears the wishes, the cook sees the pans, nobody sees both. On one screen or over the net. Alone the game must be complete.
+Answers 09 part C (14 reviews wish for it, one of them has 57 votes). One stands at the grill, one at the window: the seller hears the wishes, the cook sees the pans, nobody sees both. On one screen or over the net. Alone the game must be complete.
 
 ### 23. Badges that depend on you only
 

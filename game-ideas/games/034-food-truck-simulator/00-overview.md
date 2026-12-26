@@ -1,6 +1,6 @@
 # Food Truck Simulator: overview
 
-Read on 2026-12-25. Full addresses of all sources are in `12-sources.md`. "Players" means Steam reviews (all 1,207 with usable text were read); N12 or P48 is the number of a review in our own collection.
+Read on 2026-12-25. Full addresses of all sources are in `12-sources.md`. "Players" means Steam reviews (all 1,353 collected ones were read: 425 negative, 928 positive); N12 or P48 is the number of a review in our own collection.
 
 ## Facts at a glance
 
@@ -31,10 +31,10 @@ You are the nameless son of a food truck pioneer who has just died, and you brin
 
 ## What makes it special
 
-- **The whole job, not only the kitchen.** Shopping, stock, driving, cooking, cleaning, fuel and decoration hang together in one day. Players call exactly this mix the reason they stay, and others call it the reason they leave ("80% of the time driving and only 20% of the time cooking", N106).
+- **The whole job, not only the kitchen.** Shopping, stock, driving, cooking, cleaning, fuel and decoration hang together in one day. 32 positive reviews like this change of tasks, while 37 negative and 47 positive ones complain about the driving ("80% of the time driving and only 20% of the time cooking", N106).
 - **Four food families with four different hand movements.** Burgers are grilled and stacked, fries are fried and dressed, pizza is rolled, spread and baked, sushi is cooked, rolled and cut. Destructoid (2022) praises this even in a 3/10 review.
-- **A cramped, physical kitchen in first person** where several things burn at once. About 270 of 799 positive reviews praise the cooking or call the game fun or relaxing (rough tally).
-- **A told story in a job game**, with voices, phone calls, arson and revenge. It is rare in this genre and splits people.
+- **A cramped, physical kitchen in first person** where several things burn at once. 106 of the 928 positive reviews praise the cooking or serving itself; 588 more only say that the game is fun or good.
+- **A told story in a job game**, with voices, phone calls, arson and revenge. It is rare in this genre and splits people: 61 positive and 4 negative reviews praise story, figures or voices, 20 negative and 12 positive ones dislike them.
 - **It belongs to a family.** The rival is the grown-up nuisance child from the studio's hit Gas Station Simulator, and gas station cleaning jobs were carried over from there.
 
 ## The loops
@@ -96,11 +96,13 @@ You are the nameless son of a food truck pioneer who has just died, and you brin
 | iCrewPlay | 6.0/10 | Xbox, 2024-03-08 |
 | Rectify Gaming | 5/10 | console (OpenCritic) |
 | Generación Xbox | 47/100 | Xbox Series X, 2024 |
+| Movies Games and Tech | 3/10 | Xbox Series X, 2024-01-22 |
+| Xbox Tavern | 2.5 (25 of 100 on Metacritic) | Xbox, 2024-03-30 |
 | WayTooManyGames | 3/10 | Xbox One, 2024-02-22 |
 | Gaming.net | 7/10 | Switch, 2026-04-02 |
 | MKAU Gaming | 5.5/10 | Switch, 2024-06-11 |
 
-**How to read this.** The press judged the launch version of September 2022 or the weaker console versions. Steam players were kinder from the start: 65% positive in the launch month (469 reviews), before the first big update and far above the press's 47; from November 2022 on it is 69%. Even so the share never settled above "mixed": 75% in November 2022 after Update 1, only 30% in April 2023 (7 of 23, mostly anger about the sushi mini-game), between 55% and 88% per month from May 2023 to August 2025, and since then too few reviews to say (review graph on the Steam store page, copies bought on Steam, read 2026-12-25).
+**How to read this.** The press judged the launch version of September 2022 or the weaker console versions. Steam players were kinder from the start: 65% positive in the launch month (469 reviews), before the first big update and far above the press's 47; from November 2022 on it is 69%. Even so the share never settled above "mixed": 75% in November 2022 after Update 1, only 30% in April 2023 (7 of 23; of the 18 negative reviews of that month in our collection six blame the sushi, 09, part C), between 55% and 88% per month from May 2023 to August 2025, and since then too few reviews to say (review graph on the Steam store page, copies bought on Steam, read 2026-12-25).
 
 ## What in it is not for ours
 
