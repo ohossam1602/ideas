@@ -1,0 +1,4 @@
+# Working files and downloaded pages stay out of GitHub
+_work/
+game-ideas/tools/state/
+__pycache__/

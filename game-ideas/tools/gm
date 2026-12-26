@@ -1,0 +1,2 @@
+#!/bin/sh
+exec "D:/Python312/python.exe" -I "D:/Omar Games/tools/gm.py" "$@"
