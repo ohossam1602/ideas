@@ -54,7 +54,7 @@
 
 ### 7. Making the material with your own hands
 
-- **What exactly:** cut the ice, tread the mud, fire the tiles, fell the tree, strip the bark, measure, saw to length. This is the first three houses, and the farm job.
+- **What exactly:** cut the ice, mix and shape the mud, fire the tiles, fell the tree, strip the bark, measure, saw to length. This is the first three houses, and the straw you cut yourself for the Straw House.
 - **How often:** about 50 name it as the best part (key words), and it is the point the negative reviews miss most (see 09, point 4).
 - **The reason:** a brick you have formed yourself is yours. Measuring asks for a little thought and care, which clicking does not.
 - **Quotes:** "There's something that feels genuine in gathering dirt and water, mixing it in a mud ball you put in a mold, and then laying bricks one by one." (50 helpful votes) - "The Trapper Cabin is prob the best one, wish get more builds where need to measure and cut stuff." - "i actually started smelling the wood when i cut it."
@@ -95,7 +95,7 @@
 ### 12. Free ears
 
 - **What exactly:** the game asks for hands and eyes, not for ears. Podcasts, music, films and online lessons run beside it.
-- **How often:** about 20 to 25.
+- **How often:** about 15 to 16 (found by key words).
 - **The reason:** a steady task without talking.
 - **Quotes:** "Which is convenient since I listened to very nutritious podcasts while completing the missions." - One player gives "6/10 if you're ONLY playing this game", 9/10 with a podcast.
 - **For a new game:** make it playable without sound, give a button that lowers only the music, and never stop the work for a speech.

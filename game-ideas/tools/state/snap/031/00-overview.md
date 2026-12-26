@@ -93,7 +93,7 @@ Source: the review graph on the Steam store page, read 2026-12-25. It adds up to
 | 2025 | 152 | 51 | 75% |
 | 2026 | 94 | 42 | 69% |
 
-The best year was 2023, when free new houses came almost every month. After the full release the share fell, because players expected the bugs to be gone and new content now came mostly as paid add-ons (reasons in 09-what-players-disliked.md). Counted over the collected reviews of all purchase types the fall starts more gently: 85% in 2023, 82% in 2024, 74% in 2025, 71% in 2026.
+The best year was 2023, when eleven free new houses came, spread over six months (April, May, June, August, October and November; news). After the full release the share fell, because players expected the bugs to be gone and new content now came mostly as paid add-ons (reasons in 09-what-players-disliked.md). Counted over the collected reviews of all purchase types the fall starts more gently: 85% in 2023, 82% in 2024, 74% in 2025, 71% in 2026.
 
 ## The game in five sentences
 

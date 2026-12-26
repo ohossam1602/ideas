@@ -36,7 +36,7 @@ All pages were read on **2026-12-25**. "Used for" says what came from the page.
 | https://store.steampowered.com/app/4389040/ | House Builder 3: Budget Builds (announced) |
 | https://store.steampowered.com/app/1440170/ | page of the demo |
 | the ten add-on pages again, as https://store.steampowered.com/app/NUMBER/?cc=us&l=english | normal US prices |
-| https://api.steampowered.com/IUserReviewsService/GetAppReviews/v1/ for 3151430 (27 reviews), 4548780 (3), 3348130 (5) and 3392290 (none) | how Electric City, Paving and Deconstruction play and what players dislike in them |
+| https://api.steampowered.com/IUserReviewsService/GetAppReviews/v1/ for 3151430 (27 reviews), 4548780 (3), 3348130 (5) and 3392290 (none); the store pages show 26, 3, 3 and none | how Electric City, Paving and Deconstruction play and what players dislike in them |
 
 ## 3. Other stores and databases
 
@@ -116,6 +116,8 @@ Not read: the guide on secret collectables (`?id=3332608453`; the site asked for
 ## 7. Pictures
 
 The 100 kept pictures are listed one by one, each with its address, in images/index.md: 46 from news posts of the studio on Steam, 36 from Steam store pages, 9 player screenshots on steamcommunity.com, 6 from the PlayStation Store and 3 from GamePressure. For study only.
+
+Looked at but not kept, as proof that the released game still has you take a skill with key I: a player's picture of the Canadian House (https://steamcommunity.com/sharedfiles/filedetails/?id=3453635247) and a store picture of the Tiny Houses add-on (https://store.steampowered.com/app/4218810/).
 
 ## 8. Refused, paused, missing and failed: what is lacking because of it
 

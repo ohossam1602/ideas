@@ -40,7 +40,7 @@ Keys can be changed, but the help panel goes on showing the old ones, and changi
 - **Xbox:** no picture with button signs; layout not found. **Pad on the PC:** a small pad sign stands at the top right (`092-plumbing-manifold-pipes.jpg`, `093-shop-blueprint-scroll.jpg`); which button does what was not found.
 - **On the PC** it was missing at first ("ABSOLUTELY no controller support", April 2022). Since 2023 the game asks at the start of each level: "Press space to leave keyboard input, Press X to leave gamepad input" (news 2023-08-30). Players ask why it does not notice by itself.
 - Steam lists full controller support today. Opinions differ: "even works well with a controller" (Feb 2025); no setting for stick speed, one style of button signs (Aug 2025); with another pad one player could neither move in the menu nor use a tool (Aug 2026).
-- **Steam Deck:** mixed to bad. Runs hot, slows down, one crash of the whole device while laying bricks; one player could not start the game.
+- **Steam Deck:** mixed to bad. Slows down; for one player the processor went over 10 watts and the whole device crashed while laying bricks (review, June 2023); one player could not start the game.
 
 ## 3. Special controls that cause trouble
 

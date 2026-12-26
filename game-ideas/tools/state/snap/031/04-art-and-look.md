@@ -51,9 +51,9 @@ The best artistic decision of the game. You know at once where you are.
 
 ## 5. Materials and detail
 
-- **Wear tells age:** peeling paint on the old house, rust on the mixer (`025-european-house-concrete-mixer.jpg`), stained walls in the cleaning level (`064-summer-cleaning-dirty-house.jpg`).
+- **Wear tells age:** peeling paint on the old house, rust on the mixer (`025-canadian-house-concrete-mixer.jpg`), stained walls in the cleaning level (`064-summer-cleaning-dirty-house.jpg`).
 - **Joints are shown:** rope round each pole (`015-mud-hut-roof-poles-and-walls.jpg`), notched log corners, steel cages in the formwork (`026-european-house-ceiling-ghosts.jpg`). A trained builder praises the right order of work; this precision is the game's honour.
-- **Small jokes on labels:** a wheelbarrow called "John Dirt" (`025-european-house-concrete-mixer.jpg`), rolls of "Good Wool" (`038-half-timbered-house-morning.jpg`).
+- **Small jokes on labels:** a wheelbarrow called "John Dirt" (`025-canadian-house-concrete-mixer.jpg`), rolls of "Good Wool" (`038-half-timbered-house-morning.jpg`).
 - **Weak points:** soft or repeated ground textures, flat grass cards, empty rooms without paint, floor or door. "The nicer the house, the worse it will likely look in the end", writes a player who otherwise likes the game.
 
 ## 6. The ghost language
@@ -73,7 +73,7 @@ The clearest visual idea, worth studying:
 
 ## 7. Camera and hands
 
-- Eye height, wide view, a white dot in the middle. Two bare forearms float in front of you and mirror the place: knitted dark-red mittens in the ice (`003-igloo-first-minute-fire-dog.jpg`), dark-brown hands in the jungle (`012-mud-hut-clay-mixing-gauges.jpg`), light hands elsewhere. Players notice and like that tools and clothes fit place and time.
+- Eye height, wide view, a white dot in the middle. Two forearms float in front of you and mirror the place: dark-red knitted gloves and a knitted sleeve in the ice (`003-igloo-first-minute-fire-dog.jpg`), dark-brown hands in the jungle (`012-mud-hut-clay-mixing-gauges.jpg`), light hands elsewhere. Players notice and like that tools and clothes fit place and time.
 - The crane shows the plot from above; vehicles show it from behind or from the driver's seat (`074-medieval-horse-cart-ride.jpg`).
 - At the end the camera flies over the finished house.
 - When parts are placed quickly the camera jerks from one to the next. About 21 negative reviews tell of nausea or headache (reviews; see 09).
