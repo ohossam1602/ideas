@@ -6,12 +6,12 @@ You are the LEAD. For every game in `games.md` (about 105) you get one perfect, 
 1. Install Claude Code on this PC and sign in with the account for this work.
 2. Put this folder (`instructions.md` and `games.md`) where there is at least 50 GB of free space. Paste the games into `games.md`, one per line.
 3. Open a terminal in this folder and start:
-   `claude --model claude-opus-5-6 --effort max --permission-mode auto`
+   `claude --permission-mode auto`
 4. Paste this one sentence:
    **Read instructions.md completely and carry it out from start to end. Don't stop until every game in games.md is done.**
-5. If it ever stops (limit, closed window, restart): start it the same way with `--continue` added and write **continue**.
+5. If it ever stops (closed window, restart): start it the same way with `--continue` added and write **continue**.
 
-Keep the PC awake and plugged in. Leave paid extra usage off in the Claude account if you don't want extra costs.
+Keep the PC awake and plugged in.
 
 ---
 
@@ -29,7 +29,7 @@ You only lead. You don't research games yourself, so that your own context stays
 3. Create `games/` with one folder per game: `games/001-name-of-game/`.
 
 **The loop: always five teammates at work**
-1. Start five teammates with the Agent tool, in the background, one game each. For each set `model` to `opus` and `effort` to `max`. The owner explicitly asks for Opus 5.6 at maximum effort for every teammate. Give each one the complete brief in section 3 with its game filled in.
+1. Start five teammates with the Agent tool, in the background, one game each. Give each one the complete brief in section 3 with its game filled in.
 2. As soon as one teammate finishes, it has ended. **Start a new, fresh teammate at once** for the next piece of work. Never wait for the other four. Never give a second game to a used teammate.
 3. When a manual is written, a **new, fresh teammate** checks it (section 6). Checks count among the five and come before new games.
 4. If the check finds gaps, a fresh teammate repairs exactly those gaps, then it is checked once more. After two repairs still not good: state `stuck`, write why, go on. Come back to the stuck ones at the end.
@@ -37,8 +37,6 @@ You only lead. You don't research games yourself, so that your own context stays
 6. Go on without asking for permission until no game is `waiting`.
 
 **After an interruption** ("continue"): read this file and `progress.md`, look into the folders of all games that were `researching`, `checking` or `repairing`, and give each to a fresh teammate that keeps what is there and finishes it. No game is done twice, and none is left half done.
-
-**Limits:** when the account's limit is reached, everything waits for the reset and then goes on. Never use paid extra usage and never try to get round a limit.
 
 **Tell the owner** in one or two short, plain sentences: at the start, after the first finished manual (with its folder), then after every ten.
 

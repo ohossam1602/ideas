@@ -45,20 +45,20 @@ def order(j):
                 f"- The manual: {man}\n- Rules and tool: {brief}\n- The checker's gaps: {ROOT}\\checks\\{no}-{j['last']}.md\n\n"
                 + (f"This is a **{k}**: the gaps are few and exact. Do what the brief says about a second repair: only these passages, no reading through, no further improvements.\n" if second else
                    f"Mend exactly those gaps, plus everything that `gm check {no}` names (points without a reason in 08 and 09, wrong US prices).\n")
-                + "Look every fact up yourself first and keep everything else as it is. You work in advisor mode: ask the advisor only as the brief says. End with at most five lines, as the brief says.\n")
-        msg = f"Repair the manual of ONE game: {name} (game {no}), {k}. Your written order is {ROOT}\\tools\\start\\{no}.md: read it first, then the brief it names, and carry both out from start to end. You work in advisor mode."
+                + "Look every fact up yourself first and keep everything else as it is. End with at most five lines, as the brief says.\n")
+        msg = f"Repair the manual of ONE game: {name} (game {no}), {k}. Your written order is {ROOT}\\tools\\start\\{no}.md: read it first, then the brief it names, and carry both out from start to end."
     elif k.startswith("check"):
         r = int(k[-1])
         text = (f"# Order: check round {r}, {name} (game {no})\n\nYou check the manual of ONE game. You didn't write or repair it. Read your whole brief first, {ROOT}\\tools\\check-brief.md, and carry it out from start to end"
                 + (f", the way it describes for round {r}" if r > 1 else "") + f".\n\n- The manual: {man} (change nothing there)\n- Rules and tool: {brief}\n"
                 + (f"- The report of round {r - 1}, with what was repaired: {ROOT}\\checks\\{no}-{r - 1}.md\n" if r > 1 else "") + f"- Your report: {ROOT}\\checks\\{no}-{r}.md\n\n"
-                "You work in advisor mode: ask the advisor only as the brief says. Be strict and fair, prove every gap; PASS when every box of section 6 is true. End with at most five lines, as the brief says.\n")
-        msg = f"Check the manual of ONE game: {name} (game {no}), round {r}. Your written order is {ROOT}\\tools\\start\\{no}.md: read it first, then the brief it names, and carry both out from start to end. You work in advisor mode."
+                "Be strict and fair, prove every gap; PASS when every box of section 6 is true. End with at most five lines, as the brief says.\n")
+        msg = f"Check the manual of ONE game: {name} (game {no}), round {r}. Your written order is {ROOT}\\tools\\start\\{no}.md: read it first, then the brief it names, and carry both out from start to end."
     else:
         text = (f"# Order: the manual of {name} (game {no})\n\nYou make the manual for ONE game. Read your whole brief first, {brief}, and carry it out from start to end; it holds the task, the rules and the tools.\n\n- Your folder: {man} (write only there)\n"
                 + ("- A teammate worked on it before: read `_work/handover.md` right after the brief, keep what is good, do nothing twice.\n" if k == "finish" else "")
-                + "\nInvent nothing. You work in advisor mode: ask the advisor when the brief says so. End with at most ten lines, as the brief says.\n")
-        msg = f"{'Finish' if k == 'finish' else 'Make'} the manual for ONE game: {name} (game {no}). Your written order is {ROOT}\\tools\\start\\{no}.md: read it first, then the brief it names, and carry both out from start to end. You work in advisor mode."
+                + "\nInvent nothing. End with at most ten lines, as the brief says.\n")
+        msg = f"{'Finish' if k == 'finish' else 'Make'} the manual for ONE game: {name} (game {no}). Your written order is {ROOT}\\tools\\start\\{no}.md: read it first, then the brief it names, and carry both out from start to end."
     return text, msg
 
 

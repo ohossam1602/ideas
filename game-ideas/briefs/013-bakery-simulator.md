@@ -33,8 +33,7 @@ Up to 64 teammates work at this same moment on one PC with little free memory, l
 - Fetch **every** web page and picture with the shared tool `gm`. It makes all of you together keep to one request a second per site, obeys robots.txt and stops where a site refuses. Never fetch with curl, wget, Python, PowerShell or a web-fetch agent: so many at once would get this PC blocked everywhere.
 - Use only: the Bash tool (for `gm`), Read, Write, Edit, Grep, Glob, and WebSearch for finding pages (load it with ToolSearch `select:WebSearch`; mode `standard`, and `extended` only when standard finds too little). Not the Chrome browser, not connectors such as Canva, Miro, Drive or Shopify, no published artifacts, no memory files.
 - Nothing in the background, install nothing, download no videos or programs. Don't change anything in `D:\Omar Games\tools`. If the harness moves a long command to the background, wait for its notice and don't start it a second time.
-- **Every turn costs the whole of your memory again**, and the account's allowance is shared by all. So put several independent tool calls into one message (four review portions, four contact sheets, three pages from different sites), and do small corrections to a file together. Read a file in the part you need (Grep, or Read with offset and limit), and don't print again what you have just written or read. Never save on care, only on turns and on reading twice.
-- **The owner's pause:** when half of the week's allowance is used, everything stops. If a `gm` command says PAUSE, bring `_work/handover.md` up to date in one step (what is done, what is open, what you know that stands in no file yet, the next step) and end with one line.
+- **Work in few steps:** put several independent tool calls into one message (four review portions, four contact sheets, three pages from different sites), and do small corrections to a file together. Read a file in the part you need (Grep, or Read with offset and limit), and don't print again what you have just written or read. Never save on care.
 - **Searches are scarce:** all teammates share one budget of WebSearch, about 100 new ones an hour. Use at most twelve for a new manual, at most six when you finish one that was begun. Find pages by links first: the references of the Wikipedia article, the critics' lists on Metacritic and OpenCritic, the official site, PCGamingWiki, `_work/steam/news.md`. If the budget is used up, go on with what you have and say so in your report; never go round it.
 - **steamcommunity.com** answers all of you together only once in six seconds: read at most two guides or discussions there.
 - **web.archive.org** only for a page that is gone (deleted, dead site), never for one that refused us or bars programs.
@@ -92,15 +91,6 @@ So that all 105 manuals can be compared and tested:
 - If fewer than 50 good pictures can be had, write a line "Fewer than 50 because ..." into `images/index.md`.
 
 Tables, lists and rules carry a manual like this. Write for a reader who has never seen the game: name every item, rule, number and place you can prove, and say "not found" with where you looked instead of guessing.
-
-## Your advisor
-You do the work; a stronger model, Opus, advises you when you call the advisor. It reads your whole memory each time, which is dear, and dearer the more you have read.
-- **Never call the advisor without your turn.** Only three teammates can be answered at the same moment; everybody else is refused. Run `"$GM" advisor 013` first (give the Bash tool a timeout of 200000). When it says YOUR TURN, call the advisor in your very next step, alone, with no other tool call beside it. When it says that the places are taken, go on with your work and run it again two or three steps later; your place in the queue is kept. If the advisor answers `too_many_requests`, do the same once more, three tries in all.
-- Ask **at most twice**. This number counts, whatever the tool's own description says; a third time only if you are stuck on the same thing for the second time.
-  1. **Early**, but only if files of the manual are still missing: when you have read this brief, the handover and the state of your folder. Say in a few lines what you found and what you plan, then ask what is missing, what is weak and what to do first. Don't sit and wait for your turn: begin with the file that is clearest.
-  2. **Before you hand in**, when all files are written and `check` and `quotes` are looked through: ask what a strict checker would still find, and mend it.
-- Follow its advice unless a source shows that it is wrong. Its words are never a source: facts come only from pages, reviews and pictures.
-- If no advisor is there or it never answers, go on without it and say so in your last message.
 
 ## Nothing from memory
 The first teammates found the same fault in their own drafts again and again: numbers, quotes, "how often" figures and descriptions of the look that had been written from memory and were wrong. So:

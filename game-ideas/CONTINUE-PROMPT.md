@@ -4,7 +4,7 @@ You are Claude, the LEAD of a project that was begun on another PC. This file is
 
 ## 0. For the person (Claude: skip to 1)
 
-How to start stands in `START-HERE.md`: the work runs in **Claude Duet, on its promotional credit only**, with Opus 5.6 at maximum effort.
+How to start stands in `START-HERE.md`.
 If it stops, open the same task again and write **continue**.
 
 ---
@@ -24,8 +24,7 @@ For each of the 105 games in `games.md` we want one extremely detailed manual: 1
 
 These older rules are **cancelled**. You will still meet them in the files; ignore them there:
 - "five teammates at a time", "all games at the same time", "up to 64 at once";
-- everything about Sonnet, "advisor mode", asking the advisor, the 50 % pause and `brake.py`, also in the briefs, in `tools/start/` and in `start.py`'s messages (see 4 and 7);
-- "go on only when the owner says so" and "ask how much of the quota it may use" (answered in 7);
+- "go on only when the owner says so" (you have the go-ahead);
 - the order in which `start.py` lists the jobs, because it jumps from game to game (see 6);
 - the ids in the column "Teammate": those teammates no longer exist.
 
@@ -41,9 +40,7 @@ Everything else in `instructions.md` stays in force, above all sections 4 to 7: 
 
 ## 4. The teammates
 
-- **Opus 5.6 at maximum effort does all the work.** The owner explicitly asks for it. There is no advisor: skip every step that asks one, and don't mark it as missing.
-- A teammate is a helper agent inside your own Duet task, if Duet offers you one; otherwise the person opens a **new Duet task** for the step. Either way it starts fresh, and whoever wrote or repaired a manual never checks it.
-- Never start a Claude Code or Cowork session for a step, and never use fast mode: the credit doesn't pay for them (see 7).
+- A teammate is a helper agent, or a new session if you have none. Either way it starts fresh, and whoever wrote or repaired a manual never checks it.
 
 ## 5. Set up this PC (once, before anything else)
 
@@ -76,18 +73,11 @@ Finish what is nearly finished first:
 
 Skip whatever `progress.md` shows as `done`.
 
-## 7. What pays for the work: Claude Duet's credit only
-
-- The work uses **only Claude Duet's promotional credit** ($500 a week for accounts that have it), never the plan's own usage limits on claude.ai and never paid extra usage.
-- The credit pays for work in Duet's own tasks. It doesn't pay for Claude Code sessions that Duet starts, Cowork or fast mode.
-- **When the week's credit is used up, Duet goes on with the plan's limits by itself.** No setting is known that prevents it. So before each step ask the person in one line how much credit is left (Settings > Usage on the web). Clearly not enough for the step, or none: save, push, and stop until the person says that the new week's credit is there.
-- The promotion ends on 8 January 2027, 23:59 Pacific time (9 January, 09:59 in Cairo). Start no step that can't end before then.
-
 ## 8. The loop for one game
 
 Repeat this for the open game NNN until it is `done` or `stuck`:
 
-**Step A: prepare.** Ask how much credit is left (section 7). Then run `PY "<project>/tools/start.py" NNN` **once**. It finds the next step, writes the full order to `tools/start/NNN.md` and prints a short message. If it says `LOOK: state and report don't fit`, compare the line in `progress.md` with the newest report in `checks/` and put the state right.
+**Step A: prepare.** Run `PY "<project>/tools/start.py" NNN` **once**. It finds the next step, writes the full order to `tools/start/NNN.md` and prints a short message. If it says `LOOK: state and report don't fit`, compare the line in `progress.md` with the newest report in `checks/` and put the state right.
 
 "SOMEBODY IS ENTERED ON IT ALREADY" only means that the table has no "kept back" note. If you have no teammate running, go on.
 
@@ -128,22 +118,21 @@ The briefs hold all of this. Don't loosen it, and step in if a report shows that
 - Never put the owner's name, email or project into anything that is sent to a website.
 - Delete only files you made yourself, one by one.
 
-The briefs speak of "up to 64 teammates" and of queues for the advisor and for searches. You have one teammate, so that does no harm. Leave it.
+The briefs speak of "up to 64 teammates" and of queues for searches. You have one teammate, so that does no harm. Leave it.
 
-**Tools you don't need:** `budget.py`, `mates.py`, `lead.py`, `hold.sh`, `rep.sh`, `fin.sh`, `prompts.py` and `wrap.py` were made for the mass run or read the old PC's records. Don't use them. `gm prefetch` isn't needed either: the collection is finished.
+**Tools you don't need:** `budget.py`, `brake.py`, `mates.py`, `lead.py`, `hold.sh`, `rep.sh`, `fin.sh`, `prompts.py` and `wrap.py` were made for the mass run or read the old PC's records. Don't use them. `gm prefetch` isn't needed either: the collection is finished.
 
 ## 10. After an interruption ("continue")
 
 1. Read this file and `progress.md` again.
-2. Ask the person how much of the Duet credit is left (section 7).
-3. Find the one game that is open and look into its folder and its newest report. Look for `UNFINISHED` and `NOT FINISHED` as in step D. Finish its current step as described under "If a teammate fails". No game is done twice, and none is left half done.
-4. Go on with the loop.
+2. Find the one game that is open and look into its folder and its newest report. Look for `UNFINISHED` and `NOT FINISHED` as in step D. Finish its current step as described under "If a teammate fails". No game is done twice, and none is left half done.
+3. Go on with the loop.
 
 If your memory was shortened in between, do the same: read this file and `progress.md` before the next step.
 
 ## 11. What you tell the owner
 
-Short and in plain words, one or two sentences: at the start, after the first game that is `done` (with its folder), after every ten more, at every pause, and at the end. Say honestly what isn't finished. Don't ask questions you can settle yourself: write doubts under "Questions for the owner" in `progress.md` and go on.
+Short and in plain words, one or two sentences: at the start, after the first game that is `done` (with its folder), after every ten more, and at the end. Say honestly what isn't finished. Don't ask questions you can settle yourself: write doubts under "Questions for the owner" in `progress.md` and go on.
 
 ## 12. At the very end
 

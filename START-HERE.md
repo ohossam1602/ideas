@@ -33,7 +33,7 @@ Read this first, then `game-ideas/CONTINUE-PROMPT.md`. Where the two differ, **t
 
 ## When your game is `done` or `stuck`
 
-Push everything and tell the owner in one line. Then take the next free game the same way, if there is credit left for it. Leave the `_work` folder and your file in `claims/` where they are.
+Push everything and tell the owner in one line. Then take the next free game the same way. Leave the `_work` folder and your file in `claims/` where they are.
 
 ## What is different from the old PC
 
@@ -43,18 +43,13 @@ Only `tools/state/cache` (saved copies of web pages for the tool) and empty lock
 
 "One game at a time" and "one teammate at a time" in `CONTINUE-PROMPT.md` hold for each person.
 
-## Setting up: Claude Duet, on its credit only
+## Setting up
 
-**For the person**
-1. In Claude on the web, open **Settings > Usage**. You need the **Claude Duet promotional credit** there ($500 a week). If you don't see it, your account hasn't got it: don't start, and tell the owner.
-2. Leave paid extra usage (usage credits) **off**.
-3. In Settings, choose **Opus 5.6** and the highest effort for Duet.
-4. Start a task in **Claude Duet** (not Claude Code, not Cowork, no fast mode), give it access to `https://github.com/ohossam1602/ideas`, and write: **Read START-HERE.md completely and carry it out.**
-5. When the week's credit is used up, Duet goes on with your plan's own limits by itself. So look at Settings > Usage before each step, and stop the task when the credit is nearly gone.
+**For the person:** give your Claude access to `https://github.com/ohossam1602/ideas` and write: **Read START-HERE.md completely and carry it out.**
 
 **For Claude**
-- Duet works on a computer in the cloud. `setup_new_pc.py` runs on Windows only; elsewhere copy the tools to a folder outside the repository, put the paths right there, and never commit them (035 was checked that way).
+- `setup_new_pc.py` runs on Windows only; elsewhere copy the tools to a folder outside the repository, put the paths right there, and never commit them (035 was checked that way).
 - If web pages can't be opened there, a last check works from the saved pages, as with 035; say so in the report. A repair that needs a page you can't open: write down which one, and tell the owner.
-- Then sections 5 to 8 of `CONTINUE-PROMPT.md`.
+- Then sections 5, 6 and 8 of `CONTINUE-PROMPT.md`.
 
 Keep the repository private: the pictures and texts are for study only.
