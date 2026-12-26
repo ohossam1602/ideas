@@ -9,7 +9,7 @@
 | https://store.steampowered.com/app/2663530/ | shop text, price, platforms, tags, languages, system needs, models for the game |
 | https://steamcommunity.com/achievements/2663530 | names and shares of the achievements |
 | Steam news of app 2663530 (37 posts, saved in `_work/steam/news.md`) | all updates with dates, exact changes, sales |
-| Steam reviews of app 2663530 (saved in `_work/reviews/`) | 1,300 texts read: all 301 negative ones with text and 999 positive ones (the most helpful of ten periods), April 2024 to December 2026; numbers N1 to N301 and P1 to P999; long texts are shortened in the reading files and about 215 of them were also read in full; 35 answers of the studio |
+| Steam reviews of app 2663530 (saved in `_work/reviews/`) | 1,326 reviews, all read in full on 2026-12-26: 327 negative ones (301 with text, 26 of one word or sign; Steam counts 328) and 999 positive ones (a sample: the most helpful of ten equal periods, about 15 % of 6,602), April 2024 to December 2026; numbers N1 to N301 and P1 to P999; which review names which point stands in `_work/counts.md`; 35 answers of the studio |
 | https://store.steampowered.com/app/2976480/ | soundtrack: price, 17 pieces, authors |
 | https://poolsthegame.com | list of platforms and shops |
 | https://tensori.fi | studio; picture 003 |

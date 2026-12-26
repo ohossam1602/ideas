@@ -7,8 +7,8 @@ The game is written **POOLS** (all capitals) in every shop. The Steam number 266
 | Point | Fact | Source |
 |---|---|---|
 | Full title | POOLS | Steam, 2026-12-25 |
-| First release | 26 April 2024 on PC (Windows); Mac and Linux builds followed in May 2024 | Steam; itch.io devlog of 22 May 2024 |
-| Demo | public since about 10 November 2023 (first demo patch note) | Steam news |
+| First release | 26 April 2024 for Windows, Mac and Linux at the same time. (The devlog of 22 May 2024 about Mac and Linux only means the downloads on itch.io) | Steam; PCGamingWiki; Wikipedia; itch.io devlog |
+| Demo | public since about 10 November 2023 (first demo patch note); on Mac since 16 December 2023 | Steam news |
 | Developer | Tensori Oy, Finland. Press texts of 2024 say Jyväskylä | Games Press 2024-04-30; Wikipedia |
 | Publisher | Tensori together with UNIKAT Label (co-publishing and marketing, run by Michal Napora) | Steam; Steam news 2024-06-14 |
 | Team size | not published. The credits as quoted by Wikipedia name four developers: Joni Londén (programmer and artist), Sami Lahtinen, Antti Järvinen (programmer and head of the studio) and Joni Halttunen, plus composers and sound makers (Michal Napora, Valtteri Oinonen, Erik Nyholm, Mikko Tarmia, Sjellos and Tohmei, Jackson Derby). Tensori calls itself "our small team" | Wikipedia; Vice 2025-04-24 |
@@ -26,13 +26,13 @@ The game is written **POOLS** (all capitals) in every shop. The Steam number 266
 | Platform | Date | Price in the US (read 2026-12-25) | Special points |
 |---|---|---|---|
 | Steam (Windows, Mac, Linux, Steam Deck) | 26 Apr 2024 | 9.79 USD, on sale 5.87 USD | 24 achievements, demo, trading cards |
-| itch.io | 26 Apr 2024 | sold there too (rated 4.6 of 5 by 34 people) | builds for three systems |
+| itch.io | 26 Apr 2024 | 9.79 USD or more (rated 4.6 of 5 by 34 people) | builds for three systems |
 | GOG, Epic | listed on the official site | not found: both shops refuse programs | |
 | PC VR (free update of the Steam game) | 30 May 2025 | in the same purchase | any OpenXR headset, stick movement or teleport |
 | iPhone, iPad, Mac App Store (Vision Pro runs the iPad app) | 6 Nov 2025 | free with chapter 1, the rest is one purchase of about 10 USD | one purchase counts on all Apple devices |
 | PlayStation 5 and PS VR2 | 24 or 25 Nov 2025 | 9.99 USD, on sale 5.99 USD; it started at 13.99 USD | flat and VR demo, 25 trophies |
 | Nintendo Switch (also plays on Switch 2) | 26 Feb 2026 | 9.79 USD, on sale 8.32 USD | |
-| Soundtrack (Steam add-on 2976480) | 31 May 2024 | 1.49 USD | 17 tracks |
+| Soundtrack (Steam add-on 2976480) | 31 May 2024 | 1.99 USD | 17 tracks |
 
 An Xbox version was not found: the official site lists only Steam, PlayStation, Nintendo, GOG, Epic, itch.io and the App Store (poolsthegame.com, 2026-12-25).
 
@@ -52,7 +52,7 @@ An Xbox version was not found: the official site lists only Steam, PlayStation, 
 |---|---|---|
 | Steam reviews | 6,602 positive, 328 negative = 95 % positive | Steam, 2026-12-25 |
 | Best months by number of reviews | May 2024 (1,142 positive, 72 negative) and April 2024 (696 and 34, in only five days) | Steam review history |
-| Weakest month | March 2026: 88 % positive (216 and 27) | Steam review history |
+| Weakest month | March 2026: 89 % positive (216 and 27) | Steam review history |
 | Owners on Steam | 100,000 to 200,000 (an outside estimate, perhaps old) | SteamSpy, 2026-12-25 |
 | Most players at one time | 350 (launch weeks); 161 at the free chapter in April 2025; 136 in March 2026; now 17 on average | SteamCharts, 2026-12-25 |
 | iPhone and iPad | about 225,000 installs, 12,000 users a month (estimate) | AppGoblin, 2026-12-25 |
@@ -93,11 +93,11 @@ So the look belongs to nobody, but everybody knows it. Whoever makes one more wh
 
 ## What makes it special
 
-- **It promises safety and is frightening all the same.** The shop text says: no monsters, no sudden scares. About 35 % of the 999 positive reviews read for this manual speak about exactly that (own count, see 08).
+- **It promises safety and is frightening all the same.** The shop text says: no monsters, no sudden scares. A third of the 999 positive reviews read for this manual (325) speak about exactly that, and 668 praise the mood (own count, see 08).
 - **One subject, done very well.** Tiles, water, light and echo carry the whole game. "The environment is the monster," one player wrote (Steam review).
 - **Nothing on the screen.** No text, marks, bars or button hints during play.
 - **Every way leads on.** Branches come together again, so getting lost feels dangerous but costs nothing.
-- **It can be a horror game or a wellness bath.** 19 % of the positive reviews call it relaxing, calming or even therapy (own count).
+- **It can be a horror game or a wellness bath.** 22 % of the positive reviews read (215 of 999) call it relaxing, calming or even therapy (own count).
 - **It grew for free:** swimming and diving under water, a seventh chapter that is the largest of all, VR for all PC owners and many comfort settings came without extra cost.
 
 ## The three loops
@@ -110,4 +110,4 @@ So the look belongs to nobody, but everybody knows it. Whoever makes one more wh
 
 ## If you know only one thing
 
-POOLS proves that light, sound and doubt can hold a player for two hours with almost no rules. It also shows the price of that: 40 % of the 301 negative reviews say in one form or another "I only walk" (own count, see 09). Our chance lies between those two facts.
+POOLS proves that light, sound and doubt can hold a player for two hours with almost no rules. It also shows the price of that: 35 % of the 327 negative reviews miss something to do, and with those who only say "boring" it is nearly half (48 %; own count, see 09). Our chance lies between those two facts.

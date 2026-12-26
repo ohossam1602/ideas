@@ -257,3 +257,9 @@ Next: advisor (2nd call, last), mend, check + quotes, SubagentHandback. Do not f
 ### 10:00 state (third teammate)
 Advisor asked once (the closing call). All its points mended (face's mouth = side way; hidden-wall reason; difficulty table; ch 2 end; statue in ch 2 and 5; 056 chapter not named; 059 marked as match; composers named; 12 lines; long-review note in 08/09; DayOne kept because the xboxera page is headed DayOne).
 gm check OK (about 24,000 words, 100 pictures), gm quotes 0 to look at. Next: SubagentHandback. Lead should delete c014 and sheet-03 (private photo of a child).
+
+## SECOND REPAIR (2026-12-26)
+- All 11 gaps and all small things of checks/048-2.md mended; what was done stands there under "Repaired".
+- All 1,326 reviews read in full and coded one by one (327 negative, 999 positive). Result with review numbers: `_work/counts.md`. Codes and rules: `_work/tmp/r2/codes-neg.tsv`, `codes-pos.tsv`, `scheme.md`; `python3 -I mkcounts.py` there writes counts.md again.
+- Every "How often" figure of 08 and 09 and every sentence that rests on one (00 to 07, 10, 11, 12) corrected. Point numbers kept; new points 08-19 to 08-22 and 09-19 to 09-23. Older figures in these notes (word hits, "about") are out of date.
+- No page fetched, no web search. Open questions: checks/048-2.md, "Needs a page".

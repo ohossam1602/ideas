@@ -1,6 +1,6 @@
 # Pools: sound and music
 
-Sound does half of the work here. 25 % of the 999 positive reviews read praise it (own count, file 08), and the most repeated advice is: wear headphones. We could not listen to the game; this file uses the studio's notes, the soundtrack page, press and reviews.
+Sound does half of the work here. 212 of the 999 positive reviews read (21 %) and even 22 of the 327 negative ones praise it (own count, file 08), and a frequent advice is: wear headphones. We could not listen to the game; this file uses the studio's notes, the soundtrack page, press and reviews.
 
 ## The rule
 
@@ -16,7 +16,7 @@ As a rule there is no background music (Steam shop text: "No background music").
 | Breath: heavy after running, a long sigh on a chair (P111) | always | you are a body |
 | Lamps buzzing when you come near, a steady electric hum under everything | all chapters | real, but the hum gave one player a headache (P614) |
 | Room echo | all halls | you hear the size of a hall before you see it |
-| Doors banging open, creaking planks | later chapters | small frights; too loud for many (P676) |
+| Doors banging open, creaking planks | later chapters | small frights; too loud for some (P405, P676) |
 | Far thump, low growl, howl, scraping metal | now and then | something large seems to live here |
 | Something creeping in a vent | seldom, on purpose rarer since April 2025 (news) | look up |
 | Whisper | black stairs of chapter 2; far away in the hotel of Chapter 0 (P51) | the only "voice" |
@@ -32,11 +32,11 @@ As a rule there is no background music (Steam shop text: "No background music").
 | Echo | depends on room size and changes while you walk; sounds from other rooms come through the openings and round corners (itch 2024-01-23) |
 | Steps | left and right foot can be set wider or narrower in the stereo picture (news 2024-10-23) |
 | Under water | everything gets dull; bubbles |
-| Faults | crackling in Chapter 0 at first, repaired in five days (news 2025-04-26); sometimes the sound of a far room plays in the wrong place, or stops at a door (P211) |
+| Faults | crackling in Chapter 0 at first, repaired in five days (news 2025-04-26); one player heard the sound of a far room in the wrong place, or it stopped at a door (P211, November 2024); the patch note of 21 April 2025 names a repair of "ambient water audio" playing "at incorrect places" |
 
 ## The music
 
-Seventeen short pieces, sold for 1.49 USD (Steam, 2026-12-25), one to four minutes each. Twelve of the seventeen are called "Ambient": sound areas, not songs. Players hear them "blending in organically with the world" (P666).
+Seventeen short pieces, sold for 1.99 USD (Steam, 2026-12-25), one to four minutes each. Twelve of the seventeen are called "Ambient": sound areas, not songs. Players hear them "blending in organically with the world" (P666).
 
 | Piece | By |
 |---|---|

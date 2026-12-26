@@ -22,13 +22,13 @@ All Steam numbers were read on 2026-12-25 on each game's shop page. "Median play
 | 13 | LIMSCAPE | SMOOTHEA, 2025 | 86 % of 182 | not found | five stages plus a level builder |
 | 14 | Liminal Shroud | Everdeep Studios, 2026 | 86 % of 143 | not found | no monsters, visual puzzles |
 
-What the table tells us (my reading): among the liminal games POOLS has one of the best ratings although it has the fewest rules. The free or very cheap short ones (BABBDI, The Complex) score about as high. The one that promised most, Subliminal, was judged hardest.
+What the table tells us (my reading): among the liminal games POOLS has one of the best ratings although it has the fewest rules. Two short ones that cost nothing (BABBDI) or half as much (The Complex, 4.99 USD) score about as high. The one that promised most, Subliminal, was judged hardest.
 
 ### 1. Dreamcore
 
 - **What it is:** the direct rival. First-person bodycam with tape look, Unreal Engine 5. Areas: Dreampools, Eternal Suburbia, Playrooms, Liminal Hotel, Dead Mall. About 9 USD at launch (DayOne, 2025).
 - **Better:** real, open mazes for people who want to get lost (Adventure Game Hotspot counts about 500 rooms in Dreampools); each world has its own childhood theme; a small aim (find the torch to be able to enter the dark part) gives the walk a purpose; day and night in the suburb.
-- **Worse:** you can walk for hours without progress; identical houses; the sound clue is only heard with headphones; you cannot ride the slides (Adventure Game Hotspot 50 %, DayOne 8.2/10). It came out with two of five planned worlds. One POOLS player felt sick there but not in POOLS (Steam review).
+- **Worse:** you can walk for hours without progress; identical houses; the sound clue is only heard with headphones; you cannot ride the slides (Adventure Game Hotspot 50 %, DayOne 8.2/10). It came out with two of five planned worlds. One POOLS player felt sick there but not in POOLS (P811).
 - **Worth learning:** one single object to look for is enough of an aim. But a maze needs landmarks and must confirm that you are getting somewhere.
 
 ### 2. Anemoiapolis: Chapter 1
@@ -43,7 +43,7 @@ What the table tells us (my reading): among the liminal games POOLS has one of t
 - **What it is:** one Japanese metro corridor that repeats. If something is wrong, turn back; if not, go on. Eight right answers in a row and you are out. Made in nine months, more than 3 million downloads (Wikipedia).
 - **Better:** turns pure looking into a game with a rule that fits on a wall sign. Everybody understands it in a minute, so it suits streams, phones and groups of friends (my reading). It has VR, phone and console versions and even a cinema film (2025).
 - **Worse:** very short, little reason to play again (critics quoted by Wikipedia); only one place; no wonder or beauty.
-- **Worth learning:** **the strongest answer to "I only walk".** Players of POOLS already search for things that changed; a light rule could reward that.
+- **Worth learning:** **the strongest answer to "I only walk"** (our reading). Some players of POOLS already watch for things that changed (P348, P789); a light rule could reward that.
 
 ### 4. Escape the Backrooms
 
@@ -54,8 +54,8 @@ What the table tells us (my reading): among the liminal games POOLS has one of t
 
 ### 5. The Complex: Found Footage
 
-- **What it is:** a film-like walk of about half an hour through yellow backrooms, seen through a VHS camera. It costs 3.29 USD today; the shop still carries the label "Free to Play", so it was probably free before (guess).
-- **Better:** short, very cheap, very strong camera look; hints of a story and "something following you".
+- **What it is:** a film-like walk of about half an hour through yellow backrooms, seen through a VHS camera. It costs 4.99 USD (US price, read 2026-12-25), half of the list price of POOLS; the shop still carries the label "Free to Play", so it was probably free before (guess).
+- **Better:** short, half the price of POOLS, very strong camera look; hints of a story and "something following you".
 - **Worse:** one mood and one place; no reason to come back.
 - **Worth learning:** half an hour that shows the best idea works better than a trailer. POOLS did the same with its free demo of chapter 1.
 
@@ -76,7 +76,7 @@ What the table tells us (my reading): among the liminal games POOLS has one of t
 ### 8. Liminalcore
 
 - **What it is:** starts in the pool rooms and goes through memories and endless stairs to a last dark place. Tells of a man's life in objects.
-- **Better:** it has a meaning from the start, and a switch for the tape look. One POOLS reviewer liked it better.
+- **Better:** it has a meaning from the start, and a switch for the tape look. One unhappy POOLS reviewer liked it far better (N160).
 - **Worse:** 83 % positive, 69 % in the last 30 days; the last part leaves the quiet mood for open horror. Its "hell" theme and flesh walls are loud where POOLS is silent.
 - **Worth learning:** a few personal objects are enough to give empty rooms a story.
 
@@ -113,7 +113,7 @@ What the table tells us (my reading): among the liminal games POOLS has one of t
 - **What it is:** five official stages (hotel, flood tunnel, metro, pools, office, city) and a builder: players make worlds, share them and visit each other.
 - **Better:** answers the wish for more rooms with rooms made by players; you can jump, crouch, climb, carry and throw.
 - **Worse:** small audience (182 reviews); player-made places vary in quality.
-- **Worth learning:** players can supply new rooms, but only a few POOLS players ask for an editor: three of the 1,300 Steam reviews read want a map editor or Workshop (P19, P292, P493; see file 09, point 15).
+- **Worth learning:** players can supply new rooms, but only a few POOLS players ask for an editor: three of the 1,326 Steam reviews read want a map editor or Workshop (P19, P292, P493; see file 09, point 15).
 
 ### 14. Liminal Shroud
 

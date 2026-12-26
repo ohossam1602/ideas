@@ -1,6 +1,6 @@
 # Pools: gameplay and rules
 
-Sources in short: *Steam* = shop page and 37 news posts; *itch* = 13 development posts; *guide* = Steam achievement guide 3234616018 and video timeline 3242281659; *reviews* = 1,300 Steam reviews read for this manual (P or N with a number is one review); press names are given. Full list in `12-sources.md`. Picture numbers point to the folder `images/`.
+Sources in short: *Steam* = shop page and 37 news posts; *itch* = 13 development posts; *guide* = Steam achievement guide 3234616018 and video timeline 3242281659; *reviews* = 1,326 Steam reviews read for this manual (P or N with a number is one review); press names are given. Full list in `12-sources.md`. Picture numbers point to the folder `images/`.
 
 ## The game in one paragraph
 
@@ -56,6 +56,7 @@ Jump, step over a knee-high rail, open or close a door yourself, carry anything,
 | Doors | They bang open by themselves when you come near (P637) | A small fright each time |
 | Walls | Now and then a new wall stands behind you where the way was open (TV Tropes) | No way back; the place seems alive |
 | Deep dark water in some halls | It pulls you down and the tape rewinds (P644). In all other water you cannot drown, however long you stay under (TV Tropes) | You learn slowly which water is safe |
+| Moving floor | One review names slabs that slide into place under your feet (Thumbsticks, who finds it a cliché). Where that is, it does not say, and no other source read describes it | Not known |
 | Doors of fog | Between some areas a door of haze; you simply walk through (SECTOR.sk) | Several players did not dare or did not notice (N176, P866) |
 
 ## How the others behave
@@ -75,17 +76,18 @@ Nothing in the game attacks. The studio wrote to a buyer: "In this game, you are
 
 ## Hidden help: how players are led without signs
 
-The studio first tried exit signs that appeared after some time for lost players (demo, February 2024) and took them out again four weeks later (Steam news 2024-02-23 and 2024-03-19). What stayed:
+The studio first tried exit signs that appeared after some time for lost players (demo, February 2024) and took them out again four weeks later. The same patch note adds "route number signs" and asks for opinions on them; whether they stayed is not known: no other source read mentions them (Steam news 2024-02-23 and 2024-03-19). Apart from these the sources name no sign in chapters 1 to 6 that says "right" or "wrong"; Chapter 0 has two (number 10). What leads you:
 
 1. **Light.** The next opening is brighter, or it is the only light in the room (pictures 071, 072).
 2. **One-way steps.** Slides and drops let you go down but not up, so the lost area gets smaller and smaller (P640).
 3. **Two shapes.** Chapter 2 marks its two ways with a triangle and a circle (pictures 035, 038).
 4. **Stripes.** A teal line on the floor or along the pool points along the way (pictures 015, 052).
-5. **Odd objects as landmarks.** A statue with a block, an orange slide, a fallen chair: a player can tell himself that he turned left at the chair.
+5. **Odd objects as landmarks.** A statue with a block, an orange slide, a fallen chair: a player can remember the turn at the chair.
 6. **A little map on the wall.** One in chapter 1 shows a maze that comes later (picture 014, P211).
 7. **Ways that meet again.** Nearly every branch joins the main way later; dead ends are short.
 8. **Wet footprints** show where you have been.
 9. **Sound.** A loudspeaker, louder water or a hum in one room only.
+10. **Two real signs, only in Chapter 0.** A doorway ringed with blue light is the way on to the next area; a black sign of a figure with a finger on its lips means that you are going the wrong way (guide; blue light also in TV Tropes). So for its largest and darkest chapter the studio gave up on leading without signs (our reading).
 
 ## Difficulty
 
@@ -148,7 +150,7 @@ One reviewer calls it "an endless clash between 'I can't wait to see the next ro
 
 ## Modes, saving, extras
 
-- **Modes:** flat screen with tape look; VR (PC since 30 May 2025, PS VR2 since November 2025) with hands, without tape look; mouse only, for one hand (Steam news 2024-10-23). No multiplayer; one player built a two-player mode himself (P887).
+- **Modes:** flat screen with tape look; VR (PC since 30 May 2025, PS VR2 since November 2025) with hands, without tape look; mouse only, for one hand (Steam news 2024-10-23). No multiplayer; one player built a private two-player mode (P887).
 - **Saving:** by itself; you return to the same spot (SECTOR.sk). Finished chapters can be chosen again (P554). More in file 07.
 - **After finishing:** Chapter 0, picture filters, winter decoration in December (file 03).
 - **Hidden command window:** key ` (backtick) with commands such as `spawn`, `delete`, `save`, `load` and `photomode` for a free camera. Left in on purpose (itch; P852).
@@ -157,5 +159,5 @@ One reviewer calls it "an endless clash between 'I can't wait to see the next ro
 
 1. **Four verbs are enough** (walk, look, wait, sit) if every room answers at least one of them.
 2. **The rewind is the best single idea.** It turns death into play, fits the story of the tape and saves a loading picture.
-3. **The hidden actions are the best and the worst part.** Looking and waiting fit the game perfectly, but nobody tells you that they exist: only 8.9 % of Steam owners have "I did it my way" (Steam, 2026-12-25).
-4. **Late rules change what you see, hardly what you do.** A being that flees from you (chapter 4), doors that turn the world (chapter 5) and figures that move while unseen (chapter 6) come after chapter 3; only the swimming of Chapter 0 gives the player something new to do. For four of ten unhappy players walking is too little (file 09, point 1).
+3. **The hidden actions are the best and the worst part.** Looking, sitting and waiting fit the game perfectly, but nobody tells you that they are actions: only 3.7 % of Steam owners have "Custodian" (sit and watch the doors) and 3.9 % "Number of the Beast" (stay in the lift and watch the number), against 13.7 % who finished that chapter (Steam, 2026-12-25).
+4. **Late rules change what you see, hardly what you do.** A being that flees from you (chapter 4), doors that turn the world (chapter 5) and figures that move while unseen (chapter 6) come after chapter 3; only the swimming of Chapter 0 gives the player something new to do. For more than a third of the unhappy writers walking is too little (file 09, point 1).

@@ -1,0 +1,327 @@
+N1	d13g
+N2	d1 d2 d9e d4 d5 db l1 l18 l7w
+N3	d4
+N4	d1 l8
+N5	db d2
+N6	d2 d20
+M1	d5
+N7	0
+N8	d8 d3 l2 l3 l15
+N9	d1 db d2 d19 d22 l2
+N10	d1 db d2 d3 d4 d22
+N11	0
+N12	d5
+N13	d5
+N14	d13g l1
+N15	d8
+N16	d1
+N17	d1 db
+N18	d8
+N19	d5 l1 l2
+N20	0
+N21	d1 db d2 d22 d4 d12 d16
+N22	d6s l1n d22
+N23	db d1 d3 d2
+N24	d13g d1 d3 l1 l2
+M2	d21
+N25	d6s d6t d2 l1n l20
+N26	d1 d3
+N27	d4 d2 d5 d6s l1 d24
+N28	d1 d3 d8
+M3	0
+N29	l8
+N30	d1 l8
+N31	d1 l8
+M4	db
+N32	d1 d2 d19 d20 d3 d4
+N33	d19 d4
+N34	0
+N35	d1 d3 d19 l2 l5
+N36	d1 d2 d8 d3 l1 l2 l3 l7w
+N37	l2
+M5	0
+N38	d1 d20 d9s l18
+N39	d1 d4 d9s l1
+N40	0
+N41	d1 d4 l2
+N42	d14 l2
+N43	0
+N44	d4 d9s d9e db l1
+N45	d6t l19
+N46	d21
+N47	d3 d2 l2
+M6	d1
+N48	d1 d9s l2 l3
+N49	d2 d13g d5 l2 l8 l20 l11s
+N50	d1
+N51	d1
+N52	d2 d20 d22 d5 d4
+N53	db d1 d9s d19
+N54	d4
+N55	d1 d3 d4 l2 l10
+N56	d6t db l3
+N57	d1 db d9e d2 l2
+N58	d1 d2 db l2
+N59	d1 d19 d4 l2
+N60	d1 d4 d22 d9s l1 l18
+N61	d1
+N62	db
+N63	d1
+N64	d16 l2
+N65	0
+N66	d1 db d3 d4
+N67	d1 d4 l2
+N68	d5
+N69	d1 d3 d9s d4 l1 l2 l5
+N70	d1
+N71	d4
+N72	0
+N73	l1 l2 l3 l11s
+N74	d4
+N75	d3 d1
+N76	d5
+N77	db d1 d3
+N78	d1 db d3 l1 l2
+N79	0
+N80	d1 d3 d22
+M7	db
+N81	d4
+N82	0
+N83	d4
+N84	db
+N85	db d1 d2 l1 l2 l3
+N86	d1 d4 d19 d20 l1 l2 l3
+M8	d13g
+N87	d1 db d3 l2 l20
+N88	db d3 l2
+N89	d1 d2 d3 d4 d22
+M9	db
+N90	dc0 d19 l1
+N91	d7
+N92	d8 db d1 l1 l2 l3
+M10	0
+N93	d7 d21
+N94	db
+N95	d6s d22
+N96	0
+N97	0
+N98	d6s d6t d22 d20 l2
+N99	db l2
+N100	d6s d24
+N101	d6s d9e d4 l2 l3 d24
+N102	db l2
+N103	d6s d19 d16 d3 l1n
+N104	db d1 d9s d3 l5 l22 l8 l18
+N105	d3 db d12 d22 d2
+N106	d9s d9e d6s d22 d20 d4 l3 l1 db
+N107	d1 d2 db l2 l11s
+M11	db
+N108	d6s d21 d24
+N109	d3 d4 l2
+N110	d2 d1 d9e d6s d20 l19
+N111	d1 d2 d9s db l2
+N112	d22 d3
+N113	d2 d3 d4 d20 db l1 l2 l3
+N114	d4 d2 d3
+N115	d1 d4 db l2 l3
+N116	d7
+N117	d7 l1
+N118	0
+N119	d6t d20 l2
+N120	d1 d9s d6t
+N121	d7 l1
+N122	d1 d3 d9s l4
+N123	db l2 l3
+M12	0
+N124	d3 d1 d2 d8
+N125	d6s d6t d20 l2 l6 d24
+N126	d1 db d2 d3
+N127	0
+N128	d17r
+N129	d6s d6t d20 l2 d24
+N130	d5 d8 d17 l1 l3
+N131	d2 d4 db
+N132	d5 l2
+N133	d3 d4 l2 l10
+N134	d1 d3
+N135	d1 d13g d4 d8 db
+N136	d1 d3 d4 d9s
+N137	d7 l1 l3
+N138	d1 d4 d5 l6
+N139	0
+N140	d1 d3 d4
+N141	d8 d7b l2
+N142	0
+N143	d9e d9s l1 l2
+N144	d3 d22
+N145	d7 l2 l3 l20 l10 l15 l5
+N146	d7
+M13	d13g
+N147	d2 d1 d3 d9s d4 d14 d20 d22 l1 l3 l5
+N148	d10
+N149	d10 d4 db
+N150	d3 db d20
+N151	d1
+N152	d10 l1
+M14	0
+N153	d14
+M15	db
+N154	db d2 d20 d13g
+M16	0
+N155	d7 l2 l1n
+N156	d2
+N157	d20r db
+N158	0
+N159	db d3
+N160	d2 d3 l1 l2
+N161	d1 d3 d9s d17
+N162	d15
+N163	0
+N164	d2 d9s d5 d4 l1 l2 l3 l10 l11s
+N165	d1 d3
+N166	d4
+N167	d19 d1 l2
+N168	d4 d3
+N169	d4
+N170	d4
+N171	d1 d9s d2 d3 l2 l3 l12
+N172	d1 d4
+N173	d2 d1 l1 l2 l7
+N174	d4
+N175	d4
+N176	d13 db d3 l1 l2 l3
+N177	d1
+N178	0
+N179	d3 d2 d1 d13g
+N180	d5
+N181	d10
+N182	d1 db d9s d4
+N183	d5
+N184	db
+N185	d3 l1
+M17	d7
+N186	d3 d4
+N187	d5
+N188	d10
+N189	d10 d1 d9s d8
+N190	db d1 d9s d3
+N191	d6s d6t d20 l1 d24
+N192	d1 d2 d3
+N193	d1
+N194	d1 d4 l20
+N195	d5
+N196	d4 d1 d2 d20 l2
+N197	d3 db d1
+N198	d8
+N199	0
+N200	db d1
+N201	db l2
+N202	d7
+N203	d1
+N204	d5
+N205	db d3 d1
+N206	d1
+N207	d4
+N208	d1
+N209	d5 d3 db d1 l2 l18
+N210	d1 d3 d2 l5
+N211	db d3 d10 l1 l4
+N212	d5
+N213	d5u l7
+N214	d5
+N215	d2 db
+N216	d5
+N217	db d3
+N218	d13g
+N219	db d1 l2
+N220	d3 d2 d8 l4
+N221	d2 d4 db d20 l2
+N222	d13 d2 d4 d1 d22 l2
+N223	d9e d9s d4 l1 l2
+N224	d4
+N225	d8 d3 l2
+M19	0
+N226	d1 d4 l1 l2
+N227	d1
+N228	d1 d3 l2
+N229	d1 d9s
+N230	d4
+N231	d1 d3 db d13g l7w l2
+N232	d4
+N233	db d2 d1
+N234	d3 d1 d2 d4 l2
+M20	0
+N235	d22 db l1 l2 l7 d10
+N236	d1 d6s d22 l2 l18
+N237	d7 d13g
+N238	db d2 d1 l2 l8
+N239	d2 db
+N240	d3 db d1 l4
+N241	d1
+M21	0
+N242	l2
+M22	db
+N243	d1 d3 d4
+N244	d5
+N245	d5
+N246	db
+N247	db d3 d1 l2 l5
+N248	d5
+N249	d1 l2
+N250	d5
+N251	d1 d8 db d9s d19 d3 d2
+N252	db
+N253	d13 d2
+N254	d7 d2 db d8 d11 d13g dc0 l11s
+N255	d7
+N256	d7 l1
+N257	d13g d2 l1 l2 l18
+N258	d4 l1 l2
+N259	d4
+N260	d1 d3 d19 d9s l1 l2
+N261	d8 l1 l2 l3
+N262	d7
+M23	0
+N263	d7 l2 l3
+N264	0
+N265	d1 d8 d9e l1 l20
+N266	d1 d9s d3
+N267	d3
+N268	d10 l1
+N269	d14
+N270	d5
+N271	d13g d23 d4
+N272	d10 l1
+N273	db d10 d9s d9e d2 d1 d3
+M24	0
+N274	0
+N275	d1 db
+N276	d3 db d7 d9s d20 dc0 d6t d4
+N277	d13g
+N278	db d1 d5
+N279	d10
+N280	d5 l4
+N281	d2 d23 d20
+N282	d5 db d1
+N283	db d1
+N284	db l2
+N285	d1
+N286	d4
+M25	d4
+N287	d2 d20
+N288	d9e d1 d3 d4
+N289	d2 d13g
+N290	d1 d21
+N291	d4 d22
+N292	0
+N293	d3 d9s d5
+N294	db d6t d4 d2 d6s
+N295	l1
+N296	d1 l2
+N297	d1 l1 l2
+N298	db d20 d19 d3 d6t d1
+M26	db
+N299	d6s d6t d20
+N300	d3 d10 l12 l7
+N301	d1 d9s d9e l1 l2
+M18	0

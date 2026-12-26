@@ -10,7 +10,7 @@ An endless indoor bath without visitors, dirt or age, "Poolrooms" in the languag
 
 1. **Start.** The picture of a video player. A person with a camera falls from high above on to wet tiles. The camera slips away and is picked up again. We never see this person, only hear steps and breath.
 2. **Chapters 1 and 2.** Bright bath. Somebody is quicker than you: a ladder disappears, hands show a way and sink.
-3. **Chapters 3 to 5.** Walls become floors, wood and brick join the tiles, and in the last two chapters houses and furniture appear (P96). At the end of chapter 5 comes an empty street of equal houses under a painted sky (picture 062), with lift music from a loudspeaker in every garden; the tunnel shakes and breaks down.
+3. **Chapters 3 to 5.** Walls become floors, wood and brick join the tiles, and from chapter 5 on houses and furniture appear (P96 names chapters 5 and 6, the last two when it was written). At the end of chapter 5 comes an empty street of equal houses under a painted sky (picture 062), with lift music from a loudspeaker in every garden; the tunnel shakes and breaks down.
 4. **Chapter 6.** Figures fill the rooms: as chess pieces (picture 095), as goods on a conveyor (067), as guards behind your back. Through glass you see rooms from earlier chapters, but you cannot get back in.
 5. **First ending.** The corridors grow narrower and fuller until there is something like the front door of a house, with a bright human shape in it (P82). The person puts the camera down. The door opens, an arm appears, hands close the door. Then we see somebody sitting before a screen who has watched our tape (P462). No explanation.
 6. **Chapter 0**, played last, happens first. A lift, a drowned night city, a hotel, a children's playroom, a sunken ship (at its end something unseen seems to slam into the hull, TV Tropes), a stone face. There is also a secret Morse code message, probably in this chapter (guess): a player's comment under the studio's itch.io post on Chapter 0 says it reads "AENCHITECT" where "ARCHITECT" seems meant. A Steam reviewer opens with "Imprison fears in water and waters in pools. Aenchitect" (P493), probably the message itself (guess). Where and how it is sent: not found (saved pages, the Steam guide 3468112928 to Chapter 0, two web searches). You find the room with the screens and tapes again. Behind it is a ladder and a sign for the way out.
@@ -42,6 +42,9 @@ The studio has not explained anything in the 35 answers to reviews and 37 news p
 | The ugly giants | big heads, long faces; play chess with the dummies | masters | scale |
 | The sheep | lies on a sofa and stares; in Chapter 0 a notice without words on a board (magnifying glass, sheep, crying face) reports it missing, as we read it (pictures 090, 094) | joke | a tiny complete story without a word |
 | The metal spider | as high as its hall, in one dark room (picture 096); no source read says where it stands or what it does | unknown | a fright by size alone (our reading) |
+| The stone face of Chapter 0 | huge, at the bottom of the dark water, green eyes and a dull red open mouth (picture 087) | swallows you: the mouth is a side way to the red water | you must swim in of your own will |
+| The clown of Chapter 0 | no source read describes its look; one player calls the whole place "the IT (clown) level" (P554) | not known | one player finds it out of place (P151) |
+| The sunflower with big eyes, Chapter 0 | known only from one player, who made up that name for it (P614) | not known; the player names it for the strong mood of the big halls | a friendly thing that looks back (our reading) |
 | The watcher | from behind, before a screen | last question | who has been looking all the time? |
 
 ## Humour and tone
@@ -51,5 +54,5 @@ Serious on the outside, silly inside. The place never winks; it only puts a duck
 ## What works and what does not
 
 - **Works:** a frame told only with a machine (tape, play, rewind); objects that come back changed; a ring instead of an end.
-- **Does not work:** most people see only the first ending, and for many it is "a bit of a let down" (App Store). About 16 of 301 negative reviews complain about the end (own count; file 09, point 9). The better ending is hidden behind a chapter that only 13.7 % finish.
+- **Does not work:** most people see only the first ending, and for some it is "a bit of a let down" (App Store). 12 of the 327 negative reviews complain about the end, and 30 miss a story or a meaning (own count; file 09, points 9 and 19); eight positive ones praise the end. The better ending is hidden behind a chapter that only 13.7 % finish.
 - **For ours:** keep words as rare as here, but plant the end early. Show a trace of the watcher in the first rooms, so that the last picture answers something (file 11, improvement 8).

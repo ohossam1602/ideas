@@ -1,6 +1,6 @@
 # Pools: everything that is in the game
 
-There is no official list of places. This inventory is put together from the Steam achievement guide 3234616018 and the video timeline 3242281659 ("guide"), TV Tropes ("tropes"), 37 Steam news posts ("news"), press texts and 1,300 reviews (P and N numbers), all read on 2026-12-25. What nobody describes in writing is named at the end.
+There is no official list of places. This inventory is put together from the Steam achievement guide 3234616018 and the video timeline 3242281659 ("guide"), TV Tropes ("tropes"), 37 Steam news posts ("news"), press texts and 1,326 reviews (P and N numbers), all read on 2026-12-25. What nobody describes in writing is named at the end.
 
 ## Count
 
@@ -101,6 +101,7 @@ There is no official list of places. This inventory is put together from the Ste
 | Swim rings, flamingo rings, small octopus, balls | all | float, can be pushed (077, 078, 080) |
 | Rubber ducks (yellow, red, giant, floating) | all | look at you; floating ones make a sound when they bump into something (news 2024-03-29) |
 | Swing over water | 2 | landmark |
+| Floor slabs that slide into place | not named | move under your feet; known only from the review of Thumbsticks |
 | Phone boxes, conveyor, cable, loudspeakers, clocks, screens | 5, 6, 0 and unknown | scenery with sound |
 | Toilets | 3, 4 and later | flush by themselves, rarely (news 2024-05-21) |
 | Air vents | since Feb 2024 | now and then something seems to creep inside (the studio calls the sound "vent creeps", news 2025-04-21) |
@@ -108,9 +109,9 @@ There is no official list of places. This inventory is put together from the Ste
 
 ## Beings
 
-What each one does stands in file 01, how it looks in files 04 and 05.
+What each one does stands in file 01, how it looks in files 04 and 05; of the clown and the sunflower no more is known than the lines in file 05.
 
-Camera person (all chapters); rubber ducks (all); helping hands (1, again as closers of the door at the end of 6); figure at the ladder (1); timid being (4); smooth pale dummies (2 to 6 and 0, **not for ours** as bare bodies); big heads and ugly giants (6 and unknown); sheep (6, notice in 0); clown and a sunflower with eyes (0; some find the clown out of place, P151); giant face (0); watcher at the screen (6 and 0); a metal spider as high as its hall (096, chapter not named, in no guide or review read).
+Camera person (all chapters); rubber ducks (all); helping hands (1, again as closers of the door at the end of 6); figure at the ladder (1); timid being (4); smooth pale dummies (2 to 6 and 0, **not for ours** as bare bodies); big heads and ugly giants (6 and unknown); sheep (6, notice in 0); clown and a sunflower with eyes (0; one player finds the clown out of place, P151); giant face (0); watcher at the screen (6 and 0; file 05); a metal spider as high as its hall (096, chapter not named, in no guide or review read).
 
 ## All 24 achievements
 
@@ -132,7 +133,7 @@ Share of Steam owners, read 2026-12-25; "PS" = share on PlayStation 5. A dash me
 | Art Connoisseur | 2 | all five rings before the one-way drop to the spiral stairs, then look at the finished picture near two ducks below. Ring progress is autosaved since 25 April 2025 (Steam news), so the older warning of the guide, that leaving loses the rings, is out of date | – | 6.1 |
 | I did it my way | 3 | left or right walkway instead of the middle one | 8.9 | 10.7 |
 | I Said, Look Behind You | 4 | turn round quickly in the dark water | – | 11.4 |
-| Døds Diver | 5 | running fall from a board above the brick stair | 43.0 | 44.3 |
+| Døds Diver | 5 | running fall from a board above the brick stair. Until 19 December 2025 it also came in wrong places, even where there is no board (Steam news; guide) | 43.0 | 44.3 |
 | Dripping With Style | 6 | see the duck with top hat in the second stair window (chance) | – | 14.7 |
 | Error In Production | 6 | in the factory, wait for the flamingo ring on a hook and follow it with your eyes | – | 6.8 |
 | Number of the Beast | 0 | stay in the lift until 000 becomes 666 | 3.9 | 7.0 |
@@ -145,7 +146,7 @@ Share of Steam owners, read 2026-12-25; "PS" = share on PlayStation 5. A dash me
 
 On PlayStation a platinum trophy, "POOLS-ficionado" (5.4 %), is added. Five rings in short: niche in the orange slide hall; twisting ramp above the water; first way right on the triangle path, back of an arch; middle of the tunnel grid; ceiling behind the pillar in the swing room (guide). If something does not come, set walking and running speed back to normal: a known fault (guide).
 
-**What the numbers tell:** one owner in four never finishes chapter 1, half do not finish chapter 3, about one in three sees the ending. The secret most people get by themselves is the dive from a board, because the board asks for it.
+**What the numbers tell:** one owner in four never finishes chapter 1, half do not finish chapter 3, about one in three sees the ending. Do not read much into the 43.0 % of "Døds Diver": it is higher than the share for finishing chapter 4 (41.5 %), although the boards stand in chapter 5, because until December 2025 the achievement came by a fault in wrong places too. On PlayStation, where every number can be seen, the most found secrets after it are "Not Afraid of the Dark" (37.9 %) and "Whisper In The Dark" (25.9 %): both only ask you to walk on into the black.
 
 ## What came when
 
@@ -163,4 +164,4 @@ On PlayStation a platinum trophy, "POOLS-ficionado" (5.4 %), is added. Five ring
 
 - **Rooms by number:** never published. Hand-drawn maps of chapters 1 to 6 exist in Steam guide 3241370355 (read for the layout lines above; the drawings are not copied into `images/`). No map of Chapter 0 was found.
 - **Chapter not named by the source** for these pictures: scratched wall drawing (019), twisted corridor (029), duck in a niche (044), window canal (061), giant heads (064), chequered pool (068), black channel (069), phone boxes (070), painted sky (073), curved glass (075), hall of slides (076), flamingo rings (077), ring canal (078), octopus (080), dark wooden hall (056; wood is named for chapters 3 and 4), metal spider (096), pool under a sloping roof (100).
-- **Not in the game:** random rooms, endless mode, level editor, photo button, day and night, weather you can feel, other visitors, shop. Some players ask for a few of these (about 15 reviews ask for a builder, random walks, a photo mode or a second player; file 09, point 15).
+- **Not in the game:** random rooms, endless mode, level editor, photo button, day and night, weather you can feel, other visitors, shop. Some players ask for a few of these (16 reviews ask for a builder, random rooms, a calm mode, a photo mode or a second player; file 09, point 15).

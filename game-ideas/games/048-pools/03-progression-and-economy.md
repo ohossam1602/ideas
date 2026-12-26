@@ -41,7 +41,7 @@ The two big losses are the first chapter itself (26 of 100) and chapter 2 (16 of
 | iPhone and iPad | free download with chapter 1, one purchase of 9.99 USD for the rest | App Store, 2026-12-25 |
 | PlayStation 5 | started at 13.99 USD; list price now 9.99 USD (on sale 5.99 USD) | PlayStation Store, 2026-12-25 |
 | Switch | 9.79 USD | Deku Deals, 2026-12-25 |
-| Soundtrack | 1.49 USD, 17 tracks | Steam, 2026-12-25 |
+| Soundtrack | 1.99 USD, 17 tracks | Steam, 2026-12-25 |
 | Sales | 20 % off in July 2024; about 40 % off on 2026-12-25 | Steam news 2024-07-22; Steam shop page |
 | 3-D models | the studio also sells its own models to other makers in the Unity shop | answer to a review, 2024 |
 | Advertising, paid boxes, passes, currency | none | PCGamingWiki; App Store |
@@ -53,11 +53,11 @@ The studio gave three big additions away (diving, Chapter 0, VR). Each brought n
 | Fair | Unfair |
 |---|---|
 | "I would still buy it at full price" (P676) | "This feels like a $5 game, not a $10 game" (N27) |
-| Free additions: "The many updates make it good to come back to and shows the love and care that the creator has put into the game" (P254) | One to two hours of walking for ten dollars; price or length is named in 13 % of the negative reviews (own count) |
+| Free additions: "The many updates make it good to come back to and shows the love and care that the creator has put into the game" (P254) | One to two hours of walking for ten dollars; price or length is a complaint in 21 % of the negative reviews (69 of 327) and in 44 of the 999 positive ones; 59 positive ones call it worth the money (own count) |
 | Demo shows honestly what you get | In some countries the price feels much higher: "The game is not worth 400 roubles" (N115, translated) |
 | No in-game purchases | No reason to come back after the end (P73) |
 
-103 of the 301 negative reviews read, but only 14 of 999 positive ones, came from people who gave the game back. About half of the negative reviews were written within the first hour and a half of play (own count): with a two-hour refund rule, a short game must win early.
+116 of the 327 negative reviews read, but only 14 of 999 positive ones, came from people who gave the game back. About half of the negative reviews were written within the first hour and a half of play (own count): with a two-hour refund rule, a short game must win early.
 
 ## What this means for ours
 

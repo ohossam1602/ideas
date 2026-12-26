@@ -56,9 +56,9 @@ The "white" game is hardly ever white. The filter pulls everything towards olive
 **Rules behind it**
 
 1. One loud colour in a room, never two of equal strength (red in 020, teal in 018, green in `080-green-octopus-float.jpg`). Halls of slides break the rule on purpose as a reward (`076-hall-of-slides-from-the-water.jpg`). The playroom of Chapter 0 breaks it too, with red and green rays over every surface, and feels wrong for that reason (`099-playroom-with-cushion-pit.jpg`).
-2. Colour belongs to things you can use or push: slide, ring, duck. Architecture stays without colour except the teal stripe.
+2. Colour belongs to things you can use or push: slide, ring, duck. Architecture stays without strong colour except the teal stripe; the yellow wallpaper room of chapter 4 (054) and the brick halls of chapter 5 (057) break this rule, and each marks a place that is no longer the white bath.
 3. The teal stripe is the thread through the maze: pool edge, floor line, ramp edge (`052-three-paths-up-the-wall.jpg`).
-4. White tile carries the first chapters; other materials come as single rooms (a dark wooden hall in chapter 3, a black and white stair maze and one yellow wallpaper room in chapter 4), and brick shapes a chapter only in chapter 5 (file 02). One reviewer counts only three or four wall materials in the whole game (N147).
+4. White tile carries the first chapters; other materials come as single rooms (a dark wooden hall in chapter 3, a black and white stair maze and one yellow wallpaper room in chapter 4), and brick shapes a chapter only in chapter 5 (file 02). One reviewer counts only three or four main textures in the whole game (N147).
 
 ## Light
 
@@ -93,7 +93,7 @@ Water is the best actor in the game: it hides depth from afar and shows it only 
 
 ## Detail
 
-Very little, placed very well. A normal room holds one to three loose things: a chair, a ring, a ball. No dirt heaps and almost no text, so the few marks left by somebody stand out: a scraped drawing on a wall (`019-scratched-wall-drawing.jpg`) and the note about a lost sheep in Chapter 0 (`090-lost-sheep-notice.jpg`). Tiles are clean; only later stone shows stains and cracks (088, P378). Players name about four main textures in all (N147), and that is the price: after two hours the surfaces feel the same (file 09, point 2).
+Very little, placed very well. A normal room holds one to three loose things: a chair, a ring, a ball. No dirt heaps and almost no text, so the few marks left by somebody stand out: a scraped drawing on a wall (`019-scratched-wall-drawing.jpg`) and the note about a lost sheep in Chapter 0 (`090-lost-sheep-notice.jpg`). Tiles are clean; only later stone shows stains and cracks (088, P378). One reviewer counts only three or four main textures (N147). That is the price: for one unhappy writer in six the game repeats itself (file 09, point 2).
 
 ## Camera
 
@@ -112,7 +112,7 @@ Compare the same hall with and without these effects: `035-symmetrical-pool-hall
 
 ## Movement and effects
 
-- The world stands still. What moves: water, a swing, floats, lamps that flicker, a conveyor (`067-factory-with-hooks.jpg`), now and then a door. So one moving thing is an event.
+- The world stands still. What moves: water, a swing, floats, lamps that flicker, a conveyor (`067-factory-with-hooks.jpg`), now and then a door. One press review also names floor slabs that slide into place under your feet (Thumbsticks; place not named, on no picture we have). So one moving thing is an event.
 - Dummies never walk. They only stand in another place when you look again; that costs no animation and frightens more.
 - After diving, drops run down the lens for a few seconds (`021-water-drops-on-the-lens.jpg`, `069-black-tile-channel.jpg`); under water there are bubbles and green haze (`089-statue-under-water.jpg`).
 - The rewind: the last seconds run backwards, with the signs of a video player (SECTOR.sk).
@@ -153,8 +153,8 @@ Clean, bright, symmetrical and empty suggests that somebody looks after the plac
 ## What looks dated or weak today
 
 1. Mirror images that disappear at the screen edge; in VR they lie flat on the water (N235).
-2. Flickering light grains on wet tiles, worst with high light quality and picture upscaling, cleanest on the lowest light setting (P206, P704).
-3. Brick, wood and sauna rooms look like bought material next to the tiles.
+2. Flickering light grains on wet tiles; players tie them to the light setting or to picture upscaling (P65, P206, P311, P704), and two found the lowest light setting the calmest (P206, P704).
+3. Brick, wood and sauna rooms look cheap next to the tiles (N98, N222, N235, N236; file 09, point 23).
 4. No body, no hands, no mirror image outside VR.
 5. The tape filter is no longer rare; many games in this field use it (file 10).
 

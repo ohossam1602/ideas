@@ -57,7 +57,7 @@ There is no tutorial. Chapter 1 teaches by its order: the fall, small bright hal
 | Platform | Better | Worse |
 |---|---|---|
 | PC | all settings, console, winter mode | small hitches even on the strongest cards (P204) |
-| Steam Deck | own settings for 30, 40 and 60 pictures a second; runs well for most (P840, P912) | gets hot; one player fell from 60 to 35 after an update (N132, N244) |
+| Steam Deck | own settings for 30, 40 and 60 pictures a second; runs well for others (P840, P912) | crashes and heat for one player in September 2024 (N132); another had 60 pictures a second before and barely 35 in February 2026 (N244, translated; no update named); flicker (P737) |
 | PC VR, PS VR2 | size, hands, fear | no tape look, early reflection faults |
 | PS5 | trembling of the pad differs by floor and by depth of water (Eneba interview) | menu did not load for some buyers (PlayStation Store comments) |
 | Switch, Switch 2 | in the hand, with headphones | in the hand jagged edges and white dots, clean on the television (DayOne, on Switch 2) |
@@ -65,7 +65,7 @@ There is no tutorial. Chapter 1 teaches by its order: the fall, small bright hal
 
 ## What is clumsy
 
-1. Settings that were changed in the start menu were sometimes not kept in the game (N19).
+1. At first the picture size chosen in the start menu was not kept in the game (N19); the patch note of 29 April 2024 names two repairs of it, yet one player could not change it in September 2024 (N138).
 2. With some gamepads the settings cannot be opened during play (PCGamingWiki).
 3. The figure sticks to edges and doorposts (P664).
 4. Touching is using: a careless step starts a slide.
