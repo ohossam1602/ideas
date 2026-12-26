@@ -20,7 +20,7 @@ The order is section 6 of `CONTINUE-PROMPT.md`: 035, 041, 043, 044, then the res
 **Setting up (Windows only: the tools run on nothing else)**
 ```
 git config --global core.longpaths true
-git clone https://github.com/ohossam1602/game-ideas.git D:\game-ideas
+git clone https://github.com/ohossam1602/ideas.git D:\game-ideas
 ```
 Then sections 5 to 8 of `CONTINUE-PROMPT.md`. The project folder is `D:\game-ideas\game-ideas`.
 
