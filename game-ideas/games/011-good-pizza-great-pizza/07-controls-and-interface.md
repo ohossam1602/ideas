@@ -9,7 +9,7 @@
 | Sauce, cheese | hold the mouse button and paint | rub with the finger | left stick paints |
 | Topping | click the box, then one click for each piece; keys 0 to 9 choose toppings since Sept 2018 | tap the box, then tap 18 times; tap the box again to put the topping away (Touch Tap Play) | right stick picks, left stick places |
 | Undo a piece | not possible (N667, P420) | undo upgrade, limited by watching adverts (P420) | not found |
-| Look sideways | move the pizza or pointer to the edge of the screen | drag | follows the cursor |
+| Look sideways | move the pizza or pointer to the edge of the screen, or turn the mouse wheel (Steam news, 11 June 2018) | drag | follows the cursor |
 | To the oven, to the box | drag | drag | R pushes the pizza on (Nintendo Insider, LadiesGamers) |
 | Cut | hold and draw across | swipe | left stick |
 | Read the order again | click the paper slip at the top; key of your choice | tap the slip | button |
@@ -38,7 +38,7 @@ The tablet on the counter opens all lasting systems as apps with one colour each
 - **The menu (three lines, top right)** is the way to pause. The studio wrote that "you can still pause by tapping on the top right button" and then the settings button (Steam discussions, 6 Nov 2019). A PC player found in March 2024 that Esc stops the clock while the guest's mood goes on falling, but that opening the menu stops both (Steam discussions, thread "Bug: Happy meter doesn't pause?"). Whether this has changed since is not known.
 - **Other tries:** P170 got a kind of pause with the achievement screen, the menu or the Home button; after a wrong click the game ran on and the guest left.
 - **Reading does not stop the clock:** order slip (N128), recipe book (N697).
-- **The settings screen holds** (replies in Steam discussions, 2023 to 2026): language, sound, a graphics switch "HQ" (N806 calls it HD; a change needs a restart), the keyboard settings (pressing that button also syncs the Steam achievements), a headset button "Help/Support" and the TapBlaze ID.
+- **The settings screen holds** (replies in Steam discussions, 2023 to 2026): language, sound, a graphics switch "HQ" (N806 calls it HD; a change needs a restart; in October 2026 the studio advised switching it off, because it made the game crash when the tablet is opened), the keyboard settings (pressing that button also syncs the Steam achievements), a headset button "Help/Support" and the TapBlaze ID.
 - What else the menu holds: not found (no picture or guide read shows it open).
 
 ## 3. The night menu
@@ -58,16 +58,16 @@ Good: one idea per card, big type, preview. Weak: lists of hundreds of decoratio
 ## 5. Saving
 - **When:** at the end of the day. On Switch a button "Save Game" on the day sheet (089).
 - **One save** on PC. The studio promised "a multi-save slot feature" for 2023 (Steam news, 6 Jan 2023); reviews of 2024, 2025 and 2026 still miss it. Nobody can start again without losing everything, and brothers and sisters on one PC cannot play side by side. Switch has several slots (Everything Action, 2020).
-- **Where:** on the studio's own server ("TapBlaze ID", can be switched off, PCGamingWiki), tied to the Steam account, plus files on the PC. The studio wrote at version 1.0 that backups would run "through the Steam server" (Steam news, 6 Jan 2023), but the store page does not list Steam Cloud: the sources disagree.
+- **Where:** on the studio's own server ("TapBlaze ID", can be switched off, PCGamingWiki), tied to the Steam account, plus files on the PC (ten of them in the Documents folder, N706). The studio wrote at version 1.0 that backups would run "through the Steam server" (Steam news, 6 Jan 2023), and earlier notes name a "cloud save" (July 2018) and Steam Cloud (September 2021), but the store page does not list Steam Cloud: the sources disagree.
 - **The broken bridge:** until 6 January 2023 progress could travel between phone and PC. With version 1.0 the bridge was torn down for good, email accounts were cut off. Players who had moved over from the phone lost their way back; that is why old and new reviews contradict each other.
-- **Lost progress** is one of the ugliest themes: about 62 of 815 negative reviews, among them people with 100 or more hours. P990 adds that saves of Windows and Mac or Linux do not fit together (Steam Deck users feel this).
+- **Lost progress** is one of the ugliest themes: 38 of the 857 negative reviews tell of it, 43 miss a second save or a way between devices (71 together), among them people with 100 or more hours. The studio's answer in September 2025 (N635): who used a TapBlaze ID can sign in again and get the data back. The store page warns today that the version "does not sync or transfer progress with iOS, Android, Amazon or Nintendo Switch"; one review of October 2026 says that an account can still be shared with the phone (P996), two of December 2026 say it cannot (N811, N813). Also between two computers it fails for some (N363, N514: Steam Deck and PC). P990 adds that saves of Windows and Mac or Linux do not fit together (Steam Deck users feel this).
 
 ## 6. Settings, languages, accessibility
 | Point | State |
 |---|---|
 | Difficulty | none |
 | Patience meter off | only in Zen Mode |
-| Volume | for a long time only on or off (N110, P235); PCGamingWiki lists separate controls for music and effects; some players must set them again at every start (N620) |
+| Volume | for a long time only on or off (N110, P235); whether music and effects can be set apart today was not found; some players must set them again at every start (N620) |
 | Language | 19; some must be chosen again at each start (N620, N702). The list must be scrolled, which nobody notices (P311) |
 | Translation | large sources of unfair refunds: puns that work only in English (P432 on German), "fruit" and "vegetable" mixed up in Russian (N419), code visible in Polish texts (P562) |
 | Text size, colour-blind mode, reading font | not found in stores, news or reviews |
@@ -86,13 +86,13 @@ Good: one idea per card, big type, preview. Weak: lists of hundreds of decoratio
 - "Topping bin switcher" (Nov 2024): boxes can be put into your own order.
 
 ## 8. What is clumsy
-1. **Eighteen single clicks** for each topping, the worst point of all (file 09).
+1. **Eighteen single clicks** for each topping: 109 negative and 82 positive reviews complain of them, more than of any other point of handling (file 09, point 4).
 2. **Panning.** Three boards, more than 20 boxes and the oven do not fit on one screen; full-size monitors show the same crop as a phone. Pizzas are dragged through it and sometimes fall into the bin at the edge (N527, N601, P964).
 3. **The order is hidden.** Read, remember, or click it open again and lose time.
 4. **No undo** on PC although the phone has one (for adverts).
 5. **Mixed layers:** shop, quest, achievement, rating, event, pass, each with its own red "!". New players see event icons at once (picture 050, day 3), while the story events of 2024 to August 2026 asked for a save past day 8 (announcements); in December 2026 a day-6 shop is already in the winter event (033).
 6. **Pop-ups** with offers at start and at night in a game already paid for.
-7. **Hotkeys forgotten** after accepting a delivery (N434) or after a restart (N769, N778).
+7. **Hotkeys forgotten** after accepting a delivery (N434), at every start (N540, N769) or after an update (N700, N778).
 8. **Leftovers of the phone:** "a short ad from our sponsor" in the news (P718), sentences about watching adverts (N252, N347, P544).
 9. **No pause button** (section 2): one has to go through the menu, and a wrong click leaves the guest waiting (P170).
 

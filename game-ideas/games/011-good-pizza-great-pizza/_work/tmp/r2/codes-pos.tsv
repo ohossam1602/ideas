@@ -1,0 +1,1055 @@
+P1	c2a p11b p2 p6s
+P2	c4 p2
+P3	c13p c21 c24 p0
+P4	p7
+P5	p11b p7
+P6	c18 c5 p22 p3 p5 p7
+P7	c13p c24 c2a f2 p15 p5 p9
+P8	p17 p5 p7
+P9	c14 c3 c6 f2 p1 p11 p11b p5 p7
+P10	c4 c9l p15
+P11	p6s p7
+P12	c21 c24 c2a c30 c4 c5 c8o c9s p1 p15 p16 p2 p5
+M43	c4
+P13	c4 p2 p3
+P14	c4
+P15	c4 p12b
+P16	p16 p5 p7
+P17	c4 c7 p2 p21
+P18	c4 p0
+P19	c5 p2
+P20	p17 p20
+P21	c4 c6 p12b p2
+P22	c5 f2 p11b p2 p8
+P23	p5
+P24	c15 c19 c5 p1 p2 p5 p9
+M44	j6
+P25	p16 p3
+P26	c10 c30 c5 c9s f2 p0
+P27	c18 c6 p12b p16 p2
+P28	p0
+P29	c5 p0
+P30	p15 p16 p2 p7
+P31	j6
+P32	p18
+M45	p0
+P33	c6 c8o p11b
+P34	j6 p5 p8
+P35	j6
+P36	p12b p8
+P37	p10
+P38	p0
+P39	c31 p0
+P40	j6
+P41	p12b
+P42	p10
+P43	p11b p15
+P44	j6
+P45	c4 p1 p15 p16 p7
+P46	c21 p2
+P47	p5
+P48	c18 c24 p0
+P49	p0
+P50	p0
+P51	p0
+P52	p11b p22 p7
+P53	c4 p11b p12 p2 p5
+P54	c21 c4 p2 p5 p7
+P55	p0
+P56	p16 p2 p5 p6s
+P57	c2a p15 p2 p3 p6s
+P58	p0
+P59	c24 c5 p11 p2 p3
+P60	p0
+P61	p5
+P62	c2a c5 p0
+P63	p16 p19 p5 p6
+P64	j6 p3 w1
+P65	c24 c4 c5 p1 p5
+P66	j6
+P67	c24 p15 p5 p8
+P68	c21 c8o p0 p11b
+P69	c3 p7
+P70	p15
+P71	c5 p2
+P72	c9l
+P73	p0
+P74	c4 p1 p2 p3 p5
+P75	p7
+M47	p0
+M46	j6
+P76	p5 p8
+P77	p0
+P78	c4
+P79	c30 p17 p7
+P80	c4 c5 p0
+P81	j6
+P82	p0
+P83	c5 p5
+P84	j6
+P85	c27 c5 p5
+P86	p1 p14 p15
+P87	j6
+P88	p0
+P89	p0
+P90	p11b p22 p5
+P91	p15 p2 p6s p7
+P92	j6 p3
+P93	j6
+P94	c5 p0
+P95	c8c p0
+P96	p19 p5
+P97	p14 p16 p2 p21 p3
+P98	c2a j6
+P99	j6
+P100	p21
+P101	p12b
+P102	c13p c4 c5 p10 p21
+P103	p11b p2 p5
+M48	p0
+P104	p22
+P105	p0
+M49	p0
+P106	p0
+P107	p2
+P108	p0
+P109	p15
+P110	c10 p0
+P111	p1
+P112	c8o p1 p2 p3
+P113	p7
+P114	p1 p13 p9
+P115	p0
+P116	c24 p7
+P117	p1 p11b p2
+P118	p16
+P119	p0
+P120	p0
+P121	p17 p7
+P122	p5 p8
+P123	p1 p14 p20
+M50	p0
+P124	p0
+P125	p0
+P126	p0
+P127	p0
+P128	f2 p0
+P129	p0
+M51	p0
+P130	p0
+P131	p0
+P132	c6 p19
+M52	c5
+P133	p0
+M53	p0
+P134	p10
+M54	p7
+P135	p11 p3 p5
+P136	p2
+M55	p0
+P137	p16 p5
+P138	c15 c24 c2a
+P139	c5
+P140	c13p c4 p2 p3
+P141	c15 p11b p7
+P142	j6 p12b
+P143	p15
+P144	c14
+P145	c15 c6 p8
+P146	p0
+P147	p2 p5
+P148	p1 p11b p2 p5 p7
+M56	p0
+P149	p16 p2 p7
+P150	p1 p15 p2
+M57	p0
+P151	p14 p16 p2 p7
+P152	c21 p0
+P153	c4 p4
+P154	p19 p2
+P155	c24 c5 p1 p2 p6s
+P156	p10 p21
+P157	c24 p0
+P158	p0
+P159	p1
+P160	p0
+P161	c21 c24 c6
+P162	p22
+P163	p1 p10 p17 p2 p20 p21 p3 p5 p8 p9
+P164	p1 p11b p16 p2 p7
+P165	p0
+P166	p7
+P167	p11b
+P168	c21 p11b
+P169	c15 c4 c5 c8o p1 p16 p5 p6s p8
+M58	p0
+P170	c24 c31 p11 p11b
+P171	c18 c6 p5
+P172	p0
+P173	p5
+P174	p15
+M59	p0
+P175	p0
+M60	c2a
+P176	p0
+P177	p1
+P178	p15
+P179	p5
+P180	p7
+P181	p10 p11b p3
+M61	p2
+P182	p0
+P183	c3 c7 p2 p4
+P184	c5 c6 p16 p6s
+P185	p5 p8
+P186	p1 p12b p2
+P187	p16 p3
+P188	c4
+P189	c2b c6
+P190	p0
+M62	p0
+P191	c5 p2 p5
+P192	c19 c5 p1 p10 p11 p16 p2 p3 p7 p8 p9
+P193	c6
+P194	p1 p2
+P195	p0
+P196	c5 c6 p8
+P197	c5 p0
+P198	p0
+P199	c2a p0
+P200	c5 p10
+P201	c11g c30 c9s p15 p16 p2 p5 p9
+M63	p0
+P202	p14 p2 p9
+M64	p0
+M65	p10
+P203	p16 p4 p7
+P204	p18
+M66	p0
+P205	p22
+P206	p17
+P207	c4
+P208	p0
+M67	p0
+P209	p0
+P210	p2 p3 p5
+P211	p10 p3
+M68	p0
+P212	c24 c6 p2 p5
+P213	p0
+M69	p0
+P214	c5
+P215	p0
+P216	p11b p3 p7
+P217	p1 p2
+P218	p14 p2 p3 p5
+M70	p0
+P219	c28 c3 c4 p0
+M71	p0
+P220	c13m c5 p2 p3 p6
+P221	p1
+P222	p12b
+P223	p1 p3
+P224	c5
+P225	p0
+M72	p0
+M73	p0
+P226	c10 p10 p11b p13 p5 p8 p9
+P227	p2 p7
+P228	p10
+P229	p20 p3
+P230	c5 p17 p5
+P231	c24 p1 p16 p2
+P232	p5
+P233	j6
+P234	c3 p1 p11b p16 p8
+P235	c13p c31 c5
+P236	p0
+P237	p0
+P238	p0
+P239	c6 p0
+P240	p15
+P241	p1
+P242	c4 c6 p0
+P243	p2
+P244	c24 p10 p21
+P245	c8c
+P246	p2 p3
+P247	p14 p2 p3 p5
+P248	p1 p13 p2 p3 p4 p5
+P249	c24
+P250	p14 p2 p3 p5 p7
+P251	p0
+P252	c18 p1 p8
+P253	p4
+P254	p3 p4
+P255	p1 p22 p7
+P256	p20
+P257	p0
+P258	p0
+P259	p1 p10 p22
+P260	p7
+P261	c21 p11 p11b
+M74	p0
+P262	p0
+P263	p0
+P264	p22 p3 p4
+P265	p0
+P266	c9l
+P267	c24 c3 c5 p10 p14 p2 p5 p8 p9
+P268	p11 p11b
+P269	p0
+P270	p1 p10 p2 p4 p5 p7 p8 p9
+P271	p5 p7
+P272	p19 p22 p5
+P273	p14
+P274	p2 p5 p7
+P275	p7
+P276	c24 p10 p20
+P277	p0
+P278	p12
+P279	c15 p2
+P280	p0
+P281	p16 p2 p7
+P282	p2
+P283	p11b p7
+P284	c3 c4 c6
+P285	c8c c8o p0
+M75	p12b
+P286	p1 p15
+P287	j6
+P288	p0
+M76	p0
+P289	j6
+M77	p0
+P290	p0
+P291	p10 p2
+P292	p10 p17
+P293	c6 p0
+P294	p0
+P295	p19
+P296	p0
+P297	j6
+P298	c8c p0
+P299	p5 p7
+M78	p0
+P300	p1 p19
+P301	p4 p7
+P302	p5
+P303	p0
+P304	c15 p0
+P305	p0
+P306	c3 c5 p15 p16 p19 p3 p5 p7 p8
+P307	p1 p15
+P308	j6
+P309	p7
+P310	c5 p1 p2
+P311	p0
+P312	c24 p15 p2 p21 p22 p3 p4 p5 p8 p9
+P313	j6
+P314	p17
+P315	c4 p8
+P316	p0
+P317	p0
+P318	p22 p7
+P319	p0
+M79	p0
+P320	p0
+P321	p11b p17 p3 p8
+P322	p17
+P323	p10 p3 p5 p9
+P324	j6
+P325	p11 p16
+P326	p14
+P327	p5
+P328	p16 p21
+P329	p11b p16 p3
+P330	p0
+P331	c6 p0
+P332	p0
+P333	p12b
+P334	p2 p5
+P335	p15
+P336	p12b p15
+P337	c3 c5 p8
+P338	p0
+P339	c6 p0
+P340	p2 p6
+P341	p11b p2 p5
+P342	p0
+P343	p5
+P344	j6
+P345	p1 p10 p12 p14 p3 p5 p7
+P346	c2a p11b
+P347	p0
+P348	p10
+P349	p11b
+P350	c5 p1
+P351	p1 p16
+P352	p2
+P353	p7
+P354	p1 p2 p3
+P355	p0
+P356	p4 p5 p7 p9
+P357	j6 p1 p10 p17
+P358	c13p c24 c5 p10 p11 p8
+P359	c3 c4 p0
+P360	c6 p1
+P361	j6
+P362	p2 p3
+P363	p1
+P364	p0
+P365	p15 p3 p4
+P366	p1 p17 p2 p3 p6s p8
+P367	j6
+P368	c3 c5 p2
+P369	p0
+P370	p0
+P371	p0
+P372	p0
+P373	j6
+P374	p1 p16 p7
+P375	c5 p10 p15 p3 p9
+P376	p0
+P377	c3 j6
+P378	p0
+P379	c3 p0
+P380	p1 p16
+P381	j6
+P382	p0
+P383	p0
+P384	c3 p0
+P385	p15
+P386	c5
+P387	p7
+P388	p0
+P389	p0
+P390	c11g c13p c2b c8o p1 p10 p2 p21 p9
+P391	c24 c2b c3 c6 p0
+P392	p7
+P393	p1
+P394	j6
+P395	p0
+P396	p4
+P397	p7
+P398	p0
+P399	p1 p7
+P400	p0
+P401	c15
+P402	c27 c9s p2 p5
+P403	c3 p0
+P404	p10
+P405	c8o p0
+P406	c3 p8
+P407	p0
+P408	j6
+P409	c9l p1 p17 p3 p5 p6 p9
+P410	p2 p7
+P411	c3 p11b p7
+P412	p0
+P413	p1 p17
+P414	p2 p7
+P415	p12b
+P416	p0
+P417	p19
+P418	p4
+P419	p1
+P420	c24 c30 p0
+P421	c2b p7
+P422	c4 c7 p0 p11b
+P423	p8
+P424	p1 p10 p2 p3 p5 p9
+P425	p10 p11b p20
+P426	c2b c3 p7
+P427	c21 c24 c2b c6 c9s p10 p11b p15 p2 p3 p5
+P428	p7
+P429	c5 p2 p3
+P430	p0
+P431	p3
+P432	c15 c27 c3 c6 p1 p10 p2 p3 p6s
+P433	p10 p14 p17 p2 p3
+P434	c13p c2b c4 p0 p11b p8 p9
+P435	c21 c2a p0
+P436	c4 c5
+P437	c3 p14 p8
+P438	c8c p3
+P439	p0
+P440	j6
+P441	p17 p3 p5
+P442	p0
+P443	p22
+P444	p17 p3 p5
+P445	j6
+P446	p3
+P447	p16 p2
+P448	c10 c11e c4 p3 p5
+P449	c3 p10 p15 p3 p9
+P450	c11e c13p c3 c4 c5 p2 p3 p4 p5 p7
+P451	p1
+P452	c2b p4
+P453	c11g p3 p5
+P454	p12b p4
+P455	p11
+P456	p3 p8
+P457	c21 p0
+P458	p0
+P459	c26 c3
+P460	c24 p10 p11 p16 p6 p7 p8 p9
+P461	p12
+P462	c13p p0
+P463	p22
+P464	p11b p7
+P465	c24 p7
+P466	p10 p11b p5 p8
+P467	p1 p2
+P468	c21 p1 p3
+P469	j6
+P470	p11b p15 p5 p6s
+P471	j6
+P472	p0
+P473	c8o
+P474	p0
+P475	p4 p5
+P476	c3 c6 c8o p11b p21 p7
+P477	p1 p11b p2 p5
+P478	c8c p0
+P479	c24 c2a c2b c3 c4 c5 p10 p3
+P480	c3 p0
+P481	p1
+P482	c2a p0
+P483	p11 p7
+P484	c2b
+P485	p4
+P486	p0
+P487	c11e c2b p0
+P488	p2
+P489	c18 p1
+P490	c11e f2 p1 p11 p16 p19 p3 p7
+P491	p3 p8 p9
+P492	p1 p15 p2 p5
+P493	j6
+P494	c5
+P495	p10 p15 p2 p3
+P496	c13m j6
+P497	p10
+P498	p1 p14 p16 p7
+P499	p1 p2 p7
+P500	c5 p12 p15
+P501	p5 p7
+P502	c13p c3 p2 p5 p6
+P503	c3 p0
+P504	p11b p7
+P505	c26 c3 c6
+P506	p10 p21 p3 p8 p9
+P507	j6 p14
+P508	p11 p17
+P509	p1
+P510	c24 c2b
+P511	c4 p0
+P512	c4 p0
+P513	c6 p0
+P514	p19
+P515	c3 c6 p0
+P516	p1 p10 p6s p7
+P517	p11b p3 p5
+P518	c3 p10 p15 p2
+P519	p0
+P520	p0
+P521	j6
+P522	p8
+P523	c27 c3 c5 c6 p0
+P524	c1 c3 c5 p14
+P525	c1 c11e c18 c24 c5 p0 p7
+P526	p1 p15 p2 p3 p5 p6s
+P527	c5 p1 p10 p11b p15 p2 p21 p3 p9
+P528	p12b
+P529	p4
+P530	p10 p11b p13 p3 p5 p9
+P531	c8c p3 p9
+P532	p3
+P533	c2b c3 c4 c6 p8
+P534	p1 p2
+P535	c19 p2 p3 p7
+P536	c3 c6 p0
+P537	p2 p7
+P538	j6 p12b
+P539	c3 c4 c6 c7 p12b p2
+P540	j6
+P541	p1
+P542	c2a p2
+P543	p1 p15 p8 p9
+P544	c1 c21 c24 c2a c2b c3 c6 p15 p2 p3 p5 p6s
+P545	p0
+P546	p10 p13 p2 p3 p4 p9
+P547	c13w p0
+P548	p4
+P549	p10
+P550	c18 p3 p7
+P551	j6
+P552	p1 p16 p2 p3
+P553	p16
+P554	j6
+P555	p2 p7
+P556	c3 p1 p10 p11b p13 p16 p2 p21 p3 p9
+P557	p1 p10 p11b p3 p5 p7
+P558	c24 c2a p0
+P559	c21 p10 p11b p16 p21 p7 p9
+P560	c24 c2b p1 p2 p3
+P561	p16 p19 p2 p6s p7
+P562	c15 p0
+P563	p1 p10 p13 p17 p3 p4 p5
+P564	p11b p4
+P565	p11b p7
+P566	c10 c6 p1 p10
+P567	p15
+P568	p17 p2 p3 p6s
+P569	c4 p0
+P570	c6 p7 p9
+P571	c24 c2a p1 p16
+P572	p0
+P573	c2a p0
+P574	p9
+P575	c3 c5 p11b p3 p5 p6
+P576	c9l c9s p10
+P577	p1 p2
+P578	p1
+P579	f2 p1 p11 p16 p2 p21 p3 p7
+P580	p5
+P581	p14 p5
+P582	c21 p1 p11 p2 p5 p6s p9
+P583	p10 p21 p3 p5 p6 p9
+P584	p0
+P585	c10 c9s p1 p11 p16
+P586	c3 p0
+P587	p2 p3
+P588	p0
+P589	p2 p20 p3 p6s p9
+P590	c9s p11b p16 p2
+P591	c24 p1
+P592	p14 p2 p22 p5
+P593	c19 p1 p10 p12b p14 p2 p5 p6
+P594	c9s p1 p3
+P595	p2 p22
+P596	p11b p3 p7
+P597	p17 p5 p7
+P598	p11b p15 p2 p6s
+P599	p1 p11b p2
+P600	c8c p7
+P601	c10 p16 p2
+P602	c3 p12
+P603	c10 p10 p11b
+P604	p19 p2 p3 p7 p9
+P605	f2 p1 p2 p3 p4
+P606	p13 p2 p3
+P607	c30 p0
+P608	c3 p2
+P609	p1 p13 p14
+P610	p5
+P611	p7
+P612	c3 p1 p19 p2 p5
+P613	c3 p3 p9
+P614	c3 c4 p2 p3 p7
+P615	p17
+P616	p19 p3 p9
+P617	c24 p0
+P618	p1 p5 p7
+P619	c5 p1 p17 p2
+P620	c9l p0
+P621	p1 p2 p3
+P622	p1 p13 p16 p2 p6 p7 p9
+P623	p4
+P624	p1
+P625	c3 c6 c7 p2 p3 p8
+P626	c2b c3 p11b p7
+P627	c5 p21 p22
+P628	c4 p7
+P629	p1 p2
+P630	c2b p11b p9
+P631	p0
+P632	p0
+P633	p0
+P634	p11b p22 p3 p5
+P635	c2b c3 p11b
+P636	c3 p8
+P637	c13w p1
+P638	c3 p3 p7 p8
+P639	p13
+P640	p15
+P641	j6
+P642	p12
+P643	p2 p3 p6s
+P644	c10 p1 p13 p14 p2
+P645	p0
+P646	p5
+P647	c1 c13p p0
+P648	p1 p14 p2 p5
+P649	c6 p1
+P650	p1 p3 p5 p8
+P651	c4 c5 c6 p11b p3 p6s p7
+P652	c3 p0
+P653	p0
+P654	p1 p15
+P655	p7
+P656	p0
+P657	c9s f2 p10 p5 p7
+P658	j6 p7
+P659	c10 p0
+P660	p0
+P661	j6 p12b
+P662	p11b p12b p7
+P663	p4 p7
+P664	p7
+P665	j6
+P666	c10 p11 p11b
+P667	c5 p17 p7
+P668	p15
+P669	p1 p5
+P670	p0
+P671	c6 p3
+P672	p10 p2
+P673	p1 p15
+P674	p1
+P675	p4
+P676	p1 p12b p2
+P677	p3
+P678	p0
+P679	j6 p1
+P680	p22
+P681	p1 p11b p22 p3 p8
+P682	p1 p19 p2 p5 p9
+P683	p0
+P684	c13p c2b c3 p17 p7
+P685	p7
+P686	c10 c30 c4 c9s p1 p8
+P687	c3 p0
+P688	c6 p1
+P689	c14 c5 p2 p7 p9
+P690	c13p c4
+P691	c8c p0
+P692	p10 p3
+P693	c3 c6 c9l c9s p0
+P694	c4 p0
+P695	p2
+P696	p12 p3 p5 p7
+P697	c11e c2b p7
+P698	c16 c6 p1
+P699	p10
+P700	c4 p1 p10 p3 p9
+P701	j6
+P702	c10 p10 p2 p21 p22
+P703	p1 p10 p11 p2 p3 p5 p9
+P704	c3 c4 p0
+P705	c6 p6
+P706	c6 p2
+P707	c10 c8o p3
+P708	p0
+P709	p22 p7
+P710	p1 p17 p2 p20 p3 p5 p6s
+P711	j6
+P712	p19 p7 p8
+P713	c2a c4 p0
+P714	p1 p14 p2
+P715	f2 p1 p11b p19 p3
+P716	j6
+P717	p1 p2 p3 p5
+P718	c13p c3 c4 c7 p1 p2 p3
+P719	p17
+P720	c5 p0
+P721	c5 p2 p3 p5 p9
+P722	j6
+P723	c1 p0
+P724	p5
+P725	p3
+P726	c4 p2 p3
+P727	p4
+P728	c2b c3 p11
+P729	c10 c9s p10 p2 p5
+P730	c5 p0
+P731	c5 p9
+P732	p1 p11b
+P733	p1
+P734	p1 p2
+P735	p1 p16
+P736	p10 p3 p7 p9
+P737	f2 p1 p11 p22 p3
+P738	c10 c31 c5 c8c p1 p10 p2 p3 p9
+P739	c6 p1
+P740	p10 p5
+P741	p3 p5
+P742	p1
+P743	c6 c7 p0
+P744	j6
+P745	c5 p1 p14 p2
+P746	p10 p11b p13 p2 p3 p9
+P747	p3
+P748	c10 p1 p10
+P749	c5 c6 p1 p5 p6 p8 p9
+P750	c6 p14
+P751	c4 j6
+P752	c9s p0 p11b
+P753	c2a c2b c3 p7
+P754	c4 c6 c8c p0
+P755	j6
+P756	p15 p7
+P757	c13w c2a c8o
+P758	p1 p11b p6
+P759	c8o p0
+P760	c9s p11b p22
+P761	c7 p1 p11b p12 p3 p8
+P762	c1 c3 p11b p2
+P763	c11h c21 c2a c4 p0
+P764	c23 c2b c6 p3 p9
+P765	p1 p2 p5 p7 p8
+P766	p12
+P767	p10 p2 p9
+P768	c2b c4 p10 p11b p13 p21 p3 p5
+P769	c22 c2b c9s p0
+P770	p10 p11b p14 p21 p3 p9
+P771	p12b
+P772	p1 p2 p3 p4
+P773	c1 c5 p16 p18 p2 p8
+P774	j6
+P775	p12
+P776	c5 p9
+P777	p10 p11b p14 p9
+P778	p3
+P779	c8o p17 p3
+P780	p0
+P781	c1 c13p c5 p2 p3
+P782	p1
+P783	c21 c5 c7 p1 p11b p12b p3 p6 p7
+P784	p0
+P785	p1 p10 p16 p3 p8 p9
+P786	c13p c4 p0
+P787	c5 p11b p7
+P788	p1
+P789	p15 p5
+P790	c6 c7 p1
+P791	p1
+P792	j6
+P793	c10 c12 c13m c5 c6 p10 p2 p3 p6s p7
+P794	p5
+P795	p10 p13 p14 p3 p9
+P796	p2 p5 p6 p7
+P797	c5 c6 p1 p2 p5 p6s p7 p8
+P798	p5
+P799	p1 p10 p2 p21 p8 p9
+P800	c5 p1
+P801	c1 c26 c3 c4 c7 p2 p3 p5 p7 p9
+P802	c3 c4 c5 c6 p2 p3 p7
+P803	p4
+P804	p16 p2 p3 p5
+P805	p10 p21
+P806	c2a c4 c9l p0
+P807	c4 p1 p3 p6s p7
+P808	c3 c4 p0 p3 p8
+P809	c4 p0
+P810	c4 p1
+P811	c4 p0
+P812	c5 p10 p11b p14 p2 p3 p9
+P813	p11 p16 p2 p3 p6s
+P814	c21 p0 p11b
+P815	p7
+P816	c1 p1 p6
+P817	p19 p5
+P818	p1 p2 p5
+P819	c11e c6 p10
+P820	p1 p11b p2
+P821	j6 p7
+P822	c4 c6 p3
+P823	p22
+P824	c2b c3 c4 p0
+P825	c4 p3 p9
+P826	c6 p1 p3 p8 p9
+P827	p1
+P828	c15 p1 p2 p6s p9
+P829	p1
+P830	p1 p5
+P831	j6 p7
+P832	c5 p17
+P833	c13p c13w p0
+P834	p10 p3
+P835	p0
+P836	c1 p0
+P837	c3 p0
+P838	p7 p8
+P839	p3 p7
+P840	p0
+P841	p5
+P842	c24 c5 p1 p14 p16 p2 p3
+P843	c12 c5 p1 p14 p2
+P844	j6
+P845	c13p p0
+P846	p1 p12b p2
+P847	c10 c11g c19 c31 p10 p16 p2 p3 p5 p8
+P848	c4 p11b
+P849	c3 p0 p11b
+P850	p1 p10 p3
+P851	p1 p14 p3
+P852	c7 p1 p12b
+P853	c12 c3 c4 c6 p8
+P854	c1 c24 p11b p14 p2
+P855	p1
+P856	p16
+P857	c11e c2a p0
+P858	c4 p0
+P859	p11
+P860	p3 p7
+P861	c13p p1
+P862	c9s p0
+P863	c1 p0 p11b
+P864	p1 p6
+P865	c1 c22 p0
+P866	c9s p1 p10 p17 p2 p9
+P867	c5 p2
+P868	j6
+P869	c4 j6
+P870	p22
+P871	p1 p11b p2
+P872	c6 p0
+P873	p11b p22
+P874	c13p c14 c2a c3 c4 c5 p0
+P875	j6
+P876	c2b c3 c9s p10
+P877	p12b
+P878	p15 p7
+P879	c21 c2a c2b c3 p0
+P880	p21
+P881	c3 p0
+P882	p0
+P883	c16 c7 p18
+P884	c1 c11h p1
+P885	c11e c3 p2
+P886	c1 p0
+P887	j6
+P888	c1 p1 p10 p16 p2 p3 p5 p6s p8 p9
+P889	p0
+P890	p0
+P891	c13p c5 p0
+P892	p1 p3
+P893	c11e p7
+P894	p2 p3 p5 p7
+P895	c3 f2 p22
+P896	p11b p3 p7
+P897	p19
+P898	p16 p18
+P899	c5 p1 p5 p7 p9
+P900	p1 p2 p3
+P901	p0
+P902	c1 c2a p1 p9
+P903	c2b p1 p2 p3
+P904	p3 p7
+P905	f2 p11
+P906	p1 p11b p2 p3
+P907	c1 c11g c12 p16 p2
+P908	c4 p7 p8
+P909	c11e c13p c4 p2
+P910	c3 p11b p7
+P911	p11b
+P912	c6 p7
+P913	f2 p10
+P914	p2 p3 p7
+P915	j6
+P916	p2 p9
+P917	c1 c24 c2b c3 p6
+P918	c4 c6 c7 p5
+P919	p10
+P920	p1 p2
+P921	p16 p3
+P922	c15x f2 p11 p11b p22
+P923	p0
+P924	p1 p2 p3 p7 p9
+P925	j6 p1
+P926	p0 p11b
+P927	p1 p2 p3 p5 p6s p7 p8
+P928	p7
+P929	c11e c13p c4 p0
+P930	c6 p2
+P931	c6 p11b p14 p7
+P932	p16 p2 p3
+P933	p1 p2
+P934	p16 p3 p9
+P935	p0
+P936	p1 p10
+P937	p1
+P938	c12 c8o p11b p3
+P939	c4 p7
+P940	p2 p5 p7
+P941	c8c
+P942	c1 c13p c3 p13 p2
+P943	p1 p16 p3
+P944	p12
+P945	c3 c4 f2 p1 p10 p20 p22 p8
+P946	c9s p1
+P947	j6
+P948	p0
+P949	c1 c11e c18 p3
+P950	p1 p10 p11b p17
+P951	c3 p0
+P952	p0 p11b
+P953	j6
+P954	p19
+P955	p1 p10 p11b p17 p3
+P956	p1
+P957	c3 p0
+P958	c1 c10 c2a c5 p7
+P959	p1 p11 p2 p6 p6s
+P960	p17 p6
+P961	c6 p0
+P962	j6
+P963	c11g c13p p3
+P964	c13m c4 p10 p2 p5 p9
+P965	p1 p10 p2 p6s
+P966	c12 p10 p2 p3
+P967	c1 j6
+P968	p1
+P969	p1 p3
+P970	c5 p1 p2 p5
+P971	c5 p1 p7 p8
+P972	c6 c7 p1 p2
+P973	p10
+P974	c9l c9s p0
+P975	c4 j6 p8
+P976	c12 c3 c6 p0
+P977	p1 p2
+P978	p0
+P979	p0
+P980	p21
+P981	c11e p1 p7
+P982	c31 p0
+P983	j6
+P984	c26 c3 p2
+P985	p1 p8
+P986	c3 p0
+P987	p1 p7 p8
+P988	c31 c6 p1
+P989	c27 c3 c5 p10
+P990	c1 c12 c15 c21 c3 c6 c8o c9s p10 p16 p20 p3 p5 p7
+P991	c11g c13p c3 c6 c7 p10 p12 p2 p4
+P992	c1 p0
+P993	c31 c9s p1 p10
+P994	c3 j6
+P995	c3 p0 p11b
+P996	c21 c2b p0
+P997	c12 c18 c5 p3
+P998	c13p p0 p11b
+P999	c11g c5 c6 p1 p10 p11 p17 p2 p3 p5 p6s p9
+P1000	p1
+P1001	c13m c21 p1 p11b p2 p3 p5 p7
+P1002	c31 c4 p0
+P1003	c6 p1 p7
+P1004	c10 c30
+P1005	p10
+P1006	p10 p2 p21 p3 p6s
+P1007	c18 p1
+P1008	c1 c11e c11g c21 c3 c4 c5 f2 p10 p8
+P1009	c4 p11
+P1010	p11b p16 p3
+P1011	c13p p1 p11b
+P1012	c31 c6
+P1013	c6 p10
+P1014	p21
+P1015	p1
+P1016	p7
+P1017	p1 p3 p9
+P1018	p1 p2 p3 p6

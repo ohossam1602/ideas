@@ -519,3 +519,10 @@ CHECKED: the positive-01 quotes doubted in my summary ARE in the raw text: P59 "
 - 12-sources.md written (third teammate).
 - STATUS 09:xx (third teammate): 13 files + index written; advisor #1 advice done (12-sources, riddle table 02 s4, price table 03 s2, achievement caveat, quests, Sasha interest mark, quote fixes, index 016/041, translated marks, App Store story, event counts). gm check: no gaps. gm quotes: 7 left, all read from pictures. NEXT: advisor #2, mend, final report.
 - DONE (third teammate): advisor #2 points mended (quote attribution with tmp/attrib.py, file 10 rechecked against the saved pages, clean replacements, contradictions, event-day count). gm check: form complete. gm quotes: 7 left, all read from pictures. Report sent; nothing open.
+
+## 2026-12-26, second repair (after checks/011-2.md)
+- All 1,912 reviews read in full and coded; exact counts in `_work/counts.md`, codes and rules in `_work/tmp/r2/`. USE THESE; the keyword counts of 25 Dec above are out of date.
+- All 19 gaps and the small things of checks/011-2.md worked through; report there under "Repaired", open questions under "Needs a page".
+- Sources: saved pages only. Two web searches returned titles only.
+- Correction to the check: the "skip" button with nearly 60% belongs to Gummy Gush (AdMob, 2016), not to this game.
+- gm check: form complete. gm quotes: 5 left, all screen texts from pictures.

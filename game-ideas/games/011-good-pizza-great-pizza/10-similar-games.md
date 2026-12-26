@@ -65,7 +65,7 @@ Review figures are English-language Steam reviews read on the store pages on 202
 - **What:** a plant shop with a counter and a cat; guests come, and you identify plants with an encyclopedia and clues.
 - **Better:** vague wishes that can be solved with the clues at hand, without a clock (guess; one of its Steam tags is "Relaxing").
 - **Worse:** hardly any handwork (guess).
-- **Worth learning:** an answer to the greatest design fault of GPGP: keep the riddle, take away the blind guessing and the countdown.
+- **Worth learning:** an answer to one of the gravest design faults of GPGP (09, points 6 and 7): keep the riddle, take away the blind guessing and the countdown.
 - *Not for ours:* covens, a cult, hallucinogens and poisons; clean replacement: only the clue method, for an ordinary riddle such as a lost family recipe.
 
 ### 9. Pizza Connection 3 (Gentlymad Studios, Assemble Entertainment)

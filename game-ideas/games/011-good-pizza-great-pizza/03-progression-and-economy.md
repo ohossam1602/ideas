@@ -69,7 +69,7 @@ That every later topping has a helper is a guess: in early 2023 N119 found none 
 
 A player measured "2-3 hours in real life time to get to $500" (N300). Another stood on day 20-something with 91 dollars: "It will take me another 21 days to buy a sauce helper" (N365).
 
-**Phones against PC.** On phones a helper costs 25 or 40 gems. With 20 to 35 gems a day that is one helper every one or two days (calculation). On PC it takes about two weeks of game days. This is the root of the strongest complaint of PC players: the bought version is slower than the free one. "500 dollars per upgrade, when you make 30 a day" (N107, 86 people found it helpful).
+**Phones against PC.** On phones a helper costs 25 or 40 gems. With 20 to 35 gems a day that is one helper every one or two days (calculation). On PC it takes about two weeks of game days. This is the root of a strong complaint of PC players: up to the first helpers the bought version is harder work than the free one. Over the whole game the reviews disagree: 87 call the PC version slower, dearer or poorer, 18 faster or richer. Of these, some find that PC pays more a day (P128, P895, P905) and is faster once the helpers are there (P945, P1008). Dates and both sides: file 09, point 2. "500 dollars per upgrade, when you make 30 a day" (N107, 86 people found it helpful).
 
 ## 4. The order of progress
 | Phase | Days | What opens | Feeling |
@@ -90,7 +90,7 @@ Days are rough: the pictures show PizzaCon on day 79, Dr. Keh on day 60, the far
 - Until April 2020 rent was due daily; then 30 dollars every three days, first on day 4 (Steam news). Newer guides and pictures show the present rule: from day 22 a daily rent by rating: 15 / 12.50 / 10 / 7.50 / 5 dollars for 1 to 5 hearts. The Switch sheet of day 3 already shows 10 a day (picture 089), so the versions seem to differ.
 - Repairs: lock 30, warmer 30, oven 20, pests 15.
 - Oven boost: 7 dollars for 120 seconds (phones also for an advert).
-- Bankruptcy only repeats the day. There is no debt and no interest.
+- Bankruptcy only repeats the day. There is no debt and no interest. The trap: the game lets you give Rufus money you do not have and says only at night that the day is lost (N153, N671).
 
 ## 6. Story money: small bets on people
 | Person | Give | Get |
@@ -106,7 +106,7 @@ Days are rough: the pictures show PizzaCon on day 79, Dr. Keh on day 60, the far
 Players love these because kindness pays, but only later. The trap: who has no 150 dollars at the third request loses the gain (N506, N590, P684), and the game never says so.
 
 ## 7. Garden economy
-Seeds: basil 8 dollars for four, aubergine 4 each (picture 083). One plant gives 50 units (60 after the 500-dollar improvement; Gamer Journalist), so one harvest covers 2 to 3 full pizzas (calculation: 18 pieces each). The 300 pieces of each gate in chapter 5 are six plants, one full bed (calculation at 50 pieces a plant; refined seeds for these three were not found named). Growing takes about 12 hours of the player's own day. Gems shorten it. What you grow costs nothing on the pizza; that makes it valuable while prices are high. By the price table above, eggplant from your own plant leaves 1.30 a pizza instead of 0.04.
+Seeds: basil 8 dollars for four, aubergine 4 each (picture 083). One plant gives 50 units (60 after the 500-dollar improvement; Gamer Journalist), so one harvest covers 2 to 3 full pizzas (calculation: 18 pieces each). The 300 pieces of each gate in chapter 5 are six plants, one full bed (calculation at 50 pieces a plant; refined seeds for these three were not found named). Growing takes hours of the player's own day, and how many has changed: 12 hours by reviews of 2021 to 2023 (P390, N91, N113, N119; P453 says 8 to 12), 2 to 3 hours by P963 in July 2026. One review of July 2023 already says an hour and a half (N177), and a player of both versions wrote in December 2025 that the phone needs more than three times as long as PC (P895). So the PC seems to have been made quicker (guess; no patch note says so). When the seed shop is empty it fills again after five hours or for gems (P963), and there is a limit for each day (P1008). Gems shorten it. What you grow costs nothing on the pizza; that makes it valuable while prices are high, and since July 2023 it holds for most vegetables (list in file 02, section 3). By the price table above, eggplant from your own plant leaves 1.30 a pizza instead of 0.04.
 
 ## 8. Daily habits the game builds
 - Daily quests every 24 hours (five in 2023, three kinds in an older guide), a little cash and, on PC, about 10 gems.
@@ -134,6 +134,7 @@ The studio says in an interview (AppLovin, 2019) that adverts are chosen by the 
 - Mistakes only cost a day.
 
 ## 11. What players find unfair
+The order is not a ranking; how many name each point stands in file 09. The slow money (220 of 857 negative reviews) and the selling inside a paid game (218) are named most.
 1. Helpers for 500 on PC against 25 to 40 gems on phones.
 2. Real-money sets, passes and pop-ups in a game already paid for (N404, 333 people found it helpful).
 3. A supreme pizza that hardly brings more than a simple one (4.70 against 3.80 in the price table above).
@@ -143,6 +144,7 @@ The studio says in an interview (AppLovin, 2019) that adverts are chosen by the 
 7. Decoration does nothing that players can feel (P689, P874; a guide of 2023 says it brings better tips, NationHive: not checked), and arcade cabinets earn nothing (P144).
 8. Things bought with real money are gone after a reset of the save (P865).
 9. Rare decoration only during a short sale; prices about 20,000 dollars and 400 gems for one event set (N650).
+10. Event stages that switch off the helpers one has paid 500 dollars each for (N385, N518, N602; file 01, section 8).
 
 ## 12. What it means for a new game
 - Give the first helper within the **first hour** and let the player choose which one. The boring part is not the cooking, it is the eleventh topping by hand.

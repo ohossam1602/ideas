@@ -52,8 +52,15 @@ Probably only a ticket sends an ordinary guest away (guess). What refusing costs
 - **Judging** happens when you hand the box over: right toppings, number and spread of the pieces, sauce and cheese covering, bakes, slices. The guest answers with a line that hints at the fault, sometimes too vaguely ("could do a better job at teaching the player why", P705).
 - **Refund:** if the pizza misses the order, the guest takes all the money back; the material is lost too. In picture 031 refunds of 101.38 turn a good day into a loss.
 - **Material is paid while you cook.** The number at the top falls with every piece you lay and jumps up when the guest pays. Reviewers name this a strong pull (Confreaks & Geeks).
-- **Reviews:** from day 22 the tablet app Pie Chart shows an average of 1 to 5 hearts and single reviews with a photo of the very pizza (picture 086). The average sets the rent.
-- **Losing:** you cannot really lose. If the money is below zero at closing time, the day is declared bankrupt and must be **played again** (NationHive, N153). On day 1 the rival gives you some money out of pity (TV Tropes).
+- **Reviews:** from day 22 the tablet app Pie Chart shows an average of 1 to 5 hearts and single reviews with a photo of the very pizza (picture 086). Only the last 10 reviews count (Steam guide 3126312129), so a bad day is soon forgotten. The average sets the rent.
+- **Losing:** you cannot lose the game, only a day. These ways of having a day taken back were found; each starts it again from the morning:
+  1. Money below zero at closing time: the day is declared bankrupt (NationHive, N153). It also happens to people who have just given money to a story guest (N153, N671; N590 expects the same).
+  2. Chapter 4: whoever takes Béchamel's money to leave town plays the day to its end; at the night bill the game asks who will stop her now, and the day begins again (TV Tropes).
+  3. Chapter 5: showing the finished stone tablet to Octavia is a "game over reset"; it belongs to Keh (grindnstrat).
+  4. Chapter 5: a mistake on one of the three days of sealing the dough starts that day again (Showgamer).
+  5. A story order that is refused can do the same: one player gave up because the twins turned down half meat, half "everything else" again and again, and each time the day began anew (N488, January 2025, one source; N804 had to repeat a story order five times).
+
+  A wrong choice that costs one day is a cheap way to give a story weight, as long as the player could have known. On day 1 the rival gives you some money out of pity (TV Tropes).
 
 ## 5. A day
 | Time on the game clock | What happens |
@@ -80,7 +87,7 @@ A day takes about **8 minutes** (P904), other players say 5 to 10. That makes ro
 | Robber at the counter | up to 15 from the tip jar if you serve him | choose "No" |
 Sources: N110, NationHive, TV Tropes, Gamer Journalist.
 
-Many players feel these costs as a punishment without a cause: "every time a thief breaks your lock, your day is worthless" (N597).
+Those who write about these costs (12 negative and 4 positive reviews) feel them as a punishment without a cause: "every time a thief breaks your lock, your day is worthless" (N597).
 
 ## 7. Systems that join in later
 | From | System | How it works |
@@ -92,15 +99,17 @@ Many players feel these costs as a punishment without a cause: "every time a thi
 | Day 23 | **Trials of the stewards** | Six stewards and at last Pepertiti: riddle orders, one after another on different days. A failed one comes back |
 | Chapter 3 | **ZaZoom deliveries** | Three orders a day, one at a time, clear text, fixed pick-up time. Accept in the app, make the pizza along with a guest's order, keep it in the warmer (five places), hand it to the driver when he comes to the counter. A small delay is forgiven |
 | Chapter 3 | **OrderUp ranking** | A list of pizza shops; fast, right work brings you up to the leader Dr. Keh. Only until the chapter ends |
-| Chapter 4 | **Garden** | Up to four beds with six places. Buy seeds, plant, water, fertilise, harvest in **real time, about 12 hours** (N91), or pay gems. One harvest gives 50 units, 60 with better seeds. What you grow costs nothing on the pizza |
+| Chapter 4 | **Garden** | Up to four beds with six places. Buy seeds, plant, water, fertilise, harvest in **real time** (12 hours by reviews of 2021 to 2023, 2 to 3 hours by one of July 2026; file 03, section 7), or pay gems. One harvest gives 50 units, 60 with better seeds. What you grow costs nothing on the pizza. If a plant runs out, guests go on ordering it (P390, P1008) |
 | Chapter 4 | **Advertising** | Five price rises make groups of toppings dear. An advert by Dr. Price steers what guests order, so you sell what is cheap: e.g. "Go Veggie" when meat is dear |
 | Chapter 4 | **House Special** | You design your own pizza; guests order it by name |
-| Chapter 4 | **BakedIn** | Avatars, friends, visiting and liking other shops |
+| After chapter 4 | **BakedIn** | Avatars, friends, visiting and liking other shops |
 | Chapter 5 | **Detective visits** | Four new places. Search rooms by clicking, question people, collect photos, solve a code. One visit a game day; more cost gems: 2, 4, 8 ... (N520) |
 | Day 22, Steam only | **Zen Mode** | Endless pizzas without patience meter, days or costs; each pizza gets 0 to 100 points; the best score is kept (Steam news, 24 Feb 2023) |
 
 ## 8. Events
-From chapter 1 the game offers an event every few weeks (the announcements of 2024 to August 2026 asked for a save past day 8, picture 033 shows a day-6 shop in the winter event of 2026), 19 in 2026 by the announcements: 13 events with goals of their own and 6 decoration sales (own count, Steam news). The usual form: a guest invites you to another place; after your own working day you serve about three extra guests there with special orders and special toppings; a row of daily rewards leads to a rare decoration. Failed event days can be repeated for gems or energy; an online connection is needed. Some later events add rules: "Hype Meter" with 14 levels (Halloween 2026), trading pumpkins with players all over the world (November 2026), votes for an animal (winter 2026), a role-playing guild with a **"Pizza Wheel Dice"** that decides quests by chance (August 2026; **not for ours**: replace the dice by a choice whose result follows from the player's preparation).
+From chapter 1 the game offers an event every few weeks (the announcements of 2024 to August 2026 asked for a save past day 8, picture 033 shows a day-6 shop in the winter event of 2026), 19 in 2026 by the announcements: 13 events with goals of their own and 6 decoration sales (own count, Steam news). The usual form: a guest invites you to another place; after your own working day you serve about three extra guests there with special orders and special toppings; a row of daily rewards leads to a rare decoration. Failed event days can be repeated for gems or energy; an online connection is needed. **In the timed stages of an event the helpers you bought are switched off** (N385, N518, N526, N602, N620, P763): every piece by hand, from the start again after a mistake, up to 14 stages; in August 2026 each new try cost energy that filled up only in 24 hours (N768). During a Pizza Pass its topping lies in the kitchen of everybody who plays online and can be put away only after the season (Steam news, 19 August 2025). Some later events add rules: "Hype Meter" with 14 levels (Halloween 2026), trading pumpkins with players all over the world (November 2026), votes for an animal (winter 2026), a role-playing guild with a **"Pizza Wheel Dice"** that decides quests by chance (August 2026; **not for ours**: replace the dice by a choice whose result follows from the player's preparation).
+
+**An event can fail:** the autumn event announced for 18 November to 1 December 2026 disappeared after less than a day. "The team caught an unforeseen bug in Feast of Friendship, and had to pause the event until further notice" (staff, 19 November 2026, Steam discussions). It came back: a review of 25 November and one of 7 December speak of its rewards (N803, P1008). On which day, and whether the lost days were added, was not found.
 
 **Multiplayer** came once, from 22 September to 5 October 2026: all players paint a pizza after the same word, one has a different word, everybody votes who it was. Quick match, private rooms, friend codes. (Painting and guessing together is a clean and good idea.)
 
@@ -126,11 +135,11 @@ With 5 to 10 minutes a day this is the first quarter to half hour. The room is s
 
 ## 11. How the game teaches
 - Well: on the object itself, one new thing at a time, given by a person with a motive.
-- Badly: the vocabulary of orders. Categories, the meaning of "all dressed", or that crispy means two bakes and super crispy three, are never listed. The recipe book helps only with fixed recipes. About 97 of the 857 negative reviews speak of unclear orders or unfair refunds.
+- Badly: the vocabulary of orders. Categories, the meaning of "all dressed", or that crispy means two bakes and super crispy three, are never listed. The recipe book helps only with fixed recipes. 138 of the 857 negative reviews (16%) speak of unclear orders or unfair refunds (`_work/counts.md`).
 - The 18-piece ring is shown once and then sold as "Topping Guide" (125 on phones, 250 on Switch).
 
 ## 12. Difficulty
-There is no difficulty choice. It grows by itself because every new topping adds 18 clicks to "everything" orders: "in chapter 2, an everything pizza is 180 clicks" (N300). Helpers remove it again. So the hardest time is the middle of chapters 1 and 2, when you own toppings but no helpers. After that players call it too easy and too long. Chapter 5 is hard in another way: not cooking but finding the next step.
+There is no difficulty choice. It grows by itself because every new topping adds 18 clicks to "everything" orders: "in chapter 2, an everything pizza is 180 clicks" (N300). Helpers remove it again. So the hardest time is the middle of chapters 1 and 2, when you own toppings but no helpers. After that some find it too simple (37 negative reviews) and most of the work is done by the helpers. Chapter 5 is hard in another way: not cooking but finding the next step.
 
 ## 13. What creates feelings
 | Feeling | Moment |
@@ -145,6 +154,6 @@ There is no difficulty choice. It grows by itself because every new topping adds
 There is no physics engine at work (own judgement). Toppings stick where they are dropped, sauce is a brush, the oven is a moving belt. The feel comes from the sounds and from numbers: the sum floats up from the register when a guest pays (picture 033), and the total at the top runs up and down.
 
 ## 15. Differences in play between the versions
-- **Phones:** finger instead of mouse makes the 18 taps much easier (several reviews say so). Helpers cost gems and come weeks earlier: "Day 34 on mobile gets you" the mascot, the fast oven, helpers for sauce and cheese, the cutter and three topping helpers; "Day 54 on Steam gets you: - none of the above" (N107). Adverts give gems, oven boosts and higher tips.
+- **Phones:** finger instead of mouse makes the 18 taps much easier (several reviews say so). Helpers cost gems and come weeks earlier: "Day 34 on mobile gets you" the mascot, the fast oven, helpers for sauce and cheese, the cutter and three topping helpers; "Day 54 on Steam gets you: - none of the above" (N107). Adverts give gems, oven boosts and higher tips. Players of both versions also tell the opposite of the later game: more money a day on PC, and faster plants (P128, P895, P905; both sides in file 09, point 2).
 - **Switch:** right stick picks the ingredient, left stick places, R pushes on. Slower, but chapters 1 to 4 without shop and events.
 - **Steam:** since Nov 2024 free choice of hotkeys; Zen Mode; no adverts.

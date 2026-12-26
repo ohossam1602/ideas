@@ -1,0 +1,857 @@
+N1	c17
+N2	c10 c13p c22 c24 c2a c2b c3 c4 c5 c8o
+N3	c21
+N4	c2a c5
+N5	c18 c24
+N6	c1 c3 p11 p2
+N7	c6
+N8	c8c
+N9	c24 c2a c5
+N10	c0
+N11	c4
+N12	c5 p2
+N13	c18 c5 c6 p5 p8
+N14	c2a c2b
+M1	c0
+N15	c24
+M2	c0
+M3	c0
+N16	c10 c24 c2a c5
+N17	c18
+M4	c21 c5
+N18	c0
+N19	c10 c9l
+N20	c18 c27 c5
+N21	c2a c2b
+N22	c5
+N23	c5
+N24	c13w c8c
+N25	c13p c18 c21 c24 c2a c7 p1 p2 p5
+N26	c2a c2b c3 c6
+N27	c13p c18 c20 c24 c8o p11
+N28	c6
+N29	p0
+N30	c0
+N31	c22 c27
+N32	c18 c24 c3 c4 c5 p2 p5
+N33	c2a
+N34	c18 c24 c2a c3 c5 p2
+N35	c24 c6 p0
+N36	c1 c11e c22
+N37	c5
+N38	c15 c24 c3 c6
+N39	c15 c24 c2a c6 p22
+N40	c6
+N41	c3 c4
+N42	c29
+N43	c5
+N44	c15 c8c
+N45	c27 c3
+N46	c13p c2a
+N47	c13p c26 c2a c3 c7
+N48	c24 c29 c3 c4 c7
+N49	c18
+N50	c5 c8c
+N51	c3
+N52	c2a c3
+N53	c11e c13p c29 c2a c3 c5
+N54	c5
+N55	c3 c6
+N56	c2b c3
+M5	c5
+N57	c3 c5
+N58	c28 c29 c3
+N59	c25
+N60	c6
+N61	c24 c2a p0
+N62	c13w
+N63	c15 c3 c5
+N64	c0
+N65	c1
+N66	f2
+N67	c5
+N68	c29 c3
+N69	c0
+N70	c24
+N71	c11e c27 p0
+N72	c8c
+N73	c13m c18 c3 c6 c7
+N74	c27
+M6	c0
+N75	c1 c2b c8o c9l
+N76	c15 c6
+N77	c9s
+M7	c0
+N78	c5
+N79	c24 c2a
+N80	c2a c3 c4 c5 p1
+N81	c30 c7
+N82	c11g c13p c30 c6 p0
+N83	c3 p0
+N84	c11e c22 c2a c2b c8o
+N85	c22 c9l c9s
+N86	c9l
+N87	c6
+N88	c7 p2 p5
+N89	c1 c21 c29
+N90	c18 c24 c2a
+N91	c11g c13p c28 p8
+N92	c10 c11e c2a c2b c8o
+N93	c26 c3 c4
+N94	c3 c5
+N95	c6
+N96	c31
+N97	c9s
+N98	c0
+N99	c9s p0
+N100	c2a c3 c6
+N101	c23
+N102	c13p c24 c28 c2b c3 p8
+N103	c26 c28 c3 c7
+N104	c2a
+M8	c0
+N105	c6
+N106	c2a c3
+N107	c2a c2b c3 c4 p2
+N108	c28 c2a
+N109	c5
+N110	c10 c13p c18 c19 c21 c26 c2b c3 c31 c4 c5
+M9	c0
+N111	c15 c6
+N112	c24
+N113	c11e c11g c13p
+N114	c13p c24 c2a c4 c9s
+N115	c8c
+N116	c0
+N117	c13p
+N118	c6
+N119	c11g c13p c3 c4
+M10	c0
+N120	c1 c24 c28 c2a c2b c3 p0
+N121	c0
+N122	c6 c8c p1
+N123	c6
+N124	c24
+N125	c24
+N126	c1 c16 c6 c7 p6
+N127	c18 c6
+N128	c1 c13p c27 c2a c31 c6 c7 p5 p7
+N129	c8o
+N130	c8c
+N131	c1 c24 c2a p2
+N132	c3 c4 c5 c6 p2
+N133	c1 c3
+N134	c13p c2a
+N135	c1 c23 c2b c31
+N136	c2a
+N137	c1 c6 c7 c8o p3
+N138	c0
+N139	c4
+N140	c13p c21 c2a
+N141	c25
+N142	c3 c5
+N143	c13w
+N144	c1 c13p c15 c2a c3 c4 c7
+N145	c3 c4
+N146	c3
+N147	c1 c13p c2a c2b c3 c7 p0
+N148	c0
+N149	c4
+N150	c24 c5
+N151	c16 c28 c3 c7 p2
+N152	c1 c10 c22 c2a c8o
+N153	c28 c2b c3
+N154	c5
+N155	c6
+N156	c10 c3
+N157	c5
+N158	c21 c2a c9s
+N159	c13p c2b c3
+N160	c18 c2a
+N161	c1 c11e c22 c2b c3 c5 p2
+N162	c8c
+N163	c8c
+N164	c1 c2a
+N165	c13p c19 c2a c2b c3 c4 c5 c6 c7 p2
+N166	c5
+N167	c16 c4 p2
+N168	c9l
+N169	c8o
+N170	p7
+N171	c13p c21 c2a c8o
+N172	c15 c5 c6
+N173	c0
+N174	c1 c13p c18 c28 c3 p2
+N175	c30
+N176	c8o p2
+N177	c11g c13p c2b c3 c5 p10 p2 p3
+N178	c6 p5
+N179	c3 c6
+N180	c6
+N181	c13p c18 c24 c6 p2
+N182	c21
+N183	c13p
+N184	c3 c4 c5
+N185	c13p c2a
+N186	c13p
+N187	c10 c22
+N188	c26 c27 c3 c4 c5 c6
+N189	c1 c11e c22 c5 p2 p9
+N190	c13m c3 c4 c6
+N191	c14 c18 c20 c5
+N192	c8o
+N193	c6
+N194	c13p c17 c2a c3 c6
+N195	c2a
+N196	c11e c13p c2a c9s
+N197	c3 c4 c5 c6 c7 c8o
+N198	c1 c13p c18 c5 p2
+N199	c13p c17 c24 c31
+N200	c10 c24 c4 c5 c6
+M12	c6
+N201	c3 c4
+N202	c13w
+N203	c2a
+N204	c3
+N205	c0
+N206	c10 p14 p5
+N207	c13p
+N208	c2b c3
+N209	c13p c3 c4 p2
+N210	c3
+M13	c0
+N211	c11g c2b c3 p1
+N212	c1 c9l c9s
+N213	c3 c5 c6
+N214	c0
+N215	c10
+N216	c6
+N217	c5
+N218	c3 c5 c7
+N219	c1 c2a c5
+N220	c3
+N221	c3 c5
+N222	c16 c26 c3 c4 p0
+N223	c2a c3 c31 c5 c8o
+N224	c3 c4
+N225	c13p c26 c2b c3 c4
+N226	c1
+N227	c0
+N228	c10 c20 c3 c5
+N229	c6
+N230	c2b c3 c4 c7
+N231	c3 p2
+N232	c2a
+N233	c3
+N234	c12 c3
+N235	c2b c3
+N236	c13p c2a
+N237	c9s
+N238	c11e c11h c7
+N239	c13p c3 c4
+N240	c3 c4
+N241	c11e c13p c2a c2b c9s
+N242	c4 c5 c6
+N243	c8c
+N244	c13p c2a c4
+N245	c16 c3 c4
+N246	c9l c9s p2 p3 p6s
+N247	c29 c9l
+M14	c0
+N248	c1 c3 c5 c6
+M15	c0
+N249	c10
+N250	c2a
+N251	c21 c8o
+N252	c13p c3 c4
+N253	c10
+M16	c0
+N254	c11e c3 c4
+N255	c9l
+N256	c9l
+N257	c0
+M17	c0
+N258	c13p c27 c4 c6
+N259	c9l
+N260	c23 c9l c9s
+N261	c13p c2a
+N262	c3 c4 c5 p1
+N263	c1 c13p c2a p1
+N264	c13p c4 c5
+N265	c13p c3 c31 c4 c7
+N266	c8c c8o
+N267	c10 c13p c4 c7
+M18	c0
+N268	c9l
+N269	c13p c24
+N270	c9l
+N271	c8o
+N272	c13w c8o
+N273	c23
+N274	c9l c9s
+N275	c22 c8c
+N276	c9l
+N277	c1
+N278	c0
+N279	c13m c13p c21 c4
+N280	c1
+N281	c3
+N282	c0
+N283	c5
+N284	c22 c8c
+N285	c8c c9l c9s
+N286	c24 c3 c4 c6
+M19	c0
+M20	c0
+N287	c8c
+N288	c1 c10 c11e
+N289	c3
+N290	c2a c4 c5 c9l c9s
+N291	c6 c7
+N292	c2a
+N293	c13w
+N294	c1
+N295	c0
+N296	c0
+N297	c2b c3
+N298	c6
+N299	c4 c6 c7 p0
+N300	c18 c3 c4 c7 p3
+N301	c2b c6
+N302	c9l
+N303	c2a
+N304	c1 c28
+N305	c8c
+N306	c4 c6 p6s
+N307	c1 c13p c18 c3
+N308	c25
+N309	c13p c4
+N310	c3 c4 c5 c6
+N311	c2a
+N312	c3
+N313	p15
+N314	c1 c11e c3
+N315	c7
+N316	c1 c13p
+N317	c10
+N318	c3
+N319	c1 c10 c11e c13p c18 c30 c4
+N320	c1 c11e c3
+N321	c3 c4 p16
+N322	c1 p0
+N323	c3 c6 c7
+N324	c1 c9s p0
+N325	c1 c11e c13p
+N326	c8c
+N327	c13w
+N328	c1
+N329	c8o
+N330	c1 c2a
+N331	c9l c9s
+N332	c21
+N333	c2a
+N334	c1 c24
+N335	c0
+N336	c1 c2b
+N337	c1 c13w c2a c2b c3
+N338	c6
+N339	c8c
+N340	c9s p0
+M21	c2a
+N341	c1
+N342	c1 c2a c2b c3
+N343	c6 c8c c9l
+N344	c21 c23 c9s
+N345	c1 p2
+N346	c1 c26 c2a c3 c6
+N347	c13p c6
+N348	c3
+N349	c1
+N350	c1 c13p c2a
+N351	c4 p7
+N352	c1 c23 c2a
+N353	c3 c6 p2 p9
+N354	c1
+N355	c9l
+M22	c0
+N356	c5
+N357	c1 c13p
+N358	c5
+N359	c1 c11e c2a c2b c3 p1
+N360	c2b c9s
+N361	c2a
+N362	c5
+N363	c9s
+N364	c3
+N365	c1 c10 c13p c21 c27 c3 c31 c4 c6 c7
+N366	c8c c9l
+M23	c8c c9l
+N367	c9l
+N368	c0
+N369	c1 c29 c3
+N370	c3 p0
+N371	c1 c3
+N372	c1 c3 c5
+M24	c3
+N373	c10
+N374	c8c
+N375	c1
+N376	c1 c2a
+N377	c1 c13p c13w c2a
+N378	c6
+N379	c2a
+N380	c0
+N381	c3
+N382	c3 c4 c5 p7
+N383	c1 c2b
+N384	c1
+N385	c1 c10 c11g c11h c13p c13w c21 c28 c2a c2b c3 p5 p6s
+N386	c5 c6
+N387	c1 c5
+N388	c1 c2a c3 c4 c5
+N389	c1 c14 c3 c5
+N390	c1 c13p c13w c24 c5
+N391	c13p c5
+N392	c1 c13p c4 c5 c7 p3 p4
+N393	c13w c3 c4 c5 c9s p2
+N394	c3
+N395	c1 c24 c3
+N396	c21
+N397	c6
+N398	c11g c12 c2b p0
+N399	c2b c3 c9s
+N400	c9l
+M25	c0
+N401	c1 p2
+N402	c1 c5
+N403	c1 c3 c4
+N404	c1 c2a
+N405	c13p c18 p1 p2 p6s
+N406	c6
+N407	c13p c21 c6
+N408	c4
+N409	c1 c18 p0
+N410	c1 c13p p6
+N411	c1
+N412	c1 c31 c5
+N413	c1 c31
+N414	c13p
+N415	c3
+N416	c5 p2
+N417	c6
+N418	c6
+N419	c15 c4 c6 c7 p2
+N420	c1 c13p c2a
+N421	c3 c4 c6 p2
+N422	c1 c13p c8o
+N423	c13p c2a
+N424	c1 c13p c8o
+N425	c2b c3 c4 c7
+N426	c15
+N427	c21 c2b c3 p0
+N428	c2b c3
+N429	c2a
+M26	c0
+N430	c4 c6
+N431	c3
+N432	c1 c8o
+N433	c6
+M11	c0
+N434	c8o
+N435	c0
+N436	c0
+M27	c4
+M28	c3
+N437	c2a c3
+N438	c1 c2a
+N439	c21 c3 c6
+N440	c3
+N441	c8o
+N442	c8c c8o
+N443	c1
+N444	c5
+N445	c8c c8o
+N446	c1 c18 c24
+N447	c1 c11h c8o
+N448	c1 c11e
+N449	c1
+N450	c1 c3
+N451	c10
+N452	c21 c24
+N453	c15 c6
+N454	c3 c6
+N455	c6
+N456	c1 c10 c13w c30 c9s p1 p2 p21
+N457	c11e c22
+N458	c1 c13p
+N459	c1 c2a
+N460	c10
+N461	c1 c3
+N462	c3 c5 c6 p2
+N463	c22 c2a c8c
+N464	c4 c5
+N465	c1 c13p c24 c5
+N466	c5
+N467	c1 c13p
+N468	c1 c13p c23 c2a c5 p2
+N469	c13p
+N470	c13m c3 c6
+N471	c10 c3
+N472	c1 c5 p2 p6s
+M29	c4
+N473	c1
+N474	c13w
+N475	c1 c11g c13p c18 c5
+N476	c1 c5
+N477	p0
+N478	c8c
+N479	c10 c2a
+N480	c10 c6 p2 p3
+N481	c10
+N482	c10 p0
+N483	c10 c22
+N484	c10
+N485	c10 c11e c13p
+N486	c7
+N487	c18
+N488	c28 c2a c6
+N489	c10 c9s
+N490	c22
+N491	c10 c22 c29
+N492	c1 c13p c27 c3
+N493	c2b
+N494	c10
+N495	c10
+N496	c2a
+N497	c0
+N498	c10
+N499	c29 c2a
+N500	c13p c2a p0
+N501	c1
+N502	c10
+N503	c13p c3 c4 c7
+N504	c10
+N505	c1 c2a
+N506	c28 c3 c6 c7
+N507	c2a
+N508	c13p c5 c6 c7 p2
+N509	c1 c23
+N510	c1 c2a p3
+N511	c1 c3 c4 c6
+N512	c4 c6 p11
+N513	c31
+N514	c9s
+N515	c1 c10 c5 p1 p14
+N516	c2a c3 c31 c6 c7
+N517	c1 c13p p1 p5
+N518	c11h c2b c4
+N519	c3 c4 c6 c7
+N520	c1 c11e c12 c13p c19 c5 c6 p3 p5
+N521	c8c p0
+N522	c13p c13w c8o
+N523	c13p
+N524	c1 c24 c6
+N525	c6
+N526	c11h
+N527	c13m
+N528	c11e c2b c3 c9s
+N529	c1 c3 c7
+N530	c22 c9s
+N531	c0
+N532	c31
+N533	c9l
+N534	c10 c8o p5
+M30	c0
+N535	c6
+N536	c3 c7
+N537	c1 c3 c4 c6
+N538	c3
+N539	c10 c2a c9l
+N540	c31 c8o
+N541	c6
+N542	c3
+N543	c1 c13w
+N544	c1 c13p c4 p2 p5
+N545	c5
+N546	c13p c3 c4 c5
+N547	c1 c3 c4
+N548	c1 c11e c3 c4 c5 c6 p2
+N549	c1 c13p c3 c31 c4 c6 c7 p2 p3
+N550	c5
+N551	c3 c7
+N552	c1 c31
+N553	c1 c13p c24 c5
+N554	c0
+N555	c9s
+N556	c6 p2 p6s
+N557	c1 c13p c2a
+N558	c1 c23 c9s
+N559	c0
+N560	c1
+N561	c1 c6 c7
+N562	c6 c7 p12
+N563	c1 c18 c2a c5
+N564	c1 c13p c2a c3
+N565	c1 c2a p2
+N566	c3 c4
+N567	c1 c10 c13p c2a c30 c4
+N568	c13p c2a c3 c5
+N569	c1 c10
+N570	c1
+N571	c1 c2a
+N572	c6
+N573	c24 c2a
+N574	c6
+N575	c1 c13p c2a c3 c4
+N576	c5
+N577	c13p c2a p0
+N578	c9l
+N579	c24
+N580	c1 c10 c22 c8c
+N581	c0
+N582	c1 c13p c18 c3 p2
+N583	c18 c3
+N584	c1 c3 c31 c5 c7 p13 p2 p9
+N585	c1 c13p
+N586	c6
+N587	p15
+N588	c10
+N589	c1
+N590	c28 c3 c31 c4 c6 c7
+M31	c28
+N591	c6
+N592	c5
+N593	c3 c4 p0
+N594	c7
+N595	c1
+N596	c3
+N597	c26 c3 c4 c6 c7
+N598	c9s
+N599	c1 c13p c21 c2a
+N600	c17 c18 c3 c7
+N601	c13m c3 c7
+N602	c1 c11h c13p c2b c5 c9s p2 p6s
+N603	c1 c2a
+N604	c11e c11g c2b c3
+N605	c2a
+N606	c13p c26 c2b c3 c4 c5 c9s p5
+N607	c13p c3 c4
+N608	c6
+N609	c13w c22
+N610	c10 c12 c29 p2 p3
+N611	c5
+N612	c1 c11e
+N613	c8c
+N614	c1 c3 c4 c6
+N615	c3 c4
+N616	c1
+N617	c30
+N618	c11g c2a
+N619	c1
+M32	c0
+N620	c11e c11h c2b c3 c4 c8o
+N621	c13p c3 c4
+N622	c3
+N623	c0
+N624	c1 c2a
+N625	c1
+N626	c0
+N627	c1 c2a
+N628	c1 c2a
+N629	c22 c2b
+N630	c9l
+N631	c10 c13p c22 c2a c5
+N632	c1
+N633	c1
+N634	c5
+N635	c9l
+N636	c1 c13p p0 p14
+N637	c1 c31 p0
+N638	c3 c4 p3 p6s
+N639	c1 c13p
+N640	c1 c6
+N641	c3 c4 c6
+N642	c1 c6
+N643	c1 c15 c18 c3 c6 c8o c9l
+N644	c2b c3
+N645	c3 c4 c6 c7 p2
+N646	c26 c6
+N647	c1 c11e c13p c13w p2 p5 p6 p6s
+N648	c11g c23 c3 c4 c6 p12 p2 p3 p9
+N649	c0
+N650	c10 c11e c12 c2b c3 c30 c4 c6
+N651	c2b c3
+N652	c3 c4 c5
+N653	c28 c7
+N654	c1 c10 c29 c5 p7
+N655	c15x
+N656	c8o p0
+N657	c8c
+N658	c9s
+N659	c31
+N660	c4
+N661	c1 c3 c5
+N662	c1 c21 c3
+N663	c13p c21 c2a
+N664	c13w
+N665	c1 c2a
+N666	c1 c2a c9s
+N667	c1 c3 c30 c31 p0 p2
+N668	c6
+N669	c3 c4 c6 c7
+N670	c11e c29
+N671	c1 c21 c28 c2a c3 c31
+N672	c8c
+N673	c13w
+N674	c1 c10 c13p c3 c5 c9s p10
+N675	c1 c13m c13p c3 c31 c6
+N676	c1
+N677	c1 p0
+N678	c1 c11g c3 c6
+N679	c1 c11g c13p c31
+N680	c24
+N681	c24 c2a c3 c6 c7
+N682	c13p c2a
+N683	c1
+N684	c1 c13p c3 c5
+N685	c24
+N686	c6
+N687	c9s
+N688	c1 c11e c2b c3
+N689	c5
+N690	c1 c13p p2
+N691	c9s
+N692	c6
+M33	c0
+N693	c1 c11e c13p c15 p2
+N694	c1
+N695	c27 c3 c4 c5
+N696	c8c
+N697	c1 c16 c2a c4 c6 c7
+N698	c0
+N699	c0
+N700	c13p c31 c8o
+N701	c28 c6
+N702	c1 c8o
+N703	c13p
+N704	c3 c6
+N705	c1 c13p
+N706	c31
+N707	c6
+N708	c1 c13p c13w c2a c3 c4
+N709	c31
+N710	c1 c2a c3 p3 p6
+N711	c29 c3 c4 c7
+N712	c8c
+N713	c13p
+N714	c3 c4 c6 c8o
+N715	c0
+N716	c13w c8o
+N717	c1
+N718	c1 c13p c4 c6
+N719	c2b
+N720	c2a
+M34	c8c
+N721	c11e
+N722	c18 c27 c3 c31
+N723	c1 c2a
+N724	c12 c22 c8c c8o
+N725	c13p c18 c5
+N726	c1 c11e c13p c22
+N727	c2b c3 c4 c6 p1 p15 p2 p6s
+N728	c0
+N729	c8o
+N730	c1
+N731	c3 c31 c6
+M35	c0
+N732	c1
+N733	c0
+M36	c0
+M37	c0
+N734	c1 c5
+N735	c0
+N736	c13p
+N737	c3 c5 c6 p2
+N738	c1
+N739	c11g c13p c2b c3 c4 c5 c6
+N740	c3
+N741	c9l p0
+M38	c3
+N742	c1 c16 c18 c6 c7 p2 p3
+N743	c9l
+N744	c10
+N745	c3 c4
+N746	c0
+N747	c1 c13m c13p c21 c2a c3 c5 p1 p2 p6s
+N748	c1 c2a c8o
+N749	c3 c6
+N750	c1 c11e c2a c3
+N751	c1 c13p c23 c2a
+N752	c13p c21
+N753	c13p
+N754	c1
+N755	c28 c6
+M39	c0
+N756	c8o
+N757	c1 c2a
+N758	c1 p0
+N759	c1 c11e c2a
+N760	c8c
+N761	c2a
+N762	c1 c22 c8c
+N763	c6
+N764	c2b c3
+N765	c22 c9s p0
+N766	c5
+N767	c18 c5 p1 p2 p3
+M40	c2a
+N768	c1 c11h c28 c3 c8o p3 p5
+N769	c11e c13p c3 c8o
+N770	c1 c13p c2a c3 c5
+N771	c8c c8o
+N772	c21 c24 c2a
+N773	c6
+N774	c9l c9s
+N775	c3 c5
+N776	c18 c5
+N777	c13w
+N778	c8o
+N779	c1 c10 c9l p0
+N780	c26 c3 c4 c6
+N781	c3 p1 p3
+N782	c1 c13p c2a c3
+N783	c1 c13p
+N784	c1 c13p
+N785	c1 c13p p1 p2
+N786	c1 c21
+N787	c0
+N788	c28 c7
+N789	c10
+N790	c1 c13p c24
+N791	c1 c11e c13p
+N792	c8c p0
+N793	c11h c4 c6
+N794	c13p c2a
+N795	c3 c4
+N796	c25
+M41	c0
+N797	c1 c13p c2a c6 p0 p2
+N798	c18
+N799	c1 c11e c2a c3
+N800	c1
+N801	c1 c2a p0
+N802	c9l
+N803	c11e c11g
+N804	c6 p1
+N805	c1 c13p c2b c3
+N806	c1 c13p c13w c21 c2a c31
+N807	c1 c2a
+N808	c22 c8c
+N809	c8c
+N810	c22 c9l c9s
+M42	c0
+N811	c9s
+N812	c1 c13p
+N813	c9s
+N814	c1 c13p c2a c3 c5 p3
+N815	c10

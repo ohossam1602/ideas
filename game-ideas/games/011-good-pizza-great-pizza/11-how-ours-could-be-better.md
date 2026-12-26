@@ -11,11 +11,13 @@ Ideas belong to nobody; the way they are carried out does. These are worth keepi
 3. **The order as a riddle and a joke** (08-5).
 4. **One face at a time.** The guest fills the picture and has the player's full attention (08-3).
 5. **Kindness that costs something** and is thanked late, by surprise, without a sign on the screen (08-4).
-6. **From bare hands to a kitchen that helps.** The player feels in his own fingers what he has saved (08-8).
+6. **From bare hands to a kitchen that helps.** The player feels in the fingers what has been saved (08-8).
 7. **Short closed days** with one decision in the evening (08-7).
 8. **The room you furnish is the room you look at all day** (08-9).
 9. **The purse moves while you cook.** Each piece laid down costs a little, the payment jumps back up. That makes "how many olives?" a real question.
 10. **Everybody comes in**, and nobody is there as a lesson (08-13).
+11. **Understood in a minute:** a dish everybody has eaten, made in the order everybody expects (08-16).
+12. **Only the last ten verdicts count** for the shop's name, so one bad day is soon forgotten (01, section 4).
 
 ## Drop
 | Drop | Why | Instead |
@@ -29,6 +31,9 @@ Ideas belong to nobody; the way they are carried out does. These are worth keepi
 | Broken lock every few days without a cause | 09-3 | trouble with a face: the neighbour's goat has eaten the basil, and he is sorry |
 | View that jumps, bin beside the finished dish | 09-13 | whole table in the picture, improvement 16 |
 | One save on a distant server | 09-9 | improvement 12 |
+| Tools switched off in events, stages begun again from zero | 09-11, 09-4 | an event may change the wishes, never take away a tool, improvement 14 |
+| A closed kitchen until a guest has ordered | 09-19 | the door is always open, improvement 16 |
+| Gifts and investments that end the day in loss without a warning | 09-21 | nobody asks for what you do not have, improvement 4 |
 
 **Not for ours, with a clean replacement:**
 | In GPGP | Ours |
@@ -52,11 +57,29 @@ A hill town with one old **neighbourhood oven**. Such ovens were real: a whole v
 This frame gives a reason why the same people come every day, why the food changes, and why a whole town cares about one oven.
 
 ## Improvements
+The numbers are names, not ranks. By the count of negative reviews (file 09; base 857) these answer the most:
+
+| Complaint | Negative reviews | Answered by |
+|---|---|---|
+| Money too slow (09-3) | 220 | 4, 1 |
+| Sold to again (09-1) | 218 | 11 |
+| The free phone game with a price tag (09-2) | 181 | 11, and "On PC" |
+| Not made for a PC (09-13) | 164 | 16, 24, and "On PC" |
+| Orders and refunds (09-6) | 138 | 2, 3 |
+| Every day the same (09-5) | 118 | 5, 7, 15, 18 |
+| Clicks and hands (09-4) | 109 | 1, 5 |
+| Crashes and faults (09-8) | 82 | 24, 25 |
+| Too little for the price (09-17) | 74 | 7, 11, 15 |
+| Saves (09-9) | 71 | 12 |
+| Real hours, end dates (09-11) | 59 | 13, 14 |
+| Stress (09-7), achievements (09-10) | 55 each | 6; 17 |
+
 
 ### 1. Hold and draw instead of 18 clicks
-- **Answers** 09-4; keeps 08-6.
+- **Answers** 09-4, 09-18; keeps 08-6.
 - **How it plays:** hold the button or the finger and draw a line over the dish; pieces fall along the line at even distance, each with its own sound. A slow line lays them neatly, a quick flick scatters them. A ring round the edge and a small circle inside cover a whole dish: two movements, about 3 seconds (target), instead of 18 clicks.
 - **Judged by cover, not by number:** the dish is divided into eight fields; each field needs "some". No counting to 18.
+- **What misses costs nothing:** a piece that falls beside the dish hops back into its bowl. Painting, carrying and moving the view never share one gesture in the same place.
 - **Also for tired hands:** tap to start and tap to stop, without holding; single clicks for those who love them; one key that lays the ring for topping 1 to 9.
 - **Test:** ten people work 45 minutes with a mouse. Nobody may report pain; fewer than 25 clicks a minute (target).
 
@@ -78,7 +101,7 @@ This frame gives a reason why the same people come every day, why the food chang
 - **Test:** after a wrong dish the player is asked "what was wrong?". 95 of 100 must know it (target).
 
 ### 4. First help within the first hour
-- **Answers** 09-3; keeps 08-8 and 08-7.
+- **Answers** 09-3, 09-21; keeps 08-8 and 08-7.
 - **Rule:** the next helper never costs more than three average days. In GPGP it is 500 dollars at about 30 a day (N107), so about 17 days.
 
 | Day | Played | Guests | Profit of the day | A purchase that fits |
@@ -90,7 +113,7 @@ This frame gives a reason why the same people come every day, why the food chang
 | 8 | 64 min | 8 | 75 | second helper, 120 |
 | 12 | 96 min | 9 | 100 | third helper 180, or a table with chairs 150 |
 
-All values are targets; the sums work out if nothing is wasted and leave a little for the room. In the evening the sheet shows the profit of each dish, so the player sees that a full dish pays more than a plain one. **More work must always mean more money.** In GPGP it hardly does: by a player's price table, six toppings and 108 clicks add 0.90 to the profit of a plain cheese pizza (file 03, section 2).
+All values are targets; the sums work out if nothing is wasted and leave a little for the room. In the evening the sheet shows the profit of each dish, so the player sees that a full dish pays more than a plain one. Nobody in the story asks for money that would end the day in loss; whoever sees an empty purse says *another time, then* and comes back (in GPGP such a gift costs the whole day: N153, N671). **More work must always mean more money.** In GPGP it hardly does: by a player's price table, six toppings and 108 clicks add 0.90 to the profit of a plain cheese pizza (file 03, section 2).
 
 ### 5. Every ingredient has its own hand movement
 - **Answers** 09-5; keeps 08-6 and 08-15.
@@ -126,7 +149,7 @@ All values are targets; the sums work out if nothing is wasted and leave a littl
 - **Learned from:** the assist mode of Overcooked! All You Can Eat (10-5). In GPGP the calm mode opens only on day 22, which some players never reach (N151).
 
 ### 7. As many guests at once as you like
-- **Answers** 09-14, 09-5; keeps 08-1.
+- **Answers** 09-17, 09-5, 09-14; keeps 08-1 and 08-19.
 - **How it plays:** a small sign at the door: "one after the other", "two", "three". With two or three, order slips hang on a rail; while one dish bakes, you begin the next. Seated guests are patient, only those who stand look at the clock.
 - **Why it is better:** calm players keep the calm; those who are bored at day 60 get the juggling they miss (N742) without another game mode.
 - **Test:** share of players who move the sign up by themselves after ten hours.
@@ -156,14 +179,15 @@ All values are targets; the sums work out if nothing is wasted and leave a littl
 - **Answers** 09-5 (something to do besides cooking); deepens 08-4.
 - **How it plays:** let somebody warm up at the oven, give the boy one hour of work, bring a tray to a sick neighbour after closing, bake the flour that somebody brings instead of money. Each costs time, food or a sale.
 - **The thanks are deeds:** weeks later your window is mended in the morning, and nobody says who did it. The player may find out.
+- **Shopkeepers help each other.** GPGP tells one good story of this kind (Sasha, 05): a tired colleague who cannot ask. Ours makes it a habit of the town: today you lend your second oven peel, in autumn somebody lends you a pair of hands.
 - **Never** a counter, a badge or a sound for goodness. The most loved reviews of GPGP are about this quiet way (P623, P153).
 
 ### 11. One price, and nothing for sale inside
-- **Answers** 09-1, 09-2; keeps 08-11.
-- **What:** paid once, about 12 to 15 dollars on PC, 5 to 7 on phones (guess; GPGP costs 9.99, the closest others 19.99). One kind of money in the game, earned by work. All looks earned in play.
+- **Answers** 09-1, 09-2, 09-17; keeps 08-11 and 08-17.
+- **What:** paid once, about 12 to 15 dollars on PC, 5 to 7 on phones (guess; GPGP costs 9.99, two of the others 19.99). One kind of money in the game, earned by work. All looks earned in play.
 - **No windows at the start,** no red dots. News hangs on the board in the shop, and you read it when you like.
 - **Later additions** are whole stories of five to six hours, sold on the store page and never mentioned inside the game.
-- **Say it openly on the store page:** *No shop. No passes. No adverts. Works offline.* About 224 negative reviews of GPGP speak of shop, packs or gems; after that, this sentence is an advert in itself.
+- **Say it openly on the store page:** *No shop. No passes. No adverts. Works offline.* 218 negative reviews of GPGP, one in four, complain of being sold to inside a paid game; after that, this sentence is an advert in itself.
 
 ### 12. Saves that cannot be lost
 - **Answers** 09-9.
@@ -179,7 +203,8 @@ All values are targets; the sums work out if nothing is wasted and leave a littl
 - **Answers** 09-11; keeps 08-10.
 - **What:** a calendar hangs on the wall. When its season comes for the first time, the page opens; from then on the feast can be played in any month and as often as you like: a story of five days with one new dish, three new guests, eight to ten things for the room.
 - **What it is about:** harvest, first snow, school's end, the day the river is cleaned. Feasts of the town, so that everybody in the world can join in.
-- **Free updates** simply add a page.
+- **Your tools stay yours.** A feast may bring odd wishes, never a ban on the help you have earned; a mistake costs one dish, not the whole stage.
+- **Free updates** simply add a page. It is switched on only after volunteers have played it to the end. GPGP had to stop its autumn event of 2026 after less than a day (file 01, section 8); a feast without a closing date can be mended without anybody losing it.
 
 ### 15. Each chapter changes one rule
 - **Answers** 09-12, 09-5; keeps 08-3.
@@ -192,12 +217,14 @@ All values are targets; the sums work out if nothing is wasted and leave a littl
 | 4 The road | visit four other kitchens, learn a movement in each | 5 h |
 | 5 The handing over | your apprentice runs the oven, you set the board and mend what goes wrong | 4 h |
 
+- **A wrong decision may cost one day, never more,** and the person says so before (idea from chapters 4 and 5 of GPGP, file 01, section 4, where nobody warns you).
 - One notebook page always says in one line what comes next and who knows more. If the player has not moved forward for two days, that person comes by.
 - **Test:** 40 of 100 buyers finish chapter 2 (target). In GPGP 9.8% of owners have the chapter 2 achievement, about 27% of those who have played an hour since January 2025 (Steam, own calculation in file 03).
 
 ### 16. A kitchen the player lays out himself
-- **Answers** 09-13, 09-5; keeps 08-9.
+- **Answers** 09-13, 09-19, 09-5; keeps 08-9.
 - **What:** the whole table is in the picture on PC, on phones it takes two swipes. From day 10 the stations can be moved: oven left or right, favourite ingredients near the hand. The bin stands on the floor, away from the finished dishes, and asks before it takes a baked one.
+- **The kitchen door is always open.** You may prepare dough or a tray for the driver before the first guest comes. In GPGP the kitchen stays shut until somebody has ordered (N722, N731).
 - **The order hangs in view all the time**, in the guest's own words, at the edge of the picture. In GPGP you must open the slip, cannot work meanwhile, and lose mood (N128).
 - **Undo** with one key or by dragging the piece back into its bowl; nothing is lost as long as the dish is not baked.
 - **Learned from:** PlateUp!, where the layout is half the game (10-4).
@@ -235,12 +262,18 @@ All values are targets; the sums work out if nothing is wasted and leave a littl
 - **Do it properly:** ask people who live like this, pay them, and give them the last word.
 
 ### 23. Free cooking from the first day
-- **Answers** 09-7; keeps 08-1. Players ask for a sandbox in about 23 reviews.
+- **Answers** 09-7, 09-16; keeps 08-1. Few ask for it in so many words (N25, P171; P883 for a child), but those who name the Zen Mode of GPGP are mostly glad of it (P618, P619, P720, P943).
 - **What:** "Oven only": all ingredients you have met, no guests, no clock, a photo at the end that looks good enough to send to a friend. It opens after the first pizza, not after 22 days.
 
 ### 24. Runs on the old laptop too
 - **Answers** 09-8.
 - **What (target):** ready to play 10 seconds after the start, 60 pictures a second on a ten-year-old laptop without its own graphics card, below 1 GB. Pause at any moment and go on at the same second (GPGP has no pause button: one goes through the menu, and in 2024 Esc stopped the clock but not the guest's mood, file 07). New versions run for two weeks with volunteers before everybody gets them.
+
+### 25. A studio that says what it knows
+- **Answers** 09-20, 09-8; keeps 08-18.
+- **What:** one public page with three short lists: known, in work, mended. Each update names the wishes of players it fulfils. A fault stays on the page until the person who reported it, or a second player, says that it is gone.
+- **Why:** in GPGP the crash in the garden was called mended in July 2023 and is reported again up to October 2026 (N343, N760, N771, N792); 27 negative reviews complain of the studio itself, most of them that it does not mend or not answer, while 27 positive ones praise it, among them one whose fault was mended in two days (P980). Silence costs more than the fault.
+- **Test:** a mail gets an answer from a person within two working days (target).
 
 ## On phones
 - **Upright and one-handed.** GPGP is played with the phone held sideways (pictures 038, 039). Upright, the guest is above, the table below, everything within reach of the thumb. Tablets may turn it.
@@ -255,7 +288,7 @@ All values are targets; the sums work out if nothing is wasted and leave a littl
 - **Mouse:** hold and draw; right click picks up a piece; the wheel turns the dish.
 - **Keys:** 1 to 9 for ingredients, space for finishing, Z for undo, all of them changeable and kept through updates (N778 lost his).
 - **Controller and Steam Deck** from the first day: the stick moves a hand that pulls gently towards the dish. The Switch version of GPGP was called "too clumsy" (Gaming Route); so this needs its own month of work.
-- **Proper window, second screen, no mouse trap.** Many play it beside a series or a podcast, so the game must be fine in half a screen.
+- **Proper window, second screen, no mouse trap. Decide this first of all.** The makers of GPGP wrote in January 2025 that a window mode had "proven unfeasible due to the game's core layering structure", more than six years after the first PC version, and players still ask for it (N777). So the first prototype already runs in a window of any size, at 16:9, 21:9 and on the Steam Deck. Many play it beside a series or a podcast, so the game must be fine in half a screen.
 - **Free demo** of the first day. The angriest reviews come from people who played for less than half an hour (09, section Why people stopped playing); a demo would have spared them the purchase.
 
 ## Fresh ideas

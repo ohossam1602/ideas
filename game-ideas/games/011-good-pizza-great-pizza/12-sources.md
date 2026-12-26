@@ -8,7 +8,7 @@ Every page below was read on 2026-12-25 with the shared fetch tool. "Refused" me
 | https://store.steampowered.com/app/770810/ | store text, price and sale, languages, the list of 49 add-on packs and their prices, chapter 6 teaser, 15 pictures |
 | https://store.steampowered.com/news/app/770810/ | 147 announcements and patch notes: dates, events, rule changes, achievements, saving |
 | https://steamcommunity.com/achievements/770810 | names, tasks and shares of owners of the achievements |
-| https://api.steampowered.com/IUserReviewsService/GetAppReviews/v1/ | review totals (6,149 positive, 857 negative) and a sample of 1,912 reviews from ten periods; 1,833 had usable text and were all read |
+| https://api.steampowered.com/IUserReviewsService/GetAppReviews/v1/ | review totals (6,149 positive, 857 negative) and 1,912 collected reviews: all 857 negative ones and a sample of 1,055 positive ones from ten periods; all read in full |
 | review history graph of the store page | positive and negative reviews per month (adds up to 7,155, more than the 7,006 of the review interface; the reason for the difference is not stated) |
 
 ## 2. The studio and the stores
@@ -30,8 +30,8 @@ Every page below was read on 2026-12-25 with the shared fetch tool. "Refused" me
 | https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/GoodPizzaGreatPizza | story details, rules that surprise, hidden content, removed decorations |
 | https://tvtropes.org/pmwiki/pmwiki.php/Characters/GoodPizzaGreatPizza | characters, their lines and roles |
 | https://www.gamedeveloper.com/design/good-pizza-great-pizza-would-not-exist-if-not-for-costco | interview with four of the makers (2024): origin, art, order system, events, decoration |
-| https://www.applovin.com/blog/indie-mobile-games-tapblaze/ and, because the text is gone there, the archived copy https://web.archive.org/web/20240527000434/https://www.applovin.com/blog/indie-mobile-games-tapblaze/ | interview with the founder (2019): early failure, relaunch, daily players, advert design |
-| https://blog.google/products/admob/how-tapblaze-designed-for-user-retention/ | early retention problem, team size 2016, intro skip button |
+| https://www.applovin.com/blog/indie-mobile-games-tapblaze/ and, because the text is gone there, the archived copy https://web.archive.org/web/20240527000434/https://www.applovin.com/blog/indie-mobile-games-tapblaze/ | interview with the founder (2019): My Pizza Shop 1 and 2, early failure, relaunch, daily players, advert design |
+| https://blog.google/products/admob/how-tapblaze-designed-for-user-retention/ | the founder in March 2016: early apps that people soon left, team size, and the skip button in the introduction of his puzzle game Gummy Gush |
 | https://uppercutcrit.com/good-pizza-great-pizza-understands-the-best-ingredient-is-kindness/ | essay on giving free pizza (Switch) |
 | https://apps.apple.com/ca/story/id1446242882 | App Store story with the head of the studio: origin of the shop, the homeless guest, detail work |
 | https://hardcoregamer.com/news/good-pizza-great-pizza-gets-cooking-in-steam-early-access/301281/ | early access date and price |
@@ -46,7 +46,7 @@ Every page below was read on 2026-12-25 with the shared fetch tool. "Refused" me
 | https://steamcommunity.com/sharedfiles/filedetails/?id=2407105992 | a player's collection of order lines with the right pizza (main story, to chapter 5) |
 | https://steamcommunity.com/sharedfiles/filedetails/?id=3126312129 | a player's achievement guide (40 of 40, updated 8 Feb 2025): names and tasks, among them the 14 the Steam page does not show |
 | https://steamcommunity.com/app/770810/discussions/0/4309452818504147547/ | thread "Bug: Happy meter doesn't pause?" (2024): how pausing behaves |
-| https://steamcommunity.com/app/770810/discussions/search/?q=pause (also `?q=settings+button` and `?q=eggplant`) | the studio's answer on pausing (Bug Report Thread, 6 Nov 2019), what the settings screen holds, the eggplant helper (June 2023) |
+| https://steamcommunity.com/app/770810/discussions/search/?q=pause (also `?q=settings+button` and `?q=eggplant`) | the studio's answer on pausing (Bug Report Thread, 6 Nov 2019), what the settings screen holds, the eggplant helper (June 2023); the stopped autumn event (staff, 19 Nov 2026), the tablet crash and "HQ" (staff, 28 Oct 2026), how achievements are sent to Steam (staff, 2025 and 2026) |
 | https://www.talkandroid.com/15864-good-pizza-great-pizza-basic-gameplay-guide/ | order words, helpers, early advice, 10 pictures (phone) |
 | https://omg.rocks/good-pizza-great-pizza-trips-tricks-resources | patience, daily quests, delivery, 3 pictures |
 | https://www.touchtapplay.com/how-to-play-good-pizza-great-pizza-tips-tricks/ | handling, ticket, cutting |
@@ -152,6 +152,10 @@ Steam's "more like this" page gave no links. The App Store and steamcommunity.co
 | Sending a guest away | announcements: a reject feature (2022), Reject Tickets (2023) | players: one cannot refuse (N91, 2022; N300, 2024) |
 | Chapter 1 toppings on sale | from night 1 (Switch picture 090) | after days 3, 5, 8 and 11 (Showgamer, 2025) |
 | What decoration does | nothing (P689, P874) | better tips (NationHive, 2023) |
+| PC against phone | PC slower, dearer, poorer: 87 reviews, 2018 to 2026 (list in `_work/counts.md`) | PC faster or richer: 18 reviews, 2018 to 2026; the studio in 2021: "Easier to earn profit" |
+| How long plants grow | 12 hours (N91, P390, N113, N119, 2021 to 2023) | an hour and a half (N177, July 2023); 2 to 3 hours (P963, July 2026) |
+| Sharing an account between phone and PC | not possible since January 2023 (Steam news, store page; N811, N813, December 2026) | possible (P996, October 2026) |
+| First piece of the stone tablet | from Pepertiti (Showgamer) | from Flash (grindnstrat) |
 
 ## 10. Not found
 - Composer, sound designer and voice actors (store pages, press kit, Wikipedia, interviews and a web search on 2026-12-25).
@@ -167,4 +171,6 @@ Steam's "more like this" page gave no links. The App Store and steamcommunity.co
 ## 11. Limits of this manual
 - The game itself was not played and no video was watched; movement and sound are taken from texts.
 - The shared web search budget was used up early in the research (about 01:17 on 2026-12-25). Later pages were reached by their addresses only; the limit was not worked around. (The later repair used four searches.)
-- The review sample was read and counted by the first researcher of this manual; the counts are by hand or by keyword and are rough (about 15%).
+- All 1,912 collected reviews were read in full a second time on 26 December 2026 and given codes; the counts in files 08 and 09 come from these codes by script (`_work/counts.md`, codes in `_work/tmp/r2/`). They replace the keyword counts and estimates of the first research. The sums are exact, the judgement is one reader's.
+- The negative reviews are all there were on 25 December 2026; the positive ones are a sample of 1,055 of 6,149, the most helpful of ten equal periods.
+- The repair of 26 December 2026 used only pages saved on 25 December; what could not be checked online is listed in `checks/011-2.md`.

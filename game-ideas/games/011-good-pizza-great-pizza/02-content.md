@@ -59,6 +59,8 @@ The visits come in changing order. The reward for each is an achievement and one
 Any order; mood must stay above 50%: supreme; vegetable pizza baked twice (onion, basil, corn); supreme plus one with ham on a half; three pepperoni in a hurry; margherita; Hawaiian; seafood; Flammkuchen; half pepperoni without cheese with half chicken without sauce; two pepperoni-mushroom baked twice; three pizzas (meat, vegetable, seafood); pepperoni; pissaladière.
 
 ### Price rises of chapter 4 and the best advert (Showgamer)
+The rises also hit ZaZoom orders, on which adverts have no effect. One way round all five: make a House Special from toppings that did not get dearer and choose the advert "Here Only!" (Showgamer; Steam guide 2407105992).
+
 | Rise | Dear goods | Advert that helps |
 |---|---|---|
 | 1 | classic meats | "Go Veggie" |
@@ -68,7 +70,9 @@ Any order; mood must stay above 50%: supreme; vegetable pizza baked twice (onion
 | 5 | everything you buy | "Fresh Produce" (own garden) |
 
 ### Path of chapter 5 (grindnstrat, Showgamer)
-1. Race: first to sell 75 pizzas with fig. 2. The ancient dough is stolen. 3. A camera photo; question Alicante, Keh, Cicero, Octavia. 4. Lockpick on the hall floor leads to the thief Flash. 5. Alicante asks for **300 figs** and his favourite pizza before his stall may be searched. 6. It gives zucchini seeds; Cicero asks for **300 zucchini**. 7. Her restaurant gives artichoke seeds; Keh asks for **300 artichokes**. 8. Keh's kitchen. 9. Diary code from counted plants in the hall: 5 zucchini, 6 figs, 4 artichokes = 5-6-4 (figs and artichokes can be counted in picture 024). 10. Seven pieces of a stone tablet, two of them by chance while digging in the garden. 11. Freezer and three days of special pizzas. The last step treats a spirit in the dough: **not for ours**; clean version: rescue an old sourdough culture that is about to die by keeping temperature and feeding times.
+1. Race: first to sell 75 pizzas with fig. 2. The ancient dough is stolen. 3. A camera photo; question Alicante, Keh, Cicero, Octavia. 4. Lockpick on the hall floor leads to the thief Flash. 5. Alicante asks for **300 figs** and his favourite pizza before his stall may be searched. 6. It gives zucchini seeds; Cicero asks for **300 zucchini**. 7. Her restaurant gives artichoke seeds; Keh asks for **300 artichokes**. 8. Keh's kitchen. 9. Diary code from counted plants in the hall: 5 zucchini, 6 figs, 4 artichokes = 5-6-4 (figs and artichokes can be counted in picture 024). 10. Seven pieces of a stone tablet: the first from Pepertiti (Showgamer; from Flash, says grindnstrat), one from Alicante (show him the first piece), two in the artifact room of the ZArena (behind a crack in the wall, beside the helmet), two by chance while digging in the garden, one from Cicero. Show the whole tablet to **Keh, not to Octavia**: with her the day is lost (grindnstrat). 11. Keh lends his freezer if you make it stronger. Flash sends you to a helper; the next day Homeless Buddy comes and the **chain of bears** in the app BakedIn begins, one new friend a day: the panda in pink (hat and scarf), then the brown bear with the garden hat, then the polar bear with the green scarf. The polar bear wants cheese, anchovy and corn on wholemeal and gives the ice crystal for the freezer. 12. **Three days of one pizza,** one step a day; a mistake starts that day again (Showgamer). Day 1: tomato sauce on one half, cheese on the other (no pesto), freeze once. Day 2: fig, zucchini, artichoke, freeze once. Day 3: nothing new, freeze three times, cut in eight. Put each into the box.
+
+The last step treats a spirit in the dough: **not for ours**; clean version: rescue an old sourdough culture that is about to die by keeping temperature and feeding times. A chain through a friends app in the middle of a cooking game is just such a step as sends players to a guide (file 09, point 12).
 
 ## 3. Doughs, sauces, toppings
 | Good | Chapter | Price | Group in orders | Note |
@@ -96,6 +100,8 @@ Any order; mood must stay above 50%: supreme; vegetable pizza baked twice (onion
 | Chicken | 3 | not found | meat | |
 | Garlic, tomato, jalapeño | 4 | seeds | garlic vegetable, others fruit | bought or grown |
 | Fig, zucchini, artichoke | 5 | licence and seeds | | only grown |
+
+**What can be grown:** eggplant from day 4 on the counter; garlic, tomato, jalapeño and basil in the garden of chapter 4; since July 2023 also onion, bell pepper and olive (Steam news, 30 June 2023); fig, zucchini and artichoke in chapter 5. So 11 of the 14 plant toppings of the table can be grown; for pineapple, corn and mushroom no seeds were found named. After chapter 4 its new plants can also be bought as lasting toppings, for gems (P390, September 2021).
 
 That is 21 fixed toppings (P1008, December 2026). **Event and pass toppings:** egg (2018), avocado (2021, 2023), truffle (Pass 1, 2023), duck (Pass 2, 2024), peach (Pass 3, 2025), apple (Pass 4, 2025), scallop (Pass 5, 2026), pumpkin (since 2023; for good since November 2026), pork belly (**not for ours**; clean: roast chicken) and potato (NationHive). They can be kept with a licence, seeds and a helper.
 
@@ -170,9 +176,9 @@ About 60 of thousands of order texts stand in this file. **Missing:** the full l
 | Large Counter | free, day 23 | free | more room for toppings |
 | Stretchy counter | not found | | less moving sideways (P847) |
 | Pizza Warmer | free, chapter 3 | free | five pizzas stay warm |
-| Refined seeds, per plant | 500 | not found | 60 instead of 50 units, growing time -10%; on sale in chapter 4 after 300 plants harvested and 300 pizzas with garden goods (Gamer Journalist) |
+| Refined seeds, per plant | 500 | not found | 60 instead of 50 units, growing time -10%; for eggplant, tomato, jalapeño, basil, onion, garlic, bell pepper and olive; on sale in chapter 4 after 300 plants harvested and 300 pizzas with garden goods (Gamer Journalist) |
 | Green Thumb | event 2023 | | free fertiliser from harvests |
-| Garden beds 2 to 4 | not found | | six more places each |
+| Garden beds 2 to 4 | not found | | six more places each; the third since August 2022, after chapter 4; the fourth since July 2023 (Steam news) |
 | Tables, chairs, tip jar | from the decor shop | | looks; tables are the condition for some guests |
 | Megabyte | after chapter 4 | | finishes a pizza by himself for gems |
 
@@ -186,7 +192,7 @@ Quest, Achievement, Pie Chart (reviews, rent, shop name), ZaZoom (deliveries), O
 |---|---|
 | Rivals | Alicante; Dr. Michael Keh; Angelica Béchamel; Megabyte; Cicero Burrata; Julius Cheeser (statue) |
 | Helpers | Homeless Buddy and his bears; Rufus Goldworthy; Eleanor the Plant Lady; Nasir Amin; Octavia Bell; Farmer; Dr. Price; Elliot St. Claire; Sasha; Owen the oven man; Miles the delivery man; ZaZoom driver; landlady; mailman |
-| Special guests | Veggie Man; Food Critic; Kimmy Slice (16 slices); Math Student (sums); Invisible Man (5 visits); Fireman; Poet Girl (4 poems); Travel Lady (dishes of the world); girl with camera (wants a picture); baseball team (5 pizzas for later); Iris, who speaks sign language; a blind guest with an ordering way of his or her own (P888, 2025; details not found); Kevin and Flora (a couple; *romance, not for ours; clean version: two old friends or sisters*); Dracula, 8 to 9 pm (*vampire, not for ours; clean version: night-shift baker who only wants red things*); Flash; Nikki and Lulu; the sauce twins; Parker the mascot; Claire Cadenza |
+| Special guests | Veggie Man; Food Critic; Kimmy Slice (16 slices); Math Student (sums); Invisible Man (5 visits); Fireman; Poet Girl (4 poems; leaves if you press "What?" and tries again days later, Steam guide 3126312129); Travel Lady (dishes of the world); girl with camera (wants a picture); baseball team (5 pizzas for later); Iris, who speaks sign language; a blind guest with an ordering way of his or her own (P888, 2025; details not found); Kevin and Flora (a couple; *romance, not for ours; clean version: two old friends or sisters*); Dracula, 8 to 9 pm (*vampire, not for ours; clean version: night-shift baker who only wants red things*); Flash; Nikki and Lulu; the sauce twins; Parker the mascot; Claire Cadenza |
 | Event people | Jingles the cat; Jack O'Lanter; Steve the surfer; Mayor Che; Allie Alicante; Valentina Alicante; Simone; Jamison; Oats the rabbit; Pebble the otter; Charlotte; Alpine the ermine; winter animals (picture 074) |
 
 **Hidden famous guests, guides of 2023** (Gamer Journalist, NationHive): Einstein (after the Math Student), Captain Sparrow (after olives; a Steam guide calls the salami guest Christopher Columbus), Edgar Allan Poe (tables and rain), Elvis (jukebox and bacon), Marilyn Monroe (television), Mozart (all sound off, no jukebox), Elon Musk (oven upgrades; removed later according to TV Tropes). A player with 650 hours misses them and names Poe (P888, Nov 2025), so they seem to be gone from the present version. About 60 named people and animals are listed here; the other 440 of the promised 500 have no public list.
@@ -217,7 +223,7 @@ Quest, Achievement, Pie Chart (reviews, rent, shop name), ZaZoom (deliveries), O
 |---|---|---|
 | Counter room | one view into a room with a window wall: tables, counter with register and tip jar, the street and the rival's building behind (004 to 011; file 04, section 7) | takes orders, hands over, is paid |
 | Kitchen | one long strip seen from above (016) | makes the pizza (file 01, section 2) |
-| Garden, from chapter 4 | behind the shop: up to four beds of six squares, fence and street behind (028, 029, 082) | buys seeds, plants, waters, fertilises, harvests after about 12 hours; in chapter 5 two pieces of the stone tablet turn up by chance in the soil |
+| Garden, from chapter 4 | behind the shop: up to four beds of six squares, fence and street behind (028, 029, 082) | buys seeds, plants, waters, fertilises, harvests after some hours of real time (file 03, section 7); in chapter 5 two pieces of the stone tablet turn up by chance in the soil |
 | Street front | roof, sign, awning, lamps, trees, pavement (079) | decoration only |
 | ZArena main hall (chapter 5) | giant statue of Julius Cheeser, red carpet, Octavia's desk (024) | talks to Octavia; opens the diary on her desk with the code 5-6-4, counted from the plants |
 | ZArena artifact room | exhibits, a broken display case, a cracked wall over the art, a helmet on a pedestal in the middle (as the guides tell it) | picks up a pizza cutter and two tablet pieces |
@@ -243,20 +249,21 @@ Layouts of the event places beyond this: not found. Opposite the window stand in
 | St. Patrick, Carnival, Gold, Marble, Crystal, Wooden sets | all year | decoration sales |
 | Bunny Baskets | Easter, 2023 | egg hunt with Oats |
 | Pizza Pass 1 to 5 | March 2023, May 2024, April 2025, Aug 2025, April 2026 | truffle, duck, peach, apple, scallop |
-| Earth Day, Mother's Day | April, May, 2020 | Alicante's mother and daughter, bouquets |
+| Earth Day, Mother's Day | April (since 2021), May (since 2020) | Alicante's mother and daughter, bouquets |
 | Children's Day / Little Ovenists | June, 2023 | space theme, candy hunt |
 | Seeds and Sauces | August 2020 | first garden, pesto |
-| Bonfyre Fest | July, 2022 | food truck on the beach, 14 days, avocado |
+| Summer event with the gnome | 25 June to 8 July 2021 | the garden back for two weeks, before chapter 4 made it lasting (Steam news, 17 June 2021) *(a gnome with a spell: not for ours; clean: a guest who judges by smell alone)* |
+| Bonfyre Fest | June or July, since 2022 | food truck on the beach, 14 days, avocado (known from 2023) |
 | Grand Pi | August 2022 | tournament with ranking |
 | Pet Spectacular | August, 2024 | pets |
 | Oven and Orcs | August 2026 | guild, 9+ characters; dice *(not for ours; clean: the result follows from how the player prepared)* |
 | Multiplayer | September 2026 | find the impostor |
-| Monster Mash | October, 2020 | castle, potions, 14 levels with Hype Meter *(witch and vampire motifs: not for ours; clean: a costume party with a haunted-house theme without magic)* |
+| Monster Mash | October, since 2019 | castle, potions, 14 levels with Hype Meter *(witch and vampire motifs: not for ours; clean: a costume party with a haunted-house theme without magic)* |
 | Thankful Hearts / Pumpkin / Feast of Friendship | November, 2021 | pumpkin thief, trade with players |
 | Anniversary | November 2024 | four-part story, outside decoration |
 | Winter Festival | December, 2018 | animals, Jingles; 2026 vote for Alpine and friends |
 
-**How full the year is (2026, own count from the announcements):** 13 events with goals of their own, 6 decoration sales (the last Carnival rerun is announced inside the Women's Day post) and 3 early sales of kitchen sets (Halloween, autumn, winter). Something with an end date ran on at least 269 of the 365 days, an event with goals on 204 (counted to the announced end of the winter event, 30 December).
+**How full the year is (2026, own count from the announcements):** 13 events with goals of their own, 6 decoration sales (the last Carnival rerun is announced inside the Women's Day post) and 4 early sales of kitchen sets (Children's Day, Halloween, autumn, winter). Something with an end date ran on 275 of the 365 days, an event with goals on 204 (counted to the announced end of the winter event, 30 December). These are announced days: the autumn event (14 of them) was stopped by a fault after less than a day and came back later (file 01, section 8). Without it 190 days with a goal remain.
 
 **What a big event of 2026 brings** (announcements of Halloween, autumn and winter): a new story (autumn: 14 parts; Halloween: a story and 14 levels with a "Hype Meter"), new limited characters and news items, 100 or more decorations, limited skins for toppings, a kitchen set sold about a week before the start, sometimes a helper in the shop. The autumn event added collecting six kinds of pumpkin and trading them one for one with the town, friends and players worldwide; who finished the story kept pumpkin as a topping. Old sets are retired with notice ("Final Appearance"), and a Steam sale runs beside the winter event.
 

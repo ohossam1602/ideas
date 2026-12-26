@@ -52,7 +52,9 @@ The two download figures (250 and 300 million) come from the studio itself and d
 
 The years add up to 7,155 reviews (Steam's monthly review graph), a little more than the 7,006 that Steam's review interface counts; Steam does not say why the two differ.
 
-The mood falls after 1.0, when paid passes and decoration sales came into the bought game. The weakest larger months are January to April 2025 (78 to 82%, two hundred new achievements added and taken away again) and August 2026 (76%).
+The mood falls after 1.0. The likeliest reason is the selling inside the paid game: 3 of the 43 negative reviews of 2022 complain of it, 20 of 180 in 2023, 73 of 221 in 2024, 72 of 208 in 2025 and 48 of 146 in 2026 (own reading of all negative reviews, `_work/counts.md`). The paid Pizza Pass came to Steam in March 2023, but paid packs and their critics are older (N36, March 2021), so that one caused the other stays a guess.
+
+The weakest months with more than 50 reviews: August 2026 (76.5% of only 51), October 2026 (76.8% of 82), April 2026 (77.4% of 84), January to April 2025 (78 to 82%; two hundred new achievements added and taken away again), March 2023 (79% of 81; first paid pass) and July and August 2025 (79% each; no single cause seen). What the bad reviews of these months name stands in file 09, section Updates that made it worse.
 
 ## Scores
 
@@ -77,9 +79,9 @@ The mood falls after 1.0, when paid passes and decoration sales came into the bo
 5. Around this daily work runs a warm, silly story in five chapters with a pizza news programme, homeless friends, a pizza order with secret tests, a robot chain and a stolen lump of ancient dough.
 
 ## What makes it special
-- **The order is the puzzle.** "My brother hates pepperoni. I'll take a pepperoni." (picture 045). The best moments come from understanding a person, not from fast hands. It is also the biggest source of anger when the pun does not work in the player's language.
+- **The order is the puzzle.** "My brother hates pepperoni. I'll take a pepperoni." (picture 045). The best moments come from understanding a person, not from fast hands. It is also a large source of anger (138 of the 857 negative reviews), most of all when the pun does not work in the player's language.
 - **You make the pizza with your hands.** Sauce and cheese are painted on like with a brush, every slice of pepperoni is laid down with a slap. Players call the sound relaxing and say the game makes them hungry.
-- **People, not customers.** Dozens of guests come back with their own stories. Feeding the homeless man for nothing is one of the most quoted moments: "im so poor in the game because i refuse to let anyone starve :(" (P623, 89 people found it helpful).
+- **People, not customers.** Dozens of guests come back with their own stories. Feeding the homeless man for nothing is the moment the best-liked reviews tell of (six of the thirty most helpful positive ones): "im so poor in the game because i refuse to let anyone starve :(" (P623, 89 people found it helpful).
 - **A hand-drawn look with one clear idea.** Dusty pink street, thick wine-red outline, big-nosed faces with dot eyes.
 - **It never ends.** Seasonal events every few weeks since 2020 and hundreds of decorations keep people for hundreds of days (pictures 010 and 080 show days 925 and 497).
 
@@ -100,10 +102,13 @@ The mood falls after 1.0, when paid passes and decoration sales came into the bo
 | Seasonal events | yes | yes | no |
 | Zen Mode (endless, no timer) | yes, since 24 Feb 2023 | no | no |
 | Helpers that lay toppings | 500 game dollars each | 25 to 40 gems each | 500 game dollars each |
+| Pace | harder up to the first helpers; later as fast as the phone or faster, say some, slower, say others (file 09, point 2) | first helpers within days | not compared in the texts found |
 | Gems | about 10 a day from quests | 20 to 35 a day with adverts | "pizza coins" from achievements and quests instead of gems |
 | Oven boost | 7 game dollars | 7 game dollars or an advert | not found |
 | Controls | mouse, number keys (since Sept 2018), free choice of keys (since Nov 2024), gamepad | finger | Joy-Cons; touch hardly or not usable (sources differ, see file 07) |
 | Saving | one save, on the studio's own server | account needed to change device | several slots (Everything Action, 2020) |
+
+**The way to the game.** The studio made *My Pizza Shop* and *My Pizza Shop 2* first (AppLovin interview, 2019), so this is its third pizza shop. In 2016 the founder still named it among his early apps that people tried and left, because after the first charm there was little reason to come back (AdMob, March 2016); chapters, returning people and events came after that. From his puzzle game *Gummy Gush* he tells a second lesson: a professional writer had made an introduction story, a skip button was added, and nearly 60% pressed it (same text). A short beginning at the counter serves better.
 
 A sister game, *Good Coffee, Great Coffee*, came to phones on 27 Feb 2025 and is announced for Steam (number 4946350); see file 10.
 

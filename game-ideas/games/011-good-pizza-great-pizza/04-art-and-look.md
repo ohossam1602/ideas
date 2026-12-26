@@ -3,7 +3,7 @@
 Three-digit numbers are pictures in `images/`. Colour values are **estimated by eye from the pictures, not measured**. For study only: we learn from the method, we do not copy the drawings.
 
 ## 1. The style in one paragraph
-A hand-drawn 2D picture book. Thick, slightly rough outlines in dark wine-plum, never black. Flat colours with a light sprinkle of grain, as if printed on rough paper. Dusty pink, brick red, cream and mauve-grey everywhere, so that the food, the plants and the people glow. Big simple heads with dot eyes and large noses. Nothing is realistic, nothing is shiny, everything is a little crooked and friendly. The studio won gold for "Best Visual Art" and "Best Character Design" at the NYX Game Awards 2024; players name the look in 235 of 1,055 positive reviews (keyword count, about ±15%).
+A hand-drawn 2D picture book. Thick, slightly rough outlines in dark wine-plum, never black. Flat colours with a light sprinkle of grain, as if printed on rough paper. Dusty pink, brick red, cream and mauve-grey everywhere, so that the food, the plants and the people glow. Big simple heads with dot eyes and large noses. Nothing is realistic, nothing is shiny, everything is a little crooked and friendly. The studio won gold for "Best Visual Art" and "Best Character Design" at the NYX Game Awards 2024; 209 of the 1,055 positive reviews of the sample praise the look, and even 58 of the 857 negative ones (`_work/counts.md`).
 
 ## 2. Line
 *Best pictures: `005-shop-day-21-with-first-decor.jpg`, `013-two-pizzas-and-ingredient-boxes.jpg`, `067-megabyte-analyses-the-recipe.jpg`.*
@@ -90,15 +90,15 @@ Brick-red plaques hang from the top edge like wooden signs; cream speech bubbles
 ## 11. How the look carries the mood
 - **Warm and poor at first.** Bare walls, one coin in the jar, dark street (004). Every chair feels earned.
 - **Comedy without cruelty.** Nobody is ugly in a mean way; big noses are for everyone.
-- **Hunger.** Butter-yellow cheese on cream dough next to grey metal; players write that the game makes them hungry (30 reviews in the keyword count speak of hunger).
+- **Hunger.** Butter-yellow cheese on cream dough next to grey metal; 50 reviews say that the game makes them hungry (47 positive, 3 negative).
 - **Calm.** Few colours, slow movement, no flashing. Together with the sounds, players speak of "ASMR".
 
 ## 12. Technical quality
 | Point | What players say |
 |---|---|
 | Needs | Windows 7 or macOS 10.7, 1.4 GHz, 2 GB memory (4 GB advised), Intel HD graphics, 300 MB space: runs on almost everything (Steam, PCGamingWiki) |
-| Crashes, freezing | about 70 of 815 negative reviews; at launch, in the garden (N760, N771, N792), after updates |
-| Window | the window mode does not work properly and the size cannot be changed; on ultra-wide screens the picture is stretched and the top and bottom edges are cut off; on Macs with Apple chip and Retina screen a black bar at the top and an oversized cursor: about 26 reviews |
+| Crashes, freezing | 42 of the 857 negative reviews name a crash, a freeze or a game that does not start, 45 other faults (82 together, some name both). Several mendings were announced; the crash at the start and the one in the garden (N760, N771, N792) are reported again after them. The picture quality "HQ" made the tablet crash in October 2026; until it is mended the studio advises to switch HQ off (table in file 09, point 8) |
+| Window | the window mode does not work properly and the size cannot be changed; on ultra-wide screens the picture is stretched and the top and bottom edges are cut off; on Macs with Apple chip and Retina screen a black bar at the top and an oversized cursor: 24 negative and 4 positive reviews, February 2022 to December 2026. The studio on 3 January 2025: a window mode has "proven unfeasible due to the game's core layering structure"; it hoped for new ways in 2025. In October 2026 it is still missed (N777). **Lesson for an artist:** settle how the layers scale and where the picture may be cut before drawing the first room |
 | Sharpness | clean drawings at 1920 x 1080 in all official pictures; one critic of the PC version still grants that it plays "in high quality on pc" |
 | Phone look on PC | big icons, no scroll wheel in lists, finger-size buttons (N128, N181) |
 

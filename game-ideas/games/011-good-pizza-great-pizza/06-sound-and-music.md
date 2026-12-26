@@ -5,8 +5,8 @@
 ## 1. In short
 - **Sound carries the game more than music does.** The slap of the toppings, the drizzle of the sauce and the soft ding of the oven are named by the makers as a main selling point ("a little pizza-making ASMR in every order", Steam, 2026).
 - **No spoken words.** Guests mumble in made-up voices; the text stands in the bubble.
-- **Music is gentle, jazzy, slightly Italian, and there is too little of it.** Most players like it for some hours and then switch it off.
-- In the keyword count, 73 of 1,055 positive and 55 of 857 negative reviews mention sound or music (about ±15%).
+- **Music is gentle, jazzy, slightly Italian, and there is too little of it** (N110, N520, P847). Some play muted or with a video beside it (P649, P842).
+- 33 of the 1,055 positive and 11 of the 857 negative reviews praise sounds or music; 8 in all find them poor or tiring (`_work/counts.md`). Sound is loved by those who notice it, but few write about it.
 
 ## 2. Voices
 | Who | How |
@@ -53,7 +53,7 @@ The slap is the sound that players remember. One bought the game only for it (P1
 |---|---|
 | "The music and the characters are super cute too!" (P813) | "The music is absolutely repetitive, and the entire game has only few soundtracks" (N520, 33 hours) |
 | "I love the art style and sounds in the game alot." (P965) | "The sound doesn't turn down so it blasts out your eardrums" (N199) |
-| "gentle, satisfying pizza-making ASMR sound effects" (P999) | no volume control for music and effects apart (N110, P235; PCGamingWiki lists one, so it seems to have come later); settings forgotten at the next start (N620, N702) |
+| "gentle, satisfying pizza-making ASMR sound effects" (P999) | no volume control for music and effects apart (N110, P235; whether it exists today was not found); settings forgotten at the next start (N620, N702) |
 | "way the customers speak reminds of the way the characters in Hello Kitty: Big City Dreams sounded. Super nostalgic for me" (P581) | many play it muted beside a video: "I can turn on music or a video, chill and be mindless" (P649); "I play muted" (P842) |
 
 Press: "pretty standard, but cute" (Gaming Cypher, Switch, 9 of 10); "fairly basic and repetitive" (Gaming Route, Switch, 6 of 10).
