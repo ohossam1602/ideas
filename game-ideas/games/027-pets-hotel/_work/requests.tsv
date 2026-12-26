@@ -184,3 +184,5 @@
 2026-12-25 11:13	OK	https://store.steampowered.com/api/appdetails?appids=1239320&cc=us&filters=price_overview	store-steampowered-com-api-appdetails-appids-1239320-cc-us-filters-price-overview-7a0f3.txt
 2026-12-25 11:13	OK	https://store.steampowered.com/api/appdetails?appids=1569190&cc=us&filters=price_overview	store-steampowered-com-api-appdetails-appids-1569190-cc-us-filters-price-overview-0d484.txt
 2026-12-25 11:13	OK	https://store.steampowered.com/api/appdetails?appids=2658510&cc=us&filters=price_overview	store-steampowered-com-api-appdetails-appids-2658510-cc-us-filters-price-overview-20aca.txt
+2026-12-26 13:36	FAILED	https://store.steampowered.com/app/1714250/?cc=us&l=english	
+2026-12-26 13:36	FAILED	https://en.wikipedia.org/wiki/Pet	

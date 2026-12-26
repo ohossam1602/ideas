@@ -25,11 +25,11 @@
 ## Drop
 | What | Instead | Point |
 |---|---|---|
-| Typing names from memory | a slip that writes itself | 09-6 |
+| Typing names by hand | a slip that writes itself | 09-6 |
 | Day end in the middle of a task | an evening round | 09-17 |
 | Long animations without a way out | long once, short later | 09-4 |
 | Specialists that must be phoned each time and lock the pet | a visiting day, and the player assists | 09-9 |
-| Staff levels without effect | each lesson adds a visible skill | 09-3 |
+| Staff levels that change almost nothing | each lesson adds a visible skill | 09-3 |
 | Three computers with different menus | one book of the house | 09-11 |
 | Building while the clock runs | building time is free | 09-8 |
 | Only the last hour counts for the opinion | the diary counts | 09-14 |
@@ -44,7 +44,8 @@
 ### 1. The booking slip writes itself
 - **Answers:** 09-6, keeps 08-12.
 - **How:** While the caller speaks, a paper slip fills in: a drawn picture of the animal, days, wishes. The player only decides three things: yes or no, which room, one question (*is she afraid of anything?*). A good question reveals a trait early. Who loves desk work may stamp, sort and hang the key; nobody has to type.
-- **Result:** children, controllers and phones can play; the call becomes a small talk instead of a memory test.
+- **What it rests on:** that the player types by hand is proven on PC and consoles. That the details are told only once is reported from consoles; what the memo of the PC version keeps is not known. If it keeps the call, the gain there is less typing, not less remembering.
+- **Result:** children, controllers and phones can play; the call becomes a small talk instead of a typing test.
 
 ### 2. Helpers who learn and obey
 - **Answers:** 09-3.
@@ -142,7 +143,7 @@
 
 ### 23. Honest price, honest care
 - **Answers:** 09-10, 09-5.
-- **How:** 8 to 10 dollars on PC for a complete game. Ten known bugs on a public list, crossed out one by one. A small free update in months 1, 3, 6 and 12 is part of the plan and of the budget before release. We don't ask for prizes for care that we don't give.
+- **How:** 8 to 10 dollars on PC for a complete game (proposal). That lies above the 5 at which four players would accept Pets Hotel, and below the $14.99 to $24.99 of the three other first-person pet games in `10-similar-games.md`; so it is a friendly price for a smaller first game, not the usual one. If ours holds as much as theirs, about 15 would also be fair (guess). Ten known bugs on a public list, crossed out one by one. A small free update in months 1, 3, 6 and 12 is part of the plan and of the budget before release. We don't ask for prizes for care that we don't give.
 
 ### 24. A child's hotel
 - **Answers:** 08-8, 09-6.

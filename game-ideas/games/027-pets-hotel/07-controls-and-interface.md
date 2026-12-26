@@ -7,7 +7,7 @@ Sources: the key hints that the game itself shows in pictures (file name given),
 ### PC, mouse and keyboard
 | Key | What it does | Where seen |
 |---|---|---|
-| Mouse | look; in stroking it moves the hand | `images/044-stroking-cat-hearts.jpg` |
+| Mouse | look; in stroking it moves the hand | developer's post, 24 February 2023; the hand in `images/044-stroking-cat-hearts.jpg` (no key hint in the picture) |
 | W, A, S, D | walk | A and D move left and right (a Prologue player, see below); W and S are a guess, the usual keys; running exists (a player), no jump |
 | Left button | use, apply, place, throw the ball, stroke; answering the phone needs a click, holding and a choice, and "fails" when you stand too far away (Chinese player) | `images/050-ball-game-bull-terrier.jpg` |
 | Right button | cancel, end the game | all games |
@@ -63,7 +63,7 @@ No controller support, so you need your own key layout (player, 0.7 h). With one
 **Laptop in the manager's office** (`images/061-laptop-rating-opinions.jpg`)
 - Row of icons at the bottom: coins, gear, bar chart (rating and opinions), power button, house with paw, two people, newspaper (adverts for guests and jobs). Players set prices for each kind and size here, switch off calls for single kinds, choose hours of staff. Which icon holds which list is only proven for the chart and the adverts.
 
-There is also a small memo window on PC for the details of a call. It can't be moved freely and can disappear behind another button until the next day (Chinese player). Console reviewers don't mention it.
+There is also a memo on PC. It can't be moved freely and can disappear behind a button until the next day (Chinese player, 11 h, Mar 2024). What it holds is not told: probably the details of a call (guess; a Japanese player types the names while looking at a memo, which may just as well be paper). Whether the game fills it in or the player writes into it: not found (player reviews, Steam news, press, two guides). Console reviewers don't mention it.
 
 ## 4. Menus and settings
 - Main menu: a camera view of a desk with a leather book (`images/002-main-menu-desk-book.jpg`). Tutorial, challenge, free play. The arrows for choosing were so faint that the first patch made them clearer.
@@ -91,10 +91,10 @@ Six chapters from the main menu, about an hour. Black and gold task box, green a
 | Bright light | "too bright for me and hurt my eyes" (player) |
 | Sound | the phone can be muted; talks appear as text |
 | Slow hands | the timing games have no slower variant. "Easy" lets every game fill the bar faster, but the game itself stays the same (guess from the patch text) |
-| Children | typing names and holding details in mind is hard for them (Games Asylum, a mother or father on Steam) |
+| Children | typing names is hard for them (a parent on Steam, 21 h; Games Asylum on Xbox, which adds remembering the details) |
 
 ## 8. What is clumsy, in order of weight
-1. **Details of the call are shown once.** No list, no call back. There is only a small memo window on PC; magazines advise a notepad (GameGrin) or a screenshot (MKAU Gaming).
+1. **Details of the call are shown once on consoles** (GameGrin, Games Asylum, MKAU Gaming). No list, no call back; they advise a notepad (GameGrin) or a screenshot (MKAU Gaming). On PC there is a memo, but what it keeps is not known (section 3).
 2. **You type what the game already knows.** The name letter by letter, then kind, days, room and services by hand.
 3. **Three computers for one job.** Prices on the laptop, bookings at the desk, likes on the tablet, specialists on the phone.
 4. **Looking things up.** The plate at the door shows name, kind and days left, but not likes and allergies. They don't stand over the animal either, so the tablet comes out at every bowl.

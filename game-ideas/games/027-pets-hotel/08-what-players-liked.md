@@ -13,7 +13,7 @@
 | 5 | Time flies, one day follows the other | about 22 |
 | 6 | Running a real little business | about 22 |
 | 7 | You choose how you want to play | about 15 |
-| 8 | Good for children and families | about 11 (20 mention children at all) |
+| 8 | Good for children and families | 8 (15 of all 435 mention children or younger players) |
 | 9 | Each pet has its own likes, allergies and fears | about 7 |
 | 10 | The tutorial explains it well | about 7 |
 | 11 | A pet for people who can't have one | about 6 |
@@ -49,7 +49,7 @@
 ### 4. Five kinds of animals, also the small ones
 - **What exactly:** dogs, cats, rabbits, turtles and tropical fish, each with its own home, food and game. Dog breeds can be told apart at a glance: Labrador, pug, husky, corgi, Jack Russell, bull terrier, Shiba.
 - **How often:** about 25 reviews name the variety, many of them the fish and turtles in particular.
-- **Why it works:** most animal games offer dogs and cats only. A turtle under a heat lamp is a small surprise.
+- **Why it works:** of the thirteen similar games in `10-similar-games.md`, six have only dogs, or only dogs and cats, in the main game. A turtle under a heat lamp is a small surprise (guess).
 - **Quotes:** "U can pet fish" (1.1 h, Apr 2023; with 108 votes the most helpful review of all). "If it says pug its a pug." (3 h, Nov 2023).
 - **For a new game:** one unusual animal is worth more in talk and in videos than five more dog breeds. But the small animals here are thin (feed, clean, one game); give them real behaviour.
 
@@ -75,11 +75,11 @@
 - **For a new game:** let the player set the pressure by deciding how many guests to take. That is a kinder difficulty control than a menu.
 
 ### 8. Good for children and families
-- **What exactly:** no violence, clear tasks, real responsibility. Parents play together with sons and daughters.
-- **How often:** about 11 positive reviews praise it for children; 20 reviews of all kinds mention children.
+- **What exactly:** no violence, clear tasks, real responsibility. One player played it "with my kid", another plays it side by side with a daughter, each alone, and wishes for co-op.
+- **How often:** 8 positive reviews recommend it for children or tell of a child who enjoyed it; 15 reviews of all kinds, 11 good and 4 bad, mention children or younger players (word search in every language of the reviews, each hit read).
 - **Why:** a child gets the petting and the duty of care without the real mess: one player writes that children who want a pet can learn here how to look after one, without hair and cleaning at home.
 - **Quote:** "Most of our time was spent petting the animals" (3 h, Mar 2024).
-- **Limit:** typing names, small icons and a ringing phone overwhelm young children; two negative reviews are exactly about that (09, point 6).
+- **Limit:** one negative review is about a daughter who looks for the keys to type the names while the phone rings (09, point 6). Two more, both Russian, call the game too hard for a child without naming these causes; a German one recommends it only for ages 10 to 14.
 - **For a new game:** a child's mode with big pictures instead of typing would open a second audience.
 
 ### 9. Each pet has its own likes, allergies and fears
@@ -132,11 +132,11 @@ Ten reviews were read in full, two more only as an excerpt. Scores run from 4.5 
 |---|---|---|
 | The animals | GameGrin, Thumb Culture, Movies Games and Tech, Games Asylum | "rather endearing", animations "relatively charming" (GameGrin, 2025); the models are called fantastic for a small game (Thumb Culture, 2025) |
 | The tutorials | GameGrin, Thumb Culture, Comunidad Xbox, PS4Blog | without them you are lost, with them it is easy; on PS5 they broke for PS4Blog |
-| Free customising | Games Asylum, Movies Games and Tech, Gaming.net | "a pleasant surprise" (Games Asylum, 2024); you feel in charge of every part of the business |
+| Free customising | Games Asylum, Movies Games and Tech, Gaming.net, Thumb Culture | "a pleasant surprise" (Games Asylum, 2024); you feel in charge of every part of the business |
 | The dog bath | Games Asylum | the coat changes from wet to clean on screen |
 | Calm music | TheXboxHub, Comunidad Xbox | "a pleasant piano melody" (TheXboxHub, 2024) |
 | Easy to enter | TheXboxHub, Comunidad Xbox, Gaming.net | simple, light, good for beginners |
 | Management on top of care | PS4Blog, Movies Games and Tech | adverts, staff and prices add some depth |
 | Clean overview screens | TheXboxHub | user interface "clean and well-organised"; most other magazines disagree |
 
-**The difference between press and players.** The press played a few hours on a console and judged the look and the depth. Players on PC stayed for weeks and judged the feeling. The two things the press hardly mentions, the freedom to paint everything and the comfort of a small daily routine, are the ones that keep people for 50 hours.
+**The difference between press and players.** Nine of the ten reviews read in full are about a console version; Gaming.net reviewed the PC version. Only one play time was found in them: almost five hours (Games Asylum). The free design does not escape the press: eight of the ten mention decorating or customising (all but PS4Blog and Comunidad Xbox), though GameGrin calls the options "fairly limited". What differs is the time: 75 of the 435 players have reached 50 hours, and after so long the calm routine and one's own house weigh more than an old look (guess).
