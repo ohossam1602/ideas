@@ -1,0 +1,31 @@
+     ?  og:image  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share-fb.jpg
+     ?  Animal Crossing™: New Horizons home page  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/global/logos/logo-acnh-en.png
+     2  Animal Crossing™: New Horizons home page  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/global/logos/logo-acnh-en-2x.png
+     ?  Nintendo Switch 2 Edition  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/home/update-logo.png
+     2  Nintendo Switch 2 Edition  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/home/update-logo-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/buy/hw-nintendo-switch-2.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/buy/hw-nintendo-switch-2-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/nintendo-switch-2-edition/ns2-handheld.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/nintendo-switch-2-edition/ns2-handheld-2x.png
+     ?  Animal Crossing: New Horizons Nintendo Switch 2 edition.  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/nintendo-switch-2-edition/en/acnh-microsite-thumbnail-ns2-intro.jpg
+     ?  How to use mouse controls  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/nintendo-switch-2-edition/en/acnh-microsite-thumbnail-mouse-controls.jpg
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/nintendo-switch-2-edition/joycon-mouse.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/nintendo-switch-2-edition/joycon-mouse-2x.png
+     ?  How to use megaphone  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/nintendo-switch-2-edition/en/acnh-microsite-thumbnail-megaphone.jpg
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/nintendo-switch-2-edition/character-1.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/nintendo-switch-2-edition/character-1-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/nintendo-switch-2-edition/character-2.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/nintendo-switch-2-edition/character-2-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/nintendo-switch-2-edition/camera.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/nintendo-switch-2-edition/camera-2x.png
+     ?  Players' live reaction appear in bubble over the heads of their in-game avatars.  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/nintendo-switch-2-edition/en/ns2-camera.jpg
+     2  Players' live reaction appear in bubble over the heads of their in-game avatars.  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/nintendo-switch-2-edition/en/ns2-camera-2x.jpg
+     ?  12 different players enjoy playing together on the beach in an online session.  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/nintendo-switch-2-edition/en/multiplayer.jpg
+     2  12 different players enjoy playing together on the beach in an online session.  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/nintendo-switch-2-edition/en/multiplayer-2x.jpg
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/en/resort-hotel.jpg
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/en/resort-hotel-2x.jpg
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/global/shell.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/global/shell-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/global/shell-2.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/global/shell-2-2x.png
+[30 pictures; fetch good ones with: gm add NNN https://animalcrossing.nintendo.com/new-horizons/nintendo-switch-2-edition/ ADDRESS ...]

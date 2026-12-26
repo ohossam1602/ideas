@@ -1,0 +1,135 @@
+FILE D:/Omar Games/games/024-slime-rancher/_work/pages\wikiwiki-jp-slimerancher-e3-82-ac-e3-82-b8-e3-82-a7-e3-83-83-e3-83-88-e7-b4-a0-e6-9d-90-e4-4cac7.txt
+35 ['型', '階級', 'ピンク', 'ロック', 'タビー', 'ルミナス', 'ラジ', 'ボム', 'ハニー', 'アクア', 'クリスタル', 'ハンター', 'クァンタム', 'ファイア', 'サイクロン', 'プラント', 'モザイク', 'サーベル', 'ゴールデン', 'ゼリーストーン', 'スライムの化石', 'ストレンジダイヤモンド', 'インディゴニウム', 'シャード', '原始オイル', 'スパイラル蒸気', 'マグマダスト', 'ディープ塩水', 'シルク砂', 'ビズズワックス', 'ヘクサカム', 'ロイヤルゼリー', '天然ハチミツ', 'ピリピリジャム', 'マニホールドキューブ']
+ドリル / LITE : 10 Pink, 6 Rock, 3 Rad
+ポンプ / LITE : 10 Pink, 6 Tabby, 3 Boom
+養蜂マシン / LITE : 10 Pink, 6 Phosphor, 3 Honey
+ドリル / PRO : 20 Pink, 12 Rock, 6 Rad
+ポンプ / PRO : 20 Pink, 12 Tabby, 6 Boom
+養蜂マシン / PRO : 20 Pink, 12 Phosphor, 6 Honey
+ドリル / EX : 20 Pink, 18 Rad, 10 Mosaic
+ポンプ / EX : 20 Pink, 18 Boom, 10 Dervish
+養蜂マシン / EX : 20 Pink, 18 Honey, 10 Tangle
+ドリル / チタン : 25 Pink, 20 Rad, 15 Mosaic
+ポンプ / アビス : 25 Pink, 20 Boom, 15 Dervish
+養蜂マシン / ロイヤル : 25 Pink, 20 Honey, 15 Tangle
+ドローン / -- : 18 Honey, 6 Hunter, 12 Quantum, 6 Jellystone, 2 Hexacomb, 6 Wild Honey
+ドローン / PRO : 18 Honey, 6 Hunter, 12 Quantum, 2 Hexacomb, 1 Royal Jelly, 6 Manifold Cube
+メディカルステーション / -- : 25 Pink, 25 Rad, 6 Jellystone, 4 Wild Honey
+ハイドロタレット / -- : 12 Boom, 6 Puddle, 3 Spiral Steam, 8 Deep Brine
+ハイドロタレット / スーパー : 20 Boom, 12 Puddle, 5 Spiral Steam, 12 Silky Sand
+やすらぎのベル / -- : 20 Pink, 8 Honey, 12 Hunter, 4 Slime Fossil
+スプリングパッド / -- : 12 Tabby, 6 Hunter, 8 Primordy Oil, 8 Wild Honey
+タボテンの鉢植え / -- : 10 Tangle, 4 Hexacomb, 8 Wild Honey, 8 Pepper Jam
+ゴルドトラップ / -- : 5 Hunter, 10 Jellystone, 10 Primordy Oil, 10 Buzz Wax
+ゴルドトラップ / PRO : 10 Hunter, 10 Glass Shard, 10 Silky Sand, 10 Pepper Jam
+ゴルドトラップ / EX : 20 Hunter, 10 Slime Fossil, 10 Spiral Steam, 10 Hexacomb
+ニワトリクローン製造機 / -- : 20 Tabby, 15 Boom, 10 Quantum, 1 Strange Diamond, 5 Hexacomb, 6 Manifold Cube
+ポータブルふん水 / -- : 15 Puddle, 5 Spiral Steam, 10 Deep Brine, 4 Manifold Cube
+ポータブルかかし / -- : 30 Pink, 10 Boom, 10 Primordy Oil, 5 Wild Honey, 3 Manifold Cube
+ダッシュパッド / -- : 20 Quantum, 5 Spiral Steam, 4 Manifold Cube
+スライムのエサ / フルーツ味 : 20 Phosphor, 10 Honey, 5 Quantum, 10 Wild Honey, 3 Manifold Cube
+スライムのエサ / ベジ味 : 20 Rock, 10 Rad, 5 Crystal, 10 Deep Brine, 3 Manifold Cube
+スライムのエサ / ミート味 : 20 Tabby, 10 Boom, 5 Hunter, 10 Indigonium, 3 Manifold Cube
+テレポーター / ピンク : 25 Pink, 1 Strange Diamond, 10 Deep Brine, 5 Hexacomb
+テレポーター / ブルー : 25 Rock, 1 Strange Diamond, 10 Indigonium, 5 Hexacomb
+テレポーター / グレー : 25 Tabby, 1 Strange Diamond, 10 Indigonium, 5 Spiral Steam
+テレポーター / バイオレット : 25 Phosphor, 1 Strange Diamond, 5 Spiral Steam, 10 Wild Honey
+テレポーター / グリーン : 25 Rad, 1 Strange Diamond, 10 Indigonium, 5 Hexacomb
+テレポーター / レッド : 25 Boom, 1 Strange Diamond, 5 Spiral Steam, 10 Wild Honey
+テレポーター / アンバー : 25 Honey, 1 Strange Diamond, 5 Hexacomb, 10 Wild Honey
+テレポーター / ベリー : 25 Crystal, 1 Strange Diamond, 10 Glass Shard, 5 Spiral Steam
+テレポーター / ココア : 25 Hunter, 1 Strange Diamond, 5 Spiral Steam, 10 Pepper Jam
+テレポーター / バタースコッチ : 25 Quantum, 1 Strange Diamond, 10 Silky Sand, 5 Hexacomb
+テレポーター / ゴールド : 1 Gold, 1 Strange Diamond, 10 Glass Shard, 5 Spiral Steam
+ワープデポ / ピンク : 20 Pink, 3 Slime Fossil, 6 Primordy Oil, 1 Lava Dust
+ワープデポ / ブルー : 20 Rock, 6 Jellystone, 3 Slime Fossil, 1 Lava Dust
+ワープデポ / グレー : 20 Tabby, 3 Slime Fossil, 1 Lava Dust, 6 Buzz Wax
+ワープデポ / バイオレット : 20 Phosphor, 3 Slime Fossil, 6 Primordy Oil, 1 Lava Dust
+ワープデポ / グリーン : 20 Rad, 6 Jellystone, 3 Slime Fossil, 1 Lava Dust
+ワープデポ / レッド : 20 Boom, 3 Slime Fossil, 1 Lava Dust, 6 Buzz Wax
+ワープデポ / アンバー : 20 Honey, 3 Slime Fossil, 1 Lava Dust, 6 Buzz Wax
+ワープデポ / ベリー : 20 Crystal, 3 Slime Fossil, 6 Glass Shard, 1 Lava Dust
+ワープデポ / ココア : 20 Hunter, 3 Slime Fossil, 1 Lava Dust, 6 Pepper Jam
+ワープデポ / バタースコッチ : 20 Quantum, 3 Slime Fossil, 1 Lava Dust, 6 Silky Sand
+ワープデポ / ゴールド : 1 Gold, 3 Slime Fossil, 1 Lava Dust, 6 Pepper Jam
+精製リンク / -- : 15 Rad, 15 Crystal, 12 Primordy Oil, 2 Hexacomb, 1 Royal Jelly
+マーケットリンク / -- : 25 Pink, 6 Jellystone, 3 Hexacomb, 1 Royal Jelly
+スライムランプ / ピンク : 12 Pink, 12 Phosphor, 8 Primordy Oil, 8 Deep Brine
+スライムランプ / ブルー : 12 Rock, 12 Phosphor, 8 Indigonium, 8 Primordy Oil
+スライムランプ / グレー : 12 Tabby, 12 Phosphor, 8 Buzz Wax, 8 Wild Honey
+スライムランプ / バイオレット : 12 Pink, 12 Phosphor, 8 Primordy Oil, 8 Deep Brine
+スライムランプ / グリーン : 12 Phosphor, 12 Rad, 8 Indigonium, 8 Primordy Oil
+スライムランプ / レッド : 12 Phosphor, 12 Boom, 8 Jellystone, 8 Deep Brine
+スライムランプ / アンバー : 12 Phosphor, 12 Honey, 8 Indigonium, 8 Buzz Wax
+スライムランプ / ベリー : 12 Phosphor, 12 Crystal, 8 Jellystone, 8 Glass Shard
+スライムランプ / ココア : 12 Phosphor, 12 Hunter, 8 Buzz Wax, 8 Pepper Jam
+スライムランプ / バタースコッチ : 12 Phosphor, 12 Quantum, 8 Primordy Oil, 8 Silky Sand
+スライムランプ / ゴールド : 12 Phosphor, 1 Gold, 8 Silky Sand, 8 Buzz Wax
+ドライリーフ / 海面樹 L : 20 Pink, 10 Tabby, 2 Slime Fossil, 4 Deep Brine
+ドライリーフ_海面樹 / 海面樹 S : 20 Pink, 10 Phosphor, 1 Slime Fossil, 4 Deep Brine
+ドライリーフ / サンゴの柱 ピンク : 20 Pink, 10 Rock, 4 Jellystone, 1 Spiral Steam
+ドライリーフ / 草むら サンゴ草 : 20 Pink, 3 Puddle, 4 Deep Brine, 1 Hexacomb
+モスブランケット / こけむした木 : 20 Tabby, 10 Honey, 2 Slime Fossil, 4 Wild Honey
+モスブランケット / こけむした木の切株 : 20 Tabby, 10 Boom, 1 Slime Fossil, 4 Wild Honey
+モスブランケット / ホタルツクシ : 20 Pink, 10 Phosphor, 2 Spiral Steam, 4 Buzz Wax
+モスブランケット / 草むら 花 : 20 Pink, 10 Honey, 1 Hexacomb, 4 Wild Honey
+モスブランケット / 巨大キノコ : 20 Pink, 6 Hunter, 4 Indigonium, 2 Hexacomb
+インディゴ採石場 / 草むら ミンティ : 20 Pink, 3 Puddle, 4 Indigonium, 1 Hexacomb
+インディゴ採石場 / サンゴの柱 ブルー : 20 Pink, 10 Rock, 4 Jellystone, 1 Slime Fossil
+インディゴ採石場 / ヘキシウムの巨岩 : 20 Rad, 10 Crystal, 4 Indigonium, 2 Spiral Steam
+インディゴ採石場 / クリスタルのかたまり : 20 Pink, 10 Crystal, 4 Jellystone, 2 Spiral Steam
+インディゴ採石場 / 草むら ファイアフラワー : 20 Boom, 10 Crystal, 1 Slime Fossil, 4 Indigonium
+古代遺跡 / 陽光樹 : 20 Tabby, 10 Quantum, 2 Slime Fossil, 4 Wild Honey
+古代遺跡 / 草むら 古代遺跡 : 20 Pink, 3 Quantum, 4 Deep Brine, 1 Hexacomb
+古代遺跡 / 草むら スターフラワー : 20 Honey, 10 Quantum, 1 Slime Fossil, 4 Wild Honey
+古代遺跡 / 遺跡の柱 : 20 Rock, 10 Quantum, 4 Jellystone, 1 Spiral Steam
+古代遺跡 / ライトスティック : 20 Phosphor, 10 Quantum, 4 Primordy Oil, 2 Spiral Steam
+古代遺跡 / クリスタルの燭台 : 15 Crystal, 15 Quantum, 4 Jellystone, 2 Hexacomb
+ルリ砂漠 / ガラスの彫刻 炎 : 15 Fire, 20 Mosaic, 5 Glass Shard, 1 Lava Dust
+ルリ砂漠 / ガラスの彫刻 稲妻 : 15 Fire, 20 Mosaic, 5 Glass Shard, 1 Lava Dust
+ルリ砂漠 / ガラスの彫刻 タワー : 15 Fire, 20 Mosaic, 5 Glass Shard, 1 Lava Dust
+ルリ砂漠 / ヤシの木 : 15 Puddle, 20 Tangle, 4 Silky Sand, 2 Hexacomb
+ルリ砂漠 / ヤシの若木 : 10 Puddle, 15 Tangle, 4 Silky Sand, 1 Hexacomb
+ルリ砂漠 / コイル草 : 10 Puddle, 15 Tangle, 1 Spiral Steam, 4 Pepper Jam
+ルリ砂漠 / 砂漠の遺跡の柱 : 15 Rock, 20 Dervish, 2 Slime Fossil, 4 Pepper Jam
+ルリ砂漠 / 砂漠の遺跡のブロック : 10 Rock, 15 Dervish, 1 Slime Fossil, 4 Pepper Jam
+ワイルド諸島 / 洞窟の岩 : 10 Crystal, 20 Saber, 2 Slime Fossil, 4 Indigonium
+ワイルド諸島 / 光る岩 : 20 Rock, 10 Phosphor, 4 Jellystone, 1 Slime Fossil
+ワイルド諸島 / 切り出した岩 : 10 Rock, 20 Saber, 2 Slime Fossil, 4 Primordy Oil
+ワイルド諸島 / 桃雲樹 : 20 Pink, 10 Saber, 4 Deep Brine, 2 Hexacomb
+ワイルド諸島 / サンゴの柱 ワイルド諸島 : 20 Pink, 10 Rock, 4 Jellystone, 1 Spiral Steam
+ワイルド諸島 / 草むら ワイルド諸島 : 3 Puddle, 15 Saber, 4 Deep Brine, 1 Hexacomb
+ワイルド諸島 / 草むら コットンフラワー : 20 Pink, 10 Honey, 1 Hexacomb, 4 Wild Honey
+ツルット谷 / 草むら ツルット谷 : 10 Rock, 4 Puddle, 1 Slime Fossil, 4 Deep Brine
+ツルット谷 / ツルット谷の針葉樹 : 20 Rock, 10 Rad, 4 Deep Brine, 2 Hexacomb
+ツルット谷 / マグネティコアのサンプル S : 20 Rock, 10 Crystal, 4 Jellystone, 2 Slime Fossil
+ツルット谷 / マグネティコアのサンプル L 縦長 : 20 Rock, 10 Boom, 4 Jellystone, 1 Slime Fossil
+ツルット谷 / マグネティコアのサンプル L どっしり : 20 Rock, 10 Crystal, 4 Indigonium, 2 Spiral Steam
+ツルット谷 / マグネティコアのサンプル L バランス : 20 Rock, 10 Rad, 4 Indigonium, 2 Spiral Steam
+スライミュレーション / バッテリータワー : 20 Pink, 10 Rad, 4 Jellystone, 2 Manifold Cube
+スライミュレーション / デジパネル : 20 Pink, 10 Honey, 4 Indigonium, 4 Manifold Cube
+スライミュレーション / デジツリー S : 20 Pink, 10 Honey, 4 Deep Brine, 4 Manifold Cube
+スライミュレーション / デジツリー S : 20 Pink, 10 Honey, 4 Deep Brine, 4 Manifold Cube
+スライミュレーション / フィールドキット : 20 Pink, 15 Rock, 4 Primordy Oil, 2 Manifold Cube
+スライミュレーション / 補給品 : 20 Pink, 15 Tabby, 4 Buzz Wax, 2 Manifold Cube
+スライムボール用ゴール / -- : 65 Tabby, 25 Hunter, 25 Jellystone, 12 Spiral Steam, 2 Royal Jelly
+No.1スライムステージ / -- : 25 Pink, 8 Spiral Steam, 1 Royal Jelly
+エコーネット / -- : 15 Honey, 15 Quantum, 5 Slime Fossil, 5 Spiral Steam, 5 Hexacomb
+ファッションポッド / ヒゲ : 25 Pink, 25 Tabby, 25 Primordy Oil, 12 Spiral Steam, 2 Wild Honey
+ファッションポッド / サングラス : 25 Pink, 25 Phosphor, 2 Indigonium, 25 Primordy Oil, 12 Hexacomb
+ファッションポッド / 蝶ネクタイ : 25 Pink, 25 Puddle, 25 Indigonium, 12 Spiral Steam, 2 Royal Jelly
+ファッションポッド / キョロちゃん : 25 Pink, 25 Honey, 25 Deep Brine, 12 Hexacomb, 2 Royal Jelly
+ファッションポッド / まじめくん : 25 Pink, 25 Rock, 2 Indigonium, 25 Deep Brine, 12 Hexacomb
+ファッションポッド / ガリ勉くん : 25 Pink, 25 Crystal, 25 Jellystone, 12 Spiral Steam, 2 Royal Jelly
+ファッションポッド / キュート : 25 Pink, 25 Honey, 12 Slime Fossil, 2 Lava Dust, 25 Buzz Wax
+ファッションポッド / ロイヤル : 25 Pink, 25 Crystal, 2 Strange Diamond, 25 Primordy Oil, 12 Hexacomb
+ファッションポッド / ダンディ : 25 Pink, 25 Tabby, 12 Slime Fossil, 2 Lava Dust, 25 Buzz Wax
+ファッションポッド / リムーバー : 25 Pink, 5 Indigonium, 5 Wild Honey
+ファッションポッド / スキューバ : 15 Pink, 15 Puddle, 1 Strange Diamond, 15 Deep Brine, 8 Hexacomb
+ファッションポッド / パーティー : 15 Pink, 15 Boom, 8 Slime Fossil, 1 Lava Dust
+ファッションポッド / パイレーツ : 10 Pink, 10 Rad, 5 Deep Brine
+ファッションポッド / ヒーロー : 10 Pink, 10 Honey, 5 Indigonium
+ファッションポッド / ギャラクシー : 10 Pink, 10 Boom, 5 Wild Honey
+130
+Counter({'デコアイテム': 58, 'ワープ装置': 24, 'おたすけ': 18, 'おたのしみガジェット': 18, '採取': 12}) 130
+Counter({'Pink': 1129, 'Rock': 350, 'Tabby': 327, 'Honey': 313, 'Phosphor': 290, 'Boom': 236, 'Rad': 214, 'Crystal': 202, 'Quantum': 189, 'Primordy Oil': 179, 'Deep Brine': 172, 'Hunter': 158, 'Jellystone': 146, 'Spiral Steam': 135, 'Indigonium': 135, 'Hexacomb': 131, 'Puddle': 121, 'Buzz Wax': 118, 'Wild Honey': 115, 'Slime Fossil': 107, 'Mosaic': 85, 'Tangle': 85, 'Saber': 65, 'Silky Sand': 62, 'Dervish': 60, 'Pepper Jam': 60, 'Glass Shard': 59, 'Manifold Cube': 50, 'Fire': 45, 'Lava Dust': 19, 'Strange Diamond': 15, 'Royal Jelly': 12, 'Gold': 3})

@@ -1,0 +1,192 @@
+ADDRESS: https://vaporlens.app/app/1190970/house_flipper_2.md
+READ ON: 2026-12-25
+
+Info about House Flipper 2:
+
+Official game description:
+It’s time to invite your friends to House Flipper 2 and dive in together thanks to our free Co-op DLC! With cross-platform support, whether you’re on PC or console, up to four players can team up in both Story and Sandbox modes. Let the co-op creativity begin!
+Join forces to create dream homes like never before — whether it’s tackling grand mansions for an epic challenge or diving into Story mode missions for a more relaxed vibe! Feeling stuck? Explore amazing designs from fellow Flippers on the platform. And don’t forget to share your own creations there — you might just inspire the next great Flipper!
+Why renovate a house when you can just build one? Unleash your creativity in the Sandbox Mode! Use it to recreate real-life buildings or design projects that exist in your imagination.
+Remember: building from scratch is no easy task! But let's face it, it's definitely worth putting in extra effort to design the house of your dreams.
+Between the mountain tops and the endless sea, there lies the town of Pinnacove. A place where time slows down, and the friendly residents are ready to entrust you with their homes. Can you discover some of the stories within these walls? Your old pal Tom, who seems to know everybody in the neighborhood, will gladly share some local knowledge with you.  
+In House Flipper 2, you are the foreman! You get to decide what 'relaxing gameplay' means!  Do you enjoy building? Choose the Sandbox Mode which allows you to construct houses from scratch. Or maybe you prefer cleaning and decorating? In the Story Mode, you will delve into long and engaging renovation projects, as well as deal with some quick jobs.
+Sit back and relax, here comes the new age of House Flipper!
+
+Release date: Dec 14, 2023
+
+Categories: Simulation, House Customization, Renovation Simulation, Sandbox Creation, Cooperative Multiplayer, Interior Design, First-Person Perspective
+
+Feature scans:
+- MTX: score 20; verdict: Fair / Traditional DLC Monetization; summary: The reviewed feedback centers on paid DLC expansions for House Flipper 2, particularly Scooby-Doo and Sakura content. Complaints focus on DLC pricing, DLC-gated achievements, and regional DLC availability, while some reviewers praise the amount of DLC content. There is no direct evidence of real-money in-game purchases, premium currencies, loot boxes, gacha, battle passes, or pay-to-win mechanics. The monetization model remains a one-time base purchase plus traditional paid DLC, so the score is capped at the fair-expansion range.
+- Wiki: score 50; verdict: Tier 3 — The Student; summary: The reviews primarily show an instructional data gap: story mode is explained, but sandbox mode leaves players to figure out systems themselves and search online for missing guidance. Performance and optimization issues are also present as a secondary technical complaint. Under the strict priority rubric, Tier 3 instructional data dependency is found, so the final score is 50.
+- Proton/Linux: score 30; verdict: Works with minor tweaks; summary: The filtered reviews show a mostly positive Linux/Proton picture: multiple users report the game runs well on Linux with Proton and on Linux Mint without notable issues. However, there is one high-severity report of constant random crashes across Proton versions, and one Steam Deck warning recommending low settings and Proton Experimental. Overall, the game appears to work for most Linux users with minor tweaks or occasional Proton version advice.
+- Steam Deck: score 85; verdict: Broken - Frequent Crashes and Launch Failures; summary: The dominant Steam Deck and PC friction is severe stability problems: launch failures, random crashes, settings-menu crashes, and co-op disconnects. Additional issues include battery drain, poor optimization, and the need for low settings or Proton Experimental. Controls are mixed, with some users finding Steam Deck input smooth and others calling it poor. Under the scoring criteria, frequent crashes and launch failures place the experience in the Broken range.
+
+- Hardware Profile:
+  - Summary: Performance varies by hardware cohort: the lowest-VRAM Windows systems are mostly positive with caveats, while several mid-range and high-VRAM cohorts show mixed or negative results driven by crashes, stutters, and frame drops.
+  - Sample size: 336 (7% coverage)
+  - Audience skew: Review sample is mostly Windows-based.
+  - Windows <8GB VRAM / <16GB RAM (positive, 112 reports): Most users report the game runs acceptably, though some mention crashes, overheating, and minor visual glitches.
+  - Windows <8GB VRAM / 16-31GB RAM (mixed, 85 reports): Reports are split between smooth performance and lag, crashes, black screens, or corrupted saves.
+  - Windows 8-11GB VRAM (negative, 57 reports): Performance problems dominate, with severe frame drops, stuttering, freezes, black screens, and poor optimization reported even on capable hardware.
+  - Windows 12-15GB VRAM (mixed, 49 reports): Some users report very good performance and smooth play, but many others describe frequent crashes, failed launches, and system instability.
+  - Windows 16GB+ VRAM (negative, 16 reports): High-VRAM users predominantly report hitches, frame drops, and unplayable lag despite high-end hardware.
+  - Caveats: 336 of 5138 reviews expose hardware metadata.; Review sample is mostly Windows-based.
+Feature extractions:
+- Community Price:
+  - Community fair range: $20.00 - $25.00
+  - Reasoning: The reviews repeatedly treat the $40 full price as too high or only conditionally worthwhile, and they often recommend waiting for a sale. A 50% discount, roughly $20, is described as decent, while a 40% discount, roughly $24, is called an absolute steal. One reviewer says $25 on sale is borderline but still acceptable. This points to a community fair base-game range of about $20 to $25, with full price above that widely seen as overpriced.
+- Playtime Metrics:
+  - Game completion: 76.0h
+  - Story completion: 40.0h
+  - Session length: 3.0h
+  - Endgame: 250.0h
+  - Reasoning: The Chinese review reports 76 hours as the content limit for the base game plus DLC, so gameCompletion is set to 76. The German review estimates the main quests at about 40 hours, supporting storyCompletion at 40. The English review describes a three-hour play session, and other reports mention losing three hours or spending hours in one room, so sessionLength is set to 3. The review title about 250+ hours in the ultimate Sandbox experience supports an endgame/replay horizon of 250 hours.
+- Time-to-fun:
+  - Summary: House Flipper 2 often starts slow: early progression, gated painting, and tedious solo tasks delay the fun, but it opens up as tools and abilities unlock and co-op or creative modes become available.
+  - Stance: Clicks after
+  - Anchor: Unlocking new tools and abilities through progression as the game opens up
+  - Time to anchor: 3h 0m
+  - Friction: Slow early progression and delayed mechanic unlocks; Beginner restrictions on painting certain wall regions; Tedious solo painting and renovation tasks; Early jobs feeling like low-skill housemaid work; Co-op guest progression loss and no XP for upgrades; Bugs and co-op connection or loading issues
+  - Unlock drivers: Unlocking new tools and abilities through progression; The game opening up after the slow early hours; Co-op with friends and special co-op missions; Sandbox and creative building modes; Improved tools that reduce repetitive installations; Quality-of-life upgrades such as copying furniture colors and styles
+  - Conditions: Playing co-op with friends rather than solo; Patience through the slow early progression and tutorial; Enjoying cozy, relaxing simulation and repetition; Interest in renovation and creativity over action or challenge; Being host versus guest in co-op; Having unlocked key tools and upgrades; Tolerance for bugs and co-op instability; Preference for short sessions versus long sessions
+- Player Archetypes:
+  - Cozy Decompression Simulator Player (buy)
+    - Motivation: Unwind and de-stress through low-pressure cleaning and renovation.
+    - Playstyle: Solo or social sessions at a relaxed pace, often with podcasts, music, or calls; focuses on simple tasks.
+    - Experience: mixed
+    - Purchase stance: buy
+    - Labels: casual gamer
+    - Reference games: Power Wash Simulator; Crime Scene Cleaner; 2K; COD; FIFA
+  - Creative Sandbox Decorator (buy)
+    - Motivation: Express creativity by building, decorating, and customizing houses.
+    - Playstyle: Sandbox building and detailed interior design; rearranges furniture, materials, walls, and custom homes.
+    - Experience: mixed
+    - Purchase stance: buy
+    - Labels: N/A
+    - Reference games: The Sims; House Flipper 1
+  - Co-op Social Renovator (buy)
+    - Motivation: Share renovation tasks and social time with friends, partner, or family.
+    - Playstyle: Co-op jobs, shared house flipping, and building projects with partner/friends; often plays in couples or groups.
+    - Experience: mixed
+    - Purchase stance: buy
+    - Labels: N/A
+    - Reference games: House Flipper 1
+  - House Flipper Series Veteran (no buy)
+    - Motivation: Continue a beloved series and get the depth and variety expected from the original.
+    - Playstyle: Compares mechanics and content against the original; seeks deep furnishing, maps, and fixes before committing.
+    - Experience: veteran
+    - Purchase stance: no buy
+    - Labels: veteran player of the original
+    - Reference games: House Flipper 1; House Flipper
+
+
+Below are summaries of things people say about the game per category.
+Each point is assigned a weight that represents how often it is mentioned across all reviews.
+What players like:
+- Significant improvement over original (weight 0.62): The game is widely praised as a major improvement over its predecessor, with better mechanics, graphics, and overall design. Many feel it refines and expands upon everything the first game did well.
+- Overall positive gameplay experience (weight 0.42): Players generally find the game fun, relaxing, and well-made with excellent gameplay. It is enjoyable for both casual and dedicated play, offering a satisfying experience.
+- Improved and beautiful graphics (weight 0.25): Graphics are frequently highlighted as noticeably better, brighter, and more pleasant than the first game. Players appreciate the visual upgrade and cartoonish style.
+- Relaxing and chill experience (weight 0.25): The game is often described as very relaxing, stress-free, and pleasant to play. It provides a calming activity that players can drop into anytime.
+- Co-op multiplayer enhances fun (weight 0.23): Cooperative play is highly valued, making the game more enjoyable and faster-paced. It is especially fun for couples and friends, adding a social element.
+- Highly addictive and time-consuming (weight 0.22): Many players report losing track of time and being heavily addicted to the gameplay loop. The game is engaging and makes hours pass quickly.
+- Scooby-Doo DLC adds content (weight 0.15): The Scooby-Doo DLC introduces fun new locations, puzzle-based side missions, and mini-games. It is enjoyed by fans and adds significant extra content.
+- Sandbox mode offers creative freedom (weight 0.14): Sandbox mode allows building without budget limits, sharing creations, and accessing other players' builds. It is praised for unleashing creativity and providing unlimited design options.
+- Story mode is a welcome addition (weight 0.14): The addition of story mode is appreciated, with players finding the stories cool, funny, and enjoyable. It adds a new dimension to the game.
+- Worth the price (weight 0.1): Players feel the game is worth the money and offers good value. Many consider it completely worth the price and worth every penny.
+- General fun and enjoyment (weight 0.1): The overall experience is described as very fun, extremely enjoyable, and chill. Many players find it incredibly fun and fulfilling.
+- Practical and satisfying tools (weight 0.07): The building and utility tools are comfortable, practical, and satisfying to use. They enhance the overall gameplay experience.
+
+Common complaints:
+- Original game is better (weight 0.15): Many players feel the first game is better, more complete, and has superior gameplay mechanics. The sequel is seen as a step back.
+- Missing features from original (weight 0.14): Many players note that key features from House Flipper 1 are absent, such as the grappling hook, pipe and electrical installation, workshop, property renting, and certain DLC. This makes the sequel feel incomplete compared to its predecessor.
+- Limited decoration and furniture options (weight 0.14): Players frequently mention a lack of decorative items, limited sizing and placement options, and insufficient furniture and finish variations. This restricts creativity in a game focused on customization.
+- Lack of content and story (weight 0.11): The base game is criticized for having insufficient content and story missions to keep players engaged. Many feel there isn't enough to do.
+- Fewer furniture options than original (weight 0.11): Players note that the furniture and decoration choices are very limited and poor compared to the original game. The first game had many more options.
+- No Steam Workshop support (weight 0.06): Despite being a decoration sandbox, the game lacks Steam Workshop integration, which limits community content and modding. Players express a desire for this feature to enhance longevity.
+- Poor value for money (weight 0.06): Players feel the game offers less content than the first game but is more expensive, making it seem cheap and not worth the price.
+- Graphical downgrade (weight 0.06): The visuals are considered a downgrade from the previous game, with graphics looking terrible in comparison. This is a common complaint.
+- Lawn mower mechanic worsened (weight 0.06): The new lawn mowing mechanic is considered weird, less satisfying, and more difficult than in the first game. Players find it inconvenient and annoying.
+- Missing minimap (weight 0.06): The absence of a minimap is a common complaint, as it was present in the first game and aided navigation.
+- Regional DLC and mod restrictions (weight 0.06): Some free DLC and mods are not available in certain regions, such as Russia. This limits access to content for affected players.
+
+Gameplay feedback:
+- Building and decorating houses (weight 0.53): Building and decorating houses from scratch is a core mechanic. Players can remodel, demolish, and design homes.
+- Story-driven missions and campaign (weight 0.27): The game includes story missions, a campaign mode, and main quests that progress the narrative. Players complete jobs to advance.
+- Co-op multiplayer with friends (weight 0.24): The game supports cooperative multiplayer, including co-op missions and guest joining. Players can enjoy renovating and building together with friends or a spouse.
+- Sandbox mode for building (weight 0.21): A sandbox mode allows building and experimenting without budget limits, using developer tools. Players can create houses and jobs freely.
+- House flipping for profit (weight 0.18): A core activity is buying, renovating, and selling houses for money. Players can flip broken houses and resell them on their own rules.
+- Extensive customization options (weight 0.17): Customization is a central feature with options for patterns, colors, and furniture materials. Players can personalize designs extensively.
+- Decorating and organizing gameplay (weight 0.11): The game focuses on interior design, decorating, and organizing environments. Players can decorate houses to their liking.
+- Painting and construction mechanics (weight 0.1): Painting walls, tiling, and building are part of the gameplay. The game includes painting tools and construction elements.
+- Cleaning and renovating houses (weight 0.09): Cleaning houses, removing trash and stains, and renovating are core tasks. Players clean and restore properties.
+- Creative house and room decoration (weight 0.09): Decor and architecture options let players creatively decorate houses and rooms. Players can decorate their own home.
+- Scooby-Doo themed DLC (weight 0.07): A Scooby-Doo DLC adds quests, puzzle-based side missions, and purchasable buildings. This content expansion is notable to players.
+- Mod.io integration for content (weight 0.07): Mod.io integration allows downloading community-made maps, missions, and houses. Players can share and create content.
+- Progression system unlocks mechanics (weight 0.07): A progression system gradually unlocks game mechanics and challenges. Players advance to gain new possibilities.
+
+Performance notes:
+- Frequent Crashes During Gameplay (weight 0.26): Many players report game crashes during play, including after updates, on load, and intermittently. Crashes can corrupt save files and force PC restarts.
+- Poor Optimization Performance (weight 0.17): Optimization is widely criticized as poor or terrible, with heavy PC load, resource hunger, and issues persisting regardless of settings. Some find it decent, but negative experiences dominate.
+- FPS Drops and Stutters (weight 0.15): Players experience significant FPS drops, stutters, and choppy performance, especially on high-end hardware, demanding maps, or as more furniture is placed. Some report stable performance at lower settings.
+- Low Settings Needed for Playability (weight 0.14): Due to performance issues, many players must lower graphics settings to the lowest or medium quality to make the game playable, sacrificing visual quality. Some still experience crashes even on low settings.
+- Game-Breaking Bugs and Glitches (weight 0.12): Players encounter game-breaking bugs such as infinite loading screens, black screens, unresponsive game states, and rendering issues. These issues often require force quits or PC restarts.
+- Positive Performance Experiences (weight 0.11): Some players report smooth performance, no dropped frames or crashes at low settings, and good optimization even in large houses. However, these positive reports are less common than negative ones.
+- Overheating and High GPU Load (weight 0.09): The game causes PC overheating, loud fan noise, and high GPU load, particularly with Global Illumination and real-time shadows/reflections enabled. Overheating can lead to crashes or shutdowns.
+- Steam Deck and Hardware Limitations (weight 0.09): The game is not well optimized for Steam Deck, and laptops or weak graphics cards struggle to run it smoothly, often requiring compromises in settings.
+- Graphical and Visual Bugs (weight 0.07): Visual bugs such as square mosaic textures, glitching shadows, and mysterious lighting issues are reported. These can detract from the visual experience.
+- Inconsistent Performance After Updates (weight 0.06): Some updates introduce performance issues, causing the game to feel sluggish or crash more frequently. This inconsistency frustrates players.
+- Alt-Tab and Multitasking Crashes (weight 0.04): The game crashes when alt-tabbing or when other applications are in the foreground, hindering multitasking.
+- Windowed Mode Rendering Incorrect (weight 0.02): In windowed mode, rendering occurs at 67% instead of 100%, causing display issues.
+- Discord Streaming Issues (weight 0.02): Problems with streaming the game on Discord are reported, though details are sparse.
+
+Recommendations:
+- Positive recommendation (weight 0.16): Many reviewers give a clear positive recommendation, recommending the game wholeheartedly to everyone. They would definitely recommend it.
+- Worth full price (weight 0.15): Many reviewers consider the game definitely worth its price, stating it is worth every penny and a worthwhile purchase. This sentiment appears across many positive recommendations.
+- Recommended for cozy fans (weight 0.14): Players recommend the game for those who enjoy relaxing, cozy, or comfy experiences. It is seen as an excellent choice for fans of the cozy genre.
+- Great for renovation enthusiasts (weight 0.14): Reviewers recommend it for players who enjoy renovating houses, making design choices, cleaning, decorating, and turning ugly houses into beautiful ones. It appeals to those who like house design and construction.
+- Wait for discount (weight 0.12): Many advise not buying at full price and waiting for a sale, with some recommending at least 50-70% off. The game is considered worth it only when discounted.
+- Some prefer first game (weight 0.09): Some players would rather buy the first game instead, suggesting that if you already own the first, you might stick with it for a similar or better experience. They consider the first part a more cost-effective option.
+- Not worth the money (weight 0.09): A few reviewers state the game is not worth its price, time, or effort. They do not recommend purchasing it.
+- Good successor to original (weight 0.08): The game is recommended as a worthy successor to House Flipper, especially for fans of the first game. It is considered recommendable for those who played the original.
+- Appeals to simulation fans (weight 0.08): It is recommended for fans of relaxed simulation games, building, renovation, and design. Suitable for those who enjoy simulator games.
+- For Sims builders (weight 0.08): Perfect for those who love building in The Sims but don't enjoy the actual gameplay. If you like construction games or making houses in The Sims, this is your game.
+- Better with friends (weight 0.07): Playing with a friend is recommended for more fun. It is perfect to play with a significant other or a chaotic friend group.
+- DLC not necessary (weight 0.04): Players feel the DLC can be safely skipped and is not mandatory for the game. It is not necessary to buy the DLC.
+
+Other player notes:
+- Scooby Doo DLC praised (weight 0.25): The Scooby-Doo DLC adds new locations, puzzle-based side missions, and six contracts. Reviewers find its missions fun and its locations unique, though regional availability varies.
+- Ongoing updates and DLC (weight 0.24): The game continues to receive updates, patches, and DLC, with developers supporting it regularly. This ongoing support is frequently noted as a positive.
+- Mixed comparisons to predecessor (weight 0.18): While many aspects are improved, some reviewers find certain features better in the original, such as item variety or specific mechanics. Opinions vary on whether the sequel fully surpasses the first game.
+- Downgrade in furniture variety (weight 0.13): Several reviewers feel the sequel has less furniture and decoration variety compared to the original, especially considering the first game's DLCs. Paint options and lighting are also seen as worse by some.
+- Anticipation for future DLC (weight 0.12): Reviewers look forward to upcoming DLCs, including pets, and are willing to pay for more content. Future plans for the game are eagerly awaited.
+- Various DLC availability (weight 0.11): The game offers multiple DLCs, including pets and exclusives, which are optional. Reviewers note that DLCs add substantial content.
+- Sequel with remastered first (weight 0.1): House Flipper 2 is a direct sequel, and the first game has received a remaster. This context is noted in several reviews.
+- Sakura DLC available and anticipated (weight 0.1): The Sakura DLC features larger buildings and five contracts. Some reviewers are looking forward to it or have already wishlisted it.
+- Improved visuals and atmosphere (weight 0.1): The sequel features brighter, more cheerful graphics and smoother animations compared to the predecessor. Reviewers appreciate the modern look.
+- Co-op and sandbox mode (weight 0.09): The game includes both co-op and sandbox modes, which are highlighted as key features by several reviewers.
+- Removed installation mechanics (weight 0.08): Some satisfying systems from the first game, such as pipe and electrical installation, have been removed or simplified. The absence of the grappling hook is also noted.
+- DLC pricing concerns (weight 0.08): Some reviewers find the DLCs expensive, with costs approaching a third of the base game or comparable to indie titles. The overall price point is considered high by some.
+- Less content due to recency (weight 0.06): As a newer game, House Flipper 2 currently has less content and fewer DLCs than the original, which has had years of additions. Some reviewers find it shorter.
+
+Emotions:
+- Disappointment (weight 0.15): Players are disappointed because the sequel removed many beloved mechanics and features from the first game, such as appliance installation, assembling, and customization options. The game also suffers from frequent bugs, crashes, and performance issues, making it feel like a downgrade and an unfinished product. Additionally, the DLCs are seen as gimmicky and lacking content, while the base game has less furniture and depth than its predecessor.
+- Frustration (weight 0.13): Frustration stems from persistent bugs and technical issues, including crashes, save corruption, and poor optimization. Many feel that highly requested features and quality-of-life improvements from the first game are still missing after years. The game also has tedious mechanics, clunky controls, and an economy that punishes creativity, adding to the irritation.
+- Enjoyment (weight 0.09): Players enjoy the relaxing and creative gameplay of renovating and decorating houses, especially in co-op with friends. The improved graphics, new tools, and freedom in sandbox mode provide hours of fun. The story missions and cute interactions also add to the overall enjoyment.
+- Satisfaction (weight 0.09): Satisfaction comes from the rewarding experience of transforming dirty, rundown houses into beautiful homes. The before/after photo system and visible progress give a strong sense of accomplishment. Improved mechanics and the ability to complete renovations from start to finish contribute to the fulfilling gameplay.
+- Relaxation (weight 0.07): The game provides a calming and meditative experience through repetitive but soothing tasks like cleaning, painting, and decorating. Its cozy atmosphere and lack of pressure allow players to unwind and be creative at their own pace. Many find it a perfect way to relax after a long day.
+- Love (weight 0.06): Players love the game for its engaging building and customization features, which offer immense creative freedom. The improvements over the first game, including better graphics and mechanics, make it a beloved sequel. The co-op mode and continuous updates also foster a deep appreciation.
+- Excitement (weight 0.04): Excitement is driven by the anticipation of new DLCs, updates, and features like the Pets DLC and workshop support. The co-op mode and community content add to the thrill. Many look forward to spending countless hours exploring new possibilities.
+- Addiction (weight 0.03): The game's addictive quality comes from its compelling gameplay loop of renovating and decorating houses, often leading to hours of play without noticing. The satisfying progression and 'just one more job' mentality keep players hooked. The cathartic nature of cleaning and organizing also contributes.
+- Annoyance (weight 0.02): Annoyances include bugs that interfere with gameplay, such as clients not recognizing completed work or the perk system locking basic features. Paid DLC that adds little value and technical issues like having to restart the PC also frustrate players. Unintuitive UI and scarce music add to the irritation.
+- Amusement (weight 0.02): Amusement arises from humorous moments in the game, such as silly object names, goofy achievements, and chaotic renovation antics. Playing co-op with a spouse and laughing at virtual mishaps also brings joy. The quirky starter house and developer's playful DLC descriptions add to the fun.
+- Fun (weight 0.02): Players find the game fun due to the core activities of building, decorating, and flipping houses. Sandbox mode and co-op play enhance the experience, along with varied tasks and challenges. The ease of creating different styles keeps it entertaining.
+- Appreciation (weight 0.02): Appreciation is shown for the developers' responsiveness to community feedback, continuous free updates, and quality-of-life improvements. The integration of mod.io and support for the previous title also earn respect. The game's charm and attention to detail are valued.
+- Anger (weight 0.01): Anger is fueled by the game not delivering on its potential and being overpriced, with frequent crashes and simplified mechanics compared to the first game. Missing features like standard outlets and progress loss due to DLC further enrage players. The perception of preying on casual gamers adds to the resentment.
+- Joy (weight 0.01): Joy comes from the satisfying renovation loop, creative freedom, and wholesome story elements that make the game feel personal. The ability to build everything from foundations to interior details brings happiness. Community features and shared experiences also contribute.
+- Enthusiasm (weight 0.01): Enthusiasm stems from the game being a significant improvement over the first, with better painting mechanics and more creative freedom. The diverse possibilities in sandbox and career modes, along with engaging story tasks, keep players excited. The huge difference in creative options compared to the original is highly praised.
+- Sadness (weight 0.01): Sadness arises from seeing a beloved game in a state that hurts players, with degradation compared to the previous title and unplayable issues. The lack of before/after photos due to crashes removes half the fun. Unmet potential and delayed DLC announcements add to the sorrow.
+- Regret (weight 0.01): Regret is felt due to the inability to refund the game after purchase, especially when it lacks promised features like workshop support. The game's unsuccessful state makes players feel they wasted money. The absence of an undo function also leads to regretful actions.
+- Anticipation (weight 0.01): Anticipation is high for upcoming DLCs like Pets and Sakura, as well as future updates and community jobs. Players look forward to House Flipper 3 and hope for continued improvement. The prospect of new content keeps them excited.
+- Boredom (weight 0.01): Boredom sets in due to repetitive tasks, limited item variety, and houses feeling the same. The lack of action and predictable gameplay cause some to quit. The beginning focusing only on cleaning challenges without repair work also leads to boredom.
+- Surprise (weight 0.01): Surprise comes from the game being unexpectedly charming and addictive, with renovation gameplay that is more fun than anticipated. The amount of content in DLCs and the shift from expectations also surprise players. The engaging story elements add to the pleasant surprise.}

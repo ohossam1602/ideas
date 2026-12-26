@@ -1,0 +1,4 @@
+| Backpack | I | `042`, `074` |
+----->
+| Backpack | I; inside it drag a thing, or right mouse button to send it to the quick bar | `042`, `074` |
+| Quick bar signs | food shows a small number (how many sacks are left), the chosen place is light green | `042` |

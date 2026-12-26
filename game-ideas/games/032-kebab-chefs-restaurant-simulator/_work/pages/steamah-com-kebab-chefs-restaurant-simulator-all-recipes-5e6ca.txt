@@ -1,0 +1,235 @@
+ADDRESS: https://steamah.com/kebab-chefs-restaurant-simulator-all-recipes/
+READ ON: 2026-12-25
+
+# Kebab Chefs! - Restaurant Simulator: All Recipes - SteamAH
+
+# Kebab Chefs! – Restaurant Simulator: All Recipes
+
+Posted on January 20, 2024
+
+This guide will provide information about recipes, required ingredients and tools.
+
+### Introduction
+
+This wiki/guide is a work in progress, for myself.
+Helps to have a quick overview of all recipes through Steam Overlay, especially when grocery shopping.
+The ingredient lists in this guide are not all identical with the in-game recipes – I modified them for easier grocery shopping (e.g. the game recipe says 200g Butter, but it equals to exactly 1x Butter Can in the Market, therefore I write 1x Butter).
+Furthermore, in the near future I will categorize the ingredients by shops, so that there would be no need to revisit shops by forgetting to buy something.
+
+Please keep in mind that the game is in Early Access and recipes can change.
+
+Some helpful tips:
+- A Ribeye (from the Butcher Shop) yields two Ribeye Slices (by cutting it on your Cutting Board).
+- You cannot measure Milk, Butter, Chicken Broth, Bread Crumbs. Add the full item to the recipe.
+- One carton of Eggs has 16x Eggs.
+
+### Grilled Beef
+
+INGREDIENTS
+Butcher Shop
+- 1x Ribeye Slice
+
+Market
+- 3g Salt
+- 3g Black Pepper
+
+Greengrocer
+- 1x Tomato
+- 1x Parsley Piece (from the Parsley Bundle)
+
+### Chicken Breast
+
+INGREDIENTS
+Butcher Shop
+- 1x Chicken Breast
+
+Market
+- 3g Salt
+- 3g Chili Pepper
+
+Greengrocer
+- 1x Red Pepper
+- 1x Green Pepper
+- 1x Potato
+
+### Tomato Soup
+
+INGREDIENTS
+- Water (1.2L from Sink)
+
+Market
+- 1x Milk
+- 1x Butter
+
+Greengrocer
+- 2x Tomatoes
+- 1x Parsley Piece (from the Parsley Bundle)
+
+Requires: Cookpot.
+
+### Chicken Legs
+
+INGREDIENTS
+Butcher Shop
+- 2x Chicken Legs
+
+Market
+- 3g Salt
+- 3g Chili Pepper
+
+Greengrocer
+- 1x Tomato
+
+### Simple Kebab
+
+INGREDIENTS
+Butcher Shop
+- 1x Ribeye
+- 1x Tail Fat
+
+Market
+- 3g Salt
+- 3x Black Pepper
+
+Greengrocer
+- 1x Garlic
+- 1x Green Pepper
+
+Requires: Meat Grinder, Mixing Bowl.
+
+### Tomato Kebab
+
+INGREDIENTS
+Butcher Shop
+- 1x Ribeye
+- 1x Tail Fat
+
+Market
+- 3g Salt
+- 3g Chili Pepper
+
+Greengrocer
+- 1x Tomato
+- 1x Potato
+- 1x Onion
+
+Requires: Meat Grinder, Mixing Bowl.
+
+### Chicken Skewers
+
+INGREDIENTS
+
+Butcher Shop
+- 1x Chicken Breast
+- 1x Tail Fat
+
+Market
+- 3g Salt
+- 3g Black Pepper
+
+Greengrocer
+- 1x Red Pepper
+- 1x Parsley Piece (from the Parsley Bundle)
+- 1x Onion
+
+### Chicken Soup
+
+INGREDIENTS
+- Water (1.2L from Sink)
+
+Butcher Shop
+- 1x Chicken Breast
+
+Market
+- 1x Chicken Broth
+
+Greengrocer
+- 1x Lemon
+
+Requires: Cookpot.
+
+### Döner
+
+INGREDIENTS
+Butcher Shop
+- 1x Ribeye
+
+Greengrocer
+- 1x Potato
+- 1x Tomato
+- 1x Green Pepper
+
+Requires: Döner Cooker, Döner Knife.
+
+### Eggplant Kebab
+
+INGREDIENTS
+Butcher Shop
+- 1x Ribeye
+- 1x Tail Fat
+
+Market
+- 3g Salt
+- 3g Chili Pepper
+
+Greengrocer
+- 1x Eggplant
+- 1x Green Pepper
+- 1x Lemon
+- 2x Parsley Pieces (from the Parsley Bundle)
+
+Requires: Meat Grinder, Mixing Bowl.
+
+### Meatballs
+- 1x Ribeye
+- 3g Salt
+- 3g Cumin
+- 1x Bread Crumbs
+- 1x Garlic
+- 1x Onion
+- 1x Tomato
+- 1x Green Pepper
+- 1x Parsley Piece (from the Parsley Bundle)
+
+Requires: Meat Grinder, Mixing Bowl.
+
+### Hotdog
+- 1x Sausage
+- 3g Chili Pepper
+- 3g Black Pepper
+- 1x Flour Pack
+- 1x Yeast Pack
+- 3x Eggs
+- 1x Potato
+- 1x Onion
+- 1x Butter
+
+Requires: Stand Mixer, Mixing Bowl, Electrical Furnace.
+
+### Liver Skewers
+- 1x Liver
+- 1x Tail Fat
+- 3g Chili Pepper
+- 3g Cumin
+- 1x Green Pepper
+- 1x Onion
+- 1x Tomato
+
+### Hamburger
+- 1x Flour Pack
+- 1x Ribeye Slice
+- 3g Black Pepper
+- 3g Salt
+- 1x Onion
+- 1x Yeast Pack
+- 3x Eggs
+- 1x Butter
+- 1x Potato
+
+### Other Recipes
+
+Coming as soon as I unlock them.
+
+Thanks to Prof. Avalanche for their excellent guide; all credit belongs to their effort. If this guide helps you, please support and rate it here. Enjoy the game.
+
+### Leave a Reply Cancel reply

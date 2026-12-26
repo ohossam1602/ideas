@@ -1,0 +1,137 @@
+     ?  og:image  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share-fb.jpg
+     ?  Animal Crossing™: New Horizons home page  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/global/logos/logo-acnh-en.png
+     2  Animal Crossing™: New Horizons home page  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/global/logos/logo-acnh-en-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/intro-character-1.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/intro-character-1-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/intro-character-2.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/intro-character-2-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/intro-character-3.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/intro-character-3-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/intro-character-4.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/intro-character-4-2x.png
+     ?  Player stands in front of new resort hotel built on the island's pier.  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/en/resort-hotel.jpg
+     2  Player stands in front of new resort hotel built on the island's pier.  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/en/resort-hotel-2x.jpg
+     ?  Player and Kapp'n stand in an empty room with blue walls and white flooring called the Seaside Room.  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/en/design-1.jpg
+     2  Player and Kapp'n stand in an empty room with blue walls and white flooring called the Seaside Room.  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/en/design-1-2x.jpg
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/en/design-2.jpg
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/en/design-2-2x.jpg
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/en/design-3.jpg
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/en/design-3-2x.jpg
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/en/design-4.jpg
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/en/design-4-2x.jpg
+     ?  Player comes across monkey tourist on the sunny beach.  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/en/tourists-1.jpg
+     2  Player comes across monkey tourist on the sunny beach.  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/en/tourists-1-2x.jpg
+     ?  Tourst says "I bet you live on this island, huh? I'm Simon. Good to meetcha!  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/en/tourists-2.jpg
+     2  Tourst says "I bet you live on this island, huh? I'm Simon. Good to meetcha!  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/en/tourists-2-2x.jpg
+     ?  Tourist says, "I've been itching to visit this place. That, or all those mosquito bites are finally catching up to me."  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/en/tourists-3.jpg
+     2  Tourist says, "I've been itching to visit this place. That, or all those mosquito bites are finally catching up to me."  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/en/tourists-3-2x.jpg
+     ?  Eight players wear matching outfits in the hotel lobby with display mannequins.  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/en/outfits.jpg
+     2  Eight players wear matching outfits in the hotel lobby with display mannequins.  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/en/outfits-2x.jpg
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/amiibo-chars.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/amiibo-chars-2x.png
+     ?  Player at hotel reception desk asks "Should I invite someone to the hotel using amiibo?"  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/en/amiibo.jpg
+     2  Player at hotel reception desk asks "Should I invite someone to the hotel using amiibo?"  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/en/amiibo-2x.jpg
+     ?  Logo for Animal Crossing: Happy Home Paradise DLC.  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/home/hhp-2.png
+     2  Logo for Animal Crossing: Happy Home Paradise DLC.  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/home/hhp-2-2x.png
+     ?  Crafting menu open to Wooden wardrobe DIY recipe. There is now an option to choose to craft more than one item at a time  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/en/craft-1.jpg
+     2  Crafting menu open to Wooden wardrobe DIY recipe. There is now an option to choose to craft more than one item at a time  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/en/craft-1-2x.jpg
+     ?  Ticket reward menu option to selection of special items: hotel mug, pennant, wall clock, towel rack, snow globe, blue te  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/en/hotel-tickets.jpg
+     2  Ticket reward menu option to selection of special items: hotel mug, pennant, wall clock, towel rack, snow globe, blue te  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/en/hotel-tickets-2x.jpg
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/coupon_deco03_pc.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/coupon_deco03_pc-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/coupon_deco04_pc.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/coupon_deco04_pc-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/coupon_deco05_pc.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/coupon_deco05_pc-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/cloud-top.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/cloud-top-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/cloud-bottom.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/cloud-bottom-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/dream-island-character-1.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/dream-island-character-1-2x.png
+     ?  Four different large-size island options including with rivers, non-terraformed, and terraformed with cliffs. Caption: C  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/en/dream-island-2.jpg
+     2  Four different large-size island options including with rivers, non-terraformed, and terraformed with cliffs. Caption: C  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/en/dream-island-2-2x.jpg
+     ?  Player dips into storage to see food options. Caption: Decorate with furniture and items you have in storage.  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/en/dream-island-3.jpg
+     2  Player dips into storage to see food options. Caption: Decorate with furniture and items you have in storage.  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/en/dream-island-3-2x.jpg
+     ?  Player stands at sunset on a warm day. Caption: Choose the time of day and the type of weather.  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/en/dream-island-5.jpg
+     2  Player stands at sunset on a warm day. Caption: Choose the time of day and the type of weather.  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/en/dream-island-5-2x.jpg
+     ?  Player selects animal residents from menu. Caption: Invite your island residents to visit your Slumber island.  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/en/dream-island-6.jpg
+     2  Player selects animal residents from menu. Caption: Invite your island residents to visit your Slumber island.  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/en/dream-island-6-2x.jpg
+     ?  Player digs in to terraform a river. Caption: Create and terraform your Slumber Island however you want!  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/en/dream-island-4.jpg
+     2  Player digs in to terraform a river. Caption: Create and terraform your Slumber Island however you want!  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/en/dream-island-4-2x.jpg
+     ?  Seven players work, relax, and hang out on a Slumber Island. Some players are activly terraforming while others rest or   ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/en/dream-together.jpg
+     2  Seven players work, relax, and hang out on a Slumber Island. Some players are activly terraforming while others rest or   ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/en/dream-together-2x.jpg
+     ?  Eight players hang out together on a beach, each enjoying a different activity.  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/en/dream-multiplayer.jpg
+     2  Eight players hang out together on a beach, each enjoying a different activity.  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/en/dream-multiplayer-2x.jpg
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/dream-island-character-2.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/dream-island-character-2-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/dream-island-character-3.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/dream-island-character-3-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/flowers-1.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/flowers-1-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/flowers-2.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/flowers-2-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/reset-character-1.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/reset-character-1-2x.png
+     ?  Video of Resetti's island reset service in action  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/en/acnh-microsite-thumbnail-resetti-service.jpg
+     ?  Inset of storage menu shows 4,961 out of 9,000 spaces are filled.  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/en/expanded-storage.jpg
+     2  Inset of storage menu shows 4,961 out of 9,000 spaces are filled.  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/en/expanded-storage-2x.jpg
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/collab-item-1.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/collab-item-1-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/collab-item-2.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/collab-item-2-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/en/nintendo-items.jpg
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/en/nintendo-items-2x.jpg
+     ?  Video of Nintendo collaboration items  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/en/acnh-microsite-thumbnail-nintendo-items.jpg
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/nintendo-item-1.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/nintendo-item-1-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/nintendo-item-2.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/nintendo-item-2-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/nintendo-item-3.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/nintendo-item-3-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/nintendo-item-4.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/nintendo-item-4-2x.png
+     ?  Lego brand logo  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/logo-lego.png
+     2  Lego brand logo  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/logo-lego-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/lego-item-1.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/lego-item-1-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/lego-item-2.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/lego-item-2-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/lego-item-3.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/lego-item-3-2x.png
+     ?  Video of Lego collaboration items  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/en/acnh-microsite-thumbnail-lego.jpg
+     ?  Logo for the Legend of Zelda  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/logo-zelda.png
+     2  Logo for the Legend of Zelda  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/logo-zelda-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/image-zelda-1.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/image-zelda-1-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/image-zelda-2.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/image-zelda-2-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/image-zelda-3.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/image-zelda-3-2x.png
+     ?  Video for The Legend of Zelda X amiibo collaborations  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/en/acnh-microsite-thumbnail-zelda-items.jpg
+     ?  Mineru character says, "I never through a visit to a campsite of all things would change my life.  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/en/zelda-items.jpg
+     2  Mineru character says, "I never through a visit to a campsite of all things would change my life.  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/en/zelda-items-2x.jpg
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/characters-zelda.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/characters-zelda-2x.png
+     ?  Logo for Splatoon series of games  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/logo-splatoon.png
+     2  Logo for Splatoon series of games  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/logo-splatoon-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/image-splatoon-1.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/image-splatoon-1-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/image-splatoon-2.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/image-splatoon-2-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/image-splatoon-3.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/image-splatoon-3-2x.png
+     ?  Video for Splatoon X amiibo collaborations  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/en/acnh-microsite-thumbnail-splatoon-items.jpg
+     ?  Cece and Viche from Splatoon series visit.  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/en/splatoon-items.jpg
+     2  Cece and Viche from Splatoon series visit.  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/en/splatoon-items-2x.jpg
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/characters-splatoon.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/characters-splatoon-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/amiibo-1.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/amiibo-1-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/amiibo-2.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/update-3-0/amiibo-2-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/global/shell.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/global/shell-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/global/shell-2.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/global/shell-2-2x.png
+[136 pictures; fetch good ones with: gm add NNN https://animalcrossing.nintendo.com/new-horizons/update-3-0/ ADDRESS ...]

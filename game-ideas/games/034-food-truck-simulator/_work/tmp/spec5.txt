@@ -1,0 +1,126 @@
+@@@FILE 08-what-players-liked.md
+@@@OLD
+- **How often:** about 270 of 799 positive reviews say that the kitchen work is fun, in calm or in hectic words (points 2 and 4 are part of it); also many negative ones ("7/10 before sushi", N106).
+@@@NEW
+- **How often:** about 270 of 799 positive reviews (all with usable text, 91 of them 25 characters or fewer) praise the cooking or call the game fun or relaxing (rough tally; it takes in much of point 2). Many negative ones like the cooking too ("7/10 before sushi", N106).
+@@@END
+@@@FILE 08-what-players-liked.md
+@@@OLD
+mild time pressure that never really punishes: guests don't leave, money still comes.
+@@@NEW
+mild time pressure that hardly punishes: nobody shouts at a late order (GameSpew) and money still comes. Whether guests can walk off is open (CD-Action says an annoyed one can; see 01, section 11).
+@@@END
+@@@FILE 08-what-players-liked.md
+@@@OLD
+- **How often:** five reviews (P467, P545, P559, P704, P721), but these are the warmest texts.
+@@@NEW
+- **How often:** five reviews (P467, P545, P559, P704, P721), but these are the warmest texts.
+- **Reason:** new things come one at a time (P467), and the small steps by hand fill the whole attention (P545 compares it to popping bubble wrap; P704 was held by the hectic pace), so little room is left for other thoughts (our view).
+@@@END
+@@@FILE 08-what-players-liked.md
+@@@OLD
+Even the hardest critics praise the same thing as the players: the kitchen. Driving
+@@@NEW
+The harshest critics are split on the kitchen. Destructoid (3/10) praises the hands-on cooking. Prima Games / PC Invasion (4/10) calls "the actual cooking" another awful thing about the game, above all the forced cutting and the spoiling left-overs. WayTooManyGames (3/10, Xbox One) finds that the gameplay cycle "just isn't fun. Or even functional." Driving
+@@@END
+@@@FILE 08-what-players-liked.md
+@@@OLD
+| 1 | cooking loop | 270 |
+@@@NEW
+| 1 | cooking, fun, relaxing | 270 |
+@@@END
+@@@FILE 08-what-players-liked.md
+@@@OLD
+publish a list "you asked, we did".
+@@@NEW
+publish a list *you asked, we did*.
+@@@END
+@@@FILE 09-what-players-disliked.md
+@@@OLD
+stands in one positive review in seven languages (P176).
+@@@NEW
+stands in one positive review in eight languages (P176).
+@@@END
+@@@FILE 09-what-players-disliked.md
+@@@OLD
+one button "bring all for this order".
+@@@NEW
+one button *bring all for this order*.
+@@@END
+@@@FILE 09-what-players-disliked.md
+@@@OLD
+one button "throw out everything bad".
+@@@NEW
+one button *throw out everything bad*.
+@@@END
+@@@FILE 09-what-players-disliked.md
+@@@OLD
+- **What exactly:** several clocks, no pause, no difficulty choice, the hero shouting "hurry up".
+@@@NEW
+- **What exactly:** several clocks that can't be stopped while you serve (orders can't be paused, P561; the game itself can, N33, P461), no difficulty choice, the hero shouting "hurry up".
+@@@END
+@@@FILE 09-what-players-disliked.md
+@@@OLD
+- **How often:** 38 negative reviews, ten of them because of the number keys at the sushi board.
+@@@NEW
+- **How often:** 38 negative reviews, ten of them because of the number keys at the sushi board.
+- **Reason:** the game is laid out for one way of holding it (mouse in the right hand, keys under the left), with keys that were fixed or awkward (Tab, arrows, number block: N22, N91, N313) and a gamepad only half supported (N160, N311), so whoever plays another way is stuck. Keys also change between tasks without a hint (lock: space bar; tyres: left mouse button, P77).
+@@@END
+@@@FILE 09-what-players-disliked.md
+@@@OLD
+- **How often:** 17 negative reviews.
+@@@NEW
+- **How often:** 17 negative reviews.
+- **Reason:** freshness is off through the whole guided lesson and switched on with free roam (`098-free-roam-mode-card.jpg`; P691), so stocks bought ahead are lost, and spoiled goods go into the bin one piece at a time (N87, P259): the rule punishes planning and turns play into clearing out.
+@@@END
+@@@FILE 09-what-players-disliked.md
+@@@OLD
+- **How often:** 15 negative reviews, nearly all from the first two weeks: six Chinese, four Russian, three Turkish, one Brazilian, one German.
+@@@NEW
+- **What exactly:** languages offered at launch showed broken or missing text: missing or garbled Chinese subtitles (N5, N33, N63), untranslated and garbled lines (N27), a Turkish or Brazilian setting that did not change the text (N9, N15, N69), clumsy Russian (N65, N111), faulty German (N218), Chinese text that says master where the voice says "sensei" (N204).
+- **How often:** 15 negative reviews, nearly all from the first two weeks: six Chinese, four Russian, three Turkish, one Brazilian, one German.
+- **Reason:** the languages were sold before they worked: the hotfixes of 16 and 21 September 2022 then repaired fonts, missing strings and most languages (Steam news), after many had already complained or asked for their money back.
+@@@END
+@@@FILE 09-what-players-disliked.md
+@@@OLD
+- **What exactly:** voices far too loud, a phone that rings without end since 2023, repeated comments of the hero.
+- **How often:** 13 negative reviews.
+@@@NEW
+- **What exactly:** voices far too loud, a phone that rings without end (added by an update after launch, there by July 2023), repeated comments of the hero.
+- **How often:** 13 negative reviews.
+- **Reason:** the sound mix was wrong from the first day (voices far louder than the rest: N1, N11, N159); players who wanted the ringing off found no switch but all sound (N290, N382, N393); and the hero's lines also come when nothing happens (N87).
+@@@END
+@@@FILE 09-what-players-disliked.md
+@@@OLD
+- **How often:** 9 negative and 4 positive reviews; prestige 2 and 3 and the Italian District are the usual ones.
+@@@NEW
+- **What exactly:** achievements stay locked although the task is done: prestige levels 2 and 3 (N278, N293), the Italian District (N213, N402), the gold challenges (N293).
+- **How often:** 9 negative and 4 positive reviews; prestige 2 and 3 and the Italian District are the usual ones.
+- **Reason:** after the story the achievements are among the few goals left (N402), and some checks fail in the story mode: those can then only be had by doing the thing again in the sandbox (N402), so a finished task counts for nothing.
+@@@END
+@@@FILE 09-what-players-disliked.md
+@@@OLD
+- **Reason:** careless mixing of cultures looks like contempt to those who live in them.
+@@@NEW
+- **Reason:** careless mixing of cultures looks like contempt to those who live in them.
+- **Quotes:** "Sell Sushi in China Town is none sense." (N342). "The character of Hurricane Master is obviously of Chinese descent, but he actually teaches sushi making?" (N84).
+@@@END
+@@@FILE 09-what-players-disliked.md
+@@@OLD
+- **How often:** 21 reviews, 13 negative and 8 positive.
+@@@NEW
+- **How often:** 21 reviews, 13 negative and 8 positive.
+- **Reason:** money has one use, buying: goods, looks, and devices that only save gas (P528). Nothing else costs money for good (no running costs, staff or second business), and devices are cheap (a better fridge 50 $ where a job pays about 200 $, N90), so all is bought within hours (N28: 5.6 hours).
+@@@END
+@@@FILE 09-what-players-disliked.md
+@@@OLD
+48 of the 1,353 reviews come from people who returned the game
+@@@NEW
+53 of the 1,353 reviews (48 of the 1,207 with usable text) come from people who returned the game
+@@@END
+@@@FILE 09-what-players-disliked.md
+@@@OLD
+- August 2023: sushi a little easier, but a phone that never stops ringing (N290, N382).
+@@@NEW
+- Some update between launch and July 2023 (which one is not known) added a phone that never stops ringing (N33, N290; still met in April 2026, N393). It was not the update of August 2023, which came after N290 and made sushi a little easier.
+@@@END

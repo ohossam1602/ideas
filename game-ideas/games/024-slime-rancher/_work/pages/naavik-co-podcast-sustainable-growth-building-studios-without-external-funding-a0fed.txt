@@ -1,0 +1,426 @@
+ADDRESS: https://naavik.co/podcast/sustainable-growth-building-studios-without-external-funding/
+READ ON: 2026-12-25
+
+# Sustainable Growth: Building Studios Without External FundingExpandExpandSearchToggle MenuKalie MooreAlexandra TakeiDevin BeckerDevin BeckerKalie MooreAlexandra TakeiExpandExpandSearch
+
+For the first time in Naavik’s history, we’re excited to bring a live audience show experience to air! At GDC, host, Alexandra Takei, Director at Ruckus Games, sat down with Nick Popovich, CEO and Founder of Monomi Park, in San Francisco for a conversation centered around “doing it all yourself” in the indie games market — no external funding, crowd financing, or publishing support.
+
+In 2014, Nick and his co-founder decided to start a studio and launch Slime Rancher in 2016. They sold 10M units over the following decade, grew from 2 to 45 people, launched a second game into early access, and have begun working on an entirely new IP.
+
+Today’s conversation explores how Monomi Park thinks about studio culture, growth, crunch, and innovation — plus how to get players to notice your game, buy it, and play it repeatedly. This episode also includes our first ever live audience Q&A and is a must-listen for any founder looking to make it independently.
+
+We’d also like to thank AWS for Games for making this episode possible. AWS for Games aligns purpose-built game development capabilities — including AWS services like Amazon GameLift as well as solutions from AWS Partners — to help game developers build, run, and grow their games. For more information, visit https://aws.amazon.com/gametech/
+
+This transcript is machine-generated, and we apologize for any errors.
+
+Alex: What's up everyone, and welcome to the Naavik Gaming Podcast. I'm your host, Alex, and this is our Interview and Insight segment. But if we sound a little bit different today, it's because today's conversation is extra special. We are, my guests and I, and several amazing audience members, are here live in San Francisco in March of 2025.
+
+Yeah. Casting in from the Hatora Hub. Shout out to those guys, to Gabby specifically. Thank you so much for organizing all the logistics, the mic crew, the cameras. It's honestly been a tremendous amount of effort and an amazing opportunity for us at Naavik to do our first ever live audience show.
+
+And thank you to the audience for being here, I know GDC is a very busy schedule, with lots of conflicts and so, I'm honored that you decided to join Nick and I today. We're gonna drink straight from the fire hose. So I'm looking kind of nervous, to be honest. I've never done a live show before, but my guest, Nick, has spoken at GDC multiple times, and so, Nick, how are you feeling this, uh, lovely afternoon?
+
+Nick: This, this would be a great time for me to, like, stammer and not know how to speak in public after that intro. I'm doing, I'm doing great. Thank you very much. It's, it's always great to come down to GDC and, you know, have these conversations with the same group of people that happen once a year or twice a year.
+
+It almost feels like you're, like writing letters to people back in the old days. So yeah, it's a lot of fun.
+
+Alex: Yeah, it's terrific. Yeah, I think GDC is such a great place for the industry to come together. And you're so seasoned at GDC, and so I kind of feel privileged to be sitting with you here today.
+
+And I'm exuberant to have a conversation about what I think people think is the epitome of studio foundership. And to set some context, Nick is a founder of a very successful indie studio. He's spoken at GDC multiple times. He founded Monomi Park in 2014, and their debut IP, Slime Rancher. Sold 10 million units on Steam.
+
+Woo! Slime Rancher 2, which came out in 2022, sold around 1.6 million units and the franchise has over 20 million players. Wow. We should give that definitely a hoorah. Most of this entirely DIY, no external financing from venture, no publishers, no VC, no crowd financing, no marketing support, and very few or to none peripheral external development.
+
+I think you said at some point you had some support on physical disk distribution.
+
+Nick: Yeah, we partnered with Skybound for Xbox One and PS4 distribution.
+
+Alex: Yeah, but in suffice to say, you know, in a market today where funding is retreating as VCs realize that the asset class might not be worth the squeeze, and publishers are kind of recalcitrant to bet on anything new, I find our conversation to be pretty timely and topical.
+
+And so we're going to get right into it. We're going to be doing around a 45 minute conversation and fireside style and then we're going to open it up to audience Q&A. So start thinking about some questions that you might want to ask Nick. And let's roll. So, the first thing I'd like to do is, we're going to go through a brief history of Monomi Park.
+
+Take me back to 2014. Who are you then? And why did you start a video game studio?
+
+Nick: Well the person I was at that time was, was very tired. I had worked for about 10 years making MMOs at a company called Three Rings Design. They are wonderful and I owe my entire career to those folks. And, one of the OG indie developers, like, making indie games, at a, at a, a, a bigger scale, in 2000, you know, when there was like four people doing that.
+
+So it was a, it was a real privilege to be a part of that, and I got to see, you know, kind of how the sausage was made, and I'm one of those like space aliens that knew what they wanted to do when they were five and like stuck with it and so it was always in my head that I was going to start a game company.
+
+And so I led development of a game called Spiral Nights there Sega was going to publish us then they bought us and then I knew it was time to go when it was time to make another game And so it was just that that was it. It was like a foregone conclusion. It wasn't really a confluence of things. I just, I just left the company and started my own thing.
+
+Alex: So, you said you were, you were, you were very, you were very stressed then. And you, but you knew what you wanted to do. You wanted to start a game studio since you were five. I'm curious, did you start it with founders? And who did you start Monomi Park with?
+
+Nick: Yeah, so, what first happened was I watched Netflix for two weeks because I hadn't taken a vacation in ten years.
+
+And, and then I really googled how to make a game in Unity. What, what we had been doing at Three Rings was all in house tools. And so, I didn't, I knew how to make games and I had a taste that I had developed, but I did not know how to code, I come from an art background, so I just cobbled some scripts together and got the idea for Slime Rancher and presented it to the other co founder of Monomi Park, Mike Thomas, who I coerced into joining me, and then we began the company that summer, officially, yeah.
+
+Alex: And what was his background?
+
+Nick: He's an engineer.
+
+Alex: Yeah.
+
+Nick: We worked alongside each other for almost 10 years, but not really ever together. But we, walk to and from the train Caltrain, right down the street. We walked to and from there for like nine or 10 years. So I got to know him really well, you know, as a person.
+
+Alex: Yeah, yeah. And I think actually one of the most interesting things that you shared with me, when we were working together. Chatting and prospecting and seeing whether or not this episode could come together Was your slow growth model to scaling this studio? So over the course of 10 years you grew from two people you and that co founder to 45 Most studios do this sometimes today in three months Walk me through your approach to growth Specifically, how did you know?
+
+Growing the team was necessary and how did it change over time?
+
+Nick: Yeah, so, a note about the 45 people even, You know, a lot of that is fairly recent. So we shipped Slam Rancher 2 in 2022 with like probably around 22, 23 people. So we've, we've grown a little bit since then. But really, uh, I, at Three Rings, I learned how you just grow slowly and you, you, like we, we made an MMO of that Spiral Knights game I mentioned was like.
+
+A team of like seven at its core and you know, we were competing for like mmo of the year and everything else Like like the best of them so you can do it, but in terms of how we grew slowly it was basically a commitment to stay as small as possible for as long as possible and reach a I call it kind of like a requisite pain threshold before you're willing to hire for something.
+
+So, you're doing that thing, and you want to stop doing that thing, or you want to be able to delegate it, and you just keep doing that thing until it's so painful you say, Alright, no, this is definitely, there's a job here for that. Yeah.
+
+Alex: I, I kind of want to dig a little bit deeper there because there's this phrase that says like, you know, you want a staff, you want a staff to trough, not staff to peak.
+
+And you want your team to flex to peak. When you say it's so painful, what is, describe a little bit more about what that might mean? Because I think that for maybe a lot of people who want to start their own studio here or are currently entrepreneurs, you know, that, what is the appropriate level of pain threshold?
+
+How long should that be going on for? You know, for some people, it just might be like, Oh my god, I've been so overwhelmed for a month or two. Definitely need an extra head count. So What was that for you guys?
+
+Nick: Yeah, so, I think there's a difference between, something being painful in your work and something that's, like, bleeding you out.
+
+You know, if you're spending half of the time doing your social media or whatever, uh, then that is a job that should be done. If it is just something that is annoying, you know, bringing someone on board, at least, In the old days, having them move across the country potentially and like, change their life for this job that you've carved out.
+
+That's a huge responsibility for you, the person who's hiring them. Like, at Monami Park, we always say, like, this is gonna sound a little creepy, but we don't mean it this way, is that we hire for life where we don't expect anyone to stay with us forever. But on our end, it is our responsibility to make sure that they have a job forever, so long as they're doing their job and everyone's happy.
+
+So that's one of the reasons for the slow growth, is like, you have to figure out how this person fits forever. And then additionally, you have to adapt to all of a sudden there's a new appendage on this monster. And so you don't want to have too many of those at once. You know, you have to, you have to go slowly and integrate them into your company culture and make them ultimately like an advocate for your company.
+
+So when you bring on the next person, that process is smoother.
+
+Alex: That's really interesting. And I guess like, you know, to that point of this is a job, Monomi Park is a job forever. And you actually mentioned this example that I'm spending 50 percent of my time doing social media, that might be a job that someone else should do.
+
+You know, you're a team of around 45 now, I'm curious, what percent of the team today are direct developers? And how especially did you know when was the right time to spend? Capital on a non development head when a lot of times at a studio that stuff that social media or finance or partnerships might just get distributed amongst the developers themselves.
+
+Nick: I think we have a perspective at our studio, and perhaps this is being ignorant, but like, everyone's a developer. Like, as far as I'm concerned, everybody at the studio is a developer. Everyone gets in the credits. Like, everyone's doing something that is allowing, in our case, Slime Rancher to exist.
+
+So, a job is a job. If there, if it's necessary for the company to run, that office management is a thing or, you know, customer service folks or it doesn't, whatever, that is necessary for us to function as a studio. So they're part of it. There is no sort of separation at, at our studio anyway.
+
+So it, it, it becomes,that's not even like really to make a point so much as like. It becomes much easier to think about adding people to your company in that way versus trying to determine, like, how, how much of a force multiplier they're going to be at, at the end of the day, how many commits are made or something like that, like, that, that's, that you're I feel like that's, that's almost like a little too clinical.
+
+You have to, you have to think that anybody that you're bringing on board is solving a problem for you because it was painful a moment ago. You know, there's that pain threshold. So they're, they're, they're doing their part and they're, they're part of what makes this ship keep going. I see. Okay.
+
+Alex: So for you, I mean, obviously a lot of big gaming companies, you very much think of it as like your game development team and then you have SGNA, and for you guys, you don't think about it that way at all.
+
+Everybody is core to the product, and I really liked that vision. And I think it's also, you know, probably lend itself to building a very strong. Studio culture and so can you tell me a little bit about actually how the studio work together every day, you know, you told me that you're these lights launch slime rancher one with around like maybe somewhere like 23 people or something like that Some measure one.
+
+Yeah. Oh, no, so I measure one. We launched with two people slime. I drew one you wants with two people Okay, never mind And then slime rancher two you watch with 23 people, right? For the development process of this game, how can you tell me a little bit about how the studio worked together? One of the things you mentioned to me was that you guys never crunched, and I think that's a pretty rare thing in game development to never crunch.
+
+How did you guys Successfully avoid crunch?
+
+Nick: Well, so crunch being this like, you know, sustained over time and it's enforced and that sort of thing. Like, yes, we've, we've never done anything like that. And I think one of the reasons is we never did from the beginning. So when Mike and I founded the company, we were getting some art support from our friend who was our first hire after we shipped.
+
+We didn't crunch either. We worked, we shipped Slime Rancher in 18 months from the beginning working nine to five or 10 to six really. And, he would just show up at my apartments and we'd go in the spare bedroom and work and we'd take lunch together and like watch Netflix. Then we'd get back to work and we just had a very normal life.
+
+And so. My point is that it's really hard to change once you've created some muscle memory in your company. So I think it's pretty normal to say we're going to be a scrappy startup. And for now, we're just going to hire all our friends who look like us. And then later, once we have money. Then, then we'll diversify.
+
+And right now we're going to work our asses off, but it's just till the product ships. And then suddenly we're going to stop behaving the way that we've been behaving for two or three years. You know, like that's really difficult to do. It's ingrained in your culture at that point. So we wanted to make sure that the expectation at our studio is.
+
+You know, there is no overlord telling you this has to get done, figure it out, like we'll figure that out. It makes it very difficult though because you have exactly like one dial that you can turn when things aren't working out after you've like cut down to phone and that's just to delay. And that's it, that's all you can do.
+
+Like development almost becomes kind of boring in that way from like a strategic standpoint because there's very little that you can do overall.
+
+Alex: I see. That's definitely an interesting and very different approach, I would say, than, because I think a lot of times you, there is that strategic forcing function.
+
+We need to ship in Q3 of 2020X because If we don't make that date, then perilous things will happen afterwards, or if we're too early, perilous things will happen in the beginning, And so it's an interesting approach of the preservation of your guys culture, which is how you were, how you started, that kind of creates that environment such that you're never going to bend that rule, because that's just the way that you started.
+
+I find it really interesting that you kind of mentioned that malleability about only until then, and then we'll change. Definitely something to think about from the, from the game development side, and if you're ever starting a studio, the foundation that you kind of start with. But I kind of want to shift gears a little bit.
+
+Thank you for sharing a little bit about Monomi Park's foundation, the team, the studio, the culture. But I want to talk about launching your very first game. So, Slime Rancher 1 I believe launches in 2016. It's your first title. And you're sitting there in 2016, and this entire time you've been doing stuff on your own, and I'm curious, did you ever think about finding a partner for distribution?
+
+Nick: No. We knew that we had enough to, you know, ship it comfortably. We had, uh, both of us, had savings, and we felt like if we were gonna do something. I think partly because we had come from a company that was independent for, you know, a very long time. We felt like it would be most valuable if we owned everything, whatever art that we're creating, that that's ours.
+
+It wasn't until after we had it that we then started looking at like games with gold stuff and the sort of opportunities that you get once you have a game, but we were pretty, pretty fixed on the idea of, you know, just doing it ourselves. And I think partly is, almost all of my career, I never had that experience.
+
+So I, I didn't even know how to work with a publisher. I still don't. But, so it, it just seemed very foreign to me like that, that, you would do that and I totally understand why folks do that, but the same reason that, like. I was originally using the Mac or the PC that I was using. It's just what you were used to, you know.
+
+So, um, I think that's, that's where all of that came from and we wanted to stay independent.
+
+Alex: Yeah, and you also mentioned something pretty funny the other day when you said, I think, quote, I had never worked with a partner that was a force multiplier, end quote, which I think obviously also kind of sets your, sets your expectations for what you're, what you might be getting out of a partner.
+
+And, you know, so, okay, so you decide that you don't want to work with anybody, and in 2019, at GDC, you did a talk called, Making Games That Stand Out and Survive, and your punchline of that talk was something like, Getting people to notice your game, buy it, and play it repeatedly. And so in a few maybe brief words, can you give the high level points that you made, In that talk, that, for teams that want to accomplish this, and how you applied that to Slime Rancher 1, especially given that you were independent.
+
+Nick: Yeah, sure. So I think, obviously things change rapidly, and so I don't even know how much of, of those talks are relevant, but I know that some of it still is. Certainly, the idea that, uh, I know this seems very basic, but like, that someone sees your game and wants to play it at the end of the day, and like to unpack that a little bit, they're seeing something that That catches their attention in some form, but most importantly, they feel like there is more to it than what they are seeing there, and they want to engage with it to find that out.
+
+So I think a lot of times I see, and in this talk it was about, like, basically think about your game as a GIF. Which is not giving audio it's due but just assume someone's looking at it on social and they don't have audio on. It's seeing, can you encapsulate your game in a, such a short form that it does those things and someone still wants to engage with it.
+
+And I should say, and I should have said this at the top of everything, this is specifically how I make games. This is not like how everyone makes games. I have some very successful friends that Would never follow my any of my advice because their games just don't function that way. That's awesome I only have my own experience to offer up here, but I tend to make games that are kind of nintendo like, I like to think we make at Monami Park Nintendo like things on PC as a starting point.
+
+And so, having something that teases the, the viewer and demands more is great. I was saying earlier, like, I see a lot of really wonderful indie games all the time that, You, you, you go, oh my gosh, that's such an inventive mechanic, and then you watch like 10 seconds of it, and you're like, what else is there to it?
+
+And that's so unfair, but that's what everyone's doing. You know, like, so you have to, there has to be something about it. It couldn't even be the presentation of it. It's this thing that is interesting, and it's got unexpectedly a gothic horror presentation or something. You go, well, I need to know what that's all about.
+
+Like, if you remember seeing inscription for the first time, if that was presented as like a cold sort of deck of cards in front of you and had none of that backdrop, you'd go, okay, well, it's a some sort of deck builder game or something like that. But there was just so much more immediately. It, it created a mythology to the viewer.
+
+And I think that's, that's what made it such a hit or one of the reasons anyway.
+
+Alex: Yeah, I think you had mentioned, like, trying to get your game into a 50 to 30 second GIF, to kind of capture and, and bring in the player, right? And then after that, you know, there's this phase, okay, I've noticed the game, but how do I get them to play it?
+
+And so, sorry, I skipped, I skipped a beat. How do you get them to buy it? And then how do you get them to play it repeatedly? Can you walk us through some of your thought process around those two pillars?
+
+Nick: Yeah, I mean, how, how you get them to buy it, you know, that's tough, I think, I think, I don't even know if I, I outlined so much of that in the talk of, you know, the, the, how you then get them to transact, but obviously point them towards the, the store that it's on, or point them towards a wishlist, my God, like, Indies have links to a wishlist and a store page in the, like, Tweet or whatever it was that's like doing the numbers the follow up reply.
+
+That's like, oh, and by the way If you could be so kind please wishlist it like no one sees that so like give them an action item um, but how you get them to keep playing it and again, not every game is going to do this, but can you have an environment in your game. I don't, it doesn't even need to be literally an environment, but some sort of platform within it where you can kind of rest and re engage with the game at a higher level.
+
+So like you're, you're returning, I call it home but you're returning back to this sort of lower stakes but still rewarding aspect of the game. And there's a bunch of different examples across a bunch of different games that do that. But it's, if you think about a player like, oscillating their experience between high risk and high investment and then relax, and then high risk and high investment and then relax.
+
+It could be the boss fight, whatever it is, you have to like, dump them back into someplace that isn't Netflix, or their phone, or something. You have to let them stay in the game, and this isn't anything creepy, like you're, this isn't so they can do microtransactions and everything. This is just so they're still playing your game, and they might finish it, and they might review it positively because people that do that tend to review it more positively.
+
+So you're just trying to foster a more emotionally positive relationship with your customer by doing that.
+
+Alex: Okay, so you talked about these couple of principles for Slam Rancher 1 specifically, how did you tie up these tactics? Like, kind of operationally, right? So, like, for Slime Rancher 1, what was the 15 to 30 second gif for Slime Rancher 1?
+
+What was the, he needs a pulse to survive, what was the unique home, Frick Shit Kills?
+
+Nick: Yeah, so the, the gif was easy. Nothing at the time looked like Slime Rancher, and the other decision that we made. So, with Slime Rancher, part of the fun of the design was, every time I like to make a game. It's stuff that I've never done before.
+
+I never made a first person shooter. I never made a farming game I don't really like farming games that much never done anything weird with physics all that so it was like it was a fun challenge But we knew that social was things streaming was the thing all of that. So, slime rancher is an inverse first person shooter.
+
+In a, in a first person shooter, you're looking at a subset of the screen as information travels away from the view plane and you're tracking that information, slime rancher, it's in reverse. So information is traveling towards the screen and it's getting bigger and brighter and more friendly to things like social.
+
+And so that, yeah, the next part was keeping them in the game, and Slime Manager never really stops. It just, it's just a platform for which you can continue to do the thing at, at your, your, your leisure. And so, one of the reasons that was fun was I had just come from MMOs where you're trying to hold on to customers in very specific ways and you're trying to get them to always reach for the next thing and the next thing and the next thing.
+
+And in Slime Rancher, we just put all the things out there in front of you and said go get them. We're not really particularly going to stop you from doing it. There's no like invisible walls or anything like that. It was like completely liberating to do that. And then what was the last part? I'm sorry.
+
+Alex: Ah, the, the friction kills. You need a home.
+
+Nick: Yeah, yeah. So Slime Rancher is almost like pure home. Any time you want, you can stop doing what you're doing, the game will not punish you, and you can just go do something else, and I love that. So, anymore, for me at least, it's the highest level of friction in games is, for me, is when agency is taken away from me.
+
+So I don't like, I don't like cutscenes that all of a sudden happen out of nowhere and everything, like, I don't like tutorials that are telling me, like, I can only do this limited subset of actions right now. So, Slime Rancher's tutorial, Slime Rancher 1's tutorial is like 15 seconds long or something like that.
+
+Alex: Suffice to say you're not playing any JRPGs.
+
+Nick: Yeah, I used to love them, and I, every time I try and play one now, I, I can't, I can't take it, unfortunately. And it's, it has, Everything to do with my lack of patience, as the person I am, and nothing to do with the quality of those games, but I'm just a different person now.
+
+So yeah, like, Slime Rancher basically lets you exist in its world, and just be, and things will keep happening. So it, it doesn't like the world doesn't revolve around you. The world just keeps happening. So even if you do stop, stuff will pop out of the environment and little dramas will play out.
+
+And that's really important, because we've found, especially with two people just like to be in the world. And we've invested a lot in features that support it. That particular behavior.
+
+Alex: Yeah, these like small tidbits of delight of walking around the world and something just exciting happens. But okay, so Slime Rancher, you've done all these things, you know, to get people to buy it, to get people to notice it.
+
+You know it's, you said, it's visually nothing ever looked like it. It was an inverse shooter. You created a place of home where people can just relax and be themselves and explore. And the game sold 10 million units, right? Kind of a huge indie darling success. But when was the beacon moment that you knew it was working?
+
+,You know, you sold 10 million units over a period of time. Was there a point in time when you had first released it? Was it a month after, six months after, a year after where you were like, this is working? We have something really special here.
+
+Nick: So I, I knew that, obviously I didn't know the success of it, but I knew we had something in the prototyping phase, because the way that we prototype stuff at Monami Park is we, it's not a vertical slice, and it's not like all the features, but, GraveOxt or whatever, we, make a simplified version of the game that we're trying to make, like the core loop, and , and then we package it almost as a, as a game, there's like a, a title screen, and there's a, a, an end point, you can play it again, and once we had our version of that for Slime Rancher very early on, and it was fun, and people wanted to keep playing it, and they give you feedback of like, I just wish there was more slimes, or I wish there was more, Places to explore, you know, like from here, you're building on bedrock and any features you add to it, you know, like, um, I, everyone makes games differently.
+
+So this is not judgment. This is my own terrible fears about development. I never want to be in the situation of saying, I bet you when we add crafting, it gets fun. I bet you when, you know, we're finding the fun, which is a very common game dev thing. Super fine to do in my opinion when you're prototyping.
+
+When there's 12 people working on it and collecting paychecks and you're still, like, finding the fun. To me, that's, like, nightmare scenario. So, like, I never want to be in that position. I know plenty of successful games have come out and will come out this year that did just that. I just, I, I can't do that because of the way that we run our studio.
+
+It's like, every night I go to bed and I think of there's 45 families, well technically 44 because I'm one of them but mine included. 45 families, like, tethered to Monami Park. And they're their own families, by the way. We are not a family as a studio. That's creepy. So I don't like that. There's not 46 families.
+
+It's just strictly only 45. Yeah, I always like to think of Monami Park as a town. Where, you know, a town is nothing. It's a, it's a charter, right, at the end of the day. And then people show up and a bakery forms and there's like really good croissants there. And then there's like a coffee shop and a library and an awesome park.
+
+And like, it becomes a more interesting place where people are moving about and doing things. But Definitely not a family. So anyway, back to prototyping. Following that, after we released, that beacon moment was I was having dinner with my wife and I was like looking at my new best friend of like Steam activations and purchases and I was going like I thought something was wrong, like, I was like, I, oh, I think we, you know, I think it all just paid for itself and, you know, wow, that's wonderful.
+
+It was just amazing. Yeah, so, it was, we definitely, like, got in, I feel like, right at the end and I'm, you know, making gains is mostly luck and privilege and all of that other stuff. And I feel like it was like Indiana Jones getting his hat at the very end because we got in like right as Steam Greenlight closed.
+
+So I feel like we got extra attention from Steam as a whole as a result of being part of that process and now it's just, it's way harder. But also easier in some ways, so.
+
+Alex: Yeah, and I kind of want to, I want to talk about that part specifically because a lot of the things that you shared in that talk about, you know, getting people to notice your game, and making games that stand out and survive.
+
+Attention spans black hole games, right? Well, attention spans today are even shorter than they were in 2019. Black hole games are even more black hole y, I guess. More games come out on Steam every day than they did in 2019. And so, how are you guys thinking about your gaming strategy now? You know, versus then in 2019.
+
+How are you keeping Slime Rancher relevant?
+
+Nick: Yeah, that's a, that's a great and somewhat spooky question. It is hard, I thought that once we did what we did, you would, like, you've arrived, and then when you do your next game, you don't have to worry as much. And now, things are so, there's so much stuff out there that you have this fear, just like before you ever released your first game again, every time you're thinking about releasing another.
+
+The good news though, is that, with that, is more people than ever before playing games. And, you know, Valve says themselves, like, when someone comes out with a, Earth shattering hits on steam. It, it like creates a ton of customers and they're not going to play that game forever. So you have that on your side.
+
+And I think when we're thinking about our strategy, we're trying to Be as friendly and as respectful to the customer's time as possible So when we're structuring our early access knowing that people have these shorter attention spans and only so much time for stuff. You know, we ensure that our content updates as we are going through like right now on Slime Rancher 2 With still an early access, we ensure that if you return to it after being away from it, because of new content updates there, that there's nothing that disrupts your previous experience.
+
+So, it's, I always like to say, like, it's like coming back into, like, a warm bath, you know, like, it should never be, like, Well, weapons don't work that way anymore, or you lost your save file, or whatever, like, maybe that's necessary, but that's friction, that's a lot of friction. And the other thing is those black hole games that you mentioned, I don't know if anyone ever wants to go into a black hole, they just find themselves in them, at least they do in movies.
+
+And so, similarly, I think with a lot of games, and maybe this is my own experience, and the experience of people that I talk to, those games that almost forcibly demand your time Through FOMO and other things you eventually develop a negative emotional relationship with it and you quit in anger You know, I've had that experience.
+
+Yeah. Yeah, so someone from I think it was from Maybe Bioware a long time ago. I've never forgot this. I just unfortunately cannot remember who said it Said let them quit your game like that's and we've we do that at Monami Park We want you to quit when you're done because otherwise you're gonna play more It's like eating too much candy.
+
+Like eventually it makes you sick and you start resenting the candy. And so We want you to leave a good Steam review and have a positive relationship with your game We'll do our part that when you come back, it'll be like you never left, and where you pick up is where, like, where the content ended is where it begins now.
+
+And so we want you to just come back. And so if you have ways to let folks disengage for a while from your game and create opportunities for them to come back, you have customers over a much longer period of time, who leave more positive reviews, and we definitely see that with our metrics.
+
+Alex: Really interesting.
+
+Yeah, it's definitely a very different strategy from what I think a lot of gaming companies Actually aspire to do right. I think a lot of from the investing side. Everybody's concerned about retention upon launch retention, retention, retention, keep them and keep them in there and keep them forever.
+
+And kind of extract as much LTV as you can get out of them. And you're actually kind of saying that by giving someone the freedom to quit your game, you're actually going to have a larger LTV and a more loyal customer base, which I think is very different from maybe the approach of some other, some other studios.
+
+And I guess, you know, now you have two games, right? Slime Rancher 1 and Slime Rancher 2. Do you notice any of those patterns of play between the two games? You know, it used to be a one catalog game studio and now you're two. Has that changed anything for, for Monomi Park?
+
+Nick: Yeah, I think we did not expect how sticky the original would remain.
+
+I thought it would transition people over, but we've been in early access on the second one for a while, so we see shorter playtimes on the second one right now than the first, but every time we do updates, that playtime increases. Like, we just did an update in December, and it, like, doubled the size of the world, so obviously added a bunch of, you know, time to that.
+
+But I think once we leave early access, maybe then it'll kind of carry the torch. But I think also like there's something about the original, oftentimes also people are getting it for relatively cheap. So, it's, it just sort of remains like we, we did a deep discounts on it last November slime rancher one.
+
+And it was the biggest revenue day ever for it, like nine years after release or something. So, you know, like that's, that's run. Talking about earlier like let them quit let them tell their friends. Hey, I don't even play that game anymore But it's it's five bucks. You should totally get it or I'll buy it for you or something like that Like let them love your game forever.
+
+Even if they're not playing it don't use them for anything else They you know, the proposition was you made art They consumed your art, and they should feel good about it, and you should feel good about it because you got something in return to let you keep making art. , if, if it turns into, even though it is a transactional relationship to some degree, if you turn it into more and more and more of that, I think the customer feels that way and they're going to be less likely to, to recommend it, because they don't feel like they were part of this kind of, personal positive experience.
+
+They felt like they got used by a game in some form, you know, that told them they had to keep logging in and then they lost out on something important. And now they're like, ah, screw it, you know, and they're gone. Yeah.
+
+Alex: Yeah, I guess, I guess let's talk about that a little bit. A lot of the people feel like the industry, on the, on the in industry side, and maybe actually, maybe from the perspective of players, right, where they feel like there's nothing new, and this game is just trying to keep me forever, that the industry is kind of in a state of existential change.
+
+What is your perspective on where the industry is going, and maybe at the macro level, and also how does that specifically impact the indie market?
+
+Nick: So, I'm worried, but to some degree, like, the problems that our industry and Hollywood and other things are facing sort of isn't my problem, and that is these big projects are getting so expensive that there's no possibility for a positive return on it, and things are, more people are working on bigger things that you are wonderful pieces of art that a lot of people play and deemed failures.
+
+And that makes no sense. So I think at some point because of prestige television and AAA games and Hollywood going bigger, we flipped to this model of it's only super, super, super big, and the only thing that, like, that is something that dominates the summer or the holiday season, or it's indie. And it's like under 2 million and it's a movie from, you know, 84 or something like that.
+
+Whereas like when you look back at games and movies, there used to be multiple price points and the customers sort of knew that when this game is like a PlayStation game is like 10 cheaper and it kind of looks like Metal Gear, but it's not that it wasn't like a bad game. It was just a little bit like under like the budget for it was probably smaller.
+
+And it's not maybe going to be as long. It's like a great rental or something like that we used to say, but also if you look back, a lot of developers got their start making projects like that. And now they're much bigger or they've just simply been around for 30 years, you know. If you think back to the 90s, there used to be, , a lot of Hollywood movies.
+
+That had big stars in them, but were like thrillers. They were like suspense movies that didn't demand massive budgets because it was just people leering at each other or sleeping with each other. And then there was like a kind of a car chase and someone gets stabbed at the end or something like that like and they Did gangbusters and at some point we said nah, nah There's got to be CG and all this other stuff and it's got to be so expensive.
+
+So, how this comes all the way back, I think there needs to be a correction, and unfortunately, right now, the people suffering that correction are the people who are making the games, not the people who are making those decisions. So, at some point, you shed all your talent, or you push them out of the industry, and you're still sitting there, you know, slamming your, the table and saying, I demand a new big experience, but you know when they're to make it.
+
+So, something's gotta give. I wish I had the answer to that, but, yeah. That, it's gotta change for us. Down here, making smaller games. I don't know if that changes too much, other than, unfortunately, you are looking for funding from one of the people that carve out a small piece of their pie to give to indies every year.
+
+And now that's one of the first things that they're gonna cut as well.
+
+Alex: Right, right. Well, I think, well, thank you for sharing your, your perspective. I think a lot of people, you know, people in this room, people at this conference are trying to figure out. where the industry is going in 2025 to 2026.
+
+And I have one more question before we start moving to our conclusion, which is, do you think you could do what you did in 2014 and 2016 with Slime Rancher 1 today?
+
+Nick: , Well, I'm pretty fortunate that there's still not a A well known, like, Slime Rancher clone, so that's, like, a whole other talk of, like, make a game that's hard to copy, but, no, I, I, I don't, I, I mean, that's, like, saying, like, that time that we were all done shooting hoops and I threw the ball over my shoulder, getting back into the garage or whatever, and, and sunk it, like, I don't think I can repeat that it would be a bunch of things would have to come together, luck, the same privilege that I had back then. And others to, to do that.
+
+I do think that it probably, today, would still stand out. But would it immediately fade away as a result of, like, other things coming out and all that? I don't know. It's really tough to say. You could only know what's happening now and it's with the game. Like, we're making a new game right now. We haven't announced it yet and like. It's a new IP and I worry all the time about it.
+
+Like, is anyone going to care about this thing when we finally are ready to show it, you know? It's hard to say.
+
+Alex: I see. All right, so we are about to do a little bit of our first ever live Q& A, when I want to complete this fireside section with three final questions for you. And you can kind of answer these in maybe a shorter format.
+
+But for a long time, Monomi Park has thrived without a large external influence, but given the market, getting more complex, do you foresee a partnership that would benefit the long term vision? Yes, no, maybe. And if so, if you had to pick one, who?
+
+Nick: Oh, a hundred percent. Yeah. I would never say no to money, under the right terms.
+
+You know, and so I think it's any, I don't know if I would pick a particular partner right now so much as any partnership partnership, that benefits the studio in a way that, you know, we get to continue making our art and the partner understands that and trusts us to do that and understands the way that we work and we trust them in return that they're going to be able to support us and they will, will benefit from this relationship as well.
+
+I think 100%. I know that's very hand wavy, but I think that's very important that you have a partner where, you know, you both have skin in the game, and you, and it's not a lopsided relationship, and then they get you. They're not, they're not just buying your game, they're not just buying the team, they're not just buying, you know, they're buying a process, they're buying a culture, an identity.
+
+That's very, very important.
+
+Alex: Okay, um, second one. If you were to give one piece of advice to studio founders today who are mid product development and trying to grow sustainably, what is it?
+
+Nick: I mean, I think it's probably hold out. If you're mid product, like you haven't, sorry, is mid product like you've shipped or that you haven't shipped yet?
+
+You haven't shipped yet, but you're making something. Okay, clearly very savvy with this stuff. I would say hold out as long as you can to be as small as you can. So that, uh, you don't come out on the other side with something you can't sustain. I, I think that's really important and it's not really just head count and salaries.
+
+It's managing the relationship that you have with those people, their emotions and their lives. Like, that is all your responsibility. And if you don't see it that way, you shouldn't be hiring anybody. So, you know, if you've got friends, you can read each other's minds and all of that. And that's why you're, you're fast right now.
+
+That's beautiful. Just know that the first person in the door No, it does not speak your language, like, and they're going to have to adapt to work well with you, and that's on you, because you're the majority at that point.
+
+Alex: Okay. And final question, if you're going to give one piece of advice to someone considering starting a studio today, what would you say?
+
+And the answer can be like, don't do it.
+
+Nick: So I, I think still, stay small and whatnot, but I think if you're starting a studio You're probably starting a studio because you have a game that you want to make and that's wonderful. Don't Just make a game unless you're doing that on your own and you're putting it on steam for free And you just want feedback or on itch or something beautiful if you are Making a game with the intent of generating revenue and hiring people then a large part of your responsibility as a founder is you're also starting a studio.
+
+That's also a project that you have. You cannot make any piece of that a lower priority than any other piece of it because you will fail at that later if you do. Do all of the boring stuff. In, in 2014 when Mike and I shook hands and said, Yeah, we're starting a company. We just immediately went to like a CPA and a lawyer.
+
+And, like got everything squared away so that at least there was a good foundation for building whatever we were doing then. You have to do the boring stuff. And you have to be committed to the idea that you are building a studio alongside building your game. Or else, you know, it's going to be an afterthought.
+
+And it will show in time.
+
+Alex: Well, guys. Wasn't Nick wonderful? Um, please give him a round of applause. We are going to do our first ever live audience Q&A. So if you have a question, I, please raise your hand. And I think what I'm going to do is I'm going to repeat the question into the mic after you ask it.
+
+Because this will also air on our show this coming Friday. So, you raised your hand first. Okay, so the question is, you were working at Three Rings, and they were one of the standout studios making commercially viable but standout indie games, and how did you bring that experience from Three Rings to what you do today?
+
+Nick: Yeah. So I think I, we brought a lot of it. We, I mean, we still, Mike and I will talk about at three rings dot, dot, dot. No studio is, is perfect, but I was incredibly fortunate to, to work there around a bunch of folks who were willing to make those strange pieces of art and try things. And like I said, I, I owe Daniel James, Mike Bain, Tom Schofield, my career because they took a chance on me and let me, yeah, lead, lead a game long before I should have, you know, so, I think that, uh, the way that, um, Daniel was, was very open with the studio about what they were going through to run the studio and that it dispelled a lot of sort of the mystery that is surrounding like starting a studio and I benefited from that early on as well Like I grew up my parents were always like starting little small businesses like a snow plowing business and things like that And you know when you're little and you're like, how do you write a check and pay a water bill?
+
+Being an adult is impossible and like I mean that seriously like I would sit there and think like there's a government and I don't, how do you do it? And like, and so then even running a company or starting a company that was insane, but then I saw my parents just like, you know, you just do it. You, you, you know, you, you write, sign some papers and then you just do it.
+
+And so I, I just had in my head like, Oh yeah, you just start a game company. That's, that's all you do. And like, that's insane, but you just did it. And so when I, I was very fortunate to eventually land at three rings where I saw them figuring stuff out in real time. It didn't feel like the doors closed like in The Godfather, and then a decision came out later.
+
+So I saw them doing that, I was involved in some of that, and so we're, we're, we're, we try and be as transparent as possible with our team so that they feel like they're, , looped in on what we're doing as a studio. Yeah. And then we try and do weird stuff, you know, I, I think we're, you know, our game's pretty weird.
+
+Hopefully our next one is Weird still too, you know, it's good to have strange DNA in your company
+
+Alex: Awesome. All right oh my gosh, okay. You can go. Okay, so the question is, you've made a lot of games, based on what you like, do you think that that's basically the best philosophy of making games?
+
+Nick: It's one way of doing it. So, when I write, I write, I picture one person as the audience, and that person could be made up. Oftentimes it's not, when you're making a game, picture this one per It could be your friend. And what what they like. And and make that. Cause the secret is, you know, you're not special.
+
+There are other people like you. And as long as the person that you're making it for isn't like You're a bizarre friend that only plays, you know, I don't know, full motion video FMV games from the 90s or something like, although I just saw, Jake Burkhead is making an FMV style, like, solitaire game and it looks badass, so, yeah, trust your weird friends, I guess. But yeah, picture somebody, like I said, when I'm writing, I'm like, write, when you, when you write, be a dialogue, because there's always like, undertones to the dialogue and messaging that you have. You want that to be directed at one person that'll make it authentic.
+
+And so if you're designing something, If you're designing it for this idea of a age span, who likes, Ben 10 or whatever, like whatever demographic people invent. Who is that? That's, that's like a robot or something grown in a petri dish. Like you have, you have to think about the human side of what it is that you're making, and direct it there.
+
+And then that's a great starting point.
+
+Alex: Awesome. You in the white sweater. Alright, so the question is, how do you maintain a healthy development culture? What's maybe specifically you do, you talked about this a little bit to avoid crunch, but what other things do you guys do?
+
+Nick: Yeah, so on the subject of crunch, like, you, you just take that off the table completely, you have to plan without it.
+
+Now that said, if, if we're doing a sprint or towards release and we find out, oh, somebody worked a couple hours of overtime this week or something, the way that we handle that is you make it up, make it up immediately. So we know, we're realists, like, we know, our office manager's gotta run payroll around Christmas time, like, when we, we have the office shut down during that time, so, it's unreasonable to think that no one will ever work outside of our, normal hours, social media marketing, they sometimes work weekends, cause they're running, like, an event or something, and what we do there is like, okay, well you had to work a Saturday, next Friday you have off.
+
+Like you just follow up immediately with it to make sure that it isn't something that's building, but it is not perfect. You know, we'll catch things here and there where we're like, we need, it's, you need to be constantly evaluating your processes. And I will say it is hard to make games and not have this, you know, dial that you can turn where you're just like, Oh, people work harder and faster.
+
+And then we're able to ship, you know, that, that's tough, but that said, not to, immediately play devil's advocate there, but that doesn't work anyway, so, you know, I don't think crunch works, and that's one of the main reasons that we don't do it, so. Yeah, but yeah, you have to be constantly evaluating what you're doing and, talking to folks as much as you can and know that you're going to screw up.
+
+And whatever you just did, there's gonna be a little bit of a, of somebody caught in the wake of that. You just have to try and do your best to not do it again.
+
+Alex: Um, even the beige sweater in the back. Back when your company was just two people, how did you decide payment between the two?
+
+Nick: So, we split the company when we started because I wanted someone who was, equally as invested as I was, but crucially, it's slightly off from that.
+
+And that was so that if ever two guns are on the table, it isn't just a standstill that's a really aggressive way of thinking about, like, how you do business with your You're a co founder and it's never happened. And I think, you know, part of that is because of who we are. And part of it is because we have the structure that we do and everything.
+
+But early on, there was no compensation. I mean, we just worked those first 18 months. Like we, we weren't collecting a paycheck or anything. I, I think both of us like took very little few vacations over 10 years and we just saved and like, you know, I was, I was, I was going to pin the business with someone who was financially like minded as you know, for me.
+
+I think it's healthy to have, if you have two founders, that one is different from the other and that's, that's true with us, but, you should be the same when it comes to things that could potentially screw you up and money is definitely one of those. So we're, we're very like minded there. I see.
+
+Alex: All right. So the question is when you were launching Slime Rancher 1, what percent do you think of your Slime Rancher 1 audience and your community was built prior to launch versus, post launch on Steam?
+
+Nick: I think we had a very small audience before because we were doing nothing. So, Slime Rancher 1 had no marketing ever in its lifetime.
+
+We only started doing marketing for Slime Rancher 2, I think, after launch or something like that. So that was the other thing. It's like everything on, with Slime Rancher was organic. So going into the release of 1, which was in like 2016 on Steam, we had a small group of people who had gotten a hold of like a beta that we made and to just make it as old school as possible.
+
+They were exchanging it via email in a zip file. So one of our friends and family people leaked it. Some great job there. And I, I was finding videos of it on YouTube and it was one of those moments where it's like, Do you see this? Do you see what's going on? It's going viral. So I, I was more mad than anything else because I was like, We said in the email you shouldn't share this with people outside.
+
+So I think there was already a bit of a demand because we had, I, I, I wasn't paying attention to this at the time and we had like influencers reaching out to us and they're like, can you give me that game that I see other people playing? We're like, it's, it's not ready. That was like a beta. So technically the game sort of released like holiday 2015, but for real in 2016 and then it was steam doing its thing, I think, you know, with, with steam and just like any platform, that little notification that pops up that says so and so is playing. Slime Rancher, in this case, like, that's one of the best pieces of advertising that any platform has, and when your game's called Slime Rancher, you know, you're like, why is Brian doing that?
+
+And then you just keep, because, oh, let's pull it all together, because you've created home in your game and someone's repeatedly playing it, returning to it, it just keeps popping up, and eventually you're like, you've worn me down, Brian, I'm gonna check out what this game is. So I, I think there was a bit of that going on, but we didn't come into it with like some prior audience because one of us was like a Twitch personality or something like that. Not at all.
+
+Alex: Alright, we can probably take one more question. Okay, oh my gosh. Okay, so the question is, a lot of success is derived from luck. Our question asker asks, there's 50 percent of luck and then there's 50 percent planned luck. What do you do to prepare to seize that moment of planned luck?
+
+Nick: So again, personal experience, but I think you should learn to work hard at things. I don't mean like, you could paint textures or code really fast, like, growing up, I, I worked a lot. I worked in like a warehouse and all of that. I, I, you know, you're pushing carts, you're learning the value of hard work, and especially you're learning things that you'd rather not be doing when you're older.
+
+So you get in this, this groove of like, the things you do, you do well, and you are committed to them, because it's a job that needs to get done. So that's what gets you your game. After you get that success, I think the way that you could prepare for that moment is, you should be thinking about, as you're making your game, because, and you're working hard to do this, uh, why would it be successful?
+
+I think that's a, that's an important question. And there's like all, probably a whole talk about this, but are you making a game, that has the capacity for success, because if you, if it doesn't, then there's even more factors stacked against you. So what I sort of mean is like, you know, is there something really different about it?
+
+Is it filling a niche that you think is currently underserved? Like, what is it about your game that you see it fitting into the marketplace? Because once you have, like, you just imagine that scenario that it does, like, see, this is where it would fit in. There's all these people. Grew up playing SimAnt, and no one's made an ant game until, like, yeah, just recently.
+
+Like, come on. So you took that bet. You were correct, but because you understood that what you were doing, you know a way of responding to it, as opposed to like, you were walking down the street and now the ball's in your hand. You're like, what is this, you know? So, um, I think it's really important to understand how your game could be successful, in addition to like, really hoping it does.
+
+Because if you're just making a genre entry, straight up, you've got a lot stacked against you. That worked in like 2008, that was, like, there was a bunch of indie games that came out over the years, recently, where you're like, Damn, 10 years earlier, and we'd be still talking about them. But, that doesn't cut it anymore.
+
+You have to be doing something else. In addition to just making a great game, putting in the hard work. You have to figure out, like, what is the shape of this game's success even look like? You know, and you don't have to. Plenty of people are successful and they go, Oh my gosh, look what I got. But yeah, I think preparation is, is helpful in that scenario because you're just going to move more quickly to serve the influx of people that you have and, you know. Anyway, that's all.
+
+Alex: Amazing. Fantastic. Well, thank you guys for coming. This is the end of our show.
+
+If you enjoyed today's episode, whether on YouTube or your favorite podcast app, make sure to like, subscribe, comment, or give a five-star review. And if you wanna reach out or provide feedback, shoot us a note at [email protected] or find us on Twitter and LinkedIn. Plus, if you wanna learn more about what Naavik has to offer, make sure to check out our website www.naavik.co there. You can sign up for the number one games industry newsletter, Naavik Digest, or contact us to learn about our wide-ranging consulting and advisory services.
+
+Again, that is www.naavik.co. Thanks for listening and we'll catch you in the next episode.
+
+Naavik Gaming Podcast
+
+### Record Launches, Record Layoffs: Games in 2026
+
+Naavik Gaming Podcast
+
+### Is Gaming a Mature Industry?
+
+Naavik Gaming Podcast
+
+### How AI and the Cloud are Reshaping Game Development
+
+Naavik Gaming Podcast
+
+### How AI-Powered Playable Worlds Are Reinventing Storytelling
+
+Naavik Gaming Podcast
+
+### The Black Friday Playbook: How Game Publishers Can Maximize Holiday Sales
+
+Naavik Gaming Podcast
+
+### What Happens When AI Becomes Your Gaming Teammate

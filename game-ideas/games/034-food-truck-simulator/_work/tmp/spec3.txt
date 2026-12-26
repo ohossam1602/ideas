@@ -1,0 +1,61 @@
+@@@FILE 04-art-and-look.md
+@@@OLD
+Based on our 92 kept pictures
+@@@NEW
+Based on our 100 kept pictures
+@@@END
+@@@FILE 04-art-and-look.md
+@@@OLD
+(`072-clara-portrait.jpg` to `076-mr-hurricane-from-behind.jpg`): mustard pullover, plaid shirt with food patches, chef's cap, white cap and beard, bald head from behind. Luciano's cigarette: **not for ours**.
+@@@NEW
+(`072-clara-portrait.jpg` to `075-joe-portrait.jpg`, `099-mr-hurricane-title-card.jpg`): mustard pullover, plaid shirt with food patches, chef's cap, white cap and beard, and for Mr. Hurricane a wide straw hat that hides his face above a black double-breasted cook's jacket. The hat is his one strong idea; the early teaser `076-mr-hurricane-from-behind.jpg` shows only a bald head from behind. Luciano's and Joe's cigarettes: **not for ours**.
+@@@END
+@@@FILE 04-art-and-look.md
+@@@OLD
+| Steam Deck | sushi needs a number pad (P334) |
+@@@NEW
+| Steam Deck | in October 2022 the sushi numbers were hard to give (P334 speaks of a number pad); the sushi keys can be rebound since 2023-08-11; no later report found |
+@@@END
+@@@FILE 04-art-and-look.md
+@@@OLD
+- Upgraded devices look almost the same as old ones, only cleaner (`088-upgrade-art-old-and-new-devices.jpg`). You buy numbers, not looks.
+@@@NEW
+- Upgrades may show little (guess): the device card lists only fuel use and slots (`093-upgrades-page-and-new-recipe.jpg`), and a player says better devices only use less gas (P528). How old and new devices differ in looks was not found: the promo picture `088-upgrade-art-old-and-new-devices.jpg` doesn't say which are which.
+@@@END
+@@@FILE 04-art-and-look.md
+@@@OLD
+the cigarettes (Luciano, the dog figure on the dashboard)
+@@@NEW
+the cigarettes (Luciano, Joe, the dog figure on the dashboard)
+@@@END
+@@@FILE 05-story-and-characters.md
+@@@OLD
+(`082-winners-podium.jpg`)
+@@@NEW
+(`082-winners-podium.jpg`, `100-victory-card-under-a-tooltip.jpg`)
+@@@END
+@@@FILE 05-story-and-characters.md
+@@@OLD
+| **Mr. Hurricane** | bald, dark coat, first shown only from behind |
+@@@NEW
+| **Mr. Hurricane** | wide straw hat that hides the face (his one strong idea), black double-breasted cook's jacket, crossed bare arms; two crossed knives on his title card (`099-mr-hurricane-title-card.jpg`). An early teaser shows only a bald head from behind (`076-mr-hurricane-from-behind.jpg`) |
+@@@END
+@@@FILE 05-story-and-characters.md
+@@@OLD
+| **Joe** | white cap, beard, muscles, alien T-shirt |
+@@@NEW
+| **Joe** | white cap, beard, muscles, alien T-shirt, orange overalls, **a cigarette in mouth or hand (not for ours)** (two players' pictures, 12, section 4) |
+@@@END
+@@@FILE 05-story-and-characters.md
+@@@OLD
+| Luciano's cigarette | a wooden spoon or a basil leaf behind the ear |
+@@@NEW
+| Luciano's cigarette | a wooden spoon or a basil leaf behind the ear |
+| Joe's cigarette | a toothpick, or a rag he wrings while he talks |
+@@@END
+@@@FILE 06-sound-and-music.md
+@@@OLD
+Since the update of August 2023 a phone or alarm rings at the selling point without end in some games. "There is a RINGING PHONE BACKGROUND NOISE ... every 10 seconds, had to turn off sound completely" (N382, 2025). Also N290, N393 ("constant ringing and bells and alarms in the sfx track that just drive me crazy"). It was never repaired. A small sound fault alone made people stop playing.
+@@@NEW
+Some update after launch added a phone ringing at the selling points; which one is not known. A Chinese player who downloaded the game again after updates found it there (N33, translated), and a German review of 2023-07-10 already describes ringing without a break (N290, who returned the game after 1.8 hours). So it did not start with the update of 2023-08-11, whose notes list no sound change. "There is a RINGING PHONE BACKGROUND NOISE ... every 10 seconds, had to turn off sound completely" (N382, 2025). N393 (April 2026): "constant ringing and bells and alarms in the sfx track that just drive me crazy". No patch note names a repair. A small sound fault alone made people stop playing.
+@@@END

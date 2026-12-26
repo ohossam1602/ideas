@@ -1,0 +1,171 @@
+ADDRESS: https://store.steampowered.com/api/storesearch/?term=Hotel%20Renovator&l=english&cc=us
+READ ON: 2026-12-25
+
+{
+ "total": 9,
+ "items": [
+  {
+   "type": "app",
+   "name": "Hotel Renovator",
+   "id": 1214470,
+   "price": {
+    "currency": "USD",
+    "initial": 2499,
+    "final": 499
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1214470/capsule_231x87.jpg?t=1757947192",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  },
+  {
+   "type": "app",
+   "name": "Hotel Renovator Simulator",
+   "id": 4550450,
+   "price": {
+    "currency": "USD",
+    "initial": 999,
+    "final": 999
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4550450/e8cf2e3ca7443419162afb365679cbd81ee5fcca/capsule_231x87.jpg?t=1776252307",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Hotel Renovator - Palace Furniture Set",
+   "id": 2255320,
+   "price": {
+    "currency": "USD",
+    "initial": 399,
+    "final": 279
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2255320/capsule_231x87.jpg?t=1678210739",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Hotel Renovator - Steampunk Furniture Set",
+   "id": 2366313,
+   "price": {
+    "currency": "USD",
+    "initial": 399,
+    "final": 279
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2366313/capsule_231x87.jpg?t=1693572747",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Hotel Renovator - Kawaii Furniture Set",
+   "id": 2366310,
+   "price": {
+    "currency": "USD",
+    "initial": 399,
+    "final": 279
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2366310/capsule_231x87.jpg?t=1684348315",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Hotel Renovator - Futuristic Furniture Set",
+   "id": 2366311,
+   "price": {
+    "currency": "USD",
+    "initial": 399,
+    "final": 279
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2366311/capsule_231x87.jpg?t=1684348398",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Hotel Renovator - Gym Furniture Set",
+   "id": 2366312,
+   "price": {
+    "currency": "USD",
+    "initial": 399,
+    "final": 279
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2366312/capsule_231x87.jpg?t=1687445928",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Hotel Renovator - Disco Room & Furniture Set",
+   "id": 2366315,
+   "price": {
+    "currency": "USD",
+    "initial": 599,
+    "final": 419
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2366315/capsule_231x87.jpg?t=1694102128",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Hotel Renovator - Indoor Garden Room & Furniture Set",
+   "id": 2366314,
+   "price": {
+    "currency": "USD",
+    "initial": 599,
+    "final": 419
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2366314/capsule_231x87.jpg?t=1697554703",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  }
+ ]
+}

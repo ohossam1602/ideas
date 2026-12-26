@@ -1,0 +1,34 @@
+@@@FILE 01-gameplay.md
+@@@OLD
+Samples can also be sent by mail to outside vets, one at a time, minutes each (P697, GameGrin); before the player owns a clinic this is the only way to test them.
+@@@NEW
+Samples can also be sent by mail to outside vets, one at a time, minutes each (P697, GameGrin). GameGrin's reviewer had to do so until buying the add-on's vet clinic building, which replaces the ordinary clinic and tests in the house.
+@@@OLD
+Its pictures must be scanned at the scanner beside the computer before an advert can use them (guide 2814214794). A dearer camera prints at once, and in the photo studio pictures go to the computer by themselves.
+@@@NEW
+A dearer camera prints at once. Photos from the hand cameras still have to be scanned at the scanner beside the computer before an advert can use them (N489 describes instant prints scanned one at a time); only the photo studio's camera sends pictures to the computer by itself (guide 2814214794).
+@@@OLD
+how many wait since patch 1.3.7 doubled the answers was not found (patch notes and reviews searched).
+@@@NEW
+how many wait since patch 1.3.7 doubled the answers was not found (patch notes and reviews searched; picture `037-adoption-applicants-list.jpg` shows one common list with at least four applicants for cats and a dog, not a count per animal).
+@@@OLD
+the notice "Toffy doesn't look too good" (picture `080-medical-chart-symptoms.jpg`),
+@@@NEW
+the line "Toffy doesn't look too good" on the medical chart (picture `080-medical-chart-symptoms.jpg`),
+@@@END
+@@@FILE 09-what-players-disliked.md
+@@@OLD
+(the clinic alone costs over 8,000)
+@@@NEW
+(the add-on's clinic building alone costs over 8,000)
+@@@OLD
+- **Reason:** a higher level is a new house with the same acts of care in it; the work itself does not change (02, section 2).
+@@@NEW
+- **Reason:** a higher level is a new house with mostly the same acts of care in it, so the work hardly changes (02, section 2).
+@@@END
+@@@FILE 08-what-players-liked.md
+@@@OLD
+ P62 calls it the most meaningful game of its publisher (Turkish, retold).
+@@@NEW
+
+@@@END

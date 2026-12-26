@@ -1,0 +1,83 @@
+ADDRESS: https://en.wikipedia.org/wiki/Chef_Life:_A_Restaurant_Simulator
+READ ON: 2026-12-25
+
+# Chef Life: A Restaurant Simulator - Wikipedia
+
+From Wikipedia, the free encyclopedia
+
+2023 restaurant management simulation video game
+
+2023 video game
+| Chef Life: A Restaurant Simulator
+| Developer | Cyanide Studio
+| Publisher | Nacon
+| Designers | Patrick Pligersdorffer, Antoine Cazayus
+| Engine | Unity
+| Platforms | Microsoft Windows PlayStation 4 PlayStation 5 Xbox One Xbox Series X and Series S Nintendo Switch
+| Release | February 23, 2023
+| Genre | Simulation
+| Mode | Single-player
+
+Chef Life: A Restaurant Simulator is a restaurant management simulation video game developed by Cyanide Studio and published by Nacon. It was released in February 2023.
+
+## Gameplay
+
+Players take on the role of a chef running a newly opened restaurant together with their business partner, Kassim. The objective is to meet customers' expectations by learning increasingly complex recipes and preparing dishes as accurately as possible.
+
+The player character can be customized and is controlled from a third-person perspective. Each in-game day begins in the morning, when players prepare the daily menu, purchase and prepare ingredients, complete challenges, and customize the dining room and kitchen. This is followed by the evening service, during which customers visit the restaurant and order dishes that must be prepared within a specified time.
+
+Cooking is represented through minigames that require players to press buttons at the correct moments. The preparation steps are stylized representations of cooking activities, such as chopping vegetables, boiling pasta, adding spices, and stirring. The more accurately these steps are completed, the higher the dishes are rated and the more satisfied the customers become.
+
+Players are assisted by several non-player character chefs, who can help with cooking or washing dishes. Waiters assist with serving customers in the dining area.
+
+A narrative framework guides players through the development of their restaurant, which can gradually be expanded, furnished, and customized. Players can also freely arrange prepared dishes on plates and subsequently add their own creations to the restaurant's menu.
+
+## Reception
+
+Reception
+
+Aggregate scores
+| Aggregator | Score
+| Metacritic | 74/100 (PC)
+| OpenCritic | 73/100
+
+Chef Life: A Restaurant Simulator received mixed to average reviews according to review aggregators.
+
+Critics praised the combination of cooking simulation, similar to Cooking Simulator, with restaurant management mechanics reminiscent of games such as Pizza Connection. They also noted the simplification of cooking processes into their essential steps.
+
+## Downloadable content
+- The paid downloadable content packs Bon Appétit Pack, Al Forno Pack, and Tokyo Delight add recipes as well as themed decorations and clothing items. Their themes include French cuisine, pizza, and Japanese dishes such as sushi and ramen.
+- The free Cooking Lab expansion allows players to create their own recipes using ingredients available in the game.
+
+## External links
+- Chef Life: A Restaurant Simulator at MobyGames
+
+## References
+- ↑ "Chef Life: A Restaurant Simulator – PC Critic Reviews". Metacritic. Retrieved April 17, 2026.
+- ↑ "Chef Life: A Restaurant Simulator". OpenCritic. Retrieved April 17, 2026.
+- ↑ "Chef Life: A Restaurant Simulator – PC Critic Reviews". Metacritic. Retrieved April 17, 2026.
+- ↑ "Chef Life: A Restaurant Simulator – PlayStation 5 Critic Reviews". Metacritic. Retrieved April 17, 2026.
+- ↑ "Chef Life: A Restaurant Simulator". OpenCritic. Retrieved April 17, 2026.
+- ↑ Heller, Steffen (May 9, 2023). "Chef Life: A Restaurant Simulator – im Test (PS5)" [Chef Life: A Restaurant Simulator reviewed (PS5)]. M! Games (in German). Retrieved April 17, 2026.
+- ↑ Freibauer, Philipp (March 9, 2023). "Test zu Chef Life: A Restaurant Simulator - Nintendo Switch" [Review of Chef Life: A Restaurant Simulator - Nintendo Switch]. ntower (in German). Retrieved April 17, 2026.
+
+Retrieved from "https://en.wikipedia.org/w/index.php?title=Chef_Life:_A_Restaurant_Simulator&oldid=1393006567"
+
+Categories:
+- 2023 video games
+- Cooking video games
+- Business simulation games
+- Windows games
+- PlayStation 4 games
+- PlayStation 5 games
+- Xbox One games
+- Xbox Series X and Series S games
+- Nintendo Switch games
+
+Hidden categories:
+- Articles with short description
+- Short description is different from Wikidata
+- Short description matches Wikidata
+- Articles using Infobox video game using locally defined parameters
+- Articles using Video game reviews template in single platform mode
+- CS1 German-language sources (de)

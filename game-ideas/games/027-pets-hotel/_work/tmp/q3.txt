@@ -1,0 +1,2 @@
+g('employee break/dismiss/hours', r'(on (a )?break|rest(ing)?\b|tired|fatigue|dismiss|fire (them|him|her|my)|shift|working hours|work hours|перерыв|отдых|устал|уволи|смен[аыу]|увольн|休息|加班|工时|解雇|辞退|休憩|Pause|müde|Schicht|kündig|entlass|przerw|zmęcz|zwolni|교대|휴식|해고|fatig|pause\b)', 90,190,40,2)
+g('prices/ads', r'(price|prices|raise the|advert|marketing|\bads?\b|реклам|цен[аыу]|广告|涨价|価格|料金|Werbung|Preise|reklam|cen[ęy]\b|publicit|anunci|propaganda|광고|가격)', 80,170,45,2)

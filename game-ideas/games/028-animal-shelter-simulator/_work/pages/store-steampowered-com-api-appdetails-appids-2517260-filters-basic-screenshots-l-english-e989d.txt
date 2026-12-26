@@ -1,0 +1,107 @@
+ADDRESS: https://store.steampowered.com/api/appdetails?appids=2517260&filters=basic,screenshots&l=english
+READ ON: 2026-12-25
+
+{
+ "2517260": {
+  "success": true,
+  "data": {
+   "type": "dlc",
+   "name": "Animal Shelter - Vet Clinic DLC",
+   "steam_appid": 2517260,
+   "required_age": 0,
+   "is_free": false,
+   "detailed_description": "<h2 class=\"bb_tag\" ><strong>Expand your pet care experience and become a true hero for your furry friends in Vet Clinic DLC by opening your own animal veterinary clinic! 🥼</strong></h2><br><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2517260/extras/7453c72557a798f3ac3aea95b5e0098f.avif?t=1773906109\" width=616 height=346 /></span><h2 class=\"bb_tag\" ><strong>Main features of Vet Clinic DLC:</strong></h2>Run your very own veterinary clinic! Become the head of your vet clinic and make critical decisions, manage your items, and invest in modern equipment to help every animal.<br><br><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2517260/extras/7c5caa28619d6509f0f1e32a55450c9b.avif?t=1773906109\" width=616 height=346 /></span><br><br>Make use of the new medical panel. Go through the new and improved diagnostic process and use brand new equipment: stethoscope, Ultrasound scan, X-ray, microscope and sample analyzer. Perform a variety of treatments for various diseases. Develop and customize your clinic by decorating it and adding new equipment.<br><br><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2517260/extras/2ba19621d7599203c59bec3c29d2260e.avif?t=1773906109\" width=616 height=346 /></span><br><br>Take care of the animals so that infectious diseases do not spread between them! Take in sick animals in need of medical help. Collect new achievements and be ready to take on the challenges in Vet Clinic DLC!<br><br><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2517260/extras/195b8f08865264ba1e5386e1629c2651.avif?t=1773906109\" width=616 height=346 /></span><br><br>Taking care of animals is not only a collection of veterinary skills but also love, care, and responsibility for our furry friends. Enter the Vet Clinic DLC and start helping our four-legged friends now!<br><br><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2517260/extras/9ec875a7af80ce7928e86a1d23e05e67.avif?t=1773906109\" width=616 height=347 /></span>",
+   "about_the_game": "<h2 class=\"bb_tag\" ><strong>Expand your pet care experience and become a true hero for your furry friends in Vet Clinic DLC by opening your own animal veterinary clinic! 🥼</strong></h2><br><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2517260/extras/7453c72557a798f3ac3aea95b5e0098f.avif?t=1773906109\" width=616 height=346 /></span><h2 class=\"bb_tag\" ><strong>Main features of Vet Clinic DLC:</strong></h2>Run your very own veterinary clinic! Become the head of your vet clinic and make critical decisions, manage your items, and invest in modern equipment to help every animal.<br><br><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2517260/extras/7c5caa28619d6509f0f1e32a55450c9b.avif?t=1773906109\" width=616 height=346 /></span><br><br>Make use of the new medical panel. Go through the new and improved diagnostic process and use brand new equipment: stethoscope, Ultrasound scan, X-ray, microscope and sample analyzer. Perform a variety of treatments for various diseases. Develop and customize your clinic by decorating it and adding new equipment.<br><br><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2517260/extras/2ba19621d7599203c59bec3c29d2260e.avif?t=1773906109\" width=616 height=346 /></span><br><br>Take care of the animals so that infectious diseases do not spread between them! Take in sick animals in need of medical help. Collect new achievements and be ready to take on the challenges in Vet Clinic DLC!<br><br><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2517260/extras/195b8f08865264ba1e5386e1629c2651.avif?t=1773906109\" width=616 height=346 /></span><br><br>Taking care of animals is not only a collection of veterinary skills but also love, care, and responsibility for our furry friends. Enter the Vet Clinic DLC and start helping our four-legged friends now!<br><br><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2517260/extras/9ec875a7af80ce7928e86a1d23e05e67.avif?t=1773906109\" width=616 height=347 /></span>",
+   "short_description": "Expand your pet care experience and become a true hero for your furry friends in Vet Clinic DLC by opening your own animal veterinary clinic! 🥼",
+   "fullgame": {
+    "appid": "1239320",
+    "name": "Animal Shelter"
+   },
+   "supported_languages": "English<strong>*</strong>, French, Italian, German, Spanish - Spain, Japanese, Korean, Polish, Portuguese - Brazil, Russian, Simplified Chinese, Traditional Chinese, Turkish<br><strong>*</strong>languages with full audio support",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2517260/header.jpg?t=1773906109",
+   "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2517260/capsule_231x87.jpg?t=1773906109",
+   "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2517260/capsule_184x69.jpg?t=1773906109",
+   "website": "https://games-i.com/",
+   "pc_requirements": [],
+   "mac_requirements": [],
+   "linux_requirements": [],
+   "screenshots": [
+    {
+     "id": 0,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2517260/ss_a326917a641d8b233df898ad5a37166c3026145f.600x338.jpg?t=1773906109",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2517260/ss_a326917a641d8b233df898ad5a37166c3026145f.1920x1080.jpg?t=1773906109"
+    },
+    {
+     "id": 1,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2517260/ss_01ebe6f9cbf1b2f5fb7cc2d2eb6ac01211f55542.600x338.jpg?t=1773906109",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2517260/ss_01ebe6f9cbf1b2f5fb7cc2d2eb6ac01211f55542.1920x1080.jpg?t=1773906109"
+    },
+    {
+     "id": 2,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2517260/ss_7dd6d82bc015b24f64ba83d20e960dd81d143cfd.600x338.jpg?t=1773906109",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2517260/ss_7dd6d82bc015b24f64ba83d20e960dd81d143cfd.1920x1080.jpg?t=1773906109"
+    },
+    {
+     "id": 3,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2517260/ss_d1613780cae983dad353796baa2e4dfff394d025.600x338.jpg?t=1773906109",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2517260/ss_d1613780cae983dad353796baa2e4dfff394d025.1920x1080.jpg?t=1773906109"
+    },
+    {
+     "id": 4,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2517260/ss_9caa78e42351d7ac0cab5d2d440efb7d8e79c650.600x338.jpg?t=1773906109",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2517260/ss_9caa78e42351d7ac0cab5d2d440efb7d8e79c650.1920x1080.jpg?t=1773906109"
+    },
+    {
+     "id": 5,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2517260/ss_3094c2a1e362bf0e7ac7f488eeef3ce5f1594db0.600x338.jpg?t=1773906109",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2517260/ss_3094c2a1e362bf0e7ac7f488eeef3ce5f1594db0.1920x1080.jpg?t=1773906109"
+    },
+    {
+     "id": 6,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2517260/ss_caf7af8f99ad8eada2b46161ba7870100f7e7105.600x338.jpg?t=1773906109",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2517260/ss_caf7af8f99ad8eada2b46161ba7870100f7e7105.1920x1080.jpg?t=1773906109"
+    },
+    {
+     "id": 7,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2517260/ss_1ba06e1937f5fb92aa045511a721b5d716609e20.600x338.jpg?t=1773906109",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2517260/ss_1ba06e1937f5fb92aa045511a721b5d716609e20.1920x1080.jpg?t=1773906109"
+    },
+    {
+     "id": 8,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2517260/ss_a254584051a5d8650670b7eb136c4b169bfec0fc.600x338.jpg?t=1773906109",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2517260/ss_a254584051a5d8650670b7eb136c4b169bfec0fc.1920x1080.jpg?t=1773906109"
+    },
+    {
+     "id": 9,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2517260/ss_7fee429f2e2aeada25acbd93927a5b37003d96f7.600x338.jpg?t=1773906109",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2517260/ss_7fee429f2e2aeada25acbd93927a5b37003d96f7.1920x1080.jpg?t=1773906109"
+    },
+    {
+     "id": 10,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2517260/ss_68a7c4602bed20149e9954e2ff8c4fbb3e5ad9ef.600x338.jpg?t=1773906109",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2517260/ss_68a7c4602bed20149e9954e2ff8c4fbb3e5ad9ef.1920x1080.jpg?t=1773906109"
+    },
+    {
+     "id": 11,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2517260/ss_4a532826bbac2e0cf2322353228ec2b317351281.600x338.jpg?t=1773906109",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2517260/ss_4a532826bbac2e0cf2322353228ec2b317351281.1920x1080.jpg?t=1773906109"
+    },
+    {
+     "id": 12,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2517260/ss_d5196ad1a951eff69277f095694fb3d7cf0eefe7.600x338.jpg?t=1773906109",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2517260/ss_d5196ad1a951eff69277f095694fb3d7cf0eefe7.1920x1080.jpg?t=1773906109"
+    },
+    {
+     "id": 13,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2517260/ss_4e92cb3d7302f24a71c33418eda387f717e970a5.600x338.jpg?t=1773906109",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2517260/ss_4e92cb3d7302f24a71c33418eda387f717e970a5.1920x1080.jpg?t=1773906109"
+    },
+    {
+     "id": 14,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2517260/ss_905e718aeba556238dd1864a306d764d4ffad49b.600x338.jpg?t=1773906109",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2517260/ss_905e718aeba556238dd1864a306d764d4ffad49b.1920x1080.jpg?t=1773906109"
+    }
+   ]
+  }
+ }
+}

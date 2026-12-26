@@ -1,0 +1,645 @@
+ADDRESS: https://api.github.com/repos/Norviah/animal-crossing/contents/json/data
+READ ON: 2026-12-25
+
+[
+ {
+  "name": "Accessories.json",
+  "path": "json/data/Accessories.json",
+  "sha": "ec90e568d3f997b0647e868c0d761ed7d4012888",
+  "size": 542658,
+  "url": "https://api.github.com/repos/Norviah/animal-crossing/contents/json/data/Accessories.json?ref=master",
+  "html_url": "https://github.com/Norviah/animal-crossing/blob/master/json/data/Accessories.json",
+  "git_url": "https://api.github.com/repos/Norviah/animal-crossing/git/blobs/ec90e568d3f997b0647e868c0d761ed7d4012888",
+  "download_url": "https://raw.githubusercontent.com/Norviah/animal-crossing/master/json/data/Accessories.json",
+  "type": "file",
+  "_links": {
+   "self": "https://api.github.com/repos/Norviah/animal-crossing/contents/json/data/Accessories.json?ref=master",
+   "git": "https://api.github.com/repos/Norviah/animal-crossing/git/blobs/ec90e568d3f997b0647e868c0d761ed7d4012888",
+   "html": "https://github.com/Norviah/animal-crossing/blob/master/json/data/Accessories.json"
+  }
+ },
+ {
+  "name": "Achievements.json",
+  "path": "json/data/Achievements.json",
+  "sha": "43ec615d13aa4b467a171f4195c223df92fbf2c1",
+  "size": 104876,
+  "url": "https://api.github.com/repos/Norviah/animal-crossing/contents/json/data/Achievements.json?ref=master",
+  "html_url": "https://github.com/Norviah/animal-crossing/blob/master/json/data/Achievements.json",
+  "git_url": "https://api.github.com/repos/Norviah/animal-crossing/git/blobs/43ec615d13aa4b467a171f4195c223df92fbf2c1",
+  "download_url": "https://raw.githubusercontent.com/Norviah/animal-crossing/master/json/data/Achievements.json",
+  "type": "file",
+  "_links": {
+   "self": "https://api.github.com/repos/Norviah/animal-crossing/contents/json/data/Achievements.json?ref=master",
+   "git": "https://api.github.com/repos/Norviah/animal-crossing/git/blobs/43ec615d13aa4b467a171f4195c223df92fbf2c1",
+   "html": "https://github.com/Norviah/animal-crossing/blob/master/json/data/Achievements.json"
+  }
+ },
+ {
+  "name": "Artwork.json",
+  "path": "json/data/Artwork.json",
+  "sha": "263f67bb4438761d5acb698fea915ed0f8b19e94",
+  "size": 127473,
+  "url": "https://api.github.com/repos/Norviah/animal-crossing/contents/json/data/Artwork.json?ref=master",
+  "html_url": "https://github.com/Norviah/animal-crossing/blob/master/json/data/Artwork.json",
+  "git_url": "https://api.github.com/repos/Norviah/animal-crossing/git/blobs/263f67bb4438761d5acb698fea915ed0f8b19e94",
+  "download_url": "https://raw.githubusercontent.com/Norviah/animal-crossing/master/json/data/Artwork.json",
+  "type": "file",
+  "_links": {
+   "self": "https://api.github.com/repos/Norviah/animal-crossing/contents/json/data/Artwork.json?ref=master",
+   "git": "https://api.github.com/repos/Norviah/animal-crossing/git/blobs/263f67bb4438761d5acb698fea915ed0f8b19e94",
+   "html": "https://github.com/Norviah/animal-crossing/blob/master/json/data/Artwork.json"
+  }
+ },
+ {
+  "name": "Bags.json",
+  "path": "json/data/Bags.json",
+  "sha": "5e3240050591e6af84efc45f456850a386e53bcc",
+  "size": 483988,
+  "url": "https://api.github.com/repos/Norviah/animal-crossing/contents/json/data/Bags.json?ref=master",
+  "html_url": "https://github.com/Norviah/animal-crossing/blob/master/json/data/Bags.json",
+  "git_url": "https://api.github.com/repos/Norviah/animal-crossing/git/blobs/5e3240050591e6af84efc45f456850a386e53bcc",
+  "download_url": "https://raw.githubusercontent.com/Norviah/animal-crossing/master/json/data/Bags.json",
+  "type": "file",
+  "_links": {
+   "self": "https://api.github.com/repos/Norviah/animal-crossing/contents/json/data/Bags.json?ref=master",
+   "git": "https://api.github.com/repos/Norviah/animal-crossing/git/blobs/5e3240050591e6af84efc45f456850a386e53bcc",
+   "html": "https://github.com/Norviah/animal-crossing/blob/master/json/data/Bags.json"
+  }
+ },
+ {
+  "name": "Bottoms.json",
+  "path": "json/data/Bottoms.json",
+  "sha": "606eb7e3b5bc765619c2f4bbf675de910a090013",
+  "size": 1247709,
+  "url": "https://api.github.com/repos/Norviah/animal-crossing/contents/json/data/Bottoms.json?ref=master",
+  "html_url": "https://github.com/Norviah/animal-crossing/blob/master/json/data/Bottoms.json",
+  "git_url": "https://api.github.com/repos/Norviah/animal-crossing/git/blobs/606eb7e3b5bc765619c2f4bbf675de910a090013",
+  "download_url": "https://raw.githubusercontent.com/Norviah/animal-crossing/master/json/data/Bottoms.json",
+  "type": "file",
+  "_links": {
+   "self": "https://api.github.com/repos/Norviah/animal-crossing/contents/json/data/Bottoms.json?ref=master",
+   "git": "https://api.github.com/repos/Norviah/animal-crossing/git/blobs/606eb7e3b5bc765619c2f4bbf675de910a090013",
+   "html": "https://github.com/Norviah/animal-crossing/blob/master/json/data/Bottoms.json"
+  }
+ },
+ {
+  "name": "Ceiling Decor.json",
+  "path": "json/data/Ceiling Decor.json",
+  "sha": "8df448318c2a94aa6eb3c33ee8c19b74528fa712",
+  "size": 702917,
+  "url": "https://api.github.com/repos/Norviah/animal-crossing/contents/json/data/Ceiling%20Decor.json?ref=master",
+  "html_url": "https://github.com/Norviah/animal-crossing/blob/master/json/data/Ceiling%20Decor.json",
+  "git_url": "https://api.github.com/repos/Norviah/animal-crossing/git/blobs/8df448318c2a94aa6eb3c33ee8c19b74528fa712",
+  "download_url": "https://raw.githubusercontent.com/Norviah/animal-crossing/master/json/data/Ceiling%20Decor.json",
+  "type": "file",
+  "_links": {
+   "self": "https://api.github.com/repos/Norviah/animal-crossing/contents/json/data/Ceiling%20Decor.json?ref=master",
+   "git": "https://api.github.com/repos/Norviah/animal-crossing/git/blobs/8df448318c2a94aa6eb3c33ee8c19b74528fa712",
+   "html": "https://github.com/Norviah/animal-crossing/blob/master/json/data/Ceiling%20Decor.json"
+  }
+ },
+ {
+  "name": "Clothing Other.json",
+  "path": "json/data/Clothing Other.json",
+  "sha": "f102105322cb027b9b2561cf32e96d86c46089c2",
+  "size": 19006,
+  "url": "https://api.github.com/repos/Norviah/animal-crossing/contents/json/data/Clothing%20Other.json?ref=master",
+  "html_url": "https://github.com/Norviah/animal-crossing/blob/master/json/data/Clothing%20Other.json",
+  "git_url": "https://api.github.com/repos/Norviah/animal-crossing/git/blobs/f102105322cb027b9b2561cf32e96d86c46089c2",
+  "download_url": "https://raw.githubusercontent.com/Norviah/animal-crossing/master/json/data/Clothing%20Other.json",
+  "type": "file",
+  "_links": {
+   "self": "https://api.github.com/repos/Norviah/animal-crossing/contents/json/data/Clothing%20Other.json?ref=master",
+   "git": "https://api.github.com/repos/Norviah/animal-crossing/git/blobs/f102105322cb027b9b2561cf32e96d86c46089c2",
+   "html": "https://github.com/Norviah/animal-crossing/blob/master/json/data/Clothing%20Other.json"
+  }
+ },
+ {
+  "name": "Construction.json",
+  "path": "json/data/Construction.json",
+  "sha": "7512f8059d0420e8082cd6dc81f63911ae2f53d2",
+  "size": 303333,
+  "url": "https://api.github.com/repos/Norviah/animal-crossing/contents/json/data/Construction.json?ref=master",
+  "html_url": "https://github.com/Norviah/animal-crossing/blob/master/json/data/Construction.json",
+  "git_url": "https://api.github.com/repos/Norviah/animal-crossing/git/blobs/7512f8059d0420e8082cd6dc81f63911ae2f53d2",
+  "download_url": "https://raw.githubusercontent.com/Norviah/animal-crossing/master/json/data/Construction.json",
+  "type": "file",
+  "_links": {
+   "self": "https://api.github.com/repos/Norviah/animal-crossing/contents/json/data/Construction.json?ref=master",
+   "git": "https://api.github.com/repos/Norviah/animal-crossing/git/blobs/7512f8059d0420e8082cd6dc81f63911ae2f53d2",
+   "html": "https://github.com/Norviah/animal-crossing/blob/master/json/data/Construction.json"
+  }
+ },
+ {
+  "name": "Dress-Up.json",
+  "path": "json/data/Dress-Up.json",
+  "sha": "91c0d9cd74bde16d66a3279e59f2e3040db3040a",
+  "size": 1964796,
+  "url": "https://api.github.com/repos/Norviah/animal-crossing/contents/json/data/Dress-Up.json?ref=master",
+  "html_url": "https://github.com/Norviah/animal-crossing/blob/master/json/data/Dress-Up.json",
+  "git_url": "https://api.github.com/repos/Norviah/animal-crossing/git/blobs/91c0d9cd74bde16d66a3279e59f2e3040db3040a",
+  "download_url": "https://raw.githubusercontent.com/Norviah/animal-crossing/master/json/data/Dress-Up.json",
+  "type": "file",
+  "_links": {
+   "self": "https://api.github.com/repos/Norviah/animal-crossing/contents/json/data/Dress-Up.json?ref=master",
+   "git": "https://api.github.com/repos/Norviah/animal-crossing/git/blobs/91c0d9cd74bde16d66a3279e59f2e3040db3040a",
+   "html": "https://github.com/Norviah/animal-crossing/blob/master/json/data/Dress-Up.json"
+  }
+ },
+ {
+  "name": "Fencing.json",
+  "path": "json/data/Fencing.json",
+  "sha": "b472791c906b845282a5079bad25ab304d878b17",
+  "size": 147719,
+  "url": "https://api.github.com/repos/Norviah/animal-crossing/contents/json/data/Fencing.json?ref=master",
+  "html_url": "https://github.com/Norviah/animal-crossing/blob/master/json/data/Fencing.json",
+  "git_url": "https://api.github.com/repos/Norviah/animal-crossing/git/blobs/b472791c906b845282a5079bad25ab304d878b17",
+  "download_url": "https://raw.githubusercontent.com/Norviah/animal-crossing/master/json/data/Fencing.json",
+  "type": "file",
+  "_links": {
+   "self": "https://api.github.com/repos/Norviah/animal-crossing/contents/json/data/Fencing.json?ref=master",
+   "git": "https://api.github.com/repos/Norviah/animal-crossing/git/blobs/b472791c906b845282a5079bad25ab304d878b17",
+   "html": "https://github.com/Norviah/animal-crossing/blob/master/json/data/Fencing.json"
+  }
+ },
+ {
+  "name": "Fish.json",
+  "path": "json/data/Fish.json",
+  "sha": "306b47bc385f5e604ee14f80a2d2ef9115eb9c3f",
+  "size": 185338,
+  "url": "https://api.github.com/repos/Norviah/animal-crossing/contents/json/data/Fish.json?ref=master",
+  "html_url": "https://github.com/Norviah/animal-crossing/blob/master/json/data/Fish.json",
+  "git_url": "https://api.github.com/repos/Norviah/animal-crossing/git/blobs/306b47bc385f5e604ee14f80a2d2ef9115eb9c3f",
+  "download_url": "https://raw.githubusercontent.com/Norviah/animal-crossing/master/json/data/Fish.json",
+  "type": "file",
+  "_links": {
+   "self": "https://api.github.com/repos/Norviah/animal-crossing/contents/json/data/Fish.json?ref=master",
+   "git": "https://api.github.com/repos/Norviah/animal-crossing/git/blobs/306b47bc385f5e604ee14f80a2d2ef9115eb9c3f",
+   "html": "https://github.com/Norviah/animal-crossing/blob/master/json/data/Fish.json"
+  }
+ },
+ {
+  "name": "Floors.json",
+  "path": "json/data/Floors.json",
+  "sha": "b11110a57aa04729ec202c179862d9589fc0e644",
+  "size": 348185,
+  "url": "https://api.github.com/repos/Norviah/animal-crossing/contents/json/data/Floors.json?ref=master",
+  "html_url": "https://github.com/Norviah/animal-crossing/blob/master/json/data/Floors.json",
+  "git_url": "https://api.github.com/repos/Norviah/animal-crossing/git/blobs/b11110a57aa04729ec202c179862d9589fc0e644",
+  "download_url": "https://raw.githubusercontent.com/Norviah/animal-crossing/master/json/data/Floors.json",
+  "type": "file",
+  "_links": {
+   "self": "https://api.github.com/repos/Norviah/animal-crossing/contents/json/data/Floors.json?ref=master",
+   "git": "https://api.github.com/repos/Norviah/animal-crossing/git/blobs/b11110a57aa04729ec202c179862d9589fc0e644",
+   "html": "https://github.com/Norviah/animal-crossing/blob/master/json/data/Floors.json"
+  }
+ },
+ {
+  "name": "Fossils.json",
+  "path": "json/data/Fossils.json",
+  "sha": "ca3847dae23e7f0a725f5e2bba63d02dc402df5a",
+  "size": 115931,
+  "url": "https://api.github.com/repos/Norviah/animal-crossing/contents/json/data/Fossils.json?ref=master",
+  "html_url": "https://github.com/Norviah/animal-crossing/blob/master/json/data/Fossils.json",
+  "git_url": "https://api.github.com/repos/Norviah/animal-crossing/git/blobs/ca3847dae23e7f0a725f5e2bba63d02dc402df5a",
+  "download_url": "https://raw.githubusercontent.com/Norviah/animal-crossing/master/json/data/Fossils.json",
+  "type": "file",
+  "_links": {
+   "self": "https://api.github.com/repos/Norviah/animal-crossing/contents/json/data/Fossils.json?ref=master",
+   "git": "https://api.github.com/repos/Norviah/animal-crossing/git/blobs/ca3847dae23e7f0a725f5e2bba63d02dc402df5a",
+   "html": "https://github.com/Norviah/animal-crossing/blob/master/json/data/Fossils.json"
+  }
+ },
+ {
+  "name": "Gyroids.json",
+  "path": "json/data/Gyroids.json",
+  "sha": "9128a1ddc1264aa7a66f65040d6d01e3519ac6a3",
+  "size": 265377,
+  "url": "https://api.github.com/repos/Norviah/animal-crossing/contents/json/data/Gyroids.json?ref=master",
+  "html_url": "https://github.com/Norviah/animal-crossing/blob/master/json/data/Gyroids.json",
+  "git_url": "https://api.github.com/repos/Norviah/animal-crossing/git/blobs/9128a1ddc1264aa7a66f65040d6d01e3519ac6a3",
+  "download_url": "https://raw.githubusercontent.com/Norviah/animal-crossing/master/json/data/Gyroids.json",
+  "type": "file",
+  "_links": {
+   "self": "https://api.github.com/repos/Norviah/animal-crossing/contents/json/data/Gyroids.json?ref=master",
+   "git": "https://api.github.com/repos/Norviah/animal-crossing/git/blobs/9128a1ddc1264aa7a66f65040d6d01e3519ac6a3",
+   "html": "https://github.com/Norviah/animal-crossing/blob/master/json/data/Gyroids.json"
+  }
+ },
+ {
+  "name": "Headwear.json",
+  "path": "json/data/Headwear.json",
+  "sha": "04fbd5c01922fa6de486614af862e6fa3f56cec8",
+  "size": 1744372,
+  "url": "https://api.github.com/repos/Norviah/animal-crossing/contents/json/data/Headwear.json?ref=master",
+  "html_url": "https://github.com/Norviah/animal-crossing/blob/master/json/data/Headwear.json",
+  "git_url": "https://api.github.com/repos/Norviah/animal-crossing/git/blobs/04fbd5c01922fa6de486614af862e6fa3f56cec8",
+  "download_url": "https://raw.githubusercontent.com/Norviah/animal-crossing/master/json/data/Headwear.json",
+  "type": "file",
+  "_links": {
+   "self": "https://api.github.com/repos/Norviah/animal-crossing/contents/json/data/Headwear.json?ref=master",
+   "git": "https://api.github.com/repos/Norviah/animal-crossing/git/blobs/04fbd5c01922fa6de486614af862e6fa3f56cec8",
+   "html": "https://github.com/Norviah/animal-crossing/blob/master/json/data/Headwear.json"
+  }
+ },
+ {
+  "name": "Housewares.json",
+  "path": "json/data/Housewares.json",
+  "sha": "c95327e081121c92317b71dce3c812e3fc4963b7",
+  "size": 15250373,
+  "url": "https://api.github.com/repos/Norviah/animal-crossing/contents/json/data/Housewares.json?ref=master",
+  "html_url": "https://github.com/Norviah/animal-crossing/blob/master/json/data/Housewares.json",
+  "git_url": "https://api.github.com/repos/Norviah/animal-crossing/git/blobs/c95327e081121c92317b71dce3c812e3fc4963b7",
+  "download_url": "https://raw.githubusercontent.com/Norviah/animal-crossing/master/json/data/Housewares.json",
+  "type": "file",
+  "_links": {
+   "self": "https://api.github.com/repos/Norviah/animal-crossing/contents/json/data/Housewares.json?ref=master",
+   "git": "https://api.github.com/repos/Norviah/animal-crossing/git/blobs/c95327e081121c92317b71dce3c812e3fc4963b7",
+   "html": "https://github.com/Norviah/animal-crossing/blob/master/json/data/Housewares.json"
+  }
+ },
+ {
+  "name": "Insects.json",
+  "path": "json/data/Insects.json",
+  "sha": "a8d8d9463819612de502909168809a78596cc910",
+  "size": 185202,
+  "url": "https://api.github.com/repos/Norviah/animal-crossing/contents/json/data/Insects.json?ref=master",
+  "html_url": "https://github.com/Norviah/animal-crossing/blob/master/json/data/Insects.json",
+  "git_url": "https://api.github.com/repos/Norviah/animal-crossing/git/blobs/a8d8d9463819612de502909168809a78596cc910",
+  "download_url": "https://raw.githubusercontent.com/Norviah/animal-crossing/master/json/data/Insects.json",
+  "type": "file",
+  "_links": {
+   "self": "https://api.github.com/repos/Norviah/animal-crossing/contents/json/data/Insects.json?ref=master",
+   "git": "https://api.github.com/repos/Norviah/animal-crossing/git/blobs/a8d8d9463819612de502909168809a78596cc910",
+   "html": "https://github.com/Norviah/animal-crossing/blob/master/json/data/Insects.json"
+  }
+ },
+ {
+  "name": "Interior Structures.json",
+  "path": "json/data/Interior Structures.json",
+  "sha": "ab15abe74bd3063966df80d4dfd2dc748660fa76",
+  "size": 96185,
+  "url": "https://api.github.com/repos/Norviah/animal-crossing/contents/json/data/Interior%20Structures.json?ref=master",
+  "html_url": "https://github.com/Norviah/animal-crossing/blob/master/json/data/Interior%20Structures.json",
+  "git_url": "https://api.github.com/repos/Norviah/animal-crossing/git/blobs/ab15abe74bd3063966df80d4dfd2dc748660fa76",
+  "download_url": "https://raw.githubusercontent.com/Norviah/animal-crossing/master/json/data/Interior%20Structures.json",
+  "type": "file",
+  "_links": {
+   "self": "https://api.github.com/repos/Norviah/animal-crossing/contents/json/data/Interior%20Structures.json?ref=master",
+   "git": "https://api.github.com/repos/Norviah/animal-crossing/git/blobs/ab15abe74bd3063966df80d4dfd2dc748660fa76",
+   "html": "https://github.com/Norviah/animal-crossing/blob/master/json/data/Interior%20Structures.json"
+  }
+ },
+ {
+  "name": "Message Cards.json",
+  "path": "json/data/Message Cards.json",
+  "sha": "693bd0bc5f721ce180d20d2e4b5476cf324a480b",
+  "size": 50037,
+  "url": "https://api.github.com/repos/Norviah/animal-crossing/contents/json/data/Message%20Cards.json?ref=master",
+  "html_url": "https://github.com/Norviah/animal-crossing/blob/master/json/data/Message%20Cards.json",
+  "git_url": "https://api.github.com/repos/Norviah/animal-crossing/git/blobs/693bd0bc5f721ce180d20d2e4b5476cf324a480b",
+  "download_url": "https://raw.githubusercontent.com/Norviah/animal-crossing/master/json/data/Message%20Cards.json",
+  "type": "file",
+  "_links": {
+   "self": "https://api.github.com/repos/Norviah/animal-crossing/contents/json/data/Message%20Cards.json?ref=master",
+   "git": "https://api.github.com/repos/Norviah/animal-crossing/git/blobs/693bd0bc5f721ce180d20d2e4b5476cf324a480b",
+   "html": "https://github.com/Norviah/animal-crossing/blob/master/json/data/Message%20Cards.json"
+  }
+ },
+ {
+  "name": "Miscellaneous.json",
+  "path": "json/data/Miscellaneous.json",
+  "sha": "8551fa21c76fdbd58df09f87574ec82ddd6ab663",
+  "size": 5917356,
+  "url": "https://api.github.com/repos/Norviah/animal-crossing/contents/json/data/Miscellaneous.json?ref=master",
+  "html_url": "https://github.com/Norviah/animal-crossing/blob/master/json/data/Miscellaneous.json",
+  "git_url": "https://api.github.com/repos/Norviah/animal-crossing/git/blobs/8551fa21c76fdbd58df09f87574ec82ddd6ab663",
+  "download_url": "https://raw.githubusercontent.com/Norviah/animal-crossing/master/json/data/Miscellaneous.json",
+  "type": "file",
+  "_links": {
+   "self": "https://api.github.com/repos/Norviah/animal-crossing/contents/json/data/Miscellaneous.json?ref=master",
+   "git": "https://api.github.com/repos/Norviah/animal-crossing/git/blobs/8551fa21c76fdbd58df09f87574ec82ddd6ab663",
+   "html": "https://github.com/Norviah/animal-crossing/blob/master/json/data/Miscellaneous.json"
+  }
+ },
+ {
+  "name": "Music.json",
+  "path": "json/data/Music.json",
+  "sha": "6b7ba52664f99b84809e8e3090d1b0ad83f56ef4",
+  "size": 142497,
+  "url": "https://api.github.com/repos/Norviah/animal-crossing/contents/json/data/Music.json?ref=master",
+  "html_url": "https://github.com/Norviah/animal-crossing/blob/master/json/data/Music.json",
+  "git_url": "https://api.github.com/repos/Norviah/animal-crossing/git/blobs/6b7ba52664f99b84809e8e3090d1b0ad83f56ef4",
+  "download_url": "https://raw.githubusercontent.com/Norviah/animal-crossing/master/json/data/Music.json",
+  "type": "file",
+  "_links": {
+   "self": "https://api.github.com/repos/Norviah/animal-crossing/contents/json/data/Music.json?ref=master",
+   "git": "https://api.github.com/repos/Norviah/animal-crossing/git/blobs/6b7ba52664f99b84809e8e3090d1b0ad83f56ef4",
+   "html": "https://github.com/Norviah/animal-crossing/blob/master/json/data/Music.json"
+  }
+ },
+ {
+  "name": "Other.json",
+  "path": "json/data/Other.json",
+  "sha": "6584cc3657cbb02b0b0de8c69764f08d89c4a417",
+  "size": 578792,
+  "url": "https://api.github.com/repos/Norviah/animal-crossing/contents/json/data/Other.json?ref=master",
+  "html_url": "https://github.com/Norviah/animal-crossing/blob/master/json/data/Other.json",
+  "git_url": "https://api.github.com/repos/Norviah/animal-crossing/git/blobs/6584cc3657cbb02b0b0de8c69764f08d89c4a417",
+  "download_url": "https://raw.githubusercontent.com/Norviah/animal-crossing/master/json/data/Other.json",
+  "type": "file",
+  "_links": {
+   "self": "https://api.github.com/repos/Norviah/animal-crossing/contents/json/data/Other.json?ref=master",
+   "git": "https://api.github.com/repos/Norviah/animal-crossing/git/blobs/6584cc3657cbb02b0b0de8c69764f08d89c4a417",
+   "html": "https://github.com/Norviah/animal-crossing/blob/master/json/data/Other.json"
+  }
+ },
+ {
+  "name": "Paradise Planning.json",
+  "path": "json/data/Paradise Planning.json",
+  "sha": "ae6ac95dcc7f44a2fac780d6c461d57c5275917a",
+  "size": 347060,
+  "url": "https://api.github.com/repos/Norviah/animal-crossing/contents/json/data/Paradise%20Planning.json?ref=master",
+  "html_url": "https://github.com/Norviah/animal-crossing/blob/master/json/data/Paradise%20Planning.json",
+  "git_url": "https://api.github.com/repos/Norviah/animal-crossing/git/blobs/ae6ac95dcc7f44a2fac780d6c461d57c5275917a",
+  "download_url": "https://raw.githubusercontent.com/Norviah/animal-crossing/master/json/data/Paradise%20Planning.json",
+  "type": "file",
+  "_links": {
+   "self": "https://api.github.com/repos/Norviah/animal-crossing/contents/json/data/Paradise%20Planning.json?ref=master",
+   "git": "https://api.github.com/repos/Norviah/animal-crossing/git/blobs/ae6ac95dcc7f44a2fac780d6c461d57c5275917a",
+   "html": "https://github.com/Norviah/animal-crossing/blob/master/json/data/Paradise%20Planning.json"
+  }
+ },
+ {
+  "name": "Photos.json",
+  "path": "json/data/Photos.json",
+  "sha": "e64d3ce48af9f310cd071a3e895560e69b63a535",
+  "size": 3768841,
+  "url": "https://api.github.com/repos/Norviah/animal-crossing/contents/json/data/Photos.json?ref=master",
+  "html_url": "https://github.com/Norviah/animal-crossing/blob/master/json/data/Photos.json",
+  "git_url": "https://api.github.com/repos/Norviah/animal-crossing/git/blobs/e64d3ce48af9f310cd071a3e895560e69b63a535",
+  "download_url": "https://raw.githubusercontent.com/Norviah/animal-crossing/master/json/data/Photos.json",
+  "type": "file",
+  "_links": {
+   "self": "https://api.github.com/repos/Norviah/animal-crossing/contents/json/data/Photos.json?ref=master",
+   "git": "https://api.github.com/repos/Norviah/animal-crossing/git/blobs/e64d3ce48af9f310cd071a3e895560e69b63a535",
+   "html": "https://github.com/Norviah/animal-crossing/blob/master/json/data/Photos.json"
+  }
+ },
+ {
+  "name": "Posters.json",
+  "path": "json/data/Posters.json",
+  "sha": "ce3ea99de5345ccf02c33fc46454dae637a41d17",
+  "size": 646808,
+  "url": "https://api.github.com/repos/Norviah/animal-crossing/contents/json/data/Posters.json?ref=master",
+  "html_url": "https://github.com/Norviah/animal-crossing/blob/master/json/data/Posters.json",
+  "git_url": "https://api.github.com/repos/Norviah/animal-crossing/git/blobs/ce3ea99de5345ccf02c33fc46454dae637a41d17",
+  "download_url": "https://raw.githubusercontent.com/Norviah/animal-crossing/master/json/data/Posters.json",
+  "type": "file",
+  "_links": {
+   "self": "https://api.github.com/repos/Norviah/animal-crossing/contents/json/data/Posters.json?ref=master",
+   "git": "https://api.github.com/repos/Norviah/animal-crossing/git/blobs/ce3ea99de5345ccf02c33fc46454dae637a41d17",
+   "html": "https://github.com/Norviah/animal-crossing/blob/master/json/data/Posters.json"
+  }
+ },
+ {
+  "name": "Reactions.json",
+  "path": "json/data/Reactions.json",
+  "sha": "b445c150c5d7f3a1bbbf0259250f20755653e375",
+  "size": 81065,
+  "url": "https://api.github.com/repos/Norviah/animal-crossing/contents/json/data/Reactions.json?ref=master",
+  "html_url": "https://github.com/Norviah/animal-crossing/blob/master/json/data/Reactions.json",
+  "git_url": "https://api.github.com/repos/Norviah/animal-crossing/git/blobs/b445c150c5d7f3a1bbbf0259250f20755653e375",
+  "download_url": "https://raw.githubusercontent.com/Norviah/animal-crossing/master/json/data/Reactions.json",
+  "type": "file",
+  "_links": {
+   "self": "https://api.github.com/repos/Norviah/animal-crossing/contents/json/data/Reactions.json?ref=master",
+   "git": "https://api.github.com/repos/Norviah/animal-crossing/git/blobs/b445c150c5d7f3a1bbbf0259250f20755653e375",
+   "html": "https://github.com/Norviah/animal-crossing/blob/master/json/data/Reactions.json"
+  }
+ },
+ {
+  "name": "Recipes.json",
+  "path": "json/data/Recipes.json",
+  "sha": "c79a6394fc48d8097f153798008ffceb53521895",
+  "size": 1769745,
+  "url": "https://api.github.com/repos/Norviah/animal-crossing/contents/json/data/Recipes.json?ref=master",
+  "html_url": "https://github.com/Norviah/animal-crossing/blob/master/json/data/Recipes.json",
+  "git_url": "https://api.github.com/repos/Norviah/animal-crossing/git/blobs/c79a6394fc48d8097f153798008ffceb53521895",
+  "download_url": "https://raw.githubusercontent.com/Norviah/animal-crossing/master/json/data/Recipes.json",
+  "type": "file",
+  "_links": {
+   "self": "https://api.github.com/repos/Norviah/animal-crossing/contents/json/data/Recipes.json?ref=master",
+   "git": "https://api.github.com/repos/Norviah/animal-crossing/git/blobs/c79a6394fc48d8097f153798008ffceb53521895",
+   "html": "https://github.com/Norviah/animal-crossing/blob/master/json/data/Recipes.json"
+  }
+ },
+ {
+  "name": "Rugs.json",
+  "path": "json/data/Rugs.json",
+  "sha": "ea2460777618d8e85140bf4a1c5746fd0c35d98d",
+  "size": 355197,
+  "url": "https://api.github.com/repos/Norviah/animal-crossing/contents/json/data/Rugs.json?ref=master",
+  "html_url": "https://github.com/Norviah/animal-crossing/blob/master/json/data/Rugs.json",
+  "git_url": "https://api.github.com/repos/Norviah/animal-crossing/git/blobs/ea2460777618d8e85140bf4a1c5746fd0c35d98d",
+  "download_url": "https://raw.githubusercontent.com/Norviah/animal-crossing/master/json/data/Rugs.json",
+  "type": "file",
+  "_links": {
+   "self": "https://api.github.com/repos/Norviah/animal-crossing/contents/json/data/Rugs.json?ref=master",
+   "git": "https://api.github.com/repos/Norviah/animal-crossing/git/blobs/ea2460777618d8e85140bf4a1c5746fd0c35d98d",
+   "html": "https://github.com/Norviah/animal-crossing/blob/master/json/data/Rugs.json"
+  }
+ },
+ {
+  "name": "Sea Creatures.json",
+  "path": "json/data/Sea Creatures.json",
+  "sha": "f6d6fcaa398e6cdf8e8f37adec5a179e030bb250",
+  "size": 100474,
+  "url": "https://api.github.com/repos/Norviah/animal-crossing/contents/json/data/Sea%20Creatures.json?ref=master",
+  "html_url": "https://github.com/Norviah/animal-crossing/blob/master/json/data/Sea%20Creatures.json",
+  "git_url": "https://api.github.com/repos/Norviah/animal-crossing/git/blobs/f6d6fcaa398e6cdf8e8f37adec5a179e030bb250",
+  "download_url": "https://raw.githubusercontent.com/Norviah/animal-crossing/master/json/data/Sea%20Creatures.json",
+  "type": "file",
+  "_links": {
+   "self": "https://api.github.com/repos/Norviah/animal-crossing/contents/json/data/Sea%20Creatures.json?ref=master",
+   "git": "https://api.github.com/repos/Norviah/animal-crossing/git/blobs/f6d6fcaa398e6cdf8e8f37adec5a179e030bb250",
+   "html": "https://github.com/Norviah/animal-crossing/blob/master/json/data/Sea%20Creatures.json"
+  }
+ },
+ {
+  "name": "Seasons and Events.json",
+  "path": "json/data/Seasons and Events.json",
+  "sha": "a31e4fc10c0385c19274868d7832ce35357de388",
+  "size": 96657,
+  "url": "https://api.github.com/repos/Norviah/animal-crossing/contents/json/data/Seasons%20and%20Events.json?ref=master",
+  "html_url": "https://github.com/Norviah/animal-crossing/blob/master/json/data/Seasons%20and%20Events.json",
+  "git_url": "https://api.github.com/repos/Norviah/animal-crossing/git/blobs/a31e4fc10c0385c19274868d7832ce35357de388",
+  "download_url": "https://raw.githubusercontent.com/Norviah/animal-crossing/master/json/data/Seasons%20and%20Events.json",
+  "type": "file",
+  "_links": {
+   "self": "https://api.github.com/repos/Norviah/animal-crossing/contents/json/data/Seasons%20and%20Events.json?ref=master",
+   "git": "https://api.github.com/repos/Norviah/animal-crossing/git/blobs/a31e4fc10c0385c19274868d7832ce35357de388",
+   "html": "https://github.com/Norviah/animal-crossing/blob/master/json/data/Seasons%20and%20Events.json"
+  }
+ },
+ {
+  "name": "Shoes.json",
+  "path": "json/data/Shoes.json",
+  "sha": "a83f2ef0b382ca484f272af53dd8d62692dd3179",
+  "size": 840790,
+  "url": "https://api.github.com/repos/Norviah/animal-crossing/contents/json/data/Shoes.json?ref=master",
+  "html_url": "https://github.com/Norviah/animal-crossing/blob/master/json/data/Shoes.json",
+  "git_url": "https://api.github.com/repos/Norviah/animal-crossing/git/blobs/a83f2ef0b382ca484f272af53dd8d62692dd3179",
+  "download_url": "https://raw.githubusercontent.com/Norviah/animal-crossing/master/json/data/Shoes.json",
+  "type": "file",
+  "_links": {
+   "self": "https://api.github.com/repos/Norviah/animal-crossing/contents/json/data/Shoes.json?ref=master",
+   "git": "https://api.github.com/repos/Norviah/animal-crossing/git/blobs/a83f2ef0b382ca484f272af53dd8d62692dd3179",
+   "html": "https://github.com/Norviah/animal-crossing/blob/master/json/data/Shoes.json"
+  }
+ },
+ {
+  "name": "Socks.json",
+  "path": "json/data/Socks.json",
+  "sha": "1af5b7c7c5ac6c912f5e2836a57335e8473da134",
+  "size": 571220,
+  "url": "https://api.github.com/repos/Norviah/animal-crossing/contents/json/data/Socks.json?ref=master",
+  "html_url": "https://github.com/Norviah/animal-crossing/blob/master/json/data/Socks.json",
+  "git_url": "https://api.github.com/repos/Norviah/animal-crossing/git/blobs/1af5b7c7c5ac6c912f5e2836a57335e8473da134",
+  "download_url": "https://raw.githubusercontent.com/Norviah/animal-crossing/master/json/data/Socks.json",
+  "type": "file",
+  "_links": {
+   "self": "https://api.github.com/repos/Norviah/animal-crossing/contents/json/data/Socks.json?ref=master",
+   "git": "https://api.github.com/repos/Norviah/animal-crossing/git/blobs/1af5b7c7c5ac6c912f5e2836a57335e8473da134",
+   "html": "https://github.com/Norviah/animal-crossing/blob/master/json/data/Socks.json"
+  }
+ },
+ {
+  "name": "Special NPCs.json",
+  "path": "json/data/Special NPCs.json",
+  "sha": "d42cf0499e10477c1c955860acc8dbe09657f6cf",
+  "size": 62381,
+  "url": "https://api.github.com/repos/Norviah/animal-crossing/contents/json/data/Special%20NPCs.json?ref=master",
+  "html_url": "https://github.com/Norviah/animal-crossing/blob/master/json/data/Special%20NPCs.json",
+  "git_url": "https://api.github.com/repos/Norviah/animal-crossing/git/blobs/d42cf0499e10477c1c955860acc8dbe09657f6cf",
+  "download_url": "https://raw.githubusercontent.com/Norviah/animal-crossing/master/json/data/Special%20NPCs.json",
+  "type": "file",
+  "_links": {
+   "self": "https://api.github.com/repos/Norviah/animal-crossing/contents/json/data/Special%20NPCs.json?ref=master",
+   "git": "https://api.github.com/repos/Norviah/animal-crossing/git/blobs/d42cf0499e10477c1c955860acc8dbe09657f6cf",
+   "html": "https://github.com/Norviah/animal-crossing/blob/master/json/data/Special%20NPCs.json"
+  }
+ },
+ {
+  "name": "Tools-Goods.json",
+  "path": "json/data/Tools-Goods.json",
+  "sha": "5f7c18d35a70a85d7698b0c7d19b2fc48e285cf8",
+  "size": 516182,
+  "url": "https://api.github.com/repos/Norviah/animal-crossing/contents/json/data/Tools-Goods.json?ref=master",
+  "html_url": "https://github.com/Norviah/animal-crossing/blob/master/json/data/Tools-Goods.json",
+  "git_url": "https://api.github.com/repos/Norviah/animal-crossing/git/blobs/5f7c18d35a70a85d7698b0c7d19b2fc48e285cf8",
+  "download_url": "https://raw.githubusercontent.com/Norviah/animal-crossing/master/json/data/Tools-Goods.json",
+  "type": "file",
+  "_links": {
+   "self": "https://api.github.com/repos/Norviah/animal-crossing/contents/json/data/Tools-Goods.json?ref=master",
+   "git": "https://api.github.com/repos/Norviah/animal-crossing/git/blobs/5f7c18d35a70a85d7698b0c7d19b2fc48e285cf8",
+   "html": "https://github.com/Norviah/animal-crossing/blob/master/json/data/Tools-Goods.json"
+  }
+ },
+ {
+  "name": "Tops.json",
+  "path": "json/data/Tops.json",
+  "sha": "43957e153a7f0b23624829fb732d322ded8a56ca",
+  "size": 2315085,
+  "url": "https://api.github.com/repos/Norviah/animal-crossing/contents/json/data/Tops.json?ref=master",
+  "html_url": "https://github.com/Norviah/animal-crossing/blob/master/json/data/Tops.json",
+  "git_url": "https://api.github.com/repos/Norviah/animal-crossing/git/blobs/43957e153a7f0b23624829fb732d322ded8a56ca",
+  "download_url": "https://raw.githubusercontent.com/Norviah/animal-crossing/master/json/data/Tops.json",
+  "type": "file",
+  "_links": {
+   "self": "https://api.github.com/repos/Norviah/animal-crossing/contents/json/data/Tops.json?ref=master",
+   "git": "https://api.github.com/repos/Norviah/animal-crossing/git/blobs/43957e153a7f0b23624829fb732d322ded8a56ca",
+   "html": "https://github.com/Norviah/animal-crossing/blob/master/json/data/Tops.json"
+  }
+ },
+ {
+  "name": "Translations.json",
+  "path": "json/data/Translations.json",
+  "sha": "eac47639ddd9e0b37811dd3b319d0620914f6dfd",
+  "size": 10959679,
+  "url": "https://api.github.com/repos/Norviah/animal-crossing/contents/json/data/Translations.json?ref=master",
+  "html_url": "https://github.com/Norviah/animal-crossing/blob/master/json/data/Translations.json",
+  "git_url": "https://api.github.com/repos/Norviah/animal-crossing/git/blobs/eac47639ddd9e0b37811dd3b319d0620914f6dfd",
+  "download_url": "https://raw.githubusercontent.com/Norviah/animal-crossing/master/json/data/Translations.json",
+  "type": "file",
+  "_links": {
+   "self": "https://api.github.com/repos/Norviah/animal-crossing/contents/json/data/Translations.json?ref=master",
+   "git": "https://api.github.com/repos/Norviah/animal-crossing/git/blobs/eac47639ddd9e0b37811dd3b319d0620914f6dfd",
+   "html": "https://github.com/Norviah/animal-crossing/blob/master/json/data/Translations.json"
+  }
+ },
+ {
+  "name": "Umbrellas.json",
+  "path": "json/data/Umbrellas.json",
+  "sha": "2694a42bb5a428fc9c9118782b7ba85d5750fd6b",
+  "size": 104093,
+  "url": "https://api.github.com/repos/Norviah/animal-crossing/contents/json/data/Umbrellas.json?ref=master",
+  "html_url": "https://github.com/Norviah/animal-crossing/blob/master/json/data/Umbrellas.json",
+  "git_url": "https://api.github.com/repos/Norviah/animal-crossing/git/blobs/2694a42bb5a428fc9c9118782b7ba85d5750fd6b",
+  "download_url": "https://raw.githubusercontent.com/Norviah/animal-crossing/master/json/data/Umbrellas.json",
+  "type": "file",
+  "_links": {
+   "self": "https://api.github.com/repos/Norviah/animal-crossing/contents/json/data/Umbrellas.json?ref=master",
+   "git": "https://api.github.com/repos/Norviah/animal-crossing/git/blobs/2694a42bb5a428fc9c9118782b7ba85d5750fd6b",
+   "html": "https://github.com/Norviah/animal-crossing/blob/master/json/data/Umbrellas.json"
+  }
+ },
+ {
+  "name": "Villagers.json",
+  "path": "json/data/Villagers.json",
+  "sha": "62dae47bcfba4eb2dc33122ca2c3ab309fd45607",
+  "size": 993193,
+  "url": "https://api.github.com/repos/Norviah/animal-crossing/contents/json/data/Villagers.json?ref=master",
+  "html_url": "https://github.com/Norviah/animal-crossing/blob/master/json/data/Villagers.json",
+  "git_url": "https://api.github.com/repos/Norviah/animal-crossing/git/blobs/62dae47bcfba4eb2dc33122ca2c3ab309fd45607",
+  "download_url": "https://raw.githubusercontent.com/Norviah/animal-crossing/master/json/data/Villagers.json",
+  "type": "file",
+  "_links": {
+   "self": "https://api.github.com/repos/Norviah/animal-crossing/contents/json/data/Villagers.json?ref=master",
+   "git": "https://api.github.com/repos/Norviah/animal-crossing/git/blobs/62dae47bcfba4eb2dc33122ca2c3ab309fd45607",
+   "html": "https://github.com/Norviah/animal-crossing/blob/master/json/data/Villagers.json"
+  }
+ },
+ {
+  "name": "Wall-mounted.json",
+  "path": "json/data/Wall-mounted.json",
+  "sha": "a0c41499f584c87a8d275d313d44bd38b7b79aff",
+  "size": 1356642,
+  "url": "https://api.github.com/repos/Norviah/animal-crossing/contents/json/data/Wall-mounted.json?ref=master",
+  "html_url": "https://github.com/Norviah/animal-crossing/blob/master/json/data/Wall-mounted.json",
+  "git_url": "https://api.github.com/repos/Norviah/animal-crossing/git/blobs/a0c41499f584c87a8d275d313d44bd38b7b79aff",
+  "download_url": "https://raw.githubusercontent.com/Norviah/animal-crossing/master/json/data/Wall-mounted.json",
+  "type": "file",
+  "_links": {
+   "self": "https://api.github.com/repos/Norviah/animal-crossing/contents/json/data/Wall-mounted.json?ref=master",
+   "git": "https://api.github.com/repos/Norviah/animal-crossing/git/blobs/a0c41499f584c87a8d275d313d44bd38b7b79aff",
+   "html": "https://github.com/Norviah/animal-crossing/blob/master/json/data/Wall-mounted.json"
+  }
+ },
+ {
+  "name": "Wallpaper.json",
+  "path": "json/data/Wallpaper.json",
+  "sha": "c6fe3788b11ef137204e1e1d218db11604815bbd",
+  "size": 567008,
+  "url": "https://api.github.com/repos/Norviah/animal-crossing/contents/json/data/Wallpaper.json?ref=master",
+  "html_url": "https://github.com/Norviah/animal-crossing/blob/master/json/data/Wallpaper.json",
+  "git_url": "https://api.github.com/repos/Norviah/animal-crossing/git/blobs/c6fe3788b11ef137204e1e1d218db11604815bbd",
+  "download_url": "https://raw.githubusercontent.com/Norviah/animal-crossing/master/json/data/Wallpaper.json",
+  "type": "file",
+  "_links": {
+   "self": "https://api.github.com/repos/Norviah/animal-crossing/contents/json/data/Wallpaper.json?ref=master",
+   "git": "https://api.github.com/repos/Norviah/animal-crossing/git/blobs/c6fe3788b11ef137204e1e1d218db11604815bbd",
+   "html": "https://github.com/Norviah/animal-crossing/blob/master/json/data/Wallpaper.json"
+  }
+ }
+]

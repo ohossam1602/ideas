@@ -1,0 +1,308 @@
+ADDRESS: https://steamcommunity.com/sharedfiles/filedetails/?id=1907608608
+READ ON: 2026-12-25
+
+# Steam Community :: Guide :: Planet Zoo Controls And Shortcuts
+
+Store Page
+
+Planet Zoo
+
+All Discussions Screenshots Artwork Broadcasts Videos Workshop News Guides Reviews
+
+### Planet Zoo
+
+Store Page
+
+Planet Zoo > Guides > scarboy17's Guides
+
+This item has been removed from the community because it violates Steam Community & Content Guidelines. It is only visible to you. If you believe your item has been removed by mistake, please contact Steam Support.
+
+This item is incompatible with Planet Zoo. Please see the instructions page for reasons why this item might not work within Planet Zoo.
+
+257 ratings
+
+Planet Zoo Controls And Shortcuts
+
+By scarboy17
+
+A Complete List of all The Planet Zoo Controls and Shortcuts for easy Viewing
+
+7
+
+1
+
+3
+
+2
+
+1
+
+1
+
+1
+
+1
+
+1
+
+10
+
+Award
+
+Favorite
+
+Favorited
+
+Unfavorite
+
+Share
+
+This item has been added to your Favorites.
+
+Created by
+
+scarboy17
+Offline
+
+Category: Gameplay Basics, Walkthroughs
+
+Languages: English
+
+Posted
+
+6 Nov, 2019 @ 1:28pm
+| 14,725 | Unique Visitors
+| 642 | Current Favorites
+
+Guide Index
+
+Overview
+
+Planet Zoo Controls and Shortcuts
+
+Mouse Controls
+
+Object Placement Controls
+
+Path Edit Mode
+
+Terrain Edit Mode
+
+Track Edit Mode
+
+Building Edit Mode
+
+General Shortcuts
+
+Menu Shortcuts
+
+Miscellaneous Camera Controls
+
+Comments
+
+Planet Zoo Controls and Shortcuts
+
+I Have Compiled a List of all the Controls and Shortcuts in the Game for easy Viewing anywhere and anytime
+
+Mouse Controls
+
+Move Cursor – Move Mouse
+Activate Button & Select Object – Left Mouse Button
+Camera Pan – Right Mouse Button + Move Mouse
+Camera Tilt/Rotate – Scroll + Move Mouse
+Camera Tilt/Rotate - Left/Right Mouse Button + Move Mouse
+Camera Zoom – Scroll
+
+Object Placement Controls
+
+Place Object – Left Mouse Button
+Cancel Placement – Right Mouse Button
+Cancel Placement – ESC
+Rotate - Z + ↔
+Rotate 90 Degrees – Z
+Adjust Vertical Height – Shift + ↕
+Reset Vertical Height – Shift
+Lock to Surface Axes – CTRL + Move Mouse
+Toggle Angle Snap On/Off – Space
+Toggle Align to Surface On/Off – V
+Flatten Terrain On/Off – K
+Snap Attachments/Decorations to Wall Piece Centre – F
+
+Path Edit Mode
+
+Place Path – Left Mouse Button
+Delete Path – Right Mouse Button
+Raise/Lower Path – Left Mouse Button on Path Preview Then ↕
+Raise Path (Without Placing) – U
+Lower Path (Without Placing) – J
+Rotate Junction Angle – Z on Junction Preview then Move Mouse
+Right Angle Join – Z hold when path preview joins to existing path.
+Adjust Vertical Height – Shift + ↕
+Reset Vertical Height – Shift
+Disable Path Joins – CTRL During Path Placement
+Toggle Angle Snap On/Off – Space
+Decrease Path Length – (-)
+Increase Path Length - =
+Decrease Path Width – [
+Increase Path Width - ]
+Delete Path On/Off – Del
+Path T Junction Joins On/Off – X
+Create Y Junction – Z Hold while making a new Junction from Existing Path
+Toggle Curved Slopes On/Off – V
+Enter/Exit Align to Grid – N
+Toggle Align to Placement Suggestions On/Off – B
+
+Terrain Edit Mode
+
+Apply Brush – Left Mouse Button
+Apply Inverse Brush (Push/Pull Brushes) - Left Mouse Button + ctrl
+Decrease Brush Intensity – (-)
+Increase Brush Intensity - =
+Decrease Brush Size – [
+Increase Brush Size - ]
+
+Track Edit Mode
+
+Use Handles – Left Mouse Button + Move Mouse
+Build Track Piece - Left Mouse Button
+Build Track Piece – Enter
+Delete Track Piece - Right Mouse Button
+Delete Track Piece – Del
+Select Track Piece - Left Mouse Button on Placed Piece
+Cancel/Close – ESC
+Toggle Angle Snap On/Off – Space
+
+Building Edit Mode
+
+Place Piece - Left Mouse Button
+Cancel Placement - Right Mouse Button
+Select Multiple Pieces – CTRL + Left Mouse Button
+Rotate (Attachments & Decorations) – Z + ↔
+Rotate 90 Degrees – Z
+Toggle Advanced Move/Rotate – X
+Adjust Vertical Height – Shift + ↕
+Reset Vertical Height – Shift
+Lock to Surface Axes – CTRL + Move Mouse
+Toggle Angle Snap On/Off – Space
+Toggle Align to Surface On/Off – V
+Flatten Terrain On/Off – K
+
+General Shortcuts
+
+Pan Camera Forwards - W
+Pan Camera Backwards - S
+Pan Camera Left - A
+Pan Camera Right – D
+Raise Camera – E
+Lower Camera – Q
+Zoom Camera In – Page Up
+Zoom Camera Out – Page Down
+Toggle Freelook Camera On/Off – T
+Increase Freelook Camera Speed – Shift
+Cancel Placement, Close Browser, Deselect Object – ESC
+Delete Selected Object – DEL
+Change Simulation Speed – O
+Pause Simulation – P
+Undo – CTRL + Z
+Redo – CTRL + Y
+Duplicate Object/Building – CTRL + D
+Move Selection – M
+Enter Group Edit Mode – R
+Show/Hide User Interface – G
+Camera Torch – L
+
+Menu Shortcuts
+
+Controls Help (Show/Hide) – F1
+Open Save Menu – F5
+Open Load Menu – F9
+Open Zoo Management – 1
+Open Animal Trading – 2
+Open Exhibit Trading – F2
+Open Barriers – 3
+Open Habitat – 4
+Open Nature – 5
+Open Zoo Facilities – 6
+Open Construction – 7
+Open My Blueprints – 8
+Open Paths – 9
+Open Terrain – 0
+Open Heat Maps – H
+Open Multi Select – I
+
+Miscellaneous Camera Controls
+
+Ride Camera Previous – Left←
+Ride Camera Next - Right→
+
+22 Comments
+
+< >
+
+ahail382019
+
+13 Mar @ 8:04pm
+
+I'm trying to get my actual screen so I can see the menus at the bottom and the side of the screen to the left bigger. I have really poor eyesight and on my pc or my console version everything is so tiny and I can't see the menus . Is there a way to zoom the screen in some ?
+
+Eline
+
+13 Feb @ 2:30pm
+
+You are a hero
+
+KayKay
+
+6 Mar, 2025 @ 1:36pm
+
+How to enable grid on laptop?
+
+stayseax
+
+30 Dec, 2024 @ 3:01am
+
+do you know how to get an aerial view of the zoo, nothing seems to be working for me? I am playing on Legion Go and I am not sure if that's why.
+
+Crilat
+
+13 Aug, 2024 @ 6:44am
+
+What's copy selected group?
+
+xbleedingheartdovex
+
+4 Dec, 2023 @ 12:31pm
+
+@baind307 Sounds like you accidentally disabled the HUD. Pressing G should fix it!
+
+baind307
+
+23 Nov, 2023 @ 2:32pm
+
+Also might I add that this list is amazing!
+
+baind307
+
+23 Nov, 2023 @ 2:31pm
+
+May i ask why did all my buttons go away on my screen, like every button just disappeared and i don't know how to get them back. I was wondering if you had any tips on how to get everything back so i may continue this wonderful game!
+
+Benchwarmer
+
+14 Apr, 2023 @ 7:19am
+
+Sadly this game doesn't have an option to invert the default Y axis camera control in normal camera mode. Epic fail. All other management games have that option, even Planet Coaster.
+
+Jendowoz
+
+26 Jul, 2021 @ 10:30pm
+
+This is great, thank you. One question why does my mouse pointer disappear then I can't control the turning etc., Is there a setting I have missed?
+
+< >
+
+Share to your Steam activity feed
+
+You need to sign in or create an account to do that.
+
+Sign In Create an Account Cancel

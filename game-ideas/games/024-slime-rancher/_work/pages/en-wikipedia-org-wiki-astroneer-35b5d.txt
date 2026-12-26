@@ -1,0 +1,197 @@
+ADDRESS: https://en.wikipedia.org/wiki/Astroneer
+READ ON: 2026-12-25
+
+# Astroneer - Wikipedia
+
+From Wikipedia, the free encyclopedia
+
+2019 video game
+
+2019 video game
+| Astroneer
+| PlayStation 4 download release art
+| Developer | System Era Softworks
+| Publisher | System Era Softworks
+| Producer | Veronica Peshterianu
+| Designers | Jacob Liechty; Aaron Biddlecom; Ryan Burrell; Anthony Coleman; Andre Maguire
+| Programmers | Brendan Wilson; Zabir Hoque; Sam Wolpert
+| Artists | Adam Bromell; Paul Pepera; Spencer Kern
+| Composer | Machinefabriek
+| Engine | Unreal Engine 4
+| Platforms | Windows; Xbox One; PlayStation 4; Nintendo Switch; PlayStation 5
+| Release | Windows, Xbox One; February 6, 2019; PlayStation 4; November 15, 2019; Nintendo Switch; January 13, 2022; PlayStation 5; November 20, 2025
+| Genres | Sandbox, adventure
+| Modes | Single-player, multiplayer
+
+Astroneer, officially stylized in all caps, is a 2019 sandbox adventure game developed and published by American studio System Era Softworks. The game was released through early access in December 2016 before a full release on February 6, 2019. The player is tasked with colonizing planets, creating structures, and collecting resources. The character is called an Astroneer and the player can travel to planets to activate cores and complete the game. There are often rewards given to players upon completion of core activation, most notably a suit and/or visor.
+
+## Gameplay
+| | This section does not cite any sources. Please help improve this section by adding citations to reliable sources. Unsourced material may be challenged and removed. (October 2023) (Learn how and when to remove this message)
+
+The Astroneer reshapes the environment using the Terrain Tool.
+
+Astroneer is a sandbox adventure game played from a third-person view. Its open world planets, where in terraforming can take place, are subject to procedural generation, with the exception of some planet-specific resources. The player controls an astronaut (called an Astroneer) who navigates on foot, by rover, through teleportation, or by spacecraft. Navigating the planet is essential for finding resources, including materials and research items.
+
+### Crafting
+
+Craftable items include rovers, printers, jets, buggies, tractors, spacecraft, storage silos, atmospheric condensers, research chambers, component smelters, batteries, generators, turbines, solar panels, and more shelters. The game contains two base crafting materials, Resin, and Compound, which can be found in abundance on all planets. Other, more rare resources can be found while exploring planets, or by using smelters, chemistry labs, or atmospheric condensers. Resources are used to create a variety of items when used by themselves or in combination with other materials using machines in the game. In order to craft more advanced items, players collect "bytes" which can be used to unlock new technology which is then available for crafting. When low on oxygen, the Astroneer recharges using portable oxygenators, snail creatures, or staying near craftable tethers, which can be chained from a base or oxygen-providing object over long distances to prevent suffocation while exploring. As of the game's full release, an "oxygenator" is required to provide extended reach of oxygen when tethering. To use an "oxygenator", you must either connect it to a shelter, or platform.
+
+### Terrain Tool
+
+Every Astroneer has a Terrain Tool, which allows the player to gather resources and reshape the landscape. Resources, such as organic material, quartz, lithium, ammonium, resin, and the rarest, astronium, are neatly packaged by the Terrain Tool into convenient stacks. These stacks can then be snapped into slots on the Astroneer's backpack, storage units, research chambers, etc. Certain resources, such as titanite or clay, can be smelted or combined into more advanced materials. The Astroneer also has the option to research and craft upgrades to the Terrain Tool, which can be plugged and unplugged at will.
+
+### Backpack
+
+Other than the Terrain Tool, the Backpack is the Astroneer's main tool. The Backpack functions as the player's inventory and HUD, with two quick-use slots, eight storage slots, a basic 3D printer, a small internal power supply (shown by a column of yellow segments), and a built-in oxygen tank (shown as a horizontal blue or red bar). The Terrain Tool, which also has three slots that can be used for storage (or to attach modifications to the Terrain Tool), hangs from the side of the Backpack when not in use. The Backpack also contains the Research Catalog, which the player uses to unlock new crafting blueprints.
+
+## Plot
+
+The game features an open-ended storyline that encourages creativity and self-paced progression, alongside optional tasks and missions that expand the game's lore through cutscenes and data logs.
+
+The player begins the game aboard a man-made interstellar spacecraft originating from an unknown planet and lands on Sylva, the starting planet. In order to advance the main storyline, the player must discover and activate an alien Gateway Chamber before descending into the planet's subterranean layers. These layers become increasingly hazardous at greater depths. Once the player reaches the last layer, they need to descend through an alien structure. They travel to the Gateway Engine and activate it with a material that progressively gets harder to obtain, depending on the difficulty of the planet. The player must obtain seven Geometric Triptychs and place one on a terminal on top of them and one to keep when they reach the satellite. The player can safely warp to any Gateway Chamber that they have activated. This process is repeated for the rest of the planets and moons, Desolo, Calidor, Vesania, Novus, Glacio, and Atrox, listed from easiest to hardest. Once the player has procured all seven Triptychs, they can travel to a Gateway Portal and place them in their respective slots. An Odd Stone then appears at the center of the structure. Interacting with it triggers the ending cutscene and credits.
+
+Aside from the main storyline, the game also features optional storylines which become available at various points throughout the game. These alternate storylines include the Wanderer's Way mission, the Space Snail rescue mission, the Rails Update mission chain, the Awakening Update missions, and Holiday Events.
+
+If the player completes the main story, rails, and space snail [in-game dubbed "galastropod"] missions, along with producing nanocarbon alloy, being a resource in the game, they can access missions released in the Awakening Update. This mission includes references to the player community, the other missions, and the book "The Little Prince", which inspired several of the update's themes.
+
+## Development and release
+
+The game came about after Adam Bromell showed his friend Paul Pepera a "personal art project" consisting of a space man. According to Bromell, the two "started kind of riffing on this, like is there a possibility of a game in here?" Eventually, Pepera contacted two of his friends and the four started System Era to develop the game. At first, they worked on the game only part-time, after about two years of development Bromell in an interview stated that they were about ready to commit to the project full time.
+
+The art style was partly inspired by a desire by Bromell to get away from something that looked like Minecraft, stating "there are enough games that do that already." Instead, the team adopted an art style that consists of "curved geometric, sort of broad vibrant colors." Bromell notes that the "no-frills" art style served a practical purpose as well, as it let them quickly build new ideas into the game. Initially, the game used a more traditional high-polygonal style, however after participating in a diorama building contest concerned with the "low-poly" style, he changed his mind.
+
+Astroneer was announced in October 2015 by System Era Softworks and is developed with the Unreal Engine 4. Co-founder and lead artist Paul Pepera died on March 27, 2017, 4 months after Astroneer's early access release, but before the official release of the game.
+
+Astroneer was first released in early access for Steam, Windows and Xbox One on December 16, 2016, before it officially released on February 6, 2019. A PlayStation 4 version was released on November 15, 2019, and released for the Nintendo Switch on January 13, 2022.
+
+In November 2023, publisher Devolver Digital acquired System Era Softworks, with the studio continuing to publish Astroneer. The company had previously failed to acquire publishing rights to the game. In September 2024, System Era Softworks announced the "Glitchwalkers" expansion for Astroneer, introducing new planets and maps. In August 2025, System Era Softworks announced another expansion named “Megatech”, bringing new structures and technology to the game.
+
+A native version for PlayStation 5 was released on November 20, 2025.
+
+## Reception
+
+Reception
+
+Aggregate score
+| Aggregator | Score
+| Metacritic | (PC) 71/100 (Xbox One) 73/100 (Nintendo Switch) 76/100
+
+Review scores
+| Publication | Score
+| GameSpot | 6/10
+| Nintendo Life | 8/10
+| Nintendo World Report | 8.5/10
+| Shacknews | 8/10
+| USgamer | 4/5
+
+Astroneer received "mixed or average reviews" from critics for Windows and Xbox One, and received "generally favorable reviews" for Nintendo Switch, according to review aggregator Metacritic.
+
+Shacknews gave the game an eight out of ten, praising the atmosphere, exploration, crafting, base building, setting, casual survival elements, cooperative play, and pleasing aesthetics, while criticizing some minor technical issues. USgamer said that the game was "on the soft side of the survival spectrum", ultimately concluding that "[...] Astroneer falters in not having more interesting things to find within each planet. In the end though, it's a lovely little game if you want to survive without all the pesky hunger and thirst you find in other games." GameSpot lauded the game's aesthetics, art direction, accessible survival mechanics, oxygen tethering mechanic, and wide open spaces, while similarly taking issue with cumbersome inventory management, lack of interesting things to do on each planet, and technical issues. Nintendo Life reviewed the Switch port, praising the developer support, crafting, terrain tool, and how well the game suited the console, while calling out the choppy framerate, janky physics, and bad camera and controls.
+
+In March 2022, System Era Softworks reported that Astroneer had sold over 3,740,000 units and had been played by over 8 million players.
+
+### Awards
+| Year | Award | Category | Result | Ref.
+| 2019 | SXSW Gaming Awards | Gamer's Voice: Video Game | Won |
+| 2019 Webby Awards | Adventure Game | Won |
+| Best Art Direction (People's Voice) | Won
+| Best Game Design (People's Voice) | Won
+| Best User Experience | Won
+| Best Visual Design (People's Voice) | Won
+| 2020 | 2020 Webby Awards | Independent Creator | Won |
+
+## Spinoff
+
+Main article: Starseeker: Astroneer Expeditions
+
+In April 2025, Devolver Digital announced a multiplayer-focused spinoff, Starseeker: Astroneer Expeditions during a Nintendo Direct, which later released in early access on June 11, 2026 for Windows, Nintendo Switch 2, PlayStation 5 and Xbox Series X/S.
+
+## References
+- ↑ "ASTRONEER on Steam". store.steampowered.com. Archived from the original on July 24, 2023. Retrieved July 24, 2023.
+- ↑ "Buy ASTRONEER | Xbox". www.xbox.com. Archived from the original on July 24, 2023. Retrieved July 24, 2023.
+- ↑ "ASTRONEER". store.playstation.com. Archived from the original on July 24, 2023. Retrieved July 24, 2023.
+- ↑ "ASTRONEER for Nintendo Switch - Nintendo Official Site". www.nintendo.com. Archived from the original on July 24, 2023. Retrieved July 24, 2023.
+- 1 2 Giargiari, Andrea (February 23, 2016). "System Era's Charming Low-Poly Space Frontier Comes to Life in Astroneer". OnlySp.com. The Escapist. Archived from the original on September 9, 2022. Retrieved November 6, 2020.
+- ↑ Franks, Allegra (October 7, 2015). "Find space riches as you run across the universe in Astroneer". Polygon. Archived from the original on September 16, 2018. Retrieved December 4, 2018.
+- ↑ Rowe, Brian (May 28, 2016). "Inspired Space: Inside the Development of Astroneer". Unreal Engine. Archived from the original on February 18, 2017. Retrieved February 17, 2017.
+- ↑ Plunkett, Luke (March 28, 2017). "The Fantastic Space Art Of Paul Pepera". Kotaku. Archived from the original on January 7, 2019. Retrieved March 7, 2019.
+- ↑ Wawro, Alex (March 28, 2017). "Obituary: Video game artist and System Era cofounder Paul Pepera". Gamasutra. Archived from the original on March 8, 2019. Retrieved March 7, 2019.
+- ↑ Warr, Philippa (December 12, 2016). "Astroneer blasts into Early Access, December 16". Rock Paper Shotgun. Archived from the original on August 3, 2017. Retrieved August 3, 2017.
+- ↑ MacLeod, Riley (December 16, 2016). "Space Survival Game Astroneer Will Kill You In All The Best Ways". Kotaku. Archived from the original on December 17, 2016. Retrieved December 17, 2016.
+- ↑ "Astroneer for Switch launches January 13, 2022 alongside 'Xenobiology' update". Gematsu. December 8, 2021. Archived from the original on July 2, 2022.
+- ↑ Romano, Sal (November 1, 2023). "Devolver Digital acquires System Era Softworks". Gematsu. Archived from the original on April 4, 2025. Retrieved April 4, 2025.
+- ↑ Fran Ruiz (September 16, 2024). "'Astroneer' is getting a surprise expansion 8 years after launch (video)". Space.com. Archived from the original on January 25, 2025. Retrieved February 20, 2025.
+- ↑ Brian (August 25, 2025). "Astroneer: Megatech DLC expansion announced". Nintendo Everything. Archived from the original on August 25, 2025. Retrieved May 30, 2026.
+- ↑ "ASTRONEER is getting a PS5 Port releasing with Megatech!". blog.astroneer.space. November 14, 2025. Archived from the original on November 17, 2025. Retrieved November 20, 2025.
+- ↑ Romano, Sal (November 14, 2025). "Astroneer coming to PS5 on November 20". Gematsu. Archived from the original on November 15, 2025. Retrieved November 20, 2025.
+- 1 2 "Astroneer for PC Reviews". Metacritic. CBS Interactive. Retrieved March 11, 2020.{{cite web}}: CS1 maint: deprecated archival service (link)
+- 1 2 "Astroneer for Xbox One Reviews". Metacritic. CBS Interactive. Retrieved March 11, 2020.{{cite web}}: CS1 maint: deprecated archival service (link)
+- 1 2 "Astroneer for Switch Reviews". Metacritic. CBS Interactive. Archived from the original on July 22, 2024. Retrieved January 26, 2022.
+- ↑ Barbosa, Alessandro (February 7, 2019). "Astroneer Review - New Frontiers". GameSpot. Archived from the original on February 5, 2022. Retrieved February 5, 2022.
+- ↑ Gray, Kate (January 13, 2022). "Astroneer Review (Switch eShop)". Nintendo Life. Archived from the original on February 1, 2022. Retrieved February 5, 2022.
+- ↑ Orona, Alex (January 13, 2022). "Astroneer (Switch) Review". Nintendo World Report. Archived from the original on February 5, 2022. Retrieved February 5, 2022.
+- ↑ Lavoy, Bill (February 5, 2019). "Astroneer review: drilling and chilling in outer space". Shacknews. Archived from the original on February 5, 2022. Retrieved February 5, 2022.
+- ↑ Williams, Mike (February 13, 2019). "Astroneer Review". USgamer. Archived from the original on July 29, 2022. Retrieved February 5, 2022.
+- ↑ "Astroneer review: drilling and chilling in outer space". Shacknews. February 5, 2019. Archived from the original on July 30, 2021. Retrieved February 5, 2022.
+- ↑ Williams, Mike (February 6, 2019). "Astroneer Review". USgamer. Archived from the original on June 13, 2021. Retrieved February 5, 2022.
+- ↑ "Review: Astroneer - Plenty Of Genial Jank In This Addictive, Scrappy Sandbox". Nintendo Life. January 13, 2022. Archived from the original on January 13, 2022. Retrieved February 5, 2022.
+- ↑ Tirado, Joseph (March 11, 2022). "3 Years of Astroneer Live: A Marketing & Comms Post-Mortem". Game Developer. Archived from the original on August 4, 2022. Retrieved August 4, 2022.
+- ↑ Trent, Logan (March 17, 2019). "2019 SXSW Gaming Awards Winners Announced". South by Southwest. Archived from the original on March 21, 2019.
+- ↑ Liao, Shannon (April 23, 2019). "Here are all the winners of the 2019 Webby Awards". The Verge. Archived from the original on April 23, 2019. Retrieved April 24, 2019.
+- ↑ "Webby Awards: Games". The Webby Awards. May 19, 2020. Retrieved May 20, 2020.
+- ↑ Romano, Sal (April 2, 2025). "Multiplayer adventure game STARSEEKER: Astroneer Expeditions announced for PS5, Xbox Series, Switch 2, and PC". Gematsu. Archived from the original on April 4, 2025. Retrieved April 4, 2025.
+
+## External links
+- Official website
+| v; t; e Devolver Digital
+| Games |
+| Enter the Gungeon | Enter the Gungeon; Exit the Gungeon
+| Hotline Miami | Hotline Miami; Hotline Miami 2: Wrong Number
+| Reigns | Reigns; Reigns: Her Majesty; Reigns: Game of Thrones
+| Serious Sam | Serious Sam: The First Encounter; Serious Sam: The Second Encounter; Serious Sam II; Serious Sam 3: BFE; Serious Sam: Tormental; Serious Sam VR: The Last Hope; Serious Sam 4; Serious Sam: Siberian Mayhem
+| Shadow Warrior | Shadow Warrior: Classic; Shadow Warrior; Shadow Warrior 2; Shadow Warrior 3
+| The Talos Principle | The Talos Principle; The Talos Principle 2
+| Other | Broforce; Cult of the Lamb; Disc Room; Fall Guys; Gorn; Starseeker: Astroneer Expeditions
+| Subsidiaries | Croteam; Firefly Studios; Good Shepherd Entertainment
+
+Retrieved from "https://en.wikipedia.org/w/index.php?title=Astroneer&oldid=1392451179"
+
+Categories:
+- 2019 video games
+- Adventure games set in outer space
+- Adventure games
+- Devolver Digital games
+- Indie games
+- Multiplayer and single-player video games
+- Nintendo Switch games
+- Open-world video games
+- PlayStation 4 games
+- PlayStation 5 games
+- Science fiction video games
+- Simulation video games
+- Space flight simulator games
+- Unreal Engine 4 games
+- Video games developed in the United States
+- Video games set in the 25th century
+- Video games set on fictional planets
+- Video games using procedural generation
+- Video games with cel-shaded animation
+- Video games with voxel graphics
+- Windows games
+- Xbox Cloud Gaming games
+- Xbox One games
+- Xbox One X enhanced games
+- Xbox Play Anywhere games
+
+Hidden categories:
+- Articles with short description
+- Short description matches Wikidata
+- Use mdy dates from April 2025
+- Use American English from April 2025
+- All Wikipedia articles written in American English
+- Articles using Infobox video game using locally defined parameters
+- Articles using Wikidata infoboxes with locally defined images
+- Articles needing additional references from October 2023
+- All articles needing additional references
+- Articles using Video game reviews template in single platform mode
+- CS1 maint: deprecated archival service

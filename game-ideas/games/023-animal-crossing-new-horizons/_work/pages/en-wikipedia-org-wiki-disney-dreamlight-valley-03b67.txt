@@ -1,0 +1,815 @@
+ADDRESS: https://en.wikipedia.org/wiki/Disney_Dreamlight_Valley
+READ ON: 2026-12-25
+
+# Disney Dreamlight Valley - Wikipedia
+
+From Wikipedia, the free encyclopedia
+
+2023 life simulation video game
+
+2023 video game
+| Disney Dreamlight Valley
+| Primary key artwork used since the game's early access period in 2022[a]
+| Developer | Gameloft Montreal
+| Publisher | Gameloft
+| Engine | Unity
+| Platforms | iOS (Apple Arcade); macOS; tvOS; Nintendo Switch; PlayStation 4; PlayStation 5; Windows; Xbox One; Xbox Series X/S; Nintendo Switch 2
+| Release | iOS, macOS, tvOS, Nintendo Switch, PlayStation 4, PlayStation 5, Windows, Xbox One, Xbox Series X/S; December 5, 2023; Nintendo Switch 2; March 25, 2026
+| Genres | Life simulation, adventure
+| Modes | Single-player, multiplayer
+
+Disney Dreamlight Valley is a 2023 life simulation adventure game developed by Gameloft Montreal and published by Gameloft. The game has players tend to a magical valley populated by various Disney and Pixar characters who previously underwent a curse that caused them to lose their memories of their lives in the valley.
+
+The game was released in early access for Nintendo Switch, PlayStation 4, PlayStation 5, Windows, Xbox One, and Xbox Series X/S on September 6, 2022, while the macOS version released in early access on December 6, 2022, alongside the game's second content update. It was initially planned to be a free-to-play game, with the purchase of a "Founder's Pack" or an active Xbox Game Pass subscription needed to play the game in early access. However, its early access success led to Gameloft cancelling the free-to-play plans in October 2023, making the game a premium title permanently. The game was fully released on December 5, 2023, alongside its first paid expansion, A Rift in Time. An Arcade Edition for Apple Arcade, supporting iOS, macOS and tvOS was also released the same day. An enhanced Nintendo Switch 2 port of the game was released on March 25, 2026.
+
+## Gameplay
+
+Disney Dreamlight Valley takes place in the titular "Dreamlight Valley", a magical valley with various biomes populated by Disney and Pixar characters. The game features nonlinear gameplay similar to Nintendo's Animal Crossing games where players take control of a customizable human player character living in the valley. The valley is synced to real time based on the time set on the player's console or computer. The game's multiplayer mode involves visiting other players' Valleys.
+
+The player can explore the valley to gather resources and use their magic to clear away "Night Thorns", unwanted plants with dark magic that spawn throughout the valley. Foods can be cooked into various meals at a cooking station such as an oven or a campfire, while other resources can be crafted into materials or furniture at a crafting station. The player can eat food to replenish energy, which is required to use magic-imbued tools including a pickaxe, a shovel, a fishing rod, and a watering can; meals can replenish greater amounts of energy than foods grown, harvested, or purchased in the valley, and can make the player "well fed", which gives them a movement speed boost, increased luck at getting resource bonuses, and the ability to sprint across the valley faster by gliding on magic (albeit at an energy cost). Furniture and certain objects can be placed and rearranged in the valley or inside the player's house, and the player can also move and rotate buildings in the valley to their liking. The player can also change their outfit and appearance at any time, clothing can be customized further by the player with a clothes and furniture designer option called "Touch of Magic". Unlike in the Animal Crossing games, the player's tools, clothing, and furniture do not take up space in their inventory; tools are selected using an option wheel and never break from use, while the inventory screen contains separate "wardrobe" and "furniture" options for clothing and furniture respectively.
+
+The player can earn a currency called "Star Coins" during gameplay, usually by selling most items in their inventory to Goofy at various stalls run by him throughout the valley. Star Coins can be spent on crops and seeds sold by Goofy at his stalls, materials sold by Kristoff at his stall, certain foods that are only available at Remy's restaurant Chez Remy or from Gaston's stall (the latter found on the A Rift in Time expansion's Eternity Isle), or on clothes and furniture sold by Scrooge McDuck at his store. They can also be spent on new buildings or building upgrades (all handled in-universe by Scrooge's "McDuck Construction" company) that provide additional benefits, such as more items available at Goofy's stalls or more space in the player's house, or on wells strewn throughout the valley that allows the player to fast travel to different biomes.
+
+The player can interact with and befriend the villagers, including heroes and villains. The player can build up a "friendship level" with that villager by having a daily discussion with them, giving them gifts, completing quests they assign the player, and (except for characters who can only swim in the valley's waters) hanging out with them and doing activities, including gardening, mining, digging, harvesting, and fishing; doing specific activities with a land-based villager, depending on the role the player assigns the villager at friendship level two, will earn the player more resources related to that activity. Raising a friendship level (up to level ten) with a villager will give the player rewards including Star Coins, exclusive furniture and clothes, and exclusive motifs for "Touch of Magic", as well as increased resources from hanging out with them and new quests.
+
+## Plot
+
+### Main story
+
+The game follows the player as they decide to spend some time away from the hustle and bustle of the city and return to their old rural home, falling asleep in their old backyard play area and entering a dream world as their memories of childhood return. Upon appearing in the titular Dreamlight Valley, the player is met by Merlin, who explains that Dreamlight Valley used to be full of villagers living in harmony, but after the valley's ruler disappeared, Night Thorns began growing and causing the villagers to lose their memories in an event known as "The Forgetting". While many villagers fled to their home realms for protection, others stayed and became trapped as Dreamlight Valley was overrun by Night Thorns and fell into disrepair. The player decides to help restore Dreamlight Valley and get rid of the Night Thorns.
+
+With Merlin's help, the player is able to use their own magic, known as "Dreamlight", to clear away the Giant Night Thorns blocking access to the house resembling their own from back in reality. Recovering a memory hidden in the Night Thorns inside, the player and Merlin decide to investigate the Dream Castle, only to find the entrance blocked by giant Night Thorns. After meeting some of the villagers who stayed behind and recovering the Royal Tools, the eternal night spell over the valley is broken and the player clears away the giant Night Thorns, regaining access to the Dream Castle. Inside, they find doorways to various realms where the other villagers had fled when The Forgetting came, all sealed by Night Thorns. The player collects more Dreamlight and unlocks the doors, visiting the realms and helping the characters there with their problems, bringing them back to Dreamlight Valley to help restore it. Along the way, they help restore Dreamlight's local businesses and provide housing for the characters returning to Dreamlight Valley.
+
+The player also opens up other regions of the valley blocked by giant Night Thorns, restoring them by returning the magic Orbs that protect the valley to their respective Pillars. As they restore Dreamlight Valley and help more villagers, the player gradually learns that they were the former ruler of Dreamlight Valley, having stopped visiting as they grew up and thus causing the Valley to fall into disrepair. The villagers also explain that the Forgetting and the appearance of the Night Thorns was caused by a dark being called the Forgotten.
+
+As the player is about to restore the final Pillar, the Forgotten appears and steals the Orb, revealing themselves to be the player character's inner child, who was corrupted by negative emotions and fell into a deep depression. The Forgotten intends to use the Orb in a spell to create a rift that could destroy the valley. The player follows the Forgotten to their dark castle and talks to them, reminding them of their past memories and helping them accept themselves. The Forgotten shows remorse and works with the player to close the rift, and they are forgiven by the villagers and reintegrate into Dreamlight Valley with the player's help.
+
+### A Rift In Time
+
+Jafar contacts the player, asking for their help to fix the damage he wrought on Eternity Isle, as his actions have severely damaged the space-time continuum there and he needs their help to undo it as he's trapped there until it is fixed. Merlin helps find the access route in the Dream Castle, which leads to the Stardust Port, where many docks are found that lead to other locations throughout Dreamlight Valley, and the player sets off for Eternity Isle. Once on Eternity Isle, the player gets to work under Jafar's direction to reopen the Ancient Gate that leads to more of Eternity Isle. The player also helps Goofy, Remy, and Scrooge reopen their Eternity Isle businesses that had been abandoned when The Forgetting happened. Mickey also reintroduces the player to Scramblecoin so they can play it with all the villagers.
+
+Upon reaching the main area of the isle, Jafar reveals that the area is split in two by a rift in time that needs to be fixed before it destroys everything, and he is confined to the palace at the other end. Jafar directs them to recover the Royal Hourglass, a new Royal Tool that will help mend all the damage on Eternity Isle, and anything that appears back in Dreamlight Valley. However, EVE is in possession of the Royal Hourglass and the player must gain her trust before she is willing to return it to them, as not even telling her the player is friends with WALL-E convinces her to hand it over as she was told by the player when they were younger to guard it until further notice. Once the player completes regaining EVE's trust, they get the Royal Hourglass, and after recovering the first of three Jewels of Time to help repair the bridge leading to the rest of the isle, they are granted access to the rest of Eternity Isle, including the biomes where Gaston and Rapunzel were stranded in the Glittering Dunes and the Wild Tangle, and continue to fix all the damage wrought on the isle by Jafar, and what has developed back in Dreamlight Valley as a result of recovering the new Royal Tool.
+
+Once the Royal Hourglass is fully repowered with the three Jewels of Time, the player clears away the time anomalies around the palace, freeing Jafar. Unfortunately, this was what he wanted as he was now free to hunt for the legendary treasure known as the Spark of Imagination. He escapes, for now, while the player prepares to deal with him in the future. Trying to prevent Jafar from getting the Spark of Imagination, the player is able to encounter the legendary Oswald the Lucky Rabbit and help him out. When Jafar does return to use the Spark of Imagination, the player successfully escapes being thrown back into a black-and-white version of Eternity Isle where they encounter Mickey from "Steamboat Willie", and manage to trap Jafar in his genie lamp, stopping his plans. Only later do they agree to let Jafar out in return for helping him try to atone for his villainous actions.
+
+### The Storybook Vale
+
+Receiving a call for help in their mail from a mysterious figure known only as "The Keeper of the Lore", the player travels from the Stardust Port to a new island known as Storybook Vale. Arriving on the island, the player meets up with Merida, who introduces the player to a talking tome known as the Lorekeeper. The Lorekeeper's magic is fading, and it needs the player's help to recover it. With Merida's help, the player recovers another Royal Tool known as the Royal Net, allowing them to catch the magical creatures known as Snippets, that are needed to restore the Lorekeeper's magic. It is also revealed that the loss of the Lorekeeper's magic was due to something she calls the Neverafter, which was created by a conflict between two Disney Villains that lived on Storybook Vale: the Olympian God of the Underworld, Hades, and the Mistress of all Evil herself, Maleficent.
+
+The player travels across Storybook Vale, including the biomes of Everafter and Mythopia. In Everafter, the player discovers Flynn Rider, who was cursed by Maleficent into thinking he was a wolf. After freeing Flynn and recruiting him for help, the player also finds Hades in Mythopia, who only agrees to work things out with Maleficent if he is returned to Mount Olympus. The players learns that in order to reach Mount Olympus and Maleficent's castle, they must complete various Fairy Tale and Mythic Trials across Storybook Vale.
+
+After finally returning Hades to Mount Olympus, as well as meeting Maleficent in her castle, the two villains refuse to reconcile, blaming each other for curses that happened to them before the Neverafter. Realizing that the Neverafter must have been caused by something other than their feuding, the Lorekeeper brings Hades and Maleficent together, and they finally make amends, only for Maleficent to mysteriously vanish afterwards. In order to solve what's really going on, the Lorekeeper realizes the player must find the final missing villager of Storybook Vale; Princess Aurora.
+
+However, shortly after Maleficent's disappearance, the Vale changes: The tapestry behind the Lorekeeper changes, as does the puzzle image on the floor in the center of the Library of Lore. Also, Merida, Hades, and Flynn are starting to disappear, due to apparently being erased. After the player rescues them by recovering their anchor point pages from whirlwinds containing them and some new Dark Snippets, the Lorekeeper explains that Maleficent was sent to the Unwritten Realms to be erased. When the player accesses them via the same puzzle they got the Royal Net from, the Magic Quills inside explain that Maleficent's erasure was authorized by an unknown person who wished to remain anonymous. As the player recovers Maleficent's anchor point pages from the Unwritten Realms to save her, just as they retrieve the third piece, one of the Quills has a message from the Lorekeeper, saying that Maleficent is responsible for what's happening to Storybook Vale and Dreamlight Valley and must be erased. When the player speaks to Maleficent about this, she senses treachery. Once she is fully restored, the player and Maleficent return to the Library of Lore to confront the Lorekeeper on what was learned in the Unwritten Realms from the Quills.
+
+Faced with the player's actions in the Unwritten Realms, the Lorekeeper blames them for causing the Neverafter, saying their presence in Dreamlight Valley is what triggered it, and suggests they leave permanently, but the player argues that there has to be another answer, especially with Aurora's whereabouts still unknown. The player turns to Flynn since he was the last one to see Aurora. Progressing with his friendship quests reveal that he did find Aurora and turned her over to Maleficent, but there's more to it as he would never betray her. It is through further investigating that they soon figure out where Aurora went to protect herself from her hated arch-enemy. It turns out that Aurora entered the world within the tapestry behind the Lorekeeper and is trapped there. When the player follows Aurora's footsteps and completes the trials set before them by Flora, Fauna, and Merryweather's echoes they left behind before going missing, they find her, and learn that the Lorekeeper was behind everything regarding the Neverafter and Aurora was trying to stop it. The Lorekeeper then arrives to confront Aurora and the player, revealing her deception and it being caused by paranoia and fear brought on by the Forgotten when they caused the Forgetting back in Dreamlight Valley, and decides to erase Dreamlight Valley and Storybook Vale in one fell swoop in a blind attempt to keep the stories in her pages safe and unchanged, dragging the player and Aurora into the Unwritten Realms as she unleashes her endgame. Once the player is able confront the Lorekeeper over her actions, the player is able to help the Lorekeeper realize her mistakes due to her misguided beliefs regarding Dreamlight Valley and apologize for them, accepting Dreamlight Valley for all that it is thanks to the player. The player manages to reverse the Lorekeeper's actions and return things to normal, and as the Lorekeeper profusely apologizes to the villagers for her actions and hopes for forgiveness, to show no hard feelings, she changes the tapestry to show the new story that the player rebuilt in her pages, thus ensuring peace and unity again in Storybook Vale. Afterwards, the player sees to providing Aurora a home and welcome her back to the Valley.
+
+### Wishblossom Ranch
+
+Receiving three letters in their mailbox, the player finds two are marked as spam letters, but the third one includes a voucher for a free vacation at a place known as Wishblossom Ranch. Boarding the train provided at the Stardust Port, the player travels to the Wishblossom Mountains to see the ranch, only to find Snow White at the gates, which are sealed off by a blockade from a beehive and swarm of angry bees. It is then that the player finds a Wishblossom, which grants them their own horse to customize and name and ride around for a bit before helping Snow White deal with the bees to get to the ranch proper. Through her, the player learns that Cruella De Vil may be responsible for the condition of Wishblossom Ranch, having duped Snow White into leaving to tend to some helpless animals, and when Snow White returned, Cruella had reduced the ranch to ruins since she couldn't get along with the horses. She argued with Maximus, and then when Khan came to the ranch's defense, Cruella bolted for it in her trademark car as Khan gave chase. Later, upon finding a feather that belongs to Pegasus, the player and Snow White discover that Cruella is seeking the Heart of Wishblossom Mountains. Lore states that if the Pixie Dust magic that keeps the ranch and the Wishblossoms alive is overused and exhausted, the Wishblossoms will wither and die, and the mountains will crumble. Using their new horse to help Snow White, the player clears the way to the Heart of the Wishblossom Mountains, the Giant Wishblossom, and meets up with Tinker Bell upon freeing her from the Giant Wishblossom that she had been imprisoned in by destroying the red crystals choking the Giant Wishblossom's roots and cutting off its Pixie Dust supply to sustain it.
+
+Tink is using every last bit of her own Pixie Dust to keep the Giant Wishblossom alive to prevent the mountains from collapsing and destroying the ranch. With the player's help, they are able to gather enough Pixie Dust that it is able to resuscitate the Giant Wishblossom and, for the moment, stabilize things, but Tink figures that Maximus, Khan, and Pegasus are trapped somewhere within the Giant Wishblossom's roots in the Crystal Caves and the player will need to find the keys necessary to unlock the paths to finding them, rescuing them, and repairing the damage by also saving the other Wishblossoms, which are suffering from the red crystals choking their roots as well, now known as "The Decay", similar to what happened with the Night Thorns back in Dreamlight Valley with The Forgetting. When the player returns to the ranch and tends to their new horse, they end the blizzard that had engulfed the ranch, allowing Scrooge, Goofy, and Remy to arrive to reopen their businesses in the Wishing Alps, where the ranch and local village are located, provide Snow White a new home after her original one was wrecked, and begin clearing the way to reach the other biomes where the other residents of the Wishblossom Mountains reside while rescuing Maximus, Khan, and Pegasus from their imprisonment by the other Wishblossoms because of the Decay Crystals cutting off their Pixie Dust supply.
+
+Upon recovering the first Crystal Key, the player rescues Maximus from the next Wishblossom, who helps get them into the Glamour Gulch, where Cruella is found, having crashed her car in the quarry and is unable to get it out. Helping Cruella allows access to the next Crystal Key to reach the next Wishblossom to rescue Khan, who is able to help reach the last biome in the Pixie Acres, where Tigger is found, having also overused the Pixie Dust like Cruella to cause The Decay in the first place. Helping him is able to grant the last Crystal Key to reach the final Wishblossom and rescue Pegasus from it. After that, the player learns from Tinker Bell that The Decay was their own fault because their heart had become deprived of wishes and needed to be refilled with wishes to save the Wishblossom Mountains from destruction. With Pegasus' help, and that of the villagers in the region, the player is able to empower three young Wishblossoms on the Crystal Islands located in the sky while eliminating the Decay Crystals that would inhibit their growth, and with hope, ambition, and dreams restored, the Wishblossom Ranch and Mountains are saved from imminent destruction with Pixie Dust flowing strong and true through the Wishblossoms again, ending the threat of The Decay for good.
+
+### The Keepsake Sea
+
+Ursula confronts the player for something that washed up on the beach in her private swimming spot. When the player can't reach it in their current form, Ursula reveals a shiny gem that, upon returning it to the player, causes them to undergo a magical transformation into a merfolk form. With their new tail, the player is able to investigate the object, and soon discovers it to be a whirlpool portal that, upon diving into it in their merfolk form, allows them to travel underwater until finding a submersible trapped in kelp. Upon solving the puzzle that created it, the player and the person in the submersible surface in Buccaneer's Bay in the Keepsake Sea. The person from the submersible, revealed to be Milo Thatch, explains about the tempest that now encircles the center of the Keepsake Sea. Meeting up with the Mermaid Guardian statue, the player learns all about Keepsake Sea, and how the five Guardians were meant to protect it, but after the Legendary Adventurer disappeared, the sea fell into disarray. Believing the player, despite their older appearance, to be the Legendary Adventurer having returned, the Guardian has the player complete several tasks to prove themselves. Once done, the player and Milo explore Buccaneer's Bay until the player reaches the Infernal Fortress, where they soon meet up with Captain Jack Sparrow. With his help, the player is able to restore their pirate ship to sail the Keepsake Sea beyond where they can travel in their merfolk form, and as they complete the other Mermaid Guardians' challenges, they soon find Megara and Captain Hook in Candy Cove and the Kingdom of Oublie, before finding Wendy at the heart of the Kingdom of Oublie. It is then that the player learns that they and Wendy worked together to protect the Keepsake Sea, but when the player's inner child and maturity conflicted, causing a falling out with Wendy, and the events back in Dreamlight Valley with Mother Gothel, Scar, and other incidents on Eternity Isle, Storybook Vale, and the Wishblossom Mountains, that's when the player left the Valley, but in the process, left their inner child behind, giving birth to the Forgotten and triggering the Forgetting. Making amends, the player is able to restore the Keepsake Sea, ending the tempest for good.
+
+## Characters
+
+Disney Dreamlight Valley features several Disney and Pixar characters who reside in the valley as "villagers":
+- Aladdin
+- Aladdin
+- Jasmine
+- Jafar[i]
+- Alice in Wonderland
+- Alice
+- Cheshire Cat
+- Atlantis: The Lost Empire
+- Milo Thatch[ii]
+- Beauty and the Beast
+- Belle
+- The Beast
+- Cogsworth
+- Lumière
+- Gaston[i]
+- Brave
+- Merida[iii]
+- Cinderella
+- Cinderella
+- Fairy Godmother
+- Encanto
+- Mirabel
+- Frozen
+- Anna
+- Elsa
+- Kristoff
+- Olaf
+- Hercules
+- Hercules
+- Megara[ii]
+- Phil
+- Hades[iii]
+- Inside Out
+- Joy
+- Sadness
+- Lady and the Tramp
+- Lady
+- Tramp
+- Lilo & Stitch
+- Lilo
+- Stitch
+- Mickey & Friends
+- Mickey Mouse
+- Minnie Mouse
+- Donald Duck
+- Goofy
+- Daisy Duck
+- Scrooge McDuck
+- Moana
+- Moana
+- Maui
+- Monsters, Inc.
+- Mike Wazowski
+- Sulley
+- Mulan
+- Mulan
+- Mushu
+- One Hundred and One Dalmatians
+- Cruella de Vil[iv]
+- Oswald the Lucky Rabbit
+- Oswald[i]
+- Peter Pan
+- Peter Pan
+- Wendy Darling[ii]
+- Tinker Bell[iv]
+- Captain Hook[ii]
+- Pirates of the Caribbean
+- Jack Sparrow[ii]
+- Pocahontas
+- Pocahontas
+- Ratatouille
+- Remy
+- Sleeping Beauty
+- Aurora[iii]
+- Maleficent[iii]
+- Snow White and the Seven Dwarfs
+- Snow White[iv]
+- Tangled
+- Rapunzel[i]
+- Flynn Rider[iii]
+- Mother Gothel
+- The Lion King
+- Simba
+- Nala
+- Timon
+- Pumbaa
+- Scar
+- The Little Mermaid
+- Ariel
+- Prince Eric
+- Ursula
+- Tim Burton's The Nightmare Before Christmas
+- Jack Skellington
+- Sally
+- Oogie Boogie
+- The Princess and the Frog
+- Tiana
+- The Sword in the Stone
+- Merlin
+- Toy Story
+- Woody
+- Buzz Lightyear
+- WALL-E
+- WALL-E
+- EVE[i]
+- Winnie the Pooh
+- Winnie the Pooh[v]
+- Piglet[v]
+- Tigger[iv]
+- Eeyore[v]
+- Wreck-It Ralph
+- Ralph
+- Vanellope
+
+Several other characters have been announced to be added in later updates:
+- Yzma
+- Kronk
+- Prince Naveen
+- Prince Charming
+- Carl Fredricksen
+- Dug
+- 1 2 3 4 5 Via the "A Rift In Time" expansion
+- 1 2 3 4 5 Via "The Keepsake Sea" expansion
+- 1 2 3 4 5 Via "The Storybook Vale" expansion
+- 1 2 3 4 Via the "Wishblossom Ranch" expansion
+- 1 2 3 Via the "Honeyglow Woods" adventure pack
+
+### Companions and mounts
+
+In addition to the characters who appear as villagers, multiple characters from Disney media appear as unlockable companions (pets) for the player (some of them can also serve as companions for other characters). These include Pluto from Mickey & Friends, Figaro, originally from Pinocchio and Minnie Mouse's pet in later media, the Fantasia Broomstick from Fantasia, Lucifer from Cinderella, Dinah from Alice in Wonderland, Nana from Peter Pan, Maleficent's Raven from Sleeping Beauty, Lucky from One Hundred and One Dalmatians, Abigail the Goose and Amelia the Goose from The Aristocats, R2-D2 and BB-8 from Star Wars, Max from The Little Mermaid, The Footstool from Beauty and the Beast, The Magic Carpet and Rajah from Aladdin, Zero from The Nightmare Before Christmas, Meeko and Percy from Pocahontas, Baby Pegasus from Hercules, Mochi from Big Hero 6, Pua and Heihei from Moana, and Scratch from Lilo & Scratch. These companions are typically unlocked as premium purchases, while some of them are unlocked during some quests.
+
+The "Keepsake Sea" expansion also includes characters categorized as adventure companions, who help on the player’s quests, including Sebastian and Flounder from The Little Mermaid, and Dory from Finding Nemo.
+
+The "Wishblossom Ranch" expansion includes characters as rideable mounts, including Pegasus from Hercules, Khan from Mulan, Maximus from Tangled, and Sven from Frozen.
+
+## Development and release
+
+Disney Dreamlight Valley was developed by Gameloft Montreal as a life simulation adventure game. Manea Castet, Game Manager of Disney Dreamlight Valley at Gameloft Montreal explained, "Our development team is a big family of Disney and Pixar fans and have poured all of our passion into the development of Disney Dreamlight Valley, especially in the way we depict characters and their story arcs," and continued, "We can't wait for fans to join the Early Access this summer and help us bring this new ever-evolving Disney and Pixar-inspired world to our excited community."[primary 1]
+
+Announced in June 2022, the game was released in early access for Nintendo Switch, PlayStation 4, PlayStation 5, Windows, Xbox One, and Xbox Series X/S on September 6, 2022, while the macOS version released in early access on December 6, 2022, alongside the game's second content update. A physical release for the console versions featuring exclusive content and physical extras, titled the Cozy Edition, was released for Nintendo Switch in North America on October 27, 2023, and will be globally released for Switch, PlayStation platforms, and Xbox platforms on November 10, 2023.[primary 2] The PlayStation and Xbox Cozy Edition releases contain a disc, while the Switch's Cozy Edition is a code-in-a-box release (containing a printed code instead of a Switch Game Card in the box) due to platform limitations.
+
+The game was initially planned to be a free-to-play game after leaving early access. However, in a blog post published in October 2023, Gameloft announced that they had decided to reverse their free-to-play plans, leaving the game as a pay-for title upon full release on December 5, 2023.[primary 2] In the same post, Gameloft also announced that a new expansion titled A Rift in Time will be added on the same day as the full release, which will be included with a new Gold Edition digital release and will be a separate purchase for all other players.[primary 2]
+
+### Audio
+
+The game features the voice acting of Ashley Adler, Tony Anselmo, Tim Allen, Jeff Bennett, Jodi Benson, Danielle Bisutti, Abby Trott, Ben Burtt, Cam Clarke, Chris Sanders, Pat Carroll, Kaitlyn Robrock, Auli'i Cravalho, Enn Reitel, Barbara Dirickson, Patton Oswalt, Bill Farmer, Donna Murphy, Jake Green, Matt Lowe, Jim Hanks, Moira Kelly, Jess Harnell, Bret Iwan, James Horan, Christopher Daniel Barnes, Jonathan Freeman, Richard White, Mandy Moore, Chris Sarandon, Stephanie Beatriz, Carlos Alazraqui, John Goodman, Robby Benson, Susanne Blakeslee, Ruth Connell, Jim Cummings, Anika Noni Rose, David Errigo Jr., Kate Higgins, Elissa Knight, Linda Larkin, Zachary Levi, Tress MacNeille, Julie Nathanson, Catherine O'Hara, Andre Robinson, Isaac Robinson-Smith, Ernie Sabella, Kevin Schon, Laura Silverman, Phyllis Smith, Hynden Walch, Scott Weinger, Ming-Na Wen & James Woods reprising their roles from various Disney films and television series. Dreamlight Valley marks the final appearance of Pat Carroll as Ursula, following her death in 2022 and Catherine O'Hara as Sally, following her death in 2026.
+
+### Downloadable content and expansions
+
+On September 6, 2022, Gameloft released a trailer announcing three "Founder's Packs", which were available during the game's early access period.[primary 3] The Founder's Packs, which were required for early access, included Moonstones (the game's premium currency), wearable items, decorative items, cosmetics animal companions (a "celestial" sea turtle animal companion for Deluxe and Ultimate and a "regal" fox animal companion for Ultimate only), a jersey, and a Mickey Mouse headband (for Deluxe and Ultimate). Additionally, Founder's Pack players received the Gold Edition's exclusive cosmetic items (consisting of a "flowery" capybara companion, a "summer flowery cottage" house style, and wearable artist's overalls for the player) and an additional 2,500 Moonstones.[primary 2]
+
+Dreamlight Valley's first paid expansion, A Rift in Time, was released on December 5, 2023, alongside the full release of the game. It adds a new area called "Eternity Isle" featuring new biomes and new villagers, including EVE, Rapunzel, Gaston, Oswald and Jafar.[primary 2] The Storybook Vale expansion, which launched on November 20, 2024, introduced new characters, including Flynn Rider, Merida, Hades, Maleficent, and Aurora. A third expansion, Wishblossom Ranch, released on November 19, 2025. This expansion also introduced new characters, including Snow White, Cruella de Vil, Tinker Bell, and Tigger, in addition to horses who serve as a mount for the player. A fourth expansion, The Keepsake Sea, launched on November 18, 2026. This expansion also introduced new characters, including Milo Thatch, Jack Sparrow, Megara, Captain Hook and Wendy Darling.
+
+In 2026, the game introduced "adventure packs", smaller paid expansions themed after a single franchise. The first adventure pack, the Winnie the Pooh themed Honeyglow Woods, launched on July 8, 2026. This adventure pack also introduced new characters, including Winnie the Pooh, Eeyore, and Piglet.
+
+## Reception
+
+### Early access
+
+Reception
+
+Early access
+
+Review scores
+| Publication | Score
+| IGN | 8/10
+| Nintendo Life | 7/10
+| Common Sense Media | 5/5
+
+Disney Dreamlight Valley received a positive reception from critics upon its early access release in September 2022.
+
+Ivy Liscomb of Wirecutter complimented Disney Dreamlight Valley for not replicating the Animal Crossing series, appreciating the music, story and gameplay, calling Disney Dreamlight Valley "appealing for both kids and adults alike," and wrote positively about the amount of quests and the customizable content. Travis Northrup of IGN called the game an "awesome life simulator that flexes its iconic characters to riveting, satisfying effect," asserted the story manages to be clever and creative, appreciated the relationships players can forge with the villagers across their different quests, and complimented the customization of the player character and their environment, stating, "Disney Dreamlight Valley feels impressively like a finished product for an early access game." Carrie Lambertsen of Screen Rant said Disney Dreamlight Valley "quickly became one of the most popular of cozy games," found the gameplay to be entertaining and peaceful, saying the ability to farm, gather resources, craft, and decorate make the game enjoyable, and called the player customization pleasant and immersive.
+
+Holly Alice of Pocket Tactics named Disney Dreamlight Valley one of the best life simulation games available on Nintendo Switch and mobile devices. Claire Crossman of Common Sense Media praised the game's depiction of positive messages and role models, saying the game promotes the importance of helping others and encourages creative expression, applauding the diverse representations across the customization of the player character, and appreciating the interactions between the player character and their environment. Swapna Krishna of Wired said Disney Dreamlight Valley succeeds to exceed the limits imposed by the life-simulation genre regarding what players can do through its quests, compared it to the life-simulation indie game Cozy Grove, saying it manages to be the "perfect balance between binge-playing and pacing yourself" owing to the combination of the life-simulation genre and the adventure genre.
+
+Tom Steel of CBR.com compared Disney Dreamlight Valley to Stardew Valley, saying while the game is immersive and nostalgic though Disney properties, it also depicts an "interesting" story and embodies the quality of being a "perfect game for whatever the player's mood requires" like Stardew Valley. Sam Loveridge of GamesRadar+ appreciated the quality-to-life improvements to the game's tools in contrast to Animal Crossing and liked the presence of the Disney characters that lived in the titular Dreamlight Valley, which she said had "some truly brilliant dialogue and narrative flourishes," while saying that certain resources were too scarce. Josh Broadwell of Nintendo Life wrote that he found the game to have "strong worldbuilding", finding its plot to be "an unexpected and even poignant bit of commentary about growing up in general", but believed that the game's Switch optimization was subpar with significant menu lag and game crashes.
+
+Disney Dreamlight Valley earned spots on several year-end best games lists following its early access release. Common Sense Media included the game in its roundup of the "Best Video Games of the Year: 2022", while Esquire featured it in their own list of the year's best games. Dexerto ranked it 8th on its list of the "Best Games of 2022", followed by Vulture at 9th in their "Best Video Games of 2022", and Polygon, which placed it 21st in their "50 Best Video Games of 2022".
+
+### Post-release
+
+Disney Dreamlight Valley received a positive reception from critics upon its full-release in December 2023.
+
+Alexandra O'Leary of Game Rant found Disney Dreamlight Valley to be a "great choice for cozy gamers" who want to experience a calm exploration-based game, said while the game is non-linear, the selection of quests remains substantial, and wrote the world and characters represent "Disney at its most immersive level so far." Christina Alexander of IGN compared the game to the Animal Crossing series, found enjoyable how the player can interact with their inventory, complimented the outfits available to customize the player's avatar, and described the game as one of the best Disney games released on Nintendo Switch.
+
+Jack Brassell of Pocket Gamer gave Disney Dreamlight Valley Arcade Edition a score of 4.5/5 stars and described it as an engaging life simulation experience, appreciated the setting, gameplay, and the cosmetics, saying the game offers the "best aspects" of The Sims franchise to iPhone and iPad devices. Mikhail Madnani of TouchArcade also reviewed the Apple Arcade version of the game and gave it the score of 4/5 stars, calling it one of the "best additions to the service in a long time", found the gameplay to be relaxing, complimented the absence of in-app purchases, and described the expansion "A Rift in Time" as "pretty amazing so far".
+
+Disney Dreamlight Valley earned placements in several curated rankings and end-of-year lists following its full release. In 2024, Game Rant ranked it 2nd among the "Best Disney Games", while TheGamer also placed it 2nd in their list of the "Best Disney Video Games of All Time". It was also included in IGN's roundup of the "Best Video Games of 2024". In 2025, VG247 featured it in their list of the "Best Apple Arcade Games". Pocket Tactics named it one of the "Best iPhone Games for 2025".
+
+### Sales and revenue
+
+On September 6, 2022, Disney Dreamlight Valley topped the Steam sales charts. By September 15, Gameloft announced the game had surpassed one million players ten days after its release. During September, it was the 7th most downloaded game on PlayStation 5 in the United States and Canada, and the 6th in Europe. In October, it was the 19th most downloaded PlayStation 5 title in Europe for the month. In November, Gameloft announced Disney Dreamlight Valley had surpassed 2 million players, including 1 million copies sold, while the game also ranked as the top title on Xbox Game Pass for September. Vivendi revealed Disney Dreamlight Valley, alongside Asphalt Legends Unite, Disney Magic Kingdoms, March of Empires, and Dragon Mania Legends, represented altogether 50% of Gameloft's total revenues, and ranked as one of their five best sellers in 2022.
+
+As of March 2023, Disney Dreamlight Valley had been downloaded over 3 million times, with more than 2 million copies sold and 1 million players on Xbox Game Pass. Gameloft reported that the game contributed significantly to the company's 2022 revenue, which reached €321 million, being a 21% increase compared to the previous year. Of that, just over €50 million came from Disney Dreamlight Valley, accounting for 16% of the total. Six months after its release, the game was still Gameloft's top-performing title. In December, Gameloft revealed that over five million players have played during the early access period of Disney Dreamlight Valley. Later, Steam announced the game was one of the top Early Access titles graduates by gross revenue on the platform in 2023. Vivendi said Disney Dreamlight Valley, with Asphalt Legends Unite, Disney Magic Kingdoms, March of Empires, and Dragon Mania Legends, represented altogether 56% of Gameloft's total revenues, and ranked as one of their five best sellers in 2023.
+
+In March 2025, Vivendi stated the second expansion of Disney Dreamlight Valley was a "success." Together with Asphalt Legends Unite, Disney Magic Kingdoms, March of Empires, and Disney Speedstorm, the game contributed to a group that accounted for 57% of Gameloft's total revenues, placing them among the company's top five best-sellers for the year of 2024. In the first half of 2025, these five titles, Disney Dreamlight Valley, Asphalt Legends Unite, Disney Magic Kingdoms, March of Empires, and Disney Speedstorm, continued to be Gameloft's top-performing games, generating 57% of the company's total revenue. Vivendi reported improved revenues for Gameloft compared to the same period in 2024, citing Disney Dreamlight Valley as delivering a "strong performance."
+
+At the end of June 2025, Gameloft CEO Alexandre De Rochefort announced that Disney Dreamlight Valley had become the biggest success for Gameloft Montreal and even Gameloft, generating over $300 million since its release. A third expansion for the game was released in November 2025.
+
+### Accolades
+| Year | Award | Category | Result | Ref
+| 2022 | Golden Joystick Awards | Best Early Access Launch | Nominated |
+| NAVGTR Awards | Outstanding Game - Simulation | Nominated |
+| Shacknews Awards | Best Early Access Game of 2022 | Won |
+| PC Gamer's Game of the Year Awards | Best Early Access | Won |
+| Pocket Tactics Awards | Nintendo Switch Game of the Year | Won |
+| 2023 | Steam Awards | Sit Back and Relax | Nominated |
+| D.I.C.E. Awards | Family Game of the Year | Nominated |
+| British Academy Games Awards | Family | Nominated |
+| Gayming Awards | Gayming Magazine Readers' Award | Nominated |
+| Pocket Tactics Awards | Mobile Game of the Year | Won |
+| Indie Game of the Year | Won |
+| Webby Awards | People's Voice - Best Game Design | Won |
+
+## Notes
+- ↑ Depicted in the artwork are, from left to right, Buzz Lightyear, Scar, Belle, a female depiction of the game's customizable player-character, WALL-E, Mickey Mouse, Stitch and Elsa.
+
+## References
+- ↑ Saver, Michael (December 27, 2022). "Made with Unity: 2022 in review". Unity Technologies. Retrieved July 31, 2023.
+- 1 2 3 4 5 6 7 "Disney Dreamlight Valley Scraps Free-to-Play Plans, Sets Pricing Tiers Ahead of Global Launch". Variety. October 27, 2023. Retrieved October 28, 2023.
+- 1 2 3 4 5 6 7 8 Bankhurst, Adam (October 27, 2023). "Disney Dreamlight Valley Exits Early Access in December, Ditches Free-to-Play Launch Plan". IGN. Retrieved October 28, 2023.
+- 1 2 3 Wallace, Kimberley. "Disney Dreamlight Valley Preview - What You Need To Know About The New Disney Life-Simulation Adventure Game". Game Informer. Archived from the original on May 5, 2022. Retrieved May 5, 2022.
+- 1 2 Vega, Jeffrey (April 27, 2022). "Disney Dreamlight Valley Is a Life-Simulator that Puts You in the Disney and Pixar Universe". IGN. Archived from the original on May 3, 2022. Retrieved May 3, 2022.
+- 1 2 3 "Disney Dreamlight Valley hits Switch early access on September 6". VentureBeat. June 28, 2022. Archived from the original on June 28, 2022. Retrieved June 28, 2022.
+- 1 2 Bleier, Tarah (November 29, 2022). "Disney Dreamlight Valley Finally Gets Mac Release Date". GameRant. Archived from the original on November 30, 2022. Retrieved December 8, 2022.
+- 1 2 Gallagher, William (December 7, 2022). "Disney Dreamlight Valley comes to Apple Silicon Mac". Apple Insider. Archived from the original on December 7, 2022. Retrieved December 8, 2022.
+- ↑ Raynor, Kelsey (December 5, 2023). "Disney Dreamlight Valley is finally playable on mobile, but it's locked behind Apple Arcade". VG247. Retrieved December 6, 2023.
+- ↑ "Disney Dreamlight Valley coming to Switch 2". X. Retrieved June 5, 2025.
+- ↑ "Nintendo Direct: Partner Showcase 2.5.2026 - Nintendo Official Site". nintendo.com. Retrieved February 5, 2026.
+- ↑ "Live Alongside Disney and Pixar Characters in Disney Dreamlight Valley". Disney Parks Blog. April 27, 2022. Archived from the original on May 8, 2022. Retrieved May 5, 2022.
+- 1 2 Benson, Madison (August 30, 2023). "Disney Dreamlight Valley Switch Physical Copy is Just a Code in a Box". Prima Games. Retrieved August 30, 2023.
+- ↑ "Disney Dreamlight Valley Voice Actors: Who Is The Voice Cast?". The Game Cabin. September 29, 2022. Archived from the original on May 11, 2023. Retrieved May 11, 2023.
+- ↑ "Who are the Voice Actors in Disney Dreamlight Valley?". Pro Game Guides. October 15, 2022.
+- 1 2 Mercante, Alyssa (January 13, 2023). "What is the Disney Dreamlight Valley Founder's Pack?". GamesRadar. Retrieved April 27, 2023.
+- ↑ Dinsdale, Ryan (October 29, 2024). "Major Disney Dreamlight Valley Update Reveals Storybook Vale Expansion Pass and 2025 Roadmap". IGN. Retrieved October 30, 2024.
+- ↑ "Disney Dreamlight Valley: Wishblossom Ranch - Expansion Announcement Trailer Premiere". YouTube. September 3, 2025.
+- ↑ "Disney Dreamlight Valley: The Keepsake Sea — Showcase Trailer". YouTube. October 21, 2026.
+- ↑ Northrup, Travis (June 17, 2026). "Disney Dreamlight Valley 2026 Summer Showcase Live Updates: Everything Announced". IGN. Retrieved June 17, 2026.
+- ↑ "Disney Dreamlight Valley: Honeyglow Woods - Expansion Announcement Trailer Premiere". YouTube. June 17, 2026.
+- 1 2 Northup, Travis (September 9, 2022). "Disney Dreamlight Valley Early Access Review". IGN. Archived from the original on October 11, 2022. Retrieved October 11, 2022.
+- 1 2 Broadwell, Josh (September 6, 2022). "Disney Dreamlight Valley Review (Switch eShop)". Nintendo Life. Hookshot Media. Archived from the original on October 5, 2022. Retrieved October 5, 2022.
+- 1 2 "Disney Dreamlight Valley Game Review". Common Sense Media. Archived from the original on October 11, 2022. Retrieved October 11, 2022.
+- ↑ Liscomb, Ivy (September 25, 2023). "The 7 Best Cozy Games to Play This Fall". Wirecutter. Retrieved January 16, 2024.
+- ↑ Lambertsen, Carrie (March 18, 2023). "10 Best Cozy Games On Nintendo Switch". Screen Rant. Retrieved January 16, 2024.
+- ↑ Alice, Holly (December 1, 2023). "The best life sims 2023". Pocket Tactics. Retrieved December 31, 2023.
+- ↑ Krishna, Swapna. "I Could Play 'Disney Dreamlight Valley' Until the End of Time". Wired. ISSN 1059-1028. Retrieved January 16, 2024.
+- ↑ Steel, Tom (October 17, 2023). "10 Best Farming Sims For Stardew Valley Fans". CBR.com. Retrieved January 16, 2024.
+- 1 2 Loveridge, Sam (September 6, 2022). "Disney Dreamlight Valley review: "A foundation for something rather special"". GamesRadar+. Archived from the original on October 5, 2022. Retrieved October 5, 2022.
+- ↑ "Best Video Games of the Year: 2022". Common Sense Media. Retrieved August 8, 2025.
+- ↑ "The Best Video Games of 2022 (So Far)". Esquire. September 28, 2022. Retrieved August 8, 2025.
+- ↑ Combes, Lloyd (December 23, 2022). "Dexerto's Best Games of 2022: Elden Ring, God of War & more". Dexerto. Retrieved August 8, 2025.
+- ↑ Winkie, Luke (December 8, 2022). "The Best Video Games of 2022". Vulture. Retrieved August 8, 2025.
+- ↑ Mahardy, Mike (December 6, 2022). "The 50 best video games of 2022". Polygon. Retrieved August 8, 2025.
+- ↑ O'Leary, Alexandra (October 3, 2023). "Great Nintendo Switch Games For Casual Gamers". Game Rant. Retrieved January 16, 2024.
+- ↑ Alexander, Cristina (November 10, 2023). "The Best Disney Games on the Nintendo Switch in 2023". IGN. Retrieved December 31, 2023.
+- ↑ Brassell, Jack (December 27, 2023). "Disney Dreamlight Valley Arcade Edition review - "An enchanting sim game for Disney fans"". Pocket Gamer. Retrieved December 31, 2023.
+- ↑ Madnani, Mikhail (December 20, 2023). "'Disney Dreamlight Valley Arcade Edition' Review – A Rift in Time, Switch and Steam Deck Comparisons, and More – TouchArcade". TouchArcade. Retrieved December 31, 2023.
+- ↑ Haynes, Antonia (September 15, 2024). "The 10 Best Disney Games". Game Rant. Retrieved August 8, 2025.
+- ↑ Mills, Bobby (August 15, 2018). "15 Best Disney Games Of All Time". TheGamer. Retrieved August 8, 2025.
+- ↑ Sirani, Jordan (August 19, 2024). "The Best Video Games of 2024 So Far". IGN. Retrieved August 8, 2025.
+- ↑ Raynor, Kelsey (January 18, 2023). "The best Apple Arcade games to play in 2025". VG247. Retrieved August 8, 2025.
+- ↑ Randall, Adam (August 4, 2025). "The best iPhone games for 2025". Pocket Tactics. Retrieved August 8, 2025.
+- ↑ Moore, Logan (September 6, 2022). "New Steam Game Immediately Becomes Top Seller". ComicBook.com. Retrieved December 31, 2023.
+- ↑ Nelson, Will (September 7, 2022). "Disney Dreamlight Valley Steam sales skyrocket to top of the charts". PCGamesN. Retrieved December 31, 2023.
+- ↑ Faulkner, Cheri (September 10, 2022). "'Disney Dreamlight Valley' announces new Toy Story realm". NME. Retrieved December 31, 2023.
+- ↑ Bellingham, Hope (September 16, 2022). "Disney Dreamlight Valley has over one million players, 10 days after release". GamesRadar+. Retrieved August 4, 2025.
+- ↑ Scharnagle, Jessica (September 15, 2022). "Disney Dreamlight Valley surpasses 1 million players just a few days after launch". Dot Esports. Retrieved August 4, 2025.[dead link]
+- ↑ Shutler, Ali (September 16, 2022). "1million people have played 'Disney Dreamlight Valley' in its first week". NME. Retrieved August 4, 2025.
+- ↑ "PlayStation Store: September 2022's top downloads". PlayStation.Blog. October 6, 2022. Retrieved August 2, 2025.
+- ↑ "PlayStation Store: October 2022's top downloads". PlayStation.Blog. November 10, 2022. Retrieved August 2, 2025.
+- ↑ Woitier, Chloé (November 3, 2022). "Jeux vidéo: avec «Disney Dreamlight Valley», Gameloft réussit son virage vers les consoles". Le Figaro (in French). Retrieved August 3, 2025.
+- ↑ "Financial Report and Audited Consolidated Financial Statements for the year ended December 31, 2022" (PDF). Vivendi. March 8, 2023. Retrieved August 2, 2025.
+- ↑ "Vivendi: Strong Growth of the Group's Operating Activities and EBITA in 2022". NASDAQ. March 8, 2023. Retrieved August 4, 2025.
+- ↑ Richaud, Nicolas (March 9, 2023). "Gameloft cueille les fruits de sa nouvelle stratégie dans le jeu vidéo". Les Échos (in French). Retrieved August 2, 2025.
+- ↑ Woitier, Chloé (March 8, 2023). "Jeux vidéo : grâce à «Disney Dreamlight Valley», Gameloft affiche des résultats financiers records". Le Figaro (in French). Retrieved August 3, 2025.
+- ↑ Nash, Anthony (December 5, 2023). "Disney Dreamlight Valley Out of Early Access, New Expansion Now Available". ComingSoon.net. Retrieved December 29, 2023.
+- ↑ Botadkar, Tanish (December 6, 2023). "Disney's Dreamlight Valley is now available on Apple Arcade". Pocket Gamer. Retrieved December 29, 2023.
+- ↑ Watson, Eric (December 12, 2023). "Disney Dreamlight Valley leaves Early Access, gets first expansion and free multiplayer update". Pixelkin. Retrieved December 29, 2023.
+- ↑ Bankhurst, Adam (December 28, 2023). "Steam Reveals Its Best-Selling and Most Played Games of 2023". IGN. Retrieved December 31, 2023.
+- ↑ Stewart, Marcus (September 6, 2023). "Here Are The Top Performing Steam Games Of 2023". Game Informer. Archived from the original on December 27, 2023. Retrieved December 31, 2023.
+- ↑ Callahan, John (December 31, 2023). "The new Steam Best of 2023 feature shows which games made the most money this year". Neowin. Retrieved December 31, 2023.
+- ↑ "Financial Report and Audited Consolidated Financial Statements for the year ended December 31, 2023" (PDF). Vivendi. March 7, 2024. Retrieved August 2, 2025.
+- ↑ "Vivendi: Strong Growth in Results in 2023". Business Wire. March 7, 2024. Retrieved August 2, 2025.
+- ↑ "Financial Report and Audited Consolidated Financial Statements for the year ended December 31, 2024" (PDF). Vivendi. March 6, 2025. Retrieved August 3, 2025.
+- ↑ "Vivendi: 2024 Annual Results Following the Spin-off". Business Wire. March 6, 2025. Archived from the original on March 6, 2025. Retrieved August 3, 2025.
+- ↑ "Vivendi: Results for the First Half of 2025" (PDF). Vivendi. July 31, 2025. Retrieved August 6, 2025.
+- ↑ "Vivendi: Results for the First Half of 2025". Business Wire. July 31, 2025. Retrieved August 6, 2025.
+- ↑ B SMART (June 26, 2025). PLAY SMART - Alexandre de Rochefort, le boss de Gameloft. Retrieved October 19, 2025 – via YouTube.
+- ↑ Loveridge, Sam (November 22, 2022). "Here are all the Golden Joystick Awards 2022 winners". GamesRadar+. Archived from the original on November 23, 2022. Retrieved December 26, 2022.
+- ↑ "Nominees 2022". NAVGTR. Retrieved August 8, 2025.
+- ↑ "2022 Winners". NAVGTR. Retrieved August 8, 2025.
+- ↑ "Year of the Games: 2022". Shacknews. December 19, 2022. Retrieved January 16, 2024.
+- ↑ Erskine, Donovan (December 27, 2022). "Shacknews Best Early Access Game of 2022 - Disney Dreamlight Valley". Shacknews. Retrieved January 16, 2024.
+- ↑ Savage, Phil (December 19, 2022). "PC Gamer's Game of the Year Awards 2022". PC Gamer. Archived from the original on March 27, 2023. Retrieved March 27, 2023.
+- ↑ Aitken, Lauren; et al. (December 20, 2022). "Best Early Access 2022: Disney Dreamlight Valley". PC Gamer. Archived from the original on March 27, 2023. Retrieved March 27, 2023.
+- ↑ Spiers-Unwin, Ruby (December 26, 2022). "Pocket Tactics Awards 2022 - Switch games of the year". Pocket Tactics. Retrieved August 8, 2025.
+- ↑ Clark, Dean (December 23, 2022). "Don't Miss You Chance To Vote For THE STEAM AWARDS 2022". GameTyrant. Archived from the original on December 25, 2022. Retrieved December 25, 2022.
+- ↑ Sheehan, Gavin (January 12, 2023). "The 26th Annual D.I.C.E. Awards Announces This Year's Nominees". Bleeding Cool. Archived from the original on January 14, 2023. Retrieved January 14, 2023.
+- ↑ "2023 BAFTA Games Awards: The Nominations". BAFTA. March 2, 2023. Archived from the original on March 2, 2023. Retrieved March 2, 2023.
+- ↑ "Gayming Awards 2023 Winners Revealed". Gayming Magazine. April 24, 2023. Retrieved December 31, 2023.
+- ↑ Dinsdale, Ryan (April 24, 2023). "Gayming Awards 2023 Winners: Cult of the Lamb Wins Over Elden Ring and God of War". IGN. Retrieved December 31, 2023.
+- ↑ Spiers-Unwin, Ruby (December 25, 2023). "Mobile games of the year – Pocket Tactics Awards 2023". Pocket Tactics. Retrieved December 31, 2023.
+- ↑ Alice, Holly (December 30, 2023). "Indie games of the year - Pocket Tactics Awards 2023". Pocket Tactics. Retrieved August 8, 2025.
+- ↑ "People's Voice Winner - Disney Dreamlight Valley". Webby Awards. Retrieved August 8, 2025.
+- ↑ "Best Game Design Creators". Webby Awards. Retrieved August 8, 2025.
+
+### Primary sources
+- ↑ "Live Magically Alongside Disney and Pixar Friends in Disney Dreamlight Valley, a New Life-Simulation Adventure Game on PC, Mac and Consoles". Gameloft. April 27, 2022. Retrieved March 28, 2023.
+- 1 2 3 4 5 "Discover The Future of Disney Dreamlight Valley". disneydreamlightvalley.com. Gameloft. October 27, 2023. Retrieved October 27, 2023.
+- ↑ "Disney Dreamlight Valley Early Access Now Live". Gameloft. September 6, 2022. Retrieved March 28, 2023.
+
+## External links
+- Official website
+- Disney Dreamlight Valley at IMDb
+| v; t; e Gameloft
+| List of games
+| Franchises |
+| Asphalt; Dungeon Hunter; Gangstar; Hero of Sparta; Modern Combat; NFL; N.O.V.A. Near Orbit Vanguard Alliance; N.O.V.A. 2: The Hero Rises Again; N.O.V.A. 3; Order & Chaos Online; Order & Chaos 2: Redemption; Real Football; Siberian Strike
+| Nights series | New York Nights: Success in the City; New York Nights 2: Friends For Life; Miami Nights: Singles in the City; Paris Nights; Tokyo City Nights
+| Individual games | Blitz Brigade; Brain Challenge; Crystal Monsters; Sacred Odyssey: Rise of Ayden; Six-Guns; Sniper Fury; Wild Blood
+| Licensed games |
+| Ubisoft-licensed | Assassin's Creed: Altaïr's Chronicles; Brothers in Arms 3: Sons of War; Driver: San Francisco; Tom Clancy's H.A.W.X; Tom Clancy's Rainbow Six: Shadow Vanguard; Tom Clancy's Splinter Cell: Conviction
+| Disney-licensed | Disney Dreamlight Valley; Disney Magic Kingdoms; Disney Speedstorm
+| Marvel-licensed | The Amazing Spider-Man; The Amazing Spider-Man 2; Iron Man 2; Iron Man 3; Spider-Man Unlimited
+| Other licenses | Lego Legacy: Heroes Unboxed; My Little Pony: Friendship Is Magic; The Adventures of Tintin: The Secret of the Unicorn; Uno
+| Studios | Gameloft Brisbane; Gameloft Montreal
+| Related | Ubisoft; Vivendi
+| Disney franchises represented
+
+| v; t; e Mickey Mouse in video games
+| 1980s | Sorcerer's Apprentice (1983); Mickey's Space Adventure (1984); Mickey Mousecapade (1987); Mickey Mouse: The Computer Game (1988); Mickey Mouse (1989)
+| 1990s | Adventures in the Magic Kingdom (1990); Mickey's 123: The Big Surprise Party (1990); Castle of Illusion Starring Mickey Mouse (1990); Mickey Mouse II (1991); Mickey's Dangerous Chase (1991); Fantasia (1991); Mickey Mouse III: Yume Fuusen (1992); Land of Illusion Starring Mickey Mouse (1992); World of Illusion (1992); Mickey's Safari in Letterland (1993); Mickey Mouse IV: Mahō no Labyrinth (1993); Mickey Mouse: Magic Wands! (1993); Mickey's Ultimate Challenge (1994); Mickey's Adventures in Numberland (1994); Mickey Mania (1994); Mickey no Tokyo Disneyland Daibōken (1994); Legend of Illusion Starring Mickey Mouse (1994); My Disney Kitchen (1998); Magical Tetris Challenge (1998); Mickey's Racing Adventure (1999)
+| 2000s | Pop'n Music Mickey Tunes (2000); Mickey Saves The Day 3D Adventure (2000); Mickey's Speedway USA (2000); Kingdom Hearts (2002); Disney Golf (2002); Disney Sports Soccer (2002); Disney Sports Football (2002); Disney Sports Skateboarding (2002); Disney's Party (2002); Disney's Magical Mirror Starring Mickey Mouse (2002); Disney Sports Basketball (2002); Disney Sports Motocross (2003); Disney Sports Snowboarding (2003); Disney's Hide and Sneak (2003); Kingdom Hearts: Chain of Memories (2004); Kingdom Hearts II (2005); Disney Magicboard Online (2007); Disney Think Fast (2008); Kingdom Hearts Coded (2008); Kingdom Hearts 358/2 Days (2009)
+| 2010s | Kingdom Hearts Birth by Sleep (2010); Epic Mickey (2010); Kinect: Disneyland Adventures (2011); Kingdom Hearts 3D: Dream Drop Distance (2012); Epic Mickey 2: The Power of Two (2012); Epic Mickey: Power of Illusion (2012); Disney Magical World (2013); Disney Infinity (2013); Castle of Illusion Starring Mickey Mouse (2013); Fantasia: Music Evolved (2014); Disney Infinity 3.0 (2015); Disney Magical World 2 (2015); Disney Magic Kingdoms (2016); Kingdom Hearts III (2019)
+| 2020s | Disney Mirrorverse (2022); Disney Illusion Island (2023); Disney Speedstorm (2023); Disney Dreamlight Valley (2023); Epic Mickey Rebrushed (2024); Kingdom Hearts IV (2027)
+| Series | Crazy Castle; Illusion; Disney's Magical Quest; Disney Learning: Mickey Mouse; Kingdom Hearts
+| Non-Disney | Infestation: Origins (2024)
+| Related | List of Disney video games; List of Mickey Mouse films and appearances
+| Category
+| v; t; e Donald Duck in video games
+| 1980s | Donald Duck's Playground (1984); Donald's Alphabet Chase (1988); Donald Duck (1988)
+| 1990s | Mickey's 123: The Big Surprise Party (1990); The Lucky Dime Caper Starring Donald Duck (1991); QuackShot (1991); World of Illusion (1992); Deep Duck Trouble Starring Donald Duck (1993); Legend of Illusion Starring Mickey Mouse (1995); Maui Mallard in Cold Shadow (1995); Magical Tetris Challenge (1998)
+| 2000s | Pop'n Music Mickey Tunes (2000); Donald Duck: Goin' Quackers (2000); Mickey's Speedway USA (2000); Kingdom Hearts (2002); Disney Golf (2002); Disney Sports Soccer (2002); Disney Sports Football (2002); Disney Sports Skateboarding (2002); Disney's Party (2002); PK: Out of the Shadows (2002); Disney Sports Basketball (2002); Disney Sports Motocross (2003); Disney Sports Snowboarding (2003); Kingdom Hearts: Chain of Memories (2004); Kingdom Hearts II (2005); Disney Magicboard Online (2007); Disney Think Fast (2008); Kingdom Hearts Coded (2008); Kingdom Hearts 358/2 Days (2009)
+| 2010s | Kingdom Hearts Birth by Sleep (2010); Epic Mickey (2010); Kinect: Disneyland Adventures (2011); Kingdom Hearts 3D: Dream Drop Distance (2012); Epic Mickey: Power of Illusion (2012); Kingdom Hearts χ (2013); Disney Magical World (2013); Disney Infinity 2.0 (2014); Disney Magical World 2 (2015); Disney Magic Kingdoms (2016); Kingdom Hearts III (2019)
+| 2020s | Disney Mirrorverse (2022); Disney Illusion Island (2023); Disney Speedstorm (2023); Disney Dreamlight Valley (2023); Kingdom Hearts IV (2027)
+| Series | Illusion; Disney's Magical Quest; Disney Learning: Mickey Mouse; Kingdom Hearts
+| Related | List of Disney video games
+| Category
+| v; t; e Goofy in video games
+| 1990s | Mickey's 123: The Big Surprise Party (1990); Goof Troop (1993); Goofy's Hysterical History Tour (1994); Legend of Illusion Starring Mickey Mouse (1995); Magical Tetris Challenge (1998)
+| 2000s | Pop'n Music Mickey Tunes (2000); Mickey's Speedway USA (2000); Goofy's Fun House (2001); Disney's Extremely Goofy Skateboarding (2001); Kingdom Hearts (2002); Disney Golf (2002); Disney Sports Soccer (2002); Disney Sports Football (2002); Disney Sports Skateboarding (2002); Disney's Party (2002); Disney Sports Basketball (2002); Disney Sports Motocross (2003); Disney Sports Snowboarding (2003); Kingdom Hearts: Chain of Memories (2004); Kingdom Hearts II (2005); Disney Magicboard Online (2007); Disney Think Fast (2008); Kingdom Hearts Coded (2008); Kingdom Hearts 358/2 Days (2009)
+| 2010s | Kingdom Hearts Birth by Sleep (2010); Epic Mickey (2010); Kinect: Disneyland Adventures (2011); Kingdom Hearts 3D: Dream Drop Distance (2012); Epic Mickey: Power of Illusion (2012); Kingdom Hearts χ (2013); Disney Magical World (2013); Disney Magical World 2 (2015); Disney Magic Kingdoms (2016); Kingdom Hearts III (2019)
+| 2020s | Disney Mirrorverse (2022); Disney Illusion Island (2023); Disney Speedstorm (2023); Disney Dreamlight Valley (2023); Kingdom Hearts IV (2027)
+| Series | Disney Learning: Mickey Mouse; Kingdom Hearts
+| Related | List of Disney video games
+| Category
+| v; t; e Dodie Smith's The Hundred and One Dalmatians
+| Books | The Hundred and One Dalmatians (1956); The Starlight Barking (1967)
+| 101 Dalmatians (Disney franchise) |
+| Animated films | One Hundred and One Dalmatians (1961); soundtrack; 101 Dalmatians II: Patch's London Adventure (2003)
+| Live-action films | 101 Dalmatians (1996); 102 Dalmatians (2000); Cruella (2021); soundtrack
+| Animated series | The Series (1997–98); 101 Dalmatian Street (2019–20)
+| Video games | Disney's 101 Dalmatians Print Studio (1997); Disney's Animated Storybook: 101 Dalmatians (1997); 102 Dalmatians: Puppies to the Rescue (2000)
+| Related | Once Upon a Time; Sympathy for the De Vil; season 4; season 5; Kingdom Hearts (2002); House of Mouse; Mickey's House of Villains [2002]; Descendants franchise; Descendants [2015]; Disney Magic Kingdoms (2021); Disney Mirrorverse (2022); Once Upon a Studio (2023); Disney Dreamlight Valley (2023); Disney Speedstorm (2024)
+| Musicals | The 101 Dalmatians Musical (2009); 101 Dalmatians (2022)
+| Characters | Cruella de Vil; 101 Dalmatian Street characters
+| v; t; e Disney's Aladdin
+| Films |
+| Animation | Aladdin (1992); The Return of Jafar (1994); Aladdin and the King of Thieves (1996)
+| Live-action | Aladdin (2019)
+
+| Other animations | TV series (episodes); More Than a Peacock Princess
+| Stage adaptations | Aladdin Jr.; Aladdin (stage musical); Disney's Aladdin: A Musical Spectacular
+| Video games | Disney's Aladdin (Genesis); Disney's Aladdin (SNES); Disney's Aladdin (Game Gear, Master System); Disney's Aladdin in Nasira's Revenge
+| Related | Kingdom Hearts series; Kingdom Hearts; Chain of Memories; II; Coded; 358/2 Days; χ; Dark Road; Disney Princess: Enchanted Journey; Disney Princess: Magical Jewels; Disney Universe; Disney Princess: Enchanting Storybooks; Disney Infinity (2.0); Disney Magic Kingdoms; Disney Mirrorverse; Disney Dreamlight Valley; Disney Speedstorm
+| Music |
+| Soundtracks | 1992; 2019
+| Songs | "One Jump Ahead"; "Friend Like Me"; "Prince Ali"; "A Whole New World"; "Proud of Your Boy"
+| Related | The Music Behind the Magic; Walt Disney Records: The Legacy Collection
+| Attractions | The Magic Carpets of Aladdin; Arabian Coast; Le Passage Enchanté d'Aladdin; Adventureland Bazaar; The Enchanted Tiki Room (Under New Management)
+| Characters | Aladdin; Jasmine; Genie; Jafar; Iago
+| Related | Disney Renaissance; A Whole New World: A Twisted Tale; Waking Sleeping Beauty; Twisted (2013 musical parody); Disney Princess; The Castle Quest; Villains Unite; Magical Mayhem; Once Upon a Time in Wonderland; Once Upon a Time season 6; The Thief of Baghdad (1940); The Thief and the Cobbler (1964–95); Sofia the First; Ralph Breaks the Internet; Descendants; Descendants; Descendants: The Rise of Red
+| v; t; e Disney's Alice in Wonderland
+| Works based on Alice in Wonderland
+| Films | Alice in Wonderland (1951); Alice in Wonderland (2010); accolades; Alice Through the Looking Glass |
+| Television | One Hour in Wonderland; Adventures in Wonderland; Once Upon a Time in Wonderland; Alice's Wonderland Bakery
+| Amusement parks | Mad Tea Party; Alice in Wonderland; Alice's Curious Labyrinth; Mad T Party
+| Music | "Alice in Wonderland"; Alice in Wonderland's (2010) score; Almost Alice; "Alice"; "Follow Me Down"; "Tea Party"; Alice Through the Looking Glass (soundtrack); "Just Like Fire"
+| Video games | Alice in Wonderland (2000); Alice in Wonderland (2010)
+| Related | Mickey Mousecapade; Disney's Villains' Revenge; Kingdom Hearts; Kingdom Hearts; Chain of Memories; Coded; 358/2 Days; χ; Dark Road; Disney Universe; Kinect: Disneyland Adventures; Disney Infinity 3.0; Disney Magic Kingdoms; Disney Twisted-Wonderland; Disney Mirrorverse; Disney Dreamlight Valley
+| Related | Tarrant Hightopp; Unbirthday: A Twisted Tale; "Disney's Greatest Villains"; Descendants: The Rise of Red; Descendants: Wicked Wonderland; Lego Disney Princess: Magical Mayhem; Alice Comedies; Thru the Mirror
+| v; t; e Disney's Atlantis
+| Films | Atlantis: The Lost Empire (2001); Atlantis: Milo's Return (2003)
+| Music | Soundtrack; "Where the Dream Takes You"
+| Video games | Atlantis: The Lost Empire – Trial by Fire
+| Miscellaneous | Atlantean language
+| Category
+| v; t; e Disney's Beauty and the Beast
+| Films |
+| Animation | Beauty and the Beast (1991); Beauty and the Beast: The Enchanted Christmas (1997); Belle's Magical World (1998)
+| Live-action | Belle's Tales of Friendship (1999); Beauty and the Beast (2017)
+| Adaptations | Musical; Live on Stage; Sing Me a Story with Belle; Be Our Guest Restaurant; Enchanted Tale of Beauty and the Beast; Beauty and the Beast: A 30th Celebration
+| Video games | Beauty and the Beast (1994; NES); Disney's Beauty and the Beast (1994; Super NES); Disney's Beauty and the Beast Print Kit; Disney's Beauty and the Beast: A Board Game Adventure; Disney's Beauty and the Beast Magical Ballroom
+| Related | Kingdom Hearts series; Kingdom Hearts; Chain of Memories; II; 358/2 Days; χ; Disney Princess: Enchanted Journey; Disney Princess: Magical Jewels; Disney Princess: Enchanting Storybooks; Disney Princess: My Fairytale Adventure; Disney Magic Kingdoms; Disney Mirrorverse; Disney Dreamlight Valley; Disney Speedstorm
+| Music |
+| 1991 film soundtrack | "Belle"; "Gaston"; "Be Our Guest"; "Something There"; "Beauty and the Beast"; "The Mob Song"
+| 1994 musical | "If I Can't Love Her"; "Human Again"; "A Change in Me"
+| 2017 film soundtrack | "How Does a Moment Last Forever"; "Days in the Sun"; "Evermore"
+| Related | The Music Behind the Magic; Beauty and the Beast: A 30th Celebration
+| Characters | Belle (Belle's ball gown); Beast; Gaston
+| Related | Disney Renaissance; Disney Princess; The Castle Quest; Villains Unite; Magical Mayhem; House of Mouse; Waking Sleeping Beauty; Sofia the First; Howard; Descendants; As Old as Time: A Twisted Tale; Ralph Breaks the Internet; High School Musical: The Musical: The Series season 2; Once Upon a Studio
+| v; t; e Brave
+| Character | Merida |
+| Short | The Legend of Mor'du
+| Video games | Brave (2012); Disney Infinity 2.0 (2014); Disney Magic Kingdoms (2020); Disney Dreamlight Valley (2024)
+| Related | Soundtrack; Disney Princess; Once Upon a Time (season 5); "The Bear and the Bow"; "The Bear King"; Sofia the First; Ralph Breaks the Internet; Fate Be Changed: A Twisted Tale
+| Category
+| v; t; e Disney's Cinderella
+| Films |
+| Animation | Cinderella (1950); Cinderella II: Dreams Come True (2002); Cinderella III: A Twist in Time (2007)
+| Live-action | Cinderella (2015)
+
+| Attractions | Cinderella Castle; Prince Charming Regal Carrousel; L'Auberge de Cendrillon
+| Music | Music of Walt Disney's Cinderella (1950)
+| Songs | "A Dream Is a Wish Your Heart Makes"; "Bibbidi-Bobbidi-Boo"; "So This Is Love"
+| Albums | Cinderella (1950); Cinderella III: A Twist in Time; Cinderella (2015)
+| Characters | Cinderella; Lady Tremaine
+| Video games | Kingdom Hearts series; Birth by Sleep; χ; Enchanted Journey; Magical Jewels; Enchanting Storybooks; My Fairytale Adventure; Disney Magic Kingdoms; Disney Dreamlight Valley
+| Related | Disney Princess; Once Upon a Time; "The Other Shoe"; season 7; Sofia the First: Once Upon a Princess; Descendants; The Rise of Red; Wicked Wonderland; Ralph Breaks the Internet; So This is Love: A Twisted Tale; Once Upon a Studio; Lego Disney Princess: Villains Unite
+| Category
+| v; t; e The Emperor's New Groove
+| Franchise |
+| Films | The Emperor's New Groove (2000); Kronk's New Groove (2005)
+| TV series | The Emperor's New School; episodes
+| Video games | The Emperor's New Groove; Groove Center
+| Other media | Characters; Soundtrack; "My Funny Friend and Me"
+| Related | The Sweatbox; Disney Magic Kingdoms; Once Upon a Studio; Disney Speedstorm
+| Category
+| v; t; e Disney's Encanto
+| List of accolades
+| Soundtrack | "The Family Madrigal"; "Surface Pressure"; "We Don't Talk About Bruno"; "Dos Oruguitas"
+| Characters | Mirabel Madrigal; Bruno Madrigal; Isabela Madrigal
+| Related media | Disney Magic Kingdoms (2023); Disney Dreamlight Valley (2023); Once Upon a Studio (2023); Descendants: Wicked Wonderland (2026)
+| Category
+| v; t; e Finding Nemo
+| Characters | Dory |
+| Films | Finding Nemo (2003); soundtrack; Finding Dory (2016); soundtrack
+| Video games | Finding Nemo (2003); Nemo's Reef (2012)
+| Related | Disney Friends (2007); Kinect: Disneyland Adventures (2011); Disney Infinity 3.0 (2016); Rush: A Disney–Pixar Adventure (2017); Disney Magic Kingdoms (2019); Disney Mirrorverse (2022)
+| Shorts | Exploring the Reef with Jean-Michel Cousteau (2003)
+| Attractions | Crush's Coaster; Finding Nemo Submarine Voyage; Finding Nemo – The Musical; Nemo & Friends SeaRider; The Seas with Nemo & Friends; Turtle Talk with Crush
+| Related | Izzie's Way Home
+| v; t; e Disney's Frozen
+| Feature films | Frozen (2013); accolades; Frozen 2 (2019); accolades; Frozen 3 (2027)
+| Shorts | Frozen Fever (2015); Olaf's Frozen Adventure (2017); Once Upon a Snowman (2020); Olaf Presents (2021)
+| Characters | Anna; Elsa; Olaf; Kristoff; Sven; Hans
+| Music |
+| Frozen | "Frozen Heart"; "Do You Want to Build a Snowman?"; "For the First Time in Forever"; "Love Is an Open Door"; "Let It Go"; "Reindeer(s) Are Better Than People"; "In Summer"; "Fixer Upper"
+| Frozen 2 | "All Is Found"; "Into the Unknown"; "Lost in the Woods"; "Show Yourself"; "The Next Right Thing"
+| Other | "Life's Too Short"; "Making Today a Perfect Day"; "Monster"
+| Live shows | For the First Time in Forever: A Frozen Sing-Along Celebration; Frozen – Live at the Hyperion; Frozen (musical)
+| Video games | Frozen: Olaf's Quest (2013)
+| Related | Disney Infinity (2013); Disney Magical World 2 (2015); Disney Magic Kingdoms (2016); Kingdom Hearts III (2019); Disney Mirrorverse (2022); Disney Dreamlight Valley (2023)
+| Literature | The Art of Frozen; Conceal, Don't Feel: A Twisted Tale; Frozen 2: Dangerous Secrets
+| Amusement parks | Enchanted Storybook Castle; Castle of Magical Dreams; World of Frozen; Frozen Ever After; Wandering Oaken's Sliding Sleighs; Fantasy Springs
+| Related | Elsagate; "Frozen" (political advertisement); High School Musical: The Musical: The Series (season 3); Into the Unknown: Making Frozen 2 (2020); Once Upon a Studio (2023); Once Upon a Time (season 4); Ralph Breaks the Internet (2018); "The Snow Queen"; The Story of Frozen: Making a Disney Animated Classic (2014)
+| Category
+| v; t; e Disney's Hercules
+| Films | Hercules; Hercules: Zero to Hero
+| TV series | Disney's Hercules: The Animated Series; episodes
+| Video games | Hercules; Disney's Animated Storybook: Hercules; Disney's Hercules Print Studio
+| Related | Kingdom Hearts series; Kingdom Hearts; Chain of Memories; II; Coded; 358/2 Days; Birth by Sleep; χ; III; Dark Road; Disney Magic Kingdoms; Disney Mirrorverse; Disney Speedstorm; Disney Dreamlight Valley
+| Music | Film soundtrack; "Go the Distance"; "I Won't Say (I'm in Love)"; "Shooting Star"
+| Characters | Meg
+| Related topics | Hercules musical; House of Mouse; Descendants 3; Go the Distance: A Twisted Tale; Once Upon a Studio
+| v; t; e Inside Out
+| Films | Inside Out (2015); accolades; Inside Out 2 (2024); accolades |
+| Shorts | Riley's First Date? (2015)
+| Television | Dream Productions (2024)
+| Video games | Thought Bubbles (2015)
+| Soundtracks | Inside Out; Inside Out 2
+| Characters | Joy; Anxiety
+| Related media | Disney Infinity 3.0 (2015); Lego The Incredibles (2018); Disney Mirrorverse (2022); Disney Magic Kingdoms (2023); Disney Speedstorm (2024); Disney Dreamlight Valley (2025)
+| Category
+| v; t; e Lady and the Tramp
+| Films | Lady and the Tramp (1955); Lady and the Tramp II: Scamp's Adventure (2001); Lady and the Tramp (2019)
+| Music | "Bella Notte"; Lady and the Tramp (2019)
+| Other | Scamp; Disney Magic Kingdoms; Once Upon a Studio; Disney Dreamlight Valley
+| v; t; e Lilo & Stitch
+| Films |
+| Animation | Lilo & Stitch (2002); Stitch! The Movie (2003); Lilo & Stitch 2: Stitch Has a Glitch (2005); Leroy & Stitch (2006); Lilo & Scratch (2026 short film)
+| Live-action | Lilo & Stitch (2025)
+| Television | Lilo & Stitch: The Series (2003–2006); episodes; Stitch! (2008–2011, 2012, 2015); episodes; Stitch & Ai (2017)
+| Video games |
+| Disney's Lilo & Stitch (GBA); Disney's Lilo & Stitch: Trouble in Paradise; Disney's Stitch: Experiment 626
+| Related | Kingdom Hearts; II; Birth by Sleep; III; Disney Friends; Kinect: Disneyland Adventures; Disney Magical World; Disney Infinity 2.0; Disney Magical World 2; Disney Magic Kingdoms; Disney Mirrorverse; Disney Dreamlight Valley; Disney Speedstorm
+| Music | Lilo & Stitch (2002 soundtrack); Lilo & Stitch (2025 soundtrack)
+| Attractions | Stitch's Great Escape!; Stitch Encounter; The Enchanted Tiki Room: Stitch Presents Aloha e Komo Mai!; Stitch's Supersonic Celebration
+| Other | Characters; Stitch; Once Upon a Studio
+| Category
+| v; t; e The Lion King
+| Films |
+| Traditional animation | The Lion King (1994); The Lion King II: Simba's Pride (1998); The Lion King 1½ (2004)
+| Photorealistic live-action | The Lion King (2019); Mufasa: The Lion King (2024)
+| Theatre | The Lion King (musical)
+| Television series | Timon & Pumbaa; episodes; The Lion Guard; episodes
+| Characters | Simba; Timon and Pumbaa; Nala; Scar; Mufasa; Kovu; Kiara
+| Music |
+| 1994 soundtrack | "Circle of Life"; "I Just Can't Wait to Be King"; "Be Prepared"; "Hakuna Matata"; "Can You Feel the Love Tonight"
+| 1997 musical cast recording | "Endless Night"; "The Madness of King Scar"; "Shadowland"
+| 2019 soundtrack | "Spirit"
+| The Lion King: The Gift | "Bigger"; "Brown Skin Girl"; "Already"; "Find Your Way Back"; "Black Parade"; "Mood 4 Eva"
+| Other | Rhythm of the Pride Lands; "He Lives in You"; Return to Pride Rock; "We Are One"; "Love Will Find a Way"; Mufasa: The Lion King
+| Video games | The Lion King; Timon & Pumbaa's Jungle Games; Disney's Adventures in Typing With Timon and Pumbaa; Simba's Mighty Adventure; The Lion King 1½; Timon and Pumbaa's Virtual Safari
+| Related | Kingdom Hearts; II; Disney's Extreme Skate Adventure; Disney Friends; Disney Universe; Disney Magic Kingdoms; Disney Mirrorverse; Disney Dreamlight Valley
+| Attractions | Circle of Life: An Environmental Fable; Theme park live adaptations of The Lion King; The Enchanted Tiki Room (Under New Management); Hakuna Matata Restaurant
+| Other media | Friends in Need; Wild About Safety
+| Related | Disney Renaissance; Chip 'n Dale: Rescue Rangers (film); Once Upon a Studio; Waking Sleeping Beauty; Black Is King; Claims of resemblance to Kimba the White Lion
+| Category
+| v; t; e Disney's The Little Mermaid
+| Films |
+| Animated | The Little Mermaid (1989); The Little Mermaid II: Return to the Sea (2000); The Little Mermaid: Ariel's Beginning (2008)
+| Live-action | The Little Mermaid (2023)
+
+| Television series | The Little Mermaid (1992–1994); Sebastian (1993); Ariel (2024–present)
+| Characters | Ariel; Ursula
+| Music |
+| Albums | The Little Mermaid (1989); Sebastian from The Little Mermaid; Sebastian: Party Gras!; Songs from the Sea; Splash Hits; The Little Mermaid (2023)
+| Songs | "Fathoms Below"; "Part of Your World"; "Under the Sea"; "Poor Unfortunate Souls"; "Les Poissons"; "Kiss the Girl"
+| Related | The Music Behind the Magic
+| Adaptations | Musical; The Little Mermaid Jr.; Live television special; Once Upon a Time; "Ariel"; "Dark Hollow"; "The Jolly Roger"; "Poor Unfortunate Soul"; Part of Your World: A Twisted Tale
+| Attractions | Ariel's Grotto; Ariel's Undersea Adventure; A Musical Adventure; King Triton's Carousel of the Sea; Mermaid Lagoon; Voyage of the Little Mermaid
+| Video games | The Little Mermaid (1991); Ariel the Little Mermaid (1992); Ariel's Story Studio (1997); Disney's The Little Mermaid Print Studio (1998); Disney's The Little Mermaid II Activity Center (2000); The Little Mermaid II: Pinball Frenzy (2000)
+| Related | Kingdom Hearts series; Kingdom Hearts [2002]; Chain of Memories [2004]; II [2005]; Disney Princess: Enchanted Journey (2007); Disney Princess: My Fairytale Adventure (2012); Disney Magic Kingdoms (2018); Disney Mirrorverse (2022); Disney Speedstorm (2023); Disney Dreamlight Valley (2023)
+| Related | Adaptations of "The Little Mermaid"; Disney Renaissance; Disney Princess; The Castle Quest; Villains Unite; Magical Mayhem; House of Mouse; Mickey's Magical Christmas; Mickey's House of Villains; Sofia the First: The Floating Palace; Ralph Breaks the Internet; Waking Sleeping Beauty; Howard; Descendants; Descendants 2; Once Upon a Studio; Unfortunate: The Untold Story of Ursula The Sea Witch
+| Category
+| v; t; e Disney's Moana
+| Films |
+| Animation | Moana (2016); accolades; Moana 2 (2024)
+| Live-action | Moana (2026)
+
+| Music | Moana (2016); "How Far I'll Go"; "We Know the Way"; Moana 2; Moana (2026)
+| Characters | Moana; Maui
+| Related | Journey of Water; Disney Princess; The Castle Quest (2023); Villains Unite (2025); Magical Mayhem (2026); Ralph Breaks the Internet (2018); Disney Magic Kingdoms (2019); Disney Dreamlight Valley (2023); Once Upon a Studio (2023)
+| Category
+| v; t; e Monsters, Inc.
+| Films | Monsters, Inc.; Monsters University |
+| Short films | Mike's New Car; Party Central
+| Television series | Monsters at Work
+| Video games | Monsters, Inc.; Monsters, Inc. Scream Team; Monsters, Inc. Scream Arena; Monsters, Inc. Run
+| Related | Disney Universe; Disney Infinity; Disney Magic Kingdoms; Kingdom Hearts III; Disney Mirrorverse; Disney Speedstorm; Disney Dreamlight Valley
+| Music | Monsters, Inc.; "If I Didn't Have You"; Monsters, Inc. Scream Factory Favorites; Monsters University
+| Theme park attractions | Monsters, Inc. Ride & Go Seek; Monstropolis; Welcome to Monstropolis
+| Related | Characters; Mike Wazowski
+| Category
+| v; t; e Disney's Mulan
+| Hua Mulan
+| Films |
+| Animation | Mulan (1998); Mulan II (2004)
+| Live-action | Mulan (2020)
+
+| Characters | Mulan; Mushu
+| Musicals | Mulan Jr.
+| Video games | Disney's Mulan; Disney's Animated Storybook: Mulan
+| Related | Kingdom Hearts series; II; Disney Infinity 3.0; Disney Magic Kingdoms; Disney Mirrorverse; Disney Speedstorm; Disney Dreamlight Valley
+| Music |
+| Soundtracks | Mulan (1998 soundtrack); Mulan (2020 soundtrack)
+| Songs | "Honor to Us All"; "Reflection"; "I'll Make a Man Out of You"; "A Girl Worth Fighting For"; "True to Your Heart"; "Written in Stone"; "Keep 'Em Guessing"; "Loyal Brave True"
+| Related | Disney Princess; Lego Disney Princess: Magical Mayhem; Sofia the First; Ralph Breaks the Internet; Reflection: A Twisted Tale; Once Upon a Studio
+| Category
+| v; t; e The Nightmare Before Christmas
+| Characters | Jack Skellington
+| Music | The Nightmare Before Christmas; "This Is Halloween"; Nightmare Revisited
+| Video games | Oogie's Revenge (2004); The Pumpkin King (2005)
+| Related | Kingdom Hearts series; Kingdom Hearts [2002]; Chain of Memories [2004]; II [2005]; 358/2 Days [2009]; Disney Infinity (2013); Disney Magical World 2 (2015); Disney Magic Kingdoms (2016); Disney Mirrorverse (2022); Disney Dreamlight Valley (2023); Disney Speedstorm (2023)
+| Attraction | Haunted Mansion Holiday; Halloween Screams
+| v; t; e Disney's Peter Pan
+| Works based on Peter Pan
+| Films | Peter Pan; Return to Never Land; Peter Pan & Wendy |
+| Tinker Bell films | Tinker Bell; Tinker Bell and the Lost Treasure; Tinker Bell and the Great Fairy Rescue; Secret of the Wings; The Pirate Fairy; Tinker Bell and the Legend of the NeverBeast
+| Television | Jake and the Never Land Pirates; episodes; Pixie Hollow Games; Pixie Hollow Bake Off; Once Upon a Time; "Second Star to the Right"; season 3
+| Music | "Never Smile at a Crocodile"; "What Made the Red Man Red?"; Disney Fairies: Faith, Trust, and Pixie Dust; Peter Pan & Wendy (soundtrack)
+| Attractions | Peter Pan's Flight; Pixie Hollow; Fantasy Springs
+| Video games | Peter Pan: Adventures in Never Land; Pixie Hollow
+| Related | Disney's Villains' Revenge; Kingdom Hearts; Kingdom Hearts; Chain of Memories; 358/2 Days; Birth by Sleep; Epic Mickey; Kinect: Disneyland Adventures; Epic Mickey: Power of Illusion; Disney Infinity 2.0; Disney Magic Kingdoms; Disney Mirrorverse; Disney Dreamlight Valley
+| Related | Tinker Bell; Disney Fairies; Tinker Bell cast members; "Disney's Greatest Villains"; Straight On Till Morning: A Twisted Tale; House of Mouse; Mickey's House of Villains; Once Upon a Halloween; "Trust Me"; Chip 'n Dale: Rescue Rangers (film); Once Upon a Studio
+| Category
+| v; t; e Pirates of the Caribbean
+| Films (cast · accolades) | The Curse of the Black Pearl (2003); soundtrack; Dead Man's Chest (2006); soundtrack; At World's End (2007); soundtrack; On Stranger Tides (2011); soundtrack; Dead Men Tell No Tales‎ (2017); soundtrack
+| Fan-made | Secrets of the Lamp (2027)
+| Books | Jack Sparrow (2006 – 2009); Legends of the Brethren Court (2008 – 2010); The Price of Freedom (2011)
+| Music |
+| Albums | 1966 soundtrack; Swashbuckling Sea Songs (2007); At World's End Remixes (2007); Soundtrack Treasures Collection (2007)
+| Songs | "Yo Ho (A Pirate's Life for Me)"; "He's a Pirate"
+| Video games | The Curse of the Black Pearl; Pirates of the Caribbean; Multiplayer Mobile; Dead Man's Chest; The Legend of Jack Sparrow; At World's End; Pirates of the Caribbean Online; Armada of the Damned (cancelled); Lego Pirates of the Caribbean: The Video Game
+| Related | Adventures in the Magic Kingdom; Kingdom Hearts; II; III; Disney Universe; Kinect: Disneyland Adventures; Disney Infinity; Disney Magic Kingdoms; Sea of Thieves: A Pirate's Life; Disney Mirrorverse; Disney Speedstorm
+| Theme park |
+| Attractions | Pirates of the Caribbean; Battle for the Sunken Treasure; The Legend of Captain Jack Sparrow; Pirate's Lair on Tom Sawyer Island; Mickey's Pirate and Princess Party; Western River Expedition (cancelled)
+| Restaurants | Blue Bayou; Captain Jack's
+| Fictional universe | Black Pearl; Locations
+| Characters | Jack Sparrow; Hector Barbossa; Joshamee Gibbs; Will Turner; Elizabeth Swann; Tia Dalma; Davy Jones
+| Other articles | Lego Pirates of the Caribbean; "Jack Sparrow" (song); Disney's Pirates of the Caribbean: The Immersive Adventure
+| Category
+| v; t; e Disney's Pocahontas
+| Pocahontas (character)
+| Films | Pocahontas (1995); Pocahontas II: Journey to a New World (1998) |
+| Video games | Disney's Animated Storybook: Pocahontas (1995); Disney's Pocahontas (1996); Disney Magic Kingdoms (2020); Disney Dreamlight Valley (2026)
+| Music | "Just Around the Riverbend"; "Colors of the Wind"; "Savages"; "If I Never Knew You"
+| Related | Pocahontas; Irene Bedard; Disney Princess; Ralph Breaks the Internet; Once Upon a Studio
+| v; t; e The Princess and the Frog
+| Soundtrack | "Never Knew I Needed"; "Down in New Orleans"; "Almost There"; "Friends on the Other Side"; "When We're Human" |
+| Other | Tiana (character); Tiana's Bayou Adventure
+| Related |
+| Disney Princess; Sofia the First; Once Upon a Time (season 7); "Greenbacks"; "A Taste of the Heights"; Ralph Breaks the Internet; Descendants; Descendants 3; Almost There: A Twisted Tale; Lego Disney Princess: The Castle Quest; Once Upon a Studio; Lego Disney Princess: Villains Unite
+| Video games | Kinect: Disneyland Adventures; Disney Princess: My Fairytale Adventure; Disney Princess: Enchanting Storybooks; Disney Magic Kingdoms; Disney Mirrorverse; Disney Dreamlight Valley
+| v; t; e Disney's Snow White
+| Films | Snow White and the Seven Dwarfs (1937); Snow White (2025)
+| Other media | 7 Wise Dwarfs; All Together; Snow White and the Seven Dwarfs (musical); The 7D; episodes; Mirror, Mirror: A Twisted Tale
+| Attractions | Snow White's Enchanted Wish; Snow White Grotto; Seven Dwarfs Mine Train
+| Characters | Snow White; Evil Queen
+| Music | Snow White and the Seven Dwarfs (1937); "One Song"; "With a Smile and a Song"; "Whistle While You Work"; "Heigh-Ho"; "The Silly Song"; "Someday My Prince Will Come"; Snow White (2025)
+| Video games | Disney's Villains' Revenge; Kingdom Hearts series; Kingdom Hearts; Birth by Sleep; χ; Dark Road; Disney Princess: Enchanted Journey; Disney Princess: Magical Jewels; Disney Magical World 2; Disney Magic Kingdoms; Disney Mirrorverse; Disney Dreamlight Valley
+| Related | 61st Academy Awards ceremony; Disney Princess; The Castle Quest; Villains Unite; Magical Mayhem; Once Upon a Time; Once Upon a Halloween; Sofia the First; Descendants franchise; Descendants; Ralph Breaks the Internet; The Simpsons Disney+ shorts; Once Upon a Studio; Snow White Cafe
+| v; t; e Disney's Tangled
+| Films | Tangled (2010); Tangled Ever After (2012); Before Ever After (2017); Tangled (2028) |
+| TV series | Rapunzel's Tangled Adventure; Episodes; Season 1; Season 2; Season 3
+| Characters | Rapunzel; Flynn Rider; Pascal and Maximus; Mother Gothel
+| Music | "When Will My Life Begin?"; "Mother Knows Best"; "I've Got a Dream"; "I See the Light"
+| Video games | Tangled: The Video Game (2010)
+| Related | Disney Princess: Enchanting Storybooks (2011); Disney Princess: My Fairytale Adventure (2012); Disney Infinity (2013); Disney Magic Kingdoms (2016); Kingdom Hearts III (2019); Disney Mirrorverse (2022); Disney Dreamlight Valley (2023); Disney Speedstorm (2024)
+| Related | "Rapunzel"; Disney Princess; The Castle Quest (2023); Villains Unite (2025); Magical Mayhem (2026); Sofia the First: The Curse of Princess Ivy (2013-2018); Ralph Breaks the Internet (2018); Once Upon a Studio (2023); Sofia the First: Royal Magic (2026); What Once Was Mine: A Twisted Tale; Fantasy Springs
+| Category
+| v; t; e Toy Story
+| Films |
+| Main series | Toy Story (1995); Toy Story 2 (1999); Toy Story 3 (2010); accolades; Toy Story 4 (2019); accolades; Toy Story 5 (2026)
+| Spin-offs | Buzz Lightyear of Star Command: The Adventure Begins (2000); Lightyear (2022)
+| Short films | Toy Story Toons; Hawaiian Vacation (2011); Small Fry (2011); Partysaurus Rex (2012)
+| Television |
+| Series | Buzz Lightyear of Star Command (2000–2001); Forky Asks a Question (2019–2020)
+| Specials | Toy Story of Terror! (2013); Toy Story That Time Forgot (2014)
+| Video games | Toy Story; Disney's Animated Storybook: Toy Story; Toy Story 2; Toy Story 2: Buzz Lightyear to the Rescue; Toy Story Racer; Buzz Lightyear of Star Command; Toy Story Mania!; Toy Story 3; Toy Story: Retro Roundup!
+| Related | Disney's Extreme Skate Adventure; Disney Friends; Rush: A Disney–Pixar Adventure; Disney Infinity; Disney Magic Kingdoms; Kingdom Hearts III; Disney Mirrorverse; Disney Dreamlight Valley; Disney Speedstorm
+| Attractions |
+| Toy Story Land | Alien Swirling Saucers; RC Racer; Slinky Dog Dash; Slinky Dog Zigzag Spin; Toy Soldiers Parachute Drop; Toy Story Mania!
+| Buzz Lightyear's Space Ranger Spin; Jessie's Critter Carousel; Woody's All-American Roundup & Big Thunder Ranch Barbecue; Woody's Roundup Village
+| Music |
+| Main films | Toy Story; "You've Got a Friend in Me"; Toy Story 2; "When She Loved Me"; Toy Story 3; "We Belong Together"; Toy Story 4; "The Ballad of the Lonesome Cowboy"; Toy Story 5; "I Knew It, I Knew You"
+| Other | Lightyear; Woody's Roundup: A Rootin' Tootin' Collection of Woody's Favorite Songs
+| Characters | Woody; Buzz Lightyear; Jessie; Bo Peep; Zurg
+| Related | Toy Story: The Musical; Lego Toy Story; Toy Story Hotel; Tokyo Disney Resort Toy Story Hotel; Tin Toy; Tiny Toy Stories; Live Action Toy Story; "Toy Gory"
+| Category
+| v; t; e Up
+| Shorts | Dug's Special Mission (2009); George and A.J. (2009); Dug Days (2021); Carl's Date (2023) |
+| Other | Carl Fredricksen; Video game; Soundtrack; Accolades; Opening sequence
+| Related media | Redwood Creek Challenge Trail; Rush: A Disney–Pixar Adventure; Disney Magic Kingdoms; Disney Speedstorm
+| Category
+| v; t; e WALL-E
+| Overview | WALL-E (character); Accolades; BURN-E (2008)
+| Music | Soundtrack; "Down to Earth"
+| Video games | WALL-E (2008)
+| Related | Disney Universe (2011); Disney Magic Kingdoms (2016); Disney Mirrorverse (2022); Disney Dreamlight Valley (2023); Disney Speedstorm (2023)
+| Related | Hello, Dolly! (1969)
+| v; t; e Winnie-the-Pooh by A. A. Milne
+| Books |
+| Milne books | When We Were Very Young (1924); Winnie-the-Pooh (1926); Now We Are Six (1927); The House at Pooh Corner (1928)
+| Other authors | Winnie ille Pu (1958); The Pooh Perplex (1963); The Tao of Pooh (1982); The Te of Piglet (1992); Pooh and the Philosophers (1995); Return to the Hundred Acre Wood (2009); Finding Winnie (2015); The Best Bear in All the World (2016); Winnie-the-Pooh Meets the Queen (2016)
+| Characters | Winnie-the-Pooh; Disney version; Tigger; Piglet; Eeyore; Christopher Robin; Rabbit; Kanga; Roo; Owl; Heffalumps; Gopher
+| People | Christopher Robin Milne; E. H. Shepard; Harry Colebourn; Shirley Slesinger Lasswell; Stephen Slesinger; David Benedictus; Mark Burgess
+| Related | Hundred Acre Wood; Poohsticks; And He Was Sad; Eeyore's Birthday Party; Winnie-the-Pooh: Exploring a Classic; Winnipeg the Bear; Censorship in China
+
+| Disney franchise
+| Featurettes and short films | Winnie the Pooh and the Honey Tree (1966); Winnie the Pooh and the Blustery Day (1968); Winnie the Pooh and Tigger Too (1974); Winnie the Pooh Discovers the Seasons (1981); Winnie the Pooh and a Day for Eeyore (1983); Once Upon a Studio (2023)
+| Feature films |
+| Theatrical | The Many Adventures of Winnie the Pooh (1977); The Tigger Movie (2000); Piglet's Big Movie (2003); Pooh's Heffalump Movie (2005); Winnie the Pooh (2011); Christopher Robin (2018)
+| Direct-to-video | Pooh's Grand Adventure: The Search for Christopher Robin (1997); Seasons of Giving (1999); The Book of Pooh: Stories from the Heart (2001); A Very Merry Pooh Year (2002); Winnie the Pooh: Springtime with Roo (2004); Pooh's Heffalump Halloween Movie (2005); Super Sleuth Christmas Movie (2007); Tigger & Pooh and a Musical Too (2009)
+| Television series | Welcome to Pooh Corner (1983–1986); The New Adventures of Winnie the Pooh (1988–1991); episodes; The Book of Pooh (2001–2003); My Friends Tigger & Pooh (2007–2010); episodes
+| Television specials | Cartoon All-Stars to the Rescue (1990); Winnie the Pooh and Christmas Too (1991); Boo to You Too! Winnie the Pooh (1996); A Winnie the Pooh Thanksgiving (1998); A Valentine for You (1999)
+| Video games | Winnie the Pooh in the Hundred Acre Wood (1986); Disney's Animated Storybook; Ready to Read with Pooh (1997); Disney Learning: Winnie the Pooh (1999); Adventures in the 100 Acre Wood (2000); Tigger's Honey Hunt (2000); Party Time with Winnie the Pooh (2001); Piglet's Big Game (2003); Winnie the Pooh's Rumbly Tumbly Adventure (2005); Winnie the Pooh's Home Run Derby (2007)
+| Related | Kingdom Hearts series; Kingdom Hearts (2002); Chain of Memories (2004); II (2005); Birth by Sleep (2010); III (2019); Disney Friends (2007); Disney Magical World (2013); Disney Magical World 2 (2015); Disney Magic Kingdoms (2018); Disney Mirrorverse (2022); Disney Dreamlight Valley (2023)
+| Music | "Winnie the Pooh" (1965); Winnie the Pooh soundtrack (2011); Christopher Robin soundtrack (2018)
+| Attractions | The Many Adventures of Winnie the Pooh; Pooh's Hunny Hunt
+| Other | Comic strip; The New Musical Adaptation; Chip 'n Dale: Rescue Rangers (2022)
+
+| Other adaptations and media
+| Films |
+| Soyuzmultfilm featurettes | Winnie-the-Pooh (1969); Winnie-the-Pooh Pays a Visit (1971); Winnie-the-Pooh and a Busy Day (1972)
+| The Twisted Childhood Universe | Blood and Honey (2023); Blood and Honey 2 (2024); Blood and Honey 3 – The Lost Years (2027)
+| Biographical | A Bear Named Winnie (2004); Goodbye Christopher Robin (2017)
+| Music | "House at Pooh Corner" (1970); Return to Pooh Corner (1994); More Songs from Pooh Corner (2000)
+| Other | Bother! The Brain of Pooh; Apocalypse Pooh (1987); "Band in China" (2019); Winnie's Hole (2025)
+| Category
+| v; t; e Wreck-It Ralph
+| Films | Wreck-It Ralph (2012); Ralph Breaks the Internet (2018)
+| Music | Wreck-It Ralph (2012); "When Can I See You Again?"; "Sugar Rush"; Ralph Breaks the Internet (2018); "Zero"
+| Video games | Sonic & All-Stars Racing Transformed (2012); Disney Infinity (2013); Disney Magical World 2 (2015); Disney Magic Kingdoms (2018); Kingdom Hearts; III [2019]; χ [2019]; Disney Dreamlight Valley (2023); Disney Speedstorm (2023)
+| Related | Once Upon a Studio (2023)
+| Category
+
+Retrieved from "https://en.wikipedia.org/w/index.php?title=Disney_Dreamlight_Valley&oldid=1393190084"
+
+Categories:
+- 2023 video games
+- Adventure games
+- Apple Arcade games
+- Crossover video games
+- Disney video games
+- Gameloft games
+- IOS games
+- Life simulation games
+- MacOS games
+- Multiplayer and single-player video games
+- Nintendo Switch games
+- Nintendo Switch 2 games
+- PlayStation 4 games
+- PlayStation 5 games
+- Video games developed in Canada
+- Video games with cross-platform play
+- Video games with gender-selectable protagonists
+- Windows games
+- Xbox One games
+- Xbox Series X and Series S games
+
+Hidden categories:
+- Articles with short description
+- Short description is different from Wikidata
+- Wikipedia indefinitely semi-protected pages
+- Use mdy dates from June 2024
+- Short description matches Wikidata
+- Articles using Infobox video game using locally defined parameters
+- Articles using Wikidata infoboxes with locally defined images
+- Articles using Video game reviews template in single platform mode
+- All articles with dead external links
+- Articles with dead external links from April 2026
+- CS1 French-language sources (fr)

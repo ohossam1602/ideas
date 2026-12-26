@@ -1,0 +1,48 @@
+ADDRESS: https://www.pcgamer.com/amnesia-the-dark-descent-and-a-machine-for-pigs-are-now-open-source/
+READ ON: 2026-12-25
+
+# Amnesia: The Dark Descent and A Machine for Pigs are now open source | PC GamerPC Gamer
+
+- Facebook
+- X
+- Reddit
+- Pinterest
+- Flipboard
+- Email
+
+Share this article
+
+Join the conversation
+
+Follow us
+
+Add us as a preferred source on Google
+
+Subscribe to our newsletter
+
+Frictional Games has decided to celebrate ten years of Amnesia scaring the crap out of people by letting everyone craft their own horrifying nightmares. From today, Amnesia: The Dark Descent and A Machine for Pigs are open source.
+
+Released under the GNU General Public License, anyone can tinker away with the game code and editor code for both games, mod it, create something new and even release software built on it commercially—though the terms of the license mean that you'd also have to make it open source as well.
+
+"Modding has been a huge part of Amnesia," says Thomas Grip, Frictional Games' creative director. "For instance, over the years The Dark Descent has accumulated over 1,000 mods and addons on ModDB [1,056, to be exact]. This flood of user content has been amazing to see, and we are extremely grateful for the whole community. It is time we give something back."
+
+Latest Videos FromPC Gamer
+
+Watch full video here:
+
+Frictional still owns the games and will continue to sell them, but you can do what you like with the source code, as long as you don't breach the GPL v3 license. There are some caveats and rules about what you have to do if you choose to distribute anything built with GPL code.
+
+If you fancy rooting around in the code, here's The Dark Descent, and here's A Machine for Pigs.
+
+You may like
+- After almost a decade of work, Alien: Isolation mod tools hit 1.0 with support for 'full custom maps, missions, modes, characters, weapons, animations, sounds, models, textures, and more'
+- Amnesia: The Dark Descent's co-founder explained the 'the dynamic of Steam' to Red Barrels after Outlast's sales slowed down
+- Which is scarier, Amnesia: The Dark Descent or Alien: Isolation? Vote now!
+
+A couple of weeks ago, Frictional gave us a glimpse of The Dark Descent's cutting room floor, showing off concept art for horrible plant-human hybrids and environments that never made it into the final game, along with dropped ideas like giving players a flintlock pistol and introducing other historical figures like the Count of St. Germain and, unexpectedly, Jesus. Maybe somebody will feel inspired to bring this version to life.
+
+Amnesia: Rebirth is also coming soon. It's the third game in the series and the second to be developed by Frictional, but it kicks things forward a century and will be dumping us in the Algerian desert as a stranded amnesiac, Tasi Trianon, who's being stalked by several creatures. It's coming on October 20, just in time for Halloween.
+
+The biggest gaming news, reviews and hardware deals
+
+Keep up to date with the most important stories and the best deals, as picked by the PC Gamer team.

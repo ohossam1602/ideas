@@ -1,0 +1,40 @@
+P825:camera|walk|ходить|лень
+P923:4B|second|сек
+P189:lego|star
+P254:blink
+P207:head|auricular|cascos|oscur|luz|short|corto|larg
+P920:blood|cheap
+P118:helpless
+P192:x
+P191:implied
+P899:120
+P84:juggl|eggs|extasy
+P2:unfair
+P51:dread
+P18:guard|night|work
+P621:laugh
+P674:friends
+P476:6am
+P1:x
+N1:phone
+N752:tutorial
+N754:settings
+N827:Phone Guy
+N866:maintain
+N895:aged
+N842:PNG
+N170:cutscene
+N201:minimum wage
+N686:diminishing
+N526:fun to watch
+N400:fan base
+N703:Foxy
+N263:three full minutes
+N33:watch
+N20:luck
+N443:error
+N7:Nights 4
+N5:settings
+N580:esc
+N512:LEAVE
+N65:camera

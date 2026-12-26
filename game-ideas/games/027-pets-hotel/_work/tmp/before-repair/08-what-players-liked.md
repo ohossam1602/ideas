@@ -1,0 +1,136 @@
+# Pets Hotel: what players liked
+
+**Basis.** All 435 player reviews on Steam were read in full (357 positive, 78 negative; Steam, 2026-12-25). 394 of them hold real text, the other 41 are one word or a sign. "How often" is my own count while reading, rounded; one review can count for several points. The hours beside a quote are the time played when the review was written. 43 of the 435 got the game for free. Press is kept apart at the end.
+
+**The short version.** People buy this game for the animals, stay for the building, and forgive a lot because it is calm. When they wrote, half of the reviewers had played 7 hours or more; until today it is 14 hours, 75 of the 435 have reached 50 hours and 32 have reached 100 (counted from the review data, 2026-12-25). That is a lot of time for a small, unfinished-feeling game, and it shows how strong the basic wish behind it is.
+
+| Rank | Point | Reviews that raise it (of 321 positive ones with text) |
+|---|---|---|
+| 1 | Animals you can touch | about 100 |
+| 2 | Free building and colouring | about 70 |
+| 3 | Calm, cosy mood | about 47 |
+| 4 | Five kinds of animals, also the small ones | about 25 |
+| 5 | Time flies, one day follows the other | about 22 |
+| 6 | Running a real little business | about 22 |
+| 7 | You choose how you want to play | about 15 |
+| 8 | Good for children and families | about 11 (20 mention children at all) |
+| 9 | Each pet has its own likes, allergies and fears | about 7 |
+| 10 | The tutorial explains it well | about 7 |
+| 11 | A pet for people who can't have one | about 6 |
+| 12 | Paperwork and phone calls that feel real | about 5 |
+| 13 | Small hands-on games | about 5 |
+| 14 | Its clumsiness is funny | about 5 |
+
+---
+
+## What players say
+
+### 1. Animals you can touch
+- **What exactly:** Petting is done with a visible hand. You move the hand over the pet, find the spot it likes, hearts rise and a gauge fills. Dogs give a paw, roll on their back for a belly rub and bring the ball; cats arch, reach for the feather and curl up. Turtles, rabbits and even fish can be cared for one by one.
+- **How often:** the most common praise by far, in about 1 of 3 positive reviews, in every language.
+- **Why it works:** the reward is a living reaction, not a number. The camera goes down to the animal's face, so each pet fills the screen. The pet has a name over its head, so it is "Gigi" and not "dog 14".
+- **Quotes:** "Spent 4 hours patting a cat 10/10" (4 h, Nov 2023). "accidentally clipped a cats nail too short and i uninstalled since i couldnt deal with the guilt" (0.3 h, Jul 2024; 79 people found it helpful).
+- **For a new game:** put most of the animation budget into the ten seconds when the hand meets the animal. The guilt quote is the best proof in the whole material: players take small harm to an animal very seriously, so failure must be gentle and easy to make good.
+
+### 2. Free building and colouring
+- **What exactly:** walls, floors, ceilings, roofs, stairs, fences and furniture are placed freely on a grid, from above or from eye level. Nearly every surface has colour layers with a colour picker, and colour sets can be saved as templates and applied to neighbouring pieces with one key.
+- **How often:** about 70 positive reviews; even angry reviews praise it. A negative review with 53 helpful votes calls it "one of the best I've seen in any game" (1.5 h, Apr 2023).
+- **Why it works:** the hotel becomes the player's own place. Everything that can be built is open from the first minute, only money limits it, and sandbox mode takes even that limit away.
+- **Quotes:** "The customization and painting, etc is something that I would expect out of a AAA game" (5 h, May 2023; 42 helpful). "The ability to expand is unreal!" (7 h, Mar 2024).
+- **For a new game:** recolouring everything is cheap to make and is loved more than a long furniture list. Keep the painter's freedom, fix the handling (see 09, point 8).
+
+### 3. Calm, cosy mood
+- **What exactly:** soft piano, no enemies, no way to lose a pet, short friendly chores, warm lamps and wooden rooms.
+- **How often:** about 47 positive reviews use words such as relaxing, cosy, calm, therapeutic, in at least ten languages.
+- **Why it works:** chores have a clear start and end, and each one turns an icon from red to green. For many people that is the same good feeling as tidying a room.
+- **Quotes:** "very cozy and a comfort game to play if your anxiety gets up there" (35 h, May 2024). A German player calls it "wie eine warme Umarmung nach einem langen Tag" (like a warm hug after a long day; 35 h, Nov 2024).
+- **For a new game:** protect the calm. Everything that breaks it in Pets Hotel (a phone that never stops, a day that ends in a black screen, stuck staff) is a complaint in 09.
+
+### 4. Five kinds of animals, also the small ones
+- **What exactly:** dogs, cats, rabbits, turtles and tropical fish, each with its own home, food and game. Dog breeds can be told apart at a glance: Labrador, pug, husky, corgi, Jack Russell, bull terrier, Shiba.
+- **How often:** about 25 reviews name the variety, many of them the fish and turtles in particular.
+- **Why it works:** most animal games offer dogs and cats only. A turtle under a heat lamp is a small surprise.
+- **Quotes:** "U can pet fish" (1.1 h, Apr 2023; with 108 votes the most helpful review of all). "If it says pug its a pug." (3 h, Nov 2023).
+- **For a new game:** one unusual animal is worth more in talk and in videos than five more dog breeds. But the small animals here are thin (feed, clean, one game); give them real behaviour.
+
+### 5. Time flies, one day follows the other
+- **What exactly:** guests stay several days and pay only when they leave, so something is always about to finish tomorrow.
+- **How often:** about 22 reviews call it addictive or say that hours vanished.
+- **Why it works:** a day is short enough for one more (15 to 40 minutes, sources differ), with a summary at the end, a new forecast and new arrivals the next morning.
+- **Quote:** "just hard enough to make you think but not so hard you give up easily" (56 h, Oct 2024).
+- **For a new game:** overlapping stays are the real engine of this game. Keep them, and add things that are new on day 20 and on day 50, because the pull breaks when nothing new comes (09, point 2).
+
+### 6. Running a real little business
+- **What exactly:** prices per species and room size, a reputation of up to five stars, wages, bills every seven days, adverts, shifts, land to buy, and a challenge mode with a deadline.
+- **How often:** about 22 positive reviews; five of them praise the challenge mode, one because "kommt man da richtig ins schwitzen" (it really makes you sweat; 6 h, Apr 2023).
+- **Why it works:** the care work has a purpose. A happy pet is a good review, a good review is a higher price, a higher price is a new wing.
+- **Quotes:** "This is NOT an idle game." (6 h, Dec 2023). "You're the CEO of cuteness" (11 h, May 2023).
+- **For a new game:** the chain from a cuddled animal to a new building is easy to understand, also for children. It should stay visible on one screen.
+
+### 7. You choose how you want to play
+- **What exactly:** Easy, Medium and Hard, free play on a prepared hotel or an empty plot, sandbox without money limits, the phone switched off per species, and staff who take over the bowls while you build.
+- **How often:** about 15 reviews describe playing it "their way": only cats, only small, only decorating.
+- **Quotes:** "you can choose to take in just a few if you like a more relaxing game" (25 h, Aug 2024). "If you get bored of taking care of the animals, you can focus on decorating your hotel and let your employee(s) do the work." (11 h, Oct 2025).
+- **For a new game:** let the player set the pressure by deciding how many guests to take. That is a kinder difficulty control than a menu.
+
+### 8. Good for children and families
+- **What exactly:** no violence, clear tasks, real responsibility. Parents play together with sons and daughters.
+- **How often:** about 11 positive reviews praise it for children; 20 reviews of all kinds mention children.
+- **Quote:** "Most of our time was spent petting the animals" (3 h, Mar 2024).
+- **Limit:** typing names, small icons and a ringing phone overwhelm young children; two negative reviews are exactly about that (09, point 6).
+- **For a new game:** a child's mode with big pictures instead of typing would open a second audience.
+
+### 9. Each pet has its own likes, allergies and fears
+- **What exactly:** traits such as "likes being stroked on the head", favourite and hated food, allergies, fear of thunder, gets sick easily, hates getting wet.
+- **How often:** about 7 reviews name it; many more tell stories that come from it.
+- **Why it works:** two dogs of the same breed need different care, and the player feels clever for remembering.
+- **Example:** a German player explains that a cat which dislikes chicken rather goes hungry than eats it, that a dog with a beef allergy gets a fever, and that playing with a frightened pet during a storm takes its fear away (6 h, Apr 2023).
+- **For a new game:** the best system in the game, but it is hidden in a tablet menu. Show traits on the door and in the animal's behaviour.
+
+### 10. The tutorial explains it well
+- **What exactly:** six chapters led by the phone calls of an uncle: build a room, care for big animals, care for small animals, register and collect a pet, hand it back, hire staff. A large green arrow marks each target. It takes about an hour.
+- **How often:** about 7 positive reviews; four press reviews (GameGrin, Thumb Culture, PS4Blog, Comunidad Xbox) tell readers to start there.
+- **Limit:** three players find it too long, and it can break: the last task waits for an applicant who sometimes never arrives on PC, and on PS5 one magazine could not place the walls at all.
+- **For a new game:** teach one thing on one real guest, and let the lesson be skipped without losing anything.
+
+### 11. A pet for people who can't have one
+- **What exactly:** players with allergies, no money, a small flat or a lost pet use the game as a stand-in.
+- **How often:** about 6 reviews, but they are among the warmest.
+- **Quotes:** "I found myself sad to have pets go back home" (5 h, Jun 2024; 13 helpful). "It also fills the gap for me wanting to have a pet" (3 h, Mar 2024).
+- **For a new game:** the goodbye is an emotional moment that Pets Hotel wastes: the owner takes the carrier and walks out. A happy reunion, a photo for the wall or a returning guest who remembers you would cost little.
+
+### 12. Paperwork and phone calls that feel real
+- **What exactly:** you note what the caller says, type the name, choose species, days, room size and services, and later check the pet out on the reception computer.
+- **How often:** about 5 reviews love it, about 5 hate it (09, point 6). It splits the players.
+- **Quotes:** "I LOVE inputting and registering the pets." (1.4 h, May 2023). "makes it lot more realistic" (5 h, Apr 2023; 17 helpful).
+- **For a new game:** keep the ceremony (bell, book, key tag, name plate) and make the typing optional.
+
+### 13. Small hands-on games
+- **What exactly:** clipping claws at the right line, washing a dog in stages until the fur changes from muddy to shining, teasing a cat with a feather, steering a fish past bubbles, walking on a leash.
+- **How often:** about 5 positive reviews, against about 20 that find the games childish or slow.
+- **Why it works for some:** the bath in particular shows progress on the animal itself.
+- **For a new game:** the ones that show the result on the animal (bath, claws) are liked. The ones that are just an arcade game beside the animal (cups, bubbles) are not.
+
+### 14. Its clumsiness is funny
+- **What exactly:** dogs that slide, a pug whose tongue leaves through its nose, a vet who walks in circles.
+- **How often:** about 5 positive reviews, most of them from people with many hours.
+- **Quotes:** One player with 89 hours tells how the vet would do "donuts around the sick pet until close" (Jan 2024). "It's not polished. Not at all." (15 h, Feb 2026, a recommendation).
+- **For a new game:** people laugh about bugs only when they lose nothing. Build intended comedy instead: a dog that steals the sponge, a cat asleep on the booking book.
+
+---
+
+## What the press liked
+Ten reviews were read in full, two more only as an excerpt. Scores run from 4.5 to 8 out of 10 (see `00-overview.md`).
+
+| Point | Who | In short |
+|---|---|---|
+| The animals | GameGrin, Thumb Culture, Movies Games and Tech, Games Asylum | "rather endearing", animations "relatively charming" (GameGrin, 2025); the models are called fantastic for a small game (Thumb Culture, 2025) |
+| The tutorials | GameGrin, Thumb Culture, Comunidad Xbox, PS4Blog | without them you are lost, with them it is easy; on PS5 they broke for PS4Blog |
+| Free customising | Games Asylum, Movies Games and Tech, Gaming.net | "a pleasant surprise" (Games Asylum, 2024); you feel in charge of every part of the business |
+| The dog bath | Games Asylum | the coat changes from wet to clean on screen |
+| Calm music | TheXboxHub, Comunidad Xbox | "a pleasant piano melody" (TheXboxHub, 2024) |
+| Easy to enter | TheXboxHub, Comunidad Xbox, Gaming.net | simple, light, good for beginners |
+| Management on top of care | PS4Blog, Movies Games and Tech | adverts, staff and prices add some depth |
+| Clean overview screens | TheXboxHub | user interface "clean and well-organised"; most other magazines disagree |
+
+**The difference between press and players.** The press played a few hours on a console and judged the look and the depth. Players on PC stayed for weeks and judged the feeling. The two things the press hardly mentions, the freedom to paint everything and the comfort of a small daily routine, are the ones that keep people for 50 hours.

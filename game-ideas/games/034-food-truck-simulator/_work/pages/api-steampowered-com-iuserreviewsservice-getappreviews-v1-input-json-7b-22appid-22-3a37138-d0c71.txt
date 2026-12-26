@@ -1,0 +1,45 @@
+ADDRESS: https://api.steampowered.com/IUserReviewsService/GetAppReviews/v1/?input_json=%7B%22appid%22%3A3713820%2C%22filter%22%3A0%2C%22languages%22%3A%5B%22all%22%5D%2C%22day_range%22%3A0%2C%22review_type%22%3A0%2C%22purchase_type%22%3A1%2C%22num_per_page%22%3A1%2C%22cursor%22%3A%22%2A%22%7D
+READ ON: 2026-12-25
+
+{
+ "response": {
+  "query_summary": {
+   "num_reviews": 1,
+   "review_score": 4,
+   "review_score_desc": "Mostly Negative",
+   "total_positive": 7,
+   "total_negative": 13,
+   "total_reviews": 20
+  },
+  "reviews": [
+   {
+    "recommendationid": "199496486",
+    "author": {
+     "steamid": "76561198309491194",
+     "num_reviews": 150,
+     "playtime_forever": 94,
+     "playtime_last_two_weeks": 0,
+     "playtime_at_review": 94,
+     "last_played": 1752184178
+    },
+    "language": "english",
+    "review": "08/01/2025 Edit: So Its a little less than a month after the game has launched. No updates to address concerns from \"community feedback.\" No acknowledgement as of right now from the developer on the store page announcements or discussions. \n\n07/10/2025 Original Review: Ok. I do not like leaving negative reviews... I, among a few others got access early. But we left feedback in the discussions explaining how things needed optimized. No one ever responded. I then see the game got postponed, I figured \"ok the dev is making the changes\" But no, not the ones I thought would be made. For now its a no, but I do hope to recommend in the future...\n\nLets start with the tablet. For the tablet in game, you press B to open it. You cant click around with your mouse. You navigate with your arrow keys. Press the wrong menu and want to back out? It closes the whole tablet then you need to open it again. \n\nThe food? you get a little tutorial on day 1. Not to bad. Then on day 2 each recipe is a set recipe. You are thrown into it without warning. You are talking a regular hotdog with 8 ingredients that you don't have because why would a hotdog automatically come with 8 ingredients? That goes for most the food you unlock.  Also when you buy ingredients, you cant choose what you place first, so things might be just unorganized until you have time to click and hold to move around the items.  \n\nIt is painfully slow. You cant quickly pick up everything. Place something in the wrong spot? Oh each time you have to hold to click and pick it up. This becomes a hassle if you want to organize quickly. Working a food truck should be about speed and doing things efficiently. Cut up your veggies? Oh you can only place one at a time in the pan. Wash the dishes? Oh hold and click each time you bring a dish to the sink. Then hold and click each time you was a separate dish. Everything is click to hold. Even to finish a dang order. \n\nIf its your first game then fair. But definitely needs quality of life improvements because as of right now, its just frustrating to even try and play. Right now it feels like more like a game that should exist on mobile stores.",
+    "timestamp_created": 1752193615,
+    "timestamp_updated": 1754092055,
+    "voted_up": false,
+    "votes_up": 5,
+    "votes_funny": 1,
+    "weighted_vote_score": 0.6047130227088928,
+    "comment_count": 0,
+    "steam_purchase": false,
+    "received_for_free": true,
+    "written_during_early_access": true,
+    "primarily_steam_deck": false,
+    "refunded": false
+   }
+  ],
+  "cursor": "AoMFQFX596AAAAAFP+NZzyAAAAB2soL5BQ==",
+  "day_range_used": 0,
+  "total_matching": 20
+ }
+}

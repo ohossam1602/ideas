@@ -1,0 +1,312 @@
+ADDRESS: https://slimerancher.wiki.gg/wiki/Cuberry_(Slime_Rancher)
+READ ON: 2026-12-25
+
+# Cuberry (Slime Rancher) - Slime Rancher Wiki
+
+From Slime Rancher Wiki
+
+Jump to navigation Jump to search
+
+This article is about the Cuberry in Slime Rancher. For the Slime Rancher 2 equivalent, see Cuberry (Slime Rancher 2).
+
+Cuberry
+
+Delicate, sweet, and they never roll off the table.
+
+Info
+
+Type
+
+Fruit
+
+Locations
+
+File:TodoIconSR.png
+todo
+
+Internal ID
+
+CUBERRY_FRUIT
+
+The Cuberry is a fairly common fruit that can be found in most zones.
+
+Cuberries grow from cuboid trees. The most notable locations for Cuberry trees include the end of the Dry Reef near the big tree's Hobson Note, the Danger Zone near the Tabby Gordo, and in the latter area of the Moss Blanket along with Mint Mangoes. Additionally, they can be found in crates and offered as a reward at the Range Exchange.
+
+## Contents
+- 1 Slimepedia entry
+- 1.1 About
+- 1.2 On the Ranch
+- 2 Usage
+- 3 History
+- 4 Gallery
+- 4.1 Renders
+- 5 Navigation
+
+## Slimepedia entry
+
+### About
+
+Due to their sweet taste and curious shape, cuberries were quick to become a favorite amongst the first ranchers on the range. They are often used in cakes and pies when celebrating special occasions, like birthdays or Plortapalooza.
+
+### On the Ranch
+
+Deposit a cuberry into a garden's depositor and you'll grow a large cuberry tree of your own.
+
+## Usage
+
+Cuberries are the favorite fruit of the phosphor slime.
+
+## History
+| Full Release
+| 1.3.1 | Fixed an issue where fruits and veggies would almost always be unripe in an area that you haven’t visited in awhile.
+| Early Access
+| Before 0.2.0 | Implemented.
+
+## Gallery
+
+### Renders
+
+An isometric render of the Cuberry model in version 0.2.3b.
+
+## Navigation
+
+View or edit this template
+Slime Rancher
+
+File:SlimesIconSR.png Slimes
+
+Ranchable
+- Boom Slime
+- Crystal Slime
+- Dervish Slime
+- Fire Slime
+- Honey Slime
+- Hunter Slime
+- Mosaic Slime
+- Phosphor Slime
+- Pink Slime
+- Puddle Slime
+- Quantum Slime
+- Rad Slime
+- Rock Slime
+- File:SaberSlimeIconSR.png Saber Slime
+- Tabby Slime
+- Tangle Slime
+
+Special
+- Glitch Slime
+- Gold Slime
+- Lucky Slime
+- Quicksilver Slime
+- Twinkle Slime
+- File:LargoSlimesIconSR.png Largo Slimes
+- File:GordoSlimesIconSR.png Gordo Slimes
+- Feral Slimes
+
+Behaviors
+- Agitation
+- Fear
+- Hunger
+- Pounce
+- Stacking
+
+File:FoodIconSR.png Food
+
+Meat
+- Briar Hen
+- Briar Chickadoo
+- Elder Hen
+- File:ElderRoostroIconSR.png Elder Roostro
+- Hen Hen
+- Chickadoo
+- Painted Hen
+- File:PaintedChickadooIconSR.png Painted Chickadoo
+- Roostro
+- Stony Hen
+- File:StonyChickadooIconSR.png Stony Chickadoo
+
+Guides
+
+Chicken Breeding
+
+Fruit
+- Cuberry
+- Kookadoba
+- Mint Mango
+- Phase Lemon
+- Pogofruit
+- Prickle Pear
+
+Veggie
+- Carrot
+- Gilded Ginger
+- Heart Beet
+- Oca Oca
+- Odd Onion
+- Silver Parsnip
+
+Other
+- File:IncineratorIconSR.png Incinerator
+- File:SpicyTofuIconSR.png Spicy Tofu
+- Water
+
+The Ranch
+
+Plots
+- File:CoopIconSR.png Coop
+- File:CorralIconSR.png Corral
+- File:GardenIconSR.png Garden
+- File:IncineratorIconSR.png Incinerator
+- File:PondIconSR.png Pond
+- File:SiloIconSR.png Silo
+
+Facilities
+- File:AugmentedVacpackIconSR.png Augmented Vacpack
+- File:ChimeChangerIconSR.png Chime Changer
+- Decorizer
+- File:PlortMarketIconSR.png Plort Market
+- File:RangeExchangeIconSR.png Range Exchange
+- File:RanchHouseIconSR.png Ranch House
+- File:StarmailIconSR.png Starmail
+- File:VacpackIconSR.png Vacpack
+
+7Zee Rewards Club
+- Chroma Packs
+- Slime Toys
+
+Decorative
+- Chimes
+- Echoes
+- Ornament
+
+Far, Far Range
+
+Wilderness
+- Ancient Ruins
+- Dry Reef
+- Glass Desert
+- Indigo Quarry
+- Moss Blanket
+- Nimble Valley
+- The Slime Sea
+- The Slimeulation
+- The Wilds
+
+Ranch Expansions
+- File:Mochi'sManorIconSR.png Mochi's Manor
+- File:Ogden'sRetreatIconSR.png Ogden's Retreat
+- The Docks
+- The Grotto
+- The Lab
+- The Overgrowth
+- File:Viktor'sWorkshopIconSR.png Viktor's Workshop
+
+Vaults
+- Ash Isle Vault
+- Feral Path Vault
+- Ring Island Vault
+- File:Mochi'sManorIconSR.png Mochi's Manor
+
+Features
+- File:AncientWaterIconSR.png Ancient Water
+- File:CrateIconSR.png Crate
+- Debug Spray
+- File:FountainIconSR.png Fountain
+- File:MapDataNodesIconSR.png Map Data Nodes
+- File:OasisIconSR.png Oasis
+- File:RayviansIconSR.png Rayvians
+- File:SlimeGateIconSR.png Slime Gate
+- File:SlimeKeyIconSR.png Slime Key
+- File:SlimeStatueIconSR.png Slime Statue
+- File:SolarAnomaliesIconSR.png Solar Anomalies
+- File:StabilizingGateIconSR.png Stabilizing Gate
+- File:StaticTeleportersIconSR.png Static Teleporters
+- Water
+- File:WaterSpringsIconSR.png Water Springs
+- File:WorldMapIconSR.png World Map
+
+File:SlimeScienceIconSR.png Slime Science
+
+Resources
+- Buzz Wax
+- Deep Brine
+- Glass Shard
+- Hexacomb
+- Indigonium
+- Jellystone
+- Lava Dust
+- Manifold Cube
+- Pepper Jam
+- Primordy Oil
+- Royal Jelly
+- Silky Sand
+- Slime Fossil
+- Spiral Steam
+- Strange Diamond
+- Wild Honey
+
+Gadgets
+- Curios
+- Decorations
+- Extractors
+- Utilities
+- Warp Tech
+
+Additional Information
+
+Economy
+- Newbucks
+- Plorts
+
+Characters
+- File:7ZeeCorporationIconSR.png 7Zee Corporation
+- File:BeatrixLeBeauIconSR.png Beatrix LeBeau
+- File:BObIconSR.png BOb
+- File:CaseyIconSR.png Casey
+- File:HobsonTwillgersIconSR.png Hobson Twillgers
+- File:MochiMilesIconSR.png Mochi Miles
+- File:OgdenOrtizIconSR.png Ogden Ortiz
+- File:ThoraWestIconSR.png Thora West
+- File:ViktorHumphriesIconSR.png Viktor Humphries
+
+Game Information
+- Achievements
+- Controls
+- Downloadable Content
+- FAQs
+- Game Modes
+- Game Versions
+- Loading Screen Texts
+- Slimepedia
+- Upcoming Features
+- VR Playground
+
+Events
+- Party Weekend
+- Wiggly Wonderland (2017)
+- Wiggly Wonderland (2018)
+- Wiggly Wonderland (2019)
+- Wiggly Wonderland (2020)
+
+Monomi Park
+- Concept Art
+- Ian McConville
+- Nick Popovich
+- Slime Rancher: Original Soundtrack
+- Slime Rancher: Original Soundtrack II + The Casey Sessions
+
+Cut/Removed Content
+- Five Day Rush
+- Meteor Slime
+- Unused Features
+
+Retrieved from "https://slimerancher.wiki.gg/wiki/Cuberry_(Slime_Rancher)?oldid=7062"
+
+Categories:
+- Fruit (SR)
+- Pages with broken file links
+
+Hidden categories:
+- Pages with hatnotes
+- Pages with DRUID infoboxes
+- Pages with navboxes

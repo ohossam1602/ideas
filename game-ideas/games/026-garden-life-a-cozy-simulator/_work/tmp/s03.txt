@@ -1,0 +1,58 @@
+<<<
+| 12. All statues | Pavilion | 1,015 cuttings for the nine listed statues (own sum) |
+===
+| 12. All statues | Pavilion | 2,240 cuttings for all fourteen (own sum) |
+>>>
+<<<
+4 rose bouquets need 200 cuttings, so one cutting earns about 2 florins, in the late letter about 3 (own calculation). Letters are kindness, not business |
+===
+The stall would pay 300 for the four rose bouquets (table below), so the letter pays a little more per piece; the late letter's 200 loose cuttings pay about 3 each (own calculation). What makes letters poor is the small volume |
+>>>
+<<<
+| Stall: bouquets | A slot with 4 pink hellebore bouquets shows "Price 360", so probably 90 each (**guess**: the screen does not say whether that is per piece or for all four; `049-selling-stall-window.jpg`) |
+===
+| Stall: bouquets | A slot with 4 pink hellebore bouquets shows "Price 360", which is 4 times the 90 of one hellebore bouquet in the price list below (`049-selling-stall-window.jpg`) |
+>>>
+<<<
+| Rare colours | "Slightly larger sell prices" than the plain colour | TheXboxHub |
+===
+| Rare colours | "Slightly larger sell prices" than the plain colour; in the list below pale pink cyclamen fetches 165 against 150 for red, white daffodil 95 against 70 for yellow | TheXboxHub; price list |
+>>>
+<<<
+Daily income once the stall stands: 2,000 to 3,000 florins (N19);
+===
+**Prices at the stall**, noted one by one by the author of a Chinese player guide on Steam (updated January 2026); the only price list we found. Each row is one colour.
+
+| Kind and colour | One loose cutting | One bouquet | Cuttings in it | Florins per cutting in a bouquet |
+|---|---|---|---|---|
+| Sunflower, yellow | 1 | 125 | 5 | 25.00 |
+| Tulip, red | 7 | 110 | 5 | 22.00 |
+| Lily, red | 8 | 95 | 5 | 19.00 |
+| Cyclamen, pale pink; red | 8; 7 | 165; 150 | 10 | 16.50; 15.00 |
+| Daffodil, white; yellow | not given; 3 | 95; 70 | 6 | 15.83; 11.67 |
+| Iris, purple | 5 | 75 | 5 | 15.00 |
+| Amaryllis, red | 5 | 75 | 6 | 12.50 |
+| Morning Glory, purple | 3 | 80 | 7 | 11.43 |
+| Poppy, red | 5 | 88 | 9 | 9.78 |
+| Hellebore, dark purple | 1 | 90 | 10 | 9.00 |
+| Clematis, pale pink | 1 | 115 | 15 | 7.67 |
+| Hydrangea, white | 1 | 108 | 15 | 7.20 |
+| Jasmine, yellow | 5 | 95 | 15 | 6.33 |
+| Hosta, lilac | 3 | 145 | 25 | 5.80 |
+| Peony, dark red | 5 | 108 | 30 | 3.60 |
+| Bleeding Heart, pink | 3 | 88 | 25 | 3.52 |
+| Fatsia, wild; dark green | 1; 1 | 133; 108 | 50 | 2.66; 2.16 |
+| Lilac, pale blue | 5 | 70 | 30 | 2.33 |
+| Ivy, dark green | 7 | 75 | 50 | 1.50 |
+| Rose, red | 5 | 75 | 50 | 1.50 |
+
+For a designer: the bouquet price hardly grows with the work. A rose bouquet costs fifty cuts and pays less than a sunflower bouquet of five.
+
+Daily income once the stall stands: 2,000 to 3,000 florins (N19);
+>>>
+<<<
+| Six middle statues of the guide | 140 + 100 + 160 + 150 + 150 + 160 = 860 cuttings |
+===
+| Six middle statues | 140 + 100 + 160 + 150 + 150 + 160 = 860 cuttings |
+| Five large statues (Chinese player guide) | 280 + 220 + 275 + 200 + 250 = 1,225 cuttings |
+>>>

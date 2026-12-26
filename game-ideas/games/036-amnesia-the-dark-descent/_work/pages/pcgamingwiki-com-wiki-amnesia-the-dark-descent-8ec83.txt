@@ -1,0 +1,485 @@
+ADDRESS: https://www.pcgamingwiki.com/wiki/Amnesia:_The_Dark_Descent
+READ ON: 2026-12-25
+
+# Amnesia: The Dark Descent
+
+- Page
+- Discussion
+- Read
+- View source
+- View history
+
+# Amnesia: The Dark Descent
+
+From PCGamingWiki, the wiki about fixing PC games
+
+Not to be confused with Aliens: Dark Descent.
+
+Amnesia: The Dark Descent
+
+| Developers
+| | Frictional Games
+| macOS (OS X) | Edward Rudd
+| Linux | Edward Rudd
+| Publishers
+| Czechia, Hungary, Poland, Romania, Slovakia | Cenega
+| Engines
+| | HPL Engine 2
+| Release dates
+| Windows | September 8, 2010
+| macOS (OS X) | September 8, 2010
+| Linux | September 8, 2010
+| Reception
+| Metacritic | 85
+| Taxonomy
+| Monetization | One-time game purchase
+| Microtransactions | None
+| Modes | Singleplayer
+| Pacing | Real-time
+| Perspectives | First-person
+| Controls | Direct control
+| Genres | Adventure, Survival horror
+| Art styles | Realistic
+| Themes | Europe
+| Series | Amnesia
+
+| Amnesia
+| Amnesia: The Dark Descent | 2010
+| Amnesia: A Machine for Pigs | 2013
+| Amnesia: Rebirth | 2020
+| Amnesia: The Bunker | 2023
+| ## Contents; 1 Availability; 2 Monetization; 2.1 Microtransactions; 2.2 DLC and expansion packs; 3 Essential improvements; 3.1 Patches; 3.1.1 Windows; 3.1.2 Other; 3.2 Skip intro videos; 3.3 Enable quick save; 3.4 POM and Shadow Distorting; 4 Game data; 4.1 Configuration file(s) location; 4.2 Save game data location; 4.3 Save game cloud syncing; 5 Video; 5.1 4K Ultra HD; 5.2 Field of view (FOV); 5.3 SLI support; 5.4 High frame rate; 6 Input; 6.1 DualShock 4 Button Mod; 7 Audio; 7.1 Restore hardware devices; 7.2 Localizations; 8 VR support; 9 Issues fixed; 9.1 "Failed to load menu config file" error; 9.2 Game doesn´t start once modified (Audio or Videofixes applied); 9.3 Gamma changes not saving when exiting the game; 9.4 Adjusting in-game gamma does nothing; 9.5 Gamma changes persist after exiting the game; 9.6 Walking on the ceiling; 9.7 Lamp lights through walls; 9.8 Mouse cursor stuck in corner after Alt+Tab; 9.9 Skyboxes in custom stories are corrupted; 9.10 Camera/Mouse keeps resetting to screen center on Linux; 9.11 Screen zoomed in or is offset at high resolutions; 10 Other information; 10.1 API; 10.2 Middleware; 10.3 Mods; 11 System requirements; 12 References
+
+Warnings
+
+The macOS (OS X) release of this game does not work on macOS Catalina (version 10.15) or later due to the removal of support for 32-bit-only apps.
+
+Amnesia: The Dark Descent is a singleplayer first-person adventure and survival horror game in the Amnesia series.
+
+The game is open source and has various custom campaigns and mods available. The game will not run on various Intel and AMD integrated cards. See System requirements.
+
+General information
+
+Official support page
+
+GOG.com Community Discussions for game series
+
+GOG.com Support Page
+
+Steam Community Discussions
+
+## Availability
+| Source | DRM | Notes | Keys | OS
+| Retail | | | |
+| Epic Games Store | | DRM-free when launched directly from executable. | |
+| GOG.com | | | |
+| Humble Store | | | |
+| Mac App Store | | | |
+| Microsoft Store | | Bundled with Justine expansion in Amnesia: Collection | |
+| Steam | | DRM-free when launched directly from executable. Amnesia Re-collection also available. | |
+| Discord (unavailable) | | | |
+
+## Monetization
+| Type | Notes
+| One-time game purchase | The game requires an upfront purchase to access.
+
+### Microtransactions
+| Type | Notes
+| No microtransactions | The game does not contain microtransactions.
+
+### DLC and expansion packs
+| Name | Notes |
+| Justine | Initially Steam exclusive but later released as freeware bundled with patch 1.2. A "softcore" (can save anywhere) version is also available from ModDB. |
+| Remember | Short stories bundled with patch 1.2. Located at <path-to-game>\Remember - Short Story Collection.pdf. |
+
+## Essential improvements
+
+### Patches
+
+This section may require cleanup to meet basic quality standards. The specific problem is: Retail availability shows only a Windows release. For other platforms, The Patches Scrolls lists 1.3.1 version. You can help by modifying the article. The discussion page may contain useful suggestions.
+
+Digital versions are already patched.
+
+#### Windows
+
+Patch 1.3.1 can be downloaded from the Wayback Machine.
+
+Patch 1.2 for the Polish version is available from Cenega.
+
+Older patches are available from The Patches Scrolls.
+
+#### Other
+
+Patch 1.2 for Mac releases is available from the Wayback Machine.
+
+Patch 1.2 for Linux releases is available from the Wayback Machine.
+
+### Skip intro videos
+| Edit main_settings.cfg
+| Go to the configuration file(s) location.; Open main_settings.cfg with a text editor.; Change ShowPreMenu="true" to ShowPreMenu="false".; Save the changes.
+
+### Enable quick save
+| Edit user_settings.cfg
+| Go to the configuration file(s) location.; Go into <user-id> and open user_settings.cfg with a text editor.; Change AllowQuickSave="false" to AllowQuickSave="true".; Save the changes. Notes Press F4 to save and F5 to load.
+
+### POM and Shadow Distorting
+
+This section may require cleanup to meet basic quality standards. The specific problem is: Dead download link; Instructions look incomplete. You can help by modifying the article. The discussion page may contain useful suggestions.
+
+May result in FPS drops and crashes on some systems.
+| Enable Parallax Occlusion Mapping and Shadow Distorting with eye-vector clamping
+| Go to <path-to-game>\core\shaders\.; Replace deferred_gbuffer_solid_frag.glsl with this one.; Go to the configuration file(s) location.; Edit main_settings.cfg.; Change ParallaxQuality="1" and GBufferType="1".
+
+## Game data
+
+Launcher general settings.
+
+In-game general settings.
+
+### Configuration file(s) location
+| System | Location
+| Windows | %USERPROFILE%\Documents\Amnesia\Main\
+| Microsoft Store |
+| macOS (OS X) | $HOME/Library/Application Support/Frictional Games/Amnesia/
+| Linux | $HOME/.frictionalgames/Amnesia/Main/
+
+This game does not follow the XDG Base Directory Specification on Linux.
+
+### Save game data location
+| System | Location
+| Windows | %USERPROFILE%\Documents\Amnesia\Main\
+| Microsoft Store |
+| macOS (OS X) | $HOME/Library/Application Support/Frictional Games/Amnesia/
+| Linux | $HOME/.frictionalgames/Amnesia/Main/
+
+### Save game cloud syncing
+| System | Native | Notes
+| Discord | |
+| Epic Games Launcher | |
+| GOG Galaxy | |
+| OneDrive | | Requires enabling backup of the Documents folder in OneDrive on all computers.
+| Steam Cloud | |
+| Xbox Cloud | |
+
+## Video
+
+Launcher general video settings.
+
+Launcher advanced video settings.
+
+In-game graphics settings.
+| Graphics feature | State | WSGF | Notes
+| Widescreen resolution | | |
+| Multi-monitor | | |
+| Ultra-widescreen | | |
+| 4K Ultra HD | | | For Steam copies, see 4K Ultra HD. The options menu UI doesn't scale.
+| Field of view (FOV) | | See Field of view (FOV).
+| Windowed | |
+| Borderless fullscreen windowed | | See the glossary page for potential workarounds.
+| Anisotropic filtering (AF) | | Up to 16x.
+| Anti-aliasing (AA) | | Faked FSAA, labeled as Edge Smooth or Smoothing.
+| High-fidelity upscaling | | See the glossary page for potential workarounds.
+| Frame generation | | See the glossary page for potential workarounds.
+| Vertical sync (Vsync) | | Not present in launcher. Can be enabled in-game.
+| 60 FPS | |
+| 120+ FPS | | See High frame rate.
+| High dynamic range display (HDR) | | See the glossary page for potential alternatives.
+| Color blind mode | | See the glossary page for potential alternatives.
+
+### 4K Ultra HD
+| Edit EXE properties
+| Go to <path-to-game>\config\.; Open main_settings.cfg in text editor.; Set Screen Width and Height to your resolution.; Save the file.; Go to <path-to-game>.; Disable fullscreen optimizations and display scaling on high DPI settings for Amnesia.exe.
+
+### Field of view (FOV)
+| Edit game.cfg
+| Go to <path-to-game>\config\.; Open game.cfg in text editor.; Locate the line FOV = "70" in section Player_General and change its value to your desired field of view value. This value is for Vertical FOV; Save the file.
+
+### SLI support
+| Use bits from Penumbra series in Nvidia Profile Inspector
+| Change the SLI compatibility bits to 0x02400001.; Change the NVIDIA predefined SLI mode to SLI_PREDEFINED_MODE_FORCE_AFR2.; Click on Apply changes.
+
+### High frame rate
+
+All gameplay elements are locked to 60 FPS. This includes physics, puzzles, player movement, input and most animations. This limit can be removed, but will only affect particles and some animations.
+| Install Amnesia: The Dark Descent High FPS Fix
+| Amnesia: The Dark Descent High FPS Fix is an experimental patch that decouples game tick (capped at 60hz) from actual rendering, interpolating all world and player objects to match the desired framerate, with an additional per-frame mouse delta override to maintain low mouse input latency, enabling refresh rates up to 360hz and possibly higher.; Download the latest release from Amnesia: The Dark Descent High FPS Fix on GitHub.; Copy AmnesiaTDD.FPSFix.asi, AmnesiaTDD.FPSFix.ini, wininet.dll (this last one only if you downloaded the zip with the loader (MiniHook) bundled) to <path-to-game>.
+| Remove FPS cap
+| Go to the configuration file(s) location.; Open main_settings.cfg with a text editor.; Change LimitFPS="true" to "false".; Save the file.
+
+## Input
+
+In-game input settings.
+| Keyboard and mouse | State | Notes
+| Remapping | |
+| Mouse sensitivity | |
+| Mouse acceleration | | Mouse smoothing can be toggled.
+| Mouse input in menus | |
+| Keyboard and mouse prompts | |
+| Mouse Y-axis inversion | |
+| Controller | |
+| Controller support | |
+| Full controller support | |
+| Controller remapping | |
+| Controller sensitivity | |
+| Controller Y-axis inversion | |
+| Controller types | |
+| XInput-compatible controllers | |
+| Xbox button prompts | | Xbox 360 style. Only shown when hints appear.
+| Impulse Trigger support | |
+| DirectInput-compatible controllers | |
+| Directinput button prompts | |
+| PlayStation controllers | |
+| PlayStation button prompts | |
+| Motion sensors support | |
+| Light bar support | |
+| Adaptive trigger support | |
+| DualSense haptic feedback support | |
+| Connection modes |
+| Nintendo controllers | |
+| Nintendo button prompts | |
+| Face button layout support | |
+| Motion sensors support | |
+| Connection modes |
+| Other controller(s) | |
+| Peripheral devices support | |
+| Additional button prompts | |
+| Additional information | |
+| Controller hotplugging | |
+| Input prompt override | |
+| Haptic feedback | |
+| Simultaneous controller+KB/M | |
+| Steam Input | |
+| Steam Input API support | |
+| Steam Virtual Gamepad (Legacy mode/Hook input) | |
+| Steam Input prompt modes | |
+| Steam Deck button prompts | |
+| Steam Controller (1st gen) button prompts | |
+| Motion sensors support | |
+| Official controller preset(s) | |
+| Cursor detection | |
+
+### DualShock 4 Button Mod
+| Use SOMA DualShock 4 Button Mod
+| Download the DualShock 4 Button Mod; You only need either the "ps4" or "x360" folder in the archive's graphics/general/input directory so either extract one from the archive or extract the whole archive to a folder, taking one and discarding the rest.; Right off the bat your can also discard the files but_middle, dpad_base, dpad_down, dpad_left, dpad_right and dpad_up.; Rename stick_l and stick_r to gamepad_ls and gamepad_rs, then add gamepad_ to the remaining dpad files (i.e. dpad_u becomes gamepad_dpad_u) and finnally replace the but_ prefix on the remaining files with a gamepad_ prefix.; Navigate to <path-to-game>\gui\gamepad\ and drop the renamed files from the archive in this folder, replace all when asked.
+
+## Audio
+
+In-game audio settings.
+| Audio feature | State | Notes
+| Separate volume controls | | Only master volume slider.
+| Surround sound | | DirectSound3D output by default. See below if running Vista or later. Up to 7.0.
+| Subtitles | |
+| Closed captions | | Additional toggle button for effects.
+| Mute on focus lost | |
+| Royalty free audio | |
+
+### Restore hardware devices
+| Employ OpenAL Soft
+| Download OpenAL Soft (PCGamingWiki mirror).; Extract archive, navigate to Win32 folder from this archive.; Locate file soft_oal.dll and copy it to <path-to-game>.; Launch game launcher and navigate to the Sound options tab.; There should be new Unsupported device. Select it and launch the game. In case there is no Unsupported device:; Launch game with soft_oal.dll file in the same folder as game's exe file.; Quit game.; Go to the configuration file(s) location.; Open launcher.log.; Locate section Initializing Sound Module. There are all available sound devices.; Open main_settings.cfg from the same Main folder.; Locate line <Sound Device= and change to corresponding value of sound device from launcher.log.
+
+### Localizations
+| Language | UI | Audio | Sub | Notes
+| English | | | |
+| Basque | | | | A fan translation is available from ModDB.
+| Simplified Chinese | | | |
+| Traditional Chinese | | | | A fan translation is available from patch.ali213.net.
+| Czech | | | | A fan translation is available from ModDB. A Fan dub is available from Fénix ProDabing.
+| Dutch | | | | A fan translation for the Justine DLC is available from ModDB.
+| French | | | |
+| German | | | |
+| Hungarian | | | | A fan translation is available from ModDB.
+| Italian | | | |
+| Japanese | | | | A fan translation is available from w.atwiki.jp.
+| Korean | | | | A fan translation for the base game and the Justine DLC is available from Tistory.
+| Polish | | | | Local retail release only Files for other releases, as well as a fan dub for the base game and the Justine DLC, are available from PCGamingWiki Community.
+| Brazilian Portuguese | | | |
+| Russian | | | |
+| Slovak | | | | A fan translation is available from Slovenčiny.Com.
+| Spanish | | | | Official translation. Available an improved fan translation by Clan Dlan with Justine DLC, download, also made ones for several mods. Fan translation and fan dub, download.
+| Swedish | | | | A fan translation is available from Nexus Mods.
+| Turkish | | | | A fan translation is available from Tanshaydar'ın Mekânı.
+| Ukrainian | | | | A fan translation is available from ModDB; Only the Justine DLC is dubbed. To activate it run the launcher and there select language "Українська" and start the game.
+
+## VR support
+| 3D modes | State | Notes
+| Nvidia 3D Vision | | Use 3D Surround Gaming.
+| vorpX | | G3D Official supported game, see official vorpx game list.
+
+## Issues fixed
+
+### "Failed to load menu config file" error
+| Verify the integrity of game files
+| Disable Steam Community in-game
+| Find Amnesia: The Dark Descent in your Steam Library; Right-click the game name; Select Properties; Uncheck Enable Steam Community In-Game; Go to the Updates tab; Change to Don't Update; Press OK; Go to %USERPROFILE%\Documents\Amnesia (on Windows) and delete the folder named Main; Reboot the game, this should fix the problem. The Main folder will be recreated once the game is rebooted
+
+### Game doesn´t start once modified (Audio or Videofixes applied)
+
+The game ships with two .exe´s. One runs through steam (Amnesia.exe), the other runs without steam (Amnesia_NoSteam.exe). Steam integration seems to cause issues with the normal .exe, but still works fine with the NoSteam.exe version.
+| Replace Amnesia.exe with Amnesia_NoSteam.exe
+| Back up Amnesia.exe and delete the original file afterwards.; Rename the "Amnesia_NoSteam.exe" to "Amnesia.exe". This will trick steam into running the NoSteam Version through the steamclient. Steam functionality like timetracking works, achievements and overlay may not.
+
+### Gamma changes not saving when exiting the game
+
+The gamma settings are saved only for the current play session and reset upon exiting the game. While bothersome, putting the gamma back to the desired value previously works. This is the same behavior as penumbra and other games on the HPL engine 1-2 from that era.
+
+### Adjusting in-game gamma does nothing
+| Disable gamma changing programs such as f.lux
+| Disable Windows HD Colour
+
+### Gamma changes persist after exiting the game
+
+If the in-game gamma setting is increased, it can sometimes alter the desktop's gamma even after the game is closed.
+| Use f.lux to restore gamma
+| Download and install f.lux.; Run it and the desktop gamma should return to normal.
+| Enable Nvidia's own color settings in the Nvidia Control Panel
+
+### Walking on the ceiling
+| Disable insanity
+| Go to the in-game Options >> Graphics >> Advanced Options.; Disable insanity.
+| Update graphics drivers
+
+### Lamp lights through walls
+| Use a dedicated gpu
+| Go to the graphics software.; Tell it to use the dedicated gpu-card.
+| Disable switchable graphics
+| Go to the BIOS.; Disable switchable graphics.
+
+### Mouse cursor stuck in corner after Alt+Tab
+| Update file SDL.dll from version 1.2.14.0 to 1.2.15.0
+| Download the updated DLL file from here and copy and replace in the game's folder.
+| Disable fullscreen
+| Optionally, use a borderless windowed software.
+| Bring up the Steam Overlay before using Alt+Tab ↹
+
+### Skyboxes in custom stories are corrupted
+| Replace DevIL library with and older version
+| Download older DevIL DLL file from here and copy and replace in the game's folder.
+
+### Camera/Mouse keeps resetting to screen center on Linux
+| Disable unclutter
+| The 'unclutter' program may be running in the background. Terminate it through task-manager or the following command in a terminal: kill `pidof unclutter`
+
+### Screen zoomed in or is offset at high resolutions
+| Disable display scaling on high DPI settings
+
+## Other information
+
+### API
+| Technical specs | Supported | Notes
+| OpenGL | 2.1 |
+| Executable | PPC | 32-bit | 64-bit | Notes
+| Windows | | | | 32-bit executables may need the LAA flag applied to work properly on modern machines.
+| macOS (OS X) | | | | Version prior to the Hard Mode update had 10.5 as the minimum OS requirement and were even universal binary for PowerPC support.
+| Linux | | | |
+
+The 64-bit application for macOS is currently in development and will be released later in 2020.
+
+### Middleware
+| | Middleware | Notes
+| Physics | Newton Game Dynamics |
+| Audio | OpenAL | 6.14.0357.24
+| Interface | Fast Light Tool Kit (FLTK) |
+
+### Mods
+
+Enhanced Shaders - Improves shaders, such as bloom and SSAO.
+
+Virtual Surround Music - Ups the music to 2.1 Virtual Surround.
+
+Amnesia The Dark Descent Remastered - Overhauls the graphics of the game.
+
+## System requirements
+| Windows | macOS (OS X) | Linux
+| Windows
+| | Minimum
+| Operating system (OS) | XP, Vista, 7
+| Processor (CPU) | 2.0 GHz
+| System memory (RAM) | 2 GB
+| Storage drive (HDD/SSD) | 3 GB
+| Video card (GPU) | ATI Radeon X1000 Nvidia GeForce 6 series
+
+Low budget CPUs such as Celeron or Duron needs to be at about twice the CPU speed.
+
+Integrated graphics and low budget cards might not work.
+
+Drivers should be from Nvidia/ATI to ensure proper functionality.
+
+Graphics cards that do not support OpenGL 3.0 will not be able to run the game at all. Laptops that contain integrated graphics cards generally do not support OpenGL 3.0.
+| macOS (OS X)
+| | Minimum
+| Operating system (OS) | 10.7.5, 10.15.0
+| Processor (CPU) | 2.0 GHz
+| System memory (RAM) | 1 GB
+| Storage drive (HDD/SSD) | 2 GB
+| Video card (GPU) | ATI Radeon X1000 Nvidia GeForce 6 series
+
+Integrated Intel Graphics not supported.
+
+Drivers should be from Nvidia/ATI to ensure proper functionality.
+
+Graphics cards that do not support OpenGL 3.0 will not be able to run the game at all. Laptops that contain integrated graphics cards generally do not support OpenGL 3.0.
+| Linux
+| | Minimum
+| Operating system (OS) | Ubuntu 12.04 LTS, Mint 13 LTS, Fedora 16
+| Processor (CPU) | 2.0 GHz
+| System memory (RAM) | 2 GB
+| Storage drive (HDD/SSD) | 3 GB
+| Video card (GPU) | ATI Radeon X1000 Nvidia GeForce 6 series
+
+Low budget CPUs such as Celeron or Duron needs to be at about twice the CPU speed.
+
+Integrated graphics and low budget cards might not work.
+
+Drivers should be from Nvidia/ATI to ensure proper functionality.
+
+Graphics cards that do not support OpenGL 3.0 will not be able to run the game at all. Laptops that contain integrated graphics cards generally do not support OpenGL 3.0, trough some are able to run the game.
+
+## References
+- ↑ Cenega - News - Polska premiera Amnesia: Mroczny Obłęd w listopadzie. Nadchodzi najstraszniejsza gra roku w polskiej wersji językowej! - last accessed on 2026-11-27
+- ↑ Verified by User:Baronsmoki on 2020-05-05
+- ↑ Verified by User:Vetle on 2016-03-20
+- ↑ How to have better texture rendering in Amnesia - last accessed on May 2023
+- ↑ Anti Aliasing - last accessed on May 2023
+- ↑ Amnesia - the dark decent mods. | Se7enSins Gaming Community
+- ↑ Vertical FOV calculation in source code - last accessed on May 2023
+- ↑ nvidia.com - last accessed on May 2023
+- ↑ Verified by User:Litbeep on 2020-11-3
+
+Email from Peter Wester (engine programmer): "All the gameplay is run at 60 fps. This means physics, puzzles, player movement, mouse/kb/gamepad input and some animations. The only things that can be unlocked are particles, some animations and texture animations. This is the same for all other HPL-based games!"
+- ↑ Amnesia: The Dark Descent High FPS Fix on GitHub - last accessed on 2026-10-10
+- ↑ Amnesia: The Dark Descent High FPS Fix on GitHub - last accessed on 2026-10-15
+
+"This patch has been pretty much entirely been generated using AI"
+- ↑ PC Gaming Surround Sound Round-up - last accessed on May 2023
+- ↑ On surround sound and hardware devices - Frictional Games Forum - last accessed on May 2023
+- ↑ Verified by User:LDK on August 6, 2013
+
+Tested with openal-soft-1.15.1-bin version.
+- ↑ Game has suddenly become incredibly dark. Brightness doesn't work anymore. - Steam Community - last accessed on 2026-09-14
+- ↑ Verified by User:Granny basher on 2026-09-14
+- ↑ Mouse Stuck at Top-Left Screen Corner - last accessed on 2025-08-07
+- ↑ Any alt-tab friendly fixes for this game? :: Amnesia: The Dark Descent General Discussions - last accessed on May 2023
+- ↑ Level Editor - Skyboxes - last accessed on May 2023
+- ↑ Zooming problems with high resolution :: Amnesia: The Dark Descent General Discussions - last accessed on 2025-08-07
+- ↑ No Mac Issues? or No Mac Users? - last accessed on May 2023
+- ↑ Amnesia: The Dark Descent Config · SteamDB - last accessed on May 2023
+- ↑ Amnesia OpenGL version? || Frictional Games Forum - last accessed on 2025-08-07
+- ↑ Verified by User:Averygoodperson on 2022-08-14
+
+Categories:
+- Windows
+- OS X
+- Linux
+- One-time game purchase
+- No microtransactions
+- Singleplayer
+- Real-time
+- First-person
+- Direct control
+- Adventure
+- Survival horror
+- Realistic
+- Europe
+- Games
+- Pages needing cleanup
+- Pages needing references

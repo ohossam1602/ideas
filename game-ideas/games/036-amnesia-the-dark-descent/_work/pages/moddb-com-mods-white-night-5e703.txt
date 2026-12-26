@@ -1,0 +1,290 @@
+ADDRESS: https://www.moddb.com/mods/white-night
+READ ON: 2026-12-25
+
+# White Night mod for Amnesia: The Dark Descent - ModDB
+
+Hello guest register or sign in or with:
+
+# White Night mod for Amnesia: The Dark Descent
+- HOME
+- Today
+- Week
+- Month
+- Year
+
+## White Night
+
+### Amnesia: The Dark Descent mod | Released 2011
+
+What if one day, you wake up as a patient in a hospital, without any memory of yourself?
+What are you going to believe? Or... Who are you going to believe?...
+
+White Night is a total conversion mod for Amnesia: The Dark Descent; and focuses on mostly storytelling.
+
+This is an old-school type thriller. Although it's not mainly a horror game, it'll have its scares; and will offer beautifully designed levels in an old-fashioned asylum with various puzzles to solve. You will discover what happened to David, what he did, and why the mod is called "White Night". But, how are you going to be sure what's been told you, or what you see is the truth?
+
+Are you ready for our session today? Don't worry, I'm here to heal your mind.
+- If you have difficulties installing White Night, check this tutorial.
+- If you got stuck, having difficulties understanding story or first time player, check this.
+
+If you want to follow me and what I'm doing nowadays:
+My Website is Tanshaydar.com
+And here's my twitter
+
+RSS Articles
+
+#### White Night is Now on Steam Workshop
+Nov 12 2023 News 1 comment
+
+Hi all,
+
+I know it feels weird, believe me.
+After 12 years, getting back to White Night, posting an update, and among other things, finding it being still relevant. I also know I should've got back to it and update it for:
+- Isolated Full Conversion, meaning it should've been under one folder
+- Update it to comply with Amnesia: The Dark Descent v1.3 update
+
+Well, before further ado, it is updated and it's available at Steam Workshop.
+
+However, I thought White Night to be a closed chapter for me, until Frictional Games announced Custom Story support for Steam Workshop. This inspired me to get White Night into an isolated full conversion first, and then upload it. However I quickly realized that it was only for "custom stories" and not for total conversions.
+
+Then Luis from Frictional Games e-mailed me about "Total Conversion" support; and thanks to him, I was able to do some updates to White Night and made it comply with the new Steam Workshop Total Conversion Support.
+
+While I was at it, I made the relevant adjustments to make White Night to work with v1.3 update for Amnesia: The Dark Descent, and finally the v1.5 update which brought the total conversion support from Steam Workshop.
+
+So, if you have Amnesia: The Dark Descent on Steam, head over the Steam Workshop page of White Night and give it a try, if you haven't already in these past 12 years.
+
+If you don't want to use Steam, or don't have Amnesia: The Dark Descent on Steam, fret not!
+I've updated the package here.
+
+Download White Night Full Release v1.1.2 - Mod DB
+
+Just download it and open the zip file, then put the White Night folder next to Amnesia.exe and open the White Night.bat file inside the folder.
+
+And oh, I've pushed White Night's latest version to GitHub, too. I don't know if it is any use to any of you at all, but still, it's also there.
+
+I really miss the journey throughout the development of White Night here with you all, and I sincerely thank you for being here with me until the end. I've never experienced such a thing since that time, so when I say thank you, I mean it. Getting back to White Night has been refreshing for me.
+
+I know White Night barely holds up at today's standards and how much the modding and gaming community had progressed, but it has a sentimental value for me and for those who played it at its release.
+
+In the future, I'll get back and address this issue. White Night requires a whole restructuring and a standalone approach to its storytelling and mechanics.
+
+Personally, I'd like to do some shameless self promotion and tell you that if you're interested what I've been doing during these 12 years, or now, please follow me at Twitter, YouTube, or anywhere you can find me; so you can get some updates about my other projects, like my concept of Amnesia: The Dark Descent Remake, which is about to get a whole new update to its visuals and performance improvements, and hopefully second level of the game.
+
+Until next time!
+
+#### White Night is PUBLISHED as a Book and a New Game in Progress
+Aug 28 2014 News 4 comments
+Award winning 'White Night' is now a published book with a better storyline, and a new game 'Paralycid' is on the way with everything better!
+
+#### New Translations, Soundtrack & Future Plans
+Feb 20 2012 News 6 comments
+New translations for White Night is added and soundtrack is released on intense request. Also a few info about my future plans are discussed.
+
+#### White Night is Updated to 1.1
+Dec 19 2011 News 5 comments
+For those who haven't played White Night, or still at the beginning of the game; please use 1.1 version of the game from now on. Also check some other...
+
+#### Nordrassil Radio Interview and First Translation Pack
+Nov 13 2011 News 3 comments
+Yet another note to you. Here comes first translation pack for White Night, and Nordrassil Radio interview is finally up!
+
+#### More articles >>
+
+No articles were found matching the criteria specified. We suggest you try the article list with no filter applied, to browse all available. Join now to share your own content, we welcome creators and consumers alike and look forward to your comments.
+
+RSS Files
+
+#### White Night Full Release v1.1.2
+Nov 12 2023 Full Version 120 comments
+White Night full release v1.1.2 * Fully isolated Total Conversion (IFC) * Works with Amnesia: The Dark Descent v1.5 * Just export White Night folder next...
+
+#### White Night Soundtrack
+Feb 3 2012 Music 7 comments
+White Night Soundtrack. I've prepared this album so that people who are too lazy to search for actual composers will get them once. This album is composed...
+
+#### White Night 1.0
+Oct 18 2011 Full Version 1 comment
+What if one day, you wake up as a patient in a hospital, without any memory of yourself? What are you going to believe? Or... Who are you going to believe?...
+
+#### Flashlight and Batteries as Pickable Items
+Aug 24 2011 Model Pack 38 comments
+Here is the Flashlight and Battery as pickable items. These are the items I use in White Night.
+
+No files were found matching the criteria specified. We suggest you try the file list with no filter applied, to browse all available. Join now to share your own content, we welcome creators and consumers alike and look forward to your comments.
+
+Post comment Comments (0 - 10 of 761)
+
+ParalyzerYT - Sep 29 2024 - 193 comments
+
+Incredible to see one of the best oldest custom stories still getting an article from the creator in 2023. Bless the fact that we are still alive and healthy after all these years.
+
+Reply Good karma Bad karma+1 vote
+
+Quazzar? - Sep 26 2024 - 31 comments
+
+I've been replaying this modification for couple of times, because it's so damn good! And I've decided to make a speedrun for it! Youtube.com
+Love your creation, Tanshaydar! :)
+
+Reply Good karma Bad karma0 votes
+
+TRM_The_Sequel - Jun 30 2023 - 1 comments
+
+For an easier way to install without having to do a ton of work search up Amnesia Modloader either on google or in the searchbar of this site.
+
+Reply Good karma Bad karma+1 vote
+
+Guest - Jun 15 2023 - 794,665 comments
+
+This comment is currently awaiting admin approval, join now to view.
+
+CommanderGuyman - Mar 5 2023 - 10 comments
+
+Man, this mod really needs to be repackaged into a separate folder so that it doesn't force itself inside the main Amnesia folders. That's always a problem with these old total conversions, they don't have the courtesy to stay out of the main game's folders.
+
+Reply Good karma Bad karma+1 vote
+
+Creator
+
+Tanshaydar - Jun 9 2023 - 489 comments
+
+It is now.
+Sorry it took me 12 years to come back.
+
+Reply Good karma+3 votes
+
+CommanderGuyman - Jun 10 2023 - 10 comments
+
+Oh! Damn! That's a pleasant surprise! Thank you for this!
+
+Ignore the guest reply, I forgot to sign in.
+
+Reply Good karma Bad karma+1 vote
+
+hellwalkerr - Jan 11 2023 - 18 comments
+
+Great
+
+Reply Good karma Bad karma+1 vote
+
+Guest - Mar 13 2022 - 794,665 comments
+
+Very old and average mod compared to the newest, as The Four Horsemen and so one.
+
+Reply Good karma Bad karma+2 votes
+
+Braka. - Jun 17 2022 - 24 comments
+
+bad opinion
+
+Reply Good karma Bad karma0 votes
+
+« Previous Next »
+1 2 3 4 5 6 7 8 ... 77
+
+Post a comment
+
+Follow Report Profile
+
+254.2KDownload
+FULLWhite Night Full Release v1.1.2
+238.6K215.62mb
+Explore 3 more addons & downloads or add content.
+
+1.3KFollow
+
+##### Icon
+
+##### Game
+Amnesia: The Dark Descent
+
+##### Creator
+Tanshaydar
+
+##### Contact
+Send Message
+
+##### Homepage
+Tanshaydar.com
+
+##### Release date
+Released 2011
+
+##### Share
+
+RTX Remix
+
+RTX Remix is a modding platform by NVIDIA, which allows modders to create stunning HD remasters of classic games (see all supported), with ray tracing and DLSS.
+
+This mod is NOT using RTX Remix. Learn more about ModDB's collaboration with the Remix community to organize all compatible games, and Amnesia: The Dark Descent's support for RTX. Hide this dialog.
+
+Community Rating
+
+Average
+9
+
+773 votes submitted.
+
+Highest Rated (22 agree) 9/10
+
+Inspired heavily by the shady atmospheres of psychological juggernauts of various pedigree, but perhaps no more so than by Session 9 or Jacob’s Ladder/Silent Hill, is an Amnesia total conversion mod titled White Night of which I had the pleasure of playing for the better part of the last two evenings for a total of about 3.5-4 hours of game play. White Night has a palpable atmosphere that makes you realize fully the depths of the human mind, and of the shadows hanging over us in our subconscious…
+
+Oct 14 2011 by C-zom
+
+Style
+
+##### Genre
+Adventure
+
+##### Theme
+Horror
+
+##### Players
+Single Player
+
+Tags
+
+Embed Buttons
+
+Link to White Night by selecting a button and using the embed code provided more...
+
+Statistics
+
+##### Rank
+5,208 of 69,860
+
+##### Visits
+1,191,144 (106 today)
+
+##### Last Update
+3 years ago
+
+##### Watchers
+1,262 members
+
+##### Addons
+2
+
+##### Files
+2
+
+##### Articles
+29
+
+##### Reviews
+243
+
+You may also like
+
+View All Top Mods
+
+Amnesia: Rain Amnesia: The Dark Descent
+
+The Four Horsemen Amnesia: The Dark Descent
+
+AMNESIA THE DARK DESCENT - OTHER TRANSLATIONS Amnesia: The Dark Descent
+
+The Things in the Night Amnesia: The Dark Descent
+
+Down the rabbit hole REMAKE Amnesia: The Dark Descent
+
+TCMS Season 1 Episode 1: Twin Brothers' Mine Amnesia: The Dark Descent

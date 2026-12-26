@@ -1,0 +1,22 @@
+<<<
+- **What exactly:** it needs three rare colours, two paid clearings and many days.
+===
+- **What exactly:** it needs two rare colours (pink tulip, purple hydrangea), two paid clearings and many days.
+>>>
+<<<
+- **What exactly:** a letter pays about 100 to 400 florins (N19, `051-letter-from-laurie.jpg`)
+===
+- **What exactly:** a letter pays about 100 to 580 florins (N19; `051-letter-from-laurie.jpg`, `100-late-letter-hundred-cuttings.jpg`)
+>>>
+<<<
+**How this was counted.** All 427 negative and 1,348 positive Steam reviews that could be fetched on 2026-12-25 were read; 411 and 1,239 of them hold usable text.
+===
+**How this was counted.** 427 negative and 1,348 positive Steam reviews were fetched on 2026-12-25; all 411 and 1,239 with usable text were read (the rest are one word, a number or a sign).
+>>>
+<<<
+| Neighbours who walk in the garden and the village | P996, P508 |
+| Vegetables and fruit (announced in 2022, never came) | see `00-overview.md` |
+===
+| Neighbours who walk in the village | P996 |
+| Vegetables and fruit (announced in 2022, never came) | P1137 |
+>>>

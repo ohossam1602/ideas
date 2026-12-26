@@ -1,0 +1,18 @@
+ADDRESS: https://store.steampowered.com/api/appdetails?appids=2649080&cc=us&filters=price_overview
+READ ON: 2026-12-25
+
+{
+ "2649080": {
+  "success": true,
+  "data": {
+   "price_overview": {
+    "currency": "USD",
+    "initial": 1199,
+    "final": 599,
+    "discount_percent": 50,
+    "initial_formatted": "$11.99",
+    "final_formatted": "$5.99"
+   }
+  }
+ }
+}

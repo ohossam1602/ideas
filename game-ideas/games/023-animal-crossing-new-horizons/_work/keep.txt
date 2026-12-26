@@ -1,0 +1,97 @@
+c001 | character | player-and-cat-villager-outside-house | A player and a cat villager on the porch of a stone-and-white house with a blue tiled roof, fruit wreath, bench and basketball | Cosy house front: chunky roof tiles, rounded stone base, warm wood porch, props that show who lives there
+c002 | character | hotel-dock-staff-and-guests | The resort hotel on a round dock with turtle staff, a white wolf, a player and a small stall | A whole location as a small diorama; blue, white and red colour code of the hotel
+c003 | art | furniture-design-sheet-desks-lamps | Concept sheets for school desks, lamps, a hamster cage, a duck decoy and a smoker with pink hand notes | How one furniture type gets colour variants and a scale figure next to the object
+c004 | art | crafting-art-nook-and-player | Official art of Tom Nook and a player at a workbench with logs, stones and tools | Soft flocked fur on the tanuki, rounded tools and materials, big simple shapes
+c005 | light | night-fireworks-with-vending-machine | Night scene with fireworks, players on a bench, cotton candy and a lit vending machine by a bridge | Night is deep blue with warm lamps and glowing props; faces stay readable
+c006 | place | japanese-veranda-room | A player resting in a Japanese-style room with paper screens, stone lantern, fan and porcelain basin | How a themed room is composed: a few large pieces, wall of light, empty floor
+c007 | light | fireworks-plaza-resident-services | Fireworks above the Resident Services clock building with villagers on the plaza | Sky effects behind a flat backdrop building; festive palette against navy night
+c008 | place | kitchen-interior-two-players | Two players smiling in a kitchen with a low table of sweets, a fridge with stickers and a lucky cat | Warm indoor lighting, patterned wall and rug, props at several heights
+c009 | play | plaza-night-villagers-with-popsicle | A player eating a popsicle on a bench with villagers, flower bushes and fireworks behind | Villagers with distinct silhouettes on one plaza; big red flowers as foreground frame
+c010 | light | pier-deck-watching-fireworks | Players seen from behind on a wooden deck with benches and tables, watching fireworks over the sea | Back views still read clearly; large dark sky keeps the bursts strong
+c011 | art | key-art-island-camp | Official key art: a bright island camp with river, tents, airport, many villagers and the logo | Overall palette of the game: saturated greens and blues, cream sand, red and yellow tents
+c013 | art | key-art-happy-home-paradise | Key art of the Happy Home Paradise expansion: a cut-away house full of villagers and beach islets | Cut-away house drawing shows interiors and exterior in one image
+c014 | art | airport-seaplane-and-players | Dodo Airlines seaplane, pilot bird and two players on a wooden pier | Rounded vehicle design and bright blue livery
+c016 | interface | dialogue-bubble-bell-goal | A gyroid in a hard hat saying a donation goal of 228,000 Bells was reached; Bell counter top right | Speech bubble style, coloured keyword, money counter as a rounded tag
+c017 | play | villagers-gather-on-bridge | Villagers and players standing on a wooden bridge and lawn beside a house | Scale of characters against houses and river cliffs; flat triangular pattern on grass
+c018 | place | house-garden-fence-pear-tree | A player in front of a half-timbered house with green roof, fence, flamingo, flowers and a pear tree | Garden built from small grid objects; phone button icon top left
+c019 | place | house-front-on-brick-path | A player with a mask and cap in front of a stone house with purple roof on a brick path | Path textures and three house styles side by side
+c020 | start | first-tent-on-beach | A player before a yellow tent on the beach, with the mini map in the lower right corner | The starting home; water foam bands, map icon design
+c021 | play | cooking-with-dishes-on-table | A player cooking by a brick oven, with soup, sandwich, cake and drink on a table | Food models are big, glossy and readable
+c022 | play | vegetable-plots-farming | Two players in a farm of fenced plots with tomatoes, carrots, wheat and pumpkins | Crop growth stages and tidy grid layout
+c023 | play | cherry-blossom-diy-picnic | A player with a flower crown under pink cherry trees with a workbench, campfire and tulips | Spring season look: petals, pink canopies, scattered props
+c024 | play | pole-vaulting-over-river | A player using a long pole to jump a river between grassy banks | Traversal tool animation and river edge shapes
+c025 | play | digging-up-a-gyroid | A player holds up a small gyroid with a shovel, speech bubble underneath | Discovery pose: item held to camera, bubble at bottom
+c026 | place | roost-cafe-with-brewster | A player drinking at a wooden cafe counter served by the pigeon Brewster | Low warm light, dark wood, green fish-scale wall tiles
+c027 | interface | hotel-submit-menu | A menu on the hotel dock asking what to submit, with cards, ticket values and button prompts | Card-style choice menu with pointing hand cursor
+c028 | interface | seaside-room-title-card | A title card reading Seaside Room over an empty blue room with two characters | Room-name card with wave underline
+c029 | place | hotel-room-rattan-furniture | A decorated blue and yellow room with rattan chairs, bed, surfboard and coconut drink | Matching furniture set in one material; wall items at different heights
+c030 | interface | design-mode-guides | Room design mode with silhouettes of furniture, wall items selected and button prompts | Ghost view of furniture to edit walls; icon prompts at the screen edge
+c031 | interface | furniture-catalogue-picker | A room in isometric view with a catalogue grid of furniture and category tabs | Catalogue icons, category tabs on L and R, sort and variation buttons
+c032 | interface | choose-island-size-slumber | A screen asking to choose your island with four maps and the size set to Large (Switch and Switch 2 logos) | Big simple map choice cards; one confirm button
+c033 | interface | item-picker-miscellaneous | A player outdoors with a category bar and an item grid showing a veggie basket label | Item grid over the live world, label pill and pointer hand
+c034 | play | digging-beside-waterfall | A player with a shovel digging on a cliff edge beside a waterfall and orange trees | Cliff layers, water colour, dirt puff
+c035 | interface | time-and-weather-slider-sunset | A panel with a time of day slider and weather checkboxes over an orange sunset scene | Sunset light colours; time control with sun and moon icons
+c037 | play | group-digging-terraform | Several players in helmets digging rivers inside a roped lawn | Terrain editing: square ponds with rounded lips, rope fences
+c039 | interface | hotel-ticket-shop-list | A shop list of hotel items with ticket prices and a preview of a towel rack | List menu with icon, name, price and preview on the left
+c041 | play | hotel-lobby-group | Many players in white outfits dancing in the hotel lobby with a counter and rug | Warm interior with many small characters; effects stars and confetti
+c042 | place | resort-hotel-exterior | The white wooden hotel with blue awnings on a dock over the sea | Clean facade, sign lettering, strong symmetry
+c047 | interface | hotel-counter-amiibo-question | A dialogue at the hotel counter asking whether to invite a character with amiibo | Counter interior and short question bubble
+c048 | character | mabel-able-sisters-counter | Mabel the hedgehog greets a player in the Able Sisters tailor shop, Bell counter top right | Shop interior layout, mannequins, speaker name tag on the bubble
+c049 | character | blathers-surprised-museum | Blathers the owl startled with a yellow burst, staircase behind | Surprise effect and big letters in the bubble
+c050 | character | celeste-night-meeting | Celeste the owl greets a player at night beside the notice board | Night colour of skin and feathers; flower emotes
+c051 | character | cj-fishing-tourney-stall | C.J. the beaver with sunglasses and a tackle cooler at the plaza | Event stall with flags; character in vest and cap
+c052 | character | daisy-mae-turnip-seller | Daisy Mae the boar with a turnip basket on her head by a fountain | Small character with a large prop that states her job
+c053 | character | flick-bug-collector | Flick the red chameleon with a net, talking to a player | Edgy character with dark clothes against green lawn
+c054 | character | isabelle-help-desk | Isabelle at the Resident Services desk with a question icon | Question mark emote, office clutter, warm light
+c055 | character | kicks-shoe-stall | Kicks the skunk under a blue parasol with a shoe stand | Portable stall design; calm character
+c056 | character | orville-airport-counter | Orville the dodo behind the airport counter with Dodo Airlines sign | Airport counter, signs, star emote
+c057 | character | tom-nook-consultation-counter | Tom Nook at the construction counter with a question mark over the desk | Office desk and shelves; coloured keyword in the bubble
+c058 | effect | dream-clouds-and-sleeper | A figure asleep on a bed floating on purple clouds with a sheep-like character nearby | Dream mood from soft purple clouds, glow and stars
+c059 | place | garden-terrace-cherry-blossoms | A mint house on a raised terrace with cherry trees, brick steps and fences | Layered garden on cliffs, pastel palette
+c060 | play | beach-party-multiplayer | Many players at a beach with umbrella, campfire and a stone bridge (Switch 2 page) | Crowd scene readability; each player has a different silhouette
+c062 | effect | rain-on-lawn | A pine tree, bushes and lawn in steady rain under a pale sky | Rain streaks, wet grey-blue light
+c063 | effect | heavy-rain-dusk | The same view in heavy rain with a dark violet sky | Denser streaks and darker palette
+c064 | effect | thunderstorm-light | The same view under a brown-grey storm sky | Storm colour shift
+c065 | effect | snow-on-lawn | The same view in winter with snow caps on pine, bushes and posts | Snow as rounded white caps on every top surface
+c066 | effect | heavy-snowfall | The same snow view with flakes falling and a blue-grey sky | Flake density and soft depth
+c067 | effect | heavy-fog-bridge | A wooden bridge in thick cream fog with trees fading away | Fog used as a strong depth cue
+c068 | effect | rainbow-over-bay | A rainbow over the sea and a bushy lawn with a distant tower | Clear blue sky with flat clouds and a thin arc
+c069 | light | meteor-shower-night | Two shooting stars and a crescent moon over the night lawn | Night sky gradient, star sparkle
+c070 | light | aurora-over-snow | A green aurora and full moon above a snowy lawn and decorated pine | Moon glow and cool snow colours
+c071 | light | sunny-day-clouds | The same view under a bright blue sky with white clouds | Reference daylight palette
+c072 | effect | catching-a-snowflake | A player with a net holds a snowflake while a wolf villager sits on a stump in falling snow | Winter clothes, snow ground texture, catch pose
+c073 | play | coelacanth-catch-pose | A player holds a huge coelacanth over the head with the caption Blast from the past | Catch celebration with close camera and caption
+c074 | place | museum-entrance-hall | The museum lobby with twin staircases, Blathers and golden fish, shell and butterfly plaques | Grand hall: symmetry, warm wall lamps, dark vignette
+c075 | place | museum-exterior | The museum facade with columns, red banners and an owl medallion | Classical building shrunk and rounded to game proportions
+c076 | place | museum-aquarium-stairs | A player on a walkway inside a large blue fish tank with stairs and rocks | Glass, water light and fish at several depths
+c077 | place | museum-fossil-hall | A dim hall full of dinosaur skeletons on plinths, player in the middle | Exhibit lighting on dark teal background
+c078 | place | museum-fossil-domes | A player on a walkway among shells and fossils under glass domes | Display cases and floor line art in a dim room
+c079 | place | museum-art-gallery | Paintings, a statue head and scrolls behind glass with a player | Rich gallery: gold frames, deep red walls
+c080 | place | museum-insect-greenhouse | A glass greenhouse next to stone paths and leafy trees inside the museum | Indoor garden composition
+c081 | place | museum-insect-terrariums | Three lit terrarium windows in a brown wood hall with stairs | Exhibit windows with plants and sand, warm spotlights
+c082 | place | nooks-cranny-upgraded-interior | Timmy and Tommy in the bigger shop with display shelves, a treadmill-like bench and a checker floor | Shop layout with raised platforms and items on display
+c083 | place | nooks-cranny-exterior | The upgraded shop with blue roof, striped awnings, sign and drop box | Storefront with clear signage and bunting
+c084 | start | nooks-cranny-first-interior | The first small shop with Timmy and Tommy, shelves and typewriter; 4,220 Bells counter | Humble first shop: fewer items, single warm light
+c085 | interface | nookphone-app-grid | The NookPhone menu with nine app icons over the Resident Services counter | Rounded phone with icon grid and clock
+c086 | interface | critterpedia-fish-grid | A paper-coloured grid of fish icons with L and R tabs | Icon style: thick outline, flat colour
+c087 | interface | critterpedia-insect-grid | The insect page grid | Each species readable at icon size
+c088 | interface | critterpedia-butterfly-detail | Detail page for an emperor butterfly with month table and active hours bar | Calendar highlighting and time bar on paper
+c089 | character | crocodile-villager-home | A crocodile villager in a dim room with a well mural and straw bale, talking to a player | Villager home with a custom theme
+c090 | character | halloween-jack-speech | Jack the pumpkin head shouting a Halloween greeting | Special event character and jagged shout bubble
+c091 | play | halloween-plaza-costumes | Villagers in costumes on the plaza with stacked jack-o-lanterns | Event dressing of the same plaza
+c093 | place | toy-day-plaza | A reindeer in a red suit beside a lit tree and striped columns in snow | Winter holiday decoration on Resident Services
+c094 | light | winter-night-lit-path | A snowy evening path with lamps, coloured tree lights and a player in a red costume | Blue ambient light with warm pools and snowflake particles
+c095 | place | able-sisters-interior | The tailor shop with sewing table, display shelves, fitting curtain and Mabel | Clothes shop layout and price counter
+c096 | interface | clothes-fitting-menu | A grid of outfits with prices around the player model and a cart total | Dress-up screen: preview in the middle, categories on top
+c097 | place | able-sisters-exterior | The red tailor shop with sign, window display and an apple tree under an Additional Facilities Planned banner | Small shop facade and planning-phase banner
+c098 | play | festivale-plaza-dance | Pavé the peacock and villagers dancing on a snowy plaza with confetti | Festival costume colours on a winter set
+c099 | art | fan-design-sheet | Turnaround of an electric fan with labelled parts and a character for scale | How one object is drawn for modelling, with dimensions
+c100 | art | fan-photo-versus-game | A real fan photo next to the game model and the grill drawing | Simplify real grill lines to fewer, thicker spokes
+c102 | art | bamboo-cutter-design-animation | Design sheet for a bamboo object with a baby inside and animation frames | Planning of a small interaction animation
+c103 | art | lighthouse-design-sheet | Sketches of a lighthouse with lamp room, rail and windows labelled | Structure study for a building
+c104 | art | villager-concept-poses | Five villager drawings with different expressions | Expression and pose range for villagers
+c105 | art | character-sketches | Early sketches of villagers, Isabelle, Tom Nook and players with line studies | Head-to-body proportions and construction lines
+c106 | art | doll-concept-and-model | A doll figure with hood and dress beside notes and drawings | Small decor object with layered fabric notes
+c107 | character | special-characters-line-up | Blathers, K.K. Slider, Tom Nook, the twins, Isabelle and Mabel in a flower field | Character size chart and colour identities
+c108 | art | winter-season-art | Night snow scene with players, snowballs and a lit village | Winter palette: deep blue, white and warm lights
+c109 | art | summer-season-art | Summer beach village with a player in sunglasses and a bird villager with a smoothie | Summer palette: bright blue and green

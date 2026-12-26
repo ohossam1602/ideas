@@ -1,0 +1,65 @@
+N1:power|call|phone
+N37:power|call|phone
+N118:power|call|phone
+N952:achiev|достиж|başar
+N959:achiev|достиж|başar
+N985:achiev|достиж|başar
+P114:\+|skip|C.*D
+P471:\+|skip|C.*D
+N970:\+|skip|C.*D
+N514:foxy|fox|фокс
+N809:foxy|fox|фокс
+N912:freddy|фредди
+N979:freddy|фредди
+P495:explain|how|поня|объясн
+P721:explain|how|поня|объясн|tutorial
+P748:entien|explic|sonido
+N949:Freddy
+P985:power|door|fan
+N467:power|door
+N943:fan|вент
+N804:star
+N430:bundle
+N994:patch|mod
+P869:chica|чика
+N928:chica|чика
+N929:chica|чика
+N602:video|youtube
+P390:epilep|эпил
+P481:epilep|эпил
+P186:français|dub|vf|doubl
+P416:80|night 4
+P135:4/20|8 h|eight|hours
+P464:sleep|laptop|suspend
+P476:6am|6 am
+P143:nose|stress
+P469:two|same room|mute
+N29:light|wallpaper
+N103:ten seconds|anoying|annoying
+P444:esc
+P889:awkward|50|minutes
+P425:89|minutes
+N7:9 hours|nights 4
+P447:16
+N16:sudden
+N458:screen|monitor|mouse
+P763:screen|monitor|mouse
+N916:screen|resolution|720|full
+P221:screen|monitor|resolution|big
+P243:screen|monitor|resolution|big
+N136:mac
+N198:mac
+N662:mac
+N899:crash
+N945:crash|black
+N955:crash|black
+N981:crash|black
+N991:crash|вылет|night
+N923:flicker|flash
+N866:maintain
+P847:4%|volume
+P581:truly|blissful|reflex
+N440:pray|祈|기도
+N941:abart|ever
+N976:声|吓|大
+N516:보

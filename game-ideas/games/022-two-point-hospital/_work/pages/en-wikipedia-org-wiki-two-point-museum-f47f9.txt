@@ -1,0 +1,159 @@
+ADDRESS: https://en.wikipedia.org/wiki/Two_Point_Museum
+READ ON: 2026-12-25
+
+# Two Point Museum - Wikipedia
+
+From Wikipedia, the free encyclopedia
+
+2025 video game
+| Two Point Museum
+
+| Developer | Two Point Studios
+| Publisher | Sega
+| Director | Ben Huskins
+| Producer | Jo Koehler
+| Designer | Luke Finlay-Maxwell
+| Programmers | Ben Hymers, Ben Perry
+| Engine | Unity
+| Platforms | Microsoft Windows; macOS; Linux; PlayStation 5; Xbox Series X/S; Nintendo Switch 2
+| Release | 4 March 2025 Switch 2 October 28, 2025
+| Genre | Business simulation
+| Mode | Single-player
+
+Two Point Museum is a business simulation video game developed by Two Point Studios and published by Sega. It is the sequel to Two Point Hospital (2018) and Two Point Campus (2022). The game was released for Windows PC, PlayStation 5, and Xbox Series X and Series S on 4 March 2025. A Nintendo Switch 2 version was released on 28 October 2025.
+
+## Gameplay
+
+Unlike previous games in the series, players can use partition wall to separate exhibit halls.
+
+Similar to its predecessors, Two Point Museum is a business simulation game. In the game, the player assumes the role of a museum manager who must design a museum, build up its collection of exhibits, and ensure its smooth operations. Unlike previous games in the series requiring players to build specific rooms, Two Point Museum allows players to build partition walls, providing them with more flexibility. The player's goals are to generate cash and educate guests. A well-decorated and well-explained exhibit will generate Buzz, thus encouraging guests to donate to the museum. Players also need to build amenities such as gift shops, restrooms, cafeterias and staff rooms to keep both staff members and guests content. Players can also build workshops for displaying interactive exhibits. There are various types of visitors, each of whom has their own preferences for exhibits. Exhibits can be analyzed to unlock more knowledge, allowing information stands to educate visitors more effectively. Guided tours can be organized to ensure the demands of visitors are met. By catering to the needs of all visitors, the museum will receive more donations and receive strong reviews.
+
+Players need to recruit assistants for running the ticketing office and shops, security guards for maintaining order in the museum, deterring thieves and mischievous children from vandalizing the exhibits, and emptying the donation boxes, and custodians for keeping the museum clean. Experts are also needed for maintaining the quality of each exhibits. They can also be dispatched to locations around the world to collect valuable artifacts. Each expedition unlocks a new artifact, which is revealed to the player when they are brought to the museum. Some exhibits, such as dinosaur fossils, may require players to complete multiple expeditions before they are fully completed. However, some expeditions are dangerous to experts. They may be injured, or may disappear permanently. There are multiple museum themes, each with subcategories of exhibits. For instance, the prehistoric theme's frozen exhibits must be kept refrigerated.
+
+As players progress in the game, their museum's ratings will improve. Unlike Hospital and Campus, which utilizes a three-star reward system, Museum utilizes an endless star scoring system encouraging players to expand their museums with new exhibits and themes. An artifact, once discovered, can be used in multiple museums. Locations are gradually unlocked as players complete various gameplay objectives, some of which are shared across museums.
+
+## Development
+
+Two Point Museum is the third game to be developed by British developer Two Point Studios. The idea for building a museum simulation game stemmed from Two Point's cofounder and technical director Ben Hymers. Museum was chosen as the game's main setting because the team was "immediately drawn to" the idea of collecting and curating artifacts, and enables players to have the creative freedom to build spaces that can inspire awe for visitors. As a result, the game also features significantly expanded building and customization tools. As with previous games in the series, Two Point Museum has a wacky tone, and Two Point included both exhibits that are grounded in reality, and those that are more outlandish, such as a frozen caveman who will come alive if the ice melts. Design director Ben Huskin added that the team ensured that none of the artefacts in the game had relations to real civilizations around the world, though they may reference real-world history in a "tongue-in-cheek" way.
+
+The team also significantly changed the progression system. As players had to excavate individual artifacts for their museums instead of purchasing them from the market, the team wanted players to spend a longer time creating each museum, encouraging them to change and modify their layout and slowly expanding it. Mission objectives were also redesigned with the endless star scoring system, and progression is often shared across museum in an effort to keep players engaged with each museum they have built. According to lead designer Luke Finlay-Maxwell, each exhibit subcategory also has their own unique gameplay mechanics so that players are persistently faced with "new and interesting' challenges as they progress. Expeditions are introduced to add a new layer of strategy, as players have to manage manpower for each expedition, ensure their success, and resolve the negative consequences associated with each expedition.
+
+## Release
+
+Two Point Museum was announced in August 2024. The game was released for Windows PC, PlayStation 5, and Xbox Series X and Series S on 4 March 2025. It was released for the Nintendo Switch 2 on 28 October 2025.
+
+### Downloadable content
+
+The game has received several free and paid content expansions. The first paid downloadable content pack titled Fantasy Finds was released in July 2025, adding a new location to explore with fantasy and medieval-themed artifacts to uncover. A second paid downloadable content pack titled Zooseum, which adds zoological exhibits along with a new museum site and explorable location, was released in December 2025. A third paid downloadable content pack titled Arty-Facts, which adds fine art exhibits and performing arts installations to the game was released in May 2026. A fourth paid downloadable content pack, Rides & Relics, which adds amusement park rides and rollercoasters, was released in October 2026.
+
+The 5.0 update to the game released in August 2025, along with adding a new video game-themed location called the Digiverse Rift, also introduced collaborations with other video game series beginning with the game Dredge, adding items and exhibits from the horror fishing game that players can collect. Other collaborations have followed, including Vampire Survivors, Revenge of the Savage Planet, Angry Birds, Dave the Diver, Cult of the Lamb, Little Kitty, Big City, Strange Horticulture, Tavern Keeper, and Strange Antiquities, each adding new items, exhibits and gameplay elements.
+
+## Reception
+
+Reception
+
+Aggregate scores
+| Aggregator | Score
+| Metacritic | PS5: 83/100 Win: 84/100
+| OpenCritic | 91% recommend
+
+Review scores
+| Publication | Score
+| Eurogamer | 4/5
+| Famitsu | 33/40
+| GamesRadar+ | 4.5/5
+| Hardcore Gamer | 3/5
+| IGN | 9/10
+| PC Gamer (US) | 85/100
+| PCGamesN | 8/10
+| Push Square | 7/10
+| Shacknews | 9/10
+| TechRadar | 4/5
+| Video Games Chronicle | 4/5
+
+Two Point Museum received "generally favorable" reviews from critics, according to review aggregator Metacritic. OpenCritic determined that 91% of critics recommended the game.
+
+In Japan, four critics from Famitsu gave the game a total score of 33 out of 40.
+
+### Awards
+| Year | Award | Category | Result | Ref.
+| 2025 | Golden Joystick Awards | Best Audio Design | Nominated |
+| The Game Awards 2025 | Best Sim/Strategy Game | Nominated |
+| 2026 | 22nd British Academy Games Awards | British Game | Nominated |
+| Family | Nominated
+
+## References
+- ↑ Saver, Michael (1 April 2025). "Games made with Unity: March 2025 in review". Unity Technologies. Archived from the original on 27 May 2025. Retrieved 26 May 2025.
+- 1 2 3 Nightingale, Ed (14 August 2024). "Two Point Museum turns a fresh slice of mundane life into a wacky British adventure". Eurogamer. Archived from the original on 14 August 2024. Retrieved 14 August 2024.
+- 1 2 3 Denzer, TJ (14 August 2024). "Two Point Museum devs on the setting, lessons from Campus & post-launch plans". Shacknews. Archived from the original on 14 August 2024. Retrieved 14 August 2024.
+- ↑ Romano, Sal (14 August 2024). "Two Point Museum announced for PS5, Xbox Series, and PC". Gematsu. Archived from the original on 14 August 2024. Retrieved 14 August 2024.
+- ↑ Denzer, TJ (14 August 2024). "Two Point Museum is bringing the studio's silliness to the business of history & wonders". Shacknews. Archived from the original on 14 August 2024. Retrieved 14 August 2024.
+- 1 2 3 4 5 Wald, Heather (14 August 2024). "Two Point Museum is packed with customization, discovery, and playful charm: "we want these museums to have a lot more depth to them"". GamesRadar. Archived from the original on 14 August 2024. Retrieved 14 August 2024.
+- ↑ Handley, Zoey (14 August 2024). "Hands-on Preview: Two Point Museum". Destructoid. Archived from the original on 14 August 2024. Retrieved 14 August 2024.
+- ↑ Chalk, Andy (14 August 2024). "Pray the kids don't kick over your priceless T-Rex exhibit in Two Point Museum, an upcoming new addition to the Two Point universe". PC Gamer. Archived from the original on 15 August 2024. Retrieved 14 August 2024.
+- ↑ Joshua Gutierrez, Luis (14 August 2024). "Two Point Museum Will Let You Make Indiana Jones Proud". GameSpot. Archived from the original on 14 August 2024. Retrieved 14 August 2024.
+- ↑ Nightingale, Ed (19 September 2024). "Two Point Museum opens for visitors next March". Eurogamer. Archived from the original on 19 September 2024. Retrieved 19 September 2024.
+- ↑ Romano, Sal (12 September 2025). "Two Point Museum for Switch 2 launches October 28". Gematsu. Archived from the original on 12 September 2025. Retrieved 15 September 2025.
+- ↑ Lane, Rick (28 June 2025). "Two Point Museum's first DLC adds a fantasy flourish to your exhibitions, letting you display mimic chests, a giant d20, and a chicken statue that turns people into poultry". PC Gamer. Archived from the original on 4 August 2025. Retrieved 5 August 2025.
+- ↑ Reynolds, Ollie (28 October 2025). "Two Point Museum Goes Wild With The 'Zooseum' DLC Expansion This Winter". NintendoLife. Archived from the original on 27 October 2025. Retrieved 28 October 2025.
+- ↑ Berthelson, Brandy (24 April 2026). "Two Point Museum Adds Art Galleries With Arty-Facts DLC". Restart.Run. Archived from the original on 23 April 2026. Retrieved 24 April 2026.
+- ↑ Wales, Matt (16 September 2026). "After riffing on Theme Hospital, Two Point Museum studio is tipping a hat to Bullfrog's classic Theme Park in its next DLC". Eurogamer. Archived from the original on 16 September 2026. Retrieved 16 September 2026.
+- ↑ Lada, Jenni (29 August 2025). "Two Point Museum Gets Dredge Crossover Expeditions and Exhibits". Silliconera. Archived from the original on 28 August 2025. Retrieved 29 August 2025.
+- ↑ Campbell, Evan (16 October 2025). "Vampire Survivors Crosses Over With A Very Unexpected Game". GameSpot. Archived from the original on 16 October 2025. Retrieved 17 October 2025.
+- ↑ "Two Point Museum gains Revenge of the Savage Planet collaboration update". Nintendo Everything. 18 December 2025. Archived from the original on 18 December 2025. Retrieved 19 December 2025.
+- ↑ "Two Point Museum reveals update with Angry Birds and more". Nintendo Everything. 19 March 2026. Archived from the original on 19 March 2026. Retrieved 20 March 2026.
+- ↑ "Two Point Museum x DAVE THE DIVER collaboration update now available". Gematsu. 19 June 2026. Archived from the original on 20 June 2026. Retrieved 20 June 2026.
+- ↑ "Two Point Museum announces Cult of the Lamb collaboration, out now". Nintendo Everything. 20 August 2026. Archived from the original on 21 August 2026. Retrieved 21 August 2026.
+- ↑ "Two Point Museum's Cutest Collaboration Is Now Available, And It's Free". NintendoLife. 9 October 2026. Archived from the original on 10 October 2026. Retrieved 10 October 2026.
+- ↑ "Two Point Museum x Strange Horticulture collab announced". Go Nintendo. 9 December 2026. Retrieved 9 December 2026.
+- ↑ "Two Point Museum x Tavern Keeper collab announced". Go Nintendo. 12 December 2026. Retrieved 12 December 2026.
+- ↑ "Two Point Museum x Strange Antiquities - Official Trailer". IGN. 15 December 2026. Retrieved 16 December 2026.
+- 1 2 "Two Point Museum (PlayStation 5 Critic Reviews)". Metacritic. Archived from the original on 21 March 2025. Retrieved 1 April 2025.
+- 1 2 "Two Point Museum (PC Critic Reviews)". Metacritic. Archived from the original on 13 March 2025. Retrieved 1 April 2025.
+- 1 2 "Two Point Museum Reviews". OpenCritic. Archived from the original on 28 January 2026. Retrieved 15 February 2026.
+- ↑ Donlan, Christian (25 February 2025). "Two Point Museum review". Eurogamer. Archived from the original on 26 February 2025. Retrieved 26 February 2025.
+- 1 2 Romano, Sal (7 May 2025). "Famitsu Review Scores: Issue 1897". Gematsu. Archived from the original on 19 May 2025. Retrieved 18 May 2025.
+- ↑ Wald, Heather (25 February 2025). "Two Point Museum review: "The best management sim from Two Point Studios to date"". GamesRadar+. Archived from the original on 26 February 2025. Retrieved 26 February 2025.
+- ↑ Penwell, Chris (25 February 2025). "Review: Two Point Museum". Hardcore Gamer. Archived from the original on 25 February 2025. Retrieved 26 February 2025.
+- ↑ Hafer, Leana (25 February 2025). "Two Point Museum Review". IGN. Archived from the original on 25 February 2025. Retrieved 26 February 2025.
+- ↑ Taylor, Mollie (25 February 2025). "Two Point Museum review". PC Gamer. Archived from the original on 26 February 2025. Retrieved 26 February 2025.
+- ↑ Down, Aaron (25 February 2025). "This mighty, moreish museum management game let me relive my heritage heyday". PCGamesN. Archived from the original on 26 February 2025. Retrieved 26 February 2025.
+- ↑ Barker, Sammy (25 February 2025). "Review: Two Point Museum (PS5) — Laugh Out Loud Tycoon Title Is Well Worth the Entry Fee". Push Square. Archived from the original on 26 February 2025. Retrieved 26 February 2025.
+- ↑ Denzer, TJ (25 February 2025). "Two Point Museum review: The silly side of archaeological administration". Shacknews. Archived from the original on 26 February 2025. Retrieved 26 February 2025.
+- ↑ Thwaites, Sarah (25 February 2025). "I became businessperson of the year in cutesy management sim Two Point Museum and delighted in its distinctly British humour". TechRadar. Archived from the original on 26 February 2025. Retrieved 26 February 2025.
+- ↑ Scullion, Chris (25 February 2025). "Two Point Museum review". Video Games Chronicle. Archived from the original on 26 February 2025. Retrieved 26 February 2025.
+- ↑ Harris, Iain (3 October 2025). "Clair Obscur: Expedition 33 leads the Golden Joystick Award 2025 charge for most nominations, nudging out Death Stranding 2, Ghost of Yotei, and Kingdom Come: Deliverance 2". GamesRadar+. Archived from the original on 3 October 2025. Retrieved 3 October 2025.
+- ↑ Bevan, Rhiannon (20 November 2025). "All Of The Winners At The Golden Joystick Awards 2025". TheGamer. Archived from the original on 23 November 2025. Retrieved 21 November 2025.
+- ↑ Maas, Jennifer (11 December 2025). "The Game Awards 2025 Winners List". Variety. ISSN 0042-2738. Archived from the original on 4 February 2026. Retrieved 4 February 2026.
+- ↑ Scullion, Chris (12 March 2026). "BAFTA Games Awards 2026 nominations: Clair Obscur leads with 12, Death Stranding 2 misses out on Best Game nom". Video Games Chronicle. Archived from the original on 24 July 2026. Retrieved 24 July 2026.
+- ↑ Lewis, Claire; Makuch, Eddie; Ramée, Jordan (17 April 2026). "BAFTA Games Award Winners Revealed For 2026, Clair Obscur: Expedition 33 Wins Best Game". GameSpot. Archived from the original on 26 September 2026. Retrieved 24 July 2026.
+
+## External links
+- Official website
+| v; t; e Two Point Studios
+| Two Point Hospital; Two Point Campus; Two Point Museum
+
+Retrieved from "https://en.wikipedia.org/w/index.php?title=Two_Point_Museum&oldid=1391829514"
+
+Categories:
+- 2025 video games
+- Sega video games
+- Business simulation games
+- Windows games
+- Nintendo Switch 2 games
+- Two Point Studios games
+- PlayStation 5 games
+- Xbox Series X and Series S games
+- Video games developed in the United Kingdom
+- Video games set in museums
+- Single-player video games
+- Unity (game engine) games
+
+Hidden categories:
+- Use dmy dates from August 2025
+- Articles with short description
+- Short description matches Wikidata
+- Articles using Infobox video game using locally defined parameters
+- Articles using Wikidata infoboxes with locally defined images
+- Articles using Video game reviews template in single platform mode
+- Official website different in Wikidata and Wikipedia

@@ -1,0 +1,18 @@
+ADDRESS: https://store.steampowered.com/api/appdetails?appids=1649080&cc=us&l=english&filters=price_overview
+READ ON: 2026-12-25
+
+{
+ "1649080": {
+  "success": true,
+  "data": {
+   "price_overview": {
+    "currency": "USD",
+    "initial": 2999,
+    "final": 449,
+    "discount_percent": 85,
+    "initial_formatted": "$29.99",
+    "final_formatted": "$4.49"
+   }
+  }
+ }
+}

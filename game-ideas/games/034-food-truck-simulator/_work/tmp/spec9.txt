@@ -1,0 +1,12 @@
+@@@FILE 01-gameplay.md
+@@@OLD
+Pictures of the running game fit this: two count down to closing (the labels TIME TO CLOSE in `045-grill-with-wrong-meat-texture.jpg` and German ZEIT ZUM SCHLUSS in `063-order-summary-card.jpg`), three count down a rush hour (RUSH HOURS in `040-order-board-recipe-board-and-grill.jpg`, `050-painting-pizza-sauce.jpg`, `066-switch-kitchen-and-orders.jpg`).
+@@@NEW
+Pictures of the running game show both kinds of countdown: two to closing (the labels TIME TO CLOSE in `045-grill-with-wrong-meat-texture.jpg` and German ZEIT ZUM SCHLUSS in `063-order-summary-card.jpg`), three to the end of a rush hour (RUSH HOURS in `040-order-board-recipe-board-and-grill.jpg`, `050-painting-pizza-sauce.jpg`, `066-switch-kitchen-and-orders.jpg`). The pictures don't say which mode was played.
+@@@END
+@@@FILE 02-content.md
+@@@OLD
+Closing time or rush hour, with mode | Look | Pictures |
+@@@NEW
+Closing time or rush hour, with mode (inferred, see below) | Look | Pictures |
+@@@END

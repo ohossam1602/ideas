@@ -1,0 +1,101 @@
+     ?  og:image  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share-fb.jpg
+     ?  Animal Crossing™: New Horizons home page  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/global/logos/logo-acnh-en.png
+     2  Animal Crossing™: New Horizons home page  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/global/logos/logo-acnh-en-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/explore/thumbnail-acnh-explore-island.jpg
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/explore/header-greenery-1.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/explore/header-greenery-1-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/explore/header-char-1.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/explore/header-char-1-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/global/logos/logo-acnh-sub-medium-en.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/global/logos/logo-acnh-sub-medium-en-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/global/logos/logo-acnh-sub-small-en.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/global/logos/logo-acnh-sub-small-en-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/explore/header-greenery-2.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/explore/header-greenery-2-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/explore/header-char-2.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/explore/header-char-2-2x.png
+     ?  The player shows off a sea star caught while diving in the ocean. Click to open video showing game play in a pop-up wind  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/explore/thumbnail-acnh-explore-bugcatching.jpg
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/explore/catch-greenery-1.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/explore/catch-greenery-1-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/explore/catch-char-1.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/explore/catch-char-1-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/explore/catch-char-2.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/explore/catch-char-2-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/explore/catch-greenery-2.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/explore/catch-greenery-2-2x.png
+     ?  Player digs up a fossil on the beach. Click to open video showing game play in a pop-up window.  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/explore/en/thumbnail-acnh-explore-museum.jpg
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/explore/blathers-greenery.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/explore/blathers-greenery-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/explore/blathers-char.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/explore/blathers-char-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/explore/thumbnail-the-roost.jpg
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/explore/thumbnail-the-roost-2x.jpg
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/explore/brewster.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/explore/brewster-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/global/tree-2b.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/global/tree-2b-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/global/orange.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/global/orange-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/explore/char-misc-1.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/explore/char-misc-1-2x.png
+     ?  Player stands in her fenced-in front yard, decorated with a wooden table and chairs, a sandbox, a birdbath, and a bonfir  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/explore/thumbnail-acnh-explore-decorating-1.jpg
+     2  Player stands in her fenced-in front yard, decorated with a wooden table and chairs, a sandbox, a birdbath, and a bonfir  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/explore/thumbnail-acnh-explore-decorating-1-2x.jpg
+     ?  Player closes his eyes and relaxes on the beach, surrounded by outdoor decorations like a picnic basket, grill, hammock,  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/explore/thumbnail-acnh-explore-decorating-2.jpg
+     2  Player closes his eyes and relaxes on the beach, surrounded by outdoor decorations like a picnic basket, grill, hammock,  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/explore/thumbnail-acnh-explore-decorating-2-2x.jpg
+     ?  Player rejoices in their fenced-in front yard, which has a dirt path and is full of colorful flowers.  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/explore/thumbnail-acnh-explore-decorating-3.jpg
+     2  Player rejoices in their fenced-in front yard, which has a dirt path and is full of colorful flowers.  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/explore/thumbnail-acnh-explore-decorating-3-2x.jpg
+     ?  Player sits on a wooden bench in front of a blazing bonfire, surrounded by decorations like chairs, tiki torches, and a   ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/explore/thumbnail-acnh-explore-decorating-4.jpg
+     2  Player sits on a wooden bench in front of a blazing bonfire, surrounded by decorations like chairs, tiki torches, and a   ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/explore/thumbnail-acnh-explore-decorating-4-2x.jpg
+     ?  Player naps on a hammock in the yard outside their houses. Pear trees are fenced in and there are stone and brick paths.  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/explore/thumbnail-acnh-explore-decorating-5.jpg
+     2  Player naps on a hammock in the yard outside their houses. Pear trees are fenced in and there are stone and brick paths.  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/explore/thumbnail-acnh-explore-decorating-5-2x.jpg
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/explore/decorate-greenery-1.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/explore/decorate-greenery-1-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/explore/decorate-char.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/explore/decorate-char-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/explore/decorate-greenery-2.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/explore/decorate-greenery-2-2x.png
+     ?  Player tends to their flowers. Click to open video showing game play in a pop-up window.  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/explore/thumbnail-acnh-explore-gardening.jpg
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/explore/thumbnail-acnh-explore-flower-garland.jpg
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/explore/thumbnail-acnh-explore-flower-garland-2x.jpg
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/explore/flowers-greenery.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/explore/flowers-greenery-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/explore/flowers-char.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/explore/flowers-char-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/global/apple.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/global/apple-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/explore/trees-greenery.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/explore/trees-greenery-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/explore/trees-char.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/explore/trees-char-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/explore/thumbnail-acnh-explore-polevaulting.jpg
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/explore/thumbnail-acnh-explore-polevaulting-2x.jpg
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/explore/thumbnail-gyroids.jpg
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/explore/thumbnail-gyroids-2x.jpg
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/explore/kappn-char.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/explore/kappn-char-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/explore/nook-phone-greenery-1.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/explore/nook-phone-greenery-1-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/explore/nook-phone-char-1.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/explore/nook-phone-char-1-2x.png
+     ?  Player checks her NookPhone, which features various apps such as a camera. Click to open video showing game play in a po  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/explore/en/thumbnail-acnh-explore-nookphone.jpg
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/explore/nook-phone-greenery-2.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/explore/nook-phone-greenery-2-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/explore/nook-phone-greenery-3.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/explore/nook-phone-greenery-3-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/explore/nook-phone-char-2.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/explore/nook-phone-char-2-2x.png
+     ?  Animal Crossing™: New Horizons game packaging.  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/global/buy-blade/buy-blade-packshot.png
+     2  Animal Crossing™: New Horizons game packaging.  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/global/buy-blade/buy-blade-packshot-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/global/buy-blade/buy-blade-char-1.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/global/buy-blade/buy-blade-char-1-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/global/buy-blade/buy-blade-char-2.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/global/buy-blade/buy-blade-char-2-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/global/buy-blade/buy-blade-switch.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/global/buy-blade/buy-blade-switch-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/global/buy-blade/buy-blade-switch-lite.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/global/buy-blade/buy-blade-switch-lite-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/global/shell.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/global/shell-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/global/shell-2.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/global/shell-2-2x.png
+[100 pictures; fetch good ones with: gm add NNN https://animalcrossing.nintendo.com/new-horizons/explore/ ADDRESS ...]

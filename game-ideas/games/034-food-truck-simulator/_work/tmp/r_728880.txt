@@ -1,0 +1,42 @@
+{
+ "response": {
+  "query_summary": {
+   "num_reviews": 1,
+   "review_score": 8,
+   "review_score_desc": "Very Positive",
+   "total_positive": 77866,
+   "total_negative": 8311,
+   "total_reviews": 86177
+  },
+  "reviews": [
+   {
+    "recommendationid": "145063639",
+    "author": {
+     "steamid": "76561198360861087",
+     "num_reviews": 7,
+     "playtime_forever": 674,
+     "playtime_last_two_weeks": 0,
+     "playtime_at_review": 622,
+     "last_played": 1693310486
+    },
+    "language": "schinese",
+    "review": "游戏很好玩，但是各位跟朋友、女友玩的时候别忘记了，游戏本身的过程才是最值得享受的，不要因为某个关卡过不去而对他们表达不满，不要大吼大叫指挥刚接触游戏的朋友。",
+    "timestamp_created": 1693061385,
+    "timestamp_updated": 1693061385,
+    "voted_up": true,
+    "votes_up": 322,
+    "votes_funny": 7,
+    "weighted_vote_score": 0.9679695963859558,
+    "comment_count": 0,
+    "steam_purchase": true,
+    "received_for_free": false,
+    "written_during_early_access": false,
+    "primarily_steam_deck": false,
+    "refunded": false
+   }
+  ],
+  "cursor": "AoMFQFQo/6AAAAAFP+75nEAAAAB37a+pBA==",
+  "day_range_used": 0,
+  "total_matching": 86177
+ }
+}

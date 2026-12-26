@@ -1,0 +1,260 @@
+ADDRESS: https://store.steampowered.com/api/appdetails?appids=4376710&cc=us&l=english
+READ ON: 2026-12-25
+
+{
+ "4376710": {
+  "success": true,
+  "data": {
+   "type": "dlc",
+   "name": "ContractVille - Valentine's Day Furniture Pack",
+   "steam_appid": 4376710,
+   "required_age": 0,
+   "is_free": false,
+   "controller_support": "full",
+   "detailed_description": "<p class=\"bb_paragraph\" >Celebrate the season of love and transform every house into a romantic sanctuary. This DLC invites you to explore the softer side of interior design with <strong>over 280+ brand-new Valentine's Day-themed furniture pieces and decor items.</strong> From heart-shaped accents to cozy textures, immerse yourself in a world of passion, warmth, and timeless charm.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4376710/extras/0403aa1ac40784b7ffea6492f2793828.avif?t=1790270674\" width=1560 height=878 /></span></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4376710/extras/f940b6ceb22f4cc677d1610f7c50afb2.avif?t=1790270674\" width=780 height=100 /></span><strong>Mr. and Mrs. Rosewood</strong> live a fast-paced life, but they never miss a chance for a quiet weekend escape to their second home away from the city. After years of talking about it, they’ve finally decided that this Valentine’s Day is the perfect excuse for a total refresh. They are looking for your expertise to turn their getaway into an elegant, stylish retreat filled with romantic touches—just in time for the holiday.</p><h2 class=\"bb_tag\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4376710/extras/47662c5c774bbaf6a1b2de77ddbb17ba.poster.avif?t=1790270674\" width=780 height=360 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4376710/extras/47662c5c774bbaf6a1b2de77ddbb17ba.webm?t=1790270674\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4376710/extras/47662c5c774bbaf6a1b2de77ddbb17ba.mp4?t=1790270674\" type=\"video/mp4\"></video></span></h2><h2 class=\"bb_tag\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4376710/extras/c84c3f97664f2cf84b29fe75801b8023.avif?t=1790270674\" width=780 height=100 /></span></h2><p class=\"bb_paragraph\" >Fill your home with heartwarming details and create an atmosphere that celebrates unforgettable moments. This pack includes everything you need to set the perfect romantic scene:</p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>The Heart of the Home:</strong> Romantic beds designed for comfort and cozy furniture pieces.</p></li><li><p class=\"bb_paragraph\" ><strong>Celebration &amp; Joy:</strong> Festive balloons, surprise gift boxes, and adorable teddy bears.</p></li><li><p class=\"bb_paragraph\" ><strong>Elegant Touches:</strong> Heart-themed rugs, romantic wall decorations, and beautiful paintings.</p></li><li><p class=\"bb_paragraph\" ><strong>Sweet Details:</strong> Delicious themed treats and sweets to complete the experience.</p></li><li><p class=\"bb_paragraph\" ><strong>Atmospheric Accents:</strong> Ornate candles and special items crafted specifically for love.<br><br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4376710/extras/521580f4d7a0905c31b10690eab82bee.poster.avif?t=1790270674\" width=780 height=360 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4376710/extras/521580f4d7a0905c31b10690eab82bee.webm?t=1790270674\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4376710/extras/521580f4d7a0905c31b10690eab82bee.mp4?t=1790270674\" type=\"video/mp4\"></video></span></p></li></ul><h2 class=\"bb_tag\" ><strong>Key Features</strong></h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>New Story-Driven Mission:</strong> Help <strong>Mr. and Mrs. Rosewood</strong> prepare their holiday home for the perfect Valentine's getaway.</p></li><li><p class=\"bb_paragraph\" ><strong>280+ Valentine’s Themed Items:</strong> A wide variety of furniture and decorative assets.</p></li><li><p class=\"bb_paragraph\" ><strong>Romantic Color Palette:</strong> Textures featuring deep reds, soft pinks, and elegant gold accents.</p></li><li><p class=\"bb_paragraph\" ><strong>Complete Home Transformation:</strong> Content suitable for every room, from the bedroom to the dining area.</p></li><li><p class=\"bb_paragraph\" >Embrace the power of love and leave your romantic mark on the city with the <strong>ContractVille: Valentine's Day Furniture Pack.</strong><br><strong> </strong></p></li></ul>",
+   "about_the_game": "<p class=\"bb_paragraph\" >Celebrate the season of love and transform every house into a romantic sanctuary. This DLC invites you to explore the softer side of interior design with <strong>over 280+ brand-new Valentine's Day-themed furniture pieces and decor items.</strong> From heart-shaped accents to cozy textures, immerse yourself in a world of passion, warmth, and timeless charm.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4376710/extras/0403aa1ac40784b7ffea6492f2793828.avif?t=1790270674\" width=1560 height=878 /></span></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4376710/extras/f940b6ceb22f4cc677d1610f7c50afb2.avif?t=1790270674\" width=780 height=100 /></span><strong>Mr. and Mrs. Rosewood</strong> live a fast-paced life, but they never miss a chance for a quiet weekend escape to their second home away from the city. After years of talking about it, they’ve finally decided that this Valentine’s Day is the perfect excuse for a total refresh. They are looking for your expertise to turn their getaway into an elegant, stylish retreat filled with romantic touches—just in time for the holiday.</p><h2 class=\"bb_tag\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4376710/extras/47662c5c774bbaf6a1b2de77ddbb17ba.poster.avif?t=1790270674\" width=780 height=360 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4376710/extras/47662c5c774bbaf6a1b2de77ddbb17ba.webm?t=1790270674\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4376710/extras/47662c5c774bbaf6a1b2de77ddbb17ba.mp4?t=1790270674\" type=\"video/mp4\"></video></span></h2><h2 class=\"bb_tag\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4376710/extras/c84c3f97664f2cf84b29fe75801b8023.avif?t=1790270674\" width=780 height=100 /></span></h2><p class=\"bb_paragraph\" >Fill your home with heartwarming details and create an atmosphere that celebrates unforgettable moments. This pack includes everything you need to set the perfect romantic scene:</p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>The Heart of the Home:</strong> Romantic beds designed for comfort and cozy furniture pieces.</p></li><li><p class=\"bb_paragraph\" ><strong>Celebration &amp; Joy:</strong> Festive balloons, surprise gift boxes, and adorable teddy bears.</p></li><li><p class=\"bb_paragraph\" ><strong>Elegant Touches:</strong> Heart-themed rugs, romantic wall decorations, and beautiful paintings.</p></li><li><p class=\"bb_paragraph\" ><strong>Sweet Details:</strong> Delicious themed treats and sweets to complete the experience.</p></li><li><p class=\"bb_paragraph\" ><strong>Atmospheric Accents:</strong> Ornate candles and special items crafted specifically for love.<br><br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4376710/extras/521580f4d7a0905c31b10690eab82bee.poster.avif?t=1790270674\" width=780 height=360 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4376710/extras/521580f4d7a0905c31b10690eab82bee.webm?t=1790270674\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4376710/extras/521580f4d7a0905c31b10690eab82bee.mp4?t=1790270674\" type=\"video/mp4\"></video></span></p></li></ul><h2 class=\"bb_tag\" ><strong>Key Features</strong></h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>New Story-Driven Mission:</strong> Help <strong>Mr. and Mrs. Rosewood</strong> prepare their holiday home for the perfect Valentine's getaway.</p></li><li><p class=\"bb_paragraph\" ><strong>280+ Valentine’s Themed Items:</strong> A wide variety of furniture and decorative assets.</p></li><li><p class=\"bb_paragraph\" ><strong>Romantic Color Palette:</strong> Textures featuring deep reds, soft pinks, and elegant gold accents.</p></li><li><p class=\"bb_paragraph\" ><strong>Complete Home Transformation:</strong> Content suitable for every room, from the bedroom to the dining area.</p></li><li><p class=\"bb_paragraph\" >Embrace the power of love and leave your romantic mark on the city with the <strong>ContractVille: Valentine's Day Furniture Pack.</strong><br><strong> </strong></p></li></ul>",
+   "short_description": "Bring romance to ContractVille with the Valentine’s Day Furniture Pack! Decorate with cozy, love-themed items and sweet surprises. Includes a new decoration quest and a special house where you can use the pack’s furniture.",
+   "fullgame": {
+    "appid": "2698780",
+    "name": "ContractVille"
+   },
+   "supported_languages": "English<strong>*</strong>, French, Italian, German, Spanish - Spain, Arabic, Simplified Chinese, Dutch, Traditional Chinese, Japanese, Korean, Portuguese - Portugal, Russian, Turkish, Swedish, Czech, Polish<br><strong>*</strong>languages with full audio support",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4376710/c12e161637653b8d50c16806fc7b5711b7e76e23/header.jpg?t=1790270674",
+   "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4376710/ce1f0a737d071001e0be43f6596fa014793473b3/capsule_231x87.jpg?t=1790270674",
+   "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4376710/ce1f0a737d071001e0be43f6596fa014793473b3/capsule_184x69.jpg?t=1790270674",
+   "website": "https://www.fiftyeightstudios.com/",
+   "pc_requirements": [],
+   "mac_requirements": [],
+   "linux_requirements": [],
+   "developers": [
+    "MYM Games Studios"
+   ],
+   "publishers": [
+    "FiftyEight Studios"
+   ],
+   "price_overview": {
+    "currency": "USD",
+    "initial": 99,
+    "final": 49,
+    "discount_percent": 51,
+    "initial_formatted": "$0.99",
+    "final_formatted": "$0.49"
+   },
+   "packages": [
+    1529122
+   ],
+   "package_groups": [
+    {
+     "name": "default",
+     "title": "Buy ContractVille - Valentine's Day Furniture Pack",
+     "description": "",
+     "selection_text": "Select a purchase option",
+     "save_text": "",
+     "display_type": 0,
+     "is_recurring_subscription": "false",
+     "subs": [
+      {
+       "packageid": 1529122,
+       "percent_savings_text": "-51% ",
+       "percent_savings": 0,
+       "option_text": "ContractVille - Valentine's Day Furniture Pack - <span class=\"discount_original_price\">$0.99</span> $0.49",
+       "option_description": "",
+       "can_get_free_license": "0",
+       "is_free_license": false,
+       "price_in_cents_with_discount": 49
+      }
+     ]
+    }
+   ],
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "categories": [
+    {
+     "id": 2,
+     "description": "Single-player"
+    },
+    {
+     "id": 1,
+     "description": "Multi-player"
+    },
+    {
+     "id": 9,
+     "description": "Co-op"
+    },
+    {
+     "id": 38,
+     "description": "Online Co-op"
+    },
+    {
+     "id": 21,
+     "description": "Downloadable Content"
+    },
+    {
+     "id": 22,
+     "description": "Steam Achievements"
+    },
+    {
+     "id": 28,
+     "description": "Full controller support"
+    },
+    {
+     "id": 13,
+     "description": "Captions available"
+    },
+    {
+     "id": 23,
+     "description": "Steam Cloud"
+    },
+    {
+     "id": 62,
+     "description": "Family Sharing"
+    }
+   ],
+   "genres": [
+    {
+     "id": "4",
+     "description": "Casual"
+    },
+    {
+     "id": "23",
+     "description": "Indie"
+    },
+    {
+     "id": "28",
+     "description": "Simulation"
+    }
+   ],
+   "screenshots": [
+    {
+     "id": 0,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4376710/d8b68687028d24cb6257454bba88690eadf1de84/ss_d8b68687028d24cb6257454bba88690eadf1de84.600x338.jpg?t=1790270674",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4376710/d8b68687028d24cb6257454bba88690eadf1de84/ss_d8b68687028d24cb6257454bba88690eadf1de84.1920x1080.jpg?t=1790270674"
+    },
+    {
+     "id": 1,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4376710/b0f954220f8fd65544f23cacb4c8195bc46f4247/ss_b0f954220f8fd65544f23cacb4c8195bc46f4247.600x338.jpg?t=1790270674",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4376710/b0f954220f8fd65544f23cacb4c8195bc46f4247/ss_b0f954220f8fd65544f23cacb4c8195bc46f4247.1920x1080.jpg?t=1790270674"
+    },
+    {
+     "id": 2,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4376710/8f90525f7df5ff55ddf55a77909ddcaa008013bd/ss_8f90525f7df5ff55ddf55a77909ddcaa008013bd.600x338.jpg?t=1790270674",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4376710/8f90525f7df5ff55ddf55a77909ddcaa008013bd/ss_8f90525f7df5ff55ddf55a77909ddcaa008013bd.1920x1080.jpg?t=1790270674"
+    },
+    {
+     "id": 3,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4376710/2028206926763bb1235fed7d377babae1e324623/ss_2028206926763bb1235fed7d377babae1e324623.600x338.jpg?t=1790270674",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4376710/2028206926763bb1235fed7d377babae1e324623/ss_2028206926763bb1235fed7d377babae1e324623.1920x1080.jpg?t=1790270674"
+    },
+    {
+     "id": 4,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4376710/fd3408fc6b3284aea325cc1949a605dbb7702d4d/ss_fd3408fc6b3284aea325cc1949a605dbb7702d4d.600x338.jpg?t=1790270674",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4376710/fd3408fc6b3284aea325cc1949a605dbb7702d4d/ss_fd3408fc6b3284aea325cc1949a605dbb7702d4d.1920x1080.jpg?t=1790270674"
+    },
+    {
+     "id": 5,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4376710/6c221f0e0d186b9234a507e51073c2d5f3dc5d00/ss_6c221f0e0d186b9234a507e51073c2d5f3dc5d00.600x338.jpg?t=1790270674",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4376710/6c221f0e0d186b9234a507e51073c2d5f3dc5d00/ss_6c221f0e0d186b9234a507e51073c2d5f3dc5d00.1920x1080.jpg?t=1790270674"
+    },
+    {
+     "id": 6,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4376710/776d81665576d04ab6752407cfb4d73b5065077d/ss_776d81665576d04ab6752407cfb4d73b5065077d.600x338.jpg?t=1790270674",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4376710/776d81665576d04ab6752407cfb4d73b5065077d/ss_776d81665576d04ab6752407cfb4d73b5065077d.1920x1080.jpg?t=1790270674"
+    },
+    {
+     "id": 7,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4376710/03112921d0bbea645f7d4e71b0e94033deebc526/ss_03112921d0bbea645f7d4e71b0e94033deebc526.600x338.jpg?t=1790270674",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4376710/03112921d0bbea645f7d4e71b0e94033deebc526/ss_03112921d0bbea645f7d4e71b0e94033deebc526.1920x1080.jpg?t=1790270674"
+    },
+    {
+     "id": 8,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4376710/3e1f5468f90eba959d378f75004469dd3da1e2ef/ss_3e1f5468f90eba959d378f75004469dd3da1e2ef.600x338.jpg?t=1790270674",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4376710/3e1f5468f90eba959d378f75004469dd3da1e2ef/ss_3e1f5468f90eba959d378f75004469dd3da1e2ef.1920x1080.jpg?t=1790270674"
+    },
+    {
+     "id": 9,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4376710/0fc7a2ab837e9c53f88621cf69cba2088592c4d8/ss_0fc7a2ab837e9c53f88621cf69cba2088592c4d8.600x338.jpg?t=1790270674",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4376710/0fc7a2ab837e9c53f88621cf69cba2088592c4d8/ss_0fc7a2ab837e9c53f88621cf69cba2088592c4d8.1920x1080.jpg?t=1790270674"
+    },
+    {
+     "id": 10,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4376710/cfddbc92dca176e732759fe35b2aaeb57f612cad/ss_cfddbc92dca176e732759fe35b2aaeb57f612cad.600x338.jpg?t=1790270674",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4376710/cfddbc92dca176e732759fe35b2aaeb57f612cad/ss_cfddbc92dca176e732759fe35b2aaeb57f612cad.1920x1080.jpg?t=1790270674"
+    },
+    {
+     "id": 11,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4376710/af8fcc9a1cc9deb6332dcd40155419b9a948850e/ss_af8fcc9a1cc9deb6332dcd40155419b9a948850e.600x338.jpg?t=1790270674",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4376710/af8fcc9a1cc9deb6332dcd40155419b9a948850e/ss_af8fcc9a1cc9deb6332dcd40155419b9a948850e.1920x1080.jpg?t=1790270674"
+    },
+    {
+     "id": 12,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4376710/91a9389bb71667c800f8b65e847bc446e7de55e9/ss_91a9389bb71667c800f8b65e847bc446e7de55e9.600x338.jpg?t=1790270674",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4376710/91a9389bb71667c800f8b65e847bc446e7de55e9/ss_91a9389bb71667c800f8b65e847bc446e7de55e9.1920x1080.jpg?t=1790270674"
+    },
+    {
+     "id": 13,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4376710/22247a96ae59781e01fbb6ab73546506ae2af316/ss_22247a96ae59781e01fbb6ab73546506ae2af316.600x338.jpg?t=1790270674",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4376710/22247a96ae59781e01fbb6ab73546506ae2af316/ss_22247a96ae59781e01fbb6ab73546506ae2af316.1920x1080.jpg?t=1790270674"
+    },
+    {
+     "id": 14,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4376710/833dd320c050a7027bedbec7afcd291654162897/ss_833dd320c050a7027bedbec7afcd291654162897.600x338.jpg?t=1790270674",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4376710/833dd320c050a7027bedbec7afcd291654162897/ss_833dd320c050a7027bedbec7afcd291654162897.1920x1080.jpg?t=1790270674"
+    }
+   ],
+   "movies": [
+    {
+     "id": 257284664,
+     "name": "Gameplay Trailer",
+     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257284664/8c4974ef2c5f3c5250ccfa2fa6aebaa9d3118172/movie_600x337.jpg?t=1770919538",
+     "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/4376710/255625861/e815d2e5fdec45cd9ab44bc945c9fc21ce00e02f/1770906822/dash_av1.mpd?t=1770919538",
+     "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/4376710/255625861/e815d2e5fdec45cd9ab44bc945c9fc21ce00e02f/1770906822/dash_h264.mpd?t=1770919538",
+     "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/4376710/255625861/e815d2e5fdec45cd9ab44bc945c9fc21ce00e02f/1770906822/hls_264_master.m3u8?t=1770919538",
+     "highlight": true
+    }
+   ],
+   "release_date": {
+    "coming_soon": false,
+    "date": "Feb 12, 2026"
+   },
+   "support_info": {
+    "url": "https://www.fiftyeightstudios.com/",
+    "email": "support@fiftyeightstudios.com"
+   },
+   "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/4376710?t=1790270674",
+   "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4376710/1a4e3bca3c51a79a397bbc4e27ba7e1dd2b434ed/page_bg_raw.jpg?t=1790270674",
+   "content_descriptors": {
+    "ids": [],
+    "notes": null
+   },
+   "ratings": {
+    "dejus": {
+     "rating_generated": "1",
+     "rating": "14",
+     "required_age": "14",
+     "banned": "0",
+     "use_age_gate": "0",
+     "descriptors": "Violência\nTemas sensíveis"
+    },
+    "steam_germany": {
+     "rating_generated": "1",
+     "rating": "12",
+     "required_age": "12",
+     "banned": "0",
+     "use_age_gate": "0",
+     "descriptors": ""
+    },
+    "igrs": {
+     "rating_generated": "1",
+     "rating": "18",
+     "required_age": "18",
+     "banned": "0",
+     "use_age_gate": "0",
+     "descriptors": "Interaksi Daring"
+    }
+   }
+  }
+ }
+}

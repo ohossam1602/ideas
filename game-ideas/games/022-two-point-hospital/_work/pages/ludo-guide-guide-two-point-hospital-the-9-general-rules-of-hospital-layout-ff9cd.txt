@@ -1,0 +1,43 @@
+ADDRESS: https://www.ludo.guide/guide/two-point-hospital/the-9-general-rules-of-hospital-layout
+READ ON: 2026-12-25
+
+# Two Point Hospital: Master Hospital Layout Rules
+
+Two Point Hospital
+
+# The 9 General Rules of Hospital Layout
+
+Discover the 9 essential rules for optimizing your Two Point Hospital layout. Improve patient flow, reduce queues, and achieve three-star ratings with these expert tips on room placement and hospital expansion.
+
+By teroqim·Originally published: May 2026·Updated 1 months ago·10 min read·Community verified
+
+1 reading this guide |
+84 Metacritic ★★★★☆ 406 reviews
+
+1 reading this guide
+
+Discover the 9 essential rules for optimizing your Two Point Hospital layout. Improve patient flow, reduce queues, and achieve three-star ratings with these expert tips on room placement and hospital expansion.
+
+This guide outlines nine general rules for effective hospital layout in Two Point Hospital, based on consistent observations across three-star hospitals. While level-specific variations exist, these principles generally lead to efficient patient flow and successful hospital management. The core idea is to optimize room placement for efficiency, especially as your hospital expands.
+
+Rule 1) Place GPs Offices as close to the entrance as possible
+Position GP's Offices near reception and main entrances for optimal patient flow. Diagnosis rooms should be a close second in proximity. As hospitals grow and evolve, with potential for multiple entrances and reception areas, the trend is to push other rooms further away, keeping GPs and diagnosis rooms at the hospital's core.
+
+In later stages, consider dedicating entire buildings to GP's Offices to handle patient volume. If queues become an issue, consult resources on GP Queues for optimization strategies.
+
+Rule 2) Diagnosis rooms should go closer to the GP's Office when possible
+When expanding, keep GP's Offices and diagnosis rooms in close proximity. Move treatment and administrative rooms to newly acquired plots, then backfill the vacated space with more diagnosis rooms nearer the entrance. This enhances patient care.
+
+Rule 3) Try to keep a 1:1 Ratio of GP's Offices to Diagnosis Rooms
+A significant portion of patient time is spent in GP's Offices and diagnosis rooms. As the hospital grows, expand both types of rooms proportionally. If queues form for any specific room, build more of that room type.
+
+Rule 4) GP "field offices" for diagnosis rooms that must (by necessity) be built far away
+If diagnosis rooms must be built in remote areas due to space constraints, cluster them with a GP's Office. The number of GP's Offices needed depends on the number of remote rooms. Monitor queues to gauge layout effectiveness and make adjustments.
+
+Rule 5) Hybrid rooms closer than treatment rooms
+Hybrid rooms (e.g., Ward, Psychiatry, DNA Lab) can diagnose and treat. Build multiples of these rooms and place them relatively close, but slightly further from the core than pure diagnosis rooms. Consider placing Psychiatry rooms further away due to slower patient health depletion.
+
+Rule 6) Level-specific treatment rooms near helipads and closer to the main hospital
+Tailor room construction to prevalent illnesses and patient emergencies specific to each level. Build multiples of rooms that address common issues (e.g., Fracture Wards in Tumble). Consider Pharmacy or Shock Treatment rooms if frequent emergencies arise.
+
+100% Human-Written. Community Verified. Learn how Ludo.guide verifies content

@@ -1,0 +1,249 @@
+ADDRESS: https://www.pcgamingwiki.com/wiki/Planet_Zoo
+READ ON: 2026-12-25
+
+# Planet Zoo
+
+- Page
+- Discussion
+- Read
+- View source
+- View history
+
+# Planet Zoo
+
+From PCGamingWiki, the wiki about fixing PC games
+
+Planet Zoo
+
+| Developers
+| | Frontier Developments
+| Engines
+| | Cobra
+| Release dates
+| Windows | November 5, 2019
+| Reception
+| Metacritic | 81
+| OpenCritic | 81
+| IGDB | 77
+| Taxonomy
+| Monetization | One-time game purchase, DLC
+| Microtransactions | None
+| Modes | Singleplayer
+| Pacing | Real-time
+| Perspectives | Bird's-eye view
+| Controls | Point and select
+| Genres | Building, Simulation
+| Art styles | Cartoon, Realistic
+| Themes | Contemporary
+| Series | Planet Zoo
+
+| Planet Zoo
+| Planet Zoo | 2019
+| Planet Zoo 2 | 2026
+| ## Contents; 1 Availability; 2 Monetization; 2.1 DLC and expansion packs; 3 Essential improvements; 3.1 Skip intro videos; 4 Game data; 4.1 Configuration file(s) location; 4.2 Save game data location; 4.3 Save game cloud syncing; 5 Video; 6 Input; 7 Audio; 7.1 Localizations; 8 VR support; 9 Issues fixed; 9.1 Unable to change refresh rate; 9.2 Low resolution textures/blurry graphics, especially on laptops with iGPUs; 9.3 Crash when loading saves; 10 Other information; 10.1 API; 10.2 Middleware; 11 System requirements; 12 Notes; 13 References
+
+Planet Zoo is a singleplayer bird's-eye view building and simulation game in the Planet Zoo series.
+
+General information
+
+Steam Community Discussions
+
+## Availability
+| Source | DRM | Notes | Keys | OS
+| GamersGate | | Deluxe Edition also available. | |
+| | | Deluxe Edition also available. | |
+| Green Man Gaming | | Deluxe Edition also available. | |
+| Humble Store | | Deluxe Edition also available. | |
+| Steam | | Deluxe Edition also available. | |
+
+All versions require Steam and Denuvo Anti-Piracy DRM.
+
+## Monetization
+| Type | Notes
+| DLC | The game's DLC include new animals, items, building materials and scenarios.
+| One-time game purchase | The game requires an upfront purchase to access.
+
+### DLC and expansion packs
+| Name | Notes |
+| Deluxe Upgrade Pack | |
+| Arctic Pack | |
+| South America Pack | |
+| Australia Pack | |
+| Aquatic Pack | |
+| Southeast Asia Animal Pack | |
+| Africa Pack | |
+| North America Animal Pack | |
+| Europe Pack | |
+| Wetlands Animal Pack | |
+| Conservation Pack | |
+| Twilight Pack | |
+| Grasslands Animal Pack | |
+| Tropical Pack | |
+| Arid Animal Pack | |
+| Oceania Pack | |
+| Eurasia Animal Pack | |
+| Barnyard Animal Pack | |
+| Zookeepers Animal Pack | |
+| Americas Animal Pack | |
+| Asia Animal Pack | |
+
+## Essential improvements
+
+### Skip intro videos
+| Remove video files
+| Navigate to <path-to-game>\Movies and delete all the files.
+
+## Game data
+
+### Configuration file(s) location
+| System | Location
+| Windows | %USERPROFILE%\Saved Games\Frontier Developments\Planet Zoo\<user-id>\Config %LOCALAPPDATA%\Frontier Developments\Planet Zoo
+| Steam Play (Linux) | <SteamLibrary-folder>/steamapps/compatdata/703080/pfx/[Note 1]
+
+### Save game data location
+| System | Location
+| Windows | %USERPROFILE%\Saved Games\Frontier Developments\Planet Zoo\<user-id>\Saves
+| Steam Play (Linux) | <SteamLibrary-folder>/steamapps/compatdata/703080/pfx/[Note 1]
+
+### Save game cloud syncing
+| System | Native | Notes
+| Steam Cloud | |
+
+## Video
+| Graphics feature | State | Notes
+| Widescreen resolution | |
+| Multi-monitor | | Can select which monitor displays the game but not both at once.
+| Ultra-widescreen | |
+| 4K Ultra HD | |
+| Field of view (FOV) | |
+| Windowed | |
+| Borderless fullscreen windowed | |
+| Anisotropic filtering (AF) | |
+| Anti-aliasing (AA) | |
+| Vertical sync (Vsync) | |
+| 60 FPS and 120+ FPS | |
+| High dynamic range display (HDR) | |
+| Color blind mode | | See the glossary page for potential alternatives.
+
+## Input
+| Keyboard and mouse | State | Notes
+| Remapping | | Most keys can be remapped but some cannot.
+| Mouse sensitivity | | Mouse sensitivity controls the camera speed.
+| Mouse acceleration | |
+| Mouse input in menus | |
+| Keyboard and mouse prompts | |
+| Mouse Y-axis inversion | |
+| Controller | |
+| Controller support | |
+
+## Audio
+| Audio feature | State | Notes
+| Separate volume controls | |
+| Surround sound | |
+| Subtitles | |
+| Closed captions | | Hardcoded on when characters are talking.
+| Mute on focus lost | | Music goes quiet when opening the steam overlay but does not mute completely when not in focus.
+| Royalty free audio | |
+
+### Localizations
+| Language | UI | Audio | Sub | Notes
+| English | | | |
+| Simplified Chinese | | | |
+| Traditional Chinese | | | |
+| Czech | | | |
+| Danish | | | |
+| Dutch | | | |
+| Finnish | | | |
+| French | | | |
+| German | | | |
+| Italian | | | |
+| Japanese | | | |
+| Korean | | | |
+| Norwegian | | | |
+| Polish | | | |
+| Brazilian Portuguese | | | |
+| Russian | | | |
+| Spanish | | | |
+| Latin American Spanish | | | |
+| Swedish | | | |
+
+## VR support
+| 3D modes | State | Notes
+| Native 3D | | Single-View Depth Reprojection (3D+) Use TrueGame on Acer SpatialLabs, or NewAxis on other Eye-Tracked Lightfield displays.
+
+## Issues fixed
+
+### Unable to change refresh rate
+
+Frame rate settings are currently locked to 30 Hz even on monitors that are higher refresh rate when not using exclusive fullscreen mode.
+| Use exclusive fullscreen
+| Go to the Settings window and navigate to the Video settings page.; Change the setting from Borderless Window or Windowed to Full Screen; Change your Refresh Rate to the desired setting.
+
+### Low resolution textures/blurry graphics, especially on laptops with iGPUs
+| Use DXVK
+| Download the latest release from the official repository.; Extract d3d11.dll and dxgi.dll files from x64 to <path-to-game>
+
+Make sure your GPU/iGPU supports Vulkan, and if you encounter any additional graphical issues, make sure to use the latest drivers for your GPU/iGPU.
+
+### Crash when loading saves
+| Disable loading watchdog as it may time out too fast for bigger saves
+| Use -watchdog 0 command line argument.
+
+## Other information
+
+### API
+| Technical specs | Supported | Notes
+| Direct3D | 11 |
+| Executable | 32-bit | 64-bit | Notes
+| Windows | | |
+
+### Middleware
+| | Middleware | Notes
+| Physics | SpeedTree |
+| Audio | Wwise |
+| Interface | Scaleform GFx |
+
+## System requirements
+| Windows
+| | Minimum | Recommended
+| Operating system (OS) | 7 SP1, 8.1 | 10
+| Processor (CPU) | Intel Core i5-2500 AMD FX-6350 | Intel Core i7-4770K AMD Ryzen 5 1600
+| System memory (RAM) | 8 GB | 16 GB
+| Storage drive (HDD/SSD) | 16 GB |
+| Video card (GPU) | Nvidia GeForce GTX 770 AMD Radeon R9 270X 2 GB of VRAM | Nvidia GeForce GTX 1070 AMD Radeon RX 580 8 GB of VRAM
+
+A 64-bit operating system is required.
+
+## Notes
+- ↑ 1.0 1.1 Notes regarding Steam Play (Linux) data:
+- File/folder structure within this directory reflects the path(s) listed for Windows and/or Steam game data.
+- Games with Steam Cloud support may also store data in ~/.steam/steam/userdata/<user-id>/703080/.
+- Use Wine's registry editor to access any Windows registry paths.
+- The app ID (703080) may differ in some cases.
+- Treat backslashes as forward slashes.
+- See the glossary page for details on Windows data paths.
+
+## References
+- ↑ Verified by User:Ali akbar on January 4, 2026
+
+Tested and confirmed working on Intel Iris Xe
+- ↑ , post by HeatherG (accessed on 19th of July 2026). Verified by User:IbilisSLZ on July 19, 2026
+
+Tested and confirmed working (solved my sister's problem with loading her saves on i7-13720H based laptop).
+
+Categories:
+- Windows
+- One-time game purchase
+- DLC
+- No microtransactions
+- Singleplayer
+- Real-time
+- Bird's-eye view
+- Point and select
+- Building
+- Simulation
+- Cartoon
+- Realistic
+- Contemporary
+- Games
+- Pages needing references

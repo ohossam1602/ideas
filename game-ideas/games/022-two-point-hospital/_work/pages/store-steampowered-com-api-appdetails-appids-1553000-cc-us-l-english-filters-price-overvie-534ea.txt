@@ -1,0 +1,18 @@
+ADDRESS: https://store.steampowered.com/api/appdetails?appids=1553000&cc=us&l=english&filters=price_overview
+READ ON: 2026-12-25
+
+{
+ "1553000": {
+  "success": true,
+  "data": {
+   "price_overview": {
+    "currency": "USD",
+    "initial": 2999,
+    "final": 149,
+    "discount_percent": 95,
+    "initial_formatted": "$29.99",
+    "final_formatted": "$1.49"
+   }
+  }
+ }
+}

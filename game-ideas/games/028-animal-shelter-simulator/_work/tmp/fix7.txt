@@ -1,0 +1,6 @@
+@@@FILE 03-progression-and-economy.md
+@@@OLD
+reports about 80 treated horses with only 3 hoof cases and reckons about 800 horses for a fair chance at it.
+@@@NEW
+reports about 80 treated horses with only 3 hoof cases and reckons that about 800 horses would have to be healed to make the goal fair.
+@@@END

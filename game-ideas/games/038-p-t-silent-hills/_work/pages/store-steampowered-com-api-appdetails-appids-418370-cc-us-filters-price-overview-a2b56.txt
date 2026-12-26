@@ -1,0 +1,18 @@
+ADDRESS: https://store.steampowered.com/api/appdetails?appids=418370&cc=us&filters=price_overview
+READ ON: 2026-12-25
+
+{
+ "418370": {
+  "success": true,
+  "data": {
+   "price_overview": {
+    "currency": "USD",
+    "initial": 1999,
+    "final": 799,
+    "discount_percent": 60,
+    "initial_formatted": "$19.99",
+    "final_formatted": "$7.99"
+   }
+  }
+ }
+}

@@ -1,0 +1,5 @@
+<<<
+not fetched: site pauses, and at most two guides are read per writer |
+===
+not fetched: the site asked for pauses and is shared by many readers on this computer |
+>>>

@@ -1,0 +1,49 @@
+ADDRESS: https://wiki.frictionalgames.com/page/HPL2/TDD/Modding
+READ ON: 2026-12-25
+
+# HPL2/TDD/Modding - Frictional Wiki
+
+From Frictional Wiki
+
+< HPL2‎ | TDD
+
+Jump to navigation Jump to search
+
+## Contents
+- 1 Advice
+- 2 Getting started
+- 3 Tools
+- 4 Community
+- 5 Releasing
+
+## Advice
+- Making a Mod - Best Practices
+- Online Presence
+- Efficient Teamwork
+- Custom Content Usage
+
+## Getting started
+- Get the tools from the section below
+- Set up a development environment
+- Read about mod types in the glossary
+- Set up a Custom Story or a Full Conversion
+- If you are making an FC, reading about the config files will give you an idea about what can be done with the engine.
+- Set up an Online Repository
+- Read the rest of the docs. They will give you a good idea what can be done and what will require fighting against the engine.
+- Check the advice section before starting your first serious project
+
+## Tools
+- Development Tools
+- Third party tools
+
+## Community
+- Discord Server
+- ModDB Homepage
+- Community-made resources
+- The forums - a lot of resources and FAQ answers can be found there.
+
+## Releasing
+- Pre-publication Evaluation
+- Mod Distribution
+
+Retrieved from "https://wiki.frictionalgames.com/page?title=HPL2/TDD/Modding&oldid=4594"

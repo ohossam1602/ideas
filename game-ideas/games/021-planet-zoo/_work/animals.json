@@ -1,0 +1,4920 @@
+[
+{
+"name": "Aardvark",
+"desc": "Aardvarks use a long, sticky tongue to gather ants and termites from their tunnels.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Least Concern"
+],
+"Continents": [
+"Africa"
+],
+"Biomes": [
+"Grassland",
+"Tropical"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Base Game"
+]
+},
+{
+"name": "Addax",
+"desc": "Both sexes have dark, twisted horns, which gives the addax its nickname, the screwhorn antelope.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Critically Endangered"
+],
+"Continents": [
+"Africa"
+],
+"Biomes": [
+"Desert"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Arid Animal Pack"
+]
+},
+{
+"name": "African Buffalo",
+"desc": "Its broad horns curve outward and join in a raised boss across the forehead.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Near Threatened"
+],
+"Continents": [
+"Africa"
+],
+"Biomes": [
+"Grassland",
+"Tropical",
+"Aquatic"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Base Game"
+]
+},
+{
+"name": "African Crested Porcupine",
+"desc": "It raises sharp black-and-white quills when threatened.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Least Concern"
+],
+"Continents": [
+"Africa"
+],
+"Biomes": [
+"Desert"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Arid Animal Pack"
+]
+},
+{
+"name": "African Leopard",
+"desc": "Its spotted coat ranges from yellow to dark gold, with tight black markings across the body.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Vulnerable"
+],
+"Continents": [
+"Africa"
+],
+"Biomes": [
+"Tropical",
+"Grassland"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Anniversary Update"
+]
+},
+{
+"name": "African Savannah Elephant",
+"desc": "Its trunk helps it vocalize, drink, and grasp food.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Endangered"
+],
+"Continents": [
+"Africa"
+],
+"Biomes": [
+"Grassland",
+"Desert",
+"Aquatic"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Base Game"
+]
+},
+{
+"name": "African Wild Dog",
+"desc": "These dogs tire their prey by chasing it over long distances.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Endangered"
+],
+"Continents": [
+"Africa"
+],
+"Biomes": [
+"Grassland",
+"Desert"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Base Game"
+]
+},
+{
+"name": "Alpaca",
+"desc": "Alpacas live in social herds and should not be kept alone.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Domesticated"
+],
+"Continents": [
+"South America"
+],
+"Biomes": [
+"Temperate",
+"Grassland"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Barnyard Animal Pack"
+]
+},
+{
+"name": "Alpine Goat",
+"desc": "Alpine goats were developed as dairy animals with high milk yields.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Domesticated"
+],
+"Continents": [
+"Europe"
+],
+"Biomes": [
+"Taiga",
+"Temperate",
+"Grassland",
+"Desert"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Barnyard Animal Pack"
+]
+},
+{
+"name": "Alpine Ibex",
+"desc": "Alpine ibexes use their climbing ability to move along steep mountain slopes.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Least Concern"
+],
+"Continents": [
+"Europe"
+],
+"Biomes": [
+"Taiga"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Europe Pack"
+]
+},
+{
+"name": "American Bison",
+"desc": "A thick shaggy coat covers its large head, shoulder hump, and forequarters.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Near Threatened"
+],
+"Continents": [
+"North America"
+],
+"Biomes": [
+"Grassland",
+"Taiga"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Base Game"
+]
+},
+{
+"name": "American Standard Donkey",
+"desc": "Donkeys form loose groups, with especially strong bonds between some individuals.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Domesticated"
+],
+"Continents": [
+"North America"
+],
+"Biomes": [
+"Temperate",
+"Grassland",
+"Desert"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Barnyard Animal Pack"
+]
+},
+{
+"name": "Amur Leopard",
+"desc": "Its dense coat helps it handle both warm summers and cold winters.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Critically Endangered"
+],
+"Continents": [
+"Asia"
+],
+"Biomes": [
+"Taiga",
+"Temperate"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Conservation Pack"
+]
+},
+{
+"name": "Arctic Fox",
+"desc": "Its coat changes from thick white in winter to thinner brown or gray in summer.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Least Concern"
+],
+"Continents": [
+"North America",
+"Europe",
+"Asia"
+],
+"Biomes": [
+"Taiga",
+"Tundra"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"North America Animal Pack"
+]
+},
+{
+"name": "Arctic Wolf",
+"desc": "It hunts muskoxen and hares, but may also eat smaller animals or scavenge.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Least Concern"
+],
+"Continents": [
+"North America"
+],
+"Biomes": [
+"Taiga",
+"Tundra"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Arctic Pack"
+]
+},
+{
+"name": "Asian Small-Clawed Otter",
+"desc": "It is the smallest otter species.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Vulnerable"
+],
+"Continents": [
+"Asia"
+],
+"Biomes": [
+"Aquatic",
+"Tropical",
+"Grassland"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Wetlands Animal Pack"
+]
+},
+{
+"name": "Bactrian Camel",
+"desc": "Bactrian camels have distinctive humps and thick woolly coats.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Domesticated"
+],
+"Continents": [
+"Asia"
+],
+"Biomes": [
+"Desert",
+"Temperate"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Base Game"
+]
+},
+{
+"name": "Baird's Tapir",
+"desc": "Tapir calves have tan coats with white spots and stripes that help them blend in.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Endangered"
+],
+"Continents": [
+"South America",
+"Central America"
+],
+"Biomes": [
+"Tropical",
+"Aquatic",
+"Temperate",
+"Grassland"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Base Game"
+]
+},
+{
+"name": "Bengal Tiger",
+"desc": "Its orange coat and dark stripes make the tiger easy to recognize.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Endangered"
+],
+"Continents": [
+"Asia"
+],
+"Biomes": [
+"Tropical",
+"Temperate",
+"Grassland"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Base Game"
+]
+},
+{
+"name": "Bighorn Sheep",
+"desc": "Its double-layered skull helps protect it during head clashes.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Least Concern"
+],
+"Continents": [
+"North America"
+],
+"Biomes": [
+"Grassland",
+"Desert",
+"Taiga"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Americas Animal Pack"
+]
+},
+{
+"name": "Binturong",
+"desc": "The binturong, also called a bearcat, has a long, stocky body.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Vulnerable"
+],
+"Continents": [
+"Asia"
+],
+"Biomes": [
+"Tropical",
+"Temperate"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Southeast Asia Animal Pack"
+]
+},
+{
+"name": "Black Rhinoceros",
+"desc": "Its front horn is longer than its rear horn.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Critically Endangered"
+],
+"Continents": [
+"Africa"
+],
+"Biomes": [
+"Desert"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Arid Animal Pack"
+]
+},
+{
+"name": "Black Wildebeest",
+"desc": "Black wildebeest are also called gnus for the distinctive noise they make when alarmed.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Least Concern"
+],
+"Continents": [
+"Africa"
+],
+"Biomes": [
+"Grassland"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Base Game"
+]
+},
+{
+"name": "Black-and-White Ruffed Lemur",
+"desc": "They mark territory by rubbing scent glands on their wrists against trees.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Critically Endangered"
+],
+"Continents": [
+"Africa"
+],
+"Biomes": [
+"Tropical"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Anniversary Gift"
+]
+},
+{
+"name": "Black-Tailed Prairie Dog",
+"desc": "Black-tailed prairie dogs live in large colonies called towns.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Least Concern"
+],
+"Continents": [
+"North America"
+],
+"Biomes": [
+"Grassland",
+"Desert"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"North America Animal Pack"
+]
+},
+{
+"name": "Blackbuck",
+"desc": "Male blackbucks have long twisted horns and white rings around their eyes.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Least Concern"
+],
+"Continents": [
+"Asia"
+],
+"Biomes": [
+"Grassland",
+"Tropical"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Asia Animal Pack"
+]
+},
+{
+"name": "Blue Wildebeest",
+"desc": "Blue wildebeest migrate over long distances and cross rivers during their movements.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Least Concern"
+],
+"Continents": [
+"Africa"
+],
+"Biomes": [
+"Grassland"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Grasslands Animal Pack"
+]
+},
+{
+"name": "Bongo",
+"desc": "Bongo females live in small groups with their offspring and forage together.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Near Threatened"
+],
+"Continents": [
+"Africa"
+],
+"Biomes": [
+"Tropical"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Base Game"
+]
+},
+{
+"name": "Bonobo",
+"desc": "Bonobos are closely related to common chimpanzees and share a close genetic link with humans.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Endangered"
+],
+"Continents": [
+"Africa"
+],
+"Biomes": [
+"Tropical"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Base Game"
+]
+},
+{
+"name": "Bornean Elephant",
+"desc": "This elephant is the smallest subspecies of elephant.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Endangered"
+],
+"Continents": [
+"Asia"
+],
+"Biomes": [
+"Tropical",
+"Aquatic",
+"Grassland"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Asia Animal Pack"
+]
+},
+{
+"name": "Bornean Orangutan",
+"desc": "Orangutans spend most of their time in trees.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Critically Endangered"
+],
+"Continents": [
+"Asia"
+],
+"Biomes": [
+"Tropical"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Base Game"
+]
+},
+{
+"name": "Brown-Throated Sloth",
+"desc": "It is solitary in the wild, meeting other adults mainly to mate.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Least Concern"
+],
+"Continents": [
+"South America",
+"Central America"
+],
+"Biomes": [
+"Tropical"
+],
+"Housing": [
+"Exhibit"
+],
+"Added In": [
+"Tropical Pack"
+]
+},
+{
+"name": "Bush Dog",
+"desc": "Bush dogs are strong swimmers and use their webbed feet to chase prey through water.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Near Threatened"
+],
+"Continents": [
+"South America",
+"Central America"
+],
+"Biomes": [
+"Tropical",
+"Grassland",
+"Aquatic"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Americas Animal Pack"
+]
+},
+{
+"name": "California Sea Lion",
+"desc": "Sea lions are social and gather on land and in the water.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Least Concern"
+],
+"Continents": [
+"North America",
+"Central America"
+],
+"Biomes": [
+"Aquatic",
+"Temperate"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"North America Animal Pack"
+]
+},
+{
+"name": "Capybara",
+"desc": "The capybara is the world's largest rodent.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Least Concern"
+],
+"Continents": [
+"South America"
+],
+"Biomes": [
+"Aquatic",
+"Grassland",
+"Tropical"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Wetlands Animal Pack"
+]
+},
+{
+"name": "Caracal",
+"desc": "Caracals can leap high into the air to catch birds.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Least Concern"
+],
+"Continents": [
+"Africa",
+"Asia"
+],
+"Biomes": [
+"Grassland",
+"Desert",
+"Temperate"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Grasslands Animal Pack"
+]
+},
+{
+"name": "Cheetah",
+"desc": "The cheetah is the fastest land animal and uses its speed to chase prey.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Vulnerable"
+],
+"Continents": [
+"Africa"
+],
+"Biomes": [
+"Grassland",
+"Desert"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Base Game"
+]
+},
+{
+"name": "Chinese Pangolin",
+"desc": "Pangolins sleep in burrows during the day and forage at night.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Critically Endangered"
+],
+"Continents": [
+"Asia"
+],
+"Biomes": [
+"Tropical",
+"Temperate"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Base Game"
+]
+},
+{
+"name": "Clouded Leopard",
+"desc": "Clouded leopards are arboreal cats that spend much of their time in trees.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Vulnerable"
+],
+"Continents": [
+"Asia"
+],
+"Biomes": [
+"Tropical",
+"Temperate"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Southeast Asia Animal Pack"
+]
+},
+{
+"name": "Collared Peccary",
+"desc": "Its straight tusks make effective weapons.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Least Concern"
+],
+"Continents": [
+"South America",
+"Central America",
+"North America"
+],
+"Biomes": [
+"Tropical",
+"Grassland",
+"Temperate",
+"Desert"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Anniversary Gift"
+]
+},
+{
+"name": "Colombian White-Faced Capuchin Monkey",
+"desc": "It rubs certain leaves on its fur, which may help deter parasites.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Vulnerable"
+],
+"Continents": [
+"South America",
+"Central America"
+],
+"Biomes": [
+"Tropical",
+"Temperate"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"South America Pack"
+]
+},
+{
+"name": "Common Hippopotamus",
+"desc": "The hippopotamus's closest living relatives are whales and dolphins.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Vulnerable"
+],
+"Continents": [
+"Africa"
+],
+"Biomes": [
+"Aquatic",
+"Grassland"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Base Game"
+]
+},
+{
+"name": "Common Warthog",
+"desc": "Warthogs use their tusks to root for food, sometimes damaging crops.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Least Concern"
+],
+"Continents": [
+"Africa"
+],
+"Biomes": [
+"Grassland",
+"Tropical"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Base Game"
+]
+},
+{
+"name": "Coquerel's Sifaka",
+"desc": "Females dominate males in Coquerel's sifaka groups.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Critically Endangered"
+],
+"Continents": [
+"Africa"
+],
+"Biomes": [
+"Tropical"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Zookeepers Animal Pack"
+]
+},
+{
+"name": "Cougar",
+"desc": "Cougars are solitary apart from mating and mothers with their cubs.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Least Concern"
+],
+"Continents": [
+"North America",
+"Central America",
+"South America"
+],
+"Biomes": [
+"Temperate",
+"Taiga",
+"Grassland",
+"Desert",
+"Tropical"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"North America Animal Pack"
+]
+},
+{
+"name": "Coyote",
+"desc": "Coyotes live in family groups led by a mated pair and their young.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Least Concern"
+],
+"Continents": [
+"North America",
+"Central America"
+],
+"Biomes": [
+"Grassland",
+"Desert",
+"Temperate",
+"Taiga",
+"Tropical"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Americas Animal Pack"
+]
+},
+{
+"name": "Dall Sheep",
+"desc": "Dall sheep live in herds, with males in bachelor groups and females with their young.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Least Concern"
+],
+"Continents": [
+"North America"
+],
+"Biomes": [
+"Taiga",
+"Tundra"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Arctic Pack"
+]
+},
+{
+"name": "Dama Gazelle",
+"desc": "Dama gazelles make a honking sound when alarmed.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Critically Endangered"
+],
+"Continents": [
+"Africa"
+],
+"Biomes": [
+"Desert"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Arid Animal Pack"
+]
+},
+{
+"name": "Dhole",
+"desc": "Its winter coat grows thicker and brighter red than its summer coat.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Endangered"
+],
+"Continents": [
+"Asia"
+],
+"Biomes": [
+"Tropical",
+"Grassland",
+"Temperate",
+"Taiga"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Southeast Asia Animal Pack"
+]
+},
+{
+"name": "Dingo",
+"desc": "Dingoes can have naturally occurring white, black, or brindle coats.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Vulnerable"
+],
+"Continents": [
+"Oceania"
+],
+"Biomes": [
+"Grassland",
+"Desert"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Australia Pack"
+]
+},
+{
+"name": "Dromedary Camel",
+"desc": "The dromedary camel has a single hump.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Domesticated"
+],
+"Continents": [
+"Africa",
+"Asia"
+],
+"Biomes": [
+"Desert"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Arid Animal Pack"
+]
+},
+{
+"name": "Egyptian Fruit Bat",
+"desc": "Egyptian fruit bats live in large colonies with changing social hierarchies.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Least Concern"
+],
+"Continents": [
+"Africa",
+"Asia"
+],
+"Biomes": [
+"Grassland",
+"Desert",
+"Tropical"
+],
+"Housing": [
+"Exhibit"
+],
+"Added In": [
+"Twilight Pack"
+]
+},
+{
+"name": "Eurasian Lynx",
+"desc": "Its short tail and dark ear tufts are distinctive features.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Least Concern"
+],
+"Continents": [
+"Europe",
+"Asia"
+],
+"Biomes": [
+"Temperate",
+"Taiga",
+"Tundra",
+"Grassland"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Europe Pack"
+]
+},
+{
+"name": "European Badger",
+"desc": "Dark stripes frame the eyes and ears on its white face.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Least Concern"
+],
+"Continents": [
+"Europe",
+"Asia"
+],
+"Biomes": [
+"Temperate",
+"Grassland",
+"Taiga"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Europe Pack"
+]
+},
+{
+"name": "European Fallow Deer",
+"desc": "Males grow broad, palmate antlers.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Least Concern"
+],
+"Continents": [
+"Europe"
+],
+"Biomes": [
+"Temperate",
+"Grassland"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Europe Pack"
+]
+},
+{
+"name": "Fennec Fox",
+"desc": "Fennec foxes live in social family groups.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Least Concern"
+],
+"Continents": [
+"Africa"
+],
+"Biomes": [
+"Desert"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Africa Pack"
+]
+},
+{
+"name": "Formosan Black Bear",
+"desc": "A V-shaped white patch marks the black fur on its chest.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Vulnerable"
+],
+"Continents": [
+"Asia"
+],
+"Biomes": [
+"Tropical",
+"Temperate",
+"Taiga"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Base Game"
+]
+},
+{
+"name": "Fossa",
+"desc": "The fossa is mostly tree-dwelling and has a tail nearly as long as its body.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Vulnerable"
+],
+"Continents": [
+"Africa"
+],
+"Biomes": [
+"Tropical"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Tropical Pack"
+]
+},
+{
+"name": "Gemsbok",
+"desc": "Gemsbok can raise their body temperature to limit water loss in hot conditions.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Least Concern"
+],
+"Continents": [
+"Africa"
+],
+"Biomes": [
+"Desert"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Base Game"
+]
+},
+{
+"name": "Giant Anteater",
+"desc": "It uses a long, sticky tongue to collect ants and termites from their nests.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Vulnerable"
+],
+"Continents": [
+"South America",
+"North America"
+],
+"Biomes": [
+"Tropical",
+"Grassland"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"South America Pack"
+]
+},
+{
+"name": "Giant Otter",
+"desc": "Its webbed feet and long tail help it swim.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Endangered"
+],
+"Continents": [
+"South America"
+],
+"Biomes": [
+"Aquatic",
+"Tropical",
+"Grassland"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Aquatic Pack"
+]
+},
+{
+"name": "Giant Panda",
+"desc": "Giant pandas feed almost entirely on bamboo.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Vulnerable"
+],
+"Continents": [
+"Asia"
+],
+"Biomes": [
+"Temperate",
+"Taiga"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Base Game"
+]
+},
+{
+"name": "Grey Seal",
+"desc": "Grey seals can dive deep underwater while hunting.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Least Concern"
+],
+"Continents": [
+"Europe",
+"North America"
+],
+"Biomes": [
+"Aquatic",
+"Temperate",
+"Tundra"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Aquatic Pack"
+]
+},
+{
+"name": "Grizzly Bear",
+"desc": "Strong front legs and long claws help it dig and hunt.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Least Concern"
+],
+"Continents": [
+"North America"
+],
+"Biomes": [
+"Taiga",
+"Temperate",
+"Tundra"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Base Game"
+]
+},
+{
+"name": "Hamadryas Baboon",
+"desc": "Males have shaggy silver-white fur, while females are brown.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Least Concern"
+],
+"Continents": [
+"Africa"
+],
+"Biomes": [
+"Desert",
+"Grassland"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Zookeepers Animal Pack"
+]
+},
+{
+"name": "Highland Cattle",
+"desc": "Their long, wavy coats have an outer guard layer and a warm downy undercoat.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Domesticated"
+],
+"Continents": [
+"Europe"
+],
+"Biomes": [
+"Taiga",
+"Temperate",
+"Tundra"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Barnyard Animal Pack"
+]
+},
+{
+"name": "Hill Radnor Sheep",
+"desc": "Sheep are social animals that live in flocks.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Domesticated"
+],
+"Continents": [
+"Europe"
+],
+"Biomes": [
+"Taiga",
+"Temperate",
+"Grassland"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Barnyard Animal Pack"
+]
+},
+{
+"name": "Himalayan Brown Bear",
+"desc": "These bears and grizzlies are subspecies of the same species.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Critically Endangered"
+],
+"Continents": [
+"Asia"
+],
+"Biomes": [
+"Taiga",
+"Tundra"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Base Game"
+]
+},
+{
+"name": "Honey Badger",
+"desc": "The honey badger has a broad, stocky build, short legs, and a short tail.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Least Concern"
+],
+"Continents": [
+"Asia",
+"Africa"
+],
+"Biomes": [
+"Grassland",
+"Desert",
+"Tropical"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Asia Animal Pack"
+]
+},
+{
+"name": "Indian Elephant",
+"desc": "It has smaller ears and may have a distinctive tusk.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Endangered"
+],
+"Continents": [
+"Asia"
+],
+"Biomes": [
+"Tropical",
+"Grassland",
+"Temperate"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Base Game"
+]
+},
+{
+"name": "Indian Rhinoceros",
+"desc": "Its short, thick horn and bumpy skin give it a plate-armored appearance.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Vulnerable"
+],
+"Continents": [
+"Asia"
+],
+"Biomes": [
+"Temperate",
+"Grassland"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Base Game"
+]
+},
+{
+"name": "Jaguar",
+"desc": "Jaguars have a stocky build compared with other big cats.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Near Threatened"
+],
+"Continents": [
+"South America",
+"North America"
+],
+"Biomes": [
+"Tropical",
+"Temperate",
+"Grassland"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"South America Pack"
+]
+},
+{
+"name": "Japanese Macaque",
+"desc": "Japanese macaques are highly social and live in groups.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Least Concern"
+],
+"Continents": [
+"Asia"
+],
+"Biomes": [
+"Taiga",
+"Temperate"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Base Game"
+]
+},
+{
+"name": "Japanese Raccoon Dog",
+"desc": "It has reddish fur under a gray topcoat and a dark stripe down its back.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Least Concern"
+],
+"Continents": [
+"Asia"
+],
+"Biomes": [
+"Temperate"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Asia Animal Pack"
+]
+},
+{
+"name": "Kirk's Dik-Dik",
+"desc": "Dik-diks form monogamous pairs that share and defend a territory.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Least Concern"
+],
+"Continents": [
+"Africa"
+],
+"Biomes": [
+"Grassland"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Zookeepers Animal Pack"
+]
+},
+{
+"name": "Lar Gibbon",
+"desc": "Lar gibbons live in family groups led by a monogamous breeding pair.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Endangered"
+],
+"Continents": [
+"Asia"
+],
+"Biomes": [
+"Tropical"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Tropical Pack"
+]
+},
+{
+"name": "Lion-Tailed Macaque",
+"desc": "Its cheek pouches can store as much food as its stomach.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Endangered"
+],
+"Continents": [
+"Asia"
+],
+"Biomes": [
+"Tropical"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Asia Animal Pack"
+]
+},
+{
+"name": "Llama",
+"desc": "Llamas live in mixed herds, and some males form close bonds.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Domesticated"
+],
+"Continents": [
+"South America"
+],
+"Biomes": [
+"Grassland",
+"Taiga",
+"Temperate"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"South America Pack"
+]
+},
+{
+"name": "Malayan Tapir",
+"desc": "Tapirs are mostly solitary but may form pairs or temporary feeding groups.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Endangered"
+],
+"Continents": [
+"Asia"
+],
+"Biomes": [
+"Tropical",
+"Aquatic",
+"Temperate"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Southeast Asia Animal Pack"
+]
+},
+{
+"name": "Mandrill",
+"desc": "The mandrill is the largest monkey species.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Vulnerable"
+],
+"Continents": [
+"Africa"
+],
+"Biomes": [
+"Tropical"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Base Game"
+]
+},
+{
+"name": "Maned Wolf",
+"desc": "Its name comes from the dark mane running from its neck to its shoulders.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Near Threatened"
+],
+"Continents": [
+"South America"
+],
+"Biomes": [
+"Grassland",
+"Tropical"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Grasslands Animal Pack"
+]
+},
+{
+"name": "Markhor",
+"desc": "Its cloven hooves help it climb steep slopes and cliffs.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Near Threatened"
+],
+"Continents": [
+"Asia"
+],
+"Biomes": [
+"Taiga",
+"Tundra"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Zookeepers Animal Pack"
+]
+},
+{
+"name": "Meerkat",
+"desc": "Meerkats are highly social and should not be kept alone.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Least Concern"
+],
+"Continents": [
+"Africa"
+],
+"Biomes": [
+"Desert",
+"Grassland"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Africa Pack"
+]
+},
+{
+"name": "Moose",
+"desc": "Moose mostly eat young shoots from trees and woody plants.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Least Concern"
+],
+"Continents": [
+"North America",
+"Europe",
+"Asia"
+],
+"Biomes": [
+"Taiga",
+"Aquatic",
+"Tundra",
+"Temperate"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"North America Animal Pack"
+]
+},
+{
+"name": "Nile Lechwe",
+"desc": "Nile lechwes have long, ridged horns.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Endangered"
+],
+"Continents": [
+"Africa"
+],
+"Biomes": [
+"Aquatic",
+"Grassland"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Wetlands Animal Pack"
+]
+},
+{
+"name": "Nilgai",
+"desc": "Male nilgai develop blue-gray coats as they mature, while females stay tan.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Least Concern"
+],
+"Continents": [
+"Asia"
+],
+"Biomes": [
+"Grassland",
+"Tropical"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Asia Animal Pack"
+]
+},
+{
+"name": "Nine-Banded Armadillo",
+"desc": "It is solitary except during mating and when a mother is with her young.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Least Concern"
+],
+"Continents": [
+"South America",
+"Central America",
+"North America"
+],
+"Biomes": [
+"Grassland",
+"Desert",
+"Tropical",
+"Temperate"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Grasslands Animal Pack"
+]
+},
+{
+"name": "North American Beaver",
+"desc": "Beavers live in family groups built around a mated pair and their young.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Least Concern"
+],
+"Continents": [
+"North America"
+],
+"Biomes": [
+"Aquatic",
+"Temperate",
+"Taiga",
+"Grassland"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"North America Animal Pack"
+]
+},
+{
+"name": "North Sulawesi Babirusa",
+"desc": "Male babirusas have tusks that curl back toward the skull.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Vulnerable"
+],
+"Continents": [
+"Asia"
+],
+"Biomes": [
+"Tropical",
+"Grassland"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Southeast Asia Animal Pack"
+]
+},
+{
+"name": "Nyala",
+"desc": "Female nyala forage with their young, while adult males usually live alone.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Least Concern"
+],
+"Continents": [
+"Africa"
+],
+"Biomes": [
+"Grassland",
+"Tropical"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Base Game"
+]
+},
+{
+"name": "Ocelot",
+"desc": "Ocelot mothers move their kittens between dens to protect them from predators.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Least Concern"
+],
+"Continents": [
+"Central America",
+"South America",
+"North America"
+],
+"Biomes": [
+"Tropical",
+"Grassland"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Americas Animal Pack"
+]
+},
+{
+"name": "Okapi",
+"desc": "Okapis are solitary, coming together mainly to mate or care for a calf.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Endangered"
+],
+"Continents": [
+"Africa"
+],
+"Biomes": [
+"Tropical"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Base Game"
+]
+},
+{
+"name": "Pallas's Cat",
+"desc": "Its dense, long fur gives Pallas's cat a rounded, plush appearance.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Least Concern"
+],
+"Continents": [
+"Asia"
+],
+"Biomes": [
+"Taiga",
+"Tundra",
+"Temperate"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Zookeepers Animal Pack"
+]
+},
+{
+"name": "Père David's Deer",
+"desc": "Its coat changes from red-tan in summer to thick gray in winter.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Extinct in the Wild"
+],
+"Continents": [
+"Asia"
+],
+"Biomes": [
+"Temperate",
+"Aquatic"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Asia Animal Pack"
+]
+},
+{
+"name": "Plains Zebra",
+"desc": "Zebras recognize each other by their stripe patterns.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Near Threatened"
+],
+"Continents": [
+"Africa"
+],
+"Biomes": [
+"Grassland"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Base Game"
+]
+},
+{
+"name": "Platypus",
+"desc": "The platypus has a flat bill, webbed feet, and a broad tail.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Near Threatened"
+],
+"Continents": [
+"Oceania"
+],
+"Biomes": [
+"Aquatic",
+"Tropical",
+"Temperate",
+"Grassland"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Wetlands Animal Pack"
+]
+},
+{
+"name": "Polar Bear",
+"desc": "Its large feet are adapted for swimming.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Vulnerable"
+],
+"Continents": [
+"North America",
+"Europe"
+],
+"Biomes": [
+"Aquatic",
+"Tundra",
+"Taiga"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Arctic Pack"
+]
+},
+{
+"name": "Proboscis Monkey",
+"desc": "Proboscis monkeys have webbed toes and are good swimmers.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Endangered"
+],
+"Continents": [
+"Asia"
+],
+"Biomes": [
+"Tropical",
+"Aquatic"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Southeast Asia Animal Pack"
+]
+},
+{
+"name": "Pronghorn Antelope",
+"desc": "The pronghorn is not a true antelope; it is more closely related to giraffes and okapis.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Least Concern"
+],
+"Continents": [
+"North America"
+],
+"Biomes": [
+"Grassland",
+"Temperate",
+"Desert",
+"Taiga"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Base Game"
+]
+},
+{
+"name": "Przewalski's Horse",
+"desc": "It has a stockier build than most other wild equids.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Endangered"
+],
+"Continents": [
+"Asia"
+],
+"Biomes": [
+"Grassland",
+"Desert"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Conservation Pack"
+]
+},
+{
+"name": "Pygmy Hippopotamus",
+"desc": "Pygmy hippos spend much of their time wallowing and sleeping near rivers.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Endangered"
+],
+"Continents": [
+"Africa"
+],
+"Biomes": [
+"Aquatic",
+"Tropical"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Deluxe Upgrade"
+]
+},
+{
+"name": "Raccoon",
+"desc": "Its dexterous front paws work much like hands.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Least Concern"
+],
+"Continents": [
+"North America",
+"Central America"
+],
+"Biomes": [
+"Aquatic",
+"Temperate",
+"Grassland",
+"Taiga",
+"Tropical"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Twilight Pack"
+]
+},
+{
+"name": "Red Deer",
+"desc": "Male red deer grow broad antlers with many branches.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Least Concern"
+],
+"Continents": [
+"Europe",
+"Asia",
+"Africa"
+],
+"Biomes": [
+"Grassland",
+"Temperate",
+"Taiga"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Anniversary Gift"
+]
+},
+{
+"name": "Red Fox",
+"desc": "The red fox has a long, bushy tail.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Least Concern"
+],
+"Continents": [
+"Europe",
+"North America",
+"Africa",
+"Asia"
+],
+"Biomes": [
+"Temperate",
+"Grassland",
+"Taiga",
+"Tundra",
+"Desert"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Twilight Pack"
+]
+},
+{
+"name": "Red Panda",
+"desc": "Red pandas eat mostly bamboo.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Endangered"
+],
+"Continents": [
+"Asia"
+],
+"Biomes": [
+"Temperate",
+"Taiga"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Base Game"
+]
+},
+{
+"name": "Red River Hog",
+"desc": "Its ears are decorated with long black-and-white tufts.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Least Concern"
+],
+"Continents": [
+"Africa"
+],
+"Biomes": [
+"Tropical",
+"Grassland",
+"Aquatic"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Tropical Pack"
+]
+},
+{
+"name": "Red Ruffed Lemur",
+"desc": "Red-ruffed lemurs groom each other and help raise each other's young.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Critically Endangered"
+],
+"Continents": [
+"Africa"
+],
+"Biomes": [
+"Tropical"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Base Game"
+]
+},
+{
+"name": "Reindeer",
+"desc": "A reindeer's coat and appearance change with the season.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Vulnerable"
+],
+"Continents": [
+"Europe",
+"North America",
+"Asia"
+],
+"Biomes": [
+"Taiga",
+"Tundra"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Arctic Pack"
+]
+},
+{
+"name": "Reticulated Giraffe",
+"desc": "Its large spots are divided by white lines across the coat.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Endangered"
+],
+"Continents": [
+"Africa"
+],
+"Biomes": [
+"Grassland",
+"Tropical"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Base Game"
+]
+},
+{
+"name": "Ring-Tailed Lemur",
+"desc": "Its tail is longer than its body.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Endangered"
+],
+"Continents": [
+"Africa"
+],
+"Biomes": [
+"Tropical"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Base Game"
+]
+},
+{
+"name": "Sable Antelope",
+"desc": "Sable antelopes live in herds, including groups of related females and their young.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Least Concern"
+],
+"Continents": [
+"Africa"
+],
+"Biomes": [
+"Grassland"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Base Game"
+]
+},
+{
+"name": "Saiga",
+"desc": "Its large nose has broad, mobile nostrils.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Near Threatened"
+],
+"Continents": [
+"Asia"
+],
+"Biomes": [
+"Desert",
+"Grassland"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Eurasia Animal Pack"
+]
+},
+{
+"name": "Sand Cat",
+"desc": "The sand cat has thick fur on its paw pads.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Least Concern"
+],
+"Continents": [
+"Africa"
+],
+"Biomes": [
+"Desert"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Arid Animal Pack"
+]
+},
+{
+"name": "Scimitar-Horned Oryx",
+"desc": "Scimitar-horned oryxes live in herds of related females and their offspring.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Endangered"
+],
+"Continents": [
+"Africa"
+],
+"Biomes": [
+"Desert",
+"Grassland"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Conservation Pack"
+]
+},
+{
+"name": "Siamang",
+"desc": "Its very long arms are much longer than its body.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Endangered"
+],
+"Continents": [
+"Asia"
+],
+"Biomes": [
+"Tropical"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Conservation Pack"
+]
+},
+{
+"name": "Siberian Tiger",
+"desc": "The tiger is the largest cat species.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Endangered"
+],
+"Continents": [
+"Asia"
+],
+"Biomes": [
+"Taiga",
+"Temperate"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Base Game"
+]
+},
+{
+"name": "Sloth Bear",
+"desc": "Its pale chest crescent may serve as a threat display to deter tigers.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Vulnerable"
+],
+"Continents": [
+"Asia"
+],
+"Biomes": [
+"Grassland",
+"Temperate",
+"Tropical"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Eurasia Animal Pack"
+]
+},
+{
+"name": "Snow Leopard",
+"desc": "Its thick, insulated fur helps it withstand extreme cold.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Vulnerable"
+],
+"Continents": [
+"Asia"
+],
+"Biomes": [
+"Taiga"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Base Game"
+]
+},
+{
+"name": "Somali Wild Ass",
+"desc": "It has thin black stripes on its white legs.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Critically Endangered"
+],
+"Continents": [
+"Africa"
+],
+"Biomes": [
+"Desert"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Arid Animal Pack"
+]
+},
+{
+"name": "Southern White Rhinoceros",
+"desc": "Its front horn is much longer than the rear horn.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Near Threatened"
+],
+"Continents": [
+"Africa"
+],
+"Biomes": [
+"Grassland"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Africa Pack"
+]
+},
+{
+"name": "Spectacled Bear",
+"desc": "The spectacled bear is the last surviving short-faced bear.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Vulnerable"
+],
+"Continents": [
+"South America"
+],
+"Biomes": [
+"Tropical",
+"Tundra",
+"Grassland",
+"Taiga"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Zookeepers Animal Pack"
+]
+},
+{
+"name": "Spectacled Flying Fox",
+"desc": "It is highly social and may become distressed if kept alone.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Endangered"
+],
+"Continents": [
+"Oceania"
+],
+"Biomes": [
+"Tropical"
+],
+"Housing": [
+"Exhibit"
+],
+"Added In": [
+"Oceania Pack"
+]
+},
+{
+"name": "Spotted Hyena",
+"desc": "Its laugh is a distress call it makes when chased or attacked.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Least Concern"
+],
+"Continents": [
+"Africa"
+],
+"Biomes": [
+"Grassland"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Base Game"
+]
+},
+{
+"name": "Springbok",
+"desc": "Springboks live in herds with a flexible social structure.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Least Concern"
+],
+"Continents": [
+"Africa"
+],
+"Biomes": [
+"Grassland",
+"Desert"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Base Game"
+]
+},
+{
+"name": "Striped Hyena",
+"desc": "The striped hyena is both a generalist predator and a scavenger.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Near Threatened"
+],
+"Continents": [
+"Africa",
+"Asia"
+],
+"Biomes": [
+"Grassland",
+"Tropical",
+"Desert",
+"Temperate"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Grasslands Animal Pack"
+]
+},
+{
+"name": "Striped Skunk",
+"desc": "The striped skunk is usually solitary, pairing temporarily during mating season.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Least Concern"
+],
+"Continents": [
+"North America"
+],
+"Biomes": [
+"Temperate",
+"Grassland",
+"Taiga"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Twilight Pack"
+]
+},
+{
+"name": "Sun Bear",
+"desc": "The sun bear is the smallest bear species.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Vulnerable"
+],
+"Continents": [
+"Asia"
+],
+"Biomes": [
+"Tropical",
+"Temperate",
+"Grassland"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Southeast Asia Animal Pack"
+]
+},
+{
+"name": "Takin",
+"desc": "Takins are slow runners but excellent climbers.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Vulnerable"
+],
+"Continents": [
+"Asia"
+],
+"Biomes": [
+"Taiga",
+"Grassland",
+"Tropical",
+"Temperate"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Eurasia Animal Pack"
+]
+},
+{
+"name": "Tamworth Pig",
+"desc": "Tamworth pigs are a hardy domestic breed with a solid red coat.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Domesticated"
+],
+"Continents": [
+"Europe"
+],
+"Biomes": [
+"Temperate",
+"Grassland",
+"Taiga"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Barnyard Animal Pack"
+]
+},
+{
+"name": "Thomson's Gazelle",
+"desc": "Thomson's gazelles rely on speed to escape predators.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Least Concern"
+],
+"Continents": [
+"Africa"
+],
+"Biomes": [
+"Grassland"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Deluxe Upgrade"
+]
+},
+{
+"name": "Timber Wolf",
+"desc": "Timber wolves are social animals that live in family groups.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Least Concern"
+],
+"Continents": [
+"Europe",
+"North America",
+"Asia"
+],
+"Biomes": [
+"Temperate",
+"Taiga",
+"Tundra"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Base Game"
+]
+},
+{
+"name": "West African Lion",
+"desc": "Lions live in prides, where cubs are raised within the group.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Critically Endangered"
+],
+"Continents": [
+"Africa"
+],
+"Biomes": [
+"Grassland"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Base Game"
+]
+},
+{
+"name": "Western Chimpanzee",
+"desc": "Chimpanzees are among humans' closest living relatives.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Critically Endangered"
+],
+"Continents": [
+"Africa"
+],
+"Biomes": [
+"Tropical"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Base Game"
+]
+},
+{
+"name": "Western Lowland Gorilla",
+"desc": "Gorillas are the largest primate species.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Critically Endangered"
+],
+"Continents": [
+"Africa"
+],
+"Biomes": [
+"Tropical"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Base Game"
+]
+},
+{
+"name": "White-Faced Saki",
+"desc": "Male white-faced sakis have black back and tail fur framed by white facial hair.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Least Concern"
+],
+"Continents": [
+"South America"
+],
+"Biomes": [
+"Tropical"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Americas Animal Pack"
+]
+},
+{
+"name": "Wild Boar",
+"desc": "If a mother dies before her piglets mature, other sows may adopt them.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Least Concern"
+],
+"Continents": [
+"Europe",
+"Asia",
+"Africa"
+],
+"Biomes": [
+"Temperate",
+"Grassland",
+"Taiga",
+"Tropical",
+"Desert"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Eurasia Animal Pack"
+]
+},
+{
+"name": "Wild Water Buffalo",
+"desc": "Wild water buffaloes live in herds organized into matriarchal family groups.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Endangered"
+],
+"Continents": [
+"Asia"
+],
+"Biomes": [
+"Aquatic",
+"Tropical",
+"Grassland"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Wetlands Animal Pack"
+]
+},
+{
+"name": "Wisent",
+"desc": "Wisent have a shaggy brown coat over their large heads, shoulders, and forequarters.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Near Threatened"
+],
+"Continents": [
+"Europe",
+"Asia"
+],
+"Biomes": [
+"Grassland",
+"Taiga",
+"Temperate"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Eurasia Animal Pack"
+]
+},
+{
+"name": "Wolverine",
+"desc": "Wolverines live alone except for mothers with their kits.",
+"Animal Group": [
+"Mammal"
+],
+"Conservation Status": [
+"Near Threatened"
+],
+"Continents": [
+"Europe",
+"North America",
+"Asia"
+],
+"Biomes": [
+"Taiga",
+"Tundra"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Eurasia Animal Pack"
+]
+},
+{
+"name": "African Penguin",
+"desc": "Pink patches around its eyes help it regulate body temperature.",
+"Animal Group": [
+"Bird"
+],
+"Conservation Status": [
+"Endangered"
+],
+"Continents": [
+"Africa"
+],
+"Biomes": [
+"Aquatic",
+"Desert"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Africa Pack"
+]
+},
+{
+"name": "American Flamingo",
+"desc": "It uses its specially shaped beak to filter food from mud.",
+"Animal Group": [
+"Bird"
+],
+"Conservation Status": [
+"Least Concern"
+],
+"Continents": [
+"North America",
+"Central America",
+"South America"
+],
+"Biomes": [
+"Tropical",
+"Aquatic",
+"Grassland",
+"Temperate"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Americas Animal Pack"
+]
+},
+{
+"name": "Common Ostrich",
+"desc": "The common ostrich is the largest bird species.",
+"Animal Group": [
+"Bird"
+],
+"Conservation Status": [
+"Least Concern"
+],
+"Continents": [
+"Africa"
+],
+"Biomes": [
+"Grassland",
+"Desert"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Base Game"
+]
+},
+{
+"name": "Emu",
+"desc": "The emu has long, shaggy brown feathers and strong gray legs.",
+"Animal Group": [
+"Bird"
+],
+"Conservation Status": [
+"Least Concern"
+],
+"Continents": [
+"Oceania"
+],
+"Biomes": [
+"Grassland",
+"Desert",
+"Tropical",
+"Temperate"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Grasslands Animal Pack"
+]
+},
+{
+"name": "Greater Flamingo",
+"desc": "Greater flamingos stir mud with their beaks to filter out food.",
+"Animal Group": [
+"Bird"
+],
+"Conservation Status": [
+"Least Concern"
+],
+"Continents": [
+"Africa",
+"Asia",
+"Europe"
+],
+"Biomes": [
+"Aquatic",
+"Tropical",
+"Grassland",
+"Temperate"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Base Game"
+]
+},
+{
+"name": "Greater Rhea",
+"desc": "The greater rhea is a large flightless bird with gray-brown plumage.",
+"Animal Group": [
+"Bird"
+],
+"Conservation Status": [
+"Near Threatened"
+],
+"Continents": [
+"South America"
+],
+"Biomes": [
+"Grassland",
+"Temperate"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Americas Animal Pack"
+]
+},
+{
+"name": "Indian Peafowl",
+"desc": "Male peafowl fan their eye-spotted tail feathers to impress females and deter rivals.",
+"Animal Group": [
+"Bird"
+],
+"Conservation Status": [
+"Least Concern"
+],
+"Continents": [
+"Asia"
+],
+"Biomes": [
+"Tropical",
+"Temperate",
+"Grassland"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Base Game"
+]
+},
+{
+"name": "King Penguin",
+"desc": "Its orange cheek markings match a bright stripe across the neck.",
+"Animal Group": [
+"Bird"
+],
+"Conservation Status": [
+"Least Concern"
+],
+"Continents": [
+"Antarctica",
+"South America"
+],
+"Biomes": [
+"Aquatic",
+"Tundra"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Aquatic Pack"
+]
+},
+{
+"name": "Little Penguin",
+"desc": "Little penguins use their individual calls to find their mates.",
+"Animal Group": [
+"Bird"
+],
+"Conservation Status": [
+"Least Concern"
+],
+"Continents": [
+"Oceania"
+],
+"Biomes": [
+"Aquatic",
+"Temperate",
+"Grassland"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Oceania Pack"
+]
+},
+{
+"name": "Mute Swan",
+"desc": "Its red-orange bill is bordered by black markings.",
+"Animal Group": [
+"Bird"
+],
+"Conservation Status": [
+"Least Concern"
+],
+"Continents": [
+"Europe",
+"Asia"
+],
+"Biomes": [
+"Aquatic",
+"Temperate"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Eurasia Animal Pack"
+]
+},
+{
+"name": "North Island Brown Kiwi",
+"desc": "Male kiwis incubate the eggs.",
+"Animal Group": [
+"Bird"
+],
+"Conservation Status": [
+"Vulnerable"
+],
+"Continents": [
+"Oceania"
+],
+"Biomes": [
+"Temperate"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Oceania Pack"
+]
+},
+{
+"name": "Red-Crowned Crane",
+"desc": "Some red-crowned cranes migrate seasonally while others remain year-round residents.",
+"Animal Group": [
+"Bird"
+],
+"Conservation Status": [
+"Vulnerable"
+],
+"Continents": [
+"Asia"
+],
+"Biomes": [
+"Aquatic",
+"Taiga",
+"Tundra",
+"Temperate"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Wetlands Animal Pack"
+]
+},
+{
+"name": "Southern Cassowary",
+"desc": "It has a distinctive casque on its head and a bright blue throat.",
+"Animal Group": [
+"Bird"
+],
+"Conservation Status": [
+"Least Concern"
+],
+"Continents": [
+"Oceania",
+"Asia"
+],
+"Biomes": [
+"Tropical"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Australia Pack"
+]
+},
+{
+"name": "Sussex Chicken",
+"desc": "Its neck and tail feathers are darker than its body plumage.",
+"Animal Group": [],
+"Conservation Status": [
+"Domesticated"
+],
+"Continents": [
+"Europe"
+],
+"Biomes": [
+"Temperate",
+"Grassland",
+"Tropical",
+"Taiga"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Barnyard Animal Pack"
+]
+},
+{
+"name": "African Spurred Tortoise",
+"desc": "It digs burrows into cooler, damp soil and retreats there on hot days.",
+"Animal Group": [
+"Reptile"
+],
+"Conservation Status": [
+"Endangered"
+],
+"Continents": [
+"Africa"
+],
+"Biomes": [
+"Grassland",
+"Desert"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Zookeepers Animal Pack"
+]
+},
+{
+"name": "Aldabra Giant Tortoise",
+"desc": "Aldabra giant tortoises can live for centuries.",
+"Animal Group": [
+"Reptile"
+],
+"Conservation Status": [
+"Vulnerable"
+],
+"Continents": [
+"Africa"
+],
+"Biomes": [
+"Tropical"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Base Game"
+]
+},
+{
+"name": "American Alligator",
+"desc": "Its broad, rounded head has teeth that can protrude outside the mouth.",
+"Animal Group": [
+"Reptile"
+],
+"Conservation Status": [
+"Least Concern"
+],
+"Continents": [
+"North America"
+],
+"Biomes": [
+"Aquatic",
+"Temperate"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"North America Animal Pack"
+]
+},
+{
+"name": "Asian Water Monitor",
+"desc": "Its body is covered in yellow and brown reticulated markings.",
+"Animal Group": [
+"Reptile"
+],
+"Conservation Status": [
+"Least Concern"
+],
+"Continents": [
+"Asia"
+],
+"Biomes": [
+"Tropical",
+"Grassland",
+"Aquatic"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Tropical Pack"
+]
+},
+{
+"name": "Boa Constrictor",
+"desc": "Boa constrictors are solitary except when mating or fighting over mates.",
+"Animal Group": [
+"Reptile"
+],
+"Conservation Status": [
+"Least Concern"
+],
+"Continents": [
+"South America",
+"Central America"
+],
+"Biomes": [
+"Tropical",
+"Grassland"
+],
+"Housing": [
+"Exhibit"
+],
+"Added In": [
+"Base Game"
+]
+},
+{
+"name": "Common Death Adder",
+"desc": "The common death adder hides under leaf litter while it waits for prey.",
+"Animal Group": [
+"Reptile"
+],
+"Conservation Status": [
+"Least Concern"
+],
+"Continents": [
+"Oceania"
+],
+"Biomes": [
+"Grassland",
+"Temperate"
+],
+"Housing": [
+"Exhibit"
+],
+"Added In": [
+"Base Game"
+]
+},
+{
+"name": "Cuvier's Dwarf Caiman",
+"desc": "Its appearance changes as it matures.",
+"Animal Group": [
+"Reptile"
+],
+"Conservation Status": [
+"Least Concern"
+],
+"Continents": [
+"South America"
+],
+"Biomes": [
+"Aquatic",
+"Tropical",
+"Temperate",
+"Grassland"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Aquatic Pack"
+]
+},
+{
+"name": "Desert Horned Viper",
+"desc": "Its venom can cause swelling and bleeding in humans.",
+"Animal Group": [
+"Reptile"
+],
+"Conservation Status": [
+"Least Concern"
+],
+"Continents": [
+"Africa",
+"Asia"
+],
+"Biomes": [
+"Desert"
+],
+"Housing": [
+"Exhibit"
+],
+"Added In": [
+"Arid Animal Pack"
+]
+},
+{
+"name": "Diamondback Terrapin",
+"desc": "Its shell has interlocking diamond-shaped patterns.",
+"Animal Group": [
+"Reptile"
+],
+"Conservation Status": [
+"Vulnerable"
+],
+"Continents": [
+"North America"
+],
+"Biomes": [
+"Aquatic",
+"Temperate"
+],
+"Housing": [
+"Exhibit"
+],
+"Added In": [
+"Aquatic Pack"
+]
+},
+{
+"name": "Eastern Blue Tongued Lizard",
+"desc": "The young are independent from birth.",
+"Animal Group": [
+"Reptile"
+],
+"Conservation Status": [
+"Least Concern"
+],
+"Continents": [
+"Oceania"
+],
+"Biomes": [
+"Grassland",
+"Temperate",
+"Tropical"
+],
+"Housing": [
+"Exhibit"
+],
+"Added In": [
+"Australia Pack"
+]
+},
+{
+"name": "Eastern Brown Snake",
+"desc": "Adult males are solitary, while females may gather after laying eggs.",
+"Animal Group": [
+"Reptile"
+],
+"Conservation Status": [
+"Least Concern"
+],
+"Continents": [
+"Oceania"
+],
+"Biomes": [
+"Desert",
+"Grassland",
+"Temperate"
+],
+"Housing": [
+"Exhibit"
+],
+"Added In": [
+"Base Game"
+]
+},
+{
+"name": "Galápagos Giant Tortoise",
+"desc": "It can have a saddleback or dome-shaped shell.",
+"Animal Group": [
+"Reptile"
+],
+"Conservation Status": [
+"Vulnerable"
+],
+"Continents": [
+"South America"
+],
+"Biomes": [
+"Tropical"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Base Game"
+]
+},
+{
+"name": "Gharial",
+"desc": "Males develop a bulbous growth on the snout called a ghara.",
+"Animal Group": [
+"Reptile"
+],
+"Conservation Status": [
+"Critically Endangered"
+],
+"Continents": [
+"Asia"
+],
+"Biomes": [
+"Aquatic",
+"Tropical",
+"Temperate"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Base Game"
+]
+},
+{
+"name": "Gila Monster",
+"desc": "It delivers venom by biting and chewing rather than injecting it like a snake.",
+"Animal Group": [
+"Reptile"
+],
+"Conservation Status": [
+"Near Threatened"
+],
+"Continents": [
+"North America"
+],
+"Biomes": [
+"Desert"
+],
+"Housing": [
+"Exhibit"
+],
+"Added In": [
+"Base Game"
+]
+},
+{
+"name": "Green Iguana",
+"desc": "Green iguanas are excellent swimmers and use their strong tails to move through water.",
+"Animal Group": [
+"Reptile"
+],
+"Conservation Status": [
+"Least Concern"
+],
+"Continents": [
+"South America",
+"Central America"
+],
+"Biomes": [
+"Tropical",
+"Grassland"
+],
+"Housing": [
+"Exhibit"
+],
+"Added In": [
+"Base Game"
+]
+},
+{
+"name": "Hermann's Tortoise",
+"desc": "Hermann's tortoises hibernate during part of the year.",
+"Animal Group": [
+"Reptile"
+],
+"Conservation Status": [
+"Vulnerable"
+],
+"Continents": [
+"Europe"
+],
+"Biomes": [
+"Grassland",
+"Temperate"
+],
+"Housing": [
+"Exhibit"
+],
+"Added In": [
+"Eurasia Animal Pack"
+]
+},
+{
+"name": "Komodo Dragon",
+"desc": "Komodo dragons ambush prey by lying in wait and striking at the throat.",
+"Animal Group": [
+"Reptile"
+],
+"Conservation Status": [
+"Endangered"
+],
+"Continents": [
+"Asia"
+],
+"Biomes": [
+"Grassland",
+"Tropical"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Deluxe Upgrade"
+]
+},
+{
+"name": "Lesser Antillean Iguana",
+"desc": "Lesser Antillean iguanas lack a large rounded scale on the cheek that green iguanas have.",
+"Animal Group": [
+"Reptile"
+],
+"Conservation Status": [
+"Critically Endangered"
+],
+"Continents": [
+"South America",
+"Central America"
+],
+"Biomes": [
+"Tropical"
+],
+"Housing": [
+"Exhibit"
+],
+"Added In": [
+"Base Game"
+]
+},
+{
+"name": "Nile Monitor",
+"desc": "Nile monitors are solitary animals and prefer to be alone.",
+"Animal Group": [
+"Reptile"
+],
+"Conservation Status": [
+"Least Concern"
+],
+"Continents": [
+"Africa"
+],
+"Biomes": [
+"Tropical",
+"Grassland"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Base Game"
+]
+},
+{
+"name": "Puff Adder",
+"desc": "Puff adders are solitary except when males search for mates.",
+"Animal Group": [
+"Reptile"
+],
+"Conservation Status": [
+"Least Concern"
+],
+"Continents": [
+"Africa",
+"Asia"
+],
+"Biomes": [
+"Grassland"
+],
+"Housing": [
+"Exhibit"
+],
+"Added In": [
+"Base Game"
+]
+},
+{
+"name": "Saltwater Crocodile",
+"desc": "Male saltwater crocodiles grow much larger than females.",
+"Animal Group": [
+"Reptile"
+],
+"Conservation Status": [
+"Least Concern"
+],
+"Continents": [
+"Oceania",
+"Asia"
+],
+"Biomes": [
+"Aquatic",
+"Tropical"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Base Game"
+]
+},
+{
+"name": "Spectacled Caiman",
+"desc": "A bony ridge between its eyes gives it the appearance of wearing spectacles.",
+"Animal Group": [
+"Reptile"
+],
+"Conservation Status": [
+"Least Concern"
+],
+"Continents": [
+"South America"
+],
+"Biomes": [
+"Aquatic",
+"Tropical",
+"Grassland"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Wetlands Animal Pack"
+]
+},
+{
+"name": "Western Diamondback Rattlesnake",
+"desc": "These rattlesnakes are solitary and meet mainly to mate.",
+"Animal Group": [
+"Reptile"
+],
+"Conservation Status": [
+"Least Concern"
+],
+"Continents": [
+"North America",
+"Central America"
+],
+"Biomes": [
+"Desert",
+"Grassland",
+"Temperate"
+],
+"Housing": [
+"Exhibit"
+],
+"Added In": [
+"Base Game"
+]
+},
+{
+"name": "Yellow Anaconda",
+"desc": "Yellow anacondas hunt a range of small and medium-sized animals.",
+"Animal Group": [],
+"Conservation Status": [
+"Least Concern"
+],
+"Continents": [
+"South America"
+],
+"Biomes": [
+"Tropical",
+"Aquatic"
+],
+"Housing": [
+"Exhibit"
+],
+"Added In": [
+"Base Game"
+]
+},
+{
+"name": "Common Wombat",
+"desc": "Wombats may share burrow systems but generally avoid close contact.",
+"Animal Group": [
+"Marsupial"
+],
+"Conservation Status": [
+"Least Concern"
+],
+"Continents": [
+"Oceania"
+],
+"Biomes": [
+"Grassland",
+"Temperate"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Twilight Pack"
+]
+},
+{
+"name": "Koala",
+"desc": "Koalas are tree-dwelling marsupials with dexterous claws for gripping branches.",
+"Animal Group": [
+"Marsupial"
+],
+"Conservation Status": [
+"Vulnerable"
+],
+"Continents": [
+"Oceania"
+],
+"Biomes": [
+"Tropical",
+"Temperate"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Australia Pack"
+]
+},
+{
+"name": "Quokka",
+"desc": "Its small jaws and protruding teeth make the quokka look like it is smiling.",
+"Animal Group": [
+"Marsupial"
+],
+"Conservation Status": [
+"Vulnerable"
+],
+"Continents": [
+"Oceania"
+],
+"Biomes": [
+"Grassland"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Oceania Pack"
+]
+},
+{
+"name": "Red Kangaroo",
+"desc": "The red kangaroo is the largest kangaroo species.",
+"Animal Group": [
+"Marsupial"
+],
+"Conservation Status": [
+"Least Concern"
+],
+"Continents": [
+"Oceania"
+],
+"Biomes": [
+"Grassland",
+"Desert"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Australia Pack"
+]
+},
+{
+"name": "Red-Necked Wallaby",
+"desc": "Its gray coat has a red-brown tinge, especially around the neck.",
+"Animal Group": [
+"Marsupial"
+],
+"Conservation Status": [
+"Least Concern"
+],
+"Continents": [
+"Oceania"
+],
+"Biomes": [
+"Grassland",
+"Temperate"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Grasslands Animal Pack"
+]
+},
+{
+"name": "Tasmanian Devil",
+"desc": "Tasmanian devils store fat reserves in their tails.",
+"Animal Group": [],
+"Conservation Status": [
+"Endangered"
+],
+"Continents": [
+"Oceania"
+],
+"Biomes": [
+"Temperate"
+],
+"Housing": [
+"Habitat"
+],
+"Added In": [
+"Oceania Pack"
+]
+},
+{
+"name": "American Bullfrog",
+"desc": "Bullfrogs tolerate each other when they have enough space.",
+"Animal Group": [
+"Amphibian"
+],
+"Conservation Status": [
+"Least Concern"
+],
+"Continents": [
+"North America"
+],
+"Biomes": [
+"Aquatic",
+"Temperate"
+],
+"Housing": [
+"Exhibit"
+],
+"Added In": [
+"North America Animal Pack"
+]
+},
+{
+"name": "Axolotl",
+"desc": "Axolotls keep their feathery external gills as adults.",
+"Animal Group": [
+"Amphibian"
+],
+"Conservation Status": [
+"Critically Endangered"
+],
+"Continents": [
+"North America"
+],
+"Biomes": [
+"Aquatic",
+"Desert"
+],
+"Housing": [
+"Exhibit"
+],
+"Added In": [
+"Conservation Pack"
+]
+},
+{
+"name": "Danube Crested Newt",
+"desc": "These newts are mostly solitary and have no special social needs.",
+"Animal Group": [
+"Amphibian"
+],
+"Conservation Status": [
+"Least Concern"
+],
+"Continents": [
+"Europe"
+],
+"Biomes": [
+"Aquatic",
+"Temperate"
+],
+"Housing": [
+"Exhibit"
+],
+"Added In": [
+"Wetlands Animal Pack"
+]
+},
+{
+"name": "Fire Salamander",
+"desc": "Adult fire salamanders cannot swim, though their larvae live in water.",
+"Animal Group": [
+"Amphibian"
+],
+"Conservation Status": [
+"Vulnerable"
+],
+"Continents": [
+"Europe"
+],
+"Biomes": [
+"Temperate"
+],
+"Housing": [
+"Exhibit"
+],
+"Added In": [
+"Europe Pack"
+]
+},
+{
+"name": "Golden Poison Frog",
+"desc": "Its bright color warns predators that its skin is highly toxic.",
+"Animal Group": [
+"Amphibian"
+],
+"Conservation Status": [
+"Endangered"
+],
+"Continents": [
+"South America"
+],
+"Biomes": [
+"Tropical"
+],
+"Housing": [
+"Exhibit"
+],
+"Added In": [
+"Base Game"
+]
+},
+{
+"name": "Goliath Frog",
+"desc": "Goliath frogs are solitary and interact mainly to mate.",
+"Animal Group": [
+"Amphibian"
+],
+"Conservation Status": [
+"Endangered"
+],
+"Continents": [
+"Africa"
+],
+"Biomes": [
+"Aquatic",
+"Tropical"
+],
+"Housing": [
+"Exhibit"
+],
+"Added In": [
+"Base Game"
+]
+},
+{
+"name": "Lehmann's Poison Frog",
+"desc": "Its tadpoles become independent froglets.",
+"Animal Group": [
+"Amphibian"
+],
+"Conservation Status": [
+"Critically Endangered"
+],
+"Continents": [
+"South America"
+],
+"Biomes": [
+"Tropical"
+],
+"Housing": [
+"Exhibit"
+],
+"Added In": [
+"Base Game"
+]
+},
+{
+"name": "Red-Eyed Tree Frog",
+"desc": "Its bright red eyes may startle predators when it opens them.",
+"Animal Group": [],
+"Conservation Status": [
+"Least Concern"
+],
+"Continents": [
+"South America",
+"North America"
+],
+"Biomes": [
+"Tropical"
+],
+"Housing": [
+"Exhibit"
+],
+"Added In": [
+"South America Pack"
+]
+},
+{
+"name": "Cloudless Sulphur",
+"desc": "Cloudless sulphur butterflies migrate to warmer areas for the winter.",
+"Animal Group": [
+"Insect"
+],
+"Conservation Status": [
+"Least Concern"
+],
+"Continents": [
+"North America",
+"South America"
+],
+"Biomes": [
+"Temperate",
+"Grassland",
+"Taiga"
+],
+"Housing": [
+"Exhibit"
+],
+"Added In": [
+"Grasslands Animal Pack"
+]
+},
+{
+"name": "European Peacock",
+"desc": "The peacock butterfly can make a hissing sound by rubbing its wings together.",
+"Animal Group": [
+"Insect"
+],
+"Conservation Status": [
+"Least Concern"
+],
+"Continents": [
+"Europe",
+"Asia"
+],
+"Biomes": [
+"Temperate",
+"Grassland"
+],
+"Housing": [
+"Exhibit"
+],
+"Added In": [
+"Grasslands Animal Pack"
+]
+},
+{
+"name": "Giant Burrowing Cockroach",
+"desc": "It digs burrows in sandy soil.",
+"Animal Group": [
+"Insect"
+],
+"Conservation Status": [
+"Data Deficient"
+],
+"Continents": [
+"Oceania"
+],
+"Biomes": [
+"Temperate"
+],
+"Housing": [
+"Exhibit"
+],
+"Added In": [
+"Base Game"
+]
+},
+{
+"name": "Giant Malaysian Leaf Insect",
+"desc": "Its leaf-like body helps it blend with foliage, and it often stays still.",
+"Animal Group": [
+"Insect"
+],
+"Conservation Status": [
+"Data Deficient"
+],
+"Continents": [
+"Asia"
+],
+"Biomes": [
+"Tropical"
+],
+"Housing": [
+"Exhibit"
+],
+"Added In": [
+"Southeast Asia Animal Pack"
+]
+},
+{
+"name": "Goliath Beetle",
+"desc": "The Goliath beetle is among the largest and heaviest beetles.",
+"Animal Group": [
+"Insect"
+],
+"Conservation Status": [
+"Data Deficient"
+],
+"Continents": [
+"Africa"
+],
+"Biomes": [
+"Tropical",
+"Grassland"
+],
+"Housing": [
+"Exhibit"
+],
+"Added In": [
+"Base Game"
+]
+},
+{
+"name": "Malabar Rose",
+"desc": "Malabar rose butterflies are usually solitary but may gather in pairs.",
+"Animal Group": [
+"Insect"
+],
+"Conservation Status": [
+"Endangered"
+],
+"Continents": [
+"Asia"
+],
+"Biomes": [
+"Tropical"
+],
+"Housing": [
+"Exhibit"
+],
+"Added In": [
+"Free Update"
+]
+},
+{
+"name": "Menelaus Blue Morpho",
+"desc": "Its bright blue and turquoise wings have black borders and white spots.",
+"Animal Group": [
+"Insect"
+],
+"Conservation Status": [
+"Data Deficient"
+],
+"Continents": [
+"South America"
+],
+"Biomes": [
+"Grassland",
+"Tropical"
+],
+"Housing": [
+"Exhibit"
+],
+"Added In": [
+"Grasslands Animal Pack"
+]
+},
+{
+"name": "Monarch",
+"desc": "Monarchs have orange-red wings marked with black veins and white spots.",
+"Animal Group": [
+"Insect"
+],
+"Conservation Status": [
+"Endangered"
+],
+"Continents": [
+"North America",
+"South America",
+"Asia"
+],
+"Biomes": [
+"Temperate",
+"Grassland",
+"Tropical"
+],
+"Housing": [
+"Exhibit"
+],
+"Added In": [
+"Grasslands Animal Pack"
+]
+},
+{
+"name": "Old World Swallowtail",
+"desc": "Its hindwings have extended tails with red eyespots.",
+"Animal Group": [
+"Insect"
+],
+"Conservation Status": [
+"Least Concern"
+],
+"Continents": [
+"Europe",
+"Asia",
+"North America"
+],
+"Biomes": [
+"Temperate",
+"Grassland",
+"Taiga"
+],
+"Housing": [
+"Exhibit"
+],
+"Added In": [
+"Grasslands Animal Pack"
+]
+},
+{
+"name": "Sacred Scarab Beetle",
+"desc": "It uses projections on its head and legs to shape dung into nesting balls.",
+"Animal Group": [
+"Insect"
+],
+"Conservation Status": [
+"Data Deficient"
+],
+"Continents": [
+"Africa",
+"Europe",
+"Asia"
+],
+"Biomes": [
+"Desert"
+],
+"Housing": [
+"Exhibit"
+],
+"Added In": [
+"Africa Pack"
+]
+},
+{
+"name": "Titan Beetle",
+"desc": "Its robust mandibles can snap twigs.",
+"Animal Group": [],
+"Conservation Status": [
+"Data Deficient"
+],
+"Continents": [
+"South America"
+],
+"Biomes": [
+"Tropical"
+],
+"Housing": [
+"Exhibit"
+],
+"Added In": [
+"Base Game"
+]
+},
+{
+"name": "Brazilian Salmon Pink Tarantula",
+"desc": "It is solitary and may become aggressive if kept too close to others.",
+"Animal Group": [
+"Arachnid"
+],
+"Conservation Status": [
+"Data Deficient"
+],
+"Continents": [
+"South America"
+],
+"Biomes": [
+"Tropical"
+],
+"Housing": [
+"Exhibit"
+],
+"Added In": [
+"Base Game"
+]
+},
+{
+"name": "Brazilian Wandering Spider",
+"desc": "It hunts at night instead of building a web.",
+"Animal Group": [
+"Arachnid"
+],
+"Conservation Status": [
+"Data Deficient"
+],
+"Continents": [
+"South America"
+],
+"Biomes": [
+"Tropical"
+],
+"Housing": [
+"Exhibit"
+],
+"Added In": [
+"Base Game"
+]
+},
+{
+"name": "Giant Desert Hairy Scorpion",
+"desc": "It hides under sand or rocks and ambushes prey.",
+"Animal Group": [
+"Arachnid"
+],
+"Conservation Status": [
+"Data Deficient"
+],
+"Continents": [
+"North America"
+],
+"Biomes": [
+"Desert"
+],
+"Housing": [
+"Exhibit"
+],
+"Added In": [
+"Base Game"
+]
+},
+{
+"name": "Giant Forest Scorpion",
+"desc": "These scorpions are solitary and interact mainly to mate.",
+"Animal Group": [
+"Arachnid"
+],
+"Conservation Status": [
+"Data Deficient"
+],
+"Continents": [
+"Asia"
+],
+"Biomes": [
+"Tropical"
+],
+"Housing": [
+"Exhibit"
+],
+"Added In": [
+"Base Game"
+]
+},
+{
+"name": "Goliath Birdeater",
+"desc": "Goliath birdeaters are solitary and come together for mating.",
+"Animal Group": [
+"Arachnid"
+],
+"Conservation Status": [
+"Data Deficient"
+],
+"Continents": [
+"South America"
+],
+"Biomes": [
+"Tropical"
+],
+"Housing": [
+"Exhibit"
+],
+"Added In": [
+"Base Game"
+]
+},
+{
+"name": "Mexican Red Knee Tarantula",
+"desc": "It is solitary and may be aggressive toward tarantulas kept too close.",
+"Animal Group": [],
+"Conservation Status": [
+"Vulnerable"
+],
+"Continents": [
+"Central America"
+],
+"Biomes": [
+"Tropical",
+"Desert",
+"Temperate"
+],
+"Housing": [
+"Exhibit"
+],
+"Added In": [
+"Base Game"
+]
+},
+{
+"name": "Amazonian Giant Centipede",
+"desc": "It is solitary and should be kept alone.",
+"Animal Group": [],
+"Conservation Status": [
+"Data Deficient"
+],
+"Continents": [
+"South America"
+],
+"Biomes": [
+"Tropical"
+],
+"Housing": [
+"Exhibit"
+],
+"Added In": [
+"Base Game"
+]
+},
+{
+"name": "Giant Tiger Land Snail",
+"desc": "Giant tiger land snails tolerate others nearby despite not living in groups.",
+"Animal Group": [
+"Gastropod"
+],
+"Conservation Status": [
+"Data Deficient"
+],
+"Continents": [
+"Africa"
+],
+"Biomes": [
+"Tropical",
+"Grassland"
+],
+"Housing": [
+"Exhibit"
+],
+"Added In": [
+"Base Game"
+]
+}
+]

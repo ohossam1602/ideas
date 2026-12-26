@@ -1,0 +1,18 @@
+ADDRESS: https://store.steampowered.com/api/appdetails?appids=594330&cc=us&filters=price_overview
+READ ON: 2026-12-25
+
+{
+ "594330": {
+  "success": true,
+  "data": {
+   "price_overview": {
+    "currency": "USD",
+    "initial": 3499,
+    "final": 2099,
+    "discount_percent": 40,
+    "initial_formatted": "$34.99",
+    "final_formatted": "$20.99"
+   }
+  }
+ }
+}

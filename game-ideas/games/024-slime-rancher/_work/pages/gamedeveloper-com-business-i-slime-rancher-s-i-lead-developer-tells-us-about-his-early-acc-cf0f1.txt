@@ -1,0 +1,133 @@
+ADDRESS: https://gamedeveloper.com/business/-i-slime-rancher-s-i-lead-developer-tells-us-about-his-early-access-success
+READ ON: 2026-12-25
+
+# Slime Rancher's lead developer tells us about his Early Access success
+
+- Business
+- News
+
+# Slime Rancher's lead developer tells us about his Early Access success
+
+We chatted with the lead developer of Slime Rancher to learn about the game's design and Early Access adventures.
+
+Bryant Francis,Senior Editor,GameDeveloper.com
+August 11, 2017
+
+schedule3 Min Read
+
+expand_content
+
+A couple weeks ago, Slime Rancher plorted its way out of Steam Early Access (and the Xbox Preview program) and into our hearts. Since it’s been a while since we talked to the game’s lead developer, Nick Popovich, we decided to invite him onto the Gamasutra Twitch channel for a conversation about the art and business of ranching slimes.
+
+We’ve had a lot of opportunity to talk to developers who’ve used Early Access and similar programs over the last few months, and it was really enlightening to hear Popovich give some solid insight into what worked for developer Monomi Park.
+
+You can watch our full conversation with Popovich up above, but just in case you’re trying to ranch some slimes yourself right now, we’ve collected a few plorts of wisdom for your consumption below.
+
+Open development doesn’t mean sharing everything with your players
+
+Popovich and his colleagues have had a lot of prior experience working in the live games business, which led them to develop Slime Rancher as though it were an MMO experience rather than a single-player one. This meant that Monomi Park spent a lot of time updating players about what features were coming down the pipe, but Popovich argues it was important to not tell players about ALL upcoming features in order to manage expectations.
+
+There are two reasons to adopt this tactic, as Popovich told us. The first is that pleasant surprises become a natural part of your development cycle, and the second is that it helps manage expectations for features whose development may take more or less time than you expected (Or manifest different results than what you predicted).
+
+Solid prototyping advice, and ways to do early testing
+
+Later in our talk, Popovich retread some of the ground he covered in his GDC Postmortem of Slime Rancher in order to explain the specific prototyping process that Monomi Park uses. To sum it up, Popovich says it’s important to build the one core “fun” part of your game as quickly as possible (think the Portal gun from Portal or Mario’s jump), and to test your game with friends and newcomers, asking both of them if they think the game is ready to be sold, based on its current state of existence.
+
+Even if you know the game is far from ready to hit Steam, Popovich explained that those two feedback sets will help you understand where to go next in development.
+
+The importance of “home”
+
+As Gamasutra editor-in-chief Kris Graft has noted multiple times, Slime Rancher’s environment is just a nice place to exist in. Popovich replied that there’s actually a lot of thought put into the game’s pleasantness, to try and create an environment he calls “home” in video games.
+
+But to clarify this, “home” for Popovich isn’t just the ranch area that anchors the Slime Rancher experience, it’s the core exploration and farming loop that’s inspired by games like Diablo and Destiny. In those games, he argues that one reason players find them so comforting is that the basic quest/grinding system is so pleasant to just exist in, and lets players idly engage in a game’s mechanics while preparing for a larger experience in those games or another game.
+
+For more developer interviews, editor roundtables and gameplay commentary, be sure to follow the Gamasutra Twitch channel.
+
+## About the Author
+
+Bryant Francis
+
+Senior Editor, GameDeveloper.com
+
+Bryant Francis is a writer, journalist, and narrative designer based in Boston, MA. He currently writes for Game Developer, a leading B2B publication for the video game industry. His credits include Proxy Studios' 4X strategy game Zephon, Iron Anchor Studios' Down With The Ship, and Amplitude Studio's 2017 game Endless Space 2.
+
+See more from Bryant Francischevron_right
+
+## Daily news, dev blogs, and stories from Game Developer straight to your inbox
+
+### Latest News
+More Newschevron_right
+
+Business
+
+Steam tightens rules around third-party events, eliminates Next Fest replacementsSteam tightens rules around third-party events, eliminates Next Fest replacements
+
+byImran Khan
+
+Dec 22, 2026
+
+2 Min Read
+
+More News
+
+Keep up with the latest News, Interviews, and Talk Coverage from GDC Festival of Gaming right here on Game Developer
+
+READ ON
+
+podcasts
+Latest Podcasts
+
+GDC Side Quest - What Wordle and Connections Taught the New York Times about making Crossplay
+Dec 24, 2026
+
+End-of-year reflections on 2026, ft. Mark DeLoura
+Dec 11, 2026
+
+Is Control Resonant's protagonist a 'sad wet man?' ft. Mikael Kasurinen
+Nov 20, 2026
+
+Development secrets of Dressmaker, ft. Ruan Rothmann & Sara Laubscher
+Nov 13, 2026
+
+A second 2026 State of the Game Industry survey? It can happen! ft. Beth Elderkin & Imran Khan
+Nov 12, 2026
+
+See allchevron_right
+
+### Game Developer Collective
+Morechevron_right
+
+Business
+
+Games that sell DLC and in-app purchases appear to benefit most from subscription servicesGames that sell DLC and in-app purchases appear to benefit most from subscription services
+
+byBryant Francis
+
+Jan 27, 2026
+
+3 Min Read
+
+Business
+
+Devs are more worried than ever that generative AI will lower the quality of gamesDevs are more worried than ever that generative AI will lower the quality of games
+
+byBryant Francis
+
+Sep 16, 2025
+
+4 Min Read
+
+More
+
+### Game Design & Marketing Highlights
+See Morechevron_right
+
+Mobilepodcasts
+
+GDC Side Quest - What Wordle and Connections Taught the New York Times about making CrossplayGDC Side Quest - What Wordle and Connections Taught the New York Times about making Crossplay
+
+Business
+
+Steam tightens rules around third-party events, eliminates Next Fest replacementsSteam tightens rules around third-party events, eliminates Next Fest replacements
+
+See More

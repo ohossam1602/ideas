@@ -1,0 +1,173 @@
+ADDRESS: https://korben.info/en/pt-kojima-hallway-native-windows-linux.html
+READ ON: 2026-12-25
+
+# P.T. - Kojima's hallway natively on Windows and Linux - Korben
+
+Korben for iPhone Korben for Android Free · App StoreGoogle Play
+Get the app Get the app
+
+❤️ Korben.info stays free — No paywall or programmatic ads, thanks to readers Support
+
+# P.T. - Kojima's hallway natively on Windows and Linux
+
+October 9, 2026 at 10:27 / BY KORBEN ✨ / 4 MIN READ /
+
+Related categories
+
+Kojima's P.T., that "playable teaser" for Silent Hills that Konami pulled from the PlayStation Store in 2015, now has a native port for Windows and Linux, and it's signed Lorean Xavier.
+
+For those who don't know the game, P.T. was released for free on PS4 in August 2014, under the name of a studio that didn't exist, 7780s Studio. You walk through an L-shaped hallway that loops endlessly, walking and zooming in, while Lisa, a ghost, hunts you down. And if she catches you, well, the infernal loop starts over again and again... And of course, that damn hallway changes with every successful lap!
+
+Then, once the final puzzle was solved, you got a trailer announcing Silent Hills, directed by Hideo Kojima and Guillermo del Toro with Norman Reedus in the lead role. The actual game was sadly canceled afterwards, and P.T. has since survived only on PS4s that kept it installed, or through emulation.
+
+Ce clic autorise une connexion à Google : adresse IP transmise et traceurs possibles. En savoir plus
+
+Voir cette vidéo sur YouTube
+
+But that was before Lorean recompiled it into a native port, like the Animal Crossing one I told you about in July. The game's logic was entirely rebuilt in C++ based on the original's behavior and rendering runs on Vulkan, while the levels, models, textures, sounds and cutscenes are read at runtime from your own PS4 copy (which avoids distributing copyrighted content, so).
+
+Everything the port adds is disabled or set to match the original by default. You get upscalers (FSR 3.1 and XeSS on any recent GPU, DLSS 4.5 on GeForce RTX, Windows only), a photo mode on F7 and a mods folder that accepts Lua scripts.
+
+On the fidelity front, Lance McDonald, the dataminer who dug through P.T. back in the day, sees it, as far as he can tell, as a 1:1 port of the entire codebase, reproducing every undocumented behavior he knows of. And of course, even though the port's dev had to handle the code architecture from A to Z, it's AI that took care of the development and debugging.
+
+Anyway, as I said, this port contains no Konami files, so it's up to you to supply the game. You'll need a dump folder pulled from your console (or from an online archive if you're a nasty criminal ^^), or a fake PKG built from that dump. A PKG from the store won't work though, since it's encrypted for the console that owns it. And of course, only the US version (CUSA01127) has been tested. So give the European and Japanese versions a try to see if they work.
+
+On the machine side, you'll need at minimum 64-bit Windows 10 or 11, or an x86-64 Linux with glibc 2.38 or newer (Ubuntu 24.04, Debian 13, Fedora 39, Arch or SteamOS are fine), plus a Vulkan 1.3-compatible GPU. On Steam Deck, you install it from desktop mode, then you have to add the game as a non-Steam game.
+
+As for macOS, it's announced for 1.0.2, but its packages aren't downloadable yet (you'll have to compile it, folks!). As for the rest, the menus and subtitles are available in French, but the voices stay in English, and the part where the game needs your microphone can still be played with the keyboard if you don't have the gear.
+
+So there you go... I didn't remember it, but while doing my research, I learned this isn't the first attempt to port P.T. to PC. There was a remake by Qimsar, a 17-year-old fan, released for free in July 2018 and unfortunately, Konami had it shut down a few days later for legal reasons, while offering him an internship (good sports nonetheless).
+
+We'll see how this MIT-licensed project fares, whether it gets eaten alive or not.
+
+Note that if you already have your copy of P.T. on hand, the Windows and Linux installers are on the Releases page of the GitHub repo !
+
+Source: PC Gamer
+
+Add Korben to my
+preferred sources
+
+References
+- https://www.pcgamer.com/games/horror/why-a-21-year-old-coder-finally-ported-the-real-p-t-to-pc-that-something-so-influential-could-eventually-become-unplayable-never-sat-right-with-me/
+
+This article was originally written in French and automatically translated. Read the original.
+
+BY Korben ✨
+
+Korben.info stays free thanks to its readers
+No paywall or programmatic ads. If the site is useful to you and you want it to remain free and independent, you can support it on Patreon.
+
+Support the site
+
+## More like this
+
+### AnyPS5 - On the road to recompiling PS5 games
+
+### Your PC games on the screen of a 2008 Nintendo DSi
+
+### This 1993 Atari Jaguar boots Linux with 2 MB of RAM
+
+## Recent articles
+
+Rechercher :
+
+Cliquez sur les liens pour afficher leur contenu
+- Cybersecurity
+- Artificial Intelligence
+- Robots, Drones & Vehicles
+- Linux & Open Source
+- Privacy & Anonymity
+- Hardware & DIY
+
+Ressources
+
+Derniers commentaires
+
+Sites partenaires
+
+Articles les plus populaires
+
+News du monde :
+
+## En ligne
+- Il y a actuellement 42 visiteurs
+- Record : 1 337 le 12 juin 2007
+
+## Chercher
+
+## Photo
+
+Prenez vous en photo !
+- Voir la galerie
+
+## Commentaires
+
+## Un peu de pub
+
+Publicité
+
+VOTRE PUB
+ICI
+
+160 × 600
+
+Cliquez !
+
+Emplacement fictif — reconstitution d'époque
+- Make payments with PayPal
+- Subscribe
+
+## Partenaires
+- Emplacement d'échange de liens — reconstitution
+
+Last Topics
+
+Donate
+
+Use Paypal to donate
+Utiliser Paypal pour faire un don
+
+DONATE
+
+Use Allopass to donate
+Utilisez Allopass pour faire un don
+
+allopass.com
+
+## Recherche
+
+## Commentaires
+
+## Catégories
+
+Cybersecurity
+
+Artificial Intelligence
+
+Robots, Drones & Vehicles
+
+Linux & Open Source
+
+Privacy & Anonymity
+
+Hardware & DIY
+
+## Annonces contextuelles
+
+Emplacement fictif reconstitution d'époque
+
+## Syndication
+
+Flux RSS
+
+Offrez moi un café
+
+korben.info (c) 2005/2006 Visitors: 006041
+
+Subscribe korben.info (c) 2004/2007 Visitors: 0133742 | Liens
+
+All content (c) 2004 Korben.tk. - Site designed by Korben - Visitors: 009412
+
+korben.info (c) 2004/2008 | Liens | Flux RSS des articles
+
+Era theme

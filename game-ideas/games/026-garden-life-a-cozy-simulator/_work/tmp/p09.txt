@@ -1,0 +1,34 @@
+<<<
+| 13 | "Have 30 of this plant" letters | about 10 | about 10 |
+===
+| 13 | Letters that want many plants of one kind in your own ground | about 10 | about 10 |
+>>>
+<<<
+### 13. "Have 30 of this plant" letters destroy the garden
+===
+### 13. Letters that want many plants of one kind destroy the garden
+>>>
+<<<
+the book hints "try red beside white"; after ten tries the colour is certain.
+===
+the book hints *try red beside white*; after ten tries the colour is certain.
+>>>
+<<<
+## Faults that were found (bugs)
+===
+## Missing things that players asked for
+
+| Wish | Said by |
+|---|---|
+| Rules for breeding colours instead of pure luck | N110, P836, P1233, P997 |
+| A run button or faster ways between places | N377, P1103, P1168 |
+| A view from above or from outside | N383, N295, P522 |
+| Turn or tilt ornaments on more than one axis, a grid or ruler for paths | P678, N391, N398 |
+| Move several plants at once | N377 |
+| Pin statue needs and orders to the screen, show plant names | P1089, P1054 |
+| Neighbours who walk in the garden and the village | P996, P508 |
+| Vegetables and fruit (announced in 2022, never came) | see `00-overview.md` |
+| Jobs to plant gardens for the neighbours | P928 |
+
+## Faults that were found (bugs)
+>>>

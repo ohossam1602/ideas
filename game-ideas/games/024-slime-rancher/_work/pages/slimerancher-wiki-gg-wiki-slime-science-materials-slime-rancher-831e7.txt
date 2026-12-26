@@ -1,0 +1,46 @@
+ADDRESS: https://slimerancher.wiki.gg/wiki/Slime_Science_Materials_(Slime_Rancher)
+READ ON: 2026-12-25
+
+# Slime Science Materials (Slime Rancher) - Slime Rancher Wiki
+
+From Slime Rancher Wiki
+
+Jump to navigation Jump to search
+
+Slime Science Materials are resources harvested using Extractors. They are used to make Utilities, Warp Tech, Decorations, and Curios at the Fabricator.
+
+## Description
+
+Slime Science Materials are resources that are primarily acquired by using Extractors, the Drill, Apiary, and Pump, throughout the Far, Far Range. Each Extractor has 5 unique materials that it can produce. Of those 5 materials, 3 can be acquired in any part of the Far, Far Range, 1 can be found in either the Dry Reef, Moss Blanket, or Indigo Quarry, and the last can be found in the Glass Desert. The three resources that can be found anywhere come in 3 rarities: common, uncommon, and rare. The zone-exclusive resources are all common.
+
+Slime Science Materials can also be obtained from the Range Exchange, some wild and all snared Gordos, and some Treasure Pods.
+
+Manifold Cubes are the only Slime Science Material not obtained from Extractors. They can instead be traded for 20 Bug Reports at Viktor's Workshop.
+
+## Resources
+
+There are 16 unique Slime Science Materials in Slime Rancher; 5 for each extractor and 1 in Viktor's Workshop.
+
+Resources:
+| Resource | Location(s) | Extractor Type | Rarity
+| Manifold Cube | Viktor's Workshop | N/A | N/A
+| Primordy Oil | Any | Pump | Common
+| Deep Brine | Dry Reef | Pump | Common
+| Silky Sand | Glass Desert | Pump | Common
+| Spiral Steam | Any | Pump | Uncommon
+| Lava Dust | Any | Pump | Rare
+| Buzz Wax | Any | Apiary | Common
+| Wild Honey | Moss Blanket | Apiary | Common
+| Pepper Jam | Glass Desert | Apiary | Common
+| Hexacomb | Any | Apiary | Uncommon
+| Royal Jelly | Any | Apiary | Rare
+| Jellystone | Any | Drill | Common
+| Indigonium | Indigo Quarry | Drill | Common
+| Glass Shard | Glass Desert | Drill | Common
+| Slime Fossil | Any | Drill | Uncommon
+| Strange Diamond | Any | Drill | Rare
+
+Retrieved from "https://slimerancher.wiki.gg/wiki/Slime_Science_Materials_(Slime_Rancher)?oldid=6035"
+
+Category:
+- Slime Science Materials (SR)

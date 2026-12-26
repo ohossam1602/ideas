@@ -1,0 +1,6 @@
+@@@FILE 05-story-and-characters.md
+@@@OLD
+| "sounds like someone is intentionally doing an impression of the most boring person they can imagine" (Destructoid); repeated lines annoy (P215, P348)
+@@@NEW
+| Destructoid: "sounds like someone is intentionally doing an impression of the most boring person they can imagine"; repeated lines annoy (P215, P348)
+@@@END

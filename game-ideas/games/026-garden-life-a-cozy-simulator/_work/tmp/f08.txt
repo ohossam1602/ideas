@@ -1,0 +1,5 @@
+<<<
+**How this was counted.** All 1,348 positive Steam reviews that could be fetched on 2026-12-25 were read (1,239 with usable text, 14 languages), numbered P1 to P1239.
+===
+**How this was counted.** 1,348 positive Steam reviews were fetched on 2026-12-25; all 1,239 with usable text (14 languages) were read and numbered P1 to P1239.
+>>>

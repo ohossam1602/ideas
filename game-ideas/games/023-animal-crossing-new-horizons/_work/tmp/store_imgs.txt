@@ -1,0 +1,120 @@
+     ?  og:image  ->  https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/dpr_2.0/store/software/switch/70010000027619/9989957eae3a6b545194c42fec2071675c34aadacd65e6b33fdfe7b3b6a86c3a
+     ?  -  ->  https://assets.nintendo.com/image/upload/c_scale,w_24,q_auto/ncom/global/flags-change-region/FlagUsaIconRegionSelect.webp
+     ?  Region and language selector. Currently: USA.  ->  https://assets.nintendo.com/image/upload/c_scale,w_24,q_auto/ncom/global/flags-change-region/FlagUsaIconRegionSelect.png
+     ?  -  ->  https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_2.0/ccb3e8ca3c296e21a8c933e8369031511589d0ef6b079cf5bb3667b09893482c/Global%20Nav/Explore/Nintendo-Switch-2
+     ?  -  ->  https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_2.0/Global%20Nav/Explore/Explore-Nintendo-Switch-alt
+     ?  -  ->  https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_2.0/ccb3e8ca3c296e21a8c933e8369031511589d0ef6b079cf5bb3667b09893482c/Global%20Nav/Explore/Games
+     ?  -  ->  https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_2.0/Global%20Nav/Explore/Explore-Nintendo-Switch-Online
+     ?  -  ->  https://assets.nintendo.com/image/upload/ar_1:1,b_transparent,c_lpad/f_auto/q_auto/dpr_2.0/Global%20Nav/Explore/Characters-Super-Mario
+     ?  -  ->  https://assets.nintendo.com/image/upload/ar_1:1,b_transparent,c_lpad/f_auto/q_auto/dpr_2.0/Global%20Nav/Explore/Characters-The-Legend-of-Zelda
+     ?  -  ->  https://assets.nintendo.com/image/upload/ar_1:1,b_transparent,c_lpad/f_auto/q_auto/dpr_2.0/Global%20Nav/Explore/Characters-Splatoon
+     ?  -  ->  https://assets.nintendo.com/image/upload/ar_1:1,b_transparent,c_lpad/f_auto/q_auto/dpr_2.0/Global%20Nav/Explore/Characters-Kirby
+     ?  -  ->  https://assets.nintendo.com/image/upload/ar_1:1,b_transparent,c_lpad/f_auto/q_auto/dpr_2.0/Global%20Nav/Explore/Characters-Pikmin
+     ?  -  ->  https://assets.nintendo.com/image/upload/ar_1:1,b_transparent,c_lpad/f_auto/q_auto/dpr_2.0/Global%20Nav/Explore/Characters-Animal-Crossing
+     ?  -  ->  https://assets.nintendo.com/image/upload/ar_1:1,b_transparent,c_lpad/f_auto/q_auto/dpr_2.0/Global%20Nav/Explore/Characters-Metroid
+     ?  Animal Crossing™: New Horizons 1  ->  https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch/70010000027619/9989957eae3a6b545194c42fec2071675c34aadacd65e6b33fdfe7b3b6a86c3a
+     ?  Animal Crossing™: New Horizons 9  ->  https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch/70010000027619/0f7818c241ac1eadc1429bde3bf28ca51c91ebec22ac77aace94c27dac1befdb
+     ?  Animal Crossing™: New Horizons 10  ->  https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch/70010000027619/340f6c4bc1d5d62bc1077bd1242c04d8b7be1d225aa23ed5ded865c480ccb07a
+     ?  Animal Crossing™: New Horizons 11  ->  https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch/70010000027619/39be0e9b4315ba4f412924c3ec4021ad918af2b3f702d8cacc13e199bd4627f2
+     ?  Animal Crossing™: New Horizons 12  ->  https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch/70010000027619/71ea9d588df0beb305868aa6ea13555215e6ee35f487f6fb31bc9180d8a20de2
+     ?  Animal Crossing™: New Horizons 13  ->  https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch/70010000027619/52fb6532952f444053114ee7b4182a52c65dd69fa71bb89635bfbdb1f821019f
+     ?  Animal Crossing™: New Horizons 14  ->  https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch/70010000027619/202a12f73e9dffb00dec1d3ad61781020c3693f235c0283177b567aef1a77b7d
+     ?  Animal Crossing™: New Horizons 1  ->  https://assets.nintendo.com/image/upload/ar_16:9,c_lpad,w_1240/b_white/f_auto/q_auto/store/software/switch/70010000027619/9989957eae3a6b545194c42fec2071675c34aadacd65e6b33fdfe7b3b6a86c3a
+     ?  -  ->  https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_2.0/Marketing/TBArZJoRZuR9H3EkQuCzHnjqTFcxFingVekcnzAvAokyeboAqvsodoTTYZPTLamU/overview/logo-acnh
+     ?  -  ->  https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_2.0/Marketing/TBArZJoRZuR9H3EkQuCzHnjqTFcxFingVekcnzAvAokyeboAqvsodoTTYZPTLamU/overview/switch-trailer-video-fallback
+     ?  -  ->  https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_2.0/Marketing/TBArZJoRZuR9H3EkQuCzHnjqTFcxFingVekcnzAvAokyeboAqvsodoTTYZPTLamU/overview/characters/intro-tomnook
+     ?  -  ->  https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_2.0/Marketing/TBArZJoRZuR9H3EkQuCzHnjqTFcxFingVekcnzAvAokyeboAqvsodoTTYZPTLamU/discover/intro/discover-img-1
+     ?  -  ->  https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_2.0/Marketing/TBArZJoRZuR9H3EkQuCzHnjqTFcxFingVekcnzAvAokyeboAqvsodoTTYZPTLamU/discover/intro/discover-img-3
+     ?  -  ->  https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_2.0/Marketing/TBArZJoRZuR9H3EkQuCzHnjqTFcxFingVekcnzAvAokyeboAqvsodoTTYZPTLamU/discover/intro/discover-img-2
+     ?  -  ->  https://assets.nintendo.com/image/upload/f_auto,q_auto,c_scale,w_690/Marketing/TBArZJoRZuR9H3EkQuCzHnjqTFcxFingVekcnzAvAokyeboAqvsodoTTYZPTLamU/discover/residents/residents-video-fallback
+     ?  -  ->  https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_2.0/Marketing/TBArZJoRZuR9H3EkQuCzHnjqTFcxFingVekcnzAvAokyeboAqvsodoTTYZPTLamU/discover/carousel/resident-bird
+     ?  -  ->  https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_2.0/Marketing/TBArZJoRZuR9H3EkQuCzHnjqTFcxFingVekcnzAvAokyeboAqvsodoTTYZPTLamU/discover/carousel/resident-cat
+     ?  -  ->  https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_2.0/Marketing/TBArZJoRZuR9H3EkQuCzHnjqTFcxFingVekcnzAvAokyeboAqvsodoTTYZPTLamU/discover/carousel/resident-chicken
+     ?  -  ->  https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_2.0/Marketing/TBArZJoRZuR9H3EkQuCzHnjqTFcxFingVekcnzAvAokyeboAqvsodoTTYZPTLamU/discover/carousel/resident-deer
+     ?  -  ->  https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_2.0/Marketing/TBArZJoRZuR9H3EkQuCzHnjqTFcxFingVekcnzAvAokyeboAqvsodoTTYZPTLamU/discover/carousel/resident-dog
+     ?  -  ->  https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_2.0/Marketing/TBArZJoRZuR9H3EkQuCzHnjqTFcxFingVekcnzAvAokyeboAqvsodoTTYZPTLamU/discover/carousel/resident-duck
+     ?  -  ->  https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_2.0/Marketing/TBArZJoRZuR9H3EkQuCzHnjqTFcxFingVekcnzAvAokyeboAqvsodoTTYZPTLamU/discover/carousel/resident-eagle
+     ?  -  ->  https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_2.0/Marketing/TBArZJoRZuR9H3EkQuCzHnjqTFcxFingVekcnzAvAokyeboAqvsodoTTYZPTLamU/discover/carousel/resident-frog
+     ?  -  ->  https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_2.0/Marketing/TBArZJoRZuR9H3EkQuCzHnjqTFcxFingVekcnzAvAokyeboAqvsodoTTYZPTLamU/discover/carousel/resident-gorilla
+     ?  -  ->  https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_2.0/Marketing/TBArZJoRZuR9H3EkQuCzHnjqTFcxFingVekcnzAvAokyeboAqvsodoTTYZPTLamU/discover/carousel/resident-mouse
+     ?  -  ->  https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_2.0/Marketing/TBArZJoRZuR9H3EkQuCzHnjqTFcxFingVekcnzAvAokyeboAqvsodoTTYZPTLamU/discover/carousel/resident-rhino
+     ?  -  ->  https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_2.0/Marketing/TBArZJoRZuR9H3EkQuCzHnjqTFcxFingVekcnzAvAokyeboAqvsodoTTYZPTLamU/discover/carousel/resident-squid
+     ?  -  ->  https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_2.0/Marketing/TBArZJoRZuR9H3EkQuCzHnjqTFcxFingVekcnzAvAokyeboAqvsodoTTYZPTLamU/discover/island/stacked-1
+     ?  -  ->  https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_2.0/Marketing/TBArZJoRZuR9H3EkQuCzHnjqTFcxFingVekcnzAvAokyeboAqvsodoTTYZPTLamU/discover/island/stacked-2
+     ?  -  ->  https://assets.nintendo.com/image/upload/f_auto,q_auto,c_scale,w_657/Marketing/TBArZJoRZuR9H3EkQuCzHnjqTFcxFingVekcnzAvAokyeboAqvsodoTTYZPTLamU/discover/island/stacked-video-fallback
+     ?  -  ->  https://assets.nintendo.com/image/upload/f_auto,q_auto,c_scale,w_690/Marketing/TBArZJoRZuR9H3EkQuCzHnjqTFcxFingVekcnzAvAokyeboAqvsodoTTYZPTLamU/discover/museum/museum-video-fallback
+     ?  -  ->  https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_2.0/Marketing/TBArZJoRZuR9H3EkQuCzHnjqTFcxFingVekcnzAvAokyeboAqvsodoTTYZPTLamU/discover/gallery/gallery-1
+     ?  -  ->  https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_2.0/Marketing/TBArZJoRZuR9H3EkQuCzHnjqTFcxFingVekcnzAvAokyeboAqvsodoTTYZPTLamU/discover/gallery/gallery-2
+     ?  -  ->  https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_2.0/Marketing/TBArZJoRZuR9H3EkQuCzHnjqTFcxFingVekcnzAvAokyeboAqvsodoTTYZPTLamU/discover/gallery/gallery-3
+     ?  -  ->  https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_2.0/Marketing/TBArZJoRZuR9H3EkQuCzHnjqTFcxFingVekcnzAvAokyeboAqvsodoTTYZPTLamU/discover/gallery/gallery-4
+     ?  -  ->  https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_2.0/Marketing/TBArZJoRZuR9H3EkQuCzHnjqTFcxFingVekcnzAvAokyeboAqvsodoTTYZPTLamU/discover/gallery/gallery-5
+     ?  -  ->  https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_2.0/Marketing/TBArZJoRZuR9H3EkQuCzHnjqTFcxFingVekcnzAvAokyeboAqvsodoTTYZPTLamU/create/intro/Home_is_where_the_heart_is
+     ?  -  ->  https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_2.0/Marketing/TBArZJoRZuR9H3EkQuCzHnjqTFcxFingVekcnzAvAokyeboAqvsodoTTYZPTLamU/create/intro/create-img-3
+     ?  -  ->  https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_2.0/Marketing/TBArZJoRZuR9H3EkQuCzHnjqTFcxFingVekcnzAvAokyeboAqvsodoTTYZPTLamU/create/intro/create-img-2
+     ?  -  ->  https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_2.0/Marketing/TBArZJoRZuR9H3EkQuCzHnjqTFcxFingVekcnzAvAokyeboAqvsodoTTYZPTLamU/create/intro/acnh-grass
+     ?  -  ->  https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_2.0/Marketing/TBArZJoRZuR9H3EkQuCzHnjqTFcxFingVekcnzAvAokyeboAqvsodoTTYZPTLamU/create/craft/stacked-img-1
+     ?  -  ->  https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_2.0/Marketing/TBArZJoRZuR9H3EkQuCzHnjqTFcxFingVekcnzAvAokyeboAqvsodoTTYZPTLamU/create/craft/stacked-img-2
+     ?  -  ->  https://assets.nintendo.com/image/upload/f_auto,q_auto,c_scale,w_681/Marketing/TBArZJoRZuR9H3EkQuCzHnjqTFcxFingVekcnzAvAokyeboAqvsodoTTYZPTLamU/create/craft/stacked-video-fallback
+     ?  -  ->  https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_2.0/Marketing/TBArZJoRZuR9H3EkQuCzHnjqTFcxFingVekcnzAvAokyeboAqvsodoTTYZPTLamU/create/gallery/gallery-1
+     ?  -  ->  https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_2.0/Marketing/TBArZJoRZuR9H3EkQuCzHnjqTFcxFingVekcnzAvAokyeboAqvsodoTTYZPTLamU/create/gallery/gallery-2
+     ?  -  ->  https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_2.0/Marketing/TBArZJoRZuR9H3EkQuCzHnjqTFcxFingVekcnzAvAokyeboAqvsodoTTYZPTLamU/create/gallery/gallery-3
+     ?  -  ->  https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_2.0/Marketing/TBArZJoRZuR9H3EkQuCzHnjqTFcxFingVekcnzAvAokyeboAqvsodoTTYZPTLamU/create/gallery/gallery-4
+     ?  -  ->  https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_2.0/Marketing/TBArZJoRZuR9H3EkQuCzHnjqTFcxFingVekcnzAvAokyeboAqvsodoTTYZPTLamU/create/gallery/gallery-5
+     ?  -  ->  https://assets.nintendo.com/image/upload/f_auto,q_auto,c_scale,w_690/Marketing/TBArZJoRZuR9H3EkQuCzHnjqTFcxFingVekcnzAvAokyeboAqvsodoTTYZPTLamU/create/home/decorate-home-video-fallback
+     ?  -  ->  https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_2.0/Marketing/TBArZJoRZuR9H3EkQuCzHnjqTFcxFingVekcnzAvAokyeboAqvsodoTTYZPTLamU/create/island/img-place-furniture
+     ?  -  ->  https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_2.0/Marketing/TBArZJoRZuR9H3EkQuCzHnjqTFcxFingVekcnzAvAokyeboAqvsodoTTYZPTLamU/create/island/img-terraforming
+     ?  -  ->  https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_2.0/Marketing/TBArZJoRZuR9H3EkQuCzHnjqTFcxFingVekcnzAvAokyeboAqvsodoTTYZPTLamU/multiplayer/marquee/character-1-outfit
+     ?  -  ->  https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_2.0/Marketing/TBArZJoRZuR9H3EkQuCzHnjqTFcxFingVekcnzAvAokyeboAqvsodoTTYZPTLamU/multiplayer/marquee/character-2-apples
+     ?  -  ->  https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_2.0/Marketing/TBArZJoRZuR9H3EkQuCzHnjqTFcxFingVekcnzAvAokyeboAqvsodoTTYZPTLamU/multiplayer/marquee/character-3-flowers
+     ?  -  ->  https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_2.0/Marketing/TBArZJoRZuR9H3EkQuCzHnjqTFcxFingVekcnzAvAokyeboAqvsodoTTYZPTLamU/multiplayer/marquee/character-4-casual
+     ?  -  ->  https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_2.0/Marketing/TBArZJoRZuR9H3EkQuCzHnjqTFcxFingVekcnzAvAokyeboAqvsodoTTYZPTLamU/multiplayer/marquee/character-5-beach
+     ?  -  ->  https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_2.0/Marketing/TBArZJoRZuR9H3EkQuCzHnjqTFcxFingVekcnzAvAokyeboAqvsodoTTYZPTLamU/multiplayer/marquee/character-6-wood
+     ?  -  ->  https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_2.0/Marketing/TBArZJoRZuR9H3EkQuCzHnjqTFcxFingVekcnzAvAokyeboAqvsodoTTYZPTLamU/multiplayer/marquee/character-7-butterfly
+     ?  -  ->  https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_2.0/Marketing/TBArZJoRZuR9H3EkQuCzHnjqTFcxFingVekcnzAvAokyeboAqvsodoTTYZPTLamU/multiplayer/marquee/character-8-jog
+     ?  -  ->  https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_2.0/Marketing/TBArZJoRZuR9H3EkQuCzHnjqTFcxFingVekcnzAvAokyeboAqvsodoTTYZPTLamU/multiplayer/islands/visit-island-3
+     ?  -  ->  https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_2.0/Marketing/TBArZJoRZuR9H3EkQuCzHnjqTFcxFingVekcnzAvAokyeboAqvsodoTTYZPTLamU/multiplayer/islands/visit-island-2
+     ?  -  ->  https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_2.0/Marketing/TBArZJoRZuR9H3EkQuCzHnjqTFcxFingVekcnzAvAokyeboAqvsodoTTYZPTLamU/multiplayer/islands/visit-island-1
+     ?  -  ->  https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_2.0/Marketing/TBArZJoRZuR9H3EkQuCzHnjqTFcxFingVekcnzAvAokyeboAqvsodoTTYZPTLamU/multiplayer/gallery/dream-island-1
+     ?  -  ->  https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_2.0/Marketing/TBArZJoRZuR9H3EkQuCzHnjqTFcxFingVekcnzAvAokyeboAqvsodoTTYZPTLamU/multiplayer/gallery/dream-island-2
+     ?  -  ->  https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_2.0/Marketing/TBArZJoRZuR9H3EkQuCzHnjqTFcxFingVekcnzAvAokyeboAqvsodoTTYZPTLamU/multiplayer/gallery/dream-island-3
+     ?  -  ->  https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_2.0/Marketing/TBArZJoRZuR9H3EkQuCzHnjqTFcxFingVekcnzAvAokyeboAqvsodoTTYZPTLamU/multiplayer/gallery/dream-island-4
+     ?  -  ->  https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_2.0/Marketing/TBArZJoRZuR9H3EkQuCzHnjqTFcxFingVekcnzAvAokyeboAqvsodoTTYZPTLamU/multiplayer/gallery/dream-island-5
+     ?  -  ->  https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_2.0/Marketing/TBArZJoRZuR9H3EkQuCzHnjqTFcxFingVekcnzAvAokyeboAqvsodoTTYZPTLamU/multiplayer/gallery/dream-island-6
+     ?  -  ->  https://assets.nintendo.com/image/upload/f_auto,q_auto,c_scale,w_552/Marketing/TBArZJoRZuR9H3EkQuCzHnjqTFcxFingVekcnzAvAokyeboAqvsodoTTYZPTLamU/multiplayer/dream/dream-video-fallback
+     ?  -  ->  https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_2.0/Marketing/TBArZJoRZuR9H3EkQuCzHnjqTFcxFingVekcnzAvAokyeboAqvsodoTTYZPTLamU/online-play/play-together-system
+     ?  -  ->  https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_2.0/Marketing/TBArZJoRZuR9H3EkQuCzHnjqTFcxFingVekcnzAvAokyeboAqvsodoTTYZPTLamU/online-play/connect-multi-device
+     ?  -  ->  https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_2.0/Marketing/TBArZJoRZuR9H3EkQuCzHnjqTFcxFingVekcnzAvAokyeboAqvsodoTTYZPTLamU/outro/nooklink/nook-link-collage-2
+     ?  -  ->  https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_2.0/Marketing/TBArZJoRZuR9H3EkQuCzHnjqTFcxFingVekcnzAvAokyeboAqvsodoTTYZPTLamU/outro/nooklink/nook-link-collage-1
+     ?  -  ->  https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_2.0/Marketing/TBArZJoRZuR9H3EkQuCzHnjqTFcxFingVekcnzAvAokyeboAqvsodoTTYZPTLamU/outro/nooklink/nook-link-collage-3
+     ?  -  ->  https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_2.0/Marketing/TBArZJoRZuR9H3EkQuCzHnjqTFcxFingVekcnzAvAokyeboAqvsodoTTYZPTLamU/outro/acnh-illustration-tent
+     ?  -  ->  https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_2.0/Marketing/TBArZJoRZuR9H3EkQuCzHnjqTFcxFingVekcnzAvAokyeboAqvsodoTTYZPTLamU/outro/img-discover-more-offical-site
+     ?  -  ->  https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_2.0/Marketing/TBArZJoRZuR9H3EkQuCzHnjqTFcxFingVekcnzAvAokyeboAqvsodoTTYZPTLamU/outro/logo-acnh
+     ?  -  ->  https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_2.0/Marketing/TBArZJoRZuR9H3EkQuCzHnjqTFcxFingVekcnzAvAokyeboAqvsodoTTYZPTLamU/disclaimer/logo-acnh
+     ?  -  ->  https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2025/animal-crossing-new-horizons-amiibo-compatibility-updates-for-january-15-2026/1920x1080_ACNH_Amiibo_Update_2
+     ?  -  ->  https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2026/two-new-splatoon-raiders-themed-custom-designs-are-now-available-in-animal-crossing-new-horizons/Switch_ACNH_Splatoon-Raiders_customdesign_SCRN
+     ?  -  ->  https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2026/enrich-your-island-life-with-nooklink/1920x1080-Web-EN_v01
+     ?  -  ->  https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2026/go-retro-with-nintendo-x-animal-crossing-new-horizons-crossover-in-game-items/1920x1080-Article-ACNH-Nintendo-Items
+     ?  -  ->  https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch2/70050000064914/Video/posters/7d5d3b61cf5c0e4755ff2534242026e69a757ee9a97b704a076ccab474b419e1
+     ?  -  ->  https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/en_US/articles/2025/enjoy-creative-collaborations-between-the-lego-r-group-and-animal-crossing-new-horizons/1920x1080_ACNH-update-LEGO-items
+     ?  tag descriptions  ->  https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0//Dev/logos/agi-logo-white.png
+     ?  -  ->  https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_2.0/store/software/switch/70050000030669/0cc4c2382ba7c7d6a9f0471e9b8ab155ff754cc97735c32289133c8b83141eb5
+     ?  -  ->  https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch/70050000030669/0cc4c2382ba7c7d6a9f0471e9b8ab155ff754cc97735c32289133c8b83141eb5
+     ?  -  ->  https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_2.0/store/software/switch/70050000019990/8739b7411fe816c267242ed658dadb81662d3fb2e014e641c692c3273eb8c485
+     ?  -  ->  https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch/70050000019990/8739b7411fe816c267242ed658dadb81662d3fb2e014e641c692c3273eb8c485
+     ?  -  ->  https://assets.nintendo.com/image/fetch/q_auto/f_auto/c_scale,w_260/dpr_2.0/https://atum-img-lp1.cdn.nintendo.net/i/c/4fb655312ece4a68af431e8f3fb31243_1024
+     ?  -  ->  https://assets.nintendo.com/image/fetch/q_auto/f_auto/c_scale,w_260/dpr_2.0/https://atum-img-lp1.cdn.nintendo.net/i/c/14077a9c448947aebd53b97e35315a0c_1024
+     ?  -  ->  https://assets.nintendo.com/image/fetch/q_auto/f_auto/c_scale,w_260/dpr_2.0/https://atum-img-lp1.cdn.nintendo.net/i/c/7b2f74185b5d4bebacd20692e8ce50f3_1024
+     ?  -  ->  https://assets.nintendo.com/image/fetch/q_auto/f_auto/c_scale,w_260/dpr_2.0/https://atum-img-lp1.cdn.nintendo.net/i/c/a81657ce6daf413fa3db0b81c2bb9b0a_1024
+     ?  -  ->  https://assets.nintendo.com/image/fetch/q_auto/f_auto/c_scale,w_260/dpr_2.0/https://atum-img-lp1.cdn.nintendo.net/i/c/28491e9bcc744eb18df871ac0b50f2f4_1024
+     ?  -  ->  https://assets.nintendo.com/image/fetch/q_auto/f_auto/c_scale,w_260/dpr_2.0/https://atum-img-lp1.cdn.nintendo.net/i/c/9d48c0f9b9af46dea325ca46490df62a_1024
+     ?  -  ->  https://assets.nintendo.com/image/fetch/q_auto/f_auto/c_scale,w_260/dpr_2.0/https://atum-img-lp1.cdn.nintendo.net/i/c/ae17e6cdb57c47a1be12a523de63ac8f_1024
+     ?  -  ->  https://assets.nintendo.com/image/fetch/q_auto/f_auto/c_scale,w_260/dpr_2.0/https://atum-img-lp1.cdn.nintendo.net/i/c/962bff7dc4de4973bc182656e57607ab_1024
+     ?  -  ->  https://assets.nintendo.com/image/fetch/q_auto/f_auto/c_scale,w_260/dpr_2.0/https://atum-img-lp1.cdn.nintendo.net/i/c/ab87fe9d6baf4b8ea7ff15d0cb139823_1024
+     ?  -  ->  https://assets.nintendo.com/image/fetch/q_auto/f_auto/c_scale,w_260/dpr_2.0/https://atum-img-lp1.cdn.nintendo.net/i/c/4e9f4ede31dc470081877ff571ec03dd_1024
+     ?  -  ->  https://assets.nintendo.com/image/fetch/q_auto/f_auto/c_scale,w_260/dpr_2.0/https://atum-img-lp1.cdn.nintendo.net/i/c/f8abe9bc268c41fcbb3b64427cb7a710_1024
+     ?  -  ->  https://assets.nintendo.com/image/fetch/q_auto/f_auto/c_scale,w_260/dpr_2.0/https://atum-img-lp1.cdn.nintendo.net/i/c/0a9ec8dfebb74f5195838c0822434593_1024
+     ?  -  ->  https://assets.nintendo.com/image/fetch/q_auto/f_auto/c_scale,w_260/dpr_2.0/https://atum-img-lp1.cdn.nintendo.net/i/c/094340f167c04e4d8f62324b7292e3f2_1024
+     ?  -  ->  https://assets.nintendo.com/image/fetch/q_auto/f_auto/c_scale,w_260/dpr_2.0/https://atum-img-lp1.cdn.nintendo.net/i/c/1c95b0f9529c4b9c97e3e3bebb0f2bdd_1024
+     ?  -  ->  https://assets.nintendo.com/image/fetch/q_auto/f_auto/c_scale,w_260/dpr_2.0/https://atum-img-lp1.cdn.nintendo.net/i/c/231b2c9dd82649db9b2fdfa4e879e4ac_1024
+     ?  -  ->  https://assets.nintendo.com/image/fetch/q_auto/f_auto/c_scale,w_260/dpr_2.0/https://atum-img-lp1.cdn.nintendo.net/i/c/0ad49a171992493e9486f3d6124beadd_1024
+[119 pictures; fetch good ones with: gm add NNN https://www.nintendo.com/us/store/products/animal-crossing-new-horizons-switch/ ADDRESS ...]

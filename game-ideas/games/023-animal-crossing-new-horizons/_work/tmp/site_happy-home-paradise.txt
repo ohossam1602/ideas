@@ -1,0 +1,31 @@
+     ?  og:image  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share-fb.jpg
+     ?  Animal Crossing™: New Horizons home page  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/global/logos/logo-acnh-en.png
+     2  Animal Crossing™: New Horizons home page  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/global/logos/logo-acnh-en-2x.png
+     ?  Happy Home Paradise DLC logo  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/happy-home-paradise/achhp.png
+     2  Happy Home Paradise DLC logo  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/happy-home-paradise/achhp-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/happy-home-paradise/header-bg.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/happy-home-paradise/header-bg-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/happy-home-paradise/intro-character-1.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/happy-home-paradise/intro-character-1-2x.png
+     ?  Animal Crossing Direct video. Opens in a pop-up window.  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/happy-home-paradise/video.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/happy-home-paradise/intro-character-2.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/happy-home-paradise/intro-character-2-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/happy-home-paradise/info_team-character-1.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/happy-home-paradise/info_team-character-1-2x.png
+     ?  Niko, a gray langur  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/happy-home-paradise/niko.png
+     2  Niko, a gray langur  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/happy-home-paradise/niko-2x.png
+     ?  Lottie, an otter  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/happy-home-paradise/lottie.png
+     2  Lottie, an otter  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/happy-home-paradise/lottie-2x.png
+     ?  Wardell, a manatee  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/happy-home-paradise/wardell.png
+     2  Wardell, a manatee  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/happy-home-paradise/wardell-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/happy-home-paradise/info_team-character-2.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/happy-home-paradise/info_team-character-2-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/happy-home-paradise/ac_online.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/happy-home-paradise/ac_online-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/happy-home-paradise/dlc.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/happy-home-paradise/dlc-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/global/shell.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/global/shell-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/global/shell-2.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/global/shell-2-2x.png
+[30 pictures; fetch good ones with: gm add NNN https://animalcrossing.nintendo.com/new-horizons/happy-home-paradise/ ADDRESS ...]

@@ -1,0 +1,33 @@
+ADDRESS: https://wiki.frictionalgames.com/page/HPL2/TDD/Level_Design
+READ ON: 2026-12-25
+
+# HPL2/TDD/Level Design - Frictional Wiki
+
+From Frictional Wiki
+
+< HPL2‎ | TDD
+
+Jump to navigation Jump to search
+
+To do: It might be better to reorganise some of the LE data into this article.
+
+The Level Editor is the most important tool in HPL2. This is where maps are created.
+
+## Basic tutorials (official)
+- A basic room - The minimum required to get a level that can load.
+- Lighting - Placement of lights and advanced setup of lights.
+- How to make water
+- Performance Optimization - Amnesia's performance largely relies on how a map is made.
+
+You can also see the community-made tutorials. Particularly:
+- Level Editor 101 - might be useful as it lists keyboard shortcuts for the Level Editor.
+- Level Design - Using all of the basic techniques to achieve good effects
+
+## Level Design Resources
+- Making outside scenes in HPL2 is tricky. Check out this tutorial before you start that.
+- In Pursuit of Better Levels - Free educational book on Level Design
+
+Retrieved from "https://wiki.frictionalgames.com/page?title=HPL2/TDD/Level_Design&oldid=4038"
+
+Category:
+- TODO

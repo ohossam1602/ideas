@@ -1,0 +1,103 @@
+ADDRESS: https://slimerancher.wiki.gg/wiki/Grey_Teleporter_(Slime_Rancher)
+READ ON: 2026-12-25
+
+# Grey Teleporter (Slime Rancher) - Slime Rancher Wiki
+
+From Slime Rancher Wiki
+
+Jump to navigation Jump to search
+
+Grey Teleporter
+
+A set of two teleporters that can be used to create your own quick travel link.
+
+Facts
+
+Type
+
+Warp Tech
+
+Cost
+
+1250
+
+The Grey Teleporter is a player-created teleporter crafted using the Fabricator at The Lab. Grey Teleporters come in a pair when created, and only one set can be created at a time.
+
+## Contents
+- 1 Acquisition
+- 1.1 Requirements
+- 1.2 Fabrication
+- 2 Usage
+- 3 Tips
+- 4 Gallery
+- 5 History
+- 6 Trivia
+- 7 Navigation
+
+## Acquisition
+
+### Requirements
+
+The Grey Teleporter has a requirement which must be satisfied before it is unlocked:
+- Unlocking either Slime Gate to The Moss Blanket.
+- The Pink Teleporter blueprint has been purchased from The Lab's Builder's Shop.
+
+Once the requirement is met, its blueprint will become available for purchase after nine in-game days.
+
+### Fabrication
+
+Once unlocked, the blueprint costs 1250 to purchase.
+| Resource | Quantity
+| Tabby Plort | 25
+| Indigonium | 10
+| Spiral Steam | 5
+| Strange Diamond | 1
+
+## Usage
+
+Grey Teleporters can be used for immediate transportation to anywhere in the Far, Far Range, as long as there are Gadget Sites present in the target location.
+
+Only the player is capable of using Grey Teleporters; anything held on the nozzle is left behind, and anything except the player that comes into contact with the teleporter will not be transported. The only way to transport items using teleporters is to store them in the Vacpack.
+
+When one teleporter is placed, it can be picked up again. When both teleporters are placed - and therefore linked - they can only be demolished and must be crafted again at The Lab.
+
+## Tips
+- The Ranch Treasure Pod contains Slime Science Resources, most of which are used in the creation of the Grey Teleporter.
+
+## Gallery
+
+Unlinked
+
+Unlinked
+
+Linked
+
+Linked
+
+## History
+| Early Access
+| 0.4.0 | File:GreyTeleporterIconSR.png Introduced.
+| 0.6.0 | Fabricated Teleporters now show the icon of their destinations like Static Teleporters.
+| Release
+| 1.0.1 | The World Map is introduced, which can track all player-made teleporters.
+| 1.2.1 | Fixed Mochi’s Manor icon not appearing on teleporters.
+
+## Trivia
+- The Grey Teleporter's coloring corresponds to the Tabby Slime. It shares this trait with the Grey Warp Depot and the Grey Slime Lamp.
+
+## Navigation
+
+Template:NavboxWarpTech
+
+View or edit this template
+
+Retrieved from "https://slimerancher.wiki.gg/wiki/Grey_Teleporter_(Slime_Rancher)?oldid=5903"
+
+Categories:
+- Pages with broken file links
+- Warp Tech (SR)
+- Blueprints (SR)
+
+Hidden categories:
+- Pages with DRUID infoboxes
+- Pages with navboxes

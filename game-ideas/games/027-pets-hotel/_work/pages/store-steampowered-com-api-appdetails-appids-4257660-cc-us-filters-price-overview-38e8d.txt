@@ -1,0 +1,9 @@
+ADDRESS: https://store.steampowered.com/api/appdetails?appids=4257660&cc=us&filters=price_overview
+READ ON: 2026-12-25
+
+{
+ "4257660": {
+  "success": true,
+  "data": []
+ }
+}

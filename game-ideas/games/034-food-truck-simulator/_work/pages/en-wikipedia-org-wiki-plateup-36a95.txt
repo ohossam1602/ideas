@@ -1,0 +1,111 @@
+ADDRESS: https://en.wikipedia.org/wiki/PlateUp!
+READ ON: 2026-12-25
+
+# PlateUp! - Wikipedia
+
+From Wikipedia, the free encyclopedia
+
+2022 video game
+
+2022 video game
+| PlateUp!
+
+| Developer | It's Happening
+| Publisher | Yogscast Games
+| Engine | Unity
+| Platforms | Windows; Nintendo Switch; PlayStation 4; PlayStation 5; Xbox One; Xbox Series X and Series S
+| Release | 4 August 2022; Windows; 4 August 2022; Switch, PS4, PS5, Xbox One, Xbox Series X/S; 15 February 2024
+| Genres | Simulation, roguelike
+| Modes | Single-player, multiplayer
+
+PlateUp! is a 2022 restaurant management simulation video game with roguelike elements, developed by It's Happening and published by Yogscast Games. Gameplay involves one to four players operating a restaurant by taking orders, preparing food, serving food, and cleaning dishes. Over each run lasting 15 in-game days, players choose randomly generated upgrades and difficulty modifiers for their restaurant. PlateUp! was developed as the first game of, and initially as a solo project by, Alastair Janse van Rensburg. The game was released initially for Microsoft Windows on 4 August 2022, with a console edition being released on 15 February 2024 for Nintendo Switch, PlayStation 4, PlayStation 5, Xbox One, and Xbox Series X and Series S.
+
+The game received "fair" reviews from critics, who praised the gameplay of the game while criticizing its art and interface. The game was commercially successful, selling more than 2 million copies on Steam.
+
+## Gameplay
+
+Two players (red, green) in a run. Customers (orange) are seen in various phases of dining at the restaurant.
+
+PlateUp! is a co-op restaurant management simulation video game for one to four players, where players must operate a restaurant by taking orders, preparing food, serving food, and cleaning dishes. Taking too long for these tasks causes customers to become disgruntled, causing the players to lose the game. The game is structured into days: after each day, randomly generated upgrades are offered to players to purchase, such as a new sink or stovetop. Between days players must also choose one of two cards that increase difficulty and permanently alter their run, either by increasing the complexity of the menu, modifying player mechanics, or changing the behavior of the customers.
+
+The game is structured into runs, each normally lasting up to 15 days. Between runs, players have a warehouse where they can progress, unlocking new features after each attempt in a roguelike fashion. The warehouse also allows players to select parameters for their next restaurant.
+
+## Development and release
+
+Developer It's Happening is based in Bristol, England. It's Happening consists of solo developer Alastair Janse van Rensburg, a former cybersecurity researcher, who developed PlateUp! as his first game. The game originated from van Rensburg and his friends searching for co-op games to play during COVID-19 lockdowns. van Rensburg described the game as being designed to be accessible to new players, to which extent he made a game where players could work together rather than having specific roles, and simplified the game to having its functions mapped to one or two buttons.
+
+PlateUp! was released for Windows on 4 August 2022. A console edition, initially scheduled to release in 2023, was delayed until 15 February 2024, when it was released for Nintendo Switch, PlayStation 4, PlayStation 5, Xbox One, and Xbox Series X and Series S. On Xbox, it was included in Xbox Game Pass.
+
+The game has been supported by content updates after its release, adding event gamemodes, recipes, and appliances.
+
+## Reception
+
+Reception
+
+Aggregate score
+| Aggregator | Score
+| OpenCritic | 73/100 82% recommend
+
+Review scores
+| Publication | Score
+| TheGamer | 3.5/5
+| Nintendo Life | 7/10
+| Push Square | 8/10
+
+PlateUp! received "fair" reviews according to review aggregation website OpenCritic, with 82% of critics recommending the game.
+
+Reviewers generally praised the gameplay of the game. Nintendo Life considered the roguelike elements and progression between runs of the game to provide variety and encourage repeat play, describing the game as addicting. Push Square described the game as encouraging collaboration rather than chaos and as being divisible into tasks, making the game calming. Polygon praised the roguelike mechanics for improving the strategy and replayability of the game, and considered the game fun in groups, describing it as a "fantastic double-date game". In contrast, TheGamer claimed the game would be divisive due to its difficulty curve, especially among games of its type.
+
+The art and interface received more negative feedback. Multiple reviewers criticized the controls, describing them as "imprecise" and "clunky", and the interface, describing it as "cluttered", or commenting that the graphics made it difficult to identify items.
+
+PlateUp! drew comparisons to Team17's 2016 cooking simulation game Overcooked. Nintendo Life considered the games similar, but considered the roguelike elements and progression to make them different experiences. Push Square considered that, while Overcooked caused chaos and arguments, PlateUp! encouraged players to collaborate and work on simple tasks.
+
+The game was commercially successful, and had sold more than 1.5 million copies on Steam as of February 2024, and 2 million as of March 2026. van Rensburg credited popularity among online streamers as beneficial to the game's success. By February 2024, it had reached nearly 20 million hours watched on streaming service Twitch. Asked if he designed the game to be streamable, van Rensburg replied that it was not, instead citing the game's short sessions as making it easy for streamers to structure content and easy for viewers to start watching.
+
+## References
+- 1 2 3 4 5 6 7 Sayers, Jade (15 February 2024). "Review: PlateUp! (PS5) - Co-Op Restaurant Roguelite Serves up a Treat". Push Square.
+- 1 2 3 4 5 6 7 8 Tablot, Ken (15 February 2024). "Review: PlateUp! (Switch) - A Tasty & Chaotic Roguelite Cooking Sim". Nintendo Life.
+- 1 2 3 4 Volk, Pete (15 February 2024). "PlateUp!, now on Game Pass and consoles, is perfect for virtual double dates". Polygon.
+- ↑ "Classic cooking action with permanent roguelite progression. Hire your friends - or do it all yourself!". Yogscast Games. Retrieved 30 September 2024.
+- 1 2 3 4 Batchelor, James (8 February 2024). "PlateUp's solo dev shares recipe for success". Gamesindustry.biz.
+- 1 2 Lewis, Catherine (31 October 2023). "Chaotic cooking game PlateUp! Was created to be an accessible and endlessly replayable co-op title, says developer". TechRadar.
+- 1 2 Romano, Sal (7 September 2023). "PlateUp! For PS5, Xbox Series, PS4, Xbox One, and Switch launches November 2 [Update: Delayed to early 2024]". Gematsu.
+- ↑ Wales, Matt (19 April 2023). "Everything featured in today's Nintendo Indie World Showcase". Eurogamer.
+- 1 2 Kerry, Ben (11 February 2024). "Interview: PlateUp! Dev Talks About 'The Benefits' of Being Included in Xbox Game Pass". Pure Xbox.
+- ↑ Sheehan, Gavin (9 August 2024). "PlateUp! Has Released an All-New "Fully Loaded" Update". Bleeding Cool.
+- 1 2 "PlateUp! Reviews". OpenCritic. Retrieved 12 September 2024.
+- 1 2 3 Ashcroft, Helen (12 August 2022). "Plate Up! Review: Grab a Plate". TheGamer.
+- ↑ Carter, Justin (8 February 2024). "PlateUp! Serves up 1.5 million Steam sales ahead of console launch". Game Developer.
+- ↑ "Yogscast Games on Its Publishing Approach, Roguelikes, & Indie Hits". 80.lv. 12 March 2026.
+- ↑ Ozzy, Dave (1 February 2024). "Exclusive Interview – Why It's Happening and Yogscast Games want us to PlateUp!". The Xbox Hub.
+
+## External links
+- Official website
+- PlateUp! at IMDb
+
+Retrieved from "https://en.wikipedia.org/w/index.php?title=PlateUp!&oldid=1385019388"
+
+Categories:
+- 2022 video games
+- Cooperative video games
+- Roguelike video games
+- Simulation video games
+- Windows games
+- Nintendo Switch games
+- PlayStation 4 games
+- PlayStation 5 games
+- Xbox One games
+- Xbox Series X and Series S games
+- Multiplayer and single-player video games
+- Video games developed in the United Kingdom
+- Yogscast Games games
+
+Hidden categories:
+- Articles with short description
+- Short description matches Wikidata
+- Use dmy dates from September 2024
+- Articles using Infobox video game using locally defined parameters
+- Articles using Wikidata infoboxes with locally defined images
+- Articles using Video game reviews template in single platform mode
+- Official website different in Wikidata and Wikipedia
+- IMDb title ID not in Wikidata

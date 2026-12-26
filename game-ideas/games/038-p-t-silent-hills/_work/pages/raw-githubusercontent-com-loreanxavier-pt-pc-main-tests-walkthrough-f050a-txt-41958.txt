@@ -1,0 +1,6 @@
+ADDRESS: https://raw.githubusercontent.com/LoreanXavier/pt-pc/main/tests/walkthrough/f050a.txt
+READ ON: 2026-12-25
+
+sanchor
+gfile 0 -1.4 -4.0
+

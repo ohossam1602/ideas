@@ -1,0 +1,53 @@
+ADDRESS: https://wikily.gg/planet-zoo-2/transport/riverboat
+READ ON: 2026-12-25
+
+# Riverboat Speed, Seats and Track Limits | Planet Zoo 2 WikiWikilyWikily
+
+# Riverboat
+
+Transport ride
+
+Seats
+
+12 per boat
+
+Vehicle limit
+
+20
+
+Starting speed
+
+6.5 mph (10.5 km/h)
+
+Speed range
+
+5 to 10 mph (8.0 to 16.1 km/h)
+
+## Requirements
+- Power
+- Queue path at each station entrance
+- Path at each station exit
+
+## Description
+
+Powered boat that follows a track for viewing animals or for transportation around your zoo. Should be placed in a body of water. Holds up to 12 guests per Boat.
+
+## Track building
+
+### Curve
+
+-90° to 90°
+
+### Track piece length
+
+12 to 30 m, starts at 12 m
+
+### Water
+
+Built on water
+
+## Other transport rides
+
+4x4 Adventure TourMonorailSmall Steam TrainSuspended Gondola
+
+Join the creator communityThe people who build the Planet Zoo 2 wiki are on our Discord. Ask questions, suggest pages or help build it with us.Join Discord (opens Discord in a new tab)

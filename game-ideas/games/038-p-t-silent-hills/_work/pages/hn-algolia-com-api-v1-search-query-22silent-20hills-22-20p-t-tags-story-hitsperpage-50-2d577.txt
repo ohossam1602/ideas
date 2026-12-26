@@ -1,0 +1,30 @@
+ADDRESS: https://hn.algolia.com/api/v1/search?query=%22Silent%20Hills%22%20P.T.&tags=story&hitsPerPage=50
+READ ON: 2026-12-25
+
+{
+ "exhaustive": {
+  "nbHits": true,
+  "typo": true
+ },
+ "exhaustiveNbHits": true,
+ "exhaustiveTypo": true,
+ "hits": [],
+ "hitsPerPage": 50,
+ "nbHits": 0,
+ "nbPages": 0,
+ "page": 0,
+ "params": "query=%22Silent+Hills%22+P.T.&tags=story&hitsPerPage=50&advancedSyntax=true&analyticsTags=backend",
+ "processingTimeMS": 1,
+ "processingTimingsMS": {
+  "_request": {
+   "queue": 1,
+   "roundTrip": 18
+  },
+  "fetch": {
+   "query": 1
+  },
+  "total": 1
+ },
+ "query": "\"Silent Hills\" P.T.",
+ "serverTimeMS": 3
+}

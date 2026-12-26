@@ -1,0 +1,5 @@
+<<<
+A rose bouquet costs fifty cuts and pays less than a sunflower bouquet of five.
+===
+A rose bouquet takes fifty cuttings and pays less than a sunflower bouquet of five.
+>>>

@@ -1,0 +1,26 @@
+ADDRESS: https://store.steampowered.com/api/storesearch/?term=Hometopia&l=english&cc=us
+READ ON: 2026-12-25
+
+{
+ "total": 1,
+ "items": [
+  {
+   "type": "app",
+   "name": "Hometopia",
+   "id": 1138640,
+   "price": {
+    "currency": "USD",
+    "initial": 899,
+    "final": 899
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1138640/67b638a3a554ee109598fa4a8c68ce41ceb04d43/capsule_231x87.jpg?t=1743629398",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  }
+ ]
+}

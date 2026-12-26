@@ -1,0 +1,127 @@
+ADDRESS: https://en.wikipedia.org/wiki/HPL_Engine
+READ ON: 2026-12-25
+
+# Frictional Games - Wikipedia
+
+From Wikipedia, the free encyclopedia
+
+(Redirected from HPL Engine)
+
+Swedish video game developer
+| Frictional Games AB
+
+| Type | Private
+| Industry | Video games
+| Founded | 1 January 2007; 19 years ago (2007-01-01) in Helsingborg, Sweden
+| Founders | Thomas Grip; Jens Nilsson
+| Headquarters | Malmö, Sweden
+| Key people | Thomas Grip (creative director); Fredrik Olsson (creative lead)
+| Products | Penumbra series; Amnesia series; Soma
+| Number of employees | 35 (2025)
+| Website | frictionalgames.com
+
+Frictional Games AB is a Swedish independent video game developer based in Malmö, founded in January 2007 by Thomas Grip and Jens Nilsson. The company specialises in the development of survival horror games with very little or no combat gameplay mechanics. It is best known for its games Amnesia: The Dark Descent (2010) and Soma (2015).
+
+## History
+
+Thomas Grip, the co-founder of Frictional Games, at the 2016 Game Developers Conference
+
+Frictional Games was founded by Thomas Grip and Jens Nilsson. Before founding the company, both had little professional experience in the video game industry, having only done some freelance jobs. The two began co-operating when Nilsson joined Grip on Unbirth, a hobby project that was later cancelled. They subsequently collaborated on other projects and formally established Frictional on 1 January 2007. The company was established in Helsingborg, Sweden, although most members worked remotely from other parts of Europe. Frictional's first game was Penumbra: Overture, based on a tech demo titled Penumbra and released in 2007. It was originally planned to be the first episode in a trilogy, however, due to problems with publisher Lexicon Entertainment, Frictional shifted to a partnership with Paradox Interactive. Under Paradox, the two remaining games in the trilogy were released as one game under the title Penumbra: Black Plague in 2008, followed by an additional expansion pack titled Penumbra: Requiem the same year.
+
+Over an exactly three-year-long timespan, Frictional created and self-published Amnesia: The Dark Descent. The game was released on 8 September 2010 to generally favourable reviews; however, Frictional noted that it expected the game to struggle to become popular and profitable given its lack of a third-party publisher. Amnesia: The Dark Descent sold 36,000 copies within its first month of release, and a total of 1,360,000 copies within the first two years, earning the company a total revenue of about US$3.6 million in contrast to its US$360,000 development budget. According to Nilsson, the Frictional team did not know how to continue the Amnesia series and feared that a misguided attempt at an Amnesia game would "fail miserably". Instead, the team opted to draft The Chinese Room as a third-party developer to develop a second game, giving it advice on the horror aspects, while The Chinese Room was responsible for the plot and gameplay development. The game, Amnesia: A Machine for Pigs, was released by Frictional in 2013.
+
+During the time of A Machine for Pigs' development, Frictional itself started working on a new game, which eventually became Soma, announced shortly after the release of Amnesia: A Machine for Pigs. Soma was self-released by Frictional on 22 September 2015 to generally favourable reviews and initial sales higher than those of Amnesia: The Dark Descent within the first days: Soma sold 92,000 units within ten days (in contrast to the 20,000 first-week sales of Amnesia: The Dark Descent), and 450,000 units in its first year (in contrast to the 390,000 first-year sales of Amnesia: The Dark Descent).
+
+In 2016, Frictional Games announced that it began the production of two new, yet unannounced games, as a result of the high profitability of Soma. By 2019, it also planned to start pre-production on a third unannounced game. In August 2017, Frictional moved from Helsingborg to new offices on Stora Nygatan in Malmö. Around this time, the company had 16 employees. The Malmö offices housed half of its 25 staff members. Amnesia: Rebirth, a follow-up to The Dark Descent, was announced with a trailer in March 2020 and was released in October 2020.
+
+Frictional Games released Amnesia: The Bunker on 6 June 2023 which marks the fourth installment of the Amnesia series.
+
+As of October 2025, Frictional Games began releasing an ARG teaser for a joint project with Kepler Interactive. Content that was released as an update to SOMA led players to an interactive website for a fictional Hotel Samsara which encourages players to sign up for future updates on the project. Ontos, a spiritual successor to SOMA, was announced with a trailer at the 2025 Game Awards. The game will star Stellan Skarsgard and follow "a search for answers [which] quickly spirals into something far stranger."
+
+## Technology
+
+The HPL Engine is Frictional's in-house game engine. It is named after writer H. P. Lovecraft. The first iteration of the engine, HPL Engine 1, was used for the Penumbra series. This iteration was made open-source software on 12 May 2010, with most of the code licensed under GNU GPL-3.0-or-later. HPL Engine 2 was used for Amnesia: The Dark Descent and Amnesia: A Machine for Pigs, as well as prototype versions of Gone Home. It was also released under the GNU GPL-3.0-or-later licence, on 23 September 2020. HPL Engine 3 was used for Soma and later evolved into HPL Engine 3.5, which was used in Amnesia: Rebirth and Amnesia: The Bunker. A subsequent major version, HPL Engine 4, is planned for use in Ontos.
+
+## Games
+| Year | Title | Platform(s) | Publisher(s)
+| 2007 | Penumbra: Overture | Linux, macOS, Windows | Paradox Interactive
+| 2008 | Penumbra: Black Plague | Linux, macOS, Windows
+| Penumbra: Requiem | Linux, macOS, Windows
+| 2010 | Amnesia: The Dark Descent | Linux, macOS, Nintendo Switch, PlayStation 4, Windows, Xbox One | Frictional Games
+| 2013 | Amnesia: A Machine for Pigs[a] | Linux, macOS, Nintendo Switch, PlayStation 4, Windows, Xbox One
+| 2015 | Soma | Linux, macOS, Nintendo Switch, PlayStation 4, Windows, Xbox One
+| 2020 | Amnesia: Rebirth | Amazon Luna, Linux, Nintendo Switch 2, PlayStation 4, Windows, Xbox One, Xbox Series X/S
+| 2023 | Amnesia: The Bunker | PlayStation 4, Windows, Xbox One, Xbox Series X/S
+| 2027 | Ontos | PlayStation 5, Windows, Xbox Series X/S | Kepler Interactive
+
+## Notes
+- ↑ Amnesia: A Machine for Pigs was developed by The Chinese Room.
+
+## References
+- ↑ "Fredrik Olsson: Amnesia: The Bunker and Immersive Horror | Game Dev is (Not) Easy Podcast #7". YouTube. 12 December 2025.
+- 1 2 Rose, Mike (1 February 2011). "Road To The IGF: Thomas Grip of Frictional Games Talks Amnesia". Gamasutra. Archived from the original on 10 April 2019. Retrieved 5 January 2020.
+- 1 2 Pickering, Chris (21 October 2010). "The Making of Frictional Games". Bit-Tech. Archived from the original on 23 October 2012. Retrieved 7 May 2017.
+- 1 2 3 "About Frictional". Frictional Games. 20 December 2019. Archived from the original on 26 April 2021. Retrieved 6 January 2020.
+- ↑ Reed, Ashley (18 September 2015). "The creators of Amnesia want to fix what Resident Evil and Silent Hill broke". GamesRadar+. Archived from the original on 31 October 2019. Retrieved 5 January 2020.
+- 1 2 3 Alexander, Leigh (30 October 2008). "Interview: How Frictional Games Does Frightening Without Fighting". Gamasutra. Archived from the original on 10 April 2019. Retrieved 5 January 2020.
+- ↑ Walker, John (17 February 2009). "Frictional Games On Penumbra And The Future". Rock, Paper, Shotgun. Archived from the original on 30 September 2017. Retrieved 7 May 2017.
+- ↑ Graft, Kris (8 May 2014). "Four ways to design for horror, from Amnesia dev Frictional Games". Gamasutra. Archived from the original on 27 March 2019. Retrieved 5 January 2020.
+- ↑ Paget, Mat (22 January 2017). "How Resident Evil became the 'guiding light' for SOMA and Amnesia". PC Gamer. Archived from the original on 29 August 2019. Retrieved 5 January 2020.
+- ↑ Mattas, Jeff (17 September 2010). "Frictional Games Examines Amnesia: The Dark Descent's Awesome Reception and Decent Sales". Shacknews. Archived from the original on 27 March 2019. Retrieved 5 January 2020.
+- ↑ Mattas, Jeff (25 October 2010). "Amnesia Developers Discuss Sales, Piracy, and Future of Frictional Games". Shacknews. Archived from the original on 10 January 2019. Retrieved 5 January 2020.
+- ↑ Weber, Rachel (11 September 2012). "Amnesia earns Frictional Games over $3.6 million". GamesIndustry.biz. Archived from the original on 27 March 2019. Retrieved 5 January 2020.
+- 1 2 Rose, Mike (10 September 2013). "Why Frictional passed Amnesia to Dear Esther's developer". Gamasutra. Archived from the original on 27 March 2019. Retrieved 5 January 2020.
+- ↑ McElroy, Griffin (22 February 2012). "Amnesia follow-up coming from Frictional Games and Dear Esther developer". Polygon. Archived from the original on 8 October 2017. Retrieved 7 May 2017.
+- ↑ Nunneley, Stephany (11 October 2013). "SOMA debut trailer released by Frictional Games, out on PC and PS4 in 2015". VG247. Archived from the original on 19 February 2017. Retrieved 7 May 2017.
+- ↑ Makuch, Eddie (1 October 2015). "PS4/PC Horror Game SOMA Sells 92k Copies, Enough to Pay Bills for Two Years". GameSpot. Archived from the original on 8 October 2017. Retrieved 7 May 2017.
+- ↑ Favis, Elise (26 September 2016). "Soma Turns A Profit After Selling Nearly Half A Million Copies". Game Informer. Archived from the original on 30 August 2019. Retrieved 5 January 2020.
+- ↑ Bertz, Matt (24 March 2016). "With Soma Approaching Profitability, Frictional Games Expands Scope To Two New Projects". Game Informer. Archived from the original on 26 August 2019. Retrieved 5 January 2020.
+- ↑ Wahlstedt, Sally (10 August 2017). "Malmös spelvärld växer – hyllad studio öppnar kontor vid Hansa" [Malmö's gaming world is growing - acclaimed studio opens office at Hansa]. Sydsvenskan (in Swedish). Archived from the original on 13 August 2017. Retrieved 6 January 2020.
+- ↑ Chalk, Andy (28 September 2017). "Soma studio's next game is in full production and will be 'horrific'". PC Gamer. Archived from the original on 22 August 2019. Retrieved 5 January 2020.
+- ↑ Carpenter, Nicole (6 March 2020). "Amnesia: Rebirth, a direct sequel to the original, coming this fall". Polygon. Archived from the original on 7 March 2020. Retrieved 6 March 2020.
+- ↑ Bell, Alice (6 June 2023). "Amnesia: The Bunker review: a grim yet refreshing horror bottle episode". Rock, Paper, Shotgun. Retrieved 25 February 2026.
+- ↑ Andy Chalk (2 October 2025). "Amnesia creator Frictional Games teases its next game, and it may be something new but it sure feels like SOMA". PC Gamer. Retrieved 23 October 2025.
+- ↑ "Ontos - Reveal Trailer | PS5 Games". YouTube. 11 December 2025.
+- ↑ Moser, AJ (16 August 2016). "How H.P. Lovecraft's Horror Crafted A Subgenre Of Video Games". Game Informer. Archived from the original on 23 August 2019. Retrieved 5 January 2020.
+- ↑ Frictional Games (12 May 2010). "FrictionalGames/HPL1Engine: A real time 3D engine". GitHub. Archived from the original on 8 June 2018. Retrieved 8 May 2017.
+- ↑ de Matos, Xav (22 February 2012). "Building A Machine for Pigs and expanding the universe of Amnesia". Engadget. Archived from the original on 26 April 2021. Retrieved 1 December 2020.
+- ↑ Green, Holly (1 August 2017). "Tacoma Pursues New Paths for Game Narratives". Paste. Archived from the original on 26 April 2021. Retrieved 1 December 2020.
+- ↑ Frictional Games (23 September 2020). "Amnesia is now open source!". Frictional Games. Archived from the original on 18 June 2022. Retrieved 18 June 2022.
+- ↑ Thomas Grip (11 December 2025). "Introducing Ontos – Frictional Games' Spiritual Successor to Soma". Xbox Wire. Archived from the original on 18 December 2025. Retrieved 5 January 2026.
+
+## External links
+- Official website
+| v; t; e Frictional Games
+| Penumbra series | Overture; Black Plague; Requiem
+| Amnesia series | The Dark Descent; A Machine for Pigs; Rebirth; The Bunker
+| Other | Soma; Ontos
+
+Portals:
+- Video games
+- Companies
+- Sweden
+
+Frictional Games at Wikipedia's sister projects:
+- Media from Commons
+| Authority control databases | VIAF
+
+Retrieved from "https://en.wikipedia.org/w/index.php?title=Frictional_Games&oldid=1390716352#Technology"
+
+Categories:
+- Companies based in Malmö
+- Indie game developers
+- Privately held companies of Sweden
+- Swedish companies established in 2007
+- Video game companies established in 2007
+- Video game companies of Sweden
+- Video game development companies
+
+Hidden categories:
+- Articles with short description
+- Short description matches Wikidata
+- Use British English from January 2020
+- All Wikipedia articles written in British English
+- Use dmy dates from January 2020
+- Pages with non-numeric formatnum arguments
+- CS1 Swedish-language sources (sv)
+- Official website different in Wikidata and Wikipedia

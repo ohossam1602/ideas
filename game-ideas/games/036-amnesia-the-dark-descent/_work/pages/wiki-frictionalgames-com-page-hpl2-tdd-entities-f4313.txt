@@ -1,0 +1,21 @@
+ADDRESS: https://wiki.frictionalgames.com/page/HPL2/TDD/Entities
+READ ON: 2026-12-25
+
+# HPL2/TDD/Entities - Frictional Wiki
+
+From Frictional Wiki
+
+< HPL2‎ | TDD
+
+Jump to navigation Jump to search
+
+An entity is a HPL2 component which allows interactions and can be manipulated with script. When placed in the level editor, all entities will have some generic parameters and their own parameters which are specific to their types. Further reading:
+- Placing entities in a map (Entity Edit Mode)
+- Generic parameters of placed entities
+- All entity types
+
+Entities are made using the Model Editor. Check out the tutorials for this editor:
+- Making a basic entity
+- Making a ragdoll entity (Warning! Advanced)
+
+Retrieved from "https://wiki.frictionalgames.com/page?title=HPL2/TDD/Entities&oldid=4440"

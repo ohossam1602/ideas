@@ -1,0 +1,18 @@
+ADDRESS: https://store.steampowered.com/api/appdetails?appids=2653790&cc=us&filters=price_overview
+READ ON: 2026-12-25
+
+{
+ "2653790": {
+  "success": true,
+  "data": {
+   "price_overview": {
+    "currency": "USD",
+    "initial": 399,
+    "final": 279,
+    "discount_percent": 30,
+    "initial_formatted": "$3.99",
+    "final_formatted": "$2.79"
+   }
+  }
+ }
+}

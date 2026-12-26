@@ -1,0 +1,6 @@
+@@@FILE 08-what-players-liked.md
+@@@OLD
+- **Why:** it answers the one pain of the game (point 4): the player may keep an animal instead of giving it away.
+@@@NEW
+- **Why:** it softens the hurt of the goodbye (point 4): the player may keep an animal instead of giving it away.
+@@@END

@@ -1,0 +1,121 @@
+ADDRESS: https://slimerancher.wiki.gg/wiki/Hunter_Slime_(Slime_Rancher)
+READ ON: 2026-12-25
+
+# Hunter Slime (Slime Rancher) - Slime Rancher Wiki
+
+From Slime Rancher Wiki
+
+Jump to navigation Jump to search
+
+This article is about the Hunter Slime in Slime Rancher. For the Slime Rancher 2 equivalent, see Hunter Slime (Slime Rancher 2).
+
+Hunter Slime
+
+Nevermind the rabbit, have you seen any chickens?
+
+Facts
+
+Diet
+
+Meat
+
+Favorite
+
+Roostro
+
+Plort
+
+Hunter Plort
+
+Toy
+
+Stuffed Chicken
+
+Info
+
+Appearance
+
+Moss Blanket
+Glass Desert
+The Wilds
+The Slimeulation
+
+Hunter Slime is a slime found in Slime Rancher.
+
+## Contents
+- 1 Description
+- 2 Slimepedia entry
+- 2.1 Slimeology
+- 2.2 Rancher Risks
+- 2.3 Plortonomics
+- 3 Appearance
+- 3.1 Pure
+- 3.2 Largo
+- 3.3 Gordo
+- 4 Features
+- 5 Gallery
+- 6 History
+- 7 Trivia
+
+## Description
+
+...
+
+## Slimepedia entry
+
+### Slimeology
+
+The hunter slime is the wild cousin of the tabby slime. A much more capable creature than the playful tabbies, the hunter slime excels at stalking the chickens of the Far, Far Range.
+
+A hunter slime's slimological makeup allows for a natural cloaking ability that renders it almost completely invisible. Their only tell is in their giant, almond eyes, which can often be seen hovering in the dark. This effect is often described by unsuspecting ranchers as 'aaaahhhhHHH!'
+
+### Rancher Risks
+
+A hunter slime has keen senses and can detect its prey from great distances. This makes finding a good location for their corrals challenging.
+
+Additionally, the wild nature of the hunter is also passed on to any largos formed from its plorts. A newly created hunter largo will always be feral! A prepared rancher knows that breeding hunter largos should always be done slowly, with a few chickens on hand to calm them down.
+
+### Plortonomics
+
+Amazingly, a serum can be made from hunter slime plorts that can actually render a person invisible! The effect only lasts for about a day, but this serum is nonetheless incredibly popular back on Earth as many people find its effects very soothing.
+
+Sometimes you feel like you just want to disappear for a while. But then about a day goes by and you realize that not only did you miss being seen, but others missed seeing you too.
+
+## Appearance
+
+### Pure
+
+### Largo
+
+### Gordo
+
+## Features
+
+## Gallery
+
+## History
+| Historical
+| Before 0.2.0 | Implementation of Hunter Slimes into the game's code, though unfinished. They borrow their model from the Tabby Slime and their plorts are untextured and unsellable.
+| Early Access
+| 0.3.5 | Remade and fully introduced.
+| 0.3.5b | Slightly increased spawn rates.
+| 0.3.5c | Fixed grammatical error in its Slimepedia entry.
+| 0.5.0 | Hunter Largos that get sufficiently agitated will now revert to their feral form.
+| 0.6.0 | Fixed especially agitated feral Hunter Slimes immediately turning feral again when calmed by the Taming Bell.
+| Full Release
+| 1.3.0 | Fixed bug where some slimes (especially Hunter Largos) were not becoming agitated, even under the most extreme circumstances.
+| 1.4.0 | Hunter Largos now correctly pounce towards the player.
+| ? | Saber Hunter largos now appropriately go invisible when readying a pounce.
+| 1.4.2 | Fixed an issue with hunter largo mouths.
+
+## Trivia
+- ...
+
+Retrieved from "https://slimerancher.wiki.gg/wiki/Hunter_Slime_(Slime_Rancher)?oldid=5911"
+
+Category:
+- Slimes (SR)
+
+Hidden categories:
+- Pages with hatnotes
+- Pages with DRUID infoboxes

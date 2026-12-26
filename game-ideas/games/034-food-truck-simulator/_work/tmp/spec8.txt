@@ -1,0 +1,14 @@
+@@@FILE 07-controls-and-interface.md
+@@@OLD
+(lower left), a list of 8 to 9 keys (lower right), subtitles. Up to seven things at once (`038-driving-with-clock-and-markers-xbox.jpg`). The key list never fades and has a spelling fault ("Handbreak").
+@@@NEW
+(lower left), a prompt "Foodtruck Controls" (lower right), subtitles. Up to seven things at once (`038-driving-with-clock-and-markers-xbox.jpg`). The demo of 2022 kept a list of 9 keys on screen instead (`037-shop-sign-and-key-list.jpg`), with a spelling fault ("Handbreak"); the later pictures show only the prompt (`039-first-person-driving.jpg`).
+@@@END
+@@@FILE 07-controls-and-interface.md
+@@@OLD
+what it opens was not seen |
+| | | |
+@@@NEW
+what it opens was not seen |
+| | | |
+@@@END

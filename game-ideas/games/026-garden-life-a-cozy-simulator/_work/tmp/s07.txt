@@ -1,0 +1,5 @@
+<<<
+Drop goods, see a price for the chosen place, "You will receive payment in the morning" and the sum received from the last sales
+===
+Drop goods, see the price of the stack, "You will receive payment in the morning" and the sum received from the last sales
+>>>

@@ -1,0 +1,342 @@
+ADDRESS: https://nookipedia.com/wiki/Animal_Crossing:_New_Horizons/Update_history
+READ ON: 2026-12-25
+
+# Animal Crossing: New Horizons update history - Animal Crossing Wiki - Nookipedia
+
+< Animal Crossing: New Horizons
+
+This article or section contains information about game updates.
+
+The last updates to this article may not reflect the most current or accurate information about the game.
+
+Current version:
+
+3.0.3 (released April 29, 2026)
+
+From its release in March 2020 until January 2026, Animal Crossing: New Horizons has received 13 free content updates, one paid DLC expansion, and a paid Nintendo Switch 2 Edition. The free updates included new events, gameplay elements, characters, and items.
+
+Each major update was released worldwide at 10 AM JST (1 AM UTC), causing them to become available the night before their scheduled release date in some regions, such as the Americas. The 2.0 update was released at 1 AM UTC on November 4, 2021, 24 hours ahead of its scheduled release on November 5. Similarly, the 3.0 update, scheduled for release on January 15, 2026, was released at 12 PM UTC on January 14, coinciding with midnight on January 15 in New Zealand and the morning of January 14 in the Americas. The Happy Home Paradise and Nintendo Switch 2 Edition DLC were not unlocked alongside their corresponding updates, instead becoming available at midnight in each region.
+
+Online multiplayer can only be participated in if the most recent update is installed. The version number is displayed on the title screen and when talking to Orville about multiplayer functions.
+
+Below is a timeline of updates, as well as their official North American patch notes where available. For more information, refer to the respective articles on each major update.
+| Version | Changelog
+| 3.0.3 April 29, 2026 | Official changelog:; The following updates have been made when playing the game on Nintendo Switch 2 and Nintendo Switch:; General updates; The 25th Anniversary leaf statue is now available for purchase from the Nook Shopping furniture catalog.; Even players who have not previously obtained the leaf statue will now see it in their catalog.; The price of the leaf statue has also been adjusted with this update.; Fixed an issue where images for some items would not display when opening your home storage or the hotel room decoration catalog.
+| 3.0.2
+April 13, 2026 |
+
+Official changelog:
+- The following updates have been made when playing the game on Nintendo Switch 2 and Nintendo Switch:
+- General updates
+- A commemorative item for the 25th anniversary of the Animal Crossing series has been added. Please check the in-game mailbox to receive it.
+- Fixed an issue in hotel guest rooms where furniture placement or guest behavior could prevent exiting the room.
+- Fixed an issue where crafting multiple items at once using a DIY recipe requiring six types of materials could sometimes be completed even without sufficient materials.
+- Fixed an issue where a dung beetle appearing on a snowball could remain on-screen after the snowball disappeared.
+- Fixed an issue where items could pop out of a rock before the shovel made contact when hitting it.
+- This issue was addressed in Ver. 3.0.1, but could still occur under certain conditions, so it has been fixed again.
+- Fixed an issue where bringing custom designs created by the player to a Slumber Island could prevent them from being displayed at Able Sisters or uploaded to the Custom Design Portal.
+- Fixed an issue where glowing spots on the island would not appear lit when viewing the island from the plane while returning from another island.
+- Fixed an issue where villagers who had promised to visit the player’s home could sometimes appear in unnatural locations inside the house.
+- Other adjustments and corrections were made to improve the game play experience.
+- Changes to DLC
+
+The following issues related to the paid DLC Animal Crossing: New Horizons – Happy Home Paradise have been fixed.
+- Fixed an issue where animals requesting vacation homes would stop appearing on the beach even when some animals still do not have vacation homes.
+| 3.0.1
+February 18, 2026 |
+
+Official changelog:
+- The following updates have been made when playing the game on Nintendo Switch 2 and Nintendo Switch:
+- Fixed an issue where the game would run slower than normal after exiting the island hotel to an outdoor area.
+- Fixed an issue where, when asking Resetti to clean up the island, fences that were put away or in storage could change into different customizations or be duplicated, and some cleaned-up items could disappear.
+- Fixed an issue where Timmy and Tommy would sometimes stop following the player inside Nook’s Cranny.
+- Fixed an issue where items could pop out of a rock before the shovel made contact when hitting it.
+- Fixed an issue where, after playing with another player on a slumber island, home remodeling or relocation could become unavailable on the slumber island.
+- Fixed an issue where the Camera app installation sequence could play when redeeming the Island Designer license at Nook Stop.
+- Fixed an issue where some items were displayed in incorrect positions in the catalog used for photo studios and hotel decorating.
+- Other adjustments and corrections were made to improve the game play experience.
+- The following updates have been made when playing the game on Nintendo Switch 2:
+- Fixed an issue where clouds near the horizon could appear misaligned outdoors on the island, causing parts of the sky to show unnaturally.
+- Adjusted controller vibration intensity to match the level when playing on Nintendo Switch.
+| 3.0
+January 14, 2026 |
+
+Free Update
+
+Official changelog:
+- General updates (Nintendo Switch 2 and Nintendo Switch)
+- The previously announced new content and features have been added.
+- It's now possible to craft up to 10 items at once if you have enough materials.
+- Items stored in your home storage can now be used as DIY materials.
+- The DIY Recipes app now includes a page where you can check hotel DIY requests and items requested by Tom Nook as you progress through the game.
+- Items obtained by linking with Animal Crossing: Pocket Camp can now always be ordered from Nook Shopping.
+- Super Mario Bros. items can now be ordered from Nook Shopping without linking to a Nintendo Account.
+- While outdoors on an island, holding down the L Button allows you to move while facing the same direction.
+- When changing the island tune at Resident Services, Isabelle will now suggest recommended melodies, including the original island tune.
+- When changing the island flag at Resident Services, you can now revert it to the original design from when the island was created.
+- You can now purchase up to 50 Customization Kits at once from Nook's Cranny.
+- Several items, including Snowflakes, can now be sold at the drop-off box at Nook's Cranny.
+- You will receive a Pearl every time you give a scallop to Pascal.
+- You can now ask Leif to remove weeds when there are 30 or more weeds on your island, either on Harv's Island or during his visits
+- The fee for asking Leif to remove weeds has been reduced.
+- New tips have been added to the Island Life 101 app.
+- Additional Nook Miles tasks have been added alongside the new features.
+- The order of some collaboration items has been updated in the catalogs used for photo studios and hotel decorating.
+- Other adjustments and corrections were made to improve the gameplay experience.
+- Nintendo Switch 2 Specific Updates
+- Fixed an issue where the startup sound for Nook Shopping on the smartphone would not play correctly.
+- NookLink (Nintendo Switch App) Updates
+- Added new articles to the Island Newspaper.
+- The Catalog now supports new items added in Ver. 3.0.0.
+| 2.0.8 June 18, 2025 | Official changelog:; Fixed bugs on Nintendo Switch 2; Fixed an issue where the game could not progress when attempting to change the door decoration variation while suggesting a resident's home exterior to Tom Nook at Resident Services.; Other Fixes; Fixed an issue where newly crafted fencing would not be added to the player’s inventory if a remade version of the same fence was already in their pocket.; Other adjustments and corrections were made to improve the game play experience.
+| 2.0.7 May 27, 2025 | Official changelog:; General; Improved the compatibility for multiplayer sessions between Nintendo Switch 2 and Nintendo Switch.
+| 2.0.6 November 14, 2022 | Official changelog:; General; Several issues have been addressed to improve the gameplay experience.
+| 2.0.5
+February 15, 2022 |
+
+Official changelog:
+- Fixed Issues
+- Fixed an issue where the player could not progress through the explanation about Photopia under specific conditions after moving to another island.
+- Fixed an issue where the game would not progress after a message was displayed when a conversation had started and a lot of furniture items had been placed on the island.
+- Fixed an issue where Luna would repeat the explanation related to the “Search by island name.” option over again.
+- Fixed an issue where island residents would wear custom designs as a different pattern type than how the custom design was displayed in the tailor shop.
+- Fixed an issue where an island resident visiting a player’s home would remain in the player’s home after the player used the Room Sketch app, the Happy Home Network app, or the Custom Designs Portal during the visit.
+- Fixed an issue where a player would use a door decoration when remodeling the home of an island resident, but the door decoration would sometimes be removed when a new day started.
+- Other adjustments and corrections were made to improve the gameplay experience.
+- Fixed Issues related to DLC
+
+The following issues related to the paid DLC Animal Crossing: New Horizons – Happy Home Paradise have been fixed.
+- Fixed an issue where the player could not progress past the loading screen when trying to revisit a vacation home if the player previously released an ant or fly in the yard of that vacation home while the conditions for ants or flies to appear were not met.
+- Fixed an issue where subsequent events would not progress properly if the player closed the software during a specific point while working on a facility.
+- Other adjustments and corrections were made to improve the gameplay experience.
+| 2.0.4 December 15, 2021 | Official changelog:; Fixed Issues; Fixed an issue where the ”ladder set-up kit” could disappear when the game was saved with the “ladder set-up kit” placed on the diagonal cliff on the third tier of a cliff formation.; Fixed an issue where under ”Seasonal Recipes” for DIY recipes, the ”maple-leaf rug” and “frozen floor tiles” were not being displayed under the appropriate seasons.; Other fixes have also been made for more enjoyable gameplay.; Fixed Issues related to DLC The following issues related to the paid DLC Animal Crossing: New Horizons – Happy Home Paradise have been fixed.; Fixed an issue where facility members wearing clothing that uses Custom Designs appear to not be wearing any clothing.; Fixed an issue in ”Showroom”, where uploading a player’s facilities after visiting another player’s facilities resulted in members of the player’s facilities appearing as island residents that visited the facilities.; Other fixes have also been made for more enjoyable gameplay.
+| 2.0.3 November 23, 2021 | Official changelog:; Fixed Issues related to DLC The following issues related to the paid DLC Animal Crossing: New Horizons – Happy Home Paradise have been fixed.; Fixed an issue where items could be duplicated through a specific method.; Fixed an issue where the same character could appear twice on the island where Paradise Planning is located.
+| 2.0.2
+November 18, 2021 |
+
+Official changelog:
+- Fixed Issues
+
+The following issues have been fixed.
+- During one of Kapp’n’s boat tours, Brewster could overlap with the player and prevent the player from moving.
+- Kapp’n’s song could stop playing and prevent the game from proceeding.
+- Selecting the “How does this work?” option when starting a group-stretching session during a multiplayer session could prevent the game from proceeding.
+- The poster for Orville would be available via Nook Shopping after inviting Wilbur to Photopia.
+- The poster for Wilbur would be available via Nook Shopping after inviting Orville to Photopia.
+- Placing certain furniture items on the pier could prevent the player from being able to speak with Kapp’n.
+- The warp function of the pipe item would stop working after the player discussed buying furniture from a resident inside the resident’s home.
+- The music for group stretching sometimes wouldn’t play if an audio device close to the plaza was playing music.
+- The Nook Miles+ goal “Visit the Roost for a Coffee Break” could appear multiple times on the same day.
+- Fixed Issues related to DLC
+
+The following issues related to the paid DLC Animal Crossing: New Horizons – Happy Home Paradise have been fixed.
+- The software would close when the player tried to lead Leif to the school and the placement of the furniture items in the school met certain requirements.
+- Using amiibo multiple times to change the members used in a facility could cause the software to close.
+- The software could close when the player repeatedly used amiibo at a finished vacation home to add or remove guests.
+- The Y Button could stop removing guests when the player repeatedly used amiibo to add a guest and then remove the guest using the Y Button.
+- While working, a design portfolio photo could continue to display in the upper-left of the screen after speaking to a client on the north beach.
+- Bells would be spent in addition to Poki when the player ordered a present for another resident through Wardell.
+- The message card regarding refunding miles for the Pro Decorating License could be sent multiple times.
+- The roommates would not appear in a follow-up scene if their shared vacation home situation ended while in the yard of their vacation home.
+| 2.0.1
+November 12, 2021 |
+
+Official changelog:
+- Fixed Issues
+- Fixed an issue that could occur if a player asks to remodel a resident's home while the airport gate is open.
+- Fixed an issue where the Kiki & Lala wand item was mistakenly appearing in Nook Shopping as "Not for sale."
+- Fixed an issue where the coconut juice and frozen treat set items would not appear under the Miscellaneous tab for DIY Recipes.
+- Fixed an issue where the flowing-river flooring item would not display properly in Photopia or expanded player homes when placed horizontally.
+- Fixed an issue where some residents would try to cook using something other than a kitchen item in their home.
+- Fixed an issue where residents visiting a player's home would talk as if they were in the café.
+- Fixed Issues related to DLC
+
+The following issues related to the paid DLC Animal Crossing: New Horizons – Happy Home Paradise have been fixed.
+- Fixed an issue that would allow players to proceed with the game without designing the school when normally the school would need to be designed. If you have save data where you proceeded without designing the school, you can use the following methods to restore your save data to proper conditions.
+- For Players that have not remodeled the school: After completing 1 or 2 other jobs, and no other events trigger at that time, the event to design the school will trigger.
+- For players that have remodeled the school: The event for designing the school will not trigger, but the features that normally unlock from the event to design the school (such as furniture items and room size) will become useable when you start your next job.
+- Fixed an issue causing an error to occur when using amiibo to change members at a facility.
+- Fixed an issue where you could obtain turnips countless times from Joan in the hospital.
+- Fixed an issue where the ripe sugarcane plant item would unlock by obtaining tomatoes.
+| Paid DLC November 5, 2021 | Animal Crossing: New Horizons – Happy Home Paradise
+| 2.0
+November 4, 2021 |
+
+Free Update
+
+Official changelog:
+- General updates
+- Brewster can now open a café in the museum.
+- Kapp'n can now offer boat tours.
+- Gyroids can now be unearthed.
+- Harv's Island can now be upgraded with an open-air market.
+- Cooking has been added to the game.
+- Group stretching sessions can be started in the plaza.
+- The Resident Representative can now establish ordinances to further customize the island.
+- Seasonal events can now occur every year.
+- The limited-time seasonal items from Nook Shopping will continue to be available every year as well.
+- The software now supports Animal Crossing amiibo cards Series 5.
+- It's now possible to use all of the Animal Crossing series amiibo to invite characters to Photopia.
+- The maximum number of designs that can be uploaded to the Custom Designs Portal has been increased to 200.
+- When dreaming, it's now possible to search for a destination by island name.
+- It's now possible to store recipe cards in your home storage.
+- When using the catalog at Photopia, it's now possible to select different variations of an item by using the X Button if you have obtained different variations of the same item.
+- A new feature has been added to make it easier to search for stored items when using "Sort: Type" in Decorating Mode while in your home or other locations.
+- As part of this change, adjustments have also been made to the order in which items are sorted.
+- The following content has also been added:
+- Additional items are available for purchase from various retailers like Nook's Cranny and the Able Sisters.
+- Additional redemption items are available as part of the Nook Mileage program.
+- Additional limited-time seasonal items will be available from Nook Shopping.
+- K.K. Slider has more music tracks to share.
+- New hairstyles and Reactions have been added.
+- New message-card options have been added.
+- New goals have been added to the Nook Mileage/Nook Miles+ program.
+- Home storage can be expanded.
+- Support for downloadable content (DLC)
+- This update adds support for the paid downloadable content Animal Crossing: New Horizons – Happy Home Paradise.
+- Please note the following conditions must be met to play content from Animal Crossing: New Horizons – Happy Home Paradise.
+- The building for Resident Services must be built.
+- You must have your own house.
+- You must have finished the DIY workshop.
+- Adjustments and fixed issues
+- Some item names have been changed.
+- An issue where only trash or stones could be obtained from created water features with a certain shape has been fixed.
+- Other adjustments and corrections were made to improve the gameplay experience.
+| 1.11.1 August 10, 2021 | Official changelog: The following issues that occurred in Ver. 1.11.0 have been fixed:; Fixed an issue where the DIY Recipes app does not order DIYs correctly when prompting an "Obtained order" sort.; Fixed an issue where certain items in Harv's Island could not be displayed.; Fixed an issue where Nook's Cranny could not play a different music track 10 minutes before the shop closed.; Fixed an issue where clouds would not appear in certain seasons.
+| 1.11.0 July 29, 2021 | Free Update Official changelog:; General updates; Seasonal events have been updated.; The following content has also been added:; Additional limited-time seasonal items from Nook Shopping.; Fixed issues; Adjustments and corrections were made to improve the gameplay experience.
+| 1.10.0 April 28, 2021 | Free Update Official changelog:; General updates; The May Day, International Museum Day, and “wedding season” seasonal events have been updated.; It's now possible to wake up from a dream by using the – Button.; The following content has also been added:; Additional limited-time seasonal items from Nook Shopping.; Fixed issues; Fixed an issue where the player could build a fence on the pier when standing on top of a custom design placed on the ground.; Other adjustments and corrections were made to improve the gameplay experience.
+| 1.9.0 March 18, 2021 | Free Update Official changelog:; General updates; The Bunny Day seasonal event has been updated.; Additional support for the Sanrio® Collaboration amiibo cards has been added.; New miles redemption options have been added to the Nook Stop.; Custom Design Pro Editor+; Adds additional custom design slots and new pattern options.; Custom Designs Portal; Adds access to the Custom Designs Portal from the Custom Designs app.; The following content has also been added:; Additional limited-time seasonal items from Nook Shopping.; Nintendo Switch Online membership item.; Fixed issues; Fixed an issue from Ver. 1.4.0 where if a player used a wand to transform, and then swapped their wand for another item while their pockets were full, the player would no longer be able to remove the transformation outfit.; Fixed an issue from Ver. 1.7.0 involving kits where a player could dig where they normally shouldn't be able to if they change their mind after using the “Let me imagine it...” option.; Other adjustments and corrections were made to improve the gameplay experience.
+| 1.8.0 February 25, 2021 | Free Update Official changelog:; General updates; Collaboration items have been added as part of the Super Mario Bros. 35th anniversary. These items can be ordered from Nook Shopping starting March 1, 2021.; The following content has also been added:; Additional limited-time seasonal items from Nook Shopping.; Fixed issues; Fixed an issue from Ver. 1.7.0 where if a User selected their own user icon from the HOME Menu followed by “Search for Users You Played With” in the “Add Friend” Menu after an online or local wireless multiplayer session, the Nintendo Switch User Nickname of the other player would be displayed under “In-Game Name” when that player was selected from “Users You Have Played With”.; Other adjustments and corrections were made to improve the gameplay experience.
+| 1.7.0 January 28, 2021 | Free Update Official changelog:; General updates; A seasonal event, Festivale, has been added.; The following content has also been added:; Additional limited-time seasonal items from Nook Shopping.; Fixed issues; Fixed an issue preventing players from receiving the mermaid fence recipe from Pascal.; Other adjustments and corrections were made to improve the gameplay experience.
+| 1.6.0 November 19, 2020 | Free Winter Update Official changelog:; General updates; Two seasonal events, Turkey Day and Toy Day, have been added.; Residents can visit Resident Services to put in a request to increase the capacity of their home storage.; Luna can now offer random dream destinations by selecting the “Surprise me” option.; A new feature for transferring save data between different systems has been added.; This feature only transfers save data for Animal Crossing: New Horizons. When necessary, please use the Nintendo Switch “Transfer Your User Data” feature as well.; The following content has also been added:; Additional Nook Miles redemption items.; Additional limited-time seasonal items from Nook Shopping.; Additional DIY recipes that use seasonal materials.; Additional Animal Crossing: Pocket Camp collaboration item.; Fixed issues; Other adjustments and corrections were made to improve the gameplay experience.
+| 1.5.1 October 9, 2020 | Official changelog:; Fixed an issue where some title keywords obtained via Nook Miles would not appear within the Passport.; Fixed an issue where certain messages would display in English for users playing in French, Spanish, German, Italian, Dutch, or Russian.; Fixed an issue where animal residents would talk about pumpkins when given a bamboo shoot.; Fixed an issue where it was no longer possible to jump over a river based on the location of certain furniture.
+| 1.5.0 September 30, 2020 | Fall Update Official changelog:; General updates; A new seasonal event, Halloween, has been added.; Pumpkins (produce item) and DIY projects that use pumpkins have been added.; Added new features for visiting dream islands with Luna: the ability to choose your destination from a list of previously visited dream islands and the ability to favorite previously visited dream islands.; It is now possible to hide items that are not for sale by pressing the Y Button when viewing the catalog via Nook Shopping.; Fixed issues; In Nook Shopping, fixed a bug where posters could be ordered of animals other than those who had been invited to Photopia.; Other adjustments and corrections were made to improve the gameplay experience.
+| 1.4.2 August 21, 2020 | Official changelog: The following issues have been addressed:; From Ver. 1.4.1:; Fixed issue where the sumo ring would not display properly.; From Ver. 1.4.0:; Fixed issue where the game would shut down under certain conditions when dreaming.; Fixed issue where shining soil would improperly appear behind buildings and other places.; Fixed issue where specific message cards sent from villagers the player is close friends with would not arrive in the player's mailbox as intended.; From Ver. 1.3.0:; Changed the MTU when playing with others from 1364 to 1240 to investigate an issue where players cannot play with others in certain network environments.
+| 1.4.1 August 6, 2020 | Official changelog: The following issues that occurred in Ver. 1.4.0 have been fixed:; Fixed an issue where trees could mature and contain things other than the normal fruit, etc.; Fixed an issue where shining soil disappears after returning to your own island after a dream and buried Bells appear in that location instead.; Fixed an issue where the player swings their shovel through the air when attempting to hit a rock placed at a certain location.
+| 1.4.0
+July 30, 2020 |
+
+Summer Update (Wave 2)
+
+Official changelog:
+- General updates
+- A new seasonal event, Fireworks Shows, has been added.
+- New limited-time seasonal items have been added to Nook Shopping.
+- A new feature was added to the NookPhone Camera app, allowing you to turn off the guide information by pressing the R Stick.
+- The “funny glasses” item now matches up with player skin color variations.
+- Online connectivity features
+- A new feature allows you to sleep in a bed and meet Luna. You can upload a dream of your island via the internet or visit other uploaded dream islands.
+- New features have been added to the Custom Designs Portal. You can now search by design name or type. You can now create a list of favorite creators.
+- A new feature has been added for backing up save data to Nintendo's servers via the internet. You can use backed-up save data with the island backup restoration service if your Nintendo Switch system is lost or broken.
+- You must be a member of Nintendo Switch Online and enable backups within Animal Crossing: New Horizons to use this new feature.
+- Save data cannot be restored at a customer's discretionary timing. If your system is broken, you must contact Nintendo Support to start a repair request. If you have lost your system, you must contact Nintendo Support.
+- This feature does not allow save data (island data) to be transferred to a different system. We currently plan on adding a save data transfer feature within 2020. Information on the feature and timing will be announced at a future time.
+- Fixed issues
+- Other adjustments were made to improve the gameplay experience.
+| 1.3.1 July 10, 2020 | Official changelog:; Fixed the following issues:; Addressed issue where players could not properly use a zen bridge or red zen bridge placed on top of a cliff (third tier).; Addressed issue where a wet suit would not be available for sale within Nook's Cranny.; Addressed issue where hermit crabs would appear in places other than the beach.; Addressed issue where a dialogue bubble would improperly appear after speaking with island residents.
+| 1.3.0 July 3, 2020 | Free Summer Update (Wave 1) Official changelog:; General Updates; Players can now wear a wet suit and go diving in the ocean.; Players can now catch sea creatures while diving, which they can then donate to the museum.; Players can now encounter new visiting characters somewhere on the island.; Nook Miles can now be traded for new items.; New seasonal items have been added to the Nook Shopping catalog, available for limited time only.; Fixed the following issues:; The names of several fish have been fixed in Korean and Simplified Chinese.; Addressed issues to further ensure an enjoyable gaming experience.
+| 1.2.1 May 21, 2020 | Official changelog:; Addressed issues to further ensure an enjoyable gaming experience.
+| 1.2.0 April 23, 2020 | April Free Update Official changelog:; General updates; The following visiting merchants can now visit the island.; Leif (gardening shop); Redd (Jolly Redd's Treasure Trawler); Added seasonal events.; Addressed issues to further ensure an enjoyable gaming experience.
+| 1.1.4 April 6, 2020 | Official changelog:; General updates; Fixed an issue where, when Flick is on your island, if you give him the number of scarab beetles required for a model, the model you receive is of a different insect.; How this issue will be resolved in affected save data: After the software is updated to Ver. 1.1.4, if you give Flick the required number of scarab beetles again, you will receive the correct model.; Adjusted the appearance rate of some Bunny Day eggs through 11.04.2020.; Note: Eggs will be easier to find on Bunny Day itself, which takes place on 12.04.2020.
+| 1.1.3 April 3, 2020 | Official changelog:; General updates; Addressed an issue where balloons would no longer fly over the island under certain circumstances.
+| 1.1.2
+April 2, 2020 |
+
+Official changelog:
+- General updates
+- Fixed an issue where an animal you've invited to move from another island doesn't move, leaving the plot of land allocated for them to move to sold and unoccupied.
+- How this issue will be resolved in affected save data:
+After the software is updated to Ver. 1.1.2, the sold plot of land will revert to being available, and a new animal will become able to move there again.
+- Note: Unfortunately, the animal that was originally invited to move to your island when the issue occurred will not return to their original island, nor will their plan to move to your island be carried out.
+- Fixed an issue where a request from Tom Nook for the Resident Representative to find a plot of land for new residents disappears.
+- How this issue will be resolved in affected save data:
+After the software is updated to Ver. 1.1.2, if the island is developed to a certain point (Nook's Cranny is either under construction or completed), the next time the Resident Representative plays the game, a special event will trigger during the island-wide broadcast and the story will move forward.
+- Fixed an issue where, after deleting a resident, it becomes impossible to move their house and/or other structures.
+- How this issue will be resolved in affected save data:
+After the software is updated to Ver. 1.1.2, it will once more become possible to request that these structures be moved.
+- Fixed an issue where both Nook Miles and Bells are subtracted when you use Nook Miles Ticket to go on a Mystery Tour and purchase an item from Wilbur.
+- Other issues are now resolved.
+| 1.1.1 March 26, 2020 | Official changelog:; General updates; Fixed a serious issue that affected game balance.; To experience an upcoming seasonal event, after downloading Ver. 1.1.1 and once the event starts (real-world time), you will need to launch the software while connected to the internet to update to Ver. 1.1.1a.; Please note that a user with a linked Nintendo Account must launch the software to update to Ver. 1.1.1a.
+| 1.1.0 March 20, 2020 | First Update Official changelog:; Online connectivity features; It's now possible to visit other islands through online play via the internet.; Added features related to NookLink, a Nintendo Switch Online smart device app game-specific service.; Added functionality for Best Friends.; Message cards can now be sent to friends or received from friends.; General updates; Added a seasonal event.; Other adjustments were made to improve the gameplay experience.
+| 1.0.0 March 20, 2020 | Initial release
+| ↑ [Go to top] ↑
+
+## References
+- ↑ 1.00 1.01 1.02 1.03 1.04 1.05 1.06 1.07 1.08 1.09 1.10 1.11 1.12 1.13 1.14 1.15 1.16 1.17 1.18 1.19 1.20 1.21 1.22 1.23 1.24 1.25 "How to Update Animal Crossing: New Horizons". Nintendo Customer Support.
+- ↑ Ollie Reynolds (January 14, 2026). "Boom! The Animal Crossing: New Horizons 3.0 Update Is Now Available". Nintendo Life. Retrieved January 14, 2026.
+- ↑ @doubutsuno_mori on X (formerly Twitter) (November 18, 2021). Archived from the original on January 8, 2022.
+- ↑ 4.0 4.1 4.2 Nintendo (October 15, 2021). "『あつまれ どうぶつの森』無料アップデート（Ver.2.0）配信と、有料追加コンテンツ『あつまれ どうぶつの森 ハッピーホームパラダイス』の発売が11月5日に決定。". topics.nintendo.co.jp. Retrieved October 16, 2021.
+- ↑ "Version 2.0 of Animal Crossing: New Horizons is now available for download on your Nintendo Switch in an unexpected early release! 🎉 Here's the new title screen showing off that beautiful 2.0 version number we've been waiting over a year for. #ACNH" @ACWorldBlog on X (formerly Twitter) (November 3, 2021). Archived from the original on October 12, 2022.
+- ↑ Nintendo (August 10, 2021). "あつまれ どうぶつの森 更新データ". nintendo.co.jp. Retrieved August 10, 2021.
+- ↑ 7.0 7.1 Nintendo (July 27, 2021). "『あつまれ どうぶつの森』の島で開催される季節イベントをご紹介。無料アップデートは7月29日。2021年内に更なるアップデート計画も進行中。". topics.nintendo.co.jp. Retrieved July 27, 2021.
+- ↑ Nintendo (April 26, 2021). "『あつまれ どうぶつの森』の島で初夏にかけて開催される季節のイベントをご紹介。無料アップデートは4月28日に配信。". topics.nintendo.co.jp.
+- ↑ @animalcrossing on X (formerly Twitter). Archived from the original on September 28, 2022.
+- ↑ @doubutsuno_mori on X (formerly Twitter) (February 25, 2021). Archived from the original on November 18, 2022.
+- ↑ Nintendo (February 25, 2021). "Get Ready for a Sanrio Crossover! – Animal Crossing: New Horizons – Nintendo Switch". YouTube. Retrieved February 25, 2021.
+- ↑ Nintendo (November 18, 2021). "『あつまれ どうぶつの森』3月からスーパーマリオブラザーズの家具が登場。無料アップデートを2月25日に配信。". topics.nintendo.co.jp.
+- ↑ @animalcrossing on X (formerly Twitter) (February 17, 2021). Archived from the original on August 26, 2022.
+- ↑ @doubutsuno_mori on X (formerly Twitter) (January 26, 2021). Archived from the original on November 11, 2021.
+- ↑ Nintendo (September 25, 2020). "『あつまれ どうぶつの森』秋の無料アップデートは9月30日配信開始。季節のイベント「ハロウィン」に向けて島を飾り付け。". topics.nintendo.co.jp. Retrieved September 25, 2020.
+- ↑ "How to Update Animal Crossing: New Horizons". Nintendo (Europe).
+- ↑ "『あつまれ どうぶつの森』の無料アップデートが4月23日に配信開始！新しい訪問者やイベントをご紹介。". Nintendo (Japan).
+- ↑ "いよいよ無人島に出発！『あつまれ どうぶつの森』の発売日アップデート内容や特典などをご紹介！". Nintendo (Japan).
+| Animal Crossing: New Horizons
+
+| DLC | Distributed items; Happy Home Paradise; Nintendo Switch 2 Edition |
+| New special characters | C.J.; Daisy Mae; Flick; Gullivarrr; Orville; Wilbur; List of special characters
+| New villagers | Audie; Cephalobot; Cyd; Dom; Ione; Judy; Marlo; Megan; Mineru; Petri; Quinn; Raymond; Reneigh; Sasha; Sherb; Shino; Tiansheng; Tulin; List of villagers
+| Locations | Able Sisters; Airport; Boat tour; Bulletin board; Campsite; Farway Museum; Happy Home Academy; Harv's Island; Hotel; Island; Jolly Redd's Treasure Trawler; Museum; Mystery Island Tour; Nook's Cranny; Player house; Resident Services; The Roost; Villager house
+| Geography, flora, & structures | Acre; Beach; Bridge; Flower; Incline; Pier; Plaza; Pond; River; Rock; Tree; Waterfall; Weed
+| Events | Nook Shopping seasonal event; Birthday; Bug-Off; Bunny Day; Countdown; Festivale; Fireworks Show; Fishing Tourney; Halloween; International Museum Day; Lunar New Year; May Day; Nature Day; New Year's Day; Setsubun; Shamrock Day; Toy Day; Turkey Day; Valentine's Day; Wedding Season
+| New gameplay elements | Critterpedia; DIY; DIY recipes; Hemisphere; Island Designer Construction Permit; Island Life 101; Nook Miles; NookPhone; Passport; Poki; Prologue; Rescue Service; Resident Representative; Slumber Island
+| Item lists | Furniture; Housewares; Miscellaneous; Wall-mounted; Ceiling decor; Wallpaper; Flooring; Rugs; Clothing; Tops; Bottoms; Dress-Up; Headwear; Shoes; Socks; Accessories; Bags; Umbrellas; Bugs; Fish; Sea creatures; Art; forgeries; Gyroids; Fossils; Tools and handheld items; Distributed items; Misc. items; All items
+| Other pages | Animal Crossing: New Horizons Island Transfer Tool; Island backup; NookLink; Nintendo Switch; Prerelease and unused content; Animal Crossing: New Horizons Aquarium Tour
+| Related media | Atsumare Dōbutsu no Mori: Original Soundtrack; Atsumare Dōbutsu no Mori: Original Soundtrack 2; Atsumare Dōbutsu no Mori: Totakeke Music Instrumental Selection; NookTails; Assemble! Animal Crossing: News from the Carefree Island; Animal Crossing: New Horizons - Deserted Island Diary; Atsumare Doubutsu no Mori: Minna to Tsukuru Shima Seikatsu; Animal Crossing: The Bestest Island; Putchigumi Besuto! Atsumare Doubutsu no Mori: Fuwafuwa Shima
+| Update history
+
+| | 1.1
+| | 1.2
+| | 1.3
+| | 1.4
+| | 1.5
+| | 1.6
+| | 1.7
+| | 1.8
+| | 1.9
+| | 1.10
+| | 1.11
+| | 2.0
+| | 3.0
+| Category
+| Game updates and distributions
+
+| Distributions | Distributed content; In Wild World; In City Folk; In New Leaf; In Happy Home Designer; In New Horizons; Happy Home Network Design Contest; Secret code |
+| Related topics | Dream; HH Showcase; Message bottle; NookLink; Unavailable content
+| Connectivity | Nintendo Wi-Fi Connection; WiiConnect24; Nintendo Network; Nintendo Switch Online; Nintendo eShop; My Nintendo
+| Update history by game
+
+| | New Leaf
+| | Welcome amiibo
+| | Happy Home Designer
+| | Pocket Camp
+| | Pocket Camp Complete
+| Animal Crossing: New Horizons update history
+
+| | 1.1
+| | 1.2
+| | 1.3
+| | 1.4
+| | 1.5
+| | 1.6
+| | 1.7
+| | 1.8
+| | 1.9
+| | 1.10
+| | 1.11
+| | 2.0
+| | Happy Home Paradise
+| | 3.0
+| | Nintendo Switch 2 Edition
+| Category • Project Pocket Camp
+
+Retrieved from "https://nookipedia.com/w/index.php?title=Animal_Crossing:_New_Horizons/Update_history&oldid=1226753"

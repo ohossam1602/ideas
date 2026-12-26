@@ -1,0 +1,12 @@
+@@@FILE 06-sound-and-music.md
+@@@OLD
+(N290, who returned the game after 1.8 hours)
+@@@NEW
+(N290, written after 1.8 hours of play; the writer says the ringing was the only reason he returned the game)
+@@@END
+@@@FILE 09-what-players-disliked.md
+@@@OLD
+then repaired fonts, missing strings and most languages (Steam news), after many had already complained or asked for their money back.
+@@@NEW
+then repaired fonts, missing strings and most languages (Steam news), which fits the dates of the complaints.
+@@@END

@@ -1,0 +1,172 @@
+ADDRESS: https://store.steampowered.com/api/storesearch/?term=House%20Builder&l=english&cc=us
+READ ON: 2026-12-25
+
+{
+ "total": 10,
+ "items": [
+  {
+   "type": "app",
+   "name": "House Builder",
+   "id": 1244630,
+   "price": {
+    "currency": "USD",
+    "initial": 1999,
+    "final": 999
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1244630/capsule_231x87.jpg?t=1797627902",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  },
+  {
+   "type": "app",
+   "name": "House Builder 2 Demo",
+   "id": 3691220,
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3691220/35c8be3364d4bdefc0e3162fa317b4c94279b6ae/capsule_231x87.jpg?t=1791744264",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "House Builder 2: Casual Construction",
+   "id": 2827960,
+   "price": {
+    "currency": "USD",
+    "initial": 1499,
+    "final": 974
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2827960/82e3af8f286a73c1107f8e80ac932090f6028951/capsule_231x87.jpg?t=1797628055",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "House Builder 3: Budget Builds",
+   "id": 4389040,
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4389040/0144b3fa462739df6838c98357051d41e86a64bb/capsule_231x87.jpg?t=1796604452",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  },
+  {
+   "type": "app",
+   "name": "House Builder: First Job",
+   "id": 1601840,
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1601840/capsule_231x87.jpg?t=1796604511",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "House Builder - Medieval DLC",
+   "id": 3024210,
+   "price": {
+    "currency": "USD",
+    "initial": 499,
+    "final": 249
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3024210/capsule_231x87.jpg?t=1791743994",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  },
+  {
+   "type": "app",
+   "name": "Isometric House Builder",
+   "id": 3977670,
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3977670/035c816c9c74859f18e098cb01eea871e4720cc3/capsule_231x87.jpg?t=1764576176",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "House Builder - The Atomic Age DLC",
+   "id": 2802330,
+   "price": {
+    "currency": "USD",
+    "initial": 599,
+    "final": 299
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2802330/capsule_231x87.jpg?t=1791743908",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  },
+  {
+   "type": "app",
+   "name": "House Builder VR",
+   "id": 2052760,
+   "price": {
+    "currency": "USD",
+    "initial": 999,
+    "final": 99
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2052760/capsule_231x87.jpg?t=1795463163",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Haunted House Builder",
+   "id": 2626180,
+   "price": {
+    "currency": "USD",
+    "initial": 899,
+    "final": 179
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2626180/capsule_231x87.jpg?t=1698256766",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  }
+ ]
+}

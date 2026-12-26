@@ -1,0 +1,182 @@
+     ?  og:image  ->  https://dodo.ac/np/images/0/05/NH_Press_Winter_Update_Jingle.png
+    32  -  ->  https://dodo.ac/np/images/b/b1/Jingle_NH_Character_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Press_Winter_Update_Jingle.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:PG_Toy_Day_Tortimer.png
+   200  -  ->  https://dodo.ac/np/images/9/90/PG_Toy_Day_Tortimer.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:PG_Jingle.png
+   200  -  ->  https://dodo.ac/np/images/5/59/PG_Jingle.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:CF_Jingle_Inside_the_House.jpg
+   250  -  ->  https://dodo.ac/np/images/e/e5/CF_Jingle_Inside_the_House.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NL_Toy_Day.jpg
+   200  -  ->  https://dodo.ac/np/images/0/04/NL_Toy_Day.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NL_Molly_Toy_Day_Correct_Present.jpg
+   200  -  ->  https://dodo.ac/np/images/4/44/NL_Molly_Toy_Day_Correct_Present.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Press_Winter_Update_Present_Delivery_Sherb_2.png
+   250  -  ->  https://dodo.ac/np/images/a/a0/NH_Press_Winter_Update_Present_Delivery_Sherb_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Dolly_PG_Model.png
+    64  dolly  ->  https://dodo.ac/np/images/5/59/Dolly_PG_Model.png
+    15  -  ->  https://dodo.ac/np/images/4/49/99k_Bells_NH_Inv_Icon_cropped.png
+    22  -  ->  https://dodo.ac/np/images/4/48/Tortimer_NH_Character_Icon.png
+    40  1.0 x 1.0  ->  https://dodo.ac/np/images/3/3f/Size_1.0_x_1.0.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Miniature_Car_PG_Model.png
+    64  miniature car  ->  https://dodo.ac/np/images/b/b1/Miniature_Car_PG_Model.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Balloon_Fight_PG_Model.png
+    64  Balloon Fight  ->  https://dodo.ac/np/images/4/42/Balloon_Fight_PG_Model.png
+    22  -  ->  https://dodo.ac/np/images/6/68/Tom_Nook_NH_Character_Icon.png
+    22  -  ->  https://dodo.ac/np/images/1/12/Mailbox_NH_Inv_Icon.png
+    22  -  ->  https://dodo.ac/np/images/4/41/Nook%27s_Code_Icon_AC.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Jingle_Bed_PG_Model.png
+    64  Jingle bed  ->  https://dodo.ac/np/images/1/1c/Jingle_Bed_PG_Model.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Jingle_Chair_PG_Model.png
+    64  Jingle chair  ->  https://dodo.ac/np/images/2/27/Jingle_Chair_PG_Model.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Jingle_Clock_PG_Model.png
+    64  Jingle clock  ->  https://dodo.ac/np/images/a/ac/Jingle_Clock_PG_Model.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Jingle_Dresser_PG_Model.png
+    64  Jingle dresser  ->  https://dodo.ac/np/images/8/8a/Jingle_Dresser_PG_Model.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Jingle_Lamp_PG_Model.png
+    64  Jingle lamp  ->  https://dodo.ac/np/images/f/f4/Jingle_Lamp_PG_Model.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Jingle_Piano_PG_Model.png
+    64  Jingle piano  ->  https://dodo.ac/np/images/b/b9/Jingle_Piano_PG_Model.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Jingle_Shelves_PG_Model.png
+    64  Jingle shelves  ->  https://dodo.ac/np/images/3/3f/Jingle_Shelves_PG_Model.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Jingle_Sofa_PG_Model.png
+    64  Jingle sofa  ->  https://dodo.ac/np/images/b/bb/Jingle_Sofa_PG_Model.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Jingle_Table_PG_Model.png
+    64  Jingle table  ->  https://dodo.ac/np/images/a/a8/Jingle_Table_PG_Model.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Jingle_Wardrobe_PG_Model.png
+    64  Jingle wardrobe  ->  https://dodo.ac/np/images/a/a3/Jingle_Wardrobe_PG_Model.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Jingle_Wall_PG_Texture.png
+    64  Jingle wall  ->  https://dodo.ac/np/images/d/d9/Jingle_Wall_PG_Texture.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Jingle_Carpet_PG_Texture.png
+    64  Jingle carpet  ->  https://dodo.ac/np/images/e/e0/Jingle_Carpet_PG_Texture.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Jingle_Shirt_PG_Model.png
+    64  Jingle shirt  ->  https://dodo.ac/np/images/f/fd/Jingle_Shirt_PG_Model.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Santa_Beard_NL_Model.png
+    64  Santa beard  ->  https://dodo.ac/np/images/d/d3/Santa_Beard_NL_Model.png
+    22  -  ->  https://dodo.ac/np/images/0/01/Able_Sisters_NH_Map_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Santa_Boots_NL_Model.png
+    64  Santa boots  ->  https://dodo.ac/np/images/8/85/Santa_Boots_NL_Model.png
+    16  -  ->  https://dodo.ac/np/images/c/c3/Kicks_NL_Map_Icon_Small.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Santa_Pants_NL_Model.png
+    64  Santa pants  ->  https://dodo.ac/np/images/7/7e/Santa_Pants_NL_Model.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Santa_Hat_NL_Model.png
+    64  Santa hat  ->  https://dodo.ac/np/images/6/62/Santa_Hat_NL_Model.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Santa_Coat_NL_Model.png
+    64  Santa coat  ->  https://dodo.ac/np/images/5/5d/Santa_Coat_NL_Model.png
+    22  -  ->  https://dodo.ac/np/images/1/1a/MEOW_Coupon_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Festive_Wreath_NL_Model.png
+    64  Festive wreath  ->  https://dodo.ac/np/images/d/df/Festive_Wreath_NL_Model.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Jingle%27s_Pic_NL_Model.png
+    64  Jingle's pic  ->  https://dodo.ac/np/images/6/64/Jingle%27s_Pic_NL_Model.png
+    22  -  ->  https://dodo.ac/np/images/2/2d/Wisp_NH_Character_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Toy_Day_Sleigh_NH_Icon.png
+    64  Toy Day sleigh  ->  https://dodo.ac/np/images/c/cd/Toy_Day_Sleigh_NH_Icon.png
+    30  2.0×1.0  ->  https://dodo.ac/np/images/2/28/Size_2.0_x_1.0.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Toy_Day_Stockings_NH_Icon.png
+    64  Toy Day stockings  ->  https://dodo.ac/np/images/b/b8/Toy_Day_Stockings_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:PG_Jingle_2.png
+   120  Animal Crossing  ->  https://dodo.ac/np/images/9/9a/PG_Jingle_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:PG_Jingle_Realized_Disguise.png
+   120  Jingle realizing the player's disguise in Animal Crossing.  ->  https://dodo.ac/np/images/a/a9/PG_Jingle_Realized_Disguise.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:DnMe%2B_Egbert_Toy_Day.png
+   120  Egbert wearing a Santa hat in Doubutsu no Mori e+.  ->  https://dodo.ac/np/images/f/f5/DnMe%2B_Egbert_Toy_Day.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:CF_Jingle.png
+   120  Animal Crossing: City Folk  ->  https://dodo.ac/np/images/7/7e/CF_Jingle.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NL_Jingle_Introduction.jpg
+   120  Jingle introducing himself in New Leaf.  ->  https://dodo.ac/np/images/c/c5/NL_Jingle_Introduction.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NL_Curly_Almost_Santa.jpg
+   120  A villager recognizing the player as the outfit is incomplete in New Leaf.  ->  https://dodo.ac/np/images/c/cc/NL_Curly_Almost_Santa.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NL_Jacques_Wrong_Present.jpg
+   120  A villager receiving the wrong present in New Leaf.  ->  https://dodo.ac/np/images/b/b7/NL_Jacques_Wrong_Present.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NL_Purrl_Wrong_Present.jpg
+   120  A villager expressing disappointment to the player in New Leaf.  ->  https://dodo.ac/np/images/6/6a/NL_Purrl_Wrong_Present.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NL_Letter_Jingle_Gift.jpg
+   120  The letter sent by Jingle in New Leaf.  ->  https://dodo.ac/np/images/3/37/NL_Letter_Jingle_Gift.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Press_Winter_Update_Present_Delivery.png
+   120  The player dressed as Santa with a bag of gifts in New Horizons.  ->  https://dodo.ac/np/images/6/61/NH_Press_Winter_Update_Present_Delivery.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Press_Winter_Update_Present_Delivery_Sherb.png
+   120  The player giving a gift to Sherb in New Horizons.  ->  https://dodo.ac/np/images/b/ba/NH_Press_Winter_Update_Present_Delivery_Sherb.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Toy_Day_NH_Northern_Hemisphere.jpg
+   120  The Resident Service plaza with Jingle on a Northern Hemisphere island in New Horizons.  ->  https://dodo.ac/np/images/4/48/Toy_Day_NH_Northern_Hemisphere.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Toy_Day_NH_Southern_Hemisphere.jpg
+   120  The Resident Service plaza with Jingle on a Southern Hemisphere island in New Horizons.  ->  https://dodo.ac/np/images/a/a5/Toy_Day_NH_Southern_Hemisphere.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Toy_Day_Set_PC.png
+   120  Toy Day furniture in Animal Crossing: Pocket Camp  ->  https://dodo.ac/np/images/0/09/Toy_Day_Set_PC.png
+    24  -  ->  https://dodo.ac/np/images/f/f6/Party_Popper_NH_Inv_Icon.png
+    20  -  ->  https://dodo.ac/np/images/4/4e/Katrina_NH_Character_Icon.png
+    20  -  ->  https://dodo.ac/np/images/3/39/Pav%C3%A9_NH_Character_Icon.png
+    20  -  ->  https://dodo.ac/np/images/3/3a/Zipper_NH_Character_Icon.png
+    20  -  ->  https://dodo.ac/np/images/b/b0/Jack_NH_Character_Icon.png
+    20  -  ->  https://dodo.ac/np/images/d/d5/Franklin_NH_Character_Icon.png
+    25  -  ->  https://dodo.ac/np/images/e/e9/Sparkling_Cider_NH_Inv_Icon.png
+    20  -  ->  https://dodo.ac/np/images/7/73/Blanca_NH_Character_Icon.png
+    25  -  ->  https://dodo.ac/np/images/8/8a/Sailboat_Model_NL_Model.png
+    20  -  ->  https://dodo.ac/np/images/e/e7/Red_Carnations_NL_Icon.png
+    18  -  ->  https://dodo.ac/np/images/8/8b/Weed_PG_Sprite_3.png
+    20  -  ->  https://dodo.ac/np/images/7/7c/Scholar%27s_Hat_%28Red%29_NH_Icon.png
+    20  -  ->  https://dodo.ac/np/images/0/0b/Resetti_NH_Character_Icon.png
+    20  -  ->  https://dodo.ac/np/images/1/14/Train_Station_NL_Logo.png
+    25  -  ->  https://dodo.ac/np/images/5/51/Picnic_Basket_%28Red%29_NH_Icon.png
+    20  -  ->  https://dodo.ac/np/images/d/d9/Four_Lamp_%28White%29_NL_Model.png
+    20  -  ->  https://dodo.ac/np/images/2/2e/Rover_NH_Character_Icon.png
+    20  -  ->  https://dodo.ac/np/images/c/ca/Pink_Carnations_NL_Icon.png
+    20  -  ->  https://dodo.ac/np/images/0/0b/Blathers_NH_Character_Icon.png
+    20  -  ->  https://dodo.ac/np/images/2/21/Cool_Globe_NH_Icon.png
+    25  -  ->  https://dodo.ac/np/images/6/65/Boot_NH_Inv_Icon.png
+    20  -  ->  https://dodo.ac/np/images/4/45/Booker_NH_Character_Icon.png
+    25  -  ->  https://dodo.ac/np/images/9/9f/Snowman_NL_Model.png
+    20  -  ->  https://dodo.ac/np/images/7/79/Heart-Shaped_Bouquet_%28Red%29_NH_Icon.png
+    25  -  ->  https://dodo.ac/np/images/2/25/Leif_NH_Character_Icon.png
+    25  -  ->  https://dodo.ac/np/images/a/a1/Tailor_Model_PG_Model.png
+    25  -  ->  https://dodo.ac/np/images/6/6a/Katrina%27s_Tent_PG_Model.png
+    20  -  ->  https://dodo.ac/np/images/d/d7/Horned-Ogre_Mask_%28Red%29_NH_Icon.png
+    25  -  ->  https://dodo.ac/np/images/2/21/Carp_Banner_NH_Icon.png
+    25  -  ->  https://dodo.ac/np/images/5/58/Songpyeon_NH_Icon.png
+    25  -  ->  https://dodo.ac/np/images/2/2f/Bureom_NL_Model.png
+    15  -  ->  https://dodo.ac/np/images/d/d9/Oak_Tree_NH.png
+    30  -  ->  https://dodo.ac/np/images/3/30/Empty_Can_NH_Inv_Icon.png
+    25  -  ->  https://dodo.ac/np/images/4/4c/Hinaningyo_NH_Icon.png
+    25  -  ->  https://dodo.ac/np/images/6/62/Nanakusa_Gayu_NH_Icon.png
+    20  -  ->  https://dodo.ac/np/images/8/8f/Lunar_New_Year_Decoration_NH_Icon.png
+    25  -  ->  https://dodo.ac/np/images/e/e3/Ship-Wheel_Door_Decoration_NH_Icon.png
+    25  -  ->  https://dodo.ac/np/images/b/b8/Holiday_Stocking_%28Red%29_NL_Model.png
+    20  -  ->  https://dodo.ac/np/images/5/56/Moon_PG_Model.png
+    25  -  ->  https://dodo.ac/np/images/b/b3/Cucumber_Horse_HHD_Icon.png
+    20  -  ->  https://dodo.ac/np/images/8/83/Shamrock_Doorplate_NH_Icon.png
+    25  -  ->  https://dodo.ac/np/images/b/b7/Bamboo_Grass_NH_Icon.png
+    20  -  ->  https://dodo.ac/np/images/1/1e/Sunflower_Crown_NH_Icon.png
+    25  -  ->  https://dodo.ac/np/images/8/84/White_Carnations_NL_Icon.png
+    20  -  ->  https://dodo.ac/np/images/d/d4/Hibiscus_NL_Model.png
+    25  -  ->  https://dodo.ac/np/images/1/18/Snowman_PG_Model.png
+    25  -  ->  https://dodo.ac/np/images/8/8a/Snowflake_NH_Inv_Icon.png
+    25  -  ->  https://dodo.ac/np/images/c/c6/Gold_Bug_Trophy_NH_Icon.png
+    20  -  ->  https://dodo.ac/np/images/8/8f/CF_Cedar_Seasonal.png
+    25  -  ->  https://dodo.ac/np/images/f/fd/Gold_Fish_Trophy_NH_Icon.png
+    25  -  ->  https://dodo.ac/np/images/7/70/Flower_Trophy_WW_Model.png
+    25  -  ->  https://dodo.ac/np/images/b/ba/Emotion_Glee_NH_Icon.png
+    25  -  ->  https://dodo.ac/np/images/3/38/Spring_Medal_PG_Model.png
+    30  -  ->  https://dodo.ac/np/images/9/9f/Acorn_NH_Icon.png
+    20  -  ->  https://dodo.ac/np/images/8/83/Moon_NH_Icon.png
+    25  -  ->  https://dodo.ac/np/images/8/86/Tent_Model_PG_Model.png
+    30  -  ->  https://dodo.ac/np/images/6/60/Cherry-Blossom_Petal_NH_Inv_Icon.png
+    25  -  ->  https://dodo.ac/np/images/a/ad/Red_Ornament_NH_Inv_Icon.png
+    20  -  ->  https://dodo.ac/np/images/d/db/Fireworks_NookLink_Icon.png
+    25  -  ->  https://dodo.ac/np/images/2/28/Cardboard_Box_NH_Icon.png
+    20  -  ->  https://dodo.ac/np/images/5/5c/Group_Stretching_NookLink_Icon.png
+    25  -  ->  https://dodo.ac/np/images/a/a7/Shooting_Star_NookLink_Icon.png
+    20  -  ->  https://dodo.ac/np/images/7/75/Nooklings_NH_Icon.png
+    25  -  ->  https://dodo.ac/np/images/0/0a/Cyrus_%26_Reese_NookLink_Icon.png
+    25  -  ->  https://dodo.ac/np/images/f/f8/Emotion_Flourish_NH_Icon_cropped.png
+    25  -  ->  https://dodo.ac/np/images/c/c2/K.K._NH_Character_Icon.png
+    25  -  ->  https://dodo.ac/np/images/3/3e/DJ_KK_NH_Character_Icon.png
+    20  -  ->  https://dodo.ac/np/images/1/1e/99k_Bells_NH_Inv_Icon.png
+    25  -  ->  https://dodo.ac/np/images/c/ce/Studio_Spotlight_%28White%29_NH_Icon.png
+    25  -  ->  https://dodo.ac/np/images/a/a2/Sapling_Clock_NL_Model.png
+    20  -  ->  https://dodo.ac/np/images/f/fd/Filbert%27s_Rocket_Cookie_PC_Icon.png
+    20  -  ->  https://dodo.ac/np/images/e/e4/C.J._PC_Character_Icon.png
+    20  -  ->  https://dodo.ac/np/images/3/3d/Garden_Lloid_PC_Character_Icon.png
+    20  -  ->  https://dodo.ac/np/images/1/17/Lottie_PC_Character_Icon.png
+    25  -  ->  https://dodo.ac/np/images/e/eb/Gyroidite_PC_Icon.png
+    88  Creative Commons Attribution-ShareAlike 4.0 International  ->  https://dodo.ac/np/images/cc-by-sa.png
+    88  Powered by MediaWiki  ->  https://dodo.ac/np/images/poweredby_mediawiki.png
+[181 pictures; fetch good ones with: gm add NNN https://nookipedia.com/wiki/Toy_Day ADDRESS ...]

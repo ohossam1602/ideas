@@ -1,0 +1,51 @@
+ADDRESS: https://www.ludo.guide/guide/two-point-hospital/the-great-patient-purge
+READ ON: 2026-12-25
+
+# Two Point Hospital: Master the Great Patient Purge
+
+Two Point Hospital
+
+# The Great Patient Purge
+
+Overwhelmed by patient queues in Two Point Hospital? Learn community-discovered strategies like simple, auto-cure, and full patient purges to regain control and recover your hospital.
+
+By teroqim·Originally published: May 2026·Updated 2 months ago·10 min read·Community verified
+
+1 reading this guide |
+84 Metacritic ★★★★☆ 406 reviews
+
+1 reading this guide
+
+Overwhelmed by patient queues in Two Point Hospital? Learn community-discovered strategies like simple, auto-cure, and full patient purges to regain control and recover your hospital.
+
+Quick summary
+
+The Great Patient Purge is a community-developed strategy in Two Point Hospital to alleviate overwhelmed hospitals by removing patients from the system. It can help with large queues, low morale, and financial issues, but comes with financial and reputation hits. Use with caution and consider it a temporary fix for underlying issues like staff shortages or inefficient layouts. Fast-Tracking Diagnoses (v1.09+) offers a similar benefit without patient removal but may slightly reduce cure rates.
+
+Walkthrough
+- 1
+Identify Overwhelm: Signs include long GP office queues, patient deaths, low money, and low morale.
+- 2
+Simple Patient Purge: Sort patients by Cure Status. Send home those with low health and low chance of timely cure (approx. 10-15% of patients).
+- 3
+Auto-Cure Strategy: Sort patients by Diagnosis Status. Send patients with a diagnosis confidence above 90% (bright green bar) directly to treatment, assuming GPs only send patients with 100% diagnosis confidence.
+- 4
+Full Purge: Send all patients home. This resets the hospital as if you're starting the level, providing significant breathing room but incurring a large reputation, cure rate, and financial hit. This can be a strategy to quickly achieve a high cure rate.
+- 5
+Fast-Tracking Diagnoses (v1.09+): Access via Finances Overview > Policy. Set a threshold (default 90%) to allow patients to go directly from diagnosis rooms to treatment rooms if their diagnosis certainty meets the threshold, bypassing a GP re-consultation. This cuts down GP queues but may slightly reduce cure ratio due to lack of 100% GP confirmation.
+
+Tips
+
+Patient purges are temporary solutions. Address root causes like staff shortages and inefficient layouts by building more, redesigning rooms/corridors, and training staff.
+
+Consider a loan to fund improvements before a full purge.
+
+A full purge can result in a significant financial hit ($100,000-$200,000+). Ensure your hospital is financially stable beforehand.
+
+Giving GPs a General Practitioner III qualification can improve efficiency.
+
+Fast-Tracking Diagnoses can reduce GP queues but be cautious in levels where Cure Ratio is critical, as it might lower the overall cure rate.
+
+The game has improved since earlier builds; consider replaying if you previously rage-quit.
+
+100% Human-Written. Community Verified. Learn how Ludo.guide verifies content

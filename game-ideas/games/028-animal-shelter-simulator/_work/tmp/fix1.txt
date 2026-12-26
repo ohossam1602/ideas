@@ -1,0 +1,24 @@
+@@@FILE 02-content.md
+@@@OLD
+So at least four players in five give an animal away and a little over half reach ten homes.
+@@@NEW
+So about four players in five give an animal away and a little over half reach ten homes.
+@@@OLD
+Only about 7 to 8 % ever reach the horses or little ones
+@@@NEW
+Only about 6 to 8 % ever reach the little ones or horses
+@@@OLD
+| cure 1, 10, 30 animals of the clinic add-on's ailments |
+@@@NEW
+| cure 1, 10, 30 animals of the clinic add-on's ailments (for the first one the guide only believes so) |
+@@@END
+@@@FILE 09-what-players-disliked.md
+@@@OLD
+- **Reason:** the team's work moved to part 2 (playtest January 2024, demo June 2024, release July 2025), and part 1 gets no more updates.
+@@@NEW
+- **Reason:** the team's work moved to part 2 (playtest sign-up January 2024, demo June 2024, release July 2025); since mid-2024 part 1 has had seasonal events and only a few fixes (patch 1.3.19 of December 2024, one patch of 16 July 2025).
+@@@OLD
+(the patch notes name dog models "inu", "shepherd" and "terrier")
+@@@NEW
+(the patch notes name an "inu", a "Shepard" and a "terrier")
+@@@END

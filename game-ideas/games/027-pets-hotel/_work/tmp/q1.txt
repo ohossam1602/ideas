@@ -1,0 +1,2 @@
+g('room sizes', r'medium|big room|bigger room|large room|larger room|small room|mittlere|gro(ß|ss)e(s|n|r)? (Zimmer|R[aä]um)|kleine(s|n)? (Zimmer|R[aä]um)|средн|маленьк\w* комнат|больш\w* комнат|中型|大型|小型|中号|大号|小号|中房|大房|średni|duży pok|duże pok|mały pok|chambre|habitaci|quartos? (grande|m[eé]dio|pequeno)|방', 90,170,45,2)
+g('room valid', r'ceiling|roof|Decke|Dach|потол|крыш|天花板|屋顶|天井|屋根|plafond|toit|sufit|dach|techo|teto|telhado|천장|지붕', 90,170,40,2)

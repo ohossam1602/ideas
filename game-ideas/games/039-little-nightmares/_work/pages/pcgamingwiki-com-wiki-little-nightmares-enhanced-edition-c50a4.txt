@@ -1,0 +1,269 @@
+ADDRESS: https://www.pcgamingwiki.com/wiki/Little_Nightmares_Enhanced_Edition
+READ ON: 2026-12-25
+
+# Little Nightmares Enhanced Edition
+
+- Page
+- Discussion
+- Read
+- View source
+- View history
+
+# Little Nightmares Enhanced Edition
+
+From PCGamingWiki, the wiki about fixing PC games
+
+This page is for the Enhanced Edition. For the original version, see Little Nightmares.
+
+Little Nightmares Enhanced Edition
+
+| Developers
+| | Engine Software
+| Publishers
+| | Bandai Namco Entertainment
+| Engines
+| | Unreal Engine 4[Note 1]
+| Release dates
+| Windows | October 9, 2025
+| Taxonomy
+| Monetization | One-time game purchase, DLC, Subscription gaming service
+| Microtransactions | None
+| Modes | Singleplayer
+| Pacing | Real-time
+| Perspectives | Side view, Scrolling
+| Controls | Direct control
+| Genres | Adventure, Platform, Puzzle, Stealth
+| Art styles | Stylized
+| Themes | Horror
+| Series | Little Nightmares
+
+| Little Nightmares
+| Little Nightmares | 2017
+| Little Nightmares II | 2021
+| Little Nightmares Enhanced Edition | 2025
+| Little Nightmares III | 2025
+| Little Nightmares VR: Altered Echoes | 2026
+| ## Contents; 1 Availability; 2 Monetization; 2.1 DLC and expansion packs; 2.2 Microtransactions; 3 Game data; 3.1 Configuration file(s) location; 3.2 Save game data location; 3.3 Save game cloud syncing; 4 Video; 4.1 Post-processing; 5 Input; 6 Audio; 6.1 Localizations; 7 Other information; 7.1 API; 7.2 Middleware; 8 System requirements; 9 Notes; 10 References
+
+Little Nightmares Enhanced Edition is a singleplayer puzzle platform game developed by Engine Software and published by Bandai Namco Entertainment. Part of the Little Nightmares series, it is an enhanced re-release of the original game.
+
+It was released on October 9, 2025, and owners of the original game are given the Enhanced Edition for free upon release. Players who pre-order Little Nightmares III are given early access to the game.
+
+General information
+
+Official Discord server
+
+Steam Community Discussions
+
+## Availability
+| Source | DRM | Notes | Keys | OS
+| Microsoft Store | | Included with Xbox Game Pass for PC. Xbox Play Anywhere build. | |
+| Microsoft Store (unavailable) | | Was only available as part of the Little Nightmares III pre-order. Windows-only build that did not get DLC access. | |
+| Steam | | Sold together with Little Nightmares Legacy | |
+
+## Monetization
+| Type | Notes
+| DLC | The DLCs include a story with new levels. Ownership of the respective DLC in the original game is required to access them in the Steam version.
+| One-time game purchase | The game requires an upfront purchase to access.
+| Subscription gaming service | Available via Xbox Game Pass for PC.
+
+### DLC and expansion packs
+| Name | Notes |
+| The Depths | |
+| The Hideaway | |
+| The Residence | |
+
+### Microtransactions
+| Type | Notes
+| No microtransactions | The game does not contain microtransactions.
+
+## Game data
+
+### Configuration file(s) location
+| System | Location
+| Windows | %LOCALAPPDATA%\Little Nightmares Enhanced Edition\Saved\Config\WindowsNoEditor\*.ini
+| Steam Play (Linux) | <SteamLibrary-folder>/steamapps/compatdata/2149010/pfx/[Note 2]
+
+### Save game data location
+| System | Location
+| Windows | %LOCALAPPDATA%\Little Nightmares Enhanced Edition\Saved\SaveGames\*.sav
+| Steam Play (Linux) | <SteamLibrary-folder>/steamapps/compatdata/2149010/pfx/[Note 2]
+
+### Save game cloud syncing
+| System | Native | Notes
+| Steam Cloud | |
+| Xbox Cloud | |
+
+## Video
+
+General video settings.
+
+Graphics settings.
+| Graphics feature | State | Notes
+| Widescreen resolution | |
+| Multi-monitor | |
+| Ultra-widescreen | | Use Little Nightmares Enhanced Edition Reshade addon or RoseTheFlower's mod.
+| 4K Ultra HD | |
+| Field of view (FOV) | | Use Little Nightmares Enhanced Edition Reshade addon.
+| Windowed | |
+| Borderless fullscreen windowed | |
+| Anisotropic filtering (AF) | | Tied to Textures option. Low is Off, Medium is 2x, High is 4x and Ultra is 8x.
+| Anti-aliasing (AA) | | TAA
+| High-fidelity upscaling | | FSR 1
+| Frame generation | | See the glossary page for potential workarounds.
+| Vertical sync (Vsync) | | On/Off toggle.
+| 60 FPS and 120+ FPS | | You can edit GameUserSettings.ini "framerateLimit" to have a higher fps cap than the in-game slider allows (144 fps).
+| High dynamic range display (HDR) | | See the engine page to force native HDR output, or the glossary page for other alternatives.
+| Ray tracing (RT) | | Ray tracing for reflections, shadows, and ambient occlusion (Soft shadows just from the lighter, the rest of the shadows are hard)
+| Color blind mode | | See the glossary page for potential alternatives.
+
+The game engine may allow for manual configuration of the game via its variables. See the Unreal Engine 4 page for more details.
+
+### Post-processing
+| Use Little Nightmares Enhanced Edition Reshade addon
+| Disable chromatic aberration
+| Go to the configuration file(s) location.; Open Engine.ini.; Add the following to the file and save it. [SystemSettings] r.SceneColorFringeQuality=0
+| Disable vignette
+| Go to the configuration file(s) location.; Open Engine.ini.; Add the following to the file and save it. [SystemSettings] r.Tonemapper.Quality=1
+
+## Input
+
+Keyboard bindings settings.
+| Keyboard and mouse | State | Notes
+| Remapping | |
+| Mouse sensitivity | |
+| Mouse acceleration | |
+| Mouse input in menus | |
+| Keyboard and mouse prompts | |
+| Mouse Y-axis inversion | |
+| Controller | |
+| Controller support | |
+| Full controller support | |
+| Controller remapping | | See the glossary page for potential workarounds.
+| Controller sensitivity | |
+| Controller Y-axis inversion | |
+| Controller types | |
+| XInput-compatible controllers | |
+| Xbox button prompts | |
+| Impulse Trigger support | |
+| DirectInput-compatible controllers | |
+| Directinput button prompts | |
+| PlayStation controllers | | DualSense Steam Input is not required.
+| PlayStation button prompts | |
+| Motion sensors support | |
+| Light bar support | |
+| Adaptive trigger support | |
+| DualSense haptic feedback support | |
+| Connection modes |
+| Nintendo controllers | |
+| Nintendo button prompts | |
+| Face button layout support | |
+| Motion sensors support | |
+| Connection modes |
+| Other controller(s) | |
+| Peripheral devices support | |
+| Additional button prompts | |
+| Additional information | |
+| Controller hotplugging | |
+| Input prompt override | |
+| Haptic feedback | |
+| Simultaneous controller+KB/M | |
+
+Xbox controller mapping.
+
+PlayStation controller mapping.
+
+## Audio
+| Audio feature | State | Notes
+| Separate volume controls | |
+| Surround sound | |
+| Subtitles | |
+| Closed captions | |
+| Mute on focus lost | |
+| Royalty free audio | |
+
+### Localizations
+| Language | UI | Audio | Sub | Notes
+| English | | | |
+| Arabic | | | |
+| Simplified Chinese | | | |
+| Traditional Chinese | | | |
+| French | | | |
+| German | | | |
+| Italian | | | |
+| Japanese | | | |
+| Korean | | | |
+| Polish | | | |
+| Brazilian Portuguese | | | |
+| Russian | | | |
+| Spanish | | | |
+| Latin American Spanish | | | |
+| Swedish | | | |
+
+## Other information
+
+### API
+| Technical specs | Supported | Notes
+| Direct3D | 12 |
+| Executable | 32-bit | 64-bit | Notes
+| Windows | | |
+
+### Middleware
+
+No middleware information; you can edit this page to add it.
+
+## System requirements
+| Windows
+| | Minimum | Recommended
+| Operating system (OS) | 10 |
+| Processor (CPU) | Intel Core i3-2100 AMD FX-4350 | Intel Core i5-6600 AMD Ryzen 5 1400
+| System memory (RAM) | 6 GB | 8 GB
+| Storage drive (HDD/SSD) | 10 GB |
+| Video card (GPU) | Nvidia GeForce GTX 650 Ti AMD Radeon HD 7850 2 GB of VRAM DirectX 11 compatible | Nvidia GeForce RTX 2070 AMD Radeon RX 6700 8 GB of VRAM
+
+A 64-bit operating system is required.
+
+## Notes
+- ↑ Unreal Engine 4 engine build: 4.27.2
+- ↑ 2.0 2.1 Notes regarding Steam Play (Linux) data:
+- File/folder structure within this directory reflects the path(s) listed for Windows and/or Steam game data.
+- Games with Steam Cloud support may also store data in ~/.steam/steam/userdata/<user-id>/2149010/.
+- Use Wine's registry editor to access any Windows registry paths.
+- The app ID (2149010) may differ in some cases.
+- Treat backslashes as forward slashes.
+- See the glossary page for details on Windows data paths.
+
+## References
+- ↑ Verified by User:Liwsy on 2026-02-18
+- ↑ Little Nightmares III - Q&A - last accessed on 2025-06-26
+
+"Is the upgrade from Little Nightmares to Little Nightmares Enhanced Edition free?
+At launch, players who already own a digital copy of Little Nightmares (2017) on PlayStation, Xbox and PC will automatically receive the Little Nightmares Enhanced Edition for free in their library on PlayStation 5, Xbox Series X|S, PC."
+- ↑ Little Nightmares III - Q&A - last accessed on 2025-06-26
+
+"How does the Little Nightmares Enhanced Edition included in pre-orders of Little Nightmares III work?
+Pre-ordering a digital copy of Little Nightmares III on all platforms (except Nintendo Switch and Nintendo Switch 2) grants players early access to Little Nightmares Enhanced Edition."
+- ↑ Verified by User:Dgrdsv on 2025-09-28
+
+Checked with UUU r.MaxAnisotropy console command.
+- ↑ Soft RT shadows - last accessed on 2025-06-26
+- ↑ Hard RT shadows - last accessed on 2025-06-26
+
+Categories:
+- Windows
+- One-time game purchase
+- DLC
+- Subscription gaming service
+- No microtransactions
+- Singleplayer
+- Real-time
+- Side view
+- Scrolling
+- Direct control
+- Adventure
+- Platform
+- Puzzle
+- Stealth
+- Stylized
+- Horror
+- Games

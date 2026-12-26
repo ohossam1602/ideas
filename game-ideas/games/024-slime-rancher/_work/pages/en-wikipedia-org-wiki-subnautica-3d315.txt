@@ -1,0 +1,222 @@
+ADDRESS: https://en.wikipedia.org/wiki/Subnautica
+READ ON: 2026-12-25
+
+# Subnautica - Wikipedia
+
+From Wikipedia, the free encyclopedia
+
+2018 video game
+
+2018 video game
+| Subnautica
+
+| Developer | Unknown Worlds Entertainment[a]
+| Publisher | Unknown Worlds Entertainment[b]
+| Director | Charlie Cleveland
+| Producer | Hugh Jeremy
+| Designer | Charlie Cleveland
+| Programmers | Charlie Cleveland; Steven An; Max McGuire; Jonas Bötel
+| Artists | Cory Strader; Brian Cummings; Scott MacDonald
+| Writer | Tom Jubert
+| Composer | Simon Chylinski
+| Engine | Unity
+| Platforms | macOS; Windows; PlayStation 4; Xbox One; Nintendo Switch; PlayStation 5; Xbox Series X/S; iOS; Android; Nintendo Switch 2
+| Release | macOS, Windows; January 23, 2018; PS4, Xbox One; December 4, 2018; NS, PS5, Series X/S; May 14, 2021; iOS, Android; July 8, 2025; Nintendo Switch 2; February 17, 2026
+| Genres | Action-adventure, survival
+| Mode | Single-player
+
+Subnautica is a 2018 action-adventure survival game developed and published by Unknown Worlds Entertainment. The player controls Ryley Robinson, a survivor of a spaceship crash on an alien oceanic planet, which they are free to explore. The main objectives are to find essential resources, survive the local flora and fauna, and find a way to escape the planet and cure a virus.
+
+Subnautica was released in early access for Windows in December 2014, macOS in June 2015, and Xbox One in May 2016. The game was released out of early access in January 2018 for macOS and Windows, with versions for PlayStation 4 and Xbox One in December 2018. The physical console versions were published by Gearbox Publishing. The Nintendo Switch, PlayStation 5, and Xbox Series X/S versions were released in May 2021, A Nintendo Switch 2 version was released in February 2026. It received generally positive reviews from critics and sold over 5 million copies by January 2020.
+
+A spin-off, Subnautica: Below Zero, which was originally meant to be downloadable content for the base game, was released in May 2021. A direct sequel, Subnautica 2, was released on May 14th, 2026 in early access.
+
+## Gameplay
+
+Players can command submersibles to explore the game's ocean planet.
+
+Subnautica is a survival action-adventure game set in an open world environment and played from a first-person perspective. The player controls one of the few survivors of the crashed spacecraft known as The Aurora, Ryley Robinson, as he is stranded on a remote ocean planet known as 4546B.
+
+The main objective is to explore the ocean of the alien planet and survive its dangers while completing tasks to advance the plot. Players can collect resources and blueprints, construct tools, build bases and submersibles, and interact with the planet's wildlife.
+
+The majority is mostly set underwater, with two explorable islands, and a simulated day-and-night cycle that affects visibility, along with an eclipse that happens frequently. Upon beginning a new game, players are given an option between four difficulty modes:
+- In survival mode, the player manages their depleting health, hunger, thirst and oxygen. If the player dies, they respawn, but certain items are removed from their inventory.
+- In freedom mode, gameplay is near-identical to that of survival mode, but without hunger and thirst.
+- In hardcore mode, gameplay includes permanent death. If the player dies, they do not respawn, and its save file is instead permanently deleted. Additionally, the player does not receive warnings of low oxygen levels as in other modes.
+- In creative mode, all depleting characteristics, such as health and thirst, are removed. All blueprints are unlocked, allowing players to craft without the need for resources. Additionally, the player starts with a stasis rifle, a Seaglide, a mobile vehicle bay, and a propulsion cannon. All items, base structures, and vehicles do not require an energy source to operate, and vehicles are immune to crush depth.
+
+The game supports VR headsets, such as the HTC Vive and the Oculus Rift, with the additional inputs of a keyboard and mouse or game controller.
+
+## Plot
+
+Roughly 1,000 years prior to the game's events, an alien race known as "the Architects", also known as the "precursors", begins investigation of the ocean planet 4546B for a cure to the Kharaa bacterium, which has devastated their civilization. They discover that the Sea Emperor Leviathan species naturally produces "Enzyme 42" in its digestive tract, which makes the species immune to the bacterium. The last of the species is too old to produce the enzyme in sufficient quantities, and attempts to force its eggs to hatch (to extract the enzyme from her young) are unsuccessful. As the Architects grow desperate for a cure, they attempt to extract the enzyme from a related species, specifically the Sea Dragon Leviathan. This leads them to abduct a Sea Dragon egg for research. Following the abduction, an adult Sea Dragon Leviathan attacks the research facility where the egg is being held in an effort to retrieve it. This attack causes the facility to collapse to the sea floor, resulting in the Kharaa bacterium being released into the ocean. With the situation worsening, and the containment breach inadvertently infecting the ocean with the Kharaa bacterium, the Architects place 4546B under quarantine while forcing the remaining Architects to upload their consciousnesses onto cache data hubs.
+
+Centuries later, the spaceship Degasi crashes on 4546B while scanning it for minerals. Three of its crew members survive for a few months on the planet. 10 years later, the Alterra Corporation's spaceship Aurora crash-lands on 4546B while attempting to locate the wreck of Degasi. The player character Ryley Robinson, who is the Non-Essential Systems Maintenance Chief, is among those of the Aurora crew to eject in escape pods. He is knocked unconscious during atmospheric entry, and finds himself to be the sole survivor by the time he wakes up. He is contacted by the trading ship Sunbeam, responding to the Aurora's SOS. When the Sunbeam attempts to rescue Ryley, it is shot down. Ryley investigates and discovers that the weapon responsible is the Architects' Quarantine Enforcement Platform, and that it will continue to shoot down any ship it detects attempting to enter or exit the planet's atmosphere, to prevent the spread of Kharaa. Ryley attempts to disable the weapon; the control panel detects he is infected with Kharaa and, as such, denies his input.
+
+Ryley ventures deeper into 4546B, learning of the Architects' history through exploration of their facilities. He discovers the last living Sea Emperor, still captive in an Architect containment facility, who can communicate telepathically. Ryley activates a teleporter inside her aquarium to allow the Leviathan's young to leave; in exchange, she provides Ryley with the recipe for an enzyme that will allow her eggs to hatch. Ryley uses the enzyme to hatch the eggs; the Leviathan young release large quantities of potent Enzyme 42 into the environment, curing Ryley and halting the bacterium's spread throughout 4546B. Finally at peace, the ancient Sea Emperor bids Ryley farewell and lays down to die.
+
+A cured Ryley can disable the Quarantine Enforcement Platform, construct an escape rocket based on blueprints recovered from the Aurora wreck, and leave the planet. In its final telepathic communication, the Sea Emperor poetically compares itself with Ryley.
+
+## Development
+
+Charlie Cleveland and Jonas Boetel presenting at the Game Developers Conference 2019
+
+Subnautica was announced by Unknown Worlds Entertainment on December 17, 2013, with Charlie Cleveland as the director and lead gameplay programmer, and Hugh Jeremy as the producer. The music is composed by Simon Chylinski.
+
+Cleveland was heavily inspired by Minecraft, which he noted "transformed the game industry" and "threw away all traditional challenge oriented and progression oriented games". The release of Minecraft overlapped with Unknown Worlds releasing Natural Selection 2. Feeling exhausted, the team wanted to try something new and decided to make such a game. Other influences included scuba diving, the filmography of James Cameron, and "just the feeling of exploring the deep, dark, alternately beautiful and terrible, ocean depths. Feeling like I'm an explorer, almost an astronaut, not knowing what I'll find". Cleveland did not initially view it as a survival game but as an exploration game. The team was motivated by the Sandy Hook Elementary School shooting to make a non-violent game without lethal guns.
+
+The development team opted to use the Unity engine rather than Spark, the engine used for the company's previous game, Natural Selection 2. Subnautica producer Hugh Jeremy justified this decision because of the different demands that the game places on the engine, and "because [the team] does not include people working on Spark, it's not appropriate for Subnautica to use Spark. By using Unity for Subnautica, Spark can continue to develop in certain directions, while Subnautica develops in others. To use Spark for Subnautica would be like trying to fit a square peg in a round hole."
+
+The game lacks the traditional mission or quest structure usually found in video games. This was a deliberate choice; Cleveland stated "with intrinsic rewards, people are instead encouraged to just do the activities for their own merit; [fewer] people would be motivated to do it. But, if they did get over that learning period they would get to the point where they internalized that activity as pleasurable on its own and they would continue". Cleveland opted for this after reading an essay by Jamie Cheng who implemented similar philosophies into his game Don't Starve.
+
+Early access versions of Subnautica were released on Steam Early Access on December 16, 2014 and on Xbox One Preview on May 17, 2016. During this initial release the game featured no hunger or thirst mechanics. After receiving criticism, specifically from one player whose critique "struck home for me", the team opted to include such a system eventually discovering that it helped players orient themselves to the early parts of the game. The full version of the game was released on January 23, 2018, for macOS and Windows personal computers, and on December 4, 2018, for PlayStation 4 and Xbox One consoles. The Nintendo Switch, PlayStation 5 and Xbox Series X/S versions of the game and a spin-off, called Subnautica: Below Zero, were released on May 14, 2021. Previously, Below Zero was released in early access on January 30, 2019.
+
+In May 2025, game publisher Playdigious announced that Subnautica will be released on Android and iOS platforms on July 8, 2025. As of that date, the game has been officially launched and is available for download on both platforms. The mobile version includes the complete original game with all core modes, Survival, Freedom, and Creative, optimized for mobile play. It also features cloud saves, controller support, and a redesigned interface for touchscreen controls.
+
+## Reception
+
+Reception
+
+Aggregate score
+| Aggregator | Score
+| Metacritic | (PC) 87/100 (PS4) 80/100 (XONE) 81/100
+
+Review scores
+| Publication | Score
+| Destructoid | 9.5/10
+| Game Informer | 8.75/10
+| GameSpot | 9/10
+| GamesRadar+ | 4/5
+| IGN | 9.1/10
+| Nintendo Life | 9/10
+| Nintendo World Report | 8/10
+| PlayStation Official Magazine – UK | 8/10
+| Official Xbox Magazine (UK) | 8/10
+| PC Gamer (US) | 89/100
+
+Subnautica received positive pre-release reception. Ian Birnbaum of PC Gamer described Subnautica as an "underwater Minecraft ", remarking that "with an experienced developer at the helm and a limitless variety of the oceans to play with, it's going to take a lot for Subnautica to go badly wrong. As the toolbox gets deeper and the shape of the end-game gets set, Subnautica will be a unique example of the ways survival can be tense, rewarding, and fun." Marsh Davies of Rock, Paper, Shotgun praised the rewarding nature of exploring the world of Subnautica, but criticized the "arbitrariness" and lack of intuition in some of the in-game recipes.
+
+At launch, the game received "generally positive reviews" on all platforms according to review aggregator Metacritic.
+
+By January 2020, more than 5.23 million copies had been sold across all platforms.
+
+### Accolades
+| Year | Award | Category | Result | Ref.
+| 2018 | Golden Joystick Awards | Best Visual Design | Nominated |
+| Best Audio Design | Nominated
+| Breakthrough Award (Unknown Worlds) | Won
+| PC Game of the Year | Won
+| Ultimate Game of the Year | Nominated
+| Gamers' Choice Awards | Fan Favorite Indie Game | Won |
+| 2019 | 22nd Annual D.I.C.E. Awards | Outstanding Achievement in Game Design | Nominated |
+| National Academy of Video Game Trade Reviewers Awards | Game of the Year | Nominated |
+| Sound Effects | Nominated
+| 15th British Academy Games Awards | Original Property | Nominated |
+
+## See also
+- List of underwater science fiction works
+- The Abyss
+
+## Notes
+- ↑ Console versions co-developed by Panic Button
+- ↑ Physical versions published by Gearbox Publishing
+
+## References
+- ↑ Writer, Rebekah Valentine Senior Staff (January 14, 2020). "Subnautica has sold over 5m copies". GamesIndustry.biz. Retrieved June 10, 2025.
+- 1 2 Carlson, Patrick (December 17, 2013). "Natural Selection 2 developer Unknown Worlds announces ocean-based Subnautica". PC Gamer. Archived from the original on January 29, 2016. Retrieved January 20, 2016.
+- 1 2 Birnbaum, Ian (January 9, 2015). "Subnautica: Early impressions of Minecraft under the sea". PC Gamer. Archived from the original on January 29, 2016. Retrieved January 20, 2016.
+- ↑ Jeremy, Hugh (December 2013). "Subnautica: Descend into the Depths". Unknown Worlds Entertainment. Archived from the original on March 30, 2016. Retrieved March 31, 2016.
+- ↑ "Subnautica Review - Surviving A Whole New World Of Wonder". January 26, 2018. Archived from the original on March 5, 2020. Retrieved May 14, 2021.
+- ↑ Jeremy, Hugh (December 17, 2013). "The Crew of Subnautica". Unknown Worlds Entertainment. Archived from the original on April 17, 2016. Retrieved April 9, 2016.
+- ↑ "About Unknown Worlds". Unknown Worlds Entertainment. Archived from the original on March 23, 2016. Retrieved April 11, 2016.
+- ↑ Unknown Worlds (December 4, 2018). Making of Subnautica - Charlie Cleveland - Game Direction. YouTube.
+- 1 2 3 Shubhankar, Parijat. "Subnautica Interview – A Conversation About The Game's Console Launch, and More". Gaming Bolt. Archived from the original on January 31, 2019. Retrieved November 5, 2020.
+- ↑ Caldwell, Brendan (January 24, 2018). "Subnautica devs on terror and why there are no guns". Rock, Paper, Shotgun. Retrieved February 18, 2025.
+- ↑ Jeremy, Hugh (December 18, 2013). "Why is Subnautica using Unity, and not the Spark Engine?". Unknown Worlds Entertainment. Archived from the original on April 5, 2016. Retrieved April 11, 2016.
+- 1 2 Shepherd, Henry (January 23, 2018). "How Subnautica's community helped create an underwater world dying to be explored". PCGamesN. Archived from the original on November 3, 2020. Retrieved November 5, 2020.
+- ↑ Matulef, Jeffrey (December 17, 2014). "Natural Selection 2 dev's Subnautica is out now on Steam Early Access". Eurogamer. Archived from the original on January 29, 2016. Retrieved January 20, 2016.
+- ↑ Santangelo, Nick (December 23, 2015). "Subnautica is now in development for Xbox One". XBLA Fans. Archived from the original on March 20, 2016. Retrieved March 20, 2016.
+- ↑ "Subnautica Xbox Preview Releases on 17 May - Subnautica". Subnautica. May 16, 2016. Archived from the original on July 28, 2017. Retrieved June 20, 2017.
+- ↑ "Subnautica (Xbox Game Preview) Is Now Available For Xbox One". Xbox Live's Major Nelson. May 16, 2016. Archived from the original on February 8, 2018. Retrieved February 7, 2018.
+- ↑ Chalk, Andy (January 9, 2018). "Subnautica will finally leave Early Access later this month". PC Gamer. Archived from the original on January 10, 2018. Retrieved January 10, 2018.
+- ↑ Nunneley, Stephany (January 24, 2018). "Underwater, open-world adventure game Subnautica has been released for PC". VG247. Archived from the original on April 11, 2020. Retrieved May 25, 2020.
+- ↑ Fischer, Tyler (November 18, 2018). "'Subnautica' PS4 Release Date Revealed". Comic Book. Archived from the original on November 8, 2020. Retrieved May 25, 2020.
+- ↑ "All-new Subnautica: Below Zero gameplay revealed in State of Play". PlayStation.Blog. April 29, 2021. Archived from the original on April 30, 2021. Retrieved April 30, 2021.
+- ↑ Kalina, David (May 14, 2021). "Subnautica: Below Zero is Now Available for Xbox One and Xbox Series X/S". Xbox Wire. Archived from the original on May 14, 2021. Retrieved May 14, 2021.
+- ↑ "Subnautica for Nintendo Switch - Nintendo Game Details". Nintendo. Archived from the original on May 14, 2021. Retrieved May 14, 2021.
+- ↑ "'Subnautica: Below Zero' devs defend the sequel's riskiest change". Inverse. Archived from the original on March 23, 2023. Retrieved April 12, 2023.
+- ↑ Holt, Kris (August 18, 2020). "'Subnautica' arrives on Nintendo Switch in early 2021". Engadget. Archived from the original on November 4, 2020. Retrieved October 29, 2020.
+- ↑ Romano, Sal (August 18, 2020). "Subnautica and Subnautica: Below Zero coming to Switch in early 2021". Gematsu. Archived from the original on August 18, 2020. Retrieved October 29, 2020.
+- ↑ Shabana, Arif (January 30, 2019). "Subnautica: Below Zero Out Now as Early Access Title". IGN. Archived from the original on January 31, 2019. Retrieved February 26, 2019.
+- ↑ Xuereb, Cléa (May 27, 2025). "Subnautica is coming to mobile on July 8th! Pre-order now!". PLAYDIGIOUS. Retrieved May 27, 2025.
+- 1 2 "Subnautica for PC Reviews". Metacritic. CBS Interactive. Archived from the original on February 15, 2018. Retrieved February 15, 2018.
+- 1 2 "Subnautica for PlayStation 4 Reviews". Metacritic. CBS Interactive. Archived from the original on January 22, 2021. Retrieved January 11, 2019.
+- 1 2 "Subnautica for Xbox One Reviews". Metacritic. CBS Interactive. Archived from the original on November 19, 2020. Retrieved January 11, 2019.
+- ↑ "Review: Subnautica". Destructoid. Archived from the original on August 10, 2020. Retrieved May 14, 2021.
+- ↑ "Subnautica A Sea Of Infinite Possibility". Game Informer. Archived from the original on February 7, 2018. Retrieved January 29, 2023.
+- ↑ "Subnautica Review: A Water Wonderland". GameSpot. Archived from the original on October 31, 2020. Retrieved May 14, 2021.
+- ↑ "Subnautica review: "I haven't felt this petrified in a video game since Resident Evil 7"". GamesRadar+. December 4, 2018. Archived from the original on July 26, 2020. Retrieved May 14, 2021.
+- ↑ "Subnautica Review". IGN. January 26, 2018. Archived from the original on May 13, 2021. Retrieved May 14, 2021.
+- ↑ "Mini Review: Subnautica - A Wondrous Trip Under The Sea". Nintendo Life. May 11, 2021. Archived from the original on May 13, 2021. Retrieved May 14, 2021.
+- ↑ "Subnautica (Switch) Review". Nintendo World Report. Archived from the original on May 14, 2021. Retrieved May 14, 2021.
+- ↑ "Subnautica review". PC Gamer. January 29, 2018. Archived from the original on April 18, 2021. Retrieved May 14, 2021.
+- ↑ Davies, Marsh (January 5, 2015). "Premature Evaluation: Subnautica". Rock Paper Shotgun. Archived from the original on April 20, 2016. Retrieved March 31, 2016.
+- ↑ Valentine, Rebekah (January 14, 2020). "Subnautica has sold over 5m copies". GamesIndustry.biz. Archived from the original on January 15, 2020. Retrieved January 14, 2020.
+- ↑ Hoggins, Tom (September 24, 2018). "Golden Joysticks 2018 nominees announced, voting open now". The Daily Telegraph. Archived from the original on January 11, 2022. Retrieved November 17, 2018.
+- ↑ Andronico, Michael (October 26, 2018). "Golden Joystick Awards: Vote for Ultimate Game of the Year". Tom's Guide. Archived from the original on November 14, 2018. Retrieved November 17, 2018.
+- ↑ Sheridan, Connor (November 16, 2018). "Golden Joystick Awards 2018 winners: God of War wins big but Fortnite gets Victory Royale". GamesRadar+. Archived from the original on November 16, 2018. Retrieved November 17, 2018.
+- ↑ "2018 Gamers' Choice Awards". Gamers' Choice Awards. December 9, 2018. Archived from the original on January 3, 2019. Retrieved January 4, 2019.
+- ↑ Makuch, Eddie (January 10, 2019). "God Of War, Spider-Man Lead DICE Awards; Here's All The Nominees". GameSpot. Archived from the original on January 11, 2019. Retrieved January 14, 2019.
+- ↑ "Nominee List for 2018". National Academy of Video Game Trade Reviewers. February 11, 2019. Retrieved February 13, 2019.{{cite web}}: CS1 maint: deprecated archival service (link)
+- ↑ Fogel, Stefanie (March 14, 2019). "'God of War,' 'Red Dead 2' Lead BAFTA Game Awards Nominations". Variety. Retrieved March 15, 2019.{{cite web}}: CS1 maint: deprecated archival service (link)
+
+## External links
+- Official website
+- Subnautica at MobyGames
+
+Wikiquote has quotations related to Subnautica.
+| v; t; e Unknown Worlds Entertainment
+| A subsidiary of Krafton
+| Natural Selection series | Natural Selection; Natural Selection 2
+| Subnautica series | Subnautica; Subnautica: Below Zero; Subnautica 2
+| Other games | Moonbreaker
+| Category
+
+Retrieved from "https://en.wikipedia.org/w/index.php?title=Subnautica&oldid=1393078097"
+
+Categories:
+- 2018 video games
+- Action-adventure games
+- Fiction set on ocean planets
+- First-person video games
+- Indie games
+- MacOS games
+- Nintendo Switch games
+- Nintendo Switch 2 games
+- Open-world video games
+- Panic Button (company) games
+- PlayStation 4 games
+- Science fiction video games
+- Scuba diving video games
+- Single-player video games
+- Survival video games
+- Underwater civilizations in fiction
+- Unknown Worlds Entertainment games
+- Video games about extraterrestrial life
+- Video games developed in the United States
+- Video games featuring silent protagonists
+- Video games set in the 22nd century
+- Video games set on fictional planets
+- Video games set underwater
+- Windows games
+- Xbox Cloud Gaming games
+- Xbox One games
+
+Hidden categories:
+- Articles with short description
+- Short description is different from Wikidata
+- Use mdy dates from July 2025
+- Articles using Infobox video game using locally defined parameters
+- Articles using Wikidata infoboxes with locally defined images
+- Articles using Video game reviews template in single platform mode
+- CS1 maint: deprecated archival service

@@ -1,0 +1,150 @@
+ADDRESS: https://steamcommunity.com/sharedfiles/filedetails/?id=3564927793
+READ ON: 2026-12-25
+
+# Steam Community :: Guide :: How to Beat "A Few Switches To Rule Them All" (Final Mission)
+
+Store Page
+
+Electrician Simulator
+
+All Discussions Screenshots Artwork Broadcasts Videos News Guides Reviews
+
+### Electrician Simulator
+
+Store Page
+
+Electrician Simulator > Guides > noEarsFelix's Guides
+
+This item has been removed from the community because it violates Steam Community & Content Guidelines. It is only visible to you. If you believe your item has been removed by mistake, please contact Steam Support.
+
+This item is incompatible with Electrician Simulator. Please see the instructions page for reasons why this item might not work within Electrician Simulator.
+
+Not enough ratings
+
+How to Beat "A Few Switches To Rule Them All" (Final Mission)
+
+By noEarsFelix
+
+A lot of people seem to struggle with the final mission of the game because of the particularly confusing way the objectives panel is worded. It doesn't accurately tell you what to do, nor how to do it. In this guide, I try to make up for that.
+
+1
+
+Award
+
+Favorite
+
+Favorited
+
+Unfavorite
+
+Share
+
+This item has been added to your Favorites.
+
+Created by
+
+noEarsFelix
+Offline
+
+Category: Gameplay Basics, Maps or Levels, Walkthroughs
+
+Languages: English
+
+Posted
+
+Updated
+
+8 Sep, 2025 @ 8:43pm
+
+13 Sep, 2025 @ 12:41am
+| 444 | Unique Visitors
+| 1 | Current Favorites
+
+Guide Index
+
+Overview
+
+Preface
+
+The Simple Parts
+
+The "Boss Fight" -- (working with XOR components.) (Walkthrough + video.)
+
+Comments
+
+Preface
+
+Alright, so, this level is kinda infamous for being confusing. It seems complicated and/or bugged, but in reality, it turns out to be humorously simple, and you can complete it in 6 minutes or less.
+
+I also included a video at the bottom for those of you who can’t be bothered to read, or in case I didn't explain well enough.
+
+Anyway -- here’s how to beat “A few switches to control them all.” (Or at least the quickest way!)
+
+The Simple Parts
+
+First things first – disregard virtually everything said in your objectives panel, as it does not accurately represent what you need to do, at all.
+
+Step 1: Turn off the power and remove all light switches.
+(But you already know how to do this :))
+
+Step 2: Connect the lamps directly to the circuit box.
+Now that the light-switches are all gone, the lamps have no power, hence you'll need to connect them directly to the circuit box instead. You will only need to connect 4 lamps, as they’ll share their power with adjacent lamps.
+
+The lamps you need to connect, are:
+- The circular lamp above the circuit box.
+- The hanging lamp in the kitchen, (closest to the window.)
+- The chandelier between the stairs and living room.
+- And the sconce above the stairs on the second floor.
+
+You can now turn the power back on, and the simplest objectives will now be done.
+
+Step 3: Plug in the smart gateway somewhere in the house –
+behind the chair in the living room is a decent spot.
+
+Step 4: Place the smart switches in their designated spots, BUT DO NOT CONNECT THEM YET.
+
+Here comes the part where you really need to totally disregard virtually everything said in the objectives panel:
+
+The "Boss Fight" -- (working with XOR components.) (Walkthrough + video.)
+
+We’ll start upstairs in this guide, for the sake of simplicity and warming up.
+
+Go upstairs and place one XOR node somewhere. (The game may not let you place just one at a time, in which case, place two, but only use one of them, then delete the spare afterwards.)
+
+Connect the one XOR to every single lamp on the floor.
+Then connect it to the dual switch by the stairs, and the single switch in the reading corner. Then go downstairs and connect it to one side of the dual switch on the stairs.
+
+Congratulations, you’re now completely done with the top floor, and halfway through the mission!
+
+You probably already understand what you need to do next, but I’ll keep yapping just for extra support.
+
+Downstairs, do as you did upstairs, -- place one XOR. Connect it to every lamp on the floor, as well as every light-switch.
+
+You should now be done!
+
+Congratulations on beating the game!
+Brief Video Demonstration:
+
+2 Comments
+
+< >
+
+Lefandoc
+
+24 Jan @ 4:25am
+
+Godlike
+
+🆅🅸🆁🆄🆂
+
+21 Jan @ 12:00pm
+
+Thank you!
+
+< >
+
+Share to your Steam activity feed
+
+You need to sign in or create an account to do that.
+
+Sign In Create an Account Cancel

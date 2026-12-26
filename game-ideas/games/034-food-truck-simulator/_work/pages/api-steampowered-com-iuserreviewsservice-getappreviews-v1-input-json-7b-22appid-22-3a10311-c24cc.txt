@@ -1,0 +1,47 @@
+ADDRESS: https://api.steampowered.com/IUserReviewsService/GetAppReviews/v1/?input_json=%7B%22appid%22%3A1031120%2C%22filter%22%3A0%2C%22languages%22%3A%5B%22all%22%5D%2C%22day_range%22%3A0%2C%22review_type%22%3A0%2C%22purchase_type%22%3A1%2C%22num_per_page%22%3A1%2C%22cursor%22%3A%22%2A%22%7D
+READ ON: 2026-12-25
+
+{
+ "response": {
+  "query_summary": {
+   "num_reviews": 1,
+   "review_score": 5,
+   "review_score_desc": "Mixed",
+   "total_positive": 1663,
+   "total_negative": 861,
+   "total_reviews": 2524
+  },
+  "reviews": [
+   {
+    "recommendationid": "114895164",
+    "author": {
+     "steamid": "76561199010078925",
+     "num_reviews": 16,
+     "playtime_forever": 76,
+     "playtime_last_two_weeks": 0,
+     "playtime_at_review": 25,
+     "last_played": 1651681489
+    },
+    "language": "schinese",
+    "review": "我就是做面包的，\n短暂体验了一下，首先就真实而言，徒手出炉是我没想到的，面粉 液体放一起也很迷惑。\n 打面需要面粉 液体分开放的，还要看面劲的强度，温度。\n然后分面是需要称重 整形 醒发\n然而面包最为重要的部分醒发直接没有\n这会误导玩家，哪怕把分好的面团放在桌子上自然醒发(让玩家等待一会儿）期间可以去调整火炉的温度，也比直接进炉强上很多\n\n目前体验到的而言，很真实了(待续。。。\n",
+    "timestamp_created": 1651599546,
+    "timestamp_updated": 1651599546,
+    "voted_up": true,
+    "votes_up": 80,
+    "votes_funny": 9,
+    "weighted_vote_score": 0.8702825307846069,
+    "comment_count": 8,
+    "steam_purchase": true,
+    "received_for_free": false,
+    "written_during_early_access": false,
+    "developer_response": "感谢您的积极反馈！",
+    "timestamp_dev_responded": 1651602871,
+    "primarily_steam_deck": false,
+    "refunded": false
+   }
+  ],
+  "cursor": "AoMFQFSmCaAAAAAFP+vZW8AAAAB8k6W2Aw==",
+  "day_range_used": 0,
+  "total_matching": 2524
+ }
+}

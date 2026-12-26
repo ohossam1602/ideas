@@ -1,0 +1,181 @@
+ADDRESS: https://store.steampowered.com/api/storesearch/?term=Construction%20Simulator&l=english&cc=us
+READ ON: 2026-12-25
+
+{
+ "total": 10,
+ "items": [
+  {
+   "type": "app",
+   "name": "Construction Simulator",
+   "id": 1273400,
+   "price": {
+    "currency": "USD",
+    "initial": 2499,
+    "final": 749
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1273400/capsule_231x87.jpg?t=1797848622",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  },
+  {
+   "type": "app",
+   "name": "Construction Simulator 2015",
+   "id": 289950,
+   "price": {
+    "currency": "USD",
+    "initial": 1499,
+    "final": 299
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/289950/capsule_231x87.jpg?t=1741870189",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": true
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Construction Simulator 3 - Pocket Edition",
+   "id": 1370120,
+   "price": {
+    "currency": "USD",
+    "initial": 1499,
+    "final": 449
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1370120/60838114e3c74d3aed853ef2522114b27758e929/capsule_231x87.jpg?t=1764066253",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Construction Simulator 2015: Vertical Skyline",
+   "id": 404280,
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/404280/capsule_231x87.jpg?t=1579777460",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": true
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Construction Simulator 2 US - Pocket Edition",
+   "id": 787740,
+   "price": {
+    "currency": "USD",
+    "initial": 999,
+    "final": 199
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/787740/capsule_231x87.jpg?t=1768874390",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  },
+  {
+   "type": "app",
+   "name": "Construction Simulator 2015: Liebherr LR 1300",
+   "id": 359790,
+   "price": {
+    "currency": "USD",
+    "initial": 599,
+    "final": 119
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/359790/capsule_231x87.jpg?t=1768874429",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": true
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Construction Simulator 2015: Liebherr LB 28",
+   "id": 359781,
+   "price": {
+    "currency": "USD",
+    "initial": 499,
+    "final": 99
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/359781/capsule_231x87.jpg?t=1592478689",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": true
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Construction Simulator 2015: Liebherr A 918",
+   "id": 404284,
+   "price": {
+    "currency": "USD",
+    "initial": 499,
+    "final": 99
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/404284/capsule_231x87.jpg?t=1768874417",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": true
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Construction Simulator 2015: Liebherr 150 EC-B",
+   "id": 359780,
+   "price": {
+    "currency": "USD",
+    "initial": 399,
+    "final": 119
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/359780/capsule_231x87.jpg?t=1768874395",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": true
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Construction Simulator: Evolution",
+   "id": 2744160,
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2744160/deac0a6a51e511ef301b6257c5763208b9e984cb/capsule_231x87.jpg?t=1797511711",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  }
+ ]
+}

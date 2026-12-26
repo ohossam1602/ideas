@@ -1,0 +1,154 @@
+ADDRESS: https://biotechgameworks.com/new-update-industrial-stations-unboxing-and-more-%f0%9f%93%a6%f0%9f%a7%bd-patch-v0-2-2/
+READ ON: 2026-12-25
+
+# NEW UPDATE! | INDUSTRIAL STATIONS, UNBOXING AND MORE 📦🧽 PATCH v0.2.2 – Biotech Gameworksdiscord
+
+Skip to content
+
+Menu
+
+Youtube Steam X-twitter
+
+# NEW UPDATE! | INDUSTRIAL STATIONS, UNBOXING AND MORE 📦🧽 PATCH v0.2.2
+
+Greetings Chefs!
+
+👨‍🍳👩🏻‍🍳
+
+It’s been a while since our last update. We apologize for the wait but we will have good news as well. Biotech Gameworks team is in a middle of a forming stage to bring high quality and faster updates. It’s almost 4 months since game is on early access. It was an intense a couple of months for us but hey, we are finally here with another big update as usual!
+
+As you may noticed, we were constantly bringing new contents to the game in our recent updates. New recipes, new stations, events and so on. But in this update, we are slowing down for a bit on new content and patching things up and polishing what we have done so far for the main game mode of Kebab Chefs!
+
+“What does main mode means? Will there be more?” you may ask. Yes, there will be more game modes added to the game soon!
+
+This update focuses more on improving existing features, bug fixes, optimizations. Of course, it also includes plenty of appealing new stuff as well.
+
+Also
+Kebab Chefs! is now %30 off 💰 on Weekend Deal!
+
+Don’t miss out the oppoturnity if you’re looking to cook anytime soon!
+
+Enough opening talk. Let’s take a closer look at our new update now!
+
+👨‍👩‍👦 Group Customers
+
+Lots of feedbacks we receive was complaining about four people tables are being useless in their current state and there should be grouped people come in and fill other chairs as well.
+
+You can now have groups of customers visit your restaurant. With this new feature, customer flow will get more interesting and 4-seater tables will be more effective!
+
+🧽 Dishwashing 2.0!
+
+Dishwashing system changes! We think that handling dishes in the game was the most incomplete part of the game and it was so hard to manage dishes with their current mechanics since you were not able to collect multiple dirty dishes at once and you had to place clean ones back one by one.
+
+With the new update, dishwashing becomes much more systematic and entertaining! We have removed traditional sinks from your kitchen and introduced a single station called the “industrial sink”
+
+The new station includes two trays for your dirty and clean plates. You can now easily transfer your plates around and clean them by just attaching the tray with dirty plates to the new sink!
+
+📦 Unboxing
+
+Shopping crates are perhaps one of the most interacted objects in the game. Therefore, we’ve made them more efficient and visually appealing. Now you can empty your boxes much more quickly and in a simpler way!
+
+[h3]
+
+🍟 Industrial Deepfryer
+
+We’ve designed a much larger and industrial version of deep frying station, which was added in the previous updates. It offers much more space compared to small one and looks way more professional!
+
+🤵🏻 Waiter AI Improvements
+
+We have been working on worker AI improvements for a while. Now they are much more efficient and act much more intelligently. Also they can stack dishes up to 5 plates while interacting customers and prevent the waste of time while returning the plates. This improvements significantly speeds up the workflow in your restaurant.
+
+💾 Steam Cloud Save
+
+Kebab Chefs! now enabled Steam Cloud saves! Your save files should be synced automatically when you log in to game!
+
+⚙️ Optimizations
+
+We’ve made some CPU/GPU time optimizations in this new update. Which includes optimizations on shops, NPC behaviours, user interface, texture sizes to make your game experience even smoother. Let us know if it works better for you!
+
+New Languages | 🇹🇭 🇻🇳
+
+We are happy to announce that Kebab Chefs! supports two new languages now! We added Thai and Vietnamese to the game with the help of our community! Thanks to everyone who contributed in the localization progress!
+
+👾 Bugfixes and Changes
+
+Here you can find full list of changes and bugfixes below:
+
+Changes
+
+– Easter Event removed from the game.
+– Added group customers.
+– Increased customer count and rate.
+– Updated Gourmet Tony recipe.
+– Baklava and Strawberry Cake recipe edited to be more clear and understandable.
+– Customers now sit on random tables instead of following the placing order.
+– Waiters now able to collect up to 5 plates before returning them.
+– Clean dish perk removed from the game due to new dishwashing system.
+– Firing waiters before the start of the day doesn’t cost you anymore.
+– Enabled Steam Cloud.
+– Dish washing system rework.
+– Microwave alarms and stop working after heating is complete.
+– Decorated starting state of the house.
+– Cpu optimizations on waiter AI.
+– Added new sound effects.
+– Game client switched to OpenGL
+
+Bug fixes
+
+– Fixed game pace slowed down issue.
+– Fixed a crash caused by rabbit houses.
+– Fixed collider issue on back room and market causing items to disappear on ground.
+– Fixed achievement issue where only dessert and soup count should be five.
+– Fixed issue where it’s impossible to place objects over some carpets.
+– Fixed issue where deep fryer placing items on air.
+– Fixed overlapping problems on Czech language.
+– Fixed multiple waiters going for same order.
+– Fixed issue where waiters clean plates forever.
+– Fixed issue where slicing vegetable makes items attached to it disappear.
+– Fixed issue with emptying a container makes items attached to it disappear.
+– Fixed hearing phone ringing randomly.
+– Fixed infinite money bug with achievement objects.
+– Fixed double collecting money from tables.
+– Fixed spawning to other rooms when wake up.
+– Fixed bell sound in house doors.
+– Fixed an issue with tutorial causing softlock.
+– Fixed service rating stars doesn’t fill properly.
+
+That’s it for todays update. Hope to see you soon for much more new content and game modes! Don’t forget to join our discord community and say hello!
+
+Thanks for playing Kebab Chefs!
+
+Have fun!
+
+Sincerely,
+BG Team
+
+NextNEW MAP & NEW MODE! | OUTDOOR CUSTOMIZATIONS 🍳🎉 PATCH v0.2.3Next
+
+Biotech Gameworks is an independent studio driven by our passion for games, aiming to create innovative gaming experiences.
+
+Quick Menu
+
+Homepage
+Games
+About
+Jobs
+News
+Contact
+
+Social Media
+
+Twitter / X
+YouTube
+Discord
+Steam
+
+Contact Us
+
+contact@biotechgameworks.com
+
+Istanbul / Turkey
+
+Tallinn/Estonia
+
+© Copyright 2025 – Biotech Gameworks

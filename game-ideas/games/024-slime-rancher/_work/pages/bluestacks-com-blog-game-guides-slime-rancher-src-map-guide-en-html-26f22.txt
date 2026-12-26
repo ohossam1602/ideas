@@ -1,0 +1,322 @@
+ADDRESS: https://www.bluestacks.com/blog/game-guides/slime-rancher/src-map-guide-en.html
+READ ON: 2026-12-25
+
+# Slime Rancher Map Guide - Each Location Explained
+
+- Features
+- All
+- Game Controls
+- Moments
+- Multi-Instance
+- Multi-Instance Sync
+- Smart Controls
+- Macros
+- Native Gamepad Support
+- Eco Mode
+- Performance Modes
+- Trim Memory
+- Rerolling
+- Real-time Translation
+- Shooting Mode
+- MOBA Mode
+- Script
+- High FPS
+- High Definition Graphics
+- UTC Converter
+- Utility
+- Games
+- All
+- Top Games
+- Exclusive Games
+- Action
+- Role Playing
+- Strategy
+- Gamepad & Controller
+- Adventure
+- Arcade
+- Card
+- Casual
+- Puzzle
+- Racing
+- Simulation
+- Sports
+- Word
+- Blog
+- Blog Home
+- Games
+- App Reviews
+- Redeem Codes
+- Inside BlueStacks
+- BlueStacks Roundups
+- News
+- BlueStacks Videos
+- Store%off
+- Affiliate
+- Support
+
+Download BlueStacks
+- Blog
+- Games
+- Slime Rancher
+
+Game Guides
+
+## Slime Rancher Map Guide - Each Location Explained
+
+Posted by: BlueStacks Content Team
+
+Editor’s Rating:
+
+May 05, 2026
+
+Prefer Bluestacks on Google
+
+Play Slime Rancher on PC
+
+Slime Rancher is coming to mobile, and this game (which has been offering PC players an enjoyable experience for a very long time) is now bringing the same fun and excitement of exploration to mobile players as well. For smoother gameplay and high-quality graphics, you can play it on your PC with BlueStacks, just as you always have. However, once you start your adventure, you’ll notice that the game features a very large map, and figuring out where everything is without a guide will take quite a while. To help you avoid wasting time and ensure a more efficient experience, we’ve put together this guide.
+| IMPORTANT | At the time this guide was written, the game was still in the testing phase, and some content may change by the time it is released. We don’t expect this to happen, but if it does, we will update the guide accordingly.
+
+## General Information About the Slime Rancher Map
+
+The game takes place on a planet called “Far, Far Range”, and the map is essentially divided into two regions: The Ranch and The Wilderness. Each region contains a series of sub-regions, and each of these offers different resources to collect, new slimes, food, and things to discover. When you start the game, you’ll see that the map is completely empty. By discovering and activating a total of 5 map nodes, you can start using the map for real and see what it contains. You can see the locations of these nodes in the image below (taken from MapGenie):
+
+## The Ranch
+
+This is your main base: you’ll start the game here, and the buildings you’ll use are also constructed here. It contains two treasure pods that you can collect, and nothing else. The Ranch is divided into the sub-areas listed below, and you’ll need to purchase them using a certain amount of “newbucks” to unlock them.
+| HOW TO GET NEWBUCKS | You can earn Newbucks by selling your Plorts (which are a resource produced by your slimes) at the market. You can also collect small amounts from chests on the map. Newbucks is the currency you need to use to build your structures in The Ranch too, and this should be your priority: before unlocking a sub-region, make sure you’ve built and upgraded all the necessary structures on the Ranch.
+
+## The Grotto
+
+This area is designed as a cave where no sunlight enters and contains only one treasure pod. This should be the first sub-region you open. You can store light-sensitive slimes here, and there’s no need to fence them in: the cave’s natural barriers are sufficient to keep them inside.
+| HOW TO GET THERE | Access through the Ranch
+| COST | 1,795 Newbucks
+| UNIQUE RESOURCES | None
+| IDEAL TYPE OF SLIME FOR STORAGE | Pink and Phosphor Slimes
+
+## The Overgrowth
+
+This is an area covered in moss and is primarily used for gathering fruit and food. You can also find wild chickens here. We can say that this is the best area for stocking free-roaming slimes like Dervish.
+| HOW TO GET THERE | Access through the Ranch
+| COST | 1,795 Newbucks
+| UNIQUE RESOURCES | Pogofruit, Carrot, Hen_Hen
+| IDEAL TYPE OF SLIME FOR STORAGE | Dervish Slimes
+
+## The Lab
+
+This area is designed to allow you to produce the gadgets needed for Slime Science. You can gather the resources required to produce gadgets by storing Tangle Slimes, but if you plan to store multiple slimes together, make sure you don’t trigger an outbreak (for example, don’t store Tangle and Dervish Slimes near each other).
+| HOW TO GET THERE | Access through the Ranch or Grotto
+| COST | 10,000 Newbucks
+| UNIQUE RESOURCES | None
+| IDEAL TYPE OF SLIME FOR STORAGE | Tangle Slimes
+
+## The Docks
+
+As you might guess from the name, you can use this area to collect water and farm Puddle slime. There’s also a Slime Toy you can collect in the pond at the entrance.
+| HOW TO GET THERE | Access through the Overgrowth
+| COST | 5,000 Newbucks
+| UNIQUE RESOURCES | Water
+| IDEAL TYPE OF SLIME FOR STORAGE | Puddle Slimes
+
+## Ogden’s Retreat
+
+When you purchase Overgrowth, you also gain free access to this area. There isn’t an ideal type of slime to store here, so we recommend using this area to collect resources and spicy tofu. You can also purchase various building upgrades from Ogden Ortiz here.
+| HOW TO GET THERE | Use the teleporter in the Overgrowth
+| COST | None
+| UNIQUE RESOURCES | Carrot, Pogofruit, Spicy Tofu
+| IDEAL TYPE OF SLIME FOR STORAGE | None
+
+## Mochi’s Manor
+
+When you purchase The Grotto, you also gain free access to this area. Just like Ogden’s Retreat, you should primarily use this location to interact with an NPC named Mochi Miles and purchase upgrades from him.
+| HOW TO GET THERE | Use the teleporter in the Grotto
+| COST | None
+| UNIQUE RESOURCES | Water
+| IDEAL TYPE OF SLIME FOR STORAGE | None
+
+## Viktor’s Workshop
+
+When you purchase The Lab, you also get free access to this area. It’s used to access the upgrades offered by Viktor Humphries, but its dark design also makes it suitable for storing light-sensitive slimes.
+| HOW TO GET THERE | Use the teleporter in the Lab
+| COST | None
+| UNIQUE RESOURCES | Manifold Cube, Phase Lemon, Water
+| IDEAL TYPE OF SLIME FOR STORAGE | Phosphor and Mosaic Slimes
+
+## The Wilderness
+
+The Wilderness is divided into the following subregions:
+
+### The Slime Sea
+
+This is the name of the ocean that surrounds the planet. You can reach it from different areas, but there’s nothing you can do there. You can’t store any slime, and if you touch the ocean, you’ll be automatically teleported back to The Ranch. Aside from two treasure pods, you won’t find anything here.
+| HOW TO GET THERE | Anywhere that connects to the sea
+| COST | None
+| UNIQUE RESOURCES | None
+| IDEAL TYPE OF SLIME FOR STORAGE | None
+
+### The Dry Reef
+
+There are no plots in this area, so you can’t use it to store slimes. However, you can collect Pink, Tabby, and Rock Slimes, and you’ll find plenty of natural resources here.
+| HOW TO GET THERE | Access through the Ranch
+| COST | None
+| UNIQUE RESOURCES | Deep Brine, Cuberry, Heart Beet, Wild Chickens
+| IDEAL TYPE OF SLIME FOR STORAGE | None
+
+## The Moss Blanket
+
+You can collect Tabby, Boom, and Honey slimes in this area. There are also 17 treasure pods and plenty of valuable resources waiting for you.
+| HOW TO GET THERE | Access through the Ranch
+| COST | 1 Slime Key
+| UNIQUE RESOURCES | Honey Slime, Mint Mango, Wild Chickens, Cuberry, Pogofruit
+| IDEAL TYPE OF SLIME FOR STORAGE | None
+
+### The Indigo Quarry
+
+This abandoned quarry is ideal for collecting Indigonium. You use this material to craft gadgets, and nearly every gadget in the game requires a certain amount of Indigonium.
+| HOW TO GET THERE | Access through the Dry Reef
+| COST | 1 Slime Key
+| UNIQUE RESOURCES | Crystal Slime, Rad Slime, Oca_Oca, Odd Onion, Indigonium
+| IDEAL TYPE OF SLIME FOR STORAGE | None
+
+### The Ancient Ruins
+
+This is the farthest region on the map and the only place where you can collect “Echoes”. Echoes are used for decoration and come in different colors. By mixing these colors, you can create some truly unique items.
+| HOW TO GET THERE | Access through the Moss Blanket or Indigo Quarry
+| COST | 1 Slime Key
+| UNIQUE RESOURCES | Quantum Slime, Echoes, Phase Lemon
+| IDEAL TYPE OF SLIME FOR STORAGE | None
+
+### The Glass Desert
+
+You can only reach this area via teleportation; it has been designed as an instanced zone separate from the others. You can gather most of the resources you’ll need for Slime Science here.
+| HOW TO GET THERE | Access through the Ancient Ruins
+| COST | 1 Slime Key
+| UNIQUE RESOURCES | Mosaic Slime, Silver Parsnip, Dervish Slime, Prickle Pear, Tangle Slime, Silky Sand, Pepper Jam, Gilded Ginger
+| IDEAL TYPE OF SLIME FOR STORAGE | None
+
+### The Wilds
+
+A small area where you can farm Saber Slime and Kookadoba, and it’s free to access.
+| HOW TO GET THERE | Access through the Ogden’s Retreat
+| COST | None
+| UNIQUE RESOURCES | Saber Slime, Kookadoba
+| IDEAL TYPE OF SLIME FOR STORAGE | None
+
+### Nimble Valley
+
+A small, free-to-access area where you can gather the resources listed below.
+| HOW TO GET THERE | Access through the Mochi’s Manor
+| COST | None
+| UNIQUE RESOURCES | Quicksilver Slime, Slow Field, Spark Shot, Thunderclap, Static Clinger
+| IDEAL TYPE OF SLIME FOR STORAGE | None
+
+### The Slimeulation
+
+This is an area that is freely accessible, like Wilds and Nimble Valley, and is used to collect the resources listed below.
+| HOW TO GET THERE | Access through the Viktor’s Workshop
+| COST | None
+| UNIQUE RESOURCES | Glitch Slime, Debug Spray, The Tarr, Boom Slime, Rad Slime, Gold Slime, Lucky Slime
+| IDEAL TYPE OF SLIME FOR STORAGE | None
+
+To sum it up, you should use The Wilderness areas to collect slime and resources, and The Ranch areas to build structures and store slime. Explore every area you’ve unlocked and try to find all the chests: each one contains plenty of materials that will help you progress. And as always, we recommend playing Slime Rancher on your PC with BlueStacks for a more enjoyable and seamless experience!
+
+Play Slime Rancher on PC
+
+Advertisement
+
+## You Might Like These
+
+Game Guides
+May 08, 2026
+
+Slime Rancher Beginners Guide and Tips
+
+Game Guides
+May 12, 2026
+
+Slime Rancher Trophy Guide – List of All Achievements and How to Complete them
+
+Game Guides
+May 05, 2026
+
+How to Install and Play Slime Rancher on PC with BlueStacks
+
+## BlueStacks Videos
+
+Oct 21, 2024
+
+### Flat 50% Off This Halloween on BlueStacks Store – Snag Epic Deals Before They Disappear!
+
+Oct 04, 2024
+
+### Ultimate Red Dragon Legend Starter Guide - Beginners, WATCH NOW!
+
+Oct 04, 2024
+
+### We can't believe Flame of Valhalla Can do This on PC! SHOCKING!
+
+View All
+
+## Tags
+- Tips and Tricks
+- Simulation
+- Map Guide
+- BlueStacks X
+- mobile FPS
+
+Play Slime Rancher on PC
+
+## Slime Rancher - FAQs
+
+Why does my Slime Rancher map look empty?
+
+Your map will appear empty until you discover and activate the map nodes. For this reason, make this your first priority when you start exploring the regions.
+
+How do I travel from one region to another on the Slime Rancher map?
+
+Most of the time, simply walking from one to the other is enough: there’s a path or trail connecting the two regions. However, some regions can only be accessed via teleportation.
+
+How do I unlock new regions on the Slime Rancher map?
+
+You must purchase them using Newbucks; each has a different price. Some are completely free to access; the situation varies by region.
+
+Can I build slime storage buildings in every region of the Slime Rancher map?
+
+No, you can only build slime storage buildings in regions that have plots designated for this purpose. There are no plots in The Wilderness area, for example. For this purpose, you can only use The Ranch regions.
+
+## BlueStacks Roundups
+
+Nov 16, 2026
+
+10 Best Android Games like GTA 6 You Can Play Right Now in 2026
+
+Nov 18, 2026
+
+Top 4 New Games to Play on BlueStacks
+
+Nov 16, 2026
+
+Best Android Action Games like GTA 6 to Play in 2026
+
+## News
+
+Sep 29, 2026
+
+Can You Play GTA 6 on Android? APK, Mobile Release, and Remote Play Explained
+
+Nov 19, 2026
+
+The Dune: Part Three universe is coming to Doomsday: Last Survivors in a cinematic-quality collaboration!
+
+Oct 09, 2026
+
+PUBG Mobile FLASH Announced – Release Date, Features, and Everything We Know
+
+## Games. Guides. Trends. And more. Delivered to your inbox weekly.
+
+### Get access to the most comprehensive gaming content in our weekly newsletter.
+
+## Games. Guides. Trends. And more. Delivered to your inbox weekly.
+
+#### Play your favorite Android games on PC.
+
+Download BlueStacks

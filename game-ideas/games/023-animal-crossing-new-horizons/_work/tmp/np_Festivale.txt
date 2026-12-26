@@ -1,0 +1,190 @@
+     ?  og:image  ->  https://dodo.ac/np/images/5/52/NH_Promo_Festivale_Plaza.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Pav%C3%A9_NH_Character_Icon.png
+    22  -  ->  https://dodo.ac/np/images/3/39/Pav%C3%A9_NH_Character_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Promo_Festivale_Plaza.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:CF_Pav%C3%A9.png
+   200  -  ->  https://dodo.ac/np/images/d/d6/CF_Pav%C3%A9.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NL_Festivale.jpg
+   300  -  ->  https://dodo.ac/np/images/2/2f/NL_Festivale.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Pink_Feather_NL_Icon.png
+    32  -  ->  https://dodo.ac/np/images/7/71/Pink_Feather_NL_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Red_Feather_NL_Icon.png
+    32  -  ->  https://dodo.ac/np/images/0/0d/Red_Feather_NL_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Blue_Feather_NL_Icon.png
+    32  -  ->  https://dodo.ac/np/images/1/19/Blue_Feather_NL_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Green_Feather_NL_Icon.png
+    32  -  ->  https://dodo.ac/np/images/a/a1/Green_Feather_NL_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Yellow_Feather_NL_Icon.png
+    32  -  ->  https://dodo.ac/np/images/4/42/Yellow_Feather_NL_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:White_Feather_NL_Icon.png
+    32  -  ->  https://dodo.ac/np/images/7/71/White_Feather_NL_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Purple_Feather_NL_Icon.png
+    32  -  ->  https://dodo.ac/np/images/b/b9/Purple_Feather_NL_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Rainbow_Feather_NL_Icon.png
+    32  -  ->  https://dodo.ac/np/images/c/c1/Rainbow_Feather_NL_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Green_Feather_NH_Inv_Icon.png
+    32  -  ->  https://dodo.ac/np/images/b/b6/Green_Feather_NH_Inv_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Red_Feather_NH_Inv_Icon.png
+    32  -  ->  https://dodo.ac/np/images/c/c4/Red_Feather_NH_Inv_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Blue_Feather_NH_Inv_Icon.png
+    32  -  ->  https://dodo.ac/np/images/7/7c/Blue_Feather_NH_Inv_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Purple_Feather_NH_Inv_Icon.png
+    32  -  ->  https://dodo.ac/np/images/e/e0/Purple_Feather_NH_Inv_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Rainbow_Feather_NH_Inv_Icon.png
+    32  -  ->  https://dodo.ac/np/images/9/96/Rainbow_Feather_NH_Inv_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Festivale_Balloon_Lamp_(Green)_NH_Icon.png
+    64  Festivale balloon lamp  ->  https://dodo.ac/np/images/6/6c/Festivale_Balloon_Lamp_%28Green%29_NH_Icon.png
+    15  -  ->  https://dodo.ac/np/images/4/49/99k_Bells_NH_Inv_Icon_cropped.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Festivale_Confetti_Machine_(Green)_NH_Icon.png
+    64  Festivale confetti machine  ->  https://dodo.ac/np/images/a/ab/Festivale_Confetti_Machine_%28Green%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Festivale_Drum_(Green)_NH_Icon.png
+    64  Festivale drum  ->  https://dodo.ac/np/images/a/a1/Festivale_Drum_%28Green%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Festivale_Flag_(Green)_NH_Icon.png
+    64  Festivale flag  ->  https://dodo.ac/np/images/4/4b/Festivale_Flag_%28Green%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Festivale_Float_NH_Icon.png
+    64  Festivale float  ->  https://dodo.ac/np/images/7/71/Festivale_Float_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Festivale_Garland_(Green)_NH_Icon.png
+    64  Festivale garland  ->  https://dodo.ac/np/images/2/2f/Festivale_Garland_%28Green%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Festivale_Lamp_(Green)_NH_Icon.png
+    64  Festivale lamp  ->  https://dodo.ac/np/images/f/f5/Festivale_Lamp_%28Green%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Festivale_Parasol_(Green)_NH_Icon.png
+    64  Festivale parasol  ->  https://dodo.ac/np/images/4/44/Festivale_Parasol_%28Green%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Festivale_Stage_(Green)_NH_Icon.png
+    64  Festivale stage  ->  https://dodo.ac/np/images/3/32/Festivale_Stage_%28Green%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Festivale_Stall_(Green)_NH_Icon.png
+    64  Festivale stall  ->  https://dodo.ac/np/images/1/1a/Festivale_Stall_%28Green%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Festivale_Accessory_(Red)_NH_Icon.png
+    64  Festivale accessory  ->  https://dodo.ac/np/images/3/3f/Festivale_Accessory_%28Red%29_NH_Icon.png
+    22  -  ->  https://dodo.ac/np/images/0/01/Able_Sisters_NH_Map_Icon.png
+    22  -  ->  https://dodo.ac/np/images/4/44/Apparel_Shop_HHP_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Festivale_Costume_(Red)_NH_Icon.png
+    64  Festivale costume  ->  https://dodo.ac/np/images/f/ff/Festivale_Costume_%28Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Festivale_Tank_Dress_(Red)_NH_Icon.png
+    64  Festivale tank dress  ->  https://dodo.ac/np/images/6/6c/Festivale_Tank_Dress_%28Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:CF_Pav%C3%A9_Viva_Festivale.png
+   120  Animal Crossing: City Folk  ->  https://dodo.ac/np/images/e/e7/CF_Pav%C3%A9_Viva_Festivale.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:CF_Boone_Festivale.jpg
+   120  A villager complementing the player's look  ->  https://dodo.ac/np/images/c/c1/CF_Boone_Festivale.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NL_Festivale_Flying_Feathers.jpg
+   120  A blue feather during the Festivale in Animal Crossing: New Leaf  ->  https://dodo.ac/np/images/2/24/NL_Festivale_Flying_Feathers.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Press_1.7.0_Feather.jpg
+   120  The player catching a feather during Festivale in Animal Crossing: New Horizons  ->  https://dodo.ac/np/images/6/61/NH_Press_1.7.0_Feather.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Caught_Rainbow_Feather_NH_2.jpg
+   120  Rainbow feather in Animal Crossing: New Horizons (caught)  ->  https://dodo.ac/np/images/8/86/Caught_Rainbow_Feather_NH_2.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Caught_Rainbow_Feather_NH.jpg
+   120  Rainbow feather in Animal Crossing: New Horizons (caught)  ->  https://dodo.ac/np/images/9/90/Caught_Rainbow_Feather_NH.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Caught_Blue_Feather_NH.jpg
+   120  Blue feather in Animal Crossing: New Horizons (caught)  ->  https://dodo.ac/np/images/5/56/Caught_Blue_Feather_NH.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Caught_Red_Feather_NH.jpg
+   120  Red feather in Animal Crossing: New Horizons (caught)  ->  https://dodo.ac/np/images/c/cc/Caught_Red_Feather_NH.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Caught_Purple_Feather_NH.jpg
+   120  Purple feather in Animal Crossing: New Horizons (caught)  ->  https://dodo.ac/np/images/f/fc/Caught_Purple_Feather_NH.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Caught_Green_Feather_NH.jpg
+   120  Green feather in Animal Crossing: New Horizons (caught)  ->  https://dodo.ac/np/images/0/03/Caught_Green_Feather_NH.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Festivale_Inventory.jpeg
+   120  An inventory containing a full line of each type of feather  ->  https://dodo.ac/np/images/d/d0/NH_Festivale_Inventory.jpeg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Press_1.7.0_Reaction.jpg
+   120  Animal Crossing: New Horizons  ->  https://dodo.ac/np/images/0/0b/NH_Press_1.7.0_Reaction.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Press_1.7.0_Promo.jpg
+   120  Animal Crossing: New Horizons  ->  https://dodo.ac/np/images/5/55/NH_Press_1.7.0_Promo.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Promo_Festivale_Pav%C3%A9.jpg
+   120  Pavé during Festivale in Animal Crossing: New Horizons  ->  https://dodo.ac/np/images/1/1b/NH_Promo_Festivale_Pav%C3%A9.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Nintendo_Music_ACNH_Festivale.png
+   120  Pavé during Festivale in Animal Crossing: New Horizons  ->  https://dodo.ac/np/images/7/78/Nintendo_Music_ACNH_Festivale.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Promo_Festivale_Pav%C3%A9_2.jpg
+   120  Pavé during Festivale in Animal Crossing: New Horizons  ->  https://dodo.ac/np/images/d/dc/NH_Promo_Festivale_Pav%C3%A9_2.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Promo_Festivale_Feather.jpg
+   120  A feather floating through the air during Festivale in Animal Crossing: New Horizons  ->  https://dodo.ac/np/images/d/d1/NH_Promo_Festivale_Feather.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Festivale_NH_Southern_Hemisphere.jpg
+   120  Festivale in the southern hemisphere in Animal Crossing: New Horizons  ->  https://dodo.ac/np/images/2/23/Festivale_NH_Southern_Hemisphere.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Bulletin_Board_Festivale.png
+   120  Bulletin board announcement in Animal Crossing: New Horizons  ->  https://dodo.ac/np/images/5/5f/NH_Bulletin_Board_Festivale.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Tom_Nook_and_Isabelle_NH_Festivale_Northern_Hemisphere.jpg
+   120  Tom Nook and Isabelle during Festivale (Northern Hemisphere) in Animal Crossing: New Horizons  ->  https://dodo.ac/np/images/6/64/Tom_Nook_and_Isabelle_NH_Festivale_Northern_Hemisphere.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Tom_Nook_and_Isabelle_NH_Festivale_Southern_Hemisphere.jpg
+   120  Tom Nook and Isabelle during Festivale (Southern Hemisphere) in Animal Crossing: New Horizons  ->  https://dodo.ac/np/images/0/02/Tom_Nook_and_Isabelle_NH_Festivale_Southern_Hemisphere.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Timmy_and_Tommy_Nook%27s_Cranny_Upgraded_(Festivale).jpg
+   120  Timmy and Tommy during Festivale in Animal Crossing: New Horizons  ->  https://dodo.ac/np/images/1/1d/NH_Timmy_and_Tommy_Nook%27s_Cranny_Upgraded_%28Festivale%29.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Mabel_Festivale.jpg
+    88  Mabel during Festivale in Animal Crossing: New Horizons  ->  https://dodo.ac/np/images/0/0d/NH_Mabel_Festivale.jpg
+    36  -  ->  https://dodo.ac/np/images/1/1b/Take_a_Picture_NH_Reaction_Icon.png
+    24  -  ->  https://dodo.ac/np/images/f/f6/Party_Popper_NH_Inv_Icon.png
+    20  -  ->  https://dodo.ac/np/images/4/4e/Katrina_NH_Character_Icon.png
+    20  -  ->  https://dodo.ac/np/images/3/3a/Zipper_NH_Character_Icon.png
+    20  -  ->  https://dodo.ac/np/images/b/b0/Jack_NH_Character_Icon.png
+    20  -  ->  https://dodo.ac/np/images/d/d5/Franklin_NH_Character_Icon.png
+    20  -  ->  https://dodo.ac/np/images/b/b1/Jingle_NH_Character_Icon.png
+    25  -  ->  https://dodo.ac/np/images/e/e9/Sparkling_Cider_NH_Inv_Icon.png
+    20  -  ->  https://dodo.ac/np/images/7/73/Blanca_NH_Character_Icon.png
+    25  -  ->  https://dodo.ac/np/images/8/8a/Sailboat_Model_NL_Model.png
+    20  -  ->  https://dodo.ac/np/images/e/e7/Red_Carnations_NL_Icon.png
+    18  -  ->  https://dodo.ac/np/images/8/8b/Weed_PG_Sprite_3.png
+    20  -  ->  https://dodo.ac/np/images/7/7c/Scholar%27s_Hat_%28Red%29_NH_Icon.png
+    20  -  ->  https://dodo.ac/np/images/0/0b/Resetti_NH_Character_Icon.png
+    20  -  ->  https://dodo.ac/np/images/1/14/Train_Station_NL_Logo.png
+    25  -  ->  https://dodo.ac/np/images/5/51/Picnic_Basket_%28Red%29_NH_Icon.png
+    20  -  ->  https://dodo.ac/np/images/d/d9/Four_Lamp_%28White%29_NL_Model.png
+    20  -  ->  https://dodo.ac/np/images/2/2e/Rover_NH_Character_Icon.png
+    20  -  ->  https://dodo.ac/np/images/4/48/Tortimer_NH_Character_Icon.png
+    20  -  ->  https://dodo.ac/np/images/c/ca/Pink_Carnations_NL_Icon.png
+    20  -  ->  https://dodo.ac/np/images/0/0b/Blathers_NH_Character_Icon.png
+    20  -  ->  https://dodo.ac/np/images/2/21/Cool_Globe_NH_Icon.png
+    25  -  ->  https://dodo.ac/np/images/6/65/Boot_NH_Inv_Icon.png
+    20  -  ->  https://dodo.ac/np/images/4/45/Booker_NH_Character_Icon.png
+    25  -  ->  https://dodo.ac/np/images/9/9f/Snowman_NL_Model.png
+    20  -  ->  https://dodo.ac/np/images/7/79/Heart-Shaped_Bouquet_%28Red%29_NH_Icon.png
+    25  -  ->  https://dodo.ac/np/images/2/25/Leif_NH_Character_Icon.png
+    25  -  ->  https://dodo.ac/np/images/a/a1/Tailor_Model_PG_Model.png
+    25  -  ->  https://dodo.ac/np/images/6/6a/Katrina%27s_Tent_PG_Model.png
+    20  -  ->  https://dodo.ac/np/images/d/d7/Horned-Ogre_Mask_%28Red%29_NH_Icon.png
+    25  -  ->  https://dodo.ac/np/images/2/21/Carp_Banner_NH_Icon.png
+    25  -  ->  https://dodo.ac/np/images/5/58/Songpyeon_NH_Icon.png
+    25  -  ->  https://dodo.ac/np/images/2/2f/Bureom_NL_Model.png
+    15  -  ->  https://dodo.ac/np/images/d/d9/Oak_Tree_NH.png
+    30  -  ->  https://dodo.ac/np/images/3/30/Empty_Can_NH_Inv_Icon.png
+    25  -  ->  https://dodo.ac/np/images/4/4c/Hinaningyo_NH_Icon.png
+    25  -  ->  https://dodo.ac/np/images/6/62/Nanakusa_Gayu_NH_Icon.png
+    20  -  ->  https://dodo.ac/np/images/8/8f/Lunar_New_Year_Decoration_NH_Icon.png
+    25  -  ->  https://dodo.ac/np/images/e/e3/Ship-Wheel_Door_Decoration_NH_Icon.png
+    25  -  ->  https://dodo.ac/np/images/b/b8/Holiday_Stocking_%28Red%29_NL_Model.png
+    20  -  ->  https://dodo.ac/np/images/5/56/Moon_PG_Model.png
+    25  -  ->  https://dodo.ac/np/images/b/b3/Cucumber_Horse_HHD_Icon.png
+    20  -  ->  https://dodo.ac/np/images/8/83/Shamrock_Doorplate_NH_Icon.png
+    25  -  ->  https://dodo.ac/np/images/b/b7/Bamboo_Grass_NH_Icon.png
+    20  -  ->  https://dodo.ac/np/images/1/1e/Sunflower_Crown_NH_Icon.png
+    25  -  ->  https://dodo.ac/np/images/8/84/White_Carnations_NL_Icon.png
+    20  -  ->  https://dodo.ac/np/images/d/d4/Hibiscus_NL_Model.png
+    25  -  ->  https://dodo.ac/np/images/1/18/Snowman_PG_Model.png
+    25  -  ->  https://dodo.ac/np/images/8/8a/Snowflake_NH_Inv_Icon.png
+    25  -  ->  https://dodo.ac/np/images/c/c6/Gold_Bug_Trophy_NH_Icon.png
+    20  -  ->  https://dodo.ac/np/images/8/8f/CF_Cedar_Seasonal.png
+    25  -  ->  https://dodo.ac/np/images/f/fd/Gold_Fish_Trophy_NH_Icon.png
+    25  -  ->  https://dodo.ac/np/images/7/70/Flower_Trophy_WW_Model.png
+    25  -  ->  https://dodo.ac/np/images/b/ba/Emotion_Glee_NH_Icon.png
+    25  -  ->  https://dodo.ac/np/images/3/38/Spring_Medal_PG_Model.png
+    30  -  ->  https://dodo.ac/np/images/9/9f/Acorn_NH_Icon.png
+    20  -  ->  https://dodo.ac/np/images/8/83/Moon_NH_Icon.png
+    25  -  ->  https://dodo.ac/np/images/8/86/Tent_Model_PG_Model.png
+    30  -  ->  https://dodo.ac/np/images/6/60/Cherry-Blossom_Petal_NH_Inv_Icon.png
+    25  -  ->  https://dodo.ac/np/images/a/ad/Red_Ornament_NH_Inv_Icon.png
+    20  -  ->  https://dodo.ac/np/images/d/db/Fireworks_NookLink_Icon.png
+    25  -  ->  https://dodo.ac/np/images/2/28/Cardboard_Box_NH_Icon.png
+    20  -  ->  https://dodo.ac/np/images/5/5c/Group_Stretching_NookLink_Icon.png
+    25  -  ->  https://dodo.ac/np/images/a/a7/Shooting_Star_NookLink_Icon.png
+    20  -  ->  https://dodo.ac/np/images/7/75/Nooklings_NH_Icon.png
+    25  -  ->  https://dodo.ac/np/images/0/0a/Cyrus_%26_Reese_NookLink_Icon.png
+    25  -  ->  https://dodo.ac/np/images/f/f8/Emotion_Flourish_NH_Icon_cropped.png
+    25  -  ->  https://dodo.ac/np/images/c/c2/K.K._NH_Character_Icon.png
+    25  -  ->  https://dodo.ac/np/images/3/3e/DJ_KK_NH_Character_Icon.png
+    20  -  ->  https://dodo.ac/np/images/1/1e/99k_Bells_NH_Inv_Icon.png
+    20  -  ->  https://dodo.ac/np/images/6/68/Tom_Nook_NH_Character_Icon.png
+    25  -  ->  https://dodo.ac/np/images/c/ce/Studio_Spotlight_%28White%29_NH_Icon.png
+    25  -  ->  https://dodo.ac/np/images/a/a2/Sapling_Clock_NL_Model.png
+    20  -  ->  https://dodo.ac/np/images/f/fd/Filbert%27s_Rocket_Cookie_PC_Icon.png
+    20  -  ->  https://dodo.ac/np/images/e/e4/C.J._PC_Character_Icon.png
+    20  -  ->  https://dodo.ac/np/images/3/3d/Garden_Lloid_PC_Character_Icon.png
+    20  -  ->  https://dodo.ac/np/images/1/17/Lottie_PC_Character_Icon.png
+    25  -  ->  https://dodo.ac/np/images/e/eb/Gyroidite_PC_Icon.png
+    88  Creative Commons Attribution-ShareAlike 4.0 International  ->  https://dodo.ac/np/images/cc-by-sa.png
+    88  Powered by MediaWiki  ->  https://dodo.ac/np/images/poweredby_mediawiki.png
+[189 pictures; fetch good ones with: gm add NNN https://nookipedia.com/wiki/Festivale ADDRESS ...]

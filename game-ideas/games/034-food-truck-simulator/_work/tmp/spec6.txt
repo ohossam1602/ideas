@@ -1,0 +1,171 @@
+@@@FILE 10-similar-games.md
+@@@OLD
+Numbers read on 2026-12-25: Steam store pages (share of positive reviews), gamebrain.co (all languages, median playing time, summaries of player reviews) and Wikipedia.
+@@@NEW
+Numbers read on 2026-12-25. Column "Liked": share of positive Steam reviews in all languages and all kinds of purchase, from Valve's review interface, the same basis for every row. Median playing time and summaries of player reviews: gamebrain.co. Other facts: Steam store pages and Wikipedia.
+@@@END
+@@@FILE 10-similar-games.md
+@@@OLD
+| 87% of 11,576 |
+@@@NEW
+| 88% of 27,888 |
+@@@END
+@@@FILE 10-similar-games.md
+@@@OLD
+| 86% of 15,756 |
+@@@NEW
+| 85% of 19,861 |
+@@@END
+@@@FILE 10-similar-games.md
+@@@OLD
+| 48% of 388 |
+@@@NEW
+| 50% of 990 |
+@@@END
+@@@FILE 10-similar-games.md
+@@@OLD
+| 93% of 1,771 |
+@@@NEW
+| 91% of 2,323 |
+@@@END
+@@@FILE 10-similar-games.md
+@@@OLD
+| 96% of 12,884 (English) |
+@@@NEW
+| 94% of 28,657 |
+@@@END
+@@@FILE 10-similar-games.md
+@@@OLD
+| 93% of 14,812 (English) |
+@@@NEW
+| 90% of 86,177 |
+@@@END
+@@@FILE 10-similar-games.md
+@@@OLD
+| 63% of 836 |
+@@@NEW
+| 66% of 2,524 |
+@@@END
+@@@FILE 10-similar-games.md
+@@@OLD
+| 68% of 592 |
+@@@NEW
+| 63% of 1,125 |
+@@@END
+@@@FILE 10-similar-games.md
+@@@OLD
+| 84% of 920 |
+@@@NEW
+| 84% of 3,036 |
+@@@END
+@@@FILE 10-similar-games.md
+@@@OLD
+| 85% of 1,830 |
+@@@NEW
+| 84% of 8,427 |
+@@@END
+@@@FILE 10-similar-games.md
+@@@OLD
+one cuisine and good company are enough for 85%.
+@@@NEW
+one cuisine and good company are enough for 84%.
+@@@END
+@@@FILE 10-similar-games.md
+@@@OLD
+- **State:** 3.29 USD, ten reviews, 40% positive.
+@@@NEW
+- **State:** 4.99 USD (Steam store), 20 reviews, 35% positive (all languages, Valve's review interface).
+@@@END
+@@@FILE 10-similar-games.md
+@@@OLD
+Cooking Simulator 2 has co-op and stands at 48%, Cafe Owner Simulator has staff and stands at 68%.
+@@@NEW
+Cooking Simulator 2 has co-op and stands at 50%, Cafe Owner Simulator has staff and stands at 63%.
+@@@END
+@@@FILE 10-similar-games.md
+@@@OLD
+Kebab Chefs! has one cuisine and 85%.
+@@@NEW
+Kebab Chefs! has one cuisine and 84%.
+@@@END
+@@@FILE 11-how-ours-could-be-better.md
+@@@OLD
+a basil leaf behind the ear instead of a cigarette;
+@@@NEW
+a basil leaf behind the ear instead of Luciano's cigarette and a toothpick instead of Joe's;
+@@@END
+@@@FILE 11-how-ours-could-be-better.md
+@@@OLD
+Next to every product: "you have 12, enough for one day". Lists can be saved ("Friday at the harbour").
+@@@NEW
+Next to every product: *you have 12, enough for one day*. Lists can be saved (*Friday at the harbour*).
+@@@END
+@@@FILE 11-how-ours-could-be-better.md
+@@@OLD
+the maker reads next morning: "19 people liked your green sauce by a lake."
+@@@NEW
+the maker reads next morning: *19 people liked your green sauce by a lake.*
+@@@END
+@@@FILE 12-sources.md
+@@@OLD
+| Prima Games, 4/10 (same text: PC Invasion) | https://primagames.com/gaming/food-truck-simulator-review-undercooked , https://www.pcinvasion.com/food-truck-simulator-review-undercooked/ | menu, spoiling, length |
+@@@NEW
+| Prima Games, 4/10 (same text: PC Invasion) | https://primagames.com/gaming/food-truck-simulator-review-undercooked , https://www.pcinvasion.com/food-truck-simulator-review-undercooked/ | menu, spoiling, length, the cooking |
+| CD-Action (Polish, 2022-09-22; 50/100 by OpenCritic, the page text shows no score) | https://cdaction.pl/recenzje/food-truck-simulator-recenzja-grillujemy-symulacje-grillowania | annoyed guests can walk off, stiff knife, awkward tools |
+@@@END
+@@@FILE 12-sources.md
+@@@OLD
+| WayTooManyGames, 3/10 | https://waytoomany.games/2024/02/22/review-food-truck-simulator-xbox-one/ | gamepad, sound |
+@@@NEW
+| WayTooManyGames, 3/10 | https://waytoomany.games/2024/02/22/review-food-truck-simulator-xbox-one/ | gamepad, sound, verdict on the whole loop |
+@@@END
+@@@FILE 12-sources.md
+@@@OLD
+https://opencritic.com/game/13668/food-truck-simulator/reviews | averages, further scores |
+@@@NEW
+https://opencritic.com/game/13668/food-truck-simulator/reviews , https://www.metacritic.com/game/food-truck-simulator/critic-reviews/?platform=pc , https://www.metacritic.com/game/food-truck-simulator/critic-reviews/?platform=xbox-one | averages, further scores, Xbox One Metascore |
+@@@END
+@@@FILE 12-sources.md
+@@@OLD
+| Others | https://gamesdb.launchbox-app.com/games/details/375661-food-truck-simulator , https://discord.com/game/food-truck-simulator-1440541804817809438 | little |
+@@@NEW
+| Others | https://gamesdb.launchbox-app.com/games/details/375661-food-truck-simulator , https://discord.com/game/food-truck-simulator-1440541804817809438 | little |
+| Players' pictures with texts read from them (the pictures are not kept in `images/`) | https://steamcommunity.com/sharedfiles/filedetails/?id=3666924240 (card on selling places), https://steamcommunity.com/sharedfiles/filedetails/?id=3666926229 (card on collectibles), https://steamcommunity.com/sharedfiles/filedetails/?id=3667025411 and https://steamcommunity.com/sharedfiles/filedetails/?id=3328757653 (Joe smoking), https://steamcommunity.com/sharedfiles/filedetails/?id=3709197452 (Marina silver badge), https://steamcommunity.com/sharedfiles/filedetails/?id=3667025736 (quest The Westside Port Grand Prix), https://steamcommunity.com/sharedfiles/filedetails/?id=3213671855 (quest La Vita è Bella), https://steamcommunity.com/sharedfiles/filedetails/?id=2863973072 (English name of the revenge quest) | game texts, looks, badge tasks, quest names |
+@@@END
+@@@FILE 12-sources.md
+@@@OLD
+Steam pages https://store.steampowered.com/app/1149620/ (Gas Station Simulator),
+@@@NEW
+Share of positive reviews in the table: Valve's review interface https://api.steampowered.com/IUserReviewsService/GetAppReviews/v1/ (all languages, all purchases; apps 1149620, 641320, 2455360, 1000030, 1599600, 728880, 1031120, 1498140, 1122340, 1001270, 1160920, 3713820). Steam pages https://store.steampowered.com/app/1149620/ (Gas Station Simulator),
+@@@END
+@@@FILE 12-sources.md
+@@@OLD
+- complete list of recipes and prices of single ingredients
+@@@NEW
+- complete list of recipes and prices of single ingredients
+- tasks of at least 14 of the 24 badges; rules of the password game; gamepad buttons for walking and driving; what the main and pause menus contain
+@@@END
+@@@FILE 12-sources.md
+@@@OLD
+- **Worked out:** closing times,
+@@@NEW
+- **Worked out:** the closing times and rush-hour ends in the table of selling places,
+@@@END
+@@@FILE images/index.md
+@@@OLD
+9 crosses for selling places
+@@@NEW
+9 crosses (the eight selling places and one on the competition arena)
+@@@END
+@@@FILE images/index.md
+@@@OLD
+a price tag of 15 $ for the next grill
+@@@NEW
+a price tag for the next grill (looks like 15 or 16 $, too small to be sure)
+@@@END
+@@@FILE images/index.md
+@@@OLD
+Official art: grill, freezer and fryer in worn metal, newer ones pale in the back | Upgrades are the same box in cleaner metal: players hardly see what they paid for
+@@@NEW
+Official art: grill, freezer and fryer in worn metal in front, three pale devices behind; it doesn't say which are old and which new | From such a picture nobody can tell what an upgrade changes: show old and new side by side, with names
+@@@END

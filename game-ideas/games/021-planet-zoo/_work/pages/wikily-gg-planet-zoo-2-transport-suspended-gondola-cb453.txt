@@ -1,0 +1,53 @@
+ADDRESS: https://wikily.gg/planet-zoo-2/transport/suspended-gondola
+READ ON: 2026-12-25
+
+# Suspended Gondola Speed, Seats and Track LimitsWikilyWikily
+
+# Suspended Gondola
+
+Transport ride
+
+Seats
+
+6 per gondola
+
+Vehicle limit
+
+20
+
+Starting speed
+
+12.5 mph (20.1 km/h)
+
+Speed range
+
+5 to 15 mph (8.0 to 24.1 km/h)
+
+## Requirements
+- Power
+- Queue path at each station entrance
+- Path at each station exit
+
+## Description
+
+Modern suspended gondola transport ride, for viewing animals from a higher vantage point and for transportation around your zoo. Holds up to 6 guests per gondola.
+
+## Track building
+
+### Slope
+
+-15° to 15°
+
+### Curve
+
+-90° to 90°
+
+### Track piece length
+
+8 to 30 m, starts at 25 m
+
+## Other transport rides
+
+4x4 Adventure TourMonorailRiverboatSmall Steam Train
+
+Join the creator communityThe people who build the Planet Zoo 2 wiki are on our Discord. Ask questions, suggest pages or help build it with us.Join Discord (opens Discord in a new tab)

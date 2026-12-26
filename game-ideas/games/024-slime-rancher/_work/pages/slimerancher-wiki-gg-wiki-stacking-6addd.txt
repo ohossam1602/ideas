@@ -1,0 +1,47 @@
+ADDRESS: https://slimerancher.wiki.gg/wiki/Stacking
+READ ON: 2026-12-25
+
+# Stacking - Slime Rancher Wiki
+
+From Slime Rancher Wiki
+
+Jump to navigation Jump to search
+
+Stacking is a behavior exclusive to pure slimes where two or more slimes may stack on top of each other when in close proximity. They can form or break stacks at any time, and will actively try to break stacks when inflicted by Fear, usually around Tarr. Slimes may even spawn in specific spots already stacked.
+
+Largo Slimes cannot stack, thus pure slimes lose the ability to do so when converted.
+
+## Contents
+- 1 Gallery
+- 2 History
+- 2.1 Slime Rancher
+- 3 Trivia
+- 4 References
+
+## Gallery
+
+Slimes spawning in a specific location, already in two seperate stacks.
+
+Different types of slimes stacking
+
+## History
+
+### Slime Rancher
+| Early Access
+| 0.2.0 | Implemented.
+| 0.3.3 | Slimes that are actively fleeing Tarrs will now attempt to break up their slime stacks.
+| 0.3.4 | Fixed an issue where a slime stack would result in slimes folding into themselves.
+
+## Trivia
+- The stacking behavior is a reference to the Slime stack in Dragon Quest.
+- According to Nick Popovich, Slimes do not stack in a corral to escape, but rather their behavior was a happy accident as the result of stacking when confined to a small space and their AI telling them to seek out Food when hungry.
+- If two Phosphor Slimes stack, and one starts to float, they will fly upwards indefinitely.
+
+## References
+- ↑ "A Thousand Tiny Tales: Emergent Storytelling in Slime Rancher" by GDC Festival of Gaming; Nick Popovich – YouTube, 23 May 2017. "They can spawn pre-stacked, and that's sort of our nod to... Dragon Quest"
+- ↑ "A Thousand Tiny Tales: Emergent Storytelling in Slime Rancher" by GDC Festival of Gaming; Nick Popovich – YouTube, 23 May 2017.
+
+Retrieved from "https://slimerancher.wiki.gg/wiki/Stacking?oldid=5689"
+
+Category:
+- Slime behaviors

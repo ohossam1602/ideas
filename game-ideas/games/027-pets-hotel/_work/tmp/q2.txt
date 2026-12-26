@@ -1,0 +1,2 @@
+g('incomplete list', r'incomplete list', 200,100)
+g('challenge', r'challeng|Herausforder|испытан|挑战|挑戰|チャレンジ|챌린지|wyzwa|desaf[ií]|défi|sfida|meydan', 120,260,60,2)

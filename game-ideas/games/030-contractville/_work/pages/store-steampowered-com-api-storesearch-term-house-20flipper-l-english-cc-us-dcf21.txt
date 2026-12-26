@@ -1,0 +1,188 @@
+ADDRESS: https://store.steampowered.com/api/storesearch/?term=House%20Flipper&l=english&cc=us
+READ ON: 2026-12-25
+
+{
+ "total": 10,
+ "items": [
+  {
+   "type": "app",
+   "name": "House Flipper 2",
+   "id": 1190970,
+   "price": {
+    "currency": "USD",
+    "initial": 3999,
+    "final": 2199
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1190970/acbf0f91bf304751429b34a1e8232157a961a449/capsule_231x87.jpg?t=1797265140",
+   "metascore": "79",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  },
+  {
+   "type": "app",
+   "name": "House Flipper",
+   "id": 613100,
+   "price": {
+    "currency": "USD",
+    "initial": 2499,
+    "final": 249
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/613100/446e6c6faa35dd9303ae58753b532bdb4ff42960/capsule_231x87.jpg?t=1797367252",
+   "metascore": "67",
+   "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": false
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  },
+  {
+   "type": "app",
+   "name": "House Flipper 2 - Sakura DLC",
+   "id": 4351410,
+   "price": {
+    "currency": "USD",
+    "initial": 1499,
+    "final": 1199
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4351410/985eb9edb9f65bc80f3f6c7077fe87e86e14c1ef/capsule_231x87.jpg?t=1779369847",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  },
+  {
+   "type": "app",
+   "name": "House Flipper 2 - Scooby-Doo DLC",
+   "id": 3672960,
+   "price": {
+    "currency": "USD",
+    "initial": 1499,
+    "final": 1049
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3672960/146fc03add2a7e7b399430110a84602ceaa67f38/capsule_231x87.jpg?t=1779278942",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  },
+  {
+   "type": "app",
+   "name": "House Flipper 2 - Pets DLC",
+   "id": 3680100,
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3680100/dc9f3354a7a41db733f31aa47e11eb943891adf8/capsule_231x87.jpg?t=1796127227",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  },
+  {
+   "type": "app",
+   "name": "House Flipper 2 - Supporter Pack",
+   "id": 2649200,
+   "price": {
+    "currency": "USD",
+    "initial": 999,
+    "final": 999
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2649200/capsule_231x87.jpg?t=1702638910",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  },
+  {
+   "type": "app",
+   "name": "House Flipper Remastered Collection",
+   "id": 3710840,
+   "price": {
+    "currency": "USD",
+    "initial": 4999,
+    "final": 3249
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710840/515ba950291d8356aa7439b8c5740ce1df7edbe8/capsule_231x87.jpg?t=1797244164",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": false
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  },
+  {
+   "type": "app",
+   "name": "House Flipper 2 - Co-op DLC",
+   "id": 3363370,
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3363370/ea7272812bb59451dcabcca2bf2c5f9d811c2643/capsule_231x87.jpg?t=1761218137",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  },
+  {
+   "type": "app",
+   "name": "House Flipper - Pets DLC",
+   "id": 1569190,
+   "price": {
+    "currency": "USD",
+    "initial": 1499,
+    "final": 449
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1569190/76c114bedfbf9821b62893641b7c29be0c083293/capsule_231x87.jpg?t=1796115264",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": false
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  },
+  {
+   "type": "app",
+   "name": "House Flipper - Dine Out DLC",
+   "id": 2819590,
+   "price": {
+    "currency": "USD",
+    "initial": 1499,
+    "final": 674
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2819590/capsule_231x87.jpg?t=1780684839",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": false
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  }
+ ]
+}

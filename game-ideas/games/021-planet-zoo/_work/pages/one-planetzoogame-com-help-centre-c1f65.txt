@@ -1,0 +1,177 @@
+ADDRESS: https://one.planetzoogame.com/help-centre
+READ ON: 2026-12-25
+
+# Help Centre - Planet Zoo
+
+Open main menu
+
+# Help Centre
+
+Need to contact customer support?
+- Customer Support
+- Issue Tracker
+
+Having issues with Planet Zoo? You may want to contact customer support, or browse our FAQs for help with your problem. To report a bug in the game, please use the dedicated Issue Tracker.
+
+##### Player Guides
+
+### A Beginner's Guide to Planet Zoo – The Basics
+
+Beginner
+
+### A Beginner's Guide to Planet Zoo – Building Your Zoo
+
+Beginner
+
+### A Beginner's Guide to Planet Zoo – The Animals
+
+Beginner
+
+### A Beginner's Guide to Planet Zoo – Staff & Guests
+
+Beginner
+
+### A Beginner's Guide to Planet Zoo – Managing Your Zoo
+
+Beginner
+
+##### Frequently Asked Questions
+
+#### Frequently Asked Questions
+
+What is Planet Zoo?
+
+Planet Zoo is an award-winning zoo simulator, where players construct, customise, and manage the world’s wildest zoos populated by an incredible array of animals.
+
+In Planet Zoo, budding zookeepers can test their skills across four engaging game modes: Career, Franchise, Challenge, and Sandbox. Deep management and simulation features allow players to focus on the bigger picture, or control the smallest details to ensure animals, staff, and guests can thrive, as they build the ultimate zoo from the ground up.
+
+What platforms will Planet Zoo be available on?
+
+Planet Zoo is available to play on PC.
+
+Planet Zoo: Console Edition will be available on PlayStation 5 and Xbox Series X|S.
+
+What are the minimum PC specifications for Planet Zoo?
+
+In order to run Planet Zoo, your PC will require the following specifications:
+
+Minimum System Specifications
+- OS: Windows 7 (SP1+)/8.1/10 64bit
+- Processor: Intel i5-2500 or AMD FX-6350
+- Memory: 8 GB RAM
+- Graphics: NVIDIA GeForce GTX 770 (2GB) or AMD Radeon R9 270X (2GB)
+- Storage: 16 GB available space
+
+Recommended System Specifications
+- OS: Windows 10 64bit
+- Processor: Intel i7-4770k or AMD Ryzen 5 1600
+- Memory: 16 GB RAM
+- Graphics: NVIDIA GeForce GTX 1070 (8GB) or AMD Radeon RX 580 (8GB)
+- Storage: 16 GB available space
+
+Is Planet Zoo multiplayer?
+
+No. Planet Zoo does not feature multiplayer gameplay. However, Planet Zoo does feature a number of ways to engage with the rest of the Planet Zoo community, including trading animals in Franchise Mode and sharing creations in the Steam Workshop.
+
+How do you trade animals in Planet Zoo?
+
+You can only trade for Conservation Credits in Franchise Mode. To list the animal on the market for Conservation Credits, select 'Trade.'
+
+Other players will be able to adopt your animal while the animal is listed. If the animal isn't adopted before the listing expires, it will return to the Animal Storage.
+
+Before you can trade an animal, you must send it to the Trade Centre. Animals cannot be traded when they are Juvenile, Sterile or Elderly.
+
+How do you create blueprints in Planet Zoo?
+
+Object Blueprints
+
+The steps for creating an object blueprint are as follows:
+- Use the multiselect tool to select the objects required for the blueprint.
+- Select 'New Blueprint'.
+- Position the camera and set the time of day to determine the blueprint's thumbnail appearance.
+- Name the blueprint.
+- Give the blueprint a description.
+- Add tags to the blueprint via the dropdown menu.
+- Choose ‘Create Blueprint’ which will save the blueprint and add it to the relevant browser locations determined by the tag(s) it was given.
+- Once created an object blueprint can be shared to the Steam Workshop by selecting the blueprint within the blueprint browser and selecting 'Upload to Steam Workshop'.
+
+To delete a blueprint, select the blueprint thumbnail in the browser and choose the ‘Delete’ icon.
+
+Habitat Blueprints
+
+To blueprint a habitat:
+- Select the habitat and from the habitat's info panel and choose 'Save as Blueprint'.
+- Select 'New Blueprint'.
+- Position the camera and set the time of day to determine the blueprint's thumbnail appearance.
+- Name the blueprint.
+- Give the blueprint a description.
+- Add tags to the blueprint via the dropdown menu.
+- Choose 'Create Blueprint', which will save the blueprint and add it to the relevant browser locations according to the tag(s) it was given.
+- Once created a habitat blueprint can be shared to the Steam Workshop by selecting the blueprint within the blueprint browser and selecting ‘Upload to Steam Workshop’.
+
+Habitat blueprints are defined by the habitat perimeter and the objects contained within, as well as the terrain and any water bodies that are fully encompassed by the habitat.
+
+How do you download blueprints in Planet Zoo?
+
+Blueprints are downloaded by subscribing to a blueprint in the Steam Workshop. Once subscribed, the blueprint will be downloaded and added to the relevant browser locations.
+
+How do you share a zoo in Planet Zoo?
+
+To share a zoo, navigate to My Zoos in the main menu and select the zoo to be shared. The ‘Upload to Workshop’ option will appear and once chosen will open the Workshop's item creation flow:
+- Choose ‘New Workshop Item’.
+- Edit the Workshop Title and description if necessary.
+- Choose ‘Create Workshop Item’.
+
+After this, the zoo is uploaded to the Steam Workshop and is available for other players to download. You can also browse and download other player’s zoos in the Steam Workshop.
+
+Only zoos saved as a Sandbox or Franchise zoo can be shared online. They exist as a snapshot of that zoo at the time they were shared. Sharing a Franchise zoo shares a standalone version of it.
+
+Changes players make to it will only be visible to them and, as a result, will not affect the original Franchise zoo from where it came.
+
+What is included in the Deluxe and Ultimate editions?
+
+The Deluxe and Ultimate editions of Planet Zoo: Console Edition come complete with the following bonuses:
+- Deluxe Edition includes:
+- Three distinctive looking animals with unique behaviours, the Pygmy Hippopotamus, Thomson’s Gazelle and Komodo Dragon.
+- The original soundtrack including 18 unique tracks.
+- A set of digital wallpapers.
+- Ultimate Edition includes:
+- Deluxe Edition bonuses.
+- Every piece of DLC ever released, containing over 80 different animal species.
+
+How much is Planet Zoo?
+
+Planet Zoo is available at the following recommended retail prices:
+- Base Game: £34.99/$44.99/€44.99
+- Deluxe Edition: £42.99/$54.99/€54.99
+- Ultimate Edition: Value of £146.87/$184.27/€184.27. The exact price will vary depending on what DLC you already own.
+
+What languages is Planet Zoo available in?
+
+The languages available in Planet Zoo are:
+
+English, French, German, Spanish (Spain), Spanish (Latin America), Japanese, Korean, Portuguese (Brazil), Simplified Chinese, Traditional Chinese, Italian, Czech, Danish, Dutch, Norwegian, Polish, Russian, Swedish
+
+Where can you buy Planet Zoo?
+
+Planet Zoo can be purchased directly from Steam or the Frontier Store.
+
+#### Explore more
+
+Find out more about the exciting world of Planet Zoo
+
+Latest news
+
+Zoopedia
+
+### Keep in touch
+
+Stay up to date and be the first to hear about exclusive news & updates about Planet Zoo.
+
+#### Official Planco Dictionary
+
+Decipher this remarkable language yourself and listen in on the fun!
+
+Learn more
+
+Language:

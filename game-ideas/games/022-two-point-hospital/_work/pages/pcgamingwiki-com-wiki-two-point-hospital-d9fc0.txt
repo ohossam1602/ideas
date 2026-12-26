@@ -1,0 +1,285 @@
+ADDRESS: https://www.pcgamingwiki.com/wiki/Two_Point_Hospital
+READ ON: 2026-12-25
+
+# Two Point Hospital
+
+- Page
+- Discussion
+- Read
+- View source
+- View history
+
+# Two Point Hospital
+
+From PCGamingWiki, the wiki about fixing PC games
+
+Two Point Hospital
+
+| Developers
+| | Two Point Studios
+| GOG.com | General Arcade
+| Publishers
+| | Sega
+| Engines
+| Former | Unity 2018[Note 1]
+| Former | Unity 2019[Note 2]
+| Former Steam & current GOG | Unity 2020[Note 3]
+| EGS & Steam | Unity 2021[Note 4]
+| Release dates
+| Windows | August 30, 2018
+| macOS (OS X) | August 30, 2018
+| Linux | August 30, 2018
+| Reception
+| Metacritic | 83
+| OpenCritic | 84
+| IGDB | 87
+| AI usage
+| REAL | AI Level: 0 (No AI)
+| Taxonomy
+| Monetization | One-time game purchase, DLC
+| Microtransactions | None
+| Modes | Singleplayer
+| Pacing | Real-time
+| Perspectives | Bird's-eye view
+| Controls | Point and select
+| Genres | Building, Simulation
+| Art styles | Cartoon
+| Themes | Comedy, Healthcare
+| Series | Two Point
+
+| Two Point
+| Two Point Hospital | 2018
+| Two Point Campus | 2022
+| Two Point Museum | 2025
+| ## Contents; 1 Availability; 2 Monetization; 2.1 DLC and expansion packs; 3 Game data; 3.1 Configuration file(s) location; 3.2 Save game data location; 3.3 Save game cloud syncing; 4 Video; 5 Input; 6 Audio; 6.1 Localizations; 7 Other information; 7.1 AI usage; 7.2 API; 7.3 Middleware; 8 System requirements; 9 Notes; 10 References
+
+Two Point Hospital is a singleplayer bird's-eye view building and simulation game in the Two Point series of games featuring the task of building a successful hospital with patients that suffer from "peculiar illnesses". It was developed by Two Point Studios, published by SEGA and released on August 30, 2018. It makes use of the Unity engine.
+
+Post-launch patches introduced many bug-fixes, crash-fixes, stability improvements, optimizations and enhancements. They also contained several extra free in-game items and support for several pieces of paid DLC, containing new areas/missions, illnesses and cure rooms, items, and radio music/hosts.
+
+General information
+
+Official forums for game series
+
+Official support portal for game series
+
+GOG.com Community Discussions
+
+GOG.com Support Page
+
+Steam Community Discussions
+
+## Availability
+| Source | DRM | Notes | Keys | OS
+| GOG.com | | | |
+| Green Man Gaming | | | |
+| Epic Games Store | | | |
+| Humble Store | | | |
+| Microsoft Store | | | |
+| Steam | | | |
+| EA app (unavailable) | | No longer sold since June 13, 2022. | |
+
+Denuvo Anti-Piracy DRM was removed in hotfix v1.02 on September 4, 2018.
+
+## Monetization
+| Type | Notes
+| DLC | DLC includes new areas/missions, illnesses and cure rooms, items, and radio music/hosts.
+| One-time game purchase | The game requires an upfront purchase to access.
+
+### DLC and expansion packs
+| Name | Notes |
+| Bigfoot | Winter centered |
+| Pebberley Island | Tropical centered |
+| Close Encounters | Supernatural centered |
+| Off the Grid | Nature centered |
+| Culture Shock | Culture centered |
+| A Stitch In Time | Space and time travel centered |
+| Speedy Recovery | Ambulance centered |
+| Retro Items Pack | Includes several in-game retro-themed items |
+| Exhibition Items Pack | Includes several in-game items |
+| Fancy Dress Pack | Includes several costumes |
+| SEGA 60th Items | Free DLC, contains free in-game items to celebrate SEGA's existence for 60 years. Steam only. |
+| Free Zombie Costume | Free DLC, zombie costume |
+
+## Game data
+
+In-game general settings.
+
+### Configuration file(s) location
+| System | Location
+| Windows | %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Hospital\localpreferences.json %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Hospital\Cloud
+| Microsoft Store | %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Hospital\localpreferences.json
+| macOS (OS X) |
+| Linux | $XDG_CONFIG_HOME/unity3d/Two Point Studios/Two Point Hospital/localpreferences.json $XDG_CONFIG_HOME/unity3d/Two Point Studios/Two Point Hospital/Cloud/<user-id>/preferences.json
+
+This game follows the XDG Base Directory Specification on Linux.
+
+### Save game data location
+| System | Location
+| Windows | %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Hospital\Cloud\
+| Microsoft Store | %LOCALAPPDATA%\Packages\7904SEGAEuropeLtd.TwoPointHospital-GamePass_zs7esxpzd8d5c\SystemAppData\wgs\<user-id>
+| macOS (OS X) |
+| Linux | $XDG_CONFIG_HOME/unity3d/Two Point Studios/Two Point Hospital/Cloud/<user-id>/
+
+### Save game cloud syncing
+| System | Native | Notes
+| Epic Games Launcher | |
+| GOG Galaxy | |
+| EA app | |
+| Steam Cloud | |
+| Xbox Cloud | |
+
+## Video
+
+In-game video settings.
+| Graphics feature | State | WSGF | Notes
+| Widescreen resolution | | |
+| Multi-monitor | | |
+| Ultra-widescreen | | | 25:9 is the widest suggested aspect ratio.
+| 4K Ultra HD | | |
+| Field of view (FOV) | |
+| Windowed | | In-game toggle.
+| Borderless fullscreen windowed | | Enable windowed mode and use the -popupwindow parameter (or see the glossary page).
+| Anisotropic filtering (AF) | | Disable/Some Textures/Enable options.
+| Anti-aliasing (AA) | | On/Off toggle.
+| Vertical sync (Vsync) | | In-game toggle.
+| 60 FPS and 120+ FPS | | Maximum FPS slider supports up to 300 FPS.
+| High dynamic range display (HDR) | | Supports HDR only using the Windows 11 Auto HDR feature.
+| Color blind mode | | See the glossary page for potential alternatives.
+
+The game engine may allow for manual configuration of the game via its variables. See the Unity page for more details.
+
+## Input
+
+In-game input settings.
+| Keyboard and mouse | State | Notes
+| Remapping | |
+| Mouse sensitivity | |
+| Mouse acceleration | |
+| Mouse input in menus | | Mouse control only in menus.
+| Keyboard and mouse prompts | |
+| Mouse Y-axis inversion | |
+| Controller | |
+| Controller support | |
+
+## Audio
+
+In-game audio settings.
+| Audio feature | State | Notes
+| Separate volume controls | |
+| Surround sound | |
+| Subtitles | |
+| Closed captions | |
+| Mute on focus lost | |
+| Royalty free audio | |
+
+### Localizations
+| Language | UI | Audio | Sub | Notes
+| English | | | |
+| Simplified Chinese | | | |
+| Traditional Chinese | | | |
+| Czech | | | | Fan translation; download
+| French | | | |
+| German | | | |
+| Italian | | | |
+| Korean | | | |
+| Polish | | | |
+| Brazilian Portuguese | | | |
+| Russian | | | |
+| Spanish | | | |
+
+## Other information
+
+### AI usage
+| Rating | Explanation
+| | No intentional AI usage in production. Programs with AI features ok if those features are not used. Note that this is not just generative AI, but ALL AI. You may be surprised what features are supported by AI, such as automatic transcription, automated green screen effects, etc.
+
+This game was released before the existence of generative AI.
+
+No AI usage is disclosed on the game's Steam store page or for any of its DLC, which is required in order for any game to be listed on the platform.
+
+### API
+| Technical specs | Supported | Notes
+| Direct3D | 11 |
+| Executable | 32-bit | 64-bit | Notes
+| Windows | | |
+| macOS (OS X) | | |
+| Linux | | |
+
+### Middleware
+| | Middleware | Notes
+| Multiplayer | Steamworks |
+
+## System requirements
+| Windows | macOS (OS X) | Linux
+| Windows
+| | Minimum | Recommended
+| Operating system (OS) | 7 | 10
+| Processor (CPU) | Intel Core i3 6100 AMD FX-4350 | Intel Core i5 6600 AMD Ryzen 1600X
+| System memory (RAM) | 4 GB | 8 GB
+| Storage drive (HDD/SSD) | 6 GB |
+| Video card (GPU) | NVIDIA GeForce GT 1030 AMD Radeon RX 550 Intel HD Graphics 630 2 GB of VRAM DirectX 11 compatible | NVIDIA Geforce GTX 1060 AMD RX 580 4 GB of VRAM
+
+A 64-bit operating system is required.
+| macOS (OS X)
+| | Minimum | Recommended
+| Operating system (OS) | 10.13 |
+| Processor (CPU) | Intel Core i5 8259U 2.3 GHz | Intel Core i5 3.4 GHz
+| System memory (RAM) | 8 GB |
+| Storage drive (HDD/SSD) | 6 GB |
+| Video card (GPU) | Nvidia GeForce GTX 775M AMD Radeon 555 Intel Iris Plus 655 2 GB of VRAM | AMD Radeon Pro 570
+
+A 64-bit operating system is required.
+| Linux
+| | Minimum | Recommended
+| Operating system (OS) | | Ubuntu 18.04, SteamOS
+| Processor (CPU) | | Intel Core i5 6600 AMD Ryzen 1600X
+| System memory (RAM) | | 8 GB
+| Storage drive (HDD/SSD) | | 6 GB
+| Video card (GPU) | | NVIDIA Geforce GTX 1060 AMD RX 580 4 GB of VRAM
+
+A 64-bit operating system is required.
+
+## Notes
+- ↑ Unity engine build: 2018.4.16f1
+- ↑ Unity engine build: 2019.4.17
+- ↑ Unity engine build: 2020.3.12f1
+- ↑ Unity engine build: 2021.3.35f1
+
+## References
+- ↑ Two Point Hospital - General Arcade - last accessed on 2022-11-08
+- ↑ Verified by User:Mrtnptrs on 2020-03-20
+- ↑ Verified by User:Mrtnptrs on 2021-06-15
+- ↑ Verified by User:Twokindsofpeople on 2026-06-26
+- ↑ Verified by User:Twokindsofpeople on 2026-06-26
+- ↑ FREE ITEMS AND BIG DISCOUNTS - TPH website - last accessed on 2022-09-27
+- ↑ Verified by User:Dribbleondo on 2025-06-12
+
+Forces the use of EGS online mode to launch it once, which bars it from being DRM-Free
+- ↑ Upcoming Changes to the EA Origin Catalog - last accessed on 2024-12-07
+- ↑ Steam Community - Two Point Hospital - hotfix v1.02! - last accessed on 2018-09-05
+
+"• Replaced Denuvo anti-tamper with Steam DRM"
+- ↑ twitter.com - last accessed on 28 May 2023
+- ↑ Steam News (14/10/2020): Free Sega 60th Anniversary Items! — Added Brazilian Portuguese language option.
+- ↑ Two Point Hospital on Steam - last accessed on 2026-09-23
+
+Categories:
+- Windows
+- OS X
+- Linux
+- REAL AI Level 0 games
+- One-time game purchase
+- DLC
+- No microtransactions
+- Singleplayer
+- Real-time
+- Bird's-eye view
+- Point and select
+- Building
+- Simulation
+- Cartoon
+- Comedy
+- Healthcare
+- Games
+- GOG.com Enhancement Project

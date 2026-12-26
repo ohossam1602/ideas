@@ -1,0 +1,3 @@
+On a weaker card the game shows a warning at the start (`003-main-menu-graphics-card-warning.jpg`).
+----->
+On cards it does not know the game shows a warning at the start (`003-main-menu-graphics-card-warning.jpg`); one player got it with an RTX 3050 and could play after changing settings by himself.

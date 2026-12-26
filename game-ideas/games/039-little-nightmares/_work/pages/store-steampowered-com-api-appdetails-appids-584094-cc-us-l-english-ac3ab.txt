@@ -1,0 +1,146 @@
+ADDRESS: https://store.steampowered.com/api/appdetails?appids=584094&cc=us&l=english
+READ ON: 2026-12-25
+
+{
+ "584094": {
+  "success": true,
+  "data": {
+   "type": "dlc",
+   "name": "Little Nightmares - Fox Mask",
+   "steam_appid": 584094,
+   "required_age": 0,
+   "is_free": false,
+   "controller_support": "full",
+   "detailed_description": "With so many nooks &amp; crannies to explore in this unpredictable place, it takes someone special to survive. Six is as brave and cunning a character as you will find, so this Fox mask couldn’t have found a better home!",
+   "about_the_game": "With so many nooks &amp; crannies to explore in this unpredictable place, it takes someone special to survive. Six is as brave and cunning a character as you will find, so this Fox mask couldn’t have found a better home!",
+   "short_description": "With so many nooks &amp; crannies to explore in this unpredictable place, it takes someone special to survive. Six is as brave and cunning a character as you will find, so this Fox mask couldn’t have found a better home!",
+   "fullgame": {
+    "appid": "424840",
+    "name": "Little Nightmares"
+   },
+   "supported_languages": "English, French, Italian, German, Spanish - Spain, Korean, Polish, Portuguese - Brazil, Russian, Swedish, Traditional Chinese, Japanese",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/584094/header.jpg?t=1701889279",
+   "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/584094/capsule_231x87.jpg?t=1701889279",
+   "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/584094/capsule_184x69.jpg?t=1701889279",
+   "website": "http://www.little-nightmares.com",
+   "pc_requirements": {
+    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li><strong>OS *:</strong>  Windows 7, 64-bit<br></li><li><strong>Processor:</strong>  Intel CPU Core i3<br></li><li><strong>Memory:</strong> 4 GB RAM<br></li><li><strong>Graphics:</strong> Nvidia GTX 460<br></li><li><strong>DirectX:</strong> Version 11<br></li><li><strong>Network:</strong> Broadband Internet connection<br></li><li><strong>Additional Notes:</strong> SSE4.2 required</li></ul>",
+    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li><strong>OS *:</strong>  Windows 7, 64-bit<br></li><li><strong>Processor:</strong>  Intel CPU Core i7<br></li><li><strong>Memory:</strong> 8 GB RAM<br></li><li><strong>Graphics:</strong>  Nvidia GPU GeForce GTX 660<br></li><li><strong>DirectX:</strong> Version 11<br></li><li><strong>Network:</strong> Broadband Internet connection<br></li><li><strong>Additional Notes:</strong> SSE4.2 required</li></ul>"
+   },
+   "mac_requirements": [],
+   "linux_requirements": [],
+   "legal_notice": "Little Nightmares™ & ©BANDAI NAMCO Entertainment Europe.<br />\r\nUnreal, Unreal Engine, the circle-U logo and the Powered by Unreal Engine logo are trademarks or registered trademarks of Epic Games, Inc. in the United States and elsewhere.",
+   "developers": [
+    "Tarsier Studios"
+   ],
+   "publishers": [
+    "BANDAI NAMCO Entertainment"
+   ],
+   "price_overview": {
+    "currency": "USD",
+    "initial": 99,
+    "final": 49,
+    "discount_percent": 51,
+    "initial_formatted": "$0.99",
+    "final_formatted": "$0.49"
+   },
+   "packages": [
+    150388
+   ],
+   "package_groups": [
+    {
+     "name": "default",
+     "title": "Buy Little Nightmares - Fox Mask",
+     "description": "",
+     "selection_text": "Select a purchase option",
+     "save_text": "",
+     "display_type": 0,
+     "is_recurring_subscription": "false",
+     "subs": [
+      {
+       "packageid": 150388,
+       "percent_savings_text": "-51% ",
+       "percent_savings": 0,
+       "option_text": "Little Nightmares - Fox Mask - <span class=\"discount_original_price\">$0.99</span> $0.49",
+       "option_description": "",
+       "can_get_free_license": "0",
+       "is_free_license": false,
+       "price_in_cents_with_discount": 49
+      }
+     ]
+    }
+   ],
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "categories": [
+    {
+     "id": 2,
+     "description": "Single-player"
+    },
+    {
+     "id": 21,
+     "description": "Downloadable Content"
+    },
+    {
+     "id": 22,
+     "description": "Steam Achievements"
+    },
+    {
+     "id": 28,
+     "description": "Full controller support"
+    },
+    {
+     "id": 29,
+     "description": "Steam Trading Cards"
+    },
+    {
+     "id": 23,
+     "description": "Steam Cloud"
+    },
+    {
+     "id": 62,
+     "description": "Family Sharing"
+    }
+   ],
+   "genres": [
+    {
+     "id": "25",
+     "description": "Adventure"
+    }
+   ],
+   "screenshots": [
+    {
+     "id": 0,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/584094/ss_328207fbb7a33b95ab6df8bcef7858e670943c17.600x338.jpg?t=1701889279",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/584094/ss_328207fbb7a33b95ab6df8bcef7858e670943c17.1920x1080.jpg?t=1701889279"
+    }
+   ],
+   "release_date": {
+    "coming_soon": false,
+    "date": "Dec 6, 2023"
+   },
+   "support_info": {
+    "url": "http://www.bandainamcogames.com/",
+    "email": ""
+   },
+   "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/584094?t=1701889279",
+   "background_raw": "https://store.akamai.steamstatic.com/images/storepagebackground/app/584094?t=1701889279",
+   "content_descriptors": {
+    "ids": [],
+    "notes": null
+   },
+   "ratings": {
+    "cero": {
+     "rating": "rp"
+    },
+    "esrb": {
+     "rating": "rp",
+     "descriptors": "May contain content inappropriate for children. Visit esrb.org for rating information"
+    }
+   }
+  }
+ }
+}

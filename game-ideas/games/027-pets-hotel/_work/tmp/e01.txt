@@ -1,0 +1,66 @@
+<<<
+(all read on 2026-12-25). Where only one player reports something, it says so.
+===
+(all read on 2026-12-25). A few details come from the 367 reviews of the free first part, the Prologue of January 2023; they are marked "Prologue". Where only one player reports something, it says so.
+>>>
+<<<
+| Tutorial | a ready house, more than a million in the till, the clock stands still at 10:00 | six chapters, one task at a time | "Tutorial completed", back to the menu |
+===
+| Tutorial | a ready house. In most chapters more than a million in the till and a clock that stands at 10:00; in the chapters on handing over and staff also only 10,000 or 6,500 and a clock that runs (`images/010-owner-waits-handover.jpg`, `images/012-tutorial-completed-ps5.jpg`, `images/087-cat-table-tutorial-last-step.jpg`) | six chapters, one task at a time | "Tutorial completed", back to the menu |
+>>>
+<<<
+1. **Call.** The phone rings at the desk (or press R with the headset). It rings only for kinds of animals that have a place in your house (patch 1.0.1).
+===
+1. **Call.** The phone rings at the desk. With a headset from the shop you answer anywhere with R (`images/056-shiba-on-massage-table.jpg`); one player found it dear for the start (Prologue). It rings only for kinds of animals that have a place in your house (patch 1.0.1).
+>>>
+<<<
+A green sign of the animal and its name float above the owner. Choose the booking, "Take animal".
+===
+A green sign of the animal and its name float above the owner, and the screen says "Waiting pet to take". Choose the booking, "Take animal".
+>>>
+<<<
+5. **To the room.** You lead or carry the animal to the place with its number and set it free.
+===
+5. **To the room.** You lead or carry the animal to the place with its number and set it free. In an empty finished room a green dog or cat floats under the ceiling, visible through the window too, so you find a room that is ready from far away (seen in `images/069-yellow-paw-dog-room.jpg`, `images/081-long-cat-room-jungle.jpg` and in the window of `images/077-man-waits-room-plate.jpg`; whether it means "free" or "booked for this guest" is not told).
+>>>
+<<<
+the list says "Pet waiting to be handed over" (`images/010-owner-waits-handover.jpg`).
+===
+the booking screen says "Pet waiting to be handed over" with sign and name (`images/025-busy-reception.jpg`, in Spanish in `images/010-owner-waits-handover.jpg`).
+>>>
+<<<
+each has a bar that must be full. Dirt is painted on the coat
+===
+each has a bar that must be full, and the bar rises only while shower, sponge or dryer touches the right part of the body (Prologue). Dirt is painted on the coat
+>>>
+<<<
+press at the right moment, five claws (`images/009-claw-cutting-game.jpg`). Cutting into the quick hurts;
+===
+press at the right moment, five claws (`images/009-claw-cutting-game.jpg`). Too early only means that you cut once more (Prologue). Cutting into the quick hurts;
+>>>
+<<<
+If not, a red "!" appears; the reason comes late or not at all (two players).
+===
+If not, a red "!" appears; the reason comes late or not at all (two players). One player's room failed because it was "1 square too big" (2025), another's because furniture stood in the way of the door (2024): so size and free space count too, but no source tells the limits.
+>>>
+<<<
+2. You stand before a stone and wood house at 10:00. Task: "Enter the hotel" (`images/003-hotel-outside-tutorial.jpg`).
+===
+2. You stand before a stone and wood house at 10:00. Task: "Enter the hotel" (translated; `images/003-hotel-outside-tutorial.jpg`).
+>>>
+<<<
+6. "Go into the tablet and buy food for the animal." Fill bowl and water (`images/005-tutorial-buy-food.jpg`).
+===
+6. "Go into the tablet and buy food for the animal" (translated). Fill bowl and water (`images/005-tutorial-buy-food.jpg`).
+>>>
+<<<
+11. Last chapter: the laptop, a job advert, a letter, the first employee. The very last task is only "Wait for the employee to come to work" (`images/087-cat-table-tutorial-last-step.jpg`).
+===
+11. Last chapter: the laptop, a job advert, a letter, the first employee. The very last task is only "Wait for the employee to come to work"; the clock runs here (`images/087-cat-table-tutorial-last-step.jpg`).
+>>>
+<<<
+on PC the last task waits for an applicant who may never come (one player).
+===
+on PC the last task waits for an applicant who may never come (one player). In the Prologue it also stood still when the player sent the applicant away, and when a cat was phoned in while only a dog room existed.
+- One player wishes that it were not cut into chapters: the first room you build is gone when you choose the next lesson, and the menu doesn't show which lessons are done (Prologue).
+>>>

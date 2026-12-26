@@ -1,0 +1,120 @@
+ADDRESS: https://hn.algolia.com/api/v1/search?query=Silent%20Hills%20Kojima&tags=comment&hitsPerPage=80
+READ ON: 2026-12-25
+
+{
+ "exhaustive": {
+  "nbHits": true,
+  "typo": true
+ },
+ "exhaustiveNbHits": true,
+ "exhaustiveTypo": true,
+ "hits": [
+  {
+   "_highlightResult": {
+    "author": {
+     "matchLevel": "none",
+     "matchedWords": [],
+     "value": "[name removed]"
+    },
+    "comment_text": {
+     "fullyHighlighted": false,
+     "matchLevel": "full",
+     "matchedWords": [
+      "silent",
+      "hills",
+      "kojima"
+     ],
+     "value": "I know - I really didn't realise making Pachinko machines was a viable business, but I feel after all the business with <em>Silent</em> <em>Hills</em> and <em>Kojima</em>, that they still need their fair share of disapproval.<p>As for EA - Yeah, &quot;a bit less awful&quot;, but I think SimCity showed that they really haven't changed too much, especially now we've seen what Colossal Order have done with Cities:Skylines"
+    },
+    "story_title": {
+     "matchLevel": "none",
+     "matchedWords": [],
+     "value": "Is it just a game mod, or is it “facilitating piracy”?"
+    },
+    "story_url": {
+     "matchLevel": "none",
+     "matchedWords": [],
+     "value": "http://arstechnica.com/gaming/2015/08/is-it-just-a-game-mod-or-is-it-facilitating-piracy/"
+    }
+   },
+   "_tags": [
+    "comment",
+    "author_x",
+    "story_10540911"
+   ],
+   "author": "[name removed]",
+   "comment_text": "I know - I really didn&#x27;t realise making Pachinko machines was a viable business, but I feel after all the business with Silent Hills and Kojima, that they still need their fair share of disapproval.<p>As for EA - Yeah, &quot;a bit less awful&quot;, but I think SimCity showed that they really haven&#x27;t changed too much, especially now we&#x27;ve seen what Colossal Order have done with Cities:Skylines",
+   "created_at": "2015-11-11T12:01:51Z",
+   "created_at_i": 1447243311,
+   "objectID": "10546191",
+   "parent_id": 10546148,
+   "story_id": 10540911,
+   "story_title": "Is it just a game mod, or is it “facilitating piracy”?",
+   "story_url": "http://arstechnica.com/gaming/2015/08/is-it-just-a-game-mod-or-is-it-facilitating-piracy/",
+   "updated_at": "2024-09-19T22:31:10Z"
+  },
+  {
+   "_highlightResult": {
+    "author": {
+     "matchLevel": "none",
+     "matchedWords": [],
+     "value": "[name removed]"
+    },
+    "comment_text": {
+     "fullyHighlighted": false,
+     "matchLevel": "full",
+     "matchedWords": [
+      "silent",
+      "hills",
+      "kojima"
+     ],
+     "value": "I wish the ex employees of Konami luck. This blacklist behavior will only help in further developing the independent game scene in Japan. We've seen great games in the past from Japan such as Cave Story, La Mulana, Downwell, and also Kickstarter-ish campaigns for spiritual sequels to classic genres. <em>Kojima</em>'s name itself carries a ton of industry weight and I'm sure he and his team won't find trouble finding funds and talent for their endeavors as hinted by teasers of his new IP.<p>It's unfortunate that a slew of IPs will go down with Konami, but they haven't been looking great in awhile and this is just a conclusion of the signs in the past. <em>Silent</em> <em>Hill</em>, Metal Gear, Suikoden, ZoE, even those weird late 90s PS1 games like Broken Helix will always be remembered by me."
+    },
+    "story_title": {
+     "matchLevel": "none",
+     "matchedWords": [],
+     "value": "The Konami exodus"
+    },
+    "story_url": {
+     "matchLevel": "none",
+     "matchedWords": [],
+     "value": "http://asia.nikkei.com/Business/Companies/The-Konami-exodus?page=1"
+    }
+   },
+   "_tags": [
+    "comment",
+    "author_x",
+    "story_14556901"
+   ],
+   "author": "[name removed]",
+   "comment_text": "I wish the ex employees of Konami luck. This blacklist behavior will only help in further developing the independent game scene in Japan. We&#x27;ve seen great games in the past from Japan such as Cave Story, La Mulana, Downwell, and also Kickstarter-ish campaigns for spiritual sequels to classic genres. Kojima&#x27;s name itself carries a ton of industry weight and I&#x27;m sure he and his team won&#x27;t find trouble finding funds and talent for their endeavors as hinted by teasers of his new IP.<p>It&#x27;s unfortunate that a slew of IPs will go down with Konami, but they haven&#x27;t been looking great in awhile and this is just a conclusion of the signs in the past. Silent Hill, Metal Gear, Suikoden, ZoE, even those weird late 90s PS1 games like Broken Helix will always be remembered by me.",
+   "created_at": "2017-06-15T11:22:26Z",
+   "created_at_i": 1497525746,
+   "objectID": "14559334",
+   "parent_id": 14556901,
+   "story_id": 14556901,
+   "story_title": "The Konami exodus",
+   "story_url": "http://asia.nikkei.com/Business/Companies/The-Konami-exodus?page=1",
+   "updated_at": "2024-09-20T00:58:26Z"
+  }
+ ],
+ "hitsPerPage": 80,
+ "nbHits": 2,
+ "nbPages": 1,
+ "page": 0,
+ "params": "query=Silent+Hills+Kojima&tags=comment&hitsPerPage=80&advancedSyntax=true&analyticsTags=backend",
+ "processingTimeMS": 7,
+ "processingTimingsMS": {
+  "_request": {
+   "queue": 21,
+   "roundTrip": 16
+  },
+  "fetch": {
+   "query": 6,
+   "total": 7
+  },
+  "total": 7
+ },
+ "query": "Silent Hills Kojima",
+ "serverTimeMS": 29
+}

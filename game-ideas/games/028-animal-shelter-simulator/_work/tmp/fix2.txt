@@ -1,0 +1,28 @@
+@@@FILE 09-what-players-disliked.md
+@@@OLD
+- **Reason:** none were built. Asked for helpers and visitors, the studio answered that the game's code did not allow them as players wished (answer to N45).
+@@@NEW
+- **Reason:** no person was ever put into the world: the helpers of 2023 stay unseen, and asked about employees and visitors the studio answered that the game's code did not let it build them as players wished (answer to N45).
+@@@OLD
+- **Reason:** since patch 1.3.7 the new illnesses no longer wait for the missions, so a case can ask for a test before the player can pay for the clinic that has it (N288; GameGrin's add-on review lost a cat that way).
+@@@NEW
+- **Reason:** a case can ask for a test that needs gear the player cannot yet pay for (the clinic alone costs over 8,000), and since patch 1.3.7 the new illnesses come whatever the state of the missions (N288; GameGrin's add-on review lost a cat that way).
+@@@OLD
+- **Reason:** the animals are made from a few ready models (the patch notes name an "inu", a "Shepard" and a "terrier") with different coats.
+@@@NEW
+- **Reason (our reading):** the animals are built from a few ready models with changing skins (the patch notes name an "inu", a "Shepard" and a "terrier", and once speak of "dog skin and model").
+@@@END
+@@@FILE 01-gameplay.md
+@@@OLD
+Empty boxes and bottles lie about until you carry them to the container or a bin.
+@@@NEW
+Empty food boxes, canisters and cardboard lie about until you carry them to the container or a bin.
+@@@OLD
+or slide under fixed furniture (P312), and photos or placed things stay hanging in the air after a building is moved (N424).
+@@@NEW
+or slide under fixed objects (P312); photos stay hanging in the air after buildings are moved (N424), and things from the bag float after a reload (P55).
+@@@OLD
+Instead of using microscope or analyzer, samples can go out by mail, one at a time, minutes each (P697).
+@@@NEW
+Samples can also be sent by mail to outside vets, one at a time, minutes each (P697, GameGrin); before the player owns a clinic this is the only way to test them.
+@@@END

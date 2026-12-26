@@ -1,0 +1,180 @@
+ADDRESS: https://www.gpw.pl/komunikat?geru_id=442475
+READ ON: 2026-12-25
+
+# Główny Rynek GPW - Raporty Spółek ESPI/EBI
+
+#### Analiza techniczna
+
+#### Kalkulator
+
+Kalkulator wartości opcji („Kalkulator”) został stworzony dla inwestorów indywidualnych w celach edukacyjnych. Giełda Papierów Wartościowych w Warszawie S.A. dołożyła wszelkich starań, aby obliczenia Kalkulatora były kompletne i zgodne z prawdą, nie jest jednak w stanie zagwarantować ich poprawności, a w przypadku informacji pochodzących ze źródeł zewnętrznych ich zgodności ze stanem faktycznym lub prawnym i nie ponosi żadnej odpowiedzialności za jakiekolwiek szkody powstałe w wyniku korzystania z nich. Dane generowane przez Kalkulator nie stanowią oferty kupna ani sprzedaży jakichkolwiek instrumentów finansowych ani usług inwestycyjnych oraz nie mogą być traktowane jako rekomendacja inwestowania w jakiekolwiek instrumenty finansowe.
+
+#### Wartości opcji OW20H152900
+Jak działa kalkulator
+| | CALL | PUT
+| Wycena opcji |
+| Kurs teoretyczny | |
+| Greckie Wskaźniki |
+| Delta | |
+| Gamma | |
+| Theta | |
+| Vega (Kappa) | |
+| Rho | |
+- Spółki
+- Raporty Spółek ESPI/EBI
+
+# Raporty Spółek ESPI/EBI
+
+# DRAGO ENTERTAINMENT SPÓŁKA AKCYJNA (PLDRG0000013)
+31-05-2024 19:37:32 | Kwartalny | ESPI | /2024
+| Q: |
+| Data: 2024-05-31
+| Firma: DRAGO ENTERTAINMENT SPÓŁKA AKCYJNA
+
+Spis tresci:
+| 1. STRONA TYTUŁOWA
+| 2. WYBRANE DANE FINANSOWE
+| 3. KOREKTA RAPORTU
+| 4. ZAWARTOŚĆ RAPORTU
+| 5. PODPISY OSÓB REPREZENTUJĄCYCH SPÓŁKĘ
+
+Spis zalacznikow:
+| Sprawozdanie kwartalne Q1 2024.pdf | Arkusz: ZAWARTOŚĆ RAPORTU
+Znaleziono 1 załącznik
+
+#### Nazwa arkusza: STRONA TYTUŁOWA
+
+| | | skorygowany | | | | | | | | | | | | |
+| KOMISJA NADZORU FINANSOWEGO
+| | | | Raport kwartalny Q | 1 | / | 2024 | |
+| | | | | | | | | | | | _kwartał_ | _rok_ | |
+| | _zgodnie z 60 ust. 1 pkt 1 Rozporzdzenia w sprawie informacji biecych i okresowych_ |
+| | | dla | emitentw papierw wartociowych prowadzcych dziaalno wytwrcz, budowlan, handlow lub usugow | |
+| | | | | | _rodzaj emitenta_ | | | |
+| | za | 1 | kwartał roku obrotowego | | 2024 | obejmujący okres | od 2024-01-01 do 2024-03-31 | |
+| | zawierający skrócone sprawozdanie finansowe według | Polskich Zasad Rachunkowości | |
+| | | | | | | | | w walucie | zł | | | | |
+| | | | | | | | data przekazania: | 2024-05-31 | | | |
+| | | DRAGO ENTERTAINMENT SPÓŁKA AKCYJNA | |
+| | | _pełna nazwa emitenta_ | |
+| | | DRAGO ENTERTAINMENT S.A. | | | |
+| | | _skrócona nazwa emitenta_ | | _sektor wg klasyfikacji GPW w Warszawie / branża_ | |
+| | | 30-624 | | Kraków | |
+| | | _kod pocztowy_ | | _miejscowość_ | |
+| | | Malborska | | 130 | |
+| | | _ulica_ | | _numer_ | |
+| | | +48 501 530 405 | | | |
+| | | _telefon_ | | | _fax_ | |
+| | | | | www.drago-entertainment.com | |
+| | | _e-mail_ | | | _www_ | |
+| | | 5532010533 | | 070878886 | |
+| | | _NIP_ | | | _REGON_ | |
+
+#### Nazwa arkusza: WYBRANE DANE FINANSOWE
+
+| | WYBRANE DANE FINANSOWE | w tys. | zł | w tys. | EUR |
+| | 1 kwartał_y_ narastająco / 2024 okres od 2024-01-01 do 2024-03-31 | kwartał_y_ narastająco / 2023 okres od 2023-01-01 do 2023-03-31 | 1 kwartał_y_ narastająco / 2024 okres od 2024-01-01 do 2024-03-31 | kwartał_y_ narastająco / 2023 okres od 2023-01-01 do 2023-03-31 |
+| | I. Przychody netto ze sprzedaży produktów, towarów i materiałów | 3 940 318,45 | 2 744 198,90 | 911 878,56 | 583 810,00 |
+| | II. Amortyzacja | 60 220,13 | 41 303,55 | 13 936,30 | 8 787,05 |
+| | III. Zysk z działalności operacyjnej | 688 477,20 | 607 557,71 | 159 329,15 | 129 253,85 |
+| | IV. EBITDA | 748 697,33 | 648 861,26 | 173 265,45 | 138 040,90 |
+| | V. Zysk _strata_ brutto | 706 950,93 | 491 184,28 | 163 604,39 | 104 496,18 |
+| | VI. Zysk _strata_ netto | 617 209,93 | 409 208,28 | 142 836,30 | 87 056,33 |
+| | VII. Przepływy pieniężne netto z działalności operacyjnej | -1 334 363,73 | 79 708,67 | -308 801,86 | 16 957,49 |
+| | VIII. Przepływy pieniężne netto z działalności inwestycyjnej | -53 325,45 | -174 033,02 | -12 340,71 | -37 024,36 |
+| | IX. Przepływy pieniężne netto z działalności finansowej | 0,00 | -25 455,80 | 0,00 | -5 415,55 |
+| | X. Przepływy pieniężne netto, razem | -1 387.689,18 | -119 780,15 | -321 142,57 | -25 482,43 |
+| | XI. Kapitały własne | 11 558 767,35 | 10 941 557,42 | 2 687 522,93 | 2 516 457,55 |
+| | XII. Zobowiązania długoterminowe | 0,00 | | 0,00 | 0,00 |
+| | XIII. Zobowiązania krótkoterminowe | 2 103 813,67 | 1 800 026,97 | 489 156,61 | 413 989,64 |
+| | XIV. Aktywa razem | 14 016 471,02 | 13 024 740,39 | 3 258 962,31 | 2 995 570,47 |
+| | XV. Aktywa trwałe | 282 951,79 | 336 581,47 | 65 788,97 | 77 410,64 |
+| | XVI. Aktywa obrotowe | 13 505.584,87 | 12 460 224,56 | 3 140 176,44 | 2 865 737,02 |
+| | XVII. Akcje własne | 227 934,36 | 227 934,36 | 52 996,90 | 52 422,81 |
+| | Wybrane dane finansowe zostały przeliczone na EURO według następujących zasad: Pozycje bilansu zostały przeliczone według średniego kursu obowiązującego na dany dzień bilansowy, ogłoszonego przez Narodowy Bank Polski: -_#160; Kurs na dzień 31 marca 2024 roku - 4,3009 PLN -_#160; Kurs na dzień 31 grudnia 2023 r. - 4,3480 PLN. _#160; Pozycje rachunku zysków i strat oraz rachunku przepływów pieniężnych zostały przeliczone według kursu średniego, obliczonego jako średnia arytmetyczna średnich kursów ogłaszanych przez Narodowy Bank Polski na ostatni dzień każdego miesiąca w danym okresie: -_#160; Średni kurs w I kwartale 2024 r. - 4,3211PLN §- Średni kurs w I kwartale 2023 r. - 4,7005PLN. |
+| | Wybrane dane finansowe z bilansu _sprawozdania z sytuacji finansowej_ prezentuje się na koniec bieżącego kwartału i koniec poprzedniego roku obrotowego, co należy odpowiednio opisać. Raport powinien zostać przekazany Komisji Nadzoru Finansowego, spółce prowadzącej rynek regulowany oraz do publicznej wiadomości za pośrednictwem agencji informacyjnej zgodnie z przepisami prawa. |
+
+#### Nazwa arkusza: KOREKTA RAPORTU
+
+| | INFORMACJA O KOREKCIE RAPORTU |
+| | Skorygowany raportem bieżącym nr | | | z dnia | | o treści: |
+| | Plik | Opis |
+
+#### Nazwa arkusza: ZAWARTOŚĆ RAPORTU
+
+| | ZAWARTOŚĆ RAPORTU |
+| | Raport kwartalny powinien zawierać składniki i informacje zgodnie z przepisami Rozporządzenia w sprawie informacji bieżących i okresowych lub odpowiednio zgodnie z art. 56 ust. 1 pkt 2 lit. b i art. 61 Ustawy o ofercie lub odpowiednio zgodnie z art. 56 ust. 1 pkt 2 i ust. 6 tej Ustawy |
+| | Plik | Opis |
+| | Sprawozdanie kwartalne Q1 2024.pdf | DGE_Sprawozdanie_kwartalne_Q1_2024 |
+
+#### Nazwa arkusza: PODPISY OSÓB REPREZENTUJĄCYCH SPÓŁKĘ
+
+| | PODPISY OSÓB REPREZENTUJĄCYCH SPÓŁKĘ |
+| | Data | Imię i Nazwisko | Stanowisko/Funkcja | Podpis |
+| | 2024-05-31 | Joanna Tynor | Prezes Zarządu | Joanna Tynor |
+| | 2024-05-31 | Lucjan Mikociak | Wiceprezes Zarządu | Lucjan Mikociak |
+| Identyfikator raportu | x9krrug2q1
+| Nazwa raportu | Q
+| Symbol raportu | Q
+| Nazwa emitenta | DRAGO ENTERTAINMENT SPÓŁKA AKCYJNA
+| Symbol Emitenta | DRAGO ENTERTAINMENT S.A.
+| Tytul |
+| Sektor |
+| Kod | 30-624
+| Miasto | Kraków
+| Ulica | Malborska
+| Nr | 130
+| Tel. | +48 501 530 405
+| Fax |
+| e-mail |
+| NIP | 5532010533
+| REGON | 070878886
+| Data sporzadzenia | 2024-05-31
+| Rok biezacy | 2024
+| Numer |
+| adres www | www.drago-entertainment.com
+| Serwis Ekonomiczny Polskiej Agencji Prasowej SA | 2024 Copyright PAP SA - Wszelkie prawa zastrzezone.
+
+#### DRAGO ENTERTAINMENT SPÓŁKA AKCYJNA www.drago-entertainment.com
+Gry
+
+Kurs15,15 Zmiana9,39%
+
+Notowana na:
+
+WIG-gry WIG-Poland WIG
+
+#### Najmocniej rosnące
+| TALEX | | 19,8000 | 20,00%
+| SIMFABRIC | | 1,1000 | 15,79%
+| REX | | 8,2200 | 11,99%
+| DRAGOENT | | 15,1500 | 9,39%
+| ENERGOINS | | 1,1450 | 8,02%
+
+#### Najmocniej spadające
+| ULMA | | 48,0000 | 5,88%
+| MULTIQURE | | 1,1900 | 5,56%
+| GENOMTEC | | 2,6700 | 4,13%
+| MEXPOLSKA | | 2,9000 | 3,33%
+| EDGSA | | 0,8140 | 3,10%
+
+#### Najbardziej aktywne
+| ALLEGRO | | 75,5000 | 3,64%
+| CIGAMES | | 3,1700 | 5,67%
+| PGE | | 16,5500 | 2,13%
+| TAURONPE | | 8,8300 | 0,02%
+| MULTIQURE | | 1,1900 | 5,56%
+
+### Dane przetworzone i wskaźniki
+
+Giełda Papierów Wartościowych oferuje szereg produktów informacyjnych użytecznych dla instytucji finansowych.
+
+Dane udostępnianie są w przyjaznych dla użytkowników formach (CSV lub XLS), dzięki którym mogą być w łatwy sposób wprowadzane do baz danych.
+
+Czytaj więcej >
+
+### Centrum informacji
+
+Ta część serwisu dedykowana jest mediom oraz wszystkim osobom zainteresowanym najnowszymi informacjami o działalności Giełdy oraz aktualnościami z rynku giełdowego w Polsce.
+
+Czytaj więcej >

@@ -1,0 +1,229 @@
+ADDRESS: https://store.steampowered.com/api/appdetails?appids=4075310&cc=us&l=english
+READ ON: 2026-12-25
+
+{
+ "4075310": {
+  "success": true,
+  "data": {
+   "type": "dlc",
+   "name": "ContractVille - Japanese Furniture Pack",
+   "steam_appid": 4075310,
+   "required_age": 0,
+   "is_free": false,
+   "controller_support": "full",
+   "detailed_description": "<p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4075310/extras/f4a349c7b5de2791ef03b4cfeff85047.avif?t=1790270684\" width=1560 height=878 /></span></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4075310/extras/88cac3eed81780e623588bae5a65e785.avif?t=1790270684\" width=780 height=100 /></span></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline crossorigin=\"anonymous\" poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4075310/extras/bd1db9bdd3e41bc8d07e8d5a94a83941.poster.avif?t=1790270684\" width=1170 height=405 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4075310/extras/bd1db9bdd3e41bc8d07e8d5a94a83941.webm?t=1790270684\" type=\"video/webm; codecs=vp9\"></video></span></p><p class=\"bb_paragraph\" >Bring timeless elegance, craftsmanship, and balance to your design projects with the <strong>Japanese Furniture Pack</strong>, the most requested expansion chosen by the ContractVille community. This add-on introduces a new themed mission, a serene Japanese-style residence, and more than <strong>250 handcrafted furniture and decoration items</strong> inspired by traditional and modern aesthetics.<br> </p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4075310/extras/1935837695d604131fb6c58776487f89.avif?t=1790270684\" width=780 height=100 /></span></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4075310/extras/3929585bdd6fe0b84032633e8587b93d.poster.avif?t=1790270684\" width=1170 height=404 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4075310/extras/3929585bdd6fe0b84032633e8587b93d.webm?t=1790270684\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4075310/extras/3929585bdd6fe0b84032633e8587b93d.mp4?t=1790270684\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ><strong>Lady Aiko</strong>, a princess who once lived in the shadow of the imperial palace, has mysteriously found herself in the present day after a leap through time. Using the gems she carried from her past, she has purchased a modern home in the city — but finds it far too plain for a princess of her heritage. Now, she seeks your expertise to transform her new residence into a space worthy of her royal past, blending the grace of tradition with the sophistication of modern design.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4075310/extras/ff994016c780a08b0f0de8167794e9cc.avif?t=1790270684\" width=780 height=100 /></span></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline crossorigin=\"anonymous\" poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4075310/extras/27ed013173de70119f23926f3cbac156.poster.avif?t=1790270684\" width=1170 height=405 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4075310/extras/27ed013173de70119f23926f3cbac156.webm?t=1790270684\" type=\"video/webm; codecs=vp9\"></video></span></p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>Over 250 new items</strong> rooted in Japanese design philosophy, including:</p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>Instruments:</strong> Shamisen, Biwa, Koto</p></li><li><p class=\"bb_paragraph\" ><strong>Traditional games:</strong> Shogi and Go sets</p></li><li><p class=\"bb_paragraph\" ><strong>Cultural decorations:</strong> Lanterns, sculptures, Torii gates, flower pots, vases, and Kokeshi dolls</p></li><li><p class=\"bb_paragraph\" ><strong>Symbolic elements:</strong> Katana with Katanakake stands, Saisenbako boxes, and ceremonial bells (Kane)</p></li><li><p class=\"bb_paragraph\" ><strong>Interior details:</strong> Tatami mats (Small, Medium, and Large), low tables, Zabuton cushions, chaise, candles, and bonsai trees</p></li><li><p class=\"bb_paragraph\" ><strong>A new Japanese-themed mission house</strong>, located in one of ContractVille’s distinctive residential districts.</p></li><li><p class=\"bb_paragraph\" ><strong>Authentic materials and textures</strong> — natural wood, rice paper, stone, and soft lighting — to create immersive, minimalist interiors.</p></li><li><p class=\"bb_paragraph\" >Expand your <strong>creative portfolio</strong> with a refined new style that emphasizes simplicity, balance, and detail.</p></li></ul></li></ul><p class=\"bb_paragraph\" >Discover a new dimension of ContractVille — where history meets modernity, and every design choice carries the elegance of centuries past.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline crossorigin=\"anonymous\" poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4075310/extras/e132175e6c475c67901e4d1260217c70.poster.avif?t=1790270684\" width=1170 height=405 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4075310/extras/e132175e6c475c67901e4d1260217c70.webm?t=1790270684\" type=\"video/webm; codecs=vp9\"></video></span></p>",
+   "about_the_game": "<p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4075310/extras/f4a349c7b5de2791ef03b4cfeff85047.avif?t=1790270684\" width=1560 height=878 /></span></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4075310/extras/88cac3eed81780e623588bae5a65e785.avif?t=1790270684\" width=780 height=100 /></span></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline crossorigin=\"anonymous\" poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4075310/extras/bd1db9bdd3e41bc8d07e8d5a94a83941.poster.avif?t=1790270684\" width=1170 height=405 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4075310/extras/bd1db9bdd3e41bc8d07e8d5a94a83941.webm?t=1790270684\" type=\"video/webm; codecs=vp9\"></video></span></p><p class=\"bb_paragraph\" >Bring timeless elegance, craftsmanship, and balance to your design projects with the <strong>Japanese Furniture Pack</strong>, the most requested expansion chosen by the ContractVille community. This add-on introduces a new themed mission, a serene Japanese-style residence, and more than <strong>250 handcrafted furniture and decoration items</strong> inspired by traditional and modern aesthetics.<br> </p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4075310/extras/1935837695d604131fb6c58776487f89.avif?t=1790270684\" width=780 height=100 /></span></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4075310/extras/3929585bdd6fe0b84032633e8587b93d.poster.avif?t=1790270684\" width=1170 height=404 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4075310/extras/3929585bdd6fe0b84032633e8587b93d.webm?t=1790270684\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4075310/extras/3929585bdd6fe0b84032633e8587b93d.mp4?t=1790270684\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ><strong>Lady Aiko</strong>, a princess who once lived in the shadow of the imperial palace, has mysteriously found herself in the present day after a leap through time. Using the gems she carried from her past, she has purchased a modern home in the city — but finds it far too plain for a princess of her heritage. Now, she seeks your expertise to transform her new residence into a space worthy of her royal past, blending the grace of tradition with the sophistication of modern design.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4075310/extras/ff994016c780a08b0f0de8167794e9cc.avif?t=1790270684\" width=780 height=100 /></span></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline crossorigin=\"anonymous\" poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4075310/extras/27ed013173de70119f23926f3cbac156.poster.avif?t=1790270684\" width=1170 height=405 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4075310/extras/27ed013173de70119f23926f3cbac156.webm?t=1790270684\" type=\"video/webm; codecs=vp9\"></video></span></p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>Over 250 new items</strong> rooted in Japanese design philosophy, including:</p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>Instruments:</strong> Shamisen, Biwa, Koto</p></li><li><p class=\"bb_paragraph\" ><strong>Traditional games:</strong> Shogi and Go sets</p></li><li><p class=\"bb_paragraph\" ><strong>Cultural decorations:</strong> Lanterns, sculptures, Torii gates, flower pots, vases, and Kokeshi dolls</p></li><li><p class=\"bb_paragraph\" ><strong>Symbolic elements:</strong> Katana with Katanakake stands, Saisenbako boxes, and ceremonial bells (Kane)</p></li><li><p class=\"bb_paragraph\" ><strong>Interior details:</strong> Tatami mats (Small, Medium, and Large), low tables, Zabuton cushions, chaise, candles, and bonsai trees</p></li><li><p class=\"bb_paragraph\" ><strong>A new Japanese-themed mission house</strong>, located in one of ContractVille’s distinctive residential districts.</p></li><li><p class=\"bb_paragraph\" ><strong>Authentic materials and textures</strong> — natural wood, rice paper, stone, and soft lighting — to create immersive, minimalist interiors.</p></li><li><p class=\"bb_paragraph\" >Expand your <strong>creative portfolio</strong> with a refined new style that emphasizes simplicity, balance, and detail.</p></li></ul></li></ul><p class=\"bb_paragraph\" >Discover a new dimension of ContractVille — where history meets modernity, and every design choice carries the elegance of centuries past.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline crossorigin=\"anonymous\" poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4075310/extras/e132175e6c475c67901e4d1260217c70.poster.avif?t=1790270684\" width=1170 height=405 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4075310/extras/e132175e6c475c67901e4d1260217c70.webm?t=1790270684\" type=\"video/webm; codecs=vp9\"></video></span></p>",
+   "short_description": "Travel back in time with ContractVille: Japanese Furniture Pack! Dive into the mission of decorating with over 250 new Japanese furniture pieces and a home designed especially for you.",
+   "fullgame": {
+    "appid": "2698780",
+    "name": "ContractVille"
+   },
+   "supported_languages": "English<strong>*</strong>, French, Italian, German, Spanish - Spain, Arabic, Simplified Chinese, Dutch, Traditional Chinese, Japanese, Korean, Portuguese - Portugal, Russian, Turkish, Swedish, Czech, Polish<br><strong>*</strong>languages with full audio support",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4075310/474d711c1d2f7030401d6fbe523c8c20fa5d2462/header.jpg?t=1790270684",
+   "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4075310/393fbc989a7204dc5b5355108167d8aed9c3ec47/capsule_231x87.jpg?t=1790270684",
+   "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4075310/393fbc989a7204dc5b5355108167d8aed9c3ec47/capsule_184x69.jpg?t=1790270684",
+   "website": "https://www.fiftyeightstudios.com/",
+   "pc_requirements": [],
+   "mac_requirements": [],
+   "linux_requirements": [],
+   "developers": [
+    "MYM Games Studios"
+   ],
+   "publishers": [
+    "FiftyEight Studios"
+   ],
+   "price_overview": {
+    "currency": "USD",
+    "initial": 99,
+    "final": 49,
+    "discount_percent": 51,
+    "initial_formatted": "$0.99",
+    "final_formatted": "$0.49"
+   },
+   "packages": [
+    1428738
+   ],
+   "package_groups": [
+    {
+     "name": "default",
+     "title": "Buy ContractVille - Japanese Furniture Pack",
+     "description": "",
+     "selection_text": "Select a purchase option",
+     "save_text": "",
+     "display_type": 0,
+     "is_recurring_subscription": "false",
+     "subs": [
+      {
+       "packageid": 1428738,
+       "percent_savings_text": "-51% ",
+       "percent_savings": 0,
+       "option_text": "ContractVille - Japanese Furniture Pack - <span class=\"discount_original_price\">$0.99</span> $0.49",
+       "option_description": "",
+       "can_get_free_license": "0",
+       "is_free_license": false,
+       "price_in_cents_with_discount": 49
+      }
+     ]
+    }
+   ],
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "categories": [
+    {
+     "id": 2,
+     "description": "Single-player"
+    },
+    {
+     "id": 1,
+     "description": "Multi-player"
+    },
+    {
+     "id": 9,
+     "description": "Co-op"
+    },
+    {
+     "id": 38,
+     "description": "Online Co-op"
+    },
+    {
+     "id": 21,
+     "description": "Downloadable Content"
+    },
+    {
+     "id": 28,
+     "description": "Full controller support"
+    },
+    {
+     "id": 23,
+     "description": "Steam Cloud"
+    },
+    {
+     "id": 62,
+     "description": "Family Sharing"
+    }
+   ],
+   "genres": [
+    {
+     "id": "4",
+     "description": "Casual"
+    },
+    {
+     "id": "23",
+     "description": "Indie"
+    },
+    {
+     "id": "28",
+     "description": "Simulation"
+    }
+   ],
+   "screenshots": [
+    {
+     "id": 0,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4075310/24269316423de2150385f731bd70cc8a0eefba5b/ss_24269316423de2150385f731bd70cc8a0eefba5b.600x338.jpg?t=1790270684",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4075310/24269316423de2150385f731bd70cc8a0eefba5b/ss_24269316423de2150385f731bd70cc8a0eefba5b.1920x1080.jpg?t=1790270684"
+    },
+    {
+     "id": 1,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4075310/4711a7ff281ce45630ed076262e7ea58c8bad17b/ss_4711a7ff281ce45630ed076262e7ea58c8bad17b.600x338.jpg?t=1790270684",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4075310/4711a7ff281ce45630ed076262e7ea58c8bad17b/ss_4711a7ff281ce45630ed076262e7ea58c8bad17b.1920x1080.jpg?t=1790270684"
+    },
+    {
+     "id": 2,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4075310/0af229a58507db3f12fcb78d1df76ddda2f00c9a/ss_0af229a58507db3f12fcb78d1df76ddda2f00c9a.600x338.jpg?t=1790270684",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4075310/0af229a58507db3f12fcb78d1df76ddda2f00c9a/ss_0af229a58507db3f12fcb78d1df76ddda2f00c9a.1920x1080.jpg?t=1790270684"
+    },
+    {
+     "id": 3,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4075310/054b679c80dd062cd843d822799a6cae473ea1c6/ss_054b679c80dd062cd843d822799a6cae473ea1c6.600x338.jpg?t=1790270684",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4075310/054b679c80dd062cd843d822799a6cae473ea1c6/ss_054b679c80dd062cd843d822799a6cae473ea1c6.1920x1080.jpg?t=1790270684"
+    },
+    {
+     "id": 4,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4075310/43dc8209775c9036b1bd633b12733a3a1d9f9412/ss_43dc8209775c9036b1bd633b12733a3a1d9f9412.600x338.jpg?t=1790270684",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4075310/43dc8209775c9036b1bd633b12733a3a1d9f9412/ss_43dc8209775c9036b1bd633b12733a3a1d9f9412.1920x1080.jpg?t=1790270684"
+    },
+    {
+     "id": 5,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4075310/488b614cddb60fb8ca513d3bfe1f8d3b9fbe111e/ss_488b614cddb60fb8ca513d3bfe1f8d3b9fbe111e.600x338.jpg?t=1790270684",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4075310/488b614cddb60fb8ca513d3bfe1f8d3b9fbe111e/ss_488b614cddb60fb8ca513d3bfe1f8d3b9fbe111e.1920x1080.jpg?t=1790270684"
+    },
+    {
+     "id": 6,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4075310/b359dea4d674b5a9836e0af5a03a602397f44fcf/ss_b359dea4d674b5a9836e0af5a03a602397f44fcf.600x338.jpg?t=1790270684",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4075310/b359dea4d674b5a9836e0af5a03a602397f44fcf/ss_b359dea4d674b5a9836e0af5a03a602397f44fcf.1920x1080.jpg?t=1790270684"
+    },
+    {
+     "id": 7,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4075310/0203262f22d18efe66626130b14ce9b878e74ab3/ss_0203262f22d18efe66626130b14ce9b878e74ab3.600x338.jpg?t=1790270684",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4075310/0203262f22d18efe66626130b14ce9b878e74ab3/ss_0203262f22d18efe66626130b14ce9b878e74ab3.1920x1080.jpg?t=1790270684"
+    },
+    {
+     "id": 8,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4075310/38d3670f7c86468c3e9cc34afd15c027acc9f5b1/ss_38d3670f7c86468c3e9cc34afd15c027acc9f5b1.600x338.jpg?t=1790270684",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4075310/38d3670f7c86468c3e9cc34afd15c027acc9f5b1/ss_38d3670f7c86468c3e9cc34afd15c027acc9f5b1.1920x1080.jpg?t=1790270684"
+    },
+    {
+     "id": 9,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4075310/b20f5199e6e60a63ab13b2322f96bcf39808aa24/ss_b20f5199e6e60a63ab13b2322f96bcf39808aa24.600x338.jpg?t=1790270684",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4075310/b20f5199e6e60a63ab13b2322f96bcf39808aa24/ss_b20f5199e6e60a63ab13b2322f96bcf39808aa24.1920x1080.jpg?t=1790270684"
+    },
+    {
+     "id": 10,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4075310/122259e24b6991a4b1c6bbada996b747d6fd5442/ss_122259e24b6991a4b1c6bbada996b747d6fd5442.600x338.jpg?t=1790270684",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4075310/122259e24b6991a4b1c6bbada996b747d6fd5442/ss_122259e24b6991a4b1c6bbada996b747d6fd5442.1920x1080.jpg?t=1790270684"
+    },
+    {
+     "id": 11,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4075310/b2b57cb2c41c676630464b0b604c94d528eb6224/ss_b2b57cb2c41c676630464b0b604c94d528eb6224.600x338.jpg?t=1790270684",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4075310/b2b57cb2c41c676630464b0b604c94d528eb6224/ss_b2b57cb2c41c676630464b0b604c94d528eb6224.1920x1080.jpg?t=1790270684"
+    }
+   ],
+   "movies": [
+    {
+     "id": 257225218,
+     "name": "Gameplay Trailer",
+     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257225218/7d254a8b5a39f76bbdfd525a27e0345c48392a91/movie_600x337.jpg?t=1761933686",
+     "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/4075310/1358594666/9e3f831aa22846ead02f1489173466e742d200f2/1761932572/dash_av1.mpd?t=1761933686",
+     "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/4075310/1358594666/9e3f831aa22846ead02f1489173466e742d200f2/1761932572/dash_h264.mpd?t=1761933686",
+     "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/4075310/1358594666/9e3f831aa22846ead02f1489173466e742d200f2/1761932572/hls_264_master.m3u8?t=1761933686",
+     "highlight": true
+    }
+   ],
+   "release_date": {
+    "coming_soon": false,
+    "date": "Oct 31, 2025"
+   },
+   "support_info": {
+    "url": "https://www.fiftyeightstudios.com/",
+    "email": "support@fiftyeightstudios.com"
+   },
+   "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/4075310?t=1790270684",
+   "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4075310/9c3a7ec5617a224e35abba2887c6a2dfe53d5bd0/page_bg_raw.jpg?t=1790270684",
+   "content_descriptors": {
+    "ids": [],
+    "notes": null
+   },
+   "ratings": {
+    "dejus": {
+     "rating_generated": "1",
+     "rating": "l",
+     "required_age": "0",
+     "banned": "0",
+     "use_age_gate": "0",
+     "descriptors": ""
+    },
+    "steam_germany": {
+     "rating_generated": "1",
+     "rating": "0",
+     "required_age": "0",
+     "banned": "0",
+     "use_age_gate": "0",
+     "descriptors": ""
+    }
+   }
+  }
+ }
+}

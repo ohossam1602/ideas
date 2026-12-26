@@ -1,0 +1,347 @@
+ADDRESS: https://nookipedia.com/wiki/Personality
+READ ON: 2026-12-25
+
+# Villager - Animal Crossing Wiki - Nookipedia
+
+(Redirected from Personality)
+
+This article is about the animal villagers found within the Animal Crossing series. For the playable human villager from Super Smash Bros., see Villager (Super Smash Bros. series). For the player character of the Animal Crossing series, see Player.
+
+A selection of villagers and special characters in Animal Crossing: New Horizons
+
+The player and several villagers in a room in Animal Crossing: New Horizons
+
+Villagers, also known as animals or residents, are the main non-playable characters in the Animal Crossing series. They are the player's neighbors scattered around the player's town, and range through a variety of different species.
+
+Each villager has a unique interior house design which they will never expand. They will gradually change out furniture in their house with placeable items they obtain, including furniture, insects, fish, fossils, and clothes. Flooring and wallpaper will also gradually be changed, although this takes a longer period of time.
+
+Villagers do most of the same activities as the player, such as fishing, fossil hunting, and bug catching.
+
+## Contents
+- 1 Interaction
+- 1.1 Mood
+- 1.1.1 Annoyance
+- 2 Characteristics
+- 2.1 Personalities
+- 3 Villager ID
+- 4 Appearances
+- 4.1 In Animal Crossing
+- 4.2 In Wild World
+- 4.3 In City Folk
+- 4.4 In New Leaf
+- 4.5 In Happy Home Designer
+- 4.6 In New Horizons
+- 5 See also
+- 6 Notes
+
+## Interaction
+
+A generic villager icon in Animal Crossing: Pocket Camp
+
+Villagers can be interacted with in various ways. The player can talk to villagers by approaching them and pressing the interact button. These conversations usually result in a line of relative dialogue, or the player receiving a request to complete. Requests uncommonly will trigger a game or small event. Interacting positively with villagers will develop the player's friendship with them.
+
+Additionally, in Animal Crossing: New Horizons, villagers will frequently talk to the player about actions they did the previous day, such as burying Bells in shining soil, upcoming events, and more. They also generally have special dialogue for their first interaction with the player during the day.
+
+Villagers will occasionally attempt to get the player's attention by eliciting a surprised Reaction and excitedly approaching the player (this is also known as a "ping" within the player community). Interacting with them in this state will produce special dialogue and requests or a notification of their imminent departure from town, giving the player an opportunity to prevent (or encourage) their move. In Animal Crossing: New Leaf, villagers in this excited state might request a new catchphrase or greeting, suggest an idea for a public works project, give or ask for an item, or could be thinking of moving out. In Animal Crossing: New Horizons, they may teach the player a Reaction.
+
+### Mood
+
+Felicity being angry in New Horizons
+
+Pietro being sad in New Horizons
+
+The mood of a villager may change depending on interactions they have with players or other villagers. The variety of mood changes that can occur depend on the game.
+
+Three moods are present in most games:
+- Happy: Happy villagers have music notes around them and sing the town tune.
+- Angry: Angry villagers make a continuous sound while they move their entire body. They will refuse any conversations the player tries to have with them.
+- Sad: Sad villagers droop somewhat, make a deep droning noise, and have a black cloud emoticon coming off of them. They also refuse any conversations.
+
+These events can trigger mood changes:
+- Conversations with other villagers, including those the player joins and those they do not.
+- In City Folk and onwards, villagers become sad or angry after falling into a pitfall.
+- Refusing favors in some games may make a villager sad.
+- Completing some favors may make a villager happy.
+
+#### Annoyance
+
+In all games, villagers can become annoyed or upset with the player. These instances will typically harm the relationship the player has with them, or result in the villager not wanting to talk to the player for awhile.
+
+The following actions can annoy a villager:
+- "Pushing" villagers by continuously walking into them for approximately eight seconds.
+- Hitting villagers with certain tools (such as the net, the toy hammer, or the axe[nb 1]) three times in a row.
+- Using the megaphone too close to a villager in New Leaf and the Nintendo Switch 2 Edition of New Horizons may startle them and consequently result in them complaining.
+- Missing a house visit at an appointed time.
+- Repeatedly talking to them too much. They may give warnings or yell at the player, and then refuse conversations for awhile.
+- In New Leaf onwards, they refuse conversations and say they are "thinking".
+
+## Characteristics
+
+Each villager has a different set of characteristics that influences their behavior, likes, and dislikes. The precise characteristics vary depending on the game. Prior to Doubutsu no Mori e+, the only characteristic villagers have is their personality. Characteristics specific to one game may be found on their corresponding game sections and pages.
+
+The following characteristics are present in most games with extra characteristics:
+- Birthday: In Doubutsu no Mori e+, villagers only have a star sign. In Wild World onwards, villagers have a birthday date.
+- Favorite style: This style preference applies primarily to clothes.
+
+Each villager also has a default clothing and umbrella that they use. This can change over time depending which items the villagers are given.
+
+### Personalities
+| Male; Lazy; Jock; Cranky; Smug, New Leaf and onwards | Female; Normal; Peppy; Snooty; Big sister, New Leaf and onwards
+
+Each villager has a personality, out of the eight (six prior to New Leaf) present in the game listed above. The personality of a villager determines what general pool of dialogue they take from, with some variations based on hobby and other individual characteristics. Personalities are separated in subpools that are exclusive to villagers of each gender.
+
+Smug and big sister were introduced in New Leaf, with the other six being present since Doubutsu no Mori.
+
+Internally in Animal Crossing: Pocket Camp, the male personalities are ordered from B1 to B4 (lazy, jock, cranky, and smug), and the female personalities are ordered from G1 to G4 (normal, peppy, snooty, and big sister). B1 to B4 likely stands for boy 1 to boy 4, while G1 to G4 likely stands for girl 1 to girl 4. Internally in Animal Crossing: New Horizons, a unique ID from 0 to 7 is associated with each personality type, giving a default sort order of lazy, jock, cranky, smug, normal, peppy, snooty, and big sister.
+
+The first six initially introduced personalities each have a similar counterpart of the other gender. This is evident in how the personalities are internally labeled in Animal Crossing: New Horizons, alongside characteristics they share:
+- Lazy (boy_normal) and normal ( girl_normal) are rather calm and about average. They are kind and easy to make friends with.
+- Jock (boy_active) and peppy (girl_active) are energetic, cheerful, and slightly overbearing. They are very enthusiastic and mean well.
+- Cranky (boy_pride) and snooty (girl_pride) are arrogant and rude, but can behave wise and caring when the player gets to know them.
+
+The two personalities introduced in Animal Crossing: New Leaf lack counterparts in the same vein:
+- Smug (boy_snobby) villagers are egotistical and sophisticated. They care strongly about being cool and trendy, but are never directly rude.
+- Big sister (girl_big_sis) villagers are laid-back free spirits who like to act tough. They lack a filter and sometimes talk rude, but prove to be kind at their core.
+
+Villagers of the same personality share the same pool of dialogue. In games that have the hobby system, hobbies have a degree of influence on their dialogue. In Animal Crossing: New Horizons, each personality has two subtypes (mostly correlated with one or two common hobbies per subtype) which have distinctive dialogue that can be encountered occasionally once the player reaches a high level of friendship with the villager.
+
+## Villager ID
+
+Nearly every character in the Animal Crossing series has an assigned "ID" which is used internally by the games to identify them. These consist of a three-letter species prefix followed by a number for villagers, or a simple three-letter abbreviation for special characters. Full lists of these IDs can be found here:
+- List of villager IDs (Animal Crossing) – List of IDs given to villagers in the system used by the first generation of games on the Nintendo 64 and GameCube (Doubutsu no Mori, Doubutsu no Mori+, Animal Crossing, and Doubutsu no Mori e+).
+- List of villager IDs – List of IDs given to villagers in the system every game in the series from Wild World onward has used. Although some are currently unknown, this system has an ID for every villager with the exception of the Doubutsu no Mori e+ promotional villagers: Nindori, Pierre, Bow, Meow, Shoukichi, and Shinabiru.
+- List of special character IDs – List of IDs given to special characters that can vary between games.
+
+The species prefixes for villagers are as follows:
+- crd Alligator [nb 2]
+- ant Anteater
+- bea Bear
+- brd Bird
+- bul Bull
+- cat Cat
+- cbr Bear cub [nb 3]
+- chn Chicken
+- cow Cow
+- der Deer
+- dog Dog
+- duk Duck
+- pbr Eagle [nb 4]
+- elp Elephant
+- flg Frog [nb 5]
+- goa Goat
+- gor Gorilla
+- ham Hamster
+- hip Hippo
+- hrs Horse
+- kal Koala
+- kgr Kangaroo
+- lon Lion
+- mnk Monkey
+- mus Mouse
+- ocp Octopus [nb 6]
+- ost Ostrich
+- pgn Penguin
+- pig Pig
+- rbt Rabbit
+- rhn Rhinoceros
+- shp Sheep
+- squ Squirrel
+- tig Tiger
+- wol Wolf
+
+Similarly, each villager personality is assigned a two-character ID, derived from their Japanese name. They are as follows:
+| Male; BO Lazy (ぼんやり, bon'yari); HA Jock (はきはき, hakihaki); KO Cranky (コワイ, kowai); ZK Smug (きざ, kiza) | Female; FU Normal (ふつう, futsū); GE Peppy (元気, genki); OT Snooty (オトナ, otona) [nb 7]; AN Big sister (姉貴, aneki)
+
+## Appearances
+
+### In Animal Crossing
+
+See also: Villagers in Animal Crossing
+
+There are six villagers in the town initially when the player moves in. The maximum number is 15, the largest in the series. Once 15 villagers have moved in, one of the existing villagers may move out without warning if certain conditions are met.
+
+Villagers have a unique role in Animal Crossing. During town events, they gather and celebrate in different areas of the town to partake in different events. Most noted is during the New Year's Eve celebrations, where they gather around the town pond (in future releases except in New Horizons, they are simply scattered around town, and have special conversations revolving around the festivities).
+
+During Camping Season, villagers may live outside in a tent or an igloo for the day, where they may give special furniture items.
+
+### In Wild World
+
+See also: Villagers in Wild World
+
+There are three villagers in the town when the player moves in. The maximum amount is eight. Although villagers do have a similar role as they do in Animal Crossing, they also have a few new features. Unlike the first game, the villagers walk at a much slower pace than the player, which is continued through Animal Crossing: City Folk.
+
+When befriended by the player, they are likely to give the player a picture of themselves as proof of their friendship. Each picture has a unique quote for each villager, which can be read when the picture is placed in the player's house and interacted with.
+
+Villagers also have a hobby that can change over time, which influences the types of requests they will ask the player.
+
+They are also competitive in Wild World, a feature unique to the game. During some conversations, they may ask the player if they want to see who can catch the biggest fish or find the rarest insect. These are games which are similar to the Fishing Tourney and Bug-Off. During these events, when two villagers meet they will not talk.
+
+There may also be rumors that two villagers are dating, which can be heard by talking to some villagers in the town gossiping or talking to one of the two villagers.
+
+The monkey species for villagers was also introduced.
+
+### In City Folk
+
+See also: Villagers in City Folk
+
+There are six villagers in the town when the player moves in. The maximum number is ten. Once ten villagers have moved in, one of the already existing villagers will attempt to move out to allow a new villager to move in.
+
+Villagers have a slightly different role than in Animal Crossing: Wild World. They no longer compete against the player, as this feature was prominent enough in Bug-Off and Fishing Tourney events. They do, however, have a new feature: playing hide-and-seek, where a group of up to three villagers hide around the town. They do not give out pictures of themselves when they become friends with the player.
+
+Villagers now talk about the glamour and style found within the city, a new area found in the game.
+
+### In New Leaf
+
+See also: Villagers in New Leaf
+
+There are five villagers in the town when the player moves in. The maximum number is ten, although the tenth villager can only move in through certain means.
+
+Villagers now have more actions. For example, they will shake trees, enter and exit stores, and will fish during the Fishing Tourney.
+
+Players can sometimes find lost items on the ground and return them to their rightful villager owners. Villagers will give the player pictures of themselves again, albeit in uncommon circumstances. Also, villagers have more expansive opinions about the player's reputation.
+
+Non-resident villagers of the player's town will be able to appear in the campsite where they can be interacted with for special dialogue and convinced to move in. They also may appear in the café in place of resident villagers. Villagers who move out of town eventually appear regularly on Main Street.
+
+Two new villager species, the deer and the hamsters, were introduced.
+
+For the first time in the series, two new personalities are introduced, one new one for each gender. For male villagers, the new personality is smug キザタイプ (Kiza Type). For female villagers, the new personality is big sister アネキタイプ (Aneki Type).
+
+### In Happy Home Designer
+
+In Animal Crossing: Happy Home Designer, villagers appear as clients, and the player designs a house for them to move in to. When visiting a house, villagers can be seen exercising, cleaning, or singing. The player can also invite villagers to the designed house. Villagers can also be seen in buildings, like the school and shops.
+
+### In New Horizons
+
+See also: Villagers in New Horizons
+
+As of version 3.0, Animal Crossing: New Horizons features 417 villagers, including all the villagers in Series 1-4 of Animal Crossing amiibo cards (333 characters), the 50 villagers of the New Leaf – Welcome amiibo series of amiibo cards, the 6 Sanrio villagers, two of the Splatoon villagers, 3 returning from Doubutsu no Mori, 1 returning from Animal Crossing, 4 returning from Doubutsu no Mori e+, and 18 new villagers to the series.
+
+The player arrives at the deserted island with two other villagers, the fewest starting villagers of any game in the series. These villagers are always one jock villager and one big sister villager, out of a total of 83 possible starting villagers. Three additional villagers can move in after meeting certain criteria, one at a time. Those villagers are a lazy villager, a peppy villager, and a normal villager. Then up to five more (at least one of which will be smug), for a maximum of ten, can be moved in either via the campsite, which can be built once the Resident Services center is upgraded from a tent into a building, through further Mystery Tours, or by inviting them from another player's town.
+
+Villagers have even more interactivity and actions than in New Leaf. They can sometimes be seen in their homes, working on a DIY recipe, and they will share it with the player when talked to, even if the player already has that particular recipe. The 2.0 Free Update also made it possible to have villagers invite the player to their house, ask the player for an invitation to the latter's house, or enter the player's house for a random visit. Villagers can make comments about furniture when the player interacts with it, play a minigame with the player ("High Card, Low Card"), and offer them gifts as a thank you for their visit.
+
+Villagers can be seen attempting to catch bugs, along with the fishing they did in New Leaf, but they still will not catch either of them (they will only approach bugs with their nets ready and let them escape, or swing and fail, and hold their fishing rods above bodies of water without a line cast into them). They may also perform a variety of other actions such as eating and drinking, sprinting, exercising (including stretches, yoga, and lifting dumbbells), reading books, examining objects with a magnifying glass, or singing to themselves. If music is playing on a nearby music player, villagers may even sing along to the song. While many of these activities can be performed by any villager, each villager has a primary hobby distinct from their personality, which leads to certain preferred activities. If a player is visiting the host player's island, all of the villager's actions will be limited to walking to a designated area, idling, and repeating. However, villagers working on DIY recipes, villagers moving in or out, and villagers celebrating another villager's birthday will continue to do so. Additionally, it is not possible for the visiting player to enter a villager's house if they are sick.
+
+New to this game, after the player has annoyed a villager, they can apologize to them if talked to enough times while angry or sad, in which doing so results in the villager easily forgiving them.
+
+Many returning villagers have new default apparel, and for the first time, wear clothing with sleeves. In previous games, when wearing shirts or dresses which would have sleeves when worn by the player, the sleeves would not appear on the villager, leaving their arms bare.
+
+## See also
+- List of villagers
+- List of islanders
+- List of villager names in other languages
+
+## Notes
+- ↑ In first generation games only
+- ↑ "crocodile", which the Japanese word "Wani" is interchangeable with
+- ↑ "child bear"
+- ↑ Mis-romanization of "big bird"
+- ↑ Mis-romanization of "frog"
+- ↑ oct prior to Pocket Camp
+- ↑ TA for タカビー, takabī prior to New Leaf
+| Gameplay elements
+
+| Player | Player; Mayor; Catalog; Catch quotes; Hairstyle; Passport; Pockets; Photo; Reaction; Reputation; Resident Representative; Skin tone; Tool; Town Pass Card |
+| Town | Town/island; Hemisphere; Amenities; Animal tracks; Rebuild the town; Acres; Objects; Public works projects; Town fund; Town initiative; Town ordinance; Lost and found; Group
+| Life | House; Happy Home Academy; Balloon; Event; Fêng shui; Home loan; Letter; Luck; NookPhone; Savings
+| Activities | Badges; Bug catching; Constellation; Designing; Fishing; Mystery Island Tour; Stalk Market; Swimming; Tour (Tortimer Island)
+| Character AI | Villager; Starting villager; Special character; Catchphrase; Compatibility; Conversation; Drama; Friendship; Hobbies; Nickname; Personality; Scrapbook Memory; Star sign
+| Minigames | NES games; Doubutsu no Mori e+: Doubutsu-tachi to Asobou!; Desert Island Escape; Animal Crossing Puzzle League
+| Currencies | Bells; Caps; Leaf Tickets; Leaf Tokens; Hotel Tickets; Medals; MEOW Coupons; Nook Miles; Play Coins; Poki; Vouchers
+| Vehicles | Bus; Camper; RV; Taxi; Train; Transportation
+| Cheating | Cheating device; Glitch; Gameplay modification; Seeds; Time travel
+| Other | Fourth Wall; NookLink; QR code; Reset; Secret Code; Transfer
+| Multiplayer • Situations • Category
+| Species
+
+| Villagers
+
+| | Alligator
+| | Anteater
+| | Bear
+| | Bear cub
+| | Bird
+| | Bull
+| | Cat
+| | Chicken
+| | Cow
+| | Deer
+| | Dog
+| | Duck
+| | Eagle
+| | Elephant
+| | Frog
+| | Goat
+| | Gorilla
+| | Hamster
+| | Hippo
+| | Horse
+| | Kangaroo
+| | Koala
+| | Lion
+| | Monkey
+| | Mouse
+| | Octopus
+| | Ostrich
+| | Penguin
+| | Pig
+| | Rabbit
+| | Rhinoceros
+| | Sheep
+| | Squirrel
+| | Tiger
+| | Wolf
+| Special characters
+
+| | Alpaca
+| | Axolotl
+| | Beaver
+| | Boar
+| | Camel
+| | Chameleon
+| | Dodo
+| | Fox
+| | Frill-necked lizard
+| | Fur seal
+| | Giraffe
+| | Gray langur
+| | Gyroid
+| | Hedgehog
+| | Human
+| | Manatee
+| | Mole
+| | Otter
+| | Owl
+| | Panther
+| | Peacock
+| | Pelican
+| | Pigeon
+| | Raccoon
+| | Reindeer
+| | Seagull
+| | Skunk
+| | Sloth
+| | Snow
+| | Tapir
+| | Tortoise
+| | Turkey
+| | Turtle
+| | Walrus
+| Category • Project
+| Villager personalities
+
+| Male
+
+| | Cranky
+| | Jock
+| | Lazy
+| | Smug
+| Female
+
+| | Normal
+| | Peppy
+| | Snooty
+| | Big sister
+| Category • Project
+
+Retrieved from "https://nookipedia.com/w/index.php?title=Villager&oldid=1254516#Personalities"

@@ -1,0 +1,22 @@
+# patterns for the praise themes of file 08 (a key, then the pattern)
+T={
+'drinks':r"recipe|own (coffee|drink|menu)|custom(i[sz]e|i[sz]ing|i[sz]able)? (your |the |own )?(coffee|drink)|(creat|design|mix|invent|mak)(e|ing|ed)? (your |my |their |own |new |weird |custom )*(coffee|drink)s?|mayo|coffee (editor|maker|creator|designer|creation)|drink (editor|designer|creator|creation)|(any|whatever) (drink|coffee|combination)|\bDIY\b|brew(ing)? (your )?own|concoct|特调|调制|配比|组合|オリジナル|ブレンド|조합|сочетани|配方|调配|自己(设计|调|做|搭配)|蛋黄酱|レシピ|레시피|마요|рецепт|напит|майонез|Rezept|(Kaffee|Getränk).{0,25}(kreier|misch|erstell)|receita|receta|recette|przepis|tarif",
+'calm':r"relax|\bcosy|\bcozy|\bchill\b|calm|soothing|放松|治愈|悠闲|轻松|まったり|癒|힐링|расслаб|уют|entspann|gemütlich|relaja|relaxan|détend|détente|relaks|odpręż|rahatlat",
+'campaign':r"campaign|mission|tutorial|story mode|剧情|关卡|任务|教程|战役|キャンペーン|チュートリアル|미션|캠페인|튜토리얼|кампани|обучени|мисси|Kampagne|campanha|campaña|campagne|kampani|samouczek|görev",
+'decor':r"customi[sz]\w* (your|the|my)? ?(own )?(shop|cafe|café|store|coffee ?shop)|design (your|the|my|a) (own )?(shop|cafe|café|store|coffee ?shop)|\binterior|decorat|furniture|furnish|装修|装饰|布置|家具|内装|飾|インテリア|인테리어|꾸미|декор|интерьер|обставл|Einrichtung|einricht|dekor|decora|décor|aménag|wystrój",
+'places':r"location|scenario|underwater|under the sea|siberia|\btrain\b|tokyo|paris|london|sydney|\brome\b|\bmoon\b|new york|场景|地点|地图|水下|海底|西伯利亚|巴黎|伦敦|东京|月球|罗马|東京|パリ|ロンドン|ステージ|장소|지하철|локац|Standort|Schauplatz|\bOrte\b|lugares|locais|lieux|miejsc",
+'looks':r"graphic|visual|art style|beautiful|gorgeous|detail|画面|画风|美术|细节|建模|グラフィック|그래픽|график|Grafik|gráfic|graphis|görsel",
+'humour':r"funny|hilarious|humou?r|\blol\b|laugh|\bjoke|silly|好笑|搞笑|幽默|整活|面白|笑える|ユーモア|웃기|юмор|смешн|прикол|lustig|witzig|gracios|engraçad|drôle|zabawn|komik|pigeon|鸽子|mayo|蛋黄酱",
+'time':r"addict|hours (went|flew|passed)|lost track|time fl(ies|ew)|without (even )?(reali[sz]|notic)|one more (day|turn)|上瘾|沉迷|停不下来|时间过得|不知不觉|ハマ|時間を忘|時間が溶|중독|시간 가는|затянул|затягива|оторва|залип|süchtig|Zeit verg|adict|viciant|accro|wciąg|bağımlı",
+'latte':r"latte.{0,3}art|拉花|ラテアート|라떼 ?아트|латте.?арт",
+'groups':r"(different|various) (people |customer |social )?(groups|types of (people|customers))|demographic|target (group|audience)|customer (groups|types)|people groups|Zielgruppe|Kundengruppe|客層|客层|손님층|고객층|групп\w* (посетител|клиент|людей)|preference|(customer|guest|group|client)s?.{0,25}(taste|demand|want|like|need)|客户群|群体|(顾客|客人|客户).{0,8}(喜好|需求|口味|偏好)|好み|손님|고객|취향|предпочтени|посетител|Vorlieben|Kundenw|Geschmäcker|preferencias|preferências|préférences|preferencj",
+'staff':r"staff|employee|barista|worker|schedule|shift|员工|店员|雇员|排班|咖啡师|従業員|スタッフ|シフト|직원|알바|сотрудник|персонал|бариста|Mitarbeiter|Angestellte|Schicht|emplead|funcionári|employé|pracowni|çalışan|personel",
+'animals':r"\bpets?\b|\bdogs?\b|\bcats?\b|pigeon|animal|flamingo|duck|鸽|狗|猫|宠物|动物|犬|ペット|動物|ハト|고양이|강아지|동물|비둘기|питом|животн|голуб|собак|кошк|Haustier|\bHunde?\b|Katze|Taube|mascota|animais|animaux|zwierz|hayvan",
+'team':r"\bdevs?\b|developer|update|开发者|制作组|制作者|更新|开发商|開発|アップデート|개발자|업데이트|разработчик|обновлени|Entwickler|desarrollador|desenvolvedor|développeur|deweloper|geliştirici",
+'nostalgia':r"nostalg|reminds? me|pizza connection|rollercoaster|roller coaster|the sims|papa'?s|old.school|怀旧|小时候|懐かし|추억|ностальг|erinnert|przypomina|nostalj",
+'worth':r"worth|on sale|discount|cheap|划算|打折|史低|值得|便宜|お得|セール|할인|가성비|скидк|распродаж|Angebot|promoção|soldes|promocj|indirim",
+'late':r"\bshort\b|lack of (depth|content|variety)|limited (content|depth|replay)|run(s)? out of|only (10|ten) (levels|missions|maps)|耐玩|内容(较|有点|偏)?(不足|单薄)|体量|ボリューム|볼륨|\bkurz\b|curto|corto|krótk|court\b|repetiti|boring|bored|gets old|nothing (left )?to do|too short|short (game|campaign)|late.?game|end.?game|lacks? (depth|content)|more content|重复|单调|无聊|后期|内容少|内容太少|流程短|太短|単調|飽き|後半|지루|반복|콘텐츠|скучн|однообраз|надоед|мало контента|коротк|langweil|eintönig|wenig Inhalt|repetitivo|aburrid|ennuy|répétitif|monoton|nudn|sıkıcı",
+'sale':r"\bsales?\b|discount|half price|lower price|price (drop|cut)|打折|折扣|史低|特价|降价|セール|割引|할인|скидк|распродаж|im Angebot|Rabatt|reduziert|\bpromo|oferta|soldes|indirim|sconto|saldi",
+'thieves':r"thief|thieves|burglar|robber|security guard|\bguards?\b|小偷|保安|盗|泥棒|警備|도둑|경비|\bвор(ы|а|ов)?\b|охран|Dieb|Wachmann|Security|ladr|segurança|voleur|złodzie|ochron|hırsız",
+'trend':r"trend|趋势|潮流|流行|トレンド|트렌드|유행|тренд|tendenc|tendance",
+}

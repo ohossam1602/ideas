@@ -1,0 +1,121 @@
+ADDRESS: https://gamedeveloper.com/design/video-how-i-slime-rancher-i-devs-used-constraints-to-aid-in-design
+READ ON: 2026-12-25
+
+# Video: How Slime Rancher devs used constraints to aid in design
+
+- Design
+- News
+
+# Video: How Slime Rancher devs used constraints to aid in design
+
+In this 2017 GDC postmortem, Monomi Park's Nick Popovich discusses the development history of Slime Rancher and how it was managed during its first year of early access.
+
+Game Developer,Staff
+January 22, 2018
+
+schedule2 Min Read
+
+expand_content
+
+"There was a bug in Oblivion that allowed you to put a mundane object into a bow and shoot infinite amounts of that into the environment and break it," explains Monomi Park's Nick Popovich. "You could do that with melons. I always thought that was hilarious. You could do a bunch of silly things with it." This bug would eventually inspire a game about wrangling slimes.
+
+In this 2017 GDC postmortem, Popovich discusses the development history of Slime Rancher and how it was managed during its first year of early access.
+
+Popovich goes into how Slime Rancher was developed, what the prototyping process was like, and the constraints the team encountered during the early stages of development. He describes how the constraints were used to make design decisions. "I can't animate for a damn," he admits. "so we used limbless slimes as the central actors in our game."
+
+Designers interested in hearing about the development of Slime Rancher can now watch the talk completely free via the official GDC YouTube channel!
+
+# About the GDC Vault
+
+In addition to this presentation, the GDC Vault and its accompanying YouTube channel offers numerous other free videos, audio recordings, and slides from many of the recent Game Developers Conference events, and the service offers even more members-only content for GDC Vault subscribers.
+
+Those who purchased All Access passes to recent events like GDC or VRDC already have full access to GDC Vault, and interested parties can apply for the individual subscription via a GDC Vault subscription page. Group subscriptions are also available: game-related schools and development studios who sign up for GDC Vault Studio Subscriptions can receive access for their entire office or company by contacting staff via the GDC Vault group subscription page. Finally, current subscribers with access issues can contact GDC Vault technical support.
+
+Gamasutra and GDC are sibling organizations under parent UBM Americas.
+
+## About the Author
+
+Game Developer
+
+Staff
+
+See more from Game Developerchevron_right
+
+## Daily news, dev blogs, and stories from Game Developer straight to your inbox
+
+### Latest News
+More Newschevron_right
+
+Business
+
+Steam tightens rules around third-party events, eliminates Next Fest replacementsSteam tightens rules around third-party events, eliminates Next Fest replacements
+
+byImran Khan
+
+Dec 22, 2026
+
+2 Min Read
+
+More News
+
+Keep up with the latest News, Interviews, and Talk Coverage from GDC Festival of Gaming right here on Game Developer
+
+READ ON
+
+podcasts
+Latest Podcasts
+
+GDC Side Quest - What Wordle and Connections Taught the New York Times about making Crossplay
+Dec 24, 2026
+
+End-of-year reflections on 2026, ft. Mark DeLoura
+Dec 11, 2026
+
+Is Control Resonant's protagonist a 'sad wet man?' ft. Mikael Kasurinen
+Nov 20, 2026
+
+Development secrets of Dressmaker, ft. Ruan Rothmann & Sara Laubscher
+Nov 13, 2026
+
+A second 2026 State of the Game Industry survey? It can happen! ft. Beth Elderkin & Imran Khan
+Nov 12, 2026
+
+See allchevron_right
+
+### Game Developer Collective
+Morechevron_right
+
+Business
+
+Games that sell DLC and in-app purchases appear to benefit most from subscription servicesGames that sell DLC and in-app purchases appear to benefit most from subscription services
+
+byBryant Francis
+
+Jan 27, 2026
+
+3 Min Read
+
+Business
+
+Devs are more worried than ever that generative AI will lower the quality of gamesDevs are more worried than ever that generative AI will lower the quality of games
+
+byBryant Francis
+
+Sep 16, 2025
+
+4 Min Read
+
+More
+
+### Game Design & Marketing Highlights
+See Morechevron_right
+
+Mobilepodcasts
+
+GDC Side Quest - What Wordle and Connections Taught the New York Times about making CrossplayGDC Side Quest - What Wordle and Connections Taught the New York Times about making Crossplay
+
+Business
+
+Steam tightens rules around third-party events, eliminates Next Fest replacementsSteam tightens rules around third-party events, eliminates Next Fest replacements
+
+See More

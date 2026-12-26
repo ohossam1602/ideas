@@ -1,0 +1,49 @@
+ADDRESS: https://gameskeys.net/electrician-simulator-controls-guide/
+READ ON: 2026-12-25
+
+# Electrician Simulator – Controls Guide – GamesKeys.net
+
+# Electrician Simulator – Controls Guide
+
+Jan 23, 2024
+
+—
+
+by
+
+john
+
+in Controls
+
+Electrician Simulator is a simulation game that allows players to start with small jobs and progress to very large and complicated installations. Players must go through the process of providing power to their homes or workshops. The various types of jobs will keep you on your toes while you learn about the basic rules of providing power in this type of setting – there’s even a bonus level where you can repair appliances!
+
+In this guide, you’ll find all the Controls to play Electrician Simulator.
+| Actions | Keys | Description
+| Forward | W | Press W to Move Forward
+| Backward | S | Press S to Move Backward
+| Left | A | Press A to Move Left
+| Right | D | Press D to Move Right
+| Sprint | Shift | Press Shift to Sprint
+| Crouch | Ctrl | Press Ctrl to Crouch
+| Jump | Spacebar | Press Spacebar to Jump
+| Interact | Left Mouse Button | Press Left Mouse Button to Interact
+| Interact Second Button | Right Mouse Button | Press Right Mouse Button to Interact Second Button
+| Open Inventory | I | Press I to Open Inventory
+| Flashlight | T | Press T to Open Flashlight
+| Show Cables | U | Press U to Show Cables
+| Place Cables at the Right Angle | R | Press R to Place Cables at the Right Angle
+| Delete Item | X | Press X to Delete Item
+| Add to Inventory | E | Press E to Add to Inventory
+| Return | Right Mouse Button | Press Right Mouse Button to Return
+| Return | Backspace | Press Backspace to Return
+| Rotate | Right Mouse Button | Press Right Mouse Button to Rotate
+| Next Equipment Slot | ] | Press ] to Next Equipment Slot
+| Previous Equipment Slot | [ | Press [ to Previous Equipment Slot
+| Slot One | 1 | Press 1 to Open Slot One
+| Slot Two | 2 | Press 2 to Open Slot Two
+| Slot Three | 3 | Press 3 to Open Slot Three
+| Change Mode | Tab | Press Tab to Change Mode
+
+## Comments
+
+### Leave a Reply Cancel reply

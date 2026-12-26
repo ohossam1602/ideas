@@ -1,0 +1,201 @@
+ADDRESS: https://store.steampowered.com/api/appdetails?appids=584095&cc=us&l=english
+READ ON: 2026-12-25
+
+{
+ "584095": {
+  "success": true,
+  "data": {
+   "type": "dlc",
+   "name": "Little Nightmares The Depths DLC",
+   "steam_appid": 584095,
+   "required_age": 0,
+   "is_free": false,
+   "controller_support": "full",
+   "detailed_description": "Others lead the escape but the Kid drops down into the Depths of the Maw. Little does he know that this murky place is home to The Granny - abandoned to decay and rage she will let no-one go. He must struggle on if he wants to survive, leap from floating debris to avoid being pulled into the treacherous waters, and find a way to create a path through the depths.",
+   "about_the_game": "Others lead the escape but the Kid drops down into the Depths of the Maw. Little does he know that this murky place is home to The Granny - abandoned to decay and rage she will let no-one go. He must struggle on if he wants to survive, leap from floating debris to avoid being pulled into the treacherous waters, and find a way to create a path through the depths.",
+   "short_description": "Others lead the escape but the Kid drops down into the Depths of the Maw.",
+   "fullgame": {
+    "appid": "424840",
+    "name": "Little Nightmares"
+   },
+   "supported_languages": "English, French, Italian, German, Spanish - Spain, Korean, Polish, Portuguese - Brazil, Russian, Swedish, Traditional Chinese, Japanese",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/584095/header.jpg?t=1519315576",
+   "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/584095/capsule_231x87.jpg?t=1519315576",
+   "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/584095/capsule_184x69.jpg?t=1519315576",
+   "website": "http://www.little-nightmares.com",
+   "pc_requirements": {
+    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li><strong>OS *:</strong>  Windows 7, 64-bit<br></li><li><strong>Processor:</strong>  Intel CPU Core i3<br></li><li><strong>Memory:</strong> 4 GB RAM<br></li><li><strong>Graphics:</strong> Nvidia GTX 460<br></li><li><strong>DirectX:</strong> Version 11<br></li><li><strong>Network:</strong> Broadband Internet connection<br></li><li><strong>Additional Notes:</strong> SSE4.2 required</li></ul>",
+    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li><strong>OS *:</strong>  Windows 7, 64-bit<br></li><li><strong>Processor:</strong>  Intel CPU Core i7<br></li><li><strong>Memory:</strong> 8 GB RAM<br></li><li><strong>Graphics:</strong>  Nvidia GPU GeForce GTX 660<br></li><li><strong>DirectX:</strong> Version 11<br></li><li><strong>Network:</strong> Broadband Internet connection<br></li><li><strong>Additional Notes:</strong> SSE4.2 required</li></ul>"
+   },
+   "mac_requirements": [],
+   "linux_requirements": [],
+   "legal_notice": "Little Nightmares™ & ©BANDAI NAMCO Entertainment Europe.<br />\r\nUnreal, Unreal Engine, the circle-U logo and the Powered by Unreal Engine logo are trademarks or registered trademarks of Epic Games, Inc. in the United States and elsewhere.",
+   "developers": [
+    "Tarsier Studios"
+   ],
+   "publishers": [
+    "BANDAI NAMCO Entertainement"
+   ],
+   "price_overview": {
+    "currency": "USD",
+    "initial": 399,
+    "final": 99,
+    "discount_percent": 75,
+    "initial_formatted": "$3.99",
+    "final_formatted": "$0.99"
+   },
+   "packages": [
+    150391
+   ],
+   "package_groups": [
+    {
+     "name": "default",
+     "title": "Buy Little Nightmares The Depths DLC",
+     "description": "",
+     "selection_text": "Select a purchase option",
+     "save_text": "",
+     "display_type": 0,
+     "is_recurring_subscription": "false",
+     "subs": [
+      {
+       "packageid": 150391,
+       "percent_savings_text": "-75% ",
+       "percent_savings": 0,
+       "option_text": "Little Nightmares - The Depths - <span class=\"discount_original_price\">$3.99</span> $0.99",
+       "option_description": "",
+       "can_get_free_license": "0",
+       "is_free_license": false,
+       "price_in_cents_with_discount": 99
+      }
+     ]
+    }
+   ],
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "categories": [
+    {
+     "id": 2,
+     "description": "Single-player"
+    },
+    {
+     "id": 21,
+     "description": "Downloadable Content"
+    },
+    {
+     "id": 22,
+     "description": "Steam Achievements"
+    },
+    {
+     "id": 28,
+     "description": "Full controller support"
+    },
+    {
+     "id": 23,
+     "description": "Steam Cloud"
+    },
+    {
+     "id": 62,
+     "description": "Family Sharing"
+    }
+   ],
+   "genres": [
+    {
+     "id": "25",
+     "description": "Adventure"
+    }
+   ],
+   "screenshots": [
+    {
+     "id": 0,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/584095/ss_f4638ca564c68f1fb2cf4a9d186c93fb58854f94.600x338.jpg?t=1519315576",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/584095/ss_f4638ca564c68f1fb2cf4a9d186c93fb58854f94.1920x1080.jpg?t=1519315576"
+    },
+    {
+     "id": 1,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/584095/ss_9ae3cd2aaf393bcb57c424fa0abafe4cefdc7a1f.600x338.jpg?t=1519315576",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/584095/ss_9ae3cd2aaf393bcb57c424fa0abafe4cefdc7a1f.1920x1080.jpg?t=1519315576"
+    },
+    {
+     "id": 2,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/584095/ss_e108ff3684ac9dfeeeaa92085af4c4bd57743c2a.600x338.jpg?t=1519315576",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/584095/ss_e108ff3684ac9dfeeeaa92085af4c4bd57743c2a.1920x1080.jpg?t=1519315576"
+    }
+   ],
+   "movies": [
+    {
+     "id": 256690124,
+     "name": "DLC1 TRAILER ESRB",
+     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256690124/movie.293x165.jpg?t=1499958696",
+     "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/584095/113393/3f05829ee332c94ec3512de3aecfe36453bf577c/1750555969/dash_av1.mpd?t=1499958696",
+     "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/584095/113393/3f05829ee332c94ec3512de3aecfe36453bf577c/1750555969/dash_h264.mpd?t=1499958696",
+     "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/584095/113393/3f05829ee332c94ec3512de3aecfe36453bf577c/1750555969/hls_264_master.m3u8?t=1499958696",
+     "highlight": true
+    }
+   ],
+   "recommendations": {
+    "total": 693
+   },
+   "release_date": {
+    "coming_soon": false,
+    "date": "Jul 6, 2017"
+   },
+   "support_info": {
+    "url": "http://www.bandainamcogames.com/",
+    "email": ""
+   },
+   "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/584095?t=1519315576",
+   "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/584095/page_bg_raw.jpg?t=1519315576",
+   "content_descriptors": {
+    "ids": [],
+    "notes": null
+   },
+   "ratings": {
+    "cero": {
+     "rating": "c",
+     "descriptors": "暴力, 恐怖, 犯罪"
+    },
+    "esrb": {
+     "rating": "t",
+     "descriptors": "Blood\r\nViolence"
+    },
+    "pegi": {
+     "rating": "16",
+     "descriptors": "Violence"
+    },
+    "usk": {
+     "rating": "12"
+    },
+    "oflc": {
+     "rating": "m",
+     "descriptors": "Horror themes"
+    },
+    "nzoflc": {
+     "rating": "m",
+     "descriptors": "Horror themes"
+    },
+    "kgrb": {
+     "rating": "15",
+     "descriptors": "Fear Expression"
+    },
+    "dejus": {
+     "rating": "14",
+     "descriptors": "Violência, Drogas Lícitas, Conteúdo Impactante"
+    },
+    "fpb": {
+     "rating": "13",
+     "descriptors": "Horror"
+    },
+    "csrr": {
+     "rating": "C15",
+     "descriptors": "Horror"
+    },
+    "crl": {
+     "rating": "16"
+    }
+   }
+  }
+ }
+}

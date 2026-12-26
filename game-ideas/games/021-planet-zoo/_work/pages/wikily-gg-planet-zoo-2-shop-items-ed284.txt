@@ -1,0 +1,248 @@
+ADDRESS: https://wikily.gg/planet-zoo-2/shop-items
+READ ON: 2026-12-25
+
+# Food, Drinks and Souvenirs Prices | Planet Zoo 2 WikiWikilyWikily
+
+# Food, Drinks and Souvenirs
+
+Food, drinks, restaurant meals and souvenirs sold in the zoo, with price, unit cost, profit per unit and the effect on each guest need: + satisfies the need, - makes it worse.
+
+74 food and drink items
+
+19 souvenirs and guest items
+
+Type
+
+Sold at
+
+Allergens
+
+93 entries
+
+A Moment's PeaceGuest serviceAdoption Pack CheapSouvenirAdoption Pack ExpensiveSouvenirAdoption Pack NormalSouvenir
+
+AmericanoDrink
+
+Animal BalloonsSouvenir
+
+Audio GuideGuest item
+
+BalloonsSouvenir
+
+Bean BurritoFood
+
+Bean Loaded ChipsFood
+
+Bean Rice SaladFood
+
+Blueberry MuffinFood
+
+Boost JuiceDrink
+
+Bunless Hot Dog & ChipsFood
+
+BurgerFood
+
+Burger Loaded ChipsFood
+
+CappuccinoDrink
+
+CapsSouvenir
+
+Caramel LatteDrink
+
+Cheese BurgerFood
+
+Cheese Pizza SliceFood
+
+Cheesy DogFood
+
+Chilli DogFood
+
+Cloudy Sparkling LemonadeDrink
+
+Club SandwichRestaurant meal
+
+Cola-lightDrink
+
+CroissantFood
+
+CupcakeFood
+
+Doughnut BitesFood
+
+Doughnut FriesFood
+
+EspressoDrink
+
+FrappeDrink
+
+Fruit JuiceDrink
+
+Fruit SmoothieDrink
+
+Fruit WaterDrink
+
+FruitshakeDrink
+
+Gluten-Free BurgerFood
+
+Gluten-Free Hot DogFood
+
+Gluten-Free LasagnaRestaurant meal
+
+Greek SaladFood
+
+GulpeeDrink
+
+Gulpee EnergyDrink
+
+Gulpee FreshDrink
+
+Gulpee GuavaDrink
+
+Gulpee LemonadeDrink
+
+Hot DogFood
+
+Ice Cream ConeFood
+
+Ice Cream Lite ConeFood
+
+Ice Cream Lite TubFood
+
+Ice Cream TubFood
+
+Iced Jelly DonutFood
+
+Jackfruit Poke BowlFood
+
+Jelly DoughnutFood
+
+JigsawsSouvenir
+
+Key RingSouvenir
+
+Large SlushieDrink
+
+Large Twist SlushieDrink
+
+Lightspeed SodaDrink
+
+Loaded shakeDrink
+
+Luxe BurgerFood
+
+MasksSouvenir
+
+MilkshakeDrink
+
+MochaDrink
+
+Mochi Ice Cream BitesFood
+
+MugsSouvenir
+
+No Cheese Meaty Pizza SliceFood
+
+Pain au ChocolatFood
+
+Pepperoni Pizza SliceFood
+
+PlushiesSouvenir
+
+PostersSouvenir
+
+Pulled Shiitake SaladFood
+
+Raspberry LemonadeDrink
+
+Small SlushieDrink
+
+Small Twist SlushieDrink
+
+SocksSouvenir
+
+Sparkling Flavoured WaterDrink
+
+StatuesSouvenir
+
+Sugar-Free CookiesFood
+
+Sugar-Free DoughnutFood
+
+Super SaladRestaurant meal
+
+Super SmoothieDrink
+
+T-shirtsSouvenir
+
+ThickshakeDrink
+
+Tofu BurritoFood
+
+Tofu Crunch SaladFood
+
+Tote BagsSouvenir
+
+Triple Twist SlushieDrink
+
+UmbrellasGuest item
+
+Vegan Pizza SliceFood
+
+Vegetable CurryRestaurant meal
+
+Veggie BurgerFood
+
+Veggie Cheese BurgerFood
+
+Veggie Pizza SliceFood
+
+Guest serviceA Moment's PeaceGuest service
+
+Sold at
+
+Toilet Block
+
+Open page
+
+## Food and drink compared
+| Vegetable Curry | Restaurant Kitchen | 24.75 | 20.10 | +0.80 | +0.80 | +0.15 | +0.10 | -0.30
+| Club Sandwich | Restaurant Kitchen | 24.75 | 20.10 | +0.80 | +0.80 | +0.15 | +0.10 | -0.30
+| Super Salad | Restaurant Kitchen | 24.75 | 20.10 | +0.80 | +0.80 | +0.15 | +0.10 | -0.30
+| Gluten-Free Lasagna | Restaurant Kitchen | 24.75 | 20.10 | +0.80 | +0.80 | +0.15 | +0.10 | -0.30
+
+| Luxe Burger | Chief Beef | 17.80 | 13.60 | +0.85 | -0.15 | +0.30 | +0.20 | -0.15
+| Chilli Dog | Hotdog Squad | 17.00 | 12.80 | +0.85 | -0.15 | +0.30 | +0.20 | -0.15
+| Cheesy Dog | Hotdog Squad | 15.20 | 11.40 | +0.80 | -0.10 | +0.25 | +0.15 | -0.15
+| Pepperoni Pizza Slice | Toucan Eat | 15.20 | 11.40 | +0.85 | -0.10 | +0.20 | +0.20 | -0.20
+
+| Cheese Burger | Chief Beef | 15.20 | 11.40 | +0.80 | -0.10 | +0.25 | +0.15 | -0.15
+| Tofu Burrito | Viva La Vegan | 15.00 | 11.00 | +0.80 | -0.05 | +0.20 | +0.15 | -0.10
+| Veggie Cheese Burger | Chief Leaf | 14.40 | 10.60 | +0.80 | -0.10 | +0.25 | +0.15 | -0.15
+| Loaded shake | Cosmic Cow Milkshakes | 13.90 | 10.30 | 0.00 | +0.70 | +0.25 | +0.20 | -0.25
+
+| Bean Burrito | Viva La Vegan | 13.70 | 9.90 | +0.85 | -0.10 | +0.20 | +0.15 | -0.15
+| Burger Loaded Chips | Chief Beef | 13.20 | 9.60 | +0.85 | -0.20 | +0.25 | +0.15 | -0.15
+| Mochi Ice Cream Bites | Gelato Bros | 13.20 | 9.60 | +0.60 | +0.10 | +0.20 | +0.15 | -0.15
+| Veggie Pizza Slice | Toucan Eat | 13.20 | 9.60 | +0.80 | -0.10 | +0.20 | +0.10 | -0.10
+
+| Bunless Hot Dog & Chips | Hotdog Squad | 13.20 | 9.60 | +0.85 | -0.20 | +0.25 | +0.15 | -0.15
+| No Cheese Meaty Pizza Slice | Toucan Eat | 13.20 | 9.60 | +0.75 | -0.15 | +0.20 | +0.15 | -0.05
+| Ice Cream Cone | Gelato Bros | 12.70 | 9.30 | +0.60 | +0.05 | +0.20 | +0.15 | -0.15
+| Bean Loaded Chips | Viva La Vegan | 13.00 | 9.20 | +0.85 | -0.15 | +0.25 | +0.20 | -0.20
+
+Entries: 74 · Page 1 of 4
+
+## Related pages
+
+### Shops and Facilities
+
+Build cost, building options, items, capacity and requirements of every shop and facility.
+
+### Transport Rides
+
+Seats, cars, speeds, vehicle limit and track building limits of every transport ride.
+
+Join the creator communityThe people who build the Planet Zoo 2 wiki are on our Discord. Ask questions, suggest pages or help build it with us.Join Discord (opens Discord in a new tab)

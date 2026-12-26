@@ -1,0 +1,284 @@
+ADDRESS: https://en.wikipedia.org/wiki/Palworld
+READ ON: 2026-12-25
+
+# Palworld - Wikipedia
+
+From Wikipedia, the free encyclopedia
+
+2026 video game
+
+2026 video game
+| Palworld
+| Promotional art
+| Developer | Pocketpair
+| Publisher | Pocketpair
+| Director | Takuro Mizobe
+| Producer | Takuro Mizobe
+| Designer | Kotaro Suzuki
+| Programmer | Hiroto Matsutani
+| Artist | Daiki Kizu
+| Composer | Tatsuya Yano
+| Engine | Unreal Engine 5
+| Platforms | Windows; Xbox One; Xbox Series X/S; PlayStation 5; macOS
+| Release | July 10, 2026
+| Genres | Survival, monster-taming
+| Modes | Single-player, multiplayer
+
+Palworld[a] is a monster-taming survival game created and published by Japanese developer Pocketpair. It was announced in 2021 and launched through early access for Windows, Xbox One, and Xbox Series X/S in January 2024, and for the PlayStation 5 in September 2024. The game was fully released on July 10, 2026.
+
+The game is set in an open world populated with animal-like creatures called "Pals", which players can battle and capture to use for base building, traversal, and combat. Players may also assign the Pals to bases where they will automatically complete tasks for the player. Palworld can be played either solo or online with up to 32 players on one server.
+
+The game's premise, which involves using firearms and equipping Pals with them, has earned it the nickname "Pokémon with guns". Other elements, such as using Pals for food or as manual labor in mines and factories, have also garnered a mixed reaction, with praise for its gameplay, content, and satirical premise, but criticism for its reliance on shock humor and for its use of unoriginal designs and mechanics.
+
+## Gameplay
+
+In Palworld, players control a customizable avatar from a third-person perspective and explore the open-world Palpagos Islands. Players must manage their hunger level, craft basic tools, gather materials, and build bases that act as fast travel points. Unlocks through a technology tree allow the player to craft and use weapons, structures, and decorations.
+
+The islands are inhabited by 287 different types of creatures called Pals, which players directly engage in combat with to weaken and then capture using a variety of different tiers of "Pal Spheres". Pals can also be bought on the black market or through merchants through non-player characters or traded with other players, with the black market providing rarer Pals for lower Gold Coin prices. After obtaining Pals, they can be summoned to battle or stationed at bases to assist with tasks such as scavenging, crafting, and cooking depending on their type. Each Pal has a Partner Skill, allowing further utility by using them as weapons or mounts. However, not all Partner Skills are unlocked upon catching a Pal, and must instead be obtained through the crafting of equipment that permanently unlocks the Partner Skill.
+
+Notably, human non-player characters can also be captured by the player by using Pal Spheres, which can allow for accessibility to the captured character at the player's base (which can include utilities offered, such as shops), but their working and combat statistics will be significantly lower than most Pals. An exception applies to major boss NPC's, who have their own unique movesets and skills, but their working statistics still pale in comparison to most Pals. Furthermore, completion of the boss NPC's recruitment questline allows for both the NPC and their companion Pal to aid the player, being considered a separate Pal in the Palbox if both coexist. The game also allows the player to butcher caught Pals and human NPC's using equipment such as a butcher knife or a disassembly line, which allows for an additional roll of that Pal or NPC's loot pool provided upon the catching or defeat of the Pal or NPC.
+
+The player can manage and build their own base with their caught Pals.
+
+The game's bosses and human assailants hail from various factions, such as the Rayne Syndicate, the Free Pal Alliance, the Brothers of the Eternal Pyre, the Palpagos Islands Defense Force, the PAL Genetic Research Unit, the Moonflower Clan, the Feybreak Warriors, and the Azure Covenant. These factions are led by powerful Pal Tamers who reside in towers across the islands and are the game's main boss battles. The factions include human NPCs who occasionally spawn in the world, either patrolling or battling each other, who are hostile to the player and can fight them with weapons. The game features a wanted level system; if the player commits a crime, usually against humans, other human NPCs will become hostile and defense force troopers will spawn to attack them until they are killed or evade their pursuers.
+
+Certain islands in the game are "Wildlife Sanctuaries" which, in prior versions, increased the player character's wanted level if they were caught by a patrolling officer similar to if they attacked a human in the presence of a witness. However, the 1.0 update incorporates more stealth and puzzle elements in these areas in the form of patrolling ancient drones that are meant to be avoided due to their high stats, and devices to disable force fields placed around each sanctuary. To reward the player for exploring the areas without being caught, certain Pal species, such as certain ones used by the game's boss battles, can only naturally spawn within these areas.
+
+## Synopsis
+
+The game opens with the player character washing up on a shore of the Palpagos Islands, where they find a damaged tablet instructing them to pursue the Towers and the World Tree. After the tablet is fixed by a fellow survivor, the player character ventures to a nearby village where they are told by the village's chief about the World Tree and that the de facto leader of the Rayne Syndicate, Zoe Rayne, likely has knowledge of it and the history of the Palpagos Islands. However, Zoe attacks the player character when they enter her Tower, though she is defeated and drops a mysterious device known as a Key Sphere. The player character then learns from both the village chief and Zoe that Key Spheres are held by each of the Towers' faction leaders, and that they are important to reaching the World Tree.
+
+The player character then travels across the Palpagos Islands, defeating each of the Towers' faction leaders and claiming their Key Spheres. Along the way, the player also learns about the Calamity, an apocalyptic event that wiped out the ancient civilization that once inhabited the Palpagos Islands in a single night. After defeating Auri, the leader of the Azure Covenant faction, she informs the player about how the creature that brought about the Calamity was sealed away inside the World Tree, though it has been steadily draining the tree's life essence since its imprisonment. To prevent the creature from growing strong enough to escape, Auri tells the player character to venture into the World Tree with the help of the legendary Pal Panthalus and defeat the creature to save the Palpagos Islands.
+
+After the player character recruits Panthalus and enters the World Tree, they place each of the Key Spheres into a door at the tree's core and encounter Astralym, the creature that brought about the ancient civilization's demise, and Zenara, a biologist of the Ancient Civilization who ultimately aligned herself with Astralym after the Ancients discredited her work on it. Zenara then fuses with Astralym and attacks the player character, but is defeated and ends up buried under rubble. The player then falls into darkness as the arena collapses around them before reawakening on the shore they washed up on surrounded by the Pals they have befriended.
+
+The Side by Side update adds an additional epilogue to the game: the player character, after reawakening, finds Zenara nearby, having reawakened along with the protagonist on the shore after the battle with her and Astralym. Zenara reveals herself to be suffering from amnesia after the battle and has no knowledge of how a biological sample of Astralym came into her possession. She concludes that an outside force took her memories, and travels across the Palpagos Islands. After seeing the current state of the Islands and the World Tree's interior, she slowly remembers the events of the Calamity and what happened during the protagonist's battle against her: Astralym perished, but Zenara and the player character survived. Zenara also reveals that the ancient civilization put a seal on Astralym to try and contain its power, but Astralym adapted to it at the cost of its sanity. The seal broke when the player character defeated Zenara and Astralym, allowing the latter to wipe Zenara's memories out of a desire for her to live a new life and leave a sample of itself in Zenara's possession. Zenara also reveals Astralym's main function is to terraform other planets into uninhabitable locations to reproduce, before giving the player the sample of Astralym contained within a device resembling a Pal egg. The device would bring forth a new Astralym that had successfully had its terraforming properties contained, leaving only a companion to the player character. Zenara then departs, wishing to atone for her sins until the day she passes away.
+
+## Development
+
+### Pre-release
+
+Palworld is developed and published by Pocketpair, an independent and doujin soft company based in Shinagawa, Tokyo. It was their second early access open world survival project, following Craftopia. Like it, it uses gameplay mechanics reminiscent of The Legend of Zelda: Breath of the Wild, but has added creature-collecting mechanics popularized by the Pokémon franchise. Pocketpair said that Pokémon was not one of their main inspirations. According to CEO Takuro Mizobe, the concept of Palworld is based on Ark: Survival Evolved, which also had monster companions in dinosaurs; the survival mechanics and in-game tasks were inspired by Rust. RimWorld was also cited as a major inspiration for the game.
+
+The game uses more original assets than Craftopia, which proved to be challenging for the team. Early in development, it was decided to move Palworld from Unity, which powered Pocketpair's earlier projects, to Unreal Engine 4, as they decided it was more suitable for heavier open-world games. It was first planned for release in 2022, but the deadline was extended to August 2023 as the scope of the project grew and the company hired more staff, and then once again to support dedicated servers on launch. When early access began, the game was estimated to be 60% complete.
+
+In total, the budget exceeded 1 billion yen, and the company hired over 40 additional employees. The game's character animator was hired, despite having no prior industry experience, after Takuro Mizobe reached out to a hobbyist animator on YouTube who had been uploading combat animation videos and Girls' Frontline fan content. The game's director applied during a Twitter recruitment run despite already lining up for a position at NetEase. The main character designer for the Pals was initially rejected during an October 2020 recruitment drive for illustrators, but was hired when she reapplied in February 2021.
+
+Development for Pal designs proceeded through a series of concept arts produced by artists, with voting on the submitted designs done via the platform Slack. Pals that did not make it through this voting process often had portions of them reworked or incorporated into other submitted Pal designs. One notable Pal that received acclaim among the Pocketpair staff was the Pal Sekhmet, who was initially introduced in the upcoming spin-off game Palfarm as a companion to the Pal Anubis. Sekhmet was later fully introduced into Palworld in the 1.0 update as a potential encounter in the game's desert regions.
+
+### Post-release
+
+After release, Pocketpair staff immediately started work on future updates for the game including the 1.1 update, which reportedly contained a feature "...players have been screaming at us to do for a while." On October 20 of 2026, the 1.1 update and its subtitle, Side By Side, were revealed along with silhouettes of the characters Zoe, Saya, and Auri. Speculation as to the content of the update has included the recruitment of Saya and Auri as allies to the player, as a prior questline in the game has allowed for the recruitment of Zoe to the player's base. Later trailers have additionally revealed the inclusion of additional cosmetic skins available for a variety of Pals. The update was then released on December 15, 2026, with recruitment questlines added for all of the game's main boss NPC's and a quest to obtain a previously unobtainable creature: Astralym.
+
+## Release
+
+The game was revealed on June 5, 2021, detailing key features such as survival, crafting, exploration, exploitation of creatures, and the multiplayer focus. More details were shared over the following years, and the game appeared as part of presentations such as Tokyo Game Show, where Pocketpair announced the release for Xbox consoles in addition to PC, and Summer Game Fest, where they revealed an early access launch window in January 2024.
+
+Palworld was released on January 19, 2024, through Steam Early Access and Xbox Game Preview, and is available with Game Pass from day one. The game was expected to remain in early access until 2026. Planned features for future updates include PvP modes, guild raids, and cross-server Pal trading. On June 10, 2024, it was announced that the game would be released in early access for macOS later that year. On June 24, 2024, it was teased to be released on PlayStation 5. Pocketpair announced the first major expansion to be released on June 27, 2024, which includes new Pals, a new island called Sakurajima, and other new content. On September 25, 2024, the PlayStation 5 version of the game was released. On December 23, 2024, the production team released a major update Feybreak Island. On March 19, 2025, update 0.5.0 added crossplay across all platforms. After being in early access for almost two years, Pocketpair announced the full release of the game (known as the 1.0 update) on June 6, 2026, with a July 10 release date. The release brought many new mechanics, areas, and content.
+
+### Potential Nintendo Switch 2 release
+
+In October 2026, Nintendo Life reported that Pocketpair is open to the idea of bringing Palworld to the Nintendo Switch 2 in the future, but the studio will first have to work out their legal dispute with Nintendo and The Pokémon Company before they make a compromise.
+
+## Reception
+
+### Pre-release
+
+The game's reveal trailer was met with high engagement on social media and mixed reception, ranging from excitement to disgust. The phrase "Pokémon with guns" was commonly used to refer to the game by both players and journalists. Some viewers thought that the game was fake, a sentiment that surprised the development team. It also received some skepticism due to the unfinished state of the developer's earlier work, Craftopia. The satirical tone of promotional material, with references to labor laws and illegal hunting, sparked interest in the game exploring the dark undertones of the creature-collecting genre. In Brazil, the game's publicity was boosted due to the pronunciation of pal being similar to pau in Portuguese. Pau can mean 'wood' but is also sexual slang for penis. Both players and journalists made various puns when discussing the game and the Pals due to this double meaning.
+
+### Early access
+
+Palworld received mixed reviews from critics. IGN and PC Invasion praised its fun combat and engaging gameplay loop, with the latter noting the large, albeit somewhat barren, environments being brought to life by different Pals. The Escapist described the combat allowing players to fight alongside their Pals against tougher enemies as a high point. PCGamesN called the game "a morbidly compelling descent into creature capitalism", stating that though it had some flaws, such as its insistence on ethically questionable behavior and the unoriginal designs of Pals, its gameplay and the open world made up for it. GameSpot praised the game's mechanics and tone as a "refreshing perspective in a genre so often tripping over itself to present things as joyous and heartfelt", believing it to represent the first time "a creature collector game has owned up to its exploitation-as-gameplay systems."
+
+Conversely, Rock Paper Shotgun and PC Gamer criticized Palworld for relying too heavily on shock humor about animal abuse and sweatshop labor in its gameplay, which PC Gamer derided as "mid-2000s Newgrounds edgelord" and "over-committing to the bit", with Rock Paper Shotgun arguing the gameplay mechanics and presentation of Pals fundamentally misunderstood the meanings and appeal behind Pokémon and the monster-catching genre. It also attracted some criticism for the unoriginal designs of Pals and mechanics lifted from other titles, which VG247 thought undermined a game "worth admiring".
+
+Palworld sold over one million copies in its first eight hours of early access on January 19, 2024, which rose to two million copies within the first 24 hours, three million copies within the first 40 hours, five million copies by day 3, six million by day 4, seven million by day 5, and eight million by day 6. On January 24, 2024, it reached over 2,000,000 concurrent players on Steam, becoming the first game since PUBG: Battlegrounds to achieve this feat. The high player count led to server issues. On January 27, Palworld recorded 2,101,867 concurrent players on Steam. By February 1, the game sold 12 million copies on Steam and had reached 7 million players on Xbox. According to Microsoft, the game was the most-played 3rd party release on Xbox Game Pass, reaching a peak of almost 3 million daily active players on the Xbox platform. As of February 22, 2024, the game sold 15 million copies on Steam and had reached 10 million players on Xbox.
+
+By February 11, the game reportedly faced the largest two-week player drop on Steam - down from its peak concurrent player count of 2,101,867 to about 750,000 concurrent players. In response to those reports, Pocketpair community manager Bucky wrote on Twitter "This emerging 'Palworld has lost X% of its player base' discourse is lazy, but it's probably also a good time to step in and reassure those of you capable of reading past a headline that it is fine to take breaks from games." He also wrote "If you are still playing Palworld, we love you. If you're no longer playing Palworld, we still love you, and we hope you'll come back for round two when you're ready." As of February 2025, Palworld has attracted over 32 million players across all platforms, including PC via Steam, Xbox, and PlayStation 5. Palworld later returned to Steam's list of the 10 most-played games in July following the release of its Terraria-themed update. The update contributed to a 24-hour peak of 122,397 concurrent players, placing the title among the platform's top performers at the time.
+
+### Release
+
+Reception
+
+Aggregate score
+| Aggregator | Score
+| OpenCritic | 72% recommend[b]
+
+Palworld reached a peak of 961,867 concurrent players on Steam in the second weekend after its release.
+
+### Accolades
+| Year | Ceremony | Category | Result | Ref.
+| 2024 | Golden Joystick Awards | Best Early Access Game | Nominated |
+| The Steam Awards | Better With Friends | Nominated |
+| 2026 | Golden Joystick Awards | Still Playing — PC & Console | Nominated |
+| The Steam Awards | Best Handheld Game | Pending |
+| Just Five More Minutes | Pending
+
+## Nintendo and The Pokémon Company lawsuit
+
+See also: Intellectual property protection by Nintendo
+
+Shortly after release, users on Twitter alleged similarities between the designs of several Pals and Pokémon, with a user claiming to show evidence of plagiarism of game assets. However, several legal experts have pointed out that Palworld's creatures were unlikely to be infringing on the copyrights in Pokémon species designs, instead borrowing only the general ideas for various creature concepts (see idea–expression distinction). The CEO of Pocketpair stated that the character concepts were mostly designed by a single graduate student hired in 2021 following the company's public recruitment run for new illustrators. He also states that the game has cleared legal reviews. On January 24, The Pokémon Company issued a statement indirectly citing the game, writing: "[We] have received many inquiries regarding another company's game released in January 2024 ... we intend to investigate and take appropriate measures to address any acts that infringe on intellectual property rights related to the Pokémon." Pocketpair's CEO stated that the company has received death threats from Japanese users on Twitter.
+
+Nintendo and The Pokémon Company filed a lawsuit against Pocketpair for infringement of patent rights in the Tokyo District Court on September 18, 2024. The corporations claimed a mechanic in Palworld is similar to catching Pokémon in a virtual field. Nintendo and The Pokémon Company sought 5 million yen for each plus late payment damages, as well as an injunction against Palworld to block its release. In response, Pocketpair stated it was unaware of any patents it had violated. Pocketpair released patches for Palworld that altered the mechanics similar to Pokémon's. In December, Nintendo filed a series of patents in the United States designed to challenge Pocketpair in court there as well. One of the 23 patents was approved while the rest were rejected.
+
+Pocketpair disputed Nintendo's case, arguing there had been game mods similar to the Pokémon catching mechanic, such as the Pocket Souls mod for Dark Souls III, and these prior arts invalidated Nintendo's patent claims. In response, Nintendo claimed mods are not subject to patent infringement, because they do not stand on their own due to requiring an original game on which they must run. Florian Mueller, an analyst from Games Fray, called Nintendo's position "extreme", saying the company disregarded the creativity of modders, and Nintendo's view could allow others to patent modders' ideas. The court scheduled a presentation of evidence for 1 October 2026, and will express an opinion on 9 November.
+
+## Notes
+- ↑ Japanese: パルワールド, Hepburn: Paruwārudo
+- ↑ Based on 34 reviews, as of September 25, 2026
+
+## See also
+- Palworld Trading Card Game
+- Video game clone
+
+## References
+- 1 2 3 Yokoyama, Keiichi; V, Amber (January 23, 2024). "Exclusive interview: Palworld dev talks about game's influences, original assets and the possibilities of a PvP mode". Automaton. Archived from the original on January 23, 2024. Retrieved January 23, 2024.
+- 1 2 3 Stewart, Marcus (November 24, 2023). "Creature Feature – Capturing The Curious Story Of Palworld". GameInformer. Archived from the original on January 17, 2024. Retrieved January 20, 2024.
+- ↑ "Palworld | Pocketpair, Inc". Pocketpair, Inc. Archived from the original on February 7, 2024. Retrieved February 14, 2024.
+- 1 2 3 Raynor, Kelsey (January 19, 2024). "Palworld is more than just 'Pokemon with guns', but not much more". VG247. Archived from the original on January 20, 2024. Retrieved January 20, 2024.
+- ↑ Mills, Kiera (January 19, 2024). "The best Pals in Palworld and how to catch them". Rock Paper Shotgun. Archived from the original on January 20, 2024. Retrieved January 20, 2024.
+- ↑ Lambertsen, Carrie (January 30, 2024). "7 Things You Can Do With Your Caught Human In Palworld". ScreenRant. Archived from the original on March 10, 2026. Retrieved November 5, 2026.
+- ↑ Card Nexus (December 15, 2026). "How to recruit tower bosses in Palworld". Card Nexus. Retrieved December 18, 2026.
+- ↑ Johnson, Gemma (January 25, 2024). "How to Butcher Palworld Pals with Meat Cleaver". GameRant. Archived from the original on January 26, 2025. Retrieved November 5, 2026.
+- ↑ Smith, Nat (March 26, 2024). "Palworld map – all locations, regions, and points of interest". PCGamesN. Archived from the original on April 19, 2024. Retrieved April 11, 2024.
+- ↑ Berry, Alex (January 19, 2024). "Where to Find the Rayne Syndicate's Tower in Palworld". The Escapist. Archived from the original on January 19, 2024. Retrieved January 19, 2024.
+- ↑ Jurkovich, Tristan (January 20, 2024). "Palworld: 6 Beginner Mistakes To Avoid". Game Rant. Archived from the original on January 20, 2024. Retrieved January 21, 2024.
+- ↑ Novichenko, Artur (January 19, 2024). "Palworld: How to Remove Wanted Status". Game Rant. Archived from the original on January 20, 2024. Retrieved January 21, 2024.
+- ↑ Wirden, Alex (June 30, 2026). "Palworld Reveals Major Wildlife Sanctuary Changes Ahead of Version 1.0". gamer.org. Retrieved September 26, 2026.
+- ↑ Jenkins, Jason (July 15, 2026). "Palworld Ending Explained (1.0): Plot and Story Breakdown". TPose Gaming. Archived from the original on September 12, 2026. Retrieved September 10, 2026.
+- ↑ Palworld Walkthrough Team (December 15, 2026). "How to Get Astralym". Game8. Retrieved December 18, 2026.
+- ↑ Delaney, Mark (January 18, 2024). "Palworld Tips And Tricks". GameSpot. Archived from the original on January 20, 2024. Retrieved January 19, 2024.
+- ↑ Henley, Stacey (June 9, 2021). "Interview: Palworld Developers Don't Know Why You Think Their Game Is Just Pokemon With Guns". TheGamer. Archived from the original on December 17, 2022. Retrieved January 20, 2024.
+- ↑ Donovan, Imogen (September 1, 2023). "'Palworld' developer talks 'RimWorld' inspiration and map size in new Q&A". NME. Archived from the original on April 4, 2024. Retrieved April 10, 2024.
+- 1 2 3 4 5 6 Mizobe, Takuro (January 16, 2024). "3日後に命運が決まる、パルワールドという偶然の物語". note.com (in Japanese). Pocket Pair. Archived from the original on January 21, 2024. Retrieved January 20, 2024.
+- ↑ いわし (January 16, 2024). "ポケットペア「パルワールド」ができるまでの物語公開―"めちゃくちゃ面白いゲームに仕上がった"失敗を乗り越えて辿り着いた"集大成"". Game*Spark (in Japanese). Archived from the original on January 20, 2024. Retrieved January 20, 2024.
+- ↑ Mukherjee, Soumyajit (September 20, 2026). "Palworld Dev Reveals the Pal That Went From Sketch to Finished Model in Record Time". FandomWire. Retrieved September 26, 2026.
+- ↑ Wood, Austin (September 4, 2026). ""Palworld's not finished": With update 1.1 coming, Pocketpair lead says "we're doing something players have been screaming at us to do" after the "soft prologue" of 1.0". GamesRadar+. Archived from the original on October 21, 2026. Retrieved October 21, 2026.
+- ↑ Opalec, L A R (October 21, 2026). "Palworld: Side by Side Update Revealed for Winter 2026; Fans Think Zoe, Auri, and Saya May Join Players". Game8. Retrieved October 21, 2026.
+- ↑ Woods, Sam (December 4, 2026). "Palworld Is Finally Letting You Adventure With Tower Bosses". TheGamer. Archived from the original on December 5, 2026. Retrieved December 8, 2026.
+- ↑ Pocketpair (December 4, 2026). "Palworld:Side by Side Arrives December 15!". Pocketpair. Retrieved December 18, 2026.
+- ↑ Romano, Sal (June 5, 2021). "Craftopia studio Pocket Pair announces multiplayer open-world survival crafting game Palworld for PC". Gematsu. Archived from the original on January 19, 2024. Retrieved January 19, 2024.
+- ↑ Parijat, Shubhankar (September 15, 2023). "Palworld Receives New Gameplay Trailer, Adds Xbox Series X/S and Xbox One Versions". GamingBolt. Archived from the original on January 19, 2024. Retrieved January 19, 2024.
+- ↑ Stewart, Marcus (June 8, 2023). "Palworld Catches A January Early Access Launch Date". GameInformer. Archived from the original on January 19, 2024. Retrieved January 19, 2024.
+- ↑ Romano, Sal (June 5, 2021). "Palworld launches in Early Access on January 19 for Xbox Series, Xbox One, and PC". Gematsu. Archived from the original on January 19, 2024. Retrieved January 19, 2024.
+- ↑ Hood, Vic (September 16, 2025). "Palworld leaving early access in 2026, amidst ongoing Nintendo lawsuit". GamesIndustry.biz. Retrieved September 17, 2025.{{cite web}}: CS1 maint: deprecated archival service (link)
+- ↑ Yin-Poole, Wesley (January 19, 2024). "Palworld Is Already Off to a Huge Start on Steam". IGN. Archived from the original on January 20, 2024. Retrieved January 19, 2024.
+- ↑ "macOS Sequoia takes productivity and intelligence on Mac to new heights". Apple Newsroom. June 10, 2024. Archived from the original on June 10, 2024. Retrieved June 10, 2024.
+- ↑ Yin-Poole, Wesley (June 24, 2024). "Looks Like Palworld Is Coming to PlayStation". IGN. Archived from the original on June 24, 2024. Retrieved June 24, 2024.
+- ↑ Marshall, Cass (June 7, 2024). "Palworld's first major expansion adds Pals and a whole new island". Polygon. Archived from the original on June 7, 2024. Retrieved June 7, 2024.
+- ↑ "Palworld Feybreak Update - Palworld Guide". IGN. December 23, 2024. Archived from the original on April 6, 2025. Retrieved March 28, 2025.
+- ↑ "Palworld surprise launches on PlayStation 5 in spite of Pokémon lawsuit — except in Japan". Polygon. September 25, 2024. Archived from the original on October 4, 2024. Retrieved October 21, 2024.
+- ↑ Yin-Poole, Wesley (March 19, 2025). "Palworld Update 0.5.0 Adds Crossplay Across All Platforms, Blueprint Upgrading, Photo Mode and More". IGN. Archived from the original on April 1, 2025. Retrieved March 28, 2025.
+- ↑ Higham, Michael (June 6, 2026). "Palworld Is Finally Getting Its Full 1.0 Release, Coming in July". IGN. Archived from the original on July 6, 2026. Retrieved June 19, 2026.
+- ↑ Lane, Rick (June 13, 2026). "Palworld 1.0 won't wipe your data, 'but you should' says Pocketpair's publishing boss". PC Gamer. Archived from the original on July 3, 2026. Retrieved June 19, 2026.
+- ↑ Doolan, Liam (October 28, 2026). "Palworld Dev Open To Switch 2 Release, If There's Ever An "Opportunity"". Nintendo Life. Archived from the original on November 3, 2026. Retrieved October 28, 2026.
+- 1 2 3 Colantonio, Giovanni (June 7, 2021). "Pokémon with guns: Indie game Palworld has players up in arms". Digital Trends. Archived from the original on January 19, 2024. Retrieved January 19, 2024.
+- 1 2 Almeida, Deborah (July 16, 2022). "Palworld Is Perfect for Gamers Who Wish the Pokémon Universe Was Darker". CBR. Archived from the original on April 3, 2023. Retrieved January 19, 2024.
+- ↑ Clayton, Natalie (June 8, 2021). "I'm losing my mind at this trailer for open-world Pokémon clone Palworld". PC Gamer. Archived from the original on January 19, 2024. Retrieved January 19, 2024.
+- ↑ Tunholi, Murilo (January 19, 2024). "Com Pals armados, Palworld é sucesso entre gamers e vende 1 milhão em 8 horas". Gizmodo Brasil (in Brazilian Portuguese). Archived from the original on January 22, 2024. Retrieved January 22, 2024. Para quem não conhece, "Palworld" é um jogo de sobrevivência que mistura conceitos de "Pokémon", "Minecraft" e "Fortnite" com armas de fogo pesadas e piadas de duplo sentido — exclusivas para a localização em português do Brasil. [For those who don't know, "Palworld" is a survival game that mixes concepts from "Pokémon", "Minecraft" and "Fortnite" with heavy firearms and double mean-spirited jokes - exclusive to the Brazilian Portuguese localization.]
+- ↑ "Memes de Palworld saúdam quinta série dentro de todos os brasileiros" [Palworld memes salute the stupid filthy mind inside of all Brazilians]. Jovem Nerd (in Brazilian Portuguese). Archived from the original on January 22, 2024. Retrieved January 25, 2024.
+- ↑ Faz, Mariane (January 19, 2024). "Palworld: novo jogo desperta o espírito da 5ª série e web ama" [Palworld: new game awakens the spirit of the dirty mind and is a hit on the (Brazilian) web]. Curta Mais (in Brazilian Portuguese). Archived from the original on January 27, 2024. Retrieved January 25, 2024.
+- ↑ Zambarda, Pedro (January 24, 2024). "Palworld ultrapassa sete milhões de unidades vendidas em cinco dias". Drops de Jogos in UOL (in Brazilian Portuguese). Archived from the original on January 27, 2024. Retrieved January 25, 2024. O jogo Palworld, tipo Pokémon com Fortnite, e que esgotou nosso estoque de piadas de duplo sentido. [The game Palworld, which mixes Pokémon with Fortnite, has exhausted our supply of double entendre jokes.]
+- ↑ Estevam, Rodrigo (January 20, 2024). "Palworld: como jogar multiplayer no Xbox e PC". TecMundo (in Brazilian Portuguese). Archived from the original on January 23, 2024. Retrieved January 25, 2024. A menos que esteja vivendo em uma caverna, você já deve ter pelo menos esbarrado em algum print com a hilária localização de Palworld [Unless you live in a cave, you've probably already stumbled across various print screens of the hilarious localization of Palworld]
+- ↑ Northup, Travis (January 18, 2024). "Palworld Early Access Review in Progress". IGN. Archived from the original on January 21, 2024. Retrieved January 20, 2024.
+- ↑ Lambourne, Aidan (January 18, 2024). "Palworld review – Pokemon Survival Evolved". PC Invasion. Archived from the original on January 19, 2024. Retrieved January 20, 2024.
+- ↑ Berry, Alex (January 19, 2024). "Palworld Is a Refreshing Pokémon Twist on Survival Crafting". The Escapist. Archived from the original on January 19, 2024. Retrieved January 21, 2024.
+- 1 2 Smith, Nat (January 19, 2024). "Palworld early access review – a morbid and messy survival game". PCGamesN. Archived from the original on January 20, 2024. Retrieved January 21, 2024.
+- ↑ Delaney, Mark (January 19, 2024). "Palworld Is Refreshingly Comfortable With Being Immoral". GameSpot. Archived from the original on January 20, 2024. Retrieved January 21, 2024.
+- ↑ Carpenter, Lincoln (January 18, 2024). "Palworld could be a delight if it wasn't so invested in being awful". PC Gamer. Archived from the original on January 19, 2024. Retrieved January 20, 2024.
+- ↑ Castle, Katharine (January 19, 2024). "Palworld utterly misses the point of being a good Pokémon-like". Rock, Paper, Shotgun. Archived from the original on January 19, 2024. Retrieved January 21, 2024.
+- ↑ Yin-Poole, Wesley (January 19, 2024). "Pokémon Fans Are Coming for Palworld With a Vengeance". IGN. Archived from the original on January 21, 2024. Retrieved January 21, 2024.
+- ↑ Serin, Kaan (January 19, 2024). "Palworld is the latest mega-hit survival game, selling one million copies in its first 8 hours - with "Very Positive" reviews on Steam". GamesRadar+. Archived from the original on January 19, 2024. Retrieved January 19, 2024.
+- 1 2 Robinson, Andy (January 20, 2024). "Pokémon-style survival game Palworld is a huge hit, with 2m players in 24 hours". Video Game Chronicle. Archived from the original on January 20, 2024. Retrieved January 20, 2024.
+- ↑ Palumbo, Alessio (January 21, 2024). "Palworld Sold 3+ Million Units in 40 Hours, Broke 1 Million Concurrent Users on Steam (Surpassing Elden Ring)". Wccftech. Archived from the original on January 21, 2024. Retrieved January 21, 2024.
+- ↑ Bussell, Cat (January 22, 2024). "Trigger-happy Pokémon-alike Palworld passes 5 million sales and 1.2 million concurrent Steam users". TechRadar. Archived from the original on January 22, 2024. Retrieved January 22, 2024. Palworld's official Twitter account also stated that the survival game has sold over five million copies since early access started.
+- ↑ Romano, Sal (January 23, 2024). "Palworld Early Access sales top six million in four days". Gematsu. Archived from the original on January 23, 2024. Retrieved January 23, 2024. Total sales for open-world survival crafting game Palworld have surpassed six million units in only four days after its Early Access launch, developer Pocket Pair announced.
+- ↑ @Palworld_EN (January 24, 2024). "#Palworld has sold over 7 million copies in only 5 days! Thank you very much!! We continue to be hard at work addressing the issues and bugs some users are experiencing. Thanks for your support!" (Tweet). Archived from the original on January 24, 2024. Retrieved January 24, 2024 – via X (formerly Twitter).
+- ↑ Romano, Sal (January 25, 2024). "Palworld Early Access Steam sales top eight million in less than six days". Gematsu. Archived from the original on January 27, 2024. Retrieved January 25, 2024.
+- ↑ Lowry, Brendan (January 24, 2024). "Palworld breaks 2 million concurrent players on Steam and becomes second most-played game ever, blowing past Counter-Strike 2 [UPDATED]". Windows Central. Archived from the original on January 25, 2024. Retrieved January 29, 2024.
+- ↑ Kennedy, Victoria (January 19, 2024). "Palworld servers struggle as players pile on via Steam". Eurogamer. Archived from the original on January 19, 2024. Retrieved January 19, 2024.
+- ↑ "Palworld Steam Charts". Archived from the original on January 28, 2024. Retrieved January 29, 2024.
+- ↑ Heaton, Andrew (January 29, 2024). "Palworld has just one game to beat to become the most played release on Steam ever". Destructoid. Archived from the original on January 29, 2024. Retrieved January 29, 2024.
+- ↑ Webster, Andrew (February 1, 2024). "Palworld isn't slowing down, hits 19 million players across Steam and Xbox". The Verge. Archived from the original on January 31, 2024. Retrieved January 31, 2024.
+- ↑ Skrebels, Joe (January 31, 2024). "Palworld Becomes the Biggest 3rd Party Game Pass Launch Ever". Xbox. Archived from the original on January 31, 2024. Retrieved January 31, 2024.
+- ↑ Romano, Sal (February 22, 2024). "Palworld Early Access tops 15 million sales on Steam, 10 million players on Xbox". Gematsu. Archived from the original on February 22, 2024. Retrieved February 22, 2024.
+- ↑ Nelson, Will (February 10, 2024). "Palworld down 1.3m players in Steam's biggest-ever two-week drop". PCGamesN. Archived from the original on February 13, 2024. Retrieved February 12, 2024.
+- ↑ Yin-Poole, Wesley (February 15, 2024). "'Palworld Has Lost X% of Its Player Base' Discourse Is 'Lazy', Dev Says". IGN. Archived from the original on February 15, 2024. Retrieved February 15, 2024.
+- ↑ Yin-Poole, Wesley (February 19, 2025). "Palworld Hits 32 Million Players During Year 1 as Nintendo Pokémon Lawsuit Looms Over the Horizon". IGN. Archived from the original on March 8, 2026. Retrieved February 19, 2025.
+- ↑ Gould, Elie (July 2, 2025). "Palworld's Terraria update lands it back in Steam's Top 10 with over 120,000 players coming back, but its community manager is just waiting for people to brand it a 'dead game' again". PC Gamer. Archived from the original on September 23, 2025. Retrieved November 30, 2025.
+- ↑ "Palworld". OpenCritic. February 20, 2024. Archived from the original on September 29, 2026. Retrieved August 1, 2026.
+- ↑ Brown, Fraser (July 20, 2026). "Palworld is only growing more powerful, hitting nearly a million concurrents in its second weekend". PC Gamer. Archived from the original on July 21, 2026. Retrieved July 21, 2026.
+- ↑ West, Josh (October 4, 2024). "Astro Bot and Final Fantasy 7 Rebirth lead the shortlist for the Golden Joystick Awards 2024, nudging out Helldivers 2 and Balatro for the most nominations". GamesRadar+. Archived from the original on October 4, 2024.
+- ↑ Watts, Steve (December 17, 2024). "The Steam Awards 2024 Nominees Announced". GameSpot. Archived from the original on December 17, 2024. Retrieved December 17, 2024.
+- ↑ Jones, Ali (September 25, 2026). "007: First Light, Big Walk, and Resident Evil: Requiem lead the Golden Joystick Awards nominations". GamesRadar+. Archived from the original on September 29, 2026. Retrieved September 25, 2026.
+- ↑ Palworld (December 17, 2026). "Nominated for Two Steam Awards! Cast Your Votes!". APN. Retrieved December 18, 2026.
+- 1 2 Robinson, Andy (January 20, 2024). "Palworld embroiled in AI and Pokémon 'plagiarism' controversy". VGC. Archived from the original on January 24, 2024. Retrieved January 23, 2024.
+- ↑ Roberts, Alexandra (January 25, 2024). "Is Palworld, the latest gaming sensation, guilty of copyright infringement against Pokémon? A legal expert weighs in". Northeastern Global News. Interviewed by Mello-Klein, Cody. Northeastern University. Archived from the original on July 7, 2025. Retrieved June 9, 2025.
+- ↑ V, Amber (January 22, 2024). "Palworld's release not faced with legal issues, according to dev". Automaton. Archived from the original on January 24, 2024. Retrieved January 25, 2024.
+- ↑ Bankhurst, Adam (January 24, 2024). "The Pokemon Company Makes an Official Statement on Palworld: 'We Intend to Investigate'". IGN. Archived from the original on January 25, 2024. Retrieved January 25, 2024.
+- ↑ Cunningham, Andrew (January 25, 2024). "Pokémon Company will "investigate" Palworld in light of plagiarism accusations". Ars Technica. Archived from the original on January 25, 2024. Retrieved January 28, 2024.
+- ↑ Robinson, Andy (January 22, 2024). "Palworld Pokémon plagiarism accusations pile up as CEO responds". VGC. Archived from the original on January 25, 2024. Retrieved January 25, 2024.
+- ↑ Wilde, Tyler (January 22, 2024). "Palworld accused of copying Pokémon models, developer pushes back, says artists are being slandered". PC Gamer. Archived from the original on January 23, 2024. Retrieved January 25, 2024.
+- ↑ "Nintendo, Pokemon Co sue 'Palworld' maker for patent infringement". Reuters. September 19, 2024. Retrieved December 11, 2026.
+- ↑ Stedman, Alex (September 19, 2024). "Nintendo and The Pokémon Company Officially Suing Palworld Developer Over 'Multiple' Patent Infringements". IGN. Archived from the original on September 19, 2024. Retrieved September 19, 2024.
+- ↑ Yin-Poole, Wesley (November 8, 2024). "Palworld Dev Reveals Patents at the Heart of Nintendo and The Pokémon Company Lawsuit — and How Much Money It's Being Sued For". IGN. Archived from the original on December 7, 2025. Retrieved June 10, 2026.
+- ↑ Peters, Jay (September 19, 2024). "Nintendo and Pokémon are suing Palworld maker Pocketpair". The Verge. Archived from the original on September 18, 2024. Retrieved September 19, 2024.
+- ↑ Yin-Poole, Wesley (May 8, 2025). "Palworld Developer Pocketpair Says It's Being Forced to Patch the Game Due to Nintendo and The Pokémon Company's Lawsuit". IGN. Archived from the original on April 2, 2026. Retrieved June 10, 2026.
+- ↑ Norman, Jim (February 17, 2025). "Nintendo's Palworld Lawsuit Might Go International As New Patents Land U.S. Approval". Nintendo Life. Archived from the original on February 18, 2025. Retrieved February 17, 2025.
+- ↑ Young, Jennifer (February 12, 2025). "Nintendo applying for anti-Palworld patents in the US with a whopping 22 out of 23 rejected, but "they are fighting"". Windows Central. Archived from the original on February 17, 2025. Retrieved February 17, 2025.
+- ↑ Nightingale, Ed (September 19, 2025). "Nintendo argues mods don't count as proper games as Pokémon v. Palworld lawsuit continues". Eurogamer. Archived from the original on March 11, 2026. Retrieved June 10, 2026.
+- ↑ Bailey, Dustin (September 18, 2025). "Palworld dev says a Dark Souls 3 mod invalidates Nintendo's Pokeball patent, Nintendo says mods don't count as real games, and an expert worries prior art precedents could see a modder's work "used against them"". GamesRadar+. Archived from the original on December 9, 2025. Retrieved June 10, 2026.
+- ↑ Yin-Poole, Wesley (June 12, 2026). "Nintendo May Only Win $30,000 Payout in Pokémon Legal Battle With Palworld Developer Pocketpair, IP Expert Says". IGN. Archived from the original on June 15, 2026. Retrieved June 12, 2026.
+
+## External links
+- Official website
+| v; t; e Pocketpair
+| Games | Palworld; Depresso; Sekhmet
+| Publisher | Dead Take; Never Grave: The Witch and The Curse; Windrose
+
+Retrieved from "https://en.wikipedia.org/w/index.php?title=Palworld&oldid=1392335250"
+
+Categories:
+- 2026 video games
+- Action-adventure games
+- Controversies in Japan
+- Indie games
+- MacOS games
+- Monster-taming games
+- Multiplayer and single-player video games
+- Open-world video games
+- Plagiarism controversies in video games
+- PlayStation 5 games
+- PlayStation 5 Pro enhanced games
+- Pocketpair games
+- Satirical video games
+- Science fantasy video games
+- Survival video games
+- Unreal Engine 5 games
+- Video game memes
+- Video games developed in Japan
+- Video games involved in controversies
+- Video games set on fictional islands
+- Video games subject to a lawsuit
+- Video games with customizable avatars
+- Video games with gender-selectable protagonists
+- Windows games
+- Xbox Cloud Gaming games
+- Xbox One games
+- Xbox One X enhanced games
+- Xbox Play Anywhere games
+- Xbox Series X and Series S games
+
+Hidden categories:
+- Articles with short description
+- Short description is different from Wikidata
+- Use mdy dates from January 2024
+- Articles using Infobox video game using locally defined parameters
+- Articles using Wikidata infoboxes with locally defined images
+- Articles containing Japanese-language text
+- CS1 Japanese-language sources (ja)
+- CS1 maint: deprecated archival service
+- Articles containing Brazilian Portuguese-language text
+- CS1 Brazilian Portuguese-language sources (pt-br)
+- Articles using Video game reviews template in single platform mode

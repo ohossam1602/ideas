@@ -1,0 +1,404 @@
+ADDRESS: https://en.wikipedia.org/wiki/Stardew_Valley
+READ ON: 2026-12-25
+
+# Stardew Valley - Wikipedia
+
+From Wikipedia, the free encyclopedia
+
+2016 video game
+
+"Stardew" redirects here. For the Purity Ring song, see Womb (album).
+
+2016 video game
+| Stardew Valley
+
+| Developer | ConcernedApe
+| Publisher | ConcernedApe[a]
+| Director | Eric Barone
+| Producer | Eric Barone
+| Designer | ConcernedApe[b]
+| Programmer | Eric Barone
+| Artist | Eric Barone
+| Composer | Eric Barone
+| Engine | MonoGame
+| Platforms | Windows; Linux; macOS; PlayStation 4; Xbox One; Nintendo Switch; PlayStation Vita; iOS; Android; Nintendo Switch 2
+| Release | February 26, 2016; Windows; February 26, 2016; Linux, macOS; July 29, 2016; PlayStation 4; December 14, 2016; Xbox One; December 14, 2016; Nintendo Switch; October 5, 2017; PlayStation Vita; May 22, 2018; iOS; October 24, 2018; Android; March 14, 2019; Nintendo Switch 2; ; NA: December 25, 2025; ; EU: March 6, 2026
+| Genre | Farm life sim
+| Modes | Single-player, multiplayer
+
+Stardew Valley is a 2016 farm life simulation video game developed by Eric "ConcernedApe" Barone. Players take the role of a character who inherits their deceased grandfather's dilapidated farm. The game is open-ended, with players managing the farm by clearing land, growing seasonal crops, and raising animals. Players can acquire skills in farming, foraging, fishing, mining, and combat. Social features include building relationships with townspeople, with the option to marry and have children. A later update added multiplayer, allowing online play with others.
+
+Barone created Stardew Valley by himself over five years as an indie developer. He began the project to improve his programming and game design skills. He was heavily inspired by the Harvest Moon series (now named Story of Seasons), with additions to address some of those games' shortcomings. British studio Chucklefish approached Barone halfway through development with an offer to publish the game, allowing him to focus on completing it. It was released for Windows in February 2016 and was subsequently ported to other platforms, including home video game consoles, handheld consoles, mobile phones, and operating systems.
+
+Stardew Valley received generally positive reviews from critics, including Yasuhiro Wada, the creator of Harvest Moon. The game has been cited as one of the best video games ever made and is credited with causing a resurgence in popularity for the farming sim genre. It became one of the best-selling video games, selling 50 million copies as of February 2026. The game appeared on several publications' year-end lists and received accolades, including the Breakthrough Award at the Golden Joystick Awards and a nomination for Best Game at the British Academy Games Awards.
+
+## Gameplay
+
+Stardew Valley puts players in charge of managing a farm, taking on tasks such as growing crops and raising livestock.
+
+Stardew Valley is a farm life simulation video game set in top-down perspective. The open-ended game starts with the player character leaving their corporate job to manage a farm just outside of Pelican Town, located in the eponymous Stardew Valley. The farm inherited from their deceased grandfather must be restored, and players must assist in the town's revival.
+
+Players may choose from several different farm types, each with a unique theme and different benefits and drawbacks. Each theme helps players focus on upgrading different types of skills faster. On the farm, players need to cut down trees, break rocks, and use a scythe to clear weeds to make space for tilling and planting. The farming system allows players to plant seasonal seeds that require daily watering and generally must be harvested before the next season. Players can also build barns and coops to raise animals for products like eggs and milk. As the game progresses through four 28-day seasons, players can complete certain tasks known as bundles. Players must collect a set amount of goods to complete each bundle and bring them to the Community Center to unlock new areas and activities such as a new island.
+
+Players may develop skills in farming, foraging, fishing, mining, and combat. Interacting with townspeople and giving gifts builds relationships over time. Players can marry one of 12 bachelors or bachelorettes regardless of gender, allowing the spouse to help with daily farm chores such as cooking, feeding animals, or watering crops. After marriage, the couple may choose to have children. Time in the game is divided into day-length segments. Each morning, players begin with a full energy bar, which decreases as tasks are performed and can be replenished by eating food. A nearby cave system holds ores that can be mined and smelted by using a furnace. The cave also contains monsters, adding a combat element to mining. Players must switch between a pickaxe and a sword while exploring deeper levels, where more valuable treasures can be found. A multiplayer mode was introduced in a later update, allowing online play with other players.
+
+## Development
+
+Developer Eric "ConcernedApe" Barone at Hackfort 2019, describing the development of Stardew Valley
+
+Stardew Valley was created by American indie game designer Eric Barone, known professionally as ConcernedApe. Barone graduated from the University of Washington Tacoma in 2011 with a computer science degree but was unable to get a job in the industry, instead working as an usher at the Paramount Theatre in Seattle. Looking to improve his computer skills for better job prospects, he had the idea to craft a game that would also pull in his artistic side. Barone grew up in the Pacific Northwest and incorporated many elements of the region into the gameplay and art.
+
+Stardew Valley originally began as a modern, fan-made alternative to later Harvest Moon titles, as Barone felt the series had gotten "progressively worse" after Harvest Moon: Back to Nature. Unable to find a satisfactory replacement, he created a game similar to the series, explaining that he aimed to fix the issues he had with Harvest Moon and felt that no title in the series ever brought everything together perfectly. Originally titled Sprout Valley, Barone spent five years developing the game before its official release. He was the sole developer of the game, including all of its pixel art, music and sound effects. Barone used Reason Studios, a digital audio workstation, for music and sound effects and Paint.NET for the pixel art. He chose not to use Steam's Early Access feature for development, as he felt it was not well suited to Stardew Valley. The game was originally programmed in C# using the Microsoft XNA framework, later migrating to MonoGame in 2021. Barone stated that the migration ensured the game remains "futureproof", enabling mods to use more than 4 GB of RAM.
+
+"Stardew Valley Overture"
+
+Title screen song, composed by Barone
+
+Problems playing this file? See media help.
+
+Barone aimed to give players the feeling of immersion in a small farming community, saying he wanted Stardew Valley to be entertaining while also having "real-world messages". In contrast to most Harvest Moon games, which could end after two in-game years, Barone kept Stardew Valley open-ended so players would not feel rushed to try to complete everything. He designed the game to encourage a relaxed playstyle, allowing players to take as much time as they wanted to explore its activities, plot lines, and goals to feel excited rather than stressed. While he had hoped most players would learn on their own, he noticed some immediately used spreadsheets and guides to optimize their farm's income. He saw this approach as inevitable but not entirely in the spirit of the game. To that end, he designed the cooking system purposely not to be profitable, but instead to pay back in bonuses that aided exploration, farming, mining, and fishing skills. Barone also chose not to include the butchering of farm animals for meat, encouraging players to name and tend to each animal.
+
+### Release
+
+Barone initially considered releasing Stardew Valley on Xbox Live Indie Games, but the project grew beyond its original scope. He announced the game in September 2012, using Steam Greenlight to gauge interest in it. After strong community support, Barone began full-time development, engaging with Reddit and Twitter communities to share progress and gather feedback. Shortly after the Greenlight period in 2013, he was approached by Finn Brice, director of Chucklefish, who offered to help publish the game on release. Chucklefish handled several non-development activities, including site hosting and setting up a wiki. In April 2015, Barone said he would release the game only when it was feature complete and declined pre-sales. Stardew Valley was released for Windows via Steam and GOG.com on February 26, 2016.
+
+### Post-release
+
+Stardew Valley booth at PAX West 2016
+
+Barone continued developing Stardew Valley since its official release, incorporating community feedback, fixing bugs, and adding new features. He also planned more end-game content and ports on other platforms. In May 2016, Barone announced that Chucklefish would help with non-English localizations, Linux, macOS, and console ports, and the technical aspects required for online cooperative play, allowing him to focus on the first major content update. Barone had planned for public beta testing of the multiplayer feature in late 2017 for the Windows version, but was still working to improve the network code by early 2018. The multiplayer beta for Windows was released in April 2018 and officially launched for all PC platforms on August 1, 2018. In December 2018, the multiplayer update was released for the Nintendo Switch. That same month, Barone said he wanted to assemble a team of developers to help continue the game's development. He regained publishing rights for all platforms except for Android, iOS, and Nintendo Switch reverted to Barone. By 2019, all versions of the game, except on mobile, were self-published by Barone. He regained the rights for the official wiki in February 2021, the iOS release in December 2021, and the Android release in March 2022, ending Chucklefish's involvement. In March 2024, Barone published a major update that significantly expanded the game, with mobile and console platforms receiving the update in November of that year.
+
+Stardew Valley was released on several platforms following its initial launch. The Linux and macOS ports were released on July 29, 2016. Console ports for the PlayStation 4 and Xbox One were announced at E3 2016 in June. At the same event, Barone said that a port for the Wii U would also be released. However, that version was later canceled in favor of a version for the Nintendo Switch. The PlayStation 4 and Xbox One versions were released on December 14, 2016. The Switch version, ported by Sickhead Games, was released on October 5, 2017. A PlayStation Vita port was released on May 22, 2018. Retail versions for the PlayStation 4 and Xbox One were published and distributed by 505 Games. A collector's edition released at the same time included a physical map of the game's world, a download code for the soundtrack, and a guidebook. Mobile versions for iOS and Android were developed with help of The Secret Police, with the iOS version released on October 24, 2018, and the Android version on March 14, 2019. Both versions include the ability for Linux, macOS, and Windows users to transfer progress to their device. In December 2019, Stardew Valley was added to the Tesla Arcade, a Linux-based video game service incorporated within most models of Tesla electric cars. In 2020, Barone collaborated with Fangamer to announce the physical release of the game's standard and collector's edition, as well as the Nintendo Switch and PC versions. The Nintendo Switch 2 edition of Stardew Valley was released on December 25, 2025.
+
+## Mods
+
+Stardew Valley has also seen an active modding community, with players adding various new features to the game. As of 2026, over 30,000 mods have been created. One of the most popular mods is Stardew Valley Expanded, which adds multiple new characters and locations and has been downloaded over 4 million times. Devin Hedegaard, the mod's creator, later joined the Stardew Valley development team. Other mods offer more cosmetic options ranging from changing the overall appearance of the game to introducing new animal designs. Most mods are only playable through the PC version of the game. Later updates to the game have added features for mod developers.
+
+In March 2025, a fan-made Baldur's Gate 3-themed mod was released, titled Baldur's Village. The mod received praise from Larian Studios founder Swen Vincke. In the same month, lawyers representing Wizards of the Coast had the mod removed under the Digital Millennium Copyright Act (DMCA). Vincke took to social media to voice his support for fan-made mods, raising concerns about how they are handled and urging for a solution to be found. On April 1, 2025, Wizards of the Coast issued a statement on the DMCA, saying that it happened in error and apologized for the situation.
+
+## Reception
+
+### Critical reception
+
+Reception
+
+Aggregate scores
+| Aggregator | Score
+| Metacritic | (iOS) 88/100[c] (PC) 89/100[d] (PS4) 86/100[e] (XONE) 89/100[f] (NS) 87/100[g]
+| OpenCritic | 99%[h]
+
+Review scores
+| Publication | Score
+| 4Players | 8/10
+| Game Informer | 8.75/10
+| GameRevolution | 9/10
+| GameStar | 86/100
+| IGN | 10/10[i]
+| PC Gamer (UK) | 80/100
+| Polygon | 9/10
+
+Stardew Valley received "generally favorable" reviews, according to review aggregator website Metacritic.[j] Fellow review aggregator OpenCritic assessed that the game received "mighty" approval, being recommended by 99% of critics. Yasuhiro Wada, creator of Harvest Moon, said he was "very happy" with Barone's game as it has led to Harvest Moon not being forgotten. He added that Stardew Valley captured the sense of freedom he had envisioned for the series, while bringing more focus to animation and graphics.
+
+Farm life simulation and the overall gameplay experience were widely praised by critics. Jonathan Leack of GameRevolution wrote that the game effectively integrates its progression systems, activities, and rewards in a way that makes each in-game day feel distinct and cohesive. Writing for Game Informer, Javy Gwaltney commended the farming mechanics for creating a relaxing and rewarding gameplay loop. Daniella Lucas of PC Gamer highlighted crafting and farm customization as enjoyable features that enhance the player's ability to design and improve their farm. Kallie Plagge of IGN praised the combination of RPG and farming elements, noting that it creates an engaging experience without feeling stressful. Carli Velocci of Polygon underlined that Stardew Valley gives players a strong sense of achievement, with even simple daily tasks feeling satisfying. Conversely, Jan Wöbbeking of 4Players wrote that repetitive farming actions made the early hours feel tedious. However, he noted that as progression systems expand, the farming routine becomes less monotonous. Gwaltney criticized the absence of fast travel and considered the map system as lackluster, as it made moving between locations repetitive and time-consuming.
+
+The narrative and characters were generally well received by critics. Leack praised the dialogue and writing, stating that the villagers feature distinct personalities supported by strong writing. Gwaltney similarly highlighted the townsfolk's varied personalities, noting that they respond differently to the player. Lucas commended the depth and realism of the town's residents, highlighting their eccentricities and believable personalities. Plagge observed that although the townspeople have detailed, interconnected lives, the related mechanics for building relationships are simple in comparison. Velocci praised how small interactions with NPCs gradually reveal their personalities and challenges, providing narrative depth. Elena Schulz of GameStar noted that while certain story elements, such as the haunted community center, add interesting narrative touches, the game does not offer a particularly compelling or deep overarching story. Steven Wright of Paste described the game as being anti-capitalist, citing the negative portrayal of the fictional Joja Corporation. Many media outlets praised Stardew Valley for its LGBT options and representation, notably including the option for the player character to marry one of 12 villagers regardless of gender.[k] Aimee Hart of Gayming Magazine criticized the lack of racial diversity.
+
+The visual style received positive reviews by critics. Leack described the sprite-based visual style as visually pleasing and well-suited to the game, highlighting the environmental variety across its four in-game seasons. Schulz praised the colorful pixel art style, calling its implementation particularly charming. Wöbbeking commended the attention to detail thanks to its charming animations and described the visual atmosphere, particularly the lighting effects, as magical.
+
+The soundtrack was praised by critics. Leack complimented it as imaginative and beautifully composed. Gwaltney positively noted the music as light and enjoyable. Plagge singled out the music in the mine, writing that it reduces stress during combat and enhances the underground atmosphere. Schulz stated that the soundtrack, in combination with retro visuals, creates a picturesque atmosphere. Wöbbeking wrote that the soundtrack complements the atmosphere of the different weather conditions and seasons with relaxed chiptune melodies.
+
+Combat and dungeon exploration were received mostly positive, though the combat's simplicity received criticism by some. Leack described combat as entertaining and further noted that it adds variety to the overall experience. Gwaltney had mixed feelings about the mine dungeon, calling it rather simple but noted that its combat and exploration offer a change of pace from the rest of the game. Plagge described combat as straightforward and repetitive, but enjoyable due to the sense of discovery and the reward of finding valuable items in the mine. Schulz similarly noted its simplicity, but highlighted that combat benefits from a rewarding progression loop centered on defeating enemies and acquiring better equipment.
+
+The game's lack of a helpful tutorial and its controls received criticism. Leack considered the tutorial as underdeveloped and insufficient for most players. Velocci observed that the tutorial is minimal and does not clearly explain all gameplay mechanics. They additionally considered controls as imprecise, making some tasks frustrating to perform. Schulz similarly criticized the lack of guidance in form of a tutorial or tips on the controls. Conversely, Wöbbeking praised the simple control scheme for contributing to a relaxed gameplay experience. Lucas noted technical and interface issues at release, including cursor glitches, missed festival triggers, and confusing menus.
+
+### Retrospective reception
+
+Stardew Valley has been claimed to be one of the greatest video games of all time.[l] Eight years after its original review, Polygon highlighted Stardew Valley's enduring popularity and continued relevance, noting that it still resonates with players and continues to grow without compromising its original charm. In a 2018 reassessment, IGN raised their original score, with Miranda Sanchez noting that updates since launch have added new items, objectives, and events. These updates improved accessibility for newcomers and provided fresh challenges for veteran players, while the multiplayer mode further enriched the experience. Following the release of the 1.6 update, IGN gave the game a perfect score, with Shailyn Cotten writing that the eight years of updates had transformed Stardew Valley into a modern classic.
+
+### Sales
+
+Stardew Valley sold roughly 425,000 copies across Steam and GOG.com in its first two weeks, and more than a million within two months. Valve reported that Stardew Valley was in the top 24 revenue-generating games on Steam during 2016. Journalists noted that the gaming community had shown support for Barone and his game. While some players obtained the game illegally, many of them were impressed and indicated they planned to buy it. Others offered to help cover the cost for players who could not afford it.
+
+By the end of 2017, Stardew Valley had sold more than 3.5 million copies across all platforms. The game became the most downloaded title on the Nintendo Switch for 2017, despite launching on the platform in October. Following its mobile launch in October 2018, Sensor Tower estimated that the game generated more than US$1 million in revenue within its first three weeks on the Apple App Store. By February 2026, Stardew Valley had sold over 50 million copies, 26 million of which were on PC and 7.9 million on Nintendo Switch.
+
+### Accolades
+
+Stardew Valley received three nominations at the 2016 Golden Joystick Awards, winning the Breakthrough Award. At the 13th British Academy Games Awards, the game was nominated for Best Game. It received further nominations for Best Debut at the Game Developers Choice Awards and Best Independent Game at The Game Awards. At the SXSW Gaming Awards, it was nominated for Most Promising New Intellectual Property. It was further nominated for the Seumas McNally Grand Prize at the Independent Games Festival. At The Steam Awards, it received five nominations across multiple years between 2016 and 2024, winning once.[m]
+
+Several Publications placed Stardew Valley on their year-end lists, including The Guardian (5th), Paste (8th), Polygon (8th), Slant Magazine (25th) and The Verge. Game Informer named the game as Best Simulation Game of 2016. In 2024, it received the Best Ongoing Game award by PC Gamer. That same year, Gamesindustry.biz featured it as one of their Games of the Year.
+
+Awards and nominations for Stardew Valley
+| Year | Award | Category | Result | Ref(s)
+| 2016 | Golden Joystick Awards | Best Indie Game | Nominated |
+| PC Game of the Year | Nominated
+| Breakthrough Award | Won
+| The Game Awards 2016 | Best Independent Game | Nominated |
+| 17th Game Developers Choice Awards | Best Debut | Nominated |
+| Independent Games Festival | Seumas McNally Grand Prize | Nominated |
+| SXSW Gaming Awards | Most Promising New Intellectual Property | Nominated |
+| 13th British Academy Games Awards | Best Game | Nominated |
+| The Steam Awards | The 'Best Use Of A Farm Animal' Award | Nominated |
+| The 'I Thought This Game Was Cool Before It Won An Award' Award | Nominated
+| 2017 | The Steam Awards | 'The World Is Grim Enough Let's Just All Get Along' Award | Won |
+| 2018 | The Steam Awards | Labor of Love | Nominated |
+| 2024 | The Steam Awards | Labor of Love | Nominated |
+
+## Legacy
+
+### Impact
+
+Stardew Valley popularized farming and cozy games and helped define the modern farming simulator genre. According to Jess Reyes of Inverse, the game has played a key role in bringing farming and cozy games to broader audiences over the years. Noelle Warner of Destructoid credited it with much of the recent resurgence in farming simulators, calling it a "full-on cultural phenomenon" and one of the most successful indie games. Tomas Franzese of Digital Trends noted that while the original Harvest Moon established the farming sim genre, Stardew Valley's gameplay and world set the modern standard. Franzese further observed that the game has inspired numerous indie titles and led more major companies to explore the genre. Wes Fenlon and Kara Phillips of PC Gamer described Stardew Valley as the backbone of modern farming simulators, noting that new entries in the genre are routinely compared to it. They further wrote that its success sparked a wave of similar "Stardew-esque" games, with many developers drawing inspiration from its formula.
+
+According to Ali Shutler of NME, Stardew Valley has been ranked first among the best video games for reducing stress. Gamasutra named Barone one of the top ten developers for 2016, identifying that he had "single-handedly" developed something that "breathed new life into a genre" otherwise dominated by the Story of Seasons series. In 2017, Matt Perez reported that Forbes named Barone one of their "30 Under 30" people to watch in the area of video games by citing his commitment towards making Stardew Valley.
+
+### Other media
+
+The music of Stardew Valley has been released through soundtracks, collaborations and concert tours. Stardew Valley: Original Soundtrack was issued on September 19, 2016, followed by an official piano sheet music book and album on October 5, 2018. On August 15, 2020, the orchestral album Symphonic Tale: The Place I Truly Belong (Music from Stardew Valley), directed by Kentaro Sato and performed by the Budapest Symphony Orchestra, was released. Released on May 19, 2021, Barone collaborated with Norihiko Hibino on the album series Prescription for Sleep. The collaboration offers piano and saxophone arrangements of ten tracks from the original soundtrack alongside a new composition, "Beauty in the Seasons". Barone announced the first concert tour, Stardew Valley: Festival of Seasons, on October 10, 2023. A second concert tour, Stardew Valley: Symphony of Seasons, was revealed on November 20, 2024. On August 29, 2025, the instrumental album Stardew Valley (Festival of Seasons) was released, featuring 16 songs from the game.
+
+Lego recreation of Pelican Town from Stardew Valley, shown at BrickCon 2024
+
+Stardew Valley has expanded beyond the original game into books and related media. The Stardew Valley Guidebook, written by Barone and Ryan Novak and illustrated by Kari Fry, was released in 2016. The book has been revised and reissued multiple times to align with the game's update versions. A cooperative board game adaptation, Stardew Valley: The Board Game, was released in February 2021. The Official Stardew Valley Cookbook, featuring adaptations of more than 50 in-game recipes, was released on May 14, 2024. In September 2017, journalist and author Jason Schreier described the development process of a number of games, including Stardew Valley, in his book Blood, Sweat, and Pixels: The Triumphant, Turbulent Stories Behind How Video Games Are Made. At BrickCon 2024, the 2-year-long construction of Stardew Valley's Pelican Town out of Lego won the "People's Choice" award. On October 25, 2024, American singer-songwriter Soccer Mommy released a song called "Abigail", referencing the in-game character Abigail.
+
+Several crossovers with other games were released. In September 2022, a collaboration with Terraria added one of its signature weapons, the Meowmere sword, to Stardew Valley. In October 2024, "Friends of Jimbo 2" update for Balatro featured some Stardew Valley characters. On September 2, 2025, Infinity Nikki released a collaboration with Stardew Valley, introducing music and rhythm games-inspired content that allows players to unlock cosmetic items. On November 18, 2025, Among Us released a collaboration with Stardew Valley that ran until February 18, 2026, introducing a range of unlockable Stardew Valley-themed cosmetics. On December 3, 2025, the book The Psychgeist of Pop Culture – Stardew Valley, edited by Elizabeth D. Kilmer and published by Play Story Press, was released. Part of the "The Psychgeist of Pop Culture" series created by Dr. Rachel Kowert, the book examines the psychological mechanisms, themes, and cultural impact of Stardew Valley. On July 27, 2026, Magic: The Gathering cards themed after Stardew Valley were released as part of the Secret Lair series. The Official Stardew Valley Crochet Book, containing 25 crochet patterns, will be released in January 2027.
+
+## Notes
+- ↑ Previously published by Chucklefish
+- ↑ Including the writing, art, audio, and programming
+- ↑ Based on 4 reviews
+- ↑ Based on 30 scored reviews of 32 total reviews
+- ↑ Based on 11 reviews
+- ↑ Based on 10 reviews
+- ↑ Based on 14 scored reviews of 15 total reviews
+- ↑ Based on 75 reviews
+- ↑ Originally rated a 8.8/10 in March 2016, but later re-rated to a 9.5/10 in August 2018, and re-rated to a 10/10 in July 2024 after the 1.6 update
+- ↑ Attributed to multiple references:
+- ↑ Attributed to multiple references:
+- ↑ Attributed to multiple references:
+- ↑ Attributed to multiple references:
+
+## References
+- 1 2 Bryant, Francis (March 17, 2022). "Chucklefish Returns Final Stardew Valley Publishing Duties to ConcernedApe". Game Developer. Archived from the original on March 1, 2026. Retrieved March 1, 2026.
+- 1 2 3 4 5 6 7 8 Baker, Chris (March 9, 2016). "The 4 Years of Self-Imposed Crunch That Went into Stardew Valley". Gamasutra. Archived from the original on July 18, 2017. Retrieved March 9, 2016.
+- 1 2 3 4 5 6 7 Marks, Tom (March 10, 2016). "Interview: What's Next for Stardew Valley". PC Gamer. Archived from the original on July 10, 2017. Retrieved March 10, 2016.
+- ↑ Hancock, Patrick (March 7, 2016). "Review: Stardew Valley". Destructoid. Archived from the original on April 19, 2025. Retrieved April 19, 2025.
+- ↑ Bergin, Lauren (February 2, 2024). "Diablo and Stardew Valley Collide in Creepy New Steam Indie, Demo Coming Soon". PCGamesN. Archived from the original on April 19, 2025. Retrieved April 19, 2025.
+- ↑ Sanchez, Miranda (August 7, 2018). "Stardew Valley Review 2018". IGN Southeast Asia. Archived from the original on April 19, 2025. Retrieved April 19, 2025.
+- ↑ Farthing, Tom (April 6, 2022). "Why You Should Play... Stardew Valley". GamesRadar+. Archived from the original on April 19, 2025. Retrieved April 19, 2025.
+- 1 2 3 4 5 6 7 Cotten, Shailyn (July 12, 2024). "Stardew Valley Review 2024". IGN. Archived from the original on February 3, 2026. Retrieved March 13, 2026.
+- ↑ Phillips, Tom (September 29, 2016). "Stardew Valley Is Changing the Way You Start Your Farm". Eurogamer. Archived from the original on April 19, 2025. Retrieved April 19, 2025.
+- 1 2 Parkin, Simon (October 10, 2017). "Stardew Valley Review". Eurogamer. Archived from the original on April 19, 2025. Retrieved April 19, 2025.
+- ↑ Masem, Matt (October 1, 2018). "Stardew Valley Review". RPGamer. Archived from the original on April 22, 2025. Retrieved April 22, 2025.
+- ↑ Bell, Alice (May 27, 2020). "I am Going to Become a Battery Chicken Farmer in Stardew Valley". Rock, Paper, Shotgun. Archived from the original on May 27, 2025. Retrieved May 29, 2025.
+- ↑ Nielsen, Holly (July 20, 2016). "What's It Like To Start Anew In Stardew Valley?". Rock Paper Shotgun. Archived from the original on April 22, 2025. Retrieved April 22, 2025.
+- ↑ Lada, Jenni (March 22, 2016). "Stardew Valley Update Gives Spouses More Freedom". Siliconera. Archived from the original on April 19, 2025. Retrieved April 19, 2025.
+- 1 2 3 4 5 6 7 8 Leack, Jonathan (March 1, 2016). "Stardew Valley Review". GameRevolution. Archived from the original on February 14, 2026. Retrieved February 14, 2026.
+- ↑ Hartup, Phil (March 18, 2016). "The Happy Place: Why Stardew Valley Is so Much More Than a Parsnip Empire". New Statesman. Archived from the original on October 7, 2024. Retrieved April 19, 2025.
+- ↑ Frank, Allegra (April 30, 2018). "Stardew Valley's Multiplayer Mode Is Nice, But Nothing New". Polygon. Archived from the original on April 22, 2025. Retrieved April 22, 2025.
+- 1 2 Hernandez, Patricia (March 3, 2016). "Stardew Valley's Creator Has Won The Hearts Of PC Gamers". Kotaku. Archived from the original on July 5, 2017. Retrieved March 3, 2016.
+- 1 2 3 4 Singal, Jesse (March 14, 2016). "How a First-Time Developer Created Stardew Valley, 2016's Best Game to Date". Vulture.com. Archived from the original on November 30, 2017. Retrieved March 14, 2016.
+- ↑ Acovino, Vincent; Summers, Juana (January 24, 2025). "The Legacy — and Future — of the Farming Game Stardew Valley". NPR. Archived from the original on February 15, 2026. Retrieved February 15, 2026.
+- ↑ Grayson, Nathan (February 29, 2016). "Steam's Latest Hit Is A Game About Farming And Relationships". Kotaku. Archived from the original on April 19, 2025. Retrieved April 19, 2025.
+- ↑ Lin, Amy (February 23, 2016). "Stardew Valley: Pushing The Boundaries of Farming RPGs". The Cornell Daily Sun. Archived from the original on August 14, 2017. Retrieved March 9, 2016.
+- ↑ Phillips, Tom (February 27, 2017). "Here's What Stardew Valley Looked like Five Years Ago". Eurogamer. Archived from the original on April 16, 2022. Retrieved April 16, 2022.
+- ↑ Faulkner, Cameron (March 19, 2024). "Here's What ConcernedApe Uses to Work on Stardew Valley and to Unwind". Polygon. Archived from the original on April 4, 2024. Retrieved May 8, 2024.
+- 1 2 3 Dealessandri, Marie (April 8, 2016). "How Stardew Valley Won Steam". MCV. Archived from the original on April 22, 2016. Retrieved April 12, 2016.
+- ↑ Chalk, Andy (December 1, 2021). "Stardew Valley Update 'Futureproofs the Game' with Improved Modding Support". PC Gamer. Archived from the original on February 12, 2022. Retrieved February 12, 2022.
+- ↑ Fenlon, Wes; Phillips, Kara (April 30, 2025). "Eric Barone Has Regrets About Not Fleshing out Stardew Valley's Characters More, But Likes That It's so Open Ended Since It Makes Things 'More Personal' for Each Player". PC Gamer. Archived from the original on May 20, 2025. Retrieved September 8, 2025.
+- 1 2 Frank, Allegra (February 29, 2016). "How Did Indie Farming Sim Stardew Valley Top the Steam Sales Chart?". Polygon. Archived from the original on July 8, 2017. Retrieved March 2, 2016.
+- ↑ Grayson, Nathan (March 21, 2016). "The Past, Present, And Future Of Stardew Valley". Kotaku. Archived from the original on July 17, 2017. Retrieved March 22, 2016.
+- ↑ O'Conner, Alice (May 3, 2016). "Stardew Valley Recruits Help For Co-Op". Rock Paper Shotgun. Archived from the original on May 31, 2016. Retrieved May 3, 2016.
+- ↑ Pagat, Mat (May 2, 2016). "Stardew Valley Multiplayer, Console Ports Confirmed". GameSpot. Archived from the original on July 10, 2016. Retrieved June 5, 2016.
+- ↑ Nunnelley, Stephany (August 1, 2017). "Stardew Valley Multiplayer Details Emerge, Beta Test Coming to Steam at the End of 2017". VG247. Archived from the original on August 1, 2017. Retrieved August 1, 2017.
+- ↑ Donnelley, Joe (April 30, 2018). "Stardew Valley Launches Multiplayer Beta". PC Gamer. Archived from the original on May 1, 2018. Retrieved April 30, 2018.
+- ↑ Donnelly, Joe (August 1, 2018). "Stardew Valley Multiplayer Out Now on PC". PC Gamer. Archived from the original on August 1, 2018. Retrieved August 1, 2018.
+- ↑ Frank, Allegra (December 10, 2018). "Stardew Valley's Big Multiplayer Update Hits Switch This Week". Polygon. Archived from the original on December 11, 2018. Retrieved January 3, 2019.
+- ↑ Valentine, Rebekah (December 14, 2018). "Eric Barone Forming Team for Stardew Valley". GamesIndustry.biz. Archived from the original on December 15, 2018. Retrieved December 14, 2018.
+- ↑ Blake, Vikki (December 3, 2018). "Stardew Valley Dev Splits with UK Publishing Partner Chucklefish". Eurogamer. Archived from the original on March 17, 2022. Retrieved March 17, 2022.
+- ↑ Kidwell, Emma (November 30, 2018). "Stardew Valley Dev Announces Decision to Self-Publish". Gamasutra. Archived from the original on December 1, 2018. Retrieved November 30, 2018.
+- ↑ Craddock, Ryan (October 7, 2019). "Stardew Valley Creator Opts To Self-Publish Game On Switch Amid Chucklefish Allegations". Nintendo Life. Archived from the original on March 20, 2026. Retrieved March 20, 2026.
+- ↑ Olson, Mathew (October 8, 2019). "Stardew Valley's Creator on Self-Publishing, The 'Everything' Update, And His Future as a Solo Developer". USgamer. Archived from the original on October 8, 2019. Retrieved March 17, 2022.
+- ↑ "Stardew Valley Wiki Ownership Change". Stardew Valley Developer Blog. February 23, 2021. Archived from the original on March 7, 2021. Retrieved June 16, 2022.
+- ↑ "Move To Self-Publishing For iOS". Stardew Valley Developer Blog. December 7, 2021. Archived from the original on December 9, 2021. Retrieved March 17, 2022.
+- ↑ Chalk, Andy (March 17, 2022). "Stardew Valley Creator Eric Barone Hosts a mini-AMA On Twitter". PC Gamer. Archived from the original on March 17, 2022. Retrieved March 17, 2022.
+- ↑ Cryer, Hirun (March 19, 2024). "Stardew Valley 1.6 Update Release Date and Patch Notes We Know so Far". GamesRadar+. Archived from the original on September 6, 2025. Retrieved September 6, 2025.
+- ↑ Gerblick, Jordan (October 24, 2024). "Eric Barone Confirms Stardew Valley Update 1.6.9 for All Platforms and Reminds Fans Some New Stuff Is 'Better Experienced' on a New Save". GamesRadar+. Archived from the original on November 21, 2024. Retrieved November 21, 2024.
+- ↑ Devore, Jordan (July 20, 2016). "Smile-Inducing Farm Sim Stardew Valley Hits Mac, Linux Next Week". Destructoid. Archived from the original on October 17, 2016. Retrieved July 20, 2016.
+- 1 2 Pereira, Chris (June 13, 2016). "Stardew Valley Confirmed for PS4, Xbox One, And Wii U". GameSpot. Archived from the original on June 15, 2016. Retrieved June 13, 2016.
+- ↑ Campbell, Evan (November 29, 2016). "Stardew Valley Console Release Dates Announced, Now Coming to Nintendo Switch". IGN. Archived from the original on November 30, 2016. Retrieved November 29, 2016.
+- ↑ Dutton, Fred (December 13, 2016). "New on PlayStation Store This Week: Stardew Valley, DriveDriveDrive, More". PlayStation.Blog. Archived from the original on March 20, 2026. Retrieved March 20, 2026.
+- ↑ Matulef, Jeffrey (November 29, 2016). "Stardew Valley Crops up on Xbox One in Two Weeks". Eurogamer. Archived from the original on November 30, 2016. Retrieved November 29, 2016.
+- ↑ Lada, Jenni (February 28, 2017). "Chucklefish Bringing WarGroove, Stardew Valley, And Pocket Rumble To The Switch". Siliconera. Archived from the original on July 5, 2017. Retrieved February 28, 2017.
+- ↑ Knezevic, Kevin (October 2, 2017). "Nintendo Switch Version Of Stardew Valley Releases This Week". GameSpot. Archived from the original on October 2, 2017. Retrieved October 2, 2017.
+- ↑ Lada, Jenni (January 19, 2017). "Stardew Valley Vita Port Under Investigation". Siliconera. Archived from the original on July 6, 2017. Retrieved January 19, 2017.
+- ↑ Frank, Allegra (May 14, 2018). "Stardew Valley on PS Vita Lives, And It's Almost Here". Polygon. Archived from the original on May 16, 2018. Retrieved May 14, 2018.
+- ↑ Passalacqua, Michael (February 3, 2017). "Stardew Valley Collector's Edition Announced for Retail". IGN. Archived from the original on August 22, 2017. Retrieved February 3, 2017.
+- ↑ Madnani, Mikhail (February 26, 2019). "Stardew Valley for Android Finally Has a Confirmed Release Date". TouchArcade. Archived from the original on February 27, 2019. Retrieved February 26, 2019.
+- ↑ Webster, Andrew (October 9, 2018). "Peaceful Farming Sim Stardew Valley Is Coming to The iPhone". The Verge. Archived from the original on October 9, 2018. Retrieved October 9, 2018.
+- ↑ Devore, Jordan (October 9, 2018). "Stardew Valley Is Headed to iOS This Month and Then Android". Destructoid. Archived from the original on March 8, 2021. Retrieved October 9, 2018.
+- ↑ Lawler, Richard (December 19, 2019). "Musk: Holiday Tesla Update Adds Stardew Valley, Self-Driving Preview". Engadget. Archived from the original on December 20, 2019. Retrieved December 20, 2019.
+- ↑ Marshall, Cass (July 30, 2020). "This Adorable Physical Copy of Stardew Valley Comes with Your Own Deed". Polygon. Archived from the original on February 12, 2021. Retrieved April 9, 2021.
+- ↑ Doolan, Liam (December 18, 2025). "Surprise! Stardew Valley – Nintendo Switch 2 Edition Is Now Available". Nintendo Life. Archived from the original on February 15, 2026. Retrieved February 15, 2026.
+- ↑ Marks, Tom (March 4, 2016). "The Best Stardew Valley Mods". PC Gamer. Archived from the original on July 7, 2017. Retrieved March 9, 2016.
+- ↑ "Stardew Valley Mods". Nexus Mods.
+- ↑ "Stardew Valley Expanded". Nexus Mods :: Stardew Valley.
+- ↑ Valentine, Rebekah (February 3, 2026). "Stardew Valley Community and Creators on the Game's 10th Anniversary". IGN. Archived from the original on February 15, 2026. Retrieved February 15, 2026.
+- 1 2 Castello, Jay (December 8, 2022). "The 23 Best Stardew Valley Mods to Shake up Your Playthrough". Polygon. Archived from the original on April 30, 2025. Retrieved May 8, 2024.
+- ↑ Bellingham, Hope (December 2, 2021). "New Stardew Valley Update Adds Support for Modders". GamesRadar+. Archived from the original on April 30, 2025. Retrieved December 26, 2023.
+- ↑ Kamen, Matt (December 1, 2021). "Stardew Valley 1.5.5 Update Adds More Support for Modders". NME. Archived from the original on April 30, 2025. Retrieved December 26, 2023.
+- ↑ Kennedy, Victoria (March 10, 2025). "Stardew Valley Baldur's Gate 3 Mod Gives You Another Way to Romance Sultry Vampire Astarion". Eurogamer. Archived from the original on April 30, 2025. Retrieved April 30, 2025.
+- ↑ Wales, Matt (March 31, 2025). "Stardew Valley Baldur's Gate 3 Mod Praised by Larian Boss Gets Yanked by Lawyers". Eurogamer. Archived from the original on April 30, 2025. Retrieved April 30, 2025.
+- 1 2 3 "Stardew Valley iOS (iPhone/iPad) Critic Reviews". Metacritic. Archived from the original on February 14, 2026. Retrieved February 14, 2026.
+- 1 2 3 "Stardew Valley PC Critic Reviews". Metacritic. Archived from the original on February 14, 2026. Retrieved February 14, 2026.
+- 1 2 3 "Stardew Valley PlayStation 4 Critic Reviews". Metacritic. Archived from the original on February 14, 2026. Retrieved February 14, 2026.
+- 1 2 3 "Stardew Valley Xbox One Critic Reviews". Metacritic. Archived from the original on February 14, 2026. Retrieved February 14, 2026.
+- 1 2 3 "Stardew Valley Nintendo Switch Critic Reviews". Metacritic. Archived from the original on February 14, 2026. Retrieved February 14, 2026.
+- 1 2 3 "Stardew Valley Reviews". OpenCritic. Archived from the original on February 14, 2026. Retrieved February 14, 2026.
+- 1 2 3 4 5 Wöbbeking, Jan (March 18, 2016). "Stardew Valley (Simulation) – Kopie Schlägt Das Original?". 4Players (in German). Archived from the original on February 14, 2026. Retrieved February 14, 2026.
+- 1 2 3 4 5 6 Gwaltney, Javy (February 26, 2016). "Stardew Valley Review". Game Informer. Archived from the original on January 3, 2026. Retrieved February 14, 2016.
+- 1 2 3 4 5 6 Schulz, Elena (March 3, 2016). "Stardew Valley Im Test – In Jedem Steckt Ein Bauer". GameStar. Archived from the original on January 27, 2021. Retrieved February 14, 2026.
+- 1 2 3 4 5 Plagge, Kallie (May 2, 2017). "Stardew Valley Review". IGN. Archived from the original on February 14, 2026. Retrieved February 14, 2026.
+- 1 2 Sanchez, Miranda (August 7, 2018). "Stardew Valley Review 2018". IGN. Archived from the original on August 7, 2018. Retrieved January 2, 2019.
+- 1 2 3 4 Lucas, Daniella (February 26, 2016). "Stardew Valley Review". PC Gamer. Archived from the original on February 14, 2026. Retrieved February 14, 2026.
+- 1 2 3 4 Velocci, Carli (March 29, 2016). "Stardew Valley Review". Polygon. Archived from the original on March 29, 2016. Retrieved February 14, 2026.
+- ↑ Espineli, Matt (November 20, 2016). "Harvest Moon Creator on His New Game and How Stardew Valley Carries on His Legacy". GameSpot. Archived from the original on June 10, 2017. Retrieved November 20, 2016.
+- ↑ Wright, Steven T. (April 15, 2016). "Is Stardew Valley Trying to Turn Us into Communists?". Paste. Archived from the original on May 27, 2020. Retrieved August 15, 2022.
+- ↑ Wilson, Lena (April 27, 2021). "Live Your Gay Millennial Pandemic Fantasy in Stardew Valley". The New York Times. Archived from the original on April 27, 2021. Retrieved August 22, 2021.
+- ↑ Brooks, Laken (March 23, 2021). "How Video Games Can Help LGBTQ+ Players Feel like Themselves". The Washington Post. Archived from the original on June 18, 2021. Retrieved August 22, 2021.
+- 1 2 Hart, Aimee (July 20, 2020). "Stardew Valley Is Not the LGBT Utopia I First Thought It Was". Gayming Magazine. Archived from the original on November 2, 2022. Retrieved August 2, 2022.
+- ↑ Lynn, Lottie (June 25, 2020). "Pride Week: Witnessing the Rise of LGBT+ Representation". Eurogamer. Archived from the original on June 26, 2020. Retrieved August 22, 2021.
+- ↑ "The 500 Best Video Games of All Time". Polygon. November 27, 2017. Archived from the original on February 14, 2026. Retrieved February 14, 2026.
+- ↑ McNamara, Andy (April 2018). "The Top 300 Games of All Time". Game Informer. No. 300. Sunrise Publications. p. 39. ISSN 1067-6392. Retrieved March 20, 2026. The appeal of Stardew Valley wasn't about presenting new ideas - it was about refining and combining old ones. Drawing inspiration from sims like Harvest Moon and Minecraft, Stardew Valley mixed farming, crafting, and combat into an experience full of old-school charm. The likeable residents of Pelican Town created an immersive sense of community, and the satisfaction of going through your list of chores extended countless play sessions for 'just one more day'.
+- ↑ Gordon, Jonathan (May 2018). "The 200 Greatest Games of All Time". GamesTM. Vol. 2, no. 200 (Special ed.). Future PLC. p. 15. ISSN 1478-5889. Stardew Valley wasn't interested in redefining a genre - it wasn't concerned with fostering new ideas or implementing any great change. Stardew Valley was merely interested in taking a good thing and making it even better; refining, combining and condensing elements from across the various sims such as Harvest Moon and Minecraft and rendering them into an experience that is bursting with charm and personality.
+- ↑ West, Josh (November 23, 2021). "The 50 Best Games of All Time". GamesRadar+. Archived from the original on November 24, 2021. Retrieved November 26, 2021.
+- ↑ Aubrey, Dave (September 10, 2022). "The 100 Best Video Games of All Time, Ranked". USA Today. Archived from the original on December 6, 2022. Retrieved September 14, 2022.
+- ↑ Colantonio, Giovanni (May 5, 2023). "The 50 Best Video Games of All Time". Digital Trends. Archived from the original on May 5, 2023. Retrieved May 6, 2023.
+- ↑ Velocci, Carli (April 3, 2024). "In 8 Years, Stardew Valley Never Lost Sight of Its Core Philosophy". Polygon. Archived from the original on August 11, 2025. Retrieved August 11, 2025.
+- ↑ Marks, Tom (March 10, 2016). "Interview: What's Next for Stardew Valley". PC Gamer. Archived from the original on February 10, 2025. Retrieved May 1, 2025.
+- ↑ Frank, Allegra (April 13, 2016). "Stardew Valley Tops a Million Copies Sold, Two Months After Launch". Polygon. Archived from the original on July 3, 2017. Retrieved April 13, 2016.
+- ↑ Williams, Mike (January 3, 2017). "GTA 5 and Civilization 6 Top Steam Best-Sellers Of 2016". US Gamer. Archived from the original on January 4, 2017. Retrieved January 3, 2017.
+- ↑ Hernandez, Patricia (March 2, 2016). "A Surprising Number of People Feel Bad For Pirating Stardew Valley". Kotaku. Archived from the original on March 3, 2016. Retrieved March 9, 2016.
+- ↑ Chan, Stephanie (January 19, 2018). "SuperData: Stardew Valley Is An Indie Success With Over 3.5 million Copies Sold". VentureBeat. Archived from the original on January 20, 2018. Retrieved January 19, 2018.
+- ↑ Phillips, Tom (January 19, 2018). "Nintendo Switch's Most-Downloaded Game in 2017 Was Stardew Valley". Eurogamer. Archived from the original on January 20, 2018. Retrieved January 19, 2018.
+- ↑ Valentine, Rebekah (November 15, 2018). "Stardew Valley grosses $1 million in iOS debut". GamesIndustry.biz. Archived from the original on November 15, 2018. Retrieved November 15, 2018.
+- ↑ Valentine, Rebekah (February 3, 2026). "Stardew Valley Turns 10: The Big ConcernedApe Interview". IGN. Archived from the original on February 15, 2026. Retrieved February 15, 2026.
+- 1 2 Sheridan, Connor (November 18, 2016). "Overwatch Scoops Five Awards, Firewatch Wins Best Indie Game: Here Are All the Golden Joystick 2016 Winners". GamesRadar+. Archived from the original on March 26, 2017. Retrieved December 2, 2016.
+- 1 2 Loveridge, Sam (September 15, 2016). "Golden Joystick Awards 2016 Voting Now Open to the Public". Digital Spy. Archived from the original on February 19, 2026. Retrieved March 13, 2026.
+- 1 2 Webber, Jordan Erica (March 9, 2017). "BAFTA Games Awards 2017: Inside and Uncharted 4 Lead the Way". The Guardian. Archived from the original on March 10, 2017. Retrieved March 9, 2017.
+- 1 2 Makuch, Eddie (January 4, 2017). "Game of the Year Nominees and More Revealed for Game Developers Choice Awards". GameSpot. Archived from the original on January 9, 2017. Retrieved January 4, 2017.
+- 1 2 Stark, Chelsea (December 1, 2016). "The Game Awards: Here's the Full Winners List". Polygon. Archived from the original on December 2, 2016. Retrieved December 2, 2016.
+- 1 2 Makuch, Eddie (January 25, 2017). "All The 2017 SXSW Game Award Nominees". GameSpot. Archived from the original on April 16, 2017. Retrieved March 5, 2017.
+- 1 2 Hall, Charlie (January 9, 2017). "Hyper Light Drifter, Inside and Virginia Among Nominees for 2017 IGF Awards". Polygon. Archived from the original on January 10, 2017. Retrieved January 9, 2017.
+- 1 2 Sarkar, Samit (December 20, 2016). "2016 Steam Awards Finalists Go All the Way Back to 2006". Polygon. Archived from the original on December 21, 2016. Retrieved April 14, 2025.
+- 1 2 Chalk, Andy (January 3, 2018). "The 2017 Steam Awards Winners Are Revealed". PC Gamer. Archived from the original on September 15, 2020. Retrieved April 14, 2025.
+- 1 2 Singletary, Charles Jr (February 8, 2019). "The Steam Awards 2018 Winners Announced". Shacknews. Archived from the original on February 9, 2019. Retrieved April 14, 2025.
+- 1 2 Watts, Steve (January 2, 2025). "The Steam Awards 2024 Winners Revealed". GameSpot. Archived from the original on December 17, 2024. Retrieved April 14, 2025.
+- ↑ Stuart, Keith (December 8, 2016). "The 10 Best Video Games of 2016". The Guardian. Archived from the original on February 15, 2026. Retrieved February 15, 2026.
+- ↑ Martin, Garrett (December 8, 2016). "The 25 Best Videogames of 2016". Paste. Archived from the original on April 14, 2025. Retrieved April 14, 2025.
+- ↑ de Rochefort, Simone (January 3, 2017). "Polygon's 2016 Games of the Year #8: Stardew Valley". Polygon. Archived from the original on April 14, 2025. Retrieved April 14, 2025.
+- ↑ "The 25 Best Video Games of 2016". Slant Magazine. December 5, 2016. Archived from the original on April 14, 2025. Retrieved April 14, 2025.
+- ↑ Webster, Andrew (December 14, 2016). "The 11 Best Video Games of 2016". The Verge. Archived from the original on March 1, 2017. Retrieved April 15, 2025.
+- ↑ Marchiafava, Jeff (January 4, 2017). "Game Informer Best of 2016 Awards". Game Informer. Archived from the original on January 5, 2017. Retrieved April 14, 2025.
+- ↑ Phillips, Kara (December 18, 2024). "Best Ongoing Game 2024: Stardew Valley". PC Gamer. Archived from the original on November 10, 2025. Retrieved February 15, 2026.
+- ↑ Dealessandri, Marie (December 16, 2024). "Stardew Valley | Games of the Year 2024". GamesIndustry.biz. Archived from the original on April 14, 2025. Retrieved April 14, 2025.
+- ↑ Reyes, Jess (March 1, 2023). "7 Years Ago, One Indie Farming Game Changed the Entire Industry Forever". Inverse. Archived from the original on September 12, 2024. Retrieved November 11, 2024.
+- ↑ Warner, Noelle (September 20, 2022). "How Stardew Valley Ushered in the Farming Sim Renaissance". Destructoid. Archived from the original on January 22, 2024. Retrieved April 18, 2025.
+- ↑ Franzese, Tomas (June 28, 2022). "Stardew Valley's Influence on Gaming Is Only Becoming Stronger". Digital Trends. Archived from the original on March 29, 2026. Retrieved March 29, 2026.
+- ↑ Fenlon, Wes; Phillips, Kara (April 30, 2025). "Stardew Valley Creator Eric Barone Hasn't 'Really' Played a Lot of Other Farming and Life Sims, But He Appreciates the Impact the Game Has Had on the Genre-'it Seems to Have Inspired a Lot More People to Consider This Kind of Game'". PC Gamer. Archived from the original on February 15, 2026. Retrieved February 15, 2026.
+- ↑ Shutler, Ali (November 29, 2024). "These Are the Best Video Games for Reducing Stress". NME. Archived from the original on January 3, 2025. Retrieved December 31, 2024.
+- ↑ "Gamasutra's Best of 2016: The Top 10 Game Developers of the Year". Gamasutra. December 12, 2016. Archived from the original on December 21, 2016. Retrieved December 12, 2016.
+- ↑ Perez, Matt (January 3, 2017). "30 Under 30 In Games 2017: The Creators And Founders Behind TSM, Stardew Valley And Cards Against Humanity". Forbes. Archived from the original on January 4, 2017. Retrieved January 3, 2017.
+- ↑ "Stardew Valley (Original Game Soundtrack)". Apple Music. September 19, 2016. Archived from the original on January 26, 2025. Retrieved November 14, 2024.
+- ↑ Makuch, Eddie (September 26, 2018). "Stardew Valley's Music Gets More Peaceful In New Piano Album, Listen To A Track Here". GameSpot. Archived from the original on March 1, 2022. Retrieved March 1, 2022.
+- ↑ "Symphonic Tale: The Place I Truly Belong (Music from Stardew Valley)". Apple Music. February 15, 2026. Archived from the original on March 20, 2026. Retrieved February 15, 2026.
+- ↑ Makuch, Eddie (April 29, 2021). "Stardew Valley's Music Gets Lovely Lullaby Remix In Prescription For Sleep Album". GameSpot. Archived from the original on May 1, 2025. Retrieved May 1, 2025.
+- ↑ Doolan, Liam (October 11, 2023). "Stardew Valley 'Festival Of Seasons' Concert Tour Announced". Nintendo Life. Archived from the original on May 1, 2025. Retrieved May 1, 2025.
+- ↑ Shutler, Ali (November 21, 2024). "Stardew Valley Announces Second World Concert Tour". NME. Archived from the original on March 10, 2025. Retrieved May 1, 2025.
+- ↑ "Stardew Valley (Festival of Seasons)". Apple Music. February 15, 2026. Archived from the original on March 20, 2026. Retrieved February 15, 2026.
+- ↑ Carpenter, Nicole (April 4, 2024). "Forget the Watering Can — Your Best Stardew Valley Tool Is a Guidebook". Polygon. Archived from the original on May 1, 2025. Retrieved May 1, 2025.
+- ↑ Campbell, Ian Carlos (February 23, 2021). "Stardew Valley Is Now a Cooperative Board Game". The Verge. Archived from the original on February 27, 2021. Retrieved February 28, 2021.
+- ↑ Raynor, Kelsey (August 18, 2023). "An Official Stardew Valley Cookbook Is Available for Pre-Order Now". VG247. Archived from the original on May 1, 2025. Retrieved May 1, 2025.
+- ↑ Blake, Vikki (May 19, 2024). "Stardew Valley's Cookbook Is Here, And It 'Brings the Valley's Incredible Flavours to the Dinner Table'". Eurogamer. Archived from the original on May 1, 2025. Retrieved May 1, 2025.
+- ↑ Weldon, Glen (September 5, 2017). "'Blood, Sweat, And Pixels': For Designers Of Video Games, It's Always Crunch Time". NPR. Archived from the original on September 5, 2017. Retrieved May 1, 2025.
+- ↑ Morton, Lauren (September 12, 2024). "This Incredible Stardew Valley Lego Build Won an Award and Got a Surprise Visit from ConcernedApe". PC Gamer. Archived from the original on March 21, 2026. Retrieved March 21, 2026.
+- ↑ Carpenter, Nicole (October 22, 2024). "Soccer Mommy Wrote a Love Song for Stardew Valley's Abigail for Her New Album". Polygon. Archived from the original on April 6, 2025. Retrieved October 29, 2024.
+- ↑ "Abigail". Apple Music. Archived from the original on March 31, 2026. Retrieved March 31, 2026.
+- ↑ Lewis, Catherine (March 21, 2024). "Stardew Valley Update 1.6 Secretly Added a Terraria Easter Egg so Incredibly Specific That I Can't Believe Fans Found It in Just 2 Days". GamesRadar+. Archived from the original on November 26, 2024. Retrieved August 22, 2025.
+- ↑ Chalk, Andy (October 24, 2024). "Balatro Adds New Card Backs from Stardew Valley, Cyberpunk 2077, Slay the Spire, And Binding of Isaac, And They're All Free". PC Gamer. Archived from the original on March 29, 2025. Retrieved October 25, 2024.
+- ↑ Saed, Sherif (September 2, 2025). "Infinity Nikki's Latest Update Lets You Build Your Dream Home and Pal Up with a Stardew Valley Junimo". VG247. Archived from the original on February 27, 2026. Retrieved February 27, 2026.
+- ↑ Marnell, Blair (November 18, 2025). "Among Us And Stardew Valley Collab Brings Free Rewards For A Limited Time". GameSpot. Archived from the original on February 15, 2026. Retrieved February 15, 2026.
+- ↑ "The Psychgeist of Pop Culture – Stardew Valley – Play Story Press".
+- ↑ "Secret Lair: Superdrop of the Moonlight Jellies". MAGIC: THE GATHERING.
+- ↑ @DelReyBooks (July 9, 2026). "Get ready to bring the cozy charm of #StardewValley to life with this official book of 25 whimsical crochet patterns!" (Tweet) – via X (formerly Twitter).
+
+## External links
+
+Wikimedia Commons has media related to Stardew Valley.
+- Official website
+- Stardew Valley at IMDb
+- Stardew Valley at MobyGames
+| v; t; e ConcernedApe
+| Games | Stardew Valley; Haunted Chocolatier; Stardew Valley: The Board Game
+| Concerts | Stardew Valley: Festival of Seasons; Stardew Valley: Symphony of Seasons
+| Other media | The Official Stardew Valley Cookbook; Stardew Valley: Original Soundtrack
+| v; t; e Stardew Valley media
+| Created by Eric Barone
+| Other media | The Board Game; The Official Stardew Valley Cookbook; Original Soundtrack
+| Tours | Festival of Seasons; Symphony of Seasons
+| Fan media | "Abigail" (song); Stardew Valley Expanded
+
+Retrieved from "https://en.wikipedia.org/w/index.php?title=Stardew_Valley&oldid=1392375958"
+
+Categories:
+- Stardew Valley
+- 505 Games games
+- 2016 video games
+- Android (operating system) games
+- Apple Arcade games
+- Cancelled Wii U games
+- Chucklefish games
+- ConcernedApe games
+- Cooperative video games
+- Cozy simulation games
+- Farm life sims
+- Golden Joystick Award winners
+- Indie games
+- IOS games
+- LGBTQ-related video games
+- Linux games
+- MacOS games
+- Microsoft XNA games
+- Multiplayer and single-player video games
+- Nintendo Switch 2 games
+- Nintendo Switch games
+- PlayStation 4 games
+- PlayStation Network games
+- PlayStation Vita games
+- Retro-style video games
+- Role-playing video games
+- Social simulation video games
+- Top-down video games
+- Video games about farming
+- Video games developed in the United States
+- Video games set in towns
+- Video games with user-generated gameplay content
+- Video games using procedural generation
+- Video games with customizable avatars
+- Video games with gender-selectable protagonists
+- Windows games
+- Xbox Cloud Gaming games
+- Xbox One games
+
+Hidden categories:
+- Articles with short description
+- Short description is different from Wikidata
+- Good articles
+- Use mdy dates from February 2026
+- Articles using Infobox video game using locally defined parameters
+- Articles using Wikidata infoboxes with locally defined images
+- Articles with hAudio microformats
+- Articles containing potentially dated statements from 2026
+- All articles containing potentially dated statements
+- Articles using Video game reviews template in single platform mode
+- CS1: unfit URL
+- CS1 German-language sources (de)
+- Commons category link from Wikidata

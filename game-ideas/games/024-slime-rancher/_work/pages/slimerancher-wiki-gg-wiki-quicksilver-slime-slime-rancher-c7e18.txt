@@ -1,0 +1,99 @@
+ADDRESS: https://slimerancher.wiki.gg/wiki/Quicksilver_Slime_(Slime_Rancher)
+READ ON: 2026-12-25
+
+# Quicksilver Slime - Slime Rancher Wiki
+
+From Slime Rancher Wiki
+
+(Redirected from Quicksilver Slime (Slime Rancher))
+
+Jump to navigation Jump to search
+
+Quicksilver Slime
+
+A swift, sterling shimmer of static slime. (repeat)
+
+Facts
+
+Diet
+
+Electricity
+
+Favorite
+
+None
+
+Plort
+
+Quicksilver Plort
+
+Toy
+
+None
+
+Info
+
+Appearance
+
+Nimble Valley
+
+Quicksilver Slime is a slime found in Slime Rancher.
+
+## Contents
+- 1 Description
+- 2 Slimepedia entry
+- 2.1 Slimeology
+- 2.2 Rancher Risks
+- 2.3 Plortonomics
+- 3 Appearance
+- 4 Features
+- 5 Trivia
+- 6 Gallery
+- 7 History
+
+## Description
+
+...
+
+## Slimepedia entry
+
+### Slimeology
+
+Quicksilver slimes are among the rarest slimes on the Far, Far Range, thanks in large part to their only known habitat being owned exclusively by Mochi Miles.
+
+Quicksilver slimes are lightning quick, and feed on electricity. This is generally accompanied by their moving really fast and slowly accumulating the static charge they generate. However, Mochi has decided to speed up the process and created a method for feeding them energy in a far more direct fashion.
+
+### Rancher Risks
+
+Quicksilver slimes are not normally harmful to a rancher as the static they generate has a low current.
+
+However, Mochi's method of feeding them a great deal of electricity at once makes quicksilver slimes temporarily overcharged with a current high enough to be harmful if touched. So be careful when firing those spark shots as a mob of well-fed quicksilvers could leave you zapped!
+
+### Plortonomics
+
+Mochi sells quicksilver plorts off-market and little is known about her buyers or their motives.
+
+## Appearance
+
+## Features
+
+## Trivia
+- ...
+
+## Gallery
+
+## History
+| Full Release
+| 1.1.0 | A prototype version of the Quicksilver Slime was added into the game's files, using the Fire Slime model as a placeholder. It moved around faster than the other slimes, and it wasn't able to be fed.
+| 1.1.2 | Quicksilver Slimes are no longer vaccable.
+| | Can be fed with the upcoming Valley items, which are also still in the prototype stage. Shooting a Valley AOE and a Valley Small item would result in the slime dropping a plort, although the Valley Slow did not.
+| 1.2.0 | Implemented.
+| 1.2.1 | Fixed some quicksilver slime sounds so they now sound like quicksilver slimes.
+
+Retrieved from "https://slimerancher.wiki.gg/wiki/Quicksilver_Slime?oldid=6501"
+
+Category:
+- Slimes (SR)
+
+Hidden category:
+- Pages with DRUID infoboxes

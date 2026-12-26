@@ -1,0 +1,467 @@
+ADDRESS: https://www.gamedeveloper.com/design/postmortem-frictional-games-i-amnesia-the-dark-descent-i-
+READ ON: 2026-12-25
+
+# Design | Game Developer
+
+- chevron_leftHomechevron_right
+- Design
+
+# Design
+
+Discover coverage of gameplay design, game mechanics, level design, systems design, narrative design, quest design, UX and UI design, player experience, combat systems, prototyping, and game design theory. Learn how designers turn concepts into engaging interactive experiences and how design decisions evolve throughout game development.
+
+Mobilepodcasts
+
+GDC Side Quest - What Wordle and Connections Taught the New York Times about making CrossplayGDC Side Quest - What Wordle and Connections Taught the New York Times about making Crossplay
+From Wordle to Connections to Crossplay, the New York Times has made brain games a part of their media business.
+
+byGame Developer Podcast
+
+Dec 24, 2026
+
+Design
+
+Obituary: Game accessibility advocate Thomas Westin passes awayObituary: Game accessibility advocate Thomas Westin passes away
+
+byImran Khan
+
+Dec 15, 2026
+
+1 Min Read
+
+Businesspodcasts
+
+End-of-year reflections on 2026, ft. Mark DeLouraEnd-of-year reflections on 2026, ft. Mark DeLoura
+
+byGame Developer Podcast
+
+Dec 11, 2026
+
+Design
+
+Obituary: LucasArts veteran Hal Barwood has passed away at 86Obituary: LucasArts veteran Hal Barwood has passed away at 86
+
+byImran Khan
+
+Dec 9, 2026
+
+1 Min Read
+
+Design
+
+Opinion: Grand Theft Auto VI and World of Warcraft: Forever show that mundanity is having a momentOpinion: Grand Theft Auto VI and World of Warcraft: Forever show that mundanity is having a moment
+
+byBryant Francis
+
+Nov 24, 2026
+
+7 Min Read
+
+Designpodcasts
+
+Is Control Resonant's protagonist a 'sad wet man?' ft. Mikael KasurinenIs Control Resonant's protagonist a 'sad wet man?' ft. Mikael Kasurinen
+
+byGame Developer Podcast
+
+Nov 20, 2026
+
+Design
+
+Clair Obscur: Expedition 33's narrative lead wants to change game funding
+
+Clair Obscur: Expedition 33's narrative lead wants to change game funding
+
+Nov 18, 2026
+2 Min Read
+
+byImran Khan,Contributing Editor
+
+Console
+
+Shigeru Miyamoto selected as inaugural Legend Award inductee at DICE Awards
+
+Shigeru Miyamoto selected as inaugural Legend Award inductee at DICE Awards
+
+Nov 16, 2026
+1 Min Read
+
+byImran Khan,Contributing Editor
+
+PC
+
+Riot unveils New Dawn, a major overhaul for League of Legends
+
+Riot unveils New Dawn, a major overhaul for League of Legends
+
+Nov 16, 2026
+1 Min Read
+
+byImran Khan,Contributing Editor
+
+podcasts
+
+PC
+
+Development secrets of Dressmaker, ft. Ruan Rothmann & Sara Laubscher
+
+Development secrets of Dressmaker, ft. Ruan Rothmann & Sara Laubscher
+
+Nov 13, 2026
+
+byGame Developer Podcast
+
+Production
+
+GenAI-using developers say they mostly employ it for 'research and brainstorming'
+
+GenAI-using developers say they mostly employ it for 'research and brainstorming'
+
+Nov 12, 2026
+3 Min Read
+
+byBryant Francis,Senior Editor
+
+Design
+
+What Rami Ismail learned during his return to game development
+
+What Rami Ismail learned during his return to game development
+
+Nov 3, 2026
+7 Min Read
+
+byBryant Francis,Senior Editor
+
+Production
+
+Zelda producer: Ocarina of Time remake helps junior staff learn classic insights
+
+Zelda producer: Ocarina of Time remake helps junior staff learn classic insights
+
+Nov 2, 2026
+3 Min Read
+
+byImran Khan,Contributing Editor
+
+podcasts
+
+Design
+
+Busting myths in game writing ft. Bruno Dias, Aysha Farah, & Andrea Saravia Perez
+
+Busting myths in game writing ft. Bruno Dias, Aysha Farah, & Andrea Saravia Perez
+
+Oct 9, 2026
+
+byGame Developer Podcast
+
+podcasts
+
+Design
+
+Why it's still worth making immersive sims ft. Harvey Smith & Ben Horne
+
+Why it's still worth making immersive sims ft. Harvey Smith & Ben Horne
+
+Oct 5, 2026
+
+byGame Developer Podcast
+
+Design
+
+Control Resonant director lays out case for avoiding excessive 'yellow paint'
+
+Control Resonant director lays out case for avoiding excessive 'yellow paint'
+
+Sep 29, 2026
+4 Min Read
+
+byBryant Francis,Senior Editor
+
+Design
+
+Paradox Interactive's Afterworld wants to entice new players to grand strategy with tasty RPG hooks
+
+Paradox Interactive's Afterworld wants to entice new players to grand strategy with tasty RPG hooks
+
+Sep 1, 2026
+7 Min Read
+
+byAlessandro Fillari,Contributor
+
+Design
+
+Warlock's magic system was built on game-bending player choices
+
+Warlock's magic system was built on game-bending player choices
+
+Aug 28, 2026
+4 Min Read
+
+byChris Kerr,Contributor
+
+Design
+
+How you (yes, you) can benefit from 1-on-1 synchronous playtesting
+
+How you (yes, you) can benefit from 1-on-1 synchronous playtesting
+
+Aug 27, 2026
+4 Min Read
+
+byDanielle Riendeau,Contributor
+
+Design
+
+How Forbidden Solitaire brought solitaire games to the forefront
+
+How Forbidden Solitaire brought solitaire games to the forefront
+
+Aug 17, 2026
+8 Min Read
+
+byKhee Hoon Chan,Contributor
+
+Design
+
+Pushing the limits in Simulating a City, One Page at a Time
+
+Pushing the limits in Simulating a City, One Page at a Time
+
+Aug 7, 2026
+5 Min Read
+
+byDanielle Riendeau,Contributor
+
+Design
+
+How Silent Hill: Townfall gets deep into its protagonist's headspace
+
+How Silent Hill: Townfall gets deep into its protagonist's headspace
+
+Aug 3, 2026
+6 Min Read
+
+byAlessandro Fillari,Contributor
+
+podcasts
+
+Audio
+
+GDC Side Quest - A Sit-Down With The Indomitable Sam Beart
+
+GDC Side Quest - A Sit-Down With The Indomitable Sam Beart
+
+Jul 31, 2026
+
+byGame Developer Podcast
+
+Design
+
+Narrative Notebook #5: UNBEATABLE's music video vibes can't be beat
+
+Narrative Notebook #5: UNBEATABLE's music video vibes can't be beat
+
+Jul 30, 2026
+11 Min Read
+
+byBryant Francis,Senior Editor
+
+Design
+
+Splatoon Raiders started off as a tower defense game
+
+Splatoon Raiders started off as a tower defense game
+
+Jul 22, 2026
+3 Min Read
+
+byDiego Argüello,Contributor
+
+Design
+
+Pentiment director emphasizes the importance of RPG players not controlling everything
+
+Pentiment director emphasizes the importance of RPG players not controlling everything
+
+Jul 21, 2026
+3 Min Read
+
+byDiego Argüello,Contributor
+
+Design
+
+What developers can learn from this generation of game criticism
+
+What developers can learn from this generation of game criticism
+
+Jul 21, 2026
+7 Min Read
+
+byTim Brinkhof,Contributor
+
+Design
+
+'The goal of design is to efficiently communicate ideas'
+
+'The goal of design is to efficiently communicate ideas'
+
+Jul 16, 2026
+4 Min Read
+
+byDanielle Riendeau,Contributor
+
+Design
+
+How a 12 year wait made Alien Isolation 2 a better sequel
+
+How a 12 year wait made Alien Isolation 2 a better sequel
+
+Jun 23, 2026
+6 Min Read
+
+byAlessandro Fillari,Contributor
+
+Design
+
+Resource management? Survival games are about time management.
+
+Resource management? Survival games are about time management.
+
+Jun 17, 2026
+5 Min Read
+
+byCarli Velocci,Contributor
+
+Design
+
+Analyzing Mouse: P.I. For Hire's audacious worldbuilding - Narrative Notebook #4
+
+Analyzing Mouse: P.I. For Hire's audacious worldbuilding - Narrative Notebook #4
+
+Jun 16, 2026
+16 Min Read
+
+byBryant Francis,Senior Editor
+
+podcasts
+
+Design
+
+The art of game writing in 'non-narrative' games ft. Emma Kidwell and Harrison Pink
+
+The art of game writing in 'non-narrative' games ft. Emma Kidwell and Harrison Pink
+
+Jun 12, 2026
+
+byGame Developer Podcast
+
+Design
+
+How That's No Moon's Crossfire evolves the cover-based shooter
+
+How That's No Moon's Crossfire evolves the cover-based shooter
+
+Jun 8, 2026
+6 Min Read
+
+byAlessandro Fillari,Contributor
+
+Design
+
+How the Replaced devs fixed display bloat with a stylish gadget
+
+How the Replaced devs fixed display bloat with a stylish gadget
+
+Jun 4, 2026
+4 Min Read
+
+byDiego Argüello,Contributor
+
+Production
+
+How to direct unconventional games like Control Resonant
+
+How to direct unconventional games like Control Resonant
+
+Jun 2, 2026
+4 Min Read
+
+byBryant Francis,Senior Editor
+
+### Latest News
+More Newschevron_right
+
+Business
+
+Steam tightens rules around third-party events, eliminates Next Fest replacementsSteam tightens rules around third-party events, eliminates Next Fest replacements
+
+byImran Khan
+
+Dec 22, 2026
+
+2 Min Read
+
+More News
+
+Keep up with the latest News, Interviews, and Talk Coverage from GDC Festival of Gaming right here on Game Developer
+
+READ ON
+
+podcasts
+Latest Podcasts
+
+GDC Side Quest - What Wordle and Connections Taught the New York Times about making Crossplay
+Dec 24, 2026
+
+End-of-year reflections on 2026, ft. Mark DeLoura
+Dec 11, 2026
+
+Is Control Resonant's protagonist a 'sad wet man?' ft. Mikael Kasurinen
+Nov 20, 2026
+
+Development secrets of Dressmaker, ft. Ruan Rothmann & Sara Laubscher
+Nov 13, 2026
+
+A second 2026 State of the Game Industry survey? It can happen! ft. Beth Elderkin & Imran Khan
+Nov 12, 2026
+
+See allchevron_right
+
+### Game Developer Collective
+Morechevron_right
+
+Business
+
+Games that sell DLC and in-app purchases appear to benefit most from subscription servicesGames that sell DLC and in-app purchases appear to benefit most from subscription services
+
+byBryant Francis
+
+Jan 27, 2026
+
+3 Min Read
+
+Business
+
+Devs are more worried than ever that generative AI will lower the quality of gamesDevs are more worried than ever that generative AI will lower the quality of games
+
+byBryant Francis
+
+Sep 16, 2025
+
+4 Min Read
+
+More
+
+### Game Design & Marketing Highlights
+See Morechevron_right
+
+Mobilepodcasts
+
+GDC Side Quest - What Wordle and Connections Taught the New York Times about making CrossplayGDC Side Quest - What Wordle and Connections Taught the New York Times about making Crossplay
+
+Business
+
+Steam tightens rules around third-party events, eliminates Next Fest replacementsSteam tightens rules around third-party events, eliminates Next Fest replacements
+
+See More

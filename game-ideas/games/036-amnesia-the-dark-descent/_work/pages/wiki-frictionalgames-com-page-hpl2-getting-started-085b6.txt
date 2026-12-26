@@ -1,0 +1,40 @@
+ADDRESS: https://wiki.frictionalgames.com/page/HPL2/Getting_started
+READ ON: 2026-12-25
+
+# HPL2/Getting started - Frictional Wiki
+
+From Frictional Wiki
+
+< HPL2
+
+Jump to navigation Jump to search
+
+This page will guide you through the basic steps you want to make to get started modding HPL2. This guide will have you use Amnesia – The Dark Descent (TDD), not Amnesia – A Machine For Pigs (AMFP), as TDD is the one that is officially supported for modding.
+
+## Prerequisites
+
+Before you get started, you should already have the following installed:
+- A legal copy of Amnesia – The Dark Descent. All platforms should work, including Steam, GOG and retail DVDs, on Windows, Mac OS X (versions EARLIER than 10.15 Catalina), and most Linux distros.
+- Your code editor of choice.
+- VS Code or its free/open version, VS Codium, are recommended due to their convenient autocompletion and search features.
+- If you're old-school, Notepad++ also works.
+
+## Setting up your game
+
+The view of the level editor
+
+Before you dive in, you should set up a few things:
+- Install the development tools for your platform.
+- Configure your game to use the development environment (optional, but highly recommended).
+- Bookmark the Script Functions page. This page is a great reference for when you create your scripts.
+
+You are now ready to start setting up your first custom story!
+
+## Additional steps
+
+Here are a few other useful things you can do:
+- Check out the HPL2 glossary for an explanations of the engine's modding jargon.
+- Check out some Tutorials.
+- Join the official Discord server and its modding channels to ask questions if you need help.
+
+Retrieved from "https://wiki.frictionalgames.com/page?title=HPL2/Getting_started&oldid=6458"

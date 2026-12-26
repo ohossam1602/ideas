@@ -1,0 +1,350 @@
+     ?  og:image  ->  https://dodo.ac/np/images/8/81/K.K._Slider_NH.png
+    30  -  ->  https://dodo.ac/np/images/7/7f/DogSpeciesIconSilhouette.png
+    30  -  ->  https://dodo.ac/np/images/f/f8/Emotion_Flourish_NH_Icon_cropped.png
+    30  -  ->  https://dodo.ac/np/images/3/30/SpecialSpeciesIconSilhouette.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:K.K._Slider_NH.png
+    25  -  ->  https://dodo.ac/np/images/0/05/Menu_Camera_NH_Icon.png
+    18  -  ->  https://dodo.ac/np/images/b/b6/Male_symbol.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:K.K._Slider_DnM.png
+    99  -  ->  https://dodo.ac/np/images/b/b7/K.K._Slider_DnM.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:K.K._Slider_PG.png
+   100  -  ->  https://dodo.ac/np/images/5/58/K.K._Slider_PG.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:K.K._Slider_WW.png
+   100  -  ->  https://dodo.ac/np/images/7/7e/K.K._Slider_WW.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:K.K._Slider_CF.png
+   100  -  ->  https://dodo.ac/np/images/b/be/K.K._Slider_CF.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:K.K._Slider_NL.png
+   100  -  ->  https://dodo.ac/np/images/2/2c/K.K._Slider_NL.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:K.K._Slider_NH_2.png
+   100  -  ->  https://dodo.ac/np/images/8/80/K.K._Slider_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_K.K._Slider_Staff.jpg
+   300  -  ->  https://dodo.ac/np/images/0/0b/NH_K.K._Slider_Staff.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:GDnM_K.K._Slider.png
+   300  -  ->  https://dodo.ac/np/images/6/6b/GDnM_K.K._Slider.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Totakeke_SSBM_Trophy.png
+   100  K.K. Slider  ->  https://dodo.ac/np/images/0/0b/Totakeke_SSBM_Trophy.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:K.K._Slider_SSBB_Trophy.png
+   100  K.K. Slider  ->  https://dodo.ac/np/images/1/1e/K.K._Slider_SSBB_Trophy.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:K.K._Slider_SSBB_Sticker.png
+   158  K.K. Slider  ->  https://dodo.ac/np/images/4/45/K.K._Slider_SSBB_Sticker.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:K.K._Slider_SSB4_Trophy_(Wii_U).png
+   100  K.K. Slider  ->  https://dodo.ac/np/images/6/69/K.K._Slider_SSB4_Trophy_%28Wii_U%29.png
+    20  -  ->  https://dodo.ac/np/images/d/d4/SpiritTypeNeutral.png
+    20  -  ->  https://dodo.ac/np/images/5/57/Equipment_Icon_Power_Badge.png
+    20  -  ->  https://dodo.ac/np/images/f/fc/Equipment_Icon_Brawn_Badge.png
+    20  -  ->  https://dodo.ac/np/images/4/4e/Equipment_Icon_Protection_Badge.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:K.K.%27s_Pic_NL_Texture.png
+    64  K.K. Slider  ->  https://dodo.ac/np/images/d/d8/K.K.%27s_Pic_NL_Texture.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:K.K._NL_Character_Icon.png
+    64  K.K. Slider  ->  https://dodo.ac/np/images/1/1f/K.K._NL_Character_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:K.K._NL_Model.png
+   128  K.K. Slider  ->  https://dodo.ac/np/images/a/a4/K.K._NL_Model.png
+    32  Virgo  ->  https://dodo.ac/np/images/f/ff/Starsign_Virgo_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:K.K.%27s_Pic_HHD_Texture.png
+    64  K.K.  ->  https://dodo.ac/np/images/2/23/K.K.%27s_Pic_HHD_Texture.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:K.K._HHD_Character_Icon.png
+    64  K.K.'s Happy Home Designer icon  ->  https://dodo.ac/np/images/b/b6/K.K._HHD_Character_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:K.K._HHD_Request.png
+   170  Example of K.K.'s Happy Home Designer house  ->  https://dodo.ac/np/images/c/ca/K.K._HHD_Request.png
+    30  -  ->  https://dodo.ac/np/images/3/3c/Leaf_Umbrella_HHD_Icon.png
+    29  -  ->  https://dodo.ac/np/images/a/ac/K.K._Song_%28Album_Cover%29_HHD_Icon.png
+    29  -  ->  https://dodo.ac/np/images/7/7e/DJ%27s_Turntable_HHD_Icon.png
+    29  -  ->  https://dodo.ac/np/images/9/96/K.K._Song_HHD_Icon.png
+    29  -  ->  https://dodo.ac/np/images/e/ec/K.K.%27s_Pic_HHD_Icon.png
+    29  -  ->  https://dodo.ac/np/images/7/79/DJ_Cap_HHD_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:House_of_K.K._HHD_Exterior.png
+   300  Default exterior of K.K.'s house in Animal Crossing: Happy Home Designer  ->  https://dodo.ac/np/images/5/59/House_of_K.K._HHD_Exterior.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:RV_of_K.K._Slider_NLWa_Exterior.png
+   187  Exterior of K.K. Slider's RV in Animal Crossing: New Leaf  ->  https://dodo.ac/np/images/f/ff/RV_of_K.K._Slider_NLWa_Exterior.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:RV_of_K.K._Slider_NLWa.png
+   400  Interior of K.K. Slider's RV in Animal Crossing: New Leaf  ->  https://dodo.ac/np/images/a/a1/RV_of_K.K._Slider_NLWa.png
+    24  -  ->  https://dodo.ac/np/images/6/62/Brown_Seat_%28Dark_Brown%29_NL_Model.png
+    24  -  ->  https://dodo.ac/np/images/a/a0/DJ_K.K._Booth_NL_Model.png
+    24  -  ->  https://dodo.ac/np/images/4/4f/Guitar_Case_NL_Model.png
+    24  -  ->  https://dodo.ac/np/images/a/aa/K.K._Cruisin%27_NL_Model.png
+    24  -  ->  https://dodo.ac/np/images/0/0f/K.K._Jazz_NL_Model.png
+    24  -  ->  https://dodo.ac/np/images/c/cc/K.K._Song_NL_Model.png
+    24  -  ->  https://dodo.ac/np/images/6/65/Metal-Rim_Table_%28Black%29_NL_Model.png
+    24  -  ->  https://dodo.ac/np/images/f/f8/New_3DS_-_K.K._NL_Model.png
+    24  -  ->  https://dodo.ac/np/images/5/5a/Pondering_NL_Model.png
+    24  -  ->  https://dodo.ac/np/images/0/02/White_Brick_Wall_NL_Model.png
+    24  -  ->  https://dodo.ac/np/images/b/b6/Modern_Wood_Flooring_NL_Model.png
+    24  -  ->  https://dodo.ac/np/images/6/6d/K.K._Bossa_NL_Texture.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:White_Brick_Wall_NL_Model.png
+    18  -  ->  https://dodo.ac/np/images/1/1a/MEOW_Coupon_Icon.png
+    15  -  ->  https://dodo.ac/np/images/4/49/99k_Bells_NH_Inv_Icon_cropped.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Modern_Wood_Flooring_NL_Model.png
+    16  -  ->  https://dodo.ac/np/images/7/7c/Timmy_%26_Tommy%27s_Store_NL_Map_Icon_Small.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Brown_Seat_(Dark_Brown)_NL_Model.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:DJ_K.K._Booth_NL_Model.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Guitar_Case_NL_Model.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:K.K._Cruisin%27_NL_Model.png
+    22  -  ->  https://dodo.ac/np/images/c/c2/K.K._NH_Character_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:K.K._Jazz_NL_Model.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:K.K._Song_NL_Model.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Metal-Rim_Table_(Black)_NL_Model.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:New_3DS_-_K.K._NL_Model.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Pondering_NL_Model.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Wii_U_Console_(White)_NL_Model.png
+    64  -  ->  https://dodo.ac/np/images/5/59/Wii_U_Console_%28White%29_NL_Model.png
+    22  -  ->  https://dodo.ac/np/images/4/4f/Fortune_NL_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:K.K.%27s_Photo_NH_Texture.png
+   128  K.K. Slider  ->  https://dodo.ac/np/images/3/30/K.K.%27s_Photo_NH_Texture.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:K.K._NH_Character_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:K.K._Slider_NH_Model.png
+   128  K.K. Slider  ->  https://dodo.ac/np/images/b/bf/K.K._Slider_NH_Model.png
+    17  -  ->  https://dodo.ac/np/images/3/33/Default_Phone_Case_%28Black%29_NH_Model.png
+    17  -  ->  https://dodo.ac/np/images/f/f1/Phone_Case_%28Checkered_1_-_Fabric_19%29_NH_Model.png
+    32  -  ->  https://dodo.ac/np/images/b/bd/Vinyl_Umbrella_NH_Icon.png
+    32  -  ->  https://dodo.ac/np/images/c/ca/Music_Book_NH_Icon.png
+    27  -  ->  https://dodo.ac/np/images/8/87/K.K.%27s_Photo_%28Natural_Wood%29_NH_Icon.png
+    27  -  ->  https://dodo.ac/np/images/4/48/K.K.%27s_Poster_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Animal_Crossing-e_1-001_(K.K._Slider).jpg
+   167  -  ->  https://dodo.ac/np/images/8/87/Animal_Crossing-e_1-001_%28K.K._Slider%29.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Animal_Crossing-e_1-001_(K.K._Slider_-_Back).jpg
+   167  -  ->  https://dodo.ac/np/images/6/69/Animal_Crossing-e_1-001_%28K.K._Slider_-_Back%29.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:101_K.K._amiibo_card_NA.png
+   167  -  ->  https://dodo.ac/np/images/5/59/101_K.K._amiibo_card_NA.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Amiibo_Card_Back.png
+   167  -  ->  https://dodo.ac/np/images/5/53/Amiibo_Card_Back.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:K.K._Pikopuri_amiibo_card_JP.png
+   167  -  ->  https://dodo.ac/np/images/7/74/K.K._Pikopuri_amiibo_card_JP.png
+    32  Rosie  ->  https://dodo.ac/np/images/b/ba/CatSpeciesIconSilhouette.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:411_K.K._amiibo_card_NA.png
+   167  -  ->  https://dodo.ac/np/images/3/36/411_K.K._amiibo_card_NA.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:K.K._amiibo_Figure.png
+   167  -  ->  https://dodo.ac/np/images/1/18/K.K._amiibo_Figure.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:K.K._amiibo_Figure_Packaging.jpg
+   167  -  ->  https://dodo.ac/np/images/e/e9/K.K._amiibo_Figure_Packaging.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Cyrus,_K.K.,_Reese_amiibo_Figure_Packaging.jpg
+   167  -  ->  https://dodo.ac/np/images/1/1f/Cyrus%2C_K.K.%2C_Reese_amiibo_Figure_Packaging.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:K.K._Slider_DnM%2B_Back.png
+    86  Doubutsu no Mori+  ->  https://dodo.ac/np/images/b/b6/K.K._Slider_DnM%2B_Back.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:K.K._Slider_PG_2.png
+    88  Animal Crossing  ->  https://dodo.ac/np/images/1/16/K.K._Slider_PG_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:K.K._Slider_GDnM_Artwork.png
+    87  🎬 Gekijōban Doubutsu no Mori  ->  https://dodo.ac/np/images/1/1a/K.K._Slider_GDnM_Artwork.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:K.K._HHD.png
+    85  amiibo card artwork  ->  https://dodo.ac/np/images/a/a6/K.K._HHD.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:K.K._HHD_Alt.png
+    72  amiibo card artwork  ->  https://dodo.ac/np/images/d/df/K.K._HHD_Alt.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:K.K._Slider_aF.png
+    92  Animal Crossing: amiibo Festival  ->  https://dodo.ac/np/images/a/ad/K.K._Slider_aF.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:K.K._Slider_aF_2.png
+    91  Animal Crossing: amiibo Festival  ->  https://dodo.ac/np/images/7/74/K.K._Slider_aF_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:K.K._Slider_NH_3.png
+    74  Animal Crossing: New Horizons  ->  https://dodo.ac/np/images/5/58/K.K._Slider_NH_3.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:K.K._Slider_NH_4.png
+   120  Animal Crossing: New Horizons (Nintendo Magazine - Summer 2021)  ->  https://dodo.ac/np/images/5/5b/K.K._Slider_NH_4.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:K.K._Slider_Guitar_NH_Texture.png
+   185  -  ->  https://dodo.ac/np/images/2/29/K.K._Slider_Guitar_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/1/16/Villager_NH_Character_Icon.png
+    28  -  ->  https://dodo.ac/np/images/3/30/Beppe_PC_Character_Icon.png
+    28  -  ->  https://dodo.ac/np/images/0/0b/Blathers_NH_Character_Icon.png
+    28  -  ->  https://dodo.ac/np/images/4/45/Booker_NH_Character_Icon.png
+    28  -  ->  https://dodo.ac/np/images/3/3b/Brewster_NH_Character_Icon.png
+    28  -  ->  https://dodo.ac/np/images/5/52/Carlo_PC_Character_Icon.png
+    28  -  ->  https://dodo.ac/np/images/4/4c/Celeste_NH_Character_Icon.png
+    28  -  ->  https://dodo.ac/np/images/4/44/Copper_NH_Character_Icon.png
+    28  -  ->  https://dodo.ac/np/images/7/75/Cyrus_NH_Character_Icon.png
+    28  -  ->  https://dodo.ac/np/images/6/6e/Digby_NH_Character_Icon.png
+    28  -  ->  https://dodo.ac/np/images/c/ca/Shrunk_NH_Character_Icon.png
+    28  -  ->  https://dodo.ac/np/images/f/f0/Frillard_CF_Character_Icon.png
+    28  -  ->  https://dodo.ac/np/images/b/b3/Giovanni_PC_Character_Icon.png
+    28  -  ->  https://dodo.ac/np/images/2/29/Gracie_NH_Character_Icon.png
+    28  -  ->  https://dodo.ac/np/images/a/a8/Grams_NH_Character_Icon.png
+    28  -  ->  https://dodo.ac/np/images/5/57/Harriet_NH_Character_Icon.png
+    28  -  ->  https://dodo.ac/np/images/0/0c/Harvey_NH_Character_Icon.png
+    28  -  ->  https://dodo.ac/np/images/9/91/Isabelle_NH_Character_Icon.png
+    28  -  ->  https://dodo.ac/np/images/1/1d/Kapp%27n_NH_Character_Icon.png
+    28  -  ->  https://dodo.ac/np/images/4/4e/Katrina_NH_Character_Icon.png
+    28  -  ->  https://dodo.ac/np/images/6/67/Kicks_NH_Character_Icon.png
+    28  -  ->  https://dodo.ac/np/images/c/c6/Label_NH_Character_Icon.png
+    28  -  ->  https://dodo.ac/np/images/2/25/Leif_NH_Character_Icon.png
+    28  -  ->  https://dodo.ac/np/images/f/f1/Leila_NH_Character_Icon.png
+    28  -  ->  https://dodo.ac/np/images/4/45/Leilani_NH_Character_Icon.png
+    24  -  ->  https://dodo.ac/np/images/f/f2/Lloid_NH_Question_Icon.png
+    28  -  ->  https://dodo.ac/np/images/7/78/Lottie_NH_Character_Icon.png
+    28  -  ->  https://dodo.ac/np/images/7/75/Luna_NH_Character_Icon.png
+    28  -  ->  https://dodo.ac/np/images/8/81/Lyle_NH_Character_Icon.png
+    28  -  ->  https://dodo.ac/np/images/6/68/Mabel_NH_Character_Icon.png
+    28  -  ->  https://dodo.ac/np/images/2/22/Niko_NH_Character_Icon.png
+    28  -  ->  https://dodo.ac/np/images/3/30/Orville_NH_Character_Icon.png
+    28  -  ->  https://dodo.ac/np/images/1/1f/Pelly_NH_Character_Icon.png
+    28  -  ->  https://dodo.ac/np/images/0/09/Pete_NH_Character_Icon.png
+    28  -  ->  https://dodo.ac/np/images/7/76/Phyllis_NH_Character_Icon.png
+    28  -  ->  https://dodo.ac/np/images/b/b5/Porter_NH_Character_Icon.png
+    28  -  ->  https://dodo.ac/np/images/0/01/Reese_NH_Character_Icon.png
+    28  -  ->  https://dodo.ac/np/images/2/2f/Sable_NH_Character_Icon.png
+    28  -  ->  https://dodo.ac/np/images/3/36/Nookling_NH_Character_Icon.png
+    28  -  ->  https://dodo.ac/np/images/6/68/Tom_Nook_NH_Character_Icon.png
+    28  -  ->  https://dodo.ac/np/images/4/48/Tortimer_NH_Character_Icon.png
+    28  -  ->  https://dodo.ac/np/images/2/22/Wardell_NH_Character_Icon.png
+    28  -  ->  https://dodo.ac/np/images/0/05/Wilbur_NH_Character_Icon.png
+    28  -  ->  https://dodo.ac/np/images/7/73/Blanca_NH_Character_Icon.png
+    28  -  ->  https://dodo.ac/np/images/1/11/Chip_NH_Character_Icon.png
+    28  -  ->  https://dodo.ac/np/images/c/c1/C.J._NH_Character_Icon.png
+    28  -  ->  https://dodo.ac/np/images/f/f7/Cornimer_NH_Character_Icon.png
+    28  -  ->  https://dodo.ac/np/images/f/f8/Daisy_Mae_NH_Character_Icon.png
+    28  -  ->  https://dodo.ac/np/images/3/3e/DJ_KK_NH_Character_Icon.png
+    28  -  ->  https://dodo.ac/np/images/e/e2/Don_NH_Character_Icon.png
+    22  -  ->  https://dodo.ac/np/images/0/0b/Farley_PG.png
+    28  -  ->  https://dodo.ac/np/images/4/47/Flick_NH_Character_Icon.png
+    28  -  ->  https://dodo.ac/np/images/d/d5/Franklin_NH_Character_Icon.png
+    28  -  ->  https://dodo.ac/np/images/c/ca/Gullivarrr_NH_Character_Icon.png
+    28  -  ->  https://dodo.ac/np/images/5/54/Gulliver_NH_Character_Icon.png
+    28  -  ->  https://dodo.ac/np/images/b/b0/Jack_NH_Character_Icon.png
+    28  -  ->  https://dodo.ac/np/images/b/b1/Jingle_NH_Character_Icon.png
+    28  -  ->  https://dodo.ac/np/images/2/2d/Joan_NH_Character_Icon.png
+    14  -  ->  https://dodo.ac/np/images/d/d2/Kaitlin_CF.jpg
+    28  -  ->  https://dodo.ac/np/images/7/78/Katie_NH_Character_Icon.png
+    28  -  ->  https://dodo.ac/np/images/0/0b/Resetti_NH_Character_Icon.png
+    28  -  ->  https://dodo.ac/np/images/5/58/Nat_NH_Character_Icon.png
+    28  -  ->  https://dodo.ac/np/images/6/67/Pascal_NH_Character_Icon.png
+    28  -  ->  https://dodo.ac/np/images/3/39/Pav%C3%A9_NH_Character_Icon.png
+    28  -  ->  https://dodo.ac/np/images/1/13/Phineas_NH_Character_Icon.png
+    28  -  ->  https://dodo.ac/np/images/4/40/Redd_NH_Character_Icon.png
+    28  -  ->  https://dodo.ac/np/images/2/2e/Rover_NH_Character_Icon.png
+    28  -  ->  https://dodo.ac/np/images/3/31/Serena_CF_Character_Icon.png
+    28  -  ->  https://dodo.ac/np/images/6/6f/Saharah_NH_Character_Icon.png
+    16  -  ->  https://dodo.ac/np/images/3/32/Snowboy_NL.png
+    14  -  ->  https://dodo.ac/np/images/f/f0/Snowmam_NL.png
+    13  -  ->  https://dodo.ac/np/images/d/d0/Papa_Snowman_NL.png
+    16  -  ->  https://dodo.ac/np/images/6/6b/Snowtyke_NL.png
+    28  -  ->  https://dodo.ac/np/images/f/f2/Wendell_NH_Character_Icon.png
+    28  -  ->  https://dodo.ac/np/images/2/2d/Wisp_NH_Character_Icon.png
+    28  -  ->  https://dodo.ac/np/images/3/3a/Zipper_NH_Character_Icon.png
+    30  -  ->  https://dodo.ac/np/images/f/f6/Bea_NH_Villager_Icon.png
+    30  -  ->  https://dodo.ac/np/images/5/57/Benjamin_NH_Villager_Icon.png
+    30  -  ->  https://dodo.ac/np/images/2/25/Biskit_NH_Villager_Icon.png
+    30  -  ->  https://dodo.ac/np/images/4/41/Bones_NH_Villager_Icon.png
+    22  -  ->  https://dodo.ac/np/images/a/ae/Bow_DnMe%2B.png
+    30  -  ->  https://dodo.ac/np/images/5/52/Butch_NH_Villager_Icon.png
+    30  -  ->  https://dodo.ac/np/images/7/73/Cherry_NH_Villager_Icon.png
+    30  -  ->  https://dodo.ac/np/images/d/d9/Cookie_NH_Villager_Icon.png
+    30  -  ->  https://dodo.ac/np/images/4/4a/Daisy_NH_Villager_Icon.png
+    30  -  ->  https://dodo.ac/np/images/4/43/Frett_NH_Villager_Icon.png
+    30  -  ->  https://dodo.ac/np/images/c/ce/Goldie_NH_Villager_Icon.png
+    30  -  ->  https://dodo.ac/np/images/1/13/Lucky_NH_Villager_Icon.png
+    30  -  ->  https://dodo.ac/np/images/b/b3/Mac_NH_Villager_Icon.png
+    30  -  ->  https://dodo.ac/np/images/b/bb/Maddie_NH_Villager_Icon.png
+    30  -  ->  https://dodo.ac/np/images/a/a7/Marcel_NH_Villager_Icon.png
+    20  -  ->  https://dodo.ac/np/images/0/0a/Masa_DnMe%2B.png
+    12  -  ->  https://dodo.ac/np/images/8/8a/Animal_Island_PG_Icon.png
+    22  -  ->  https://dodo.ac/np/images/6/67/Megumi_DnMe%2B.png
+    30  -  ->  https://dodo.ac/np/images/d/de/Portia_NH_Villager_Icon.png
+    30  -  ->  https://dodo.ac/np/images/a/a8/Shep_NH_Villager_Icon.png
+    30  -  ->  https://dodo.ac/np/images/0/02/Walker_NH_Villager_Icon.png
+    20  -  ->  https://dodo.ac/np/images/1/13/Aircheck_NH_Inv_Icon_cropped.png
+    28  -  ->  https://dodo.ac/np/images/8/83/Agent_K.K._NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/5/5b/Aloha_K.K._NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/1/1f/Animal_City_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/6/69/Bubblegum_K.K._NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/3/31/Caf%C3%A9_K.K._NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/a/a2/Chillwave_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/8/84/Comrade_K.K._NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/5/5e/DJ_K.K._NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/1/1f/Drivin%27_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/c/c3/Farewell_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/b/b1/Forest_Life_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/e/e4/Go_K.K._Rider_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/d/d1/Hypno_K.K._NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/9/96/I_Love_You_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/9/9a/Imperial_K.K._NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/e/eb/K.K._Adventure_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/3/36/K.K._Aria_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/d/d2/K.K._Ballad_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/b/b9/K.K._Bashment_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/1/1a/K.K._Bazaar_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/f/fa/K.K._Birthday_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/f/fa/K.K._Blues_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/c/cc/K.K._Bossa_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/d/db/K.K._Break_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/8/87/K.K._Calypso_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/4/43/K.K._Casbah_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/6/6c/K.K._Chorale_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/2/28/K.K._Chorinho_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/c/c2/K.K._Condor_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/8/8d/K.K._Country_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/f/f4/K.K._Cruisin%27_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/2/21/K.K._D%26B_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/1/1f/K.K._Dirge_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/c/ce/K.K._Disco_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/5/50/K.K._Dixie_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/9/9b/K.K._Dub_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/0/02/K.K._%C3%89tude_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/b/b7/K.K._Faire_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/a/a9/K.K._Flamenco_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/6/6b/K.K._Folk_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/4/4c/K.K._Fugue_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/6/6f/K.K._Fusion_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/7/7f/K.K._Groove_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/9/9c/K.K._Gumbo_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/a/a9/K.K._Hop_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/f/fa/K.K._House_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/6/64/K.K._Island_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/0/00/K.K._Jazz_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/b/b4/K.K._Jongara_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/8/8d/K.K._Khoomei_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/c/c6/K.K._Lament_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/5/5d/K.K._Love_Song_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/6/62/K.K._Lovers_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/e/ee/K.K._Lullaby_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/a/ab/K.K._Mambo_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/9/9f/K.K._Marathon_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/e/ef/K.K._March_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/c/c1/K.K._Mariachi_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/2/28/K.K._Metal_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/8/88/K.K._Milonga_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/9/9c/K.K._Moody_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/8/86/K.K._Oasis_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/8/85/K.K._Parade_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/a/af/K.K._Polka_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/8/88/K.K._Ragtime_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/a/a0/K.K._Rally_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/5/50/K.K._Reggae_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/8/8e/K.K._Robot_Synth_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/0/0e/K.K._Rock_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/5/59/K.K._Rockabilly_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/8/8e/K.K._Safari_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/8/84/K.K._Salsa_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/6/63/K.K._Samba_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/6/6d/K.K._Ska_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/5/5a/K.K._Slack-Key_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/c/c9/K.K._Sonata_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/c/cb/K.K._Song_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/f/f8/K.K._Soul_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/1/1e/K.K._Steppe_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/a/ad/K.K._Stroll_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/b/b3/K.K._Swing_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/4/46/K.K._Synth_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/6/67/K.K._Tango_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/f/f5/K.K._Technopop_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/0/0e/K.K._Waltz_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/a/a7/K.K._Western_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/c/ca/King_K.K._NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/9/9c/Lucky_K.K._NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/a/af/Marine_Song_2001_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/4/44/Mountain_Song_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/6/6a/Mr._K.K._NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/f/fa/My_Place_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/9/90/Neapolitan_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/1/10/Only_Me_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/0/0f/Pondering_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/f/f8/Rockin%27_K.K._NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/6/68/Soulful_K.K._NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/c/c6/Space_K.K._NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/3/32/Spring_Blossoms_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/e/ef/Stale_Cupcakes_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/6/60/Steep_Hill_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/b/b8/Surfin%27_K.K._NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/4/4a/The_K._Funk_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/f/f7/To_the_Edge_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/8/80/Two_Days_Ago_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/5/50/Wandering_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/f/f4/Welcome_Horizons_NH_Texture.png
+    28  -  ->  https://dodo.ac/np/images/6/6b/Aircheck_NH_Inv_Icon.png
+   120  Gekijōban Doubutsu no Mori  ->  https://dodo.ac/np/images/4/4f/GDnM_Logo.png
+    88  Creative Commons Attribution-ShareAlike 4.0 International  ->  https://dodo.ac/np/images/cc-by-sa.png
+    88  Powered by MediaWiki  ->  https://dodo.ac/np/images/poweredby_mediawiki.png
+[349 pictures; fetch good ones with: gm add NNN https://nookipedia.com/wiki/K.K._Slider ADDRESS ...]

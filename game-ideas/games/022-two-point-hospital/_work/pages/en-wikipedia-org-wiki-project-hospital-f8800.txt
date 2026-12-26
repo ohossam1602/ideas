@@ -1,0 +1,112 @@
+ADDRESS: https://en.wikipedia.org/wiki/Project_Hospital
+READ ON: 2026-12-25
+
+# Project Hospital - Wikipedia
+
+From Wikipedia, the free encyclopedia
+
+2018 video game
+| | This article may rely excessively on sources too closely associated with the subject, potentially preventing it from being verifiable and neutral. Please help improve this article by replacing such sources with more appropriate citations to reliable, independent sources. (August 2022) (Learn how and when to remove this message)
+
+2018 video game
+| Project Hospital
+
+| Developer | Oxymoron Games
+| Publisher | Oxymoron Games
+| Engine | Unity
+| Platforms | Microsoft Windows, MacOS, Linux
+| Release | 30 October 2018
+| Genre | Business simulation
+| Mode | Single-player
+
+Project Hospital is a 2018 business simulation game developed and published by Czech studio Oxymoron Games for Microsoft Windows, MacOS, and Linux operating systems. Players are tasked with building and operating a hospital and treating patients' illnesses.
+
+## Gameplay
+
+Project Hospital is a hospital simulation game that focuses on accurate medical procedures and management. The game has three tutorials, teaching the player the fundamentals of the game. Tasks include managing and hiring staff, and building. Building consists of laying down foundation, building walls, adding floor tiles, doors, and windows. Players also need to have to look over the patients heading in and out of their hospital.
+
+## Expansions and DLCs
+
+### Doctor Mode
+
+On 26 November 2019, Oxymoron released the first DLC for Project Hospital: the free Doctor Mode add-on. This DLC introduced the ability to control individual doctors, monitor their patients, and interact with a new insurance company, "Oopsee Corp." Players could also create custom characters, adding a new layer of personalization to the game.
+
+### Hospital Services
+
+On 24 April 2020, the Hospital Services DLC was released, introducing new features like cafeterias, a pathology department, pharmacies, and staff training. As the first paid DLC, it expanded the game with new rooms designed to increase revenue and staffing. Additionally, the pathology department allows players to investigate patient deaths within the hospital, though it doesn't introduce any new diagnoses.
+
+### Department of Infectious Diseases
+
+On 18 August 2020, the Department of Infectious Diseases DLC was released, and added many infectious diseases, and an Epidemiology department along with an alternative stretcher model and a more contemporary waiting chair.
+
+### Traumatology Department
+
+On 20 October 2020, the Traumatology Department DLC was released and introduced new challenging events which let you deal with the consequences of different disasters, accidents or crime. This also included the Traumatology department. The DLC adds multiple objects such as the wheelchair, hi-tech hospital bed, an alternative more modern bedside table, a wall mounted heart monitor, a new equipment cabinet, and the helicopter.
+
+## Reception
+
+Reception
+
+Aggregate score
+| Aggregator | Score
+| Metacritic | 75/100
+
+Review score
+| Publication | Score
+| GameStar | 70/100
+
+Project Hospital has received "generally favourable" reviews, according to review aggregator website Metacritic.
+
+## See also
+- Two Point Hospital
+- Hospital Tycoon
+- Theme Hospital
+
+## References
+- ↑ "Project Hospital 1.2.20669 - Patch 29". Steam. 16 July 2020. Retrieved 16 August 2022. Rolled back Unity version for Mac and Linux back to 2018.2.7f1 to hopefully fix a regression with text rendered in bold for certain languages, Windows version needs to stay on 2018.2.17f1 because of Citrix
+- ↑ Ash Liguori. "Have You Played... Project Hospital?". Rock Paper Shotgun. Archived from the original on 14 February 2025. Retrieved 19 November 2024.
+- ↑ "Project Hospital Guide — gamepressure.com". Game Guides. Archived from the original on 15 August 2020. Retrieved 2 September 2020.
+- 1 2 "Project Hospital - Guide and Walkthrough (PC): DLC". Game FAQs. Retrieved 19 November 2024.
+- 1 2 "Project Hospital". Metacritic. Retrieved 30 August 2020.{{cite web}}: CS1 maint: deprecated archival service (link)
+- ↑ "Project Hospital (PC) – Release, News, Systemanforderungen". www.gamestar.de (in German). Archived from the original on 28 October 2020. Retrieved 30 August 2020.
+
+## Further reading
+- Boudreau, Ian (16 May 2019). "'Project Hospital' is A Great Way to Understand Our Broken Healthcare System". VICE. Retrieved 26 August 2024.
+- Reporter, Matt Wales News (13 November 2017). "Project Hospital is a "fresh" indie take on Bullfrog's Theme Hospital, minus the Bloaty Head". Eurogamer.net. Retrieved 26 August 2024.
+
+## External links
+- Official website
+
+Portal:
+- Video game
+| | This simulation video game–related article is a stub. You can help Wikipedia by adding missing information.
+- v
+- t
+- e
+
+Retrieved from "https://en.wikipedia.org/w/index.php?title=Project_Hospital&oldid=1331839064"
+
+Categories:
+- Simulation video game stubs
+- 2018 video games
+- Business simulation games
+- Linux games
+- MacOS games
+- Medical video games
+- Oxymoron Games games
+- Single-player video games
+- Video games developed in the Czech Republic
+- Windows games
+
+Hidden categories:
+- Articles with short description
+- Short description matches Wikidata
+- Articles lacking reliable references from August 2022
+- All articles lacking reliable references
+- Use dmy dates from August 2021
+- Articles using Infobox video game using locally defined parameters
+- Articles using Wikidata infoboxes with locally defined images
+- CS1 maint: deprecated archival service
+- CS1 German-language sources (de)
+- Articles using Video game reviews template in single platform mode
+- All stub articles

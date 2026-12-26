@@ -1,0 +1,133 @@
+ADDRESS: https://nookipedia.com/wiki/Dream
+READ ON: 2026-12-25
+
+# Dream - Animal Crossing Wiki - Nookipedia
+
+This article is about the gameplay mechanic. For the building in New Leaf, see Dream Suite.
+
+A player entering a dream in Animal Crossing: New Horizons
+
+A dream is an online feature in Animal Crossing: New Leaf and Animal Crossing: New Horizons that allows players to go to sleep and have Luna take them to a static "dream" version of another town. The player can upload a dream version of their town, which can then be visited frozen in the state it was uploaded in, including the time of year. The player can interact with dream towns by taking items, plucking flowers, cutting down trees, and more, but the actual town is not affected and any items are lost upon waking up from the dream. The player can interact with the town's residents (including villagers and other players) and enter their houses, but most other buildings and secondary areas such as Main Street are inaccessible.
+
+In Animal Crossing: New Leaf, dreams could be accessed via the Dream Suite, a public works project that can be built on Main Street. While initially absent from Animal Crossing: New Horizons, dreams were added in the 1.4.0 Free Summer Update Wave 2 and are accessed by lying down in any bed in the player's own house. Uploading and visiting dreams in New Leaf is no longer possible due to the discontinuation of online services for the Nintendo 3DS on April 8th, 2024.
+
+The 3.0 Free Update for New Horizons introduces Slumber Islands, which are a separate form of dream island that the player can create and customize however they wish. Unlike regular dreams, players are also able to visit other players' Slumber Islands in shared multiplayer sessions.
+
+## Contents
+- 1 Sharing a dream
+- 1.1 In New Leaf
+- 1.2 In New Horizons
+- 2 Dreaming
+- 2.1 In New Leaf
+- 2.2 In New Horizons
+- 3 Official dreams
+- 4 Notes
+- 5 References
+
+## Sharing a dream
+
+### In New Leaf
+
+A player lying down to share a dream in New Leaf
+
+Once a day, the player could share a dream of their own town with other New Leaf players by lying down on the couch. Luna will ask the player whether or not custom designs from the town can be taken by visitors; if the player allows this, Wendell will appear in dreams of the town to provide the designs to dreamers. Luna will then tell the player their town's Dream Address and pay the player 5,000 Bells.
+
+The first time the player uploads the dream of their town, Luna will add the town's Dream Address to the player's Town Pass Card. After later updates, Luna would tell the player how many other players have dreamed of their towns. The player may also talk directly to Luna to have the dream of their town deleted.
+
+Before the Welcome amiibo update, a Dream Address consisted of 12 digits; however, after update they now contain hexadecimal values. All towns shared before this update were removed.
+
+Because the online functionalities for the Nintendo 3DS have been discontinued, this feature can no longer be used. However, the Dream Suite can still be built once the requirements for it have been met.
+
+### In New Horizons
+
+After the player's tent upgrades to a house, the player can share a dream of their own island once a day with other New Horizons players by lying down on any bed in their own house. Dream Addresses are prefixed with DA and follow a similar format to the Dream Addresses from New Leaf (12-digit number). The player's Dream Address is added to their island map and passport once the dream is initially uploaded. After the dream's initial upload, and upon each subsequent update to the dream, Luna will mail the player a Dream Exchange Bell Ticket the following day, which can be sold at Nook's Cranny for 5,000 Bells.
+
+Besides updating their dream and visiting other dream islands, the player can either delete the dream or set the dream to private, so that the Dream Address does not appear on the player's map or passport. Dreaming cannot be accessed when in multiplayer.
+
+## Dreaming
+
+### In New Leaf
+
+A player entering a dream in New Leaf
+
+To begin a dream, the player must lie down on the bed and pay Luna 500 Bells. They may then choose to visit a random town, input the Dream Address of a specific town to visit, or search for a town. They may then choose to visit a previously visited town or a random town, or to input the Dream Address of a new town to visit. While dreaming, the player may walk around the town and perform actions just as they would in the real world, but their actions will have no effect on the town.
+
+The dream begins with the player waking up in the bed, which has been transported to the dream town's plaza. Luna stands next to the bed until the player chooses to wake up. Players can freely borrow a rental shovel, axe, net, fishing rod, or watering can from Lloid to use within the dream. If the player lies on the bed a second time, they will leave the dream and anything they have in their pockets will be lost.
+
+The player who uploaded the town can be found walking around. When spoken to, they will say their recorded greeting. If a villager that lives in the player's town also lives in the dream town, that villager may comment on how "it's nice that at least you're here!".
+
+Several areas cannot be accessed from within a dream, and houses are the only buildings that can be entered. If the player attempts to go inside Re-Tail, a notice on the door says "Temporarily closed forever.", while The Roost's sign reads "Closed 24 hours.". The town hall is similarly locked, with a notice stating "The town hall will be closed today. Thank you for your understanding!" Main Street is also inaccessible as the level crossing barriers are permanently closed, and the campground is similarly barricaded from being accessed. The bulletin board only displays the town's name and Dream Address, with no other notices being shown.
+
+Custom designs on display in the town, such as on the ground and within houses are always visible. If the player who uploaded the dream chose to allow sharing of their custom designs, Wendell can be found roaming the town and will provide a selection of these designs for the player to copy.
+
+Upon returning from a dream randomly chosen by Luna, the player has the option to tell Luna that they had a nightmare. This will prevent Luna from sending the player to that town again.
+
+A player just before waking
+
+The player talking to a resident in the dream
+
+Grabbing a design from Wendell
+
+### In New Horizons
+
+A player entering a dream in New Horizons
+
+When the player wishes to dream, Luna will ask them to provide a Dream Address or choose to visit a random island.[nb 1] Unlike the previous game, there is no charge for this service so dreaming is free in New Horizons. If the player tries to input their own Dream Address, Luna will reject it, stating that she cannot guide the player to their own island "any more than [she] can divide by zero." The player's pockets will be cleared out upon entering a dream.
+
+Unlike in New Leaf, the player will not change into pajamas before dreaming, and will continue wearing the clothing that they had on beforehand. Clothes from Wand transformations cannot be worn as Luna also takes away the Wand, and must be taken off before dreaming. Beginning in the 1.5.0 Fall Update, players are able to view a list of dreams they have visited before.
+
+While dreaming, the player may walk around the island and perform actions just as they would in the real world, but their actions will have no effect on the island. As in the previous game, the player will awaken on the bed having been transported to the dream island's plaza. Luna stands next to it until the player decides to wake up, holding an umbrella if it is raining. If the player lies on the bed a second time, they will leave the dream and anything they have in their pockets will disappear.
+
+Lloid does not appear on the dream island unlike in New Leaf and thus the player cannot borrow tools. However, players can leave tools on the ground or on placed objects for the visiting player to pick up while on their dream island. Replacing the functionality of Wendell from New Leaf, the plaza contains a design kiosk that allows the player to browse the island owner's custom designs, including Pro Designs, and take them out of the dream.
+
+Villagers living on the island can either be found inside their houses or wandering around the island. When spoken to, they will provide different dialogue then in the real world, often making jokes on the fact the player is dreaming. All players on the island can also be found wandering around, and when spoken to, they will reference the message in their passport, or if none is set, greet the player with a general "Welcome!"
+
+During a dream, the NookPhone apps work differently, with only the Camera, Map, Chat Log, and Best Friends List retaining full functionality. The Custom Designs app will allow the player to wear their designs, but not edit or display them. If the player tries to call Rescue Service, the Operator will note the "Strange tunnels" and can only drop the player off at the plaza as a result. The Operator will not charge the player due to them not being able to choose where to be taken, though the Operator will complain about this. All other apps are completely unusable.
+
+While dreaming, the player cannot learn DIY recipes, and any items that are picked up will not be cataloged. They also cannot enter Nook's Cranny or Able Sisters, and the message, "Due to unusual circumstances, we will be closed today." will be displayed if the player tries to enter either shop. Using the drop-off box outside Nook's Cranny will display the following message: "It reads... "Not avalible at this time."". The Airport can be entered, but Orville will simply tell the player to enjoy their visit, and will not offer to fly them to other islands or allow them to use the card stand. However, the museum still functions normally and as if the player were in another island's museum online, although coffee cannot be ordered at The Roost. Resident Services cannot be entered, and attempting to do so will prompt the player with a message saying "Be advised: <island name> Resident Services is not available." Group stretching is also not available. Additionally, the hotel is unavailable with a message saying "The hotel is closed for now. Thank you for understanding.", and no tourists will appear on the island.
+
+The player can wake up either through going to their bed or pressing ; the latter also provides the option to report a dream island that violates Nintendo's Terms of Service and will prompt Luna to immediately wake them up.
+
+The player entering a dream by lying down on a bed in their house and going to sleep.
+
+The player exploring a dream.
+
+The player accessing the design portal in a dream.
+
+The player talking to a resident of the island that they are dreaming of.
+
+The message displayed when attempting to enter either Nook's Cranny or Able Sisters while dreaming.
+
+## Official dreams
+
+Several dreams have been created by or in affiliation with Nintendo and have been promoted as "official" towns for players to visit.
+| Creator | Town/Island[nb 2] | Dream Address | Ref.
+| New Leaf
+| Nintendo Co., Ltd. | Ninten | 0000 – 0100 – 0017 |
+| Nintendo of Korea | Ninten | 0000 – 1066 – 6865 |
+| Nintendo of America | Nintendo | 5700 – 2038 – 6151 |
+| Nintendo of Europe | Nintendo | 7900 – 2106 – 3477 |
+| New Leaf – Welcome amiibo
+| Nintendo Co., Ltd. | Ninten | 0000 – 000F – 4241 |
+| Pikopuri | Pikopuri Village | 1D00 – 0013 – B106 |
+| New Horizons
+| Nintendo Co., Ltd. | Ninten | DA-6382-1459-4417 |
+| Baskin-Robbins | Thirty-One[nb 3] | DA-6005-6241-7141 |
+
+## Notes
+- ↑ Prior to the 1.6.0 Free Winter Update, Luna was not able take the player to random players' islands without the need for a Dream Address.
+- ↑ Italics indicates a town/island with no official English name.
+- ↑ Japanese: サーティワン Hepburn: Sātiwan, Thirty-One
+
+## References
+- ↑ Nintendo (September 25, 2020). "Animal Crossing: New Horizons delivers pumpkins, costumes and a Halloween event with fall update". animal-crossing.com. Retrieved September 25, 2020.
+- ↑ https://clips.twitch.tv/AuspiciousInspiringDonkeyOMGScoots
+- ↑ Baskin-Robbins. "サーティワン 『どうぶつの森』". br31.jp. Retrieved July 3, 2026. (Japanese)
+| Multiplayer
+
+| Concepts | Camper Card; Club Tortimer; Dream; DS Suitcase; Friend; Happy Home Network; Design Contest; HH Showcase; StreetPass; Market Box; Slumber Island |
+| Services | Nintendo Wi-Fi Connection; WiiConnect24; Nintendo Network; SpotPass; Nintendo Switch Online; NookLink; StreetPass
+| Characters | Blanca; Copper; Kaitlin; Katie; Orville; Porter; Wilbur
+| Category
+
+Retrieved from "https://nookipedia.com/w/index.php?title=Dream&oldid=1235337"

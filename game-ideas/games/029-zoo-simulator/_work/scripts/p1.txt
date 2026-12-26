@@ -1,0 +1,11 @@
+| Hunger | the right food in tray or machine | fork and knife: black = hungry, red = nothing there |
+----->
+| Hunger | the right food in tray or machine | fork and knife: black = hungry (`062`), red = nothing there (`063`) |
+=====
+Only on a mended board can the card of the animal hang.
+----->
+Only on a mended board can the card of the animal hang (before: `015-broken-boards-at-the-gate.jpg`; after: `025-drilling-over-the-animal-card.jpg`).
+=====
+Animals push against you but never hurt you.
+----->
+Animals push against you but never hurt you; two rhinos eat beside you while you pour (`038`).

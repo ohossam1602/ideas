@@ -1,0 +1,353 @@
+ADDRESS: https://nookipedia.com/wiki/Island_evaluation
+READ ON: 2026-12-25
+
+# Environment rating - Animal Crossing Wiki - Nookipedia
+
+(Redirected from Island evaluation)
+
+Isabelle notifying the player that the island rating has risen in New Horizons
+
+The environment rating (conjectural name)[nb 1] (known as the Field Rank[nb 2] in Animal Crossing and island evaluation in New Horizons) is an aspect of the player's town in the Animal Crossing series that indicates the quality of its environment. The quantity of flowers, trees, weeds, and dropped items throughout the town impact its rating. Additionally, public works projects in New Leaf and furniture placed outside in New Horizons affect the environment rating, both positively and negatively.
+
+The rating of a town can be checked by speaking to a specific character that differs between games: the wishing well in the first-generation games, Pelly or Phyllis at town hall in Wild World and City Folk, and Isabelle at town hall and Resident Services in New Leaf and New Horizons, respectively. The town's general rating is indicated through dialog, and the player is told in what ways the rating could be improved, although the exact value of the town's rating is never revealed to the player.
+
+Once a town passes a certain threshold in its environment rating, it reaches "perfect town" status, which affects the town in certain ways. Reaching and maintaining perfect town status rewards the player with the golden axe in the first-generation games, and the golden watering can in all other games. Additionally, beginning in Doubutsu no Mori e+, lilies of the valley grow in perfect towns.
+
+## Contents
+- 1 Appearances
+- 1.1 In Animal Crossing
+- 1.1.1 Perfect town status
+- 1.1.2 Japanese version differences
+- 1.1.3 Rare messages
+- 1.2 In Wild World
+- 1.3 In City Folk
+- 1.4 In New Leaf
+- 1.5 In New Horizons
+- 1.5.1 Development
+- 1.5.2 Scenery
+- 2 Factors
+- 2.1 Vegetation/Plants
+- 2.1.1 Trees
+- 2.1.2 Flowers
+- 2.1.3 Weeds
+- 2.2 Trash
+- 2.2.1 Dropped items
+- 2.3 Decorations
+- 2.3.1 Public works projects
+- 2.3.2 Bridges and Inclines
+- 2.3.3 Furniture
+- 2.3.4 Fences
+- 3 Trivia
+- 4 Notes
+
+## Appearances
+
+### In Animal Crossing
+
+Checking the wishing well in Animal Crossing
+
+In Animal Crossing, the town's status is determined by the number of trees, weeds, flowers, and garbage in each acre of the town. There are 7 different ranks of quality determined by a simple hidden points system. Each acre has its own point value and these points are added to determine the town's overall rating. The rating can be determined by interacting with the wishing well. This rating affects the chance that a fish or insect will spawn in an acre, the rate that balloon presents spawn, the chance that new villagers move in, and the frequency at which special visitors come to town.
+
+For fish and insects, the chance that a fish appears and the chance that an insect appears are calculated separately when the player enters an acre. Only one fish and one insect can be spawned from an acre at a time. At the lowest town rating, the chance for them to spawn is 50% and at rank 3 or higher, the chance is 100%. Below is a table that shows the points required for each rank, what the wishing well says at each rank, and the chance that a fish or a bug will spawn under that rank.
+
+For villager move-ins, it is assumed that the town has less than 15 villagers currently living there, each villager currently living there has been spoken to by the player, and it has been at least 24 in-game hours since the last time a villager moved in when the game was loaded. Under these conditions, at rank 0, the chance of a villager moving in when the game is loaded (even within the same day) is 40% and the chance goes up 10% per rank until reaching 100% chance at perfect town status.
+| Points | Rank | Fish/Insect spawn chance | Villager move-in chance | Special visitor frequency | Wishing well quote
+| 0 | 0 | 50% | 40% | Every 2–7 days | "I sense a great sadness about the land. You must reflect deeply on how to best tend to and care for <Town>."[nb 3]
+| 1-2 | 1 | 75% | 50% | Every 2–6 days | -
+| 3-4 | 2 | 87.5% | 60% | Every 2–5 days | -
+| 5-7 | 3 | 100% | 70% | Every 2–4 days | -
+| 8-9 | 4 | 100% | 80% | Every 2–3 days | -
+| 10-12 | 4 | 100% | 80% | Every 2–3 days | "It appears that things fare well, by and large. If you were to search out areas where there are too many, or not enough, trees... ...then things would be faring even better."
+| 13-16 | 5 | 100% | 90% | Every 2 days | "Yes... yes. Things feel as they should. This is certainly a satisfactory level of prosperity... but with just a little more effort, things could be even better."
+| 17+ | 6 | 100% | 100% | Every 2 days | "Everything is perfect! <Town> is a very liveable place."
+
+Each acre's points are calculated based on the number of trees or tree saplings planted within the acre. Wilted saplings count as well. Acres must have between 9 and 17 trees or saplings to receive points. If any required acre has an amount of trees or saplings outside of this range, the wishing well will tell the player that there is too little green in that acre. Acres that are not required to have trees but will receive points include the wishing well acre, train station acre, player house acre, lake acre, museum acre, or any beach acre. The town's points and the wishing well's message are updated immediately upon any changes. Below is a table that shows the points an acre is worth based on the amount of trees or saplings it contains and what the well may say.
+| Trees | Points | Wishing well quote
+| 0 - 8 | 0 | "In areas where there is very little green... ...a feeling of despair overshadows all else. Go to Acre <Y-X> to see what is amiss.";
+| 9 - 11 | 0.5 | -
+| 12 - 14 | 1 | -
+| 15 - 17 | 0.5 | -
+| 18+ | 0 | "Trees are things of beauty, but too many of them can spread sadness, not joy... They block out the sun and make a chore of finding paths. Go to Acre <Y-X> to see what is amiss."
+
+#### Perfect town status
+
+In addition to the points rankings, a "perfect town" status can also be reached. In order to reach this status, the town must be rank 6 and each acre in the town must pass the following conditions:
+- There must not be any trash (Empty Can, Boot, or Old Tire) dropped anywhere outside or the town drops to rank 0 and the wishing well will say "I can abide this no more. There is no feeling worse than the prospect of being slowly buried in rubbish. You must clean up the trash in Acre <Y-X>!" Trash dropped at the dump does not count.
+- There must be less than 5 weeds or 4 fewer weeds than flowers in the acre. A flower offsets a weed, so an acre can contain 5 or more weeds only if there are enough flowers to offset them. If any acre contains too many weeds, the wishing well will say "When there are too many weeds... ...and areas in need of care and attention... ...a town feels very unsettled. Go to Acre <Y-X> to see what is amiss."
+
+In addition, all of the non-exempt acres (train station, player houses, museum, lake, beaches) must have between 9-17 trees (i.e. contribute more than 0 tree points).
+
+Once a perfect town status has been reached, the wishing well will say "Everything is perfect! <Town> is a very livable place." If the perfect town status is maintained for 15 days in a row, the well will say, "Your toil has made <Town> a truly wonderful place. Your efforts shall be rewarded with a golden axe," and the spirit of the wishing well, Farley, appears and gives the player the unbreakable Golden Axe.
+
+#### Japanese version differences
+
+In Doubutsu no Mori and Doubutsu no Mori+, the wishing well is instead a shrine. However, in Doubutsu no Mori, there is no appearance of Farley or the Golden Axe.
+
+Unlike in Animal Crossing and Doubutsu no Mori e+, in Doubutsu no Mori and Doubutsu no Mori+, garbage placed in the dump will affect Field Rank.
+
+In Doubutsu no Mori e+, a perfect Field Rank also results in the Lily of the Valley flower growing around town.
+
+#### Rare messages
+
+The following messages are nearly impossible to get. This is because the wishing well always opts to tell the player where there are too few trees instead of rating the town and if there are enough trees in every acre, the town must be rank 4, 5, or 6 at that point. When receiving one of these messages, checking in the town status again defaults back to telling the player about where there are too few trees.
+| Points | Rank | Wishing well quote
+| 1-2 | 1 | "There is a rather blue feeling, all over the land. It is ideal to have neither too many, nor too few trees. One must also not forget the benefits of planting flowers and pulling weeds."
+| 3-4 | 2 | "The current state of things is somewhat disturbing. A barren town, lacking in greenery, is not what I long for. Neither do I wish for a jungle that cannot be traversed. Think carefully, and care thoughtfully."
+| 5-7 | 3 | "Things aren't too bad... ...but with just a little more care and attention, everything would be much, much better."
+| 8-9 | 4 | "It appears that things fare well, by and large. If you were to search out areas where there are too many, or not enough, trees... ...then things would be faring even better."
+
+### In Wild World
+
+In Animal Crossing: Wild World, when talking with Pelly or Phyllis about the town's environmental status, the designated pelican will relay messages that other villagers have given her. Her response will inform the player if the town is prospering or not. Here are the responses that either Pelly or Phyllis will tell the player:
+- Horrible: "This place is the pits! Everything that can go wrong has gone wrong! There's not a single thing I like in this town!"
+- Bad: "I'm not sure what good it will do to write this, but... Could you try and be a bit more thoughtful about your town? Because at this rate..."
+- Neutral: "Hmm... it's not a passing grade, but it's not a failing grade either. It's like more than milk, but not quite a milk shake, you know what I mean?"
+- Good: "This town is fantastic! But even so, it still seems to be missing something."
+- Perfect: "Fantastic! <Town> is in great shape right now! Yep, it's pretty sweeeeet!"
+
+After Pelly or Phyllis relays the message, she will give a player a hint regarding how to make the town healthier. For example, at the "getting there" phase, Pelly may tell the player that some areas have inadequate green, which is a tip to plant more flowers and trees in areas lacking them. Phyllis's messages tend to be a little more straightforward about what the player needs to do.
+
+Generally, for perfect environmental status in Wild World, eight of the acres should be classed as 'perfect' and the rest as 'good' or better. This can be achieved by disposing weeds and trash, planting trees and flowers, and using watering cans to prevent dead flowers. Maintaining a perfect environmental status for 15 days will result in the player being rewarded the golden can by Pelly or Phyllis.
+
+### In City Folk
+
+To-do list: This section could do with some improvements!
+
+Edit this page and add a little something to make it just right.
+- Add Pelly/Phyllis quotes
+- Note the effects of each ranking on the town.
+
+In Animal Crossing: City Folk, the town's environment rating is determined by a hidden points system. Each acre begins with 100 points; this score goes up and down based on the number of trees, flowers, and dropped items in the acre. The combined scores of each acre in town are used to determine the entire town's rating. The town's current rating can be checked by speaking to Pelly or Phyllis at town hall.
+
+An acre's score is determined by various factors such as number of trees, weeds, dropped items, and flowers. The only way to increase an acre's score from the default is by planting flowers.
+| Attribute | Change in acre score
+| <12 trees | −(12−tree count)*2
+| >15 trees | −(tree count−15)*2
+| >2 weeds | −(weed count−2)
+| >2 dropped items[nb 4] | −(dropped item count−2)
+| Any trash items | −(10*trash item count)
+| A rafflesia anywhere in town | −50
+| >2 flowers | +(flower count−2)
+
+An acre's score corresponds to one of five acre rankings:
+| Acre score | Acre ranking
+| 0–74 | 0
+| 75–79 | 1
+| 80–94 | 2
+| 95–100 | 3
+| 101–200 | 4
+
+The combined rankings of each acre determine the town's overall ranking:
+| Acre rankings | Town ranking
+| All acres at rank 0 | 0
+| At least one acre at rank 0 or 1 | 1
+| At least one acre at rank 2 | 2
+| No acres at ranks 0, 1, or 2, and less than eight at rank 4 | 3
+| No acres at ranks 0, 1, or 2, and more than eight at rank 4 | 4
+
+If a perfect town rank is maintained for at least 15 consecutive days, speaking to Pelly or Phyllis about the environment results in them giving the player the golden can.
+
+Here are some customer reports:
+- Bad: "I'm not sure what good it will do to write this, but... Could you try and be a bit more thoughtful about your town? Because at this rate..."
+- Neutral: "Hmm... it's not a passing grade, but it's not a failing grade either. I’d give it a D. Maybe a C- on a good day."
+- Good: "This town is fantastic! But even so, it still seems to be missing something."
+
+When speaking to Pelly at town hall about the environment, she will say the following:
+- "Fantastic! <town> is in great shape right now! Yep, it's pretty sweeeeet!"
+- "I feel like the luckiest pelican in the world to be able to work in a wonderful town like <town>."
+
+### In New Leaf
+
+In Animal Crossing: New Leaf, the environment rating is divided into three hidden categories. Public works projects are necessary for a positive rating, and the requirement for a specific number of trees/flowers in each acre no longer applies. Obtaining perfect town status can be achieved by building more public works projects (with the exception of building the trash bin and tire toy) and keeping the town clean of weeds and/or trash. The latter can be remedied with the Keep <Town> Beautiful ordinance or by asking Leif to clean their town from weeds.
+
+Advice to get a perfect town is given by various special characters in the game, relayed through Isabelle when speaking to her at the Town Hall. Each quote designates what the quality of the town is.
+
+"Hmmmm... It's not a passing grade, but it's not really failing either... So middle ground! It's like this town is more than friends but not ready to be a couple yet. It needs real commitment!"
+
+— Timmy and Tommy, Needs work
+
+"I think it's riding the so-so rails. So average!"
+
+— Timmy and Tommy, Needs work
+
+"Well, they're certainly giving it their all! The difficult challenge is the reason town building is so worth it!"
+
+— Digby, Almost perfect
+
+"Goodness gracious! Even from an academic standpoint, I must say this town is becoming quite good! If the town grows like this, I have no doubt that its value will keep soaring even higher, eh wot?"
+
+— Blathers, Almost perfect
+
+"It seems that <town> is starting to gain some attention as a popular sightseeing destination! I hope they continue to work hard to really keep revitalizing this town! Eek eek!"
+
+— Porter, Almost perfect
+
+"It's great! The very best town ever! I wouldn't mind being mayor again for a town that looks like this!"
+
+— Tortimer, Perfect
+
+"Why, it's amazing, and I truly mean that! This town is simply the best! They've clearly worked very hard! This old man is really pleased!"
+
+— Phineas, Perfect
+
+"Great galloping grasshoppers! Were I to give this town a rating, I'd say that it's exemplary, old bean!"
+
+— Nat, Perfect
+
+"Woohoo! What a glorious town! Pavé wants to just sprawl out right here and caress the ground... Viva <town>!"
+
+— Pavé, Perfect
+
+"Goodness gracious! I can say that, even from an academic standpoint, this town is simply the best! Hoo!"
+
+— Blathers, Perfect
+
+In New Leaf, the Flower Clock and Town Hall renovation Public Works Projects become available after the town achieves perfect status. Maintaining a perfect town status for 15 days will result in Isabelle giving the player the Golden Watering Can.
+
+### In New Horizons
+
+Isabelle relaying a quote from a resident — in this case, implied to come from Daisy Mae.
+
+In Animal Crossing: New Horizons, the player's island is rated on a five-star system, based on two main factors: development points and scenery points. Both thresholds need to be surpassed in order to achieve the desired evaluation. The island's rating can be viewed by speaking to Isabelle at Resident Services only after the 6th villager has moved in and unpacked. Isabelle will also relay a quote from another character about the island and suggest actions the player may take to improve their island rating (for example, placing more outdoor furniture and fences, planting or trimming foliage, moving in villagers, or building more stores). If the island is lacking in development points, she will say that the island needs "appealing scenery"; if the island is lacking in scenery points, she will say that the island needs "nature". If the rating is five stars, Isabelle will congratulate the player for achieving a perfect score.
+
+The environment rating plays a key role in Tom Nook's Project K, in which obtaining a 3-star rating is required for K.K. Slider to visit the island. The next day after getting a 3-star rating, K.K. Slider will visit and play "Welcome Horizons" in the plaza. Afterwards, he begins making his usual weekly visits, even if the rating drops below 3 stars. A 3-star rating is also required for the player to receive the Island Designer Construction Permit. Once the island reaches a 5-star rating, Isabelle sends the player the Golden Watering Can DIY recipe via the NookPhone.
+| Rank | Development points | Scenery points | Resident Services quote(s)
+| 1 star | 0–80 | 0–200 | All quotes for a 1 star island are implied to be from Wisp. It's great that there isn't too much going on. I hope it'll stay nice and unassuming, like me. I like how there aren't any ghosts around. It's a place where free spirits like me can just be free! It's a place I've been quietly watching. It's a secret to everybody. I don't want it to be famous.
+| 2 stars | 80–159 | 200–269 | It's like when a snowperson is built juuuust right. Sure, it's a good thing to be well made and to feel the love. But I don't know that a snowperson would get the proper attention here. That's my take, anyway. - Snowboy I keep hearin' all things should be in moderation, but an island's image is worth workin' hard for, ain't it? Well, me an' my bro'll be backin' you up from behind the scenes, so you better just do your best, capice? - Mr. Resetti I've been shipwrecked there a few times, so I consider myself an authority—and I've got ideas! Here's one. I feel like a fella's rescue party might arrive a BIT sooner if that place had more stuff going on. Add some hustle! Add some bustle! Make your island a port of call that'll turn heads and drop anchors. - Gulliver
+| 3 stars | 160–399 | 270–349 | <Island>, man... Hearing about how chill it is... I'd go if I had the chance. K.S. - K.K. Slider[nb 5] I look forward to my Sunday visits. When Gram-Gram's knees get better, it'd be swell to bring her with me! - Daisy Mae It's been growing real nice, like a big tree that's getting plenty of love and care. I'll be visiting a lot, tryin' to copy its secret sauce for success for my artists' collective! - Harvey Talkin' as one of two birds who've seen EVERYONE come and go from here, this place is goin' places! Keep up the good work! We'd love to need a second plane someday. - Orville
+| 4 stars | 400–664 | 350–449 | This is a good island, filled with good feet that know the value of a good rug. Visitations are pleasant. - Saharah I started visiting the island because my brother moved here, but I instantly fell in love with the place! Many communities build themselves so big and bright that you can hardly make out a star in the night sky... Not on <island>! I shall be a regular visitor to its shores—and skies!—for some time. - Celeste Back in my day, the key to a good life was a low reset rate. Ya feel what I'm gettin' at? What I'm sayin' is, this here <Island> ya got goin' on? This is one sharp locale! Got that? - Mr. Resetti
+| 5 stars | 665+ | 450+ | Number one on the list of islands that snowpeople want to be born on at least once: <Island>! Next winter, I want someone who lives on this island to roll me up and give me life! - Snowboy This roiled throne of bugs, this sceptered isle, this hive of majesty... This infested plot, this earth, this terrarium, this <Island>. - Flick I've got reel strong feelings for that island. It's SUCH a catch. As soon as I made landfall, I knew I was hooked. Even the scale of the place schools the rest. Plus, everyone there's, like, my chum. Yeah, it's fintastic! Nyuk! - C.J.
+
+#### Development
+
+The island's development points are based on buildings, the number of villagers living on the island, and items placed outside.
+
+If there are six or more of the same item in the same 8x8 area on the map, 0.5 development points are deducted for each duplicate. If there are eleven or more, 0.75 points are deducted for each duplicate.
+| Building/item/status | Development points
+| Museum | 15
+| Able Sisters | 15
+| Bridge or incline | 15
+| 9 villagers | 15
+| 10 villagers | 30
+| 100 weeds or less | 30
+| More than 100 weeds | (1000 - # of weeds) / 30
+| Fence | 0.2
+| Any placed item[nb 6] | 1[nb 7]
+
+#### Scenery
+
+The island's nature points are based on the number of trees, bamboo trees, bushes, flowers, produce, and DIY furniture items on the island.
+| Flora/item | Scenery points
+| Fully-grown tree/bamboo tree | 1
+| Fully-grown flower | 1
+| Flower stem/bud | 0.7
+| Flower seed | 0.5
+| Bush | 0.5
+| Produce start | 0.5
+| Ripe produce plant | 1
+| DIY furniture | 0.25[nb 8]
+
+## Factors
+
+### Vegetation/Plants
+
+Various plants impact the player's town's environment. Sometimes, villagers will also comment about the town's environment when talking to the player.
+
+#### Trees
+
+Main article: Tree
+
+The town's environment rating can decrease if there are not enough or too many trees in one or more acres. They can only contribute to a town's rating when fully grown. The same rules apply to bamboo and bushes, both of which first appeared in New Leaf.
+
+In Animal Crossing: New Horizons, each tree, bamboo, or bush adds one point to the island's nature score. However, having more than 220 nature points contributed through trees will render the player's island unable to reach perfect status, in which case Isabelle will notify the player that the island is overgrown.
+
+#### Flowers
+
+Main article: Flower
+
+Flowers are one of the simpler ways to improve the town's environmental status (with the exception of Animal Crossing, where they don't affect it). Placing at least one flower in each acre improves the town's environment immensely—a very high amount of them may cancel out other flaws in the environment, such as weeds. Any type of flower can be grown anywhere, but the player can keep it evenly distributed for a better environmental status. In all games before Animal Crossing: New Leaf, players must water their flowers often, as wilted flowers impact the town status negatively.
+
+In NH, a different amount of nature points are given towards the players score depending on the growth stage of the flower; stage 1 flowers (seeds) are worth 0.5 points, stage 2 and 3 flowers (stems and buds, respectively) are worth 0.7 nature points, and stage 4 flowers (fully grown) are worth 1 point each.
+
+#### Weeds
+
+Main article: Weed
+
+A small number of weeds (two or three in most games) appear each day. The weeds will accumulate if they are not picked, so it is best for the town's status to pull weeds whenever they're seen. For a perfect town, no weeds should remain in a town overnight.
+
+In New Horizons, the island receives 30 development points if there are less than 100 weeds on the island; every 30 weeds after 100 removes 1 point. At 1000 weeds or more, the point bonus is zero.
+
+### Trash
+
+Main article: Trash
+
+Boots, cans, and tires fished out from the river or sea, as well as spoiled turnips, must never be placed on the ground, as they are considered trash and the environmental status of the town will immediately decrease. These items also attract the fly, an inexpensive bug. Trash should be placed in the dump, disposed for a fee at Re-Tail, thrown away in a trash bin furniture (which can be found in homes, built as a public works project, or placed outside), used in a DIY recipe, or sold.
+
+#### Dropped items
+
+Furniture, accessories, and other dropped items are considered trash. Therefore, items should not be left on the ground to reach perfect town status. Seashells, fruit, or other items naturally spawning on the ground (such as sticks or rocks) are not counted as dropped items.
+
+### Decorations
+
+#### Public works projects
+
+Main article: Public works project
+
+In Animal Crossing: New Leaf, a certain amount of public works projects are required to achieve perfect town status. Some projects, such as the Garbage Bin, detract from the town's score (but will not permanently keep it from attaining perfect status).
+
+#### Bridges and Inclines
+
+In New Leaf, bridges and inclines are considered Public Works Projects. However, in Animal Crossing: New Horizons, they're counted separately within the development points of a player's island. There may be up to 10 bridges and 10 inclines on an island (8 of each pre-2.0), with each project contributing 15 points once they are installed.
+
+#### Furniture
+
+Main article: Furniture
+
+As a new feature in New Horizons, players are able to decorate their island with any type of furniture that is not wall-mounted (the only placeable wall-mounted furniture outside are door plaques, which have no impact on the island's rating). In accordance with this, furniture is no longer counted as trash as long as it is displayed rather than dropped. Villagers will also gift the player furniture items and recommend that they place them outside to improve the island's rating (although doing so with that specific item is not mandatory).
+
+Either the island's nature score or development score will improve depending what kind and how much furniture is displayed. Every piece of non-DIY furniture is worth at least 1 development point, and an additional 0.5 point is added to items that are labeled as "outdoor furniture". DIY furniture contributes to the nature portion of the points system; any furniture that is at least 3 squares wide is worth 1 point, while anything smaller is only 0.25 points. There is also a penalty for having more than 6 of the same exact item (not counting customizations) within a 64-square block of the island.
+
+#### Fences
+
+Main article: Fence
+
+In Animal Crossing: New Horizons, the player may place fences around their island. Each fence piece is worth 0.2 points towards the island's development score.
+
+## Trivia
+- One of the quotes Isabelle restates from Wisp during the island evaluation is "It's a place I've been quietly watching. It's a secret to everybody. I don't want it to be famous." The "It's a secret to everybody" part is a reference to an identical quote commonly used in the The Legend of Zelda series.
+- Flick's description of the player's island when giving a 5-star evaluation is a truncated parody of the "this royal throne of kings" monologue from the 1595 William Shakespeare play Richard II.
+
+## Notes
+- ↑ Because there is no known official name for the subject of this article, a conjectural name was either created by the editors of this article or taken from a name commonly used by the broader community of Animal Crossing fans.
+- ↑ Internal name, not stated during gameplay (GetFieldRankbyFGoodBlock)
+- ↑ This message only appears if the player's town has five or more garbage items in it.
+- ↑ Excluding fruit, shells, and mushrooms
+- ↑ This quote only appears the first time the player speaks to Isabelle after obtaining a 3-star rating or higher
+- ↑ Wall-mounted items on the player's door do not award points.
+- ↑ Items that have a buy price of least 2,000 Bells award a 1-point bonus, items that have a buy price of 20,000 Bells award another 1-point bonus, furniture classified as 'outdoor' awards a 0.5-point bonus, and furniture that is at least three squares wide awards a 0.75-point bonus.
+- ↑ Furniture that is at least three squares wide awards a 0.75-point bonus, for a total of 1 point.
+
+This article requires attention to improve its quality.
+
+Please help improve this article if you can; the talk page may contain suggestions.The specific needs are:
+- Expand Wild World, City Folk, and New Leaf sections, then remove the "Factors" section.
+
+This page could be improved with the addition of images.
+
+You can help by uploading one or more images and including them on this page.
+| Gameplay elements
+
+| Player | Player; Mayor; Catalog; Catch quotes; Hairstyle; Passport; Pockets; Photo; Reaction; Reputation; Resident Representative; Skin tone; Tool; Town Pass Card |
+| Town | Town/island; Hemisphere; Amenities; Animal tracks; Rebuild the town; Acres; Objects; Public works projects; Town fund; Town initiative; Town ordinance; Lost and found; Group
+| Life | House; Happy Home Academy; Balloon; Event; Fêng shui; Home loan; Letter; Luck; NookPhone; Savings
+| Activities | Badges; Bug catching; Constellation; Designing; Fishing; Mystery Island Tour; Stalk Market; Swimming; Tour (Tortimer Island)
+| Character AI | Villager; Starting villager; Special character; Catchphrase; Compatibility; Conversation; Drama; Friendship; Hobbies; Nickname; Personality; Scrapbook Memory; Star sign
+| Minigames | NES games; Doubutsu no Mori e+: Doubutsu-tachi to Asobou!; Desert Island Escape; Animal Crossing Puzzle League
+| Currencies | Bells; Caps; Leaf Tickets; Leaf Tokens; Hotel Tickets; Medals; MEOW Coupons; Nook Miles; Play Coins; Poki; Vouchers
+| Vehicles | Bus; Camper; RV; Taxi; Train; Transportation
+| Cheating | Cheating device; Glitch; Gameplay modification; Seeds; Time travel
+| Other | Fourth Wall; NookLink; QR code; Reset; Secret Code; Transfer
+| Multiplayer • Situations • Category
+- ↑ 1.0 1.1 1.2 Stoney#9215, Phil#6666. "Island Evaluation Breakdown (Animal Crossing: New Horizons)". Google Docs. Retrieved March 24, 2021.
+
+Retrieved from "https://nookipedia.com/w/index.php?title=Environment_rating&oldid=1256488"

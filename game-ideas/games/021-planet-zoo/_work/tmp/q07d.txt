@@ -1,0 +1,3 @@
+- fences show handles, plus signs and height numbers (picture 070);
+-----
+- fences show handles and plus signs, and height labels can be switched on (picture 070);

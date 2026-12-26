@@ -1,0 +1,182 @@
+     ?  og:image  ->  https://dodo.ac/np/images/5/58/NH_Museum_Exterior_Upgrade.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Museum_Exterior_Upgrade.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Museum_Interior_Upgrade.jpg
+   250  -  ->  https://dodo.ac/np/images/6/6f/NH_Museum_Interior_Upgrade.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:PG_Museum_Interior.png
+   200  -  ->  https://dodo.ac/np/images/a/ae/PG_Museum_Interior.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:WW_Museum_Interior.png
+   256  -  ->  https://dodo.ac/np/images/2/28/WW_Museum_Interior.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:CF_Museum_Interior.png
+   300  -  ->  https://dodo.ac/np/images/7/7c/CF_Museum_Interior.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NL_Museum_Interior.png
+   300  -  ->  https://dodo.ac/np/images/3/3c/NL_Museum_Interior.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Museum_Interior.jpg
+   300  -  ->  https://dodo.ac/np/images/e/e0/NH_Museum_Interior.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Blathers_NH_2.png
+   109  Blathers (Museum Curator)  ->  https://dodo.ac/np/images/f/fe/Blathers_NH_2.png
+    36  -  ->  https://dodo.ac/np/images/1/1b/Take_a_Picture_NH_Reaction_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Museum_PG_Artwork.jpg
+   120  Animal Crossing  ->  https://dodo.ac/np/images/e/e1/Museum_PG_Artwork.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Museum_WW_Artwork.png
+    78  Animal Crossing: Wild World  ->  https://dodo.ac/np/images/4/45/Museum_WW_Artwork.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Museum_NH.png
+   120  Animal Crossing: New Horizons  ->  https://dodo.ac/np/images/2/24/Museum_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Museum_Logo_PG.png
+   112  Logo (Animal Crossing)  ->  https://dodo.ac/np/images/2/2e/Museum_Logo_PG.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Museum_PG_Map_Icon.png
+   120  Map icon (Animal Crossing)  ->  https://dodo.ac/np/images/8/87/Museum_PG_Map_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Museum_CF_Logo.png
+   120  Logo (City Folk)  ->  https://dodo.ac/np/images/5/50/Museum_CF_Logo.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Museum_NL_Logo.png
+   116  Logo (New Leaf)  ->  https://dodo.ac/np/images/3/37/Museum_NL_Logo.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Museum_NL_Map_Icon.png
+   120  Main Street map icon (New Leaf)  ->  https://dodo.ac/np/images/d/d8/Museum_NL_Map_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Museum_NH_Map_Icon.png
+   120  Map icon (New Horizons)  ->  https://dodo.ac/np/images/9/93/Museum_NH_Map_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Museum_NH_Map_Icon_Small.png
+   120  Small map icon (New Horizons)  ->  https://dodo.ac/np/images/c/cc/Museum_NH_Map_Icon_Small.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:PG_Museum_Exterior.png
+   120  Animal Crossing  ->  https://dodo.ac/np/images/3/3c/PG_Museum_Exterior.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:WW_Museum_Exterior.png
+   120  Animal Crossing: Wild World  ->  https://dodo.ac/np/images/c/c0/WW_Museum_Exterior.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:CF_Museum_Exterior.png
+   120  Animal Crossing: City Folk  ->  https://dodo.ac/np/images/1/1e/CF_Museum_Exterior.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NL_Museum_Exterior.png
+   120  Animal Crossing: New Leaf  ->  https://dodo.ac/np/images/9/96/NL_Museum_Exterior.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Blathers%27s_Tent_Exterior.jpg
+   120  Blathers's tent in New Horizons  ->  https://dodo.ac/np/images/6/67/NH_Blathers%27s_Tent_Exterior.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Museum_Celebration.png
+   120  The museum opening ceremony in New Horizons  ->  https://dodo.ac/np/images/b/b2/NH_Museum_Celebration.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Museum_Exterior.png
+   120  The first stage of the museum in New Horizons, removed in 2.0.0 update  ->  https://dodo.ac/np/images/9/96/NH_Museum_Exterior.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:GDnM_Museum_Exterior.png
+   120  🎬 Gekijōban Doubutsu no Mori  ->  https://dodo.ac/np/images/d/dd/GDnM_Museum_Exterior.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Museum_Main_Room_DnM_Early_Model.png
+   120  An early foyer found in the leaked source code of Doubutsu no Mori  ->  https://dodo.ac/np/images/6/63/Museum_Main_Room_DnM_Early_Model.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:WW_Blathers_Describing_Sea_Bass.png
+   120  Blathers giving an explanation of the donated item in Animal Crossing: Wild World  ->  https://dodo.ac/np/images/8/83/WW_Blathers_Describing_Sea_Bass.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:CF_Blathers_Fossil_Exhibit_Complete.jpg
+   120  Blathers after the player completes the fossil exhibit in Animal Crossing: City Folk  ->  https://dodo.ac/np/images/4/4b/CF_Blathers_Fossil_Exhibit_Complete.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NL_Museum_Renovation.png
+   120  A sign near the front room.  ->  https://dodo.ac/np/images/1/15/NL_Museum_Renovation.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Museum_Interior_2.0_Update.jpg
+   120  Animal Crossing: New Horizons  ->  https://dodo.ac/np/images/9/9c/NH_Museum_Interior_2.0_Update.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:PG_Insect_Room.png
+   120  Animal Crossing  ->  https://dodo.ac/np/images/1/1b/PG_Insect_Room.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:DnMe%2B_Bug_Exhibit_Zoom-Out.png
+   120  Doubutsu no Mori e+  ->  https://dodo.ac/np/images/e/e4/DnMe%2B_Bug_Exhibit_Zoom-Out.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:WW_Bug_Exhibit.png
+   120  Animal Crossing: Wild World  ->  https://dodo.ac/np/images/7/78/WW_Bug_Exhibit.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:CF_Bug_Exhibit.jpg
+   120  Animal Crossing: City Folk  ->  https://dodo.ac/np/images/7/7c/CF_Bug_Exhibit.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NL_Museum_Insect.png
+   120  Animal Crossing: New Leaf  ->  https://dodo.ac/np/images/9/9c/NL_Museum_Insect.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Museum_Insect_Exhibit_1-1.jpg
+   120  First room in Animal Crossing: New Horizons  ->  https://dodo.ac/np/images/0/0d/NH_Museum_Insect_Exhibit_1-1.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Museum_Insect_Exhibit_1-2.jpg
+   120  Animal Crossing: New Horizons  ->  https://dodo.ac/np/images/5/59/NH_Museum_Insect_Exhibit_1-2.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Museum_Insect_Exhibit_1-3.jpg
+   120  Animal Crossing: New Horizons  ->  https://dodo.ac/np/images/3/3d/NH_Museum_Insect_Exhibit_1-3.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Museum_Insect_Exhibit_1-4.jpg
+   120  Animal Crossing: New Horizons  ->  https://dodo.ac/np/images/4/41/NH_Museum_Insect_Exhibit_1-4.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Museum_Insect_Exhibit_2-1.jpg
+   120  Second room in Animal Crossing: New Horizons  ->  https://dodo.ac/np/images/5/54/NH_Museum_Insect_Exhibit_2-1.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Museum_Insect_Exhibit_3-1.jpg
+   120  Third room in Animal Crossing: New Horizons  ->  https://dodo.ac/np/images/b/b5/NH_Museum_Insect_Exhibit_3-1.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Museum_Insect_Exhibit_3-2.jpg
+   120  Animal Crossing: New Horizons  ->  https://dodo.ac/np/images/e/eb/NH_Museum_Insect_Exhibit_3-2.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Museum_Insect_Exhibit_3-3.jpg
+   120  Animal Crossing: New Horizons  ->  https://dodo.ac/np/images/1/1f/NH_Museum_Insect_Exhibit_3-3.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:PG_Fish_Room.png
+   120  Animal Crossing  ->  https://dodo.ac/np/images/c/cb/PG_Fish_Room.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:WW_Fish_Exhibit.png
+   120  Animal Crossing: Wild World  ->  https://dodo.ac/np/images/e/e9/WW_Fish_Exhibit.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:CF_Museum_Fish_Exhibit.jpg
+   120  Animal Crossing: City Folk  ->  https://dodo.ac/np/images/a/af/CF_Museum_Fish_Exhibit.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NL_Museum_Fish.png
+   120  Animal Crossing: New Leaf  ->  https://dodo.ac/np/images/c/cf/NL_Museum_Fish.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NL_Wendy_Museum.png
+   120  Animal Crossing: New Leaf  ->  https://dodo.ac/np/images/c/c4/NL_Wendy_Museum.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NL_Ray_Museum.png
+   120  Animal Crossing: New Leaf  ->  https://dodo.ac/np/images/9/91/NL_Ray_Museum.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NL_Horseshoe_Crab_Museum.png
+   120  Animal Crossing: New Leaf  ->  https://dodo.ac/np/images/0/0a/NL_Horseshoe_Crab_Museum.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NL_Spiny_Lobster_Museum.png
+   120  Animal Crossing: New Leaf  ->  https://dodo.ac/np/images/8/8c/NL_Spiny_Lobster_Museum.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NL_Ocean_Sunfish_Museum.png
+   120  Animal Crossing: New Leaf  ->  https://dodo.ac/np/images/5/5d/NL_Ocean_Sunfish_Museum.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Museum_Fish_Exhibit.jpg
+   120  Animal Crossing: New Horizons  ->  https://dodo.ac/np/images/c/cc/NH_Museum_Fish_Exhibit.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Museum_Deep_Sea_Creature_Tank.jpg
+   120  Animal Crossing: New Horizons  ->  https://dodo.ac/np/images/1/15/NH_Museum_Deep_Sea_Creature_Tank.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Museum_Large_Ocean_Fish_Tank.jpeg
+   120  Animal Crossing: New Horizons  ->  https://dodo.ac/np/images/6/65/NH_Museum_Large_Ocean_Fish_Tank.jpeg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Museum_Sea_Creature_Tank.jpeg
+   120  Animal Crossing: New Horizons  ->  https://dodo.ac/np/images/f/f6/NH_Museum_Sea_Creature_Tank.jpeg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Museum_Moon_Jelly_Area.jpeg
+   120  Animal Crossing: New Horizons  ->  https://dodo.ac/np/images/2/29/NH_Museum_Moon_Jelly_Area.jpeg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Museum_Freshwater_Fish_Room_1.jpg
+   120  Animal Crossing: New Horizons  ->  https://dodo.ac/np/images/a/ae/NH_Museum_Freshwater_Fish_Room_1.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Museum_Large_River_Fish_Tank.jpeg
+   120  Animal Crossing: New Horizons  ->  https://dodo.ac/np/images/a/a8/NH_Museum_Large_River_Fish_Tank.jpeg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:PG_Fossil_Exhibit.png
+   120  Animal Crossing  ->  https://dodo.ac/np/images/7/7f/PG_Fossil_Exhibit.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:WW_Fossil_Exhibit.png
+   120  Animal Crossing: Wild World  ->  https://dodo.ac/np/images/7/73/WW_Fossil_Exhibit.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:CF_Fossil_Exhibit.jpg
+   120  Animal Crossing: City Folk  ->  https://dodo.ac/np/images/2/2a/CF_Fossil_Exhibit.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Raptor.jpg
+   120  Animal Crossing: City Folk  ->  https://dodo.ac/np/images/c/c6/Raptor.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NL_Museum_Fossil.png
+   120  Animal Crossing: New Leaf  ->  https://dodo.ac/np/images/a/a9/NL_Museum_Fossil.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NL_Spinosaurus.jpg
+   120  Animal Crossing: New Leaf  ->  https://dodo.ac/np/images/2/25/NL_Spinosaurus.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Museum_Fossil_Exhibit.jpg
+   120  Animal Crossing: New Horizons  ->  https://dodo.ac/np/images/1/1a/NH_Museum_Fossil_Exhibit.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Museum_Fossil_Room_1.jpg
+   120  Animal Crossing: New Horizons  ->  https://dodo.ac/np/images/4/43/NH_Museum_Fossil_Room_1.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Museum_Fossil_Room_3.jpg
+   120  Animal Crossing: New Horizons  ->  https://dodo.ac/np/images/4/49/NH_Museum_Fossil_Room_3.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:PG_Painting_Room.png
+   120  Animal Crossing  ->  https://dodo.ac/np/images/f/f1/PG_Painting_Room.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:WW_Art_Exhibit.png
+   120  Animal Crossing: Wild World  ->  https://dodo.ac/np/images/6/60/WW_Art_Exhibit.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:CF_Museum_Art_Exhibit.jpg
+   120  Animal Crossing: City Folk  ->  https://dodo.ac/np/images/1/12/CF_Museum_Art_Exhibit.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Museum_Completed_Painting_Gallery.jpeg
+   120  Animal Crossing: New Horizons  ->  https://dodo.ac/np/images/3/35/NH_Museum_Completed_Painting_Gallery.jpeg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Museum_Statue_Gallery.jpeg
+   120  Animal Crossing: New Horizons  ->  https://dodo.ac/np/images/a/a8/NH_Museum_Statue_Gallery.jpeg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Museum_Upper_Painting_Gallery.jpeg
+   120  Animal Crossing: New Horizons  ->  https://dodo.ac/np/images/f/f2/NH_Museum_Upper_Painting_Gallery.jpeg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Museum_Art_Exhibit.jpg
+   120  Animal Crossing: New Horizons  ->  https://dodo.ac/np/images/e/ee/NH_Museum_Art_Exhibit.jpg
+    20  -  ->  https://dodo.ac/np/images/7/7c/Bug_NH_Icon_cropped.png
+    22  -  ->  https://dodo.ac/np/images/f/f1/Fish_NH_Icon_cropped.png
+    18  -  ->  https://dodo.ac/np/images/d/d2/Sea_Creature_NH_Icon_cropped.png
+    22  -  ->  https://dodo.ac/np/images/9/96/T._Rex_Skull_NH_Icon.png
+    22  -  ->  https://dodo.ac/np/images/1/1c/Famous_Painting_NH_Icon.png
+    22  -  ->  https://dodo.ac/np/images/4/4c/Celeste_NH_Character_Icon.png
+    22  -  ->  https://dodo.ac/np/images/d/d3/CF_Observatory_sign_cutout.png
+    22  -  ->  https://dodo.ac/np/images/3/3b/Brewster_NH_Character_Icon.png
+    80  -  ->  https://dodo.ac/np/images/e/e9/Menu_Map_NH_Icon.png
+   150  -  ->  https://dodo.ac/np/images/1/1b/WW_Logo_English_Transparent.png
+   150  -  ->  https://dodo.ac/np/images/b/b0/CF_Logo_English.png
+   150  -  ->  https://dodo.ac/np/images/a/a4/NL_Logo_English.png
+   150  -  ->  https://dodo.ac/np/images/5/52/NH_Logo_English.png
+    20  -  ->  https://dodo.ac/np/images/3/3a/Zipper_NH_Character_Icon.png
+    20  -  ->  https://dodo.ac/np/images/2/25/Leif_NH_Character_Icon.png
+    20  -  ->  https://dodo.ac/np/images/6/67/Pascal_NH_Character_Icon.png
+    20  -  ->  https://dodo.ac/np/images/7/75/Luna_NH_Character_Icon.png
+    20  -  ->  https://dodo.ac/np/images/b/b0/Jack_NH_Character_Icon.png
+    20  -  ->  https://dodo.ac/np/images/b/b1/Jingle_NH_Character_Icon.png
+    20  -  ->  https://dodo.ac/np/images/3/39/Pav%C3%A9_NH_Character_Icon.png
+    20  -  ->  https://dodo.ac/np/images/1/18/Super_Mushroom_NH_Icon.png
+    20  -  ->  https://dodo.ac/np/images/b/bc/Rilla_NH_Villager_Icon.png
+    20  -  ->  https://dodo.ac/np/images/e/ec/Rover%27s_Photo_%28Natural_Wood%29_NH_Icon.png
+    20  -  ->  https://dodo.ac/np/images/5/5c/Boba_NH_Inv_Icon.png
+    20  -  ->  https://dodo.ac/np/images/d/d5/Kapp%27n_%28Hotel%29_NH_Character_Icon.png
+   120  Gekijōban Doubutsu no Mori  ->  https://dodo.ac/np/images/4/4f/GDnM_Logo.png
+    88  Creative Commons Attribution-ShareAlike 4.0 International  ->  https://dodo.ac/np/images/cc-by-sa.png
+    88  Powered by MediaWiki  ->  https://dodo.ac/np/images/poweredby_mediawiki.png
+[181 pictures; fetch good ones with: gm add NNN https://nookipedia.com/wiki/Museum ADDRESS ...]

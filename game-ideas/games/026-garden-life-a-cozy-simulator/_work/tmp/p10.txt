@@ -1,0 +1,20 @@
+<<<
+the garden is a question ("what must I plant so that this visitor stays?") and the answer comes walking in.
+===
+the garden is a question (*what must I plant so that this visitor stays?*) and the answer comes walking in.
+>>>
+<<<
+instead of "bring 30 red roses".
+===
+instead of orders for thirty red roses.
+>>>
+<<<
+- **Better:** neighbours walk about, visit and celebrate; flowers are bred by placing colours side by side. A Garden Life player asked for exactly this:
+===
+- **Better:** neighbours walk about, visit and celebrate; flowers are bred: two of one kind planted next to each other can give a new colour by the next morning, by fixed colour genes (Nookipedia, page "Flower"). A Garden Life player asked for exactly this:
+>>>
+<<<
+- **Worse:** it runs on the real clock, so much must wait for tomorrow; its flowers do not grow branch by branch (general knowledge, no source read).
+===
+- **Worse:** it runs on the real clock, so much must wait for tomorrow; flowers need a few days to grow (Nookipedia).
+>>>

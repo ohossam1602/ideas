@@ -1,0 +1,1215 @@
+     ?  og:image  ->  https://dodo.ac/np/images/d/df/Able_Sisters_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Able_Sisters_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:PG_Able_Sisters_Interior.png
+   200  -  ->  https://dodo.ac/np/images/7/71/PG_Able_Sisters_Interior.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:WW_Able_Sisters_Interior.png
+   200  -  ->  https://dodo.ac/np/images/3/3c/WW_Able_Sisters_Interior.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:CF_Able_Sisters_Interior.png
+   250  -  ->  https://dodo.ac/np/images/b/be/CF_Able_Sisters_Interior.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NL_Able_Sisters_Interior.png
+   200  -  ->  https://dodo.ac/np/images/c/c7/NL_Able_Sisters_Interior.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NL_Able_Sisters_Interior_Labelle.png
+   200  -  ->  https://dodo.ac/np/images/d/d0/NL_Able_Sisters_Interior_Labelle.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Able_Sisters_Interior.png
+   250  -  ->  https://dodo.ac/np/images/2/26/NH_Able_Sisters_Interior.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Able_Sisters_To_Go_with_Sable.png
+   200  -  ->  https://dodo.ac/np/images/6/6d/Able_Sisters_To_Go_with_Sable.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:GDnM_Able_Sisters_Interior.png
+   200  -  ->  https://dodo.ac/np/images/6/64/GDnM_Able_Sisters_Interior.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Able_Sisters_SSB4_Trophy_(Wii_U).png
+   200  Able Sisters  ->  https://dodo.ac/np/images/1/15/Able_Sisters_SSB4_Trophy_%28Wii_U%29.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Acid-Washed_Jacket_(Black)_NH_Icon.png
+    64  Acid-washed jacket  ->  https://dodo.ac/np/images/4/47/Acid-Washed_Jacket_%28Black%29_NH_Icon.png
+    15  -  ->  https://dodo.ac/np/images/4/49/99k_Bells_NH_Inv_Icon_cropped.png
+    22  -  ->  https://dodo.ac/np/images/0/01/Able_Sisters_NH_Map_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:After-School_Jacket_(Black)_NH_Icon.png
+    64  After-school jacket  ->  https://dodo.ac/np/images/d/d1/After-School_Jacket_%28Black%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Animal-Print_Coat_(Pink)_NH_Icon.png
+    64  Animal-print coat  ->  https://dodo.ac/np/images/2/2f/Animal-Print_Coat_%28Pink%29_NH_Icon.png
+    22  -  ->  https://dodo.ac/np/images/4/44/Apparel_Shop_HHP_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Apron_(Gray)_NH_Icon.png
+    64  Apron  ->  https://dodo.ac/np/images/b/b4/Apron_%28Gray%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Barista_Uniform_(Black)_NH_Icon.png
+    64  Barista uniform  ->  https://dodo.ac/np/images/6/65/Barista_Uniform_%28Black%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Biker_Jacket_(Black)_NH_Icon.png
+    64  Biker jacket  ->  https://dodo.ac/np/images/d/d3/Biker_Jacket_%28Black%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Bowling_Shirt_(Red)_NH_Icon.png
+    64  Bowling shirt  ->  https://dodo.ac/np/images/5/54/Bowling_Shirt_%28Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Business_Suitcoat_(Gray)_NH_Icon.png
+    64  Business suitcoat  ->  https://dodo.ac/np/images/9/99/Business_Suitcoat_%28Gray%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Caf%C3%A9_Uniform_(Black)_NH_Icon.png
+    64  Café uniform  ->  https://dodo.ac/np/images/6/66/Caf%C3%A9_Uniform_%28Black%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Cardigan_School_Uniform_Top_(Cream)_NH_Icon.png
+    64  Cardigan school uniform top  ->  https://dodo.ac/np/images/2/26/Cardigan_School_Uniform_Top_%28Cream%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Career_Jacket_(Gray)_NH_Icon.png
+    64  Career jacket  ->  https://dodo.ac/np/images/b/b0/Career_Jacket_%28Gray%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Cavalier_Shirt_(Red)_NH_Icon.png
+    64  Cavalier shirt  ->  https://dodo.ac/np/images/3/3c/Cavalier_Shirt_%28Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Checkered_Chesterfield_Coat_(Gray)_NH_Icon.png
+    64  Checkered chesterfield coat  ->  https://dodo.ac/np/images/7/72/Checkered_Chesterfield_Coat_%28Gray%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Checkered_Sweater_Vest_(Gray)_NH_Icon.png
+    64  Checkered sweater vest  ->  https://dodo.ac/np/images/2/29/Checkered_Sweater_Vest_%28Gray%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Chef%27s_Outfit_(Black)_NH_Icon.png
+    64  Chef's outfit  ->  https://dodo.ac/np/images/4/48/Chef%27s_Outfit_%28Black%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Chesterfield_Coat_(Gray)_NH_Icon.png
+    64  Chesterfield coat  ->  https://dodo.ac/np/images/5/51/Chesterfield_Coat_%28Gray%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Coatigan_(Gray)_NH_Icon.png
+    64  Coatigan  ->  https://dodo.ac/np/images/1/15/Coatigan_%28Gray%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Color-Block_Dress_Shirt_(Gray)_NH_Icon.png
+    64  Color-block dress shirt  ->  https://dodo.ac/np/images/7/7b/Color-Block_Dress_Shirt_%28Gray%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Comedian%27s_Outfit_(White)_NH_Icon.png
+    64  Comedian's outfit  ->  https://dodo.ac/np/images/9/93/Comedian%27s_Outfit_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Conductor%27s_Jacket_(Blue)_NH_Icon.png
+    64  Conductor's jacket  ->  https://dodo.ac/np/images/b/be/Conductor%27s_Jacket_%28Blue%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Cook%27s_Coat_(Gray)_NH_Icon.png
+    64  Cook's coat  ->  https://dodo.ac/np/images/3/3b/Cook%27s_Coat_%28Gray%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Cowboy_Shirt_(Red)_NH_Icon.png
+    64  Cowboy shirt  ->  https://dodo.ac/np/images/1/17/Cowboy_Shirt_%28Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Cycling_Shirt_(Blue_%26_White)_NH_Icon.png
+    64  Cycling shirt  ->  https://dodo.ac/np/images/7/7d/Cycling_Shirt_%28Blue_%26_White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Delivery_Jacket_(Black)_NH_Icon.png
+    64  Delivery jacket  ->  https://dodo.ac/np/images/2/2c/Delivery_Jacket_%28Black%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Detective%27s_Coat_(Gray)_NH_Icon.png
+    64  Detective's coat  ->  https://dodo.ac/np/images/b/bf/Detective%27s_Coat_%28Gray%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Diner_Apron_(Black)_NH_Icon.png
+    64  Diner apron  ->  https://dodo.ac/np/images/9/9d/Diner_Apron_%28Black%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Doctor%27s_Coat_(Black_Necktie)_NH_Icon.png
+    64  Doctor's coat  ->  https://dodo.ac/np/images/5/5f/Doctor%27s_Coat_%28Black_Necktie%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Doublet_(Black)_NH_Icon.png
+    64  Doublet  ->  https://dodo.ac/np/images/0/0e/Doublet_%28Black%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Down_Ski_Jacket_(Red_%26_Yellow)_NH_Icon.png
+    64  Down ski jacket  ->  https://dodo.ac/np/images/f/f8/Down_Ski_Jacket_%28Red_%26_Yellow%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Dragon_Jacket_NH_Icon.png
+    64  Dragon jacket  ->  https://dodo.ac/np/images/6/6e/Dragon_Jacket_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Dynamic_Tank_Top_(Black)_NH_Icon.png
+    64  Dynamic tank top  ->  https://dodo.ac/np/images/8/82/Dynamic_Tank_Top_%28Black%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Earbuds_Combo_(Yellow)_NH_Icon.png
+    64  Earbuds combo  ->  https://dodo.ac/np/images/1/14/Earbuds_Combo_%28Yellow%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Edo-Period_Merchant_Outfit_(Dark_Blue)_NH_Icon.png
+    64  Edo-period merchant outfit  ->  https://dodo.ac/np/images/d/da/Edo-Period_Merchant_Outfit_%28Dark_Blue%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Emblem_Blazer_(Berry_Red)_NH_Icon.png
+    64  Emblem blazer  ->  https://dodo.ac/np/images/8/87/Emblem_Blazer_%28Berry_Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Fast-Food_Uniform_(Black)_NH_Icon.png
+    64  Fast-food uniform  ->  https://dodo.ac/np/images/7/70/Fast-Food_Uniform_%28Black%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Fired-Up_Kanji_Tee_(Tamashii_(Soul))_NH_Icon.png
+    64  Fired-up kanji tee  ->  https://dodo.ac/np/images/1/13/Fired-Up_Kanji_Tee_%28Tamashii_%28Soul%29%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Flashy_Cardigan_(Red)_NH_Icon.png
+    64  Flashy cardigan  ->  https://dodo.ac/np/images/5/5f/Flashy_Cardigan_%28Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Flashy_Jacket_(White)_NH_Icon.png
+    64  Flashy jacket  ->  https://dodo.ac/np/images/6/67/Flashy_Jacket_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Flight_Jacket_(Black)_NH_Icon.png
+    64  Flight jacket  ->  https://dodo.ac/np/images/d/df/Flight_Jacket_%28Black%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Football_Shirt_(White)_NH_Icon.png
+    64  Football shirt  ->  https://dodo.ac/np/images/9/90/Football_Shirt_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Gilet_and_Shirt_(Gray)_NH_Icon.png
+    64  Gilet and shirt  ->  https://dodo.ac/np/images/d/da/Gilet_and_Shirt_%28Gray%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Gingham_Picnic_Shirt_(Gray)_NH_Icon.png
+    64  Gingham picnic shirt  ->  https://dodo.ac/np/images/9/98/Gingham_Picnic_Shirt_%28Gray%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Gown_Coat_(Black)_NH_Icon.png
+    64  Gown coat  ->  https://dodo.ac/np/images/7/75/Gown_Coat_%28Black%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Graduation_Gown_(Red)_NH_Icon.png
+    64  Graduation gown  ->  https://dodo.ac/np/images/5/54/Graduation_Gown_%28Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Guide_Shirt_(Red)_NH_Icon.png
+    64  Guide shirt  ->  https://dodo.ac/np/images/0/0c/Guide_Shirt_%28Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Happi_Tee_(Black)_NH_Icon.png
+    64  Happi tee  ->  https://dodo.ac/np/images/d/df/Happi_Tee_%28Black%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Hawaiian-Print_Apron_(Mint)_NH_Icon.png
+    64  Hawaiian-print apron  ->  https://dodo.ac/np/images/d/d3/Hawaiian-Print_Apron_%28Mint%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Hawk_Jacket_NH_Icon.png
+    64  Hawk jacket  ->  https://dodo.ac/np/images/4/42/Hawk_Jacket_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Hula_Top_(Red)_NH_Icon.png
+    64  Hula top  ->  https://dodo.ac/np/images/b/be/Hula_Top_%28Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Kids%27_Smock_(Tulip)_NH_Icon.png
+    64  Kids' smock  ->  https://dodo.ac/np/images/d/da/Kids%27_Smock_%28Tulip%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Kung-Fu_Tee_(White)_NH_Icon.png
+    64  Kung-fu tee  ->  https://dodo.ac/np/images/8/8e/Kung-Fu_Tee_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Kurta_(Gray)_NH_Icon.png
+    64  Kurta  ->  https://dodo.ac/np/images/4/44/Kurta_%28Gray%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Layered_Polo_Shirt_(Blue)_NH_Icon.png
+    64  Layered polo shirt  ->  https://dodo.ac/np/images/3/3d/Layered_Polo_Shirt_%28Blue%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Loungewear_Shirt_(Brown)_NH_Icon.png
+    64  Loungewear shirt  ->  https://dodo.ac/np/images/f/f0/Loungewear_Shirt_%28Brown%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Lunch-Service_Apron_(Pink)_NH_Icon.png
+    64  Lunch-service apron  ->  https://dodo.ac/np/images/5/5e/Lunch-Service_Apron_%28Pink%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Meme_Shirt_(Red)_NH_Icon.png
+    64  Meme shirt  ->  https://dodo.ac/np/images/5/50/Meme_Shirt_%28Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Military_Uniform_(White)_NH_Icon.png
+    64  Military uniform  ->  https://dodo.ac/np/images/5/5b/Military_Uniform_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Morning_Coat_NH_Icon.png
+    64  Morning coat  ->  https://dodo.ac/np/images/5/57/Morning_Coat_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Multipurpose_Vest_(Gray)_NH_Icon.png
+    64  Multipurpose vest  ->  https://dodo.ac/np/images/9/90/Multipurpose_Vest_%28Gray%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Music-Fest_Shirt_(Black)_NH_Icon.png
+    64  Music-fest shirt  ->  https://dodo.ac/np/images/7/78/Music-Fest_Shirt_%28Black%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Noble_Coat_(White)_NH_Icon.png
+    64  Noble coat  ->  https://dodo.ac/np/images/1/1c/Noble_Coat_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Nurse%27s_Jacket_(White)_NH_Icon.png
+    64  Nurse's jacket  ->  https://dodo.ac/np/images/1/10/Nurse%27s_Jacket_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Old-School_Jacket_(Red)_NH_Icon.png
+    64  Old-school jacket  ->  https://dodo.ac/np/images/4/48/Old-School_Jacket_%28Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Open_Track_Jacket_(Black)_NH_Icon.png
+    64  Open track jacket  ->  https://dodo.ac/np/images/f/f7/Open_Track_Jacket_%28Black%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Parka_Undercoat_(Gray)_NH_Icon.png
+    64  Parka undercoat  ->  https://dodo.ac/np/images/0/0f/Parka_Undercoat_%28Gray%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Patchwork_Coat_(Gray)_NH_Icon.png
+    64  Patchwork coat  ->  https://dodo.ac/np/images/4/4e/Patchwork_Coat_%28Gray%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Peacoat_(Gray)_NH_Icon.png
+    64  Peacoat  ->  https://dodo.ac/np/images/5/52/Peacoat_%28Gray%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Pleather_Trench_Coat_(Black)_NH_Icon.png
+    64  Pleather trench coat  ->  https://dodo.ac/np/images/e/ed/Pleather_Trench_Coat_%28Black%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Plushie-Muffler_Coat_(Pink)_NH_Icon.png
+    64  Plushie-muffler coat  ->  https://dodo.ac/np/images/6/6d/Plushie-Muffler_Coat_%28Pink%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Pom-Pom_Sweater_(White)_NH_Icon.png
+    64  Pom-pom sweater  ->  https://dodo.ac/np/images/0/00/Pom-Pom_Sweater_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Poncho_Coat_(Red)_NH_Icon.png
+    64  Poncho coat  ->  https://dodo.ac/np/images/9/9e/Poncho_Coat_%28Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Prince%27s_Tunic_(Red)_NH_Icon.png
+    64  Prince's tunic  ->  https://dodo.ac/np/images/5/5e/Prince%27s_Tunic_%28Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Python-Print_Jacket_(Brown)_NH_Icon.png
+    64  Python-print jacket  ->  https://dodo.ac/np/images/d/d5/Python-Print_Jacket_%28Brown%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Relay_Tank_(White)_NH_Icon.png
+    64  Relay tank  ->  https://dodo.ac/np/images/3/33/Relay_Tank_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Retro_Coat_(Red)_NH_Icon.png
+    64  Retro coat  ->  https://dodo.ac/np/images/8/8e/Retro_Coat_%28Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Retro_Sweater_(White)_NH_Icon.png
+    64  Retro sweater  ->  https://dodo.ac/np/images/c/c5/Retro_Sweater_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Robot_Hero_Tee_(Black)_NH_Icon.png
+    64  Robot hero tee  ->  https://dodo.ac/np/images/c/c9/Robot_Hero_Tee_%28Black%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Rose-Print_Jacket_(Red_Roses_on_Black)_NH_Icon.png
+    64  Rose-print jacket  ->  https://dodo.ac/np/images/f/f4/Rose-Print_Jacket_%28Red_Roses_on_Black%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Royal_Shirt_NH_Icon.png
+    64  Royal shirt  ->  https://dodo.ac/np/images/4/47/Royal_Shirt_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Safety_Vest_(Black)_NH_Icon.png
+    64  Safety vest  ->  https://dodo.ac/np/images/8/80/Safety_Vest_%28Black%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Sailor-Style_Shirt_(White)_NH_Icon.png
+    64  Sailor-style shirt  ->  https://dodo.ac/np/images/a/ae/Sailor-Style_Shirt_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Sailor%27s_Shirt_(Navy_Blue)_NH_Icon.png
+    64  Sailor's shirt  ->  https://dodo.ac/np/images/e/ed/Sailor%27s_Shirt_%28Navy_Blue%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Sailor%27s_Tee_(Navy_Blue)_NH_Icon.png
+    64  Sailor's tee  ->  https://dodo.ac/np/images/8/87/Sailor%27s_Tee_%28Navy_Blue%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Samurai_Shirt_(White)_NH_Icon.png
+    64  Samurai shirt  ->  https://dodo.ac/np/images/5/5e/Samurai_Shirt_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Santa_Coat_NH_Icon.png
+    64  Santa coat  ->  https://dodo.ac/np/images/4/4e/Santa_Coat_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:School_Jacket_(Black)_NH_Icon.png
+    64  School jacket  ->  https://dodo.ac/np/images/c/c6/School_Jacket_%28Black%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:School_Uniform_with_Necktie_(Navy_Blue)_NH_Icon.png
+    64  School uniform with necktie  ->  https://dodo.ac/np/images/6/60/School_Uniform_with_Necktie_%28Navy_Blue%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:School_Uniform_with_Ribbon_(Navy_Blue)_NH_Icon.png
+    64  School uniform with ribbon  ->  https://dodo.ac/np/images/8/82/School_Uniform_with_Ribbon_%28Navy_Blue%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Sea_Hanten_Shirt_(Blue)_NH_Icon.png
+    64  Sea hanten shirt  ->  https://dodo.ac/np/images/e/ec/Sea_Hanten_Shirt_%28Blue%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Shirt_with_Camera_(Black)_NH_Icon.png
+    64  Shirt with camera  ->  https://dodo.ac/np/images/4/4a/Shirt_with_Camera_%28Black%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Shirt_with_Striped_Vest_(Red)_NH_Icon.png
+    64  Shirt with striped vest  ->  https://dodo.ac/np/images/0/00/Shirt_with_Striped_Vest_%28Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Shop_Uniform_Shirt_(Blue)_NH_Icon.png
+    64  Shop uniform shirt  ->  https://dodo.ac/np/images/d/d7/Shop_Uniform_Shirt_%28Blue%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Short-Sleeved_Uniform_Top_(Pink_Necktie)_NH_Icon.png
+    64  Short-sleeved uniform top  ->  https://dodo.ac/np/images/e/e6/Short-Sleeved_Uniform_Top_%28Pink_Necktie%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Silk_Floral-Print_Shirt_(Gray)_NH_Icon.png
+    64  Silk floral-print shirt  ->  https://dodo.ac/np/images/e/e1/Silk_Floral-Print_Shirt_%28Gray%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Silk_Shirt_(Black)_NH_Icon.png
+    64  Silk shirt  ->  https://dodo.ac/np/images/4/41/Silk_Shirt_%28Black%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Skiwear_(Red)_NH_Icon.png
+    64  Skiwear  ->  https://dodo.ac/np/images/8/8d/Skiwear_%28Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Soccer-Uniform_Top_(White)_NH_Icon.png
+    64  Soccer-uniform top  ->  https://dodo.ac/np/images/7/71/Soccer-Uniform_Top_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Sparkly_Embroidered_Tank_(Red)_NH_Icon.png
+    64  Sparkly embroidered tank  ->  https://dodo.ac/np/images/7/76/Sparkly_Embroidered_Tank_%28Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Staff_Uniform_(Pink)_NH_Icon.png
+    64  Staff uniform  ->  https://dodo.ac/np/images/d/d9/Staff_Uniform_%28Pink%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Sushi_Chef%27s_Outfit_(White)_NH_Icon.png
+    64  Sushi chef's outfit  ->  https://dodo.ac/np/images/9/94/Sushi_Chef%27s_Outfit_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Tailcoat_(White)_NH_Icon.png
+    64  Tailcoat  ->  https://dodo.ac/np/images/b/b3/Tailcoat_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Tee_and_Towel_(White_Towel_%26_White_Shirt)_NH_Icon.png
+    64  Tee and towel  ->  https://dodo.ac/np/images/e/ea/Tee_and_Towel_%28White_Towel_%26_White_Shirt%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Tee_with_Silicone_Bib_(Baby_Pink)_NH_Icon.png
+    64  Tee with silicone bib  ->  https://dodo.ac/np/images/8/8e/Tee_with_Silicone_Bib_%28Baby_Pink%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Tennis_Sweater_(Ivory)_NH_Icon.png
+    64  Tennis sweater  ->  https://dodo.ac/np/images/b/b2/Tennis_Sweater_%28Ivory%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Thief%27s_Costume_NH_Icon.png
+    64  Thief's costume  ->  https://dodo.ac/np/images/5/51/Thief%27s_Costume_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Tiger_Jacket_NH_Icon.png
+    64  Tiger jacket  ->  https://dodo.ac/np/images/8/85/Tiger_Jacket_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Tropical_Cut-and-Sew_Tank_(Orange)_NH_Icon.png
+    64  Tropical cut-and-sew tank  ->  https://dodo.ac/np/images/a/a9/Tropical_Cut-and-Sew_Tank_%28Orange%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Tuxedo_Jacket_(White)_NH_Icon.png
+    64  Tuxedo jacket  ->  https://dodo.ac/np/images/c/c1/Tuxedo_Jacket_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Vampire_Costume_(Black)_NH_Icon.png
+    64  Vampire costume  ->  https://dodo.ac/np/images/7/71/Vampire_Costume_%28Black%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Viking_Top_(Gray)_NH_Icon.png
+    64  Viking top  ->  https://dodo.ac/np/images/3/39/Viking_Top_%28Gray%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Waistcoat_(White)_NH_Icon.png
+    64  Waistcoat  ->  https://dodo.ac/np/images/7/7e/Waistcoat_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Warrior_Armor_(Silver)_NH_Icon.png
+    64  Warrior armor  ->  https://dodo.ac/np/images/4/4a/Warrior_Armor_%28Silver%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Western_Shirt_(Black)_NH_Icon.png
+    64  Western shirt  ->  https://dodo.ac/np/images/2/25/Western_Shirt_%28Black%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Windbreaker_(Black)_NH_Icon.png
+    64  Windbreaker  ->  https://dodo.ac/np/images/6/60/Windbreaker_%28Black%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Work_Shirt_(White-Striped_Necktie)_NH_Icon.png
+    64  Work shirt  ->  https://dodo.ac/np/images/b/be/Work_Shirt_%28White-Striped_Necktie%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Young-Royal_Shirt_(White)_NH_Icon.png
+    64  Young-royal shirt  ->  https://dodo.ac/np/images/b/b4/Young-Royal_Shirt_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Zen_Uniform_(Red)_NH_Icon.png
+    64  Zen uniform  ->  https://dodo.ac/np/images/2/25/Zen_Uniform_%28Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Apron_Skirt_(Blue)_NH_Icon.png
+    64  Apron skirt  ->  https://dodo.ac/np/images/4/4c/Apron_Skirt_%28Blue%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Bell-Bottoms_(Orange)_NH_Icon.png
+    64  Bell-bottoms  ->  https://dodo.ac/np/images/5/55/Bell-Bottoms_%28Orange%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Belted_Wraparound_Skirt_(Red)_NH_Icon.png
+    64  Belted wraparound skirt  ->  https://dodo.ac/np/images/e/ed/Belted_Wraparound_Skirt_%28Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Boa_Shorts_(Black)_NH_Icon.png
+    64  Boa shorts  ->  https://dodo.ac/np/images/8/8a/Boa_Shorts_%28Black%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Boa_Skirt_(Red)_NH_Icon.png
+    64  Boa skirt  ->  https://dodo.ac/np/images/5/51/Boa_Skirt_%28Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Buttoned_Wraparound_Skirt_(Gray)_NH_Icon.png
+    64  Buttoned wraparound skirt  ->  https://dodo.ac/np/images/e/e9/Buttoned_Wraparound_Skirt_%28Gray%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Career_Skirt_(Gray)_NH_Icon.png
+    64  Career skirt  ->  https://dodo.ac/np/images/8/8a/Career_Skirt_%28Gray%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Chain_Pants_(White)_NH_Icon.png
+    64  Chain pants  ->  https://dodo.ac/np/images/4/4b/Chain_Pants_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Checkered_School_Pants_(Dark_Gray)_NH_Icon.png
+    64  Checkered school pants  ->  https://dodo.ac/np/images/f/f7/Checkered_School_Pants_%28Dark_Gray%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Checkered_School_Skirt_(Dark_Gray)_NH_Icon.png
+    64  Checkered school skirt  ->  https://dodo.ac/np/images/3/36/Checkered_School_Skirt_%28Dark_Gray%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Colorful_Skirt_(Red)_NH_Icon.png
+    64  Colorful skirt  ->  https://dodo.ac/np/images/a/a4/Colorful_Skirt_%28Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Comedian%27s_Pants_(White)_NH_Icon.png
+    64  Comedian's pants  ->  https://dodo.ac/np/images/c/ca/Comedian%27s_Pants_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Comic_Shorts_NH_Icon.png
+    64  Comic shorts  ->  https://dodo.ac/np/images/c/cc/Comic_Shorts_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Corte_Skirt_(Magenta)_NH_Icon.png
+    64  Corte skirt  ->  https://dodo.ac/np/images/f/f2/Corte_Skirt_%28Magenta%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Cycling_Shorts_(Black_%26_Red)_NH_Icon.png
+    64  Cycling shorts  ->  https://dodo.ac/np/images/7/7e/Cycling_Shorts_%28Black_%26_Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Denim_Painter%27s_Pants_(Navy_Blue)_NH_Icon.png
+    64  Denim painter's pants  ->  https://dodo.ac/np/images/5/56/Denim_Painter%27s_Pants_%28Navy_Blue%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Diaper_(Light_Blue)_NH_Icon.png
+    64  Diaper  ->  https://dodo.ac/np/images/3/36/Diaper_%28Light_Blue%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Draped_Skirt_(Gray)_NH_Icon.png
+    64  Draped skirt  ->  https://dodo.ac/np/images/0/0a/Draped_Skirt_%28Gray%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Dress_Pants_(Berry_Red)_NH_Icon.png
+    64  Dress pants  ->  https://dodo.ac/np/images/e/e5/Dress_Pants_%28Berry_Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Faux-Fur_Skirt_(Red)_NH_Icon.png
+    64  Faux-fur skirt  ->  https://dodo.ac/np/images/3/31/Faux-Fur_Skirt_%28Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Flashy_Slacks_(White)_NH_Icon.png
+    64  Flashy slacks  ->  https://dodo.ac/np/images/f/f0/Flashy_Slacks_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Football_Pants_(White)_NH_Icon.png
+    64  Football pants  ->  https://dodo.ac/np/images/4/4b/Football_Pants_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Formal_Shorts_(White)_NH_Icon.png
+    64  Formal shorts  ->  https://dodo.ac/np/images/c/cc/Formal_Shorts_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Frilly_Skirt_(Gray)_NH_Icon.png
+    64  Frilly skirt  ->  https://dodo.ac/np/images/e/e4/Frilly_Skirt_%28Gray%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Gobelin_Shorts_(Black)_NH_Icon.png
+    64  Gobelin shorts  ->  https://dodo.ac/np/images/5/55/Gobelin_Shorts_%28Black%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Hickory-Stripe_Pants_(Light_Blue)_NH_Icon.png
+    64  Hickory-stripe pants  ->  https://dodo.ac/np/images/c/c9/Hickory-Stripe_Pants_%28Light_Blue%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Kilt_(Black)_NH_Icon.png
+    64  Kilt  ->  https://dodo.ac/np/images/f/f8/Kilt_%28Black%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Kung-Fu_Pants_(White)_NH_Icon.png
+    64  Kung-fu pants  ->  https://dodo.ac/np/images/e/eb/Kung-Fu_Pants_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Leopard_Miniskirt_(Gray)_NH_Icon.png
+    64  Leopard miniskirt  ->  https://dodo.ac/np/images/6/61/Leopard_Miniskirt_%28Gray%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Long_Pleated_Skirt_(White)_NH_Icon.png
+    64  Long pleated skirt  ->  https://dodo.ac/np/images/d/da/Long_Pleated_Skirt_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Long_Sailor_Skirt_(Navy_Blue)_NH_Icon.png
+    64  Long sailor skirt  ->  https://dodo.ac/np/images/4/48/Long_Sailor_Skirt_%28Navy_Blue%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Loungewear_Shorts_(Brown)_NH_Icon.png
+    64  Loungewear shorts  ->  https://dodo.ac/np/images/a/a6/Loungewear_Shorts_%28Brown%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Muay-Thai_Shorts_(Red)_NH_Icon.png
+    64  Muay-thai shorts  ->  https://dodo.ac/np/images/c/c3/Muay-Thai_Shorts_%28Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Noble_Pants_(White)_NH_Icon.png
+    64  Noble pants  ->  https://dodo.ac/np/images/f/f0/Noble_Pants_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Pearl_Skirt_NH_Icon.png
+    64  Pearl skirt  ->  https://dodo.ac/np/images/a/a0/Pearl_Skirt_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Petal_Skirt_(Cool)_NH_Icon.png
+    64  Petal skirt  ->  https://dodo.ac/np/images/b/bc/Petal_Skirt_%28Cool%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Pleather_Flare_Skirt_(White)_NH_Icon.png
+    64  Pleather flare skirt  ->  https://dodo.ac/np/images/a/a2/Pleather_Flare_Skirt_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Pleather_Pants_(Black)_NH_Icon.png
+    64  Pleather pants  ->  https://dodo.ac/np/images/8/8a/Pleather_Pants_%28Black%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Pleather_Patch_Skirt_(Red)_NH_Icon.png
+    64  Pleather patch skirt  ->  https://dodo.ac/np/images/b/b6/Pleather_Patch_Skirt_%28Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Pleather_Shorts_(White)_NH_Icon.png
+    64  Pleather shorts  ->  https://dodo.ac/np/images/2/2a/Pleather_Shorts_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Pleather_Skirt_(Black)_NH_Icon.png
+    64  Pleather skirt  ->  https://dodo.ac/np/images/3/39/Pleather_Skirt_%28Black%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Punk_Pants_(Red)_NH_Icon.png
+    64  Punk pants  ->  https://dodo.ac/np/images/8/89/Punk_Pants_%28Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Python-Print_Slacks_(Brown)_NH_Icon.png
+    64  Python-print slacks  ->  https://dodo.ac/np/images/d/d3/Python-Print_Slacks_%28Brown%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Rain_Pants_(Black)_NH_Icon.png
+    64  Rain pants  ->  https://dodo.ac/np/images/c/c9/Rain_Pants_%28Black%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Rose-Print_Skirt_(Red_Roses_on_Black)_NH_Icon.png
+    64  Rose-print skirt  ->  https://dodo.ac/np/images/7/79/Rose-Print_Skirt_%28Red_Roses_on_Black%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Rose-Print_Slacks_(Red_Roses_on_Black)_NH_Icon.png
+    64  Rose-print slacks  ->  https://dodo.ac/np/images/4/4a/Rose-Print_Slacks_%28Red_Roses_on_Black%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Rubber_Half_Apron_(Blue)_NH_Icon.png
+    64  Rubber half apron  ->  https://dodo.ac/np/images/a/a2/Rubber_Half_Apron_%28Blue%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Sailor_Skirt_(Navy_Blue)_NH_Icon.png
+    64  Sailor skirt  ->  https://dodo.ac/np/images/d/df/Sailor_Skirt_%28Navy_Blue%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Santa_Pants_NH_Icon.png
+    64  Santa pants  ->  https://dodo.ac/np/images/e/ee/Santa_Pants_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Satin_Pants_(Dark_Red)_NH_Icon.png
+    64  Satin pants  ->  https://dodo.ac/np/images/b/b3/Satin_Pants_%28Dark_Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:School_Pants_(Black)_NH_Icon.png
+    64  School pants  ->  https://dodo.ac/np/images/0/04/School_Pants_%28Black%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Silk_Floral-Print_Pants_(Gray)_NH_Icon.png
+    64  Silk floral-print pants  ->  https://dodo.ac/np/images/a/a7/Silk_Floral-Print_Pants_%28Gray%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Silk_Pants_(Black)_NH_Icon.png
+    64  Silk pants  ->  https://dodo.ac/np/images/1/13/Silk_Pants_%28Black%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Ski_Pants_(Ruby_Red)_NH_Icon.png
+    64  Ski pants  ->  https://dodo.ac/np/images/e/e8/Ski_Pants_%28Ruby_Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Slacks_(White)_NH_Icon.png
+    64  Slacks  ->  https://dodo.ac/np/images/7/71/Slacks_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Soccer_Shorts_(White)_NH_Icon.png
+    64  Soccer shorts  ->  https://dodo.ac/np/images/c/c4/Soccer_Shorts_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Spangle_Shorts_(Silver)_NH_Icon.png
+    64  Spangle shorts  ->  https://dodo.ac/np/images/f/ff/Spangle_Shorts_%28Silver%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Striped_Bell-Bottoms_(Red)_NH_Icon.png
+    64  Striped bell-bottoms  ->  https://dodo.ac/np/images/5/5b/Striped_Bell-Bottoms_%28Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Striped_Shorts_(Red)_NH_Icon.png
+    64  Striped shorts  ->  https://dodo.ac/np/images/7/7a/Striped_Shorts_%28Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Tennis_Skirt_(White)_NH_Icon.png
+    64  Tennis skirt  ->  https://dodo.ac/np/images/c/c4/Tennis_Skirt_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Traditional_Monpe_Pants_(Dark_Red)_NH_Icon.png
+    64  Traditional monpe pants  ->  https://dodo.ac/np/images/f/f3/Traditional_Monpe_Pants_%28Dark_Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Tweed_Frilly_Skirt_(Gray)_NH_Icon.png
+    64  Tweed frilly skirt  ->  https://dodo.ac/np/images/7/7a/Tweed_Frilly_Skirt_%28Gray%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Western_Pants_NH_Icon.png
+    64  Western pants  ->  https://dodo.ac/np/images/4/49/Western_Pants_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Academy_Uniform_(Gray)_NH_Icon.png
+    64  Academy uniform  ->  https://dodo.ac/np/images/4/47/Academy_Uniform_%28Gray%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Adventure_Dress_NH_Icon.png
+    64  Adventure dress  ->  https://dodo.ac/np/images/3/3b/Adventure_Dress_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Alpinist_Dress_(Red)_NH_Icon.png
+    64  Alpinist dress  ->  https://dodo.ac/np/images/d/dd/Alpinist_Dress_%28Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Alpinist_Overalls_(Red)_NH_Icon.png
+    64  Alpinist overalls  ->  https://dodo.ac/np/images/2/2d/Alpinist_Overalls_%28Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Ancient_Belted_Robe_(White)_NH_Icon.png
+    64  Ancient belted robe  ->  https://dodo.ac/np/images/7/77/Ancient_Belted_Robe_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Ancient_Sashed_Robe_(Red)_NH_Icon.png
+    64  Ancient sashed robe  ->  https://dodo.ac/np/images/d/da/Ancient_Sashed_Robe_%28Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:%C3%81o_D%C3%A0i_(White)_NH_Icon.png
+    64  Áo dài  ->  https://dodo.ac/np/images/d/de/%C3%81o_D%C3%A0i_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Astro_Dress_(Pink)_NH_Icon.png
+    64  Astro dress  ->  https://dodo.ac/np/images/d/d8/Astro_Dress_%28Pink%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Athletic_Outfit_(Red)_NH_Icon.png
+    64  Athletic outfit  ->  https://dodo.ac/np/images/3/37/Athletic_Outfit_%28Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Attus_Robe_(Red)_NH_Icon.png
+    64  Attus robe  ->  https://dodo.ac/np/images/b/ba/Attus_Robe_%28Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Baby-Chick_Costume_(Yellow)_NH_Icon.png
+    64  Baby-chick costume  ->  https://dodo.ac/np/images/4/48/Baby-Chick_Costume_%28Yellow%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Baby_Romper_(Baby_Pink)_NH_Icon.png
+    64  Baby romper  ->  https://dodo.ac/np/images/e/e1/Baby_Romper_%28Baby_Pink%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Baji_Jeogori_(Black)_NH_Icon.png
+    64  Baji jeogori  ->  https://dodo.ac/np/images/0/04/Baji_Jeogori_%28Black%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Ballet_Outfit_(White)_NH_Icon.png
+    64  Ballet outfit  ->  https://dodo.ac/np/images/3/34/Ballet_Outfit_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Balmacaan_Coat_(Avocado)_NH_Icon.png
+    64  Balmacaan coat  ->  https://dodo.ac/np/images/4/46/Balmacaan_Coat_%28Avocado%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Baseball_Uniform_(Orange)_NH_Icon.png
+    64  Baseball uniform  ->  https://dodo.ac/np/images/f/fb/Baseball_Uniform_%28Orange%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Bath-Towel_Wrap_(White)_NH_Icon.png
+    64  Bath-towel wrap  ->  https://dodo.ac/np/images/0/02/Bath-Towel_Wrap_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Bathrobe_(White)_NH_Icon.png
+    64  Bathrobe  ->  https://dodo.ac/np/images/5/50/Bathrobe_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Bear_Costume_(Brown)_NH_Icon.png
+    64  Bear costume  ->  https://dodo.ac/np/images/e/e1/Bear_Costume_%28Brown%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Bekasab_Robe_(Red)_NH_Icon.png
+    64  Bekasab robe  ->  https://dodo.ac/np/images/d/d0/Bekasab_Robe_%28Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Bingata_Dress_NH_Icon.png
+    64  Bingata dress  ->  https://dodo.ac/np/images/1/19/Bingata_Dress_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Blossoming_Kimono_(Pink)_NH_Icon.png
+    64  Blossoming kimono  ->  https://dodo.ac/np/images/0/08/Blossoming_Kimono_%28Pink%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Bolero_Coat_(Pink)_NH_Icon.png
+    64  Bolero coat  ->  https://dodo.ac/np/images/3/35/Bolero_Coat_%28Pink%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Bone_Costume_NH_Icon.png
+    64  Bone costume  ->  https://dodo.ac/np/images/6/66/Bone_Costume_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Box-Skirt_Uniform_(Gray)_NH_Icon.png
+    64  Box-skirt uniform  ->  https://dodo.ac/np/images/c/c4/Box-Skirt_Uniform_%28Gray%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Bubble-Skirt_Party_Dress_(Red)_NH_Icon.png
+    64  Bubble-skirt party dress  ->  https://dodo.ac/np/images/5/51/Bubble-Skirt_Party_Dress_%28Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Bunny_Dress_(White)_NH_Icon.png
+    64  Bunny dress  ->  https://dodo.ac/np/images/b/b9/Bunny_Dress_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Butterfly_Visiting_Kimono_(Black)_NH_Icon.png
+    64  Butterfly visiting kimono  ->  https://dodo.ac/np/images/0/0c/Butterfly_Visiting_Kimono_%28Black%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Caf%C3%A9-Uniform_Dress_(Pink)_NH_Icon.png
+    64  Café-uniform dress  ->  https://dodo.ac/np/images/9/9c/Caf%C3%A9-Uniform_Dress_%28Pink%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Casual_Kimono_(Green)_NH_Icon.png
+    64  Casual kimono  ->  https://dodo.ac/np/images/9/90/Casual_Kimono_%28Green%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Cheerleading_Uniform_(Red)_NH_Icon.png
+    64  Cheerleading uniform  ->  https://dodo.ac/np/images/7/79/Cheerleading_Uniform_%28Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Chic_Tuxedo_Dress_(Black)_NH_Icon.png
+    64  Chic tuxedo dress  ->  https://dodo.ac/np/images/a/a2/Chic_Tuxedo_Dress_%28Black%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Chima_Jeogori_(Red)_NH_Icon.png
+    64  Chima jeogori  ->  https://dodo.ac/np/images/c/c5/Chima_Jeogori_%28Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:China_Poblana_NH_Icon.png
+    64  China poblana  ->  https://dodo.ac/np/images/b/b2/China_Poblana_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Chiton_NH_Icon.png
+    64  Chiton  ->  https://dodo.ac/np/images/0/07/Chiton_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Clean-Room_Suit_(White)_NH_Icon.png
+    64  Clean-room suit  ->  https://dodo.ac/np/images/7/7a/Clean-Room_Suit_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Cold-Country_Bunad_(Red)_NH_Icon.png
+    64  Cold-country bunad  ->  https://dodo.ac/np/images/d/d8/Cold-Country_Bunad_%28Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Cold-Country_Dress_(Red)_NH_Icon.png
+    64  Cold-country dress  ->  https://dodo.ac/np/images/4/40/Cold-Country_Dress_%28Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Concierge_Uniform_(White)_NH_Icon.png
+    64  Concierge uniform  ->  https://dodo.ac/np/images/3/30/Concierge_Uniform_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Cyber_Suit_(Pink)_NH_Icon.png
+    64  Cyber suit  ->  https://dodo.ac/np/images/8/85/Cyber_Suit_%28Pink%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Desert_Outfit_(Pink)_NH_Icon.png
+    64  Desert outfit  ->  https://dodo.ac/np/images/0/0e/Desert_Outfit_%28Pink%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Desert-Princess_Outfit_(Pink)_NH_Icon.png
+    64  Desert-princess outfit  ->  https://dodo.ac/np/images/7/71/Desert-Princess_Outfit_%28Pink%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Diner_Uniform_(Black)_NH_Icon.png
+    64  Diner uniform  ->  https://dodo.ac/np/images/0/0c/Diner_Uniform_%28Black%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Dollhouse_Dress_(Light_Blue)_NH_Icon.png
+    64  Dollhouse dress  ->  https://dodo.ac/np/images/b/bb/Dollhouse_Dress_%28Light_Blue%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Dragon_Suit_NH_Icon.png
+    64  Dragon suit  ->  https://dodo.ac/np/images/0/07/Dragon_Suit_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Dreamy_Dress_(Pink)_NH_Icon.png
+    64  Dreamy dress  ->  https://dodo.ac/np/images/4/4f/Dreamy_Dress_%28Pink%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Egg-Sushi_Costume_NH_Icon.png
+    64  Egg-sushi costume  ->  https://dodo.ac/np/images/2/20/Egg-Sushi_Costume_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Elegant_Dress_(Berry_Red)_NH_Icon.png
+    64  Elegant dress  ->  https://dodo.ac/np/images/5/58/Elegant_Dress_%28Berry_Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Fairy_Dress_(Pink)_NH_Icon.png
+    64  Fairy dress  ->  https://dodo.ac/np/images/f/fd/Fairy_Dress_%28Pink%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Fairy-Tale_Dress_(Red)_NH_Icon.png
+    64  Fairy-tale dress  ->  https://dodo.ac/np/images/1/1a/Fairy-Tale_Dress_%28Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Fancy_Kimono_(Vermilion)_NH_Icon.png
+    64  Fancy kimono  ->  https://dodo.ac/np/images/d/df/Fancy_Kimono_%28Vermilion%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Fancy_Party_Dress_(Pink)_NH_Icon.png
+    64  Fancy party dress  ->  https://dodo.ac/np/images/f/f1/Fancy_Party_Dress_%28Pink%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Fashionable_Royal_Dress_(Pink)_NH_Icon.png
+    64  Fashionable royal dress  ->  https://dodo.ac/np/images/2/22/Fashionable_Royal_Dress_%28Pink%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Festivale_Costume_(Red)_NH_Icon.png
+    64  Festivale costume  ->  https://dodo.ac/np/images/f/ff/Festivale_Costume_%28Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Festivale_Tank_Dress_(Red)_NH_Icon.png
+    64  Festivale tank dress  ->  https://dodo.ac/np/images/6/6c/Festivale_Tank_Dress_%28Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Festive_Dress_NH_Icon.png
+    64  Festive dress  ->  https://dodo.ac/np/images/5/57/Festive_Dress_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Festive-Tree_Dress_(Green_%26_White)_NH_Icon.png
+    64  Festive-tree dress  ->  https://dodo.ac/np/images/f/f7/Festive-Tree_Dress_%28Green_%26_White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Figure-Skating_Costume_(Black)_NH_Icon.png
+    64  Figure-skating costume  ->  https://dodo.ac/np/images/6/68/Figure-Skating_Costume_%28Black%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Figure-Skating_Dress_(Black)_NH_Icon.png
+    64  Figure-skating dress  ->  https://dodo.ac/np/images/2/23/Figure-Skating_Dress_%28Black%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Firefighter_Uniform_(Black)_NH_Icon.png
+    64  Firefighter uniform  ->  https://dodo.ac/np/images/0/0a/Firefighter_Uniform_%28Black%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Flapper_Dress_(Silver)_NH_Icon.png
+    64  Flapper dress  ->  https://dodo.ac/np/images/e/e6/Flapper_Dress_%28Silver%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Flashy_Animal_Costume_(White)_NH_Icon.png
+    64  Flashy animal costume  ->  https://dodo.ac/np/images/b/b7/Flashy_Animal_Costume_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Flashy_Kimono_(White)_NH_Icon.png
+    64  Flashy kimono  ->  https://dodo.ac/np/images/8/8f/Flashy_Kimono_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Flight-Crew_Uniform_(Gray)_NH_Icon.png
+    64  Flight-crew uniform  ->  https://dodo.ac/np/images/1/11/Flight-Crew_Uniform_%28Gray%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Folk-Dance_Outfit_NH_Icon.png
+    64  Folk-dance outfit  ->  https://dodo.ac/np/images/2/2e/Folk-Dance_Outfit_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Frilly_Dress_(Pink)_NH_Icon.png
+    64  Frilly dress  ->  https://dodo.ac/np/images/e/ed/Frilly_Dress_%28Pink%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Frog_Costume_(Green)_NH_Icon.png
+    64  Frog costume  ->  https://dodo.ac/np/images/4/4e/Frog_Costume_%28Green%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Full-Body_Tights_(White)_NH_Icon.png
+    64  Full-body tights  ->  https://dodo.ac/np/images/2/29/Full-Body_Tights_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Full-Length_Dress_with_Pearls_(Black)_NH_Icon.png
+    64  Full-length dress with pearls  ->  https://dodo.ac/np/images/1/1f/Full-Length_Dress_with_Pearls_%28Black%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Full-Length_Maid_Gown_(Green)_NH_Icon.png
+    64  Full-length maid gown  ->  https://dodo.ac/np/images/0/0e/Full-Length_Maid_Gown_%28Green%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Gizzard-Shad-Sushi_Costume_NH_Icon.png
+    64  Gizzard-shad-sushi costume  ->  https://dodo.ac/np/images/2/23/Gizzard-Shad-Sushi_Costume_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Hakama_(Green)_NH_Icon.png
+    64  Hakama  ->  https://dodo.ac/np/images/1/17/Hakama_%28Green%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Hakama_with_Crest_NH_Icon.png
+    64  Hakama with crest  ->  https://dodo.ac/np/images/9/98/Hakama_with_Crest_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Hot-Dog_Costume_NH_Icon.png
+    64  Hot-dog costume  ->  https://dodo.ac/np/images/8/89/Hot-Dog_Costume_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Icy_Dress_NH_Icon.png
+    64  Icy dress  ->  https://dodo.ac/np/images/d/da/Icy_Dress_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Impish_Costume_(Black)_NH_Icon.png
+    64  Impish costume  ->  https://dodo.ac/np/images/8/82/Impish_Costume_%28Black%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Instant-Muscles_Suit_(Red)_NH_Icon.png
+    64  Instant-muscles suit  ->  https://dodo.ac/np/images/3/3e/Instant-Muscles_Suit_%28Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Jester_Costume_(Black_%26_White)_NH_Icon.png
+    64  Jester costume  ->  https://dodo.ac/np/images/b/bc/Jester_Costume_%28Black_%26_White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Jinbei_(Gray)_NH_Icon.png
+    64  Jinbei  ->  https://dodo.ac/np/images/9/95/Jinbei_%28Gray%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Jockey_Uniform_(Zigzag)_NH_Icon.png
+    64  Jockey uniform  ->  https://dodo.ac/np/images/f/fd/Jockey_Uniform_%28Zigzag%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Judogi_(White)_NH_Icon.png
+    64  Judogi  ->  https://dodo.ac/np/images/0/03/Judogi_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Junihitoe_Kimono_NH_Icon.png
+    64  Junihitoe kimono  ->  https://dodo.ac/np/images/b/b7/Junihitoe_Kimono_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Kabuki-Actor_Yukata_(Gray)_NH_Icon.png
+    64  Kabuki-actor yukata  ->  https://dodo.ac/np/images/8/84/Kabuki-Actor_Yukata_%28Gray%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Kandoora_(White)_NH_Icon.png
+    64  Kandoora  ->  https://dodo.ac/np/images/9/98/Kandoora_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Kappa_Costume_(Green)_NH_Icon.png
+    64  Kappa costume  ->  https://dodo.ac/np/images/9/9b/Kappa_Costume_%28Green%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Lace-Up_Dress_(Pink)_NH_Icon.png
+    64  Lace-up dress  ->  https://dodo.ac/np/images/2/2d/Lace-Up_Dress_%28Pink%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Long-Underwear_Set_(White)_NH_Icon.png
+    64  Long-underwear set  ->  https://dodo.ac/np/images/0/04/Long-Underwear_Set_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Mage%27s_Dress_(White)_NH_Icon.png
+    64  Mage's dress  ->  https://dodo.ac/np/images/7/74/Mage%27s_Dress_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Mage%27s_Robe_(Black)_NH_Icon.png
+    64  Mage's robe  ->  https://dodo.ac/np/images/5/52/Mage%27s_Robe_%28Black%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Magic-Academy_Robe_(White)_NH_Icon.png
+    64  Magic-academy robe  ->  https://dodo.ac/np/images/8/86/Magic-Academy_Robe_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Magical_Dress_(Pink)_NH_Icon.png
+    64  Magical dress  ->  https://dodo.ac/np/images/a/af/Magical_Dress_%28Pink%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Maid_Dress_(Black)_NH_Icon.png
+    64  Maid dress  ->  https://dodo.ac/np/images/8/89/Maid_Dress_%28Black%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Mariachi_Clothing_(Red)_NH_Icon.png
+    64  Mariachi clothing  ->  https://dodo.ac/np/images/4/4c/Mariachi_Clothing_%28Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Miko_Attire_(Vermilion)_NH_Icon.png
+    64  Miko attire  ->  https://dodo.ac/np/images/4/40/Miko_Attire_%28Vermilion%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Milkmaid_Dress_(Red)_NH_Icon.png
+    64  Milkmaid dress  ->  https://dodo.ac/np/images/4/4a/Milkmaid_Dress_%28Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Moroccan_Dress_(Pink)_NH_Icon.png
+    64  Moroccan dress  ->  https://dodo.ac/np/images/6/6b/Moroccan_Dress_%28Pink%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Mummy_Outfit_NH_Icon.png
+    64  Mummy outfit  ->  https://dodo.ac/np/images/3/3c/Mummy_Outfit_NH_Icon.png
+    22  -  ->  https://dodo.ac/np/images/0/09/Hospital_HHP_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Nightgown_(White)_NH_Icon.png
+    64  Nightgown  ->  https://dodo.ac/np/images/6/64/Nightgown_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Ninja_Costume_(Dark_Blue)_NH_Icon.png
+    64  Ninja costume  ->  https://dodo.ac/np/images/e/e7/Ninja_Costume_%28Dark_Blue%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Noble_Dress_(White)_NH_Icon.png
+    64  Noble dress  ->  https://dodo.ac/np/images/e/e3/Noble_Dress_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Noble_Zap_Suit_(Pink)_NH_Icon.png
+    64  Noble zap suit  ->  https://dodo.ac/np/images/f/f1/Noble_Zap_Suit_%28Pink%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Nurse%27s_Dress_Uniform_(White)_NH_Icon.png
+    64  Nurse's dress uniform  ->  https://dodo.ac/np/images/f/f1/Nurse%27s_Dress_Uniform_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Office_Uniform_(Gray)_NH_Icon.png
+    64  Office uniform  ->  https://dodo.ac/np/images/0/05/Office_Uniform_%28Gray%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Ogre_Costume_(Red)_NH_Icon.png
+    64  Ogre costume  ->  https://dodo.ac/np/images/0/0e/Ogre_Costume_%28Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Oversized-Sweats_Dress_(Red)_NH_Icon.png
+    64  Oversized-sweats dress  ->  https://dodo.ac/np/images/5/55/Oversized-Sweats_Dress_%28Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Palatial_Tank_Dress_NH_Icon.png
+    64  Palatial tank dress  ->  https://dodo.ac/np/images/6/6a/Palatial_Tank_Dress_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Peacoat-and-Skirt_Combo_(Red)_NH_Icon.png
+    64  Peacoat-and-skirt combo  ->  https://dodo.ac/np/images/c/c0/Peacoat-and-Skirt_Combo_%28Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Pharaoh%27s_Outfit_NH_Icon.png
+    64  Pharaoh's outfit  ->  https://dodo.ac/np/images/8/89/Pharaoh%27s_Outfit_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Pilot%27s_Uniform_(Black)_NH_Icon.png
+    64  Pilot's uniform  ->  https://dodo.ac/np/images/1/1e/Pilot%27s_Uniform_%28Black%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Pinafore_(Pink)_NH_Icon.png
+    64  Pinafore  ->  https://dodo.ac/np/images/b/b3/Pinafore_%28Pink%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Power_Suit_(Black)_NH_Icon.png
+    64  Power suit  ->  https://dodo.ac/np/images/b/b4/Power_Suit_%28Black%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Prim_Outfit_(Gray)_NH_Icon.png
+    64  Prim outfit  ->  https://dodo.ac/np/images/8/86/Prim_Outfit_%28Gray%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Princess_Dress_(Gray)_NH_Icon.png
+    64  Princess dress  ->  https://dodo.ac/np/images/9/95/Princess_Dress_%28Gray%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Racing_Outfit_(Black)_NH_Icon.png
+    64  Racing outfit  ->  https://dodo.ac/np/images/4/43/Racing_Outfit_%28Black%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Rad_Power_Skirt_Suit_(Red)_NH_Icon.png
+    64  Rad power skirt suit  ->  https://dodo.ac/np/images/3/35/Rad_Power_Skirt_Suit_%28Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Reindeer_Costume_NH_Icon.png
+    64  Reindeer costume  ->  https://dodo.ac/np/images/a/ac/Reindeer_Costume_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Renaissance_Dress_(Red)_NH_Icon.png
+    64  Renaissance dress  ->  https://dodo.ac/np/images/3/3a/Renaissance_Dress_%28Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Retro_A-Line_Dress_(Light_Blue)_NH_Icon.png
+    64  Retro A-line dress  ->  https://dodo.ac/np/images/f/fc/Retro_A-Line_Dress_%28Light_Blue%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Retro_Dress_(Black)_NH_Icon.png
+    64  Retro dress  ->  https://dodo.ac/np/images/e/ea/Retro_Dress_%28Black%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Retro_Sleeveless_Dress_(Red)_NH_Icon.png
+    64  Retro sleeveless dress  ->  https://dodo.ac/np/images/8/88/Retro_Sleeveless_Dress_%28Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Ribbons_%26_Hearts_Knit_Dress_(Purple)_NH_Icon.png
+    64  Ribbons & hearts knit dress  ->  https://dodo.ac/np/images/f/f5/Ribbons_%26_Hearts_Knit_Dress_%28Purple%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Ruffled_Dress_(Black)_NH_Icon.png
+    64  Ruffled dress  ->  https://dodo.ac/np/images/f/f1/Ruffled_Dress_%28Black%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Rugby_Uniform_(Red_%26_White)_NH_Icon.png
+    64  Rugby uniform  ->  https://dodo.ac/np/images/a/a4/Rugby_Uniform_%28Red_%26_White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Rumba_Costume_(Red)_NH_Icon.png
+    64  Rumba costume  ->  https://dodo.ac/np/images/e/e2/Rumba_Costume_%28Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Rumba_Dress_(Red)_NH_Icon.png
+    64  Rumba dress  ->  https://dodo.ac/np/images/4/4a/Rumba_Dress_%28Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Sailor-Collar_Dress_(White)_NH_Icon.png
+    64  Sailor-collar dress  ->  https://dodo.ac/np/images/f/f0/Sailor-Collar_Dress_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Samurai_Hakama_(White)_NH_Icon.png
+    64  Samurai hakama  ->  https://dodo.ac/np/images/4/46/Samurai_Hakama_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Sari_(Garnet)_NH_Icon.png
+    64  Sari  ->  https://dodo.ac/np/images/a/a0/Sari_%28Garnet%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Satin_Dress_(Berry_Red)_NH_Icon.png
+    64  Satin dress  ->  https://dodo.ac/np/images/e/ef/Satin_Dress_%28Berry_Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:School_Smock_NH_Icon.png
+    64  School smock  ->  https://dodo.ac/np/images/b/bb/School_Smock_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Security_Uniform_NH_Icon.png
+    64  Security uniform  ->  https://dodo.ac/np/images/7/73/Security_Uniform_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Sequin_Dress_(White)_NH_Icon.png
+    64  Sequin dress  ->  https://dodo.ac/np/images/0/0b/Sequin_Dress_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Shamrock_Suit_NH_Icon.png
+    64  Shamrock suit  ->  https://dodo.ac/np/images/a/a0/Shamrock_Suit_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Sheep_Costume_(White)_NH_Icon.png
+    64  Sheep costume  ->  https://dodo.ac/np/images/d/d6/Sheep_Costume_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Shell_Dress_(Red)_NH_Icon.png
+    64  Shell dress  ->  https://dodo.ac/np/images/c/c3/Shell_Dress_%28Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Shiromuku_NH_Icon.png
+    64  Shiromuku  ->  https://dodo.ac/np/images/f/f3/Shiromuku_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Sleeveless_Silk_Dress_(White)_NH_Icon.png
+    64  Sleeveless silk dress  ->  https://dodo.ac/np/images/9/9c/Sleeveless_Silk_Dress_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Slip_Dress_(Gray)_NH_Icon.png
+    64  Slip dress  ->  https://dodo.ac/np/images/c/c9/Slip_Dress_%28Gray%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Space_Suit_NH_Icon.png
+    64  Space suit  ->  https://dodo.ac/np/images/2/20/Space_Suit_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Sprite_Costume_(Red)_NH_Icon.png
+    64  Sprite costume  ->  https://dodo.ac/np/images/f/f5/Sprite_Costume_%28Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Star_Costume_(White)_NH_Icon.png
+    64  Star costume  ->  https://dodo.ac/np/images/3/3e/Star_Costume_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Steampunk_Costume_(Red)_NH_Icon.png
+    64  Steampunk costume  ->  https://dodo.ac/np/images/7/79/Steampunk_Costume_%28Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Steampunk_Dress_(Red)_NH_Icon.png
+    64  Steampunk dress  ->  https://dodo.ac/np/images/5/55/Steampunk_Dress_%28Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Stellar_Jumpsuit_(Dark_Red)_NH_Icon.png
+    64  Stellar jumpsuit  ->  https://dodo.ac/np/images/d/db/Stellar_Jumpsuit_%28Dark_Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Suit_of_Lights_(Black)_NH_Icon.png
+    64  Suit of lights  ->  https://dodo.ac/np/images/5/5d/Suit_of_Lights_%28Black%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Suit_with_Stand-Up_Collar_(White)_NH_Icon.png
+    64  Suit with stand-up collar  ->  https://dodo.ac/np/images/0/00/Suit_with_Stand-Up_Collar_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Superhero_Uniform_(Black)_NH_Icon.png
+    64  Superhero uniform  ->  https://dodo.ac/np/images/1/15/Superhero_Uniform_%28Black%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Sweet_Dress_(White)_NH_Icon.png
+    64  Sweet dress  ->  https://dodo.ac/np/images/b/b8/Sweet_Dress_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Tango_Dress_(Black)_NH_Icon.png
+    64  Tango dress  ->  https://dodo.ac/np/images/6/60/Tango_Dress_%28Black%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Tight_Punk_Outfit_(Black)_NH_Icon.png
+    64  Tight punk outfit  ->  https://dodo.ac/np/images/6/61/Tight_Punk_Outfit_%28Black%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Toga_(Red)_NH_Icon.png
+    64  Toga  ->  https://dodo.ac/np/images/8/8b/Toga_%28Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Tuna-Sushi_Costume_NH_Icon.png
+    64  Tuna-sushi costume  ->  https://dodo.ac/np/images/1/1f/Tuna-Sushi_Costume_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Vibrant_Tuxedo_(Monotone)_NH_Icon.png
+    64  Vibrant tuxedo  ->  https://dodo.ac/np/images/c/c3/Vibrant_Tuxedo_%28Monotone%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Victorian_Dress_(Red)_NH_Icon.png
+    64  Victorian dress  ->  https://dodo.ac/np/images/9/93/Victorian_Dress_%28Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Visual-Punk_Dress_NH_Icon.png
+    64  Visual-punk dress  ->  https://dodo.ac/np/images/1/18/Visual-Punk_Dress_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Visual-Punk_Outfit_NH_Icon.png
+    64  Visual-punk outfit  ->  https://dodo.ac/np/images/4/44/Visual-Punk_Outfit_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:White_Hakama_with_Crest_NH_Icon.png
+    64  White hakama with crest  ->  https://dodo.ac/np/images/1/18/White_Hakama_with_Crest_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Wizard%27s_Robe_(Blue)_NH_Icon.png
+    64  Wizard's robe  ->  https://dodo.ac/np/images/a/ae/Wizard%27s_Robe_%28Blue%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Wrestler_Uniform_(Black)_NH_Icon.png
+    64  Wrestler uniform  ->  https://dodo.ac/np/images/d/d1/Wrestler_Uniform_%28Black%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Wrestling_Singlet_(Red)_NH_Icon.png
+    64  Wrestling singlet  ->  https://dodo.ac/np/images/6/68/Wrestling_Singlet_%28Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Baby%27s_Hat_(Baby_Pink)_NH_Icon.png
+    64  Baby's hat  ->  https://dodo.ac/np/images/5/5d/Baby%27s_Hat_%28Baby_Pink%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Balloon_Hat_(Orange)_NH_Icon.png
+    64  Balloon hat  ->  https://dodo.ac/np/images/e/ef/Balloon_Hat_%28Orange%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Batter%27s_Helmet_(Orange)_NH_Icon.png
+    64  Batter's helmet  ->  https://dodo.ac/np/images/8/8b/Batter%27s_Helmet_%28Orange%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Bear_Cap_(Brown)_NH_Icon.png
+    64  Bear cap  ->  https://dodo.ac/np/images/2/2f/Bear_Cap_%28Brown%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Beret_(White)_NH_Icon.png
+    64  Beret  ->  https://dodo.ac/np/images/8/87/Beret_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Bicycle_Helmet_(Red)_NH_Icon.png
+    64  Bicycle helmet  ->  https://dodo.ac/np/images/c/cd/Bicycle_Helmet_%28Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Bun_Wig_(White)_NH_Icon.png
+    64  Bun wig  ->  https://dodo.ac/np/images/5/55/Bun_Wig_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Bunny_Ears_(Black)_NH_Icon.png
+    64  Bunny ears  ->  https://dodo.ac/np/images/2/2a/Bunny_Ears_%28Black%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Bunny_Hood_(White)_NH_Icon.png
+    64  Bunny hood  ->  https://dodo.ac/np/images/b/b8/Bunny_Hood_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Captain%27s_Hat_NH_Icon.png
+    64  Captain's hat  ->  https://dodo.ac/np/images/f/f8/Captain%27s_Hat_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Cat_Cap_(White)_NH_Icon.png
+    64  Cat cap  ->  https://dodo.ac/np/images/7/75/Cat_Cap_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Catcher%27s_Mask_(Orange)_NH_Icon.png
+    64  Catcher's mask  ->  https://dodo.ac/np/images/4/41/Catcher%27s_Mask_%28Orange%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Cavalier_Hat_(Red)_NH_Icon.png
+    64  Cavalier hat  ->  https://dodo.ac/np/images/4/47/Cavalier_Hat_%28Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Chef%27s_Hat_NH_Icon.png
+    64  Chef's hat  ->  https://dodo.ac/np/images/6/6a/Chef%27s_Hat_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Combat_Helmet_(Brown)_NH_Icon.png
+    64  Combat helmet  ->  https://dodo.ac/np/images/c/cc/Combat_Helmet_%28Brown%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Composer%27s_Wig_NH_Icon.png
+    64  Composer's wig  ->  https://dodo.ac/np/images/9/95/Composer%27s_Wig_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Conductor%27s_Cap_(Blue)_NH_Icon.png
+    64  Conductor's cap  ->  https://dodo.ac/np/images/3/37/Conductor%27s_Cap_%28Blue%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Cook_Cap_with_Logo_(Black)_NH_Icon.png
+    64  Cook cap with logo  ->  https://dodo.ac/np/images/4/46/Cook_Cap_with_Logo_%28Black%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Crown_NH_Icon.png
+    64  Crown  ->  https://dodo.ac/np/images/e/e1/Crown_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Cycling_Cap_(Blue)_NH_Icon.png
+    64  Cycling cap  ->  https://dodo.ac/np/images/8/81/Cycling_Cap_%28Blue%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Detective_Hat_(Gray)_NH_Icon.png
+    64  Detective hat  ->  https://dodo.ac/np/images/a/aa/Detective_Hat_%28Gray%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:DJ_Cap_(Black)_NH_Icon.png
+    64  DJ cap  ->  https://dodo.ac/np/images/1/18/DJ_Cap_%28Black%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Dotted_Shower_Cap_(Pink)_NH_Icon.png
+    64  Dotted shower cap  ->  https://dodo.ac/np/images/6/63/Dotted_Shower_Cap_%28Pink%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Eggshell_NH_Icon.png
+    64  Eggshell  ->  https://dodo.ac/np/images/e/e3/Eggshell_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Elegant_Hat_(White)_NH_Icon.png
+    64  Elegant hat  ->  https://dodo.ac/np/images/d/d1/Elegant_Hat_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Emergency_Headcover_(Yellow)_NH_Icon.png
+    64  Emergency headcover  ->  https://dodo.ac/np/images/9/98/Emergency_Headcover_%28Yellow%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Fairy-Tale_Hood_(Red)_NH_Icon.png
+    64  Fairy-tale hood  ->  https://dodo.ac/np/images/2/28/Fairy-Tale_Hood_%28Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Fast-Food_Cap_(Black)_NH_Icon.png
+    64  Fast-food cap  ->  https://dodo.ac/np/images/b/b9/Fast-Food_Cap_%28Black%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Faux-Fur_Hat_(White)_NH_Icon.png
+    64  Faux-fur hat  ->  https://dodo.ac/np/images/c/cf/Faux-Fur_Hat_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Festivale_Accessory_(Red)_NH_Icon.png
+    64  Festivale accessory  ->  https://dodo.ac/np/images/3/3f/Festivale_Accessory_%28Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Firefighter%27s_Hat_(Black)_NH_Icon.png
+    64  Firefighter's hat  ->  https://dodo.ac/np/images/6/65/Firefighter%27s_Hat_%28Black%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Flashy_Hairpin_(White)_NH_Icon.png
+    64  Flashy hairpin  ->  https://dodo.ac/np/images/4/40/Flashy_Hairpin_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Football_Helmet_(White)_NH_Icon.png
+    64  Football helmet  ->  https://dodo.ac/np/images/4/41/Football_Helmet_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Fox_Mask_(White)_NH_Icon.png
+    64  Fox mask  ->  https://dodo.ac/np/images/b/b2/Fox_Mask_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Frog_Cap_(Green)_NH_Icon.png
+    64  Frog cap  ->  https://dodo.ac/np/images/0/0a/Frog_Cap_%28Green%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Giant_Ribbon_(White)_NH_Icon.png
+    64  Giant ribbon  ->  https://dodo.ac/np/images/2/23/Giant_Ribbon_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Glengarry_NH_Icon.png
+    64  Glengarry  ->  https://dodo.ac/np/images/f/f0/Glengarry_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Gothic_Headdress_(Black)_NH_Icon.png
+    64  Gothic headdress  ->  https://dodo.ac/np/images/2/2d/Gothic_Headdress_%28Black%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Halo_NH_Icon.png
+    64  Halo  ->  https://dodo.ac/np/images/6/66/Halo_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Head_Bandages_(White)_NH_Icon.png
+    64  Head bandages  ->  https://dodo.ac/np/images/4/4b/Head_Bandages_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Headgear_(Red)_NH_Icon.png
+    64  Headgear  ->  https://dodo.ac/np/images/1/10/Headgear_%28Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Helmet_with_Goggles_(Black)_NH_Icon.png
+    64  Helmet with goggles  ->  https://dodo.ac/np/images/9/97/Helmet_with_Goggles_%28Black%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Hockey_Mask_NH_Icon.png
+    64  Hockey mask  ->  https://dodo.ac/np/images/9/9f/Hockey_Mask_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Horned-Ogre_Mask_(Red)_NH_Icon.png
+    64  Horned-ogre mask  ->  https://dodo.ac/np/images/d/d7/Horned-Ogre_Mask_%28Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Hot-Dog_Hood_NH_Icon.png
+    64  Hot-dog hood  ->  https://dodo.ac/np/images/e/e9/Hot-Dog_Hood_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Hygiene-Safety_Hood_(White)_NH_Icon.png
+    64  Hygiene-safety hood  ->  https://dodo.ac/np/images/2/25/Hygiene-Safety_Hood_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Imitation_Cow_Skull_NH_Icon.png
+    64  Imitation cow skull  ->  https://dodo.ac/np/images/c/c1/Imitation_Cow_Skull_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Imp_Hood_(Black)_NH_Icon.png
+    64  Imp hood  ->  https://dodo.ac/np/images/2/2c/Imp_Hood_%28Black%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Jester%27s_Cap_(Black_%26_White)_NH_Icon.png
+    64  Jester's cap  ->  https://dodo.ac/np/images/4/4a/Jester%27s_Cap_%28Black_%26_White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Jockey%27s_Helmet_(White)_NH_Icon.png
+    64  Jockey's helmet  ->  https://dodo.ac/np/images/c/ce/Jockey%27s_Helmet_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Kappa_Cap_(Green)_NH_Icon.png
+    64  Kappa cap  ->  https://dodo.ac/np/images/a/aa/Kappa_Cap_%28Green%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Knit_Cap_with_Earmuffs_NH_Icon.png
+    64  Knit cap with earmuffs  ->  https://dodo.ac/np/images/a/a6/Knit_Cap_with_Earmuffs_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Light-Up_Flower_Crown_(Pink)_NH_Icon.png
+    64  Light-up flower crown  ->  https://dodo.ac/np/images/e/eb/Light-Up_Flower_Crown_%28Pink%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Lunch-Service_Cap_NH_Icon.png
+    64  Lunch-service cap  ->  https://dodo.ac/np/images/4/47/Lunch-Service_Cap_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Mage%27s_Hat_(Black)_NH_Icon.png
+    64  Mage's hat  ->  https://dodo.ac/np/images/7/78/Mage%27s_Hat_%28Black%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Market_Auctioneer%27s_Cap_(Blue)_NH_Icon.png
+    64  Market auctioneer's cap  ->  https://dodo.ac/np/images/d/da/Market_Auctioneer%27s_Cap_%28Blue%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Matanpushi_(Red)_NH_Icon.png
+    64  Matanpushi  ->  https://dodo.ac/np/images/9/98/Matanpushi_%28Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Matronly_Bun_NH_Icon.png
+    64  Matronly bun  ->  https://dodo.ac/np/images/0/03/Matronly_Bun_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Mini_Straw_Boater_NH_Icon.png
+    64  Mini straw boater  ->  https://dodo.ac/np/images/c/c7/Mini_Straw_Boater_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Mohawk_Wig_NH_Icon.png
+    64  Mohawk wig  ->  https://dodo.ac/np/images/4/4e/Mohawk_Wig_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Mummy_Mask_NH_Icon.png
+    64  Mummy mask  ->  https://dodo.ac/np/images/2/2e/Mummy_Mask_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Ninja_Hood_(Dark_Blue)_NH_Icon.png
+    64  Ninja hood  ->  https://dodo.ac/np/images/c/c0/Ninja_Hood_%28Dark_Blue%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Noh_Mask_NH_Icon.png
+    64  Noh mask  ->  https://dodo.ac/np/images/c/c9/Noh_Mask_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Nurse%27s_Cap_(White)_NH_Icon.png
+    64  Nurse's cap  ->  https://dodo.ac/np/images/d/d1/Nurse%27s_Cap_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Okame_Mask_NH_Icon.png
+    64  Okame mask  ->  https://dodo.ac/np/images/a/aa/Okame_Mask_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Paintball_Mask_(White)_NH_Icon.png
+    64  Paintball mask  ->  https://dodo.ac/np/images/9/96/Paintball_Mask_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Paper_Restaurant_Cap_(White_%26_Red)_NH_Icon.png
+    64  Paper restaurant cap  ->  https://dodo.ac/np/images/7/7f/Paper_Restaurant_Cap_%28White_%26_Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Pilot%27s_Hat_(Black)_NH_Icon.png
+    64  Pilot's hat  ->  https://dodo.ac/np/images/e/ee/Pilot%27s_Hat_%28Black%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Plain_Do-Rag_(Black)_NH_Icon.png
+    64  Plain do-rag  ->  https://dodo.ac/np/images/a/a4/Plain_Do-Rag_%28Black%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Plain_Paperboy_Cap_(Black)_NH_Icon.png
+    64  Plain paperboy cap  ->  https://dodo.ac/np/images/3/32/Plain_Paperboy_Cap_%28Black%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Plumeria_Hairpin_(White)_NH_Icon.png
+    64  Plumeria hairpin  ->  https://dodo.ac/np/images/d/d2/Plumeria_Hairpin_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Police_Cap_NH_Icon.png
+    64  Police cap  ->  https://dodo.ac/np/images/8/87/Police_Cap_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Pompadour_Wig_NH_Icon.png
+    64  Pompadour wig  ->  https://dodo.ac/np/images/4/48/Pompadour_Wig_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Power_Helmet_(Black)_NH_Icon.png
+    64  Power helmet  ->  https://dodo.ac/np/images/8/8d/Power_Helmet_%28Black%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Prom_Crown_(Silver)_NH_Icon.png
+    64  Prom crown  ->  https://dodo.ac/np/images/6/61/Prom_Crown_%28Silver%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Prom_Tiara_(Silver)_NH_Icon.png
+    64  Prom tiara  ->  https://dodo.ac/np/images/f/f5/Prom_Tiara_%28Silver%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Punk_Hair_Wig_(Orange)_NH_Icon.png
+    64  Punk hair wig  ->  https://dodo.ac/np/images/d/dd/Punk_Hair_Wig_%28Orange%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Racing_Helmet_(White)_NH_Icon.png
+    64  Racing helmet  ->  https://dodo.ac/np/images/3/39/Racing_Helmet_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Reindeer_Hat_NH_Icon.png
+    64  Reindeer hat  ->  https://dodo.ac/np/images/a/a8/Reindeer_Hat_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Ribboned_Straw_Hat_(Black)_NH_Icon.png
+    64  Ribboned straw hat  ->  https://dodo.ac/np/images/b/b9/Ribboned_Straw_Hat_%28Black%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Robo_Antennae_(Light_Blue)_NH_Icon.png
+    64  Robo antennae  ->  https://dodo.ac/np/images/6/61/Robo_Antennae_%28Light_Blue%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Royal_Crown_NH_Icon.png
+    64  Royal crown  ->  https://dodo.ac/np/images/c/cf/Royal_Crown_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Safety_Helmet_with_Lamp_(Black)_NH_Icon.png
+    64  Safety helmet with lamp  ->  https://dodo.ac/np/images/1/18/Safety_Helmet_with_Lamp_%28Black%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Sailor%27s_Hat_(White)_NH_Icon.png
+    64  Sailor's hat  ->  https://dodo.ac/np/images/f/f2/Sailor%27s_Hat_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Samurai_Helmet_(White)_NH_Icon.png
+    64  Samurai helmet  ->  https://dodo.ac/np/images/d/da/Samurai_Helmet_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Santa_Hat_NH_Icon.png
+    64  Santa hat  ->  https://dodo.ac/np/images/4/4b/Santa_Hat_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Scholar%27s_Hat_(Red)_NH_Icon.png
+    64  Scholar's hat  ->  https://dodo.ac/np/images/7/7c/Scholar%27s_Hat_%28Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:School_Hat_(Yellow)_NH_Icon.png
+    64  School hat  ->  https://dodo.ac/np/images/f/f7/School_Hat_%28Yellow%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Shamrock_Hat_NH_Icon.png
+    64  Shamrock hat  ->  https://dodo.ac/np/images/c/cc/Shamrock_Hat_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Sheep_Hood_(White)_NH_Icon.png
+    64  Sheep hood  ->  https://dodo.ac/np/images/9/98/Sheep_Hood_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Skateboarding_Helmet_(White)_NH_Icon.png
+    64  Skateboarding helmet  ->  https://dodo.ac/np/images/2/2b/Skateboarding_Helmet_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Skeleton_Hood_NH_Icon.png
+    64  Skeleton hood  ->  https://dodo.ac/np/images/f/f6/Skeleton_Hood_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Small_Silk_Hat_(Black)_NH_Icon.png
+    64  Small silk hat  ->  https://dodo.ac/np/images/0/01/Small_Silk_Hat_%28Black%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Soft-Serve_Hat_(Vanilla)_NH_Icon.png
+    64  Soft-serve hat  ->  https://dodo.ac/np/images/7/74/Soft-Serve_Hat_%28Vanilla%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Space_Helmet_NH_Icon.png
+    64  Space helmet  ->  https://dodo.ac/np/images/2/26/Space_Helmet_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Sports_Cap_(White_%26_Red)_NH_Icon.png
+    64  Sports cap  ->  https://dodo.ac/np/images/4/44/Sports_Cap_%28White_%26_Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Stagehand_Hat_NH_Icon.png
+    64  Stagehand hat  ->  https://dodo.ac/np/images/d/d4/Stagehand_Hat_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Steampunk_Hat_(Red)_NH_Icon.png
+    64  Steampunk hat  ->  https://dodo.ac/np/images/7/7e/Steampunk_Hat_%28Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Student_Cap_(Black)_NH_Icon.png
+    64  Student cap  ->  https://dodo.ac/np/images/2/21/Student_Cap_%28Black%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Sushi_Chef_Hat_(White)_NH_Icon.png
+    64  Sushi chef hat  ->  https://dodo.ac/np/images/c/c8/Sushi_Chef_Hat_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Terry-Cloth_Nightcap_(Pink)_NH_Icon.png
+    64  Terry-cloth nightcap  ->  https://dodo.ac/np/images/a/a6/Terry-Cloth_Nightcap_%28Pink%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Tiara_(Silver)_NH_Icon.png
+    64  Tiara  ->  https://dodo.ac/np/images/4/45/Tiara_%28Silver%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Tiara_Hair_(Silver)_NH_Icon.png
+    64  Tiara hair  ->  https://dodo.ac/np/images/c/c4/Tiara_Hair_%28Silver%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Tiny_Party_Cap_(Orange)_NH_Icon.png
+    64  Tiny party cap  ->  https://dodo.ac/np/images/d/de/Tiny_Party_Cap_%28Orange%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Top_Hat_(White)_NH_Icon.png
+    64  Top hat  ->  https://dodo.ac/np/images/b/b6/Top_Hat_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Tough_Helmet_(Black)_NH_Icon.png
+    64  Tough helmet  ->  https://dodo.ac/np/images/9/9b/Tough_Helmet_%28Black%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Tropical_Turban_(Green)_NH_Icon.png
+    64  Tropical turban  ->  https://dodo.ac/np/images/9/98/Tropical_Turban_%28Green%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Tsunokakushi_NH_Icon.png
+    64  Tsunokakushi  ->  https://dodo.ac/np/images/4/48/Tsunokakushi_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Twisted_Hachimaki_(Blue)_NH_Icon.png
+    64  Twisted hachimaki  ->  https://dodo.ac/np/images/b/b9/Twisted_Hachimaki_%28Blue%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Viking_Helmet_(Gray)_NH_Icon.png
+    64  Viking helmet  ->  https://dodo.ac/np/images/1/13/Viking_Helmet_%28Gray%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Visual-Punk_Wig_NH_Icon.png
+    64  Visual-punk wig  ->  https://dodo.ac/np/images/f/f6/Visual-Punk_Wig_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Welding_Mask_NH_Icon.png
+    64  Welding mask  ->  https://dodo.ac/np/images/e/e3/Welding_Mask_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Wig_with_Ribbon_(Red)_NH_Icon.png
+    64  Wig with ribbon  ->  https://dodo.ac/np/images/3/39/Wig_with_Ribbon_%28Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Wizard%27s_Cap_(Blue)_NH_Icon.png
+    64  Wizard's cap  ->  https://dodo.ac/np/images/d/df/Wizard%27s_Cap_%28Blue%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Wrestling_Mask_(Black)_NH_Icon.png
+    64  Wrestling mask  ->  https://dodo.ac/np/images/a/a3/Wrestling_Mask_%28Black%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Zap_Helmet_(Red)_NH_Icon.png
+    64  Zap helmet  ->  https://dodo.ac/np/images/c/c8/Zap_Helmet_%28Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Zen_Hair_Clip_(Red)_NH_Icon.png
+    64  Zen hair clip  ->  https://dodo.ac/np/images/b/b3/Zen_Hair_Clip_%28Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:3D_Glasses_(White)_NH_Icon.png
+    64  3D glasses  ->  https://dodo.ac/np/images/1/15/3D_Glasses_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Ballroom_Mask_(White)_NH_Icon.png
+    64  Ballroom mask  ->  https://dodo.ac/np/images/f/f2/Ballroom_Mask_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Bottom-Rimmed_Glasses_(Black)_NH_Icon.png
+    64  Bottom-rimmed glasses  ->  https://dodo.ac/np/images/7/7d/Bottom-Rimmed_Glasses_%28Black%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Browline_Glasses_(Gray)_NH_Icon.png
+    64  Browline glasses  ->  https://dodo.ac/np/images/1/1c/Browline_Glasses_%28Gray%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Bunny_Nose_(White)_NH_Icon.png
+    64  Bunny nose  ->  https://dodo.ac/np/images/5/5b/Bunny_Nose_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Cat_Nose_(White)_NH_Icon.png
+    64  Cat nose  ->  https://dodo.ac/np/images/5/5b/Cat_Nose_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Curly_Mustache_NH_Icon.png
+    64  Curly mustache  ->  https://dodo.ac/np/images/b/b3/Curly_Mustache_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Cyber_Shades_(Silver)_NH_Icon.png
+    64  Cyber shades  ->  https://dodo.ac/np/images/7/77/Cyber_Shades_%28Silver%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Dog_Nose_(White)_NH_Icon.png
+    64  Dog nose  ->  https://dodo.ac/np/images/e/e9/Dog_Nose_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Double-Bridge_Glasses_(Silver)_NH_Icon.png
+    64  Double-bridge glasses  ->  https://dodo.ac/np/images/b/ba/Double-Bridge_Glasses_%28Silver%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Double_Nose_Tissues_NH_Icon.png
+    64  Double nose tissues  ->  https://dodo.ac/np/images/a/a9/Double_Nose_Tissues_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Elegant_Masquerade_Mask_(Red)_NH_Icon.png
+    64  Elegant masquerade mask  ->  https://dodo.ac/np/images/6/68/Elegant_Masquerade_Mask_%28Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Eye_Gauze_NH_Icon.png
+    64  Eye gauze  ->  https://dodo.ac/np/images/5/5a/Eye_Gauze_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Eye_Patch_NH_Icon.png
+    64  Eye patch  ->  https://dodo.ac/np/images/d/db/Eye_Patch_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Facial_Mask_NH_Icon.png
+    64  Facial mask  ->  https://dodo.ac/np/images/8/82/Facial_Mask_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Fake_Nose_NH_Icon.png
+    64  Fake nose  ->  https://dodo.ac/np/images/8/86/Fake_Nose_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Funny_Glasses_(Pink)_NH_Icon.png
+    64  Funny glasses  ->  https://dodo.ac/np/images/3/3a/Funny_Glasses_%28Pink%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Gas_Mask_(Black)_NH_Icon.png
+    64  Gas mask  ->  https://dodo.ac/np/images/b/bb/Gas_Mask_%28Black%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Goatee_NH_Icon.png
+    64  Goatee  ->  https://dodo.ac/np/images/e/ea/Goatee_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Handlebar_Mustache_NH_Icon.png
+    64  Handlebar mustache  ->  https://dodo.ac/np/images/d/d4/Handlebar_Mustache_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:HMD_NH_Icon.png
+    64  HMD  ->  https://dodo.ac/np/images/3/35/HMD_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Jester%27s_Mask_(Black)_NH_Icon.png
+    64  Jester's mask  ->  https://dodo.ac/np/images/0/04/Jester%27s_Mask_%28Black%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Ladder_Shades_(Red)_NH_Icon.png
+    64  Ladder shades  ->  https://dodo.ac/np/images/9/98/Ladder_Shades_%28Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Masquerade_Mask_(Black)_NH_Icon.png
+    64  Masquerade mask  ->  https://dodo.ac/np/images/0/06/Masquerade_Mask_%28Black%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Monocle_(Silver)_NH_Icon.png
+    64  Monocle  ->  https://dodo.ac/np/images/d/d1/Monocle_%28Silver%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Neon_Shades_(Light_Blue_%26_Pink)_NH_Icon.png
+    64  Neon shades  ->  https://dodo.ac/np/images/f/f3/Neon_Shades_%28Light_Blue_%26_Pink%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Night-Vision_Goggles_NH_Icon.png
+    64  Night-vision goggles  ->  https://dodo.ac/np/images/9/99/Night-Vision_Goggles_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Nose_Tissue_NH_Icon.png
+    64  Nose tissue  ->  https://dodo.ac/np/images/5/54/Nose_Tissue_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Octagonal_Glasses_(Gray)_NH_Icon.png
+    64  Octagonal glasses  ->  https://dodo.ac/np/images/3/36/Octagonal_Glasses_%28Gray%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Pig_Nose_NH_Icon.png
+    64  Pig nose  ->  https://dodo.ac/np/images/c/ca/Pig_Nose_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Pixel_Shades_(Black)_NH_Icon.png
+    64  Pixel shades  ->  https://dodo.ac/np/images/1/1b/Pixel_Shades_%28Black%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Pleated_Mask_(White)_NH_Icon.png
+    64  Pleated mask  ->  https://dodo.ac/np/images/9/97/Pleated_Mask_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Pleather_Mask_NH_Icon.png
+    64  Pleather mask  ->  https://dodo.ac/np/images/2/2a/Pleather_Mask_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Privacy_Mask_NH_Icon.png
+    64  Privacy mask  ->  https://dodo.ac/np/images/4/42/Privacy_Mask_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Reflector_NH_Icon.png
+    64  Reflector  ->  https://dodo.ac/np/images/3/39/Reflector_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Retro_Shades_(Yellow)_NH_Icon.png
+    64  Retro shades  ->  https://dodo.ac/np/images/9/9d/Retro_Shades_%28Yellow%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Rhinestone_Shades_(Red)_NH_Icon.png
+    64  Rhinestone shades  ->  https://dodo.ac/np/images/e/eb/Rhinestone_Shades_%28Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Round-Frame_Glasses_(Silver)_NH_Icon.png
+    64  Round-frame glasses  ->  https://dodo.ac/np/images/8/8d/Round-Frame_Glasses_%28Silver%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Round_Shades_(White)_NH_Icon.png
+    64  Round shades  ->  https://dodo.ac/np/images/0/07/Round_Shades_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Rounded_Beard_NH_Icon.png
+    64  Rounded beard  ->  https://dodo.ac/np/images/5/5e/Rounded_Beard_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Santa_Beard_NH_Icon.png
+    64  Santa beard  ->  https://dodo.ac/np/images/3/3d/Santa_Beard_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Shamrock_Sunglasses_NH_Icon.png
+    64  Shamrock sunglasses  ->  https://dodo.ac/np/images/a/ac/Shamrock_Sunglasses_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Silly_Glasses_(Purple)_NH_Icon.png
+    64  Silly glasses  ->  https://dodo.ac/np/images/4/41/Silly_Glasses_%28Purple%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Simple_Sunglasses_(Black)_NH_Icon.png
+    64  Simple sunglasses  ->  https://dodo.ac/np/images/0/00/Simple_Sunglasses_%28Black%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Ski_Goggles_(Yellow)_NH_Icon.png
+    64  Ski goggles  ->  https://dodo.ac/np/images/9/95/Ski_Goggles_%28Yellow%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Squared_Browline_Glasses_(Gray)_NH_Icon.png
+    64  Squared browline glasses  ->  https://dodo.ac/np/images/c/c3/Squared_Browline_Glasses_%28Gray%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Stache_%26_Glasses_(Black)_NH_Icon.png
+    64  Stache & glasses  ->  https://dodo.ac/np/images/1/16/Stache_%26_Glasses_%28Black%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Steampunk_Glasses_(Green)_NH_Icon.png
+    64  Steampunk glasses  ->  https://dodo.ac/np/images/5/52/Steampunk_Glasses_%28Green%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Superhero_Mask_NH_Icon.png
+    64  Superhero mask  ->  https://dodo.ac/np/images/3/33/Superhero_Mask_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Argyle_Crew_Socks_(White)_NH_Icon.png
+    64  Argyle crew socks  ->  https://dodo.ac/np/images/e/e9/Argyle_Crew_Socks_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Country_Socks_(Black_Ribbons)_NH_Icon.png
+    64  Country socks  ->  https://dodo.ac/np/images/5/53/Country_Socks_%28Black_Ribbons%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Dotted_Knee-High_Socks_(Gray)_NH_Icon.png
+    64  Dotted knee-high socks  ->  https://dodo.ac/np/images/b/be/Dotted_Knee-High_Socks_%28Gray%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Embroidered-Flower_Tights_(Black)_NH_Icon.png
+    64  Embroidered-flower tights  ->  https://dodo.ac/np/images/0/0f/Embroidered-Flower_Tights_%28Black%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Fishnet_Tights_(White)_NH_Icon.png
+    64  Fishnet tights  ->  https://dodo.ac/np/images/f/f5/Fishnet_Tights_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Flowery-Dot_Tights_(White)_NH_Icon.png
+    64  Flowery-dot tights  ->  https://dodo.ac/np/images/4/4a/Flowery-Dot_Tights_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Frilly_Socks_(White)_NH_Icon.png
+    64  Frilly socks  ->  https://dodo.ac/np/images/8/8a/Frilly_Socks_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Geometric-Print_Socks_(Pink)_NH_Icon.png
+    64  Geometric-print socks  ->  https://dodo.ac/np/images/3/39/Geometric-Print_Socks_%28Pink%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Horizontal-Striped_Tights_(White)_NH_Icon.png
+    64  Horizontal-striped tights  ->  https://dodo.ac/np/images/8/89/Horizontal-Striped_Tights_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Knee_Bandages_NH_Icon.png
+    64  Knee bandages  ->  https://dodo.ac/np/images/a/ac/Knee_Bandages_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Lace_Socks_(White)_NH_Icon.png
+    64  Lace socks  ->  https://dodo.ac/np/images/a/a2/Lace_Socks_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Layered_Socks_(Red)_NH_Icon.png
+    64  Layered socks  ->  https://dodo.ac/np/images/d/d1/Layered_Socks_%28Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Patterned_Stockings_(White)_NH_Icon.png
+    64  Patterned stockings  ->  https://dodo.ac/np/images/1/1a/Patterned_Stockings_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Pom-Pom_Socks_(Pink)_NH_Icon.png
+    64  Pom-pom socks  ->  https://dodo.ac/np/images/e/e9/Pom-Pom_Socks_%28Pink%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Puckered_Socks_(Red)_NH_Icon.png
+    64  Puckered socks  ->  https://dodo.ac/np/images/3/3c/Puckered_Socks_%28Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Semi-Opaque_Socks_(Red)_NH_Icon.png
+    64  Semi-opaque socks  ->  https://dodo.ac/np/images/c/c8/Semi-Opaque_Socks_%28Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Semi-Opaque_Tights_(Red)_NH_Icon.png
+    64  Semi-opaque tights  ->  https://dodo.ac/np/images/f/fd/Semi-Opaque_Tights_%28Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Striped_Tights_(Gray)_NH_Icon.png
+    64  Striped tights  ->  https://dodo.ac/np/images/8/84/Striped_Tights_%28Gray%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Tabi_(White)_NH_Icon.png
+    64  Tabi  ->  https://dodo.ac/np/images/5/57/Tabi_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Vivid_Leggings_(Red)_NH_Icon.png
+    64  Vivid leggings  ->  https://dodo.ac/np/images/7/78/Vivid_Leggings_%28Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Vivid_Socks_(Red)_NH_Icon.png
+    64  Vivid socks  ->  https://dodo.ac/np/images/8/8e/Vivid_Socks_%28Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Vivid_Tights_(Red)_NH_Icon.png
+    64  Vivid tights  ->  https://dodo.ac/np/images/9/94/Vivid_Tights_%28Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Basic_Pumps_(Black)_NH_Icon.png
+    64  Basic pumps  ->  https://dodo.ac/np/images/4/4d/Basic_Pumps_%28Black%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Business_Shoes_(Black)_NH_Icon.png
+    64  Business shoes  ->  https://dodo.ac/np/images/d/dd/Business_Shoes_%28Black%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Cast_(White)_NH_Icon.png
+    64  Cast  ->  https://dodo.ac/np/images/2/2f/Cast_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Cowboy_Boots_(Ivory)_NH_Icon.png
+    64  Cowboy boots  ->  https://dodo.ac/np/images/5/5c/Cowboy_Boots_%28Ivory%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Cross-Belt_Sandals_(Gray)_NH_Icon.png
+    64  Cross-belt sandals  ->  https://dodo.ac/np/images/d/d5/Cross-Belt_Sandals_%28Gray%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Dance_Shoes_(Silver)_NH_Icon.png
+    64  Dance shoes  ->  https://dodo.ac/np/images/5/56/Dance_Shoes_%28Silver%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Faux-Suede_Sneakers_(Berry_Red)_NH_Icon.png
+    64  Faux-suede sneakers  ->  https://dodo.ac/np/images/7/73/Faux-Suede_Sneakers_%28Berry_Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Flower_Sandals_(White)_NH_Icon.png
+    64  Flower sandals  ->  https://dodo.ac/np/images/d/d0/Flower_Sandals_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Hi-Tech_Sneakers_(Pink)_NH_Icon.png
+    64  Hi-tech sneakers  ->  https://dodo.ac/np/images/2/2c/Hi-Tech_Sneakers_%28Pink%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:High-Tops_(White)_NH_Icon.png
+    64  High-tops  ->  https://dodo.ac/np/images/3/3a/High-Tops_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Lace-Up_Boots_(White)_NH_Icon.png
+    64  Lace-up boots  ->  https://dodo.ac/np/images/a/a0/Lace-Up_Boots_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Leopard_Pumps_(Gray)_NH_Icon.png
+    64  Leopard pumps  ->  https://dodo.ac/np/images/6/63/Leopard_Pumps_%28Gray%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Loafers_(White)_NH_Icon.png
+    64  Loafers  ->  https://dodo.ac/np/images/5/5d/Loafers_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Mage%27s_Boots_(White)_NH_Icon.png
+    64  Mage's boots  ->  https://dodo.ac/np/images/c/c2/Mage%27s_Boots_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Mary_Janes_(White)_NH_Icon.png
+    64  Mary janes  ->  https://dodo.ac/np/images/8/88/Mary_Janes_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Moccasin_Boots_(Black)_NH_Icon.png
+    64  Moccasin boots  ->  https://dodo.ac/np/images/9/97/Moccasin_Boots_%28Black%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Moccasins_(White)_NH_Icon.png
+    64  Moccasins  ->  https://dodo.ac/np/images/7/72/Moccasins_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Pleather_Ankle_Booties_(Black)_NH_Icon.png
+    64  Pleather ankle booties  ->  https://dodo.ac/np/images/e/e2/Pleather_Ankle_Booties_%28Black%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Pom-Pom_Boots_(Black)_NH_Icon.png
+    64  Pom-pom boots  ->  https://dodo.ac/np/images/f/ff/Pom-Pom_Boots_%28Black%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Rubber-Toe_High_Tops_(Ivory)_NH_Icon.png
+    64  Rubber-toe high tops  ->  https://dodo.ac/np/images/c/c1/Rubber-Toe_High_Tops_%28Ivory%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Shamrock_Shoes_NH_Icon.png
+    64  Shamrock shoes  ->  https://dodo.ac/np/images/8/88/Shamrock_Shoes_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Sporty_Sandals_(Red)_NH_Icon.png
+    64  Sporty sandals  ->  https://dodo.ac/np/images/4/4e/Sporty_Sandals_%28Red%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Strappy_Heels_(Silver)_NH_Icon.png
+    64  Strappy heels  ->  https://dodo.ac/np/images/1/18/Strappy_Heels_%28Silver%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Velour_Boots_(Gray)_NH_Icon.png
+    64  Velour boots  ->  https://dodo.ac/np/images/3/37/Velour_Boots_%28Gray%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Vinyl_Round-Toed_Pumps_(White)_NH_Icon.png
+    64  Vinyl round-toed pumps  ->  https://dodo.ac/np/images/4/43/Vinyl_Round-Toed_Pumps_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Wingtip_Shoes_(Greige)_NH_Icon.png
+    64  Wingtip shoes  ->  https://dodo.ac/np/images/4/4b/Wingtip_Shoes_%28Greige%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Winklepickers_(White)_NH_Icon.png
+    64  Winklepickers  ->  https://dodo.ac/np/images/a/ad/Winklepickers_%28White%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Zori_(Aqua)_NH_Icon.png
+    64  Zori  ->  https://dodo.ac/np/images/b/b8/Zori_%28Aqua%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Labelle_NLWa.png
+    76  Label (NL, as Labelle)  ->  https://dodo.ac/np/images/6/6f/Labelle_NLWa.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Mabel_NH.png
+    88  Mabel (GCN, WW, CF, NL, NH)  ->  https://dodo.ac/np/images/8/80/Mabel_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Sable_NH.png
+    92  Sable (GCN, WW, CF, NL, NH)  ->  https://dodo.ac/np/images/1/19/Sable_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Able_Sisters_PG_Artwork.jpg
+    81  Animal Crossing  ->  https://dodo.ac/np/images/4/40/Able_Sisters_PG_Artwork.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Able_Sisters_PG_Wallpaper.jpg
+   120  Animal Crossing  ->  https://dodo.ac/np/images/c/cb/Able_Sisters_PG_Wallpaper.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Able_Sisters_WW_Artwork.png
+   120  Animal Crossing: Wild World  ->  https://dodo.ac/np/images/9/90/Able_Sisters_WW_Artwork.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Able_Sisters_PG_Logo.png
+   120  Logo in Animal Crossing  ->  https://dodo.ac/np/images/4/48/Able_Sisters_PG_Logo.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Able_Sisters_PG_Map_Icon.png
+   120  Map icon in Animal Crossing  ->  https://dodo.ac/np/images/f/fd/Able_Sisters_PG_Map_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Able_Pictures.png
+   120  Pictures hung within the shop in Wild World  ->  https://dodo.ac/np/images/1/11/Able_Pictures.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Able_Sisters_CF_Logo.png
+   120  Logo in City Folk  ->  https://dodo.ac/np/images/5/59/Able_Sisters_CF_Logo.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Able_Sisters_CF_Icon.png
+   120  Map icon in City Folk  ->  https://dodo.ac/np/images/e/e4/Able_Sisters_CF_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Able_Sisters_NL_Logo.png
+   120  Logo in New Leaf  ->  https://dodo.ac/np/images/9/9d/Able_Sisters_NL_Logo.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Able_Sisters_NL_Map_Icon.png
+   120  Map icon in New Leaf  ->  https://dodo.ac/np/images/7/76/Able_Sisters_NL_Map_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Able_Sisters_NH_Map_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:PG_Able_Sisters_Exterior.png
+   120  Animal Crossing  ->  https://dodo.ac/np/images/3/3f/PG_Able_Sisters_Exterior.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:WW_Able_Sisters_Exterior.png
+   120  Animal Crossing: Wild World  ->  https://dodo.ac/np/images/5/57/WW_Able_Sisters_Exterior.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:GDnM_Able_Sisters_Exterior.png
+   120  🎬 Gekijōban Doubutsu no Mori  ->  https://dodo.ac/np/images/4/4c/GDnM_Able_Sisters_Exterior.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:CF_Able_Sisters_Exterior.png
+   120  Animal Crossing: City Folk  ->  https://dodo.ac/np/images/c/c5/CF_Able_Sisters_Exterior.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NL_Able_Sisters_Exterior.png
+   120  Animal Crossing: New Leaf  ->  https://dodo.ac/np/images/0/04/NL_Able_Sisters_Exterior.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NL_Able_Sisters_Opening_Times.jpg
+   120  Animal Crossing: New Leaf  ->  https://dodo.ac/np/images/6/6f/NL_Able_Sisters_Opening_Times.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Able_Sisters_Exterior.png
+   120  Animal Crossing: New Horizons  ->  https://dodo.ac/np/images/7/78/NH_Able_Sisters_Exterior.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:CF_Able_Sisters_Welcome.png
+   120  Animal Crossing: City Folk  ->  https://dodo.ac/np/images/7/74/CF_Able_Sisters_Welcome.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NL_Mabel_Boy_Wear_Dress.jpg
+   120  Animal Crossing: New Leaf  ->  https://dodo.ac/np/images/0/06/NL_Mabel_Boy_Wear_Dress.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Inside_The_Able_Sisters.png
+   120  Animal Crossing: New Horizons  ->  https://dodo.ac/np/images/c/cd/NH_Inside_The_Able_Sisters.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Sable%27s_Designs.jpg
+   120  Animal Crossing: New Horizons  ->  https://dodo.ac/np/images/5/5d/NH_Sable%27s_Designs.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Mannequin.jpg
+   120  Animal Crossing: New Horizons  ->  https://dodo.ac/np/images/d/d5/NH_Mannequin.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Able_Sisters_Mannequin.jpg
+   120  Mannequins in New Horizons  ->  https://dodo.ac/np/images/2/20/NH_Able_Sisters_Mannequin.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Able_Sisters_Fitting_Room.jpg
+   120  The fitting room in New Horizons  ->  https://dodo.ac/np/images/5/56/NH_Able_Sisters_Fitting_Room.jpg
+    80  -  ->  https://dodo.ac/np/images/e/e9/Menu_Map_NH_Icon.png
+    24  -  ->  https://dodo.ac/np/images/2/2a/Tops_NH_Icon_cropped.png
+    40  -  ->  https://dodo.ac/np/images/0/00/Gracie_NLWa.png
+   120  Gekijōban Doubutsu no Mori  ->  https://dodo.ac/np/images/4/4f/GDnM_Logo.png
+   150  -  ->  https://dodo.ac/np/images/1/1b/WW_Logo_English_Transparent.png
+   150  -  ->  https://dodo.ac/np/images/b/b0/CF_Logo_English.png
+   150  -  ->  https://dodo.ac/np/images/a/a4/NL_Logo_English.png
+   150  -  ->  https://dodo.ac/np/images/5/52/NH_Logo_English.png
+    20  -  ->  https://dodo.ac/np/images/3/3a/Zipper_NH_Character_Icon.png
+    20  -  ->  https://dodo.ac/np/images/2/25/Leif_NH_Character_Icon.png
+    20  -  ->  https://dodo.ac/np/images/6/67/Pascal_NH_Character_Icon.png
+    20  -  ->  https://dodo.ac/np/images/7/75/Luna_NH_Character_Icon.png
+    20  -  ->  https://dodo.ac/np/images/b/b0/Jack_NH_Character_Icon.png
+    20  -  ->  https://dodo.ac/np/images/b/b1/Jingle_NH_Character_Icon.png
+    20  -  ->  https://dodo.ac/np/images/3/39/Pav%C3%A9_NH_Character_Icon.png
+    20  -  ->  https://dodo.ac/np/images/1/18/Super_Mushroom_NH_Icon.png
+    20  -  ->  https://dodo.ac/np/images/b/bc/Rilla_NH_Villager_Icon.png
+    20  -  ->  https://dodo.ac/np/images/e/ec/Rover%27s_Photo_%28Natural_Wood%29_NH_Icon.png
+    20  -  ->  https://dodo.ac/np/images/5/5c/Boba_NH_Inv_Icon.png
+    20  -  ->  https://dodo.ac/np/images/3/3b/Brewster_NH_Character_Icon.png
+    20  -  ->  https://dodo.ac/np/images/d/d5/Kapp%27n_%28Hotel%29_NH_Character_Icon.png
+    88  Creative Commons Attribution-ShareAlike 4.0 International  ->  https://dodo.ac/np/images/cc-by-sa.png
+    88  Powered by MediaWiki  ->  https://dodo.ac/np/images/poweredby_mediawiki.png
+[1214 pictures; fetch good ones with: gm add NNN https://nookipedia.com/wiki/Able_Sisters ADDRESS ...]

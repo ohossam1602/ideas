@@ -1,0 +1,110 @@
+ADDRESS: https://wccftech.com/p-t-native-pc-port-1-0-is-out-now-with-dlss-4-5-frame-generation-ray-tracing-mods-and-more/
+READ ON: 2026-12-25
+
+# P.T. Native PC Port 1.0 Is Out Now With DLSS 4.5, Frame Generation, Ray Tracing, Mods, And MoreWccftech
+
+Gaming
+
+# P.T. Native PC Port 1.0 Is Out Now With DLSS 4.5, Frame Generation, Ray Tracing, Mods, And More
+
+Sebastian Castellanos • Oct 7, 2026 at 11:58am EDT
+
+Comments Add to favorites
+
+More than twelve years after Hideo Kojima's legendary P.T. first terrified PlayStation 4 owners, the horror classic can now run natively on PC thanks to an impressive fan-made port that has officially reached version 1.0.1.
+
+Developer LoreanXavier's P.T. PC Port isn't an emulator or another recreation of the game in Unreal Engine. Instead, its game logic has been rebuilt in C++, paired with a custom Vulkan renderer, while levels, models, textures, audio, scripts, and cutscenes are loaded directly from the original PS4 game files. As such, the project itself contains none of Konami's game data, and you'll need your own dumped copy of P.T. to use it.
+
+##### Related Story PlayStation 6 Ray Tracing Could Get a Major Boost From New Sony Patent for Game-Specific Denoisers That Further Build On Its NVIDIA DLSS Ray Reconstruction Rival
+
+Released in 2014, P.T. quickly became one of gaming’s most memorable horror experiences, using its claustrophobic, endlessly looping hallway and unsettling encounters with Lisa to build an oppressive atmosphere that remains effective more than a decade later. Image credit: Konami
+
+Beyond simply preserving the original experience, the PC port adds a surprisingly extensive collection of modern features. Resolution and frame rate are no longer tied to the PS4 hardware, while the game supports NVIDIA DLSS 4.5, AMD FSR 3.1/4.1, and Intel XeSS, alongside native-resolution DLAA and FSR Native AA. NVIDIA RTX 40 Series GPUs can also use DLSS Frame Generation, while AMD FSR 3 Frame Generation is supported on Radeon RX 5000 Series and newer GPUs.
+
+Graphics presets now range from Low all the way up to Ultra, with the original PS4 configuration retained as its own baseline. Optional upgrades include ray-traced shadows, ray-traced ambient occlusion and ray-traced floor reflections, higher-resolution shadow maps, enhanced textures, improved anisotropic filtering and several other image-quality controls. The port even offers Photo Mode, Free Camera, an experimental third-person mode, a Loop Browser, Game+, mod support, and experimental OpenXR VR support.
+
+The original Silent Hills reveal wowed fans and instantly became one of the most talked-about horror game announcements of its era, which made Konami's decision to cancel the project in 2015 an enormous disappointment for players who had been eager to see Kojima's vision realized. Source: Silent Hills 2014 teaser
+
+We also gave the port a quick spin on a relatively modest gaming laptop equipped with an Intel Core i7-12700H and NVIDIA GeForce RTX 4060 Laptop GPU, and performance was excellent. At 1080p with DLSS Super Resolution set to Quality (Preset L) and the Ultra preset — already above the original PS4 graphics configuration — we were regularly seeing over 100 FPS, with DLSS Frame Generation oftentimes boosting the frame rate to 200+ FPS.
+
+Settings Menu — Part 1
+
+Settings Menu — Part 2
+
+In-game screenshot without frame generation
+
+In-game screenshot with frame generation
+
+2 of 9
+
+Considering how difficult it has become to legitimately experience the original P.T. since Konami removed it from the PlayStation Store in 2015, this native port represents one of the most ambitious preservation efforts we've seen for Kojima's cancelled Silent Hills teaser. The fact that it also doubles as a genuinely feature-rich PC version is an impressive bonus.
+
+News Source: P.T. for PC GitHub repository
+
+About the author: Sebastian Castellanos is a data scientist by education and training. He's also deeply passionate about PC gaming hardware and software. He has recently started writing technical articles and guides on Wccftech about PC hardware, games and mods.
+
+See more of Wccftech on Google Add to favorites
+
+## Products mentioned
+
+### Silent Hill 2
+USD 19.99 Buy from Amazon
+
+### Silent Hill f
+USD 39.99 Buy from Amazon
+
+### Further Reading
+
+### Garry’s Mod Successor s&box Ditches Valve’s Source 2 Renderer, Delivers Over 3x Higher FPS Without Sacrificing Visual Quality
+
+### NVIDIA DLSS Isn’t The Only Nintendo Switch 2 Secret Weapon, As NDSR Upscaling Offsets Its Performance Cost To Deliver 4K, 60 FPS Gameplay
+
+### Oblivion Remastered’s Claude AI-Powered Performance Fix Is Out of Beta, Boosting 0.1% Lows by 147% in Our Testing
+
+### Nintendo Switch 2 Doesn’t Support DLSS Frame Generation, Yet New NVIDIA Patent For Motion-Gap Fix Could Change That for Future Hardware
+
+Read all comments on P.T. Native PC Port 1.0 Is Out Now With DLSS 4.5, Frame Generation, Ray Tracing, Mods, And More
+
+### Trending Stories
+
+#### Cloud Imperium Games Calls The New Star Citizen Alpha 5.0 a Significant Step Toward the Full Version, Days After Dating Squadron 42
+
+45 Active Readers
+
+#### Grand Theft Auto VI Unofficial PC Port Tequila Hits Version 6.0 in One Week With Max Ray Tracing and Fewer Stutters, But It’s NVIDIA RTX Only
+
+32 Active Readers
+
+#### Microsoft Is Bringing Native NVMe Support to Windows 11, Promising Faster SSD Performance, Lower CPU Overhead, and Better SLC Caching
+
+29 Active Readers
+
+#### Ex-Rockstar Dev Says AI Makes Grand Theft Auto VI the Last “90% Human-Engineered” Game, as a “GTA-Lite” Nears in 18 Months
+
+29 Active Readers
+
+#### Used GTX 1650 Found To Be Using Double-Sided Tape As Thermal Pads For VRAM During Repaste, Highlighting The Risks Of Buying Second-Hand GPUs
+
+28 Active Readers
+
+### Popular Discussions
+
+#### Intel Core Ultra 9 4950K Scores 3,695 Points in Geekbench 6.7 Single-Core, Nearly 22% Above Core Ultra 9 285K and 17 % Above Ryzen 9 9950X
+
+699 Comments
+
+#### AMD’s High-End Medusa Point “Ryzen 9” Chip Surfaces In Geekbench, Features 22 Next-Gen “Zen 6” Cores, & Radeon 960M iGPU As It Goes Past AI MAX+ In Single- & Multi-Core Performance
+
+463 Comments
+
+#### AMD EPYC 9006 “SP8” Server CPUs Enter Full Production, Bringing 128 “Zen 6” Cores To Mainstream Enterprises With Up To 50% Higher Perf/$ Than The Competition
+
+370 Comments
+
+#### Intel Nova Lake Expected To Have eCLK Overclocking Exclusive To The Main Compute Tile While Hard-Locking The SoC Fabrics And iGPU At 100 MHz
+
+335 Comments
+
+#### Compute Farms Can Disguise Worn Out GPUs As Regular Second-Hand Parts That Pass FurMark; One Buyer Saved $2,000 On An RTX 4090 With A Flashlight & 3-Minute Memory Test
+
+214 Comments

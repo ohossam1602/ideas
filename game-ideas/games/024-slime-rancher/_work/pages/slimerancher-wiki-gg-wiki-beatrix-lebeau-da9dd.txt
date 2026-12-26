@@ -1,0 +1,70 @@
+ADDRESS: https://slimerancher.wiki.gg/wiki/Beatrix_LeBeau
+READ ON: 2026-12-25
+
+# Beatrix LeBeau - Slime Rancher Wiki
+
+From Slime Rancher Wiki
+
+Jump to navigation Jump to search
+
+This page is a stub. You can help Slime Rancher Wiki by expanding it.
+
+Beatrix LeBeau is the playable character and main protagonist of Slime Rancher and Slime Rancher 2. During the events of Slime Rancher, LeBeau came into possession of The Ranch, which was previously owned and left into disrepair by Hobson Twillgers.
+
+During the events of Slime Rancher 2, LeBeau receives a mysterious letter in a boat, leaves The Ranch, and travels to the Rainbow Island in search of a new adventure. She finds an abandoned conservatory in the Rainbow Fields, which became her new home. She becomes the owner of The Conservatory, in which she raises Slimes.
+
+## Contents
+- 1 Biography
+- 2 History
+- 2.1 Slime Rancher
+- 3 Trivia
+- 4 Gallery
+- 5 References
+
+## Biography
+
+While little is known about Beatrix's personal life prior to becoming a rancher, it is made clear through starmail that she has a special someone back on Earth named Casey, who, throughout the course of the game, reveals parts of their history together.
+
+It is mentioned that Beatrix once owned a shop, which is where Casey adopted their cactus from. The context of the starmail suggests that the shop had been closed for some time.
+
+Two starmails, "The death hike" and "New Year's Eve" suggests Beatrix has an outdoorsy personality. In "A death hike", Casey mentions Beatrix was "serious about the whole outdoors thing" and was "decked out in a pack and gear" and after five miles into the hike she wasn't out of breath; suggesting she also has a fit physique.
+
+In the starmail "New Year's Eve", Casey reveals that Beatrix had gone on a trip to Africa.
+
+## History
+
+### Slime Rancher
+| Early Access
+| 0.5.1 | Added starmails from Casey, which revealed many details about Beatrix's life.
+| Full Release
+| 1.0.0 | Beatrix is now viewable on the title screen and in her house.
+
+## Trivia
+- The first syllable of Beatrix's name, her honeycomb coffee mug, the abdomen-like vacpack attachment on her back, and the default color scheme of the vacpack may all be a reference to the honey bee.
+- Her career as a rancher may allude to worker bees, specifically.
+- The addition of programmable drones possibly references the relationship between a queen bee and her hive.
+- In one of Casey's letters to Beatrix, it is revealed that Beatrix slept in a pod sent by the 7Zee Corporation for a year prior to her arrival at the Far, Far Range.
+- Based on this fact and the ending credits song, we can infer that at the time the game takes place, humans have achieved FTL travel 1000x the speed of light.
+- In the prototype, Beatrix's vacpack was a Team Fortress 2 Medigun. Up to 0.2.0 releasing, an early vacpack was also released with a textureless hand.
+- Beatrix's mouth is a face shader with negative depth values, so that it appears 2D from almost any angle, or "fake 2D".
+
+## Gallery
+
+First appearance of Beatrix.
+
+## References
+- ↑ Starmail: My pet cactus (from: Casey)
+Hi Bea, I bought a cactus from you, sort of. When I came back home it was one of the only things left in your shop. Was a lonely little guy so I decided to adopt it. You know I kill every plant I touch, but I promise you this one will last. I mean, if I can't keep a cactus alive then clearly something is really wrong! When I look at it I think of you out there on the range, doing your thing. Hope you're ok. - Casey
+- ↑ 2.0 2.1 Starmail: The death hike (from: Casey)
+Hi Bea, Do you remember when you took me hiking? I still didn't know how serious you were about the whole outdoors thing then and your idea of a hike just about killed me! I showed up in normal clothes and shoes and you were decked out and had a pack and gear, it was a nightmare for me, haha. I think it was around the five mile mark, when I was drenched in sweat and ready to collapse that I realized our ideas of fun were two very different things. Also you weren't even out of breath then and I still totally hate you for that :) - Casey
+- ↑ 3.0 3.1 Starmail: New Year's Eve (from: Casey)
+Hi Bea, Do you remember New Year's Eve when we were looking for that party? While we were wandering around the city, lost, I got my bearings and didn't tell you because I knew we were close to that coffee shop run by the tyrant. And since it was starting to rain I thought it would be really romantic to stumble across the place again. I guess I finally found the courage. But the coffee shop went out of business and it was a taco place now. So, we ate tacos in the rain and it was just the best thing. We were on the roof of your old apartment hoping to see the fireworks. I was going to tell you something then but that's when you told me about Africa. It sounded like an amazing trip. I was really happy you were doing what you loved to do. - Casey
+- ↑ Starmail: Rise and shine! (from: Casey)
+Hi Bea, What's it like to sleep for a whole year? Did you dream? I can't imagine what that's like. 7Zee puts you in a pod and and then lights out for all that time... wow. What's the Far, Far Range like? Have you started exploring? Is the air as clear as they say? I bet it's really beautiful. I'm probably asking too many questions. I bet you have a lot of work to do on that ranch. I still can't believe it's yours now. I guess I better leave you to it and just keep it short: good luck, Bea. If anyone can make it out there, it's you. - Casey
+- ↑ "Here's a fun trick I put in to the face shader on Beatrix" by PolygonCherub – Twitter, 1 Aug 2017.
+
+Retrieved from "https://slimerancher.wiki.gg/wiki/Beatrix_LeBeau?oldid=7210"
+
+Categories:
+- Stubs
+- Characters

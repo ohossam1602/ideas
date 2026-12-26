@@ -1,0 +1,10 @@
+<<<
+Say it in the first letter: "Nothing here can go wrong."
+===
+Say it in the first letter: *nothing here can go wrong*.
+>>>
+<<<
+people who "are not good at gardens" dare to design.
+===
+people who think they are not good at gardens dare to design.
+>>>

@@ -1,0 +1,61 @@
+ADDRESS: https://wikily.gg/planet-zoo-2/transport/small-steam-train
+READ ON: 2026-12-25
+
+# Small Steam Train Speed, Seats and Track LimitsWikilyWikily
+
+# Small Steam Train
+
+Transport ride
+
+Seats
+
+6 per carriage
+
+Cars per train
+
+6, set from 1 to 10
+
+Vehicle limit
+
+20
+
+Starting speed
+
+10 mph (16.1 km/h)
+
+Speed range
+
+7 to 30 mph (11.3 to 48.3 km/h)
+
+## Requirements
+- Power
+- Queue path at each station entrance
+- Path at each station exit
+
+## Description
+
+Classic Steam Train Railroad for viewing animals or transportation around your zoo. Holds up to 6 guests per carriage.
+
+## Track building
+
+### Slope
+
+-12° to 12°
+
+### Curve
+
+-36° to 36°
+
+### Banking
+
+-12° to 12°
+
+### Track piece length
+
+11 to 30 m, starts at 14 m
+
+## Other transport rides
+
+4x4 Adventure TourMonorailRiverboatSuspended Gondola
+
+Join the creator communityThe people who build the Planet Zoo 2 wiki are on our Discord. Ask questions, suggest pages or help build it with us.Join Discord (opens Discord in a new tab)

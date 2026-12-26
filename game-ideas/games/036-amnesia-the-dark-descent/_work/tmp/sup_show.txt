@@ -1,0 +1,188 @@
+   T1 .. a door. Open it up and grab your very first [TINDERBOX]. These tinderboxes are o
+   T1 ..ou progress a door will swing open. Grab the [TINDERBOX] inside of the cabinet to
+   T1 ..e door that had just swung open and grab the [TINDERBOX] that's sitting on the ta
+   T1 ..trail of liquid, making sure to grab another [TINDERBOX] in the other cabinet. Go
+   T1 ..r room with an overturned cabinet. There's a [TINDERBOX] on the far wall in the f
+=== RAINY HALL [am01]: T5 O0 B0 L0
+   T2 ..In the room that swings open you'll find two [TINDERBOXES] on the wall opposite the
+   T1 ..oom. In the chest on your left you'll find a [TINDERBOX], and on the floor beside
+   T1 .. much in this next little room, except for a [TINDERBOX] inside the cabinet by th
+   O1 ..ote. So, do that. Also make sure to grab the [JAR OF OIL] next to the letter. Turn
+=== OLD ARCHIVES [am02]: T4 O1 B0 L0
+   T1 ..you. To your left you'll find a chest with a [TINDERBOX] and a JAR OF OIL in it. 
+   T1 ..he bookshelves, also on the left side, has a [TINDERBOX] too. If you want you can
+   O1 ..t you'll find a chest with a TINDERBOX and a [JAR OF OIL] in it. One of the booksh
+=== ENTRANCE HALL [am03]: T2 O1 B0 L0
+   T2 ..way to the right of you. You should find two [TINDERBOXES]; one sitting on the grou
+   T1 ..te. Search the drawers of the desk to find a [TINDERBOX], and search the compartm
+   T1 ..games an oddly familiar) artifact. There's a [TINDERBOX] on the shelves to the le
+   O1 ..our tinderboxes. To your right you'll find a [JAR OF OIL] next to the cave-in of r
+   O1 .. TINDERBOX on the shelves to the left, and a [JAR OF OIL] on the shelves to the ri
+=== LABORATORY [am04]: T4 O2 B0 L0
+   T1 .. the right has a blocked doorway, but also a [TINDERBOX] sitting near the bottom 
+=== ENTRANCE HALL: T1 O0 B0 L0
+   T1 ..and search the drawers of the desk to find a [TINDERBOX]. Leave this room through
+   T1 ..e chest behind desk holds a JAR OF OIL and a [TINDERBOX]. That's it for this room
+   T1 ..l occur. The corridor on the left contains a [TINDERBOX] on the shelf, and the co
+   T1 ..rridor on the right has a chest with another [TINDERBOX] and a JAR OF OIL. Leave 
+   T1 ..the Maps room. Search the desk drawers for a [TINDERBOX] and grab the note to be 
+   O1 ..you can do it! The chest behind desk holds a [JAR OF OIL] and a TINDERBOX. That's 
+   O1 ..l you come across a piano and a table with a [JAR OF OIL] next to it. Continue on 
+   O1 ..ght has a chest with another TINDERBOX and a [JAR OF OIL]. Leave this room and go 
+=== ARCHIVES [am05]: T5 O3 B0 L0
+=== ENTRANCE HALL: T0 O0 B0 L0
+   T1 .. disturbing flashback. Inside the chest is a [TINDERBOX]. Go to the room on your 
+   T1 ..ou can use with your lantern. There's also a [TINDERBOX] on the shelf next to the
+   T1 ..BOX on the shelf next to the barrel. Another [TINDERBOX] can be found on the desk
+   T1 ..here our friend was standing, picking up the [TINDERBOX] on the shelf near the do
+   T1 ..ick up the ORPIMENT JAR. You can also grab a [TINDERBOX] on the bottom area of on
+   L1 ..t the end of the hallway. There will be some [LAUDANUM] waiting for you. Laudanu
+=== WINE CELLAR [am06]: T5 O0 B0 L1
+=== ENTRANCE HALL: T0 O0 B0 L0
+=== LABORATORY: T0 O0 B0 L0
+=== ENTRANCE HALL: T0 O0 B0 L0
+   T1 ..e next to it. Enter the next room. There's a [TINDERBOX] on the shelf to your lef
+   T1 ..d the lone crate to your left you can find a [TINDERBOX]. The door on the left le
+   T1 ..On one of the bookshelves you'll also find a [TINDERBOX]. Next to the two barrels
+   O1 ..of the wine rack. The next room over holds a [JAR OF OIL] on the bottom of the onl
+   L1 ..k up the diary page off of the table and the [LAUDANUM] off of the wine rack. Th
+=== REFINERY [am07]: T3 O1 B0 L1
+=== CELLAR ARCHIVES [am08]: T0 O0 B0 L0
+=== ARCHIVE TUNNELS [am09]: T0 O0 B0 L0
+=== BACK HALL [am10]: T0 O0 B0 L0
+   T1 ..e the first door on the right. You'll find a [TINDERBOX] to your left as you ente
+   T1 ..t the far end of the room containing another [TINDERBOX]. Leave this room and go 
+   T1 ..y Alexander. Look through his desk to find a [TINDERBOX] and a cute little surpri
+   T1 ..ge. Catch a breath of fresh air, pick up the [TINDERBOX] at your feet, and enjoy 
+   T2 .. a barrel of oil to the right. There are two [TINDERBOXES] in the next room. They'r
+   O1 ..oom and continue down the hallway. There's a [JAR OF OIL] at the base of the windo
+   B1 .. the FLOW CYCLE ROD. Grab it. There's also a [barrel of oil] to the right. There are 
+=== STUDY [am11]: T6 O1 B1 L0
+=== BACK HALL: T0 O0 B0 L0
+   T1 ..droom on your left. Above the fireplace is a [TINDERBOX]. If you interact with th
+   T1 ..page from the table and grab the CROWBAR and [TINDERBOX] off of/from inside the d
+   O1 ..ed with a flashback. Once it's over grab the [JAR OF OIL] on the bookshelf to the 
+   L1 ..L on the bookshelf to the right, pick up the [LAUDANUM] from the desk drawers an
+=== GUEST ROOM [am12]: T2 O1 B0 L1
+=== BACK HALL: T0 O0 B0 L0
+   T1 ... Let's take care of that, shall we? Get the [TINDERBOX] sitting on the ground ne
+   T2 .. On the shelves to your left you'll find two [TINDERBOXES] and a DRILL PART. There'
+   T1 ..o to the other side of the room and grab the [TINDERBOX] off of the shelf. Listen
+   T1 ..irst door immediately on the right. Take the [TINDERBOX] and the note on the tabl
+   T1 ..oor on the other side of the room. There's a [TINDERBOX] on the shelf to your rig
+   T2 ..e with the door already slightly opened. Two [TINDERBOXES] can be found to your lef
+   T1 ..o TINDERBOXES can be found to your left, one [TINDERBOX] on the shelf to your rig
+   T1 ..in the back right hand corner is yet another [TINDERBOX], a JAR OF OIL, and a LAU
+   T1 ..n this area. On the crates to the right is a [TINDERBOX], and right next to it wi
+   T1 ..DERBOX, and right next to it will be another [TINDERBOX] and the final DRILL PART
+   T1 .. room. On the right side of the counter is a [TINDERBOX]. Grab it then go through
+   T1 ..reated to a bunch of hanging meat. There's a [TINDERBOX] in here too. Leave the r
+   T1 ..Leave the room and continue right. There's a [TINDERBOX] on the shelf here. I'm n
+   T1 ..e you wait for him to leave you can grab the [TINDERBOX] on the other side of the
+   T2 ..counter too. Enter the room and grab the two [TINDERBOXES] off the shelf on the lef
+   T1 .. to the other side of the crates and get the [TINDERBOX]. The monster will now be
+   O1 ..ight hand corner is yet another TINDERBOX, a [JAR OF OIL], and a LAUDANUM. Time to
+   L1 ..s yet another TINDERBOX, a JAR OF OIL, and a [LAUDANUM]. Time to go to the last 
+=== STORAGE [am13]: T19 O1 B0 L1
+=== BACK HALL: T0 O0 B0 L0
+   T2 ..correctly a message will pop up. Get the two [TINDERBOXES] on the crates to the rig
+   T2 ..t on the other side of the room contains two [TINDERBOXES]. Now it's time for our n
+   T1 .. yourself some oil from the barrel, grab the [TINDERBOX] off the right shelf, and
+=== MACHINE ROOM [am14]: T5 O0 B0 L0
+=== BACK HALL: T0 O0 B0 L0
+   T1 ..urn down the hallway to your right. Grab the [TINDERBOX] near the cave in, and an
+   T1 .. the TINDERBOX near the cave in, and another [TINDERBOX] inside the cell. Return 
+   T1 ..er fork. The doorless way on the right has a [TINDERBOX] and a LAUDANUM on the gr
+   T1 ..a padlock that is in "good shape". There's a [TINDERBOX] on the ground near it th
+   T1 .. front of you and get the JAR OF OIL and the [TINDERBOX]. Turn right and walk pas
+   O1 ..s the hall to the other cell and pick up the [JAR OF OIL]. Return to the fork and 
+   O1 ..n to the fork and go up the stairs. Grab the [JAR OF OIL] on the chair and try the
+   O1 ..he cell directly in front of you and get the [JAR OF OIL] and the TINDERBOX. Turn 
+   L1 ..rless way on the right has a TINDERBOX and a [LAUDANUM] on the ground. The door 
+=== PRISON - SOUTHERN BLOCK [am15]: T5 O3 B0 L1
+   T1 ..ther two cells. One contains a JAR OF OIL, a [TINDERBOX], and a naked dead man. T
+   T1 ..d a naked dead man. The other one contains a [TINDERBOX] and a very sad flashback
+   T1 ..padlock blocking the way out of this area, a [TINDERBOX] on the ground next to th
+   T1 ..dge, a door with an excellent padlock, and a [TINDERBOX] on the ground. Backtrack
+   T1 .. already opened cell on the right contains a [TINDERBOX] and a diary entry, and t
+   T1 ..cell on the left contains a JAR OF OIL and a [TINDERBOX] in the back room. Procee
+   T2 ..storage room. The chest in here contains two [TINDERBOXES] and a JAR OF OIL. The sh
+   T2 ..F OIL. The shelf on the right also holds two [TINDERBOXES]. Pick up the GLASS JAR a
+   T2 ..ht, the JAR OF OIL next to the fire pit, two [TINDERBOXES] on the shelves to the ri
+   O1 ..en go to the other two cells. One contains a [JAR OF OIL], a TINDERBOX, and a nake
+   O1 .., and the closed cell on the left contains a [JAR OF OIL] and a TINDERBOX in the b
+   O1 ..chest in here contains two TINDERBOXES and a [JAR OF OIL]. The shelf on the right 
+   O1 ..n. Pick up the diary page on your right, the [JAR OF OIL] next to the fire pit, tw
+   L1 ..ERBOXES on the shelves to the right, and the [LAUDANUM] on the next set of shelv
+=== PRISON - NOTHERN BLOCK [am16]: T12 O4 B0 L1
+   O1 ..y GLASS JAR to collect it. Pick up the GLASS [JAR OF OIL] and approach the big pil
+   O1 .. Its gears need to be lubricated. Your GLASS [JAR OF OIL] should do the trick. Gre
+=== ENTRANCE TO CISTERN [am17]: T0 O2 B0 L0
+   T1 .. be silly for you to mess with them. Get the [TINDERBOX] in the back right stack 
+   T1 ..ght experience a bit of deja vu. Pick up the [TINDERBOX] and look near the valves
+   T1 ..de you'll find a JAR OF OIL, and the other a [TINDERBOX] and a note. There's also
+   O1 ..ide of the stairs. On one side you'll find a [JAR OF OIL], and the other a TINDERB
+=== CONTROL ROOM [am18]: T3 O1 B0 L0
+=== ENTRANCE TO CISTERN: T0 O0 B0 L0
+   T1 ..urself a chest. Inside is a JAR OF OIL and a [TINDERBOX]. Now you can proceed bac
+   T1 ..ay back to the door, making sure to grab the [TINDERBOX] on the little pathway to
+   O1 ..orward to find yourself a chest. Inside is a [JAR OF OIL] and a TINDERBOX. Now you
+=== CISTERN [am19]: T2 O1 B0 L0
+=== ENTRANCE TO CISTERN: T0 O0 B0 L0
+   T1 ..e LAUDANUM and the COPPER TUBE, and also the [TINDERBOX] on the floor. Make your 
+   T1 ..ay old. Spooky. On the shelves you'll find a [TINDERBOX] and a note about the poi
+   T1 ..ly. In the drawers you'll find a LAUDANUM, a [TINDERBOX], and another neat artifa
+   L1 .. get another flashback. On the shelf get the [LAUDANUM] and the COPPER TUBE, and
+   L1 .. sewers safely. In the drawers you'll find a [LAUDANUM], a TINDERBOX, and anothe
+=== MORGUE [am20]: T3 O0 B0 L2
+=== ENTRANCE TO CISTERN: T0 O0 B0 L0
+   T1 .. right path as it is a dead end. Pick up the [TINDERBOX] from inside the pipe and
+   L1 ..ight and enter the fleshy room. There's some [LAUDANUM] on the ground, along wit
+   L1 ..long the left wall. There you will find some [LAUDANUM] and some rocks. Pick up 
+=== SEWER [am21]: T1 O0 B0 L2
+   T1 ..ere though look at your feet and pick up the [TINDERBOX]. First enter the door th
+   T1 ..d. Go to the end of the hall and pick up the [TINDERBOX], then return. Check the 
+   T1 ..h. Grab some oil from the barrel and get the [TINDERBOX] off of the desk. Grab th
+   T2 .. and check along the right wall. There's two [TINDERBOXES] on a crate near the back
+   T1 ..ou come across a room on your left. Grab the [TINDERBOX] and the LAUDANUM off of 
+   T1 .. and the LAUDANUM off of the shelves and the [TINDERBOX] in the drawer. You can a
+   O1 ..a crate and put it on the table that has the [JAR OF OIL] on it. Jump on top and l
+   L1 ..oom on your left. Grab the TINDERBOX and the [LAUDANUM] off of the shelves and t
+=== NAVE [am22]: T7 O1 B0 L1
+=== CHOIR - ENTRANCE [am23]: T0 O0 B0 L0
+   T1 ..en you come to a corner you'll come across a [TINDERBOX]. Continue on hugging the
+   T1 ..as been knocked over. At the base of it is a [TINDERBOX]. Go to the left side of 
+   T1 ..lar and turn around. On the right is another [TINDERBOX]. Continue on, turning ri
+   T1 ..ug the wall. In the corner by the rocks is a [TINDERBOX]. Continue to follow the 
+   T1 .. to your left. In this little wing there's a [TINDERBOX]. In the other little win
+   L1 ..In the other little wing across the way is a [LAUDANUM]. Approach the torture de
+=== CHOIR - MAIN HALL: T5 O0 B0 L1
+   T1 ..nspect the table in the center, then get the [TINDERBOX] to the left. Spin around
+=== CHOIR - ENTRANCE: T1 O0 B0 L0
+=== NAVE: T0 O0 B0 L0
+   T1 ..your way inside his study. To your left is a [TINDERBOX] and on the shelf to the 
+   T1 ..et a flashback. In this next room there is a [TINDERBOX] on the chair to the left
+   T2 ..de is a note on the table, some goodies like [TINDERBOXES] and junk, and a few othe
+   T1 ..yet to explore. In the torture room grab the [TINDERBOX] to your left, and open t
+   O1 ..TINDERBOX and on the shelf to the right is a [JAR OF OIL]. On the desk is some str
+=== TRANSCEPT [am24]: T5 O1 B0 L0
+   T1 .. area. The door directly to your right has a [TINDERBOX]. Go up the stairs and ch
+   T1 ..he areas. One contains a spooky scene, one a [TINDERBOX], one a flashback, and on
+=== NAVE [am26]: T2 O0 B0 L0
+=== CHANCEL: T0 O0 B0 L0
+   T1 ..l over and watch the little scene. There's a [TINDERBOX] on either side of the ro
+   T1 ..debris. The last cell contains a LAUDANUM, a [TINDERBOX], and an EMPTY BUCKET. Ta
+   O1 .. in the back corner of your cell and get the [JAR OF OIL]. There's a couple of way
+   L1 ..in with the debris. The last cell contains a [LAUDANUM], a TINDERBOX, and an EMP
+=== CELLS [am27]: T2 O1 B0 L1
+   T1 ..rs...the shadow's only weakness. Pick up the [TINDERBOX] and the note off of the 
+   T1 ..ext room. Hey, this looks familiar. Grab the [TINDERBOX] from the ladder and chec
+   T1 ..d check the first door to your left. Get the [TINDERBOX] inside. Go to the only o
+   T1 ..ldn't enter before? Well now we can. Get the [TINDERBOX] off of the shelf and get
+   T1 .. him there's a hole in the wall. Pick up the [TINDERBOX] in front of it and crawl
+=== NAVE [am28]: T5 O0 B0 L0
+   T1 ..nd yourself a diary page, and on the shelf a [TINDERBOX] and a BUCKET OF TAR. Pic
+=== CHANCEL [am29]: T1 O0 B0 L0
+=== INNER SANCTUM [am30]: T0 O0 B0 L0
+=== ORB CHAMBER [am31]: T0 O0 B0 L0
+{'T': 115, 'O': 25, 'B': 1, 'L': 13}

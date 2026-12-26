@@ -1,0 +1,137 @@
+@@@FILE 02-content.md
+@@@OLD
+| Place | Where on the map | Taste of the guests | Rush or closing time | Look | Pictures |
+@@@NEW
+| Place | Where on the map | Taste of the guests | Closing time or rush hour, with mode | Look | Pictures |
+@@@END
+@@@FILE 02-content.md
+@@@OLD
+| burgers | closes 20:00 (worked out) |
+@@@NEW
+| burgers | countdown ends 20:00 (worked out from an Xbox picture in Spanish whose label says only "Horario": closing or rush hour not clear) |
+@@@END
+@@@FILE 02-content.md
+@@@OLD
+| until 04:00 (worked out from three pictures) |
+@@@NEW
+| story: closing 04:00 (TIME TO CLOSE, 045); free roam: rush hour until 04:00 (RUSH HOURS, 040, 066); worked out |
+@@@END
+@@@FILE 02-content.md
+@@@OLD
+| until 02:00 (worked out) |
+@@@NEW
+| free roam: rush hour until 02:00 (RUSH HOURS, 050; worked out) |
+@@@END
+@@@FILE 02-content.md
+@@@OLD
+| closes 18:00 (worked out) |
+@@@NEW
+| story: closing 18:00 (German ZEIT ZUM SCHLUSS, time to close, 063; worked out) |
+@@@END
+@@@FILE 02-content.md
+@@@OLD
+| 08:00 to 20:00 (map card) |
+@@@NEW
+| free roam: rush hour 08:00 to 20:00 (map card, 069) |
+@@@END
+@@@FILE 02-content.md
+@@@OLD
+| "eating ends just moments before the sundown" (DevLog 9) |
+@@@NEW
+| closing about sundown: "eating ends just moments before the sundown" (DevLog 9, before release) |
+@@@END
+@@@FILE 02-content.md
+@@@OLD
+| lunch rush (DevLog 8) |
+@@@NEW
+| lunch rush (DevLog 8); hours not found |
+@@@END
+@@@FILE 02-content.md
+@@@OLD
+"Worked out" = clock in the picture plus the countdown beside it.
+@@@NEW
+"Worked out" = clock in the picture plus the countdown beside it. Numbers such as 045 are the pictures in `images/`.
+
+**Modes.** "Story" is the guided part, "free roam" what follows it or is chosen from the start. The pictures only show the label; that closing belongs to the story and rush hours to free roam is our reading of the game's own cards, which also leave one conflict open (01, section 2).
+
+### Badges (three at each selling place, 24 in all)
+
+| Place | Bronze | Silver | Gold |
+|---|---|---|---|
+| Serenity Park | 2 burgers in a row without mistakes; or 50 $ in 1 minute from orders | not found | not found |
+| Night Clubs | 4 orders in a row without delay; or 2 burgers in 1 minute; or 15 $ from tips; or 75 $ from orders (each in one selling) | 6 orders here and 125 $ from orders in one selling | 150 $ in 8 minutes from orders |
+| Business Park | not found | not found | not found |
+| Italian District | 75 $ from orders in one selling | not found | not found |
+| Marina | 75 $ from orders in one selling | 6 orders here and 4 sushi in a row without a mistake | not found |
+| Shipyard | not found | not found | not found |
+| Asian District | not found | not found | 4 double orders |
+| Beach | not found | not found | not found |
+
+Seen but not placed in the table: a silver badge asking for 4 fries in 3 minutes and a sum of tips in 4 minutes (N377), and a Business Park badge whose tier can't be read, with 8 orders on the place (`097-failed-order-under-a-badge-reward.jpg`). So tasks were read for at most 10 of the 24 badges, and **at least 14 are missing**.
+@@@END
+@@@FILE 02-content.md
+@@@OLD
+| 8 | Business is Business | starts after the first job for Luciano (N278) |
+| 9 | Did somebody order takeaway revenge? |
+@@@NEW
+| 8 | Business is Business | starts after the first job for Luciano (N278); one step: order and collect all goods for the vending machine (Turkish text in `039-first-person-driving.jpg`) |
+| 9 | Did Someone Order Take-Away Revenge? |
+@@@END
+@@@FILE 02-content.md
+@@@OLD
+| 15 | The Final Countdown | drive to the arena, win |
+@@@NEW
+| 15 | The Final Countdown | drive to the arena, win |
+| - | One of Many Meetings | Joe's cleaning job at a gas station (`096-washing-the-gas-station.jpg`); place in the order not known |
+| - | The Westside Port Grand Prix | use the computer to register for Clara's job (a player's Russian picture); place in the order not known |
+| - | La Vita è Bella | at a selling place, the goal is to go back to the city (a player's Spanish picture); place in the order not known |
+@@@END
+@@@FILE 02-content.md
+@@@OLD
+| Burger | Premium Cheeseburger | bun, meat, bacon, cheese, bun | journal page seen on Xbox |
+@@@NEW
+| Burger | Premium Cheeseburger | bun, meat, bacon, cheese, bun | journal page seen on Xbox |
+| Burger | Bacon Cheeseburger | layers not found; perhaps the Premium Cheeseburger under another name (guess) | game's card on selling places (12, section 4) |
+| Burger | Classic Burger, Tomato | layers not found | the same card |
+@@@END
+@@@FILE 02-content.md
+@@@OLD
+From the Steam guide 3281084457 (2024-07-20). All are decorations for the truck.
+@@@NEW
+From the Steam guide 3281084457 (2024-07-20). All 30 there are decorations for the truck; the game's own card on collectibles says that finds unlock new garage decorations or changes for the food truck (translated from Russian; a player's picture, 12, section 4).
+@@@END
+@@@FILE 02-content.md
+@@@OLD
+| Joe | clean a gas station to 100% with washer and hands |
+@@@NEW
+| Joe | clean a gas station to 100% with washer and hands (quest "One of Many Meetings") |
+@@@END
+@@@FILE 02-content.md
+@@@OLD
+| Clara | deliver goods in time; stock a vending machine |
+@@@NEW
+| Clara | deliver goods in time; stock a vending machine; her job is registered for on the computer (quest "The Westside Port Grand Prix") |
+@@@END
+@@@FILE 02-content.md
+@@@OLD
+- **After the story:** nothing new but higher badges.
+@@@NEW
+- **Not found by us:** the tasks of at least 14 of the 24 badges (section 2) and the rules of the password game (01, section 16).
+- **After the story:** nothing new but higher badges.
+@@@END
+@@@FILE 03-progression-and-economy.md
+@@@OLD
+| about 1 hour | Night Clubs, fryer, three sauces |
+| 1 to 2 hours | fire; everything lost; garage rebuilt at six points |
+| 2 to 3 hours | pizza, oven, second truck, tray |
+@@@NEW
+| about 1 hour (guess) | Night Clubs, fryer, three sauces |
+| 1 to 2 hours (guess) | fire; everything lost; garage rebuilt at six points |
+| 2 to 3 hours (guess) | pizza, oven, second truck, tray |
+@@@END
+@@@FILE 03-progression-and-economy.md
+@@@OLD
+(Times from players' reports: end of the long lesson
+@@@NEW
+(The three times marked "guess" have no source; only their order is known. The later times are from players' reports: end of the long lesson
+@@@END

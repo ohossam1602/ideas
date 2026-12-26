@@ -1,0 +1,23 @@
+<<<
+| https://www.nintendo.com/us/store/products/garden-life-a-cozy-simulator-switch/ | Switch: size 2.7 GB, functions |
+===
+| https://www.nintendo.com/us/store/products/garden-life-a-cozy-simulator-switch/ | Switch: size 2.7 GB, functions |
+| https://store.steampowered.com/app/2782700/?cc=US&l=english | "Kindred Vale", the studio's next cosy game: early access plan, "no longer available" notice |
+>>>
+<<<
+| https://steamcommunity.com/app/1915380/guides/ | List of player guides |
+===
+| https://steamcommunity.com/app/1915380/guides/ | List of player guides |
+| https://steamcommunity.com/sharedfiles/filedetails/?id=3194275907 | Player guide "Extended Plant Book" (updated 14 November 2024): 22 kinds, 126 colour versions, groups by size |
+>>>
+<<<
+| https://en.wikipedia.org/wiki/Animal_Crossing:_New_Horizons | Animal Crossing: New Horizons |
+===
+| https://en.wikipedia.org/wiki/Animal_Crossing:_New_Horizons | Animal Crossing: New Horizons |
+| https://nookipedia.com/wiki/Flower | How flowers cross and grow in Animal Crossing |
+>>>
+<<<
+The pictures come from 39 addresses; each one stands beside its picture in `images/index.md`.
+===
+The pictures come from 42 addresses; each one stands beside its picture in `images/index.md`.
+>>>

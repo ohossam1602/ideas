@@ -1,0 +1,277 @@
+ADDRESS: https://www.moddb.com/mods/penumbra-necrologue
+READ ON: 2026-12-25
+
+# Penumbra: Necrologue mod for Amnesia: The Dark Descent - ModDB
+
+Hello guest register or sign in or with:
+
+# Penumbra: Necrologue mod for Amnesia: The Dark Descent
+- HOME
+- Today
+- Week
+- Month
+- Year
+
+## Penumbra: Necrologue
+
+### Amnesia: The Dark Descent mod | Released 2014
+
+Total Conversion (mod) for the game Amnesia: The Dark Descent. Penumbra: Necrologue is a continuation of the Penumbra series made by Frictional Games. The game starts right where the last game in the series ended (Penumbra: Requiem). In our game you will see new objects, quests, textures, monsters and music. With the help of the latest HPL engine, this mod will be even more beautiful then the previous games. As huge fans of the original games, we kept the atmosphere exactly like the previous parts. The game is very story-driven and contains many objects that can be interacted with, along with clever puzzle designs.
+
+Post article RSS Articles
+
+#### Penumbra: Prisoner of Fate News!
+Aug 21 2023 News
+
+Hello everyone!
+
+Today we are eager to finally announce that Penumbra: Prisoner of Fate Chapter I will be released in 25th August 2023!
+
+main page: Moddb.com
+
+Trailer:
+
+#### The second project
+Nov 7 2016 News 3 comments
+We are delighted to present to you our second project - Penumbra: Prisoner of Fate!
+
+#### New Project
+Apr 18 2016 News 2 comments
+Important news! Presentation of the new game from CounterCurrent games.
+
+#### Twilight Of The Archaic trailer!
+Oct 30 2015 News 4 comments
+Ladies and gentlemen, we are proud to present the trailer for our latest title: "Penumbra: Twilight of The Archaic" out on October 31st!
+
+#### We now in Steam!
+Feb 7 2015 News 5 comments
+Important news for subscribers of our project. Open for read.
+
+#### Post article | More articles >>
+
+No articles were found matching the criteria specified. We suggest you try the article list with no filter applied, to browse all available. Post article and help us achieve our mission of showcasing the best content from all developers. Join now to share your own content, we welcome creators and consumers alike and look forward to your comments.
+
+Add file RSS Files
+
+#### Necrologue 1.2 (ENG)
+Dec 28 2014 Full Version 56 comments
+Final version of the mod. Contained some minor changes. Fixed fps drop in and outside sewer map. Has Mac OS and Linux support. REQUIRED Amnesia 1.3 version...
+
+#### Türkçe Yama (Turkish Translation Patch)
+Aug 24 2022 Patch 2 comments
+Penumbra: Necrologue için Türkçe yama. Reuploaded in .zip file. Also it now contains Turkish translation patch for Penumbra: Twilight Of The Archaic.
+
+#### Penumbra Twilight of the Archaic [FR]
+Jul 12 2020 Full Version 4 comments
+Total Conversion (mod) for the game Amnesia: The Dark Descent. «Twilight of the Archaic» is a small add-on for Penumbra: Necrologue. This addition will...
+
+#### Traduction française de Penumbra Necrologue
+Jun 25 2018 Patch 4 comments
+This optional file is the French Translation for Penumbra Necrologue 1.2 Mod for the game Amnesia: The Dark Descent. Ce fichier optionnel est la traduction...
+
+#### Necrologue 1.2 (Deutsch)
+Feb 17 2015 Full Version 20 comments
+Dies ist die Endversion des mods, diese enthält einige geringe Änderung. Ruckler in der Kanalisations map wurden behoben. Dieser mod unterstützt nun...
+
+#### Necrologue 1.2 (RUS)
+Dec 28 2014 Full Version 5 comments
+Финальная версия мода. Содержит несколько незначительных изменений. Исправлены резкие...
+
+#### Add file | More files >>
+
+No files were found matching the criteria specified. We suggest you try the file list with no filter applied, to browse all available. Add file and help us achieve our mission of showcasing the best content from all developers. Join now to share your own content, we welcome creators and consumers alike and look forward to your comments.
+
+Post comment Comments (0 - 10 of 667)
+
+dogumaster - Sep 21 2023 - 1 comments
+
+Tried to install it on the GOG version and didn't work. Any advice?
+
+Reply Good karma Bad karma+2 votes
+
+IwannAngelo - Aug 19 2020 - 5 comments
+
+Does the mod use objects as combat since Amnesia isn't built to be able to use weapons like Frictional Game's Penumbra?
+
+Reply Good karma Bad karma+2 votes
+
+penumbra1979 - Oct 30 2019 - 58 comments
+
+Having a technical problem with the game. I have Amnesia and this mod all installed through Steam. So to my knowledge, they are all up to date. I have played this mod before and all was good aside from FPS drops here and there. I also believe that some time since the mod was released, Amnesia has been updated.
+So this may be due to the mod needing to be updated.
+
+I replayed it just now and I have noticed the following.
+
+-Some desks throughout the whole game are invisible. Like the hitbox are there for the desk and stuff is sitting on them or even in the drawers but the desk textures are not.
+
+-Random doors are invisible. Once again the hitboxes are there and I can open them and move through. I just can't see the textures. It is weird you can see into the next room and you just think it is an open wall.
+
+-Not a big deal but I have also seen tons of books in bookshelves not sitting right. They are stuck in the shelf above the one they should be sitting on. It seems like an offset issue with the placement of the objects.
+
+I hope the Devs or someone may know what is going on
+
+Reply Good karma Bad karma+2 votes
+
+Guest - Dec 16 2018 - 794,683 comments
+
+The save system is fked up, I CAN"T SAVE...
+
+Reply Good karma Bad karma+1 vote
+
+MeatyCitadel - Feb 5 2019 - 134 comments
+
+You need to save manually throughout the game using Persona Tardus or orange-glowing artefacts that appears in-game.
+
+Reply Good karma Bad karma+1 vote
+
+MujahidJR - Nov 7 2018 - 19 comments
+
+Doesnt Look like Amnesia anymore. I LIKE IT!
+
+Reply Good karma Bad karma+2 votes
+
+magtheridon - Jul 31 2018 - 74 comments
+
+game crashing every time when i try to enter in security room.why is happening this?
+
+Reply Good karma Bad karma+1 vote
+
+Guest - Mar 8 2018 - 794,683 comments
+
+I download the mod and i unzip it. i put it in the custom_story folder but it won't show up. I have tried alot of thing that have bugged before with other stories but it does'nt work either. Is there anyone else that have downloaded it that made it work? What did you do? Was gonna stream it tonight but guess I will find something else. It looks really cool and as a big amnesia fan since way back im very excited to try this one out.
+
+Reply Good karma Bad karma0 votes
+
+MeatyCitadel - Mar 31 2018 - 134 comments
+
+Who told you to put it in the custom story folder? Put it in the redist folder, the copy the .bat file from the mod folder, and then paste it in the Amnesia redist folder
+
+Reply Good karma Bad karma+1 vote
+
+edzio9 - Mar 23 2018 - 1 comments
+
+I had a similar problem. Try to download the mod from Steam.
+
+Reply Good karma Bad karma+1 vote
+
+andrehedlund13 - Mar 8 2018 - 4 comments
+
+Now it worked to log in.. oh well :D
+
+Reply Good karma Bad karma+1 vote
+
+« Previous Next »
+1 2 3 4 5 6 7 8 ... 67
+
+Post a comment
+
+Follow Report Profile
+
+47.8KDownload
+FULLNecrologue 1.2 (ENG)
+23.8K1.07gbFULLNecrologue 1.2 (RUS)
+2.3K1.07gbFULLNecrologue 1.2 (Deutsch)
+1.7K1.07gbFULLPenumbra Twilight of the Archaic [FR]
+763696.42mbPATCHSteam patch for 1.1. Mac & Linux support.
+7693.02kbPATCHTürkçe Yama (Turkish Translation Patch)
+47385.75kb
+Explore 4 more addons & downloads or add content.
+
+691Follow
+
+##### Icon
+
+##### Game
+Amnesia: The Dark Descent
+
+##### Creator
+CounterCurrent_Games
+
+##### Contact
+Send Message
+
+##### Homepage
+Penumbranecrologue.ru
+
+##### Release date
+Released 2014
+
+##### Share
+
+RTX Remix
+
+RTX Remix is a modding platform by NVIDIA, which allows modders to create stunning HD remasters of classic games (see all supported), with ray tracing and DLSS.
+
+This mod is NOT using RTX Remix. Learn more about ModDB's collaboration with the Remix community to organize all compatible games, and Amnesia: The Dark Descent's support for RTX. Hide this dialog.
+
+Community Rating
+
+Average
+9.4
+
+257 votes submitted.
+
+Highest Rated (12 agree) 8/10
+
+Now, I really wanted to like this mod, but that never became a thing. There were annoying parts and wonderful parts and tbh it was mostly annoying. Firstly, the fact that you used literally all Penumbra enemies really cheered me up. You also managed to implement the Hunter properly as well, which for most of the time has been a completely unknown enemy until today. Now I havent seen it yet in game, but I've seen a screenshot one of my friends sent to me. So fantastic job on that. Now, here came…
+
+Nov 1 2014 by SwedishGames
+
+Style
+
+##### Genre
+Adventure
+
+##### Theme
+Horror
+
+##### Players
+Single Player
+
+Tags
+
+Embed Buttons
+
+Link to Penumbra: Necrologue by selecting a button and using the embed code provided more...
+
+Statistics
+
+##### Rank
+6,714 of 69,860
+
+##### Visits
+588,091 (189 today)
+
+##### Last Update
+3 years ago
+
+##### Watchers
+691 members
+
+##### Addons
+2
+
+##### Files
+8
+
+##### Articles
+18
+
+##### Reviews
+88
+
+You may also like
+
+View All Top Mods
+
+Amadeus Amnesia: The Dark Descent
+
+The Raven Amnesia: The Dark Descent
+
+The Damned Tomb Amnesia: The Dark Descent
+
+Can´t Remember - Continuation Amnesia: The Dark Descent
+
+The Only Way Is Thru Amnesia: The Dark Descent
+
+Amnesia: Emerging Darkness Amnesia: The Dark Descent

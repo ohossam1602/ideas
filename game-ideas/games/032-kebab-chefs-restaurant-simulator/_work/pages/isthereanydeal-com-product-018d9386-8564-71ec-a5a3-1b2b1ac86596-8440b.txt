@@ -1,0 +1,97 @@
+ADDRESS: https://isthereanydeal.com/product/018d9386-8564-71ec-a5a3-1b2b1ac86596/
+READ ON: 2026-12-25
+
+# Kebab Chefs! - Restaurant Simulator - IsThereAnyDeal
+
+IsThereAnyDeal ❤
+
+EG
+
+USD
+
+# Kebab Chefs! - Restaurant Simulator
+
+PRODUCT
+
+Kebab Chefs! - Restaurant SimulatorProductsKebab Chefs! - Restaurant Simulator
+| ID | 018d9386-8564-71ec-a5a3-1b2b1ac86596
+| Game | 018d937f-7b1b-721e-85c3-497ec677b4c0 Kebab Chefs! - Restaurant Simulator
+| Store | Steam
+| Store Game Id | app/1001270
+| Processed Title | Kebab Chefs! - Restaurant Simulator Kebab Chefs! - Restaurant Simulator AR,AU,BR,CA,CN,FR,GB,ID,IN,JP,KR,NZ,PH,PL,TR,TW,US
+| Title | Kebab Chefs! - Restaurant Simulator AR,AU,BR,CA,CN,FR,GB,ID,IN,JP,KR,NZ,PH,PL,TR,TW,US
+| DLC Parent | None
+| Developers | Biotech Gameworks
+| Publishers | Flagship Interactive
+| Type | game
+| Mature | No
+| Has achievements | Yes
+| Has trading cards | Yes
+| Is early access | No
+| Is coming soon | No
+| Platforms | Windows (1)
+| DRM |
+| Release date | 11 Jun 2026, 18:56:33 AR,AU,BR,CA,CN,FR,GB,ID,IN,JP,KR,NZ,PH,PL,TR,TW,US
+
+## Steam
+| Tags | Cooking, Multiplayer, Simulation, Management, Physics, Sandbox, Funny, Time Management, Immersive Sim, Building, Life Sim, Co-op, FPS, Crafting, Character Customization, 3D, Party-Based RPG, First-Person, Open World, Relaxing
+| Reviews | 83% positive of 7261 Very Positive
+| Child entries | Chefs and Ice Cream bundle/100995 Gacha Capsule Shop Simulator - Akihabara & Kebab Chefs! - Restaurant Simulator bundle/103421 Kebab Station Bundle bundle/39130 Cups and Kebab bundle/39573 Kebab Truck bundle/47092 Chef's Kebab bundle/51924 Kebab Chefs! + SEDAP! bundle/54340 Biotech Bundle bundle/55198 Laundered Kebabs? bundle/62204 Cooking Simulator 2 x Kebab Chefs! bundle/71694 Cooking Simulator x Kebab Chefs! bundle/71804 Kulo Niku x Kebab Chefs! bundle/73923 Farm to Kebab bundle/78386 Kebab Chefs at Wrap House bundle/79667 Happy's Humble Burger Cult + Kebab Chefs bundle/80764 Roadhouse Simulator x Kebab Chefs! bundle/88675 Airport Contraband x Kebab Chefs! bundle/88680 Ramen & Kebab bundle/91825 Pizza with Kebab bundle/93025 Hubble Bubble x Kebab Chefs! bundle/98466 Kebab Chefs! - Restaurant Simulator sub/330846
+
+## Assets
+| Assets ID | d4c1d1f17afe34187fdde908c8655b94 AR,AU,BR,CA,CN,FR,GB,ID,IN,JP,KR,NZ,PH,PL,TR,TW,US
+| BoxArt 1 | 600x900 |
+| BoxArt 1 | 300x450 |
+| Banner 2 | 616x353 |
+| Banner 2 | 460x215 |
+| Banner 2 | 231x87 |
+| Screenshot 11 | ??x?? |
+| Screenshot 11 | ??x?? |
+| Screenshot 11 | ??x?? |
+| Screenshot 11 | ??x?? |
+| Screenshot 11 | ??x?? |
+| Screenshot 11 | ??x?? |
+| Screenshot 11 | ??x?? |
+| Screenshot 11 | ??x?? |
+| Screenshot 11 | ??x?? |
+| Screenshot 11 | ??x?? |
+| Screenshot 11 | ??x?? |
+| Screenshot 11 | ??x?? |
+| Screenshot 11 | ??x?? |
+| Screenshot 11 | ??x?? |
+| Screenshot 11 | ??x?? |
+| Screenshot 11 | ??x?? |
+| Screenshot 11 | ??x?? |
+| Screenshot 11 | ??x?? |
+
+## Product History
+| 23 Jul 2026, 19:25 US | | { "drm": null, "type": 1, "title": "Kebab Chefs! - Restaurant Simulator", "assets": "d4c1d1f17afe34187fdde908c8655b94", "regions": "US", "isMature": false, "preOrder": false, "rawTitle": "Kebab Chefs! - Restaurant Simulator", "platforms": 1, "relations": [], "developers": [ "Biotech Gameworks" ], "publishers": [ "Flagship Interactive" ], "earlyAccess": false, "releaseDate": "Thu, 11 Jun 2026 18:56:33 +0200", "achievements": true, "tradingCards": true }
+| 23 Jul 2026, 19:21 JP | | { "drm": null, "type": 1, "title": "Kebab Chefs! - Restaurant Simulator", "assets": "d4c1d1f17afe34187fdde908c8655b94", "regions": "JP", "isMature": false, "preOrder": false, "rawTitle": "Kebab Chefs! - Restaurant Simulator", "platforms": 1, "relations": [], "developers": [ "Biotech Gameworks" ], "publishers": [ "Flagship Interactive" ], "earlyAccess": false, "releaseDate": "Thu, 11 Jun 2026 18:56:33 +0200", "achievements": true, "tradingCards": true }
+| 23 Jul 2026, 19:20 NZ | | { "drm": null, "type": 1, "title": "Kebab Chefs! - Restaurant Simulator", "assets": "d4c1d1f17afe34187fdde908c8655b94", "regions": "NZ", "isMature": false, "preOrder": false, "rawTitle": "Kebab Chefs! - Restaurant Simulator", "platforms": 1, "relations": [], "developers": [ "Biotech Gameworks" ], "publishers": [ "Flagship Interactive" ], "earlyAccess": false, "releaseDate": "Thu, 11 Jun 2026 18:56:33 +0200", "achievements": true, "tradingCards": true }
+| 23 Jul 2026, 19:16 KR | | { "drm": null, "type": 1, "title": "Kebab Chefs! - Restaurant Simulator", "assets": "d4c1d1f17afe34187fdde908c8655b94", "regions": "KR", "isMature": false, "preOrder": false, "rawTitle": "Kebab Chefs! - Restaurant Simulator", "platforms": 1, "relations": [], "developers": [ "Biotech Gameworks" ], "publishers": [ "Flagship Interactive" ], "earlyAccess": false, "releaseDate": "Thu, 11 Jun 2026 18:56:33 +0200", "achievements": true, "tradingCards": true }
+| 23 Jul 2026, 19:16 PL | | { "drm": null, "type": 1, "title": "Kebab Chefs! - Restaurant Simulator", "assets": "d4c1d1f17afe34187fdde908c8655b94", "regions": "PL", "isMature": false, "preOrder": false, "rawTitle": "Kebab Chefs! - Restaurant Simulator", "platforms": 1, "relations": [], "developers": [ "Biotech Gameworks" ], "publishers": [ "Flagship Interactive" ], "earlyAccess": false, "releaseDate": "Thu, 11 Jun 2026 18:56:33 +0200", "achievements": true, "tradingCards": true }
+| 23 Jul 2026, 19:16 CN | | { "drm": null, "type": 1, "title": "Kebab Chefs! - Restaurant Simulator", "assets": "d4c1d1f17afe34187fdde908c8655b94", "regions": "CN", "isMature": false, "preOrder": false, "rawTitle": "Kebab Chefs! - Restaurant Simulator", "platforms": 1, "relations": [], "developers": [ "Biotech Gameworks" ], "publishers": [ "Flagship Interactive" ], "earlyAccess": false, "releaseDate": "Thu, 11 Jun 2026 18:56:33 +0200", "achievements": true, "tradingCards": true }
+| 23 Jul 2026, 19:16 GB | | { "drm": null, "type": 1, "title": "Kebab Chefs! - Restaurant Simulator", "assets": "d4c1d1f17afe34187fdde908c8655b94", "regions": "UK", "isMature": false, "preOrder": false, "rawTitle": "Kebab Chefs! - Restaurant Simulator", "platforms": 1, "relations": [], "developers": [ "Biotech Gameworks" ], "publishers": [ "Flagship Interactive" ], "earlyAccess": false, "releaseDate": "Thu, 11 Jun 2026 18:56:33 +0200", "achievements": true, "tradingCards": true }
+| 23 Jul 2026, 19:16 BR | | { "drm": null, "type": 1, "title": "Kebab Chefs! - Restaurant Simulator", "assets": "d4c1d1f17afe34187fdde908c8655b94", "regions": "BR", "isMature": false, "preOrder": false, "rawTitle": "Kebab Chefs! - Restaurant Simulator", "platforms": 1, "relations": [], "developers": [ "Biotech Gameworks" ], "publishers": [ "Flagship Interactive" ], "earlyAccess": false, "releaseDate": "Thu, 11 Jun 2026 18:56:33 +0200", "achievements": true, "tradingCards": true }
+| 23 Jul 2026, 19:16 TR | | { "drm": null, "type": 1, "title": "Kebab Chefs! - Restaurant Simulator", "assets": "d4c1d1f17afe34187fdde908c8655b94", "regions": "TR", "isMature": false, "preOrder": false, "rawTitle": "Kebab Chefs! - Restaurant Simulator", "platforms": 1, "relations": [], "developers": [ "Biotech Gameworks" ], "publishers": [ "Flagship Interactive" ], "earlyAccess": false, "releaseDate": "Thu, 11 Jun 2026 18:56:33 +0200", "achievements": true, "tradingCards": true }
+| 23 Jul 2026, 19:16 IN | | { "drm": null, "type": 1, "title": "Kebab Chefs! - Restaurant Simulator", "assets": "d4c1d1f17afe34187fdde908c8655b94", "regions": "IN", "isMature": false, "preOrder": false, "rawTitle": "Kebab Chefs! - Restaurant Simulator", "platforms": 1, "relations": [], "developers": [ "Biotech Gameworks" ], "publishers": [ "Flagship Interactive" ], "earlyAccess": false, "releaseDate": "Thu, 11 Jun 2026 18:56:33 +0200", "achievements": true, "tradingCards": true }
+| 23 Jul 2026, 19:16 FR | | { "drm": null, "type": 1, "title": "Kebab Chefs! - Restaurant Simulator", "assets": "d4c1d1f17afe34187fdde908c8655b94", "regions": "FR", "isMature": false, "preOrder": false, "rawTitle": "Kebab Chefs! - Restaurant Simulator", "platforms": 1, "relations": [], "developers": [ "Biotech Gameworks" ], "publishers": [ "Flagship Interactive" ], "earlyAccess": false, "releaseDate": "Thu, 11 Jun 2026 18:56:33 +0200", "achievements": true, "tradingCards": true }
+| 23 Jul 2026, 19:15 AU | | { "drm": null, "type": 1, "title": "Kebab Chefs! - Restaurant Simulator", "assets": "d4c1d1f17afe34187fdde908c8655b94", "regions": "AU", "isMature": false, "preOrder": false, "rawTitle": "Kebab Chefs! - Restaurant Simulator", "platforms": 1, "relations": [], "developers": [ "Biotech Gameworks" ], "publishers": [ "Flagship Interactive" ], "earlyAccess": false, "releaseDate": "Thu, 11 Jun 2026 18:56:33 +0200", "achievements": true, "tradingCards": true }
+| 16 Jul 2026, 15:30 TW | | { "drm": null, "type": 1, "title": "Kebab Chefs! - Restaurant Simulator", "assets": "d4c1d1f17afe34187fdde908c8655b94", "regions": "TW", "isMature": false, "preOrder": false, "rawTitle": "Kebab Chefs! - Restaurant Simulator", "platforms": 1, "relations": [], "developers": [ "Biotech Gameworks" ], "publishers": [ "Flagship Interactive" ], "earlyAccess": false, "releaseDate": "Thu, 11 Jun 2026 18:56:33 +0200", "achievements": true, "tradingCards": true }
+| 16 Jul 2026, 15:30 ID | | { "drm": null, "type": 1, "title": "Kebab Chefs! - Restaurant Simulator", "assets": "d4c1d1f17afe34187fdde908c8655b94", "regions": "ID", "isMature": false, "preOrder": false, "rawTitle": "Kebab Chefs! - Restaurant Simulator", "platforms": 1, "relations": [], "developers": [ "Biotech Gameworks" ], "publishers": [ "Flagship Interactive" ], "earlyAccess": false, "releaseDate": "Thu, 11 Jun 2026 18:56:33 +0200", "achievements": true, "tradingCards": true }
+| 08 Jul 2026, 19:00 AR | | { "drm": null, "type": 1, "title": "Kebab Chefs! - Restaurant Simulator", "assets": "d4c1d1f17afe34187fdde908c8655b94", "regions": "AR", "isMature": false, "preOrder": false, "rawTitle": "Kebab Chefs! - Restaurant Simulator", "platforms": 1, "relations": [], "developers": [ "Biotech Gameworks" ], "publishers": [ "Flagship Interactive" ], "earlyAccess": false, "releaseDate": "Thu, 11 Jun 2026 18:56:33 +0200", "achievements": true, "tradingCards": true }
+| 08 Jul 2026, 19:00 PH | | { "drm": null, "type": 1, "title": "Kebab Chefs! - Restaurant Simulator", "assets": "d4c1d1f17afe34187fdde908c8655b94", "regions": "PH", "isMature": false, "preOrder": false, "rawTitle": "Kebab Chefs! - Restaurant Simulator", "platforms": 1, "relations": [], "developers": [ "Biotech Gameworks" ], "publishers": [ "Flagship Interactive" ], "earlyAccess": false, "releaseDate": "Thu, 11 Jun 2026 18:56:33 +0200", "achievements": true, "tradingCards": true }
+| 04 Jul 2026, 21:30 CA | | { "drm": null, "type": 1, "title": "Kebab Chefs! - Restaurant Simulator", "assets": "d4c1d1f17afe34187fdde908c8655b94", "regions": "CA", "isMature": false, "preOrder": false, "rawTitle": "Kebab Chefs! - Restaurant Simulator", "platforms": 1, "relations": [], "developers": [ "Biotech Gameworks" ], "publishers": [ "Flagship Interactive" ], "earlyAccess": false, "releaseDate": "Thu, 11 Jun 2026 18:56:33 +0200", "achievements": true, "tradingCards": true }
+| 11 Jun 2026, 19:03 PL | | { "drm": null, "type": 1, "title": "Kebab Chefs! - Restaurant Simulator", "assets": "d4c1d1f17afe34187fdde908c8655b94", "regions": "PL", "isMature": false, "preOrder": false, "rawTitle": "Kebab Chefs! - Restaurant Simulator", "platforms": 1, "relations": [], "developers": [ "Biotech Gameworks" ], "publishers": [ "Biotech Gameworks" ], "earlyAccess": false, "releaseDate": "Thu, 11 Jun 2026 18:56:33 +0200", "achievements": true, "tradingCards": true }
+| 11 Jun 2026, 19:03 JP | | { "drm": null, "type": 1, "title": "Kebab Chefs! - Restaurant Simulator", "assets": "d4c1d1f17afe34187fdde908c8655b94", "regions": "JP", "isMature": false, "preOrder": false, "rawTitle": "Kebab Chefs! - Restaurant Simulator", "platforms": 1, "relations": [], "developers": [ "Biotech Gameworks" ], "publishers": [ "Biotech Gameworks" ], "earlyAccess": false, "releaseDate": "Thu, 11 Jun 2026 18:56:33 +0200", "achievements": true, "tradingCards": true }
+| 11 Jun 2026, 19:03 KR | | { "drm": null, "type": 1, "title": "Kebab Chefs! - Restaurant Simulator", "assets": "d4c1d1f17afe34187fdde908c8655b94", "regions": "KR", "isMature": false, "preOrder": false, "rawTitle": "Kebab Chefs! - Restaurant Simulator", "platforms": 1, "relations": [], "developers": [ "Biotech Gameworks" ], "publishers": [ "Biotech Gameworks" ], "earlyAccess": false, "releaseDate": "Thu, 11 Jun 2026 18:56:33 +0200", "achievements": true, "tradingCards": true }
+| 11 Jun 2026, 19:00 PH | | { "drm": null, "type": 1, "title": "Kebab Chefs! - Restaurant Simulator", "assets": "d4c1d1f17afe34187fdde908c8655b94", "regions": "PH", "isMature": false, "preOrder": false, "rawTitle": "Kebab Chefs! - Restaurant Simulator", "platforms": 1, "relations": [], "developers": [ "Biotech Gameworks" ], "publishers": [ "Biotech Gameworks" ], "earlyAccess": false, "releaseDate": "Thu, 11 Jun 2026 18:56:33 +0200", "achievements": true, "tradingCards": true }
+| 11 Jun 2026, 19:00 AR | | { "drm": null, "type": 1, "title": "Kebab Chefs! - Restaurant Simulator", "assets": "d4c1d1f17afe34187fdde908c8655b94", "regions": "AR", "isMature": false, "preOrder": false, "rawTitle": "Kebab Chefs! - Restaurant Simulator", "platforms": 1, "relations": [], "developers": [ "Biotech Gameworks" ], "publishers": [ "Biotech Gameworks" ], "earlyAccess": false, "releaseDate": "Thu, 11 Jun 2026 18:56:33 +0200", "achievements": true, "tradingCards": true }
+| 11 Jun 2026, 19:00 TW | | { "drm": null, "type": 1, "title": "Kebab Chefs! - Restaurant Simulator", "assets": "d4c1d1f17afe34187fdde908c8655b94", "regions": "TW", "isMature": false, "preOrder": false, "rawTitle": "Kebab Chefs! - Restaurant Simulator", "platforms": 1, "relations": [], "developers": [ "Biotech Gameworks" ], "publishers": [ "Biotech Gameworks" ], "earlyAccess": false, "releaseDate": "Thu, 11 Jun 2026 18:56:33 +0200", "achievements": true, "tradingCards": true }
+| 11 Jun 2026, 19:00 BR | | { "drm": null, "type": 1, "title": "Kebab Chefs! - Restaurant Simulator", "assets": "d4c1d1f17afe34187fdde908c8655b94", "regions": "BR", "isMature": false, "preOrder": false, "rawTitle": "Kebab Chefs! - Restaurant Simulator", "platforms": 1, "relations": [], "developers": [ "Biotech Gameworks" ], "publishers": [ "Biotech Gameworks" ], "earlyAccess": false, "releaseDate": "Thu, 11 Jun 2026 18:56:33 +0200", "achievements": true, "tradingCards": true }
+| 11 Jun 2026, 19:00 ID | | { "drm": null, "type": 1, "title": "Kebab Chefs! - Restaurant Simulator", "assets": "d4c1d1f17afe34187fdde908c8655b94", "regions": "ID", "isMature": false, "preOrder": false, "rawTitle": "Kebab Chefs! - Restaurant Simulator", "platforms": 1, "relations": [], "developers": [ "Biotech Gameworks" ], "publishers": [ "Biotech Gameworks" ], "earlyAccess": false, "releaseDate": "Thu, 11 Jun 2026 18:56:33 +0200", "achievements": true, "tradingCards": true }
+| 11 Jun 2026, 19:00 AU | | { "drm": null, "type": 1, "title": "Kebab Chefs! - Restaurant Simulator", "assets": "d4c1d1f17afe34187fdde908c8655b94", "regions": "AU", "isMature": false, "preOrder": false, "rawTitle": "Kebab Chefs! - Restaurant Simulator", "platforms": 1, "relations": [], "developers": [ "Biotech Gameworks" ], "publishers": [ "Biotech Gameworks" ], "earlyAccess": false, "releaseDate": "Thu, 11 Jun 2026 18:56:33 +0200", "achievements": true, "tradingCards": true }
+| 11 Jun 2026, 19:00 CN | | { "drm": null, "type": 1, "title": "Kebab Chefs! - Restaurant Simulator", "assets": "d4c1d1f17afe34187fdde908c8655b94", "regions": "CN", "isMature": false, "preOrder": false, "rawTitle": "Kebab Chefs! - Restaurant Simulator", "platforms": 1, "relations": [], "developers": [ "Biotech Gameworks" ], "publishers": [ "Biotech Gameworks" ], "earlyAccess": false, "releaseDate": "Thu, 11 Jun 2026 18:56:33 +0200", "achievements": true, "tradingCards": true }
+| 11 Jun 2026, 19:00 IN | | { "drm": null, "type": 1, "title": "Kebab Chefs! - Restaurant Simulator", "assets": "d4c1d1f17afe34187fdde908c8655b94", "regions": "IN", "isMature": false, "preOrder": false, "rawTitle": "Kebab Chefs! - Restaurant Simulator", "platforms": 1, "relations": [], "developers": [ "Biotech Gameworks" ], "publishers": [ "Biotech Gameworks" ], "earlyAccess": false, "releaseDate": "Thu, 11 Jun 2026 18:56:33 +0200", "achievements": true, "tradingCards": true }
+| 11 Jun 2026, 19:00 US | | { "drm": null, "type": 1, "title": "Kebab Chefs! - Restaurant Simulator", "assets": "d4c1d1f17afe34187fdde908c8655b94", "regions": "US", "isMature": false, "preOrder": false, "rawTitle": "Kebab Chefs! - Restaurant Simulator", "platforms": 1, "relations": [], "developers": [ "Biotech Gameworks" ], "publishers": [ "Biotech Gameworks" ], "earlyAccess": false, "releaseDate": "Thu, 11 Jun 2026 18:56:33 +0200", "achievements": true, "tradingCards": true }
+| 11 Jun 2026, 19:00 TR | | { "drm": null, "type": 1, "title": "Kebab Chefs! - Restaurant Simulator", "assets": "d4c1d1f17afe34187fdde908c8655b94", "regions": "TR", "isMature": false, "preOrder": false, "rawTitle": "Kebab Chefs! - Restaurant Simulator", "platforms": 1, "relations": [], "developers": [ "Biotech Gameworks" ], "publishers": [ "Biotech Gameworks" ], "earlyAccess": false, "releaseDate": "Thu, 11 Jun 2026 18:56:33 +0200", "achievements": true, "tradingCards": true }

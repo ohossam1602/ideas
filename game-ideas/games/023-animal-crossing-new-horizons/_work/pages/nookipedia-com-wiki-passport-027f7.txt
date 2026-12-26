@@ -1,0 +1,473 @@
+ADDRESS: https://nookipedia.com/wiki/Passport
+READ ON: 2026-12-25
+
+# Passport - Animal Crossing Wiki - Nookipedia
+
+Icon of the NookPhone Passport app
+
+The Passport is an app on the NookPhone in Animal Crossing: New Horizons. Similar to the Town Pass Card from Animal Crossing: New Leaf, it contains information about the player, their island and their Dream Address.[nb 1] The player may choose to write a comment (24 character limit), which appears on the passport as a speech bubble. Editing the Passport for the first time will result in the completion of Edit Credit and the player will receive 300 Nook Miles.
+
+## Contents
+- 1 Features
+- 1.1 Photo
+- 1.2 Player's info
+- 1.3 Island info
+- 1.4 Title
+- 2 Notes
+- 3 Trivia
+- 4 References
+
+## Features
+
+A player taking a Passport photo
+
+### Photo
+
+Initially, the player's Passport will use the photo taken at the start of the game, during the character creation. When the player wishes to take a new photo, it will open the Camera app with a slightly different interface. The player won't be able to move during this photo shoot, only turn around. Around the player's face will be a frame that shows what will be used for the Passport photo.
+
+The Passport as shown in the game
+
+### Player's info
+
+The Passports also includes the player's name and birthday. Based on this birthday, their star sign is shown.
+
+| | Aries
+| | Taurus
+| | Gemini
+| | Cancer
+| | Leo
+| | Virgo
+
+| | Libra
+| | Scorpio
+| | Sagittarius
+| | Capricorn
+| | Aquarius
+| | Pisces
+
+The background color of the passport reflects the player's star sign.
+
+### Island info
+
+The island's name and native fruit are tracked in the Passport.
+| | Apple
+| | Cherry
+| | Orange
+| | Peach
+| | Pear
+
+Creating a title
+
+### Title
+
+Title keywords are unlocked by collecting stamps in the Nook Miles app; some are unlocked by default. As the game updates, new title keywords become available. Players can create their unique title by combining a starting keyword with ending keyword. The villagers will take a note of the island residents' titles and even the visitors' titles.
+
+Beginning in the version 1.5.0 Fall Update update, some Passport title keywords were removed from view. This was confirmed to be a bug by the official Animal Crossing Twitter account. This was fixed in version 1.5.1.
+
+Below is a list of title keywords available in the game as of the Free 3.0 Update.
+| First part | Second part | Unlocked from | Stamp #
+| Arrived | — | Default | —
+| Animal | Crossing | Default | —
+| City Folk | — | Default | —
+| Deserted-Island | Relocator | Default | —
+| Festive | — | Default | —
+| Happy Home | Enthusiast | Default | —
+| Horizon-Bound | — | Default | —
+| New-Leaf | — | Default | —
+| Plaza | — | Default | —
+| Pocket | Camper | Default | —
+| Very First | — | Default | —
+| Wild World | — | Default | —
+| — | Animal | Default | —
+| — | Daughter | Default | —
+| — | Island Dweller | Default | —
+| — | Grandpa | Default | —
+| — | Grandma | Default | —
+| — | Island Resident | Default | —
+| — | Mama | Default | —
+| — | Older Sister | Default | —
+| — | Older Brother | Default | —
+| — | Papa | Default | —
+| — | Pet | Default | —
+| — | Son | Default | —
+| — | Younger Sister | Default | —
+| — | Younger Brother | Default | —
+| Nook Inc.'s | Patron | (Island Name) Miles! Enroll in the Nook Mileage Program | 1st
+| Accomplished | Lad Lass | Angling for Perfection! Collect 10 fish | 1st
+| Competent | Fishing Fan | Angling for Perfection! Collect 100 fish | 2nd
+| Moderate | Beach Bum | Angling for Perfection! Collect 500 fish | 3rd
+| Fierce | Fisher | Angling for Perfection! Collect 2000 fish | 4th
+| Battle-Tested | Catch of the Day | Angling for Perfection! Collect 5000 fish | 5th
+| Small-Fry | Pesca Pro | Island Ichthyologist Unlock 10 fish entries in the Critterpedia | 1st
+| Energetic | Angler | Island Ichthyologist Unlock 20 fish entries in the Critterpedia | 2nd
+| Pond-Raised | Tropical Fish | Island Ichthyologist Unlock 40 fish entries in the Critterpedia | 3rd
+| Hooked | Reaction | Island Ichthyologist Unlock 60 fish entries in the Critterpedia | 4th
+| Pole-Fishing | Expert | Island Ichthyologist Unlock 80 fish entries in the Critterpedia | 5th
+| Unhindered | Wallflower | Island Togetherness Talk to your villagers for 1 day | 1st
+| Unabashedly | Shy Kid | Island Togetherness Talk to your villagers for 10 days | 2nd
+| Respected | One | Island Togetherness Talk to your villagers for 20 days | 3rd
+| Ludicrously Popular | "It" Guy "It" Girl | Island Togetherness Talk to your villagers for 30 days | 4th
+| Natural | Heart Stealer | Island Togetherness Talk to your villagers for 50 days | 5th
+| Freshly Delivered | Egg | You've Got the Bug Collect 10 bugs | 1st
+| Weak | Grub | You've Got the Bug Collect 100 bugs | 2nd
+| Emerging | Pupa | You've Got the Bug Collect 500 bugs | 3rd
+| Soaring | Butterfly | You've Got the Bug Collect 2000 bugs | 4th
+| Complete | Metamorphosis | You've Got the Bug Collect 5000 bugs | 5th
+| Hobby-Level | Bug Fan | Bugs Don't Bug Me Unlock 10 bug entries in the Critterpedia | 1st
+| Night-Owl | Insect | Bugs Don't Bug Me Unlock 20 bug entries in the Critterpedia | 2nd
+| Defiant | Ant | Bugs Don't Bug Me Unlock 40 bug entries in the Critterpedia | 3rd
+| Polymorphing | Creature | Bugs Don't Bug Me Unlock 60 bug entries in the Critterpedia | 4th
+| Scarce | Critter | Bugs Don't Bug Me Unlock 80 bug entries in the Critterpedia | 5th
+| Trivia | Representative | Have a Nice DIY! Collect 10 DIY recipes | 1st
+| Savvy | Intellectual | Have a Nice DIY! Collect 50 DIY recipes | 2nd
+| Understated | Authority | Have a Nice DIY! Collect 100 DIY recipes | 3rd
+| Knowledge-Thirsty | Sidekick | Have a Nice DIY! Collect 150 DIY recipes | 4th
+| Clever | Father Mother | Have a Nice DIY! Collect 200 DIY recipes | 5th
+| Midsummer | Swimmer | Deep Dive Catch 5 Sea creatures | 1st
+| Bodyboardin' | Beachcomber | Deep Dive Catch 50 Sea creatures | 2nd
+| Aquatic | Jetsam | Deep Dive Catch 250 Sea creatures | 3rd
+| Splashy, | Winner | Deep Dive Catch 1000 Sea creatures | 4th
+| Deep-Sea | Monster | Deep Dive Catch 2500 Sea creatures | 5th
+| Cerulean | Diver | Underwater Understudy Discover 5 Sea creatures | 1st
+| Fresh | Ingredient | Underwater Understudy Discover 10 Sea creatures | 2nd
+| Surfing | Pa Ma | Underwater Understudy Discover 20 Sea creatures | 3rd
+| Waterlogged | Seaweed | Underwater Understudy Discover 30 Sea creatures | 4th
+| Seaside | Darling Honey | Underwater Understudy Discover 40 Sea creatures | 5th
+| Creative | Enthusiast | DIY Tools Craft 5 DIY Tools | 1st
+| Crafty | Club Member | DIY Tools Craft 50 DIY Tools | 2nd
+| Hip | Virtuoso | DIY Tools Craft 200 DIY Tools | 3rd
+| Bona Fide | Technician | DIY Tools Craft 1000 DIY Tools | 4th
+| Relentless | Meister | DIY Tools Craft 3000 DIY Tools | 5th
+| Handmade | Resident | DIY Furniture Craft 5 DIY furniture | 1st
+| Emergent | Artisan | DIY Furniture Craft 50 DIY furniture | 2nd
+| Picky | Crafter | DIY Furniture Craft 200 DIY furniture | 3rd
+| Humbly Begun | Master Matriarch | DIY Furniture Craft 1000 DIY furniture | 4th
+| Destructive-Creative | King Queen | DIY Furniture Craft 3000 DIY furniture | 5th
+| Unique | Eccentric | Furniture Freshener Customize 5 pieces of furniture | 1st
+| Change-It-Up | Challenger | Furniture Freshener Customize 20 pieces of furniture | 2nd
+| Detail-Oriented | Engineer | Furniture Freshener Customize 50 pieces of furniture | 3rd
+| Mold-Breaking | Modder | Furniture Freshener Customize 100 pieces of furniture | 4th
+| Remodeling | Inspiration | Furniture Freshener Customize 200 pieces of furniture | 5th
+| Specific | Producer | Rough-hewn Chop down 20 trees | 1st
+| Aggressive | Problem Solver | Rough-hewn Chop down 100 trees | 2nd
+| Sharp | Guard | Rough-hewn Chop down 500 trees | 3rd
+| Pointy | Tack | Rough-hewn Chop down 2000 trees | 4th
+| Productive | Superhero | Rough-hewn Chop down 5000 trees | 5th
+| Ever-Improving | Test Chef | Writing a Cookbook? Learn 20 cooking recipes | 1st
+| Skilled | Cook | Writing a Cookbook? Learn 30 cooking recipes | 2nd
+| Homestyle | Chef | Writing a Cookbook? Learn 50 cooking recipes | 3rd
+| Scorching | Gourmet | Mmm-Mmm-Miles! Cook 5 food items | 1st
+| Sugary | Sweets | Mmm-Mmm-Miles! Cook 30 food items | 2nd
+| Spicy | Head Chef | Mmm-Mmm-Miles! Cook 100 food items | 3rd
+| Gourmet | Epicure | Mmm-Mmm-Miles! Cook 300 food items | 4th
+| Culinary | Glutton | Mmm-Mmm-Miles! Cook 500 food items | 5th
+| Rascally | Clown | Trashed Tools Break 1 tool | 1st
+| Overboard | Crusher | Trashed Tools Break 20 tools | 2nd
+| Rowdy | Punk | Trashed Tools Break 50 tools | 3rd
+| Rough-And-Tumble | Meanie | Trashed Tools Break 100 tools | 4th
+| Chaotic | Ruiner | Trashed Tools Break 200 tools | 5th
+| Sports-Minded | Muscle | Rock-Splitting Champ Get 8 items from 1 rock | 1st
+| Discovered | Fossil | Bona Fide Bone Finder! Find a Fossil | 1st
+| Anonymous | Something Or Other | Fossil Assessment Assess 5 Fossils | 1st
+| Ancient | Truth | Fossil Assessment Assess 30 Fossils | 2nd
+| History-Loving | Researcher | Fossil Assessment Assess 100 Fossils | 3rd
+| Evolving | Scatterbrain | Fossil Assessment Assess 300 Fossils | 4th
+| Historic | Discovery | Fossil Assessment Assess 500 Fossils | 5th
+| Rain-soaked | Gyroid | Nice to Meet You, Gyroid! Dig up a gyroid for the first time | 1st
+| Distinctive | Curator | Gyroid Getter Dig up 5 Gyroids | 1st
+| Whimsical | Statue | Gyroid Getter Dig up 15 Gyroids | 2nd
+| Novel | Symbol | Gyroid Getter Dig up 20 Gyroids | 3rd
+| Messy | Lawn Clippings | Greedy Weeder Sell 50 Weeds | 1st
+| Omnivorous | Custodian | Greedy Weeder Sell 200 Weeds | 2nd
+| Herbivorous | Sorter | Greedy Weeder Sell 1000 Weeds | 3rd
+| Vigorous | Sprout | Greedy Weeder Sell 2000 Weeds | 4th
+| Wild | Beast | Greedy Weeder Sell 3000 Weeds | 5th
+| Greenhouse | Flower | Flower Power Plant 10 Flowers | 1st
+| Thorny | Rose | Flower Power Plant 50 Flowers | 2nd
+| Heavenly | Rejuvenator | Flower Power Plant 100 Flowers | 3rd
+| Sweet-Smelling | Blossom | Flower Power Plant 200 Flowers | 4th
+| Gorgeous | Groom Bride | Flower Power Plant 300 Flowers | 5th
+| Refined | Caretaker | Flower Tender Water 10 Flowers | 1st
+| Detailed | Keeper | Flower Tender Water 50 Flowers | 2nd
+| Careful | Gardener | Flower Tender Water 100 Flowers | 3rd
+| Caretaking | Ringleader | Flower Tender Water 500 Flowers | 4th
+| Flower-Loving | Boss | Flower Tender Water 1000 Flowers | 5th
+| Outdoorsy | Defender | Tomorrow's Trees Today Plant 5 Trees | 1st
+| Organic | Dietitian | Tomorrow's Trees Today Plant 10 Trees | 2nd
+| Hay-Feverish | Sneezer | Tomorrow's Trees Today Plant 30 Trees | 3rd
+| Inexperienced | Observationist | Pick of the Bunch Sell 20 Fruit | 1st
+| Precocious | Bounty | Pick of the Bunch Sell 100 Fruit | 2nd
+| Seasonal | Tree | Pick of the Bunch Sell 500 Fruit | 3rd
+| Mature | Kind | Pick of the Bunch Sell 1000 Fruit | 4th
+| Rotten | Scent | Pick of the Bunch Sell 3000 Fruit | 5th
+| Twin's | Other Half | Fruit Roots Plant a Cherry | 1st
+| Total | Freshman | Fruit Roots Plant an Orange | 2nd
+| Unpearable | Pear | Fruit Roots Plant a Pear | 3rd
+| Plucky | Star | Fruit Roots Plant a Peach | 4th
+| Crisp | Mr. Popular Ms. Popular | Fruit Roots Plant an Apple | 5th
+| Tropically Grown | Coconut | Fruit Roots Plant a Coconut | 6th
+| Verdant | Wonder | Shrubbery Hubbubbery Plant 1 Shrub | 1st
+| Unrestrained | Sentinel | Shrubbery Hubbubbery Plant 5 Shrubs | 2nd
+| Surprising | Snake | Shrubbery Hubbubbery Plant 20 Shrubs | 3rd
+| Field-Fresh | Fertilizer | Sprout Out Loud Plant 5 Vegetables | 1st
+| Locally Sourced | Soil | Sprout Out Loud Plant 20 Vegetables | 2nd
+| Sustainable | Start | Sprout Out Loud Plant 50 Vegetables | 3rd
+| Hardworking | Days | Sprout Out Loud Plant 100 Vegetables | 4th
+| Green-Thumbed | Success | Sprout Out Loud Plant 200 Vegetables | 5th
+| Farming | Greenhorn | Executive Producer Harvest 10 Vegetables | 1st
+| Crop-tending | crops | Executive Producer Harvest 50 Vegetables | 2nd
+| Vibrant | Baby | Executive Producer Harvest 150 Vegetables | 3rd
+| Nurturing | Young'un | Executive Producer Harvest 500 Vegetables | 4th
+| Thriving | Populace | Executive Producer Harvest 1000 Vegetables | 5th
+| Shell-Grabbing | Shell Fan | Go Ahead. Be Shellfish! Sell 10 Seashells | 1st
+| Seashore | Seashell Seller | Go Ahead. Be Shellfish! Sell 50 Seashells | 2nd
+| Shifty | Shellector | Go Ahead. Be Shellfish! Sell 200 Seashells | 3rd
+| Over-Shelled | Shell Master | Go Ahead. Be Shellfish! Sell 500 Seashells | 4th
+| Shellfish | Shellaborator Shellarina | Go Ahead. Be Shellfish! Sell 1000 Seashells | 5th
+| Tidal | Season | Clam and Collected Dig up 5 Manila Clams | 1st
+| Ready | Coast Dweller | Clam and Collected Dig up 20 Manila Clams | 2nd
+| Buried | Genius | Clam and Collected Dig up 50 Manila Clams | 3rd
+| Rare | Prodigy | Clam and Collected Dig up 100 Manila Clams | 4th
+| Water's Edge | Mermaid | Clam and Collected Dig up 200 Manila Clams | 5th
+| Untossable | Trash | Trash Fishin' Fish up 3 pieces of trash | 1st
+| Eco-Friendly | Ecologist | Trash Fishin' Fish up 10 pieces of trash | 2nd
+| Waterway | Cleaner | Trash Fishin' Fish up 20 pieces of trash | 3rd
+| Mistakenly Caught | Fish | Cast Master Catch 10 fish in a row | 1st
+| Bait-Snatching | Frenzy | Cast Master Catch 50 fish in a row | 2nd
+| Wave-Tossed | Life-Form | Cast Master Catch 100 fish in a row | 3rd
+| One-Room | Loner | Dream House Build a house | 1st
+| Single-Occupant | Beginner | Dream House Get the first house upgrade | 2nd
+| Homey | Sentiment | Dream House Get the fourth house upgrade | 3rd
+| Second-Floor | Landlord | Dream House Get the fifth house upgrade | 4th
+| Basement | Backbone | Dream House Get the sixth house upgrade | 5th
+| Happy | Overachiever | Decorated Decorator Get S Rank on HHA | 1st
+| Interior | Sort | Hoard Reward Place 5 pieces of indoor furniture | 1st
+| Tentative | Remodeler | Hoard Reward Place 15 pieces of indoor furniture | 2nd
+| Comparative | Sundries Fan | Hoard Reward Place 30 pieces of indoor furniture | 3rd
+| Assumed | Appliance Fan | Hoard Reward Place 100 pieces of indoor furniture | 4th
+| Abounding | Interior-Design Fan | Hoard Reward Place 150 pieces of indoor furniture | 5th
+| Overstuffed | Stylist | Good Things in Store! Store 20 items | 1st
+| Partially Obscured | Talent | Good Things in Store! Store 50 items | 2nd
+| At-Capacity | Manager | Good Things in Store! Store 100 items | 3rd
+| Self-Possessed | Coordinator | Good Things in Store! Store 200 items | 4th
+| Invulnerable | Life Hacker | Good Things in Store! Store 300 items | 5th
+| Home | Transformer | Remarkable Remodeler Remodel the house 1 time | 1st
+| Dreamy | Dreamer | Remarkable Remodeler Remodel the house 3 times | 2nd
+| Quintessential | Space | Remarkable Remodeler Remodel the house 5 times | 3rd
+| Kindly | Standard | Smile Isle Fulfill 1 Request from other island residents | 1st
+| Reliable | Ally | Smile Isle Fulfill 10 Requests from other island residents | 2nd
+| Generous | Supervisor | Smile Isle Fulfill 50 Requests from other island residents | 3rd
+| Exalted | Savior | Smile Isle Fulfill 100 Requests from other island residents | 4th
+| Foolhardy | Hero Heroine | Smile Isle Fulfill 300 Requests from other island residents | 5th
+| Overacting | Neophyte | Reaction Ruler Learn 1 Reaction | 1st
+| Apprentice | Dancer | Reaction Ruler Learn 10 Reactions | 2nd
+| Dad-Joking | Semiprofessional | Reaction Ruler Learn 20 Reactions | 3rd
+| Solo | Comedian | Reaction Ruler Learn 30 Reactions | 4th
+| Super-Popular | Mega Star | Reaction Ruler Learn 42 Reactions | 5th
+| Photogenic | Photographer | Island Shutterbug Take a photo | 1st
+| Future | Traveler | Edit Credit Edit the player's passport | 1st
+| Smartphone | Savant | NookPhone Life Use the NookPhone 10 times | 1st
+| Digital-Age | Child | That's One Smart Phone Use the NookPhone 1000 times | 1st
+| Internet | Surfer | Shop to It Purchase 1 item from Nook Shopping | 1st
+| Connected | Reviewer | Shop to It Purchase 20 items from Nook Shopping | 2nd
+| Widely Accepted | Connector | Shop to It Purchase 50 items from Nook Shopping | 3rd
+| Disconnected | Worrywart | Shop to It Purchase 100 items from Nook Shopping | 4th
+| Always-On | Bigwig | Shop to It Purchase 200 items from Nook Shopping | 5th
+| Casual | Materialist | Growing Collection Add 100 items to the Nook Shopping Catalog | 1st
+| Curious | Force | Growing Collection Add 200 items to the Nook Shopping Catalog | 2nd
+| Greedy | Collector | Growing Collection Add 300 items to the Nook Shopping Catalog | 3rd
+| Materialistic | Avatar | Growing Collection Add 400 items to the Nook Shopping Catalog | 4th
+| Legendary | Walking Dictionary | Growing Collection Add 500 items to the Nook Shopping Catalog | 5th
+| So-Called | Ground Traveler | Nook Miles for Miles! Complete 5 Nook Miles+ goals | 1st
+| Novice | Rookie | Nook Miles for Miles! Complete 50 Nook Miles+ goals | 2nd
+| Wide-Ranging | Hobbyist | Nook Miles for Miles! Complete 200 Nook Miles+ goals | 3rd
+| Perfectionist | Go-Getter | Nook Miles for Miles! Complete 1000 Nook Miles+ goals | 4th
+| Year-Round | Dynamo | Nook Miles for Miles! Complete 3000 Nook Miles+ goals | 5th
+| Full-Fledged | Consumer | First-Time Buyer Buy an item | 1st
+| Down-And-Out | Eventuality | Seller of Unwanted Stuff Sell an item | 1st
+| Autonomous | Life | Moving Fees Paid! Pay off the first home loan | 1st
+| Invested | Shopaholic | Bell Ringer Spend 5000 Bells | 1st
+| Thrifty | Family Member | Bell Ringer Spend 50000 Bells | 2nd
+| Covetous | Personality | Bell Ringer Spend 500000 Bells | 3rd
+| Wasteful | Celebrity | Bell Ringer Spend 2000000 Bells | 4th
+| Name-Dropping | VIP | Bell Ringer Spend 5000000 Bells | 5th
+| Weekend | Stalkholder | Miles for Stalkholders Buy Turnips from Daisy Mae | 1st
+| Status-Minded | Speculator | Cornering the Stalk Market Make 1000 Bells of profit selling Turnips | 1st
+| Avaricious | Moneybags | Cornering the Stalk Market Make 10000 Bells of profit selling Turnips | 2nd
+| Upstart | Trader | Cornering the Stalk Market Make 100000 Bells of profit selling Turnips | 3rd
+| Worldwide | Bellionaire | Cornering the Stalk Market Make 1000000 Bells of profit selling Turnips | 4th
+| Shadowy | Fixer | Cornering the Stalk Market Make 10000000 Bells of profit selling Turnips | 5th
+| Responsible | Bill Payer | No More Loan Payments! Pay off the home loan for building a house | 1st
+| Rumormongering | Influencer | Bulletin-Board Benefit Write a post on the Bulletin Board | 1st
+| Art-School | Boy Girl | Popular Pen Pal Send 5 Letters | 1st
+| Science-y | Student | Popular Pen Pal Send 20 Letters | 2nd
+| Liberal-Arts | Poet | Popular Pen Pal Send 50 Letters | 3rd
+| Subculture | Denizen | Popular Pen Pal Send 100 Letters | 4th
+| Deadline | Writer | Popular Pen Pal Send 200 Letters | 5th
+| Tidy | Wild Child | Flea Flicker Catch 1 Flea | 1st
+| Highly Aware | Neatnik | Flea Flicker Catch 5 Fleas | 2nd
+| Fastidious | Character | Flea Flicker Catch 10 Fleas | 3rd
+| Shell-Less | Being | Cicada Memories Catch 1 Cicada shell | 1st
+| Accurate | Deadeye | Netting Better! Catch 5 Wasps in a row | 1st
+| Wild-Child | Troublemaker | Pit-y Party Plant a Pitfall seed | 1st
+| Teary-Eyed | Crybaby | Taking the Sting Out Get stung twice | 1st
+| Risen | Phoenix | Faint of Heart Faint | 1st
+| Trapped | Reckless One | Overcoming Pitfalls Fall into a Pitfall | 1st
+| Plausible | Fake | Faked Out! Buy a Forgery | 1st
+| Catchable | Klutz | Lost Treasure Shoot a Balloon over water | 1st
+| Easy-Breezy | Slingshot Ace | It's Raining Treasure! Pop 5 Balloons | 1st
+| Atmospheric | Floaty Thing | It's Raining Treasure! Pop 20 Balloons | 2nd
+| Restless | Hunter | It's Raining Treasure! Pop 50 Balloons | 3rd
+| Flying | Paradise | It's Raining Treasure! Pop 100 Balloons | 4th
+| Elusive | Vagabond | It's Raining Treasure! Pop 300 Balloons | 5th
+| Efficient | Partitioner | Fun with Fences Install 20 Fences | 1st
+| Cold-Sensitive | Sprite | Snowmaestro Build a perfect Snow Person 1 time | 1st
+| Snow | Angel | Snowmaestro Build a perfect Snow Person 10 times | 2nd
+| Cool | Imp | Snowmaestro Build a perfect Snow Person 20 times | 3rd
+| Late-Night | Meteorite | Wishes Come True Make 1 wishes on a shooting star | 1st
+| Wishful | Legend | Wishes Come True Make 30 wishes on a shooting star | 2nd
+| Overnight | Superstar | Wishes Come True Make 200 wishes on a shooting star | 3rd
+| Outdoor-Loving | Decorating Fiend | Exterior Decorator Place 10 pieces of outdoor furniture | 1st
+| Flapping | Flag Waver | (Island Name) Icons Change the Island's Flag | 1st
+| Humming | Musician | (Island Name) Icons Change the Island's tune | 2nd
+| Trailblazing | Runner | Island Designer Make a path | 1st
+| Swept-Away | Pioneer | Island Designer Make a river | 2nd
+| Cliffhanging | Creator | Island Designer Make a cliff | 3rd
+| Cowardly | Ghost | Wispy Island Secrets Encounter Wisp 1 time | 1st
+| Supernatural | Soul | Wispy Island Secrets Encounter Wisp 10 times | 2nd
+| Soulful | Soul Mate | Wispy Island Secrets Encounter Wisp 20 times | 3rd
+| Flightless | Fowl | Gulliver's Travails Encounter Gulliver 1 time | 1st
+| Perennial | Lost One | Gulliver's Travails Encounter Gulliver 10 times | 2nd
+| Off-Season | Migratory Bird | Gulliver's Travails Encounter Gulliver 20 times | 3rd
+| Fickle | Music-Lover | K.K. Mania Attend K.K.'s show 1 time | 1st
+| Covert | Supporter | K.K. Mania Attend K.K.'s show 10 times | 2nd
+| Regular | Fan | K.K. Mania Attend K.K.'s show 30 times | 3rd
+| The Definition of | Pop Star | K.K. Mania Attend K.K.'s show 60 times | 4th
+| Longtime | Follower | K.K. Mania Attend K.K.'s show 100 times | 5th
+| Shady | Seller | True Patron of the Arts Collect 1 Art piece | 1st
+| Discerning | Aficionado | True Patron of the Arts Collect 10 Art pieces | 2nd
+| Bold | Artistic Statement | True Patron of the Arts Collect 20 Art pieces | 3rd
+| Kind | Cynic | You Otter Know Meet Pascal once | 1st
+| Hungry | Philosopher | You Otter Know Meet Pascal 10 times | 2nd
+| Oceanic | Existentialist | You Otter Know Meet Pascal 20 times | 3rd
+| Sun-Kissed | Boater | Set Sail for Adventure Go on 3 Tours With Kapp'n | 1st
+| Household | Provider | Set Sail for Adventure Go on 10 Tours With Kapp'n | 2nd
+| Voyaging | Explorer | Set Sail for Adventure Go on 20 Tours With Kapp'n | 3rd
+| Family-Minded | Parent | Set Sail for Adventure Go on 30 Tours With Kapp'n | 4th
+| Impressive | Family | Set Sail for Adventure Go on 50 Tours With Kapp'n | 5th
+| Aromatic | Beans | Come Home to the Roost! Get coffee from Brewster 5 times | 1st
+| Caffeinated | Regular | Come Home to the Roost! Get coffee from Brewster 10 times | 2nd
+| Fragrant | Break | Come Home to the Roost! Get coffee from Brewster 20 times | 3rd
+| Rich | Blend | Come Home to the Roost! Get coffee from Brewster 30 times | 4th
+| Acidic | Barista | Come Home to the Roost! Get coffee from Brewster 50 times | 5th
+| Peppy | Kid | Stretch and Refresh! Participate in group stretching 3 times | 1st
+| Athletic | Fitness Fan | Stretch and Refresh! Participate in group stretching 10 times | 2nd
+| Sporty | Athlete | Stretch and Refresh! Participate in group stretching 20 times | 3rd
+| Peak-performing | Bodybuilder | Stretch and Refresh! Participate in group stretching 30 times | 4th
+| Stoic | Health Nut | Stretch and Refresh! Participate in group stretching 50 times | 5th
+| Chill | Organizer | Decorate a Hotel Room Decorate one guest room | 1st
+| Forward-Thinking | Interior Designer | Decorate a Hotel Room Decorate five guest rooms | 2nd
+| Cutting-Edge | Visionary | Decorate a Hotel Room Decorate twenty guest rooms | 3rd
+| Sincere | Guide | Take Tourists to the Hotel Show a lost tourist to the hotel | 1st
+| Caring | Navigator | Take Tourists to the Hotel Show five lost tourists to the hotel | 2nd
+| Charming | Concierge | Take Tourists to the Hotel Show ten lost tourists to the hotel | 3rd
+| Incoming | DIY Fanatic | DIY Goods Wanted! Fulfill 5 DIY requests | 1st
+| Returning | Craftsperson | DIY Goods Wanted! Fulfill 50 DIY requests | 2nd
+| Pensive | DIY Creator | DIY Goods Wanted! Fulfill 150 DIY requests | 3rd
+| Upbeat | Go-Getter Overseer | DIY Goods Wanted! Fulfill 300 DIY requests | 4th
+| Smooth-Sailing | Artificer | DIY Goods Wanted! Fulfill 500 DIY requests | 5th
+| Soothing | Pal | True Friends Befriend a villager | 1st
+| Friendly | Buddy | True Friends Befriend 2 villagers | 2nd
+| Friendship | Seeker | True Friends Befriend 3 villagers | 3rd
+| Untamed | Party Animal | Birthday Celebration Celebrate villager's birthday 1 time | 1st
+| Growing | Youth | Birthday Celebration Celebrate villager's birthday 10 times | 2nd
+| Grown | Adult | Birthday Celebration Celebrate villager's birthday 20 times | 3rd
+| Celebratory | Birthday Boy Birthday Girl | Happy Birthday! Play on the player's birthday | 1st
+| Spring-Born | Free Spirit | Fishing Tourney! Participate in the Spring Fishing Tourney | 1st
+| Summer-Born | Chiller | Fishing Tourney! Participate in the Summer Fishing Tourney | 2nd
+| Fall-Born | Free-Wheeler | Fishing Tourney! Participate in the Autumn Fishing Tourney | 3rd
+| Winter-Born | Overheater | Fishing Tourney! Participate in the Winter Fishing Tourney | 4th
+| Adolescent | Youngster | Bug-Off! Participate in the first Bug-Off. | 1st
+| Rebellious | Rebel | Bug-Off! Participate in the second Bug-Off. | 2nd
+| Solitary | Lone Wolf | Bug-Off! Participate in the third Bug-Off. | 3rd
+| Standoffish | Individual | Bug-Off! Participate in the fourth Bug-Off. | 4th
+| Countdown | Merrymaker | Countdown Celebration Celebrate the New Year | 1st
+| Trendy | Model | Making a Change Use a closet to change clothes | 1st
+| Aspiring | Artist | First Custom Design! Complete a custom design | 1st
+| Pro | Designer | Custom Design Pro! Complete a Custom Design with the upgraded app | 1st
+| Lucky | Type | Paydirt! Dig up buried treasure | 1st
+| Carefree | Figure | Shady Shakedown Obtain 1 furniture item by shaking trees | 1st
+| Jovial | Brute | Shady Shakedown Obtain 10 furniture items by shaking trees | 2nd
+| Spirited | Gifted One | Shady Shakedown Obtain 20 furniture items by shaking trees | 3rd
+| Factual | Outlaw | Shady Shakedown Obtain 50 furniture items by shaking trees | 4th
+| Inspirational | Statement | Shady Shakedown Obtain 100 furniture items by shaking a trees | 5th
+| Shining | Jewel | Golden Milestone Collect your first Golden Tool | 1st
+| Top-Notch | Luminary | Golden Milestone Collect your second Golden Tool | 2nd
+| Ultimate | Miracle | Golden Milestone Collect your third Golden Tool | 3rd
+| Royal | Prince Princess | Golden Milestone Collect your fourth Golden Tool | 4th
+| Glittering | Emperor Empress | Golden Milestone Collect your fifth Golden Tool | 5th
+| Radiant | Supreme Being | Golden Milestone Collect your sixth Golden Tool | 6th
+| Traveling | Person | Island and Yourland Visit another player's island | 1st
+| Occasional | Tourist | Island and Yourland Visit 5 other players' islands | 2nd
+| Global | Wanderer | Island and Yourland Visit 10 other players' islands | 3rd
+| Hospitable | Friend | Host the Most Have another player visit the island | 1st
+| Lonely | Chum | Host the Most Have 5 other players visit the island | 2nd
+| Well-Known | Partier | Host the Most Have 10 other players visit the island | 3rd
+| Self-Paced | Chill Soul | Active Island Resident Be active for 3 days on the island | 1st
+| Active | Specialist | Active Island Resident Be active for 20 days on the island | 2nd
+| Sleepless | Adventurer | Active Island Resident Be active for 50 days on the island | 3rd
+| Nicknamed | Gamer | Active Island Resident Be active for 100 days on the island | 4th
+| Ready-Made | MVP | Active Island Resident Be active for 300 days on the island | 5th
+
+## Notes
+- ↑ Only if a dream has been uploaded
+
+## Trivia
+- The longest title is "Destructive-Creative Interior-Design Fan".
+- The shortest titles are 5 characters; any 3-letter starting keyword + "pa" or "ma".
+
+## References
+- ↑ @doubutsuno_mori on X (formerly Twitter) (October 2, 2020). Archived from the original on April 26, 2022. Retrieved October 2, 2020.
+| Gameplay elements
+
+| Player | Player; Mayor; Catalog; Catch quotes; Hairstyle; Passport; Pockets; Photo; Reaction; Reputation; Resident Representative; Skin tone; Tool; Town Pass Card |
+| Town | Town/island; Hemisphere; Amenities; Animal tracks; Rebuild the town; Acres; Objects; Public works projects; Town fund; Town initiative; Town ordinance; Lost and found; Group
+| Life | House; Happy Home Academy; Balloon; Event; Fêng shui; Home loan; Letter; Luck; NookPhone; Savings
+| Activities | Badges; Bug catching; Constellation; Designing; Fishing; Mystery Island Tour; Stalk Market; Swimming; Tour (Tortimer Island)
+| Character AI | Villager; Starting villager; Special character; Catchphrase; Compatibility; Conversation; Drama; Friendship; Hobbies; Nickname; Personality; Scrapbook Memory; Star sign
+| Minigames | NES games; Doubutsu no Mori e+: Doubutsu-tachi to Asobou!; Desert Island Escape; Animal Crossing Puzzle League
+| Currencies | Bells; Caps; Leaf Tickets; Leaf Tokens; Hotel Tickets; Medals; MEOW Coupons; Nook Miles; Play Coins; Poki; Vouchers
+| Vehicles | Bus; Camper; RV; Taxi; Train; Transportation
+| Cheating | Cheating device; Glitch; Gameplay modification; Seeds; Time travel
+| Other | Fourth Wall; NookLink; QR code; Reset; Secret Code; Transfer
+| Multiplayer • Situations • Category
+| Animal Crossing: New Horizons
+
+| DLC | Distributed items; Happy Home Paradise; Nintendo Switch 2 Edition |
+| New special characters | C.J.; Daisy Mae; Flick; Gullivarrr; Orville; Wilbur; List of special characters
+| New villagers | Audie; Cephalobot; Cyd; Dom; Ione; Judy; Marlo; Megan; Mineru; Petri; Quinn; Raymond; Reneigh; Sasha; Sherb; Shino; Tiansheng; Tulin; List of villagers
+| Locations | Able Sisters; Airport; Boat tour; Bulletin board; Campsite; Farway Museum; Happy Home Academy; Harv's Island; Hotel; Island; Jolly Redd's Treasure Trawler; Museum; Mystery Island Tour; Nook's Cranny; Player house; Resident Services; The Roost; Villager house
+| Geography, flora, & structures | Acre; Beach; Bridge; Flower; Incline; Pier; Plaza; Pond; River; Rock; Tree; Waterfall; Weed
+| Events | Nook Shopping seasonal event; Birthday; Bug-Off; Bunny Day; Countdown; Festivale; Fireworks Show; Fishing Tourney; Halloween; International Museum Day; Lunar New Year; May Day; Nature Day; New Year's Day; Setsubun; Shamrock Day; Toy Day; Turkey Day; Valentine's Day; Wedding Season
+| New gameplay elements | Critterpedia; DIY; DIY recipes; Hemisphere; Island Designer Construction Permit; Island Life 101; Nook Miles; NookPhone; Passport; Poki; Prologue; Rescue Service; Resident Representative; Slumber Island
+| Item lists | Furniture; Housewares; Miscellaneous; Wall-mounted; Ceiling decor; Wallpaper; Flooring; Rugs; Clothing; Tops; Bottoms; Dress-Up; Headwear; Shoes; Socks; Accessories; Bags; Umbrellas; Bugs; Fish; Sea creatures; Art; forgeries; Gyroids; Fossils; Tools and handheld items; Distributed items; Misc. items; All items
+| Other pages | Animal Crossing: New Horizons Island Transfer Tool; Island backup; NookLink; Nintendo Switch; Prerelease and unused content; Animal Crossing: New Horizons Aquarium Tour
+| Related media | Atsumare Dōbutsu no Mori: Original Soundtrack; Atsumare Dōbutsu no Mori: Original Soundtrack 2; Atsumare Dōbutsu no Mori: Totakeke Music Instrumental Selection; NookTails; Assemble! Animal Crossing: News from the Carefree Island; Animal Crossing: New Horizons - Deserted Island Diary; Atsumare Doubutsu no Mori: Minna to Tsukuru Shima Seikatsu; Animal Crossing: The Bestest Island; Putchigumi Besuto! Atsumare Doubutsu no Mori: Fuwafuwa Shima
+| Update history
+
+| | 1.1
+| | 1.2
+| | 1.3
+| | 1.4
+| | 1.5
+| | 1.6
+| | 1.7
+| | 1.8
+| | 1.9
+| | 1.10
+| | 1.11
+| | 2.0
+| | 3.0
+| Category
+
+Retrieved from "https://nookipedia.com/w/index.php?title=Passport&oldid=1256260"

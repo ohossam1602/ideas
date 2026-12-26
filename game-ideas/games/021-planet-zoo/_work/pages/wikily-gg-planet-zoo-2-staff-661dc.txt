@@ -1,0 +1,58 @@
+ADDRESS: https://wikily.gg/planet-zoo-2/staff
+READ ON: 2026-12-25
+
+# Staff Types, Salaries and Training | Planet Zoo 2 WikiWikilyWikily
+
+# Staff
+
+Every staff type with salary range by training level, training costs, duties and the buildings they use.
+
+6 staff types
+
+5 training levels
+
+## Staff types
+
+CaretakerEducatorKeeperMechanicVendorVet
+
+## Salary and training costs
+
+Values on Medium difficulty. Salary is set within the range of the staff member's training level.
+| Staff | Salary as Trainee | Salary as Master | Training to Master
+| Educator | $2,700 to $3,300 | $8,100 to $9,900 | $2,700
+| Keeper | $2,700 to $3,300 | $8,100 to $9,900 | $2,700
+| Vet | $2,700 to $3,300 | $8,100 to $9,900 | $2,700
+| Mechanic | $1,215 to $1,485 | $2,835 to $3,465 | $990
+
+| Caretaker | $540 to $660 | $1,080 to $1,320 | $390
+| Vendor | $540 to $660 | $1,080 to $1,320 | $390
+
+## Training levels
+
+All staff join the zoo at one star and can be trained up to five stars. Training is paid once per level and takes effect the next time the staff member rests in a Staff Room. Trained staff complete tasks more quickly, are happier and expect a higher salary.
+| Stars | Training level
+| 1 | Trainee
+| 2 | Capable
+| 3 | Skilled
+| 4 | Expert
+
+| 5 | Master
+
+## Staff Room perks
+
+Perks are set per Staff Room, have a running cost and boost the staff who rest there.
+| Perk | Effect
+| Staff Healthcare | Staff will be more resilient against being overworked
+| Social Club | Staff members with this perk gain happiness faster
+| Learning Resources | While resting in the staff room, staff will learn more about their job, bringing their training date forward
+| Staff PR Course | Vendors with this perk will make the guests they interact with even happier
+
+| Rec Room | Staff resting here will recover energy slightly faster
+
+## Work zones, needs and rehiring
+
+A work zone is a set of facilities assigned to staff to limit where they work. Staff use the facilities in their work zone and go outside it only for a facility it does not have. A work zone can hold habitats, aquariums, exhibits, shops (including custom souvenir shops and restaurants), staff facilities, transport ride stations, power systems, water treatment, ATMs and toilets.
+
+Staff energy drops over time and faster under a heavy workload, and comes back while resting in a Staff Room. Pay and attractive scenery around their work keep staff happy; unhappy staff quit. Rehiring a quitting staff member costs one year of pay at their pay level.
+
+Join the creator communityThe people who build the Planet Zoo 2 wiki are on our Discord. Ask questions, suggest pages or help build it with us.Join Discord (opens Discord in a new tab)

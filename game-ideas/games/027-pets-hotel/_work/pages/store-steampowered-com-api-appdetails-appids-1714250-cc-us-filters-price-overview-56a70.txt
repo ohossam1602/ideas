@@ -1,0 +1,18 @@
+ADDRESS: https://store.steampowered.com/api/appdetails?appids=1714250&cc=us&filters=price_overview
+READ ON: 2026-12-25
+
+{
+ "1714250": {
+  "success": true,
+  "data": {
+   "price_overview": {
+    "currency": "USD",
+    "initial": 1799,
+    "final": 251,
+    "discount_percent": 86,
+    "initial_formatted": "$17.99",
+    "final_formatted": "$2.51"
+   }
+  }
+ }
+}

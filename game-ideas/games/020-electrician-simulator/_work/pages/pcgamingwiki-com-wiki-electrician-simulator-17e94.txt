@@ -1,0 +1,195 @@
+ADDRESS: https://www.pcgamingwiki.com/wiki/Electrician_Simulator
+READ ON: 2026-12-25
+
+# Electrician Simulator
+
+- Page
+- Discussion
+- Read
+- View source
+- View history
+
+# Electrician Simulator
+
+From PCGamingWiki, the wiki about fixing PC games
+
+This page is a stub: it lacks content and/or basic article components. You can help to expand this page by adding an image or additional information.
+
+Electrician Simulator
+
+| Developers
+| | Take IT Studio!
+| Publishers
+| | Gaming Factory
+| | Ultimate Games
+| Engines
+| | Unity
+| Release dates
+| Windows | September 21, 2022
+| Reception
+| Metacritic | 60
+
+| ## Contents; 1 Availability; 1.1 Version differences; 2 Monetization; 2.1 DLC and expansion packs; 3 Game data; 3.1 Configuration file(s) location; 3.2 Save game data location; 3.3 Save game cloud syncing; 4 Video; 5 Input; 6 Audio; 6.1 Localizations; 7 Other information; 7.1 API; 8 System requirements; 9 Notes; 10 References
+
+General information
+
+GOG.com Community Discussions
+
+GOG.com Support Page
+
+Steam Community Discussions
+
+## Availability
+| Source | DRM | Notes | Keys | OS
+| GOG.com | | Complete edition also available. | |
+| Steam | | Complete edition also available. | |
+| Epic Games Store | | Complete edition also available. | |
+| Humble Store | | | |
+
+### Version differences
+
+The Complete edition includes the base game and the Smart Devices DLC.
+
+## Monetization
+
+### DLC and expansion packs
+| Name | Notes |
+| Smart Devices | |
+
+## Game data
+
+### Configuration file(s) location
+| System | Location
+| Windows | HKEY_CURRENT_USER\Software\Take IT Studio!\Electrician\
+| Steam Play (Linux) | <SteamLibrary-folder>/steamapps/compatdata/1080020/pfx/[Note 1]
+
+### Save game data location
+| System | Location
+| Windows | %USERPROFILE%\AppData\LocalLow\Take IT Studio!\Electrician\<user-id>\
+| Steam Play (Linux) | <SteamLibrary-folder>/steamapps/compatdata/1080020/pfx/[Note 1]
+
+### Save game cloud syncing
+| System | Native | Notes
+| Epic Games Launcher | |
+| GOG Galaxy | |
+| Steam Cloud | |
+
+## Video
+| Graphics feature | State | Notes
+| Widescreen resolution | |
+| Multi-monitor | |
+| Ultra-widescreen | |
+| 4K Ultra HD | |
+| Field of view (FOV) | | Range: 60–90.
+| Windowed | |
+| Borderless fullscreen windowed | | Enable windowed mode and use the -popupwindow parameter (or see the glossary page).
+| Anisotropic filtering (AF) | | Anisotropic Quality toggleable between "Yes" and "No".
+| Anti-aliasing (AA) | | Options: "None", "FXAA", "TAA", and "SMAA".
+| Vertical sync (Vsync) | |
+| 60 FPS and 120+ FPS | | FPS Limit options: "30", "60", "120", "144", and "Unlimited".
+| High dynamic range display (HDR) | |
+| Color blind mode | | See the glossary page for potential alternatives.
+
+The game engine may allow for manual configuration of the game via its variables. See the Unity page for more details.
+
+## Input
+| Keyboard and mouse | State | Notes
+| Remapping | |
+| Mouse sensitivity | | Affects both mouse and controller.
+| Mouse acceleration | |
+| Mouse input in menus | |
+| Keyboard and mouse prompts | |
+| Mouse Y-axis inversion | | Affects both mouse and controller.
+| Controller | |
+| Controller support | |
+| Full controller support | | Keyboard needed for some interactions.
+| Controller remapping | |
+| Controller sensitivity | | Affects both mouse and controller.
+| Controller Y-axis inversion | | Affects both mouse and controller.
+| Controller types | |
+| XInput-compatible controllers | |
+| Xbox button prompts | |
+| Impulse Trigger support | |
+| DirectInput-compatible controllers | |
+| Directinput button prompts | |
+| PlayStation controllers | |
+| PlayStation button prompts | |
+| Motion sensors support | |
+| Light bar support | |
+| Adaptive trigger support | |
+| DualSense haptic feedback support | |
+| Connection modes |
+| Nintendo controllers | |
+| Nintendo button prompts | |
+| Face button layout support | |
+| Motion sensors support | |
+| Connection modes |
+| Other controller(s) | |
+| Peripheral devices support | |
+| Additional button prompts | |
+| Additional information | |
+| Controller hotplugging | |
+| Input prompt override | |
+| Haptic feedback | |
+| Simultaneous controller+KB/M | |
+
+## Audio
+| Audio feature | State | Notes
+| Separate volume controls | | "Music", "Sound", and "Ambient".
+| Surround sound | |
+| Subtitles | |
+| Closed captions | |
+| Mute on focus lost | |
+| Royalty free audio | |
+
+### Localizations
+| Language | UI | Audio | Sub | Notes
+| English | | | |
+| Simplified Chinese | | | |
+| Traditional Chinese | | | |
+| French | | | |
+| German | | | |
+| Italian | | | |
+| Japanese | | | |
+| Polish | | | |
+| Brazilian Portuguese | | | |
+| Russian | | | |
+| Spanish | | | |
+| Latin American Spanish | | | |
+| Turkish | | | |
+| Vietnamese | | | |
+
+## Other information
+
+### API
+| Executable | 32-bit | 64-bit | Notes
+| Windows | | |
+
+## System requirements
+| Windows
+| | Minimum | Recommended
+| Operating system (OS) | 10 | 10
+| Processor (CPU) | Intel Core i5-8400 Ryzen 5 1600 | Ryzen 5 1600
+| System memory (RAM) | 8 GB | 16 GB
+| Storage drive (HDD/SSD) | 4 GB | 4 GB
+| Video card (GPU) | NVIDIA GeForce GTX 970 AMD Radeon RX 580 DirectX 9.0c compatible | NVIDIA GeForce GTX 1060 6GB DirectX 9.0c compatible
+
+A 64-bit operating system is required.
+
+A 64-bit system is required.
+
+## Notes
+- ↑ 1.0 1.1 Notes regarding Steam Play (Linux) data:
+- File/folder structure within this directory reflects the path(s) listed for Windows and/or Steam game data.
+- Games with Steam Cloud support may also store data in ~/.steam/steam/userdata/<user-id>/1080020/.
+- Use Wine's registry editor to access any Windows registry paths.
+- The app ID (1080020) may differ in some cases.
+- Treat backslashes as forward slashes.
+- See the glossary page for details on Windows data paths.
+
+## References
+
+Categories:
+- Stubs
+- Windows
+- Games

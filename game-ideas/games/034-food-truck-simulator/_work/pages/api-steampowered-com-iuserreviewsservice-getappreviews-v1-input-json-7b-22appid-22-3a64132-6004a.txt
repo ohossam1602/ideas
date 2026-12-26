@@ -1,0 +1,45 @@
+ADDRESS: https://api.steampowered.com/IUserReviewsService/GetAppReviews/v1/?input_json=%7B%22appid%22%3A641320%2C%22filter%22%3A0%2C%22languages%22%3A%5B%22all%22%5D%2C%22day_range%22%3A0%2C%22review_type%22%3A0%2C%22purchase_type%22%3A1%2C%22num_per_page%22%3A1%2C%22cursor%22%3A%22%2A%22%7D
+READ ON: 2026-12-25
+
+{
+ "response": {
+  "query_summary": {
+   "num_reviews": 1,
+   "review_score": 8,
+   "review_score_desc": "Very Positive",
+   "total_positive": 16808,
+   "total_negative": 3053,
+   "total_reviews": 19861
+  },
+  "reviews": [
+   {
+    "recommendationid": "104795087",
+    "author": {
+     "steamid": "76561198418116363",
+     "num_reviews": 2,
+     "playtime_forever": 332,
+     "playtime_last_two_weeks": 0,
+     "playtime_at_review": 315,
+     "last_played": 1719163536
+    },
+    "language": "schinese",
+    "review": "玩了好一段时间了，虽然明白是厨房模拟器，但是做出来的食物无法与别人分享总归是一件憾事，耗时耗力制作出来的游戏作品及精力无法被简单反馈的几个金币满足\n玩久了就会开始胡思乱想，电梯的另一边是什么样的情况呢？食客们会喜欢我做的菜吗？他们吃饭的时候会说什么呢？又或者，他们会是人类吗？\n我好孤独啊，我好像被囚禁在这个厨房里了，虽然表面看我是一个有正当职业的厨师\n\n“叮~”，菜做好了，我一如既往按下了上菜铃，运菜梯门缓缓打开，我按下W键冲了进去，上面会有什么呢？等等他们会不会被我吓到？哈哈。等等！如果电梯出问题了，我被卡住了怎么办？……如果他们不允许我跑出来怎么办？\n\n恍惚间，电梯到了，突然觥筹交错的席间安静了下来，所有人的眼睛都齐刷刷地盯向电梯口，梯门打开——\n嘿！想什么呢，只是一道烘烤鳟鱼罢了！\n空气中像是有人按下了重启按钮，谈笑声又回荡在席间\n\n对啊，空气墙，我永远都出不去\n教我做菜的是一个男人，收音机里放的是人声，电脑里有人的照片，我走到窗户前，却一个人都没看见",
+    "timestamp_created": 1638249408,
+    "timestamp_updated": 1638249408,
+    "voted_up": true,
+    "votes_up": 253,
+    "votes_funny": 30,
+    "weighted_vote_score": 0.9563614726066589,
+    "comment_count": 1,
+    "steam_purchase": true,
+    "received_for_free": false,
+    "written_during_early_access": false,
+    "primarily_steam_deck": false,
+    "refunded": false
+   }
+  ],
+  "cursor": "AoMFQFQ326AAAAAFP+6agmAAAAB/vOGPAw==",
+  "day_range_used": 0,
+  "total_matching": 19862
+ }
+}

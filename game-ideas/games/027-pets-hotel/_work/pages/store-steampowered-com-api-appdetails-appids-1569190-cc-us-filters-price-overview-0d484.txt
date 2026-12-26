@@ -1,0 +1,18 @@
+ADDRESS: https://store.steampowered.com/api/appdetails?appids=1569190&cc=us&filters=price_overview
+READ ON: 2026-12-25
+
+{
+ "1569190": {
+  "success": true,
+  "data": {
+   "price_overview": {
+    "currency": "USD",
+    "initial": 1499,
+    "final": 449,
+    "discount_percent": 70,
+    "initial_formatted": "$14.99",
+    "final_formatted": "$4.49"
+   }
+  }
+ }
+}

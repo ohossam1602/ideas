@@ -1,0 +1,6 @@
+@@@FILE 01-gameplay.md
+@@@OLD
+the notice "Muffin doesn't look too good",
+@@@NEW
+the notice "Toffy doesn't look too good" (picture `080-medical-chart-symptoms.jpg`),
+@@@END

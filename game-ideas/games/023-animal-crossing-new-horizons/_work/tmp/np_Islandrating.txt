@@ -1,0 +1,13 @@
+     ?  og:image  ->  https://dodo.ac/np/images/c/c8/NH_2_Star_Rating.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_2_Star_Rating.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:PG_Need_More_Trees.png
+   200  -  ->  https://dodo.ac/np/images/9/96/PG_Need_More_Trees.png
+    32  -  ->  https://dodo.ac/np/images/9/91/Isabelle_NH_Character_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Joan_Mention.jpg
+   250  -  ->  https://dodo.ac/np/images/e/e9/NH_Joan_Mention.jpg
+    32  -  ->  https://dodo.ac/np/images/2/25/Leif_NH_Character_Icon.png
+    36  -  ->  https://dodo.ac/np/images/1/1b/Take_a_Picture_NH_Reaction_Icon.png
+    60  -  ->  https://dodo.ac/np/images/d/dd/Player_1_NH.png
+    88  Creative Commons Attribution-ShareAlike 4.0 International  ->  https://dodo.ac/np/images/cc-by-sa.png
+    88  Powered by MediaWiki  ->  https://dodo.ac/np/images/poweredby_mediawiki.png
+[12 pictures; fetch good ones with: gm add NNN https://nookipedia.com/wiki/Island_rating ADDRESS ...]

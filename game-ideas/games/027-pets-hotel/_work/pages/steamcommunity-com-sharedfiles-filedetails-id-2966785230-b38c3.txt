@@ -1,0 +1,90 @@
+ADDRESS: https://steamcommunity.com/sharedfiles/filedetails/?id=2966785230
+READ ON: 2026-12-25
+
+# Steam Community :: Guide :: Розташування сейвів\Where to find saves
+
+Store Page
+
+Pets Hotel
+
+All Discussions Screenshots Artwork Broadcasts Videos News Guides Reviews
+
+### Pets Hotel
+
+Store Page
+
+Pets Hotel > Guides > YoBa's Guides
+
+This item has been removed from the community because it violates Steam Community & Content Guidelines. It is only visible to you. If you believe your item has been removed by mistake, please contact Steam Support.
+
+This item is incompatible with Pets Hotel. Please see the instructions page for reasons why this item might not work within Pets Hotel.
+
+Not enough ratings
+
+Розташування сейвів\Where to find saves
+
+By YoBa
+
+На жаль гра не підтримує Steam Cloud і моїм здивуванням було що сейвів немає ні в "Документах", ні в теках з грою. Тому якщо у Вас два ПК в різних місцях, продовжити з останнього сейву просто так не вийде. Погугливши, знайшов тільки один рандомний пост від розробника гри. Що ж, шлях до сейвів:
+
+C:\Користувачі\Ім'я користувача\AppData\LocalLow\GameVenture Studio\Pets Hotel
+
+Звісно треба увімкнути відображення системних тек або просто зайти за прямим посиланням. Приємної гри!
+
+English:
+Unfortunately, Pets Hotel doesn't support Steam Cloud and I was surprised that there are no saves in "Documents" or in the folders with game. Therefore, if you have two PC's in different places, you simply cannot continue with yours last saves. After searching, I found only one random post from the game developer. Well, the path to saves:
+
+C:\Users\User\AppData\LocalLow\GameVenture Studio\Pets Hotel
+
+1
+
+1
+
+Award
+
+Favorite
+
+Favorited
+
+Unfavorite
+
+Share
+
+This item has been added to your Favorites.
+
+Created by
+
+YoBa
+Offline
+
+Category: Modding or Configuration
+
+Languages: Ukrainian
+
+Posted
+
+Updated
+
+24 Apr, 2023 @ 11:47am
+
+24 Apr, 2023 @ 11:48am
+| 71 | Unique Visitors
+| 1 | Current Favorites
+
+Guide Index
+
+Overview
+
+Посібники
+
+Comments
+
+Посібники
+
+Посібники
+
+Share to your Steam activity feed
+
+You need to sign in or create an account to do that.
+
+Sign In Create an Account Cancel

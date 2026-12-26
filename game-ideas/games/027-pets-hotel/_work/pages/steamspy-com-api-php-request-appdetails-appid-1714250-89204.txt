@@ -1,0 +1,46 @@
+ADDRESS: https://steamspy.com/api.php?request=appdetails&appid=1714250
+READ ON: 2026-12-25
+
+{
+ "appid": 1714250,
+ "name": "Pets Hotel",
+ "developer": "Games Incubator",
+ "publisher": "Games Incubator, PlayWay S.A.",
+ "score_rank": 59,
+ "positive": 253,
+ "negative": 69,
+ "userscore": 78,
+ "owners": "20,000 .. 50,000",
+ "average_forever": 109,
+ "average_2weeks": 0,
+ "median_forever": 109,
+ "median_2weeks": 0,
+ "price": "251",
+ "initialprice": "1799",
+ "discount": "86",
+ "ccu": 5,
+ "languages": "English, French, Italian, German, Spanish - Spain, Japanese, Korean, Polish, Russian, Simplified Chinese, Traditional Chinese, Turkish, Portuguese - Brazil",
+ "genre": "Indie, Simulation",
+ "tags": {
+  "Simulation": 205,
+  "Education": 172,
+  "Sandbox": 169,
+  "Immersive Sim": 159,
+  "3D": 156,
+  "Colorful": 145,
+  "Dogs": 142,
+  "Cute": 140,
+  "First-Person": 131,
+  "Family Friendly": 117,
+  "Funny": 103,
+  "Nature": 103,
+  "Relaxing": 90,
+  "Base-Building": 74,
+  "Character Customization": 61,
+  "Choices Matter": 43,
+  "Cats": 42,
+  "Singleplayer": 28,
+  "Indie": 20,
+  "Animals": 7
+ }
+}

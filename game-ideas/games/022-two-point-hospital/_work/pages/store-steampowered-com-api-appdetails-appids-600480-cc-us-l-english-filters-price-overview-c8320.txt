@@ -1,0 +1,18 @@
+ADDRESS: https://store.steampowered.com/api/appdetails?appids=600480&cc=us&l=english&filters=price_overview
+READ ON: 2026-12-25
+
+{
+ "600480": {
+  "success": true,
+  "data": {
+   "price_overview": {
+    "currency": "USD",
+    "initial": 2499,
+    "final": 749,
+    "discount_percent": 70,
+    "initial_formatted": "$24.99",
+    "final_formatted": "$7.49"
+   }
+  }
+ }
+}

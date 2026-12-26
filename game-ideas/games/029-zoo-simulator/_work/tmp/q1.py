@@ -1,0 +1,6 @@
+exec(open('tmp/kwc.py',encoding='utf-8').read())
+show('neglect/taken away', r'neglect|taken away|take[ns]? away|забира|отбира|wegge|abholen|retir|quitan|llevan|enlev')
+show('tutorial hour', r'(entire|first|whole)[^.]{0,20}hour|hour[^.]{0,30}tutorial|tutorial[^.]{0,40}hour')
+show('11 hours', r'11 hours|11 часов|11 Stunden')
+show('toys', r'\btoys?\b|spielzeug|игрушк|juguete|brinqued|jouet|zabawk')
+show('traits', r'\btraits?\b|personalit|eigenschaft|характер|черт')

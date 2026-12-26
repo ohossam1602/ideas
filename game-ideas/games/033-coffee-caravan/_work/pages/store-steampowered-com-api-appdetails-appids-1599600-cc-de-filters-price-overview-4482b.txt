@@ -1,0 +1,18 @@
+ADDRESS: https://store.steampowered.com/api/appdetails?appids=1599600&cc=de&filters=price_overview
+READ ON: 2026-12-25
+
+{
+ "1599600": {
+  "success": true,
+  "data": {
+   "price_overview": {
+    "currency": "EUR",
+    "initial": 1950,
+    "final": 487,
+    "discount_percent": 75,
+    "initial_formatted": "19,50€",
+    "final_formatted": "4,87€"
+   }
+  }
+ }
+}

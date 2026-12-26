@@ -1,0 +1,2066 @@
+     ?  og:image  ->  https://dodo.ac/np/static/wikilogo.png
+    32  -  ->  https://dodo.ac/np/images/c/c6/Axe_NH_Inv_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Logo_English.png
+   176  International logo  ->  https://dodo.ac/np/images/5/52/NH_Logo_English.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Logo_Japanese.png
+   250  Japanese logo  ->  https://dodo.ac/np/images/0/02/NH_Logo_Japanese.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Logo_Korean.png
+   213  Korean logo  ->  https://dodo.ac/np/images/c/cd/NH_Logo_Korean.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Logo_Traditional_Chinese.png
+   250  Traditional Chinese logo  ->  https://dodo.ac/np/images/3/36/NH_Logo_Traditional_Chinese.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Logo_Simplified_Chinese.png
+   250  Simplified Chinese logo  ->  https://dodo.ac/np/images/9/9f/NH_Logo_Simplified_Chinese.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Box_NA.png
+   111  American/Latin American/Southeast Asian box art  ->  https://dodo.ac/np/images/7/76/NH_Box_NA.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Box_Canada.png
+   111  Canadian box art  ->  https://dodo.ac/np/images/c/ce/NH_Box_Canada.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Box_Mexico.png
+   111  Mexican box art  ->  https://dodo.ac/np/images/e/e1/NH_Box_Mexico.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Box_Brazil.png
+   111  Brazilian box art  ->  https://dodo.ac/np/images/6/65/NH_Box_Brazil.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Box_Europe.png
+   111  European box art  ->  https://dodo.ac/np/images/1/1f/NH_Box_Europe.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Box_Netherlands.png
+   111  Dutch box art  ->  https://dodo.ac/np/images/8/83/NH_Box_Netherlands.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Box_Germany.png
+   111  German box art  ->  https://dodo.ac/np/images/e/e5/NH_Box_Germany.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Box_Germany_2025.png
+   111  German box art (2025 print)  ->  https://dodo.ac/np/images/0/02/NH_Box_Germany_2025.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Box_Russia.jpg
+   111  Russian box art  ->  https://dodo.ac/np/images/8/85/NH_Box_Russia.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Box_Australia.png
+   110  Australian box art  ->  https://dodo.ac/np/images/d/d2/NH_Box_Australia.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Box_South_Africa.png
+   111  South African box art  ->  https://dodo.ac/np/images/5/5d/NH_Box_South_Africa.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Box_Saudi_Arabia_EU.png
+   111  Saudi Arabian box art (NOE print)  ->  https://dodo.ac/np/images/4/49/NH_Box_Saudi_Arabia_EU.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Box_Saudi_Arabia.png
+   112  Saudi Arabian box art (NCL print)  ->  https://dodo.ac/np/images/9/97/NH_Box_Saudi_Arabia.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Box_United_Arab_Emirates.png
+   111  United Arab Emirates box art  ->  https://dodo.ac/np/images/0/05/NH_Box_United_Arab_Emirates.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Box_Japan.png
+   111  Japanese box art  ->  https://dodo.ac/np/images/c/c2/NH_Box_Japan.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Box_Korea.png
+   111  Korean box art  ->  https://dodo.ac/np/images/c/ca/NH_Box_Korea.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Box_Hong_Kong-Taiwan.png
+   111  Hong Kong/Taiwanese box art  ->  https://dodo.ac/np/images/d/de/NH_Box_Hong_Kong-Taiwan.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Game_Card.png
+   120  North American Game Card  ->  https://dodo.ac/np/images/9/97/NH_Game_Card.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Player_1_NH.png
+    68  -  ->  https://dodo.ac/np/images/d/dd/Player_1_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Player_2_NH.png
+    79  -  ->  https://dodo.ac/np/images/7/76/Player_2_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Player_3_NH.png
+   119  A player catching a black bass with a fishing rod  ->  https://dodo.ac/np/images/0/0d/Player_3_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Player_4_NH.png
+   103  A player with a flimsy axe next to a tree stump  ->  https://dodo.ac/np/images/e/e4/Player_4_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Player_5_NH.png
+    68  -  ->  https://dodo.ac/np/images/1/17/Player_5_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Player_6_NH.png
+    68  -  ->  https://dodo.ac/np/images/3/35/Player_6_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Player_7_NH.png
+   120  A player catching a common bluebottle with an outdoorsy net  ->  https://dodo.ac/np/images/f/f1/Player_7_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Player_8_NH.png
+   100  A player watering a red-hyacinth plant with a colorful watering can  ->  https://dodo.ac/np/images/2/2d/Player_8_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Player_9_NH.png
+    77  A player carrying an apple and pear  ->  https://dodo.ac/np/images/a/aa/Player_9_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Player_10_NH.png
+    88  A player using a NookPhone  ->  https://dodo.ac/np/images/1/11/Player_10_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Player_Wand_NH.png
+   106  A player using a star wand  ->  https://dodo.ac/np/images/d/d1/Player_Wand_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Player_NH_11.png
+   100  A player holding a colorful net  ->  https://dodo.ac/np/images/2/2d/Player_NH_11.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Player_NH_12.png
+    90  A player alongside a shell wreath, summer shell, and hermit crab  ->  https://dodo.ac/np/images/c/c8/Player_NH_12.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Players_NH.png
+    79  Two players next to a surfboard  ->  https://dodo.ac/np/images/4/40/Players_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Players_NH_2.png
+   120  Two players during a Fireworks Show  ->  https://dodo.ac/np/images/0/0e/Players_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Player_%26_O%27Hare_NH.png
+   120  A player with O'Hare  ->  https://dodo.ac/np/images/c/ce/Player_%26_O%27Hare_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Player_at_Plaza_NH.jpg
+   120  A player in front of the Resident Services building.  ->  https://dodo.ac/np/images/5/5a/Player_at_Plaza_NH.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Blathers_NH.png
+   120  Blathers  ->  https://dodo.ac/np/images/1/1b/Blathers_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Blathers_NH_2.png
+   109  Blathers  ->  https://dodo.ac/np/images/f/fe/Blathers_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Brewster_NH.png
+    93  Brewster  ->  https://dodo.ac/np/images/3/38/Brewster_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:C.J._NH.png
+    99  C.J.  ->  https://dodo.ac/np/images/4/49/C.J._NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Celeste_NH.png
+    93  Celeste  ->  https://dodo.ac/np/images/f/f6/Celeste_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Cyrus_NH.png
+    54  Cyrus  ->  https://dodo.ac/np/images/8/8a/Cyrus_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Daisy_Mae_NH.png
+    83  Daisy Mae  ->  https://dodo.ac/np/images/6/69/Daisy_Mae_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Daisy_Mae_NH_2.png
+    76  Daisy Mae  ->  https://dodo.ac/np/images/e/e8/Daisy_Mae_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Flick_NH.png
+    91  Flick  ->  https://dodo.ac/np/images/f/f4/Flick_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Gullivarrr_NH.png
+   111  Gullivarrr  ->  https://dodo.ac/np/images/9/9d/Gullivarrr_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Gulliver_NH_2.png
+    88  Gulliver  ->  https://dodo.ac/np/images/4/40/Gulliver_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Gulliver_NH.png
+   120  Gulliver  ->  https://dodo.ac/np/images/d/d7/Gulliver_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Harvey_NH.png
+    79  Harvey  ->  https://dodo.ac/np/images/a/ac/Harvey_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Isabelle_NH.png
+    65  Isabelle  ->  https://dodo.ac/np/images/9/95/Isabelle_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Isabelle_NH_2.png
+    64  Isabelle  ->  https://dodo.ac/np/images/0/08/Isabelle_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Isabelle_NH_3.png
+    65  Isabelle  ->  https://dodo.ac/np/images/2/22/Isabelle_NH_3.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Isabelle_NH_4.png
+    62  Isabelle  ->  https://dodo.ac/np/images/3/3d/Isabelle_NH_4.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Isabelle_NH_Winter.png
+    84  Isabelle  ->  https://dodo.ac/np/images/0/02/Isabelle_NH_Winter.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Jack_NH.png
+    83  Jack  ->  https://dodo.ac/np/images/e/e6/Jack_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Jingle_NH.jpg
+    83  Jingle  ->  https://dodo.ac/np/images/0/08/Jingle_NH.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:K.K._Slider_NH.png
+    70  K.K. Slider  ->  https://dodo.ac/np/images/8/81/K.K._Slider_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:K.K._Slider_NH_2.png
+    79  K.K. Slider  ->  https://dodo.ac/np/images/8/80/K.K._Slider_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:K.K._Slider_NH_3.png
+    74  K.K. Slider  ->  https://dodo.ac/np/images/5/58/K.K._Slider_NH_3.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:K.K._Slider_NH_4.png
+   120  K.K. Slider  ->  https://dodo.ac/np/images/5/5b/K.K._Slider_NH_4.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Kapp%27n_NH.png
+    72  Kapp'n  ->  https://dodo.ac/np/images/8/8a/Kapp%27n_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Kicks_NH.png
+   108  Kicks  ->  https://dodo.ac/np/images/c/c7/Kicks_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Label_NH.png
+    86  Label  ->  https://dodo.ac/np/images/5/5e/Label_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Leif_NH.png
+   105  Leif  ->  https://dodo.ac/np/images/1/1c/Leif_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Lloid_NH.png
+   109  Lloid  ->  https://dodo.ac/np/images/a/a6/Lloid_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Luna_NH.png
+    65  Luna  ->  https://dodo.ac/np/images/d/d9/Luna_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Mabel_NH.png
+    88  Mabel  ->  https://dodo.ac/np/images/8/80/Mabel_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Mabel_NH_2.png
+    91  Mabel  ->  https://dodo.ac/np/images/0/09/Mabel_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Orville_NH.png
+    85  Orville  ->  https://dodo.ac/np/images/0/09/Orville_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Orville_%26_Wilbur_NH.png
+   120  Orville and Wilbur  ->  https://dodo.ac/np/images/8/86/Orville_%26_Wilbur_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Redd_NH.png
+    63  Redd  ->  https://dodo.ac/np/images/4/42/Redd_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Reese_NH.png
+    67  Reese  ->  https://dodo.ac/np/images/f/fe/Reese_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Sable_NH.png
+    92  Sable  ->  https://dodo.ac/np/images/1/19/Sable_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Saharah_NH.png
+    87  Saharah  ->  https://dodo.ac/np/images/c/c9/Saharah_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Tom_Nook_NH.png
+    73  Tom Nook  ->  https://dodo.ac/np/images/e/e3/Tom_Nook_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Tom_Nook_NH_-_alt.png
+    73  Tom Nook  ->  https://dodo.ac/np/images/2/23/Tom_Nook_NH_-_alt.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Tom_Nook_NH_2.png
+    66  Tom Nook  ->  https://dodo.ac/np/images/a/aa/Tom_Nook_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Tom_Nook_NH_3.png
+    64  Tom Nook  ->  https://dodo.ac/np/images/4/4e/Tom_Nook_NH_3.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Tom_Nook_NH_Winter.png
+    66  Tom Nook (winter outfit)  ->  https://dodo.ac/np/images/5/57/Tom_Nook_NH_Winter.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Tom_Nook_NH_Winter_2.png
+    64  Tom Nook (winter outfit)  ->  https://dodo.ac/np/images/6/67/Tom_Nook_NH_Winter_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Timmy_%26_Tommy_NH.png
+   120  Timmy and Tommy  ->  https://dodo.ac/np/images/3/36/Timmy_%26_Tommy_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Timmy_%26_Tommy_NH_2.png
+   120  Timmy and Tommy  ->  https://dodo.ac/np/images/0/07/Timmy_%26_Tommy_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Nookling_NH.png
+    72  Nookling  ->  https://dodo.ac/np/images/c/c1/Nookling_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Nookling_NH_2.png
+    69  Nookling  ->  https://dodo.ac/np/images/8/8c/Nookling_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Nookling_NH_Winter.png
+    72  Nookling (winter outfit)  ->  https://dodo.ac/np/images/1/1a/Nookling_NH_Winter.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Nookling_NH_Winter_2.png
+    69  Nookling (winter outfit)  ->  https://dodo.ac/np/images/f/f1/Nookling_NH_Winter_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Nookling_NH_Nook%27s_Cranny.png
+    69  Nookling (Nook's Cranny)  ->  https://dodo.ac/np/images/1/16/Nookling_NH_Nook%27s_Cranny.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Nookling_NH_Nook%27s_Cranny_(Upgraded).png
+    67  Nookling (upgraded Nook's Cranny)  ->  https://dodo.ac/np/images/6/6c/Nookling_NH_Nook%27s_Cranny_%28Upgraded%29.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Wilbur_NH.png
+    73  Wilbur  ->  https://dodo.ac/np/images/3/3b/Wilbur_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Wisp_NH.png
+   120  Wisp  ->  https://dodo.ac/np/images/c/c3/Wisp_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Zipper_NH.png
+    65  Zipper T. Bunny  ->  https://dodo.ac/np/images/e/e3/Zipper_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Admiral_NH.png
+    64  Admiral  ->  https://dodo.ac/np/images/e/ed/Admiral_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Admiral_NH_2.png
+   119  Admiral  ->  https://dodo.ac/np/images/d/df/Admiral_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Agent_S_NH.png
+   100  Agent S  ->  https://dodo.ac/np/images/a/a7/Agent_S_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Agent_S_NH_2.png
+    98  Agent S  ->  https://dodo.ac/np/images/0/00/Agent_S_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Agnes_NH.png
+    65  Agnes  ->  https://dodo.ac/np/images/4/42/Agnes_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Agnes_NH_2.png
+    63  Agnes  ->  https://dodo.ac/np/images/0/00/Agnes_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Al_NH.png
+   103  Al  ->  https://dodo.ac/np/images/c/c4/Al_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Al_NH_2.png
+    86  Al  ->  https://dodo.ac/np/images/7/7c/Al_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Alfonso_NH.png
+    67  Alfonso  ->  https://dodo.ac/np/images/e/e4/Alfonso_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Alfonso_NH_1.png
+    73  Alfonso  ->  https://dodo.ac/np/images/1/11/Alfonso_NH_1.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Alfonso_NH_2.png
+    97  Alfonso  ->  https://dodo.ac/np/images/b/b2/Alfonso_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Alice_NH.png
+   101  Alice  ->  https://dodo.ac/np/images/e/e1/Alice_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Alice_NH_2.png
+   113  Alice  ->  https://dodo.ac/np/images/9/97/Alice_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Alli_NH.png
+    73  Alli  ->  https://dodo.ac/np/images/8/8e/Alli_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Alli_NH_2.png
+    97  Alli  ->  https://dodo.ac/np/images/1/1c/Alli_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Amelia_NH.png
+    99  Amelia  ->  https://dodo.ac/np/images/a/ab/Amelia_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Amelia_NH_2.png
+    90  Amelia  ->  https://dodo.ac/np/images/9/9b/Amelia_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Anabelle_NH.png
+    92  Anabelle  ->  https://dodo.ac/np/images/d/d8/Anabelle_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Anabelle_NH_2.png
+   116  Anabelle  ->  https://dodo.ac/np/images/8/81/Anabelle_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Anchovy_NH.png
+    64  Anchovy  ->  https://dodo.ac/np/images/e/ea/Anchovy_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Anchovy_NH_2.png
+   119  Anchovy  ->  https://dodo.ac/np/images/6/6c/Anchovy_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Angus_NH.png
+    74  Angus  ->  https://dodo.ac/np/images/5/5f/Angus_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Angus_NH_2.png
+    72  Angus  ->  https://dodo.ac/np/images/b/b1/Angus_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Angus_NH_3.png
+    92  Angus  ->  https://dodo.ac/np/images/7/73/Angus_NH_3.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Anicotti_NH.png
+    80  Anicotti  ->  https://dodo.ac/np/images/8/80/Anicotti_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Anicotti_NH_2.png
+   120  Anicotti  ->  https://dodo.ac/np/images/6/6a/Anicotti_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Ankha_NH.png
+    57  Ankha  ->  https://dodo.ac/np/images/5/56/Ankha_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Ankha_NH_2.png
+   101  Ankha  ->  https://dodo.ac/np/images/3/34/Ankha_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Annalisa_NH.png
+    96  Annalisa  ->  https://dodo.ac/np/images/f/f0/Annalisa_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Annalisa_NH_2.png
+   116  Annalisa  ->  https://dodo.ac/np/images/b/b6/Annalisa_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Annalise_NH.png
+    68  Annalise  ->  https://dodo.ac/np/images/c/c4/Annalise_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Annalise_NH_2.png
+    86  Annalise  ->  https://dodo.ac/np/images/8/8a/Annalise_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Antonio_NH.png
+    96  Antonio  ->  https://dodo.ac/np/images/d/d4/Antonio_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Antonio_NH_2.png
+   108  Antonio  ->  https://dodo.ac/np/images/8/8d/Antonio_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Antonio_NH_3.png
+   116  Antonio  ->  https://dodo.ac/np/images/2/23/Antonio_NH_3.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Apollo_NH.png
+    92  Apollo  ->  https://dodo.ac/np/images/2/28/Apollo_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Apollo_NH_1.png
+    99  Apollo  ->  https://dodo.ac/np/images/0/0b/Apollo_NH_1.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Apollo_NH_2.png
+    90  Apollo  ->  https://dodo.ac/np/images/d/dd/Apollo_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Apple_NH.png
+    82  Apple  ->  https://dodo.ac/np/images/5/57/Apple_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Apple_NH_2.png
+   120  Apple  ->  https://dodo.ac/np/images/c/cb/Apple_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Astrid_NH.png
+    71  Astrid  ->  https://dodo.ac/np/images/d/d5/Astrid_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Astrid_NH_2.png
+    91  Astrid  ->  https://dodo.ac/np/images/5/5e/Astrid_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Audie_NH.png
+    64  Audie  ->  https://dodo.ac/np/images/1/1b/Audie_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Audie_NH_1.png
+    84  Audie  ->  https://dodo.ac/np/images/e/e2/Audie_NH_1.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Audie_NH_2.png
+    85  Audie  ->  https://dodo.ac/np/images/d/d1/Audie_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Aurora_NH.png
+   106  Aurora  ->  https://dodo.ac/np/images/5/59/Aurora_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Aurora_NH_2.png
+    91  Aurora  ->  https://dodo.ac/np/images/4/41/Aurora_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Aurora_NH_3.png
+    84  Aurora  ->  https://dodo.ac/np/images/6/63/Aurora_NH_3.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Ava_NH.png
+    73  Ava  ->  https://dodo.ac/np/images/c/cc/Ava_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Ava_NH_2.png
+    95  Ava  ->  https://dodo.ac/np/images/3/3a/Ava_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Avery_NH.png
+    99  Avery  ->  https://dodo.ac/np/images/d/dd/Avery_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Avery_NH_2.png
+    90  Avery  ->  https://dodo.ac/np/images/4/4e/Avery_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Axel_NH.png
+    88  Axel  ->  https://dodo.ac/np/images/0/09/Axel_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Axel_NH_2.png
+    90  Axel  ->  https://dodo.ac/np/images/9/90/Axel_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Baabara_NH.png
+    98  Baabara  ->  https://dodo.ac/np/images/d/df/Baabara_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Baabara_NH_2.png
+    83  Baabara  ->  https://dodo.ac/np/images/a/a8/Baabara_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Bam_NH.png
+    67  Bam  ->  https://dodo.ac/np/images/2/2b/Bam_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Bam_NH_2.png
+    90  Bam  ->  https://dodo.ac/np/images/f/f6/Bam_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Bangle_NH.png
+    69  Bangle  ->  https://dodo.ac/np/images/6/68/Bangle_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Bangle_NH_2.png
+    63  Bangle  ->  https://dodo.ac/np/images/7/75/Bangle_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Barold_NH.png
+    69  Barold  ->  https://dodo.ac/np/images/9/9d/Barold_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Barold_NH_2.png
+   119  Barold  ->  https://dodo.ac/np/images/6/67/Barold_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Bea_NH.png
+    72  Bea  ->  https://dodo.ac/np/images/c/c2/Bea_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Bea_NH_2.png
+   106  Bea  ->  https://dodo.ac/np/images/7/70/Bea_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Beardo_NH.png
+    67  Beardo  ->  https://dodo.ac/np/images/c/c0/Beardo_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Beardo_NH_2.png
+    84  Beardo  ->  https://dodo.ac/np/images/5/51/Beardo_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Beau_NH.png
+    70  Beau  ->  https://dodo.ac/np/images/d/d4/Beau_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Beau_NH_2.png
+    94  Beau  ->  https://dodo.ac/np/images/7/72/Beau_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Becky_NH.png
+    73  Becky  ->  https://dodo.ac/np/images/7/74/Becky_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Becky_NH_2.png
+    95  Becky  ->  https://dodo.ac/np/images/d/d4/Becky_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Bella_NH.png
+    80  Bella  ->  https://dodo.ac/np/images/c/c0/Bella_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Bella_NH_2.png
+   120  Bella  ->  https://dodo.ac/np/images/b/bc/Bella_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Benedict_NH.png
+    73  Benedict  ->  https://dodo.ac/np/images/3/3a/Benedict_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Benedict_NH_2.png
+    95  Benedict  ->  https://dodo.ac/np/images/0/0c/Benedict_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Benjamin_NH.png
+    72  Benjamin  ->  https://dodo.ac/np/images/9/97/Benjamin_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Benjamin_NH_2.png
+   106  Benjamin  ->  https://dodo.ac/np/images/9/93/Benjamin_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Bertha_NH.png
+    97  Bertha  ->  https://dodo.ac/np/images/a/a7/Bertha_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Bertha_NH_2.png
+   102  Bertha  ->  https://dodo.ac/np/images/b/bc/Bertha_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Bettina_NH.png
+    80  Bettina  ->  https://dodo.ac/np/images/b/bd/Bettina_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Bettina_NH_2.png
+    69  Bettina  ->  https://dodo.ac/np/images/c/cd/Bettina_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Bianca_NH.png
+    69  Bianca  ->  https://dodo.ac/np/images/6/6f/Bianca_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Bianca_NH_2.png
+    63  Bianca  ->  https://dodo.ac/np/images/4/4a/Bianca_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Biff_NH.png
+    97  Biff  ->  https://dodo.ac/np/images/9/9c/Biff_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Biff_NH_2.png
+   102  Biff  ->  https://dodo.ac/np/images/a/a7/Biff_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Big_Top_NH.png
+    88  Big Top  ->  https://dodo.ac/np/images/8/80/Big_Top_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Big_Top_NH_2.png
+    90  Big Top  ->  https://dodo.ac/np/images/9/9c/Big_Top_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Bill_NH.png
+    76  Bill  ->  https://dodo.ac/np/images/c/c1/Bill_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Bill_NH_2.png
+   120  Bill  ->  https://dodo.ac/np/images/8/8a/Bill_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Billy_NH.png
+    86  Billy  ->  https://dodo.ac/np/images/2/26/Billy_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Billy_NH_2.png
+   106  Billy  ->  https://dodo.ac/np/images/9/94/Billy_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Biskit_NH.png
+    72  Biskit  ->  https://dodo.ac/np/images/7/78/Biskit_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Biskit_NH_2.png
+   106  Biskit  ->  https://dodo.ac/np/images/0/01/Biskit_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Bitty_NH.png
+    97  Bitty  ->  https://dodo.ac/np/images/7/74/Bitty_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Bitty_NH_2.png
+   102  Bitty  ->  https://dodo.ac/np/images/7/7a/Bitty_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Blaire_NH.png
+   100  Blaire  ->  https://dodo.ac/np/images/7/73/Blaire_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Blaire_NH_2.png
+    98  Blaire  ->  https://dodo.ac/np/images/d/d6/Blaire_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Blanche_NH.png
+    58  Blanche  ->  https://dodo.ac/np/images/d/df/Blanche_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Blanche_NH_2.png
+    64  Blanche  ->  https://dodo.ac/np/images/f/fb/Blanche_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Bluebear_NH.png
+    69  Bluebear  ->  https://dodo.ac/np/images/4/49/Bluebear_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Bluebear_NH_2.png
+   119  Bluebear  ->  https://dodo.ac/np/images/a/a4/Bluebear_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Bob_NH.png
+    57  Bob  ->  https://dodo.ac/np/images/e/ea/Bob_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Bob_NH_2.png
+   101  Bob  ->  https://dodo.ac/np/images/d/d1/Bob_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Bonbon_NH.png
+    59  Bonbon  ->  https://dodo.ac/np/images/c/cc/Bonbon_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Bonbon_NH_2.png
+    57  Bonbon  ->  https://dodo.ac/np/images/a/a3/Bonbon_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Bones_NH.png
+    72  Bones  ->  https://dodo.ac/np/images/2/2b/Bones_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Bones_NH_2.png
+   106  Bones  ->  https://dodo.ac/np/images/7/74/Bones_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Boomer_NH.png
+    91  Boomer  ->  https://dodo.ac/np/images/7/7d/Boomer_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Boomer_NH_2.png
+   120  Boomer  ->  https://dodo.ac/np/images/8/87/Boomer_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Boone_NH.png
+   103  Boone  ->  https://dodo.ac/np/images/1/19/Boone_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Boone_NH_2.png
+    86  Boone  ->  https://dodo.ac/np/images/6/65/Boone_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Boots_NH.png
+    73  Boots  ->  https://dodo.ac/np/images/3/3e/Boots_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Boots_NH_2.png
+    97  Boots  ->  https://dodo.ac/np/images/d/dd/Boots_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Boris_NH.png
+    65  Boris  ->  https://dodo.ac/np/images/e/ef/Boris_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Boris_NH_2.png
+   104  Boris  ->  https://dodo.ac/np/images/a/ae/Boris_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Boyd_NH.png
+   103  Boyd  ->  https://dodo.ac/np/images/2/21/Boyd_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Boyd_NH_2.png
+    86  Boyd  ->  https://dodo.ac/np/images/e/e0/Boyd_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Bree_NH.png
+    80  Bree  ->  https://dodo.ac/np/images/1/12/Bree_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Bree_NH_2.png
+   120  Bree  ->  https://dodo.ac/np/images/c/c9/Bree_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Broccolo_NH.png
+    80  Broccolo  ->  https://dodo.ac/np/images/6/69/Broccolo_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Broccolo_NH_2.png
+   120  Broccolo  ->  https://dodo.ac/np/images/6/6b/Broccolo_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Broffina_NH.png
+    73  Broffina  ->  https://dodo.ac/np/images/7/7a/Broffina_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Broffina_NH_2.png
+    95  Broffina  ->  https://dodo.ac/np/images/4/42/Broffina_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Bruce_NH.png
+    71  Bruce  ->  https://dodo.ac/np/images/0/08/Bruce_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Bruce_NH_2.png
+    96  Bruce  ->  https://dodo.ac/np/images/2/21/Bruce_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Bubbles_NH.png
+    97  Bubbles  ->  https://dodo.ac/np/images/0/0e/Bubbles_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Bubbles_NH_2.png
+   102  Bubbles  ->  https://dodo.ac/np/images/3/3f/Bubbles_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Buck_NH.png
+    68  Buck  ->  https://dodo.ac/np/images/7/7f/Buck_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Buck_NH_2.png
+    86  Buck  ->  https://dodo.ac/np/images/9/9d/Buck_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Bud_NH.png
+    72  Bud  ->  https://dodo.ac/np/images/1/1f/Bud_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Bud_NH_2.png
+    87  Bud  ->  https://dodo.ac/np/images/4/45/Bud_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Bunnie_NH.png
+    63  Bunnie  ->  https://dodo.ac/np/images/b/b2/Bunnie_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Bunnie_NH_2.png
+    59  Bunnie  ->  https://dodo.ac/np/images/9/98/Bunnie_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Bunnie_NH_3.png
+    57  Bunnie  ->  https://dodo.ac/np/images/b/b1/Bunnie_NH_3.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Butch_NH.png
+    72  Butch  ->  https://dodo.ac/np/images/2/2b/Butch_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Butch_NH_2.png
+   106  Butch  ->  https://dodo.ac/np/images/2/22/Butch_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Buzz_NH.png
+    99  Buzz  ->  https://dodo.ac/np/images/0/05/Buzz_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Buzz_NH_2.png
+    90  Buzz  ->  https://dodo.ac/np/images/9/91/Buzz_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Cally_NH.png
+   100  Cally  ->  https://dodo.ac/np/images/a/a6/Cally_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Cally_NH_2.png
+    98  Cally  ->  https://dodo.ac/np/images/1/13/Cally_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Camofrog_NH.png
+    76  Camofrog  ->  https://dodo.ac/np/images/e/e1/Camofrog_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Camofrog_NH_2.png
+   120  Camofrog  ->  https://dodo.ac/np/images/d/db/Camofrog_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Canberra_NH.png
+   101  Canberra  ->  https://dodo.ac/np/images/e/e6/Canberra_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Canberra_NH_2.png
+   113  Canberra  ->  https://dodo.ac/np/images/8/85/Canberra_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Candi_NH.png
+    80  Candi  ->  https://dodo.ac/np/images/5/57/Candi_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Candi_NH_2.png
+   120  Candi  ->  https://dodo.ac/np/images/4/48/Candi_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Carmen_NH.png
+    59  Carmen  ->  https://dodo.ac/np/images/e/eb/Carmen_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Carmen_NH_2.png
+    57  Carmen  ->  https://dodo.ac/np/images/e/e9/Carmen_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Caroline_NH.png
+   100  Caroline  ->  https://dodo.ac/np/images/2/26/Caroline_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Caroline_NH_2.png
+    98  Caroline  ->  https://dodo.ac/np/images/4/4c/Caroline_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Carrie_NH.png
+    71  Carrie  ->  https://dodo.ac/np/images/6/6a/Carrie_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Carrie_NH_2.png
+    91  Carrie  ->  https://dodo.ac/np/images/4/4a/Carrie_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Cashmere_NH.png
+    98  Cashmere  ->  https://dodo.ac/np/images/e/eb/Cashmere_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Cashmere_NH_2.png
+    83  Cashmere  ->  https://dodo.ac/np/images/0/0c/Cashmere_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Celia_NH.png
+    99  Celia  ->  https://dodo.ac/np/images/0/00/Celia_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Celia_NH_2.png
+    90  Celia  ->  https://dodo.ac/np/images/9/94/Celia_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Cesar_NH.png
+    92  Cesar  ->  https://dodo.ac/np/images/2/23/Cesar_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Cesar_NH_1.png
+   103  Cesar  ->  https://dodo.ac/np/images/8/8e/Cesar_NH_1.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Cesar_NH_2.png
+    86  Cesar  ->  https://dodo.ac/np/images/1/1e/Cesar_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Chadder_NH.png
+    80  Chadder  ->  https://dodo.ac/np/images/3/32/Chadder_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Chadder_NH_2.png
+    69  Chadder  ->  https://dodo.ac/np/images/8/8d/Chadder_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Charlise_NH.png
+    67  Charlise  ->  https://dodo.ac/np/images/a/ac/Charlise_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Charlise_NH_2.png
+    84  Charlise  ->  https://dodo.ac/np/images/4/42/Charlise_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Cheri_NH.png
+    69  Cheri  ->  https://dodo.ac/np/images/d/d5/Cheri_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Cheri_NH_2.png
+   119  Cheri  ->  https://dodo.ac/np/images/3/3c/Cheri_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Cherry_NH.png
+    72  Cherry  ->  https://dodo.ac/np/images/3/3e/Cherry_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Cherry_NH_2.png
+   106  Cherry  ->  https://dodo.ac/np/images/d/d4/Cherry_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Chester_NH.png
+    69  Chester  ->  https://dodo.ac/np/images/a/af/Chester_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Chester_NH_2.png
+   119  Chester  ->  https://dodo.ac/np/images/d/d7/Chester_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Chevre_NH.png
+    77  Chevre  ->  https://dodo.ac/np/images/c/c9/Chevre_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Chevre_NH_1.png
+    86  Chevre  ->  https://dodo.ac/np/images/1/13/Chevre_NH_1.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Chevre_NH_2.png
+   106  Chevre  ->  https://dodo.ac/np/images/0/0f/Chevre_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Chief_NH.png
+    60  Chief  ->  https://dodo.ac/np/images/1/13/Chief_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Chief_NH_2.png
+    62  Chief  ->  https://dodo.ac/np/images/5/5d/Chief_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Chops_NH.png
+    65  Chops  ->  https://dodo.ac/np/images/3/32/Chops_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Chops_NH_2.png
+    63  Chops  ->  https://dodo.ac/np/images/e/e2/Chops_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Chow_NH.png
+    67  Chow  ->  https://dodo.ac/np/images/d/d1/Chow_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Chow_NH_2.png
+    84  Chow  ->  https://dodo.ac/np/images/1/13/Chow_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Chrissy_NH.png
+    59  Chrissy  ->  https://dodo.ac/np/images/6/6a/Chrissy_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Chrissy_NH_2.png
+    57  Chrissy  ->  https://dodo.ac/np/images/9/99/Chrissy_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Claude_NH.png
+    59  Claude  ->  https://dodo.ac/np/images/1/1f/Claude_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Claude_NH_2.png
+    57  Claude  ->  https://dodo.ac/np/images/8/82/Claude_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Claudia_NH.png
+    69  Claudia  ->  https://dodo.ac/np/images/d/d6/Claudia_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Claudia_NH_2.png
+    63  Claudia  ->  https://dodo.ac/np/images/5/5e/Claudia_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Clay_NH.png
+    82  Clay  ->  https://dodo.ac/np/images/6/6c/Clay_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Clay_NH_2.png
+   120  Clay  ->  https://dodo.ac/np/images/a/ae/Clay_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Cleo_NH.png
+    68  Cleo  ->  https://dodo.ac/np/images/e/e9/Cleo_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Cleo_NH_2.png
+    86  Cleo  ->  https://dodo.ac/np/images/7/75/Cleo_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Clyde_NH.png
+    71  Clyde  ->  https://dodo.ac/np/images/b/bb/Clyde_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Clyde_NH_2.png
+    86  Clyde  ->  https://dodo.ac/np/images/f/f4/Clyde_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Coach_NH.png
+    74  Coach  ->  https://dodo.ac/np/images/c/c1/Coach_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Coach_NH_2.png
+    92  Coach  ->  https://dodo.ac/np/images/3/3b/Coach_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Cobb_NH.png
+    65  Cobb  ->  https://dodo.ac/np/images/9/9d/Cobb_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Cobb_NH_2.png
+   104  Cobb  ->  https://dodo.ac/np/images/7/7e/Cobb_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Coco_NH.png
+    59  Coco  ->  https://dodo.ac/np/images/8/83/Coco_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Coco_NH_2.png
+    57  Coco  ->  https://dodo.ac/np/images/9/94/Coco_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Cole_NH.png
+    59  Cole  ->  https://dodo.ac/np/images/f/f6/Cole_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Cole_NH_2.png
+    57  Cole  ->  https://dodo.ac/np/images/7/7e/Cole_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Colton_NH.png
+    63  Colton  ->  https://dodo.ac/np/images/8/8c/Colton_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Colton_NH_2.png
+    68  Colton  ->  https://dodo.ac/np/images/f/f3/Colton_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Colton_NH_3.png
+    86  Colton  ->  https://dodo.ac/np/images/8/83/Colton_NH_3.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Cookie_NH.png
+    72  Cookie  ->  https://dodo.ac/np/images/d/d9/Cookie_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Cookie_NH_2.png
+   106  Cookie  ->  https://dodo.ac/np/images/c/cd/Cookie_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Cousteau_NH.png
+    76  Cousteau  ->  https://dodo.ac/np/images/1/1c/Cousteau_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Cousteau_NH_2.png
+   120  Cousteau  ->  https://dodo.ac/np/images/8/81/Cousteau_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Cranston_NH.png
+    56  Cranston  ->  https://dodo.ac/np/images/b/b7/Cranston_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Cranston_NH_2.png
+    62  Cranston  ->  https://dodo.ac/np/images/2/20/Cranston_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Croque_NH.png
+    76  Croque  ->  https://dodo.ac/np/images/7/70/Croque_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Croque_NH_2.png
+   120  Croque  ->  https://dodo.ac/np/images/2/2b/Croque_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Cube_NH.png
+    91  Cube  ->  https://dodo.ac/np/images/1/10/Cube_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Cube_NH_2.png
+    82  Cube  ->  https://dodo.ac/np/images/9/9f/Cube_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Curlos_NH.png
+    98  Curlos  ->  https://dodo.ac/np/images/3/37/Curlos_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Curlos_NH_2.png
+    83  Curlos  ->  https://dodo.ac/np/images/c/c1/Curlos_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Curt_NH.png
+    59  Curt  ->  https://dodo.ac/np/images/2/27/Curt_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Curt_NH_1.png
+    67  Curt  ->  https://dodo.ac/np/images/b/b0/Curt_NH_1.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Curt_NH_2.png
+    84  Curt  ->  https://dodo.ac/np/images/e/e7/Curt_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Cyd_NH.png
+    85  Cyd  ->  https://dodo.ac/np/images/5/5d/Cyd_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Cyd_NH_1.png
+    88  Cyd  ->  https://dodo.ac/np/images/5/52/Cyd_NH_1.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Cyd_NH_2.png
+    90  Cyd  ->  https://dodo.ac/np/images/d/dd/Cyd_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Cyrano_NH.png
+    96  Cyrano  ->  https://dodo.ac/np/images/4/48/Cyrano_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Cyrano_NH_2.png
+   116  Cyrano  ->  https://dodo.ac/np/images/e/ed/Cyrano_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Daisy_NH.png
+    72  Daisy  ->  https://dodo.ac/np/images/9/96/Daisy_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Daisy_NH_2.png
+   106  Daisy  ->  https://dodo.ac/np/images/f/ff/Daisy_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Deena_NH.png
+    76  Deena  ->  https://dodo.ac/np/images/b/b8/Deena_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Deena_NH_2.png
+   120  Deena  ->  https://dodo.ac/np/images/3/3e/Deena_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Deirdre_NH.png
+    80  Deirdre  ->  https://dodo.ac/np/images/3/3c/Deirdre_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Deirdre_NH_2.png
+   107  Deirdre  ->  https://dodo.ac/np/images/f/f0/Deirdre_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Del_NH.png
+    77  Del  ->  https://dodo.ac/np/images/4/46/Del_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Del_NH_2.png
+    97  Del  ->  https://dodo.ac/np/images/f/f4/Del_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Deli_NH.png
+    74  Deli  ->  https://dodo.ac/np/images/3/30/Deli_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Deli_NH_2.png
+   107  Deli  ->  https://dodo.ac/np/images/c/c2/Deli_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Derwin_NH.png
+    82  Derwin  ->  https://dodo.ac/np/images/9/98/Derwin_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Derwin_NH_2.png
+   120  Derwin  ->  https://dodo.ac/np/images/7/7a/Derwin_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Diana_NH.png
+    80  Diana  ->  https://dodo.ac/np/images/1/1f/Diana_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Diana_NH_2.png
+   107  Diana  ->  https://dodo.ac/np/images/b/ba/Diana_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Diva_NH.png
+    76  Diva  ->  https://dodo.ac/np/images/4/44/Diva_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Diva_NH_2.png
+   120  Diva  ->  https://dodo.ac/np/images/2/24/Diva_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Dizzy_NH.png
+    88  Dizzy  ->  https://dodo.ac/np/images/6/63/Dizzy_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Dizzy_NH_2.png
+    90  Dizzy  ->  https://dodo.ac/np/images/b/be/Dizzy_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Dobie_NH.png
+    60  Dobie  ->  https://dodo.ac/np/images/7/76/Dobie_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Dobie_NH_2.png
+    62  Dobie  ->  https://dodo.ac/np/images/4/46/Dobie_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Doc_NH.png
+    59  Doc  ->  https://dodo.ac/np/images/c/cd/Doc_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Doc_NH_2.png
+    57  Doc  ->  https://dodo.ac/np/images/0/03/Doc_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Dom_NH.png
+   109  Dom  ->  https://dodo.ac/np/images/7/75/Dom_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Dom_NH_1.png
+    98  Dom  ->  https://dodo.ac/np/images/a/af/Dom_NH_1.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Dom_NH_2.png
+   119  Dom  ->  https://dodo.ac/np/images/3/3c/Dom_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Dora_NH.png
+    80  Dora  ->  https://dodo.ac/np/images/d/de/Dora_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Dora_NH_2.png
+   120  Dora  ->  https://dodo.ac/np/images/f/f5/Dora_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Dotty_NH.png
+    59  Dotty  ->  https://dodo.ac/np/images/c/cc/Dotty_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Dotty_NH_2.png
+    57  Dotty  ->  https://dodo.ac/np/images/5/57/Dotty_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Drago_NH.png
+    87  Drago  ->  https://dodo.ac/np/images/f/f9/Drago_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Drago_NH_2.png
+    97  Drago  ->  https://dodo.ac/np/images/e/e2/Drago_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Drake_NH.png
+    76  Drake  ->  https://dodo.ac/np/images/e/e0/Drake_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Drake_NH_2.png
+   120  Drake  ->  https://dodo.ac/np/images/c/c1/Drake_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Drift_NH.png
+    76  Drift  ->  https://dodo.ac/np/images/a/ac/Drift_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Drift_NH_2.png
+   120  Drift  ->  https://dodo.ac/np/images/7/71/Drift_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Ed_NH.png
+    68  Ed  ->  https://dodo.ac/np/images/c/c9/Ed_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Ed_NH_2.png
+    86  Ed  ->  https://dodo.ac/np/images/c/cd/Ed_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Egbert_NH.png
+    73  Egbert  ->  https://dodo.ac/np/images/3/3f/Egbert_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Egbert_NH_2.png
+    95  Egbert  ->  https://dodo.ac/np/images/c/ca/Egbert_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Elise_NH.png
+    69  Elise  ->  https://dodo.ac/np/images/0/0c/Elise_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Elise_NH_2.png
+   107  Elise  ->  https://dodo.ac/np/images/1/14/Elise_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Ellie_NH.png
+    90  Ellie  ->  https://dodo.ac/np/images/3/38/Ellie_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Ellie_NH_2.png
+    90  Ellie  ->  https://dodo.ac/np/images/b/b0/Ellie_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Elmer_NH.png
+    68  Elmer  ->  https://dodo.ac/np/images/6/60/Elmer_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Elmer_NH_2.png
+    86  Elmer  ->  https://dodo.ac/np/images/2/2c/Elmer_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Eloise_NH.png
+    88  Eloise  ->  https://dodo.ac/np/images/b/b1/Eloise_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Eloise_NH_2.png
+    90  Eloise  ->  https://dodo.ac/np/images/f/fb/Eloise_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Elvis_NH.png
+    72  Elvis  ->  https://dodo.ac/np/images/c/cc/Elvis_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Elvis_NH_2.png
+    87  Elvis  ->  https://dodo.ac/np/images/4/43/Elvis_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Erik_NH.png
+    77  Erik  ->  https://dodo.ac/np/images/8/88/Erik_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Erik_NH_2.png
+    93  Erik  ->  https://dodo.ac/np/images/2/20/Erik_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Eugene_NH.png
+   101  Eugene  ->  https://dodo.ac/np/images/a/ab/Eugene_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Eugene_NH_2.png
+   113  Eugene  ->  https://dodo.ac/np/images/c/c5/Eugene_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Eunice_NH.png
+    98  Eunice  ->  https://dodo.ac/np/images/9/97/Eunice_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Eunice_NH_2.png
+    83  Eunice  ->  https://dodo.ac/np/images/0/04/Eunice_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Fang_NH.png
+    65  Fang  ->  https://dodo.ac/np/images/9/9d/Fang_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Fang_NH_1.png
+    60  Fang  ->  https://dodo.ac/np/images/d/d9/Fang_NH_1.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Fang_NH_2.png
+    62  Fang  ->  https://dodo.ac/np/images/f/f8/Fang_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Fauna_NH.png
+    78  Fauna  ->  https://dodo.ac/np/images/9/91/Fauna_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Fauna_NH_1.png
+    80  Fauna  ->  https://dodo.ac/np/images/a/af/Fauna_NH_1.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Fauna_NH_2.png
+   107  Fauna  ->  https://dodo.ac/np/images/a/ab/Fauna_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Felicity_NH.png
+    57  Felicity  ->  https://dodo.ac/np/images/c/c7/Felicity_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Felicity_NH_2.png
+   101  Felicity  ->  https://dodo.ac/np/images/1/19/Felicity_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Filbert_NH.png
+   100  Filbert  ->  https://dodo.ac/np/images/8/81/Filbert_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Filbert_NH_2.png
+    98  Filbert  ->  https://dodo.ac/np/images/3/34/Filbert_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Flip_NH.png
+    81  Flip  ->  https://dodo.ac/np/images/c/c3/Flip_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Flip_NH_1.png
+    69  Flip  ->  https://dodo.ac/np/images/6/67/Flip_NH_1.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Flip_NH_2.png
+   107  Flip  ->  https://dodo.ac/np/images/0/07/Flip_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Flo_NH.png
+    91  Flo  ->  https://dodo.ac/np/images/b/bb/Flo_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Flo_NH_2.png
+   120  Flo  ->  https://dodo.ac/np/images/6/68/Flo_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Flora_NH.png
+    58  Flora  ->  https://dodo.ac/np/images/8/8e/Flora_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Flora_NH_2.png
+    65  Flora  ->  https://dodo.ac/np/images/c/c5/Flora_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Flurry_NH.png
+    82  Flurry  ->  https://dodo.ac/np/images/0/03/Flurry_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Flurry_NH_2.png
+   120  Flurry  ->  https://dodo.ac/np/images/2/2c/Flurry_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Francine_NH.png
+    59  Francine  ->  https://dodo.ac/np/images/3/34/Francine_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Francine_NH_2.png
+    57  Francine  ->  https://dodo.ac/np/images/1/10/Francine_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Frank_NH.png
+    99  Frank  ->  https://dodo.ac/np/images/7/75/Frank_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Frank_NH_2.png
+    90  Frank  ->  https://dodo.ac/np/images/3/35/Frank_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Freckles_NH.png
+    76  Freckles  ->  https://dodo.ac/np/images/7/7d/Freckles_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Freckles_NH_2.png
+   120  Freckles  ->  https://dodo.ac/np/images/8/89/Freckles_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Freya_NH.png
+    60  Freya  ->  https://dodo.ac/np/images/e/ee/Freya_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Freya_NH_2.png
+    62  Freya  ->  https://dodo.ac/np/images/0/06/Freya_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Friga_NH.png
+    91  Friga  ->  https://dodo.ac/np/images/8/8c/Friga_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Friga_NH_2.png
+    82  Friga  ->  https://dodo.ac/np/images/2/21/Friga_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Frita_NH.png
+    98  Frita  ->  https://dodo.ac/np/images/d/d5/Frita_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Frita_NH_2.png
+    83  Frita  ->  https://dodo.ac/np/images/3/35/Frita_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Frobert_NH.png
+    76  Frobert  ->  https://dodo.ac/np/images/3/3b/Frobert_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Frobert_NH_2.png
+   120  Frobert  ->  https://dodo.ac/np/images/d/d5/Frobert_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Fuchsia_NH.png
+    80  Fuchsia  ->  https://dodo.ac/np/images/6/67/Fuchsia_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Fuchsia_NH_2.png
+   107  Fuchsia  ->  https://dodo.ac/np/images/2/2d/Fuchsia_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Gabi_NH.png
+    59  Gabi  ->  https://dodo.ac/np/images/8/86/Gabi_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Gabi_NH_2.png
+    57  Gabi  ->  https://dodo.ac/np/images/4/42/Gabi_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Gala_NH.png
+    65  Gala  ->  https://dodo.ac/np/images/e/e6/Gala_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Gala_NH_2.png
+   104  Gala  ->  https://dodo.ac/np/images/2/28/Gala_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Gaston_NH.png
+    59  Gaston  ->  https://dodo.ac/np/images/5/59/Gaston_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Gaston_NH_2.png
+    57  Gaston  ->  https://dodo.ac/np/images/e/e2/Gaston_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Gayle_NH.png
+    78  Gayle  ->  https://dodo.ac/np/images/5/5e/Gayle_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Gayle_NH_2.png
+    97  Gayle  ->  https://dodo.ac/np/images/8/86/Gayle_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Genji_NH.png
+    59  Genji  ->  https://dodo.ac/np/images/6/67/Genji_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Genji_NH_2.png
+    57  Genji  ->  https://dodo.ac/np/images/e/e8/Genji_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Gigi_NH.png
+    76  Gigi  ->  https://dodo.ac/np/images/8/86/Gigi_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Gigi_NH_2.png
+   120  Gigi  ->  https://dodo.ac/np/images/8/8c/Gigi_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Gladys_NH.png
+    68  Gladys  ->  https://dodo.ac/np/images/3/35/Gladys_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Gladys_NH_1.png
+    58  Gladys  ->  https://dodo.ac/np/images/e/e7/Gladys_NH_1.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Gladys_NH_2.png
+    64  Gladys  ->  https://dodo.ac/np/images/7/77/Gladys_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Gloria_NH.png
+    76  Gloria  ->  https://dodo.ac/np/images/1/14/Gloria_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Gloria_NH_2.png
+   120  Gloria  ->  https://dodo.ac/np/images/f/fc/Gloria_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Goldie_NH.png
+    71  Goldie  ->  https://dodo.ac/np/images/8/83/Goldie_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Goldie_NH_1.png
+    72  Goldie  ->  https://dodo.ac/np/images/d/df/Goldie_NH_1.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Goldie_NH_2.png
+   106  Goldie  ->  https://dodo.ac/np/images/7/72/Goldie_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Gonzo_NH.png
+   101  Gonzo  ->  https://dodo.ac/np/images/0/09/Gonzo_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Gonzo_NH_2.png
+   113  Gonzo  ->  https://dodo.ac/np/images/e/e0/Gonzo_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Goose_NH.png
+    92  Goose  ->  https://dodo.ac/np/images/9/91/Goose_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Goose_NH_1.png
+    73  Goose  ->  https://dodo.ac/np/images/9/95/Goose_NH_1.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Graham_NH.png
+    82  Graham  ->  https://dodo.ac/np/images/a/a1/Graham_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Graham_NH_2.png
+   120  Graham  ->  https://dodo.ac/np/images/b/be/Graham_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Greta_NH.png
+    80  Greta  ->  https://dodo.ac/np/images/b/bd/Greta_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Greta_NH_2.png
+    69  Greta  ->  https://dodo.ac/np/images/9/90/Greta_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Grizzly_NH.png
+    67  Grizzly  ->  https://dodo.ac/np/images/4/4b/Grizzly_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Grizzly_NH_2.png
+    84  Grizzly  ->  https://dodo.ac/np/images/5/5b/Grizzly_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Groucho_NH.png
+    67  Groucho  ->  https://dodo.ac/np/images/1/1d/Groucho_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Groucho_NH_2.png
+    84  Groucho  ->  https://dodo.ac/np/images/e/e8/Groucho_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Gruff_NH.png
+    86  Gruff  ->  https://dodo.ac/np/images/2/25/Gruff_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Gruff_NH_2.png
+   106  Gruff  ->  https://dodo.ac/np/images/9/95/Gruff_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Gwen_NH.png
+    91  Gwen  ->  https://dodo.ac/np/images/b/be/Gwen_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Gwen_NH_2.png
+   120  Gwen  ->  https://dodo.ac/np/images/0/07/Gwen_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Hamlet_NH.png
+    82  Hamlet  ->  https://dodo.ac/np/images/4/46/Hamlet_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Hamlet_NH_2.png
+    91  Hamlet  ->  https://dodo.ac/np/images/e/e1/Hamlet_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Hamlet_NH_3.png
+   120  Hamlet  ->  https://dodo.ac/np/images/d/d9/Hamlet_NH_3.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Hamphrey_NH.png
+    82  Hamphrey  ->  https://dodo.ac/np/images/a/a9/Hamphrey_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Hamphrey_NH_2.png
+   120  Hamphrey  ->  https://dodo.ac/np/images/d/d2/Hamphrey_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Hans_NH.png
+   103  Hans  ->  https://dodo.ac/np/images/1/15/Hans_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Hans_NH_2.png
+    86  Hans  ->  https://dodo.ac/np/images/f/fd/Hans_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Harry_NH.png
+    97  Harry  ->  https://dodo.ac/np/images/1/1a/Harry_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Harry_NH_2.png
+   102  Harry  ->  https://dodo.ac/np/images/9/96/Harry_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Hazel_NH.png
+   100  Hazel  ->  https://dodo.ac/np/images/1/17/Hazel_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Hazel_NH_2.png
+    99  Hazel  ->  https://dodo.ac/np/images/8/8a/Hazel_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Henry_NH.png
+    76  Henry  ->  https://dodo.ac/np/images/2/26/Henry_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Henry_NH_2.png
+   120  Henry  ->  https://dodo.ac/np/images/d/da/Henry_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Hippeux_NH.png
+    97  Hippeux  ->  https://dodo.ac/np/images/2/26/Hippeux_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Hippeux_NH_2.png
+    91  Hippeux  ->  https://dodo.ac/np/images/b/b4/Hippeux_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Hopkins_NH.png
+    59  Hopkins  ->  https://dodo.ac/np/images/c/c1/Hopkins_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Hopkins_NH_2.png
+    57  Hopkins  ->  https://dodo.ac/np/images/4/4e/Hopkins_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Hopper_NH.png
+    91  Hopper  ->  https://dodo.ac/np/images/c/cb/Hopper_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Hopper_NH_2.png
+    86  Hopper  ->  https://dodo.ac/np/images/2/28/Hopper_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Hornsby_NH.png
+    79  Hornsby  ->  https://dodo.ac/np/images/9/95/Hornsby_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Hornsby_NH_2.png
+    68  Hornsby  ->  https://dodo.ac/np/images/9/95/Hornsby_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Huck_NH.png
+    76  Huck  ->  https://dodo.ac/np/images/1/17/Huck_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Huck_NH_2.png
+   120  Huck  ->  https://dodo.ac/np/images/7/75/Huck_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Hugh_NH.png
+    65  Hugh  ->  https://dodo.ac/np/images/b/b6/Hugh_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Hugh_NH_2.png
+   104  Hugh  ->  https://dodo.ac/np/images/f/ff/Hugh_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Iggly_NH.png
+    91  Iggly  ->  https://dodo.ac/np/images/6/68/Iggly_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Iggly_NH_2.png
+   120  Iggly  ->  https://dodo.ac/np/images/d/d7/Iggly_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Ike_NH.png
+    73  Ike  ->  https://dodo.ac/np/images/3/34/Ike_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Ike_NH_2.png
+    84  Ike  ->  https://dodo.ac/np/images/b/be/Ike_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Jacob_NH.png
+    64  Jacob  ->  https://dodo.ac/np/images/3/3e/Jacob_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Jacob_NH_2.png
+   119  Jacob  ->  https://dodo.ac/np/images/9/97/Jacob_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Jacques_NH.png
+    63  Jacques  ->  https://dodo.ac/np/images/0/03/Jacques_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Jacques_NH_2.png
+   119  Jacques  ->  https://dodo.ac/np/images/4/4e/Jacques_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Jambette_NH.png
+    76  Jambette  ->  https://dodo.ac/np/images/3/35/Jambette_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Jambette_NH_2.png
+   120  Jambette  ->  https://dodo.ac/np/images/a/ad/Jambette_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Jay_NH.png
+    73  Jay  ->  https://dodo.ac/np/images/7/7f/Jay_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Jay_NH_1.png
+    64  Jay  ->  https://dodo.ac/np/images/3/3b/Jay_NH_1.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Jay_NH_2.png
+   119  Jay  ->  https://dodo.ac/np/images/a/a2/Jay_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Jeremiah_NH.png
+    76  Jeremiah  ->  https://dodo.ac/np/images/9/93/Jeremiah_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Jeremiah_NH_2.png
+   120  Jeremiah  ->  https://dodo.ac/np/images/6/61/Jeremiah_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Jitters_NH.png
+    64  Jitters  ->  https://dodo.ac/np/images/a/a6/Jitters_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Jitters_NH_2.png
+   119  Jitters  ->  https://dodo.ac/np/images/9/9a/Jitters_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Joey_NH.png
+    76  Joey  ->  https://dodo.ac/np/images/6/66/Joey_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Joey_NH_2.png
+   120  Joey  ->  https://dodo.ac/np/images/1/1a/Joey_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Judy_NH.png
+    68  Judy  ->  https://dodo.ac/np/images/d/d4/Judy_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Judy_NH_1.png
+    68  Judy  ->  https://dodo.ac/np/images/1/16/Judy_NH_1.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Judy_NH_2.png
+   119  Judy  ->  https://dodo.ac/np/images/e/ec/Judy_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Julia_NH.png
+    57  Julia  ->  https://dodo.ac/np/images/4/42/Julia_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Julia_NH_2.png
+    60  Julia  ->  https://dodo.ac/np/images/c/c6/Julia_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Julian_NH.png
+    60  Julian  ->  https://dodo.ac/np/images/f/f2/Julian_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Julian_NH_2.png
+    75  Julian  ->  https://dodo.ac/np/images/3/30/Julian_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:June_NH.png
+    77  June  ->  https://dodo.ac/np/images/8/85/June_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:June_NH_2.png
+   118  June  ->  https://dodo.ac/np/images/3/3a/June_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Kabuki_NH.png
+    57  Kabuki  ->  https://dodo.ac/np/images/2/2a/Kabuki_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Kabuki_NH_2.png
+   101  Kabuki  ->  https://dodo.ac/np/images/c/c1/Kabuki_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Katt_NH.png
+    57  Katt  ->  https://dodo.ac/np/images/c/c9/Katt_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Katt_NH_2.png
+   101  Katt  ->  https://dodo.ac/np/images/3/3a/Katt_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Keaton_NH.png
+    99  Keaton  ->  https://dodo.ac/np/images/3/3b/Keaton_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Keaton_NH_2.png
+    90  Keaton  ->  https://dodo.ac/np/images/d/d9/Keaton_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Ken_NH.png
+    73  Ken  ->  https://dodo.ac/np/images/e/e0/Ken_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Ken_NH_2.png
+    95  Ken  ->  https://dodo.ac/np/images/e/e7/Ken_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Ketchup_NH.png
+    76  Ketchup  ->  https://dodo.ac/np/images/4/42/Ketchup_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Ketchup_NH_2.png
+   120  Ketchup  ->  https://dodo.ac/np/images/f/f4/Ketchup_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Kevin_NH.png
+    65  Kevin  ->  https://dodo.ac/np/images/7/71/Kevin_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Kevin_NH_2.png
+    63  Kevin  ->  https://dodo.ac/np/images/4/47/Kevin_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Kid_Cat_NH.png
+    57  Kid Cat  ->  https://dodo.ac/np/images/c/c3/Kid_Cat_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Kid_Cat_NH_2.png
+   101  Kid Cat  ->  https://dodo.ac/np/images/1/1f/Kid_Cat_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Kidd_NH.png
+    86  Kidd  ->  https://dodo.ac/np/images/7/7a/Kidd_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Kidd_NH_2.png
+   106  Kidd  ->  https://dodo.ac/np/images/e/ec/Kidd_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Kiki_NH.png
+    57  Kiki  ->  https://dodo.ac/np/images/c/c5/Kiki_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Kiki_NH_2.png
+   101  Kiki  ->  https://dodo.ac/np/images/4/42/Kiki_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Kitt_NH.png
+    77  Kitt  ->  https://dodo.ac/np/images/7/75/Kitt_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Kitt_NH_1.png
+    71  Kitt  ->  https://dodo.ac/np/images/6/64/Kitt_NH_1.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Kitt_NH_2.png
+    91  Kitt  ->  https://dodo.ac/np/images/3/3c/Kitt_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Kitty_NH.png
+    57  Kitty  ->  https://dodo.ac/np/images/2/21/Kitty_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Kitty_NH_2.png
+   101  Kitty  ->  https://dodo.ac/np/images/0/0e/Kitty_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Klaus_NH.png
+    67  Klaus  ->  https://dodo.ac/np/images/5/5c/Klaus_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Klaus_NH_2.png
+    84  Klaus  ->  https://dodo.ac/np/images/5/58/Klaus_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Knox_NH.png
+    73  Knox  ->  https://dodo.ac/np/images/0/03/Knox_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Knox_NH_2.png
+    95  Knox  ->  https://dodo.ac/np/images/8/84/Knox_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Kody_NH.png
+    69  Kody  ->  https://dodo.ac/np/images/2/20/Kody_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Kody_NH_2.png
+   119  Kody  ->  https://dodo.ac/np/images/d/df/Kody_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Kyle_NH.png
+    60  Kyle  ->  https://dodo.ac/np/images/4/46/Kyle_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Kyle_NH_2.png
+    62  Kyle  ->  https://dodo.ac/np/images/b/be/Kyle_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Leonardo_NH.png
+    72  Leonardo  ->  https://dodo.ac/np/images/0/0a/Leonardo_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Leonardo_NH_2.png
+    63  Leonardo  ->  https://dodo.ac/np/images/5/5c/Leonardo_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Leopold_NH.png
+    72  Leopold  ->  https://dodo.ac/np/images/3/3a/Leopold_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Leopold_NH_2.png
+    87  Leopold  ->  https://dodo.ac/np/images/4/44/Leopold_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Lily_NH.png
+    73  Lily  ->  https://dodo.ac/np/images/4/42/Lily_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Lily_NH_1.png
+    76  Lily  ->  https://dodo.ac/np/images/e/eb/Lily_NH_1.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Lily_NH_2.png
+   120  Lily  ->  https://dodo.ac/np/images/b/b2/Lily_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Limberg_NH.png
+    80  Limberg  ->  https://dodo.ac/np/images/b/b0/Limberg_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Limberg_NH_2.png
+   120  Limberg  ->  https://dodo.ac/np/images/b/b7/Limberg_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Lionel_NH.png
+    72  Lionel  ->  https://dodo.ac/np/images/b/bb/Lionel_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Lionel_NH_2.png
+    87  Lionel  ->  https://dodo.ac/np/images/5/5a/Lionel_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Lobo_NH.png
+    60  Lobo  ->  https://dodo.ac/np/images/d/d1/Lobo_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Lobo_NH_2.png
+    62  Lobo  ->  https://dodo.ac/np/images/e/eb/Lobo_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Lolly_NH.png
+    57  Lolly  ->  https://dodo.ac/np/images/1/16/Lolly_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Lolly_NH_2.png
+   101  Lolly  ->  https://dodo.ac/np/images/f/f6/Lolly_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Lopez_NH.png
+    68  Lopez  ->  https://dodo.ac/np/images/5/53/Lopez_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Lopez_NH_2.png
+    92  Lopez  ->  https://dodo.ac/np/images/a/ae/Lopez_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Louie_NH.png
+   103  Louie  ->  https://dodo.ac/np/images/5/5a/Louie_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Louie_NH_2.png
+    86  Louie  ->  https://dodo.ac/np/images/2/21/Louie_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Lucha_NH.png
+    64  Lucha  ->  https://dodo.ac/np/images/4/4a/Lucha_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Lucha_NH_2.png
+   119  Lucha  ->  https://dodo.ac/np/images/c/c4/Lucha_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Lucky_NH.png
+    72  Lucky  ->  https://dodo.ac/np/images/5/59/Lucky_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Lucky_NH_2.png
+   106  Lucky  ->  https://dodo.ac/np/images/c/c8/Lucky_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Lucy_NH.png
+    65  Lucy  ->  https://dodo.ac/np/images/e/e5/Lucy_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Lucy_NH_2.png
+   104  Lucy  ->  https://dodo.ac/np/images/1/12/Lucy_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Lyman_NH.png
+   101  Lyman  ->  https://dodo.ac/np/images/a/a5/Lyman_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Lyman_NH_2.png
+   113  Lyman  ->  https://dodo.ac/np/images/e/e2/Lyman_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Mac_NH.png
+    72  Mac  ->  https://dodo.ac/np/images/a/ab/Mac_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Mac_NH_2.png
+   106  Mac  ->  https://dodo.ac/np/images/9/92/Mac_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Maddie_NH.png
+    72  Maddie  ->  https://dodo.ac/np/images/0/06/Maddie_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Maddie_NH_2.png
+   106  Maddie  ->  https://dodo.ac/np/images/a/a4/Maddie_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Maelle_NH.png
+    76  Maelle  ->  https://dodo.ac/np/images/9/93/Maelle_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Maelle_NH_2.png
+   120  Maelle  ->  https://dodo.ac/np/images/4/43/Maelle_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Maggie_NH.png
+    65  Maggie  ->  https://dodo.ac/np/images/b/b8/Maggie_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Maggie_NH_2.png
+   104  Maggie  ->  https://dodo.ac/np/images/7/78/Maggie_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Mallary_NH.png
+    76  Mallary  ->  https://dodo.ac/np/images/2/28/Mallary_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Mallary_NH_2.png
+   120  Mallary  ->  https://dodo.ac/np/images/f/f4/Mallary_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Maple_NH.png
+    69  Maple  ->  https://dodo.ac/np/images/a/a2/Maple_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Maple_NH_2.png
+   119  Maple  ->  https://dodo.ac/np/images/9/98/Maple_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Marcel_NH.png
+    72  Marcel  ->  https://dodo.ac/np/images/3/3e/Marcel_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Marcel_NH_2.png
+   106  Marcel  ->  https://dodo.ac/np/images/9/94/Marcel_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Marcie_NH.png
+    74  Marcie  ->  https://dodo.ac/np/images/2/2b/Marcie_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Marcie_NH_2.png
+    91  Marcie  ->  https://dodo.ac/np/images/d/d6/Marcie_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Margie_NH.png
+    86  Margie  ->  https://dodo.ac/np/images/5/54/Margie_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Margie_NH_1.png
+    88  Margie  ->  https://dodo.ac/np/images/4/4f/Margie_NH_1.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Margie_NH_2.png
+    90  Margie  ->  https://dodo.ac/np/images/1/14/Margie_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Marina_NH.png
+    69  Marina  ->  https://dodo.ac/np/images/2/25/Marina_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Marina_NH_2.png
+    75  Marina  ->  https://dodo.ac/np/images/2/2b/Marina_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Marshal_NH.png
+   100  Marshal  ->  https://dodo.ac/np/images/d/da/Marshal_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Marshal_NH_2.png
+    98  Marshal  ->  https://dodo.ac/np/images/9/92/Marshal_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Mathilda_NH.png
+    71  Mathilda  ->  https://dodo.ac/np/images/5/58/Mathilda_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Mathilda_NH_2.png
+    91  Mathilda  ->  https://dodo.ac/np/images/1/1a/Mathilda_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Megan_NH.png
+    66  Megan  ->  https://dodo.ac/np/images/5/55/Megan_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Megan_NH_1.png
+    67  Megan  ->  https://dodo.ac/np/images/7/72/Megan_NH_1.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Melba_NH.png
+    94  Melba  ->  https://dodo.ac/np/images/4/43/Melba_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Melba_NH_1.png
+   101  Melba  ->  https://dodo.ac/np/images/f/f9/Melba_NH_1.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Melba_NH_2.png
+   113  Melba  ->  https://dodo.ac/np/images/e/e8/Melba_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Merengue_NH.png
+    79  Merengue  ->  https://dodo.ac/np/images/0/0c/Merengue_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Merengue_NH_2.png
+    68  Merengue  ->  https://dodo.ac/np/images/0/0e/Merengue_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Merry_NH.png
+    57  Merry  ->  https://dodo.ac/np/images/4/4f/Merry_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Merry_NH_2.png
+   101  Merry  ->  https://dodo.ac/np/images/3/33/Merry_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Midge_NH.png
+    64  Midge  ->  https://dodo.ac/np/images/a/af/Midge_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Midge_NH_2.png
+   119  Midge  ->  https://dodo.ac/np/images/0/04/Midge_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Mint_NH.png
+   100  Mint  ->  https://dodo.ac/np/images/5/5b/Mint_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Mint_NH_2.png
+    98  Mint  ->  https://dodo.ac/np/images/7/7b/Mint_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Mira_NH.png
+    59  Mira  ->  https://dodo.ac/np/images/d/d1/Mira_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Mira_NH_2.png
+    57  Mira  ->  https://dodo.ac/np/images/2/2f/Mira_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Miranda_NH.png
+    76  Miranda  ->  https://dodo.ac/np/images/8/8c/Miranda_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Miranda_NH_2.png
+   120  Miranda  ->  https://dodo.ac/np/images/e/e7/Miranda_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Mitzi_NH.png
+    57  Mitzi  ->  https://dodo.ac/np/images/6/63/Mitzi_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Mitzi_NH_2.png
+   101  Mitzi  ->  https://dodo.ac/np/images/8/89/Mitzi_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Moe_NH.png
+    57  Moe  ->  https://dodo.ac/np/images/a/a4/Moe_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Moe_NH_2.png
+   101  Moe  ->  https://dodo.ac/np/images/5/56/Moe_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Molly_NH.png
+    76  Molly  ->  https://dodo.ac/np/images/2/29/Molly_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Molly_NH_1.png
+    76  Molly  ->  https://dodo.ac/np/images/5/52/Molly_NH_1.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Molly_NH_2.png
+   120  Molly  ->  https://dodo.ac/np/images/f/f3/Molly_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Monique_NH.png
+    57  Monique  ->  https://dodo.ac/np/images/c/cc/Monique_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Monique_NH_2.png
+   101  Monique  ->  https://dodo.ac/np/images/d/d5/Monique_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Monty_NH.png
+    69  Monty  ->  https://dodo.ac/np/images/d/d7/Monty_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Monty_NH_2.png
+   107  Monty  ->  https://dodo.ac/np/images/3/3b/Monty_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Moose_NH.png
+    80  Moose  ->  https://dodo.ac/np/images/e/ee/Moose_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Moose_NH_2.png
+   120  Moose  ->  https://dodo.ac/np/images/2/2b/Moose_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Mott_NH.png
+    72  Mott  ->  https://dodo.ac/np/images/b/b8/Mott_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Mott_NH_2.png
+    87  Mott  ->  https://dodo.ac/np/images/d/d0/Mott_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Muffy_NH.png
+    98  Muffy  ->  https://dodo.ac/np/images/1/16/Muffy_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Muffy_NH_2.png
+    82  Muffy  ->  https://dodo.ac/np/images/5/59/Muffy_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Murphy_NH.png
+    69  Murphy  ->  https://dodo.ac/np/images/7/7c/Murphy_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Murphy_NH_2.png
+   119  Murphy  ->  https://dodo.ac/np/images/e/e2/Murphy_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Nan_NH.png
+    86  Nan  ->  https://dodo.ac/np/images/b/b8/Nan_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Nan_NH_2.png
+   106  Nan  ->  https://dodo.ac/np/images/c/c5/Nan_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Nana_NH.png
+    69  Nana  ->  https://dodo.ac/np/images/b/b1/Nana_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Nana_NH_2.png
+   107  Nana  ->  https://dodo.ac/np/images/f/f5/Nana_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Naomi_NH.png
+    71  Naomi  ->  https://dodo.ac/np/images/f/f6/Naomi_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Naomi_NH_2.png
+    91  Naomi  ->  https://dodo.ac/np/images/2/28/Naomi_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Nate_NH.png
+    67  Nate  ->  https://dodo.ac/np/images/5/55/Nate_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Nate_NH_2.png
+    84  Nate  ->  https://dodo.ac/np/images/e/e8/Nate_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Nibbles_NH.png
+   100  Nibbles  ->  https://dodo.ac/np/images/9/97/Nibbles_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Nibbles_NH_2.png
+    98  Nibbles  ->  https://dodo.ac/np/images/d/db/Nibbles_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Norma_NH.png
+    71  Norma  ->  https://dodo.ac/np/images/e/e7/Norma_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Norma_NH_2.png
+    91  Norma  ->  https://dodo.ac/np/images/3/3e/Norma_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:O%27Hare_NH.png
+    59  O'Hare  ->  https://dodo.ac/np/images/c/cf/O%27Hare_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:O%27Hare_NH_2.png
+    57  O'Hare  ->  https://dodo.ac/np/images/7/7f/O%27Hare_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Octavian_NH.png
+    71  Octavian  ->  https://dodo.ac/np/images/1/1b/Octavian_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Octavian_NH_1.png
+    69  Octavian  ->  https://dodo.ac/np/images/2/23/Octavian_NH_1.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Octavian_NH_2.png
+    75  Octavian  ->  https://dodo.ac/np/images/9/9e/Octavian_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Olaf_NH.png
+    96  Olaf  ->  https://dodo.ac/np/images/1/11/Olaf_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Olaf_NH_2.png
+   116  Olaf  ->  https://dodo.ac/np/images/a/a4/Olaf_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Olive_NH.png
+    69  Olive  ->  https://dodo.ac/np/images/5/5c/Olive_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Olive_NH_2.png
+   119  Olive  ->  https://dodo.ac/np/images/9/94/Olive_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Olivia_NH.png
+    57  Olivia  ->  https://dodo.ac/np/images/3/36/Olivia_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Olivia_NH_2.png
+   101  Olivia  ->  https://dodo.ac/np/images/e/ea/Olivia_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Opal_NH.png
+    88  Opal  ->  https://dodo.ac/np/images/c/ce/Opal_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Opal_NH_2.png
+    90  Opal  ->  https://dodo.ac/np/images/4/44/Opal_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Ozzie_NH.png
+   101  Ozzie  ->  https://dodo.ac/np/images/3/3a/Ozzie_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Ozzie_NH_2.png
+   113  Ozzie  ->  https://dodo.ac/np/images/a/ab/Ozzie_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Pancetti_NH.png
+    65  Pancetti  ->  https://dodo.ac/np/images/e/ec/Pancetti_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Pancetti_NH_2.png
+    63  Pancetti  ->  https://dodo.ac/np/images/d/d2/Pancetti_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Pango_NH.png
+    96  Pango  ->  https://dodo.ac/np/images/d/d5/Pango_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Pango_NH_2.png
+   116  Pango  ->  https://dodo.ac/np/images/7/7d/Pango_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Paolo_NH.png
+    90  Paolo  ->  https://dodo.ac/np/images/5/59/Paolo_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Paolo_NH_2.png
+    90  Paolo  ->  https://dodo.ac/np/images/a/a0/Paolo_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Papi_NH.png
+    68  Papi  ->  https://dodo.ac/np/images/a/a7/Papi_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Papi_NH_2.png
+    86  Papi  ->  https://dodo.ac/np/images/b/bf/Papi_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Pashmina_NH.png
+    86  Pashmina  ->  https://dodo.ac/np/images/3/3e/Pashmina_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Pashmina_NH_2.png
+   106  Pashmina  ->  https://dodo.ac/np/images/5/56/Pashmina_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Pate_NH.png
+    76  Pate  ->  https://dodo.ac/np/images/6/6b/Pate_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Pate_NH_2.png
+   120  Pate  ->  https://dodo.ac/np/images/e/e9/Pate_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Patty_NH.png
+    71  Patty  ->  https://dodo.ac/np/images/f/f1/Patty_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Patty_NH_2.png
+    91  Patty  ->  https://dodo.ac/np/images/0/06/Patty_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Paula_NH.png
+    67  Paula  ->  https://dodo.ac/np/images/0/0f/Paula_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Paula_NH_2.png
+    84  Paula  ->  https://dodo.ac/np/images/1/17/Paula_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Peaches_NH.png
+    68  Peaches  ->  https://dodo.ac/np/images/0/0d/Peaches_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Peaches_NH_2.png
+    86  Peaches  ->  https://dodo.ac/np/images/5/5e/Peaches_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Peanut_NH.png
+   120  Peanut  ->  https://dodo.ac/np/images/d/d5/Peanut_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Peanut_NH_1.png
+   100  Peanut  ->  https://dodo.ac/np/images/d/d2/Peanut_NH_1.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Peanut_NH_2.png
+    98  Peanut  ->  https://dodo.ac/np/images/9/93/Peanut_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Pecan_NH.png
+   100  Pecan  ->  https://dodo.ac/np/images/6/60/Pecan_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Pecan_NH_2.png
+    98  Pecan  ->  https://dodo.ac/np/images/6/6b/Pecan_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Peck_NH.png
+    64  Peck  ->  https://dodo.ac/np/images/4/44/Peck_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Peck_NH_2.png
+   119  Peck  ->  https://dodo.ac/np/images/0/08/Peck_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Peewee_NH.png
+   103  Peewee  ->  https://dodo.ac/np/images/2/2a/Peewee_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Peewee_NH_2.png
+    86  Peewee  ->  https://dodo.ac/np/images/3/34/Peewee_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Peggy_NH.png
+    72  Peggy  ->  https://dodo.ac/np/images/2/28/Peggy_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Peggy_NH_2.png
+   104  Peggy  ->  https://dodo.ac/np/images/c/c1/Peggy_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Pekoe_NH.png
+    74  Pekoe  ->  https://dodo.ac/np/images/d/df/Pekoe_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Pekoe_NH_2.png
+   119  Pekoe  ->  https://dodo.ac/np/images/8/8f/Pekoe_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Penelope_NH.png
+    80  Penelope  ->  https://dodo.ac/np/images/1/15/Penelope_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Penelope_NH_2.png
+    69  Penelope  ->  https://dodo.ac/np/images/c/cd/Penelope_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Phil_NH.png
+    57  Phil  ->  https://dodo.ac/np/images/f/f2/Phil_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Phil_NH_2.png
+    63  Phil  ->  https://dodo.ac/np/images/7/72/Phil_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Phoebe_NH.png
+    55  Phoebe  ->  https://dodo.ac/np/images/5/50/Phoebe_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Phoebe_NH_2.png
+    58  Phoebe  ->  https://dodo.ac/np/images/3/3b/Phoebe_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Pierce_NH.png
+    99  Pierce  ->  https://dodo.ac/np/images/8/80/Pierce_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Pierce_NH_2.png
+    90  Pierce  ->  https://dodo.ac/np/images/1/1f/Pierce_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Pietro_NH.png
+    98  Pietro  ->  https://dodo.ac/np/images/f/fb/Pietro_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Pietro_NH_2.png
+    83  Pietro  ->  https://dodo.ac/np/images/7/71/Pietro_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Pinky_NH.png
+    67  Pinky  ->  https://dodo.ac/np/images/b/bf/Pinky_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Pinky_NH_2.png
+    84  Pinky  ->  https://dodo.ac/np/images/0/02/Pinky_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Piper_NH.png
+    64  Piper  ->  https://dodo.ac/np/images/0/09/Piper_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Piper_NH_2.png
+   119  Piper  ->  https://dodo.ac/np/images/f/f1/Piper_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Pippy_NH.png
+    59  Pippy  ->  https://dodo.ac/np/images/a/a1/Pippy_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Pippy_NH_2.png
+    57  Pippy  ->  https://dodo.ac/np/images/6/66/Pippy_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Plucky_NH.png
+    73  Plucky  ->  https://dodo.ac/np/images/6/63/Plucky_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Plucky_NH_2.png
+    95  Plucky  ->  https://dodo.ac/np/images/0/0f/Plucky_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Pompom_NH.png
+    76  Pompom  ->  https://dodo.ac/np/images/3/32/Pompom_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Pompom_NH_2.png
+   120  Pompom  ->  https://dodo.ac/np/images/1/1f/Pompom_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Poncho_NH.png
+    69  Poncho  ->  https://dodo.ac/np/images/f/f0/Poncho_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Poncho_NH_2.png
+   119  Poncho  ->  https://dodo.ac/np/images/d/d3/Poncho_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Poppy_NH.png
+   100  Poppy  ->  https://dodo.ac/np/images/c/c4/Poppy_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Poppy_NH_2.png
+    98  Poppy  ->  https://dodo.ac/np/images/d/d2/Poppy_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Portia_NH.png
+    72  Portia  ->  https://dodo.ac/np/images/c/ce/Portia_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Portia_NH_2.png
+   106  Portia  ->  https://dodo.ac/np/images/c/c9/Portia_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Prince_NH.png
+    76  Prince  ->  https://dodo.ac/np/images/a/a6/Prince_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Prince_NH_2.png
+   120  Prince  ->  https://dodo.ac/np/images/f/fc/Prince_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Puck_NH.png
+    90  Puck  ->  https://dodo.ac/np/images/5/53/Puck_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Puck_NH_2.png
+   120  Puck  ->  https://dodo.ac/np/images/4/4d/Puck_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Puddles_NH.png
+    76  Puddles  ->  https://dodo.ac/np/images/f/f9/Puddles_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Puddles_NH_2.png
+   120  Puddles  ->  https://dodo.ac/np/images/d/d9/Puddles_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Pudge_NH.png
+    69  Pudge  ->  https://dodo.ac/np/images/8/87/Pudge_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Pudge_NH_2.png
+   119  Pudge  ->  https://dodo.ac/np/images/b/be/Pudge_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Punchy_NH.png
+    57  Punchy  ->  https://dodo.ac/np/images/6/6d/Punchy_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Punchy_NH_2.png
+   101  Punchy  ->  https://dodo.ac/np/images/7/7c/Punchy_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Purrl_NH.png
+    57  Purrl  ->  https://dodo.ac/np/images/a/a2/Purrl_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Purrl_NH_2.png
+   101  Purrl  ->  https://dodo.ac/np/images/9/90/Purrl_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Queenie_NH.png
+    57  Queenie  ->  https://dodo.ac/np/images/f/f1/Queenie_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Queenie_NH_2.png
+    62  Queenie  ->  https://dodo.ac/np/images/a/a3/Queenie_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Quillson_NH.png
+    76  Quillson  ->  https://dodo.ac/np/images/e/e4/Quillson_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Quillson_NH_2.png
+   120  Quillson  ->  https://dodo.ac/np/images/3/3e/Quillson_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Raddle_NH.png
+    76  Raddle  ->  https://dodo.ac/np/images/7/7a/Raddle_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Raddle_NH_2.png
+   120  Raddle  ->  https://dodo.ac/np/images/7/74/Raddle_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Rasher_NH.png
+    65  Rasher  ->  https://dodo.ac/np/images/e/e1/Rasher_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Rasher_NH_2.png
+   104  Rasher  ->  https://dodo.ac/np/images/a/ab/Rasher_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Raymond_NH.png
+    57  Raymond  ->  https://dodo.ac/np/images/2/2a/Raymond_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Raymond_NH_1.png
+    57  Raymond  ->  https://dodo.ac/np/images/a/a4/Raymond_NH_1.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Raymond_NH_2.png
+   101  Raymond  ->  https://dodo.ac/np/images/9/9a/Raymond_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Reneigh_NH.png
+    84  Reneigh  ->  https://dodo.ac/np/images/9/92/Reneigh_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Reneigh_NH_1.png
+    68  Reneigh  ->  https://dodo.ac/np/images/7/7e/Reneigh_NH_1.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Reneigh_NH_2.png
+    86  Reneigh  ->  https://dodo.ac/np/images/e/ea/Reneigh_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Ren%C3%A9e_NH.png
+    81  Renée  ->  https://dodo.ac/np/images/e/ef/Ren%C3%A9e_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Ren%C3%A9e_NH_2.png
+    68  Renée  ->  https://dodo.ac/np/images/8/81/Ren%C3%A9e_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Rex_NH.png
+    72  Rex  ->  https://dodo.ac/np/images/7/78/Rex_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Rex_NH_2.png
+    87  Rex  ->  https://dodo.ac/np/images/c/cd/Rex_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Rhonda_NH.png
+    79  Rhonda  ->  https://dodo.ac/np/images/d/df/Rhonda_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Rhonda_NH_2.png
+    68  Rhonda  ->  https://dodo.ac/np/images/d/dd/Rhonda_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Ribbot_NH.png
+    76  Ribbot  ->  https://dodo.ac/np/images/9/94/Ribbot_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Ribbot_NH_2.png
+   120  Ribbot  ->  https://dodo.ac/np/images/0/00/Ribbot_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Ricky_NH.png
+   100  Ricky  ->  https://dodo.ac/np/images/8/8d/Ricky_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Ricky_NH_2.png
+    98  Ricky  ->  https://dodo.ac/np/images/4/45/Ricky_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Rizzo_NH.png
+    80  Rizzo  ->  https://dodo.ac/np/images/6/69/Rizzo_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Rizzo_NH_2.png
+   120  Rizzo  ->  https://dodo.ac/np/images/5/5b/Rizzo_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Roald_NH.png
+    91  Roald  ->  https://dodo.ac/np/images/6/63/Roald_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Roald_NH_2.png
+    84  Roald  ->  https://dodo.ac/np/images/4/4b/Roald_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Robin_NH.png
+    64  Robin  ->  https://dodo.ac/np/images/8/85/Robin_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Robin_NH_2.png
+   119  Robin  ->  https://dodo.ac/np/images/6/68/Robin_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Rocco_NH_2.png
+   100  Rocco  ->  https://dodo.ac/np/images/6/6a/Rocco_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Rocco_NH.png
+    97  Rocco  ->  https://dodo.ac/np/images/0/02/Rocco_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Rocco_NH_3.png
+   102  Rocco  ->  https://dodo.ac/np/images/5/55/Rocco_NH_3.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Rocket_NH.png
+   103  Rocket  ->  https://dodo.ac/np/images/5/58/Rocket_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Rocket_NH_2.png
+    86  Rocket  ->  https://dodo.ac/np/images/3/31/Rocket_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Rod_NH.png
+    75  Rod  ->  https://dodo.ac/np/images/e/ea/Rod_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Rod_NH_1.png
+    80  Rod  ->  https://dodo.ac/np/images/c/c4/Rod_NH_1.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Rod_NH_2.png
+   120  Rod  ->  https://dodo.ac/np/images/f/f1/Rod_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Rodeo_NH.png
+    74  Rodeo  ->  https://dodo.ac/np/images/6/6c/Rodeo_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Rodeo_NH_2.png
+    92  Rodeo  ->  https://dodo.ac/np/images/2/2c/Rodeo_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Rodney_NH.png
+    82  Rodney  ->  https://dodo.ac/np/images/3/35/Rodney_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Rodney_NH_2.png
+   120  Rodney  ->  https://dodo.ac/np/images/d/d5/Rodney_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Rolf_NH.png
+    69  Rolf  ->  https://dodo.ac/np/images/9/93/Rolf_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Rolf_NH_2.png
+    63  Rolf  ->  https://dodo.ac/np/images/f/fa/Rolf_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Rooney_NH.png
+    71  Rooney  ->  https://dodo.ac/np/images/7/79/Rooney_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Rooney_NH_2.png
+    91  Rooney  ->  https://dodo.ac/np/images/b/b2/Rooney_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Rory_NH.png
+    72  Rory  ->  https://dodo.ac/np/images/d/db/Rory_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Rory_NH_2.png
+    87  Rory  ->  https://dodo.ac/np/images/a/a2/Rory_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Roscoe_NH.png
+    68  Roscoe  ->  https://dodo.ac/np/images/8/8e/Roscoe_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Roscoe_NH_2.png
+    86  Roscoe  ->  https://dodo.ac/np/images/e/e7/Roscoe_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Rosie_NH.png
+    61  Rosie  ->  https://dodo.ac/np/images/6/67/Rosie_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Rosie_NH_1.png
+    57  Rosie  ->  https://dodo.ac/np/images/c/c2/Rosie_NH_1.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Rosie_NH_2.png
+   101  Rosie  ->  https://dodo.ac/np/images/b/ba/Rosie_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Rowan_NH.png
+    70  Rowan  ->  https://dodo.ac/np/images/d/df/Rowan_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Rowan_NH_1.png
+    69  Rowan  ->  https://dodo.ac/np/images/c/c1/Rowan_NH_1.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Rowan_NH_2.png
+    63  Rowan  ->  https://dodo.ac/np/images/e/e6/Rowan_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Ruby_NH.png
+    59  Ruby  ->  https://dodo.ac/np/images/4/41/Ruby_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Ruby_NH_2.png
+    57  Ruby  ->  https://dodo.ac/np/images/d/d1/Ruby_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Rudy_NH.png
+    57  Rudy  ->  https://dodo.ac/np/images/7/7e/Rudy_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Rudy_NH_2.png
+   101  Rudy  ->  https://dodo.ac/np/images/f/f0/Rudy_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Sally_NH.png
+   100  Sally  ->  https://dodo.ac/np/images/a/a3/Sally_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Sally_NH_2.png
+    98  Sally  ->  https://dodo.ac/np/images/5/57/Sally_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Samson_NH.png
+    80  Samson  ->  https://dodo.ac/np/images/9/9b/Samson_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Samson_NH_2.png
+   120  Samson  ->  https://dodo.ac/np/images/3/3d/Samson_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Sandy_NH.png
+    57  Sandy  ->  https://dodo.ac/np/images/a/a9/Sandy_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Sandy_NH_2.png
+    62  Sandy  ->  https://dodo.ac/np/images/5/51/Sandy_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Savannah_NH.png
+    68  Savannah  ->  https://dodo.ac/np/images/4/46/Savannah_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Savannah_NH_2.png
+    86  Savannah  ->  https://dodo.ac/np/images/c/c4/Savannah_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Scoot_NH.png
+    76  Scoot  ->  https://dodo.ac/np/images/e/ec/Scoot_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Scoot_NH_2.png
+   120  Scoot  ->  https://dodo.ac/np/images/c/c3/Scoot_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Shari_NH.png
+    69  Shari  ->  https://dodo.ac/np/images/7/72/Shari_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Shari_NH_2.png
+   107  Shari  ->  https://dodo.ac/np/images/2/26/Shari_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Sheldon_NH.png
+   100  Sheldon  ->  https://dodo.ac/np/images/c/ce/Sheldon_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Sheldon_NH_2.png
+    98  Sheldon  ->  https://dodo.ac/np/images/6/6e/Sheldon_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Shep_NH.png
+    72  Shep  ->  https://dodo.ac/np/images/c/c1/Shep_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Shep_NH_2.png
+   106  Shep  ->  https://dodo.ac/np/images/b/bc/Shep_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Sherb_NH.png
+    83  Sherb  ->  https://dodo.ac/np/images/1/18/Sherb_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Sherb_NH_1.png
+    86  Sherb  ->  https://dodo.ac/np/images/5/5b/Sherb_NH_1.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Sherb_NH_2.png
+   106  Sherb  ->  https://dodo.ac/np/images/5/5b/Sherb_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Simon_NH.png
+    69  Simon  ->  https://dodo.ac/np/images/6/68/Simon_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Simon_NH_2.png
+   107  Simon  ->  https://dodo.ac/np/images/4/48/Simon_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Skye_NH.png
+    60  Skye  ->  https://dodo.ac/np/images/d/d1/Skye_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Skye_NH_2.png
+    62  Skye  ->  https://dodo.ac/np/images/3/35/Skye_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Sly_NH.png
+    73  Sly  ->  https://dodo.ac/np/images/7/70/Sly_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Sly_NH_2.png
+    97  Sly  ->  https://dodo.ac/np/images/e/e9/Sly_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Snake_NH.png
+    59  Snake  ->  https://dodo.ac/np/images/e/ec/Snake_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Snake_NH_2.png
+    57  Snake  ->  https://dodo.ac/np/images/9/96/Snake_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Snooty_NH.png
+    96  Snooty  ->  https://dodo.ac/np/images/6/63/Snooty_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Snooty_NH_2.png
+   116  Snooty  ->  https://dodo.ac/np/images/d/d6/Snooty_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Soleil_NH.png
+    82  Soleil  ->  https://dodo.ac/np/images/d/de/Soleil_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Soleil_NH_2.png
+   120  Soleil  ->  https://dodo.ac/np/images/f/f3/Soleil_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Sparro_NH.png
+    64  Sparro  ->  https://dodo.ac/np/images/3/32/Sparro_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Sparro_NH_2.png
+   119  Sparro  ->  https://dodo.ac/np/images/3/32/Sparro_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Spike_NH.png
+    79  Spike  ->  https://dodo.ac/np/images/f/f1/Spike_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Spike_NH_2.png
+    68  Spike  ->  https://dodo.ac/np/images/8/8b/Spike_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Sprinkle_NH.png
+    91  Sprinkle  ->  https://dodo.ac/np/images/4/44/Sprinkle_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Sprinkle_NH_2.png
+   120  Sprinkle  ->  https://dodo.ac/np/images/1/13/Sprinkle_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Sprocket_NH.png
+    57  Sprocket  ->  https://dodo.ac/np/images/8/8b/Sprocket_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Sprocket_NH_2.png
+    62  Sprocket  ->  https://dodo.ac/np/images/5/57/Sprocket_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Static_NH.png
+   100  Static  ->  https://dodo.ac/np/images/6/68/Static_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Static_NH_2.png
+    98  Static  ->  https://dodo.ac/np/images/2/2e/Static_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Stella_NH.png
+    98  Stella  ->  https://dodo.ac/np/images/9/95/Stella_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Stella_NH_2.png
+    83  Stella  ->  https://dodo.ac/np/images/4/4d/Stella_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Sterling_NH.png
+    99  Sterling  ->  https://dodo.ac/np/images/4/4f/Sterling_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Sterling_NH_2.png
+    90  Sterling  ->  https://dodo.ac/np/images/4/43/Sterling_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Stinky_NH.png
+    57  Stinky  ->  https://dodo.ac/np/images/9/9c/Stinky_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Stinky_NH_2.png
+   101  Stinky  ->  https://dodo.ac/np/images/6/69/Stinky_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Stitches_NH.png
+    74  Stitches  ->  https://dodo.ac/np/images/5/56/Stitches_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Stitches_NH_1.png
+    69  Stitches  ->  https://dodo.ac/np/images/9/93/Stitches_NH_1.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Stitches_NH_2.png
+   119  Stitches  ->  https://dodo.ac/np/images/d/d5/Stitches_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Stu_NH.png
+    74  Stu  ->  https://dodo.ac/np/images/f/fa/Stu_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Stu_NH_2.png
+    92  Stu  ->  https://dodo.ac/np/images/8/84/Stu_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Sydney_NH.png
+   101  Sydney  ->  https://dodo.ac/np/images/3/3f/Sydney_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Sydney_NH_2.png
+   113  Sydney  ->  https://dodo.ac/np/images/0/09/Sydney_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Sylvana_NH.png
+   100  Sylvana  ->  https://dodo.ac/np/images/f/fc/Sylvana_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Sylvana_NH_2.png
+    98  Sylvana  ->  https://dodo.ac/np/images/6/6a/Sylvana_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Sylvia_NH.png
+    71  Sylvia  ->  https://dodo.ac/np/images/9/93/Sylvia_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Sylvia_NH_2.png
+    91  Sylvia  ->  https://dodo.ac/np/images/4/4a/Sylvia_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:T-Bone_NH.png
+    74  T-Bone  ->  https://dodo.ac/np/images/e/e0/T-Bone_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:T-Bone_NH_2.png
+    92  T-Bone  ->  https://dodo.ac/np/images/3/32/T-Bone_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Tabby_NH.png
+    57  Tabby  ->  https://dodo.ac/np/images/2/2f/Tabby_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Tabby_NH_2.png
+   101  Tabby  ->  https://dodo.ac/np/images/4/41/Tabby_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Tad_NH.png
+    76  Tad  ->  https://dodo.ac/np/images/6/67/Tad_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Tad_NH_2.png
+   120  Tad  ->  https://dodo.ac/np/images/c/cb/Tad_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Tammi_NH.png
+    69  Tammi  ->  https://dodo.ac/np/images/a/a8/Tammi_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Tammi_NH_2.png
+   107  Tammi  ->  https://dodo.ac/np/images/7/7b/Tammi_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Tammy_NH.png
+    69  Tammy  ->  https://dodo.ac/np/images/a/aa/Tammy_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Tammy_NH_2.png
+   119  Tammy  ->  https://dodo.ac/np/images/3/3e/Tammy_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Tangy_NH.png
+    57  Tangy  ->  https://dodo.ac/np/images/6/6f/Tangy_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Tangy_NH_2.png
+   101  Tangy  ->  https://dodo.ac/np/images/0/07/Tangy_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Tank_NH.png
+    74  Tank  ->  https://dodo.ac/np/images/d/d9/Tank_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Tank_NH_1.png
+    79  Tank  ->  https://dodo.ac/np/images/5/55/Tank_NH_1.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Tank_NH_2.png
+    68  Tank  ->  https://dodo.ac/np/images/e/e5/Tank_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Tasha_NH.png
+   100  Tasha  ->  https://dodo.ac/np/images/3/35/Tasha_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Tasha_NH_2.png
+    98  Tasha  ->  https://dodo.ac/np/images/e/e6/Tasha_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Teddy_NH.png
+    67  Teddy  ->  https://dodo.ac/np/images/b/b9/Teddy_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Teddy_NH_2.png
+    84  Teddy  ->  https://dodo.ac/np/images/1/1d/Teddy_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Tex_NH.png
+    91  Tex  ->  https://dodo.ac/np/images/4/44/Tex_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Tex_NH_2.png
+   120  Tex  ->  https://dodo.ac/np/images/a/a8/Tex_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Tia_NH.png
+    82  Tia  ->  https://dodo.ac/np/images/0/0d/Tia_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Tia_NH_2.png
+    84  Tia  ->  https://dodo.ac/np/images/4/4d/Tia_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Tiffany_NH.png
+    59  Tiffany  ->  https://dodo.ac/np/images/f/f0/Tiffany_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Tiffany_NH_2.png
+    57  Tiffany  ->  https://dodo.ac/np/images/9/93/Tiffany_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Timbra_NH.png
+    98  Timbra  ->  https://dodo.ac/np/images/6/6f/Timbra_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Timbra_NH_2.png
+    84  Timbra  ->  https://dodo.ac/np/images/a/a9/Timbra_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Tipper_NH.png
+    71  Tipper  ->  https://dodo.ac/np/images/7/75/Tipper_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Tipper_NH_2.png
+    91  Tipper  ->  https://dodo.ac/np/images/0/0a/Tipper_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Tom_NH.png
+    57  Tom  ->  https://dodo.ac/np/images/d/d1/Tom_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Tom_NH_2.png
+   101  Tom  ->  https://dodo.ac/np/images/4/46/Tom_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Truffles_NH.png
+    68  Truffles  ->  https://dodo.ac/np/images/e/eb/Truffles_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Truffles_NH_1.png
+    65  Truffles  ->  https://dodo.ac/np/images/9/99/Truffles_NH_1.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Truffles_NH_2.png
+   104  Truffles  ->  https://dodo.ac/np/images/6/60/Truffles_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Tucker_NH.png
+    91  Tucker  ->  https://dodo.ac/np/images/7/7c/Tucker_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Tucker_NH_2.png
+    90  Tucker  ->  https://dodo.ac/np/images/1/1f/Tucker_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Tutu_NH.png
+    67  Tutu  ->  https://dodo.ac/np/images/9/93/Tutu_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Tutu_NH_2.png
+    84  Tutu  ->  https://dodo.ac/np/images/5/5e/Tutu_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Twiggy_NH.png
+    64  Twiggy  ->  https://dodo.ac/np/images/6/67/Twiggy_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Twiggy_NH_2.png
+   119  Twiggy  ->  https://dodo.ac/np/images/a/a0/Twiggy_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Tybalt_NH.png
+    69  Tybalt  ->  https://dodo.ac/np/images/0/0f/Tybalt_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Tybalt_NH_2.png
+    63  Tybalt  ->  https://dodo.ac/np/images/1/1d/Tybalt_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Ursala_NH.png
+    67  Ursala  ->  https://dodo.ac/np/images/6/65/Ursala_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Ursala_NH_2.png
+    84  Ursala  ->  https://dodo.ac/np/images/9/9a/Ursala_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Velma_NH.png
+    86  Velma  ->  https://dodo.ac/np/images/5/59/Velma_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Velma_NH_2.png
+   106  Velma  ->  https://dodo.ac/np/images/2/25/Velma_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Vesta_NH.png
+    95  Vesta  ->  https://dodo.ac/np/images/7/7c/Vesta_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Vesta_NH_1.png
+    98  Vesta  ->  https://dodo.ac/np/images/0/06/Vesta_NH_1.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Vesta_NH_2.png
+    83  Vesta  ->  https://dodo.ac/np/images/9/9a/Vesta_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Vic_NH.png
+    74  Vic  ->  https://dodo.ac/np/images/1/1d/Vic_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Vic_NH_2.png
+    92  Vic  ->  https://dodo.ac/np/images/3/3b/Vic_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Victoria_NH.png
+    68  Victoria  ->  https://dodo.ac/np/images/d/da/Victoria_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Victoria_NH_2.png
+    86  Victoria  ->  https://dodo.ac/np/images/c/cc/Victoria_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Violet_NH.png
+   103  Violet  ->  https://dodo.ac/np/images/6/6b/Violet_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Violet_NH_2.png
+    86  Violet  ->  https://dodo.ac/np/images/b/b1/Violet_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Vivian_NH.png
+    60  Vivian  ->  https://dodo.ac/np/images/2/24/Vivian_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Vivian_NH_2.png
+    62  Vivian  ->  https://dodo.ac/np/images/5/54/Vivian_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Vladimir_NH.png
+    69  Vladimir  ->  https://dodo.ac/np/images/7/75/Vladimir_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Vladimir_NH_2.png
+    65  Vladimir  ->  https://dodo.ac/np/images/0/02/Vladimir_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Wade_NH.png
+    91  Wade  ->  https://dodo.ac/np/images/5/52/Wade_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Wade_NH_2.png
+   120  Wade  ->  https://dodo.ac/np/images/f/f8/Wade_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Walker_NH.png
+    72  Walker  ->  https://dodo.ac/np/images/0/0f/Walker_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Walker_NH_2.png
+   106  Walker  ->  https://dodo.ac/np/images/b/b1/Walker_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Walt_NH.png
+    71  Walt  ->  https://dodo.ac/np/images/b/bf/Walt_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Walt_NH_2.png
+    91  Walt  ->  https://dodo.ac/np/images/a/a6/Walt_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Wart_Jr._NH.png
+    76  Wart Jr.  ->  https://dodo.ac/np/images/2/21/Wart_Jr._NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Wart_Jr._NH_2.png
+   120  Wart Jr.  ->  https://dodo.ac/np/images/8/8d/Wart_Jr._NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Weber_NH.png
+    76  Weber  ->  https://dodo.ac/np/images/6/66/Weber_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Weber_NH_2.png
+   120  Weber  ->  https://dodo.ac/np/images/8/87/Weber_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Wendy_NH.png
+    98  Wendy  ->  https://dodo.ac/np/images/2/23/Wendy_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Wendy_NH_2.png
+    83  Wendy  ->  https://dodo.ac/np/images/9/94/Wendy_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Whitney_NH.png
+    60  Whitney  ->  https://dodo.ac/np/images/3/36/Whitney_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Whitney_NH_2.png
+    62  Whitney  ->  https://dodo.ac/np/images/6/69/Whitney_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Willow_NH.png
+    98  Willow  ->  https://dodo.ac/np/images/6/62/Willow_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Willow_NH_2.png
+    83  Willow  ->  https://dodo.ac/np/images/e/e7/Willow_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Winnie_NH.png
+    68  Winnie  ->  https://dodo.ac/np/images/b/b8/Winnie_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Winnie_NH_2.png
+    86  Winnie  ->  https://dodo.ac/np/images/1/17/Winnie_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Wolfgang_NH.png
+    60  Wolfgang  ->  https://dodo.ac/np/images/a/aa/Wolfgang_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Wolfgang_NH_2.png
+    62  Wolfgang  ->  https://dodo.ac/np/images/f/fc/Wolfgang_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Yuka_NH.png
+   101  Yuka  ->  https://dodo.ac/np/images/c/ca/Yuka_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Yuka_NH_2.png
+   113  Yuka  ->  https://dodo.ac/np/images/4/49/Yuka_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Zell_NH.png
+    71  Zell  ->  https://dodo.ac/np/images/c/c0/Zell_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Zell_NH_2.png
+    96  Zell  ->  https://dodo.ac/np/images/2/2b/Zell_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Zucker_NH.png
+    66  Zucker  ->  https://dodo.ac/np/images/7/7f/Zucker_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Zucker_NH_2.png
+    75  Zucker  ->  https://dodo.ac/np/images/2/26/Zucker_NH_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Sasha_amiibo.png
+    59  Sasha  ->  https://dodo.ac/np/images/9/90/Sasha_amiibo.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Ione_amiibo.png
+   105  Ione  ->  https://dodo.ac/np/images/4/40/Ione_amiibo.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Tiansheng_amiibo.png
+    77  Tiansheng  ->  https://dodo.ac/np/images/5/5d/Tiansheng_amiibo.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Shino_amiibo.png
+    71  Shino  ->  https://dodo.ac/np/images/2/26/Shino_amiibo.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Marlo_amiibo.png
+    72  Marlo  ->  https://dodo.ac/np/images/c/c1/Marlo_amiibo.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Petri_amiibo.png
+    77  Petri  ->  https://dodo.ac/np/images/7/7e/Petri_amiibo.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Cephalobot_amiibo.png
+    75  Cephalobot  ->  https://dodo.ac/np/images/b/b5/Cephalobot_amiibo.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Quinn_amiibo.png
+    92  Quinn  ->  https://dodo.ac/np/images/a/a2/Quinn_amiibo.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Ace_amiibo.png
+    68  Ace  ->  https://dodo.ac/np/images/9/91/Ace_amiibo.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Rio_amiibo.png
+    66  Rio  ->  https://dodo.ac/np/images/7/7e/Rio_amiibo.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Zoe_amiibo.png
+    81  Zoe  ->  https://dodo.ac/np/images/0/0b/Zoe_amiibo.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Faith_amiibo.png
+    92  Faith  ->  https://dodo.ac/np/images/5/58/Faith_amiibo.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Azalea_amiibo.png
+    76  Azalea  ->  https://dodo.ac/np/images/e/ef/Azalea_amiibo.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Chabwick_amiibo.png
+   102  Chabwick  ->  https://dodo.ac/np/images/6/60/Chabwick_amiibo.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Frett_amiibo.png
+    72  Frett  ->  https://dodo.ac/np/images/b/b3/Frett_amiibo.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Roswell_amiibo.png
+    71  Roswell  ->  https://dodo.ac/np/images/d/df/Roswell_amiibo.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Oak_Tree_NH.png
+    95  Hardwood tree  ->  https://dodo.ac/np/images/d/d9/Oak_Tree_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Oak_Tree_NH_Fall.png
+    96  Hardwood tree (fall)  ->  https://dodo.ac/np/images/b/b3/Oak_Tree_NH_Fall.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Oak_Tree_NH_Winter.png
+    96  Hardwood tree (winter)  ->  https://dodo.ac/np/images/a/a8/Oak_Tree_NH_Winter.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Oak_Tree_NH_Spring.png
+    96  Hardwood tree (cherry blossoms season)  ->  https://dodo.ac/np/images/0/0e/Oak_Tree_NH_Spring.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Cedar_Tree_NH.png
+    61  Cedar tree  ->  https://dodo.ac/np/images/0/04/Cedar_Tree_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Palm_Tree_NH.png
+   120  Palm tree  ->  https://dodo.ac/np/images/7/79/Palm_Tree_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Apple_(fruit)_NH.png
+   103  Apple  ->  https://dodo.ac/np/images/3/3e/Apple_%28fruit%29_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Cherry_(fruit)_NH.png
+   110  Cherry  ->  https://dodo.ac/np/images/6/64/Cherry_%28fruit%29_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Coconut_NH.png
+   120  Coconut  ->  https://dodo.ac/np/images/b/bd/Coconut_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Orange_NH.png
+   102  Orange  ->  https://dodo.ac/np/images/1/13/Orange_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Peach_NH.png
+   120  Peach  ->  https://dodo.ac/np/images/a/a0/Peach_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Pear_NH.png
+    83  Pear  ->  https://dodo.ac/np/images/a/a7/Pear_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Flowers_NH_Artwork.png
+   120  Flowers  ->  https://dodo.ac/np/images/8/8e/Flowers_NH_Artwork.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Flowers_NH_Artwork_2.png
+   120  Flowers  ->  https://dodo.ac/np/images/8/84/Flowers_NH_Artwork_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Clump_of_Weeds_NH_Artwork.png
+   120  Clump of weeds  ->  https://dodo.ac/np/images/d/d3/Clump_of_Weeds_NH_Artwork.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Blue_House_NH_Artwork.png
+   120  House (player)  ->  https://dodo.ac/np/images/d/da/Blue_House_NH_Artwork.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Green_House_NH_Artwork.png
+   120  House (player)  ->  https://dodo.ac/np/images/4/49/Green_House_NH_Artwork.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Red_House_NH_Artwork.png
+   120  House (player)  ->  https://dodo.ac/np/images/8/8a/Red_House_NH_Artwork.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Villager_House_NH_Artwork.png
+   120  Villager house  ->  https://dodo.ac/np/images/2/29/Villager_House_NH_Artwork.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Able_Sisters_NH.png
+   120  Able Sisters  ->  https://dodo.ac/np/images/d/df/Able_Sisters_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Airport_NH_Artwork.png
+   120  Airport  ->  https://dodo.ac/np/images/6/68/Airport_NH_Artwork.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Museum_NH.png
+   120  Museum  ->  https://dodo.ac/np/images/2/24/Museum_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Reveal_Teaser_Artwork.png
+   120  Artwork from the game's 2018 reveal  ->  https://dodo.ac/np/images/8/8d/NH_Reveal_Teaser_Artwork.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Animal_Crossing_2019_announcement_logo.png
+   120  9/13/18 Direct reveal logo  ->  https://dodo.ac/np/images/4/4b/Animal_Crossing_2019_announcement_logo.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Key_Art.jpg
+   120  Key art  ->  https://dodo.ac/np/images/1/19/NH_Key_Art.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Key_Art_2.jpg
+   120  Key art  ->  https://dodo.ac/np/images/1/1f/NH_Key_Art_2.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Key_Art_3.jpg
+    86  Key art  ->  https://dodo.ac/np/images/5/5b/NH_Key_Art_3.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Key_Art_4.jpg
+    40  Key art  ->  https://dodo.ac/np/images/c/ce/NH_Key_Art_4.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Key_Art_5.jpg
+   120  Key art  ->  https://dodo.ac/np/images/7/76/NH_Key_Art_5.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Key_Art_Logoless.jpg
+   120  Logoless key art  ->  https://dodo.ac/np/images/e/e5/NH_Key_Art_Logoless.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Key_Art_JA.jpg
+   120  Japanese key art  ->  https://dodo.ac/np/images/7/7e/NH_Key_Art_JA.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Spring_NH_Artwork.jpg
+   120  Spring  ->  https://dodo.ac/np/images/2/27/Spring_NH_Artwork.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Summer_NH_Artwork.jpg
+   120  Summer  ->  https://dodo.ac/np/images/5/55/Summer_NH_Artwork.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Fall_NH_Artwork.png
+   120  Fall  ->  https://dodo.ac/np/images/e/ef/Fall_NH_Artwork.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Winter_NH_Artwork.jpg
+   120  Winter  ->  https://dodo.ac/np/images/2/26/Winter_NH_Artwork.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Free_Summer_Update_Wave_1_NH_Artwork.jpg
+   120  Banner artwork for the 1.3.0 Free Summer Update (Wave 1)  ->  https://dodo.ac/np/images/d/dc/Free_Summer_Update_Wave_1_NH_Artwork.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Summer_Update_Wave_2_NH_Artwork.jpg
+   120  Banner artwork for the 1.4.0 Summer Update (Wave 2)  ->  https://dodo.ac/np/images/8/89/Summer_Update_Wave_2_NH_Artwork.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Fall_Banner_NH_Artwork.jpg
+   120  Banner artwork for fall  ->  https://dodo.ac/np/images/d/d5/Fall_Banner_NH_Artwork.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Nintendo_Magazine_Summer_2020_60.jpg
+    85  -  ->  https://dodo.ac/np/images/e/ec/Nintendo_Magazine_Summer_2020_60.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Airport_NH.png
+   120  Two players boarding Wilbur's plane  ->  https://dodo.ac/np/images/0/02/Airport_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Building_NH.png
+   120  A player building  ->  https://dodo.ac/np/images/e/e2/Building_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Crafting_NH.png
+   120  A player crafting  ->  https://dodo.ac/np/images/5/57/Crafting_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Decorate_NH.png
+   120  A player decorating  ->  https://dodo.ac/np/images/b/b5/Decorate_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_House.png
+   120  A player outside a house  ->  https://dodo.ac/np/images/5/56/NH_House.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Pole_Vaulting_NH.png
+   120  A player using a vaulting pole  ->  https://dodo.ac/np/images/1/11/Pole_Vaulting_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Tent_NH.png
+   120  A player outside a tent  ->  https://dodo.ac/np/images/6/62/Tent_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Room_NH_Artwork.jpg
+   120  A player in a room with Roscoe and Kidd  ->  https://dodo.ac/np/images/3/31/Room_NH_Artwork.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Hotel_NH.png
+   120  A player, Whitney, and Kapp'n's family outside the hotel  ->  https://dodo.ac/np/images/9/96/Hotel_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Special_Characters_NH.jpg
+   120  Several special characters  ->  https://dodo.ac/np/images/b/bf/Special_Characters_NH.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Group_Artwork_NH.png
+   120  Several special characters and villagers  ->  https://dodo.ac/np/images/8/84/Group_Artwork_NH.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:New_Horizons_%C3%97_Yokohama_Hakkeijima_Sea_Paradise_Event_Postcard.jpg
+   120  Postcard for the Animal Crossing: New Horizons × Yokohama Hakkeijima Sea Paradise event in 2021.  ->  https://dodo.ac/np/images/a/a9/New_Horizons_%C3%97_Yokohama_Hakkeijima_Sea_Paradise_Event_Postcard.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Twitter_Christmas_Artwork.jpg
+   120  Christmas (2020)  ->  https://dodo.ac/np/images/6/60/NH_Twitter_Christmas_Artwork.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Twitter_2021_Artwork.jpg
+   120  New Year's Day (2021)  ->  https://dodo.ac/np/images/b/bb/NH_Twitter_2021_Artwork.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Twitter_1st_Anniversary.jpg
+   120  The game's first anniversary (March 20, 2021)  ->  https://dodo.ac/np/images/0/02/NH_Twitter_1st_Anniversary.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Twitter_2022_Artwork.jpg
+   120  New Year's Day (2022)  ->  https://dodo.ac/np/images/d/da/NH_Twitter_2022_Artwork.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Twitter_Summer_Artwork.jpg
+   120  Summer (2022)  ->  https://dodo.ac/np/images/e/e2/NH_Twitter_Summer_Artwork.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Twitter_2023_Artwork.jpg
+   120  New Year's Day (2023)  ->  https://dodo.ac/np/images/9/9d/NH_Twitter_2023_Artwork.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Twitter_2024_Artwork.jpg
+   120  New Year's Day (2024)  ->  https://dodo.ac/np/images/8/80/NH_Twitter_2024_Artwork.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Twitter_Summer_2024_Artwork.jpg
+   120  Summer (2024)  ->  https://dodo.ac/np/images/6/69/NH_Twitter_Summer_2024_Artwork.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Twitter_2025_Artwork.jpg
+   120  New Year's Day (2025)  ->  https://dodo.ac/np/images/5/56/NH_Twitter_2025_Artwork.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Twitter_5th_Anniversary.jpg
+   120  The game's fifth anniversary (March 20, 2025)  ->  https://dodo.ac/np/images/a/a6/NH_Twitter_5th_Anniversary.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Twitter_2026_Artwork.jpg
+   120  New Year's Day (2026)  ->  https://dodo.ac/np/images/6/67/NH_Twitter_2026_Artwork.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Tumblr_Tom_Nook_Valentine.jpg
+   120  A valentine featuring Tom Nook  ->  https://dodo.ac/np/images/a/a5/NH_Tumblr_Tom_Nook_Valentine.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Tumblr_Isabelle_Valentine.jpg
+   120  A valentine featuring Isabelle  ->  https://dodo.ac/np/images/d/d4/NH_Tumblr_Isabelle_Valentine.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Tumblr_K.K._Slider_Valentine.jpg
+   120  A valentine featuring K.K. Slider  ->  https://dodo.ac/np/images/d/d1/NH_Tumblr_K.K._Slider_Valentine.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Tumblr_Player_Valentine.jpg
+   120  A valentine featuring a player  ->  https://dodo.ac/np/images/f/fb/NH_Tumblr_Player_Valentine.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_1_Month_Promo.jpg
+   120  -  ->  https://dodo.ac/np/images/7/78/NH_1_Month_Promo.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_My_Nintendo_Wallpaper_(Island,_Desktop).jpg
+   120  My Nintendo desktop wallpaper  ->  https://dodo.ac/np/images/d/d5/NH_My_Nintendo_Wallpaper_%28Island%2C_Desktop%29.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_My_Nintendo_Wallpaper_(Island,_Mobile).jpg
+    67  My Nintendo mobile wallpaper  ->  https://dodo.ac/np/images/9/90/NH_My_Nintendo_Wallpaper_%28Island%2C_Mobile%29.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_My_Nintendo_Wallpaper_(Characters,_Desktop).jpg
+   120  My Nintendo desktop wallpaper  ->  https://dodo.ac/np/images/f/fb/NH_My_Nintendo_Wallpaper_%28Characters%2C_Desktop%29.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_My_Nintendo_Wallpaper_(Characters,_Mobile).jpg
+    67  My Nintendo mobile wallpaper  ->  https://dodo.ac/np/images/8/82/NH_My_Nintendo_Wallpaper_%28Characters%2C_Mobile%29.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_My_Nintendo_Wallpaper_(Pattern,_Desktop).jpg
+   120  My Nintendo desktop wallpaper  ->  https://dodo.ac/np/images/5/5b/NH_My_Nintendo_Wallpaper_%28Pattern%2C_Desktop%29.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_My_Nintendo_Wallpaper_(Pattern,_Mobile).jpg
+    67  My Nintendo mobile wallpaper  ->  https://dodo.ac/np/images/8/85/NH_My_Nintendo_Wallpaper_%28Pattern%2C_Mobile%29.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_My_Nintendo_Wallpaper_(Tom_Nook,_Desktop).jpg
+   120  My Nintendo desktop wallpaper  ->  https://dodo.ac/np/images/d/d3/NH_My_Nintendo_Wallpaper_%28Tom_Nook%2C_Desktop%29.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_My_Nintendo_Wallpaper_(Tom_Nook,_Mobile).jpg
+    67  My Nintendo mobile wallpaper  ->  https://dodo.ac/np/images/0/04/NH_My_Nintendo_Wallpaper_%28Tom_Nook%2C_Mobile%29.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_My_Nintendo_Wallpaper_2026_(Desktop).png
+   120  My Nintendo desktop wallpaper  ->  https://dodo.ac/np/images/5/58/NH_My_Nintendo_Wallpaper_2026_%28Desktop%29.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_My_Nintendo_Wallpaper_2026_(Mobile).png
+    67  My Nintendo mobile wallpaper  ->  https://dodo.ac/np/images/9/98/NH_My_Nintendo_Wallpaper_2026_%28Mobile%29.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Characters_NH_Concept_Art.jpg
+   120  A variety of characters and players drawn in different styles  ->  https://dodo.ac/np/images/8/85/Characters_NH_Concept_Art.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Villagers_NH_Concept_Art.jpg
+   120  Sherb, Judy, Dom, Audie, and Cyd  ->  https://dodo.ac/np/images/b/b9/Villagers_NH_Concept_Art.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Dolly_NH_Concept_Art.jpg
+   120  Dolly  ->  https://dodo.ac/np/images/a/aa/Dolly_NH_Concept_Art.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Animal_Crossing_New_Horizons_CEDEC_2020_Pre-Release_Content_14.jpg
+   120  Retro fan  ->  https://dodo.ac/np/images/0/00/Animal_Crossing_New_Horizons_CEDEC_2020_Pre-Release_Content_14.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Animal_Crossing_New_Horizons_CEDEC_2020_Pre-Release_Content_15.jpg
+   120  Retro fan  ->  https://dodo.ac/np/images/d/de/Animal_Crossing_New_Horizons_CEDEC_2020_Pre-Release_Content_15.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Animal_Crossing_New_Horizons_CEDEC_2020_Pre-Release_Content_16.jpg
+   120  Retro fan  ->  https://dodo.ac/np/images/8/89/Animal_Crossing_New_Horizons_CEDEC_2020_Pre-Release_Content_16.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Animal_Crossing_New_Horizons_CEDEC_2020_Pre-Release_Content_17.jpg
+   120  Bamboo doll  ->  https://dodo.ac/np/images/c/c4/Animal_Crossing_New_Horizons_CEDEC_2020_Pre-Release_Content_17.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Animal_Crossing_New_Horizons_CEDEC_2020_Pre-Release_Content_18.png
+   120  Lighthouse  ->  https://dodo.ac/np/images/5/51/Animal_Crossing_New_Horizons_CEDEC_2020_Pre-Release_Content_18.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Furniture_NH_Concept_Art.jpg
+   120  Various furniture items  ->  https://dodo.ac/np/images/f/fa/Furniture_NH_Concept_Art.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Photo_Frame_1.png
+   120  -  ->  https://dodo.ac/np/images/a/a4/NH_Photo_Frame_1.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Photo_Frame_2.png
+   120  -  ->  https://dodo.ac/np/images/c/c5/NH_Photo_Frame_2.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Photo_Frame_3.png
+   120  -  ->  https://dodo.ac/np/images/b/bf/NH_Photo_Frame_3.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Photo_Frame_4.png
+   120  -  ->  https://dodo.ac/np/images/b/b4/NH_Photo_Frame_4.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Photo_Frame_5.png
+   120  -  ->  https://dodo.ac/np/images/0/02/NH_Photo_Frame_5.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Photo_Frame_6.png
+   120  -  ->  https://dodo.ac/np/images/f/f5/NH_Photo_Frame_6.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Photo_Frame_7.png
+   120  -  ->  https://dodo.ac/np/images/9/9a/NH_Photo_Frame_7.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Photo_Frame_8.png
+   120  -  ->  https://dodo.ac/np/images/f/f6/NH_Photo_Frame_8.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Photo_Frame_9.png
+   120  -  ->  https://dodo.ac/np/images/e/e8/NH_Photo_Frame_9.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Photo_Frame_10.png
+   120  -  ->  https://dodo.ac/np/images/5/51/NH_Photo_Frame_10.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Photo_Frame_11.png
+   120  -  ->  https://dodo.ac/np/images/c/c3/NH_Photo_Frame_11.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Photo_Frame_12.png
+   120  -  ->  https://dodo.ac/np/images/1/17/NH_Photo_Frame_12.png
+    36  -  ->  https://dodo.ac/np/images/1/1b/Take_a_Picture_NH_Reaction_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Switch_New_Horizons_Console.jpg
+   120  Nintendo Switch  ->  https://dodo.ac/np/images/3/37/Switch_New_Horizons_Console.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Isabelle_Build-A-Bear_Plush.jpg
+   120  Isabelle (Build-A-Bear Workshop)  ->  https://dodo.ac/np/images/7/76/Isabelle_Build-A-Bear_Plush.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Tom_Nook_Build-A-Bear_Plush.jpg
+   120  Tom Nook (Build-A-Bear Workshop)  ->  https://dodo.ac/np/images/5/59/Tom_Nook_Build-A-Bear_Plush.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:CultureFly_-_New_Horizons_Collector%27s_Box.jpg
+   120  -  ->  https://dodo.ac/np/images/5/55/CultureFly_-_New_Horizons_Collector%27s_Box.jpg
+    88  Creative Commons Attribution-ShareAlike 4.0 International  ->  https://dodo.ac/np/images/cc-by-sa.png
+    88  Powered by MediaWiki  ->  https://dodo.ac/np/images/poweredby_mediawiki.png
+[2065 pictures; fetch good ones with: gm add NNN https://nookipedia.com/wiki/Animal_Crossing:_New_Horizons/Gallery ADDRESS ...]

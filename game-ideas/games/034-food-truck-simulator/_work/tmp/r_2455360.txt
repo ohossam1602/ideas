@@ -1,0 +1,51 @@
+{
+ "response": {
+  "query_summary": {
+   "num_reviews": 1,
+   "review_score": 5,
+   "review_score_desc": "Mixed",
+   "total_positive": 493,
+   "total_negative": 497,
+   "total_reviews": 990
+  },
+  "reviews": [
+   {
+    "recommendationid": "222248293",
+    "author": {
+     "steamid": "76561198051128583",
+     "num_reviews": 39,
+     "playtime_forever": 436,
+     "playtime_last_two_weeks": 0,
+     "playtime_at_review": 387,
+     "last_played": 1785831540
+    },
+    "language": "schinese",
+    "review": "我作为职业厨师，Cooking Simulator的忠实玩家，虽然十分不满你们放弃了对一代游戏的修复及优化而全力投入到二代的开发这种行为，但是依然表示理解并且对二代充满期待。\n然而愚人节上线的二代让我感觉这完全是个愚人节笑话：\n1.游戏放弃了一代中非常亮眼的超高自由度，玩家无法再按照自己的喜好随意切割食材或是用不同方式加工，而是改成了与同类游戏“主厨人生(Chef Life:A Restaurant Simulator)\"类似的制作及摆盘系统。但是你们对于摆盘装饰的想象力远远低于主厨人生这款几年前的游戏，无论是菜式的丰富程度，制作流程，摆盘多样性甚至是食材的材质表现都乏善可陈，毫无新意可言。\n2.极差的优化及画面，极低的帧数让游戏毫无流畅度可言（我想我的电脑配置应该还不至于过于落后无法运行此款游戏），画面简陋甚至让我觉得可能比不上一代的游戏画质\n3.此款游戏一直强推的联机系统，根据所有的玩家反馈来看是一塌糊涂。也许你们可以考虑参考同类游戏鼠鼠餐厅（Restaurats)?\n4.愚蠢的新手教程，完全限制了玩家的一举一动。然而在第一日强行要求玩家选择五道菜的菜单并且强制花光玩家所有现金购买了食材后，却没有购买相应的工具（没有homogenizer要如何制作浓汤呢？）。那么我可以自行购买一个吗？不行，因为教程花光了我所有的钱，并且还强制存档了（这也让我有了新的疑问，这是一款料理模拟游戏又不是Dark Souls,有必要把存读档系统作的那么硬核吗？）\n我依然坚持认为Cooking Simulator 1 是一款及其优秀的烹饪游戏，它既可以满足单纯的烹饪爱好者在游戏里对烹饪为所欲为，也可以让资深厨师满足在压力下按部就班高质量完成客户订单的成就感。但是你们抛弃了它，对游戏长久以来的BUG视而不见，寄希望于“更有商业价值”的二代。但是目前二代的游戏表现完全不符合预期让人失望至极。我甚至可以断言只要你们把一代游戏的厨房空间放大，再加入联机系统，其他什么也不做，它的表现及评价也能远远高于这款让我期待了那么多年的CookingSimulator2\n\n===================================================\n\n三个月过去了，“不知为何”沉寂了很久的CS1 迎来了大量更新修复。虽然它们迟到了很久很久，我可能也不会再花时间重温它，不过中国有句老话“亡羊补牢为时未晚”，希望有后来者能够享受到更完美的CS1 吧…\n于是我再次拿起了CS2，看看它是不是也更新了（毕竟游戏开发者专门来回复了我）\n\n首先是卡顿问题，刚进入游戏时观察四周是仍然会发生严重卡顿，但是随着教程继续卡顿情况基本缓解，可以流畅游玩（✔）\n然后是新手教程，依然是那么的…令人头疼，玩家行动依然被完全限制，例如我想多观察一下技能系统或是食谱流程时，系统会强制你去看“教程要求你”去看的界面，毫无自由度的教程会让大量新玩家失去探索的兴趣。然后教程引导非常的“照本宣科”。优秀的游戏会引导玩家在游戏过程中摸索各个游戏功能，而在CS2 的新手教程中则是用大量枯燥的文本强行把教程甩到玩家脸上，并且在过程中不能跳过不能存档不能先转头去看一下我比较感兴趣想优先阅读的信息。感觉这个新手教程是你初中二年级的戴着眼镜中年秃头的古板老师做出来的考试笔记，而并不是来自一个休闲游戏。（×）\n第三是料理本身……画面倒是比之前好了一些，但是我感觉游戏剔除了CS1 的高自由度后游戏性大大下降，首先是料理制作过程，体验下来的感受就是CS2的烹饪是将CS1中所有有趣的部分删除掉，只剩下机械化的赛博上班：确实烹饪流程更接近我日常厨房中的工作，但它不有趣，没有想象力，我为什么要玩这个游戏而不是回去加班呢？其次摆盘系统，正因为无法自由处理食材，摆盘变得千篇一律，无法发挥创意和想象力，你能做的只有调整食材掉落下来的位置和角度，再选择一个酱汁的形状……真的只能选择形状（参考一下Chef Life:A Restaurant Simulator吧！他们有趣的多啊）\n我猜你要反驳我了，游戏中添加了修改食谱增加自己创意的系统以及不同客人不同口味的模式……当然这个系统是不错啦，但是说到底这就是一个没什么意思的加减法游戏：工人爱吃咸的就加一点咸味调料，学生爱吃油腻的就加一点油腻食材…还是那句话，这并不有趣，这只是一道算术题。（×）\n最后是联机系统，我完全提不起兴趣去尝试（但是我个人想要提个建议，为什么你们一直在强调化妆服装道具发型脸型这些系统啊？就我个人而言，谁在乎这些啊？谁是为了DIY一个紫眉毛绿眼影挑染长发奇装异服的LGBTQ角色来玩这个游戏的啊？在厨房里给我穿好全套厨师服戴好厨师帽并且不能化妆否则滚出我的厨房好吗？）\n\n总而言之……我是耐着性子好不容易打完新手教程，确实要比三个月前好一点点点点点，但是差评……很遗憾，还是差评",
+    "timestamp_created": 1775047295,
+    "timestamp_updated": 1785246440,
+    "voted_up": false,
+    "votes_up": 174,
+    "votes_funny": 4,
+    "weighted_vote_score": 0.9348275661468506,
+    "comment_count": 0,
+    "steam_purchase": true,
+    "received_for_free": false,
+    "written_during_early_access": false,
+    "developer_response": "On your points about visuals and optimization, performance and overall smoothness have been one of the biggest priorities since release. We’ve already pushed multiple hotfixes and major updates targeting FPS drops, stuttering, multiplayer stability, and general optimization, but we’re aware there are still situations where the game doesn’t run consistently across setups.\n\nMultiplayer is another major focus area. We know co-op is a core expectation for many players, and we’re continuously working on improving stability, syncing, and reducing the kinds of desync and usability issues that have been widely reported.\n\nRegarding the tutorial and early-game economy flow, including situations where players can end up locked into choices without enough flexibility or guidance, that’s exactly the kind of onboarding and progression friction we’re reviewing closely based on feedback like yours.\n\nIf you want to see what’s already been improved since launch, here’s the full breakdown:\nhttps://steamcommunity.com/games/2455360/announcements/detail/669493881546475685?snr=2___\n\nAppreciate you taking the time to write all of this out so clearly, even with how disappointed you are right now.\n\nChris",
+    "timestamp_dev_responded": 1781861888,
+    "primarily_steam_deck": false,
+    "refunded": false,
+    "hardware": {
+     "os": "Windows 11",
+     "cpu_name": "13th Gen Intel(R) Core(TM) i7-13700KF",
+     "adapter_description": "NVIDIA GeForce RTX 5060 Ti",
+     "system_ram": "32581",
+     "vram_size": 16050
+    }
+   }
+  ],
+  "cursor": "AoMFQFRTa4AAAAAFP+3qHGAAAAB11ufPBg==",
+  "day_range_used": 0,
+  "total_matching": 990
+ }
+}

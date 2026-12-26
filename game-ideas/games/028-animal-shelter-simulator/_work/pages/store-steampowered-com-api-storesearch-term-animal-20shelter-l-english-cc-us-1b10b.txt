@@ -1,0 +1,178 @@
+ADDRESS: https://store.steampowered.com/api/storesearch/?term=animal%20shelter&l=english&cc=US
+READ ON: 2026-12-25
+
+{
+ "total": 10,
+ "items": [
+  {
+   "type": "app",
+   "name": "Animal Shelter 2",
+   "id": 2658510,
+   "price": {
+    "currency": "USD",
+    "initial": 2499,
+    "final": 1449
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2658510/e4da6f71766a1a57a586a5d7be977bca384456f6/capsule_231x87.jpg?t=1790597471",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  },
+  {
+   "type": "app",
+   "name": "Animal Shelter",
+   "id": 1239320,
+   "price": {
+    "currency": "USD",
+    "initial": 1999,
+    "final": 279
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1239320/capsule_231x87.jpg?t=1790680781",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Animal Shelter 2: Prologue",
+   "id": 2887780,
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2887780/capsule_231x87.jpg?t=1753004959",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Animal Shelter 2 Demo",
+   "id": 2658520,
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2658520/e4da6f71766a1a57a586a5d7be977bca384456f6/capsule_231x87.jpg?t=1752774541",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  },
+  {
+   "type": "app",
+   "name": "Animal Shelter 2 - Little Friends DLC",
+   "id": 4119650,
+   "price": {
+    "currency": "USD",
+    "initial": 799,
+    "final": 519
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4119650/2f33a72cc11eb52815e9859fa14ac8d57d0d01b1/capsule_231x87.jpg?t=1773905737",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  },
+  {
+   "type": "app",
+   "name": "Animal Shelter 2 - Vet Clinic DLC",
+   "id": 4247800,
+   "price": {
+    "currency": "USD",
+    "initial": 599,
+    "final": 401
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4247800/c2a268e21dcb58ac9219182ae8933ef3280f6b05/capsule_231x87.jpg?t=1794159380",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  },
+  {
+   "type": "app",
+   "name": "Animal Shelter 2 - Hunting Dogs Pack",
+   "id": 4613570,
+   "price": {
+    "currency": "USD",
+    "initial": 499,
+    "final": 334
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4613570/19aceba1272de0a6ccdea201b14b4e403a705729/capsule_231x87.jpg?t=1782771324",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  },
+  {
+   "type": "app",
+   "name": "Animal Shelter 2 - Fluffy Cats Pack",
+   "id": 4831020,
+   "price": {
+    "currency": "USD",
+    "initial": 399,
+    "final": 279
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4831020/c62c37199ecd11115da0a52cb68373b9d3acd11e/capsule_231x87.jpg?t=1784551685",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Animal Shelter: Prologue",
+   "id": 1661260,
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1661260/capsule_231x87.jpg?t=1743590309",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Animal Shelter Soundtrack",
+   "id": 1941820,
+   "price": {
+    "currency": "USD",
+    "initial": 499,
+    "final": 169
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1941820/capsule_231x87.jpg?t=1656350070",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": true
+   },
+   "streamingvideo": false
+  }
+ ]
+}

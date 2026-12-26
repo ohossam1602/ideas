@@ -1,0 +1,164 @@
+ADDRESS: https://nookipedia.com/wiki/Slumber_Island
+READ ON: 2026-12-25
+
+# Slumber Island - Animal Crossing Wiki - Nookipedia
+
+A player entering a Slumber Island in Animal Crossing: New Horizons
+
+A Slumber Island is an online feature introduced in the 3.0 Free Update for Animal Crossing: New Horizons that allows players to create additional "dream" islands which may be customized however they wish. The islands exist inside the dream world managed by Luna, and can be accessed by the player when they sleep in a bed and select the option "It's slumber time." This feature becomes available upon the completion of Project K.
+
+Each player may create up to 3 personal Slumber Islands, choosing from a selection of layout templates, and one of three sizes: small, medium, or large. In contrast to dreams, which can only be visited by a single player, Slumber Islands may host multiple players simultaneously. Multiple players can also decorate and terraform the island together; something that is not possible during multiplayer on the player's real island.
+
+Slumber Islands require players to have an active Nintendo Switch Online membership in order to create or visit them.
+
+## Contents
+- 1 Generation
+- 2 Entrance
+- 3 Customization
+- 4 References
+
+## Generation
+
+When creating a Slumber Island, the player will be able to select one of three different sizes: small (matching the size of Mystery Tour islands), medium, and large (matching the size of the player's home island). After picking a size, the player will be presented with four different layouts to choose from. Unlike the layouts offered for the player's home island, these layouts are fixed templates. Small island templates either have a single river mouth, or none whatsoever. Medium islands can only have a single river mouth, while large islands always have two. Some layouts feature a river spanning the island, or simply river mouths connecting to a small pond. The island can be generated with different configurations of cliffs, though each size offers a template that features no cliffs whatsoever.
+
+Small
+- A completely featureless island, with no cliffs, rivers, or river mouths.
+- A single layer of cliffs spans horizontally across the island, with both layers being roughly the same size. There are no rivers or river mouths.
+- A single layer of cliffs spans vertically across the western side, with a river flowing from the top layer directly to a river mouth on the eastern shore.
+- A river flows from the entrance pier, bending sharply left towards a river mouth on the western shoreline.
+
+Medium
+- Two small layers of cliffs are present in the north-west corner, with a small river flowing down from two waterfalls. The river does not connect to the river mouth on the north-eastern shoreline.
+- A single layer of cliffs spans vertically across the eastern side, with a river mouth on the north-western shoreline but no rivers.
+- An almost completely featureless island, with only a river mouth on the south-eastern shore but no rivers or cliffs.
+- A single layer of cliffs spans horizontally across the island, with both layers being roughly the same size. A river mouth is on the south-western shoreline, but there are no rivers.
+
+Large
+- A single rectangular layer of cliffs is situated in the north-western corner, with a river flowing down from two waterfalls into a square river arrangement in the center. The river continues towards two river mouths, one to the east and the other to the south.
+- Two layers of cliffs are present on the eastern side, spanning half the width of the island. A river flows from the top layer directly south, with a sharp fork to the west roughly halfway along.
+- The island is almost completely featureless, with only two river mouths on the southern shoreline but no rivers or cliffs.
+- Two layers of cliffs span horizontally across the island. Each layer is roughly the same size. Two river mouths are situated on the southern shoreline.
+
+Slumber Islands feature several differences to home islands. They do not contain any buildings, aside from a single house for the host player, mirroring the size and appearance of their house in the real world. The house can be relocated, but cannot be removed. The pier and airport are absent, as is the small beach on the northern shore. The island will initially be populated with trees (some of which may bear the host's native fruit), but not weeds, flowers, or rocks. No inhabitants can initially be found on the Slumber Island. Bugs, fish, sea creatures, cherry-blossom petals, maple leaves, and snowflakes can spawn normally, according to the time and date on the player's home island. Seashells and other materials do not spawn at all.
+
+Four different terrain layouts for a small Slumber Island
+
+Four different terrain layouts for a medium Slumber Island
+
+Four different terrain layouts for a large Slumber Island
+
+## Entrance
+
+Every Slumber Island features a large, square pier on the beach in place of the airport found on real islands. This location serves as a lobby and entry point to the Slumber Island, with each player waking up in their bed which has been transported to a section of the pier marked by purple rugs. Luna greets players and manages essential functions for the Slumber Island. Lloid can assist the player with construction tasks. The pier also features a mirror and a wardrobe to allow players to change their appearance, though they will change back when they wake up.
+
+If another player joins the session, a banner will be displayed announcing their arrival. All players present will be prompted to exit any menus they are viewing to allow the game to save and process the visitor's arrival. A similar process occurs when a player leaves the session. When a new player arrives to the Slumber Island, they will appear in their bed surrounded by a swirl of clouds that quickly dissipate as they wake.
+
+Players can leave the pier through a large, elaborate archway to the north to explore the island. The archway functions as the multiplayer gate, and is flanked with two gyroid humidifiers emitting small puffs of white smoke. When the gate has been opened to invite other players, they will begin to produce a tall, thick, yellow plume of smoke to visually indicate that the gate is open. To leave the Slumber Island and return to the waking world, the player must lie on their own bed and confirm they wish to leave.
+
+Luna provides options to manage sessions, name the island, and offers gameplay guidance:
+- Invite others/Check my host status — allows the player to invite other players to the Slumber Island. If the gate is already open, the player will be given an option to close it.
+- Invite friends — opens the gate to only allow players who are friends with the host player on their Nintendo Switch profile to join.
+- Invite best friends — opens the gate to only allow players specified as Best Friends in-game to join.
+- Create a Doze Code — creates a 5-character code that other players can input to join (similar to Dodo Codes), and can optionally be restricted to just friends or Best Friends. The code expires at the end of the multiplayer session.
+- Name this island — allows the player to specify the name of the Slumber Island. By default, every Slumber Island is named "Dreamyland".
+- I need information — displays a series of gameplay help topics for Luna to explain about Slumber Islands.
+
+Lloid provides options for construction, with any confirmed changes being applied instantly. Changes to the house cannot be performed if other players are inside, or if they are close in proximity to the exterior:
+- My house... — displays options pertaining the house found on the Slumber Island.
+- I want to renovate it — shows the house customization interface to modify the exterior appearance.
+- I want to move it — the player will receive a dream moving kit to set a new plot for the house.
+- Bridges and inclines... — displays options pertaining to bridges and inclines.
+- Lets build a bridge — the player will be prompted to select a bridge design and then given a dream bridge kit to plot its position.
+- Lets build an incline — the player will be prompted to select an incline design and then given a dream incline kit to plot its position.
+- It's demolition time! — the player will be prompted to choose a bridge or incline to remove.
+- Pitfall seeds... — displays options pertaining to pitfall seeds
+- I want pitfall seeds — the player will receive 10 pitfall seeds.
+- I want gold nuggets — the player will receive 10 dream gold nuggets, which are the only way to create normal dig spots.
+- I'm returning items — allows the player to return pitfall seeds or gold nuggets to Lloid.
+- How do I use these? — prompts Lloid to give an explanation about these items.
+
+The entrance area of a Slumber Island
+
+Lloid speaking to the player on a Slumber Island
+
+## Customization
+
+The player is free to decorate and terraform the Slumber Island however they wish. Players have access to all items available in their own personal catalog, accessed by pressing , and can change the time of day and weather to a specific setting by pressing (the season cannot be changed, however). Other players can be invited to the Slumber Island in a multiplayer session, and all players are able to place items and modify terrain simultaneously. The host player can use the designing interface to decorate the inside the house, change the entryway, customize the light color, and add soundscapes, but only when no other players are present. Other players may manually modify items, wallpaper, and flooring inside the house.
+
+Items cannot be dropped from or placed in pockets; any items the player picks up will simply disappear (including natural objects, such as trees and rocks). The only items that can be obtained by the player are pitfall seeds and dream gold nuggets from Lloid. The seeds can be buried to create traps for other players to fall into, and the gold nuggets can be buried to help conceal buried pitfalls, or simply for other players to collect as tokens.
+
+The Custom Designs app functions differently while on the Slumber Island. Each Slumber Island has its own design slots that are entirely separate from those of the player's home island, and will be shared between all players in the session. Custom designs from a player's own slots can be copied over to a Slumber Island's slots, but not the other way round.
+
+Every player's inventory contains a common set of unbreakable "dream" tools that can be used: dream shovel, dream fishing rod, dream net, dream axe, dream ladder, dream vaulting pole, and a dream timer. Players can switch between decoration mode, fence placement, and the Island Designer construction mode by pressing . Each player may invite past or present resident villagers from their own town to inhabit the dream. Villagers can be interacted with, but will only use reactions and cannot speak to players. They cannot have their appearance customized, and all villagers will be removed from the Slumber Island when the session ends.
+
+While on a Slumber Island, many NookPhone apps cannot be used. Only the Camera, Custom Designs, Map, Best Friends List, and Chat Log apps will function normally. The Island Designer app can only be used to request cleanup (and only when no other players are present), as the construction mode can be accessed any time by changing design modes.
+
+The game will save automatically during sessions, as well as whenever a player joins or leaves. If a player loses internet connection while on a Slumber Island, the game will prompt them to attempt connecting to the internet again in order to continue playing. If a connection cannot be established, the player will leave the Slumber Island and wake up.
+
+A player placing furniture on a Slumber Island
+
+A player modifying the terrain of a Slumber Island
+
+A player modifying the terrain of a Slumber Island
+
+An incline being built on a Slumber Island
+
+The time of day and weather being customized on a Slumber Island
+
+Villagers being placed on a Slumber Island
+
+Several players modifying the terrain of a Slumber Island
+
+## References
+- ↑ 1.0 1.1 Nintendo (October 30, 2025). "Animal Crossing: New Horizons sails ashore with a Nintendo Switch 2 Edition and free content update Jan. 15". nintendo.com. Retrieved October 30, 2025.
+- ↑ "How to Create or Access a Slumber Island (Animal Crossing: New Horizons)". Nintendo UK. Retrieved April 1, 2026.
+- ↑ Nintendo (October 30, 2025). [https://www.nintendo.com/jp/switch/acbaa/updates.html "あつまれ どうぶつの森:Ver.3.0無料ア ップデート"]. nintendo.com. Retrieved October 31, 2025.
+| Multiplayer
+
+| Concepts | Camper Card; Club Tortimer; Dream; DS Suitcase; Friend; Happy Home Network; Design Contest; HH Showcase; StreetPass; Market Box; Slumber Island |
+| Services | Nintendo Wi-Fi Connection; WiiConnect24; Nintendo Network; SpotPass; Nintendo Switch Online; NookLink; StreetPass
+| Characters | Blanca; Copper; Kaitlin; Katie; Orville; Porter; Wilbur
+| Category
+| Locations
+
+| World | Town/Island; Main Street; City; Slumber Island; Animal Island; Tortimer Island; Harv's Island; Mystery Islands; Boat tour; Archipelago |
+| Structures | Player's house; Attic; Villager houses; Bridge; Bulletin board; Plaza; Town Tree; Fountain; Incline; Lighthouse; Objects; Public works projects; Signpost; Windmill; Wishing well
+| Transit facilities | Airport; Bus stop; Checkpoint; Pier; Train station
+| Civic facilities | Campground; RV; Campsite; Dump; Museum; Observatory; The Roost; Police station; Post office; Reset Surveillance Center; Resident Services; Hotel (New Horizons); Town Hall
+| General store | Tom Nook's shop; Nook's Cranny; Nook 'n' Go; Nookway; Nookington's; T&T stores; Nookling Junction; T&T Mart; Super T&T; T.I.Y.; T&T Emporium
+| Merchants | Able Sisters; Auction house; Crazy Redd's; Fortune Shop; Garden Shop; GracieGrace; Jolly Redd's Treasure Trawler; Kicks; Museum Shop; Nook's Homes; Re-Tail; Shampoodle
+| Entertainment | Club LOL; Dream Suite; HH Showcase; Happy Room Academy; The Marquee; Photo booth
+| Spin-off and DLC locations
+| Facilities | Apparel shop; Café; Concert hall; Department store; Hospital; Hotel (Happy Home Designer); Office; Restaurant; School; Shop
+| Pocket Camp | Campsite; Cabin; Happy Homeroom; Market Place; Breezy Hollow; Lost Lure Creek; OK Motors; Saltwater Shores; Shovelstrike Quarry; Sunburst Island; Whistle Pass
+| Implied locations • Boondox • Category
+| Animal Crossing: New Horizons
+
+| DLC | Distributed items; Happy Home Paradise; Nintendo Switch 2 Edition |
+| New special characters | C.J.; Daisy Mae; Flick; Gullivarrr; Orville; Wilbur; List of special characters
+| New villagers | Audie; Cephalobot; Cyd; Dom; Ione; Judy; Marlo; Megan; Mineru; Petri; Quinn; Raymond; Reneigh; Sasha; Sherb; Shino; Tiansheng; Tulin; List of villagers
+| Locations | Able Sisters; Airport; Boat tour; Bulletin board; Campsite; Farway Museum; Happy Home Academy; Harv's Island; Hotel; Island; Jolly Redd's Treasure Trawler; Museum; Mystery Island Tour; Nook's Cranny; Player house; Resident Services; The Roost; Villager house
+| Geography, flora, & structures | Acre; Beach; Bridge; Flower; Incline; Pier; Plaza; Pond; River; Rock; Tree; Waterfall; Weed
+| Events | Nook Shopping seasonal event; Birthday; Bug-Off; Bunny Day; Countdown; Festivale; Fireworks Show; Fishing Tourney; Halloween; International Museum Day; Lunar New Year; May Day; Nature Day; New Year's Day; Setsubun; Shamrock Day; Toy Day; Turkey Day; Valentine's Day; Wedding Season
+| New gameplay elements | Critterpedia; DIY; DIY recipes; Hemisphere; Island Designer Construction Permit; Island Life 101; Nook Miles; NookPhone; Passport; Poki; Prologue; Rescue Service; Resident Representative; Slumber Island
+| Item lists | Furniture; Housewares; Miscellaneous; Wall-mounted; Ceiling decor; Wallpaper; Flooring; Rugs; Clothing; Tops; Bottoms; Dress-Up; Headwear; Shoes; Socks; Accessories; Bags; Umbrellas; Bugs; Fish; Sea creatures; Art; forgeries; Gyroids; Fossils; Tools and handheld items; Distributed items; Misc. items; All items
+| Other pages | Animal Crossing: New Horizons Island Transfer Tool; Island backup; NookLink; Nintendo Switch; Prerelease and unused content; Animal Crossing: New Horizons Aquarium Tour
+| Related media | Atsumare Dōbutsu no Mori: Original Soundtrack; Atsumare Dōbutsu no Mori: Original Soundtrack 2; Atsumare Dōbutsu no Mori: Totakeke Music Instrumental Selection; NookTails; Assemble! Animal Crossing: News from the Carefree Island; Animal Crossing: New Horizons - Deserted Island Diary; Atsumare Doubutsu no Mori: Minna to Tsukuru Shima Seikatsu; Animal Crossing: The Bestest Island; Putchigumi Besuto! Atsumare Doubutsu no Mori: Fuwafuwa Shima
+| Update history
+
+| | 1.1
+| | 1.2
+| | 1.3
+| | 1.4
+| | 1.5
+| | 1.6
+| | 1.7
+| | 1.8
+| | 1.9
+| | 1.10
+| | 1.11
+| | 2.0
+| | 3.0
+| Category
+
+Retrieved from "https://nookipedia.com/w/index.php?title=Slumber_Island&oldid=1217227"

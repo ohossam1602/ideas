@@ -1,0 +1,6 @@
+@@@FILE 09-what-players-disliked.md
+@@@OLD
+- **Reason:** after the story the achievements are among the few goals left (N402), and some checks fail in the story mode: those can then only be had by doing the thing again in the sandbox (N402), so a finished task counts for nothing.
+@@@NEW
+- **Reason:** some checks fail in the story mode and work only in the sandbox (N402), even only on a new save there (N278), so a finished task counts for nothing; one player put the game aside over it (N278).
+@@@END

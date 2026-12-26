@@ -1,0 +1,3 @@
+2. **Say what is wrong and offer the hand:** "Too little sand. Paint here" with the brush ready, instead of a red number.
+-----
+2. **Say what is wrong and offer the hand:** a line that names what is missing (for example too little sand) and puts the right brush into the player's hand, instead of a red number.

@@ -1,0 +1,18 @@
+ADDRESS: https://store.steampowered.com/api/appdetails?appids=2185060&cc=us&l=english&filters=price_overview
+READ ON: 2026-12-25
+
+{
+ "2185060": {
+  "success": true,
+  "data": {
+   "price_overview": {
+    "currency": "USD",
+    "initial": 2999,
+    "final": 1499,
+    "discount_percent": 50,
+    "initial_formatted": "$29.99",
+    "final_formatted": "$14.99"
+   }
+  }
+ }
+}

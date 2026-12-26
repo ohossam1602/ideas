@@ -1,0 +1,106 @@
+ADDRESS: https://slimerancher.wiki.gg/wiki/Quantum_Slime_(Slime_Rancher)
+READ ON: 2026-12-25
+
+# Quantum Slime - Slime Rancher Wiki
+
+From Slime Rancher Wiki
+
+(Redirected from Quantum Slime (Slime Rancher))
+
+Jump to navigation Jump to search
+
+Quantum Slime
+
+A slime that really shows its potential.
+
+Facts
+
+Diet
+
+Fruit
+
+Favorite
+
+Phase Lemon
+
+Plort
+
+Quantum Plort
+
+Toy
+
+Puzzle Cube
+
+Info
+
+Appearance
+
+Ancient Ruins
+Glass Desert
+
+Features
+
+Teleportation
+
+Quantum Slime is a ranchable slime found in Slime Rancher.
+
+## Contents
+- 1 Description
+- 2 Slimepedia entry
+- 2.1 Slimeology
+- 2.2 Rancher Risks
+- 2.3 Plortonomics
+- 3 Appearance
+- 3.1 Pure
+- 3.2 Largo
+- 3.3 Gordo
+- 4 Features
+- 4.1 Teleportation
+- 5 Trivia
+
+## Description
+
+## Slimepedia entry
+
+### Slimeology
+
+Quantum slimes appear to have resulted from some sort of event that took place in the Ancient Ruins long ago. At all times, the quantum slime is capable of emitting other possible realities of their being. Called 'ghosts,' these other realities can come true, with the quantum slime aligning with the reality of the ghost, effectively teleporting.
+
+### Rancher Risks
+
+Quantum slimes can be one of the most difficult slimes to manage, given their unique abilities. A rancher needs to learn to detect when quantum slimes are primed to take over the reality of a ghost and act quickly, such as feeding them or just splashing them with some fresh water as a temporary measure.
+
+### Plortonomics
+
+Quantum plorts are believed by many to hold the secret to infinite resources. Given the quantum slime's ability to change reality, it's theorized that unlocking the potential of quantum plorts could allow for a technology that converges the realities of other entities into our reality and- well, basically we're talking about cloning stuff. Infinite energy, chickens, whatever. Probably no harmful side effects to this at all.
+
+## Appearance
+
+### Pure
+
+### Largo
+
+### Gordo
+
+## Features
+
+### Teleportation
+
+Quantum Slimes will create quantum copies of itself at all times, these copies are intangible and will not react to any form of disturbance, when agitated enough they will swap with the copy, effectively teleporting.
+
+The rate at which these copies are produced is determined by their agitation, producing one every 20 seconds at 0% agitation, and one every 5 seconds at 100% agitation. The slime will only teleport starting at 20% agitation. If unable to teleport, the copy will despawn after 16 in-game minutes
+
+Production of these copies can be prevented by splashing a Quantum Slime with water or ancient water, following this any current copies will despawn and they will be unable to produce copies for 20 in-game minutes.
+
+## Trivia
+- The copies internally are referred to as qubits, this is in reference to the basic unit of quantum information.
+- Quantum Slimes were originally added in version 0.4.3 but were unobtainable until version 0.5.0
+- In order for a Quantum Slime to produce a copy, it must be grounded, though it may jump afterwards, causing the copy to fly into the air.
+
+Retrieved from "https://slimerancher.wiki.gg/wiki/Quantum_Slime?oldid=5475"
+
+Category:
+- Slimes (SR)
+
+Hidden category:
+- Pages with DRUID infoboxes

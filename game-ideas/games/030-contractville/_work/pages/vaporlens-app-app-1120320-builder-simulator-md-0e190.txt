@@ -1,0 +1,145 @@
+ADDRESS: https://vaporlens.app/app/1120320/builder_simulator.md
+READ ON: 2026-12-25
+
+Info about Builder Simulator:
+
+Official game description:
+**Builder Simulator** is a game for those, whose biggest dream always was to construct your own house from scratch. Prepare your plan, buy needed materials, and build a perfect residence brick by brick. Will it be an easy task? At first, yes! After all, you’re just a rookie in this serious building industry. A specially made tutorial will guide you step by step through the twists and turns of construction work. However, the more experience you get, the more demanding the challenges become.  
+Have you finished your little design? Good! Now it’s time to put it into practice. Grab a bunch of bricks, take some cement, roll up your sleeves, and build, construct, and create! Are you afraid it’ll be boring? No, no, no. Nothing like that! You’ll dig the foundation, erect walls, insert windows or doors, and many more. It will not only be exciting, but above all, it will be fun!  
+You’re very proud of those straight walls and perfect roof… but it’s not over! It’s time to finish this pretty, little house. How? Of course, by polishing its exterior! It’s like putting makeup on a perfectly sculpted face. You can finish the elevation, do the floor or paint walls. Do everything you can to make this house splendid!  
+Every big construction project starts with a pencil and a piece of paper. And so, it is in the Builder Simulator. You’ll start your work by designing a house on a drawing board. Lines, curves, squares – the whole layout is up to your taste. The only thing that can hold you back is your own imagination. So use this head of yours and draw the most excellent building of it all! And if you don't have an idea for a design, you can always choose one of the projects we have prepared.  
+Leaving this creation to rot on your computer would be such a waste, right? That’s why we prepare something special for all our precious players – the Community Builder! This is a place where you can share your projects. You can also build a house based on someone else’s project. Show your creations, admire the works of people from all over the world and meet other building freaks! Just share your passion and most importantly…  
+**…HAVE FUN!**
+
+Release date: Jun 9, 2022
+
+Categories: Construction Simulation, Sandbox Creation, Tutorial Quality, Blueprint System, Resource Management, Building and Upgrading
+
+
+- Hardware Profile: No data
+Feature extractions:
+- Community Price:
+  - Community fair range: $5.00 - $15.00
+  - Reasoning: Reviews are divided: a few consider $20 worth it, but many feel the game is only worth a sale price of $4-$5. The negative reviews claim even $4 is too much. Given that the majority of positive experiences come from discounts around $4-$5, a fair base-game price seems to be between $5 and $15 to accommodate both those who find it worthwhile at a moderate price and those who see it as overpriced above $15.
+- Playtime Metrics:
+  - Game completion: 3.0h
+  - Story completion: N/A
+  - Session length: 1.0h
+  - Endgame: N/A
+  - Reasoning: Several reviews state the main game can be finished in 2–4 hours (e.g., 'whole game in two hours', 'about 3 hours for contracts', 'after 4 hours seen everything'), so gameCompletion is estimated at 3 hours. Session length is reported as 30 minutes to an hour by one player comparing to a similar game, so 1 hour is chosen as a typical session. No story completion or endgame metrics are reported, so they remain null.
+- Time-to-fun:
+  - Summary: Builder Simulator's thorough but lengthy tutorial initially engages players, but the repetitive construction tasks and lack of content afterward cause fun to diminish sharply, with many players finding the game boring after the tutorial.
+  - Stance: Fun then drops
+  - Anchor: After completing the tedious tutorial
+  - Time to anchor: N/A
+  - Friction: tedious tutorial steps; annoying robot assistant; limited content after tutorial; repetitive core tasks; clunky camera and movement
+  - Unlock drivers: autocomplete features for tedious tasks; skip button for repetitive actions
+  - Conditions: player enjoys methodical, repetitive work; player wants a chill house-building sandbox rather than deep simulation; player uses autocomplete button for tedious steps
+- Player Archetypes:
+  - Chill Builder (sale)
+    - Motivation: Relaxation and creative freedom in a sandbox environment.
+    - Playstyle: Casually places blocks and decorations, no strict goals; enjoys relaxing, creative expression.
+    - Experience: mixed
+    - Purchase stance: sale
+    - Labels: simulator fan; chill gamer; casual builder
+    - Reference games: House Flipper; PowerWash Simulator; The Sims
+  - Realism-Seeking Architect (no buy)
+    - Motivation: Creative expression through realistic architecture and interior design.
+    - Playstyle: Attempts realistic builds, expects logical construction physics and systems; often frustrated by limitations.
+    - Experience: veteran
+    - Purchase stance: no buy
+    - Labels: real-world architect; simulation enthusiast; detail-oriented builder
+    - Reference games: House Flipper; The Sims
+  - Achievement Hunter (buy)
+    - Motivation: Completing achievements and 100%ing the game.
+    - Playstyle: Systematically completes achievements, willing to grind repetitive tasks like placing thousands of blocks.
+    - Experience: familiar
+    - Purchase stance: buy
+    - Labels: achievement hunter; completionist
+    - Reference games: N/A
+
+
+Below are summaries of things people say about the game per category.
+Each point is assigned a weight that represents how often it is mentioned across all reviews.
+What players like:
+- Excellent tutorial quality (weight 0.24): Many reviews highlight that the game's tutorials are clear, comprehensive, and not overwhelming, with some even calling them brilliant. These detailed tutorials effectively explain construction mechanics and guide new players.
+- Interesting game concept (weight 0.16): Multiple reviewers describe the game as interesting, with a worthy and awesome concept. The basic idea of the game is generally well-received.
+- Enjoyable early experience (weight 0.13): Players report enjoying the initial phase of the game and finding it fun, though one review notes this enjoyment dropped after an update. The early hook seems strong for many.
+- Detailed construction mechanics (weight 0.1): The detailed construction mechanics are praised, with the system being described as fairly well designed. This depth appeals to construction enthusiasts.
+- Beautiful visuals (weight 0.1): The game's visuals are described as gorgeous and the environment as beautiful. Aesthetic quality is a clear strength.
+- Full of potential (weight 0.1): Multiple reviews mention the game has potential in its mechanics, design, and ideas, suggesting it is promising but not yet fully realized. There is room for future growth.
+- Relaxing, meditative gameplay (weight 0.07): The game can be zen and meditative for methodical or genre-fan players. This relaxing quality is a notable benefit for the right audience.
+- Decent customization options (weight 0.07): Reviewers note a small but nice selection of furniture, floors, walls, and doors, along with furniture scaling items. Customization options are appreciated though limited.
+- Helpful blueprint system (weight 0.04): The ghost blueprint system is highlighted as a reasonable quality of life feature. It assists players in planning and placing items more efficiently.
+- Varied game modes (weight 0.04): The game includes various modes such as contracts and planning, offering variety beyond basic free-building. This adds replay value and depth.
+- Great free-form building (weight 0.04): Free-form building is highlighted as great. This mode allows creative freedom and is a key feature for sandbox-style players.
+- Good optimization (weight 0.04): Game optimization is noted as well done. Smooth performance enhances the building experience without technical frustration.
+- Fun for enthusiasts (weight 0.04): The game is described as a fun distraction for construction enthusiasts. It serves as a niche casual activity for fans of the genre.
+- Appealing mascot humor (weight 0.03): A reviewer appreciates the mascot's jokes inside the game. Humor elements add charm and personality to the experience.
+- Strangely enjoyable appeal (weight 0.03): One player found the game strangely enjoyable, suggesting it has an addictive or unique appeal that is hard to define. This reflects a positive but quirky reaction.
+- Reasonably well designed (weight 0.03): One review calls the game reasonably well designed, indicating overall solid execution without exceptional praise. It meets basic expectations.
+
+Common complaints:
+- Too restrictive and linear (weight 0.39): Players cannot build freely; the game forces square/rectangular shapes, prevents deck or second-floor construction, and limits wall types and furniture placement.
+- Poor tutorial and guidance (weight 0.26): The tutorial fails to explain core mechanics, button mappings, and objectives, leaving players confused and requiring guesswork. Excessive dialogue from a robot guide compounds the frustration.
+- Lackluster career mode (weight 0.26): Career mode is very short, lacks depth, and makes money and budgets meaningless, offering no real progression or economy management. Contract mode is merely an extended tutorial.
+- Feels unfinished and unpolished (weight 0.26): The game resembles an early alpha prototype with lackluster polish, numerous bugs, and an unfinished feel, making many features feel broken or incomplete.
+- Limited creative freedom (weight 0.22): The game restricts complex or original designs, forces simple house shapes, and lacks freedom for creativity, leading to disappointment among players expecting more flexibility.
+- Limited door and roof options (weight 0.18): Missing garage doors, sliding glass doors, patio doors that don't open, and only one roof variant restrict architectural variety.
+- Boring and simple gameplay (weight 0.14): Gameplay is repetitive, monotonous, and overly simplistic, failing to provide engaging mechanics or dynamic challenges.
+- Missing essential building systems (weight 0.14): Obvious features like plumbing, electrical, gas, water, HVAC, and sewage systems are absent, severely limiting realism and functionality.
+- Clunky interface and controls (weight 0.13): The user interface is unpleasant and clunky, and camera/movement mechanics feel unresponsive and awkward.
+- Incorrect room measurements (weight 0.1): The architect planner uses a yard (0.9m) instead of a meter, making rooms much smaller than indicated and ruining spatial expectations.
+- Game-breaking contract bugs (weight 0.08): Contracts are bugged, with some impossible to complete (e.g., contract #8), blocking progression entirely.
+
+Gameplay feedback:
+- Mixed building simulation and sandbox (weight 0.97): The game combines building simulation, sandbox mode, and contract missions. Players construct houses from foundation to roof with blueprints, grid-based placement, and detailed steps like pouring concrete, laying bricks, and painting. However, the simulation is oversimplified: no plumbing, electrical wiring, or realistic tools; actions are reduced to spraying/painting or auto-fill. Sandbox mode has unlimited resources but limited plot sizes and lacks basements, garages, or dormers. Contract mode has only 10 linear missions with no money carryover.
+- Unrealistic simulation details (weight 0.34): The building process includes mixing concrete, pouring without forms, laying bricks with mortar, and painting. However, the simulation is unrealistic: mortar magically replenishes until empty, sand pile is infinite and free, mixer costs money while running, and ceilings float without support. There are no penalties for mistakes or spills.
+- Limited contract/career content (weight 0.33): Contract mode is described as a tutorial with only 10 linear missions. Players cannot finish a house completely; the last contract is bugged (plaster not registering). There is no career progression or difficulty change. Missions are repetitive and require returning to the main menu to select the next one. The mode limits creativity and feels like a static tutorial rather than a full campaign.
+- Restrictive building system (weight 0.29): Building is highly restrictive: walls and rooms follow predefined blueprints and grid spacing. Furniture can only be placed on the floor. Windows are only allowed on load-bearing walls. Only predefined blueprint shapes are available. Customization options are minimal, limiting creative freedom.
+- Sandbox mode is limited (weight 0.28): Sandbox mode offers unlimited finances and free building, but it is restricted: only three plot sizes, no basements, no garages, no dormers, and patio doors don't open. The mode lacks missions or a story. Players can build houses but with limited creativity due to grid constraints and predefined elements.
+- Simplified for young children (weight 0.16): The game is simplified for children aged 5-10. Everything is extremely easy, many steps are skipped, and there is no real simulation. It is a very simplified work simulator.
+- Repetitive gameplay (weight 0.15): Gameplay is repetitive: contract missions are monotonous, and building actions (brick laying, painting) involve holding the mouse and wiggling to cover areas. The decorating process is described as boring spray-and-paint. Players find the game lacks variety.
+- Blueprint and planning issues (weight 0.13): The planning mode (ghost blueprint) shows incorrect measurements: yard instead of meter, making rooms smaller. Load-bearing wall shape validation gives errors for invalid shapes. The blueprint system is meant for guided building but suffers from measurement and accuracy issues.
+- Pointless money system (weight 0.1): The money system is pointless: players cannot run out of money, there is no benefit to having more cash, and tools like saws, hammers, or chisels are absent. Paint, sand, and other materials are free, making the economy trivial.
+- No progression between missions (weight 0.1): Money and progress do not carry over between missions in contract mode. Each mission has a specific budget, and players cannot save money to buy improved tools. Navigation requires going to the main menu to select a new contract, breaking immersion.
+- Broken lighting and colors (weight 0.07): The color picking system exists, but lighting is broken: white paint appears dull, orange appears dark red. This affects the visual quality and customization experience.
+- Game-breaking bugs (weight 0.07): Technical bugs: lighting is broken, and the last contract cannot be completed due to plaster/skimming not registering. These issues degrade the experience.
+- Basic level-up system (weight 0.07): A job progression system exists: players place bricks and level up, increasing bricks per click. However, this is limited and not expanded upon.
+- Missing building elements (weight 0.07): Only one type of staircase is available. There is no plumbing or electrical wiring, making the building simulation incomplete.
+- Grid spacing restrictions (weight 0.07): Grid-based building enforces large minimum spacing requirements and predefined wall types, reducing flexibility.
+- Basic inventory management (weight 0.06): Inventory management is present but basic. Players can manage materials and tools, but the system is limited and not deep.
+
+Performance notes:
+- Poor performance and stuttering (weight 0.18): Players report significant stuttering on high details, lag on lowest graphics, and general poor performance. The game is described as poorly optimized, with some comparing its load to Assassin's Creed Valhalla.
+- Crashes and instability (weight 0.07): Some players experience crashes, though one report notes the game does not crash often. This indicates inconsistent stability across different systems.
+- Wheelbarrow position sync issue (weight 0.04): A specific bug causes wheelbarrow position to desync, likely affecting multiplayer or physics interactions.
+
+Recommendations:
+- Strongly not recommended overall (weight 0.21): The majority of clusters explicitly state 'do not recommend' or 'not recommended' without further nuance, indicating widespread dissatisfaction.
+- Only worth on deep sale (weight 0.2): Several clusters indicate the game is not worth full price and should only be purchased at a steep discount or in a bundle.
+- House Flipper is better alternative (weight 0.16): Multiple reviews suggest House Flipper (or Construction Simulator) as a superior choice, criticizing this game by comparison.
+- Lacks creative building freedom (weight 0.12): Several reviewers criticize restrictive blueprints and inability to build flexibly, which frustrates creative builders.
+- Only for casual house design (weight 0.11): The game is considered suitable only for casual or meditative building without depth, not for serious sim fans.
+- Not for simulation fans (weight 0.1): The game fails to satisfy those seeking a realistic or in-depth construction simulation experience.
+- Game-breaking bugs present (weight 0.1): Critical bugs, including patches breaking the game and a specific contract #8 bug, make the game unplayable for some users.
+- Prefers Korean-localized game (weight 0.03): One reviewer states they would rather play a similar Korean-localized game instead.
+
+Other player notes:
+- DLC suggestion for features (weight 0.02): A single reviewer suggests that the commercial building design option should be sold as paid DLC content.
+
+Emotions:
+- Frustration (weight 0.39): Players are frustrated by numerous bugs, including game-breaking issues preventing contract completion and save progress loss. The controls are described as click-heavy, unintuitive, and poorly taught, while the developer's focus on DLC over polish and missing features like garage doors exacerbates the negativity.
+- Disappointment (weight 0.28): Players feel disappointed because the game had a promising concept but was poorly executed, feeling like a bare-bones prototype or abandoned project. It lacks depth, campaign structure, and basic construction features, falling short of the expectations set by previews and failing to compete with similar games.
+- Boredom (weight 0.08): The game's repetitive building mechanics, lack of decoration options, and tedious tutorials lead to boredom. The foundation digging process is overly simplistic, requiring only a single button press, and the limited content makes the experience feel monotonous after building a few houses.
+- Annoyance (weight 0.05): Players are annoyed by the tutorial robot mascot, which talks too much and has a jarringly inconsistent voice actor. Additionally, a glitchy fly mode makes certain actions difficult to perform.
+- Enjoyment (weight 0.03): Despite the negative feedback, a few players find the game strangely enjoyable and praise the tutorial as brilliant and one of the best they have encountered.
+- Anger (weight 0.03): Anger stems from a save file being deleted after an update, erasing all progress, and from a design limitation preventing the wall-mounting of a sink.
+- Betrayal (weight 0.02): Players feel betrayed because the developer broke promises of additional content, ignored player requests, and instead prioritized paid DLC over improving the base game.
+- Suffering (weight 0.02): The tutorial is described as confusing and lengthy, with players still not knowing how to find the shovel after 30 minutes of gameplay.
+- Regret (weight 0.02): Regret arises from the inability to refund the game, as players discovered its flaws only after exceeding the two-hour playtime refund window.
+- Infuriation (weight 0.02): Players are infuriated by the inability to turn off the auto-place brick mechanic, which makes the mortar application feel pointless and frustrating.
+- Determination (weight 0.02): Determination is shown by players who resort to watching YouTube videos to figure out how to play the game, compensating for the lack of in-game guidance.
+- Appreciation (weight 0.02): A few players appreciate the inside jokes made by the game's mascot, finding them humorous and charming.
+- Amusement (weight 0.02): The game's building physics are so laughably incorrect that a construction professional finds them amusing rather than realistic.
+- Upset (weight 0.02): Players are upset because missing ceiling blocks and the inability to place plasterboard prevent them from completing basic construction tasks.}

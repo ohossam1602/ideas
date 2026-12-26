@@ -1,0 +1,14 @@
+{"10-similar-games.md": [
+ ["| 15.99 [8.79] |", "| 39.99 [21.99] |"],
+ ["| 10.49 [5.24] |", "| 19.99 [9.99] |"],
+ ["| 7.99 [5.19] |", "| 14.99 [9.74] |"],
+ ["| 10.49 [2.09] |", "| 19.99 [3.99] |"],
+ ["| 12.49 [3.74] |", "| 24.99 [7.49] |"],
+ ["| 17.99 [3.59] |", "| 24.99 [4.99] |"],
+ ["| 19.99 [4.99] |", "| 29.99 [7.49] |"],
+ ["| 10.00 [3.50] |", "| 19.99 [6.99] |"],
+ ["| 19.99 [7.99] |", "| 24.99 [9.99] |"],
+ ["| 10.49 [8.39] |", "| 19.99 [15.99] |"],
+ ["| 9.99 [5.99] |", "| 19.99 [11.99] |"],
+ ["**How to read this file.** Thirteen games that a buyer of ContractVille would also look at. Ratings, prices and contents: Steam shop pages, read 2026-12-25 (US price, winter-sale price in brackets).", "**How to read this file.** Thirteen games that a buyer of ContractVille would also look at. Ratings and contents: Steam shop pages, read 2026-12-25. Prices: US dollars from Steam's store data for the US, read 2026-12-25 (winter-sale price in brackets)."]
+]}

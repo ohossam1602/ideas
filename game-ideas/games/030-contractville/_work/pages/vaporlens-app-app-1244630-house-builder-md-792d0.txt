@@ -1,0 +1,218 @@
+ADDRESS: https://vaporlens.app/app/1244630/house_builder.md
+READ ON: 2026-12-25
+
+Info about House Builder:
+
+Official game description:
+Check Pack And Punch Bundle and save your money!
+================================================
+About the Game
+==============
+Become one man construction crew and build houses like a simple African mud hut and as complex as a super modern energy-saving architectural marvel.
+Let us take you on a trip to various spots on the globe and experience true architectural variety. You will try to build a mud hut in Africa, an igloo in the Arctic, a Canadian house, a log cabin in Siberia, a traditional house made of bricks, airbricks, or concrete, and many, many more…
+Every house consists of hundreds of elements you need to match according to the rules of construction.
+**Learn new technologies**
+--------------------------
+See how construction technologies differ from each other. Learn how to apply proper materials and procedures during the building process.
+Build houses brick by brick, element after element, down from the foundations and up to the roof.
+Learn different structures of buildings, construction materials, their features, and their properties. Build simple constructions made of primitive materials, but also ultramodern buildings featuring the latest technological discoveries.
+**Use unique mechanics**
+------------------------
+Use various tools depending on the situation and requirements. Improve your skills, and use better equipment to be able to build complex structures quickly and efficiently.
+**Demolition**
+--------------
+Sometimes there is no way out. Demolish everything in your path and start again!
+ABOUT HOUSE BUILDER
+-------------------
+The building is your hobby? Thanks to the House Builder you will become a one-man construction crew! Find a perfect piece of land and create something amazing there! Constructing is only limited by your imagination and bank balance… So control your resources, keep up with construction standards and raise buildings that everyone will love!
+HOUSE BUILDER – MAIN FEATURES:
+------------------------------
+To build a first-class house, start with choosing the perfect location. You can select every place in the world! Boiling Africa, frosty Siberia, or tropical Amazon Rainforest? It’s up to you!
+Next, let’s focus on the project - you can create different types of buildings - from miserable little sheds to exclusive mansions. This will depend also on the materials you will use. Each of them has different properties. Using the wrong material will cause unpleasant consequences. Prove your cleverness and knowledge to prevent any glitches in construction. Over time your skill will be better and buildings more advanced. When all the pieces are set, it only takes a moment to finish and give a unique look to your house. The buyers will be delighted!
+MAIN FEATURES
+-------------
+Build all over the world - Learn more about the architectural style of the region and let your imagination run wild!
+Learn new technologies - With every building your skill improves and new technologies will expedite your work.
+Demolish! - Some of the houses must be cleaned up and rebuilt from scratches.
+Go back in time - Travel across many periods in history and try to build all iconic designs
+Diverse climate - scorching and freezing temperatures can be a challenge to sustain. Be aware of dangerous fauna.
+
+Release date: Jan 15, 2024
+
+Categories: Construction Simulation, Building, Resource Management, Single-player, Sandbox, Educational Game, Relaxing and Cozy Gameplay
+
+Feature scans:
+- MTX: score 10; verdict: Fair; summary: The reviews indicate that while there is marketing for DLC and sequels, the DLC is optional and affordable, and there is no evidence of microtransactions or pay-to-win mechanics. The game appears to follow a traditional DLC model without predatory monetization.
+- Proton/Linux: score 0; verdict: Insufficient evidence; summary: The provided review does not contain any Linux, Proton, SteamOS, Wine, or native Linux build references. It is a generic performance complaint about frame rate drops, which is not specific to Linux compatibility. Therefore, no assessment of Linux/Proton friction can be made from this evidence.
+- Steam Deck: score 50; verdict: Tinkering Required; summary: The Steam Deck experience is hampered by severe UI scaling issues, poor controller support, and inconsistent performance with glitches. While the game is playable, it requires significant tinkering and compromises, making it far from a seamless native experience.
+
+- Hardware Profile: No data
+Feature extractions:
+- Community Price:
+  - Community fair range: $5.00 - $10.00
+  - Reasoning: Multiple reviews indicate the $15 full price is too high, with users recommending steep discounts or sale purchases. One user paid 1,600 yen (~$10) on discount and felt it was worth it, while another only considered it worth 1€. This suggests a fair base-game price range below the MSRP, likely between $5 and $10.
+- Playtime Metrics:
+  - Game completion: 48.0h
+  - Story completion: 35.0h
+  - Session length: 5.0h
+  - Endgame: N/A
+  - Reasoning: The 35-hour quote directly reports time to finish all main-game houses, supporting storyCompletion. The 48-hour quote reports full completion including all DLCs and achievements, supporting gameCompletion. The 6-hour and 4-hour quotes indicate typical session lengths, averaging to about 5 hours, supporting sessionLength. No evidence describes post-completion or endgame playtime, so endgame is null.
+- Time-to-fun:
+  - Summary: House Builder is fun in its early hours and demo content, but becomes repetitive and tedious as players progress.
+  - Stance: Fun then drops
+  - Anchor: N/A
+  - Time to anchor: N/A
+  - Friction: tutorial prompts stuck; janky controls; repetitive tutorial texts; bugs
+  - Unlock drivers: N/A
+  - Conditions: if you enjoy repetitive tasks; if you play only the demo levels; if you are looking for a relaxing sim; if you can tolerate bugs
+- Player Archetypes:
+  - Casual Relaxation Seeker (buy)
+    - Motivation: Relaxation and stress relief through simple, repetitive tasks.
+    - Playstyle: Slow-paced, methodical, often listening to music or podcasts, not seeking challenge.
+    - Experience: familiar
+    - Purchase stance: buy
+    - Labels: N/A
+    - Reference games: Power Wash Simulator
+  - Frustrated Bug-Hit Player (no buy)
+    - Motivation: They want a functional building game but are frustrated by technical flaws.
+    - Playstyle: Attempt to play normally but are interrupted by bugs, leading to frustration.
+    - Experience: familiar
+    - Purchase stance: no buy
+    - Labels: N/A
+    - Reference games: N/A
+  - Value-Conscious Comparer (deep sale)
+    - Motivation: Getting value for money and a polished experience comparable to other games.
+    - Playstyle: They evaluate against other games, likely have high expectations, and play with a critical eye.
+    - Experience: veteran
+    - Purchase stance: deep sale
+    - Labels: N/A
+    - Reference games: House Flipper
+  - Enthusiastic Builder (buy)
+    - Motivation: The satisfaction of constructing buildings and seeing progress.
+    - Playstyle: Focus on the building mechanics, ignore minor issues, and enjoy the creative process.
+    - Experience: veteran
+    - Purchase stance: buy
+    - Labels: N/A
+    - Reference games: N/A
+
+
+Below are summaries of things people say about the game per category.
+Each point is assigned a weight that represents how often it is mentioned across all reviews.
+What players like:
+- Game is engaging and fun (weight 0.31): Players consistently describe the game as enjoyable, addictive, and satisfying, with many noting that time passes quickly while playing. The overall sentiment is highly positive, emphasizing the game's entertainment value.
+- Relaxing and cozy experience (weight 0.21): The game is praised for its relaxed pacing and calming atmosphere, making it ideal for unwinding. Players appreciate the quiet sense of accomplishment and the ability to play without intense concentration.
+- Realistic house building simulation (weight 0.11): The game is lauded for its realistic construction mechanics, simulating the job of building houses while omitting grueling tasks. It appeals strongly to simulation and construction enthusiasts.
+- Beautiful and appealing graphics (weight 0.09): Reviewers highlight the game's visual appeal, noting beautiful lighting, colors, and overall graphics quality. The aesthetic presentation contributes positively to the gaming experience.
+- Plenty of content available (weight 0.09): The game offers a substantial amount of content, with additional expansions that broaden its scope. Players appreciate the variety and depth of activities available.
+- Good for passing time (weight 0.09): Players find the game a pleasant way to distract themselves and pass time, describing it as fun and engaging for casual sessions. It serves as an effective time-filler.
+- Great concept and idea (weight 0.09): Reviewers praise the game's innovative concept and strong initial execution, noting that the idea behind the game is fantastic. The theoretical foundation is highly regarded.
+- Long-lasting fun and replayability (weight 0.09): Reviewers report having fun for many hours, with high replayability and good longevity. The game keeps players engaged over extended periods.
+- Wide variety of house types (weight 0.07): Players enjoy the extensive selection of homes, from igloos to Japanese houses to suburban homes, with diverse materials adding to the fun. The variety keeps gameplay fresh.
+- Smooth performance and stability (weight 0.07): The game runs smoothly in its current state, with no major performance issues reported. Gameplay is described as fine and stable, contributing to a positive experience.
+- Detailed house building mechanics (weight 0.05): The house building aspect is detailed, allowing players to construct houses with precision. This depth is a key feature that appeals to simulation fans.
+- Educational about Japanese architecture (weight 0.05): The game teaches players about Japanese house construction, including traditional mortise and tenon joints. This educational aspect is appreciated by reviewers.
+- Minor bugs not impactful (weight 0.05): There are a few minor glitches and bugs, but they do not significantly affect gameplay. The game is considered relatively bug-free given its physics and mechanics.
+- Many levels to explore (weight 0.05): The game offers a varied selection of levels, providing players with numerous challenges and environments. This variety contributes to the game's replay value.
+- Simple and easy controls (weight 0.05): The controls are simple and the interface is easy to use, making the game accessible to a wide audience. This simplicity is a positive aspect for many players.
+
+Common complaints:
+- Game is buggy and janky (weight 0.4): Players report numerous bugs, glitches, and janky behavior that hinder progression and make the game feel unpolished. Issues range from minor annoyances to game-breaking problems requiring restarts.
+- Gameplay is repetitive and boring (weight 0.19): Many players find the gameplay loop tedious and monotonous, leading to boredom after extended play. The repetition is a common complaint across multiple reviews.
+- Lacks content and variety (weight 0.17): The game is underwhelming with few levels, limited building options, and a lack of depth. Players expected more complexity and engagement from a construction simulator.
+- Sandbox mode is restrictive (weight 0.14): Sandbox mode does not allow free-form building; players are limited to predefined house types and cannot change wall directions or use all machines. This severely limits creative freedom.
+- Game crashes and freezes (weight 0.13): The game frequently crashes, freezes, or gets stuck on loading screens, particularly at 89% load. This instability makes the game unplayable for some users.
+- Frustrating and user-unfriendly (weight 0.13): Players describe the game as frustrating and user-unfriendly due to poorly implemented mechanics and lack of clear instructions. The learning curve is steep and often leads to annoyance.
+- Worse than House Flipper (weight 0.07): Players feel the game is inferior to House Flipper, with removed fun elements and poor execution. Comparisons to the predecessor are overwhelmingly negative.
+- Creative mode is broken (weight 0.05): Creative mode is currently non-functional, preventing players from using it as intended. This is a significant issue for those who want to experiment.
+- DLC instead of fixes (weight 0.05): The developer is criticized for selling content that should be in the base game as DLC, rather than fixing existing bugs. This is seen as a money-grab.
+- Lacks co-op mode (weight 0.05): Players expected a multiplayer or co-op mode, but the game does not offer it. This is a major disappointment for those who wanted to play with friends.
+- Objects fall through floor (weight 0.05): Items and objects can fall through the floor if the player moves or acts too quickly. This is a persistent physics bug that disrupts gameplay.
+- UI is confusing (weight 0.05): The on-screen UI is described as shabby, wacky, and confusing, making navigation and understanding the game difficult.
+- Upgrade system is odd (weight 0.05): Upgrades are only granted after performing tasks in a specific way multiple times, which feels goofy and unintuitive. The system is not well-received.
+- Furnace is non-functional (weight 0.05): The furnace does not work, even at the beginning of levels, preventing progress in certain missions. This is a specific and frustrating bug.
+- Limited music variety (weight 0.04): The music is extremely limited, with the same songs looping repeatedly, which adds to the monotony of the game.
+- Lacks building variety (weight 0.04): Windows and doors have no variety, making every house look the same. This reduces the visual appeal and customization options.
+
+Gameplay feedback:
+- Core gameplay is house-building simulator (weight 0.48): The game is consistently described as a construction simulator focused on building houses step by step, following blueprints, and using realistic materials and tools. This is the central and most repeated theme across reviews.
+- Relaxing and casual experience (weight 0.4): The game is widely described as chill, peaceful, and suitable for background play, with no strict timers or harsh penalties. It is considered a cozy, low-pressure simulator.
+- Step-by-step blueprint following (weight 0.4): Construction is highly structured: players must follow predefined blueprints and place materials in exact spots, with little freedom to deviate. This is a common observation across many reviews.
+- Skill tree and upgrades (weight 0.24): The game features a skill tree that improves efficiency, such as faster material production or increased carrying capacity. Skills are unlocked as players progress.
+- Variety of houses and locations (weight 0.21): Players can build diverse structures from igloos to modern villas, each tied to different climates and cultures, with unique materials and construction methods. This variety is highlighted as a key feature.
+- Material gathering and crafting (weight 0.2): Gameplay often involves gathering raw materials like mud, wood, and stone, then crafting them into building components such as bricks and tiles. This process is central to many levels.
+- Progression through money and experience (weight 0.17): Players earn money and experience by completing constructions, which unlock new blueprints and upgrades. This progression system is a key driver of gameplay.
+- Limited freedom and linearity (weight 0.16): The game is criticized for being linear and predetermined, with no creative sandbox or deep engineering simulation. Players must follow set plans and cannot alter designs.
+- Repetitive gameplay loop (weight 0.11): Many reviewers note that the core loop is repetitive, involving similar tasks of gathering, crafting, and placing materials across different houses. This is seen as both a positive (casual) and a negative.
+- Tools and equipment variety (weight 0.09): The game includes a wide range of tools such as tape measures, saws, nail guns, and cranes, which are introduced as players progress. This adds depth to the construction process.
+- Similar to other simulator games (weight 0.07): Reviewers compare the game to titles like Car Mechanic Simulator and Power Wash Simulator, noting similarities in gameplay mechanics and structure.
+- Short playtime and easy completion (weight 0.07): The game is relatively short, with an average playtime of 8-10 hours, and can be 100% completed easily. This may appeal to casual players but disappoints those seeking depth.
+- No multiplayer or co-op (weight 0.06): The game lacks any multiplayer or co-op features, which is a limitation for players who prefer social gaming experiences.
+- Single-player only (weight 0.05): The game is exclusively single-player, with no multiplayer or co-op modes available. This is a notable limitation for some players.
+- No story or lore (weight 0.05): The game lacks a narrative or story, focusing purely on construction gameplay. This is mentioned as a minor drawback.
+- Sandbox and story modes (weight 0.05): The game offers both a sandbox mode and a story mode, providing different ways to play. This is a positive feature for some.
+- Educational about architecture (weight 0.05): The game teaches players about different architectural styles and construction techniques from around the world, which is appreciated by some reviewers.
+- Limited furniture and decoration options (weight 0.03): Furniture options are limited in both variety and interaction, which reduces customization possibilities. This is a noted drawback.
+
+Performance notes:
+- Frequent crashes and freezes (weight 0.2): Multiple players report the game freezing or crashing, especially during loading screens at 84-89% progress and during general gameplay. This appears to be a widespread stability issue affecting many users.
+- Poor optimization and FPS drops (weight 0.16): Players consistently mention optimization problems leading to frame drops, especially on demanding maps and when performing simple actions. Some report FPS dropping below 30 or stuttering even above 60 FPS.
+- Hardware requirements too high (weight 0.13): The game struggles on older or lower-spec computers, and even a 4060 GPU requires low-medium settings. Some players report the game is unplayable on their hardware or requires all settings on low.
+- Motion sickness and visual issues (weight 0.09): Some players experience motion sickness due to stuttering or graphics issues, and others report low-resolution textures or visual problems exacerbated by astigmatism. These issues make the game uncomfortable to play.
+- Long loading times (weight 0.07): Entering the main screen can take ten minutes or longer for some players, and the game sometimes never loads at all. Loading delays are also mentioned as occasional technical hiccups.
+- Mixed performance feedback (weight 0.06): While most feedback is negative, some players report the game runs smoothly or has good optimization, and others note only minor performance issues. This suggests performance varies significantly by system.
+- Crashes from specific actions (weight 0.05): The game can crash when picking up or putting down items too fast, and setting everything to very low settings crashed the system. These specific triggers add to the instability.
+- Steam Deck compatibility issue (weight 0.02): The game did not start on Steam Deck, indicating a lack of support for this platform. This is a niche but notable compatibility problem.
+
+Recommendations:
+- Buy only on sale (weight 0.27): A significant number of reviewers suggest waiting for a discount, indicating the game's value is questionable at full price. They recommend purchasing only during sales or at a steep discount.
+- Recommended for genre fans (weight 0.25): Several reviewers recommend the game to fans of building, simulation, or relaxing games, suggesting it appeals to a specific niche. They mention games like Power Wash Simulator, House Flipper, and The Sims.
+- Positive recommendation overall (weight 0.2): Some reviewers give a straightforward positive recommendation, praising the game for its relaxing and enjoyable experience. They encourage others to buy it without major caveats.
+- Not recommended by many (weight 0.2): Multiple reviewers explicitly advise against purchasing the game, citing various issues. This sentiment is the most common across the feedback.
+- DLC not worth buying (weight 0.1): Some reviewers advise against purchasing DLCs, suggesting the base game is sufficient. They recommend buying only a couple of DLCs if desired, and not the bundle.
+- Avoid House Builder 2 (weight 0.09): Some reviewers specifically warn against buying House Builder 2, suggesting this game as a better alternative. They mention the first game barely works, implying a lack of trust in the sequel.
+- Better alternatives exist (weight 0.09): Some reviewers suggest playing other games like House Flipper or Contract Ville instead, implying this game is inferior. They feel there are better options in the genre.
+- Early access expectations (weight 0.08): Reviewers note that the game is in early access, so bugs are expected. They recommend it for players who are comfortable with early access issues and ongoing updates.
+- Try demo first (weight 0.07): Reviewers advise playing the demo before purchasing, as it accurately represents the full game. This helps players decide if the game suits their preferences.
+- Not for motion sickness (weight 0.05): Reviewers warn that the game may cause motion sickness or vertigo, making it unsuitable for some players. They advise caution for those with such conditions.
+- Not for narrative seekers (weight 0.04): The game lacks narrative depth and variety, making it unsuitable for players seeking story-driven experiences. It is more suited for those who enjoy repetitive, relaxing tasks.
+- Undecided or slight recommendation (weight 0.04): Some reviewers are on the fence, giving a slight recommendation or a thumbs down for now. They may change their opinion with future updates.
+- Worth playing (weight 0.03): Some reviewers simply state the game is worth playing, without specific details. This is a general positive sentiment.
+- Perks application tip (weight 0.02): A reviewer suggests applying perks as soon as you get them to build faster or with more product. This is a gameplay tip for efficiency.
+- Fair price (weight 0.02): One reviewer considers the price fair, indicating the game offers good value for its cost. This is a positive note on pricing.
+- Castration reference (weight 0.02): A reviewer mentions 'castration' in a recommendation, which is unclear and likely a typo or joke. It does not provide clear feedback value.
+
+Other player notes:
+- Excessive DLC monetization (weight 0.16): Multiple reviews criticize the game for having a large amount of paid DLC and expansions, with some describing it as a 'DLC-fest' after full release. This suggests a perception of content being locked behind additional purchases.
+- Unfavorable House Flipper comparison (weight 0.13): Many reviews compare the game unfavorably to House Flipper, stating it does everything wrong, is the 'crappy little brother,' and that fans of House Flipper will dislike it. Some reviewers even recommend playing House Flipper instead.
+- Mixed House Flipper comparisons (weight 0.12): Some reviews offer a more balanced view, noting the game has more variety but less freedom than House Flipper, or that it has its own charms despite fewer mechanics. A few reviewers expect a similar game due to the similar logo and developers.
+- Poor localization quality (weight 0.09): Reviews report that the game claims Japanese language support but the in-game text is garbled, and that the game lacks Portuguese and Korean translations. This indicates poor localization quality.
+- Short completion time (weight 0.09): Reviews state the game can be beaten in around 8-10 hours, with some saying it has about 10 hours of content. This suggests a relatively short gameplay experience.
+- Early access quality concerns (weight 0.07): Reviews mention the game is in early access and describe it as 'mid to late alpha at best,' suggesting it may feel unfinished. One reviewer restarted for the full release after playing early access.
+- Conflicting level count feedback (weight 0.05): Reviews give conflicting information about the number of levels, with one saying there are many different levels and another saying the current number is limited. This may reflect changes over time or differing expectations.
+- Positive review scores (weight 0.05): Some reviews rate the game highly, with scores of 8/10 and 9/10. This indicates a segment of players are very satisfied with the game.
+- Affordable pricing praised (weight 0.05): Reviews note the game is sold at a sale price and is affordable. This is a positive point that may influence purchase decisions.
+- Regular updates and events (weight 0.05): Reviews mention the game has regular updates or season events, indicating ongoing developer support. This is generally seen as a positive sign for a game's longevity.
+- New houses added via updates (weight 0.05): Reviews mention the game is updated with new houses over time, with one update adding two new houses. This shows the game is receiving new content post-launch.
+- Gameplay footage in reviews (weight 0.04): Some reviews include video links with gameplay footage or full gameplay review videos. This is a common practice for providing visual evidence and detailed analysis.
+
+Emotions:
+- Frustration (weight 0.28): The game is plagued by numerous bugs, crashes, and freezes that disrupt gameplay and cause progress loss. Controls are often janky, with issues like objects flying out of bounds, getting stuck, and unclear instructions, leading to a highly frustrating experience.
+- Disappointment (weight 0.18): Players are disappointed by the lack of promised features like co-op and free design mode, repetitive and shallow gameplay, and the focus on DLC over fixing bugs. The game feels like a tedious chore rather than a relaxing building sim, and many find it inferior to similar titles like House Flipper.
+- Enjoyment (weight 0.13): Many players enjoy the relaxing and varied house-building gameplay, with nice graphics and a satisfying construction process. The game offers a casual, simple experience that is fun to pass time and provides a sense of accomplishment from building different types of houses.
+- Satisfaction (weight 0.07): Players feel satisfied when they complete builds and see tangible progress, with the building process being mechanically rewarding. The game's variety of building styles and realistic construction, along with regular achievements, contribute to a satisfying experience.
+- Annoyance (weight 0.04): Annoyances stem from intrusive tutorial pop-ups that cannot be turned off, inconvenient item mechanics that cause objects to bounce or get stuck, and UI issues like not showing what's new. Loud sounds and clunky controls for certain tools also irritate players.
+- Boredom (weight 0.04): The gameplay becomes monotonous and repetitive over time, with all building actions feeling the same. Players find the loop tedious and boring, especially when it devolves into clicking highlighted areas and following GUI instructions without meaningful engagement.
+- Relaxation (weight 0.03): The game is praised for its calm, methodical gameplay and meditative atmosphere, ideal for unwinding after a stressful day. The relaxed pacing and lack of deadlines make it perfect for switching off and passing time peacefully.
+- Appreciation (weight 0.02): Players appreciate the beautiful houses, variety of locations and architectural styles, and the educational aspect of the game. The developers' responsiveness in fixing issues and the game's many details also earn appreciation.
+- Amusement (weight 0.02): Players find amusement in the game's janky physics, such as objects clipping through walls and spawning duplicates, or items bouncing across the map. These bugs, while frustrating at times, provide hilarious moments that players joke about.
+- Love (weight 0.02): Players love the game for its peaceful, non-combative building experience and the variety of geographical housing styles. The game's potential and the ability to spend hours on it are also reasons for this strong positive emotion.
+- Fun (weight 0.02): The game is fun because of the variety in building different types of houses and the many useful skills to unlock. The building process itself, along with funny moments, makes the game very enjoyable to play.
+- Excitement (weight 0.02): Players are excited by the discovery that building houses from scratch is fun, and by the game's massive, awesome content with unique elements on every level. The building system is cool and offers many things to do yourself, generating excitement for future DLC and part 2.
+- Hope (weight 0.01): Players hope that the game's potential will be realized through future updates that fix bugs and add more content. There is optimism that the developers will address issues like the delivery truck wheel bug and improve the overall experience.
+- Anger (weight 0.01): Anger arises from the game turning out to be an advertisement for a mobile game instead of a multiplayer experience, and from the save system causing built houses to disappear. Poor furniture placement mechanics that get stuck in models also infuriate perfectionists.
+- Relief (weight 0.01): Players feel relief when everything works in the end, especially after developers help restore lost save files. Completing all achievements and never having to touch the game again also brings a sense of relief.
+- Enthusiasm (weight 0.01): Players are enthusiastic about the game because it is cool and addictive, and they look forward to future updates. The positive experience so far fuels excitement for what's to come.
+- Dislike (weight 0.01): Dislike is directed at the archaic and ugly interface and the horrible Electricity DLC, which detract from the overall experience.
+- Sadness (weight 0.01): Players feel sad because the developers seem to have lost interest in their own game, and the game declined from its original content, forcing a thumbs down.
+- Approval (weight 0.01): Players approve of the game because it is genuinely good compared to House Builder 2, and it is great for those who enjoy the genre. The positive comparison and suitability for the target audience earn approval.
+- Confusion (weight 0.01): Confusion arises from not understanding the point of the game and unclear material inventory mechanics with inscrutable labeling. Players are left puzzled about how to play effectively.}

@@ -1,0 +1,6 @@
+@@@FILE 09-what-players-disliked.md
+@@@OLD
+every parcel and empty pack is a walk of its own, and bigger houses make the ways longer (P290).
+@@@NEW
+every parcel and empty pack is a walk of its own, and the bigger office only makes the way to the computer longer (P290).
+@@@END

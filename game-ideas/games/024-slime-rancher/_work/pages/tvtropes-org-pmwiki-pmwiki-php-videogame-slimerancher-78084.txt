@@ -1,0 +1,416 @@
+ADDRESS: https://www.tvtropes.org/pmwiki/pmwiki.php/VideoGame/SlimeRancher
+READ ON: 2026-12-25
+
+# Slime Rancher (Video Game) - TV Tropes
+
+# Video Game / Slime Rancher
+
+Share
+
+Copy linkX (Twitter)RedditFacebookInstagram (copies link)TikTok (copies link)
+
+8Following
+
+Go To
+
+The phrase "Moe Blob" has never been more appropriate.
+
+Slime Rancher is the tale of Beatrix Lebeau, a plucky young rancher who sets out for a life a thousand light years away from Earth on the "Far, Far Range" where she tries her hand at making a living wrangling slimes. With a can-do attitude, plenty of grit, and her trusty vacpack, Beatrix attempts to stake a claim, amass a fortune, and avoid the continual peril that looms from the rolling, jiggling avalanche of slimes around every corner.
+
+Advertisement:
+
+Tired of seeing ads? Subscribe!
+
+It's the first project by indie studio Monomi Park and was released on Steam and Xbox One on August 1, 2017 after spending some time in Steam's Early Access and Xbox One's "Game Preview" programs. A PlayStation 4 version was released on August 21, 2018, and a Nintendo Switch port, known as the plortable edition, was released on August 11, 2021.
+
+A sequel, Slime Rancher 2, was announced on June 13, 2021. The Early Access was released on September 22, 2022, and the full 1.0 version was released on September 23, 2025.
+
+Not to be confused with Monster Rancher.
+
+## Tropes present in this game:
+- Abandoned Mine: The Indigo Quarry is a mine that was abandoned long ago, due to the valuable minerals there breaking down outside of the Far, Far Range's atmosphere. It's also got several dangerous slimes that live there, such as the Boom slimes, Rock and Crystal slimes, and Rad slimes; all of which hurt the player if they get too close.
+- Achievement Mockery: The achievement "Not My Morning" requires that you get knocked out before 10 AM.
+- Action Bomb: The thing that sets Boom Slimes apart from other slime is the fact that they have been known to suddenly explode. Not that this does any damage to themselves or any of the other slimes. This makes them rather hard to keep, as more than a few of them can cause chain reactions to launch themselves out of their pen or knock you out.
+- Alien Catnip: Honey Plorts tend to cause this reaction in slimes, making them slightly dangerous to other slimes in the wild. They find it irresistible and will chase after it, unlike the other types of plorts. Which, if they're around non-Honey Largos, will lead to Tarrs by the truckload.
+- The Alleged Car: Casey's tour van. In one Starmail, Casey described it as "breaks-down-only-half-the-time", and later on it actually caught fire as they were driving it.
+Casey: It died like a viking
+
+Advertisement:
+
+Tired of seeing ads? Subscribe!
+- And Your Reward Is Clothes:
+- Advancing in the 7z Club, which gets exponentially expensive as you go on, unlocks new color schemes for your house, your ranch, and the vacpack. Mixed in with these are actually useful upgrades such as better extractors and ranch tech.
+- The Secret Styles DLC includes new treasure pods that contain new slime skins.
+- Animal Motifs: The player character, Beatrix, has a bee themed motif. Besides her clever name, part of her Vacpack resembles a bee's abdomen, and Mochi Miles refers to her as a "worker bee."
+- Anti-Frustration Features:
+- As of 0.3.0, when you shoot your plorts to sell them on the Plort Market, the fire rate of plorts will increase the longer you fire in order to decrease the tedium of selling plorts. This also happens when taking plorts out of the Plort Collector, as well as depositing food into Auto-Feeders.
+- Gordos usually require 50 food items to pop, but the favorite food of their base Slime counts as 2, meaning they could pop after only being fed 25 items if they're only fed their favorite. Pink Gordos have no favorite, so to compensate for having no other way to hasten the process, they will pop after only being fed 30 items.
+- Similarly, if you snag a Gold Gordo, since Gilded Gingers—the only thing Gold Gordos will even eat—are so hard to find, they will only need 3 to pop.
+- Objects and Largos being carried in front of your vac pack become transparent so you can see where you're going. Those used to the Gravity Gun would appreciate this feature.
+- Different colored teleporters need 25 of a certain color plort, warp depots need 20, and slime lamps need 12. The gold forms of all of these are the exceptions—they each only need one gold plort, since gold plorts are harder to get and can't really be farmed like every other plort.
+- If you get knocked out by falling into the Slime Sea, some of your items, excluding Slimes and Plorts, will wash up on the shore in the Docks area if it's unlocked. This makes drowning a little less painful.
+- When racing for Quicksilver Plorts in Nimble Valley, the Plorts will be gathered automatically instead of you having to vacuum them manually, allowing you to focus on just zapping as many Quicksilver Slimes as possible.
+- The "Burstin' At The Seams" achievement originally required filling a Silo entirely, with 4 slots of 100 items. The "Little Big Storage" update upgraded the Silo to 12 slots of 300 items each — and changed the achievement's requirements to filling each slot with at least 50 items. Still harder (you now need 600 items instead of 400) but not nearly as hard as fulfilling the old requirements with a new Silo would have been.
+- Since the Party Gordos spawn in a random location each week, party music plays as you approach, and increases in volume the closer you are, as a clue that you're close to finding it.
+- Drones are a big one, as they can be programmed to do a lot of maintenance tasks like feeding slimes and selling plorts, allowing the player to be away from their ranch for longer before returning to tend to their slimes.
+- Drones can collect the plorts of Fire Slimes, removing the danger of collecting them (or the frustration of trying to put any vac'd-up Fire Slimes back in the trough without having them ricochet out).
+- "Victor's Experimental Update" added Advanced Drones, a subset of Drones that could be programmed with two tasks. This effectively allows you to have the equivalent of four regular Drones in each expansion (as you can't have more than two Drones placed per expansion). What's more is that their recipe is near-identical to normal Drones, but Wild Honey is swapped for Manifold Cubes, a resource you get by trading Bug Reports (what Glitch Slimes become upon leaving the Slimulation) to Victor. Since Victor's expansion is inside the Lab, whereas Wild Honey must be obtained from Apiaries placed in the much farther Moss Blanket, this actually makes it more practical to craft Advanced Drones than regular Drones.
+- When "Victor's Experimental Update" dropped, it was soon discovered that Victor's sidequest is a bit harder to unlock than Ogden's and Mochi's. On top of the requisite "Unlock X Zone, Unlock X Expansion, then do a Range Exchange with them", Victor also requires you to have purchased the Treasure Cracker Mk II before doing the Range Exchange. To ease this sting a bit, the required amount of gadgets to craft to unlock it was slashed from 35 to 20.
+- Exiting the Slimulation will always empty your water tank, even if you didn't vacuum up any debug spray. The same update introduced a Portable Water Tap, which you can place down at any gadget site to refill your water on the go. You have to hunt down the treasure pod that contains it, but it'll save you a lot of trips to the Docks to refill once you do.
+- It's not a perfect solution, since it's limited by gadget site locations, but Portable Scareslimes, also introduced in 1.4.0, can make free-ranging slimes a bit easier by scaring slimes away from expansion exits.
+- You can't enter the Slimulation with anything in your inventory. Lest you have to run back to a silo to deposit anything you brought unknowingly, there are some cubbies near the teleporter you entered from that you can deposit your items into.
+- If you send a Drone to gather chickens from a coop, it will never fully empty the coop of that kind of chicken, so as not to prevent more from breeding.
+- Victor's Lab includes a static Phase Lemon tree, from which you can harvest a Phase Lemon the same way you harvest a wild one (launch another fruit at it). If you're tired of having to hunt down the wild Phase Lemon trees as they keep teleporting while waiting for the fruit to ripen, there you go.
+- Speaking of Phase Lemons, it used to be that harvesting them from your garden still required you to shoot other fruits at it. This was changed with update 1.1.0, which let you harvest Phase Lemons like any other fruit just by vaccing them up.
+- Casual mode. It plays exactly like adventure mode, except Largos will not attempt to eat plorts, which means no Tarr will form. Players who don't want to deal with Tarr while out exploring or want to keep certain slimes close to each other will appreciate this. There's also no Easy-Mode Mockery. The only downside is the inability to get any Tarr-centric achievements.
+
+Advertisement:
+
+Tired of seeing ads? Subscribe!
+- Ascended Glitch: According to the game's developer, slimes stacking on top of each other to escape their corrals when hungry wasn't deliberate programming, but the result of how their AI telling them to seek food happened to work in a confined space. He loved it and kept it in.
+- Asteroids Monster: When they're fed enough, Gordo Slimes explode into a normal-sized bunch of their species of slime.
+- Awesome, but Impractical: Spicy tofu. It causes slimes to create plorts without affecting their hunger, meaning you can get a few extra plorts out of them. However, you can only get it by trading three kookadoba fruits to Ogden via a special Range Exchange, and kookadobas have to be collected one by one from the Wilds, which is an area rife with feral slimes and has a glitchy warp network. On top of which, the fruits cannot be grown in a garden (despite being perfectly edible to fruit-eating slimes), so going out of your way to get kookadobas to get the tofu can be a hassle.
+- Big Eater: All of the slimes. They eat whole fruits and chickens and require around 4-5 per day. Exaggerated with Gordo Slimes, most of whom can eat 25 of their preferred food—and 50 of anything else they can eat—in a single goBarring Gold Gordos, who will only eat three Gilded Gingers and nothing else., and even the Extreme Omnivore Pink Gordos will eat 30 of whatever you bring it; they'll eat so much that they will explode into smaller versions of themselves.
+- Big Fun:
+- Largo Slimes, formed when a normal slime is fed a different plort, are no less cheerful than smaller slimes (Ferals notwithstanding), and their description reads "There's just more to love."
+- Gordo Slimes are even larger than Largos, who often hold trinkets or keys required to open more places on the island.
+- Party Gordos play the trope straighter; they're Pink Gordos with party hats and star shaped sunglasses, and party music plays when you're close to them. Popping them (which only takes 10 food items as opposed to the usual 30) yields a few Pink Slimes with the Gordo's party accessories, a random ornament, and several crates wrapped in ribbons as if they're presents (which also drop ornaments when broken).
+
+Advertisement:
+
+Tired of seeing ads? Subscribe!
+- Bioluminescence Is Cool: Phosphor Slimes glow, as do their plorts, although it's hard to notice during the day.
+- Black Market: It's implied that Mochi Miles sells the Quicksilver Plorts you gather for her on something like this, as the game's Flavor Text remarks that she sells them "off-market" and that nothing is known about the people buying them or what they're using them for.
+- Blob Monster: All the slimes, of course. The monster part is especially pronounced by the Tarr, the only real enemies in the game.
+- Body of Bodies: Gordos are the slime version of this - the result of a dozen or so slimes of one species congregating in one area and merging together into a much bigger (albeit immobile) slime.
+- Boring, but Practical: Pink Largos. While the Pink plorts they produce won't sell as high, they'll allow you to keep a slime with valuable plorts but now without a restricted diet. Their plorts are also used in great quantity in a lot of crafting, so having one or two sets of largos with them is still worthwhile.
+- Brick Joke: The very first trailer for the game ends with "Get wiggly." The text following the end credits of the game ends with "Stay wiggly."
+- Broken Bridge: The natural (i.e. not snare-created) Gordo Slimes serve as this. All of them sit on either Slime Keys or teleporters, acting as indirect barriers to accessing new areas until they're fed huge amounts of food.
+- Call a Rabbit a "Smeerp": Chickens are called "Hen Hens" and roosters are called "Roostros". Even chicks are called "Chickadoos". Justified as you are on an alien planet, and the Slimepedia notes that they are chickens specifically bred to survive in Far, Far Range's climate (and Hen Hens are also stated to have this double name since they were bred to be twice as tasty as regular hens).
+- Cats Are Superior:
+- Averted when it comes to Tabby Slimes. Their plorts are among one of the less valuable.
+- Possibly played straight with Hunter Slimes, as while their design is a bit more ambiguous, it's easy to read them as some manner of wildcat. Their plorts have respectable value, they're fairly rare, and they have the ability to camouflage themselves (which makes them even harder to find).
+- Parodied in the version 0.4.0 trailer, where a pink slime falls on the #1 slime stage, only to get pushed out and replaced by a Tabby Slime.
+- Sabre Slimes are possibly related to Tabby Slimes, given that they both possess the ability to pick up small objects without ingesting them (and of course the real-life connection between sabre-toothed cats and modern felines), and their base plort value matches that of Hunter Slimes.
+
+Advertisement:
+
+Tired of seeing ads? Subscribe!
+- Characterization By Flavor Text: The Slimepedia entry for Mochi's Manor goes on about how amazing it and its owner are, only to be capped off with "[ERROR: THIS SLIMEPEDIA ENTRY HAS BEEN ALTERED BY AN EXTERNAL SOURCE]", heavily implying that Mochi somehow hacked it to puff herself up.
+- Com Mons:
+- Pink Slimes fill this role by being incredibly easy to care for and being in every area in the game. However, their plorts are also the least valuable in the game. So despite the benefits of their Extreme Omnivore diet, most players will replace them and their largos with more valuable slimes from the Moss Blanket or Indigo Quarry. They nonetheless remain useful through the whole game, since their plorts are used for several gadget blueprints (namely, every one of the extractors, which you'll need if you want to craft anything else).
+- Tabby, Phosphor, and Rock Slimes also arguably fit this trope. They're quite common, require only slightly more care than Pink Slimes, and have similarly low-value plorts which are nonetheless used in a lot of Slime Science blueprints.
+- Conspicuous Consumption: Gold Slime Lamps, Warp Depots, and Teleporters. Not only do these all need a gold plort (the most expensive and difficult to find plort type by far) to create, but the blueprints are only unlocked at the three highest (and therefore most expensive) 7Zee Rewards levels.
+- Damn You, Muscle Memory!: If you start a new game after playing an older file for a long time, you might find yourself inadvertently throwing yourself into the Slime Sea a couple of times because you forgot you don't start with a jetpack. God help you if you enter the Moss Blanket before remembering this fact; at that point, the only way out is to chuck yourself into the slime sea.Unless you've already unlocked the slime gate from the Indigo Quarry to the Ancient Ruins gate, have enough parkour skills to get to the Honey Gordo, and can gather enough fruit to pop it for the Slime Key to unlock the Moss Blanket's gate. But unless your VacPack is full of Gold Plorts it's probably not worth the time investment compared to just drowning and waking up the next morning. There's also a one-way teleporter to the ranch in the Moss Blanket that doesn't require any upgrades to get to.
+- Dark Reprise:
+- Inverted, the trailer for the 'Slime Science' update used a lighter, upbeat version of the Tarr theme "Those Awful Ravenous Rainbows", fittingly titled "Less Awful Ravenous Rainbows".
+- Downplayed with the Night and Late Night tracks for most locations, while they aren't outright menacing, they are more somber than the Daytime and Relaxed variants (barring the night themes of the Ranch, Ogden's Retreat and Mochi's Manor).
+
+Advertisement:
+
+Tired of seeing ads? Subscribe!
+- Death World:
+- The Wilds. Every single slime of the seven types that spawn there are both feral and a Saber Largo, resulting in frequent and rapidly spreading Tarr outbreaks in addition to the ferals trying to take huge bites out of any visitors.
+- The Glass Desert, at least before you start reviving oases. It's barren, eerily quiet, and the few slimes that spawn are starving. That's not even getting into the solar anomalies - massive and incredibly dangerous firestorms that involve pillars of flame, molten rocks flying everywhere, and the spawning of Fire Slimes are dangerous to touch (though quite useful.)
+- Developer's Foresight:
+- Fully feeding a Boom Gordo causes it to actually explode.
+- Lampshaded with the Gilded Ginger, a veggie added in v1.0.1 that is the Gold Slime's favorite food. It cannot be grown in a garden, and only one appears in the Glass Desert each day. The Kookadoba fruit, which only appears in the Wilds, also cannot be grown in a garden, and using it on a Master Gordo Snare always results in a Pink Gordo.
+- Saber Slimes have no distinct favorite food, and therefore it is impossible to snare a pure Saber Gordo. Similarly, baiting a Master Gordo Snare (which always captures a Gordo whose favourite food is used for bait) with one of the foods no slime favours will always result in a Pink Gordo spawning instead.
+- Disc-One Nuke:
+- Feed a slime with a pink plort to turn it into a Pink Largo. You now have the advantage of the non-pink slime (more valuable plorts) along with the main advantage of Pink Slimes (their omnivorous nature).
+- The hardest part of unlocking Nimble Valley is saving up for the Grotto; you can easily pop a Pink Gordo for a Slime Key to unlock the Indigo Quarry fairly early on, and Mochi won't request plorts on the Range Exchange that you don't have access to (meaning if you hold off on unlocking the Quarry until she contacts you on day 5, she'll likely just ask for Rock, Tabby, and Phosphor plorts). Once Nimble Valley is unlocked, you have a decent source of income for early in the game until you can find, corral, and feed more lucrative Slimes. This is more true after the "Little Big Storage" update, which increased the amount of Newbucks you were paid per 10 Quicksilver plorts from 150 to 200.
+
+Advertisement:
+
+Tired of seeing ads? Subscribe!
+- The Dreaded: The Tarr. So much so that they are the only thing in the game that slimes are afraid of.
+- Eaten Alive: The fate of any animal caught by a carnivorous slime. Unfortunately this also extends to slimes attacked by The Tarr, which take longer to "eat" their prey than normal slimes do making it much more unsettling to see.
+- Effortless Achievement: The game gives you an achievement for having a tabby slime headbutt you, something that they do very frequently. The achievement is simply called "Boop!"
+- Expansion Pack World: The Wilds, Nimble Valley, and the Slimeulation, added in various post-release updates, are separate from the main Far, Far Range and each host a sidequest for an NPC with unique resources and rewards.
+- Extreme Omnivore:
+- Pink Slimes can eat anything., from chickens to Heart Beets. This makes them the best slimes for new players.
+- The Tarr eat anything that moves, which includes slimes, meat, and unfortunately, you.
+- Fantastic Fruits and Vegetables: Applies to pretty much all the fruits and vegetables in the Far, Far Range (except for the carrots). Heart-shaped beets, cubic strawberries, pears with spikes, mint-flavored mangoes, metallic parsnips, lemons that exist partly out of phase with our reality...
+- Fantasy Metals: The Slimepedia explains that rock and crystal plorts are in demand due to their use in creating fantastic alloys; rock plorts are used for manufacture of super-strong and light 'blue metal' for various uses, while crystal plorts can be used to engineer transparent metals for use in buildings.
+- Fire Is Red:
+- Boom Slimes have a shifting lava-like pattern and glow slightly red even when stunned from their own explosions. Their plorts are also bright red, with distinctive orange cracks.
+- Fire Slimes and their plorts are also red, with both showing a unique 'flaming' effect.
+
+Advertisement:
+
+Tired of seeing ads? Subscribe!
+- FTL Travel: The Far, Far Range is stated to be 1,000 light years from earth. The very first Starmail you receive from Casey says you were asleep for a year, meaning whatever spaceship Beatrix took to the Range had to be travelling at least 1,000 times the speed of light. And that's before taking Time Dilation into account. Put simply, if it took a year from Casey's perspective for Beatrix to get to the range, then Beatrix was travelling even faster than that.
+- Fusion Dance: Largo and Gordo Slimes are a benign to beneficial version. The Tarr, on the other hand, are very much not.
+- Game-Breaking Bug:
+- Downplayed, since "Most Annoying Bug" isn't a trope; many players have reported slimes randomly disappearing from corrals—even with High Walls, Air Nets, Slime Toys, a Music Box, and plenty of food—requiring them to spend time going out to replace them. Doubly problematic if the missing slime is a Largo.
+- Closer to a straight example, the 1.4.3 update (early December 2020) somehow made the game a lot more resource-hungry. Computers that previously ran the game fine found the loading screen (before you make it to the home menu) taking several minutes if it ever loaded at all. The only surefire fix most people have found is to max out your computer's performance-to-energy efficency ratio in the battery or power settings, but even this might be insufficent depending on your computer's specs. The working theory is that it's related to the Wiggly Wonderland 2020 event.
+- Grey Goo: The Tarr, Largo Slimes that ate too many different plorts, are the only real enemy in the game. They look like black slimes featuring giant maws and rainbow lights, they can fly, and they multiply via eating, be it food or other slimes. They will also try to eat the player. The only way to get rid of them, other than simply starving them to death, is spraying them with water, shooting them into a large body of water, or putting them into an Incinerator.
+- Guide Dang It!:
+- Good luck trying to find all of the Treasure Pods without consulting a guide or wiki.
+- This is especially the case in the Glass Desert, where many pods are located in obscure places that require a fully-charged jetpack to reach, lest you end up falling into the Sand Sea.
+- The Wilds are arguably worse—there's no map of the place, so any guides you can find will be limited to screenshots and descriptions instead of a handy map marker. Nimble Valley and the Slimulation have the same problem, but the former is a bit easier due to being more or less one circular track.
+- Gilded Ginger—the only food Gold Slimes will eat (and therefore the only way to snare a Gold Gordo), which they'll do for 5 gold plorts—is an utter pain in the butt to find on your own. It only spawns in a handful of confirmed spots in the Glass Desert, but have fun learning which spots without looking them up or being super lucky.
+- Trying to snare a Gordo? Have been waiting for days with nothing taking the bait? You have to sleep for it to work.
+- Finding Party Gordos is an outright pain. You basically have to wander around the map listening for party music to know you're getting close. But if you're so fond of the soundtrack that you turned down/off the sound effects, you're out of luck; the party music, for whatever reason, is coded as a sound effect, so it will be inaudible to you if you did that. This is mitigated slightly by the devs giving a clue to the Party Gordo's location every week, but you have to follow their Twitter to know this.
+- Twinkle Slimes (exclusive to the Wiggly Wonderland event in mid-late December) have a similar issue to Party Gordos; you have to wander the map listening for their singing, which is inaudible if you don't have sound effects turned on. And unlike Party Gordos, you get no hints from the devs on where it is each day.
+
+Advertisement:
+
+Tired of seeing ads? Subscribe!
+- Honest Corporate Executive: Ogden used to be one back before he became a Rancher, being in charge of a huge insta-food conglomerate who cared about his customers. He admits to Beatrix he got packed off to the Far, Far Range after clashing with the other executives over their business practices, remarking they were making people sick and that no-one but him cared.
+- Hybrid-Overkill Avoidance: If a slime eats the plort of another species, it becomes a Largo slime, which can eat both kinds of slimes' diet and produces both kinds of slimes' plorts. If a Largo then eats the plort of a third species, it becomes a dangerous and unprofitable Tarr.
+- In-Universe Game Clock: This game uses a day/night cycle of 24 minutes. Phosphor Slimes spawn between 6 PM and 6 AM, the Plort Market is refreshed at midnight, and the Range Exchange is refreshed at noon.
+- Inventory Management Puzzle: The gate to the Ancient Ruins requires you to bring six individual plorts of different kinds, while you only have four inventory slots. Fortunately, if you choose your first set wisely, you can get the ones you didn't bring from whichever area you entered the gate area from, instead of having to backtrack all the way back to the Ranch.Rock and Rad plorts can be obtained from the Indigo Quarry, Honey and Tabby plorts can be obtained from the Moss Blanket, and Boom and (at night) Phosphor plorts can be obtained from both.
+- Item Crafting: The Slime Science system allows you to make various contraptions that are placeable at certain points around the world. They range from useful item collectors for other slime science projects, to various helpful machines such as a turret that shoots water and a item transporter, to novelties like a basketball hoop. The challenge comes in the fact that these things require a lot of money to buy the blueprints for and a lot of various resources like Plorts and miscellaneous items from the aforementioned collectors and around the world to make them. This along with the cost of buying the Lab area the crafting station is placed in makes this a late-game project, unlike other crafting systems.
+
+Advertisement:
+
+Tired of seeing ads? Subscribe!
+- Jetpack: One of the upgrades you can get from the store. When decently upgraded, you can even use it to get over some locked Slime doors, like the one between the Overgrowth and the Dry Reef; or access the Moss Blanket early without a Slime Key.
+- Jungle Japes: The Moss Blanket, where Honey and Hunter Slimes can be found. It's an island covered in dense jungle foliage, flowers, and giant mushrooms - making it one of the few green places on the otherwise arid Far, Far Range.
+- Kill It with Fire: One of the ways to dispose of a Tarr is to throw it into an Incinerator; the same also works for any unwanted Hen Hens, slimes, and similar on your Ranch.
+- Kill It with Water:
+- Another way to get rid of slimes is to throw them into the slime sea, which is implied to let them emerge somewhere else in the world. Tarrs are not only being implied to become normal slimes again if flung into the slime sea, but also dissolve in fresh water found in the Indigo Quarry and the Moss Blanket.
+- You can defeat Tarr by shooting water at them from your Vacpack, although very large Tarr split into smaller ones before being eliminated this way.
+- Last Lousy Point: One achievement requires you to get every Slimepedia entry. Unless you're super unlucky with whether or not you encounter Gold or Lucky Slimes, odds are that Last Lousy Entry will be Gilded Ginger. Only one spawns in the Glass Desert per day, though two can be available at once—once the new one spawns in the ground at 5:00, the old one will be uprooted and rot after 12 hoursif a Pink Slime doesn't find it first. There are a handful of places that Gilded Gingers are confirmed to spawn, but where those places are is subject to Guide Dang It!. And with over 60 confirmed locations scattered across the massive and hard-to-navigate Glass Desert, compounded with the fact that it's coded to not spawn near you, if the Random Number God isn't feeling generous, you could be hunting for days on end.
+
+Advertisement:
+
+Tired of seeing ads? Subscribe!
+- Lethal Lava Land: A whole volcanic island (without the lava) can be found off the coast of the Indigo Quarry, but the only way to get there is via a teleporter guarded by a Rock Gordo. It's also the only place where you can get Crystal Slimes.
+- Life-Giving Oasis: The Glass Desert is a normally barren area, but if you are able to restore the fountains of ancient water while exploring it, you can use the ancient water to recreate oases throughout the desert, full of lush green flora and more slimes.
+- Lost World: The Wilds, a small chain of islands populated by the descendants of the extinct Saber Slimes. Ogden Ortiz rediscovered it when building his Retreat.
+- Lonely Rich Kid: Mochi Miles shows shades of this; during her dialogues with Beatrix at Nimble Valley, Miles lets slip that her father barely ever talks to her, and compares herself to a 'chicken in a coop' with no-one else to talk or really work with.
+- Maneki Neko: A subspecies of Tabby Slime, called the Lucky Slime, is based on this. It's a white Tabby Slime with a gold ornament on its forehead, very rare and makes a distinctive jingling sound. It cannot be caught and must be fed with meat, which makes it give the player some money.
+- Mega Neko: The Tabby Gordo is around 10 times larger than a normal tabby slime, and even larger than Beatrix is tall.
+- Metal Slime:
+- The Gold Slime, both figuratively and literally. It spawns rarely and flees the player on sight, but drops the single most valuable plorts in the game if you beat it out of them with a launched item... or feed them a rare Gilded Ginger, in which case they drop five of those plorts.
+- Another example is the Lucky Slime - like the Gold Slime it spawns rarely and runs away on sight, but instead gives you money when you feed it with meat of any kind.
+- Missing Secret:
+- In the Early Access versions prior to 0.3.0, Rad Slimes were this. Although there was an achievement involving them and the value of their plorts could be seen on the Plort Market, they weren't actually in the game yet.
+- Code for vampiric chickens can be discovered within the game's files. They were supposed to make an official appearance in v1.0.0, after the game left Early Access, but this didn't happen.
+
+Advertisement:
+
+Tired of seeing ads? Subscribe!
+- Money Sink: The 7Zee Rewards Club is explicitly this and self-aware about it, seeing as 7Zee only offers cosmetic items (and the best upgrades for your pack, health, and energy) at increasingly higher prices. Seeing that there is nothing really to buy once a ranch is fully opened up and upgraded, it gives experienced ranchers something to aim for.
+- Monster Compendium: Reading the slimepedia gives you info about the slimes behaviors, favorite foods, and information on what their plorts are used for.
+- Murder by Cremation: One way to dispose of unwanted slimes and Tarrs is to throw them into a incinerator. You can also do this to chickens and even their chicks. Doing so to the latter even gets you an achievement that calls you out for it.
+- Music Soothes the Savage Beast: One of the gadgets you can craft in the Lab is a "Taming Bell". When placed, it calms any Feral Slime that hears it.
+- Mutually Exclusive Power-Ups: You can only have one of each of the three power up options when racing through Nimble Valley. If you pick up one when you haven't used all of another, you'll lose the previous one.
+- Never Trust a Trailer: The Automation update trailer has a couple shots of three drones in close proximity. You can't have more than two per ranch expansion.
+- Nice Day, Deadly Night:
+- Phosphor Slimes only spawn at night. They're completely harmless and won't attack the player, but the real danger is that they introduce a third species of slime to areas which typically have two, increasing the risk of a Tarr outbreak.
+- If you try to head to the Moss Blanket at night, you'll be greeted with a swarm of Feral Pink Phosphor Largos on your way there.
+- Tarr Slimes take more splashes of water to dispatch at night.
+- Large areas that spawn Feral Largos by default (namely the Wilds and a certain area of the Moss Blanket) will usually spawn more dangerous Largo types at night, such as Boom or Rad largos.
+
+Advertisement:
+
+Tired of seeing ads? Subscribe!
+- Nigh-Invulnerability:
+- Smack them against a wall multiple times, throw them into spiky rocks, even blow them up, the only things that hurt the Slimes in this game are the Incinerator and The Tarr. Downplayed in that while they won't be damaged, certain things (most commonly being left without food for too long) will agitate them, which can still be bad news depending on the slime (most notably with Hunter Largos, as they'll turn feral if agitated enough).
+- The Tarr themselves are just as invulnerable as the slimes, but can be diluted with enough fresh water or defeated by throwing them into an incinerator.
+- Nuke 'Em: Surprisingly averted with Boom-Rad Largos. All they do is blow up in the normal Boom Slime way. However, some players do affectionately call Rad Boom Largos "Nukes" as a nickname.
+- Nutritional Nightmare: According to the Slimepedia, Honey Slimes' plorts are this, being so sweet that not only will other slimes do whatever it takes to eat them (leading to unintended largos or Tarr outbreaks), refined versions of them are said to score 867 on the Werner-Thompkins-Hong-sacchrino scale, a.k.a. not fit for human consumption.
+- Oh, Crap!: The face that slimes make when Tarr are nearby. It's also used for when Gordos are about to blow up into smaller slimes.
+- One-Product Planet: Your employers, 7Zee, send you to the Far, Far Range for only one purpose: To collect and sell plorts on the market. There are special clients that can request other things, and the world itself has plenty of non-plort related stuff to collect like variants of Hen-Hens, ancient water, cool flora, lemons that have odd reality-affecting properties, and giant glass structures, but the only thing your employers care about are the plorts: Your primary method of getting money in this game. Downplayed considering the dozens of different types of plorts, though, which apparently all have different uses.
+
+Advertisement:
+
+Tired of seeing ads? Subscribe!
+- Palette Swap: Boom and Rad Slimes are simply Pink Slimes recolored. However, Boom Slimes have lava-like cracks on their skin and Rad Slimes have a green aura.
+- Portal Network:
+- Teleporters are used to go to and from the Ranch, usually blocked by Gordos who need to be fed. Notably, in order to get to the Glass Desert, you need to power up a giant ancient teleporter using Quantum Slime plorts in the Ancient Ruins. There's also what appears to be a teleporter at the very far edge of the Glass Dessert; according to Hobson, it could transport someone through space and even time, but there is no way for Beatrix to activate it.
+- Once you unlock the Lab (and find/purchase the requisite blueprints), you can make your own Teleporters in a variety of colors, allowing you to create your very own Portal Network. You can also make equally-colorful Warp Depots to transport resources between two points (or as an easy alternative to silos, since depots don't take up a Ranch plot), as well as Market and Refinery Links to be able to instantly sell plorts/deposit science resources and plorts, respectively, from wherever the link is placed.
+- Press X to Die: You can choose to return to the ranch with the "Emergency Return" option at any time. This will knock Beatrix out in the process.
+- Quantum Mechanics Can Do Anything: Quantum Slimes can create "Ghost" copies and teleport to them.
+- Renovating the Player Headquarters: As you progress through the ranks of the 7Zee Rewards Club, your ranch gets progressively nicer-looking, with broken-down areas being repaired and refurbished, and various decorations being added.
+- Ridiculously Cute Critter: Pretty much everything, except maybe the Tarr.
+- Ruins for Ruins' Sake: The Ancient Ruins, which are mentioned to be from a long time ago. It seems to have been an ancient slime sanctuary, judging by the water pipes and Puddle Slime ponds. There's also a puzzle to get in; the solution involves bringing slime plorts to their respective statues, indicating that no slime made it. An ancient accident there may have created the Quantum Slimes.
+
+Advertisement:
+
+Tired of seeing ads? Subscribe!
+- Sequence Breaking:
+- It is possible to obtain Tangle or Mosaic Slimes before restoring your first oasis in the Glass Desert, since their favorite foods are readily available in the desert to begin with. You can collect Silver Parsnips to snare and pop a Mosaic Gordo or breed Painted Hens to snare and pop a Tangle Gordo.
+- With a powerful enough jetpack upgrade and clever exploitation of Largo physics, you can fly over some Slime Gates before getting a Slime Key. This is best done with the Moss Blanket, which already has a built-in way out without the gate. By proxy, this can also grant you early access to the Ancient Ruins and Glass Desert. It can't, however, be used to bypass the plort statue puzzle in the Ancient Ruins' courtyard, because there's a force-field over that wall.
+- Shout-Out:
+- The trees that Cuberries grow on are modeled after the trees from Minecraft.
+- There are also some references to Spiral Knights, which a few Monomi Park devs have worked on previously.
+- There is a loading screen tip that reads "A crazy slime scientist once proposed creating cube-shaped slimes. But that's just silly." There were many different type of Slimes in Spiral Knights, but the "jellies" in particular were very... Cube shaped.
+- Another belongs to the Slime Science item Royal Jelly. It's a rare item used for some teleportation tech, with the short description "The king of all jellies... that is, until you meet the queen."
+- From the 1.1.0 update, Jurassic Park gets a blatant Take That!/Shout-Out combo.
+Slimepedia: Saber plorts are collected for their historical value, offering a window into the primitive past of the Far, Far Range. Some slime scientists have tried to extract the slime DNA from these plorts in order to recreate a true saber slime, but all have failed. And honestly, that's probably for the better, because as soon as that happens some charming billionaire would be talking about making a whole theme park to view them in captivity and then...
+- The Galactic Fashion Pod lets players decorate their slimes with a laser sword and an earpiece-mounted visor.
+- One of the developer updates remarks that hitting Down and Start when seeing an icon will not warp the player to the lair of the smoke slimes. This is a reference to Mortal Kombat II, where a way to fight the bonus character Smoke was to hit Down and Start when a man showed up on the screen.
+- The achievement for incinerating an Elder Hen or Elder Roostro is named "Carousel".
+
+Advertisement:
+
+Tired of seeing ads? Subscribe!
+- Signature Style: Fans of the webcomics Mac Hall and Three Panel Soul or Three Ring's casual MMO Spiral Knights might feel familiar with some of the game's art style, particularly its character design. That is because the game's lead artist, Ian McConville, is the artist behind those webcomics and worked on that game, respectively.
+- Simple, yet Awesome:
+- Puddle Slimes. Although the Slimepedia claims that they "they require a fair bit of maintenance" and "are a better fit for a more experienced rancher", this is wildly inaccurate. Puddle Slimes require zero maintenance, you don't have to feed them, they never attempt to escape their pen, they never turn feral, and they have no dangerous or annoying behaviors: they just sit there and poop out a plort every 6 in-game hours or so and all you have to provide for them is a Pond which costs a paltry $450 to produce. Furthermore, since they don't eat plorts and other slimes don't eat theirs, there's zero risk of unwanted Largos or Tarr, and being in water they're reasonably protected from Tarr as well. Their only downside is they can only have 4 to a pen (5 with a Rubber Ducky) or else they stop producing plorts, but nevertheless devoting two corral spaces to ponds for them will earn you a casual $1000 or so a day and make it much easier to devote time to feeding your other slimes.
+- Pink Slimes start out as Boring, but Practical, as their plorts aren't worth much but they at least create largos that can eat anything, meaning you can make it easier to feed your slimes at the cost of less valuable plorts. Once you get into crafting though, the vast majority of machines and all the machines that harvest other ingredients require pink plorts to craft. Suddenly plorts are among the most valuable to you since you will need a lot of them to craft anything of value, and they're the easiest to get.
+- Smarter Than You Look: Pink Slimes, despite being extreme omnivores have figured out how to set up a slimenet profile by the name of BOb. On the other hand, they only use it to order chickens.
+- Story Breadcrumbs: The previous owner of Beatrix's ranch, Hobson Twillgers, left notes all over the Far, Far Range before he left on his last great journey. They often contain encouragement for his successor, his memories of the place he left the note, or his musings on life.
+- Solid Gold Poop: Slimes eat food and produce small, crystalline prisms called plorts. These can be sold on the Plort Market, and are used in a wide variety of off-world industries including power generation, food and drink production and weapons manufacturing, just to name a few. Also taken at face value: Gold Slimes quite literally poop out plorts of solid gold.
+
+Advertisement:
+
+Tired of seeing ads? Subscribe!
+- Suicide by Sunlight: They aren't vampires, but if Phosphor Slimes or their Largos are stuck outside without being in a light-proofed pen, they disintegrate. This trope is often the result if they manage to fly out of their pen.
+- Super Drowning Skills: Zig-Zagged, depending on what Beatrix is swimming in. If she falls into any part of the Slime Sea, she'll instantly drown and be respawned back at the Ranch. Justified as the Slime Sea is described as being made of the same stuff as the slimes, and any non-slime who falls in will instantly sink to the bottom; This implies that whatever substance makes up the Slime Sea is less dense than water, thereby making mostly-water humans like Beatrix negatively buoyant. That said, not only can Beatrix swim just fine in fresh water found in the Moss Blanket and the Indigo Quarry, she can have her head completely submerged for as long as it takes for her jetpack to recharge (or however long it takes to find a slope she can walk up) with no ill effects.
+- Take That!: This excerpt from the Slimepedia entry on Glitch Slimes pokes fun at cryptocurrencies, particularly bitcoin mining.
+A glitch slime does not display any drive to eat the simulated food of the slimeulation and so no known plorts exist.
+
+However, if glitch slime plorts did exist, they would be virtual like everything in the slimeulation and have no actual value. Unless of course, a bunch of people decided virtual plorts have value, and then maybe everyone would start buying them. Heck, maybe eventually glitch slime plorts would worth a fortune because a bunch of us just agree on that too and then we all created our own Slimeulations to generate glitch slime plorts. But if that happened, then we would all be using an absurd amount of real energy, harming our real environment further, all to generate virtual plorts?
+
+So obviously, that's just a very silly thing and we'd never do that.
+- The Virus:
+- Feed a slime a plort of a different slime, and you create a largo slime. This can be put to your advantage, since the rare and valuable Hunter Slimes can be hybridized with another valuable easier-to-find slime such as Honey Slimes. Just grab a few Honey slimes, feed one a Hunter plort, and have it produce more Hunter plorts to convert more honey slimes into largos. Hunter-X largo slimes also start feral, so hope their stomachs aren't full and you have some chickens.
+- The Tarr actually avert this trope. When a slime is eaten by a Tarr, the slime doesn't become a tarr itself. Rather, the Tarr expands, and splits in two, creating a clone that is completely unrelated to the victim.
+- Thirsty Desert: The Glass Desert is almost completely devoid of water. Not even the Slime Sea is present, instead being replaced by a constant flow of sand. Beatrix can subvert this by restoring the fountains and oases, which creates spots of greenery in the desert where slimes can be spawned, crops grown, and water replenished.
+
+Advertisement:
+
+Tired of seeing ads? Subscribe!
+- Totem Pole Trench: One of the NPC's that offers quests to the player is actually several slimes wearing a trench coat and a hat. Their messages suggest that they have difficulty writing and they asks for nothing but various chickens, as expected from these weird but cute creatures.
+- Trademark Favorite Food: Every type of slime, with the exceptions of Pink SlimesEats anything and has no favorite., Puddle Slimes Doesn't eat; only drinks water., Fire Slimes Only eats ash from burning food in an Incinerator., Saber Slimes Preferred food is "unknown" and presumed extinct, though this is disproven in the sequel., and Quicksilver Slimes Can only be "fed" by being shot with electricity. have a favorite food. When fed their favorite food, slimes produce twice the amount of plorts they normally would. Largo slimes have two favorite foods based on what two slimes they're made of, and produce double of both types of plort when fed either of their favorites. Favorites of Gordo slimes count as two food items (so a Gordo fed only their favorite will pop after 25 food items instead of 50), and using a slime's favorite food on a Gordo snare will more often than not result in a Gordo of the slime that favors that food, with master snares guaranteeing that slime.
+- Phosphor Slimes: Cuberry
+- Rock Slimes: Heart Beet
+- Tabby Slimes: Stony Hen
+- Honey Slimes: Mint Mango
+- Boom Slimes: Briar Hen
+- Rad Slimes: Oca Oca
+- Crystal Slimes: Odd Onion
+- Hunter Slimes: Roostro
+- Quantum Slimes: Phase Lemon
+- Dervish Slimes: Prickle Pear
+- Mosaic Slimes: Silver Parsnip
+- Tangle Slimes: Painted Hen
+- Gold Slimes: Gilded Ginger; Feeding one to a wild Gold Slime will yield five gold plorts instead of one.Or instead of three if you happen to have Golden Sureshot; no, you can't combine the two buffs—the Ginger will override the Sureshot.
+- The Tarr: Ranchers!
+- Underground Monkey:
+- Hunter Slimes and Crystal Slimes are described as cousins of Tabby Slimes and Rock Slimes respectively. The former spawns only in the Moss Blanket and very rarely at that, and the latter lives in a unique volcanic area in the Indigo Quarry, where Rock Slimes don't spawn quite so often.
+- Due to the models, almost all of the slimes could count for this, except the Tarr and the Puddle Slimes, which are near-completely different models.
+- Unwitting Instigator of Doom:
+- Pink Slimes, who eat everything and can easily create plorts, and Honey Slimes, whose plorts can attract other slimes from a mile away, can easily cause unwanted Largos and Tarrs.
+- Tabby Slimes. They have a tendency to steal fruit or vegetables (food they don't eat) and play around with it, which can accidentally give it to a slime that then produces plorts that turn them into more Tarr. They are also somewhat fast, making this even more likely if you aren't paying attention.
+- Phosphor Slimes, at nighttime. This is because they generally spawn in areas that only support the Pink and Rock Slimes during the day. Any largos in that area are at risk of eating stray phosphor plorts and becoming Tarrs.
+- Tangle Slimes have a habit of using their tangle traps to get plorts instead of chickens...Even if they're largos. The result is that unless they're carefully ranched away from other Largo corrals, Tangle Slimes can quickly kick off a Tarr outbreak on your Ranch.
+
+Advertisement:
+
+Tired of seeing ads? Subscribe!
+- Video Game Caring Potential:
+- Players often get into the habit of helping wild slimes get that food that's just out of reach, making sure that their slimes are well-fed and happy, or destroying rampaging Tarr if they find any. You can even place water cannons in areas with lots of slimes, just so they don't get eaten by a horde of Tarr.
+- Gold Slimes will flee if they see you, probably because they're always getting pelted by ranchers for their plorts. While it's entirely possible to do this yourself, you can also opt to instead only obtain their plorts by feeding them Gilded Gingers. Sure, you won't get as many opportunities to get their gold plorts, but they reward your kindness and patience by releasing 5 plorts instead of 1.
+- Video Game Cruelty Potential:
+- The incinerator can be used to get rid of anything, including chickens and slimes. There's even the aptly named "You Monster!" achievement for launching a chickadoo into an incinerator.
+- You can also intentionally create a Tarr by shooting the wrong plort at a Largo. In places which naturally spawn Feral slimes, it can turn to your advantage as they become too occupied with escaping the Tarr to attack you.
+- The description of the Portable Scareslime reads "Used to keep slimes away from things on your ranch, or just to scare them because you're THAT person." A lot of plots have gadget sites right nest to them, so indeed, it's entirely possible to place one of these where slimes can't flee from them.
+- Visible Invisibility: Hunter Slimes can become invisible, save for their eyes and mouth. What is invisible takes the "distortion of the background" route.
+- Visual Pun: The drones in the Automatic Update are designed to look like cute little bees, with flowers for stations no less. Their design and name are in reference to real-life drone bees.
+- Weapons That Suck: The Vacpack, which is used to collect slimes, fruits, vegetables, chickens, and pretty much anything smaller than a Largo Slime. Large Slimes themselves cannot be sucked in, but they can be held in front of the device and shot away just like anything else. You can also hold Tarr, but they'll bite you until you let them go.
+- Weird Moon: The Far, Far Range's moon is very large and/or very close, and has a slime face on it.
+- Wham Shot: When you look out at the sea from the Glass Desert, and there is no water. Hobson himself notes that it's got to be very far from the known Range purely because of that.
+
+Advertisement:
+
+Tired of seeing ads? Subscribe!
+
+##
+Order
+
+All Media Types
+
+Advertising (2)
+
+Anime (1)
+
+Comic Book (4)
+
+Fanfic (2)
+
+Film (3)
+
+Literature (13)
+
+Manga (2)
+
+Music (1)
+
+Pinball (2)
+
+Ride (1)
+
+Series (2)
+
+Tabletop Game (4)
+
+Toys (3)
+
+Video Game (648)
+
+Visual Novel (1)
+
+Web Animation (2)
+
+Webcomic (2)
+
+Website (4)
+
+Web Video (4)
+
+Western Animation (4)
+
+Shared
+- Slime Rancher 2Video Game11 shared tropesItem CraftingCave Behind the Falls
+- Don't Forget ConnectedVideo Game8 shared tropesDeveloper's ForesightVideo Game Cruelty Potential
+- Pokémon Fool's GoldVideo Game10 shared tropesGuide Dang It!Underground Monkey
+- DREDGEVideo Game13 shared tropesLethal Lava LandVideo Game Caring Potential
+- BugsnaxVideo Game15 shared tropesBragging Rights RewardPalette Swap
+- Oxygen Not IncludedVideo Game14 shared tropesBoring, but PracticalDisc-One Nuke
+
+1–6 of 648
+
+### Previous
+
+### Index
+
+### Next
+- Slender
+- AmericanVideoGames/N–Z
+- Slime Rancher 2
+- SimAnimals
+- Raising Sim
+- Slime Rancher 2
+- Slayaway Camp
+- Video Games of 2013–2016
+- sl4sh.io
+- Slide in the Woods
+- MediaNotes/Unity
+- Smile for Me
+- Slay the Spire
+- NintendoSwitch/Games N–Z
+- Slopecrashers
+- The 25th Ward
+- Platform/Apple Macintosh
+- Sonic & Sega All-Stars Racing
+- Slay the Princess
+- Platform/Xbox One
+- Slopecrashers
+- Sleeping Dogs (2012)
+- PlayStation4/Games N–Z
+- Slitterhead
+- Slave Zero X
+- ScienceFictionVideoGames/M–Z
+- Slime Rancher 2
+- Slay the Spire
+- Toys/Makeship
+- SOMA
+- Sleep Tight (2021)
+- WindowsGames/Vista to 7
+- Smashmuck Champions

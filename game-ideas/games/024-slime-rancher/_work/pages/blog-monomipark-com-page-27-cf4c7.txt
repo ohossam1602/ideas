@@ -1,0 +1,46 @@
+ADDRESS: https://blog.monomipark.com/page/27
+READ ON: 2026-12-25
+
+# Monomi Park
+
+the horror…. the horror…
+
+westor-lowbrood asked:
+
+What code language are you using to make the game? Also what's the general visual style you would call the game both atm, and how you hope it becomes?
+
+The game is built in Unity and we’re coding in C#. We’ll talk more about that later on.
+
+And right now I’d say visually the game is slimy but that I hope it becomes significantly slimier before launch.
+
+Anonymous asked:
+
+When are you going to have a gameplay video?
+
+That’s going to be a little fuirther out. Right now we can hardly get any of the slimes to sit still long enough for a picture let alone act in a movie. And don’t even get me started about how well they remember their lines…
+
+### An Introduction to Slime Rancher
+
+An introduction to Slime Rancher seems like a good place to start for a first blog post. Here’s how we describe it on our site:
+
+Our first project, Slime Rancher, is a frantic, chaotic and very silly video game for PC, Mac and Linux. Slime Rancher is the tale of Beatrix LeBeau, a plucky, young rancher who sets out for a life on the Far, Far Range where she tries her hand at making a living wrangling slimes. With a can-do attitude, plenty of grit, and her trusty vacpack, Beatrix attempts to stake a claim, amass a fortune, and avoid the continual peril that looms from the rolling, jiggling avalanche of slimes around every corner.
+
+Some backstory: it’s the far future and mega corporations on earth have found a major new source of income in the form of an incredible resource on a very distant planet (a thousand light years away to be exact). The actual name for this planet isn’t important; it’s simply come to be known as ‘the Far, Far Range’ and it is inhabited by scores of strange little creatures: slimes.
+
+Slimes come in all shapes and sizes. They’re cheerful, curious, and have big appetites. And when happy and well-fed they produce plorts. Plorts are concentrated chunks of slime, brimming with the strange energies and unique properties of the slime that produced it. They are prized by earth corporations for producing an enormous variety of goods: everything from indestructible alloys to delicious food products. Humans just can’t seem to get enough slime.
+
+There’s just one problem: slimes only thrive on the Far, Far Range. They need the open air, its sun shining down on them. No slime has ever produced a plort outside of the the Range’s atmosphere.
+
+Enter the slime ranchers- people that sign on to leave earth behind and travel a thousand light years away to make a life on the Range, ranching slimes and collecting plorts to sell to the corporations for lots of cash. Life isn’t easy and the Range offers no shortage of dangers, but the land is good and the air is clean. For some, this is reason enough to leave their old home behind.
+
+So, let’s talk gameplay: it’s a first-person game, and while you could say it’s a ‘shooter’ in some sense, you’re never shooting bullets or aiming down the sights of a gun to kill anything. Beatrix uses a vacpack as her main utility for collecting, corralling, and managing her slimes. It has two primary functions: vac and shoot.
+
+Vac-ing creates a swirling cyclone of air from the vacpack’s nozzle, drawing anything within it to Beatrix. If the objects are small enough, like slimes or resources, they are instantly shrunk down with amazing nano-technology and stored in the vacpack’s ammo slots. The objects collected are even automatically sorted. Handy!
+
+Shooting is the opposite of vac-ing. By holding down the shoot button, Beatrix will shoot a constant stream of whatever slime or object is in the selected ammo slot. Want to shoot dozens of chickens into the sky like a firehose? Well, you can do that with a vacpack. It’s the future, after all.
+
+What’s left? Well, there’s still quite a lot. Beatrix has her own ranch where she keeps the slimes she’s collected. She can grow crops, raise chickens, upgrade her ranch with new features, explore the vast, open country that lies beyond the ranch, and even use plorts to create new, more profitable slimes types… so long as nothing goes awry; because too many slime combinations could result in an explosion of unrelenting, voracious slime monsters that will destroy everything in sight. But more on that later.
+
+Hopefully this has helped to paint a bit of a picture for you. We’re excited to share and show more as the game progresses. Stay tuned!
+
+« Previous

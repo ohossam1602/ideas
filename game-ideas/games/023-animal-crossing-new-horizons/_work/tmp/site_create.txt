@@ -1,0 +1,121 @@
+     ?  og:image  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share-fb.jpg
+     ?  Animal Crossing™: New Horizons home page  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/global/logos/logo-acnh-en.png
+     2  Animal Crossing™: New Horizons home page  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/global/logos/logo-acnh-en-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/thumbnail-acnh-create-home.jpg
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/header-greenery-1.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/header-greenery-1-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/header-char-1.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/header-char-1-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/global/logos/logo-acnh-sub-medium-en.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/global/logos/logo-acnh-sub-medium-en-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/global/logos/logo-acnh-sub-small-en.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/global/logos/logo-acnh-sub-small-en-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/header-greenery-2.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/header-greenery-2-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/header-char-2.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/header-char-2-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/thumbnail-acnh-create-tent.jpg
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/thumbnail-acnh-create-tent-2x.jpg
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/thumbnail-acnh-create-housegrass.jpg
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/thumbnail-acnh-create-housegrass-2x.jpg
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/thumbnail-acnh-create-houseneighbors.jpg
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/thumbnail-acnh-create-houseneighbors-2x.jpg
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/location-greenery-1.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/location-greenery-1-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/location-greenery-2.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/location-greenery-2-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/location-greenery-3.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/location-greenery-3-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/location-greenery-4.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/location-greenery-4-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/location-greenery-5.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/location-greenery-5-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/location-greenery-6.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/location-greenery-6-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/location-house-1.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/location-house-1-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/location-house-2.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/location-house-2-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/location-greenery-7.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/location-greenery-7-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/location-greenery-8.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/location-greenery-8-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/location-log.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/location-log-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/location-char.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/location-char-2x.png
+     ?  Player wonders, "Should I craft something?". Click to open video showing game play in a pop-up window.  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/en/thumbnail-acnh-create-crafting.jpg
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/diy-greenery.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/diy-greenery-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/diy-char.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/diy-char-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/crafting-scene.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/crafting-scene-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/crafting-item-1.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/crafting-item-1-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/crafting-item-2.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/crafting-item-2-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/crafting-item-3.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/crafting-item-3-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/crafting-item-4.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/crafting-item-4-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/crafting-item-5.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/crafting-item-5-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/crafting-item-6.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/crafting-item-6-2x.png
+     ?  As you progress through the game, you’ll be able to access your home’s built-in storage space to stash or retrieve items  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/thumbnail-acnh-create-decorating-1.jpg
+     2  As you progress through the game, you’ll be able to access your home’s built-in storage space to stash or retrieve items  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/thumbnail-acnh-create-decorating-1-2x.jpg
+     ?  As you progress through the game, you’ll be able to access your home’s built-in storage space to stash or retrieve items  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/thumbnail-acnh-create-decorating-2.jpg
+     2  As you progress through the game, you’ll be able to access your home’s built-in storage space to stash or retrieve items  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/thumbnail-acnh-create-decorating-2-2x.jpg
+     ?  As you progress through the game, you’ll be able to access your home’s built-in storage space to stash or retrieve items  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/thumbnail-acnh-create-decorating-3.jpg
+     2  As you progress through the game, you’ll be able to access your home’s built-in storage space to stash or retrieve items  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/thumbnail-acnh-create-decorating-3-2x.jpg
+     ?  As you progress through the game, you’ll be able to access your home’s built-in storage space to stash or retrieve items  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/thumbnail-acnh-create-decorating-4.jpg
+     2  As you progress through the game, you’ll be able to access your home’s built-in storage space to stash or retrieve items  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/thumbnail-acnh-create-decorating-4-2x.jpg
+     ?  As you progress through the game, you’ll be able to access your home’s built-in storage space to stash or retrieve items  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/thumbnail-acnh-create-decorating-5.jpg
+     2  As you progress through the game, you’ll be able to access your home’s built-in storage space to stash or retrieve items  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/thumbnail-acnh-create-decorating-5-2x.jpg
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/decorate-greenery-1.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/decorate-greenery-1-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/decorate-greenery-2.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/decorate-greenery-2-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/decorate-scene.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/decorate-scene-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/thumbnail-acnh-create-bridge.jpg
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/thumbnail-acnh-create-bridge-2x.jpg
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/en/thumbnail-acnh-create-resources.jpg
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/en/thumbnail-acnh-create-resources-2x.jpg
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/veggies-greenery-1.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/veggies-greenery-1-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/veggies-greenery-2.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/veggies-greenery-2-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/veggies-greenery-3.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/veggies-greenery-3-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/thumbnail-grow-veggies.jpg
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/thumbnail-grow-veggies-2x.jpg
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/thumbnail-cook-veggies.jpg
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/thumbnail-cook-veggies-2x.jpg
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/airlines-scene.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/airlines-scene-2x.png
+     ?  Wilbur, a dodo, says to the Player, "Roger! Lifting off November Oscar Whisker". Click to open video showing game play i  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/en/thumbnail-acnh-create-dodoairlines.jpg
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/airlines-greenery-1.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/airlines-greenery-1-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/airlines-greenery-2.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/airlines-greenery-2-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/airlines-char-1.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/airlines-char-1-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/airlines-char-2.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/create/airlines-char-2-2x.png
+     ?  Animal Crossing™: New Horizons game packaging.  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/global/buy-blade/buy-blade-packshot.png
+     2  Animal Crossing™: New Horizons game packaging.  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/global/buy-blade/buy-blade-packshot-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/global/buy-blade/buy-blade-char-1.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/global/buy-blade/buy-blade-char-1-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/global/buy-blade/buy-blade-char-2.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/global/buy-blade/buy-blade-char-2-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/global/buy-blade/buy-blade-switch.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/global/buy-blade/buy-blade-switch-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/global/buy-blade/buy-blade-switch-lite.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/global/buy-blade/buy-blade-switch-lite-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/global/shell.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/global/shell-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/global/shell-2.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/global/shell-2-2x.png
+[120 pictures; fetch good ones with: gm add NNN https://animalcrossing.nintendo.com/new-horizons/create/ ADDRESS ...]

@@ -1,0 +1,68 @@
+ADDRESS: https://store.steampowered.com/api/storesearch/?term=animal%20rescue&l=english&cc=US
+READ ON: 2026-12-25
+
+{
+ "total": 4,
+ "items": [
+  {
+   "type": "app",
+   "name": "Animal Rescue",
+   "id": 1389820,
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1389820/capsule_231x87.jpg?t=1708363011",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Animal Rescue Network",
+   "id": 4753780,
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4753780/357a4f6b014e12d19423deeeeae9f067cac026f6/capsule_231x87.jpg?t=1780445478",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": true
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  },
+  {
+   "type": "app",
+   "name": "Animal Rescuer",
+   "id": 1428780,
+   "price": {
+    "currency": "USD",
+    "initial": 1499,
+    "final": 149
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1428780/capsule_231x87.jpg?t=1740756499",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  },
+  {
+   "type": "app",
+   "name": "Animal Rescuer: Prologue",
+   "id": 1428610,
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1428610/capsule_231x87.jpg?t=1658935778",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  }
+ ]
+}

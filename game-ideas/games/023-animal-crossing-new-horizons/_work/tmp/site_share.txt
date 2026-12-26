@@ -1,0 +1,126 @@
+     ?  og:image  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share-fb.jpg
+     ?  Animal Crossing™: New Horizons home page  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/global/logos/logo-acnh-en.png
+     2  Animal Crossing™: New Horizons home page  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/global/logos/logo-acnh-en-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/thumbnail-acnh-share-community.jpg
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/header-greenery-1.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/header-greenery-1-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/header-char-1.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/header-char-1-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/global/logos/logo-acnh-sub-medium-en.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/global/logos/logo-acnh-sub-medium-en-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/global/logos/logo-acnh-sub-small-en.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/global/logos/logo-acnh-sub-small-en-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/header-greenery-2.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/header-greenery-2-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/header-char-2.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/header-char-2-2x.png
+     ?  Victoria, a horse, says to the Player, "Like, sunlight travels 92 million miles to make us warm and happy during the day  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/en/thumbnail-acnh-share-neighbor.jpg
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/encounter-char-1.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/encounter-char-1-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/encounter-char-2.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/encounter-char-2-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/encounter-char-3.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/encounter-char-3-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/encounter-char-4.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/encounter-char-4-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/encounter-char-5.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/encounter-char-5-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/encounter-char-6.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/encounter-char-6-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/encounter-char-7.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/encounter-char-7-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/encounter-char-8.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/encounter-char-8-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/encounter-char-9.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/encounter-char-9-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/encounter-char-10.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/encounter-char-10-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/reunite-greenery.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/reunite-greenery-2x.png
+     ?  Isabelle asks the Player, "How can I help you today?"  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/en/thumbnail-acnh-share-char-isabelle.jpg
+     2  Isabelle asks the Player, "How can I help you today?"  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/en/thumbnail-acnh-share-char-isabelle-2x.jpg
+     ?  Tom Nook says to the Player, "This is the construction consultation counter? How can I help you, hm?"  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/en/thumbnail-acnh-share-char-tom.jpg
+     2  Tom Nook says to the Player, "This is the construction consultation counter? How can I help you, hm?"  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/en/thumbnail-acnh-share-char-tom-2x.jpg
+     ?  Blathers the owl says to the Player, "Hooooo.... WHO?!"  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/en/thumbnail-acnh-share-char-blathers.jpg
+     2  Blathers the owl says to the Player, "Hooooo.... WHO?!"  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/en/thumbnail-acnh-share-char-blathers-2x.jpg
+     ?  Celeste the owl says to the Player, "Ah! The famous Tabby! Lovely to meet you—I’m Celeste! My brother often speaks of yo  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/en/thumbnail-acnh-share-char-celeste.jpg
+     2  Celeste the owl says to the Player, "Ah! The famous Tabby! Lovely to meet you—I’m Celeste! My brother often speaks of yo  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/en/thumbnail-acnh-share-char-celeste-2x.jpg
+     ?  Mabel the hedgehog says to the Player, "Hey there! Welcome to Able Sister, where we sell fashions made lovingly by claw.  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/en/thumbnail-acnh-share-char-ablesisters.jpg
+     2  Mabel the hedgehog says to the Player, "Hey there! Welcome to Able Sister, where we sell fashions made lovingly by claw.  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/en/thumbnail-acnh-share-char-ablesisters-2x.jpg
+     ?  Kicks the skunk says to the Player, "Welcome, chum! Have a look. No rush, no rush at all."  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/en/thumbnail-acnh-share-char-kicks.jpg
+     2  Kicks the skunk says to the Player, "Welcome, chum! Have a look. No rush, no rush at all."  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/en/thumbnail-acnh-share-char-kicks-2x.jpg
+     ?  Orville the dodo says to the Player, "Hey hey hey! Welcome to your one and only gateway to the skies, the Tressle Airpor  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/en/thumbnail-acnh-share-char-orville.jpg
+     2  Orville the dodo says to the Player, "Hey hey hey! Welcome to your one and only gateway to the skies, the Tressle Airpor  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/en/thumbnail-acnh-share-char-orville-2x.jpg
+     ?  Flick the chameleon says to the Player, "Oh, uh, hi. Do you live here? I’m Flick."  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/en/thumbnail-acnh-share-char-flick.jpg
+     2  Flick the chameleon says to the Player, "Oh, uh, hi. Do you live here? I’m Flick."  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/en/thumbnail-acnh-share-char-flick-2x.jpg
+     ?  Daisy Mae the warthog says to the Player, "Anyway, I’ll be here every Sunday sellin’ turnips. I hope we can do business   ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/en/thumbnail-acnh-share-char-daiseymae.jpg
+     2  Daisy Mae the warthog says to the Player, "Anyway, I’ll be here every Sunday sellin’ turnips. I hope we can do business   ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/en/thumbnail-acnh-share-char-daiseymae-2x.jpg
+     ?  Yo! What up, seasports fans! I’m C.J. coming at you live... Hang on, of COURSE I’m live. I live right here."  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/en/thumbnail-acnh-share-char-cj.jpg
+     2  Yo! What up, seasports fans! I’m C.J. coming at you live... Hang on, of COURSE I’m live. I live right here."  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/en/thumbnail-acnh-share-char-cj-2x.jpg
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/amiibo-1.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/amiibo-1-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/amiibo-2.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/amiibo-2-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/amiibo-3.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/amiibo-3-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/amiibo-4.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/amiibo-4-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/amiibo-5.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/amiibo-5-2x.png
+     ?  Four Player characters together in a line. Click to open video showing game play in a pop-up window.  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/thumbnail-acnh-share-couchcoop.jpg
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/coop-greenery.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/coop-greenery-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/villagers-char-1.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/villagers-char-1-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/villagers-char-2.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/villagers-char-2-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/villagers-char-3.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/villagers-char-3-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/villagers-char-4.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/villagers-char-4-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/villagers-char-5.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/villagers-char-5-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/villagers-char-6.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/villagers-char-6-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/villagers-char-7.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/villagers-char-7-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/villagers-char-8.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/villagers-char-8-2x.png
+     ?  Eight Player characters hang out next to the Player’s tent. Click to open video showing game play in a pop-up window.  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/thumbnail-acnh-share-online.jpg
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/global/tree-2b.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/global/tree-2b-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/global/apple.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/global/apple-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/char-misc-1.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/char-misc-1-2x.png
+     ?  Player rests on a bed in a dream world, with purple and pink clouds swirling around, as a tapir named Luna stands watch.  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/share-dreams.jpg
+     2  Player rests on a bed in a dream world, with purple and pink clouds swirling around, as a tapir named Luna stands watch.  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/share-dreams-2x.jpg
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/dream-address-char.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/dream-address-char-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/dream-address-greenery-01.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/dream-address-greenery-01-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/dream-address-greenery-02.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/dream-address-greenery-02-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/thumbnail-hhp.jpg
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/thumbnail-hhp-2x.jpg
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/char-hhp-1.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/char-hhp-1-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/char-hhp-3.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/char-hhp-3-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/char-hhp-2.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/share/char-hhp-2-2x.png
+     ?  Animal Crossing™: New Horizons game packaging.  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/global/buy-blade/buy-blade-packshot.png
+     2  Animal Crossing™: New Horizons game packaging.  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/global/buy-blade/buy-blade-packshot-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/global/buy-blade/buy-blade-char-1.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/global/buy-blade/buy-blade-char-1-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/global/buy-blade/buy-blade-char-2.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/global/buy-blade/buy-blade-char-2-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/global/buy-blade/buy-blade-switch.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/global/buy-blade/buy-blade-switch-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/global/buy-blade/buy-blade-switch-lite.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/global/buy-blade/buy-blade-switch-lite-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/global/shell.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/global/shell-2x.png
+     ?  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/global/shell-2.png
+     2  -  ->  https://animalcrossing.nintendo.com/new-horizons/assets/img/global/shell-2-2x.png
+[125 pictures; fetch good ones with: gm add NNN https://animalcrossing.nintendo.com/new-horizons/share/ ADDRESS ...]

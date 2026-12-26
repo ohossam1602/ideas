@@ -1,0 +1,90 @@
+@@@FILE 01-gameplay.md
+@@@OLD
+**Do selling places close?** The two cards point to closing hours in the guided story and none from free roam on (our reading). Pictures of the running game show both kinds of countdown: two to closing (the labels TIME TO CLOSE in `045-grill-with-wrong-meat-texture.jpg` and German ZEIT ZUM SCHLUSS in `063-order-summary-card.jpg`), three to the end of a rush hour (RUSH HOURS in `040-order-board-recipe-board-and-grill.jpg`, `050-painting-pizza-sauce.jpg`, `066-switch-kitchen-and-orders.jpg`). The pictures don't say which mode was played. Not settled: the map drawing on the help card itself gives the park 00:00 - 23:59, and one player still ran into the end of business hours at a pizza or sushi place on 2022-11-18, mode not said (P407). The hours of each place are in 02, section 2.
+@@@NEW
+**Do selling places close?** The two cards point to closing hours in the guided story and none from free roam on (our reading). That places still closed after the update of 2022-10-25 shows in the help card, in a countdown to closing in a picture posted in February 2024 (German ZEIT ZUM SCHLUSS, `063-order-summary-card.jpg`) and in a player who ran into the end of business hours at a pizza or sushi place on 2022-11-18 (P407). The countdown TIME TO CLOSE in `045-grill-with-wrong-meat-texture.jpg` is from the launch version, when all places had hours, so it says nothing about later ones. Three console pictures count down to the end of a rush hour (RUSH HOURS in `040-order-board-recipe-board-and-grill.jpg`, `050-painting-pizza-sauce.jpg`, `066-switch-kitchen-and-orders.jpg`). Neither the pictures nor P407 say which mode was played. Not settled: the map drawing on the help card itself gives the park 00:00 - 23:59. The hours of each place are in 02, section 2.
+@@@END
+@@@FILE 01-gameplay.md
+@@@OLD
+| Business Park | tier not readable | 8 orders on this place (`097-failed-order-under-a-badge-reward.jpg`) |
+@@@NEW
+| Business Park | tier not readable | 8 orders on this place (`097-failed-order-under-a-badge-reward.jpg`; the task may belong to the next badge, not to the medal the picture shows being won) |
+@@@END
+@@@FILE 01-gameplay.md
+@@@OLD
+The tasks differ from player to player, so they are drawn by chance from a list (guess). Rewards are truck parts and layouts.
+@@@NEW
+The tasks differ from player to player, so they are drawn by chance from a list (guess; N402 writes that saving and loading brings another challenge), and even the tasks read here are only examples. Rewards are truck parts and layouts.
+@@@END
+@@@FILE 01-gameplay.md
+@@@OLD
+(searched our pictures and the reviews). The tasks by place are also in 02, section 2.
+@@@NEW
+(searched our pictures, the reviews and the web, 2026-12-25). The tasks by place are also in 02, section 2.
+@@@END
+@@@FILE 01-gameplay.md
+@@@OLD
+(**rules of this small game not found** in the reviews, saved pages, pictures or patch notes;
+@@@NEW
+(**rules of this small game not found** in the reviews, saved pages, pictures, patch notes or a web search of 2026-12-25;
+@@@END
+@@@FILE 02-content.md
+@@@OLD
+Closing time or rush hour, with mode (inferred, see below) | Look | Pictures |
+@@@NEW
+Closing time or rush hour, with version | Look | Pictures |
+@@@END
+@@@FILE 02-content.md
+@@@OLD
+| story: closing 04:00 (TIME TO CLOSE, 045); free roam: rush hour until 04:00 (RUSH HOURS, 040, 066); worked out |
+@@@NEW
+| launch version: closing 04:00 (TIME TO CLOSE, 045); later versions: rush hour until 04:00 (RUSH HOURS, 040, 066); worked out |
+@@@END
+@@@FILE 02-content.md
+@@@OLD
+| free roam: rush hour until 02:00 (RUSH HOURS, 050; worked out) |
+@@@NEW
+| later version: rush hour until 02:00 (RUSH HOURS, 050; worked out) |
+@@@END
+@@@FILE 02-content.md
+@@@OLD
+| story: closing 18:00 (German ZEIT ZUM SCHLUSS, time to close, 063; worked out) |
+@@@NEW
+| later version: closing 18:00 (German ZEIT ZUM SCHLUSS, time to close, 063, posted 2024; worked out) |
+@@@END
+@@@FILE 02-content.md
+@@@OLD
+| free roam: rush hour 08:00 to 20:00 (map card, 069) |
+@@@NEW
+| later version: rush hour 08:00 to 20:00 (map card, 069) |
+@@@END
+@@@FILE 02-content.md
+@@@OLD
+**Modes.** "Story" is the guided part, "free roam" what follows it or is chosen from the start. The pictures only show the label; that closing belongs to the story and rush hours to free roam is our reading of the game's own cards, which also leave one conflict open (01, section 2).
+@@@NEW
+**Version and mode.** A label shows what a countdown runs to, and the picture's source tells the version, not the mode. That closing times belong to the guided story and rush hours to free roam (what follows the story, or is chosen from the start) is our reading of the game's own cards; 01, section 2 also gives what doesn't fit it.
+@@@END
+@@@FILE 02-content.md
+@@@OLD
+with 8 orders on the place (`097-failed-order-under-a-badge-reward.jpg`). So tasks were read
+@@@NEW
+with 8 orders on the place (`097-failed-order-under-a-badge-reward.jpg`; it may be the task of the next badge, not of the medal shown being won). So tasks were read
+@@@END
+@@@FILE 09-what-players-disliked.md
+@@@OLD
+- **What exactly:** achievements stay locked although the task is done: prestige levels 2 and 3 (N278, N293), the Italian District (N213, N402), the gold challenges (N293).
+@@@NEW
+- **What exactly:** achievements stay locked although the task is done: prestige levels 2 and 3 (N293, N402, P691), levels 2 and 4 (N278), the Italian District (N213, N278, N402), the gold challenges (N293).
+@@@END
+@@@FILE 07-controls-and-interface.md
+@@@OLD
+Buttons for the computer are read from console store pictures (`031-customization-layout-prices-and-colours.jpg` for PlayStation, a Switch picture of the same page), the driving prompt from `038-driving-with-clock-and-markers-xbox.jpg` and two other console pictures. **Not found:** walking, looking, driving and braking by gamepad, and the Xbox buttons for the computer (searched our pictures, the console reviews and the Steam reviews).
+@@@NEW
+Buttons for the computer are read from console shop pictures (PlayStation Store, `031-customization-layout-prices-and-colours.jpg`; a Switch picture of the same page from Nintendo's US shop), the driving prompt from Generación Xbox's `038-driving-with-clock-and-markers-xbox.jpg` and two other pictures of the PlayStation and Nintendo shops (addresses in 12, sections 3 and 4). **Not found:** walking, looking, driving and braking by gamepad, and the Xbox buttons for the computer (searched our pictures, the console reviews, the Steam reviews and the web, 2026-12-25).
+@@@END
+@@@FILE 12-sources.md
+@@@OLD
+- tasks of at least 14 of the 24 badges; rules of the password game; gamepad buttons for walking and driving; what the main and pause menus contain
+@@@NEW
+- tasks of at least 14 of the 24 badges; rules of the password game; gamepad buttons for walking and driving (for these three also web searches on 2026-12-25, without result); what the main and pause menus contain
+@@@END

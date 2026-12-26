@@ -1,0 +1,509 @@
+     ?  og:image  ->  https://dodo.ac/np/images/5/54/NH_Museum_Insect_Exhibit_2-1.jpg
+    40  -  ->  https://dodo.ac/np/images/f/ff/Sea_Creature_NH_Icon.png
+    40  -  ->  https://dodo.ac/np/images/3/3c/Fish_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Museum_Insect_Exhibit_2-1.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:PG_Insect_Room.png
+   200  -  ->  https://dodo.ac/np/images/1/1b/PG_Insect_Room.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:CF_Bug-Off_Nat.png
+   200  -  ->  https://dodo.ac/np/images/5/54/CF_Bug-Off_Nat.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NL_Bug_Encyclopedia.png
+   300  -  ->  https://dodo.ac/np/images/3/33/NL_Bug_Encyclopedia.png
+    15  -  ->  https://dodo.ac/np/images/3/3e/Play_Coins_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Bug_Critterpedia.png
+   250  -  ->  https://dodo.ac/np/images/f/f4/NH_Bug_Critterpedia.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Banded_Dragonfly_NH_Icon.png
+    64  -  ->  https://dodo.ac/np/images/3/35/Banded_Dragonfly_NH_Icon.png
+    30  Bug  ->  https://dodo.ac/np/images/8/8e/Bug_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Bell_Cricket_NH_Icon.png
+    64  -  ->  https://dodo.ac/np/images/4/4a/Bell_Cricket_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Brown_Cicada_NH_Icon.png
+    64  -  ->  https://dodo.ac/np/images/4/44/Brown_Cicada_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Citrus_Long-Horned_Beetle_NH_Icon.png
+    64  -  ->  https://dodo.ac/np/images/9/9a/Citrus_Long-Horned_Beetle_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Cockroach_WW_Inv_Icon.png
+    64  -  ->  https://dodo.ac/np/images/2/2d/Cockroach_WW_Inv_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Common_Butterfly_NH_Icon.png
+    64  -  ->  https://dodo.ac/np/images/f/f8/Common_Butterfly_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Cricket_NH_Icon.png
+    64  -  ->  https://dodo.ac/np/images/8/8f/Cricket_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Darner_Dragonfly_NH_Icon.png
+    64  -  ->  https://dodo.ac/np/images/5/5c/Darner_Dragonfly_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Drone_Beetle_NH_Icon.png
+    64  -  ->  https://dodo.ac/np/images/4/48/Drone_Beetle_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Evening_Cicada_NH_Icon.png
+    64  -  ->  https://dodo.ac/np/images/b/ba/Evening_Cicada_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Firefly_NH_Icon.png
+    64  -  ->  https://dodo.ac/np/images/d/d6/Firefly_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Giant_Stag_NH_Icon.png
+    64  -  ->  https://dodo.ac/np/images/0/08/Giant_Stag_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Grasshopper_NH_Icon.png
+    64  -  ->  https://dodo.ac/np/images/3/37/Grasshopper_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Great_Purple_Emperor_NH_Icon.png
+    64  -  ->  https://dodo.ac/np/images/8/81/Great_Purple_Emperor_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Greater_Blue_Skimmer_PC_Icon.png
+    64  -  ->  https://dodo.ac/np/images/e/ec/Greater_Blue_Skimmer_PC_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Horned_Dynastid_NH_Icon.png
+    64  -  ->  https://dodo.ac/np/images/1/10/Horned_Dynastid_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Jewel_Beetle_NH_Icon.png
+    64  -  ->  https://dodo.ac/np/images/4/43/Jewel_Beetle_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Ladybug_NH_Icon.png
+    64  -  ->  https://dodo.ac/np/images/0/08/Ladybug_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Ladybug_PG_Icon.png
+    64  -  ->  https://dodo.ac/np/images/8/83/Ladybug_PG_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Long_Locust_NH_Icon.png
+    64  -  ->  https://dodo.ac/np/images/9/9d/Long_Locust_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Mantis_NH_Icon.png
+    64  -  ->  https://dodo.ac/np/images/4/4e/Mantis_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Migratory_Locust_NH_Icon.png
+    64  -  ->  https://dodo.ac/np/images/d/d0/Migratory_Locust_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Miyama_Stag_NH_Icon.png
+    64  -  ->  https://dodo.ac/np/images/0/0a/Miyama_Stag_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Pine_Cricket_PG_Icon.png
+    64  -  ->  https://dodo.ac/np/images/4/43/Pine_Cricket_PG_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Red_Dragonfly_NH_Icon.png
+    64  -  ->  https://dodo.ac/np/images/0/09/Red_Dragonfly_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Robust_Cicada_NH_Icon.png
+    64  -  ->  https://dodo.ac/np/images/a/a2/Robust_Cicada_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Saw_Stag_NH_Icon.png
+    64  -  ->  https://dodo.ac/np/images/0/03/Saw_Stag_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Stag_Beetle_WW_Inv_Icon.png
+    64  -  ->  https://dodo.ac/np/images/7/74/Stag_Beetle_WW_Inv_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Tiger_Butterfly_NH_Icon.png
+    64  -  ->  https://dodo.ac/np/images/b/b6/Tiger_Butterfly_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Walker_Cicada_NH_Icon.png
+    64  -  ->  https://dodo.ac/np/images/f/f8/Walker_Cicada_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Wasp_NH_Icon.png
+    64  -  ->  https://dodo.ac/np/images/a/a5/Wasp_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Yellow_Butterfly_NH_Icon.png
+    64  -  ->  https://dodo.ac/np/images/4/43/Yellow_Butterfly_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Ant_NH_Icon.png
+    64  -  ->  https://dodo.ac/np/images/5/5d/Ant_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Bagworm_NH_Icon.png
+    64  -  ->  https://dodo.ac/np/images/1/17/Bagworm_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Mole_Cricket_NH_Icon.png
+    64  -  ->  https://dodo.ac/np/images/4/4f/Mole_Cricket_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Mosquito_NH_Icon.png
+    64  -  ->  https://dodo.ac/np/images/8/84/Mosquito_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Pill_Bug_NH_Icon.png
+    64  -  ->  https://dodo.ac/np/images/b/b9/Pill_Bug_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Pondskater_NH_Icon.png
+    64  -  ->  https://dodo.ac/np/images/1/1f/Pondskater_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Snail_NH_Icon.png
+    64  -  ->  https://dodo.ac/np/images/e/e9/Snail_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Spider_NH_Icon.png
+    64  -  ->  https://dodo.ac/np/images/e/e0/Spider_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Coconut_Crab_DnMe%2B_Icon.png
+    64  -  ->  https://dodo.ac/np/images/f/f0/Coconut_Crab_DnMe%2B_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Crab_DnMe%2B_Icon.png
+    64  -  ->  https://dodo.ac/np/images/2/2f/Crab_DnMe%2B_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Diving_Beetle_NH_Icon.png
+    64  -  ->  https://dodo.ac/np/images/7/78/Diving_Beetle_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Dung_Beetle_NH_Icon.png
+    64  -  ->  https://dodo.ac/np/images/c/c4/Dung_Beetle_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Flea_NH_Icon.png
+    64  -  ->  https://dodo.ac/np/images/8/89/Flea_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Hermit_Crab_NH_Icon.png
+    64  -  ->  https://dodo.ac/np/images/6/6b/Hermit_Crab_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Horned_Hercules_NH_Icon.png
+    64  -  ->  https://dodo.ac/np/images/2/21/Horned_Hercules_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Queen_Alexandra%27s_Birdwing_NH_Icon.png
+    64  -  ->  https://dodo.ac/np/images/b/bb/Queen_Alexandra%27s_Birdwing_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Agrias_Butterfly_NH_Icon.png
+    64  -  ->  https://dodo.ac/np/images/6/60/Agrias_Butterfly_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Emperor_Butterfly_NH_Icon.png
+    64  -  ->  https://dodo.ac/np/images/c/cf/Emperor_Butterfly_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Fly_NH_Icon.png
+    64  -  ->  https://dodo.ac/np/images/1/15/Fly_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Fruit_Beetle_NL_Icon.png
+    64  -  ->  https://dodo.ac/np/images/4/47/Fruit_Beetle_NL_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Goliath_Beetle_NH_Icon.png
+    64  -  ->  https://dodo.ac/np/images/3/3e/Goliath_Beetle_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Honeybee_NH_Icon.png
+    64  -  ->  https://dodo.ac/np/images/5/51/Honeybee_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Horned_Atlas_NH_Icon.png
+    64  -  ->  https://dodo.ac/np/images/2/2a/Horned_Atlas_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Horned_Elephant_NH_Icon.png
+    64  -  ->  https://dodo.ac/np/images/e/ea/Horned_Elephant_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Lantern_Fly_NL_Icon.png
+    64  -  ->  https://dodo.ac/np/images/0/02/Lantern_Fly_NL_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Monarch_Butterfly_NH_Icon.png
+    64  -  ->  https://dodo.ac/np/images/3/38/Monarch_Butterfly_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Moth_NH_Icon.png
+    64  -  ->  https://dodo.ac/np/images/a/a0/Moth_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Oak_Silk_Moth_NL_Icon.png
+    64  -  ->  https://dodo.ac/np/images/b/b2/Oak_Silk_Moth_NL_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Orchid_Mantis_NH_Icon.png
+    64  -  ->  https://dodo.ac/np/images/a/a7/Orchid_Mantis_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Peacock_Butterfly_NH_Icon.png
+    64  -  ->  https://dodo.ac/np/images/7/77/Peacock_Butterfly_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Rainbow_Stag_NH_Icon.png
+    64  -  ->  https://dodo.ac/np/images/f/f7/Rainbow_Stag_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Scarab_Beetle_NH_Icon.png
+    64  -  ->  https://dodo.ac/np/images/e/ee/Scarab_Beetle_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Scorpion_NH_Icon.png
+    64  -  ->  https://dodo.ac/np/images/9/95/Scorpion_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Tarantula_NH_Icon.png
+    64  -  ->  https://dodo.ac/np/images/b/b5/Tarantula_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Walking_Stick_NH_Icon.png
+    64  -  ->  https://dodo.ac/np/images/5/58/Walking_Stick_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Centipede_NH_Icon.png
+    64  -  ->  https://dodo.ac/np/images/d/d2/Centipede_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Cyclommatus_Stag_NH_Icon.png
+    64  -  ->  https://dodo.ac/np/images/a/a0/Cyclommatus_Stag_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Golden_Stag_NH_Icon.png
+    64  -  ->  https://dodo.ac/np/images/b/ba/Golden_Stag_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Petaltail_Dragonfly_NL_Icon.png
+    64  -  ->  https://dodo.ac/np/images/1/15/Petaltail_Dragonfly_NL_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Rajah_Brooke%27s_Birdwing_NH_Icon.png
+    64  -  ->  https://dodo.ac/np/images/8/81/Rajah_Brooke%27s_Birdwing_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Violin_Beetle_NH_Icon.png
+    64  -  ->  https://dodo.ac/np/images/8/86/Violin_Beetle_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Walking_Leaf_NH_Icon.png
+    64  -  ->  https://dodo.ac/np/images/b/b9/Walking_Leaf_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Cicada_Shell_NH_Icon.png
+    64  -  ->  https://dodo.ac/np/images/d/d1/Cicada_Shell_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Giant_Cicada_NH_Icon.png
+    64  -  ->  https://dodo.ac/np/images/e/e3/Giant_Cicada_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:House_Centipede_NL_Icon.png
+    64  -  ->  https://dodo.ac/np/images/5/5a/House_Centipede_NL_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Rice_Grasshopper_NH_Icon.png
+    64  -  ->  https://dodo.ac/np/images/7/78/Rice_Grasshopper_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Stinkbug_NH_Icon.png
+    64  -  ->  https://dodo.ac/np/images/4/42/Stinkbug_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Tiger_Beetle_NH_Icon.png
+    64  -  ->  https://dodo.ac/np/images/5/58/Tiger_Beetle_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Wharf_Roach_NH_Icon.png
+    64  -  ->  https://dodo.ac/np/images/1/1f/Wharf_Roach_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Atlas_Moth_NH_Icon.png
+    64  -  ->  https://dodo.ac/np/images/7/7f/Atlas_Moth_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Blue_Weevil_Beetle_NH_Icon.png
+    64  -  ->  https://dodo.ac/np/images/2/20/Blue_Weevil_Beetle_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Common_Bluebottle_NH_Icon.png
+    64  -  ->  https://dodo.ac/np/images/2/21/Common_Bluebottle_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Damselfly_NH_Icon.png
+    64  -  ->  https://dodo.ac/np/images/c/c8/Damselfly_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Earth-Boring_Dung_Beetle_NH_Icon.png
+    64  -  ->  https://dodo.ac/np/images/5/53/Earth-Boring_Dung_Beetle_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Giant_Water_Bug_NH_Icon.png
+    64  -  ->  https://dodo.ac/np/images/8/86/Giant_Water_Bug_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Giraffe_Stag_NH_Icon.png
+    64  -  ->  https://dodo.ac/np/images/c/c7/Giraffe_Stag_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Madagascan_Sunset_Moth_NH_Icon.png
+    64  -  ->  https://dodo.ac/np/images/6/69/Madagascan_Sunset_Moth_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Man-Faced_Stink_Bug_NH_Icon.png
+    64  -  ->  https://dodo.ac/np/images/a/ac/Man-Faced_Stink_Bug_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Paper_Kite_Butterfly_NH_Icon.png
+    64  -  ->  https://dodo.ac/np/images/9/9e/Paper_Kite_Butterfly_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Rosalia_Batesi_Beetle_NH_Icon.png
+    64  -  ->  https://dodo.ac/np/images/7/7c/Rosalia_Batesi_Beetle_NH_Icon.png
+    24  -  ->  https://dodo.ac/np/images/5/50/Museum_CF_Logo.png
+    20  -  ->  https://dodo.ac/np/images/7/7c/Bug_NH_Icon_cropped.png
+    22  -  ->  https://dodo.ac/np/images/f/f1/Fish_NH_Icon_cropped.png
+    18  -  ->  https://dodo.ac/np/images/d/d2/Sea_Creature_NH_Icon_cropped.png
+    22  -  ->  https://dodo.ac/np/images/9/96/T._Rex_Skull_NH_Icon.png
+    22  -  ->  https://dodo.ac/np/images/1/1c/Famous_Painting_NH_Icon.png
+    22  -  ->  https://dodo.ac/np/images/4/4c/Celeste_NH_Character_Icon.png
+    22  -  ->  https://dodo.ac/np/images/d/d3/CF_Observatory_sign_cutout.png
+    22  -  ->  https://dodo.ac/np/images/3/3b/Brewster_NH_Character_Icon.png
+    24  -  ->  https://dodo.ac/np/images/e/ee/Insect_NH_Category_Icon.png
+    30  -  ->  https://dodo.ac/np/images/4/41/Fruit_Beetle_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/6/6a/Petaltail_Dragonfly_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/b/bb/Blue_Damselfly_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/7/7d/Blushing_Phantom_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/4/41/Cairns_Birdwing_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/e/e4/Chestnut_Tiger_Butterfly_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/3/3d/Dorcus_Stag_Beetle_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/a/a2/Emerald_Cicada_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/f/fa/Empress_Cicada_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/5/5e/Giant_Blue_Swallowtail_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/d/d8/Giant_Stag_Beetle_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/7/75/Gilded_Emperor_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/5/57/Gold_Horned_Dynastid_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/5/53/Gold_Horned_Hercules_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/d/d7/Green_Hairstreak_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/b/ba/Green_Stag_Beetle_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/9/93/Island_Moth_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/a/ab/Longan_Lanternfly_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/d/d8/Luna_Moth_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/e/e1/Neptune_Beetle_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/9/9d/Painted_Jezebel_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/2/2f/Pearl_Butterfly_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/2/25/Priam%27s_Blue_Birdwing_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/b/ba/Purple_Stag_Beetle_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/c/c3/Purple_Swallowtail_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/c/cb/Rosy_Maple_Moth_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/3/3b/Snapping_Beetle_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/b/b4/Spoon-Winged_Lacewing_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/e/ec/Stresemanni_Swallowtail_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/c/ca/Three-Horned_Stag_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/8/8c/Tropical_Fritillary_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/0/0f/W._Golden_Birdwing_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/d/db/Western_Hercules_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/c/ce/White_Scarab_Beetle_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/f/f1/Windmill_Butterfly_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/f/f7/Agrias_Butterfly_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/7/79/Andromeda_Satyr_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/d/dc/Atlas_Moth_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/0/00/Banded_Dragonfly_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/7/7c/Bell_Cricket_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/3/3d/Birdwing_Butterfly_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/2/25/Blue_Weevil_Beetle_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/0/0c/Brown_Cicada_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/6/6f/Common_Bluebottle_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/6/68/Common_Butterfly_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/c/c0/Cricket_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/9/9b/Cyclommatus_Stag_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/3/3e/Darner_Dragonfly_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/4/4c/Emperor_Butterfly_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/4/4a/Evening_Cicada_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/6/62/Giant_Cicada_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/a/af/Giant_Stag_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/1/13/Giraffe_Stag_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/2/21/Golden_Stag_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/5/5d/Goliath_Beetle_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/2/2f/Grasshopper_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/a/a8/Horned_Atlas_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/8/80/Horned_Dynastid_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/8/84/Horned_Hercules_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/2/20/Island_Mosquito_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/2/28/Jewel_Beetle_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/6/60/Long_Locust_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/b/b7/Madagascan_Sunset_Moth_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/a/a3/Migratory_Locust_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/b/bc/Miyama_Stag_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/e/eb/Monarch_Butterfly_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/d/dc/Paper_Kite_Butterfly_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/6/68/Peacock_Butterfly_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/6/6b/Purple_Butterfly_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/f/fb/R._Brooke%27s_Birdwing_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/2/29/Rainbow_Stag_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/1/17/Red_Dragonfly_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/5/53/Rice_Grasshopper_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/f/f4/Robust_Cicada_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/e/e7/Saw_Stag_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/8/83/Scarab_Beetle_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/9/92/Tiger_Butterfly_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/6/66/Walking_Stick_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/9/97/Yellow_Butterfly_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/8/8b/Alto_Riffbat_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/b/b1/Appleflitter_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/d/d3/Apricot_Heartbeatle_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/1/18/Aqua_Grand_Doubletrill_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/c/c6/Azure_Flickerfly_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/a/ac/Azure_Sakurafly_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/7/75/Ballroom_Festivibee_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/8/83/Bass_Riffbat_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/0/0b/Blossom_Ripplewing_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/8/8d/Blue_Bloomer_Bug_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/4/46/Blue_Cardfly_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/f/fd/Blue_Cityflitter_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/e/e0/Blue_Dashflap_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/9/9e/Blue_Glass_Hermit_Crab_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/e/e2/Blue_Hermit_Crab_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/b/bb/Blue_Flydrangea_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/9/97/Blue_Pinwheetle_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/6/63/Blue_Tanabata_Beetle_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/4/47/Bride_Fluttervow_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/6/69/Bridesmaid_Fluttervow_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/4/40/Brown_Checkerfly_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/f/f6/Cherry_Heartbeatle_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/8/80/Citrus_Ripplewing_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/b/be/Coral_Painted_Scrambler_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/6/66/Dapper_Scrambler_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/3/35/Dark_Chocobee_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/6/63/Diamond_Butterfly_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/1/1d/Diamond_Gothic_Bat_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/c/c0/Eerie_Bat_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/5/53/Floral_Scrambler_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/a/a6/Garden_Bumblecube_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/9/93/Garden_Bumbledrop_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/d/d1/Gilded_Flickerfly_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/3/31/Gold_Appleflitter_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/9/9b/Gold_Blossom_Bee_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/6/6e/Gold_Brickbee_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/f/fe/Gold_Bumblebeet_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/9/99/Gold_Cardfly_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/6/64/Gold_Chocobee_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/1/1e/Gold_Creek_Firefly_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/5/58/Gold_Dallycrab_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/1/11/Gold_Dangobee_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/3/3c/Gold_Foldwing_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/1/1a/Gold_Ginkgo_Maiden_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/d/d9/Gold_Glass_Butterfly_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/f/f3/Gold_Glass_Hermit_Crab_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/8/80/Gold_Grand_Doubletrill_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/c/c9/Gold_Hatter_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/c/cb/Gold_Impish_Cap_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/a/a2/Gold_Lunar_Ladybug_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/b/b7/Gold_Magic_Hatbat_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/6/62/Gold_Partyflap_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/8/84/Gold_Pixiewing_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/7/79/Gold_Ringwing_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/a/ad/Gold_Ribbonwing_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/c/ce/Gold_Tanabata_Beetle_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/0/07/Gold_Tulipip_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/f/f3/Gold_Winter_Butterfly_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/3/36/Golden_Bloomer_Bug_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/1/13/Golden_Bunny_Scrambler_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/8/82/Golden_Dashflap_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/7/7d/Golden_Flapyrinth_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/9/9a/Golden_Flydrangea_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/e/e4/Golden_Gothic_Bat_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/0/06/Golden_Peppy_Present_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/e/ef/Golden_Pinwheetle_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/2/2e/Golden_Seedwing_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/0/02/Golden_Trilafly_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/a/ae/Gothic_Bat_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/c/c5/Grand_Flutterbow_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/0/09/Green_Appleflitter_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/0/02/Green_Brickbee_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/a/a2/Green_Bumblebeet_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/3/35/Green_Checkerfly_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/4/49/Green_Dangobee_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/7/74/Green_Dulcedrone_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/f/f1/Green_Flapyrinth_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/6/6c/Green_Glass_Butterfly_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/e/ed/Green_Impish_Cap_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/e/ef/Green_Jingling_Elf_Hat_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/1/10/Green_Peppy_Present_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/a/ab/Green_Pinwheetle_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/2/29/Green_Ribbonwing_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/3/38/Green_Ringwing_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/c/c0/Green_Royal_Icedwing_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/a/aa/Groom_Fluttervow_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/6/66/Groomsman_Fluttervow_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/1/16/Haunting_Bat_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/7/7d/Hillside_Dappledot_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/f/fb/Honey_Bumblecube_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/1/1a/Honey_Sakurafly_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/b/b4/Jelly_Bumbledrop_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/5/5f/Lemon_Heartbeatle_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/2/20/Lilac_Seedwing_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/d/d0/Lime_Foldwing_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/a/ae/Lovely_Flutterbow_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/1/1b/Lucent_Flickerfly_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/5/53/Majestic_Scrambler_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/3/32/Mint_Sakurafly_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/c/cf/Morganite_Sakurafly_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/e/ec/Navy_Flower_Ladybug_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/3/33/Orange_Dallycrab_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/4/4c/Orange_Foldwing_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/4/45/Orange_Hatter_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/f/f3/Orange_Icedwing_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/8/8d/Orange_Lunar_Ladybug_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/b/ba/Orange_Magic_Hatbat_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/e/ef/Orange_Partyflap_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/7/7f/Orange_Seedwing_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/5/5c/Ornamental_Ripplewing_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/7/76/Petite_Bumbledrop_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/2/25/Pink_Blossom_Bee_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/f/f5/Pink_Dallycrab_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/5/5d/Pink_Dangobee_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/f/f1/Pink_Dulcedrone_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/2/27/Pink_Flower_Ladybug_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/c/ce/Pink_Flutterbow_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/8/85/Pink_Flydrangea_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/b/bb/Pink_Glass_Hermit_Crab_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/9/9b/Pink_Painted_Scrambler_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/7/7d/Pink_Partyflap_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/8/8d/Pink_Pixiewing_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/9/93/Pink_Ringwing_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/8/8b/Pink_Royal_Icedwing_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/4/49/Pink_Trilafly_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/d/d7/Pink_Tulipip_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/9/9d/Plum_Ripplewing_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/6/6a/Purple_Bloomer_Bug_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/6/6c/Purple_Checkerfly_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/c/cd/Purple_Cityflitter_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/a/a6/Purple_Creek_Firefly_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/3/39/Purple_Doubletrill_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/7/7f/Purple_Dulcedrone_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/a/a9/Purple_Flapyrinth_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/4/44/Purple_Flower_Ladybug_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/8/8f/Purple_Glass_Butterfly_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/c/c6/Purple_Hatter_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/1/19/Purple_Lunar_Ladybug_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/b/b2/Purple_Pixiewing_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/f/f3/Purple_Tanabata_Beetle_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/a/a9/Purple_Trilafly_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/1/10/Queen_Bumblecube_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/5/57/Raspberry_Heartbeatle_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/0/09/Red_Bumblebeet_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/6/67/Red_Checkerfly_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/5/52/Red_Cityflitter_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/c/c7/Red_Dashflap_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/c/ce/Red_Doubletrill_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/3/35/Red_Elf_Hat_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/e/e8/Red_Ginkgo_Maiden_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/7/76/Red_Hermit_Crab_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/a/a4/Red_Impish_Cap_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/a/a7/Red_Peppy_Present_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/6/67/Red_Pinwheetle_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/c/c8/Red_Ribbonwing_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/3/30/Red_Tulipip_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/1/11/Riverside_Dappledot_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/4/42/Royal_Bumbledrop_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/2/22/Ruby_Gothic_Bat_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/8/82/Samba_Festivibee_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/c/c6/Scarlet_Flickerfly_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/9/99/Scary_Bat_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/d/d3/Silver_Appleflitter_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/6/63/Silver_Bloomer_Bug_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/7/7c/Silver_Blossom_Bee_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/1/15/Silver_Brickbee_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/c/cb/Silver_Bumblebeet_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/2/2d/Silver_Bunny_Scrambler_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/a/aa/Silver_Cardfly_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/d/d6/Silver_Chocobee_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/c/c2/Silver_Creek_Firefly_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/1/12/Silver_Dallycrab_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/3/3b/Silver_Dangobee_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/b/b0/Silver_Dashflap_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/3/34/Silver_Flapyrinth_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/c/c7/Silver_Flydrangea_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/8/85/Silver_Foldwing_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/1/10/Silver_Ginkgo_Maiden_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/b/bc/Silver_Glass_Butterfly_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/2/2e/Silver_Glass_Hermit_Crab_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/0/0c/Silver_Hatter_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/0/06/Silver_Impish_Cap_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/7/7e/Silver_Lunar_Ladybug_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/0/0d/Silver_Magic_Hatbat_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/c/ca/Silver_Partyflap_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/b/bf/Silver_Peppy_Present_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/3/32/Silver_Pixiewing_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/5/54/Silver_Ringwing_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/f/f5/Silver_Seedwing_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/b/b6/Silver_Tanabata_Beetle_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/f/f7/Silver_Trilafly_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/3/39/Silver_Tulipip_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/6/67/Silver_Ribbonwing_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/5/52/Soprano_Riffbat_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/8/80/Spooky_Bat_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/a/a0/Striped_Scrambler_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/8/89/Sunrise_Dappledot_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/2/26/Sunset_Dappledot_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/2/23/Tango_Festivibee_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/9/92/Tenor_Riffbat_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/a/ae/Topaz_Butterfly_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/6/68/Waltz_Festivibee_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/a/ab/White_Blossom_Bee_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/6/6e/White_Chocobee_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/e/e4/White_Hermit_Crab_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/6/69/White_Icedwing_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/4/4d/White_Jingling_Elf_Hat_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/e/ee/Winter_Butterfly_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/f/f4/Worker_Bumblecube_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/b/be/Yellow_Brickbee_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/c/c8/Yellow_Cardfly_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/4/47/Yellow_Cityflitter_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/d/d8/Yellow_Dulcedrone_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/b/b8/Yellow_Elf_Hat_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/5/51/Yellow_Flower_Ladybug_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/1/1a/Yellow_Flutterbow_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/8/82/Yellow_Ginkgo_Maiden_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/9/98/Yellow_Hermit_Crab_PC_Icon.png
+    30  -  ->  https://dodo.ac/np/images/0/0d/Yellow_Magic_Hatbat_PC_Icon.png
+    88  Creative Commons Attribution-ShareAlike 4.0 International  ->  https://dodo.ac/np/images/cc-by-sa.png
+    88  Powered by MediaWiki  ->  https://dodo.ac/np/images/poweredby_mediawiki.png
+[508 pictures; fetch good ones with: gm add NNN https://nookipedia.com/wiki/Bug ADDRESS ...]

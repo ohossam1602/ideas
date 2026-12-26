@@ -1,0 +1,42 @@
+{
+ "response": {
+  "query_summary": {
+   "num_reviews": 1,
+   "review_score": 8,
+   "review_score_desc": "Very Positive",
+   "total_positive": 7047,
+   "total_negative": 1380,
+   "total_reviews": 8427
+  },
+  "reviews": [
+   {
+    "recommendationid": "156359895",
+    "author": {
+     "steamid": "76561198127724491",
+     "num_reviews": 18,
+     "playtime_forever": 670,
+     "playtime_last_two_weeks": 0,
+     "playtime_at_review": 175,
+     "last_played": 1774044240
+    },
+    "language": "turkish",
+    "review": "Siparişleri kendimiz getirmeliyiz. İstasyon olayı acayip saçma bir olay kendimiz getirsek ayrı bir acelelik olayı katar. Oyunu beğendim. Evdeki eşyalarla etkileşim olsa kanepeye oturma, tuvalet yapma, yıkanma falan çok iyi olur. Ama şuan en önemli olması gereken olay istasyon olayının silinip kendimizin götürme olayı gelmeli. İstasyon silinmeyecekse istasyondan alıp biz getirmeliyiz. Onlar geldiğinde sadece biz yanlarına gidip siparişi almalıyız. Workshop entegre edilebilir eşyalar ve menü falan detaylanabilir. Daha ileri zamanlarda kesme mekaniği cooking simulatordeki gibi olabilir. İlerki güncellemelerde sadece kebap mutfağının aksine pizza, hamburger, suşi global mutfaklarada açılsa güzel olabilir. Kebap sim yerine direk restoran simulator olarak değişirse falan baya güzel olur. Piyasada bu tarz coop güzel oyun olmadığından bence büyük düşünmelisiniz. Oyunun uzun ömürlü olması bakımından detay fazla olmalı. \nMüşteriler sadece tek bir adet sipariş veriyolar. İstasyon olayı kalkarsa eğer mesela bir kişi çorba tatlı kebap 3lü sipariş veremiyor sadece menüden tek bir yemek seçiyor bu değişirse oyuna renk katar. Daha hızlı çalışmak gerekir. Lütfen oyunu salmayın geliştirmeye devam edin başarılar diliyorum.\n\n-hayatta kalma öğeleri karakterin açlık susuzluk temizlik tarzı etmenler\n-Coop girildiğinde belli levelden sonra arkadaşım bulaşıkları yıkayamıyor. Sadece oyunu kuran kişi yıkıyor.\n-Yardımcılar duvar içine giriyor.\n-Oyunda fare, sinek, böcek gibi elementlerin olması oyunu daha gerçekci yapabilir. Belli rutinlerde marketten böcek ilacı, fare kapanı satın alıp sorunun önüne geçmeye çalışabiliriz.\n-Yemekten sonra çay isteme falan olabilir.\n-Arkadaşlar bazıları şişlerin gittiğinden bahsetmiş, şişler gitmiyor aslında şiş piştikten sonra f tusuna basmanız gerekiyor şişten alıp tahta şişe geçiriyor. Bunu otomatik yapıyor. Yapmazsanız şişiniz gidiyor.\nŞişten toplama animasyonu gelmesi lazım.\nRestoran tuvaletini müşteriler kullanabilmeli. Şuanlık kullanmıyolar ilerki seviyelerde de olmaz heralde etkileşim yok çünkü\n\nLÜTFEN İSTASYON OLAYINI DEĞİŞTİRİN. \nOYUNA MEVSİMLERİ EKLEYİN (yağmur, kar, şimşek efektleri)\nİstasyon olsun onlar sadece otursun biz istasyondan yemeği alıp götürelim oyun böyle çok daha gerçekci olur. Müşteri garson olmuş oluyor şuan ki halde..",
+    "timestamp_created": 1705739309,
+    "timestamp_updated": 1719783459,
+    "voted_up": true,
+    "votes_up": 115,
+    "votes_funny": 2,
+    "weighted_vote_score": 0.8868494033813477,
+    "comment_count": 9,
+    "steam_purchase": true,
+    "received_for_free": false,
+    "written_during_early_access": true,
+    "primarily_steam_deck": false,
+    "refunded": false
+   }
+  ],
+  "cursor": "AoMFQFSQ1WAAAAAFP+xhESAAAAB3zbvUBA==",
+  "day_range_used": 0,
+  "total_matching": 8427
+ }
+}

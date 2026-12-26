@@ -1,0 +1,18 @@
+ADDRESS: https://store.steampowered.com/api/appdetails?appids=1599600&cc=gb&filters=price_overview
+READ ON: 2026-12-25
+
+{
+ "1599600": {
+  "success": true,
+  "data": {
+   "price_overview": {
+    "currency": "GBP",
+    "initial": 1675,
+    "final": 418,
+    "discount_percent": 75,
+    "initial_formatted": "£16.75",
+    "final_formatted": "£4.18"
+   }
+  }
+ }
+}

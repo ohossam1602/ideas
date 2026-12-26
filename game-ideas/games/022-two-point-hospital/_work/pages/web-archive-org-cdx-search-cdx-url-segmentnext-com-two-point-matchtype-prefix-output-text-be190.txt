@@ -1,0 +1,22 @@
+ADDRESS: https://web.archive.org/cdx/search/cdx?url=segmentnext.com/two-point&matchType=prefix&output=text&fl=original&collapse=urlkey&filter=statuscode:200&filter=original:.*segmentnext.com/two-point-(hospital-[m-z]|[a-z]*-hospital|pelican|rotting|sweaty|underlook|swelbard|roquefort|pebberley|overgrowth|topless|goldpan).*&limit=80
+READ ON: 2026-12-25
+
+https://segmentnext.com/two-point-hospital-manage-patients/
+https://segmentnext.com/two-point-hospital-manage-staff/
+https://segmentnext.com/two-point-hospital-melt-downs/
+https://segmentnext.com/two-point-hospital-mitton/
+https://segmentnext.com/two-point-hospital-monobeasts-guide/
+https://segmentnext.com/two-point-hospital-overgrowth/
+https://segmentnext.com/two-point-hospital-pebberly-island/
+https://segmentnext.com/two-point-hospital-research-guide/
+https://segmentnext.com/two-point-hospital-roquefort/
+https://segmentnext.com/two-point-hospital-smogley/
+https://segmentnext.com/two-point-hospital-staff-guide/
+https://segmentnext.com/two-point-hospital-sweaty-palms/
+https://segmentnext.com/two-point-hospital-swelbard/
+https://segmentnext.com/two-point-hospital-topless-mountain/
+https://segmentnext.com/two-point-hospital-training-guide/
+https://segmentnext.com/two-point-hospital-tumble/
+https://segmentnext.com/two-point-hospital-underlook-hotel/
+https://segmentnext.com/two-point-pelican-wharf/
+

@@ -1,0 +1,31 @@
+ADDRESS: https://hn.algolia.com/api/v1/search?query=Silent%20Hills%20P.T.%20playable%20teaser&tags=comment&hitsPerPage=60
+READ ON: 2026-12-25
+
+{
+ "exhaustive": {
+  "nbHits": false,
+  "typo": false
+ },
+ "exhaustiveNbHits": false,
+ "exhaustiveTypo": false,
+ "hits": [],
+ "hitsPerPage": 60,
+ "nbHits": 0,
+ "nbPages": 0,
+ "page": 0,
+ "params": "query=Silent+Hills+P.T.+playable+teaser&tags=comment&hitsPerPage=60&advancedSyntax=true&analyticsTags=backend",
+ "processingTimeMS": 33,
+ "processingTimingsMS": {
+  "_request": {
+   "queue": 49,
+   "roundTrip": 18
+  },
+  "fetch": {
+   "query": 31,
+   "total": 32
+  },
+  "total": 33
+ },
+ "query": "Silent Hills P.T. playable teaser",
+ "serverTimeMS": 83
+}

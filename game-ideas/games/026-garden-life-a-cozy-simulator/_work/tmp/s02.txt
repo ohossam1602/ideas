@@ -1,0 +1,49 @@
+<<<
+| Flower statues | 9 in the guide, plus a dragon named by the makers and players | section 5 |
+===
+| Flower statues | 14: 3 small, 6 middle, 5 large | section 5 |
+>>>
+<<<
+| **Dragon "Nightshade"** | Marcus | not found | - | not found |
+===
+| **Large: Rainbow Garden** | not given | 40 each of pink lilac, red rose, blue hydrangea, dark pink peony, yellow amaryllis, dark green fatsia, Rainbow tulip | 280 | not given |
+| **Large: Wedding Dress** | not given | 40 pink clematis, 20 yellow hellebore, 45 white jasmine, 40 red amaryllis, 15 red sunflower, 25 red lily, 35 yellow peony | 220 | not given |
+| **Large: Tea Party** | not given | 75 Claude rose, 20 dark green fatsia, 50 dark pink hydrangea, 45 yellow lily, 50 white daffodil, 35 pink cyclamen (the guide writes "primrose") | 275 | not given |
+| **Large: Toad** | not given | 40 purple morning glory, 50 lilac hosta (wording garbled), 40 purple clematis, 40 green hellebore, 30 dark green ivy | 200 | not given |
+| **Large: Dragon "Nightshade"** | Marcus | 25 each of black rose, dark purple hellebore, black bleeding heart, black iris and white sunflower, 75 purple morning glory, 20 white hosta, 30 dark pink lilac | 250 | not given |
+>>>
+<<<
+All nine together need 1,015 cuttings, 860 of them for the middle ones (own sum). The middle ones open when the three small ones are ready. The dragon is proved by devblog 3 (Marcus tells its tale), by the notes of update 1.1 ("fix to dragon floral statue so it does not block the throne statue") and by two reviews (P166, P278), but the guide of March 2024 leaves it out. The needs are shown only on a paper plan in the pavilion (`050-pumpkin-statue-plan.jpg`); most players write them down by hand.
+===
+All fourteen together need 2,240 cuttings: 155 for the small ones, 860 for the middle ones, 1,225 for the large ones (own sums). The middle ones open when the three small ones are ready. The small and middle needs come from the achievement guide of March 2024, which leaves the large ones out; a Chinese player guide (updated January 2026) repeats those needs (for the Swan it omits the peony) and lists the five large ones. Their English names on screen were not found; the names here are translated. The dragon is also proved by devblog 3 (Marcus tells its tale), by the notes of update 1.1 ("fix to dragon floral statue so it does not block the throne statue") and by two reviews (P166, P278). The shop jar labelled "Wedding (not weeding) donations!" fits the wedding dress (**guess**). The needs are shown only on a paper plan in the pavilion (`050-pumpkin-statue-plan.jpg`); most players write them down by hand.
+>>>
+<<<
+| Red rose bouquet | 50 red rose cuttings | Letters, stall |
+| Red poppy bouquet | 9 | same |
+| Yellow daffodil bouquet | 6 | same |
+| Yellow sunflower bouquet; Candy Club tulip bouquet | 5 | same |
+| Jasmine bouquet | 20, since February 2025 only 15 | same |
+| Bouquets of every other colour (about 120 in all) | one kind and one colour each; numbers not found | same |
+===
+| Bouquet of sunflower, tulip, iris or lily | 5 cuttings of one colour | Letters, stall |
+| Bouquet of daffodil or amaryllis | 6 | same |
+| Bouquet of morning glory; of poppy | 7; 9 | same |
+| Bouquet of cyclamen or hellebore | 10 | same |
+| Bouquet of jasmine, clematis or hydrangea | 15 (jasmine was 20 until February 2025) | same |
+| Bouquet of bleeding heart or hosta | 25 | same |
+| Bouquet of lilac or peony | 30 | same |
+| Bouquet of rose, ivy or fatsia | 50 | same |
+| All colours (about 120 recipes) | one kind and one colour each; sizes above by kind, gerbera and pansy not found | same |
+>>>
+<<<
+| Frogs (6) | Plain frog | always |
+===
+| Frogs (6; the Chinese guide speaks of two made at the bench, the English guide of one) | Plain frog | always |
+>>>
+<<<
+| Cuttings needed for all 126 bouquet recipes | 6 numbers (section 8) | achievement guide, reviews, bench pictures |
+| Cuttings for the dragon statue "Nightshade" | Proof that it exists | achievement guide, devblogs, patch notes, reviews |
+===
+| Bouquet sizes of gerbera and pansy | The 20 other kinds (section 8) | Chinese and English guides, reviews, bench pictures |
+| Which neighbour owns each large statue, and its reward | Needs and translated names (section 5) | guides, devblogs, reviews |
+>>>

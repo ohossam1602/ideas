@@ -1,0 +1,44 @@
+{
+ "response": {
+  "query_summary": {
+   "num_reviews": 1,
+   "review_score": 8,
+   "review_score_desc": "Very Positive",
+   "total_positive": 2540,
+   "total_negative": 496,
+   "total_reviews": 3036
+  },
+  "reviews": [
+   {
+    "recommendationid": "133415213",
+    "author": {
+     "steamid": "76561198007251308",
+     "num_reviews": 33,
+     "playtime_forever": 370,
+     "playtime_last_two_weeks": 0,
+     "playtime_at_review": 116,
+     "last_played": 1677858753
+    },
+    "language": "german",
+    "review": "Puh - nicht einfach. Wie bewertet man das Spiel? Mit \"Restaurant-Simulationen\" wie \"Pizza-Connection\" hat das hier nichts mehr zu tun. Und auch nichts mit \"Unterhaltungs-Sim\" aller \"Recipe for Desaster\". \"Chef Life\" möchte eine echte Restaurant-Chef-Simualtion sein. und jeder, der schon mal Berührung zur Profi-Gastronomie hatte weiß: Das ist ein echter Knochenjob. Mangels bisher weiterer deutscher Bewertungen und auch nur einem (schlecht übersetzten) \"Test\" des Spieles im Internet, möchte ich hier mal vorlegen, um potentiellen Käufern eine Idee zu geben, auf was sie sich einstellen können.\n\nIhr wollt gemütlich ein schickes Restaurant zusammenklicken (\"Schönbauer\" - ich gestehe, dass ich mich damit wundervoll erschöpfend beschäftigen kann!)- und bekam das Spiel von Steam im Zusammenhang mit meiner Leidenschaft für Planet Zoo und Konsorten empfohlen). Nein, vergesst es. Also im Ernst: Die Gestaltungsmöglichkeiten sind schon vielfältig und ansprechend, wenn ihr mehr Elemente aus einer Stilrichtung kombiniert und dann noch die passende Speisekarte führt gibt das Ambiente-Bonus und ihr entwickelt eine eigene Richtung, durchaus auch als Misch vorstellbar. Die Grafik haut nicht um, ist aber schick und klar (auch wenn der 3440-1440 Modus leider fehlt, die maximal angebotenen 2560-1440 ergeben ein durchaus gut spielbares, scharfes Bild). Die Bewegung mit Maus und Tastatur ist arg \"ruckig\" - wird samtweich, sobald man auf Controller wechselt (dennoch schade, ich würde lieber mit Maus spielen, aber das macht Kopfschmerzen).\n\nDer oben schon angekündigte Kern: Das Spiel ist KEINE Entspannung. Es ist Arbeit. Hoch-konzentrierte Arbeit. Auch wenn die Rezepte grundsätzlich schon (zumindest im Anfangsstadium, wo ich noch bin) durchaus simplifiziert sind: Du musst ALLES selber machen. Und nein, du wirst nicht \"Schritt für Schritt\" durchgeführt, allenfalls KLEINE Gedankenstützen lassen sich zuschalten. Zum Kochbuch rennen, GRÜNDLICH lesen (kam das Salz VOR oder NACH dem Wenden an den Fisch, kam der in die kalte Pfanne oder musste die schon vorgeheizt sein, anbraten mit Öl und Butter dann dazu - oder erst die Butter und dann das Öl?) und planen. Feine Idee, in Ruhe in mehreren Schritten die Bohnen zu kochen und danach den komplizierten Fisch braten um zum Schluss noch schnell die Pommes in die Friteuse zu schmeißen. Aber dann sind die Bohnen schon kalt, oder der Fisch verbrannt - und war da nicht noch der Salat - aber mist, für die Sauce brauchst du den Topf, der gerade noch benutzt war und erst mal gespühlt werden muss und die langsam einkochende Balsamico-Creme muss ständig gerührt werden. Das sieht simpel aus - aber es fordert!\nViele Optionen sind gewöhnungsbedürftig über den Controller verteilt, erst mal entdeckt aber wirklich top. Die Möglichkeit, Gerichte selber kreativ anzurichten sind so nahezu unendlich, selbst die (nach und nach freischaltende) Auswahl an Tellnern, Plättchen, Körbchen etc. ist riesig - hier kann der Schönbauer sich dann austoben und die Designs werden in Ruhe erstellt und gespeichert (ohne, dass in der Zwischenzeit was anbrennt.\n\nDer Preis täuscht hier tatsächlich ein bisschen und die fehlende Werbung rund ums Spiel bzw. fehlende Präsenz in Testmagazinen etc. verheimlicht auch, dass hier wirklich ein Vollpreistitel mit unglaublich großer Spieltiefe entstanden ist. Ob ich das Spiel mag, weiß ich dennoch noch nicht. Es hat definitiv sehr viel mehr \"Spielcharakter\" und Atmosphäre als ein realistischer Baumaschinensimulator. Helfer sollen einem nach und nach Arbeitsschritte abnehmen können, wenn man diese einarbeitet - aber soweit bin ich noch nicht. Die aktuell noch zu erledigende Kleinschrittigkeit ist realistisch und bringt einem tatsächlich das \"Stressgefühl\" nie genug Hände in der Gastronomie zu haben sehr realistisch rüber. Ob ich das wirklich mag, weiß ich noch nicht - eigentlich bin ich ein Entspannungsspieler- Faszinierend ist es allerdings. \nDa \"digitalisiertes Kochen\" ja irgendwo immer seine Grenzen hat: Vom Ersteindruck her meine ich: NOCH dichter ans echte Kochgefühl kann man in einem Spiel eigentlich nicht kommen. Aber nach ein paar Stunden werdet ihr dringend Feierabend vom Feierabend-Spiel brauchen!",
+    "timestamp_created": 1677158489,
+    "timestamp_updated": 1677158489,
+    "voted_up": true,
+    "votes_up": 202,
+    "votes_funny": 3,
+    "weighted_vote_score": 0.9355295896530151,
+    "comment_count": 10,
+    "steam_purchase": true,
+    "received_for_free": false,
+    "written_during_early_access": false,
+    "developer_response": "Hallo Silas,\n\nvielen Dank, dass Sie sich die Zeit genommen haben, eine so ausführliche Bewertung von Chef Life zu schreiben. Wir und sicherlich viele Spieler schätzen Ihre Rezension und wir sind dankbar für Ihre positive Meinung über das Spiel.\n\nWir verstehen, dass die Tastatur- und Maussteuerung im Spiel könnte etwas flüssiger gestaltet werden und auch dass das Spiel derzeit zu anspruchsvoll sein kann und daher viele Spieler eher stressig als entspannend sein könnte. Vielen Dank für Ihr Feedback - es ist eine große Hilfe für uns, das Spiel zu verbessern, da wir immer bestrebt sind, unseren Spielern ein besseres Spielerlebnis zu bieten.\n\nWir hoffen, dass wir mit den nächsten Versionen das Spiel noch besser an Ihre und die Erwartungen vieler anderer Spieler anpassen können und wünschen Ihnen viel Spaß in der Küche! Wenn Sie uns weitere Gedanken oder Vorschläge zum Spiel mitteilen möchten, können Sie sich gerne jederzeit an uns wenden.\n\nChef Life Support-Team",
+    "timestamp_dev_responded": 1677676449,
+    "primarily_steam_deck": false,
+    "refunded": false
+   }
+  ],
+  "cursor": "AoMFQFRShYAAAAAFP+3v3KAAAAB9kvj8Aw==",
+  "day_range_used": 0,
+  "total_matching": 3036
+ }
+}

@@ -1,0 +1,80 @@
+     ?  og:image  ->  https://dodo.ac/np/images/4/48/NH_Nook%27s_Cranny_Upgraded_Exterior.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Nook%27s_Cranny_CF_Logo.png
+   128  -  ->  https://dodo.ac/np/images/a/a5/Nook%27s_Cranny_CF_Logo.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Nook%27s_Cranny_Upgraded_Exterior.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Nook%27s_Cranny_Upgraded_Interior.png
+   250  -  ->  https://dodo.ac/np/images/2/2b/NH_Nook%27s_Cranny_Upgraded_Interior.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Nook%27s_Cranny_Opening.jpg
+   300  -  ->  https://dodo.ac/np/images/4/4d/NH_Nook%27s_Cranny_Opening.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Tom_Nook_PG.png
+    74  Tom Nook (Animal Crossing, Wild World, City Folk)  ->  https://dodo.ac/np/images/1/1f/Tom_Nook_PG.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Timmy_%26_Tommy_NH_Transparent.png
+   120  Timmy and Tommy (New Horizons)  ->  https://dodo.ac/np/images/a/a1/Timmy_%26_Tommy_NH_Transparent.png
+    36  -  ->  https://dodo.ac/np/images/1/1b/Take_a_Picture_NH_Reaction_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Nook%27s_Cranny_PG_Wallpaper.jpg
+   120  Animal Crossing  ->  https://dodo.ac/np/images/1/1e/Nook%27s_Cranny_PG_Wallpaper.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Nook%27s_Cranny_PG_Artwork.jpg
+    81  Animal Crossing  ->  https://dodo.ac/np/images/4/4e/Nook%27s_Cranny_PG_Artwork.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Nook%27s_Cranny_WW_Artwork.png
+    76  Animal Crossing: Wild World  ->  https://dodo.ac/np/images/d/d9/Nook%27s_Cranny_WW_Artwork.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Cranny_Wall_CF_Texture.png
+   120  Wallpaper  ->  https://dodo.ac/np/images/9/9b/Cranny_Wall_CF_Texture.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Cranny_Floor_CF_Texture.png
+   120  Flooring  ->  https://dodo.ac/np/images/6/66/Cranny_Floor_CF_Texture.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Nook%27s_Cranny_DnM%2B_Logo.png
+   120  Doubutsu no Mori+  ->  https://dodo.ac/np/images/8/84/Nook%27s_Cranny_DnM%2B_Logo.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Nook%27s_Cranny_PG_Logo.png
+   120  Animal Crossing  ->  https://dodo.ac/np/images/2/2b/Nook%27s_Cranny_PG_Logo.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Nook%27s_Cranny_NH_Map_Icon.png
+   120  Map icon in New Horizons  ->  https://dodo.ac/np/images/e/ec/Nook%27s_Cranny_NH_Map_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Nook%27s_Cranny_(Upgraded)_NH_Map_Icon.png
+   120  Map icon in New Horizons (upgraded)  ->  https://dodo.ac/np/images/3/3c/Nook%27s_Cranny_%28Upgraded%29_NH_Map_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Nook%27s_Cranny_NH_Map_Icon_Small.png
+   120  Small map icon in New Horizons  ->  https://dodo.ac/np/images/c/ca/Nook%27s_Cranny_NH_Map_Icon_Small.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:IQue_Nook%27s_Cranny_Exterior.png
+   120  Dòngwù Sēnlín  ->  https://dodo.ac/np/images/a/a9/IQue_Nook%27s_Cranny_Exterior.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:DnM%2B_Nook%27s_Cranny_Exterior.jpg
+   120  Doubutsu no Mori+  ->  https://dodo.ac/np/images/a/ae/DnM%2B_Nook%27s_Cranny_Exterior.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:PG_Nook%27s_Cranny_Exterior.png
+   120  Animal Crossing  ->  https://dodo.ac/np/images/d/d8/PG_Nook%27s_Cranny_Exterior.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:WW_Nook%27s_Cranny_Exterior.png
+   120  Animal Crossing: Wild World  ->  https://dodo.ac/np/images/9/94/WW_Nook%27s_Cranny_Exterior.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:CF_Nook%27s_Cranny_Exterior.png
+   120  Animal Crossing: City Folk  ->  https://dodo.ac/np/images/0/06/CF_Nook%27s_Cranny_Exterior.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Nook%27s_Cranny_Exterior.png
+   120  Animal Crossing: New Horizons  ->  https://dodo.ac/np/images/c/c8/NH_Nook%27s_Cranny_Exterior.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:PG_Nook%27s_Cranny_Interior.png
+   120  Animal Crossing  ->  https://dodo.ac/np/images/e/eb/PG_Nook%27s_Cranny_Interior.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:PG_Nook%27s_Cranny_Welcome.png
+   120  Animal Crossing  ->  https://dodo.ac/np/images/5/59/PG_Nook%27s_Cranny_Welcome.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:WW_Nook%27s_Cranny_Interior.png
+   120  Animal Crossing: Wild World  ->  https://dodo.ac/np/images/8/84/WW_Nook%27s_Cranny_Interior.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:WW_Nook%27s_Cranny_Tom_Nook_Point_System.png
+   120  Animal Crossing: Wild World  ->  https://dodo.ac/np/images/2/24/WW_Nook%27s_Cranny_Tom_Nook_Point_System.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:CF_Nook%27s_Cranny_Interior.png
+   120  Animal Crossing: City Folk  ->  https://dodo.ac/np/images/d/dc/CF_Nook%27s_Cranny_Interior.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Nook%27s_Cranny_Interior.png
+   120  Animal Crossing: New Horizons  ->  https://dodo.ac/np/images/b/b5/NH_Nook%27s_Cranny_Interior.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:WW_Bulletin_Board_Nook%27s_Cranny_Upgrade.png
+   120  Notice on the Bulletin board that the shop is going to close for an expansion in Animal Crossing: Wild World  ->  https://dodo.ac/np/images/e/e5/WW_Bulletin_Board_Nook%27s_Cranny_Upgrade.png
+    80  -  ->  https://dodo.ac/np/images/e/e9/Menu_Map_NH_Icon.png
+   150  -  ->  https://dodo.ac/np/images/1/1b/WW_Logo_English_Transparent.png
+   150  -  ->  https://dodo.ac/np/images/b/b0/CF_Logo_English.png
+   150  -  ->  https://dodo.ac/np/images/5/52/NH_Logo_English.png
+    20  -  ->  https://dodo.ac/np/images/3/3a/Zipper_NH_Character_Icon.png
+    20  -  ->  https://dodo.ac/np/images/2/25/Leif_NH_Character_Icon.png
+    20  -  ->  https://dodo.ac/np/images/6/67/Pascal_NH_Character_Icon.png
+    20  -  ->  https://dodo.ac/np/images/7/75/Luna_NH_Character_Icon.png
+    20  -  ->  https://dodo.ac/np/images/b/b0/Jack_NH_Character_Icon.png
+    20  -  ->  https://dodo.ac/np/images/b/b1/Jingle_NH_Character_Icon.png
+    20  -  ->  https://dodo.ac/np/images/3/39/Pav%C3%A9_NH_Character_Icon.png
+    20  -  ->  https://dodo.ac/np/images/1/18/Super_Mushroom_NH_Icon.png
+    20  -  ->  https://dodo.ac/np/images/b/bc/Rilla_NH_Villager_Icon.png
+    20  -  ->  https://dodo.ac/np/images/e/ec/Rover%27s_Photo_%28Natural_Wood%29_NH_Icon.png
+    20  -  ->  https://dodo.ac/np/images/5/5c/Boba_NH_Inv_Icon.png
+    20  -  ->  https://dodo.ac/np/images/3/3b/Brewster_NH_Character_Icon.png
+    20  -  ->  https://dodo.ac/np/images/d/d5/Kapp%27n_%28Hotel%29_NH_Character_Icon.png
+   120  Gekijōban Doubutsu no Mori  ->  https://dodo.ac/np/images/4/4f/GDnM_Logo.png
+    88  Creative Commons Attribution-ShareAlike 4.0 International  ->  https://dodo.ac/np/images/cc-by-sa.png
+    88  Powered by MediaWiki  ->  https://dodo.ac/np/images/poweredby_mediawiki.png
+[79 pictures; fetch good ones with: gm add NNN https://nookipedia.com/wiki/Nook%27s_Cranny ADDRESS ...]

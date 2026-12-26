@@ -1,0 +1,127 @@
+ADDRESS: https://nookipedia.com/wiki/Friendship
+READ ON: 2026-12-25
+
+# Friendship - Animal Crossing Wiki - Nookipedia
+
+This article is about friendship with villagers. For the online multiplayer feature, see Friend.
+
+Friendship is a value in the Animal Crossing series that reflects how close a villager is to the player. Friendship is generally increased the more the player interacts with a villager, and having a high friendship level with a villager changes the way they interact with the player.
+
+## Contents
+- 1 Appearances
+- 1.1 In Animal Crossing
+- 1.2 In Wild World
+- 1.3 In City Folk
+- 1.4 In New Leaf
+- 1.5 In New Horizons
+- 1.5.1 Actions that increase friendship
+- 1.5.2 Actions that decrease friendship
+- 1.5.3 Determining friendship value
+- 1.5.4 Table of friendship values
+- 2 Notes
+- 3 References
+
+## Appearances
+
+### In Animal Crossing
+
+This section is a stub. You can help by expanding it.
+
+### In Wild World
+
+This section is a stub. You can help by expanding it.
+
+### In City Folk
+
+This section is a stub. You can help by expanding it.
+
+### In New Leaf
+
+This section is a stub. You can help by expanding it.
+
+### In New Horizons
+
+In Animal Crossing: New Horizons, friendship is measured on a scale from 0 to 255. The default friendship value with any villager is 25. As friendship increases, more interactions are unlocked and more friendship points are earned from giving gifts and completing favors.
+
+At 150 friendship points, a villager has a 6% chance of giving the player their photo when they give them an item. This chance increases by .04% for each friendship point until reaching a maximum of 255 (10.2%).
+
+#### Actions that increase friendship
+- +1 point — speaking to the villager for the first time each day
+- +5 points — catching a flea off the villager
+- Giving the villager a gift during a conversation
+- +3 points — any furniture item
+- +2 points — a flower, bug, fish, watering can, fishing rod, their favorite song, or a clothing that has one of their favorite colors or styles, umbrella to a non-frog villager
+- +1 points — any other item that is not trash,[nb 1] umbrella to a frog villager
+- An extra point is given if the item is wrapped
+- An extra point is given if the item's value is between 250 and 749 Bells
+- 1–3 extra points are given if the item's value is 750 Bells or more, depending on the friendship level (see table below)
+- Giving the villager a gift during their birthday party
+- 5 points — An item they already own; a clothing item currently worn by the player; an edible item; a bug, fish, or fossil worth 2,000 Bells or more; or any other item worth 500 Bells or more. An extra three points are given if the item is wrapped.
+- 4 points — An item they already own; a clothing item currently worn by the player; an edible item; a bug, fish, or fossil worth between 501 and 1,999 Bells; or any other item worth between 126 and 499 Bells. An extra two points are given if the item is wrapped.
+- 3 points — A sea creature; a bug, fish, or fossil worth between 1 and 500 Bells; or any other item worth between 1 and 125 Bells. An extra point is given if the item is wrapped.
+- +1–3 points — completing a favor
+- +3 points — cheering up a villager when they are angry or sad
+- +2 points — paying 10,000 Bells to Katrina while the player's friendship value with a villager is between 0 and 149
+- Special quests (delivery):
+- +3 (giver) successful delivery
+- +3 (recipent) gift is wrapped
+- +1 (recipent) gift is unwrapped
+
+#### Actions that decrease friendship
+- −1 point — offering medicine to the villager when sick without actually having any
+- −1 point — ending a treasure hunt without finding the buried item before talking to the villager again[nb 2]
+- −1 point — using the megaphone too close to a villager (only on the Nintendo Switch 2 Edition)
+- −2 points — giving the villager trash[nb 1] as a gift during a conversation
+- −3 points — repeatedly pushing the villager or hitting them with a net until they tell the player to stop[nb 3]
+- Special quests (delivery):
+- —1 point (giver) — unsuccessful delivery but present is still wrapped
+- —2 points (giver) — unsuccessful delivery + present is opened
+- —3 points (giver) — unsuccessful delivery + present is not even in the player's pockets
+- −5 points — giving the villager trash[nb 1] as a gift during their birthday party
+
+#### Determining friendship value
+
+Katrina checking the friendship status of Pierce.
+
+Since version 2.0, the player can determine where their friendship level is with a specific villager by consulting Katrina for 1,000 Bells. The player is then able to pay Katrina 10,000 Bells while the friendship value with the selected villager is between 0 and 149 to grant a small boost of two friendship points. The dialogue that is presented determines where the player is with a specific villager.
+
+#### Table of friendship values
+| Friendship value | Unlocked interaction(s) | Extra friendship points received for giving a gift with a value of 750 Bells or more | Base friendship points received for completing a favor | Katrina dialog
+| 0–29 | Default | 1 | 1 | "I see that, as one neighbor might recognize another, so too does this <villager's name> recognize you... This is pleasant... But perhaps they are thinking it would be nice to get to know you a little better? Perhaps."[nb 4]
+| 30–59 | The player can give the villager a gift once per day. | 1 | 1 | "As someone who lives with you on the same island, your acquaintance <villager's name> knows you well. If you want to be closer, continue speaking to them in the kind way for which <island name> is known."
+| 60–99 | The villager can sell items to the player. | 2 | 1 (50%) 2 (50%) | "I see...many faces before me...in <villager's name>'s consciousness. Oh, and there is your face... And again... And again... Perhaps 20 percent of the faces I see are yours. From what I can sense in this image, I gather that you are known quite well by <villager's name>. I sense the beginnings of a stronger bond than that of acquaintances who happen to live on the same island."
+| 100–149 | The villager can ask the player to change their catchphrase. | 2 | 1 (50%) 2 (50%) | "I float within the consciousness of <villager's name>...When eats or sleeps, <he/she> thinks of you... Doing chores, having fun... thinks of you. From this vision, I see that you are the object of many pleasant thoughts in <villager's name>'s curious mind. You are important to <him/her>, and <he/she> wants to get even closer to you... I have a strong sense of this."
+| 150–199 | The villager can ask the player to change their greeting.; The villager can give the player their photo.; Special reactions from each villager personality can be obtained. | 3 | 2 | "I float within the consciousness of <villager's name>...I see many faces before me... You smile... You frown... Your eye seems puffy...perhaps from a wasp sting... From this vision, it is clear that many memories of you swirl about in the curious mind of <villager's name>. It is certain that you two are bound together by the strongest of bonds."
+| 200–255 | The villager can buy items from the player. | 3 | 2 | "I float within the consciousness of <villager's name>...I see many faces before me... You smile... You frown... Your eye seems puffy...perhaps from a wasp sting... From this vision, it is clear that many memories of you swirl about in the curious mind of <villager's name>. It is certain that you two are bound together by the strongest of bonds."
+
+## Notes
+- ↑ 1.0 1.1 1.2 Trash includes boots, clumps of weeds, empty cans, old tires, rusted parts, and spoiled turnips.
+- ↑ If the player finds the treasure after the hunt ends but before speaking to the villager again, there is no decrease in friendship.
+- ↑ If the player apologizes to the villager afterward, there is a 20% chance that the three lost points will be re-earned.
+- ↑ If the player has not met the villager, Katrina says:
+
+"I am one with <villager's name>'s consciousness...I see many faces... But I do not see... No, I do not see yours among them. From this evidence, I wonder if you even know <villager's name>... And does <villager's name> know you? If you want to know someone, consider speaking with them...Instead of just waiting for them to come to you."
+
+## References
+- ↑ @yuecrossing, ooraloo#0360 (August 13, 2020). "Ultimate Friendship Handbook". Retrieved September 22, 2022.
+- ↑ 3.0.0 - Animal Crossing: New Horizons Datamine
+- ↑ https://acnh.isomorphicbox.com/updates/2.0.0/#fortune
+
+This page could be improved with the addition of images.
+
+You can help by uploading one or more images and including them on this page.
+| Gameplay elements
+
+| Player | Player; Mayor; Catalog; Catch quotes; Hairstyle; Passport; Pockets; Photo; Reaction; Reputation; Resident Representative; Skin tone; Tool; Town Pass Card |
+| Town | Town/island; Hemisphere; Amenities; Animal tracks; Rebuild the town; Acres; Objects; Public works projects; Town fund; Town initiative; Town ordinance; Lost and found; Group
+| Life | House; Happy Home Academy; Balloon; Event; Fêng shui; Home loan; Letter; Luck; NookPhone; Savings
+| Activities | Badges; Bug catching; Constellation; Designing; Fishing; Mystery Island Tour; Stalk Market; Swimming; Tour (Tortimer Island)
+| Character AI | Villager; Starting villager; Special character; Catchphrase; Compatibility; Conversation; Drama; Friendship; Hobbies; Nickname; Personality; Scrapbook Memory; Star sign
+| Minigames | NES games; Doubutsu no Mori e+: Doubutsu-tachi to Asobou!; Desert Island Escape; Animal Crossing Puzzle League
+| Currencies | Bells; Caps; Leaf Tickets; Leaf Tokens; Hotel Tickets; Medals; MEOW Coupons; Nook Miles; Play Coins; Poki; Vouchers
+| Vehicles | Bus; Camper; RV; Taxi; Train; Transportation
+| Cheating | Cheating device; Glitch; Gameplay modification; Seeds; Time travel
+| Other | Fourth Wall; NookLink; QR code; Reset; Secret Code; Transfer
+| Multiplayer • Situations • Category
+
+Retrieved from "https://nookipedia.com/w/index.php?title=Friendship&oldid=1226572"

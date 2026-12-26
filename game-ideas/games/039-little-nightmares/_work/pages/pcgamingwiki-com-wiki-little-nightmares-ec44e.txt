@@ -1,0 +1,291 @@
+ADDRESS: https://www.pcgamingwiki.com/wiki/Little_Nightmares
+READ ON: 2026-12-25
+
+# Little Nightmares
+
+- Page
+- Discussion
+- Read
+- View source
+- View history
+
+# Little Nightmares
+
+From PCGamingWiki, the wiki about fixing PC games
+
+This page is for the base game. For the updated Enhanced Edition, see Little Nightmares Enhanced Edition.
+
+Little Nightmares
+
+| Developers
+| | Tarsier Studios
+| Publishers
+| | Bandai Namco Entertainment
+| Engines
+| | Unreal Engine 4[Note 1]
+| Release dates
+| Windows | April 28, 2017
+| Reception
+| Metacritic | 81
+| OpenCritic | 79
+| IGDB | 78
+| Taxonomy
+| Monetization | One-time game purchase, DLC
+| Microtransactions | None
+| Modes | Singleplayer
+| Pacing | Real-time
+| Perspectives | Scrolling
+| Controls | Direct control
+| Genres | Platform, Puzzle
+| Art styles | Stylized
+| Themes | Horror
+| Series | Little Nightmares
+
+| Little Nightmares
+| Little Nightmares | 2017
+| Little Nightmares II | 2021
+| Little Nightmares Enhanced Edition | 2025
+| Little Nightmares III | 2025
+| Little Nightmares VR: Altered Echoes | 2026
+| ## Contents; 1 Availability; 1.1 Version differences; 2 Monetization; 2.1 DLC and expansion packs; 3 Game data; 3.1 Configuration file(s) location; 3.2 Save game data location; 3.3 Save game cloud syncing; 4 Video; 4.1 Borderless fullscreen windowed; 4.2 Anisotropic filtering (AF); 4.3 Chromatic aberration; 4.4 Depth of field; 5 Input; 5.1 Haptic feedback; 6 Audio; 6.1 Localizations; 7 VR support; 8 Other information; 8.1 API; 9 System requirements; 10 Notes; 11 References
+
+Little Nightmares is a singleplayer scrolling platform and puzzle game in the Little Nightmares series.
+
+General information
+
+Official Discord server
+
+Developer Discord server
+
+GOG.com Community Discussions for game series
+
+GOG.com Support Page
+
+Steam Community Discussions
+
+## Availability
+| Source | DRM | Notes | Keys | OS
+| Retail | | Collector's "Six" Edition. | |
+| GamersGate | | Complete Edition also available. | |
+| | | Complete Edition also available. | |
+| | | Complete Edition also available. | |
+| GOG.com | | | |
+| Green Man Gaming | | Complete Edition also available, Region Locked in Latin America. | |
+| Humble Store | | Complete Edition also available. | |
+| Steam | | Complete Edition also available. Requires the Steam client to be running. | |
+
+### Version differences
+
+The Complete Edition includes the Secrets of The Maw expansion pass.
+
+## Monetization
+
+No monetization information; you can edit this page to add it.
+
+### DLC and expansion packs
+| Name | Notes |
+| Scarecrow Sack | Included in the Complete Edition |
+| Upside-down Teapot | Included in the Complete Edition |
+| Tengu Mask | Free DLC from the Bandai Namco EP!C Rewards Club. Added as paid DLC December 6th, 2023. |
+| Wallpaper | |
+| Fox Mask | Free DLC from the Bandai Namco EP!C Rewards Club. Added as paid DLC December 6th, 2023. |
+| The Depths | Included in the Complete Edition |
+| The Hideaway | Included in the Complete Edition |
+| The Residence | Included in the Complete Edition |
+| Original Soundtrack | |
+| Secrets of The Maw Expansion Pass | Included in the Complete Edition |
+
+## Game data
+
+### Configuration file(s) location
+| System | Location
+| Windows | <path-to-game>\Atlas\Saved\Config\WindowsNoEditor\*.ini[Note 2]
+| Steam Play (Linux) | <SteamLibrary-folder>/steamapps/compatdata/424840/pfx/[Note 3]
+
+### Save game data location
+| System | Location
+| Windows | <path-to-game>\Atlas\Saved\SaveGames\*_SaveSlot*.sav[Note 2] <path-to-game>\Atlas\Saved\SaveGames\*_UserMeta.sav[Note 2]
+| Steam Play (Linux) | <SteamLibrary-folder>/steamapps/compatdata/424840/pfx/[Note 3]
+
+### Save game cloud syncing
+| System | Native | Notes
+| GOG Galaxy | |
+| Steam Cloud | | 93.13 GB available.
+
+## Video
+
+General settings
+
+Advanced video settings
+| Graphics feature | State | WSGF | Notes
+| Widescreen resolution | | | Native anamorphic support (16:9 letterboxed).
+| Multi-monitor | | | See the WSGF entry.
+| Ultra-widescreen | | | See the WSGF entry.
+| 4K Ultra HD | | |
+| Field of view (FOV) | | See the WSGF entry.
+| Windowed | |
+| Borderless fullscreen windowed | | See Borderless fullscreen windowed.
+| Anisotropic filtering (AF) | | See Anisotropic filtering (AF).
+| Anti-aliasing (AA) | |
+| Vertical sync (Vsync) | |
+| 60 FPS and 120+ FPS | | Max Framerate is capped to 144fps
+| High dynamic range display (HDR) | | See the engine page to force native HDR output, or the glossary page for other alternatives.
+| Color blind mode | | See the glossary page for potential alternatives.
+
+The game engine may allow for manual configuration of the game via its variables. See the Unreal Engine 4 page for more details.
+
+### Borderless fullscreen windowed
+| Enable borderless fullscreen
+| Go to the configuration file(s) location.; Open GameUserSettings.ini.; Add or modify FullscreenMode=1 under [/Script/TarsierUtilities.TarGameUserSettings].
+
+### Anisotropic filtering (AF)
+| Set anisotropic samples
+| Go to the configuration file(s) location.; Open Engine.ini.; Add the following to the file and save it. [SystemSettings] r.MaxAnisotropy=16
+
+### Chromatic aberration
+| Disable chromatic aberration
+| Go to the configuration file(s) location.; Open Engine.ini.; Add the following to the file and save it. [SystemSettings] r.SceneColorFringeQuality=0
+
+### Depth of field
+| Disable depth of field
+| Go to the configuration file(s) location.; Open Engine.ini.; Add the following to the file and save it. [SystemSettings] r.DepthOfFieldQuality=0
+
+## Input
+| Keyboard and mouse | State | Notes
+| Remapping | |
+| Mouse sensitivity | |
+| Mouse acceleration | |
+| Mouse input in menus | |
+| Keyboard and mouse prompts | |
+| Mouse Y-axis inversion | |
+| Controller | |
+| Controller support | |
+| Full controller support | |
+| Controller remapping | | See the glossary page for potential workarounds.
+| Controller sensitivity | |
+| Controller Y-axis inversion | |
+| Controller types | |
+| XInput-compatible controllers | |
+| Xbox button prompts | |
+| Impulse Trigger support | |
+| DirectInput-compatible controllers | |
+| Directinput button prompts | |
+| PlayStation controllers | |
+| PlayStation button prompts | |
+| Motion sensors support | |
+| Light bar support | |
+| Adaptive trigger support | |
+| DualSense haptic feedback support | |
+| Connection modes |
+| Nintendo controllers | |
+| Nintendo button prompts | |
+| Face button layout support | |
+| Motion sensors support | |
+| Connection modes |
+| Other controller(s) | |
+| Peripheral devices support | |
+| Additional button prompts | |
+| Additional information | |
+| Button Prompts | |
+| Controller hotplugging | |
+| Input prompt override | |
+| Haptic feedback | | See Haptic feedback.
+| Simultaneous controller+KB/M | |
+
+### Haptic feedback
+| Disable controller vibration
+| Install Special K.; Start the game and press Ctrl+⇧ Shift+← Backspace to toggle Special K's Control Panel.; Expand "Input Management" and "Gamepad".; Enable "Disable ALL Rumble" and close the Control Panel.; Press Ctrl+⇧ Shift+O to toggle Special K's On-Screen Display.
+
+## Audio
+| Audio feature | State | Notes
+| Separate volume controls | |
+| Surround sound | |
+| Subtitles | |
+| Closed captions | |
+| Mute on focus lost | |
+| Royalty free audio | |
+
+### Localizations
+| Language | UI | Audio | Sub | Notes
+| English | | | |
+| Arabic | | | | Fan translations by (Aldw الضوء) and Games in Arabic.
+| Kazakh | | | | Fan translation, download.
+| Traditional Chinese | | | |
+| French | | | |
+| German | | | |
+| Hungarian | | | | Fan translation
+| Italian | | | |
+| Japanese | | | |
+| Korean | | | |
+| Polish | | | |
+| Brazilian Portuguese | | | |
+| Russian | | | |
+| Slovak | | | | Fan - #1
+| Spanish | | | |
+| Latin American Spanish | | | |
+| Swedish | | | |
+| Thai | | | | Fan translation
+
+## VR support
+| 3D modes | State | Notes
+| Native 3D | | Dual-View Rendering Use Geo-11 fix; Uses SBS by default, or with direct_mode=sbs.; For TAB set direct_mode = tab.; For Interleaved set direct_mode=interlaced or direct_mode=checkerboard.; For Frame Sequential set direct_mode=nvidia_dx11.; For Eye-Tracked Lightfield displays place files within 3D Game Bridge GUI.; For Anaglyph use with ReShade shader 3DToElse Dual-View Rendering (3D Ultra) or Single-View Depth Reprojection (3D+) on Acer SpatialLabs monitors. Use NewAxis for all Eye-Tracked Lightfield displays.
+| Nvidia 3D Vision | | See Native 3D for Frame Sequential or Interleaved.
+| vorpX | | Dual-View Rendering (G3D), Single-View Depth Reprojection (Z3D) Game officially supported by vorpX.
+
+## Other information
+
+### API
+| Technical specs | Supported | Notes
+| Direct3D | 11 |
+| Executable | 32-bit | 64-bit | Notes
+| Windows | | |
+
+## System requirements
+| Windows
+| | Minimum | Recommended
+| Operating system (OS) | 7 |
+| Processor (CPU) | Intel Core i3 | Intel Core i7
+| System memory (RAM) | 4 GB | 8 GB
+| Storage drive (HDD/SSD) | 10 GB |
+| Video card (GPU) | Nvidia GeForce GTX 460 DirectX 11 compatible | Nvidia GeForce GTX 660
+| Other | SSE 4.2 is required |
+
+A 64-bit operating system is required.
+
+A 64-bit operating system is required.
+
+## Notes
+- ↑ Unreal Engine 4 engine build: 4.13.1
+- ↑ 2.0 2.1 2.2 When running this game without elevated privileges (Run as administrator option), write operations against a location below %PROGRAMFILES%, %PROGRAMDATA%, or %WINDIR% might be redirected to %LOCALAPPDATA%\VirtualStore on Windows Vista and later (more details).
+- ↑ 3.0 3.1 Notes regarding Steam Play (Linux) data:
+- File/folder structure within this directory reflects the path(s) listed for Windows and/or Steam game data.
+- Games with Steam Cloud support may also store data in ~/.steam/steam/userdata/<user-id>/424840/.
+- Use Wine's registry editor to access any Windows registry paths.
+- The app ID (424840) may differ in some cases.
+- Treat backslashes as forward slashes.
+- See the glossary page for details on Windows data paths.
+
+## References
+- ↑ Verified by User:Mastan on 2022-09-24
+- ↑ Verified by User:Jwillikers on 2025-09-06
+
+Confirmed that Atlas\Binaries\Win64\LittleNightmares.exe requires Steam to be running when launched directly through the game folder, regardless of whether a Atlas\Binaries\Win64\steam_appid.txt file containing the game's Steam app id 424840 or the Engine\Binaries\ThirdParty\Steamworks\Steamv132\Win64\steam_api64.dll library were present in <path-to-game>.
+- ↑ 3.0 3.1 3.2 3.3 Verified by User:Keith on 2017-11-10
+- ↑ Helix Mod - Announcing: New Geo-11 3D driver
+
+Categories:
+- Windows
+- One-time game purchase
+- DLC
+- No microtransactions
+- Singleplayer
+- Real-time
+- Scrolling
+- Direct control
+- Platform
+- Puzzle
+- Stylized
+- Horror
+- Games
+- Pages needing references
+- GOG.com Enhancement Project

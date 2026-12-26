@@ -1,0 +1,10 @@
+@@@FILE 09-what-players-disliked.md
+@@@OLD
+- **Reason:** the trust bar fills from petting and from green needs alone, and an advert opens at 4,000 of 5,000 points (01, section 2).
+@@@NEW
+- **Reason:** the trust bar rises with any simple care, and even while the needs are merely green; an advert opens at 4,000 of 5,000 points, and even aggressive animals fill it in under three minutes (01, section 2; P249).
+@@@OLD
+- **Reason:** pay is worked out for one animal at a time, from match, health and happiness (file 03); no source shows a bonus for a bigger or fuller shelter.
+@@@NEW
+- **Reason:** pay is worked out for one animal at a time, from its happiness, health, care and match (file 03); no source shows a bonus for a bigger or fuller shelter.
+@@@END

@@ -1,0 +1,7 @@
+ADDRESS: https://store.steampowered.com/api/storesearch/?term=Cat%20Rescue%20Story&l=english&cc=US
+READ ON: 2026-12-25
+
+{
+ "total": 0,
+ "items": []
+}

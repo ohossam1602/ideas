@@ -1,0 +1,12 @@
+@@@FILE 01-gameplay.md
+@@@OLD
+That places still closed after the update of 2022-10-25 shows in the help card, in a countdown to closing in a picture posted in February 2024 (German ZEIT ZUM SCHLUSS, `063-order-summary-card.jpg`) and in a player who ran into the end of business hours at a pizza or sushi place on 2022-11-18 (P407).
+@@@NEW
+Three things show that places still closed after the update of 2022-10-25: the help card, a countdown to closing in a picture posted in February 2024 (German ZEIT ZUM SCHLUSS, `063-order-summary-card.jpg`) and a player who ran into the end of business hours at a pizza or sushi place on 2022-11-18 (P407).
+@@@END
+@@@FILE 01-gameplay.md
+@@@OLD
+Neither the pictures nor P407 say which mode was played.
+@@@NEW
+None of the pictures shows which mode was played, and P407 doesn't say.
+@@@END

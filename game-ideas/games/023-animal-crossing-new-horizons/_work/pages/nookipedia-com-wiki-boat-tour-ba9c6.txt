@@ -1,0 +1,1228 @@
+ADDRESS: https://nookipedia.com/wiki/Boat_tour
+READ ON: 2026-12-25
+
+# Boat tour - Animal Crossing Wiki - Nookipedia
+
+The player on a boat tour island.
+
+Boat tours are a service provided by Kapp'n in Animal Crossing: New Horizons beginning in version 2.0. Once per day, the player can pay 1,000 Nook Miles to Kapp'n at the island's pier to travel to a random deserted island, similar to a Mystery Tour. With the 3.0 update, Kapp'n will be able to take the player on a second boat tour each day for 100 Hotel Tickets after completion of the hotel's first VIP Room.
+
+Each boat tour island has one gyroid fragment buried on it. Uncommonly, islands may have money trees or Bell rocks on them. If the player has not been to a Gyroid, Produce, or Glowing Moss-type island within the last 7 boat tours and none of the other island types are chosen for that day, the island visited will be of one of those four types that has not been visited. If there are multiple, the type visited the longest time ago is selected.
+
+Certain islands exist in a different season or time of day from the game clock. This can be taken advantage of to catch out-of-season fish, insects, and sea creatures. However, these islands cannot be visited if the specific player has not personally experienced that season at least once before. Time continues to pass while on these islands, which can be observed if the player spends several hours on one.
+
+## Contents
+- 1 Probability
+- 2 Common factors
+- 3 Types of islands
+- 3.1 Normal islands
+- 3.1.1 Gyroid islands
+- 3.1.2 Produce islands
+- 3.1.3 Vine/glowing moss islands
+- 3.2 Rare islands
+- 3.2.1 Marvelous Mystical
+- 3.2.2 Blossoming-Beauty
+- 3.2.3 Bold Bamboo
+- 3.2.4 Sunny-Shores
+- 3.2.5 Friendly Fungus
+- 3.2.6 Crisp-Colors
+- 3.2.7 Winter-Wonderland
+- 4 References
+
+## Probability
+
+The game first determines if the player will visit a normal island (78%) or a rare island (22%). If the player has received a fortune for improved belongings luck that day, this is always guaranteed to be a rare island. Otherwise, the game will calculate this as follows:
+- If a normal island is chosen, the game will select a normal island type from the ones that have not been visited in the longest time within the last 7 days. The counter for not visiting a particular island can increase to a maximum of 20 days.
+- If a rare island is chosen, a rare island type will be chosen at random.
+- If a specific player has not yet personally experienced the date on their own island that the selected island currently experiences, the game will instead select a normal island. This is always guaranteed to be the vine/glowing moss island if the player has received a fortune for improved belongings luck that day.
+
+## Common factors
+
+All islands contain a single buried gyroid fragment.
+
+Most islands contain fruit trees, which will always bear the player's native fruit, but none of them will ever contain any Bells, items, or wasps. There is a 5% chance for trees to spawn as money trees, with each bag containing 1,000 Bells.
+
+Flowers will always be in-season according to the date experienced on the island, but will never be the player's native or sister flowers. The bushes present on the island are always the current bushes in bloom as determined by the game's time.
+
+Bug and fish spawns will always match the date that the island is experiencing (either fixed or real in-game time).
+
+For normal islands, there is a 29.4% chance of one of the rocks being a Bell rock, and a 2% chance of all rocks being Bell rocks. Rare islands will always have at least one Bell rock present.
+
+## Types of islands
+
+### Normal islands
+
+Note that all normal island names are conjectural.
+
+Normal islands all have multiple possible layouts, one of which will be chosen at random when the player visits an island type.
+
+#### Gyroid islands
+
+Chance: 30%
+
+Internal ID
+Haniwa/RareHaniwa
+
+Date
+Game time
+
+Weather pattern
+Fine00
+Rain04 (on rare occasions)
+
+Trees
+native fruit
+Bushes
+seasonal
+
+Rocks
+×3 regular
+x3 regular, 1x money (on rare occasions)
+Buried items
+×1 gyroid fragment
+×1 gyroid (random; on rare occasions)
+
+Ground materials
+×5 tree branch
+DIY recipe type
+standard
+
+These islands are encountered most frequently between all island types. This type of island is always guaranteed to be visited upon the player's first boat tour, when searching for Brewster, and whenever the player has received a bad belongings fortune from Katrina (and has not opted for purification). In this latter scenario, the buried gyroid fragment will always be replaced with clay.
+
+There is an 8% chance that the player may encounter the same island but with precipitation (either rain or snow depending on the time of year). In addition to the usual buried gyroid fragment, there will be one fully-formed gyroid buried as well. This can be any gyroid except for a brewstoid.
+- Maps
+- Screenshots (Gyroid islands)
+- Screenshots (Rare Gyroid islands)
+
+#### Produce islands
+
+Chance: 22%
+
+Internal ID
+Vegetable
+
+Date
+Game time
+
+Weather pattern
+Fine00
+
+Trees
+native fruit
+Bushes
+seasonal
+
+Rocks
+×4 regular
+Buried items
+×1 gyroid fragment
+
+Ground materials
+×5 tree branch
+DIY recipe type
+cooking
+
+These islands contain multiple plants of one random type of produce, with each plant containing a fixed amount of harvestable goods. The message bottle that appears on the beach always contains a random cooking recipe. If the player has not purchased Be a Chef! DIY Recipes+ however, the message bottle will instead contain furniture DIY recipes.
+- Maps
+- Screenshots
+
+#### Vine/glowing moss islands
+
+Chance: 18%
+
+Internal ID
+OneRoom
+
+Date
+North: August 1
+South: February 1
+
+Weather pattern
+Fine00
+
+Trees
+palm
+Bushes
+plumeria
+
+Rocks
+×4 regular
+Buried items
+×1 gyroid fragment
+
+Ground materials
+none
+DIY recipe type
+vines/glowing moss
+
+These islands contain vines and glowing moss. The message bottle that appears on the beach always contains a random vine or glowing moss recipe. Although the island's date is set to summer, this only affects the appearance; the fish, insects and sea creatures that spawn will be the same as the date on the player's home island. Since version 2.0.4, sand paths will now appear around each coconut tree.
+
+If the player has received a good belongings fortune from Katrina, the player will be sent to this island if the rare island the game rolls to has a date that the player has not experienced yet in-game.
+- Maps
+- Screenshots
+
+### Rare islands
+
+Rare islands all have a single fixed layout for each island type.
+
+#### Marvelous Mystical
+
+Chance: 3.14%
+
+Internal ID
+StarPiece
+
+Date
+North: June 15
+South: December 15
+
+Weather pattern
+Fine00
+
+Trees
+×4 native fruit, ×3 hardwood, ×8 palm
+Bushes
+×8 hydrangea
+
+Rocks
+×2 star fragment
+Buried items
+×1 gyroid fragment
+
+Ground materials
+×3 tree branch, ×3 star fragment,
+×1 large star fragment
+DIY recipe type
+stars
+
+This island is always set to midnight when the player arrives, with a heavy meteor shower taking place. If the player wishes upon the shooting stars, star fragments will appear on their own island's beaches the following day. The message bottle that appears on the beach always contains a random star fragment recipe. The creatures that spawn are based on the current time of day, not the apparent night of the island. Vines also appear on this island. Star fragments will also appear on the beaches as well.
+
+The meteor shower on this island is heavier than what the player can ever experience on their own island, with an 80% chance of a shooting star appearing on any given minute instead of the usual 50%. There is then an equal chance for 5 stars or 8 stars to appear within that single minute.
+
+The island can only be visited if the player has played the game after June 15 in the northern hemisphere, or December 15 in the southern hemisphere, from the date of their creation.
+
+Rocks on this island will always drop only star fragments with the following distribution:
+| Item | Probability
+| Star fragment | 14%
+| Large star fragment | 2%
+| Capricorn fragment | 7%
+| Aquarius fragment
+| Pisces fragment
+| Aries fragment
+| Taurus fragment
+| Gemini fragment
+| Cancer fragment
+| Leo fragment
+| Virgo fragment
+| Libra fragment
+| Scorpius fragment
+| Sagittarius fragment
+
+Catchable creatures in Animal Crossing: New Horizons
+| Name | Icon | Sell price | Time | Total catches
+| Common butterfly | | 160 Bells | 4 AM – 7 PM | 0
+| Yellow butterfly | | 160 Bells | 4 AM – 7 PM | 0
+| Tiger butterfly | | 240 Bells | 4 AM – 7 PM | 0
+| Peacock butterfly | | 2,500 Bells | 4 AM – 7 PM | 20
+| Common bluebottle | | 300 Bells | 4 AM – 7 PM | 0
+| Paper kite butterfly | | 1,000 Bells | 8 AM – 7 PM | 0
+| Great purple emperor | | 3,000 Bells | 4 AM – 7 PM | 50
+| Emperor butterfly | | 4,000 Bells | 5 PM – 8 AM | 20
+| Agrias butterfly | | 3,000 Bells | 8 AM – 5 PM | 20
+| Rajah Brooke's birdwing | | 2,500 Bells | 8 AM – 5 PM | 20
+| Queen Alexandra's birdwing | | 4,000 Bells | 8 AM – 4 PM | 50
+| Moth | | 130 Bells | 7 PM – 4 AM | 0
+| Atlas moth | | 3,000 Bells | 7 PM – 4 AM | 20
+| Madagascan sunset moth | | 2,500 Bells | 8 AM – 4 PM | 20
+| Long locust | | 200 Bells | 8 AM – 7 PM | 0
+| Mantis | | 430 Bells | 8 AM – 5 PM | 0
+| Orchid mantis | | 2,400 Bells | 8 AM – 5 PM | 20
+| Honeybee | | 200 Bells | 8 AM – 5 PM | 0
+| Wasp | | 2,500 Bells | All day | 0
+| Darner dragonfly | | 230 Bells | 8 AM – 5 PM | 0
+| Banded dragonfly | | 4,500 Bells | 8 AM – 5 PM | 50
+| Firefly | | 300 Bells | 7 PM – 4 AM | 0
+| Pondskater | | 130 Bells | 8 AM – 7 PM | 0
+| Diving beetle | | 800 Bells | 8 AM – 7 PM | 0
+| Giant water bug | | 2,000 Bells | 7 PM – 8 AM | 50
+| Stinkbug | | 120 Bells | All day | 0
+| Man-faced stink bug | | 1,000 Bells | 7 PM – 8 AM | 20
+| Ladybug | | 200 Bells | 8 AM – 5 PM | 0
+| Tiger beetle | | Bells | All day | 20
+| Jewel beetle | | 2,400 Bells | All day | 20
+| Violin beetle | | 450 Bells | All day | 0
+| Citrus long-horned beetle | | 350 Bells | All day | 0
+| Rosalia batesi beetle | | 3,000 Bells | All day | 20
+| Drone beetle | | 200 Bells | All day | 0
+| Goliath beetle | | 8,000 Bells | 5 PM – 8 AM | 100
+| Rainbow stag | | 6,000 Bells | 7 PM – 8 AM | 50
+| Bagworm | | 600 Bells | All day | 0
+| Ant | | 80 Bells | All day | 0
+| Hermit crab | | 1,000 Bells | 7 PM – 8 AM | 0
+| Wharf roach | | 200 Bells | All day | 0
+| Fly | | 60 Bells | All day | 0
+| Mosquito | | 130 Bells | 5 PM – 4 AM | 0
+| Pill bug | | 250 Bells | 11 PM – 4 PM | 0
+| Centipede | | 300 Bells | 4 PM – 11 PM | 0
+| Spider | | 600 Bells | 7 PM – 8 AM | 0
+| Scorpion | | Bells | 7 PM – 4 AM | 0
+| Pale chub | | 200 Bells | 9 AM – 4 PM | 0
+| Crucian carp | | 160 Bells | All day | 0
+| Dace | | 240 Bells | 4 PM – 9 AM | 0
+| Carp | | 300 Bells | All day | 0
+| Koi | | 4,000 Bells | 4 PM – 9 AM | 20
+| Goldfish | | 1,300 Bells | All day | 0
+| Pop-eyed goldfish | | 1,300 Bells | 9 AM – 4 PM | 0
+| Ranchu goldfish | | 4,500 Bells | 9 AM – 4 PM | 20
+| Killifish | | 300 Bells | All day | 0
+| Crawfish | | 200 Bells | All day | 0
+| Snapping turtle | | 5,000 Bells | 9 PM – 4 AM | 0
+| Tadpole | | 100 Bells | All day | 0
+| Frog | | 120 Bells | All day | 0
+| Freshwater goby | | 400 Bells | 4 PM – 9 AM | 0
+| Catfish | | 800 Bells | 4 PM – 9 AM | 0
+| Giant snakehead | | 5,500 Bells | 9 AM – 4 PM | 50
+| Bluegill | | 180 Bells | 9 AM – 4 PM | 0
+| Black bass | | 400 Bells | All day | 0
+| Tilapia | | 800 Bells | All day | 0
+| Cherry salmon | | 1,000 Bells | 4 PM – 9 AM | 0
+| Char | | 3,800 Bells | 4 PM – 9 AM | 20
+| Guppy | | 1,300 Bells | 9 AM – 4 PM | 0
+| Nibble fish | | 1,500 Bells | 9 AM – 4 PM | 20
+| Angelfish | | 3,000 Bells | 4 PM – 9 AM | 20
+| Betta | | 2,500 Bells | 9 AM – 4 PM | 20
+| Neon tetra | | 500 Bells | 9 AM – 4 PM | 0
+| Rainbowfish | | 800 Bells | 9 AM – 4 PM | 0
+| Piranha | | 2,500 Bells | 9 AM – 4 PM & 9 PM – 4 AM | 20
+| Arowana | | 10,000 Bells | 4 PM – 9 AM | 50
+| Dorado | | 15,000 Bells | 4 AM – 9 PM | 100
+| Gar | | 6,000 Bells | 4 PM – 9 AM | 50
+| Arapaima | | 10,000 Bells | 4 PM – 9 AM | 50
+| Saddled bichir | | 4,000 Bells | 9 PM – 4 AM | 20
+| Sea horse | | 1,100 Bells | All day | 0
+| Clown fish | | 650 Bells | All day | 0
+| Surgeonfish | | 1,000 Bells | All day | 0
+| Butterfly fish | | 1,000 Bells | All day | 0
+| Zebra turkeyfish | | 500 Bells | All day | 0
+| Anchovy | | 200 Bells | 4 AM – 9 PM | 0
+| Horse mackerel | | 150 Bells | All day | 0
+| Barred knifejaw | | 5,000 Bells | All day | 20
+| Sea bass | | 400 Bells | All day | 0
+| Red snapper | | 3,000 Bells | All day | 0
+| Olive flounder | | 800 Bells | All day | 0
+| Squid | | 500 Bells | All day | 0
+| Ribbon eel | | 600 Bells | All day | 0
+| Giant trevally | | 4,500 Bells | All day | 20
+| Mahi-mahi | | 6,000 Bells | All day | 50
+| Saw shark | | 12,000 Bells | 4 PM – 9 AM | 50
+| Hammerhead shark | | 8,000 Bells | 4 PM – 9 AM | 20
+| Great white shark | | 15,000 Bells | 4 PM – 9 AM | 50
+| Whale shark | | 13,000 Bells | All day | 50
+| Suckerfish | | 1,500 Bells | All day | 20
+| Barreleye | | 15,000 Bells | 9 PM – 4 AM | 100
+| Seaweed | | 600 Bells | All day | 0
+| Sea grapes | | 900 Bells | All day | 0
+| Sea star | | 500 Bells | All day | 0
+| Sea urchin | | 1,700 Bells | All day | 0
+| Slate pencil urchin | | 2,000 Bells | 4 PM – 9 AM | 20
+| Sea anemone | | 500 Bells | All day | 0
+| Sea slug | | 600 Bells | All day | 0
+| Pearl oyster | | 2,800 Bells | All day | 20
+| Mussel | | 1,500 Bells | All day | 0
+| Scallop | | 1,200 Bells | All day | 5
+| Whelk | | 1,000 Bells | All day | 0
+| Abalone | | 2,000 Bells | 4 PM – 9 AM | 20
+| Gigas giant clam | | 15,000 Bells | All day | 80
+| Chambered nautilus | | 1,800 Bells | 4 PM – 9 AM | 20
+| Octopus | | 1,200 Bells | All day | 0
+| Vampire squid | | 10,000 Bells | 4 PM – 9 AM | 80
+| Firefly squid | | 1,400 Bells | 9 PM – 4 AM | 0
+| Gazami crab | | 2,200 Bells | All day | 20
+| Acorn barnacle | | 600 Bells | All day | 0
+| Tiger prawn | | 3,000 Bells | 4 PM – 9 AM | 20
+| Mantis shrimp | | 2,500 Bells | 4 PM – 9 AM | 20
+| Lobster | | 4,500 Bells | All day | 40
+| Sea pineapple | | 1,500 Bells | All day | 0
+| Spotted garden eel | | 1,100 Bells | 4 AM – 9 PM | 0
+
+Includes data sourced from the Data Spreadsheet for Animal Crossing New Horizons, compiled and edited by 6480, noizhub, Ricky, chaiinchomp, saberslime, robotic_scarab, mollumisc, sunmarsh, kyrokey, obstinateRixatrix, jackiwi, Zalex, SuperHamster, kait, hyuum, Azarro, Czarcasm, cinnamon_swirlix, astronomyfortwo, Welcius, glowtopia, BriKun, Alyrei, dodocodes.com, StevieCoops, sneeze, Shiny190, TwistedPeach, LavaToaster, capstone, vmario, rocklamp, Alexis, Aeon, and PanchamBro.
+
+#### Blossoming-Beauty
+
+Chance: 3.14%
+
+Internal ID
+Sakura
+
+Date
+North: April 10
+South: October 10
+
+Weather pattern
+Fine00
+
+Trees
+×18 hardwood, ×6 palm
+Bushes
+none
+
+Rocks
+×2 regular, ×1 money
+Buried items
+×1 gyroid fragment
+
+Ground materials
+×5 tree branch, ×3 stone
+DIY recipe type
+cherry blossom seasonal
+
+This island is always experiencing the spring Cherry Blossom season, with all hardwood trees taking on soft pink petals and cherry-blossom petals floating in the air that can be caught with a net. The message bottle that appears on the beach always contains a random recipe from the Cherry Blossoms Series.
+
+The island can only be visited if the player has played the game after April 10 in the northern hemisphere, or October 10 in the southern hemisphere, from the date of their creation.
+
+Catchable creatures in Animal Crossing: New Horizons
+| Name | Icon | Sell price | Time | Total catches
+| Common butterfly | | 160 Bells | 4 AM – 7 PM | 0
+| Yellow butterfly | | 160 Bells | 4 AM – 7 PM | 0
+| Tiger butterfly | | 240 Bells | 4 AM – 7 PM | 0
+| Peacock butterfly | | 2,500 Bells | 4 AM – 7 PM | 20
+| Common bluebottle | | 300 Bells | 4 AM – 7 PM | 0
+| Paper kite butterfly | | 1,000 Bells | 8 AM – 7 PM | 0
+| Agrias butterfly | | 3,000 Bells | 8 AM – 5 PM | 20
+| Rajah Brooke's birdwing | | 2,500 Bells | 8 AM – 5 PM | 20
+| Moth | | 130 Bells | 7 PM – 4 AM | 0
+| Atlas moth | | 3,000 Bells | 7 PM – 4 AM | 20
+| Madagascan sunset moth | | 2,500 Bells | 8 AM – 4 PM | 20
+| Long locust | | 200 Bells | 8 AM – 7 PM | 0
+| Mantis | | 430 Bells | 8 AM – 5 PM | 0
+| Orchid mantis | | 2,400 Bells | 8 AM – 5 PM | 20
+| Honeybee | | 200 Bells | 8 AM – 5 PM | 0
+| Wasp | | 2,500 Bells | All day | 0
+| Darner dragonfly | | 230 Bells | 8 AM – 5 PM | 0
+| Mole cricket | | 500 Bells | All day | 0
+| Giant water bug | | 2,000 Bells | 7 PM – 8 AM | 50
+| Stinkbug | | 120 Bells | All day | 0
+| Man-faced stink bug | | 1,000 Bells | 7 PM – 8 AM | 20
+| Ladybug | | 200 Bells | 8 AM – 5 PM | 0
+| Tiger beetle | | Bells | All day | 20
+| Jewel beetle | | 2,400 Bells | All day | 20
+| Citrus long-horned beetle | | 350 Bells | All day | 0
+| Bagworm | | 600 Bells | All day | 0
+| Ant | | 80 Bells | All day | 0
+| Hermit crab | | 1,000 Bells | 7 PM – 8 AM | 0
+| Wharf roach | | 200 Bells | All day | 0
+| Fly | | 60 Bells | All day | 0
+| Pill bug | | 250 Bells | 11 PM – 4 PM | 0
+| Centipede | | 300 Bells | 4 PM – 11 PM | 0
+| Spider | | 600 Bells | 7 PM – 8 AM | 0
+| Tarantula | | 8,000 Bells | 7 PM – 4 AM | 0
+| Pale chub | | 200 Bells | 9 AM – 4 PM | 0
+| Crucian carp | | 160 Bells | All day | 0
+| Dace | | 240 Bells | 4 PM – 9 AM | 0
+| Carp | | 300 Bells | All day | 0
+| Koi | | 4,000 Bells | 4 PM – 9 AM | 20
+| Goldfish | | 1,300 Bells | All day | 0
+| Pop-eyed goldfish | | 1,300 Bells | 9 AM – 4 PM | 0
+| Ranchu goldfish | | 4,500 Bells | 9 AM – 4 PM | 20
+| Killifish | | 300 Bells | All day | 0
+| Crawfish | | 200 Bells | All day | 0
+| Snapping turtle | | 5,000 Bells | 9 PM – 4 AM | 0
+| Tadpole | | 100 Bells | All day | 0
+| Freshwater goby | | 400 Bells | 4 PM – 9 AM | 0
+| Loach | | 400 Bells | All day | 0
+| Bluegill | | 180 Bells | 9 AM – 4 PM | 0
+| Black bass | | 400 Bells | All day | 0
+| Cherry salmon | | 1,000 Bells | 4 PM – 9 AM | 0
+| Char | | 3,800 Bells | 4 PM – 9 AM | 20
+| Golden trout | | 15,000 Bells | 4 PM – 9 AM | 100
+| Guppy | | 1,300 Bells | 9 AM – 4 PM | 0
+| Neon tetra | | 500 Bells | 9 AM – 4 PM | 0
+| Sea horse | | 1,100 Bells | All day | 0
+| Clown fish | | 650 Bells | All day | 0
+| Surgeonfish | | 1,000 Bells | All day | 0
+| Butterfly fish | | 1,000 Bells | All day | 0
+| Zebra turkeyfish | | 500 Bells | All day | 0
+| Anchovy | | 200 Bells | 4 AM – 9 PM | 0
+| Horse mackerel | | 150 Bells | All day | 0
+| Barred knifejaw | | 5,000 Bells | All day | 20
+| Sea bass | | 400 Bells | All day | 0
+| Red snapper | | 3,000 Bells | All day | 0
+| Dab | | 300 Bells | All day | 0
+| Olive flounder | | 800 Bells | All day | 0
+| Squid | | 500 Bells | All day | 0
+| Tuna | | 7,000 Bells | All day | 50
+| Blue marlin | | 10,000 Bells | All day | 50
+| Oarfish | | 9,000 Bells | All day | 50
+| Barreleye | | 15,000 Bells | 9 PM – 4 AM | 100
+| Seaweed | | 600 Bells | All day | 0
+| Sea cucumber | | 500 Bells | All day | 0
+| Sea star | | 500 Bells | All day | 0
+| Sea anemone | | 500 Bells | All day | 0
+| Sea slug | | 600 Bells | All day | 0
+| Pearl oyster | | 2,800 Bells | All day | 20
+| Scallop | | 1,200 Bells | All day | 5
+| Whelk | | 1,000 Bells | All day | 0
+| Turban shell | | 1,000 Bells | All day | 0
+| Chambered nautilus | | 1,800 Bells | 4 PM – 9 AM | 20
+| Octopus | | 1,200 Bells | All day | 0
+| Umbrella octopus | | 6,000 Bells | All day | 40
+| Firefly squid | | 1,400 Bells | 9 PM – 4 AM | 0
+| Dungeness crab | | 1,900 Bells | All day | 20
+| Snow crab | | 6,000 Bells | All day | 40
+| Acorn barnacle | | 600 Bells | All day | 0
+| Spider crab | | 12,000 Bells | All day | 80
+| Mantis shrimp | | 2,500 Bells | 4 PM – 9 AM | 20
+| Lobster | | 4,500 Bells | All day | 40
+| Sea pineapple | | 1,500 Bells | All day | 0
+
+Includes data sourced from the Data Spreadsheet for Animal Crossing New Horizons, compiled and edited by 6480, noizhub, Ricky, chaiinchomp, saberslime, robotic_scarab, mollumisc, sunmarsh, kyrokey, obstinateRixatrix, jackiwi, Zalex, SuperHamster, kait, hyuum, Azarro, Czarcasm, cinnamon_swirlix, astronomyfortwo, Welcius, glowtopia, BriKun, Alyrei, dodocodes.com, StevieCoops, sneeze, Shiny190, TwistedPeach, LavaToaster, capstone, vmario, rocklamp, Alexis, Aeon, and PanchamBro.
+
+#### Bold Bamboo
+
+Chance: 3.14%
+
+Internal ID
+SpringBamboo
+
+Date
+North: May 31
+South: November 30
+
+Weather pattern
+Fine00
+
+Trees
+×23 bamboo, ×4 palm
+Bushes
+×6 azalea
+
+Rocks
+×2 regular, ×1 money
+Buried items
+×1 gyroid fragment, ×5 bamboo shoot
+
+Ground materials
+×3 stone
+DIY recipe type
+spring bamboo seasonal
+
+This island is always experiencing spring and contains bamboo, which can drop young spring bamboo when struck with an axe. The message bottle that appears on the beach contains a random recipe from the Bamboo Series.
+
+The island can only be visited if the player has played the game after May 31 in the northern hemisphere, or November 30 in the southern hemisphere, from the date of their creation.
+
+Catchable creatures in Animal Crossing: New Horizons
+| Name | Icon | Sell price | Time | Total catches
+| Common butterfly | | 160 Bells | 4 AM – 7 PM | 0
+| Yellow butterfly | | 160 Bells | 4 AM – 7 PM | 0
+| Tiger butterfly | | 240 Bells | 4 AM – 7 PM | 0
+| Peacock butterfly | | 2,500 Bells | 4 AM – 7 PM | 20
+| Common bluebottle | | 300 Bells | 4 AM – 7 PM | 0
+| Paper kite butterfly | | 1,000 Bells | 8 AM – 7 PM | 0
+| Great purple emperor | | 3,000 Bells | 4 AM – 7 PM | 50
+| Agrias butterfly | | 3,000 Bells | 8 AM – 5 PM | 20
+| Rajah Brooke's birdwing | | 2,500 Bells | 8 AM – 5 PM | 20
+| Queen Alexandra's birdwing | | 4,000 Bells | 8 AM – 4 PM | 50
+| Moth | | 130 Bells | 7 PM – 4 AM | 0
+| Atlas moth | | 3,000 Bells | 7 PM – 4 AM | 20
+| Madagascan sunset moth | | 2,500 Bells | 8 AM – 4 PM | 20
+| Long locust | | 200 Bells | 8 AM – 7 PM | 0
+| Mantis | | 430 Bells | 8 AM – 5 PM | 0
+| Orchid mantis | | 2,400 Bells | 8 AM – 5 PM | 20
+| Honeybee | | 200 Bells | 8 AM – 5 PM | 0
+| Wasp | | 2,500 Bells | All day | 0
+| Darner dragonfly | | 230 Bells | 8 AM – 5 PM | 0
+| Banded dragonfly | | 4,500 Bells | 8 AM – 5 PM | 50
+| Mole cricket | | 500 Bells | All day | 0
+| Pondskater | | 130 Bells | 8 AM – 7 PM | 0
+| Diving beetle | | 800 Bells | 8 AM – 7 PM | 0
+| Giant water bug | | 2,000 Bells | 7 PM – 8 AM | 50
+| Stinkbug | | 120 Bells | All day | 0
+| Man-faced stink bug | | 1,000 Bells | 7 PM – 8 AM | 20
+| Ladybug | | 200 Bells | 8 AM – 5 PM | 0
+| Tiger beetle | | Bells | All day | 20
+| Jewel beetle | | 2,400 Bells | All day | 20
+| Violin beetle | | 450 Bells | All day | 0
+| Citrus long-horned beetle | | 350 Bells | All day | 0
+| Rosalia batesi beetle | | 3,000 Bells | All day | 20
+| Bagworm | | 600 Bells | All day | 0
+| Ant | | 80 Bells | All day | 0
+| Hermit crab | | 1,000 Bells | 7 PM – 8 AM | 0
+| Wharf roach | | 200 Bells | All day | 0
+| Fly | | 60 Bells | All day | 0
+| Pill bug | | 250 Bells | 11 PM – 4 PM | 0
+| Centipede | | 300 Bells | 4 PM – 11 PM | 0
+| Spider | | 600 Bells | 7 PM – 8 AM | 0
+| Scorpion | | Bells | 7 PM – 4 AM | 0
+| Pale chub | | 200 Bells | 9 AM – 4 PM | 0
+| Crucian carp | | 160 Bells | All day | 0
+| Dace | | 240 Bells | 4 PM – 9 AM | 0
+| Carp | | 300 Bells | All day | 0
+| Koi | | 4,000 Bells | 4 PM – 9 AM | 20
+| Goldfish | | 1,300 Bells | All day | 0
+| Pop-eyed goldfish | | 1,300 Bells | 9 AM – 4 PM | 0
+| Ranchu goldfish | | 4,500 Bells | 9 AM – 4 PM | 20
+| Killifish | | 300 Bells | All day | 0
+| Crawfish | | 200 Bells | All day | 0
+| Snapping turtle | | 5,000 Bells | 9 PM – 4 AM | 0
+| Tadpole | | 100 Bells | All day | 0
+| Frog | | 120 Bells | All day | 0
+| Freshwater goby | | 400 Bells | 4 PM – 9 AM | 0
+| Loach | | 400 Bells | All day | 0
+| Catfish | | 800 Bells | 4 PM – 9 AM | 0
+| Bluegill | | 180 Bells | 9 AM – 4 PM | 0
+| Black bass | | 400 Bells | All day | 0
+| Cherry salmon | | 1,000 Bells | 4 PM – 9 AM | 0
+| Char | | 3,800 Bells | 4 PM – 9 AM | 20
+| Golden trout | | 15,000 Bells | 4 PM – 9 AM | 100
+| Guppy | | 1,300 Bells | 9 AM – 4 PM | 0
+| Nibble fish | | 1,500 Bells | 9 AM – 4 PM | 20
+| Angelfish | | 3,000 Bells | 4 PM – 9 AM | 20
+| Betta | | 2,500 Bells | 9 AM – 4 PM | 20
+| Neon tetra | | 500 Bells | 9 AM – 4 PM | 0
+| Rainbowfish | | 800 Bells | 9 AM – 4 PM | 0
+| Sea horse | | 1,100 Bells | All day | 0
+| Clown fish | | 650 Bells | All day | 0
+| Surgeonfish | | 1,000 Bells | All day | 0
+| Butterfly fish | | 1,000 Bells | All day | 0
+| Zebra turkeyfish | | 500 Bells | All day | 0
+| Anchovy | | 200 Bells | 4 AM – 9 PM | 0
+| Horse mackerel | | 150 Bells | All day | 0
+| Barred knifejaw | | 5,000 Bells | All day | 20
+| Sea bass | | 400 Bells | All day | 0
+| Red snapper | | 3,000 Bells | All day | 0
+| Olive flounder | | 800 Bells | All day | 0
+| Squid | | 500 Bells | All day | 0
+| Giant trevally | | 4,500 Bells | All day | 20
+| Mahi-mahi | | 6,000 Bells | All day | 50
+| Oarfish | | 9,000 Bells | All day | 50
+| Barreleye | | 15,000 Bells | 9 PM – 4 AM | 100
+| Seaweed | | 600 Bells | All day | 0
+| Sea star | | 500 Bells | All day | 0
+| Sea urchin | | 1,700 Bells | All day | 0
+| Slate pencil urchin | | 2,000 Bells | 4 PM – 9 AM | 20
+| Sea anemone | | 500 Bells | All day | 0
+| Sea slug | | 600 Bells | All day | 0
+| Pearl oyster | | 2,800 Bells | All day | 20
+| Scallop | | 1,200 Bells | All day | 5
+| Whelk | | 1,000 Bells | All day | 0
+| Turban shell | | 1,000 Bells | All day | 0
+| Gigas giant clam | | 15,000 Bells | All day | 80
+| Chambered nautilus | | 1,800 Bells | 4 PM – 9 AM | 20
+| Octopus | | 1,200 Bells | All day | 0
+| Umbrella octopus | | 6,000 Bells | All day | 40
+| Vampire squid | | 10,000 Bells | 4 PM – 9 AM | 80
+| Firefly squid | | 1,400 Bells | 9 PM – 4 AM | 0
+| Dungeness crab | | 1,900 Bells | All day | 20
+| Acorn barnacle | | 600 Bells | All day | 0
+| Mantis shrimp | | 2,500 Bells | 4 PM – 9 AM | 20
+| Lobster | | 4,500 Bells | All day | 40
+| Sea pineapple | | 1,500 Bells | All day | 0
+| Spotted garden eel | | 1,100 Bells | 4 AM – 9 PM | 0
+
+Includes data sourced from the Data Spreadsheet for Animal Crossing New Horizons, compiled and edited by 6480, noizhub, Ricky, chaiinchomp, saberslime, robotic_scarab, mollumisc, sunmarsh, kyrokey, obstinateRixatrix, jackiwi, Zalex, SuperHamster, kait, hyuum, Azarro, Czarcasm, cinnamon_swirlix, astronomyfortwo, Welcius, glowtopia, BriKun, Alyrei, dodocodes.com, StevieCoops, sneeze, Shiny190, TwistedPeach, LavaToaster, capstone, vmario, rocklamp, Alexis, Aeon, and PanchamBro.
+
+#### Sunny-Shores
+
+Chance: 3.14%
+
+Internal ID
+SeaShell
+
+Date
+North: August 31
+South: February 28
+
+Weather pattern
+Fine09
+
+Trees
+×2 native fruit, ×8 hardwood, ×10 palm
+Bushes
+×25 hibiscus
+
+Rocks
+×2 regular, ×1 money
+Buried items
+×1 gyroid fragment
+
+Ground materials
+×5 tree branch, ×3 stone, ×7 summer shell
+DIY recipe type
+summer shell seasonal
+
+This island is always experiencing summer, with summer shells found washed ashore on the beaches. The message bottle that appears on the beach always contains a random recipe for an item crafted using summer shells.
+
+The island can only be visited if the player has played the game after August 31 in the northern hemisphere, or February 28 in the southern hemisphere, from the date of their creation.
+
+Catchable creatures in Animal Crossing: New Horizons
+| Name | Icon | Sell price | Time | Total catches
+| Tiger butterfly | | 240 Bells | 4 AM – 7 PM | 0
+| Common bluebottle | | 300 Bells | 4 AM – 7 PM | 0
+| Paper kite butterfly | | 1,000 Bells | 8 AM – 7 PM | 0
+| Great purple emperor | | 3,000 Bells | 4 AM – 7 PM | 50
+| Emperor butterfly | | 4,000 Bells | 5 PM – 8 AM | 20
+| Agrias butterfly | | 3,000 Bells | 8 AM – 5 PM | 20
+| Rajah Brooke's birdwing | | 2,500 Bells | 8 AM – 5 PM | 20
+| Queen Alexandra's birdwing | | 4,000 Bells | 8 AM – 4 PM | 50
+| Moth | | 130 Bells | 7 PM – 4 AM | 0
+| Atlas moth | | 3,000 Bells | 7 PM – 4 AM | 20
+| Madagascan sunset moth | | 2,500 Bells | 8 AM – 4 PM | 20
+| Long locust | | 200 Bells | 8 AM – 7 PM | 0
+| Migratory locust | | 600 Bells | 8 AM – 7 PM | 20
+| Rice grasshopper | | 400 Bells | 8 AM – 7 PM | 0
+| Grasshopper | | 160 Bells | 8 AM – 5 PM | 0
+| Mantis | | 430 Bells | 8 AM – 5 PM | 0
+| Orchid mantis | | 2,400 Bells | 8 AM – 5 PM | 20
+| Wasp | | 2,500 Bells | All day | 0
+| Brown cicada | | 250 Bells | 8 AM – 5 PM | 0
+| Robust cicada | | 300 Bells | 8 AM – 5 PM | 0
+| Giant cicada | | 500 Bells | 8 AM – 5 PM | 20
+| Walker cicada | | 400 Bells | 8 AM – 5 PM | 0
+| Evening cicada | | 550 Bells | 4 AM – 8 AM & 4 PM – 7 PM | 0
+| Cicada shell | | 10 Bells | All day | 50
+| Darner dragonfly | | 230 Bells | 8 AM – 5 PM | 0
+| Banded dragonfly | | 4,500 Bells | 8 AM – 5 PM | 50
+| Pondskater | | 130 Bells | 8 AM – 7 PM | 0
+| Diving beetle | | 800 Bells | 8 AM – 7 PM | 0
+| Giant water bug | | 2,000 Bells | 7 PM – 8 AM | 50
+| Stinkbug | | 120 Bells | All day | 0
+| Man-faced stink bug | | 1,000 Bells | 7 PM – 8 AM | 20
+| Tiger beetle | | Bells | All day | 20
+| Jewel beetle | | 2,400 Bells | All day | 20
+| Citrus long-horned beetle | | 350 Bells | All day | 0
+| Rosalia batesi beetle | | 3,000 Bells | All day | 20
+| Blue weevil beetle | | 800 Bells | All day | 0
+| Earth-boring dung beetle | | 300 Bells | All day | 0
+| Scarab beetle | | 10,000 Bells | 11 PM – 8 AM | 50
+| Drone beetle | | 200 Bells | All day | 0
+| Goliath beetle | | 8,000 Bells | 5 PM – 8 AM | 100
+| Saw stag | | 2,000 Bells | All day | 0
+| Miyama stag | | 1,000 Bells | All day | 0
+| Giant stag | | Bells | 11 PM – 8 AM | 50
+| Rainbow stag | | 6,000 Bells | 7 PM – 8 AM | 50
+| Cyclommatus stag | | 8,000 Bells | 5 PM – 8 AM | 100
+| Golden stag | | 12,000 Bells | 5 PM – 8 AM | 100
+| Giraffe stag | | Bells | 5 PM – 8 AM | 100
+| Horned dynastid | | 1,350 Bells | 5 PM – 8 AM | 0
+| Horned atlas | | 8,000 Bells | 5 PM – 8 AM | 100
+| Horned elephant | | 8,000 Bells | 5 PM – 8 AM | 100
+| Horned hercules | | 12,000 Bells | 5 PM – 8 AM | 100
+| Walking stick | | 600 Bells | 4 AM – 8 AM & 5 PM – 7 PM | 20
+| Walking leaf | | 600 Bells | All day | 20
+| Bagworm | | 600 Bells | All day | 0
+| Ant | | 80 Bells | All day | 0
+| Hermit crab | | 1,000 Bells | 7 PM – 8 AM | 0
+| Wharf roach | | 200 Bells | All day | 0
+| Fly | | 60 Bells | All day | 0
+| Mosquito | | 130 Bells | 5 PM – 4 AM | 0
+| Spider | | 600 Bells | 7 PM – 8 AM | 0
+| Scorpion | | Bells | 7 PM – 4 AM | 0
+| Pale chub | | 200 Bells | 9 AM – 4 PM | 0
+| Crucian carp | | 160 Bells | All day | 0
+| Dace | | 240 Bells | 4 PM – 9 AM | 0
+| Carp | | 300 Bells | All day | 0
+| Koi | | 4,000 Bells | 4 PM – 9 AM | 20
+| Goldfish | | 1,300 Bells | All day | 0
+| Pop-eyed goldfish | | 1,300 Bells | 9 AM – 4 PM | 0
+| Ranchu goldfish | | 4,500 Bells | 9 AM – 4 PM | 20
+| Killifish | | 300 Bells | All day | 0
+| Crawfish | | 200 Bells | All day | 0
+| Soft-shelled turtle | | 3,750 Bells | 4 PM – 9 AM | 20
+| Snapping turtle | | 5,000 Bells | 9 PM – 4 AM | 0
+| Frog | | 120 Bells | All day | 0
+| Freshwater goby | | 400 Bells | 4 PM – 9 AM | 0
+| Catfish | | 800 Bells | 4 PM – 9 AM | 0
+| Giant snakehead | | 5,500 Bells | 9 AM – 4 PM | 50
+| Bluegill | | 180 Bells | 9 AM – 4 PM | 0
+| Black bass | | 400 Bells | All day | 0
+| Tilapia | | 800 Bells | All day | 0
+| Sweetfish | | 900 Bells | All day | 0
+| Guppy | | 1,300 Bells | 9 AM – 4 PM | 0
+| Nibble fish | | 1,500 Bells | 9 AM – 4 PM | 20
+| Angelfish | | 3,000 Bells | 4 PM – 9 AM | 20
+| Betta | | 2,500 Bells | 9 AM – 4 PM | 20
+| Neon tetra | | 500 Bells | 9 AM – 4 PM | 0
+| Rainbowfish | | 800 Bells | 9 AM – 4 PM | 0
+| Piranha | | 2,500 Bells | 9 AM – 4 PM & 9 PM – 4 AM | 20
+| Arowana | | 10,000 Bells | 4 PM – 9 AM | 50
+| Dorado | | 15,000 Bells | 4 AM – 9 PM | 100
+| Gar | | 6,000 Bells | 4 PM – 9 AM | 50
+| Arapaima | | 10,000 Bells | 4 PM – 9 AM | 50
+| Saddled bichir | | 4,000 Bells | 9 PM – 4 AM | 20
+| Sea horse | | 1,100 Bells | All day | 0
+| Clown fish | | 650 Bells | All day | 0
+| Surgeonfish | | 1,000 Bells | All day | 0
+| Butterfly fish | | 1,000 Bells | All day | 0
+| Napoleonfish | | 10,000 Bells | 4 AM – 9 PM | 50
+| Zebra turkeyfish | | 500 Bells | All day | 0
+| Puffer fish | | 250 Bells | All day | 0
+| Anchovy | | 200 Bells | 4 AM – 9 PM | 0
+| Horse mackerel | | 150 Bells | All day | 0
+| Barred knifejaw | | 5,000 Bells | All day | 20
+| Sea bass | | 400 Bells | All day | 0
+| Red snapper | | 3,000 Bells | All day | 0
+| Olive flounder | | 800 Bells | All day | 0
+| Squid | | 500 Bells | All day | 0
+| Moray eel | | 2,000 Bells | All day | 20
+| Ribbon eel | | 600 Bells | All day | 0
+| Blue marlin | | 10,000 Bells | All day | 50
+| Giant trevally | | 4,500 Bells | All day | 20
+| Mahi-mahi | | 6,000 Bells | All day | 50
+| Ocean sunfish | | 4,000 Bells | 4 AM – 9 PM | 20
+| Ray | | 3,000 Bells | 4 AM – 9 PM | 20
+| Saw shark | | 12,000 Bells | 4 PM – 9 AM | 50
+| Hammerhead shark | | 8,000 Bells | 4 PM – 9 AM | 20
+| Great white shark | | 15,000 Bells | 4 PM – 9 AM | 50
+| Whale shark | | 13,000 Bells | All day | 50
+| Suckerfish | | 1,500 Bells | All day | 20
+| Barreleye | | 15,000 Bells | 9 PM – 4 AM | 100
+| Sea grapes | | 900 Bells | All day | 0
+| Sea star | | 500 Bells | All day | 0
+| Sea urchin | | 1,700 Bells | All day | 0
+| Slate pencil urchin | | 2,000 Bells | 4 PM – 9 AM | 20
+| Sea anemone | | 500 Bells | All day | 0
+| Moon jellyfish | | 600 Bells | All day | 0
+| Sea slug | | 600 Bells | All day | 0
+| Pearl oyster | | 2,800 Bells | All day | 20
+| Mussel | | 1,500 Bells | All day | 0
+| Scallop | | 1,200 Bells | All day | 5
+| Whelk | | 1,000 Bells | All day | 0
+| Abalone | | 2,000 Bells | 4 PM – 9 AM | 20
+| Gigas giant clam | | 15,000 Bells | All day | 80
+| Octopus | | 1,200 Bells | All day | 0
+| Vampire squid | | 10,000 Bells | 4 PM – 9 AM | 80
+| Gazami crab | | 2,200 Bells | All day | 20
+| Acorn barnacle | | 600 Bells | All day | 0
+| Tiger prawn | | 3,000 Bells | 4 PM – 9 AM | 20
+| Mantis shrimp | | 2,500 Bells | 4 PM – 9 AM | 20
+| Giant isopod | | 12,000 Bells | 9 AM – 4 PM; 9 PM – 4 AM | 80
+| Horseshoe crab | | 2,500 Bells | 9 PM – 4 AM | 20
+| Sea pineapple | | 1,500 Bells | All day | 0
+| Spotted garden eel | | 1,100 Bells | 4 AM – 9 PM | 0
+| Flatworm | | 700 Bells | 4 PM – 9 AM | 0
+
+Includes data sourced from the Data Spreadsheet for Animal Crossing New Horizons, compiled and edited by 6480, noizhub, Ricky, chaiinchomp, saberslime, robotic_scarab, mollumisc, sunmarsh, kyrokey, obstinateRixatrix, jackiwi, Zalex, SuperHamster, kait, hyuum, Azarro, Czarcasm, cinnamon_swirlix, astronomyfortwo, Welcius, glowtopia, BriKun, Alyrei, dodocodes.com, StevieCoops, sneeze, Shiny190, TwistedPeach, LavaToaster, capstone, vmario, rocklamp, Alexis, Aeon, and PanchamBro.
+
+#### Friendly Fungus
+
+Chance: 3.14%
+
+Internal ID
+Mushroom
+
+Date
+North: November 30
+South: May 31
+
+Weather pattern
+Fine00
+
+Trees
+×5 native fruit, ×5 hardwood, ×10 cedar, ×6 palm
+Bushes
+×7 holly
+
+Rocks
+×2 regular, ×1 money
+Buried items
+×1 gyroid fragment
+
+Ground materials
+×5 tree branch, ×3 stone
+mushrooms, acorns, pine cones
+DIY recipe type
+mushroom seasonal
+
+This island is always experiencing fall and is host to various species of mushrooms. The message bottle that appears on the beach always contains a random recipe from the Mush Series. A random assortment of six mushrooms (composed of two flat mushrooms, round mushrooms, and skinny mushrooms) can be found, as well as pine cones and acorns.
+
+In order, each of the 15 trees will be randomly assigned an item underneath:
+- Three trees will have a tree branch.
+- Five trees will have a random mushroom.
+- Up to five hardwood trees (or less if there are less than five hardwood trees) will have an acorn.
+- Up to five cedar trees (or less if there are less than five cedar trees) will have a pine cone.
+
+The island can only be visited if the player has played the game after November 30 in the northern hemisphere, or May 31 in the southern hemisphere, from the date of their creation.
+
+Catchable creatures in Animal Crossing: New Horizons
+| Name | Icon | Sell price | Time | Total catches
+| Common butterfly | | 160 Bells | 4 AM – 7 PM | 0
+| Paper kite butterfly | | 1,000 Bells | 8 AM – 7 PM | 0
+| Monarch butterfly | | 140 Bells | 4 AM – 5 PM | 0
+| Moth | | 130 Bells | 7 PM – 4 AM | 0
+| Long locust | | 200 Bells | 8 AM – 7 PM | 0
+| Migratory locust | | 600 Bells | 8 AM – 7 PM | 20
+| Rice grasshopper | | 400 Bells | 8 AM – 7 PM | 0
+| Cricket | | 130 Bells | 5 PM – 8 AM | 0
+| Mantis | | 430 Bells | 8 AM – 5 PM | 0
+| Orchid mantis | | 2,400 Bells | 8 AM – 5 PM | 20
+| Wasp | | 2,500 Bells | All day | 0
+| Damselfly | | 500 Bells | All day | 0
+| Mole cricket | | 500 Bells | All day | 0
+| Violin beetle | | 450 Bells | All day | 0
+| Citrus long-horned beetle | | 350 Bells | All day | 0
+| Walking stick | | 600 Bells | 4 AM – 8 AM & 5 PM – 7 PM | 20
+| Bagworm | | 600 Bells | All day | 0
+| Ant | | 80 Bells | All day | 0
+| Hermit crab | | 1,000 Bells | 7 PM – 8 AM | 0
+| Wharf roach | | 200 Bells | All day | 0
+| Fly | | 60 Bells | All day | 0
+| Pill bug | | 250 Bells | 11 PM – 4 PM | 0
+| Centipede | | 300 Bells | 4 PM – 11 PM | 0
+| Spider | | 600 Bells | 7 PM – 8 AM | 0
+| Tarantula | | 8,000 Bells | 7 PM – 4 AM | 0
+| Bitterling | | 900 Bells | All day | 0
+| Pale chub | | 200 Bells | 9 AM – 4 PM | 0
+| Crucian carp | | 160 Bells | All day | 0
+| Dace | | 240 Bells | 4 PM – 9 AM | 0
+| Carp | | 300 Bells | All day | 0
+| Koi | | 4,000 Bells | 4 PM – 9 AM | 20
+| Goldfish | | 1,300 Bells | All day | 0
+| Pop-eyed goldfish | | 1,300 Bells | 9 AM – 4 PM | 0
+| Ranchu goldfish | | 4,500 Bells | 9 AM – 4 PM | 20
+| Freshwater goby | | 400 Bells | 4 PM – 9 AM | 0
+| Bluegill | | 180 Bells | 9 AM – 4 PM | 0
+| Yellow perch | | 300 Bells | All day | 0
+| Black bass | | 400 Bells | All day | 0
+| Pike | | 1,800 Bells | All day | 20
+| Cherry salmon | | 1,000 Bells | 4 PM – 9 AM | 0
+| Char | | 3,800 Bells | 4 PM – 9 AM | 20
+| Golden trout | | 15,000 Bells | 4 PM – 9 AM | 100
+| Mitten crab | | 2,000 Bells | 4 PM – 9 AM | 20
+| Guppy | | 1,300 Bells | 9 AM – 4 PM | 0
+| Neon tetra | | 500 Bells | 9 AM – 4 PM | 0
+| Sturgeon | | 10,000 Bells | All day | 20
+| Sea horse | | 1,100 Bells | All day | 0
+| Zebra turkeyfish | | 500 Bells | All day | 0
+| Blowfish | | 5,000 Bells | 9 PM – 4 AM | 20
+| Anchovy | | 200 Bells | 4 AM – 9 PM | 0
+| Horse mackerel | | 150 Bells | All day | 0
+| Barred knifejaw | | 5,000 Bells | All day | 20
+| Sea bass | | 400 Bells | All day | 0
+| Red snapper | | 3,000 Bells | All day | 0
+| Dab | | 300 Bells | All day | 0
+| Olive flounder | | 800 Bells | All day | 0
+| Tuna | | 7,000 Bells | All day | 50
+| Blue marlin | | 10,000 Bells | All day | 50
+| Ray | | 3,000 Bells | 4 AM – 9 PM | 20
+| Football fish | | 2,500 Bells | 4 PM – 9 AM | 20
+| Barreleye | | 15,000 Bells | 9 PM – 4 AM | 100
+| Seaweed | | 600 Bells | All day | 0
+| Sea cucumber | | 500 Bells | All day | 0
+| Sea pig | | 10,000 Bells | 4 PM – 9 AM | 80
+| Sea star | | 500 Bells | All day | 0
+| Sea anemone | | 500 Bells | All day | 0
+| Sea slug | | 600 Bells | All day | 0
+| Pearl oyster | | 2,800 Bells | All day | 20
+| Mussel | | 1,500 Bells | All day | 0
+| Oyster | | 1,100 Bells | All day | 0
+| Scallop | | 1,200 Bells | All day | 5
+| Whelk | | 1,000 Bells | All day | 0
+| Turban shell | | 1,000 Bells | All day | 0
+| Abalone | | 2,000 Bells | 4 PM – 9 AM | 20
+| Chambered nautilus | | 1,800 Bells | 4 PM – 9 AM | 20
+| Octopus | | 1,200 Bells | All day | 0
+| Umbrella octopus | | 6,000 Bells | All day | 40
+| Gazami crab | | 2,200 Bells | All day | 20
+| Dungeness crab | | 1,900 Bells | All day | 20
+| Snow crab | | 6,000 Bells | All day | 40
+| Red king crab | | 8,000 Bells | All day | 80
+| Acorn barnacle | | 600 Bells | All day | 0
+| Sweet shrimp | | 1,400 Bells | 4 PM – 9 AM | 0
+| Mantis shrimp | | 2,500 Bells | 4 PM – 9 AM | 20
+| Spiny lobster | | 5,000 Bells | 9 PM – 4 AM | 40
+| Venus' flower basket | | 5,000 Bells | All day | 40
+
+Includes data sourced from the Data Spreadsheet for Animal Crossing New Horizons, compiled and edited by 6480, noizhub, Ricky, chaiinchomp, saberslime, robotic_scarab, mollumisc, sunmarsh, kyrokey, obstinateRixatrix, jackiwi, Zalex, SuperHamster, kait, hyuum, Azarro, Czarcasm, cinnamon_swirlix, astronomyfortwo, Welcius, glowtopia, BriKun, Alyrei, dodocodes.com, StevieCoops, sneeze, Shiny190, TwistedPeach, LavaToaster, capstone, vmario, rocklamp, Alexis, Aeon, and PanchamBro.
+
+#### Crisp-Colors
+
+Chance: 3.14%
+
+Internal ID
+Maple
+
+Date
+North: November 25
+South: May 25
+
+Weather pattern
+Fine00
+
+Trees
+×4 native fruit, ×15 hardwood, ×4 palm
+Bushes
+×10 holly
+
+Rocks
+×2 regular, ×1 money
+Buried items
+×1 gyroid fragment
+
+Ground materials
+×5 tree branch, ×3 stone, ×6 acorn
+DIY recipe type
+maple leaf and acorn/pine cone seasonal
+
+This island is always experiencing fall and has maple leaves floating in the air, which can be caught using a net. The message bottle that appears on the beach always contains a random recipe from the Tree's Bounty or Leaves Series.
+
+The island can only be visited if the player has played the game after November 25 in the northern hemisphere, or May 25 in the southern hemisphere, from the date of their creation.
+
+Catchable creatures in Animal Crossing: New Horizons
+| Name | Icon | Sell price | Time | Total catches
+| Common butterfly | | 160 Bells | 4 AM – 7 PM | 0
+| Paper kite butterfly | | 1,000 Bells | 8 AM – 7 PM | 0
+| Monarch butterfly | | 140 Bells | 4 AM – 5 PM | 0
+| Moth | | 130 Bells | 7 PM – 4 AM | 0
+| Long locust | | 200 Bells | 8 AM – 7 PM | 0
+| Migratory locust | | 600 Bells | 8 AM – 7 PM | 20
+| Rice grasshopper | | 400 Bells | 8 AM – 7 PM | 0
+| Cricket | | 130 Bells | 5 PM – 8 AM | 0
+| Mantis | | 430 Bells | 8 AM – 5 PM | 0
+| Orchid mantis | | 2,400 Bells | 8 AM – 5 PM | 20
+| Wasp | | 2,500 Bells | All day | 0
+| Damselfly | | 500 Bells | All day | 0
+| Mole cricket | | 500 Bells | All day | 0
+| Violin beetle | | 450 Bells | All day | 0
+| Citrus long-horned beetle | | 350 Bells | All day | 0
+| Walking stick | | 600 Bells | 4 AM – 8 AM & 5 PM – 7 PM | 20
+| Bagworm | | 600 Bells | All day | 0
+| Ant | | 80 Bells | All day | 0
+| Hermit crab | | 1,000 Bells | 7 PM – 8 AM | 0
+| Wharf roach | | 200 Bells | All day | 0
+| Fly | | 60 Bells | All day | 0
+| Pill bug | | 250 Bells | 11 PM – 4 PM | 0
+| Centipede | | 300 Bells | 4 PM – 11 PM | 0
+| Spider | | 600 Bells | 7 PM – 8 AM | 0
+| Tarantula | | 8,000 Bells | 7 PM – 4 AM | 0
+| Bitterling | | 900 Bells | All day | 0
+| Pale chub | | 200 Bells | 9 AM – 4 PM | 0
+| Crucian carp | | 160 Bells | All day | 0
+| Dace | | 240 Bells | 4 PM – 9 AM | 0
+| Carp | | 300 Bells | All day | 0
+| Koi | | 4,000 Bells | 4 PM – 9 AM | 20
+| Goldfish | | 1,300 Bells | All day | 0
+| Pop-eyed goldfish | | 1,300 Bells | 9 AM – 4 PM | 0
+| Ranchu goldfish | | 4,500 Bells | 9 AM – 4 PM | 20
+| Freshwater goby | | 400 Bells | 4 PM – 9 AM | 0
+| Bluegill | | 180 Bells | 9 AM – 4 PM | 0
+| Yellow perch | | 300 Bells | All day | 0
+| Black bass | | 400 Bells | All day | 0
+| Pike | | 1,800 Bells | All day | 20
+| Cherry salmon | | 1,000 Bells | 4 PM – 9 AM | 0
+| Char | | 3,800 Bells | 4 PM – 9 AM | 20
+| Golden trout | | 15,000 Bells | 4 PM – 9 AM | 100
+| Mitten crab | | 2,000 Bells | 4 PM – 9 AM | 20
+| Guppy | | 1,300 Bells | 9 AM – 4 PM | 0
+| Neon tetra | | 500 Bells | 9 AM – 4 PM | 0
+| Sturgeon | | 10,000 Bells | All day | 20
+| Sea horse | | 1,100 Bells | All day | 0
+| Zebra turkeyfish | | 500 Bells | All day | 0
+| Blowfish | | 5,000 Bells | 9 PM – 4 AM | 20
+| Anchovy | | 200 Bells | 4 AM – 9 PM | 0
+| Horse mackerel | | 150 Bells | All day | 0
+| Barred knifejaw | | 5,000 Bells | All day | 20
+| Sea bass | | 400 Bells | All day | 0
+| Red snapper | | 3,000 Bells | All day | 0
+| Dab | | 300 Bells | All day | 0
+| Olive flounder | | 800 Bells | All day | 0
+| Tuna | | 7,000 Bells | All day | 50
+| Blue marlin | | 10,000 Bells | All day | 50
+| Ray | | 3,000 Bells | 4 AM – 9 PM | 20
+| Football fish | | 2,500 Bells | 4 PM – 9 AM | 20
+| Barreleye | | 15,000 Bells | 9 PM – 4 AM | 100
+| Seaweed | | 600 Bells | All day | 0
+| Sea cucumber | | 500 Bells | All day | 0
+| Sea pig | | 10,000 Bells | 4 PM – 9 AM | 80
+| Sea star | | 500 Bells | All day | 0
+| Sea anemone | | 500 Bells | All day | 0
+| Sea slug | | 600 Bells | All day | 0
+| Pearl oyster | | 2,800 Bells | All day | 20
+| Mussel | | 1,500 Bells | All day | 0
+| Oyster | | 1,100 Bells | All day | 0
+| Scallop | | 1,200 Bells | All day | 5
+| Whelk | | 1,000 Bells | All day | 0
+| Turban shell | | 1,000 Bells | All day | 0
+| Abalone | | 2,000 Bells | 4 PM – 9 AM | 20
+| Chambered nautilus | | 1,800 Bells | 4 PM – 9 AM | 20
+| Octopus | | 1,200 Bells | All day | 0
+| Umbrella octopus | | 6,000 Bells | All day | 40
+| Gazami crab | | 2,200 Bells | All day | 20
+| Dungeness crab | | 1,900 Bells | All day | 20
+| Snow crab | | 6,000 Bells | All day | 40
+| Red king crab | | 8,000 Bells | All day | 80
+| Acorn barnacle | | 600 Bells | All day | 0
+| Sweet shrimp | | 1,400 Bells | 4 PM – 9 AM | 0
+| Mantis shrimp | | 2,500 Bells | 4 PM – 9 AM | 20
+| Spiny lobster | | 5,000 Bells | 9 PM – 4 AM | 40
+| Venus' flower basket | | 5,000 Bells | All day | 40
+
+Includes data sourced from the Data Spreadsheet for Animal Crossing New Horizons, compiled and edited by 6480, noizhub, Ricky, chaiinchomp, saberslime, robotic_scarab, mollumisc, sunmarsh, kyrokey, obstinateRixatrix, jackiwi, Zalex, SuperHamster, kait, hyuum, Azarro, Czarcasm, cinnamon_swirlix, astronomyfortwo, Welcius, glowtopia, BriKun, Alyrei, dodocodes.com, StevieCoops, sneeze, Shiny190, TwistedPeach, LavaToaster, capstone, vmario, rocklamp, Alexis, Aeon, and PanchamBro.
+
+#### Winter-Wonderland
+
+Chance: 3.14%
+
+Internal ID
+SnowCrystal
+
+Date
+North: February 24
+South: August 24
+
+Weather pattern
+Rain06
+
+Trees
+×17 cedar, ×4 palm
+Bushes
+×13 camellia
+
+Rocks
+×2 regular, ×1 money
+Buried items
+×1 gyroid fragment
+
+Ground materials
+×5 tree branch, ×3 stone
+DIY recipe type
+snowflake seasonal
+
+This island is always experiencing a snow storm during winter and has snowflakes floating in the air, which can be caught using a net. The message bottle that appears on the beach contains a random recipe that uses snowflakes, but not ones with large snowflakes like the Frozen Series.
+
+The island can only be visited if the player has played the game after February 24 in the northern hemisphere, or August 24 in the southern hemisphere, from the date of their creation.
+
+Catchable creatures in Animal Crossing: New Horizons
+| Name | Icon | Sell price | Time | Total catches
+| Common butterfly | | 160 Bells | 4 AM – 7 PM | 0
+| Paper kite butterfly | | 1,000 Bells | 8 AM – 7 PM | 0
+| Emperor butterfly | | 4,000 Bells | 5 PM – 8 AM | 20
+| Rajah Brooke's birdwing | | 2,500 Bells | 8 AM – 5 PM | 20
+| Moth | | 130 Bells | 7 PM – 4 AM | 0
+| Wasp | | 2,500 Bells | All day | 0
+| Damselfly | | 500 Bells | All day | 0
+| Mole cricket | | 500 Bells | All day | 0
+| Tiger beetle | | Bells | All day | 20
+| Citrus long-horned beetle | | 350 Bells | All day | 0
+| Bagworm | | 600 Bells | All day | 0
+| Ant | | 80 Bells | All day | 0
+| Hermit crab | | 1,000 Bells | 7 PM – 8 AM | 0
+| Wharf roach | | 200 Bells | All day | 0
+| Fly | | 60 Bells | All day | 0
+| Pill bug | | 250 Bells | 11 PM – 4 PM | 0
+| Centipede | | 300 Bells | 4 PM – 11 PM | 0
+| Spider | | 600 Bells | 7 PM – 8 AM | 0
+| Tarantula | | 8,000 Bells | 7 PM – 4 AM | 0
+| Bitterling | | 900 Bells | All day | 0
+| Pale chub | | 200 Bells | 9 AM – 4 PM | 0
+| Crucian carp | | 160 Bells | All day | 0
+| Dace | | 240 Bells | 4 PM – 9 AM | 0
+| Carp | | 300 Bells | All day | 0
+| Koi | | 4,000 Bells | 4 PM – 9 AM | 20
+| Goldfish | | 1,300 Bells | All day | 0
+| Pop-eyed goldfish | | 1,300 Bells | 9 AM – 4 PM | 0
+| Ranchu goldfish | | 4,500 Bells | 9 AM – 4 PM | 20
+| Freshwater goby | | 400 Bells | 4 PM – 9 AM | 0
+| Bluegill | | 180 Bells | 9 AM – 4 PM | 0
+| Yellow perch | | 300 Bells | All day | 0
+| Black bass | | 400 Bells | All day | 0
+| Pond smelt | | 400 Bells | All day | 0
+| Stringfish | | 15,000 Bells | 4 PM – 9 AM | 100
+| Sturgeon | | 10,000 Bells | All day | 20
+| Sea butterfly | | 1,000 Bells | All day | 0
+| Blowfish | | 5,000 Bells | 9 PM – 4 AM | 20
+| Anchovy | | 200 Bells | 4 AM – 9 PM | 0
+| Horse mackerel | | 150 Bells | All day | 0
+| Sea bass | | 400 Bells | All day | 0
+| Red snapper | | 3,000 Bells | All day | 0
+| Dab | | 300 Bells | All day | 0
+| Olive flounder | | 800 Bells | All day | 0
+| Squid | | 500 Bells | All day | 0
+| Tuna | | 7,000 Bells | All day | 50
+| Blue marlin | | 10,000 Bells | All day | 50
+| Football fish | | 2,500 Bells | 4 PM – 9 AM | 20
+| Oarfish | | 9,000 Bells | All day | 50
+| Barreleye | | 15,000 Bells | 9 PM – 4 AM | 100
+| Seaweed | | 600 Bells | All day | 0
+| Sea cucumber | | 500 Bells | All day | 0
+| Sea pig | | 10,000 Bells | 4 PM – 9 AM | 80
+| Sea star | | 500 Bells | All day | 0
+| Sea anemone | | 500 Bells | All day | 0
+| Sea slug | | 600 Bells | All day | 0
+| Pearl oyster | | 2,800 Bells | All day | 20
+| Oyster | | 1,100 Bells | All day | 0
+| Scallop | | 1,200 Bells | All day | 5
+| Whelk | | 1,000 Bells | All day | 0
+| Octopus | | 1,200 Bells | All day | 0
+| Dungeness crab | | 1,900 Bells | All day | 20
+| Snow crab | | 6,000 Bells | All day | 40
+| Red king crab | | 8,000 Bells | All day | 80
+| Acorn barnacle | | 600 Bells | All day | 0
+| Sweet shrimp | | 1,400 Bells | 4 PM – 9 AM | 0
+| Mantis shrimp | | 2,500 Bells | 4 PM – 9 AM | 20
+| Venus' flower basket | | 5,000 Bells | All day | 40
+
+Includes data sourced from the Data Spreadsheet for Animal Crossing New Horizons, compiled and edited by 6480, noizhub, Ricky, chaiinchomp, saberslime, robotic_scarab, mollumisc, sunmarsh, kyrokey, obstinateRixatrix, jackiwi, Zalex, SuperHamster, kait, hyuum, Azarro, Czarcasm, cinnamon_swirlix, astronomyfortwo, Welcius, glowtopia, BriKun, Alyrei, dodocodes.com, StevieCoops, sneeze, Shiny190, TwistedPeach, LavaToaster, capstone, vmario, rocklamp, Alexis, Aeon, and PanchamBro.
+
+## References
+- ↑ 2.0.0 update ~ Kapp'n
+
+This page could be improved with the addition of images.
+
+You can help by uploading one or more images and including them on this page.
+Further details: Screenshots of money trees and Bell rocks on a boat tour island.
+| Gameplay elements
+
+| Player | Player; Mayor; Catalog; Catch quotes; Hairstyle; Passport; Pockets; Photo; Reaction; Reputation; Resident Representative; Skin tone; Tool; Town Pass Card |
+| Town | Town/island; Hemisphere; Amenities; Animal tracks; Rebuild the town; Acres; Objects; Public works projects; Town fund; Town initiative; Town ordinance; Lost and found; Group
+| Life | House; Happy Home Academy; Balloon; Event; Fêng shui; Home loan; Letter; Luck; NookPhone; Savings
+| Activities | Badges; Bug catching; Constellation; Designing; Fishing; Mystery Island Tour; Stalk Market; Swimming; Tour (Tortimer Island)
+| Character AI | Villager; Starting villager; Special character; Catchphrase; Compatibility; Conversation; Drama; Friendship; Hobbies; Nickname; Personality; Scrapbook Memory; Star sign
+| Minigames | NES games; Doubutsu no Mori e+: Doubutsu-tachi to Asobou!; Desert Island Escape; Animal Crossing Puzzle League
+| Currencies | Bells; Caps; Leaf Tickets; Leaf Tokens; Hotel Tickets; Medals; MEOW Coupons; Nook Miles; Play Coins; Poki; Vouchers
+| Vehicles | Bus; Camper; RV; Taxi; Train; Transportation
+| Cheating | Cheating device; Glitch; Gameplay modification; Seeds; Time travel
+| Other | Fourth Wall; NookLink; QR code; Reset; Secret Code; Transfer
+| Multiplayer • Situations • Category
+| Locations
+
+| World | Town/Island; Main Street; City; Slumber Island; Animal Island; Tortimer Island; Harv's Island; Mystery Islands; Boat tour; Archipelago |
+| Structures | Player's house; Attic; Villager houses; Bridge; Bulletin board; Plaza; Town Tree; Fountain; Incline; Lighthouse; Objects; Public works projects; Signpost; Windmill; Wishing well
+| Transit facilities | Airport; Bus stop; Checkpoint; Pier; Train station
+| Civic facilities | Campground; RV; Campsite; Dump; Museum; Observatory; The Roost; Police station; Post office; Reset Surveillance Center; Resident Services; Hotel (New Horizons); Town Hall
+| General store | Tom Nook's shop; Nook's Cranny; Nook 'n' Go; Nookway; Nookington's; T&T stores; Nookling Junction; T&T Mart; Super T&T; T.I.Y.; T&T Emporium
+| Merchants | Able Sisters; Auction house; Crazy Redd's; Fortune Shop; Garden Shop; GracieGrace; Jolly Redd's Treasure Trawler; Kicks; Museum Shop; Nook's Homes; Re-Tail; Shampoodle
+| Entertainment | Club LOL; Dream Suite; HH Showcase; Happy Room Academy; The Marquee; Photo booth
+| Spin-off and DLC locations
+| Facilities | Apparel shop; Café; Concert hall; Department store; Hospital; Hotel (Happy Home Designer); Office; Restaurant; School; Shop
+| Pocket Camp | Campsite; Cabin; Happy Homeroom; Market Place; Breezy Hollow; Lost Lure Creek; OK Motors; Saltwater Shores; Shovelstrike Quarry; Sunburst Island; Whistle Pass
+| Implied locations • Boondox • Category
+| Animal Crossing: New Horizons
+
+| DLC | Distributed items; Happy Home Paradise; Nintendo Switch 2 Edition |
+| New special characters | C.J.; Daisy Mae; Flick; Gullivarrr; Orville; Wilbur; List of special characters
+| New villagers | Audie; Cephalobot; Cyd; Dom; Ione; Judy; Marlo; Megan; Mineru; Petri; Quinn; Raymond; Reneigh; Sasha; Sherb; Shino; Tiansheng; Tulin; List of villagers
+| Locations | Able Sisters; Airport; Boat tour; Bulletin board; Campsite; Farway Museum; Happy Home Academy; Harv's Island; Hotel; Island; Jolly Redd's Treasure Trawler; Museum; Mystery Island Tour; Nook's Cranny; Player house; Resident Services; The Roost; Villager house
+| Geography, flora, & structures | Acre; Beach; Bridge; Flower; Incline; Pier; Plaza; Pond; River; Rock; Tree; Waterfall; Weed
+| Events | Nook Shopping seasonal event; Birthday; Bug-Off; Bunny Day; Countdown; Festivale; Fireworks Show; Fishing Tourney; Halloween; International Museum Day; Lunar New Year; May Day; Nature Day; New Year's Day; Setsubun; Shamrock Day; Toy Day; Turkey Day; Valentine's Day; Wedding Season
+| New gameplay elements | Critterpedia; DIY; DIY recipes; Hemisphere; Island Designer Construction Permit; Island Life 101; Nook Miles; NookPhone; Passport; Poki; Prologue; Rescue Service; Resident Representative; Slumber Island
+| Item lists | Furniture; Housewares; Miscellaneous; Wall-mounted; Ceiling decor; Wallpaper; Flooring; Rugs; Clothing; Tops; Bottoms; Dress-Up; Headwear; Shoes; Socks; Accessories; Bags; Umbrellas; Bugs; Fish; Sea creatures; Art; forgeries; Gyroids; Fossils; Tools and handheld items; Distributed items; Misc. items; All items
+| Other pages | Animal Crossing: New Horizons Island Transfer Tool; Island backup; NookLink; Nintendo Switch; Prerelease and unused content; Animal Crossing: New Horizons Aquarium Tour
+| Related media | Atsumare Dōbutsu no Mori: Original Soundtrack; Atsumare Dōbutsu no Mori: Original Soundtrack 2; Atsumare Dōbutsu no Mori: Totakeke Music Instrumental Selection; NookTails; Assemble! Animal Crossing: News from the Carefree Island; Animal Crossing: New Horizons - Deserted Island Diary; Atsumare Doubutsu no Mori: Minna to Tsukuru Shima Seikatsu; Animal Crossing: The Bestest Island; Putchigumi Besuto! Atsumare Doubutsu no Mori: Fuwafuwa Shima
+| Update history
+
+| | 1.1
+| | 1.2
+| | 1.3
+| | 1.4
+| | 1.5
+| | 1.6
+| | 1.7
+| | 1.8
+| | 1.9
+| | 1.10
+| | 1.11
+| | 2.0
+| | 3.0
+| Category
+
+Retrieved from "https://nookipedia.com/w/index.php?title=Boat_tour&oldid=1219551"

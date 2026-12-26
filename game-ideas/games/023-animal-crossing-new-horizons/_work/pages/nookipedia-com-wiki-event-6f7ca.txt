@@ -1,0 +1,197 @@
+ADDRESS: https://nookipedia.com/wiki/Event
+READ ON: 2026-12-25
+
+# Event - Animal Crossing Wiki - Nookipedia
+
+From top to bottom: Halloween, Turkey Day, and Toy Day, three major events in the Animal Crossing series.
+
+In the Animal Crossing series, events are occasions that differ from the standard gameplay experience and usually offer unique items. Events are often based on real-world holidays (often with a different name), and they are hosted by special characters. They can occur as often as four times a year or as rare as once every four years and are usually announced in the bulletin board, town hall, or Resident Services.
+
+In games prior to Animal Crossing: New Horizons, many minor events occur throughout the year, where a special item is received by talking to a character. Additionally, in all games, larger events, such as Halloween and Toy Day, occur more rarely and feature a unique character and a quest that can result in receiving items in a series of special furniture.
+
+Attending events is optional, but some are triggered upon launching the game, when a special character asks the player to come with them for a brief moment.
+
+## Contents
+- 1 Appearances
+- 1.1 In the first-generation games
+- 1.2 In Wild World
+- 1.3 In City Folk
+- 1.4 In New Leaf
+- 1.5 In New Horizons
+- 1.6 In Pocket Camp
+- 2 Supported years
+- 3 Notes
+- 4 References
+
+## Appearances
+
+### In the first-generation games
+
+See also: Events in Doubutsu no Mori and Dòngwù Sēnlín, Events in Doubutsu no Mori+, and Events in Animal Crossing and Doubutsu no Mori e+
+
+Doubutsu no Mori features relatively few events compared to its Nintendo GameCube port, but includes major ones such as Halloween and Toy Day. Doubutsu no Mori+ adds several minor events, and the international versions replace many of the Japan-inspired events with new ones that would be more familiar to North American players, such as Groundhog Day and Labor Day. One major event, the Harvest Festival, is exclusive to international versions.
+
+Most minor events in Animal Crossing are set up the same, with Tortimer appearing near the wishing well and giving the player an item themed around that event if spoken to, as well as offering some unique dialogue for each event.
+
+### In Wild World
+
+See also: Events in Wild World
+
+Animal Crossing: Wild World removes all holiday-based events from the previous game (with the exception of the Countdown and New Year's Day) in favor of unique events like Yay Day, La-Di-Day, and Bright Nights. According to series creator Katsuya Eguchi, this was because after the lengthy North American and European localizations for Animal Crossing, the developers set out to remove region-specific events from the game to make the game understood worldwide.
+
+### In City Folk
+
+See also: Events in City Folk
+
+Animal Crossing: City Folk brings back many of the holiday-based events from Animal Crossing while adding some, including several minor events and two new major events: Bunny Day and Festivale. Additionally, City Folk features region-exclusive events for North America, Europe, Japan, and Korea that can only be experienced if the player is in a town from a copy of the game from one of those regions.
+
+The minor events in City Folk work mostly the same as in Animal Crossing, with Tortimer telling the player about the event and giving them an exclusive item, though he is now located outside town hall.
+
+### In New Leaf
+
+See also: Events in New Leaf
+
+Animal Crossing: New Leaf's events are mostly the same as in Animal Crossing: City Folk, with some minor events being added, as well as one major one: April Fool's Day. Minor events are celebrated in the event plaza, where Isabelle will tell the player about the event and give them an exclusive item; sometimes, there is also a cardboard cutout in the plaza where the player can pose for a screenshot. Region-exclusive events return from City Folk.
+
+New Leaf's Welcome amiibo update adds one new event, the Town Anniversary, which is celebrated on the anniversary of the mayor moving to town.
+
+### In New Horizons
+
+See also: Events in New Horizons
+
+Animal Crossing: New Horizons, unlike previous games, did not have any events at release, with the exception of Fishing Tourneys, Bug-Offs, and the Countdown. Several events were subsequently added via updates, including Bunny Day, Nature Day, May Day, International Museum Day, Wedding Season, Halloween, Turkey Day, Toy Day, and Festivale. Several of the events do not take place on a single day, but rather across several weeks or a month. Minor events do not return from previous games, though some real-world events are celebrated through Nook Shopping, where the player can purchase an event-themed item for a set period of time.
+
+### In Pocket Camp
+
+This section is a stub. You can help by expanding it.
+
+## Supported years
+
+Each game has a minimum and maximum date supported by the in-game clock. After the time passes 11:59 PM on the latest supported date, the game will typically reset to an earlier date. In New Horizons, the date will progress but the game will display an error message upon reloading. After the latest possible date passes in real-world time, players can no longer experience in-game events in sync with the real-world date (nor obtain the New Year's shirt in City Folk depicting numbers of the current real-world year). Setting the date back 28 years from the current date will, however, approximate the same calendar sequence for the year, with the potential exception of lunar events.
+| Game | Earliest date | Latest date | Date after reset
+| Doubutsu no Mori Doubutsu no Mori+ Animal Crossing Doubutsu no Mori e+ Dòngwù Sēnlín | January 1, 2001[nb 1] | December 31, 2030 | January 1, 2030
+| Wild World | January 1, 2000 | December 31, 2099 | January 1, 2000
+| City Folk | January 1, 2000 | December 31, 2035 | January 1, 2000
+| New Leaf | January 1, 2012 | December 31, 2050 | January 1, 2012
+| New Horizons | January 1, 2000 | December 31, 2060 | Does not reset[nb 2]
+
+## Notes
+- ↑ The earliest year that can be set for the in-game clock in the first generation games is 2001, though they internally support the year 2000.
+- ↑ Although the clock continues past this date, an error message is shown that the date is unsupported and that the system clock should be changed to a date between January 1, 2000, and December 31, 2060.
+
+## References
+- ↑ Wired Staff (April 7, 2006). "Interview: The Wild World of Katsuya Eguchi". Wired. Retrieved November 11, 2020.
+| Events
+
+| Characters | Blanca; C.J.; Chip; Copper; DJ KK; Flick; Franklin; Jack; Jingle; Katrina; K.K. Slider; Leif; Lloid; Lottie; Isabelle; Nat; Pavé; Redd; Rover; Tom Nook; Tortimer; Zipper T. Bunny
+| Events by month | January; February; March; April; May; June; July; August; September; October; November; December
+| Events by game | Doubutsu no Mori; Animal Crossing; Wild World; City Folk; New Leaf; New Horizons; Pocket Camp
+| Major holidays
+
+| | New Year's Day
+| | Festivale
+| | Bunny Day
+| | Halloween
+| | Turkey Day
+| | Toy Day
+| | Countdown
+| International observences
+
+| | April Fool's Day
+| | Explorer's Day
+| | Father's Day
+| | Founder's Day
+| | Graduation Day
+| | Groundhog Day
+| | Hometown Day
+| | Labor Day
+| | Leap Day
+| | May Day
+| | Mayor's Day
+| | Mother's Day
+| | International Museum Day
+| | Nature Day
+| | Spring Cleaning
+| | Officer's Day
+| | Snow Day
+| | Valentine's Day
+| | Weeding Day
+| Regional observences
+
+| | Adulthood Day
+| | Autumn Day
+| | Bean Day
+| | Children's Day
+| | Chuseok
+| | Daeboreum
+| | Fresh Verdure Day
+| | Garbage Memorial Day
+| | Hinamatsuri
+| | Jinjitsu
+| | Lunar New Year
+| | Marine Day
+| | Naughty or Nice Day
+| | Night of the Thirteenth Moon
+| | Obon
+| | Shamrock Day
+| | Spring Day
+| | Starcrossed Day
+| | Summer Solstice
+| | Teacher's Day
+| | Tree Day
+| | Winter Day
+| | Winter Solstice
+| Competitions
+
+| | Bug-Off
+| | Bright Nights
+| | Fishing Tourney
+| | Flower Fest
+| | La-Di-Day
+| | Sports Fair
+| Seasonal
+
+| | Acorn Festival
+| | Autumn Moon
+| | Camping Season
+| | Cherry Blossom Festival
+| | Festive Season
+| | Fireworks Show
+| | Flea Market
+| | Group stretching
+| | Meteor Shower
+| | Nook Friday
+| | Wedding Season
+| | Yay Day
+| Recurring
+
+| | Birthday
+| | Live performance
+| | Music festival
+| | One Day Sale
+| | Raffle
+| | Spotlight Sale
+| | Town Anniversary
+| Pocket Camp monthly events
+
+| | Event Fortune Cookie
+| | Fishing Tourney
+| | Garden Event
+| | Lottie Classes
+| | Scavenger Hunt
+| Nook Shopping seasonal events • Situations • Category
+| Gameplay elements
+
+| Player | Player; Mayor; Catalog; Catch quotes; Hairstyle; Passport; Pockets; Photo; Reaction; Reputation; Resident Representative; Skin tone; Tool; Town Pass Card |
+| Town | Town/island; Hemisphere; Amenities; Animal tracks; Rebuild the town; Acres; Objects; Public works projects; Town fund; Town initiative; Town ordinance; Lost and found; Group
+| Life | House; Happy Home Academy; Balloon; Event; Fêng shui; Home loan; Letter; Luck; NookPhone; Savings
+| Activities | Badges; Bug catching; Constellation; Designing; Fishing; Mystery Island Tour; Stalk Market; Swimming; Tour (Tortimer Island)
+| Character AI | Villager; Starting villager; Special character; Catchphrase; Compatibility; Conversation; Drama; Friendship; Hobbies; Nickname; Personality; Scrapbook Memory; Star sign
+| Minigames | NES games; Doubutsu no Mori e+: Doubutsu-tachi to Asobou!; Desert Island Escape; Animal Crossing Puzzle League
+| Currencies | Bells; Caps; Leaf Tickets; Leaf Tokens; Hotel Tickets; Medals; MEOW Coupons; Nook Miles; Play Coins; Poki; Vouchers
+| Vehicles | Bus; Camper; RV; Taxi; Train; Transportation
+| Cheating | Cheating device; Glitch; Gameplay modification; Seeds; Time travel
+| Other | Fourth Wall; NookLink; QR code; Reset; Secret Code; Transfer
+| Multiplayer • Situations • Category
+
+Retrieved from "https://nookipedia.com/w/index.php?title=Event&oldid=1226888"

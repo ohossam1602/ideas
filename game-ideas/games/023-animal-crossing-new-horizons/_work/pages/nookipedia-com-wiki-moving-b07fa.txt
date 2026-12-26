@@ -1,0 +1,329 @@
+ADDRESS: https://nookipedia.com/wiki/Moving
+READ ON: 2026-12-25
+
+# Moving - Animal Crossing Wiki - Nookipedia
+
+Snooty preparing to unpack in New Horizons
+
+Moving is the process of a villager moving in or out of the player's town in the Animal Crossing series. Whenever there is an available space in the player's town, a villager will move in. After a while, villagers start to move out.
+
+Prior to Animal Crossing: New Horizons, a villager may move away without notice. In Animal Crossing: New Horizons, a villager will ask the player first before moving away. In games after Doubutsu no Mori e+, villagers will be seen in their house if they are moving in or out of the town. Their furniture is replaced with cardboard boxes. Each game has various methods of determining who will move out and who will move in, as well as the player's ability to influence whether a villager will move out or stay.
+
+## Contents
+- 1 In the first-generation games
+- 1.1 Moving in
+- 1.1.1 In Doubutsu no Mori e+
+- 1.2 Moving out
+- 1.2.1 In Doubutsu no Mori e+
+- 1.3 Moving between towns
+- 2 In Wild World
+- 2.1 Moving in
+- 2.2 Moving out
+- 3 In City Folk
+- 3.1 Moving in
+- 3.2 Moving out
+- 4 In New Leaf
+- 4.1 Moving in
+- 4.1.1 Campsite
+- 4.1.2 amiibo
+- 4.1.3 From other towns
+- 4.1.3.1 Invitation
+- 4.1.3.2 StreetPass
+- 4.1.4 amiibo
+- 4.2 Moving out
+- 5 In New Horizons
+- 5.1 Villagers
+- 5.1.1 Moving in
+- 5.1.1.1 Initial move-ins
+- 5.1.1.2 Building the campsite
+- 5.1.1.3 Assigned plots
+- 5.1.1.4 Methods of inviting villagers
+- 5.1.1.4.1 amiibo
+- 5.1.1.4.2 Mystery Tours
+- 5.1.1.4.3 Other players' islands
+- 5.1.2 Moving out
+- 5.1.2.1 Natural move-outs
+- 5.1.2.2 Campsite move-outs
+- 5.2 Residents
+- 5.2.1 Unique effects
+- 6 Trivia
+- 7 Notes
+
+## In the first-generation games
+
+In every first-generation Animal Crossing game, each town starts with six villagers, one of each personality type. There is a maximum of 15 villagers in a town.
+
+The events of villagers moving in and out occur exclusively during the orange-text loading screens. As a result, there is no unpacking or packing up event for the player to witness. Villager houses simply appear and disappear.
+
+### Moving in
+
+Once the first player has settled into their house at the beginning of the game, new villagers will begin to "naturally" move into the town.
+
+There is a chance for a new villager to move in each time the player's town is loaded, after the player chooses their name at the game load screen. Several criteria must be met:
+- At least 24 hours must have passed since the last villager moved in.
+- The chosen player must have spoken to all the villagers currently living in the town.
+- A random chance based on the town's Field Rank. This has a 40% chance of succeeding at the lowest Field Rank and a 100% chance at the highest.
+
+The game tries to select a new villager of the personality type the town has seen the least, including both current and past residents. If the personalities of all current and past villagers are equally represented, then past villagers are ignored and only the personalities of current villagers are considered. If there is no least-represented personality among the current villagers, then the new villager can be from any personality group. Villagers who have never lived in the town before are prioritized over villagers who previously lived in the town. Once a villager moves out, they cannot move back in naturally until all 218[nb 1] villagers have lived in the town at least once.
+
+Certain villagers cannot be starting villagers in the player's town, instead having to move in later. These include all anteaters, kangaroos, and ostriches, as well as Coco, Genji, Kabuki, Lucky, Octavian, Ribbot, Rizzo, Snake, Stinky, Tiara, Velma, and Woolio.
+
+#### In Doubutsu no Mori e+
+
+In Doubutsu no Mori e+, villagers can also move to town if their e-Reader card is scanned at the wishing well. For the 60 new villagers in Doubutsu no Mori e+, this is the only way for them to move to town.
+
+### Moving out
+
+Once the maximum of 15 villagers is reached, villagers will begin to "naturally" move out at regular intervals to make room for new villagers. Unlike in later games, villagers do not let the player know they are leaving, and they do not pack up. When a villager moves out, they send the player a goodbye letter.
+
+When the town is loaded, a villager will move out if at least 10 days have elapsed since the last villager moved out. When selecting the moving villager, the game chooses a villager who meets the following criteria:
+- The villager who has met the fewest players.
+- If all villagers have met the same number of players, the villager who has had the fewest letters sent to them by players is chosen.
+- If all villagers have received the same number of letters, the villager who has lived in the fewest towns is chosen.
+- If all villagers have lived in the same number of towns, the villager whose personality is the most abundant in the town is chosen.
+- If all personalities have equal distribution in the town (which is not possible with six personalities and 15 villagers), a villager is chosen completely at random.
+
+Each time a villager moves out in this fashion, a new villager instantly moves in, during the game load screen.
+
+#### In Doubutsu no Mori e+
+
+In Doubutsu no Mori e+, the method of determining who moves out naturally is different from Animal Crossing. The game initially chooses the villager who has gone the longest without speaking to a player; if the length is the same between all villagers, a random villager from the town's most populous personality type is chosen; if all personality types are equal, the villager with the lowest friendship between all players is chosen; if all villagers have the same friendship between all players, a random villager is chosen.
+
+If a villager is invited to move in via their e-Reader card while there are 15 villagers living in town, one will move out to make room using the same checks as if they were to naturally move out.
+
+### Moving between towns
+
+Olivia recalling a player from her previous town
+
+When the player uses the train to visit a town on another Memory Card, one of the player's villagers is guaranteed to move out. The game chooses a villager who meets the following criteria:
+- A random villager who has spoken to all players.
+- If no villagers have spoken to every player, then a random villager who has spoken to at least one player is chosen.
+- If no villagers have spoken to any player, then a villager is chosen completely at random.
+
+When speaking to the chosen villager, they have a chance of telling the player that they are thinking of moving out, giving them a chance to ask them to stay. If the player asks them to stay, another villager from the same group (as listed above) is chosen. If they do not ask them to stay, that villager moves out, but only when the player visits another town.
+
+The villager who moves out may then move into the visited town, but only if a player from the visited town uses the train to visit the initial town. This event bypasses the restrictions placed on moving in new villagers naturally.
+
+Villagers who move from one Memory Card to another retain certain memories of their life in their previous town. This includes the name of the town, the names of the town's four player characters, and the town's tune. When spoken to, these villagers may occasionally mention the name of one of their past town's players, express their good friendship together, sing their past town tune, and lament about losing touch with that player.
+
+Within 60 days of moving out, a villager who moved between towns can show up in their original town as a visitor. They will appear in a random acre from 6 AM to 12 AM on weekdays, 6 AM to 7 PM on Saturdays, and 2 PM to 12 AM on Sundays. They cannot appear if Gulliver is visiting or Tortimer is visiting to build a bridge. After being spoken to once, the villager never appears again for that player. After speaking to all players in the town, the villager leaves town.
+
+## In Wild World
+
+In Animal Crossing: Wild World, each town starts with three villagers. Over time, more move in until the maximum of eight is reached.
+
+### Moving in
+
+When a villager moves out, their house is removed and a random new villager moves over a signpost within seven days.
+
+Certain villagers cannot be starting villagers in the player's town, instead having to move in later. These include all anteaters, kangaroos, octopuses, ostriches, as well as Agent S, Big Top, Boone, Bud, Caroline, Coco, Drift, Genji, Jitters, Kabuki, Kid Cat, Lucky, Maelle, Ribbot, Roscoe, Rowan, and Snake.
+
+The six monkey villagers—Champ, Elise, Monty, Nana, Simon, and Tammi—can only move in after being distributed from DS Download Stations via Tag Mode. This was the only way for them to move to the player's town. When received by the game, the villager instantly moved in and a Note in a Bottle containing a message from Katrina; if there were already eight villagers in the player's town, the villager would be added to a queue and would move in when another one moves out.
+
+### Moving out
+
+Once the maximum of eight villagers is reached, a random villager who is in-between hobbies[clarification needed] will pack up their furniture in boxes. During this time, the player can ask them not to move, which may convince them to stay. Otherwise, the next day, the villager will move out and send a goodbye letter to the player.
+
+When a villager moves out, they are added to an internal one-villager queue where they can move to other another player's town via multiplayer.
+
+Tangy introducing herself after moving in
+
+Dotty letting the player know that she's going to move out
+
+Stitches letting the player know by mail that he has since moved out
+
+## In City Folk
+
+Friga preparing to move out in Animal Crossing: City Folk
+
+In Animal Crossing: City Folk, each town starts with six villagers—one of each personality type. Over time, more move in until the maximum of ten is reached.
+
+### Moving in
+
+The seventh, eighth, and ninth villagers move in over the next three days, and the tenth and final villager moves in up to a week after the ninth. When a villager moves out, their house is removed and a villager with a personality the town lacks or has the least of moves over a signpost within seven days.
+
+Certain villagers cannot be starting villagers in the player's town, instead having to move in later. These include all anteaters (with the exception of Antonio), kangaroos, monkeys, and octopuses, as well as Agent S, Ankha, Big Top, Coco, Genji, Gigi, Kabuki, Kid Cat, Knox, Lucky, Marcel, Ribbot, Snake, Sterling, and Stinky.
+
+### Moving out
+
+Once the maximum of 10 villagers is reached, a villager will approach the player and ask them if they should move out.[nb 2] If they are not persuaded to stay, they will pack the furniture in boxes five days later and move out two days after that, and then they will send the player a goodbye letter.
+
+When a villager moves out, they are added to an internal one-villager queue where they could move to another player's town via Nintendo Wi-Fi Connection or WiiConnect24 before the services' discontinuations in 2013 and 2014, respectively.
+
+## In New Leaf
+
+In Animal Crossing: New Leaf, each town starts with five villagers, which can be any personality except smug and big sister. When a villager moves out, their house is removed. Up to ten villagers can be in the player's town.
+
+### Moving in
+
+Random moving may only occur if less than nine villagers are in the player's town. A villager with a personality the town lacks or has the least of moves in at a random location within seven days.
+
+A tenth villager can move in through the below methods.
+
+#### Campsite
+
+Once the campsite is built, villagers will appear occasionally there, where they can be invited to move in after the player wins a game with them.
+
+#### amiibo
+
+In the Welcome amiibo update, the player can scan a villager's amiibo card or corresponding amiibo figure to have them move in. This is the only way for the villagers added in the update to move in.
+
+#### From other towns
+
+Villagers invited from another town mention information from their old home, such as its name and the town tune.
+
+##### Invitation
+
+If a villager in another player's town is moving out, the player can persuade them to move to their town if there are fewer than ten villagers already living in town.
+
+##### StreetPass
+
+Villagers who recently moved out of another player's town and were not invited by any other player can move to the player's town when visiting or when passing by them via StreetPass.
+
+#### amiibo
+
+In the Welcome amiibo update, the player can scan a villager's amiibo card or corresponding amiibo figure to have them move in. This is the only way for the villagers added in the update to move in.
+
+### Moving out
+
+Villagers can decide to move out once nine villagers live in the player's town. On the day they've decided to move, the moving villager packs up after a set number of days (ten days in Welcome amiibo, five prior to the update) after this decision.
+
+During this moving out period, other villagers may mention that the villager wants to move out during conversations. The villager may also approach the player to tell them they are moving, or bring up that they are moving when spoken to. During these mentions of moving from the villager, the player can select a dialogue option to ask the villager to stay, which will always cause them to cancel their move out. A villager cannot be requested to stay after they've begun packing up, and their house will disappear the day after.
+
+Once a villager moves out, they are added to a pool of 16 villagers that can appear on Main Street and cannot move back in. After this pool reaches 16, the oldest villagers are removed from it and can move in again. Amiibo cards ignore the restriction on moving in again.
+
+Asking a villager to move into their town
+
+A plot reserved for a villager who will be moving in the following day
+
+A villager moving in who has yet to unpack
+
+A villager introducing themselves, if they have yet to when they moved in
+
+A villager expressing his intent to leave
+
+A villager about to move out who has already packed his belongings
+
+A goodbye letter from a villager
+
+## In New Horizons
+
+### Villagers
+
+In Animal Crossing: New Horizons, two villagers—one jock and one big sister—move to the deserted island with the player, and there is a maximum of ten villagers.
+
+#### Moving in
+
+##### Initial move-ins
+
+The player can use Nook Miles Tickets to go on Mystery Tours where they can be invited to the player's island. At that time, only lazy, normal, and peppy villagers appear on Mystery Island Tours. Once a villager is invited, villagers of that personality can no longer appear at this time (they will later in the game).
+
+After the player meets certain requirements, Tom Nook gives the Resident Representative three Housing Kits and a list of requested furniture for each. Once the Housing Kits are placed, the requested furniture must be placed around the plot or in the submission box in front of the plot.
+
+After the player placed the Housing Kits, villagers can now move to their island. If the player invited villagers before they placed the housing kits, those villagers will move to the player's island. If the player does not invite three villagers from Mystery Island Tours before providing the plots' requested furniture, a random villager will move in once per day in the order of the house plot number.
+
+The first house plot is always claimed by a lazy villager, the second a peppy villager, and the third a normal villager. (This is the number on the plot not the order they move in.)
+
+Each of the initial five villager houses has an interior based on the villager's personality rather than the villager's unique interior. All subsequent villagers will have their unique interior.
+
+##### Building the campsite
+
+After the campsite is built, a smug villager appears in it the next day. If this villager is not invited to move in, they will occupy the campsite indefinitely until invited to move in.
+
+##### Assigned plots
+
+Once a plot is placed for the campsite villager, the Resident Representative gains the ability to purchase Housing Kits for 10,000 Bells each. Up to ten houses can be on the player's island. If there is an empty house plot and a villager is not invited via one of the four methods detailed below, a random villager of a personality the island is lacking will move in each day. Each move-in until all ten plots are first filled will reward the Resident Representative with 1,000 Nook Miles.
+
+##### Methods of inviting villagers
+
+After the initial campsite visitor moves in, villagers will appear occasionally at the campsite, where they can be invited to move in after the player wins a game with them. If there are ten villagers living on the island, the camper will choose a random resident to replace, and the player can choose to accept or reject them. The chosen resident will be locked until the villager leaves the campsite.
+
+###### amiibo
+
+If a villager's amiibo card is scanned at the Nook Stop in Resident Services, they will instantly appear at the campsite. When spoken to, the villager will ask the player to craft them an item. If the player brings the requested item, then invites them again on two other days[nb 3] and brings them their requested items, they ask the player if they should move in. If there are ten villagers living on the island, the player can choose a resident for the camper to replace.
+
+Inviting via amiibo is the only way for the collaboration villagers like Étoile or Tulin to move to the player's island.
+
+###### Mystery Tours
+
+If there is an open house plot, villagers will appear on Mystery Tours. The villager that appears is randomly chosen; the game first selects a species, then a villager of that species. If the villager is not invited to move in, another random one will appear on each visit. Only one villager can be invited to move to the player's island per day, even if there are multiple open house plots.
+
+###### Other players' islands
+
+If a villager on another player's island is moving out, the player can persuade them to move to their island if there is an open house plot. After the third conversation with the moving villager, they will call up the player's Resident Services and purchase an open plot.
+
+#### Moving out
+
+##### Natural move-outs
+
+Once there are six villagers living on the player's island, the villager with the lowest friendship among all players will ask to move out. When a villager wants to move out, a thought bubble appears above their head and they ask the player if they should move. If the player lets them move, they will pack up their belongings the next day and move out the day after. If the player does not interact with the villager with the thought bubble that day, the thought bubble can transfer to another villager.
+
+Once a villager moves out, more villagers cannot ask to move out for 15 days, and if a villager asks to move out but stays, more villagers cannot ask to move out for five days. During a time when villagers can move out, the chance of one asking is higher if there are more villagers, and it increases by 1% each day no villager asks up to a maximum of 30%.
+
+A villager cannot ask to move out if they were the last to move in, the last to ask to move out, have a birthday in the next seven days, or are in the process of relocating their house.
+
+##### Campsite move-outs
+
+If the player invites a standard campsite villager to move in while there are already 10 residents, a random villager will be chosen to move out to make room for them; if the player invites a villager via amiibo, they can select the villager to move out. If the camper is invited to move in, the chosen villager will pack up their belongings immediately, and they will move out the next day.
+
+Peewee at the campsite
+
+Whitney suggesting that somebody move out for her
+
+Margie being invited to the campsite via her amiibo card
+
+Nana being invited to move to the player's island on a Mystery Tour
+
+### Residents
+
+This article or section is actively in the process of development or reworking.
+
+You are welcome to assist by editing it as well, though content may change rapidly as it is worked on by users. If no changes have been made in several days, please remove this template.
+
+Moving a player requires a second Nintendo Switch system and a second copy of Animal Crossing: New Horizons. They must also not be the Resident Representative of the island they are planning to move out from. If the Resident Representative chooses to move another player, that player must also not have a linked Nintendo Account.
+
+To begin the moving process for a resident, the player must go to Tom Nook from the title screen on their initial system and copy and ask to move out of the island. If the player or the player that they want to move meets the requirements, Tom Nook asks them to start the process on their second system with their second copy, by asking Timmy & Tommy that they are moving. Upon the completion of the moving process, the player character is deleted on the initial system, and moved to the second system. Upon landing on their new island, Tom Nook will meet the player in front of Resident Services and provides the player a moving kit for their house placement. If the player has not started on a new save file for New Horizons however, the player will have to go through the entire opening act for their first day of the island, only provided a tent as with the other residents. Once the player finishes the process, Tom Nook will instantly upgrade the tent to their own house. Regardless of how they are transferred, they will not be forced to pay the moving bill as they had already paid so on the initial island.
+
+#### Unique effects
+
+Moving a resident to a new island save causes unique effects for the new island.
+- If the player had moved from an island that had access to the Island Designer app, they are allowed to use the app immediately to terraform the island, all without having to do the prologue itself. Permits will also be available from the Nook Stop if they had not obtained them beforehand.
+- The player is allowed to use the airport immediately without waiting a day or so later. This includes flying to other player's islands or going on Mystery Tours for villagers.
+- While the player can carry their clothing, including wet suits, they are unable to swim during the opening act and their inventory that they had before moving will be inaccessible until after the player finishes their first day.
+- They are also unable to use any reactions they had learned until the game syncs up to real time.
+- Moving a player between hemispheres can affect the dates for obtaining certain seasonal Nook Miles goals, as well as making certain boat tours accessible due to how the mechanic works.
+- For example, moving a player created on February 3 during winter in the northern hemisphere to a southern hemisphere island after February 28/29 but before August 31 means that after unlocking Kapp'n's boat tours, the player has the chance to arrive at Kapp'n's Sunny-Shores Tour even if they never encountered summer by that point.
+
+There are also other effects that can occur from moving the player.
+- Donations that the moved player did for the museum may have their names erased and be credited as an anonymous donor.
+- Any quest items or other temporary items will be removed from the player's inventory upon moving.
+- Villagers who lived on the initial island may wrongly assume they had moved out of the moved player's island, due to dialogue logic not accounting for the resident transfer system.
+- The Island Newspaper app on NookLink may erase the moved player character from the majority of its articles.
+
+## Trivia
+- In Animal Crossing: New Horizons, it is possible for two villagers to simultaneously move out. This can be done when the town has 10 residents and one of the villagers randomly decides to move out of town, and then the following day, a villager camps at the campsite and chooses a random villager to move out. This has been known to cause a glitch where one villager is packing up to leave indefinitely, until they are forced out via amiibo or another random camper.
+- In Animal Crossing: New Horizons, if a villager who previously lived in the player's town is invited via their amiibo card to The Roost, or is a tourist in the hotel, they will recognize the player and sometimes reminisce about when they lived in the town.
+
+## Notes
+- ↑ 216 in Doubutsu no Mori and Dòngwù Sēnlín.
+- ↑ Villagers cannot inform the player about them moving out during certain events or while a favor is being done for them.
+- ↑ The days do not have to be consecutive.
+
+This page could be improved with the addition of images.
+
+You can help by uploading one or more images and including them on this page.
+
+This article requires attention to improve its quality.
+
+Please help improve this article if you can; the talk page may contain suggestions.The specific needs are:
+- Expand intro
+- Verify and expand Wild World, City Folk, and New Leaf info
+| Situations
+
+| Activities | Approval rating; Fashion check; Group stretching; Part-time job; Petition; Snowball |
+| Quests | Ball; Favor; Hide-and-seek; Lost item; Time capsule; Tortimer's Lighthouse Request; Trading game; Treasure hunt
+| Villager scenarios | Birthday; Moving; Sickness; Visit
+| Other | Drama; New day; Spotlight item
+| Category
+
+Retrieved from "https://nookipedia.com/w/index.php?title=Moving&oldid=1255103"

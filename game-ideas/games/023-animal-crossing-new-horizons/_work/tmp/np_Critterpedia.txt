@@ -1,0 +1,42 @@
+     ?  og:image  ->  https://dodo.ac/np/images/0/0e/Menu_Critterpedia_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Menu_Critterpedia_NH_Icon.png
+    30  -  ->  https://dodo.ac/np/images/a/a6/Bugs_NH_Nook_Miles_Icon.png
+    18  -  ->  https://dodo.ac/np/images/b/b2/Nook_Miles_NH_Icon_Cropped.png
+    30  -  ->  https://dodo.ac/np/images/8/83/Fish_NH_Nook_Miles_Icon.png
+    30  -  ->  https://dodo.ac/np/images/3/31/Sea_Creatures_NH_Nook_Miles_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Menu_Critterpedia_(Pre_1.3.0)_NH_Icon.png
+   120  The Critterpedia app icon prior to version 1.3.0  ->  https://dodo.ac/np/images/d/d0/Menu_Critterpedia_%28Pre_1.3.0%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Bug_Critterpedia.png
+   120  The insect page in New Horizons.  ->  https://dodo.ac/np/images/f/f4/NH_Bug_Critterpedia.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Fish_Critterpedia.png
+   120  The fish page in New Horizons.  ->  https://dodo.ac/np/images/5/55/NH_Fish_Critterpedia.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Diving_Critterpedia.png
+   120  The sea creature page in New Horizons, added in the 1.3.0 Free Summer Update (Wave 1).  ->  https://dodo.ac/np/images/b/b2/NH_Diving_Critterpedia.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Bug_Critterpedia_Picture.png
+   120  The bug page in "Display Pictures" mode in New Horizons.  ->  https://dodo.ac/np/images/b/b3/NH_Bug_Critterpedia_Picture.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Fish_Critterpedia_Picture.png
+   120  The fish page in "Display Pictures" mode in New Horizons.  ->  https://dodo.ac/np/images/d/db/NH_Fish_Critterpedia_Picture.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Diving_Critterpedia_Picture.png
+   120  The sea creatures page in "Display Pictures" mode in New Horizons.  ->  https://dodo.ac/np/images/8/80/NH_Diving_Critterpedia_Picture.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Critterpedia_Emperor_Butterfly.jpg
+   120  The details view of the emperor butterfly in New Horizons.  ->  https://dodo.ac/np/images/d/d3/NH_Critterpedia_Emperor_Butterfly.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Critterpedia_Tadpole.jpg
+   120  The details view of the tadpole in New Horizons.  ->  https://dodo.ac/np/images/a/ac/NH_Critterpedia_Tadpole.jpg
+    60  -  ->  https://dodo.ac/np/images/d/dd/Player_1_NH.png
+   150  -  ->  https://dodo.ac/np/images/5/52/NH_Logo_English.png
+    20  -  ->  https://dodo.ac/np/images/3/3a/Zipper_NH_Character_Icon.png
+    20  -  ->  https://dodo.ac/np/images/2/25/Leif_NH_Character_Icon.png
+    20  -  ->  https://dodo.ac/np/images/6/67/Pascal_NH_Character_Icon.png
+    20  -  ->  https://dodo.ac/np/images/7/75/Luna_NH_Character_Icon.png
+    20  -  ->  https://dodo.ac/np/images/b/b0/Jack_NH_Character_Icon.png
+    20  -  ->  https://dodo.ac/np/images/b/b1/Jingle_NH_Character_Icon.png
+    20  -  ->  https://dodo.ac/np/images/3/39/Pav%C3%A9_NH_Character_Icon.png
+    20  -  ->  https://dodo.ac/np/images/1/18/Super_Mushroom_NH_Icon.png
+    20  -  ->  https://dodo.ac/np/images/b/bc/Rilla_NH_Villager_Icon.png
+    20  -  ->  https://dodo.ac/np/images/e/ec/Rover%27s_Photo_%28Natural_Wood%29_NH_Icon.png
+    20  -  ->  https://dodo.ac/np/images/5/5c/Boba_NH_Inv_Icon.png
+    20  -  ->  https://dodo.ac/np/images/3/3b/Brewster_NH_Character_Icon.png
+    20  -  ->  https://dodo.ac/np/images/d/d5/Kapp%27n_%28Hotel%29_NH_Character_Icon.png
+    88  Creative Commons Attribution-ShareAlike 4.0 International  ->  https://dodo.ac/np/images/cc-by-sa.png
+    88  Powered by MediaWiki  ->  https://dodo.ac/np/images/poweredby_mediawiki.png
+[41 pictures; fetch good ones with: gm add NNN https://nookipedia.com/wiki/Critterpedia ADDRESS ...]

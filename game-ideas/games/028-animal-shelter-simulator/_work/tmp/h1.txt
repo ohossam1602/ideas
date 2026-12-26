@@ -1,0 +1,2458 @@
+RAPORT PÓLROCZNY
+GRUPY KAPITALOWEJ
+PlayWay S.A.
+Zawierajcy skrócone ródroczne sprawozdanie finansowe Grupy Kapitalowej
+PlayWay S.A. za I pólrocze 2022 roku sporzdzone zgodnie
+z Midzynarodowymi Standardami Sprawozdawczoci Finansowej
+oraz
+skrócone ródroczne sprawozdanie finansowe spólki PlayWay S.A. za okres 6
+miesicy zakoczony 30 czerwca 2022 roku sporzdzone zgodnie
+z Midzynarodowymi Standardami Sprawozdawczoci Finansowej
+Warszawa, dnia 30 wrzenia 2022 roku
+Grupa Kapitalowa PLAYWAY S.A.
+Skrócone ródroczne skonsolidowane sprawozdanie finansowe za I pólrocze 2022 roku
+(wszystkie kwoty w tabelach wyraone w tysicach PLN, o ile nie podano inaczej)
+Spis treci
+I. Skrócone ródroczne skonsolidowane sprawozdanie finansowe ................................................................................ 5
+1. Wybrane dane finansowe ......................................................................................................................................... 5
+2. Skrócone ródroczne skonsolidowane sprawozdanie finansowe z calkowitych dochodów .......................................... 6
+3. Skrócone ródroczne skonsolidowane sprawozdanie z sytuacji finansowej................................................................. 7
+4. Skrócone ródroczne skonsolidowane sprawozdanie ze zmian w kapitale wlasnym.................................................... 8
+5. Skrócone ródroczne skonsolidowane sprawozdanie z przeplywów pieninych ...................................................... 10
+II. Informacja dodatkowa do skróconego ródrocznego skonsolidowanego sprawozdania finansowego Grupy Kapitalowej
+PLAYWAY S.A. za I pólrocze 2022 roku .............................................................................................................................. 11
+1. Informacje ogólne o Jednostce dominujcej............................................................................................................ 11
+1.1. Informacje o Grupie Kapitalowej PLAYWAY S.A. ...................................................................................................... 12
+1.2. Podstawowa dzialalno Grupy Kapitalowej ............................................................................................................ 17
+1.3. Warto firmy ........................................................................................................................................................ 17
+2. Przyjte zasady rachunkowoci ............................................................................................................................... 18
+2.1. Waluta funkcjonalna i sprawozdawcza .................................................................................................................... 18
+2.2. Zatwierdzenie sprawozdania finansowego .............................................................................................................. 18
+2.3. Podstawa sporzdzenia sprawozdania finansowego oraz owiadczenie o zgodnoci ................................................. 18
+2.4. Nowe standardy, interpretacje i zmiany opublikowanych standardów ..................................................................... 19
+2.5. Okres objty sprawozdaniem i danymi porównywalnymi dla prezentowanego sprawozdania finansowego .............. 20
+2.6. Zaloenie kontynuacji dzialalnoci........................................................................................................................... 20
+2.7. Przewidywany wplyw pandemii na dzialalno Grupy Kapitalowej oraz Jednostki dominujcej ................................. 20
+3. Segmenty operacyjne ............................................................................................................................................. 20
+4. Informacje geograficzne ......................................................................................................................................... 20
+5. Podstawowe produkty, towary lub uslugi wraz z ich okreleniem wartociowym i ilociowym.................................. 21
+5.1 Sprzeda w podziale na istotnych klientów.............................................................................................................. 21
+5.2 Sprzeda kwotowa wanych produktów ( w tys. USD brutto** ) na platformie Steam, przypadajca na pocztkowe
+okresy : ............................................................................................................................................................................ 21
+6. W przypadku gdy ródroczne skrócone sprawozdanie finansowe podlegalo badaniu lub przegldowi przez podmiot
+uprawniony do badania sprawozda finansowych, raport kwartalny zawiera odpowiednio opini o badanym kwartalnym
+skróconym sprawozdaniu finansowym lub raport z jego przegldu. ................................................................................... 23
+7. Komentarz objaniajcy, dotyczcy sezonowoci lub cyklicznoci dzialalnoci w okresie ródrocznym ...................... 23
+8. Rodzaj oraz kwoty pozycji wplywajcych na aktywa, zobowizania, kapital wlasny, zysk netto lub przeplywy pienine,
+które s nietypowe ze wzgldu na ich rodzaj, wielko lub czstotliwo ........................................................................... 23
+9. Rodzaj oraz kwoty zmian wartoci szacunkowych kwot, które byly prezentowane w poprzednich okresach pólrocznych
+biecego roku obrotowego, lub zmiany wartoci szacunkowych kwot, które byly prezentowane w poprzednich latach
+obrotowych...................................................................................................................................................................... 23
+10. Informacja o emisji, wykupie i splacie dlunych i kapitalowych papierów wartociowych ......................................... 23
+11. Informacja o wyplaconych dywidendach (lcznie lub w przeliczeniu na jedn akcj), w podziale na akcje zwykle
+i pozostale akcje............................................................................................................................................................... 23
+12. Informacja o zdarzeniach nastpujcych po zakoczeniu okresu ródrocznego, które nie zostaly uwzgldnione
+w sprawozdaniu finansowym za dany okres pólroczny....................................................................................................... 23
+13. Instrumenty finansowe........................................................................................................................................... 24
+13.1. Hierarchia wyceny wedlug wartoci godziwej.......................................................................................................... 24
+13.2. W przypadku instrumentów finansowych wycenianych w wartoci godziwej - informacje o zmianie sposobu (metody)
+jej ustalenia...................................................................................................................................................................... 24
+14. Informacja o odpisach aktualizujcych warto zapasów do wartoci netto moliwej do uzyskania i odwrócenie takiego
+odpisu.............................................................................................................................................................................. 24
+15. Odpis aktualizujcy z tytulu utraty wartoci aktywów finansowych, rzeczowych aktywów trwalych, wartoci
+niematerialnych lub innych aktywów oraz odwrócenie takiego odpisu............................................................................... 25
+16. Rozwizanie wszelkich rezerw na koszty restrukturyzacji ......................................................................................... 25
+17. Informacje o istotnych rozliczeniach z tytulu spraw sdowych ................................................................................. 25
+18. Informacja o nabyciu i sprzeday rzeczowych aktywów trwalych ............................................................................. 25
+19. Informacja o poczynionych zobowizaniach na rzecz dokonania zakupu rzeczowych aktywów trwalych ................... 25
+20. Informacja o korektach bldów poprzednich okresów ............................................................................................. 25
+Strona 2 z 49
+Grupa Kapitalowa PLAYWAY S.A.
+Skrócone ródroczne skonsolidowane sprawozdanie finansowe za I pólrocze 2022 roku
+(wszystkie kwoty w tabelach wyraone w tysicach PLN, o ile nie podano inaczej)
+21. Informacje o niesplaconych kredytach, poyczkach lub o naruszeniu postanowie umowy poyczki, w odniesieniu do
+których nie podjto adnych dziala naprawczych do koca okresu sprawozdawczego ...................................................... 25
+22. Informacja o transakcjach z podmiotami powizanymi ............................................................................................ 25
+23. Informacja o zmianach zobowiza warunkowych i aktywów warunkowych, które nastpily od czasu zakoczenia
+ostatniego roku obrotowego ............................................................................................................................................ 32
+24. Informacja o zmianach warunków prowadzenia dzialalnoci i sytuacji gospodarczej, które maj wplyw na warto
+godziw aktywów finansowych i zobowiza finansowych jednostki.................................................................................. 32
+III. Wybrane dane objaniajce.................................................................................................................................... 33
+1. Inwestycje w jednostkach stowarzyszonych ............................................................................................................ 33
+2. Zapasy.................................................................................................................................................................... 34
+3. Nalenoci krótkoterminowe .................................................................................................................................. 35
+4. Aktywa finansowe .................................................................................................................................................. 35
+IV. ródroczne skrócone jednostkowe sprawozdanie finansowe PLAYWAY S.A.............................................................. 36
+1. Wybrane dane finansowe ....................................................................................................................................... 36
+2. Skrócone ródroczne jednostkowe sprawozdanie finansowe z calkowitych dochodów ............................................. 37
+3. Skrócone ródroczne jednostkowe sprawozdanie z sytuacji finansowej.................................................................... 38
+4. Skrócone ródroczne jednostkowe sprawozdanie ze zmian w kapitale wlasnym...................................................... 39
+5. Skrócone ródroczne jednostkowe sprawozdanie z przeplywów pieninych .......................................................... 40
+6. Zasady przyjte przy sporzdzeniu cz. V raportu...................................................................................................... 41
+7. Informacje o zmianach stosowanych zasad (polityki) rachunkowoci ....................................................................... 41
+8. Informacje o istotnych zmianach wielkoci szacunkowych ....................................................................................... 41
+9. Inne informacje mogce w istotny sposób wplyn na ocen sytuacji majtkowej, finansowej i wyniku finansowego
+PLAYWAY S.A.................................................................................................................................................................... 41
+10. Podstawa sporzdzenia sprawozdania finansowego oraz owiadczenie o zgodnoci................................................. 41
+11. Opis podstawowych zagroe i ryzyka zwizanych z pozostalymi miesicami roku obrotowego................................ 41
+V. Sprawozdanie z dzialalnoci Grupy Kapitalowej PLAYWAY S.A.................................................................................. 45
+1. Opis zmian organizacji grupy kapitalowej Emitenta, w tym w wyniku polczenia jednostek, uzyskania lub utraty kontroli
+nad jednostkami zalenymi oraz inwestycjami dlugoterminowymi, a take podzialu, restrukturyzacji lub zaniechania
+dzialalnoci oraz wskazanie jednostek podlegajcych konsolidacji, a w przypadku emitenta bdcego jednostk dominujc,
+który na podstawie obowizujcych go przepisów nie ma obowizku lub moe nie sporzdza skonsolidowanych sprawozda
+finansowych - dodatkowo wskazanie przyczyny i podstawy prawnej braku konsolidacji..................................................... 45
+2. Stanowisko Zarzdu Emitenta odnonie moliwoci zrealizowania wczeniej publikowanych prognoz wyników na dany
+rok, w wietle wyników zaprezentowanych w raporcie okresowym w stosunku do wyników prognozowanych ................... 47
+3. Wskazanie akcjonariuszy posiadajcych bezporednio lub porednio przez podmioty zalene co najmniej 5% ogólnej
+liczby glosów na walnym zgromadzeniu Emitenta na dzie przekazania raportu okresowego wraz ze wskazaniem liczby
+posiadanych przez te podmioty akcji, ich procentowego udzialu w kapitale zakladowym, liczby glosów z nich wynikajcych i
+ich procentowego udzialu w ogólnej liczbie glosów na walnym zgromadzeniu oraz wskazanie zmian w strukturze wlasnoci
+znacznych pakietów akcji emitenta w okresie od przekazania poprzedniego raportu okresowego ...................................... 47
+4. Zestawienie stanu posiadania akcji Emitenta lub uprawnie do nich przez osoby zarzdzajce i nadzorujce Emitenta
+na dzie przekazania raportu ródrocznego, wraz ze wskazaniem zmian w stanie posiadania, w okresie od przekazania
+poprzedniego raportu okresowego, odrbnie dla kadej z osób ......................................................................................... 47
+5. Wskazanie istotnych postpowa toczcych si przed sdem, organem wlaciwym dla postpowania arbitraowego
+lub organem administracji publicznej, dotyczcych zobowiza oraz wierzytelnoci Emitenta lub jego jednostki zalenej, ze
+wskazaniem przedmiotu postpowania, wartoci przedmiotu sporu, daty wszczcia postpowania, stron wszcztego
+postpowania oraz stanowiska Emitenta........................................................................................................................... 48
+6. Informacje o udzieleniu przez Emitenta lub przez jednostk od niego zalen porcze kredytu lub poyczki lub
+udzieleniu gwarancji - lcznie jednemu podmiotowi lub jednostce zalenej od tego podmiotu, jeeli lczna warto
+istniejcych porcze lub gwarancji jest znaczca.............................................................................................................. 48
+7. Inne informacje, które zdaniem Emitenta s istotne dla oceny sytuacji kadrowej, majtkowej, finansowej, wyniku
+finansowego i ich zmian, oraz informacje, które s istotne dla oceny moliwoci realizacji zobowiza przez Grup ........... 48
+8. Informacje o zawarciu przez Emitenta lub jednostk od niego zalen jednej lub wielu transakcji z podmiotami
+powizanymi, jeeli zostaly zawarte na warunkach innych ni rynkowe, wraz ze wskazaniem ich wartoci, przy czym informacje
+dotyczce poszczególnych transakcji mog by zgrupowane wedlug rodzaju, z wyjtkiem przypadku, gdy informacje na temat
+poszczególnych transakcji s niezbdne do zrozumienia ich wplywu na sytuacj majtkow, finansow i wynik finansowy
+Emitenta oraz Grupy......................................................................................................................................................... 48
+Strona 3 z 49
+Grupa Kapitalowa PLAYWAY S.A.
+Skrócone ródroczne skonsolidowane sprawozdanie finansowe za I pólrocze 2022 roku
+(wszystkie kwoty w tabelach wyraone w tysicach PLN, o ile nie podano inaczej)
+9. Wskazanie czynników, które w ocenie Jednostki dominujcej bd mialy wplyw na osignite przez Grup wyniki w
+perspektywie co najmniej kolejnego kwartalu ................................................................................................................... 48
+10. Zwizly opis istotnych dokona lub niepowodze Grupy w okresie, którego dotyczy raport, wraz z wykazem
+najwaniejszych zdarze dotyczcych Grupy ..................................................................................................................... 48
+11. Wskazanie czynników i zdarze, w tym o nietypowym charakterze, majcych istotny wplyw na skrócone ródroczne
+skonsolidowane sprawozdanie finansowe ......................................................................................................................... 49
+12. Owiadczenie Zarzdu ............................................................................................................................................ 49
+Strona 4 z 49
+Grupa Kapitalowa PLAYWAY S.A.
+Skrócone ródroczne skonsolidowane sprawozdanie finansowe za I pólrocze 2022 roku
+(wszystkie kwoty w tabelach wyraone w tysicach PLN, o ile nie podano inaczej)
+I. Skrócone ródroczne skonsolidowane sprawozdanie finansowe
+1. Wybrane dane finansowe
+I pólrocze I pólrocze I pólrocze I pólrocze
+WYBRANE DANE FINANSOWE od 01.01.2022 od 01.01.2021 od 01.01.2022 od 01.01.2021
+do 30.06.2022 do 30.06.2021 do 30.06.2022 do 30.06.2021
+PLN`000 PLN`000 EUR`000 EUR`000
+Przychody netto ze sprzeday produktów, towarów i materialów 123 441 92 047 26 588 20 243
+Zysk (strata) z dzialalnoci operacyjnej 88 022 61 839 18 959 13 599
+EBITDA 88 607 62 111 19 085 13 659
+Zysk (strata) brutto przed opodatkowaniem 95 519 67 632 20 574 14 873
+Zysk (strata) netto 86 071 61 477 18 539 13 520
+przypadajcy na jednostk dominujc 69 228 51 158 14 911 11 250
+przypadajcy na udzialy niedajce kontroli 16 843 10 320 3 628 2 270
+Przeplywy pienine netto z dzialalnoci operacyjnej 61 831 45 205 13 318 9 941
+Przeplywy pienine netto z dzialalnoci inwestycyjnej (23 099) (5 872) (4 975) (1 291)
+Przeplywy pienine netto z dzialalnoci finansowej (20 020) (123 095) (4 312) (27 071)
+Przeplywy pienine netto - razem 18 713 (83 762) 4 031 (18 421)
+Liczba akcji 6 600 000 6 600 000 6 600 000 6 600 000
+Zysk (strata) na jedn akcj zwykl (w zl/EUR) 13,04 9,31 2,81 2,05
+Warto ksigowa na jedn akcj (w zl /EUR ) 69,35 60,50 14,94 13,31
+Na dzie Na dzie Na dzie Na dzie
+30 czerwca 2022 31 grudnia 2021 30 czerwca 2022 31 grudnia 2021
+PLN`000 PLN`000 EUR`000 EUR`000
+Aktywa / Pasywa razem 636 261 572 156 135 936 124 398
+Aktywa trwale 217 773 217 827 46 527 47 360
+Aktywa obrotowe 418 488 354 328 89 409 77 038
+Kapital wlasny przypadajcy akcjonariuszom emitenta 382 508 438 138 81 722 95 260
+Zobowizania i rezerwy na zobowizania 178 537 52 964 38 144 11 515
+Zobowizania dlugoterminowe 43 076 40 550 9 203 8 816
+Zobowizania krótkoterminowe 135 461 12 414 28 941 2 699
+Powysze dane finansowe za okres 6 miesicy 2022 i 2021 roku zostaly przeliczone na EUR wedlug nastpujcych zasad:
+- pozycje aktywów i pasywów - wedlug redniego kursu okrelonego przez NBP na dzie 30 czerwca 2022 r. - 4,6806 PLN/EURO oraz na dzie 31 grudnia 2021 r. - 4,5994 PLN/EURO,
+- pozycje skróconego ródrocznego skonsolidowanego sprawozdania z calkowitych dochodów oraz skróconego ródrocznego skonsolidowanego sprawozdania z przeplywów pieninych - wedlug kursu stanowicego
+redni arytmetyczn rednich kursów okrelonych przez NBP na ostatni dzie kadego miesica okresu sprawozdawczego: od 1 stycznia do 30 czerwca 2022 r. - 4,6427 PLN/EUR oraz od 1 stycznia
+do 30 czerwca 2021 r. - 4,5472 PLN/EUR.
+*EBITDA liczona jako zysk z dzialalnoci operacyjnej powikszony o amortyzacj;
+Strona 5 z 49
+Grupa Kapitalowa PLAYWAY S.A.
+Skrócone ródroczne skonsolidowane sprawozdanie finansowe za I pólrocze 2022 roku
+(wszystkie kwoty w tabelach wyraone w tysicach PLN, o ile nie podano inaczej)
+2. Skrócone ródroczne skonsolidowane sprawozdanie finansowe z calkowitych dochodów
+6 miesicy 6 miesicy II kwartal II kwartal
+SKONSOLIDOWANE SPRAWOZDANIE Z od 01.01.2022 od 01.01.2021 od 01.04.2022 od 01.04.2021
+CALKOWITYCH DOCHODÓW do 30.06.2022 do 30.06.2021 do 30.06.2022 do 30.06.2021
+PLN`000 PLN`000 PLN`000 PLN`000
+Dzialalno kontynuowana
+Przychody 123 593 93 134 66 558 51 302
+Przychody netto ze sprzeday produktów i uslug 123 441 92 047 66 506 50 236
+Pozostale przychody 153 1 087 52 1 066
+Koszty dzialalnoci operacyjnej 35 572 31 295 15 644 18 713
+Zmiana stanu produktów 12 433 11 403 7 012 6 120
+Amortyzacja 585 272 347 184
+Zuycie materialów i energii 959
+Uslugi obce 28 850 24 360 12 337 14 186
+Wynagrodzenia i wiadczenia pracownicze 13 940 9 722 7 946 5 203
+Pozostale koszty wedlug rodzaju 3 439 383 1 917 (2664)
+Pozostale koszty 232 7 961 109 7 924
+Zysk (strata) z dzialalnoci operacyjnej 88 022 61 839 50 203 33 102
+Przychody finansowe 8 342 3 754 6 214 (860)
+Koszty finansowe 2 827 731 1 870 686
+Zysk (strata) z udzialu w jednostkach 3 128 2 770 (2073) (53)
+stowarzyszonych
+Wynik na utracie kontroli w spólkach zalenych (1146) (1116) -
+Zysk (strata) przed opodatkowaniem 95 519 67 632 51 358 31 503
+Podatek dochodowy 9 448 6 154 5 573 444
+Zysk (strata) netto z dzialalnoci
+kontynuowanej 86 071 61 477 45 785 31 059
+Dzialalno zaniechana -
+Zysk (strata) netto z dzialalnoci zaniechanej - - -
+Zysk (strata) netto 86 071 61 477 45 785 31 059
+przypadajcy na jednostk dominujc 69 228 51 158 36 445 25 642
+przypadajcy na udzialy niedajce kontroli 16 843 10 320 9 340 5 417
+Inne calkowite dochody (3473) 5 133 (2753) 6 547
+wycena aktywów finansowych wycenianych w (801) - (843) -
+wartoci godziwej
+podatek odroczony od wyceny aktywów do (152) - (160) -
+wartoci godziwej
+Wynik na zmianie udzialu w aktywach netto (3487) 6 336 (2555) 8 082
+jednostek stowarzyszonych
+Podatek odroczony od wyniku na zmianie
+udzialu w aktywach netto jednostek (663) 1 204 (486) 1 536
+sCtaolwkoawrziyteszdooncyhchody ogólem 82 598 66 610 43 032 37 606
+Calkowite dochody ogólem: 82 598 66 610 43 032 37 606
+Przypadajcy na jednostk dominujc 32 062 55 700 - 31 598
+przypadajcy na udzialy niedajce kontroli 16 843 10 910 9 340 6 008
+Zysk (strata) netto na jedn akcj przypadajcy
+na akcjonariuszy jednostki dominujcej (zl)
+Podstawowy 10,49 7,75 5,52 3,87
+Rozwodniony 10,49 7,75 5,52 3,87
+Strona 6 z 49
+Grupa Kapitalowa PLAYWAY S.A.
+Skrócone ródroczne skonsolidowane sprawozdanie finansowe za I pólrocze 2022 roku
+(wszystkie kwoty w tabelach wyraone w tysicach PLN, o ile nie podano inaczej)
+3. Skrócone ródroczne skonsolidowane sprawozdanie z sytuacji finansowej
+Na dzie Na dzie Na dzie
+AKTYWA 30 czerwca 2022 31 grudnia 2021 30 czerwca 2021
+PLN'000 PLN'000 PLN'000
+Aktywa trwale 217 773 217 827 210 751
+Warto firmy 2 707 2 692 2 678
+Wartoci niematerialne 1 302 414 430
+Rzeczowe aktywa trwale 2 154 2 298 386
+Inwestycje w jednostkach stowarzyszonych 208 995 208 810 204 504
+Aktywa finansowe wyceniane w wartoci godziwej 1 927 3 174 2 269
+Aktywa z tytulu podatku odroczonego 667 388 466
+Nalenoci z tytulu dostaw i uslug oraz inne nalenoci 22 52 19
+dlugoterminowe
+Aktywa obrotowe 418 488 354 328 236 803
+Zapasy 52 111 45 379 40 310
+Nalenoci z tytulu dostaw i uslug oraz pozostale 52 964 42 981 40 092
+Naleno z tytulu podatku dochodowego 7 376 1 949 10 631
+rodki pienine i ich ekwiwalenty 240 409 221 698 97 104
+Aktywa finansowe 65 628 42 321 48 665
+Aktywa obrotowe inne ni aktywa zakwalifikowane jako
+przeznaczone do sprzeday 418 488 354 328 236 803
+Aktywa razem 636 261 572 156 447 554
+Na dzie Na dzie Na dzie
+PASYWA 30 czerwca 2022 31 grudnia 2021 30 czerwca 2021
+PLN'000 PLN'000 PLN'000
+Razem kapital wlasny 457 724 519 192 399 304
+Kapitaly przypadajce akcjonariuszom jednostki dominujcej 382 508 438 138 338 179
+Kapital akcyjny 660 660 660
+Nadwyka ceny emisyjnej nad wartoci nominaln 32 142 32 142 32 142
+Zyski zatrzymane 349 706 405 336 305 377
+- w tym zysk (strata) netto 69 228 127 146 51 158
+Kapital przypadajcy udzialom niedajcym kontroli 75 216 81 054 61 126
+Zobowizanie dlugoterminowe 43 076 40 550 38 894
+Rezerwa z tytulu podatku odroczonego 42 234 39 422 38 894
+Zobowizania z tytulu leasingu 841 1 128
+Kredyty bankowe i poyczki zacignite 2 0 0
+Zobowizania krótkoterminowe 135 461 12 414 9 356
+Rezerwy krótkoterminowe 867 189 287
+Zobowizania z tytulu leasingu 291 339 86
+Kredyty bankowe i poyczki zacignite 130 26
+Zobowizania z tytulu dostaw i uslug oraz pozostale 134 173 11 859 8 983
+Zobowizania z tytulu podatku dochodowego - - -
+SUMA: Zobowizania krótkoterminowe inne ni zwizane z
+aktywami przeznaczonymi do sprzeday 135 461 12 414 9 356
+Zobowizania razem 178 537 52 964 48 250
+Pasywa razem 636 261 572 156 447 554
+Strona 7 z 49
+Grupa Kapitalowa PLAYWAY S.A.
+Skrócone ródroczne skonsolidowane sprawozdanie finansowe za I pólrocze 2022 roku
+(wszystkie kwoty w tabelach wyraone w tysicach PLN, o ile nie podano inaczej)
+4. Skrócone ródroczne skonsolidowane sprawozdanie ze zmian w kapitale wlasnym
+1 stycznia 2022 roku - 30 czerwca 2022 roku
+SKONSOLIDOWANE SPRAWOZDANIE ZE ZMIAN W KAPITALE Kapital Nadwyka ceny Przypadajce Przypadajce udzialom
+emisyjnej nad Zyski zatrzymane akcjonariuszom niedajcym kontroli Kapital wlasny razem
+WLASNYM zakladowy wartoci nominaln jednostki dominujcej
+Stan na 1 stycznia 2022 roku 660 32 142 405 336 438 138 81 054 519 192
+Calkowite dochody: - - 65 754 65 754 16 843 82 598
+Zysk/strata netto roku obrotowego 69 228 69 228 16 843 86 071
+Inne calkowite dochody (3 473) (3 473) - (3 473)
+Podwyszenie kapitalu w spólkach zalenych 5 468 5 468 (3 279) 2 189
+Utrata kontroli w jednostkach zalenych - (2 653) (2 653)
+Wyplata dywidendy (126 852) (126 852) (16 749) (143 601)
+Zwikszenie (zmniejszenie) wartoci kapitalu wlasnego - - (55 630) (55 630) (5 838) (61 468)
+Stan na 30 czerwca 2022 roku 660 32 142 349 706 382 508 75 216 457 724
+1 stycznia 2021 roku - 31 grudnia 2021 roku
+SKONSOLIDOWANE SPRAWOZDANIE ZE ZMIAN W KAPITALE Kapital Nadwyka ceny Przypadajce Przypadajce udzialom Kapital wlasny razem
+emisyjnej nad Zyski zatrzymane akcjonariuszom
+WLASNYM zakladowy wartoci nominaln jednostki dominujcej niedajcym kontroli
+Stan na 1 stycznia 2021 roku 660 32 142 323 594 356 396 58 921 415 317
+Calkowite dochody: - - 136 289 136 289 21 708 157 997
+Zysk/strata netto roku obrotowego - - 127 146 127 146 21 708 148 853
+Inne calkowite dochody - - 9 143 9 143 - 9 143
+Podwyszenie kapitalu w spólkach zalenych - - 29 547 29 547 15 604 45 151
+Utrata kontroli w jednostkach zalenych - - - - - -
+Wyplata dywidendy - - (84 094) (84 094) (15 178) (99 272)
+Zwikszenie (zmniejszenie) wartoci kapitalu wlasnego - - 81 742 81 742 22 133 103 875
+Stan na 31 grudnia 2021 roku 660 32 142 405 336 438 138 81 054 519 192
+Strona 8 z 49
+Grupa Kapitalowa PLAYWAY S.A.
+Skrócone ródroczne skonsolidowane sprawozdanie finansowe za I pólrocze 2022 roku
+(wszystkie kwoty w tabelach wyraone w tysicach PLN, o ile nie podano inaczej)
+1 stycznia 2021 roku - 30 czerwca 2021 roku
+SKONSOLIDOWANE SPRAWOZDANIE ZE ZMIAN W KAPITALE Kapital Nadwyka ceny Przypadajce Przypadajce udzialom Kapital wlasny razem
+emisyjnej nad Zyski zatrzymane akcjonariuszom
+WLASNYM zakladowy wartoci nominaln jednostki dominujcej niedajcym kontroli
+Stan na 1 stycznia 2021 roku 660 32 142 323 594 356 396 58 921 415 317
+Calkowite dochody: - - 55 700 55 700 10 320 66 020
+Zysk/strata netto roku obrotowego - - 51 158 51 158 10 320 61 477
+Inne calkowite dochody - - 4 542 4 542 - 4 542
+Podwyszenie kapitalu w spólkach zalenych - - 10 167 10 167 6 863 17 030
+Utrata kontroli w jednostkach zalenych - - - - - -
+Wyplata dywidendy - - (84 084) (84 084) (14 978) (99 062)
+Zwikszenie (zmniejszenie) wartoci kapitalu wlasnego - - (18 217) (18 217) 2 205 (16 012)
+Stan na 30 czerwca 2021 roku 660 32 142 305 377 338 179 61 126 399 304
+Strona 9 z 49
+Grupa Kapitalowa PLAYWAY S.A.
+Skrócone ródroczne skonsolidowane sprawozdanie finansowe za I pólrocze 2022 roku
+(wszystkie kwoty w tabelach wyraone w tysicach PLN, o ile nie podano inaczej)
+5. Skrócone ródroczne skonsolidowane sprawozdanie z przeplywów pieninych
+SKONSOLIDOWANE SPRAWOZDANIE Z PRZEPLYWÓW PIENINYCH
+I pólrocze I pólrocze II kwartal II kwartal
+od 01.01.2022 od 01.01.2021 od 01.04.2022 od 01.04.2021
+do 30.06.2022 do 30.06.2021 do 30.06.2022 do 30.06.2021
+PLN`000 PLN`000 PLN`000 PLN`000
+PRZEPLYWY RODKÓW PIENINYCH Z DZIALALNOCI OPERACYJNEJ
+Zysk / strata brutto 95 519 67 632 51 358 31 503
+Korekty (22 389) (18 807) (16 525) (9 802)
+Amortyzacja 585 272 347 184
+Odsetki i udzialy w zyskach (dywidendy) (12) 2 (1 919) 12
+Zysk (strata) z dzialalnoci inwestycyjnej 1 346 (1 662) 895 337
+Zmiana stanu rezerw 676 233 (4) (839)
+Udzial w wyniku jednostek stowarzyszonych (3 128) (2 770) 2 073 53
+Wynik na utracie kontroli w spólce zalenej 1 069 1 121 -
+Inne korekty (17) 121 57 181
+Zmiana stanu zapasów (12 347) (10 953) (6 910) (5 866)
+Zmiana stanu nalenoci (4 398) (6 310) (13 384) (5 538)
+Zmiana stanu zobowiza krótkoterminowych, z wyjtkiem poyczek (6 164) 2 260 1 199 1 675
+ikroreddkyitpóiwenine wygenerowane na dzialalnoci operacyjnej 73 130 48 825 34 832 21 701
+Podatek dochodowy zaplacony (11 298) (3 620) (9 668) (1 024)
+Przeplywy pienine netto z dzialalnoci operacyjnej 61 831 45 205 25 164 20 677
+PRZEPLYWY RODKÓW PIENINYCH Z DZIALALNOCI
+INWESTYCYJNEJ
+Zbycie udzialów jednostkach stowarzyszonych - 3 062 - 275
+Zbycie udzialów jednostkach zalenych 8 7 620 (1) 3 484
+Zbycie udzialów w pozostalych jednostkach 1 882 287 791 -
+Splata poyczek udzielonych jednostkom stowarzyszonym 2 517 356 1 600 -
+Splata poyczek udzielonych jednostkom powizanym 9 18 9 18
+Otrzymane odsetki 6 24 (13) 24
+Otrzymane dywidendy j. zalene 1 192 35 026 (1 088) 35 026
+Inne wplywy inwestycyjne (sprzeda certyfikatów/likwidacja lokat) 37 532 9 000 37 532 9 000
+Nabycie rzeczowych aktywów trwalych i wartoci niematerialnych (1 016) (764) (920) (268)
+Nabycie udzialów w jednostkach stowarzyszonych (299) (2 397) (299) (761)
+Nabycie udzialów w jednostkach powizanych (31) (392) 2 211 (392)
+Nabycie udzialów w pozostalych jednostkach - (40) 291 3
+Udzielenie poyczek jednostki stowarzyszone (2 430) (2 100) (2 430) (1 650)
+Udzielenie poyczek jednostki pozostale (190) (365) (190) (365)
+Inne wplywy (wydatki) inwestycyjne (zakup certyfikatów) (62 281) (55 206) (92 281) (55 206)
+Przeplywy pienine netto z dzialalnoci inwestycyjnej (I-II) (23 099) (5 872) (54 787) (10 812)
+PRZEPLYWY RODKÓW PIENINYCH Z DZIALALNOCI FINANSOWEJ
+Wplywy netto z podwyszenia kapitalu 244 10 702 (1 021) 4 633
+Kredyty bankowe i poyczki zacignite 288 86 (32) 86
+Splata kredytów bankowych i poyczek zacignitych (2 116) (2 116) -
+Odsetki (50) (38) (50) (38)
+Nabycie akcji wlasnych (1 400) - -
+Oplaty leasingowe (183) (88) -
+Dywidendy wyplacone przez spólki zalene na rzecz udzialów (16 701) (49 761) (12 701) (49 761)
+nIniendeawjycdyacthkikfoinnatrnosloi we (koszty emisji) (102) (102)
+Dywidendy wyplacone przez jednostk dominujc - (84 084) - (82 262)
+Przeplywy pienine netto z dzialalnoci finansowej (I-II) (20 020) (123 095) (16 110) (127 342)
+PRZEPLYWY PIENINE NETTO RAZEM 18 713 (83 762) (45 733) (117 476)
+BILANSOWA ZMIANA STANU RODKÓW PIENINYCH, W TYM 18 713 (83 762) (45 733) (117 476)
+- zmiana stanu rodków pieninych z tytulu rónic kursowych - - - -
+RODKI PIENINE NA POCZTEK OKRESU 221 696 180 866 286 143 214 580
+RODKI PIENINE NA KONIEC OKRESU (F +/- D), W TYM 240 409 97 104 240 409 97 104
+- o ograniczonej moliwoci dysponowania - - - -
+Strona 10 z 49
+Grupa Kapitalowa PLAYWAY S.A.
+Skrócone ródroczne skonsolidowane sprawozdanie finansowe za I pólrocze 2022 roku
+(wszystkie kwoty w tabelach wyraone w tysicach PLN, o ile nie podano inaczej)
+II. Informacja dodatkowa do skróconego ródrocznego skonsolidowanego sprawozdania
+finansowego Grupy Kapitalowej PLAYWAY S.A. za I pólrocze 2022 roku
+1. Informacje ogólne o Jednostce dominujcej
+PLAYWAY S.A. (dalej take: ,,Jednostka dominujca", ,,Emitent", ,,Spólka") zostala zawizana w dniu 20 kwietnia 2011 roku
+w Warszawie na czas nieokrelony.
+Siedziba Jednostki dominujcej mieci si w Warszawie przy ulicy Bluszczaskiej 76 paw. 6, 00-712 Warszawa.
+Jednostka dominujca zostala wpisana do rejestru przedsibiorców Krajowego Rejestru Sdowego, prowadzonego przez Sd
+Rejonowy dla miasta stolecznego Warszawy w Warszawie, XIII Wydzial Gospodarczy Krajowego Rejestru Sdowego, pod
+numerem KRS 0000389477, w dniu 17 czerwca 2011 r.
+Jednostka dominujca posiada numer NIP 5213609756 oraz numer REGON 142985260.
+Jednostka dominujca dziala na podstawie przepisów ustawy z dnia 15 wrzenia 2000 r. - Kodeks spólek handlowych oraz
+w oparciu o statut Jednostki dominujcej.
+Przedmiotem przewaajcym dzialalnoci Jednostki dominujcej jest dzialalno wydawnicza w zakresie gier komputerowych.
+Na dzie 30 czerwca 2022 roku oraz na dzie zatwierdzenia do publikacji niniejszego sprawozdania sklad organów zarzdczych
+i nadzorujcych w Spólce byl nastpujcy:
+ Zarzd:
+Krzysztof Kostowski - Prezes Zarzdu,
+Jakub Wladyslaw Trzebiski - Wiceprezes Zarzdu.
+ Rada Nadzorcza:
+Bartosz Antoni Gra - Przewodniczcy Rady Nadzorczej,
+Jan Piotr Szpetulski - Lazarowicz - Czlonek Rady Nadzorczej,
+Ludwik Leszek Sobolewski - Czlonek Rady Nadzorczej,
+Michal Stanislaw Markowski - Czlonek Rady Nadzorczej,
+Lech Artur Klimkowski - Czlonek Rady Nadzorczej.
+Dnia 31.12.2021 r., Pan Michal Marcin Kojecki zloyl Zarzdowi Spólki owiadczenie o rezygnacji z czlonkostwa w Radzie
+Nadzorczej Spólki, z dniem 31.12.2021 r.
+Dnia 12 stycznia 2022 r., w drodze kooptacji dokonanej przez Rad Nadzorcz w trybie przewidzianym w § 14 ust. 2a Statutu
+Spólki, w zwizku z rezygnacj Pana Michala Kojeckiego z pelnienia funkcji w Radzie Nadzorczej, powolano Pana Ludwika
+Sobolewskiego.
+Na dzie 30 czerwca 2022 roku oraz na dzie zatwierdzenia niniejszego raportu do publikacji struktura akcjonariatu Jednostki
+dominujcej byla nastpujca:
+Udzial w Udzial w ogólnej
+Akcjonariusz Liczba akcji kapitale Liczba glosów liczbie glosów
+podstawowym*
+Krzysztof Kostowski 2 700 000 40,91% 2 700 000 40,91%
+ACRX Investments Limited 2 700 000 40,91% 2 700 000 40,91%
+Pozostali 1 200 000 18,18% 1 200 000 18,18%
+RAZEM: 6 600 000 100% 6 600 000 100%
+* w zaokrgleniu do dwóch miejsc po przecinku
+Strona 11 z 49
+Grupa Kapitalowa PLAYWAY S.A.
+Skrócone ródroczne skonsolidowane sprawozdanie finansowe za I pólrocze 2022 roku
+(wszystkie kwoty w tabelach wyraone w tysicach PLN, o ile nie podano inaczej)
+Warto kapitalu zakladowego na dzie publikacji niniejszego raportu wynosi 660 000 zl. Kapital akcyjny Emitenta dzielil si
+na 6 600 000 akcji o wartoci 0,1 zl kada, nastpujcych serii:
+· 1 500 000 akcji serii A,
+· 1 500 000 akcji serii B,
+· 300 000 akcji serii C,
+· 600 000 akcji serii D,
+· 900 000 akcji serii E,
+· 300 000 akcji serii F,
+· 600 000 akcji serii G,
+· 300 000 akcji serii H,
+· 600 000 akcji serii I.
+1.1. Informacje o Grupie Kapitalowej PLAYWAY S.A.
+ródroczne skrócone skonsolidowane sprawozdania finansowe Grupy Kapitalowej PLAYWAY S.A. (dalej take: ,,Grupa",
+,,Grupa kapitalowa") obejmuje Jednostk dominujc oraz nastpujce jednostki zalene i stowarzyszone:
+Jednostki zalene
+Podzial % udzialów w kapitale
+Spólek ze Kraj
+Nazwa Glówna dzialalno wzgldu na zaloenia 30.06.2022 31.12.2021
+ich istotno
+dla Grupy
+Ultimate Games S.A. Dzialalno w zakresie produkcji
+gier komputerowych A Polska 45,89% 45,89%
+3T Games sp. z o.o.1 Dzialalno w zakresie produkcji
+gier komputerowych C Polska 37,50% 37,50%
+Games Box S.A. Dzialalno w zakresie produkcji
+(d. Games Box sp. z o.o.)1 gier komputerowych B Polska 44,98% 44,98%
+Kapi Kapi Games sp. z o.o.¹ Dzialalno w zakresie produkcji
+gier komputerowych D Polska 49,00% 49,00%
+Ultimate Games Mobile S.A.¹ Dzialalno w zakresie produkcji
+gier komputerowych C Polska 34,67% 39,00%
+Thunder Games sp. z o.o.¹ Dzialalno w zakresie produkcji C Polska 59,28% -
+gier komputerowych
+Roller Games sp. z o.o.1 Dzialalno w zakresie produkcji C Polska 54,78% -
+gier komputerowych
+Madmind Studio S.A. Dzialalno w zakresie produkcji A Polska 59,88% 59,88%
+(d. Madmind Studio sp. z o.o.) gier komputerowych
+Code Horizon S.A. Dzialalno w zakresie produkcji A Polska 60,00% 60,00%
+(d. Code Horizon sp. z o.o.) gier komputerowych
+Rejected Games sp. z o.o. Dzialalno w zakresie produkcji A Polska 57,00% 57,00%
+gier komputerowych
+Frozen District sp. z o.o. Dzialalno w zakresie produkcji A Polska 80,00% 80,00%
+gier komputerowych
+Frozen Way S.A. Dzialalno w zakresie produkcji A Polska 78,40% 78,42%
+(d. EAST TRANSFERS S.A.)2 gier komputerowych
+Pentacle S.A. Dzialalno w zakresie produkcji B Polska 54,32% 54,32%
+(d.: Pentacle sp. z o.o .) gier komputerowych
+Imaginalis Games sp. z o.o. Dzialalno w zakresie produkcji A Polska 60,00% 60,00%
+gier komputerowych
+Rebelia Games sp. z o.o. Dzialalno w zakresie produkcji B Polska 74,00% 79,00%
+gier komputerowych
+Big Cheese Studio S.A. Dzialalno w zakresie produkcji A Polska 53,27% 53,27%
+(d.: Big Cheese Studio sp. z o.o.) gier komputerowych
+Total Games sp. z o.o. Dzialalno w zakresie produkcji B Polska 77,90% 77,90%
+gier komputerowych
+Nesalis Games S.A. Dzialalno w zakresie produkcji B Polska 64,54% 64,54%
+(d. Nesalis Games sp. z o.o.) gier komputerowych
+Strona 12 z 49
+Grupa Kapitalowa PLAYWAY S.A.
+Skrócone ródroczne skonsolidowane sprawozdanie finansowe za I pólrocze 2022 roku
+(wszystkie kwoty w tabelach wyraone w tysicach PLN, o ile nie podano inaczej)
+DeGenerals S.A. Dzialalno w zakresie produkcji A Polska 80,00% 80,00%
+gier komputerowych
+Ragged Games S.A. Dzialalno w zakresie produkcji A Polska 70,00% 70,00%
+gier komputerowych
+Stereo Games S.A. Dzialalno w zakresie produkcji B Polska 66,61% 66,61%
+(d. Pixel Flipper S.A.) gier komputerowych
+President Studio S.A. Dzialalno w zakresie produkcji B Polska 67,50% 67,73%
+(d. President Studio sp. z o.o.) gier komputerowych
+Console Labs S.A. Dzialalno w zakresie produkcji A Polska 65,29% 65,29%
+gier komputerowych
+Beast Games S.A.3 Dzialalno w zakresie produkcji C Polska 59,00% 59,00%
+gier komputerowych
+Gameboom VR S.A. Dzialalno w zakresie produkcji A Polska 60,11% 64,82%
+(d. Gameboom VR sp. z o. o.) gier komputerowych
+FreeMind S.A. Dzialalno w zakresie produkcji A Polska 51,44% 51,44%
+gier komputerowych
+SimulaMaker S.A. Dzialalno w zakresie produkcji B Polska 63,47% 63,47%
+(d. SimulaMaker sp. z o.o.) gier komputerowych
+Strategy Labs sp. z o.o. Dzialalno w zakresie produkcji B Polska 69,00% 69,00%
+gier komputerowych
+GameHunters S.A. Dzialalno w zakresie produkcji B Polska 55,58% 57,58%
+(d. GameHunters sp. z o.o.) gier komputerowych
+Games Incubator S.A. Dzialalno w zakresie produkcji A Polska 55,50% 55,50%
+( d. Games Incubator sp. z o.o.) gier komputerowych
+GAMEPARIC sp. z o.o.4 Dzialalno w zakresie produkcji C Polska 55,41% 59,19%
+gier komputerowych
+Monuments Games sp. z o.o.4 Dzialalno w zakresie produkcji C Polska 90,50% 93,00%
+gier komputerowych
+PWay sp. z o.o. Dzialalno w zakresie produkcji D Polska 97,00% 97,00%
+gier komputerowych
+PWay Estonia OÜ Dzialalno w zakresie produkcji D Estonia 99,99% 99,99%
+(d. PlayWay Estonia OÜ)5 gier komputerowych
+WarZoneLabs sp. z o.o. Dzialalno w zakresie produkcji C Polska 64,70% 64,70%
+gier komputerowych
+Rockgame S.A. (d. Wasteland S.A.) Dzialalno w zakresie produkcji B Polska 70,00% 70,00%
+gier komputerowych
+PARADARK STUDIO sp. z o.o.6 Dzialalno w zakresie produkcji C Polska 68,67% 68,67%
+gier komputerowych
+Glivi Games S.A .6 Dzialalno w zakresie produkcji C Polska 87,00% 70,00%
+gier komputerowych
+Out of Ordinary sp. z o.o.6 Dzialalno w zakresie produkcji C Polska 95,50% 95,50%
+gier komputerowych
+TRIGGER LABS sp. z o.o. Dzialalno w zakresie produkcji C Polska 53,00% 53,00%
+gier komputerowych
+DEV4PLAY sp. z o.o. Dzialalno w zakresie produkcji C Polska 79,55% 79,55%
+gier komputerowych
+MobilWay S.A. Dzialalno w zakresie produkcji B Polska 71,04% 67,20%
+gier komputerowych
+Madnetic Games S.A. Dzialalno w zakresie produkcji B Polska 62,04% 65,05%
+gier komputerowych
+THULE ISLAND sp. z o.o. Dzialalno w zakresie produkcji C Polska 47,57% 47,57%
+(d. GAMING CENTRE sp. z o.o.) gier komputerowych
+GamePlanet S.A. Dzialalno w zakresie produkcji C Polska 68,21% 68,21%
+gier komputerowych
+CYBER GAMES S.A.7 Dzialalno w zakresie produkcji C Polska 59,35% 59,35%
+gier komputerowych
+GameFormatic S.A. Dzialalno w zakresie produkcji A Polska 76,19% 76,19%
+gier komputerowych
+Petard Games sp. z o.o.8 Dzialalno w zakresie produkcji C Polska 66,59% 68,50%
+gier komputerowych
+DreamWay Games S.A. Dzialalno w zakresie produkcji B Polska 66,67% 66,67%
+gier komputerowych
+SimRail S.A. Dzialalno w zakresie produkcji B Polska 58,42% 58,88%
+gier komputerowych
+Septarian Games S.A. Dzialalno w zakresie produkcji C Polska 73,33% 73,33%
+gier komputerowych
+Shift Games S.A. Dzialalno w zakresie produkcji C Polska 68,63% 68,63%
+gier komputerowych
+SIM FARM S.A. Dzialalno w zakresie produkcji A Polska 87,83% 90,21%
+(d. Aurum Plus S.A.) gier komputerowych
+Strona 13 z 49
+Grupa Kapitalowa PLAYWAY S.A.
+Skrócone ródroczne skonsolidowane sprawozdanie finansowe za I pólrocze 2022 roku
+(wszystkie kwoty w tabelach wyraone w tysicach PLN, o ile nie podano inaczej)
+SOLIDGAMES sp. z o.o. Dzialalno w zakresie produkcji C Polska 73,53% 73,53%
+(d. CORMINTON INVESTMENTS sp. z o.o.) gier komputerowych
+RL9sport Games S.A. Dzialalno w zakresie produkcji C Polska 50,00% 50,00%
+gier komputerowych
+DIGITAL MELODY S.A. Dzialalno w zakresie produkcji A Polska 47,61% 51,90%
+(d. Charmander Solutions S.A.) gier komputerowych
+Farmind Studio sp. z o.o. (d. CRIMSON Dzialalno w zakresie produkcji A Polska 60,20% -
+LION ENTERTAINMENT sp. z o.o.) gier komputerowych
+1 Spólka zalena od Ultimate Games S.A. (podany udzial % dotyczy bezporedniego udzialu posiadanego przez Ultimate Games S.A. w spólce)
+2 Spólka zalena od Frozen District sp. z o.o. (podany udzial % dotyczy bezporedniego udzialu posiadanego przez Frozen District sp. z o.o. w spólce)
+3 Spólka zalena od Console Labs S.A. (podany udzial % dotyczy bezporedniego udzialu posiadanego przez Console Labs S.A. w spólce)
+4 Spólka zalena od Games Incubator S.A. (podany udzial % dotyczy bezporedniego udzialu posiadanego przez Games Incubator S.A. w spólce)
+5 Spólka zalena od PWay sp. z o.o. (podany udzial % dotyczy bezporedniego udzialu posiadanego przez PWay sp. z o.o. w spólce)
+6 Spólka zalena od Rockgame S.A. (podany udzial % dotyczy bezporedniego udzialu posiadanego przez Rockgame S.A. w spólce)
+7 Spólka zalena od GamePlanet S.A. (podany udzial % dotyczy bezporedniego udzialu posiadanego przez GamePlanet S.A. w spólce)
+8 Spólka zalena od GameFormatic S.A. (podany udzial % dotyczy bezporedniego udzialu posiadanego przez GameFormatic S.A. w spólce)
+W celu umoliwienia prawidlowej oceny sytuacji w Grupie kapitalowej, Zarzd Jednostki dominujcej dokonal podzialu tych
+spólek wedlug poniszych kategorii:
+A - Spólki, które wprowadzily swoje produkty do sprzeday, a ich wyniki znaczco wplywaj na wyniki Grupy kapitalowej
+B - Spólki, które tworz gry, ale ich wyniki obecnie nie wplywaj znaczco na wyniki Grupy kapitalowej
+C - Spólki, które opracowuj swoje pierwsze produkty, i s w pocztkowej fazie rozwoju
+D - Spólki, które na dzie publikacji sprawozdania nie zajmuj si produkcj gier komputerowych
+Czas trwania dzialalnoci jednostek wchodzcych w sklad Grupy kapitalowej jest nieograniczony. Sprawozdania finansowe
+jednostek zalenych sporzdzone zostaly za ten sam okres sprawozdawczy co sprawozdanie finansowe Jednostki
+dominujcej, przy zastosowaniu spójnych zasad rachunkowoci, za wyjtkiem spólek utworzonych w 2022 roku, które nie
+prowadzily swojej dzialalnoci za okres pelnych 6 miesicy.
+Wszystkie spólki zalene podlegaj konsolidacji metod peln.
+Strona 14 z 49
+Grupa Kapitalowa PLAYWAY S.A.
+Skrócone ródroczne skonsolidowane sprawozdanie finansowe za I pólrocze 2022 roku
+(wszystkie kwoty w tabelach wyraone w tysicach PLN, o ile nie podano inaczej)
+Jednostka dominujca wywiera ponadto znaczcy wplyw na nastpujce jednostki stowarzyszone, które w skonsolidowanym
+sprawozdaniu finansowym wyceniane s metod praw wlasnoci:
+Podzial Spólek ze Kraj % udzialów w kapitale
+Nazwa Glówna dzialalno wzgldu na ich
+istotno dla Grupy zaloenia 30.06.2022 31.12.2021
+UF Games S.A.1 Dzialalno w zakresie produkcji B Polska 32,04% 32,04%
+gier komputerowych
+Ultimate VR S.A. (d. Ultimate VR sp. z o.o.)1 Dzialalno w zakresie produkcji C Polska 20,75% 20,75%
+gier komputerowych
+100 Games sp. z o.o .1 Dzialalno w zakresie produkcji C Polska 39,04% 39,04%
+gier komputerowych
+GOLDEN EGGS STUDIO S.A. Dzialalno w zakresie produkcji C Polska 31,82% 31,82%
+(d. GOLDEN EGGS STUDIO sp. z o.o.) 1 gier komputerowych
+ConsoleWay S.A. Dzialalno w zakresie produkcji C Polska 32,16% 32,16%
+(d. Quantum S.A.)1 gier komputerowych
+Demolish Games S.A.1 Dzialalno w zakresie produkcji C Polska 38,26% 38,26%
+gier komputerowych
+Manager Games S.A. Dzialalno w zakresie produkcji C Polska 44,58% 44,58%
+(d. GT GOLD S.A.)1 gier komputerowych
+NPC Games S.A.¹ Dzialalno w zakresie produkcji C Polska 32,56% 32,56%
+gier komputerowych
+Ultimate Games Marketing S.A.¹ Dzialalno w zakresie produkcji D Polska 37,00% 37,00%
+gier komputerowych
+Grande Games S.A.¹ Dzialalno w zakresie produkcji C Polska 36,98% 40,00%
+gier komputerowych
+G11 S.A. ¹ Dzialalno w zakresie produkcji C Polska 28,00% 31,00%
+gier komputerowych
+Ultimate Licensing sp. z o.o.¹ Dzialalno w zakresie produkcji D Polska 40,00% 40,00%
+gier komputerowych
+Moonlit S.A. Dzialalno w zakresie produkcji B Polska 21,81% 21,81%
+gier komputerowych
+ECC Games S.A. Dzialalno w zakresie produkcji B Polska 24,69% 24,69%
+gier komputerowych
+Movie Games S.A. Dzialalno w zakresie produkcji A Polska 33,43% 33,43%
+gier komputerowych
+Goat Gamez S.A.2 Dzialalno w zakresie produkcji C Polska 24,78% 69,00%
+gier komputerowych
+TRUE GAMES SYNDICATE S.A.2 Dzialalno w zakresie produkcji C Polska 35,24% -
+gier komputerowych
+TRUE GAMES S.A.* Dzialalno w zakresie produkcji C Polska - 71,00%
+gier komputerowych
+MILL GAMES S.A.2 Dzialalno w zakresie produkcji C Polska 41,30% 41,30%
+gier komputerowych
+MD GAMES S.A. Dzialalno w zakresie produkcji
+(d. MD GAMES sp. z o.o.)2 gier komputerowych C Polska 28,57% 29,85%
+LIFESIM GAMES S.A.2 Dzialalno w zakresie produkcji B Polska 37,00% -
+gier komputerowych
+ROAD STUDIO S.A.2 Dzialalno w zakresie produkcji B Polska 60,17% 60,17%
+gier komputerowych
+MOVIE GAMES MOBILE S. A.2 Dzialalno w zakresie produkcji C Polska 25,00% 62,74%
+gier komputerowych
+Image Games S.A.2 Dzialalno w zakresie produkcji C Polska 47,87% 47,87%
+gier komputerowych
+BRAVE LAMB STUDIO S.A.2 Dzialalno w zakresie produkcji C Polska 23,32% 23,95%
+gier komputerowych
+Pixel Crow Games S.A.2 Dzialalno w zakresie produkcji C Polska 50,92% 36,96%
+gier komputerowych
+Pixel Crow sp. z o.o.** Dzialalno w zakresie produkcji C Polska - 52,13%
+gier komputerowych
+MOVIE GAMES VR S.A. 2 Dzialalno w zakresie produkcji C Polska 40,51% 41,88%
+gier komputerowych
+Detalion Games S.A. 2 Dzialalno w zakresie produkcji C Polska 32,77% -
+gier komputerowych
+DRAGO ENTERTAINMENT S.A. 2 Dzialalno w zakresie produkcji C Polska 10,02% -
+gier komputerowych
+CHERRYPICK GAMES S.A. 2 Dzialalno w zakresie produkcji C Polska 5,01% -
+gier komputerowych
+Strona 15 z 49
+Grupa Kapitalowa PLAYWAY S.A.
+Skrócone ródroczne skonsolidowane sprawozdanie finansowe za I pólrocze 2022 roku
+(wszystkie kwoty w tabelach wyraone w tysicach PLN, o ile nie podano inaczej)
+CreativeForge Games S.A. Dzialalno w zakresie produkcji A Polska 47,81% 47,81%
+gier komputerowych
+G-Devs sp. z o.o. 3 Dzialalno w zakresie produkcji C Polska 50,95% 62,81%
+gier komputerowych
+BLUM ENTERTAINMENT sp. z o.o. Dzialalno w zakresie produkcji
+(d. KG LIV sp. z o.o.)3 gier komputerowych C Polska 47,36% 52,81%
+Gambit Games Studio sp. z o.o. Dzialalno w zakresie produkcji
+(d. KG XCVIII sp. z o.o.)3 gier komputerowych C Polska 66,70% 71,46%
+SlavGames sp. z o.o.3 Dzialalno w zakresie produkcji C Polska - 49,42%
+gier komputerowych
+ANCIENT GAMES S.A.3 Dzialalno w zakresie produkcji C Polska 59,94% 53,22%
+gier komputerowych
+GARLIC JAM S.A. 3 Dzialalno w zakresie produkcji C Polska - 27,00%
+gier komputerowych
+NPC GAMES S.A. 3 Dzialalno w zakresie produkcji C Polska 27,42% 27,42%
+gier komputerowych
+Ultimate Games Marketing S.A.3 Dzialalno w zakresie produkcji C Polska 10,00% -
+gier komputerowych
+Baked Games S.A. Dzialalno w zakresie produkcji B Polska 26,69% 26,69%
+gier komputerowych
+Image Power S.A. Dzialalno w zakresie produkcji B Polska 21,66% 21,66%
+gier komputerowych
+Sonka S.A. Dzialalno w zakresie produkcji B Polska 36,66% 39,35%
+gier komputerowych
+PolySlash S.A. Dzialalno w zakresie produkcji B Polska 31,70% 33,20%
+(d. PolySlash sp. z o.o.) gier komputerowych
+Atomic Jelly S.A. Dzialalno w zakresie produkcji B Polska 23,15% 26,57%
+(d. Atomic Jelly sp. z o.o.) gier komputerowych
+SimFabric S.A. Dzialalno w zakresie produkcji B Polska 44,96% 44,96%
+(d. SimFabric sp. z o.o.) gier komputerowych
+Mobile Fabric S.A.4 Dzialalno w zakresie produkcji C Polska 59,08% 61,83%
+gier komputerowych
+VRFabric S.A. 4 Dzialalno w zakresie produkcji C Polska 48,86% 51,54%
+gier komputerowych
+Blind Warrior sp. z o.o. 4 Dzialalno w zakresie produkcji C Polska 24,80% 30,69%
+gier komputerowych
+GR GAMES S.A.4 Dzialalno w zakresie produkcji D Polska 14,45% 19,00%
+gier komputerowych
+Detalion Games S.A. Dzialalno w zakresie produkcji B Polska - 32,77%
+(d. Stolen Labs S.A.) gier komputerowych
+Pyramid Games S.A. Dzialalno w zakresie produkcji B Polska 44,76% 44,76%
+(d. Pyramid Games sp. z o.o.) gier komputerowych
+Iron Wolf Studio S.A. Dzialalno w zakresie produkcji B Polska 44,95% 47,95%
+gier komputerowych
+Live Motion Games S.A. Dzialalno w zakresie produkcji B Polska 42,74% 42,74%
+gier komputerowych
+Games Operators S.A. Dzialalno w zakresie produkcji A Polska 36,91% 36,91%
+(d.: Games Operators sp. z o.o.) gier komputerowych
+Space Boat Studios S.A. Dzialalno w zakresie produkcji B Polska 47,06% 47,06%
+(d. "Space Boat Studios" sp. z o.o.) gier komputerowych
+Ritual Interactive S.A. Dzialalno w zakresie produkcji C Polska 40,00% 40,00%
+(d. Circle Games S.A.) gier komputerowych
+Yeyuna sp. z o.o.5 Dzialalno w zakresie produkcji C Polska 31,43% 31,43%
+gier komputerowych
+Evor Games sp. z o.o.5 Dzialalno w zakresie produkcji C Polska 31,88% 31,88%
+gier komputerowych
+Actum Games sp. z o.o.5 Dzialalno w zakresie produkcji B Polska - 71,43%
+gier komputerowych
+MeanAstronauts S.A. 5 Dzialalno w zakresie produkcji C Polska 23,69% 23,69%
+gier komputerowych
+Play2Chill S.A. Dzialalno w zakresie produkcji B Polska 40,02% 30,93%
+(d. Play2Chill sp. z o.o.) gier komputerowych
+Titan Gamez sp. z o.o. Dzialalno w zakresie produkcji B Polska 43,47% 43,47%
+(d. Mobil Titans sp. z o.o.) gier komputerowych
+IGNIBIT S.A.6 Dzialalno w zakresie produkcji B Polska 12,27% 12,27%
+gier komputerowych
+Rock Square Thunder sp. z o.o.6 Dzialalno w zakresie produkcji C Polska 20,31% -
+gier komputerowych
+Strona 16 z 49
+Grupa Kapitalowa PLAYWAY S.A.
+Skrócone ródroczne skonsolidowane sprawozdanie finansowe za I pólrocze 2022 roku
+(wszystkie kwoty w tabelach wyraone w tysicach PLN, o ile nie podano inaczej)
+IGNIBIT S.A.7 Dzialalno w zakresie produkcji B Polska 22,64% 22,64%
+gier komputerowych
+MeanAstronauts S.A.7 Dzialalno w zakresie produkcji B Polska 42,65% 42,65%
+gier komputerowych
+Yeyuna sp. z o.o.8 Dzialalno w zakresie produkcji C Polska 33,33% 33,33%
+gier komputerowych
+Evor Games sp. z o.o. 8 Dzialalno w zakresie produkcji C Polska 33,82% 33,82%
+gier komputerowych
+G11 S.A. 8 Dzialalno w zakresie produkcji C Polska 40,00% 40,00%
+gier komputerowych
+ULTIMATE GAMES MARKETING S.A. 8 Dzialalno w zakresie produkcji C Polska 10,00% 10,00%
+gier komputerowych
+Woodland Games S.A. Dzialalno w zakresie produkcji B Polska 47,09% 47,43%
+(d. Woodland Games sp. z o.o.) gier komputerowych
+EPICVR sp. z o.o. Dzialalno w zakresie produkcji C Polska 22,75% 24,75%
+gier komputerowych
+CYBERDEVS S.A. (d. GARLIC JAM S.A.) Dzialalno w zakresie produkcji C Polska 30,91% 24,00%
+gier komputerowych
+Silk Road Games S.A. Dzialalno w zakresie produkcji D Polska 33,00% 33,00%
+gier komputerowych
+DIGITAL MELODY GAMES sp. z o.o. Dzialalno w zakresie produkcji A Polska 51,90% 51,90%
+gier komputerowych
+3R Games S.A. Dzialalno w zakresie produkcji A Polska 32,73% 32,73%
+gier komputerowych
+Grande Games S.A.9 Dzialalno w zakresie produkcji C Polska 27,91% 27,91%
+gier komputerowych
+FROGVILLE GAMES sp. z o.o.10 Dzialalno w zakresie produkcji C Polska 31,75% 40,00%
+gier komputerowych
+CodeAddict S.A. Dzialalno w zakresie produkcji C Polska 22,76% 25,00%
+gier komputerowych
+FORESTLIGHT GAMES S.A.*** Dzialalno w zakresie produkcji C
+(d.: FORESTLIGHT GAMES sp. z o.o.) gier komputerowych Polska 30,63% 49,91%
+Pixel Trapps sp. z o.o.11 Dzialalno w zakresie produkcji C Polska 49,60% 52,00%
+gier komputerowych
+Aurora Studio sp. z o.o. Dzialalno w zakresie produkcji C Polska 46,00% 46,00%
+(d. Furia Investment sp. z o.o.)11 gier komputerowych
+BINGLE GAMES sp. z o.o. Dzialalno w zakresie produkcji C Polska 33,00% -
+gier komputerowych
+MANYDEV STUDIO SPÓLKA Dzialalno w zakresie produkcji C
+EUROPEJSKA gier komputerowych Polska 32,86% -
+1 spólki stowarzyszone z Ultimate Games S.A. (warto % wykazana w tabeli dotyczy udzialu w kapitale posiadanego bezporednio przez spólk Ultimate Games S.A.)
+2 spólka zalena lub stowarzyszona z Movie Games S.A. (warto % wykazana w tabeli dotyczy udzialu w kapitale posiadanego bezporednio przez spólk Movie Games S.A.)
+3 spólka zalena lub stowarzyszona z CreativeForge Games S.A. (warto % wykazana w tabeli dotyczy udzialu w kapitale posiadanego bezporednio przez spólk
+CreativeForge Games S.A.)
+4 spólka zalena lub stowarzyszona z SimFabric S.A. (warto % wykazana w tabeli dotyczy udzialu w kapitale posiadanego bezporednio przez spólk SimFabric S.A.)
+5 spólka zalena lub stowarzyszona z Ritual Interactive S.A. (warto % wykazana w tabeli dotyczy udzialu w kapitale posiadanego bezporednio przez spólk Ritual Interactvie
+S.A.)
+6 spólka stowarzyszona z Titan Gamez sp. z o.o. (warto % wykazana w tabeli dotyczy udzialu w kapitale posiadanego bezporednio przez spólk Titan Gamez sp. z o.o.)
+7 Udzial posiadany bezporednio przez PlayWay S.A.
+8 spólka stowarzyszona z Rockgame S.A. (warto % wykazana w tabeli dotyczy udzialu w kapitale posiadanego bezporednio przez spólk Rockgame S.A.)
+9 spólka stowarzyszona z GamePlanet S.A. (warto % wykazana w tabeli dotyczy udzialu w kapitale posiadanego bezporednio przez spólk GamePlanet S.A.)
+10 spólka stowarzyszona z Play2Chill S.A. (warto % wykazana w tabeli dotyczy udzialu w kapitale posiadanego bezporednio przez spólk Play2Chill S.A.)
+*Spólka przestala istnie w wyniku polczenia ze spólk TRUE GAMES SYNDICATE S.A., które zostalo wpisane do Krajowego Rejestru Sdowego dnia 14 marca 2022 r.
+** Spólka przestala istnie w wyniku polczenia ze spólk Pixel Crow Games S.A., które zostalo wpisane do Krajowego Rejestru Sdowego dnia 14 stycznia 2022 r.
+*** Grupa Kapitalowa Forestlight Games S.A. w zwizku podwyszeniem kapitalu zakladowego - wpis do KRS 20.06.2022 r. - przestala stanowi jednostki zalene wobec
+PLAYWAY S.A. i stanowi teraz jednostki stowarzyszone w Grupie Kapitalowej PLAYWAY S.A.
+1.2. Podstawowa dzialalno Grupy Kapitalowej
+Podstawowa dzialalno Grupy Kapitalowej obejmuje dzialalno wydawnicz w zakresie gier komputerowych.
+1.3. Warto firmy
+30.06.2022 31.12.2021
+Warto firmy - jednostki zalene 1 430 1 415
+Warto firmy - jednostki stowarzyszone 1 277 1 277
+RAZEM: 2 707 2 692
+Strona 17 z 49
+Grupa Kapitalowa PLAYWAY S.A.
+Skrócone ródroczne skonsolidowane sprawozdanie finansowe za I pólrocze 2022 roku
+(wszystkie kwoty w tabelach wyraone w tysicach PLN, o ile nie podano inaczej)
+2. Przyjte zasady rachunkowoci
+Niniejsze skrócone ródroczne skonsolidowane sprawozdanie finansowe zostalo sporzdzone zgodnie z Midzynarodowymi
+Standardami Sprawozdawczoci Finansowej (,,MSSF") oraz MSSF zatwierdzonymi przez Uni Europejsk (,,UE"), w tym przede
+wszystkim majcymi zastosowanie do sprawozdawczoci ródrocznej (MSR 34).
+Skrócone ródroczne skonsolidowane sprawozdanie finansowe nie zawiera wszystkich informacji, które ujawniane s
+w rocznym sprawozdaniu finansowym sporzdzonym zgodnie z MSSF. Niniejsze skonsolidowane sprawozdanie finansowe
+naley czyta lcznie ze skonsolidowanym sprawozdaniem finansowym Grupy Kapitalowej PlayWay S.A. za 2021 rok.
+Rokiem obrotowym Jednostki dominujcej oraz spólek zalenych jest rok kalendarzowy.
+2.1. Waluta funkcjonalna i sprawozdawcza
+Pozycje zawarte w skróconym ródrocznym skonsolidowanym sprawozdaniu finansowym wycenia si w walucie
+podstawowego rodowiska gospodarczego, w którym Grupa prowadzi dzialalno (,,waluta funkcjonalna"). Sprawozdanie
+finansowe prezentowane jest w tysicach PLN (chyba, e w nocie informacji dodatkowej wskazano inaczej). Polski nowy zloty
+(PLN) jest walut funkcjonaln i walut prezentacji Grupy. Wybór waluty funkcjonalnej w przypadku jednostki prowadzcej
+dzialalno na rynkach midzynarodowych i identyfikacja waluty, któr naley uzna za walut uywan w podstawowym
+rodowisku ekonomicznym, w jakim prowadzi dzialalno Grupa i jednostki wchodzce w jej sklad, jest decyzj subiektywn.
+Jednostka dominujca monitoruje istotne zmiany w rodowisku ekonomicznym, które moglyby wplyn na zmian wyboru
+waluty funkcjonalnej Jednostki dominujcej i jej jednostek podporzdkowanych.
+Transakcje w walutach obcych wykazuje si w ksigach w wartoci nominalnej, przeliczonej na zlote polskie wedlug kursu
+redniego NBP. W momencie realizacji rónice kursowe od nalenoci i zobowiza wykazywane s jako pozostale przychody
+finansowe lub pozostale koszty finansowe i w rachunku zysków i strat ujmowane s wynikowo.
+Poszczególne pozycje aktywów i pasywów na koniec okresu sprawozdawczego, wyraone w walutach innych ni polski zloty,
+wycenia si po kursie rednim NBP z ostatniego dnia okresu sprawozdawczego. Rónice kursowe wynikajce z przeliczenia
+zagranicznych rodków pieninych na koniec okresu sprawozdawczego uznaje si za przychody i koszty finansowe.
+Liczby w sprawozdaniu finansowym zostaly zaokrglone do tysicy PLN. Niektóre liczby wykazane sumarycznie w niniejszym
+sprawozdaniu mog nie stanowi dokladnych sum arytmetycznych wartoci wchodzcych w ich sklad z uwagi na prezentacj
+sprawozdania w tysicach PLN i stosowane zaokrglenia.
+2.2. Zatwierdzenie sprawozdania finansowego
+Niniejsze skrócone ródroczne skonsolidowane sprawozdanie finansowe zostalo zatwierdzone do publikacji przez Zarzd
+Jednostki dominujcej w dniu 30 wrzenia 2022 roku.
+2.3. Podstawa sporzdzenia sprawozdania finansowego oraz owiadczenie o zgodnoci
+Zarzd Jednostki dominujcej owiadcza, i ródroczne skrócone sprawozdanie finansowe Grupy kapitalowej PlayWay S.A.,
+jak i dane porównywalne, zostalo sporzdzone wedle najlepszej wiedzy, wedlug stanu na dzie 30 czerwca 2022roku, zgodnie
+z obowizujcymi zasadami rachunkowoci. ródroczne skrócone skonsolidowane sprawozdanie finansowe Grupy
+kapitalowej PlayWay S.A. odzwierciedla sytuacj majtkow i finansow oraz wynik finansowy Grupy w sposób prawdziwy,
+rzetelny i jasny.
+Prezentowane ródroczne skrócone skonsolidowane sprawozdanie finansowe zostalo sporzdzone zgodnie
+z Midzynarodowymi Standardami Sprawozdawczoci Finansowej (MSSF) w szczególnoci w zgodnoci z MSR 34 ,,ródroczne
+sprawozdania finansowe" przyjtymi przez Uni Europejsk, opublikowanymi i obowizujcymi w czasie przygotowywania
+ródrocznego skonsolidowanego sprawozdania finansowego.
+Podczas sporzdzania ródrocznego skróconego skonsolidowanego sprawozdania finansowego przestrzegano tych samych
+zasad (polityki) rachunkowoci i metod obliczeniowych co w sprawozdaniu finansowym za rok 2021 i naley te dane czyta
+lcznie.
+Jednostka stowarzyszona jest to jednostka, na któr inwestor wywiera znaczcy wplyw. Inwestycje w jednostkach
+stowarzyszonych wyceniane s w sprawozdaniu finansowym wedlug metody praw wlasnoci, wedlug której inwestycja jest
+pocztkowo ujmowana wedlug kosztu, a nastpnie po dniu nabycia jej warto jest korygowana odpowiednio o zmian
+Strona 18 z 49
+Grupa Kapitalowa PLAYWAY S.A.
+Skrócone ródroczne skonsolidowane sprawozdanie finansowe za I pólrocze 2022 roku
+(wszystkie kwoty w tabelach wyraone w tysicach PLN, o ile nie podano inaczej)
+udzialu inwestora w aktywach netto jednostki, w której dokonano inwestycji. Zysk lub strata inwestora obejmuje jego udzial
+w zysku lub stracie jednostki, w której dokonano inwestycji, a inne calkowite dochody inwestora obejmuj jego udzial
+w innych calkowitych dochodach jednostki, w której dokonano inwestycji.
+2.4. Nowe standardy, interpretacje i zmiany opublikowanych standardów
+Zasady (polityki) rachunkowoci zastosowane do sporzdzenia ródrocznego skróconego jednostkowego sprawozdania
+finansowego s spójne z tymi, które zastosowano przy sporzdzaniu rocznego sprawozdania finansowego Spólki za rok, który
+rozpoczl si 1 stycznia 2021 roku, z wyjtkiem zmian do standardów i nowych standardów i interpretacji zatwierdzonych
+przez Uni Europejsk, które obowizuj dla okresów sprawozdawczych rozpoczynajcych si w dniu lub po 1 stycznia 2022
+roku:
+· Zmiany do:
+o MSSF 3 ,,Polczenia przedsiwzi"
+o MSR 16 ,,Rzeczowe aktywa trwale"
+o MSR 37 ,,Rezerwy, zobowizania warunkowe i aktywa warunkowe"
+o Roczne zmiany do standardów 2018-2020
+zatwierdzone w UE, obowizujcy w odniesieniu do okresów rocznych rozpoczynajcych si 1 stycznia 2022 roku lub po
+tej dacie,
+Spólka nie skorzystala z moliwoci wczeniejszego zastosowania standardów i zmian do standardów oraz interpretacji KIMSF
+wydanych przez Rad Midzynarodowych Standardów i zatwierdzonych przez Uni Europejsk, które mona zastosowa dla
+okresów sprawozdawczych rozpoczynajcych si w dniu lub po 1 stycznia 2022 roku:
+· MSSF 17 ,,Umowy ubezpieczeniowe", zatwierdzone w UE, obowizujce w odniesieniu do okresów rocznych
+rozpoczynajcych si 1 stycznia 2023 roku;
+· Zmiany do MSR 1 oraz do Praktyczne Rozwizania 2 do Midzynarodowych Standardów Sprawozdawczoci
+Finansowej - ,,Ujawnienia w zakresie polityki rachunkowoci", zatwierdzone w UE, obowizujcy w odniesieniu do
+okresów rocznych rozpoczynajcych si 1 stycznia 2023 roku lub po tej dacie;
+· Zmiany do MSR 8 ,,Polityka rachunkowoci. Zmiany w szacunkach i bldach rachunkowych: definicja szacunków
+rachunkowych", zatwierdzone w UE, obowizujcy w odniesieniu do okresów rocznych rozpoczynajcych si 1
+stycznia 2023 roku lub po tej dacie;
+· Zmiany do MSR 12 Podatek dochodowy ,,Aktywa i rezerwy z tytulu odroczonego podatku dochodowego wynikajce
+z pojedynczej transakcji", zatwierdzone w UE, obowizujcy w odniesieniu do okresów rocznych rozpoczynajcych
+si 1 stycznia 2023 roku lub po tej dacie;
+· Zmiany do MSSF 17 ,,Umowy ubezpieczeniowe: wstpne zastosowanie MSSF 17 oraz MSSF 9 - informacje
+porównawcze", zatwierdzone w UE, obowizujce w odniesieniu do okresów rocznych rozpoczynajcych si 1
+stycznia 2023 roku lub po tej dacie;
+MSSF/MSR w ksztalcie zatwierdzonym przez UE nie róni si obecnie w znaczcy sposób od regulacji wydanych przez Rad
+Midzynarodowych Standardów Rachunkowoci (RMSR), z wyjtkiem poniszych nowych standardów, zmian do standardów
+oraz nowej interpretacji, które wedlug stanu na dzie 30 czerwca 2022 roku nie zostaly jeszcze zatwierdzone do stosowania
+w UE (ponisze daty wejcia w ycie odnosz si do standardów w wersji pelnej):
+· Zmiany do MSR 1 ,,Prezentacja sprawozda finansowych - klasyfikacja zobowiza jako krótkoterminowe lub
+dlugoterminowe", niezatwierdzone w UE, obowizujcy w odniesieniu do okresów rocznych rozpoczynajcych si
+1 stycznia 2023 roku lub po tej dacie.
+Wedlug szacunków Grupy wyej wymienione nowe standardy oraz zmiany do istniejcych standardów nie mialyby istotnego
+wplywu na sprawozdanie finansowe, jeeli zostalyby zastosowane przez Grup na dzie bilansowy.
+Strona 19 z 49
+Grupa Kapitalowa PLAYWAY S.A.
+Skrócone ródroczne skonsolidowane sprawozdanie finansowe za I pólrocze 2022 roku
+(wszystkie kwoty w tabelach wyraone w tysicach PLN, o ile nie podano inaczej)
+2.5. Okres objty sprawozdaniem i danymi porównywalnymi dla prezentowanego sprawozdania finansowego
+Skrócone ródroczne skonsolidowane sprawozdanie finansowe zostalo sporzdzone na dzie 30 czerwca 2022 roku
+i obejmuje okres 6 miesicy.
+Dla danych prezentowanych w skróconym ródrocznym skonsolidowanym sprawozdaniu z sytuacji finansowej oraz
+skróconym ródrocznym skonsolidowanym sprawozdaniu ze zmian w kapitale wlasnym zaprezentowano porównywalne dane
+finansowe na dzie 31 grudnia 2021 roku oraz 30.06.2021 roku. Dla danych prezentowanych w pozycjach pozabilansowych
+zaprezentowano porównywalne dane finansowe na dzie 31 grudnia 2021 roku.
+Dla danych prezentowanych w skróconym ródrocznym skonsolidowanym sprawozdaniu z calkowitych dochodów oraz w
+skróconym ródrocznym skonsolidowanym sprawozdaniu z przeplywów pieninych zaprezentowano porównywalne dane
+finansowe za okres od 1 stycznia 2021 roku do 30 czerwca 2021 roku.
+2.6. Zaloenie kontynuacji dzialalnoci
+ródroczne skrócone skonsolidowane sprawozdanie finansowe zostalo sporzdzone przy zaloeniu kontynuacji dzialalnoci
+w dajcej si przewidzie przyszloci. Na dzie zatwierdzenia ródrocznego skróconego skonsolidowanego sprawozdania
+finansowego do publikacji nie istniej adne okolicznoci wskazujce na zagroenie kontynuacji dzialalnoci gospodarczej
+przez Grup.
+2.7. Przewidywany wplyw pandemii na dzialalno Grupy Kapitalowej oraz Jednostki dominujcej
+Na dzie 30 czerwca 2022 roku, jak i na dzie sporzdzenia niniejszego skróconego ródrocznego skonsolidowanego
+sprawozdania Jednostka dominujca uwaa sytuacj zwizan ze stanem pandemii koronawirusa, który nastpnie zostal
+zmieniony na stan zagroenia epidemiologicznego, i jego skutkami za zdarzenie niepowodujce korekt w skróconym
+ródrocznym skonsolidowanym sprawozdaniu finansowym za I pólrocze 2022 roku.
+Kierownictwo Jednostki dominujcej nie odnotowalo zauwaalnego wplywu na sprzeda lub lacuch dostaw Grupy. Jednake
+przewidzenie przyszlych skutków nie jest moliwe. Jednostka dominujca oraz Grupa bd nadal monitorowa potencjalny
+wplyw epidemii i podejm wszelkie moliwe kroki, aby zlagodzi wszelkie negatywne skutki dla Jednostki dominujcej oraz
+Grupy.
+3. Segmenty operacyjne
+W oparciu o definicj zawart w MSSF 8, dzialalno Grupy oparta jest o:
+· produkcj i sprzeda gier oraz aplikacji na platformy mobilne z systemami operacyjnymi iOS i Android,
+· produkcj i sprzeda gier oraz aplikacji na komputery typu PC, PlayStation, Xbox oraz Mac.
+Dzialalno ta zostala zaprezentowana w ródrocznym skróconym skonsolidowanym sprawozdaniu finansowym w ramach
+jednego segmentu operacyjnego, poniewa:
+· przychody ze sprzeday oraz realizowane zyski z tej dzialalnoci przekraczaj lcznie 75% wartoci generowanych
+przez Grup kapitalow,
+· nie s sporzdzane oddzielne informacje finansowe dla poszczególnych kanalów sprzedaowych, co jest zwizane
+z charakterystyk brany,
+· w zwizku z brakiem wydzielonych segmentów, tj. brakiem dostpnoci odrbnych informacji finansowych dla
+poszczególnych typów gier, decyzje operacyjne podejmowane s na podstawie wielu szczególowych analiz
+i wyników finansowych osiganych na sprzeday wszystkich produktów we wszystkich kanalach dystrybucji,
+· Zarzd Jednostki dominujcej z uwagi na specyfik dystrybucji, dokonuje decyzji o alokowaniu zasobów na
+podstawie osignitych i przewidywanych wyników Grupy, jak równie planowanych zwrotów z zaalokowanych
+zasobów oraz analiz otoczenia.
+4. Informacje geograficzne
+Grupa sprzedaje swoje produkty przede wszystkim za porednictwem internetowych platform sprzeday takich jak Steam,
+PlayStation Store, Xbox Store, Google Play, App Store, Nintendo E-shop. Sprzeda odbywa si na rynku globalnym, a raporty
+dostarczane przez poszczególne platformy nie daj moliwoci ustalenia struktury sprzeday wedlug obszarów
+geograficznych, bez koniecznoci ponoszenia znaczcych kosztów zwizanych z analiz danych.
+Strona 20 z 49
+Grupa Kapitalowa PLAYWAY S.A.
+Skrócone ródroczne skonsolidowane sprawozdanie finansowe za I pólrocze 2022 roku
+(wszystkie kwoty w tabelach wyraone w tysicach PLN, o ile nie podano inaczej)
+W zwizku z powyszym, majc na uwadze postanowienia MSSF 8, Jednostka dominujca odstpila od prezentacji
+przychodów ze sprzeday z podzialem na obszary geograficzne.
+5. Podstawowe produkty, towary lub uslugi wraz z ich okreleniem wartociowym i ilociowym
+5.1 Sprzeda w podziale na istotnych klientów
+30.06.2022 Udzial %
+Valve Corporation 64 234 52,6%
+Microsoft One Microsoft Way 22 390 18,3%
+Sony 10 798 8,8%
+Nintendo 5 479 4,5%
+Forever Entertaiment 2 026 1,7%
+Pozostale 17 227 14,1%
+RAZEM: 122 156 100,0%
+5.2 Sprzeda kwotowa wanych produktów ( w tys. USD brutto** ) na platformie Steam, przypadajca na
+pocztkowe okresy :
+House Mr. Drug HF HF Thief HF Tank HF
+Steam tys USD br. CMS21+ CMS18+ F. Uboat Cooking Prepper D. Tenants Pets Lux S. Garden M. HGTV
+Dzie 1 1558 690 428 560 281 310 325 356 411 350 184 305 192 223
+Dzie 2 708 400 344 275 194 229 172 213 177 167 166 117 132 117
+Dzie 3 601 274 310 155 185 168 148 127 112 100 169 84 102 67
+Dzie 4 481 227 266 137 168 137 120 105 85 71 135 65 83 49
+Dzie 5 437 183 252 128 123 85 103 66 56 45 109 43 54 31
+Suma dni 1-5 3785 1774 1600 1255 951 929 868 867 841 772 763 614 563 487
+30 dni 6755 3694 4736 1917 2070 1546 1739 1865 1386 1202 1441 1195 884 856
+60 dni 8117 4804 6959 2181 2466 1758 2144 2254 1708 1406 2466 1604 1027 1143
+CMS21 - Car Mechanic
+Simulator (+2DLC) (+2DLC)
+5.3 Sprzeda kwotowa ( w tys. USD netto ) na platformie Xbox i PlayStation, przypadajca na pocztkowe okresy :
+Konsole tys USD C21 C21 C21 C21 CMS CMS CMS CMS HF HF HF HF Thief Thief
+brutto X1 SIEA SIEE suma X1 SIEA SIEE suma X1 SIEA SIEE suma X1 SIEA
+Dzie 1 243 111 117 471 176 40 60 276 34 30 26 90 64 5
+Dzie 2 125 54 57 236 107 30 45 182 51 15 34 100 74 5
+Dzie 3 119 49 51 219 88 30 35 153 40 11 21 72 54 5
+Dzie 4 120 47 49 216 97 25 30 152 45 12 23 80 46 4
+Dzie 5 96 33 35 164 100 25 30 155 35 13 24 72 48 4
+Suma dni 1-2-3-4-5 703 294 309 1306 568 150 200 918 205 81 128 414 286 23
+C21 SIEE - prognoza oparta na wstpnym ogólnym miesicznym raporcie
+C21 - Car Mechanic Simulator 21 + DLC
+CMS - Car Mechanic Simulator 18 + DLC
+Strona 21 z 49
+Grupa Kapitalowa PLAYWAY S.A.
+Skrócone ródroczne skonsolidowane sprawozdanie finansowe za I pólrocze 2022 roku
+(wszystkie kwoty w tabelach wyraone w tysicach PLN, o ile nie podano inaczej)
+5.4 Sprzeda ilociowa ( w tys. sztuk brutto ) na platformie PC najwaniejszych premier w 2021-2022 roku, liczona
+do dnia 16.09.2022
+CMS21 680
+CMS21 - DLC 1226
+House Flipper Luxury 329
+The Tenants 301
+House Flipper Pets 213
+Mr. Prepper 229
+Farm Manager 21 101
+House Builder 86
+Bum simulator 84
+Animal Shelter 83
+Tabela nie dotyczy produktów innych spólek z Grupy, które ju s notowane na gieldzie.
+Iloci podane na dzie 16.09.2022 r., i mog podlega pod refundacje, na któr klient Steam ma 14 dni.
+5.5 Sprzeda w sklepie STEAM ( Top 5 gry PC) - aktywacje w sztukach w okresie 01.01.2022 - 30.06.2022 r.
+(dotyczy tylko gier dystrybuowanych bezporednio z konta wydawniczego Spólki, liczone w tys szt.):
+CMS2021 - DLC 429
+CMS2021 172
+Thief Simulator 170
+UBOAT 55
+CMS2018 51
+5.6 Sprzeda kwotowa najwaniejszych grup produktowych na kontach PlayWay, wyraona ( w tys. zl )
+Nazwa produktu 1.01.2022 - 30.06.2022 1.01.2021 - 30.06.2021 zmiana
+CMS 2018+2021 ( PC+X+PS) 27 529 19 520 41%
+House Flipper ( PC+X+PS) 29 945 22 046 36%
+Thief Simulator ( PC+X+PS) 3 314 4 238 -22%
+UBOAT 1 650 2 449 -33%
+suma 62 437 48 253 29%
+5.7 Regionalny podzial procentowy sprzeday z konta Steam PlayWay liczony od 01.01.2022 r. do 16.09.2022 r.
+kraj % rodzaj
+01.01.2022 - 16.09.2022 01.01.2021 - 31.12.2021
+tytul procent opis procent opis Zmiana %
+Stany Zjednoczone 35,2% kwotowo 30,9% kwotowo 14%
+25,5% ilociowo 23,5% ilociowo 9%
+Niemcy 9,9% kwotowo 11,0% kwotowo -10%
+8,0% ilociowo 7,8% ilociowo 3%
+Chiny 5,8% kwotowo 7,1% kwotowo -18%
+7,6% ilociowo 10,5% ilociowo -28%
+Wielka Brytania 5,8% kwotowo 6,4% kwotowo -9%
+4,8% ilociowo 4,6% ilociowo 4%
+Francja 3,7% kwotowo 4,4% kwotowo -16%
+3,3% ilociowo 3,7% ilociowo -11%
+Kanada 4,3% kwotowo 4,2% kwotowo 2%
+3,3% ilociowo 3,4% ilociowo -3%
+Polska 2,9% kwotowo 3,3% kwotowo -12%
+Strona 22 z 49
+Grupa Kapitalowa PLAYWAY S.A.
+Skrócone ródroczne skonsolidowane sprawozdanie finansowe za I pólrocze 2022 roku
+(wszystkie kwoty w tabelach wyraone w tysicach PLN, o ile nie podano inaczej)
+3,2% ilociowo 3,8% ilociowo -16%
+Australia 3,4% kwotowo 3,3% kwotowo 3%
+2,6% ilociowo 2,4% ilociowo 8%
+6. W przypadku gdy ródroczne skrócone sprawozdanie finansowe podlegalo badaniu lub przegldowi przez podmiot
+uprawniony do badania sprawozda finansowych, raport kwartalny zawiera odpowiednio opini o badanym
+kwartalnym skróconym sprawozdaniu finansowym lub raport z jego przegldu.
+Raport niezalenego bieglego rewidenta z przegldu ródrocznego skróconego skonsolidowanego sprawozdania finansowego
+stanowi zalcznik do niniejszego sprawozdania.
+7. Komentarz objaniajcy, dotyczcy sezonowoci lub cyklicznoci dzialalnoci w okresie ródrocznym
+Sezonowo w dzialalnoci Grupy nie wystpuje.
+8. Rodzaj oraz kwoty pozycji wplywajcych na aktywa, zobowizania, kapital wlasny, zysk netto lub przeplywy pienine,
+które s nietypowe ze wzgldu na ich rodzaj, wielko lub czstotliwo
+W I pólroczu 2022 roku nie wystpily pozycje nietypowe ze wzgldu na ich rodzaj, wielko lub czstotliwo.
+9. Rodzaj oraz kwoty zmian wartoci szacunkowych kwot, które byly prezentowane w poprzednich okresach pólrocznych
+biecego roku obrotowego, lub zmiany wartoci szacunkowych kwot, które byly prezentowane w poprzednich latach
+obrotowych
+Wartoci szacunkowe 30.06.2022 31.12.2021
+Aktywa z tytulu odroczonego podatku dochodowego 667 388
+Rezerwa z tytulu odroczonego podatku dochodowego 42 234 39 422
+10. Informacja o emisji, wykupie i splacie dlunych i kapitalowych papierów wartociowych
+W I pólroczu 2022 roku spólki Grupy kapitalowej nie emitowaly, nie dokonywaly wykupu i splaty dlunych oraz kapitalowych
+papierów wartociowych.
+11. Informacja o wyplaconych dywidendach (lcznie lub w przeliczeniu na jedn akcj), w podziale na akcje zwykle
+i pozostale akcje
+Stosownie do raportu biecego nr 10/2022 z dnia 20 czerwca 2022 r., Spólka poinformowala, i na Zwyczajnym Walnym
+Zgromadzeniu Spólki (dalej: ZWZ), które odbylo si w dniu 20 czerwca 2022 roku, podjta zostala uchwala nr 8 w sprawie
+podzialu zysku netto za rok obrotowy 2021 oraz ustalenia dnia dywidendy i terminu jej wyplaty, na podstawie której ZWZ
+przeznaczylo kwot 126 852 000,00 zl (slownie: sto dwadziecia sze milionów osiemset pidziesit dwa tysice zlotych i
+zero groszy) na wyplat dywidendy, co dalo 19,22 zl (slownie: dziewitnacie zlotych i dwadziecia dwa grosze) dywidendy
+na jedn akcj. Dywidend objte zostaly wszystkie akcje, tj. 6 600 000 sztuk akcji.
+ZWZ ustalilo dzie dywidendy na dzie 28 czerwca 2022 roku, za termin wyplaty dywidendy na dzie 6 lipca 2022 roku.
+12. Informacja o zdarzeniach nastpujcych po zakoczeniu okresu ródrocznego, które nie zostaly uwzgldnione
+w sprawozdaniu finansowym za dany okres pólroczny
+Stosownie do raportu biecego nr 19/2022 z dnia 17 lipca 2022 r., Big Cheese Studio S.A. z siedzib w Lodzi poinformowala,
+e w dniu 15 lipca 2022 roku ustalona zostala na dzie 28 lipca 2022 roku data premiery gry Cooking Simulator VR, na
+najwikszej platformie VR, tj. Oculus VR. Cena ww. gry, zostala ustalona na 25 USD.
+Stosownie do raportu biecego nr 20/2022 z dnia 2 sierpnia 2022 r., w nawizaniu do raportu biecego nr 19/2022 z dnia
+17 lipca 2022 roku, Big Cheese Studio S.A. z siedzib w Lodzi poinformowala, e w dniu 1 sierpnia 2022 roku Spólka otrzymala
+wiadomo od Gameboom VR S.A., e poniesione przez Big Cheese Studio S.A. koszty produkcji portu gry Cooking Simulator
+Strona 23 z 49
+Grupa Kapitalowa PLAYWAY S.A.
+Skrócone ródroczne skonsolidowane sprawozdanie finansowe za I pólrocze 2022 roku
+(wszystkie kwoty w tabelach wyraone w tysicach PLN, o ile nie podano inaczej)
+VR (dalej "Gra") na platform Oculus VR zwrócily si w caloci po piciu godzinach od premiery Gry na tej platformie. Zgodnie
+z zawart z Gameboom VR S.A. umow na port Gry na ww. platform Big Cheese Studio S.A. przysluguje 50 % przychodu ze
+sprzeday Gry do kwoty 8 mln zl oraz 60% przychodu po przekroczeniu tej kwoty.
+Dnia 05.08.2022 r. zarzd spólki Big Cheese Studio S.A. (dalej: BCS) poinformowal, raportem biecym nr 21/2022, e BCS
+zawarla z Microsoft Corporation umow, na podstawie której gra Cooking Simulator bdzie dostpna w subskrypcji Xbox
+Game Pass. Informacja o zawarciu ww. umowy zostala zakwalifikowana przez BCS jako informacja poufna, w rozumieniu art.
+7 Rozporzdzenia Parlamentu Europejskiego i Rady UE nr 596/2014 z dnia 16 kwietnia 2014 r. w sprawie naduy na rynku
+(rozporzdzenia w sprawie naduy na rynku) oraz uchylajcego dyrektyw 2003/124/WE, 2003/125/WE i 2004/72/WE
+rozporzdzenia MAR, ze wzgldu na istotn w skali dzialalnoci Spólki warto umowy, która wynosi 600 000 USD, co stanowi
+okolo 22 % zysku netto oraz okolo 17 % wartoci przychodów netto BCS ze sprzeday produktów, towarów i materialów za
+ostatni rok obrotowy. Nadto Zarzd BCS przewiduje, e wspólpraca realizowana na podstawie ww. umowy znaczco wplynie
+na przychody BCS, wobec czego informacja o jej zawarciu moe by istotna dla inwestorów w kontekcie ich przyszlych decyzji
+inwestycyjnych.
+Gra ,,Cooking Simulator" w subskrypcji Xbox Game Pass miala swoj premier ju 9 sierpnia 2022 roku, dziki czemu
+podniosla równie znaczco zainteresowanie sam gr oraz sprzeda dodatku DLC na platformie Xbox.
+13. Instrumenty finansowe
+Do glównych instrumentów finansowych, które posiada Grupa, nale aktywa finansowe, takie jak nalenoci z tytulu dostaw
+i uslug, rodki pienine i depozyty krótkoterminowe, które powstaj bezporednio w toku prowadzonej przez ni
+dzialalnoci.
+Zasad stosowan przez Grup obecnie i przez caly okres objty sprawozdaniem jest nieprowadzenie obrotu instrumentami
+finansowymi.
+Grupa nie stosuje pochodnych instrumentów zabezpieczajcych przed ryzykiem kursowym.
+Warto godziwa instrumentów finansowych, jakie Grupa posiadala na dzie 30 czerwca 2022 roku i 31 grudnia 2021 roku
+nie odbiegala istotnie od wartoci prezentowanej w sprawozdaniach finansowych za poszczególne lata z nastpujcych
+przyczyn:
+ w odniesieniu do instrumentów krótkoterminowych ewentualny efekt dyskonta nie jest istotny,
+ instrumenty te dotycz transakcji zawieranych na warunkach rynkowych.
+13.1. Hierarchia wyceny wedlug wartoci godziwej
+Jednostka dominujca dokonuje wyceny wartoci godziwej poslugujc si nastpujc hierarchi:
+ ceny notowane (nieskorygowane) z aktywnych rynków dla identycznych aktywów lub zobowiza;
+ dane wejciowe inne ni notowane ceny poziomu 1, które s porednio lub bezporednio moliwe do
+zaobserwowania. Jeli skladnik aktywów lub zobowizanie ma okrelony okres ycia, dane wejciowe musz by
+moliwe do zaobserwowania zasadniczo przez caly ten okres;
+ dane wejciowe, które nie opieraj si na danych rynkowych moliwych do zaobserwowania. Zastosowane
+zaloenia musz odzwierciedla te, które bylyby zastosowane przez uczestników rynku, wlczajc ryzyko.
+Na dzie 30 czerwca 2022 roku i 31 grudnia 2021 roku Jednostka dominujca posiadala instrumenty finansowe wycenione
+w wartoci godziwej w postaci certyfikatów inwestycyjnych posiadanych przez Jednostk dominujc oraz akcji spólek
+notowanych na rynku Newconnect.
+Na dzie 30 czerwca 2022 roku nie wystpily zdarzenia majce wplyw na warto godziw aktywów finansowych i zobowiza
+finansowych Jednostki dominujcej.
+13.2. W przypadku instrumentów finansowych wycenianych w wartoci godziwej - informacje o zmianie sposobu
+(metody) jej ustalenia
+W biecym okresie nie mialy miejsca zmiany metod ustalania wartoci godziwej.
+14. Informacja o odpisach aktualizujcych warto zapasów do wartoci netto moliwej do uzyskania i odwrócenie takiego
+odpisu
+W okresie objtym ródrocznym skróconym skonsolidowanym sprawozdaniem finansowym Grupa nie dokonywala odpisów
+aktualizujcych warto zapasów.
+Strona 24 z 49
+Grupa Kapitalowa PLAYWAY S.A.
+Skrócone ródroczne skonsolidowane sprawozdanie finansowe za I pólrocze 2022 roku
+(wszystkie kwoty w tabelach wyraone w tysicach PLN, o ile nie podano inaczej)
+15. Odpis aktualizujcy z tytulu utraty wartoci aktywów finansowych, rzeczowych aktywów trwalych, wartoci
+niematerialnych lub innych aktywów oraz odwrócenie takiego odpisu
+W okresie objtym ródrocznym skróconym sprawozdaniem finansowym Grupa nie dokonywala odpisów aktualizujcych
+warto aktywów finansowych, rzeczowych aktywów trwalych, wartoci niematerialnych lub innych aktywów.
+16. Rozwizanie wszelkich rezerw na koszty restrukturyzacji
+Nie dotyczy Grupy.
+17. Informacje o istotnych rozliczeniach z tytulu spraw sdowych
+W I pólroczu 2022 roku nie dokonano istotnych rozlicze z tytulu spraw sdowych. Grupa nie byla te stron adnych spraw
+sdowych.
+18. Informacja o nabyciu i sprzeday rzeczowych aktywów trwalych
+W I pólroczu 2022 roku nie wystpily istotne transakcje nabycia i sprzeday rzeczowych aktywów trwalych.
+19. Informacja o poczynionych zobowizaniach na rzecz dokonania zakupu rzeczowych aktywów trwalych
+W I pólroczu 2022 roku nie wystpily istotne zdarzenia dotyczce zakupu rzeczowych aktywów trwalych majce charakter
+istotnego zobowizania.
+20. Informacja o korektach bldów poprzednich okresów
+W okresie objtym niniejszym ródrocznym skróconym skonsolidowanym sprawozdaniem korekty bldów nie wystpily.
+21. Informacje o niesplaconych kredytach, poyczkach lub o naruszeniu postanowie umowy poyczki, w odniesieniu do
+których nie podjto adnych dziala naprawczych do koca okresu sprawozdawczego
+Grupa na dzie 30 czerwca 2022 roku nie byla stron adnych umów kredytowych lub poyczkowych, w przypadku których
+doszloby do naruszenia postanowie umownych.
+Lczna warto poyczek otrzymanych przez jednostki zalene wchodzce w sklad Grupy Kapitalowej na dzie 30 czerwca
+2022 roku wyniosla 132 tys. zl.
+22. Informacja o transakcjach z podmiotami powizanymi
+Transakcje midzy Emitentem a jego jednostkami zalenymi bdcymi stronami powizanymi z Emitentem zostaly
+wyeliminowane w trakcie konsolidacji. Szczególowe informacje o transakcjach midzy Grup a pozostalymi stronami
+powizanymi przedstawiono poniej.
+Strona 25 z 49
+Grupa Kapitalowa PLAYWAY S.A.
+Skrócone ródroczne skonsolidowane sprawozdanie finansowe za I pólrocze 2022 roku
+(wszystkie kwoty w tabelach wyraone w tysicach PLN, o ile nie podano inaczej)
+Jednostka dominujca udzielala poyczek na rzecz jednostek zalenych, których warto na dzie 30 czerwca 2022 roku
+przedstawiono w poniszej tabeli.
+Poyczkobiorca Poyczkodawca Kwota kapitalu Naliczone Odsetki Stan na Oprocentowanie Termin splaty
+poyczki odsetki 2022 30.06.2022
+RL9Sport Games S.A. PlayWay S.A. 28.07.2021 100 4 3 104 WIBOR 3M +
+1%
+RL9Sport Games S.A. PlayWay S.A. 17.11.2021 100 3 3 103 WIBOR 3M +
+1%
+RL9Sport Games S.A. PlayWay S.A. 06.03.2022 100 2 2 102 WIBOR 3M +
+1%
+DreamWay Games S.A. PlayWay S.A. 30.06.2022 20 0 0 20 WIBOR 3M +
+1%
+Madnetic Games S.A. PlayWay S.A. 16.05.2022 110 1 1 111 WIBOR 3M +
+1%
+MobilWay S.A. PlayWay S.A. 21.06.2021 100 10 5 110 WIBOR 3M +
+2%
+Dev4Play sp. z o.o. PlayWay S.A. 06.10.2020 120 8 4 128 WIBOR 3M +
+2%
+Dev4Play sp. z o.o. PlayWay S.A. 24.12.2020 400 24 14 424 WIBOR 3M +
+2%
+Strategy Labs sp. z o.o. PlayWay S.A. 22.09.2020 150 10 5 160 WIBOR 3M +
+2%
+Strategy Labs sp. z o.o. PlayWay S.A. 19.05.2021 65 3 2 68 WIBOR 3M +
+2%
+Strategy Labs sp. z o.o. PlayWay S.A. 08.11.2021 83 4 4 87 WIBOR 3M +
+2%
+Strategy Labs sp. z o.o. PlayWay S.A. 30.03.2022 50 1 1 51 WIBOR 3M +
+2%
+Strategy Labs sp. z o.o. PlayWay S.A. 29.06.2022 50 0 0 50 WIBOR 3M +
+2%
+Nesalis Games S.A. PlayWay S.A. 25.07.2019 200 22 7 222 WIBOR 3M +
+2%
+Nesalis Games S.A. PlayWay S.A. 21.09.2021 100 4 3 104 WIBOR 3M +
+2%
+Total Games sp. z o.o. PlayWay S.A. 28.11.2018 200 26 8 226 WIBOR 3M+2%
+Total Games sp. z o.o. PlayWay S.A. 02.10.2020 100 7 4 107 WIBOR 3M+2%
+Total Games sp .z o.o. PlayWay S.A. 01.03.2021 200 11 7 211 WIBOR3M+2%
+Total Games sp. z o.o. PlayWay S.A. 11.08.2021 200 9 7 209 WIBOR 3M+2%
+Total Games sp. z o.o. PlayWay S.A. 08.12.2021 200 7 5 207 WIBOR 3M+2%
+Total Games sp. z o.o. PlayWay S.A. 09.05.2022 100 1 1 101 WIBOR 3M+2%
+RockGame S.A. PlayWay S.A. 11.08.2021 150 7 7 157 2%+WIBOR 3M
+RockGame S.A. PlayWay S.A. 07.10.2021 100 4 2 104 2%+WIBOR 3M
+RockGame S.A. PlayWay S.A. 07.10.2021 250 8 8 258 2%+WIBOR 3M
+RockGame S.A. PlayWay S.A. 07.04.2022 200 2 2 202 2%+WIBOR 3M
+Out of the Ordinary sp. 21.02.2022 100 3 3 103
+z o.o. PlayWay S.A. 2%, WIBOR 3M
+Out of the Ordinary sp.
+z o.o. PlayWay S.A. 31.08.2021 100 5 3 105 2%, WIBOR 3M
+RockGame
+Glivi Games S.A. S.A. 01.07.2021 20 1 1 21 ustawowe
+RockGame 11.04.2022 19 0 0 19
+Glivi Games S.A. S.A. ustawowe
+Monuments Games sp. Games
+z o.o. Incubator S.A. 20.01.2021 200 12 7 212 WIBOR 3M+2%
+Monuments Games sp. Games 19.07.2021 80 4 3 84
+z o.o. Incubator S.A. WIBOR 3M+2%
+Monuments Games sp. Games
+z o.o. Incubator S.A. 08.09.2021 50 2 2 52 WIBOR 3M+2%
+Monuments Games sp. Games 02.11.2021 40 2 1 42
+z o.o. Incubator S.A. WIBOR 3M+2%
+Monuments Games sp. Games 25.11.2021 130 5 4 135
+z o.o. Incubator S.A. WIBOR 3M+2%
+Monuments Games sp. Games
+z o.o. Incubator S.A. 22.12.2021 20 1 1 21 WIBOR 3M+2%
+Monuments Games sp. Games
+z o.o. Incubator S.A. 24.01.2022 80 2 2 82 WIBOR 3M+2%
+Monuments Games sp. Games
+z o.o. Incubator S.A. 24.02.2022 70 2 2 72 WIBOR 3M+2%
+Strona 26 z 49
+Grupa Kapitalowa PLAYWAY S.A.
+Skrócone ródroczne skonsolidowane sprawozdanie finansowe za I pólrocze 2022 roku
+(wszystkie kwoty w tabelach wyraone w tysicach PLN, o ile nie podano inaczej)
+Monuments Games sp. Games
+z o.o. Incubator S.A. 29.03.2022 80 2 2 82 WIBOR 3M+2%
+Games 08.06.2022 50 0 0 50
+Gameparic sp z.o.o. Incubator S.A. WIBOR 3M+2%
+Forestlight Games S.A. PlayWay S.A. 27.04.2021 200 10 7 210 WIBOR 3M+2%
+Forestlight 01.10.2020 80 4 2 84
+Pixels Games S.A. WIBOR 3M+1%
+Ultimate 3% oraz stawiki
+Kapi Kapi sp. z o.o. Games S.A. 10.09.2021 20 1 1 21 WIBOR 3M
+Ultimate 16.03.2022 10 0 0 10 3% oraz stawiki
+Kapi Kapi sp. z o.o. Games S.A. WIBOR 3M
+Ultimate 3% oraz stawiki
+Kapi Kapi sp. z o.o. Games S.A. 16.02.2021 20 1 1 21 WIBOR 3M
+Ultimate 3% oraz stawki
+Kapi Kapi sp. z o.o. Games S.A. 05.05.2022 15 0 0 15 WIBOR 3M
+4 832 237 148 5 069
+Jednostka dominujca udzielala poyczek na rzecz jednostek stowarzyszonych, których warto na dzie 30 czerwca 2022
+roku przedstawiono w poniszej tabeli.
+Poyczkobiorca Poyczkodawca Kwota kapitalu Naliczone Odsetki Stan na Oprocentowanie Termin
+poyczki odsetki 2022 30.06.2022 splaty
+Live Motion Games S.A. Frozen Way 2% +
+S.A. 07.06.2022 280 2 2 282 WIBOR3M
+Pyramid Games S.A. PlayWay S.A. 25.05.2022 200 2 2 202 WIBOR 3M+1%
+Woodland S.A. PlayWay S.A. 19.02.2022 328 11 11 339 WIBOR 3M+2%
+Ritual Interactive S.A. PlayWay S.A. 22.11.2021 300 10 9 310 WIBOR 3M+1%
+Ritual Interactive S.A. PlayWay S.A. 28.01.2022 100 3 3 103 WIBOR 3M+1%
+Ritual Interactive S.A. PlayWay S.A. 01.04.2022 100 2 2 102 WIBOR 3M+1%
+Ritual Interactive S.A. PlayWay S.A. 26.05.2022 100 1 1 101 WIBOR 3M+1%
+Titan Gamez sp. z o.o. PlayWay S.A. 18.04.2021 250 11 8 261 WIBOR 3M+2%
+Titan Gamez sp. z o.o. PlayWay S.A. 15.09.2021 700 34 24 734 WIBOR 3M+2%
+Titan Gamez sp. z o.o. PlayWay S.A. 15.09.2021 600 26 21 626 WIBOR 3M+2%
+Titan Gamez sp. z o.o. PlayWay S.A. 15.12.2021 600 22 21 622 WIBOR 3M+2%
+Titan Gamez sp. z o.o. PlayWay S.A. 15.03.2022 1 250 29 29 1 279 WIBOR 3M+2%
+4 808 152 131 4 960
+W okresie od 1 stycznia 2022 do 30 czerwca 2022 w ramach Grupy mialy miejsce nastpujce transakcje w ramach Grupy
+pomidzy spólkami zalenymi i jednostk dominujc:
+Sprzedajcy Status w Status w Warto
+Grupie Nabywca Grupie transakcji Tytul operacji
+podmiot Games Incubator podmiot
+Farmind Studio sp. z o.o. powizany S.A. powizany 110 Milestone do Bunkier Builder
+podmiot Farmind Studio sp. podmiot
+GameParic sp. z o.o. powizany z o.o. powizany 1 Reklama
+podmiot Farmind Studio sp. podmiot
+DEV4PLAY sp. z o.o. powizany z o.o. powizany 5 Konsultacje przy tworzeniu gry
+podmiot podmiot
+RL9 Sport Games S.A. powizany MobilWay S.A. powizany 30 Uslugi deweloperskie
+podmiot GameParic sp. Z podmiot
+Shift Games S.A. powizany o.o. powizany 80 wykonanie Necrocity
+podmiot GameParic sp. z podmiot
+Shift Games S.A. powizany o.o. powizany 38 wykonanie El Dorado
+podmiot Ultimate Games podmiot
+Sim Farm S.A. powizany S.A. powizany 73 sprzeda Farm Manager 2021
+podmiot podmiot
+Games Incubator S.A. powizany Sim Farm S.A. powizany 14 usluga marketingowa
+podmiot Ultimate Games podmiot
+Mobilway S.A. powizany S.A. powizany 12 Oplata licencyjna -Theate of Sorrow- Nintedo
+podmiot RL9 Sport Games podmiot
+Mobilway S.A. powizany S.A. powizany 30 Foodball quiz
+podmiot Ultimate Games podmiot
+DEV4PLAY sp. z o.o. powizany S.A. powizany 59 Oplata licencyjna-Nintendo Switch
+podmiot podmiot
+DEV4PLAY sp. z o.o. powizany PlayWay S.A. dominujcy 83 Testy gier
+podmiot DEV4PLAY SP. Z podmiot
+Fremind S.A. powizany O.O. powizany 3 oplaty licencyjne NS
+podmiot podmiot
+Fremind S.A. powizany Rockgame S.A. powizany 3 Zestaw gier"Best of Freemind"na KickStarter Caffe
+podmiot Freemind S.A. podmiot
+Game Planet S.A. powizany powizany 26 Restaurant Renovator
+podmiot podmiot
+Pixel Trapps sp. z o.o. powizany Freemind S.A. powizany 70 produkcja gier
+Strona 27 z 49
+Grupa Kapitalowa PLAYWAY S.A.
+Skrócone ródroczne skonsolidowane sprawozdanie finansowe za I pólrocze 2022 roku
+(wszystkie kwoty w tabelach wyraone w tysicach PLN, o ile nie podano inaczej)
+podmiot Games Incubator podmiot
+Digital Melody S.A. powizany S.A. powizany 10 Oplaty licencyjne
+podmiot Ultimate Games podmiot
+Digital Melody S.A. powizany S.A. powizany 6 Oplaty licencyjne
+podmiot Digital Melody S.A. podmiot
+Games Incubator S.A. powizany powizany 6 rozliczenie prowizji
+podmiot Big Cheese Studio podmiot
+Gameboom VR S.A. powizany S.A. powizany 1 043 Cooking Simulator VR
+podmiot PlayWay S.A. podmiot
+Gameboom VR S.A. powizany dominujcy 207 Thief Simulator VR
+podmiot Ultimate Games podmiot
+Degenerals S.A. powizany S.A. powizany 4 sprzeda TMS
+podmiot podmiot
+Degenerals S.A. powizany Console Labs S.A. powizany 195 sprzeda TMS
+podmiot podmiot
+Nesalis Games S.A. powizany PlayWay S.A. dominujcy 117 Cooking Simulator Mobile IAP
+podmiot Ultimate Games podmiot
+Total Games sp. z o.o. powizany S.A. powizany 1 Oplata licencyjna Ski Sniper Nintendo
+podmiot PlayWay S.A. podmiot
+Imaginalis Games sp. z o.o. powizany dominujcy 3 284 sprzeda House Flipper
+podmiot PlayWay S.A. podmiot
+Madmind Studio S.A. powizany dominujcy 105 Udzial w zysku AGONY
+podmiot podmiot
+Petard Games sp. z o.o. powizany PlayWay S.A. dominujcy 250 Udzial w zysku Steam
+podmiot podmiot
+Game Formatic S.A. powizany PlayWay S.A. dominujcy 88 udzial w zyskach
+podmiot Games Incubator podmiot
+Game Formatic S.A. powizany S.A. powizany 33 udzial w zyskach
+podmiot Beast Games S.A. podmiot
+Console Labs S.A. powizany powizany 3 czynsz
+podmiot podmiot
+Console Labs S.A. powizany PlayWay S.A. dominujcy 957 uslugi
+podmiot Ultimate Games podmiot
+Console Labs S.A. powizany S.A. powizany 45 Oplata licencyjna
+podmiot Console Labs S.A. podmiot
+Beast Games S.A. powizany powizany 50 uslugi
+Out of the Ordinary sp. z podmiot podmiot
+o.o. powizany RockGame S.A. powizany 78 Yakuza Empire
+podmiot RockGame S.A. podmiot
+Glivi Games S.A. powizany powizany 127 gry
+podmiot podmiot Tantiemy z tyt. sprzed. gry HF w wersji pudelkowej
+Frozen District sp. z o.o. powizany PlayWay S.A. dominujcy 4 playway-2021-01-10-PLN-84925
+podmiot Ultimate Games podmiot
+Frozen District sp. z o.o. powizany S.A. powizany 1 539 oplata licencyjna
+podmiot Frozen District sp. z podmiot
+Ultimate Games S.A. powizany o.o. powizany 68 oplata licencyjna
+podmiot Frozen District sp. z podmiot
+Frozen Way S.A. powizany o.o. powizany 105 Tantiemy z tyt. udzielenia licencji HF-Luxury DLC
+podmiot Games Incubator podmiot
+GameParic sp. z o.o. powizany S.A. powizany 246 reklama
+podmiot Monuments podmiot
+GameParic sp. z o.o. powizany Games sp. z o.o. powizany 19 reklama
+podmiot PlayWay S.A. podmiot
+Ultimate Games S.A. powizany dominujcy 366 sprzeda gier
+podmiot Ultimate Games podmiot
+Ultimate Games S.A. powizany Mobile S.A. powizany 598 sprzeda gier
+podmiot Ultimate Games podmiot
+Games Box S.A. powizany S.A. powizany 17 sprzeda gier
+podmiot Ultimate Games podmiot
+3T Games sp. z o.o. powizany S.A. powizany 2 Assely Unity ( Thief Simulator 2 )
+podmiot podmiot
+Degenerals S.A. powizany PlayWay S.A. dominujcy 50 Udzial w zysku TankMechanicSimulator
+Big Cheese Studio S.A. podmiot Ultimate Games podmiot
+powizany S.A. powizany 738 tantiemy Cookin Simulator
+10 999
+W okresie od 1 stycznia 2022 do 30 czerwca 2022 w ramach Grupy mialy miejsce nastpujce transakcje w ramach Grupy
+pomidzy spólkami stowarzyszonymi, a spólkami zalenymi i jednostk dominujc:
+Warto Tytul operacji
+Sprzedajcy Status w Grupie Nabywca Status w Grupie transakcji
+Farmind Studio sp. z podmiot podmiot
+o.o. powizany PolySlash S.A. stowarzyszony 100 Milestone do PolyGangs
+Farmind Studio sp. z podmiot podmiot
+o.o. powizany Woodland Games S.A. stowarzyszony 20 Milestone do TaxiSimulator
+podmiot podmiot
+Shift Games S.A. powizany G-DEVS sp. z o.o. stowarzyszony 240 wykonanie ORC Warchiew
+podmiot podmiot
+Pyramid Games S.A. stowarzyszony Freemind S.A. powizany 24 House Builder
+Strona 28 z 49
+Grupa Kapitalowa PLAYWAY S.A.
+Skrócone ródroczne skonsolidowane sprawozdanie finansowe za I pólrocze 2022 roku
+(wszystkie kwoty w tabelach wyraone w tysicach PLN, o ile nie podano inaczej)
+podmiot Digital Melody Games podmiot
+Digital Melody S.A. powizany sp. z o.o. stowarzyszony 130 Oplaty licencyjne
+Digital Melody Games podmiot podmiot
+sp. z o.o. stowarzyszony Digital Melody S.A. powizany 74 refaktura ksoztów, testy gry
+podmiot podmiot Porednictwo w wydaniu gry Cooking Sim. na
+Gameboom VR S.A. powizany Titan Gamez sp. z o.o. stowarzyszony 18 Oculus
+podmiot podmiot
+Titan Gamez sp. z o.o. stowarzyszony President Studio S.A. powizany 3 marketing
+podmiot podmiot
+Woodland Games S.A. stowarzyszony Big Cheese Studio S.A. powizany 412 Pizza Empire
+podmiot podmiot
+Pentacle S.A. powizany NPC Games S.A. stowarzyszony 27 sprzeda praw do Route 66 Simulator
+podmiot podmiot
+Madmind Studio S.A. powizany UF Games S.A. stowarzyszony 11 Uslugi deweloperskie
+Jednostka
+Game Formatic S.A. Jednostak zalena Titan Gamez sp. z o.o. stowarzyszona 19 udzial w zyskach
+Jednostka
+Game Formatic S.A. Jednostak zalena Image Power S.A. stowarzyszona 136 produkcja gry komputerowej
+podmiot podmiot
+100 Games sp. z o.o. stowarzyszony Game Planet S.A. powizany 12 testowanie gier
+podmiot podmiot
+Console Labs S.A. powizany Demolish Games S.A. stowarzyszony 16 Oplata licencyjna
+podmiot podmiot
+Console Labs S.A. powizany Movie Games S.A. stowarzyszony 2 Udzial w zyskach
+podmiot podmiot
+Image Power S.A. stowarzyszony Console Labs S.A. powizany 41 Udzial w zyskach
+podmiot podmiot
+Movie Games S.A. stowarzyszony Console Labs S.A. powizany 7 orbital racer udzial w zyskach xbox
+podmiot podmiot
+Polyslash S.A. stowarzyszony Console Labs S.A. powizany 72 Dystrybucja gry
+podmiot podmiot
+Grande Games S.A. stowarzyszony NPC Games S.A. stowarzyszony 57 Wynagr. z tyt. um. o wspólpracy Route66 M03
+podmiot podmiot Wynagr. z tyt. um. o wspól. ""The Neighborhood"
+Grande Games S.A. stowarzyszony Polyslash S.A. stowarzyszony 105 M3
+podmiot podmiot
+RockGame S.A. powizany Image Power S.A. stowarzyszony 6 sprzeda uslug
+podmiot CreativeForgeGames podmiot
+Glivi Games S.A. powizany S.A. stowarzyszony 169 produkcja Gnomepunk
+Out of the Ordinary podmiot podmiot
+sp. z o.o. powizany G11 S.A. stowarzyszony 35 uslugi dot. gier
+podmiot podmiot
+Yeyuna sp. z o.o. stowarzyszony G11 S.A. stowarzyszony 80 Chinese Empier
+Frozen District sp. z podmiot Live Motion Games podmiot
+o.o. powizany S.A. stowarzyszony 44 uslugi dziala promocyjnych na rzecz gier
+podmiot Live Motion Games podmiot udzial w przych GreenManGaming oraz Steam
+Frozen Way S.A. powizany S.A. stowarzyszony 476 Builder Simulator
+podmiot podmiot
+GameParic sp. z o.o. powizany Manydev Studio SE stowarzyszony 1 reklama
+podmiot podmiot
+Ultimate Games S.A. powizany Demolish Games .S.A. stowarzyszony 3 Cesja Car Demoliton Clicker
+podmiot podmiot
+Ultimate Games S.A. powizany Manager Games S.A. stowarzyszony 6 xbox one x devkit
+podmiot podmiot
+Ultimate Games S.A. powizany Sonka S.A. stowarzyszony 1 oplata licencyjna
+podmiot podmiot
+Ultimate Games S.A. powizany UF GAMES S.A. stowarzyszony 205 uslugi
+podmiot podmiot
+Baked Games S.A. stowarzyszony Ultimate Games S.A. powizany 34 oplata licencyjna
+podmiot podmiot
+ConsoleWay S.A. stowarzyszony Ultimate Games S.A. powizany 285 uslugi
+podmiot podmiot
+Demolish Games S.A. stowarzyszony Ultimate Games S.A. powizany 111 oplata licencyjna
+Golden Eggs Studio podmiot podmiot
+S.A. stowarzyszony Ultimate Games S.A. powizany 3 oplata licencyjna
+Live Motion Games podmiot podmiot
+S.A. stowarzyszony Ultimate Games S.A. powizany 83 uslugi
+podmiot podmiot
+Manager Games S.A. stowarzyszony Ultimate Games S.A. powizany 1 dystrybucja
+podmiot podmiot
+Pyramid Games S.A. stowarzyszony Ultimate Games S.A. powizany 36 wynagrodzenie z tyt. licencji
+Space Boat Studios podmiot podmiot
+S.A. stowarzyszony Ultimate Games S.A. powizany 2 oplata licencyjna
+podmiot podmiot
+UF Games S.A. stowarzyszony Ultimate Games S.A. powizany 444 oplata licencyjna
+podmiot podmiot
+100 Games sp. z o.o. stowarzyszony Ultimate Games S.A. powizany 110 testowanie gier
+podmiot podmiot
+Ultimate VR S.A. stowarzyszony Ultimate Games S.A. powizany 2 dystrybucja
+podmiot podmiot
+100 Games sp. z o.o. stowarzyszony 3T Games sp. z o.o. powizany 9 testowanie gier
+Strona 29 z 49
+Grupa Kapitalowa PLAYWAY S.A.
+Skrócone ródroczne skonsolidowane sprawozdanie finansowe za I pólrocze 2022 roku
+(wszystkie kwoty w tabelach wyraone w tysicach PLN, o ile nie podano inaczej)
+podmiot podmiot
+100 Games sp. z o.o. stowarzyszony Games Box S.A. powizany 14 testowanie gier
+podmiot podmiot
+100 Games sp. z o.o. stowarzyszony Demolish Games S.A. stowarzyszony 5 testowanie gier
+podmiot Golden Eggs Studio podmiot
+100 Games sp. z o.o. stowarzyszony S.A. stowarzyszony 11 testowanie gier
+podmiot Live Motion Games podmiot
+100 Games sp. z o.o. stowarzyszony S.A. stowarzyszony 5 testowanie gier
+podmiot podmiot
+100 Games sp. z o.o. stowarzyszony Manager Games S.A. stowarzyszony 5 testowanie gier
+Golden Eggs Studio podmiot ATOMIC JELLY sp. z podmiot
+S.A. stowarzyszony o.o. stowarzyszony 1 konsultacja przy grach
+podmiot podmiot
+Pyramid Games S.A. stowarzyszony Manager Games S.A. stowarzyszony 20 uslugi programistyczne
+podmiot podmiot oplata licencyjna do raportu Nintendo - Car
+Baked Games S.A stowarzyszony ECC Games S.A. stowarzyszony 119 Mechanic Simulator 2018
+podmiot podmiot PRZYGOTOWANIE TRAILERA I STRONY HOUSE
+Image Power S.A. stowarzyszony PlayWay S.A. dominujcy 31 RENOVATOR
+podmiot podmiot
+Games Operators S.A stowarzyszony Sonka S.A. stowarzyszony 127 sprzeda uslug
+podmiot podmiot
+Movie Games S.A. stowarzyszony Sonka S.A. stowarzyszony 1 udzial zysków VSR
+podmiot podmiot
+Polyslash S.A. stowarzyszony PlayWay S.A. dominujcy 7 MMSXBOX,PS
+podmiot podmiot
+Pyramid Games S.A. stowarzyszony DeGenerals S.A. powizany 1 uslugi informatyczne
+podmiot podmiot
+Pyramid Games S.A. stowarzyszony PlayWay S.A. dominujcy 2 licencja do gry RMX
+podmiot CreativeForge Games podmiot
+Pyramid Games S.A. stowarzyszony S.A. stowarzyszony 8 usluga programistyczna
+podmiot podmiot
+Pyramid Games S.A. stowarzyszony Iron Wolf Studio S.A. stowarzyszony 63 usluga programistyczna
+podmiot podmiot
+Pyramid Games S.A. stowarzyszony Ritual Interactive S.A. stowarzyszony 111 usluga programistyczna
+podmiot True Games Sindicate podmiot
+Pyramid Games S.A. stowarzyszony S.A. stowarzyszony 90 usluga programistyczna
+Live Motion Games podmiot podmiot
+S.A. stowarzyszony Polyslash S.A. stowarzyszony 300 produkcja Vertical Slice
+Live Motion Games podmiot podmiot
+S.A. stowarzyszony Polyslash S.A. stowarzyszony 300 produkcja Gold Master
+Space Boat Studios podmiot podmiot
+S.A. stowarzyszony Polyslash S.A. stowarzyszony 93 licencja gry
+podmiot podmiot
+Cyberdevs S.A. stowarzyszony Manydev Studio SE stowarzyszony 6 Sprzeda podzespolów komputerowych
+podmiot podmiot
+Manydev Studio SE stowarzyszony GameParic sp. z o.o. powizany 1 reklama
+podmiot podmiot
+Games Operators S.A. stowarzyszony Code Horizon S.A. powizany 54 sprzeda gier
+podmiot Blind Warrior sp. z podmiot
+SimFabric S.A. stowarzyszony o.o. stowarzyszony 18 najem
+podmiot podmiot
+SimFabric S.A. stowarzyszony GR Games S.A. stowarzyszony 18 najem
+podmiot podmiot
+SimFabric S.A. stowarzyszony MobileFabric S.A. stowarzyszony 18 najem
+podmiot podmiot
+SimFabric S.A. stowarzyszony VRFabric S.A. stowarzyszony 18 najem
+podmiot podmiot
+Games Operators S.A. stowarzyszony SimFabric S.A. stowarzyszony 46 zaliczki na sprzeda CTA konsole (ujta w RMK)
+podmiot podmiot
+Movie Games S.A. stowarzyszony SimFabric S.A. stowarzyszony 5 Lust for darkness
+podmiot True Games Sindicate podmiot
+Movie Games S.A. stowarzyszony S.A. stowarzyszony 1 refaktury
+podmiot podmiot
+Goat Gamez S.A. stowarzyszony Movie Games S.A. stowarzyszony 3 Uslugi zgodnie z umow
+podmiot podmiot
+Movie Games S.A. stowarzyszony Goat Gamez S.A. stowarzyszony 1 refaktury
+podmiot podmiot
+Image Games S.A. stowarzyszony Movie Games S.A. stowarzyszony 0 refaktury
+podmiot podmiot
+Movie Games S.A. stowarzyszony Image Games S.A. stowarzyszony 5 najem lokalu
+podmiot podmiot
+Movie Games S.A. stowarzyszony LifeSim Games S.A. stowarzyszony 8 Restaurant Simulator
+podmiot podmiot
+Movie Games S.A. stowarzyszony LifeSim Games S.A. stowarzyszony 0 internet
+podmiot podmiot
+Movie Games S.A. stowarzyszony LifeSim Games S.A. stowarzyszony 0 materialy biurowe
+podmiot podmiot
+Movie Games S.A. stowarzyszony Mill Games S.A. stowarzyszony 8 najem
+podmiot podmiot
+Movie Games S.A. stowarzyszony Movie Games VR S.A. stowarzyszony 0 Abonament internetowy 01.2022
+Strona 30 z 49
+Grupa Kapitalowa PLAYWAY S.A.
+Skrócone ródroczne skonsolidowane sprawozdanie finansowe za I pólrocze 2022 roku
+(wszystkie kwoty w tabelach wyraone w tysicach PLN, o ile nie podano inaczej)
+podmiot Movie Games Mobile podmiot
+Movie Games S.A. stowarzyszony S.A. stowarzyszony 2 refaktury
+podmiot podmiot
+Pixel Crow Games S.A. stowarzyszony Movie Games S.A. stowarzyszony 68 Weryfikacja milestone gry
+podmiot podmiot
+Movie Games S.A. stowarzyszony Pixel Crow Games S.A. stowarzyszony 0 Abonament internetowy
+podmiot podmiot
+Movie Games S.A. stowarzyszony Road Studio S.A. stowarzyszony 18 refaktury
+podmiot podmiot
+Road Studio S.A. stowarzyszony Movie Games S.A. stowarzyszony 131 uslugi doradcze
+podmiot Brave Lamb Studio podmiot
+Movie Games S.A. stowarzyszony S.A. stowarzyszony 11 drobne zakupy i uslugi
+podmiot podmiot
+Polyslash S.A. stowarzyszony Movie Games S.A. stowarzyszony 30 Drug Dealer Manager- Milestone 9 i 10
+podmiot Brave Lamb Studio podmiot
+Road Studio S.A. stowarzyszony S.A. stowarzyszony 22 uslugi designerskie i programistyczne
+podmiot podmiot
+Road Studio S.A. stowarzyszony Image Games S.A. stowarzyszony 22 uslugi doradcze
+podmiot podmiot
+Road Studio S.A. stowarzyszony Movie Games S.A. stowarzyszony 1 uslugi doradcze
+Brave Lamb Studio podmiot podmiot
+S.A. stowarzyszony Road Studio S.A. stowarzyszony 12 konsultacja dzialu design
+podmiot podmiot
+Image Games S.A. stowarzyszony Road Studio S.A. stowarzyszony 3 zarzdzanie stron internetow
+podmiot Movie Games Mobile podmiot
+Road Studio S.A. stowarzyszony S.A. stowarzyszony 1 uslugi doradcze
+podmiot podmiot
+Detalion Games S.A. stowarzyszony Dev4Play sp. z o.o. powizany 1 Plastic Rebelion
+podmiot podmiot
+Titan Gamez sp. z o.o. stowarzyszony Play2Chill S.A. stowarzyszony 1 Motor mechanic
+podmiot Frogville Games sp. z podmiot
+Titan Gamez sp. z o.o. stowarzyszony o.o. stowarzyszony 9 Usluga marketingowa
+podmiot podmiot
+Titan Gamez sp. z o.o. stowarzyszony PlayWay S.A. dominujcy 126 Porednictwo w wydaniu gry na Oculus
+podmiot Rock Square Thunder podmiot
+Titan Gamez sp. z o.o. stowarzyszony sp. z o.o. stowarzyszony 27 czynsz
+Rock Square Thunder podmiot podmiot
+sp. z o.o. stowarzyszony Titan Gamez sp. z o.o. stowarzyszony 20 przygotowanie projektu systemów do gry VCB
+podmiot podmiot
+PlayWay S.A. dominujcy UF GAMES S.A. stowarzyszony 450 Oplata licencyjne - Nintendo Tfief Simulator
+podmiot podmiot
+G - DEVS sp. z o.o. stowarzyszony PlayWay S.A. dominujcy 50 Marketing gry American Theft 80s
+Ancient Games S.A. stowarzyszona CreativeForge Games
+S.A. stowarzyszona 307 sprzeda gier
+Ancient Games S.A. stowarzyszona Games Operators S.A. stowarzyszona 10 Games Operators S.A.
+CreativeForge Games jednostka jednostka
+S.A. stowarzyszona UF Games S.A. stowarzyszona 42 Hard West
+CreativeForge Games jednostka jednostka zalena
+S.A. stowarzyszona Ultimate Games S.A. 0 Pigeon Fight
+W okresie od 1 stycznia do 30 czerwca 2022 roku mialy miejsce nastpujce transakcje z czlonkami Rady Nadzorczej i Zarzdu
+Spólki:
+LCZNA WYSOKO WYNAGRODZENIA
+L.P. IMI I NAZWISKO CZLONKA ORGANU FUNKCJA W ORGANIE BRUTTO Z TYTULU PELNIENIA FUNKCJI
+(w PLN)
+ZARZD
+1 Krzysztof Kostowski Prezes Zarzdu 56.413,20 zl
+2 Jakub Wladyslaw Trzebiski Wiceprezes Zarzdu 52.358,22 zl
+RADA NADZORCZA (w tym Komitet Audytu)
+1 Bartosz Antoni Gra Przewodniczcy Rady Nadzorczej 8.752,56 zl
+2 Jan Piotr Szpetulski - Lazarowicz Czlonek Rady Nadzorczej 5.207,67 zl
+Czlonek Rady Nadzorczej
+3 Ludwik Leszek Sobolewski Czlonek Komitetu Audytu 4.947,61 zl
+Czlonek Rady Nadzorczej 4.902,91 zl
+4 Michal Stanislaw Markowski Przewodniczca Komitetu Audytu
+Czlonek Rady Nadzorczej
+5 Lech Artur Klimkowski Czlonek Komitetu Audytu 5.207,67 zl
+Strona 31 z 49
+Grupa Kapitalowa PLAYWAY S.A.
+Skrócone ródroczne skonsolidowane sprawozdanie finansowe za I pólrocze 2022 roku
+(wszystkie kwoty w tabelach wyraone w tysicach PLN, o ile nie podano inaczej)
+23. Informacja o zmianach zobowiza warunkowych i aktywów warunkowych, które nastpily od czasu zakoczenia
+ostatniego roku obrotowego
+Nie wystpily.
+24. Informacja o zmianach warunków prowadzenia dzialalnoci i sytuacji gospodarczej, które maj wplyw na warto
+godziw aktywów finansowych i zobowiza finansowych jednostki.
+Nie wystpily.
+Strona 32 z 49
+Grupa Kapitalowa PLAYWAY S.A.
+Skrócone ródroczne skonsolidowane sprawozdanie finansowe za I pólrocze 2022 roku
+(wszystkie kwoty w tabelach wyraone w tysicach PLN, o ile nie podano inaczej)
+III. Wybrane dane objaniajce
+1. Inwestycje w jednostkach stowarzyszonych
+a. Jednostki stowarzyszone bezporednio pod PlayWay S.A.
+Warto Udzial w wyniku Zwikszenie/ Dywidenda/ Udzial w Warto na
+zmiana w zmianie dzie
+w okresie Zmniejszenie aktywach netto wartoci 30 czerwca 2022
+Wyszczególnienie pocztkowa na 1 stycznia do wartoci 2022
+BO 30 czerwca 2022 w roku 2022 aktywów netto
+Moonlit S.A. - - - - - -
+ECC Games S.A. 1 926 (80) - - - 1 846
+Movie Games S.A. 10 679 2 361 () 860 (16) 12 163
+CreativeForge Games S.A. 15 369 (199) - - - 15 170
+Baked Games S.A. 521 174 - - - 696
+Image Power S.A. 524 (77) - - (107) 339
+Sonka S.A. 7 384 184 (538) - - 7 030
+PolySlash S.A. 3 794 (59) (148) - (58) 3 528
+Atomic Jelly S.A. 2 564 (33) - - (106) 2 425
+SimFabric S.A. 12 912 1 192 - - - 14 104
+Detalion Games S.A. (Stolen Labs S.A.) 525 (9) (516) - - -
+Pyramid Games S.A. 10 754 401 - - - 11 154
+Iron Wolf Studio S.A. 10 199 (78) - - - 10 121
+Live Motion Games S.A. 15 883 (141) - - - 15 741
+Games Operator S.A. 45 306 983 - - - 46 289
+Space Boat Studio S.A. 9 772 44 - - - 9 816
+Ritual Interactive S.A. (d. Circle Games) 97 (32) - - (22) 43
+Yeyuna sp. z o.o. 18 7 - - - 25
+Evor Games sp. z o.o. 28 (3) - - - 26
+ACTUM GAMES sp. z o.o. 276 (46) (229) - - -
+MeanAstronauts S.A. (25) - - - 25 -
+Play2Chill S.A. 8 421 (93) - - - 8 328
+FROGVILLE GAMES sp. z o.o. (21S) (8) - - - 8 -
+Titan Gamez sp. z o.o. 1 241 (210) - - - 1 031
+IGNIBIT S.A. 820 6 - - (235) 591
+Hyper Studio sp. z o.o. 0 - (30) - 30 -
+MeanAstronauts S.A. 381 (36) - - - 345
+Woodland Games S.A. 1 232 (32) (2) - (140) 1 058
+EPICVR sp. z o.o. 178 32 (4) - (7) 199
+GARLIC JAM S.A. () (21) 976 - (680) 275
+Silk Road Games S.A. 10 543 (32) - - (1) 10 510
+DIGITAL MELODY GAMES sp. z o.o. 1 803 (1) - - (1102) 700
+3R Games S.A. 4 559 (146) - - 185 4 598
+CodeAddict S.A. 2 161 (12) - - (1262) 888
+BINGLE GAMES sp. z o.o. - (9) 110 - 101
+Manydev Studio SE - (834) 627 - (206)
+Forestlight Games S.A. (d. Forestlight
+Games sp. z o.o.) - - 145 - 145
+RAZEM: 179 837 3 201 391 860 (3487) 179 081
+Strona 33 z 49
+Grupa Kapitalowa PLAYWAY S.A.
+Skrócone ródroczne skonsolidowane sprawozdanie finansowe za I pólrocze 2022 roku
+(wszystkie kwoty w tabelach wyraone w tysicach PLN, o ile nie podano inaczej)
+b. Jednostki stowarzyszone bezporednio pod Ultimate Games S.A.
+Udzial w Dywidenda/ Udzial w
+Warto wyniku w Zwikszenie/ zmiana w zmianie Warto na
+Wyszczególnienie pocztkowa okresie Zmniejszenie aktywach wartoci dzie
+na BO 1 stycznia do wartoci 2022 netto w roku aktywów 30 czerwca
+30 czerwca 2022 netto 2022
+2022
+Ultimate VR S.A. 290 (26) - - - 363
+UF Games S.A. 985 54 - 332 - 708
+100 Games sp. z o.o. 436 (10) - - - 426
+ConsoleWay S.A. 9 428 77 - - - 9 505
+Demolish Games S.A. 6 335 (7) - - - 6 328
+Manager Games S.A. 9 869 11 - - - 9 880
+Golden Eggs Studio S.A. 377 (90) - - - 287
+Ultimate Licensing sp. z o.o. 127 (19) - - - 108
+NPC Games S.A. 181 (7) - - - 173
+G11 S.A. 167 (13) (16) - (16) 135
+Grande Games S.A. 204 (1) (14) - (14) 186
+Ultimate Games Marketing S.A. 65 (24) - - - 41
+RAZEM: 28 464 (55) (29) 332 (29) 28 141
+c. Jednostki stowarzyszone bezporednio pod pozostalymi spólkami w Grupie Kapitalowej
+Udzial w Dywidenda/ Warto na
+Warto wyniku w Zwikszenie/ zmiana w dzie
+okresie Zmniejszenie aktywach Warto firmy 30 czerwca
+Wyszczególnienie pocztkowa 1 stycznia do
+na BO 30 czerwca wartoci 2022 netto w roku 2022
+2022 2022
+Yeyuna sp. z o.o. 53 8 (3) - - 58
+Evor Games sp. z o.o. 76 (3) 12 - - 86
+G11 S.A. 217 (17) (2) - - 198
+Ultimate Games Marketing S.A. 19 (6) (1) - - 11
+GRANDE GAMES S.A. 145 - (3) - - 142
+RAZEM: 510 (18) 3 - - 495
+2. Zapasy
+Specyfikacja zapasów na dzie bilansowy
+Na dzie Na dzie
+Wyszczególnienie 30 czerwca 2022 31 grudnia 2021
+pólprodukty i produkcja w toku 46 045 42 133
+produkty gotowe 6 060 3 246
+produkty gotowe 5 -
+RAZEM 52 111 45 379
+Produkcja w toku obejmuje koszty zwizane z tworzeniem gier, które na dzie bilansowy nie zostaly zakoczone
+i wprowadzone do sprzeday. Wycena w ksigach oparta jest wedlug kosztu wytworzenia, który obejmuje koszty pozostajce
+w bezporednim zwizku z danym projektem oraz uzasadnion cz kosztów porednio zwizanych z danym projektem.
+W momencie zakoczenia prac i ujmowania nakladów zwizanych z realizacj danego projektu, nastpuje przeksigowanie
+nakladów z Produkcji w toku na Produkty gotowe.
+Strona 34 z 49
+Grupa Kapitalowa PLAYWAY S.A.
+Skrócone ródroczne skonsolidowane sprawozdanie finansowe za I pólrocze 2022 roku
+(wszystkie kwoty w tabelach wyraone w tysicach PLN, o ile nie podano inaczej)
+Cena nabycia lub koszt wytworzenia zapasów mog nie by moliwe do odzyskania. Odpisanie wartoci zapasów do poziomu
+ich wartoci netto moliwej do uzyskania odbywa si na zasadzie odpisów indywidualnych. Analiza taka dokonywana jest na
+kady dzie bilansowy dla kadego tytulu w toku wytwarzania oraz dla gotowych produkcji indywidualnie.
+W przypadku produkcji w toku Spólka szacuje zainteresowanie wytwarzanym tytulem poprzez zbieranie zapisów na
+wishlistach, aktywnoci na portalach spolecznociowych oraz szeroko zakrojonym dzialaniom marketingowym. Powysze
+dzialania pozwalaj oceni, czy warto netto moliwa do uzyskania jest wysza od poniesionych kosztów produkcji.
+W przypadku wyrobów gotowych przyjmuje si zaloenie, i kada gra powinna zwróci koszty jej produkcji w terminie
+24 miesicy od jej produkcji. Po tym okresie koszty jej wytworzenia, które nie zostaly jeszcze odpisane w ciar wyniku
+finansowego podlegaj odpisowi. W sytuacji, w której sygnaly rynkowe wskazuj, i przychody ze sprzeday danego tytulu nie
+pokryj kosztów wytworzenia gry, Spólka dokonuje wczeniejszego odpisu poniesionych kosztów.
+Ze wzgldu na charakterystyk zapasów w Grupie, nie dokonywano odpisów aktualizujcych w prezentowanych okresach.
+Zdaniem Zarzdu Jednostki dominujcej wszystkie naklady poniesione na wytworzenie gier, wykazywane w ramach produkcji
+w toku oraz produktów gotowych zostan pokryte przychodami z ich sprzeday.
+3. Nalenoci krótkoterminowe
+Na dzie Na dzie
+Wyszczególnienie 30 czerwca 2022 31 grudnia 2021
+z tytulu dostaw i uslug od podmiotów stowarzyszonych 1 013 530
+z tytulu dostaw i uslug od pozostalych jednostek 35 360 31 773
+z tytulu podatków, dotacji i cel 12 648 9 079
+z tytulu podatku dochodowego 7 376 1 949
+inne 3 942 1 600
+RAZEM: 60 340 44 931
+4. Aktywa finansowe
+Na dzie Na dzie
+Wyszczególnienie 30 czerwca 2022 31 grudnia 2021
+Dlune papiery wartociowe - 38 696
+Lokaty terminowe 61 277 -
+Poyczki udzielone na rzecz jednostek stowarzyszonych 3 681 2 980
+Poyczki udzielone na rzecz jednostek pozostalych 671 645
+RAZEM: 65 628 42 321
+Strona 35 z 49
+Grupa Kapitalowa PLAYWAY S.A.
+Skrócone ródroczne skonsolidowane sprawozdanie finansowe za I pólrocze 2022 roku
+(wszystkie kwoty w tabelach wyraone w tysicach PLN, o ile nie podano inaczej)
+IV. ródroczne skrócone jednostkowe sprawozdanie finansowe PLAYWAY S.A
+1. Wybrane dane finansowe
+I pólrocze I pólrocze I pólrocze I pólrocze
+WYBRANE DANE FINANSOWE od 01.01.2022 od 01.01.2021 od 01.01.2022 od 01.01.2021
+do 30.06.2022 do 30.06.2021 do 30.06.2022 do 30.06.2021
+PLN`000 PLN`000 EUR`000 EUR`000
+Przychody netto ze sprzeday produktów, towarów i materialów 39 649 34 205 8 540 7 522
+Zysk (strata) z dzialalnoci operacyjnej 26 687 21 773 5 748 4 788
+Zysk (strata) brutto przed opodatkowaniem 79 495 67 782 17 123 14 906
+Zysk (strata) netto 76 654 65 523 16 511 14 410
+Przeplywy pienine netto z dzialalnoci operacyjnej 22 888 22 915 4 930 5 039
+Przeplywy pienine netto z dzialalnoci inwestycyjnej 23 095 (6 857) 4 975 (1 508)
+Przeplywy pienine netto z dzialalnoci finansowej - (84 098) - (18 495)
+Przeplywy pienine netto - razem 45 983 (68 040) 9 905 (14 963)
+Liczba akcji 6 600 000 6 600 000 6 600 000 6 600 000
+Zysk (strata) na jedn akcj zwykl (w zl/EUR) 11,61 9,93 2,50 0,56
+Warto ksigowa na jedn akcj (w zl /EUR ) 18,96 17,11 4,05 2,33
+Na dzie Na dzie Na dzie Na dzie
+30 czerwca 2022 31 grudnia 2021 30 czerwca 2022 31 grudnia 2021
+PLN`000 PLN`000 EUR`000 EUR`000
+Aktywa / Pasywa razem 257 348 185 449 54 982 40 320
+Aktywa trwale 23 710 22 183 5 066 4 823
+Aktywa obrotowe 233 637 163 266 49 916 35 497
+Kapital wlasny 125 124 175 971 26 733 38 260
+Zobowizania i rezerwy na zobowizania 132 223 9 478 28 249 2 061
+Zobowizania dlugoterminowe 390 464 83 101
+Zobowizania krótkoterminowe 131 833 9 014 28 166 1 960
+Powysze dane finansowe za okres 6 miesicy 2022 i 2021 roku zostaly przeliczone na EUR wedlug nastpujcych zasad:
+- pozycje aktywów i pasywów - wedlug redniego kursu okrelonego przez NBP na dzie 30 czerwca 2022 r. - 4,6806 PLN/EURO oraz na dzie 31 grudnia 2021 r. - 4,5994 PLN/EURO,
+- pozycje skróconego ródrocznego skonsolidowanego sprawozdania z calkowitych dochodów oraz skróconego ródrocznego skonsolidow anego sprawozdania z przeplywów pieninych - wedlug kursu stanowicego
+redni arytmetyczn rednich kursów okrelonych przez NBP na ostatni dzie kadego miesica okresu sprawozdawczego: od 1 stycznia do 30 czerwca 2022 r. - 4,6427 PLN/EUR oraz od 1 stycznia
+do 30 czerwca 2021 r. - 4,5472 PLN/EUR.
+Strona 36 z 49
+Grupa Kapitalowa PLAYWAY S.A.
+Skrócone ródroczne skonsolidowane sprawozdanie finansowe za I pólrocze 2022 roku
+(wszystkie kwoty w tabelach wyraone w tysicach PLN, o ile nie podano inaczej)
+2. Skrócone ródroczne jednostkowe sprawozdanie finansowe z calkowitych dochodów
+6 miesicy 6 miesicy II kwartal II kwartal
+JEDNOSTKOWE SPRAWOZDANIE Z od 01.01.2022 od 01.01.2021 od 01.04.2022 od 01.04.2021
+CALKOWITYCH DOCHODÓW do 30.06.2022 do 30.06.2021 do 30.06.2022 do 30.06.2021
+PLN`000 PLN`000 PLN`000 PLN`000
+Dzialalno kontynuowana
+Przychody 39 726 34 849 20 901 18 584
+Przychody netto ze sprzeday produktów 39 649 34 205 20 884 17 945
+Przychody pozostale 77 644 16 639
+Koszty dzialalnoci operacyjnej 13 039 13 076 6 905 6 807
+Zmiana stanu produktów 537 (543) 453 (468)
+Amortyzacja 31 45 16 23
+Zuycie materialów 8
+Uslugi obce 12 539 9 056 6 844 4 651
+Wynagrodzenia i wiadczenia pracownicze 342 177 187 99
+Pozostale koszty wedlug rodzaju 655 3 197 311 1 513
+Pozostale koszty 0 58 0 52
+Zysk (strata) z dzialalnoci operacyjnej 26 687 21 773 13 995 11 777
+Przychody finansowe 52 808 46 476 47 414 37 690
+Koszty finansowe - 467 (506) 467
+Zysk (strata) przed opodatkowaniem 79 495 67 782 61 915 49 000
+Podatek dochodowy 2 841 2 259 1 508 1 033
+Zysk (strata) netto z dzialalnoci
+kontynuowanej 76 654 65 523 60 407 47 967
+Dzialalno zaniechana
+Zysk (strata) netto z dzialalnoci zaniechanej - - - -
+Zysk (strata) netto 76 654 65 523 60 407 47 967
+Inne calkowite dochody (649) (683) -
+wycena aktywów finansowych wycenianych w
+wartoci godziwej (801) - (843) -
+podatek odroczony od wyceny aktywów do
+wartoci godziwej (152) - (160) -
+Calkowite dochody ogólem 76 005 65 523 59 724 47 967
+Zysk (strata) netto na jedn akcj przypadajcy
+na akcjonariuszy jednostki dominujcej (zl)
+Podstawowy 11,61 9,93 9,15 7,27
+Rozwodniony 11,61 9,93 9,15 7,27
+Strona 37 z 49
+Grupa Kapitalowa PLAYWAY S.A.
+Skrócone ródroczne skonsolidowane sprawozdanie finansowe za I pólrocze 2022 roku
+(wszystkie kwoty w tabelach wyraone w tysicach PLN, o ile nie podano inaczej)
+3. Skrócone ródroczne jednostkowe sprawozdanie z sytuacji finansowej
+Na dzie Na dzie Na dzie
+AKTYWA 30 czerwca 2022 31 grudnia 2021 30 czerwca 2021
+PLN'000 PLN'000 PLN'000
+Aktywa trwale 23 710 22 183 19 022
+Wartoci niematerialne 66 97 30
+Rzeczowe aktywa trwale 0 0 0
+Inwestycje w jednostkach zalenych 8 764 8 751 8 838
+Inwestycje w jednostkach stowarzyszonych 13 135 10 112 9 621
+Aktywa finansowe wyceniane w wartoci godziwej 1 724 3 152 488
+Aktywa z tytulu podatku odroczonego 21 71 43
+Aktywa obrotowe 233 637 163 266 97 164
+Zapasy 1 964 1 428 3 495
+Nalenoci z tytulu dostaw i uslug oraz pozostale 16 327 14 453 15 808
+Naleno z tytulu podatku dochodowego 0 0 5 266
+rodki pienine i ich ekwiwalenty 146 277 100 294 20 123
+Poyczki udzielone na jednostek zalenych 3 722 4 778 5 147
+Poyczki udzielone na jednostek stowarzyszonych 3 399 2 980 903
+Pozostale aktywa 61 948 39 334 46 422
+Aktywa obrotowe inne ni aktywa zakwalifikowane jako 233 637 163 266 97 164
+przeznaczone do sprzeday
+Aktywa razem 257 348 185 449 116 185
+Na dzie Na dzie Na dzie
+PASYWA 30 czerwca 2022 31 grudnia 2021 30 czerwca 2021
+PLN'000 PLN'000 PLN'000
+Kapital wlasny razem 125 124 175 971 112 914
+Kapital akcyjny 660 660 660
+Nadwyka ceny emisyjnej nad wartoci nominaln 32 142 32 142 32 142
+Zyski zatrzymane 92 322 143 169 80 112
+- w tym zysk (strata) netto 76 654 126 876 65 523
+Zobowizanie dlugoterminowe 390 464 56
+Rezerwa z tytulu podatku odroczonego 390 464 56
+Zobowizania krótkoterminowe 131 833 9 014 3 215
+Rezerwy krótkoterminowe 839 163 227
+Zobowizania z tytulu dostaw i uslug oraz pozostale 130 300 5 214 2 988
+Zobowizania z tytulu podatku dochodowego 694 3 637 -
+Zobowizania krótkoterminowe inne ni zwizane z 131 833 9 014 3 215
+aktywami przeznaczonymi do sprzeday
+Zobowizania razem 132 223 9 478 3 271
+Pasywa razem 257 348 185 449 116 185
+Strona 38 z 49
+Grupa Kapitalowa PLAYWAY S.A.
+Skrócone ródroczne skonsolidowane sprawozdanie finansowe za I pólrocze 2022 roku
+(wszystkie kwoty w tabelach wyraone w tysicach PLN, o ile nie podano inaczej)
+4. Skrócone ródroczne jednostkowe sprawozdanie ze zmian w kapitale wlasnym
+1 stycznia 2022 roku - 30 czerwca 2022 roku
+Nadwyka ceny
+JEDNOSTKOWE SPRAWOZDANIE ZE ZMIAN W Kapital emisyjnej nad Kapital wlasny
+KAPITALE WLASNYM podstawowy wartoci Zyski zatrzymane razem
+nominaln
+Stan na 1 stycznia 2022 roku 660 32 142 143 169 175 971
+Calkowite dochody: - - 76 005 76 005
+Zysk/strata netto roku obrotowego - - 76 654 76 654
+Inne calkowite dochody - - (649) (649)
+Wplywy z emisji - - - -
+Wyplata dywidendy - - (126 852) (126 852)
+Zwikszenie (zmniejszenie) wartoci kapitalu
+wlasnego - - (50 847) (50 847)
+Stan na 30 czerwca 2022 roku 660 32 142 92 322 125 124
+1 stycznia 2021 roku - 31 grudnia 2021 roku
+Nadwyka ceny
+JEDNOSTKOWE SPRAWOZDANIE ZE ZMIAN W Kapital emisyjnej nad Kapital wlasny
+KAPITALE WLASNYM podstawowy wartoci Zyski zatrzymane razem
+nominaln
+Stan na 1 stycznia 2021 roku 660 32 142 98 673 131 475
+Calkowite dochody: - - 128 580 128 580
+Zysk/strata netto roku obrotowego - - 126 876 126 876
+Inne calkowite dochody - - 1 704 1 704
+Wplywy z emisji - - - -
+Wyplata dywidendy - - (84 084) (84 084)
+Zwikszenie (zmniejszenie) wartoci kapitalu - - 44 496 44 496
+wlasnego
+Stan na 31 grudnia 2021 roku 660 32 142 143 169 175 971
+1 stycznia 2021 roku - 30 czerwca 2021 roku
+Nadwyka ceny
+JEDNOSTKOWE SPRAWOZDANIE ZE ZMIAN W Kapital emisyjnej nad Kapital wlasny
+KAPITALE WLASNYM podstawowy wartoci Zyski zatrzymane razem
+nominaln
+Stan na 1 stycznia 2021 roku 660 32 142 98 673 131 475
+Calkowite dochody: - - 65 523 65 523
+Zysk/strata netto roku obrotowego - - 65 523 65 523
+Inne calkowite dochody - - - -
+Wplywy z emisji - - - -
+Wyplata dywidendy - - (84 084) (84 084)
+Zwikszenie (zmniejszenie) wartoci kapitalu - - (18 561) (18 561)
+wlasnego
+Stan na 30 czerwca 2021 roku 660 32 142 80 112 112 914
+Strona 39 z 49
+Grupa Kapitalowa PLAYWAY S.A.
+Skrócone ródroczne skonsolidowane sprawozdanie finansowe za I pólrocze 2022 roku
+(wszystkie kwoty w tabelach wyraone w tysicach PLN, o ile nie podano inaczej)
+5. Skrócone ródroczne jednostkowe sprawozdanie z przeplywów pieninych
+JEDNOSTKOWE SPRAWOZDANIE Z PRZEPLYWÓW PIENINYCH
+6 miesicy 6 miesicy II kwartal II kwartal
+od 01.01.2022 od 01.01.2021 od 01.04.2022 od 01.04.2021
+do 30.06.2022 do 30.06.2021 do 30.06.2022 do 30.06.2021
+PLN`000 PLN`000 PLN`000 PLN`000
+PRZEPLYWY RODKÓW PIENINYCH Z DZIALALNOCI
+OPERACYJNEJ
+Zysk / strata brutto 79 495 67 782 61 915 49 000
+Korekty (50 692) (44 019) (46 913) (40 859)
+Amortyzacja 31 45 16 23
+Odsetki i udzialy w zyskach (dywidendy) (46 937) (38 995) (46 491) (34 791)
+Zysk (strata) z dzialalnoci inwestycyjnej (2 635) (6 017) (499) (2 815)
+Zmiana stanu rezerw 676 192 121 (877)
+Zmiana stanu zapasów (537) 530 (453) 456
+Zmiana stanu nalenoci 217 892 (860) (3 647)
+Zmiana stanu zobowiza krótkoterminowych, z wyjtkiem
+poyczek i kredytów (1 507) (59) 1 253 1 400
+rodki pienine wygenerowane na dzialalnoci operacyjnej 28 803 23 763 15 002 8 141
+Podatek dochodowy zaplacony (5 915) (848) (5 120) -
+Przeplywy pienine netto z dzialalnoci operacyjnej 22 888 22 915 9 882 8 141
+Zbycie udzialów jednostkach stowarzyszonych - 504 - 14
+Zbycie udzialów jednostkach zalenych - 5 641 - 2 722
+Zbycie udzialów w pozostalych jednostkach 1 623 - 532 -
+Splata poyczek udzielonych jednostkom stowarzyszonym 593 356 18 -
+Splata poyczek udzielonych jednostkom powizanym 2 124 500 1 924 500
+Otrzymane odsetki - 24 (19) 24
+Otrzymane dywidendy j. zalene 46 444 38 960 44 164 34 783
+Inne wplywy finansowe 37 872 9 000 37 872 9 000
+Nabycie udzialów w jednostkach stowarzyszonych - (1 258) - (337)
+Nabycie udzialów w jednostkach powizanych - (152) 2 250 (152)
+Nabycie udzialów w pozostalych jednostkach - - 172 -
+Udzielenie poyczek jednostki stowarzyszone (2 150) (2 100) (2 150) (1 650)
+Udzielenie poyczek jednostkom powizanym (1 130) (2 825) (1 130) (1 025)
+Udzielenie poyczek pozostalym jednostkom (300) - (300)
+Inne wydatki inwestycyjne (62 281) (55 206) (92 281) (55 206)
+Przeplywy pienine netto z dzialalnoci inwestycyjnej (I-II) 23 095 (6 857) (8 649) (11 627)
+Zaplacone odsetki - (14) - (14)
+Dywidendy wyplacone - (84 084) - (84 084)
+Przeplywy pienine netto z dzialalnoci finansowej (I-II) - (84 098) - (84 098)
+PRZEPLYWY PIENINE NETTO RAZEM 45 983 (68 040) 1 233 (87 585)
+BILANSOWA ZMIANA STANU RODKÓW PIENINYCH, W TYM 45 983 (68 040) 1 233 (87 585)
+- zmiana stanu rodków pieninych z tytulu rónic kursowych - - - -
+RODKI PIENINE NA POCZTEK OKRESU 100 294 88 163 145 044 107 708
+RODKI PIENINE NA KONIEC OKRESU (F +/- D), W TYM 146 277 20 123 146 277 20 123
+- o ograniczonej moliwoci dysponowania - - - -
+Strona 40 z 49
+Grupa Kapitalowa PLAYWAY S.A.
+Skrócone ródroczne skonsolidowane sprawozdanie finansowe za I pólrocze 2022 roku
+(wszystkie kwoty w tabelach wyraone w tysicach PLN, o ile nie podano inaczej)
+6. Zasady przyjte przy sporzdzeniu cz. V raportu
+Niniejsze skrócone ródroczne jednostkowe sprawozdanie finansowe zostalo sporzdzone zgodnie z Midzynarodowymi
+Standardami Sprawozdawczoci Finansowej (,,MSSF") oraz MSSF zatwierdzonymi przez Uni Europejsk (,,UE"), w tym przede
+wszystkim majcych zastosowanie do sprawozdawczoci ródrocznej (MSR 34).
+Sprawozdanie finansowe za rok 2021 bylo pierwszym sprawozdaniem finansowym sporzdzanym zgodnie z MSSF UE.
+7. Informacje o zmianach stosowanych zasad (polityki) rachunkowoci
+Spólka dokonala zmiany zasad rachunkowoci w zwizku z przejciem na MSSF UE. Zastosowanie MSSF po raz pierwszy nie
+spowodowalo istotnych zmian wplywajcych na wynik finansowy lub kapital wlasny Spólki. Jednostka dokonala stosownych
+zmian w zakresie prezentacji danych.
+8. Informacje o istotnych zmianach wielkoci szacunkowych
+W okresie od 1 stycznia do 30 czerwca 2022 r. nie dokonano istotnych zmian wielkoci szacunkowych.
+9. Inne informacje mogce w istotny sposób wplyn na ocen sytuacji majtkowej, finansowej i wyniku finansowego
+PLAYWAY S.A.
+Zdaniem Zarzdu Emitenta wszystkie istotne informacje objaniajce dotyczce Emitenta zostaly przedstawione w czci
+V raportu oraz w wybranych informacjach objaniajcych i informacji dodatkowej do skróconego ródrocznego
+skonsolidowanego sprawozdania finansowego Grupy kapitalowej PlayWay S.A. za I pólrocze 2022 roku.
+10. Podstawa sporzdzenia sprawozdania finansowego oraz owiadczenie o zgodnoci
+Zarzd Spólki owiadcza, i ródroczne skrócone jednostkowe sprawozdanie finansowe PlayWay S.A., jak i dane
+porównywalne, zostalo sporzdzone wedle najlepszej wiedzy, wedlug stanu na dzie 30 czerwca 2022 roku, zgodnie
+z obowizujcymi zasadami rachunkowoci. ródroczne skrócone jednostkowe sprawozdanie finansowe PlayWay S.A.
+odzwierciedla sytuacj majtkow i finansow oraz wynik finansowy Spólki w sposób prawdziwy, rzetelny i jasny.
+Niniejsze skrócone ródroczne jednostkowe sprawozdanie finansowe zostalo sporzdzone zgodnie z Midzynarodowymi
+Standardami Sprawozdawczoci Finansowej (,,MSSF") oraz MSSF zatwierdzonymi przez Uni Europejsk (,,UE"), w tym przede
+wszystkim majcych zastosowanie do sprawozdawczoci ródrocznej (MSR 34).
+Sprawozdanie finansowe za rok 2021 bylo pierwszym sprawozdaniem finansowym sporzdzanym zgodnie z MSSF UE.
+11. Opis podstawowych zagroe i ryzyka zwizanych z pozostalymi miesicami roku obrotowego
+Ryzyko zwizane z utrat kluczowych czlonków zespolu
+Na dzialalno Spólki oraz Grupy due znaczenie maj kompetencje oraz know-how osób stanowicych zespól pracujcy nad
+okrelonym produktem, a take kadry zarzdzajcej i kadry kierowniczej Spólki. Na dzie sporzdzenia niniejszego
+sprawozdania Spólka nie zatrudnia osób w rozumieniu prawa pracy, wspólpracuje za z wieloma firmami odpowiadajcymi
+za dzialy testowania czy tlumacze, a lcznie nad produktami Spólki pracuje kilkadziesit osób. Odejcie osób z wymienionych
+grup moe wiza si z utrat przez Spólk oraz Grup wiedzy oraz dowiadczenia w zakresie profesjonalnego projektowania
+gier. Utrata czlonków zespolu pracujcego nad danym produktem moe negatywnie wplyn na jako danej gry oraz na
+termin jej wydania, a co za tym idzie na wynik sprzeday produktu i wyniki finansowe Spólki oraz Grupy. Spólka oraz Grupa
+stara si minimalizowa wskazany czynnik ryzyka poprzez kreowanie satysfakcjonujcych systemów placowych opartych na
+revenue share, adekwatnych do stopnia dowiadczenia i poziomu kwalifikacji osób.
+Ryzyko nieosignicia przez gr sukcesu rynkowego
+Rynek gier komputerowych cechuje si ograniczon przewidywalnoci. Spólka oraz Grupa wyszukuje nisze rynkowe
+i wypelnia je nowymi produktami. Istnieje w zwizku z tym ryzyko, e nowe gry Spólki oraz Grupy ze wzgldu na czynniki,
+których Spólka nie mogla przewidzie, nie odnios sukcesu rynkowego, który pozwolilby na zwrot kosztów poniesionych na
+produkcj gry lub na dobry wynik finansowy nowego tytulu. Taka sytuacja moe negatywnie wplyn na wynik finansowy
+Spólki oraz Grupy. Ryzyko to jest wpisane w biec dzialalno Spólki oraz Grupy. W celu minimalizacji przedmiotowego
+czynnika ryzyka Spólka oraz Grupa zaklada produkcj i dystrybucj kilkudziesiciu gier rocznie. Dywersyfikacja produkcji
+i dystrybucji jest jednym z glównych zaloe modelu biznesowego Spólki oraz Grupy.
+Strona 41 z 49
+Grupa Kapitalowa PLAYWAY S.A.
+Skrócone ródroczne skonsolidowane sprawozdanie finansowe za I pólrocze 2022 roku
+(wszystkie kwoty w tabelach wyraone w tysicach PLN, o ile nie podano inaczej)
+Ryzyko wystpienia zdarze losowych
+Spólka oraz Grupa jest naraona na wystpienie zdarze nadzwyczajnych, takich jak awarie (np. sieci elektrycznych, zarówno
+w obrbie wewntrznym, jak i zewntrznym), katastrofy, w tym naturalne, dzialania wojenne, ataki terrorystyczne i inne.
+Mog one skutkowa zmniejszeniem efektywnoci dzialalnoci Spólki oraz Grupy albo jej calkowitym zaprzestaniem. W takiej
+sytuacji Spólka oraz Grupa jest naraona na zmniejszenie przychodów lub poniesienie dodatkowych kosztów, a take moe
+by zobowizana do zaplaty kar umownych z tytulu niewykonania bd nienaleytego wykonania umowy z klientem.
+Ryzyko zwizane ze struktur przychodów
+Produkty oferowane przez Spólk oraz Grup charakteryzuj si specyficznym cyklem ycia, tzn. przychody rosn wraz ze
+wzrostem popularnoci, a ta uzyskiwana jest stopniowo po wprowadzeniu danej gry do obrotu. Przychody i wyniki Spólki oraz
+Grupy mog w pocztkowym okresie wykazywa znaczne wahania pomidzy poszczególnymi okresami (miesicami,
+kwartalami). Ponadto przychody bd pochodzi od niewielkiej liczby bezporednich odbiorców (dystrybutorów), co oznacza,
+e wplywy od pojedynczego odbiorcy bd zapewnia wicej ni 10% przychodów ze sprzeday w danym okresie. Utrata
+jednego z odbiorców moe powodowa znaczne obnienie przychodów w krótkim terminie, trudne do zrekompensowania
+z innych ródel. Opisane powyej okolicznoci mog mie istotny negatywny wplyw na perspektywy rozwoju, osigane wyniki
+i sytuacj finansow Spólki oraz Grupy.
+Ryzyko roszcze z zakresu praw autorskich
+Spólka oraz Grupa nawizujc wspólprac z poszczególnymi osobami realizuje prace w wikszoci poprzez kontrakty
+cywilnoprawne: umowy o wiadczenie uslug czy umowy o dzielo. Zawierane przez Spólk oraz Grup umowy zawieraj
+odpowiednie klauzule dotyczce nie tylko sposobu dzialania, ale równie przeniesienia autorskich praw majtkowych do
+wykonywanych dziel (utworów) na Spólk oraz Grup, jak równie zakaz konkurencji czy postanowienia zobowizujce do
+zachowania poufnoci w odniesieniu do wszelkich informacji udostpnionych wykonawcy, a nie upublicznionych przez Spólk
+lub Grup. Zgodnie z obowizujcymi przepisami, do skutecznego przeniesienia praw autorskich konieczne jest zawarcie
+umowy na pimie i dokladne wskazanie pól eksploatacji, których to przeniesienie dotyczy, przy czym niemoliwym jest
+dokonanie tego w oparciu o ogóln klauzul wskazujc na ,,wszystkie znane pola eksploatacji". Z uwagi na du liczb umów
+zawieranych przez Spólk zawierajcych klauzul przenoszc prawa autorskie, istnieje ryzyko kwestionowania skutecznoci
+nabycia tych praw, a tym samym potencjalne ryzyko podniesienia przez osoby roszcze prawno-autorskich.
+Ryzyko walutowe
+Majc na uwadze, i Spólka oraz Grupa ponosi koszty wytworzenia w PLN, natomiast zdecydowanie wikszo przychodów
+osiganych ze sprzeday gier jest i bdzie realizowana w walutach obcych, powstaje ryzyko zwizane ze zmian kursów walut.
+Szczególne znaczenie ma w tym przypadku ksztaltowanie si kursów USD/PLN oraz EUR/PLN, poniewa transakcje w tych
+walutach maj najistotniejszy wklad w struktur przychodów. Wahania walut mog zmniejsza warto nalenoci Spólki oraz
+Grupy lub zwiksza jej warto zobowiza, powodujc powstanie rónic kursowych obciajcych wynik finansowy Spólki
+oraz Grupy. Spólka oraz Grupa posiada procedury monitorowania kursów walut, majce na celu umoliwienie modyfikacji
+cen produktów w sytuacji, gdy zmiana kursu waluty jest na tyle dua, e mara uzyskiwana na przedmiotowych produktach
+nie osiga oczekiwanego zakresu. Ponadto Spólka oraz Grupa nie stosuje instrumentów finansowych zabezpieczajcych
+ryzyko walutowe. Nie ma pewnoci, e stosowane w Spólce metody ograniczania istniejcego ryzyka walutowego poprzez
+stosowanie wybranych instrumentów oka si w pelni skuteczne. Opisane ryzyko moe mie negatywny wplyw na
+dzialalno, sytuacj finansow, perspektywy rozwoju, wyniki Spólki i Grupy oraz cen Akcji. Opisany powyej czynnik ryzyka
+ma wplyw na dzialalno prowadzon przez Spólk oraz Grup.
+Ryzyko uzalenienia od kluczowych dystrybutorów
+Dystrybucja gier odbywa si przez jednego z kluczowych odbiorców, tj. Valve Corporation, Sony, Microsoft, Apple Inc.,
+Nintendo Europe GmbH i Google Inc., którzy s jednoczenie jednymi z najwikszych dystrybutorów gier i aplikacji na wiecie.
+Ewentualna rezygnacja którego z wymienionych odbiorców z oferowania gier Spólki oraz Grupy, moe mie znaczcy
+negatywny wplyw na dzialalno operacyjn i wyniki finansowe Spólki oraz Grupy. Ponadto umowy o dystrybucj dotycz
+okrelonych produktów Spólki oraz Grupy, których specyfikacja jest elementem umowy. Istnieje ryzyko nieprzyjcia przez
+kontrahenta produktu Spólki oraz Grupy do dystrybucji, co moe ograniczy wynik finansowy Spólki i Grupy realizowany na
+sprzeda danego produktu. Z uzalenieniem od kluczowych odbiorców zwizane jest take ryzyko niewywizywania si lub
+nienaleytego wywizania si z warunków umów, co moe skutkowa utrat kluczowych klientów lub naloeniem na Spólk
+oraz Grup kar umownych za brak realizacji lub nieterminow realizacj umów. Opisane ryzyko moe mie negatywny wplyw
+na dzialalno, sytuacj finansow, perspektywy rozwoju, wyniki Spólki i Grupy oraz cen Akcji. Opisany powyej czynnik
+ryzyka nie ma oraz nie mial w przeszloci wplywu na dzialalno prowadzon przez Spólk oraz Grup.
+Ryzyko niepromowania gry przez dystrybutorów
+Na sprzeda produktów Spólki oraz Grupy duy wplyw maj wyrónienia gier na platformach sprzedaowych i promocja
+produktów przez kluczowych dystrybutorów gier Spólki. Jednoczenie Spólka oraz Grupa nie ma wplywu na przyznawanie
+przez dystrybutorów wyrónie. Istnieje zatem ryzyko nieprzyznania takich wyrónie dla gry Spólki oraz Grupy, co moe
+wplyn na zmniejszenie zainteresowania okrelonym produktem Spólki oraz Grupy wród konsumentów, a co za tym idzie,
+Strona 42 z 49
+Grupa Kapitalowa PLAYWAY S.A.
+Skrócone ródroczne skonsolidowane sprawozdanie finansowe za I pólrocze 2022 roku
+(wszystkie kwoty w tabelach wyraone w tysicach PLN, o ile nie podano inaczej)
+na spadek sprzeday okrelonego produktu. W dotychczasowej dzialalnoci Spólki oraz Grupy zdarzaly si sytuacje, kiedy
+operatorzy App Store i Google Play nie promowali produktów Spólki oraz Grupy, mimo wprowadzania ciekawych i
+dopracowanych produkcji, co nie wplynlo na sytuacje finansow oraz wyniki Spólki. Spólka i Grupa nie wyklucza jednak, e
+opisane ryzyko moe mie negatywny wplyw na dzialalno, sytuacj finansow, perspektywy rozwoju, wyniki Spólki i Grupy
+oraz cen Akcji w przyszloci. Opisany powyej czynnik ryzyka nie ma oraz nie mial w przeszloci wplywu na dzialalno
+prowadzon przez Spólk i Grup.
+Ryzyko zwizane z ograniczonymi kanalami dystrybucji gier
+Spólka i Grupa prowadzi sprzeda na terenie calego wiata w modelu dystrybucji cyfrowej, za porednictwem dedykowanych
+platform dystrybucyjnych. Opisane ryzyko moe mie negatywny wplyw na dzialalno, sytuacj finansow, perspektywy
+rozwoju, wyniki Spólki i Grupy oraz cen Akcji. Opisany powyej czynnik ryzyka nie ma oraz nie mial w przeszloci wplywu na
+dzialalno prowadzon przez Spólk i Grup.
+Ryzyko zwizane z pojawieniem si nowych technologii
+Na dzialalno Spólki i Grupy duy wplyw maj nowe technologie i rozwizania informatyczne. Rynek nowych technologii jest
+rynkiem szybko rozwijajcym si, co powoduje konieczno ciglego monitorowania rynku przez Spólk oraz Grup
+i szybkiego dostosowanie si do wprowadzenia rozwiza. Istnieje zatem ryzyko zwizane z pojawieniem si nowych
+technologii. Opisane wyej ryzyko moe mie negatywny wplyw na dzialalno, sytuacj finansow, perspektywy rozwoju,
+wyniki Spólki i Grupy oraz cen Akcji. Opisany powyej czynnik ryzyka nie ma oraz nie mial w przeszloci wplywu na dzialalno
+prowadzon przez Spólk i Grup.
+Ryzyko wystpienia nieprzewidzianych trendów
+Rynek gier komputerowych cechuje si nisk przewidywalnoci. Istnieje ryzyko pojawienia si nowych, niespodziewanych
+trendów, w które dotychczasowe produkty Spólki i Grupy nie bd si wpisywa. Podobnie nowy produkt Spólki i Grupy,
+stworzony z myl o dotychczasowych preferencjach konsumentów, moe nie zosta dobrze przyjty ze wzgldu na nagl
+zmian trendów. Niska przewidywalno rynku powoduje take, e okrelony produkt Spólki i Grupy, np. cechujcy si wysok
+innowacyjnoci, moe nie trafi w gusta konsumentów. Wskazane sytuacje mog negatywnie wplyn na wyniki finansowe
+Spólki i Grupy oraz przyczyni si do zmniejszenia wartoci Akcji. Opisane ryzyko moe mie negatywny wplyw na dzialalno,
+sytuacj finansow, perspektywy rozwoju, wyniki Spólki i Grupy oraz cen Akcji. Opisany powyej czynnik ryzyka nie ma oraz
+nie mial w przeszloci wplywu na dzialalno prowadzon przez Spólk i Grup.
+Ryzyko zwizane ze wiatowymi kampaniami na rzecz aktywnego trybu ycia
+Swoiste zagroenie dla dzialalnoci Spólki i Grupy stanowi ogólnowiatowe kampanie promujce walk z nadmiernym
+powicaniem czasu na rzecz gier komputerowych oraz zdrowy, aktywny styl ycia. Nie mona wykluczy, e w wyniku takich
+kampanii bardziej popularny stanie si model aktywnego spdzania wolnego czasu, co moe wiza si ze zmniejszeniem
+popytu na produkty oferowane przez Spólk i Grup. Opisane ryzyko moe mie negatywny wplyw na dzialalno, sytuacj
+finansow, perspektywy rozwoju, wyniki Spólki i Grupa oraz cen Akcji. Opisany powyej czynnik ryzyka nie ma oraz nie mial
+w przeszloci wplywu na dzialalno prowadzon przez Spólk.
+Ryzyko zmiennoci stóp procentowych
+Na dzie sporzdzenia niniejszego sprawozdania Jednostka dominujca oraz Grupa nie posiada umów kredytowych opartych
+na zmiennej stopie kredytowej. W sytuacji, w której Jednostka dominujca i jej Grupa podejm decyzj o finansowaniu czci
+dzialalnoci kredytem bankowym lub poyczkami, powstanie ryzyko zwizane ze zmian stóp procentowych. Wzrost stóp
+procentowych spowoduje wzrost kosztów obslugi zadluenia oraz zmniejszenie efektywnoci dzialalnoci poprzez
+zmniejszenie zysków. Z drugiej strony obnienie si poziomu stóp procentowych skutkowaloby obnieniem kosztów
+finansowania oraz zwikszeniem zysków. Naley wskaza, i Jednostka dominujca oraz Grupa nie posiada realnego wplywu
+na ksztaltowanie si stóp procentowych.
+Ryzyko zwizane z regulacjami prawnymi
+Polski system prawny charakteryzuje si wysok czstotliwoci zmian. Na dzialalno Jednostki dominujcej i Grupy
+potencjalny negatywny wplyw mog mie nowelizacje m.in. w zakresie prawa handlowego, prawa pracy i ubezpiecze
+spolecznych.
+W celu minimalizacji przedmiotowego ryzyka Jednostka dominujca oraz Grupa na bieco przeprowadza badania na
+zgodno stosowanych aktualnie przepisów przez Spólk i Grup z biecymi regulacjami prawnymi.
+Ryzyko zwizane z opodatkowaniem (regulacje podatkowe) i interpretacj przepisów podatkowych
+Polski system podatkowy cechuje si niejednoznacznoci zapisów oraz wysok czstotliwoci zmian. Niejednokrotnie brak
+jest ich klarownej wykladni, co moe powodowa sytuacj odmiennej ich interpretacji przez Jednostk dominujc i Grup
+i organy skarbowe. W przypadku zaistnienia takiej sytuacji urzd skarbowy moe naloy na Jednostk dominujc i Grup
+kar finansow, która moe mie istotny negatywny wplyw na jej wyniki finansowe. Ponadto organy skarbowe maj
+moliwo weryfikowania poprawnoci deklaracji podatkowych okrelajcych wysoko zobowizania podatkowego w cigu
+Strona 43 z 49
+Grupa Kapitalowa PLAYWAY S.A.
+Skrócone ródroczne skonsolidowane sprawozdanie finansowe za I pólrocze 2022 roku
+(wszystkie kwoty w tabelach wyraone w tysicach PLN, o ile nie podano inaczej)
+picioletniego okresu od koca roku, w którym minl termin platnoci podatku. W przypadku przyjcia przez organy
+podatkowe odmiennej od bdcej podstaw wyliczenia zobowizania podatkowego przez Jednostk dominujc i Grup
+interpretacji przepisów podatkowych, sytuacja ta moe mie istotny negatywny wplyw na sytuacj finansow Jednostki
+dominujcej i Grupy. Na dzie sporzdzenia niniejszego sprawozdania Spólka nie korzysta ze zwolnie podatkowych, a na
+oferowane przez Spólk uslugi naloona jest stawka VAT w wysokoci 23%. Poza tym Jednostka dominujca oraz Grupa
+zobowizana jest placi podatek dochodowy, którego stawka wynosi 19%. Spólka korzysta ponadto z ulgi IP BOX dla
+niektórych przychodów podatkowych.
+Ryzyko zwizane z opodatkowaniem moe wynika ze zmian w wysokociach stawek podatkowych, istotnych z punktu
+widzenia Jednostki dominujcej i Grupy, jednake wplyw tych zmian na przyszl kondycj Jednostki dominujcej i Grupy
+naley uzna za niewielki, jako e prawdopodobiestwo skokowych zmian w regulacjach podatkowych jest znikome.
+Ryzyko zwizane z utrat plynnoci finansowej
+Jednostka dominujca oraz Grupa mog by naraone na sytuacj, w której nie bd w stanie realizowa swoich zobowiza
+finansowych w momencie ich wymagalnoci. Jednostka dominujca oraz Grupa s naraone na ryzyko zwizane
+z niewywizywaniem si przez kluczowych klientów ze zobowiza umownych wobec Jednostki dominujcej oraz Grupy,
+w tym nieterminowe regulowanie zobowiza przez platformy internetowe, przy uyciu których dystrybuowane s ich
+produkty. Takie zjawisko moe mie negatywny wplyw na plynno Jednostki dominujcej oraz Grupy i powodowa m.in.
+konieczno dokonywania odpisów aktualizujcych nalenoci. Jednostka dominujca oraz jednostki zalene w celu
+minimalizacji ryzyka zamroenia plynnoci finansowej, dokonuj analizy struktury finansowania Jednostki dominujcej oraz
+Grupy, a take dbaj o utrzymanie odpowiedniego poziomu rodków pieninych, niezbdnego do terminowego regulowania
+zobowiza biecych
+Ryzyko zwizane z nielegalnym udostpnianiem produktów Emitenta
+Dystrybucja produktów (gier) odbywa si za pomoc kanalów cyfrowych, co zwiksza ryzyko zwizane z nielegalnym
+rozpowszechnianiem produktów Jednostki dominujcej i Grupy bez jej zgody i wiedzy. Pozyskiwanie przez konsumentów
+produktów Jednostki dominujcej oraz Grupy w sposób nielegalny moe negatywnie wplyn na poziom sprzeday Jednostki
+dominujcej i Grupy oraz wyniki finansowe, w efekcie przyczyniajc si do obnienia cen akcji Spólki.
+Jednostka dominujca oraz Grupa zabezpiecza swoje produkty przed nielegalnymi pobraniami oraz rozpowszechnianiem,
+poprzez zastosowaniem istniejcych technologii oraz korzysta z uslug podmiotu zewntrznego, który zapewnia ochron przed
+piractwem. Majc na uwadze cigly rozwój technologiczny, w tym powstanie programów komputerowych, umoliwiajcych
+nielegalne pobieranie gier, Jednostka dominujca oraz Grupa nie moe zapewni, e stosowane zabezpieczenia oraz
+wiadczona przez jednostk zewntrzna usluga s w pelni skuteczne. Opisane ryzyko moe mie negatywny wplyw na
+dzialalno, sytuacj finansow, perspektywy rozwoju, wyniki Jednostki dominujcej i Grupy oraz cen akcji. Opisany powyej
+czynnik ryzyka nie ma oraz nie mial w przeszloci wplywu na dzialalno prowadzon przez Grup.
+Ryzyko zwizane ze stanem epidemii oraz pandemii
+Rozprzestrzenianie si koronawirusa SARS-CoV-2 spowodowalo negatywne skutki dla globalnej gospodarki. W dalszej
+perspektywie moe to prowadzi do zmian w obszarze decyzji zakupowych konsumentów i powodowa spadek popytu na
+ogólnie zdefiniowan rozrywk. Jednoczenie wprowadzone w marcu 2020 r. w wielu krajach ograniczenia dotyczce
+wychodzenia z domów i dostpnych form spdzania wolnego czasu wplynly na wzrost popularnoci gier wideo.
+Jednostka dominujca oraz Grupa podejmuje dzialania minimalizujce wplyw pandemii, zapewniajc ciglo prac
+rozwojowych w ramach pracy zdalnej. Dodatkowo, sprzeda produktów i uslug Grupy odbywa w znacznym stopniu za pomoc
+kanalów cyfrowych, co niweluje potencjalne negatywne skutki zwizane z obostrzeniami mobilnoci konsumentów.
+Kierownictwo Jednostki dominujcej nie odnotowalo zauwaalnego wplywu na sprzeda lub lacuch dostaw Grupy. Jednake
+przewidzenie dalszych kierunków rozwoju sytuacji oraz jej skutków nie jest moliwe. Jednostka dominujca oraz Grupa bd
+nadal monitorowa potencjalny wplyw epidemii i podejm wszelkie moliwe kroki, aby zlagodzi wszelkie negatywne skutki
+dla Jednostki oraz Grupy.
+Ryzyko zwizane z konfliktem zbrojnym na terytorium Ukrainy
+W dniu 24 lutego 2022 r. rozpoczla si rosyjska inwazja na Ukrain. W zwizku z trwajcym konfliktem zbrojnym naley mie
+na uwadze, i przedmiotowe zdarzenie w znacznym stopniu oddzialuje na gospodark Europy i wiata, w zwizku z czym
+istnieje ryzyko negatywnego wplywu konfliktu na dzialalno Spólki oraz sytuacj finansow i majtkow Emitenta. Na dzie
+sporzdzenia niniejszego sprawozdania Emitent nie zidentyfikowal realnego zagroenia dla dzialalnoci Spólki. Spólka nie jest
+stron umów z podmiotami biorcymi udzial w niniejszym konflikcie zbrojnym, a sprzeda produktów Emitenta na terytorium
+Rosji i Ukrainy stanowi niewielki odsetek w caloci przychodów Spólki. Emitent na bieco monitoruje potencjalny wplyw
+sytuacji polityczno-gospodarczej na Ukrainie na dzialalno Emitenta i rynki midzynarodowe w perspektywie kolejnych
+okresów i, w razie ewentualnej materializacji niniejszego czynnika ryzyka, podejmie niezbdne dzialania zmierzajce do
+minimalizacji negatywnych skutków konfliktu dla dzialalnoci Spólki.
+Strona 44 z 49
+Grupa Kapitalowa PLAYWAY S.A.
+Skrócone ródroczne skonsolidowane sprawozdanie finansowe za I pólrocze 2022 roku
+(wszystkie kwoty w tabelach wyraone w tysicach PLN, o ile nie podano inaczej)
+V. Sprawozdanie z dzialalnoci Grupy Kapitalowej PLAYWAY S.A.
+ródroczne skrócone skonsolidowane sprawozdanie finansowe zostalo sporzdzone zgodnie z Midzynarodowymi
+Standardami Sprawozdawczoci Finansowej. Informacje o zasadach przyjtych przy sporzdzeniu ródrocznego skróconego
+skonsolidowanego sprawozdania finansowego zostaly zamieszczone w pkt 2 czci III. Informacja dodatkowa do skróconego
+ródrocznego skonsolidowanego sprawozdania finansowego.
+1. Opis zmian organizacji grupy kapitalowej Emitenta, w tym w wyniku polczenia jednostek, uzyskania lub utraty
+kontroli nad jednostkami zalenymi oraz inwestycjami dlugoterminowymi, a take podzialu, restrukturyzacji lub
+zaniechania dzialalnoci oraz wskazanie jednostek podlegajcych konsolidacji, a w przypadku emitenta bdcego
+jednostk dominujc, który na podstawie obowizujcych go przepisów nie ma obowizku lub moe nie sporzdza
+skonsolidowanych sprawozda finansowych - dodatkowo wskazanie przyczyny i podstawy prawnej braku
+konsolidacji
+W I pólroczu 2022 r. z Grupy Kapitalowej PLAYWAY S.A. wyszly nastpujce spólki, w których Spólka posiadala bezporednio
+udzialy lub akcje, tj.: Game Crafters Studio S.A., Hyper Studio sp. z o.o. oraz Detalion Games S.A.
+W dniu 16 marca 2022 r. Emitent, w wyniku zawarcia umowy zbycia udzialów, nabyl 1.200 udzialów w spólce pod firm:
+Farmind Studio sp. z o.o. z siedzib w Warszawie (d. CRIMSON LION ENTERTAINMENT sp. z o.o.) (dalej jako: FM) za kwot
+12.000,00 zl. W wyniku zawarcia ww. umowy Emitent posiadal 60,00% udzialów w kapitale zakladowym FM.
+W dniu 06.05.2022 r. Krajowy Rejestr Sdowy zarejestrowal podwyszenie kapitalu zakladowego w spólce pod firm: Farmind
+Studio sp. z o.o. z siedzib w Warszawie z kwoty 100.000,00 zl do kwoty 100.500,00 zl, w którym 10 udzialów objl Emitent.
+W wyniku rejestracji podwyszenia kapitalu zakladowego Farmind Studio sp. z o.o. z siedzib w Warszawie udzial Emitenta w
+kapitale zakladowym ulegl zwikszeniu i na dzie 30.06.2022 r. wynosil 60,20%.
+W 2021 r. Emitent objl 6.899.999 akcji serii H w podwyszonym kapitale zakladowym spólki Manydev Studio spólka
+europejska (dawniej: PLATYNOWE INWESTYCJE S), które zostalo zarejestrowane w Krajowym Rejestrze Sdowym dnia
+24.06.2022 r., a tym samym na dzie 30.06.2022 r. udzial Emitenta w kapitale zakladowym Manydev Studio spólka europejska
+wynosil 32,86%.
+Grupa kapitalowa Ritual Interactive S.A.
+W I pólroczu 2022 r. z grupy kapitalowej Ritual Interactive S.A., a tym samym z Grupy Kapitalowej PLAYWAY S.A., wyszly
+nastpujce spólki: ACTUM GAMES sp. z o.o. oraz Hyper Studio sp. z o.o.
+Grupa kapitalowa CreativeForge Games S.A.
+W I pólroczu 2022 r. z grupy kapitalowej CreativeForge Games S.A., a tym samym z Grupy Kapitalowej PLAYWAY S.A., wyszly
+nastpujce spólki: SlavGames sp. z o.o. oraz GARLIC JAM S.A.
+Grupa kapitalowa Games Incubator S.A.
+W I pólroczu 2022 r. z grupy kapitalowej Games Incubator S.A., a tym samym z Grupy Kapitalowej PLAYWAY S.A., wyszly
+nastpujce spólki: Hyper Studio sp. z o.o. oraz GARLIC JAM S.A.
+Grupa kapitalowa Ultimate Games S.A.
+W dniu 17 stycznia 2022 r. Krajowy Rejestr Sdowy zarejestrowal podwyszenie kapitalu zakladowego w spólce pod firm:
+Ultimate Games Mobile S.A. z siedzib w Warszawie z kwoty 100.000,00 zl do kwoty 112.500,00 zl. W wyniku rejestracji
+podwyszenia kapitalu zakladowego Ultimate Games Mobile S.A. udzial Ultimate Games S.A. (dalej: ULG) w kapitale
+zakladowym ulegl zmniejszeniu i na dzie 31.03.2022 r. wynosil 34,67%.
+W dniu 25 marca 2022 r. ULG, w wyniku zawarcia umowy zbycia udzialów, nabyl 2.371 udzialów w spólce pod firm: THUNDER
+GAMES sp. z o.o. z siedzib w Warszawie (dalej jako: TG) za kwot 118 550,00 zl. W wyniku zawarcia ww. umowy ULG posiada
+59,28% udzialów w kapitale zakladowym TG.
+W dniu 27 kwietnia 2022 r. ULG, w wyniku zawarcia umowy zbycia udzialów, nabyla 2.191 udzialów w spólce pod firm
+ROLLER GAMES sp. z o.o. z siedzib w Warszawie (dalej jako: RG) za kwot 109 550,00 zl. W wyniku zawarcia ww. umowy ULG
+posiada, w przyblieniu do dwóch miejsc po przecinku, 54,78% udzialów w kapitale zakladowym RG.
+Grupa kapitalowa Movie Games S.A.
+Strona 45 z 49
+Grupa Kapitalowa PLAYWAY S.A.
+Skrócone ródroczne skonsolidowane sprawozdanie finansowe za I pólrocze 2022 roku
+(wszystkie kwoty w tabelach wyraone w tysicach PLN, o ile nie podano inaczej)
+W dniu 8 padziernika 2021 roku Nadzwyczajne Walne Zgromadzenie Pixel Crow Games S.A. podjlo uchwal nr 4 w sprawie
+polczenia Pixel Crow Games S.A. ze spólk Pixel Crow sp. z o.o. z siedzib w Warszawie, wyraenia zgody na proponowane
+zmiany Statutu Spólki oraz w sprawie ubiegania si o wprowadzenie akcji serii I do obrotu w Alternatywnym Systemie Obrotu.
+Na podstawie niniejszej uchwaly Nadzwyczajne Walne Zgromadzenie wyrazilo zgod na polczenie ze spólk pod firm Pixel
+Crow spólka z ograniczon odpowiedzialnoci z siedzib w Warszawie, pod adresem: ul. Krucza 16/22, 00-526 Warszawa,
+wpisanej do rejestru przedsibiorców Krajowego Rejestru Sdowego pod numerem KRS 0000828006, NIP 7010971482,
+REGON 385565583, o kapitale zakladowym w wysokoci 22.250,00 zl (,,PIXEL CROW" lub ,,Spólka Przejmowana"). Zgodnie z
+w/w uchwal polczenie zostalo przeprowadzone w trybie art. 492 § 1 pkt 1 k.s.h., tj. poprzez przeniesienie calego majtku
+Spólki Przejmowanej na Pixel Crow Games S.A. (dalej: PCG) w zamian za nowo emitowane akcje zwykle na okaziciela serii I,
+które PCG wyda wspólnikom Spólki Przejmowanej - na zasadach okrelonych w Planie Polczenia Pixel Crow Games Spólki
+Akcyjnej z siedzib w Warszawie oraz Pixel Crow spólki z ograniczon odpowiedzialnoci z siedzib w Warszawie,
+uzgodnionym w dniu 31 maja 2021 roku (,,Plan Polczenia").
+Na skutek polczenia dokonano podwyszenia kapitalu zakladowego PCG z kwoty 1.100.000,00 zl (jeden milion sto tysicy
+zlotych i zero groszy) do kwoty 13.736.714,50 zl (trzynacie milionów siedemset trzydzieci sze tysicy siedemset
+czternacie zlotych i pidziesit groszy), tj. o kwot 12.636.714,50 zl (dwanacie milionów szeset trzydzieci sze tysicy
+siedemset czternacie zlotych i pidziesit groszy) w drodze emisji 126.367.145 (sto dwadziecia sze milionów trzysta
+szedziesit siedem tysicy sto czterdzieci pi) sztuk akcji zwyklych na okaziciela serii I, o wartoci nominalnej 0,10 zl
+(dziesi groszy) kada, które zostan wydane wspólnikom Spólki Przejmowanej w zwizku z Polczeniem. Akcje serii I zostaly
+wydane w procesie polczenia PCG ze Spólk Przejmowan, wspólnikom Spólki Przejmowanej, na zasadzie art. 494 § 4 k.s.h.
+oraz w oparciu o szczególowe postanowienia Planu Polczenia, i nie wymagaj objcia ani oplacenia. Polczenie spólek
+zostalo wpisane do rejestru przedsibiorców KRS w dniu 14.01.2022 roku
+W dniu 12 stycznia 2022 roku odbylo si Nadzwyczajne Walne Zgromadzenie spólki z grupy Movie Games S.A. tj. True Games
+S.A., podczas którego podjta zostala uchwala w sprawie polczenia ze spólk True Games Syndicate S.A. z siedzib w
+Warszawie. Polczenie zostalo przeprowadzone na podstawie art. 492 § 1 pkt 1) KSH poprzez przeniesienie calego majtku
+spólki przejmowanej True Games S.A. w zamian za 7.300.000 (siedem milionów trzysta tysicy) sztuk nowo emitowanych akcji
+zwyklych na okaziciela serii G, o wartoci nominalnej 0,10 zl (dziesi groszy) kada, o wartoci emisyjnej w przyblieniu 2,05
+zl (dwa zlote i pi groszy) kada akcja w kapitale zakladowym True Games Syndicate S.A. Na skutek polczenia spólek doszlo
+do podwyszenia kapitalu zakladowego True Games Syndicate S.A. z kwoty 740.571,80 zl do kwoty 1.470.571,80 zl, tj. o kwot
+730.000,00 zl, w ramach którego cz akcji zostala objta przez Movie Games S.A. Polczenie spólek zostalo wpisane do
+rejestru przedsibiorców KRS w dniu 14.03.2022 roku.
+W dniu 15 czerwca 2022 r. Movie Games S.A. oraz PLAYWAY S.A. zawarly umow cywilnoprawn poza Alternatywnym
+Systemem Obrotu zgodnie z któr Movie Games S.A. nabyla od PLAYWAY S.A. 655.400 akcji zwyklych na okaziciela Detalion
+Games S.A. W dniu 27 czerwca 2022 r. doszlo do rozliczenia powyszej transakcji na rachunku maklerskim PLAYWAY S.A.
+Grupa kapitalowa SimFabric S.A.
+W dniu 4 lutego 2022 r. Zarzd MobileFabric S.A., podjl uchwal o podwyszeniu kapitalu zakladowego do kwoty 137.100,00,
+tj. o kwot 6.100,00 zl. Podwyszenie kapitalu zakladowego Spólki zalenej nastpilo w wyniku emisji 61.000 akcji na
+okaziciela serii D o wartoci nominalnej 0,10 zl kada. W dniu 13 kwietnia 2022 r. Sd Rejonowy dla M. St. Warszawy w
+Warszawie, XIII Wydzial Gospodarczy Krajowego Rejestru Sdowego zarejestrowal podwyszenie kapitalu zakladowego.
+spólki MobileFabric S.A. W wyniku rejestracji podwyszenia kapitalu zakladowego MobileFabric S.A. udzial SimFabric S.A. w
+kapitale zakladowym ulegl zmniejszeniu i na dzie 30.06.2022 r. wynosil 59,08%.
+W dniu 4 lutego 2022 r. Zarzd VRFabric S.A. podjl uchwal o podwyszeniu kapitalu zakladowego do kwoty 126.900,00 zl,
+tj. o kwot 6.600,00 zl. Podwyszenie kapitalu zakladowego nastpilo w wyniku emisji 66.000 akcji na okaziciela serii C o
+wartoci nominalnej 0,10 zl kada. W dniu 13 kwietnia 2022 r. Sd Rejonowy dla M. St. Warszawy w Warszawie, XIII Wydzial
+Gospodarczy Krajowego Rejestru Sdowego zarejestrowal podwyszenie kapitalu zakladowego spólki VRFabric S.A. W wyniku
+rejestracji podwyszenia kapitalu zakladowego VRFabric S.A. udzial SimFabric S.A. w kapitale zakladowym ulegl zmniejszeniu
+i na dzie 30.06.2022 r. wynosil 48,86%.
+W dniu 14 kwietnia 2021 r. Zarzd GR Games S.A. podjl uchwal o podwyszeniu kapitalu zakladowego do kwoty 131.500,00
+zl, tj. o kwot 31.500,00 zl. Podwyszenie kapitalu zakladowego nastpilo w wyniku emisji 315.000 akcji na okaziciela serii B
+o wartoci nominalnej 0,10 zl kada. W dniu 21 kwietnia 2022 r. Sd Rejonowy dla M. St. Warszawy w Warszawie, XIII Wydzial
+Gospodarczy Krajowego Rejestru Sdowego zarejestrowal podwyszenie kapitalu zakladowego spólki GR Games S.A. W
+wyniku rejestracji podwyszenia kapitalu zakladowego GR Games S.A. udzial SimFabric S.A. w kapitale zakladowym ulegl
+zmniejszeniu i na dzie 30.06.2022 r. wynosil 14,45%.
+Strona 46 z 49
+Grupa Kapitalowa PLAYWAY S.A.
+Skrócone ródroczne skonsolidowane sprawozdanie finansowe za I pólrocze 2022 roku
+(wszystkie kwoty w tabelach wyraone w tysicach PLN, o ile nie podano inaczej)
+W dniu 31 maja 2022 r. Sd Rejonowy dla m. st. Warszawy w Warszawie, XIII Wydzial Gospodarczy Krajowego Rejestru
+Sdowego zarejestrowal podwyszenie kapitalu zakladowego spólki Blind Warrior Sp. z o.o. z siedzib w Warszawie (dalej
+jako: Blind Warrior). Podwyszenie kapitalu zakladowego Blind Warrior nastpilo z kwoty 5.050,00 zl do kwoty 6.250,00 zl, tj.
+o kwot 1.200,00 zl. Po podwyszeniu kapitalu zakladowego SimFabric S.A. posiada 31 udzialów w Blind Warrior, które
+stanowi 24,80% podwyszonego kapitalu zakladowego Blind Warrior sp. z o.o.
+2. Stanowisko Zarzdu Emitenta odnonie moliwoci zrealizowania wczeniej publikowanych prognoz wyników na dany
+rok, w wietle wyników zaprezentowanych w raporcie okresowym w stosunku do wyników prognozowanych
+Jednostka dominujca nie podawala do publicznej wiadomoci prognozy wyników finansowych na rok 2022 Grupy
+Kapitalowej PLAYWAY S.A.
+3. Wskazanie akcjonariuszy posiadajcych bezporednio lub porednio przez podmioty zalene co najmniej 5% ogólnej
+liczby glosów na walnym zgromadzeniu Emitenta na dzie przekazania raportu okresowego wraz ze wskazaniem liczby
+posiadanych przez te podmioty akcji, ich procentowego udzialu w kapitale zakladowym, liczby glosów z nich
+wynikajcych i ich procentowego udzialu w ogólnej liczbie glosów na walnym zgromadzeniu oraz wskazanie zmian w
+strukturze wlasnoci znacznych pakietów akcji emitenta w okresie od przekazania poprzedniego raportu okresowego
+Na dzie publikacji poprzedniego raportu okresowego oraz na dzie zatwierdzenia niniejszego raportu do publikacji struktura
+akcjonariatu Jednostki dominujcej nie ulegla zmianie i byla nastpujca:
+Akcjonariusz Liczba akcji Udzial w kapitale Liczba glosów Udzial w ogólnej
+podstawowym* liczbie glosów*
+Krzysztof Kostowski 2 700 000 40,91% 2 700 000 40,91%
+ACRX Investments Limited 2 700 000 40,91% 2 700 000 40,91%
+Pozostali 1 200 000 18,18% 1 200 000 18,18%
+RAZEM: 6 600 000 100% 6 600 000 100%
+* w zaokrgleniu do dwóch miejsc po przecinku
+4. Zestawienie stanu posiadania akcji Emitenta lub uprawnie do nich przez osoby zarzdzajce i nadzorujce Emitenta
+na dzie przekazania raportu ródrocznego, wraz ze wskazaniem zmian w stanie posiadania, w okresie od przekazania
+poprzedniego raportu okresowego, odrbnie dla kadej z osób
+Ilo akcji posiadanych przez czlonków Zarzdu Spólki na dzie 30 czerwca 2022 r.:
+Akcjonariusz Liczba akcji Udzial w kapitale Liczba glosów Udzial w ogólnej
+zakladowym * liczbie glosów*
+Krzysztof Kostowski 2 700 000 40,91% 2 700 000 40,91%
+* w zaokrgleniu do dwóch miejsc po przecinku
+Na dzie sporzdzenia niniejszego sprawozdania iloci akcji posiadanych przez czlonków Zarzdu Jednostki dominujcej nie
+ulegla zmianie.
+Na dzie sporzdzenia niniejszego sprawozdania czlonkowie Rady Nadzorczej Jednostki dominujcej nie posiadali jej akcji.
+Strona 47 z 49
+Grupa Kapitalowa PLAYWAY S.A.
+Skrócone ródroczne skonsolidowane sprawozdanie finansowe za I pólrocze 2022 roku
+(wszystkie kwoty w tabelach wyraone w tysicach PLN, o ile nie podano inaczej)
+5. Wskazanie istotnych postpowa toczcych si przed sdem, organem wlaciwym dla postpowania arbitraowego
+lub organem administracji publicznej, dotyczcych zobowiza oraz wierzytelnoci Emitenta lub jego jednostki
+zalenej, ze wskazaniem przedmiotu postpowania, wartoci przedmiotu sporu, daty wszczcia postpowania, stron
+wszcztego postpowania oraz stanowiska Emitenta
+W I pólroczu 2022 roku nie toczyly si istotne postpowania przed sdem, organem wlaciwym dla postpowania
+arbitraowego lub organem administracji publicznej dotyczcych zobowiza oraz wierzytelnoci Emitenta lub jego jednostki
+zalenej.
+6. Informacje o udzieleniu przez Emitenta lub przez jednostk od niego zalen porcze kredytu lub poyczki lub
+udzieleniu gwarancji - lcznie jednemu podmiotowi lub jednostce zalenej od tego podmiotu, jeeli lczna warto
+istniejcych porcze lub gwarancji jest znaczca
+W I pólroczu 2022 roku Emitent lub jednostka od niego zalena nie udzielila adnych porcze kredytów lub porcze
+poyczki, ani te gwarancji o wartoci znaczcej.
+7. Inne informacje, które zdaniem Emitenta s istotne dla oceny sytuacji kadrowej, majtkowej, finansowej, wyniku
+finansowego i ich zmian, oraz informacje, które s istotne dla oceny moliwoci realizacji zobowiza przez Grup
+Nie wystpily.
+8. Informacje o zawarciu przez Emitenta lub jednostk od niego zalen jednej lub wielu transakcji z podmiotami
+powizanymi, jeeli zostaly zawarte na warunkach innych ni rynkowe, wraz ze wskazaniem ich wartoci, przy czym
+informacje dotyczce poszczególnych transakcji mog by zgrupowane wedlug rodzaju, z wyjtkiem przypadku, gdy
+informacje na temat poszczególnych transakcji s niezbdne do zrozumienia ich wplywu na sytuacj majtkow,
+finansow i wynik finansowy Emitenta oraz Grupy
+Nie wystpily. Transakcje s zawierane na warunkach rynkowych.
+9. Wskazanie czynników, które w ocenie Jednostki dominujcej bd mialy wplyw na osignite przez Grup wyniki w
+perspektywie co najmniej kolejnego kwartalu
+W perspektywie kolejnego kwartalu Emitent pragnie wskaza nastpujce czynniki jako mogce mie wplyw na spodziewane
+wyniki:
+Czynniki zewntrzne:
+ Znaczna zmienno kursu Dolara Amerykaskiego oraz Euro, w których to walutach Grupa osiga znaczc cz
+przychodów ze sprzeday,
+ Premiery konkurencyjnych gier, oraz ich ilo,
+ Ilo nowych zespolów deweloperskich, chccych wej do struktury Grupy,
+ Zainteresowanie inwestorów inwestycjami w nowe zespoly developerskie dolczajce do Grupy;
+Czynniki wewntrzne:
+ Liczne nowe premiery gier oraz ich przyjcie przez rynek,
+ Kontrakty z wydawcami na najwaniejsze gry Spólki oraz Grupy,
+ Budowanie zainteresowania kluczowymi grami Spólki oraz Grupy,
+ Dynamika rozwoju nowych spólek dolczajcych do Grupy.
+10. Zwizly opis istotnych dokona lub niepowodze Grupy w okresie, którego dotyczy raport, wraz z wykazem
+najwaniejszych zdarze dotyczcych Grupy
+W okresie I pólrocza 2022 r. Grupa wypracowala nastpujce wyniki finansowe:
+- Przychody ze sprzeday: 123 441 tys. zl;
+- Zysk przed opodatkowaniem: 95 519 tys. zl;
+- Zysk netto: 86 071 tys. zl;
+- Zysk z dzialalnoci operacyjnej: 88 072 tys. zl;
+- rodki pienine na koniec okresu tj. 30.06.2022 r. - 240 409 tys. zl.
+Strona 48 z 49
+Grupa Kapitalowa PLAYWAY S.A.
+Skrócone ródroczne skonsolidowane sprawozdanie finansowe za I pólrocze 2022 roku
+(wszystkie kwoty w tabelach wyraone w tysicach PLN, o ile nie podano inaczej)
+Dnia 15.05.2022 r., raportem biecym ESPI nr 4/2022, Zarzd Spólki, poinformowal, e gra komputerowa pod tytulem: House
+Flipper Pets DLC (dalej: Gra), stanowica dodatek do gry komputerowej pod nazw: House Flipper, miala swoj premier na
+platformie STEAM w dniu 12 maja 2022 roku. Gra w okresie 72 godzinach od premiery wykazala sprzeda na poziomie 64,5
+tys. sztuk, w tym 13,1 tys. sztuk The Flipper Bundle oraz 7,6 tys. sztuk Pets Bundle. Gra wydana zostala na koncie wydawniczym
+Frozen Way S.A. z siedzib w Krakowie,_bdcej spólk zalen od Frozen District sp. z o.o. z siedzib w Krakowie, za Frozen
+District sp. z o.o. jest spólk zalen od Spólki. Lczny koszt wytworzenia Gry oraz koszty testów, lokalizacji i marketingu Gry,
+liczone na dzie publikacji raportu, nie przekroczyly 1,25 mln zl, które zostaly w pelni zwrócone w cigu pierwszej doby
+sprzeday za porednictwem platformy STEAM, tj. w okresie od chwili premiery Gry do dnia 13 maja 2022 r. do godz. 16:30.
+Na dzie przekazania raportu WishList STEAM Outstanding Gry wyniosla ponad 132 tys. sztuk. Frozen Way S.A. planuje
+stworzy porty Gry na konsole Xbox, PlayStation oraz Nintendo Switch. Frozen Way S.A. planuje take wprowadzi kolejny
+platny dodatek do gry komputerowej pod nazw: House Flipper - Farm DLC.
+Dnia 28.06.2022 r. gra House Flipper wyprodukowana przez spólk zalen od Spólki, tj. Frozen District sp. z o.o., ukazala si
+na konsoli Xbox w usludze Game Pass. Jest to pierwsza spólka z Grupy, która rozpoczla wspólprac z firm Microsoft
+w ramach tej uslugi. Kolejna gra, która ukazala si w ramach powyszej uslugi to gra Cooking Simulator od spólki zalenej od
+spólki, tj. Big Cheese Studio S.A., która swój debiut na konsoli Xbox w usludze Game Pass miala dnia 9 sierpnia 2022 roku.
+11. Wskazanie czynników i zdarze, w tym o nietypowym charakterze, majcych istotny wplyw na skrócone ródroczne
+skonsolidowane sprawozdanie finansowe
+W I pólroczu 2022 roku nie wystpily zdarzenia o nietypowym charakterze, które mialyby istotny wplyw na skrócone
+ródroczne skonsolidowane sprawozdanie finansowe, w tym Spólka nie odnotowala negatywnego wplywu zwizanego z
+wojn w Ukrainie.
+12. Owiadczenie Zarzdu
+Czlonkowie Zarzdu PLAYWAY S.A. owiadczaj, i:
+ wedle ich najlepszej wiedzy ródroczne skrócone skonsolidowane sprawozdanie finansowe Grupy Kapitalowej
+PLAYWAY S.A., za okres I pólrocza 2022 roku, zakoczonego dnia 30 czerwca 2022 roku, i dane porównywalne zostaly
+sporzdzone zgodnie z obowizujcymi zasadami rachunkowoci oraz odzwierciedlaj w sposób prawdziwy, rzetelny
+i jasny sytuacj majtkow i finansow Grupy Kapitalowej PLAYWAY S.A. oraz jej wynik finansowy;
+ wedle ich najlepszej wiedzy ródroczne skrócone jednostkowe sprawozdanie finansowe PLAYWAY S.A., za okres
+I pólrocza 2022 roku, zakoczonego dnia 30 czerwca 2022 roku, i dane porównywalne zostaly sporzdzone zgodnie
+z obowizujcymi zasadami rachunkowoci oraz odzwierciedlaj w sposób prawdziwy, rzetelny i jasny sytuacj
+majtkow i finansow PLAYWAY S.A. oraz jej wynik finansowy;
+ ródroczne sprawozdanie Zarzdu z dzialalnoci Grupy Kapitalowej PLAYWAY S.A., do raportu za pierwsze pólrocze 2022
+roku, zawiera prawdziwy obraz rozwoju, osigni oraz sytuacji Grupy Kapitalowej PLAYWAY S.A., w tym opis
+podstawowych zagroe i ryzyka. Signed by /
+Podpisano przez:
+Signed by / Jakub Wladyslaw
+Podpisano przez: Trzebiski
+Krzysztof Date / Data:
+Kostowski 2022-09-30 17:07
+___________________D_a_t_e_/__D_a_t_a_: _____ __________________________________
+Krzysztof Ko2s0to2w2-s0k9i -30 17:10 Jakub Wladyslaw Trzebiski
+Prezes Zarzdu Wiceprezes Zarzdu
+Warszawa, dnia 30 wrzenia 2022 roku
+Strona 49 z 49
+

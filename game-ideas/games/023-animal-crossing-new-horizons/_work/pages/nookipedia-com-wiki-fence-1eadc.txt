@@ -1,0 +1,56 @@
+ADDRESS: https://nookipedia.com/wiki/Fence
+READ ON: 2026-12-25
+
+# Fence - Animal Crossing Wiki - Nookipedia
+
+This article is about the type of item in New Horizons. For the furniture item in New Horizons, see Item:Fence (New Horizons). For the furniture item in Doubutsu no Mori+, see Item:Fence (Doubutsu no Mori+). For the customizable fence around the player's house in New Leaf, see House customization.
+
+Fences are outdoor DIY items in Animal Crossing: New Horizons. Fences can be placed to create boundaries and are crafted in stacks of ten. To achieve a 5-star island rating, a variety of fencing must be placed on the island. As of the 2.0 update, some of the fences are customizable after redeeming the Custom Fencing in a Flash item for 2,500 Nook Miles.
+
+Fences are unlocked after the player establishes three housing plots for Tom Nook. He will supply them with 50 Simple Wooden Fences, and the recipes for most fences will become available for redemption in the Nook Stop. Two recipes are available each day, and all recipes cost 1,000 Nook Miles. Several fences can only be obtained through other means, however; the Bunny Day Fence recipe can only be obtained during the Bunny Day event, the Hedge recipe can only be obtained from Leif after purchasing from him on three separate days[nb 1], the Wedding Fence can only be obtained on Harv's Island during Wedding Season, the Spooky Fence can only be obtained from Jack when given a Lollipop on Halloween or via balloons, and the Mermaid Fence can only be obtained from Pascal.
+
+## Placing fences
+
+Placing fences, unlike placing ordinary furniture, is done by equipping the desired fence from the player's pockets. The selected fence will be equipped similarly to a tool. When they are equipped, the player can build the fence in front of them, and they are oriented perpendicular to the player direction. Fences automatically connect with those placed next to them, but they cannot connect diagonally. Two fences placed that are facing directions different from each other will make a corner.
+
+## Item list
+
+Fences in Animal Crossing: New Horizons
+| # | Item | Image | Type | Buy price | Available from | Materials
+| 148 | Corral fence | | Fence | 1,000 Nook Miles | Nook Stop | 6× Wood
+| 149 | Vertical-board fence | | Fence | 1,000 Nook Miles | Nook Stop | 8× Wood
+| 150 | Country fence | | Fence | 1,000 Nook Miles | Nook Stop | 6× Hardwood
+| 151 | Spiky fence | | Fence | 1,000 Nook Miles | Nook Stop | 8× Hardwood
+| 152 | Barbed-wire fence | | Fence | 1,000 Nook Miles | Nook Stop | 4× Hardwood 2× Iron nugget
+| 153 | Log-wall fence | | Fence | 1,000 Nook Miles | Nook Stop | 10× Hardwood
+| 154 | Log fence | | Fence | 1,000 Nook Miles | Nook Stop | 6× Softwood
+| 155 | Simple wooden fence | | Fence | 1,000 Nook Miles | Nook Stop | 6× Softwood
+| 156 | Lattice fence | | Fence | 1,000 Nook Miles | Nook Stop | 8× Softwood
+| 157 | Large lattice fence | | Fence | Not for sale | Custom Fencing in a Flash | 10× Softwood
+| 158 | Imperial fence | | Fence | 1,000 Nook Miles | Nook Stop | 6× Wood 4× Softwood
+| 179 | Brick fence | | Fence | 1,000 Nook Miles | Nook Stop | 6× Clay
+| 214 | Stone fence | | Fence | 1,000 Nook Miles | Nook Stop | 4× Stone
+| 215 | Iron-and-stone fence | | Fence | 1,000 Nook Miles | Nook Stop | 6× Stone 3× Iron nugget
+| 216 | Block fence | | Fence | 1,000 Nook Miles | Nook Stop | 8× Stone 2× Iron nugget
+| 217 | Zen fence | | Fence | 1,000 Nook Miles | Nook Stop | 3× Iron nugget 3× Clay 3× Stone
+| 252 | Rope fence | | Fence | 1,000 Nook Miles | Nook Stop | 4× Iron nugget
+| 253 | Iron fence | | Fence | 1,000 Nook Miles | Nook Stop | 6× Iron nugget
+| 254 | Wedding fence | | Fence | Not for sale | Harvey | 5× Iron nugget 3× Softwood
+| 255 | Park fence | | Fence | Not for sale | Custom Fencing in a Flash | 5× Iron nugget
+| 256 | Corrugated iron fence | | Fence | 1,000 Nook Miles | Nook Stop | 3× Iron nugget 3× Hardwood
+| 328 | Straw fence | | Fence | 1,000 Nook Miles | Nook Stop | 10× Clump of weeds 3× Wood
+| 329 | Hedge | | Fence | Not for sale | Leif Tom Nook | 10× Clump of weeds 5× Tree branch 2× Stone
+| 508 | Bamboo lattice fence | | Fence | 1,000 Nook Miles | Nook Stop | 6× Bamboo piece
+| 509 | Green bamboo fence | | Fence | 1,000 Nook Miles | Nook Stop | 6× Bamboo piece
+| 510 | Bamboo-slats fence | | Fence | 1,000 Nook Miles | Nook Stop | 3× Bamboo piece
+| 561 | Mermaid fence | | Fence | Not for sale | Pascal | 1× Pearl 5× Coral 5× Sand dollar
+| 616 | Spooky fence | | Fence | Not for sale | Any villager Balloons | 3× Orange pumpkin 5× Iron nugget
+| 652 | Frozen fence | | Fence | Not for sale | Balloons Message bottle | 5× Snowflake
+| 782 | Bunny Day fence | | Fence | Not for sale | Message bottle Balloon | 1× Earth egg 1× Stone egg 1× Leaf egg 1× Wood egg 1× Sky egg 1× Water egg
+
+Includes data sourced from the Data Spreadsheet for Animal Crossing New Horizons, compiled and edited by 6480, noizhub, Ricky, chaiinchomp, saberslime, robotic_scarab, mollumisc, sunmarsh, kyrokey, obstinateRixatrix, jackiwi, Zalex, SuperHamster, kait, hyuum, Azarro, Czarcasm, cinnamon_swirlix, astronomyfortwo, Welcius, glowtopia, BriKun, Alyrei, dodocodes.com, StevieCoops, sneeze, Shiny190, TwistedPeach, LavaToaster, capstone, vmario, rocklamp, Alexis, Aeon, and PanchamBro.
+
+## Notes
+- ↑ prior to version 1.9.0, it could also be obtained from Tom Nook on Nature Day
+
+Retrieved from "https://nookipedia.com/w/index.php?title=Fence&oldid=1220622"

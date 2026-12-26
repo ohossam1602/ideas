@@ -1,0 +1,110 @@
+@@@FILE 00-overview.md
+@@@OLD
+The multitasking is the most praised part of the game (about 270 of the 799 positive reviews that say anything about play).
+@@@NEW
+About 270 of 799 positive reviews praise the cooking or call the game fun or relaxing (rough tally).
+@@@END
+@@@FILE 00-overview.md
+@@@OLD
+| Metacritic | 47 of 100 from 6 reviews: 3 mixed, 3 negative, none positive | 2026-12-25 |
+@@@NEW
+| Metacritic, PC | 47 of 100 from 6 reviews: 3 mixed, 3 negative, none positive | 2026-12-25 |
+| Metacritic, Xbox One | 43 of 100 from 4 critic reviews: 1 mixed, 3 negative | 2026-12-25 |
+@@@END
+@@@FILE 00-overview.md
+@@@OLD
+| CD-Action | 50/100 | PC (OpenCritic) |
+@@@NEW
+| CD-Action | 50/100 | PC, 2022-09-22 (score from OpenCritic) |
+@@@END
+@@@FILE 00-overview.md
+@@@OLD
+Steam players are kinder because many of them came after the big updates. Even so the share of positive Steam reviews never settled above "mixed": 65% in September 2022, 75% in November 2022 after Update 1, only 30% in April 2023
+@@@NEW
+Steam players were kinder from the start: 65% positive in the launch month (469 reviews), before the first big update and far above the press's 47; from November 2022 on it is 69%. Even so the share never settled above "mixed": 75% in November 2022 after Update 1, only 30% in April 2023
+@@@END
+@@@FILE 00-overview.md
+@@@OLD
+Luciano smoking while he cooks and a dashboard dog with a cigarette;
+@@@NEW
+Luciano smoking while he cooks, Joe with a cigarette in his mouth or hand as he gives out his cleaning jobs, and a dashboard dog with a cigarette;
+@@@END
+@@@FILE 01-gameplay.md
+@@@OLD
+| Selling points since 2022-10-25 | open 24 hours, with a rush hour in which more guests come | Steam news, Update 1 |
+@@@NEW
+| Selling points since 2022-10-25 | the patch note says open 24 hours, with a rush hour in which more guests come | Steam news, Update 1 |
+| The game's own cards (translated from Russian) | help card on selling places: they open and close at different hours, and after closing no more guests come. Card that opens free roam: places are now open all day and there are rush hours | a player's picture of the help card (12, section 4); `098-free-roam-mode-card.jpg` |
+
+**Do selling places close?** The two cards point to closing hours in the guided story and none from free roam on (our reading). Pictures of the running game fit this: two count down to closing (the labels TIME TO CLOSE in `045-grill-with-wrong-meat-texture.jpg` and German ZEIT ZUM SCHLUSS in `063-order-summary-card.jpg`), three count down a rush hour (RUSH HOURS in `040-order-board-recipe-board-and-grill.jpg`, `050-painting-pizza-sauce.jpg`, `066-switch-kitchen-and-orders.jpg`). Not settled: the map drawing on the help card itself gives the park 00:00 - 23:59, and one player still ran into the end of business hours at a pizza or sushi place on 2022-11-18, mode not said (P407). The hours of each place are in 02, section 2.
+@@@END
+@@@FILE 01-gameplay.md
+@@@OLD
+**The two sushi games, exactly** (guide 3384393528, December 2024; picture `054-sushi-cutting-number-game.jpg`):
+@@@NEW
+**The two sushi games, exactly** (guide 3384393528, December 2024; pictures `094-sushi-roll-before-rolling.jpg`, the sheet laid out, and `054-sushi-cutting-number-game.jpg`):
+@@@END
+@@@FILE 01-gameplay.md
+@@@OLD
+keep avocado, chili, surimi, "okincho" and mozzarella slices
+@@@NEW
+keep avocado, chili, surimi, "okincho" (the guide doesn't explain the word; perhaps oshinko, Japanese pickled radish: guess) and mozzarella slices
+@@@END
+@@@FILE 01-gameplay.md
+@@@OLD
+- Being late or wrong only cuts the tip and the points. Guests never walk away, never shout (GameSpew), and even pay 15 $ for burnt meat (GamesRadar 2022). One player says it plainly:
+@@@NEW
+- Being late or wrong cuts the tip and the points, not the price: a wrong burger still brought its base price of 12 $, with no tip and no points (`097-failed-order-under-a-badge-reward.jpg`), and burnt meat still brought 15 $ (GamesRadar 2022). For a late order nobody pulls you out of the van or shouts (GameSpew). **Whether a guest can give up and leave is open:** CD-Action (2022-09-22) writes that an annoyed guest can simply walk off (translated), the store page only calls guests impatient, and no player review or patch note that we searched settles it. One player says it plainly:
+@@@END
+@@@FILE 01-gameplay.md
+@@@OLD
+The pressure is therefore felt, not real. That is why some call the game relaxing and others "Stress Simulator" (Impulse Gamer).
+@@@NEW
+Money still comes for poor work, so the clocks hurt less than they look. That is why some call the game relaxing and others "Stress Simulator" (Impulse Gamer).
+@@@END
+@@@FILE 01-gameplay.md
+@@@OLD
+and a phone that rings at the selling point without end since the 2023 update (N290, N382, N393).
+@@@NEW
+and a phone that rings at the selling point without end, added by some update after launch and there by July 2023 (N33, N290, N382, N393).
+@@@END
+@@@FILE 01-gameplay.md
+@@@OLD
+Each of the eight places has a bronze, a silver and a gold badge. Examples read from pictures and reviews:
+@@@NEW
+Each of the eight places has a bronze, a silver and a gold badge, 24 in all. Tasks were read for at most 10 of them; **for the other 14 or more nothing was found** (searched our pictures and the reviews). The tasks by place are also in 02, section 2.
+@@@END
+@@@FILE 01-gameplay.md
+@@@OLD
+or 2 burgers in 1 minute; or 15 $ from tips in one selling |
+@@@NEW
+or 2 burgers in 1 minute; or 15 $ from tips in one selling; or 75 $ from orders in one selling (`059-queue-seen-from-the-window.jpg`) |
+@@@END
+@@@FILE 01-gameplay.md
+@@@OLD
+| Asian District | gold | 4 double orders |
+| not named | silver | 4 fries in 3 minutes (N377) |
+@@@NEW
+| Asian District | gold | 4 double orders |
+| Marina | silver | 6 orders on this place and 4 sushi in a row without a mistake (a player's picture, 12, section 4) |
+| Business Park | tier not readable | 8 orders on this place (`097-failed-order-under-a-badge-reward.jpg`) |
+| place not named | silver | 4 fries in 3 minutes and a sum of tips in 4 minutes (N377) |
+@@@END
+@@@FILE 01-gameplay.md
+@@@OLD
+tidy up until 100% clean. Taken from the sister game. Pays little more than 100 $ and opens fast travel.
+@@@NEW
+tidy up until 100% clean (quest "One of Many Meetings", `096-washing-the-gas-station.jpg`). Taken from the sister game. Pays little more than 100 $ and opens fast travel.
+@@@END
+@@@FILE 01-gameplay.md
+@@@OLD
+- **Revenge at Dennis's place:** pick a lock, slash four tyres with a screwdriver, break a computer password, open the safe, and decide:
+@@@NEW
+- **Revenge at Dennis's place:** pick the lock: a "Beginner Lock" with 3 lockpicks; find the right angle, then twist (`095-picking-the-lock-at-dennis.jpg`); at launch the space bar worked the lock and no key hint said so (P77); it is the lock game of Gas Station Simulator (N28), reworked under the hood on 2023-01-28 (patch note). Then slash four tyres with a screwdriver (left mouse button, P77), break a computer password (**rules of this small game not found** in the reviews, saved pages, pictures or patch notes; the update of 2023-01-28 made its lesson easier to understand), open the safe, and decide:
+@@@END
+@@@FILE 01-gameplay.md
+@@@OLD
+places open all day with rush hours; open/closed sign;
+@@@NEW
+places open all day with rush hours (the patch note; on closing see section 2); open/closed sign;
+@@@END

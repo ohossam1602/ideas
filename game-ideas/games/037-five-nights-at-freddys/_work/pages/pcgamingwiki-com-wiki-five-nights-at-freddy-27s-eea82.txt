@@ -1,0 +1,220 @@
+ADDRESS: https://www.pcgamingwiki.com/wiki/Five_Nights_at_Freddy%27s
+READ ON: 2026-12-25
+
+# Five Nights at Freddy's
+
+- Page
+- Discussion
+- Read
+- View source
+- View history
+
+# Five Nights at Freddy's
+
+From PCGamingWiki, the wiki about fixing PC games
+
+Five Nights at Freddy's
+
+| Developers
+| | Scott Cawthon
+| Engines
+| | Clickteam Fusion 2.5
+| Release dates
+| Windows | August 8, 2014
+| Reception
+| Metacritic | 78
+| OpenCritic | 78
+| IGDB | 72
+| Taxonomy
+| Monetization | One-time game purchase
+| Microtransactions | Unlock
+| Modes | Singleplayer
+| Pacing | Real-time
+| Perspectives | First-person
+| Controls | Point and select
+| Genres | Puzzle, Survival horror
+| Art styles | Stylized, Pre-rendered graphics
+| Themes | Horror, Contemporary, North America, Supernatural
+| Series | Five Nights at Freddy's
+
+| ⤏ Go to series page
+| Five Nights at Freddy's | 2014
+| Five Nights at Freddy's 2 | 2014
+| Five Nights at Freddy's 3 | 2015
+| Five Nights at Freddy's 4 | 2015
+| FNaF World | 2016
+| Five Nights at Freddy's: Sister Location | 2016
+| Freddy Fazbear's Pizzeria Simulator | 2017
+| Ultimate Custom Night | 2018
+| Five Nights at Freddy's: Help Wanted | 2019
+| Freddy in Space 2 | 2019
+| Security Breach: Fury's Rage | 2021
+| Five Nights at Freddy's: Security Breach | 2021
+| Freddy in Space 3: Chica in Space | 2023
+| Five Nights at Freddy's: Help Wanted 2 | 2023
+| Five Nights at Freddy's: Into the Pit | 2024
+| Five Nights at Freddy's: Secret of the Mimic | 2025
+| Five Laps at Freddy's | 2026
+| ## Contents; 1 Availability; 1.1 Version Differences; 1.2 Demo; 2 Game data; 2.1 Save game data location; 2.2 Save game cloud syncing; 3 Video; 4 Input; 5 Audio; 5.1 Localizations; 6 Other information; 6.1 API; 7 System requirements; 8 Notes; 9 References
+
+Five Nights at Freddy's is a singleplayer first-person puzzle and survival horror game in the Five Nights at Freddy's series.
+
+General information
+
+Steam Community Discussions
+
+Fnaf Wiki - Wiki dedicated to Five Nights at Freddy's franchise.
+
+## Availability
+| Source | DRM | Notes | Keys | OS
+| Microsoft Store | | Xbox Play Anywhere | |
+| Steam | | A single DRM-free executable. | |
+| Amazon.com (unavailable) | | | |
+
+Not available in Germany.
+
+### Version Differences
+
+The Steam version is original release of the game, while the Microsoft Store version is remastered console port released for PC.
+
+The Microsoft Store version introduces achievements, features music that replaces the original's ambience track played in main menu, and a microtranscation called 'Survival Kit' that enables cheats for player.
+
+### Demo
+
+Demo. Contains nights 1 and 2.
+
+## Game data
+
+### Save game data location
+| System | Location
+| Windows | %APPDATA%\MMFApplications\freddy
+| Microsoft Store |
+| Steam Play (Linux) | <SteamLibrary-folder>/steamapps/compatdata/319510/pfx/[Note 1]
+
+### Save game cloud syncing
+| System | Native | Notes
+| Steam Cloud | |
+| Xbox Cloud | |
+
+## Video
+| Graphics feature | State | Notes
+| Widescreen resolution | | Locked at 1280x720. Xbox Play Anywhere versions uses desktop resolution when in fullscreen.
+| Multi-monitor | |
+| Ultra-widescreen | | Game window is stretched to fit the screen.
+| 4K Ultra HD | |
+| Field of view (FOV) | |
+| Windowed | | Toggle with Alt+↵ Enter alternatively start the game with /NOF parameter.
+| Borderless fullscreen windowed | | See the glossary page for potential workarounds.
+| Anisotropic filtering (AF) | |
+| Anti-aliasing (AA) | |
+| Vertical sync (Vsync) | | Start the game with /VSYNC parameter.
+| 60 FPS | |
+| 120+ FPS | |
+| High dynamic range display (HDR) | | See the glossary page for potential alternatives.
+| Color blind mode | | See the glossary page for potential alternatives.
+
+## Input
+| Keyboard, mouse, and touch | State | Notes
+| Remapping | | See the glossary page for potential workarounds.
+| Mouse sensitivity | |
+| Mouse acceleration | | Uses OS cursor.
+| Mouse input in menus | |
+| Keyboard and mouse prompts | |
+| Mouse Y-axis inversion | |
+| Touchscreen support | |
+| Controller | |
+| Controller support | | Xbox Play Anywhere version only.
+| Full controller support | | XInput Only
+| Controller remapping | | See the glossary page for potential workarounds.
+| Controller sensitivity | |
+| Controller Y-axis inversion | |
+| Controller types | |
+| XInput-compatible controllers | |
+| Xbox button prompts | |
+| Impulse Trigger support | |
+| DirectInput-compatible controllers | |
+| Directinput button prompts | |
+| PlayStation controllers | |
+| PlayStation button prompts | |
+| Motion sensors support | |
+| Light bar support | |
+| Adaptive trigger support | |
+| DualSense haptic feedback support | |
+| Connection modes |
+| Nintendo controllers | |
+| Nintendo button prompts | |
+| Face button layout support | |
+| Motion sensors support | |
+| Connection modes |
+| Other controller(s) | |
+| Peripheral devices support | |
+| Additional button prompts | |
+| Additional information | |
+| Controller hotplugging | |
+| Input prompt override | |
+| Haptic feedback | |
+| Simultaneous controller+KB/M | |
+
+## Audio
+| Audio feature | State | Notes
+| Separate volume controls | |
+| Surround sound | | Use DSOAL
+| Subtitles | |
+| Closed captions | |
+| Mute on focus lost | |
+
+### Localizations
+| Language | UI | Audio | Sub | Notes
+| English | | | |
+| Brazilian Portuguese | | | | Fan translation and fan audio dubbing is available from Game Jolt.
+| Polish | | | | Fan translation by group Karambola and Nimbostratus ,
+
+## Other information
+
+### API
+| Technical specs | Supported | Notes
+| Direct3D | 9 |
+| Executable | 32-bit | 64-bit | ARM | Notes
+| Windows | | | |
+
+## System requirements
+| Windows
+| | Minimum
+| Operating system (OS) | XP, Vista, 7
+| Processor (CPU) | Intel Pentium 4 2.0 GHz or AMD Athlon
+| System memory (RAM) | 1 GB
+| Storage drive (HDD/SSD) | 250 MB
+| Video card (GPU) | 1 GB of VRAM DirectX 9.0 compatible
+
+## Notes
+- ↑ Notes regarding Steam Play (Linux) data:
+- File/folder structure within this directory reflects the path(s) listed for Windows and/or Steam game data.
+- Use Wine's registry editor to access any Windows registry paths.
+- The app ID (319510) may differ in some cases.
+- Treat backslashes as forward slashes.
+- See the glossary page for details on Windows data paths.
+
+## References
+- ↑ Verified by User:MetalPlateMage on 26 July 2015
+- ↑ FNAF Wiki – Console Ports - last accessed on [unknown]
+- ↑ FNAF Wiki – Console Ports Differences - last accessed on [unknown]
+- ↑ store.steampowered.com - last accessed on 26 May 2023
+
+Categories:
+- Windows
+- One-time game purchase
+- Unlock
+- Singleplayer
+- Real-time
+- First-person
+- Point and select
+- Puzzle
+- Survival horror
+- Stylized
+- Pre-rendered graphics
+- Horror
+- Contemporary
+- North America
+- Supernatural
+- Games
+- Missing section (Microtransactions)

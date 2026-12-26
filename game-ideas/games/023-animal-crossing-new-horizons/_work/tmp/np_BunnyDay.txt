@@ -1,0 +1,140 @@
+     ?  og:image  ->  https://dodo.ac/np/images/3/3f/NH_Zipper_Bunny_Day.png
+    32  -  ->  https://dodo.ac/np/images/3/3a/Zipper_NH_Character_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Zipper_Bunny_Day.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:CF_Zipper.png
+   250  -  ->  https://dodo.ac/np/images/8/8f/CF_Zipper.png
+    32  -  ->  https://dodo.ac/np/images/c/ce/Candy_NL_Icon.png
+    32  -  ->  https://dodo.ac/np/images/9/9f/Winning_Ticket_NL_Icon.png
+    32  -  ->  https://dodo.ac/np/images/5/56/Grand-Prize_Ticket_NL_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Bunny_Day_Balloon.png
+   180  -  ->  https://dodo.ac/np/images/6/62/NH_Bunny_Day_Balloon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Bunny_Day_New_Leaf_promo.jpg
+   120  Promotional image from the official UK Animal Crossing Twitter account in 2016  ->  https://dodo.ac/np/images/8/87/Bunny_Day_New_Leaf_promo.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Bunny_Foil_CF_Icon.png
+   120  Bunny Foil icon in City Folk  ->  https://dodo.ac/np/images/9/95/Bunny_Foil_CF_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Bunny_Egg_CF_Icon.png
+   120  Bunny egg icon in City Folk  ->  https://dodo.ac/np/images/b/b7/Bunny_Egg_CF_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Egg_NL_Icon.png
+   120  Egg in New Leaf  ->  https://dodo.ac/np/images/0/00/Egg_NL_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Earth_Egg_NH_Inv_Icon.png
+   120  Earth egg icon in New Horizons  ->  https://dodo.ac/np/images/f/f3/Earth_Egg_NH_Inv_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Leaf_Egg_NH_Inv_Icon.png
+   120  Leaf egg icon in New Horizons  ->  https://dodo.ac/np/images/9/91/Leaf_Egg_NH_Inv_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Sky_Egg_NH_Inv_Icon.png
+   120  Sky egg icon in New Horizons  ->  https://dodo.ac/np/images/e/e7/Sky_Egg_NH_Inv_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Stone_Egg_NH_Inv_Icon.png
+   120  Stone egg icon in New Horizons  ->  https://dodo.ac/np/images/c/c3/Stone_Egg_NH_Inv_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Water_Egg_NH_Inv_Icon.png
+   120  Water egg icon in New Horizons  ->  https://dodo.ac/np/images/7/75/Water_Egg_NH_Inv_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Wood_Egg_NH_Inv_Icon.png
+   120  Wood egg icon in New Horizons  ->  https://dodo.ac/np/images/9/9c/Wood_Egg_NH_Inv_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Egg_Message_Bottle_NH_Inv_Icon.png
+   120  Egg message bottle icon in New Horizons  ->  https://dodo.ac/np/images/0/02/Egg_Message_Bottle_NH_Inv_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Earth_Egg_NH_Icon.png
+   120  Earth egg in New Horizons  ->  https://dodo.ac/np/images/2/25/Earth_Egg_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Leaf_Egg_NH_Icon.png
+   120  Leaf egg in New Horizons  ->  https://dodo.ac/np/images/9/93/Leaf_Egg_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Sky_Egg_NH_Icon.png
+   120  Sky egg in New Horizons  ->  https://dodo.ac/np/images/1/1d/Sky_Egg_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Stone_Egg_NH_Icon.png
+   120  Stone egg in New Horizons  ->  https://dodo.ac/np/images/e/e8/Stone_Egg_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Water_Egg_NH_Icon.png
+   120  Water egg in New Horizons  ->  https://dodo.ac/np/images/3/35/Water_Egg_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Wood_Egg_NH_Icon.png
+   120  Wood egg in New Horizons  ->  https://dodo.ac/np/images/d/d1/Wood_Egg_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Press_Zipper.jpg
+   120  Animal Crossing: New Horizons  ->  https://dodo.ac/np/images/e/ee/NH_Press_Zipper.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Press_Sitting_on_Bunny_Day_Stool.jpg
+   120  Animal Crossing: New Horizons  ->  https://dodo.ac/np/images/d/d2/NH_Press_Sitting_on_Bunny_Day_Stool.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Press_Bunny_Day_Series_Outdoors.jpg
+   120  Animal Crossing: New Horizons  ->  https://dodo.ac/np/images/f/fd/NH_Press_Bunny_Day_Series_Outdoors.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Press_Dug_Egg.jpg
+   120  Animal Crossing: New Horizons  ->  https://dodo.ac/np/images/5/53/NH_Press_Dug_Egg.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Press_Caught_Egg.jpg
+   120  Animal Crossing: New Horizons  ->  https://dodo.ac/np/images/e/e4/NH_Press_Caught_Egg.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Bunny_Day_Multiple_Balloons.png
+   120  Multiple balloons may be floating above at once during Bunny Day in New Horizons.  ->  https://dodo.ac/np/images/6/6b/NH_Bunny_Day_Multiple_Balloons.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Bunny_Day_NH_Southern_Hemisphere.jpg
+   120  Bunny Day on a Southern Hemisphere island in New Horizons  ->  https://dodo.ac/np/images/6/67/Bunny_Day_NH_Southern_Hemisphere.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Zipper_Options.jpg
+   120  Options Zipper gives on Bunny Day in New Horizons  ->  https://dodo.ac/np/images/5/56/NH_Zipper_Options.jpg
+    24  -  ->  https://dodo.ac/np/images/f/f6/Party_Popper_NH_Inv_Icon.png
+    20  -  ->  https://dodo.ac/np/images/4/4e/Katrina_NH_Character_Icon.png
+    20  -  ->  https://dodo.ac/np/images/3/39/Pav%C3%A9_NH_Character_Icon.png
+    20  -  ->  https://dodo.ac/np/images/b/b0/Jack_NH_Character_Icon.png
+    20  -  ->  https://dodo.ac/np/images/d/d5/Franklin_NH_Character_Icon.png
+    20  -  ->  https://dodo.ac/np/images/b/b1/Jingle_NH_Character_Icon.png
+    25  -  ->  https://dodo.ac/np/images/e/e9/Sparkling_Cider_NH_Inv_Icon.png
+    20  -  ->  https://dodo.ac/np/images/7/73/Blanca_NH_Character_Icon.png
+    25  -  ->  https://dodo.ac/np/images/8/8a/Sailboat_Model_NL_Model.png
+    20  -  ->  https://dodo.ac/np/images/e/e7/Red_Carnations_NL_Icon.png
+    18  -  ->  https://dodo.ac/np/images/8/8b/Weed_PG_Sprite_3.png
+    20  -  ->  https://dodo.ac/np/images/7/7c/Scholar%27s_Hat_%28Red%29_NH_Icon.png
+    20  -  ->  https://dodo.ac/np/images/0/0b/Resetti_NH_Character_Icon.png
+    20  -  ->  https://dodo.ac/np/images/1/14/Train_Station_NL_Logo.png
+    25  -  ->  https://dodo.ac/np/images/5/51/Picnic_Basket_%28Red%29_NH_Icon.png
+    20  -  ->  https://dodo.ac/np/images/d/d9/Four_Lamp_%28White%29_NL_Model.png
+    20  -  ->  https://dodo.ac/np/images/2/2e/Rover_NH_Character_Icon.png
+    20  -  ->  https://dodo.ac/np/images/4/48/Tortimer_NH_Character_Icon.png
+    20  -  ->  https://dodo.ac/np/images/c/ca/Pink_Carnations_NL_Icon.png
+    20  -  ->  https://dodo.ac/np/images/0/0b/Blathers_NH_Character_Icon.png
+    20  -  ->  https://dodo.ac/np/images/2/21/Cool_Globe_NH_Icon.png
+    25  -  ->  https://dodo.ac/np/images/6/65/Boot_NH_Inv_Icon.png
+    20  -  ->  https://dodo.ac/np/images/4/45/Booker_NH_Character_Icon.png
+    25  -  ->  https://dodo.ac/np/images/9/9f/Snowman_NL_Model.png
+    20  -  ->  https://dodo.ac/np/images/7/79/Heart-Shaped_Bouquet_%28Red%29_NH_Icon.png
+    25  -  ->  https://dodo.ac/np/images/2/25/Leif_NH_Character_Icon.png
+    25  -  ->  https://dodo.ac/np/images/a/a1/Tailor_Model_PG_Model.png
+    25  -  ->  https://dodo.ac/np/images/6/6a/Katrina%27s_Tent_PG_Model.png
+    20  -  ->  https://dodo.ac/np/images/d/d7/Horned-Ogre_Mask_%28Red%29_NH_Icon.png
+    25  -  ->  https://dodo.ac/np/images/2/21/Carp_Banner_NH_Icon.png
+    25  -  ->  https://dodo.ac/np/images/5/58/Songpyeon_NH_Icon.png
+    25  -  ->  https://dodo.ac/np/images/2/2f/Bureom_NL_Model.png
+    15  -  ->  https://dodo.ac/np/images/d/d9/Oak_Tree_NH.png
+    30  -  ->  https://dodo.ac/np/images/3/30/Empty_Can_NH_Inv_Icon.png
+    25  -  ->  https://dodo.ac/np/images/4/4c/Hinaningyo_NH_Icon.png
+    25  -  ->  https://dodo.ac/np/images/6/62/Nanakusa_Gayu_NH_Icon.png
+    20  -  ->  https://dodo.ac/np/images/8/8f/Lunar_New_Year_Decoration_NH_Icon.png
+    25  -  ->  https://dodo.ac/np/images/e/e3/Ship-Wheel_Door_Decoration_NH_Icon.png
+    25  -  ->  https://dodo.ac/np/images/b/b8/Holiday_Stocking_%28Red%29_NL_Model.png
+    20  -  ->  https://dodo.ac/np/images/5/56/Moon_PG_Model.png
+    25  -  ->  https://dodo.ac/np/images/b/b3/Cucumber_Horse_HHD_Icon.png
+    20  -  ->  https://dodo.ac/np/images/8/83/Shamrock_Doorplate_NH_Icon.png
+    25  -  ->  https://dodo.ac/np/images/b/b7/Bamboo_Grass_NH_Icon.png
+    20  -  ->  https://dodo.ac/np/images/1/1e/Sunflower_Crown_NH_Icon.png
+    25  -  ->  https://dodo.ac/np/images/8/84/White_Carnations_NL_Icon.png
+    20  -  ->  https://dodo.ac/np/images/d/d4/Hibiscus_NL_Model.png
+    25  -  ->  https://dodo.ac/np/images/1/18/Snowman_PG_Model.png
+    25  -  ->  https://dodo.ac/np/images/8/8a/Snowflake_NH_Inv_Icon.png
+    25  -  ->  https://dodo.ac/np/images/c/c6/Gold_Bug_Trophy_NH_Icon.png
+    20  -  ->  https://dodo.ac/np/images/8/8f/CF_Cedar_Seasonal.png
+    25  -  ->  https://dodo.ac/np/images/f/fd/Gold_Fish_Trophy_NH_Icon.png
+    25  -  ->  https://dodo.ac/np/images/7/70/Flower_Trophy_WW_Model.png
+    25  -  ->  https://dodo.ac/np/images/b/ba/Emotion_Glee_NH_Icon.png
+    25  -  ->  https://dodo.ac/np/images/3/38/Spring_Medal_PG_Model.png
+    30  -  ->  https://dodo.ac/np/images/9/9f/Acorn_NH_Icon.png
+    20  -  ->  https://dodo.ac/np/images/8/83/Moon_NH_Icon.png
+    25  -  ->  https://dodo.ac/np/images/8/86/Tent_Model_PG_Model.png
+    30  -  ->  https://dodo.ac/np/images/6/60/Cherry-Blossom_Petal_NH_Inv_Icon.png
+    25  -  ->  https://dodo.ac/np/images/a/ad/Red_Ornament_NH_Inv_Icon.png
+    20  -  ->  https://dodo.ac/np/images/d/db/Fireworks_NookLink_Icon.png
+    25  -  ->  https://dodo.ac/np/images/2/28/Cardboard_Box_NH_Icon.png
+    20  -  ->  https://dodo.ac/np/images/5/5c/Group_Stretching_NookLink_Icon.png
+    25  -  ->  https://dodo.ac/np/images/a/a7/Shooting_Star_NookLink_Icon.png
+    20  -  ->  https://dodo.ac/np/images/7/75/Nooklings_NH_Icon.png
+    25  -  ->  https://dodo.ac/np/images/0/0a/Cyrus_%26_Reese_NookLink_Icon.png
+    25  -  ->  https://dodo.ac/np/images/f/f8/Emotion_Flourish_NH_Icon_cropped.png
+    25  -  ->  https://dodo.ac/np/images/c/c2/K.K._NH_Character_Icon.png
+    25  -  ->  https://dodo.ac/np/images/3/3e/DJ_KK_NH_Character_Icon.png
+    20  -  ->  https://dodo.ac/np/images/1/1e/99k_Bells_NH_Inv_Icon.png
+    20  -  ->  https://dodo.ac/np/images/6/68/Tom_Nook_NH_Character_Icon.png
+    25  -  ->  https://dodo.ac/np/images/c/ce/Studio_Spotlight_%28White%29_NH_Icon.png
+    25  -  ->  https://dodo.ac/np/images/a/a2/Sapling_Clock_NL_Model.png
+    20  -  ->  https://dodo.ac/np/images/f/fd/Filbert%27s_Rocket_Cookie_PC_Icon.png
+    20  -  ->  https://dodo.ac/np/images/e/e4/C.J._PC_Character_Icon.png
+    20  -  ->  https://dodo.ac/np/images/3/3d/Garden_Lloid_PC_Character_Icon.png
+    20  -  ->  https://dodo.ac/np/images/1/17/Lottie_PC_Character_Icon.png
+    25  -  ->  https://dodo.ac/np/images/e/eb/Gyroidite_PC_Icon.png
+    88  Creative Commons Attribution-ShareAlike 4.0 International  ->  https://dodo.ac/np/images/cc-by-sa.png
+    88  Powered by MediaWiki  ->  https://dodo.ac/np/images/poweredby_mediawiki.png
+[139 pictures; fetch good ones with: gm add NNN https://nookipedia.com/wiki/Bunny_Day ADDRESS ...]

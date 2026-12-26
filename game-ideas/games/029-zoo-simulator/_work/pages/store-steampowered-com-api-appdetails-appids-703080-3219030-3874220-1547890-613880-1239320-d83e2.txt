@@ -1,0 +1,161 @@
+ADDRESS: https://store.steampowered.com/api/appdetails?appids=703080,3219030,3874220,1547890,613880,1239320,2658510,600480,1430760,613100,1290000,2129220&cc=us&filters=price_overview
+READ ON: 2026-12-25
+
+{
+ "703080": {
+  "success": true,
+  "data": {
+   "price_overview": {
+    "currency": "USD",
+    "initial": 4499,
+    "final": 1124,
+    "discount_percent": 75,
+    "initial_formatted": "$44.99",
+    "final_formatted": "$11.24"
+   }
+  }
+ },
+ "3219030": {
+  "success": true,
+  "data": {
+   "price_overview": {
+    "currency": "USD",
+    "initial": 4999,
+    "final": 3999,
+    "discount_percent": 20,
+    "initial_formatted": "$49.99",
+    "final_formatted": "$39.99"
+   }
+  }
+ },
+ "3874220": {
+  "success": true,
+  "data": {
+   "price_overview": {
+    "currency": "USD",
+    "initial": 999,
+    "final": 999,
+    "discount_percent": 0,
+    "initial_formatted": "",
+    "final_formatted": "$9.99"
+   }
+  }
+ },
+ "1547890": {
+  "success": true,
+  "data": {
+   "price_overview": {
+    "currency": "USD",
+    "initial": 1999,
+    "final": 699,
+    "discount_percent": 65,
+    "initial_formatted": "$19.99",
+    "final_formatted": "$6.99"
+   }
+  }
+ },
+ "613880": {
+  "success": true,
+  "data": {
+   "price_overview": {
+    "currency": "USD",
+    "initial": 1999,
+    "final": 499,
+    "discount_percent": 75,
+    "initial_formatted": "$19.99",
+    "final_formatted": "$4.99"
+   }
+  }
+ },
+ "1239320": {
+  "success": true,
+  "data": {
+   "price_overview": {
+    "currency": "USD",
+    "initial": 1999,
+    "final": 279,
+    "discount_percent": 86,
+    "initial_formatted": "$19.99",
+    "final_formatted": "$2.79"
+   }
+  }
+ },
+ "2658510": {
+  "success": true,
+  "data": {
+   "price_overview": {
+    "currency": "USD",
+    "initial": 2499,
+    "final": 1449,
+    "discount_percent": 42,
+    "initial_formatted": "$24.99",
+    "final_formatted": "$14.49"
+   }
+  }
+ },
+ "600480": {
+  "success": true,
+  "data": {
+   "price_overview": {
+    "currency": "USD",
+    "initial": 2499,
+    "final": 749,
+    "discount_percent": 70,
+    "initial_formatted": "$24.99",
+    "final_formatted": "$7.49"
+   }
+  }
+ },
+ "1430760": {
+  "success": true,
+  "data": {
+   "price_overview": {
+    "currency": "USD",
+    "initial": 1599,
+    "final": 799,
+    "discount_percent": 50,
+    "initial_formatted": "$15.99",
+    "final_formatted": "$7.99"
+   }
+  }
+ },
+ "613100": {
+  "success": true,
+  "data": {
+   "price_overview": {
+    "currency": "USD",
+    "initial": 2499,
+    "final": 249,
+    "discount_percent": 90,
+    "initial_formatted": "$24.99",
+    "final_formatted": "$2.49"
+   }
+  }
+ },
+ "1290000": {
+  "success": true,
+  "data": {
+   "price_overview": {
+    "currency": "USD",
+    "initial": 2499,
+    "final": 999,
+    "discount_percent": 60,
+    "initial_formatted": "$24.99",
+    "final_formatted": "$9.99"
+   }
+  }
+ },
+ "2129220": {
+  "success": true,
+  "data": {
+   "price_overview": {
+    "currency": "USD",
+    "initial": 1999,
+    "final": 239,
+    "discount_percent": 88,
+    "initial_formatted": "$19.99",
+    "final_formatted": "$2.39"
+   }
+  }
+ }
+}

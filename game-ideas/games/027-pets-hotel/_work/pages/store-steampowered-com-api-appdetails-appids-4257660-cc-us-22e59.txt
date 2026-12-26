@@ -1,0 +1,171 @@
+ADDRESS: https://store.steampowered.com/api/appdetails?appids=4257660&cc=us
+READ ON: 2026-12-25
+
+{
+ "4257660": {
+  "success": true,
+  "data": {
+   "type": "demo",
+   "name": "Puppy Park Demo",
+   "steam_appid": 4257660,
+   "required_age": 0,
+   "is_free": true,
+   "detailed_description": "<p class=\"bb_paragraph\" >Puppy Park is a game about running your own dog hotel - please check out the full game page for a complete list of features on release!</p><p class=\"bb_paragraph\" >Just like the full game, in the demo you can:</p><p class=\"bb_paragraph\" ></p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Manage a charming dog hotel with pups of all breeds and personalities</p></li></ul><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Engage in daily care loops: feeding, grooming, walking</p></li><li><p class=\"bb_paragraph\" >Unlock new items and scenic walking routes as you grow your reputation</p></li><li><p class=\"bb_paragraph\" >Relax with a slow-paced, real-time gameplay rhythm designed for short daily sessions</p></li><li><p class=\"bb_paragraph\" >Enjoy peaceful countryside vibes and a cozy, heartwarming atmosphere</p></li></ul><p class=\"bb_paragraph\" ><br>How the demo differs from the full game experience:</p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >A more limited number of dog breeds available</p></li><li><p class=\"bb_paragraph\" >Only a few dog toys will be available to purchase in the shop</p></li><li><p class=\"bb_paragraph\" >There will be fewer events and interactions while on dog walks </p></li></ul><p class=\"bb_paragraph\" >Higher quality supplies won't appear in the shop</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >All languages in the full game are also available in the demo!</p>",
+   "about_the_game": "<p class=\"bb_paragraph\" >Puppy Park is a game about running your own dog hotel - please check out the full game page for a complete list of features on release!</p><p class=\"bb_paragraph\" >Just like the full game, in the demo you can:</p><p class=\"bb_paragraph\" ></p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Manage a charming dog hotel with pups of all breeds and personalities</p></li></ul><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Engage in daily care loops: feeding, grooming, walking</p></li><li><p class=\"bb_paragraph\" >Unlock new items and scenic walking routes as you grow your reputation</p></li><li><p class=\"bb_paragraph\" >Relax with a slow-paced, real-time gameplay rhythm designed for short daily sessions</p></li><li><p class=\"bb_paragraph\" >Enjoy peaceful countryside vibes and a cozy, heartwarming atmosphere</p></li></ul><p class=\"bb_paragraph\" ><br>How the demo differs from the full game experience:</p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >A more limited number of dog breeds available</p></li><li><p class=\"bb_paragraph\" >Only a few dog toys will be available to purchase in the shop</p></li><li><p class=\"bb_paragraph\" >There will be fewer events and interactions while on dog walks </p></li></ul><p class=\"bb_paragraph\" >Higher quality supplies won't appear in the shop</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >All languages in the full game are also available in the demo!</p>",
+   "short_description": "Run your very own Puppy Park — a tiny dog hotel for pups of every breed and personality! Feed yummy snacks, pamper with grooming, and embark on adventures just for them. Earn their love, grow your reputation, and fill your hotel with wagging tails and happy barks! Play daily in bite-sized chunks!",
+   "fullgame": {
+    "appid": "2819600",
+    "name": "Puppy Park"
+   },
+   "supported_languages": "English<strong>*</strong>, French<strong>*</strong>, German<strong>*</strong>, Spanish - Spain<strong>*</strong>, Japanese<strong>*</strong>, Portuguese - Brazil<strong>*</strong>, Russian<strong>*</strong>, Simplified Chinese<strong>*</strong><br><strong>*</strong>languages with full audio support",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4257660/bb2d19fd4f55420c3a12d92c98207af0709e04b7/header.jpg?t=1772321282",
+   "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4257660/abbdaefbf8d5b0ef40f35aa21b5f17085aa174df/capsule_231x87.jpg?t=1772321282",
+   "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4257660/abbdaefbf8d5b0ef40f35aa21b5f17085aa174df/capsule_184x69.jpg?t=1772321282",
+   "website": null,
+   "pc_requirements": {
+    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li><strong>OS:</strong> Windows 10+<br></li><li><strong>Processor:</strong> Intel Core i3 / AMD Ryzen 3<br></li><li><strong>Memory:</strong> 4 GB RAM<br></li><li><strong>Graphics:</strong> Integrated graphics<br></li><li><strong>Storage:</strong> 3 GB available space</li></ul>"
+   },
+   "mac_requirements": [],
+   "linux_requirements": [],
+   "developers": [
+    "TM39"
+   ],
+   "publishers": [
+    "TM39"
+   ],
+   "package_groups": [],
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "categories": [
+    {
+     "id": 2,
+     "description": "Single-player"
+    },
+    {
+     "id": 10,
+     "description": "Game demo"
+    },
+    {
+     "id": 22,
+     "description": "Steam Achievements"
+    },
+    {
+     "id": 68,
+     "description": "Custom Volume Controls"
+    },
+    {
+     "id": 76,
+     "description": "Mouse Only Option"
+    },
+    {
+     "id": 74,
+     "description": "Playable without Timed Input"
+    },
+    {
+     "id": 79,
+     "description": "Save Anytime"
+    },
+    {
+     "id": 23,
+     "description": "Steam Cloud"
+    }
+   ],
+   "genres": [
+    {
+     "id": "4",
+     "description": "Casual"
+    },
+    {
+     "id": "28",
+     "description": "Simulation"
+    }
+   ],
+   "screenshots": [
+    {
+     "id": 0,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4257660/f5fe1695fc27ef1486e1904fcb6d4f99cbe306f2/ss_f5fe1695fc27ef1486e1904fcb6d4f99cbe306f2.600x338.jpg?t=1772321282",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4257660/f5fe1695fc27ef1486e1904fcb6d4f99cbe306f2/ss_f5fe1695fc27ef1486e1904fcb6d4f99cbe306f2.1920x1080.jpg?t=1772321282"
+    },
+    {
+     "id": 1,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4257660/3ce5620ce372f7aae9a723bfb5170a73e32f7ab8/ss_3ce5620ce372f7aae9a723bfb5170a73e32f7ab8.600x338.jpg?t=1772321282",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4257660/3ce5620ce372f7aae9a723bfb5170a73e32f7ab8/ss_3ce5620ce372f7aae9a723bfb5170a73e32f7ab8.1920x1080.jpg?t=1772321282"
+    },
+    {
+     "id": 2,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4257660/1ae5daf1fee19b1995a469efc7b9d4bbc93d535b/ss_1ae5daf1fee19b1995a469efc7b9d4bbc93d535b.600x338.jpg?t=1772321282",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4257660/1ae5daf1fee19b1995a469efc7b9d4bbc93d535b/ss_1ae5daf1fee19b1995a469efc7b9d4bbc93d535b.1920x1080.jpg?t=1772321282"
+    },
+    {
+     "id": 3,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4257660/632ed4e9f421653f4083e25b4cf76b260ecf6aef/ss_632ed4e9f421653f4083e25b4cf76b260ecf6aef.600x338.jpg?t=1772321282",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4257660/632ed4e9f421653f4083e25b4cf76b260ecf6aef/ss_632ed4e9f421653f4083e25b4cf76b260ecf6aef.1920x1080.jpg?t=1772321282"
+    },
+    {
+     "id": 4,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4257660/f3934e3685a1f01e3f9e22c2d503178e87492958/ss_f3934e3685a1f01e3f9e22c2d503178e87492958.600x338.jpg?t=1772321282",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4257660/f3934e3685a1f01e3f9e22c2d503178e87492958/ss_f3934e3685a1f01e3f9e22c2d503178e87492958.1920x1080.jpg?t=1772321282"
+    },
+    {
+     "id": 5,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4257660/4a326f2a268bfc86db611db7a5ec5909315686a8/ss_4a326f2a268bfc86db611db7a5ec5909315686a8.600x338.jpg?t=1772321282",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4257660/4a326f2a268bfc86db611db7a5ec5909315686a8/ss_4a326f2a268bfc86db611db7a5ec5909315686a8.1920x1080.jpg?t=1772321282"
+    }
+   ],
+   "movies": [
+    {
+     "id": 257278757,
+     "name": "General / Gameplay",
+     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257278757/8b4bf192e0604e14bdf51597147090dbb647cb33/movie_600x337.jpg?t=1770148786",
+     "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/4257660/1170177094/0abffdbc8db970815dccb4c4a0a0bda5624248d9/1770148328/dash_av1.mpd?t=1770148786",
+     "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/4257660/1170177094/0abffdbc8db970815dccb4c4a0a0bda5624248d9/1770148328/dash_h264.mpd?t=1770148786",
+     "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/4257660/1170177094/0abffdbc8db970815dccb4c4a0a0bda5624248d9/1770148328/hls_264_master.m3u8?t=1770148786",
+     "highlight": true
+    }
+   ],
+   "release_date": {
+    "coming_soon": false,
+    "date": "Feb 12, 2026"
+   },
+   "support_info": {
+    "url": "",
+    "email": "cianmoriarty.contact@gmail.com"
+   },
+   "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/4257660?t=1772321282",
+   "background_raw": "https://store.akamai.steamstatic.com/images/storepagebackground/app/4257660?t=1772321282",
+   "content_descriptors": {
+    "ids": [],
+    "notes": null
+   },
+   "ratings": {
+    "dejus": {
+     "rating_generated": "1",
+     "rating": "l",
+     "required_age": "0",
+     "banned": "0",
+     "use_age_gate": "0",
+     "descriptors": ""
+    },
+    "steam_germany": {
+     "rating_generated": "1",
+     "rating": "0",
+     "required_age": "0",
+     "banned": "0",
+     "use_age_gate": "0",
+     "descriptors": ""
+    },
+    "igrs": {
+     "rating_generated": "1",
+     "rating": "3",
+     "required_age": "0",
+     "banned": "0",
+     "use_age_gate": "0",
+     "descriptors": ""
+    }
+   }
+  }
+ }
+}

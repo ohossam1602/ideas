@@ -1,0 +1,229 @@
+ADDRESS: https://store.steampowered.com/api/appdetails?appids=4207210&cc=us&l=english
+READ ON: 2026-12-25
+
+{
+ "4207210": {
+  "success": true,
+  "data": {
+   "type": "dlc",
+   "name": "ContractVille - Sci-Fi Furniture Pack",
+   "steam_appid": 4207210,
+   "required_age": 0,
+   "is_free": false,
+   "controller_support": "full",
+   "detailed_description": "<p class=\"bb_paragraph\" >This DLC invites you on a unique mission: to completely decorate an advanced futuristic home using <strong>over 280 brand-new science fiction themed furniture pieces and decor items.</strong> Experience a bold leap in design as you work with sleek, high-tech elements and immerse yourself in a world shaped by innovation and imagination.  </p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4207210/extras/7cc574f9806dda664ff6950ca653367b.avif?t=1790270680\" width=1560 height=878 /></span></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline crossorigin=\"anonymous\" poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4207210/extras/839b0280eca52813b45f4ecf95d9cbeb.poster.avif?t=1790270680\" width=780 height=100 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4207210/extras/839b0280eca52813b45f4ecf95d9cbeb.webm?t=1790270680\" type=\"video/webm; codecs=vp9\"></video></span></p><p class=\"bb_paragraph\" >Step into the future of interior design with the <strong>Sci-Fi Furniture Pack</strong>, a brand-new DLC for ContractVille that brings cutting-edge technology, futuristic aesthetics, and a unique new mission into your renovation journey.<br> <br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4207210/extras/08fcf07ade5e5581bcd5f5ec4e821705.poster.avif?t=1790270680\" width=780 height=260 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4207210/extras/08fcf07ade5e5581bcd5f5ec4e821705.webm?t=1790270680\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4207210/extras/08fcf07ade5e5581bcd5f5ec4e821705.mp4?t=1790270680\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4207210/extras/9658d83f04bd2ca60d8f3c7b686a870f.avif?t=1790270680\" width=780 height=100 /></span></p><p class=\"bb_paragraph\" >A mysterious mail arrives from <strong>Bob Prime</strong>, a time traveler version of your cousin Bob, who once helped you take your first steps in ContractVille. Having jumped back and forth through time, Bob Prime now needs your help to decorate his ultra-modern, sci-fi themed home. Expect sleek designs, advanced materials, and a bold vision of the future.</p><p class=\"bb_paragraph\" style=\"text-align: center\"><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4207210/extras/f63cb25104e7c31b186e2bb724be444d.avif?t=1790270680\" width=256 height=256 /></span></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4207210/extras/69297c8a46e4734e7ae729d016467981.avif?t=1790270680\" width=780 height=100 /></span></p><p class=\"bb_paragraph\" >Transform any space with <strong>280+ brand-new furniture and decoration items</strong>, all designed with a futuristic sci-fi theme. This DLC expands your creative possibilities across every area of a home, including:</p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Futuristic sofas, chairs, and seating units</p></li><li><p class=\"bb_paragraph\" >High-tech cabinets, storage units, and wardrobes</p></li><li><p class=\"bb_paragraph\" >Sci-fi themed tables, desks, and shelves</p></li><li><p class=\"bb_paragraph\" >Advanced lighting systems and ambient lights</p></li><li><p class=\"bb_paragraph\" >Decorative statues and futuristic paintings</p></li><li><p class=\"bb_paragraph\" >Modern rugs and floor decorations</p></li><li><p class=\"bb_paragraph\" >Decorative futuristic weapons and weapon displays</p></li><li><p class=\"bb_paragraph\" >Fully themed bathroom and toilet fixtures</p></li><li><p class=\"bb_paragraph\" >Sleek kitchen furniture and futuristic appliances</p></li></ul><p class=\"bb_paragraph\" >Whether you are building a high-tech apartment, a space-age villa, or a minimal futuristic interior, this pack gives you the tools to bring your vision to life.</p><h2 class=\"bb_tag\" ><strong>Key Features</strong></h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >New story-driven mission featuring <strong>Bob Prime</strong></p></li><li><p class=\"bb_paragraph\" >280+ sci-fi themed furniture and decoration items</p></li><li><p class=\"bb_paragraph\" >Content for every room and functional area</p></li><li><p class=\"bb_paragraph\" >Perfectly compatible with the base game and other DLCs</p></li></ul><p class=\"bb_paragraph\" >Push your creativity beyond the present and design the homes of tomorrow with the <strong>ContractVille: Sci-Fi Furniture Pack.</strong></p><p class=\"bb_paragraph\" style=\"text-align: center\"><strong> </strong></p>",
+   "about_the_game": "<p class=\"bb_paragraph\" >This DLC invites you on a unique mission: to completely decorate an advanced futuristic home using <strong>over 280 brand-new science fiction themed furniture pieces and decor items.</strong> Experience a bold leap in design as you work with sleek, high-tech elements and immerse yourself in a world shaped by innovation and imagination.  </p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4207210/extras/7cc574f9806dda664ff6950ca653367b.avif?t=1790270680\" width=1560 height=878 /></span></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline crossorigin=\"anonymous\" poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4207210/extras/839b0280eca52813b45f4ecf95d9cbeb.poster.avif?t=1790270680\" width=780 height=100 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4207210/extras/839b0280eca52813b45f4ecf95d9cbeb.webm?t=1790270680\" type=\"video/webm; codecs=vp9\"></video></span></p><p class=\"bb_paragraph\" >Step into the future of interior design with the <strong>Sci-Fi Furniture Pack</strong>, a brand-new DLC for ContractVille that brings cutting-edge technology, futuristic aesthetics, and a unique new mission into your renovation journey.<br> <br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4207210/extras/08fcf07ade5e5581bcd5f5ec4e821705.poster.avif?t=1790270680\" width=780 height=260 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4207210/extras/08fcf07ade5e5581bcd5f5ec4e821705.webm?t=1790270680\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4207210/extras/08fcf07ade5e5581bcd5f5ec4e821705.mp4?t=1790270680\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4207210/extras/9658d83f04bd2ca60d8f3c7b686a870f.avif?t=1790270680\" width=780 height=100 /></span></p><p class=\"bb_paragraph\" >A mysterious mail arrives from <strong>Bob Prime</strong>, a time traveler version of your cousin Bob, who once helped you take your first steps in ContractVille. Having jumped back and forth through time, Bob Prime now needs your help to decorate his ultra-modern, sci-fi themed home. Expect sleek designs, advanced materials, and a bold vision of the future.</p><p class=\"bb_paragraph\" style=\"text-align: center\"><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4207210/extras/f63cb25104e7c31b186e2bb724be444d.avif?t=1790270680\" width=256 height=256 /></span></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4207210/extras/69297c8a46e4734e7ae729d016467981.avif?t=1790270680\" width=780 height=100 /></span></p><p class=\"bb_paragraph\" >Transform any space with <strong>280+ brand-new furniture and decoration items</strong>, all designed with a futuristic sci-fi theme. This DLC expands your creative possibilities across every area of a home, including:</p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Futuristic sofas, chairs, and seating units</p></li><li><p class=\"bb_paragraph\" >High-tech cabinets, storage units, and wardrobes</p></li><li><p class=\"bb_paragraph\" >Sci-fi themed tables, desks, and shelves</p></li><li><p class=\"bb_paragraph\" >Advanced lighting systems and ambient lights</p></li><li><p class=\"bb_paragraph\" >Decorative statues and futuristic paintings</p></li><li><p class=\"bb_paragraph\" >Modern rugs and floor decorations</p></li><li><p class=\"bb_paragraph\" >Decorative futuristic weapons and weapon displays</p></li><li><p class=\"bb_paragraph\" >Fully themed bathroom and toilet fixtures</p></li><li><p class=\"bb_paragraph\" >Sleek kitchen furniture and futuristic appliances</p></li></ul><p class=\"bb_paragraph\" >Whether you are building a high-tech apartment, a space-age villa, or a minimal futuristic interior, this pack gives you the tools to bring your vision to life.</p><h2 class=\"bb_tag\" ><strong>Key Features</strong></h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >New story-driven mission featuring <strong>Bob Prime</strong></p></li><li><p class=\"bb_paragraph\" >280+ sci-fi themed furniture and decoration items</p></li><li><p class=\"bb_paragraph\" >Content for every room and functional area</p></li><li><p class=\"bb_paragraph\" >Perfectly compatible with the base game and other DLCs</p></li></ul><p class=\"bb_paragraph\" >Push your creativity beyond the present and design the homes of tomorrow with the <strong>ContractVille: Sci-Fi Furniture Pack.</strong></p><p class=\"bb_paragraph\" style=\"text-align: center\"><strong> </strong></p>",
+   "short_description": "Travel to the future with ContractVille: Sci-Fi Furniture Pack! Take on a special mission to decorate a futuristic house using over 280 sci-fi themed furniture pieces.",
+   "fullgame": {
+    "appid": "2698780",
+    "name": "ContractVille"
+   },
+   "supported_languages": "English<strong>*</strong>, French, Italian, German, Spanish - Spain, Arabic, Simplified Chinese, Dutch, Traditional Chinese, Japanese, Korean, Portuguese - Portugal, Russian, Turkish, Swedish, Czech, Polish<br><strong>*</strong>languages with full audio support",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4207210/b5f1fe303c5eadd98fba9b15a038971e809cb944/header.jpg?t=1790270680",
+   "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4207210/957a5c83241e0d137a9441f31acbde8a77181042/capsule_231x87.jpg?t=1790270680",
+   "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4207210/957a5c83241e0d137a9441f31acbde8a77181042/capsule_184x69.jpg?t=1790270680",
+   "website": "https://www.fiftyeightstudios.com/",
+   "pc_requirements": [],
+   "mac_requirements": [],
+   "linux_requirements": [],
+   "developers": [
+    "MYM Games Studios"
+   ],
+   "publishers": [
+    "FiftyEight Studios"
+   ],
+   "price_overview": {
+    "currency": "USD",
+    "initial": 99,
+    "final": 49,
+    "discount_percent": 51,
+    "initial_formatted": "$0.99",
+    "final_formatted": "$0.49"
+   },
+   "packages": [
+    1473254
+   ],
+   "package_groups": [
+    {
+     "name": "default",
+     "title": "Buy ContractVille - Sci-Fi Furniture Pack",
+     "description": "",
+     "selection_text": "Select a purchase option",
+     "save_text": "",
+     "display_type": 0,
+     "is_recurring_subscription": "false",
+     "subs": [
+      {
+       "packageid": 1473254,
+       "percent_savings_text": "-51% ",
+       "percent_savings": 0,
+       "option_text": "ContractVille - Sci-Fi Furniture Pack - <span class=\"discount_original_price\">$0.99</span> $0.49",
+       "option_description": "",
+       "can_get_free_license": "0",
+       "is_free_license": false,
+       "price_in_cents_with_discount": 49
+      }
+     ]
+    }
+   ],
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "categories": [
+    {
+     "id": 2,
+     "description": "Single-player"
+    },
+    {
+     "id": 1,
+     "description": "Multi-player"
+    },
+    {
+     "id": 9,
+     "description": "Co-op"
+    },
+    {
+     "id": 38,
+     "description": "Online Co-op"
+    },
+    {
+     "id": 21,
+     "description": "Downloadable Content"
+    },
+    {
+     "id": 28,
+     "description": "Full controller support"
+    },
+    {
+     "id": 23,
+     "description": "Steam Cloud"
+    },
+    {
+     "id": 62,
+     "description": "Family Sharing"
+    }
+   ],
+   "genres": [
+    {
+     "id": "4",
+     "description": "Casual"
+    },
+    {
+     "id": "23",
+     "description": "Indie"
+    },
+    {
+     "id": "28",
+     "description": "Simulation"
+    }
+   ],
+   "screenshots": [
+    {
+     "id": 0,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4207210/8f583e2e6fcb80b470fcfb7105ce5d441f318266/ss_8f583e2e6fcb80b470fcfb7105ce5d441f318266.600x338.jpg?t=1790270680",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4207210/8f583e2e6fcb80b470fcfb7105ce5d441f318266/ss_8f583e2e6fcb80b470fcfb7105ce5d441f318266.1920x1080.jpg?t=1790270680"
+    },
+    {
+     "id": 1,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4207210/96d0c8cede00387819f0e318e141660216e26d03/ss_96d0c8cede00387819f0e318e141660216e26d03.600x338.jpg?t=1790270680",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4207210/96d0c8cede00387819f0e318e141660216e26d03/ss_96d0c8cede00387819f0e318e141660216e26d03.1920x1080.jpg?t=1790270680"
+    },
+    {
+     "id": 2,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4207210/f65c5ebcbebd1a1207608b775ef0b93334efce1e/ss_f65c5ebcbebd1a1207608b775ef0b93334efce1e.600x338.jpg?t=1790270680",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4207210/f65c5ebcbebd1a1207608b775ef0b93334efce1e/ss_f65c5ebcbebd1a1207608b775ef0b93334efce1e.1920x1080.jpg?t=1790270680"
+    },
+    {
+     "id": 3,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4207210/ee9c90506d57d5545f25de733b630db354420fcc/ss_ee9c90506d57d5545f25de733b630db354420fcc.600x338.jpg?t=1790270680",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4207210/ee9c90506d57d5545f25de733b630db354420fcc/ss_ee9c90506d57d5545f25de733b630db354420fcc.1920x1080.jpg?t=1790270680"
+    },
+    {
+     "id": 4,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4207210/a958663af5d912b165e233d688fb982766e49256/ss_a958663af5d912b165e233d688fb982766e49256.600x338.jpg?t=1790270680",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4207210/a958663af5d912b165e233d688fb982766e49256/ss_a958663af5d912b165e233d688fb982766e49256.1920x1080.jpg?t=1790270680"
+    },
+    {
+     "id": 5,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4207210/8a4a7d7bf2664f8bf5c8d6db42e67b1275ae6479/ss_8a4a7d7bf2664f8bf5c8d6db42e67b1275ae6479.600x338.jpg?t=1790270680",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4207210/8a4a7d7bf2664f8bf5c8d6db42e67b1275ae6479/ss_8a4a7d7bf2664f8bf5c8d6db42e67b1275ae6479.1920x1080.jpg?t=1790270680"
+    },
+    {
+     "id": 6,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4207210/f076d275be499a7e6dcd1562801293e3ab16674f/ss_f076d275be499a7e6dcd1562801293e3ab16674f.600x338.jpg?t=1790270680",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4207210/f076d275be499a7e6dcd1562801293e3ab16674f/ss_f076d275be499a7e6dcd1562801293e3ab16674f.1920x1080.jpg?t=1790270680"
+    },
+    {
+     "id": 7,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4207210/f4573d2581ad9f22079b98d81b0f365ab4153f97/ss_f4573d2581ad9f22079b98d81b0f365ab4153f97.600x338.jpg?t=1790270680",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4207210/f4573d2581ad9f22079b98d81b0f365ab4153f97/ss_f4573d2581ad9f22079b98d81b0f365ab4153f97.1920x1080.jpg?t=1790270680"
+    },
+    {
+     "id": 8,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4207210/4714eb7c8e15be5c83047877070966e05a15d24f/ss_4714eb7c8e15be5c83047877070966e05a15d24f.600x338.jpg?t=1790270680",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4207210/4714eb7c8e15be5c83047877070966e05a15d24f/ss_4714eb7c8e15be5c83047877070966e05a15d24f.1920x1080.jpg?t=1790270680"
+    },
+    {
+     "id": 9,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4207210/87f145e39c1153e03c0e701ab04b0c1a460ea706/ss_87f145e39c1153e03c0e701ab04b0c1a460ea706.600x338.jpg?t=1790270680",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4207210/87f145e39c1153e03c0e701ab04b0c1a460ea706/ss_87f145e39c1153e03c0e701ab04b0c1a460ea706.1920x1080.jpg?t=1790270680"
+    },
+    {
+     "id": 10,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4207210/848f4f0ac0e9409127c7cf93e8193dc3af09beaa/ss_848f4f0ac0e9409127c7cf93e8193dc3af09beaa.600x338.jpg?t=1790270680",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4207210/848f4f0ac0e9409127c7cf93e8193dc3af09beaa/ss_848f4f0ac0e9409127c7cf93e8193dc3af09beaa.1920x1080.jpg?t=1790270680"
+    },
+    {
+     "id": 11,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4207210/2fce1b9b5d783442dcf45911c2f6f01129368b3e/ss_2fce1b9b5d783442dcf45911c2f6f01129368b3e.600x338.jpg?t=1790270680",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4207210/2fce1b9b5d783442dcf45911c2f6f01129368b3e/ss_2fce1b9b5d783442dcf45911c2f6f01129368b3e.1920x1080.jpg?t=1790270680"
+    }
+   ],
+   "movies": [
+    {
+     "id": 257252207,
+     "name": "Gameplay Trailer",
+     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257252207/125ccf25e0e3326b4ca8d83010a3e8e02f583896/movie_600x337.jpg?t=1766079582",
+     "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/4207210/715433832/7da59c0d89178a49fcda42a7c25cc9b1dfed38d1/1766075179/dash_av1.mpd?t=1766079582",
+     "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/4207210/715433832/7da59c0d89178a49fcda42a7c25cc9b1dfed38d1/1766075179/dash_h264.mpd?t=1766079582",
+     "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/4207210/715433832/7da59c0d89178a49fcda42a7c25cc9b1dfed38d1/1766075179/hls_264_master.m3u8?t=1766079582",
+     "highlight": true
+    }
+   ],
+   "release_date": {
+    "coming_soon": false,
+    "date": "Dec 18, 2025"
+   },
+   "support_info": {
+    "url": "https://www.fiftyeightstudios.com/",
+    "email": "support@fiftyeightstudios.com"
+   },
+   "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/4207210?t=1790270680",
+   "background_raw": "https://store.akamai.steamstatic.com/images/storepagebackground/app/4207210?t=1790270680",
+   "content_descriptors": {
+    "ids": [],
+    "notes": null
+   },
+   "ratings": {
+    "dejus": {
+     "rating_generated": "1",
+     "rating": "l",
+     "required_age": "0",
+     "banned": "0",
+     "use_age_gate": "0",
+     "descriptors": ""
+    },
+    "steam_germany": {
+     "rating_generated": "1",
+     "rating": "0",
+     "required_age": "0",
+     "banned": "0",
+     "use_age_gate": "0",
+     "descriptors": ""
+    }
+   }
+  }
+ }
+}

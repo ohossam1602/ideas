@@ -1,0 +1,52 @@
+@@@FILE 07-controls-and-interface.md
+@@@OLD
+| | Z | put the truck back on its wheels |
+@@@NEW
+| | Z | put the truck back on its wheels |
+| | Tab | "Foodtruck Controls", a prompt in the lower right corner (`098-free-roam-mode-card.jpg`); what it opens was not seen |
+@@@END
+@@@FILE 07-controls-and-interface.md
+@@@OLD
+| Tools wheel | LT | L2 | ZL |
+| Journal | cross right | cross right | cross right |
+| Turn / move the knife | left / right stick | left / right stick | left / right stick |
+| Cut / leave | A / B | X / circle | A / B |
+| Turn the truck on the platform | LT RT (guess) | L2 R2 | ZL ZR (guess) |
+@@@NEW
+| Tools wheel | LT | L2 | ZL |
+| Journal | cross right | cross right | cross right |
+| Use an object | A (Spanish Xbox picture) | not found | not found |
+| Turn / move the knife | left / right stick | left / right stick | left / right stick |
+| Cut / leave | A / B | X / circle | A / B |
+| Turn the truck on the platform | LT RT (guess) | L2 R2 | ZL ZR |
+| Office computer: tab left / right | not found | L1 / R1 | L / R |
+| Apply / cancel (colour chooser) | not found | X / circle | A / B |
+| Close the computer | not found | circle | B |
+| "Foodtruck Controls" while driving (what it opens was not seen) | X | square | Y |
+| Walk, look, drive, brake | not found | not found | not found |
+
+Buttons for the computer are read from console store pictures (`031-customization-layout-prices-and-colours.jpg` for PlayStation, a Switch picture of the same page), the driving prompt from `038-driving-with-clock-and-markers-xbox.jpg` and two other console pictures. **Not found:** walking, looking, driving and braking by gamepad, and the Xbox buttons for the computer (searched our pictures, the console reviews and the Steam reviews).
+@@@END
+@@@FILE 07-controls-and-interface.md
+@@@OLD
+## 4. The computer in the office
+
+Eight tabs:
+@@@NEW
+## 4. Menus and the office computer
+
+### Main menu and pause menu
+
+- **Their entries: not found.** No picture or text in our sources shows the main menu or a pause menu (searched our pictures, the Steam reviews, the patch notes, PCGamingWiki and the press pages).
+- Known: there is a main menu (a crash in it was fixed on 2022-09-21, patch note; N165 reports a crash there). Esc opens a menu (N91). The game can be paused: players stop to read the big map (N33), and P461 speaks of "pause menus". Halloween content is switched on and off by a button in the menu (patch note of 2022-10-25). What can't be paused are the orders during a shift (P561).
+
+### The computer in the office
+
+Eight tabs:
+@@@END
+@@@FILE 07-controls-and-interface.md
+@@@OLD
+"Have you ever wanted to know what a fragmented hard drive looks like?" (P241).
+@@@NEW
+"Have you ever wanted to know what a fragmented hard drive looks like?" (P241). One player (P700, January 2025, in Chinese) writes that an automatic setting loads all goods into the truck with one click (translated); no patch note or picture of ours shows it, so this single voice is not confirmed.
+@@@END

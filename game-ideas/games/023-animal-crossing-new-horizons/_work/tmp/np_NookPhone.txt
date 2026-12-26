@@ -1,0 +1,199 @@
+     ?  og:image  ->  https://dodo.ac/np/images/2/2b/NH_Player_NookPhone_Interface.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Player_NookPhone_Interface.jpg
+    18  -  ->  https://dodo.ac/np/images/b/b2/Nook_Miles_NH_Icon_Cropped.png
+    43  -  ->  https://dodo.ac/np/images/0/05/Menu_Camera_NH_Icon.png
+    50  -  ->  https://dodo.ac/np/images/1/18/Menu_Nook_Miles_NH_Icon.png
+    43  -  ->  https://dodo.ac/np/images/0/0e/Menu_Critterpedia_NH_Icon.png
+    43  -  ->  https://dodo.ac/np/images/6/62/Menu_DIY_Recipes%2B_NH_Icon.png
+    43  -  ->  https://dodo.ac/np/images/3/39/Menu_Nook_Shopping_NH_Icon.png
+    43  -  ->  https://dodo.ac/np/images/4/4e/Menu_Island_Designer_NH_Icon.png
+    43  -  ->  https://dodo.ac/np/images/6/65/Menu_Custom_Designs_NH_Icon.png
+    43  -  ->  https://dodo.ac/np/images/e/e9/Menu_Map_NH_Icon.png
+    43  -  ->  https://dodo.ac/np/images/c/c1/Menu_Happy_Home_Network_NH_Icon.png
+    43  -  ->  https://dodo.ac/np/images/4/45/Menu_Room_Sketch_NH_Icon.png
+    43  -  ->  https://dodo.ac/np/images/4/46/Menu_Chat_Log_NH_Icon.png
+    43  -  ->  https://dodo.ac/np/images/d/d1/Menu_Passport_NH_Icon.png
+    43  -  ->  https://dodo.ac/np/images/0/06/Menu_Best_Friends_List_NH_Icon.png
+    43  -  ->  https://dodo.ac/np/images/2/2a/Menu_Call_Resident_NH_Icon.png
+    43  -  ->  https://dodo.ac/np/images/b/b9/Menu_Rescue_Service_NH_Icon.png
+    43  -  ->  https://dodo.ac/np/images/8/85/Menu_Island_Life_101_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Menu_Camera_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Menu_Nook_Miles_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Menu_Critterpedia_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Menu_Critterpedia_(Pre_1.3.0)_NH_Icon.png
+    46  -  ->  https://dodo.ac/np/images/d/d0/Menu_Critterpedia_%28Pre_1.3.0%29_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Menu_DIY_NH_Icon.png
+    43  -  ->  https://dodo.ac/np/images/7/7d/Menu_DIY_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Menu_DIY_Recipes%2B_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Menu_Nook_Shopping_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Menu_Island_Designer_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Menu_Custom_Designs_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Menu_Map_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Menu_Happy_Home_Network_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Menu_Room_Sketch_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Menu_Chat_Log_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Menu_Passport_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Menu_Best_Friends_List_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Menu_Call_Resident_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Menu_Rescue_Service_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Menu_Island_Life_101_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Tom_Nook_Smartphone.jpg
+   120  When Tom Nook gifts the player the phone, he asks them if they have used a smartphone before  ->  https://dodo.ac/np/images/2/23/NH_Tom_Nook_Smartphone.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Player_NookPhone.jpg
+   120  After gifting the phone, Tom Nook waits for the player to start it up  ->  https://dodo.ac/np/images/3/35/NH_Player_NookPhone.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Tom_Nook_NookPhone_Request.jpg
+   120  Tom Nook asks the player if he can install an app on the player's phone  ->  https://dodo.ac/np/images/2/26/NH_Tom_Nook_NookPhone_Request.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Tom_Nook_NookPhone.jpg
+   120  Tom Nook and the player use the phone in the Resident Services tent  ->  https://dodo.ac/np/images/5/59/NH_Tom_Nook_NookPhone.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:HHP_Promo_69.jpg
+   120  The player hovering over the Room Sketch app  ->  https://dodo.ac/np/images/4/41/HHP_Promo_69.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_NookPhone_Crop.png
+    80  The NookPhone interface as seen at E3 2019  ->  https://dodo.ac/np/images/f/f0/NH_NookPhone_Crop.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Customizable_Phone_Case_Kit_NH_Inv_Icon.png
+   120  A Customizable Phone Case Kit  ->  https://dodo.ac/np/images/4/46/Customizable_Phone_Case_Kit_NH_Inv_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NookPhone_NH_Model.png
+   120  NookPhone model in Animal Crossing: New Horizons  ->  https://dodo.ac/np/images/d/d2/NookPhone_NH_Model.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Nintendo_Magazine_Summer_2020_00-01.jpg
+   120  A NookPhone featured in a spread from the Summer 2020 edition of Nintendo Magazine  ->  https://dodo.ac/np/images/d/d3/Nintendo_Magazine_Summer_2020_00-01.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Phone_Case_(Cool_-_Fabric_18)_NH_Model.png
+    70  -  ->  https://dodo.ac/np/images/c/c0/Phone_Case_%28Cool_-_Fabric_18%29_NH_Model.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Phone_Case_(Cool_-_Fabric_17)_NH_Model.png
+    70  -  ->  https://dodo.ac/np/images/8/80/Phone_Case_%28Cool_-_Fabric_17%29_NH_Model.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Phone_Case_(Cool_-_Fabric_12)_NH_Model.png
+    70  -  ->  https://dodo.ac/np/images/e/ed/Phone_Case_%28Cool_-_Fabric_12%29_NH_Model.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Phone_Case_(Cool_-_Fabric_10)_NH_Model.png
+    70  -  ->  https://dodo.ac/np/images/c/cf/Phone_Case_%28Cool_-_Fabric_10%29_NH_Model.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Phone_Case_(Cool_-_Fabric_8)_NH_Model.png
+    70  -  ->  https://dodo.ac/np/images/3/38/Phone_Case_%28Cool_-_Fabric_8%29_NH_Model.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Phone_Case_(Cool_-_Fabric_2)_NH_Model.png
+    70  -  ->  https://dodo.ac/np/images/7/7d/Phone_Case_%28Cool_-_Fabric_2%29_NH_Model.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Phone_Case_(Playful_-_Fabric_14)_NH_Model.png
+    70  -  ->  https://dodo.ac/np/images/e/e7/Phone_Case_%28Playful_-_Fabric_14%29_NH_Model.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Phone_Case_(Playful_-_Fabric_13)_NH_Model.png
+    70  -  ->  https://dodo.ac/np/images/a/a0/Phone_Case_%28Playful_-_Fabric_13%29_NH_Model.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Phone_Case_(Playful_-_Fabric_12)_NH_Model.png
+    70  -  ->  https://dodo.ac/np/images/1/14/Phone_Case_%28Playful_-_Fabric_12%29_NH_Model.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Phone_Case_(Playful_-_Fabric_11)_NH_Model.png
+    70  -  ->  https://dodo.ac/np/images/3/33/Phone_Case_%28Playful_-_Fabric_11%29_NH_Model.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Phone_Case_(Playful_-_Fabric_10)_NH_Model.png
+    70  -  ->  https://dodo.ac/np/images/7/75/Phone_Case_%28Playful_-_Fabric_10%29_NH_Model.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Phone_Case_(Playful_-_Fabric_9)_NH_Model.png
+    70  -  ->  https://dodo.ac/np/images/7/7a/Phone_Case_%28Playful_-_Fabric_9%29_NH_Model.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Phone_Case_(Playful_-_Fabric_5)_NH_Model.png
+    70  -  ->  https://dodo.ac/np/images/d/da/Phone_Case_%28Playful_-_Fabric_5%29_NH_Model.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Phone_Case_(Playful_-_Fabric_1)_NH_Model.png
+    70  -  ->  https://dodo.ac/np/images/0/0b/Phone_Case_%28Playful_-_Fabric_1%29_NH_Model.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Phone_Case_(Natural_-_Fabric_20)_NH_Model.png
+    70  -  ->  https://dodo.ac/np/images/2/28/Phone_Case_%28Natural_-_Fabric_20%29_NH_Model.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Phone_Case_(Natural_-_Fabric_16)_NH_Model.png
+    70  -  ->  https://dodo.ac/np/images/2/2c/Phone_Case_%28Natural_-_Fabric_16%29_NH_Model.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Phone_Case_(Natural_-_Fabric_15)_NH_Model.png
+    70  -  ->  https://dodo.ac/np/images/7/7a/Phone_Case_%28Natural_-_Fabric_15%29_NH_Model.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Phone_Case_(Natural_-_Fabric_12)_NH_Model.png
+    70  -  ->  https://dodo.ac/np/images/a/a2/Phone_Case_%28Natural_-_Fabric_12%29_NH_Model.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Phone_Case_(Natural_-_Fabric_11)_NH_Model.png
+    70  -  ->  https://dodo.ac/np/images/9/99/Phone_Case_%28Natural_-_Fabric_11%29_NH_Model.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Phone_Case_(Natural_-_Fabric_14)_NH_Model.png
+    70  -  ->  https://dodo.ac/np/images/2/23/Phone_Case_%28Natural_-_Fabric_14%29_NH_Model.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Phone_Case_(Natural_-_Fabric_4)_NH_Model.png
+    70  -  ->  https://dodo.ac/np/images/d/da/Phone_Case_%28Natural_-_Fabric_4%29_NH_Model.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Phone_Case_(Natural_-_Fabric_3)_NH_Model.png
+    70  -  ->  https://dodo.ac/np/images/8/81/Phone_Case_%28Natural_-_Fabric_3%29_NH_Model.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Phone_Case_(Natural_-_Fabric_1)_NH_Model.png
+    70  -  ->  https://dodo.ac/np/images/c/cc/Phone_Case_%28Natural_-_Fabric_1%29_NH_Model.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Phone_Case_(Retro_-_Fabric_14)_NH_Model.png
+    70  -  ->  https://dodo.ac/np/images/e/eb/Phone_Case_%28Retro_-_Fabric_14%29_NH_Model.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Phone_Case_(Retro_-_Fabric_13)_NH_Model.png
+    70  -  ->  https://dodo.ac/np/images/9/9d/Phone_Case_%28Retro_-_Fabric_13%29_NH_Model.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Phone_Case_(Retro_-_Fabric_12)_NH_Model.png
+    70  -  ->  https://dodo.ac/np/images/2/2a/Phone_Case_%28Retro_-_Fabric_12%29_NH_Model.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Phone_Case_(Retro_-_Fabric_9)_NH_Model.png
+    70  -  ->  https://dodo.ac/np/images/6/68/Phone_Case_%28Retro_-_Fabric_9%29_NH_Model.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Phone_Case_(Retro_-_Fabric_8)_NH_Model.png
+    70  -  ->  https://dodo.ac/np/images/d/d0/Phone_Case_%28Retro_-_Fabric_8%29_NH_Model.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Phone_Case_(Retro_-_Fabric_6)_NH_Model.png
+    70  -  ->  https://dodo.ac/np/images/3/32/Phone_Case_%28Retro_-_Fabric_6%29_NH_Model.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Phone_Case_(Retro_-_Fabric_5)_NH_Model.png
+    70  -  ->  https://dodo.ac/np/images/e/ef/Phone_Case_%28Retro_-_Fabric_5%29_NH_Model.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Phone_Case_(Retro_-_Fabric_4)_NH_Model.png
+    70  -  ->  https://dodo.ac/np/images/a/ae/Phone_Case_%28Retro_-_Fabric_4%29_NH_Model.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Phone_Case_(Traditional_2_-_Fabric_17)_NH_Model.png
+    70  -  ->  https://dodo.ac/np/images/7/71/Phone_Case_%28Traditional_2_-_Fabric_17%29_NH_Model.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Phone_Case_(Traditional_2_-_Fabric_14)_NH_Model.png
+    70  -  ->  https://dodo.ac/np/images/b/bc/Phone_Case_%28Traditional_2_-_Fabric_14%29_NH_Model.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Phone_Case_(Traditional_2_-_Fabric_12)_NH_Model.png
+    70  -  ->  https://dodo.ac/np/images/f/f1/Phone_Case_%28Traditional_2_-_Fabric_12%29_NH_Model.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Phone_Case_(Traditional_2_-_Fabric_11)_NH_Model.png
+    70  -  ->  https://dodo.ac/np/images/3/36/Phone_Case_%28Traditional_2_-_Fabric_11%29_NH_Model.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Phone_Case_(Traditional_2_-_Fabric_10)_NH_Model.png
+    70  -  ->  https://dodo.ac/np/images/1/1f/Phone_Case_%28Traditional_2_-_Fabric_10%29_NH_Model.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Phone_Case_(Traditional_2_-_Fabric_9)_NH_Model.png
+    70  -  ->  https://dodo.ac/np/images/1/18/Phone_Case_%28Traditional_2_-_Fabric_9%29_NH_Model.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Phone_Case_(Traditional_2_-_Fabric_6)_NH_Model.png
+    70  -  ->  https://dodo.ac/np/images/0/0a/Phone_Case_%28Traditional_2_-_Fabric_6%29_NH_Model.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Phone_Case_(Traditional_2_-_Fabric_5)_NH_Model.png
+    70  -  ->  https://dodo.ac/np/images/e/ee/Phone_Case_%28Traditional_2_-_Fabric_5%29_NH_Model.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Phone_Case_(Traditional_2_-_Fabric_4)_NH_Model.png
+    70  -  ->  https://dodo.ac/np/images/6/64/Phone_Case_%28Traditional_2_-_Fabric_4%29_NH_Model.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Phone_Case_(Traditional_2_-_Fabric_3)_NH_Model.png
+    70  -  ->  https://dodo.ac/np/images/e/ed/Phone_Case_%28Traditional_2_-_Fabric_3%29_NH_Model.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Phone_Case_(Traditional_1_-_Fabric_10)_NH_Model.png
+    70  -  ->  https://dodo.ac/np/images/d/da/Phone_Case_%28Traditional_1_-_Fabric_10%29_NH_Model.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Phone_Case_(Traditional_1_-_Fabric_19)_NH_Model.png
+    70  -  ->  https://dodo.ac/np/images/1/19/Phone_Case_%28Traditional_1_-_Fabric_19%29_NH_Model.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Phone_Case_(Traditional_1_-_Fabric_7)_NH_Model.png
+    70  -  ->  https://dodo.ac/np/images/6/6b/Phone_Case_%28Traditional_1_-_Fabric_7%29_NH_Model.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Phone_Case_(Traditional_1_-_Fabric_2)_NH_Model.png
+    70  -  ->  https://dodo.ac/np/images/0/06/Phone_Case_%28Traditional_1_-_Fabric_2%29_NH_Model.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Phone_Case_(Checkered_2_-_Fabric_20)_NH_Model.png
+    70  -  ->  https://dodo.ac/np/images/3/31/Phone_Case_%28Checkered_2_-_Fabric_20%29_NH_Model.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Phone_Case_(Checkered_2_-_Fabric_19)_NH_Model.png
+    70  -  ->  https://dodo.ac/np/images/9/94/Phone_Case_%28Checkered_2_-_Fabric_19%29_NH_Model.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Phone_Case_(Checkered_2_-_Fabric_16)_NH_Model.png
+    70  -  ->  https://dodo.ac/np/images/1/12/Phone_Case_%28Checkered_2_-_Fabric_16%29_NH_Model.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Phone_Case_(Checkered_2_-_Fabric_15)_NH_Model.png
+    70  -  ->  https://dodo.ac/np/images/3/3f/Phone_Case_%28Checkered_2_-_Fabric_15%29_NH_Model.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Phone_Case_(Checkered_2_-_Fabric_4)_NH_Model.png
+    70  -  ->  https://dodo.ac/np/images/7/71/Phone_Case_%28Checkered_2_-_Fabric_4%29_NH_Model.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Phone_Case_(Checkered_2_-_Fabric_3)_NH_Model.png
+    70  -  ->  https://dodo.ac/np/images/8/8d/Phone_Case_%28Checkered_2_-_Fabric_3%29_NH_Model.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Phone_Case_(Checkered_2_-_Fabric_2)_NH_Model.png
+    70  -  ->  https://dodo.ac/np/images/3/32/Phone_Case_%28Checkered_2_-_Fabric_2%29_NH_Model.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Phone_Case_(Checkered_2_-_Fabric_1)_NH_Model.png
+    70  -  ->  https://dodo.ac/np/images/4/44/Phone_Case_%28Checkered_2_-_Fabric_1%29_NH_Model.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Phone_Case_(Checkered_1_-_Fabric_16)_NH_Model.png
+    70  -  ->  https://dodo.ac/np/images/e/ef/Phone_Case_%28Checkered_1_-_Fabric_16%29_NH_Model.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Phone_Case_(Checkered_1_-_Fabric_15)_NH_Model.png
+    70  -  ->  https://dodo.ac/np/images/b/bc/Phone_Case_%28Checkered_1_-_Fabric_15%29_NH_Model.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Phone_Case_(Checkered_1_-_Fabric_14)_NH_Model.png
+    70  -  ->  https://dodo.ac/np/images/1/13/Phone_Case_%28Checkered_1_-_Fabric_14%29_NH_Model.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Phone_Case_(Checkered_1_-_Fabric_13)_NH_Model.png
+    70  -  ->  https://dodo.ac/np/images/9/9b/Phone_Case_%28Checkered_1_-_Fabric_13%29_NH_Model.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Phone_Case_(Checkered_1_-_Fabric_12)_NH_Model.png
+    70  -  ->  https://dodo.ac/np/images/c/ca/Phone_Case_%28Checkered_1_-_Fabric_12%29_NH_Model.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Phone_Case_(Checkered_1_-_Fabric_7)_NH_Model.png
+    70  -  ->  https://dodo.ac/np/images/f/f6/Phone_Case_%28Checkered_1_-_Fabric_7%29_NH_Model.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Phone_Case_(Checkered_1_-_Fabric_6)_NH_Model.png
+    70  -  ->  https://dodo.ac/np/images/4/49/Phone_Case_%28Checkered_1_-_Fabric_6%29_NH_Model.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Phone_Case_(Striped_-_Fabric_20)_NH_Model.png
+    70  -  ->  https://dodo.ac/np/images/4/4d/Phone_Case_%28Striped_-_Fabric_20%29_NH_Model.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Phone_Case_(Striped_-_Fabric_17)_NH_Model.png
+    70  -  ->  https://dodo.ac/np/images/6/64/Phone_Case_%28Striped_-_Fabric_17%29_NH_Model.png
+    60  -  ->  https://dodo.ac/np/images/d/dd/Player_1_NH.png
+   150  -  ->  https://dodo.ac/np/images/5/52/NH_Logo_English.png
+    20  -  ->  https://dodo.ac/np/images/3/3a/Zipper_NH_Character_Icon.png
+    20  -  ->  https://dodo.ac/np/images/2/25/Leif_NH_Character_Icon.png
+    20  -  ->  https://dodo.ac/np/images/6/67/Pascal_NH_Character_Icon.png
+    20  -  ->  https://dodo.ac/np/images/7/75/Luna_NH_Character_Icon.png
+    20  -  ->  https://dodo.ac/np/images/b/b0/Jack_NH_Character_Icon.png
+    20  -  ->  https://dodo.ac/np/images/b/b1/Jingle_NH_Character_Icon.png
+    20  -  ->  https://dodo.ac/np/images/3/39/Pav%C3%A9_NH_Character_Icon.png
+    20  -  ->  https://dodo.ac/np/images/1/18/Super_Mushroom_NH_Icon.png
+    20  -  ->  https://dodo.ac/np/images/b/bc/Rilla_NH_Villager_Icon.png
+    20  -  ->  https://dodo.ac/np/images/e/ec/Rover%27s_Photo_%28Natural_Wood%29_NH_Icon.png
+    20  -  ->  https://dodo.ac/np/images/5/5c/Boba_NH_Inv_Icon.png
+    20  -  ->  https://dodo.ac/np/images/3/3b/Brewster_NH_Character_Icon.png
+    20  -  ->  https://dodo.ac/np/images/d/d5/Kapp%27n_%28Hotel%29_NH_Character_Icon.png
+    88  Creative Commons Attribution-ShareAlike 4.0 International  ->  https://dodo.ac/np/images/cc-by-sa.png
+    88  Powered by MediaWiki  ->  https://dodo.ac/np/images/poweredby_mediawiki.png
+[198 pictures; fetch good ones with: gm add NNN https://nookipedia.com/wiki/NookPhone ADDRESS ...]

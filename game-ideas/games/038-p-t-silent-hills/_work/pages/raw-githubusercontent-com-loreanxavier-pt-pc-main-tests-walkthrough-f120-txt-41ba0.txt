@@ -1,0 +1,10 @@
+ADDRESS: https://raw.githubusercontent.com/LoreanXavier/pt-pc/main/tests/walkthrough/f120.txt
+READ ON: 2026-12-25
+
+sanchor
+slog
+gfile 0 -1.4 -3.0
+swait 60
+sfree
+slog
+

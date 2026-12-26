@@ -1,0 +1,192 @@
+ADDRESS: https://vaporlens.app/app/1273400/construction_simulator.md
+READ ON: 2026-12-25
+
+Info about Construction Simulator:
+
+Official game description:
+CONSTRUCTION SIMULATOR - GOLD EDITION
+=====================================
+About the Game
+==============
+\----------------------------------------------------------
+Construction Simulator has returned – larger and more impressive than ever! Fulfil your ambition to become a successful construction entrepreneur by establishing your business from scratch, assisted by your mentor Hape. Tackle intriguing projects of different sizes and requirements that help you increase your income, so that you're able to add even more powerful machinery to your vehicle fleet. Along the way, diverse clients will test your abilities as you navigate challenges, making every task a test of your skill set. Get ready to showcase your process as you tackle a variety of construction challenges in this dynamic and engaging adventure!
+Start your business on two individual maps inspired by landscapes in the USA and Germany. Each of them offers its own campaign that helps you climb the ladder of success. Friedenberg is based on picturesque cities of Southwest Germany, and features enchanting rolling hills and scenic riversides. Here, your objective is to contribute to the design of renewable energy solutions and enhance the local urban infrastructure throughout the campaign. Beyond these significant undertakings, you'll encounter diverse tasks that allow you to put every piece of equipment you earn to the test. Sunny Haven, on the other hand, is a truly American-style harbor city that you have to revitalize to put its tourism industry back on track. Altogether, more than 90 exciting contracts are waiting to be completed on both maps, so you can be sure you'll always come across something new to explore!
+Dive back into the construction scene with a vehicle fleet that will leave you awestruck by its sheer size! Take your pick from a selection of over 80 machines from official licensing partners, all of which are faithful virtual recreations of their real-life counterparts. Look forward to a colorful mixture of vehicles from previous installments of the beloved franchise, as well as completely new additions to the game. The same goes for the manufacturers behind them: In addition to the well-known Construction Simulator partners Atlas, BELL, Bobcat, Bomag, CASE, Caterpillar©, Kenworth, Liebherr, MAN, Mack Trucks, Meiller-Kipper, Palfinger, Still, and the Wirtgen Group, you now have the opportunity to put machines by Benninghoven of the Wirtgen Group, CIFA, DAF, Doosan, Nooteboom, Scania, Schwing Stetter, and Wacker Neuson to use. Plus, while creating your character, you can choose an outfit featuring officially licensed personal protection equipment from our new partner Engelbert Strauss.
+You think that's everything? Far from it: The updates Construction Simulator has been provided with since its release not only contain patches, but free extra content too. Several new machines have found their way into the game, including the innovative wheel excavator EW100 by Wacker Neuson and a practical service vehicle for refueling and repairing. In addition, the Wacker Neuson EW100 and Wacker Neuson ET145 allow you to choose from a selection of different buckets to quickly adapt to surprising challenges on the construction site. Thanks to crossplay among PC and consoles including voice chat capabilities you can play with your friends regardless of the chosen platform. New tools and features in the form of enhanced terrain reworks, increased vehicle hall capacity, and a handy flashlight are also part of the updates. And since we don't want you to get bored by taking on the same jobs over and over again, an entirely new tourist area as well as various seasonal contracts have been added on top.
+All in all, with the initial base game and its updates, Construction Simulator now offers you more than 100 contracts, over 90 machines, and, consequently, almost endless construction fun, which you can experience together with up to three friends in the multiplayer mode. Sounds good, doesn't it? Then what are you waiting for? GET TO WORK!
+
+Release date: Sep 20, 2022
+
+Categories: Job Simulation, Construction Simulation, Vehicle Simulation, Business Simulation, Cooperative Multiplayer, Open-World Exploration, Licensed Content
+
+Feature scans:
+- MTX: score 66; verdict: Aggressive DLC Monetization; summary: Reviews show a monetization model built around numerous paid vehicle and content DLC packs, a Season Pass that does not cover all packs, and constant in-game DLC promotion. A paid guide or manual and DLC prices near full-game levels add to the aggressive perception. There is no clear evidence of real-money gacha, loot boxes, or paid stat advantages, so the issue is aggressive DLC fragmentation rather than casino-style pay-to-win.
+- Wiki: score 10; verdict: Default Tier 4: Technical Friction; summary: The feedback mainly covers tutorial over-handholding, a dual-monitor cursor bug, unresolved multiplayer issues, and second-screen relaxation. No review provides evidence of farming/drop-rate needs, inventory/crafting planning, or quest/build/mechanics data dependency. Under the strict hierarchy, the audit falls to the default Tier 4 score.
+- Proton/Linux: score 42; verdict: Playable with tweaks; Linux/Deck performance inconsistent; summary: Explicit desktop Linux/Proton evidence is sparse: one review says the game is only moderately playable via Proton. Steam Deck reports are mixed, with several users citing low FPS, stutter, and manual settings requirements, but others reporting good performance after updates or disabling shadows. There is no clear evidence of repeated Proton Experimental/GE switching, launch-option blockers, or anti-cheat/DRM failures tied to Linux. Generic Windows performance complaints were excluded. Overall, the game appears playable on Linux/SteamOS with tweaks, but performance and Verified-label expectations are inconsistent.
+- Steam Deck: score 70; verdict: Broken / Unstable on Steam Deck; summary: Steam Deck feedback is mixed but points to high friction overall. Some users can play after reducing graphics settings or remapping controls, and the UI is reportedly usable on the handheld screen. However, multiple reviews dispute the Verified badge, citing 10-30 FPS performance, stutter, mandatory low settings, manual GPU tuning, heat, and severe battery drain. Crash reports and awkward controller or camera mapping add further barriers. No external launcher issue is evident, but performance, stability, and control friction make the current Deck experience far from seamless.
+
+- Hardware Profile:
+  - Summary: Across the Windows cohorts, low-VRAM systems show mixed results with playable sessions on reduced settings but frequent frame drops and instability, while 8GB+ VRAM cohorts are mostly negative due to poor optimization, stuttering, and crashes.
+  - Sample size: 415 (3% coverage)
+  - Audience skew: Review sample is mostly Windows-based.
+  - Windows <8GB VRAM / <16GB RAM (mixed, 145 reports): Reports are split: some users reach playable frame rates only on low settings, while many cite frame drops, lag, stuttering, and multiplayer instability.
+  - Windows <8GB VRAM / 16-31GB RAM (mixed, 93 reports): Some users call it playable despite hiccups, but others report sub-30 FPS, poor optimization, and multiplayer crashes.
+  - Windows 8-11GB VRAM (negative, 76 reports): Poor optimization and unstable performance dominate, with frequent stuttering, crashes, and low frame rates reported across 8-11GB VRAM systems.
+  - Windows 12-15GB VRAM (negative, 66 reports): Performance is largely criticized on 12-15GB VRAM hardware, including stuttering, low frame rates, crashes, and poor optimization even on capable rigs.
+  - Windows 16GB+ VRAM (negative, 14 reports): The limited evidence is negative, with crashing reported even on a high-end 24GB VRAM system.
+  - Caveats: 415 of 15740 reviews expose hardware metadata.; Review sample is mostly Windows-based.
+Feature extractions:
+- Community Price:
+  - Community fair range: $10.00 - $15.00
+  - Reasoning: Reviewers repeatedly reject the current full price and anchor fair value to discount-level pricing. One explicitly caps fair value at $15, another says 78 yuan is not worth it, another advises waiting for below half price, and another says the 24.99 euro full price is not recommended. Although a few positive reviews defend full-price purchase, the consistent overpriced/sale-only pattern supports a fair base-game range of roughly $10 to $15, below the current $24.99.
+- Playtime Metrics:
+  - Game completion: 37.0h
+  - Story completion: N/A
+  - Session length: 3.0h
+  - Endgame: N/A
+  - Reasoning: The explicit completion report sets gameCompletion at 37 hours. Session-length evidence ranges from a couple of hours easily to a 7-hour continuous session, so a practical typical session is about 3 hours. The 288-hour report is total playtime and does not specify post-completion or campaign-only completion, so storyCompletion and endgame are null.
+- Time-to-fun:
+  - Summary: Early enjoyment is blocked by a long tutorial/campaign gate, rough controls, bugs, and repetition; the clearest payoff arrives after the tutorial and co-op/multiplayer unlock, especially when playing with friends.
+  - Stance: Clicks after
+  - Anchor: Completing the tutorial and unlocking co-op/multiplayer
+  - Time to anchor: 2h 0m
+  - Friction: Long tutorial/campaign gate before co-op or multiplayer; Stiff dialogue/cutscenes and poorly explained controls; Bugs, crashes, and multiplayer sync or connection failures; Repetitive tasks and slow solo grinding; Poor driving, camera, and vehicle handling; Limited communication tools in multiplayer
+  - Unlock drivers: Completing the tutorial and unlocking co-op/multiplayer; Playing with friends in co-op; Understanding controls after reading tutorial prompts; Progression and equipment selection; Satisfying completed construction projects
+  - Conditions: Playing with friends or in co-op rather than solo; Tolerance for slow, repetitive, work-focused simulation; Patience to complete the long tutorial before multiplayer; Willingness to read tutorial prompts and learn controls; Multiplayer stability and connection quality; Having friends available to play at the same time; Preference for construction machinery and project progression; Acceptance of bugs and rough vehicle handling
+- Player Archetypes:
+  - Heavy-Machinery Simulator Enthusiast (buy)
+    - Motivation: To operate and learn about realistic construction vehicles and feel the satisfaction of completing building jobs.
+    - Playstyle: Methodical solo or relaxed play, experimenting with different machines and controls.
+    - Experience: mixed
+    - Purchase stance: buy
+    - Labels: simulator fan; construction machinery enthusiast
+    - Reference games: N/A
+  - Co-op Friend-Group Player (no buy)
+    - Motivation: To build and complete construction projects together with friends in a shared multiplayer session.
+    - Playstyle: Group multiplayer sessions, dividing tasks and playing for social fun rather than solo progression.
+    - Experience: mixed
+    - Purchase stance: no buy
+    - Labels: N/A
+    - Reference games: N/A
+  - Relaxing Slow-Paced Time-Killer (buy)
+    - Motivation: To unwind through calm, repetitive construction tasks and a steady sense of progress.
+    - Playstyle: Slow solo play, often with music or a second screen, enjoying repetitive work without pressure.
+    - Experience: mixed
+    - Purchase stance: buy
+    - Labels: N/A
+    - Reference games: N/A
+  - Realism and Challenge Seeker (no buy)
+    - Motivation: To experience a demanding, realistic construction company simulation with meaningful logistics and economic pressure.
+    - Playstyle: Manual, no-fast-travel roleplay with high difficulty and careful equipment management.
+    - Experience: veteran
+    - Purchase stance: no buy
+    - Labels: real-life machine operator
+    - Reference games: N/A
+
+
+Below are summaries of things people say about the game per category.
+Each point is assigned a weight that represents how often it is mentioned across all reviews.
+What players like:
+- Positive overall impression (weight 0.27): Many reviewers describe the game as very good, addictive, and engaging. It is frequently called fun, interesting, and well put together.
+- Excellent graphics and visuals (weight 0.17): Players consistently praise the graphics as beautiful, realistic, and well done. The picturesque landscapes and detailed environments are highlighted.
+- Good variety of machinery (weight 0.13): There is a large variety of construction equipment, including many types and brands, providing diverse gameplay options.
+- Multiplayer mode is a highlight (weight 0.12): The multiplayer mode is available, works well, and is considered more fun than singleplayer, especially with friends.
+- Intuitive controls (weight 0.12): Controls are easy to learn, simple, and intuitive, with clear mappings for most machines.
+- Relaxing and chill experience (weight 0.12): The game is often described as relaxing, calming, and meditative. It is ideal for unwinding after a stressful day.
+- Fun core gameplay (weight 0.1): Reviewers find the gameplay fun, enjoyable, and chill. It provides a lot of entertainment.
+- Great value for money (weight 0.06): Reviewers consider the game to be great value for its price, worth the money, and offering good quality.
+- Satisfying progression system (weight 0.04): Progression is balanced and satisfying, providing a nice sense of advancement.
+- Good tutorial (weight 0.04): The tutorial is generous, well-structured, and explains many aspects of the game effectively.
+- Real licensed equipment (weight 0.04): The game features dozens of real licensed machines from brands like Caterpillar, Bobcat, CASE, and MAN.
+- Promising concept (weight 0.04): The game has a good concept and a lot of potential, which reviewers appreciate.
+
+Common complaints:
+- Problematic camera controls (weight 0.13): Camera controls are widely criticized as awful, especially with a controller. Issues include terrible angles, locking, and spinning 360 degrees, making the game difficult to play.
+- Frequent bugs and glitches (weight 0.13): Many players encounter various bugs, ranging from minor annoyances to game-breaking issues. These bugs are common and can significantly disrupt gameplay.
+- Repetitive mission design (weight 0.13): Missions quickly become repetitive and tedious, with many feeling identical after a short time. This repetitiveness makes the gameplay boring for many players.
+- Crashes and multiplayer bugs (weight 0.1): The game frequently crashes, even in single-player, and multiplayer is particularly buggy. Crashes can occur within hours or even seconds of loading.
+- Unimpressive graphics (weight 0.09): Graphics are often described as bad or not impressive, failing to meet expectations for visual quality. Some players note that graphics could be improved.
+- Gameplay becomes repetitive quickly (weight 0.05): The game starts feeling incredibly repetitive within a short period, often becoming boring after one to two hours. This rapid onset of repetition is a common complaint.
+- Poor value for price (weight 0.05): Many players feel the game does not justify its price due to lack of content and entertainment value. The price is considered unjustified for what is offered.
+- Bad driving mechanics (weight 0.05): Driving and vehicle handling are criticized as bad and rough, making vehicles hard to control. This adds to the overall frustration with the game's mechanics.
+- Missing vehicle details (weight 0.05): The game lacks important vehicle information such as horsepower, load capacity, and other technical stats. Players find vehicle descriptions too sparse.
+- Fails as a simulation (weight 0.04): The game does not meet the promise of a proper simulation, falling short in realism and depth. Players feel it is not a well-made simulation game.
+- Inconsistent co-op functionality (weight 0.04): Co-op mode works inconsistently, sometimes kicking players or failing to connect. This unreliability hampers the multiplayer experience.
+- Excavator gets stuck (weight 0.04): The excavator can get stuck in small holes or foundations, becoming impossible to remove. This bug disrupts gameplay and causes frustration.
+- Unrealistic AI traffic (weight 0.04): AI traffic behaves nonsensically, driving absurdly slowly and with poor animation. This breaks immersion and feels unbelievable.
+- Overall negative reception (weight 0.04): Some players describe the game as pure crap and not worth it, indicating a strongly negative overall impression.
+
+Gameplay feedback:
+- Solo and co-op multiplayer (weight 0.3): The game supports both single-player and cooperative multiplayer, allowing players to team up with up to three friends. Co-op is a prominent feature for completing construction jobs together.
+- Core construction simulation with heavy machinery (weight 0.28): Players operate a wide range of construction equipment such as excavators, cranes, trucks, and rollers. The game is fundamentally a construction simulator focused on realistic machinery and job site activities.
+- Online multiplayer with voice chat (weight 0.14): Online multiplayer is available, including the ability to play with friends or random players. Some versions include voice communication and lobby systems for coordinated play.
+- Vehicle controls and handling (weight 0.13): Each vehicle type has its own control scheme and handling characteristics, making operation intuitive yet varied. Players must adapt to different machines for efficient work.
+- Missions and vehicle fleet (weight 0.11): The game includes a variety of missions and job orders that utilize a diverse fleet of vehicles. Players can drive tracked vehicles and complete objectives using different machines.
+- Excavation and digging mechanics (weight 0.08): Excavation is a core activity, with players using excavators to dig holes and move earth. Digging mechanics are central to many construction tasks.
+- Building and construction business (weight 0.08): The gameplay revolves around construction projects, including building structures and managing a construction business. Players take on contracts and complete building tasks.
+- Vehicle rental and management (weight 0.06): Players can rent vehicles per day from a dealer, as well as refuel and maintain them. This adds a management layer to the construction business.
+- Fast travel option (weight 0.06): Fast travel between locations is available, allowing players to skip driving and quickly move to different job sites. This is a convenient feature for navigation.
+- Tutorial mode (weight 0.06): The game includes a tutorial that teaches mechanics and possibilities through chapters. It helps new players learn how to operate machinery and complete jobs.
+- Realistic physics and graphics (weight 0.06): The game features physics for vehicles and cargo, adding realism to operations. Graphics and physics contribute to an immersive simulation experience.
+- Licensed construction machines (weight 0.06): The game includes licensed construction equipment from real brands, such as bulldozers, wheel loaders, and excavators. This adds authenticity to the simulation.
+
+Performance notes:
+- Widespread optimization issues (weight 0.25): Many players report poor optimization across various hardware configurations, with low frame rates even on high-end systems.
+- Frequent crashes and freezes (weight 0.15): Players experience frequent crashes, freezes, and game instability in both single-player and multiplayer modes.
+- Stuttering and frame drops (weight 0.11): Stuttering, frame drops, and lag occur frequently, often during demanding scenes or multiplayer.
+- Multiplayer server and netcode problems (weight 0.09): Multiplayer suffers from server kicks, poor netcode, high latency, and connection issues.
+- Positive optimization experiences (weight 0.05): Some players report smooth performance on their systems, indicating optimization works well for them.
+- Hardware underutilization (weight 0.04): The game does not fully utilize CPU and GPU, leading to lower performance than expected.
+- Steam Deck performance issues (weight 0.04): On Steam Deck, the game runs poorly, often below 30 FPS, even with low settings and manual GPU tweaks.
+- High system resource usage (weight 0.04): The game causes PCs to run hot and fans to become loud, even on high-end systems.
+- Infinite loading screens (weight 0.03): Players encounter infinite loading screens, especially when joining multiplayer games.
+- Mouse cursor escaping window (weight 0.02): Mouse cursor escapes the game window during gameplay, affecting multiple monitors.
+- Denuvo performance impact (weight 0.02): Denuvo is perceived to hurt game performance.
+- Lack of frame generation (weight 0.02): The game lacks frame generation technology, which could improve performance.
+- Reflections cause frame drops (weight 0.02): Adding reflections to mirrors in first-person views risks heavy frame drops.
+- Performance tweaks help (weight 0.01): Disabling traffic and pedestrians improves frame rate on limited hardware.
+
+Recommendations:
+- Appeals to construction machinery fans (weight 0.17): Players who enjoy construction vehicles and heavy machinery find the game particularly appealing. It offers a realistic construction site simulation experience.
+- Wait for a sale (weight 0.16): Many reviewers suggest waiting for a discount before purchasing, as the game is not considered worth the full price. Some only recommend it at a discounted price.
+- Great for simulation enthusiasts (weight 0.13): Many reviewers highly recommend the game for fans of realistic simulation games. They consider it one of the best in the genre.
+- Not recommended by some (weight 0.12): A notable number of reviewers do not recommend the game, citing it as not worth the money or advising against buying it in its current state.
+- Best enjoyed in multiplayer (weight 0.11): Reviewers highlight that playing with friends or in co-op mode greatly enhances the fun. The game is especially recommended for multiplayer sessions.
+- Generally recommended (weight 0.1): Many reviewers give a straightforward recommendation without specific caveats. Some rate it highly, such as 10/10.
+- Not for impatient players (weight 0.05): The game may not appeal to those with a busy lifestyle or who lack patience for mundane tasks. It is better suited for players who can focus calmly on repetitive work.
+
+Other player notes:
+- Extensive paid DLC (weight 0.18): The game has a large amount of paid DLC, including vehicles, map expansions, and a season pass. A significant portion of machines are monetized as separate DLC, and some reviewers note that many vehicles are available even without DLC.
+- Unfavorable comparison to 2015 (weight 0.15): Many reviewers compare the game unfavorably to Construction Simulator 2015, citing it as more fleshed out, realistic, and fun despite the newer game's improved graphics. Some feel the new title lacks the simulation depth and vehicle variety of the older version.
+- Restrictive, rail-guided gameplay (weight 0.05): Compared to Farming Simulator, the game is described as more restrictive and rail-guided, with less freedom to complete tasks in multiple ways or dump materials wherever desired.
+- Controller and Steam Deck support (weight 0.05): The game supports Xbox controllers and is marked as Verified on Steam Deck, though some users report poor performance despite the verification.
+- Favorable comparison for job variety (weight 0.05): Some reviewers find the game offers more varied activities and job variety compared to Farming Simulator, though others feel it doesn't match up overall.
+- Many hours of content (weight 0.05): Reviewers note that the game offers many hours of content and a very long playtime, especially with DLC missions.
+- No native mod support (weight 0.04): Reviewers criticize the lack of native mod support, comparing it unfavorably to Farming Simulator, which has robust modding communities. This is seen as reducing the game's longevity and appeal.
+- Turkish language support available (weight 0.03): The game includes Turkish interface and subtitle support, which is appreciated by Turkish-speaking players.
+- Two maps: Europe and USA (weight 0.03): The game includes two maps, Europe and USA, providing varied environments for players.
+- Modest PC requirements (weight 0.03): The game has modest PC requirements, making it accessible to a wide range of systems.
+- Final update and complete status (weight 0.03): The game received its final update and is now considered complete by the developers, indicating no further major content updates.
+- Tried during free weekend (weight 0.02): Some players tried the game during a free weekend event, which influenced their purchase decisions.
+
+Emotions:
+- Frustration (weight 0.27): Players are frustrated by pervasive bugs, crashes, and poor optimization, especially in multiplayer where desyncs and disconnections cause lost progress. Controls for vehicles and cameras are often unintuitive, unresponsive, or broken, and the lengthy tutorial and forced campaign before accessing co-op add to the irritation.
+- Disappointment (weight 0.16): Many find the game lacking compared to its predecessor, with missing features, outdated graphics, and shallow simulation depth. Performance issues, bugs, and a sense that the game is unfinished or abandoned further disappoint players.
+- Enjoyment (weight 0.1): Players enjoy the core gameplay loop of operating construction machinery, building projects, and progressing through a company. The variety of tasks, realistic equipment, and co-op experiences contribute to a fun and engaging time.
+- Satisfaction (weight 0.06): Satisfaction comes from the realistic machinery, detailed construction processes, and a strong sense of progression and achievement. Good graphics, varied missions, and smooth controls when they work well enhance the experience.
+- Annoyance (weight 0.05): Annoyances stem from poor AI traffic, camera issues, and tedious mechanics like equipment deployment. Bugs, disconnections, and unfair penalties also frustrate players.
+- Boredom (weight 0.04): Repetitive tasks and a lack of variation in missions lead to boredom, especially after obtaining all equipment. The gameplay loop becomes monotonous over time.
+- Relaxation (weight 0.03): The game offers a calm, unhurried experience with no time pressure, allowing players to unwind while performing construction tasks. The repetitive nature can be therapeutic.
+- Anger (weight 0.03): Anger is driven by technical problems, broken controls, and a long tutorial gating multiplayer. Perceived greed through DLC and poor optimization also provoke strong negative reactions.
+- Enthusiasm (weight 0.02): Enthusiasm is fueled by the game's potential, realistic machines, and enjoyable multiplayer. Players appreciate the graphics, content variety, and the sense of a solid foundation for future updates.
+- Amusement (weight 0.02): Amusement arises from chaotic multiplayer moments, physics glitches, and funny bugs. Playing with friends often leads to hilarious situations.
+- Excitement (weight 0.02): Excitement comes from the prospect of new content, multiplayer with friends, and the game's addictive gameplay. The range of machines and cooperative play generate anticipation.
+- Dissatisfaction (weight 0.01): Dissatisfaction is caused by poor controls, unrealistic physics, and bad optimization. The game fails to meet expectations for a simulation experience.
+- Fun (weight 0.01): Fun is primarily derived from playing co-op with friends, operating heavy equipment, and completing construction jobs together.
+- Confusion (weight 0.01): Players are confused by unexplained mechanics, such as unexpected money deductions, difficulty finding the online lobby, and unclear tutorial instructions.
+- Love (weight 0.01): Love for the game stems from its detailed simulation environment, enjoyable gameplay loop, and overall fun factor, leading some to purchase all DLCs.
+- Appreciation (weight 0.01): Appreciation is felt for the detailed construction process, improved graphics, and developer efforts to fix issues. The option for fast travel or immersive play is also valued.
+- Mild frustration (weight 0.01): Mild frustration occurs due to minor annoyances like AI tourists interfering, character getting stuck, imprecise excavation, and a tedious initial learning curve.
+- Immersion (weight 0.01): Immersion is achieved through absorbing gameplay that makes players lose track of time, realistic vehicle controls, and a convincing simulator experience.
+- Dislike (weight 0.01): Dislike is directed at automatic job completion, awkward controls for tracked vehicles, DLC pricing, and the digging task being unpleasant.
+- Admiration (weight 0.01): Admiration is earned by the realistic heavy machinery controls, excellent graphics, and detailed ground simulation, as well as respect for construction workers.}

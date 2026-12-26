@@ -1,0 +1,45 @@
+ADDRESS: https://api.steampowered.com/IUserReviewsService/GetAppReviews/v1/?input_json=%7B%22appid%22%3A1149620%2C%22filter%22%3A0%2C%22languages%22%3A%5B%22all%22%5D%2C%22day_range%22%3A0%2C%22review_type%22%3A0%2C%22purchase_type%22%3A1%2C%22num_per_page%22%3A1%2C%22cursor%22%3A%22%2A%22%7D
+READ ON: 2026-12-25
+
+{
+ "response": {
+  "query_summary": {
+   "num_reviews": 1,
+   "review_score": 8,
+   "review_score_desc": "Very Positive",
+   "total_positive": 24507,
+   "total_negative": 3381,
+   "total_reviews": 27888
+  },
+  "reviews": [
+   {
+    "recommendationid": "99520150",
+    "author": {
+     "steamid": "76561198340218524",
+     "num_reviews": 23,
+     "playtime_forever": 451,
+     "playtime_last_two_weeks": 0,
+     "playtime_at_review": 407,
+     "last_played": 1633480644
+    },
+    "language": "schinese",
+    "review": "好难过阿，检查出来生病了，想想自己的22年，犹如这模拟器一样。\n明明不是我的错游戏问题，顾客却对我发脾气。\n不知道人为什么会被情感所困，也不知道什么时候我从喜欢玩游戏变成依赖游戏逃避现实了。\n希望，除我之外的人，能健健康康长大。",
+    "timestamp_created": 1631910026,
+    "timestamp_updated": 1715669457,
+    "voted_up": true,
+    "votes_up": 1377,
+    "votes_funny": 56,
+    "weighted_vote_score": 0.9674530029296875,
+    "comment_count": 0,
+    "steam_purchase": true,
+    "received_for_free": false,
+    "written_during_early_access": false,
+    "primarily_steam_deck": false,
+    "refunded": false
+   }
+  ],
+  "cursor": "AoMFQFQpqQAAAAAFP+71YAAAAAB26dH7Ag==",
+  "day_range_used": 0,
+  "total_matching": 27888
+ }
+}

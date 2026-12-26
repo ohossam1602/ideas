@@ -1,0 +1,152 @@
+ADDRESS: https://nookipedia.com/wiki/Axe
+READ ON: 2026-12-25
+
+# Axe - Animal Crossing Wiki - Nookipedia
+
+Artwork of a player with an axe from Animal Crossing: New Horizons
+
+An axe is a tool that chops down trees to remove them. In Doubutsu no Mori, only one axe is available and it is unbreakable. However, in all subsequent games, standard axes have a limited number of uses and will degrade with every use before shattering.
+
+## Contents
+- 1 Usage
+- 2 Obtaining
+- 2.1 In Animal Crossing
+- 2.2 In Wild World
+- 2.3 In City Folk
+- 2.4 In New Leaf
+- 2.5 In New Horizons
+- 3 Gallery
+- 4 Names in other languages
+
+## Usage
+
+An axe can be swung at trees, which will fall after three strikes. Striking a tree will cause any object on the tree to fall, including fruit, Bells, furniture items, and beehives. Cutting down a tree produces a stump, which must be dug out using a shovel. Swinging an axe when there are no surrounding obstacles results in the player swinging and missing. Attempting to strike a villager with an axe will result in the axe either missing or simply bouncing off of them. Axes used in any game after Doubutsu no Mori have a limited number of uses before shattering, requiring them to be replaced. As an axe degrades, its inventory icon becomes more visibly distressed, showing a crack that grows larger. Axes can also be used as a substitute for the shovel to hit rocks to find insects, Bells, and ore. This will also quickly degrade the axe, however.
+
+A player after their axe is broken in New Leaf
+
+More advanced variations of the axe are available; a silver axe is more durable, while the golden axe is quicker to use and unbreakable. In New Leaf, the rental axe available from Lloid on Tortimer Island is also unbreakable, despite appearing otherwise identical to a standard axe. Finally, in New Leaf, the silver axe and golden axe can create special designs on the stumps left behind after felling a tree.
+
+In New Horizons, every type of axe is breakable, even the golden axe. In addition, only the axe made from iron nuggets and the golden axe can break trees by chopping them, and the flimsy axe and stone axe can only cut trees to retrieve wood.
+
+## Obtaining
+
+### In Animal Crossing
+
+In Doubutsu no Mori, the axe is unbreakable and does not appear in the catalog. In Animal Crossing and Doubutsu no Mori e+, the axe has 8 stages of durability degradation which change by hitting objects with the axe. At stage 3, the axe appears slightly damaged and at stage 6, the axe appears very cracked. After stage 8, the axe breaks apart and disappears followed by the player expressing sadness and saying, "Awww... My axe broke...". Each stage lasts for either 9 consecutive hits of a tree or 3 consecutive hits of other objects, such as cliffs, buildings, or balls. Hits on objects that are not trees do not carry over damage to the next stage, so if a tree is hit 8 times, the durability will shift to the beginning of the next stage and be equal whether the player hits a tree or another object. Only the axe's current durability stage is saved in the save file, so saving and quitting will reset the axe to the beginning of its current stage. In total, the axe lasts for 72 consecutive hits on a tree and 24 consecutive hits on other objects. Trees take 3 hits to chop down, so a maximum of 24 trees can be chopped down with a single axe during a single play session.
+
+Axes in Animal Crossing
+| # | Item | Image | Buy price | Sell price | Available from
+| 58 | Golden axe | | Not for sale | Cannot be sold | Farley
+| 62 | Axe | | 400 Bells | 100 Bells | Tom Nook's store
+
+Includes data sourced from the Data Spreadsheet for Animal Crossing (N64, GCN), compiled by TimeSword3D, AlexBot2004, Cuyler, Ruthless Cutie, SuperHamster, vmario, and Chubby Bub.
+
+### In Wild World
+
+From Wild World onwards, the reward for having a perfect town is changed to the golden can. In Wild World, the golden axe is obtained at the end of the trading game.
+
+Tools in Animal Crossing: Wild World
+| Item | Image | Type | Buy price | Sell price | Available from
+| Axe | | Axe | 400 Bells | 100 Bells | Tom Nook's store
+| Golden axe | | Axe | Not for sale | 125 Bells | Pascal
+
+Includes data sourced from the Data Spreadsheet for Animal Crossing: Wild World, compiled by AlexBot2004, TimeSword3D, Cuyler, SuperHamster, and PanchamBro.
+
+### In City Folk
+
+City Folk introduces the silver axe, which is unbreakable. The golden axe continues to be unbreakable but will now also swing much quicker than the other axes.
+
+Tools in Animal Crossing: City Folk
+| Item | Image | Type | Buy price | Sell price | Available from
+| Axe | | Axe | 400 Bells | 100 Bells | Tom Nook's store
+| Silver axe | | Axe | Not for sale | 100 Bells | Serena
+| Golden axe | | Axe | Not for sale | 125 Bells | Serena
+
+Includes data sourced from the Data Spreadsheet for Animal Crossing: City Folk, compiled by TimeSword3D, AlexBot2004, and Cuyler.
+
+### In New Leaf
+
+New Leaf changes the effects of the silver axe and golden axe. The silver axe, which is now breakable, is guaranteed to produce special designs on tree stumps. The golden axe is still unbreakable and has a chance to produce special stump designs.
+
+Tools in Animal Crossing: New Leaf
+| Item | Image | Type | Buy price | Sell price | Available from
+| Silver axe | | Axe | 8 medals | 100 Bells | Souvenir Shop
+| Axe | | Axe | 400 Bells | 100 Bells | Garden shop
+| Rental axe | | Axe | Not for sale | Cannot be sold | Lloid
+| Golden axe | | Axe | Not for sale | 100 Bells | Leif
+
+Includes data sourced from the Data Spreadsheet for Animal Crossing: New Leaf, compiled by TimeSword3D, AlexBot2004, AlgebraManiacABC, Chubby Bub, Cuyler, HylianAngel, Kalina70, PanchamBro, SuperHamster, and vmario.
+
+### In New Horizons
+
+Axes in New Horizons will break after a specific amount of uses. Hitting trees and rocks and breaking rocks all reduce an axe's durability. An axe's durability is not reduced when swinging the axe without making contact with anything, hitting other players or characters, or hitting objects that are not rocks.
+
+Actions such as destroying a rock or hitting a rock that dispenses an item will not break an axe that is no longer durable, unlike most other tools; the axe will remain usable until a short moment after such actions have stopped to prevent interference. Additionally, unlike other iron tools, axes of any kind cannot be customized, and consequently cannot have their durability reset; this is reflected in the fact that the upgraded Nook's Cranny does not sell any novelty variations of the standard axe, only the flimsy and iron ones.
+
+Axes cannot be used on any players' islands unless they are marked as a Best Friend.
+
+Axes in Animal Crossing: New Horizons
+| # | Item | Image | Buy price | Sell price | Available from | Durability | Customizable
+| 1 | Axe | | 2,500 Bells | 625 Bells | Nook's Cranny Crafting | 100 | No
+| 37 | Dream axe | | Not for sale | Cannot be sold | Slumber Island | Unlimited | No
+| 51 | Flimsy axe | | 800 Bells 100 Nook Miles | 200 Bells | Nook's Cranny Wilbur Kapp'n Crafting | 40 | No
+| 60 | Golden axe | | Not for sale | 10,655 Bells | Crafting | 200 | No
+| 132 | Stone axe | | Not for sale | 560 Bells | Crafting | 100 | No
+| 155 | Worn axe | | 40 Bells | 10 Bells | May Day | 3 | No
+
+Includes data sourced from the Data Spreadsheet for Animal Crossing New Horizons, compiled and edited by 6480, noizhub, Ricky, chaiinchomp, saberslime, robotic_scarab, mollumisc, sunmarsh, kyrokey, obstinateRixatrix, jackiwi, Zalex, SuperHamster, kait, hyuum, Azarro, Czarcasm, cinnamon_swirlix, astronomyfortwo, Welcius, glowtopia, BriKun, Alyrei, dodocodes.com, StevieCoops, sneeze, Shiny190, TwistedPeach, LavaToaster, capstone, vmario, rocklamp, Alexis, Aeon, and PanchamBro.
+
+## Gallery
+
+An axe in Animal Crossing: City Folk
+
+An axe in Animal Crossing: New Leaf
+
+A broken axe in Animal Crossing: New Leaf
+
+A broken axe in Animal Crossing: New Leaf
+
+A broken silver axe in Animal Crossing: New Leaf
+
+A broken silver axe in Animal Crossing: New Leaf
+
+A golden axe in Animal Crossing: New Leaf
+
+The player's reaction to a broken axe in Animal Crossing: New Leaf
+
+## Names in other languages
+| | Топор Topor | Axe
+
+| | Axt | Axe
+
+| | Hacha | Axe
+
+| | Hache | Axe
+
+| | Ascia | Axe
+| Tools
+
+| Category | Flimsy tools; Silver tools; Golden tools; Rental tools |
+| Accessories | Balloons; Fans; Pinwheels; Umbrellas; Handheld items
+| Techniques & Uses | Balloon present; Bug catching; Fishing; Hybridization; May Day; Special stump designs; Swimming; Tours
+| Navigational lists
+| By game | First generation; In Doubutsu no Mori/Dòngwù Sēnlín; In Doubutsu no Mori+/Animal Crossing; In Doubutsu no Mori e+; In Wild World; In City Folk; In New Leaf; In New Horizons
+| Types of tools
+
+| | Axe
+| | Fishing rod
+| | Ladder
+| | Ladder set-up kit
+| | Megaphone
+| | Net
+| | Shovel
+| | Slingshot
+| | Timer
+| | Toy hammer
+| | Vaulting pole
+| | Wand
+| | Watering can
+| | Wet suit
+| Category
+
+Retrieved from "https://nookipedia.com/w/index.php?title=Axe&oldid=1235431"

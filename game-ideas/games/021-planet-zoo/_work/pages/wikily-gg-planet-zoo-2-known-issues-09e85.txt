@@ -1,0 +1,120 @@
+ADDRESS: https://wikily.gg/planet-zoo-2/known-issues
+READ ON: 2026-12-25
+
+# Known Issues and Upcoming Fixes | Planet Zoo 2 WikiWikilyWikily
+
+# Known issues
+
+Problems Frontier has confirmed in Planet Zoo 2, the fixes it is testing for the next update and its workarounds until then.
+
+Status of 4 Nov 2026
+
+Version 1.0.9
+
+Last status
+
+4 Nov 2026
+
+Fixes in testing
+
+15
+
+Being looked into
+
+7
+
+Current version
+
+1.0.9
+
+## Fixes in testing
+
+Frontier listed these on 4 November 2026 as in testing for the next update, planned for early in the week of 9 November. It is not the full list and not the final patch notes.
+
+Stability and performance⌄
+| Change | Page
+| Several crashes. |
+| A hard lock in campaign storage after claiming a reward in the conservation project screen. | Conservation projects
+
+Franchise, Sandbox and Career⌄
+| Change | Page
+| Sold animals sometimes show up again in the animal storage screen. |
+| Deluxe Edition species no longer need Accreditation: Golden Eagle, Golden Lion Tamarin, Great Hammerhead, Axolotl and Blue and Gold Fusilier. | Accreditation
+
+Park management and construction⌄
+| Change | Page
+| Staff who get stuck while holding boxed animals. | Staff
+| Guest appeal changes to balance visits to food and drink shops against restaurants. | Shops and Facilities
+| Guests stuck on benches with 0% energy. |
+| Staff replace food in habitats more often. | Keeper
+
+| In some languages the Exit group button runs off the screen. |
+| Raisin Bush Strip 4m bushes move a little every time the game is closed. |
+
+Animals and exhibits⌄
+| Change | Page
+| Terrain requirements that get stuck at a wrong value. | Habitat Requirements
+| Sand Tiger Sharks that get stuck. | Sand Tiger Shark
+
+Settings⌄
+| Change | Page
+| ESC first deselects items before it closes menus. |
+| On a gamepad, the Travel to Wildlife Reserve button on the Planet Hub cannot be selected while Trading and Storage is open. |
+| A QR code on the Planet Hub that opens the patch notes. |
+
+Update 1.0.9
+
+## Being looked into for later updates
+| Change | Page
+| Animals are boxed more often than usual. |
+| Badly wrong animal animations, such as moves that should not be possible and stiff rigs. |
+| Managing exhibit populations automatically. | Exhibit animals
+| More control over the seasons in Sandbox. | Sandbox presets and settings
+
+| More work on guest behaviour, such as how guests use bins and benches. |
+| Seasonal clothing for guests and staff. |
+| More Sandbox maps, starting with North American Grasslands and European Grasslands. | Sandbox presets and settings
+
+## Until the fix
+| Problem | What Frontier says
+| Resume on a Franchise save shows a connection error | Install Hotfix 1.0.7. Without it, restart the game and start the mode with its own button on the main menu instead of Resume.
+| Connection errors in Franchise mode | A VPN can cause connection problems, most of all in Franchise mode.
+| Username blocked by the name filter | Frontier emailed the affected players on 22 October 2026 from noreply@mailer.frontier.co.uk.
+| Any other bug | Report it on Frontier's issue tracker.
+
+## Ongoing work
+
+Areas Frontier keeps improving because the simulation is complex, as named in its status of 4 November 2026.
+| Change
+| Animal climbing, jumping and pouncing.
+| Animals that do not line up with their enrichment.
+| Animals escaping from habitats during some behaviours.
+| The core creative tools.
+
+| Animals that are boxed and unboxed again and again.
+| Problems that affect saved games.
+| Shoal behaviour and movement.
+
+Frontier's status post
+
+Report a bug to Frontier
+
+## Related pages
+
+### Patch notes
+
+Every update since release.
+
+### Update 1.0.9
+
+The latest update and its fix.
+
+### Accreditation
+
+The five tiers and what each one asks for.
+
+### Game modes
+
+Career, Franchise and Sandbox and their starting settings.
+
+Join the creator communityThe people who build the Planet Zoo 2 wiki are on our Discord. Ask questions, suggest pages or help build it with us.Join Discord (opens Discord in a new tab)

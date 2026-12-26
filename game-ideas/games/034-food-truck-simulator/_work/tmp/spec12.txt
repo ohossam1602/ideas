@@ -1,0 +1,6 @@
+@@@FILE 09-what-players-disliked.md
+@@@OLD
+- **Reason:** money has one use, buying: goods, looks, and devices that only save gas (P528). Nothing else costs money for good (no running costs, staff or second business), and devices are cheap
+@@@NEW
+- **Reason:** money has one use, buying: goods, looks, and devices that only save gas (P528). There are no fixed costs (no rent or wages, N221) and no staff or second business to pay for, and devices are cheap
+@@@END

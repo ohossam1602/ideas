@@ -1,0 +1,1043 @@
+ADDRESS: https://nookipedia.com/wiki/Custom_design
+READ ON: 2026-12-25
+
+# Design - Animal Crossing Wiki - Nookipedia
+
+(Redirected from Custom design)
+
+This article is about the 32x32 patterns that the player can make and apply to various areas. For the act of decorating, see designing.
+
+Designs, also known as custom designs, are custom-made patterns comprised of 32x32 pixels that can be created in each game (excluding Doubutsu no Mori) through an editing interface. The created design can be applied to clothing, umbrellas, hats, carpeting, and wallpaper. Designs can also be placed as paintings and, from Animal Crossing: Wild World onward, overlaid on the ground. Designs that are placed on the ground will prevent anything from growing or spawning in that tile and, prior to Animal Crossing: New Horizons, cause items dropped from trees and fallen balloon presents to disappear if there is not enough space for them to land. In Animal Crossing only, players can also place a design on their front door. In Animal Crossing: Wild World, Wendell will give out a unique design depending on the type of edible item he is given. In Animal Crossing: New Leaf and Animal Crossing: New Horizons, designs can be used to customize furniture. Befriending Sable in the latter game will unlock a variety of pre-made designs that can be applied to certain furniture.
+
+Designs can be displayed in the Able Sisters where villagers may start wearing them and other players may copy the designs for themselves. In Animal Crossing: Wild World and Animal Crossing: City Folk, each player may hold 8 designs on them at a time, although the latter game allow 64 additional designs to be stored with Mabel. Animal Crossing: New Leaf ups the design limit to 10 designs and Mabel will store 72 designs. Animal Crossing: Happy Home Designer allows the player to hold 120 designs. Animal Crossing: New Horizons allows up to 90 designs and 90 pro-designs to be held as of version 1.9.0 though this is shared between all players on the island. Mabel no longer stores designs, but the player can upload up to 130 of their own designs to share with other players. Unlike previous games, there is no way for the player to store designs made by others.
+
+## Contents
+- 1 Color palettes
+- 2 Pro designs
+- 3 Furniture customization
+- 3.1 In New Leaf
+- 3.2 In New Horizons
+- 4 Sharing
+- 5 Official designs
+- 6 Gallery
+- 6.1 Sprites and models
+- 6.2 Screenshots
+
+## Color palettes
+
+A design can feature up to 15 different colors. From Animal Crossing until City Folk the editor has 16 pre-configured color palettes that can be selected, however the exact colors within each palette are fixed and cannot be changed. New Leaf has 12 pre-configured color palettes and New Horizons has 14 palettes, but in both games the individual colors in the palette can be fully customized from an expanded range of shades. New Horizons introduces a full HSV color spectrum, allowing for a vastly greater selection of possible colors.
+
+New Leaf and New Horizons designs support transparency, though in the former game transparency is not actually displayed in-game and will instead be rendered as the first color in the design's palette. As there is no in-game mechanism to add transparency in New Leaf this can generally only be achieved through third-party tools. New Leaf designs with transparency information will display this properly if they are imported into New Horizons via NookLink.
+
+Transparency is displayed in New Horizons as an additional color selection that cannot be modified, and does not appear on the palette when creating pro designs. Transparency will be rendered as white if the design is applied to certain objects, such as the plain wooden shop sign or the town's flag.
+
+Doubutsu no Mori+, Animal Crossing, and Doubutsu no Mori e+
+| Palette | Colors
+| 1 | | | | | | | | | | | | | | |
+| 2 | | | | | | | | | | | | | | |
+| 3 | | | | | | | | | | | | | | |
+| 4 | | | | | | | | | | | | | | |
+| 5 | | | | | | | | | | | | | | |
+| 6 | | | | | | | | | | | | | | |
+| 7 | | | | | | | | | | | | | | |
+| 8 | | | | | | | | | | | | | | |
+| 9 | | | | | | | | | | | | | | |
+| 10 | | | | | | | | | | | | | | |
+| 11 | | | | | | | | | | | | | | |
+| 12 | | | | | | | | | | | | | | |
+| 13 | | | | | | | | | | | | | | |
+| 14 | | | | | | | | | | | | | | |
+| 15 | | | | | | | | | | | | | | |
+| 16 | | | | | | | | | | | | | | |
+
+Wild World
+| Palette | Colors
+| 1 | | | | | | | | | | | | | | |
+| 2 | | | | | | | | | | | | | | |
+| 3 | | | | | | | | | | | | | | |
+| 4 | | | | | | | | | | | | | | |
+| 5 | | | | | | | | | | | | | | |
+| 6 | | | | | | | | | | | | | | |
+| 7 | | | | | | | | | | | | | | |
+| 8 | | | | | | | | | | | | | | |
+| 9 | | | | | | | | | | | | | | |
+| 10 | | | | | | | | | | | | | | |
+| 11 | | | | | | | | | | | | | | |
+| 12 | | | | | | | | | | | | | | |
+| 13 | | | | | | | | | | | | | | |
+| 14 | | | | | | | | | | | | | | |
+| 15 | | | | | | | | | | | | | | |
+| 16 | | | | | | | | | | | | | | |
+
+City Folk
+| Colors
+| 1 | 2 | 3 | 4
+| 5 | 6 | 7 | 8
+| 9 | 10 | 11 | 12
+| 13 | 14 | 15 | 16
+
+New Leaf and Happy Home Designer
+
+| Palettes
+| 1 | 2 | 3 | 4 | 5 | 6
+| 7 | 8 | 9 | 10 | 11 | 12
+
+| Colors
+
+## Pro designs
+
+Beginning in City Folk, pro designs (formatted as Pro designs in City Folk), which are comprised of multiple different patterns that are applied to different parts of clothing, can be created. Tops can be comprised of separate patterns for the left sleeve, right sleeve, front, and back. New Leaf introduces new styles of pro designs, such as sleeveless and long-sleeve shirts, dresses with all three options for sleeves, and designs that can be applied to the face-cutout standee public works project. The categories of pro designs that can be created in New Horizons is greatly expanded from previous games, with the addition of sweaters, hoodies, coats, round and balloon-hem dresses, robes, baseball caps, and wide-brim hats. The 1.9.0 Free Update introduces umbrellas, uchiwa fans, and handheld flags, and reintroduces face-cutout standees.
+
+It costs 350 Bells to create a pro design in City Folk, 500 Bells in New Leaf, and is free in Happy Home Designer and New Horizons, though in the latter the Custom Design Pro Editor upgrade must first be purchased for 800 Nook Miles. Variety goods can only be created after purchasing the Custom Design Pro Editor+ upgrade introduced in 1.9.0.
+| Style | Appearance by game
+| City Folk | New Leaf | New Horizons
+| Tops
+| | Tank top | | |
+| | Short-sleeve tee | | |
+| | Long-sleeve dress shirt | | |
+| | Sweater | | |
+| | Hoodie | | |
+| | Coat | | |
+| Dress-Up
+| | Sleeveless dress | | |
+| | Short-sleeve dress | | |
+| | Long-sleeve dress | | |
+| | Round dress | | |
+| | Balloon-hem dress | | |
+| | Robe | | |
+| Headwear
+| | Horned hat | | | Import from 3DS only
+| | Brimmed Cap | | |
+| | Knit cap | | |
+| | Brimmed hat | | |
+| Variety Goods
+| | Umbrella | | | Added in version 1.9.0
+| | Uchiwa fan | | | Added in version 1.9.0
+| | Handheld flag | | | Added in version 1.9.0
+| | Face-cutout standee | | | Added in version 1.9.0
+
+## Furniture customization
+
+Icon for furniture with custom designs applied.
+
+In New Leaf and New Horizons, the player can use one of their custom designs to have Cyrus customize the pattern part of a furniture item. Uniquely, a special yellow leaf icon is displayed and furniture that features a custom design cannot be dropped on the ground.
+
+### In New Leaf
+
+Customizable furniture in Animal Crossing: New Leaf
+| Item | Image | Customization price | Body part | Pattern
+| Alarm Clock | | 100 Bells | Coloring |
+| Alpine Bed | | 240 Bells | Woodgrain color | Fabric
+| Alpine Chair | | 200 Bells | Woodgrain color | Fabric
+| Alpine Closet | | 238 Bells | Woodgrain color | Fabric
+| Alpine Dresser | | 220 Bells | Woodgrain color | Fabric
+| Alpine Kitchen Cart | | 196 Bells | Woodgrain color | Fabric
+| Alpine Lamp | | 200 Bells | Woodgrain color | Fabric
+| Alpine Low Table | | 200 Bells | Woodgrain color | Fabric
+| Alpine Panel | | 180 Bells | | Fabric
+| Alpine Shelf | | 210 Bells | Woodgrain color | Fabric
+| Alpine Sofa | | 236 Bells | Woodgrain color | Fabric
+| Aroma Pot | | 120 Bells | Pot color |
+| Arrow Sign | | 350 Bells | Arrow direction |
+| Astro Bed | | 320 Bells | Body color |
+| Astro CD Player | | 360 Bells | Body color |
+| Astro Chair | | 280 Bells | Body color |
+| Astro Clock | | 298 Bells | Body color |
+| Astro Closet | | 348 Bells | Body color |
+| Astro Dresser | | 340 Bells | Body color |
+| Astro Lamp | | 268 Bells | Body color |
+| Astro Shelf | | 280 Bells | Body color |
+| Astro Sofa | | 328 Bells | Body color |
+| Astro Table | | 300 Bells | Body color |
+| Astro TV | | 320 Bells | Body color |
+| Autograph Cards | | 180 Bells | | Signer
+| Azalea Stool | | 220 Bells | Flower color |
+| Baby Bear | | 80 Bells | Cloth |
+| Ball | | 160 Bells | Type |
+| Ball Catcher | | 204 Bells | Ball |
+| Balloon-Dog Lamp | | 300 Bells | Balloon color |
+| Barrel Planter | | 160 Bells | Barrel color |
+| Basic Display Stand | | 160 Bells | Body color |
+| Basic Trash Can | | 160 Bells | Body color |
+| Basket Chair | | 160 Bells | Frame | Cushion
+| Bath Mat | | 60 Bells | Style |
+| Bathtub | | 240 Bells | Material |
+| Beach Table | | 150 Bells | | Parasol
+| Beauty-Salon Cart | | 160 Bells | Wagon color |
+| Bilboquet | | 200 Bells | Ball color |
+| Billboard | | 340 Bells | Board color | Poster
+| Bishop | | 280 Bells | Piece color |
+| Bistro Table | | 480 Bells | | Parasol color
+| Blue Bed | | 210 Bells | Frame | Bedding
+| Blue Bench | | 190 Bells | Wood color |
+| Blue Bookcase | | 190 Bells | Wood color |
+| Blue Bureau | | 216 Bells | Wood color |
+| Blue Cabinet | | 240 Bells | Wood color |
+| Blue Chair | | 120 Bells | Wood color |
+| Blue Clock | | 160 Bells | Wood color |
+| Blue Dresser | | 210 Bells | Wood color |
+| Blue Table | | 180 Bells | Wood color | Tablecloth
+| Blue Wall Shelf | | 200 Bells | Wood color |
+| Blue Wardrobe | | 192 Bells | Wood color |
+| Boston Bag | | 160 Bells | Body color |
+| Bowl Sink | | 160 Bells | Shelf color |
+| Box Corner Sofa | | 160 Bells | Leather color |
+| Box Sofa | | 240 Bells | Leather color |
+| Boxed Figurine | | 120 Bells | Figure |
+| Boxing Mat | | 118 Bells | Color |
+| Bread Box | | 80 Bells | Bread |
+| Brown Pot | | 80 Bells | Design |
+| Brown Seat | | 320 Bells | Body color |
+| Busing Station | | 160 Bells | Body color |
+| Cabana Armchair | | 200 Bells | Wicker color | Seat
+| Cabana Bed | | 200 Bells | Wicker color | Bedding
+| Cabana Bookcase | | 200 Bells | Wicker color |
+| Cabana Chair | | 200 Bells | Wicker color |
+| Cabana Dresser | | 200 Bells | Wicker color |
+| Cabana Lamp | | 200 Bells | Wicker color |
+| Cabana Screen | | 200 Bells | Wicker color |
+| Cabana Table | | 200 Bells | Wicker color |
+| Cabana Vanity | | 200 Bells | Wicker color |
+| Cabana Wall Radio | | 200 Bells | Wicker color |
+| Cabana Wardrobe | | 200 Bells | Wicker color |
+| Cabin Armchair | | 228 Bells | Wood material | Cushion
+| Cabin Bed | | 240 Bells | Frame | Bedding
+| Cabin Bookcase | | 230 Bells | Wood material | Cloth
+| Cabin Chair | | 170 Bells | Wood material |
+| Cabin Clock | | 200 Bells | Wood material |
+| Cabin Couch | | 248 Bells | Wood material | Set of cushions
+| Cabin Dresser | | 216 Bells | Wood material | Cloth
+| Cabin Low Table | | 210 Bells | Wood material | Tablecloth
+| Cabin Table | | 210 Bells | Wood material | Tablecloth
+| Cabin Wall Clock | | 180 Bells | Wood material |
+| Cabin Wardrobe | | 248 Bells | Wood material |
+| Cafeteria Table | | 320 Bells | Countertop color |
+| Capsule-Toy Machine | | 148 Bells | Body color |
+| Card Bed | | 220 Bells | Cardback color |
+| Card Chair | | 100 Bells | Cardback color |
+| Card Closet | | 240 Bells | Cardback color |
+| Card Dresser | | 120 Bells | Cardback color |
+| Card Lamp | | 80 Bells | Cardback color |
+| Card Screen | | 90 Bells | Cardback color |
+| Card Shelf | | 68 Bells | Cardback color |
+| Card Sofa | | 180 Bells | Cardback color |
+| Card Table | | 200 Bells | Cardback color |
+| Card Tower | | 80 Bells | Cardback color |
+| Card Wall Clock | | 300 Bells | Cardback color |
+| Cardboard Box | | 10 Bells | Box printing |
+| Cash Tray | | 160 Bells | Body color |
+| Cassette Player | | 150 Bells | Tapedeck color |
+| Casual Display Stand | | 160 Bells | Body color |
+| Ceramic Hot Pot | | 100 Bells | Menu |
+| Chaise Lounge | | 248 Bells | Leather color |
+| Chalkboard | | 140 Bells | Chalk writing |
+| Changing Room | | 160 Bells | Coloring |
+| Chocolate Fountain | | 220 Bells | Chocolate |
+| Circle Banner | | 120 Bells | | Flag design
+| Classic Bed | | 252 Bells | Frame | Bedding
+| Classic Bookcase | | 256 Bells | Wood color |
+| Classic Buffet | | 336 Bells | Wood color | Cloth
+| Classic Chair | | 180 Bells | Wood color |
+| Classic Clock | | 218 Bells | Wood color |
+| Classic Desk | | 220 Bells | Wood color |
+| Classic Sofa | | 224 Bells | Wood color |
+| Classic Table | | 160 Bells | Wood color | Cloth
+| Classic Vanity | | 256 Bells | Wood color |
+| Classic Wall Shelf | | 240 Bells | Wood color |
+| Classic Wardrobe | | 256 Bells | Wood color |
+| Claw-Foot Tub | | 128 Bells | Bathtub color |
+| Clothesline Pole | | 96 Bells | | Drying shirt
+| Common Bed | | 80 Bells | Bedding color |
+| Common Chair | | 80 Bells | Chair color |
+| Compact Car | | 1,200 Bells | Theme color |
+| Console Table | | 560 Bells | Body color |
+| Conveyor-Belt Sushi | | 360 Bells | Sushi |
+| Copy Machine | | 320 Bells | | Printed material
+| Corkboard | | 160 Bells | | Leaflet
+| Cosmos Fan | | 238 Bells | Flower color |
+| Counter Seat | | 160 Bells | Body color |
+| Counter Table | | 320 Bells | Body color |
+| Cradle | | 380 Bells | Cradle color |
+| Cruiser Bike | | 320 Bells | Body color |
+| Cup of Tea | | 160 Bells | Menu |
+| Cupcake | | 160 Bells | Menu |
+| Curling Stone | | 160 Bells | Handle |
+| Curry Plate | | 160 Bells | Menu |
+| Cushion | | 80 Bells | | Fabric
+| Cypress Plant | | 160 Bells | Leaf color |
+| Daimyo's Tray | | 160 Bells | Countertop color |
+| Decorative Plate | | 160 Bells | Picture pattern |
+| Decoy Duck | | 160 Bells | Paint |
+| Desert Island Map | | 200 Bells | Type of island |
+| Desert Island Stool | | 200 Bells | Lawn color |
+| Desert Island Table | | 200 Bells | Lawn color |
+| Desk Mirror | | 280 Bells | Base color |
+| Dharma | | 120 Bells | Body color |
+| Dinnerware | | 160 Bells | Usage |
+| Director's Chair | | 148 Bells | | Fabric
+| Display Stand | | 150 Bells | Pedestal |
+| Document Stack | | 160 Bells | | Type of documents
+| Doghouse | | 120 Bells | Roof |
+| Dolly | | 680 Bells | Clothes color |
+| Donburi | | 160 Bells | Menu |
+| Do-Not-Enter Sign | | 160 Bells | Type |
+| Donut Stool | | 160 Bells | Pipe | Seat
+| Double-Neck Guitar | | 280 Bells | | Body color
+| Drafting Table | | 320 Bells | Diagram |
+| Drink Machine | | 480 Bells | Body color |
+| Drum Set | | 180 Bells | Shell color | Bassdrum head
+| Ebony Piano | | 380 Bells | Body color |
+| Eight Lamp | | 800 Bells | Number color |
+| Electric Bass | | 320 Bells | | Body color
+| Electric Guitar | | 190 Bells | | Body color
+| Electric Sign | | 180 Bells | | Signboard
+| Elegant Bench | | 480 Bells | Body color |
+| Elegant Chair | | 360 Bells | Body color |
+| Eraser Sofa | | 2,376 Bells | Eraser color |
+| Espresso Machine | | 160 Bells | Body color |
+| Executive Toy | | 110 Bells | Color |
+| Exercise Ball | | 160 Bells | Ball color |
+| Exhibit Partition | | 300 Bells | Partition color | Painting
+| Exotic Bed | | 254 Bells | Frame | Bedding
+| Exotic Bench | | 190 Bells | Furniture color |
+| Exotic Bureau | | 240 Bells | Furniture color |
+| Exotic Chair | | 140 Bells | Frame | Fabric
+| Exotic Chest | | 180 Bells | Furniture color |
+| Exotic End Table | | 160 Bells | Furniture color |
+| Exotic Lamp | | 180 Bells | Furniture color |
+| Exotic Screen | | 225 Bells | Furniture color |
+| Exotic Table | | 230 Bells | Furniture color |
+| Exotic Wall Shelf | | 240 Bells | Furniture color |
+| Exotic Wardrobe | | 218 Bells | Furniture color |
+| Fancy Display Case | | 480 Bells | Body color |
+| Fancy Display Stand | | 280 Bells | Body color |
+| Fancy Frame | | 1,000 Bells | | Painting
+| Fancy Tea Set | | 800 Bells | Body color |
+| Festival Lantern | | 90 Bells | | Lantern
+| Fish on a Board | | 160 Bells | Fish |
+| Five Lamp | | 550 Bells | Number color |
+| Flat Display Case | | 250 Bells | Pedestal | Display item
+| Floor Light | | 200 Bells | Light color |
+| Floor Seat | | 160 Bells | Chair color | Cushion
+| Flower Chair | | 140 Bells | Flower color |
+| Flower Display Case | | 400 Bells | Body color |
+| Flower Table | | 190 Bells | Flower color |
+| Flower Wreath | | 160 Bells | Flower color |
+| Folding Chair | | 60 Bells | Chair color |
+| Four Lamp | | 400 Bells | Number color |
+| Froggy Chair | | 120 Bells | Frog color |
+| Fruit Drink | | 160 Bells | Menu |
+| Fruit-Panel Cushion | | 1,200 Bells | Cushion pattern |
+| Frying Pan | | 200 Bells | Content |
+| Futon Mattress | | 160 Bells | | Futon pattern
+| Game Shelf | | 98 Bells | Body color |
+| Game-Show Stand | | 240 Bells | Stand color |
+| Garbage Bin | | 160 Bells | Body color |
+| Garden Chair | | 160 Bells | Body color |
+| Garden Faucet | | 160 Bells | Body color |
+| Garden Gnome | | 338 Bells | Gnome color |
+| Garden Lantern | | 200 Bells | Body color |
+| Garden Table | | 160 Bells | Body color |
+| Giant Dharma | | 160 Bells | Body color |
+| Gift Pile | | 320 Bells | Wrapping |
+| Glass Display Case | | 200 Bells | Pedestal |
+| Glass Screen | | 320 Bells | Body color |
+| Glass Teapot | | 160 Bells | Menu |
+| Golf Bag | | 160 Bells | Bag color |
+| Green Bed | | 216 Bells | Frame | Bedding
+| Green Bench | | 180 Bells | Wood color |
+| Green Chair | | 120 Bells | Wood color | Cushion
+| Green Counter | | 240 Bells | Wood color |
+| Green Desk | | 200 Bells | Wood color |
+| Green Dresser | | 232 Bells | Wood color | Cloth
+| Green Lamp | | 180 Bells | Wood color | Lamp shade
+| Green Pantry | | 229 Bells | Wood color |
+| Green Table | | 170 Bells | Wood color | Tablecloth
+| Green Wall Clock | | 168 Bells | Wood color | Clock face
+| Green Wardrobe | | 230 Bells | Wood color |
+| Hammock | | 132 Bells | Cloth | Pillow
+| Handbag | | 1,000 Bells | Body color |
+| Hanger Rack | | 320 Bells | Clothing |
+| Hanging Chair | | 240 Bells | Basket color |
+| Hibiscus Clock | | 220 Bells | Flower color |
+| Holiday Stocking | | 80 Bells | Sock color |
+| Hologram Machine | | 360 Bells | Com partner |
+| Hot Plate | | 168 Bells | Food on grill |
+| Hourglass | | 48 Bells | Sand color |
+| Humidifier | | 160 Bells | Body color |
+| Hunter's Hive | | 1,200 Bells | Grade |
+| Hydrangea Bed | | 248 Bells | Flower color |
+| Imperial Chair | | 160 Bells | Body color |
+| Imperial Pot | | 160 Bells | Menu |
+| Inkopolis Chair | | 1,200 Bells | Design color |
+| Iron Garden Chair | | 160 Bells | Body color |
+| Iron Garden Table | | 160 Bells | Body color |
+| Ironing Set | | 140 Bells | | Blanket
+| Item Box | | 1,200 Bells | Body color |
+| Ivy Partition | | 320 Bells | Body color |
+| Jewelry Case | | 1,200 Bells | Box color |
+| Juicy-Apple Clock | | 120 Bells | Apple color |
+| Juicy-Apple TV | | 160 Bells | Apple color |
+| Kick Scooter | | 160 Bells | Body color |
+| Kiddie Bed | | 210 Bells | Frame | Bedding
+| Kiddie Bookcase | | 180 Bells | Body color |
+| Kiddie Bureau | | 220 Bells | Body color |
+| Kiddie Chair | | 140 Bells | Body color | Cushion
+| Kiddie Clock | | 148 Bells | Body color |
+| Kiddie Couch | | 220 Bells | Body color |
+| Kiddie Dresser | | 215 Bells | Body color |
+| Kiddie Meal | | 160 Bells | Menu |
+| Kiddie Stereo | | 190 Bells | Body color |
+| Kiddie Table | | 220 Bells | Body color | Tablecloth
+| Kiddie Wall Clock | | 180 Bells | Body color |
+| Kiddie Wardrobe | | 218 Bells | Body color |
+| King | | 800 Bells | Piece color |
+| Kiwi Stool | | 150 Bells | Kiwi color |
+| Knight | | 280 Bells | Piece color |
+| Kokeshi Doll | | 80 Bells | Kokeshidoll face |
+| Kotatsu | | 120 Bells | Blanket |
+| Laptop | | 200 Bells | Laptop color |
+| Large Alpine Table | | 240 Bells | Woodgrain color | Fabric
+| Lava Lamp | | 180 Bells | Light color |
+| Lawn Chair | | 118 Bells | Vinyl color |
+| Lectern with Mic | | 160 Bells | Body color |
+| Lecture-Hall Bench | | 320 Bells | Body color |
+| Lecture-Hall Desk | | 320 Bells | Body color |
+| LED Display | | 300 Bells | | Screen
+| Left Splatfest Sign | | 1,200 Bells | Ink color | Team
+| Lefty Desk | | 124 Bells | Chair color |
+| Life Preserver | | 125 Bells | Lifering design |
+| Life Ring | | 100 Bells | Lifering design |
+| Lily Record Player | | 248 Bells | Flower color |
+| Locker Stack | | 160 Bells | Color |
+| Loom | | 300 Bells | | Textile fabric
+| Lotus Lamp | | 160 Bells | Flower color |
+| Lovely Armoire | | 224 Bells | Body color |
+| Lovely Bed | | 200 Bells | Frame | Bedding
+| Lovely Chair | | 160 Bells | Body color |
+| Lovely Dresser | | 216 Bells | Body color |
+| Lovely End Table | | 180 Bells | Body color | Tablecloth
+| Lovely Kitchen | | 228 Bells | Body color |
+| Lovely Lamp | | 160 Bells | Body color | Lamp shade
+| Lovely Love Seat | | 200 Bells | Body color | Set of cushions
+| Lovely Table | | 180 Bells | Body color | Tablecloth
+| Lovely Vanity | | 220 Bells | Body color |
+| Lovely Wall Clock | | 196 Bells | Body color |
+| Lunch Box | | 160 Bells | Menu |
+| Lunch Pack | | 160 Bells | Box color |
+| Lunch Tray | | 80 Bells | Menu |
+| Mama Bear | | 160 Bells | Cloth |
+| Mama Polar Bear | | 180 Bells | | Shirt
+| Marshmallow Chair | | 120 Bells | Cushion |
+| Matryoshka | | 392 Bells | Style |
+| Meeting-Room Chair | | 160 Bells | Chair color |
+| Meeting-Room Table | | 320 Bells | Countertop color |
+| Menu Chalkboard | | 160 Bells | Presentation |
+| Merchandise Table | | 320 Bells | Body color |
+| Metal Flagpole | | 600 Bells | | Flag
+| Metal Guitar | | 180 Bells | | Body color
+| Metal-Rim Table | | 160 Bells | Countertop color |
+| Milk Carton | | 160 Bells | Drink |
+| Mini Dharma | | 80 Bells | Body color |
+| Minimalist Bed | | 100 Bells | Body color |
+| Minimalist Chair | | 200 Bells | Body color |
+| Minimalist Clock | | 350 Bells | Clockface color |
+| Minimalist Dresser | | 250 Bells | Body color |
+| Minimalist Lamp | | 100 Bells | Lamp shade |
+| Minimalist Minitable | | 250 Bells | Body color |
+| Minimalist Ottoman | | 150 Bells | Body color |
+| Minimalist Sofa | | 150 Bells | Body color |
+| Minimalist Table | | 200 Bells | Body color |
+| Minimalist Vanity | | 300 Bells | Body color |
+| Minimalist Wardrobe | | 300 Bells | Body color |
+| Mobile | | 120 Bells | Hanging object |
+| Modern Bed | | 232 Bells | Frame | Bedding
+| Modern Cabinet | | 258 Bells | Body color |
+| Modern Chair | | 150 Bells | Body color |
+| Modern Desk | | 248 Bells | Body color |
+| Modern Dresser | | 225 Bells | Body color |
+| Modern End Table | | 190 Bells | Body color |
+| Modern Lamp | | 140 Bells | Body color | Lamp shade
+| Modern Sofa | | 262 Bells | Body color |
+| Modern Table | | 180 Bells | Body color |
+| Modern Wall Clock | | 200 Bells | Body color |
+| Modern Wardrobe | | 256 Bells | Body color |
+| Modern Wood Bed | | 168 Bells | Wood pattern | Futon cover
+| Modern Wood Chair | | 120 Bells | Wood pattern |
+| Modern Wood Chest | | 148 Bells | Wood pattern |
+| Modern Wood Clock | | 140 Bells | Wood pattern |
+| Modern Wood Closet | | 160 Bells | Wood pattern |
+| Modern Wood Lamp | | 168 Bells | Wood pattern |
+| Modern Wood Shelf | | 184 Bells | Wood pattern |
+| Modern Wood Sofa | | 160 Bells | Wood pattern |
+| Modern Wood Stool | | 148 Bells | Wood pattern |
+| Modern Wood Table | | 198 Bells | Wood pattern |
+| Modern Wood TV | | 180 Bells | Wood pattern |
+| Money Box | | 160 Bells | Body color |
+| Morning Glory | | 160 Bells | Flower color |
+| Mountain Bike | | 338 Bells | Frame |
+| Mug | | 160 Bells | Beverage | Mug design
+| Museum Chair | | 300 Bells | Cushion color |
+| Museum Mat | | 1,200 Bells | Mat design |
+| Narrow Clock | | 2,376 Bells | Body color |
+| Natural Bench | | 380 Bells | Sofa color |
+| Natural Chair | | 320 Bells | Sofa color |
+| Natural Lamp | | 360 Bells | Shade color |
+| Natural Low Table | | 340 Bells | Body color |
+| Natural Table | | 480 Bells | Body color |
+| New Nintendo 3DS | | 1,728 Bells | System color | Cover plate
+| New Nintendo 3DS XL | | 2,030 Bells | System color |
+| Nine Lamp | | 900 Bells | Number color |
+| Nintendo DSi Bench | | 1,200 Bells | Body color |
+| Notebook Bed | | 2,376 Bells | Cover color |
+| Notebook Wardrobe | | 2,376 Bells | Cover color |
+| Office Clock | | 160 Bells | Border color |
+| Oil Barrel | | 80 Bells | Oilbarrel color |
+| One Lamp | | 100 Bells | Number color |
+| Otomon Egg | | 1,200 Bells | Type of egg |
+| Outdoor Sign | | 160 Bells | | Signboard
+| Oval Clock | | 80 Bells | Coloring |
+| Pansy Table | | 240 Bells | Flower color |
+| Papa Bear | | 220 Bells | Cloth |
+| Paper Wall Lamp | | 80 Bells | | Design
+| Pasta | | 160 Bells | Menu |
+| Pastel Low Table | | 320 Bells | Countertop color |
+| Patchwork Chair | | 160 Bells | Cloth |
+| Patchwork Dresser | | 180 Bells | Cloth |
+| Patchwork Lamp | | 148 Bells | Cloth |
+| Patchwork Sofa | | 180 Bells | Cloth |
+| Patchwork Table | | 200 Bells | Cloth |
+| Pawn | | 110 Bells | Piece color |
+| Pen-Case Chair | | 2,376 Bells | Body color |
+| Pickle Jar | | 80 Bells | Stuff inside |
+| Picnic Table | | 139 Bells | | Napkin
+| Piggy Bank | | 448 Bells | Pig type |
+| Pine Table | | 228 Bells | | Table mat
+| Pipe Stool | | 100 Bells | Pipe | Seat
+| Whole Pizza | | 160 Bells | Style |
+| Plant Partition | | 320 Bells | Body color |
+| Plastic Canister | | 160 Bells | Body color |
+| Plate Armor | | 640 Bells | Armor color |
+| Polka-Dot Bed | | 240 Bells | Frame | Bedding
+| Polka-Dot Chair | | 240 Bells | Body color | Cushion
+| Polka-Dot Clock | | 240 Bells | Frame | Clock face
+| Polka-Dot Closet | | 240 Bells | Body color | Door
+| Polka-Dot Dresser | | 240 Bells | Body color | Cloth and drawer
+| Polka-Dot Lamp | | 240 Bells | Body color | Lamp shade
+| Polka-Dot Low Table | | 240 Bells | Body color | Tablecloth
+| Polka-Dot Sofa | | 240 Bells | Body color | Set of cushions
+| Polka-Dot Stool | | 240 Bells | Body color | Cushion
+| Polka-Dot Table | | 240 Bells | Body color | Interior cloth
+| Polka-Dot TV | | 240 Bells | Body color |
+| Poogie | | 1,200 Bells | Outfit |
+| Popcorn | | 160 Bells | Menu |
+| Poster Stand | | 250 Bells | | Poster
+| Potty | | 120 Bells | Body color |
+| Queen | | 800 Bells | Piece color |
+| Raccoon Figurine | | 200 Bells | Raccoon color |
+| Ramen | | 160 Bells | Menu |
+| Ranch Armchair | | 200 Bells | Wood color |
+| Ranch Bed | | 230 Bells | Frame | Bedding
+| Ranch Bookcase | | 200 Bells | Wood color |
+| Ranch Chair | | 140 Bells | Wood color |
+| Ranch Couch | | 240 Bells | Wood color |
+| Ranch Dresser | | 272 Bells | Wood color |
+| Ranch Hutch | | 256 Bells | Wood color |
+| Ranch Table | | 170 Bells | Wood color |
+| Ranch Tea Table | | 180 Bells | Wood color | Cloth
+| Ranch Wall Rack | | 240 Bells | Wood color |
+| Ranch Wardrobe | | 305 Bells | Wood color |
+| Reception Counter | | 320 Bells | Body color |
+| Reception Window | | 320 Bells | Body color |
+| Record Box | | 160 Bells | | Box
+| Red Cash Register | | 240 Bells | Body color |
+| Regal Armoire | | 382 Bells | Body color |
+| Regal Bed | | 312 Bells | Frame |
+| Regal Bookcase | | 312 Bells | Body color |
+| Regal Chair | | 210 Bells | Body color |
+| Regal Clock | | 336 Bells | Body color |
+| Regal Dresser | | 352 Bells | Body color |
+| Regal Lamp | | 240 Bells | Body color | Lamp shade
+| Regal Sofa | | 310 Bells | Body color |
+| Regal Table | | 254 Bells | Body color | Tablecloth
+| Regal Vanity | | 320 Bells | Body color |
+| Regal Wall Lamp | | 360 Bells | Body color |
+| Rice Cooker | | 200 Bells | Menu |
+| Right Splatfest Sign | | 1,200 Bells | Ink color | Team
+| Righty Desk | | 124 Bells | Chair color |
+| Ring | | 1,000 Bells | Case color |
+| Ringside Table | | 132 Bells | Table color |
+| Robo-Bed | | 200 Bells | Frame |
+| Robo-Chair | | 160 Bells | Body color |
+| Robo-Clock | | 140 Bells | Body color |
+| Robo-Closet | | 240 Bells | Body color |
+| Robo-Dresser | | 256 Bells | Body color |
+| Robo-Lamp | | 180 Bells | Body color |
+| Robo-Sofa | | 200 Bells | Body color |
+| Robo-Stereo | | 220 Bells | Body color |
+| Robo-Table | | 220 Bells | Body color |
+| Robo-TV | | 236 Bells | Body color |
+| Robo-Wall Clock | | 200 Bells | Body color |
+| Rock Guitar | | 180 Bells | | Body color
+| Rococo Bed | | 352 Bells | Body color |
+| Rococo Candlestick | | 312 Bells | Body color |
+| Rococo Chair | | 310 Bells | Body color |
+| Rococo Clock | | 336 Bells | Body color |
+| Rococo Dresser | | 254 Bells | Body color |
+| Rococo Lamp | | 320 Bells | Body color |
+| Rococo Shelf | | 382 Bells | Body color |
+| Rococo Sofa | | 210 Bells | Body color |
+| Rococo Table | | 360 Bells | Body color |
+| Rococo Vanity | | 312 Bells | Body color |
+| Rococo Wardrobe | | 240 Bells | Body color |
+| Rolling Suitcase | | 100 Bells | Body color |
+| Rook | | 280 Bells | Piece color |
+| Rose Sofa | | 240 Bells | Flower color |
+| Round Clock | | 96 Bells | Body color |
+| Round Cushion | | 160 Bells | Pattern color |
+| Round Electric Sign | | 180 Bells | | Signboard
+| Round Pillow | | 160 Bells | Body color |
+| Round-Cloth Table | | 160 Bells | Top cloth | Cloth underneath
+| Rupee | | 1,200 Bells | Value |
+| Salon Chair | | 240 Bells | Cushion color |
+| Sample Case | | 160 Bells | Body color |
+| Scattered Papers | | 100 Bells | | Paper
+| Scooter | | 400 Bells | Body color |
+| Serving Cart | | 160 Bells | Body color |
+| Set Lunch | | 160 Bells | Menu |
+| Seven Lamp | | 700 Bells | Number color |
+| Shaved Ice | | 160 Bells | Menu |
+| Shogi Piece | | 120 Bells | Piece type |
+| Shop Mat | | 1,200 Bells | Mat design |
+| Simple Armchair | | 180 Bells | Sofa color |
+| Simple Kettle | | 120 Bells | Kettle color |
+| Simple Love Seat | | 205 Bells | Sofa color |
+| Simple Panel | | 160 Bells | Border color | Fabric
+| Single Rose | | 160 Bells | Rose color |
+| Six Lamp | | 600 Bells | Number color |
+| Skateboard Rack | | 160 Bells | Board type |
+| Slalom Gate | | 240 Bells | Flag color |
+| Sleek Bed | | 164 Bells | Leather color |
+| Sleek Chair | | 140 Bells | Leather color |
+| Sleek Clock | | 158 Bells | Leather color |
+| Sleek Closet | | 180 Bells | Leather color |
+| Sleek Dresser | | 160 Bells | Leather color |
+| Sleek Lamp | | 168 Bells | Leather color |
+| Sleek Side Table | | 190 Bells | Leather color |
+| Sleek Sideboard | | 180 Bells | Leather color |
+| Sleek Sofa | | 160 Bells | Leather color |
+| Sleek Stereo | | 168 Bells | Leather color |
+| Sleek Table | | 160 Bells | Leather color |
+| Slide Puzzle | | 80 Bells | | Puzzle picture
+| Slipper Rack | | 160 Bells | Slippers |
+| Sloppy Bed | | 52 Bells | | Comforter
+| Sloppy Chair | | 40 Bells | | Scarf
+| Sloppy Closet | | 52 Bells | | Scarf
+| Sloppy Dresser | | 50 Bells | | Tshirt
+| Sloppy Lamp | | 40 Bells | | Lamp shade
+| Sloppy Sofa | | 60 Bells | | Tshirt
+| Sloppy Table | | 54 Bells | | Tablecloth
+| Small LED Display | | 250 Bells | | Screen
+| Small Spotlight | | 140 Bells | Light color |
+| Snare Drum | | 320 Bells | Shell color |
+| Snowboard | | 140 Bells | Body color |
+| Soft-Serve Lamp | | 112 Bells | Icecream color |
+| Splatoon Spawn Point | | 1,200 Bells | Ink color |
+| Splattershot | | 1,200 Bells | Ink color |
+| Sports Car | | 1,600 Bells | Theme color |
+| Square Minitable | | 160 Bells | Countertop color |
+| Squid Bumper | | 1,200 Bells | Body color |
+| Stack of Books | | 160 Bells | Collection |
+| Stack of Clothes | | 160 Bells | Bottom clothing | Clothing on top
+| Stacked Magazines | | 160 Bells | | Front cover
+| Stained Glass | | 120 Bells | Exterior pattern | Interior pattern
+| Stained-Glass Lamp | | 240 Bells | Lamp shade |
+| Standing TV | | 600 Bells | Body color |
+| Stewpot | | 96 Bells | Menu |
+| Sticker Tape Liner | | 2,376 Bells | Body color |
+| Store Shelf | | 160 Bells | Body color |
+| Stripe Bathroom Sink | | 202 Bells | Body color |
+| Stripe Bed | | 202 Bells | Body color | Comforter
+| Stripe Chair | | 202 Bells | Body color |
+| Stripe Clock | | 202 Bells | Body color |
+| Stripe Closet | | 202 Bells | Body color |
+| Stripe Dresser | | 202 Bells | Stripes color |
+| Stripe Lamp | | 202 Bells | Body color | Lamp shade
+| Stripe Shelf | | 202 Bells | Body color |
+| Stripe Sofa | | 202 Bells | Body color |
+| Stripe Table | | 202 Bells | Body color |
+| Stripe TV | | 202 Bells | Body color |
+| Stroller | | 196 Bells | Stroller color |
+| Super Toilet | | 198 Bells | Coloring |
+| Surfboard | | 140 Bells | Body design |
+| Sushi Menu | | 300 Bells | Menu border |
+| Table with Cloth | | 480 Bells | | Tablecloth
+| Tall Display Case | | 250 Bells | Pedestal | Painting
+| Tangerine Chair | | 130 Bells | Type of fruit |
+| Tart | | 160 Bells | Flavor |
+| Tennis Racket | | 160 Bells | Body color |
+| Teppanyaki Grill | | 160 Bells | Menu |
+| Theater Seat | | 160 Bells | Chair color |
+| Three Lamp | | 300 Bells | Number color |
+| Throne | | 800 Bells | Seat color |
+| Tile Screen | | 320 Bells | Tile color |
+| Toaster | | 72 Bells | Toast design |
+| Toilet | | 180 Bells | Coloring |
+| Toolbox | | 160 Bells | Body color |
+| Toy Camera | | 96 Bells | Camera color |
+| Tractor | | 560 Bells | Body color |
+| Train Seat | | 320 Bells | Seat color |
+| Trash Bags | | 60 Bells | Bag color |
+| Trellis | | 320 Bells | Flower color |
+| Trunk | | 100 Bells | | Trunk color
+| Tulip Dresser | | 220 Bells | Flower color |
+| Two Lamp | | 200 Bells | Number color |
+| Unicycle | | 160 Bells | Body color |
+| Violet Screen | | 238 Bells | Flower color |
+| Waiting-Room Bench | | 320 Bells | Chair color |
+| Warming Buffet | | 280 Bells | Menu |
+| Water Pot | | 160 Bells | Body color |
+| Watermelon Chair | | 130 Bells | Melon color |
+| Watermelon Table | | 180 Bells | Melon color |
+| Wet-Road Sign | | 85 Bells | Sign type |
+| Whirlpool Bath | | 350 Bells | Water |
+| White Office Desk | | 320 Bells | Body color |
+| White Pot | | 120 Bells | Design |
+| Whiteboard | | 180 Bells | Marker writing |
+| Wii U Console | | 3,240 Bells | Coloring |
+| Wobbelina | | 70 Bells | Body color |
+| Wood Display Stand | | 160 Bells | Body color |
+| Wooden Counter | | 320 Bells | Body color | Display
+| Wooden Stool | | 100 Bells | | Seat
+| World Map | | 120 Bells | Map type |
+| Writing Chair | | 100 Bells | | Seat material
+| Zen Backpack | | 160 Bells | Body color |
+| Zen Chair | | 160 Bells | Chair color | Cushion color
+| Zen Cushion | | 160 Bells | | Fabric
+| Zen Tea Set | | 160 Bells | Tea snack |
+| Zero Lamp | | 1,000 Bells | Number color |
+
+Includes data sourced from the Data Spreadsheet for Animal Crossing: New Leaf, compiled by TimeSword3D, AlexBot2004, AlgebraManiacABC, Chubby Bub, Cuyler, HylianAngel, Kalina70, PanchamBro, SuperHamster, and vmario.
+
+### In New Horizons
+
+Bold italics indicate a part of the furniture that can be customized by the player.
+
+Customizable furniture in Animal Crossing: New Horizons
+| Item | Image | Customization requirements | Body part | Pattern
+| Artful bed | | 7 customization kits Cyrus: 5,200 Bells | Frame | Bedding
+| Artful chair | | 5 customization kits Cyrus: 3,800 Bells | Frame | Seat
+| Artful screen | | 3 customization kits Cyrus: 2,400 Bells | Frame | Screen
+| Baby bed | | 2 customization kits Cyrus: 1,700 Bells | Frame | Blanket
+| Baby chair | | 1 customization kit Cyrus: 1,000 Bells | Frame | Cushion
+| Bathroom stall | | 4 customization kits Cyrus: 3,100 Bells | Color | Side/Back
+| Beach chairs with parasol | | 2 customization kits Cyrus: 1,700 Bells | Chair color | Parasol color
+| Beach towel | | 1 customization kit Cyrus: 1,000 Bells | | Towel
+| Bistro table | | 5 customization kits Cyrus: 3,800 Bells | Table color | Parasol color
+| Blue corner | | 3 customization kits Cyrus: 2,400 Bells | | Ring curtain
+| Bunk bed | | 2 customization kits Cyrus: 1,700 Bells | Frame | Bedding
+| Castle tower | | 13 customization kits Cyrus: 10,400 Bells | Variation | Emblem
+| Castle wall | | 7 customization kits Cyrus: 5,200 Bells | Variation | Emblem
+| Changing room | | 2 customization kits Cyrus: 1,700 Bells | Frame | Curtain
+| Clothesline | | 2 customization kits Cyrus: 1,700 Bells | | Drying shirt
+| Clothesline pole | | 1 customization kit Cyrus: 1,000 Bells | Color | Drying shirt
+| Copy machine | | 3 customization kits Cyrus: 2,400 Bells | Color | Printed paper
+| Corner clothing rack | | 3 customization kits Cyrus: 2,400 Bells | Color | Displayed clothing
+| Curtain partition | | 1 customization kit Cyrus: 1,000 Bells | Frame | Curtains
+| Digital scale | | 1 customization kit Cyrus: 1,000 Bells | Frame | Base pattern
+| Director's chair | | 1 customization kit Cyrus: 1,000 Bells | Frame | Fabric
+| DJ's turntable | | 4 customization kits Cyrus: 3,100 Bells | Frame | Flag
+| Donut stool | | 1 customization kit Cyrus: 1,000 Bells | Frame | Seat design
+| Dress mannequin | | 2 customization kits Cyrus: 1,700 Bells | Color | Dress color
+| Drink machine | | 7 customization kits Cyrus: 5,200 Bells | Color | Advertisement panel
+| Drum set | | 2 customization kits Cyrus: 1,700 Bells | Color | Bass drum head
+| Effects rack | | 3 customization kits Cyrus: 2,400 Bells | Color | Sticker area
+| Electric guitar | | 7 customization kits Cyrus: 5,200 Bells | Color | Sticker area
+| Elegant bed | | 7 customization kits Cyrus: 5,200 Bells | Frame | Duvet cover
+| Elegant chair | | 7 customization kits Cyrus: 5,200 Bells | Frame | Fabric
+| Elegant console table | | 7 customization kits Cyrus: 5,200 Bells | Color | Cloth
+| Elegant dresser | | 7 customization kits Cyrus: 5,200 Bells | Color | Cloth
+| Elegant sofa | | 7 customization kits Cyrus: 5,200 Bells | Frame | Fabric
+| Examination-room desk | | 2 customization kits Cyrus: 1,700 Bells | Variation | Radiogram
+| Fence | | 1 customization kit Cyrus: 1,000 Bells | Color | Sign
+| Floor lamp | | 1 customization kit Cyrus: 1,000 Bells | Stand color | Lampshade
+| Floor seat | | 1 customization kit Cyrus: 1,000 Bells | Frame | Cushion
+| Futon | | 1 customization kit Cyrus: 1,000 Bells | | Bedding
+| Game-show stand | | 2 customization kits Cyrus: 1,700 Bells | Color | Answer
+| Giant teddy bear | | 8 customization kits Cyrus: 6,400 Bells | Design | Ribbon
+| Hammock | | 1 customization kit Cyrus: 1,000 Bells | Frame | Cloth
+| High chair | | 1 customization kit Cyrus: 1,000 Bells | Base color | Fabric
+| Horizontal organizer | | 1 customization kit Cyrus: 1,000 Bells | Color | Stored-item design
+| Inspection equipment | | 4 customization kits Cyrus: 3,100 Bells | Color | Monitor
+| Iron hanger stand | | 4 customization kits Cyrus: 3,100 Bells | Color | Shawl
+| Ironing board | | 1 customization kit Cyrus: 1,000 Bells | | Ironing board
+| Ironwood bed | | 8 customization kits Cyrus: 6,400 Bells | Lumber type | Bedding
+| Kimono stand | | 2 customization kits Cyrus: 1,700 Bells | | Kimono
+| Kotatsu | | 2 customization kits Cyrus: 1,700 Bells | | Blanket
+| Large covered round table | | 4 customization kits Cyrus: 3,100 Bells | Top cloth | Undercloth
+| Loft bed with desk | | 3 customization kits Cyrus: 2,400 Bells | Frame | Bedding
+| Log bed | | 6 customization kits Cyrus: 4,500 Bells | Lumber type | Bedding
+| Log chair | | 3 customization kits Cyrus: 2,400 Bells | Lumber type | Cushion
+| Log decorative shelves | | 4 customization kits Cyrus: 3,100 Bells | Lumber type | Mat
+| Log dining table | | 4 customization kits Cyrus: 3,100 Bells | Lumber type | Placemats
+| Log extra-long sofa | | 4 customization kits Cyrus: 3,100 Bells | Lumber type | Cushions
+| Log garden lounge | | 3 customization kits Cyrus: 2,400 Bells | Lumber type | Pillow
+| Log round table | | 4 customization kits Cyrus: 3,100 Bells | Lumber type | Tablecloth
+| Loom | | 5 customization kits Cyrus: 3,800 Bells | | Knitting
+| Low screen | | 1 customization kit Cyrus: 1,000 Bells | Frame | Screen
+| Mama bear | | 1 customization kit Cyrus: 1,000 Bells | Design | Shirt
+| Merchandise table | | 2 customization kits Cyrus: 1,700 Bells | Variation | Curtain
+| Milk can | | 1 customization kit Cyrus: 1,000 Bells | Color | Style
+| Minicar | | 7 customization kits Cyrus: 5,200 Bells | Color | Sticker
+| Neutral corner | | 3 customization kits Cyrus: 2,400 Bells | | Ring curtain
+| Nordic chair | | 3 customization kits Cyrus: 2,400 Bells | Frame | Fabric
+| Nordic low table | | 3 customization kits Cyrus: 2,400 Bells | Color | Fabric
+| Nordic lowboard | | 4 customization kits Cyrus: 3,100 Bells | Color | Fabric
+| Nordic shelves | | 6 customization kits Cyrus: 4,500 Bells | Color | Fabric
+| Nordic sofa | | 5 customization kits Cyrus: 3,800 Bells | Frame | Fabric
+| Nordic table | | 6 customization kits Cyrus: 4,500 Bells | Color | Fabric
+| Open wooden shelves | | 3 customization kits Cyrus: 2,400 Bells | Paint color | Framed photo
+| Outdoor bench | | 1 customization kit Cyrus: 1,000 Bells | Frame | Seat
+| Outdoor folding chair | | 1 customization kit Cyrus: 1,000 Bells | Frame color | Seat color
+| Outdoor table | | 1 customization kit Cyrus: 1,000 Bells | Frame | Table
+| Papa bear | | 3 customization kits Cyrus: 2,400 Bells | Design | Ribbon
+| Paper lantern | | 1 customization kit Cyrus: 1,000 Bells | Frame | Paper
+| Pet bed | | 1 customization kit Cyrus: 1,000 Bells | Color | Cushion
+| Pile of zen cushions | | 2 customization kits Cyrus: 1,700 Bells | | Upholstery
+| Plain wooden shop sign | | 2 customization kits Cyrus: 1,700 Bells | Color | Flier
+| Plastic bench | | 7 customization kits Cyrus: 5,200 Bells | Color | Backboard logo
+| Plastic clothing organizer | | 1 customization kit Cyrus: 1,000 Bells | Color | Stored items
+| Poolside bed | | 2 customization kits Cyrus: 1,700 Bells | Frame | Bed mat
+| Poster stand | | 1 customization kit Cyrus: 1,000 Bells | Color | Poster
+| Ranch bed | | 4 customization kits Cyrus: 3,100 Bells | Frame | Comforter
+| Ranch lowboard | | 1 customization kit Cyrus: 1,000 Bells | Color | Cloth
+| Ranch tea table | | 2 customization kits Cyrus: 1,700 Bells | Color | Cloth
+| Reception counter | | 2 customization kits Cyrus: 1,700 Bells | Color | Paper under the counter
+| Red corner | | 3 customization kits Cyrus: 2,400 Bells | | Ring curtain
+| Refrigerator | | 2 customization kits Cyrus: 1,700 Bells | Color | Sticker area
+| Retro gas pump | | 1 customization kit Cyrus: 1,000 Bells | Color | Lamp
+| Retro transportation stop | | 4 customization kits Cyrus: 3,100 Bells | Color | Advertisement
+| Rock guitar | | 2 customization kits Cyrus: 1,700 Bells | Color | Sticker area
+| Rolling suitcase | | 4 customization kits Cyrus: 3,100 Bells | Color | Sticker area
+| Safety barrier | | 1 customization kit Cyrus: 1,000 Bells | Frame | Board
+| Scattered papers | | 2 customization kits Cyrus: 1,700 Bells | | Writing
+| Scooter | | 5 customization kits Cyrus: 3,800 Bells | Color | Sticker
+| Shopping cart | | 3 customization kits Cyrus: 2,400 Bells | | Handle color
+| Short simple panel | | 1 customization kit Cyrus: 1,000 Bells | Frame | Panel
+| Simple bed | | 1 customization kit Cyrus: 1,000 Bells | Frame | Pillow and mattress color
+| Simple chair | | 1 customization kit Cyrus: 1,000 Bells | Frame | Cushion color
+| Simple panel | | 1 customization kit Cyrus: 1,000 Bells | Frame | Panel
+| Simple small dresser | | 1 customization kit Cyrus: 1,000 Bells | Color | Cloth
+| Simple sofa | | 1 customization kit Cyrus: 1,000 Bells | Color | Fabric color
+| Simple stool | | 1 customization kit Cyrus: 1,000 Bells | | Fabric color
+| Simple table | | 1 customization kit Cyrus: 1,000 Bells | Color | Cloth
+| Sloppy bed | | 1 customization kit Cyrus: 1,000 Bells | Frame | Bedding color
+| Sloppy sofa | | 1 customization kit Cyrus: 1,000 Bells | Color | Discarded clothing
+| Sloppy table | | 1 customization kit Cyrus: 1,000 Bells | Color | Discarded magazines
+| Small covered round table | | 2 customization kits Cyrus: 1,700 Bells | Top cloth | Undercloth
+| Small LED display | | 2 customization kits Cyrus: 1,700 Bells | Frame | Display
+| Small mannequin | | 2 customization kits Cyrus: 1,700 Bells | Color | Shirt color
+| Spaceship control panel | | 10 customization kits Cyrus: 8,000 Bells | Light color | Main monitor
+| Splatfest sign center panel | | 1 customization kit Cyrus: 1,000 Bells | | Team
+| Splatfest sign left panel | | 1 customization kit Cyrus: 1,000 Bells | | Team
+| Splatfest sign right panel | | 1 customization kit Cyrus: 1,000 Bells | | Team
+| Stacked fish containers | | 4 customization kits Cyrus: 3,100 Bells | Color | Label
+| Stall | | 3 customization kits Cyrus: 2,400 Bells | Frame | Curtain
+| Standard umbrella stand | | 4 customization kits Cyrus: 3,100 Bells | Color | Favorite umbrella
+| Standing electric sign | | 2 customization kits Cyrus: 1,700 Bells | Frame | Sign design
+| Standing shop sign | | 2 customization kits Cyrus: 1,700 Bells | Frame | Sign design
+| Steel trash can | | 7 customization kits Cyrus: 5,200 Bells | Color | Signage
+| Storage shed | | 7 customization kits Cyrus: 5,200 Bells | Color | Door decoration
+| Storefront | | 3 customization kits Cyrus: 2,400 Bells | Color | Posters
+| Strategic meeting table | | 7 customization kits Cyrus: 5,200 Bells | Light color | Screen
+| Street lamp with banners | | 7 customization kits Cyrus: 5,200 Bells | Color | Banner color
+| Study carrel | | 2 customization kits Cyrus: 1,700 Bells | Color | Posting
+| Study chair | | 1 customization kit Cyrus: 1,000 Bells | Frame | Seat
+| Table with cloth | | 2 customization kits Cyrus: 1,700 Bells | | Tablecloth
+| Tokonoma | | 7 customization kits Cyrus: 5,200 Bells | Color | Hanging scroll
+| Torii | | 7 customization kits Cyrus: 5,200 Bells | Color | Framed item
+| Transit seat | | 4 customization kits Cyrus: 3,100 Bells | Frame | Seat color
+| Tubular shelves | | 7 customization kits Cyrus: 5,200 Bells | Color | Book cover
+| Upright locker | | 2 customization kits Cyrus: 1,700 Bells | Color | Sticker area
+| Upright organizer | | 1 customization kit Cyrus: 1,000 Bells | Color | Stored-item design
+| Utility wagon | | 1 customization kit Cyrus: 1,000 Bells | Frame | Fabric color
+| Vehicle cabin seat | | 3 customization kits Cyrus: 2,400 Bells | Seat color | Headrest cover
+| Vertical banner | | 1 customization kit Cyrus: 1,000 Bells | Pole color | Flag design
+| Vintage TV tray | | 1 customization kit Cyrus: 1,000 Bells | Frame | Tray
+| Wedding welcome board | | 2 customization kits Cyrus: 1,700 Bells | Design | Board
+| Wheelchair | | 1 customization kit Cyrus: 1,000 Bells | | Seat
+| Wide display stand | | 2 customization kits Cyrus: 1,700 Bells | Color | Displayed item
+| Wooden box | | 2 customization kits Cyrus: 1,700 Bells | Paint color | Label
+| Wooden double bed | | 6 customization kits Cyrus: 4,500 Bells | Paint color | Bedding
+| Wooden field sign | | 3 customization kits Cyrus: 2,400 Bells | Sign design | Back design
+| Wooden mini table | | 2 customization kits Cyrus: 1,700 Bells | Paint color | Tablecloth
+| Wooden simple bed | | 4 customization kits Cyrus: 3,100 Bells | Paint color | Bedding
+| Wooden stool | | 2 customization kits Cyrus: 1,700 Bells | Paint color | Seat
+| Wooden table | | 4 customization kits Cyrus: 3,100 Bells | Paint color | Tablecloth
+| Yacht | | 13 customization kits Cyrus: 10,400 Bells | Variation | Logo
+| Yoga mat | | 1 customization kit Cyrus: 1,000 Bells | | Color
+| Zen bench | | 1 customization kit Cyrus: 1,000 Bells | | Cover color
+| Zen cushion | | 1 customization kit Cyrus: 1,000 Bells | | Upholstery
+| Baby bear | | 1 customization kit Cyrus: 1,000 Bells | Design | Shirt
+| Backlit sign | | 3 customization kits Cyrus: 2,400 Bells | Frame | Text
+| Bath bucket | | 1 customization kit Cyrus: 1,000 Bells | Color | Inside design
+| Bottle crate | | 1 customization kit Cyrus: 1,000 Bells | Color | Logo
+| Bottled beverage | | 1 customization kit Cyrus: 1,000 Bells | Beverage color | Label
+| Cartoonist's set | | 1 customization kit Cyrus: 1,000 Bells | Tracing-table color | Manuscript paper
+| Circle cushion | | 1 customization kit Cyrus: 1,000 Bells | | Color
+| Clipboard | | 1 customization kit Cyrus: 1,000 Bells | Color | Paper
+| Cube light | | 1 customization kit Cyrus: 1,000 Bells | | Color
+| Cushion | | 1 customization kit Cyrus: 1,000 Bells | | Cover
+| Cutlery | | 2 customization kits Cyrus: 1,700 Bells | Color | Napkin
+| Cutting board | | 3 customization kits Cyrus: 2,400 Bells | Color | Towel
+| Decorative bottles | | 1 customization kit Cyrus: 1,000 Bells | Color | Label
+| Decorative plate | | 5 customization kits Cyrus: 3,800 Bells | Stand color | Design
+| Desktop computer | | 7 customization kits Cyrus: 5,200 Bells | Color | Screen
+| Dessert carrier | | 1 customization kit Cyrus: 1,000 Bells | | Variation
+| Dispenser | | 1 customization kit Cyrus: 1,000 Bells | Color | Label
+| Document stack | | 2 customization kits Cyrus: 1,700 Bells | | Writing
+| Donation box | | 3 customization kits Cyrus: 2,400 Bells | Color | Label
+| Elegant lamp | | 7 customization kits Cyrus: 5,200 Bells | Stand color | Fabric
+| Fax machine | | 1 customization kit Cyrus: 1,000 Bells | Color | Printout
+| Fish container | | 1 customization kit Cyrus: 1,000 Bells | Color | Label
+| Framed photo | | 1 customization kit Cyrus: 1,000 Bells | Frame | Variation
+| Fresh-food trays | | 1 customization kit Cyrus: 1,000 Bells | Contents | Stickers
+| Glass jar | | 1 customization kit Cyrus: 1,000 Bells | Contents | Label
+| Ironing set | | 1 customization kit Cyrus: 1,000 Bells | | Handkerchief design
+| Laptop | | 7 customization kits Cyrus: 5,200 Bells | Color | Screen
+| Magazine | | 1 customization kit Cyrus: 1,000 Bells | | Feature
+| Magazine rack | | 2 customization kits Cyrus: 1,700 Bells | Color | Magazine
+| Makeup pouch | | 1 customization kit Cyrus: 1,000 Bells | Makeup color | Pouch color
+| Mug | | 1 customization kit Cyrus: 1,000 Bells | Color | Design
+| Painting set | | 1 customization kit Cyrus: 1,000 Bells | Cup color | Drawing paper
+| Popcorn snack set | | 1 customization kit Cyrus: 1,000 Bells | Flavors | Popcorn bucket
+| Professional headphones | | 6 customization kits Cyrus: 4,500 Bells | Color | Logo
+| Record box | | 1 customization kit Cyrus: 1,000 Bells | Color | Sticker
+| Skateboard | | 1 customization kit Cyrus: 1,000 Bells | Color | Sticker
+| Snack | | 1 customization kit Cyrus: 1,000 Bells | Contents | Packaging color
+| Spray can | | 1 customization kit Cyrus: 1,000 Bells | | Label
+| Stack of clothes | | 1 customization kit Cyrus: 1,000 Bells | | Clothing
+| Stacked bags | | 1 customization kit Cyrus: 1,000 Bells | | Variation
+| Stacked bottle crates | | 2 customization kits Cyrus: 1,700 Bells | Color | Logo
+| Stacked magazines | | 2 customization kits Cyrus: 1,700 Bells | | Genre
+| Sturdy paper bag | | 1 customization kit Cyrus: 1,000 Bells | | Design
+| Table lamp | | 1 customization kit Cyrus: 1,000 Bells | | Lampshade
+| Table setting | | 1 customization kit Cyrus: 1,000 Bells | Tableware | Placemat
+| Tablet device | | 4 customization kits Cyrus: 3,100 Bells | Color | Screen
+| Tabletop POP display | | 1 customization kit Cyrus: 1,000 Bells | | POP design
+| Tea set | | 1 customization kit Cyrus: 1,000 Bells | China color | Mat color
+| Toothbrush-and-cup set | | 1 customization kit Cyrus: 1,000 Bells | Cup color | Cup design
+| Tubular magazine rack | | 4 customization kits Cyrus: 3,100 Bells | Color | Magazine
+| Unfinished puzzle | | 1 customization kit Cyrus: 1,000 Bells | | Puzzle image
+| Unfolded reference sheet | | 1 customization kit Cyrus: 1,000 Bells | | Content
+| Wooden music box | | 3 customization kits Cyrus: 2,400 Bells | Paint color | Lid design
+| Autograph cards | | 1 customization kit Cyrus: 1,000 Bells | Variation | Signature
+| Bulletin board | | 1 customization kit Cyrus: 1,000 Bells | Style | Displayed image
+| Corkboard | | 1 customization kit Cyrus: 1,000 Bells | Frame | Favorite card
+| Diner neon clock | | 1 customization kit Cyrus: 1,000 Bells | Frame | Clock face
+| Fancy frame | | 7 customization kits Cyrus: 5,200 Bells | Frame | Art genre
+| Framed poster | | 1 customization kit Cyrus: 1,000 Bells | Frame | Poster design
+| Glow-in-the-dark stickers | | 2 customization kits Cyrus: 1,700 Bells | | Variation
+| Hanging scroll | | 7 customization kits Cyrus: 5,200 Bells | Color | Design
+| Light-bulb sign | | 1 customization kit Cyrus: 1,000 Bells | | Variation
+| Wall-mounted bookshelf | | 4 customization kits Cyrus: 3,100 Bells | Color | Feature
+| Wall-mounted LED display | | 3 customization kits Cyrus: 2,400 Bells | | Display
+| Drapery | | 1 customization kit Cyrus: 1,000 Bells | | Color
+| Festival lantern | | 1 customization kit Cyrus: 1,000 Bells | Hanger | Lantern pattern
+| Festival-lantern set | | 4 customization kits Cyrus: 3,100 Bells | Hanger color | Lantern pattern
+| Hanging cube light | | 1 customization kit Cyrus: 1,000 Bells | | Color
+| Hanging guide sign | | 1 customization kit Cyrus: 1,000 Bells | Color | Pictogram
+| Hanging monitor | | 2 customization kits Cyrus: 1,700 Bells | Color | Display
+| Hanging sign | | 1 customization kit Cyrus: 1,000 Bells | | Variation
+| Horizontal split curtains | | 1 customization kit Cyrus: 1,000 Bells | Curtain rod | Curtain design
+| Vertical split curtains | | 1 customization kit Cyrus: 1,000 Bells | Curtain rod | Curtain design
+
+Includes data sourced from the Data Spreadsheet for Animal Crossing New Horizons, compiled and edited by 6480, noizhub, Ricky, chaiinchomp, saberslime, robotic_scarab, mollumisc, sunmarsh, kyrokey, obstinateRixatrix, jackiwi, Zalex, SuperHamster, kait, hyuum, Azarro, Czarcasm, cinnamon_swirlix, astronomyfortwo, Welcius, glowtopia, BriKun, Alyrei, dodocodes.com, StevieCoops, sneeze, Shiny190, TwistedPeach, LavaToaster, capstone, vmario, rocklamp, Alexis, Aeon, and PanchamBro.
+
+## Sharing
+
+The Custom Designs Portal is where designs can be shared in New Horizons.
+
+New Leaf and Happy Home Designer can generate QR codes to share custom designs. To unlock the feature in New Leaf, the player must first befriend Sable who will bring in a new sewing machine that will allow them to create and read QR codes. In Happy Home Designer, the machine is available in the upstairs of Nook's Homes after completing the lesson "Even More Designs" in exchange for 5 Play Coins. QR codes are stored as images on the SD card inserted into the Nintendo 3DS. Normal designs use one QR code, but pro designs are comprised of four separate codes. Once the codes have been scanned, a slot must be selected for the design to be saved to.
+
+New Horizons is backwards compatible with QR codes created for these previous titles via the NookLink service of the Nintendo Switch Online app for iOS and Android (Face-cutout standees can only be imported after an update following the release of the 1.9.0 Free Update). The app can scan valid QR codes, saving up to one design at a time and overwriting any previously scanned design. The player must then select the Download function of the Custom Designs NookPhone app to import the design from the app into the game itself. Imported designs retain the formats used in New Leaf, which have different appearances and dimensions to the changed formats used in New Horizons. Importing a Horned hat pro design from New Leaf is the only way to obtain this style of headwear in New Horizons. Although Happy Home Paradise introduces the ability to apply custom designs directly to a character when remodeling their home, designs that were imported from a Nintendo 3DS title cannot be used.
+
+Designs that are created in New Horizons can be shared after befriending Sable once again. In this game, shared designs do not use QR codes. Instead, they are uploaded to Nintendo's servers via the Custom Designs Portal and can be shared with other players by having them input an alphanumeric code. A Nintendo Switch Online subscription is required for this service. Certain designs uploaded via the Custom Designs Portal can be imported into Animal Crossing: Pocket Camp Complete, which is the only way to obtain designs in that game. However, QR codes from New Leaf and Happy Home Paradise are not supported in Pocket Camp Complete.
+
+In all games, imported designs cannot be modified. The metadata for each design contains the author's name, their town name, and a hidden identifier. Should this metadata somehow match that of another player, the game will treat the design as if it is their own and allow them to modify it.
+
+## Official designs
+
+Main article: List of official designs
+
+Each game in the Animal Crossing series has several designs that have been created by Nintendo. These can be found as the default selection of player-held designs, and a distinct selection are displayed in Able Sisters. Some designs are shown in strategy guides for Animal Crossing, and certain Animal Crossing-e cards can be scanned with an e-Reader to receive exclusive designs. In City Folk, several unique designs were distributed as DLC and were received from Wendell. In New Leaf, many officially-created designs were made available through QR codes on the official website, and others could be directly retrieved from Wendell in Nintendo's official dream towns. In New Horizons some designs have been made available from the official Nintendo design address on the Custom Designs Portal.
+
+## Gallery
+
+### Sprites and models
+
+Animal Crossing
+
+Animal Crossing (Game Boy Advance)
+
+Animal Crossing: Wild World
+
+NookLink icon
+
+NookLink icon (transparent)
+
+### Screenshots
+
+Animal Crossing
+
+Animal Crossing
+
+Animal Crossing (Game Boy Advance)
+
+Animal Crossing (Game Boy Advance)
+
+Animal Crossing: Wild World
+
+Animal Crossing: Wild World
+
+Animal Crossing: Wild World (pre-release)
+
+Animal Crossing: Wild World (pre-release)
+
+Animal Crossing: City Folk
+
+Animal Crossing: New Leaf
+
+Animal Crossing: New Leaf
+
+Animal Crossing: New Leaf
+
+Animal Crossing: New Horizons
+
+Animal Crossing: New Horizons
+| Fashion
+
+| Clothing | Clothing; Tops; Bottoms; Dress-up; Headwear/Accessories; Socks/Shoes; Shoes; Bags; Umbrellas; Wet suits |
+| Concepts | Design; Official designs; Look; Hairstyle; Mannequin; Mii mask; Tailors ticket
+| Merchants | Able Sisters; To Go; GracieGrace; Kicks; Shampoodle; Tom Nook's store
+| Designers | Gracie; Harriet; Kicks; Label; Mabel; Sable
+| Navigational lists
+| By game | First generation; In Doubutsu no Mori; In Doubutsu no Mori+; In Animal Crossing/Doubutsu no Mori e+; In Dòngwù Sēnlín; In Wild World; In City Folk; In New Leaf; In Pocket Camp; In New Horizons; Tops; Bottoms; Dress-Up; Headwear; Shoes; Socks; Accessories; Bags; Umbrellas
+| Category • Project
+| Gameplay elements
+
+| Player | Player; Mayor; Catalog; Catch quotes; Hairstyle; Passport; Pockets; Photo; Reaction; Reputation; Resident Representative; Skin tone; Tool; Town Pass Card |
+| Town | Town/island; Hemisphere; Amenities; Animal tracks; Rebuild the town; Acres; Objects; Public works projects; Town fund; Town initiative; Town ordinance; Lost and found; Group
+| Life | House; Happy Home Academy; Balloon; Event; Fêng shui; Home loan; Letter; Luck; NookPhone; Savings
+| Activities | Badges; Bug catching; Constellation; Designing; Fishing; Mystery Island Tour; Stalk Market; Swimming; Tour (Tortimer Island)
+| Character AI | Villager; Starting villager; Special character; Catchphrase; Compatibility; Conversation; Drama; Friendship; Hobbies; Nickname; Personality; Scrapbook Memory; Star sign
+| Minigames | NES games; Doubutsu no Mori e+: Doubutsu-tachi to Asobou!; Desert Island Escape; Animal Crossing Puzzle League
+| Currencies | Bells; Caps; Leaf Tickets; Leaf Tokens; Hotel Tickets; Medals; MEOW Coupons; Nook Miles; Play Coins; Poki; Vouchers
+| Vehicles | Bus; Camper; RV; Taxi; Train; Transportation
+| Cheating | Cheating device; Glitch; Gameplay modification; Seeds; Time travel
+| Other | Fourth Wall; NookLink; QR code; Reset; Secret Code; Transfer
+| Multiplayer • Situations • Category
+- ↑ Official name in New Horizons
+- ↑ Official name in New Horizons
+
+Retrieved from "https://nookipedia.com/w/index.php?title=Design&oldid=1225686"

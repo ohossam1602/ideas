@@ -1,0 +1,88 @@
+     ?  og:image  ->  https://dodo.ac/np/static/wikilogo.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:DIY_Recipe_NH_Icon.png
+    96  -  ->  https://dodo.ac/np/images/2/2d/DIY_Recipe_NH_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Cooking_Recipe_NH_Icon.png
+    96  -  ->  https://dodo.ac/np/images/e/eb/Cooking_Recipe_NH_Icon.png
+    18  -  ->  https://dodo.ac/np/images/c/c5/Hotel_Tickets_NH_Inv_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_DIY_Receiving_a_Recipe.jpg
+   300  -  ->  https://dodo.ac/np/images/5/53/NH_DIY_Receiving_a_Recipe.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Golden_Axe_Recipe_Learned.jpg
+   300  -  ->  https://dodo.ac/np/images/8/81/NH_Golden_Axe_Recipe_Learned.jpg
+   120  Tools  ->  https://dodo.ac/np/images/5/5e/Flimsy_Net_NH_DIY_Icon.png
+   120  Housewares  ->  https://dodo.ac/np/images/6/68/Doghouse_NH_DIY_Icon.png
+   120  Miscellaneous  ->  https://dodo.ac/np/images/4/45/Firewood_NH_DIY_Icon.png
+   120  Wall-mounted  ->  https://dodo.ac/np/images/b/be/Deer_Decoration_NH_DIY_Icon.png
+   120  Ceiling decor  ->  https://dodo.ac/np/images/f/f5/Festival-Lantern_Set_NH_DIY_Icon.png
+   120  Wallpapers/Floors/Rugs  ->  https://dodo.ac/np/images/c/c4/Wooden-Mosaic_Wall_NH_DIY_Icon.png
+   120  Equipment  ->  https://dodo.ac/np/images/9/9b/Traditional_Straw_Coat_NH_DIY_Icon.png
+   120  Savory  ->  https://dodo.ac/np/images/6/65/Grilled_Sea_Bass_with_Herbs_NH_DIY_Icon.png
+   120  Sweet  ->  https://dodo.ac/np/images/3/3d/Cookies_NH_DIY_Icon.png
+   120  Other  ->  https://dodo.ac/np/images/d/dd/Fish_Bait_NH_DIY_Icon.png
+   120  Spring  ->  https://dodo.ac/np/images/5/56/Cherry-Blossom-Trees_Wall_NH_DIY_Icon.png
+   120  Summer  ->  https://dodo.ac/np/images/e/ee/Tropical_Vista_NH_DIY_Icon.png
+   120  Fall  ->  https://dodo.ac/np/images/e/e9/Autumn_Wall_NH_DIY_Icon.png
+   120  Winter  ->  https://dodo.ac/np/images/d/d9/Iceberg_Wall_NH_DIY_Icon.png
+   120  Bunny Day Days vary by year  ->  https://dodo.ac/np/images/a/af/Wobbling_Zipper_Toy_NH_DIY_Icon.png
+   120  Halloween October 1 - 31  ->  https://dodo.ac/np/images/e/e1/Spooky_Lantern_NH_DIY_Icon.png
+   120  Turkey Day Days vary by year  ->  https://dodo.ac/np/images/6/6f/Turkey_Day_Decorations_%28Fall_Harvest%29_NH_DIY_Icon.png
+   120  Toy Day December 15 - January 6  ->  https://dodo.ac/np/images/2/23/Big_Festive_Tree_NH_DIY_Icon.png
+    72  Balloons  ->  https://dodo.ac/np/images/5/5d/Balloon_NL_Artwork.png
+   120  Celeste  ->  https://dodo.ac/np/images/4/4c/Celeste_NH_Character_Icon.png
+   120  Daisy Mae  ->  https://dodo.ac/np/images/f/f8/Daisy_Mae_NH_Character_Icon.png
+   120  Fishing  ->  https://dodo.ac/np/images/9/9e/Fish_Bait_NH_Icon.png
+   120  Jingle  ->  https://dodo.ac/np/images/b/b1/Jingle_NH_Character_Icon.png
+   120  Leif  ->  https://dodo.ac/np/images/2/25/Leif_NH_Character_Icon.png
+   120  Message bottles  ->  https://dodo.ac/np/images/0/0a/Message_Bottle_NH_Inv_Icon.png
+   120  Niko  ->  https://dodo.ac/np/images/2/22/Niko_NH_Character_Icon.png
+   120  Nook Miles Exchange  ->  https://dodo.ac/np/images/1/10/Nook_Miles_NH_Icon.png
+   120  Nook's Cranny  ->  https://dodo.ac/np/images/e/ec/Nook%27s_Cranny_NH_Map_Icon.png
+   120  Pascal  ->  https://dodo.ac/np/images/6/67/Pascal_NH_Character_Icon.png
+   120  Restaurant  ->  https://dodo.ac/np/images/4/43/Restaurant_HHP_Icon.png
+   120  Snowboy  ->  https://dodo.ac/np/images/5/56/Snowperson_Head_NH_Icon.png
+   120  Tom Nook  ->  https://dodo.ac/np/images/6/68/Tom_Nook_NH_Character_Icon.png
+   120  Zipper  ->  https://dodo.ac/np/images/3/3a/Zipper_NH_Character_Icon.png
+   120  Any  ->  https://dodo.ac/np/images/9/9d/Emotion_Greetings_NH_Icon_cropped.png
+   120  Lazy  ->  https://dodo.ac/np/images/1/18/Emotion_Sleepy_NH_Icon_cropped.png
+   120  Jock  ->  https://dodo.ac/np/images/f/fd/Emotion_Pride_NH_Icon_cropped.png
+   120  Cranky  ->  https://dodo.ac/np/images/5/5d/Emotion_Aggravation_NH_Icon_cropped.png
+   120  Smug  ->  https://dodo.ac/np/images/b/bf/Emotion_Smirking_NH_Icon_cropped.png
+   120  Normal  ->  https://dodo.ac/np/images/4/42/Emotion_Happiness_NH_Icon_cropped.png
+   120  Peppy  ->  https://dodo.ac/np/images/b/b6/Emotion_Encouraging_NH_Icon_cropped.png
+   120  Snooty  ->  https://dodo.ac/np/images/d/d1/Emotion_Disagreement_NH_Icon_cropped.png
+   120  Big sister  ->  https://dodo.ac/np/images/3/3f/Emotion_Mischief_NH_Icon_cropped.png
+   120  1.0.0  ->  https://dodo.ac/np/images/0/03/Wooden-Block_Toy_NH_DIY_Icon.png
+   120  1.1.0  ->  https://dodo.ac/np/images/7/75/Bunny_Day_Arch_NH_DIY_Icon.png
+   120  1.2.0  ->  https://dodo.ac/np/images/b/b2/Hedge_NH_DIY_Icon.png
+   120  1.3.0  ->  https://dodo.ac/np/images/9/96/Mermaid_Bed_NH_DIY_Icon.png
+   120  1.4.0  ->  https://dodo.ac/np/images/b/bc/King_Tut_Mask_NH_DIY_Icon.png
+   120  1.5.0  ->  https://dodo.ac/np/images/2/21/Spooky_Carriage_NH_DIY_Icon.png
+   120  1.6.0  ->  https://dodo.ac/np/images/d/d9/Gift_Pile_NH_DIY_Icon.png
+   120  1.7.0  ->  https://dodo.ac/np/images/f/f5/Rainbow_Feather_NH_DIY_Icon.png
+   120  1.8.0  ->  https://dodo.ac/np/images/4/4b/Shamrock_Wand_NH_DIY_Icon.png
+   120  1.11.0  ->  https://dodo.ac/np/images/7/74/Spooky_Tree_NH_DIY_Icon.png
+   120  2.0  ->  https://dodo.ac/np/images/9/98/Pumpkin_Bagel_Sandwich_NH_DIY_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Bridge_Construction_Kit_NH_DIY_Icon.png
+    64  bridge construction kit  ->  https://dodo.ac/np/images/7/71/Bridge_Construction_Kit_NH_DIY_Icon.png
+    15  -  ->  https://dodo.ac/np/images/b/b9/Log_Stakes_%28Dark_Wood%29_NH_Icon.png
+    15  -  ->  https://dodo.ac/np/images/8/82/Clay_NH_Inv_Icon.png
+    15  -  ->  https://dodo.ac/np/images/1/1d/Stone_NH_Inv_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Campsite_Construction_Kit_NH_DIY_Icon.png
+    64  campsite construction kit  ->  https://dodo.ac/np/images/a/a8/Campsite_Construction_Kit_NH_DIY_Icon.png
+    15  -  ->  https://dodo.ac/np/images/d/de/Wood_NH_Inv_Icon.png
+    15  -  ->  https://dodo.ac/np/images/c/cc/Softwood_NH_Inv_Icon.png
+    15  -  ->  https://dodo.ac/np/images/7/76/Hardwood_NH_Inv_Icon.png
+    15  -  ->  https://dodo.ac/np/images/7/72/Iron_Nugget_NH_Inv_Icon.png
+   150  -  ->  https://dodo.ac/np/images/5/52/NH_Logo_English.png
+    20  -  ->  https://dodo.ac/np/images/7/75/Luna_NH_Character_Icon.png
+    20  -  ->  https://dodo.ac/np/images/b/b0/Jack_NH_Character_Icon.png
+    20  -  ->  https://dodo.ac/np/images/3/39/Pav%C3%A9_NH_Character_Icon.png
+    20  -  ->  https://dodo.ac/np/images/1/18/Super_Mushroom_NH_Icon.png
+    20  -  ->  https://dodo.ac/np/images/b/bc/Rilla_NH_Villager_Icon.png
+    20  -  ->  https://dodo.ac/np/images/e/ec/Rover%27s_Photo_%28Natural_Wood%29_NH_Icon.png
+    20  -  ->  https://dodo.ac/np/images/5/5c/Boba_NH_Inv_Icon.png
+    20  -  ->  https://dodo.ac/np/images/3/3b/Brewster_NH_Character_Icon.png
+    20  -  ->  https://dodo.ac/np/images/d/d5/Kapp%27n_%28Hotel%29_NH_Character_Icon.png
+    60  -  ->  https://dodo.ac/np/images/d/dd/Player_1_NH.png
+    88  Creative Commons Attribution-ShareAlike 4.0 International  ->  https://dodo.ac/np/images/cc-by-sa.png
+    88  Powered by MediaWiki  ->  https://dodo.ac/np/images/poweredby_mediawiki.png
+[87 pictures; fetch good ones with: gm add NNN https://nookipedia.com/wiki/DIY_recipe ADDRESS ...]

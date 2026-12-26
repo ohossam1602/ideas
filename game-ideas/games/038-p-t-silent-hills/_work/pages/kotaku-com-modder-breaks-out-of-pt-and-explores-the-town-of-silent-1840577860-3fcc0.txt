@@ -1,0 +1,124 @@
+ADDRESS: https://kotaku.com/modder-breaks-out-of-pt-and-explores-the-town-of-silent-1840577860
+READ ON: 2026-12-25
+
+# Modder Breaks Out Of PT And Explores The Town Of Silent Hill - Kotaku
+
+# Modder Breaks Out Of PT And Explores The Town Of Silent Hill
+
+By Zack Zwiezen Published December 21, 2019 |
+
+𝕏
+
+Copied!
+
+Gif: Lance McDonald (YouTube)
+
+PT is a game that is mostly about exploring the same creepy hallway over and over again. But at the very end, players do get a peek at the outside world and get a small glimpse of the town of Silent Hill. And now a modder has figured out a way to explore this area of the game. And surprisingly this area, only seen for a brief moment at the end of PT, is huge and highly detailed.
+
+Modder Lance McDonald created a video showcasing his exploration of the town. To break out of PT’s hallways, McDonald had to mess with some of the game’s coding.
+
+In PT, the doors in the hallway link the player seamlessly to other maps that each have their own ID code. These maps are usually just more hallways, each one slightly different. This creates the illusion of a never-ending hallway that loops forever. But McDonald changed some of the code to have the first door in the game take the player to the town area seen at the end. This area has its own map ID and is actually rendered in real-time at the end of the game.
+
+Once McDonald had broken out of PT’s hallways, he found the town of Silent Hill. This area is larger than you might expect. Streets go on and on, with each building featuring details that were hand-placed by developers at Kojima Productions.
+
+Much of this content, like parked cars, small plants, and broken fences and trash, is unseen by the player or only seen for a brief moment from far away during the ending cutscene.
+
+Another interesting discovery was found by McDonald when he first broke out of the hallways. This ending area was never meant to be explored by the player, so it lacks any collision. This means the modder just falls through the floor the moment he enters the area. However, you don’t fall forever. Lisa, the evil ghost that haunts you in PT, pops up and kills you, resetting the game. So it seems that the developers created an event in case the player fell out of the map. To to get around this, McDonald modified the game a bit and made the player character float a few inches above the ground at all times, allowing him to explore Silent Hill.
+
+Earlier this year, McDonald also discovered a creepy secret in PT. It turns out Lisa the ghost is following you the whole time you play the game.
+
+## 🕹️ Level up your inbox
+
+Don’t miss the latest reviews, news and tips. Sign up for our free newsletter.
+
+## You May Also Like
+
+## Amazon Is Experimenting With Turning Twitch Into QVC
+
+Twitch has implemented a new Shopping category in the U.S.
+
+By Ash Parrish Published October 6, 2026
+
+## Doom Is The Ultimate Holiday Game
+
+Rip and tear around the Christmas tree
+
+By Nathan Grayson Published December 24, 2025
+
+## Animal Crossing’s 2.0 Patch Adds First Person Camera That Makes The Entire Game Look New
+
+Time to invade Isabelle's personal space. Thanks, ACNH update ver. 2.0!
+
+By Patricia Hernandez Published November 3, 2021
+
+## Hideki Kamiya Hosts ‘Very Sorry Stream’ With Uncomfortable Letter From Alleged Fan
+
+Platinum Games’ star dev gives us the latest on Sol Cresta, his upcoming shoot-em-up
+
+By Renata Price Published November 3, 2021
+
+## Destiny 2 Glitch Breaks Game, Will Get You Banned
+
+Bungie warns players against trying the infamous min/max glitch while it works on a fix
+
+By Ethan Gach Published October 25, 2021
+
+## Attn Bane: Razer’s High-Tech RGB Covid Mask Is Finally Out
+
+Razer’s covid-19 mask sports LEDs, a clear mouth cover, active filtration, and a cyberpunk style
+
+By Mike Fahey Published October 21, 2021
+
+Latest news
+
+Pazuzu, King Of The Wind Demons’ Head Found In Luggage, So It’s Definitely The End Times
+
+Valve Surprises Deadlock Players With 67 Christmas-Themed Items That Destroy The Game’s Ranked Mode
+
+Epic Is Using AI To Make Games But Will Ban Players Who Use AI To Play Fortnite
+
+Lucia Actor Manni Perez Kicks Ass While Bringing Her GTA 6 Character To Life In New Travis Scott Video
+
+Love And Deepspace Studio Bans The Word ‘Valko,’ Fuels Dumpster Fire
+
+Forget the Apple Studio Display, Samsung Drops Its 24-Inch Essential IPS Monitor to a Record Low for Holiday Push
+
+Valve Forced To Take Beloved Indie Roguelike’s Steam Workshop Offline After It’s Flooded With AI-Generated Malware Mods
+
+World Of Warcraft Just Had An Amazing Year And A Terrible One
+
+Latest
+
+Pazuzu, King Of The Wind Demons’ Head Found In Luggage, So It’s Definitely The End Times
+
+12/23/2026, 7:58 pm
+
+Valve Surprises Deadlock Players With 67 Christmas-Themed Items That Destroy The Game’s Ranked Mode
+
+12/23/2026, 6:30 pm
+
+Epic Is Using AI To Make Games But Will Ban Players Who Use AI To Play Fortnite
+
+12/23/2026, 5:30 pm
+
+Lucia Actor Manni Perez Kicks Ass While Bringing Her GTA 6 Character To Life In New Travis Scott Video
+
+12/23/2026, 4:50 pm
+
+Reviews
+
+World Of Warcraft Just Had An Amazing Year And A Terrible One
+
+12/23/2026, 3:00 pm
+
+The Best Horror Games Of 2026
+
+12/23/2026, 1:00 pm
+
+2026 Was An Abysmal Year For Cozy Gaming
+
+12/23/2026, 9:37 am
+
+The Best Video Game Characters Of 2026
+
+12/22/2026, 2:18 pm

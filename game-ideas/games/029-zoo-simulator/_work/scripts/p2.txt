@@ -1,0 +1,13 @@
+| Water Dispenser | box at the basin; fills the water by itself | needs the tap removed first; breaks at times |
+----->
+| Water Dispenser | box at the basin; fills the water by itself (`028-open-water-dispenser.jpg`) | needs the tap removed first; breaks at times |
+=====
+| Food trays (stone, round metal, square metal) and basins in several sizes | not found | food and water |
+----->
+| Food trays (stone `035`, round metal `036`, square metal `037`) and basins in several sizes | not found | food and water |
+=====
+| Hanging rope ball on a beam with ivy | not found | fun |
+| Large wooden skittles | not found | fun |
+----->
+| Hanging rope ball on a beam with ivy (`041`) | not found | fun |
+| Large wooden skittles (`043`) | not found | fun |

@@ -1,0 +1,165 @@
+ADDRESS: https://www.moddb.com/games/pt
+READ ON: 2026-12-25
+
+# P.T. Windows, Mac, Linux, PS4 game - ModDB
+
+Hello guest register or sign in or with:
+
+# P.T. Windows, Mac, Linux, PS4 game
+- HOME
+- Today
+- Week
+- Month
+- Year
+
+## P.T.
+
+### Kojima Productions | Konami | Released 2014
+
+P.T. (Playable Teaser) is a first‑person psychological horror experience originally released as a short, looping demo. You wake in a single corridor of a suburban home and relive the same sequence with subtle changes, environmental puzzles, and escalating hauntings. Sound design, lighting, and micro‑details drive the fear while the story is pieced together through radio broadcasts, cryptic messages, and a presence known as Lisa. Although the original release was delisted, the teaser remains notable for its atmosphere, environmental storytelling, and influential design. Now it can be played on Windows, Linux and Mac via the shadPS4 emulator, with community fixes improving textures and overlays for a stable experience.
+
+RTX Remix
+
+RTX Remix is a modding platform by NVIDIA, which allows modders to create stunning HD remasters of classic games (see all supported), with ray tracing and DLSS. Playing RTX mods requires a RT capable GPU. Learn more here.
+
+P.T.'s compatibility with RTX Remix is:
+- Status: Not Compatible
+- RTX Remix Runtime Version: N/A
+- Conf File: N/A
+- Captures: 0 captures - add new
+- Assets: 0 assets - add new
+- Mods: 0 mods - add new
+- Hide: This dialog
+
+Add mod Mods
+
+#### P.T. shadPS4 Texture Workarounds
+Aug 29 2026 Released Aug 26, 2025 Cinematic
+Fixes black textures and broken overlays in P.T. on shadPS4 by moving re‑encoded textures from textures.qar into chunk1 (BC1/BC3 + safe mips). Telephone/radio...
+
+#### Add mod >>
+
+No mods were found matching the criteria specified. We suggest you try the mod list with no filter applied, to browse all available. Add mod and help us achieve our mission of showcasing the best content from all developers. Join now to share your own content, we welcome creators and consumers alike and look forward to your comments.
+
+Post article Articles
+
+No articles were found matching the criteria specified. We suggest you try the article list with no filter applied, to browse all available. Post article and help us achieve our mission of showcasing the best content from all developers. Join now to share your own content, we welcome creators and consumers alike and look forward to your comments.
+
+Add file RSS Related Files
+
+#### chunk1 override – P.T. shadPS4 Texture Workarounds (v2.2.1.1)
+Aug 31 2025 P.T. shadPS4 Texture Workarounds Texture 2 comments
+Final version of the texture-side fix pack for P.T. on shadPS4. Moves re-encoded textures from textures.qar to chunk1 (BC1/BC3 + safe mips). Fixes black...
+
+#### chunk1 override – P.T. shadPS4 Texture Workarounds (v2.1 WIP)
+Aug 26 2025 P.T. shadPS4 Texture Workarounds Texture
+v2.1 WIP - More issue fixes and new texture implement. Thanks to jokerman0306 for reporting!
+
+#### chunk1 override – P.T. shadPS4 Texture Workarounds (v2.0 WIP)
+Aug 26 2025 P.T. shadPS4 Texture Workarounds Texture
+v2.0 WIP – Texture-side fixes for P.T. on shadPS4. Re‑encoded textures moved from textures.qar to chunk1 (BC1/BC3 + safe mips). Telephone & radio...
+
+#### Add file >>
+
+No files were found matching the criteria specified. We suggest you try the file list with no filter applied, to browse all available. Add file and help us achieve our mission of showcasing the best content from all developers. Join now to share your own content, we welcome creators and consumers alike and look forward to your comments.
+
+Post a comment
+
+You may also like
+
+#### Metal Gear Solid 3: Snake Eater
+Feb 20 2026 Released 2004 Stealth
+Stealth espionage action takes to the jungles in Metal Gear Solid 3: Snake Eater for PlayStation 2. In the struggle to achieve world peace and world dominance...
+
+#### Escape Room VR:The Silent Clue
+Dec 14 2025 Released Nov 15, 2025 Cinematic
+Escape Room VR: The Silent Clue pulls you into a psychological nightmare where fear, complex puzzles, and dark storytelling collide. In this immersive...
+
+#### BioTiles: The Survival-Horror Puzzler
+Jun 25 2012 TBD Cinematic
+Biotiles is an upcoming PC game that combines the strategy of a puzzler with the immersion of survival horror. Lead the resourceful survivor Aurora through...
+
+#### The Box
+May 22 2013 Released 2015 Cinematic
+The Box is a short, experimental horror game based around the themes found in the movie "Cube". You wake up to find yourself locked up in a mysterious...
+
+#### Metal Gear Solid 4: Guns of the Patriots
+May 19 2016 Released 2008 Stealth
+Metal Gear Solid 4: Guns of the Patriots is a stealth action video game developed by Kojima Productions for the PlayStation 3 console. The game was directed...
+
+#### Karma: The Dark World
+Apr 16 2025 Released Mar 27, 2025 Cinematic
+Set in a dystopian world where the Leviathan Corporation is omnipresent. The year is 1984, the place is East Germany, and things are not quite what they...
+
+#### More games >>
+
+No games were found matching the criteria specified. We suggest you try the game list with no filter applied, to browse all available. Join now to share your own content, we welcome creators and consumers alike and look forward to your comments.
+
+Follow Report Profile
+
+3Follow
+
+##### Icon
+
+##### Platforms
+Windows, Mac, Linux, PS4
+
+##### Developer
+Kojima Productions
+
+##### Publisher
+Konami
+
+##### Engine
+Fox Engine
+
+##### Contact
+Send Message
+
+##### Release date
+Released 2014
+
+##### Share
+
+Community Rating
+
+Average
+
+0 votes submitted.
+
+Style
+
+##### Genre
+Cinematic
+
+##### Theme
+Horror
+
+##### Players
+Single Player
+
+##### Project
+AAA
+
+Tags
+
+Embed Buttons
+
+Link to P.T. by selecting a button and using the embed code provided more...
+
+Statistics
+
+##### Rank
+10,777 of 82,127
+
+##### Visits
+4,659 (35 today)
+
+##### Last Update
+1 year ago
+
+##### Watchers
+3 members
+
+##### Mods
+1

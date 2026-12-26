@@ -1,0 +1,102 @@
+     ?  og:image  ->  https://dodo.ac/np/images/4/40/NH_Press_Sep_2019_Rain.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Press_Sep_2019_Rain.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NL_Rain.jpg
+   300  -  ->  https://dodo.ac/np/images/c/cc/NL_Rain.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:CF_Snowy_Weather.jpg
+   300  -  ->  https://dodo.ac/np/images/1/14/CF_Snowy_Weather.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Press_Sep_2019_Snowflake.png
+   300  -  ->  https://dodo.ac/np/images/4/4b/NH_Press_Sep_2019_Snowflake.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:Caught_Coelacanth_NH.jpg
+   300  -  ->  https://dodo.ac/np/images/8/84/Caught_Coelacanth_NH.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:CF_Sky_Through_the_Day.jpg
+   200  -  ->  https://dodo.ac/np/images/3/36/CF_Sky_Through_the_Day.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:CF_Cloud_Cover.jpg
+   140  -  ->  https://dodo.ac/np/images/8/82/CF_Cloud_Cover.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:WW_Day_Cloudy.png
+   140  -  ->  https://dodo.ac/np/images/e/e8/WW_Day_Cloudy.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:CF_Cloud_Coverage_Time_Changing.jpg
+   140  -  ->  https://dodo.ac/np/images/1/18/CF_Cloud_Coverage_Time_Changing.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:WW_Bulletin_Board_Sunny.png
+   120  Bulletin for the upcoming summer season in Wild World  ->  https://dodo.ac/np/images/b/b4/WW_Bulletin_Board_Sunny.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:CF_Bulletin_Board_Meteor_Shower.jpg
+   120  Bulletin for an upcoming meteor shower in City Folk  ->  https://dodo.ac/np/images/5/55/CF_Bulletin_Board_Meteor_Shower.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Press_Aurora_Borealis.jpg
+   300  -  ->  https://dodo.ac/np/images/9/91/NH_Press_Aurora_Borealis.jpg
+    36  -  ->  https://dodo.ac/np/images/1/1b/Take_a_Picture_NH_Reaction_Icon.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:DnMe%2B_Waterfall_Rainbow.png
+   120  A rainbow above the waterfall in Doubutsu no Mori e+  ->  https://dodo.ac/np/images/5/55/DnMe%2B_Waterfall_Rainbow.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:PG_Snow.png
+   120  Light snowfall in Animal Crossing  ->  https://dodo.ac/np/images/c/c5/PG_Snow.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:WW_Day_Clear.png
+   120  Clear weather in the day  ->  https://dodo.ac/np/images/7/7e/WW_Day_Clear.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:WW_Day_Rainbow_Light_Clouds.png
+   120  A rainbow with sparse clouds in the day.  ->  https://dodo.ac/np/images/1/18/WW_Day_Rainbow_Light_Clouds.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:WW_Day_Raining.png
+    80  Raining in the day  ->  https://dodo.ac/np/images/c/cb/WW_Day_Raining.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:WW_Evening_Cloudy.png
+   120  Clouds in the evening  ->  https://dodo.ac/np/images/6/6c/WW_Evening_Cloudy.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:WW_Late_Evening_Cloudy.png
+   120  Clouds in the late evening  ->  https://dodo.ac/np/images/d/d3/WW_Late_Evening_Cloudy.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:WW_Dusk_Cloudy.png
+   120  Sparse clouds at dusk  ->  https://dodo.ac/np/images/6/6b/WW_Dusk_Cloudy.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:WW_Night_Raining.png
+    80  Raining at night  ->  https://dodo.ac/np/images/5/53/WW_Night_Raining.png
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:CF_Meteor_in_the_Sky.jpg
+   120  A meteor falling from the sky  ->  https://dodo.ac/np/images/9/91/CF_Meteor_in_the_Sky.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:CF_Rainbow.jpg
+   120  A faint rainbow  ->  https://dodo.ac/np/images/e/ec/CF_Rainbow.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:CF_Dark_Gray_Clouds.jpg
+   120  Dark gray clouds indicate possible rainfall  ->  https://dodo.ac/np/images/f/fe/CF_Dark_Gray_Clouds.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:CF_Forecast_TV_Program.jpg
+   120  Snow forecast on a television  ->  https://dodo.ac/np/images/9/99/CF_Forecast_TV_Program.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:CF_New_Year%27s_Day_Aurora.jpg
+   120  An aurora in the sky  ->  https://dodo.ac/np/images/f/f6/CF_New_Year%27s_Day_Aurora.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:CF_Aurora_(Phenomenon).jpg
+   120  An aurora at around 8:45 PM  ->  https://dodo.ac/np/images/2/21/CF_Aurora_%28Phenomenon%29.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NL_Rainbow_and_Railroad.jpg
+   120  A rainbow  ->  https://dodo.ac/np/images/2/24/NL_Rainbow_and_Railroad.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NL_Double_Rainbow.jpg
+   120  A double rainbow  ->  https://dodo.ac/np/images/c/c6/NL_Double_Rainbow.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NL_Aurora_(Phenomenon).jpg
+   120  An aurora  ->  https://dodo.ac/np/images/8/8e/NL_Aurora_%28Phenomenon%29.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NL_Instrument_Shelter_Inspecting.jpg
+   120  Checking out the instrument shelter  ->  https://dodo.ac/np/images/b/b6/NL_Instrument_Shelter_Inspecting.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Weather_Clear.jpg
+   120  Clear weather  ->  https://dodo.ac/np/images/d/d7/NH_Weather_Clear.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Weather_Sunny.jpg
+   120  Sunny weather  ->  https://dodo.ac/np/images/4/4d/NH_Weather_Sunny.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Weather_Cloudy.jpg
+   120  Cloudy weather  ->  https://dodo.ac/np/images/2/2f/NH_Weather_Cloudy.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Weather_Rain_Clouds.jpg
+   120  Rain clouds. Despite the name, seeing these clouds does not always guarantee that it will rain.  ->  https://dodo.ac/np/images/d/d2/NH_Weather_Rain_Clouds.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Weather_Rainy.jpg
+   120  Rainy weather  ->  https://dodo.ac/np/images/c/c1/NH_Weather_Rainy.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Weather_Snow.jpg
+   120  Snowy weather  ->  https://dodo.ac/np/images/c/c3/NH_Weather_Snow.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Weather_Heavy_Rain.jpg
+   120  Heavy rain, which darkens the sky considerably more than regular rain  ->  https://dodo.ac/np/images/d/d4/NH_Weather_Heavy_Rain.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Weather_Thunderstorm.jpg
+   120  A thunderstorm, which can only occur during hours when heavy rain occurs  ->  https://dodo.ac/np/images/d/d9/NH_Weather_Thunderstorm.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Weather_Heavy_Snow.jpg
+   120  Heavy snow  ->  https://dodo.ac/np/images/e/ef/NH_Weather_Heavy_Snow.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Weather_Rainbow.jpg
+   120  A rainbow near full brightness  ->  https://dodo.ac/np/images/f/f9/NH_Weather_Rainbow.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Weather_Double_Rainbow.jpg
+   120  A faint double rainbow  ->  https://dodo.ac/np/images/a/ac/NH_Weather_Double_Rainbow.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Meteor_Shower.jpg
+   120  Two shooting stars streaking across the sky during a meteor shower at midnight  ->  https://dodo.ac/np/images/8/81/NH_Meteor_Shower.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Weather_Aurora.jpg
+   120  An aurora under a full moon around midnight  ->  https://dodo.ac/np/images/d/da/NH_Weather_Aurora.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Weather_Cumulonimbus_Clouds.jpg
+   120  Cumulonimbus clouds, which can only appear from mid summer to early fall  ->  https://dodo.ac/np/images/e/ea/NH_Weather_Cumulonimbus_Clouds.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Weather_Cirrocumulus_Clouds.jpg
+   120  Cirrocumulus clouds, which can only appear from early fall to winter  ->  https://dodo.ac/np/images/f/fe/NH_Weather_Cirrocumulus_Clouds.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Weather_Heavy_Fog.jpg
+   120  Heavy fog, which can only appear at 7 AM between the months of Oct–Mar (NH)/Apr–Sep (SH)  ->  https://dodo.ac/np/images/b/b3/NH_Weather_Heavy_Fog.jpg
+     ?  linked picture  ->  https://nookipedia.com/wiki/File:NH_Promo_3.0_33.png
+   120  Weather customization on a Slumber Island  ->  https://dodo.ac/np/images/b/b9/NH_Promo_3.0_33.png
+     ?  linked picture  ->  https://nookipedia.com/w/index.php?title=Special:Upload&wpDestFile=Nintendo_Music_ACNH_Island_Life_Orientation_7_-_Rainy.jpg
+    60  -  ->  https://dodo.ac/np/images/d/dd/Player_1_NH.png
+    88  Creative Commons Attribution-ShareAlike 4.0 International  ->  https://dodo.ac/np/images/cc-by-sa.png
+    88  Powered by MediaWiki  ->  https://dodo.ac/np/images/poweredby_mediawiki.png
+[101 pictures; fetch good ones with: gm add NNN https://nookipedia.com/wiki/Weather ADDRESS ...]
