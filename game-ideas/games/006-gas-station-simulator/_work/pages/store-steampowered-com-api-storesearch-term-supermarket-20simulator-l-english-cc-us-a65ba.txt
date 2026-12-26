@@ -1,0 +1,184 @@
+ADDRESS: https://store.steampowered.com/api/storesearch/?term=Supermarket%20Simulator&l=english&cc=us
+READ ON: 2026-12-25
+
+{
+ "total": 10,
+ "items": [
+  {
+   "type": "app",
+   "name": "Supermarket Simulator",
+   "id": 2670630,
+   "price": {
+    "currency": "USD",
+    "initial": 1999,
+    "final": 1199
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2670630/af5b359eff1a63720c22eb691a190501b5568571/capsule_231x87.jpg?t=1787758631",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": false
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  },
+  {
+   "type": "app",
+   "name": "Supermarket Simulator",
+   "id": 1532910,
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1532910/capsule_231x87.jpg?t=1743684080",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Weed Supermarket Simulator",
+   "id": 4156580,
+   "price": {
+    "currency": "USD",
+    "initial": 1499,
+    "final": 899
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4156580/920b789559b0cf10025b4e8e18728dcc0e00ffac/capsule_231x87.jpg?t=1795695278",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Supermarket Simulator - Vending Machine DLC",
+   "id": 4199610,
+   "price": {
+    "currency": "USD",
+    "initial": 499,
+    "final": 349
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4199610/6dd907a939d757c344771bd6fb4865f2c2ffb070/capsule_231x87.jpg?t=1772809478",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": false
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  },
+  {
+   "type": "app",
+   "name": "Supermarket Simulator: Prologue",
+   "id": 2772560,
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2772560/capsule_231x87.jpg?t=1706285874",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Supermarket Simulator - Electronics DLC",
+   "id": 4078560,
+   "price": {
+    "currency": "USD",
+    "initial": 199,
+    "final": 139
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4078560/6132bc8470a6736bc5492f1075b9e378e5aeb16e/capsule_231x87.jpg?t=1772809734",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": false
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  },
+  {
+   "type": "app",
+   "name": "Supermarket Simulator - Essentials DLC",
+   "id": 4196080,
+   "price": {
+    "currency": "USD",
+    "initial": 199,
+    "final": 139
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4196080/6aee0d657749dfefef31484132921b6ca48b3b97/capsule_231x87.jpg?t=1772809788",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": false
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  },
+  {
+   "type": "app",
+   "name": "Farming & Supermarket Simulator",
+   "id": 3070880,
+   "price": {
+    "currency": "USD",
+    "initial": 1199,
+    "final": 839
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3070880/795759b127fa7e43d5304bdd0f781eb1e490c000/capsule_231x87.jpg?t=1796644622",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  },
+  {
+   "type": "app",
+   "name": "Supermarket Simulator - Hardware DLC",
+   "id": 4078570,
+   "price": {
+    "currency": "USD",
+    "initial": 199,
+    "final": 139
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4078570/b7b6518a0750e207f24607fd06be0c315132f2df/capsule_231x87.jpg?t=1772809831",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": false
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  },
+  {
+   "type": "app",
+   "name": "Space Supermarket Simulator",
+   "id": 1841050,
+   "price": {
+    "currency": "USD",
+    "initial": 999,
+    "final": 499
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1841050/8fa0aa600d1cdb114ef6ea6d1ca1e7a8cf09ec2f/capsule_231x87.jpg?t=1792562413",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  }
+ ]
+}

@@ -1,0 +1,225 @@
+ADDRESS: https://store.steampowered.com/api/appdetails?appids=942290
+READ ON: 2026-12-25
+
+{
+ "942290": {
+  "success": true,
+  "data": {
+   "type": "dlc",
+   "name": "House Flipper - Garden DLC",
+   "steam_appid": 942290,
+   "required_age": 0,
+   "is_free": false,
+   "detailed_description": "<h1>Special Edition</h1><p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/942290/extras/19b13a82991f05561cc012edd44affc2.avif?t=1780688660\" width=1414 height=434 /></span></p></p><br><h1>About the Game</h1><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline crossorigin=\"anonymous\" poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/942290/extras/2c8a08ea5e5269b6622376feab724968.poster.avif?t=1780688660\" width=610 height=258 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/942290/extras/2c8a08ea5e5269b6622376feab724968.webm?t=1780688660\" type=\"video/webm; codecs=vp9\"></video></span><br><br>Have you ever thought of becoming a gardener? Thanks to Garden Flipper DLC it is now possible!<br>Before you'll start planting trees and plants you'll need to get rid of trash and rubble.<br>Mow the lawn, hew unwanted trees, tear out weeds and prepare your garden for a complete makeover! Map paths out, plant new trees and bushes and set flowerbeds.<br><br>Explore completely new orders and discover innovative mechanics, which we've designed in association with professional gardeners!<br>Step by step, sink in the world of plants. Transform desolated gardens into beautiful masterworks - let them shine under your management.<br>And when you'll be ready to create your own garden…<br><br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline crossorigin=\"anonymous\" poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/942290/extras/8ff756ece9c41f777915d1d028d4ff9c.poster.avif?t=1780688660\" width=610 height=258 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/942290/extras/8ff756ece9c41f777915d1d028d4ff9c.webm?t=1780688660\" type=\"video/webm; codecs=vp9\"></video></span><br><br>In Garden Flipper, you're the one who decides how your garden looks like!<br>Do you prefer widespread gardens of the Palace of Versailles or the minimalistic style of Zen gardens?<br>Don't limit yourself! Let your garden shine for you and make your neighbors jealous of it! Make appraisers fight for it!<br>And if you like, put your feet up and relax in the sanctuary of silence and peace which will calm your senses and will give you the energy to implement new ideas in the next houses!<br><br>The new expansion is not only about plants and flowers. We've prepared hundreds of new items which will make your garden look even better!<br><br><br><strong>Features:</strong><br>- 18 brand new orders,<br>- 3 brand new houses,<br>- more than 600 unique items in many variants including more than 250 plants,<br>- 8 brand new mechanics.",
+   "about_the_game": "<span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline crossorigin=\"anonymous\" poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/942290/extras/2c8a08ea5e5269b6622376feab724968.poster.avif?t=1780688660\" width=610 height=258 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/942290/extras/2c8a08ea5e5269b6622376feab724968.webm?t=1780688660\" type=\"video/webm; codecs=vp9\"></video></span><br><br>Have you ever thought of becoming a gardener? Thanks to Garden Flipper DLC it is now possible!<br>Before you'll start planting trees and plants you'll need to get rid of trash and rubble.<br>Mow the lawn, hew unwanted trees, tear out weeds and prepare your garden for a complete makeover! Map paths out, plant new trees and bushes and set flowerbeds.<br><br>Explore completely new orders and discover innovative mechanics, which we've designed in association with professional gardeners!<br>Step by step, sink in the world of plants. Transform desolated gardens into beautiful masterworks - let them shine under your management.<br>And when you'll be ready to create your own garden…<br><br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline crossorigin=\"anonymous\" poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/942290/extras/8ff756ece9c41f777915d1d028d4ff9c.poster.avif?t=1780688660\" width=610 height=258 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/942290/extras/8ff756ece9c41f777915d1d028d4ff9c.webm?t=1780688660\" type=\"video/webm; codecs=vp9\"></video></span><br><br>In Garden Flipper, you're the one who decides how your garden looks like!<br>Do you prefer widespread gardens of the Palace of Versailles or the minimalistic style of Zen gardens?<br>Don't limit yourself! Let your garden shine for you and make your neighbors jealous of it! Make appraisers fight for it!<br>And if you like, put your feet up and relax in the sanctuary of silence and peace which will calm your senses and will give you the energy to implement new ideas in the next houses!<br><br>The new expansion is not only about plants and flowers. We've prepared hundreds of new items which will make your garden look even better!<br><br><br><strong>Features:</strong><br>- 18 brand new orders,<br>- 3 brand new houses,<br>- more than 600 unique items in many variants including more than 250 plants,<br>- 8 brand new mechanics.",
+   "short_description": "Expand your House Flipper® options with the Garden Flipper DLC Pack!",
+   "fullgame": {
+    "appid": "613100",
+    "name": "House Flipper"
+   },
+   "supported_languages": "English, French, Italian, German, Spanish - Spain, Polish, Russian, Simplified Chinese, Korean, Turkish, Traditional Chinese, Ukrainian, Dutch, Japanese, Portuguese - Portugal, Hungarian, Czech, Greek, Norwegian, Portuguese - Brazil, Romanian, Spanish - Latin America",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/942290/7218322a21d987b8f2e522141cbfb9a26ed95476/header.jpg?t=1780688660",
+   "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/942290/22b0f0f0832e153d65ae7dd9ade052f309f6406b/capsule_231x87.jpg?t=1780688660",
+   "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/942290/22b0f0f0832e153d65ae7dd9ade052f309f6406b/capsule_184x69.jpg?t=1780688660",
+   "website": "http://houseflippergame.com/",
+   "pc_requirements": {
+    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system<br></li><li><strong>OS *:</strong> Windows 7 (64-bit) or newer<br></li><li><strong>Processor:</strong> Intel Core i3 3,20GHz / AMD Phenom II X4 955 3,2 GHz<br></li><li><strong>Memory:</strong> 4 GB RAM<br></li><li><strong>Graphics:</strong> GeForce GTX 560 / AMD R7-260X<br></li><li><strong>DirectX:</strong> Version 11<br></li><li><strong>Storage:</strong> 4 GB available space</li></ul>",
+    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system<br></li><li><strong>OS:</strong> Windows 10 64bit<br></li><li><strong>Processor:</strong> Intel Core i5-8400 / AMD Ryzen 5 1600<br></li><li><strong>Graphics:</strong> GeForce GTX 970 / AMD Radeon RX 580<br></li><li><strong>DirectX:</strong> Version 11<br></li><li><strong>Storage:</strong> 8 GB available space</li></ul>"
+   },
+   "mac_requirements": {
+    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li><strong>OS:</strong> Mac OS X 10.9+<br></li><li><strong>Processor:</strong> 3.2GHz Intel Core i3<br></li><li><strong>Memory:</strong> 4 GB RAM<br></li><li><strong>Graphics:</strong> Intel Iris Graphics 6200<br></li><li><strong>Storage:</strong> 4 GB available space</li></ul>",
+    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li><strong>OS:</strong> Mac OS X 10.12+<br></li><li><strong>Processor:</strong> 3.5GHz Intel Core i5<br></li><li><strong>Memory:</strong> 8 GB RAM<br></li><li><strong>Graphics:</strong> Radeon Pro 580<br></li><li><strong>Storage:</strong> 4 GB available space</li></ul>"
+   },
+   "linux_requirements": {
+    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"></ul>",
+    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"></ul>"
+   },
+   "developers": [
+    "Empyrean"
+   ],
+   "publishers": [
+    "Frozen District",
+    "PlayWay S.A."
+   ],
+   "price_overview": {
+    "currency": "USD",
+    "initial": 899,
+    "final": 269,
+    "discount_percent": 70,
+    "initial_formatted": "$8.99",
+    "final_formatted": "$2.69 USD"
+   },
+   "packages": [
+    306142
+   ],
+   "package_groups": [
+    {
+     "name": "default",
+     "title": "Buy House Flipper - Garden DLC",
+     "description": "",
+     "selection_text": "Select a purchase option",
+     "save_text": "",
+     "display_type": 0,
+     "is_recurring_subscription": "false",
+     "subs": [
+      {
+       "packageid": 306142,
+       "percent_savings_text": "-70% ",
+       "percent_savings": 0,
+       "option_text": "Garden Flipper - <span class=\"discount_original_price\">$8.99</span> $2.69 USD",
+       "option_description": "",
+       "can_get_free_license": "0",
+       "is_free_license": false,
+       "price_in_cents_with_discount": 269
+      }
+     ]
+    }
+   ],
+   "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": false
+   },
+   "categories": [
+    {
+     "id": 2,
+     "description": "Single-player"
+    },
+    {
+     "id": 21,
+     "description": "Downloadable Content"
+    },
+    {
+     "id": 22,
+     "description": "Steam Achievements"
+    },
+    {
+     "id": 29,
+     "description": "Steam Trading Cards"
+    },
+    {
+     "id": 23,
+     "description": "Steam Cloud"
+    },
+    {
+     "id": 62,
+     "description": "Family Sharing"
+    }
+   ],
+   "genres": [
+    {
+     "id": "4",
+     "description": "Casual"
+    },
+    {
+     "id": "23",
+     "description": "Indie"
+    },
+    {
+     "id": "28",
+     "description": "Simulation"
+    }
+   ],
+   "screenshots": [
+    {
+     "id": 0,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/942290/ss_92389ff99f2429cfa9a41a7d793d01c0e5ca2eec.600x338.jpg?t=1780688660",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/942290/ss_92389ff99f2429cfa9a41a7d793d01c0e5ca2eec.1920x1080.jpg?t=1780688660"
+    },
+    {
+     "id": 1,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/942290/ss_eb85cb81839c854d55ec91ab2000bb2ad00f20bd.600x338.jpg?t=1780688660",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/942290/ss_eb85cb81839c854d55ec91ab2000bb2ad00f20bd.1920x1080.jpg?t=1780688660"
+    },
+    {
+     "id": 2,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/942290/ss_dee0da7cf8aa816903487052aca5df9be18cfdd4.600x338.jpg?t=1780688660",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/942290/ss_dee0da7cf8aa816903487052aca5df9be18cfdd4.1920x1080.jpg?t=1780688660"
+    },
+    {
+     "id": 3,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/942290/ss_e737e839c2cdceb08eadfbd7928157f81d3c3984.600x338.jpg?t=1780688660",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/942290/ss_e737e839c2cdceb08eadfbd7928157f81d3c3984.1920x1080.jpg?t=1780688660"
+    },
+    {
+     "id": 4,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/942290/ss_38c0afbdc0cdf8201a70122515897a825a363649.600x338.jpg?t=1780688660",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/942290/ss_38c0afbdc0cdf8201a70122515897a825a363649.1920x1080.jpg?t=1780688660"
+    },
+    {
+     "id": 5,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/942290/ss_1d243edb715abfb6a14bfbec81442e5e602e5bb8.600x338.jpg?t=1780688660",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/942290/ss_1d243edb715abfb6a14bfbec81442e5e602e5bb8.1920x1080.jpg?t=1780688660"
+    },
+    {
+     "id": 6,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/942290/ss_3fec499649ef2f8e026a25948c245e8dcd5f209d.600x338.jpg?t=1780688660",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/942290/ss_3fec499649ef2f8e026a25948c245e8dcd5f209d.1920x1080.jpg?t=1780688660"
+    },
+    {
+     "id": 7,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/942290/ss_9c51cae84ce4f32c53de99a5f166ece19a86b64f.600x338.jpg?t=1780688660",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/942290/ss_9c51cae84ce4f32c53de99a5f166ece19a86b64f.1920x1080.jpg?t=1780688660"
+    },
+    {
+     "id": 8,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/942290/ss_ef3269fc783c7796ab6ee9d6f4bc87749e78fcf5.600x338.jpg?t=1780688660",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/942290/ss_ef3269fc783c7796ab6ee9d6f4bc87749e78fcf5.1920x1080.jpg?t=1780688660"
+    },
+    {
+     "id": 9,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/942290/ss_58a9c7df89a2cc0b8e1af6a2f2784fc49ca4852e.600x338.jpg?t=1780688660",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/942290/ss_58a9c7df89a2cc0b8e1af6a2f2784fc49ca4852e.1920x1080.jpg?t=1780688660"
+    },
+    {
+     "id": 10,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/942290/ss_4e4db1b161609f6f0f6f52bb3fa9adbd854d2aca.600x338.jpg?t=1780688660",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/942290/ss_4e4db1b161609f6f0f6f52bb3fa9adbd854d2aca.1920x1080.jpg?t=1780688660"
+    },
+    {
+     "id": 11,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/942290/ss_92de24e208b0f99abade42dd0ed8c2f9090588e1.600x338.jpg?t=1780688660",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/942290/ss_92de24e208b0f99abade42dd0ed8c2f9090588e1.1920x1080.jpg?t=1780688660"
+    }
+   ],
+   "movies": [
+    {
+     "id": 256822695,
+     "name": "House Flipper - Garden DLC Trailer New",
+     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256822695/movie.293x165.jpg?t=1683110826",
+     "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/942290/348341/64bad5727d45a638d67e977bda0a40ac9bd61c73/1750599147/dash_av1.mpd?t=1683110826",
+     "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/942290/348341/64bad5727d45a638d67e977bda0a40ac9bd61c73/1750599147/dash_h264.mpd?t=1683110826",
+     "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/942290/348341/64bad5727d45a638d67e977bda0a40ac9bd61c73/1750599147/hls_264_master.m3u8?t=1683110826",
+     "highlight": true
+    },
+    {
+     "id": 256732197,
+     "name": "House Flipper - Garden DLC Trailer",
+     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256732197/5aafb48f03a582eb805700523d99cbaf2639a47a/movie_600x337.jpg?t=1758553757",
+     "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/942290/38207846/0b87ed1b602287b537d358284100d70b99db2e56/1758534797/dash_av1.mpd?t=1758553757",
+     "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/942290/38207846/0b87ed1b602287b537d358284100d70b99db2e56/1758534797/dash_h264.mpd?t=1758553757",
+     "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/942290/38207846/0b87ed1b602287b537d358284100d70b99db2e56/1758534797/hls_264_master.m3u8?t=1758553757",
+     "highlight": true
+    }
+   ],
+   "recommendations": {
+    "total": 807
+   },
+   "release_date": {
+    "coming_soon": false,
+    "date": "16 May, 2019"
+   },
+   "support_info": {
+    "url": "https://krej-net.atlassian.net/wiki/spaces/HFS/overview",
+    "email": "support@empyrean.games"
+   },
+   "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/942290?t=1780688660",
+   "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/942290/077eccf5af90e63c16fcb76a08636a975fd9d4be/page_bg_raw.jpg?t=1780688660",
+   "content_descriptors": {
+    "ids": [],
+    "notes": null
+   },
+   "ratings": null
+  }
+ }
+}

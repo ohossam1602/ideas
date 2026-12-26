@@ -1,0 +1,210 @@
+ADDRESS: https://powerwashsimulator.wiki.gg/wiki/Clean_The_Van
+READ ON: 2026-12-25
+
+# Clean The Van - Official PowerWash Simulator Wiki
+
+From PowerWash Simulator Wiki
+
+Jump to navigation Jump to search
+
+Van
+
+Thumbnail of the Van level.
+
+Job Details
+
+Job Type
+
+Vehicle
+
+Address
+
+Home Garage
+
+Client
+
+Harper Shaw
+Harper Shaw
+
+Job Income
+
+Detail Value
+
+$50.00
+
+Completion
+
+$100.00
+
+Total Price
+
+$150.00
+
+Job Unlock Details
+
+Unlocked At
+
+N/A
+
+Helps to Unlock
+
+Clean The Back Garden
+(5 Stars)
+
+"Great news - finally found a van for you at the auctions under your budget!
+
+Don’t freak out when you see it - it looks like it’s just been dredged from the bottom of a lake - but that’s a good thing, it meant no-one else bid on it. They missed out. Underneath that hideous layer of gunk is your perfect workhorse - engine’s a dream, no rust, there’s even equipment in the back. Just needs a good hosing down and you’re in business.
+
+You’ll certainly earn your pressure-washing stripes getting this thing clean!"
+
+-Harper Shaw
+
+Clean The Van is the first Vehicle and first level overall in Career Mode. In Free Play, it is found in the Land section, and it can also be played in Challenge Mode. The job takes place in the Home Garage. Harper Shaw is the client who bought the Van at an auction on behalf of the player.
+
+## Contents
+- 1 Types of Dirt
+- 2 Details
+- 3 Messages
+- 4 Challenge Mode
+- 4.1 Water Challenge
+- 4.2 Time Challenge
+- 5 Achievements
+- 6 Trivia
+- 7 Gallery
+- 8 History
+- 9 References
+
+## Types of Dirt
+
+Main article: Dirt
+- Bird Poo
+- Dirt Streaks
+- Grime
+- Mould
+- Mud Splats
+
+## Details
+
+Details
+| Description | Value
+| Bonnet | $2.00
+| Bumpers (2) | $2.00
+| Doors (4) | $8.00
+| Grill | $3.00
+| Headlights (2) | $2.00
+| Hubcaps (4) | $8.00
+| Indicators (2) | $2.00
+| Body | $5.00
+| Tyres (4) | $4.00
+| Windows (4) | $8.00
+| Windscreen | $2.00
+| Wing Mirrors (2) | $2.00
+| Brake Lights (2) | $2.00
+
+## Messages
+
+Messages
+| At 3 stars Harper Shaw Harper Shaw; There's a removals van outside my nightmare neighbour's place - they're finally going! Whoever moves in there is gonna need a quality pressure washer...
+| At 4 stars Harper Shaw Harper Shaw; You gonna go with that business name, or do you need me to think some up? I'm phenomenal. I thought up Grouting Thomas for that tiler and she's never looked back.; On reflection, Bonnie Tiler might've been a better fit.
+| At 5 stars Harper Shaw Harper Shaw; Van looks fantastic! Told you it'd be fine under the grime. I've pinged you the $100 left over from what you gave me, so that should help get you off the ground. Also, just met my new neighbour over the fence, grumbling about his dirty backyard, and told him to give you a shout. Looks like you've got your first customer!
+
+## Challenge Mode
+
+### Water Challenge
+| | Gold | Silver | Bronze
+| Water Limit | 15.00L | 20.00L | 25.00L
+| Power Washer | Prime Vista 1500
+| Extensions | Short Extension, Long Extension
+| Nozzles and Cleaning Liquids | Turbo Nozzle
+
+### Time Challenge
+| | Gold | Silver | Bronze
+| Time Limit | 3:00.00 | 5:00.00 | 10:00.00
+| Power Washer | Prime Vista 1500
+| Extensions | Short Extension, Long Extension
+| Nozzles and Cleaning Liquids | Turbo Nozzle, Soap Nozzle Glass Cleaner 1L, Metal Cleaner 1L
+
+## Achievements
+| | Powerful Pressure Purist — 30 Completely clean the Van using only the red nozzle
+| | Going for Gold — 20 Get one gold medal in Challenge Mode
+| | Gold Standard — 50 Get five gold medals in Challenge Mode
+
+The Powerful Pressure Purist Achievement can be earned during Career Mode or Free Play.
+
+## Trivia
+- The access equipment available in the level is: Step Stool x1.
+- This level's gnome is located in the back of the garage, sitting on top of the workbench.
+- Since the Van is the player's method of travel to jobs, it can be seen in the majority of levels.
+- The Van logo features the same image and styling as the overall game's logo.
+- Both the front and rear Bumpers have number plates with 'PW5OFIA' on them; this can be read as 'PW SOFIA', or 'PowerWash Sofia'. This is a reference to Sofia Emmanouilidou, the Senior QA Tester at FuturLab.
+- Some of the earliest Dev Logs (DL 1 and DL 7) show portions of a Van logo that is different than the current one. It appears to have 'Powerwash Cleaners' in cursive font with a telephone number underneath. This was changed prior to the level's release in Version 0.3.
+- The Van was the first job to be available in Challenge Mode. An early look at its Time Challenge, prior to Version 0.4, showed stricter thresholds for silver and bronze medals: 4:00 and 5:00, respectively.
+
+## Gallery
+
+Fully cleaned Van.
+
+Van logo is the same as the overall game's logo.
+
+Bumper plate - 'PW SOFIA'.
+
+Message confirming Sofia on plate is Senior QA's name.
+
+Van gnome.
+
+Powerful Pressure Purist Achievement.
+
+Powerful Pressure Purist Achievement.
+
+Going for Gold Achievement.
+
+Going for Gold Achievement.
+
+Gold Standard Achievement.
+
+Gold Standard Achievement.
+
+Dev Log 1 - parts of the old Van logo can be seen.
+
+Dev Log 7 - clean Van showing old logo.
+
+## History
+- 0.3: Level added as part of Career Mode.
+- 0.4: Added Water and Time Challenges.
+- 1.0: Achievements added.
+
+## References
+- ↑ Joshua "Josh" Brown, FuturLab Community Manager (2021-12-20). Official PowerWash Simulator Discord Server. Retrieved on October 25, 2023. “That's just a nod to our lead QA!”
+- ↑ Dev Log #1 - Weekly Developer Wash! (2021-02-24). Archived from the original on February 25, 2021. Retrieved on October 25, 2023.
+- ↑ Dev Log #7 - Rewind, Ladders & Highlights (2021-04-07). Archived from the original on April 8, 2021. Retrieved on October 25, 2023.
+- ↑ Early Access Roadmap, Challenge Mode & More - Dev Log #15 (2021-06-11). Archived from the original on June 12, 2021. Retrieved on October 25, 2023.
+| Career, Bonus, and Special Jobs
+| Locations
+| Neighbourhood | Clean The Back Garden • Clean The Bungalow • Clean The Detached House
+| Recreation Ground | Clean The Playground • Clean The Skatepark • Clean The Carousel • Clean The Helter Skelter • Clean The Ferris Wheel • Clean The Fortune Teller's Wagon
+| National Park | Clean The Shoe House • Clean The Forest Cottage • Clean The Tree House
+| Town | Clean The Fire Station • Clean The Washroom • Clean The Subway Platform
+| Desert | Clean The Ancient Statue • Clean The Ancient Monument
+| Other | Clean The Mayor's Mansion (Jefferson Avenue) • Clean The Temple (Countryside) • Clean The Lost City Palace (Pacific Ocean)
+| Vehicles
+| Home Garage | Clean The Van • Clean The Dirt Bike • Clean The Golf Cart • Clean The Motorbike and Sidecar • Clean The SUV • Clean The Penny Farthing • Clean The Drill
+| Neighbourhood | Clean The Vintage Car • Clean Grandpa Miller's Car • Clean The Recreation Vehicle
+| Town | Clean The Fire Truck • Clean The Fire Helicopter
+| Airport | Clean The Private Jet • Clean The Monster Truck • Clean The Stunt Plane
+| Other | Clean The Frolic Boat (Jefferson Avenue) • Clean The Fishing Boat (Marina) • Clean The Recreational Vehicle (Again) (Desert)
+| Bonus Jobs
+| Odd Jobs | Clean The Mars Rover • Clean The Gnome Fountain • Clean The Mini Golf Course • Clean The Steam Locomotive
+
+Retrieved from "https://powerwashsimulator.wiki.gg/wiki/Clean_The_Van?oldid=5150"
+
+Categories:
+- Pages with broken file links
+- Levels
+- Maps
+- Land
+- Vehicles
+- Career Mode
+- Challenge Mode
+
+Hidden category:
+- Pages with DRUID infoboxes

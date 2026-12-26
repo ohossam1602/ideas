@@ -1,0 +1,233 @@
+ADDRESS: https://en.wikipedia.org/wiki/Not_for_Broadcast
+READ ON: 2026-12-25
+
+# Not For Broadcast - Wikipedia
+
+From Wikipedia, the free encyclopedia
+
+(Redirected from Not for Broadcast)
+
+2022 video game
+
+2022 video game
+| Not For Broadcast
+
+| Developer | NotGames
+| Publisher | tinyBuild
+| Directors | Alex Paterson; Jason Orbaum; George Vere (The Telethon)
+| Producers | Andy Murray; Denis Sewell; Zara Coombes (film)
+| Designers | Andy Murray; Alex Paterson
+| Programmers | Jason Orbaum; George Burchmore; Peter Champion
+| Artists | Alex Paterson; Denis Sewell; Zara Coombes
+| Writers | Jason Orbaum; Alex Paterson; Andy Murray; George Vere (The Telethon)
+| Composers | Jason Orbaum; Christopher Brown; Nigel Honney-Bayes (The Timeloop); Gabi King (The Timeloop)
+| Engine | Unity
+| Platforms | Microsoft Windows; Meta Quest 2; PlayStation 4; PlayStation 5; Xbox One; Xbox Series X/S
+| Release | Windows; 25 January 2022; Quest 2, PS4, PS5, Xbox One, Xbox Series X/S; 23 March 2023
+| Genre | Government simulation
+| Mode | Single-player
+
+Not For Broadcast is a full motion propaganda simulator developed by British video game studio NotGames and published by tinyBuild. The game released with its first episode in early access on 30 January 2020. The full game, including the third and final episode, was released worldwide on 25 January 2022 for Windows. The game was released for Meta Quest 2, PlayStation 4, PlayStation 5, Xbox One, and Xbox Series X/S on 23 March 2023.
+
+The game takes place in an unnamed European country (resembling the United Kingdom) in the mid-1980s,[a] where a new populist socialist political party named Advance has won a surprise landslide election victory and begins to handle the country in an increasingly authoritarian dystopian fashion, forcing redistribution of wealth and nationalisation of several large corporations. The player takes the role of Alex Winston, a studio director in a national television station, having to produce a live broadcast, play adverts, censor swear words, and avoid interference in an effort to keep the viewership high.
+
+On early access release, Not For Broadcast received positive reviews, with praise going to its gameplay and mechanics. Early versions were criticised for confusing political storytelling and dissonance in tone.[by whom?]
+
+## Gameplay
+
+### Setting
+
+The game is set in a fictional country with similarities to the United Kingdom, from 1984 to 1991.
+
+### Broadcast days
+
+A gameplay screenshot showing the broadcast room, with the player currently controlling the interference waveform.
+
+The player plays the role of the faceless studio director Alex Winston in the production control room of the National Nightly News.
+
+The player uses the vision mixer to select which camera feed to broadcast. After a two-second broadcast delay, the feed selected is broadcast. The player is required to censor any profanity or objectionable language by bleeping out the word as it is broadcast. At later levels, the player can also add sound effects such as applause and canned laughter to the broadcast. The player also uses a waveform monitor to control any interference. An audience meter gives feedback on the player's performance: good editing will help raise viewership, while poor editing, failing to censor or allowing interference to interrupt the broadcast will lower viewership. If the audience meter falls to zero, the player fails the level.
+
+During each broadcast, the player selects three advertisements to play during breaks and which headlines to run in the first segment. The adverts and headlines selected influence the game outcome by promoting Advance or its rival Disrupt, increasing the player's earnings by promoting companies in which the player holds shares, or unlocking variations in the storyline.
+
+At the end of each broadcast day, the player is graded on their broadcast, which affects their pay. The player is given the option to watch their broadcast as well as the unused footage.
+
+### Non-broadcast days
+
+The protagonist has a life and family outside the broadcast room. This is represented through an "Incident system", a series of text-based choices in visual novel format where the player, based on a brief segment about their private life, makes decisions. These decisions are influenced by what the player chose to do in the Broadcast room. Sometimes, choices made in the incident system can also influence what happens in the broadcast room. Choosing certain options matter to the family, and they affect the dynamic and relationships the player character has with their family.
+
+## Plot
+| | This section contains an excessive amount of intricate detail. Please help improve it by spinning off or relocating relevant information and removing excessive detail that goes against Wikipedia's inclusion policy. (February 2023) (Learn how and when to remove this message)
+
+Logo of National Nightly News, an fictional news program
+
+The plot unfolds over several years in a fictional unnamed nation resembling the United Kingdom. Alex Winston, a janitor at the nation's largest television network, Channel One, is suddenly thrust into the broadcast manager role for the National Nightly News when the former manager, Dave, flees the country, forcing Alex to edit the election-night broadcast in his place.
+
+The left-wing to far-left progressive political party Advance, led by lawyer Julia Salisbury and television personality Peter Clement, delivers an acceptance speech for an unexpected landslide victory that occurs after the previous government suffers constant scandals and economic problems, leading to a snap election. Advance implements several radical reforms, including wealth redistribution, right to die policies, a national quality assurance mark, increased police forces, and nationalisation of several large corporations. Over time, Advance becomes increasingly authoritarian in its governance, including limiting the freedom of the press and requesting censorship of anti-government statements. A resistance group known as Disrupt forms, seeking to remove Advance, reverse its policies, and redistribute wealth back to the formerly wealthy to counteract Advance's agenda.
+
+As the event progresses, it is later revealed that Advance's wealth redistribution policies successfully reduce poverty in the country and create a budget surplus. An intergovernmental organisation, the World Council, a majority of whose members view Advance as a threat due to concerns that it is inspiring further left-wing government uprisings and seeks to cripple their wealth redistribution policy, places harsh sanctions on the country that later also includes a blockade, causing economic troubles, eventually causing Advance to declare war.
+
+Disillusioned due to being fed up with the increase in soft news stories and censorship, anchor Jeremy Donaldson snaps live on-air and holds the studio hostage at gunpoint. Depending on the player's response, Jeremy ends up dying by suicide, being shot dead by police, or being arrested. Disrupt starts to infrequently hijack Channel One's broadcasts via broadcast signal intrusion. Ten weeks following this incident, Advance retaliates against the World Council's blockade by detonating nuclear explosives in four major cities on the continent, killing 14 million people. It threatens to detonate more devices if the countries do not unconditionally surrender, causing Advance to win the war and annex several World Council nations, which leads to the creation of a new federal country known as the "United Territories" which features 36 previously independent states that are only identified with a territory number, with the original nation becoming known as "Territory One".
+
+A year and a half later, Channel One is nationalised, Peter has died, and Disrupt is branded as a terrorist group after staging attacks. Disrupt spokesperson Alan James asks Alex to manipulate the broadcast to start an uprising against the Advance government. Advance is aware of the uprising and sends in the military to defeat Disrupt. Depending on Disrupt's popularity and whether Alex successfully manipulates the broadcast, Alan either retreats while bringing down the broadcast tower or fails to take it down and is killed. Four and a half years later, The National Nightly News is rebranded as a soft media program called the NNN. Advance attributes rapidly rising sterility to the nuclear fallout from the war, and Advance propaganda has reached young minds, though continued improvements in its citizens' standard of living during the period cause many other nations to seek to join the United Territories.
+
+Nearly two years later, the NNN rebrands again as a talk show called The Nightly Show. Julia appears as a surprise guest to present the winner of the National Anthem competition. Four different final segments play out depending on whether Jeremy and Alan are alive or deceased, leading to Jeremy, Alan, both, or neither interrupting the broadcast for various reasons. Each final segment allows the player to play a tape exposing either Advance or Disrupt, resulting in fourteen different epilogues depending on whether the tape was played and the player's political stance.
+
+## Cast
+- Paul Baverstock as Jeremy Donaldson
+- Sarah Gibbons as Jenny
+- Andrea Valls as Megan Wolfe
+- Claire Racklyeft as Julia Salisbury
+- Roger Alborough as Peter Clement
+- Joseph Ayre plays a young Peter Clement
+- Jonathan Hawkins as Alan James
+- Dan Ellis as Geoff Algebra
+- Jade Johnson as Robyn Shorte
+- George Vere as Patrick Bannon
+- Vere also plays Patrick's father, Graham Bannon
+- Adam Willis as Tommy Harris
+- Helen Potter as Phillipa Rayden
+- Emma Mulkern as Francis, later Not Patrick
+
+## Development
+
+The first episode of Not For Broadcast was released in early access on 30 January 2020, with the developers stating their intention to keep it in early access for approximately eighteen months while updating three free new episodes that caused the game's price to increase. Days before filming began for a second episode, the COVID-19 pandemic in the United Kingdom led to lockdowns which ceased all production. Instead of pausing production, the developers chose to create a bonus chapter titled Not For Broadcast: Lockdown, which contains a new storyline, with the cast being stuck at home "as they shelter from a rampaging horde of animatronic children's toys." The chapter was released alongside a new challenge mode, featuring four different challenge variations. Due to the lockdown delaying production on the game, the original plan to have four episodes was revised, and the story was rewritten to be told in three episodes instead. Finally, a year after the original release, on 28 January 2021 a second episode was released, which showcased impacts of certain decisions in previous chapters and was released together with an hour-long documentary, Not for Broadcast: Lights, Camera, Lockdown, about how the development team behind the game managed to produce two video-filled updates of the game amidst a global pandemic. After releasing Episode 2, the production was halted once again by the COVID-19 pandemic lockdowns, which further delayed the release of Episode 3 until 25 January 2022.
+
+In March 2023, tinyBuild bought NotGames, the studio behind Not for Broadcast, ahead of the console launch. In December 2023, tinyBuild sold off the studio as part of a wider company restructure and layoffs, but retained the Not for Broadcast IP.
+
+## Reception
+
+Reception
+
+Aggregate score
+| Aggregator | Score
+| Metacritic | 82/100
+
+Review scores
+| Publication | Score
+| Edge | 7/10
+| Hardcore Gamer | 5/5
+| PC Gamer (US) | 85/100
+| Screen Rant | 4.5/5
+
+Not For Broadcast received generally positive reviews from critics both in early access and upon its full release. The game was complimented for its innovative concept and gameplay, including the satirical over-the-top content video segments and the production control room mechanics. Criticism went to its "on-the-nose political commentary" in the earliest early access version, with Cass Marshall writing for Polygon "[the game is] laying it on pretty thick." On Steam, the game has "overwhelmingly positive" user reviews.
+
+According to Guinness World Records, the game has a record of the "Most Full Motion Video footage in a videogame", clocking in at 42 hours, 57 minutes, and 52 seconds. This, in turn, was also covered positively by multiple media outlets.
+
+The game was nominated for the Seumas McNally Grand Prize at the 2023 Independent Games Festival Awards. It was also nominated for the "Outstanding Game, Simulation" and "Outstanding Writing in a Comedy" awards at the 22nd Annual NAVGTR Awards, both of which went to Japanese Rail Sim: Journey to Kyoto and Teenage Mutant Ninja Turtles: Shredder's Revenge. The game was also nominated for Game Beyond Entertainment at the 19th British Academy Games Awards, which went to Endling: Extinction is Forever; and for "Narrative Innovation of the Year" at the MCV/Develop Awards, which went to As Dusk Falls.
+
+Zero Punctuation named it the Fifth Best Game of 2022.
+
+### Accolades
+| Date | Award | Category | Recipient(s) | Result | Ref.
+| 2023 | 25th Independent Games Festival | Seumas McNally Grand Prize | Not For Broadcast | Nominated |
+| 19th British Academy Games Awards | Game Beyond Entertainment | Nominated |
+
+## Downloadable content
+
+On 24 January 2023 the game developers and TinyBuild announced the development of three new episodes as premium DLC. The first is called Live & Spooky which sees Alex editing an episode of a late-night paranormal investigation show set in January 1985, where journalist Patrick Bannon is a featured guest in a mystery surrounding an abandoned film studio. The release date for the DLC along with the Season Pass were both announced during IGN Fan Fest on 17 February 2023 and were released on 23 March 2023. The second one is called Bits of Your Life, where the player, as Dave, produces a broadcast where Peter Clement's life and career is told. It was released on 14 November 2023. Finally, the third and last episode is called The Timeloop, where the first televised science experiment is presented on a special broadcast of the National Nightly News called the "Night of Smiles", as Alex and Boseman find themselves trapped in a timeloop. It was released on 29 August 2024.
+
+## Notes
+- ↑ According to the day sequence and other sources in-game, the game begins on 8 November 1984 and ends on 23 December 1991.
+
+## References
+- ↑ "Satirical propaganda sim Not For Broadcast gets Episode 2 release date" (Press release). Games Press. 11 November 2020. Archived from the original on 14 April 2021. Retrieved 14 April 2021.
+- ↑ Morton, Lauren (13 January 2020). "Not For Broadcast is a hectic dystopian TV simulator". Rock Paper Shotgun. Archived from the original on 14 April 2021. Retrieved 14 April 2021.
+- ↑ Clayton, Natalie (1 February 2020). "Dystopian telly-wrangler Not For Broadcast is now live in early access". Rock Paper Shotgun. Archived from the original on 14 April 2021. Retrieved 14 April 2021.
+- ↑ Marshall, Cass (10 March 2020). "You'll be able to tank careers for higher ratings in Not for Broadcast's updates". Polygon. Archived from the original on 14 April 2021. Retrieved 14 April 2021.
+- ↑ "Not For Broadcast - Launch Trailer". IGN. 25 January 2022. Archived from the original on 25 January 2022. Retrieved 25 January 2022.
+- ↑ "'Not For Broadcast' Is Coming To PlayStation and Xbox Consoles In March, Includes Live & Spooky DLC - Trailer". WorthPlaying. Retrieved 12 November 2023.
+- ↑ Watts, Rachel (6 January 2020). "Manipulate the politics of a country in FMV game Not For Broadcast". PC Gamer. Archived from the original on 11 May 2022. Retrieved 14 April 2021.
+- ↑ "Not For Broadcast Credits". notgames.co.uk. Archived from the original on 3 February 2022. Retrieved 20 January 2021.
+- 1 2 LeClair, Kyle (4 February 2020). "My Time as a Dystopian News Editor in Not For Broadcast". Hardcore Gamer. Archived from the original on 14 April 2021. Retrieved 14 April 2021.
+- ↑ "Keep the news on air from home in Not For Broadcast: Lockdown, out now" (Press release). Games Press. 25 June 2020. Archived from the original on 14 April 2021. Retrieved 14 April 2021.
+- ↑ Marshall, Cass (25 June 2020). "Not For Broadcast updates with the free Lockdown chapter". Polygon. Archived from the original on 14 April 2021. Retrieved 14 April 2021.
+- ↑ Broadley, Logan (28 January 2021). "Not For Broadcast gets a massive new update with Episode 2". PC Invasion. Archived from the original on 6 March 2021. Retrieved 14 April 2021.
+- ↑ Davis, Wes (29 January 2021). "Perpetuate Dystopia or Don't, in Not For Broadcast - Episode 2". Hardcore Gamer. Archived from the original on 8 February 2021. Retrieved 14 April 2021.
+- ↑ "Acclaimed Newsroom Sim Not For Broadcast Launches Biting New Chapter!". PC Game. 28 January 2021. Archived from the original on 6 May 2021. Retrieved 14 April 2021.
+- ↑ Ngan, Liv (6 December 2023). "Layoffs reported at Hello Neighbor publisher TinyBuild". Eurogamer. Retrieved 12 July 2026.
+- 1 2 "Preliminary Unaudited Results to YE 31 Dec 2023". Retrieved 12 July 2026.
+- ↑ "Not for Broadcast for PC Reviews". Metacritic. Archived from the original on 13 March 2022. Retrieved 19 June 2022.
+- ↑ "Not For Broadcast". Edge. No. 369. February 2022. p. 121.
+- 1 2 LeClair, Kyle (9 February 2022). "Review: Not for Broadcast". Hardcore Gamer. Archived from the original on 8 March 2022. Retrieved 20 June 2022.
+- 1 2 Evenden, Ian (21 February 2022). "Not for Broadcast review". PC Gamer. Archived from the original on 20 June 2022. Retrieved 20 June 2022.
+- ↑ Lindner, Natalie (25 January 2022). "Not For Broadcast Review: A Satirical Simulator Must-Have". Screen Rant. Archived from the original on 20 June 2022. Retrieved 20 June 2022.
+- ↑ "Not for Broadcast: un concept étonnant à peaufiner et perfectionner" [Not for Broadcast: an amazing concept to refine and perfect]. Jeuxvideo.com (in French). 26 February 2020. Archived from the original on 14 April 2021. Retrieved 14 April 2021.
+- ↑ Priestman, Chris (30 January 2020). "Not For Broadcast mixes '80s newsroom satire with Papers, Please". PC Gamer. Archived from the original on 15 April 2021. Retrieved 14 April 2021.
+- ↑ Marshall, Cass (29 January 2020). "This high-pressure propaganda sim can't stop getting silly". Polygon. Archived from the original on 14 April 2021. Retrieved 14 April 2021.
+- ↑ Hogarty, Steam (4 February 2020). "Premature Evaluation: Not For Broadcast". Rock Paper Shotgun. Archived from the original on 14 April 2021. Retrieved 14 April 2021.
+- ↑ "Most Full Motion Video footage in a videogame". Guinness World Records. 12 January 2022. Archived from the original on 21 January 2022. Retrieved 21 January 2022.
+- ↑ Sheehan, Gavin (6 February 2022). "Not For Broadcast Claims New Guinness World Record". bleedingcool.com. Archived from the original on 8 February 2022.
+- ↑ Mejia, Ozzy (24 January 2023). "Independent Games Festival Awards 2023 finalists revealed". Shacknews. Archived from the original on 28 January 2023. Retrieved 1 February 2023.
+- ↑ "Elden Ring wins Game of the Year from NAVGTR®". NAVGTR. 14 February 2023. Archived from the original on 17 February 2023. Retrieved 17 February 2023.
+- ↑ Howard, Jessica (2 March 2023). "God Of War Ragnarok And Stray Among Top Nominees On 2023 BAFTA Games Awards List". GameSpot. Archived from the original on 2 March 2023. Retrieved 2 March 2023.
+- ↑ Gardner, Matt (30 March 2023). "Bafta Games Awards 2023 Winners: 'Vampire Survivors' Shocks As Best Game". Forbes. Archived from the original on 30 March 2023. Retrieved 30 March 2023.
+- ↑ Pavey, Vince (6 April 2023). "Here are the finalists for the 2023 MCV/DEVELOP Awards!". MCV/Develop. Archived from the original on 19 April 2023. Retrieved 20 April 2023.
+- ↑ Shoemaker, Richie (12 May 2023). "Congratulations to the 2023 MCV/DEVELOP Award winners!". MCV/Develop. Archived from the original on 12 May 2023. Retrieved 12 May 2023.
+- ↑ Croshaw, Ben "Yahtzee" (4 January 2023). "The Best, Worst, and Blandest of 2022 – Zero Punctuation". The Escapist. Archived from the original on 1 February 2023. Retrieved 1 February 2023.
+- ↑ Tran, Edmond (23 March 2023). "IGF Awards 2023: Full list of winners and finalists – GamesHub". www.gameshub.com. Retrieved 23 July 2023.
+- ↑ "2023 BAFTA Games Awards: The Winners". BAFTA Games Awards. 30 March 2023. Archived from the original on 31 March 2023. Retrieved 30 March 2023.
+- ↑ TinyBuild (18 February 2023). "Not For Broadcast: Live & Spooky DLC - Official Gameplay Trailer" (video). Youtube. Archived from the original on 8 March 2023. Retrieved 8 March 2023.
+- ↑ NotGames. "Not For Broadcast: Bits of Your Life". Steam. Archived from the original on 8 March 2023. Retrieved 8 March 2023.
+- ↑ "Not For Broadcast - Official 'Bits of Your Life' DLC Launch Trailer". 14 November 2023. Retrieved 26 January 2024.
+- ↑ NotGames. "Not For Broadcast: The Timeloop". Steam. Archived from the original on 8 March 2023. Retrieved 8 March 2023.
+
+## Further reading
+- Paterson, Alex (5 March 2020). "Writing, directing, and designing FMV censorship simulator Not for Broadcast". Gamasutra (Interview). Interviewed by Harris, John.
+
+## External links
+- Official website
+- Developer website
+- Not For Broadcast at IMDb
+| v; t; e tinyBuild
+| Game Franchises |
+| Hello Neighbor | Hello Neighbor; Hello Neighbor: Hide & Seek; Secret Neighbor; Hello Neighbor 2; Hello Neighbor Nicky's Diaries; Hello Engineer; Hello Neighbor: Search and Rescue; Hello Neighbor 3; Hello Neighbor: Feather Cage
+| Kill It with Fire | Kill It with Fire; Kill It with Fire VR; Kill It with Fire 2
+| Party Hard | Party Hard; Party Hard Go; Party Tycoon; Party Hard 2
+| Other Games (by release year) |
+| 2011–2014 | No Time to Explain; Fearless Fantasy; Lovely Planet
+| 2015–2018 | Punch Club; SpeedRunners; The Final Station; Diaries of a Spaceport Janitor; Clustertruck; Mr. Shifty; Streets of Rogue; Guts and Glory; Graveyard Keeper; Rapture Rejects
+| 2019–2022 | Pathologic 2; Lovely Planet 2: April Skies; Totally Reliable Delivery Service; Not For Broadcast; Hellpoint; Black Skylands; Potion Craft; Tinykin; Asterigos: Curse of the Stars; Despot's Game
+| 2023–2025 | The Bookwalker: Thief of Tales; The King Is Watching; Of Ash and Steel
+| 2026–2028 | ReStory
+| TBA | Kingmakers
+
+Retrieved from "https://en.wikipedia.org/w/index.php?title=Not_For_Broadcast&oldid=1390866923"
+
+Categories:
+- 2022 video games
+- Dystopian video games
+- Full-motion video games
+- Metafictional video games
+- Political satire video games
+- Political video games
+- Self-reflexive video games
+- Single-player video games
+- TinyBuild games
+- Video games about nuclear war and weapons
+- Video games about toys
+- Video games developed in the United Kingdom
+- Video games postponed due to the COVID-19 pandemic
+- Video games set in Europe
+- Video games set in the 1980s
+- Video games set in the 1990s
+- Video games with multiple endings
+- Windows games
+- Windows-only games
+- Works about censorship
+- Works about media manipulation
+- Works about propaganda
+- Works about television
+
+Hidden categories:
+- Articles with short description
+- Short description matches Wikidata
+- Use dmy dates from November 2023
+- Articles using Infobox video game using locally defined parameters
+- Articles using Wikidata infoboxes with locally defined images
+- Articles with specifically marked weasel-worded phrases from September 2024
+- Wikipedia articles that are excessively detailed from February 2023
+- All articles that are excessively detailed
+- Wikipedia articles with style issues from February 2023
+- All articles with style issues
+- Articles using Video game reviews template in single platform mode
+- CS1 French-language sources (fr)

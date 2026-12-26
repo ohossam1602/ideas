@@ -1,0 +1,43 @@
+ADDRESS: https://theguidehall.com/stock-shelves-supermarket-simulator-co-op/
+READ ON: 2026-12-25
+
+# You Can Stock Shelves Together in Supermarket Simulator Co-op - The Guide Hall
+
+Screenshot by The Guide Hall
+
+# You Can Stock Shelves Together in Supermarket Simulator Co-op
+
+Brandon Morgan·
+News
+·October 9, 2025
+
+Following a successful launch in June 2025, Supermarket Simulator quickly became a top-selling management game that stole my attention, and I’m not the only one. It was frantic in a fun way, stocking shelves and checking out customers while counting out change, but the sense of progression kept us pushing forward in our virtual day jobs. Now, Supermarket Simulator is co-op, and you can share your day shift with a friend or three!
+
+With the co-op update launch, Supermarket Simulator now supports up to four players. You can all stock shelves, serve customers, deliver online orders, and help pick and choose design options when expanding the supermarket from the ground up. Oh, yeah, and you should absolutely designate one person as janitor.
+
+###### Keep Reading: Check Out Emberville, an RPG With Farming Sim and Crafting Mechanics
+
+## Supermarket Simulator Co-op Hotfix
+
+Following the co-op update release, developer Nokta Games released a hotfix to enhance the multiplayer experience. The patch notes include:
+- Fixed a connection error issue on macOS.
+- Fixed various UI issues affecting ultrawide resolutions.
+- Fixed an issue where saves could revert to an old backup. (Please note: already reverted saves cannot be recovered.)
+- Added an error message when attempting to connect to rooms created on different platforms.
+- Fixed an issue where selecting “New Game” with only one save slot available could load an old save instead of creating a new one.
+- Fixed an issue where old save files could not load properly
+- Fixed an issue where crosshair customization do not work properly
+
+For more Gaming News prioritizing indie and lesser-known titles, trust in The Guide Hall to keep you informed!
+
+### Related
+
+## Operator: Weapons Guide
+
+## Dredge: Where to Find the Photographer
+
+## Ghost of Tsushima: A Guide to 10 Powerful Builds to Elevate Your Experience
+
+## Dredge: Where to Find Sea Cucumber
+
+## Stellaris: How to Create Sectors

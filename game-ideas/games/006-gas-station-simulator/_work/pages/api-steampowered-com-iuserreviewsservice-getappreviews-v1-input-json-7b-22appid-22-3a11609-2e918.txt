@@ -1,0 +1,44 @@
+ADDRESS: https://api.steampowered.com/IUserReviewsService/GetAppReviews/v1/?input_json=%7B%22appid%22%3A1160920%2C%22filter%22%3A0%2C%22languages%22%3A%5B%22all%22%5D%2C%22day_range%22%3A0%2C%22review_type%22%3A0%2C%22purchase_type%22%3A1%2C%22num_per_page%22%3A1%2C%22cursor%22%3A%22%2A%22%7D
+READ ON: 2026-12-25
+
+{
+ "response": {
+  "query_summary": {
+   "num_reviews": 1,
+   "review_score": 5,
+   "review_score_desc": "Mixed",
+   "total_positive": 929,
+   "total_negative": 425,
+   "total_reviews": 1354
+  },
+  "reviews": [
+   {
+    "recommendationid": "122245360",
+    "author": {
+     "num_reviews": 35,
+     "playtime_forever": 960,
+     "playtime_last_two_weeks": 0,
+     "playtime_at_review": 129,
+     "last_played": 1682320755
+    },
+    "language": "english",
+    "review": "So far i can only say...\nIt had so much potential and wasted a lot of it. \nConstant hand holding. Not letting the player play by himself. Just not enough time to prepare the orders. Cutting is extremely bad. Things you try to pick up often do not react properly or you simply pick up something you didn't want to pick up. Or worse if you try to put something down. \nDriving is... like trying to walk with wet noodle feet. Very wonky.\n\nIf the game would just let you do things you want to do, it would be fine. Like this it constantly tells you. \"NO! You are supposed to make PIZZA! NO! NOT BURGERS!\"\nThis is.. awful. Sorry. But this is just a huge disappointment. \nI will play a bit more but so far the biggest point of failure is the whole preparation of food itself. A normal food truck would FIRST prepare the things he needs by slicing them and THEN take in orders. Like this you are in such an awful rush and nearly never have enough time to prepare 2-3 orders at once. \n\nYou  have to change this ASAP. Give me 5 minutes preparation time before the first orders fly in. Let me choose when to open the front.\nLike this it is just god damn awful and frustrating. \nIf something is done about this i will of course update my review. But so far this is.. a hot mess. Nothing else. And i had high hopes for this game. The demo itself was nice but already gave me a bit of a weird feeling that i will not play myself, but have to do what the game is telling me all the time. And so far it is exactly that.\n\nEdit:\nIt gets worse. MUCH WORSE.\nYour food is spoiled? Well then you have to start a new selling point before you can throw it away, since you can't do that out of your inventory in your base. No you have to deal with customers, have next to no space for ingredients, since the spoiled shit is taking up all the slots and only THEN you can throw away the spoiled stuff. \n\nNot like a normal person would do, doing inventory at home and see what they have to restock or clean up. \n\nI thought really it can't get much worse than not being even able to cut and slice stuff beforehand so you can actually do your job normally in the game. \nNo now you can't even throw away the garbage. \nWhat is even more ridiculous is how fast the stuff spoils. And especially things that should not even spoil in the first place. Soy sauce is spoiling... meanwhile Mayo doesn't.\nYou fucking kidding me?\n\nI really looked forward to this game so much. But like this it is a novelty for an hour and once you run into these issues and have no real way of dealing with them... you realize how messed up the game really is.",
+    "timestamp_created": 1663187371,
+    "timestamp_updated": 1663332370,
+    "voted_up": false,
+    "votes_up": 207,
+    "votes_funny": 2,
+    "weighted_vote_score": 0.9001463651657104,
+    "comment_count": 17,
+    "steam_purchase": true,
+    "received_for_free": false,
+    "written_during_early_access": false,
+    "primarily_steam_deck": false,
+    "refunded": false
+   }
+  ],
+  "cursor": "AoMFQFR/0CAAAAAFP+zN/wAAAABwj6rSAw==",
+  "day_range_used": 0,
+  "total_matching": 1354
+ }
+}

@@ -1,0 +1,109 @@
+ADDRESS: https://clawsomegamer.com/how-schedule-1-calculates-product-prices
+READ ON: 2026-12-25
+
+# Schedule 1 Mix Price Calculation System ExplainedProduct Price Calculator
+
+Skip to main content
+
+Clawsomegamer
+
+Contact Us
+
+Menu
+
+Menu
+
+Support Us
+
+Menu
+
+Tips
+
+# How Schedule 1 Calculates Product Prices
+
+By Jake Bishop Published on April 2, 2025 (Updated on July 19, 2025)
+
+Add Clawsomegamer on Google
+
+Update: We have an updated Price and Profit Margin Calculator for you. If you want to experiment with recipes and find out effects, addiction rate, and costs. Use this calculator.
+
+You can do your best to create amazing new mixing recipes in Schedule 1 but you can’t really hit the nail on the head every time without know how the game’s price calculation system works.
+
+Each mix you create in Schedule 1 gets a price tag attached to it. You can then sell it off for that price or keep mixing it until you get something more expensive.
+
+This process can consume and waste resources but if you know how the prices are determined, you can get the best and most expensive “products” every time.
+
+Related
+
+### Schedule 1 Recipe Mix Price and Effects Calculator
+
+## Schedule 1 Product Price Calculation System Explained
+
+When we talk about price of a product in Schedule 1, know that the prices are tied to the effects a product has. Not only what type of effects but how many it has impacts the overall market price.
+
+Each of these different effects has a value attached to it. The equation to calculate the price of any product is:
+
+Base price of the product × (1 + sum of the value of the effects).
+
+The base price of the product in Schedule 1 is not what you see in the game. For example, all of the herbs in-game have the exact same base price of $35.
+
+Moreover, there are positive and negative effects attached to each product. There are 26 positive and 8 negative effects in Schedule 1. But only the positive effects have a price value which means negative effects of a product have no impact on the price.
+
+Here is the effects and the values attached to them:
+
+The most valuable effects are Shrinking, Zombifying, and Cyclopian, with base values of 0.6, 0.58, and 0.56, respectively.
+
+If an herb has all three of these effects, their values would sum to 1.74. Adding 1 gives us 2.74, which, when multiplied by the base price of 35, gives a final price of 95.9 for the herb.
+
+With this calculation system, let’s create the most profitable mix at the time of this writing:
+
+Highest Profit Known Mix:
+- OG Kush + Paracetamol + Cuke + Paracetamol + Gasoline + Cuke + Mega Bean + Battery
+- Sale price: $164
+- Total cost: $34
+- Profit: $130
+
+Note: The profit is calculated by taking the sale price minus the total cost of ingredients used in the mix.
+
+## Schedule 1 Product Price Calculator
+
+To calculate the final price with Clawsomegamer’s calculator, select the effects and add the base value of your product.
+
+## Product Price Calculator
+
+Base Price:
+Select Effects:
+
+Final Price = Base Price × (1 + ∑ Effect Values)
+
+No effects selected
+
+$100.00
+
+Jake Bishop
+
+Hi I am Jake. I report on the latest news and occasionally write the best video game walkthroughs and guides for you.
+Been here for 15 years, don't plan on leaving anytime soon.
+
+schedule 1
+
+### Related Posts
+
+#### How to Unlock PRAGMATA True Ending?
+
+#### How to Get Hound’s Claws in Crimson Desert?
+
+#### How to Get the Claw Fishing Rod in Crimson Desert?
+
+#### Crimson Desert: How to Defeat Beloth the Darksworn?
+
+#### How to Complete the Sliding Down the Slope Challenge in Crimson Desert?
+
+#### How to Complete the Dragon’s Stone Chamber Puzzle in Crimson Desert?
+
+### Latest
+- How to Lure and Catch Animals in Hytale
+- 2 Ways To Save Bad Grief On Day 4 In Pathologic 3
+- How to Get New Crafting Recipes in Pathologic 3
+- How to Save Rubin (Grace’s Visions + Fugitive Thought) in Pathologic 3
+- How to Get Bundle and Spore From Oyun in Pathologic 3

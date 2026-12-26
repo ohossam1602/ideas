@@ -1,0 +1,196 @@
+ADDRESS: https://schedule1.tools/how-it-works
+READ ON: 2026-12-25
+
+# How Mixing Works | Schedule1 Tools
+
+# How Mixing Works
+
+Master the mechanics behind substance mixing in Schedule 1. Learn how effects, ingredients, and rules combine to create profitable mixes.
+
+Try the CalculatorBrowse Mixes
+
+## The Mixing Algorithm
+
+How substances combine and transform
+
+Each substance brings a unique effect to the mix. However, there are set rules that determine how different substances and their effects interact with existing substances and effects.
+
+When a substance is introduced to a mix, it applies rules based on the substance itself — telling which effects to mix into what. After a mix is performed, the default substance adds its own "Default" effect to the mix (if there is space).
+
+Each "Strain" is only allowed to have up to 8 effects at a time. When a mix is done and we try to add the default effect, if we are at that limit the default effect is not added.
+
+### Step-by-step process
+- 1.Initialize with base product and its inherent effects
+- 2.For each substance: apply interaction rules (replace effects when conditions match)
+- 3.Add the substance's default effect if under 8 effects and not already present
+- 4.Calculate cost (sum of ingredient prices)
+- 5.Calculate sell price: Base price × (1 + sum of effect multipliers)
+- 6.Profit = Sell price − Cost
+
+## Pricing Formula
+
+How sell price and profit are calculated
+
+Selling Price = Base Price × (1 + Total Effect Multiplier)
+
+The total effect multiplier is the sum of each effect's multiplier. Effects with 0 multiplier add variety but don't increase price.
+
+Profit = Selling Price − Cost (sum of all ingredient prices)
+
+## Products (Base)
+
+Every mix starts with a base product
+
+OG Kush
+
+Base: $35 • Street Rat I • Calming
+
+Sour Diesel
+
+Base: $35 • Street Rat IV • Refreshing
+
+Green Crack
+
+Base: $35 • Hoodlum II • Energizing
+
+Grandaddy Purple
+
+Base: $35 • Hoodlum IV • Sedating
+
+Meth
+
+Base: $70 • Hoodlum I
+
+Cocaine
+
+Base: $150 • Enforcer I
+
+Shrooms
+
+Base: $65 • Hustler I
+
+## Effects
+
+Each effect has a multiplier that affects sell price
+
+### Standard Effects
+
+Calming×0.10Euphoric×0.18Focused×0.16Munchies×0.12Refreshing×0.14Calorie-Dense×0.28Energizing×0.22Gingeritis×0.20Sedating×0.26Sneaky×0.24Athletic×0.32Balding×0.30Foggy×0.36Slippery×0.34Spicy×0.38Bright-Eyed×0.40Glowing×0.48Jennerising×0.42Thought-Provoking×0.44Tropic Thunder×0.46Anti-Gravity×0.54Cyclopean×0.56Electrifying×0.50Long Faced×0.52Shrinking×0.60Zombifying×0.58
+
+### 0 Multiplier Effects
+
+Add variety but don't affect price
+
+ParanoiaSmellyDisorientingToxicLaxativeSeizure-InducingSchizophreniaExplosive
+
+## Ingredients
+
+Each has a cost and default effect
+
+Addy
+
+$9 • Thought-Provoking
+
+Hustler II
+
+Banana
+
+$2 • Gingeritis
+
+Street Rat I
+
+Battery
+
+$8 • Bright-Eyed
+
+Peddler V
+
+Chili
+
+$7 • Spicy
+
+Peddler IV
+
+Cuke
+
+$2 • Energizing
+
+Street Rat I
+
+Donut
+
+$3 • Calorie-Dense
+
+Street Rat I
+
+Energy Drink
+
+$6 • Athletic
+
+Peddler I
+
+Flu Medicine
+
+$5 • Sedating
+
+Hoodlum IV
+
+Gasoline
+
+$5 • Toxic
+
+Hoodlum V
+
+Horse Semen
+
+$9 • Long Faced
+
+Hustler III
+
+Iodine
+
+$8 • Jennerising
+
+Hustler I
+
+Mega Bean
+
+$7 • Foggy
+
+Peddler III
+
+Motor Oil
+
+$6 • Slippery
+
+Peddler II
+
+Mouth Wash
+
+$4 • Balding
+
+Hoodlum III
+
+Paracetamol
+
+$3 • Sneaky
+
+Street Rat I
+
+Viagor
+
+$4 • Tropic Thunder
+
+Hoodlum II
+
+## Interaction Rules
+
+Click to expand each ingredient's rules
+
+When a substance is added, it can replace existing effects based on these rules. A rule applies when the "If Present" effect exists and the "Replace With" effect does not.
+
+## Ready to mix?
+
+Put your knowledge to use with our calculator
+
+Mixing CalculatorBrowse Community Mixes

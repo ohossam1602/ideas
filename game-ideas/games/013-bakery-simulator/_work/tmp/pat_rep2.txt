@@ -1,0 +1,1 @@
+(score|quality|rating|percent|%).{0,60}(reputation|relationship|perk|count)|(reputation|relationship|perk).{0,60}(score|quality|rating|\d+ ?%)

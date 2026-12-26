@@ -1,0 +1,131 @@
+ADDRESS: https://www.pcgamingwiki.com/wiki/EmergeNYC
+READ ON: 2026-12-25
+
+# EmergeNYC
+
+- Page
+- Discussion
+- Read
+- View source
+- View history
+
+# EmergeNYC
+
+From PCGamingWiki, the wiki about fixing PC games
+
+This page is a stub: it lacks content and/or basic article components. You can help to expand this page by adding an image or additional information.
+
+EmergeNYC
+
+| Developers
+| | FlipSwitch Games
+| Release dates
+| Windows | Early access
+| macOS (OS X) | Early access
+| Taxonomy
+| Themes | North America
+
+| ## Contents; 1 Availability; 2 Game data; 2.1 Configuration file(s) location; 2.2 Save game data location; 2.3 Save game cloud syncing; 3 Video; 4 Input; 5 Audio; 5.1 Localizations; 6 Other information; 6.1 API; 7 System requirements; 8 Notes; 9 References
+
+General information
+
+Steam Community Discussions
+
+## Availability
+| Source | DRM | Notes | Keys | OS
+| Steam | | | |
+
+## Game data
+
+### Configuration file(s) location
+| System | Location
+| Windows |
+| macOS (OS X) |
+| Steam Play (Linux) | <SteamLibrary-folder>/steamapps/compatdata/461430/pfx/[Note 1]
+
+### Save game data location
+| System | Location
+| Windows |
+| macOS (OS X) |
+| Steam Play (Linux) | <SteamLibrary-folder>/steamapps/compatdata/461430/pfx/[Note 1]
+
+### Save game cloud syncing
+| System | Native | Notes
+| Steam Cloud | |
+
+## Video
+| Graphics feature | State | Notes
+| Widescreen resolution | |
+| Multi-monitor | |
+| Ultra-widescreen | |
+| 4K Ultra HD | |
+| Field of view (FOV) | |
+| Windowed | |
+| Borderless fullscreen windowed | |
+| Anisotropic filtering (AF) | |
+| Anti-aliasing (AA) | |
+| Vertical sync (Vsync) | |
+| 60 FPS and 120+ FPS | |
+| High dynamic range display (HDR) | |
+| Color blind mode | | See the glossary page for potential alternatives.
+
+## Input
+| Keyboard and mouse | State | Notes
+| Remapping | |
+| Mouse sensitivity | |
+| Mouse acceleration | |
+| Mouse input in menus | |
+| Keyboard and mouse prompts | |
+| Mouse Y-axis inversion | |
+| Controller | |
+| Controller support | |
+
+## Audio
+| Audio feature | State | Notes
+| Separate volume controls | |
+| Surround sound | |
+| Subtitles | |
+| Closed captions | |
+| Mute on focus lost | |
+| Royalty free audio | |
+
+### Localizations
+| Language | UI | Audio | Sub | Notes
+| English | | | |
+
+## Other information
+
+### API
+| Executable | 32-bit | 64-bit | ARM | Notes
+| Windows | | | |
+| macOS (OS X) | | | |
+
+## System requirements
+| Windows | macOS (OS X)
+| Windows
+| | Minimum
+| Operating system (OS) |
+| Processor (CPU) | Mult-Core processor with 64 bit support
+| System memory (RAM) | 4 GB
+| Storage drive (HDD/SSD) |
+| Video card (GPU) | Nvidia GeForce GTX 640 ATI Radeon 7750 or greater DirectX 10 compatible
+
+A 64-bit operating system is required.
+
+## Notes
+- ↑ 1.0 1.1 Notes regarding Steam Play (Linux) data:
+- File/folder structure within this directory reflects the path(s) listed for Windows and/or Steam game data.
+- Use Wine's registry editor to access any Windows registry paths.
+- The app ID (461430) may differ in some cases.
+- Treat backslashes as forward slashes.
+- See the glossary page for details on Windows data paths.
+
+## References
+- ↑ Update 0.9.4 out now for Mac! Compatability with Apple Silicon - last accessed on 9 September 2022
+
+Categories:
+- Stubs
+- Windows
+- OS X
+- North America
+- Games

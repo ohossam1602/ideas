@@ -1,0 +1,1 @@
+cupcake|\bpastel(es)?\b|\btaart|\bkoek|\btårta|\bkakor|\btorta|\bdolci\b|\bsüti|\bdorty?\b(?<=dorty)|เค้ก|bánh ngọt|\bpasta\b.{0,20}(yap|ekle)|裱花|糖霜|奶油|アイシング|デコレーション|아이싱|\bicing|frosting|decorat\w* (the )?(cake|bread|donut|doughnut|muffin|cookie)|(cake|bread|donut|doughnut|muffin|cookie)\w* decorat|verzier|decorar (os|los) |украшать

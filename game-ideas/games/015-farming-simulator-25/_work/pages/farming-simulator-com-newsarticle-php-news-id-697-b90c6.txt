@@ -1,0 +1,236 @@
+ADDRESS: https://farming-simulator.com/newsArticle.php?&news_id=697
+READ ON: 2026-12-25
+
+# News | Farming Simulator
+
+- Merch-Shop
+- Downloads
+- Forum
+- Updates
+- Support
+- Company
+- Jobs
+- Argentina (en)
+- Australia (en)
+- Belgien (de)
+- Belgique (fr)
+- België (en)
+- Brasil (en)
+- Canada (en)
+- Canada (fr)
+- Česko (en)
+- Chile (en)
+- Danmark (en)
+- Deutschland (de)
+- España (en)
+- France (fr)
+- Hrvatska (en)
+- Ireland (en)
+- Italia (en)
+- Magyarország (en)
+- Nederland (en)
+- Norge (en)
+- Österreich (de)
+- Polska (pl)
+- Portugal (en)
+- România (en)
+- Schweiz (de)
+- Slovenija (en)
+- Slovensko (en)
+- South Africa (en)
+- Srbija (en)
+- Suisse (fr)
+- Suomi (en)
+- Sverige (en)
+- Svizzera (en)
+- United Kingdom (en)
+- United States (en)
+- Россия (en)
+- Україна (en)
+- 日本 (en)
+- BLOG
+- GAMES
+- MEDIA
+- DLC
+- MODS
+- TUTORIALS
+
+BUY NOW
+
+# Modding Contest: Submission Start! | Create a Mod for Farming Simulator 25 and win!
+November 16, 2026
+
+Update November 16th
+
+The submission phase of the Farming Simulator 25 Modding Contest starts now! Are you ready to show us what you've been working on?
+
+👉 Go to Submission 👈
+
+Content
+- Your Idea
+- Timeline
+- Categories
+- Prizes
+- Submission
+- Sponsors
+- Voting
+- Jury
+- Rules & Guidelines
+- Useful Links
+
+Do you have an unconventional idea for a map or a bold vision for a futuristic machine? Now is your time to bring it to life: Participate in the Modding Contest and win prizes from a prize pool worth over €30,000.
+
+Compete in four different categories: Best Mod, Best Map, Best Crossplay Mod, and Volvo Future Construction Machines. Already got an idea? From registration to winning: this article covers everything you need to know. Don’t miss this unique opportunity, join the Modding Contest and show the community what you've got!
+
+Before you jump into development, take a moment to answer a few key questions that help you to outline a goal:
+- What do you want to create?
+- Which category does your project fit into?
+- Why should players download your mod?
+- What makes your idea stand out?
+- Is your idea feasible?
+
+Once you have a solid concept, it's time to start. If you need technical help, be sure to visit the GIANTS Developer Network and check out our Discord server. There, you find plenty of information and people willing to assist.
+
+Let's start with the contest timeline! With the publication of this article, the first phase officially begins: Planning your mod.
+- Submission: from November 16th to January 15th (Deadline: 23:59)
+- During this submission phase, we'll be collecting all your creations
+- Take the time to polish your mod, but don't wait until the very last minute!
+- Setup Phase: we screen every submission, and check if they adhere to the rules (see below)
+- Voting Phase: March 15th to April 6th
+- Awarding winners: April 2027
+
+Once the submission period has ended, we'll review and prepare every entry. This includes testing each submitted mod to ensure it works as intended and is ready for the next phase of the contest.
+
+During the voting phase, all eligible entries will be evaluated by a selected jury made up of content creators, experienced modders, GIANTS Software employees, and you, the community. As soon as the voting process is completed, we present the winners in a live stream in April!
+
+There are four competition categories, each offering a unique opportunity to showcase your skills. Here's what you can enter:
+
+### Best Mod
+
+This category includes all non-map modifications, such as vehicles, implements, placeables, gameplay features, and other gameplay-enhancing content.
+
+### Best Map
+
+Show us your vision of the ultimate Farming Simulator 25 map! Entries must be original maps created specifically for this contest. Modifications or edits of existing maps are not eligible. The use of publicly available empty map templates is not permitted. All submitted maps must be based on an independently created map and comply with the requirements described in the rules.
+
+* Note (06 Aug): We updated the blog post on 06 August because its content did not match the official competition rules. In the event of any discrepancy, the rules published here take precedence.
+
+### Best Crossplay Mod
+
+This category is for mods designed to work on all supported platforms. To qualify, entries must comply with all current ModHub console requirements and must not include scripts, features, or content that would prevent certification under console platform guidelines.
+
+### Volvo Future Construction Machines
+
+The theme of this category is moving material. Think futuristic, think creative, and design a bold Volvo Construction Equipment concept that reimagines material handling!
+
+Voting is split equally: 50% Community Vote and 50% Special Volvo Jury Vote, judged by a dedicated Volvo jury, separate from the one evaluating the other contest categories.
+
+What's a contest without great prizes? Winners will receive their share of a prize pool worth more than €30,000. These prizes are made possible thanks to the generous support of our sponsors.
+
+## Submission: How to Submit Your Mods!
+
+Before you upload your creations, we've put together a quick guide to help you through the submission process. Here's everything you need to know to make sure your mod is successfully entered into the contest!
+
+### Submission Phase: Take Your Time!
+
+The submission phase runs from now until January 15th, 2027, at 23:59 CET. That means you'll have plenty of time to put the finishing touches on your creations before submitting them!
+
+There's no need to rush: All submissions will be treated equally, whether they're among the first or the last to arrive.
+
+Changed your mind or spotted something that needs fixing? No problem! You can withdraw your submission during the submission phase and upload an updated version. However, we recommend keeping the number of uploads to a minimum to avoid accidentally submitting the wrong version.
+
+### How to Submit Your Mod
+
+Ready to enter the contest? Submitting your creation is easy! Just follow these steps:
+- Log in to the ModHub: You'll need a ModHub account to participate. If you don't have one yet, you can create one here: Official ModHub.
+- Create a new submission: Once you're logged in, simply click on "New Mod".
+- Upload your creation: Make sure your mod's ZIP file follows the required naming format: "FS25C_exampleModName.zip".
+- Submit your entry: Once everything is ready, click the "Submit" button to complete your submission.
+
+### Having Trouble Submitting?
+
+If a red error message appears next to the "Submit" button, don't worry! There are a few things you should double-check:
+- Screenshots: Have you uploaded enough screenshots of your mod?
+- ModDesc: Was the modDesc file from your uploaded mod read correctly?
+- Manufacturer & Categories: Have you selected the manufacturer and categories directly on the mod page?
+
+Once you've checked these requirements and resolved any errors, you should be ready to submit your creation!
+
+### One Last Step: Don't Forget the Email!
+
+Successfully uploaded your mod? Great! There's just one more thing to take care of.
+
+After completing your submission, please send us an email as described in Section 7 of the official Modding Contest Ruleset.
+
+Make sure to follow the instructions outlined in the rules to complete the process.
+
+### Ready to Join the Contest?
+
+Whether you're creating an exciting new map, an innovative machine, or something completely unexpected, we're looking forward to seeing what you've come up with!
+
+Take your time, double-check your submission, and make sure you've read the official contest rules before entering.
+
+Good luck to all participants, and happy modding!
+
+The big question is: How are the winners selected?
+
+The final results are determined by two equally weighted votes: one from the community and one from the jury. Each contributes 50% to the final score. You will be able to vote on our website when the time comes and submissions stand ready!
+
+The jury consists of more than 20 members, including GIANTS Software employees, content creators, moderators, and experienced modders from around the world. Our goal was to assemble a jury that reflects the diversity and expertise of the Farming Simulator community.
+
+Please read the rules of the Modding Contest carefully!
+
+⚠️ RULES OF THE MODDING CONTEST ⚠️
+
+Only if your mod adheres to the rules you can find in our official ruleset, it is eligible to compete in the contest. Rule violations will result in disqualification of the submission. The rules include age restrictions, technical requirements, the use of AI, and more. Only submit a mod to the contest if you have read the rules and guidelines!
+- Modding Documentation
+- Tools & Downloads
+- Modding Tutorials
+- Official ModHub
+- Rules & Guidelines
+
+Highlights
+
+We're Hiring! Open Positions at GIANTS
+
+We're Hiring!
+
+Modding Contest: Submission Start! | Create a Mod for Farming Simulator 25 and win!
+
+Barnyard MeetUps - Info & Schedule for Upcoming Events
+
+Introducing the Community Cultivators Program!
+
+Getting closer to GIANTS? Let's do it!
+
+Patch Creation - What You Should Know
+
+Behind the scenes: Learn how patches are made!
+
+Mods & Testing - What You Should Know
+
+We discuss modding, testing & more. FAQ included.
+
+Follow
+
+🦙 Happy Holidays, farmers! 🎄 From all of us at GIANTS Software, we wish you & your loved ones a wonderful holiday season! 💚 Check out our blog for festive Christmas cards, support information & updates on mod testing. 👇 🔗 https://t.co/5UsAP4CP0T https://t.co/bFkFtOoQLy
+
+7 hours ago
+
+News Harvest XMAS Special is here! 🎄 Catch up on the latest Farming Simulator news, delivered straight from… an air duct? 🤔 Watch the full episode now! 👇 🔗 https://t.co/6HivESAxyC https://t.co/YWrW09VHS0
+
+yesterday
+
+📱 Hotfix 1.6.1 for Farming Simulator 26 is now available on Android! This update improves graphics performance and stability, fixes memory leaks on AMD Xclipse GPUs and resolves compatibility issues on Adreno 650 GPUs. 🔧 https://t.co/hgmfjqKzRM
+
+2 days ago
+
+🎄 Our final Advent giveaway is live! Win 1 of 3 Farming Simulator merch boxes, including the FS25 Collector’s Edition, Year 2 Season Pass and more! 🎁 Head to Instagram or Facebook to enter! 👇 🔗 https://t.co/1dMNOgDnSA 🔗 https://t.co/uS9MOceZM8 https://t.co/Y7F5qMgCZu
+
+4 days ago
+
+## Social Media
+
+🦙 Happy Holidays, farmers! 🎄 From all of us at GIANTS Software, we wish you & your loved ones a wonderful holiday season! 💚 Check out our blog for festive Christmas cards, support information & updates on mod testing. 👇 🔗 https://t.co/5UsAP4CP0T https://t.co/bFkFtOoQLy
+
+We use cookies and analytics tools to improve the user friendliness of the Internet website. By continuing to use our website you are agreeing to our use of cookies.

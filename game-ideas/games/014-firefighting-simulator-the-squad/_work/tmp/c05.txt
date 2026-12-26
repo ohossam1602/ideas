@@ -1,0 +1,7 @@
+N344|11[,.]5|250 ?m|Müll|Umweg|Sperr
+P258|70|30 ?%|Prozent|150 ?km|Fahrt
+P95|7个小时|小时
+N266|5 Stunden|Level 30|30
+P35|2 horas|30 minutos
+P376|Medium|multiplayer
+N82|respawn|outside

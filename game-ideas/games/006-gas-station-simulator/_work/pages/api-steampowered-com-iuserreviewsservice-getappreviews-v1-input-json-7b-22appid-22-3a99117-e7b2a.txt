@@ -1,0 +1,44 @@
+ADDRESS: https://api.steampowered.com/IUserReviewsService/GetAppReviews/v1/?input_json=%7B%22appid%22%3A991170%2C%22filter%22%3A0%2C%22languages%22%3A%5B%22all%22%5D%2C%22day_range%22%3A0%2C%22review_type%22%3A0%2C%22purchase_type%22%3A1%2C%22num_per_page%22%3A1%2C%22cursor%22%3A%22%2A%22%7D
+READ ON: 2026-12-25
+
+{
+ "response": {
+  "query_summary": {
+   "num_reviews": 1,
+   "review_score": 8,
+   "review_score_desc": "Very Positive",
+   "total_positive": 3671,
+   "total_negative": 809,
+   "total_reviews": 4480
+  },
+  "reviews": [
+   {
+    "recommendationid": "95024482",
+    "author": {
+     "num_reviews": 8,
+     "playtime_forever": 998,
+     "playtime_last_two_weeks": 0,
+     "playtime_at_review": 658,
+     "last_played": 1625414092
+    },
+    "language": "schinese",
+    "review": "对于想玩这个游戏又担心游戏里的恐怖元素的朋友不必担心，在第一次进入女巫沼泽地图的时候会有弹窗询问是否开启恐怖元素，只要选择关闭即可享受纯粹的捡垃圾之旅",
+    "timestamp_created": 1625395191,
+    "timestamp_updated": 1625395191,
+    "voted_up": true,
+    "votes_up": 136,
+    "votes_funny": 13,
+    "weighted_vote_score": 0.9252908825874329,
+    "comment_count": 0,
+    "steam_purchase": true,
+    "received_for_free": false,
+    "written_during_early_access": false,
+    "primarily_steam_deck": false,
+    "refunded": false
+   }
+  ],
+  "cursor": "AoMFQFSfoKAAAAAFP+2b++AAAABy1r7qAg==",
+  "day_range_used": 0,
+  "total_matching": 4480
+ }
+}

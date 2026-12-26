@@ -1,0 +1,71 @@
+ADDRESS: https://store.steampowered.com/events/ajaxgetpartnereventspageable/?clan_accountid=0&appid=1149620&offset=337&count=1&l=english
+READ ON: 2026-12-25
+
+{
+ "events": [
+  {
+   "gid": "2960535943802886080",
+   "clan_steamid": "103582791465284088",
+   "event_name": "DevLog #10: Employee Management",
+   "event_type": 28,
+   "appid": 1149620,
+   "server_address": null,
+   "server_password": null,
+   "rtime32_start_time": 1625565840,
+   "rtime32_end_time": 1625569440,
+   "comment_count": 0,
+   "creator_steamid": "0",
+   "last_update_steamid": "0",
+   "event_notes": "see announcement body",
+   "jsondata": "{\"localized_subtitle\":[\"An in-depth look into the employees and their management to ease up your workload when running a gas station.\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_summary\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_title_image\":[\"a407d996693a219d9026e6d44dd1ac311ce4cb51.jpg\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_capsule_image\":[\"1704d13485bbdfe0d7e70e8fdc7b7fe00c8c1ffb.jpg\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_spotlight_image\":[\"ba269b9ec9f93703ece19ec1751926be711d4970.jpg\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"bSaleEnabled\":false,\"sale_show_creator\":false,\"sale_sections\":[],\"sale_browsemore_text\":\"\",\"sale_browsemore_url\":\"\",\"sale_browsemore_color\":\"\",\"sale_browsemore_bgcolor\":\"\",\"localized_sale_header\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_overlay\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_product_banner\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_product_mobile_banner\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"sale_font\":\"\",\"sale_background_color\":\"\",\"sale_header_offset\":150,\"referenced_appids\":[],\"bBroadcastEnabled\":false,\"broadcastChatSetting\":\"hide\",\"default_broadcast_title\":\"#Broadcast_default_title_dev\",\"localized_broadcast_title\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_broadcast_left_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_broadcast_right_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"broadcast_whitelist\":[],\"bScheduleEnabled\":false,\"scheduleEntries\":[],\"library_spotlight\":true}",
+   "announcement_body": {
+    "gid": "2960535943802886081",
+    "clanid": "35762680",
+    "posterid": "0",
+    "headline": "DevLog #10: Employee Management",
+    "posttime": 1625565898,
+    "updatetime": 1627465651,
+    "body": "[img]{STEAM_CLAN_IMAGE}/35762680/1334173167039790fb6ee305b0e0112148ff7593.jpg[/img]\n \nMaintaining a gas station in the middle of the desert can be exhausting, both physically and mentally. That is especially the case when your station boasts a Garage, a Warehouse and a Store as well, all of which you have to maintain and man entirely by yourself. You can't be in multiple places at the same time, as much as you'd want to, and sometimes you just need to take a moment to unwind. Those are the exact reasons Gas Station Simulator will boast a full Employee suite feature. As the name says - you are a business owner, and it is your right to hire people to do manual labour under your supervision (or not). Let's dive into the feature a little bit deeper and explain the specifics, shall we?\n\n\n[h2]HIRING PROCESS\n[/h2]\n[img]{STEAM_CLAN_IMAGE}/35762680/1ed937a71fe78d1cd99155250729f3262e873825.jpg[/img]\nEmployees won't just come on their own - you will need to invest time, effort and some money to make the business appealing to a potential workforce. Same as in real life, you will need to vet your list of potential workers. Select only those who are affordable and will help you do exactly what you need to do. Every employee has their own factors to consider, and the list on their resume is pretty big, so pay attention to exactly what you want said employee to achieve. The longer you are in the business, and of course the more sophisticated your gas station is, the better the candidates will come knocking at your door.\n\n\n[h2]EMPLOYEE’S STATISTICS[/h2]\n[img]{STEAM_CLAN_IMAGE}/35762680/e0f1de4ef3f10a5e16d6345626b6d2832c6bfd95.jpg[/img]\nEach employee boasts unique statistics. Not everyone is predestined to man the cash register, or to handle the tricky workings of car engines in the garage. As mentioned before, you will have the ability to glance at all of your potential recruit's skills on their resume. In addition, once the deal is done and they begin their work, you will have to be careful. Everyone gets tired working the whole day, especially when your work is in the desert. Set reasonable work hours, don't put too much overtime unless necessary, pay your employees accordingly. With time, their skills will change, so pay attention to their progress and make your own decision if said employee is performing up to par of your expectations.\n\n\n\n[h2]JUNIORS VS SENIORS\n[/h2]\n[img]{STEAM_CLAN_IMAGE}/35762680/f249a3313e73fbf059bf63a6009ebbec14b07f79.jpg[/img]\nFirst days at any business are the worst, and much is the same for a gas station in the middle of a sun-blasted desert. Every fresh hire will struggle, some more and some less. You will have to bare these growing pains if you want to train a truly elite cadre of employees. Be prepared for more than a few bumps on that road to greatness. Even if an employee makes mistakes, fails at some of their tasks or requires a little more time off than you'd expect, consider being lenient with newbies. They will get used to the work pretty quickly, and in some time you will have your own elite senior staff at your beck and call. Just give them the chance to level their skillsets and you might be surprised how well they will perform in the end.\n\n\n[h2]PAYDAY\n[/h2]\n[img]{STEAM_CLAN_IMAGE}/35762680/5901622eedca12257228f3861051c100882854da.jpg[/img]\nThe longer your employee works for you, the better they get. Patience is a virtue, but time is money, and for you the latter saying is a bit more literal. As your employees' skills increase, so do the expectations of their salary. Ultimately, this is but another decision for you to consider - increase the salary to match their expectations, or maybe throw in a little extra as encouragement? Budget too low? Consider hiring someone cheaper - maybe the work won't be as effective, but you're trying to meet metrics here, and not be a magnanimous saint of some sort. To help your decisions, you will be provided a detailed summary of your employees' statistics to monitor their performance.\n\n\n[h2]EMPLOYEES’ ACCOMMODATION\n[/h2]\n[img]{STEAM_CLAN_IMAGE}/35762680/ae5364d0b110cc8ac2c3f165375ab7098715a13b.jpg[/img]\nUsually a drive to work can take about an hour tops. It's a little different when the nearest town is half a day's drive away. Your employees must live close, very close indeed. In other words, their on-station accommodations are also something for you to consider. This also comes right out of your own pocket. At the beginning, there won't be many responsibilities for you to cover, nor much space to house the people working on site. However, as you expand your gas station, so will you expand your avenues of revenue, and thus responsibilities, and thus space. It all becomes a balancing game, ever more complex as your business prospers more and more.\n\n\n[h2]BRINGERS OF STRESS[/h2]\n[img]{STEAM_CLAN_IMAGE}/35762680/7c14582aabbe4b34a1f8654a85e4e21f934d3af0.jpg[/img]\nWe all know the type. You misplace something, you check a product twice, or forget something from the order. Suddenly, the person looks you in the eye and in but an instant all hell breaks loose. Your employees will face similar challenges, and all of them will only serve to make them more and more stressed. And a stressed employee does little work effectively, thus leading to a spiral effect. Break them out of it with time off, or an extra payment. They deserve it, and you deserve a happy and efficient workforce in return!\n\n\nIn the end, it is your decision whether you wish to brave the wave of ever-increasing challenges alone or hire a cadre of workers to help with every little thing on the station. Employees offer a lot of possibilities, and as complex of a system as they might be, a great many opportunity hide within. We haven't mentioned all the secrets and complexities here to keep some surprises for the actual release, but bear in mind that there is a lot more to work with employees and you should truly act like a proper business owner when the time comes. Until next time!",
+    "commentcount": 11,
+    "tags": [
+     "workshop",
+     "mod_reviewed",
+     "ModAct_487888941_1625567187_0",
+     "ModAct_486888070_1627466326_4"
+    ],
+    "language": 0,
+    "hidden": 0,
+    "forum_topic_id": "3049483103528411857",
+    "event_gid": "2960535943802886080",
+    "voteupcount": 128,
+    "votedowncount": 1,
+    "ban_check_result": 0,
+    "banned": 0
+   },
+   "published": 1,
+   "hidden": 0,
+   "rtime32_visibility_start": 1625565840,
+   "rtime32_visibility_end": 0,
+   "broadcaster_accountid": 0,
+   "follower_count": 0,
+   "ignore_count": 0,
+   "forum_topic_id": "3049483103528411857",
+   "rtime32_last_modified": 1774255216,
+   "news_post_gid": "0",
+   "rtime_mod_reviewed": 1627466327,
+   "featured_app_tagid": 0,
+   "referenced_appids": [],
+   "build_id": 0,
+   "build_branch": "",
+   "unlisted": 0,
+   "rtime_created": 0,
+   "votes_up": 128,
+   "votes_down": 1,
+   "comment_type": "ForumTopic",
+   "gidfeature": "1628537372818270260",
+   "gidfeature2": "3049483103528411857",
+   "clan_steamid_original": "103582791465284088"
+  }
+ ],
+ "success": 1
+}

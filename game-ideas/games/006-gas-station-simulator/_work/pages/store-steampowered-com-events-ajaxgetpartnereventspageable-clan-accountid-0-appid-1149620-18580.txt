@@ -1,0 +1,70 @@
+ADDRESS: https://store.steampowered.com/events/ajaxgetpartnereventspageable/?clan_accountid=0&appid=1149620&offset=313&count=1&l=english
+READ ON: 2026-12-25
+
+{
+ "events": [
+  {
+   "gid": "3102415185625185462",
+   "clan_steamid": "103582791465284088",
+   "event_name": "Update #4 is here!",
+   "event_type": 28,
+   "appid": 1149620,
+   "server_address": null,
+   "server_password": null,
+   "rtime32_start_time": 1639587720,
+   "rtime32_end_time": 1639591320,
+   "comment_count": 0,
+   "creator_steamid": "0",
+   "last_update_steamid": "0",
+   "event_notes": "see announcement body",
+   "jsondata": "{\"localized_subtitle\":[\"Update #4 combines improvements and fixes from the planned updates #4 and #5 into one update.\",null,null,null,null,null,\"更新4包含了此前提及的更新4内容以及原本计划的更新5，由于更新4的推迟，我们将这些更新合二为一。\",\"更新4包含了此前提及的更新4內容以及原本計畫的更新5，由於更新4的推遲，我們將這些更新合二為一。\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_summary\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_title_image\":[\"8bc83114ad0807499f11dff0da18e50627cf9730.jpg\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_capsule_image\":[\"34325423dd079f8701b01a86a36b3b8406abdbfc.jpg\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_spotlight_image\":[\"32dc1792e762852f0274ecd3cf11efed85a0fdd4.jpg\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"bSaleEnabled\":false,\"sale_show_creator\":false,\"sale_sections\":[],\"sale_browsemore_text\":\"\",\"sale_browsemore_url\":\"\",\"sale_browsemore_color\":\"\",\"sale_browsemore_bgcolor\":\"\",\"localized_sale_header\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_overlay\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_product_banner\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_product_mobile_banner\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"sale_font\":\"\",\"sale_background_color\":\"\",\"sale_header_offset\":150,\"referenced_appids\":[],\"bBroadcastEnabled\":false,\"broadcastChatSetting\":\"hide\",\"default_broadcast_title\":\"#Broadcast_default_title_dev\",\"localized_broadcast_title\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_broadcast_left_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_broadcast_right_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"broadcast_whitelist\":[],\"bScheduleEnabled\":false,\"scheduleEntries\":[],\"library_spotlight_text\":true,\"library_spotlight\":true}",
+   "announcement_body": {
+    "gid": "3102415185625185463",
+    "clanid": "35762680",
+    "posterid": "0",
+    "headline": "Update #4 is here!",
+    "posttime": 1639587757,
+    "updatetime": 1639627121,
+    "body": "[img]{STEAM_CLAN_IMAGE}/35762680/64e0273b1172f0a3e361f6068428d536fe8dc998.jpg[/img]\n\nUpdate #4 is a combination of things we have planned for the update #4 itself as well as the previously planned update #5. Due to the delay in update #4, these updates have been combined into one.\nThe focus of update #4 remains what is was: performance optimizations, saves games and loading times, random crashes and fixes for achievements.\n\nOne of the reasons the update #4 took longer than we anticipated was a major rework and clean-up of large potions of the game not only to improve overall performance, but also to allow us to create and introduce more new content into the game more easily. While that might sound like much, it has been of major importance to us considering the large amount of future content we plan for the game.\n\n[h3]Performance[/h3]\n- Loading times for game start and loading saved games have been vastly improved. The game now loads less data on various stages of the process and handles it differently. \n\n- All vehicles have been optimized and require less resources now, meaning they now eat up less performance than they did before. This becomes very noticeable in later stages of the game when there is a lot more traffic on your gas station. These optimizations affect both the CPU and GPU performance.\n\n- Lighting and Shadows had an optimization pass resulting in improved performance especially inside the gas station building.\n\n- First thorough pass of GPU usage, Render optimizations as well as Scalability settings. On lower settings you should now see more difference in quality and bigger savings in GPU usage, VRAM usage as well as regular RAM. Visual quality of textures, vehicles, characters, and shadows of course will be more affected at lower settings. Specifically draw distance makes a large impact on the visuals of skeletal meshes (cars, customers) based on a distance, so tweak accordingly to find what is best for visual / performance gains for your specific hardware.\n\n- The overall memory footprint of the game has seen some nice improvements while we are it at.\n\n\n[h3]Improvements[/h3]\n- AI Pathing has seen some optimization to make especially vehicle AI be a bit smarter now when attempting to drive. This should lead to less traffic pileups and better navigation to their destination and especially exit points. So more situations related to traffic should be solvable on their own, or with minor help of the broom rather than needing to call the UFO.\n\n- AI priority queue has been changed which should allow for cars to come to Fuel / Garage more consistently.\n\n- While working on loading times we also had a close look into issues with saved games reported by some players and made various improvements to how the game handles the save process and improved it.\n\n\n[h3]Stability[/h3]\n- Various random crashes have been caught and fixed. Especially the random crashes resulting from Employees being stuck in loops related to their cleaning and garage repair tasks should now be a thing of the past. \n\n- We caught various instances responsible for random crashes in later stages of the game and fixed them. We would like to thank all those players who sent us their save game folders along with detailed reports what they were doing and when. It would have not been possible to catch these things without their help.\n\n\n[h3]Employees[/h3]\n- As part of the crash fix, employees when they manage to clean the whole gas station during the cleaning task, should no longer go home and rest. Instead they will wait at last the position of cleaning for more mess to happen. They should only stop cleaning / return to their camper once their energy runs out.\n\n\n[h3]Other Fixes[/h3]\n- Applied a fix to Trash Drop rates, as it turned out customers were really nice and never dropped trash on the floor any more at some point due to a rounding error in our drop chance calculation when we last adjusted it to be lower.\n\n- Fixed an issue where at Popularity Level 10, the amount of cars arriving was wrongly set to Level 1 Popularity.\n\n- Fixed an issue where Rudy was not saving properly. The old saves can't be retroactively fixed by this, but any new saves or even on old saves games should apply the fix. For example if you picked up sand and saved, Rudy would remember that it had Sand, but would on load have lowered the front 'blade', and no sand could be picked up because it was considered full, so you'd need to unload it first before being able to use it. This will still be the case if you load an old save with this situation, however if you drop off the sand, pick up another batch, and save again, that misbehaviour should be fixed in all future saves from that point on.\n\n\n[h3]Achievements[/h3]\nAs you are likely aware, we have been struggling with fixing achievements for a few updates now.\nWhile we managed to fix them in the game itself, tons of players still reported issues with achievements. We have spent a lot of time analyzing those reports and working directly with players on discord to track down the issues. As it tuned out, while we missed just a few things in the game previously, the vast majority of issues stemmed from handling the achievements, connection issues or achievement frequencies. Some of these things we could fixed, some were simply beyond our sphere on influence.\n\nWe have thus decided to revamp the Achievement System and added it to the game itself rather than being purely reliant on Steam. This means that while you're in-game, you will now see a new Achievement Section in the escape / pause menu where you can also track your achievement progress. \n\nThe system now works locally, meaning as you unlock achievements these are saved locally first and then sends them to Steam for verification. You can find the file holding your achievement data in your Saved/SaveGames folder under AchievementProfileX.sav, where X is your user ID from Steam. \n\nWhen loading an older save game it will try to retroactively grant the achievements based on quest progress and stats (the stats are saved in GSS_Stats_X.sav file). So first time you broom, pick up trash, fuel a car, serve a customer, get a tip, buy or steal an indoor decoration, paint a wall, etc. it should read your stats and apply any missing achievements. \n\nIn a future patch we will likely expand on the functionality of the Achievement Section with options resetting them locally, resending them to Steam in case of connections errors or unpredicted issues. Achievements should now also pop on screen in-game in addition to the Steam notification, which might be of importance to players who disable the Steam overlay to squeeze more performance out of their games.\n\nAs an added side bonus of this whole endeavour, it will also allow us to add more achivements to the game in future updates, related to new content or expanding the existing stat based achievements, even beyond the 100 achievement limit from Steam. \nAnother added bonus for those who just love to do achievements over and over again, if at any point you feel like it, you can reset your local achievements to experience the rush of earning them again, by deleting the AchievementProfileX.sav file in your Saved/SaveGames/ folder :P\n\n[b]Achievements - Known Issue[/b]\nDuring public testing we have discovered an issue where for few players the GSS_Stats_X.sav file was corrupted and they were unable to earn any stats and thus the achievements related to the stats. \nWe will attempt to implement a fix for this on our side in the future patch, but as it requires a lot more work and testing, we didn't want to postpone the update even further. \nThere is however a workaround. If you see that you're not getting achievements in-game for any stat related achievements as outlined above, you are safe to delete the specific GSS_Stats_X.sav file and they should become earnable as we will regenerate the file later.\nJust make sure the game isn't running when you delete the file. \n\n\n[h3]Language Versions[/h3]\nWhile we working on update #4, many community members reached out to us offering to translate the game into their language. We are so grateful for that! \nWith update #4, the game now supports:\n[list]\n[*] Croatian\n[*] Hungarian\n[*] Portugese\n[*] Serbian\n[*] Vietnamese\n[/list]\nIf you notice any issues with these languages, please report it on our Discord in the translation section.\n\n\n[h3]What's Next?[/h3]\nWith update #4 now deployed, part of the team will continue on more improvements, some more optimizations and further bug fixing. Among the improvements will be many requests from the community for gameplay QoL features and adjustments. \nAnother part of the team switched back to prepare the Car Wash content update for release, now that the vehicle optimizations planned for update #5 have been included into this update which in turn were required for the Car Wash.\n",
+    "commentcount": 115,
+    "tags": [
+     "mod_reviewed",
+     "ModAct_384395607_1639587964_0",
+     "ModAct_487266167_1639628213_4"
+    ],
+    "language": 0,
+    "hidden": 0,
+    "forum_topic_id": "3195864877892246214",
+    "event_gid": "3102415185625185462",
+    "voteupcount": 1079,
+    "votedowncount": 38,
+    "ban_check_result": 0,
+    "banned": 0
+   },
+   "published": 1,
+   "hidden": 0,
+   "rtime32_visibility_start": 1639587720,
+   "rtime32_visibility_end": 0,
+   "broadcaster_accountid": 0,
+   "follower_count": 0,
+   "ignore_count": 0,
+   "forum_topic_id": "3195864877892246214",
+   "rtime32_last_modified": 1774255189,
+   "news_post_gid": "0",
+   "rtime_mod_reviewed": 1639628201,
+   "featured_app_tagid": 0,
+   "referenced_appids": [],
+   "build_id": 0,
+   "build_branch": "",
+   "unlisted": 0,
+   "rtime_created": 0,
+   "votes_up": 1079,
+   "votes_down": 38,
+   "comment_type": "ForumTopic",
+   "gidfeature": "1628537372818270260",
+   "gidfeature2": "3195864877892246214",
+   "clan_steamid_original": "103582791465284088"
+  }
+ ],
+ "success": 1
+}

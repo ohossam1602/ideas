@@ -1,0 +1,84 @@
+ADDRESS: https://store.steampowered.com/api/storesearch/?term=Junkyard%20Simulator&l=english&cc=us
+READ ON: 2026-12-25
+
+{
+ "total": 5,
+ "items": [
+  {
+   "type": "app",
+   "name": "Junkyard Simulator",
+   "id": 671970,
+   "price": {
+    "currency": "USD",
+    "initial": 1999,
+    "final": 519
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/671970/capsule_231x87.jpg?t=1797338188",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Rusty Junkyard Simulator",
+   "id": 3097660,
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3097660/capsule_231x87.jpg?t=1724052599",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Gas Station Simulator - Car Junkyard DLC",
+   "id": 2782920,
+   "price": {
+    "currency": "USD",
+    "initial": 1699,
+    "final": 1019
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2782920/capsule_231x87.jpg?t=1766105436",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Junkyard Empire Simulator",
+   "id": 3281630,
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3281630/86e36b00adb2c959379ae0b8d644eadb749158ac/capsule_231x87.jpg?t=1769376292",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  },
+  {
+   "type": "app",
+   "name": "Biker Garage Mechanic Simulator - Junkyard DLC",
+   "id": 1210200,
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1210200/capsule_231x87.jpg?t=1756888686",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  }
+ ]
+}

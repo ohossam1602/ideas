@@ -1,0 +1,45 @@
+ADDRESS: https://farmingsimulator.wiki.gg/wiki/Harvesters/Farming_Simulator_25
+READ ON: 2026-12-25
+
+# All Harvester List: Farming Simulator 25 - The Farming Simulator Wiki
+
+From Farming Simulator Wiki
+
+< Harvesters
+
+Jump to navigation Jump to search
+
+The list below compares all Combine Harvesters, Forage Harvesters, Tree Harvesters, special crop harvesters and their engine-variants to one another. This is a more accurate picture of which models are available, and which is the best for your purposes.
+
+## Full combine harvesters list
+| Name (Model Family) | Power (hp) | Transmission | Max Speed | Fuel / DEF Capacity (L) | Weight | Compatible Header | Capacity
+| Massey Ferguson MF 8570 (Massey Ferguson MF 8570) | 250 hp | Variable (CVT) | 25 kph | 378 L | 10.1 tons | Massey Ferguson MF 8570 Header | 8,000 l
+| CLAAS EVION 450 (CLAAS EVION 450) | 258 hp | Variable (CVT) | 40 kph | 500 L | 11.5 tons | CLAAS VARIO 620; Capello Diamant 8 | 8,000 l
+| Massey Ferguson Beta 7360 AL4 (Massey Ferguson Beta 7360 AL4) | 306 hp | Variable (CVT) | 30 kph | 620 L / 80 L DEF | 11 tons | Massey Ferguson FreeFlow 25FT; Capello Diamant 8 | 8,600 l
+| Fendt 5275 C SL (Fendt 5275 C SL) | 306 hp | Variable (CVT) | 30 kph | 620 L / 80 L DEF | 11 tons | Fendt FreeFlow 25FT; Capello Diamant 8 | 8,600 l
+| New Holland CH7.70 (New Holland CH7.70) | 374 hp | Variable (CVT) | 30 kph | 670 L / 110 L DEF | 13.4 tons | New Holland SuperFlex 25FT; New Holland Varifeed 28FT; New Holland 980CR 8-30; Capello Diamant 8 | 9,300 l
+| Case IH Axial-Flow 7150 (Case IH Axial-Flow 7150) | 449 hp | Variable (CVT) | 20 kph | 960 L / 166 L DEF | 16.7 tons | Case IH 3020 TerraFlex 25FT; Case IH 3050 TerraFlex 28FT; Case IH 4408; Capello Diamant 8; GERINGHOFF NorthStar 1230 FB | 10,570 l
+| John Deere S7.800 (John Deere S7) | 547 hp | Variable (CVT) | 40 kph | 1155 L / 74 L DEF | 20.4 tons | John Deere RDF35; John Deere HD45X; John Deere HD50F; John Deere C16F; GERINGHOFF SunLite 40; GERINGHOFF MiloStar 1630 | 14,100 l
+| John Deere S7.850 (John Deere S7) | 579 hp | Variable (CVT) | 40 kph | 1155 L / 74 L DEF | 20.4 tons | John Deere RDF35; John Deere HD45X; John Deere HD50F; John Deere C16F; GERINGHOFF SunLite 40; GERINGHOFF MiloStar 1630 | 14,100 l
+| John Deere S7.900 (John Deere S7) | 625 hp | Variable (CVT) | 40 kph | 1155 L / 74 L DEF | 20.4 tons | John Deere RDF35; John Deere HD45X; John Deere HD50F; John Deere C16F; GERINGHOFF SunLite 40; GERINGHOFF MiloStar 1630 | 14,100 l
+| CLAAS LEXION 6900 (CLAAS LEXION 6900) | 507 hp | Variable (CVT) | 40 kph | 950 L / 110 L DEF | 19.4 tons | CLAAS CONVIO FLEX 1080; CLAAS CONVIO FLEX 1380; GERINGHOFF NorthStar 1230; GERINGHOFF NorthStar 1830; GERINGHOFF SunLite 40; GERINGHOFF MiloStar 1630 | 13,500 l
+| John Deere X9 1100 (John Deere X9 1100) | 690 hp | Variable (ProDrive XL) | 40 kph | 1250 L / 83 L DEF | 26.8 tons | John Deere HD45X; John Deere HD50F; John Deere C16F; Capello Diamant 8; GERINGHOFF NorthStar 1230 FB; GERINGHOFF SunLite 40; GERINGHOFF MiloStar 1630; GERINGHOFF NorthStar 1830 | 16,200 l
+| CLAAS LEXION 8800 (CLAAS LEXION 8000) | 700 hp | Variable (CVT) | 40 kph | 1150 L / 110 L DEF | 22.3 tons | CLAAS CONVIO FLEX 1080; CLAAS CONVIO FLEX 1380; GERINGHOFF NorthStar 1230; GERINGHOFF NorthStar 1830; GERINGHOFF SunLite 40; GERINGHOFF MiloStar 1630 | 18,000 l
+| CLAAS LEXION 8900 (CLAAS LEXION 8000) | 790 hp | Variable (CVT) | 40 kph | 1150 L / 110 L DEF | 22.3 tons | CLAAS CONVIO FLEX 1080; CLAAS CONVIO FLEX 1380; GERINGHOFF NorthStar 1230; GERINGHOFF NorthStar 1830; GERINGHOFF SunLite 40; GERINGHOFF MiloStar 1630 | 18,000 l
+| New Holland CR11 (New Holland CR11) | 775 hp | Variable (CVT) | 40 kph | 1500 L / 163 L DEF | 25.6 tons | New Holland FD250 FlexDraper®; GERINGHOFF NorthStar 1230 FB; New Holland 980CR 18-30; GERINGHOFF NorthStar 1830; GERINGHOFF SunLite 40; GERINGHOFF MiloStar 1630 | 20,000 l
+| New Holland CR11 Gold Edition (New Holland CR11 Gold Edition) | 775 hp | Variable (CVT) | 40 kph | 1500 L / 163 L DEF | 25.2 tons | New Holland FD250 FlexDraper® Gold Edition | 20,000 l
+| Case IH AF11 (Case IH AF11) | 775 hp | Variable (CVT) | 40 kph | 1500 L / 163 L DEF | 25.9 tons | Case IH FD250 FlexDraper®; GERINGHOFF NorthStar 1230 FB; Case IH 4418 N; GERINGHOFF NorthStar 1830 | 20,000 l
+
+## Full tree harvesters list
+| Name | Image | Type | Power | Transmission | Fuel | Max. speed | Tree capacity | Weight | Compatible tree size
+| John Deere 843L-II | | Feller Buncher (Wheeled) | 270 hp | Variable (CVT) | 396 l | 18 kph | 2 trees | 17 t | 58 cm
+| John Deere 1270G | | Tree Harvester | 272 hp | Variable (CVT) | 390 l | 20 kph | 1 tree | 24.2 t | 70 cm
+| Komatsu 951 | | Tree Harvester | 291 hp | Variable (CVT) | 529 l | 20 kph | 1 tree | 24 t | 70 cm
+| IMPEX Hannibal T50 | | Feller Buncher (Tracked) | 320 hp | Variable (CVT) | 460 l | 8 kph | 1 tree | 50.1 t | 120 cm
+
+Retrieved from "https://farmingsimulator.wiki.gg/wiki/Harvesters/Farming_Simulator_25?oldid=66964"
+
+Categories:
+- Farming Simulator 25 Combine Harvesting
+- Farming Simulator 25 Forage Harvesting
+- Farming Simulator 25 Forestry

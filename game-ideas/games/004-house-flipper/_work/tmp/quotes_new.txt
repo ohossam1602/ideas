@@ -1,0 +1,25 @@
+004-house-flipper: 260 quotes of four words or more: 227 found word for word, 10 marked as translated or in own words, 23 to look at.
+ - 01: 'You bought a new house! Do you want to go there right now?': only in your notes, not in any collected text
+ - 01: 'Exactly one bedroom, ok': only in your notes, not in any collected text
+ - 01: 'No TV in bedroom - minus 1 point': only in your notes, not in any collected text
+ - 02: 'House for us and the child': only in your notes, not in any collected text
+ - 02: 'House like the neighbor': only in your notes, not in any collected text
+ - 02: 'Sauna and property development': not found word for word
+ - 03: 'Ultra Hiper Mop 2018': only in your notes, not in any collected text
+ - 05: '20 years old, student. Thinks only about his studies.': only in your notes, not in any collected text
+ - 05: 'I want a place for documents and books in my house.': only in your notes, not in any collected text
+ - 05: '27 years old, stylist. Looking for a modern and stylish house.': only in your notes, not in any collected text
+ - 05: '40 years old, investor. Buying houses for rent.': only in your notes, not in any collected text
+ - 05: 'About 70 years old, retired, looking for a smaller house.': only in your notes, not in any collected text
+ - 05: 'A married couple in their mid-thirties with 3 children and a grandma.': only in your notes, not in any collected text
+ - 05: '28 years old, personal trainer. He is a real man.': only in your notes, not in any collected text
+ - 05: 'A bathroom? Ok. Why only one?': only in your notes, not in any collected text
+ - 05: '30 years old, artist. Loves nonconventional stuff.': only in your notes, not in any collected text
+ - 05: 'there is no room for stuff for little snots': not found word for word
+ - 05: 'She wants a house with a bunker allowing her to survive at least a year after a nuclear explosion.': only in your notes, not in any collected text
+ - 07: 'Turn on head flashlight': only in your notes, not in any collected text
+ - 07: 'Hold and switch to Move objects': not found word for word
+ - 07: 'Hold and switch to Clean': only in your notes, not in any collected text
+ - 07: 'Living room with kitchenette 23 m2': only in your notes, not in any collected text
+ - 07: 'You can buy Toilet and mount it here': only in your notes, not in any collected text
+Look at each: correct the wording or the number; mark a translation with '(translated)'; take the quotation marks off your own words; leave texts read from a picture or the game's screen if you saw them there. Never keep a quote that nobody said.

@@ -1,0 +1,13 @@
+s/a day bar, up to three pinned lines of help, the bag and the spice slots/a day bar, one pinned recipe, one task line, the bag and the spice slots/
+s/You may ruin ten steaks and nothing is missing (players, Famitsu does not mention it)\./You may ruin ten steaks and nothing is missing (many players)./
+s/At opening the kitchen is cleaned up by magic: this is the rule that costs new players most tears\./At opening the whole kitchen is set back to clean in one moment. No other rule costs new players so many tears./
+s/^| Wooden block | Large meat, whole fish, poultry | Follow 1 to 4 cut lines | nothing |$/| Wooden block | Large meat, whole fish, poultry | Follow the cut lines painted on the food | Nothing, cuts are not graded |/
+s/^| Deep fryer | Fries, breaded things | Lower the basket, wait, lift | Too dark |$/| Deep fryer | Fries, breaded things | Put in, wait, take out in time | Too dark |/
+s/^| Meat slicer | Thin ham and beef slices | Push the slide | |$/| Meat slicer | Thin slices of meat | One simple movement (which one: not found) | |/
+s/^| Pasta machine, stand mixer, meat grinder | Doughs, pasta, minced meat | Fill, turn or start, wait | |$/| Pasta machine, stand mixer, meat grinder | Doughs, fresh pasta, minced meat | Fill, start, work with the stick or wait | The shop list calls the dough table "Stand Mixer", which confused a player |/
+s/^| Wood oven (Al Forno) | Pizza | Shape, top, slide in, turn, take out | One of two pizzas can get stuck (player) |$/| Wood oven (Al Forno) | Pizza | Dough, sauce and topping can be prepared, the built pizza cannot be stored; it must be watched while baking | With two pizzas in the oven one can get stuck (player) |/
+s/^| Celebration service | the award evening | .*$/| Celebration service | one evening after the award | You are alone, without cooks and waiters, and serve the three signature dishes of your assistants to friends such as Horace, at least seven plates (player) | End of the story |/
+s/^| Dilemmas | answer at once | A question such as pests or trouble with goods; choose between cheap and right | Responsibility up or down |$/| Dilemmas | not found | A question with two answers, for example about rats or trouble with a delivery (Finger Guns) | Responsibility up or down |/
+s/and, on game day three or four, the first evening\./and the first evening. The first bill I have seen is from day four./
+s/Eight reviews say they had to stop to eat\./More than fifteen reviews say that the food made them hungry./
+s/a partner who wants to use the real kitchen while you "pretend to" cook (player)\./a wife who cooks the real dinner while her husband "pretends to" (player)./

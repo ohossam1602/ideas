@@ -1,0 +1,1868 @@
+ADDRESS: https://farmingsimulator.wiki.gg/wiki/All_Equipment/Farming_Simulator_25
+READ ON: 2026-12-25
+
+# All Equipment: Farming Simulator 25 - The Farming Simulator Wiki
+
+From Farming Simulator Wiki
+
+Jump to navigation Jump to search
+
+For all mod vehicles and equipment of the game, see: Mod Equipment/Farming Simulator 25 For all placeables featured in the game and can be bought in the build mode see: All Placeables/Farming Simulator 25. For all pallets featured in the game and can be bought in the build mode see: Objects/Farming Simulator 25. Because of Brielmaier 29 EFI and Kaercher HDS are in hand tools category and part of vehicles folder in game's files, hand tools are also included in this page where all vehicles and equipment of FS25 are included.
+
+Fleet of machines in Farming Simulator 25
+
+The following page contains the full list of all vehicles and equipment in Farming Simulator 25 including DLC ones and hand tools.
+
+In Farming Simulator 25 shop received update with separated sections for different categories:
+- Drivables - tractors, trucks, cars and bikes.
+- Loaders - various kind of loaders.
+- Trailers - any grain/item transport trailer.
+- Soil Cultivation - a tools to prepare field for next sowing.
+- Seeding - machines used to sow a next harvest.
+- Yield Improvements - equipment used to boost yield on your fields.
+- Combine Harvesting - combine harvesters.
+- Forage Harvesting - forage harvesters and silage working machines.
+- Grassland - grass work machinery.
+- Baling - balers, bale transport and other baling tools.
+- Root Crops - potato and sugar beet working machinery.
+- Vegetables - carrots, parsnips, red beet, spinach, pea, green bean and onion working machinery.
+- Special Crops - cotton and sugarcane working machinery.
+- Grapes and Olives - grape and olive working machinery.
+- Animals - animal care equipment.
+- Forestry - forest machinery.
+- Miscellaneous - weights, belt systems, NEXAT system.
+- Hand Tools - chainsaws, markingsprays.
+
+## Contents
+- 1 Drivables
+- 1.1 Small Tractors
+- 1.2 Medium Tractors
+- 1.3 Large Tractors
+- 1.4 Trucks
+- 1.4.1 Cargo Trucks
+- 1.4.2 Trailer Trucks
+- 1.4.3 Hooklift Trucks
+- 1.4.4 Forestry Trucks
+- 1.4.5 Agro Trucks
+- 1.5 Cars & Bikes
+- 1.5.1 Motorcycle
+- 1.5.2 Quad Bikes
+- 1.5.3 Three-Wheelers
+- 1.5.4 UTVs
+- 1.5.5 Pickup Trucks
+- 1.5.6 Simple Cars
+- 1.6 Miscellaneous
+- 1.6.1 Groomer
+- 1.6.2 Item Collector
+- 1.6.3 Racing Tractor
+- 1.6.4 Fire Trucks
+- 2 Loaders
+- 2.1 Front Loader Vehicles
+- 2.2 Front Loaders
+- 2.3 Front Loader Tools
+- 2.4 Telehandlers
+- 2.5 Telehandler Tools
+- 2.6 Wheel Loaders
+- 2.7 Wheel Loader Tools
+- 2.8 Skid Steer Loaders
+- 2.9 Skid Steer Loader Tools
+- 2.10 Forklifts
+- 3 Trailers
+- 3.1 Tippers
+- 3.1.1 Basic Trailers
+- 3.1.2 Hooklift Containers
+- 3.2 Auger Wagons
+- 3.2.1 Overloading
+- 3.2.2 Basic
+- 3.2.3 Semi-Trailers
+- 3.3 Changing System
+- 3.3.1 Carrier Trailer
+- 3.3.2 Tipper Body
+- 3.3.3 Forage Transport Body
+- 3.3.4 Auger Wagon Body
+- 3.3.5 Slurry Tanker
+- 3.4 Flatbed Trailers
+- 3.4.1 Flatbed Trailers
+- 3.4.2 Flatbed Semi-Trailers
+- 3.5 Low Loaders
+- 3.5.1 Low Loader Trailers
+- 3.5.2 Low Loader Semi-Trailers
+- 3.6 Semi-Trailers
+- 3.6.1 Transport
+- 3.6.2 Auger Wagon
+- 3.6.3 Low Loaders
+- 3.6.4 Wood Transport
+- 3.6.5 Curtain Semi-Trailer
+- 3.6.6 Container Carrier
+- 4 Soil Cultivation
+- 4.1 Plows
+- 4.2 Cultivators
+- 4.3 Disc Harrows
+- 4.4 Power Harrows
+- 4.5 Subsoilers
+- 4.5.1 Basic
+- 4.5.2 Grape
+- 4.6 Mulchers
+- 4.6.1 Basic
+- 4.6.2 Grape
+- 4.7 Spaders
+- 4.8 Rock Pickers
+- 5 Seeding
+- 5.1 Seeders
+- 5.2 Planters
+- 5.3 Seed Tanks
+- 6 Yield Improvements
+- 6.1 Sprayers
+- 6.1.1 Front Tanks
+- 6.1.2 Tractor-pulled
+- 6.1.3 Self-Propelled
+- 6.2 Manure Spreaders
+- 6.3 Fertilizer Spreaders
+- 6.4 Slurry Tankers
+- 6.4.1 Trailed
+- 6.4.2 Self-Propelled
+- 6.4.3 Body swap system modules
+- 6.5 Slurry Tools
+- 6.6 Slurry Transport
+- 6.7 Weeders
+- 6.8 Rollers
+- 7 Combine Harvesting
+- 7.1 Harvesters
+- 7.2 Grain Headers
+- 7.3 Corn Headers
+- 7.4 Special Headers
+- 7.4.1 Sunflower Headers
+- 7.4.2 Sorghum Headers
+- 7.4.3 Pickup Headers
+- 7.5 Header Trailers
+- 7.6 Windrower
+- 7.6.1 Windrower itself
+- 7.6.2 Windrower Headers
+- 8 Forage Harvesting
+- 8.1 Forage Harvesters
+- 8.1.1 Mounted
+- 8.1.2 Self-Propelled
+- 8.2 Headers
+- 8.3 Header Trailers
+- 8.4 Levelers
+- 8.5 Silo Compaction
+- 9 Grassland
+- 9.1 Mowers
+- 9.1.1 Compatible with Tractors
+- 9.1.2 Self-Propelled
+- 9.2 Tedders
+- 9.3 Windrowers
+- 9.4 Forage Wagons
+- 9.5 Grassland Care
+- 10 Baling
+- 10.1 Square Balers
+- 10.2 Round Balers
+- 10.2.1 Standard
+- 10.2.2 With wrapper
+- 10.2.3 Stationary
+- 10.2.4 Poplar Baler
+- 10.2.5 Self-Propelled
+- 10.3 Transport
+- 10.3.1 Flatbed Trailers
+- 10.3.2 Automatic Bale Loaders
+- 10.3.3 Loader Tools
+- 10.4 Wrappers
+- 10.5 Miscellaneous
+- 10.5.1 BioBaler Front Bumper
+- 10.5.2 Pellet Harvester
+- 10.5.3 Premos Bale Shredder
+- 11 Root Crops
+- 11.1 Beet Harvesters
+- 11.1.1 Haulm Topper
+- 11.1.2 Trailed
+- 11.1.3 Self-Propelled
+- 11.2 Beet Harvester Headers
+- 11.2.1 Headers themselves
+- 11.2.2 Header Trailers
+- 11.3 Beet Loading
+- 11.4 Potato Planters
+- 11.5 Potato Harvesters
+- 11.5.1 Trailed
+- 11.5.1.1 Only Potato
+- 11.5.1.2 Potato and Onion
+- 11.5.2 Self-Propelled
+- 11.5.2.1 Only Potato
+- 11.5.2.2 Potato and Onion
+- 12 Vegetables
+- 12.1 Vegetable Planters
+- 12.1.1 Rotary Hillers
+- 12.1.2 Vegetable Planters
+- 12.2 Vegetable Harvesters
+- 12.2.1 Pallet-working
+- 12.2.2 With pipe
+- 12.2.3 With tank
+- 12.2.4 Self-Propelled
+- 12.3 Spinach Harvesters
+- 12.4 Green Bean Harvesters
+- 12.5 Pea Harvesters
+- 12.6 Onion Planters
+- 12.7 Onion Harvesters
+- 12.7.1 Onion Digging
+- 12.7.1.1 Onion Haulm Topper
+- 12.7.1.2 Onion Windrower
+- 12.7.2 Onion Picking
+- 12.7.2.1 Trailed
+- 12.7.2.2 Self-Propelled
+- 13 Special Crops
+- 13.1 Rice Planters
+- 13.2 Rice Harvesters
+- 13.3 Sugarcane Planters
+- 13.4 Sugarcane Harvesters
+- 13.5 Sugarcane Transport
+- 13.6 Cotton Harvesters
+- 13.7 Cotton Transport
+- 13.8 Coffee Cultivation
+- 13.8.1 Harvesters
+- 13.8.2 Transfer Trailers
+- 13.8.3 Fungicide Sprayer
+- 13.9 Banana Cultivation
+- 13.9.1 Fungicide Sprayer
+- 14 Grapes & Olives
+- 14.1 Olive Harvesters
+- 14.1.1 Olive Only
+- 14.1.2 Grape/Olive
+- 14.2 Grape Harvesters
+- 14.2.1 Grape Only
+- 14.2.2 Grape/Olive
+- 14.3 Grape Trailers
+- 14.4 Grape Tools
+- 14.4.1 Pre-pruner
+- 14.4.2 Vineyard sprayer
+- 14.4.3 Mulcher
+- 14.4.4 Subsoiler
+- 15 Animals
+- 15.1 Forage Mixers
+- 15.2 Barrels
+- 15.3 Animal Transport
+- 15.4 Straw Blowers
+- 16 Forestry
+- 16.1 Tree Harvesters
+- 16.2 Forwarders
+- 16.2.1 Forwarders
+- 16.2.2 Skidders
+- 16.3 Excavators
+- 16.4 Excavator Tools
+- 16.4.1 WesttecH Woodcracker tools
+- 16.4.2 Forestry Mulcher
+- 16.4.3 Tree Planters
+- 16.5 Wood Transport
+- 16.5.1 Wood Transport Trailers
+- 16.5.2 Wood Transport Trucks
+- 16.6 Wood Chippers
+- 16.6.1 Trailed
+- 16.6.2 Self-Propelled
+- 16.7 Mulchers
+- 16.7.1 Excavator
+- 16.7.2 Basic
+- 16.8 Winches
+- 16.8.1 Winches
+- 16.8.2 Yarders
+- 16.9 Tree Planters
+- 16.9.1 Basic
+- 16.9.2 Excavator
+- 16.10 Stump Cutters
+- 16.11 Miscellaneous
+- 16.11.1 Forestry Tractor
+- 16.11.2 Heavy Log Loaders
+- 17 Miscellaneous
+- 17.1 Weights
+- 17.2 Belt Systems
+- 17.3 Winter Equipment
+- 17.3.1 Snow Plows
+- 17.3.2 Salt Spreader
+- 17.4 NEXAT
+- 17.4.1 Carrier Vehicle
+- 17.4.2 Slurry Module
+- 17.4.3 Distributor
+- 17.4.4 Seed Tank
+- 17.4.5 Cultivator
+- 17.4.6 Seeder
+- 17.4.7 Planter
+- 17.4.8 Weeder
+- 17.4.9 Sprayer
+- 17.4.10 Harvester
+- 17.4.11 Headers
+- 17.5 Miscellaneous
+- 17.5.1 Car Trailer
+- 17.5.2 Pallet Lifter
+- 17.5.3 Dolly
+- 17.5.4 Fuel Transport Trailer
+- 17.5.5 Protection Bumper
+- 18 Hand Tools
+- 18.1 Chainsaws
+- 18.2 Markingsprays
+- 18.3 Miscellaneous
+- 18.3.1 Washer
+- 18.3.2 Motor Mower
+- 18.3.3 Emergency
+- 18.4 Animals
+
+## Drivables
+
+### Small Tractors
+| Model | Brand | Image | Minimum power HP | Maximum power HP | Year
+| Antonio Carraro Mach 4R | Antonio-carraro | FS25_Antonio_Carraro_Mach_4R.png | 98 | 98 | 2018
+| Antonio Carraro Tony 10900 TTR | Antonio-carraro | FS25_Antonio_Carraro_Tony_10900_TTR.png | 98 | 98 | 2020
+| Case IH Farmall C Series | Case-ih | FS25_Case_IH_Farmall_C_Series.png | 90 | 117 | 2015
+| Case IH Vestrum Series | Case-ih | Store vestrum130.png | 110 | 140 | 2021
+| CLAAS ARION 470-410 | Claas | FS25_CLAAS_ARION_470-410.png | 90 | 155 | 2022
+| CLAAS ARION 570-530 | Claas | FS25_CLAAS_ARION_550-530.png | 145 | 180 | 2025
+| DEUTZ-FAHR 6C RVShift | Deutz-fahr | FS25_DEUTZ-FAHR_6C_RVShift.png | 126 | 143 | 2021
+| Fendt 200 V Vario | Fendt | FS25_Fendt_200_V_Vario.png | 79 | 114 | 2020
+| Fendt 300 Vario | Fendt | FS25_Fendt_300_Vario.png | 113 | 142 | 2021
+| Fendt 500 Vario | Fendt | FS25_Fendt_500_Vario.png | 131 | 171 | 2021
+| Iseki TJW | Iseki | FS25_Iseki_TJW.png | 123 | 123 | 2021
+| JCB Fastrac 2000 4WS Series | JCB | FS25_JCB_Fastrac_2000_4WS_Series.png | 130 | 150 | 1998
+| John Deere 3650 | John-deere | FS25_John_Deere_3650.png | 116 | 116 | 1986
+| John Deere 5GF Series | John-deere | FS25_John_Deere_5GF_Series.png | 75 | 120 | 2022
+| John Deere 6M Series (95-125) | John-deere | FS25_John_Deere_6M_Series_95-125.png | 120 | 150 | 2024
+| Landini REX 4 GT | Landini | FS25_Landini_REX_4_GT.png | 70 | 112 | 2019
+| Lindner Lintrac 130 | Lindner | FS25_Lindner_Lintrac_130.png | 136 | 136 | 2019
+| Massey Ferguson MF 5700 S | Massey-ferguson | FS25_Massey_Ferguson_MF_5700_S.png | 95 | 130 | 2018
+| Mercedes-Benz MB-Trac 1000-1100 | Mercedes-benz | FS25_Mercedes-Benz_MB-Trac_1000-1100.png | 100 | 110 | 1987
+| Mercedes-Benz MB-Trac 700-900 | Mercedes-benz | FS25_Mercedes-Benz_MB-Trac_700-900.png | 65 | 85 | 1982
+| New Holland 8030 | John-deere | FS25_New Holland 30 Series.png | 122 | 122 | 2018
+| New Holland TK4.80 Methane Power | New-holland | FS25_New_Holland_TK4.80_Methane_Power.png | 75 | 75 | 2021
+| Rigitrac SKH 60 | Rigitrac | FS25_Rigitrac_SKH_60.png | 75 | 75 | 2021
+| Same Virtus 135 RVShift | Same | FS25_Same_Virtus_135_RVShift.png | 126 | 143 | 2023
+| Zetor Crystal 16045 | Zetor | FS25 Zetor Crystal 16045.png | 150 | 150 | 1978
+| Zetor FORTERRA HSX | Zetor | FS25_Zetor_FORTERRA_HSX.png | 117 | 136 | 2021
+| Zetor PROXIMA HS | Zetor | FS25_Zetor_PROXIMA_HS.png | 76 | 117 | 2018
+
+### Medium Tractors
+| Model | Brand | Image | Minimum power HP | Maximum power HP | Year
+| AGCO White 8010 Series | Agco-White | FS25_AGCO_White_8010_Series.png | 160 | 225 | 1998
+| Case IH Puma Series | Case-ih | FS25_Case_IH_Puma_AFS_Connect.png | 224 | 302 | 2023
+| Challenger MT600 Series | Challenger | FS25_Challenger_MT600_Series.png | 160 | 225 | 2002
+| DEUTZ-FAHR AgroStar 8.31 | Deutz-fahr | FS25_DEUTZ-FAHR_AgroStar_8.31.png | 230 | 230 | 1994
+| DEUTZ-FAHR Series 6230 TTV | Deutz-fahr | FS25_DEUTZ-FAHR_Series_6230_TTV.png | 216 | 230 | 2021
+| DEUTZ-FAHR Series 7 TTV HD | Deutz-fahr | FS25_DEUTZ-FAHR_Series_7_TTV_HD.png | 247 | 247 | 2019
+| DEUTZ-FAHR Series 8 TTV | Deutz-fahr | FS25_DEUTZ-FAHR_Series_8_TTV.png | 287 | 287 | 2020
+| Fendt 700 Vario | Fendt | FS25_Fendt_700_Vario.png | 203 | 303 | 2022
+| Fiat 160-90 DT | Fiat | FS25_Fiat_160-90_DT.png | 160 | 180 | 1990
+| JCB Fastrac 4000 iCON Series | JCB | FS25_JCB_Fastrac_4000_iCON_Series.png | 178 | 235 | 2022
+| John Deere 6R Series (145-185) | John-deere | FS25_John_Deere_6R_Series.png | 192 | 234 | 2022
+| John Deere 6R Series (230-250) | John-deere | FS25_John_Deere_6R_Series_230-250.png | 281 | 301 | 2022
+| Kubota M8 SERIES | Kubota | FS25_Kubota_M8_SERIES.png | 180 | 200 | 2020
+| Massey Ferguson MF 7S | Massey-ferguson | FS25_Massey_Ferguson_MF_7S.png | 155 | 210 | 2021
+| McCormick X8 VT-Drive | Mccormick | FS25_McCormick_X8_VT-Drive.png | 264 | 310 | 2022
+| Mercedes-Benz MB-Trac 1100-1500 | Mercedes-benz | FS25_Mercedes-Benz_MB-Trac_1100-1500.png | 110 | 150 | 1984
+| Mercedes-Benz MB-Trac 1300-1800 Turbo | Mercedes-benz | FS25_Mercedes-Benz_MB-Trac_1300-1800_Turbo.png | 125 | 180 | 1990
+| Mercedes-Benz Unimog U 1800-2400 | Mercedes-benz | FS25_Mercedes-Benz_Unimog_U_1800-2400.png | 180 | 240 | 1996
+| Mercedes-Benz Unimog U 527-535 | Mercedes-benz | FS25_Mercedes-Benz_Unimog_U_527-535.png | 272 | 354 | 2021
+| New Holland T7 LWB PLMI | New-holland | FS25_New_Holland_T7_LWB_PLMI.png | 224 | 302 | 2023
+| STEYR Absolut CVT | Steyr | FS25_STEYR_Absolut_CVT.png | 224 | 302 | 2023
+| Valtra BH4 HiTech Series | Valtra | FS25_Valtra BH4 HiTech Series.png | 154 | 208 | 2023
+| Valtra T Series | Valtra | FS25_Valtra_T_Series.png | 210 | 271 | 2021
+| Versatile Nemesis | Versatile | FS25_Versatile_Nemesis.png | 195 | 272 | 2020
+| Zetor CRYSTAL HD | Zetor | FS25_Zetor_CRYSTAL_HD.png | 171 | 171 | 2021
+
+### Large Tractors
+| Model | Brand | Image | Minimum power HP | Maximum power HP | Year
+| Case IH Magnum Series | Case-ih | FS25_Case_IH_Magnum_AFS_Connect_Series.png | 374 | 435 | 2021
+| Case IH Steiger 715-785 Quadtrac Black Edition | Case-ih | FS25_Case_IH_Steiger_715-785_Quadtrac_Black_Edition.png | 778 | 853 | 2025
+| Case IH Steiger Series | Case-ih | FS25_Case_IH_Steiger_715_Quadtrac.png | 778 | 853 | 2025
+| CLAAS XERION 12 | Claas | FS25_CLAAS_XERION_12.png | 585 | 653 | 2024
+| Fendt 1000 Vario | Fendt | FS25_Fendt_1000_Vario.png | 396 | 517 | 2015
+| Fendt 1100 Vario MT | Fendt | FS25_Fendt_1100_Vario_MT.png | 511 | 673 | 2021
+| Fendt 900 Vario | Fendt | FS25_Fendt_900_Vario.png | 296 | 415 | 2019
+| Ford 1156 Versatile | Ford | FS25_Ford_1156_Versatile.png | 470 | 470 | 1988
+| Ford 976 Versatile | Ford | FS25_Ford_976_Versatile.png | 365 | 365 | 1988
+| JCB Fastrac 8000 iCON Series | JCB | FS25_JCB_Fastrac_8000_iCON_Series.png | 306 | 348 | 2022
+| John Deere 7R Series | John-deere | FS25_John_Deere_7R_Series.png | 305 | 388 | 2020
+| John Deere 8R Series (440-540) | John-deere | FS25_John Deere 8R Series High Horsepower.png | 496 | 599 | 2026
+| John Deere 8R Series | John-deere | FS25_John_Deere_8R_Series.png | 326 | 458 | 2020
+| John Deere 8RT Series | John-deere | FS25_John_Deere_8RT_Series.png | 357 | 458 | 2020
+| John Deere 8RX Series (440-540) | John-deere | FS25_John Deere 8RX 440-540.png | 524 | 634 | 2026
+| John Deere 8RX Series | John-deere | FS25_John_Deere_8RX_Series.png | 357 | 458 | 2020
+| John Deere 9R Series (440-640) | John-deere | FS25_John_Deere_9R_Series.png | 484 | 691 | 2021
+| John Deere 9RX Series (490-640) | John-deere | FS25_John_Deere_9RX_Series.png | 539 | 691 | 2021
+| John Deere 9RX Series (710-830) | John-deere | Store series9RX830.png | 781 | 913 | 2024
+| Massey Ferguson MF 9S | Massey-ferguson | FS25_Massey_Ferguson_MF_9S.png | 285 | 425 | 2023
+| New Holland T8 GENESIS Series | New-holland | FS25_New_Holland_T8_GENESIS_Series.png | 351 | 415 | 2021
+| New Holland T8 Series (South America) | New-holland | FS25_New Holland T8 Series SA.png | 315 | 429 | 2025
+| New Holland T8000 Series | New-holland | FS25_New_Holland_T8000_Series.png | 281 | 359 | 2007
+| Valtra S Series | Valtra | FS25_Valtra_S_Series.png | 280 | 420 | 2023
+| Versatile 1080 "Big Roy" | Versatile | FS25_Versatile_1080_Big_Roy.png | 600 | 600 | 1977
+| Versatile 1156 | Versatile | FS25_Versatile_1156.png | 470 | 470 | 1986
+| Versatile 976 | Versatile | FS25_Versatile_976.png | 365 | 365 | 1985
+| Versatile DeltaTrack | Versatile | FS25_Versatile_DeltaTrack.png | 583 | 665 | 2022
+| Versatile MFWD | Versatile | FS25_Versatile_MFWD.png | 300 | 400 | 2016
+
+### Trucks
+
+#### Cargo Trucks
+| Model | Brand | Image | Minimum power HP | Maximum power HP | Year
+| INTERNATIONAL CV Series | International | FS25_INTERNATIONAL_CV_Series.png | 350 | 350 | 2018
+| Lizard Dragon | Lizard | FS25_Lizard_Dragon.png | 170 | 170 | 2017
+
+#### Trailer Trucks
+| Model | Brand | Image | Minimum power HP | Maximum power HP | Year
+| INTERNATIONAL LT Series | International | FS25_International_LT_Series.png | 370 | 515 | 2018
+| INTERNATIONAL Transtar II Eagle | International | FS25_INTERNATIONAL_Transtar_II_Eagle.png | 400 | 400 | 1978
+| INTERNATIONAL Transtar II Eagle | International Harvester (International) | FS25_INTERNATIONAL_Transtar_II_Eagle.png | 400 | 400 | 1978
+| Mack Trucks Anthem 6x4 | Mack | FS25_Mack_Trucks_Anthem_6x4.png | 425 | 505 | 2018
+| Mack Trucks Black Anthem 6x4 | Mack | FS25_Mack_Trucks_Black_Anthem_6x4.png | 425 | 505 | 2019
+| Mack Trucks Super-Liner 6x4 | Mack | FS25_Mack_Trucks_Super-Liner_6x4.png | 500 | 500 | 1979
+| Mercedes-Benz Actros L | Mercedes-benz | FS25_Mercedes-Benz_Actros_L.png | 326 | 625 | 2011, 2022, 2023, 2024
+| Mercedes-Benz Arocs | Mercedes-benz | FS25_Mercedes-Benz_Arocs.png | 326 | 625 | 2012
+| Mercedes-Benz Zetros | Mercedes-benz | FS25_Mercedes-Benz_Zetros.png | 360 | 476 | 2008
+| Volvo FH Electric | Volvo | FS25_Volvo_FH_Electric.png | 450 | 666 | 2024
+| Volvo FH16 | Volvo | FS25_Volvo_FH16.png | 600 | 780 | 2021
+| Volvo VNX 300 | Volvo | FS25_Volvo_VNX_300.png | 500 | 500 | 2018
+
+#### Hooklift Trucks
+| Model | Brand | Image | Minimum power HP | Maximum power HP | Year
+| Mercedes-Benz Actros L + TECTRUM RS21 | Mercedes-benz | FS25_Mercedes-Benz_Actros_L_+_TECTRUM_RS21.png | 326 | 625 | 2011, 2022, 2023, 2024
+| Mercedes-Benz Arocs + TECTRUM RS26 | Mercedes-benz | FS25_Mercedes-Benz_Arocs_+_TECTRUM_RS_26.png | 326 | 625 | 2015
+
+#### Forestry Trucks
+| Model | Brand | Image | Minimum power HP | Maximum power HP | Year
+| Riedler Fahrzeugbau FH16 RUL-HKR | Riedler-fahrzeugbau | FS25_Riedler_Fahrzeugbau_FH16_RUL-HKR.png | 600 | 780 | 2021
+
+#### Agro Trucks
+| Model | Brand | Image | Minimum power HP | Maximum power HP | Year
+| Heizomat Heizotruck V2 | Heizomat | FS25_Heizomat_Heizotruck_V2.png | 530 | 530 | 2024
+
+### Cars & Bikes
+
+#### Motorcycle
+| Model | Brand | Image | Minimum power HP | Maximum power HP | Year
+| Aprilia RX 125 | Aprilia | FS25_Aprilia_RX_125.png | 15 | 15 | 2022
+
+#### Quad Bikes
+| Model | Brand | Image | Minimum power HP | Maximum power HP | Year
+| Can-Am Outlander Max XU | Can-Am | FS25_Can-Am_Outlander_Max_XU.png | 50 | 80 | 2023
+| Can-Am Outlander Pro XU HD7 | Can-Am | FS25_Can-Am_Outlander_Pro_XU_HD7.png | 50 | 50 | 2023
+
+#### Three-Wheelers
+| Model | Brand | Image | Minimum power HP | Maximum power HP | Year
+| Lizard Cargo Tricycle | Lizard | FS25_Lizard Cargo Tricycle.png | 22 | 22 |
+| Piaggio Ape 50 | Piaggio | FS25_APE_50.png | 3 | 3 | 1996
+
+#### UTVs
+| Model | Brand | Image | Minimum power HP | Maximum power HP | Year
+| Antonio Carraro Tigrecar 3200 GST | Antonio-carraro | FS25_Antonio_Carraro_Tigrecar_3200_GST.png | 19 | 19 | 2013
+| Can-Am Defender DPS HD9 | Can-Am | FS25_Can-Am_Defender_DPS_HD9.png | 65 | 65 | 2023
+| John Deere XUV 845 Series | John-deere | FS25 John Deere XUV845.png | 53 | 53 |
+| Kubota RTV-X1140W-H | Kubota | FS25_Kubota_RTV-X1180W-H.png | 25 | 25 | 2018
+| Kubota RTV-XG850 SIDEKICK | Kubota | FS25_Kubota_RTV-XG850_SIDEKICK.png | 48 | 48 | 2018
+
+#### Pickup Trucks
+| Model | Brand | Image | Minimum power HP | Maximum power HP | Year
+| Ford Ranger | Ford | FS25 Ford Ranger.png | 250 | 250 |
+| INTERNATIONAL Series 200 | International | FS25_INTERNATIONAL_Series_200.png | 179 | 179 | 1974
+| INTERNATIONAL Series 200 | International Harvester (International) | FS25_INTERNATIONAL_Series_200.png | 179 | 179 | 1974
+| Lizard Pickup 2017 | Lizard | FS25 Lizard Pickup 2017.png | 300 | 300 | 2017
+
+#### Simple Cars
+| Model | Brand | Image | Minimum power HP | Maximum power HP | Year
+| Skoda Enyaq Coupé RS iV | Skoda | FS25 Skoda Enyaq Coupe RS iV.png | 299 | 299 | 2022
+| Skoda Fabia | Skoda | FS25_Skoda_Fabia.png | 115 | 150 | 2022
+| Skoda Kodiaq | Skoda | FS25_Skoda_Kodiaq.png | 190 | 239 | 2021
+| Skoda Octavia | Skoda | FS25_Skoda_Octavia.png | 150 | 265 | 2020
+
+### Miscellaneous
+
+#### Groomer
+| Model | Brand | Image | Minimum power HP | Maximum power HP | Year
+| Prinoth Leitwolf Agripower | Prinoth | FS25_Prinoth_Leitwolf_Agripower.png | 435 | 435 |
+
+#### Item Collector
+| Model | Brand | Image | Minimum power HP | Maximum power HP | Year
+| Ropa NawaRo-Maus | Ropa | FS25_Ropa_NawaRo-Maus.png | 354 | 354 |
+
+#### Racing Tractor
+| Model | Brand | Image | Minimum power HP | Maximum power HP | Year
+| JCB World's Fastest Tractor | JCB | FS25_JCB_World's_Fastest_Tractor.png | 1,016 | 1,016 | 2019
+
+#### Fire Trucks
+| Model | Brand | Image | Minimum power HP | Maximum power HP | Year
+| Schlingmann HLF20 | Schlingmann | FS25_Schlingmann HLF20.png | 320 | 320 |
+| Schlingmann TLF3000 | Schlingmann | FS25_Schlingmann TLF3000.png | 231 | 231 |
+
+## Loaders
+
+### Front Loader Vehicles
+| Model | Brand | Image | Minimum power HP | Maximum power HP | Year
+| Kubota R640 | Kubota | FS25_Kubota_R640.png | 61 | 61 | 2021
+| Merlo EW 25.5-90 | Merlo | FS25 MERLO EW 22.5-90.png | 90 | 90 |
+| Schäffer 23E | Schaeffer | FS25_Schäffer_23E.png | 41 | 41 | 2019
+
+### Front Loaders
+| Model | Brand | Image | Required Power
+| Case IH L630 | Case-ih | FS25_Case_IH_L630.png | 90
+| CLAAS FL 140 | Claas | FS25_CLAAS_FL_140.png | 145
+| Hauer XB 150 | Hauer | FS25_Hauer_XB_150.png | 120
+| Hauer XB 190 | Hauer | FS25_Hauer_XB_190.png | 180
+| John Deere 623R | John-deere | FS25_John_Deere_623R.png | 80
+| John Deere 663R | John-deere | FS25_John_Deere_663R.png | 90
+| John Deere 683R | John-deere | FS25_John_Deere_683R.png | 90
+| John Deere 700M | John-deere | FS25_John_Deere_700M.png | 290
+| Kubota M77 | Kubota | FS25_Kubota_M77.png | 140
+| Quicke Q4M | Quicke | FS25_Quicke_Q4M.png | 80
+| Quicke Q6M | Quicke | FS25_Quicke_Q6M.png | 120
+| Quicke Q7M | Quicke | FS25_Quicke_Q7M.png | 140
+| STOLL ROBUST 30 HDPM | Stoll | FS25_STOLL_ROBUST_30_HDPM.png | 110
+| Versatile V7 | Versatile | FS25_Versatile_V7.png | 140
+
+### Front Loader Tools
+| Model | Brand | Image
+| Albutt Bale Fork F155A FL | Albutt | FS25_Albutt_F155A_Bale_Fork.png
+| Albutt Bale Handler | Albutt | FS25_Albutt_Bale_Handler.png
+| Albutt Bale King | Albutt | FS25_Albutt_Bale_King.png
+| Albutt Bale Spike | Albutt | FS25_Albutt_Bale_Spike.png
+| Albutt Fork with Grapple | Albutt | FS25_Albutt_Fork_with_Grapple.png
+| Albutt Log Fork | Albutt | FS25_Albutt_Log_Fork.png
+| Albutt Manure Fork | Albutt | FS25_Albutt_Manure_Fork.png
+| Albutt Pallet Fork | Albutt | FS25_Albutt_Pallet_Fork.png
+| Albutt Round Bale Fork | Albutt | FS25_Albutt_Roundbale_Fork.png
+| Albutt Silage Cutter | Albutt | FS25_Albutt_Silage_Cutter.png
+| Albutt Universal Bucket | Albutt | FS25_Albutt_Universal_Bucket.png
+| Bressel und Lade B50 AR-03 FL | Bressel und Lade | FS25_Bressel_und_Lade_B50_AR-03.png
+| Fliegl Ruby 2000 | Fliegl | FS25_Fliegl_Ruby_2000.png
+| GÖWEIL Bale Handler BTGQU FL | Goeweil | FS25 GÖWEIL Bale Handler BTGQU FL.png
+| GÖWEIL Bale Handler RBG FL | Goeweil | FS25 GÖWEIL Bale Handler RBG FL.png
+| Lizard vGrab FL | Lizard | FS25_Lizard_vGrab.png
+| Quicke BIG BAG LIFTER - DUAL | Quicke | FS25_Quicke_BIG_BAG_LIFTER_-_DUAL.png
+| Quicke BIG BAG LIFTER - SINGLE | Quicke | FS25_Quicke_BIG_BAG_LIFTER_-_SINGLE.png
+
+### Telehandlers
+| Model | Brand | Image | Minimum power HP | Maximum power HP | Year
+| Fendt Cargo T740 | Fendt | FS25 Fendt Cargo T740.png | 136 | 136 | 2022
+| JCB 541-70 AGRI PRO | JCB | FS25 JCB 541-70 AGRI PRO.png | 145 | 145 | 2014
+| Kramer KT557 | Kramer | FS25 Kramer KT 557.png | 156 | 156 | 2018
+| Manitou MLT 841-145 PS+ | Manitou | FS25 Manitou MLT 841-145 PS+.png | 141 | 141 | 2022
+| Merlo MF44.9CS-170-CVTRONIC | Merlo | FS25 Merlo MF44.9CS-170-CVTRONIC.png | 170 | 170 | 2022
+| Schäffer 9660 T-2 | Schaeffer | FS25 Schäffer 9660 T-2.png | 177 | 204 | 2016
+| Sennebogen 340G | Sennebogen | FS25 Sennebogen 340G icon.png | 136 | 136 | 2023
+
+### Telehandler Tools
+| Model | Brand | Image
+| Albutt Bale Fork F155A TL | Albutt | FS25_Albutt_F155A_TL.png
+| Bressel und Lade B50 AR-03 TL | Bressel und Lade | FS25_Bressel_und_Lade_B50_AR-03.png
+| GÖWEIL Bale Handler BTGQU TL | Goeweil | FS25 GÖWEIL Bale Handler BTGQU TL.png
+| GÖWEIL Bale Handler RBG TL | Goeweil | FS25 GÖWEIL Bale Handler RBG TL.png
+| Lizard vGrab TL | Lizard | FS25_Lizard_vGrab.png
+| MAGSI Bale Fork | Magsi | FS25_MAGSI_Bale_Fork.png
+| MAGSI Log Fork | Magsi | FS25_MAGSI_Log_Fork.png
+| MAGSI Manure Fork | Magsi | FS25_MAGSI_Manure_Fork.png
+| MAGSI Pallet Fork | Magsi | FS25_MAGSI_Pallet_Fork.png
+| MAGSI Universal Bucket | Magsi | FS25_MAGSI_Universal_Bucket.png
+| MAGSI Wrapped Bale Handler | Magsi | FS25_MAGSI_Wrapped_Bale_Handler.png
+
+### Wheel Loaders
+| Model | Brand | Image | Minimum power HP | Maximum power HP | Year
+| JCB 435S | JCB | FS25 JCB 435S icon.png | 252 | 252 | 2020
+| Volvo L120H Electric Conversion | Volvo | FS25 Volvo L120H Electric Conversion.png | 276 | 276 | 2023
+| Volvo L120H | Volvo | FS25 Volvo L120H.png | 276 | 276 | 2020
+| Volvo L180H | Volvo | FS25 Volvo L180H.png | 333 | 333 | 2019
+
+### Wheel Loader Tools
+| Model | Brand | Image
+| Albutt Bale Fork F155A WL | Albutt | FS25_Albutt_F155A_WL.png
+| Albutt Silage Fork | Albutt | FS25_Albutt_Silage_Fork.png
+| Albutt SitePro | Albutt | FS25_Albutt_SitePro.png
+| Bressel und Lade B50 AR-03 WL | Bressel und Lade | FS25_Bressel_und_Lade_B50_AR-03.png
+| Bressel und Lade B50 AR-05 | Bressel und Lade | FS25_Bressel_und_Lade_B50_AR-05.png
+| Lizard vGrab WL | Lizard | FS25_Lizard_vGrab.png
+| MAGSI Log Fork WL | Magsi | FS25_MAGSI_Log_Fork_WL.png
+| MAGSI Pallet Fork WL | Magsi | FS25_MAGSI_Pallet_Fork_WL.png
+| McCormack Bale Fork | McCormack | FS25_McCormack_Bale_Fork.png
+| McCormack High-Dump Bucket | McCormack | FS25_McCormack_High-Dump_Bucket.png
+| Volvo Big Bag Lifter (L180H) | Volvo | FS25_Volvo_Big_Bag_Lifter L180H.png
+| Volvo Big Bag Lifter | Volvo | FS25_Volvo_Big_Bag_Lifter.png
+| Volvo General Purpose Bucket - Heavy Duty (L180H) | Volvo | FS25_Volvo_General Purpose Bucket - Heavy Duty L180H.png
+| Volvo General Purpose Bucket - Heavy Duty | Volvo | FS25_Volvo_General Purpose Bucket - Heavy Duty.png
+| Volvo High-Tip Bucket (L180H) | Volvo | FS25_Volvo_High Tip Bucket L180H.png
+| Volvo High-Tip Bucket | Volvo | FS25_Volvo_High Tip Bucket.png
+| Volvo Pallet Fork (L180H) | Volvo | FS25_Volvo_Pallet_Fork L180H.png
+| Volvo Pallet Fork | Volvo | FS25_Volvo_Pallet_Fork.png
+| Volvo Rock Bucket - Spade Nose (L180H) | Volvo | FS25_Volvo_Rock Bucket - Spade Nose L180H.png
+| Volvo Rock Bucket - Spade Nose | Volvo | FS25_Volvo_Rock Bucket - Spade Nose.png
+| Volvo Unloading Grapple (L180H) | Volvo | FS25_Volvo_Unloading Grapple L180H.png
+
+### Skid Steer Loaders
+| Model | Brand | Image | Minimum power HP | Maximum power HP | Year
+| Kubota SVL 97-2 | Kubota | FS25 Kubota SVL 97-2.png | 96 | 96 | 2021
+| New Holland L318 | New-holland | FS25 New Holland L318.png | 68 | 68 | 2021
+
+### Skid Steer Loader Tools
+| Model | Brand | Image
+| Paladin Bale Spear | Paladin | FS25_Paladin_Bale_Spear.png
+| Paladin High-Dump Bucket | Paladin | FS25_Paladin_High-Dump_Bucket.png
+| Paladin Log Fork | Paladin | FS25_Paladin_Brush_&_Log_Fork.png
+| Paladin Manure Fork | Paladin | FS25_Paladin_Manure_Fork.png
+| Paladin Pallet Fork | Paladin | FS25_Paladin_Pallet_Fork.png
+| Paladin SFB 750 | Paladin | FS25_Paladin_SFB_750.png
+| Paladin Stump Grinder | Paladin | FS25_Paladin_Stump_Grinder.png
+| Paladin Wrapped Bale Handler | Paladin | FS25_Paladin_Wrapped_Bale_Handler.png
+
+### Forklifts
+| Model | Brand | Image | Minimum power HP | Maximum power HP | Year
+| Jungheinrich EFG S50 | Jungheinrich | FS25 Jungheinrich EFG S50.png | 57 | 57 | 2015
+| Manitou M50-4 | Manitou | FS25 Manitou M50-4.png | 75 | 75 | 2021
+
+## Trailers
+
+### Tippers
+
+#### Basic Trailers
+| Model | Image | Minimal capacity (l) | Maximal capacity (l) | Fill type
+| BERGMANN HTW 65 | FS25_BERGMANN HTW 65.png | 56,400 | 56,400 | Cut grass, hay, straw, chaff, silage, sugarcane, wood chips, total mixed ration
+| Brantner DD 24073/2 XXL | FS25_Brantner DD 24073-2 XXL.png | 22,500 | 34,000 | Wheat, Barley, Oats, Canola, Sorghum, Sunflowers, Soybeans, Corn, Potato, Sugar Beet, Red Beet, Carrots, Parsnips, Rice, Long Grain Rice, Peas, Green Beans, Spinach, Sugarcane, Wood Chip, Cut Sugar Beet, Silage, Grass, Hay, Straw, Mineral Feed, TMR, Pig Food, Snow, Olives, Manure, Fertilizer, Road S
+| Brantner TR 34090/2 PT+ | FS25_Brantner TR 34090-2 PT+.png | 30,000 | 46,000 | Wheat, Barley, Oats, Canola, Sorghum, Sunflowers, Soybeans, Corn, Potato, Sugar Beet, Red Beet, Carrots, Parsnips, Rice, Long Grain Rice, Peas, Green Beans, Spinach, Sugarcane, Wood Chip, Cut Sugar Beet, Silage, Grass, Hay, Straw, Mineral Feed, TMR, Pig Food, Snow, Olives, Manure, Fertilizer, Road S
+| Brantner Z 18051/2 XXL Power Flex | FS25_Brantner Z 18051-2 XXL Power Flex.png | 19,600 | 19,600 | Wheat, Barley, Oats, Canola, Sorghum, Sunflowers, Soybeans, Corn, Potato, Sugar Beet, Red Beet, Carrots, Parsnips, Rice, Long Grain Rice, Peas, Green Beans, Spinach, Sugarcane, Wood Chip, Cut Sugar Beet, Silage, Grass, Hay, Straw, Mineral Feed, TMR, Pig Food, Snow, Olives, Manure, Fertilizer, Road S
+| Bunning Series 140 | FS25_GT Bunning Series 140.png | 19,300 | 31,900 | Wheat, Barley, Oats, Canola, Sorghum, Sunflowers, Soybeans, Corn, Potato, Sugar Beet, Red Beet, Carrots, Parsnips, Rice, Long Grain Rice, Peas, Green Beans, Spinach, Sugarcane, Wood Chip, Cut Sugar Beet, Silage, Grass, Hay, Straw, Mineral Feed, TMR, Pig Food, Snow, Olives, Manure, Fertilizer, Road S
+| Bunning Series 200 | FS25_GT Bunning Series 200.png | 26,700 | 26,700 | Wheat, Barley, Oats, Canola, Sorghum, Sunflowers, Soybeans, Corn, Potato, Sugar Beet, Red Beet, Carrots, Parsnips, Rice, Long Grain Rice, Peas, Green Beans, Spinach, Sugarcane, Wood Chip, Cut Sugar Beet, Silage, Grass, Hay, Straw, Mineral Feed, TMR, Pig Food, Snow, Olives, Manure, Fertilizer, Road S
+| Farmtech DDK 2400 | FS25_Farmtech DDK 2400.png | 14,000 | 28,000 | Wheat, Barley, Oats, Canola, Sorghum, Sunflowers, Soybeans, Corn, Potato, Sugar Beet, Red Beet, Carrots, Parsnips, Rice, Long Grain Rice, Peas, Green Beans, Spinach, Sugarcane, Wood Chip, Cut Sugar Beet, Silage, Grass, Hay, Straw, Mineral Feed, TMR, Pig Food, Snow, Olives, Manure, Fertilizer, Road S
+| Farmtech EDK 650 | FS25_Farmtech EDK 650.png | 4,000 | 8,000 | Wheat, Barley, Oats, Canola, Sorghum, Sunflowers, Soybeans, Corn, Potato, Sugar Beet, Red Beet, Carrots, Parsnips, Rice, Long Grain Rice, Peas, Green Beans, Spinach, Sugarcane, Wood Chip, Cut Sugar Beet, Silage, Grass, Hay, Straw, Mineral Feed, TMR, Pig Food, Snow, Olives, Manure, Fertilizer, Road S
+| Fliegl ASW 271 | FS25_Fliegl ASW 271.png | 26,000 | 29,500 | Wheat, Barley, Oats, Canola, Sorghum, Sunflowers, Soybeans, Corn, Potato, Sugar Beet, Red Beet, Carrots, Parsnips, Rice, Long Grain Rice, Peas, Green Beans, Spinach, Sugarcane, Wood Chip, Cut Sugar Beet, Silage, Grass, Hay, Straw, Mineral Feed, TMR, Pig Food, Snow, Olives, Manure, Fertilizer, Road S
+| Kaweco Radium 255 | FS25_Kaweco Radium 255.png | 47,000 | 47,000 | Cut grass, hay, straw, chaff, silage, sugarcane, wood chips, total mixed ration
+| Krampe Big Body 750 S | FS25_Krampe Big Body 750 S.png | 20,000 | 37,500 | Wheat, Barley, Oats, Canola, Sorghum, Sunflowers, Soybeans, Corn, Potato, Sugar Beet, Red Beet, Carrots, Parsnips, Rice, Long Grain Rice, Peas, Green Beans, Spinach, Sugarcane, Wood Chip, Cut Sugar Beet, Silage, Grass, Hay, Straw, Mineral Feed, TMR, Pig Food, Snow, Olives, Manure, Fertilizer, Road S
+| Krampe HALFPIPE HP 20 | FS25_Krampe HALFPIPE HP 20.png | 12,100 | 12,100 | Wheat, Barley, Oats, Canola, Sorghum, Sunflowers, Soybeans, Corn, Potato, Sugar Beet, Red Beet, Carrots, Parsnips, Rice, Long Grain Rice, Peas, Green Beans, Spinach, Sugarcane, Wood Chip, Cut Sugar Beet, Silage, Grass, Hay, Straw, Mineral Feed, TMR, Pig Food, Snow, Olives, Manure, Fertilizer, Road S
+| Krampe RamBody AS 750+ | FS25_Krampe RamBody AS 750+.png | 38,600 | 44,500 | Wheat, Barley, Oats, Canola, Sorghum, Sunflowers, Soybeans, Corn, Potato, Sugar Beet, Red Beet, Carrots, Parsnips, Rice, Long Grain Rice, Peas, Green Beans, Spinach, Sugarcane, Wood Chip, Cut Sugar Beet, Silage, Grass, Hay, Straw, Mineral Feed, TMR, Pig Food, Snow, Olives, Manure, Fertilizer, Road S
+| KRONE GX 520 | FS25_KRONE GX 520.png | 52,000 | 52,000 | Wheat, Barley, Oats, Canola, Sorghum, Sunflowers, Soybeans, Corn, Potato, Sugar Beet, Red Beet, Carrots, Parsnips, Rice, Long Grain Rice, Peas, Green Beans, Spinach, Sugarcane, Wood Chip, Cut Sugar Beet, Silage, Grass, Hay, Straw, Mineral Feed, TMR, Pig Food, Snow, Olives, Manure, Fertilizer, Road S
+| Rudolph DK 280 RP | FS25_Rudolph DK 280 RP.png | 18,500 | 18,500 | Wheat, Barley, Oats, Canola, Sorghum, Sunflowers, Soybeans, Corn, Potato, Sugar Beet, Red Beet, Carrots, Parsnips, Rice, Long Grain Rice, Peas, Green Beans, Spinach, Sugarcane, Wood Chip, Cut Sugar Beet, Silage, Grass, Hay, Straw, Mineral Feed, TMR, Pig Food, Snow, Olives, Manure, Fertilizer, Road S
+| Rudolph TDK 301 RA | FS25_Rudolph TDK 301 RA.png | 18,500 | 24,500 | Wheat, Barley, Oats, Canola, Sorghum, Sunflowers, Soybeans, Corn, Potato, Sugar Beet, Red Beet, Carrots, Parsnips, Rice, Long Grain Rice, Peas, Green Beans, Spinach, Sugarcane, Wood Chip, Cut Sugar Beet, Silage, Grass, Hay, Straw, Mineral Feed, TMR, Pig Food, Snow, Olives, Manure, Fertilizer, Road S
+| Rudolph TDK 301 RP | FS25_Rudolph TDK 301 RP.png | 18,500 | 18,500 | Wheat, Barley, Oats, Canola, Sorghum, Sunflowers, Soybeans, Corn, Potato, Sugar Beet, Red Beet, Carrots, Parsnips, Rice, Long Grain Rice, Peas, Green Beans, Spinach, Sugarcane, Wood Chip, Cut Sugar Beet, Silage, Grass, Hay, Straw, Mineral Feed, TMR, Pig Food, Snow, Olives, Manure, Fertilizer, Road S
+| Salek ANS-1900 | FS25_Salek ANS-1900.png | 1,600 | 1,600 | Wheat, Barley, Oats, Canola, Sorghum, Sunflowers, Soybeans, Corn, Potato, Sugar Beet, Red Beet, Carrots, Parsnips, Rice, Long Grain Rice, Peas, Green Beans, Spinach, Sugarcane, Wood Chip, Cut Sugar Beet, Silage, Grass, Hay, Straw, Mineral Feed, TMR, Pig Food, Snow, Olives, Manure, Fertilizer, Road S
+
+#### Hooklift Containers
+| Model | Image | Minimal capacity (l) | Maximal capacity (l) | Fill type
+| Fliegl Push-Off Container | FS25_Fliegl Push-Off Container.png | 30,000 | 30,000 | Wheat, Barley, Oats, Canola, Sorghum, Sunflowers, Soybeans, Corn, Potato, Sugar Beet, Red Beet, Carrots, Parsnips, Rice, Long Grain Rice, Peas, Green Beans, Spinach, Sugarcane, Wood Chip, Cut Sugar Beet, Silage, Grass, Hay, Straw, Mineral Feed, TMR, Pig Food, Snow, Olives, Manure, Fertilizer, Road S
+| Sirch AgroBox | FS25_Sirch AgroBox.png | 39,500 | 39,500 | Wheat, Barley, Oats, Canola, Sorghum, Sunflowers, Soybeans, Corn, Potato, Sugar Beet, Red Beet, Carrots, Parsnips, Rice, Long Grain Rice, Peas, Green Beans, Spinach, Sugarcane, Wood Chip, Cut Sugar Beet, Silage, Grass, Hay, Straw, Mineral Feed, TMR, Pig Food, Snow, Olives, Manure, Fertilizer, Road S
+| Sirch Halfpipe | FS25_Sirch Halfpipe.png | 14,800 | 14,800 | Wheat, Barley, Oats, Canola, Sorghum, Sunflowers, Soybeans, Corn, Potato, Sugar Beet, Red Beet, Carrots, Parsnips, Rice, Long Grain Rice, Peas, Green Beans, Spinach, Sugarcane, Wood Chip, Cut Sugar Beet, Silage, Grass, Hay, Straw, Mineral Feed, TMR, Pig Food, Snow, Olives, Manure, Fertilizer, Road S
+| Sirch UniBox | FS25_Sirch UniBox.png | 39,500 | 39,500 | Wheat, Barley, Oats, Canola, Sorghum, Sunflowers, Soybeans, Corn, Potato, Sugar Beet, Red Beet, Carrots, Parsnips, Rice, Long Grain Rice, Peas, Green Beans, Spinach, Sugarcane, Wood Chip, Cut Sugar Beet, Silage, Grass, Hay, Straw, Mineral Feed, TMR, Pig Food, Snow, Olives, Manure, Fertilizer, Road S
+
+### Auger Wagons
+
+#### Overloading
+| Model | Image | Minimal capacity (l) | Maximal capacity (l) | Required power (hp) | Working speed (kph) | Fill type
+| Fliegl Büffel | FS25_Fliegl Büffel.png | 10,000 | 10,000 | 200 | 16 | Cut grass, silage, chaff, hay and straw, total mixed ration
+
+#### Basic
+| Model | Image | Minimal capacity (l) | Maximal capacity (l) | Required power (hp) | Fill type
+| AMITYTECH Crop Chaser 1000 | FS25_AMITYTECH Crop Chaser 1000.png | 60,900 | 60,900 | 450 | Wheat, Barley, Oats, Canola, Sorghum, Sunflowers, Soybeans, Corn, Potato, Sugar Beet, Red Beet, Carrots, Parsnips, Rice, Long Grain Rice, Peas, Green Beans, Spinach, Sugarcane, Wood Chip, Cut Sugar Beet, Silage, Grass, Hay, Straw, Mineral Feed, TMR, Pig Food, Snow, Olives, Manure, Fertilizer, Road S
+| BERGMANN GTW 330 | FS25_BERGMANN GTW 330.png | 33,000 | 33,000 | 300 | Wheat, Barley, Oats, Canola, Sorghum, Sunflowers, Soybeans, Corn, Long Grain Rice, Seeds, Fertilizer
+| BERGMANN RRW 500 | FS25_BERGMANN RRW 500.png | 50,700 | 50,700 | 300 | Sugar beet
+| Brandt 2500 DXT | FS25_Brandt 2500 DXT.png | 88,000 | 88,000 | 500 | Wheat, Barley, Oats, Canola, Sorghum, Sunflowers, Soybeans, Corn, Long Grain Rice, Seeds, Fertilizer
+| Demco 850 Single Auger Grain Cart | FS25_Demco 850 Single Auger Grain Cart.png | 30,000 | 30,000 | 175 | Wheat, Barley, Oats, Canola, Sorghum, Sunflowers, Soybeans, Corn, Long Grain Rice, Seeds, Fertilizer
+| Elmer's Manufacturing HaulMaster | FS25_Elmer's Manufacturing HaulMaster.png | 46,000 | 70,000 | 275 | Wheat, Barley, Oats, Canola, Sorghum, Sunflowers, Soybeans, Corn, Long Grain Rice, Seeds, Fertilizer
+| Hawe KUW 2000 | FS25_Hawe KUW 2000.png | 24,000 | 24,000 | 240 | Potatoes, sugar beet, carrots, parsnips, red beets
+| Hawe SUW 5000 | FS25_Hawe SUW 5000.png | 50,000 | 50,000 | 280 | Cut grass, hay, straw, chaff, silage, sugarcane, wood chips, total mixed ration
+| J&M LC 390 | FS25_J&M LC 390.png | 11,040 | 11,040 | 0 | Wheat, Barley, Oats, Canola, Sorghum, Sunflowers, Soybeans, Corn, Long Grain Rice, Grapes, Seeds, Fertilizer
+| J&M X-Tended Reach 1112 | FS25_J&M X-Tended Reach 1112.png | 39,600 | 41,400 | 300 | Wheat, Barley, Oats, Canola, Sorghum, Sunflowers, Soybeans, Corn, Long Grain Rice, Seeds, Fertilizer
+| Stara Reboke 25000 Inox | FS25_Stara Reboke 25000 Inox.png | 25,000 | 25,000 | | Wheat, Barley, Oats, Canola, Sorghum, Sunflowers, Soybeans, Corn, Long Grain Rice, Seeds, Fertilizer
+| Walkabout WMB 4000 | FS25_Walkabout WMB 4000.png | 141,000 | 141,000 | 300 | Wheat, Barley, Oats, Canola, Sorghum, Sunflowers, Soybeans, Corn, Long Grain Rice, Seeds, Fertilizer
+
+#### Semi-Trailers
+| Model | Image | Minimal capacity (l) | Maximal capacity (l) | Required power (hp) | Working speed (kph) | Fill type
+| Convey-All CST 1550 | FS25_Convey-All CST 1550.png | 43,800 | 43,800 | 0 | | Wheat, Barley, Oats, Canola, Sorghum, Sunflowers, Soybeans, Corn, Long Grain Rice, Seeds, Fertilizer
+
+### Changing System
+
+#### Carrier Trailer
+| Model | Image | Required power (hp)
+| ANNABURGER HTS 22B.79 | FS25_ANNABURGER HTS 22B.79.png | 180
+
+#### Tipper Body
+| Model | Image | Compatible with | Minimal capacity (l) | Maximal capacity (l) | Fill type
+| ANNABURGER AW 22.17 | FS25_ANNABURGER AW 22.17.png | HTS 22B.79 | 25,000 | 36,000 | Wheat, Barley, Oats, Canola, Sorghum, Sunflowers, Soybeans, Corn, Potato, Sugar Beet, Red Beet, Carrots, Parsnips, Rice, Long Grain Rice, Peas, Green Beans, Spinach, Sugarcane, Wood Chip, Cut Sugar Beet, Silage, Grass, Hay, Straw, Mineral Feed, TMR, Pig Food, Snow, Olives, Manure, Fertilizer, Road S
+
+#### Forage Transport Body
+| Model | Image | Compatible with | Minimal capacity (l) | Maximal capacity (l) | Fill type
+| ANNABURGER AW 22.07 | FS25_ANNABURGER AW 22.07.png | HTS 22B.79 | 35,000 | 35,000 | Cut grass, hay, straw, chaff, silage, sugarcane, wood chips, total mixed ration
+
+#### Auger Wagon Body
+| Model | Image | Compatible with | Minimal capacity (l) | Maximal capacity (l) | Fill type
+| ANNABURGER AW 22.16 | FS25_ANNABURGER AW 22.16.png | HTS 22B.79 | 38,000 | 38,000 | Wheat, Barley, Oats, Canola, Sorghum, Sunflowers, Soybeans, Corn, Long Grain Rice, Seeds, Fertilizer
+
+#### Slurry Tanker
+| Model | Image | Compatible with | Minimal capacity (l) | Maximal capacity (l) | Fill type
+| ANNABURGER AW 22.27 | FS25_ANNABURGER AW 22.27.png | HTS 22B.79 | 18,000 | 18,000 | Slurry, digestate
+
+### Flatbed Trailers
+
+#### Flatbed Trailers
+| Model | Brand | Image
+| Farmtech DPW 1800 | Farmtech | FS25_Farmtech DPW 1800.png
+| Kröger PWO 24 | Kroeger | FS25_Kröger PWO 24.png
+
+#### Flatbed Semi-Trailers
+| Model | Brand | Image
+| KRONE Trailer Profi Liner | Krone-trailer | FS25_KRONE Trailer Profi Liner.png
+
+### Low Loaders
+
+#### Low Loader Trailers
+| Model | Brand | Image
+| Fliegl DTS 5.9 | Fliegl | FS25_Fliegl DTS 5.9.png
+| Schwarzmüller Low Loader 4A | Schwarzmueller | FS25_Schwarzmüller Low Loader 4A.png
+
+#### Low Loader Semi-Trailers
+| Model | Brand | Image
+| Brandt H550 Beavertail | Brandt | FS25_Brandt H550 Beavertail.png
+| Demco Steel Drop Deck | Demco | FS25_Demco Steel Drop Deck.png
+| LODE KING Renown Drop Deck | Lode-king | FS25_LODE KING Renown Drop Deck.png
+
+### Semi-Trailers
+
+#### Transport
+| Model | Image | Minimal capacity (l) | Maximal capacity (l) | Fill type
+| Krampe SKS 30/1050 | FS25_Krampe SKS 30-1050.png | 59,400 | 59,400 | Wheat, Barley, Oats, Canola, Sorghum, Sunflowers, Soybeans, Corn, Potato, Sugar Beet, Red Beet, Carrots, Parsnips, Rice, Long Grain Rice, Peas, Green Beans, Spinach, Sugarcane, Wood Chip, Cut Sugar Beet, Silage, Grass, Hay, Straw, Mineral Feed, TMR, Pig Food, Snow, Olives, Manure, Fertilizer, Road S
+| KRONE GX AgriLiner 520 | FS25_KRONE GX AgriLiner 520.png | 52,000 | 55,000 | Wheat, Barley, Oats, Canola, Sorghum, Sunflowers, Soybeans, Corn, Potato, Sugar Beet, Red Beet, Carrots, Parsnips, Rice, Long Grain Rice, Peas, Green Beans, Spinach, Sugarcane, Wood Chip, Cut Sugar Beet, Silage, Grass, Hay, Straw, Mineral Feed, TMR, Pig Food, Snow, Olives, Manure, Fertilizer, Road S
+| LODE KING Distinction Triple Hopper | FS25_LODE KING Distinction Triple Hopper.png | 51,800 | 51,800 | Wheat, Barley, Oats, Canola, Sorghum, Sunflowers, Soybeans, Corn, Seeds, Solid Fertilizer
+| LODE KING Prestige Super-B | FS25_LODE KING Prestige Super-B.png | 75,600 | 75,600 | Wheat, Barley, Oats, Canola, Sorghum, Sunflowers, Soybeans, Corn, Seeds, Solid Fertilizer
+| Trout River Industries Live Bottom Rear Lift | FS25_Trout River Live Bottom Rear Lift.png | 36,400 | 36,400 | Wheat, Barley, Oats, Canola, Sorghum, Sunflowers, Soybeans, Corn, Potato, Sugar Beet, Red Beet, Carrots, Parsnips, Rice, Long Grain Rice, Peas, Green Beans, Spinach, Sugarcane, Wood Chip, Cut Sugar Beet, Silage, Grass, Hay, Straw, Mineral Feed, TMR, Pig Food, Snow, Olives, Manure, Fertilizer, Road S
+
+#### Auger Wagon
+| Model | Image | Minimal capacity (l) | Maximal capacity (l) | Fill type
+| Convey-All CST 1550 | FS25_Convey-All CST 1550.png | 43,800 | 43,800 | Wheat, Barley, Oats, Canola, Sorghum, Sunflowers, Soybeans, Corn, Long Grain Rice, Seeds, Fertilizer
+
+#### Low Loaders
+| Model | Brand | Image
+| Brandt H550 Beavertail | Brandt | FS25_Brandt H550 Beavertail.png
+| Demco Steel Drop Deck | Demco | FS25_Demco Steel Drop Deck.png
+| LODE KING Renown Drop Deck | Lode-king | FS25_LODE KING Renown Drop Deck.png
+
+#### Wood Transport
+| Model | Brand | Image
+| PITTS Trailers LT40-8L | Pitts-trailers | FS25_PITTS Trailers LT40-8L.png
+
+#### Curtain Semi-Trailer
+| Model | Brand | Image
+| KRONE Trailer Profi Liner | Krone-trailer | FS25_KRONE Trailer Profi Liner.png
+
+#### Container Carrier
+| Model | Brand | Image
+| Fliegl Vario Chassis V2 | Fliegl | FS25_Fliegl Vario Chassis V2.png
+
+## Soil Cultivation
+
+### Plows
+| Model | Image | Width (m) | Work speed (kph) | Required power (hp)
+| AGROMASZ POV 5 XL | FS25_AGROMASZ POV 5 XL.png | 2.5 | 11 | 160
+| Kverneland PW 100 - 12 | FS25_Kverneland PW 100 - 12.png | 6.0 | 11 | 360
+| LEMKEN Juwel 6 M V | FS25_LEMKEN Juwel 6.png | 2.0 | 11 | 110
+| LEMKEN Titan 18 | FS25_LEMKEN Titan 18.png | 4.9 | 11 | 300
+| PÖTTINGER SERVO 25 | FS25_PÖTTINGER SERVO 25.png | 1.2 | 11 | 85
+| PÖTTINGER SERVO T 6000 P | FS25_PÖTTINGER SERVO T 6000 P.png | 4.2 | 11 | 210
+
+### Cultivators
+| Model | Image | Width (m) | Work speed (kph) | Required power (hp)
+| AGROMASZ GRIZZLY X4 | FS25_AGROMASZ GRIZZLY X4.png | 4.0 | 14 | 240
+| AMAZONE Cenio 4000 Super | FS25_AMAZONE Cenio 4000 Super.png | 4.0 | 14 | 150
+| Einböck TAIFUN 900 RP58 | FS25_Einböck TAIFUN 900 RP58.png | 9.0 | 14 | 260
+| HORSCH Finer 6 SL | FS25_HORSCH_Finer_6_SL.png | 6.0 | 14 | 220
+| HORSCH Tiger 8 MT | FS25_HORSCH Tiger 8 MT.png | 7.5 | 14 | 440
+| John Deere 980 | FS25_John Deere 980.png | 4.0 | 14 | 110
+| Knoche ECO-CULTIVATOR 300 | FS25_Knoche ECO-CULTIVATOR 300.png | 3.0 | 14 | 110
+| KUHN PROLANDER 7500 | FS25_KUHN PROLANDER 7500.png | 7.5 | 14 | 190
+| LEMKEN Koralin 9-840 | FS25_LEMKEN Koralin 9-840.png | 8.4 | 14 | 320
+| LEMKEN Smaragd 9/500K | FS25_LEMKEN Smaragd 9-500K.png | 5.0 | 14 | 180
+| PÖTTINGER TERRIA 6040 | FS25_PÖTTINGER TERRIA 6040.png | 6.0 | 14 | 300
+| Summers Super Coulter Samurai | FS25_Summers Super Coulter Samurai.png | 15.2 | 18 | 500
+| Summers Superchisel CP2050 | FS25_Summers Superchisel CP2050.png | 18.3 | 14 | 630
+| Treffler TGA 560 | FS25_Treffler_TGA_560.png | 5.6 | 14 | 200
+| Väderstad NZ Extreme 1425 | FS25_Väderstad NZ Extreme 1425.png | 14.3 | 14 | 400
+| Väderstad TopDown 600 | FS25_Väderstad TopDown 600.png | 6.0 | 14 | 300
+
+### Disc Harrows
+| Model | Image | Width (m) | Work speed (kph) | Required power (hp)
+| Bednar SWIFTERDISC XE 18400 MEGA | FS25_Bednar SWIFTERDISC XE 18400 MEGA.png | 18.4 | 18 | 580
+| Dalbo POWERCHAIN 800 | FS25_Dalbo Powerchain 800.png | 8.0 | 18 | 180
+| Farmet Softer 11 PS | FS25_Farmet Softer 11 PS.png | 10.5 | 18 | 330
+| KINZE Mach Till 412 | FS25_KINZE Mach Till 412.png | 12.0 | 18 | 615
+| Knoche CROSSMAX 300 | FS25_Knoche CROSSMAX 300.png | 3.0 | 18 | 95
+| PÖTTINGER Terradisc 10001T | FS25_PÖTTINGER Terradisc 10001T.png | 10.0 | 18 | 350
+| Salek TB-100 | FS25_Salek TB-100.png | 1.0 | 18 | 12
+| Salford Independent Series 1260 | FS25_Salford Independent Series 1260.png | 18.0 | 19 | 600
+| SKY Agriculture Methys HDS | FS25_SKY Agriculture Methys HDS.png | 12.0 | 18 | 400
+| Unia ARES XL | FS25_Unia ARES XL.png | 4.5 | 18 | 150
+| Väderstad Carrier XL 625 | FS25_Väderstad Carrier XL 625.png | 6.3 | 16 | 260
+
+### Power Harrows
+| Model | Image | Width (m) | Work speed (kph) | Required power (hp)
+| Bednar KATOR KN 8000Q PROFI | FS25_Bednar KATOR KN 8000Q PROFI.png | 8.0 | 11 | 350
+| HORSCH Kredo 3 | FS25_HORSCH Kredo 3.png | 3.0 | 11 | 115
+| KUHN HR 6040 RCS | FS25_KUHN HR 6040 RCS.png | 6.0 | 11 | 250
+| SKY Agriculture HR 300 (3M) | FS25_SKY Agriculture HR 300 3M.png | 3.0 | 12 | 120
+| SKY Agriculture HR 300 (4M) | FS25_SKY Agriculture HR 300 4M.png | 4.0 | 12 | 160
+| SKY Agriculture HRW 6000.36 | FS25_SKY Agriculture HRW 6000.36.png | 6.0 | 12 | 240
+
+### Subsoilers
+
+#### Basic
+| Model | Image | Width (m) | Work speed (kph) | Required power (hp)
+| AGRISEM Combiplow Gold | FS25_AGRISEM Combiplow Gold.png | 3.0 | 11 | 150
+| ALPEGO K-Dyno 5-200 | FS25 ALPEGO K-DYNO 5-200.png | 2.0 | 11 | 90
+| ALPEGO K-Extreme 11-500 | FS25 ALPEGO K-EXTREME 11-500.png | 5.0 | 11 | 350
+| ALPEGO K-Force 400 | FS25 ALPEGO K-FORCE 400.png | 4.0 | 11 | 205
+| Salek AKP-122 | FS25_Salek AKP-122.png | 1.2 | 11 | 20
+
+#### Grape
+| Model | Image | Width (m) | Work speed (kph) | Required power (hp)
+| AGRISEM Disc-O-Vigne V | FS25_AGRISEM Disc-O-Vigne V.png | 1.5 | 11 | 60
+
+### Mulchers
+
+#### Basic
+| Model | Image | Width (m) | Work speed (kph) | Required power (hp)
+| Bednar MULCHER MM 7000 | FS25_Bednar MULCHER MM 7000.png | 7.0 | 11 | 210
+| HORSCH Cultro 12 TC | FS25_HORSCH Cultro 12 TC.png | 12.2 | 19 | 270
+| Knoche SPEEDMAX 300 | FS25_Knoche SPEEDMAX 300.png | 3.0 | 18 | 80
+| Knoche SPEEDMAX 560 | FS25_Knoche SPEEDMAX 560.png | 5.6 | 18 | 130
+| Salek MUL-1000 | FS25_Salek MUL-1000.png | 1.0 | 11 | 12
+| TMC Cancela TDE-220 | FS25_TMC Cancela TDE-220.png | 2.2 | 11 | 130
+| TMC Cancela TMS2-300D | FS25_TMC Cancela TMS2-300D.png | 3.0 | 11 | 150
+
+#### Grape
+| Model | Image | Width (m) | Work speed (kph) | Required power (hp)
+| TMC Cancela TPN 140 | FS25_TMC Cancela TPN 140.png | 1.4 | 11 | 70
+
+### Spaders
+| Model | Image | Width (m) | Work speed (kph) | Required power (hp)
+| Farmax Rapide 450 Trailed | FS25 Farmax Rapide 450 Trailed.png | 4.5 | 6 | 200
+
+### Rock Pickers
+| Model | Image | Width (m) | Work speed (kph) | Required power (hp) | Minimal capacity (l) | Maximal capacity (l) | Fill type
+| ELHO Scorpio 550 | FS25_ELHO_Scorpio_550.png | 5.5 | 14 | 120 | 2,000 | 2,000 | Stones
+
+## Seeding
+
+### Seeders
+| Model | Image | Width (m) | Work speed (kph) | Required power (hp) | Minimal capacity (l) | Maximal capacity (l) | Fill type | Crop
+| AGROMASZ AQUILA DRIVE 400 | FS25_AGROMASZ AQUILA DRIVE 400.png | 4.0 | 18 | 180 | 2,800 | 3,250 | Seeds, Fertilizer | wheat, barley, oats, canola, long-grain-rice, oilseed-radish, grass, peas, spinach
+| AMAZONE Citan 15001-C | FS25_AMAZONE Citan 15001-C.png | 15.0 | 14 | 300 | 7,800 | 7,800 | Seeds, Fertilizer | wheat, barley, oats, canola, long-grain-rice, oilseed-radish, grass, peas, spinach
+| Bednar Omega OO 6000 FL | FS25_Bednar Omega OO 6000 FL.png | 6.0 | 16 | 240 | 5,000 | 5,400 | Seeds, Fertilizer | wheat, barley, oats, canola, long-grain-rice, oilseed-radish, grass, peas, spinach
+| Great Plains SOLID STAND 1500 | FS25_Great_Plains_SOLID_STAND_1500.png | 4.6 | 12 | 110 | 1,270 | 1,800 | Seeds | wheat, barley, oats, canola, long-grain-rice, oilseed-radish, grass, peas, spinach
+| HORSCH Avatar 12.25 SD | FS25_HORSCH Avatar 12.25 SD.png | 12.0 | 14 | 300 | 6,800 | 7,200 | Seeds | wheat, barley, oats, canola, long-grain-rice, oilseed-radish, grass, peas, spinach
+| HORSCH Versa 3 KR | FS25_HORSCH_Versa_3_KR.png | 3.0 | 11 | 165 | 900 | 1,500 | Seeds | wheat, barley, oats, canola, long-grain-rice, oilseed-radish, grass, peas, spinach
+| Köckerling Ultima 800 | FS25_Köckerling Ultima 800.png | 8.0 | 19 | 275 | 4,000 | 4,000 | Seeds | wheat, barley, oats, canola, long-grain-rice, oilseed-radish, grass, peas, spinach
+| KUHN ESPRO 6000 RC | FS25_KUHN ESPRO 6000 RC.png | 6.0 | 16 | 270 | 5,500 | 5,500 | Seeds, Fertilizer | wheat, barley, oats, canola, long-grain-rice, oilseed-radish, grass, peas, spinach
+| KUHN HR 6040 RCS + BTFR 6030 | FS25_KUHN HR 6040 RCS + BTFR 6030.png | 6.0 | 11 | 300 | 0 | 0 | (Kuhn TF 1512 required) | wheat, barley, oats, canola, long-grain-rice, oilseed-radish, grass, peas, spinach
+| KUHN HR 6040 RCS + BTFR 6030 | FS25_KUHN HR 6040 RCS + BTFR 6030.png | 6.0 | 11 | 300 | 0 | 0 | (Kuhn TF 1512 required) | wheat, barley, oats, canola, long-grain-rice, oilseed-radish, grass, peas, spinach
+| LEMKEN Solitair 12 | FS25_LEMKEN Solitair 12.png | 12.0 | 14 | 180 | 5,800 | 5,800 | Seeds | wheat, barley, oats, canola, long-grain-rice, oilseed-radish, grass, peas, spinach
+| Novag T-Force Plus 950 | FS25_Novag T-ForcePlus 950.png | 9.0 | 11 | 415 | 7,700 | 7,700 | Seeds, Fertilizer | wheat, barley, oats, canola, long-grain-rice, oilseed-radish, grass, peas, spinach
+| PÖTTINGER AEROSEM VT 5000 DD | FS25_PÖTTINGER AEROSEM VT 5000 DD.png | 5.0 | 14 | 200 | 2,800 | 2,800 | Seeds | wheat, barley, oats, canola, long-grain-rice, oilseed-radish, grass, peas, spinach
+| SKY Agriculture Easydrill P250 | FS25_SKY Agriculture EasyDrill P250.png | 6.0 | 17 | 200 | 3,000 | 3,000 | Seeds, Solid Fertilizer | wheat, barley, oats, canola, long-grain-rice, oilseed-radish, grass, peas, spinach
+| SKY Agriculture HR 300 (3M) + Progress P50 | FS25_SKY Agriculture HR 300 3M + Progress P50.png | 3.0 | 12 | 140 | 2,000 | 2,000 | Seeds | wheat, barley, oats, canola, long-grain-rice, oilseed-radish, grass, peas, spinach
+| SKY Agriculture HR 300 (4M) + Progress P100 | FS25_SKY Agriculture HR 300 4M + Progress P100.png | 4.0 | 12 | 200 | 2,000 | 2,000 | Seeds | wheat, barley, oats, canola, long-grain-rice, oilseed-radish, grass, peas, spinach
+| SKY Agriculture HRW 6000.36 + P100 | FS25_SKY Agriculture HR 6000.36 + P100.png | 6.0 | 12 | 260 | 0 | 0 | Seeds | wheat, barley, oats, canola, long-grain-rice, oilseed-radish, grass, peas, spinach
+| Stara Guapa Supra Winter - 60 | File:FS25 Stara Guapa Supra Winter - 60.png FS25_Stara Guapa Supra Winter - 60.png | 10.2 | 15 | 270 | 7,890 | 7,890 | Seeds, Solid Fertilizer | wheat, barley, oats, canola, long-grain-rice, oilseed-radish, grass, peas, spinach
+| Unia FENIX 3000/3 | FS25_Unia FENIX 3000-4.png | 3.0 | 14 | 140 | 3,000 | 3,000 | Seeds | wheat, barley, oats, canola, long-grain-rice, oilseed-radish, grass, peas, spinach
+| Väderstad Proceed V 24 | FS25_Väderstad Proceed V 24.png | 6.0 | 10 | 300 | 2,200 | 2,200 | Seeds | wheat, barley, oats, canola, long-grain-rice, oilseed-radish, grass, peas, spinach, sorghum, sunflowers, soybeans, corn, sugar-beet, cotton, green-beans
+| Väderstad Seed Hawk 84 | FS25_Väderstad Seed Hawk 84.png | 25.6 | 12 | 550 | 0 | 0 | (Väderstad PD 1000 required) | wheat, barley, oats, canola, long-grain-rice, oilseed-radish, grass, peas, spinach
+| Vredo DZ5 Agri 290 | FS25_Vredo DZ5 Agri 290.png | 2.8 | 15 | 90 | 290 | 290 | Seeds | grass, oilseed radish
+| Vredo DZ5 Agri Air 290 | FS25_Vredo DZ5 Agri Air 290.png | 2.8 | 15 | 100 | 1,000 | 1,000 | Seeds | grass, oilseed radish
+| Vredo DZ5 Agri Twin 580 | FS25_Vredo DZ5 Agri Twin 580.png | 5.7 | 15 | 150 | 1,000 | 1,000 | Seeds | grass, oilseed radish
+
+### Planters
+| Model | Image | Width (m) | Work speed (kph) | Required power (hp) | Minimal capacity (l) | Maximal capacity (l) | Fill type | Crop
+| AMAZONE Precea 4500-2C Super | FS25_AMAZONE Precea 4500-2C Super.png | 4.5 | 14 | 150 | 1,580 | 1,580 | Seeds, Solid Fertilizer | corn, sorghum, sunflowers, soybeans, sugarbeet, cotton, greenbeans
+| Grimme MATRIX 1800 | FS25_Grimme MATRIX 1800.png | 8.1 | 11 | 170 | 180 | 180 | Seeds |
+| HORSCH Maestro 24.50 SV | FS25_HORSCH Maestro 24.50 SV.png | 12.0 | 11 | 350 | 9,000 | 9,000 | Seeds, Fertilizer | corn, sorghum, sunflowers, soybeans, sugar-beet, cotton, green-beans
+| HORSCH Maestro 9.75 RX | FS25_HORSCH Maestro 9.75 RX.png | 6.7 | 14 | 170 | 630 | 630 | Seeds | corn, sorghum, sunflowers, soybeans, sugarbeet, cotton, greenbeans
+| John Deere 3131FT | FS25_John Deere 3131FT.png | 13.9 | 12 | 480 | 8,880 | 8,880 | Seeds, Solid Fertilizer, Liquid Fertilizer | corn, sorghum, sunflowers, soybeans, sugar-beet, cotton, green-beans
+| KINZE 4905 Blue Drive | FS25_KINZE 4905 Blue Drive.png | 18.2 | 18 | 350 | 7,068 | 7,068 | Seeds, Liquid Fertilizer | corn, sorghum, sunflowers, soybeans, sugar-beet, cotton, green-beans
+| KUHN MAXIMA 3 TI L | FS25_KUHN MAXIMA 3 TI L.png | 6.0 | 10 | 150 | 595 | 595 | Seeds, Solid Fertilizer | corn, sorghum, sunflowers, soybeans, sugarbeet, cotton, greenbeans
+| Kverneland Optima RS | FS25_Kverneland Optima RS.png | 9.0 | 18 | 180 | 2,660 | 2,660 | Seeds, Fertilizer | corn, sorghum, sunflowers, soybeans, sugar-beet, cotton, green-beans
+| Monosem Valoterra TFC2 | FS25_Monosem Valoterra TFC2.png | 6.0 | 15 | 180 | 840 | 840 | Seeds | corn, sorghum, sunflowers, soybeans, sugar-beet, cotton, green-beans
+| Monosem WingFold ValoTerra Ultimate | FS25_Monosem WindFold ValoTerra Ultimate.png | 6.0 | 18 | 110 | 1,910 | 1,910 | Seeds, Solid Fertilizer | corn, sorghum, sunflowers, soybeans, sugar-beet, cotton, green-beans
+| MZURI PRO-TIL 4T Xzact | FS25_MZURI PRO-TIL 4T Xzact.png | 4.0 | 14 | 200 | 5,912 | 5,912 | Seeds, Solid Fertilizer | corn, sorghum, sunflowers, soybeans, sugarbeet, cotton, greenbeans
+| SKY Agriculture Sonic PPF 300/12 | FS25_SKY Agriculture Sonic PPF 300-12.png | 6.0 | 15 | 180 | 840 | 840 | Seeds | corn, sorghum, sunflowers, soybeans, sugarbeet, cotton, greenbeans
+| Sola Velox 300/12 | FS25_Sola Velox 300-12.png | 6.0 | 15 | 180 | 840 | 840 | Seeds | corn, sorghum, sunflowers, soybeans, sugar-beet, cotton, green-beans
+| Stara Absoluta 61-56 | FS25_Stara Absoluta 61-56.png | 27.5 | 12 | 460 | 8,130 | | Seeds | corn, sorghum, sunflowers, soybeans, sugar-beet, cotton, green-beans
+| Väderstad Tempo K 24 | FS25_Väderstad Tempo K24.png | 18.0 | 20 | 365 | 11,000 | 11,000 | Seeds, Liquid Fertilizer | corn, sorghum, sunflowers, soybeans, sugar-beet, cotton, green-beans
+
+### Seed Tanks
+| Model | Image | Minimal capacity (l) | Maximal capacity (l) | Fill type
+| HORSCH Partner 1600 FT | FS25_HORSCH Partner 1600 FT.png | 1,600 | 1,600 | Seeds, Solid Fertilizer
+| KUHN TF 1512 | FS25_KUHN TF 1512.png | 1,500 | 1,500 | Seeds, Solid Fertilizer
+| Monosem Duo | FS25_Monosem Duo.png | 2,100 | 2,100 | Seeds, Solid Fertilizer
+| SKY Agriculture Progress TF | FS25_SKY Agriculture Progress TF.png | 2,400 | 2,400 | Seeds, Solid Fertilizer
+| Sola Aura 2000 | FS25_Sola Aura 2000.png | 2,000 | 2,000 | Seeds, Solid Fertilizer
+| Väderstad FH 2200 | FS25_Väderstad FH 2200.png | 2,200 | 2,200 | Seeds, Solid Fertilizer
+| Väderstad PD 1000 | FS25_Väderstad PD 1000.png | 35,315 | 35,315 | Seeds, Solid Fertilizer
+
+## Yield Improvements
+
+### Sprayers
+
+#### Front Tanks
+| Model | Image | Work speed (kph) | Fill type
+| Hardi MEGA 1200L Tank | FS25_Hardi MEGA 1200L Tank.png | | Liquid Fertilizer, Herbicides
+
+#### Tractor-pulled
+| Model | Image | Capacity (l) | Width (m) | Work speed (kph) | Fill type
+| AMAZONE UX 5201 Super | FS25_AMAZONE UX 5201 Super.png | 5,200 | 30.0 | 12 | Liquid Fertilizer, Herbicides
+| Berthoud Vantage 4300 | FS25_Berthoud Vantage 4300.png | 4,300 | 33.0 | 12 | Liquid Fertilizer, Herbicides
+| Dammann Profi-Class Tridem | FS25_Dammann Profi-Class Tridem.png | 20,000 | 42.0 | 12 | Liquid Fertilizer, Herbicides
+| Hardi AEON 5200 DELTA FORCE | FS25_Hardi AEON 5200 DELTA FORCE.png | 5,200 | 27.0 | 12 | Liquid Fertilizer, Herbicides
+| Hardi MEGA 1200L | FS25_Hardi MEGA 1200L.png | 1,200 | 24.0 | 12 | Liquid Fertilizer, Herbicides
+| John Deere R732i PowrSpray | FS25_John Deere R732i PowrSpray.png | 3,360 | 24.0 | 12 | Liquid Fertilizer, Herbicides
+| John Deere R975i PowrSpray | FS25_John Deere R975i PowrSpray.png | 7,500 | 36.0 | 12 | Liquid Fertilizer, Herbicides
+
+#### Self-Propelled
+| Model | Image | Capacity (l) | Width (m) | Work speed (kph) | Fill type
+| Agrifac Condor Endurance II | FS25_Agrifac_Condor_Endurance_II.png | 8,000 | 36.0 | 25 | Liquid Fertilizer, Herbicides
+| Agrio DINO II | FS25_Agrio DINO II.png | 6,600 | 27.0 | 25 | Liquid Fertilizer, Herbicides
+| Case IH Patriot 4450 | Store patriot50.png | 6,050 | 36.0 | 25 | Liquid Fertilizer, Herbicides
+| Dammann DT 2800H S5 | FS25_Dammann DT 2800H S5.png | 5,000 | 24.0 | 25 | Liquid Fertilizer, Herbicides
+| Fendt Rogator 900 | FS25_Fendt Rogator 900.png | 4,164 | 27.0 | 25 | Liquid Fertilizer, Herbicides
+| John Deere 600R Series | FS25_John Deere 600R Series.png | 8,500 | 27.0 | 25 | Liquid Fertilizer, Herbicides, Solid Fertilizer, Lime
+| KUHN BOXER 2000 H | FS25_Kuhn Boxer 2000H.png | 2,000 | 27.0 | 25 | Liquid Fertilizer, Herbicides
+| Stara Imperador 3.0 | FS25_Stara Imperador 3.0.png | 5,100 | 27.0 | 25 | Liquid Fertilizer, Herbicides, Solid Fertilizer, Seeds
+
+### Manure Spreaders
+| Model | Image | Capacity (l) | Width (m) | Work speed (kph) | Fill type
+| BERGMANN TSW 6240 W | FS25_BERGMANN TSW 6240 W.png | 26,000 | 24.0 | 15 | Manure
+| Brantner TA 12050 Power Spread + | FS25_Brantner TA 12050 Power Spread +.png | 9,000 | 8.0 | 15 | Manure
+| Bunning Lowlander WideBody 250 HBD | FS25_GT Bunning Lowlander WideBody 250 HBD.png | 27,000 | 24.0 | 15 | Manure
+| Farmtech Variofex 750 | FS25_Farmtech Variofex 750.png | 4,900 | 8.0 | 15 | Manure, Lime
+| Hawe DST 16 | FS25_Hawe DST 16.png | 16,300 | 12.0 | 15 | Manure
+| Samson Agro US 235 Dynamic | FS25_Samson Agro US 235 Dynamic.png | 30,300 | 24.0 | 15 | Manure
+
+### Fertilizer Spreaders
+| Model | Image | Capacity (l) | Width (m) | Work speed (kph) | Fill type
+| AgriSpread AS2100 SCS | FS25_AgriSpread AS2100 SCS.png | 9,000 | 16.0 | 18 | Fertilizer, Lime
+| AMAZONE ZA-TS 3200 | FS25_AMAZONE ZA-TS 3200.png | 3,200 | 42.0 | 18 | Fertilizer
+| AMAZONE ZG-TS 10001 | FS25_AMAZONE ZG-TS 10001.png | 10,000 | 42.0 | 18 | Fertilizer
+| BREDAL K105 | FS25_BREDAL K105.png | 9,000 | 12.0 | 18 | Fertilizer, Lime
+| KUHN ACCURA 1200 | FS25_Kuhn Accura 1200.png | 1,200 | 3.0 | 18 | Fertilizer
+| Salek RZK 300H | FS25_Salek RZK 300H.png | 300 | 14.0 | 18 | Fertilizer
+| Salford 9620 Air Boom Applicator | FS25_Salford 9620 Air Boom Applicator.png | 18,700 | 22.0 | 22 | Fertilizer
+| SKY Agriculture Falcon T240 | FS25_SKY Agriculture Falcon T240.png | 19,500 | 42.0 | 18 | Fertilizer, Lime
+| SKY Agriculture X50+ Econov | FS25_SKY Agriculture X50+ Econov.png | 4,200 | 50.0 | 20 | Fertilizer
+| STREUMASTER FW 212 TD PROFI | FS25_STREUMASTER FW 212 TD PROFI.png | 15,600 | 42.0 | 18 | Fertilizer, Lime
+
+### Slurry Tankers
+
+#### Trailed
+| Model | Image | Capacity (l) | Width (m) | Work speed (kph) | Fill type
+| Farmtech Supercis 800 | FS25_Farmtech Supercis 800.png | 8,200 | 15.0 | 15 | Slurry, Digestate
+| Fliegl PFW 18000 MaxxLine Plus | FS25_Fliegl PFW 18000 MaxxLine Plus.png | 18,000 | 15.0 | 15 | Slurry, Digestate
+| GEA EL48-6D-4800 | FS25_GEA EL48-6D-4800.png | 21,800 | 16.0 | 15 | Slurry, Digestate
+| GEA EL48-8D-7900 | FS25_GEA EL48-8D-7900.png | 35,900 | 16.0 | 15 | Slurry, Digestate
+| Kaweco Profi II | FS25_Kaweco Profi II.png | 20,000 | 0.0 | 15 | Slurry, Digestate
+| Kotte PQ 32.000 | FS25_Kotte PQ 32.000.png | 32,000 | 0.0 | 15 | Slurry, Digestate
+| Samson Agro PG II 28 Genesis | FS25_Samson Agro PG II 28 Genesis.png | 27,800 | 0.0 | 15 | Slurry, Digestate
+
+#### Self-Propelled
+| Model | Image | Capacity (l) | Width (m) | Work speed (kph) | Fill type
+| Oxbo AT5105 | FS25_OXBO AT5105.png | 25,000 | 0.0 | 20 | Slurry, Digestate
+| Vredo VT4556 | FS25_Vredo VT4556.png | 19,500 | 0.0 | 20 | Slurry, Digestate
+| Vredo VT5536 | FS25_Vredo VT5536.png | 22,000 | 0.0 | 20 | Slurry, Digestate
+| Vredo VT7138 | FS25_Vredo VT7138.png | 32,000 | 0.0 | 20 | Slurry, Digestate
+
+#### Body swap system modules
+| Model | Image | Compatible with | Minimal capacity (l) | Maximal capacity (l) | Fill type
+| ANNABURGER AW 22.27 | FS25_ANNABURGER AW 22.27.png | HTS 22B.79 | 18,000 | 18,000 | Slurry, digestate
+
+### Slurry Tools
+| Model | Image | Width (m) | Work speed (kph) | Required power (hp)
+| Bomech Multi 4XL | FS25_Bomech Multi 4XL.png | 30.0 | 15 | 0
+| Bomech Multi Profi 21/15 | FS25_Bomech Multi Profi 21-15.png | 21.0 | 15 | 0
+| Bomech Trac-Pack | FS25_Bomech Trac-Pack.png | 18.0 | 20 | 0
+| Evers Agro Toric 48-672 | FS25_Evers Agro Toric 48-672.png | 6.7 | 15 | 0
+| Samson Agro SBH4 36 | FS25_Samson Agro SBH4 36.png | 36.0 | 15 | 0
+| Samson Agro SD 700 | FS25_Samson Agro SD 700.png | 7.0 | 15 | 140
+| Schouten BS 900 | FS25_Schouten BS 900.png | 9.0 | 15 | 0
+| Vredo Profi 12 | FS25_Vredo Profi 12.png | 12.0 | 15 | 0
+| Vredo Profi 9 | FS25_Vredo Profi 9.png | 9.0 | 15 | 0
+| Vredo Profi Eco 6.0 | FS25_Vredo Profi Eco 6.0.png | 6.0 | 15 | 0
+| Vredo Profi Eco 7.5 | FS25_Vredo Profi Eco 7.5.png | 7.5 | 15 | 0
+| Vredo Profi XL 18 | FS25_Vredo Profi XL 18.png | 18.0 | 15 | 0
+| Zunhammer Vibro | FS25_Zunhammer Vibro.png | 6.2 | 15 | 80
+
+### Slurry Transport
+| Model | Image | Capacity (l) | Fill type
+| GEA STR-447 | FS25_GEA STR-447.png | 39,800 | Slurry, Digestate
+| Kotte FRC 65 | FS25_Kotte FRC 65.png | 65,000 | Slurry, Digestate
+| Kotte TSA 30.000 | FS25_Kotte TSA 30000.png | 30,000 | Slurry, Digestate
+| Zunhammer ULT 18 | FS25_Zunhammer ULT 18.png | 15,000 | Slurry, Digestate
+| Zunhammer ULT 24 | FS25_Zunhammer ULT 24.png | 21,000 | Slurry, Digestate
+
+### Weeders
+| Model | Image | Width (m) | Work speed (kph) | Required power (hp)
+| Einböck AEROSTAR-CLASSIC XXL 2400 | FS25_Einböck AEROSTAR-CLASSIC XXL 2400.png | 24.0 | 11 | 200
+| Einböck PNEUMATICSTAR-PRO 1200 | FS25_Einböck PNEUMATICSTAR-PRO 1200.png | 12.0 | 11 | 170
+| Elmer's Manufacturing Super 7 | FS25_Elmer's Manufacturing Super 7.png | 15.3 | 11 | 250
+| Gorenc Puler 600 | FS25_Gorenc Puler 600.png | 6.0 | 11 | 60
+| PÖTTINGER ROTOCARE V 12400 | FS25_PÖTTINGER ROTOCARE V 12400.png | 12.4 | 24 | 160
+
+### Rollers
+| Model | Image | Width (m) | Work speed (kph) | Required power (hp)
+| Brandt LandRoller 591A | FS25_Brandt LandRoller 591A.png | 27.7 | 14 | 275
+| Väderstad Rexius 1230 | FS25_Väderstad Rexius 1230.png | 12.3 | 14 | 120
+
+## Combine Harvesting
+
+### Harvesters
+| Model | Brand | Image | Minimum power HP | Maximum power HP | Year
+| Case IH AF11 | Case-ih | FS25_Case_IH_AF11.png | 775 | 775 | 2024
+| Case IH Axial-Flow 7160 | Case-ih | FS25_Case_IH_Axial-Flow_7150.png | 460 | 460 | 2020
+| CLAAS EVION 450 | Claas | FS25_CLAAS_EVION_450.png | 258 | 258 | 2023
+| CLAAS LEXION 6900 | Claas | FS25_CLAAS_LEXION_6900.png | 507 | 507 | 2019
+| CLAAS LEXION 8000 | Claas | FS25_CLAAS_LEXION_8000.png | 700 | 790 | 2019
+| Fendt 5275 C SL | Fendt | FS25_Fendt_5275_C_SL.png | 306 | 306 | 2021
+| John Deere S7 | John-deere | FS25_John_Deere_S7.png | 547 | 625 | 2024
+| John Deere X9 1100 | John-deere | FS25_John_Deere_X9_1100.png | 690 | 690 | 2020
+| Massey Ferguson MF 8570 | Massey-ferguson | FS25_Massey_Ferguson_MF_8570.png | 250 | 250 | 1990
+| Massey Ferguson MF Beta 7360 AL4 | Massey-ferguson | FS25_Massey_Ferguson_Beta_7360_AL4.png | 306 | 306 | 2020
+| New Holland CH7.70 | New-holland | FS25_New_Holland_CH7.70.png | 374 | 374 | 2017
+| New Holland CR11 Gold Edition | New-holland | FS25_New_Holland_CR11_Gold_Edition.png | 775 | 775 | 2024
+| New Holland CR11 | New-holland | FS25_New_Holland_CR11.png | 775 | 775 | 2024
+
+### Grain Headers
+| Model | Image | Width (m)
+| Case IH 3020 TerraFlex 25FT | FS25_Case IH 3020 TerraFlex 25FT.png | 7.5
+| Case IH 3050 TerraFlex 28FT | FS25_Case IH 3050 TerraFlex 28FT.png | 8.5
+| Case IH FD250 FlexDraper® | FS25_Case IH FD250 FlexDraper®.png |
+| CLAAS CONVIO FLEX 1080 | FS25_CLAAS CONVIO FLEX 1080.png | 10.8
+| CLAAS CONVIO FLEX 1380 | FS25_CLAAS CONVIO FLEX 1380.png | 13.8
+| CLAAS VARIO 620 | FS25_CLAAS VARIO 620.png | 6.2
+| Fendt FreeFlow 25FT | FS25_Fendt FreeFlow 25FT.png | 7.6
+| John Deere HD45X | FS25_John Deere HD45X.png | 13.7
+| John Deere HD50F | FS25_John Deere HD50F.png | 15.2
+| John Deere RDF35 | FS25_John Deere RDF35.png | 10.7
+| MacDon FD140 FlexDraper® | FS25_MacDon FD140 FlexDraper®.png | 12.5
+| MacDon FD250 FlexDraper® | FS25_MacDon FD250 FlexDraper®.png | 15.2
+| Massey Ferguson MF 8570 Header | FS25_Massey Ferguson MF 8570 Header.png | 6.0
+| Massey Ferguson MF FreeFlow 25FT | FS25_Massey Ferguson FreeFlow 25FT.png | 7.6
+| New Holland FD250 FlexDraper® Gold Edition | FS25_New Holland FD250 FlexDraper® Gold Edition.png | 15.2
+| New Holland FD250 FlexDraper® | FS25_New Holland FD250 FlexDraper®.png | 15.2
+| New Holland SuperFlex 25FT | FS25_New Holland SuperFlex 25FT.png | 7.5
+| New Holland Varifeed 28FT | FS25_New Holland Varifeed 28FT.png | 8.5
+
+### Corn Headers
+| Model | Image | Width (m)
+| Capello Diamant 8 | FS25_Capello Diamant 8.png | 6.0
+| Case IH 4408 | FS25_Case IH 4408.png | 6.0
+| Case IH 4418 N | FS25_Case IH 4418 N.png | 10.0
+| GERINGHOFF NorthStar 1230 FB | FS25_GERINGHOFF NorthStar 1230 FB.png | 9.0
+| GERINGHOFF NorthStar 1830 | FS25_GERINGHOFF NorthStar 1830.png | 13.0
+| John Deere C16F | FS25_John Deere C16F.png | 12.0
+| New Holland 980CR 18-30 | FS25_New Holland 980CR 18-30.png | 10.0
+| New Holland 980CR 8-30 | FS25_New Holland 980CR 8-30.png | 6.0
+
+### Special Headers
+
+#### Sunflower Headers
+| Model | Image | Width (m)
+| GERINGHOFF SunLite 40 | FS25_GERINGHOFF SunLite 40.png | 12.0
+
+#### Sorghum Headers
+| Model | Image | Width (m)
+| GERINGHOFF MiloStar 1630 | FS25_GERINGHOFF MiloStar 1630.png | 12.3
+
+#### Pickup Headers
+| Model | Image | Width (m)
+| MacDon PW 8 | FS25_MacDon PW8.png | 5.7
+
+### Header Trailers
+| Model | Brand | Image
+| Demco HDHT 52 | Demco | FS25_Demco HDHT 52.png
+| Massey Ferguson MF 8570 Trailer | Massey-ferguson | FS25_Massey Ferguson MF 8570 Trailer.png
+| Nardi N20T | Nardi | FS25_Nardi N20T.png
+| Nardi N40BX | Nardi | FS25_Nardi N40BX.png
+| Nardi N60-35 | Nardi | FS25_Nardi N60-35.png
+| Nardi N60-45 | Nardi | FS25_Nardi N60-45.png
+| Nardi N70-30 | Nardi | FS25_Nardi N70-30.png
+| Nardi N70-40 | Nardi | FS25_Nardi N70-40.png
+
+### Windrower
+
+#### Windrower itself
+| Model | Brand | Image | Minimum power HP | Maximum power HP | Year
+| MacDon M1240 | MacDon | FS25_MacDon M1240 icon v2.png | 173 | 262 |
+
+#### Windrower Headers
+| Model | Image | Width (m)
+| MacDon D 140 XL | FS25_MacDon D140XL.png | 12.2
+| MacDon R216 SP | FS25_MacDon R216 SP.png | 5.0
+
+## Forage Harvesting
+
+### Forage Harvesters
+
+#### Mounted
+| Model | Brand | Image
+| Lacotec LH II | Lacotec | FS25_Lacotec LH II.png
+
+#### Self-Propelled
+| Model | Brand | Image | Minimum power HP | Maximum power HP | Year
+| CLAAS JAGUAR 990 TERRA TRAC | Claas | FS25_CLAAS_JAGUAR_990_TERRA_TRAC.png | 925 | 925 | 2020
+| Fendt Katana | Fendt | FS25_Fendt_Katana.png | 650 | 847 | 2022
+| John Deere 9000 Series | John-deere | FS25_John_Deere_9000_Series.png | 770 | 970 | 2018
+| KRONE BiG X 1180 | Krone | FS25_KRONE BiG X 1180.png | 1,156 | 1,156 | 2018
+| New Holland FR 780 | New-holland | FS25_New Holland FR 780.png | 775 | 775 | 2017
+
+### Headers
+| Model | Image | Width (m)
+| CLAAS DIRECT DISC 500 | FS25_CLAAS DIRECT DISC 500.png | 5.0
+| CLAAS ORBIS 900 | FS25_CLAAS ORBIS 900.png | 9.0
+| CLAAS PICK UP 300 | FS25_CLAAS PICK UP 300.png | 3.0
+| John Deere 345 Plus | FS25_John Deere 345 Plus.png | 4.5
+| John Deere 360 Plus | FS25_John Deere 360 Plus.png | 6.0
+| John Deere 375 Plus | FS25_John Deere 375 Plus.png | 7.5
+| John Deere 390 Plus | FS25_John Deere 390 Plus.png | 9.0
+| John Deere 639 Premium | FS25_John Deere 639 Premium.png | 3.0
+| KEMPER 3003 | FS25_KEMPER 3003.png | 3.0
+| KEMPER 345 Plus | FS25_KEMPER 345 Plus.png | 4.5
+| KEMPER 360 Plus | FS25_KEMPER 360 Plus.png | 6.0
+| KEMPER 375 Plus | FS25_KEMPER 375 Plus.png | 7.5
+| KEMPER 390 Plus | FS25_KEMPER 390 Plus.png | 9.0
+| KRONE EasyFlow 300 S | FS25_KRONE EasyFlow 300 S.png | 3.0
+| KRONE X-Collect 900-3 | FS25_KRONE X-Collect 900-3.png | 9.0
+| KRONE XDisc 620 | FS25_KRONE XDisc 620.png | 6.2
+| New Holland 130FB | FS25_New Holland 130FB.png | 2.0
+| New Holland 450 SFI | FS25_New Holland 450 SFI.png | 4.5
+| New Holland 600 SFI | FS25_New Holland 600 SFI.png | 6.0
+| New Holland 750 SFI | FS25_New Holland 750 SFI.png | 7.5
+| New Holland 900 SFI | FS25_New Holland 900 SFI.png | 9.0
+
+### Header Trailers
+| Model | Brand | Image
+| CLAAS DIRECT DISC 500 Trailer | Claas | FS25_CLAAS DIRECT DISC 500 TRAILER.png
+| KEMPER Comfort Support Wheel | Kemper | FS25_KEMPER Comfort Support Wheel.png
+| KRONE XDisc 620 Trailer | Krone | FS25_KRONE XDisc 620 Trailer.png
+
+### Levelers
+| Model | Image | Width (m)
+| Holaras MES 400 | FS25_Holaras MES 400.png | 4.0
+
+### Silo Compaction
+| Model | Image | Width (m) | Work speed (kph)
+| Holaras Stego 485 Pro | FS25_Holaras Stego 485 Pro.png | 4.9 | 5
+
+## Grassland
+
+### Mowers
+
+#### Compatible with Tractors
+| Model | Image | Width (m) | Work speed (kph) | Required power (hp)
+| ELHO Duett 7300 | FS25_ELHO Duett 7300.png | 7.3 | 20 | 180
+| KUHN GMD 3123 F | FS25_KUHN GMD 3123 F.png | 3.1 | 20 | 60
+| KUHN GMD 8730-FF | FS25_KUHN GMD 8730-FF.png | 8.3 | 20 | 120
+| Samasz KDD 941 STH | FS25_Samasz KDD 941 STH.png | 9.4 | 20 | 220
+| Samasz KDF 341 S | FS25_Samasz KDF 341 S.png | 3.4 | 20 | 110
+| Samasz XT 390 | FS25_Samasz XT 390.png | 3.9 | 20 | 100
+| Vermeer TM 1410 | FS25_Vermeer TM 1410.png | 6.3 | 20 | 110
+
+#### Self-Propelled
+| Model | Image | Minimal power (hp) | Maximal power (hp) | Width (m)
+| KRONE BiG M 450 | FS25_KRONE BiG M 450.png | 449 | 449 | 10.0
+
+### Tedders
+| Model | Image | Width (m) | Work speed (kph) | Required power (hp)
+| KRONE Vendro 820 Highland | FS25_KRONE Vendro 820 Highland.png | 8.2 | 15 | 65
+| PÖTTINGER ALPINHIT 4.4 H | FS25_PÖTTINGER ALPINHIT 4.4 H.png | 4.4 | 15 | 30
+| PÖTTINGER HIT 16.18 T | FS25_PÖTTINGER HIT 16.18 T.png | 17.0 | 15 | 100
+| Samasz P8 - 890 | FS25_Samasz P8 - 890.png | 8.9 | 15 | 60
+
+### Windrowers
+| Model | Image | Width (m) | Work speed (kph) | Required power (hp)
+| Anderson Group MERGEPRO 915 | FS25_Anderson Group MERGEPRO 915.png | 9.2 | 20 | 140
+| KRONE Swadro S 350 Highland | FS25_KRONE Swadro S 350 Highland.png | 3.5 | 15 | 30
+| KRONE Swadro TS 970 | FS25_KRONE Swadro TS 970.png | 9.7 | 15 | 80
+| KUHN GA 4731 | FS25_KUHN GA 4731.png | 4.7 | 15 | 35
+| OXBO 2340 | FS25_OXBO 2340.png | 12.0 | 20 | 150
+| PÖTTINGER TOP 1403 C | FS25_PÖTTINGER TOP 1403 C.png | 14.0 | 15 | 120
+| Reiter RESPIRO R7 rd | FS25_Reiter Respiro R7 RD.png | 7.0 | 20 | 160
+| Samasz Z2-840 H | FS25_Samasz Z2-840 H.png | 8.4 | 15 | 80
+| SIP Air 300 F Alp | FS25_SIP Air 300 F Alp.png | 2.5 | 15 | 100
+| SIP Favorit 254 | FS25_SIP Favorit 254.png | 2.5 | 15 | 20
+
+### Forage Wagons
+| Model | Image | Minimal capacity (l) | Maximal capacity (l) | Fill type
+| BERGMANN SHUTTLE 490 S | FS25_BERGMANN SHUTTLE 490 S.png | 49,500 | 49,500 | Cut grass, hay, straw, chaff, silage, sugarcane, wood chips, total mixed ration
+| Fendt Tigo 75 VR D | FS25_Fendt Tigo 75 VR D.png | 40,500 | 40,500 | Cut grass, hay, straw, chaff, silage, sugarcane, wood chips, total mixed ration
+| PÖTTINGER BOSS ALPIN 251 | FS25_PÖTTINGER BOSS ALPIN 251.png | 16,100 | 16,100 | Cut grass, hay, straw, chaff, silage, sugarcane, wood chips, total mixed ration
+| PÖTTINGER FARO 4010 D | FS25_PÖTTINGER FARO 4010 D.png | 26,000 | 26,000 | Cut grass, hay, straw, chaff, silage, sugarcane, wood chips, total mixed ration
+| PÖTTINGER JUMBO 8450 DB | FS25_PÖTTINGER JUMBO 8450 DB.png | 47,300 | 47,300 | Cut grass, hay, straw, chaff, silage, sugarcane, wood chips, total mixed ration
+| Schuitemaker Rapide 580V | FS25_Schuitemaker Rapide 580V.png | 35,000 | 35,000 | Cut grass, hay, straw, chaff, silage, sugarcane, wood chips, total mixed ration
+
+### Grassland Care
+| Model | Image | Width (m) | Work speed (kph) | Required power (hp) | Fill type | Crop
+| Dalbo MaxiRoll 630 Greenline | FS25_Dalbo MaxiRoll 630 Greenline.png | 6.3 | 11 | 100 | Seeds | grass, oilseed-radish
+
+## Baling
+
+### Square Balers
+| Model | Image | Work speed (kph) | Bale Type | Minimal bale size (cm) | Maximal bale size (cm)
+| CLAAS QUADRANT 5300 FC | FS25_CLAAS QUADRANT 5300 FC.png | 17 | Square | 180 | 240
+| Fendt Squadra 1290 N UD | FS25_Fendt Squadra 1290 N UD.png | 17 | Square | 180 | 240
+| KRONE BiG Pack 1290 HDP II XC | FS25_KRONE BIG Pack 1290 HDP II XC.png | 17 | Square | 180 | 240
+| KRONE BiG Pack 1290 HDP VC | FS25_KRONE BiG Pack 1290 HDP VC.png | 17 | Square | 180 | 240
+| KUHN SB 1290 iD | FS25_KUHN SB 1290 iD.png | 17 | Square | 180 | 240
+| Massey Ferguson MF 1840 | FS25_Massey Ferguson MF 1840.png | 10 | Square | 120 | 120
+| Massey Ferguson MF 2370 Ultra HD | FS25_Massey Ferguson MF 2370 Ultra HD.png | 17 | Square | 180 | 240
+
+### Round Balers
+
+#### Standard
+| Model | Image | Work speed (kph) | Bale Type | Minimal bale size (cm) | Maximal bale size (cm)
+| Case IH RB 456 HD Pro | FS25_Case IH RB 456 HD Pro.png | 17 | Round | 125 | 150
+| CLAAS ROLLANT 520 RC | FS25_CLAAS ROLLANT 520 RC.png | 17 | Round | 125 | 125
+| GÖWEIL G-1 F125 | FS25_GÖWEIL G-1 F125.png | 17 | Round | 125 | 125
+| John Deere V452R | FS25_John Deere V452R.png | 17 | Round | 125 | 150
+| KRONE Comprima V 180 XC | FS25_KRONE Comprima V 180 XC.png | 20 | Round | 125 | 180
+| KRONE VariPack V 190 XC Plus | FS25_KRONE VariPack V 190 XC Plus.png | 17 | Round | 125 | 180
+| KUHN VB 3190 | FS25_KUHN VB 3190.png | 17 | Round | 125 | 180
+| New Holland Pro-Belt 165 | FS25_New Holland Pro-Belt 165.png | 17 | Round | 125 | 150
+
+#### With wrapper
+| Model | Image | Work speed (kph) | Bale Type | Minimal bale size (cm) | Maximal bale size (cm) | Minimal wrap size (cm) | Maximal wrap size (cm)
+| CLAAS ROLLANT 630 RC UNIWRAP | FS25_CLAAS ROLLANT 630 RC UNIWRAP.png | 17 | Round | 125 | 125 | 125 | 125
+| Fendt Rotana 160 V Combi | FS25_Fendt Rotana 160 V Combi.png | 17 | Round | 125 | 150 | 125 | 150
+| GÖWEIL G-1 F125 Kombi | FS25_GÖWEIL G-1 F125 Kombi.png | 17 | Round | 125 | 125 | 125 | 125
+| John Deere C441R | FS25_John Deere C441R.png | 17 | Round | 125 | 125 | 125 | 125
+| Massey Ferguson MF RB 4160V Protec | FS25_Massey Ferguson MF RB 4160V Protec.png | 17 | Round | 125 | 150 | 125 | 150
+
+#### Stationary
+| Model | Image | Bale Type | Minimal bale size (cm) | Maximal bale size (cm) | Minimal wrap size (cm) | Maximal wrap size (cm) | Fill types
+| GÖWEIL VARIO-Master V140 | FS25_GÖWEIL VARIO-Master V140.png | Round | 125 | 150 | 125 | 150 | Straw, Hay, Grass, Chaff, Cut Sugar Beet, Forage
+
+#### Poplar Baler
+| Model | Image | Work speed (kph) | Bale Type | Minimal bale size (cm) | Maximal bale size (cm)
+| Anderson Group BioBaler WB-55 | FS25_Anderson Group BioBaler WB-55.png | 10 | | |
+
+#### Self-Propelled
+| Model | Image | Minimal power (hp) | Maximal power (hp) | Fuel (l) | Work speed (kph) | Bale Type | Minimal bale size (cm) | Maximal bale size (cm)
+| Vermeer ZR5-1200 | FS25_Vermeer ZR5-1200.png | 200 | 200 | 333 | 18 | Round | 125 | 180
+
+### Transport
+
+#### Flatbed Trailers
+| Model | Brand | Image
+| Farmtech DPW 1800 | Farmtech | FS25_Farmtech DPW 1800.png
+| Kröger PWO 24 | Kroeger | FS25_Kröger PWO 24.png
+
+#### Automatic Bale Loaders
+| Model | Brand | Image | Capacity (bales)
+| Anderson Group RBM2000 | Anderson Group | FS25_Anderson Group RBM2000.png | 24
+| Arcusin FSX 63.72 | Arcusin | FS25_Arcusin FSX 63.72.png |
+| Arcusin Multipack D14 | Arcusin | FS25_Arcusin Multipack D14.png |
+| Fliegl Schmetterling | Fliegl | FS25_Fliegl Schmetterling.png | 2
+
+#### Loader Tools
+| Model | Brand | Image
+| Bressel und Lade B50 AR-03 | Bressel und Lade | FS25_Bressel_und_Lade_B50_AR-03.png
+| Bressel und Lade B50 AR-05 | Bressel und Lade | FS25_Bressel_und_Lade_B50_AR-05.png
+| Lizard vGrab | Lizard | FS25_Lizard_vGrab.png
+
+### Wrappers
+| Model | Image | Work speed (kph) | Bale Type | Minimal bale size (cm) | Maximal bale size (cm)
+| Anderson Group HYBRID X XTRACTOR | FS25_Anderson Group HYBRID X XTRACTOR.png | 3 | Round/Square | 125/180 | 180/180
+| GÖWEIL G1015 | FS25_GÖWEIL G1015.png | 0 | Round | 125 | 150
+| GÖWEIL G4010 Q Profi | FS25_GÖWEIL G4010 Q Profi.png | 0 | Round/Square | 125/180 | 150/180
+| GÖWEIL G5020 | FS25_GÖWEIL G5020.png | 0 | Round | 125 | 150
+| KUHN SW 4014 | FS25_KUHN SW 4014.png | 0 | Round/Square | 125/180 | 150/220
+
+### Miscellaneous
+
+#### BioBaler Front Bumper
+| Model | Brand | Image
+| Anderson Group Bumper | Anderson Group | FS25_Anderson_Group_Bumper.png
+
+#### Pellet Harvester
+| Model | Brand | Image
+| KRONE Premos 5000 | Krone | FS25_KRONE Premos 5000.png
+
+#### Premos Bale Shredder
+| Model | Brand | Image
+| KRONE Bale Shredder | Krone | FS25_KRONE Bale Shredder.png
+
+## Root Crops
+
+### Beet Harvesters
+
+#### Haulm Topper
+| Model | Image | Compatible crops | Width (m) | Work speed (kph) | Required power (hp)
+| AMITYTECH 3750 Defoliator | FS25_AMITYTECH_3750_Defoliator.png | Sugar Beet | 6.0 | 10 | 215
+
+#### Trailed
+| Model | Image | Compatible crops | Width (m) | Work speed (kph) | Required power (hp) | Minimal capacity (l) | Maximal capacity (l)
+| AMITYTECH 2720 Harvester Scrub | FS25_AMITYTECH_2720_Harvester_Scrub.png | Sugar Beet, Red Beet | 6.4 | 10 | 280 | 6,500 | 6,500
+
+#### Self-Propelled
+| Model | Brand | Image | Minimum power HP | Maximum power HP | Capacity | Harvestable crops
+| AGRIFAC LightTraxx | Agrifac | FS25_AGRIFAC LightTraxx.png | 469 | 469 | 18,500 | Sugar Beet, Red Beet
+| HOLMER Terra Dos 5-40 | Holmer | FS25_HOLMER Terra Dos 5-40 icon.png | 652 | 652 | 45,000 | Sugar Beet, Red Beet
+| Ropa Tiger 6S | Ropa | FS25_Ropa Tiger 6S.png | 768 | 768 | 43,000 | Sugar Beet, Red Beet
+
+### Beet Harvester Headers
+
+#### Headers themselves
+| Model | Image | Width (m)
+| HOLMER HR 6 | FS25_HOLMER HR 6.png | 2.7
+| Ropa RR-XL 9x45 | FS25_Ropa RR-XL 9x45.png | 4.0
+
+#### Header Trailers
+| Model | Brand | Image
+| Ropa RR-XL 9x45 Trailer | Ropa | FS25_Ropa RR-XL 9x45 Trailer.png
+
+### Beet Loading
+| Model | Brand | Image | Minimum power HP | Maximum power HP | Year
+| Ropa Maus 5 | Ropa | FS25_Ropa_Maus_5.png | 354 | 354 |
+
+### Potato Planters
+| Model | Image | Width (m) | Work speed (kph) | Required power (hp) | Minimal capacity (l) | Maximal capacity (l) | Fill type | Crop
+| Grimme GL 420 | FS25_Grimme GL 420.png | 3.0 | 12 | 150 | 2,665 | 2,665 | Seeds | potato
+| Grimme GL 860 Compacta | FS25_Grimme GL 860 Compacta.png | 6.0 | 12 | 170 | 8,000 | 8,000 | Seeds | potato
+| Grimme Prios 440 | FS25_Grimme Prios 440.png | 3.0 | 12 | 165 | 8,150 | 8,150 | Seeds, Solid Fertilizer | potato
+
+### Potato Harvesters
+
+#### Trailed
+
+##### Only Potato
+| Model | Image | Compatible crops | Width (m) | Work speed (kph) | Required power (hp) | Minimal capacity (l) | Maximal capacity (l)
+| Grimme Evo 290 | FS25_Grimme Evo 290.png | Potato | 1.5 | 10 | 200 | 12,000 | 12,000
+
+##### Potato and Onion
+| Model | Image | Compatible crops | Width (m) | Work speed (kph) | Required power (hp) | Minimal capacity (l) | Maximal capacity (l)
+| Ropa KEILER 2 RK22 | FS25_Ropa Keiler 2 RK22.png | Potato, Onion | 1.5 | 10 | 200 | 9,600 | 10,700
+
+#### Self-Propelled
+
+##### Only Potato
+| Model | Brand | Image | Minimum power HP | Maximum power HP | Capacity | Harvestable crops
+| Grimme Ventor 4150 | Grimme | FS25_Grimme Ventor 4150.png | 530 | 530 | 22,500 | Potato
+
+##### Potato and Onion
+| Model | Brand | Image | Minimum power HP | Maximum power HP | Capacity | Harvestable crops
+| Grimme Varitron 470 | Grimme | FS25_Grimme Varitron 470.png | 460 | 460 | 9,600 | Potato, Onions
+
+## Vegetables
+
+### Vegetable Planters
+
+#### Rotary Hillers
+| Model | Image | Width (m) | Work speed (kph) | Required power (hp)
+| Grimme GF 400 | FS25_Grimme GF 400.png | 3.0 | 12 | 160
+| Grimme GF 800 | FS25_Grimme GF 800.png | 6.0 | 12 | 270
+
+#### Vegetable Planters
+| Model | Image | Width (m) | Work speed (kph) | Required power (hp) | Minimal capacity (l) | Maximal capacity (l) | Fill type | Crop
+| Kverneland Miniair Nova Fold | FS25_Kverneland Miniair Nova Fold.png | 3.0 | 18 | 70 | 32 | 32 | Seeds | carrots, parsnips, red-beets
+| Kverneland Miniair Nova Rigid | FS25_Kverneland Miniair Nova Rigid.png | 3.0 | 18 | 50 | 16 | 16 | Seeds | carrots, parsnips, red-beets
+
+### Vegetable Harvesters
+
+#### Pallet-working
+| Model | Image | Compatible crops | Width (m) | Work speed (kph) | Required power (hp)
+| Dewulf GCCI | FS25_Dewulf GCCI.png | Carrots, Parsnips, Red Beets | 0.8 | 10 | 170
+| Dewulf P3CL Profi | FS25_Dewulf P3CL Profi.png | Carrots, Parsnips, Red Beets | 0.8 | 6 | 80
+
+#### With pipe
+| Model | Image | Compatible crops | Width (m) | Work speed (kph) | Required power (hp)
+| Dewulf P3K Profi | FS25_Dewulf P3K Profi.png | Carrots, Parsnips, Red Beets | 0.8 | 6 | 80
+
+#### With tank
+| Model | Image | Compatible crops | Width (m) | Work speed (kph) | Required power (hp) | Minimal capacity (l) | Maximal capacity (l)
+| Dewulf GBC | FS25_Dewulf GBC.png | Carrots, Parsnips, Red Beets | 0.8 | 10 | 100 | 5,500 | 5,500
+
+#### Self-Propelled
+| Model | Brand | Image | Minimum power HP | Maximum power HP | Harvestable crops
+| Dewulf ZKIVSE | Dewulf | FS25_Dewulf ZKIVSE.png | 450 | 450 | Carrots, Parsnips, Red Beets
+
+### Spinach Harvesters
+| Model | Brand | Image | Minimum power HP | Maximum power HP | Year
+| Oxbo MKB-4TR | Oxbo | FS25_Oxbo MKB-4TR icon.png | 400 | 400 |
+
+### Green Bean Harvesters
+| Model | Brand | Image | Minimum power HP | Maximum power HP | Year
+| Oxbo BP2140e | Oxbo | FS25_OXBO BP2140e.png | 315 | 315 |
+
+### Pea Harvesters
+| Model | Brand | Image | Minimum power HP | Maximum power HP | Year
+| Oxbo EPD540e | Oxbo | FS25_OXBO EPD540e.png | 396 | 396 |
+
+### Onion Planters
+| Model | Image | Width (m) | Work speed (kph) | Required power (hp) | Minimal capacity (l) | Maximal capacity (l) | Fill type | Crop
+| Monosem MS Electron | FS25_Monosem MS Electron.png | 4.5 | 18 | 140 | 27 | 27 | Seeds | onion
+
+### Onion Harvesters
+
+#### Onion Digging
+
+##### Onion Haulm Topper
+| Model | Image | Compatible crops | Width (m) | Work speed (kph) | Required power (hp)
+| Holaras UMR 300-FC | FS25_Holaras UMR 300-FC.png | Onion | 2.8 | 10 | 125
+
+##### Onion Windrower
+| Model | Image | Compatible crops | Width (m) | Work speed (kph) | Required power (hp)
+| Holaras UR 205 | FS25_Holaras UR 205.png | Onion | 2.8 | 10 | 90
+
+#### Onion Picking
+
+##### Trailed
+| Model | Image | Compatible crops | Width (m) | Work speed (kph) | Required power (hp) | Minimal capacity (l) | Maximal capacity (l)
+| Ropa KEILER 2 RK22 | FS25_Ropa Keiler 2 RK22.png | Potato, Onion | 1.5 | 10 | 200 | 9,600 | 10,700
+
+##### Self-Propelled
+| Model | Brand | Image | Minimum power HP | Maximum power HP | Capacity | Harvestable crops
+| Grimme Varitron 470 | Grimme | FS25_Grimme Varitron 470.png | 460 | 460 | 9,600 | Potato, Onions
+
+## Special Crops
+
+### Rice Planters
+| Model | Brand | Image | Minimum power HP | Maximum power HP | Year
+| Iseki PRJ8D | Iseki | FS25_Iseki PRJ8D.png | 25 | 25 |
+
+### Rice Harvesters
+| Model | Brand | Image | Minimum power HP | Maximum power HP | Year
+| Iseki HJ6130 | Iseki | FS25_Iseki HJ6130.png | 130 | 130 |
+
+### Sugarcane Planters
+| Model | Image | Width (m) | Work speed (kph) | Required power (hp) | Minimal capacity (l) | Maximal capacity (l) | Fill type | Crop
+| Gessner Industries Single Row Billet Planter | FS25_Gessner Industries Single Row Billet Planter.png | 1.0 | 11 | 190 | 4,990 | 4,990 | Sugarcane Seeds | sugarcane
+| Gessner Industries Two Row Billet Planter | FS25_Gessner Industries Two Row Billet Planter.png | 2.0 | 11 | 200 | 9,440 | 9,440 | Sugarcane Seeds, Solid Fertilizer | sugarcane
+| TT X2 | FS25_TT X2.png | 3.2 | 11 | 230 | 17,100 | 17,100 | Sugarcane Seeds, Solid Fertilizer | sugarcane
+
+### Sugarcane Harvesters
+| Model | Brand | Image
+| Case IH Austoft 8800 Multi-Row | Case-ih | FS25_Case IH Austoft 8800 Multi-Row.png
+| Case IH Austoft 9900 | Case-ih | FS25_Case IH Austoft 9900.png
+| John Deere CH950 | John-deere | FS25_John Deere CH950.png
+
+### Sugarcane Transport
+| Model | Image | Minimal capacity (l) | Maximal capacity (l) | Fill type
+| Massey Ferguson MF 3012 | FS25_Massey Ferguson MF 3012.png | 28,000 | 28,000 | Cut grass, hay, straw, chaff, silage, sugarcane, wood chips, total mixed ration
+| TT Colossus 10.000 | FS25_TT Colossus 10.000.png | 20,000 | 20,000 | Cut grass, hay, straw, chaff, silage, sugarcane, wood chips, total mixed ration
+| TT Colossus 11.500 | FS25_TT Colossus 10.000.png | 24,000 | 24,000 | Cut grass, hay, straw, chaff, silage, sugarcane, wood chips, total mixed ration
+| TT RTB 6000 | FS25_TT RTB 6000.png | 30,000 | 30,000 | Cut grass, hay, straw, chaff, silage, sugarcane, wood chips, total mixed ration
+
+### Cotton Harvesters
+| Model | Brand | Image
+| Case IH Module Express 635 | Case-ih | FS25_Case IH Module Express 635.png
+| John Deere CP690 | John-deere | FS25_John Deere CP690.png
+
+### Cotton Transport
+| Model | Brand | Image
+| Lizard Module 4 | Lizard | FS25_Lizard Module 4.png
+| Lizard Module X Semi | Lizard | FS25_Lizard Module X Semi.png
+| McCormack Cotton Tag Trailer | McCormack | FS25_McCormack Cotton Tag Trailer.png
+| McCormack Cotton Wheelie Grab | McCormack | FS25_McCormack Cotton Wheelie Grab.png
+
+### Coffee Cultivation
+
+#### Harvesters
+| Model | Brand | Image
+| Case IH Coffee Express 200 Multi | Case-ih | FS25_Case IH Coffee Express 200 Multi.png
+| Oxbo 9240+ | Oxbo | FS25_Oxbo 9240+.png
+
+#### Transfer Trailers
+| Model | Image | Minimal capacity (l) | Maximal capacity (l) | Required power (hp) | Working speed (kph) | Fill type
+| Colombo CTG 4500 | FS25_Colombo CTG 4500.png | 4,500 | 4,500 | | | Coffee
+
+#### Fungicide Sprayer
+| Model | Image | Capacity (l) | Width (m) | Work speed (kph) | Fill type
+| KUHN AFS 600 | FS25_Kuhn AFS 600.png | | | | Fungicide
+
+### Banana Cultivation
+
+#### Fungicide Sprayer
+| Model | Image | Capacity (l) | Width (m) | Work speed (kph) | Fill type
+| KUHN AFS 600 | FS25_Kuhn AFS 600.png | | | | Fungicide
+
+## Grapes & Olives
+
+### Olive Harvesters
+
+#### Olive Only
+| Model | Brand | Image
+| New Holland Braud 9090X Olive | New-holland | FS25_New Holland Braud 9090X Olive.png
+
+#### Grape/Olive
+| Model | Brand | Image
+| Grégoire GL | Gregoire | FS25_Grégoire GL.png
+
+### Grape Harvesters
+
+#### Grape Only
+| Model | Brand | Image
+| ERO Grapeliner Series 7000 | ERO | FS25_ERO Grapeliner Series 7000.png
+| New Holland Braud 9070L | New-holland | FS25_New Holland Braud 9070L.png
+
+#### Grape/Olive
+| Model | Brand | Image
+| Grégoire GL | Gregoire | FS25_Grégoire GL.png
+
+### Grape Trailers
+| Model | Image | Minimal capacity (l) | Maximal capacity (l) | Fill type
+| Fuhrmann LWS 12000 | FS25_Fuhrmann LWS 12000.png | 12,000 | 12,000 | Grapes
+| Fuhrmann MRWK 6000 | FS25_Fuhrmann MRWK 6000.png | 6,000 | 6,000 | Grapes
+
+### Grape Tools
+
+#### Pre-pruner
+| Model | Image | Width (m) | Work speed (kph) | Required power (hp)
+| Provitis MP 122 OCEA | FS25_Provitis MP 122 OCEA.png | | 10 |
+
+#### Vineyard sprayer
+| Model | Image | Capacity (l) | Width (m) | Work speed (kph) | Fill type
+| Berthoud WinAir 1000 | FS25_Berthoud WinAir 1000.png | 1,000 | 9.5 | 15 | Liquid Fertilizer, Herbicides
+| Hardi MERCURY 4000L | FS25_Hardi MERCURY 4000L.png | 4,000 | 4.0 | 15 | Liquid Fertilizer, Herbicides
+
+#### Mulcher
+| Model | Image | Width (m) | Work speed (kph) | Required power (hp)
+| TMC Cancela TPN 140 | FS25_TMC Cancela TPN 140.png | 1.4 | 11 | 70
+
+#### Subsoiler
+| Model | Image | Width (m) | Work speed (kph) | Required power (hp)
+| AGRISEM Disc-O-Vigne V | FS25_AGRISEM Disc-O-Vigne V.png | 1.5 | 11 | 60
+
+## Animals
+
+### Forage Mixers
+| Model | Image | Minimal capacity (l) | Maximal capacity (l) | Fill type
+| FARESIN Leader PF 2.26 Plus Ecomode | FS25_FARESIN Leader PF 2.26 Plus Ecomode.png | 26,000 | 26,000 | Forage, silage, TMR, mineral feed, hay, straw
+| FARESIN PF 2.24 Plus | FS25_FARESIN PF 2.24 Plus.png | 24,000 | 24,000 | Forage, silage, TMR, mineral feed, hay, straw
+| KUHN RA 142 | FS25_KUHN RA 142.png | 11,900 | 11,900 | Forage, silage, TMR, mineral feed, hay, straw
+| KUHN SPW INTENSE 25.2 CL | FS25_KUHN SPW INTENSE 25.2 CL.png | 25,000 | 25,000 | Forage, silage, TMR, mineral feed, hay, straw
+| SILOKING TrailedLine 4.0 System 1000+ | FS25_SILOKING TrailedLine 4.0 System 1000+.png | 35,000 | 45,000 | Forage, silage, TMR, mineral feed, hay, straw
+
+### Barrels
+| Model | Image | Minimal capacity (l) | Maximal capacity (l) | Fill type
+| Abi 1600 | FS25 Abi 1600.png | 6,050 | 6,050 | Water
+| Abi 550 | FS25 Abi 550.png | 2,080 | 2,080 | Water
+| Lizard MKS 32 | FS25 Lizard MKS 32.png | 32,000 | 32,000 | Cow milk, buffalo milk, water, liquid fertilizer, herbicides
+| Lizard MKS 8 | FS25 Lizard MKS 8.png | 8,000 | 8,000 | Cow milk, buffalo milk, water, liquid fertilizer, herbicides
+
+### Animal Transport
+| Model | Image
+| Fliegl Noah TTW 140 | FS25 Fliegl Noah TTW 140.png
+| Kingston Trailers Belvedere | FS25 Kingston Trailers Belvedere.png
+| Wilson Trailer Silverstar | FS25 Wilson Trailer Silverstar.png
+
+### Straw Blowers
+| Model | Image | Minimal capacity (l) | Maximal capacity (l) | Fill type
+| Elmer's Manufacturing Ravage | FS25 Elmer's Manufacturing Ravage.png | 2 | 2 | Square or round bales
+| KUHN PRIMOR 15070 M | FS25 KUHN PRIMOR 15070 M.png | 2 | 2 | Square or round bales
+
+## Forestry
+
+### Tree Harvesters
+| Model | Brand | Image | Minimum power HP | Maximum power HP | Year
+| IMPEX Hannibal T50 | Impex | FS25_IMPEX Hannibal T50.png | 320 | 320 |
+| John Deere 1270G | John-deere | FS25_John Deere 1270G.png | 272 | 272 |
+| John Deere 843L-II | John-deere | FS25_John Deere 843L-II.png | 270 | 270 |
+| Komatsu 951 | Komatsu | FS25_Komatsu 951.png | 291 | 291 |
+
+### Forwarders
+
+#### Forwarders
+| Model | Brand | Image | Minimum power HP | Maximum power HP | Year
+| Pfanzelt Felix | Pfanzelt | FS25_Pfanzelt Felix.png | 180 | 236 |
+| PONSSE Bison Active Frame | Ponsse | FS25_PONSSE Bison Active Frame.png | 285 | 285 |
+| Rottne F20D | Rottne | FS25_Rottne F20D.png | 278 | 278 |
+
+#### Skidders
+| Model | Brand | Image | Minimum power HP | Maximum power HP | Year
+| John Deere 848L-II | John-deere | FS25_John Deere 848L-II.png | 281 | 281 |
+
+### Excavators
+| Model | Brand | Image | Minimum power HP | Maximum power HP | Year
+| Volvo EC250DL | Volvo | FS25_Volvo EC250DL.png | 187 | 187 |
+| Volvo EC380DL | Volvo | FS25_Volvo EC380DL.png | 292 | 292 |
+
+### Excavator Tools
+
+#### WesttecH Woodcracker tools
+| Model | Brand | Image
+| WesttecH WOODCRACKER® C550 | Westtech | FS25_WesttecH WOODCRACKER® C550.png
+| WesttecH WOODCRACKER® G1650 | Westtech | FS25_WesttecH WOODCRACKER® G1650.png
+
+#### Forestry Mulcher
+| Model | Brand | Image
+| TMC Cancela THX-180 | TMC Cancela | FS25_TMC Cancela THX-180.png
+
+#### Tree Planters
+| Model | Brand | Image
+| Risutec SKB-240 | Risutec | FS25_Risutec SKB-240.png
+
+### Wood Transport
+
+#### Wood Transport Trailers
+| Model | Brand | Image
+| Kesla 144ND | Kesla | FS25_Kesla 144ND.png
+| Pfanzelt P13 4272 | Pfanzelt | FS25_Pfanzelt P13 4272.png
+| Riedler Fahrzeugbau RUH327 | Riedler-fahrzeugbau | FS25_Riedler Fahrzeugbau RUH327.png
+| Schwarzmüller Timber Trailer | Schwarzmueller | FS25_Schwarzmuller Timber Trailer.png
+
+#### Wood Transport Trucks
+| Model | Brand | Image
+| Riedler Fahrzeugbau FH16 RUL-HKR | Riedler-fahrzeugbau | FS25_Riedler_Fahrzeugbau_FH16_RUL-HKR.png
+
+### Wood Chippers
+
+#### Trailed
+| Model | Brand | Image
+| Heizomat HM 10-500 KF | Heizomat | FS25_Heizomat HM 10-500 KF.png
+
+#### Self-Propelled
+| Model | Brand | Image | Minimum power HP | Maximum power HP | Year
+| JENZ HEM 922 DQ Cobra hybrid | Jenz | FS25_JENZ HEM 922 DQ Cobra hybrid.png | 1,322 | 1,322 |
+
+### Mulchers
+
+#### Excavator
+| Model | Brand | Image
+| TMC Cancela THX-180 | TMC Cancela | FS25_TMC Cancela THX-180.png
+
+#### Basic
+| Model | Image | Width (m) | Work speed (kph) | Required power (hp)
+| TMC Cancela TFR 250 | FS25_TMC Cancela TFR 250.png | 2.5 | 10 | 360
+
+### Winches
+
+#### Winches
+| Model | Brand | Image
+| Pfanzelt DW P 186 | Pfanzelt | FS25_Pfanzelt DW P 186.png
+| Tajfun EGV 65 AHK SG | Tajfun | FS25_Tajfun EGV 65 AHK SG.png
+
+#### Yarders
+| Model | Brand | Image
+| Koller Forsttechnik K 300-T + SKA 1-Z | Koller | FS25_Koller Forsttechnik K 300-T + SKA 1-Z.png
+| Koller Forsttechnik K 307c-H + ECKO FLEX | Koller | FS25_Koller Forsttechnik K 307c-H + ECKO FLEX.png
+
+### Tree Planters
+
+#### Basic
+| Model | Brand | Image
+| Damcon PL-75 | Damcon | FS25_Damcon PL-75.png
+
+#### Excavator
+| Model | Brand | Image
+| Risutec SKB-240 | Risutec | FS25_Risutec SKB-240.png
+
+### Stump Cutters
+| Model | Brand | Image
+| Prinoth SF900 | Prinoth | FS25_Prinoth SF900.png
+
+### Miscellaneous
+
+#### Forestry Tractor
+| Model | Brand | Image
+| Pfanzelt Pm Trac III | Pfanzelt | FS25_Pfanzelt Pm Trac III.png
+
+#### Heavy Log Loaders
+| Model | Brand | Image
+| Sennebogen 835 G Hybrid | Sennebogen | FS25_Sennebogen 835 G Hybrid.png
+| Volvo L200H High Lift | Volvo | FS25_Volvo L200H High Lift.png
+
+## Miscellaneous
+
+### Weights
+| Model | Brand | Image | Minimal weight (t) | Maximal weight (t)
+| AGCO 1100 | Agco | FS25_AGCO_1100.png | 1.1 | 1.1
+| AGCO 1500 | Agco | FS25_AGCO_1500.png | 1.5 | 1.5
+| AGCO 2300 | Agco | FS25_AGCO_2300.png | 2.3 | 2.3
+| AGCO 650 | Agco | FS25_AGCO_650.png | 0.65 | 0.65
+| Case IH 1000 | Case-ih | FS25_Case_IH_1000.png | 1.0 | 1.0
+| CLAAS W 1800 | Claas | FS25_CLAAS_W_1800.png | 1.8 | 1.8
+| CLAAS W 600 | Claas | FS25_CLAAS_W_600.png | 0.6 | 0.6
+| CLAAS W 900 | Claas | FS25_CLAAS_W_900.png | 0.9 | 0.9
+| Fendt 3300 | Fendt | FS25_Fendt_3300.png | 3.3 | 3.3
+| John Deere Front Weight (8R) | John-deere | FS25_John_Deere_Front Weight.png | 0.98 | 2.4
+| John Deere Laforge EZ 1700 | John-deere | FS25_John_Deere_Laforge_EZ_1700.png | |
+| John Deere PickUp 1150 | John-deere | FS25_John_Deere_PickUp_1150.png | 1.15 | 1.15
+| John Deere PickUp 1800 | John-deere | FS25_John_Deere_PickUp_1800.png | 1.8 | 1.8
+| John Deere PickUp 900 | John-deere | FS25_John_Deere_PickUp_900.png | 0.9 | 0.9
+| Lizard Bull Bar Weight | Lizard | FS25_Lizard Bull Bar Weight.png | 0.65 | 0.65
+| New Holland 1000 | New-holland | FS25_New_Holland_1000.png | 1.0 | 1.0
+| STEYR 1000 | Steyr | FS25_STEYR_1000.png | 1.0 | 1.0
+| Tenwinkel B2500 | Tenwinkel | FS25_Tenwinkel_B2500.png | 2.5 | 2.5
+| Tenwinkel FGB 600 | Tenwinkel | FS25_Tenwinkel_FGB_600.png | 0.6 | 0.6
+| Tenwinkel GUSSCOM 1250 | Tenwinkel | FS25_Tenwinkel_GUSSCOM_1250.png | 1.25 | 1.25
+| Tenwinkel PAC-1000 | Tenwinkel | FS25_Tenwinkel_PAC-1000.png | 1.0 | 1.0
+| Tenwinkel PAC-1500 | Tenwinkel | FS25_Tenwinkel_PAC-1500.png | 1.5 | 1.5
+| Tenwinkel PAC-750 | Tenwinkel | FS25_Tenwinkel_PAC-750.png | 0.75 | 0.75
+| Tenwinkel Top 450 | Tenwinkel | FS25_Tenwinkel_Top_450.png | 0.45 | 0.45
+
+### Belt Systems
+| Model | Brand | Image
+| AGI Batco BCX³ 1549 | Agi-batco | FS25 AGI Batco BCX3 15-49.png
+| AGI STORM FX Seed Treater | Agi-storm | FS25 AGI STORM FX Seed Treater.png
+| AGI Westfield MKX 13-94 | Agi-westfield | FS25 AGI Westfield MKX 13-94.png
+| AGI Westfield STX² 10-51 | Agi-westfield | FS25 AGI Westfield STX2 10-51.png
+| AGI Westfield UTX 44 | Agi-westfield | FS25 AGI Westfield UTX 44.png
+| Convey-All 1690 | Convey-all | FS25 Convey-All 1690.png
+| Grimme RH 24-60 | Grimme | FS25 Grimme RH 24-60.png
+| Grimme SL 80-22 Quantum | Grimme | FS25 Grimme SL 80-22 Quantum.png
+| Grimme TC 816 | Grimme | FS25 Grimme TC 816.png
+| Lizard S-710 | Lizard | FS25 Lizard S-710.png
+| MERIDIAN TL 12-39 | Meridian | FS25 MERIDIAN TL 12-39.png
+
+### Winter Equipment
+
+#### Snow Plows
+| Model | Brand | Image
+| Samasz JUMP 320 | Samasz | FS25_Samasz JUMP 320.png
+| Samasz Tornado 252 | Samasz | FS25_Samasz Tornado 252.png
+
+#### Salt Spreader
+| Model | Brand | Image
+| BREDAL SG2000 | Bredal | FS25_BREDAL SG2000.png
+
+### NEXAT
+
+#### Carrier Vehicle
+| Model | Brand | Image
+| NEXAT Carrier Vehicle | Nexat | FS25_NEXAT Wide-Span.png
+
+#### Slurry Module
+| Model | Brand | Image
+| Wienhoff Slurry Module | Wienhoff | FS25_Wienhoff Slurry Module.png
+
+#### Distributor
+| Model | Brand | Image
+| Evers Agro Toric NX 1400 | Evers | FS25_Evers Agro Toric NX 1400.png
+
+#### Seed Tank
+| Model | Brand | Image
+| NEXAT Seedhopper | Nexat | FS25_NEXAT Seedhopper.png
+
+#### Cultivator
+| Model | Brand | Image
+| Väderstad Carrier NX | Vaderstad | FS25_Väderstad Carrier NX.png
+
+#### Seeder
+| Model | Brand | Image
+| Väderstad Inspire NX | Vaderstad | FS25_Väderstad Inspire NX.png
+
+#### Planter
+| Model | Brand | Image
+| Väderstad Tempo NX27 | Vaderstad | FS25_Väderstad Tempo NX27.png
+
+#### Weeder
+| Model | Brand | Image
+| Einböck CHOPSTAR-MAX | Einboeck | FS25_Einböck CHOPSTAR-MAX.png
+
+#### Sprayer
+| Model | Brand | Image
+| Dammann SFP22056 - PROFI-CLASS | Dammann | FS25_Dammann SFP22056 - PROFI-CLASS.png
+
+#### Harvester
+| Model | Brand | Image
+| NEXAT NEXCO | Nexat | FS25_NEXAT Nexco.png
+
+#### Headers
+| Model | Brand | Image
+| GERINGHOFF Patriot RotaDisc 2030“B | Geringhoff | FS25_GERINGHOFF Patriot RotaDisc 2030“B.png
+| GERINGHOFF Xtremeflex Razor 50FT | Geringhoff | FS25_GERINGHOFF XtremeFlex Razor 50FT.png
+| MacDon FD250 FlexDraper® | Macdon | FS25_MacDon FD250 FlexDraper®.png
+
+### Miscellaneous
+
+#### Car Trailer
+| Model | Brand | Image | Minimum power HP | Maximum power HP | Year
+| STEMA TRIUS | STEMA | FS25_STEMA_TRIUS.png | | |
+
+#### Pallet Lifter
+| Model | Brand | Image | Minimum power HP | Maximum power HP | Year
+| WIFO HMZ 340/3000 | WIFO | FS25_WIFO_HMZ_340-3000.png | | |
+
+#### Dolly
+| Model | Brand | Image | Minimum power HP | Maximum power HP | Year
+| Krampe Dolly 10L | Krampe | FS25_Krampe_Dolly_10L.png | | |
+
+#### Fuel Transport Trailer
+| Model | Brand | Image | Minimum power HP | Maximum power HP | Year
+| Thunder Creek Equipment FST 990 | Thunder Creek Equipment | FS25_Thunder_Creek_Equipment_FST_990.png | | |
+
+#### Protection Bumper
+| Model | Brand | Image | Minimum power HP | Maximum power HP | Year
+| Mercedes-Benz Bumper | Mercedes-benz | FS25_Mercedes-Benz_Bumper.png | | |
+
+## Hand Tools
+
+### Chainsaws
+| Model | Image
+| Husqvarna 550 XP | FS25_Husqvarna 550 XP.png
+| Jonsered CS 2252 | FS25_Jonsered CS 2252.png
+| McCulloch CS 410 | FS25_McCulloch CS 410.png
+| STIHL MS 261 | FS25_STIHL MS 261.png
+
+### Markingsprays
+| Model | Image
+| STIHL Markingspray Blue | FS25_STIHL Markingspray Blue.png
+| STIHL Markingspray Green | FS25_STIHL Markingspray Green.png
+| STIHL Markingspray Orange | FS25_STIHL Markingspray Orange.png
+| STIHL Markingspray Pink | FS25_STIHL Markingspray Pink.png
+| STIHL Markingspray Red | FS25_STIHL Markingspray Red.png
+| STIHL Markingspray White | FS25_STIHL Markingspray White.png
+| STIHL Markingspray Yellow | FS25_STIHL Markingspray Yellow.png
+
+### Miscellaneous
+
+#### Washer
+| Model | Image
+| Kärcher HDS 9/18-4 M | FS25 Kärcher HDS 9-18-4M.png
+
+#### Motor Mower
+| Model | Image
+| Brielmaier 29 EFI | FS25 Brielmaier 29 EFI.png
+
+#### Emergency
+
+No results
+
+### Animals
+| Model | Image
+| Horse Brush | FS25 Horse Brush.png
+| All equipment of FS25
+
+| Tractors | Small Tractors - Medium Tractors - Large Tractors
+
+| Transport equipment | Trucks - Cars and Bikes
+
+| Special equipment | Miscellaneous Drivables
+
+| Loaders | Front Loader Vehicles - Front Loader Equipment - Telehandlers - Wheel Loaders - Skid Steer Loaders - Forklifts
+
+| Loader Tools | Front Loader Tools - Telehandler Tools - Wheel Loader Tools - Skid Steer Loader Tools
+
+| Trailers | Tippers - Auger Wagons - Changing Systems - Flatbed Trailers - Low Loaders - Semi Trailers - Sugarcane Transport - Cotton Transport
+
+| Soil Cultivation | Plows - Cultivators - Disc Harrows - Power Harrows - Subsoilers - Spaders
+
+| Special field working equipment | Field Mulchers - Rock Pickers - Weeders - Rollers
+
+| Sowing | Seeders - Planters - Seed Tanks - Seeds - Potato Planters - Vegetable Planters - Rice Planters - Sugarcane Planters - Onion Planters (DLC)
+
+| Fertilizing | Sprayers - Manure Spreaders - Fertilizer Spreaders - Slurry Tankers - Slurry Tools - Slurry Transport - Fertilizer
+
+| Harvesters | Combine Harvesters (Grain Headers - Corn Headers - Special Headers - Header Trailers) - Swather (DLC) - Forage Harvesters (Forage Harvester Headers - Forage Harvester Header Trailers) - Beet Harvesters (Beet Harvester Headers - Beet Loading) - Potato Technology - Vegetable Harvesters - Spinach Harvesters - Green Bean Harvesters - Pea Harvesters - Rice Harvesters - Sugarcane Harvesters - Cotton Harvesters - Onion Harvesting (DLC)
+
+| Silage Working | Levelers - Silo Compaction - Silage Additive
+
+| Grass Working | Mowers - Tedders - Windrowers - Forage Wagons - Grassland Care
+
+| Baling | Square Balers - Round Balers - Bale Transport - Wrappers - Miscellaneous Baling Equipment - Bale Wrap Consumables
+
+| Pallets | Big Bags - Big Bag Pallets - Pallet Tanks - Pallets - Bales
+
+| Grapes and Olives | Olive Harvesters - Grape Harvesters - Grape Trailers - Grape Tools
+
+| Animal Care | Forage Mixers - Barrels - Animal Transport - Straw Blowers - Animal Food
+
+| Forestry | Tree Harvesters - Forwarders - Excavators (Excavator Tools) - Wood Transport - Wood Chippers - Forestry Mulchers - Winches - Tree Planters - Stump Cutters - Miscellaneous Forest Machinery
+
+| Miscellaneous | Weights - Belt Systems - Winter Equipment - NEXAT (DLC) - Miscellaneous Equipment
+
+| Hand Tools | Chainsaws - Markingsprays - Miscellaneous Hand Tools - Animal Care Hand Tools
+
+Retrieved from "https://farmingsimulator.wiki.gg/wiki/All_Equipment/Farming_Simulator_25?oldid=82868"
+
+Category:
+- Farming Simulator 25

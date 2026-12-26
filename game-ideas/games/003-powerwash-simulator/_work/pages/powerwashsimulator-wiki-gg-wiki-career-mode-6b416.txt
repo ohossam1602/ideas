@@ -1,0 +1,171 @@
+ADDRESS: https://powerwashsimulator.wiki.gg/wiki/Career_Mode
+READ ON: 2026-12-25
+
+# Career Mode - Official PowerWash Simulator Wiki
+
+From PowerWash Simulator Wiki
+
+Jump to navigation Jump to search
+
+"Juggle weird and wonderful cleaning jobs and try to make your new Powerwash business a success."
+
+Career Mode is the story mode of PowerWash Simulator. The main campaign features 20 Locations and 18 Vehicles to clean. Once completed, these levels can be replayed in Free Play for a reduced amount of money.
+
+## Contents
+- 1 Career Mode Levels
+- 1.1 Locations
+- 1.2 Vehicles
+- 1.2.1 Land
+- 1.2.2 Water
+- 1.2.3 Air
+- 2 Co-op
+- 3 Achievements
+- 4 Gallery
+- 5 History
+
+## Career Mode Levels
+
+These are the Locations and Vehicles unlocked through Career Mode. All of these jobs can be revisited in Free Play, while only some locations and vehicles are available in Challenge Mode.
+
+### Locations
+
+Clean The Back Garden
+
+Clean The Bungalow
+
+Clean The Playground
+
+Clean The Detached House
+
+Clean The Shoe House
+
+Clean The Fire Station
+
+Clean The Skatepark
+
+Clean The Forest Cottage
+
+Clean The Mayor's Mansion
+
+Clean The Carousel
+
+Clean The Tree House
+
+Clean The Temple
+
+Clean The Washroom
+
+Clean The Helter Skelter
+
+Clean The Ferris Wheel
+
+Clean The Subway Platform
+
+Clean The Fortune Teller's Wagon
+
+Clean The Ancient Statue
+
+Clean The Ancient Monument
+
+Clean The Lost City Palace
+
+### Vehicles
+
+#### Land
+
+Clean The Van
+
+Clean The Dirt Bike
+
+Clean The Golf Cart
+
+Clean The Vintage Car
+
+Clean The Motorbike and Sidecar
+
+Clean The Fire Truck
+
+Clean Grandpa Miller's Car
+
+Clean The SUV
+
+Clean The Penny Farthing
+
+Clean The Recreation Vehicle
+
+Clean The Drill
+
+Clean The Monster Truck
+
+#### Water
+
+Clean The Frolic Boat
+
+Clean The Fishing Boat
+
+#### Air
+
+Clean The Fire Helicopter
+
+Clean The Private Jet
+
+Clean The Stunt Plane
+
+Clean The Recreational Vehicle (Again)
+
+## Co-op
+
+During Career Mode, up to two players can work together in Campaign Co-op Mode.
+
+## Achievements
+| | Starting Out — 10 Earn 5 Stars in Career Mode
+| | Raking It In — 20 Earn 50 Stars in Career Mode
+| | Big Business — 30 Earn 100 Stars in Career Mode
+| | Super Star — 50 Earn 150 Stars in Career Mode
+| | As It Was Foretold... — 100 Complete Career Mode
+
+These Achievements are earned while playing through Career Mode. Completion of the final job, Clean The Lost City Palace, is required for the As It Was Foretold... Achievement.
+
+## Gallery
+
+Starting Out Achievement.
+
+Starting Out Achievement.
+
+Raking It In Achievement.
+
+Raking It In Achievement.
+
+Big Business Achievement.
+
+Big Business Achievement.
+
+Super Star Achievement.
+
+Super Star Achievement.
+
+As It Was Foretold... Achievement.
+
+As It Was Foretold... Achievement.
+
+## History
+- 0.3: Career Mode added with 17 jobs: Detached House, Playground, Van, Back Garden, Dirt Bike, Bungalow, Golf Cart, Skatepark, Grandpa Miller's Car, Vintage Car, SUV, Forest Cottage, Shoe House, Motorbike and Sidecar, Penny Farthing, Fire Truck, and Fire Station.
+- 0.4: Tree House, Fire Helicopter, and Recreation Vehicle added to Career. Updated Career Mode preview thumbnails.
+- 0.4.1: Fixed previously-equipped washer not being remembered in Career Mode when Challenge/Special is played.
+- 0.5: Carousel, Mayor’s Mansion, Drill, and Temple added to Career.
+- 0.6: Frolic Boat, Washroom, Helter Skelter, and Private Jet added to Career.
+- 0.7: Monster Truck and Ferris Wheel added to Career. Added Beta for Multiplayer: Career co-op for 2 players.
+- 0.8: Subway Platform, Stunt Plane, Fortune Teller's Wagon, and Ancient Statue added to Career. Fixed an issue in which clients could not open the inventory in a multiplayer game if they had a soap selected in Career Mode before it.
+- 0.9: Tree House has been moved further into Career Mode due to difficulty. Earnings beyond Career Mode: co-op partners will now earn 25% of the total amount of that job.
+- 1.0: Ancient Monument, Fishing Boat, Recreational Vehicle (Again), and Lost City Palace added as final 4 Career jobs. Achievements added.
+- 1.3: Fixed issue with unlocking As It Was Foretold... achievement.
+
+Retrieved from "https://powerwashsimulator.wiki.gg/wiki/Career_Mode?oldid=1495"
+
+Categories:
+- Pages with broken file links
+- Levels
+- Vehicles
+- Locations
+- Career Mode
+- Game Modes

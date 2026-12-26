@@ -1,0 +1,222 @@
+ADDRESS: https://www.pcgamingwiki.com/wiki/Firegirl:_Hack_%27n_Splash_Rescue
+READ ON: 2026-12-25
+
+# Firegirl: Hack 'n Splash Rescue
+
+- Page
+- Discussion
+- Read
+- View source
+- View history
+
+# Firegirl: Hack 'n Splash Rescue
+
+From PCGamingWiki, the wiki about fixing PC games
+
+Firegirl: Hack 'n Splash Rescue
+
+| Developers
+| | Dejima
+| Publishers
+| | Thunderful Publishing
+| Engines
+| | Unreal Engine 4
+| Release dates
+| Windows | December 14, 2021
+| AI usage
+| REAL | AI Level: 0 (No AI)
+| Taxonomy
+| Monetization | One-time game purchase
+| Microtransactions | None
+| Modes | Singleplayer
+| Pacing | Real-time
+| Perspectives | Side view
+| Controls | Direct control
+| Genres | Platform, Roguelike
+| Art styles | Cartoon, Pixel art
+
+| ## Contents; 1 Availability; 2 Game data; 2.1 Configuration file(s) location; 2.2 Save game data location; 2.3 Save game cloud syncing; 3 Video; 4 Input; 5 Audio; 5.1 Localizations; 6 Other information; 6.1 AI usage; 6.2 API; 6.3 Middleware; 7 System requirements; 8 Notes; 9 References
+
+Firegirl: Hack 'n Splash Rescue is a singleplayer side view platform and roguelike game.
+
+On 23 June 2022, the game was updated to patch 1.026 and retitled Firegirl: Hack 'n Splash Rescue DX, featuring 21 achievements, performance and stability improvements, and Steam Deck support.
+
+General information
+
+GOG.com Community Discussions
+
+GOG.com Support Page
+
+Steam Community Discussions
+
+## Availability
+| Source | DRM | Notes | Keys | OS
+| Epic Games Store | | | |
+| GamersGate | | | |
+| GOG.com | | | |
+| Green Man Gaming | | | |
+| Humble Store | | | |
+| Steam | | | |
+
+## Game data
+
+### Configuration file(s) location
+| System | Location
+| Windows | %USERPROFILE%\AppData\LocalLow\FireG\Saved\Config\WindowsNoEditor\*.ini
+| Steam Play (Linux) | <SteamLibrary-folder>/steamapps/compatdata/1608550/pfx/[Note 1]
+
+### Save game data location
+| System | Location
+| Windows | %USERPROFILE%\AppData\LocalLow\FireG\Saved\SaveGames
+| Steam Play (Linux) | <SteamLibrary-folder>/steamapps/compatdata/1608550/pfx/[Note 1]
+
+### Save game cloud syncing
+| System | Native | Notes
+| Epic Games Launcher | |
+| GOG Galaxy | |
+| Steam Cloud | |
+
+## Video
+
+General settings menu
+| Graphics feature | State | Notes
+| Widescreen resolution | |
+| Multi-monitor | |
+| Ultra-widescreen | |
+| 4K Ultra HD | |
+| Field of view (FOV) | |
+| Windowed | |
+| Borderless fullscreen windowed | |
+| Anisotropic filtering (AF) | | See the glossary page for potential workarounds.
+| Anti-aliasing (AA) | | See the glossary page for potential workarounds.
+| Vertical sync (Vsync) | |
+| 60 FPS | |
+| 120+ FPS | |
+| High dynamic range display (HDR) | | See the engine page to force native HDR output, or the glossary page for other alternatives.
+| Ray tracing (RT) | |
+| Color blind mode | | See the glossary page for potential alternatives.
+
+The game engine may allow for manual configuration of the game via its variables. See the Unreal Engine 4 page for more details.
+
+## Input
+| Keyboard and mouse | State | Notes
+| Remapping | | See the glossary page for potential workarounds.
+| Mouse sensitivity | |
+| Mouse acceleration | |
+| Mouse input in menus | |
+| Keyboard and mouse prompts | |
+| Mouse Y-axis inversion | |
+| Controller | |
+| Controller support | |
+| Full controller support | |
+| Controller remapping | | One of two pre-defined controller layouts can be chosen.
+| Controller sensitivity | |
+| Controller Y-axis inversion | |
+| Controller types | |
+| XInput-compatible controllers | |
+| Xbox button prompts | |
+| Impulse Trigger support | |
+| DirectInput-compatible controllers | |
+| Directinput button prompts | |
+| PlayStation controllers | |
+| PlayStation button prompts | |
+| Motion sensors support | |
+| Light bar support | |
+| Adaptive trigger support | |
+| DualSense haptic feedback support | |
+| Connection modes |
+| Nintendo controllers | |
+| Nintendo button prompts | |
+| Face button layout support | |
+| Motion sensors support | |
+| Connection modes |
+| Other controller(s) | |
+| Peripheral devices support | |
+| Additional button prompts | |
+| Additional information | |
+| Controller hotplugging | |
+| Input prompt override | |
+| Haptic feedback | |
+| Simultaneous controller+KB/M | |
+
+## Audio
+| Audio feature | State | Notes
+| Separate volume controls | | Music and effects
+| Surround sound | |
+| Subtitles | | Aside from occasional announcer shouts, there is no speech in the game.
+| Closed captions | |
+| Mute on focus lost | |
+| Royalty free audio | |
+
+### Localizations
+| Language | UI | Audio | Sub | Notes
+| English | | | |
+| Simplified Chinese | | | |
+| Traditional Chinese | | | |
+| French | | | |
+| German | | | |
+| Italian | | | |
+| Japanese | | | |
+| Korean | | | |
+| Brazilian Portuguese | | | |
+| Russian | | | |
+| Spanish | | | |
+
+## Other information
+
+### AI usage
+| Rating | Explanation
+| | No intentional AI usage in production. Programs with AI features ok if those features are not used. Note that this is not just generative AI, but ALL AI. You may be surprised what features are supported by AI, such as automatic transcription, automated green screen effects, etc.
+
+This game was released before the existence of generative AI.
+
+No AI usage is disclosed on the game's Steam store page, which is required in order for any game to be listed on the platform.
+
+### API
+| Technical specs | Supported | Notes
+| Direct3D | 11 |
+| Executable | 32-bit | 64-bit | Notes
+| Windows | | |
+
+### Middleware
+| | Middleware | Notes
+| Physics | PhysX |
+| Audio | OGG Vorbis |
+
+## System requirements
+| Windows
+| | Minimum
+| Operating system (OS) | 7, 8, 10
+| Processor (CPU) | Intel Core i5-2500 AMD FX-6300
+| System memory (RAM) | 4 GB
+| Storage drive (HDD/SSD) | 2 GB
+| Video card (GPU) | Nvidia GeForce GTX 560 Ti AMD Radeon HD 7850 DirectX 11 compatible
+
+A 64-bit operating system is required.
+
+## Notes
+- ↑ 1.0 1.1 Notes regarding Steam Play (Linux) data:
+- File/folder structure within this directory reflects the path(s) listed for Windows and/or Steam game data.
+- Games with Steam Cloud support may also store data in ~/.steam/steam/userdata/<user-id>/1608550/.
+- Use Wine's registry editor to access any Windows registry paths.
+- The app ID (1608550) may differ in some cases.
+- Treat backslashes as forward slashes.
+- See the glossary page for details on Windows data paths.
+
+## References
+- ↑ Firegirl: Hack 'n Splash Rescue DX on Steam - last accessed on 2026-10-15
+
+Categories:
+- Windows
+- REAL AI Level 0 games
+- One-time game purchase
+- No microtransactions
+- Singleplayer
+- Real-time
+- Side view
+- Direct control
+- Platform
+- Roguelike
+- Cartoon
+- Pixel art
+- Games

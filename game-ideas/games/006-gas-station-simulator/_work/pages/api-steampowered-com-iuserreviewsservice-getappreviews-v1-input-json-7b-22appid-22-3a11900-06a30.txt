@@ -1,0 +1,44 @@
+ADDRESS: https://api.steampowered.com/IUserReviewsService/GetAppReviews/v1/?input_json=%7B%22appid%22%3A1190000%2C%22filter%22%3A0%2C%22languages%22%3A%5B%22all%22%5D%2C%22day_range%22%3A0%2C%22review_type%22%3A0%2C%22purchase_type%22%3A1%2C%22num_per_page%22%3A1%2C%22cursor%22%3A%22%2A%22%7D
+READ ON: 2026-12-25
+
+{
+ "response": {
+  "query_summary": {
+   "num_reviews": 1,
+   "review_score": 9,
+   "review_score_desc": "Overwhelmingly Positive",
+   "total_positive": 38317,
+   "total_negative": 1713,
+   "total_reviews": 40030
+  },
+  "reviews": [
+   {
+    "recommendationid": "106957422",
+    "author": {
+     "num_reviews": 12,
+     "playtime_forever": 19522,
+     "playtime_last_two_weeks": 0,
+     "playtime_at_review": 2500,
+     "last_played": 1784167335
+    },
+    "language": "english",
+    "review": "This game is fairly realistic as someone who enjoys working on cars IRL but still simplified enough to be enjoyable for a player who is not as mechanically inclined. If you love cars, made models of cars, or even enjoyed playing with Legos as a kid. You will enjoy yourself playing this game. --9/10 my personal rating of this game.\n\nI work on cars as a hobby/side hustle, so there are things missing in this experience that you have to deal with in reality, that I wish were in this game (but I still think should be optional if a player does not wish for all the extra hassle)...\n\ni.e. --Wiring\n--transmission parts and fluid (magically all one piece)\n--differentials, covers, gears, oil and otherwise (magically all one piece)\n--brake lines, and no process of having to bleed air and bad fluid from brake calipers and brake lines\n--torquing the lug-nuts once you put wheels back on.\n--tie rod alignment (just to clarify, that means specifically the tie rods, more specifically tie rod thread count. Anyone who has changed a tie rod before will know what I am talking about... I am not referring to wheel alignment which is in fact in the current game).\n--parking brake cables, handles or shifter handles\n--no gaskets, no intake manifold gaskets, exhaust manifold gaskets, no head gaskets (metal to metal and somehow everything is magically sealed.\n--no interior panels for doors, no window motors/regulators, locks, handle rods, lock rods.\n--no dash/instrument cluster\n--no heater cores\n--no hoses or lines for EVAP related parts, cooling system, or fuel.\n--no ball joints\n\nand the interior stuff is kinda lackluster... there is more to the interior of a car than seats, benches and steering wheels.\n\nIn the future, this game should let us customize the dashes, the shifter, the gauges, the radio/stereo, the carpet/floor material and color. Just a few ideas I had.\n\nIf the game had a bit more of these realistic aspects to it, I would give it a rating closer to 10. As it stands, it is an excellent game! I've put several hours into it within these last couple of weeks as of writing this review and I look forward to logging many more hours in this awesome experience, especially if they release more DLC for  all the different brands of vehicles out there! So much Content! Lotsa sexy cars! Lotsa fun!",
+    "timestamp_created": 1640924218,
+    "timestamp_updated": 1712631759,
+    "voted_up": true,
+    "votes_up": 251,
+    "votes_funny": 2,
+    "weighted_vote_score": 0.9596928954124451,
+    "comment_count": 12,
+    "steam_purchase": true,
+    "received_for_free": false,
+    "written_during_early_access": false,
+    "primarily_steam_deck": false,
+    "refunded": false
+   }
+  ],
+  "cursor": "AoMFQFQzl8AAAAAFP+61ziAAAAB+poGYAw==",
+  "day_range_used": 0,
+  "total_matching": 40030
+ }
+}

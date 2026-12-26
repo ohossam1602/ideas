@@ -1,0 +1,182 @@
+ADDRESS: https://store.steampowered.com/api/storesearch/?term=gas%20station&l=english&cc=us
+READ ON: 2026-12-25
+
+{
+ "total": 10,
+ "items": [
+  {
+   "type": "app",
+   "name": "Gas Station Simulator",
+   "id": 1149620,
+   "price": {
+    "currency": "USD",
+    "initial": 1999,
+    "final": 899
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1149620/bfb3a18c743afda684929759fd8d5ff713c866c6/capsule_231x87.jpg?t=1796920624",
+   "metascore": "72",
+   "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": false
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  },
+  {
+   "type": "app",
+   "name": "The Last Gas Station",
+   "id": 3690030,
+   "price": {
+    "currency": "USD",
+    "initial": 1399,
+    "final": 559
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3690030/5bbe1f84e473100f2a6f6797e259022f8b3c601b/capsule_231x87.jpg?t=1796794744",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": false
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  },
+  {
+   "type": "app",
+   "name": "The Last Gas Station: Winter Resort",
+   "id": 5374070,
+   "price": {
+    "currency": "USD",
+    "initial": 699,
+    "final": 699
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5374070/05d169f21f701ced7982b9fa3f77dfd49a5f3964/capsule_231x87.jpg?t=1796794706",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": false
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  },
+  {
+   "type": "app",
+   "name": "Gas Station Horror",
+   "id": 5109640,
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5109640/ee1c8c9777d4d301e8fa5f2a667b4d5f41c53537/capsule_231x87.jpg?t=1795624425",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Gas Station Story",
+   "id": 2741780,
+   "price": {
+    "currency": "USD",
+    "initial": 899,
+    "final": 269
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2741780/b755e0e2547b0fd90f235643413e3b4072506caf/capsule_231x87.jpg?t=1782233998",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": true
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Midnight Gas Station",
+   "id": 4645340,
+   "price": {
+    "currency": "USD",
+    "initial": 199,
+    "final": 59
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4645340/f9dcabdf76ff59aed0f84bbb7ec2f4224228969f/capsule_231x87.jpg?t=1787120623",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Haunted Gas Station",
+   "id": 1164390,
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1164390/capsule_231x87.jpg?t=1571236989",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Gas Station Manager",
+   "id": 3044440,
+   "price": {
+    "currency": "USD",
+    "initial": 1499,
+    "final": 1499
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3044440/45367320eacd64a277e5d6aae738138d57ea179a/capsule_231x87.jpg?t=1751455284",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Anime Gas Station",
+   "id": 1866110,
+   "price": {
+    "currency": "USD",
+    "initial": 99,
+    "final": 49
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1866110/capsule_231x87.jpg?t=1758014646",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Last Shift: Gas Station",
+   "id": 4306200,
+   "price": {
+    "currency": "USD",
+    "initial": 399,
+    "final": 279
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4306200/69b4cc77329e93ea42e0233c201ebc3996de6451/capsule_231x87.jpg?t=1782170203",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  }
+ ]
+}

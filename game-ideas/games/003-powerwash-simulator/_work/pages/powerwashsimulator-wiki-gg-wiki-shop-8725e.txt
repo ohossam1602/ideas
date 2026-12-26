@@ -1,0 +1,177 @@
+ADDRESS: https://powerwashsimulator.wiki.gg/wiki/Shop
+READ ON: 2026-12-25
+
+# Shop - Official PowerWash Simulator Wiki
+
+From PowerWash Simulator Wiki
+
+Jump to navigation Jump to search
+
+Shop icon in top right corner
+
+The Shop is the place where you buy Power Washers, Extensions, extra Nozzles, Cleaning Liquids and cosmetic items like Clothing and Modifications. Everything in the shop combined costs $26,315 and completing all Career Mode missions earns you $23,385, leaving you $2,930 short of being able to buy everything. Additional money can be earned by replaying levels in Free Play for 25% of their respective Career Mode earnings, completing Bonus Jobs, and playing Special levels.
+
+## Contents
+- 1 Power Washers
+- 2 Equipment
+- 3 Cleaning Liquids
+- 4 Clothing
+- 4.1 Gloves
+- 4.2 Outfits
+- 5 Modifications
+- 6 Trivia
+- 7 Gallery
+
+## Power Washers
+
+"A range of washers, from small home units to industrial powerhouses."
+
+Power Washers are your main tool in PowerWash Simulator. The Prime Vista 1500 is given to you at the start of the game. As you earn more stars in Career Mode, stronger Power Washers are unlocked. Once you have bought a new Power Washer, you can use it by pressing the Equip key (default: E on keyboard; D-Pad Up on controller). Challenge Mode levels, Bonus Jobs, and Specials limit the Power Washers that can be used in those jobs, regardless of which ones have already been purchased.
+| Name | Type | Description | Price | Unlocked At
+| Prime Vista 1500 | Light Duty | A good all-rounder light duty pressure washer. | Free | Start of game
+| Urban X U2 | Medium Duty | Medium duty pressure washer specialising in stubborn dirt removal such as graffiti. | $900.00 | 15 stars
+| Prime Vista 3000 | Heavy Duty | A good all-rounder heavy duty pressure washer. | $2,000.00 | 40 stars
+| Prime Vista PRO | Professional Duty | A good all-rounder professional duty pressure washer. | $5,000.00 | 90 stars
+
+## Equipment
+
+"Get kitted out with attachments and accessories to help complete your jobs."
+
+Equipment consists of Extensions to increase the range of your Power Washer and special Nozzles to aid you in your jobs. These are one-time purchases, after which you are free to equip and unequip them at any time.
+
+All of the Extra Long Extensions are only unlocked after the Mayor's Mansion job is unlocked. The Prime Vista PRO Triple Tip Nozzle is only unlocked after earning 165 stars.
+| Type | Compatible Washer | Description | Price
+| Short Extension | Prime Vista 1500 | Improves the range while still being able to be used quite close to surfaces. | $25.00
+| Short Extension | Urban X U2 | Improves the range while still being able to be used quite close to surfaces. | $125.00
+| Short Extension | Prime Vista 3000 | Improves the range while still being able to be used quite close to surfaces. | $250.00
+| Short Extension | Prime Vista PRO | Improves the range while still being able to be used quite close to surfaces. | $300.00
+| Long Extension | Prime Vista 1500 | Improves the range of the washer, but cannot be used when close to a surface. | $50.00
+| Long Extension | Urban X U2 | Improves the range of the washer, but cannot be used when close to a surface. | $200.00
+| Long Extension | Prime Vista 3000 | Improves the range of the washer, but cannot be used when close to a surface. | $400.00
+| Long Extension | Prime Vista PRO | Improves the range of the washer, but cannot be used when close to a surface. | $600.00
+| Extra Long Extension | Prime Vista 1500 | Improves the range of the washer, but cannot be used when close to a surface. | $0.00
+| Extra Long Extension | Urban X U2 | Improves the range of the washer, but cannot be used when close to a surface. | $500.00
+| Extra Long Extension | Prime Vista 3000 | Improves the range of the washer, but cannot be used when close to a surface. | $800.00
+| Extra Long Extension | Prime Vista PRO | Improves the range of the washer, but cannot be used when close to a surface. | $1,200.00
+| Triple Tip Nozzle | Prime Vista PRO | A three pronged nozzle that provides high pressure cleaning over a wide area. | $2,400.00
+| Turbo Nozzle | Prime Vista 1500 | A spinning 0 degree nozzle that increases the area of effect while maintaining the maximum pressure. | $15.00
+| Turbo Nozzle | Urban X U2 | A spinning 0 degree nozzle that increases the area of effect while maintaining the maximum pressure. | $75.00
+| Turbo Nozzle | Prime Vista 3000 | A spinning 0 degree nozzle that increases the area of effect while maintaining the maximum pressure. | $120.00
+| Turbo Nozzle | Prime Vista PRO | A spinning 0 degree nozzle that increases the area of effect while maintaining the maximum pressure. | $180.00
+| Soap Nozzle | Prime Vista 1500 | Used with cleaning liquids to rapidly clean large areas. | $75.00
+| Soap Nozzle | Urban X U2 | Used with cleaning liquids to rapidly clean large areas. | $375.00
+| Soap Nozzle | Prime Vista 3000 | Used with cleaning liquids to rapidly clean large areas. | $600.00
+| Soap Nozzle | Prime Vista PRO | Used with cleaning liquids to rapidly clean large areas. | $900.00
+
+## Cleaning Liquids
+
+"Cleaning liquids attach to soap nozzles. Match liquids to surface materials for the most effective results."
+
+Cleaning Liquids can only be used with a Power Washer after purchasing its Soap Nozzle. They are consumables and will have to be repurchased once your currently owned Cleaning Liquids have been used up. A limited number of Cleaning Liquids is available at a time, and more can be unlocked through completing jobs in Career Mode. Challenge Mode levels, Bonus Jobs, and Specials limit the Cleaning Liquids available in those jobs, regardless of which ones have already been purchased. On the other hand, these are unlimited in Free Play levels.
+| Type | Volume per bottle | Description | Total Amount Available | Price
+| Glass Cleaner | 1L | Specialises in removing dirt from all glass surfaces. | 25 | $10.00
+| Metal Cleaner | 1L | Specialises in removing dirt from all metal surfaces. | 41 | $10.00
+| Plastic Cleaner | 1L | Specialises in removing dirt from all plastic surfaces. | 27 | $10.00
+| Stone Cleaner | 1L | Specialises in removing dirt from all stone surfaces. | 27 | $10.00
+| Multi-Purpose Cleaner | 1L | This cleaner quickly removes dirt from many different surface materials. | 43 | $10.00
+| Wood Cleaner | 1L | Specialises in removing dirt from all wooden surfaces. | 36 | $10.00
+
+## Clothing
+
+"Customise your appearance!"
+
+Clothing is purely cosmetic and has no effect on your cleaning abilities. Gloves can be seen when using Extensions on a Power Washer. Outfits can be seen during the job completion timelapse or during co-op mode. Clothing can be equipped by pressing the Equip key (default: E on keyboard; D-Pad Up on controller) and then clicking on the Clothing tab in the top right of the window.
+
+The Research Edition outfit and gloves are currently exclusive rewards for those who participated in the Research Edition of PowerWash Simulator, so they are not available in the Shop.
+
+### Gloves
+| Name | Price
+| PowerWash Logo | $50.00
+| Blue | $50.00
+| Lava | $100.00
+| Octopus | $200.00
+| Lime | $100.00
+| Dirt Hunter | $200.00
+| Red | $50.00
+| Orange | $50.00
+| Green | $50.00
+| Purple | $50.00
+| White | $50.00
+| Black | $50.00
+| Pink | $50.00
+
+### Outfits
+| Name | Price
+| Black | $50.00
+| Green | $50.00
+| Orange | $50.00
+| Pink | $50.00
+| Purple | $50.00
+| Red | $50.00
+| White | $50.00
+| Yellow | $50.00
+
+## Modifications
+
+"Personalise the look of your washers and extensions."
+
+Modifications are purely cosmetic and have no effect on the performance on the Power Washer. They can be equipped by pressing the Equip key (default: E on keyboard; D-Pad Up on controller) and clicking on the bottom right corner of the Power Washer rectangle.
+
+The Pacifist Modification is only unlocked after completing Clean The Lost City Palace. The Research Edition modifications for the Urban X U2, Prime Vista 3000 and Prime Vista PRO are currently exclusive rewards for those who participated in the Research Edition of PowerWash Simulator, so they are not available in the Shop.
+| Name | Compatible Washer | Price
+| Space Cadet | Prime Vista 1500 | $25.00
+| Retro | Urban X U2 | $50.00
+| Jungle | Urban X U2 | $100.00
+| Industrial Red | Prime Vista 3000 | $100.00
+| Doughnut Pink | Prime Vista 3000 | $250.00
+| Ornate | Prime Vista 3000 | $500.00
+| Carbon | Prime Vista PRO | $250.00
+| Flower Power | Prime Vista PRO | $500.00
+| Gold | Prime Vista PRO | $1,000.00
+| Pacifist | Prime Vista PRO | $2,000.00
+
+## Trivia
+- There are six associated Achievements:
+- Fully Equipped (Own the Prime Vista 1500 and three of its attachments).
+- Urban Xpert (Own the UrbanX U2 and four of its attachments).
+- Heavy Hitter (Own the Prime Vista 3000 and five of its attachments).
+- Unlimited Powerwash (Own the Prime Vista PRO and six of its attachments).
+- Soap Connoisseur (Own all cleaning liquids at the same time).
+- Fashionista (Equip a new outfit, gloves and washer modification at the same time).
+
+## Gallery
+
+Fully Equipped Achievement
+
+Fully Equipped Achievement
+
+Urban Xpert Achievement
+
+Urban Xpert Achievement
+
+Heavy Hitter Achievement
+
+Heavy Hitter Achievement
+
+Unlimited Powerwash Achievement
+
+Unlimited Powerwash Achievement
+
+Soap Connoisseur Achievement
+
+Soap Connoisseur Achievement
+
+Fashionista Achievement
+
+Fashionista Achievement
+
+Retrieved from "https://powerwashsimulator.wiki.gg/wiki/Shop?oldid=5210"
+
+Categories:
+- Pages with broken file links
+- Power Washers
+- Extensions
+- Nozzles
+- Cleaning Liquids
+- Soaps
+- Clothing

@@ -1,0 +1,41 @@
+ADDRESS: https://www.ludo.guide/guide/powerwash-simulator/getting-started/basic-controls-movement
+READ ON: 2026-12-25
+
+# PowerWash Simulator: Basic Controls & Movement Guide
+
+PowerWash Simulator
+
+# Basic Controls & Movement — PowerWash Simulator Guide
+
+Master PowerWash Simulator's basic controls and movement with this essential guide. Learn how to navigate and operate your power washer effectively to clean Muckingham's dirtiest jobs.
+
+By teroqim·Originally published: May 2026·Updated 3 months ago·10 min read·Community verified
+
+1 reading this guide |
+75 Metacritic ★★★★☆ 154 reviews
+
+1 reading this guide
+
+Master PowerWash Simulator's basic controls and movement with this essential guide. Learn how to navigate and operate your power washer effectively to clean Muckingham's dirtiest jobs.
+
+This guide covers the fundamental controls and movement mechanics in PowerWash Simulator. Understanding these basics is key to efficiently tackling any cleaning job.
+| Action | Button
+| Move Forward | W
+| Move Backward | S
+| Strafe Left | A
+| Strafe Right | D
+| Look Around | Mouse Movement
+| Jump | Spacebar
+| Crouch | Ctrl
+| Sprint | Shift
+| Interact | E
+| Use Power Washer | Left Mouse Button
+| Switch Nozzle | Mouse Wheel
+| Change Water Pressure | Scroll Wheel (while holding Left Mouse Button)
+| Turn Water On/Off | Right Mouse Button
+| Open/Close Map | M
+| Open/Close Shop | B
+| Open/Close Inventory | Tab
+| Pause Game | Esc
+
+100% Human-Written. Community Verified. Learn how Ludo.guide verifies content

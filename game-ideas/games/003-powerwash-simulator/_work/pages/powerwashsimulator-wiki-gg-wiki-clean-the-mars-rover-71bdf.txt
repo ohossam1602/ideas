@@ -1,0 +1,170 @@
+ADDRESS: https://powerwashsimulator.wiki.gg/wiki/Clean_The_Mars_Rover
+READ ON: 2026-12-25
+
+# Clean The Mars Rover - Official PowerWash Simulator Wiki
+
+From PowerWash Simulator Wiki
+
+Jump to navigation Jump to search
+
+Mars Rover
+
+Thumbnail of the Mars Rover level.
+
+Job Details
+
+Job Type
+
+Bonus Job
+
+Address
+
+Surface of Mars
+
+Client
+
+Harper Shaw
+Harper Shaw
+
+Job Income
+
+Detail Value
+
+$15.00
+
+Completion
+
+$0.00
+
+Total Price
+
+$15.00
+
+"Hey Wishy, sorry to message you so late at night, but how are you set for tomorrow? You remember my friend Marsha, the total space cadet? She's got an urgent need for a powerwasher. Couple of disclaimers. 1. She's waaay out of town, but said she'll pay your expenses, as long as they're not too astronomical. 2. It has to be tomorrow.
+
+I just thought doing an odd job somewhere alien might help your business take-off? I'll text you the details when I get them in the morning, and you can see how it lands. Until then, you can always dream of what it could be..."
+
+-Harper Shaw
+
+Clean The Mars Rover is one of four Bonus Jobs available at the start of the game, with no unlock requirements. The Prime Vista 1500 is the only Power Washer that can be used. The job takes place on the Surface of Mars, causing players to have reduced gravity. Harper Shaw sends the initial and final overview messages, while Galactos Industries is the client sending messages during the job.
+
+## Contents
+- 1 Types of Dirt
+- 2 Details
+- 3 Messages
+- 4 Equipment
+- 5 Achievements
+- 6 Trivia
+- 7 Gallery
+- 8 History
+
+## Types of Dirt
+
+Main article: Dirt
+- Martian Dust
+- Martian Sand
+- Slime
+
+## Details
+
+Details
+| Description | Value
+| Clamp | $0.50
+| Antennas (2) | $0.50
+| Arm | $0.25
+| Drill | $0.25
+| Dust Removal Tool | $0.25
+| Hazard Cameras | $0.25
+| Body | $1.00
+| Mast | $0.50
+| Mast Cameras (3) | $0.75
+| Monitoring Stations (5) | $1.25
+| Rock Analyser | $0.25
+| Sensors (7) | $3.50
+| X-Ray Spectrometer | $0.25
+| Suspension | $0.75
+| Thermoelectric Generator | $0.50
+| Drill Bit | $0.50
+| Turret | $0.25
+| Tyres (6) | $1.50
+| Wheel Hubs (6) | $1.50
+| Mystery Hatch | $0.50
+
+## Messages
+
+Messages
+| When starting to clean Galactos Industries Galactos Industries; ...Welcome to Mars, astrowasher. We are extremely grateful you took the time to come all the way out here.; Your liquid oxygen reserves have been carefully calibrated to last precisely as long as the mission, so do not concern yourself with time constraints.
+| At 1 star Galactos Industries Galactos Industries; [O2 levels 20% depleted]; Your mission: An exploratory rover has been contaminated with a dangerous substance.; No terraforming or colonisation can take place until you have eradicated the threat.; The future of humanity's expansion through the Solar System rests in your capable hands.
+| At 2 stars Galactos Industries Galactos Industries; [O2 levels 40% depleted]; The substance itself is an extraordinarily powerful psychoactive chemical.; When exposed, the individual cannot help but act with absolute integrity.; Can you imagine if something like that got into the wrong hands?
+| At 3 stars Galactos Industries Galactos Industries; [O2 levels 60% depleted]; We have no idea if the substance itself is terrestrial or alien in origin.; In a previous outbreak, one of our colonies reorganised itself into a hierarchy determined solely by the skills, capability and personality of the individuals.; Terrifying.
+| At 4 stars Galactos Industries Galactos Industries; [O2 levels 80% depleted]; We have noticed footprints leading away from the rover that may or may not be human.; Please investigate to ensure all contaminant has been dealt with.
+| At 5 stars Harper Shaw Harper Shaw; Morning Wishy! Don't worry about that emergency job, my bud's called it off - it rained last night and it's clean enough from that. Also, you wouldn't believe the dream I had last night. Full 'should I donate my brain to science?' bizarro. How about you? Let me guess, you dreamt of washing a skyscraper after a huge gorilla made a mess of it? I miss you! See you soon, buddy.
+
+## Equipment
+
+Equipment
+| Power Washer | Prime Vista 1500
+| Extensions | Short Extension, Long Extension, Extra Long Extension
+| Nozzles and Cleaning Liquids | Soap Nozzle, Turbo Nozzle
+| Access | Step Stool x1
+
+## Achievements
+| File:Specialist Achievement.png | Specialist — 30 Complete a Bonus Job
+
+The Specialist Achievement has been renamed to the Side Hustle Achievement. This is earned after the first Bonus Job is completed.
+
+## Trivia
+- This level's gnome is the Martian variation. The gnome is located on top of the Mystery Hatch, which is found when following the footprints away from the Rover.
+- Harper's messages suggest that this job takes place in a dream, with the player never actually going to Mars.
+- Prior to The Muckingham Files content update, the level did not feature messages throughout the job. The previous overview message stated: "It's time to put the water on Mars to good use, as the rover needs a clean."
+- The "Rover" is the Perseverance Mars Rover, which landed on Mars on February 18, 2021. NASA's 3D visualization of the Rover can be found here.
+- The Perseverance Rover carries a small helicopter called Ingenuity; it is the first drone to have achieved powered-flight on another planet.
+- The Perseverance Rover runs on the same computer that powered the Curiosity Rover and the Opportunity Rover.
+- In real life, the gravity of Mars is about 38% that of Earth. In-game, this reduction in gravity translates to higher jumps and slower falls.
+
+## Gallery
+
+Fully cleaned Mars Rover.
+
+Ingenuity Helicopter in flight.
+
+Mars Rover Martian gnome.
+
+Specialist/Side Hustle Achievement.
+
+Specialist/Side Hustle Achievement.
+
+## History
+- 0.3: Level added as part of new Specials category of jobs.
+- 0.4.1: Fixed level not resetting correctly if there was any progress made in 0.3.
+- 1.0: Achievements added.
+- 1.1: Moved from Specials to Bonus Jobs.
+- 1.2: New story added, via messages, to supplement the main story in Career Mode.
+- 1.4: Fix for entering level before any other Bonus Jobs.
+| Career, Bonus, and Special Jobs
+| Locations
+| Neighbourhood | Clean The Back Garden • Clean The Bungalow • Clean The Detached House
+| Recreation Ground | Clean The Playground • Clean The Skatepark • Clean The Carousel • Clean The Helter Skelter • Clean The Ferris Wheel • Clean The Fortune Teller's Wagon
+| National Park | Clean The Shoe House • Clean The Forest Cottage • Clean The Tree House
+| Town | Clean The Fire Station • Clean The Washroom • Clean The Subway Platform
+| Desert | Clean The Ancient Statue • Clean The Ancient Monument
+| Other | Clean The Mayor's Mansion (Jefferson Avenue) • Clean The Temple (Countryside) • Clean The Lost City Palace (Pacific Ocean)
+| Vehicles
+| Home Garage | Clean The Van • Clean The Dirt Bike • Clean The Golf Cart • Clean The Motorbike and Sidecar • Clean The SUV • Clean The Penny Farthing • Clean The Drill
+| Neighbourhood | Clean The Vintage Car • Clean Grandpa Miller's Car • Clean The Recreation Vehicle
+| Town | Clean The Fire Truck • Clean The Fire Helicopter
+| Airport | Clean The Private Jet • Clean The Monster Truck • Clean The Stunt Plane
+| Other | Clean The Frolic Boat (Jefferson Avenue) • Clean The Fishing Boat (Marina) • Clean The Recreational Vehicle (Again) (Desert)
+| Bonus Jobs
+| Odd Jobs | Clean The Mars Rover • Clean The Gnome Fountain • Clean The Mini Golf Course • Clean The Steam Locomotive
+
+Retrieved from "https://powerwashsimulator.wiki.gg/wiki/Clean_The_Mars_Rover?oldid=5183"
+
+Categories:
+- Pages with broken file links
+- Levels
+- Maps
+- Bonus Jobs
+
+Hidden category:
+- Pages with DRUID infoboxes

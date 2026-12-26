@@ -1,0 +1,46 @@
+ADDRESS: https://steamspy.com/api.php?request=appdetails&appid=1290000
+READ ON: 2026-12-25
+
+{
+ "appid": 1290000,
+ "name": "PowerWash Simulator",
+ "developer": "FuturLab",
+ "publisher": "FuturLab",
+ "score_rank": 97,
+ "positive": 49629,
+ "negative": 1645,
+ "userscore": 96,
+ "owners": "1,000,000 .. 2,000,000",
+ "average_forever": 2942,
+ "average_2weeks": 58,
+ "median_forever": 1641,
+ "median_2weeks": 58,
+ "price": "999",
+ "initialprice": "2499",
+ "discount": "60",
+ "ccu": 1287,
+ "languages": "English, Korean, Russian, French, German, Spanish - Spain, Japanese, Simplified Chinese, Traditional Chinese, Italian, Turkish, Portuguese - Brazil",
+ "genre": "Casual, Indie, Simulation",
+ "tags": {
+  "Casual": 687,
+  "Cleaning": 546,
+  "Relaxing": 505,
+  "Simulation": 493,
+  "Multiplayer": 459,
+  "First-Person": 429,
+  "3D": 406,
+  "Sandbox": 397,
+  "Co-op": 394,
+  "Online Co-Op": 375,
+  "Funny": 372,
+  "Colorful": 345,
+  "Immersive Sim": 343,
+  "Family Friendly": 342,
+  "Wholesome": 330,
+  "Singleplayer": 329,
+  "Story Rich": 322,
+  "Realistic": 319,
+  "Indie": 276,
+  "Cozy": 212
+ }
+}

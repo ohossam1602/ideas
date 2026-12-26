@@ -1,0 +1,15 @@
+     ?  og:image  ->  https://www.nationhive.com/sites/www.nationhive.com/files/styles/article_node/public/2023-05/pizza_chap1_thumbnail_test.jpg?itok=fHdJgcBo
+     ?  -  ->  https://www.nationhive.com/sites/www.nationhive.com/files/games/bonne-pizza-super-pizza/vlcsnap-2023-05-05-12h30m48s901.jpg
+     ?  linked picture  ->  https://www.nationhive.com/sites/www.nationhive.com/files/games/bonne-pizza-super-pizza/vlcsnap-2023-05-05-12h31m27s283.jpg
+   500  -  ->  https://www.nationhive.com/sites/www.nationhive.com/files/games/bonne-pizza-super-pizza/vlcsnap-2023-05-05-12h31m27s283-mini.jpg
+     ?  linked picture  ->  https://www.nationhive.com/sites/www.nationhive.com/files/games/bonne-pizza-super-pizza/vlcsnap-2023-05-05-12h31m28s706.jpg
+   500  -  ->  https://www.nationhive.com/sites/www.nationhive.com/files/games/bonne-pizza-super-pizza/vlcsnap-2023-05-05-12h31m28s706-mini.jpg
+     ?  linked picture  ->  https://www.nationhive.com/sites/www.nationhive.com/files/games/bonne-pizza-super-pizza/vlcsnap-2023-05-05-12h31m39s549.jpg
+   500  -  ->  https://www.nationhive.com/sites/www.nationhive.com/files/games/bonne-pizza-super-pizza/vlcsnap-2023-05-05-12h31m39s549-mini.jpg
+     ?  linked picture  ->  https://www.nationhive.com/sites/www.nationhive.com/files/games/bonne-pizza-super-pizza/vlcsnap-2023-05-05-12h32m57s357.jpg
+   500  -  ->  https://www.nationhive.com/sites/www.nationhive.com/files/games/bonne-pizza-super-pizza/vlcsnap-2023-05-05-12h32m57s357-mini.jpg
+     ?  -  ->  https://www.nationhive.com/sites/www.nationhive.com/files/games/bonne-pizza-super-pizza/vlcsnap-2023-05-05-12h48m49s880.jpg
+     ?  -  ->  https://www.nationhive.com/sites/www.nationhive.com/files/games/bonne-pizza-super-pizza/vlcsnap-2023-05-05-12h49m02s554.jpg
+     ?  -  ->  https://www.nationhive.com/sites/www.nationhive.com/files/games/bonne-pizza-super-pizza/vlcsnap-2023-05-05-12h50m47s754.jpg
+     ?  -  ->  https://www.nationhive.com/sites/www.nationhive.com/files/games/bonne-pizza-super-pizza/vlcsnap-2023-05-05-12h53m41s549.jpg
+[14 pictures; fetch good ones with: gm add NNN https://www.nationhive.com/en/games/good-pizza-great-pizza/guide/chapter-1 ADDRESS ...]

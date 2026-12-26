@@ -1,0 +1,1300 @@
+ADDRESS: https://steamcommunity.com/sharedfiles/filedetails/?id=670115376
+READ ON: 2026-12-25
+
+# Steam Community :: Guide :: Punchomatic Cheat Sheet
+
+Store Page
+
+Viscera Cleanup Detail
+
+All Discussions Screenshots Artwork Broadcasts Videos Workshop News Guides Reviews
+
+### Viscera Cleanup Detail
+
+Store Page
+
+Viscera Cleanup Detail > Guides > margotbean's Guides
+
+This item has been removed from the community because it violates Steam Community & Content Guidelines. It is only visible to you. If you believe your item has been removed by mistake, please contact Steam Support.
+
+This item is incompatible with Viscera Cleanup Detail. Please see the instructions page for reasons why this item might not work within Viscera Cleanup Detail.
+
+1,616 ratings
+
+Punchomatic Cheat Sheet
+
+By margotbean
+
+How to get 100% Report Accuracy and 100% Death Report Accuracy
+
+For the obsessive compulsive completionist in you...
+
+I've mostly described the locations of the PIDs as if the corpses have been disposed of and all the mess cleaned up, because that's how I play (leaving the paperwork for dead last).
+
+I also assume that you know what a PID is, and where the stacking areas are. If not, refer to the official wiki [viscera-cleanup-detail.fandom.com] or the original source of the maps found on the wiki, guides made by Vic=HKC= here on Steam.
+
+Disclaimer: I haven't included the names of the employees because they are randomly generated each time you play a level. (The exceptions to this are the House of Horror, Pestilent Penitentiary, Santa's Rampage, Shadow Warrior, and Uprinsing levels.)
+
+This guide is accurate and complete as of v1.14, thanks to 🅳🅸🄞🅽 (aka Dion) for adding Core Sample & Penumbra! Happy reading!
+
+6
+
+3
+
+3
+
+3
+
+1
+
+57
+
+35
+
+13
+
+7
+
+6
+
+5
+
+4
+
+3
+
+3
+
+2
+
+2
+
+2
+
+1
+
+1
+
+1
+
+142
+
+Award
+
+Favorite
+
+Favorited
+
+Unfavorite
+
+Share
+
+This item has been added to your Favorites.
+
+Created by
+
+margotbean
+Offline
+
+Category: Gameplay Basics, Maps or Levels, Secrets, Walkthroughs
+
+Languages: English
+
+Posted
+
+Updated
+
+21 Apr, 2016 @ 2:15pm
+
+14 Sep, 2024 @ 12:56pm
+| 55,867 | Unique Visitors
+| 4,095 | Current Favorites
+
+Guide Index
+
+Overview
+
+Bugs/Exploits
+
+Checkboxes
+
+Text Fields
+
+Number of Incinerated Items
+
+DeathBitField
+
+Athena's Wrath
+
+Caduceus
+
+Core Sample
+
+Cryogenesis
+
+Evil Science
+
+Frostbite
+
+Gravity Drive
+
+House of Horror
+
+Hydroponic Hell
+
+Incubation Emergency
+
+Overgrowth
+
+Paintenance Tunnels
+
+Penumbra
+
+Pestilent Penitentiary
+
+Revolutionary Robotics
+
+Rust-Station East
+
+Santa's Rampage
+
+Section 8
+
+Shadow Warrior
+
+Splatter Station
+
+The Vulcan Affair
+
+Unearthly Excavation
+
+Unrefinery
+
+Uprinsing
+
+Waste Disposal
+
+Zero-G Therapy
+
+Comments
+
+Bugs/Exploits
+
+Bug Note: As of v1.092 it is impossible to get 100% report accuracy for some levels. Most notably Revolutionary Robotics, but some players have reported this issue with Frostbite and Uprinsing. Report Accuracy seems to be stuck at 95%, 94% or 93%, even with everything filled out correctly. There is an open bug report located here: Bug Report. Please note that your overall completion % seems to be unaffected by this bug. Fixed in v1.135
+
+Bug Note: As of v1.092, the names on untouched PIDs in Shadow Warrior and Santa's Rampage (standalone versions only) become randomized when loading a saved game. This bug does not affect the levels if launched through the main game, nor does it affect PIDs that have been picked up and dropped, or entered into the Punchomatic.
+
+Exploit Note: As of v1.092, entering one valid cause of death (from the list in this guide) for each PID entered into the Punchomatic (and filling out no other info.) will result in 100% Death Report accuracy for the death report. This was fixed in v1.1.
+
+As of v1.06, there is a bug that will prevent you from achieving 100% Report Accuracy for any level with zero dead aliens, zero bullet holes, zero shell casings, or zero incinerated items.
+The devs have fixed this bug, and will release it with the next update.
+
+v1.07 Update: Two changes to Evil Science PIDs, and one missing PID now added to the House of Horror DLC. Added Shadow Warrior DLC. Added Incubation Emergency.
+
+Correction! Version 1.08 - "Fixed players being awarded for entering numbers into the incident report form counter boxes when those items don't even appear in the level."
+This is a fix for a bug I wasn't even aware of! Oops!
+
+Thanks to Ghost196 and =L4DA= Nathan for reporting that the names on untouched PIDs in Shadow Warrior and House of Horror become randomized if you load a saved game.
+
+v1.091 Update (Dec. 17, 2016): The bug with randomized names in HoH and Shadow Warrior has been fixed!
+
+v1.1 Changes (Dec. 10, 2018): Unearthly Excavation and Waste Disposal PIDs had some causes of death added. This was not in the change notes!
+- Unearthly Excavation
+1. Added Decapitated, Dismembered, Halved
+- Waste Disposal
+1. Added Eviscerated, Sliced
+2. Added Sliced
+6. Added Dragged
+8. Added Dragged
+9. Added Dragged
+
+Checkboxes
+
+The game counts the accuracy of "Incident Particulars" (e.g., Aliens, Guns, AI, etc.) and "Causes of Death" (e.g., Shot, Slain, Halved, etc.) but not the accuracy of the others.
+
+The game does count whether or not you checked something for the rest of the checkboxes, so make sure you do tick something for each one. It just doesn't matter what you tick.
+
+Text Fields
+
+Always fill all text fields completely, with ONE EXCEPTION - leave the "Union Report" field blank. (This is the very last text box, below the box where you enter your Union ID.)
+
+The Union Report field is where you complain to the union about the company, and the game penalizes you for filling it in.
+
+For all other text fields, fill them completely. (You can hold down one key and let it repeat until the field is full. Pasting text using Ctrl+V works also.)
+
+Note: A long string of text that's pasted from another source outside the game will get truncated to the length of the first line of the in-game text box. So, it's best to fill in one text box in the game by typing, then select it all (using Shift+Arrow keys) then Ctrl+C to copy it, and then Ctrl+V to paste it into the rest of the text boxes.
+
+Here is a sample text box for you to copy, filled completely, that may work:
+.............................................................................................................................................
+...........................................................................................................................................
+...........................................................................................................................................
+...........................................................................................................................................
+......................................
+
+For the Union ID field, it's better to fill it completely with random numbers than to fill in your Employee ID (found in the lower left corner of your personal data log). The game doesn't check its accuracy, only its length.
+
+Remember to click out of a text field after filling it in (by clicking on another text field, checkbox, etc.). Otherwise, the data may not be transferred to the office. I have not found this to be a problem as of v1.45, but if you do find this happening, then you know how to fix it ;)
+
+Interesting note: Text fields accept more characters than they save. That means some of your information may be truncated. Not to worry, this does not affect your score.
+
+Shout out to 🅳🅸🄞🅽 for their Highest Completion Percentage guide -- this is a valuable resource for min/maxing your textbox input!
+
+Number of Incinerated Items
+
+Since this number will vary, you have to find the value yourself.
+
+There are two ways to find this exact value.
+1. Save the game, and open the savegame file.
+2. Save the game, punch out, and open the Incident Reports file.
+
+Both files are located in the main game directory, in the "Saves" folder (e.g., C:\Program Files (x86)\Steam\Steamapps\common\Viscera\Saves).
+
+Open either IncidentReportsData.sav or the savegame file (e.g., Save12.sav) with a text editor (like Notepad). Search for "NumIncineratedItems".
+
+If you are opening IncidentReportsData.sav, the most recent report will be listed at the end of the file. Best advice if you have a lot of incident reports saved: go to the end of the file and search backwards.
+
+DeathBitField
+
+What is it and why do you care?
+
+If you have thrown PIDs with random names into the Punch-o-matic, not paid attention to which is which, and don't feel like spending hours on trial-and-error, then the DeathBitField may save your completionist soul.
+
+In every save file containing PIDs that have been put in the Punch-o-matic, there are death reports -- one for each PID. Each death report contains the correct DeathBitField for that PID.
+
+Finding it
+You should be able to find the list of death reports immediately after the section containing "NumIncineratedItems". First there is the Death Report number (starting at zero), then the name of the deceased, then the DeathBitField.
+
+Interpreting it
+Each Cause of Death is assigned a number based on its position on-screen in the game. They happen to be based on powers of 2, which is interesting to computer and math nerds, but this information can be safely ignored by all others. In order, from top left to bottom right, they are:
+
+CoD
+
+DeathBit
+
+Power of 2
+
+Shot
+
+1
+
+(2^0)
+
+Bitten
+
+2
+
+(2^1)
+
+Eaten
+
+4
+
+(2^2)
+
+Burned
+
+8
+
+(2^3)
+
+Blown Up
+
+16
+
+(2^4)
+
+Dragged
+
+32
+
+(2^5)
+
+Murdered
+
+64
+
+(2^6)
+
+Eviscerated
+
+128
+
+(2^7)
+
+Crushed
+
+256
+
+(2^8)
+
+Thrown
+
+512
+
+(2^9)
+
+Decapitated
+
+1024
+
+(2^10)
+
+Liquefied
+
+2048
+
+(2^11)
+
+Frozen
+
+4096
+
+(2^12)
+
+Dismembered
+
+8192
+
+(2^13)
+
+Stricken
+
+16384
+
+(2^14)
+
+Sliced
+
+32768
+
+(2^15)
+
+Impaled
+
+65536
+
+(2^16)
+
+Contorted
+
+131072
+
+(2^17)
+
+Stabbed
+
+262144
+
+(2^18)
+
+Slain
+
+524288
+
+(2^19)
+
+Ritualized
+
+1048576
+
+(2^20)
+
+Halved
+
+2097152
+
+(2^21)
+
+Impact
+
+4194304
+
+(2^22)
+
+Other
+
+8388608
+
+(2^23)
+
+The DeathBitField in the save file is the sum total of all Causes of Death for that PID. In the example screenshot above, the first DeathBitField is 532480 which equals Dismembered (8192) + Slain (524288).
+
+So, if you know there is a PID in the level whose CoD = "Dismembered, Slain", then you can look for 532480 in the save file. Similarly, if you know there is a PID whose CoD is "Shot, Blown Up, Eviscerated, Dismembered, Halved, Slain" then you need to look for 1 + 16 + 128 + 8192 + 2097152 + 524288 = 2629777 in the list of death reports in the save file.
+
+Athena's Wrath
+
+Incident Particulars: Aliens, Guns, Mutations, Military, Deadly Flora
+
+Number of Dead Aliens: 4
+Number of Shell Casings: 31
+Number of Bullet Holes: 44
+
+10 Dead Employees
+- [Gideon Tripe] On top of the glass panel in the floor, near the bin dispenser: Bitten, Eviscerated, Dismembered, Halved, Sliced, Slain
+- At the end of the trail of blood that spells "Everything is permitted": Eviscerated, Slain
+- Bottom of stairs, near big banger: Eviscerated, Thrown, Slain, Impact
+- [Barney Cullham] Against the wall, up the stairs in the alcove beyond the big banger: Eviscerated, Thrown, Halved, Slain, Impact
+- Opposite the incinerator, next to the J-Harm, on the side with the ledge: Bitten, Eviscerated, Halved, Slain
+- [Dr. Gaywood] On the upper ledge: Eviscerated, Thrown, Halved, Slain, Impact
+- [Herbet Figg] Behind the incinerator, at the end of the arc of blood on the wall (next to the wall with all the large window bays): Eviscerated, Thrown, Dismembered, Halved, Slain, Impact
+- [Mr. Seymour Bhuttes] In the window bay: Bitten, Eviscerated, Decapitated, Dismembered, Halved, Sliced, Slain
+- [Dr. Baumgardener] To the left of the Punch-o-Matic, the left of the two PIDs: Bitten, Eviscerated, Halved, Slain
+- To the left of the Punch-o-Matic, the right of the two PIDs: Bitten, Dismembered, Halved, Slain
+
+Caduceus
+
+Incident Particulars: Aliens, Guns, Viruses, Military, Environmental Hazards
+
+Number of Dead Aliens: 12
+Number of Shell Casings: 108
+Number of Bullet Holes: 129
+
+12 Dead Employees
+- [Dr. Abraham Purulence] Whole body at bottom of stairs in room with vendor: Slain
+- Next to vendor: Eviscerated, Decapitated, Dismembered, Halved, Slain
+- Next to J-Harm: Eviscerated, Thrown, Dismembered, Halved, Slain, Impact
+- Bottom of stairs to right of J-Harm (not immediately next to J-Harm): Eviscerated, Decapitated, Dismembered, Halved, Slain
+- First body encountered (in corner) when entering room with metal floors and barrel-stacking area: Dragged, Eviscerated, Dismembered, Halved, Slain
+- In barrel-stacking area: Dragged, Eviscerated, Decapitated, Dismembered, Halved, Slain
+- In corner of hallway, at top of stairs between Slosh-o-Matic & incinerator room: Eviscerated, Liquified, Sliced, Other
+- Incinerator room, on side with Bin Dispenser, closest to wall: Eviscerated, Decapitated, Dismembered, Halved, Slain
+- Incinerator room, on side with Bin Dispenser, left of the one above: Eviscerated, Dismembered, Halved, Slain
+- Incinerator room, lower level (between stairs): Eviscerated, Dismembered, Halved, Sliced, Slain
+- Next to incinerator: Eviscerated, Thrown, Dismembered, Halved, Slain, Impact
+- Far end of incinerator room: Eviscerated, Dismembered, Halved, Sliced, Slain
+
+Core Sample
+
+Incident Particulars: Aliens, Guns, Viruses, Mutations, Corruption, Environmenal Hazards, Homicide, Suicide
+
+Number of Dead Aliens: 0
+Number of Shell Casings: 0
+Number of Bullet Holes: 0
+
+24 Dead Employees
+
+Courtesy of 🅳🅸🄞🅽 (aka Dion)
+- [Dr. Ellis Vance] Inside energy core room, in the doorway closest to the bucket dispenser: Blown Up, Eviscerated, Decapitated, Liquified, Dismembered, Other
+- Incinerator room, against back wall in stacking zone on opposite side to vendor: Dismembered, Stricken, Sliced.
+- Incinerator room, against back wall in stacking zone on the same side as vendor: Murdered, Dismembered, Halved, Stricken.
+- Incinerator room, on raised platform the incinerator is on: Shot, Murdered, Dismembered, Stricken.
+- Incinerator room, on raised platform on opposite side to incinerator: Murdered, Decapitated, Dismembered, Stricken.
+- Upper level directly above incinerator room, in hallway directly above spawn, near medkit: Dismembered, Stricken.
+- Upper level directly above incinerator, at door behind large red and white pipes: Shot, Murdered, Dismembered, Halved, Stricken.
+- Catwalk over incinerator: Murdered, Other.
+- From catwalk above incinerator room, in hallway on the same side as the vendor: Murdered, Thrown, Dismembered, Halved, Stricken, Impact.
+- From previous PID, continue down hallway, then left to locked door: Dismembered, Stricken, Sliced.
+- From previous PID, opposite end of hallway, on elevator: Murdered, Decapitated, Dismembered, Halved, Stricken, Impact.
+- Up elevator from previous PID, in long hallway just past Medkit: Shot, Murdered, Decapitated, Dismembered, Halved, Stricken.
+- Further down same hallway as previous PID: Shot, Murdered, Dismembered, Halved, Stricken.
+- Upper level in energy core room, in the middle of the stairs next to medkit: Dismembered, Stricken.
+- Upper level in energy core room, side with broom & data pad, next to impaled corpse: Murdered, Eviscerated, Decapitated, Dismembered, Halved, Impaled.
+- Upper level in energy core room, opposite side to previous PID: Murdered, Crushed, Decapitated, Dismembered, Halved, Stricken.
+- Hallway with punchout machine, at opposite end: Murdered, Dismembered, Halved, Stricken.
+- Next to elevator near punchout machine: Murdered, Other.
+- At locked door, near bottom of elevator near punchout machine: Murdered, Decapitated.
+- Opposite end of hallway from previous PID, next to large pile of crystals growing on wall: Dismembered, Stricken.
+- Against wall next to bucket dispenser: Murdered, Dismembered, Halved, Stricken.
+- Between bucket dispenser and door to incinerator room: Murdered, Dismembered, Stricken.
+- Opposite door from incinerator room to outer energy core area: Murdered, Other.
+- In front of door into energy core, near bin dispenser: Murdered, Dismembered, Stricken.
+
+Cryogenesis
+
+Incident Particulars: Aliens, Guns, Mutations, Military
+
+Number of Dead Aliens: 7
+Number of Shell Casings: 87
+Number of Bullet Holes: 0
+
+17 Dead Employees
+- Next to numbers written in blood: Eviscerated, Thrown, Dismembered, Halved, Sliced, Slain, Impact
+- Hallway between starting point & Vendor, next to door: Dragged, Eviscerated, Thrown, Dismembered, Halved, Sliced, Slain, Impact
+- Standing at vendor looking towards start point, it's just ahead and in the alcove on the right: Eviscerated, Thrown, Dismembered, Halved, Sliced, Slain, Impact
+- In alcove opposite Vendor: Eviscerated, Dismembered, Halved, Sliced, Slain
+- Hallway between vendor and incinerator room: Eviscerated, Thrown, Dismembered, Halved, Sliced, Slain, Impact
+- To right of incinerator: Eviscerated, Thrown, Decapitated, Dismembered, Halved, Sliced, Slain, Impact
+- Between incinerator and Control Room, next to wall, closer to incinerator: Eviscerated, Decapitated, Dismembered, Halved, Sliced, Slain
+- Between incinerator and Control Room, closer to Control Room than the one above: Eviscerated, Thrown, Dismembered, Halved, Sliced, Slain, Impact
+- [Dr. Ray Cyst] Control Room: Eviscerated, Decapitated, Dismembered, Halved, Sliced, Slain
+- Hallway from incinerator to Bin Dispenser room, first body you come across, at bottom of stairs: Eviscerated, Thrown, Sliced, Impact
+- Hallway from incinerator to Bin Dispenser room, second body you come across, just past the first door: Eviscerated, Dismembered, Halved, Sliced, Slain
+- Alcove on left just before entrance to Bin Dispenser room: Eviscerated, Thrown, Dismembered, Halved, Sliced, Slain, Impact
+- Just before door to Bin Dispenser room: Eviscerated, Sliced, Slain
+- Bin Dispenser room, just inside entry door: Dragged, Eviscerated, Decapitated, Dismembered, Sliced, Slain
+- After entering Bin Dispenser room, on right, just past Nitro Stacking Area: Thrown, Sliced, Slain, Impact
+- [Dr. A Lystlus (Ice Ice Baby)] On platform in Bin Dispenser room: Eviscerated, Decapitated, Dismembered, Halved, Sliced, Slain
+- Far end of Bin Dispenser room: Eviscerated, Thrown, Decapitated, Dismembered, Halved, Sliced, Slain, Impact
+
+Evil Science
+
+Incident Particulars: Aliens, Guns, Mutations, Military, Homocide
+
+Number of Dead Aliens: 4
+Number of Shell Casings: 51
+Number of Bullet Holes: 48
+
+11 Dead Employees
+- [Toby T Peebody] Lower level, on floor near Janitor's Trunk (start area): Eviscerated, Decapitated, Dismembered, Halved, Slain
+- Lower level, down the stairs from the start area, next to the wall between gurneys: Eviscerated, Thrown, Dismembered, Halved, Slain, Impact
+- [Dr. E. Phil] Lower level, first corpse encountered in "the ward": Dragged, Slain
+- [Ben Dover] Lower level, second corpse encountered in "the ward": Dragged, Eviscerated, Decapitated, Dismembered, Halved, Slain
+- [S. T. Deen] Lower level, just outside door to Operating room: Dragged, Dismembered, Halved, Slain (as of v1.07)
+- [Emma Rhoyds] Lower level, incinerator room, to the right after entering the room: Eviscerated, Decapitated, Dismembered, Halved, Slain
+- Lower level, incinerator room, between the incinerator and the "cells": Slain
+- Lower level, next to the bin dispenser: Dragged, Eviscerated, Thrown, Decapitated, Dismembered, Halved, Slain, Impact
+- Upper level, outside elevator door: Eviscerated, Decapitated, Dismembered, Halved, Slain
+- [Herr Dr. Mord] Upper level, bathroom: Dismembered, Halved, Slain (as of v1.07)
+- [Cpt. Mathius] Upper level, in the locked room: Murdered, Stabbed
+
+Frostbite
+
+Incident Particulars: Aliens, Fire, Mutations, Corruption, Enigmatic Forces
+
+Number of Dead Aliens: 3
+Number of Shell Casings: 0
+Number of Bullet Holes: 0
+
+12 Dead Employees
+- On ground in corner past boom box from start area: Crushed, Slain, Impact
+- [Wilford Cooper] Hidden behind shipping containers near start area: Slain
+- Leaning against red shipping container opposite entrance to underground office/storage area: Thrown, Slain, Impact
+- [Dr. David Childs] On top of yellow shipping container: Eviscerated, Decapitated, Dismembered, Halved, Slain
+- On stairway down to underground laboratory area: Slain
+- [Dr. Keith Blair] In underground laboratory area (corpse is hanging from ceiling): Eviscerated, Decapitated, Dismembered, Halved, Impaled, Stabbed, Slain
+- [Kurt Nauls] First corpse encountered in tunnel to underground ice chamber: Sliced, Slain
+- [Dr. John Palmer] Second corpse encountered in tunnel to underground ice chamber: Eviscerated, Thrown, Dismembered, Halved, Slain
+- [Dr. Richard Carpenter] In underground ice chamber: Thrown, Slain, Impact
+
+The last three bodies are lying in a pile on the ground outside. If you stand with your back to the start area, facing the crate-stacking area...
+- Rightmost: Burned, Eviscerated, Decapitated, Dismembered, Halved, Stricken, Slain
+- Center (furthest from you): Burned, Eviscerated, Decapitated, Dismembered, Stricken, Slain
+- Leftmost: Burned, Eviscerated, Decapitated, Dismembered, Halved, Stricken, Slain
+
+If you have trouble differentiating these 3, notice that they are all the same, except 2/3 were Halved and one was not. If you get it wrong, save game and try try again.
+
+Gravity Drive
+
+Incident Particulars: Guns, Corruption, Enigmatic Forces, Environmental Hazards, Homocide, Suicide
+
+Number of Dead Aliens: 0
+Number of Shell Casings: 0
+Number of Bullet Holes: 0
+
+The number of incinerated items will always be zero in this level.
+
+8 Dead Employees
+- Floating in shaft above barrel stacking area: Eviscerated, Halved
+- Opposite the Bin Dispenser, but away from the red hallway: Shot, Murdered, Eviscerated, Decapitated, Dismembered, Halved
+- [Mrs. Peters] Floating in elevator shaft: Eviscerated, Dismembered, Halved
+- [Dr. Sam Neill] Dark red hallway: Eviscerated, Decapitated, Dismembered, Halved
+- Lower Level, hallway from gravity control room: Shot, Murdered, Eviscerated, Halved
+- Gravity control room, near control panel: Shot, Murdered, Eviscerated, Decapitated, Dismembered, Halved
+- [Cpt. Grinder] Gravity control room, opposite end from control panel: Shot, Murdered, Eviscerated, Halved
+- Decompression Chamber: Eviscerated, Crushed, Halved
+
+House of Horror
+
+Incident Particulars: Enigmatic Forces, Rituals, Environmental Hazards, Homicide, Suicide
+
+Number of Dead Aliens: 0
+Number of Shell Casings: 0
+Number of Bullet Holes: 0
+
+Note that the number of incinerated items = the number of items thrown into the woodchipper.
+As of v1.135, the number of incinerated items should be the number of items thrown into the fireplace in the cabin behind the main house. Items thrown into the woodchipper do not count.
+
+35 PIDs (as of v1.07)
+- Adrian Oscar: Eviscerated, Liquified
+- Alfred Marlow: Murdered, Decapitated, Sliced
+- Alice Parker: Murdered, Decapitated, Sliced
+- Andrew Palmer: Murdered, Thrown, Sliced, Stabbed, Slain
+- David Warner: Murdered, Sliced, Stabbed
+- D|ck Hallorann: Sliced
+- Edgar Watch: Murdered, Sliced, Ritualized
+- Edmond Crosby: Dragged, Murdered, Sliced, Impaled, Stabbed, Ritualized
+- Fred Turner: Murdered, Sliced, Stabbed
+- Greg Fairbanks: Eviscerated, Liquified
+- Heather Tierney: Murdered, Thrown, Sliced, Stabbed
+- Howard Larson: Murdered, Sliced, Stabbed
+- Jack Bacon: Dragged, Murdered, Sliced, Impaled, Stabbed, Ritualized
+- Jacob Stevens: Murdered, Decapitated, Sliced
+- James Nelson: Murdered, Thrown, Sliced, Stabbed, Impact
+- James Sunderland: Murdered, Thrown, Sliced, Impact (added in v1.07)
+- Jeanna Thompson: Sliced, Ritualized
+- Jennifer Crowly: Murdered, Sliced, Stabbed
+- Johhny Adams: Sliced, Ritualized
+- Kevin Taylor: Murdered, Decapitated, Sliced
+- Lara Shaw: Murdered, Sliced, Stabbed
+- Mark Bartram: Dragged, Murdered, Decapitated, Sliced, Stabbed
+- Mathew Robertson: Murdered, Sliced, Stabbed
+- Nancy Langenkamp: Murdered, Eviscerated, Liquified, Dismembered
+- Peter Carroll: Murdered, Thrown, Sliced, Stabbed, Impact
+- Rod Lane: Murdered, Sliced
+- Ron Brouwer (The Bullfrog): Murdered, Decapitated, Sliced, Stabbed
+- Rufus Turner: Murdered, Thrown, Sliced, Stabbed, Impact
+- Samantha Morgan: Dragged, Murdered, Sliced, Stabbed, Ritualized
+- Samuel Walters: Murdered, Sliced, Stabbed
+- Sarah Hayes: Dragged, Murdered, Decapitated, Sliced, Ritualized
+- Steve Christy: Murdered, Sliced, Stabbed
+- Tina Grey: Murdered, Sliced, Stabbed
+- Tony Peters: Dragged, Murdered, Decapitated, Sliced, Ritualized
+- Wendy Duvall: Murdered, Sliced, Stabbed
+
+Hydroponic Hell
+
+Incident Particulars: Aliens, Guns, Mutations, Military, Rituals, Deadly Flora
+
+Number of Dead Aliens: 4
+Number of Shell Casings: 85
+Number of Bullet Holes: 0
+
+9 Dead Employees
+- From incinerator room, exit to main greenhouse and turn right: Eviscerated, Thrown, Halved, Slain, Impact
+- [Dr. Oakendorf] From incinerator room, exit to main greenhouse and go past first set of flower beds, look left next to Datalog: Eviscerated, Dismembered, Halved, Slain
+
+Three chips lie in the center of the greenhouse, in the middle of an arranged circle of body parts and blood. Fortunately, all three have the same causes of death:
+- PID #1: [Dr. Wolffbaum] Dragged, Eviscerated, Decapitated, Dismembered, Halved, Slain, Ritualized
+- PID #2: Dragged, Eviscerated, Decapitated, Dismembered, Halved, Slain, Ritualized
+- PID #3: Dragged, Eviscerated, Decapitated, Dismembered, Halved, Slain, Ritualized
+- [Dr. Felix] Left corner of far room, next to metal post: Thrown, Slain, Impact
+- [Seamus Fergusson] Right corner of far room: Eviscerated, Dismembered, Halved, Sliced, Slain
+- Upper level, near elevator: Eviscerated, Halved, Sliced, Slain
+- [Giles Rothery] Upper level, walkway: Eviscerated, Decapitated, Dismembered, Halved, Sliced, Slain
+
+Incubation Emergency
+
+Incident Particulars: Aliens, Guns, Mutations, Deadly Flora
+v1.075 change: Military was replaced with Deadly Flora
+
+Number of Dead Aliens: 0
+Number of Shell Casings: 34
+Number of Bullet Holes: 28
+
+19 Dead Employees
+- Lower Level, at start point: Sliced, Slain
+- Lower Level, between start point and Slosh-o-Matic (next to Slosh-o-Matic): Dragged, Eviscerated, Halved, Sliced, Slain
+- [Dr. Bernard Marx] Lower level, Barrel Stacking Area: Sliced, Slain
+- Lower level, Barrel Stacking Area: Sliced, Slain
+(Both have the same causes of death)
+- Lower Level, from start point walk forward all the way until you hit the wall, turn left, in corner: Eviscerated, Halved, Sliced, Slain
+- [Mr. Thomas] Lower Level, wall opposite elevator door (man in blue suit): Decapitated, Sliced, Slain
+- Lower Level, just inside the door opposite the elevator: Eaten, Dragged, Eviscerated, Halved, Slain
+- Lower Level, from start point turn down left hallway, left side of hallway (next to Big Banger): Sliced, Slain
+- [Dr. Helmholtz Watson] Lower Level, from start point turn down left hallway, right side of hallway, amidst biomass: Eaten, Eviscerated, Dismembered, Slain
+- Lower Level, from start point turn left, end of hallway: Bitten, Dragged, Slain, Impact
+- Lower Level, short wall opposite Bin Dispenser: Thrown, Slain, Impact
+- Upper Level, just outside elevator: Slain
+- Upper Level, between incubation pods next to vendor: Thrown, Slain, Impact
+- Upper Level, room past vendor, left corner: Decapitated, Slain
+- Upper Level, room past vendor, left corner: Decapitated, Slain
+- Upper Level, room past vendor, left corner: Decapitated, Slain
+(All three have the same causes of death)
+- [Dr. Lenina Crowne] Upper Level, room past vendor, against wall amidst biomass: Eaten, Eviscerated, Dismembered, Slain
+- Upper Level, room past vendor, left side of biomass: Eaten, Eviscerated, Dismembered, Halved, Slain
+- Upper Level, room past vendor, nearest center point of biomass: Eaten, Eviscerated, Dismembered, Slain
+
+Overgrowth
+
+Incident Particulars: Aliens, Guns, Military, Rituals
+
+Number of Dead Aliens: 0
+Number of Shell Casings: 36
+Number of Bullet Holes: 56
+
+19 Dead Employees
+- On ground near Janitor's Trunk: Shot, Eviscerated, Dismembered, Halved, Sliced, Slain
+- [Blain Ventura] Start area, in corner of barrel-stacking area, at base of blood streak you need J-Harm to clean: Dragged, Eviscerated, Slain
+- In the wooded area next to the Janitor's Trunk: Sliced, Slain, Ritualized, Other
+- Next to Vendor: Thrown, Slain, Impact
+- [Carl Dillon] To the left as you exit the main tunnel from the start point to the woods: Dragged, Eviscerated, Halved, Sliced, Slain
+- Just before Slosh-o-Matic, on main path (as you travel from the start area to the incinerator): Shot, Eviscerated, Thrown, Dismembered, Halved, Sliced, Slain
+- Between Slosh-o-Matic and bin dispenser, on main path: Eviscerated, Thrown, Decapitated, Dismembered, Halved, Sliced, Slain
+
+Next is a group of 5 PIDs in the woods, along the outer rock wall, all lying close together. If you stand with your back to the rocks, facing the bin dispenser, three are in an outer arc, and two are immediately next to each other, slightly closer to the bin dispenser.
+- Outer arc, furthest left: Sliced, Slain, Ritualized, Other
+- Outer arc, middle: Sliced, Slain, Ritualized, Other
+- [Jim Hopper] Outer arc, furthest right: Sliced, Slain, Ritualized, Other
+- Left of two that are next to each other: Eviscerated, Decapitated, Slain, Ritualized
+- Right of two that are next to each other: Eviscerated, Decapitated, Slain, Ritualized
+- [Billy Landham] Just before the steps up to the incinerator area, on the right: Slain
+- Between incinerator and Punch-o-Matic, on ground, furthest from incinerator: Sliced, Slain
+- Between incinerator and Punch-o-Matic, on ground, closer to incinerator than the one listed above: Shot, Eviscerated, Decapitated, Dismembered, Halved, Slain
+- Between incinerator and Punch-o-Matic, in alcove: Shot, Eviscerated, Dismembered, Halved, Slain
+- In the wooded area in the center of the incinerator area: Sliced, Slain, Ritualized, Other
+- [Shane Hawkins] Incinerator area, down steps to enclosed forest area (not the main path, but the stairs at the opposite end from the incinerator) -- corpse in green suit at outside corner: Sliced, Slain
+- Incinerator area, down steps to enclosed forest area (not the main path, but the stairs at the opposite end from the incinerator) -- skinless corpse at the end of the area: Sliced, Slain, Ritualized, Other
+
+Paintenance Tunnels
+
+Incident Particulars: Aliens, Guns, Mutations, Military, Deadly Fauna
+
+Number of Dead Aliens: 4
+Number of Shell Casings: 92
+Number of Bullet Holes: 52
+
+8 Dead Employees
+- Bin dispenser room: Eviscerated, Slain
+- [George Seaman] Tunnel from bin dispenser room to main intersection (where Janitor's Trunk is): Eviscerated, Thrown, Dismembered, Halved, Sliced, Slain, Impact
+- Hallway from main intersection to Vendor room, closer to main intersection: Eviscerated, Decapitated, Dismembered, Halved, Sliced, Slain
+- Hallway from main intersection to Vendor room, closer to Vendor room: Eviscerated, Dismembered, Halved, Sliced, Slain
+- In corner of room/hallway with Slosh-o-Matic: Dragged, Decapitated, Dismembered, Halved, Slain
+- [Dr. Rekk, Tim] Next to Slosh-o-Matic: Eviscerated, Thrown, Dismembered, Halved, Slain, Impact
+- Corner of hallway between incinerator and barrel-stacking area, PID on right (closest to sealed door): Eviscerated, Dismembered, Halved, Slain
+- [Keel Ovaar] Corner of hallway between incinerator and barrel-stacking area, PID on left: Eviscerated, Dismembered, Halved, Slain
+
+Penumbra
+
+Incident Particulars: Aliens, Rituals, Deadly Fauna, Other
+
+Number of Dead Aliens: 0
+Number of Shell Casings: 0
+Number of Bullet Holes: 0
+
+26 Dead Employees
+
+Notes:
+- All causes of death contain "Sliced" and "Slain". Most contain other causes as well, but all contain those 2.
+- Non-randomized PIDs:
+- Dr. Richard Riddick: Dragged, Sliced, Slain, Ritualized
+- Dr. John Ezekiel: Dragged, Eviscerated, Halved, Sliced, Slain
+- Dr. Adrian Gloom: Sliced, Slain
+- Dr. Carolyn Fry: Dragged, Sliced, Slain, Ritualized
+- Dr. Sharon Montgomery: Dragged, Sliced, Slain
+- Dr. William Johns: Eviscerated, Decapitated, Dismembered, Sliced, Slain
+- Dr. Imam al Walid: Sliced, Slain
+
+Full List: courtesy of 🅳🅸🄞🅽 (aka Dion)
+- [Dr. John Ezekiel] Center of barrel stacking area, opposite side to bucket dispenser: Dragged, Eviscerated, Halved, Sliced, Slain.
+- Barrel stacking room, lower floor directly below bucket dispenser: Sliced, Slain.
+- Through doorway near bin dispenser, in corner on left at the end: Eviscerated, Decapitated, Dismembered, Halved, Sliced, Slain.
+- Room with cave entrance and large ramp down to gate, in corner at top of ramp: Eviscerated, Decapitated, Dismembered, Halved, Sliced, Slain.
+- [Dr. Sharon Montgomery] Room with cave entrance and large ramp down to gate, at bottom of ramp: Dragged, Sliced, Slain.
+- [Dr. William Johns] First corpse encountered in tunnel from bucket / bin dispenser room to incinerator room: Eviscerated, Decapitated, Dismembered, Sliced, Slain.
+- Second corpse encountered in tunnel from bucket / bin dispenser room to incinerator room: Dragged, Sliced, Slain.
+- [Dr. Imam al Walid] Incinerator room, in corner of shipping containers opposite incinerator: Sliced, Slain.
+- On the other side of shipping containers from previous PID, hidden in far corner: Dragged, Eviscerated, Dismembered, Halved, Sliced, Slain.
+- Just up the stairs next to previous PID: Eviscerated, Dismembered, Halved, Sliced, Slain.
+- Incinerator room, against wall next to vendor: Sliced, Slain.
+- Incinerator room, to the right of cave entrance closest to pit monster: Eviscerated, Decapitated, Dismembered, Halved, Sliced, Slain.
+- [Dr. Adrian Gloom] Just inside cave entrance from incinerator room: Sliced, Slain.
+
+Group of 7 PIDs in the dead-end side tunnel with bodies hanging from ceiling
+- All of them are Dragged, Sliced, Slain, Ritualized.
+- Two of them aren't randomly named: Dr. Richard Riddick & Dr. Carolyn Fry.
+- Dragged, Sliced, Slain, Ritualized.
+- Dragged, Sliced, Slain, Ritualized.
+- Dragged, Sliced, Slain, Ritualized.
+- Dragged, Sliced, Slain, Ritualized.
+- Dragged, Sliced, Slain, Ritualized.
+- Dragged, Sliced, Slain, Ritualized.
+- Dragged, Sliced, Slain, Ritualized.
+- Just outside tunnel with bodies hanging from ceiling: Sliced, Slain.
+- Continue from previous PID, towards dead-end with tentacles: Eviscerated, Dismembered, Halved, Sliced, Slain.
+- Caves, dead end tunnel full of tentacles: Eviscerated, Dismembered, Halved, Sliced, Slain.
+
+Group of 3 PIDs in the caves at the T-junction full of equipment and TNT
+- Corpse on the right, closest to dead end and large spotlight: Dragged, Eviscerated, Decapitated, Dismembered, Halved, Sliced, Slain.
+- Corpse in the middle, against wall between the 2 actual tunnels, next to piece of TNT: Sliced, Slain.
+- Corpse on the left, next to 2 round crates, opposite to spotlight: Eviscerated, Dismembered, Halved, Sliced, Slain.
+
+Pestilent Penitentiary
+
+Incident Particulars: Aliens, Chemicals, Deadly Fauna
+
+Number of Dead Aliens: 16
+Number of Shell Casings: 0
+Number of Bullet Holes: 0
+
+27 Dead Prisoners
+- Prisoner 093: Eviscerated, Decapitated, Halved, Sliced, Slain
+- Prisoner 107: Eviscerated, Dismembered, Sliced, Slain
+- Prisoner 203: Sliced, Slain
+- Prisoner 208: Decapitated, Sliced, Slain
+- Prisoner 254: Decapitated, Sliced, Slain
+- Prisoner 281: Dragged, Dismembered, Sliced, Slain
+- Prisoner 331: Eviscerated, Halved, Sliced, Slain
+- Prisoner 381: Eviscerated, Halved, Sliced, Slain
+- Prisoner 404 not found: Sliced, Slain
+- Prisoner 420: Sliced, Slain
+- Prisoner 447: Decapitated, Sliced, Slain
+- Prisoner 472: Eviscerated, Thrown, Decapitated, Dismembered, Halved, Sliced, Slain, Impact
+- Prisoner 484: Dragged, Eviscerated, Decapitated, Halved, Sliced, Slain
+- Prisoner 526: Sliced, Slain
+- Prisoner 575: Dismembered, Sliced, Slain
+- Prisoner 607: Eviscerated, Decapitated, Dismembered, Halved, Sliced, Slain
+- Prisoner 622: Dismembered, Sliced, Slain
+- Prisoner 639: Decapitated, Sliced, Slain
+- Prisoner 666: Dragged, Eviscerated, Decapitated, Halved, Sliced, Slain
+- Prisoner 726: Dragged, Eviscerated, Decapitated, Halved, Sliced, Slain
+- Prisoner 792: Eviscerated, Decapitated, Halved, Sliced, Slain
+- Prisoner 827: Sliced, Slain
+- Prisoner 849: Decapitated, Sliced, Slain
+- Prisoner 853: Sliced, Slain
+- Prisoner 883: Sliced, Slain
+- Prisoner 902: Eviscerated, Halved, Sliced, Slain
+- Prisoner 912: Sliced, Slain
+
+Revolutionary Robotics
+
+Incident Particulars: Guns, AI, Military, Explosives
+
+Number of Dead Aliens: 0
+Number of Shell Casings: 178
+Number of Bullet Holes: 210
+
+Note that the game does not count any shell casings or bullet holes created after the start of the level (by triggering the Spartan guns).
+
+34 Dead Employees
+- Lower level starting room (with Janitor Trunk), left of sealed door: Shot, Slain
+- Lower level starting room (with Janitor Trunk), right of sealed door: Shot, Decapitated, Slain
+- Lower level starting room (with Janitor Trunk), just inside blue force field to rest of level: Shot, Dismembered, Slain
+- Lower level reception room, orange sofa next to stairwell to upper level: Shot, Slain
+- Lower level, group of 3 reception sofas, PID on orange sofa: Shot, Decapitated, Slain
+- Lower level, group of 3 reception sofas, PID on blue table: Shot, Dismembered, Slain
+- Lower level, behind reception desk, PID on left: Shot, Slain
+- Lower level, behind reception desk, PID on right: Shot, Dismembered, Slain
+- Lower level, between reception desk and First Aid Kit on wall: Shot, Dismembered, Slain
+- Lower level, bottom of dual staircases to incinerator room, left side (while looking upstairs): Shot, Dismembered, Slain
+- Lower level, bottom of dual staircases to incinerator room, right side (while looking upstairs): Shot, Slain
+- Lower level hallway, corner between reception and conference room: Shot, Slain
+- [Mr. Kernel Ifrit] Lower level conference room, on table: Shot, Dismembered, Slain
+- [Mr. Parker] Lower level conference room, on floor on left side of table (when entering room): Shot, Dismembered, Slain
+- [Mr. Kinney] Lower level conference room, below table with model of city on it: Shot, Slain
+- [Mr. White] Lower Level conference room, far end: Shot, Decapitated, Slain
+- Lower level hallway between bathroom and conference room, next to robot debris: Shot, Decapitated, Slain
+- Lower level bathroom sink: Shot, Slain
+- [John Spartan] Lower Level bathroom stall: Shot, Dismembered, Slain
+- Lower level, hallway just outside bathroom door: Shot, Slain
+- Lower Level, stairwell just outside bathroom, bottom of stairs: Shot, Decapitated, Dismembered, Halved, Slain
+- Upper level, ledge between dual staircases, outside of incinerator room: Shot, Slain
+- Upper level, hallway from incinerator room to dual staircases, PID on left (while facing incinerator): Shot, Halved, Slain
+- Upper level, hallway from incinerator room to dual staircases, PID on right (while facing incinerator): Shot, Slain
+- [Grasse Kracher] Upper Level display room, next to bin dispenser: Shot, Blown Up, Eviscerated, Dismembered, Halved, Slain
+- Upper level display room, man in business suit between bin dispenser and hallway to incinerator room: Shot, Decapitated, Slain
+- Upper level display room, next to the "Falcon III" robot (person in white): Shot, Blown Up, Eviscerated, Dismembered, Halved, Slain
+- Upper level display room, next to the "D-3 Droid" pedestel (person in black covered in red blood): Shot, Blown Up, Eviscerated, Decapitated, Dismembered, Halved, Slain
+- [Servoski Flange] Upper level display room, far corner on side with Punch-o-Matic: Eviscerated, Dismembered, Halved, Slain
+- Upper level display room, far corner on side with bin dispenser: Shot, Slain
+- Upper level, hallway between display room and incinerator room: Slain
+- [Nib Johnson] Upper level, hallway between incinerator room and locked security room: Shot, Slain
+- [Crank Patterson] Upper level security room, under desk on left: Shot, Eviscerated, Dismembered, Halved, Slain
+- Upper level security room, in far right corner: Shot, Decapitated, Slain
+
+Rust-Station East
+
+Incident Particulars: Aliens, Guns, Military
+
+Number of Dead Aliens: 0
+Number of Shell Casings: 84
+Number of Bullet Holes: 0
+
+7 Dead Employees
+- Central room with two raised platforms, facing hallway to stacking areas, it's on the left at the entrance to a small alcove: Eviscerated, Dismembered, Sliced, Slain
+- Central room with two raised platforms, on floor below big banger (corner of one of the raised platforms): Dragged, Eviscerated, Liquefied, Dismembered, Slain
+- Central room with raised platforms, on top of platform opposite platform with big banger: Eviscerated, Liquified, Dismembered, Stabbed, Slain
+- Hallway between central room and incinerator room: Eaten, Dragged, Eviscerated, Dismembered, Slain
+- Behind incinerator: Dragged, Eviscerated, Liquified, Slain
+- Hallway between room with two raised platforms and stacking areas: Eviscerated, Crushed, Liquefied, Dismembered, Slain, Impact
+- On upper pipe in room with stacking areas: Eaten, Dragged, Eviscerated, Dismembered, Slain
+
+Santa's Rampage
+
+Incident Particulars: Guns, Homocide, Explosives
+
+Number of Dead Aliens: 0
+Number of Shell Casings: 36
+Number of Bullet Holes: 0
+
+33 Dead Elves
+
+Note: The names of PIDs in this level are not randomized. However, if loading a saved game through the standalone version, a bug causes the names to become randomized. So, if you've encountered this bug, skip below to the list that describes PIDs by location. Otherwise, you can use the list sorted by name.
+
+Sorted by Name
+- Catchy Littlearm: Shot, Murdered
+- Crinkly Coinpurse: Shot, Murdered
+- Figgy Faffler: Murdered, Halved, Sliced
+- Happy Stickles: Murdered, Stabbed
+- Impy Tinytoes: Murdered, Stabbed
+- Itchy Fritzpazzle: Murdered, Halved, Sliced, Ritualized
+- Jig Dinklebell: Shot, Murdered
+- Little Tinkles: Murdered, Decapitated, Dismembered, Sliced, Ritualized
+- Nappie Funpants: Blown Up, Murdered, Halved
+- Penny Bigears: Murdered, Impaled, Stabbed, Ritualized
+- Perkin Snotsalot: Murdered, Decapitated, Dismembered, Sliced
+- Piny Stockings: Blown Up, Murdered, Decapitated, Dismembered, Impaled
+- Pixie Janglefeet: Shot, Murdered, Halved
+- Sappy Littleton: Murdered, Thrown, Stabbed, Impact
+- Scampy Longnose: Shot, Murdered, Thrown, Halved
+- Scratchy Sackvest: Murdered, Decapitated, Dismembered, Sliced, Impaled, Stabbed, Ritualized
+- Shorty Tickler: Shot, Murdered
+- Silky Jingles: Blown Up, Murdered, Decapitated, Dismembered
+- Snarky Tickles: Shot, Murdered
+- Snowy Stuffles: Murdered, Halved, Sliced, Impaled, Ritualized
+- Sticky Honeytoes: Shot, Dragged, Murdered
+- Stinky Smiddlefeet: Shot, Murdered
+- Stokey Piddlefinger: Murdered, Halved, Impaled, Stabbed, Ritualized
+- Stumpy Patchfoot: Shot, Murdered
+- Tall Longfinger: Murdered, Stabbed, Ritualized
+- Tanky Twofeet: Shot, Murdered
+- Trixy Pinehat: Shot, Murdered
+- Waxy Bigfist: Shot, Murdered
+- Weepy Sockfoot: Murdered, Stabbed, Ritualized
+- Whimsical Tinytoes: Murdered, Decapitated, Dismembered, Sliced, Ritualized
+- Whiny Whimper: Shot, Murdered
+- Wimpy Wiggle: Shot, Murdered
+- Winkle Snuffles: Murdered, Decapitated, Dismembered, Sliced, Stabbed
+
+Described by Location
+- Entrance to house (start area), right: Shot, Murdered
+- Entrance to house (start area), middle: Murdered, Decapitated, Dismembered, Sliced, Stabbed
+- Entrance to house (start area), left: Shot, Murdered
+- Between Janitor's Trunk and gift table (near bin dispenser): Murdered, Halved, Impaled, Stabbed, Ritualized
+- Furthest in corner next to bin dispenser: Murdered, Decapitated, Dismembered, Sliced
+- Not as far in corner next to bin dispenser: Murdered, Stabbed
+- In front of fireplace: Murdered, Thrown, Stabbed, Impact
+- Between fireplace and hole in wall, on red rug: Shot, Murdered
+- On gift table, next to blown-up hole in wall: Murdered, Stabbed
+- At blown-up hole in wall, closer to Janitor's Trunk: Blown Up, Murdered, Halved
+- At blown-up hole in wall, closer to hole in wall than Janitor's Trunk: Blown Up, Murdered, Decapitated, Dismembered
+(10 & 11 are difficult to tell apart... they seem to be in the first room in the editor, and in Room #2 in-game.)
+- Directly in front of Slosh-o-Matic: Murdered, Halved, Sliced
+- Corner behind Slosh-o-Matic: Shot, Murdered
+- Between Slosh-o-Matic and office door, closer to Slosh-o-Matic: Shot, Murdered
+- Between Slosh-o-Matic and office door, closer to office door: Murdered, Halved, Sliced, Ritualized
+- Table between fireplace and office: Shot, Murdered
+- Office floor: Murdered, Impaled, Stabbed, Ritualized
+- Bottom of stairs to attic: Shot, Dragged, Murdered
+- Landing of stairwell to attic: Murdered, Decapitated, Dismembered, Sliced, Impaled, Stabbed, Ritualized
+- Attic table: Shot, Murdered, Thrown, Halved
+- Corner of attic, next to table: Shot, Murdered
+- Attic floor, on side where Slosh-o-Matic is: Shot, Murdered
+
+Three under the attic floorboards, if you stand facing the slanted ceiling with the gift tables on your right:
+- Left: Murdered, Stabbed, Ritualized
+- Middle: Murdered, Decapitated, Dismembered, Sliced, Ritualized
+- Right: Murdered, Stabbed, Ritualized
+(another case of the editor being different than in-game -- it seems I may have the right and middle causes of death switched...)
+- Room 2 (through hole in wall), on table: Blown Up, Murdered, Decapitated, Dismembered, Impaled
+- Floor on far side of Room 2, below body hanging in rafters: Shot, Murdered
+- On stairs to basement: Murdered, Halved, Sliced, Impaled, Ritualized
+- Bottom of stairs to basement: Shot, Murdered
+- Corner of basement, amidst orange rubber darts: Shot, Murdered
+- Next to bucket in basement: Murdered, Decapitated, Dismembered, Sliced, Ritualized
+- Far side of basement, on left: Shot, Murdered
+- Far side of basement, on right: Shot, Murdered, Halved
+
+Section 8
+
+Incident Particulars: Aliens, Guns, Military, Homocide
+
+Number of Dead Aliens: 1
+Number of Shell Casings: 51
+Number of Bullet Holes: 0
+
+5 Dead Employees
+- End of hallway with toxic gas: Shot, Murdered, Eviscerated, Thrown, Dismembered
+- Hallway between bin dispenser and Slosh-o-Matic: Shot, Dragged, Murdered, Eviscerated, Dismembered, Impact
+- Next to bin dispenser: Eaten, Dragged, Eviscerated, Dismembered, Slain
+- Incinerator room, in barrel stacking area: Eaten, Eviscerated, Decapitated, Dismembered, Halved, Slain
+- Incinerator room, in corner directly opposite incinerator: Eaten, Dragged, Eviscerated, Dismembered, Slain
+
+Shadow Warrior
+
+Incident Particulars: Guns, Homicide
+
+Number of Dead Aliens: 0
+Number of Shell Casings: 37
+Number of Bullet Holes: 0
+
+25 Dead Warriors
+
+The Short Version:
+All have the same causes of death: Murdered, Eviscerated, Dismembered, Halved, Sliced.
+Two have also been Decapitated: Kenji Niyamoto and Shoji Nakamura.
+
+The Long Version:
+- Aoto Fujita: Murdered, Eviscerated, Dismembered, Halved, Sliced
+- Daiki Sakamoto: Murdered, Eviscerated, Dismembered, Halved, Sliced
+- Hinata Yamaguchi: Murdered, Eviscerated, Dismembered, Halved, Sliced
+- Hiroto Fujimoto: Murdered, Eviscerated, Dismembered, Halved, Sliced
+- Kai Watanbe: Murdered, Eviscerated, Dismembered, Halved, Sliced
+- Kamurai Nanjosan: Murdered, Eviscerated, Dismembered, Halved, Sliced
+- Kenji Niyamoto: Murdered, Eviscerated, Decapitated, Dismembered, Halved, Sliced
+- Koki Miyazaki: Murdered, Eviscerated, Dismembered, Halved, Sliced
+- Kosei Tanaka: Murdered, Eviscerated, Dismembered, Halved, Sliced
+- Kota Murakami: Murdered, Eviscerated, Dismembered, Halved, Sliced
+- Minato Kobayashi: Murdered, Eviscerated, Dismembered, Halved, Sliced
+- Ren Nakagawa: Murdered, Eviscerated, Dismembered, Halved, Sliced
+- Riku Shimizu: Murdered, Eviscerated, Dismembered, Halved, Sliced
+- Rikuto Nakajima: Murdered, Eviscerated, Dismembered, Halved, Sliced
+- Ryoto Nishimura: Murdered, Eviscerated, Dismembered, Halved, Sliced
+- Sansai Matsurai: Murdered, Eviscerated, Dismembered, Halved, Sliced
+- Shoji Nakamura: Murdered, Eviscerated, Decapitated, Dismembered, Halved, Sliced
+- Shoma Fukuda: Murdered, Eviscerated, Dismembered, Halved, Sliced
+- Soma Kondo: Murdered, Eviscerated, Dismembered, Halved, Sliced
+- Soshi Takahashi: Murdered, Eviscerated, Dismembered, Halved, Sliced
+- Taiga Kimura: Murdered, Eviscerated, Dismembered, Halved, Sliced
+- Takeru Saito: Murdered, Eviscerated, Dismembered, Halved, Sliced
+- Tatsuki Kinoshita: Murdered, Eviscerated, Dismembered, Halved, Sliced
+- Yuki Yoshida: Murdered, Eviscerated, Dismembered, Halved, Sliced
+- Yusei Ogawa: Murdered, Eviscerated, Dismembered, Halved, Sliced
+
+Splatter Station
+
+Incident Particulars: Aliens, Guns, Military
+
+Number of Dead Aliens: 0
+Number of Shell Casings: 88
+Number of Bullet Holes: 19
+
+8 Dead Employees
+- In barrel stacking area: Dragged, Eviscerated, Thrown, Dismembered, Slain
+- Next to bin dispenser: Eviscerated, Dismembered, Slain
+- First corpse encountered in hallway from starting area (with bin dispenser) towards the rest of the level: Eviscerated, Dismembered, Sliced, Slain
+- Down single hallway with copper floors: Eviscerated, Decapitated, Dismembered, Halved, Slain
+- Down hallway with viscera on top of pipe: Eviscerated, Dismembered, Slain
+- In corner of main hallway, between branching hallways and incincerator: Eaten, Dragged, Eviscerated, Decapitated, Dismembered, Halved, Slain
+- Opposite incinerator, in dark corner (on side with J-Harm): Eviscerated, Thrown, Dismembered, Slain
+- Behind incinerator, in alcove: Dragged, Eviscerated, Thrown, Decapitated, Dismembered, Halved, Slain, Impact
+
+The Vulcan Affair
+
+Incident Particulars: Guns, Homicide, Explosives
+
+Number of Dead Aliens: 0
+Number of Shell Casings: 330
+Number of Bullet Holes: 219
+
+The number of incinerated items will always be 0.
+There are no PIDs in The Vulcan Affair.
+
+Unearthly Excavation
+
+Incident Particulars: Guns, Corruption, Military, Enigmatic Forces, Rituals, Deadly Fauna, Homocide, Suicide
+
+Number of Dead Aliens: 0
+Number of Shell Casings: 99
+Number of Bullet Holes: 85
+
+30 Dead Employees
+- Start area, corner, nearer to start area: Murdered, Decapitated, Dismembered, Halved, Stricken
+- [Mr.Frank Weasel] Start area, corner, closer to corner: Murdered, Stricken
+- Bottom of steps from start area to tooth pit #1: Murdered
+- Corner of room with tooth pit #1, behind shelving: Murdered, Eviscerated, Decapitated, Dismembered, Halved
+- Between tooth pit #1 and security gate, immediately next to tooth pit: Eaten, Decapitated, Stricken
+- About halfway between tooth pit #1 and security gate: Murdered, Eviscerated, Stricken
+- On steps to security gate, next to Slosh-o-Matic: Murdered, Eviscerated, Decapitated, Dismembered, Halved
+- [Mr.Bud Gleemer] Standing with back to Slosh-o-Matic, tooth pit to left, and security gate to right, this PID is in the corner in front of you: Murdered, Eviscerated, Decapitated, Dismembered, Halved, Stricken
+- Between security gate and Vendor, just behind metal post (first PID encountered) as you walk from gate to Vendor: Murdered, Eviscerated, Halved, Sliced
+
+Three PIDs in a group in the T-intersection near the Vendor, against the corner where you turn to go to tooth pit #2 (on the left as you walk from the security gate):
+- PID on left as you face tooth pit: Murdered, Eviscerated, Decapitated, Dismembered, Halved, Stricken, Ritualized
+- [Mr. Stout Johnson] PID in middle as you face tooth pit: Murdered, Eviscerated, Decapitated, Dismembered, Halved, Stricken, Ritualized
+- PID on right as you face tooth pit: Murdered, Eviscerated, Dismembered, Halved, Stricken, Ritualized
+- [Mr.Wilfred Dickons] Between security gate and Vendor, along right wall as you walk from security gate: Murdered, Dismembered, Halved, Stricken, Sliced
+- In corner next to Vendor: Shot, Murdered
+- T-Intersection near Vendor, at start of red metal plates on ground (while walking from Vendor to bin dispenser): Eaten, Dragged
+- [Mr.Issac Barker] To the left of tooth pit #2 (as you walk from Vendor intersection to incinerator room), next to a large vertical pipe, just past the end of the square red metal plates on the ground: Murdered, Eviscerated
+- [Dr. Mercero] Bottom of steps to incinerator room: Shot, Murdered, Eviscerated, Stricken
+- Bottom of steps to incinerator room, close to PID listed above; this one is closer to the tooth pit: Murdered, Eviscerated, Decapitated, Dismembered, Halved
+- Top of steps to incinerator room, on right as you walk up steps: Shot, Murdered, Eviscerated, Dismembered, Halved, Stricken
+- Top of steps to incinerator room, on left as you walk up steps: Shot, Murdered, Eviscerated, Decapitated, Dismembered, Halved, Stricken
+- Incinerator room, to left of Punch-o-Matic: Murdered, Eviscerated, Dismembered, Halved, Stricken, Sliced
+- Just inside locked gate that leads to altar: Murdered, Eviscerated, Decapitated, Dismembered, Halved, Sliced
+- About halfway through tunnel from tooth pit #2 to room just before altar, on right: Murdered, Eviscerated, Thrown, Dismembered, Halved, Stricken, Sliced, Impact
+- Room just before altar, at end of railcar tracks, to right of First Aid Kit: Shot, Murdered, Decapitated, Dismembered, Halved, Stricken
+- Room just before altar, at end of railcar tracks on left: Shot, Murdered, Eviscerated, Dismembered, Halved, Stricken
+- Room just before altar, at end of railcar tracks on left, just past PID listed above (as you walk from tracks to altar): Shot, Murdered, Eviscerated, Decapitated, Dismembered, Halved, Stricken
+- Room before altar, base of metal post next to yellow crates, Datalog, and Laser Welder, just before tooth pit: Murdered, Halved, Impaled, Stabbed
+- [Mrs. Mildred Athalax] Room just before altar, next to tooth pit: Eaten, Eviscerated, Dismembered, Halved
+- 2nd closest to altar, on red hexagonal metal plates on ground: Dragged, Murdered, Eviscerated, Halved, Stricken
+- [Dr. Frankenwurst] Next to altar: Murdered, Eviscerated, Decapitated, Dismembered, Halved, Stricken, Sliced
+
+Unrefinery
+
+Incident Particulars: Aliens, Guns, Chemicals
+
+Number of Dead Aliens: 9
+Number of Shell Casings: 62
+Number of Bullet Holes: 56
+
+8 Dead Employees
+- [Ferret Faucet] Hallway with Janitor Trunk: Eviscerated, Dismembered, Halved, Slain
+- Hallway between Punch-o-Matic and incinerator room: Eviscerated, Decapitated, Dismembered, Halved, Slain
+- Corner next to Vendor: Bitten, Eviscerated, Decapitated, Dismembered, Halved, Sliced, Slain
+- Bottom of stairs on crate-stacking side, closest to stairs: Eviscerated, Slain, Impact
+- Bottom of stairs on crate-stacking side, just past the one listed above: Eviscerated, Sliced, Slain
+- [Lloyd Lloydson] Lower level, far end (below the blood that requires the J-Harm to clean): Dragged, Eviscerated, Dismembered, Halved, Sliced, Slain, Impact
+- [Geld Grubber] Lower level, next to wall below staircase on incinerator side: Eviscerated, Sliced, Slain, Impact
+- Lower level, between staircases: Eviscerated, Decapitated, Dismembered, Halved, Sliced, Slain, Impact
+
+Uprinsing
+
+Incident Particulars: Guns, AI, Explosives
+
+Number of Dead Aliens: 0
+Number of Shell Casings: 135
+Number of Bullet Holes: 186
+
+28 Dead Employees
+
+The Short Version:
+All have been Shot & Slain except for 4 employees:
+- Jake Krakowski: Blown Up, Eviscerated, Decapitated, Dismembered, Halved, Slain
+- Patrick West: Crushed, Slain
+- Roger Wilco: Crushed, Slain
+- Thomas Tanker: Shot, Dragged, Slain, Impact
+
+The Long Version:
+- Amy Daniels: Shot, Slain
+- Andrew Black: Shot, Slain
+- Barbara Lothe: Shot, Slain
+- David Turner: Shot, Slain
+- Eve Runford: Shot, Slain
+- Ingrid West: Shot, Slain
+- Jack Jones: Shot, Slain
+- Jake Krakowski: Blown Up, Eviscerated, Decapitated, Dismembered, Halved, Slain
+- James Waxler: Shot, Slain
+- Jane Doue: Shot, Slain
+- Joe Soap: Shot, Slain
+- John Smith: Shot, Slain
+- Jonathan Etlan: Shot, Slain
+- Judy Lawson: Shot, Slain
+- Kate Goodrich: Shot, Slain
+- Max Cornwell: Shot, Slain
+- Mrs. Ruth Fielder: Shot, Slain
+- Ophelia Santorum: Shot, Slain
+- Patrick West: Crushed, Slain
+- Peter Jackson: Shot, Slain
+- Roger Wilco: Crushed, Slain
+- Samantha Thompson: Shot, Slain
+- Sarah Weeler: Shot, Slain
+- Seymour Skinner: Shot, Slain
+- Steve Orwell: Shot, Slain
+- Susan Smith: Shot, Slain
+- Thomas Tanker: Shot, Dragged, Slain, Impact
+- Vivian Cornwell: Shot, Slain
+
+Waste Disposal
+
+Incident Particulars: Aliens, Guns, Mutations, Military
+
+Number of Dead Aliens: 11
+Number of Shell Casings: 74
+Number of Bullet Holes: 37
+
+9 Dead Employees
+- Next to incinerator: Eviscerated, Thrown, Decapitated, Dismembered, Sliced, Slain, Halved, Impact
+- Corner of room, opposite incinerator: Eviscerated, Dismembered, Sliced, Slain, Halved
+- On metal platform above crate-stacking area: Eviscerated, Decapitated, Dismembered, Slain, Halved
+- In side tunnel next to Punch-o-Matic: Eviscerated, Slain, Halved
+- In side tunnel opposite Punch-o-Matic, closer to entrance: Eviscerated, Dismembered, Slain, Halved
+- [Gonorio Aldea] In side tunnel opposite Punch-o-Matic, at end of tunnel: Dragged, Eviscerated, Dismembered, Slain, Halved
+- Up stairs in large area near start point, next to barrel-stacking area: Dragged, Eviscerated, Dismembered, Slain, Halved
+- Up stairs in large area near start point, hallway to right of barrel-stacking area, PID on left: Dragged, Eviscerated, Dismembered, Slain, Halved
+- Up stairs in large area near start point, hallway to right of barrel-stacking area, PID on right: Dragged, Eviscerated, Decapitated, Dismembered, Slain, Halved
+
+Zero-G Therapy
+
+Incident Particulars: Aliens, Guns, Military, Environmental Hazards
+
+Number of Dead Aliens: 0
+Number of Shell Casings: 47
+Number of Bullet Holes: 0
+
+4 Dead Employees
+- Middle of room, opposite bin dispenser: Eviscerated, Crushed, Liquified, Slain, Impact
+- Next to bin dispenser: Dragged, Eviscerated, Thrown, Liquified, Slain, Impact
+- On stairs: Dragged, Liquified, Slain
+- Next to stairs: Liquified, Slain, Impact
+
+275 Comments
+
+< >
+
+cooploop9206
+
+25 Apr, 2025 @ 6:58pm
+
+Do you know how we would find the number of incinerated bodies on mac?
+
+Akhlys
+
+6 Apr, 2025 @ 9:18am
+
+Inspired by your number of incinerated items/deathbitfield info, I made a save file parser: https://double-helix.industries/applications/VCDIncidentReporter/
+contains the incinerated items, bullet casings, bullet holes and the death causes
+
+Submitnoexcuse
+
+22 Mar, 2025 @ 12:12pm
+
+I haven't looked through all of the comments but here is an easy DeathBitField Calculator:
+
+Google Sheet Link [docs.google.com]
+
+You'll need to make a copy to use and make a custom script with this to be able to convert the decimal to binary properly:
+
+function BIGDEC2BIN(decimal) {
+return BigInt(decimal).toString(2).padStart(24, 0)
+}
+
+iF3lixDE
+
+18 Feb, 2025 @ 3:42pm
+
+@Oran In Athena's Wrath you have to guess that there were 4 dead aliens by noticing the 4 large spatters of alien blood on the map.
+
+The first is directly to your right when you enter the map. The second is further along infront of the stairs on the ground, the third is up the stairs to the left in the corner (and on the ceiling). And the fourth is at the other end of the map on the far wall.
+
+Oran
+
+18 Feb, 2025 @ 9:35am
+
+Hi, where are the "4 dead aliens" in Athena's Wrath?
+
+poopyroom
+
+18 Oct, 2024 @ 3:22pm
+
+I honestly feel like this would be sooo much more clear with photos, but feel free to take your time doing that, if you even want to.
+I could probably even supply some, if needed.
+
+margotbean [author]
+
+11 Aug, 2024 @ 4:23pm
+
+Did you search the wiki for a page called "Stacking Areas"? It will answer all your questions (and more, probably) ;)
+
+Alexis The Pangolin
+
+11 Aug, 2024 @ 2:01am
+
+i shouldve asked earlier cause i cannot find the answer but are stacking zones color coded for a reason cause weve got green and yellow crate zones
+
+Alexis The Pangolin
+
+10 Aug, 2024 @ 11:32pm
+
+thank you it is helpful that is going to be a bit rough to redo some of these maps *cough cough* underground lab took 12h *cough cough*
+
+margotbean [author]
+
+10 Aug, 2024 @ 10:51pm
+
+There is a list of causes of death with explanations from the devs on the wiki: https://viscera-cleanup-detail.fandom.com/wiki/Punchomatic#Cause_of_Death:_Definitions
+
+For workshop maps, I open the map in the level editor. Incident Particulars & number of dead aliens are listed under "World Properties" ("My Map Info" section). For individual causes of death, view the "Scene" tab (or View > Browser Windows > Scene), then in the "Filter Type" box, find "VCDebris_EmployeeChip". All PIDs will be listed, along with names (if they are specified, they are random if not) and causes of death.
+
+Shell Casings, Bullet Holes, & Number of incinerated items have to be found in a save file.
+
+Hope this helps!
+
+< >
+
+Share to your Steam activity feed
+
+You need to sign in or create an account to do that.
+
+Sign In Create an Account Cancel

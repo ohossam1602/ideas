@@ -1,0 +1,51 @@
+ADDRESS: https://api.steampowered.com/IUserReviewsService/GetAppReviews/v1/?input_json=%7B%22appid%22%3A3690030%2C%22filter%22%3A0%2C%22languages%22%3A%5B%22all%22%5D%2C%22day_range%22%3A0%2C%22review_type%22%3A0%2C%22purchase_type%22%3A1%2C%22num_per_page%22%3A1%2C%22cursor%22%3A%22%2A%22%7D
+READ ON: 2026-12-25
+
+{
+ "response": {
+  "query_summary": {
+   "num_reviews": 1,
+   "review_score": 8,
+   "review_score_desc": "Very Positive",
+   "total_positive": 2299,
+   "total_negative": 235,
+   "total_reviews": 2534
+  },
+  "reviews": [
+   {
+    "recommendationid": "224519145",
+    "author": {
+     "num_reviews": 135,
+     "playtime_forever": 431,
+     "playtime_last_two_weeks": 0,
+     "playtime_at_review": 431,
+     "last_played": 1777650657
+    },
+    "language": "english",
+    "review": "In short? An adorable, but tedious grindfest that's front-loaded with intriguing cutscenes that ultimately don't deliver on their promise.\n\nI was immediately intrigued by this game after playing the demo during a Steam Demo Fest. I liked the idea of running a gas station in this town full of mysteries. It felt like a gas station simulator by way of Twin Peaks or Eerie Indiana (anyone else grow up on THAT show?)\n\nUnfortunately, the game is INCREDIBLY front-loaded with intrigue, but turns into nothing more than a tedious grind. You're left running around the lot serving customers, very occasionally graced with NPC dialogue that seemingly moves the story forward, but most day-to-day actions are refilling stock, refueling gas, and performing mind-numbing, tedious mini-games.\n\nThere simply isn't enough story bait on the hook to justify this much grind. It's also incredibly unintuitive on what you need to do to progress. At one point, you open a secret bunker with a code that seems to want you to have 150 points total across two point systems. But it seems to want a specific combination of those two to fill two bars. Then you're running back and forth between the bunker and up top, changing your gas station layout to see what works and what doesn't and it's all such a dull, back and forth grind when it would have been simpler for the game to let you unlock and TELL you what actually needs to be done.\n\nFurther into the game, you unlock two areas, which gave me hope there'd be more to do or more places to visit. Unfortunately, once you unlock said areas, have a bit of dialogue with the area's respective NPC, there is nothing - NOTHING - else to do with it. It's a perfect example of what this game constantly does: tease you with new things, but then never actually delivering.\n\nI hate leaving a negative review because I WANTED to like The Last Gas Station. But it doesn't live up to the promise teased by the demo.\n\nIt's an endless string of chores and mystery teases and it's all just a tedious grind to get there.",
+    "timestamp_created": 1777651455,
+    "timestamp_updated": 1778289061,
+    "voted_up": false,
+    "votes_up": 104,
+    "votes_funny": 1,
+    "weighted_vote_score": 0.8662943243980408,
+    "comment_count": 3,
+    "steam_purchase": true,
+    "received_for_free": false,
+    "written_during_early_access": false,
+    "primarily_steam_deck": false,
+    "refunded": false,
+    "hardware": {
+     "os": "Windows 11",
+     "cpu_name": "AMD Ryzen 7 3700X 8-Core Processor             ",
+     "adapter_description": "NVIDIA GeForce RTX 2060",
+     "system_ram": "16316",
+     "vram_size": 5955
+    }
+   }
+  ],
+  "cursor": "AoMFQFSrJMAAAAAFP+u4rkAAAAB5vrzYBg==",
+  "day_range_used": 0,
+  "total_matching": 2534
+ }
+}

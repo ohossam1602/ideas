@@ -1,0 +1,45 @@
+ADDRESS: https://api.steampowered.com/IUserReviewsService/GetAppReviews/v1/?input_json=%7B%22appid%22%3A1388870%2C%22filter%22%3A0%2C%22languages%22%3A%5B%22all%22%5D%2C%22day_range%22%3A0%2C%22review_type%22%3A0%2C%22purchase_type%22%3A1%2C%22num_per_page%22%3A1%2C%22cursor%22%3A%22%2A%22%7D
+READ ON: 2026-12-25
+
+{
+ "response": {
+  "query_summary": {
+   "num_reviews": 1,
+   "review_score": 8,
+   "review_score_desc": "Very Positive",
+   "total_positive": 1692,
+   "total_negative": 418,
+   "total_reviews": 2110
+  },
+  "reviews": [
+   {
+    "recommendationid": "129106002",
+    "author": {
+     "num_reviews": 16,
+     "playtime_forever": 1738,
+     "playtime_last_two_weeks": 0,
+     "playtime_at_review": 1738,
+     "deck_playtime_at_review": 377,
+     "last_played": 1666641809
+    },
+    "language": "english",
+    "review": "I feel like i have to rate this negative just because of the DLC.  I bought this game with the understanding that the developers were going to continue adding cabinets.  Did not realize they were going to be paid DLC.  \n\nSmoke Em 3D & Penguin Push are in the original title screens and art.  Asking users to purchase mini-games that were assumed to be included is a bait and switch.  Do not support this game.\n\nKung Fury has been available elsewhere for years.  At this point they are asking users to purchase a storefront.  \n\nFor the content, and depth of these mini-games, they should have been included in the original purchase price.",
+    "timestamp_created": 1671813122,
+    "timestamp_updated": 1671813122,
+    "voted_up": false,
+    "votes_up": 351,
+    "votes_funny": 17,
+    "weighted_vote_score": 0.8489429354667664,
+    "comment_count": 0,
+    "steam_purchase": false,
+    "received_for_free": false,
+    "written_during_early_access": false,
+    "primarily_steam_deck": false,
+    "refunded": false
+   }
+  ],
+  "cursor": "AoMFQFTBWmAAAAAFP+sqioAAAAByhcDsAw==",
+  "day_range_used": 0,
+  "total_matching": 2110
+ }
+}

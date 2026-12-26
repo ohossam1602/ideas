@@ -1,0 +1,70 @@
+ADDRESS: https://store.steampowered.com/events/ajaxgetpartnereventspageable/?clan_accountid=0&appid=1149620&offset=74&count=1&l=english
+READ ON: 2026-12-25
+
+{
+ "events": [
+  {
+   "gid": "503964319779651597",
+   "clan_steamid": "103582791465284088",
+   "event_name": "Gas Station Simulator – RV Camp DLC is available now!🔥",
+   "event_type": 15,
+   "appid": 1149620,
+   "server_address": null,
+   "server_password": null,
+   "rtime32_start_time": 1759852800,
+   "rtime32_end_time": 1759858201,
+   "comment_count": 0,
+   "creator_steamid": "0",
+   "last_update_steamid": "0",
+   "event_notes": "see announcement body",
+   "jsondata": "{\"localized_subtitle\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_summary\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_title_image\":[\"04a2bfcebc409787b0ffa6d431e1dd76514506e0.png\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_capsule_image\":[\"50d18eb9b64d72374917638a514e051677c7294c.png\",\"dcf76a7964529a5d9508d6680bc8bc3eb58fe6f2.jpg\",\"1fac6a19b4ab15fd7189a1977745e48ae65b7155.jpg\",null,null,\"587340f807a1ccc8d347d84a98098032f07b434d.jpg\",null,null,\"53c65d35267c2f73b7f910fa224a965d5b833e1c.jpg\",null,null,null,\"c6eb9f82f908f069967cf12555c86cab900f3eed.jpg\",null,null,null,null,null,null,null,null,\"622b296a5442ed254a6e28c1e5f15f27ab41b003.jpg\",null,null,null,null,null,null,null,null,null],\"bSaleEnabled\":false,\"sale_show_creator\":false,\"sale_sections\":[],\"sale_browsemore_text\":\"\",\"sale_browsemore_url\":\"\",\"sale_browsemore_color\":\"\",\"sale_browsemore_bgcolor\":\"\",\"localized_sale_header\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_overlay\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_product_banner\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_product_mobile_banner\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_logo\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"sale_font\":\"\",\"sale_background_color\":\"\",\"sale_header_offset\":530,\"referenced_appids\":[],\"bBroadcastEnabled\":false,\"broadcastChatSetting\":\"hide\",\"default_broadcast_title\":\"#Broadcast_default_title_dev\",\"localized_broadcast_title\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_broadcast_left_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_broadcast_right_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"broadcast_whitelist\":[],\"bScheduleEnabled\":false,\"scheduleEntries\":[],\"library_spotlight\":true}",
+   "announcement_body": {
+    "gid": "503964319779651598",
+    "clanid": "35762680",
+    "posterid": "0",
+    "headline": "Gas Station Simulator – RV Camp DLC is available now!🔥",
+    "posttime": 1759852779,
+    "updatetime": 1759894389,
+    "body": "[h1][b]Hey, Gas Jockeys! ⛽[/b][/h1][p]The day has finally come – I’m thrilled to share that Gas Station Simulator – RV Camp DLC is available now!🔥We’ve come a long way up until this moment and that wouldn’t be possible without your feedback and constant support❤️‍🔥[/p][p]For now, let’s enjoy the launch trailer that we’ve prepared. The song is performed by Krakow-based band – [b]Taraban[/b], and you can find the song on their [url=\"https://www.youtube.com/@listentoTARABAN\"]YouTube channel[/url]. [/p][previewyoutube=\"61_47YljzPA;full\"][/previewyoutube][h2][b]RV Camp Release Patch[/b][/h2][p]Along with the RV Camp DLC release we also managed to fix some of the issues you folks have reported. You can check the full patch notes below for your reference. Rest assured, we'll be monitoring your comments in the upcoming days and will come up with a hotfix if it's needed. [/p][list][*][p]Fixed a bug causing a crash after finishing the marshal wands minigame at the Airstrip.[/p][/*][*][p]Fixed a bug with the Russian translation of the word “press.”[/p][/*][*][p]Fixed a bug where the Vainui Crab landmark description had an incorrect Turkish translation.[/p][/*][*][p]Fixed a bug with the Russian translation in Photo Mode.[/p][/*][*][p]Fixed a bug in the Junkyard objective text showing “Lend” instead of “Borrow” when lending money.[/p][/*][*][p]Fixed a bug where the Spanish “Party is over” pop-up displayed incorrectly.[/p][/*][*][p]Fixed a bug where the Spanish translation for “Station is closed” was incorrect.[/p][/*][*][p]Fixed a bug where blocking the party bus path with Rudy caused NPCs to get stuck near the phone.[/p][/*][*][p]Fixed a bug causing the questline to revert to the base game after interacting with objects in the gas station during the “Answer the Call 7” objective.[/p][/*][*][p]Fixed a bug where inventory item pickup range was too short (range increased).[/p][/*][*][p]Fixed a bug with inconsistent translations of the word “press” across multiple languages.[/p][/*][*][p]Fixed a bug where saving during the “Lending Money” objective in the Junkyard resulted in the save being named “Borrow Money.”[/p][/*][*][p]Fixed a bug in the French translation where the VIP info at fuel pumps HUD had an incorrect prefix.[/p][/*][*][p]Fixed a bug where a “text block” was incorrectly displayed on the Controls UI.[/p][/*][*][p]Fixed a bug in the German localization showing the wrong number of shelves in the “Placing Shelves” objective.[/p][/*][*][p]Fixed a bug causing the game to crash due to Dennis decals.[/p][/*][*][p]Fixed a bug where the “Tilted Customer” state was not reset by the UFO button.[/p][/*][*][p]Fixed a bug in the Junkyard causing players to get stuck during car assembly (12/13 parts – missing part case).[/p][/*][*][p]Fixed a bug in the Junkyard causing players to get stuck during car assembly (12/13 parts – missing painting).[/p][/*][*][p]Fixed a bug preventing Steam achievements from unlocking if earned offline.[/p][/*][*][p]Fixed a bug where pressing ESC while setting the fuel price would visually change it without confirmation.[/p][/*][*][p]Fixed a bug in the Statistics tab where incomplete orders were still being counted.[/p][/*][*][p]Fixed a bug in the Statistics tab where delivery fees were not included in cost calculations.[/p][/*][/list][h2][b]Stay up-to-date 📰[/b][/h2][p]And that’s it for today! I don’t want to bother you much longer considering you’re probably eager to get your hands dirty by helping Ruby create her dream RV campground. Please do not hesitate to share your feedback, suggestions for improvements, and issues with us. We will make sure to track those as fast as we can. I hope you’re gonna have a wonderful time with this DLC. Until the next time! 👋[/p][p][dynamiclink href=\"https://store.steampowered.com/app/3543920/Gas_Station_Simulator__RV_Camp_DLC/\"][/dynamiclink][i]~Sewek[/i][/p][p][/p][p][i]By the way, check out the latest Car Dealer Simulator update!\nA new car, new customer email challenges, and a special [url=\"https://store.steampowered.com/bundle/60282/\"]bundle[/url] with Gas Station Simulator, the new RV Camp DLC, and Car Dealer Simulator![/i]\n\n[dynamiclink href=\"https://store.steampowered.com/app/2404880/Car_Dealer_Simulator/\"][/dynamiclink][/p]",
+    "commentcount": 44,
+    "tags": [
+     "mod_reviewed",
+     "ModAct_487176015_1759860954_0",
+     "ModAct_1426387032_1759897208_4"
+    ],
+    "language": 0,
+    "hidden": 0,
+    "forum_topic_id": "594036180445806258",
+    "event_gid": "503964319779651597",
+    "voteupcount": 288,
+    "votedowncount": 20,
+    "ban_check_result": 0,
+    "banned": 0
+   },
+   "published": 1,
+   "hidden": 0,
+   "rtime32_visibility_start": 0,
+   "rtime32_visibility_end": 0,
+   "broadcaster_accountid": 0,
+   "follower_count": 0,
+   "ignore_count": 0,
+   "forum_topic_id": "594036180445806258",
+   "rtime32_last_modified": 1776794150,
+   "news_post_gid": "0",
+   "rtime_mod_reviewed": 1759897208,
+   "featured_app_tagid": 0,
+   "referenced_appids": [],
+   "build_id": 0,
+   "build_branch": "",
+   "unlisted": 0,
+   "rtime_created": 0,
+   "votes_up": 288,
+   "votes_down": 20,
+   "comment_type": "ForumTopic",
+   "gidfeature": "1628537372818270260",
+   "gidfeature2": "594036180445806258",
+   "clan_steamid_original": "103582791465284088"
+  }
+ ],
+ "success": 1
+}

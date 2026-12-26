@@ -1,0 +1,281 @@
+ADDRESS: https://farmingsimulator.wiki.gg/wiki/Hutan_Pantai/Farming_Simulator_25
+READ ON: 2026-12-25
+
+# Hutan Pantai: Farming Simulator 25 - The Farming Simulator Wiki
+
+From Farming Simulator Wiki
+
+Jump to navigation Jump to search
+
+## Hutan Pantai
+
+### Location
+
+Southeast Asia
+
+### Collectibles
+
+25 crop orbs
+
+### Construction Projects
+- Temple Grounds
+
+### Production Points
+- 1mW Biogas Plant
+- Bakery
+- Carpentry
+- Grain Mill
+- Medium Mushroom Greenhouse
+- Oil Mill
+- Preserved Food Factory
+- Rice Saplings Greenhouse
+- Sawmill
+- Spinnery
+- Sugar Plant
+
+### Fields
+
+46 if count without grass and forest areas
+
+### Starting machines
+- Massey Ferguson MF 8570 combine harvester
+- Massey Ferguson MF 8570 Header
+- Massey Ferguson MF 8570 Trailer
+- AGCO 8510 tractor
+- John Deere 980 cultivator
+- Great Plains SOLID STAND 1500 seeder
+- Piaggio Ape 50 three-wheeler car
+- Lizard Dragon cargo truck
+- Iseki PRJ8D rice planter
+- Iseki HJ6130 rice harvester
+
+### NPCs to talk with
+- Walter
+- Ben
+- David
+- Katie
+- Noah
+
+Hutan Pantai is a map located in the Southeast Asia featured in Farming Simulator 25. The map was revealed on 26 September 2024 at Tokyo Game Show.
+
+## Contents
+- 1 Starter Farm
+- 2 Summary
+- 2.1 Other
+- 3 Map hot points
+- 3.1 Selling Points
+- 3.2 Construction Projects
+- 3.3 Loading Stations
+- 3.4 Production Points
+- 3.4.1 Available from start
+- 3.4.2 Buyable
+- 3.5 Animals
+- 3.6 NPC locations
+- 3.7 Collectibles
+- 3.7.1 Collectible locations
+- 3.8 First Machines
+- 4 Media
+- 5 Trivia
+- 6 References
+
+## Starter Farm
+
+Unlike in Riverbend Springs, where is a guided tour given, map does not have a guided tour. Starter farm features four bought areas with five fields - two of them which ready for sowing (one is plowed and one is cultivated), and three have rice that is ready to harvest (it's explains why Iseki PRJ8D rice planter and Iseki HJ6130 rice harvester are given).
+
+Every single machinery is located in different locations: Massey Ferguson MF 8570 combine harvester with attached header and separate header trailer, Piaggio Ape 50 three-wheeler car and Lizard Dragon are standing near your white farm house, and AGCO 8510 tractor, John Deere 980 cultivator and Great Plains SOLID STAND 1500 seeder, alongside with a Iseki PRJ8D rice planter and Iseki HJ6130 rice harvester are standing in the small garage near the rice fields.
+
+Farm also features a large beehive with 33 hives, a mushroom and rice saplings greenhouses to grow Oyster Mushrooms or Enoki and Rice Saplings rice saplings, and the large red silo.
+
+## Summary
+| “ |
+With the Hutan Pantai map, we wanted to create an authentic East Asian atmosphere that embodies the harmony between countryside landscapes and the vibrant, modern cities typical of this region. This symbiotic relationship—where the bustling cities are sustained by the hard work and dedication of the rural areas—is central to the map’s vision. The contrast and connection between these two areas were essential elements for us to capture.
+
+We also wanted to integrate specific elements unique to the region, showcasing how the modernization of cities has facilitated the movement of goods. Through features like elevated highways and suspended train bridges, we connect the fields to the urban centers, creating a seamless flow that mirrors real-world infrastructure. Our goal was to present a world that feels both familiar and rich with the unique cultural blend of East Asia.
+
+In addition, we made it a priority to preserve the heritage and culture of the region by designing a traditional village and a temple area, both with architectural styles that have been in use for hundreds of years. These elements honor the historical and cultural richness of the area, ensuring authenticity and a sense of legacy.
+
+Our inspiration came from a variety of sources, each helping to shape a different aspect of the Hutan Pantai map. For the traditional village area, we drew heavily from Studio Ghibli films, especially 'From Up on Poppy Hill', one of my favorite animated films. Ghibli’s art captures the soul of these small, timeless villages, and that’s the feel we wanted for this area.
+
+For the industrialized town area, we looked to the vibrant, neon-lit streets of bustling cities like Seoul and Tokyo. Those lively, illuminated scenes bring an energy that reflects the rapid pace of modern life, something we aimed to recreate with our urban spaces through bright lights and dynamic structures.
+
+The inspiration for the temple area came from multiple sources, including several K-dramas and close-up visual references that beautifully showcase the intricate architecture of these structures. By drawing from these detailed depictions, we were able to create a space that feels authentic and respectful of the cultural heritage it represents.
+
+For the farming areas, we explored both traditional and modern agricultural practices unique to East Asia. We wanted a blend that showcased the roots of farming life alongside its evolving practices, creating an experience that honors the past while embracing the future. Drawing from such a wide variety of sources allowed us to bring a diverse and immersive world to life, filled with elements that feel true to the essence of East Asia.
+
+Every new map starts with extensive research focused on the specific area or theme we're aiming to recreate. We dive deep into the culture and unique characteristics of that region to bring the most authentic experience to our players. Our approach involves splitting up tasks within the environment department to ensure we gather as much relevant information as possible.
+
+Some of our team members focus on researching the local architecture, while others concentrate on understanding the vegetation, farming practices, and community-specific elements we need to capture. We also pay close attention to details that we should avoid to ensure the map is respectful and enjoyable for our community.
+
+Once the research phase is complete, we move into the prototyping or pre-production stage. Here, we experiment by gray-boxing, creating basic 3D models to establish the layout of the map. This stage allows us to test and adjust the positioning of essential elements like production buildings and landmarks. It’s an exciting process of turning research into a tangible environment, and it helps us set a strong foundation for the final map.
+
+Our approach to Hutan Pantai’s environmental design started with a clear vision focused on symmetry and balance. This map stands apart from others by emphasizing the unique contrast between tradition and modernization, a recurring theme in the region's landscapes. We concentrated the industrial area near the city, where a port serves as the endpoint for the farming process, symbolizing the export of goods beyond the map’s boundaries. While this is just a metaphor rather than a gameplay feature, it reinforces the flow and purpose of the farming life cycle.
+
+Our goal was to capture the essence of East Asia as accurately as possible, blending the charm of the countryside with the dynamism of industrial progress. The flow of farming processes on this map moves from the southwest to the northeast, guiding players through this journey of production and transportation. It’s all about balance—maintaining an equilibrium between heritage and technology, old and new. This balance is not only in the physical layout but also in the map’s character, creating an experience that feels true to the cultural and geographical realities of East Asia.
+
+Creating the Hutan Pantai map brought its own set of challenges, especially with the complexity of the city. This was beyond anything we’d done before, so we had to carefully balance authenticity with performance. We wanted the city to feel real and dynamic without taking up too much of the map’s surface area or impacting performance on consoles and PCs. Achieving that balance was a significant technical and creative challenge.
+
+Another major challenge was designing the infrastructure to connect the city with the rural areas. Building a highway that seamlessly links the main city to the rest of the map required meticulous planning, and adding tunnels to the route brought another layer of complexity. Ensuring this infrastructure was both functional and visually integrated into the landscape was a true test of our design and engineering skills.
+
+I’m proud of every part of this map and what we achieved with Hutan Pantai, pushing the boundaries a bit further. But what I’m most proud of is the incredible work of our Environment Team. Their talent and dedication truly brought this vision to life.
+
+Our technical artist, Evgen, played a huge role in the technical breakthroughs we needed. Kevin, who has an amazing eye for detail, meticulously refined every element with a patience and precision that brought out the best in each piece of the map. Our vegetation team, Vanessa and Kenan, created the rich, immersive plant life that adds so much depth. Gabriel poured countless hours into bringing the neon-lit cityscape to life, making it pulse with energy. And Anton, who had the patience and dedication to elevate every element, always pushed to make everything just a bit better.
+
+It’s a team effort through and through, and seeing each of their contributions come together in this map is what I’m most proud of.
+| ”
+| | ~ Haria Serban, FS25 Hutan Pantai preview and interview blog |
+
+### Other
+
+To add to the Asian flair, Hutan Pantai wants to rebuild some of the old temple grounds, keeping the aesthetics of what their ancestors once built here. By the way, there are some collectibles to be found all around the region. They will be displayed in the temples as soon as they are built. We call them Crop Orbs. Because they're orbs - with crops inside.
+
+## Map hot points
+
+### Selling Points
+| Name | Allowing
+| Grain Silo (starter farm) | All grain crops
+| Debris Crusher | Stones
+| Port Grain Elevator | All in-game crops (except cotton, poplar and grass)
+| Farmer's Market | All products
+| Spinnery | Cotton and Wool
+| Dairy | Buffalo, Cow and Goat Milk
+| Trains to Neighboring Town | All what supports train
+| Warehouse | All production pallets, you can also buy production pallets here
+| Restaurant | Various crop products and animal products
+| Animal Shop | Straw, Grass, Hay, Silage, TMR
+| Grain Elevator | All in-game crops (except cotton, poplar and grass)
+
+### Construction Projects
+| Name | Requirements for building | Notes
+| Temple Grounds | Every product that is needed for construction | In this place, 25 crop orbs are located
+
+### Loading Stations
+| Name | Function
+| Lime Station 1 (Near the Animal Shop) | Used to load fertilizer spreaders that allow spreading lime (BREDAL K105, STREUMASTER FW 212 TD PROFI, AgriSpread AS2100 SCS and SKY Agriculture Falcon T240) with lime
+| Lime Station 2 (Near the Preserved Food Factory)
+| Manure | Fill up manure spreader
+| Slurry | Fill up any kind of slurry tanker
+| Gas Station | Fill up your vehicle with fuel
+| Charging Station | Charge any kind of electric vehicle
+
+### Production Points
+
+#### Available from start
+| Name | Input | Output
+| Medium Mushroom Greenhouse | Water | Oyster Mushrooms; Enoki
+| Rice Saplings Greenhouse | Water | Rice Saplings
+
+#### Buyable
+| Name | Input | Output
+| 1mW Biogas Plant | Slurry; Manure; Sugar Beet (Cut); Silage | Digestate; Electric Charge; Methane
+| Bakery | Flour; Rice Flour; Sugar; Bottled Milk; Eggs; Butter; Strawberry | Cake; Bread
+| Carpentry | Tree; Planks; Boards | Furniture
+| Grain Mill | Wheat; Barley; Oats; Sorghum; Rice; Long Grain Rice | Flour; Rice Flour
+| Oil Mill | Olives; Sunflowers; Canola; Rice; Long Grain Rice | Canola Oil; Olive Oil; Sunflower Oil; Rice Oil
+| Preserved Food Factory | Cabbage; Garlic; Spring Onions; Chili Peppers; Carrots; Red Beet; Parsnips; Peas; Rice; Long Grain Rice; Spinach; Green Beans; Flour; Rice Flour; Eggs | Kimchi; Preserved Food Carrots; Preserved Food Red Beet; Canned Peas; Preserved Food Parsnips; Rice Boxes; Rice Bags; Spinach Bag; Rice Rolls; Jarred Green Beans; Noodle Soup
+| Sawmill | Tree | Prefab Wall; Wooden Beams; Wood Chips; Planks; Boards
+| Spinnery | Cotton; Wool | Fabric
+| Sugar Plant | Sugarcane; Sugar Beet; Sugar Beet (Cut) | Sugar
+
+### Animals
+| Animal | Type | Number | Pasture placed in | Age (months)
+| Bees | N/A | N/A | Small Beehive (at starter farm, you can get honey from here) | N/A
+
+### NPC locations
+| Character name | Character summary | Location | Questions to character
+| Walter | Player's grandpa (aged 72) that wanted to sell farm and after sees player he is glad that player joins the farm | Your starter farm on the western corner of the map near the farm house | Ask if he needs a help; Who can help the player; Talk with him
+| Ben | Walter's helper that was hired 35 years ago | House neighbouring near your farm house | Ask a help
+| David | Newbie farmer (aged 36) and player's neighbor | City Area somewhere near the Bakery | Talk with him; Ask if he needs a help
+| Katie | Animal expert | Animal shop | Tell the story from life; Ask a help with animals; Ask if she needs a help
+| Noah | Forestry expert | Sawmill | Ask a help with forestry; Ask if he needs a help; Tell about himself
+
+### Collectibles
+
+There are 25 collectible crop orbs hidden around the map.
+
+#### Collectible locations
+SPOILERS AHEAD! Don't read this if you want to find collectibles without any help.
+- Between rocks, at the bottom of the rock wall
+- In one of the boxes, which fell off the cart.
+- Behind a tree.
+- Under the bridge, at the edge of the slope (at the top).
+- On the pillar, under the road on the right (having rails behind your back).
+- Starting on the beach, jump on the cliffs. The farm ball is on the rocks from the seaward side.
+- At the end of the pier.
+- At the back of the blue boat, which is moored in front of the Corp building.
+- On the wooden bench in the green area.
+- Under the road, next to the water.
+- You have to go along the rails. The farm ball is by the side wall, under the black box.
+- In the basket on the Farmers Market. Look for the shop with the “Fresh Oyster, Mushrooms” sign.
+- In the corner of the house (outside), next to purple flowers.
+- Under the bridge.
+- On the left, in the corner of the wall surrounding the lighthouse.
+- Between rocks, at the bottom part of the cliff.
+- Again, between the rocks, you have to go down to the water, near the viewpoint.
+- Behind one of the pillars of the viewpoint.
+- Behind a blue barrel, next to the Nozzle Hub wall.
+- Under the bridge.
+- Behind the house, next to the wooden bench.
+- At the edge of the field.
+- In the inner corner of the wall surrounding the building, next to the blue barrel.
+- On the trunk.
+- Behind a building.
+
+After finding all of them, the found collectibles will go to Hutan Pantai Crop Orbs. Also, the achievement Over 9000! is given after collecting them.
+
+### First Machines
+| Vehicle name | Image | Role | Registration Number | Age | Work hours | Status (before fixing) | Selling price
+| AGCO 8510 | | Tractor | N/A | 27 months (2 years and 3 months) | 216.2 hours | 87% | $16,562
+| APE 50 | | Three-Wheeler Car | 65 7661 | 42 months (3.5 years) | 271.8 hours | 94% | $1,482
+| Great Plains SOLID STAND 1500 | | Seeder | N/A | 21 months (1 year and 9 months) | 271.8 hours | 90% | $3,158
+| Iseki HJ6130 | | Rice Harvester | N/A | 19 months (1 year and 7 months) | 226.3 hours | 93% | $27,646
+| John Deere 980 | | Cultivator | N/A | 21 months (1 year and 9 months) | 86.7 hours | 88% | $1,535
+| Lizard Dragon | | Cargo Truck | 10 7866 | 37 months (3 years and 1 month) | 256.5 hours | 95% | $13,930
+| Massey Ferguson MF 8570 | | Combine Harvester | N/A | 16 months (1 year and 4 months) | 207.3 hours | 92% | $33,860
+| Massey Ferguson MF 8570 Header | | Grain Header | N/A | 16 months (1 year and 4 months) | 207.3 hours | 91% | $900
+| Massey Ferguson MF 8570 Trailer | | Header Trailer | N/A | 16 months (1 year and 4 months) | 106.6 hours | 86% | $50
+
+## Media
+
+Load video
+
+YouTube
+
+YouTube might collect personal data. Privacy Policy
+
+Load video
+
+YouTube
+
+YouTube might collect personal data. Privacy Policy
+
+Hutan Pantai at night
+
+Massey Ferguson MF Rotary 8570 combine harvester
+
+Harvesting rice with Iseki HJ6130 rice harvester
+
+Hutan Pantai lake area
+
+Hutan Pantai port
+
+One of Hutan Pantai streets
+
+Hutan Pantai uphill
+
+## Trivia
+- The Hutan Pantai means "Coastal Forests" on indonesian.
+- This is a first map in Farming Simulator series to have Asian environment.
+- The model of Hutan Pantai train looks like the Farming Simulator 15/17 train model.
+- Hutan Pantai has a train connection to the Neighboring Town, which has no name, althrough Riverbend Springs connects with FS17 Goldcrest Valley (which also connects with FS22 Elmcreek) and Zielonka connects with FS19/22 Erlengrat.
+
+## References
+- ↑ Farming in Asia - Tokyo Game Show Trailer | FS25, 26 September 2024
+
+Retrieved from "https://farmingsimulator.wiki.gg/wiki/Hutan_Pantai/Farming_Simulator_25?oldid=79615"
+
+Categories:
+- Farming Simulator 25 maps
+- Maps in East Asia
+
+Hidden category:
+- Pages using Tabber parser tag

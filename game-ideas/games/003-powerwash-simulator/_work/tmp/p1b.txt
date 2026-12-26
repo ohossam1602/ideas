@@ -1,0 +1,5 @@
+<<<OLD
+Clients each give you another name: "the Extraordinary Doctor Power Wash" (Cal and the two women of Acacia Avenue), "Dirtfinder" (Blake Thrust), "Wishy" (Harper and the archaeologist), "F.A." (the fire chief) (job messages, independent wiki).
+===NEW
+Clients each give you another name: "the Extraordinary Doctor Power Wash" (the two women of Acacia Avenue), "Dirtfinder" (the mayor, the Park Warden and others), "Wishy" (Harper and the archaeologist), "F.A." (the fire chief) (job messages, independent wiki).
+>>>

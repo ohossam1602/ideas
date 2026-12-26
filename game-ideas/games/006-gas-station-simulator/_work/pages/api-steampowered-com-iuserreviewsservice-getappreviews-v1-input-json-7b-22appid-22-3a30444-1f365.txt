@@ -1,0 +1,44 @@
+ADDRESS: https://api.steampowered.com/IUserReviewsService/GetAppReviews/v1/?input_json=%7B%22appid%22%3A3044440%2C%22filter%22%3A0%2C%22languages%22%3A%5B%22all%22%5D%2C%22day_range%22%3A0%2C%22review_type%22%3A0%2C%22purchase_type%22%3A1%2C%22num_per_page%22%3A1%2C%22cursor%22%3A%22%2A%22%7D
+READ ON: 2026-12-25
+
+{
+ "response": {
+  "query_summary": {
+   "num_reviews": 1,
+   "review_score": 5,
+   "review_score_desc": "Mixed",
+   "total_positive": 39,
+   "total_negative": 26,
+   "total_reviews": 65
+  },
+  "reviews": [
+   {
+    "recommendationid": "191585912",
+    "author": {
+     "num_reviews": 10,
+     "playtime_forever": 128,
+     "playtime_last_two_weeks": 0,
+     "playtime_at_review": 109,
+     "last_played": 1744144620
+    },
+    "language": "turkish",
+    "review": "I've been playing the game with friends since the launch of the playtest. It is quite fun to play with friends. It is also nice to see that the developers are very active and trying to deal with every single problem that players might have. Nicely done!",
+    "timestamp_created": 1743357801,
+    "timestamp_updated": 1743357801,
+    "voted_up": true,
+    "votes_up": 9,
+    "votes_funny": 3,
+    "weighted_vote_score": 0.6167247295379639,
+    "comment_count": 0,
+    "steam_purchase": true,
+    "received_for_free": false,
+    "written_during_early_access": false,
+    "primarily_steam_deck": false,
+    "refunded": false
+   }
+  ],
+  "cursor": "AoMFQFXql4AAAAAFP+O8NiAAAAB45+vaBQ==",
+  "day_range_used": 0,
+  "total_matching": 65
+ }
+}

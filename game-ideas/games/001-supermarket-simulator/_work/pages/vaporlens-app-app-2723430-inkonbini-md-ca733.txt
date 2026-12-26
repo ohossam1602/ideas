@@ -1,0 +1,147 @@
+ADDRESS: https://vaporlens.app/app/2723430/inkonbini.md
+READ ON: 2026-12-25
+
+Info about inKONBINI: One Store. Many Stories:
+
+Official game description:
+**inKONBINI: One Store. Many Stories** is a cozy, narrative-driven slice-of-life game with light simulation elements, centered on human connection and everyday moments.
+Play as Makoto Hayakawa, a college student spending her summer behind the counter of a small-town convenience store, in a colorful world inspired by early 1990s Japan.
+Your days are shaped by simple, tactile actions. You stock shelves, tidy displays, and prepare the store for customers, not to optimize numbers, but to settle into a comforting rhythm. Between tasks, you explore the store and its surroundings, notice tiny details, and connect with regulars whose lives gently intertwine with yours.
+Through branching conversations and meaningful choices, your interactions shape relationships and reveal intimate stories of a close-knit neighborhood.
+**Key Features**
+----------------
+**A Cozy, Routine-Driven Store Experience**
+Engage in light storekeeping activities like stocking items, organizing shelves, and ordering goods. These moments create a calming flow that supports exploration and storytelling rather than complex management.
+**Narrative Focused Interactions**
+Experience branching dialogue and meaningful choices as you learn about the lives, routines, and secrets of your customers.
+**Nostalgic Early 1990s Atmosphere**
+Immerse yourself in a Japan-inspired setting with soft visuals, warm lighting, and lovingly crafted details that evoke comfort and familiarity.
+**Toy Capsule Surprises**
+Collect and discover charming capsule toys from the store’s gachapon machine. Each capsule holds a small surprise, adding moments of delight and curiosity to your daily routine and inviting you to uncover every little treasure inside.
+**Soothing ASMR Inspired Soundscape**
+Enjoy a peaceful ASMR-like soundscape filled with subtle everyday sounds that enhance relaxation and presence.
+
+Release date: Apr 30, 2026
+
+Categories: Story-driven Gameplay, Shelf Stocking and Organizing Mechanics, Simulation, Character Interaction, Achievement System, Nostalgic Setting, ASMR Soundscape, Toy Capsule Surprises
+
+Feature scans:
+- Proton/Linux: score 10; verdict: Works Well; summary: The game has excellent compatibility with Steam Deck, running smoothly without any issues or need for additional configurations. This indicates a positive experience for Linux users, particularly those using Steam Deck.
+- Steam Deck: score 10; verdict: Seamless; summary: The overall user experience of playing this game on the Steam Deck is highly positive. Users report that the game runs seamlessly without requiring additional configurations or experiencing issues.
+
+- Hardware Profile: No data
+Feature extractions:
+- Community Price:
+  - Community fair range: $15.00 - $20.00
+  - Reasoning: The reviews indicate that users are considering the price point in relation to the game's length and enjoyment. The mention of full price being worth it for certain types of players suggests that the current price of $19.99 is seen as reasonable. Additionally, the concern about the price point and the game's length implies that users are evaluating the value proposition, which supports the idea that the fair price range is around the current price.
+- Playtime Metrics:
+  - Game completion: 7.8h
+  - Story completion: 6.0h
+  - Session length: N/A
+  - Endgame: N/A
+  - Reasoning: The evidence provides direct statements about the playtime required to complete the game. The first quote mentions a range of 5-7 hours to beat the game, which aligns with the second quote of 7.8 hours of story time. The third quote indicates a playtime of 10 hours, which could be an outlier or include additional gameplay beyond the main story. The fourth quote suggests that half the game is completed in 3 hours, implying a total playtime of around 6 hours. These quotes collectively support the extracted values for game completion and story completion times.
+- Time-to-fun:
+  - Summary: The game starts off slowly and can feel tedious initially, but it may become relaxing and enjoyable after a couple of hours of gameplay.
+  - Stance: Fun after
+  - Anchor: The game transitions from feeling tedious to becoming relaxing and enjoyable.
+  - Time to anchor: 2h 0m
+  - Friction: Slow pacing; Slow character movement; Tedious initial tasks
+  - Unlock drivers: Relaxing tone; Potential for expansion and empire-building
+  - Conditions: Relaxed mindset; Enjoying solo gameplay
+- Player Archetypes:
+  - Zen Relaxation Seeker (buy)
+    - Motivation: Relaxation and enjoyment of a slow-paced, detailed environment.
+    - Playstyle: Slow-paced, detail-oriented, and immersive.
+    - Experience: mixed
+    - Purchase stance: buy
+    - Labels: Chill gamer; Cozy game lover
+    - Reference games: Supermarket Together
+  - Completionist Story Lover (buy)
+    - Motivation: Achieving all in-game goals and experiencing the full story.
+    - Playstyle: Thorough, replay-driven, and achievement-focused.
+    - Experience: familiar
+    - Purchase stance: buy
+    - Labels: Achievement hunter; Story enthusiast
+    - Reference games: Supermarket Together
+  - Niche Acknowledger (sale)
+    - Motivation: Recognizing and acknowledging the niche appeal of the game.
+    - Playstyle: Critical and selective.
+    - Experience: veteran
+    - Purchase stance: sale
+    - Labels: Niche gamer; Selective recommender
+    - Reference games: N/A
+
+
+Below are summaries of things people say about the game per category.
+Each point is assigned a weight that represents how often it is mentioned across all reviews.
+What players like:
+- Cozy and engaging atmosphere (weight 0.97): The game offers a cozy and engaging atmosphere, with many players highlighting the comforting and warm ambiance.
+- Relaxing and forgiving gameplay (weight 0.65): The gameplay is described as relaxing, slow-paced, and forgiving, making it easy for players to enjoy at their own pace.
+- Interesting and relatable characters (weight 0.46): Characters in the game are noted for being interesting, human-like, and relatable, with well-developed personalities and interactions.
+- Enjoyable and interesting story (weight 0.41): Players appreciate the story, describing it as enjoyable, wonderful, and interesting, contributing significantly to the overall experience.
+- Beautiful artwork and attention to detail (weight 0.34): The game features beautiful artwork and meticulous attention to detail in both visuals and sound design, enhancing the overall aesthetic appeal.
+- Decorating aspects and in-game tasks (weight 0.27): Players enjoy the decorating aspects of the game and the specific in-game tasks, adding depth to the gameplay.
+- Nostalgic feeling set in 90s rural Japan (weight 0.27): The game evokes a nostalgic feeling, set in the 1990s rural Japan, which adds to its timeless qualities.
+- Unique and novel-like experience (weight 0.19): The game provides a unique experience akin to reading a novel, setting it apart from other games.
+- Good soundtrack and overall quality (weight 0.18): The game is praised for its good soundtrack and overall quality, contributing to a pleasant gaming experience.
+
+Common complaints:
+- High price concerns (weight 0.54): Players frequently mention that the game's price is too high for the content and experience it offers.
+- Short gameplay duration (weight 0.41): The game is criticized for its short duration, with players feeling it ends too quickly.
+- Limited customer interaction (weight 0.27): The game has limited interaction with customers, often feeling lonely with only one customer at a time.
+- Lack of mini-games and activities (weight 0.19): Players express a desire for more mini-games and activities to enhance gameplay variety.
+- Lack of progress and freedom (weight 0.19): The game is criticized for its lack of real progress and freedom, making it feel restrictive.
+- No financial system (weight 0.19): There is no financial or monetary system in the game, which players find limiting.
+- Unclear event triggers (weight 0.11): Players find the triggers for events unclear, leading to confusion and frustration.
+- Clunky control mechanics (weight 0.11): The controls for taking items on and off shelves are described as clunky and difficult to use.
+- Basic checkout system (weight 0.1): The checkout system in the game is considered too basic and lacking depth.
+- No option to continue (weight 0.1): Players are disappointed that there is no option to continue playing after the last day.
+- Difficulty achieving 100% completion (weight 0.1): Players find it difficult to achieve 100% completion due to various factors.
+- No endless mode (weight 0.1): The lack of an endless mode is a common complaint among players.
+- Concern about game's longevity (weight 0.1): Players express concerns about the game's longevity and long-term engagement.
+- Occasional interaction problems (weight 0.1): There are occasional problems with interactions in the game, causing minor disruptions.
+- Achievements can be missed (weight 0.1): Players report that achievements can be easily missed, adding to completion difficulties.
+- Cannot replay episodes (weight 0.1): There is no option to replay episodes, which players find disappointing.
+- Extremely detail-oriented without feedback (weight 0.1): The game is extremely detail-oriented but lacks feedback, making it difficult for players to understand their progress.
+- Minor localization issues (weight 0.1): Some players have noted minor issues with localization in the game.
+- Potential lack of dialogue (weight 0.1): There is a potential lack of dialogue over time, which may affect player engagement.
+- Boxes are difficult to use (weight 0.1): Players find the boxes in the game difficult to use, adding to gameplay frustrations.
+
+Gameplay feedback:
+- Narrative-driven and slow-paced gameplay (weight 0.97): The game focuses on a story-driven experience with a calm and slow pace, allowing players to immerse themselves in the narrative and interactions with characters.
+- Shelf stocking and organizing mechanics (weight 0.71): A significant part of the gameplay involves organizing and stocking shelves, which includes puzzle-like organization of products and detail-oriented tasks.
+- Simulation and sandbox elements (weight 0.69): The game includes management and organization simulation mechanics, allowing players to explore and connect with the game at their own pace, with sandbox mechanics and mini-games.
+- Character interactions and management (weight 0.48): Players engage in various interactions with customers and characters, solving problems and impacting NPCs' futures through dialogues and backstories.
+- Achievements and immersive details (weight 0.44): The game offers an achievement system and immersive details such as notes, phone calls, and distinct item descriptions, enhancing the overall experience.
+- Avoids usual grind (weight 0.11): The game is designed to avoid the usual grind found in many other games, providing a more relaxed and enjoyable experience.
+
+Performance notes:
+- Good performance on Steam Deck (weight 0.28): The game runs well on Steam Deck, with players reporting smooth gameplay on the Steam Deck LCD without any significant issues.
+- No lag on low graphics (weight 0.11): Players have noted that reducing the graphics settings eliminates lag, suggesting that the game's performance is better on lower graphics settings.
+- Technical bugs present (weight 0.1): There are reports of technical bugs in the game, although specific details about these bugs are not provided.
+
+Recommendations:
+- Highly recommended game (weight 0.36): Many players highly recommend the game, indicating it is worth playing for those seeking a valuable gaming experience.
+- Sandbox mode desired (weight 0.29): Multiple players have expressed a strong desire for a sandbox mode, suggesting it would enhance gameplay by allowing more creative freedom.
+- Updates and DLC hoped for (weight 0.21): Players are hoping for future updates or downloadable content (DLC) to expand the game, including more customers and store expansions.
+- Enhanced nighttime gameplay (weight 0.1): Playing the game at night is recommended to amplify the feeling of working a nightshift, adding to the immersive experience.
+- Visit in-game convenience store (weight 0.1): Players find the in-game convenience store worth visiting, suggesting it adds value to the overall gaming experience.
+- Ideal release timing (weight 0.1): The game's release date was noted as perfect for the Labor Day long weekend, making it a timely addition for holiday gaming.
+
+Other player notes:
+No miscpoints
+
+Emotions:
+- Excitement (weight 0.1): Players are excited about the problem-solving aspects and the ability to create unique products. They also look forward to replaying the game to achieve all accomplishments and exploring future content or DLCs.
+- Satisfaction (weight 0.1): Players are satisfied with the character personalities, overall game experience, and the relaxing atmosphere. The art style, music, and unique gameplay mechanics contribute to this feeling.
+- Frustration (weight 0.08): Frustration stems from slow character movement, clunky controls, and difficulty in achieving 100% completion. Additionally, the short story and lack of features contribute to this emotion.
+- Joy (weight 0.08): Joy comes from the overall positive experience with the game, including its story, music, and graphics. Simple tasks like pushing and rotating products also bring happiness.
+- Love (weight 0.08): Players love the game's story, atmosphere, and details. The emotional connection to the narrative and game qualities fosters this strong emotion.
+- Nostalgia (weight 0.07): Nostalgia is triggered by the game's dream job theme, interactions with characters like the grandfather, and the 1990s setting. The game's nostalgic qualities evoke this feeling.
+- Relaxation (weight 0.07): The shelf-stocking phase and overall gameplay provide a meditative and non-rushed experience. The slow-paced gameplay contributes to a sense of relaxation.
+- Hope (weight 0.07): Hope is inspired by the sweet-sour ending and relatable characters. Players also hope for future DLCs, game continuation, and additional content like a simulation-focused mode.
+- Disappointment (weight 0.05): Disappointment arises from slow pacing, unclear event triggers, and short gameplay duration. The lack of progress and freedom in the story also contributes to this emotion.
+- Enjoyment (weight 0.05): Enjoyment comes from the cozy atmosphere, interesting stories, and balanced gameplay. The relaxing gameplay and good soundtrack enhance this feeling.
+- Appreciation (weight 0.04): Players appreciate the beautiful artwork, attention to detail, and reflective themes. The game's beauty and specific tasks are highly valued.
+- Concern (weight 0.01): Concern is related to the game's playtime and price, with players questioning the value for the amount of content provided.
+- Peacefulness (weight 0.01): The game is described as peaceful and not rushed, providing a calm and serene experience for the players.}

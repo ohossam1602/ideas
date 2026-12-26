@@ -1,0 +1,11 @@
+P31	(?i)duplicat|cop|clone|click
+P1111	(?i)chest|basement|vampir|truhe|서랍|지하
+N457	(?i)lobby|band|explo|炸
+P970	(?i)lobby|WARNING
+P383	(?i)Ballon|Junggesell|Bad
+P1353	(?i)reception|desk
+P861	(?i)radio|telephone|phone|ice|sink|Telefon
+P735	(?i)switch|vent|baseboard|radio|phone
+N501	(?i)star|unlock|furniture
+N559	(?i)\$|dollar|price|sale
+N571	(?i)\$|dollar|price|euro|sale

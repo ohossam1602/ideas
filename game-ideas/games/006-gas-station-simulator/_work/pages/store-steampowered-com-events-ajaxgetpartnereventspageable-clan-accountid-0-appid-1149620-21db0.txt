@@ -1,0 +1,70 @@
+ADDRESS: https://store.steampowered.com/events/ajaxgetpartnereventspageable/?clan_accountid=0&appid=1149620&offset=318&count=1&l=english
+READ ON: 2026-12-25
+
+{
+ "events": [
+  {
+   "gid": "3023597132461836096",
+   "clan_steamid": "103582791465284088",
+   "event_name": "Update #4 and #5 insights",
+   "event_type": 28,
+   "appid": 1149620,
+   "server_address": null,
+   "server_password": null,
+   "rtime32_start_time": 1635243000,
+   "rtime32_end_time": 1635244380,
+   "comment_count": 0,
+   "creator_steamid": "0",
+   "last_update_steamid": "0",
+   "event_notes": "see announcement body",
+   "jsondata": "{\"localized_subtitle\":[\"Read about improvements to stability, performance and loading times in the upcoming updates to Gas Station Simulator.\",null,null,null,null,null,\"阅读《加油站大亨》即将到来的更新信息，包括稳定性、性能以及载入时间的优化\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_summary\":[\"Updates #4 and #5 will provide great improvements to stability, performance and loading times. This DevLog gives some insights into what is being done.\\n\",null,null,null,null,null,\"在更新4和更新5中，即将提供稳定性、性能以及载入时间的大型优化。此开发者日志将带玩家们初步了解即将到来的更新内容。\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_title_image\":[\"8bc83114ad0807499f11dff0da18e50627cf9730.jpg\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_capsule_image\":[\"f16d2c45aff3094c56e13732cd270b16601cd233.jpg\",null,null,null,null,null,\"5447c50c08942b41157f37fd55bced6cf5b5f788.jpg\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_spotlight_image\":[\"32dc1792e762852f0274ecd3cf11efed85a0fdd4.jpg\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"bSaleEnabled\":false,\"sale_show_creator\":false,\"sale_sections\":[],\"sale_browsemore_text\":\"\",\"sale_browsemore_url\":\"\",\"sale_browsemore_color\":\"\",\"sale_browsemore_bgcolor\":\"\",\"localized_sale_header\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_overlay\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_product_banner\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_product_mobile_banner\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"sale_font\":\"\",\"sale_background_color\":\"\",\"sale_header_offset\":150,\"referenced_appids\":[],\"bBroadcastEnabled\":false,\"broadcastChatSetting\":\"hide\",\"default_broadcast_title\":\"#Broadcast_default_title_dev\",\"localized_broadcast_title\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_broadcast_left_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_broadcast_right_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"broadcast_whitelist\":[],\"bScheduleEnabled\":false,\"scheduleEntries\":[],\"library_spotlight\":true}",
+   "announcement_body": {
+    "gid": "3023597132461836097",
+    "clanid": "35762680",
+    "posterid": "0",
+    "headline": "Update #4 and #5 insights",
+    "posttime": 1635243005,
+    "updatetime": 1635316928,
+    "body": "We are currently working on some major optimizations and fixes for the game. These are quite significant and go really deep into the bowels of the game, hence the upcoming updates #4 and #5 take longer to prepare than we needed for previous updates. We’d like to give some insight into what we are doing and what you can expect in the upcoming weeks in terms of stability and performance.\n\n[img]{STEAM_CLAN_IMAGE}/35762680/f4353fa6d8f6e59d6651ecd08928f61a523efc55.jpg[/img]\nOne of major goals for update #4 is a drastic improvement of loading times. It took us quite a while to track down the cause and thanks to some very helpful players we were able to pinpoint the sources of the problem. As you might be aware, some players experience extremely long loading times, be it to start the game or load a saved game. This however is not a simple matter of the game not performing that great on a HDD or something like that. As it turned out, all kinds of players are affected, both with SSDs and HDDs. This occasionally is even the case on very beefy machines with seriously fast NVMe SSDs. \n\nWhile at it, we are also having another look at the handling of saved game files and improve various behaviours players have experienced in the past, especially when it comes to stability of saved games. We are also addressing a problem some players noticed that the game crashes on rare occasion after performing an auto save. So quite a lot is happening in this area and we can already see great improvements in internal testing.\n\nAnother major goal for update #4 is further addressing of random crashes. While the previous patches helped a lot of players already, some players are still suffering from random crashes mostly in later parts of the game. We are reviewing a lot of the saved games sent to us by those players and are getting some really good results from that. A lot of crash instances have been identified and fixed already, more are being worked on. It is likely that we will split the fixes between update #4 and #5 as to not delay the deployment of the fixes unnecessarily.\n\n[img]{STEAM_CLAN_IMAGE}/35762680/e24dae9990dade53f970c7ba1c270f43a86bcc80.jpg[/img]\nFor update #5 we are working on quite large improvements when it comes to performance. It is a combination of smaller optimizations in terms of how visuals are handled and large changes on the technical side, that will result in a significant increase when it comes to FPS.\n\nOne of those larger changes is reworking how vehicles in the game are being handled. Right now, all customer vehicles are treated equally. This in turn means, that a vehicle of a customer that only wants to shop or fuel has the same complexity as a vehicle that is meant to be repaired or washed in the upcoming car wash. These vehicles eat up a lot more resources and thus FPS than a simple vehicle would.\n\nWhat we are doing now is redefine the vehicles and split them into different groups, so that vehicles not meant to go to the workshop or car wash don’t contain all the complexity. Visually it doesn’t change anything, since you don’t see those bits and pieces either way, but it affect performance quite a bit, especially the higher the level of your gas station’s expansion and the more customers arrive.\n\nThere are also a lot of smaller optimizations being done to lighting and processing of objects in the scene which in turn greatly reduce the amount of draw calls in later expansion stages of the gas station. These things, while small in itself, add up very quick and provide a very noticeable improvement in FPS across all systems.\n\nYet another thing that is being done is improving the vehicle behaviour in order for The Red Button to become less of a necessity to use. The way vehicles approach certain areas has been redesigned and vehicle movement in general has seen quite a few improvements. We also found multiple issues in this area that at later stages of the game were responsible for random crashes and these have been fixed, too.\n\nWhile we don’t have precise dates for update #4 and #5 yet, we expect to be able to deploy update #4 sometime next week followed by update #5 one or two weeks later. Once the optimizations from these updates have been deployed, we will release the car wash next. It’s already good to go, but it relies on the vehicle optimizations, so we can’t release it before those make it into the game.\n",
+    "commentcount": 114,
+    "tags": [
+     "mod_reviewed",
+     "ModAct_487888941_1635243698_0",
+     "ModAct_486888070_1635317838_4"
+    ],
+    "language": 0,
+    "hidden": 0,
+    "forum_topic_id": "3117046824730443124",
+    "event_gid": "3023597132461836096",
+    "voteupcount": 1220,
+    "votedowncount": 17,
+    "ban_check_result": 0,
+    "banned": 0
+   },
+   "published": 1,
+   "hidden": 0,
+   "rtime32_visibility_start": 1635243000,
+   "rtime32_visibility_end": 0,
+   "broadcaster_accountid": 0,
+   "follower_count": 0,
+   "ignore_count": 0,
+   "forum_topic_id": "3117046824730443124",
+   "rtime32_last_modified": 1774255195,
+   "news_post_gid": "0",
+   "rtime_mod_reviewed": 1635317838,
+   "featured_app_tagid": 0,
+   "referenced_appids": [],
+   "build_id": 0,
+   "build_branch": "",
+   "unlisted": 0,
+   "rtime_created": 0,
+   "votes_up": 1220,
+   "votes_down": 17,
+   "comment_type": "ForumTopic",
+   "gidfeature": "1628537372818270260",
+   "gidfeature2": "3117046824730443124",
+   "clan_steamid_original": "103582791465284088"
+  }
+ ],
+ "success": 1
+}

@@ -1,0 +1,5 @@
+exec(open("edit_final.py",encoding="utf-8").read().split('edit("00-overview.md"')[0])
+edit("07-controls-and-interface.md",[('The guest\'s side shows "Welcome! Please order here".','The guest\'s side shows "Welcome! Please order here" (`033`).')])
+edit("09-what-players-disliked.md",[('show it before closing ("these 12 patties will be thrown away") and let players react.','show before closing what will be thrown away, patty by patty, and let players react.')])
+edit("10-similar-games.md",[('the chain "earn, enlarge, see the change".','a simple chain: earn, enlarge, see the change.')])
+edit("11-how-ours-could-be-better.md",[('one line tells why: "Fries were cold: 40 seconds outside the warmer".','one line tells why, for example that the fries stood 40 seconds outside the warmer.')])

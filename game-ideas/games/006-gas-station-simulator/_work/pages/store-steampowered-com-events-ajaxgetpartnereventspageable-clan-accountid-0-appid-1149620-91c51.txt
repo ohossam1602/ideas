@@ -1,0 +1,74 @@
+ADDRESS: https://store.steampowered.com/events/ajaxgetpartnereventspageable/?clan_accountid=0&appid=1149620&offset=28&count=1&l=english
+READ ON: 2026-12-25
+
+{
+ "events": [
+  {
+   "gid": "707779551921440187",
+   "clan_steamid": "103582791465284088",
+   "event_name": "How Shady Deals became Roadhouse Simulator",
+   "event_type": 28,
+   "appid": 1149620,
+   "server_address": null,
+   "server_password": null,
+   "rtime32_start_time": 1786629600,
+   "rtime32_end_time": 1786633200,
+   "comment_count": 0,
+   "creator_steamid": "0",
+   "last_update_steamid": "0",
+   "event_notes": "see announcement body",
+   "jsondata": "{\"localized_subtitle\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_summary\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_title_image\":[\"d520b16f9033db6df62ae0f0ddc4a916105c7869.png\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_capsule_image\":[\"3eefa983941a8d55b91943c0adce18a4aafe8801.png\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"bSaleEnabled\":false,\"sale_show_creator\":false,\"sale_sections\":[],\"sale_browsemore_text\":\"\",\"sale_browsemore_url\":\"\",\"sale_browsemore_color\":\"\",\"sale_browsemore_bgcolor\":\"\",\"localized_sale_header\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_overlay\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_product_banner\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_product_mobile_banner\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_logo\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"sale_font\":\"\",\"sale_background_color\":\"\",\"sale_header_offset\":530,\"referenced_appids\":[],\"bBroadcastEnabled\":false,\"broadcastChatSetting\":\"hide\",\"default_broadcast_title\":\"#Broadcast_default_title_dev\",\"localized_broadcast_title\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_broadcast_left_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_broadcast_right_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"broadcast_whitelist\":[],\"bScheduleEnabled\":false,\"scheduleEntries\":[],\"library_spotlight\":true}",
+   "announcement_body": {
+    "gid": "707779551921440188",
+    "clanid": "35762680",
+    "posterid": "0",
+    "headline": "How Shady Deals became Roadhouse Simulator",
+    "posttime": 1786629634,
+    "updatetime": 1787795711,
+    "body": "[h3]Hey Gas Jockeys![/h3]\n\n[i]TLDR: we [b]cancelled the Shady Deals DLC[/b] and built [b]Roadhouse Simulator[/b] instead. The long version is below, and the [b]Demo is out today.[/b][/i]\n\n[img]{STEAM_CLAN_IMAGE}/35762680/68862b909388fb474a3fbdf982d90d071c85b6fa.png[/img]\n\n\n\n[h2]We killed it after a milestone review[/h2]\n\nIn September 2024 we released the Car Junkyard DLC for Gas Station Simulator. It went well, and it also set a new quality bar for us that nobody had planned to set.\n\nAround that date we sat down with what was left of the Shady Deals milestones and had the kind of review where you stop talking about the schedule and start talking about the thing itself. The conclusion took a while for anyone to say out loud, because nobody wants to be the person who says it.\n\nShady Deals was not going to be as good as the DLC we had just released.\n\nWe hired an outside company to help us deliver the biggest and best DLC for Gas Station Simulator, and we realised that goal was no longer reachable.\n\n[img]{STEAM_CLAN_IMAGE}/35762680/cdf0cf6dbb7e3cbe04ffc3e160c541c697f1bd10.png[/img]\n\n[h2]What Shady Deals was[/h2]\n\nFor anyone who came in late: Shady Deals was announced as the next big Gas Station Simulator DLC, and the pitch was your Uncle turning up with another business proposition, maybe on the not so legal side of business.\n\nYou would help him build All The Dots, a pub if we are being generous with the word, right next to your gas station. Around it sat everything a place like that attracts. Moonshine you distilled yourself and sold to your own patrons. Under the counter pharmaceuticals. Brawls. A police force taking a steady interest in your evenings. And because we can never leave anything alone, complicated relations with local biker gangs.\n\n[img]{STEAM_CLAN_IMAGE}/35762680/c2791fcdecb044f94c5386ea5a41c8420c5bc4e6.png[/img]\n\nThere was a cast too, a set of unsavoury characters with their own stories and their own deals. Octane among them, there to show a newcomer how that side of the business really worked.\n\nWe still like that pitch. It is why a lot of you were waiting. Nothing here is us deciding it was a bad idea. The problem was never the idea. It was its proper place in the Gas Station world.\n\n[h2]The pub got too big for the plot[/h2]\n\nA DLC has one job: make the base game bigger without making it worse. Car Junkyard works because the junkyard feeds the gas station. It is a second business that points back at the first one. You leave the counter, you do something with your hands, you come back richer, and the gas station is still the centre of your world.\n\nThe pub did not behave like that.\n\n\n[img]{STEAM_CLAN_IMAGE}/35762680/03fc387ffeea008f77808d714365451827659fcd.png[/img]\n\nPut a room full of people in a building, people who drink, argue, order food, wait too long, get louder, break the furniture and occasionally each other, and you do not have a feature. You have a second game running in the same save file. It needs opening hours. Customers with their own patience. Staff. A supply chain. An escalation curve, failure states, its own reasons for an evening to go wrong. Even a few of those systems, built properly, wanted more attention than a side building has any right to ask for.\n\nEvery time we made the pub better, it took another slice of the evening away from the gas station. Not in a complementary way. The stronger the pub got, the less reason there was to walk back across the lot.\n\n[b]At some point Shady Deals stopped enhancing Gas Station Simulator and started competing with it.[/b]\n\nThat was not a DLC any more. That was a game that had not admitted what it was yet...\n\n[h2]Why the PAST instead of the FUTURE[/h2]\n\nThe decision to make it a full game came first. Setting it in the past as a prequel to Gas Station came a little later, and once someone said it the argument lasted about a minute.\n\nThe question had been sitting there for years. Where does a man like that come from? Where do you learn to run a business with flexible accounting, disposable furniture and an ongoing relationship with the police? Nobody arrives at a gas station like that. Something happened first.\n\n[img]{STEAM_CLAN_IMAGE}/35762680/1df9c53cf6d34339a88230dbf7c44729ae116f57.png[/img]\n\nSo we moved the whole thing backwards. The Uncle as a young man, still on Route 66, a different stretch of it, a few days' drive from the patch of dirt that eventually becomes a Gas Station you might recognise.\n\nAnd the Roadhouse stops being a side building bolted onto somebody else's business. It is the whole world, which is what it had been demanding to be for about a year.\n\n[h2]What we kept[/h2]\n\nMore than you would think, and less than you would think.\n\nAll The Dots kept its name. It was always the right name and there was never a conversation about changing it. If you played the Prologue in May, you stood in it.\n\nThe Gangs came with us, adjusted for the period and for a world where they are the main event.\n\nOctane came with us. He was the player's mentor in Shady Deals and he is the player's \"mentor\" here, a role that works considerably better when the player is a young man who genuinely knows nothing yet.\n\n[img]{STEAM_CLAN_IMAGE}/35762680/00afb2a9b5dcce151a9bbe100b68627f14093f53.png[/img]\n\nMost mechanics kept their names, though nearly all of them changed shape once they were feeding a full game loop.\n\nUnderneath that it is a rebuild. New code. Around ninety percent of the assets in the game today were made or remade from scratch. What survives from Shady Deals is the theme, the names and the design we developed during the Shady Deals phase.\n\n[img]{STEAM_CLAN_IMAGE}/35762680/bbc337d6888929e22024f00aafb1815a0e766fa9.png[/img]\n\nThe most valuable thing we carried over was the design conclusions. We spent a long time building a version of this that did not work, and by the end we knew exactly why. That is expensive knowledge, so nothing in Roadhouse Simulator is a first draft.\n\n[hr][/hr]\n\n[h2]The Demo is out today[/h2]\n\nIt is free, obviously, and it continues from the Prologue.\n\n[previewyoutube=i0OMiDP72K4;full][/previewyoutube]\n[h3]What's new[/h3]\n\n[list]\n[*] The bar end to end, the one you already know.\n[*] More beer types, each bringing its own set of trouble to the Bar.\n[*] Working under the watchful eye of the Police.\n[*] The Hype you need to manage to keep your guests entertained.\n[*] If you are good at your job you will gain Influence, and you can spend it expanding beyond the walls of the Roadhouse.\n[/list]\n[h2]Where we are right now[/h2]\n\nThe DLC is gone. Absorbed. The Steam page is down. Everything it was going to be is either in Roadhouse Simulator already or on its way there.\n\nIt is a standalone game and you do not need Gas Station Simulator to play it. It is the Uncle's story from the beginning, built to work as somebody's first game in this world.\n\n[b]The Demo is live. Go and see whether we were right.[/b]\n----------------------------------------------------------------------------------------------------------------\n[url=\"https://discord.gg/dragoent\"][img src=\"{STEAM_CLAN_IMAGE}/35762680/a3d6127a435690380048eafa366c0b046beb190c.gif\"][/img][/url]\n----------------------------------------------------------------------------------------------------------------\nWant more capybaras? Check our upcoming [b]free Airport Contraband - Prologue[/b]:\n[dynamiclink href=\"https://store.steampowered.com/app/3199880/Airport_Contraband_Prologue/?utm_source=steam&utm_medium=devlog&utm_campaign=\"][/dynamiclink]\nCheck Our [b]Demo[/b] of [b]Roadhouse Simulator[/b]:\n[dynamiclink href=\"https://store.steampowered.com/app/4704270/Roadhouse_Simulator_Demo/?utm_source=steam&utm_medium=devlog&utm_campaign=rh_demo\"][/dynamiclink]\n",
+    "commentcount": 20,
+    "tags": [
+     "mod_reviewed",
+     "ModAct_1827889981_1786630369_0",
+     "ModAct_1607812438_1786721485_4",
+     "ModAct_1426387032_1787795225_4",
+     "ModAct_1426387032_1787796645_4"
+    ],
+    "language": 0,
+    "hidden": 0,
+    "forum_topic_id": "587308895728433309",
+    "event_gid": "707779551921440187",
+    "voteupcount": 222,
+    "votedowncount": 22,
+    "ban_check_result": 0,
+    "banned": 0
+   },
+   "published": 1,
+   "hidden": 0,
+   "rtime32_visibility_start": 1786629600,
+   "rtime32_visibility_end": 0,
+   "broadcaster_accountid": 0,
+   "follower_count": 0,
+   "ignore_count": 0,
+   "forum_topic_id": "587308895728433309",
+   "rtime32_last_modified": 1797191525,
+   "news_post_gid": "0",
+   "rtime_mod_reviewed": 1787796646,
+   "featured_app_tagid": 0,
+   "referenced_appids": [],
+   "build_id": 0,
+   "build_branch": "",
+   "unlisted": 0,
+   "rtime_created": 1786450164,
+   "votes_up": 222,
+   "votes_down": 22,
+   "comment_type": "ForumTopic",
+   "gidfeature": "1628537372818270260",
+   "gidfeature2": "587308895728433309",
+   "video_preview_type": "youtube",
+   "video_preview_id": "i0OMiDP72K4",
+   "clan_steamid_original": "103582791465284088"
+  }
+ ],
+ "success": 1
+}

@@ -1,0 +1,194 @@
+ADDRESS: https://store.steampowered.com/api/storesearch/?term=Arcade%20Paradise&l=english&cc=us
+READ ON: 2026-12-25
+
+{
+ "total": 10,
+ "items": [
+  {
+   "type": "app",
+   "name": "Arcade Paradise",
+   "id": 1388870,
+   "price": {
+    "currency": "USD",
+    "initial": 1999,
+    "final": 439
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1388870/99562ab7abb8d28ec85a4131b746a823818c52b5/capsule_231x87.jpg?t=1797506050",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  },
+  {
+   "type": "app",
+   "name": "Arcade Paradise VR",
+   "id": 2676160,
+   "price": {
+    "currency": "USD",
+    "initial": 1999,
+    "final": 899
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2676160/capsule_231x87.jpg?t=1765814681",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Arcade Paradise - Vostok Inc. Pinball",
+   "id": 2217404,
+   "price": {
+    "currency": "USD",
+    "initial": 199,
+    "final": 153
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2217404/capsule_231x87.jpg?t=1706866700",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  },
+  {
+   "type": "app",
+   "name": "Arcade Paradise - Kung Fury: Street Rage",
+   "id": 2217400,
+   "price": {
+    "currency": "USD",
+    "initial": 299,
+    "final": 230
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2217400/capsule_231x87.jpg?t=1716475454",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  },
+  {
+   "type": "app",
+   "name": "Arcade Paradise - Arcade Paradise EP",
+   "id": 2303250,
+   "price": {
+    "currency": "USD",
+    "initial": 399,
+    "final": 307
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2303250/capsule_231x87.jpg?t=1716473933",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": true
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Arcade Paradise - Empathy",
+   "id": 1986511,
+   "price": {
+    "currency": "USD",
+    "initial": 199,
+    "final": 153
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1986511/capsule_231x87.jpg?t=1716475421",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  },
+  {
+   "type": "app",
+   "name": "Arcade Paradise - Smoke 'em",
+   "id": 1986512,
+   "price": {
+    "currency": "USD",
+    "initial": 199,
+    "final": 153
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1986512/capsule_231x87.jpg?t=1716475550",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  },
+  {
+   "type": "app",
+   "name": "Aaero2: Arcade Paradise OST",
+   "id": 4164880,
+   "price": {
+    "currency": "USD",
+    "initial": 299,
+    "final": 254
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4164880/5a6c64a4e6b808bca3944e6707340a3bdd0d2e8e/capsule_231x87.jpg?t=1765886519",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": true
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Arcade Paradise - Penguin Push",
+   "id": 2217402,
+   "price": {
+    "currency": "USD",
+    "initial": 199,
+    "final": 153
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2217402/capsule_231x87.jpg?t=1716475484",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  },
+  {
+   "type": "app",
+   "name": "Arcade Paradise Original Soundtrack",
+   "id": 2021100,
+   "price": {
+    "currency": "USD",
+    "initial": 999,
+    "final": 769
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2021100/capsule_231x87.jpg?t=1716474021",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": true
+   },
+   "streamingvideo": false
+  }
+ ]
+}

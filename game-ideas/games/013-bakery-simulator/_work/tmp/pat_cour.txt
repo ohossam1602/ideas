@@ -1,0 +1,1 @@
+(courier|delivery (guy|man|driver|person)|driver|kurier|курьер|外卖|快递|配達員|배달(원|기사)).{0,80}(fail|late|lost|never|not arrive|didn.?t (arrive|deliver|make)|steal|stole|delay|провал|не довез|не доед|опозд|迟到|超时|丢|失败|失敗|遅れ|실패|늦)|(fail|失败|失敗).{0,40}(courier|deliver|快递|外卖|配達)

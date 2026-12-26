@@ -1,0 +1,366 @@
+ADDRESS: https://store.steampowered.com/api/appdetails?appids=3710840&cc=us
+READ ON: 2026-12-25
+
+{
+ "3710840": {
+  "success": true,
+  "data": {
+   "type": "game",
+   "name": "House Flipper Remastered Collection",
+   "steam_appid": 3710840,
+   "required_age": 0,
+   "is_free": false,
+   "controller_support": "full",
+   "detailed_description": "<p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710840/extras/0c028b9ca33a1acc0cc0d05c7dd8773e.avif?t=1797244164\" data-big-src=https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710840/extras_big/0c028b9ca33a1acc0cc0d05c7dd8773e.avif?t=1797244164 width=1560 height=878 /></span></p><h2 class=\"bb_tag\" ><strong>RENOVATION NEVER LOOKED SO GOOD</strong></h2><p class=\"bb_paragraph\" >House Flipper Remastered Collection is your upgraded ticket to the satisfying world of renovation chaos. Step into the boots of a one-person crew and transform those filthy, devastated properties into real gems. Now with better visuals, voice acting, and fresh content – it’s flipping, just way better.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710840/extras/d57bc1926052d4d7576dc0e60824d84d.poster.avif?t=1797244164\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710840/extras/d57bc1926052d4d7576dc0e60824d84d.webm?t=1797244164\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710840/extras/d57bc1926052d4d7576dc0e60824d84d.mp4?t=1797244164\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" ><strong>REVAMPED STORYLINE</strong></h2><p class=\"bb_paragraph\" >Meet new faces, enjoy full voice acting, and follow a reimagined narrative that adds charm and character to every mission. Renovating has never felt so personal.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710840/extras/2ce8dbea6ddb6d221354d0374bff79a2.poster.avif?t=1797244164\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710840/extras/2ce8dbea6ddb6d221354d0374bff79a2.webm?t=1797244164\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710840/extras/2ce8dbea6ddb6d221354d0374bff79a2.mp4?t=1797244164\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" > <strong>MEANING OF LOVE!</strong></h2><p class=\"bb_paragraph\" >Get to know new stories, crafted specially for the new, fresh House Flipper. In this cozy chaos, be a witness to different types of love. Help newlyweds renovate their own place, or help someone express their love for coffee truly! Expect charming characters, emotional twists, and homes that come with a story… And maybe a spark or two.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710840/extras/9119780601102afcccbb54b9e595bc98.poster.avif?t=1797244164\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710840/extras/9119780601102afcccbb54b9e595bc98.webm?t=1797244164\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710840/extras/9119780601102afcccbb54b9e595bc98.mp4?t=1797244164\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" ><strong>WORK SMARTER NOT HARDER</strong></h2><p class=\"bb_paragraph\" >We know that time is money in the flipping business. That’s why we’ve introduced massive Quality of Life improvements to streamline your hard work. Say goodbye to tedious tasks with the new area cleanup and multi-block demolition mechanics. Now you can pull weeds, gather trash, and smash through entire walls in seconds. Less grind means more time to focus on the most satisfying parts of your renovation!</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710840/extras/9c4a8fee6cef22e3c7f78c8e1e74b146.poster.avif?t=1797244164\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710840/extras/9c4a8fee6cef22e3c7f78c8e1e74b146.webm?t=1797244164\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710840/extras/9c4a8fee6cef22e3c7f78c8e1e74b146.mp4?t=1797244164\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" ><strong>10 DLCs IN ONE PACKAGE</strong></h2><p class=\"bb_paragraph\" >New to flipping or returning for more? You’re in for a treat. House Flipper Remaster bundles 10 previous expansions in one ultimate edition, making it the most complete version of the game to date. Everything’s here – now it’s your turn to make it beautiful.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710840/extras/45e6245d7f9028256c750f7f086b8ad2.poster.avif?t=1797244164\" width=960 height=540 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710840/extras/45e6245d7f9028256c750f7f086b8ad2.webm?t=1797244164\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710840/extras/45e6245d7f9028256c750f7f086b8ad2.mp4?t=1797244164\" type=\"video/mp4\"></video></span></p>",
+   "about_the_game": "<p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710840/extras/0c028b9ca33a1acc0cc0d05c7dd8773e.avif?t=1797244164\" data-big-src=https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710840/extras_big/0c028b9ca33a1acc0cc0d05c7dd8773e.avif?t=1797244164 width=1560 height=878 /></span></p><h2 class=\"bb_tag\" ><strong>RENOVATION NEVER LOOKED SO GOOD</strong></h2><p class=\"bb_paragraph\" >House Flipper Remastered Collection is your upgraded ticket to the satisfying world of renovation chaos. Step into the boots of a one-person crew and transform those filthy, devastated properties into real gems. Now with better visuals, voice acting, and fresh content – it’s flipping, just way better.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710840/extras/d57bc1926052d4d7576dc0e60824d84d.poster.avif?t=1797244164\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710840/extras/d57bc1926052d4d7576dc0e60824d84d.webm?t=1797244164\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710840/extras/d57bc1926052d4d7576dc0e60824d84d.mp4?t=1797244164\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" ><strong>REVAMPED STORYLINE</strong></h2><p class=\"bb_paragraph\" >Meet new faces, enjoy full voice acting, and follow a reimagined narrative that adds charm and character to every mission. Renovating has never felt so personal.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710840/extras/2ce8dbea6ddb6d221354d0374bff79a2.poster.avif?t=1797244164\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710840/extras/2ce8dbea6ddb6d221354d0374bff79a2.webm?t=1797244164\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710840/extras/2ce8dbea6ddb6d221354d0374bff79a2.mp4?t=1797244164\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" > <strong>MEANING OF LOVE!</strong></h2><p class=\"bb_paragraph\" >Get to know new stories, crafted specially for the new, fresh House Flipper. In this cozy chaos, be a witness to different types of love. Help newlyweds renovate their own place, or help someone express their love for coffee truly! Expect charming characters, emotional twists, and homes that come with a story… And maybe a spark or two.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710840/extras/9119780601102afcccbb54b9e595bc98.poster.avif?t=1797244164\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710840/extras/9119780601102afcccbb54b9e595bc98.webm?t=1797244164\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710840/extras/9119780601102afcccbb54b9e595bc98.mp4?t=1797244164\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" ><strong>WORK SMARTER NOT HARDER</strong></h2><p class=\"bb_paragraph\" >We know that time is money in the flipping business. That’s why we’ve introduced massive Quality of Life improvements to streamline your hard work. Say goodbye to tedious tasks with the new area cleanup and multi-block demolition mechanics. Now you can pull weeds, gather trash, and smash through entire walls in seconds. Less grind means more time to focus on the most satisfying parts of your renovation!</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710840/extras/9c4a8fee6cef22e3c7f78c8e1e74b146.poster.avif?t=1797244164\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710840/extras/9c4a8fee6cef22e3c7f78c8e1e74b146.webm?t=1797244164\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710840/extras/9c4a8fee6cef22e3c7f78c8e1e74b146.mp4?t=1797244164\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" ><strong>10 DLCs IN ONE PACKAGE</strong></h2><p class=\"bb_paragraph\" >New to flipping or returning for more? You’re in for a treat. House Flipper Remaster bundles 10 previous expansions in one ultimate edition, making it the most complete version of the game to date. Everything’s here – now it’s your turn to make it beautiful.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710840/extras/45e6245d7f9028256c750f7f086b8ad2.poster.avif?t=1797244164\" width=960 height=540 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710840/extras/45e6245d7f9028256c750f7f086b8ad2.webm?t=1797244164\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710840/extras/45e6245d7f9028256c750f7f086b8ad2.mp4?t=1797244164\" type=\"video/mp4\"></video></span></p>",
+   "short_description": "Guess who's back – and shinier than ever! House Flipper Remastered Collection lets you become a one-person renovation crew. Clean, build, decorate, and sell for profit! Now with better graphics, voice acting, all expansions in one toolbox, and some more heartfelt addition. It’s flipping time!",
+   "supported_languages": "English<strong>*</strong>, French, Italian, German, Spanish - Spain, Czech, Dutch, Greek, Hungarian, Japanese, Korean, Norwegian, Polish, Portuguese - Brazil, Portuguese - Portugal, Romanian, Russian, Simplified Chinese, Spanish - Latin America, Traditional Chinese, Turkish, Ukrainian<br><strong>*</strong>languages with full audio support",
+   "reviews": "“It’s simply a more beautiful, more complete, and polished version of what we already know so well.”<br>8.5/10 – Zdobywcy Gier<br><br>“House Flipper Remastered Collection is a rich, generous and content-filled remaster that manages to further enhance a formula that is still surprisingly effective today.”<br>8/10 – Crazy Game Community<br><br>“House Flipper Remastered Collection is the House Flipper series in its best form. It gives the player instant access to content that increases playtime and overall enjoyment many times over.”<br>9/10 – Sirus Gaming<br>",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710840/7ac08c1fea320a93dfb9c834e89cc35a11975466/header.jpg?t=1797244164",
+   "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710840/515ba950291d8356aa7439b8c5740ce1df7edbe8/capsule_231x87.jpg?t=1797244164",
+   "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710840/515ba950291d8356aa7439b8c5740ce1df7edbe8/capsule_184x69.jpg?t=1797244164",
+   "website": null,
+   "pc_requirements": {
+    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system<br></li><li><strong>OS:</strong> Windows 10 or later versions, 64-bit<br></li><li><strong>Processor:</strong> AMD Ryzen 5 3600<br></li><li><strong>Memory:</strong> 8 GB RAM<br></li><li><strong>Graphics:</strong> RX 6500 8GB | NVIDIA GTX 1660 or equivalent performance &amp; VRAM<br></li><li><strong>DirectX:</strong> Version 11<br></li><li><strong>Storage:</strong> 40 GB available space<br></li><li><strong>Additional Notes:</strong> SATA SSD</li></ul>",
+    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system<br></li><li><strong>OS:</strong> Windows 11 or later versions, 64-bit<br></li><li><strong>Processor:</strong> Intel i5 9600k | AMD Ryzen 5 5600x<br></li><li><strong>Memory:</strong> 16 GB RAM<br></li><li><strong>Graphics:</strong> 8GBs VRAM | NVIDIA RTX-2070 | AMD Radeon RX 6700<br></li><li><strong>DirectX:</strong> Version 12<br></li><li><strong>Storage:</strong> 40 GB available space<br></li><li><strong>Additional Notes:</strong> VME SSD</li></ul>"
+   },
+   "mac_requirements": {
+    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li>Requires an Apple processor<br></li><li><strong>OS:</strong> Latest macOS<br></li><li><strong>Processor:</strong> Apple M3 Pro or better<br></li><li><strong>Memory:</strong> 16 GB RAM<br></li><li><strong>Graphics:</strong> Apple M3 Pro or better<br></li><li><strong>Storage:</strong> 30 GB available space<br></li><li><strong>Additional Notes:</strong> Min specs can run the game on very low to medium settings.</li></ul>",
+    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li>Requires an Apple processor</li></ul>"
+   },
+   "linux_requirements": {
+    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"></ul>",
+    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"></ul>"
+   },
+   "developers": [
+    "Frozen Way"
+   ],
+   "publishers": [
+    "Frozen Way",
+    "Frozen District"
+   ],
+   "price_overview": {
+    "currency": "USD",
+    "initial": 4999,
+    "final": 3249,
+    "discount_percent": 35,
+    "initial_formatted": "$49.99",
+    "final_formatted": "$32.49"
+   },
+   "packages": [
+    1306409
+   ],
+   "package_groups": [
+    {
+     "name": "default",
+     "title": "Buy House Flipper Remastered Collection",
+     "description": "",
+     "selection_text": "Select a purchase option",
+     "save_text": "",
+     "display_type": 0,
+     "is_recurring_subscription": "false",
+     "subs": [
+      {
+       "packageid": 1306409,
+       "percent_savings_text": "-35% ",
+       "percent_savings": 0,
+       "option_text": "House Flipper Remastered Collection - <span class=\"discount_original_price\">$49.99</span> $32.49",
+       "option_description": "",
+       "can_get_free_license": "0",
+       "is_free_license": false,
+       "price_in_cents_with_discount": 3249
+      }
+     ]
+    }
+   ],
+   "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": false
+   },
+   "categories": [
+    {
+     "id": 2,
+     "description": "Single-player"
+    },
+    {
+     "id": 22,
+     "description": "Steam Achievements"
+    },
+    {
+     "id": 28,
+     "description": "Full controller support"
+    },
+    {
+     "id": 29,
+     "description": "Steam Trading Cards"
+    },
+    {
+     "id": 30,
+     "description": "Steam Workshop"
+    },
+    {
+     "id": 67,
+     "description": "Camera Comfort"
+    },
+    {
+     "id": 68,
+     "description": "Custom Volume Controls"
+    },
+    {
+     "id": 80,
+     "description": "#category_playable_at_your_own_pace"
+    },
+    {
+     "id": 74,
+     "description": "Playable without Timed Input"
+    },
+    {
+     "id": 79,
+     "description": "Save Anytime"
+    },
+    {
+     "id": 69,
+     "description": "Stereo Sound"
+    },
+    {
+     "id": 23,
+     "description": "Steam Cloud"
+    },
+    {
+     "id": 62,
+     "description": "Family Sharing"
+    }
+   ],
+   "genres": [
+    {
+     "id": "4",
+     "description": "Casual"
+    },
+    {
+     "id": "23",
+     "description": "Indie"
+    },
+    {
+     "id": "28",
+     "description": "Simulation"
+    }
+   ],
+   "screenshots": [
+    {
+     "id": 0,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710840/f540510575d3e06b3dbbac02a30ff86c8f5de68a/ss_f540510575d3e06b3dbbac02a30ff86c8f5de68a.600x338.jpg?t=1797244164",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710840/f540510575d3e06b3dbbac02a30ff86c8f5de68a/ss_f540510575d3e06b3dbbac02a30ff86c8f5de68a.1920x1080.jpg?t=1797244164"
+    },
+    {
+     "id": 1,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710840/10d03312944d5dce2517603bd6956f49cf12f631/ss_10d03312944d5dce2517603bd6956f49cf12f631.600x338.jpg?t=1797244164",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710840/10d03312944d5dce2517603bd6956f49cf12f631/ss_10d03312944d5dce2517603bd6956f49cf12f631.1920x1080.jpg?t=1797244164"
+    },
+    {
+     "id": 2,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710840/8ad885915c60dcf31b951a14e604feaae5fa7018/ss_8ad885915c60dcf31b951a14e604feaae5fa7018.600x338.jpg?t=1797244164",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710840/8ad885915c60dcf31b951a14e604feaae5fa7018/ss_8ad885915c60dcf31b951a14e604feaae5fa7018.1920x1080.jpg?t=1797244164"
+    },
+    {
+     "id": 3,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710840/07cef3151eb9fa998b63477e6e477bdb6482d885/ss_07cef3151eb9fa998b63477e6e477bdb6482d885.600x338.jpg?t=1797244164",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710840/07cef3151eb9fa998b63477e6e477bdb6482d885/ss_07cef3151eb9fa998b63477e6e477bdb6482d885.1920x1080.jpg?t=1797244164"
+    },
+    {
+     "id": 4,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710840/15a38eada40c96463bdad179f839da6a97d83959/ss_15a38eada40c96463bdad179f839da6a97d83959.600x338.jpg?t=1797244164",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710840/15a38eada40c96463bdad179f839da6a97d83959/ss_15a38eada40c96463bdad179f839da6a97d83959.1920x1080.jpg?t=1797244164"
+    },
+    {
+     "id": 5,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710840/b3cf6e688923f5cb69d3ed182187804dd2f190d4/ss_b3cf6e688923f5cb69d3ed182187804dd2f190d4.600x338.jpg?t=1797244164",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710840/b3cf6e688923f5cb69d3ed182187804dd2f190d4/ss_b3cf6e688923f5cb69d3ed182187804dd2f190d4.1920x1080.jpg?t=1797244164"
+    },
+    {
+     "id": 6,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710840/92f5fc38a2a9235d9f090cc6d7b8c45bd0a352c6/ss_92f5fc38a2a9235d9f090cc6d7b8c45bd0a352c6.600x338.jpg?t=1797244164",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710840/92f5fc38a2a9235d9f090cc6d7b8c45bd0a352c6/ss_92f5fc38a2a9235d9f090cc6d7b8c45bd0a352c6.1920x1080.jpg?t=1797244164"
+    },
+    {
+     "id": 7,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710840/058699190f96c66efb5628b6669e9669fb97c050/ss_058699190f96c66efb5628b6669e9669fb97c050.600x338.jpg?t=1797244164",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710840/058699190f96c66efb5628b6669e9669fb97c050/ss_058699190f96c66efb5628b6669e9669fb97c050.1920x1080.jpg?t=1797244164"
+    },
+    {
+     "id": 8,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710840/c45ac00bb1d62d0678c779b9ec2fdc9c893e8f3c/ss_c45ac00bb1d62d0678c779b9ec2fdc9c893e8f3c.600x338.jpg?t=1797244164",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710840/c45ac00bb1d62d0678c779b9ec2fdc9c893e8f3c/ss_c45ac00bb1d62d0678c779b9ec2fdc9c893e8f3c.1920x1080.jpg?t=1797244164"
+    },
+    {
+     "id": 9,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710840/fe618daad8c89a3ac003c11d458b37fc544efdbf/ss_fe618daad8c89a3ac003c11d458b37fc544efdbf.600x338.jpg?t=1797244164",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710840/fe618daad8c89a3ac003c11d458b37fc544efdbf/ss_fe618daad8c89a3ac003c11d458b37fc544efdbf.1920x1080.jpg?t=1797244164"
+    },
+    {
+     "id": 10,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710840/c48654f879bc1226f51e60376dc6e8885220356c/ss_c48654f879bc1226f51e60376dc6e8885220356c.600x338.jpg?t=1797244164",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710840/c48654f879bc1226f51e60376dc6e8885220356c/ss_c48654f879bc1226f51e60376dc6e8885220356c.1920x1080.jpg?t=1797244164"
+    },
+    {
+     "id": 11,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710840/9f153a47ef72859d4d30511009a7e50cd8fa5bfe/ss_9f153a47ef72859d4d30511009a7e50cd8fa5bfe.600x338.jpg?t=1797244164",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710840/9f153a47ef72859d4d30511009a7e50cd8fa5bfe/ss_9f153a47ef72859d4d30511009a7e50cd8fa5bfe.1920x1080.jpg?t=1797244164"
+    },
+    {
+     "id": 12,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710840/1ecc6df24cdbc4b80d2196c99f4566c4954984e9/ss_1ecc6df24cdbc4b80d2196c99f4566c4954984e9.600x338.jpg?t=1797244164",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710840/1ecc6df24cdbc4b80d2196c99f4566c4954984e9/ss_1ecc6df24cdbc4b80d2196c99f4566c4954984e9.1920x1080.jpg?t=1797244164"
+    }
+   ],
+   "movies": [
+    {
+     "id": 257350138,
+     "name": "House Flipper Remastered Collection - Release Trailer",
+     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257350138/883f129b3b72034cc3efe3367975813d052bf64c/movie_600x337.jpg?t=1787154849",
+     "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/3710840/579200434/82b67999ab536f84735945019bfd62ff38ea65cd/1787152896/dash_av1.mpd?t=1787154849",
+     "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/3710840/579200434/82b67999ab536f84735945019bfd62ff38ea65cd/1787152896/dash_h264.mpd?t=1787154849",
+     "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/3710840/579200434/82b67999ab536f84735945019bfd62ff38ea65cd/1787152896/hls_264_master.m3u8?t=1787154849",
+     "highlight": true
+    },
+    {
+     "id": 257218900,
+     "name": "House Flipper Remastered Collection - Gameplay Trailer",
+     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257218900/6a72658d8b4d1dc73b0944af35227387e532ff5c/movie_600x337.jpg?t=1760638324",
+     "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/3710840/236435034/d966f07b7ab837e214f557948933a9ac09f5a0c9/1760637225/dash_av1.mpd?t=1760638324",
+     "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/3710840/236435034/d966f07b7ab837e214f557948933a9ac09f5a0c9/1760637225/dash_h264.mpd?t=1760638324",
+     "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/3710840/236435034/d966f07b7ab837e214f557948933a9ac09f5a0c9/1760637225/hls_264_master.m3u8?t=1760638324",
+     "highlight": false
+    }
+   ],
+   "recommendations": {
+    "total": 1231
+   },
+   "achievements": {
+    "total": 56,
+    "highlighted": [
+     {
+      "icon": "b7865b5aa6d1fdfc4b76a326c6a7576eca40425a.jpg",
+      "localized_name": "Do it ASAP",
+      "archived": 0,
+      "hidden": 0,
+      "name": "Do it ASAP",
+      "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3710840/b7865b5aa6d1fdfc4b76a326c6a7576eca40425a.jpg"
+     },
+     {
+      "icon": "78fbfebb67dd0e59e9974c0245b17a77f4f2e5f5.jpg",
+      "localized_name": "Perfectionist",
+      "archived": 0,
+      "hidden": 0,
+      "name": "Perfectionist",
+      "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3710840/78fbfebb67dd0e59e9974c0245b17a77f4f2e5f5.jpg"
+     },
+     {
+      "icon": "298f7a027a68d5a2b7e3a2091ca609d94c5283ba.jpg",
+      "localized_name": "Knock, knock",
+      "archived": 0,
+      "hidden": 0,
+      "name": "Knock, knock",
+      "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3710840/298f7a027a68d5a2b7e3a2091ca609d94c5283ba.jpg"
+     },
+     {
+      "icon": "c514112bd77a4e6cdb90bdaf56554851477cb781.jpg",
+      "localized_name": "Junior estate agent",
+      "archived": 0,
+      "hidden": 0,
+      "name": "Junior estate agent",
+      "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3710840/c514112bd77a4e6cdb90bdaf56554851477cb781.jpg"
+     },
+     {
+      "icon": "293d4a188eed0ee83c24cf1c27d91c1df131f71d.jpg",
+      "localized_name": "Real estate agent",
+      "archived": 0,
+      "hidden": 0,
+      "name": "Real estate agent",
+      "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3710840/293d4a188eed0ee83c24cf1c27d91c1df131f71d.jpg"
+     },
+     {
+      "icon": "c1cbf52195c0f1da2f02232751aaf45cf32ea634.jpg",
+      "localized_name": "Negotiator",
+      "archived": 0,
+      "hidden": 0,
+      "name": "Negotiator",
+      "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3710840/c1cbf52195c0f1da2f02232751aaf45cf32ea634.jpg"
+     },
+     {
+      "icon": "b7dde8ff6bae22e1a4c6fc787019134be19506d4.jpg",
+      "localized_name": "First money",
+      "archived": 0,
+      "hidden": 0,
+      "name": "First money",
+      "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3710840/b7dde8ff6bae22e1a4c6fc787019134be19506d4.jpg"
+     },
+     {
+      "icon": "50be5487e127c5f9af1fd4e4f0249d1c66f23aa1.jpg",
+      "localized_name": "Car mechanic",
+      "archived": 0,
+      "hidden": 0,
+      "name": "Car mechanic",
+      "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3710840/50be5487e127c5f9af1fd4e4f0249d1c66f23aa1.jpg"
+     },
+     {
+      "icon": "5b66b36d92a00383a71adc274743f746d00fe67f.jpg",
+      "localized_name": "Strongman",
+      "archived": 0,
+      "hidden": 0,
+      "name": "Strongman",
+      "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3710840/5b66b36d92a00383a71adc274743f746d00fe67f.jpg"
+     },
+     {
+      "icon": "41ce216e54c3cf6beeaf7b55e07dda966ea387af.jpg",
+      "localized_name": "Millionaire",
+      "archived": 0,
+      "hidden": 0,
+      "name": "Millionaire",
+      "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3710840/41ce216e54c3cf6beeaf7b55e07dda966ea387af.jpg"
+     }
+    ]
+   },
+   "release_date": {
+    "coming_soon": false,
+    "date": "Jun 4, 2026"
+   },
+   "support_info": {
+    "url": "",
+    "email": "support@frozenway.games"
+   },
+   "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/3710840?t=1797244164",
+   "background_raw": "https://store.akamai.steamstatic.com/images/storepagebackground/app/3710840?t=1797244164",
+   "content_descriptors": {
+    "ids": [],
+    "notes": null
+   },
+   "ratings": {
+    "dejus": {
+     "rating_generated": "1",
+     "rating": "10",
+     "required_age": "10",
+     "banned": "0",
+     "use_age_gate": "0",
+     "descriptors": ""
+    },
+    "steam_germany": {
+     "rating_generated": "1",
+     "rating": "6",
+     "required_age": "6",
+     "banned": "0",
+     "use_age_gate": "0",
+     "descriptors": "Alkohol / Tabak"
+    },
+    "igrs": {
+     "rating_generated": "1",
+     "rating": "15",
+     "required_age": "15",
+     "banned": "0",
+     "use_age_gate": "0",
+     "descriptors": "Rokok dan/atau rokok elektronik, minuman beralkohol, narkotika, psikotropika, dan/atau zat adiktif lainnya"
+    }
+   }
+  }
+ }
+}

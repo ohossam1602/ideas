@@ -1,0 +1,89 @@
+ADDRESS: https://codingace.net/general/pc_building_simulator_3dmark.html
+READ ON: 2026-12-25
+
+# PC Building Simulator 3DMark Calculator
+
+## Advanced Calculator
+
+## Example Data Table
+| Build Type | CPU Base | GPU Base | Memory | Cooling | Expected Use
+| Starter build | 5200 | 6200 | 16 GB at 3200 MHz | 60 | Entry missions and budget planning
+| Balanced build | 9500 | 12500 | 32 GB at 3600 MHz | 78 | Strong gaming benchmark target
+| Enthusiast build | 17000 | 24000 | 64 GB at 5200 MHz | 90 | High score tuning and upgrade testing
+
+## Formula Used
+
+This tool uses an estimated benchmark model. It is not an official score engine. The main score uses weighted component strength, cooling, memory support, storage support, balance, and power headroom.
+
+CPU effective score = CPU base score × core factor × clock factor × overclock factor × thermal factor.
+
+GPU effective score = GPU base score × clock factor × memory factor × overclock factor × thermal factor.
+
+Final estimate = weighted GPU score + weighted CPU score + weighted memory score + weighted storage score. The result is then adjusted by balance factor and power factor.
+
+Gaming profile gives more weight to graphics. Workstation profile gives more weight to processor strength. Balanced profile keeps both sides closer.
+
+## How to Use This Calculator
+- Enter a build name for your simulator setup.
+- Add CPU and GPU base scores from your own notes.
+- Enter clock speeds, overclock levels, memory, and storage details.
+- Set cooling, airflow, and power headroom values.
+- Choose the benchmark profile that matches your goal.
+- Press Calculate to view the result below the header.
+- Use CSV or PDF export to save the build report.
+
+## About this benchmark planner
+
+A PC Building Simulator 3DMark calculator helps players estimate a virtual benchmark before they commit parts inside a build. The score is not an official benchmark result. It is a planning model. It combines graphics strength, processor strength, memory behavior, storage support, power headroom, and cooling quality. These factors matter because the game rewards balanced systems more than mismatched builds.
+
+### Why balance matters
+
+A very strong graphics card can lose value when the processor is weak. A fast processor can also wait on a weaker graphics card. Memory speed and capacity add smaller gains, yet they can still decide close targets. Cooling affects both main chips. Poor airflow reduces safe overclocking room. Low power headroom can also create unstable results. This tool makes those relationships visible before you swap parts.
+
+### Advanced score inputs
+
+The calculator uses base component scores as flexible placeholders. You may enter numbers from your own saved builds, part lists, or comparison notes. Clock speed and overclock fields add controlled multipliers. The model also gives extra room to dual channel and quad channel memory. Storage has a light effect because most benchmark points come from processor and graphics work. Target score and cost fields help compare upgrade value.
+
+### Interpreting the result
+
+The final estimate is supported by graphics, physics, and combined subscores. Graphics score shows video card strength. Physics score shows processor and memory strength. Combined score shows how well the build works as a whole. The bottleneck note explains the weakest area. The upgrade tip gives a practical next step.
+
+Good records also prevent guesswork. Save the original score, then change one item. Check the new estimate and note the reason. This method reveals which part gives the largest gain per credit. It also exposes upgrades that look exciting but add little value. Builders can repeat the process until the target is realistic. The result becomes easier to explain and defend later.
+
+### Best use
+
+Use the calculator as a guide, not a promise. Real simulator results can vary by game version, part database, tuning choices, and mission rules. Run several scenarios. Compare one upgrade at a time. Export each result to track progress. Careful testing creates better virtual builds and smarter budgets.
+
+## FAQs
+
+### Is this an official benchmark calculator?
+
+No. It is an estimation tool for planning simulator builds. Use it to compare parts, tuning choices, and upgrade paths before testing inside the game.
+
+### What should I enter as base scores?
+
+Use your saved benchmark notes, part comparison sheets, or known component estimates. Keep the same source for every build, so comparisons stay consistent.
+
+### Why does cooling affect the score?
+
+Cooling controls safe overclocking room. Weak cooling and poor airflow reduce the thermal factor, which lowers effective processor and graphics performance.
+
+### Why is storage included?
+
+Storage has a small effect in this model. It supports the total platform score, but processor and graphics card strength remain the largest drivers.
+
+### What does target gap mean?
+
+Target gap compares the estimated score with your goal. A positive value means the build passes the target. A negative value means more tuning is needed.
+
+### What is score per cost unit?
+
+It divides estimated score by total build cost. Use it to compare value between two builds with different budgets and part choices.
+
+### Can I export my results?
+
+Yes. Use the CSV button for spreadsheet records. Use the PDF button for a simple report that can be saved or shared.
+
+### Why does the bottleneck note change?
+
+The bottleneck note compares effective processor strength, graphics strength, cooling, and power headroom. It changes when one area limits the build.

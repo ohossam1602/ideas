@@ -1,0 +1,189 @@
+ADDRESS: https://xgamingserver.com/tools/schedule-1/mixer
+READ ON: 2026-12-25
+
+# Schedule 1 Mixer Recipe Calculator — Free Online Tool | XGamingServer Tools
+
+# Schedule 1 Mixer Recipe Calculator
+
+Pick a base product (OG Kush, Sour Diesel, Green Crack, Granddaddy Purple, Meth, Cocaine), stack up to 8 ingredients, and see resulting effects, addictiveness, and sell price in real time. Mirrors the in-game mixing transformation rules.
+
+Schedule 1 server hosting from XGamingServer — instant setup, DDoS protection, mod support, and 24/7 help. 30% off your first month.
+
+Base Product
+
+## Ingredient Chain (0)
+
+Click ingredients below to build your mix.
+
+## Add Ingredient
+
+## Result
+
+Base price
+
+$38
+
+Effect multiplier
+
++10%
+
+Sell price
+
+$42
+
+Ingredient cost
+
+-$0
+
+Profit per unit
+
+$42
+
+Total addiction
+
+0.000
+
+Effects
+
+1 / 8
+
+Active effects
+
+Calming
+
+Uses an additive effect model — each ingredient adds its primary effect when there's room (max 8). The real game also runs transformation rules (effect A in the mix can flip effect B into C). Those rules aren't publicly enumerated, so treat this calculator as a lower-bound estimate of what a real mix produces — your in-game numbers may be higher.
+
+## How the Schedule 1 Mixer Calculator works
+
+In Schedule 1, every mix has a base product (one of six: OG Kush, Sour Diesel, Green Crack, Granddaddy Purple, Meth, or Cocaine) and up to eight stacked effects contributed by mixing ingredients (Cuke, Banana, Paracetamol, Donut, Viagra, Mouth Wash, Flu Medicine, Gasoline, Energy Drink, Motor Oil, Mega Bean, Chili, Battery, Iodine, Addy, Horse Semen). The sell price of the resulting product is calculated as base price × (1 + sum of effect multipliers), and customer addiction is the sum of each effect's addiction value.
+
+This calculator lets you pick a base, stack ingredients in order, and see the live sell price, profit margin (sell price minus ingredient cost), addiction total, and effect list update in real time. It's the fastest way to test a recipe idea before you buy the ingredients in-game.
+
+## Base products and their starting effects
+| Base Product | Type | Base Price | Starting Effect
+| OG Kush | Weed | $38 | Calming
+| Sour Diesel | Weed | $40 | Refreshing
+| Green Crack | Weed | $43 | Energizing
+| Granddaddy Purple | Weed | $44 | Sedating
+| Meth | Stimulant | $70 | —
+| Cocaine | Stimulant | $150 | —
+
+## How to find the best mix for your customer
+- Open the Customer Database and look up your target customer's three favorite effects.
+- In the mixer, pick a base product (heavier-margin customers in Suburbia / Uptown justify Cocaine; Northtown is fine on weed strains).
+- Stack ingredients whose primary effects match your customer's favorites — match all three for the highest payout.
+- Fill remaining slots (up to 8) with high-multiplier effects (Shrinking +60%, Anti-Gravity +54%, Long Faced +52%, Electrifying +50%, Glowing +48%, Tropic Thunder +46%, Thought-Provoking +44%, Jennerising +42%).
+- Check the profit margin — if ingredient cost > effect markup, simplify the recipe.
+
+## Schedule 1 mixer FAQ
+
+How many effects can one Schedule 1 mix have?
+
+A maximum of 8 effects per mix. Ingredients beyond that don't add new effects — the chain is full. The calculator enforces this cap.
+
+What does the multiplier on each effect mean?
+
+The value multiplier increases the base product's sell price. With Shrinking (+60%) on Cocaine ($150 base), the price becomes $150 × 1.60 = $240. Stack multiple effects and the multipliers add together (Shrinking + Anti-Gravity = 60% + 54% = +114% → $150 × 2.14 = $321).
+
+Why does my in-game mix have more effects than the calculator shows?
+
+Schedule 1's mix engine also applies transformation rules — for example, an ingredient containing one effect can flip another existing effect into something else. Those rules aren't publicly enumerated yet, so this calculator uses the additive model that every Schedule 1 calculator currently uses as a baseline. Treat outputs here as a lower bound on what's possible in the real game.
+
+Should I always sell Cocaine instead of Weed?
+
+Cocaine has the highest base price ($150) and the highest profit ceiling, but it's only economical when you have the supply chain in place — Cocaine ingredients are expensive to acquire early. Weed strains (especially Granddaddy Purple at $44 with Sedating as a free starting effect) are the best risk-adjusted path for most of Northtown and Westville. Cocaine pays off once you're selling to Suburbia / Uptown high-standards customers.
+
+## Related Schedule 1 tools
+- Effects Database — All 34 effects with multipliers and triggers
+- Best Mixes Database — Curated profit-optimized recipes
+- Customer Database — Find who likes which effects
+- Property ROI Calculator — Plan your next property upgrade
+
+## Schedule 1 Mixer Recipe Calculator — FAQ
+
+### Is this Schedule 1 Mixer Recipe Calculator free to use?
+
+Yes, the Schedule 1 Mixer Recipe Calculator is 100% free — no signup required, no hidden fees, no downloads. Everything runs in your browser.
+
+### How accurate is the Schedule 1 Mixer Recipe Calculator?
+
+Values are pulled from the Schedule 1 game files and community-verified formulas. Results match what you see in-game, and we update the tool when the game gets major patches.
+
+### Can I host a Schedule 1 server with XGamingServer?
+
+Yes. XGamingServer offers instant Schedule 1 server hosting with mod support, automatic backups, DDoS protection, and 24/7 support. All popular game settings are pre-configured.
+
+### Does the Mixer Recipe Calculator work on mobile?
+
+Yes, the Mixer Recipe Calculator is fully responsive and works on desktop, tablet, and mobile browsers.
+
+## Schedule 1 guides
+
+Best Schedule 1 Mixing Recipes by Hyland Point DistrictSchedule 1 DedicatedServerMod: Headless Setup with MelonLoaderHow to Install MultiplayerPlus on Schedule 1 (4 to 20 Players)
+
+## You might also need
+
+Effects Database
+
+All 34 effects in Schedule 1 — name, market multiplier, addictiveness, and which substances trigger each. Search and filter by tag.
+
+Hyland Point Map
+
+Interactive Hyland Point map — customers, dealers, properties, suppliers, police stations. Filter by area and entity type. Click any marker for details.
+
+Best Mixes Database
+
+Curated profit-optimized mixes for cocaine, meth, and weed strains. Sortable by sell price, addictiveness, or effect count. With ingredient lists.
+
+Customer Database
+
+Every Hyland Point customer with their area, favorite effects, standards, and character ID. Filter by what to sell them.
+
+## Schedule 1 server admin docs
+
+Read the full Schedule 1 server docs →
+
+Step-by-step guides for installing mods, configuring your server, joining, troubleshooting, and admin commands.
+
+Ready to play?
+
+## Run your own Schedule 1 server with XGamingServer
+
+Instant setup, mods & plugins, DDoS protection and 24/7 human support — your server is live in minutes, no port-forwarding required.
+
+99.9%
+
+Uptime SLA
+
+< 5 min
+
+Instant setup
+
+24/7
+
+Human support
+
+DDoS
+
+Protected
+
+### Pick your plan
+See all plans
+
+Rookie$17.50/mo8 GB RAMRenews $25/moBuy now
+
+PopularPro$24.50/mo12 GB RAMRenews $35/moBuy now
+
+ProMax$31.50/mo16 GB RAMRenews $45/moBuy now
+
+Ultimate$42.00/mo24 GB RAMRenews $60/moBuy now
+
+Built-In Tool
+
+### Schedule 1 Server Hosting
+
+Get managed Schedule 1 server hosting with this tool built into your panel — configure, deploy, and play in minutes. Instant setup, DDoS protection, 24/7 support.
+
+Built-In Config ToolInstant Server SetupDDoS ProtectionExpert 24/7 Support
+
+Get 40% OFFNo setup fees · Cancel anytime

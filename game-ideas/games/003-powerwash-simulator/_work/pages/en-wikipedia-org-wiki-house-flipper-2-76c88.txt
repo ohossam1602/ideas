@@ -1,0 +1,74 @@
+ADDRESS: https://en.wikipedia.org/wiki/House_Flipper_2
+READ ON: 2026-12-25
+
+# House Flipper 2 - Wikipedia
+
+From Wikipedia, the free encyclopedia
+
+2023 video game
+| House Flipper 2
+
+| Developers | Frozen District; Empyrean
+| Publishers | Frozen District; PlayWay
+| Engine | Unity
+| Platforms | Windows; PlayStation 5; Xbox Series X/S; Nintendo Switch 2
+| Release | Windows December 14, 2023 PS5, Xbox Series X/S April 10, 2024 Nintendo Switch 2 October 15, 2026
+| Genre | Simulation
+| Mode | Co-op/Single player
+
+House Flipper 2 is a simulation game developed by Frozen District and Empyrean. Frozen District and PlayWay published it in 2023 for Windows. It is the sequel to House Flipper (2018) and involves flipping real estate.
+
+## Gameplay
+
+Players flip real estate by cleaning up and restoring houses. They can play through a campaign where they are given specific tasks to complete. These tasks must be completed in sequence and are accompanied by a storyline. Assembly mode enables players to build and install items in the house manually, rather than simply clicking them into place, which rewards them with discounts on purchases. Sandbox mode allows players to design a house from scratch, rather than renovating a pre-made one.
+
+## Development
+
+Polish companies Empyrean and Frozen District developed both House Flipper and its sequel. Development began in 2020. The size of the development team more than doubled compared to House Flipper. The team wanted a more uniform art style for House Flipper 2. The first game used asset store packages, each of which had its own art style. Limitations of the previous design led them to develop House Flipper 2 from a new code base, allowing them to implement features like a sandbox mode that were not possible with the original code. House Flipper 2 was released for Windows on December 14, 2023. PlayStation 5 and Xbox Series X/S were released on April 10, 2024.
+
+## Reception
+
+### Critical reviews
+
+House Flipper 2 received "generally favorable reviews", according to review aggregator platform Metacritic. IGN described it as "a worthwhile iterative upgrade" and praised the new graphics and the new sandbox mode. PC Gamer recommended House Flipper on the strength of its sandbox mode, which they felt was exciting. The Guardian compared it to the simple pleasure of popping bubble wrap with the added bonus of numbers that continually grow larger. Although acknowledging that it is not a realistic simulation, TechRadar said it is "absolutely essential" for fans of the first game and called it addictive fun, though they criticized the load times. GamesRadar praised the new visuals, quality of life improvements, and the gameplay, but they said the sandbox mode can feel overwhelming for players used to being given goals.
+
+### Accolades
+| Year | Ceremony | Category | Result | Ref.
+| 2024 | The Steam Awards | Sit Back and Relax | Nominated |
+
+## References
+- 1 2 Dealessandri, Marie (December 12, 2023). "Building House Flipper 2 from the ground up". GamesIndustry.biz. Retrieved December 16, 2023.
+- 1 2 Weber, Rachel (December 15, 2023). "House Flipper 2 Review". IGN. Retrieved December 16, 2023.
+- ↑ "House Flipper 2". Gematsu. Retrieved December 16, 2023.
+- ↑ "House Flipper 2". Metacritic. Retrieved December 16, 2023.
+- ↑ Sykes, Tom (December 12, 2023). "House Flipper 2 review". PC Gamer. Retrieved December 16, 2023.
+- ↑ Reuben, Nic (December 13, 2023). "House Flipper 2 review – moreish and meditative fixer-upper fantasy". The Guardian. Retrieved December 16, 2023.
+- ↑ Wood, Rhys (December 12, 2023). "House Flipper 2 review - a grand design". TechRadar. Retrieved December 16, 2023.
+- ↑ Bellingham, Hope (December 12, 2023). "House Flipper 2 review: 'More satisfying than ever'". GamesRadar. Retrieved December 16, 2023.
+- ↑ "The 2024 Steam Awards". store.steampowered.com. Steam. December 31, 2024. Retrieved January 3, 2025.
+
+## External links
+- Official website
+
+Retrieved from "https://en.wikipedia.org/w/index.php?title=House_Flipper_2&oldid=1379201412"
+
+Categories:
+- 2023 video games
+- Business simulation games
+- Construction and management simulation games
+- Empyrean games
+- Frozen District games
+- Indie games
+- PlayWay games
+- Single-player video games
+- Video games developed in Poland
+- Windows games
+- Job simulation games
+- Cleaning video games
+
+Hidden categories:
+- Use mdy dates from June 2024
+- Articles with short description
+- Short description is different from Wikidata
+- Articles using Infobox video game using locally defined parameters
+- Articles using Wikidata infoboxes with locally defined images

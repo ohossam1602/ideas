@@ -1,0 +1,45 @@
+ADDRESS: https://steamspy.com/api.php?request=appdetails&appid=420560
+READ ON: 2026-12-25
+
+{
+ "appid": 420560,
+ "name": "Firefighting Simulator - The Squad",
+ "developer": "Chronos Unterhaltungssoftware",
+ "publisher": "astragon Entertainment",
+ "score_rank": 66,
+ "positive": 3530,
+ "negative": 768,
+ "userscore": 82,
+ "owners": "500,000 .. 1,000,000",
+ "average_forever": 688,
+ "average_2weeks": 73,
+ "median_forever": 457,
+ "median_2weeks": 73,
+ "price": "499",
+ "initialprice": "2499",
+ "discount": "80",
+ "ccu": 11,
+ "languages": "English, French, German, Spanish - Spain, Italian, Portuguese - Brazil, Japanese, Korean, Polish, Russian, Traditional Chinese, Turkish, Simplified Chinese, Spanish - Latin America",
+ "genre": "Action, Simulation",
+ "tags": {
+  "Simulation": 230,
+  "Multiplayer": 181,
+  "Realistic": 167,
+  "Singleplayer": 165,
+  "Action": 164,
+  "Co-op": 154,
+  "Driving": 145,
+  "Online Co-Op": 145,
+  "3D": 143,
+  "Strategy": 110,
+  "Open World": 85,
+  "Atmospheric": 72,
+  "Adventure": 58,
+  "Casual": 47,
+  "Sandbox": 44,
+  "Action-Adventure": 43,
+  "First-Person": 42,
+  "Third Person": 6,
+  "Job Simulator": 5
+ }
+}

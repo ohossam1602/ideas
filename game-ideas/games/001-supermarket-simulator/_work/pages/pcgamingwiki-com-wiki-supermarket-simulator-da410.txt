@@ -1,0 +1,206 @@
+ADDRESS: https://www.pcgamingwiki.com/wiki/Supermarket_Simulator
+READ ON: 2026-12-25
+
+# Supermarket Simulator
+
+- Page
+- Discussion
+- Read
+- View source
+- View history
+
+# Supermarket Simulator
+
+From PCGamingWiki, the wiki about fixing PC games
+
+This page is a stub: it lacks content and/or basic article components. You can help to expand this page by adding an image or additional information.
+
+Supermarket Simulator
+
+| Developers
+| | Nokta Games
+| Publishers
+| Steam | Nokta Games
+| Microsoft Store | NAISU
+| Release dates
+| Windows | June 19, 2025
+| Reception
+| Metacritic | N/A
+| IGDB | N/A
+| Taxonomy
+| Monetization | One-time game purchase, Subscription gaming service
+| Microtransactions | None
+| Modes | Singleplayer
+| Pacing | Real-time
+| Perspectives | First-person
+| Controls | Direct control
+| Genres | Simulation
+| Art styles | Realistic
+| Themes | Contemporary
+
+| ## Contents; 1 Availability; 2 Monetization; 2.1 Microtransactions; 3 Game data; 3.1 Configuration file(s) location; 3.2 Save game data location; 3.3 Save game cloud syncing; 4 Video; 5 Input; 6 Audio; 6.1 Localizations; 7 Other information; 7.1 API; 7.2 Middleware; 8 System requirements; 9 Notes; 10 References
+
+Supermarket Simulator is a singleplayer first-person simulation game.
+
+## Availability
+| Source | DRM | Notes | Keys | OS
+| Steam | | | |
+| Microsoft Store | | Xbox Play Anywhere. Included with Xbox Game Pass for PC. | |
+
+## Monetization
+| Type | Notes
+| One-time game purchase | The game requires an upfront purchase to access.
+| Subscription gaming service | Available via Xbox Game Pass for PC.
+
+### Microtransactions
+| Type | Notes
+| No microtransactions | The game does not contain microtransactions.
+
+## Game data
+
+### Configuration file(s) location
+| System | Location
+| Windows | %USERPROFILE%\AppData\LocalLow\Nokta Games\Supermarket Simulator
+| Steam Play (Linux) | <SteamLibrary-folder>/steamapps/compatdata/2670630/pfx/[Note 1]
+
+### Save game data location
+| System | Location
+| Windows | %USERPROFILE%\AppData\LocalLow\Nokta Games\Supermarket Simulator
+| Steam Play (Linux) | <SteamLibrary-folder>/steamapps/compatdata/2670630/pfx/[Note 1]
+
+### Save game cloud syncing
+| System | Native | Notes
+| Steam Cloud | |
+| Xbox Cloud | |
+
+## Video
+| Graphics feature | State | Notes
+| Widescreen resolution | |
+| Multi-monitor | |
+| Ultra-widescreen | |
+| 4K Ultra HD | |
+| Field of view (FOV) | | Horizontal FOV from 50-120
+| Windowed | | Change it in the settings or toggle it with Alt+↵ Enter.
+| Borderless fullscreen windowed | | See the glossary page for potential workarounds.
+| Anisotropic filtering (AF) | |
+| Anti-aliasing (AA) | |
+| Vertical sync (Vsync) | |
+| 60 FPS and 120+ FPS | |
+| High dynamic range display (HDR) | |
+| Ray tracing (RT) | |
+| Color blind mode | | See the glossary page for potential alternatives.
+
+## Input
+| Keyboard and mouse | State | Notes
+| Remapping | | See the glossary page for potential workarounds.
+| Mouse sensitivity | | Sensitivity to 0.10 - 1.00
+| Mouse acceleration | |
+| Mouse input in menus | |
+| Keyboard and mouse prompts | |
+| Mouse Y-axis inversion | |
+| Controller | |
+| Controller support | |
+| Full controller support | |
+| Controller remapping | | See the glossary page for potential workarounds.
+| Controller sensitivity | |
+| Controller Y-axis inversion | |
+| Controller types | |
+| XInput-compatible controllers | |
+| Xbox button prompts | |
+| Impulse Trigger support | |
+| DirectInput-compatible controllers | |
+| Directinput button prompts | |
+| PlayStation controllers | |
+| PlayStation button prompts | |
+| Motion sensors support | |
+| Light bar support | |
+| Adaptive trigger support | |
+| DualSense haptic feedback support | |
+| Connection modes |
+| Nintendo controllers | |
+| Nintendo button prompts | |
+| Face button layout support | |
+| Motion sensors support | |
+| Connection modes |
+| Other controller(s) | |
+| Peripheral devices support | |
+| Additional button prompts | |
+| Additional information | |
+| Controller hotplugging | |
+| Input prompt override | |
+| Haptic feedback | |
+| Simultaneous controller+KB/M | |
+
+## Audio
+| Audio feature | State | Notes
+| Separate volume controls | |
+| Surround sound | |
+| Subtitles | |
+| Closed captions | |
+| Mute on focus lost | |
+| Royalty free audio | |
+
+### Localizations
+| Language | UI | Audio | Sub | Notes
+| English | | | |
+| Czech | | | | Fan - AI
+| Polish | | | | Fan translation -
+| French | | | |
+| Italian | | | |
+| German | | | |
+| Spanish | | | |
+| Simplified Chinese | | | |
+| Brazilian Portuguese | | | |
+| Dutch | | | |
+| Japanese | | | |
+| Korean | | | |
+| Portuguese | | | |
+| Russian | | | |
+| Turkish | | | |
+
+## Other information
+
+### API
+| Executable | 32-bit | 64-bit | Notes
+| Windows | | |
+
+### Middleware
+
+No middleware information; you can edit this page to add it.
+
+## System requirements
+| Windows
+| | Minimum | Recommended
+| Operating system (OS) | Windows (64-bit) 10 | Windows (64-bit) 10
+| Processor (CPU) | Intel Core i5-3550 AMD Ryzen 5 2500X | Intel Core i5-7600K AMD Ryzen 5 2600x
+| System memory (RAM) | 4 GB | 8 GB
+| Storage drive (HDD/SSD) | 5 GB | 5 GB
+| Video card (GPU) | NVIDIA GTX 1050 AMD R9 270X 2 GB (Nvidia) 2 GB (AMD) of VRAM DirectX 11 compatible | NVIDIA GTX 1060 AMD RX 480 6 GB (Nvidia) 8 GB (AMD) of VRAM
+
+A 64-bit operating system is required.
+
+## Notes
+- ↑ 1.0 1.1 Notes regarding Steam Play (Linux) data:
+- File/folder structure within this directory reflects the path(s) listed for Windows and/or Steam game data.
+- Games with Steam Cloud support may also store data in ~/.steam/steam/userdata/<user-id>/2670630/.
+- Use Wine's registry editor to access any Windows registry paths.
+- The app ID (2670630) may differ in some cases.
+- Treat backslashes as forward slashes.
+- See the glossary page for details on Windows data paths.
+
+## References
+
+Categories:
+- Stubs
+- Windows
+- One-time game purchase
+- Subscription gaming service
+- No microtransactions
+- Singleplayer
+- Real-time
+- First-person
+- Direct control
+- Simulation
+- Realistic
+- Contemporary
+- Games

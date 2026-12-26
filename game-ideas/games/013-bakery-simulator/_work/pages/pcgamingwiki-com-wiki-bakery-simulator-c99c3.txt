@@ -1,0 +1,176 @@
+ADDRESS: https://www.pcgamingwiki.com/wiki/Bakery_Simulator
+READ ON: 2026-12-25
+
+# Bakery Simulator
+
+- Page
+- Discussion
+- Read
+- View source
+- View history
+
+# Bakery Simulator
+
+From PCGamingWiki, the wiki about fixing PC games
+
+This page is a stub: it lacks content and/or basic article components. You can help to expand this page by adding an image or additional information.
+
+Bakery Simulator
+
+| Developers
+| | Live Motion Games
+| Publishers
+| | Ultimate Games
+| | Gaming Factory
+| Engines
+| | Unreal Engine 4
+| Release dates
+| Windows | May 3, 2022
+| Taxonomy
+| Monetization | One-time game purchase
+| Genres | Simulation
+
+| ## Contents; 1 Availability; 2 Game data; 2.1 Configuration file(s) location; 2.2 Save game data location; 2.3 Save game cloud syncing; 3 Video; 4 Input; 5 Audio; 5.1 Localizations; 6 Other information; 6.1 API; 7 System requirements; 8 Notes; 9 References
+
+General information
+
+Steam Community Discussions
+
+## Availability
+| Source | DRM | Notes | Keys | OS
+| Steam | | | |
+
+## Game data
+
+### Configuration file(s) location
+| System | Location
+| Windows | %LOCALAPPDATA%\BakerySimulatorFull\Saved\Config
+| Steam Play (Linux) | <SteamLibrary-folder>/steamapps/compatdata/1031120/pfx/[Note 1]
+
+### Save game data location
+| System | Location
+| Windows | %LOCALAPPDATA%\BakerySimulatorFull\Saved\SaveGames
+| Steam Play (Linux) | <SteamLibrary-folder>/steamapps/compatdata/1031120/pfx/[Note 1]
+
+### Save game cloud syncing
+| System | Native | Notes
+| Steam Cloud | |
+
+## Video
+| Graphics feature | State | Notes
+| Widescreen resolution | |
+| Multi-monitor | |
+| Ultra-widescreen | |
+| 4K Ultra HD | |
+| Field of view (FOV) | |
+| Windowed | |
+| Borderless fullscreen windowed | |
+| Anisotropic filtering (AF) | |
+| Anti-aliasing (AA) | | FXAA, TEMPORALAA, MSAA
+| Vertical sync (Vsync) | | On/Off
+| 60 FPS and 120+ FPS | | Ensure Frame Rate Limit setting (in General) is set to Unlimited
+| High dynamic range display (HDR) | | See the engine page to force native HDR output, or the glossary page for other alternatives.
+| Ray tracing (RT) | |
+| Color blind mode | | See the glossary page for potential alternatives.
+
+The game engine may allow for manual configuration of the game via its variables. See the Unreal Engine 4 page for more details.
+
+## Input
+| Keyboard and mouse | State | Notes
+| Remapping | |
+| Mouse sensitivity | |
+| Mouse acceleration | |
+| Mouse input in menus | |
+| Keyboard and mouse prompts | |
+| Mouse Y-axis inversion | |
+| Controller | |
+| Controller support | | While most functions of the game are possible with a controller. it is not possible to upgrade/buy machines without the use of a keyboard. Furthermore, all controller actions are merely simulating a mouse and keyboard and thus are not recommended.
+| Full controller support | | The right stick (view look) simulates mouse movement and triggers simulate mouse button presses in menus
+| Controller remapping | |
+| Controller sensitivity | | Uses same setting as mouse sensitivity, Look Sensitivity. Even the lowest sensitivity allowed may be too high.
+| Controller Y-axis inversion | | Uses the same setting as for mouse, Invert Mouse.
+| Controller types | |
+| XInput-compatible controllers | |
+| Xbox button prompts | |
+| Impulse Trigger support | |
+| DirectInput-compatible controllers | |
+| Directinput button prompts | |
+| PlayStation controllers | |
+| PlayStation button prompts | |
+| Motion sensors support | |
+| Light bar support | |
+| Adaptive trigger support | |
+| DualSense haptic feedback support | |
+| Connection modes |
+| Nintendo controllers | |
+| Nintendo button prompts | |
+| Face button layout support | |
+| Motion sensors support | |
+| Connection modes |
+| Other controller(s) | |
+| Peripheral devices support | |
+| Additional button prompts | |
+| Additional information | |
+| Controller hotplugging | |
+| Input prompt override | |
+| Haptic feedback | |
+| Simultaneous controller+KB/M | |
+
+## Audio
+| Audio feature | State | Notes
+| Separate volume controls | |
+| Surround sound | |
+| Subtitles | |
+| Closed captions | |
+| Mute on focus lost | |
+| Royalty free audio | |
+
+### Localizations
+| Language | UI | Audio | Sub | Notes
+| English | | | | Option for metric or imperial measurements with decimals
+| Simplified Chinese | | | |
+| French | | | |
+| German | | | |
+| Italian | | | |
+| Japanese | | | |
+| Korean | | | |
+| Polish | | | |
+| Brazilian Portuguese | | | |
+| Russian | | | |
+| Spanish | | | |
+| Thai | | | | Fan translation by ว่างๆก็หาเกมมาแปล
+| Turkish | | | |
+
+## Other information
+
+### API
+| Technical specs | Supported | Notes
+| Direct3D | 11 |
+| Executable | 32-bit | 64-bit | Notes
+| Windows | | |
+
+## System requirements
+| Windows
+| | Minimum | Recommended
+| Operating system (OS) | 7,8,10,11 | 10,11
+| Processor (CPU) | Intel Core i5-4690K AMD Phenom II X4 | Intel Core i5-7400 AMD Ryzen 5 1600
+| System memory (RAM) | 8 GB | 16 GB
+| Storage drive (HDD/SSD) | 13 GB | 15 GB
+| Video card (GPU) | Nvidia GeForce GTX 960 AMD R9-280 DirectX 11 compatible | Nvidia GeForce GTX 1650 Ti AMD Radeon RX 5500m
+
+## Notes
+- ↑ 1.0 1.1 Notes regarding Steam Play (Linux) data:
+- File/folder structure within this directory reflects the path(s) listed for Windows and/or Steam game data.
+- Use Wine's registry editor to access any Windows registry paths.
+- The app ID (1031120) may differ in some cases.
+- Treat backslashes as forward slashes.
+- See the glossary page for details on Windows data paths.
+
+## References
+
+Categories:
+- Stubs
+- Windows
+- One-time game purchase
+- Simulation
+- Games

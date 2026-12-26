@@ -1,0 +1,322 @@
+ADDRESS: https://powerwashsimulator.wiki.gg/wiki/Clean_The_Mini_Golf_Course
+READ ON: 2026-12-25
+
+# Clean The Mini Golf Course - Official PowerWash Simulator Wiki
+
+From PowerWash Simulator Wiki
+
+Jump to navigation Jump to search
+
+Mini Golf Course
+
+Thumbnail of the Mini Golf Course level.
+
+Job Details
+
+Job Type
+
+Bonus Job
+
+Address
+
+Muckingham Recreation Ground
+
+Client
+
+Lady Pip of Loganbury
+
+Lady Pip of Loganbury
+
+Job Income
+
+Detail Value
+
+$575.00
+
+Completion
+
+$0.00
+
+Total Price
+
+$575.00
+
+"Oh hero of great renown, our kingdom, which doubleth up as a course of golf most miniature, is besieged by three enemies as old as time itself, Grime, Filth and Squalor. What twas once an arena worthy of great champions has, alas, fallen upon misfortune, and now resembleth the leftovers of an ogre's picnic. In soothe, tis the foulest, most fetid golfe course that any man, woman or chile has ever had the misfortune to set eyes upon.
+
+Thou and thine magic wand art much celebrated throughout the realm and doth come highly regarded, which bodeth well, as this art no challenge for the faint of heart, or greaseless of elbow. Accept at thine peril, or all souls be damned."
+
+-Lady Pip of Loganbury
+
+Clean The Mini Golf Course is one of four Bonus Jobs available at the start of the game, with no unlock requirements. The Prime Vista 3000 is the only Power Washer that can be used. The job takes place in the Muckingham Recreation Ground, and Lady Pip of Loganbury is the client who is an employee at the golf course.
+
+## Contents
+- 1 Types of Dirt
+- 2 Details
+- 3 Messages
+- 4 Equipment
+- 5 Achievements
+- 6 Trivia
+- 7 Gallery
+- 8 History
+- 9 References
+
+## Types of Dirt
+
+Main article: Dirt
+- Dirt Streaks
+- Flaky Paint
+- Graffiti
+- Grime
+- Lichen
+- Manure
+- Moss
+- Mould
+- Mud
+- Mud Splats
+- Rust
+
+## Details
+
+Details
+| Description | Value
+| Castle Keep Exit Plank (4) | $1.00
+| Castle Internal Walls (3) | $3.00
+| Castle Internal Wall Crenellations | $3.00
+| Castle Keep Battlement Wall | $20.00
+| Castle Keep Central Parapet Wall | $2.00
+| Castle Keep Stairway Wall | $1.50
+| Castle Keep Corbels (7) | $7.00
+| Castle Keep Exit Hand Rails (2) | $3.00
+| Castle Keep Exit Stairs (2) | $5.00
+| Castle Keep Exit Stairs Lower Wall | $3.00
+| Castle Keep Exit Stairs Upper Wall | $3.75
+| Castle Keep Floor | $15.00
+| Castle Keep Frog | $1.25
+| Castle Keep Overhangs (8) | $11.25
+| Castle Keep Parapet Wall | $3.00
+| Castle Keep Pond | $2.00
+| Castle Keep Rocks (13) | $32.50
+| Castle Keep Stairs | $2.00
+| Castle Keep Turret | $3.00
+| Castle Keep Turret Roof | $1.25
+| Castle Keep Turret Window | $0.50
+| Castle Keep Wall | $2.50
+| Castle Towers (4) | $10.00
+| Castle Tower Battlements (4) | $6.00
+| Castle Tower Windows (6) | $1.50
+| Castle Walls (5) | $7.50
+| Castle Wall Buttress (4) | $2.00
+| Castle Wall Crenellations (4) | $8.00
+| Cave Coins (4) | $1.00
+| Cave Dragon | $25.00
+| Cave Floor | $10.00
+| Cave Rib Bones (4) | $2.00
+| Cave Snake | $3.00
+| Cave Stepping Stones (4) | $1.00
+| Cave Sword and Stone | $2.50
+| Cave Treasure Chest | $3.75
+| Cave Walls (3) | $60.00
+| Central Stairway Landing | $2.50
+| Central Stairway Parapet Wall | $3.00
+| Central Stairway Planks (4) | $1.00
+| Central Stairway Protruding Bricks (4) | $2.00
+| Central Stairway Steps | $1.50
+| Central Stairway Wall | $5.00
+| Courtyard Archery Targets (4) | $2.00
+| Courtyard Arrows (4) | $1.00
+| Courtyard Floor | $20.00
+| Courtyard Planks (4) | $1.00
+| Courtyard Raised Floors (2) | $30.00
+| Courtyard Steps | $1.00
+| Courtyard Stored Bow | $0.25
+| Courtyard Dummies (2) | $4.00
+| Courtyard Turret | $3.00
+| Courtyard Turret Roof | $1.25
+| Courtyard Turret Window | $0.50
+| Courtyard Weapon Rack | $1.50
+| Eighth Hole Borders (2) | $2.00
+| Eighth Hole Flag | $0.50
+| Eighth Hole Floorings (2) | $2.00
+| Eighth Hole | $0.50
+| Eighth Hole Ramp | $0.50
+| Eighth Hole Shields (2) | $2.00
+| Eighth Hole Sign | $0.50
+| Entrance Arch | $1.50
+| Entrance Floor | $3.75
+| Entrance Pillars (2) | $2.00
+| Entrance Rocks | $3.00
+| Front Walls (2) | $4.00
+| Exit Rocks | $20.00
+| Exit Steps (2) | $3.00
+| Fence Butterfly Decorations (2) | $1.00
+| Fence Panels (11) | $13.75
+| Fence Posts (10) | $5.00
+| Fifth Hole Arches (3) | $0.75
+| Fifth Hole Border | $2.00
+| Fifth Hole Flag | $0.50
+| Fifth Hole Flooring | $2.00
+| Fifth Hole | $0.50
+| Fifth Hole Ramp | $0.50
+| Fifth Hole Sign | $0.50
+| Fifth Hole Small Border | $1.00
+| Fifth Hole Small Flooring | $1.00
+| First Hole | $0.50
+| First Hole Border | $2.00
+| First Hole Daisy | $1.00
+| First Hole Flag | $0.50
+| First Hole Flooring | $2.00
+| First Hole Sign | $0.50
+| Forest Knight | $2.00
+| Forest Mushroom House | $2.50
+| Small Forest Mushrooms (2) | $1.00
+| Forest Rocks | $4.00
+| Forest Shrubs (3) | $3.00
+| Forest Stepping Stones (10) | $5.00
+| Forest Tree Stump | $1.00
+| Fourth Hole | $0.50
+| Fourth Hole Border | $2.00
+| Fourth Hole Flag | $0.50
+| Fourth Hole Flooring | $2.00
+| Fourth Hole Sign | $0.50
+| Gateway | $2.00
+| Gateway Banners (2) | $2.00
+| Gateway Crenellations | $2.00
+| Gateway Steps | $1.00
+| Gateway Walls (4) | $6.00
+| Golfball Return Bucket | $0.50
+| Golfball Return Floor | $1.00
+| Golfball Return Gutters (2) | $2.00
+| Golfball Return Supports (4) | $2.00
+| Kiosk | $1.50
+| Kiosk Door | $1.00
+| Kiosk Door Frame | $1.00
+| Kiosk Shutter | $0.50
+| Ninth Hole Arches (3) | $1.50
+| Ninth Hole Border | $2.00
+| Ninth Hole Castle | $35.00
+| Ninth Hole Drawbridge | $1.00
+| Ninth Hole Flag | $0.50
+| Ninth Hole Flooring | $2.00
+| Ninth Hole Moat | $1.50
+| Ninth Hole Moat Border | $1.50
+| Ninth Hole Ramp | $0.50
+| Ninth Hole Sign | $0.50
+| Ninth Hole Small Borders (2) | $2.00
+| Ninth Hole Small Flooring (2) | $2.00
+| Portcullis | $1.00
+| Second Hole | $0.50
+| Second Hole Border | $2.00
+| Second Hole Flag | $0.50
+| Second Hole Flooring | $2.00
+| Second Hole Houses (4) | $2.00
+| Second Hole Sign | $0.50
+| Second Hole Small Border | $1.50
+| Second Hole Small Flooring | $1.50
+| Second Hole Windmill | $6.00
+| Second Hole Windmill Blades (6) | $9.00
+| Seventh Hole Border | $2.50
+| Seventh Hole Flag | $0.50
+| Seventh Hole Flooring | $2.50
+| Seventh Hole | $0.50
+| Seventh Hole Sign | $0.50
+| Sixth Hole Border | $1.50
+| Sixth Hole Flag | $0.50
+| Sixth Hole Flooring | $1.50
+| Sixth Hole | $0.50
+| Sixth Hole Ramp | $0.50
+| Sixth Hole Sign | $0.50
+| Sixth Hole Target | $1.00
+| Sixth Hole Target Legs (2) | $0.50
+| Third Hole | $0.50
+| Third Hole Border | $2.00
+| Third Hole Flag | $0.50
+| Third Hole Flooring | $2.00
+| Third Hole Sign | $0.50
+| Third Hole Small Border | $1.00
+| Third Hole Small Flooring | $1.00
+| Forest Wall | $1.00
+
+## Messages
+
+Messages
+| When starting to clean Lady Pip of Loganbury Lady Pip of Loganbury; Blimey, you're actually here, wow.; Management make us speak olde worlde to all external contractors, and then wonder why no-one ever turns up.; We also have to give ourselves fancy names and prance around telling people that they putteth well.
+| At 1 star Lady Pip of Loganbury Lady Pip of Loganbury; I literally have to talk like that all day. It's not right, is it?; My name's Jules. I was born in 2004 and I can't stand anything about swords, dragons or eggs.
+| At 2 stars Lady Pip of Loganbury Lady Pip of Loganbury; I'm not even an actor or anything, I'm just terrible at making sandwiches and needed a new job in a hurry.
+| At 3 stars Lady Pip of Loganbury Lady Pip of Loganbury; Your job looks alright, though.; Bet it's well satisfying, washing off all that crud and that.
+| At 4 stars Lady Pip of Loganbury Lady Pip of Loganbury; Schwoosh! That sound, too. So good.; Water hitting the surface, cascading down, like a rivulet of hair from a high tower.; Flipping heck, this job's getting to me. Who'd describe water like that?; You need an assistant?
+| At 5 stars Lady Pip of Loganbury Lady Pip of Loganbury; Verily, thou art a knight of the highest order and your sleight of lance art of singular renown. Thanketh indeed for your bravery, which hath driven away this cursed beast of burden and reclaimed our mighty land. Nope, can't do any more of that. Thanks mate, sure they'll be well happy with the state of the place now.
+
+## Equipment
+
+Equipment
+| Power Washer | Prime Vista 3000
+| Extensions | Short Extension, Long Extension, Extra Long Extension
+| Nozzles and Cleaning Liquids | Soap Nozzle, Turbo Nozzle Stone Cleaner 3L, Multi-Purpose Cleaner 3L, Wood Cleaner 3L
+| Access | Ladder x1
+
+## Achievements
+| File:Specialist Achievement.png | Specialist — 30 Complete a Bonus Job
+
+The Specialist Achievement has been renamed to the Side Hustle Achievement. This is earned after the first Bonus Job is completed.
+
+## Trivia
+- This level's gnome is located inside the Ninth Hole Castle.
+- The golf balls can be picked up and moved around with the equipment/object interaction key (default: F on keyboard; D-Pad Down on controller).
+- There is graffiti of gnomes fighting a dragon; this is found on the Cave Wall behind the Dragon in the Third Hole.
+- The Mini Golf Course was the first winner of the first Community Map Request Vote, which was held on the official PowerWash Simulator Discord during July-September 2021. The other options were a Gas Station, Paintball Arena, or Bowling Alley.
+- Prior to The Muckingham Files content update, the level did not feature messages throughout the job. The previous overview message stated: "A Powerwash Community Job! Help make a sparkling finish par for the course."
+- The developers originally wanted to make all of the holes fully playable. However, this became unfeasible due to the complexity and time needed to make sure everything worked properly.
+- It is possible to play the first two holes by pushing balls with water from the Power Washer. However, the Third Hole is impossible because the Dragon does not have an internal tunnel connecting its mouth to its back.
+- Some of the other holes are possible to play through, but many of the ones featuring ramps and jumps are very difficult (if not impossible) to do with the Power Washer.
+
+## Gallery
+
+Fully cleaned Mini Golf Course.
+
+Graffiti on Third Hole Cave Wall.
+
+Mini Golf Course gnome.
+
+Specialist/Side Hustle Achievement.
+
+Specialist/Side Hustle Achievement.
+
+Final round of voting on the official Discord.
+
+## History
+- 0.9: Level added as a community-voted Specials job.
+- 1.0: Balls added to the level. Achievements added.
+- 1.1: Moved from Specials to Bonus Jobs.
+- 1.2: New story added, via messages, to supplement the main story in Career Mode.
+- 1.4: Fix for entering level before any other Bonus Jobs.
+
+## References
+- ↑ Community Map Request, Vote 1, Round 1 is Open - VOTE NOW! (2021-07-14). Archived from the original on October 14, 2021. Retrieved on October 9, 2023.
+- ↑ Making The Mini Golf Course - Dev Log 57 (2022-05-26). Archived from the original on October 10, 2023. Retrieved on October 9, 2023.
+| Career, Bonus, and Special Jobs
+| Locations
+| Neighbourhood | Clean The Back Garden • Clean The Bungalow • Clean The Detached House
+| Recreation Ground | Clean The Playground • Clean The Skatepark • Clean The Carousel • Clean The Helter Skelter • Clean The Ferris Wheel • Clean The Fortune Teller's Wagon
+| National Park | Clean The Shoe House • Clean The Forest Cottage • Clean The Tree House
+| Town | Clean The Fire Station • Clean The Washroom • Clean The Subway Platform
+| Desert | Clean The Ancient Statue • Clean The Ancient Monument
+| Other | Clean The Mayor's Mansion (Jefferson Avenue) • Clean The Temple (Countryside) • Clean The Lost City Palace (Pacific Ocean)
+| Vehicles
+| Home Garage | Clean The Van • Clean The Dirt Bike • Clean The Golf Cart • Clean The Motorbike and Sidecar • Clean The SUV • Clean The Penny Farthing • Clean The Drill
+| Neighbourhood | Clean The Vintage Car • Clean Grandpa Miller's Car • Clean The Recreation Vehicle
+| Town | Clean The Fire Truck • Clean The Fire Helicopter
+| Airport | Clean The Private Jet • Clean The Monster Truck • Clean The Stunt Plane
+| Other | Clean The Frolic Boat (Jefferson Avenue) • Clean The Fishing Boat (Marina) • Clean The Recreational Vehicle (Again) (Desert)
+| Bonus Jobs
+| Odd Jobs | Clean The Mars Rover • Clean The Gnome Fountain • Clean The Mini Golf Course • Clean The Steam Locomotive
+
+Retrieved from "https://powerwashsimulator.wiki.gg/wiki/Clean_The_Mini_Golf_Course?oldid=5188"
+
+Categories:
+- Pages with broken file links
+- Levels
+- Maps
+- Bonus Jobs
+
+Hidden category:
+- Pages with DRUID infoboxes

@@ -1,0 +1,101 @@
+ADDRESS: https://store.steampowered.com/api/storesearch/?term=car+wash+simulator&l=english&cc=US
+READ ON: 2026-12-25
+
+{
+ "total": 6,
+ "items": [
+  {
+   "type": "app",
+   "name": "Car Wash Simulator",
+   "id": 2104770,
+   "price": {
+    "currency": "USD",
+    "initial": 99,
+    "final": 49
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2104770/956c786a80fd97a7c6f4cc5a835e6c47398b9880/capsule_231x87.jpg?t=1797413378",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Car Wash Simulator",
+   "id": 992840,
+   "price": {
+    "currency": "USD",
+    "initial": 1299,
+    "final": 649
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/992840/0bdc4d4932ecb31fe297a84a3aa90bb64f063011/capsule_231x87.jpg?t=1795170793",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Express Car Wash Simulator",
+   "id": 3111030,
+   "price": {
+    "currency": "USD",
+    "initial": 1299,
+    "final": 1299
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3111030/934cc7002474126b39cc41272227b862860cdbc0/capsule_231x87.jpg?t=1779549772",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Car Wash Simulator (Demo)",
+   "id": 3883800,
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3883800/0bdc4d4932ecb31fe297a84a3aa90bb64f063011/capsule_231x87.jpg?t=1795170791",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Express Car Wash Simulator: Legacy Prologue",
+   "id": 3156530,
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3156530/75d0eb97ec0744141900c6da8a793c3b16925c87/capsule_231x87.jpg?t=1767837964",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Express Car Wash Simulator Demo",
+   "id": 3224860,
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3224860/6f81021765e89a70b48a22dd6363785fe17fab4c/capsule_231x87.jpg?t=1773699275",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  }
+ ]
+}

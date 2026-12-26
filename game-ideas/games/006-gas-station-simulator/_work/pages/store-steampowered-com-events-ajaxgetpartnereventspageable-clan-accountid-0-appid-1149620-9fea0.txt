@@ -1,0 +1,71 @@
+ADDRESS: https://store.steampowered.com/events/ajaxgetpartnereventspageable/?clan_accountid=0&appid=1149620&offset=180&count=1&l=english
+READ ON: 2026-12-25
+
+{
+ "events": [
+  {
+   "gid": "3892863510780558221",
+   "clan_steamid": "103582791465284088",
+   "event_name": "Economy Update is coming this week! 🔥",
+   "event_type": 28,
+   "appid": 1149620,
+   "server_address": null,
+   "server_password": null,
+   "rtime32_start_time": 1704736800,
+   "rtime32_end_time": 1704754800,
+   "comment_count": 0,
+   "creator_steamid": "0",
+   "last_update_steamid": "0",
+   "event_notes": "see announcement body",
+   "jsondata": "{\"localized_subtitle\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_summary\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_title_image\":[\"defef9b8a8d163b83d0d1ca336c51c7471b966cb.jpg\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_capsule_image\":[\"b57b59073a615e1e45055e7ec3c769d5d5cfeac0.jpg\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"bSaleEnabled\":false,\"sale_show_creator\":false,\"sale_sections\":[],\"sale_browsemore_text\":\"\",\"sale_browsemore_url\":\"\",\"sale_browsemore_color\":\"\",\"sale_browsemore_bgcolor\":\"\",\"localized_sale_header\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_overlay\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_product_banner\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_product_mobile_banner\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_logo\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"sale_font\":\"\",\"sale_background_color\":\"\",\"sale_header_offset\":150,\"referenced_appids\":[],\"bBroadcastEnabled\":false,\"broadcastChatSetting\":\"hide\",\"default_broadcast_title\":\"#Broadcast_default_title_dev\",\"localized_broadcast_title\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_broadcast_left_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_broadcast_right_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"broadcast_whitelist\":[],\"bScheduleEnabled\":false,\"scheduleEntries\":[],\"library_spotlight\":true}",
+   "announcement_body": {
+    "gid": "3892863510780558222",
+    "clanid": "35762680",
+    "posterid": "0",
+    "headline": "Economy Update is coming this week! 🔥",
+    "posttime": 1704736866,
+    "updatetime": 1704783199,
+    "body": "[h1]Hey, Gas Jockeys! 🚉[/h1] \n\nWelcome to the first announcement in 2024! I hope you had a wonderful break and you’ve managed to greet 2024 with a blast. In today’s devlog, I’m thrilled to bring you some information about the upcoming update for Gas Station Simulator - the Economy Update! This update aims to make the in-game economic system more dynamic, providing a more realistic and engaging financial challenge for you folks! Let’s roll!\n\n[img]{STEAM_CLAN_IMAGE}/35762680/4b146d02c7e77a5c3ae8f380852639adfe27d0ca.jpg[/img]\n\n[h2]What is an Economy Update? 🤔[/h2]\n\nAn Economy Update involves a comprehensive rebalancing of various in-game elements related to finances, prices, and economic interactions. In this update, we've focused on refining the pricing structures for gas. Additionally, we've introduced new features like a dynamic gas pricing curve, delivery fees, and expanded loan options to add depth and complexity to the game's economic landscape.\n\n[h3]Gas Pricing ⛽[/h3]\n\nWith this update, we’re finally adding a visible dynamic pricing curve for gas. This curve will reflect recent price trends, providing you with a more realistic and dynamic market to navigate. Keep an eye on the gas ordering interface to stay informed about the current pricing trends.\n\n[img]{STEAM_CLAN_IMAGE}/35762680/26b1535234589d3911008e6f60d07965dff0e0db.jpg[/img]\n\n[h3]Delivery Fees 💰[/h3]\n\nStarting with this update, deliveries will incur a fee if the order amount is less than $150. The delivery cost will be a flat $25.\n\n[h3]Loans 🤝[/h3]\n\nTo cater to the diverse financial needs, we've introduced additional loan options. Each loan comes as usual, with a specified amount to borrow and a set time frame for repayment:\n[list]\n[i][*]$100 - $200 (8 minutes to pay back)\n[*]$250 - $450 (12 minutes to pay back)\n[*]$500 - $800 (16 minutes to pay back)\n[*]$1000 - $1400 (24 minutes to pay back)\n[*]$2000 - $2500 (36 minutes to pay back)[/i]\n[/list]\n\n[img]{STEAM_CLAN_IMAGE}/35762680/a8c2cac22b70dbdfea199143e41d4e58f2fc075b.jpg[/img]\n\nThe initial design of the loan system remains unchanged. In the unfortunate event of non-repayment, the biker will make an appearance to collect the player's movable properties with a value similar to the outstanding loan. In other words - think twice before you decide to get yourself a loan – If I were you, I wouldn’t like to meet the biker face to face while taking my stuff away. \n\n[h2]New Widgets 👀[/h2]\n\n[h3]Storehouse Inventory Widget 📦[/h3]\n\nIn response to player feedback, we're introducing a handy new widget that displays the current inventory count in your storehouse. Keep track of your stocked items efficiently and plan your restocking strategies accordingly. \n\n[img]{STEAM_CLAN_IMAGE}/35762680/6e1914cfaeaed7fb387690f2599a721b9840c05e.jpg[/img]\n\n[h3]Financial Overview Widget 📊[/h3]\n\nStay on top of your financial game with the new Financial Overview Widget. This feature provides a detailed breakdown of your spendings and earnings, helping you manage your station's finances more effectively. \n\n[img]{STEAM_CLAN_IMAGE}/35762680/0b8be3f8cd6bf56e84820bb74f5fb1f178d6d7e0.jpg[/img]\n\n[h2]Pricing Adjustments 💲[/h2]\n\n[h3]Client Purchases 🙋[/h3]\n\nAs part of the Economy Update, we've meticulously reviewed and adjusted the prices for items that customers can purchase at your station. \n\n[h3]Workshop Prices 🛠️[/h3]\n\nSpeaking about adjusting prices – we’ve also extended our scrutiny to the workshop. Prices for both items and services in the workshop have been fine-tuned to reflect a more realistic economic model. \n\n[h2]Last week of our giveaway! 💥[/h2]\n\nBefore we wrap up, don't forget about our ongoing giveaway! There's just one week left to participate and stand a chance to win an exclusive opportunity to appear in our games. If you somehow didn’t participate yet, make sure to [url=https://gleam.io/7xmtx/drago-entertainment-giveaway-]click this link[/url] or the image below. \n\n[url=https://gleam.io/7xmtx/drago-entertainment-giveaway-][img]{STEAM_CLAN_IMAGE}/35762680/523688ff0065e0f702c4996771141f8e041f6977.png[/img][/url]\n\n[h2]Stay up-to-date 📰[/h2]\n\nAnd that’s it for today! Make sure to leave your feedback regarding the Economy Update in the comments section below or hop on our [url=https://discord.gg/8JXySJ9YeY]official discord server[/url]. Your feedback and support is invaluable for us, so thank you very much for every single comment. Until the next devlog!\n\nP.S Oh I totally forgot to announce when the update is gonna be live. Sorry for that, folks! I’m happy to share that the Economy Update will be live on Friday! As soon as the update goes live, we’re gonna make sure to officially let you know via Steam, Discord, and our social media channels. \n\nhttps://store.steampowered.com/app/2600880/Gas_Station_Simulator__Tidal_Wave_DLC/\n\nhttps://store.steampowered.com/app/1992100/Gas_Station_Simulator__Shady_Deals_DLC/?l=polish\n\n~Your humble marketing guy – Sewek",
+    "commentcount": 27,
+    "tags": [
+     "workshop",
+     "mod_reviewed",
+     "ModAct_1428002267_1704739652_0",
+     "ModAct_1400414058_1704785400_4"
+    ],
+    "language": 0,
+    "hidden": 0,
+    "forum_topic_id": "4033602629922943922",
+    "event_gid": "3892863510780558221",
+    "voteupcount": 437,
+    "votedowncount": 15,
+    "ban_check_result": 0,
+    "banned": 0
+   },
+   "published": 1,
+   "hidden": 0,
+   "rtime32_visibility_start": 1704736800,
+   "rtime32_visibility_end": 0,
+   "broadcaster_accountid": 0,
+   "follower_count": 0,
+   "ignore_count": 0,
+   "forum_topic_id": "4033602629922943922",
+   "rtime32_last_modified": 1774255013,
+   "news_post_gid": "0",
+   "rtime_mod_reviewed": 1704785400,
+   "featured_app_tagid": 0,
+   "referenced_appids": [],
+   "build_id": 0,
+   "build_branch": "",
+   "unlisted": 0,
+   "rtime_created": 0,
+   "votes_up": 437,
+   "votes_down": 15,
+   "comment_type": "ForumTopic",
+   "gidfeature": "1628537372818270260",
+   "gidfeature2": "4033602629922943922",
+   "clan_steamid_original": "103582791465284088"
+  }
+ ],
+ "success": 1
+}

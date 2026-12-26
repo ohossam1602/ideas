@@ -1,0 +1,7 @@
+<<<OLD
+For study only: never use these in a game, a shop page or anything public.
+===NEW
+For study only: never use these in a game, a shop page or anything public.
+
+Sizes: 70 pictures are at least 1280 pixels wide; 24 are 960 x 621 and 6 are 1200 x 675, the largest found at their sources.
+>>>

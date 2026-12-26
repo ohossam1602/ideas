@@ -1,0 +1,81 @@
+78 items
+#1 00:38 [N877:english,P703:schinese] | First feeling of "I have seen it all" | about 7 to 15 hours | reviews N877 (7.4 h), P703 (level 15-16), TechRaptor (stopped af
+#2 00:105 [P52:german] PC to the bench, work, test, put it back in the corridor, collect, read invoice and star rating (027, 028) | "One more order, then I stop" (P52) |
+#3 01:123 [] | Run 3DMark at the end | "my son runs it every day", "I always test after a change" | must be the last step; any later change means a new ru
+#4 01:123 [N863:russian] | Run 3DMark at the end | "my son runs it every day", "I always test after a change" | must be the last step; any later change means a new run (N863) |
+#5 01:124 [] | Dust | "is it OK that it's so dusty?" (028), "never cleaned" | every speck |
+#6 01:125 [] | Viruses | "I think I clicked on something bad", odd pop-ups, slower than before | scan and clean |
+#7 01:127 [] | Cable colour | "I saw some great Plastic White ones" (027) | every cable of the PC must have it |
+#8 01:138 [P933:japanese] **They come back** with the same PC, changed as you left it. Whoever gave too much is later asked to top it: "Never give a better part than asked" (P933).
+#9 01:172 [] | Tasks | from the manager by mail, from players by chat on the phone, from sponsors ("all players must use our mouse") | Steam page; SteamAH |
+#10 01:222 [] 4. **Status line** "Missing cable(s)", "CPU needs thermal paste", "Ready to boot" (012).
+#11 03:102 [P232:russian] One long-time player (434.8 hours) says buying broken PCs, mending and selling them was "the only thing that held me in the game for long" (P232, from Russian). But the offer is small and slow, so it never becomes a second busi
+#12 03:109 [N108:german] | 33.6 | 12 ("I have no more desire") | N108 |
+#13 03:174 [N237:french,P369:brazilian] - Rooms without new play for 5.99 are felt as pure decoration; pretty rooms "should be in the base game" (N237), because the first room was "very ugly" (P369).
+#14 04:176 [N386:schinese] | One player tried five cards from GTX 1650 to RTX 2080, 1080p, lowest settings: load stayed high "like a mad dog", hot spot above 90 degrees, loud fans | N386, from Chinese |
+#15 05:3 [] ad on 2026-12-25. This file tells everything, also the endings. Main sources: Namuwiki (Korean wiki, section "missions with a story"), TV Tropes, players' retellings (N/P numbers), press tests, and mails readable in our p
+#16 05:12 [] | Bongle ("THE company review site.") | where customers judge you | Google and Yelp |
+#17 05:26 [] - **Also in things.** Files on the customers' desktops ("I'll take a potato chip... and eat it!!!", `034-customers-desktop-with-odd-files.jpg`), desktop pictures, posters.
+#18 05:32 [] 1. **1 January 2018.** Uncle Tim leaves the shop to you. "Thanks for taking over the PC shop for me, sorry it's not in a better state." No money, rent and energy to pay, one job waiting, and: "Remember to use your thermal pa
+#19 05:32 [] e PC shop for me, sorry it's not in a better state." No money, rent and energy to pay, one job waiting, and: "Remember to use your thermal paste when putting in a CPU, I almost always forget" (`003-uncle-tims-first-mail.jpg`). He took the last 15 $ for petrol, so you begin at -15
+#20 05:35 [] 4. **The review site** shows the whole damage: one star, "Terrible! A CPU needs thermal paste! What are you playing at!?" and "I like the guy, but really he has no business working on PCs" (`029-review-site-wit
+#21 05:35 [] ite** shows the whole damage: one star, "Terrible! A CPU needs thermal paste! What are you playing at!?" and "I like the guy, but really he has no business working on PCs" (`029-review-site-with-one-star.jpg`).
+#22 05:40 [P684:japanese] The plot is only a frame: "almost no story; the story is that you are begged for money" (P684, from Japanese). Its strength is the setting: a silly, lovable, absent boss, a rui
+#23 05:78 [] 3. On the way home he drops the PC. He has 150 $ and will not ask his mother: "please try to mend it."
+#24 05:80 [P439:schinese,P152:schinese] ame* PC; it grows with him; the last budget is generous; no speech asks for tears. Mean players become kind: "without noticing I began to give him the best parts" (P439). "Every day I start in the hope that his mail is there tomorrow" (P152, both from
+#25 05:80 [P439:schinese,P152:schinese] eech asks for tears. Mean players become kind: "without noticing I began to give him the best parts" (P439). "Every day I start in the hope that his mail is there tomorrow" (P152, both from Chinese).
+#26 05:105 [] | 26 March | "I need more power!": sees shapes move, broken letters; 6,000 points |
+#27 05:107 [] | 28 March | unknown sender: "I am the one you knew as Giovanna"; she watches you now |
+#28 05:121 [] "My PC behaves strangely." A skull as desktop picture. The second time a ghost. The owner writes he has thrown the 
+#29 05:121 [] subject; when the PC runs again, the picture is twisted and blood runs from above. The one horror event, and "the kind ghost pays punctually" (Namuwiki). Horror of this kind is fine for ours.
+#30 05:133 [] - "HOW DO I SEND AN EMAIL / GOOGLE HOW DO I SEND AN EMAIL / WHY ISN'T THIS WORKING / HELP" from user6234834 (`030`). No job, only a smile.
+#31 05:135 [P486:schinese] - All further jobs come from made-up names and stock sentences. "Except for the special characters all mails are generated" and soon bore (P486).
+#32 05:139 [] **Set-up.** 4 May 2020. You wake up as the technician of the Vandals. Manager Tucker Clarke: "Hey champ! How's your head? The doc said you might have some gaps in your memory." He says you are the star player and the firm ends at midnight if you do not win, then: "
+#33 05:139 [] gaps in your memory." He says you are the star player and the firm ends at midnight if you do not win, then: "just kidding about that last one. You're tech support" (`062-team-managers-weekly-mail.jpg`).
+#34 05:155 [] | lilToot | Trinity | sunglasses, long fair hair; excited, anxious: "I don't want to let anybody down" |
+#35 05:161 [P300:english,P231:english,P704:koreana,P703:schinese] ewell letter (TV Tropes). Opinions: "loads of fun" (P300), "100x more fun ... a little silly" (P231) against "must I really clean up after these people?" (P704, from Korean) and "moronic" players who sulk and will not sit together (P703, from
+#36 05:177 [P411:german] ories was not found (looked in TV Tropes, Namuwiki, patch notes, reviews). Humour: office satire. Judgement: "This update with the new campaign is really nice" (P411, from German) against "wall of text emails to have to read through and it's less f
+#37 06:54 [P556:spanish] - "I never expected to hear Fleetwood Mac, the Bee Gees, Grover Washington in a video game ... Hearing I Will Survive while you build a PC is simply priceless" (P556, from Spanish).
+#38 06:93 [N791:english,N857:english,P195:english,P585:koreana] | The game's own songs are good | 16 | N791 ("genuinely quite phenomenal"), N857 ("lives in my head forever"), P195, P585 |
+#39 07:68 [] wer part of the panel | one line that names the *first* thing missing: "Missing part(s)", "Incomplete case", "CPU needs thermal paste", "Ready to boot" | `012-status-line-needs-thermal-paste.jpg` |
+#40 07:78 [] The status line is the best single element: it saves the player from the question "why does nothing happen?". It hides the *second* problem, though, so one goes back and forth.
+#41 07:87 [N570:english] rice filters in the inventory since 25 November 2020 | the search is lost when you leave (N570); no list, no "buy the same again"; "remember the name of the component then open a new screen" (N570) |
+#42 07:104 [N269:brazilian] - "Putting the information on the paper note at the bench would have solved this ... let me make my own notes, I am not a computer" (N269, from Portuguese).
+#43 07:105 [N122:koreana] - "Please add an estimate sheet" (N122, 69 helpful votes, from Korean); this player keeps a real text file open beside th
+#44 07:116 [P120:german] | Overclocking, water loops, benchmark goals | hardly explained | "I didn't really understand it" (P120, from German); 27 negative reviews miss guidance |
+#45 07:134 [P263:brazilian] | One-hand play | not possible without tricks. One of the four most voted reviews we read (801 votes, P263): "I have no arm ... and wanted to use the forward and back buttons of the mouse ... please help me, I want to play" (from Portuguese) |
+#46 07:172 [] - The status line "what is missing now".
+#47 08:13 [] | 3 | A calm flow, "just one more job" | about 100 | tired people in the evening |
+#47 08:43 [] ### 3. A calm flow, "just one more job"
+#48 08:32 [P311:schinese] , their water tap, their sewing machine, their phone). Teach the real order and the real words. The pride of "I can do this now" sells better than any effect. Also say honestly what the game leaves out (P311 warns tha
+#49 08:13 [] | 3 | A calm flow, "just one more job" | about 100 | tired people in the evening |
+#49 08:43 [] ### 3. A calm flow, "just one more job"
+#50 08:67 [P238:schinese] - **Quotes:** "Seeing the rating climb steadily from one star when I took over to more than four, I was happier than anyone" (P238, 133 votes, transl. from Chinese). "This game forces you to run a small business, 
+#51 08:75 [P17:english,P859:koreana] - **Quotes:** "He was satisfied because he didn't notice" (P17, 249 votes). "Crooks are made, not born": a Korean player's report of his first three hours (P859, transl.).
+#52 08:84 [P439:schinese,P152:schinese] - **Quotes:** the retelling of the champion boy's story has 817 votes (P439). "Every day I just want to receive his mail the next day" (P152, 214 votes, transl. from Chinese). "Very well written, and there's a lot of long t
+#53 08:102 [P90:english,P143:schinese] Quotes:** "Your in game PC has same desktop background as your real PC. How cool is that?!" (P90, 66 votes). "The moment I chose the light, my Razer gear changed too. That scared me" (P143, transl.).
+#54 08:110 [P411:german] - **Quote:** "Thanks to the devs for this great new chance to experience the game" (P411, transl. from German, on the free campaign).
+#55 08:135 [P950:russian] - **Reason:** a finished PC is an object to be looked at. The holiday room brings back memories (P950, "at New Year I cleaned my first computer", transl.).
+#56 09:35 [N56:english,N552:schinese] - **Quotes:** "It's the same jobs over...and over...and over...and over again" (N56, 117 votes). "One PC is curiosity, ten are skill, five hundred are a brain haemorrhage" (N552, transl. from Chinese).
+#57 09:44 [] generator must *prove* that a job can be done with parts and tools open now. Every job needs a free way out ("something is wrong, take it back") that costs nothing when the game itself is at fault.
+#58 09:52 [] - **For a new game:** invented makers with a timeless order of strength ("generation 1 to 12") cannot grow old. Then add a new generation as a *gift*, not as a duty.
+#59 09:103 [N195:english,N237:french] reskins instead of actual content" (N195). Pretty rooms should have been in the base game, since it has only "a kind of office" (N237, transl. from French).
+#60 09:127 [N389:schinese] - **Quotes:** "He has a budget, I met his wish within it, he should pay me the whole budget" (N389, 216 votes, transl.). "I should recieve a tip, part of the saved budget or somethi
+#61 09:134 [N43:russian] - **How often:** about 41 name it as main point, 20 of the positive ones too. A Russian text calls the game "a simulator of starting 3DMark" (N43, 375 votes, transl.).
+#62 09:136 []  time in full beauty, then as a bar on the wall while work goes on. Give an honest estimate *before* buying ("about 3,400 to 3,700").
+#63 10:69 [] - **Worth learning:** the wish "now I dare to do it at home" exists for other crafts too. **Going to the customer** solves the problem of the one roo
+#64 11:3 [] not a fact about the game; numbers are first values to test. "Answers 09-3" means: this mends point 3 in 09. "Builds on 08-1" means: this keeps what players love in point 1 of 08.
+#65 11:7 []  the largest complaints (repetition 09-1, ageing parts 09-3, faults without riddle 09-4) come from the theme "new PCs with real brands". Players themselves ask for older and other things: a list of wishes with 559 votes want
+#66 11:13 [] hing a craft that people fear | 08-1, the strongest love of all | true order, true words, true tools; a page "try this at home" and "never do this at home" after each lesson |
+#67 11:13 [] e fear | 08-1, the strongest love of all | true order, true words, true tools; a page "try this at home" and "never do this at home" after each lesson |
+#68 11:32 [] | Exact benchmark numbers as a goal | 09-12 | goals in human words: "it must not stutter at the wedding film" |
+#69 11:65 [] es. A new part is the quick and dear way, a repair the slow and cheap one, and the owner says which matters: "it was my mother's, nothing new in it, please".
+#70 11:98 []  a paper slip that hangs on the thing until the end. When you want to hand over, the slip shows open points: "two wishes still open. Hand over anyway?"
+#71 11:104 [] ach wish, for politeness, for speed, for a surprise; half a star down for each slip, always with a sentence: "The left lamp still flickers". You may call the customer back within one day and mend it.
+#72 11:128 [] h movement is done by hand and feels good (short vibration, click, resistance). Then the game itself offers: "Shall screws go by one touch from now on?" Yes, no, ask later. Tools that speed up whole groups come at hour 1, 3 and 6, as thanks 
+#73 11:159 [] ver the thing and see three signs: fits or not, *with the reason in words*; strong enough or not as a range ("about 3 to 4 of 5"); price against the sum. "The same again" and "something quieter" are one touch.
+#74 11:199 [] - **How:** free mode from the first minute with all parts and no money, plus thirty cards with small tasks ("a computer that fits into a bread box", "the quietest radio of the world"). What was built there can be ordered by people of th
+#75 11:199 [] te with all parts and no money, plus thirty cards with small tasks ("a computer that fits into a bread box", "the quietest radio of the world"). What was built there can be ordered by people of the story later.
+#76 11:229 [] | Reminders | off; at most one a day if wanted ("Mrs. ... comes for her lamp today") |
+#77 11:249 [] , the switch at the end, three customers at the counter (4), one evening. Ask ten testers a single question: "Did you hold your breath when you pressed the switch?" If fewer than seven say yes, change the search, not the graphics.
+#78 11:257 [] es a play of it: each delicate step has a *good fright* and a *bad quiet*. At first the patient teacher says "go on, it must crack"; later you are alone with your ear. Pushing on at a wrong noise bends a pin; stopping at

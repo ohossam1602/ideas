@@ -1,0 +1,11 @@
+exec(open('tmp/chk.py',encoding='utf-8').read())
+def around(i,rx,w=220):
+    r=N[i]; t=r['text'].replace('\n',' ')
+    m=re.search(rx,t,re.I)
+    print(i,r['date'],r['helpful'],r['language'],'|',t[max(0,m.start()-w):m.end()+w] if m else 'NO MATCH: '+t[:300])
+around('P662','extens|prateleira|estante|trabalhadores')
+around('N1052','music|música|playlist|list')
+around('P281','youtube|müzik|telif|claim|copyright|music')
+around('P19','40 hours')
+around('P72','')
+around('N136','feedback|robotic')

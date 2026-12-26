@@ -1,0 +1,108 @@
+ADDRESS: https://store.steampowered.com/api/appdetails?appids=2182380
+READ ON: 2026-12-25
+
+{
+ "2182380": {
+  "success": true,
+  "data": {
+   "type": "music",
+   "name": "PowerWash Simulator – Single",
+   "steam_appid": 2182380,
+   "required_age": 0,
+   "is_free": false,
+   "detailed_description": "From sparkling ensemble Green Gills, the iconic track Make It All Shine will have you reminiscing over time-well-spent in sunny Muckingham, whilst the bonus Carousel Theme will have you twirling and bobbing just like those ponies (no cleaning required!)",
+   "about_the_game": "From sparkling ensemble Green Gills, the iconic track Make It All Shine will have you reminiscing over time-well-spent in sunny Muckingham, whilst the bonus Carousel Theme will have you twirling and bobbing just like those ponies (no cleaning required!)",
+   "short_description": "After a hard day’s cleaning, dust off the dirt and kick back to the super-clean sound of the PowerWash Simulator single!",
+   "fullgame": {
+    "appid": "1290000",
+    "name": "PowerWash Simulator"
+   },
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2182380/header.jpg?t=1790765282",
+   "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2182380/capsule_231x87.jpg?t=1790765282",
+   "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2182380/capsule_184x69.jpg?t=1790765282",
+   "website": "https://powerwashsimulator.com",
+   "pc_requirements": {
+    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li><strong>Storage:</strong> 14 MB available space</li></ul>"
+   },
+   "mac_requirements": [],
+   "linux_requirements": [],
+   "legal_notice": "POWERWASH SIMULATOR © 2021, 2022 FuturLab Limited. Published by Square Enix Ltd. Developed by FuturLab Limited.",
+   "developers": [
+    "FuturLab"
+   ],
+   "publishers": [
+    "FuturLab"
+   ],
+   "price_overview": {
+    "currency": "USD",
+    "initial": 199,
+    "final": 199,
+    "discount_percent": 0,
+    "initial_formatted": "",
+    "final_formatted": "$1.99 USD"
+   },
+   "packages": [
+    781339
+   ],
+   "package_groups": [
+    {
+     "name": "default",
+     "title": "Buy PowerWash Simulator – Single",
+     "description": "",
+     "selection_text": "Select a purchase option",
+     "save_text": "",
+     "display_type": 0,
+     "is_recurring_subscription": "false",
+     "subs": [
+      {
+       "packageid": 781339,
+       "percent_savings_text": " ",
+       "percent_savings": 0,
+       "option_text": "PowerWash Simulator – Single - $1.99 USD",
+       "option_description": "",
+       "can_get_free_license": "0",
+       "is_free_license": false,
+       "price_in_cents_with_discount": 199
+      }
+     ]
+    }
+   ],
+   "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": true
+   },
+   "screenshots": [
+    {
+     "id": 0,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2182380/ss_d79de301c7754daf2e9fb25ec82f54f1fec7d144.600x338.jpg?t=1790765282",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2182380/ss_d79de301c7754daf2e9fb25ec82f54f1fec7d144.1920x1080.jpg?t=1790765282"
+    }
+   ],
+   "release_date": {
+    "coming_soon": false,
+    "date": "2 Nov, 2022"
+   },
+   "support_info": {
+    "url": "www.futurlab.co.uk",
+    "email": ""
+   },
+   "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/2182380?t=1790765282",
+   "background_raw": "https://store.akamai.steamstatic.com/images/storepagebackground/app/2182380?t=1790765282",
+   "content_descriptors": {
+    "ids": [],
+    "notes": null
+   },
+   "ratings": {
+    "dejus": {
+     "rating_generated": "1",
+     "rating": "l",
+     "required_age": "0",
+     "banned": "0",
+     "use_age_gate": "0",
+     "descriptors": ""
+    }
+   }
+  }
+ }
+}

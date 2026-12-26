@@ -1,0 +1,25 @@
+ADDRESS: https://frozendistrict.atlassian.net/wiki/spaces/HFS/pages/1875148834/How+to+restore+lost+save+files.
+READ ON: 2026-12-25
+
+# Confluence Frozen District
+
+If you lost your in-game progress this guide should help you with getting your save files back and running.
+We’re going to try accessing the backed-up save files and move them back to the original save location.
+
+We’ve prepared 2 instructions, depending on the system you’re on:
+- 1 Windows
+- 2 macOS
+
+# Windows
+
+Make sure that House Flipper is closed.
+
+Localize a folder called Profiles.
+
+This folder is responsible for storing your current save files.
+To find it simply paste the path shown below into the location bar.
+| [Windows] Paste this path into the location bar:
+| [Windows] Paste this path into the location bar:
+| %appdata%\..\LocalLow\Empyrean\House Flipper Game\
+
+Paste the path shown in the Windows tab (found above) into the location bar, as shown below:

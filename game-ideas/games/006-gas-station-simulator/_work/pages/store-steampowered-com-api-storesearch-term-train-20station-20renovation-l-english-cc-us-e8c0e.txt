@@ -1,0 +1,57 @@
+ADDRESS: https://store.steampowered.com/api/storesearch/?term=Train%20Station%20Renovation&l=english&cc=us
+READ ON: 2026-12-25
+
+{
+ "total": 3,
+ "items": [
+  {
+   "type": "app",
+   "name": "Train Station Renovation",
+   "id": 914010,
+   "price": {
+    "currency": "USD",
+    "initial": 1899,
+    "final": 151
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/914010/capsule_231x87.jpg?t=1781086180",
+   "metascore": "68",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Train Station Renovation - First Job",
+   "id": 1281080,
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1281080/capsule_231x87.jpg?t=1672837774",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Train Station Renovation - Germany DLC",
+   "id": 1610540,
+   "price": {
+    "currency": "USD",
+    "initial": 1199,
+    "final": 179
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1610540/capsule_231x87.jpg?t=1726388120",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  }
+ ]
+}

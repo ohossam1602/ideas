@@ -1,0 +1,84 @@
+ADDRESS: https://ja.wikipedia.org/wiki/Cooking_Simulator
+READ ON: 2026-12-25
+
+# クッキングシミュレーター - Wikipedia
+
+出典: フリー百科事典『ウィキペディア（Wikipedia）』
+
+（Cooking Simulatorから転送）
+
+クッキングシミュレーター
+| ジャンル | シミュレーション; 料理
+| 対応機種 | Microsoft Windows; Nintendo Switch; Android; Xbox One; PlayStation 4
+| 開発元 | Big Cheese Studio
+| 発売元 | PlayWay S.A. (Windows); Forever Entertainment (Switch); Big Cheese Studio (PS4, XBO)
+| 人数 | シングルプレイヤー
+| 発売日 | Microsoft Windows; WW 2019年6月6日 Nintendo Switch; WW 2020年5月14日 Xbox One; WW 2020年8月14日 Android; WW 2020年10月20日 PlayStation 4; 2021年6月8日; 2021年5月20日; AU 2021年5月20日
+| ゲームエンジン | Unity
+| テンプレートを表示
+
+『クッキングシミュレーター』（英: Cooking Simulator）は、ポーランドのBig Cheese Studioが開発した料理シミュレーションゲーム。2019年6月6日にPlayWay S.A.からMicrosoft Windows向けに発売された。リアルな調理の体験とプレイの自由度が特徴である。
+
+## ゲーム内容
+[編集]
+
+『クッキングシミュレーター』は料理のシミュレーションを行うコンピュータゲームである。プレイヤーは物理演算エンジンで処理される食材や調理器具を用いて料理に挑戦する。多数の食材と調理器具を使用して、現実と同様の調理を体験できる。調理だけではなく、皿を投げたりキッチンを爆破したりするなどの行為も行える。
+
+主要モードであるキャリアモードでは、プレイヤーはレストランのシェフとして、客の注文をもとに調理および提供を行う。レシピの順守および提供までの時間によって評価が下され、レストランの発展に影響する。サンドボックスモードでは最初から全ての食材とレシピが利用可能であり、時間や注文を気にすることなく調理を行える。
+
+## リリース
+[編集]
+
+本作はポーランドのデベロッパー・Big Cheese Studioが開発した。数度の発売延期を経て、2019年6月6日にPlayWay S.A.からMicrosoft Windows向けに発売された。
+
+2019年7月のアップデートで日本語に対応した。
+
+2021年7月にはVR版となる『Cooking Simulator VR』がSteamで配信された。2023年6月には続編となる『Cooking Simulator 2: Better Together』の制作が発表された。
+
+## 評価
+[編集]
+| 評価
+
+| 集計結果
+| 媒体 | 結果
+| Metacritic | 64/100
+| レビュー結果
+| 媒体 | 結果
+| PC Games (DE) | 7/10
+
+レビュー収集サイトのMetacriticでは「賛否両論または平均的」な評価となった。『PCゲームズ（英語版）』はゲームのグラフィックや多様なレシピなどを長所として挙げる一方で、難しい操作性、魅力のないキャリアモード、パフォーマンスの問題を短所として挙げた。『ゲームスター』は、レシピのロック解除システムやチュートリアル、現実的な雰囲気、多様なレシピなどを長所として挙げる一方で、難しい操作性、繰り返しの多さ、不自然な物理演算、リプレイ性の低さを短所として挙げた。『スクリーン・ラント』は、ちょっとしたストレス発散として気軽にプレイするには最適であるが、長時間プレイしようとすると物足りなさを感じると評した。物理演算によって起こる料理の失敗や調理器具を用いた悪ふざけなどの様子をSNSに投稿する動きが流行しており、『IGN Japan』はSNSでの流行を意識して制作されたゲームだとコメントした。
+
+## 脚注
+[編集]
+- 1 2 Simulator, Cooking (2021年5月20日). “Cooking Simulator is now available for PS4 in Europe and Australia! Other regions coming soon!”. Twitter. 2022年6月5日閲覧。
+- 1 2 3 4 5 洋ナシ (2019年6月30日). “【PCゲーム極☆道】第四十五回：『Cooking Simulator』リアルでリアルじゃない物理演算クッキングゲーム”. IGN Japan. 2025年7月13日閲覧。
+- ↑ Kouzou Suzuki (2018年5月1日). “フリーダムな料理シミュレーター『Cooking Simulator』開発中。料理に飽きたらダンボールに火を点け、包丁ダーツで遊ぼう。日本語にも対応予定”. AUTOMATON. 2025年7月16日閲覧。
+- 1 2 ハル飯田 (2020年4月30日). “【特集】気分だけでもピクニック！ 自由すぎる料理シム『Cooking Simulator』でお弁当を作ってみたかった”. Game*Spark. 2025年7月16日閲覧。
+- ↑ 森野べぼ (2021年11月24日). “スイッチ版は12月7日まで90%オフ！やりたい放題の調理シミュ『Cooking Simulator』プレイレポ”. インサイド. イード. 2025年7月16日閲覧。
+- ↑ Arkblade (2019年7月20日). “お料理シム『Cooking Simulator』が日本語に対応！これで誰でも名コック？”. Game*Spark. 2025年7月16日閲覧。
+- ↑ RIKUSYO (2021年7月30日). “VRでリアルなお料理体験ができる『Cooking Simulator VR』Steam配信開始”. Game*Spark. 2025年7月16日閲覧。
+- ↑ みお (2023年6月16日). “料理シム、今度はマルチプレイ対応だ！『Cooking Simulator 2: Better Together』発表―一緒に作ればちゃんとした料理ができる…かも？”. Game*Spark. 2025年7月27日閲覧。
+- 1 2 “Cooking Simulator” (英語). Metacritic. 2020年3月4日閲覧。
+- 1 2 Paffrat, Maximilian (2019-08-03). “Cooking Simulator im Test: Kochsimulation überzeugt mit frischen Zutaten” (ドイツ語). PC Games. https://www.pcgames.de/Cooking-Simulator-Spiel-68062/Tests/Kochen-Simulation-Restaurant-Sternekoeche-1294239/ 2020年3月4日閲覧。.
+- ↑ 引用エラー: 無効な <ref> タグです。「GS」という名前の注釈に対するテキストが指定されていません
+- ↑ “Cooking Simulator Screen Rant review” (英語). Screen Rant (2019年6月18日). 2025年7月13日閲覧。
+
+## 外部リンク
+[編集]
+- Cooking Simulator（英語）
+- Cooking Simulator - Steam
+- Cooking Simulator 2 - Steam
+
+「https://ja.wikipedia.org/w/index.php?title=クッキングシミュレーター&oldid=109399332」から取得
+
+カテゴリ:
+- 料理を題材としたコンピュータゲーム
+- 経営シミュレーションゲーム
+- ポーランドで開発されたコンピュータゲーム
+- 2019年のコンピュータゲーム
+- Windows用ゲームソフト
+- Nintendo Switch用ソフト
+- Android用ゲームソフト
+
+隠しカテゴリ:
+- 参照エラーのあるページ

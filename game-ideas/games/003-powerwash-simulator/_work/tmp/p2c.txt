@@ -1,0 +1,7 @@
+<<<OLD
+Ranking by one player who has all: SpongeBob and Alice first,
+===NEW
+Set tools (TV Tropes): the first three bonus jobs make you work with weaker washers; the SpongeBob and Warhammer packs give a washer much like the best one but without the triple tip; Wallace & Gromit gives a set washer that has the triple tip.
+
+Ranking by one player who has all: SpongeBob and Alice first,
+>>>

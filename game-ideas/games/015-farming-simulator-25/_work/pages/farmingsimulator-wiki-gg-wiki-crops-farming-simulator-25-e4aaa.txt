@@ -1,0 +1,255 @@
+ADDRESS: https://farmingsimulator.wiki.gg/wiki/Crops/Farming_Simulator_25
+READ ON: 2026-12-25
+
+# Crops: Farming Simulator 25 - The Farming Simulator Wiki
+
+From Farming Simulator Wiki
+
+< Crops
+
+Jump to navigation Jump to search
+
+In Farming Simulator 25, one main source of income is growing crops. All crops can be grown, harvested, and sold. Each crop type has a unique look and some require specialised harvesters to harvest them.
+
+Crops can also be used in the production chains to produce other good for increased profits, if you do not own these production facilities you can still sell them your crops.
+
+Certain crops are stored in silos, some silos now need a grain auger to get the grain from the silo to the trailer.
+| A comparison chart of all crops is here in the Crop Comparison page.
+
+## Contents
+- 1 List of Crops
+- 2 Reccomended vehicles to harvest crops
+- 2.1 Grains
+- 2.2 Grapes
+- 2.3 Olives
+- 2.4 Potatoes
+- 2.5 Sugar Beet
+- 2.6 Cotton
+- 2.7 Corn
+- 2.8 Sunflowers
+- 2.9 Sugarcane
+- 2.10 Poplar
+- 2.11 Vegetable crops
+- 2.12 Rice
+- 2.13 Long Grain Rice
+- 2.14 Spinach
+- 2.15 Peas
+- 2.16 Green Beans
+- 2.17 Onions
+- 3 Swathing (MacDon Pack DLC required)
+
+## List of Crops
+
+Below there is a list of crops featured in Farming Simulator 25.
+| Name | Image | Game | Type | Yield per ha | Average selling price ($) | Seeds per ha | First month for planting | Final month for planting | First month for harvesting | Final month for harvesting
+| Bananas | File:FS25 Bananas ico.png | fs25 | Special | 15400 | 750 | 0 | 01 | 12 | 01 | 12
+| Barley | File:FS25 Barley ico.png | fs25 | Grain | 19200 | 938 | 265 | 09 | 10 | 06 | 08
+| Canola | File:FS25 Canola ico.png | fs25 | Grain | 11600 | 1808 | 7 | 08 | 09 | 07 | 08
+| Carrots | File:FS25 Carrots ico.png | fs25 | Vegetable | 154000 | 395 | 10 | 04 | 07 | 08 | 11
+| Coffee Cherries | File:FS25 Coffee Cherries icon.png | fs25 | Special | 36800 | 2190 | 0 | 09 | 11 | 05 | 08
+| Corn | File:FS25 Corn ico.png | fs25 | Grain | 18400 | 1139 | 53 | 04 | 05 | 08 | 11
+| Cotton | File:FS25 Cotton ico.png | fs25 | Special | 9940 | 3755 | 50 | 02 | 03 | 10 | 11
+| Grapes | File:FS25 Grapes ico.png | fs25 | Vineyard | 18400 | 1808 | N/A (planted in build mode) | 03 | 05 | 09 | 10
+| Grass | File:FS25 Grass ico.png | fs25 | Grassland | 87400 | $135 | 160 | 03 | 11 | 01 | 12
+| Green Beans | File:FS25 Green Beans ico.png | fs25 | Vegetable | 13950 | 2160 | 280 | 04 | 06 | 08 | 11
+| Long Grain Rice | File:FS25 Long Grain Rice icon.png | fs25 | Grain | 18000 | 1589 | 500 | 04 | 04 | 09 | 09
+| Oats | File:FS25 Oats ico.png | fs25 | Grain | 11400 | 1596 | 340 | 03 | 04 | 07 | 08
+| Oilseed Radish | File:FS25 Oilseed Radish icon.png | fs25 | Catch | 9000 | N/A (because its catch crop and cultivated when grown fully) | 340 | 03 | 10 | 01 | 12
+| Olives | File:FS25 Olives ico.png | fs25 | Vineyard | 18400 | 1808 | N/A (planted in build mode) | 03 | 06 | 10 | 10
+| Onions | File:FS25 Onions ico.png | fs25 | Vegetable | 70000 | 750 | 5 | 03 | 04 | 08 | 09
+| Parsnips | File:FS25 Parsnips ico.png | fs25 | Vegetable | 139000 | 392 | 10 | 04 | 06 | 08 | 11
+| Peas | File:FS25 Peas ico.png | fs25 | Vegetable | 9600 | 3119 | 250 | 03 | 04 | 07 | 09
+| Poplar | File:FS25 Poplar ico.png | fs25 | Special | 56400 | 119 | 1500 | 03 | 08 | 01 | 12
+| Potatoes | File:FS25 Potatoes icon.png | fs25 | Root | 82600 | 666 | 3733 | 03 | 04 | 08 | 10
+| Red Beets | File:FS25 Red Beet ico.png | fs25 | Vegetable | 115600 | 366 | 40 | 04 | 06 | 08 | 11
+| Rice | File:FS25 Base Rice ico.png | fs25 | Special | 13200 | 3300 | 156 | 04 | 05 | 08 | 09
+| Sorghum | File:FS25 Sorghum ico.png | fs25 | Grain | 16400 | 1290 | 35 | 04 | 05 | 08 | 09
+| Soybeans | File:FS25 Soybeans ico.png | fs25 | Grain | 9000 | 2333 | 214 | 04 | 05 | 10 | 11
+| Spinach | File:FS25 Spinach ico.png | fs25 | Vegetable | 46200 | 659 | 10 | 03 | 05 | 01 | 12
+| Sugar Beet | File:FS25 Sugar Beet ico.png | fs25 | Root | 115600 | 516 | 34 | 03 | 04 | 10 | 11
+| Sugarcane | File:FS25 Sugarcane ico.png | fs25 | Special | 226800 | 357 | 12000 | 03 | 04 | 10 | 11
+| Sunflowers | File:FS25 Sunflowers ico.png | fs25 | Grain | 10400 | 2018 | 143 | 03 | 04 | 10 | 11
+| Wheat | File:FS25 Wheat ico.png | fs25 | Grain | 17800 | 1011 | 308 | 09 | 10 | 07 | 08
+
+## Reccomended vehicles to harvest crops
+
+### Grains
+- Any tractor
+- Any cultivator/plow/disc harrow/subsoiler
+- Any seeder
+- Any fertilizer spreading tool (optional, but recommended)
+- Any weeder (optional, but recommended)
+- Any harvester + grain header
+- Any trailer
+
+### Grapes
+- Any tractor (that good for grapes vineyards)
+- TMC Cancela TPN 140 mulcher (optional, but recommended)
+- AGRISEM Disc-O-Vigne-V subsoiler (optional, but recommended)
+- Hardi MERCURY 4000L sprayer (optional, but recommended)
+- Any grape harvester
+- Any Fuhrmann grape trailer
+- Provitis MP 122 OCEA leaf cutter
+
+### Olives
+- Any tractor (that good for grapes vineyards)
+- TMC Cancela TPN 140 mulcher (optional, but recommended)
+- AGRISEM Disc-O-Vigne-V subsoiler (optional, but recommended)
+- Hardi MERCURY 4000L sprayer (optional, but recommended)
+- New Holland Braud 9090X Olive harvester/Grégoire GL harvester with a olive harvesting configuration
+- Any trailer
+
+### Potatoes
+- Any tractor
+- Any cultivator/plow/disc harrow/subsoiler
+- Grimme potato planter
+- Any fertilizer spreading tool (optional, but recommended)
+- Any weeder (optional, but recommended)
+- Grimme Evo 290, Ropa KEILER 2 RK22, Grimme Ventor 4150, or Grimme Varitron 470 harvester
+- Any trailer
+
+### Sugar Beet
+- Any tractor
+- Any cultivator/plow/disc harrow/subsoiler
+- Any planter
+- Any fertilizer spreading tool (optional, but recommended)
+- Any weeder (optional, but recommended)
+- AMITYTECH 3750 Defoliator with AMITYTECH 2720 Harvester Scrub, or self-propelled harvester (Agrifac LightTraxx, HOLMER Terra Dos 5-40 or Ropa Tiger 6S)
+- Any trailer
+
+### Cotton
+- Any tractor
+- Any cultivator/plow/disc harrow/subsoiler
+- Any planter
+- Any fertilizer spreading tool (optional, but recommended)
+- Any weeder (optional, but recommended)
+- Case IH Module Express 635 or John Deere CP690 cotton harvester
+- Any cotton trailer
+
+### Corn
+- Any tractor
+- Any cultivator/plow/disc harrow/subsoiler
+- Any planter
+- Any fertilizer spreading tool (optional, but recommended)
+- Any weeder (optional, but recommended)
+- Any harvester + corn header
+- Any trailer
+
+### Sunflowers
+- Any tractor
+- Any cultivator/plow/disc harrow/subsoiler
+- Any planter
+- Any fertilizer spreading tool (optional, but recommended)
+- Any weeder (optional, but recommended)
+- Any harvester + corn header or (faster) Geringhoff SunLite header
+- Any trailer
+
+### Sugarcane
+- Any tractor
+- Any cultivator/plow/disc harrow/subsoiler
+- Gessner Industries planter
+- Any fertilizer spreading tool (optional, but recommended)
+- Any weeder (optional, but recommended)
+- Case IH Austoft 8800 Multi-Row
+- Any trailer
+
+### Poplar
+- Any tractor
+- Damcon PL-75
+- Any fertilizer spreading tool (optional, but recommended)
+- New Holland FR 780 + New Holland 130 FB header
+- Any trailer
+
+OR:
+- Anderson Group BioBaler WB-55 + anderson Group Bumper
+- Anderson Group RBM2000 round bale loader
+
+### Vegetable crops
+- Any tractor
+- Any plow or subsoiler
+- Grimme GF rotary hiller
+- Kverneland Miniair Nova planter
+- Any weeder (optional, but recommended)
+- Any fertilizer spreading tool (optional, but recommended)
+- Any Dewulf vegetable harvester
+- Any trailer
+
+P.S.: Since Patch 1.3, all sugar beet harvesters can now also harvest red beets.
+
+### Rice
+- Any tractor
+- Any cultivator/disc harrow/subsoiler
+- Any fertilizer spreading tool (optional, but recommended)
+- Rice field
+- Iseki PRJ8D rice planter
+- Iseki HJ6130 rice harvester
+- Any trailer
+
+### Long Grain Rice
+- Any tractor
+- Any cultivator/disc harrow/subsoiler
+- Any fertilizer spreading tool (optional, but recommended)
+- Any seeder
+- Rice field
+- Any harvester + grain header
+- Any trailer
+
+### Spinach
+- Any tractor
+- Any cultivator/disc harrow/subsoiler
+- Any fertilizer spreading tool (optional, but recommended)
+- Any seeder
+- Oxbo MKB-4TR spinach harvester
+- Any trailer
+
+### Peas
+- Any tractor
+- Any cultivator/disc harrow/subsoiler
+- Any fertilizer spreading tool (optional, but recommended)
+- Any seeder
+- Oxbo EPD540e pea harvester
+- Any trailer
+
+### Green Beans
+- Any tractor
+- Any cultivator/disc harrow/subsoiler
+- Any fertilizer spreading tool (optional, but recommended)
+- Any planter
+- Oxbo BP2140e green bean harvester
+- Any trailer
+
+### Onions
+- Any tractor
+- Any cultivator/plow/disc harrow/subsoiler
+- Any fertilizer spreading tool (optional, but recommended)
+- Monosem MS Electron planter
+- Any weeder (optional, but recommended)
+- Holaras UMR 300-FC onion haulm topper
+- Holaras UR 205 onion windrower
+- Ropa KEILER 2 RK22 or Grimme Varitron 470 harvester with onion configuration
+- Any trailer
+- Holaras AS 25 onion packer (optional)
+
+## Swathing (MacDon Pack DLC required)
+
+With the release of MacDon Pack, a pre-order bonus for Farming Simulator 25, new function was introduced - swathing. Swaths can be made from these crops: Wheat, Barley, Oats, Canola, Soybeans. To make swath, you need the MacDon M1240 windrower with a MacDon D 140 XL swathing header.
+
+The swaths can be also collected with MacDon PW 8 pickup header, which is required for some of harvesters, or with a forage harvester pick up header for silage.
+| Crops in Farming Simulator 25
+
+| Grain Crops | Wheat - Barley - Canola - Oats - Corn - Sunflowers - Soybeans - Sorghum
+
+| Root Crops | Potatoes - Sugar Beet
+
+| Special Crops | Rice (new) - Long Grain Rice (new) - Sugarcane - Cotton
+
+| Placeables (Build Mode Plantable) | Grapes - Olives - Coffee Cherries (new, DLC) - Bananas (new, DLC)
+
+| Other | Poplar - Grass - Oilseed Radish
+
+| Vegetables | Red Beet - Carrots - Parsnips - Green Beans (new) - Peas (new) - Spinach (new) - Onions (new, DLC)
+
+Retrieved from "https://farmingsimulator.wiki.gg/wiki/Crops/Farming_Simulator_25?oldid=75553"
+
+Category:
+- Farming Simulator 25

@@ -1,0 +1,70 @@
+ADDRESS: https://store.steampowered.com/events/ajaxgetpartnereventspageable/?clan_accountid=0&appid=1149620&offset=110&count=1&l=english
+READ ON: 2026-12-25
+
+{
+ "events": [
+  {
+   "gid": "502811873799831763",
+   "clan_steamid": "103582791465284088",
+   "event_name": "Last update of the year and some important information about the DLCs🔥",
+   "event_type": 28,
+   "appid": 1149620,
+   "server_address": null,
+   "server_password": null,
+   "rtime32_start_time": 1734631200,
+   "rtime32_end_time": 1734649200,
+   "comment_count": 0,
+   "creator_steamid": "0",
+   "last_update_steamid": "0",
+   "event_notes": "see announcement body",
+   "jsondata": "{\"localized_subtitle\":[\"Shelves, products, and cash register went through some much needed visual upgrades. Also, some info about upcoming DLCs\",null,null,null,null,null,\"货架、产品和收银机经历了一些急需的视觉升级。此外，还有一些关于即将推出的 DLC 的信息\",\"貨架、產品和收銀機經歷了一些急需的視覺升級。此外，還有一些關於即將推出的 DLC 的信息\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_summary\":[\"The end of a year is near, which means one more update before we go on a Christmas break. Furthermore, we have some news to share regarding Drive-In Cinema and Shady Deals DLCs.\",null,null,null,null,null,\"年底将至，这意味着在圣诞节假期之前我们还有一次更新。此外，我们有一些关于《汽车影院》DLC 和《灰色交易》DLC 的消息要分享。\",\"年底將至，這意味著在聖誕節假期之前我們還有一次更新。此外，我們有一些關於《汽車影院》DLC 和《灰色交易》DLC 的消息要分享。\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_title_image\":[\"5d42d8e5f93b17beb99d0520d496e1362c906d24.jpg\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_capsule_image\":[\"9e16e5a909a8687d12b5a0109ef07b1e5917826f.jpg\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"bSaleEnabled\":false,\"sale_show_creator\":false,\"sale_sections\":[],\"sale_browsemore_text\":\"\",\"sale_browsemore_url\":\"\",\"sale_browsemore_color\":\"\",\"sale_browsemore_bgcolor\":\"\",\"localized_sale_header\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_overlay\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_product_banner\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_product_mobile_banner\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_logo\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"sale_font\":\"\",\"sale_background_color\":\"\",\"sale_header_offset\":530,\"referenced_appids\":[],\"bBroadcastEnabled\":false,\"broadcastChatSetting\":\"hide\",\"default_broadcast_title\":\"#Broadcast_default_title_dev\",\"localized_broadcast_title\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_broadcast_left_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_broadcast_right_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"broadcast_whitelist\":[],\"bScheduleEnabled\":false,\"scheduleEntries\":[],\"automatically_push_updated_source\":false,\"library_spotlight\":true}",
+   "announcement_body": {
+    "gid": "502811873799831764",
+    "clanid": "35762680",
+    "posterid": "0",
+    "headline": "Last update of the year and some important information about the DLCs🔥",
+    "posttime": 1734631310,
+    "updatetime": 1734663898,
+    "body": "[h1]Hey, Gas Jockeys! ⛽[/h1]\n\nWelcome to the probably last announcement in 2024. It’s hard to believe that we’re already a couple of days away from the end of 2024. It feels like yesterday we announced the Economy Update or Car Junkyard DLC, but time flies as the saying goes. \n\nToday, I thought it’s gonna be the perfect time to talk about both the present and the future for your favorite – Gas Station Simulator. I’m gonna share some information regarding the [b]upcoming updates, DLCs (Shady Deals included), and more[/b]. So, grab a drink and snack of your choice, and let’s roll 🔥\n\n[img]{STEAM_CLAN_IMAGE}/35762680/57d401c3b6f65d6c00c5c583e12f58b3f1602864.jpg[/img]\n\n[h2]Another batch of visual improvements has landed on Route 66 👀[/h2]\n\nLet’s kick things off with a little update for the Gas Station Simulator. Some time ago, we did a whole performance and visual revamp for the GSS, but some of the models were still left unchanged simply because they were still a little bit rough around the edges and we needed some additional time to polish them. Fortunately, you don’t have to wait much longer as the update is already available on Steam. Along with that, the cash register also went through some changes mainly introducing some brand-new customization options. \n\nAnd yes – we remember about the ability to restock shelves by the employees. We’re already working on it, but we want to emphasize proper balancing before releasing it to you, hence some additional time is needed. \n\n[h2]Changes♻️[/h2]\n\n[h3]Base game⛽[/h3]\n\n[list]\n[*] Increased distance between Car Parts Truck and other cars to improve traffic.\n[*] Cash Register Upgrade: now you can upgrade the cash register on higher leves of Gas Station. You can also customize its colors on the higher levels.\n[*] Products Revamp: We reworked all products, increased quality of topology and textures\n[*] Shelves Revamp: New design and quality bar for shelves of all products.\n[/list]\n\n[h2]Bugfixes🐛[/h2]\n\n[h3]Base game⛽[/h3]\n\n[list]\n[*] Epic settings have been merged into High settings. We removed the Epic setting as it became redundant after the Revamp.\n[*] Fixed a lag after opening tutorials on PC.\n[*] Fixed a bug that allowed a player to reach the Dead Zone with an RC car around checkpoint 7.\n[*] Fixed a bug that prevented Employees from getting XP from cleaning.\n[*] Fixed a bug that caused music to be muted after Biker Guy beating cinematic\n[*] Fixed various issues with traffic mostly related to problems with the environment.\n[*] Fixed bug that stops music after leveling up the Station.\n[*] Fixed bug with traffices caused by cars trying to leave the station with entrance.\n[*] Fixed a bug that caused Party Bus customers to be blocked at the bus entry.\n[*] Fixed a bug with cars spawning in strange positions after loading the game.\n[*] Fixed a bug that caused employees to be stuck in Car Wash ruins in some cases.\n[*] Fixed a bug that allowed players to pick up shelves with tools equipped. \n[*] Fixed a bug with collisions on some cacti.\n[/list]\n\n[h3]Tidal Wave🏝️[/h3]\n\n[list]\n[*] Fixed bug with music missing after loading the game.\n[*] Fixed a traffic issue where new cars had problems with turning right.\n[*] Fixed a traffic issue where combi cars could be stuck near the Station entrance.\n[*] Fixed a bug that caused music to break after loading save with Party Boat on the map.\n[*] Fixed a bug that could break music when starting the electricity generator.\n[/list]\n\t\n[h3]Airstrip✈️[/h3]\n\n[list]\n[*] Fixed bug with Joe’s crash site spawning above the map.\n[*] Fixed a bug that let players spawn Joel after the Marshal Wand mini-game.\n[*] Fixed a bug that caused Joe to disappear from the plane.\n[*] Fixed a bug where players could get double Joe after second landing.\n[*] Fixed a bug that could stop music after skipping Airstrip upgrade cinematic.\n[/list]\n\t\n[h3]Junkyard⚙️[/h3]\n\n[list]\n[*] Fixed a bug that prevented a player from completing the “Earn 25000$” objective after a sale.\n[/list]\n\n[h2]Drive-In Cinema is coming in Q1, 2025🚗[/h2]\n\nNow let's talk about the release date for our upcoming DLCs. After careful consideration we [b]decided to postpone the release of Drive-In Cinema DLC to Q1, 2025[/b]. We want to use this additional time to work on some extra features, expand the DLC further, and focus on polishing the stuff that we already have prepared. Sincere apologies and I’m more than open to read your comments down below. \n\nhttps://store.steampowered.com/app/3014630/Gas_Station_Simulator__DriveIn_Cinema_DLC/\n\n[h2]What about Shady Deals 🍺?[/h2]\n\nSimilar to Drive-In Cinema DLC, we’ll be pushing forward the release date of Shady Deals. As this is a more story-focused DLC for the Gas Station Simulator, it requires much more attention than any other DLC that we’ve made so far. \n\nDo you have any estimates - you might ask, and honestly you have all the rights to do so. [b]However, with the current state, we can’t share anything apart from coming soon[/b]. We simply don’t want to throw any dates until we have the quality that we’re happy with. As soon as that time comes, I’ll be thrilled to reveal more about the Shady Deals, including its release date. \n\nhttps://store.steampowered.com/app/1992100/Gas_Station_Simulator__Shady_Deals_DLC/\n\n[h2]Stay up-to-date 📰[/h2]\n\nAnd that’s gonna be it for today’s announcement. I’m more than open to hearing your feedback and thoughts regarding the update and the release dates for the DLCs. Don’t forget that every cloud has a silver lining, and I can say that we have more than one ace up in our sleeves. \n\nLast but not least, as this is (probably) our last announcement before the Christmas break and New Year, on behalf of the entire DRAGO entertainment team, I’d like to wish you a Merry Christmas (or Happy Holidays) and a Happy New Year! May this time be filled with joy, love, and the presence of your loved ones around you. Charge up your batteries and welcome the new year with a blast. Here is for even greater 2025 🍺Until the next devlog! \n\n[img]{STEAM_CLAN_IMAGE}/35762680/46bb956b662ea0481ea1bfcb4135e50e2c91be94.jpg[/img]\n\nAnd so, at the very end, I toss you the Car Dealer Simulator from Garage Monkeys, whose release is already approaching in the coming year\n\nhttps://store.steampowered.com/app/2404880/Car_Dealer_Simulator/\n\n~Sewek",
+    "commentcount": 34,
+    "tags": [
+     "mod_reviewed",
+     "ModAct_1428110219_1734637571_0",
+     "ModAct_1426387032_1734664809_4"
+    ],
+    "language": 0,
+    "hidden": 0,
+    "forum_topic_id": "599639412970626584",
+    "event_gid": "502811873799831763",
+    "voteupcount": 502,
+    "votedowncount": 21,
+    "ban_check_result": 0,
+    "banned": 0
+   },
+   "published": 1,
+   "hidden": 0,
+   "rtime32_visibility_start": 1734631200,
+   "rtime32_visibility_end": 0,
+   "broadcaster_accountid": 0,
+   "follower_count": 0,
+   "ignore_count": 0,
+   "forum_topic_id": "599639412970626584",
+   "rtime32_last_modified": 1776794444,
+   "news_post_gid": "0",
+   "rtime_mod_reviewed": 1734664810,
+   "featured_app_tagid": 0,
+   "referenced_appids": [],
+   "build_id": 0,
+   "build_branch": "",
+   "unlisted": 0,
+   "rtime_created": 0,
+   "votes_up": 502,
+   "votes_down": 21,
+   "comment_type": "ForumTopic",
+   "gidfeature": "1628537372818270260",
+   "gidfeature2": "599639412970626584",
+   "clan_steamid_original": "103582791465284088"
+  }
+ ],
+ "success": 1
+}

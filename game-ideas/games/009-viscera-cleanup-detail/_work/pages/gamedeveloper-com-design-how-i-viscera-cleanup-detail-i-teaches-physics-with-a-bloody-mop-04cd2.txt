@@ -1,0 +1,120 @@
+ADDRESS: https://gamedeveloper.com/design/how-i-viscera-cleanup-detail-i-teaches-physics-with-a-bloody-mop
+READ ON: 2026-12-25
+
+# How Viscera Cleanup Detail teaches physics with a bloody mop
+
+- Design
+- News
+
+# How Viscera Cleanup Detail teaches physics with a bloody mop
+
+"To me it helps to bridge the gap between the player and the physical world of the game," dev Nolan Richert tells Rock, Paper, Shotgun. "The physics of the mop respond to your input immediately."
+
+Alex Wawro,Contributor
+July 28, 2017
+
+schedule2 Min Read
+
+expand_content
+
+"To me it helps to bridge the gap between the player and the physical world of the game. The physics of the mop respond to your input immediately and show that your input affects physics in the game directly."
+- RuneStorm Games' Nolan Richert, chatting with Rock, Paper, Shotgun about the studio's game Viscera Cleanup Detail.
+
+Two years ago RuneStorm Games released its first-person janitorial sim Viscera Cleanup Detail. Now, in a fresh interview with Rock, Paper, Shotgun, RuneStorm's Nolan Richert explains that the physics system which lends weight (and motion and friction and) to the game's darkly comedic tone was never really part of the initial plan.
+
+"What started off as us just ticking boxes turned into a game-wide layer we hadn’t planned," said Richert, adding that a lot of the game's objects and physics systems have been tweaked to feel "solid" (some small items that need to be cleaned up are extra-large, for example, as is the bucket the player needs to put everything in).
+
+Of course, this begs the question: if your game becomes all about touching things against other things, and those things don't always behave like their real-world counterparts might, how do you effectively teach a player how those things work?
+
+The answer, for Richert, is to immediately give the player something familiar that's interesting to swing around: a mop.
+
+"To me it helps to bridge the gap between the player and the physical world of the game,” Richert said. “The physics of the mop respond to your input immediately and show that your input affects physics in the game directly. After players see the mop, the fact that other things respond with similar physics is more intuitive."
+
+It's a notable observation in light of how well the game has done in the years since it first surfaced as the result of a RuneStorm internal game jam. For more from Richert on how Viscera Cleanup Detail was developed and honed around the notion of having a satisfying time tidying up combat zones, check out the full RPS feature.
+
+## About the Author
+
+Alex Wawro
+
+Contributor
+
+See more from Alex Wawrochevron_right
+
+## Daily news, dev blogs, and stories from Game Developer straight to your inbox
+
+### Latest News
+More Newschevron_right
+
+Business
+
+Steam tightens rules around third-party events, eliminates Next Fest replacementsSteam tightens rules around third-party events, eliminates Next Fest replacements
+
+byImran Khan
+
+Dec 22, 2026
+
+2 Min Read
+
+More News
+
+Keep up with the latest News, Interviews, and Talk Coverage from GDC Festival of Gaming right here on Game Developer
+
+READ ON
+
+podcasts
+Latest Podcasts
+
+GDC Side Quest - What Wordle and Connections Taught the New York Times about making Crossplay
+Dec 24, 2026
+
+End-of-year reflections on 2026, ft. Mark DeLoura
+Dec 11, 2026
+
+Is Control Resonant's protagonist a 'sad wet man?' ft. Mikael Kasurinen
+Nov 20, 2026
+
+Development secrets of Dressmaker, ft. Ruan Rothmann & Sara Laubscher
+Nov 13, 2026
+
+A second 2026 State of the Game Industry survey? It can happen! ft. Beth Elderkin & Imran Khan
+Nov 12, 2026
+
+See allchevron_right
+
+### Game Developer Collective
+Morechevron_right
+
+Business
+
+Games that sell DLC and in-app purchases appear to benefit most from subscription servicesGames that sell DLC and in-app purchases appear to benefit most from subscription services
+
+byBryant Francis
+
+Jan 27, 2026
+
+3 Min Read
+
+Business
+
+Devs are more worried than ever that generative AI will lower the quality of gamesDevs are more worried than ever that generative AI will lower the quality of games
+
+byBryant Francis
+
+Sep 16, 2025
+
+4 Min Read
+
+More
+
+### Game Design & Marketing Highlights
+See Morechevron_right
+
+Mobilepodcasts
+
+GDC Side Quest - What Wordle and Connections Taught the New York Times about making CrossplayGDC Side Quest - What Wordle and Connections Taught the New York Times about making Crossplay
+
+Business
+
+Steam tightens rules around third-party events, eliminates Next Fest replacementsSteam tightens rules around third-party events, eliminates Next Fest replacements
+
+See More

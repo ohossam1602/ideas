@@ -1,0 +1,2 @@
+s/^- \*\*Poet Girl\*\*: orders in verse\./- **A blind guest**, added in 2025, orders in a way of his or her own; a player with 650 hours calls it "exquisitely designed" (P888, translated). How it works was not found.\n- **Poet Girl**: orders in verse./
+s/After three sums a famous physicist appears\./After three sums a famous physicist appeared (guides of 2023; the hidden famous guests seem to be gone today, P888)./

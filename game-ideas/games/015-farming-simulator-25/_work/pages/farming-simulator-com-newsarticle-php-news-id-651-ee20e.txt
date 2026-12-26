@@ -1,0 +1,197 @@
+ADDRESS: https://farming-simulator.com/newsArticle.php?&news_id=651
+READ ON: 2026-12-25
+
+# News | Farming Simulator
+
+- Merch-Shop
+- Downloads
+- Forum
+- Updates
+- Support
+- Company
+- Jobs
+- Argentina (en)
+- Australia (en)
+- Belgien (de)
+- Belgique (fr)
+- België (en)
+- Brasil (en)
+- Canada (en)
+- Canada (fr)
+- Česko (en)
+- Chile (en)
+- Danmark (en)
+- Deutschland (de)
+- España (en)
+- France (fr)
+- Hrvatska (en)
+- Ireland (en)
+- Italia (en)
+- Magyarország (en)
+- Nederland (en)
+- Norge (en)
+- Österreich (de)
+- Polska (pl)
+- Portugal (en)
+- România (en)
+- Schweiz (de)
+- Slovenija (en)
+- Slovensko (en)
+- South Africa (en)
+- Srbija (en)
+- Suisse (fr)
+- Suomi (en)
+- Sverige (en)
+- Svizzera (en)
+- United Kingdom (en)
+- United States (en)
+- Россия (en)
+- Україна (en)
+- 日本 (en)
+- BLOG
+- GAMES
+- MEDIA
+- DLC
+- MODS
+- TUTORIALS
+
+BUY NOW
+
+# Patch 1.14 feat. GEA, FSR4 & Border Collie out now!
+October 28, 2025
+
+Patch 1.14 for Farming Simulator 25 is now available to download on PC and console. It includes new machines by GEA, a Border Collie, AMD FSR 4.0 and many other additions and improvements. Read the changelog below to find out about all the improvements!
+
+Please Note! The patch is being rolled out across platforms. It can take some time until the update becomes available on your system. Crossplay services may be affected in the meantime.
+
+## New Equipment by GEA
+
+Upgrade your Dairy Game
+
+With 1.14, we added the DairyFeed F4500, DairyRobot R9500, plus the Koolway by German agricultural manufacturer GEA Farm Technologies.
+
+As one of the world's leading manufacturers of dairy equipment, you can now configure your medium and large Hörmann cow sheds using their technology.
+
+## New Friend
+
+Border Collie Has Entered the Game
+
+If you're a dog person, this patch is for you! This medium-sized herding dog is a descendant of landrace collies, a breed found widely in the British Isles. Just in time for the release of the Highlands Fishing expansion, everyone gets to enjoy this new farm companion!
+
+Still, if you haven't pre-ordered the Highlands Fishing expansion, yet, there's still time. Until November 4th, you can save 10% by pre-ordering. If you got the Year 1 Season Pass, the expansion will unlock for you on launch day!
+
+## Changelog for Patch 1.14
+
+Please Note! As with all major updates, you may experience stuttering on the first game launch after updating. Especially when using mods or custom graphics settings due to shaders being recompiled.
+
+Changes & Improvements
+- Various technical changes to improve performance
+- Various text / translation adjustments
+- Various visual adjustments on several models
+- Fixed AI helper missing headland rows with unequal mower working widths
+- Fixed automatic transmissions behaving incorrectly when shifting manually
+- Fixed DLAA setting to correctly unlock the Frame Generation option
+- Fixed environment visuals not applying correctly before entering the 3D shop
+- Fixed error occurring when group shifting into neutral
+- Fixed issue preventing clients from selling fences
+- Fixed issue where clients saw gates only partially opened
+- Fixed manual shifting on transmissions with more than 8 gears
+- Fixed missing cursor when creating rice fields
+- Fixed shading issue on Alliance 398MPT wheels
+- Fixed straw usage calculation in animal husbandries
+- Improved AI helper field detection algorithm
+- Improved visibility of swaths on harvested foliage
+- Removed “Needs Rolling” requirement from oilseed radish
+- Updated Intel XeSS version (Windows only)
+
+New Machines, Configurations & Items
+- Added GEA DairyFeed and DairyRobot with Koolway configuration options to medium and large Hörmann cow sheds
+- Added 1500 mm width wheel configurations for compatible small and medium tractors
+- Added roller configuration to Kinze MACH TILL 412
+
+New Functionality
+- Added AMD FSR 4.0 (requires compatible hardware)
+- Added Border Collie as a new dog breed for the doghouse
+- Added multiple coat patterns and color variations for dogs
+
+Modding
+- Added new non metallic metal material (powderCoatMatte)
+- Added specialization for ladders in placeables
+- Added vtxAnimationShader
+- Exposed windStrengthMinClip parameter in oceanShader
+
+Mercedes-Benz Trucks Pack 1.2
+- Various adjustments on several models
+- Various text / translation adjustments
+- Added specialization to enable camera mirrors functionality for machines outside of the Mercedes-Benz Trucks Pack (requires Mercedes-Benz Trucks Pack)
+
+Precision Farming 1.3
+- Fixed issue where harvesting beets caused the field information to become outdated
+- Removed tramline clearing from mission fields to ensure sowing missions can be completed
+
+NEXAT Pack 1.3.1
+- Improved AI helper behavior to operate machinery counterclockwise, ensuring the cabin remains within the field area
+
+## Found a Bug?
+
+We continue to gather bug reports, feedback, and other data to identify what needs fixing or improving in the future.
+
+👉 Report bugs via our Bug Tracker
+
+Please note, that we don't answer individual reports, as you will most likely not be the only one to report a specific problem. Don't worry: Receiving multiple reports on an issue sends us the signal that it must be important to fix - so our support team concentrates on collecting and communicating this internally.
+
+👉 More Info & Patch FAQ
+
+## 👉 Year 1 Season Pass 👈
+
+## New Packs & Expansion
+
+Get new content for Farming Simulator 25 and save up to 25% compared to purchasing the new content separately! Check out below what's included in the Season Pass.
+
+The Year 1 Season Pass includes 3 content packs & 1 expansion to extend to your game as soon as the additional content releases.
+
+Highlights
+
+We're Hiring! Open Positions at GIANTS
+
+We're Hiring!
+
+Modding Contest: Submission Start! | Create a Mod for Farming Simulator 25 and win!
+
+Barnyard MeetUps - Info & Schedule for Upcoming Events
+
+Introducing the Community Cultivators Program!
+
+Getting closer to GIANTS? Let's do it!
+
+Patch Creation - What You Should Know
+
+Behind the scenes: Learn how patches are made!
+
+Mods & Testing - What You Should Know
+
+We discuss modding, testing & more. FAQ included.
+
+Follow
+
+🦙 Happy Holidays, farmers! 🎄 From all of us at GIANTS Software, we wish you & your loved ones a wonderful holiday season! 💚 Check out our blog for festive Christmas cards, support information & updates on mod testing. 👇 🔗 https://t.co/5UsAP4CP0T https://t.co/bFkFtOoQLy
+
+7 hours ago
+
+News Harvest XMAS Special is here! 🎄 Catch up on the latest Farming Simulator news, delivered straight from… an air duct? 🤔 Watch the full episode now! 👇 🔗 https://t.co/6HivESAxyC https://t.co/YWrW09VHS0
+
+yesterday
+
+📱 Hotfix 1.6.1 for Farming Simulator 26 is now available on Android! This update improves graphics performance and stability, fixes memory leaks on AMD Xclipse GPUs and resolves compatibility issues on Adreno 650 GPUs. 🔧 https://t.co/hgmfjqKzRM
+
+2 days ago
+
+🎄 Our final Advent giveaway is live! Win 1 of 3 Farming Simulator merch boxes, including the FS25 Collector’s Edition, Year 2 Season Pass and more! 🎁 Head to Instagram or Facebook to enter! 👇 🔗 https://t.co/1dMNOgDnSA 🔗 https://t.co/uS9MOceZM8 https://t.co/Y7F5qMgCZu
+
+4 days ago
+
+## Social Media
+
+🦙 Happy Holidays, farmers! 🎄 From all of us at GIANTS Software, we wish you & your loved ones a wonderful holiday season! 💚 Check out our blog for festive Christmas cards, support information & updates on mod testing. 👇 🔗 https://t.co/5UsAP4CP0T https://t.co/bFkFtOoQLy
+
+We use cookies and analytics tools to improve the user friendliness of the Internet website. By continuing to use our website you are agreeing to our use of cookies.

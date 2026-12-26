@@ -1,0 +1,335 @@
+ADDRESS: https://www.pcgamingwiki.com/wiki/Farming_Simulator_25
+READ ON: 2026-12-25
+
+# Farming Simulator 25
+
+- Page
+- Discussion
+- Read
+- View source
+- View history
+
+# Farming Simulator 25
+
+From PCGamingWiki, the wiki about fixing PC games
+
+Farming Simulator 25
+
+| Developers
+| | GIANTS Software
+| Engines
+| | GIANTS Engine 10
+| Release dates
+| Windows | November 12, 2024
+| macOS (OS X) | November 12, 2024
+| Taxonomy
+| Monetization | One-time game purchase, DLC, Expansion pack, Subscription gaming service
+| Microtransactions | None
+| Modes | Singleplayer, Multiplayer
+| Pacing | Real-time
+| Perspectives | First-person, Third-person
+| Controls | Direct control
+| Genres | Farming, Simulation
+| Vehicles | Industrial
+| Art styles | Realistic
+| Themes | Contemporary
+| Series | Farming Simulator
+
+| ⤏ Go to series page
+| Farming Simulator 2008 | 2008
+| Farming Simulator 2009 | 2009
+| Farming Simulator 2011 | 2010
+| Farming Simulator 2013 | 2012
+| Farming Simulator 14 | 2014
+| Farming Simulator 15 | 2014
+| Farming Simulator 16 | 2015
+| Farming Simulator 17 | 2016
+| Farming Simulator 18 | 2018
+| Farming Simulator 19 | 2018
+| Farming Simulator 22 | 2021
+| Farming Simulator 25 | 2024
+| ## Contents; 1 Availability; 2 Monetization; 2.1 Microtransactions; 2.2 DLC and expansion packs; 3 Game data; 3.1 Configuration file(s) location; 3.2 Save game data location; 3.3 Save game cloud syncing; 4 Video; 5 Input; 6 Audio; 6.1 Localizations; 7 Network; 7.1 Multiplayer types; 7.2 Connection types; 7.3 Ports; 8 VR support; 9 Other information; 9.1 API; 9.2 DirectStorage; 10 System requirements; 11 Notes; 12 References
+
+Farming Simulator 25 is a singleplayer and multiplayer first-person and third-person farming and simulation game in the Farming Simulator series.
+
+## Availability
+| Source | DRM | Notes | Keys | OS
+| | | Year 1 Bundle and Highlands Fishing Edition also available. | |
+| Retail | | GIANTS Software key. Year 1 Bundle and Highlands Fishing Edition also available. | |
+| Official website | | GIANTS Software key. Year 1 Bundle and Highlands Fishing Edition also available. | |
+| Epic Games Store | | Year 1 Bundle and Highlands Fishing Edition also available. | |
+| GamersGate | | Year 1 Bundle and Highlands Fishing Edition also available. | |
+| Green Man Gaming | | Year 1 Bundle and Highlands Fishing Edition also available. | |
+| Mac App Store | | | |
+| Microsoft Store | | Included with Xbox Game Pass for PC. Year 1 Bundle and Highlands Fishing Edition also available. | |
+| Steam | | Year 1 Bundle and Highlands Fishing Edition also available. | |
+
+## Monetization
+| Type | Notes
+| DLC | DLCs add new vehicles and machines to use.
+| Expansion pack | The Highlands Fishing expansion adds a new map, multiple vehicles, gameplay mechanics and more.
+| One-time game purchase | The game requires an upfront purchase to access.
+| Subscription gaming service | Available via Xbox Game Pass for PC.
+
+### Microtransactions
+| Type | Notes
+| No microtransactions | The game does not contain microtransactions.
+
+### DLC and expansion packs
+| Name | Notes |
+| JCB - WTF | Included with the Year 2 Bundle. |
+| Highlands Fishing Expansion | Included with the Year 1 Season Pass and the Highlands Fishing Edition. |
+| MacDon Pack | Included with pre-orders, physical copies and pre-orders of the Highlands Fishing Edition. |
+| Mercedes-Benz Trucks Pack | Included with the Year 1 Season Pass. |
+| New Holland CR11 Gold Edition | Included with pre-orders, physical copies and the GIANTS Software key version. |
+| NEXAT Pack | Included with the Year 1 Season Pass. |
+| Plains and Prairies Pack | Included with the Year 1 Season Pass. |
+| Straw Harvest Pack | |
+| Vredo Pack | Included with the Year 2 Season Pass. |
+| Year 1 Season Pass | Included with the Year 1 Bundle. |
+| Year 2 Season Pass | |
+
+## Game data
+
+### Configuration file(s) location
+| System | Location
+| Windows | %USERPROFILE%\Documents\My Games\FarmingSimulator2025\game.xml %USERPROFILE%\Documents\My Games\FarmingSimulator2025\gameSettings.xml %USERPROFILE%\Documents\My Games\FarmingSimulator2025\inputBinding.xml
+| Microsoft Store | %LOCALAPPDATA%\Packages\GIANTSSoftware.FarmingSimulator25PC_fa8jxm5fj0esw\LocalCache\Local
+| Steam Play (Linux) | <SteamLibrary-folder>/steamapps/compatdata/2300320/pfx/[Note 1]
+
+### Save game data location
+| System | Location
+| Windows | %USERPROFILE%\Documents\My Games\FarmingSimulator2025\savegame*\
+| Microsoft Store | %LOCALAPPDATA%\Packages\GIANTSSoftware.FarmingSimulator25PC_fa8jxm5fj0esw\SystemAppData\wgs
+| Steam Play (Linux) | <SteamLibrary-folder>/steamapps/compatdata/2300320/pfx/[Note 1]
+
+### Save game cloud syncing
+| System | Native | Notes
+| Epic Games Launcher | |
+| OneDrive | | Requires enabling backup of the Documents folder in OneDrive on all computers.
+| Steam Cloud | |
+| Xbox Cloud | |
+
+## Video
+
+Advanced graphics settings
+| Graphics feature | State | Notes
+| Widescreen resolution | |
+| Multi-monitor | | See Ultra-widescreen.
+| Ultra-widescreen | | Hor+ gameplay with spanned HUD.
+| 4K Ultra HD | | In-game HUD Scale slider available.
+| Field of view (FOV) | | Separate Field of View, Player First Person Field of View and Player Third Person Field of View options. Adjustable from 40°-119°.
+| Windowed | |
+| Borderless fullscreen windowed | | Exclusive fullscreen option also available.
+| Anisotropic filtering (AF) | | Referred to as Texture Filtering. Up to 16x available.
+| Anti-aliasing (AA) | | MSAA (2x/4x/8x), FSRAA, XeSSAA, TAA and DLAA. SSAA also available via the Resolution Scaling and Resolution Scaling 3D sliders.
+| High-fidelity upscaling | | DLSS 4.5, FSR 1, FSR 3.1, FSR 4, XeSS 3 Quality modes and a shared sharpness slider available for all upscalers. DLSS 4 replaced DLSS 3.7.10 with the 1.7 update. XeSS 2 replaced XeSS 1.3 with the 1.10 update and was updated to XeSS 2.1 with the 1.14 update. FSR 4 was added with the 1.14 update. Update 1.18 updated DLSS to 4.5.3 and XeSS to 3.
+| Frame generation | | FSR Frame Generation, XeSS Frame Generation, DLSS Frame Generation, DLSS Multi-Frame Generation XeSS FG was added with the 1.10 update. DLSS FG/MFG was added with the 1.11 update. Requires respective upscaler to be active.
+| Vertical sync (Vsync) | |
+| 60 FPS and 120+ FPS | | Optional Framerate Limit cap. (30/60/144/240 FPS)
+| High dynamic range display (HDR) | | See the glossary page for potential alternatives.
+| Ray tracing (RT) | |
+| Color blind mode | | Under General Settings when loaded into the game. Changes crop/field state colors for easier recognision of hues for deuteranopy.
+
+Display settings
+
+## Input
+
+Mouse settings
+
+Controller settings
+
+General input settings
+| Keyboard and mouse | State | Notes
+| Remapping | |
+| Mouse sensitivity | |
+| Mouse acceleration | |
+| Mouse input in menus | |
+| Keyboard and mouse prompts | |
+| Mouse Y-axis inversion | | Shared between keyboard/mouse and controllers.
+| Controller | |
+| Controller support | |
+| Full controller support | |
+| Controller remapping | |
+| Controller sensitivity | | Separate sensitivity and dead-zone sliders for each individual axis.
+| Controller Y-axis inversion | |
+| Controller types | |
+| XInput-compatible controllers | |
+| Xbox button prompts | |
+| Impulse Trigger support | |
+| DirectInput-compatible controllers | |
+| Directinput button prompts | |
+| PlayStation controllers | | DualShock 4
+| PlayStation button prompts | |
+| Motion sensors support | |
+| Light bar support | |
+| Adaptive trigger support | |
+| DualSense haptic feedback support | |
+| Connection modes | Wired
+| Nintendo controllers | |
+| Nintendo button prompts | |
+| Face button layout support | |
+| Motion sensors support | |
+| Connection modes |
+| Other controller(s) | |
+| Peripheral devices support | |
+| Additional button prompts | |
+| Additional information | |
+| Controller hotplugging | |
+| Input prompt override | | Referred to as Input Help Mode.
+| Haptic feedback | |
+| Digital movement support | |
+| Simultaneous controller+KB/M | |
+
+Camera settings
+
+Input settings
+
+## Audio
+
+General settings
+
+Audio settings
+| Audio feature | State | Notes
+| Separate volume controls | | Music, Vehicle, Environment, Character, Radio, GUI, Voice Chat and Voice Recording sliders.
+| Surround sound | | Stereo only.
+| Subtitles | |
+| Closed captions | |
+| Mute on focus lost | | Referred to as Game Volume While Not in Focus.
+| Royalty free audio | |
+
+### Localizations
+| Language | UI | Audio | Sub | Notes
+| English | | | |
+| Simplified Chinese | | | |
+| Traditional Chinese | | | |
+| Czech | | | |
+| Danish | | | |
+| Dutch | | | |
+| Finnish | | | |
+| French | | | |
+| German | | | |
+| Hungarian | | | |
+| Indonesian | | | |
+| Italian | | | |
+| Japanese | | | |
+| Korean | | | |
+| Norwegian | | | |
+| Polish | | | |
+| Portuguese | | | |
+| Brazilian Portuguese | | | |
+| Romanian | | | |
+| Russian | | | |
+| Spanish | | | |
+| Latin American Spanish | | | |
+| Swedish | | | |
+| Turkish | | | |
+| Ukrainian | | | |
+| Vietnamese | | | |
+
+## Network
+
+All multiplayer types require a connection to the GIANTS authentication server.
+
+### Multiplayer types
+| Type | Native | Players | Notes
+| Local play | |
+| LAN play | |
+| Online play | | 16 | Co-op
+| Asynchronous multiplayer | |
+| Crossplay | | Supported platforms: Xbox Series, PlayStation 5
+
+### Connection types
+| Type | Native | Notes
+| Matchmaking | |
+| Peer-to-peer | |
+| Dedicated | | Dedicated servers can be rented from one of the approved providers here.
+| Self-hosting | |
+| Direct IP | |
+
+### Ports
+
+No port information; you can edit this page to add it.
+
+Universal Plug and Play (UPnP) support status is unknown.
+
+## VR support
+| Devices | State | Notes
+| Tobii Eye Tracking | | Although natively supported, Tobii recommends using the Opentrack standard instead due to the native SDK being outdated.
+
+## Other information
+
+### API
+| Technical specs | Supported | Notes
+| Direct3D | 12 |
+| Executable | 32-bit | 64-bit | ARM | Notes
+| Windows | | | |
+| macOS (OS X) | | | |
+
+### DirectStorage
+
+The game uses version 1.2.3.
+
+It is possible to update to the latest version here.
+
+## System requirements
+| Windows | macOS (OS X)
+| Windows
+| | Minimum | Recommended
+| Operating system (OS) | 10 |
+| Processor (CPU) | Intel Core i5-6400 AMD Ryzen 5 1400 | Intel Core i7-10700 AMD Ryzen 7 3700X
+| System memory (RAM) | 8 GB | 12 GB
+| Storage drive (HDD/SSD) | 45 GB |
+| Video card (GPU) | NVIDIA GeForce GTX 1050 Ti AMD Radeon RX 470 3 GB of VRAM DirectX 12 compatible | NVIDIA GeForce RTX 2070 AMD Radeon RX 5700 XT Intel Arc A750 8 GB of VRAM
+
+A 64-bit operating system is required.
+
+## Notes
+- ↑ 1.0 1.1 Notes regarding Steam Play (Linux) data:
+- File/folder structure within this directory reflects the path(s) listed for Windows and/or Steam game data.
+- Games with Steam Cloud support may also store data in ~/.steam/steam/userdata/<user-id>/2300320/.
+- Use Wine's registry editor to access any Windows registry paths.
+- The app ID (2300320) may differ in some cases.
+- Treat backslashes as forward slashes.
+- See the glossary page for details on Windows data paths.
+
+## References
+- ↑ GIANTS Engine 10.0 - last accessed on 23 January 2025
+- ↑ Verified by User:SargeCassidy on 2025-11-16
+
+Tested at 2560x1080 and 3840x1080 resolutions.
+- ↑ Depot 2300321 for Farming Simulator 25 - History - last accessed on 2025-08-08
+- ↑ 4.0 4.1 Farming Simulator 25 Update 1.10.0.0 - last accessed on 2025-07-31
+- ↑ 5.0 5.1 Farming Simulator 25 Update 1.14.0.0 - last accessed on 2025-11-02
+- ↑ Farming Simulator 25 Update 1.18.0.0 - last accessed on 2026-04-16
+- ↑ Farming Simulator 25 Update 1.11.0.0 - last accessed on 2025-09-02
+- ↑ Verified by User:SargeCassidy on 2025-11-23
+
+Tested using Voicemeeter and confirmed with Special K. Audio in the channels was duplicated from stereo.
+- ↑ Farming Simulator 2025 - Tobii Help Center - last accessed on 2025-08-01
+- ↑ Verified by User:SargeCassidy on 2025-11-02
+
+dstorage.dll and dstoragecore.dll's file version is 1.2.2407.1501 which corresponds to version 1.2.3 of DirectStorage.
+
+Categories:
+- Windows
+- OS X
+- One-time game purchase
+- DLC
+- Expansion pack
+- Subscription gaming service
+- No microtransactions
+- Singleplayer
+- Multiplayer
+- Real-time
+- First-person
+- Third-person
+- Direct control
+- Farming
+- Simulation
+- Industrial
+- Realistic
+- Contemporary
+- Games
+- Crossplay games
+- Self-hosting

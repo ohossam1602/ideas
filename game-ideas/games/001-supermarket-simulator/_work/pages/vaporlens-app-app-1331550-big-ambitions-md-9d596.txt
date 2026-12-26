@@ -1,0 +1,205 @@
+ADDRESS: https://vaporlens.app/app/1331550/big_ambitions.md
+READ ON: 2026-12-25
+
+Info about Big Ambitions:
+
+Official game description:
+Your bank balance is tiny, but your ambitions are big.
+With a little help from your uncle, you get an apartment and your first job. But then it's up to you to achieve success and take over New York City any way you like.
+Slowly build multiple small businesses, grow them into huge corporations, or carve your own unique path – the possibilities are limitless in this vast business sandbox. You've never played anything like this!
+Go from a small apartment and public transport to luxury suites, fast cars and designer furniture. Put your money into investment funds and real estate. Succeed, fail, rebuild. But remember to take care of yourself, sleep and stay happy on your rise to the top.
+Do you have what it takes to build your own empire?
+Go from nothing to the most prominent tycoon in New York. Start a business, work smart, make it thrive and enjoy your life. How do you want to be successful? How far can you push it? How long can you make it last?
+Start your own gift shop, supermarket, coffee shop, law firm, clothing store, liquor store, florist, and more. You decide what success is - whether it’s a single shop, a chain of fast-food restaurants, a huge corporation, or making millions developing websites.
+Take out a loan, rent a building, design the logo, renovate the store, get stock, manage your money, hire staff, and build your infrastructure. Soon, you may have to start importing products from the harbour and distributing them through a network of warehouses.
+A bigger business means managers. Hire HR Managers, Logistics Managers, and Purchasing Agents. They all need desks and computers, so you’ll need a fancy headquarters.
+Need a delivery truck? Travel to a dealer and buy one. Need food? Go to a supermarket, but make sure you have a refrigerator at home. Big Ambitions is a life sim where your character has to physically interact with the world to survive and succeed.
+Enter any building in New York and buy it. Go from a small apartment to a dream penthouse in midtown, a luxurious townhouse in Hell’s Kitchen, or a series of skyscrapers. Fill each with furniture that suits your style and standing. Invest your hard-earned cash in real estate to grow your empire. Take over the city piece by piece.
+Spend your wealth however you wish. Buy a big SUV, a speedy sports car, or the new luxurious Mersaidi S500. Maybe risk it all at the casinos or put your money into investment funds and reap the rewards.
+As you progress, you always need to ensure you get enough sleep and stay healthy and happy. Enjoy the journey, for as you grow older, you’ll discover that money can’t buy you time... or can it?
+Big Ambitions takes what you love about the viral sensation ‘Startup Company’ to even greater heights.
+
+Release date: Aug 28, 2026
+
+Categories: Business Simulation, Life Simulation, Economic Simulation, Management Simulation, Open-World Exploration, Employee Management, Supply Chain Management, Real Estate Management
+
+Feature scans:
+- MTX: score 5; verdict: Fair / No Predatory MTX Evidence; summary: The reviews do not provide direct evidence that this game sells microtransactions, paid power, loot boxes, gacha pulls, or a battle pass. The strongest monetization-related evidence states that there is no microtransaction shortcut to money and that progress must be earned in gameplay. Most remaining references concern upfront pricing, future DLC interest, or hypothetical battle-pass ideas, which are out of scope or speculative for a predatory monetization audit.
+- Wiki: score 75; verdict: Tier 2: The Hoarder; summary: The audit reveals that the primary user complaint is the necessity of external spreadsheets (Excel) for inventory management, purchasing, and data tracking. Users feel the game becomes a spreadsheet simulator, highlighting a strong demand for valuation data. Secondary complaints involve reliance on wikis for understanding mechanics and content. The score is driven by explicit mentions of inventory management and spreadsheet usage, which fall under Tier 2.
+- Proton/Linux: score 82; verdict: Barely Playable; summary: Linux and Proton compatibility is inconsistent and clearly rough. Several users report that native Linux support was dropped, the game cannot be installed on Linux, and Proton launches hang or fail across Proton 10, Experimental, and GE. At the same time, some Steam Deck and Linux users can run the game smoothly with Proton 9 or 7-06, so it is not universally broken. The overall picture is workaround-heavy and unreliable rather than out-of-box compatible.
+- Steam Deck: score 70; verdict: Broken / High Friction; summary: The Steam Deck experience is inconsistent and not seamless. Positive reports show smooth 55-60 FPS with Proton, but a recurring cluster of reviews reports Proton-version experimentation, launch hangs, repeated crashes, controller and menu navigation gaps, performance concessions, and non-adjustable small text. Under the scoring criteria, the repeated crash and launch-failure evidence places the experience in the Broken band despite some users having a good experience.
+
+- Hardware Profile:
+  - Summary: Across the six largest hardware cohorts, most Windows configurations report playable or smooth performance, with occasional stutters, crashes, or load failures. The 12-15GB VRAM / 32GB+ RAM cohort is clearly negative, and the 16GB+ VRAM / 16-31GB RAM cohort is mixed due to strong positive and negative reports.
+  - Sample size: 595 (4% coverage)
+  - Audience skew: Review sample is mostly Windows-based.
+  - Windows <8GB VRAM / <16GB RAM (positive, 133 reports): Most reports describe smooth performance and high FPS, with isolated crashes, an unoptimized complaint, and one Proton loading failure.
+  - Windows 8-11GB VRAM (positive, 111 reports): Generally smooth on budget and midrange systems, though a few reports mention crashes and limited 40-60 FPS optimization.
+  - Windows <8GB VRAM / 16-31GB RAM (positive, 101 reports): Mostly playable with stable 60 FPS and no-crash reports, but some users note high CPU usage, NPC freezes, and occasional save-related blue screens.
+  - Windows 12-15GB VRAM / 16-31GB RAM (positive, 96 reports): Generally smooth, with only minor autosave/driving stutters and one stutter complaint during batch employee actions.
+  - Windows 12-15GB VRAM / 32GB+ RAM (negative, 38 reports): Frequent crashes and severe lag dominate several reports, despite one smooth 120 FPS report and a few positive gameplay comments.
+  - Windows 16GB+ VRAM / 16-31GB RAM (mixed, 37 reports): Mixed: smooth 60 FPS and no-crash reports on Linux/Windows contrast with low FPS and poor optimization on macOS plus frequent crashes on some Windows systems.
+  - Caveats: 595 of 15683 reviews expose hardware metadata.; Review sample is mostly Windows-based.
+Feature extractions:
+- Community Price:
+  - Community fair range: $15.00 - $25.00
+  - Reasoning: Reviews show mixed tolerance for the full price: some players call it worth full price or worth every penny, while others repeatedly describe it as pricy for an indie/early-access game and recommend waiting for a sale. Mentions of $12 being clearly worth it and 20 EUR being too expensive for the current content pull the fair-value estimate below the $25.99 full-price reference, while strong endorsements at full price keep the upper bound near $25. The consensus fair base-game range is therefore roughly $15-$25, with sale-oriented comments suggesting the lower half is more comfortable.
+- Playtime Metrics:
+  - Game completion: 30.0h
+  - Story completion: N/A
+  - Session length: 4.0h
+  - Endgame: 60.0h
+  - Reasoning: Two reviews explicitly place reaching the game's end or the point after which it effectively ends at about 30 hours, so gameCompletion is set to 30. No review gives a separate story or campaign completion duration, so storyCompletion is null. One review describes a single-sitting session of 4 hours, supporting sessionLength = 4. Another reports losing purpose after roughly 60 hours, which supports an endgame threshold of about 60 hours.
+- Time-to-fun:
+  - Summary: Players commonly report a strong, addictive opening that later becomes repetitive or exhausting once empire management scales up. The clearest evidence supports enjoyment early followed by a mid/late-game decline.
+  - Stance: Fun then drops
+  - Anchor: N/A
+  - Time to anchor: N/A
+  - Friction: Long tutorial and learning curve; Clunky UI and poor map orientation; Manual micromanagement of sleep and hunger; Limited early capital and cash-flow pressure; Repetitive manual tasks; Weak automation and scheduling tools
+  - Unlock drivers: Learning the management loop through the tutorial; Automating operations with managers and logistics
+  - Conditions: Understanding the tutorial's management basics; Tolerance for manual tasks and micromanagement; Preference for slow-burn business simulations; Setting self-made goals once the empire stabilizes; Patience with UI and scheduling issues
+- Player Archetypes:
+  - Empire-Building Management Optimizer (buy)
+    - Motivation: Optimizing business systems and scaling a small shop into a large, efficient company.
+    - Playstyle: Plans supply chains, staffing, layouts, pricing, and expansion to maximize profit and automation.
+    - Experience: familiar
+    - Purchase stance: buy
+    - Labels: N/A
+    - Reference games: N/A
+  - Relaxed Life-Sim Entrepreneur (buy)
+    - Motivation: Unwinding through a relaxed entrepreneurial lifestyle that mixes business growth with personal life and customization.
+    - Playstyle: Casual shopkeeping with character needs, home decoration, car collecting, and low-pressure progression.
+    - Experience: newcomer
+    - Purchase stance: buy
+    - Labels: N/A
+    - Reference games: The Sims
+  - Co-op and Multiplayer Hopeful (buy)
+    - Motivation: Sharing business-building competition or cooperation with friends and partners.
+    - Playstyle: Would coordinate or compete over store expansion, supply deals, and rankings in shared sessions.
+    - Experience: familiar
+    - Purchase stance: buy
+    - Labels: N/A
+    - Reference games: N/A
+  - Early-Access Skeptic (sale)
+    - Motivation: Finding a complete, polished management sim with meaningful late-game depth and minimal artificial grind.
+    - Playstyle: Tries the systems but drops runs when repetition, bugs, or missing features break immersion.
+    - Experience: familiar
+    - Purchase stance: sale
+    - Labels: N/A
+    - Reference games: N/A
+
+
+Below are summaries of things people say about the game per category.
+Each point is assigned a weight that represents how often it is mentioned across all reviews.
+What players like:
+- Highly fun and enjoyable (weight 0.37): The game is repeatedly described as fun, engaging, and enjoyable to play. Reviewers highlight that it has many features and keeps them entertained.
+- Outstanding business simulation (weight 0.33): Reviewers consistently praise the game as an excellent and well-made business management simulation with a simple, straight-to-the-point concept. Many describe it as one of the best business simulators they have played.
+- Positive overall reception (weight 0.26): General statements indicate that the game is good, great, or very good overall. Reviewers express broad satisfaction with the experience.
+- Extremely addictive gameplay (weight 0.21): Many reviewers find the game highly addictive and hard to stop playing, with long sessions flying by. This addictiveness is one of its most frequently mentioned qualities.
+- Great variety of businesses (weight 0.15): The game offers a large and diverse selection of businesses to choose from and operate. Reviewers particularly appreciate the freedom to start practically any business idea.
+- Polished and complete (weight 0.13): The game is described as well-polished, nicely done, and very complete even in early access. Reviewers note attention to detail and a high level of finish.
+- Strong early and mid game (weight 0.13): The early and mid-game phases are described as very interesting, engaging, and full of challenges. Players find the initial progression especially fulfilling and fun.
+- Impressive depth and scope (weight 0.13): Reviewers note that the game has surprising depth and a lot to do without being overly complex. Its deep mechanics and scope are frequently praised.
+- Educational business insights (weight 0.1): Players learn about entrepreneurship, socioeconomic concepts, and corporate management through gameplay. The game effectively teaches the basics of starting and running a business.
+- Satisfying empire building progression (weight 0.09): Starting small and gradually building a business empire is described as highly satisfying and rewarding. This step-by-step growth is a key source of enjoyment.
+- No bugs encountered (weight 0.07): Multiple reviewers report experiencing no bugs or glitches during play. The game's stability is a positive point for many.
+- Endless possibilities and customization (weight 0.07): The game offers a huge number of possibilities and ways to play, with high customizability. Players enjoy the freedom to play as they want.
+- Good value for money (weight 0.07): Reviewers feel the game is worth every penny and justifies its price. It is considered to offer unbeatable value.
+- Lots of content and replayability (weight 0.07): The game is packed with content and things to do, providing strong replayability. Reviewers feel it has everything they look for.
+- Solid foundations and potential (weight 0.07): The game is seen as having excellent foundations and great potential for future improvement. Reviewers note it is already a nice game with room to grow.
+- Acceptable graphics (weight 0.06): Graphics are generally considered okay, acceptable, or appealing. They are not a major highlight but are sufficient for the experience.
+
+Common complaints:
+- Late game feels boring (weight 0.19): Many players report that the late game becomes monotonous, with nothing meaningful to do beyond sleeping, eating, and basic entertainment. The game becomes tedious after mid-game and lacks engaging content in the endgame.
+- Gameplay becomes repetitive (weight 0.14): Feedback frequently mentions that the game grows repetitive after a few hours or by the third or fourth property. The core loop and daily activities feel repetitive and boring over time.
+- Driving is difficult (weight 0.1): Many players find driving very hard and cars get damaged easily. Manual driving around the city is also considered boring and tedious.
+- Numerous bugs remain (weight 0.09): Several players note that small bugs are still present throughout the game. Some describe a lot of bugs, though others mention only occasional issues.
+- Lacks multiplayer mode (weight 0.09): Multiple reviews point out the absence of an official multiplayer mode. Players miss the ability to play with friends.
+- Excessive micromanagement (weight 0.07): The game involves lots of busywork and micromanagement, which some players find overwhelming. It feels like a chore rather than enjoyable play.
+- Room for improvement (weight 0.06): Players feel there are still things that could be improved or expanded. The game could benefit from updates and further development.
+- Missing car navigation (weight 0.06): There is no in-car GPS or navigation system, forcing players to frequently open the map manually. This makes driving less convenient.
+- Slow start (weight 0.06): The first few hours feel slow according to some players. The beginning can be less engaging before the game opens up.
+- No difficulty or challenge (weight 0.04): The game is considered too easy overall, with no real difficulty or challenge. Players find little resistance or risk in the gameplay.
+- Mid-game lacks activities (weight 0.04): The mid-game offers few things to do, leaving players to watch time pass. Passing time is mostly limited to sleeping and daily routines, making the mid-to-late game tedious.
+- Shallow survival stats (weight 0.04): Energy, happiness, and hunger stats lack depth and meaningful impact on gameplay. Players feel these systems need more consequence and choice.
+- Dumb competitor AI (weight 0.04): Competitor AI engages in price wars in only one business sector and provides useless price suggestions. The automation only warns of price drops without offering effective strategies.
+- Auto-scheduling is flawed (weight 0.04): Automatic shift scheduling still does not work well, assigning employees against their preferred days or leaving better-skilled employees idle. This creates inefficiencies.
+- High car repair costs (weight 0.04): Repair costs are nearly as high as buying a new car, making repairs feel excessively expensive. This adds to the difficulty of maintaining vehicles.
+- Pointless real estate (weight 0.04): Real estate investment and rental income currently feel pointless. Players see little value or impact from these features.
+- Loan progression issues (weight 0.04): After repaying most of the first loan, players cannot get a new loan larger than a small amount. Even after spending the second loan and working side gigs, applying for another loan remains difficult.
+
+Gameplay feedback:
+- Business Tycoon Simulation Core (weight 0.65): The game is fundamentally a business management and tycoon simulation where players build commercial empires. Deep mechanics cover running multiple business types, including supermarkets, nightclubs, and law firms, with a focus on strategy and economic management.
+- Rags to Riches Progression (weight 0.38): Players start from a small job or with nothing and progressively build a business empire. The gameplay loop involves saving money, opening businesses, hiring staff, and expanding into a large corporation with headquarters.
+- Life Simulation Blend (weight 0.34): Beyond business, the game includes life simulation elements similar to The Sims, where players manage a character's needs such as hunger, sleep, and happiness. This blend creates a hybrid experience of economic and life simulation.
+- Competition and Rivalry Systems (weight 0.19): The game features rival businesses and AI competitors, including named rivals like Ingrid. Players compete through pricing, demand systems, and strategic decisions to outperform competitors and capture market share.
+- Driving and Transportation Options (weight 0.18): Driving is a core part of the game, with players navigating the city in real time, including parallel parking and vehicle damage. Alternatives like hiring a chauffeur or using an E-Scooter are available.
+- Supply Chain and Logistics (weight 0.18): Players manage factories, warehouses, and logistics networks to produce goods and maximize profit margins. This includes setting up supply chains from raw materials to retail stores and dealing with competition.
+- Employee Management and Scheduling (weight 0.16): The game includes hiring, training, and relocating employees, as well as setting work schedules and shifts. Players manage applicants, handle resignations, and use headhunters to staff their growing businesses.
+- Task and Story Mode Focus (weight 0.12): The game offers a business simulation experience focused on completing tasks and includes a story mode. Players manage shops, handle delivery jobs, and progress through structured objectives.
+- New York City Setting (weight 0.09): The game is set in a city modeled closely on New York City, providing an open-world environment for business and life simulation. The urban setting supports driving, real estate, and various business locations.
+- Financial and Banking Systems (weight 0.09): The game features a banking system with investments and loans, as well as daily profit management and debt handling. Financial strategy is key to growing the business empire.
+- Real Estate and Property Ownership (weight 0.07): Players can buy and rent real estate, including apartments, houses, and commercial properties. Property ownership ties into the business empire and competition systems.
+- Interior Design and Customization (weight 0.07): The game allows players to design store interiors and office layouts with manual furniture placement. This customization extends to personal homes and business locations.
+- Hands-On Business Setup (weight 0.07): Players manually set up businesses by renting locations, hiring employees, ordering stock, and meeting customer demands. This hands-on approach emphasizes detailed management and strategic decision-making.
+- Tutorial and Help System (weight 0.07): The game includes a tutorial and in-game help system that describes features and interactions. This assists new players in understanding the complex business and life simulation mechanics.
+
+Performance notes:
+- Good performance on capable hardware (weight 0.13): Many players report smooth performance, including consistent 145 FPS, good optimization on Steam Deck, and perfect runs on laptops like the Asus Zenbook 14 at 1080p medium settings. The game runs very well on some PCs with little lag or bad frames.
+- Crashes and freezes frequent (weight 0.08): Players report constant freezes and crashes, including crashes without mods, crashes after reaching the car, and one crash during play. These issues persist since full release and recent updates.
+- Severe lag and stuttering (weight 0.08): Players experience unbelievable stuttering and jittering, clunky and laggy performance, and lag that increases as operations grow large. Batch-firing employees also causes lag.
+- Startup and loading problems (weight 0.08): The game hangs on startup, gets stuck on the start screen loading shaders for up to 3 minutes, and on Linux fails to load past 27% after character creation. Entering interiors also triggers black screens lasting several to ten-plus seconds.
+- Performance degrades over time (weight 0.06): The game melts computers when reaching a certain point, and lowering settings to the lowest made performance worse. Lag and frame drops occur while driving after an update, suggesting poor optimization.
+- Poor optimization on low-end (weight 0.06): The game requires a decent PC spec and struggles to reach 3 fps on some systems while other demanding games run above 60 fps on ultra. Performance optimizations are needed, especially for menu responsiveness.
+- Texture and visual bugs (weight 0.06): Texture bugs are present, and graphics do not match the preview. The game feels like an alpha test from the 90's due to these visual issues.
+- Smooth 1.0 launch experience (weight 0.06): Some players experienced no bugs in version 1.0, and the game runs smooth and consistently starts up. No performance problems were noticed by these users.
+- Save corruption and blueprint issues (weight 0.05): Game freezes and save files become corrupted when placing many store blueprints at once. Cloud saves were also reported as corrupt.
+- UI readability problem (weight 0.02): White text on a white background makes the UI difficult to read.
+- Minor technical issues reported (weight 0.02): A few players encountered only technical minor issues, which did not significantly impact their experience.
+
+Recommendations:
+- Strong recommendation for business sims (weight 0.47): A large majority of clusters strongly recommend the game to fans of business management, tycoon, and economic simulation games. Many reviewers consider it one of the best in the genre and worth full price.
+- Good for casual management gameplay (weight 0.17): Some clusters note the game is suitable for players seeking a casual yet intriguing management experience. It is also recommended for those who enjoy repetitive business management tasks.
+- Worth the money and time (weight 0.15): Several clusters highlight that the game is worth the price, especially at full price, and is worth the time investment. Buyers consider it a valuable purchase.
+- Appeals to tycoon and simulation fans (weight 0.13): Clusters recommend the game specifically to fans of tycoon games, ship simulations, and empire-building simulations. Players who enjoy saving up for luxury items like a yacht will find it appealing.
+- Buy on sale for best value (weight 0.07): Multiple clusters advise buying the game on discount, though it is also considered worth full price by some. Waiting for a sale is a common suggestion.
+- Deep economy simulation expectations mismatch (weight 0.04): Players expecting a deep economic simulation should lower their expectations or avoid the game. This suggests the game may not satisfy hardcore economic sim fans.
+- Check gameplay videos first (weight 0.04): Some reviewers recommend watching YouTube gameplay videos before purchasing to understand what the game offers. This helps set proper expectations.
+- Mixed or negative reviews exist (weight 0.04): A small number of clusters contain negative recommendations, with some calling the game mediocre. These represent a minority opinion.
+
+Other player notes:
+- Favorable comparisons to business simulators (weight 0.19): The game is frequently compared to classic business simulators like Capitalism and Startup Company. Many reviewers also draw parallels to The Sims but with a business and money focus.
+- Steam Workshop mod support available (weight 0.16): The game supports Steam Workshop with a large number of free mods available. Players appreciate the modding support and the active modding community.
+- Constant updates and developer support praised (weight 0.15): Players repeatedly highlight the game's frequent updates that consistently improve the experience. Developers are described as responsive and active in supporting players and addressing issues.
+- High potential for future development (weight 0.14): Reviewers see enormous potential in the game, describing it as still relatively early in development with a solid foundation that could be much better. Many expect additional features in future updates.
+- Long Early Access period noted (weight 0.1): The game spent years in Early Access before reaching 1.0, with some reviewers noting it was in early access from 2023 to 2025. Despite the long duration, many consider it fully playable throughout.
+- Full 1.0 release with new content (weight 0.07): The game has left Early Access and reached its 1.0 release, bringing polishing, new districts, and additional content. Reviewers note it is now fully released.
+- Multiplayer available only via mod (weight 0.07): The game lacks built-in multiplayer, but a multiplayer mod enables co-op play with a friend. Reviewers report that this mod works well.
+- Hopes for continued development and DLC (weight 0.06): Reviewers express a strong desire for the developers to continue developing the game and releasing DLCs. They hope the developer stays committed as the game evolves.
+- Long-standing issues persist in 1.0 (weight 0.04): Many long-standing issues and core problems from Early Access remain present in the 1.0 release. Reviewers note these persistent problems despite the full release.
+- Exemplary Early Access development praised (weight 0.04): The game's Early Access journey is considered an example of how Early Access should be handled. Continuous improvements and listening to player feedback led to a successful 1.0 release.
+- Undisclosed AI usage criticized (weight 0.04): Reviewers criticize the game for using AI without disclosing it at the time of purchase. This lack of transparency is a point of contention.
+- Wide variety of business types (weight 0.04): The game includes a large number of business types for players to run. This variety adds depth and replayability to the simulation.
+- Set in a smaller part of New York (weight 0.04): The game is set in a smaller section of New York, providing a localized urban environment. This setting is noted by reviewers.
+
+Emotions:
+- Frustration (weight 0.14): Players are frustrated by excessive micromanagement, including daily happiness activities, manual employee scheduling, and repeated store installations that reset filters. The UI is clunky and click-heavy, requiring manual price checks and stock ordering, while the tutorial fails to explain key mechanics like taxes and salaries. Technical issues such as crashes, lag, and broken loading screens further compound the frustration.
+- Disappointment (weight 0.1): The game's promising early hours give way to a shallow and repetitive late game where money loses meaning and automation removes challenge. Core systems feel unfinished, with basic banking, rivals, and logistics, while missing features like multiplayer, controller support, and meaningful luxury purchases disappoint expectations. Bugs and stability issues in the 1.0 release add to the letdown.
+- Satisfaction (weight 0.09): Players feel satisfied by the rewarding rags-to-riches progression, growing a small shop into a business empire through strategic decisions. Automation and optimization create a sense of accomplishment as manual tasks give way to smooth macro-management. The deep systems and positive feedback loop of profit and expansion deliver a fulfilling simulation experience.
+- Enjoyment (weight 0.08): The game offers a fun and immersive business simulation with layered complexity, from running shops to managing factories and warehouses. Players enjoy the freedom to build their own business path, explore the living city, and see their profits grow. The mix of tycoon, life-sim, and open-world elements keeps the experience engaging.
+- Enthusiasm (weight 0.06): Players are enthusiastic about the game's depth, combining hardcore economic simulation with life-sim elements and constant developer updates. The freedom to build a business empire, optimize logistics, and explore endless possibilities excites fans of the genre. It is praised as one of the best sandbox business simulators with huge potential.
+- Boredom (weight 0.06): The late game becomes repetitive and monotonous once automation is set up, leaving players with little to do besides sleeping and waiting for money. The early loop of opening shops and managing staff grows tedious, and the lack of new challenges or meaningful activities after reaching financial success leads to boredom.
+- Addiction (weight 0.05): The one-more-day progression loop of starting from nothing and expanding businesses is highly addictive, keeping players hooked for hours. Constantly making money, optimizing operations, and unlocking new automation creates a compelling cycle that makes it hard to stop playing.
+- Excitement (weight 0.04): Players are excited by watching a tiny shop grow into a large enterprise and by discovering new features like factories and luxury items. The game's engaging progression and the promise of future updates, including mods and multiplayer, fuel enthusiasm and a sense of endless possibilities.
+- Annoyance (weight 0.03): Annoyances stem from tedious driving and parking just to pay taxes, constant maintenance of character needs, and a lack of minimap or navigation aids. Businesses slowing without explanation, repetitive music, and half-baked automation requiring manual intervention add to the irritation.
+- Amusement (weight 0.03): Players find humor in the contrast between the game's serious business premise and absurd situations, such as employees complaining about low hours or customers using stores as toilets. The punishing realism, like losing everything to a hospital bill, is presented in a comedic light.
+- Appreciation (weight 0.02): Players appreciate the developer's dedication, constant communication, and regular updates that address issues and add content. The game's depth and unique blend of genres are valued, and the community's engagement is seen as a strength.
+- Engagement (weight 0.02): The game is deeply engaging, drawing players in for hours with its complex business simulation and life-sim elements. The realistic grind of building a company and the continuous progression keep players absorbed and invested in their growing empire.
+- Admiration (weight 0.02): Admiration is directed at the game's intricate economy and market simulation, detailed systems for pricing, staffing, and logistics, and the successful mix of economic and life simulation. The developers' vision and execution are seen as remarkable and unique in the genre.
+- Confusion (weight 0.02): Players are confused by unclear goal-based unlocks, useless items like stoves and toilets, and the complexity of early game mechanics without sufficient guidance. The mix of character management and raw business simulation is initially disorienting, and interactions like shopper behavior remain opaque.
+- Fun (weight 0.02): The core business tycoon gameplay is fun, offering a satisfying loop of building an empire, optimizing product ranges, and managing both daily problems and supply chain strategy. The steady progression and hands-on micromanagement appeal to players who enjoy managing a growing enterprise.
+- Love (weight 0.01): Players love the detailed business simulation, the progression from small shops to factories, and the customization options. The game matches their preferred playstyle, offering a deep and absorbing experience that blends life-sim and management elements seamlessly.
+- Anticipation (weight 0.01): Anticipation is high for future updates, new content, and the Shanghai DLC, as well as improvements to menus and systems. Players look forward to seeing how the game evolves and what the active developer will add next.
+- Surprise (weight 0.01): Surprise comes from the game exceeding expectations, being highly entertaining despite its initial premise, and offering an unexpectedly excellent soundtrack. The unique mix of survival, life-sim, and business sim elements catches players off guard and keeps them engaged.
+- Mild frustration (weight 0.01): Mild frustration arises from learning the many menus, hiring staff one by one for each business, and the tediousness of driving without a minimap. Forgetting setup items causes back-and-forth, and balancing issues make some shops less profitable.
+- Hope (weight 0.01): Players hope the developers will improve the late game, expand life-sim features, and add more depth and competition. The strong concept and potential for growth inspire confidence that future updates will address current shortcomings.}

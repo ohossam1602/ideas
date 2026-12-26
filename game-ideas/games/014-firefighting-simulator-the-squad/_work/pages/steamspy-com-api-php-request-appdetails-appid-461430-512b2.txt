@@ -1,0 +1,46 @@
+ADDRESS: https://steamspy.com/api.php?request=appdetails&appid=461430
+READ ON: 2026-12-25
+
+{
+ "appid": 461430,
+ "name": "EmergeNYC",
+ "developer": "FlipSwitch Games",
+ "publisher": "FlipSwitch Games",
+ "score_rank": 41,
+ "positive": 2408,
+ "negative": 1361,
+ "userscore": 63,
+ "owners": "200,000 .. 500,000",
+ "average_forever": 344,
+ "average_2weeks": 0,
+ "median_forever": 344,
+ "median_2weeks": 0,
+ "price": "1999",
+ "initialprice": "2499",
+ "discount": "20",
+ "ccu": 2,
+ "languages": "English",
+ "genre": "Action, Adventure, Casual, Indie, Massively Multiplayer, Racing, RPG, Simulation, Strategy, Early Access",
+ "tags": {
+  "Early Access": 143,
+  "Simulation": 140,
+  "Open World": 116,
+  "Multiplayer": 112,
+  "Action": 107,
+  "Realistic": 102,
+  "Strategy": 100,
+  "Driving": 99,
+  "RPG": 91,
+  "Indie": 82,
+  "Casual": 75,
+  "Singleplayer": 75,
+  "Adventure": 69,
+  "Automobile Sim": 65,
+  "First-Person": 65,
+  "Massively Multiplayer": 63,
+  "Third Person": 52,
+  "Sandbox": 50,
+  "RTS": 44,
+  "Point & Click": 40
+ }
+}

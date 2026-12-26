@@ -1,0 +1,223 @@
+ADDRESS: https://vaporlens.app/app/3070070/tcg_card_shop_simulator.md
+READ ON: 2026-12-25
+
+Info about TCG Card Shop Simulator:
+
+Official game description:
+TCG Card Shop Simulator is a trading card shop simulation where you sell card booster packs to earn money and build your card shop business.
+Manage Your Shop:
+Design your own TCG shop. Organize shelves and card packs to make the customer shopping experience smooth and easy.
+Card Collection:
+Open the booster packs yourself and collect the cards. Find rare cards and sell them to make a fortune, or keep them to complete your card collection.
+Host Game:
+Set your card game format and fee, invite players to play card games in your shop. Be sure to keep your store clean and hygienic for the players or they might leave!
+Order Products:
+Stock up on different booster card packs and card game products. Keep track of popular trends and adjust your inventory to cater to the ever-changing demands of your customers.
+Expand Your Business:
+Earn profits to reinvest in your shop. Expand your space, unlock new card sets, and upgrade your facilities to attract even more customers and increase revenue.
+
+Release date: Sep 14, 2026
+
+Categories: Shop Management, Trading Card Game, Card Collecting, Tycoon, Simulation, Mod Support, First-Person
+
+Feature scans:
+- MTX: score 5; verdict: Fair / No Real-Money Monetization; summary: The audit finds no evidence of predatory monetization. The card-pack gacha and gambling comparisons are explicitly tied to fake or in-game money, and reviewers repeatedly confirm no microtransactions, no pay-to-win, and no need to spend real money. Negative 'cash grab' comments relate to content quality, roadmap, or asset concerns and are not monetization evidence. The base purchase and future DLC are traditional one-time-sale patterns. The score is constrained to the Fair/Pure range.
+- Mods: score 10; verdict: Vanilla Ready; summary: The reviews show that mods are widely used to add Pokémon, Yu-Gi-Oh!, and custom card content, and many users say mods make the game more fun. However, there is no evidence that the vanilla game is physically broken or requires community fixes to launch or run. Claims that mods are needed are not tied to specific crashes, launch failures, or broken quests, and complaints about Nexus Mods downloads concern the hosting platform rather than the base game. This is a vanilla-ready game with optional mod enhancements.
+- Wiki: score 75; verdict: Tier 2: The Hoarder; summary: The audit finds a mixed Wiki Tax. The strongest scored evidence is Tier 2 Hoarder: players need external valuation and inventory data, including mental spreadsheets and card grading value checks, to decide which cards to grade. There is also Tier 3 Student dependency on wikis and community for hidden mechanics, but under strict priority the presence of Tier 2 valuation and inventory evidence sets the score at 75. Positive second-monitor and alt-tab comments do not change the score.
+- Proton/Linux: score 15; verdict: Works Well on Proton; summary: Linux/Proton coverage in this dataset is sparse but leans positive. One reviewer explicitly states the game 'works great on Debian 12 with Proton 9' with no mention of special tweaks, launch options, Proton Experimental, or GE. A second reviewer reports a single Proton-related crash, which appears isolated and is not corroborated elsewhere. The remaining reviews are Spanish-language gameplay and feature requests with no Linux, Proton, or SteamOS framing, providing no compatibility evidence. With a clean out-of-the-box Proton success as the dominant Linux signal and only one uncorroborated crash, the game falls into the 'Works Well' band.
+- Steam Deck: score 60; verdict: Playable with significant Steam Deck friction; summary: The Steam Deck experience is mixed but generally playable. Positive reports confirm smooth and enjoyable handheld play, yet recurring friction includes incomplete or absent controller support, severe frame drops in card-heavy scenes, save-file bugs that can lose progress, and mixed Proton/Linux stability. No evidence was found for external launchers, anti-cheat errors, battery drain, or unreadable small text. The game is not broken for all users, but it often requires compromises and troubleshooting.
+
+- Hardware Profile:
+  - Summary: Across the reported hardware cohorts, the game is playable on most mid-range Windows PCs but performance degrades as stores grow and late-game progress accumulates, while high-VRAM systems report the most severe crashes and frame drops.
+  - Sample size: 523 (6% coverage)
+  - Audience skew: Review sample is mostly Windows-based.
+  - Windows <8GB VRAM / <16GB RAM (mixed, 141 reports): Users on low-VRAM Windows PCs are split between high frame rates on modest hardware and heavy stutter, VRAM pressure, and late-game slowdowns.
+  - Windows 12-15GB VRAM (positive, 115 reports): Most 12-15GB VRAM users play smoothly, with only minor stutter when running many machines or large stores and continued requests for optimization.
+  - Windows 8-11GB VRAM (mixed, 115 reports): This cohort is divided: some report smooth play and good frame rates, while others describe crashes, sub-30 FPS, and sharp frame drops as the shop fills up.
+  - Windows <8GB VRAM / 16-31GB RAM (mixed, 93 reports): Low-VRAM systems with 16-31GB RAM range from playable 30 FPS on integrated graphics to 20-30 FPS, freezes, and calls to avoid the game until optimization improves.
+  - Windows 16GB+ VRAM (negative, 32 reports): High-end 16GB+ VRAM users report the worst experience, citing crashes on save, lost progress, and 15-30 FPS despite very strong GPUs.
+  - Steam Deck / handheld (positive, 6 reports): The single handheld report is positive, noting roughly 50 hours of good play before late-game lag appears.
+  - Caveats: 523 of 8254 reviews expose hardware metadata.; Review sample is mostly Windows-based.
+Feature extractions:
+- Community Price:
+  - Community fair range: $10.00 - $15.00
+  - Reasoning: The reviews anchor a fair value around the low-to-mid teens in USD. One reviewer praises the game specifically at the $13 price point, another says 13 EUR is a fair price (about $14), and a third calls $10 clearly worth it. The main negative price signal says the current 20 EUR listing (about $22) is too high and that 11 EUR (about $12) is the maximum fair value. Therefore the community's fair base-game range is roughly $10-$15, with higher prices acceptable only on sale or if future content substantially improves the game.
+- Playtime Metrics:
+  - Game completion: 64.0h
+  - Story completion: N/A
+  - Session length: 5.0h
+  - Endgame: 40.0h
+  - Reasoning: Game completion is set to 64 hours because one reviewer explicitly reports reaching 100% completion in 64 hours. Endgame is set to about 40 hours because another reviewer says that after roughly 40 hours, with all shop extensions, staff, automation, and tournaments reached, they considered the game finished; a separate report of almost everything unlocked at around 70 hours shows variance, but 40 hours is the clearest reported endgame or finish marker. Session length is set to 5 hours based on the report of playing about 4 or 5 hours without stopping; other reviews also mention long multi-hour sessions. Story completion is null because reviews explicitly state that the game has practically no story.
+- Time-to-fun:
+  - Summary: Players typically find the shop-management and pack-opening loop addictive from the start, but many report that enjoyment drops later as the game becomes repetitive and formulaic.
+  - Stance: Fun then drops
+  - Anchor: Starting the shop management loop
+  - Time to anchor: N/A
+  - Friction: First couple of hours feel tedious and work-like; Lack of tutorial or operation guidance; Initial handling is hectic and tiring; AI-generated art must be tolerated; Slow pacing; Pricing large stacks of single cards is tedious due to interface clunkiness
+  - Unlock drivers: Getting past the AI-generated art; Automating the store; Hiring employees to free up time for pack opening; Unlocking additional mechanics such as battling and pack opening; Stock scanner as a quality-of-life feature; Shop upgrades and new products
+  - Conditions: Enjoying management sims and TCG collecting; Tolerating the early tedious/work-like phase; Getting past the AI-generated art; Automating the shop or hiring staff; Using mods for variety or theme; Preferring cozy, low-pressure gameplay
+- Player Archetypes:
+  - Cozy Shopkeeper (buy)
+    - Motivation: Relaxing store management and steady, low-pressure progression.
+    - Playstyle: Casual shopkeeping: stocking, pricing, and expanding at a comfortable pace, often while watching videos or listening to podcasts.
+    - Experience: mixed
+    - Purchase stance: buy
+    - Labels: simulation fan
+    - Reference games: Supermarket Simulator
+  - Pack-Opening Collector (buy)
+    - Motivation: Chasing rare pulls, completing collections, and grading valuable cards.
+    - Playstyle: Opens packs in bulk, hunts high-value cards, sends cards for grading, sells singles, and uses mods to customize the TCG set.
+    - Experience: familiar
+    - Purchase stance: buy
+    - Labels: card collector; gambling addict
+    - Reference games: Schedule I
+  - Achievement Completionist (buy)
+    - Motivation: Completing all achievements and mastering long-term progression.
+    - Playstyle: Optimizes endgame with auto-open machines, day-skipping, and milestone tracking to push through RNG-heavy achievement grinds.
+    - Experience: veteran
+    - Purchase stance: buy
+    - Labels: N/A
+    - Reference games: N/A
+  - Social Co-op Player (buy)
+    - Motivation: Playing, trading, and competing with friends in a shared shop or co-op mode.
+    - Playstyle: Solo play for now, but seeks multiplayer to open packs, trade cards, and challenge friends.
+    - Experience: mixed
+    - Purchase stance: buy
+    - Labels: N/A
+    - Reference games: N/A
+
+
+Below are summaries of things people say about the game per category.
+Each point is assigned a weight that represents how often it is mentioned across all reviews.
+What players like:
+- Enjoyable card collecting and opening (weight 0.37): Players find opening card packs and collecting cards highly enjoyable and satisfying. The card game itself is fun to play, with awesome card art.
+- Highly addictive gameplay (weight 0.2): Many reviewers describe the game as extremely fun, addictive, and impossible to stop playing. It is one of the most addictive games they have played.
+- Relaxing and chill experience (weight 0.16): The game is a great way to chill and relax, friendly and enjoyable. It is perfect for turning your mind off and playing casually.
+- Fantastic shop simulator (weight 0.12): Reviewers praise it as one of the best shop simulator games, with plenty to do beyond the usual store management. It is a wonderful card shop simulator.
+- Playable TCG addition praised (weight 0.12): The new playable TCG feature is a major positive, enriching the experience intelligently. It is considered a great addition and very enjoyable.
+- Diverse card rarities and collection (weight 0.11): The game offers detailed card collecting with a variety of rarities and qualities, fulfilling the TCG collecting itch without spending real money. Thousands of cards are available to collect.
+- Scratches gacha itch affordably (weight 0.11): Players appreciate that the game satisfies the urge to open packs and gamble without spending real money. It scratches the gacha itch for the price of the game alone.
+- Players love the game (weight 0.1): Many reviewers express strong affection for the game, using phrases like 'love this game' and 'absolutely love the game'. It is clearly a beloved title.
+- Satisfying gameplay loop (weight 0.09): The core gameplay loop is fun and effective, keeping players engaged. Reviewers find it interesting and satisfying.
+- Worth the money (weight 0.09): Reviewers agree the game is worth the price and not a cheap cash grab. It provides good value for the cost.
+- Generally fun and well-made (weight 0.09): The game is overall very fun and well put together, despite simplicity. Gameplay is very good and incredibly fun.
+- Pokemon mod enhances fun (weight 0.09): The Pokemon mod from Nexus Mods makes the game much more fun, according to several reviewers. It is a popular enhancement.
+- Entertaining and fun (weight 0.07): The game is entertaining and a ton of fun to play. Reviewers find it simply fun.
+- Avoids real-life scalpers (weight 0.07): The game allows accumulating a huge card collection without dealing with eBay scalpers. It scratches the Pokemon card collecting itch without spending money on packs.
+- Modding community enhances experience (weight 0.07): The availability of many mods and the modding community make the game even better. Modding possibilities are hyper-interesting.
+- Great with or without mods (weight 0.07): The game is excellent on its own, but becomes a masterpiece with mods. It was already good before the last update, no need for mods.
+
+Common complaints:
+- Poor optimization overall (weight 0.15): Optimization is widely criticized, with performance issues appearing even on mid-range PCs. The game needs significant technical improvements.
+- Remaining bugs and inconsistencies (weight 0.08): Numerous bugs and inconsistencies persist, which is unreasonable for a 1.0 release. Some areas remain broken or unpolished.
+- Repetitive mid-to-late game (weight 0.08): The mid-to-late game becomes repetitive and mechanically laborious. This leads to boredom and disengagement.
+- Lack of multiplayer (weight 0.06): The game does not include native multiplayer support. Players must rely on mods or separate games to play with others.
+- Broken game features (weight 0.06): Several parts of the game are completely broken and unplayable. This includes game-breaking bugs that occur early on.
+- Unclear change return mechanic (weight 0.06): Players struggle to figure out how to put money back when giving incorrect change. The game provides no UI or HUD hints for this action.
+- Missing card game tutorial (weight 0.05): There is no introduction or tutorial for the card game aspect. Players are left confused without hints or explanations during card rounds.
+- Not worth the price (weight 0.05): Many players feel the content does not justify the price. The game is perceived as overpriced for what it offers.
+- Shallow gameplay depth (weight 0.05): Many areas of the game lack depth and feel shallow. Players find the experience lacking in meaningful content.
+- Too little content (weight 0.05): The game has insufficient content overall. Players feel there is nowhere near enough to do.
+- Slow and inefficient workers (weight 0.04): Employees are extremely slow at completing tasks and never improve. This hampers gameplay progression.
+- English-only card interfaces (weight 0.04): Card and encyclopedia interfaces are only in English, forcing manual clicking to understand each card. This creates a headache for non-English speakers.
+- No card search function (weight 0.04): There is no search function for specific cards or effects. Players must flip through pages manually, unlike in other card games.
+- Oversimplified TCG rules (weight 0.04): The trading card game rules are overly simple despite room for expansion. The TCG feels underdeveloped and lacks depth.
+- Asset flip perception (weight 0.04): The game's general vibe resembles cash-grab asset flip games. Some players accuse it of being a lazy excuse for a game.
+- Boring card game (weight 0.04): The card game aspect is considered boring by many. Card battles lack excitement and engagement.
+- No pack completion visibility (weight 0.04): Players cannot see how many cards are missing from each pack. There is no way to know which pack they are missing cards from.
+
+Gameplay feedback:
+- Playable Trading Card Game (weight 0.57): The game includes a full trading card game that players can actually play, both against NPCs and in other contexts. It features card battles, decks, and a card encyclopedia.
+- Card Shop Management Simulation (weight 0.26): The game is a card shop management simulator where players open packs, sell cards, grade them, and run their own store. It combines shop management with TCG collecting.
+- Pack Opening Core Mechanic (weight 0.24): Opening card packs is a central activity, allowing players to collect cards, including rare Ghost Cards. Players can rip packs to obtain cards for their collection or to sell.
+- Mod Support for TCGs (weight 0.2): The game supports mods that allow players to import other trading card games, such as Pokemon, Yu-Gi-Oh, and One Piece. This extends the playable TCG content.
+- Buying and Selling Cards (weight 0.16): Players can buy and sell cards with customers or other players, negotiate prices, and manage a card counter. NPCs may bid on cards offered for sale.
+- Hosting Tournaments (weight 0.14): Players can host and organize tournaments in their shop. Tournaments can also be played by the player.
+- Card Collecting and Set Completion (weight 0.14): Collecting cards, including common and rare ones, is a core activity. Players aim to complete sets and can store cards in a binder.
+- Card Grading and Rarity System (weight 0.14): The game features a card grading system with a 10 GEM rating, where cards can be sent for grading at a cost. Cards also have different rarities and qualities.
+- Selling TCG Products (weight 0.12): Players can sell trading card game products, including packs, and engage in card trading and selling. They can also build decks to play with customers.
+- Simulator with Management Mechanics (weight 0.12): The game is a simulator with management mechanics, often described as an indie simulator. It focuses on running a shop and managing resources.
+- Progression and Achievement Systems (weight 0.1): The game includes a progression system with leveling and an achievement system. Players experience constant progression as they play.
+- Hiring and Managing Employees (weight 0.1): Players can hire workers or staff to perform tasks such as restocking and other shop duties. Employees help in managing the store.
+- Shop Simulator with TCG Elements (weight 0.08): The game is a shop simulator combined with TCG elements, where players own and run a shop. It includes shop simulation mechanics alongside card collecting.
+- Running and Expanding Store (weight 0.08): Players can run and expand their store, managing its growth. This includes upgrading and increasing the shop's capacity.
+- Cozy Store Management Simulator (weight 0.08): The game is described as a cozy shop management sim and an easy-going store simulator. It involves managing a physical store, buying, selling, and upgrading.
+- Stocking and Organizing Shop (weight 0.07): Players must keep shelves stocked and organize the shop. This involves managing inventory and ensuring items are available for customers.
+
+Performance notes:
+- Severe lag and poor performance (weight 0.2): Many players report significant lag and stuttering that makes the game nearly unplayable. Performance issues are widespread and affect gameplay severely.
+- FPS drops as shop grows (weight 0.14): Frame rate decreases significantly as the shop expands with more items and shelves. Players report drops to 15-27 FPS in late game or fully built shops.
+- Performance degrades with progression (weight 0.14): As players progress and accumulate more items, performance deteriorates steadily. This includes low FPS near the end game and frame drops when opening many packs.
+- Inconsistent performance across versions (weight 0.11): Performance varies significantly between game versions and updates. Some players find better performance in older versions or after specific patches.
+- Stuttering and lag spikes (weight 0.1): Frequent stuttering and random lag spikes occur even with medium-sized stores. These spikes disrupt gameplay and are often accompanied by low 1% lows.
+- Poor frame rate in late game (weight 0.1): Late-game performance is particularly poor, with frame rates often dropping to 10-30 FPS. This occurs even on high-end PCs and is a major source of frustration.
+- Stuttering and lag after 1.0 (weight 0.1): Many players report increased lag and stuttering specifically after the 1.0 update. This has made the game less enjoyable for some.
+- Performance affected by store expansion (weight 0.09): Expanding the store and adding more items, such as shelves and card tables, leads to noticeable performance degradation. This includes lag when all items are shelved.
+- Game crashes on save (weight 0.08): Players experience crashes specifically when attempting to save the game, especially manual saves. This issue prevents progress and is highly disruptive.
+- Good performance on some systems (weight 0.06): A few players report smooth performance on their systems, with only minor issues. This indicates that optimization issues are not universal.
+- Crashes since version 1.0 (weight 0.06): Crashes have been occurring randomly since the 1.0 update, regardless of shop level or progression. Some players also report crashes on Linux via Proton.
+- High VRAM usage causing issues (weight 0.06): The game uses a large amount of VRAM despite simple textures, leading to performance problems on GPUs with 6GB or less. Maxed VRAM is cited as a cause of performance drops.
+- Graphics stuttering and visual issues (weight 0.06): Visual problems include stuttering, blurry visuals, and graphical glitches such as clothes clipping and hair flickering. These detract from the overall experience.
+- Random freezes and crashes (weight 0.05): Players experience random freezes and crashes for unknown reasons, sometimes related to specific actions like checkout. These issues are sporadic and frustrating.
+- Memory leaks and resource issues (weight 0.04): Some players report memory leaks and high resource usage, leading to performance degradation over time. This can cause stuttering and low FPS.
+- Runs well on Steam Deck (weight 0.04): Some players report that the game runs acceptably on Steam Deck, with occasional stutters but overall playable. Performance on this device is generally positive.
+- Temporary performance fixes (weight 0.04): Some players find temporary workarounds like restarting the game or closing and reopening it to improve performance. These are not permanent solutions.
+- Performance drops due to camera movement (weight 0.02): FPS drops occur when turning the camera, especially on middle-end PCs. This suggests poor optimization of rendering or culling.
+- Performance drops with many particles (weight 0.02): FPS drops when many smelly customers with particles are in the shop. This indicates particle effects are not well optimized.
+
+Recommendations:
+- Strong positive recommendations (weight 0.21): Many reviewers highly recommend the game and suggest buying it at full price. Several state it is definitely worth the money.
+- Recommended for card game fans (weight 0.12): The game is highly recommended for enthusiasts of card collection and light card battles. Fans of card games in general will enjoy it.
+- Great for simulator and TCG fans (weight 0.11): Those who enjoy simulator games and trading card games will likely enjoy this title. It is also recommended for fans of shop simulators like Supermarket Simulator.
+- Not worth current price (weight 0.09): Some reviewers feel the game is not worth the full price, especially in its current v1.0 state. They recommend waiting for a discount.
+- Bugs prevent recommendation (weight 0.08): Current bugs make the game unrecommendable for some players. They advise waiting until more issues are fixed.
+- Addictive pack opening (weight 0.08): Players who enjoy opening card packs will love this game. It is especially recommended for those addicted to pack opening.
+- Appeals to Pokemon/Yu-Gi-Oh fans (weight 0.06): Reviewers recommend it for lovers of Pokemon, Yu-Gi-Oh, and similar universes. It is a must-have for those who enjoy card games and simulation.
+- Card collecting without scalpers (weight 0.05): Ideal for those who want to collect cards without real-world scalpers. Recommended for people who like card games and dislike scalpers.
+- Perfect score from some (weight 0.04): A few reviewers give the game a perfect 10/10 rating and call it the best game.
+- Niche appeal to card shop enthusiasts (weight 0.04): Recommended for card shop nerds and those interested in opening a card shop. Some suggest trying the demo first and buying on sale.
+- Not for management simulation fans (weight 0.04): Players seeking a deep shop management or simulation experience may be disappointed. It is not recommended for those wanting a cool shop sim.
+
+Other player notes:
+- Long Early Access History (weight 0.14): The game spent a significant amount of time in early access, with many players discovering and purchasing it during that phase. It eventually left early access after years with substantial additions.
+- Mods Support Pokemon and Yu-Gi-Oh (weight 0.11): Mods allow players to add and sell Pokemon and Yu-Gi-Oh cards, as well as custom cards and sets. Other trading card games are also available through mods.
+- Version 1.0 Released (weight 0.11): The game has reached version 1.0 and is now out of early access. Many players note the 1.0 launch and its availability.
+- Developers Actively Support Game (weight 0.08): Developers frequently update the game, work hard to perfect it, and actively support it with big updates.
+- Nexus Mods Platform Used (weight 0.08): Mods are available on Nexus Mods, including the Pokemon mod. Mod support is only through Nexus Mods, not Steam Workshop.
+- Pokemon Mod Available (weight 0.08): A Pokemon mod is available for the game, and players have installed it. The game supports modding, including Pokemon mods.
+- Active Modding Community (weight 0.08): There are tons of mods available, and the game features an active mod community. The modding scene is strong.
+- Human-Made Card Art (weight 0.06): The card art is made by real artists rather than generated or generic assets. Players find the artworks insanely good and human-made, not AI.
+- Similar to Supermarket Simulator (weight 0.06): The game is a 1:1 copy of Supermarket Simulator in vibe and shop-running gameplay. Fans of Supermarket Simulator who enjoy gaming hobby stores will find this a no-brainer.
+- Constant Evolution Over Years (weight 0.06): The game has been improved and developed over years, receiving many improvements and constant evolution. It has grown since its initial launch.
+- Mods Add Replayability (weight 0.06): Mods provide replayability and can add a significant amount of additional play time. They exist to add even more to the game.
+- Developer Actively Fixes Bugs (weight 0.05): The developer is actively implementing features and fixing bugs. The developer is very active to implement features and correct bugs.
+- Massive Card Collection (weight 0.05): The game includes a massive amount of individual cards, with thousands to collect.
+- Updates Improved Early Access Issues (weight 0.05): The base game received updates to resolve some early access issues. The game has received updates that improved it and added new features.
+- Regular Updates (weight 0.05): Updates happen regularly, and the game receives regular updates.
+- Modding Supported (weight 0.05): The game supports mods and modding is supported.
+- Good Time Killer (weight 0.04): The game is a good way to kill time and provided something to do for a few days.
+- Trading Card Game on Steam (weight 0.04): It is a TCG game on Steam, and the card game is now playable.
+- Compared to Pokemon and MTG (weight 0.04): Players compare the game to Pokemon and MTG. It is also compared to Pokemon and Yu-Gi-Oh as a mix for the card game.
+- Missing Language Localizations (weight 0.04): The game lacks Ukrainian language localization and Polish language support.
+
+Emotions:
+- Frustration (weight 0.21): Players are frustrated by severe performance issues such as lag, stuttering, and frame rate drops that make the game almost unplayable, especially as the shop grows or after the 1.0 update. Numerous bugs including save file corruption, progress loss, inventory glitches, and broken card interactions frequently disrupt gameplay. Grindy progression, tedious mechanics, and a lack of basic quality-of-life features further compound the frustration.
+- Disappointment (weight 0.13): Disappointment stems from the 1.0 release feeling unfinished and unpolished, with many bugs, performance issues, and missing promised features. Progression becomes slow and uninteresting in the late game, and the lack of endgame content, multiplayer, and meaningful updates leaves players feeling let down. The game's overall depth and value for money also fall short of expectations.
+- Enjoyment (weight 0.11): Players enjoy the addictive gameplay loop of opening card packs, collecting cards, and managing a shop, often enhanced by mods like Pokemon and Yu-Gi-Oh. The included TCG and tournament features add depth and fun, making it a great time sink. The cozy and rewarding experience keeps players coming back for more.
+- Satisfaction (weight 0.06): Satisfaction comes from the well-crafted store management, rewarding progression, and the thrill of opening packs and collecting cards without spending real money. Building and customizing the shop, expanding through licenses and staff, and seeing the business grow provides a sense of accomplishment. The game offers a fulfilling shopkeeper and card-collecting experience.
+- Excitement (weight 0.06): Excitement is driven by the playable TCG, especially after the 1.0 update, and the thrill of opening packs and pulling rare cards. Mods that add Pokemon and Yu-Gi-Oh content enhance the experience, and the potential for multiplayer and future updates generates anticipation. The addictive rush of god packs and the game's evolution keep players engaged.
+- Addiction (weight 0.05): Addiction is fueled by the compelling loop of opening card packs, chasing rare cards, and managing the shop. The tension between reinvesting profits and opening more packs creates a 'just one more' mentality. Collecting cards and the dopamine hits from pack openings make it hard to stop playing.
+- Annoyance (weight 0.04): Annoyance arises from clunky systems, pathfinding issues, and repetitive tasks like manually selecting cards one by one. Frequent stinky customers, long queues, and slow coin handling add to the irritation. Poor optimization and bugs such as purchased cards disappearing further detract from the experience.
+- Boredom (weight 0.03): Boredom sets in as the novelty of opening packs and stocking shelves wears off, leading to a repetitive gameplay loop that becomes tedious. Making more money feels meaningless once wealth accumulates, and the lack of variation or meaningful progression causes stagnation. Slow animations and manual pricing without mods exacerbate the monotony.
+- Fun (weight 0.03): The game is fun due to its simple yet engaging gameplay loop of managing a store and opening card packs, especially with mods like Pokemon and Yu-Gi-Oh. The card game adds enjoyment, and the act of unpacking and selling cards is entertaining. Time flies while playing, making it an enjoyable experience overall.
+- Love (weight 0.03): Players love the game for its rich modding community, detailed artwork, and the captivating experience of running a card shop and playing the TCG. The combination of store management, card collecting, and battling against AI with pulled cards creates a deep sense of attachment. The game's overall charm and the joy it brings foster strong affection.
+- Appreciation (weight 0.02): Appreciation is expressed for the developers' passion, frequent updates, and the inclusion of human-made card art. The game fulfills the fantasy of owning a card shop and has grown significantly since early access. The community values the effort put into making the game a wonderful simulator.
+- Relaxation (weight 0.02): Relaxation is achieved through the game's easy-going and casual nature, allowing players to unwind by managing a shop and opening packs. The ability to play in the background or focus on simple tasks helps calm the mind. It's perfect for switching off and enjoying a chill experience.
+- Hope (weight 0.02): Hope persists that the developers will continue to update and optimize the game, potentially adding multiplayer and expanding the modding community. Players look forward to future improvements and more content. The game's potential to grow and entertain keeps optimism alive.
+- Amusement (weight 0.01): Amusement comes from humorous mechanics like the stinky customer feature and the absurdity of reselling a card back to the same customer at a higher price. Exploiting the buy-low/sell-high loop and imagining weaponizing against rude customers adds to the fun. The quirky situations in the shop provide laughter.
+- Joy (weight 0.01): Joy is experienced when opening virtual cards and getting god packs, battling with collected cards, and watching the shop prosper. The cozy gameplay and cheerful presentation, along with adorable collectible critters, bring happiness. Completing the game's vision and seeing it finished adds to the joy.
+- Enthusiasm (weight 0.01): Enthusiasm is high due to the game's excellence, modding possibilities, and continuous evolution. The depth of the game and the ability to import Pokemon and Yu-Gi-Oh mods make it highly recommendable. Players are excited about the innovative features and replayability.
+- Relief (weight 0.01): Relief is felt when performance issues are resolved, such as switching to a smoother render version or a patch fixing lag. Finding missing cards in another compartment and finally completing the 100% grind also provide relief. These moments alleviate prior frustrations.
+- Dissatisfaction (weight 0.01): Dissatisfaction arises from the native TCG not being fully convincing, lack of product variety, and the game feeling like an unfinished beta. Too little content and severe resets contribute to the feeling that the game needs more optimization and polish. The overall experience falls short of expectations.
+- Confusion (weight 0.01): Confusion stems from unclear mechanics such as the tournament system not warning about missing items, the difference between raw and graded cards, and inexplicable NPC buying choices. The lack of explanation for item unlocking, the cleanser's function, and pricing rules leads to bewilderment. Players struggle to understand core systems.
+- Anger (weight 0.01): Anger is triggered by poor pricing of workers and fees, complete game freezes requiring force quit, and slow overall gameplay. The 1.0 release missing quality-of-life features and having abysmal controller support adds to the anger. Employee skills resetting and constant lag further infuriate players.}

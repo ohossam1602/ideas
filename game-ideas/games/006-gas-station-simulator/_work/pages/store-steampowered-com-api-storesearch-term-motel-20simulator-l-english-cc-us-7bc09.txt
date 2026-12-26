@@ -1,0 +1,156 @@
+ADDRESS: https://store.steampowered.com/api/storesearch/?term=Motel%20Simulator&l=english&cc=us
+READ ON: 2026-12-25
+
+{
+ "total": 10,
+ "items": [
+  {
+   "type": "app",
+   "name": "Motel Simulator",
+   "id": 1792100,
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1792100/capsule_231x87.jpg?t=1726507018",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  },
+  {
+   "type": "app",
+   "name": "Arctic Motel Simulator",
+   "id": 3098470,
+   "price": {
+    "currency": "USD",
+    "initial": 1799,
+    "final": 899
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3098470/c9d73caa9eb2f9de92c2d1ac3746183732b820aa/capsule_231x87.jpg?t=1797594886",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Arcade & Motel Simulator Together",
+   "id": 4742920,
+   "price": {
+    "currency": "USD",
+    "initial": 1299,
+    "final": 779
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4742920/5e1a599c7b31ffcf7809cb82f34f24af771b18f1/capsule_231x87.jpg?t=1797585002",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  },
+  {
+   "type": "app",
+   "name": "Holiday Motel Simulator",
+   "id": 2812420,
+   "price": {
+    "currency": "USD",
+    "initial": 1299,
+    "final": 779
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2812420/68b274dd999d870a1ca3fe6a6677215acec136c3/capsule_231x87.jpg?t=1758725356",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Roadside Motel Simulator",
+   "id": 3491100,
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3491100/936ef6d2a70ff8ffdc1bc29d12651bc8570cb470/capsule_231x87.jpg?t=1785211938",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Road Motel Simulator",
+   "id": 3219820,
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3219820/80b8db01f137e5724b4abe24cf4c4f726f110315/capsule_231x87.jpg?t=1744937220",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Motel Simulator : Create, Renovate & Grow Business",
+   "id": 2536970,
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2536970/capsule_231x87.jpg?t=1714757809",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  },
+  {
+   "type": "app",
+   "name": "Privacy Not Included - A Motel Simulator",
+   "id": 4324330,
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4324330/c25ea6ffb0473f5b0136af75acfb08b5d2d816e3/capsule_231x87.jpg?t=1794811449",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Arcade & Motel Simulator Together Demo",
+   "id": 5403520,
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5403520/5e1a599c7b31ffcf7809cb82f34f24af771b18f1/capsule_231x87.jpg?t=1792257223",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Privacy Not Included - A Motel Simulator Demo",
+   "id": 5428640,
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5428640/c25ea6ffb0473f5b0136af75acfb08b5d2d816e3/capsule_231x87.jpg?t=1793728066",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  }
+ ]
+}

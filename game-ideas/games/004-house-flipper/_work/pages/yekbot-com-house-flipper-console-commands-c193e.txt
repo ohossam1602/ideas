@@ -1,0 +1,84 @@
+ADDRESS: https://www.yekbot.com/house-flipper-console-commands/
+READ ON: 2026-12-25
+
+# House Flipper: Console Commands
+
+# House Flipper: Console Commands
+
+Table of Contents ▼
+- House Flipper: Console Commands
+- Activating Developer Mode
+- Using the Console
+- Hotkeys
+- Console Commands
+- Important Notes
+
+House Flipper: Room Requirements
+
+All House Flipper Guides
+
+This comprehensive guide details all the console commands and hotkeys for House Flipper.
+
+## House Flipper: Console Commands
+
+This guide will show you how to activate and use developer commands in House Flipper.
+
+### Activating Developer Mode
+
+To enable developer mode, follow these steps:
+- Launch the game and load a saved game.
+- Press the ESC key to open the pause menu.
+- Press the Tilde (~) key.
+- Type the code “iddqd” and press Enter. Don’t worry, the code won’t be visible as you type it.
+- Exit the pause menu to return to your game. A notification will confirm that developer hotkeys have been enabled.
+
+### Using the Console
+
+Once developer mode is active, you can open the console at any time by pressing the Tilde (~) key. From here, you can type commands or use hotkeys directly in the game.
+
+### Hotkeys
+
+These keyboard shortcuts provide quick access to various cheats.
+- F3: Instantly gives you all tools. If they disappear during a mission, just press the key again.
+- F5: Adds money to your bank account.
+- F8: Greatly increases the efficiency of most tools (e.g., faster cleaning).
+- F9: Completes your current mission.
+- Comma (,): Changes the game language to the left.
+- Period (.): Changes the game language to the right.
+- Left Alt + Y: Activates no-clip mode, allowing you to move freely through the map using the tablet camera.
+- Left Alt + Z: Toggles the game’s time scale, speeding it up or slowing it down.
+- Slash (?): Shows you what buyers want and what they think of your house.
+
+### Console Commands
+
+These commands can be typed directly into the console to activate different effects.
+- help: Lists all available commands.
+- shotgun: Replaces your hammer with a shotgun that can destroy walls much faster.
+- cut: Instantly mows all the grass on a lawn.
+- skillu: Gives you all 9 perk points for each skill.
+- lumos: Turns on all the lights.
+- nox: Turns off all the lights.
+- noclip: Toggles no-clip mode, similar to the hotkey.
+- addMoneyToBankAccount: Adds a specific amount of money (e.g., addMoneyToBankAccount 50000).
+- quicksun: Accelerates the day-night cycle.
+- stopsun: Keeps the time of day constant.
+- highlights: Toggles the highlight effect when you hover over an object.
+- maps: Unlocks all map missions, including HGTV and Luxury DLC content.
+- creative: Unlocks all parts of creative missions.
+
+### Important Notes
+- Activating developer mode might disable achievements. While some players have reported earning them, it’s not guaranteed.
+- You can disable developer mode by typing the “iddqd” command again.
+- Some commands may only work on specific saved games.
+- Use commands with caution. Incorrectly used or unknown commands could potentially disrupt your game or saved data.
+| House Flipper Guides
+| Buyer Requirements | Garden Competitions
+| Room Requirements | Console Commands
+
+House Flipper: Room Requirements
+
+All House Flipper Guides
+- House Flipper: Room Requirements
+- House Flipper: Buyer Guide | Requirements & Profiles
+- House Flipper: Garden Competitions Guide
+- All House Flipper Guides

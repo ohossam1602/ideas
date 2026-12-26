@@ -1,0 +1,250 @@
+ADDRESS: https://powerwashsimulator.wiki.gg/wiki/White_Rabbit%27s_House
+READ ON: 2026-12-25
+
+# White Rabbit's House - Official PowerWash Simulator Wiki
+
+From PowerWash Simulator Wiki
+
+Jump to navigation Jump to search
+
+White Rabbit's House
+
+Thumbnail of the White Rabbit's House level.
+
+Job Details
+
+Job Type
+
+Special
+
+Address
+
+Eleventy Seven, Carroot Lane
+
+Client
+
+Bill the Lizard
+Bill the Lizard
+
+Job Income
+
+Detail Value
+
+$250.00
+
+Completion
+
+$0.00
+
+Total Price
+
+$250.00
+
+Job Unlock Details
+
+Unlocked At
+
+N/A
+
+Helps to Unlock
+
+Caterpillar's Mushroom
+(5 Stars)
+
+Alright guvnor! You must be the who-jamma-flip with the thing-a-ma-jig. And not a moment too soon, I'd say.
+
+That there's Mr. Rabbit's place, wiv several 'oles in it wot have no mind bein's there, if you get me meanin'. Unfortunately, he ain't around to tell you any more than that, as he's orf trying to apprehend a twenty foot girl wot's disappeared into thin air. Good luck wiv that, I say!
+
+Anyways, you better get to it. I mean, there's an 'ouse caked in coat, no, no, I mean, coated in cake, and then there's you wiv your great, wet water cannon fing-me-a-bob.
+
+Bill
+
+## Contents
+- 1 Types of Dirt
+- 2 Details
+- 3 Messages
+- 4 Equipment
+- 5 Achievements
+- 6 History
+
+### Types of Dirt
+- Cake Smears
+- Cake Splats
+- Grime
+- Moss
+- Mud
+
+## Details
+
+Details
+| Description | Quantity | Value
+| Bed | 1 | $1.50
+| Bed Alcove | 1 | $1.50
+| Bed Carrot Pillow | 1 | $1.00
+| Bed Drawers | 2 | $1.00
+| Bed Frame | 1 | $1.00
+| Bed Pillows | 2 | $1.00
+| Bedroom Baulstrade | 1 | $3.75
+| Bedroom Ceiling Trim | 1 | $1.00
+| Bedroom Floor | 1 | $2.00
+| Bedroom Rug | 1 | $1.50
+| Bedroom Trees | 3 | $6.00
+| Bedroom Wall Lamps | 2 | $1.00
+| Bedroom Wall Panels | 2 | $2.50
+| Bedroom Walls | 2 | $3.00
+| Bedroom Window Frame | 1 | $1.50
+| Bedroom Windows | 8 | $6.00
+| Bedside Table | 1 | $1.00
+| Bedside Table Drawers | 2 | $1.00
+| Cake Stand | 1 | $0.50
+| Carrot Bowl | 1 | $0.50
+| Carrot Jars | 2 | $1.00
+| Carrot Ladle | 1 | $0.50
+| Carrot Pan Stacks | 2 | $1.00
+| Ceiling Bedroom | 1 | $3.50
+| Central Tree | 1 | $8.75
+| Clock Painting | 1 | $0.50
+| Clock Rug | 1 | $3.75
+| Clocks | 24 | $12.00
+| Clocks Wall | 1 | $1.25
+| Coffee Table | 1 | $1.00
+| Entrance Archway | 1 | $2.50
+| Entrance Archway Trim | 1 | $1.00
+| Entrance Door | 1 | $1.00
+| Entrance Door Frame | 1 | $0.50
+| Entrance Door Handle | 1 | $0.25
+| Entrance Floor | 1 | $1.00
+| Entrance Stairs | 1 | $1.50
+| Fireplace Carrot | 1 | $0.50
+| Fireplace Flume | 1 | $2.00
+| Fireplace Grate | 1 | $0.25
+| Fireplace Hearth | 1 | $1.50
+| Fireplace Hood | 1 | $2.00
+| Fireplace Logs | 1 | $1.00
+| Fireplace Pot | 1 | $0.75
+| Fireplace Pot Hanger | 1 | $0.25
+| Grandfather Clock | 1 | $1.50
+| Grandfather Clock Face | 1 | $0.25
+| Grandfather Pendulum Window | 1 | $0.50
+| Jars | 4 | $2.00
+| Kettle | 1 | $0.75
+| Kitchen Cabinet Doors | 24 | $12.00
+| Kitchen Cabinets | 10 | $10.00
+| Kitchen Ceiling Trims | 3 | $1.50
+| Kitchen Ceilings | 3 | $4.50
+| Kitchen Chairs | 4 | $5.00
+| Kitchen Countertops | 3 | $2.25
+| Kitchen Floor | 1 | $6.00
+| Kitchen Floor Transition Strip | 1 | $0.50
+| Kitchen Shelves | 3 | $3.75
+| Kitchen Sink | 1 | $1.00
+| Kitchen Sink Drain | 1 | $0.25
+| Kitchen Sink Tap | 1 | $0.75
+| Kitchen Splashbacks | 3 | $3.75
+| Kitchen Table | 1 | $1.50
+| Kitchen Trees | 2 | $4.00
+| Kitchen Walls | 3 | $5.25
+| Kitchen Window | 1 | $0.75
+| Kitchen Window Frame | 1 | $0.50
+| Lounge Ceiling Trim | 2 | $1.50
+| Lounge Ceilings | 2 | $3.00
+| Lounge Floor | 1 | $5.00
+| Lounge Walls | 3 | $4.50
+| Lounge Window Frame | 1 | $0.50
+| Lounge Windows | 4 | $4.00
+| Owl Dresser | 1 | $3.00
+| Owl Dresser Drawers | 4 | $4.00
+| Pan Rack | 1 | $0.75
+| Pan Stack | 1 | $0.50
+| Pans | 3 | $1.50
+| Plates | 4 | $2.00
+| Pots | 2 | $1.00
+| Saucers | 2 | $0.50
+| Skylight Frame Inner | 1 | $1.25
+| Skylight Inner Windows | 4 | $4.00
+| Skylight Outer Windows | 9 | $13.50
+| Staircase | 1 | $6.25
+| Staircase Banisters | 2 | $7.00
+| Staircase Ceiling | 1 | $2.00
+| Staircase Ceiling Trim | 1 | $0.75
+| Staircase Wall | 1 | $2.50
+| Staircase Window | 1 | $1.00
+| Stove | 1 | $1.00
+| Stove Doors | 4 | $2.00
+| Stove Rail | 1 | $0.25
+| Stove Top | 1 | $1.00
+| Stove Vent | 1 | $0.50
+| Tea Cup Stacks | 3 | $1.50
+| Tea Cups | 2 | $1.00
+| Utensil Rack | 1 | $0.50
+| Utensils | 5 | $1.25
+| Wall Trees | 2 | $8.00
+| White Rabbit Gloves | 1 | $0.50
+| White Rabbit Hand Fan | 1 | $0.50
+| Writing Desk | 1 | $2.00
+| Writing Desk Drawers | 8 | $2.00
+| Writing Desk Stool | 1 | $0.75
+
+## Messages
+
+Messages
+| At 1 star Bill the Lizard Bill the Lizard; I don't mind saying that White Rabbit's as mad as a hat full o' angry carrots.; I mean, wouldn't you be?; After an 'ard day, rushing 'ere, there and anywhere, he comes home, opens 'is door to see wot?; An enormous arm, giving 'im the elbow, that's wot.; Or was it a knee?
+| At 2 stars Bill the Lizard Bill the Lizard; So, anyways, White Rabbit does wot any proud homeowner would do. He climbs up to the window, tuttin' away.; But no sooner had he got up to the window than this 'uge hand comes out and swats him away like he was a gnat or summink.; Straight into 'is prize-winning cucumber frame.
+| At 3 stars Bill the Lizard Bill the Lizard; So he tries again and gets the same treatment.; At this point I volunteered, at his suggestion, to climb in through the chimney.; Flamin' Nora, I was given the boot such as makes you forgot wot day it is.; It is still yesterday, right?
+| At 4 stars Bill the Lizard Bill the Lizard; So, if there was no way of taking back the 'ouse, there was only one thing for it.; We had to make her leave by her own will.; So I tells White Rabbit about the absolute bestest way to get someone to leave your 'ouse.; "What's that?!" he asks, so I tell him.; Set it on fire.; Works every time.
+| At 5 stars Bill the Lizard Bill the Lizard; While I was preparing the lightning rod and the torches, everyone suddenly started chucking whatever they could find through the windows.; It was mayhem, it was.; That's when Dormouse started luzzing cakes.; "What ya doing", I asks.; "Easy", he says, "As soon as she realises that there's more cake outside the 'ouse then inside it, she'll come running."; And he was right. She disappeared into thin air.
+| Upon job completion Bill the Lizard Bill the Lizard; Well I never! If I was looking at that 'ouse wiv Dodo, like I am now, and 'e said, "Can you believe that only today that house had been ransacked by an enormous child, and then set upon by a mix of assorted baked goods, rendering the inside like some kind of pointillist art exhibit?" I'd say, "Never! You're 'avin' me on! It's too clean, is that!" Then he'd shake 'is head, like he is now, and we'd smile and laugh, and tootle off, still shaking our heads and laughin' and smilin', just like we is now.
+
+## Equipment
+
+Equipment
+| Power Washer | Prime Vista PRO
+| Extensions | Short Extension, Long Extension, Extra Long Extension
+| Nozzles and Cleaning Liquids | Soap Nozzle, Turbo Nozzle, Triple Tip Nozzle Glass Cleaner 1L, Multi-Purpose Cleaner 1L, Wood Cleaner 1L
+| Access | Step Stool x1, Ladder x1
+
+## Achievements
+
+The following achievements are obtainable on this job.
+| | Oh My Ears and Whiskers, How Late it's Getting! — | 20 In the White Rabbit's House, complete all Clocks on the Clocks Wall first
+| | The Rabbit Sends in a Little Bill — | 20 Complete the White Rabbit's House job
+
+## History
+- Alice’s Adventures Special Pack: Level added as part of the DLC pack
+
+View or edit this template
+Alice’s Adventures Special Pack
+
+Levels
+- Wonderland Entrance Hall
+- White Rabbit's House
+- Caterpillar's Mushroom
+- Mad Tea Party
+- Queen of Hearts' Court
+| Career, Bonus, and Special Jobs
+| Locations
+| Neighbourhood | Clean The Back Garden • Clean The Bungalow • Clean The Detached House
+| Recreation Ground | Clean The Playground • Clean The Skatepark • Clean The Carousel • Clean The Helter Skelter • Clean The Ferris Wheel • Clean The Fortune Teller's Wagon
+| National Park | Clean The Shoe House • Clean The Forest Cottage • Clean The Tree House
+| Town | Clean The Fire Station • Clean The Washroom • Clean The Subway Platform
+| Desert | Clean The Ancient Statue • Clean The Ancient Monument
+| Other | Clean The Mayor's Mansion (Jefferson Avenue) • Clean The Temple (Countryside) • Clean The Lost City Palace (Pacific Ocean)
+| Vehicles
+| Home Garage | Clean The Van • Clean The Dirt Bike • Clean The Golf Cart • Clean The Motorbike and Sidecar • Clean The SUV • Clean The Penny Farthing • Clean The Drill
+| Neighbourhood | Clean The Vintage Car • Clean Grandpa Miller's Car • Clean The Recreation Vehicle
+| Town | Clean The Fire Truck • Clean The Fire Helicopter
+| Airport | Clean The Private Jet • Clean The Monster Truck • Clean The Stunt Plane
+| Other | Clean The Frolic Boat (Jefferson Avenue) • Clean The Fishing Boat (Marina) • Clean The Recreational Vehicle (Again) (Desert)
+| Bonus Jobs
+| Odd Jobs | Clean The Mars Rover • Clean The Gnome Fountain • Clean The Mini Golf Course • Clean The Steam Locomotive
+
+Retrieved from "https://powerwashsimulator.wiki.gg/wiki/White_Rabbit%27s_House?oldid=4971"
+
+Categories:
+- Levels
+- Special Levels
+- Alice's Adventures DLC Content
+
+Hidden categories:
+- Pages with DRUID infoboxes
+- Pages with navboxes

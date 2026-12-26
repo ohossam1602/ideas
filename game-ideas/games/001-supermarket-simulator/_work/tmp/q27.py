@@ -1,0 +1,5 @@
+exec(open('tmp/chk.py',encoding='utf-8').read())
+t=N['P356']['text'].replace('\n',' ')
+i=t.find('самообс'); print(t[i-100:i+500])
+for m in re.finditer(r'из 10|1/10|каждый 10|один из',t): print('>>',t[m.start()-200:m.end()+100])
+t=N['N565']['text'].replace('\n',' '); print('N565', t[300:900])

@@ -1,0 +1,46 @@
+ADDRESS: https://steamspy.com/api.php?request=appdetails&appid=785770
+READ ON: 2026-12-25
+
+{
+ "appid": 785770,
+ "name": "Emergency Call 112 – The Fire Fighting Simulation 2",
+ "developer": "Crenetic",
+ "publisher": "Aerosoft GmbH",
+ "score_rank": 41,
+ "positive": 2743,
+ "negative": 1557,
+ "userscore": 63,
+ "owners": "500,000 .. 1,000,000",
+ "average_forever": 1176,
+ "average_2weeks": 0,
+ "median_forever": 1049,
+ "median_2weeks": 0,
+ "price": "2299",
+ "initialprice": "2299",
+ "discount": "0",
+ "ccu": 6,
+ "languages": "English, German, French, Italian, Spanish - Spain, Portuguese - Brazil, Polish, Turkish",
+ "genre": "Action, Casual, Simulation",
+ "tags": {
+  "Simulation": 278,
+  "Realistic": 257,
+  "Multiplayer": 255,
+  "Driving": 246,
+  "Sandbox": 239,
+  "Open World": 222,
+  "Moddable": 207,
+  "First-Person": 206,
+  "Third Person": 199,
+  "3D": 195,
+  "Action": 183,
+  "Tactical": 178,
+  "Singleplayer": 170,
+  "Atmospheric": 165,
+  "Co-op": 152,
+  "Casual": 99,
+  "Colorful": 98,
+  "Gaming": 97,
+  "Online Co-Op": 94,
+  "Strategy": 90
+ }
+}

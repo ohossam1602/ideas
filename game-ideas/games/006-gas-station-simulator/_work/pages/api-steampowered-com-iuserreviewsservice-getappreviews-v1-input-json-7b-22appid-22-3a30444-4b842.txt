@@ -1,0 +1,257 @@
+ADDRESS: https://api.steampowered.com/IUserReviewsService/GetAppReviews/v1/?input_json=%7B%22appid%22%3A3044440%2C%22filter%22%3A0%2C%22languages%22%3A%5B%22english%22%5D%2C%22day_range%22%3A0%2C%22review_type%22%3A2%2C%22purchase_type%22%3A1%2C%22num_per_page%22%3A25%2C%22cursor%22%3A%22%2A%22%7D
+READ ON: 2026-12-25
+
+{
+ "response": {
+  "query_summary": {
+   "num_reviews": 10
+  },
+  "reviews": [
+   {
+    "recommendationid": "198393895",
+    "author": {
+     "num_reviews": 3,
+     "playtime_forever": 584,
+     "playtime_last_two_weeks": 0,
+     "playtime_at_review": 162,
+     "last_played": 1752359324
+    },
+    "language": "english",
+    "review": "Too buggy. Game keeps crashing on co-op. Barely playable with crashes that happen every few minutes.",
+    "timestamp_created": 1751142073,
+    "timestamp_updated": 1751142073,
+    "voted_up": false,
+    "votes_up": 6,
+    "votes_funny": 0,
+    "weighted_vote_score": 0.5901639461517334,
+    "comment_count": 0,
+    "steam_purchase": false,
+    "received_for_free": false,
+    "written_during_early_access": false,
+    "primarily_steam_deck": false,
+    "refunded": false
+   },
+   {
+    "recommendationid": "199150357",
+    "author": {
+     "num_reviews": 25,
+     "playtime_forever": 8,
+     "playtime_last_two_weeks": 0,
+     "playtime_at_review": 8,
+     "last_played": 1751816506
+    },
+    "language": "english",
+    "review": "the game is pretty laggy and buggy. also a bit janky too. i kept randomly teleporting kinda rubber banding a bit in multiplayer. also i could not see trash that was on the floor but it was there for the host. i don't recommend this game at the moment",
+    "timestamp_created": 1751839518,
+    "timestamp_updated": 1751839518,
+    "voted_up": false,
+    "votes_up": 5,
+    "votes_funny": 0,
+    "weighted_vote_score": 0.5726495981216431,
+    "comment_count": 0,
+    "steam_purchase": true,
+    "received_for_free": false,
+    "written_during_early_access": false,
+    "primarily_steam_deck": false,
+    "refunded": true
+   },
+   {
+    "recommendationid": "216217621",
+    "author": {
+     "num_reviews": 18,
+     "playtime_forever": 9,
+     "playtime_last_two_weeks": 0,
+     "playtime_at_review": 9,
+     "last_played": 1746230169
+    },
+    "language": "english",
+    "review": "The Devs basically abandoned this game so don't even bother spending your money.",
+    "timestamp_created": 1768705431,
+    "timestamp_updated": 1768705431,
+    "voted_up": false,
+    "votes_up": 2,
+    "votes_funny": 0,
+    "weighted_vote_score": 0.5424836277961731,
+    "comment_count": 1,
+    "steam_purchase": true,
+    "received_for_free": false,
+    "written_during_early_access": false,
+    "primarily_steam_deck": false,
+    "refunded": false
+   },
+   {
+    "recommendationid": "204658236",
+    "author": {
+     "num_reviews": 1,
+     "playtime_forever": 382,
+     "playtime_last_two_weeks": 0,
+     "playtime_at_review": 382,
+     "last_played": 1758239499
+    },
+    "language": "english",
+    "review": "This game has great potential. However, the devs are rather negligent to the issues presented to them. Multiplayer is a disaster in terms of saving and overall gameplay. At the time of this review the price is $20.00 and it is NOT worth that money. Developers, do better. Fix your issues and listen to your game community. Like I said, this game could be amazing for multiplayer. Unfortunate :(",
+    "timestamp_created": 1758239863,
+    "timestamp_updated": 1758239863,
+    "voted_up": false,
+    "votes_up": 1,
+    "votes_funny": 0,
+    "weighted_vote_score": 0.523809552192688,
+    "comment_count": 0,
+    "steam_purchase": true,
+    "received_for_free": false,
+    "written_during_early_access": false,
+    "primarily_steam_deck": false,
+    "refunded": false
+   },
+   {
+    "recommendationid": "197181104",
+    "author": {
+     "num_reviews": 20,
+     "playtime_forever": 99,
+     "playtime_last_two_weeks": 0,
+     "playtime_at_review": 99,
+     "last_played": 1749867552
+    },
+    "language": "english",
+    "review": "This is an insane buggy mess. It plays like a free game and yet it costs 15 dollars. Ill list every problem i had in the less than 2 hours i played\r\n1. Mouse Sensitivity randomly goes sporatic and sometimes you will end up looking at the ground or ceiling for a couple seconds\r\n2. I got stuck trying to check a customer out and i took his slip (that tells you what pump they were on) but it never popped up on my screen and i knew the game didnt freeze because the person i was playing with i could still see them moving around. I had to exit and rejoin which brings me to the next problem\r\n3. Sometimes when you try to join a lobby (even if you have a code it will say lobby does not exist even though it does\r\n4. After loading back into the game i could no longer interact with any objects in the game\r\n5. After quitting and relaunching the game and rejoining my friend not only could i not interact with objects i could no longer SEE any objects now either\r\n6. Problems carried over into my own solo new game and i couldnt do anything to progress (could not pump gas, click on the computer, nothing)\r\n7. My friend tried to hit me with the bat thinking \"hey we havent tried it yet maybe it will stupidely fix it\" upon getting hit it ricocheted me like a pinball before crashing the game and when i rejoined i then couldnt move\r\n8. up to this point all the problems were on my side until now and my friend could then endlessly scratch lottery tickets but was not gaining any of the winnings and nor was the count on the ticket stand going down\r\n9. The mop, bat and bucket vanished into the void (i guess) for both of us and when she tried to buy a new mop, bat and bucket it never delivered them and i still couldnt access the computer nor could i see anything on shelves. i couldnt even see customers.\r\n10. She went outside to fill up a car with gas and everytime she clicked to fill up the car it instantly ended it for her\r\nAt this point we said screw it and requested a refund. i can understand a few bugs here and there but this is so badly put together that it feels like a complete scam. Stay as far away from this game as you can",
+    "timestamp_created": 1749868851,
+    "timestamp_updated": 1749868851,
+    "voted_up": false,
+    "votes_up": 0,
+    "votes_funny": 0,
+    "weighted_vote_score": 0.5,
+    "comment_count": 0,
+    "steam_purchase": true,
+    "received_for_free": false,
+    "written_during_early_access": false,
+    "primarily_steam_deck": false,
+    "refunded": true
+   },
+   {
+    "recommendationid": "191226795",
+    "author": {
+     "num_reviews": 7,
+     "playtime_forever": 17,
+     "playtime_last_two_weeks": 0,
+     "playtime_at_review": 17,
+     "last_played": 1742998818
+    },
+    "language": "english",
+    "review": "Movement is clunky and the mouse sensitivity is simultaneously too slow and too fast. If people are stealing from your store you can't even notice they are before they have driven off, and the computer menu is all sorts of broken.",
+    "timestamp_created": 1742998938,
+    "timestamp_updated": 1742998938,
+    "voted_up": false,
+    "votes_up": 1,
+    "votes_funny": 0,
+    "weighted_vote_score": 0.4977375268936157,
+    "comment_count": 2,
+    "steam_purchase": true,
+    "received_for_free": false,
+    "written_during_early_access": false,
+    "primarily_steam_deck": false,
+    "refunded": true
+   },
+   {
+    "recommendationid": "191604158",
+    "author": {
+     "num_reviews": 1,
+     "playtime_forever": 12,
+     "playtime_last_two_weeks": 0,
+     "playtime_at_review": 12,
+     "last_played": 1743372041
+    },
+    "language": "english",
+    "review": "game runs like garbage, and fun at all , and crashes and freezes, dont bother wasting your money with this",
+    "timestamp_created": 1743372869,
+    "timestamp_updated": 1743372869,
+    "voted_up": false,
+    "votes_up": 2,
+    "votes_funny": 1,
+    "weighted_vote_score": 0.4958677589893341,
+    "comment_count": 0,
+    "steam_purchase": true,
+    "received_for_free": false,
+    "written_during_early_access": false,
+    "primarily_steam_deck": false,
+    "refunded": true
+   },
+   {
+    "recommendationid": "191036188",
+    "author": {
+     "num_reviews": 61,
+     "playtime_forever": 177,
+     "playtime_last_two_weeks": 0,
+     "playtime_at_review": 177,
+     "last_played": 1742773330
+    },
+    "language": "english",
+    "review": "I had a hard time deciding on a thumbs up or down, but for now id say let it cook a bit. Hopefully the dev keeps updating it. Its pretty buggy as far as glitchy weird movement issues, the amount of thieves and messes is way too high, TONS of products to sell but only 1 shelf type, 25k to hire staff seems odd, no way to upgrade the amount of fuel you can hold so you're forever refilling it, idk. Im not going to request a refund because I feel like there is something here, I just hope it doesn't get abandoned. The movement bugs are the biggest thing for me, along with customers getting stuck in a rule one facing each other, and I ran into an issue where my customer got in line at my checkout but was too far away from the counter so I couldnt check them out and ended up having to smack 4 customers with the bat to get them to leave to essentially \"restart\" it. Ill just say its, OK, could def be better could def be worse.",
+    "timestamp_created": 1742774042,
+    "timestamp_updated": 1742774042,
+    "voted_up": false,
+    "votes_up": 5,
+    "votes_funny": 0,
+    "weighted_vote_score": 0.49727898836135864,
+    "comment_count": 0,
+    "steam_purchase": true,
+    "received_for_free": false,
+    "written_during_early_access": false,
+    "primarily_steam_deck": false,
+    "refunded": false
+   },
+   {
+    "recommendationid": "200249899",
+    "author": {
+     "num_reviews": 1,
+     "playtime_forever": 226,
+     "playtime_last_two_weeks": 0,
+     "playtime_at_review": 226,
+     "last_played": 1753035424
+    },
+    "language": "english",
+    "review": "Several issues with this game. When standing still your body still continues to move around making it difficult to fuel the pumps. Items don't always show up on the check out counter and the game has to be shut down. Progression is difficult due to no skill tree. No inventory meaning you have to drop the item in your hand every time and sometimes those items disappear and have to be repurchased. You can't hire employees till you have 25K and by then the amount of hours you would have to put in would exceed the little progression of the game that already exists. The idea is fantastic but the execution is poor and this game is so glitchy it becomes so frustrating you no longer want to play. Had to restart the game at least 5 times to fix bugs.",
+    "timestamp_created": 1753035837,
+    "timestamp_updated": 1753035837,
+    "voted_up": false,
+    "votes_up": 1,
+    "votes_funny": 0,
+    "weighted_vote_score": 0.5,
+    "comment_count": 0,
+    "steam_purchase": false,
+    "received_for_free": false,
+    "written_during_early_access": false,
+    "primarily_steam_deck": false,
+    "refunded": false
+   },
+   {
+    "recommendationid": "190571750",
+    "author": {
+     "num_reviews": 1397,
+     "playtime_forever": 41,
+     "playtime_last_two_weeks": 0,
+     "playtime_at_review": 41,
+     "last_played": 1742316971
+    },
+    "language": "english",
+    "review": "No.\n\nhttps://youtu.be/aX0qQT32Nto\n\n--\n\nold review:\n\nhttps://youtu.be/pSNGQ3dAMrY",
+    "timestamp_created": 1742326498,
+    "timestamp_updated": 1742326535,
+    "voted_up": false,
+    "votes_up": 6,
+    "votes_funny": 0,
+    "weighted_vote_score": 0.39172428846359253,
+    "comment_count": 0,
+    "steam_purchase": false,
+    "received_for_free": true,
+    "written_during_early_access": false,
+    "developer_response": "Hey there!\n\nSorry you've experienced such inconsistent bugs that affect your gameplay that much.\nAs a small indie team, we were focused on polishing the multiplayer experience and were deeply focused on the playtester bug reports that were coming in from the discord channel. So, in the meantime, I could've missed the community hub in Steam since it was not our main channel of communication with players.\n\nAs the developer, I've personally watched your first youtube video about the game. Created bug tickets and even fixed almost all bugs in which the game became unresponsive/unplayable but due to time limitations, some visual artifacts could still be experienced.\n\nI sincerely thank you for your time you've spent reviewing the game. We'll definitely move on with the other bugs you've mentioned and sorry again for any bad experience, that you might've already experienced.\n\nEmir",
+    "timestamp_dev_responded": 1742329563,
+    "primarily_steam_deck": false,
+    "refunded": false
+   }
+  ],
+  "cursor": "AoIFQGEFTAAAAAB2zvzWBQ==",
+  "day_range_used": 0,
+  "total_matching": 10
+ }
+}

@@ -1,0 +1,206 @@
+ADDRESS: https://powerwashsimulator.wiki.gg/wiki/Mako_Energy_Exhibit
+READ ON: 2026-12-25
+
+# Mako Energy Exhibit - Official PowerWash Simulator Wiki
+
+From PowerWash Simulator Wiki
+
+Jump to navigation Jump to search
+
+Mako Energy Exhibit
+
+Thumbnail of the Mako Energy Exhibit level.
+
+Job Details
+
+Job Type
+
+Special
+
+Address
+
+Shinra Building
+
+Client
+
+Reeve Tuesti
+Reeve Tuesti
+
+Job Income
+
+Detail Value
+
+$225.00
+
+Completion
+
+$0.00
+
+Total Price
+
+$225.00
+
+Job Unlock Details
+
+Unlocked At
+
+Scorpion Sentinel
+(5 Stars)
+
+Seventh Heaven
+(5 Stars)
+
+Helps to Unlock
+
+Airbuster
+(5 Stars)
+
+"Hello once again. I trust you've been able to take in some of the city since we were last in touch? Sorry to pull you away from your vacation, but we have another job lined up for you. The nature of this task, however, demands a great deal more discretion than the first we had you perform. Of course, this also means you shall be compensated handsomely for your troubles.
+
+One of the 'specimens' from Professor Hojo's laboratory escaped and made its way to the 60th floor. It was eventually captured in the Mako Energy Exhibit, but it refused to go quietly, and the place is coated in a thick layer of biological ooze.
+
+While we entrusted the floor and walls to our security team, I insisted that someone with a more skilled touch handle the exhibit itself.
+
+-Reeve"
+
+-Reeve Tuesti
+
+Mako Energy Exhibit is the fourth Special level in the Midgar Special Pack, a free DLC pack with locations from the Final Fantasy VII Remake. When this job is 100% completed, Airbuster is unlocked.
+
+## Types of Dirt
+
+Main article: Dirt
+- Bio Residue
+- Mako Residue
+- Soot
+
+## Details
+
+Details
+| Description | Value
+| Sector 00 Large Cranes (2) | $0.50
+| Sector 00 Discs (2) | $2.00
+| Sector 00 Narrow Towers (2) | $1.00
+| Sector 00 Observation Platforms (3) | $1.50
+| Sector 00 Plates (8) | $8.00
+| Sector 00 Large Silos (2) | $1.50
+| Sector 00 Small Silos (2) | $1.00
+| Sector 00 Spotlights (6) | $3.00
+| Sector 00 Large Towers (3) | $3.00
+| Sector 00 Small Towers (13) | $6.50
+| Sector 01 Mako Reactor | $2.25
+| Sector 01 Outskirts | $3.50
+| Sector 01 Plate | $3.00
+| Sector 01 Spotlights (2) | $1.00
+| Sector 01 Wall | $1.50
+| Sector 02 Mako Reactor | $2.25
+| Sector 02 Outskirts | $3.50
+| Sector 02 Plate | $3.00
+| Sector 02 Spotlights (2) | $1.00
+| Sector 02 Wall | $1.50
+| Sector 03 Mako Reactor | $2.25
+| Sector 03 Outskirts | $3.50
+| Sector 03 Plate | $3.00
+| Sector 03 Spotlights (2) | $1.00
+| Sector 03 Wall | $1.50
+| Sector 04 Mako Reactor | $2.25
+| Sector 04 Outskirts | $3.50
+| Sector 04 Plate | $3.00
+| Sector 04 Spotlights (2) | $1.00
+| Sector 04 Wall | $1.50
+| Sector 05 Mako Reactor | $2.25
+| Sector 05 Outskirts | $3.50
+| Sector 05 Plate | $3.00
+| Sector 05 Spotlights (2) | $1.00
+| Sector 05 Wall | $1.50
+| Sector 06 Mako Reactor | $2.25
+| Sector 06 Plate | $2.50
+| Sector 06 Walls (2) | $1.00
+| Sector 07 Mako Reactor | $2.25
+| Sector 07 Outskirts | $3.50
+| Sector 07 Plate | $3.00
+| Sector 07 Spotlights (2) | $1.00
+| Sector 07 Wall | $1.50
+| Sector 08 Mako Reactor | $2.25
+| Sector 08 Outskirts | $3.50
+| Sector 08 Plate | $3.00
+| Sector 08 Spotlights (2) | $1.00
+| Sector 08 Wall | $1.50
+| Shinra Building Base | $3.00
+| Shinra Building Executive Floors | $1.25
+| Shinra Building Executive Floors Pedestal | $1.00
+| Shinra Building Executive Floors Rear | $0.25
+| Shinra Building Exhaust Pipes (2) | $1.50
+| Shinra Building Lower Floors | $1.50
+| Shinra Building Middle Floors | $0.50
+| Shinra Building Piping (28) | $14.00
+| Shinra Building Rear | $1.50
+| Shinra Building Rear Supports (2) | $2.00
+| Shinra Building 'The Drum' Laboratory | $1.00
+| Shinra Building 'The Drum' Laboratory Pipe | $0.50
+| Base Floor Inner Sections (8) | $8.00
+| Base Floor Large Section | $6.00
+| Base Floor Outer Sections (6) | $7.50
+| Base Walls (24) | $48.00
+| Base Wall Large Dividers (6) | $6.00
+| Base Wall Small Dividers (18) | $9.00
+
+## Messages
+
+Messages
+| When starting to clean Reeve Tuesti Reeve Tuesti; Glad to have you in the Shinra Building again.; Even though I might not even be where I am today without the company's stunning advancements in mako harvesting technology, I have rarely visited this exhibit, and I believe I finally understand why.; It forces me to come face-to-face with the fact that what this city has become is no longer what I hoped it would be.; A terrible darkness has settled over Midgar, and who knows when it will lift... But I digress.
+| At 1 star Reeve Tuesti Reeve Tuesti; Allow me to explain the general layout of Midgar.; As you may have noticed, it is divided into eight sectors - each powered by its own mako reactor - and at the very centre of the city stands the Shinra Building.; Ah, but as the city's design is predicated on the use of mako, perhaps I should explain what that is first.
+| At 2 stars Reeve Tuesti Reeve Tuesti; Mako is a substance that flows under the surface of the planet.; Our skilled engineers have learned how to convert this substance into electricity, which in turn has greatly raised the people's standard of living.; I had hoped this innovation would allow Midgar to become a veritable utopia.; Unfortunately, wherever there is progress, there are setbacks.
+| At 3 stars Reeve Tuesti Reeve Tuesti; Mark my words, I will complete my expressway project one day, as well as the restoration of Sector 6.; All I want is to make life better for everyone in Midgar - especially those in the undercity.; However, I've had to fight tooth and nail for every permit and scrap of funding.; As much as it pains me to say this, I fear the rest of Shinra may view Midgar's people in a different light...
+| At 4 stars Reeve Tuesti Reeve Tuesti; Did you hear that? It sounded like an explosion...; I've just received word about complications with Reactor 1.; Please excuse me, but this requires my immediate attention.
+| At 5 stars Reeve Tuesti Reeve Tuesti; Public Security believes the incident at Reactor 1 was the work of the eco-terrorists known as 'Avalanche'. I can't imagine why anyone would endanger the lives of their fellow citizens - least of all those who claim to respect all life. But conversely, perhaps Shinra needs to ask itself where its fault in all this lies... Forgive me; this isn't your problem. Instead, let me congratulate you on another job well done. It's always a pleasure working with you. I wish you the best of luck in your future endeavors. -Reeve
+
+## Equipment
+
+Equipment
+| Power Washer | Prime Vista PRO
+| Extensions | Short Extension, Long Extension, Extra Long Extension
+| Nozzles and Cleaning Liquids | Soap Nozzle, Turbo Nozzle, Triple Tip Nozzle Metal Cleaner 4L
+| Access | N/A
+
+## Trivia
+- There are no gnomes in this level.
+- During Seventh Heaven, Tifa Lockhart mentions a 'job in Sector 1'. In this level, that job is revealed to be the source of the audible explosion at 80% completion. The events at Reactor 1 also led to the destruction of the Scorpion Sentinel, as described in Heidegger's messages during Airbuster.
+- These are all references to the events of Chapter 1 of the Final Fantasy VII Remake.
+- The Mako Energy Exhibit is seen during Chapter 16. It is on the 60th floor of the Shinra Building. The cutscene in the Mako Energy Exhibit room is shown here. (Note: Since this is one of the final chapters of the game, the previous link may contain story spoilers.)
+
+## Gallery
+
+Fully cleaned Mako Energy Exhibit.
+
+## History
+- Midgar Special Pack: Level added as part of DLC pack.
+| Final Fantasy VII Locations
+| Midgar | Hardy-Daytona & Shinra Hauler • Scorpion Sentinel • Seventh Heaven • Mako Energy Exhibit • Airbuster
+| Career, Bonus, and Special Jobs
+| Locations
+| Neighbourhood | Clean The Back Garden • Clean The Bungalow • Clean The Detached House
+| Recreation Ground | Clean The Playground • Clean The Skatepark • Clean The Carousel • Clean The Helter Skelter • Clean The Ferris Wheel • Clean The Fortune Teller's Wagon
+| National Park | Clean The Shoe House • Clean The Forest Cottage • Clean The Tree House
+| Town | Clean The Fire Station • Clean The Washroom • Clean The Subway Platform
+| Desert | Clean The Ancient Statue • Clean The Ancient Monument
+| Other | Clean The Mayor's Mansion (Jefferson Avenue) • Clean The Temple (Countryside) • Clean The Lost City Palace (Pacific Ocean)
+| Vehicles
+| Home Garage | Clean The Van • Clean The Dirt Bike • Clean The Golf Cart • Clean The Motorbike and Sidecar • Clean The SUV • Clean The Penny Farthing • Clean The Drill
+| Neighbourhood | Clean The Vintage Car • Clean Grandpa Miller's Car • Clean The Recreation Vehicle
+| Town | Clean The Fire Truck • Clean The Fire Helicopter
+| Airport | Clean The Private Jet • Clean The Monster Truck • Clean The Stunt Plane
+| Other | Clean The Frolic Boat (Jefferson Avenue) • Clean The Fishing Boat (Marina) • Clean The Recreational Vehicle (Again) (Desert)
+| Bonus Jobs
+| Odd Jobs | Clean The Mars Rover • Clean The Gnome Fountain • Clean The Mini Golf Course • Clean The Steam Locomotive
+
+Retrieved from "https://powerwashsimulator.wiki.gg/wiki/Mako_Energy_Exhibit?oldid=5208"
+
+Categories:
+- Levels
+- Maps
+- Specials
+- Midgar DLC Content
+
+Hidden category:
+- Pages with DRUID infoboxes

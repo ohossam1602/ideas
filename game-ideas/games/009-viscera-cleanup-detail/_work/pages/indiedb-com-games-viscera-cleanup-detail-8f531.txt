@@ -1,0 +1,303 @@
+ADDRESS: https://www.indiedb.com/games/viscera-cleanup-detail
+READ ON: 2026-12-25
+
+# Viscera Cleanup Detail Windows game - IndieDB
+
+# Viscera Cleanup Detail Windows game
+- ?
+- Hello guest! Join the IndieDB community.
+- Network
+- ModDB
+- Register
+- Sign In
+Or Sign In With:
+
+## Viscera Cleanup Detail
+
+### RuneStorm | Released 2015
+
+Please vote on Greenlight: Steamcommunity.com
+Disaster! An alien invasion and subsequent infestation have decimated this facility. Many lives were lost, the facility was ruined and the aliens were unstoppable. All hope was lost until one survivor found the courage to fight back and put the aliens in their place!
+It was a long and horrific battle as the survivor dueled with all manner of horrific life-forms and alien mutations, but our hero won out in the end and destroyed the alien menace! Humanity was saved!
+Unfortunately, the alien infestation and the heroic efforts of the courageous survivors have left rather a mess throughout the facility. As the janitor, it is your duty to get this place cleaned up.So grab your mop and roll up your sleeves, this is gonna be one messy job! Today you're on Viscera Cleanup Detail.
+
+Vote for us on Greenlight now, it'll help us out hugely: Steamcommunity.com
+
+Post article RSS Articles
+
+#### v0.24 now alpha now available with pre-orders
+Feb 18 2014 News 4 comments
+
+Greeting everyone!
+
+We've been hammering our way through the VCD development process as we attempt to get it ready for Steam, so today we bring you the new v0.24 update! This one, like v0.20, is only available with pre-orders. Check your Humble page for the download link.
+
+Changelog:
+Major:
+- Save system (players can now save the game and return to it later)
+- Plasma welder (patch up bullet holes, destroy objects, make a mess)
+- 64 bit exe
+- Improved physics & networking
+- Lots of fixes
+
+Game:
+- Added save game system which allows you to save your cleaning progress for later.
+- Fixed bloody footprints not working in Zero-G Therapy.
+- Fixed incinerator doors not having any effect on burn rate
+- Made trunk objects not count as mess (on punchout)
+- Same for incinerator
+- Made lantern more robust
+- Added welding laser
+- Objects can be burnt or melted by welding laser and fire
+- Scanner now treats scorches and bullet holes as non-blood mess
+- Bullet holes in Med Bay and Splatter Station
+
+Misc:
+- Updated VCD to UDK 2013-07
+- Prevented spawning scorch decals on incinerators
+- Fixed 2 hand items using 1 hand pickup anim
+- Fix for janitor colors reset on death
+- Made briefing screen show up when respawning
+- Implemented splat and debris limiter options
+- Fixed Bin showing a tiny bit of yellow when spawned in bin machine
+- Fixed jump weapon impulse
+- Fixed ‘G' key making weapon disappear
+- Implemented 3rd person anims based on current tool
+- Improved rotation of fire spawned scorch marks
+- Fixed Scorches not washing out correctly
+- Splash screen
+- Various other fixes and improvements
+
+Maps:
+- Gave each map a unique briefing message.
+
+UI:
+- Fixed random exit messages not being selected.
+- Fixed Tooltips appearing behind options on the mid-game menu.
+- Fixed recently selected colors in the Color Palette not being saved.
+- Added new scaleability settings to UI, including Shadow Quality and Antialiasing.
+- Added Ambient and SFX sound volume settings.
+- Added a UI setting for MS-Sam (Text to Speech)
+
+You can pre-order the full game for $7, which, besides the current builds, also includes Steam keys for VCD: Santa's Rampage and VCD: Shadow Warrior. Get on that!
+
+## Pre-order Viscera Cleanup Detail:
+
+You can still grab the free build right here:
+
+Have fun out there, it's a mess!
+
+#### Viscera Cleanup Detail: alpha v0.20 with pre-orders
+Dec 4 2013 News
+Greetings everyone! You can now get the latest (and first non-free) build of Viscera Cleanup Detail, v0.20, with pre-orders. Check your Humble page for...
+
+#### VCD: Shadow Warrior free with pre-orders!
+Nov 11 2013 News 7 comments
+Great news! Our VCD crossover with Devolver Digital, Viscera Cleanup Detail: Shadow Warrior, is now free with all pre-orders of Viscera Cleanup Detail!
+
+#### Viscera Cleanup Detail: Alpha v0.15 - Fixes!
+Oct 26 2013 News 1 comment
+We present another update of the free VCD alpha today! This one is all about fixes and stability. Multiplayer co-op is now far more stable and usable...
+
+#### Viscera Cleanup Detail: Shadow Warrior
+Oct 11 2013 News 6 comments
+We've been busy behind the scenes and couldn't talk about what we were up to, but now we can! So we present 'Viscera Cleanup Detail: Shadow Warrior...
+
+#### Post article | More articles >>
+
+No articles were found matching the criteria specified. We suggest you try the article list with no filter applied, to browse all available. Post article and help us achieve our mission of showcasing the best content from all developers. Join now to share your own content, we welcome creators and consumers alike and look forward to your comments.
+
+Add file RSS Files
+
+#### Very Long Mop
+Oct 7 2026 Other
+I made the mop 10000 dirty capacity, now you can use this mod to clean the whole world within 10 minutes. And I also made the mop clean radius very large...
+
+#### Balanced Mod for VCD 2.0
+Oct 7 2026 Other
+I ask Deepseek Harness ai to help me work, now it generates a useable mod which works perfectly fine. This mod enhances our mop and bucket, makes you...
+
+#### Unlimited Bucket for VCD 2.0
+Oct 7 2026 Other
+I've change the bucket's dirty capacity from 100 to 10000, you now don't have to generate another bucket during a mission(unless you accidently bumped...
+
+#### Viscera Cleanup Detail v1.09 - OSX Demo
+Oct 31 2016 Demo 3 comments
+An OSX demo of Viscera Cleanup Detail. It features less content, and only the legacy maps. We're hoping for good feedback to be able to get the full build...
+
+#### Viscera Cleanup Detail - Alpha v0.15
+Oct 25 2013 Demo 222 comments
+-No prior version required | This version is all about stability and fixes. We've improved co-op hugely all-round, object syncing and falling out of world...
+
+#### Viscera Cleanup Detail - Alpha v0.14
+Aug 26 2013 Demo 30 comments
+-No prior version required- | We're super busy on the full game at the moment but many of the features are not ready yet. For now, major inclusions to...
+
+#### Add file | More files >>
+
+No files were found matching the criteria specified. We suggest you try the file list with no filter applied, to browse all available. Add file and help us achieve our mission of showcasing the best content from all developers. Join now to share your own content, we welcome creators and consumers alike and look forward to your comments.
+
+Post comment Comments (0 - 10 of 181)
+
+dead202 - May 11 2020 - 294 comments
+
+Reply Good karma Bad karma+1 vote
+
+Guest - Jul 6 2017 - 794,791 comments
+
+This comment is currently awaiting admin approval, join now to view.
+
+ng-dev - Feb 27 2017 - 14 comments
+
+ok
+
+Reply Good karma Bad karma+1 vote
+
+Guest - Jan 1 2017 - 794,791 comments
+
+This comment is currently awaiting admin approval, join now to view.
+
+Guest - Dec 30 2016 - 794,791 comments
+
+This comment is currently awaiting admin approval, join now to view.
+
+Guest - Oct 22 2016 - 794,791 comments
+
+This comment is currently awaiting admin approval, join now to view.
+
+jeef-beef - Sep 30 2016 - 3 comments
+
+You should make it for mobile pls runestorm. For me.
+
+Reply Good karma Bad karma+1 vote
+
+Guest - Jan 13 2017 - 794,791 comments
+
+This comment is currently awaiting admin approval, join now to view.
+
+FallAlone - Aug 19 2016 - 193 comments
+
+Very funny game.
+
+Reply Good karma Bad karma+1 vote
+
+Guest - Aug 3 2016 - 794,791 comments
+
+This comment is currently awaiting admin approval, join now to view.
+
+« Previous Next »
+1 2 3 4 5 6 7 8 ... 19
+
+Post a comment
+
+Follow Report Profile
+
+552.9KDownload
+DEMOViscera Cleanup Detail - Alpha v0.1
+66.7K333.89mbDEMOViscera Cleanup Detail - Alpha v0.11
+19.2K338.7mbDEMOViscera Cleanup Detail - Alpha v0.15
+349.5K411.65mbDEMOViscera Cleanup Detail - Alpha v0.13
+18.9K380.7mbDEMOViscera Cleanup Detail - Alpha v0.14
+28.2K383.5mbDEMOViscera Cleanup Detail v1.09 - OSX Demo
+5.3K695.16mbDEMOViscera Cleanup Detail - Alpha v0.12 (with Co-op)
+65.1K375.33mb
+Explore 4 more addons & downloads or add content.
+
+427Follow
+
+##### Icon
+
+##### Platforms
+Windows
+
+##### Developer & Publisher
+RuneStorm
+
+##### Engine
+Unreal Development Kit
+
+##### Contact
+Send Message
+
+##### Homepage
+Runestorm.com
+
+##### Release date
+Released 2015
+
+##### Share
+
+Purchase
+
+Buy$12.99 $3.89 -70%
+
+BuyView
+
+Community Rating
+
+Average
+7
+
+3 votes submitted.
+
+Style
+
+##### Genre
+Futuristic Sim
+
+##### Theme
+Sci-Fi
+
+##### Players
+Single Player
+
+##### Project
+Indie
+
+Tags
+
+Embed Buttons
+
+Link to Viscera Cleanup Detail by selecting a button and using the embed code provided more...
+
+Statistics
+
+##### Rank
+675 of 78,250
+
+##### Visits
+1,149,781 (39 today)
+
+##### Last Update
+2 months ago
+
+##### Watchers
+427 members
+
+##### Addons
+1
+
+##### Files
+10
+
+##### Articles
+18
+
+##### Reviews
+1
+
+You may also like
+
+View All Top Games
+
+Fusion Shift Futuristic Sim
+
+Excalibur Futuristic Sim
+
+StarFire Futuristic Sim
+
+DEADLINK Futuristic Sim
+
+Star Made Futuristic Sim
+
+Miner Wars 2081 Futuristic Sim

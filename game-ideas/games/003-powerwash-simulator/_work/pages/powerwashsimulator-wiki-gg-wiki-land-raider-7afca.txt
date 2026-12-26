@@ -1,0 +1,168 @@
+ADDRESS: https://powerwashsimulator.wiki.gg/wiki/Land_Raider
+READ ON: 2026-12-25
+
+# Land Raider - Official PowerWash Simulator Wiki
+
+From PowerWash Simulator Wiki
+
+Jump to navigation Jump to search
+
+Land Raider
+
+Thumbnail of the Land Raider level.
+
+Job Details
+
+Job Type
+
+Special
+
+Address
+
+Forge Template, Ring of Iron, Mars
+
+Client
+
+Magos Pertinax Pius
+Magos Pertinax Pius
+
+Job Income
+
+Detail Value
+
+$200.00
+
+Completion
+
+$0.00
+
+Total Price
+
+$200.00
+
+Job Unlock Details
+
+Unlocked At
+
+N/A
+
+Helps to Unlock
+
+Redemptor Dreadnought
+(5 Stars)
+
+[Canticle complete]
+
+Tech-Priest, your efficacy in this blessed task has exceeded chronological metrics. I feel the Motive Force of the venerable vehicle resonate. The Omnissiah has indeed brought us a worth Adept.
+
+I shall see to it that Tyros-656 deserves only the most glorious and arduous benedictions for your attention.
+
+In the meantime, it would be prescient to reflect on the further reduction of your biologica, to increase your efficacy further.
+
+Blessed be the Omnissiah.
+
+## Contents
+- 1 Types of Dirt
+- 2 Details
+- 3 Messages
+- 4 Achievements
+
+## Types of Dirt[edit | edit source]
+- Dirt1
+
+## Details[edit | edit source]
+
+Details
+| Description | Quantity | Value
+| Assault Hatch | 1 | $3.75
+| Assault Hatch Aquila | 1 | $0.75
+| Assault Hatch Frames | 3 | $3.75
+| Assault Hatch Frame Sigils | 2 | $0.50
+| Assault Hatch Hinges | 2 | $1.00
+| Ultramarines II Plaque | 1 | $0.50
+| Assault Hatch | 1 | $4.50
+| Cupola Hatch | 1 | $3.00
+| External Monitor | 1 | $1.50
+| Engine Armour | 2 | $10.00
+| Engine Adeptus Mechanicus Sigitl | 1 | $0.25
+| Engine Grille | 1 | $5.00
+| Engine Fuel Induction Cover | 1 | $1.25
+| Engine Pipes | 4 | $3.00
+| Engine Vent | 1 | $2.00
+| Engine Vent Pipes | 2 | $0.50
+| Exhaust Stacks | 4 | $6.00
+| Filtration System | 1 | $1.25
+| Front Armour | 1 | $6.25
+| Headlights | 2 | $5.00
+| Heavy Bolters | 2 | $3.50
+| Heavy Bolter Armour | 1 | $2.00
+| Heavy Bolter Armour Sigil | 1 | $0.25
+| Heavy Bolter Base | 1 | $1.25
+| Heavy Bolter Well | 1 | $2.50
+| Hunter Killer Missile Launcher | 1 | $2.00
+| Hunter Killer Missile Launcher Base | 1 | $3.00
+| Lascannons | 4 | $20.00
+| Lascannon Armour | 2 | $4.50
+| Lascannon Targeting Surveyors | 2 | $2.50
+| Lascannon Sponsons | 2 | $10.00
+| Lascannon Swivels | 2 | $5.00
+| Auto-Surveyor Dish | 1 | $1.75
+| Auto-Surveyor Base | 1 | $1.25
+| Rear Armor | 1 | $3.75
+| Rear Armor Sigil | 1 | $0.25
+| Search Light | 1 | $1.50
+| Skid Plate | 1 | $3.75
+| Smoke Launchers | 2 | $3.50
+| Top Armour | 1 | $6.25
+| Tow Ring | 1 | $0.75
+| Tracks | 2 | $15.00
+| Track Armour Hatches | 2 | $8.00
+| Track Armour Hatch Sigils | 2 | $0.50
+| Inner Track Armour | 4 | $7.00
+| Outer Track Armour | 2 | $30.00
+| Track Armour Sigils | 2 | $0.50
+
+## Messages[edit | edit source]
+
+Messages
+| Magos Pertinax Pius Magos Pertinax Pius; [Intel] Sub-division of the vehicle schematic has been sent to your optic systems.
+| Magos Pertinax Pius Magos Pertinax Pius; Work systematically through localized containments.
+| At 1 star Magos Pertinax Pius Magos Pertinax Pius; [Proposition] Analysis of detritus may provide vital data on adversarial capabilities.
+| Magos Pertinax Pius Magos Pertinax Pius; All dirt compositions will be screened and logged.
+| Magos Pertinax Pius Magos Pertinax Pius; [Guidance] Complete your work, Tech-Priest.
+| Magos Pertinax Pius Magos Pertinax Pius; No residue from the [redacted - profane] of [redacted - identity unconfirmed] can be allowed to linger on the Ultramarines Land Raider.
+| Magos Pertinax Pius Magos Pertinax Pius; [Protocol] To augment ritual fervour, a brief account of the Land Raider's recent deployment will be forthcoming.
+| Magos Pertinax Pius Magos Pertinax Pius; [Data Recording - Pilot]; MISSION DEBRIEF: On our way to reinforce the Fleet Secundus, we were diverted to a distress signal from the planet [withheld - strategic aestimare B785].; Imperial forces stationed there claimed they had detected the presence of an [restricted artefact - H-Class], before encounrtering the [redacted - heretical].; The value of a [redacted - classified item] could be of extreme significance.
+| Magos Pertinax Pius Magos Pertinax Pius; [Data Recording - Pilot] Arriving on [withheld - strategic aestimare B785] we found ourselves overrun by [redacted - heretical].; However, we were close enough to detect the presence of the [restricted artefact - H-Class].; Fortunately, those before us were wise enough to encase it within an [restricted technology - X402].; It was clear. We must return in greater numbers before the [restricted artefact - H-Class] is damaged or lost to the redacted - heretical].
+| Magos Pertinax Pius Magos Pertinax Pius; DEBRIEF COMPLETE.
+| Magos Pertinax Pius Magos Pertinax Pius; [Canticle complete] Tech-Priest, your efficacy in this blessed task has exceeded chronological metrics. I feel the Motive Force of the venerable vehicle resonate. The Omnissiah has indeed brought us a worth Adept. I shall see to it that Tyros-656 reserves only the most glorious and arduous benedictions for your attention. In the meantime, it would be prescient to reflect on the further reduction of your biologica, to increase your efficacy further. Blessed be the Omnissiah.
+
+## Achievements[edit | edit source]
+
+The following achievements are obtainable on this job.
+| | Courage and Honor! — 20 Complete the Land Raider job
+| | We March for Macragge! — 10 In the Land Raider job, complete the "Ultramarines II" Plaque first
+| Career, Bonus, and Special Jobs
+| Locations
+| Neighbourhood | Clean The Back Garden • Clean The Bungalow • Clean The Detached House
+| Recreation Ground | Clean The Playground • Clean The Skatepark • Clean The Carousel • Clean The Helter Skelter • Clean The Ferris Wheel • Clean The Fortune Teller's Wagon
+| National Park | Clean The Shoe House • Clean The Forest Cottage • Clean The Tree House
+| Town | Clean The Fire Station • Clean The Washroom • Clean The Subway Platform
+| Desert | Clean The Ancient Statue • Clean The Ancient Monument
+| Other | Clean The Mayor's Mansion (Jefferson Avenue) • Clean The Temple (Countryside) • Clean The Lost City Palace (Pacific Ocean)
+| Vehicles
+| Home Garage | Clean The Van • Clean The Dirt Bike • Clean The Golf Cart • Clean The Motorbike and Sidecar • Clean The SUV • Clean The Penny Farthing • Clean The Drill
+| Neighbourhood | Clean The Vintage Car • Clean Grandpa Miller's Car • Clean The Recreation Vehicle
+| Town | Clean The Fire Truck • Clean The Fire Helicopter
+| Airport | Clean The Private Jet • Clean The Monster Truck • Clean The Stunt Plane
+| Other | Clean The Frolic Boat (Jefferson Avenue) • Clean The Fishing Boat (Marina) • Clean The Recreational Vehicle (Again) (Desert)
+| Bonus Jobs
+| Odd Jobs | Clean The Mars Rover • Clean The Gnome Fountain • Clean The Mini Golf Course • Clean The Steam Locomotive
+
+Retrieved from "https://powerwashsimulator.wiki.gg/wiki/Land_Raider?oldid=5222"
+
+Category:
+- Levels
+
+Hidden category:
+- Pages with DRUID infoboxes

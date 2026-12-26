@@ -1,0 +1,192 @@
+ADDRESS: https://store.steampowered.com/api/appdetails?appids=2236950
+READ ON: 2026-12-25
+
+{
+ "2236950": {
+  "success": true,
+  "data": {
+   "type": "dlc",
+   "name": "PowerWash Simulator – SpongeBob SquarePants Special Pack",
+   "steam_appid": 2236950,
+   "required_age": 0,
+   "is_free": false,
+   "controller_support": "full",
+   "detailed_description": "Dive right into an aquatic cleaning adventure, pooling the seriously satisfying gameplay of PowerWash Simulator with the nautical nonsense of SpongeBob SquarePants.<br />\r\n<br />\r\nThe residents of Bikini Bottom are left wondering what in the name of Davy Jones’ locker happened to their tidy tidal town after a myriad of mysteriously mucky mishaps. Can they get to the bottom of it before it devolves into another mud-slinging match between Mr. Krabs and Plankton? Hear from a host of familiar characters whilst you clean as they ponder what, or who, is dirtying their digs.<br />\r\n<br />\r\nExclusively in this Special Pack, you’ll get a marine makeover, allowing you to blend in with the crowd as a true Bottomite. Featuring custom-designed equipment that could rival even Sandy Cheeks’ best inventions, you can rest ashore-d that it’ll work just fine underwater. How? All you need is a power washer and some imagination.<br />\r\n<br />\r\nWash and explore six new levels, including:<br />\r\n<br />\r\n- Conch Street – comprising SpongeBob, Squidward and Patrick’s homes<br />\r\n- The Krusty Krab and its rivalling restaurant Chum Bucket<br />\r\n- The bustling Bikini Bottom Bus<br />\r\n- The plush Patty Wagon<br />\r\n- The elusive Invisible Boatmobile<br />\r\n- The mysterious Mermalair",
+   "about_the_game": "Dive right into an aquatic cleaning adventure, pooling the seriously satisfying gameplay of PowerWash Simulator with the nautical nonsense of SpongeBob SquarePants.<br />\r\n<br />\r\nThe residents of Bikini Bottom are left wondering what in the name of Davy Jones’ locker happened to their tidy tidal town after a myriad of mysteriously mucky mishaps. Can they get to the bottom of it before it devolves into another mud-slinging match between Mr. Krabs and Plankton? Hear from a host of familiar characters whilst you clean as they ponder what, or who, is dirtying their digs.<br />\r\n<br />\r\nExclusively in this Special Pack, you’ll get a marine makeover, allowing you to blend in with the crowd as a true Bottomite. Featuring custom-designed equipment that could rival even Sandy Cheeks’ best inventions, you can rest ashore-d that it’ll work just fine underwater. How? All you need is a power washer and some imagination.<br />\r\n<br />\r\nWash and explore six new levels, including:<br />\r\n<br />\r\n- Conch Street – comprising SpongeBob, Squidward and Patrick’s homes<br />\r\n- The Krusty Krab and its rivalling restaurant Chum Bucket<br />\r\n- The bustling Bikini Bottom Bus<br />\r\n- The plush Patty Wagon<br />\r\n- The elusive Invisible Boatmobile<br />\r\n- The mysterious Mermalair",
+   "short_description": "Soak up the sights of Bikini Bottom and get totally absorbed in a mini-campaign spanning across six new jobs for PowerWash Simulator! Restore the Pacific province back to a pristine paradise following a series of mysteriously mucky mishaps.",
+   "fullgame": {
+    "appid": "1290000",
+    "name": "PowerWash Simulator"
+   },
+   "supported_languages": "English, Korean, Russian, French, German, Spanish - Spain, Japanese, Simplified Chinese, Traditional Chinese, Italian, Portuguese - Portugal, Turkish",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2236950/header.jpg?t=1790767257",
+   "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2236950/capsule_231x87.jpg?t=1790767257",
+   "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2236950/capsule_184x69.jpg?t=1790767257",
+   "website": "https://powerwashsimulator.com",
+   "pc_requirements": {
+    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system<br></li><li><strong>OS *:</strong> Windows 8 (64-bit) or newer<br></li><li><strong>Processor:</strong> Intel i5-760 (4*2800), AMD Phenom II<br></li><li><strong>Memory:</strong> 4 GB RAM<br></li><li><strong>Graphics:</strong> GeForce GTX 760, AMD R7-260X<br></li><li><strong>DirectX:</strong> Version 11<br></li><li><strong>Storage:</strong> 6 GB available space<br></li><li><strong>Additional Notes:</strong> Requires a 64-bit processor and operating system</li></ul>",
+    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system</li></ul>"
+   },
+   "mac_requirements": {
+    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"></ul>",
+    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"></ul>"
+   },
+   "linux_requirements": {
+    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"></ul>",
+    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"></ul>"
+   },
+   "legal_notice": "POWERWASH SIMULATOR © 2021, 2022 FuturLab Limited. Published by Square Enix Ltd. Developed by FuturLab Limited.<br />\r\n<br />\r\n© 2023 Viacom. SpongeBob SquarePants created by Stephen Hillenburg",
+   "developers": [
+    "FuturLab"
+   ],
+   "publishers": [
+    "FuturLab"
+   ],
+   "price_overview": {
+    "currency": "USD",
+    "initial": 649,
+    "final": 486,
+    "discount_percent": 25,
+    "initial_formatted": "$6.49",
+    "final_formatted": "$4.86 USD"
+   },
+   "packages": [
+    801982
+   ],
+   "package_groups": [
+    {
+     "name": "default",
+     "title": "Buy PowerWash Simulator – SpongeBob SquarePants Special Pack",
+     "description": "",
+     "selection_text": "Select a purchase option",
+     "save_text": "",
+     "display_type": 0,
+     "is_recurring_subscription": "false",
+     "subs": [
+      {
+       "packageid": 801982,
+       "percent_savings_text": "-25% ",
+       "percent_savings": 0,
+       "option_text": "PowerWash Simulator – SpongeBob SquarePants Special Pack - <span class=\"discount_original_price\">$6.49</span> $4.86 USD",
+       "option_description": "",
+       "can_get_free_license": "0",
+       "is_free_license": false,
+       "price_in_cents_with_discount": 486
+      }
+     ]
+    }
+   ],
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "categories": [
+    {
+     "id": 2,
+     "description": "Single-player"
+    },
+    {
+     "id": 1,
+     "description": "Multi-player"
+    },
+    {
+     "id": 9,
+     "description": "Co-op"
+    },
+    {
+     "id": 38,
+     "description": "Online Co-op"
+    },
+    {
+     "id": 27,
+     "description": "Cross-Platform Multiplayer"
+    },
+    {
+     "id": 21,
+     "description": "Downloadable Content"
+    },
+    {
+     "id": 28,
+     "description": "Full controller support"
+    },
+    {
+     "id": 23,
+     "description": "Steam Cloud"
+    },
+    {
+     "id": 62,
+     "description": "Family Sharing"
+    }
+   ],
+   "genres": [
+    {
+     "id": "4",
+     "description": "Casual"
+    },
+    {
+     "id": "23",
+     "description": "Indie"
+    },
+    {
+     "id": "28",
+     "description": "Simulation"
+    }
+   ],
+   "screenshots": [
+    {
+     "id": 0,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2236950/ss_95e20edecc08016895429cd68c5ac5a929760e42.600x338.jpg?t=1790767257",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2236950/ss_95e20edecc08016895429cd68c5ac5a929760e42.1920x1080.jpg?t=1790767257"
+    },
+    {
+     "id": 1,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2236950/ss_45972f21a9aac20abb0df897b76b44dd7744a05d.600x338.jpg?t=1790767257",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2236950/ss_45972f21a9aac20abb0df897b76b44dd7744a05d.1920x1080.jpg?t=1790767257"
+    },
+    {
+     "id": 2,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2236950/ss_14ec3589aa40332e58255e90ea68b305db49a268.600x338.jpg?t=1790767257",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2236950/ss_14ec3589aa40332e58255e90ea68b305db49a268.1920x1080.jpg?t=1790767257"
+    },
+    {
+     "id": 3,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2236950/ss_eb84c218e6a9a49d83e69ab29736cb0c800bc7d6.600x338.jpg?t=1790767257",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2236950/ss_eb84c218e6a9a49d83e69ab29736cb0c800bc7d6.1920x1080.jpg?t=1790767257"
+    }
+   ],
+   "recommendations": {
+    "total": 483
+   },
+   "release_date": {
+    "coming_soon": false,
+    "date": "29 Jun, 2023"
+   },
+   "support_info": {
+    "url": "www.futurlab.co.uk",
+    "email": ""
+   },
+   "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/2236950?t=1790767257",
+   "background_raw": "https://store.akamai.steamstatic.com/images/storepagebackground/app/2236950?t=1790767257",
+   "content_descriptors": {
+    "ids": [],
+    "notes": null
+   },
+   "ratings": {
+    "dejus": {
+     "rating": "l"
+    },
+    "csrr": {
+     "rating": "P6",
+     "descriptors": "暴力"
+    },
+    "esrb": {
+     "rating": "e"
+    },
+    "kgrb": {
+     "rating": "all"
+    }
+   }
+  }
+ }
+}

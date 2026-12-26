@@ -1,0 +1,27 @@
+import io
+def sub(p,a,b,n=1):
+    s=io.open(p,encoding='utf-8').read()
+    if s.count(a)<1: print('MISSING',p,a[:60]); return
+    io.open(p,'w',encoding='utf-8',newline='\n').write(s.replace(a,b,n)); print('ok',p[:2],a[:40])
+o='00-overview.md'; c='02-content.md'; pe='03-progression-and-economy.md'; st='05-story-and-characters.md'; sn='06-sound-and-music.md'
+sub(o,'| Year | 2021 (PC release 15 September 2021) |','| Year | 2021 (PC release 15 September 2021; Steam) |')
+sub(o,'the prologue page is gone today. |','the prologue page is gone today (Steam news). |')
+sub(c,'## 1. Areas and maps\n\n','## 1. Areas and maps\n\nRelease months come from the add-on store pages and developer news (12).\n\n')
+sub(c,'| 1 to 5; Can Touch This adds 2 more; the island has its own up to 9 |','| 1 to 5; Can Touch This adds 2 more (developers, April 2022); the island has its own up to 9 (patch notes, March 2024) |')
+sub(c,'| Workshop | 1 to 5 |','| Workshop | 1 to 5 (+1 with Can Touch This, developers, April 2022) |')
+sub(c,'| 1 to 5 (+2 with Can Touch This) | Money | Capacity (350 units early, up to 2,500) |','| 1 to 5 (+2 with Can Touch This, developers, April 2022) | Money | Capacity (350 units early, picture 028; up to 2,500, P886) |')
+sub(c,'| Car wash | 1 to 5 | $1,000 restoration at station level 4 |','| Car wash | 1 to 5 | $1,000 restoration at station level 4 (Update #5, January 2022) |')
+sub(c,'| Homes for up to 8 employees (3 at first release, later 5, 6, 8) |','| Homes for up to 8 employees (3 at first release, N77; then 5, N79; 6 and 8 in patches of September 2022 and 2023) |')
+sub(c,'some colours unlock at station level 6 |','some colours unlock at station level 6 (picture 029) |')
+sub(c,'Can Touch This, moved to base game 2023;','Can Touch This, moved to base game 2023 (developers);')
+sub(c,'| Station level 5, May 2022 |','| Station level 5 (Update #6, May 2022) |')
+sub(c,'for an income boost (July 2024) |','for an income boost (developers, July 2024) |')
+sub(pe,'(negative reviews of 2022) for about $400 to $500 |','(negative reviews of 2022) for about $400 to $500 (N935, N597) |')
+sub(pe,'| From station level 3; about 5 hours in |','| From station level 3 (N913); mid-game (N952) |')
+sub(pe,'| Quest chain at station level 4, $1,000 restoration (2022) |','| Quest chain at station level 4, $1,000 restoration (Update #5, January 2022) |')
+sub(pe,'| Money plus work targets |\n| 11 |','| Money plus work targets; the extra levels since May 2022 (developers) |\n| 11 |')
+sub(pe,'after the 2023 quest rework the order is free |','after the 2023 quest rework the order is free (developers) |')
+sub(pe,'| Story plus extras | 17 hours |','| Story plus extras | 17 hours (How Long To Beat via DekuDeals) |')
+sub(pe,'| Everything | 29.5 hours |','| Everything | 29.5 hours (How Long To Beat via DekuDeals) |')
+sub(st,'## 3. Characters\n\n','## 3. Characters\n\nStories come from the developers\' announcements and the quest texts (12), looks from the pictures whose numbers are given.\n\n')
+sub(sn,'turns the register sound off (November 2024) |','turns the register sound off (patch notes, November 2024) |')

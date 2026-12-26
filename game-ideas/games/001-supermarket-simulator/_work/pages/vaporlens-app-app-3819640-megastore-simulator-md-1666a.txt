@@ -1,0 +1,217 @@
+ADDRESS: https://vaporlens.app/app/3819640/megastore_simulator.md
+READ ON: 2026-12-25
+
+Info about Megastore Simulator:
+
+Official game description:
+**BUILD YOUR MEGASTORE**
+------------------------
+Start with **$400**; choose a department from **butchery**, **clothing, toys, bakery, sports, grocery, or music**; buy your first shelves and products, open for business, and grow.
+**EXPLORE 1,000+ UNIQUE PRODUCTS ACROSS 11 DEPARTMENTS**
+--------------------------------------------------------
+Your starting department is just the beginning! Unlock over **1,000 products across 11 departments**, from groceries, clothing, and electronics to toys, bakery, seafood, butchery, seasonal goods, and more. Keep expanding your megastore with new products and departments!
+**KEEP EVERY SHELF STOCKED**
+----------------------------
+Monitor all departments, refill shortages fast, and don’t miss sales.
+**DEPARTMENT-SPECIFIC FEATURES**
+--------------------------------
+Some departments offer unique, hands-on mechanics! Bake fresh goods in your bakery, cut and grind meat in the butchery, and prepare seafood for your customers.
+**MORE BOXES, FEWER TRIPS**
+---------------------------
+Forget carrying boxes one by one! Use **hand trucks, pallet jacks, forklifts, and more** to transport multiple boxes at once, reduce unnecessary trips, and make restocking faster and easier.
+**GROW & EXPAND**
+-----------------
+Expand your megastore in any direction by purchasing new sections.
+**UNLOCK THE SECOND FLOOR**
+---------------------------
+Open the upper floor to offer more space to your customers. Place departments wherever you like and make sure everything stays accessible.  
+**MANAGE YOUR TEAM**
+--------------------
+Hire cashiers, restockers, unloaders, bakers, seafood clerks, butchers, and more! Review job applications, hire the best candidates, and manage shifts to build an efficient team that keeps your megastore running smoothly.
+**WAREHOUSE & LOGISTICS**
+-------------------------
+Build and manage a **massive warehouse with 8 truck loading docks and cold storage facilities.**
+Equip your warehouse with **forklifts, reach trucks, pallet jacks, and pallet stackers** to handle your growing inventory.
+Hire **unloaders and restockers** to manage deliveries, organize stock, and keep your shelves filled. Monitor your entire operation with stock control panels and warehouse displays as your megastore grows!
+**AND MUCH MORE**
+--------------------
+*   **Attract more customers** to your megastore with **ads and product promotions**.
+*   Bring your store to life with **talking, reactive NPCs**.
+*   Boost satisfaction with a **returns desk**.
+*   Buy **recycling bins** and **turn empty boxes into cash**.
+*   **Decorate your megastore** the way you like with **department-specific decorations and furniture**: fitting rooms, various wall and floor customizations, a bakery **tray rack**, and much more.
+
+Release date: Feb 2, 2026
+
+Categories: Simulation, Business Management, Economic Simulation, Logistics Management, Resource Management, Customization, Inventory Management, Worker Management
+
+Feature scans:
+- MTX: score 10; verdict: Fair; summary: The overall sentiment regarding the game's monetization is positive. Users appreciate the lack of mandatory expensive DLC and recognize the ongoing development efforts. There are some concerns about future monetization, but these are outweighed by the positive aspects.
+- Proton/Linux: score 10; verdict: Works Well; summary: The game runs flawlessly on Steam Deck according to user reviews, indicating strong compatibility and performance on Linux-based systems.
+- Steam Deck: score 10; verdict: Seamless; summary: The game generally runs well on the Steam Deck with minimal issues reported by users. However, there is a noted desire for improved controller support.
+
+- Hardware Profile:
+  - Summary: The game generally performs well across different hardware cohorts, though performance can degrade with increased in-game load, particularly on systems with less VRAM.
+  - Sample size: 36 (4% coverage)
+  - Audience skew: Review sample is mostly Windows-based.
+  - Windows <8GB VRAM (positive, 19 reports): The game runs well initially but experiences performance drops as the in-game load increases.
+  - Windows 8-11GB VRAM (positive, 5 reports): The game runs smoothly with minor issues when tabbed out.
+  - Caveats: 36 of 807 reviews expose hardware metadata.; Review sample is mostly Windows-based.
+Feature extractions:
+- Community Price:
+  - Community fair range: $10.00 - $15.00
+  - Reasoning: The evidence indicates that users find the game to be of good value for its price. Phrases like 'worth every penny' and 'value for money' suggest that the current price point is considered fair. Additionally, the positive sentiment and recommendations further support that the game is perceived as reasonably priced within the community.
+- Playtime Metrics:
+  - Game completion: 100.0h
+  - Story completion: N/A
+  - Session length: 6.0h
+  - Endgame: 52.0h
+  - Reasoning: The evidence provides several direct references to playtime. The first quote mentions 33 hours of gameplay, indicating a significant investment of time to experience various aspects of the game, including challenges and rewards. The second quote discusses a 6-hour play session, highlighting the repetitive nature of daily tasks. The third quote references a 52-hour playthrough, indicating a long-term commitment to the game. Finally, the fourth quote suggests that reaching a significant milestone in the game, such as obtaining all product licenses, could take around 100 hours. These quotes collectively provide a range of playtimes, from short sessions to extensive long-term play, supporting the extracted values for different playtime metrics.
+- Time-to-fun:
+  - Summary: The game is fun and addictive from the start, with a satisfying gameplay loop and meaningful progression. However, there is an initial learning curve and grind that players need to overcome.
+  - Stance: Fun immediately
+  - Anchor: Unlocking new departments and equipment
+  - Time to anchor: 1h 0m
+  - Friction: Slight learning curve; Initial grind; Lack of tutorial
+  - Unlock drivers: Progression system; Variety in departments
+  - Conditions: Solo play; Engaging with different departments; Optimizing store layout
+- Player Archetypes:
+  - Expansionist Grinder (buy)
+    - Motivation: Long-term progression and expansion.
+    - Playstyle: Grinding and upgrading the store over time.
+    - Experience: veteran
+    - Purchase stance: buy
+    - Labels: grinder; long-term player
+    - Reference games: Supermarket Simulator; Mall Simulator
+  - Management Enthusiast (buy)
+    - Motivation: Optimization and management of store operations.
+    - Playstyle: Experimenting with different setups and managing store operations.
+    - Experience: familiar
+    - Purchase stance: buy
+    - Labels: manager; optimizer
+    - Reference games: Supermarket Simulator; Mall Simulator
+  - Developer Supporter (buy)
+    - Motivation: Supporting the developer and community engagement.
+    - Playstyle: Actively following updates and engaging with the community.
+    - Experience: mixed
+    - Purchase stance: buy
+    - Labels: supporter; community member
+    - Reference games: Supermarket Simulator; Mall Simulator
+  - Relaxation Seeker (sale)
+    - Motivation: Relaxation and stress-free gameplay.
+    - Playstyle: Playing the game in a relaxed and casual manner.
+    - Experience: newcomer
+    - Purchase stance: sale
+    - Labels: casual player; relaxation seeker
+    - Reference games: Supermarket Simulator; Mall Simulator
+
+
+Below are summaries of things people say about the game per category.
+Each point is assigned a weight that represents how often it is mentioned across all reviews.
+What players like:
+- Active and responsive developer (weight 0.51): The developer is highly engaged with the community, frequently asking for feedback and implementing suggestions, which enhances the game's development and player satisfaction.
+- Frequent and quality updates (weight 0.39): The game receives regular updates that fix issues and improve gameplay, which players appreciate and enjoy.
+- Enjoyable and fun gameplay (weight 0.36): Players find the game fun, addictive, and enjoyable, contributing to a positive overall experience.
+- Variety of products and departments (weight 0.35): The game offers a wide range of products and departments, allowing for expansive and varied gameplay.
+- Superior supermarket simulator (weight 0.28): The game is considered a top-tier supermarket management simulator with deep gameplay mechanics, offering an engaging and well-thought-out experience that surpasses similar games.
+- Relatively bug-free experience (weight 0.23): Players report a relatively bug-free experience with quick fixes for any issues that arise, contributing to a smooth gameplay experience.
+- Freedom in store design (weight 0.19): Players enjoy the freedom and flexibility in designing and organizing their store, adding a creative aspect to the gameplay.
+- Easy and addictive gameplay (weight 0.18): The game is easy to navigate and offers addictive gameplay, making it accessible and enjoyable for players.
+- Enjoyable baking mechanics (weight 0.13): Players find the baking aspect of the game fun and visually appealing, adding to the overall enjoyment.
+- Convenient and clear interface (weight 0.1): The game features a convenient and easy-to-understand interface, making it accessible for players.
+- Variety of warehouse vehicles (weight 0.09): The presence of different warehouse vehicles like forklifts adds variety and functionality to the gameplay.
+- Helpful hand truck feature (weight 0.08): The hand truck (dolly) feature is highlighted as helpful, making the simulator aspect less tedious.
+
+Common complaints:
+- Restocking issues and inefficiencies (weight 0.37): Players find the restocking mechanism tedious, time-consuming, and unintuitive. There are also bugs and inefficiencies with employee restocking, making it difficult to manage.
+- Slow progression and grind (weight 0.33): The game's progression is perceived as slow, with players finding it difficult to earn money and advance. This makes the game feel grindy and repetitive.
+- Warehouse management problems (weight 0.26): There are various issues related to warehouse management, including shelving problems, space constraints, and mechanics that need improvement.
+- Game balance and features (weight 0.19): The game feels raw and unbalanced, with a lack of management features and customization options, such as changing the store name.
+- Bugs with boxes and items (weight 0.18): There are several bugs related to boxes disappearing through walls or becoming invisible, which can be frustrating for players.
+- Employee logic and efficiency (weight 0.18): Employees often get stuck, have low efficiency, and exhibit bizarre behavior, impacting gameplay and management.
+- Customer and checkout issues (weight 0.17): There are issues with customer flow and checkout management, including a hard cap on customers per checkout and lack of indication to open more checkouts.
+- High equipment costs (weight 0.14): Equipment, particularly the forklift, is expensive and cumbersome to handle, making it difficult for players to manage resources effectively.
+- Pallet management issues (weight 0.13): Players face difficulties with pallet management, including the inability to place pallets on shelves manually or on trolleys.
+- Graphics and asset issues (weight 0.12): The graphics need optimization and the use of free assets is perceived as lazy, affecting the visual quality of the game.
+- Tutorial needs improvement (weight 0.12): The tutorial is lacking and needs improvement to better guide players through the game's functions and mechanics.
+- Employee and staff management (weight 0.11): Managing employees and staff is challenging, with issues related to their performance and behavior.
+- Economic and inventory balance (weight 0.11): There are issues with the economic balance and inventory system, making it challenging for players to manage resources effectively.
+- Customer appearance and behavior (weight 0.11): Customers have visual and behavioral issues, such as glitching and looking strange, which can be immersion-breaking.
+- Reselling and item management (weight 0.11): Players cannot resell objects on shelves or automatic cash registers, limiting inventory management options.
+- Shelf and product disappearance (weight 0.09): There are issues with shelves and products disappearing, which can disrupt gameplay and inventory management.
+- Save and mechanics issues (weight 0.06): There are problems with the game's save system and mechanics, such as getting stuck in warehouse doors or accidental large orders.
+- Bakery tray limitations (weight 0.06): There are insufficient bakery trays, and they cannot be purchased separately, limiting bakery management options.
+- Language support issues (weight 0.06): There is a lack of Thai language support, which can be misleading for players expecting this feature.
+
+Gameplay feedback:
+- Warehouse and Retail Simulation (weight 0.21): The game features comprehensive warehouse and retail simulation mechanics, including automated warehouse operations and shop management.
+- Store Expansion and Planning (weight 0.2): Players can build and expand their stores, with various levels and planning options available.
+- Efficient Stocking Mechanics (weight 0.2): Employees use carts to stock shelves efficiently, enhancing the restocking process.
+- Delivery System Management (weight 0.13): Players can manage and unload truck deliveries, which is a key part of the gameplay.
+- Price Setting Mechanics (weight 0.13): The game includes detailed mechanics for setting and adjusting prices, with a dedicated price setting page.
+- Multiplayer and Co-op Mode (weight 0.13): An online co-op multiplayer mode is available, allowing players to collaborate.
+- Use of Dollies and Trolleys (weight 0.12): Dollies and trolleys are used to carry boxes, adding to the realism of warehouse operations.
+- Warehouse Shelving and Storage (weight 0.12): The game features different types of shelves and storage racks for warehouse management.
+- Warehouse Management and Upgrades (weight 0.1): Players can manage and upgrade their warehouses, improving organization and efficiency.
+- Store Design and Customization (weight 0.1): The game offers freedom in store design and customization, allowing players to create unique layouts.
+- Department Categories (weight 0.1): The store features multiple departments with different categories of products.
+- Product Variety (weight 0.1): A wide variety of products and goods are available for players to manage.
+- Staff Hiring Mechanics (weight 0.1): Players can hire staff and employees to assist in store operations.
+- Progression System (weight 0.1): A progression system is in place, including character and level progression.
+- Employee AI Behavior (weight 0.1): The AI behavior of employees is a notable feature, affecting how they perform tasks.
+- Bakery Section Management (weight 0.1): The game includes a bakery section where players can manage bakery items.
+- Licenses and Equipment Purchasing (weight 0.1): Players can purchase licenses and equipment to enhance their store operations.
+- Forklift Usage (weight 0.1): Forklifts are available for use in warehouse operations, adding to the realism.
+- Self-Checkout Mechanics (weight 0.1): The game includes self-checkout mechanics for customers, enhancing the retail simulation.
+- Stock Management (weight 0.1): Players can manage and choose different types of stock for their stores.
+- Supermarket Simulator Genre (weight 0.1): The game fits well within the supermarket simulator genre, offering a realistic experience.
+
+Performance notes:
+- Smooth gameplay experience (weight 0.27): Many players report that the game runs smoothly on various systems, including PCs and laptops. The fluid and well-optimized performance is frequently highlighted.
+- Performance issues and lag (weight 0.27): Several players experience performance issues such as game stuttering, lag, and technical problems. These issues are noted on both older and high-end hardware.
+- Game mechanics and bugs (weight 0.17): Players have reported various bugs and issues with game mechanics, including glitches with the pallet jack, shadow visual issues, and collision bugs.
+- Quality and optimization concerns (weight 0.15): There are complaints about low-quality textures and the need for better graphics optimization. Some players mention specific issues like the impact of the Draw Distance slider.
+- Animation and programming issues (weight 0.07): Some players have noted stiff animations and poor programming, which affect the overall gaming experience.
+- Performance decreases with more products (weight 0.06): The game's performance decreases as more products are added, leading to laggy performance at higher levels.
+- Saved game data loss (weight 0.04): There are reports of saved game data loss, which is a significant issue for some players.
+
+Recommendations:
+- Strong general recommendations (weight 0.27): Many reviews strongly recommend the game to a broad audience without specific genre preferences.
+- Highly recommended for simulation fans (weight 0.25): The game is frequently recommended for fans of simulation and management games, particularly those who enjoy economic and tranquil simulators.
+- Multiplayer mode requested (weight 0.13): Several players have expressed a desire for a multiplayer mode, indicating it as a significant wish for future updates.
+- New content and features (weight 0.12): Requests for new departments such as movies, video games, and housewares, as well as additional features like a bank option and basic storage racks.
+- More customization and decorations (weight 0.1): Players are looking for more customization options, including better-looking shelves, more decorations, and wall paints.
+- Suggestions for gameplay improvements (weight 0.1): Suggestions include better warehouse management, easier rearrangement of items on shelves, and a better balance between costs and profits.
+- Future updates and support (weight 0.1): Players are encouraging the developers to continue with updates and have shown support for future improvements and additions.
+- Specific feature requests (weight 0.06): Requests for specific features such as multiple trash cans in each section and a button to increase prices by 10% inside the computer.
+- Tips for beginners (weight 0.04): Advice for new players includes not skimping on planning and ensuring generous walking paths.
+- Encouragement for future developments (weight 0.04): Players suggest that the game is worth keeping an eye on for future developments and updates.
+- DLC mentioned (weight 0.03): There is a mention of DLC, though without specific details or requests.
+
+Other player notes:
+- Improvement Suggestions (weight 0.04): Players have provided various suggestions for improvements, indicating areas where the game could be enhanced or refined based on user feedback.
+- Early Access Status (weight 0.04): The game is currently in Early Access, which means it is still under development and may have unfinished features or bugs.
+- Unemployed Homeless AI (weight 0.04): There are reports of AI characters representing unemployed homeless individuals in the game, which might be a part of the game's narrative or mechanics.
+- Memorial Dedication to Bella (weight 0.04): The game features a memorial dedication to someone named Bella, which could be a significant element within the game's story or environment.
+
+Emotions:
+- Frustration (weight 0.19): Players are frustrated due to a variety of gameplay mechanics and bugs. Issues range from game mechanics being inconvenient and counterintuitive to specific bugs like lost saved game data and problems with forklift mechanics. Performance issues, including stuttering and lag, also contribute significantly to this frustration.
+- Enjoyment (weight 0.14): Players enjoy the game's relaxing nature and the satisfying gameplay loop. The variety of products and the depth of logistics, along with new features like the reach truck and seafood department, add to the enjoyment. Many players find the game fun and engaging, often playing for several hours without getting bored.
+- Excitement (weight 0.13): Players are excited about the game's unique features and its potential for future development. The developer's active involvement and frequent updates, along with the anticipation for new features and improvements, contribute to this excitement. The possibility of an online co-op mode and the game's addictive gameplay also generate a lot of enthusiasm.
+- Satisfaction (weight 0.09): Players are satisfied with the game's progression system and the sense of control and growth it provides. The developer's responsiveness to community feedback and frequent updates also contribute to this satisfaction. Many players appreciate the game's fluidity, stability, and visual appeal, as well as the variety of activities and products.
+- Joy (weight 0.05): Players find joy in the game's fun and relaxing gameplay. The enjoyable updates and new features, along with the creative design and frequent updates, add to this joy. Many players appreciate the game's mechanics and the ease of running it on their devices, finding it entertaining and relaxing.
+- Love (weight 0.05): Players love the game's engaging gameplay and the developer's dedication. The frequent updates and the developer's passion for the game contribute to this love. Despite some issues, players enjoy the game's mechanics and the overall experience.
+- Excited (weight 0.04): Players are excited about the game's realism and the enjoyment of stocking shelves. The management aspects and the baking mechanics, along with the anticipation for future updates, contribute to this excitement. Many players find the game addictive and enjoy its features and potential.
+- Frustrated (weight 0.04): Players are frustrated with various gameplay issues and bugs. Issues with mods, game mechanics, and repetitive tasks contribute to this frustration. Losing progress due to bugs and unbalanced economy also add to the players' frustration.
+- Appreciation (weight 0.04): Players appreciate the developer's effort and frequent updates. The developer's responsiveness to the community and the variety of items and features in the game contribute to this appreciation. Many players find the game's details and potential impressive.
+- Hope (weight 0.03): Players hope for future improvements and updates. The potential for new features and content, along with the developer's responsiveness, contribute to this hope. Many players look forward to future updates and the game's development.
+- Disappointment (weight 0.03): Players are disappointed with the game's unbalanced gameplay mechanics and the use of free assets. The game's storage mechanics and the requirement for forklifts, along with the lack of articles and poor graphics, contribute to this disappointment. Many players find the game clunky and not meeting their expectations.
+- Hopeful (weight 0.03): Players are hopeful for future improvements and updates. The developer's involvement and the potential for new features and content contribute to this hope. Many players see potential in the game and anticipate future updates.
+- Gratitude (weight 0.02): Players are grateful for the developer's engagement and responsiveness. The beautiful vegetable shelves and the inclusion of touching elements contribute to this gratitude. Many players appreciate the developer's hard work and the overall game experience.
+- Anger (weight 0.01): Players are angry due to lost money from bugs and extreme price adjustments. Technical issues, poor programming, and false advertising of language support contribute to this anger. Many players find these issues frustrating and disappointing.
+- Addiction (weight 0.01): Players are addicted to the game's engaging content and gameplay experience. The variety of products and the overall game experience contribute to this addiction. Many players find the game fun and enjoyable, often playing for long periods.
+- Satisfied (weight 0.01): Players are satisfied with the game's functionality and regular updates. The variety of stock and the overall gameplay experience contribute to this satisfaction. Many players find the game running well on their devices and appreciate the updates.
+- Admiration (weight 0.01): Players admire the developer's frequent updates and involvement with the community. The developer's efforts and responsiveness contribute to this admiration. Many players appreciate the developer's dedication and the game's improvements.
+- Happy (weight 0.01): Players are happy with the developers listening to feedback and the helpful community. The fantastic game experience contributes to this happiness. Many players find the game enjoyable and appreciate the developer's efforts.
+- Angry (weight 0.01): Players are angry due to lost character progression and high prices for in-game items. Many bugs and technical issues contribute to this anger. Players find these issues frustrating and disappointing.
+- Annoyance (weight 0.01): Players are annoyed with specific issues like shadow visual problems and difficulties adjusting prices on the controller. The dolly state bug also contributes to this annoyance. These issues, while not game-breaking, detract from the overall enjoyment.}

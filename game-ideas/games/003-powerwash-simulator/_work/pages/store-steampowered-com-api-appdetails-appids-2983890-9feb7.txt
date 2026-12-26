@@ -1,0 +1,223 @@
+ADDRESS: https://store.steampowered.com/api/appdetails?appids=2983890
+READ ON: 2026-12-25
+
+{
+ "2983890": {
+  "success": true,
+  "data": {
+   "type": "dlc",
+   "name": "PowerWash Simulator – Shrek Special Pack",
+   "steam_appid": 2983890,
+   "required_age": 0,
+   "is_free": false,
+   "controller_support": "full",
+   "detailed_description": "<span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2983890/extras/6dd4612a36e822cc1ee2c5363127d327.avif?t=1790766214\" width=616 height=250 /></span><br>Playtime is ogre. Get to work cleaning up five fairy tale maps inspired by DreamWorks Animation’s Shrek. It’ll take more than pixie dust to restore these iconic locales to their former lustre, but thankfully, happily ever after is in your hands!<br><br>Like onions, dirt has layers. And boy, this particular brew of filth is potent enough to rival even the Fairy Godmother’s strongest concoctions. A sprinkle of soap, a touch of elbow grease and a large dose of ‘DING’s make for the perfect antidote potion! Wash it all down with a swish of high-pressure water and you’ll have these enchanting locations looking as spotless as the Magic Mirror.<br><br>An all-star cast of beloved characters invites you to reinstate Duloc back to the seemingly pristine place it’s known to be, breathe life into Dragon’s Lair and restore Shrek’s Swamp to, well, just the right amount of muck! All these places and more are yours for the rescuing.<br><br>Your great and noble quest takes you across five charming maps from:<br>• Duloc<br>• Hansel’s Honeymoon Hideaway<br>• Shrek’s Swamp<br>• Fairy Godmother’s Potion Factory<br>• Dragon’s Lair<br><br>Arise, Washer! You’ve officially been dubbed a knight in shining armour in order to defeat dubious debris in this Special Pack – a task befitting a true hero. The Shrek Special Pack features a custom knight character model armed with a sword-themed power washer that lets you go forth and conquer grime!",
+   "about_the_game": "<span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2983890/extras/6dd4612a36e822cc1ee2c5363127d327.avif?t=1790766214\" width=616 height=250 /></span><br>Playtime is ogre. Get to work cleaning up five fairy tale maps inspired by DreamWorks Animation’s Shrek. It’ll take more than pixie dust to restore these iconic locales to their former lustre, but thankfully, happily ever after is in your hands!<br><br>Like onions, dirt has layers. And boy, this particular brew of filth is potent enough to rival even the Fairy Godmother’s strongest concoctions. A sprinkle of soap, a touch of elbow grease and a large dose of ‘DING’s make for the perfect antidote potion! Wash it all down with a swish of high-pressure water and you’ll have these enchanting locations looking as spotless as the Magic Mirror.<br><br>An all-star cast of beloved characters invites you to reinstate Duloc back to the seemingly pristine place it’s known to be, breathe life into Dragon’s Lair and restore Shrek’s Swamp to, well, just the right amount of muck! All these places and more are yours for the rescuing.<br><br>Your great and noble quest takes you across five charming maps from:<br>• Duloc<br>• Hansel’s Honeymoon Hideaway<br>• Shrek’s Swamp<br>• Fairy Godmother’s Potion Factory<br>• Dragon’s Lair<br><br>Arise, Washer! You’ve officially been dubbed a knight in shining armour in order to defeat dubious debris in this Special Pack – a task befitting a true hero. The Shrek Special Pack features a custom knight character model armed with a sword-themed power washer that lets you go forth and conquer grime!",
+   "short_description": "Playtime is ogre. Get to work cleaning up five fairy tale maps inspired by DreamWorks Animation’s Shrek. It’ll take more than pixie dust to restore these iconic locales to their former lustre, but thankfully, happily ever after is in your hands!",
+   "fullgame": {
+    "appid": "1290000",
+    "name": "PowerWash Simulator"
+   },
+   "supported_languages": "English, Korean, Russian, French, German, Spanish - Spain, Japanese, Simplified Chinese, Traditional Chinese, Italian, Turkish, Portuguese - Brazil",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2983890/header.jpg?t=1790766214",
+   "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2983890/aca5c59e30b0ff401cd22f64d69b3957b7aec7a3/capsule_231x87.jpg?t=1790766214",
+   "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2983890/aca5c59e30b0ff401cd22f64d69b3957b7aec7a3/capsule_184x69.jpg?t=1790766214",
+   "website": "https://powerwashsimulator.com",
+   "pc_requirements": {
+    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system</li></ul>",
+    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system</li></ul>"
+   },
+   "mac_requirements": {
+    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"></ul>",
+    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"></ul>"
+   },
+   "linux_requirements": {
+    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"></ul>",
+    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"></ul>"
+   },
+   "legal_notice": "POWERWASH SIMULATOR © 2021, 2022, 2023 FuturLab Limited. All Rights Reserved. Published by Square Enix Limited (console versions in select territories in Asia published by Square Enix Co. Ltd). Developed by FuturLab Limited. FUTURLAB and the POWERWASH SIMULATOR logo are registered trademarks or trademarks of FuturLab Limited. SQUARE ENIX, the SQUARE ENIX logo, SQUARE ENIX COLLECTIVE, and the SQUARE ENIX COLLECTIVE logo are registered trademarks or trademarks of Square Enix Holdings Co., Ltd. CRYSTAL DYNAMICS, CRYSTAL NORTHWEST, CRYSTAL SOUTHWEST, TOMB RAIDER, LARA CROFT, and LEGACY OF KAIN are registered trademarks or trademarks of the Crystal Dynamics group of companies. FINAL FANTASY VII 🄫 1997, 2020 SQUARE ENIX CO., LTD. All Rights Reserved. CHARACTER DESIGN: TETSUYA NOMURA/ROBERTO FERRARI. FINAL FANTASY and MIDGAR are registered trademarks or trademarks of Square Enix Holdings Co., Ltd.   All other trademarks are the property of their respective owners.",
+   "developers": [
+    "FuturLab"
+   ],
+   "publishers": [
+    "FuturLab"
+   ],
+   "price_overview": {
+    "currency": "USD",
+    "initial": 649,
+    "final": 486,
+    "discount_percent": 25,
+    "initial_formatted": "$6.49",
+    "final_formatted": "$4.86 USD"
+   },
+   "packages": [
+    1061822
+   ],
+   "package_groups": [
+    {
+     "name": "default",
+     "title": "Buy PowerWash Simulator – Shrek Special Pack",
+     "description": "",
+     "selection_text": "Select a purchase option",
+     "save_text": "",
+     "display_type": 0,
+     "is_recurring_subscription": "false",
+     "subs": [
+      {
+       "packageid": 1061822,
+       "percent_savings_text": "-25% ",
+       "percent_savings": 0,
+       "option_text": "PowerWash Simulator – Shrek Special Pack - <span class=\"discount_original_price\">$6.49</span> $4.86 USD",
+       "option_description": "",
+       "can_get_free_license": "0",
+       "is_free_license": false,
+       "price_in_cents_with_discount": 486
+      }
+     ]
+    }
+   ],
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "categories": [
+    {
+     "id": 2,
+     "description": "Single-player"
+    },
+    {
+     "id": 1,
+     "description": "Multi-player"
+    },
+    {
+     "id": 9,
+     "description": "Co-op"
+    },
+    {
+     "id": 38,
+     "description": "Online Co-op"
+    },
+    {
+     "id": 27,
+     "description": "Cross-Platform Multiplayer"
+    },
+    {
+     "id": 21,
+     "description": "Downloadable Content"
+    },
+    {
+     "id": 22,
+     "description": "Steam Achievements"
+    },
+    {
+     "id": 28,
+     "description": "Full controller support"
+    },
+    {
+     "id": 23,
+     "description": "Steam Cloud"
+    },
+    {
+     "id": 62,
+     "description": "Family Sharing"
+    }
+   ],
+   "genres": [
+    {
+     "id": "4",
+     "description": "Casual"
+    },
+    {
+     "id": "23",
+     "description": "Indie"
+    },
+    {
+     "id": "28",
+     "description": "Simulation"
+    }
+   ],
+   "screenshots": [
+    {
+     "id": 0,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2983890/ss_566e139d1b62a989c1434dee30932bf5df3b619b.600x338.jpg?t=1790766214",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2983890/ss_566e139d1b62a989c1434dee30932bf5df3b619b.1920x1080.jpg?t=1790766214"
+    },
+    {
+     "id": 1,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2983890/ss_da200e4fddae40af8250b6b91a9db050f02934c8.600x338.jpg?t=1790766214",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2983890/ss_da200e4fddae40af8250b6b91a9db050f02934c8.1920x1080.jpg?t=1790766214"
+    },
+    {
+     "id": 2,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2983890/ss_24f421c8079e4178e7feb8f8c3782fe40b4baeb7.600x338.jpg?t=1790766214",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2983890/ss_24f421c8079e4178e7feb8f8c3782fe40b4baeb7.1920x1080.jpg?t=1790766214"
+    },
+    {
+     "id": 3,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2983890/ss_7ea5a2eeca5b44ad8e417878ff6fa58bfc461937.600x338.jpg?t=1790766214",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2983890/ss_7ea5a2eeca5b44ad8e417878ff6fa58bfc461937.1920x1080.jpg?t=1790766214"
+    },
+    {
+     "id": 4,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2983890/ss_617b631d6d0098dc6824bce7beb55290fc7848a5.600x338.jpg?t=1790766214",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2983890/ss_617b631d6d0098dc6824bce7beb55290fc7848a5.1920x1080.jpg?t=1790766214"
+    }
+   ],
+   "movies": [
+    {
+     "id": 257056338,
+     "name": "Launch - PEGI EN",
+     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257056338/7b38a83d03cbecf1bf14fe3f2522c25a4b3e3498/movie_600x337.jpg?t=1728565093",
+     "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/2983890/757815/4ef4aa94836817af2b6fa43aecdcade92a8e81ac/1750823677/dash_av1.mpd?t=1728565093",
+     "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/2983890/757815/4ef4aa94836817af2b6fa43aecdcade92a8e81ac/1750823677/dash_h264.mpd?t=1728565093",
+     "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/2983890/757815/4ef4aa94836817af2b6fa43aecdcade92a8e81ac/1750823677/hls_264_master.m3u8?t=1728565093",
+     "highlight": true
+    }
+   ],
+   "recommendations": {
+    "total": 173
+   },
+   "release_date": {
+    "coming_soon": false,
+    "date": "10 Oct, 2024"
+   },
+   "support_info": {
+    "url": "www.futurlab.co.uk",
+    "email": ""
+   },
+   "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/2983890?t=1790766214",
+   "background_raw": "https://store.akamai.steamstatic.com/images/storepagebackground/app/2983890?t=1790766214",
+   "content_descriptors": {
+    "ids": [],
+    "notes": null
+   },
+   "ratings": {
+    "dejus": {
+     "rating": "l"
+    },
+    "csrr": {
+     "rating": "P6",
+     "descriptors": "暴力"
+    },
+    "esrb": {
+     "rating": "e"
+    },
+    "kgrb": {
+     "rating": "all"
+    },
+    "cero": {
+     "rating": "a"
+    },
+    "steam_germany": {
+     "rating_generated": "1",
+     "rating": "0",
+     "required_age": "0",
+     "banned": "0",
+     "use_age_gate": "0",
+     "descriptors": ""
+    }
+   }
+  }
+ }
+}

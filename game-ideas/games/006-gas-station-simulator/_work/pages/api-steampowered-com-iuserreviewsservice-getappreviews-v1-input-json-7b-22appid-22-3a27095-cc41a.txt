@@ -1,0 +1,44 @@
+ADDRESS: https://api.steampowered.com/IUserReviewsService/GetAppReviews/v1/?input_json=%7B%22appid%22%3A2709570%2C%22filter%22%3A0%2C%22languages%22%3A%5B%22all%22%5D%2C%22day_range%22%3A0%2C%22review_type%22%3A0%2C%22purchase_type%22%3A1%2C%22num_per_page%22%3A1%2C%22cursor%22%3A%22%2A%22%7D
+READ ON: 2026-12-25
+
+{
+ "response": {
+  "query_summary": {
+   "num_reviews": 1,
+   "review_score": 8,
+   "review_score_desc": "Very Positive",
+   "total_positive": 97236,
+   "total_negative": 5873,
+   "total_reviews": 103109
+  },
+  "reviews": [
+   {
+    "recommendationid": "172052992",
+    "author": {
+     "num_reviews": 3,
+     "playtime_forever": 421,
+     "playtime_last_two_weeks": 0,
+     "playtime_at_review": 296,
+     "last_played": 1723651774
+    },
+    "language": "schinese",
+    "review": "1.可以考虑加入创意工坊，这能更有效的提高游戏的可玩性。\n2.我们需要季节性，比如夏日，人们会更加喜爱冰饮，冬天人们会更加喜欢速冻火锅之类的，而不是一旦解锁新的产品就会抱怨货架上没有上架。\n3.击打小偷之后小偷会抱着头逃跑，这更有利于激发玩家的成就感，也能让玩家分别到底有没有打到小偷。\n4.有效的打折手段能更加促进客户的购买，比如不到俩倍成本价格的商品会比俩倍成本价格的商品更加热销，低价能激起人们的购买欲望。\n5.我们需要鼠标指针该商品就能显示商品名称，而不是拿着定价器才能知道。\n6.加入更多商品，我是说日用品。\n1.可以考虑加入创意工坊，这能更有效的提高游戏的可玩性。\n2.我们需要季节性，比如夏日，人们会更加喜爱冰饮，冬天人们会更加喜欢速冻火锅之类的，而不是一旦解锁新的产品就会抱怨货架上没有上架。\n3.击打小偷之后小偷会抱着头逃跑，这更有利于激发玩家的成就感，也能让玩家分别到底有没有打到小偷。\n4.有效的打折手段能更加促进客户的购买，比如不到俩倍成本价格的商品会比俩倍成本价格的商品更加热销，低价能激起人们的购买欲望。\n5.我们需要鼠标指针该商品就能显示商品名称，而不是拿着定价器才能知道。\n6.加入更多商品，我是说日用品。此外，感谢制作组带来的欢乐。\n1. Consider joining a creative workshop, which can improve the gameplay more effectively.\n2. We need seasonality, for example, in summer, people will be more fond of ice drinks, and in winter, people will be more fond of frozen hot pot and so on, rather than complaining about the lack of shelves once new products are unlocked.\n3. After hitting the thief, the thief will run away holding his head, which is more conducive to stimulating the player's sense of achievement, and also allows the player to separate whether he has hit the thief.\n4. Effective discounting means can promote the purchase of customers more. For example, the goods with a price less than two times the cost will be more popular than the goods with a price twice the cost.\n5. We need the mouse pointer to show the name of the product, rather than holding the price finder to know.\n6. Add more products, I mean daily necessities.\n1. Consider joining a creative workshop, which can improve the gameplay more effectively.\n2. We need seasonality, for example, in summer, people will be more fond of ice drinks, and in winter, people will be more fond of frozen hot pot and so on, rather than complaining about the lack of shelves once new products are unlocked.\n3. After hitting the thief, the thief will run away holding his head, which is more conducive to stimulating the player's sense of achievement, and also allows the player to separate whether he has hit the thief.\n4. Effective discounting means can promote the purchase of customers more. For example, the goods with a price less than two times the cost will be more popular than the goods with a price twice the cost.\n5. We need the mouse pointer to show the name of the product, rather than holding the price finder to know.\n6. Add more products, I mean daily necessities. In addition, thanks to the production team for the fun!",
+    "timestamp_created": 1723567064,
+    "timestamp_updated": 1723567064,
+    "voted_up": true,
+    "votes_up": 410,
+    "votes_funny": 6,
+    "weighted_vote_score": 0.9693201184272766,
+    "comment_count": 0,
+    "steam_purchase": true,
+    "received_for_free": false,
+    "written_during_early_access": false,
+    "primarily_steam_deck": false,
+    "refunded": false
+   }
+  ],
+  "cursor": "AoMFQFQnRUAAAAAFP+8Eq2AAAABwoKqQBQ==",
+  "day_range_used": 0,
+  "total_matching": 103109
+ }
+}

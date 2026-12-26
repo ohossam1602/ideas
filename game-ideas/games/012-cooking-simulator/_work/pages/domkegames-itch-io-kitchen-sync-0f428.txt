@@ -1,0 +1,88 @@
+ADDRESS: https://domkegames.itch.io/kitchen-sync
+READ ON: 2026-12-25
+
+# Kitchen Sync by domke.games, Pixel Duck
+
+- View all by domke.gamesdomke.games
+- Follow domke.gamesFollowFollowing domke.gamesFollowing
+- Add To CollectionCollection
+- Comments
+- Submission to GMTK Game Jam 2025
+- Related gamesRelated
+
+# Kitchen Sync
+
+Cook meals, record your actions, replay and loop them to automate your kitchen in this fun and chaotic puzzle game
+
+Please don't press escape to pause the game in the web version. There is a pause button in the lower right
+
+Highly recommended to read and go through the tutorial. You can't finish it just mess around, deliver a few dishes and you can leave it with the pause menu :)
+
+WASD - movement
+
+E - interact
+
+SPACE - pickup/putdown items
+
+Q - start/stop recording
+
+TAB - play recording
+
+Might be some problems with performance on older PC's use the Windows version then
+
+More information
+| Status | Released
+| Platforms | HTML5, Windows
+| Authors | domke.games, Pixel Duck
+| Genre | Puzzle, Rhythm
+| Made with | Godot
+| Tags | 2D, Cooking, Food, No AI, Pixel Art
+| Average session | About a half-hour
+| Languages | English
+| Inputs | Keyboard, Mouse
+| Content | No generative AI was used
+| Jams | GMTK Game Jam 2025
+
+## Download
+
+Download
+
+KitchenSync.zip 32 MB
+
+## Comments
+
+Log in with itch.io to leave a comment.
+
+Kerious1 year ago
+
+Wow, a very very creative game!
+
+Good job, the loop element is also well implemented in here.
+
+I would really want to see a full game like this.
+
+Good job!
+
+Reply
+
+Giza1 year ago
+
+The hardest part was to cooperate with myself >_<
+But it was fun! Thank you for the game!
+
+Reply
+
+domke.games1 year ago
+
+Thank you very much for playing, means a lot. You actually did pretty well, level 4 is pretty hard, but you did pretty well on level 3
+
+Reply
+
+Giza1 year ago
+
+I tried my best not to do everything by one character, hehe. It was tempting for sure
+
+Reply
+
+itch.io·View all by domke.games·Report·Embed
+Games › Puzzle › Free

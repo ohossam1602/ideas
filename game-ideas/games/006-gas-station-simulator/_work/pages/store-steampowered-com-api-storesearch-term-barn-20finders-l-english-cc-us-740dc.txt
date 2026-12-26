@@ -1,0 +1,133 @@
+ADDRESS: https://store.steampowered.com/api/storesearch/?term=Barn%20Finders&l=english&cc=us
+READ ON: 2026-12-25
+
+{
+ "total": 8,
+ "items": [
+  {
+   "type": "app",
+   "name": "Barn Finders",
+   "id": 991170,
+   "price": {
+    "currency": "USD",
+    "initial": 1999,
+    "final": 399
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/991170/fc1d34eb19583e0cff0ced42e9bc3a82c8b5dc28/capsule_231x87.jpg?t=1796037802",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  },
+  {
+   "type": "app",
+   "name": "BarnFinders Demo",
+   "id": 1224300,
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1224300/capsule_231x87.jpg?t=1592390380",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Barn Finders VR",
+   "id": 1682320,
+   "price": {
+    "currency": "USD",
+    "initial": 1599,
+    "final": 319
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1682320/capsule_231x87.jpg?t=1728890123",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Barn Finders: The Pilot",
+   "id": 1287260,
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1287260/capsule_231x87.jpg?t=1728891194",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Barn Finders: Amerykan Dream",
+   "id": 1424060,
+   "price": {
+    "currency": "USD",
+    "initial": 1199,
+    "final": 239
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1424060/capsule_231x87.jpg?t=1728890785",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Barn Finders VR: The Pilot",
+   "id": 1805510,
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1805510/capsule_231x87.jpg?t=1728890295",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Barn Finders VR Demo",
+   "id": 1911180,
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1911180/capsule_231x87.jpg?t=1645459519",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Barn Finders: Bid Wars DLC",
+   "id": 1554910,
+   "price": {
+    "currency": "USD",
+    "initial": 999,
+    "final": 199
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1554910/capsule_231x87.jpg?t=1728890985",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  }
+ ]
+}

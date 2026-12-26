@@ -1,0 +1,70 @@
+ADDRESS: https://store.steampowered.com/events/ajaxgetpartnereventspageable/?clan_accountid=0&appid=1149620&offset=331&count=1&l=english
+READ ON: 2026-12-25
+
+{
+ "events": [
+  {
+   "gid": "2942527343061255918",
+   "clan_steamid": "103582791465284088",
+   "event_name": "DevLog #12: Events",
+   "event_type": 28,
+   "appid": 1149620,
+   "server_address": null,
+   "server_password": null,
+   "rtime32_start_time": 1630422240,
+   "rtime32_end_time": 1630425840,
+   "comment_count": 0,
+   "creator_steamid": "0",
+   "last_update_steamid": "0",
+   "event_notes": "see announcement body",
+   "jsondata": "{\"localized_subtitle\":[\"This DevLog provides some insights into events that can occur in Gas Station Simulator.\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_summary\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_title_image\":[\"a407d996693a219d9026e6d44dd1ac311ce4cb51.jpg\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_capsule_image\":[\"92e1039d7ebd564ce772ca67712da08eb375b58f.jpg\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_spotlight_image\":[\"ba269b9ec9f93703ece19ec1751926be711d4970.jpg\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"bSaleEnabled\":false,\"sale_show_creator\":false,\"sale_sections\":[],\"sale_browsemore_text\":\"\",\"sale_browsemore_url\":\"\",\"sale_browsemore_color\":\"\",\"sale_browsemore_bgcolor\":\"\",\"localized_sale_header\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_overlay\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_product_banner\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_product_mobile_banner\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"sale_font\":\"\",\"sale_background_color\":\"\",\"sale_header_offset\":150,\"referenced_appids\":[],\"bBroadcastEnabled\":false,\"broadcastChatSetting\":\"hide\",\"default_broadcast_title\":\"#Broadcast_default_title_dev\",\"localized_broadcast_title\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_broadcast_left_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_broadcast_right_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"broadcast_whitelist\":[],\"bScheduleEnabled\":false,\"scheduleEntries\":[],\"library_spotlight\":true}",
+   "announcement_body": {
+    "gid": "2942527343061255919",
+    "clanid": "35762680",
+    "posterid": "0",
+    "headline": "DevLog #12: Events",
+    "posttime": 1630422247,
+    "updatetime": 1630422247,
+    "body": "[img]{STEAM_CLAN_IMAGE}/35762680/62ad7d0df83f2cb7389483ff30c871abf4fd97f9.jpg[/img]\n\nWhen you’re running a gas station, things might sometimes get boring. Few people come to shop during the lengthy nights, and extremely hot days make customer visits just as unlikely. But with the events we have prepared for you, you will never get bored. Just make sure you've got what it takes to handle it all.\n\n[h2]DENNIS[/h2]\n[img]{STEAM_CLAN_IMAGE}/35762680/06a422aad338c9f672dd1bb9eeeb44a55086aec8.jpg[/img]\nYou all had the opportunity to meet Dennis and his wrath. To briefly summarise his impact, Dennis will occasionally come to your station and vandalize walls. You will then have to re-paint them to remove any inappropriate graffiti. Dennis will, however, vandalize only 3 walls at a time giving you plenty of opportunities to prevent him from doing more damage. We have added an alarm and an Anti-Dennis device that will notify you about the brat appearing on the station and provide you with necessary items to scare him off! Additionally, an option to disable Dennis entirely is also present in the game.\n\n\n[h2]BUSES[/h2]\n[img]{STEAM_CLAN_IMAGE}/35762680/0459d89eec85b79d7766fa533433b823aec5ddbc.jpg[/img]\nMaybe you’ve noticed that there is a bus stop next to your gas station. When you first purchase the estate, it is not operational, but later in the game you will have an opportunity to restore it and have busses stop by your station once again. This will however mean more customers coming in waves and demanding all sorts of services your station can provide them. You will need to be prepared for such waves as they can become truly overwhelming. Employees can help you out with all these tasks if you decide to hire them.\n\n\n[h2]UNCLE & FAVORS[/h2]\n[img]{STEAM_CLAN_IMAGE}/35762680/8682f463df1452b7f7f865ace5a237e7254d084b.jpg[/img]\nNot only have you met Dennis in the prologue, but you had a chance to meet the Uncle as well. He provided you with a loan to kick off your business. Later in the game, he will appear again and occasionally ask for favors that are not exactly within the boundaries of law. These favors might, for example, mean breaking into a certain amount of car trunks in a certain amount of time for various rewards. Apart from favors, the Uncle can also provide you with loans. But make sure to pay them off before the deadline to prevent any misfortunes. Your experience within the Prologue should have been a good indicator of what happens if you get on your Uncle's bad side.\n\n\n[h2]CHALLENGES[/h2]\n[img]{STEAM_CLAN_IMAGE}/35762680/a7696166fb914781ceeae50bf9622c75d2cfa63a.jpg[/img]\nThroughout the game, but mainly after you finish the campaign, you will encounter a vast variety of challenges. Those mostly serve to increase the popularity of your gas station and thus give you more rewards and more opportunities. Challenges will appear randomly. Among them you can count such duties as refuelling 20 vehicles in quick succession, serving 10 customers in a row, and so on and so forth. As your business expands and you progress further, the challenges will get more involved and difficult to match the current level of your gas station.\n\n\n[h2]SANDSTORM & WEATHER[/h2]\n[img]{STEAM_CLAN_IMAGE}/35762680/ec46d1b1705236e482a8c2a38003b6f8cca42dbc.jpg[/img]\nSince you are based in the middle of the desert, the harsh conditions of the environment around you will be blatantly noticeable to you and your station as whole. We've touched on the topic of wall paint degradation before, but from now on dusty walls will be the least of your worries. Sandstorms might randomly appear out of nowhere causing troubles that will need attention after the disaster is over, so don’t leave Rudy too far away. That said, you shouldn’t be leaving your station during such a storm at all as your visibility might be extremely limited.\n\n[i]Interesting fact: The name of the gas station - “Dust Bowl” - is actually inspired by the true event of the same name that happened in the region in the 1930s.[/i]\n\n\nAs you can see, there are plenty of things that are constantly happening at your gas station and all of them will definitely keep you busy. Because of that, make sure to hire some help and maintain your gas station regularly. Don’t forget to keep everything clean, restock supplies and always expand! Oh, and definitely make sure to close your Warehouse doors, you know… just in case.\n",
+    "commentcount": 6,
+    "tags": [
+     "workshop",
+     "mod_reviewed",
+     "ModAct_848946987_1630424665_0"
+    ],
+    "language": 0,
+    "hidden": 0,
+    "forum_topic_id": "3035977540368147628",
+    "event_gid": "2942527343061255918",
+    "voteupcount": 190,
+    "votedowncount": 2,
+    "ban_check_result": 0,
+    "banned": 0
+   },
+   "published": 1,
+   "hidden": 0,
+   "rtime32_visibility_start": 0,
+   "rtime32_visibility_end": 0,
+   "broadcaster_accountid": 0,
+   "follower_count": 0,
+   "ignore_count": 0,
+   "forum_topic_id": "3035977540368147628",
+   "rtime32_last_modified": 1774255207,
+   "news_post_gid": "0",
+   "rtime_mod_reviewed": 1630424665,
+   "featured_app_tagid": 0,
+   "referenced_appids": [],
+   "build_id": 0,
+   "build_branch": "",
+   "unlisted": 0,
+   "rtime_created": 0,
+   "votes_up": 190,
+   "votes_down": 2,
+   "comment_type": "ForumTopic",
+   "gidfeature": "1628537372818270260",
+   "gidfeature2": "3035977540368147628",
+   "clan_steamid_original": "103582791465284088"
+  }
+ ],
+ "success": 1
+}

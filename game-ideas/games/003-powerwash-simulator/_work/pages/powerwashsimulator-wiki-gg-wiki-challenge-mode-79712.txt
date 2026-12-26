@@ -1,0 +1,98 @@
+ADDRESS: https://powerwashsimulator.wiki.gg/wiki/Challenge_Mode
+READ ON: 2026-12-25
+
+# Challenge Mode - Official PowerWash Simulator Wiki
+
+From PowerWash Simulator Wiki
+
+Jump to navigation Jump to search
+
+"Wash against the clock or a water limit. Beat your best results!"
+
+In the Challenge Mode of PowerWash Simulator, there are time challenges and water challenges. In a Water Challenge, you have to use the least amount of water you possibly can to achieve 100% on a level. In a Time Challenge, you need to clean the object in the level within a set time limit. Co-op is unavailable for this mode.
+
+## Contents
+- 1 Water Challenge
+- 1.1 Vehicles
+- 1.2 Locations
+- 2 Time Challenge
+- 2.1 Vehicles
+- 2.2 Locations
+- 3 Achievements
+- 4 Gallery
+- 5 History
+
+## Water Challenge
+
+Try to clean vehicles and locations while saving as much water as possible.
+
+### Vehicles
+| Jobs | Gold | Silver | Bronze
+| Clean The Van | 15,00L | 20,00L | 25,00L
+| Clean The Dirt Bike | 4,00L | 5,00L | 7,50L
+| Clean The Golf Cart | 4,25L | 5,00L | 6,00L
+| Clean The Motorbike and Sidecar | 15,00L | 17,00L | 20,00L
+| Clean The Vintage Car | 15,50L | 17,00L | 18,50L
+| Clean The Fire Truck | 24,00L | 27,00L | 32,00L
+| Clean The Stunt Plane | 35,00L | 37,50L | 40,00L
+
+### Locations
+| Jobs | Gold | Silver | Bronze
+| Clean The Back Garden | 80,00L | 95,00L | 110,00L
+| Clean The Bungalow | 95,00L | 105,00L | 115,00L
+
+## Time Challenge
+
+Try to clean vehicles and locations as fast as you can.
+
+### Vehicles
+| Jobs | Gold | Silver | Bronze
+| Clean The Van | 3:00.00 | 5:00.00 | 10:00.00
+| Clean The Dirt Bike | 1:10.00 | 1:20.00 | 1:30.00
+| Clean The Golf Cart | 1:45.00 | 2:00.00 | 2:30.00
+| Clean The Motorbike and Sidecar | 3:15.00 | 3:40.00 | 4:15.00
+| Clean The Vintage Car | 6:30.00 | 7:30.00 | 8:30.00
+| Clean The Fire Truck | 10:00.00 | 11:00.00 | 13:00.00
+| Clean The Stunt Plane | 9:45.00 | 10:45.00 | 12:30.00
+
+### Locations
+| Jobs | Gold | Silver | Bronze
+| Clean The Back Garden | 25:00.00 | 30:00.00 | 35:00.00
+| Clean The Bungalow | 25:00.00 | 30:00.00 | 35:00.00
+
+## Achievements
+| | Going for Gold — 20 Get one gold medal in Challenge Mode
+| | Gold Standard — 50 Get five gold medals in Challenge Mode
+
+The Gold Standard Achievement can be earned with any mix of Water and Time Challenges.
+
+## Gallery
+
+2 Locations available in Challenge Mode.
+
+7 Vehicles available in Challenge Mode.
+
+Going for Gold Achievement.
+
+Going for Gold Achievement.
+
+Gold Standard Achievement.
+
+Gold Standard Achievement.
+
+## History
+- 0.4: Challenge Mode added for the Van.
+- 0.4.1: Fixed previously-equipped washer not being remembered in Career Mode when Challenge/Special is played.
+- 0.5: Dirt Bike and Back Garden added to Challenge Mode.
+- 0.6: Golf Cart and Bungalow added to Challenge Mode.
+- 0.7: Motorbike and Sidecar added to Challenge Mode.
+- 0.8: Vintage Car added to Challenge Mode.
+- 1.0: Stunt Plane and Fire Truck added to Challenge Mode. Achievements added.
+
+Retrieved from "https://powerwashsimulator.wiki.gg/wiki/Challenge_Mode?oldid=5191"
+
+Categories:
+- Pages with broken file links
+- Challenge Mode
+- PowerWash Simulator Wiki
+- Game Modes

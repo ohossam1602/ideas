@@ -1,0 +1,529 @@
+ADDRESS: https://steamcommunity.com/sharedfiles/filedetails/?id=3406587565
+READ ON: 2026-12-25
+
+# Steam Community :: Guide :: Supermarket Simulator - Tips & Tricks
+
+Store Page
+
+Supermarket Simulator
+
+All Discussions Screenshots Artwork Broadcasts Videos News Guides Reviews
+
+### Supermarket Simulator
+
+Store Page
+
+Supermarket Simulator > Guides > GrumpLump's Guides
+
+This item has been removed from the community because it violates Steam Community & Content Guidelines. It is only visible to you. If you believe your item has been removed by mistake, please contact Steam Support.
+
+This item is incompatible with Supermarket Simulator. Please see the instructions page for reasons why this item might not work within Supermarket Simulator.
+
+373 ratings
+
+Supermarket Simulator - Tips & Tricks
+
+By GrumpLump
+
+This is just a basic guide that goes over some ways to max out profit and just a few ideas I learned throughout my playtime (not that I'm even close to done, lol.) It's not gonna tell you how to organize your store (It's mostly preference anyway) or anything like that, but it is gonna go over prices, what you might want to stock extra of, and things of that nature. Updated for 0.6.
+
+6
+
+3
+
+3
+
+2
+
+2
+
+2
+
+2
+
+1
+
+13
+
+12
+
+11
+
+6
+
+4
+
+4
+
+3
+
+2
+
+2
+
+2
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+66
+
+Award
+
+Favorite
+
+Favorited
+
+Unfavorite
+
+Share
+
+This item has been added to your Favorites.
+
+Created by
+
+GrumpLump
+Offline
+
+Category: Gameplay Basics, Walkthroughs
+
+Languages: English
+
+Posted
+
+Updated
+
+14 Jan, 2025 @ 6:57pm
+
+1 Jan @ 3:31pm
+| 33,320 | Unique Visitors
+| 302 | Current Favorites
+
+Guide Index
+
+Overview
+
+Introduction
+
+Stocking & Ordering
+
+Pricing
+
+Wholesales & Online Orders
+
+Employees
+
+Expansion & Customers
+
+Shoplifting
+
+Miscellaneous
+
+Obligatory Thank You Section
+
+Comments
+
+Introduction
+
+So, you saw all those big grocery chains like Walmart, or Amazon (wtf) and were like :
+
+Why can't I HAVE THAT?!?
+
+Well, now you can! Even without all the downsides, like people...
+
+uh... anyway
+
+Overview
+
+Supermarket Simulator starts as a small business, but it rapidly grows from a 4m x 4m store to a 96m x 96m shopping space. That's 9,212 meters squared, or 99,201 sq ft.
+
+this is what I get for living in the USA I guess...
+
+You are the cashier too, at first. Start as the person who orders, stocks, prices, and sells products, and then amass an army to help you SUPERMARKET.
+
+Store Points (SP)
+
+This is probably the single most important mechanic to understand when it comes to progressing your store. It's basically EXP, with a set amount needed for each level. You can get SP by doing pretty much anything: checking out, cleaning, ordering items, hiring people, and unlocking licenses all increase SP. If you don't maintain your store, SP will decrease from unhappy customers or an unclean environment. Leveling up is how you unlock more products, space, etc.
+
+...wow game has unlocks, so surprising...
+
+Stocking & Ordering
+
+sweet, sweet... mo- POWDERED SUGAR
+
+Stocking Tips
+
+It's always a good idea to keep extra stock. I know, like duh, but regardless it's a good idea to keep at least 2 boxes in stock once you get your store going. Initially, it's not that important since you will start with such a small inventory, but by the time you're able to get basic storage (minus racks) it should be a priority.
+
+The placement of items do not matter when it comes to customer engagement. A customer that buys 2 things will buy those 2 things regardless of where in the store those things are, so the only real benefit of organizing is possibly speeding up the shopping experience depending on what the customer was going to buy. However, since there's no way to know who will buy what, it's purely personal preference. So, CuStOmIzE tO yEr HeArT's DeSiReEEe.
+
+Certain items are in larger demand than others. From personal experience, items that only fit on a rack slot once (Toilet paper, Jaja cleaner, potatoes, chicken, etc) are more valued by your suckers....or uh, customers. Other items, like essentials, are also more frequently purchased. Reserve more shelf and storage space for these items to prevent running out during the day - at least 4 boxes worth. It's trial and error.
+
+Just like how some items have greater demand, others have lesser demand. Again, from personal experience, candy, cake mix, and other non-essentials are purchased less by customers. It doesn't mean you should not have those things; you just need to give more shelf/storage space for larger demand items.
+
+Ordering Tips
+
+Always have at least one shelf dedicated to each unlocked item if possible. At the very beginning, it's pretty difficult to do this because you simply don't have enough money to buy everything you want, but it should be easy soon enough.
+
+well actually there is a way to do this but honestly it's a hell of a time sink... more on that lat- OOH IS THAT POWDERED SUGAR?
+
+Remember to order after you (or your stockers) have finished refilling shelves. This is just to make sure you don't buy unnecessary inventory, which is especially important in the early game when money is tight.
+
+Buying things at lower prices isn't all that important. Every time the price changes, it tends to not be by a significant amount. Honestly, if your prices are set well (we'll talk abt this in the pricing section) the minor differences in price don't factor into ordering much. At the very early game, it might be a bit more important when you have to pick and choose what you can stock but having a consistent inventory as soon as possible is what matters.
+
+Shipping costs are very minor in this game, so don't be afraid to buy things in separate chunks if that's easier for you, because by the time the store is established the shipping costs have already become fairly trivial.
+
+Speaking of, here's the shipping costs. It's based on how many items bought:
+
+# of items
+
+Cost
+
+1 - 3
+
+$2
+
+4 - 6
+
+$4
+
+7+
+
+$8
+
+You can only order a maximum of 50 items at a time. This won't be an issue for a while, but when it comes into play it's really a minor inconvenience more than anything else.
+
+Ordering painted furniture is more expensive than regular furniture, but only by $10-$25, depending on the item. So, it's up to you if those chartreuse fridges are worth it, but honestly I think the base white is pretty nice. Also, in the case of fridges, the color is only on the side, so you wouldn't even see it depending on how the store was laid out.
+
+You can only order until 9 PM (21:00). Afterwards, whatever's in your cart will have to wait until tomorrow. Don't worry though, the cart does not reset between days.
+
+...except for that thing that I said we would tal- ooooh HEY is that 10x?
+
+Pricing
+
+sweet sweet mon- wait, no one cut me off that time, I wonder if- POWDERED SUGAAAAAR
+
+General Tips
+
+The market price is the MINIMUM the price should be set at. Really, there is no minimum, but if you don't wanna go broke, the market price should be treated as a minimum rather than a maximum.
+
+This game features sales now! It's a separate feature in the pricing menu, labeled "discount" in red. It even shows you the final price so you don't have to do any of that SCARY math! Neat. Now, while this needs more testing, even a 1% discount seems to increase the amount of customers who buy that particular item by a significant amount. For example, while running a secondary save with a 1% discount on salt, I literally couldn't keep up. Bruh.
+
+So, if even a low discount has the potential to drastically increase sales, we should do it for every item, right? Uh... Hold on there pardner! Would you like to know what happens when you put every item on a 1% discount?
+
+Well guess what... it does absolutely nothing! But, I hear you shriek from a cave probably: "why tho?" Well, my best guess is that the game uses a priority system that puts the on-sale item on top. When everything has the same priority, it's just a normal day in a dying wholesale store because everything is onli- *HACK* *HACK* *COUGH*
+
+I think they know the business is failing... AAAAAAAAAA
+
+If the price is too high, people will only buy a few items at most. This leads to a massive loss in profits so it is better to set the prices somewhat higher but not to the point of gouging. If you consistently run low on stock (but not out) by the end of each day that's a good indicator that you're adequately meeting the demand without being greedy.
+
+Now, please don't misunderstand me here, because it's important to understand that the customer will still attempt to grab the item, they will just fail due to its price being too high. But, that still counts as one of the items that the customer would have purchased had that not been the case. I know it's kinda confusing.
+
+The Method
+
+Previously, this guide mentioned some weird nonsense about setting the price to be 19 cents above market value ( probably that godforsaken Wii Fit trainer who cameo-ed at the end of the 1% discount video [o ] [o ] ) I have since concluded that the below method is just as easy and, you know....... actually makes more sense.
+
+Setting each item to a 10 - 15% uptick in market value (depending on preference) should guarantee maximum profits. If you happen to have an item that you overstocked, selling at a 1% discount should nip that problem in the bud, though again, it needs more testing. Some people will inevitably complain, but the extremely minor decrease in SP from the occasional cheapskate is much less important than the money you'll make from most of those suckers.
+
+I personally set each item to 10% markup simply because it's easier for me to do the mental math (oh no decimal point ScARy) but everyone is not me and math is pain. Luckily, you can just multiply the market price by 1.10 - 1.15 to find the value you want. There are also many mods available that do this sort of thing automatically, as well as add many other helpful features. Find what works for you!
+
+Wholesales & Online Orders
+
+Pop-up Offers
+
+Man, we really are a dying store, huh? What am I gonna do with all this POWDEREDDDDDD....cocoa?
+
+Occasionally, an offer will pop-up (oh wow what a surprise) and then, for the low, low price of your SSN, you can have a lifetime supply of-
+
+wait, that isn't right...
+
+What you actually get is an offer to sell a bunch of ♥♥♥♥ in bulk at a discount. Now, to most people who happen to have a functioning neocortex, you may think that selling things in bulk and at discount is a bad idea, or will net you at least some kind of loss, right? Uh, no actually.
+
+Since the discount the game applies is still well above the market price, and... you know, MONAH, getting like 10 less cents per item is really not too bad. There's no reason not to take it!
+
+It'S fReE ReAL EsTAte
+
+Online Orders
+
+Every now and then, sometimes you just gotta satisfy everyone else's laziness and do their work for them!
+
+Huh? Be understanding? Empathy? I don't know what that word means.
+
+Anywho, an online order will pop up and then you can either fill it or not. Just get the things and look at your map for that lazy bi- ...I mean customer... and deliver it to them! No reason not to I would say. Not like there's a time limit or anything... You like money? I like money...
+
+OK FINE THERE IS A TIME LIMIT but it's kind of broken. Like many things in life, the timer magically stops at 9:00 PM and carries over to the next day. If Squidward ever taught me anything, it's that beauty sleep is important. Very important.
+
+Oh, and you can just ignore them at no consequence if you want lol
+
+UNHOLY DEMONS
+I'm...I'm sorry wha-
+
+As of version 1.17, one of the delivery orders is borked. If you happen to have a delivery where the destination happens to behind the store, please... do not panic. You have just encountered an ethereal entity not bound by the rules of time and space of which we hold dear. This entity is unreachable and the delivery cannot be completed. Our only recourse, in order to avoid the wrath of this Lovecraftian demon, is to wait for the timer to expire, save, and then reload.
+
+If you do not reload, the demon shall invoke its wrath and lag your game into the ground. Or just cancel the order I guess.
+
+Employees
+
+I don't wanna talk, for fear o- POWDERED SUGARRRRRR
+
+General Tips
+
+Hiring multiple cashiers (Steves) is not necessary if you are willing to wait. Once a customer enters a store, they can only leave by purchasing the items they have. It doesn't matter if they complain, because the AI can't actually leave without purchasing something.
+
+Early on, the self-checkout (SCO) is not worth it because it's just too expensive. The first person you are likely to hire is the cashier, who costs $100 upfront and has a daily wage of $80, which is much more manageable than $900.
+
+Later on, the self-checkout is definitely worth it. I was once a FOOL who didn't understand the wonderful SCO (Thank you StarsAndBars!). For a one time fee, you can get a cashier that at most takes 10 days to repay itself, saves a ton of space, and the only downside is that it occasionally breaks down and you need to come over and manually checkout the customer which takes like 10-15 seconds. That sounds kinda bad until you realize that by now you have stockers to do most of the work for you.
+
+Hiring a customer helper is - as of the latest update - maybe helpful? It depends on your play style honestly. All they do is weigh items for customers (bc for some reason they can't just do it themselves >:/ ) and fix the SCO when it occasionally breaks. By the time you got stockers and SCOs doing everything for you, I think that weighing things and fixing SCOs manually is more than enough for me to do, but if you're more the cashier-type for example, then you should probably just bite the bullet.
+
+...mmmm gunpowder tasty...
+
+You can customize your stockers (Pauls) by changing individual settings. You could make one stocker only refill shelves and another refill racks, for example. Other settings, like not having your stockers pick up boxes, are useful if you want to be able to move things easily (more on this in the Misc. section) It's also important to note that stockers can grab boxes from vehicles.
+
+If you are rearranging items, it is a good idea to turn off your stockers first. They will make the task of sorting much harder because the item will be refilled before you're done, and then they will throw out the empty box (if they have one) which will make it nearly impossible for you to put the items back where you want them (more on this later). Just make sure to turn them back on before the day starts!
+
+Your stockers will not actually start filling shelves until they are 75% full or less. In addition, they occasionally get stuck with a box in their hands and are all like "I cAn'T pUt tHe BoX AnYwHeRe; StOrAgE iS fUlL." Just free up space either on racks or shelves to fix the problem.
+
+You can click on your sla- I mean employees, to boost them. It costs $3 for a boost. This can help stave off the need for another stocker, but only as a temporary solution. Eventually, the store will become large enough that multiple stockers are needed, because a boosted stocker is still worse than 2 unboosted ones.
+
+Who to Hire (And When)
+
+Generally, the first person you'll hire is a cashier. They have an upfront cost that goes up the more you hire, but the daily wage will stay the same. You might ask: "why hire somebody if I can check out myself? I'm cheeeeeap." Well, it's simple:
+
+They don't ever make a mistake.
+
+I mean its not that you can't still cashier yourself it's just that getting an employee will really speed up the process and you can stock until you get another checkout but like you can wait until the stocker and just D.I.Y. until then it's yer life not mine ok byeeeeeeee....
+
+The second (and more important) hire is the stocker. See, if a customer is waiting for a checkout to open up, it doesn't matter much to have only one cashier because there's nothing the NPC can do to leave once they've picked up something except purchase it. So, having NPCs complaining about full checkouts is actually a non-issue since they don't affect future customers coming in. On the other hand, empty shelves result in less products being purchased that otherwise would have had the item been on the shelf instead of in storage.
+
+After a while, you will have gained enough money to purchase a self-checkout (SCO) machine. The SCO is supposed to replace the cashier with a one time fee instead of a daily wage, so it pays for itself soon enough. The caaaaaatch, you may ask??? It breaks on occasion. You just have to go over and fix it, and the customer helper is supposed to do it for you, but they defeat the purpose of the SCO if you ask me.
+
+As stated previously, depending on play style, you might want the customer helper. Starting from the early game, you'll be able to get the helper before the two big hires (the cashier and the stocker) but I honestly don't think it's worth it simply because the customers will just sit there and wait at the scale just like they do at the checkouts. In addition, I've noticed that weighing items seems to be the last thing the customers do before going to checkout.
+
+You may have wondered why I didn't mention janitors: I don't think you need them. Like, there's no reason you can't have them, but if the store is, at most, half dirty by the end of the day, and you need almost full dirt for SP to go down by even a bit, then what's the point doob?
+
+...hmm support community........or make $MAHNEE$.....andbythatImean POWDERRREDD-
+
+Expansion & Customers
+
+SUGARRRRRRR.....and by that I mean cocai-
+
+Customer Tips
+
+The most important thing to understand is that the amount of customers depends mainly on the size of your store. I've done some testing, and it looks like SP level also factors into customer count, as well as a random number function.
+
+If a customer has not finished checkout, you will lose profit by ending the day early. So, make sure every customer has left the store before hitting enter to end the day.
+
+Customers will not look for other products until they are unlocked. When purchasing a license, make sure you have ample funds so you can immediately purchase the unlocked items. This helps minimize the amount of missed items until you have time to build up stock.
+
+Leaving a customer waiting at the checkout is actually totally fine. It doesn't decrease SP, the customer doesn't leave, and it doesn't change the amount of future customers that enter the store. The only real issue, potentially, is that the day will take a bit longer since you have to wait for everyone to checkout before closing.
+
+The customer will also stand there like a dingus at the scale, and that's also ok! The same rules apply here as for the checkout. These people are the most patient potatoes I've ever seen.
+
+No wonder I like this game so much... it's so unrealistic...
+
+Expansion Tips
+
+The second most important thing is knowing the different expansion options. The "growth" section of the computer is what increases your store size and number of customers. The "storage" option, which is initially locked behind an $800 paywall, is just extra space to place things in that weird room you probably saw at the beginning of the game and were like "wut is thaaaaat?"
+
+Side note: I may have totally forgotten that the storage section literally says "storage" above it.
+...so smarrrrrrrrrrrrt...
+
+Eventually, the locked door will open into the storage area, connecting the 2 areas.
+
+Vehicles
+
+As of update 0.8, there are vehicles! They're overpriced, have low capacity, and now you have to worry about things like gas! BUT WAIT! There's more!
+
+...there's not actually. But, if you ask me, the final vehicle (The Truck) is actually quite useful. You can use it to haul multiple layers of boxes back and forth from the various wholesale stores around the map. Also I would like to politely remind everyone that those stores are LITERALLY HALF OFF from ordering on the PC so you are an IDIOT FOR NOT DOING THIS AN-
+
+Huh? Preferences? Having a life? No, still don't know what that means...
+
+Shoplifting
+
+Don't you DARE take my POWDERED SUGAAAAAR
+
+Shoplifting (Prevention) Tips
+
+Shoplifters can be disabled in the settings menu at any time. Remember: The best way to stop shoplifting is to magically disable it entirely!
+
+The main way to deal with shoplifters is to swing them with a bat. (bruh) Just don't hit the regular shoppers with your bat because....for no reason I could possibly understand....random people do not enjoy being SHLAAPED with a bat.
+
+Hitting a customer seems to be currently broken. After they get hit, they are locked in a panicked state and cannot complete the checkout normally, which will hold up the other customers in line. Be warned!
+
+You need to use a crate to pick up the recovered items after dealing with the shoplifter. I guess using your hands is just impossibuhhhhh.
+
+You can hire security guards and install antennas to deter criminals. After some testing, I've realized that the antenna is 100% required for the guard to work, so remember that they are a package deal! Anyway, here's a photo of the antenna setup:
+
+Note: Only one antenna is pictured here.
+
+Cameras also exist and work with the guard instead of the antenna. The general idea that I've learned is that security features are mix-and-match. Either you can have the guard + antenna (in which case the guard sacks the shoplifter as soon as they leave) or you can have the guard + camera combo, and in that case the guard will SHLAAPAH the thief while they are stealing something, and then put the items back.
+
+The camera isn't totally useless like I thought at first! yay!
+
+In the case of the camera, it'll only detect thieves where it happens to be aiming. It has a swivel, but it's manual, so multiple cameras are potentially needed to protect the store. Given this, the antenna + guard strat is much more cost effective since you will only ever need one antenna and can have, at most, 2 guards.
+
+Oh.... nevermind...
+
+The cameras also put a symbol over the thief when spotted. This can be kinda useful for identifying thieves if you don't have a guard yet, but honestly I can't think of many situations where I wouldn't just go with the antenna guard combo. Especially since you'll just hire the guard later anyway....unless you wanna be some one-man SWAT team or somethin' idk
+
+Oh.... oh I thought... I thou- nevermind.....
+
+Occasionally, the guard gets stuck with an item that he can't put back on the shelf because a stocker already beat him to it (DAMN YOU PAULS!). Just grab whatever's in the way with your crate and he'll put his items back like normal. You can also just transfer from his crate to yours. Neat!
+
+You can tell the shoplifters apart by the lack of a paper bag. When they walk out of the store, the shoplifter doesn't use a bag. Of course, you have to be careful because customers entering the store also don't have bags, but they pull one out of their ass as soon as they go to grab items. The shoplifters have more obvious tells, but this is useful when there's a large influx of customers and it's difficult to see what's happening. It's also useful to make sure your muscle (Frank) is doing his thing.
+
+Miscellaneous
+
+Moving shelves while a customer is using it may break the customer and prevent them from checking out. They will just hover where the shelf was until the end of the day. The only way to get rid of them is to start a new day. This seems to happen much less as of 0.4.1, but just in case, don't move shelves while customers are using them.
+
+One paint bucket is equal to 8 walls. That's it. It's preeeeeeeetty simple.
+
+In case you were curious, the total cost to fully SUPERMARKET your supermarket is a little over $1.6 million. dats a lotta monnnieeeeees
+
+Bills increase by the number of appliances you have, and by the length of time you keep the lights on. If you keep the lights on 24/7, bills will be $$$, but if the store's lights go on at an appropriate time, you will save a significant amount of money. In fact, the lights in the store might not need to go on at all, since the customers apparently use sonar.
+
+For some reason, the last thing the customers do before checking out is use the scale. You know, if they bought anything that needs it. ....what? that was obvious? ok.
+
+You know what isn't obvious? You need to put in the code for the individual item when you're using the scale. The whole screen is totally useless to you. ....what? that was also obvious? I just didn't notice because I can't read tutorials? ok.
+
+You can't know in advance where items go before unlocking licences so I will list what goes where right here.
+- Ice cream - Freezer
+- Pizza of any type - Freezer
+- Veggie mix, potato pops, Green beans - Freezer
+- Chicken (whole), crab sticks, fries - Freezer
+- Soda (single) of any type - Fridge
+- Cheese of any type - Fridge
+- Fess and BK brand Beer Blonde Ale (single) - Fridge
+- Teochew brand Beer Lager (single)- Fridge
+- Bottled Water of any type - Fridge
+- Eggs of any type - Fridge
+- Juice or Milk (single) of any type - Fridge
+- Yogurt of any type - Fridge
+- Butter, houmus - Fridge
+- Fish of any type (including shellfish) - Fridge
+- Moussaka, lasagne - Fridge
+- Steak, Veal, Beef, Ham (+ variants), Proscuito, Chicken (Leg) - Fridge
+- Any non-branded food - Stall
+- All other items - Shelf
+
+You need a box (or a crate) to move items around. Different items fit in different sized boxes, and will not fit in boxes of the wrong size. The crate is supposed to fix this, but a shelf's worth of some items will not fit in the crate, so keeping boxes to move things around can be very useful. You are now allowed to scream.
+
+The day won't start until you open the store, so make sure to get everything ready before customers come in. In addition, closing in the middle of the day will still advance time so there is no practical benefit unless you are in omega panic mode or something.
+
+You don't actually get penalized for a dirty store until the dirt meter is nearly full. Personally, I just clean everything at the start or the end of the day because the meter is, at most, half full by then. I have seen people talk about being swarmed with trash and needing a billion janitors, and I fully admit I haven't gotten all of the unlocks (because, you know.... guide) but I have gotten to at least lv 50 on my primary save and I still don't need a janitor.
+
+But by all means, become a janitor for an advanced, profit-driven space corporation who somehow miraculously is also the only survivor in a terrible crash despite suffering a horrible concussion from a piece of metal that should have REALLY killed yo-
+
+Huh? oh. Heh. wrong game.
+
+Loans are totally unnecessary and ultimately a long-term problem. To be honest, I play most games without loans because ADULTING SUCKS in general, and usually it's just not worth it for that really short term gain. It's almost like you end up paying outrageous amounts of money in interest or something!
+
+You can sell any furniture you don't want for 50% of its sale price. Just pack it up with "C" and sell with "F"!
+
+Hold "LShift" to sprint! Also, you don't seem to have any sprint limit. You'd think with that kind of superpower you'd be doing something else with your life, but idk man I guess you always dreamed of SUPERMARKETING
+
+You can't move with the map on-screen. "Why?" I hear you waaaail like a banshee, or perhaps even a siren calling me to a __w a t e r y___a b y s s__?
+
+idk man I just work here / own the entire building. Why would I know things?
+
+A full day from opening to close lasts about 7 minutes. Each hour is about 32 seconds. Don't ask me why; I timed it OK?
+
+I'm sANe I sWeAr HaAHAhaHAHAhaHahhaa
+
+Obligatory Thank You Section
+
+I hope you enjoyed this guide! Here's my Obligatory Thank You Section (TM) to show my appreciation. So uh...........
+
+thanks.
+
+ok you can leave now.
+
+Why haven't you left yet? JUST ♥♥♥♥ O-
+
+54 Comments
+
+< >
+
+GeLiNi89
+
+7 Sep @ 12:21pm
+
+this guide is AMAZING.
+a bit dark humor, but i like it. it was fun to read.(naw english is not my first language, so i forgot the past term for reading, ok!?)
+
+thank you. greetings from germany.
+no not sax-anholt. the people there are crazy people today....
+
+Harag
+
+30 Jul @ 8:07am
+
+Great guide, thanks for this. looking at picking this up at some point. One thing I noticed from some lets plays I've watched is the clock speed - it feels way too fast at 32s per hour, is there anyway of slowing this down? Mod perhaps?
+
+miniman
+
+24 Jul @ 4:49pm
+
+Loans I would say are good if you are in a state were you are making enough money to get the stock you need but not enough money to advance further. Now this problem would not be a one day problem it would be the same thing for many days, so the loan giving you money to advance and hopefully giving you enough money to still have money after buying stock.
+
+BleuumScarlett
+
+28 Jun @ 7:10am
+
+thank you for the guide, but the jokes throughout were particularly annoying. I'm looking for info, not a standup comedy shtick...
+
+r6brendan
+
+4 Jun @ 11:34am
+
+Hello, when I click on a shelf or anything else to move it, my mouse wheel doesn't work. How can I fix this problem?
+
+Monty
+
+7 Mar @ 7:52pm
+
+I enjoyed this guide very much, it was fun to read and educational!
+
+dragons_shaolon1997
+
+7 Mar @ 2:32pm
+
+DLC購入してインストールしたところ動作をしなくなりましたosが入っているドライブかまたは容量が小さいドライブだと起動できました詳しく調べてないため原因は不明です かなり遊んでいるため返品は希望してません
+
+Pitatte
+
+8 Feb @ 9:56am
+
+Thank you!
+
+socawi4002
+
+5 Feb @ 3:41pm
+
+Thanks you so much!!!! This is really helpfull.......... (help-)
+
+ClassyHippy
+
+29 Jan @ 11:23am
+
+I just want to be able to change the color of my shelves again, I'm trying to stay with my theme ):
+
+< >
+
+Share to your Steam activity feed
+
+You need to sign in or create an account to do that.
+
+Sign In Create an Account Cancel

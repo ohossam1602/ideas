@@ -1,0 +1,265 @@
+ADDRESS: https://steamcommunity.com/sharedfiles/filedetails/?id=2291900815
+READ ON: 2026-12-25
+
+# Steam Community :: Guide :: Squad Commands (Extended)
+
+Store Page
+
+Firefighting Simulator - The Squad
+
+All Discussions Screenshots Artwork Broadcasts Videos News Guides Reviews
+
+### Firefighting Simulator - The Squad
+
+Store Page
+
+Firefighting Simulator - The Squad > Guides > MandalaManfred's Guides
+
+This item has been removed from the community because it violates Steam Community & Content Guidelines. It is only visible to you. If you believe your item has been removed by mistake, please contact Steam Support.
+
+This item is incompatible with Firefighting Simulator - The Squad. Please see the instructions page for reasons why this item might not work within Firefighting Simulator - The Squad.
+
+70 ratings
+
+Squad Commands (Extended)
+
+By MandalaManfred
+
+This guide will help you to get a better understanding of the possiblities to control and coordinate your AI squad members in Firefighting Simulator - The Squad. The knowledge to control the AI properly will grant you a gameplay advantage in both single player or co-op sessions with AI squad members.
+
+9
+
+2
+
+2
+
+1
+
+1
+
+15
+
+Award
+
+Favorite
+
+Favorited
+
+Unfavorite
+
+Share
+
+This item has been added to your Favorites.
+
+Created by
+
+MandalaManfred
+Offline
+
+Category: Characters, Co-op, Gameplay Basics
+
+Languages: English
+
+Posted
+
+Updated
+
+19 Nov, 2020 @ 5:22am
+
+21 Nov, 2020 @ 11:13am
+| 6,833 | Unique Visitors
+| 44 | Current Favorites
+
+Guide Index
+
+Overview
+
+Why I should control the AI properly?
+
+Standard Keys (Keyboard & Mouse)
+
+Different Cursors
+
+Using the AI with the standard cursor
+
+Using the AI with the interaction cursor
+
+Using the AI with the command wheel
+
+Things the AI can‘t do (at the moment)
+
+Comments
+
+Why I should control the AI properly?
+
+This guide will help you to get a better understanding of the possiblities to control and coordinate your AI squad members in Firefighting Simulator - The Squad. The knowledge to control the AI properly will grant you a gameplay advantage in both single player or co-op sessions with AI squad members.
+
+Standard Keys (Keyboard & Mouse)
+
+Usage
+
+Key
+
+Command AI 1 (if available)
+
+1
+
+Command AI 2 (if available)
+
+2
+
+Command AI 3 (if available)
+
+3
+
+Open Command Wheel
+
+Space Bar (HOLD to keep it open)
+
+Next AI (While Wheel is open)
+
+Mouse Wheel Up
+
+Previous AI (While Wheel is open)
+
+Mouse Wheel Up
+
+Different Cursors
+
+Standard cursor
+
+Interaction cursor
+The interaction cursor appears when hovering over interactive elements (e.g. doors, windows, tools…), which could be used by yourself or the AI
+
+Using the AI with the standard cursor
+
+Moving AI around:
+Hitting the „Command AI Number“, while looking on the Ground, makes the AI with the clicked number moving to the spot where the cursor is.
+
+Let the AI follow you:
+Holding the „Command AI Number“ for 3 seconds, makes the AI with the pressed number following you.
+
+Let the AI stop following you:
+Holding the „Command AI Number“ for 3 seconds again, makes the AI with the pressed number stop following you.
+
+Using the AI with the interaction cursor
+
+Let the AI open/crush locked and unlocked doors and windows:
+Aim on the Marker of the Door or Window you wanna open/crush and hit the „Command AI Number“ of the AI you want to open/crush the Door or Window. The AI will stop whatever it does, get the next necessary tool (and drop other tools) and proceed with the new task. It will not follow you after that automatically.
+
+Let the AI pick up tools, extinguishers or waterhoses:
+Aim on the Marker of the Tools, Extinguishers or Waterhoses and hit the „Command AI Number“ of the AI you want to use it. The AI will not follow you after that automatically, but the AI will start quenching fire if its in sight and it has a waterhose equipped.
+
+Let the AI rescue victims:
+Aim on the Marker of the Victim and hit the „Command AI Number“ of he AI, who should do that. The AI will stop whatever it does, get to the victim (drop other tools) and automatically start the rescue. After rescuing the victim the AI will comeback to the spot and pick up the dropped tools.
+
+Let the AI disconnect electricity:
+Aim on the Marker of the Fusebox and hit the „Command AI Number“ of he AI, who should do that. The AI will stop whatever it does, get to the fusebox (drop other tools) and automatically start disconnecting.
+
+Using the AI with the command wheel
+
+In general the usage of the Command Wheel is easy - open it by holding the spacebar. While holding it, hit a "Command AI" number button, of the AI you wanna control. You will notice the color of the Command Wheel changes to the color of the choosen AI. So the color indicates which AI you control. Then move the cursor in direction to the task the AI should do. Following there is a list, telling you the tasks, that could be done by AI.
+
+Let the AI set up attack lines / pick the next attack line (if available) and follow you:
+Open Command Wheel, hit the „Command AI Number“ of the AI you want to execute the task and select the respektive task by moving the mouse onto the nozzle icon (in the hose quarter) on the wheel. The AI will grab the next available attack line (if no attack line is available it will set up one), follow you and automatically start quenching fire if its in sight.
+
+Let the AI pick the next extinguisher (if available) and follow you:
+Open Command Wheel, hit the „Command AI Number“ of the AI you want to execute the task and select the respektive task by moving the mouse onto the extinguisher icon (in the hose quarter - right) on the wheel. The AI will grab the next available extinguisher, follow you. At the moment the AI is not able to extinguish fires with the extinguisher. They only can carry one for you.
+
+Let the AI pick the next ax (if available) and follow you:
+Open Command Wheel, hit the „Command AI Number“ of the AI you want to execute the task and select the respektive task by moving the mouse onto the ax icon (in the tool quarter - left) on the wheel. The AI will grab the next available ax and follow you.
+
+Let the AI pick the next pry tool (if available) and follow you:
+Open Command Wheel, hit the „Command AI Number“ of the AI you want to execute the task and select the respektive task by moving the mouse onto the pry tool icon (in the tool quarter - left) on the wheel. The AI will grab the next available pry tool and follow you.
+
+Let the AI pick the next saw (if available) and follow you:
+Open Command Wheel, hit the „Command AI Number“ of the AI you want to execute the task and select the respektive task by moving the mouse onto the saw icon (in the tool quarter - left) on the wheel. The AI will grab the next available saw and follow you.
+
+Let the AI stop/abort whatever its doing:
+Open Command Wheel, hit the „Command AI Number“ of the AI you want to stop/abort and select the respektive task by moving the mouse onto the hold icon (top) on the wheel. The AI will stop/abort whatever its doing.
+
+Close the Command Wheel whitout choosing a task:
+While the command wheel is open, move the mouse onto the X icon (bottom) on the wheel. The Wheel will close.
+
+Things the AI can‘t do (at the moment)
+- Quench fires with extinguishers
+- Control and/or use ladders or baskets on vehicles
+- Use Nozzles mounted on ladders or baskets on vehicles (when they are not part of the Initial mission set up)
+- Set up supply lines (when they are not initial set)
+
+26 Comments
+
+< >
+
+Andy Martin
+
+19 Dec, 2025 @ 9:11pm
+
+Is there a way to make a fog pattern vs just a straight stream?
+
+camarofreak82
+
+13 May, 2025 @ 3:29pm
+
+someone play whith me please
+
+BNSF_101
+
+1 Sep, 2024 @ 2:30pm
+
+commenting on this below
+
+the game was last updated in 2018, and from what I know its abandoned
+
+Dfsssssssgg
+
+17 Sep, 2023 @ 1:31am
+
+Why cannot set up supply line? It's end of 2023! Why AI cannot use fire extinguishers? It's 2023! Why AI cannot use ladders or baskets? At least quench fire on them, it's 2023!!!!!
+
+WhiteBeard
+
+12 Mar, 2023 @ 8:53pm
+
+how about letting the AI take control of the nozzle on the ladder truck instead of just resetting like mine just did.. cool game, but not being able to tell teh guys what to do at the start eats up alot of time. I cant tell them to clear the structure of victims, look for fuse boxes, etc. they do tear down walls and doors- usually.. so thats nice. and they can set up attack lines, so thats good too.
+Love the game overall, just little tweaks would save time and lives, imo. and ya not every fire has victims in it, guys, come on.
+
+Laysered
+
+24 Sep, 2022 @ 12:30pm
+
+Why can they even grab the extinguishers if they can't use them
+
+Chris
+
+19 Sep, 2022 @ 11:49am
+
+Will setting up Supply line be added as a Command?
+It would make those missions where it is not setup Initially better
+
+scott.davidson7
+
+21 Aug, 2022 @ 12:51am
+
+Any way we can get AI to check floors in multi-storey buildings? Get each one to check a floor while you're doing the 360 ...
+There's not much point getting the AI to disconnect electricity when you have to be so close to the fuse box you can do it yourself. But I don't have time to coord the attack while checking three or four levels.
+
+Snipe
+
+2 Aug, 2022 @ 11:01pm
+
+What about, RMouse + Command AI Number, while pointing at a fire? Assigns equipped firefighter to spray the area selected.
+
+无敌套路整活大师
+
+11 May, 2022 @ 7:27pm
+
+ok
+
+< >
+
+Share to your Steam activity feed
+
+You need to sign in or create an account to do that.
+
+Sign In Create an Account Cancel

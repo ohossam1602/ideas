@@ -1,0 +1,160 @@
+ADDRESS: https://www.pcgamingwiki.com/wiki/Into_the_Flames
+READ ON: 2026-12-25
+
+# Into the Flames
+
+- Page
+- Discussion
+- Read
+- View source
+- View history
+
+# Into the Flames
+
+From PCGamingWiki, the wiki about fixing PC games
+
+This page is a stub: it lacks content and/or basic article components. You can help to expand this page by adding an image or additional information.
+
+Into the Flames
+
+| Developers
+| | Fully Involved Game Studios
+| Release dates
+| Windows | January 10, 2023
+
+| ## Contents; 1 Availability; 2 Game data; 2.1 Configuration file(s) location; 2.2 Save game data location; 2.3 Save game cloud syncing; 3 Video; 4 Input; 5 Audio; 5.1 Localizations; 6 Network; 6.1 Multiplayer types; 7 Other information; 7.1 API; 7.2 Middleware; 8 System requirements; 9 Notes; 10 References
+
+General information
+
+Steam Community Discussions
+
+## Availability
+| Source | DRM | Notes | Keys | OS
+| Steam | | | |
+
+## Game data
+
+### Configuration file(s) location
+| System | Location
+| Windows |
+| Steam Play (Linux) | <SteamLibrary-folder>/steamapps/compatdata/1222300/pfx/[Note 1]
+
+### Save game data location
+| System | Location
+| Windows |
+| Steam Play (Linux) | <SteamLibrary-folder>/steamapps/compatdata/1222300/pfx/[Note 1]
+
+### Save game cloud syncing
+| System | Native | Notes
+| Steam Cloud | |
+
+## Video
+| Graphics feature | State | Notes
+| Widescreen resolution | |
+| Multi-monitor | |
+| Ultra-widescreen | |
+| 4K Ultra HD | |
+| Field of view (FOV) | |
+| Windowed | |
+| Borderless fullscreen windowed | |
+| Anisotropic filtering (AF) | |
+| Anti-aliasing (AA) | |
+| Vertical sync (Vsync) | |
+| 60 FPS and 120+ FPS | |
+| High dynamic range display (HDR) | |
+| Color blind mode | | See the glossary page for potential alternatives.
+
+## Input
+| Keyboard and mouse | State | Notes
+| Remapping | |
+| Mouse sensitivity | |
+| Mouse acceleration | |
+| Mouse input in menus | |
+| Keyboard and mouse prompts | |
+| Mouse Y-axis inversion | |
+| Controller | |
+| Controller support | |
+| Full controller support | |
+| Controller remapping | |
+| Controller sensitivity | |
+| Controller Y-axis inversion | |
+| Controller types | |
+| XInput-compatible controllers | |
+| Xbox button prompts | |
+| Impulse Trigger support | |
+| DirectInput-compatible controllers | |
+| Directinput button prompts | |
+| PlayStation controllers | |
+| PlayStation button prompts | |
+| Motion sensors support | |
+| Light bar support | |
+| Adaptive trigger support | |
+| DualSense haptic feedback support | |
+| Connection modes |
+| Nintendo controllers | |
+| Nintendo button prompts | |
+| Face button layout support | |
+| Motion sensors support | |
+| Connection modes |
+| Other controller(s) | |
+| Peripheral devices support | |
+| Additional button prompts | |
+| Additional information | |
+| Controller hotplugging | |
+| Input prompt override | |
+| Haptic feedback | |
+| Simultaneous controller+KB/M | |
+
+## Audio
+| Audio feature | State | Notes
+| Separate volume controls | |
+| Surround sound | |
+| Subtitles | |
+| Closed captions | |
+| Mute on focus lost | |
+| Royalty free audio | |
+
+### Localizations
+| Language | UI | Audio | Sub | Notes
+| English | | | |
+| Brazilian Portuguese | | | |
+
+## Network
+
+### Multiplayer types
+| Type | Native | Notes
+| LAN play | |
+| Online play | |
+
+## Other information
+
+### API
+| Executable | 32-bit | 64-bit | Notes
+| Windows | | |
+
+### Middleware
+
+No middleware information; you can edit this page to add it.
+
+## System requirements
+| Windows
+| | Minimum
+| Operating system (OS) |
+| Processor (CPU) |
+| System memory (RAM) | 8 GB
+| Storage drive (HDD/SSD) |
+
+## Notes
+- ↑ 1.0 1.1 Notes regarding Steam Play (Linux) data:
+- File/folder structure within this directory reflects the path(s) listed for Windows and/or Steam game data.
+- Use Wine's registry editor to access any Windows registry paths.
+- The app ID (1222300) may differ in some cases.
+- Treat backslashes as forward slashes.
+- See the glossary page for details on Windows data paths.
+
+## References
+
+Categories:
+- Stubs
+- Windows
+- Games

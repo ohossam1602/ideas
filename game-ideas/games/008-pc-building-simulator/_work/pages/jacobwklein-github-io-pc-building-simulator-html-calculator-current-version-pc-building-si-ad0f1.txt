@@ -1,0 +1,15 @@
+ADDRESS: https://jacobwklein.github.io/PC-Building-Simulator/HTML-Calculator/Current-Version/PC-Building-Simulator-HTML-Calculator.html
+READ ON: 2026-12-25
+
+# PC Building Simulator - HTML Calculator v1.15.3 Build 1 - 3DMark Scores, Builds, Upgrades
+
+| 3DMark Score | Build Maker | Build Upgrader | Part Replacer | History & Saves
+| Case | CPU | # | Speed | RAM | # | Type | GPU | Motherboard | Price | Remaining | Score | Watts | Save?
+| CPU | # | Type | GPU | Motherboard | Price | Remaining | Score | Watts
+| CPU | Type | GPU 1 | Type | GPU 2 | Motherboard | Price | Remaining | Watts
+
+# 3DMark Score Calculator History
+| CPU | # | RAM Speed | # | Type | GPU | Price | Score | Watts
+
+# Build Maker Saves
+| Case | CPU | # | Speed | RAM | # | Type | GPU | Motherboard | Price | Remaining | Score | Watts | Comment

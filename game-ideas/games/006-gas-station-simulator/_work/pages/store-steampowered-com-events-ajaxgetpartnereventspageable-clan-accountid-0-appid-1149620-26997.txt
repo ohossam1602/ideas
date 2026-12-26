@@ -1,0 +1,70 @@
+ADDRESS: https://store.steampowered.com/events/ajaxgetpartnereventspageable/?clan_accountid=0&appid=1149620&offset=68&count=1&l=english
+READ ON: 2026-12-25
+
+{
+ "events": [
+  {
+   "gid": "536621842119525391",
+   "clan_steamid": "103582791465284088",
+   "event_name": "New Feature: Station DLC Management",
+   "event_type": 28,
+   "appid": 1149620,
+   "server_address": null,
+   "server_password": null,
+   "rtime32_start_time": 1766081280,
+   "rtime32_end_time": 1766084880,
+   "comment_count": 0,
+   "creator_steamid": "0",
+   "last_update_steamid": "0",
+   "event_notes": "see announcement body",
+   "jsondata": "{\"localized_subtitle\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_summary\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_title_image\":[\"7288167123e920452a046041ba01110a4b064f41.jpg\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_capsule_image\":[\"5c7922081ce471be763684f40a5e57b8cd9626a8.jpg\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"bSaleEnabled\":false,\"sale_show_creator\":false,\"sale_sections\":[],\"sale_browsemore_text\":\"\",\"sale_browsemore_url\":\"\",\"sale_browsemore_color\":\"\",\"sale_browsemore_bgcolor\":\"\",\"localized_sale_header\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_overlay\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_product_banner\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_product_mobile_banner\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_logo\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"sale_font\":\"\",\"sale_background_color\":\"\",\"sale_header_offset\":530,\"referenced_appids\":[],\"bBroadcastEnabled\":false,\"broadcastChatSetting\":\"hide\",\"default_broadcast_title\":\"#Broadcast_default_title_dev\",\"localized_broadcast_title\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_broadcast_left_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_broadcast_right_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"broadcast_whitelist\":[],\"bScheduleEnabled\":false,\"scheduleEntries\":[],\"library_spotlight\":true}",
+   "announcement_body": {
+    "gid": "536621842119525392",
+    "clanid": "35762680",
+    "posterid": "0",
+    "headline": "New Feature: Station DLC Management",
+    "posttime": 1766081308,
+    "updatetime": 1766135686,
+    "body": "[h2]Hey Gas Jockeys ⛽[/h2][p]We’re excited to introduce a long-awaited quality-of-life improvement: [b]Station DLC Management[/b]. This new feature gives you full control over which DLC areas are active at any given moment, letting you tailor the gameplay experience to your current goals and playstyle.[/p][p]From now on, you can [b]enable or disable individual DLC locations[/b] such as the RV Camp, Junkyard, Tidal Wave, or Airstrip directly from the [b]PC Management Tab[/b] using a simple On/Off toggle. This means you no longer have to juggle every mechanic and notification at once. Want to focus purely on your core station or a single expansion? Just switch the others off and play at your own pace.[/p][p]When a DLC section is turned off, its gameplay loop is [b]immediately paused[/b]:[/p][list][*][p]NPCs leave the area[/p][/*][*][p]Lights and systems shut down[/p][/*][*][p]Specialized tools related to that DLC are hidden from your inventory[/p][/*][/list][p]If there are any [b]active contracts or ongoing events[/b], they will be cancelled, but not without warning. You’ll always see a confirmation pop-up before making the decision.[/p][p]Most importantly, [b]nothing is lost[/b]. All stored items, upgrades, and your personal progress within that DLC remain completely safe. Whenever you’re ready, you can reopen the area and continue exactly where you left off.[/p][p][img src=\"{STEAM_CLAN_IMAGE}/35762680/0a4a712ffb9255c126a0c56a8f36e2a7cc7dba80.jpg\"][/img][/p][p]This feature is designed to reduce pressure, improve clarity, and give you more freedom in how you manage your station. Whether you prefer a relaxed, focused approach or gradually expanding your operations, Station DLC Management puts you in control.[/p][p]As always, thank you for your feedback, which directly shapes features like this. Let us know how the new system feels and what you’d like to see next![/p][p][/p][p]We’ve also prepared several additional improvements and fixes, which you can check out below:[/p][p][/p][p][b]Base Game & Free DLCs[/b][/p][list][*][p]Fixed a bug where the \"Ice Cream Spot\" tutorial appeared every time the minigame started.[/p][/*][*][p]Fixed a bug where fees were still being counted during ordering despite \"No fee\" information being displayed.[/p][/*][*][p]Fixed a bug in the Workshop where throwing garbage at a customer caused them to drive away, resulting in the HUD info getting stuck.[/p][/*][*][p]Fixed a bug in PC Delivery where buttons could be pressed even when hidden.[/p][/*][*][p]Fixed a bug where double VIPs appeared on the map before the VIP feature was unlocked.[/p][/*][*][p] Fixed a bug where employees could get stuck on a dumpster near the Car Wash ruins.[/p][/*][*][p] Fixed a bug where employees could get stuck in trash containers.[/p][/*][*][p]Fixed a bug in the Warehouse where items on the floor were missing collision.[/p][/*][*][p]Fixed a bug where cars would get stuck at the spawner point, stacking on top of each other.[/p][/*][*][p]Fixed a bug in the Workshop where employees clipped through cars while repairing.[/p][/*][*][p]Fixed a bug on the Airstrip where loading a save caused Joe to spawn on the airstrip instead of the crash site.[/p][/*][*][p]Fixed a bug in the Fuelling minigame where tips were not always counted correctly.[/p][/*][*][p]Fixed a bug where players could not buy the first parking lot in the Tidal Wave update.[/p][/*][*][p]Fixed a bug where the Drive-in Cinema DLC would not start.[/p][/*][*][p]Fixed an issue where it was unclear that sandpiles in front of cars prevented them from moving.[/p][/*][*][p]Fixed a bug where the movie display timer was broken when using the 24-hour format.[/p][/*][*][p]Fixed a bug regarding key bindings where players had to press a key twice to set it.[/p][/*][*][p]Fixed a bug in Landmarks/Interactives UI where descriptions overlapped the buy button in certain languages.[/p][/*][*][p]Fixed a bug where the \"Owned\" icon was missing text in some non-Latin languages.[/p][/*][*][p]Fixed a bug in the Italian localization regarding the hint for the car wash restoration objective.[/p][/*][*][p]Fixed a bug in the Workshop tutorial where the heading name was misleading.[/p][/*][*][p]Fixed a bug in the Drive-in Cinema where the tutorial would play twice on older saves.[/p][/*][*][p]Fixed a bug where Signpost tutorial translations were missing in all languages[/p][/*][*][p]Fixed a bug where the Inventory statistics opened a new window on every click, potentially getting stuck on the screen.[/p][/*][*][p]Fixed a bug on the Intro game screen where labels were missing.[/p][/*][*][p]Fixed a bug in German localization regarding slashes in emails.[/p][/*][*][p]Fixed a bug where the VIP bonus text was untranslated.[/p][/*][*][p]Fixed a bug in Audio options where the \"Car horns turn on/off\" option was missing a description.[/p][/*][*][p]Fixed an issue where it was not obvious that shelves required refilling with designated products.[/p][/*][*][p]Fixed a bug where the \"Couldn't reach something\" notification for stuck NPCs disappeared too quickly, causing players to miss that the NPC's path was blocked.[/p][/*][*][p]Fixed various minor localization issues.[/p][/*][*][p]Fixed a bug where the \"Toggle snapping to grid\" and \"Increase snap distance\" key bindings were incorrectly linked.[/p][/*][/list][p][b]RV Camp DLC[/b][/p][list][*][p]Fixed a bug where the first laundry client would return to the camper without their laundry.[/p][/*][*][p]Fixed a bug where two clients would go home after only one laundry service was completed.[/p][/*][*][p]Fixed a bug where RV-related landmarks would not unlock at the correct time.[/p][/*][*][p]Fixed a bug in the Picnic minigame where the camera could clip inside the NPC.[/p][/*][*][p]Fixed a bug where NPCs would get stuck near parking spots 4 and 5.[/p][/*][*][p]Fixed a bug where an NPC was missing from the laundry area.[/p][/*][*][p] Fixed a bug where the Concert Stage NPCs would get stuck, blocking campers from leaving.[/p][/*][*][p]Fixed a bug where guests booked in the queue would still arrive after the RV DLC was closed off.[/p][/*][*][p]Fixed a bug where NPCs could get stuck on the wood chopping station when it was automated.[/p][/*][*][p]Fixed a bug where services would get stuck because the assigned NPC was stuck.[/p][/*][*][p]Fixed a bug regarding the buying sequence for the first level of the BBQ.[/p][/*][*][p]Fixed a bug in the RV tutorial where the \"more details\" pop-up and circle were placed incorrectly.[/p][/*][*][p]Fixed a bug where players could get soft-locked on the RV ad in the main menu.[/p][/*][*][p]Fixed a bug where the load game widget became unresponsive if opened before the RV ad appeared.[/p][/*][*][p]Fixed a bug where two music tracks played simultaneously after a concert ended.[/p][/*][*][p]Fixed a bug where station music was incorrectly muted while a concert was in progress.[/p][/*][*][p]Fixed various minor SFX issues.[/p][/*][*][p] Fixed a bug in the RV Shooting Range where ammunition was not moving from left to right.[/p][/*][/list][p][b]Junkyard DLC[/b][/p][list][*][p]Fixed a bug in the Junkyard Sale tutorial where the \"press exit\" pop-up was placed.[/p][/*][*][p]Fixed a bug where contract selection in the Junkyard UI was incorrect.[/p][/*][*][p]Fixed a bug where prices were displayed incorrectly in the Junkyard UI.[/p][/*][*][p]Fixed a bug in Junkyard Customisation where available parts were not displayed at the top of the list.[/p][/*][*][p]Fixed a bug where the account balance did not refresh, and the income popup malfunctioned after selling a car via the Sale tab.[/p][/*][*][p]Fixed a bug where screens in the Junkyard garage were blinking.[/p][/*][*][p]Fixed a bug where misleading information was displayed regarding the requirements for moving a car between spots.[/p][/*][/list][p][b]Tidal Wave DLC[/b][/p][list][*][p]Fixed a bug in the Tidal Wave update where \"Sacrificial Gift\" translations were missing.[/p][/*][*][p]Fixed a bug in the Coolant Liquid tutorial where the text said 'Oil' instead of 'coolant'.[/p][/*][/list][p][b]Airstrip DLC[/b][/p][list][*][p]Fixed a bug where the Airstrip campaign would not launch when intended.[/p][/*][/list][p]That’s all for today. We wish lots of fun to those of you who are just starting your journey with our game, as well as to players who enjoy the quality-of-life improvements introduced in this update.[/p][p][/p][p][i]P.S. If you’re having a lot of fun with our game, we also recommend checking out a title from our friends at Garage Monkeys — Car Dealer Simulator.[/i][/p][p][dynamiclink href=\"https://store.steampowered.com/app/2404880/Car_Dealer_Simulator/\"][/dynamiclink][/p]",
+    "commentcount": 26,
+    "tags": [
+     "mod_reviewed",
+     "ModAct_1301790999_1766091306_0",
+     "ModAct_1786767382_1766144318_4"
+    ],
+    "language": 0,
+    "hidden": 0,
+    "forum_topic_id": "695373728984450508",
+    "event_gid": "536621842119525391",
+    "voteupcount": 513,
+    "votedowncount": 15,
+    "ban_check_result": 0,
+    "banned": 0
+   },
+   "published": 1,
+   "hidden": 0,
+   "rtime32_visibility_start": 1766081280,
+   "rtime32_visibility_end": 0,
+   "broadcaster_accountid": 0,
+   "follower_count": 0,
+   "ignore_count": 0,
+   "forum_topic_id": "695373728984450508",
+   "rtime32_last_modified": 1797191449,
+   "news_post_gid": "0",
+   "rtime_mod_reviewed": 1766144319,
+   "featured_app_tagid": 0,
+   "referenced_appids": [],
+   "build_id": 0,
+   "build_branch": "",
+   "unlisted": 0,
+   "rtime_created": 0,
+   "votes_up": 513,
+   "votes_down": 15,
+   "comment_type": "ForumTopic",
+   "gidfeature": "1628537372818270260",
+   "gidfeature2": "695373728984450508",
+   "clan_steamid_original": "103582791465284088"
+  }
+ ],
+ "success": 1
+}

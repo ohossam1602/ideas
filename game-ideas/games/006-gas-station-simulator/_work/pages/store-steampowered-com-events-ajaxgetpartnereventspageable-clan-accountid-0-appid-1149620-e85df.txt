@@ -1,0 +1,71 @@
+ADDRESS: https://store.steampowered.com/events/ajaxgetpartnereventspageable/?clan_accountid=0&appid=1149620&offset=220&count=1&l=english
+READ ON: 2026-12-25
+
+{
+ "events": [
+  {
+   "gid": "3678919060648978213",
+   "clan_steamid": "103582791465284088",
+   "event_name": "Airstrip DLC development update #6 – Trading #2🤝",
+   "event_type": 28,
+   "appid": 1149620,
+   "server_address": null,
+   "server_password": null,
+   "rtime32_start_time": 1680973200,
+   "rtime32_end_time": 0,
+   "comment_count": 0,
+   "creator_steamid": "0",
+   "last_update_steamid": "0",
+   "event_notes": "see announcement body",
+   "jsondata": "{\"localized_subtitle\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_summary\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_title_image\":[\"ff3abd1e71e69b5172f2d3cb5a95da40f2175293.jpg\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_capsule_image\":[\"5be106fab4d3b802d79386e3913abba3c70f9a93.jpg\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_spotlight_image\":[\"3244c50ba3d0e9335042f7df2a8c93d17012b8b9.jpg\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"bSaleEnabled\":false,\"sale_show_creator\":false,\"sale_sections\":[],\"sale_browsemore_text\":\"\",\"sale_browsemore_url\":\"\",\"sale_browsemore_color\":\"\",\"sale_browsemore_bgcolor\":\"\",\"localized_sale_header\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_overlay\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_product_banner\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_product_mobile_banner\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_logo\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"sale_font\":\"\",\"sale_background_color\":\"\",\"sale_header_offset\":150,\"referenced_appids\":[],\"bBroadcastEnabled\":false,\"broadcastChatSetting\":\"hide\",\"default_broadcast_title\":\"#Broadcast_default_title_dev\",\"localized_broadcast_title\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_broadcast_left_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_broadcast_right_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"broadcast_whitelist\":[],\"bScheduleEnabled\":false,\"scheduleEntries\":[],\"library_spotlight\":true}",
+   "announcement_body": {
+    "gid": "3678919060648978214",
+    "clanid": "35762680",
+    "posterid": "0",
+    "headline": "Airstrip DLC development update #6 – Trading #2🤝",
+    "posttime": 1680973202,
+    "updatetime": 1681110871,
+    "body": "[img]{STEAM_CLAN_IMAGE}/35762680/5be106fab4d3b802d79386e3913abba3c70f9a93.jpg[/img]\nHey, Gas Jockeys! ⛽\n\nWelcome to another Gas Station Simulator - Airstrip DLC development update. In the last episode, we’ve shared some information regarding the minigames, so if you’ve somehow managed to miss it, you can still check it out [url=https://store.steampowered.com/news/app/1149620/view/6580362571630994810]here[/url]. \n\nToday we’ll delve into the trading topic again, because there are still some things that are worth mentioning here. Also, make sure to read till the end, since we might have some surprises for you. Without further ado, let’s get started\n\n[h2]Plane arrival ✈️[/h2]\n\nAs you might have noticed in our first trading-related devlog, there is a black screen available for you in the barn. There you’ll be able to check the estimated time of arrival, and what kind of plane will be arriving at your airstrip. \n\n[img]{STEAM_CLAN_IMAGE}/35762680/8b276081aee2cc3477923178f5ee80b5f0b1dcda.jpg[/img]\n\nThe estimated time of arrival (ETA) depends on many different factors. Sometimes flights might be canceled due to some unexpected circumstances. Sometimes as a result of a sandstorm, they’ll be delayed or won’t be able to take off from your airstrip. There will be also some cases in which you might want to delay some of them. This will push them to the bottom of the queue. \n\nAs the time of arrival is getting closer and closer, you’ll be able to notice much more details i.e. what kind of items you can sell or buy.\n\n[img]{STEAM_CLAN_IMAGE}/35762680/3c940bce15c5a9d4fdee3e39a3c0c3e0e060184a.jpg[/img]\n\nAs you probably already know, as soon as the plane lands at your airport, you’ll be able to interact with the pilot and trade for some valuable goods or money. Each plane has a different set of items that also consist of country-related goods such as decorations. Check some of them below, and make sure to let us know what you think of them in the comments.\n\n[img]{STEAM_CLAN_IMAGE}/35762680/d262df9c582f05e3cffbfab59ca927178967166d.png[/img]\n[img]{STEAM_CLAN_IMAGE}/35762680/f9c2fb3d476745bd8a696a635d419093a52786da.png[/img]\n[img]{STEAM_CLAN_IMAGE}/35762680/d613be4db6bef4ac37a2745107c5ecfa0737721e.png[/img]\n\n[h2]Easter wishes 🐰 🥚[/h2]\n\nAs this devlog is live just before Easter, we’d like to take this as an opportunity to send some wishes from the whole DRAGO entertainment team! Make sure to charge up your batteries and spend some time with your loved ones ❤️‍🔥 Happy Easter, folks! \n\n[img]{STEAM_CLAN_IMAGE}/35762680/e5677245b1e9e90174c49d85d4249d35a1549aeb.png[/img]\n\n[h2]Routastic Sale & Giveaways!💥[/h2]\n\nJust before we proceed to the end, we’d like to let you know that we’re preparing some great surprises for you all. The first one being a [b]Routastic Sale that will be live on 26th of April, 2023[/b] and will feature some huge discounts on our games, as well as a bunch of different great titles from other friendly developers. Secondly, we’ll be running some giveaways on all of our social media channels, so mark those dates in your calendars and check our socials regularly. \n\n[img]{STEAM_CLAN_IMAGE}/35762680/2a15cb72ba10f61cbe9aa8de2e7b123be610b397.jpg[/img]\n\n[h2]Stay up-to-date📰[/h2]\n\nAnd we’ve come to an end, folks! Not gonna lie, the excitement is slowly getting off the charts, as we’re getting closer and closer to the Airstrip DLC release date. We’re so thankful for all of the comments that we’ve received – without your constant support, we wouldn’t be where we’re right now – THANK YOU! \n\nLast but not least make sure to follow us on our social media channels and join our discord, so you can stay up-to-date with any news. Oh… And one more thing:\n\nIn case you didn't know, Airstrip is not the only plane related thing we are doing. There is our Airport Contraband that is being developed where you deal with security and smuggling aspects on a small airport:\n\nhttps://store.steampowered.com/app/1167820/Airport_Contraband/\n\nAnd no we also have another airport related title. While developing it ourselves, we are going to publish Codebusters Studio's second game: American Airport Simulator. Here your job is going to be turning an old military airfield into a private one and manage it, a bit like Gas Station Simulator, but on an airport:\n\nhttps://store.steampowered.com/app/2366250/American_Airport_Simulator/",
+    "commentcount": 11,
+    "tags": [
+     "workshop",
+     "mod_reviewed",
+     "ModAct_1428110219_1680977106_0",
+     "ModAct_871423085_1681113403_4"
+    ],
+    "language": 0,
+    "hidden": 0,
+    "forum_topic_id": "3821908348804246416",
+    "event_gid": "3678919060648978213",
+    "voteupcount": 246,
+    "votedowncount": 17,
+    "ban_check_result": 0,
+    "banned": 0
+   },
+   "published": 1,
+   "hidden": 0,
+   "rtime32_visibility_start": 1680973200,
+   "rtime32_visibility_end": 0,
+   "broadcaster_accountid": 0,
+   "follower_count": 0,
+   "ignore_count": 0,
+   "forum_topic_id": "3821908348804246416",
+   "rtime32_last_modified": 1774255060,
+   "news_post_gid": "0",
+   "rtime_mod_reviewed": 1681113403,
+   "featured_app_tagid": 0,
+   "referenced_appids": [],
+   "build_id": 0,
+   "build_branch": "",
+   "unlisted": 0,
+   "rtime_created": 0,
+   "votes_up": 246,
+   "votes_down": 17,
+   "comment_type": "ForumTopic",
+   "gidfeature": "1628537372818270260",
+   "gidfeature2": "3821908348804246416",
+   "clan_steamid_original": "103582791465284088"
+  }
+ ],
+ "success": 1
+}

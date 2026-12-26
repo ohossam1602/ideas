@@ -1,0 +1,330 @@
+### [355] 2019-09-11  DevLogs
+Welcome to DevLogs for Gas Station Simulator.
+The idea behind posting DevLogs on a regular basis starting next week is to provide you with insights into the development of the game, new features we are working on or showcasing some interesting mechanics that we just finished implementing.
+For you it’s also a great opportunity to comment on those things using the Discuss button below. We as a development team always valued feedback from the community and are known to take it seriously and incorporate it into the development process more often than not.
+
+### [354] 2019-09-19  DevLog #1 “Silly Things”
+We chose this short video snippet for this dev Log to bring attention to what we believe is an interesting aspect of Gas Station Simulator: the silly stuff.
+Running your gas station at some point also involves hiring employees. In most cases, you get what you pay for, but there are exceptions here and there. You will have to check on your staff every now and then, as some might neglect their duties, others might try to steal from you and some might just do stupid things.
+Like you walk in one day and see your employee stacking cups or cans on the counter or building dominos out of the boxes on the shelf.
+We will implement many of these situations just to light things up a bit. It is also part of something more serious, namely our effort to differentiate employee beyond looks or stats. We want them to have distinct personalities like you would expect in real-life. This is something important to us as you won’t hire many employees and those few you decide on should feature distinct personalities.
+
+### [353] 2019-10-09  DevLog #2 “Service Center”
+The idea behind the service center is to expand the gas station with a small service/garage building.
+Since the gas station is basically in the middle of nowhere, customers who run into trouble with their car on their journey will find your gas station to be the only place for urgent repairs in the area. We are talking smaller fixes here, like a small garage would do in real life.
+Another aspect of this addition to your gas station is the ability ot expand it by a towing service. While you won’t drive yourself and tow cars that broke down on the road, you’ll be able to hire someone to run this part of your business for you. It will generate additional revenue on its own, but also provide even more customers for repairs.
+The service center will require you to keep an inventory of common spare parts in order to be able to make the repairs. This means that if you decide to go that route, you not only have to invest into the building and its equipment, but also keep a significant investment to maintain the spare parts inventory. The profits that the service center is able to generate can be substantial and allow you to finanse further expansion.
+
+### [352] 2019-12-10  DevLog #3 “Customization”
+Gas Station Simulator comes with a large array of customization options for your gas station to allow you to truly personalize it. It all starts with giving it a name. That name carries over to all sorts of things beyond the gas station’s name shield such as advertisement. It also changes style according to how you modernize your gas station and what overall looks you choose.
+The most important thing when it comes to customizing the looks of your gas station however is the color scheme. It’s applied to most elements, various furniture items and even appliances you put up and obviously all expansions and buildings. It also carries over to all styles you can choose for your gas station when you modernize it.
+Those are the large ticket items, but the customization doesn’t stop there. There is a ton of smaller things you can use to add a more personal touch to your business such as posters, painting, lighting or the type of shelfs or stands you use. You can also pick between different styles for the overall interior decoration, not to mention the different choices for the outside areas around your gas station.
+There is a lot to customize. You don’t have to, you can go with a preset template, but if your feel like it, know there is plenty to choose from. Doing so will give you slight bonuses over choosing the template approach and will also boost any advertising you do.
+
+### [351] 2020-01-28  DevLog #4 “Shady Deals”
+When running a gas station “in the middle of nowhere” things are not always black and white. There are many shades of gray in between and you are unlikely to avoid them while playing the game.
+It is thus advised to look into security when hiring people to help you run your gas station. Reliable employees that are also security conscious can be a big advantage when you become a target of fraudulent customers or really shady characters.
+Gas Station Simulator has multiple pools of somewhat random events triggered by a series of influencing factors such as revenue, expansion level, customer traffic or time of day.
+These event are things like customers trying to steal something from the shelfs in the shop area, people trying to drive off without paying for fuel or some shady characters deciding it’s a good idea to attempt a robbery.
+Not to mention really shady characters telling you what pity it would be if something would happen to your large glass windows or educating you on the dangers of dealing with fuel…
+Negative events isn’t where it ends. There are also pools of potentially positive events with deals clearly on the shady side. Let’s look at one example that’s representative of various similar events on the supply side of running your gas station. In order to sell fuel to your customers, you obviously have to buy large quantities of fuels and store them in underground depots of your gas station.
+You usually buy from known providers and representatives of large fuel delivery companies. But every now and then you might be approached by some shady character offering you a fuel delivery at a significantly lower price, sometimes even half of what you’d normally had to pay.
+Certainly a tempting proposition, no question about it. But it comes with some risks. You might not get your delivery or not get it on time. Or the quality might be lower. It can happen, but it doesn’t need to. Actually, you can risk it a few times and discover that some shady characters are more reliable than others. Once you figure out which ones, you can consider seriously cutting your costs making these kind of deals part of your supply chain.
+
+### [350] 2020-02-25  DevLog #5 “AI & Vehicles”
+When starting the development of a new game, you usually start with prioritizing the first features to prototype. Back when we began working on Gas Station Simulator, we did that as well, but ended up starting with a rather unexpected choice.
+You’d think renovation, building upgrades, the plethora of customer interactions or the tasks at hand like filling up tanks or checking vehicles would be the choices to start with. And you would be right, except many of them rely on something very basic: how the customers arrive and how they get to where they want before you get to the tasks or interactions.
+This means we had to tackle the vehicle AI first to see if we can get it as detailed as we wanted it to be, because how many other features would play out is going to rely on what the vehicle AI will be able to handle. The thing about vehicles and their behavior is, that like characters, you spot any imperfection and odd behavior immediately, because we are all so used to seeing vehicles in every situation every single day.
+We didn’t just want a customer to arrive at the gas station by moving their vehicle from A to B. We wanted them to do it naturally, meaning decrease speed when turning, slowing down when it gets more crowded or narrow, navigate obstacles like other customers parking badly etc. We also needed the AI to handle all the changing conditions that arise from the upgrades you will make to your gas station, like adding parking spaces and new parking lots.
+Then there is the matter of a complex decision tree. The customer wants to fill his tank and get a snack, so he wants to get to a gas pump closest to the entrance and thus shop area. Or a customer who wants to fill up his tank arrives, but all the gas pumps are currently occupied. Not to mention the many events that will occasionally activate like a tour bus arriving and thus presenting a whole new challenge for you to manage and the AI to handle.
+As we are now in the process of completing the last phase of the vehicle AI we are more than happy with what we achieved. It is more akin to something you’d expect from a city simulation game with traffic decisions, dynamic obstacle handling, lane changes, traffic lights support and shortcut handling. While a gas station seems nothing like a city, from a game logic and the AI’s point of view it actually is exactly like a city, just a lot smaller. The requirements in terms of fictionality however are the same.
+
+### [349] 2020-07-17  DevLog #6 “New Environment”
+The day's over. The bright, warm orange sun is slowly descending to hide itself behind the horizon. You see a ray of light sneak itself into the room as you check out the last customer for the time being, and throw your gaze out the window to watch the spectacle. And a spectacle it is, for sure.
+When out in the desert, sky-watching happens to be one of the few things that give someone some relief and Gas Station Simulator aims not to disappoint. Using a dynamic, physics-based system to generate and control the sky, we can safely say that the lightwork in the game is as realistic as it can be, perhaps even more real than reality itself.
+The sun creeps from east to west, replaced by the moon during night time. Each celestial body, including the major stars in the night sky, casts its light that falls towards the desert floor.
+Clouds, dynamic and layered, cast shadows underneath the terrain they roll over, with darkness intensifying that much more for but a few seconds. Day turns to night, night turns to day, and the clouds roll along with the passage of time. If not for the plethora of customers, it's easy to find yourself mesmerized by the beauty of Gas Station Simulator's sky.
+Wait, customers?
+Were you anywhere else in the world, closing the establishment come nightfall seems a reasonable thing to do. But you're in a mid-western desert, and the rules work a little bit different here. For starters, 'closing hours' are a myth. As day turns to night, customers... don't stop coming. Maybe the traffic lessens, but there's many travelers out there playing it sensible and saving the long rides for night time, where the desert heat isn't liable to cook them alive in the confines of their vehicles. Tired, night riders will buy energy drinks or something to snack on, a different priority assortment than a tourist bus full of nuns.
+But cherish your quiet moments. There's much going on in Gas Station Simulator, day-in and night-out. If you can spare but a while, sit down, enjoy the soft banjo tune and marvel at Hellen's slow and warm descent. That's what Joe suggests, at least.
+
+### [348] 2020-10-08  Gas Station Simulator Demo is here!
+It’s finally here, the demo for Gas Station Simulator!
+To give you a better idea of the gameplay elements you will see in the game, we decided to not demo the start of the game, but use a gas station that has been already renovated and equipped a bit instead.
+A cousin of yours is working on a gas station and needs to take off for a day of two, asking you to step in and take over for a bit. This way you get to experience some of the actual gameplay and see how you like it.
+We also added a link to a survey at the end of the demo. If you have a couple of minutes, please help us improve the game by providing some feedback. The tried to keep the survey short and easy to navigate.
+And no go and enjoy the demo!
+
+### [347] 2020-10-08  Gas Station Simulator Demo
+Gas Station Simulator is all about running a gas station. An abandoned gas station you buy, renovate, build up and with time expand. All that while running it and serving customers to earn money for expanding it even further and adding new services.
+In this demo we set you up with a gas station that is mostly renovated and already somewhat equipped that you have run for a day or two. Fill up cars, sell goods in your tiny gas station store, do some smaller car repairs, whatever it takes to keep customers satisfied. That means keeping the place clean, too.
+With the limited scope of a demo we wanted to give you a good idea of how running a gas station in our game feels and let you experience some of the base mechanics you will see in the full game. While it’s just a tiny portion of things you’ll be able to do in Gas Station Simulator, we feel it provides a very nice experience and outlook onto the final product.
+Give it a try and let us know how you liked it, we’d love to read your feedback.
+And here some fresh in-game footage out of the demo:
+
+### [346] 2020-10-13  Devs Play Gas Station Simulator
+Watch Mercus, one of the programmers on the project play the game's demo and comment on existing features and things to come in Gas Station Simulator.
+
+### [345] 2020-12-14  DevLog #7 "Dennis"
+You’re not the first to the turf. That much can be easily guessed by the fact there was a Gas Station (ruins thereof, to be specific) available for purchase. But we’re not talking about your predecessors. These have come and gone. This person has been here and is here to stay. And he’s younger than you.
+Out there, not too far from your Gas Station stands a lonely fort cobbled together out of metal sheets, wire, duct tape and a healthy serving of goodwill. Within that fort dwells Dennis, a child that nobody quite knows how he got there. Nobody quite knows where Dennis should be. Asking about the child yields a simple “he’s always been here” or “I don’t know”. Asking Dennis himself usually yields a balloon of paint to the face. Relying on your eyes might provide a few clues as to whom Dennis is related, but you’ll have to really train your eyes to eagle’s precision. The kid is anything but slow.
+So getting a Gas Station came packaged in with an imp. What does Dennis do? He hates you. Well, not really. He pretends, but you’re strangers to each other. More accurately, he finds you stepping over turf that, in his logic, belongs to him and him alone. And that means war. Of course, Dennis is a child and you needn’t worry about having your fuel stations blown up overnight. However, you might want to get a mop and a broom. And plenty of other things, too.
+Dennis’ modus operandi is simple. He can’t break things, so he’ll do his best to despoil them. Aggravating him might have you wake up to… a good number of small, but harmless things. Well, harmful to your time. Because someone has to clean this all up.
+What will upset the kid? A variety of factors, but picking up on his tendencies will help you account for the inevitability of your walls becoming an art exhibit unto themselves. Since the land is considered his turf, you can be sure Dennis will come calling whenever you invest in a significant upgrade to your gas station. The kid also doesn’t like people coming in large numbers, so the better you’re doing the higher the chance you’ll find Dennis’ handiwork somewhere on your station. Where will he strike? Simply put - no place is safe.
+One day, maybe, Dennis and you will bury the axe and put your differences (his differences) behind the two of you. For now, consider the kid your little nemesis. Good luck keeping things together, you’ll need it!
+
+### [344] 2021-01-22  DevLog #8 "Suit yourself"
+So you’ve got yourself a Gas Station at a killing price - practically for pennies, as some say. Was it great value? Arguably, yes. Will you have to work your hands off getting things in order? More than certainly. Welcome to your station’s lot. There’s dirt in astonishing quantities, more rubble than you can shake a stick at and so many leftovers from the old station you’ll be wondering what half of the things you find even do. Time to pull up your sleeves and get to work.
+The first chapter of the game, before proper Station management even kicks in, will feature you cleaning up your newly-purchased lot to make it at least somewhat presentable. There’s a lot of rubble to go around. You will have to clean not only the inside, but the outside as well. And sometimes, perseverance just won’t cut it. In other words, grab your broom and your shovel and go have some fun.
+Rubble isn’t just a pile of bricks stacked on top of another to be clearly removed with a simple interaction. Break apart a mound and lo’ and behold, it’s all coming tumbling down. Dirt happens to make more dirt before you’re finally done with it, so prepare for a longer time out shoveling. Of course, trying to get everything rolling away from you is fun in and of itself. When you gather things up to sort them into bins, why not try your throwing arm instead?
+If you ever start feeling like you’re an archeologist working at a digsite, that’s very much the intention. All that mess holds treasure. Well, it’s still junk, but one’s man’s treasure is another man’s junk. Or vice versa, rather. You may find things that are genuinely useful.
+Even if Gas Station Simulator begins slowly, you’ll already have your hands full with things to do - literally so. Don’t rush things, do what you feel is appropriate and always give everything you find its due scrutiny. Treasures await in the junk.
+
+### [343] 2021-03-04  DevLog #9 "Dust Bowl"
+Giving the rise to the name “Dirty Thirties”, the Dust Bowl was a region of the Southern Plains of the USA that suffered severe droughts and dust storms for nearly the entire decade at the end of the last millennium. While rains have returned to the region and nature managed to mend, a catastrophe of such magnitude mustn't just be forgotten.
+Which is why each and every glance at your station’s name will serve as a reminder never to underestimate the dryness nature is capable of. One man can’t fight against the storm - not unprepared, at least. Dust storms have pelletized the area and the sand mounds that build up require prompt removal. Just expect nature to throw a curveball your way once in a while.
+An excavator is going to be a big help in this endeavor.
+The excavator is a heavy piece of machinery and goes through large amounts of fuel in no time. Not to mention the excavator is hardly automated - you’re going to be sitting in the driver’s seat after all. Without skill and a good eye, you will find your time spent behind the steering wheel much longer than you’d expect, and in turn you’ll see all that precious fuel as nothing but fumes released into the air behind you.
+The excavator weighs a ton, and you know what happens when a mountain on wheels hits anything in its path. Be very, very careful maneuvering so as to not demolish your customers’ vehicles, not to mention the customers themselves. You’ll also need a lot of space to stash the machinery when not in use, so park responsibly. And above all else, please, do NOT leave the excavator in the middle of the road. The local sheriff still laments having to drive all the way here to tow the previous one away to this day.
+
+### [342] 2021-04-09  "Early Days" prologue is coming!
+On 28th April, you will be able to play the free prologue to Gas Station Simulator.
+Unlike the demo, where we threw you into the middle of the game to experience a well-rounded set of game mechanics, the prologue is focusing on showing you the early part of the game, hence the name Early Days.
+The prologue in many areas resembles the start of the full game where you get a gas station in shambles, have to clean up the area, restore the gas station and equip it and then proceed to taking care of the surroundings. While the game’s demo is more focused on running the gas station, the prologue is about establishing it in the first place.
+Being a different experience in terms of gameplay and content, the prologue also features improvements, further optimizations and the new UI we are working on for the full game.
+If you enjoyed the demo, you really should have a look at the prologue. Besides, it has a bobblehead figure mounted on the dashboard of a muscle car, so if that isn’t reason enough to love it right away, what is?
+
+### [341] 2021-04-28  Early Days is here!
+Head over to the Early Days store page and get your hands on the freshly released prologue to Gas Station Simulator. You can also join our live stream and watch the devs play it for you.
+
+### [340] 2021-04-30  Devs Play the Prologue
+Join us over the weekend as we play the prologue to Gas Station Simulator. We will try to cover all the interesting topics and address some of the feedback we received. While we will be streaming the prologue, a lot of the information applies also to the full game, as the prologue closely resembled the beginning of the full game.
+We will also have the devs follow the live-chat and try to answer all of your questions.
+This time we will also put what we recorded on repeat, so you can watch it at your leisure over the weekend while we keep the chat live and pop in frequently over the entire time.
+
+### [339] 2021-05-19  Dennis Got a Response for You
+All those who had the opportunity to play Early Days, the prologue to Gas Station Simulator probably met a little guy named Dennis...
+The amount of venom poured out on this defenceless young man, who only wanted to share his passion for art on the walls of your gas station, exceeded any expectations, and at the same time provided lots of memorable moments.
+Thanks to the wonderful voice actress Yenni Ann, who voiced Dennis and a few other characters in our game, we can share with you some of our favorite player comments about Dennis.
+Would you like to share your comments about Dennis with us? Tag Gas Station Simulator in your posts on social media with the hashtag #MEANDENNIS
+
+### [338] 2021-05-31  A Different Broadcast...
+We do have another broadcast coming up. In the past we took a rather serious approach to it trying to showcase much of the game and provide some insights into what’s there and what is still coming.
+This time around, our social media guy Karol tries a different approach. Left to his own devices, without a script and no clear goal… No, no, it gets worse… :P
+
+### [337] 2021-07-06  DevLog #10: Employee Management
+Maintaining a gas station in the middle of the desert can be exhausting, both physically and mentally. That is especially the case when your station boasts a Garage, a Warehouse and a Store as well, all of which you have to maintain and man entirely by yourself. You can't be in multiple places at the same time, as much as you'd want to, and sometimes you just need to take a moment to unwind. Those are the exact reasons Gas Station Simulator will boast a full Employee suite feature. As the name says - you are a business owner, and it is your right to hire people to do manual labour under your supervision (or not). Let's dive into the feature a little bit deeper and explain the specifics, shall we?
+HIRING PROCESS
+Employees won't just come on their own - you will need to invest time, effort and some money to make the business appealing to a potential workforce. Same as in real life, you will need to vet your list of potential workers. Select only those who are affordable and will help you do exactly what you need to do. Every employee has their own factors to consider, and the list on their resume is pretty big, so pay attention to exactly what you want said employee to achieve. The longer you are in the business, and of course the more sophisticated your gas station is, the better the candidates will come knocking at your door.
+EMPLOYEE’S STATISTICS
+Each employee boasts unique statistics. Not everyone is predestined to man the cash register, or to handle the tricky workings of car engines in the garage. As mentioned before, you will have the ability to glance at all of your potential recruit's skills on their resume. In addition, once the deal is done and they begin their work, you will have to be careful. Everyone gets tired working the whole day, especially when your work is in the desert. Set reasonable work hours, don't put too much overtime unless necessary, pay your employees accordingly. With time, their skills will change, so pay attention to their progress and make your own decision if said employee is performing up to par of your expectations.
+JUNIORS VS SENIORS
+First days at any business are the worst, and much is the same for a gas station in the middle of a sun-blasted desert. Every fresh hire will struggle, some more and some less. You will have to bare these growing pains if you want to train a truly elite cadre of employees. Be prepared for more than a few bumps on that road to greatness. Even if an employee makes mistakes, fails at some of their tasks or requires a little more time off than you'd expect, consider being lenient with newbies. They will get used to the work pretty quickly, and in some time you will have your own elite senior staff at your beck and call. Just give them the chance to level their skillsets and you might be surprised how well they will perform in the end.
+PAYDAY
+The longer your employee works for you, the better they get. Patience is a virtue, but time is money, and for you the latter saying is a bit more literal. As your employees' skills increase, so do the expectations of their salary. Ultimately, this is but another decision for you to consider - increase the salary to match their expectations, or maybe throw in a little extra as encouragement? Budget too low? Consider hiring someone cheaper - maybe the work won't be as effective, but you're trying to meet metrics here, and not be a magnanimous saint of some sort. To help your decisions, you will be provided a detailed summary of you
+
+### [336] 2021-07-22  DevLog #11: Supply & Management
+Managing your Gas Station can on occasion be exhausting. Sometimes there is just so much to do, that you’ll need help with these things. However, when you run a business, this is to be expected.
+In the previous DevLog we shared and explained Employees. But of course, that is not all you can expect. There are a lot more things you need to pay attention to and take care of, because rebuilding your Gas Station is just as important as managing it. This time we will dig deeper into the management features the game has to offer.
+YOUR BEST FRIEND
+Your best friend and the most useful item will be your computer located inside your Gas Station. Maybe it is not connected to the internet or the fastest piece of hardware out there, but it can still do miracles. Through this device you will be able to see and manage all the elements of your Gas Station. For example, maintaining fuel supplies, which means that you will be able to see how much fuel you have, how much you need to order and then do so.
+Resupplying is only one area your computer will be crucial. Purchasing tools, ordering a garbage truck or insights into stats also happen on the computer. You will also be able to purchase decorations here and extend the area of your Gas Station with additional parking spaces or even purchase a bus station that will help you attract even more customers.
+FUEL RESUPPLY
+As we briefly mentioned above, you will need to look out for your fuel supply, after all, you are running a Gas Station! People will come and leave and some of them will purchase fuel - and if you don’t have enough, well… that is never good! On your PC you can see how much fuel you have and how much you should buy. But keep in mind that it will take some time until the fuel truck arrives, so plan accordingly and ahead of time to make sure that you don’t end up without any fuel. Also, bear in mind that the prices can change and one day the price per gallon can be cheaper than the other day, or the other way around!
+PRODUCT RESUPPLY
+Since you are not only running a Gas Station, but among other things also a Shop, product resupply is important. People will come wanting to purchase some refreshments or snacks for their journey. You will need to equip your Gas Station with shelves, freezers and stands for such products and then order these products to fill the shelves. Here you face a similar situation as with fuel: once you order, it will take some time until the supplies arrive. Additionally, once the delivery arrives, you’ll need to go to your Warehouse and unpack all the products. And the snacks or refreshments mentioned are just an example. There are a lot of other products you can sell in your Shop, not to mention all sorts of parts for the Workshop.
+Time management is crucial here, as you cannot leave the Gas Station with customers waiting, so plan your chores accordingly, or hire someone who can give you a hand with these tasks. Nonetheless, don’t forget to pay attention as you don’t want someone to wander into your Warehouse who isn’t supposed to be there. Keep the door locked!
+DECORATIONS
+As you could see in Early Days, the free prologue to the game, you can decorate your Gas Station as you please. There is plenty to choose from and you can of course purchase anything, as long as you have money for it. Decorate the front of your Gas Station and its surroundings, or decorate the inside of the Gas Station. Decorations not only make your Gas Station look good, they are also useful
+
+### [335] 2021-08-09  New Gameplay Video
+We made a new gameplay video for Gas Station Simulator. We aimed it primarily at those not yet very familiar with the game. For those already knowing the prologue and demo in and out, we will have some long awaited news tomorrow :)
+As usual, even though this is pre-recorded material, we will try to keep the chat live and follow it as much as possible, answer questions and gather suggestions.
+
+### [334] 2021-08-10  Official release date set!
+Desert Roamers!
+We have great news coming from the Gas Station Simulator HQ here at DRAGO entertainment!
+The game's full version is coming to Steam on September 15th.
+That's right, the wait is almost over! Get ready to roll up your sleeves and change a decrepit hole into a blooming business.
+How will you decorate your gas station?
+What kind of atmosphere will your joint offer?
+Will you be the paragon of customer service?
+Or will you focus on doing anything but work?
+You'll find out on September 15th !
+BEFORE YOU GO, WE HAVE AN IMPORTANT NOTE
+Thanks, and see you in the desert!
+
+### [333] 2021-08-14  Gas Station Simulator Indie Cup Nomination
+Gas Station Simulator is certainly getting some love these days. It has just been nominated for the Streamers’ Choice award on Indie Cup !
+It would be incredible to win this award for our game and we believe we have a shot at it. With far beyond 10 milion views combined between the demo and Early Days, the prologue to Gas Station Simulator we made a much bigger impact than we could have ever hoped for. Thank you for that!
+
+### [332] 2021-08-19  Help us increase the launch discount
+Hello everyone!
+Recently, we have announced the official release date for our Gas Station Simulator!
+To make things a little bit more interesting, we have prepared a little challenge for you, that can reduce the price of the game on its release.
+In return, when we reach these goals, we will apply an increasing discount to the price of the game at launch.
+These are our milestones:
+- 5% discount - when we hit 9k follows on Steam.
+- 10% discount - when we hit 11k follows on Steam.
+And remember, Gas Station Simulator releases on 15th of September - we are almost there!
+Thank you everyone for your continuous support!
+
+### [331] 2021-08-31  DevLog #12: Events
+When you’re running a gas station, things might sometimes get boring. Few people come to shop during the lengthy nights, and extremely hot days make customer visits just as unlikely. But with the events we have prepared for you, you will never get bored. Just make sure you've got what it takes to handle it all.
+DENNIS
+You all had the opportunity to meet Dennis and his wrath. To briefly summarise his impact, Dennis will occasionally come to your station and vandalize walls. You will then have to re-paint them to remove any inappropriate graffiti. Dennis will, however, vandalize only 3 walls at a time giving you plenty of opportunities to prevent him from doing more damage. We have added an alarm and an Anti-Dennis device that will notify you about the brat appearing on the station and provide you with necessary items to scare him off! Additionally, an option to disable Dennis entirely is also present in the game.
+BUSES
+Maybe you’ve noticed that there is a bus stop next to your gas station. When you first purchase the estate, it is not operational, but later in the game you will have an opportunity to restore it and have busses stop by your station once again. This will however mean more customers coming in waves and demanding all sorts of services your station can provide them. You will need to be prepared for such waves as they can become truly overwhelming. Employees can help you out with all these tasks if you decide to hire them.
+UNCLE & FAVORS
+Not only have you met Dennis in the prologue, but you had a chance to meet the Uncle as well. He provided you with a loan to kick off your business. Later in the game, he will appear again and occasionally ask for favors that are not exactly within the boundaries of law. These favors might, for example, mean breaking into a certain amount of car trunks in a certain amount of time for various rewards. Apart from favors, the Uncle can also provide you with loans. But make sure to pay them off before the deadline to prevent any misfortunes. Your experience within the Prologue should have been a good indicator of what happens if you get on your Uncle's bad side.
+CHALLENGES
+Throughout the game, but mainly after you finish the campaign, you will encounter a vast variety of challenges. Those mostly serve to increase the popularity of your gas station and thus give you more rewards and more opportunities. Challenges will appear randomly. Among them you can count such duties as refuelling 20 vehicles in quick succession, serving 10 customers in a row, and so on and so forth. As your business expands and you progress further, the challenges will get more involved and difficult to match the current level of your gas station.
+SANDSTORM & WEATHER
+Since you are based in the middle of the desert, the harsh conditions of the environment around you will be blatantly noticeable to you and your station as whole. We've touched on the topic of wall paint degradation before, but from now on dusty walls will be the least of your worries. Sandstorms might randomly appear out of nowhere causing troubles that will need attention after the disaster is over, so don’t leave Rudy too far away. That said, you shouldn’t be leaving your station during such a storm at all as your visibility might be extremely limited.
+Interesting fact: The name of the gas station - “Dust Bowl” - is actually inspired by the true event of the same name that happened in the region in the 1930s.
+As you can see, there are plenty of thin
+
+### [330] 2021-09-08  Announcing Road Diner Simulator
+A while ago we mentioned that we won’t be done with Gas Station Simulator with its release and are already planing for content post-launch. We also hinted at considering expanding Gas Station Simulator beyond the gas station itself.
+Today we are announcing Road Diner Simulator. The similarity to Gas Station Simulator is no mistake. The diner will actually be located on the other side of the highway, opposite your gas station. And if also own Gas Station Simulator, the gas station in your game will be created from the GSS save file to show YOUR gas station on the side of the highway in Road Diner Simulator.
+Road Diner Simulator is all about running an old-school diner. While it has an entire different gameplay loop, similar to Gas Station Simulator you buy an old diner, fix it up, expand it and run it. You will be a lot more reliant on staff the customization and decoration options are taken to whole new level and the ability to define a theme for your diner.
+
+### [329] 2021-09-09  DevTalk
+We have prepared a video with the lead designer of Gas Station Simulator for you to enjoy.
+Learn about the journey, inspiration and possibilities we've exploited while creating this labor of love. Furthermore you will learn the vision we had for this game and how we managed to make it actually happen showcasing some of the mechanics in the full game. And the is a bit at the end hinting that we are not done with Gas Station Simulator after its release…
+
+### [328] 2021-09-11  DevLog #13: Mini-Games
+Running your business can be pretty taxing on occasion. That’s why we’ve prepared a variety of other fun activities you can explore when you find some free time. Nevertheless, when it comes to the main activities that make your business an actual business, we still tried to make them as entertaining and fun as possible. This DevLog will tell you a bit more about what you can look forward to.
+Painting
+You can make your gas station look fresh and sparkling new. Just pick your favourite colour and start painting. At the beginning, you only have a limited choice of colours, but the more you progress with your gas station, the more colours you unlock. However, make sure you stay in the designated area while painting to avoid splashing paint all over the place and giving yourself more work to clean it up afterwards. You can paint everything from outside walls and interior walls to the roof. Of course, painting isn’t limited only to your gas station. You can paint the warehouse and the workshop too.
+Also, make sure to keep in mind that the colour wears out over time and a new layer of paint will eventually be needed. Harsh conditions of the desert are to blame and you will need to repaint everything, especially if sandstorms hit your gas station hard. Last thing to look out for is Dennis, as he can ruin your walls and spray graffiti on some of your property. This will call for repainting your walls again - if you decide that you don’t like his “art”.
+Fueling
+Of course fueling is a major feature of the game! After all, you are playing a gas station simulator. Fueling vehicles is the main task you will find yourself performing and how you will generate most of your early income. You just need to grab the nozzle, insert it into the vehicle’s fuel intake and start filling the tank up to the desired amount of the ordered fuel.
+As with painting, there is a designated area that will either give a bonus tip or take a penalty. As strange as it might sound, dispensing more fuel than desired will prevent you from receiving a tip and fueling someone less than their order will have the same effect, that is why you should always try your best to stop fueling when you reach the designated area. Not only to receive a tip, but also to position well in the accuracy leaderboard. You will also need to keep an eye out for your gas supply, you don’t want to run out. If you find yourself in need to order more fuel, just simply do so on your PC.
+Cleaning
+Cleaning the gas station is a very important step in increasing its popularity and keeping your customers happy. You have a broom and a trash bag at your disposal ready at any time. Every so often, customers will leave litter behind and miss the trash bin. That’s why you need to make sure there is no garbage left behind and that it is always clean at your station.
+Make sure you always look at the cleanliness bar that is in the top left corner of your screen and that it stays in the green. Also make sure to always throw away your trash bins once they are full.
+Trash on the floor is not the only concern, sand is another one. After all, you are in the middle of the desert. Look out for trails of sand customers can drag inside your gas station and make sure to get rid of them. The gas station building itself is not the only area you need to keep clean. Don’t forget the toilets. Nobody likes to use dirty toilets. Keep them both clean accordingly to ensure the best quality of your services and that no customers le
+
+### [327] 2021-09-13  Let's work on a larger discount!
+Congratulations everyone!
+The first goal has been reached, now let's work on increasing the discount even further.
+Now for the second goal, it isn't far away and you should be able to make it for launch.
+In return, when we reach these goals, we will apply an increasing discount to the price of the game at launch.
+And remember, Gas Station Simulator releases on 15th of September - we are almost there!
+Thank you everyone for your continuous support!
+
+### [326] 2021-09-15  Our Little Launch Agenda
+Surrounding the launch of the game, we planned a few things for you to enjoy and we hope you join us, unless of cause you are busy playing the game.
+We will start with Raptor playing the game at 16:00 CEST and end around 22:00 CEST with a QA session with lots of interesting stuff in between. Naturally all the footage shown today will be from the full game.
+Just have a look at the game's store page to watch the broadcasts.
+
+### [325] 2021-09-16  Gamedec has been released
+You know, sometime a fellow development studio makes a really nice game and after the long labor of finally finishing it, they want to spread the word around. We've been there with our games and we were fortunate to have friends to spread the word for us. That's what we'd like to do today for the guys from Anshar who just released Gamedec today!
+Gamedec is an isometric cyberpunk RPG where you're a detective solving crimes in virtual worlds.
+Since you like games with deep and immersive stories , you might fall in love with it. Check it out and consider trying it out, because it's available with a 10% launch discount!
+The game is as awesome as it sounds, so join us in this incredible adventure!
+
+### [324] 2021-09-17  Update #1
+Game Update #1
+This is the first update in a series of updates we are currently working on to improve the game, get rid of the problems the community reports and also add more languages to the game.
+It is important to us that you believe in what we do the same way we do ourselves. We know there are issues with the game right now and we are committed to provide fixes and improvements before we proceed to adding more content to the game. The way we see it, the vast majority of the players like our game a lot. It's just mostly technical issues we need to tackle and these usually "only" take time and commitment - things we feel we certainly have.
+Stability
+- Fixed a crash related to customers generating waypoints. We believe this was the cause of a lot of the random crashes players experienced.
+Employees
+- Fixed an issue where in some cases there would be no employees avaliable to hire even though the quest required you to do so.
+- Increased the efficiency of employees who are cleaning. They should now be about 50% faster at cleaning trash.
+Balancing
+- Reduced the amount of footsteps and trash items the customers leave behind by roughly 33%.
+Controller
+- Disable Controller option added to the Options menu. This is intended as a temporary fix for the problem where we are detecting some non-controller things (keypads, wheels, bluetooth devices, as controllers).
+Graphics
+- Texture Streaming Pool increased on lower settings, which should lead to textures loading faster on lower settings and not staying blurry.
+Languages
+- Thai language has been added to the game.
+- Fixed an issue where people who played the prologue would sometimes get the wrong language set as their primary language when starting the game. This change will reset language to English for everyone on the first run after the patch.
+Other
+- Car Workshop doors should now be paintable and lose durability less quickly.
+- You should no longer be able to close Warehouse doors while a truck is entering or leaving the warehouse.
+- Added confirmation to deleting Saves & Overwriting existing saves.
+- Removed the piece of terrain that was sticking through the ground in the main station.
+- Fixed trash being stuck and not be interact-able after loading the game. Also fixes trash on bought decorations being untouchable.
+- Removed Giacomo the Snake until we can add the Ophidiophobia mode.
+- Autosave should no longer give you extra money on quests where you get money from the Uncle.
+- You can now bring up the tool window after throwing items immediately.
+- Removed erronerous default binding on Left Arrow Key & Right Arrow Key which turned the character Left/Right
+Known Issue
+As you're most likely aware, there is an issue where delivery trucks, vehicles/traffic in general and sometimes even customers can get stuck. There is a simple solution to resolve these issues: the Big Red Button . Located at the Dust Bowl sign it resets these things and restores order at the gas station. Here a short video where to find it:
+More to come in Update #2 next week!
+
+### [323] 2021-09-20  Hot Fix
+Game Hot Fix
+We spent the weekend working really hard to provide further fixes for the random crashes and also provide a proper fix for the issue of auto-saves not functioning correctly in later stages of the game.
+A big thank you! to all those players who support us by sending in their save games and provide additional information and even test some development builds. This helps us a lot in speeding up the process of identifying the issues and what is causing them.
+Stability
+- We discovered that Texture Streaming was responsible for a significant amount of random crashes in various circumstances. Those crashes have been fixed and it was not necessary to disable Texture Streaming like last time.
+- Various minor stability fixes that do add up to a more stable game and some extra checks in a few places that were potentially crashing the game.
+Save Games
+- Autosave should trigger every 4 minutes regardless of quest progression unless quest has it specifically prevented (First Dennis Quest as an example).
+- The Main Menu should properly detect saves and no longer wrongly grey out the Continue button.
+- Fixed an issue with Challenges where under certain circumstances you could skip the 'Upgrade Station to X' quest when loading a game.
+Quests
+- You should no longer be able to skip Painting Quest by getting rid of Dennis too quickly.
+- You should no longer be able to clear the hay-bales too quickly before the quest, and get stuck on the quest.
+Other
+- Gas Station opening/closing lever should no longer be stuck randomly and not interactable after loading the game.
+- Amount of litter and trash has been both further reduced. The effectiveness of employee cleaning ability remains unchanged from Update #1 for the time being. This is a stop gap measure until Update #2.
+- Added "Headbob" option (not localized yet) to the options menu. Its purpose is to disable camera motion on movement. This option by default is enabled.
+- Mini-golf should no longer give you infinite money.
+- Minor UI fixes
+- Some translation fixes, especially for Thai.
+We will now continue working on Update #2 that we plan to release later this week.
+
+### [322] 2021-09-21  Accident from Duality Games is out of Early Access!
+Hi everyone,
+in the early stages of our Gas Station Simulator and Winter Survival Simulator we got quite a bit of support from good friends at Duality Games. What better way to return the favour then to let you know, that their game Accident is out of Early Access and available today. They even updated it with some new scenario, cool video cut-scenes and a lot of other fixes. And it comes ith a 30% launch discount to boot :)
+In Accident you become a journalist discovering some past road accidents. Despite a lot of fun, the game has a strong educational value – you can learn how to act on the site of the road accident, what to do in case of emergency, how to perform a CPR and a lot more!
+
+### [321] 2021-09-25  Update #2
+Game Update #2
+This is the second update in a series of updates we are working in ordern to improve the game.
+The next update is already being work on, but we would rather do smaller, more frequent updates than have you wait for weeks on a large one.
+Stability & Performance
+- Fixed crashes related to DetachFromActor in Cash Register and Fueling mini-games.
+- Ultra Dynamic Sky should no longer update as often which increases performance.
+- FPS Lock is now set to 60 FPS by default. The setting will reset any current settings and activate on first run of the game after the update.
+- Early game dust particles were removed inside the station at Station Level 4+ as part of the upgrade (minor optimization).
+- NPC's were optimized a bit and should now take less resources, resulting in a performance increase.
+- Various performance improvements for level 4 and level 5 gas stations.
+Employees
+- Employees can now jog to get around faster if they have to cover a longer distance.
+- Employees should not get stuck in warehouse anymore. They will still go there for now, but they should be able to open doors and not get stuck. In the future will will prevent them from going to warehouse completely.
+Gameplay
+- All walls and roofs should again be paintable.
+- You should now be able to quit the Cash Register mini-game at any time with .
+- Sandstorms should now correctly spawn sand piles again.
+- If you hold a product in hand and put it on a shelf, it should no longer open the product placement menu.
+- Workshop mini-games should now show a 'key legend' displayed on the side. These might not be localized yet.
+- Items should now overlap less during the Cash Register mini-game. We also changed the scale of some items (newspapers, chips bags, etc.). Both these measures should result in making them less likely to go to the moon randomly.
+- Dennis should again make more sounds to make him more easily noticeable.
+- Calling the UFO using the Big Red Button when fuel truck arrives should no longer make the fuel from the fuel truck disappear. There will still be two trucks, of which one is empty, but that is a visual glitch to be fixed in an upcoming patch.
+- You should now be able to toggle Sandstorms, Dennis Stealing from Warehouse and Party Bus from the Gameplay Options menu to turn them off if you don't like any of them.
+Visuals
+- 87 Resolution Scale issue has been resolved and resolution scale should now save properly.
+- You should no longer see NPC overhead widgets when driving the digger or RC car.
+- The animations for no products founds on shelf has been tweaked.
+Save Game
+- Quicksave (F5) and Quickload (F9) have been added. These keys can't be currently remapped, but that will come in the next update.
+- Autosaves now scale up to 5. The newest auto-save will now correctly overwrite the oldest auto-save if 5 auto-saves are already present.
+- There should no longer be sparks on the cables after loading a saved game.
+Achievements
+- We made a lot of fixes to achievements. We also tried as often as possible to have achievements be triggered retroactively. We continue to work on achievements not triggering, but we figured we add at least some fixes to update rather than to wait for all of them. Please give it another try.
+Languages
+- Translations fixes and added some of the missing translations in various languges.
+- Employee UI in non-english languages should look nicer now.
+- Added Reset Character button to the in-game menu. When your character gets
+
+### [320] 2021-10-02  Win Gas Station Simulator in Airport Renovator
+The Airport Renovator demo is now out and our friends at Two Horizons are doing a cool giveaway, where you can win 10 copies of Gas Station Simulator!
+Click the link below, download the free game demo and enter the giveaway!
+

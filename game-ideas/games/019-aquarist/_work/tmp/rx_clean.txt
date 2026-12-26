@@ -1,0 +1,1 @@
+alg(a|e|en|ue|ues)\b|clean|putz|nettoy|limpi|limpar|глон|водоросл|чист|清洁|青苔|苔|コケ|掃除|청소|이끼|yosun|temizl|\bwip(e|ing)

@@ -1,0 +1,41 @@
+ADDRESS: https://steamspy.com/api.php?request=appdetails&appid=1669480
+READ ON: 2026-12-25
+
+{
+ "appid": 1669480,
+ "name": "Firefighting Simulator: Ignite",
+ "developer": "weltenbauer. Software Entwicklung GmbH",
+ "publisher": "astragon Entertainment",
+ "score_rank": 64,
+ "positive": 1780,
+ "negative": 411,
+ "userscore": 81,
+ "owners": "100,000 .. 200,000",
+ "average_forever": 1140,
+ "average_2weeks": 372,
+ "median_forever": 699,
+ "median_2weeks": 372,
+ "price": "1749",
+ "initialprice": "3499",
+ "discount": "50",
+ "ccu": 139,
+ "languages": "English, French, Italian, German, Spanish - Spain, Japanese, Korean, Polish, Portuguese - Brazil, Russian, Simplified Chinese, Traditional Chinese, Turkish, Portuguese - Portugal, Spanish - Latin America",
+ "genre": "Action, Simulation",
+ "tags": {
+  "Action": 74,
+  "Simulation": 74,
+  "Realistic": 45,
+  "3D": 43,
+  "Multiplayer": 37,
+  "Third Person": 32,
+  "Immersive Sim": 32,
+  "Co-op": 29,
+  "Family Friendly": 27,
+  "Physics": 25,
+  "Linear": 25,
+  "Online Co-Op": 21,
+  "Singleplayer": 21,
+  "Co-op Campaign": 13,
+  "Job Simulator": 5
+ }
+}

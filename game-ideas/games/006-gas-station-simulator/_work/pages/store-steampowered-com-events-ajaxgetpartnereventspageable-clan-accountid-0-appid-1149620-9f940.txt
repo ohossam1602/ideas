@@ -1,0 +1,70 @@
+ADDRESS: https://store.steampowered.com/events/ajaxgetpartnereventspageable/?clan_accountid=0&appid=1149620&offset=87&count=1&l=english
+READ ON: 2026-12-25
+
+{
+ "events": [
+  {
+   "gid": "502827075746398906",
+   "clan_steamid": "103582791465284088",
+   "event_name": "Booking, Guests, and Events – RV Camp DLC development update #1🔥",
+   "event_type": 28,
+   "appid": 1149620,
+   "server_address": null,
+   "server_password": null,
+   "rtime32_start_time": 1749143100,
+   "rtime32_end_time": 1749160800,
+   "comment_count": 0,
+   "creator_steamid": "0",
+   "last_update_steamid": "0",
+   "event_notes": "see announcement body",
+   "jsondata": "{\"localized_subtitle\":[\"Let's dive deeper into the main features that will be coming to the RV Camp DLC\",\"Tauchen wir tiefer in die Hauptfunktionen ein, die dem RV Camp DLC hinzugefügt werden\",\"Plongeons plus profondément dans les principales fonctionnalités qui seront ajoutées au DLC RV Camp\",null,null,\"Vamos a profundizar en las principales características que llegarán al DLC RV Camp\",\"下面我们深入聊聊房车营地DLC将带来的核心玩法亮点\",\"下面我們深入聊聊房車營地DLC將帶來的核心玩法亮點\",\"Давайте углубимся в основные функции, которые появятcя в DLC RV Camp\",null,null,null,\"Przyjrzyjmy się bliżej głównym funkcjom, które pojawią się w DLC RV Camp\",null,null,null,null,null,null,null,null,\"RV Camp DLC’ye gelecek ana özelliklere daha derinlemesine dalalım\",null,null,null,null,null,null,null,null,null],\"localized_summary\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_title_image\":[\"46c2d57bcd06d7902ff5dc1a15e66d9df0773658.jpg\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_capsule_image\":[\"8af9d375ebf49856df713a85b3b0fc1526706595.jpg\",\"e1d9198ee69dc49462016dfc56d63d7b96d8c858.jpg\",\"0e6cec2600ca847a05f806d090a4e560e38ae022.jpg\",null,null,\"0aa5ae7f84fcc8f221c966492838d3fd40cc6961.jpg\",null,null,\"411faddb3bfc08e64672dc252642ac7c563b09e9.jpg\",null,null,null,\"aa6c18eb9fb92f47300774f0f0b8800631739c11.jpg\",null,null,null,null,null,null,null,null,\"fae52bf236b90abee939691ed9985031c7dd6880.jpg\",null,null,null,null,null,null,null,null,null],\"bSaleEnabled\":false,\"sale_show_creator\":false,\"sale_sections\":[],\"sale_browsemore_text\":\"\",\"sale_browsemore_url\":\"\",\"sale_browsemore_color\":\"\",\"sale_browsemore_bgcolor\":\"\",\"localized_sale_header\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_overlay\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_product_banner\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_product_mobile_banner\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_logo\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"sale_font\":\"\",\"sale_background_color\":\"\",\"sale_header_offset\":530,\"referenced_appids\":[],\"bBroadcastEnabled\":false,\"broadcastChatSetting\":\"hide\",\"default_broadcast_title\":\"#Broadcast_default_title_dev\",\"localized_broadcast_title\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_broadcast_left_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_broadcast_right_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"broadcast_whitelist\":[],\"bScheduleEnabled\":false,\"scheduleEntries\":[],\"automatically_push_updated_source\":false,\"library_spotlight\":true}",
+   "announcement_body": {
+    "gid": "502827075746398907",
+    "clanid": "35762680",
+    "posterid": "0",
+    "headline": "Booking, Guests, and Events – RV Camp DLC development update #1🔥",
+    "posttime": 1749143148,
+    "updatetime": 1749179371,
+    "body": "[h1]Hey, Gas Jockeys! ⛽[/h1]\n\nThe past couple of days have been a hell of a ride for us – not only did we release long-awaited [url=https://store.steampowered.com/news/app/1149620?emclan=103582791465284088&emgid=502825815722951734]controller support[/url] along with the [url=https://store.steampowered.com/news/app/1149620?emclan=103582791465284088&emgid=562497971311083642]dynamic fuel prices update[/url] for Gas Station Simulator, but we also hosted our own Franchise Sale, where we finally announced a brand-new expansion for Gas Station Simulator. And that’s gonna be the main topic of today’s development update. If you somehow missed the initial announcement, feel free to check out the Steam page for some further information regarding the DLC.\n\nNow, today we’ll delve into some essential information – we’ll be talking about your potential guests (and their needs, and trust me – they can be very picky), how the whole booking system works within the game, and possible events you might encounter (it wouldn’t be a proper DLC without those, right?). So, hop in, fasten your seatbelt, and let’s ride! 🔥\n\n[img]{STEAM_CLAN_IMAGE}/35762680/8af9d375ebf49856df713a85b3b0fc1526706595.jpg[/img]\n\n[h2]Booking 📅[/h2]\n\nLet’s start from the very beginning. So far, every single DLC that we’ve released for Gas Station Sim has a go-to structure that contains all of the necessary details you need to know if you want to ensure proper functioning of your business. For the [url=https://store.steampowered.com/app/2782920/Gas_Station_Simulator__Car_Junkyard_DLC/]Car Junkyard DLC[/url] we have a board, for instance. With the RV Camp DLC, the situation is gonna be basically the same, but instead of a board, you’ll spend a huge chunk of your time going through the Guest Book (code name for now, might be changed in the future).\n\nNow, within the Guest Book, you will find all of the necessary details. This includes information about your guests (more on that below), available parking spots, campers waiting in the queue, and most importantly, a check-in option.\n\n[img]{STEAM_CLAN_IMAGE}/35762680/c5a9ebf3f8e1deefef08de96afff4ce94f8a2c27.jpg[/img]\n[i]Please keep in mind that the image above is still work-in-progress and does not showcase the actual footage that will be coming to the game. [/i]\n\n[h2]Guests 🧑[/h2]\n\nGuests are the equivalent of customers who stop by your gas station. However, every single guest has a certain set of services that you will need to complete to increase their wellness level, which, to put it simply – will result in higher income.\n\nNow, you might be wondering what kind of services you will have to provide. While that’s a pretty damn good question and ideally the topic for a whole new devlog, I can’t stop myself from giving you some spoilers. So, let’s say these services might include doing the laundry, setting up the SPA, or serving some juicy sausages right from the barbecue. But we’re more than open to your suggestions, so let us know in the comments what you think about these services and if you have any ideas, feel free to share them with us as well.\n\n[h2]Events 🎙️[/h2]\n\nAs I wrote at the beginning of this announcement – you wouldn’t call it a proper DLC without some DLC-related events. And that’s where the bad news comes into play, because you might expect the return of a real pain in the butt. Yes – I’m talking about Dennis. The disturbing kiddo doesn’t give up that easily, and in the RV Camp DLC, he will do whatever it takes to make your guests’ lives miserable. Let’s see below what he has in store this time 👇\n\n[img]{STEAM_CLAN_IMAGE}/35762680/e3fb6d60b3f4c186bc42389682e80019486ca0c8.jpg[/img]\n\n[i]Just like the above – this is only to showcase you heavy work-in-progress stuff, so you can better understand and visualize the whole feature. [/i]\n\n[h2]WDC World Ocean Day Charity Sale 🐬[/h2]\n\nWe are excited to announce that we are supporting WDC, Whale and Dolphin Conservation, for World Ocean Day!\n\nThe WDC World Ocean Day Sale starts today and runs until 12th June, 10am PDT 2025, and you can save a fin-tastic 45% off Gas Station Simulator. We will also donate 10% of our net profits to WDC to support their conservation work.\n\n[h2]How your support will help this year 🤔[/h2]\n\nBy purchasing games from this year’s World Ocean Day sale, you will help WDC continue their global conservation work, as well as their ghost gear removal project, funding 10 missions for divers to remove lethal entanglement hazards to marine life (and scuba divers) from reefs, seabeds, and shipwrecks in UK seas.\n\nWhales and dolphins are awe-inspiring, intelligent beings. The ocean produces more oxygen and absorbs more carbon than all of Earth's forests combined, and whales help it flourish. Yet 300,000 whales die in fishing gear every year.\n\n[url=https://bit.ly/WODSale25][img]{STEAM_CLAN_IMAGE}/35762680/e38cddd5275d93344bf208c7b6f8826b10dc9878.png[/img][/url]\n\n[h2]Stay up-to-date 📰[/h2]\n\nUnfortunately, every great thing must come to an end! As always, feel free to share your feedback with us in the comments down below. You can expect the next development update for RV Camp DLC by the end of this month, where we’ll dive into the story aspect of the DLC as well as the main character – Ruby. Don’t forget to wishlist the DLC if you want to stay in the loop of everything RV Camp DLC, and until then, enjoy your day and weekend ahead and we will hear from each other by the end of June.\n\nhttps://store.steampowered.com/app/3543920/Gas_Station_Simulator__RV_Camp_DLC/\n[i]P.S. At long last, our pals at Garage Monkeys have unleashed Car Dealer Simulator! Now you can rev up your entrepreneurial dreams, negotiating deals, haggling like a pro, and pretending to know what \"force majeure\" means. And if your wallet’s feeling shy, grab the bundle with Gas Station Simulator for an extra dose of automotive madness—in one package, less cash needed! Hurry, before pixels sell out![/i]\n\nhttps://store.steampowered.com/app/2404880/Car_Dealer_Simulator/\n\n~Sewek",
+    "commentcount": 20,
+    "tags": [
+     "mod_reviewed",
+     "ModAct_1428110219_1749144409_0",
+     "ModAct_1751555285_1749180395_4"
+    ],
+    "language": 0,
+    "hidden": 0,
+    "forum_topic_id": "599654566727822637",
+    "event_gid": "502827075746398906",
+    "voteupcount": 413,
+    "votedowncount": 19,
+    "ban_check_result": 0,
+    "banned": 0
+   },
+   "published": 1,
+   "hidden": 0,
+   "rtime32_visibility_start": 1749143100,
+   "rtime32_visibility_end": 0,
+   "broadcaster_accountid": 0,
+   "follower_count": 0,
+   "ignore_count": 0,
+   "forum_topic_id": "599654566727822637",
+   "rtime32_last_modified": 1776794310,
+   "news_post_gid": "0",
+   "rtime_mod_reviewed": 1749180395,
+   "featured_app_tagid": 0,
+   "referenced_appids": [],
+   "build_id": 0,
+   "build_branch": "",
+   "unlisted": 0,
+   "rtime_created": 0,
+   "votes_up": 413,
+   "votes_down": 19,
+   "comment_type": "ForumTopic",
+   "gidfeature": "1628537372818270260",
+   "gidfeature2": "599654566727822637",
+   "clan_steamid_original": "103582791465284088"
+  }
+ ],
+ "success": 1
+}

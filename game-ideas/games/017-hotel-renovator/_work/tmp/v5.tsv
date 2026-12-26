@@ -1,0 +1,4 @@
+P325	[0-9]+ ?(hours|hrs|h\b)|hour
+P981	geld|money
+P285	grind|lang|zäh|langweil|нуд|долг|скуч
+P111	pleasant|music|sound|cheer

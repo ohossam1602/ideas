@@ -1,0 +1,46 @@
+ADDRESS: https://steamspy.com/api.php?request=appdetails&appid=1662480
+READ ON: 2026-12-25
+
+{
+ "appid": 1662480,
+ "name": "Nuclear Blaze",
+ "developer": "Deepnight Games",
+ "publisher": "Deepnight Games",
+ "score_rank": 97,
+ "positive": 755,
+ "negative": 30,
+ "userscore": 96,
+ "owners": "0 .. 20,000",
+ "average_forever": 0,
+ "average_2weeks": 0,
+ "median_forever": 0,
+ "median_2weeks": 0,
+ "price": "199",
+ "initialprice": "999",
+ "discount": "80",
+ "ccu": 2,
+ "languages": "English, French, German, Spanish - Spain, Japanese, Portuguese - Brazil, Russian, Simplified Chinese, Turkish, Spanish - Latin America, Basque",
+ "genre": "Action, Adventure, Indie",
+ "tags": {
+  "2D Platformer": 157,
+  "Atmospheric": 145,
+  "Exploration": 142,
+  "Mystery": 137,
+  "Action-Adventure": 135,
+  "Colorful": 129,
+  "Family Friendly": 127,
+  "Casual": 125,
+  "Short": 124,
+  "Platformer": 113,
+  "Singleplayer": 107,
+  "Action": 97,
+  "Side Scroller": 95,
+  "Pixel Graphics": 94,
+  "2D": 94,
+  "Indie": 93,
+  "Adventure": 85,
+  "Survival": 83,
+  "Combat": 71,
+  "Story Rich": 56
+ }
+}

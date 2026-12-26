@@ -1,0 +1,157 @@
+ADDRESS: https://smsimhub.com/guides/beginner-tips/
+READ ON: 2026-12-25
+
+# Supermarket Simulator Beginner Tips: First Week Checklist
+
+# Supermarket Simulator Beginner Tips
+
+Everything you need to survive your first week running a supermarket — with data, step-by-step checklists, and community-tested strategies.
+
+Updated for Patch 1.6.0 UI and pricing changes.
+
+## Understanding the Basics
+
+Supermarket Simulator by Nokta Games puts you in charge of a small grocery store. Your goal is simple: buy low, sell high, keep shelves stocked, and grow from a tiny corner shop into a retail empire. Get Supermarket Simulator on Steam and start building your store today. The game features both single-player and online co-op modes (up to 4 players), with Steam Cloud saves so you never lose progress.
+
+You interact with almost everything directly — grab boxes from delivery pallets, physically place items on shelves, operate the checkout register, and even chase down shoplifters. There is no traditional pause button; time keeps moving while you manage your store. One in-game day typically lasts 15-20 minutes of real time, depending on how efficiently you work.
+
+Key Mechanics at a Glance
+- • Time: Real-time gameplay — no pause. Plan ahead.
+- • Money: Start with ~$2,000. Every decision matters early.
+- • Inventory: Physical items. You carry boxes, open them, and place products by hand.
+- • Customers: Dynamic AI with patience meters, price sensitivity, and shopping lists.
+- • Staff: Hire cashiers, restockers, security, and cleaners as you grow.
+
+## Your First Day: Step-by-Step Checklist
+
+The first day sets the tone for your entire playthrough. Follow this checklist to maximize your starting capital and avoid common early-game pitfalls.
+
+### Step 1: Accept and Unpack Your Delivery
+
+Your first delivery arrives on a pallet outside the store. Grab the boxes one by one, carry them inside, and place them on the floor near shelves. Open each box (hold the interaction key) and place items on empty shelf slots. Empty shelves mean zero sales — this is your highest priority.
+
+### Step 2: Set Prices with Presets or the Pricing Gun
+
+Use the pricing gun for individual shelves, or use the Patch 1.6.0 pricing preset buttons and Bulk Pricing in the Pricing App when you need to update several products. Set retail prices at 1.2x to 1.3x cost for essentials (bread, milk, eggs) and 1.4x to 1.5x cost for snacks and drinks. Do not overprice on day one — customer count is more important than margin early on.
+
+### Step 3: Open the Store
+
+Flip the Open sign near the entrance. Customers will start arriving within 30-60 seconds. Stay near the checkout register — they will not wait forever. If a customer stands at the register too long, they abandon their cart and leave.
+
+### Step 4: Handle Checkout and Watch for Feedback
+
+Ring up each customer by scanning their items. Watch the feedback bubbles above their heads: green smiley = good price, yellow neutral = acceptable, red angry = overpriced. Adjust prices during slow periods based on this feedback.
+
+### Step 5: Review End-of-Day Summary
+
+After closing, a summary screen shows profit, expenses, customer count, and average satisfaction. Day 1 profit typically ranges from $150-$400 depending on pricing and stock levels. Use this data to plan tomorrow's orders.
+
+## Patch 1.6.0 Settings Beginners Should Know
+
+### Readability Mode
+
+Turn it on if shelf labels, market screens, or UI text feel hard to read on a small screen.
+
+### Pricing Presets
+
+Use preset percentage buttons to set common markups faster without recalculating each product.
+
+### Order Toggles
+
+Disable Online Orders or Wholesale Orders only when you want to simplify ordering practice.
+
+## Pricing for Beginners: Data-Driven Markup Guide
+
+One of the most common mistakes new players make is pricing too aggressively. If customers think your prices are too high, they will leave without buying — and negative word-of-mouth reduces foot traffic over time. Here is a data-backed starting point based on community testing from Steam forums and Reddit (r/SupermarketSimulator).
+| Product Category | Recommended Markup | Example (Wholesale → Retail)
+| Bread, Milk, Eggs | 1.2x – 1.3x | $2.50 → $3.25
+| Snacks, Soft Drinks | 1.3x – 1.5x | $1.20 → $1.80
+| Frozen Foods | 1.4x – 1.6x | $4.00 → $6.00
+| Alcohol & Tobacco | 1.5x – 2.0x | $8.00 → $14.00
+| Electronics | 1.8x – 2.2x | $15.00 → $30.00
+
+Pay attention to the customer feedback bubbles above their heads. Green smiley faces mean good prices; red angry faces mean you are overcharging. Adjust gradually and find the sweet spot for each product category. A good rule of thumb: if more than 20% of customers show red faces, lower prices by 10%.
+
+## When to Hire Your First Employee
+
+Do not rush to hire staff. In the early game, your own labor is free. Once you have at least 6-8 shelves and find yourself constantly running between restocking and checkout, consider hiring a cashier. Cashiers handle the register so you can focus on keeping shelves full.
+
+Hiring Thresholds (Community-Tested)
+- • First Cashier: Daily profit ≥ $500, 6+ shelves, checkout takes >50% of your time.
+- • First Restocker: Daily profit ≥ $800, 10+ shelves, restocking takes >40% of your time.
+- • Security: Daily profit ≥ $1,200, shoplifters steal >$50/day on average.
+- • Cleaner: Daily profit ≥ $1,500, store has 12+ shelves or frequent spill events.
+
+Wait until you have steady daily profits of at least $500 before adding staff. A cashier's daily wage starts at around $80-$120 depending on skill level. If your profit margin is thin, that wage can turn a profitable day into a loss.
+
+## Common Beginner Mistakes to Avoid
+
+### Mistake #1: Overpricing Everything
+
+New players often set 2x markup across the board. Customers leave, satisfaction drops, and foot traffic plummets. Start conservative (1.2x-1.3x) and raise slowly as you learn price sensitivity.
+
+### Mistake #2: Buying Too Many Perishables
+
+Bread, milk, produce, and baked goods spoil quickly. Ordering 50 units of bread on day 2 is a guaranteed loss. Order perishables in small batches (10-15 units) and restock every 1-2 days.
+
+### Mistake #3: Hiring Staff Too Early
+
+A cashier earning $100/day when your profit is $200/day eats 50% of your margin. Do everything yourself until daily profit consistently exceeds $500.
+
+### Mistake #4: Ignoring the Mop
+
+Spills lower cleanliness ratings, which reduces customer satisfaction and spending. Buy the mop ($15) on day one and clean spills immediately. It pays for itself within a single day.
+
+### Mistake #5: Expanding Before Profiting
+
+Floor expansions cost $2,000-$5,000. Players often expand too early, leaving them cash-strapped and unable to stock new shelves. Wait until you have $3,000+ in reserve after filling all current shelves.
+
+## Quick Tips from the Community
+
+Keep a small stockpile of fast-moving items (snacks, drinks) behind the counter so you can restock quickly during rush hours.
+
+Cleanliness matters. Spills and trash lower customer satisfaction. Grab the mop early and clean regularly.
+
+Watch for shoplifters — they appear as suspicious customers who grab items and head for the exit without paying. Confront them before they leave.
+
+Expand shelf space before buying expensive products. More shelf slots = more revenue potential. Shelves cost $50-$150 each — far cheaper than floor expansion.
+
+Use the in-game computer to check the online market. Bulk orders often have 5-10% discounts compared to buying the same items at the local market.
+
+Place candy and gum on a small shelf next to the checkout. Customers waiting in line often grab these impulse items, adding extra profit with zero effort.
+
+## Related Guides
+
+### Money Making Guide
+
+Learn pricing strategies, high-profit products, and promotional timing to maximize your revenue.
+
+### Product Tier List
+
+See every product ranked by profit margin, demand, and management difficulty.
+
+### Profit Calculator
+
+Calculate profit margins for any product with suggested retail prices.
+
+## Frequently Asked Questions
+
+### Q: How long is one in-game day?
+
+A: One in-game day lasts approximately 15-20 minutes of real time, depending on how efficiently you manage tasks. The day ends when you flip the Closed sign or when the automatic closing time triggers (usually around 10 PM in-game time).
+
+### Q: Can I play with friends?
+
+A: Yes. Supermarket Simulator supports online co-op for up to 4 players. One player hosts the store, and others can join to help with restocking, checkout, and cleaning. Co-op mode shares revenue and expenses equally among all players.
+
+### Q: What happens if I run out of money?
+
+A: If your balance drops below $0, you cannot place new orders or hire staff. However, you can still sell existing stock. Focus on selling what you have, minimize expenses, and build back to positive cash flow. The game does not have a game over state — you can always recover.
+
+### Q: How do I unlock alcohol and tobacco sales?
+
+A: Purchase the appropriate license from the in-game computer. The alcohol license costs approximately $500-$800 and the tobacco license costs $300-$500 (prices vary by game version). These are among the highest-margin products in the game and pay for themselves within 3-5 days.
+
+### Q: Do decorations actually do anything?
+
+A: Decorations (plants, posters, lighting) improve the store atmosphere rating, which has a small but measurable effect on customer patience and satisfaction. They are not essential early on, but become worthwhile once you have stable profits. The Decorator achievement requires placing 20 decorations.

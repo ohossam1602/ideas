@@ -1,0 +1,223 @@
+ADDRESS: https://www.magicgameworld.com/?p=17046
+READ ON: 2026-12-25
+
+# PC Building Simulator - 3DMark Scores - Magic Game World
+
+April 5, 2018
+
+3
+
+ArticlesPC Building Simulator
+
+# PC Building Simulator – 3DMark Scores
+
+Falagar
+
+If you’ve spent any time with PC Building Simulator, you know that 3DMark jobs can be a real headache. A customer comes in wanting a specific benchmark score, and you’re left guessing which combination of CPU, GPU, and RAM will actually hit that number without blowing the budget. Get it wrong and you’re wasting money on parts that don’t move the needle. The game doesn’t exactly spell out how the scoring formula works either, so a lot of it feels like trial and error — unless you know what to look for. We’ve put together a breakdown of 3DMark scores and the hardware combos that produce them, so you can nail those benchmark jobs without the guesswork.
+
+## 3DMark Scores
+
+SCORE – GPU (GPU Score) + CPU (CPU Score) + X sticks @ XXXXMhz
+
+1109 – Shean GeForce GTX 750 Ti GAMER (1163) + Intel Celeron G3900 (879) + 2 sticks @ 2133Mhz
+
+1252 – Shean GeForce GTX 750 Ti GAMER (1163) + Intel Pentium G4520 (2220)
+
+1543 – MSI Radeon R7 370 GAMING 4G (1574) + Intel Celeron 3930 (1392)
+
+1629 – GIGABYTE GeForce GTX 1050 Windforce OC 2G (1556) + Intel Pentium G4520 (2220)
+
+1692 – MSI Radeon R7 370 GAMING 4G (1574) + Intel Core i5-7400 (2958)
+
+1926 – EVGA GeForce GTX 1050 Ti GAMING (1966) + Intel Pentium G4400 (1730)
+
+1983 – EVGA GeForce GTX 1050 Ti GAMING (1966) + Intel Pentium G4500 (2089)
+
+2000 – EVGA GeForce GTX 1050 Ti GAMING (1966) + Intel Core i3-6100T (2222)
+
+2029 – DFL Radeon R9 280 GR8 3G (2019) + Intel Pentium G4500 (2089)
+
+2046 – DFL Radeon R9 280 GR8 3G (2019) + Intel Pentium G4600 (2219)
+
+2070 – MSI GeForce GTX 1050 Ti GAMING X 4G (2046) + Intel Pentium G4520 (2220)
+
+2099 – MSI GeForce GTX 1050 Ti GAMING 4G (1992) + AMD Ryzen 3 Quad Core 1300X (3023)
+
+2143 – MSI GeForce GTX 1050 GAMING 2G (2046) + AMD Ryzen 3 Quad Core 1300X (2932)
+
+2150 – GIGABYTE GeForce GTX 1050 Ti Windforce OC 4G (2046) + AMD Ryzen 3 Quad Core 1300X (3023)
+
+2160 – MSI Radeon R9 280 GAMING 3G LE (2057) + AMD Ryzen 3 Quad Core 1300X (3023)
+
+2326 – MSI GeForce GTX 960 GAMING 4G LE (2123) + AMD Ryzen 5 Six Core 1600 (5108) + 1 stick @ 2666Mhz
+
+2370 – MSI GeForce GTX 960 GAMING 4G (2225) + AMD Ryzen 5 Quad Core 1500X (3760)
+
+2380 MSI GeForce GTX 960 GAMING 4G (2225) + AMD Ryzen 5 Quad Core 1500X (3760) + 2 sticks @ 2666Mhz
+
+2454 – MSI Radeon RX 470 GAMING X 4G (3589) + Intel Celeron G3900 (879)
+
+2629 – MSI Radeon R9 380 GAMING 2G (2685) + Intel Core i3-6320 (2352) + 1 stick @ 2666Mhz
+
+2794 – MSI Radeon R9 380 GAMING 4G (2685) + AMD Ryzen 5 Quad Core 1400 (3630)
+
+2874 – MSI GeForce GTX 970 GAMING LE 100ME (3286) + Intel Pentium G4400 (1681)
+
+3096 – Shean GeForce GTX 970 GAMER (3193) + AMD Ryzen 3 Quad Core 1200 (2645)
+
+3244 – MSI Radeon RX 470 GAMING X 4G (3589) + Intel Core i3-6100T (2101)
+
+3285 – MSI Radeon RX 470 GAMING X 4G (3589) + Intel Pentium G4520 (2220)
+
+3366 – Shean GeForce GTX 970 GAMER (3193) + Intel Core i7-6700k (4862) + 2 sticks @ 2666Mhz
+
+3370 – MSI GeForce GTX 1060 GAMING X 3G (3650) + Intel Core i3-6320 (2352) + 1 stick @ 2666Mhz
+
+3375 – Shean GeForce GTX 970 GAMER XL (3348) + AMD Ryzen 5 Quad Core 1400 (3543)
+
+3450 – MSI Radeon RX 470 GAMING 8G (3539) + AMD Ryzen 3 Quad Core 1300X (3023)
+
+3493 – MSI GeForce GTX 970 GAMING LE 100ME (3286) + AMD Ryzen 5 Six Core 1600 (5440) + 2 sticks @ 2400Mhz
+
+3579 – MSI GeForce GTX 980 GAMING 4G LE (4051) + Intel Core i3-6100T (2156) + 1 stick @ 2666Mhz
+
+3607 – MSI Radeon RX 470 GAMING X 8G (3589) + AMD Ryzen 5 Quad Core 1400 (3716) + 2 sticks @ 2666Mhz
+
+3652 – MSI GeForce GTX 1060 GAMING X 3G (3650) + AMD Ryzen 5 Quad Core 1500X (3664) + 1 stick @ 2666Mhz
+
+3685 – MSI Radeon RX 570 GAMING X 4G (3708) + Intel Core i5-6600K (3564) + 1 stick @ 2666Mhz
+
+3689 – MSI Radeon RX 470 GAMING 4G (3539) + Intel Core i7-6700k (4862) + 2 sticks @ 2666Mhz
+
+3694 – MSI GeForce GTX 1060 GAMING VR X 3G (3701) + Intel Core i5-6600K (3657)
+
+3701 – MSI Radeon RX 570 GAMING X 8G (3708) + AMD Ryzen 5 Quad Core 1500X (3664) + 1 stick @ 2666Mhz
+
+3728 – MSI Radeon RX 570 GAMING X 4G (3708) + Intel Core i5-6600K (3849) + 2 sticks @2666Mhz
+
+3735 – MSI GeForce GTX 1060 GAMING 6G (3767) + Intel Core i5-7500 (3564) + 2 sticks @ 2666Mhz
+
+3751 – DFL Radeon R9 290 GR8TOR (3717) + Intel Core i7-6700 (3962)
+
+3844 – DFL Radeon R9 290 GR8TOR (3717) + Intel Core i7-6700k (4773)
+
+3848 – MSI GeForce GTX 1060 GAMING X 3G (3650) + AMD Ryzen 5 Six Core 1600 (5558) + 2 sticks @ 2666Mhz
+
+3975 – MSI Radeon R9 390 GAMING 8G (4041) + Intel Core i7-6700 (3639)
+
+4011 – MSI Radeon RX 570 GAMING X 8G (3708) + AMD Ryzen 7 Eight Core 1700X (7477) + 2 sticks @ 2666Mhz
+
+4064 – MSI Radeon RX 480 GAMING X 8G (4089) + AMD Ryzen 5 Quad Core 1500X (3933) + 2 sticks @ 2666Mhz
+
+4099 – Shean GeForce GTX 980 GAMER XL (4130) + AMD Ryzen 5 Quad Core 1500X (3933) + 2 sticks @ 2666Mhz
+
+4166 – MSI Radeon R9 480 GAMING 8G (4024) + AMD Ryzen 5 Quad Core 1600X (5210) + 1 stick @ 2666Mhz
+
+4228 – MSI Radeon R9 390X GAMING 8G (4334) + AMD Ryzen 5 Quad Core 1400 (3716) + 2 sticks @ 2666Mhz
+
+4268 – MSI Radeon R9 390X GAMING 8G (4334) + AMD Ryzen 5 Quad Core 1500X (3933) + 2 sticks @ 2666Mhz
+
+4270 – GIGABYTE AORUS GeForce GTX 1060 Xtreme Edition 6G (4083) + AMD Ryzen 5 Six Core 1600X (5778) + 2 sticks @ 2666Mhz
+
+4473 – MSI Radeon RX 580 GAMING+ 8G (4438) + Intel Core i7-6700K (4685) + 2 sticks @ 2133Mhz
+
+4482 – MSI Radeon R9 390X GAMING 8G (4334) + AMD Ryzen 5 Six Core 1600 (5558) + 2 sticks @ 2666Mhz
+
+4502 – MSI Radeon R9 390X GAMING 8G (4334) + AMD Ryzen 5 Quad Core 1600X (5778) + 2 sticks @ 2666Mhz
+
+4704 – MSI GeForce GTX 980 Ti GAMING 6G GOLDEN EDITION (5454) + AMD Ryzen 3 Quad Core 1200 (2645) + 1 stick @ 2133Mhz
+
+4854 – EVGA GeForce GTX 1070 GAMING (5366) + AMD Ryzen 3 Quad Core 1300X (3153) + 2 sticks @ 2666Mhz
+
+5030 – EVGA GeForce GTX 1070 GAMING (5366) + AMD Ryzen 5 Quad Core 1400 (3716) + 2 sticks @ 2666Mhz
+
+5087 – EVGA GeForce GTX 1070 GAMING (5366) + AMD Ryzen 5 Quad Core 1500X (3933) + 2 sticks @ 2666Mhz
+
+5162 – EVGA GeForce GTX 1080 GAMING (6896) + Intel Core i3-6100T (2129) + 1 stick @ 2400Mhz
+
+5393 – EVGA GeForce GTX 1070 GAMING (5366) + AMD Ryzen 5 Six Core 1600 (5558) + 2 sticks @ 2666Mhz
+
+5423 – EVGA GeForce GTX 1070 GAMING (5366) + AMD Ryzen 5 Six Core 1600 (5771) + 3 sticks @ 2133Mhz
+
+5560 – EVGA GeForce GTX 1070 GAMING (5366) + AMD Ryzen 7 Eight Core 1700 (7002) + 2 sticks @ 2666Mhz
+
+5603 – EVGA GeForce GTX 1070 GAMING (5366) + AMD Ryzen 7 Eight Core 1700X (7477) + 2 sticks @ 2666Mhz
+
+5674 – MSI GeForce GTX 980 Ti Gaming 6G (5454) + AMD Ryzen 7 Eight Core 1800x (7360)
+
+6013 – MSI GeForce GTX 1070 GAMING Z 8G (5834) + AMD Ryzen 7 Eight Core 1700X (7280)
+
+6032 – MSI GeForce GTX 1070 GAMING Z 8G (5834) + AMD Ryzen 7 Eight Core 1700X (7477) + 2 sticks @ 2666Mhz
+
+7328 – GIGABYTE AORUS GeForce GTX 1080 Xtreme Edition 8GB (7680) + Intel Core i7-7700k (5818) + 4 sticks @ 2133Mhz
+
+7383 – GIGABYTE AORUS GeForce GTX 1080 Xtreme Edition 8G (7680) + AMD Ryzen 7 Eight Core 1700X (7081) + 2 sticks @ 2133Mhz
+
+8228 – EVGA GeForce GTX 1080 Ti GAMING 11G (8266) + AMD Ryzen Threadripper Eight Core 1900X (8020) + 4 sticks @ 2666Mhz
+
+8512 – EVGA GeForce GTX 1080 Ti GAMING 11G (8266) + AMD Ryzen Threadripper Eight Core 1900X (10247) + 8 sticks @ 2666Mhz
+
+### Cartoon Crime is a new GTA-like with two secret UFO labs
+
+### From Royal Match to Bannerlord, Turkey’s Game Scene Is Hard to Pigeonhole
+
+### Might and Magic IV and V’s Open-Source Engine Adds Steam Deck Controls
+
+### Cartoon Crime Is Out of Early Access, and There’s a Tank in the Desert
+
+### ALLFATHER Is a First-Person Norse Roguelike With Punishing Combat
+
+### Gallipoli Takes BlackMill’s WW1 Series Somewhere It Hasn’t Been Before
+
+### New GTA-Like Indie Game ‘Cartoon Crime’ Swaps Between 3D and Top-Down Views
+
+### Cralon RPG First Look: The Quirky New Dungeon Crawler From Gothic Creators
+
+### Tattered Banners Is a Medieval Tactics RPG Where the Paycheck Comes With Blood on It
+
+### Ancient Wars: Sparta HD Brings Old School RTS Sieges Back in 2026
+
+### They Are Here Is a New UFO Horror Game About Alien Abductions
+
+### A Kobold Story: Trenchcoat Adventurer Is a Hand-Drawn Dungeon Crawler You Need to Play
+
+##
+
+Falagar
+
+He is the founder and editor of Magic Game World. He loved gaming from the moment he got a PlayStation 1 with Gran Turismo on his 7th birthday.
+
+View all posts
+
+HomeArticlesPC Building Simulator - 3DMark Scores
+
+#### 3 COMMENTS
+
+Gigabyte aorus geforce gtx 1080 ti X.E. 11gb(9110)/ ADM Threadripper Sixteen Core 1950x(14769)/ corsair dominator platnum 4 gb x8@4000mhz 9665
+
+Reply
+
+AMD Ryzen 7 eight core 1800x / (dual) MSI GeFORCE 1070 Gaming Z 8G / 4x CORSAIR Dominator Platinum 16gb @3200mhz
+3d mark score- 10905
+
+Reply
+
+intel celeron @99999999 3d makr scor
+
+Reply
+
+### LEAVE A REPLY Cancel reply
+
+#### Did you miss this...
+
+### Cartoon Crime is a new GTA-like with two secret UFO labs
+
+December 7, 2026
+
+### From Royal Match to Bannerlord, Turkey’s Game Scene Is Hard to Pigeonhole
+
+November 12, 2026
+
+### Might and Magic IV and V’s Open-Source Engine Adds Steam Deck Controls
+
+November 12, 2026

@@ -1,0 +1,354 @@
+ADDRESS: https://steamcommunity.com/app/2300320/discussions/0/6589423877370159966
+READ ON: 2026-12-25
+
+# What is wrong with the selling points/ pricing in this game? :: Farming Simulator 25 General Discussions
+
+Store Page
+
+Farming Simulator 25
+
+All Discussions Screenshots Artwork Broadcasts Videos News Guides Reviews
+
+### Farming Simulator 25
+
+Store Page
+
+View Stats:
+
+Global Achievements
+
+Farming Simulator 25 > General Discussions > Topic Details
+
+Boaten
+
+View Profile View Posts
+
+15 Nov, 2024 @ 11:47pm
+
+Report this post
+
+What is wrong with the selling points/ pricing in this game?
+
+I've been doing a bit of silage to get some money. Sold 24 bales of silage to the animal dealer on riverbend. According to my calculations with each bale being 5500 sold for a price of 220(which i assume is per 1,000 L?) I should be getting 29,040. I got 10,018. This happends everytime i sell. I dont know what to do, making money is basically impossible in this game for me at the moment.
+
+Can anyone give some insight in this?
+
+< >
+
+Showing 1-15 of 18 comments
+
+Nasder
+
+View Profile View Posts
+
+15 Nov, 2024 @ 11:49pm
+
+Report this post
+
+Did you let the bales ferment into silage or did you sell them while they were still grass?
+
+#1
+
+Boaten
+
+View Profile View Posts
+
+15 Nov, 2024 @ 11:51pm
+
+Report this post
+
+Originally posted by Nasder:
+Did you let the bales ferment into silage or did you sell them while they were still grass?
+
+Yes i am not new to the series. I am sure i did everything right. I just dont know if there is a bug or something i'm missing. But it was 100% silage. 24 150cm bales. Feel free to check my math as well. But i am 99% sure it is correct.
+
+#2
+
+Nasder
+
+View Profile View Posts
+
+15 Nov, 2024 @ 11:56pm
+
+Report this post
+
+Which map did you do it on? Which sellpoint did you use?
+
+#3
+
+Boaten
+
+View Profile View Posts
+
+15 Nov, 2024 @ 11:56pm
+
+Report this post
+
+Originally posted by Nasder:
+Which map did you do it on? Which sellpoint did you use?
+
+Riverbend springs animal dealer
+
+#4
+
+Nasder
+
+View Profile View Posts
+
+16 Nov, 2024 @ 12:08am
+
+Report this post
+
+Right-o, I'll do a quick check to see if I get the same experience. Haven't touched silage bales on my end yet.
+
+Bought square bale from store for quick test
+5000l silage bale
+sell price 220
+Sold for 1102
+
+Since you didn't even get half your expected price. I can only guess it was still grass.
+
+So either you made an error selling it while it was grass
+Or there is an issue where the game didn't recognize the fermented state.
+
+But the later would have created an uproar if it was true.
+
+Any mod or anything that might interfere with things?
+
+#5
+
+Boaten
+
+View Profile View Posts
+
+16 Nov, 2024 @ 12:11am
+
+Report this post
+
+Originally posted by Nasder:
+Right-o, I'll do a quick check to see if I get the same experience. Haven't touched silage bales on my end yet.
+
+Bought square bale from store for quick test
+5000l silage bale
+sell price 220
+Sold for 1102
+
+Since you didn't even get half your expected price. I can only guess it was still grass.
+
+So either you made an error selling it while it was grass
+Or there is an issue where the game didn't recognize the fermented state.
+
+But the later would have created an uproar if it was true.
+
+Any mod or anything that might interfere with things?
+
+As i said i am 100% sure it was silage. that's what the game says at least.
+I suspect that it is a bug with the bale storage which i take it out from after it is done fermenting, or a bug with the difficulty, because i started on hard and went to normal.
+
+But it was silage.
+
+#6
+
+Boaten
+
+View Profile View Posts
+
+16 Nov, 2024 @ 12:19am
+
+Report this post
+
+Originally posted by Nasder:
+Right-o, I'll do a quick check to see if I get the same experience. Haven't touched silage bales on my end yet.
+
+Bought square bale from store for quick test
+5000l silage bale
+sell price 220
+Sold for 1102
+
+Since you didn't even get half your expected price. I can only guess it was still grass.
+
+So either you made an error selling it while it was grass
+Or there is an issue where the game didn't recognize the fermented state.
+
+But the later would have created an uproar if it was true.
+
+Any mod or anything that might interfere with things?
+
+Also noticed that bales i sell return to my storage??????? They return with slightly less silage in them, so i think the money i get is from a tiny bit of silage sold from my bales before they return
+
+Last edited by Boaten; 16 Nov, 2024 @ 12:20am
+
+#7
+
+Nasder
+
+View Profile View Posts
+
+16 Nov, 2024 @ 12:20am
+
+Report this post
+
+You will lose money but buy a silage bale from the store and sell it at the animal dealer and see if that gives you the proper amount.
+
+#8
+
+Nasder
+
+View Profile View Posts
+
+16 Nov, 2024 @ 12:21am
+
+Report this post
+
+Originally posted by LillePuus:
+
+Also noticed that bales i sell return to my storage???????
+
+That is weird, playing online or you own save?
+
+Because something is messed up.
+
+Go through the proper support channel and get things to GIANTS so they can take a look at it.
+
+#9
+
+Boaten
+
+View Profile View Posts
+
+16 Nov, 2024 @ 12:25am
+
+Report this post
+
+Originally posted by Nasder:
+You will lose money but buy a silage bale from the store and sell it at the animal dealer and see if that gives you the proper amount.
+
+Sold a 5,000 bale now at 218, got 1097, so its definitely something with the bale storage.
+
+#10
+
+Boaten
+
+View Profile View Posts
+
+16 Nov, 2024 @ 12:40am
+
+Report this post
+
+Originally posted by Nasder:
+
+Originally posted by LillePuus:
+
+Also noticed that bales i sell return to my storage???????
+
+That is weird, playing online or you own save?
+
+Because something is messed up.
+
+Go through the proper support channel and get things to GIANTS so they can take a look at it.
+
+I am in SP. Did submit a report on giants. Just wondering what they are doing. Several minor issues in the game. Wondering when they will release another update?
+
+#11
+
+Jean Roque de Lartigue
+
+View Profile View Posts
+
+12 Jan @ 7:26am
+
+Report this post
+
+Hey, sorry to bump your post but i've been running in a similar issue: I'm getting paid about 2.5× the listed price when selling anything. I have sold 1800L of milk at a listed price of 722€, which should have resulted in a 1300€ benefit, yet I got paid 3250€, which means the actual selling price was 1805€. I'm playing on Hard so I thought it was a lingering price from when I absentmindedly started this save on Easy, but I checked and the prices do not match either: milk is currently 2166€ on Easy, and 1300€ in Normal. I have a couple mods but I recall this issue happening beforehand. I'm playing on the Pichonnière map.
+
+#12
+
+Philonious Rex
+
+View Profile View Posts
+
+12 Jan @ 5:01pm
+
+Report this post
+
+I was getting ready to make a post about Silage pricing when selling because it doesn't make sense to me.
+5500 Liter round bales of silage sell for on average about 1600 but the buy price is $213 so it should be about $1170.
+
+Can't figure out what the unit size is for Silage if that price is right. you seemingly get like 6.5 units out of a 5500L bale. Any way silage pricing seems odd.
+Zero mods, and yes it's silage, because grass won't even sell at the animal dealer.
+
+So any way similar issue where like what even is the unit measure, I thought it was always per 1000L.
+
+I wonder if this is an issue with having it converted to dollars, maybe the buy price is still in Euros but the money I'm getting is in dollars? Just a thought though.
+
+Last edited by Philonious Rex; 12 Jan @ 5:11pm
+
+#13
+
+Skorj
+
+View Profile View Posts
+
+13 Jan @ 3:01pm
+
+Report this post
+
+Were your bales stored in the bale warehouse building?
+
+Originally posted by LillePuus:
+
+Originally posted by Nasder:
+Right-o, I'll do a quick check to see if I get the same experience. Haven't touched silage bales on my end yet.
+
+Bought square bale from store for quick test
+5000l silage bale
+sell price 220
+Sold for 1102
+
+Since you didn't even get half your expected price. I can only guess it was still grass.
+
+So either you made an error selling it while it was grass
+Or there is an issue where the game didn't recognize the fermented state.
+
+But the later would have created an uproar if it was true.
+
+Any mod or anything that might interfere with things?
+
+Also noticed that bales i sell return to my storage??????? They return with slightly less silage in them, so i think the money i get is from a tiny bit of silage sold from my bales before they return
+
+Sometimes the bales return full. Sometimes they're missing a bit. It's bugged, of course. I filed a bug on the official bug tracker thingy, but I'm not holding my breath for a fix. Maybe FS is different, but I've never seen a "simulator" game that fixed bugs instead of cranking out DLC. (Call me cynical, but here we are with 2 seasons of DLC and bugs in basic mechanics.)
+
+Last edited by Skorj; 13 Jan @ 3:02pm
+
+#14
+
+Jean Roque de Lartigue
+
+View Profile View Posts
+
+15 Jan @ 3:28am
+
+Report this post
+
+Originally posted by Philonious Rex:
+So any way similar issue where like what even is the unit measure, I thought it was always per 1000L.
+
+I wonder if this is an issue with having it converted to dollars, maybe the buy price is still in Euros but the money I'm getting is in dollars? Just a thought though.
+Prices are supposed to be per 1000L for liquids / non-solid or per 1000 units for numerable items (eg. eggs).
+I checked and the displayed currency is purely cosmetical, prices aren't converted from one currency to the other.
+
+#15
+
+< >
+
+Showing 1-15 of 18 comments
+
+Per page: 1530 50
+
+Farming Simulator 25 > General Discussions > Topic Details
+
+Date Posted: 15 Nov, 2024 @ 11:47pm
+
+Posts: 18
+
+Discussions Rules and Guidelines

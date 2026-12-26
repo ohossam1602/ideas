@@ -1,0 +1,118 @@
+ADDRESS: https://store.steampowered.com/api/appdetails?appids=1448240&cc=us
+READ ON: 2026-12-25
+
+{
+ "1448240": {
+  "success": true,
+  "data": {
+   "type": "music",
+   "name": "House Soundtrack",
+   "steam_appid": 1448240,
+   "required_age": 0,
+   "is_free": false,
+   "detailed_description": "this is the soundtrack for the game, HOUSE.<br />\r\n<br />\r\nnow featuring music from patch 1.4 &quot;Nightmares&quot;, patch 1.5 &quot;Melodies&quot; and &quot;TV Dreams&quot;",
+   "about_the_game": "this is the soundtrack for the game, HOUSE.<br />\r\n<br />\r\nnow featuring music from patch 1.4 &quot;Nightmares&quot;, patch 1.5 &quot;Melodies&quot; and &quot;TV Dreams&quot;",
+   "short_description": "a collection of songs you might hear in HOUSE.",
+   "fullgame": {
+    "appid": "1444350",
+    "name": "House"
+   },
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1448240/header.jpg?t=1653868600",
+   "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1448240/capsule_231x87.jpg?t=1653868600",
+   "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1448240/capsule_184x69.jpg?t=1653868600",
+   "website": null,
+   "pc_requirements": {
+    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li><strong>Storage:</strong> 102.8 MB available space</li></ul>"
+   },
+   "mac_requirements": [],
+   "linux_requirements": [],
+   "developers": [
+    "Bark Bark Games"
+   ],
+   "publishers": [
+    "Bark Bark Games"
+   ],
+   "price_overview": {
+    "currency": "USD",
+    "initial": 999,
+    "final": 499,
+    "discount_percent": 50,
+    "initial_formatted": "$9.99",
+    "final_formatted": "$4.99"
+   },
+   "packages": [
+    509482
+   ],
+   "package_groups": [
+    {
+     "name": "default",
+     "title": "Buy House Soundtrack",
+     "description": "",
+     "selection_text": "Select a purchase option",
+     "save_text": "",
+     "display_type": 0,
+     "is_recurring_subscription": "false",
+     "subs": [
+      {
+       "packageid": 509482,
+       "percent_savings_text": "-50% ",
+       "percent_savings": 0,
+       "option_text": "House Soundtrack - <span class=\"discount_original_price\">$9.99</span> $4.99",
+       "option_description": "",
+       "can_get_free_license": "0",
+       "is_free_license": false,
+       "price_in_cents_with_discount": 499
+      }
+     ]
+    }
+   ],
+   "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": true
+   },
+   "screenshots": [
+    {
+     "id": 0,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1448240/ss_812435fc08555505e293d60f90d401e9fbfbcefd.600x338.jpg?t=1653868600",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1448240/ss_812435fc08555505e293d60f90d401e9fbfbcefd.1920x1080.jpg?t=1653868600"
+    },
+    {
+     "id": 1,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1448240/ss_ff7af37bdb8933c497217abec357e9b7d4ec1d71.600x338.jpg?t=1653868600",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1448240/ss_ff7af37bdb8933c497217abec357e9b7d4ec1d71.1920x1080.jpg?t=1653868600"
+    },
+    {
+     "id": 2,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1448240/ss_e9b7ed708f2977e2ecef65576744881a4411c60d.600x338.jpg?t=1653868600",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1448240/ss_e9b7ed708f2977e2ecef65576744881a4411c60d.1920x1080.jpg?t=1653868600"
+    },
+    {
+     "id": 3,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1448240/ss_fa63232c4acf39cb1445d732db76272e196c7407.600x338.jpg?t=1653868600",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1448240/ss_fa63232c4acf39cb1445d732db76272e196c7407.1920x1080.jpg?t=1653868600"
+    },
+    {
+     "id": 4,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1448240/ss_0829eaadea15edf6ea15e54e86d2b6e8f23c17d3.600x338.jpg?t=1653868600",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1448240/ss_0829eaadea15edf6ea15e54e86d2b6e8f23c17d3.1920x1080.jpg?t=1653868600"
+    }
+   ],
+   "release_date": {
+    "coming_soon": false,
+    "date": "Jan 5, 2021"
+   },
+   "support_info": {
+    "url": "",
+    "email": "barkbarkgames@gmail.com"
+   },
+   "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/1448240?t=1653868600",
+   "background_raw": "https://store.akamai.steamstatic.com/images/storepagebackground/app/1448240?t=1653868600",
+   "content_descriptors": {
+    "ids": [],
+    "notes": null
+   },
+   "ratings": null
+  }
+ }
+}

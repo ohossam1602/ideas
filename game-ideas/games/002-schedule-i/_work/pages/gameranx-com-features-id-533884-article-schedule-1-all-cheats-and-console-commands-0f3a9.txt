@@ -1,0 +1,168 @@
+ADDRESS: https://gameranx.com/features/id/533884/article/schedule-1-all-cheats-and-console-commands/
+READ ON: 2026-12-25
+
+# Schedule 1: All Cheats and Console Commands - Gameranx
+
+# Schedule 1: All Cheats and Console Commands
+
+April 2, 2025 by Lauren Sayles
+
+Speed up the process.
+
+Cheats in a game such as Schedule 1 can elevate your drug empire and see you climb to the top of the industry in a flash. There are a range of console commands available to use that will modify your gameplay.
+
+Some cheats are more useful than others. Highlights include adding as much cash to your account as you please, as well as instantly growing all of your illegal plants.
+
+More Schedule 1 guides
+
+Schedule 1: How to Change Clothes | Schedule 1: How to get Customers |
+
+## How to use cheats in Schedule 1
+
+To access the console commands, press ESC on your keyboard and click on Settings. Under the Game tab, you can toggle Console Commands on by checking the circle icon. When you exit the pause menu, press tilde to bring up the Console Commands bar. From here, you can type your command into the bar and hit enter to activate it.
+
+Here are all the console commands in Schedule 1 and the effect that they’ll have on your game:
+- freecam – Toggles free cam mode
+- save – Forces a save
+- settime – Sets the time of day to the specific 24-hour time you input
+- give – Gives the player the specified item and quantity you input
+- clearinventory – Clears the player’s inventory
+- changecash – Changes the player’s cash balance by the specified amount you input
+- changebalance – Changes the player’s online balance by the specified amount you input
+- addxp – Adds the specified amount of experience points you input
+- spawnvehicle – Spawns a vehicle at the player’s location
+- setmovespeed – Sets the player’s move speed multiplier
+- setjumpforce – Sets the player’s jump force multiplier
+- teleport – Teleports the player to the specified location
+- setowned – Sets the specified property or business as owned
+- packageproduct – Packages the equipped product with the specified packaging
+- setstaminareserve – Sets the player’s stamina reserve (default 100) to the specified amount
+- raisewanted – Raises the player’s wanted level
+- lowerwanted –Lowers the player’s wanted level
+- clearwanted – Clears the player’s wanted level
+- sethealth – Sets the player’s health to the specified amount
+- settimescale – Sets the time scale. Default 1
+- setvar (setvar < variable >< value >) – Sets the value of the specified variable
+- setqueststate (setqueststate < questname >< state >) – Sets the state of the specified quest
+- setquestentrystate (setquestentrystate < questname >< entry index >< state >) – Sets the state of the specified quest entry
+- setemotion – Sets the facial expression of the player’s avatar
+- setunlocked (setunlock < npc_id >) – Unlocks the given NPC
+- setrelationship (setrelationship < npc_id >) – Sets the relationship scaler of the given NPC. Range is 0-5.
+- addemployee – Adds an employee of the specified type to the given property
+- setdiscovered – Sets the specified product as discovered
+- growplants – Sets all plants in the world fully grown
+- setlawintensity – Sets the intensity of law enforcement activity on a scale of 0-10
+- setquality – Sets the quality of the currently equipped item
+- bind – Binds the given key to the given command
+- unbind – Removes the given bind
+- clearbinds – Clears all binds
+- hideui – Hides all on-screen UI
+- disable – Disables the specified GameObject
+- enable – Enables the specified GameObject
+- endtutorial – Forces the tutorial to end immediately (only if the player is actually in the tutorial)
+- disablenpcasset – Disabled the given asset under all NPCs
+- showfps – Shows FPS label
+- hidefps – Hides FPS label
+
+### Related Guides
+
+Schedule 1: How to use Spray Paint to Draw Graffiti
+
+Schedule 1: How to Purchase Hyland Manor
+
+Schedule 1: Where to Find Cartel Dealers
+
+Schedule 1: How to Decrease Cartel Influence
+
+Schedule 1: How to Unlock the Cartel
+
+Schedule 1: How to get the Hotbox
+
+Schedule 1: How to get the Pump Shotgun
+
+Schedule 1: How to get the Offroad Skateboard
+
+Schedule 1: How to Transfer an Employee to a Different Property
+
+Schedule 1: How to Assign Lockers to Employees
+
+Schedule 1: How to Access Warehouse Products Out of Hours
+
+Schedule 1: How to Make Anti-Gravity Drugs
+
+Schedule 1: How to get the Jukebox
+
+Schedule 1: How to get the Storage Unit
+
+Schedule 1: How to get all Cars and the Best Vehicles
+
+Schedule 1: How to get and use Pseudo
+
+Schedule 1: How to Access the Beta Branch
+
+Schedule 1: How to get a Vehicle Unstuck
+
+Schedule 1: How to use a Flashlight
+
+Schedule 1: How to Restore Health
+
+Schedule 1: How to get the Golden Skateboard
+
+Schedule 1: How to fix Empty Pawn Shop
+
+Schedule 1: Where to Find Ray’s Real Estate | Location Guide
+
+Schedule 1: How to Meet With Suppliers
+
+Schedule 1: How to Make Explosive Drugs
+
+Schedule 1: How to get a Gun | Weapons Guide
+
+Schedule 1: How to get Dealers
+
+Schedule 1: How to pay Debts
+
+Schedule 1: How to get Seeds
+
+Schedule 1: How to List Products for Sale
+
+Schedule 1: How to Play Co-op With Friends
+
+Schedule 1: How to Collect and Sell Trash
+
+Schedule 1: How to Escape the Police
+
+Schedule 1: How to Pickpocket
+
+Schedule 1: How to Launder Money
+
+Schedule 1: How to Move Furniture
+
+Schedule 1: How to get Customers
+
+Schedule 1: How to Change Clothes
+
+#### Share this post:
+FacebookTwitterLinkedInPinterest
+
+### Recent Videos
+
+10 Game Companies That RUINED THEIR REPUTATION
+
+10 Video Game Trends That AGED LIKE MILK
+
+Did ChatGPT Just Drop A Nuke On The Video Games Industry?
+
+Could This Be the Most Ambitious RPG Ever?
+
+Top 10 NEW Games of January 2027
+
+20 MOST Disappointing Games of 2026
+
+PS6 DELAYED, HUGE GAME SEQUEL ANNOUNCED & MORE
+
+GTA 6: 20 Secret Cars & Vehicles You'll REGRET Not Stealing
+
+Cyberpunk 2077 is a COMPLETELY DIFFERENT GAME in 2026
+
+Category: FeaturesTag: Guides, PC, Schedule 1, Schedule 1 guides gameranx, TVGS

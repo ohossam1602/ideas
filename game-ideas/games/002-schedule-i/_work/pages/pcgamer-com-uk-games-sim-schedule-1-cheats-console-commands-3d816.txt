@@ -1,0 +1,274 @@
+ADDRESS: https://www.pcgamer.com/uk/games/sim/schedule-1-cheats-console-commands/
+READ ON: 2026-12-25
+
+# Schedule 1 cheats and console commands | PC GamerPC Gamer
+
+- Facebook
+- X
+- Reddit
+- Pinterest
+- Flipboard
+- Email
+
+Share this article
+
+0
+
+Join the conversation
+
+Follow us
+
+Add us as a preferred source on Google
+
+Subscribe to our newsletter
+
+Recent updates
+
+March 16, 2025: The latest Schedule 1 update included new console commands for controlling the weather, so we've added those to the list of shortcuts below. You'll need to play on the Schedule 1 beta branch to use them over the next few days, but they typically go live on the main build shortly after.
+
+Schedule 1 is all about slowly climbing your way to the top of Hyland Point's criminal underground, but there's a lot of busy work along the way. There's a long list of Schedule 1 console commands and cheats that help you skip the tedious parts of the simulated drug business and focus on the exciting stuff instead.
+
+Even if you don't intend to cheat your way into becoming a criminal kingpin, you can still make use of some pretty practical console commands to make solo play less of a hassle and give yourself a head start compared to the other aspiring dealers out there. You don't get to the top without breaking a few rules along the way.
+
+Disclaimer
+
+This is a guide for Schedule 1, a satirical videogame about the drug trade, and does not contain any real information about illicit drugs. Do not try anything in this guide. (Except in the videogame Schedule 1, then it's fine.)
+
+## How to use Schedule 1 cheats
+
+### How to use console commands in Schedule 1
+
+Before you can use console commands in Schedule 1, you have to enable them in the game's settings menu. Unlike some other games, they don't disable Steam achievements once in use. After toggling them on, it works about the same as any other game, just follow a few more simple steps:
+- Press Escape to pause the game, then select Settings
+- Click the Game tab and toggle the commands window on by selecting Console
+- Exit the menu and press the tilde (~) key to open the console command line
+- Type (or copy and paste) your cheat from the table below and hit enter
+
+An in-game list of commands is also included in that menu screen underneath the toggle bubble. That list comes with examples of each console command in action, too, which can help you solve any issues you have in case you're inputting the wrong phrases or numbers.
+
+Latest Videos FromPC Gamer
+
+Watch full video here:
+
+## Schedule 1 cheats for money, stats, and items
+
+(Image credit: TVGS)
+
+There are quite a few different console commands at your disposal in Schedule 1, and they can affect you, other NPCs, or the world itself depending on the specified cheat.
+
+Some commands require specific numerical values or unique item, NPC, or location IDs, so doublecheck descriptions for more variable options.
+
+You may like
+- Cheats in GTA 6 are weirdly restrictive, and I'm counting the minutes until the PC version fixes them
+- Bank your cash in GTA 6, but always keep a few hundred on you—you never know when you'll need it
+- This GTA 6 infinite money 'glitch' got me $50,000 in 15 minutes
+
+Swipe to scroll horizontally
+
+Schedule 1 character and money cheats
+| Command | Example | Description
+| changecash [#] | changecash 10000 | Changes your cash balance by the specified amount
+| changebalance [#] | changebalance 10000 | Changes your online balance by the specified amount
+| addxp [#] | addxp 200 | Adds a specified amount of XP
+| setstaminareserve [#] | setstaminareserve 150 | Changes your stamina reserve (100 by default)
+| sethealth [#] | sethealth 200 | Sets your health to the specified number (100 by default)
+| setmovespeed [#] | setmovespeed 1 | Changes your movement speed multiplier
+| setjumpforce [#] | setjumpforce 2 | Changes your jump force multiplier
+| setgravitymultiplier [#] | setgravitymultiplier 1.5 | Sets gravity strength multiplier
+| raisewanted | raisewanted | Raises your wanted level
+| lowerwanted | lowerwanted | Lowers your wanted level
+| clearwanted | clearwanted | Clears your wanted level
+| setemotion [emotion] | setemotion cheery | Changes player avatar's expression
+
+Swipe to scroll horizontally
+
+Schedule 1 give item and quality cheats
+| Command | Example | Description
+| give [item ID] [#] | give cocaleaf 5 | Gives set quantity of specified item
+| clearinventory | clearinventory | Clears your inventory
+| cleartrash | cleartrash | Instantly removes all trash from worrld
+| growplants | growplants | Fully grows all plants in the game world
+| setquality [#] | setquality 4 | Sets quality of currently equipped product (0-4 range for Trash, Poor, Standard, Premium, Heavenly)
+| packageproduct [package] | packageproduct jar | Packages currently equipped product with specified container (Baggie, Jar, Brick)
+| setdiscovered [item ID] | setdiscovered ogkush | Marks product as discovered
+
+## Schedule 1 cheats for locations and NPCs
+
+(Image credit: TVGS)
+
+If you want to bypass tedious relationship building, then you can unlock new zones and improve how specific NPCs see you with these commands. As a quick note, the 'setregionunlocked' command doesn't work for the sewers, but you can still shortcut your way in by using give sewerkey to add the key to your inventory.
+
+Swipe to scroll horizontally
+
+Schedule 1 region, property, and NPC cheats
+| Command | Example | Description
+| setregionunlocked [region] | setregionunlocked westville | Unlocks the given region (Northtown, Westville, Downtown, Docks, Suburbia, Uptown)
+| setowned [property] | setowned carwash | Gives ownership of specified property or business
+| setunlocked [NPC] | setunlocked molly_presley | Unlocks specified NPC
+| setrelationship [NPC] [#] | setunlocked molly_presley 3 | Changes the relationship value with specified NPC (0-5 range)
+| addemployee [employee] [property] | addemployee chemist bungalow | Adds the specified employee type to the given property
+| destroynpcs | destroynpcs | Destroys all NPCs in the scene
+| setlawintensity [#] | setlawintensity 2 | Sets the intensity of law enforcement activity (0-10 scale)
+| disablenpcasset | Row 7 - Cell 1 | Disables the given asset under all NPCs
+
+## Schedule 1 cheats for system and UI features
+
+(Image credit: TVGS)
+
+Swipe to scroll horizontally
+
+Schedule 1 save, camera, and UI cheats
+| Command | Example | Description
+| save | save | Saves the game.
+| setqueststate [quest] [#] | setqueststate gearing_up 2 | Sets state of specified quest (0 for incomplete, 1 for active, 2 for complete)
+| freecam | freecam | Toggles free camera mode
+| hideui | hideui | Hides the on-screen UI
+| showfps | showfps | Shows FPS counter
+| hidefps | hidefps | Hides FPS counter
+| bind [shortcut] [command] | bind t 'settime 1200' | Binds the given console command to a specified key
+| unbind [shortcut] | unbind t | Removes the given bind
+| clearbinds | clearbinds | Clears all keybinds
+| playcutscene [scene] | playcutscene Tutorial end | Plays specified cutscene
+
+## Schedule 1 cheats for teleporting and time
+
+(Image credit: TVGS)
+
+Swipe to scroll horizontally
+
+Schedule 1 teleport and time cheats
+| Command | Variables | Description
+| teleport [location] | teleport townhall | Teleports you to a specified location, NPC, or property
+| settime [#] | settime 1500 | Changes time of day to a specified 24-hour time
+| settimescale [#] | settimescale 1.5 | Changes the time scale (1 default)
+| forcesleep | forcesleep | Forces all players to immediately sleep
+
+## Schedule 1 cheats for weather
+
+(Image credit: TVGS)
+
+Swipe to scroll horizontally
+
+Schedule 1 weather cheats (new)
+| Command | Variables | Description
+| setweather [type] | clear, overcast, foggy, lightrain, heavyrain, lightning | Changes weather to specified type
+| setweatherspeed [#] | setweatherspeed 2 | Changes speed that weather volumes move (1 default)
+| triggerlightning [npc/player name] | triggerlightning playername triggerlightning cranky_frank | Triggers a lightning strike event on player or NPC, leave it blank for a random target
+| triggerdistantthunder | Row 3 - Cell 1 | Triggers distant thunder
+
+Schedule 1 mixing recipes: The best combos
+Schedule 1 dealers: Best customers and products
+Schedule 1 bungalow setup: Big leagues
+Schedule 1 pseudo: How to use this ingredient
+
+## Schedule 1 infinite money glitch
+
+(Image credit: TVGS)
+
+### Schedule 1 money cheat
+
+While you can just use certain console commands above to adjust your bank balance, there's also an infinite money cheat that will line your pockets with fat stacks of cash. It involves modifying one of the game's files with a minor tweak, letting you set your cash and online balances to whatever value you desire.
+
+To get infinite money in Schedule 1, close the game and follow these steps:
+- Type Run in the Windows search bar and select open
+- Type %appdata% and hit OK, this opens the Roaming folder
+- From Roaming, go back one folder layer into the general "AppData" folder
+- Select LocalLow > TVGS > Schedule 1 > Saves
+- Open the folder with a random number name, then open your save (SaveGame_1 unless you have multiple files)
+- Right click the Money.json file and select Edit in Notepad
+- Change "OnlineBalance" and "Networth" to whatever number you want
+- Save the changes and open the game to verify
+
+Once you load back into Schedule 1 after making these changes, you'll see that your bank account balance will be entirely different. There's no penalty for doing this cheat, so go wild!
+
+The biggest gaming news, reviews and hardware deals
+
+Keep up to date with the most important stories and the best deals, as picked by the PC Gamer team.
+
+## Cheat Engine table for Schedule 1
+
+(Image credit: TVGS)
+
+Disclaimer
+
+A word of caution: You should only use Cheat Engine while playing offline; using the tool while online can result in bans from Valve Anti-Cheat and other anticheat programs. Be mindful when installing Cheat Engine that it will invite you to install additional 3rd party software which you can decline.
+
+If console commands and money glitches aren't enough, then Schedule 1 is also compatible with Cheat Engine to enable even more specific tweaks and modifiers. All you have to do is download and install Cheat Engine. Once Cheat Engine is installed, download the cheat table here. Double click the CT file to open it.
+
+From there, just click the PC icon with a magnifying glass in the top-left corner of Cheat Engine to open the process list. Make sure Schedule 1 is open and running, then select it from the process list. Choose to open it and then keep the list when prompted.
+
+Now, all that's left to do is click the box next to "Enable (Auto-Attach Game Process)" and then "Initialize Mono" to start using cheats! You can toggle any cheats on and off by checking the boxes next to them. Some cheats also let you tweak the values they change, such as the custom field of view cheat or player movement speed modifier.
+
+## Schedule 1 Cheat Engine table
+
+If you use the cheat table that we recommend, then these are the Cheat Engine tweaks that you can use with Schedule 1.
+- Player
+- God Mode
+- Infinite Stamina
+- Stealth Mode
+- Never Paranoid/Disoriented
+- Player Movement Modifiers
+- 9999x Stack Limit
+- Easy Pickpocket
+- Custom Field of View
+- Infinite Watering Can
+- Infinite Ammo
+- Guns: Always Cocked
+- Guns: Rapid Fire
+- Guns: Super Damage/Max Range/No Spread
+- Vehicle: No Top Speed
+- Super Punch
+- Infinite Jumps
+- Money
+- Grab Cash Balance Method One (Hold Cash)
+- Grab Cash Balance Method Two (Open ATM)
+- Reset Weekly Deposit Limit (Open ATM)
+- ATM Deposits Don't Increase Weekly Limit
+- All Businesses Are Free
+- All Properties Are Free
+- All Vehicles Are Free
+- Instant Money Laundering
+- No Laundering Capacity at Businesses
+- Store: Free Purchases
+- Phone: Free Purchases
+- Edit Cash for Trash Payment (Recycler)
+- Slot Machine: Always Win
+- Blackjack: Always Win
+- Customers and NPCs
+- Edit Customer Data
+- Max Customer Addiction Level
+- Max Relationship Level (On Change)
+- NPC: Never Panic
+- Fast NPCs
+- Edit Employee Wage
+- No Employee Wage
+- Cops
+- No Curfew Violation
+- Never Suspicious
+- Disable Body Search by Cops
+- Chill Cops
+- Disable Police Foot/Car Chase
+- Plants
+- Drying Rack: Insta-Complete
+- Drying Rack: 9999x Capacity
+- Instant Plant Growth
+- Max Plant Yield
+- Max Harvest Quality
+- All Pots Have Soil and Water
+- Supplier
+- Instant Dead Drop Delivery
+- Zero Debt
+- Larger Max Cash Order Limit
+- Free Purchases
+- Chemistry
+- Max Product Quality
+- Mixing Station: Insta-Complete
+- Mixing Station: Edit Output Quantity and Quality
+- Chemistry Station: Insta-Complete Cooking
+- Chemistry Station: Perfect Temperature
+- Lab Oven: Insta-Complete Baking
+- Lab Oven: Edit Output Quantity and Quality
+- Cauldron: Spawn Max Quality Product
+- World
+- Grab Time Data
+- Delivery App Timer

@@ -1,0 +1,248 @@
+ADDRESS: https://store.steampowered.com/api/appdetails?appids=3543920&l=english
+READ ON: 2026-12-25
+
+{
+ "3543920": {
+  "success": true,
+  "data": {
+   "type": "dlc",
+   "name": "Gas Station Simulator - RV Camp DLC",
+   "steam_appid": 3543920,
+   "required_age": 0,
+   "is_free": false,
+   "controller_support": "full",
+   "detailed_description": "<h2 class=\"bb_tag\" >Welcome to <i>Gas Station Simulator</i> – RV Camp DLC</h2><p class=\"bb_paragraph\" >Step into the shoes of a campground manager in the brand-new <strong>RV Camp DLC for <i>Gas Station Simulator</i></strong>. Rent out spots to travelers and complete diverse minigames to help them while away the hours. Expand your campsite, tackle various challenges, and help Ruby create the best resort the world has ever seen.</p><h2 class=\"bb_tag\" >Ruby’s Dream, Your Mission</h2><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3543920/extras/f493863abe1fd9844afde072e32b85ae.poster.avif?t=1766105887\" width=780 height=344 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3543920/extras/f493863abe1fd9844afde072e32b85ae.webm?t=1766105887\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3543920/extras/f493863abe1fd9844afde072e32b85ae.mp4?t=1766105887\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" >Meet Ruby, an elderly woman with a lifelong dream: to build the ultimate RV resort where every traveler feels at home. With a great mind full of even greater ideas, Ruby has the vision, but she lacks the necessary business skills to turn that vision into reality. That’s where you step in.</p><p class=\"bb_paragraph\" >Together, you’ll transform a quiet plot of land into a breathtaking campground where every adventure takes on a whole new meaning. As her partner, you’ll support Ruby every step of the way, shaping the campground into a destination worthy of legends.</p><h2 class=\"bb_tag\" >Ruby’s Dream, Your Challenge</h2><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3543920/extras/0a2dfabbb12f4db882bcc6700fe07d7b.poster.avif?t=1766105887\" width=780 height=344 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3543920/extras/0a2dfabbb12f4db882bcc6700fe07d7b.webm?t=1766105887\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3543920/extras/0a2dfabbb12f4db882bcc6700fe07d7b.mp4?t=1766105887\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" >Running a campground isn’t just about renting out spots – it’s about creating experiences that stick with us for a lifetime. In this DLC, you’ll dive into a variety of minigames and interactions that will keep both you and your guests on your toes. Each day brings new challenges, guest requests, and plenty of stories to tell. The better you perform, the happier your guests will be, which means your reputation as an ultimate RV host will grow in the blink of an eye.</p><h2 class=\"bb_tag\" >Ruby’s Dream, Your Crew</h2><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3543920/extras/87123446dfd4bdcd5056b8286e6443a0.poster.avif?t=1766105887\" width=780 height=344 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3543920/extras/87123446dfd4bdcd5056b8286e6443a0.webm?t=1766105887\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3543920/extras/87123446dfd4bdcd5056b8286e6443a0.mp4?t=1766105887\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" >No great campground runs on one pair of hands alone. As the RV Camp grows, you’ll unlock the ability to hire employees to help keep things running smoothly. Upgrade your campsite to attract a wider range of travelers. With every improvement, your resort becomes a more desired destination for RV lovers everywhere.</p>",
+   "about_the_game": "<h2 class=\"bb_tag\" >Welcome to <i>Gas Station Simulator</i> – RV Camp DLC</h2><p class=\"bb_paragraph\" >Step into the shoes of a campground manager in the brand-new <strong>RV Camp DLC for <i>Gas Station Simulator</i></strong>. Rent out spots to travelers and complete diverse minigames to help them while away the hours. Expand your campsite, tackle various challenges, and help Ruby create the best resort the world has ever seen.</p><h2 class=\"bb_tag\" >Ruby’s Dream, Your Mission</h2><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3543920/extras/f493863abe1fd9844afde072e32b85ae.poster.avif?t=1766105887\" width=780 height=344 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3543920/extras/f493863abe1fd9844afde072e32b85ae.webm?t=1766105887\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3543920/extras/f493863abe1fd9844afde072e32b85ae.mp4?t=1766105887\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" >Meet Ruby, an elderly woman with a lifelong dream: to build the ultimate RV resort where every traveler feels at home. With a great mind full of even greater ideas, Ruby has the vision, but she lacks the necessary business skills to turn that vision into reality. That’s where you step in.</p><p class=\"bb_paragraph\" >Together, you’ll transform a quiet plot of land into a breathtaking campground where every adventure takes on a whole new meaning. As her partner, you’ll support Ruby every step of the way, shaping the campground into a destination worthy of legends.</p><h2 class=\"bb_tag\" >Ruby’s Dream, Your Challenge</h2><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3543920/extras/0a2dfabbb12f4db882bcc6700fe07d7b.poster.avif?t=1766105887\" width=780 height=344 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3543920/extras/0a2dfabbb12f4db882bcc6700fe07d7b.webm?t=1766105887\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3543920/extras/0a2dfabbb12f4db882bcc6700fe07d7b.mp4?t=1766105887\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" >Running a campground isn’t just about renting out spots – it’s about creating experiences that stick with us for a lifetime. In this DLC, you’ll dive into a variety of minigames and interactions that will keep both you and your guests on your toes. Each day brings new challenges, guest requests, and plenty of stories to tell. The better you perform, the happier your guests will be, which means your reputation as an ultimate RV host will grow in the blink of an eye.</p><h2 class=\"bb_tag\" >Ruby’s Dream, Your Crew</h2><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3543920/extras/87123446dfd4bdcd5056b8286e6443a0.poster.avif?t=1766105887\" width=780 height=344 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3543920/extras/87123446dfd4bdcd5056b8286e6443a0.webm?t=1766105887\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3543920/extras/87123446dfd4bdcd5056b8286e6443a0.mp4?t=1766105887\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" >No great campground runs on one pair of hands alone. As the RV Camp grows, you’ll unlock the ability to hire employees to help keep things running smoothly. Upgrade your campsite to attract a wider range of travelers. With every improvement, your resort becomes a more desired destination for RV lovers everywhere.</p>",
+   "short_description": "Take on the role of a campground manager in the fresh RV Camp DLC for Gas Station Simulator. Rent out spots to travelers and complete diverse minigames to help them while away the hours. Expand your campsite, tackle various challenges, and help Ruby create the best resort the world has ever seen.",
+   "fullgame": {
+    "appid": "1149620",
+    "name": "Gas Station Simulator"
+   },
+   "supported_languages": "English<strong>*</strong>, French, German, Spanish - Spain, Polish, Russian, Simplified Chinese, Turkish, Czech, Portuguese - Brazil, Ukrainian, Italian, Thai, Portuguese - Portugal, Vietnamese, Korean, Japanese<br><strong>*</strong>languages with full audio support",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3543920/cd5fa852d86ce6c4a425ddbcaec51ab600ca9fa2/header.jpg?t=1766105887",
+   "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3543920/56949a6b783a99106e97dbf3490be5e34a9f8a41/capsule_231x87.jpg?t=1766105887",
+   "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3543920/56949a6b783a99106e97dbf3490be5e34a9f8a41/capsule_184x69.jpg?t=1766105887",
+   "website": "https://gasstationsimulatorthegame.com/",
+   "pc_requirements": {
+    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system</li></ul>",
+    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system</li></ul>"
+   },
+   "mac_requirements": {
+    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"></ul>",
+    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"></ul>"
+   },
+   "linux_requirements": {
+    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"></ul>",
+    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"></ul>"
+   },
+   "developers": [
+    "DRAGO entertainment"
+   ],
+   "publishers": [
+    "DRAGO entertainment",
+    "HeartBeat Games",
+    "Shochiku"
+   ],
+   "price_overview": {
+    "currency": "USD",
+    "initial": 345,
+    "final": 241,
+    "discount_percent": 30,
+    "initial_formatted": "$3.45",
+    "final_formatted": "$2.41 USD"
+   },
+   "packages": [
+    1250829
+   ],
+   "package_groups": [
+    {
+     "name": "default",
+     "title": "Buy Gas Station Simulator - RV Camp DLC",
+     "description": "",
+     "selection_text": "Select a purchase option",
+     "save_text": "",
+     "display_type": 0,
+     "is_recurring_subscription": "false",
+     "subs": [
+      {
+       "packageid": 1250829,
+       "percent_savings_text": "-30% ",
+       "percent_savings": 0,
+       "option_text": "Gas Station Simulator - RV Camp DLC - <span class=\"discount_original_price\">$3.45</span> $2.41 USD",
+       "option_description": "",
+       "can_get_free_license": "0",
+       "is_free_license": false,
+       "price_in_cents_with_discount": 241
+      }
+     ]
+    }
+   ],
+   "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": false
+   },
+   "metacritic": {
+    "score": 72,
+    "url": "https://www.metacritic.com/game/pc/gas-station-simulator?ftag=MCD-06-10aaa1f"
+   },
+   "categories": [
+    {
+     "id": 2,
+     "description": "Single-player"
+    },
+    {
+     "id": 21,
+     "description": "Downloadable Content"
+    },
+    {
+     "id": 22,
+     "description": "Steam Achievements"
+    },
+    {
+     "id": 28,
+     "description": "Full controller support"
+    },
+    {
+     "id": 29,
+     "description": "Steam Trading Cards"
+    },
+    {
+     "id": 59,
+     "description": "Steam Input API Support"
+    },
+    {
+     "id": 23,
+     "description": "Steam Cloud"
+    },
+    {
+     "id": 62,
+     "description": "Family Sharing"
+    }
+   ],
+   "genres": [
+    {
+     "id": "4",
+     "description": "Casual"
+    },
+    {
+     "id": "23",
+     "description": "Indie"
+    },
+    {
+     "id": "28",
+     "description": "Simulation"
+    }
+   ],
+   "screenshots": [
+    {
+     "id": 0,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3543920/567d7cc2c692ff349fa51c0c840330bc04d48cee/ss_567d7cc2c692ff349fa51c0c840330bc04d48cee.600x338.jpg?t=1766105887",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3543920/567d7cc2c692ff349fa51c0c840330bc04d48cee/ss_567d7cc2c692ff349fa51c0c840330bc04d48cee.1920x1080.jpg?t=1766105887"
+    },
+    {
+     "id": 1,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3543920/508363f1d079913fa9d955979beb45bcd4bb9c95/ss_508363f1d079913fa9d955979beb45bcd4bb9c95.600x338.jpg?t=1766105887",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3543920/508363f1d079913fa9d955979beb45bcd4bb9c95/ss_508363f1d079913fa9d955979beb45bcd4bb9c95.1920x1080.jpg?t=1766105887"
+    },
+    {
+     "id": 2,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3543920/10604b42185b683510476bdc102dd4b2583fc9bd/ss_10604b42185b683510476bdc102dd4b2583fc9bd.600x338.jpg?t=1766105887",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3543920/10604b42185b683510476bdc102dd4b2583fc9bd/ss_10604b42185b683510476bdc102dd4b2583fc9bd.1920x1080.jpg?t=1766105887"
+    },
+    {
+     "id": 3,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3543920/eaa2ed745d3991573e1b0486aad3d45eb1a4f3a9/ss_eaa2ed745d3991573e1b0486aad3d45eb1a4f3a9.600x338.jpg?t=1766105887",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3543920/eaa2ed745d3991573e1b0486aad3d45eb1a4f3a9/ss_eaa2ed745d3991573e1b0486aad3d45eb1a4f3a9.1920x1080.jpg?t=1766105887"
+    },
+    {
+     "id": 4,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3543920/444ad21e32d3c56e6b79c7f17b11a07a4cc06ca3/ss_444ad21e32d3c56e6b79c7f17b11a07a4cc06ca3.600x338.jpg?t=1766105887",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3543920/444ad21e32d3c56e6b79c7f17b11a07a4cc06ca3/ss_444ad21e32d3c56e6b79c7f17b11a07a4cc06ca3.1920x1080.jpg?t=1766105887"
+    },
+    {
+     "id": 5,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3543920/d803c8b790a98c256cfc3e4c8d8371b4c30f2f25/ss_d803c8b790a98c256cfc3e4c8d8371b4c30f2f25.600x338.jpg?t=1766105887",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3543920/d803c8b790a98c256cfc3e4c8d8371b4c30f2f25/ss_d803c8b790a98c256cfc3e4c8d8371b4c30f2f25.1920x1080.jpg?t=1766105887"
+    },
+    {
+     "id": 6,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3543920/8b234ebcb35179c3c4878ea56c3d407128fa79a7/ss_8b234ebcb35179c3c4878ea56c3d407128fa79a7.600x338.jpg?t=1766105887",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3543920/8b234ebcb35179c3c4878ea56c3d407128fa79a7/ss_8b234ebcb35179c3c4878ea56c3d407128fa79a7.1920x1080.jpg?t=1766105887"
+    },
+    {
+     "id": 7,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3543920/6bef4870990dfb92ee21f90bfbafb99da21dab02/ss_6bef4870990dfb92ee21f90bfbafb99da21dab02.600x338.jpg?t=1766105887",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3543920/6bef4870990dfb92ee21f90bfbafb99da21dab02/ss_6bef4870990dfb92ee21f90bfbafb99da21dab02.1920x1080.jpg?t=1766105887"
+    }
+   ],
+   "movies": [
+    {
+     "id": 257211254,
+     "name": "Launch Trailer",
+     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257211254/a7bbd3f735b6f7ef274d3ddb75f131b51491b303/movie_600x337.jpg?t=1759851326",
+     "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/3543920/1719909452/0f338bd8c3ced5f4887d718d0661fd0617db5e56/1759484305/dash_av1.mpd?t=1759851326",
+     "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/3543920/1719909452/0f338bd8c3ced5f4887d718d0661fd0617db5e56/1759484305/dash_h264.mpd?t=1759851326",
+     "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/3543920/1719909452/0f338bd8c3ced5f4887d718d0661fd0617db5e56/1759484305/hls_264_master.m3u8?t=1759851326",
+     "highlight": true
+    },
+    {
+     "id": 257195002,
+     "name": "Release Date ",
+     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257195002/79f5cd90cb39c3b2517467afc6d5fa955ee6b821/movie_600x337.jpg?t=1758225581",
+     "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/3543920/771095490/b00e96258f38ba246b36a2b3d70767c347e1e4e5/1757415058/dash_av1.mpd?t=1758225581",
+     "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/3543920/771095490/b00e96258f38ba246b36a2b3d70767c347e1e4e5/1757415058/dash_h264.mpd?t=1758225581",
+     "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/3543920/771095490/b00e96258f38ba246b36a2b3d70767c347e1e4e5/1757415058/hls_264_master.m3u8?t=1758225581",
+     "highlight": true
+    },
+    {
+     "id": 257146270,
+     "name": "RV Camp DLC – Announcement Trailer",
+     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257146270/d59a5eb1004337874b3fdca52284b6001a4da2c1/movie_600x337.jpg?t=1748535296",
+     "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/3543920/1866919490/1954d2b1347da8a35d4fa3bcf8aa5930a2ff855f/1750860059/dash_av1.mpd?t=1748535296",
+     "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/3543920/1866919490/1954d2b1347da8a35d4fa3bcf8aa5930a2ff855f/1750860059/dash_h264.mpd?t=1748535296",
+     "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/3543920/1866919490/1954d2b1347da8a35d4fa3bcf8aa5930a2ff855f/1750860059/hls_264_master.m3u8?t=1748535296",
+     "highlight": true
+    }
+   ],
+   "release_date": {
+    "coming_soon": false,
+    "date": "7 Oct, 2025"
+   },
+   "support_info": {
+    "url": "",
+    "email": "support@drago-entertainment.com"
+   },
+   "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/3543920?t=1766105887",
+   "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3543920/f32db71e824f5bd0357a32b9e201f595ce584016/page_bg_raw.jpg?t=1766105887",
+   "content_descriptors": {
+    "ids": [],
+    "notes": null
+   },
+   "ratings": {
+    "dejus": {
+     "rating": "12",
+     "descriptors": "Drogas lícitas\r\nViolência",
+     "use_age_gate": "true",
+     "required_age": "12"
+    },
+    "steam_germany": {
+     "rating_generated": "1",
+     "rating": "12",
+     "required_age": "12",
+     "banned": "0",
+     "use_age_gate": "0",
+     "descriptors": "Gewalt\nAlkohol / Tabak\nDerbe Sprache"
+    },
+    "igrs": {
+     "rating_generated": "1",
+     "rating": "15",
+     "required_age": "15",
+     "banned": "0",
+     "use_age_gate": "0",
+     "descriptors": "Rokok dan/atau rokok elektronik, minuman beralkohol, narkotika, psikotropika, dan/atau zat adiktif lainnya\nPenggunaan bahasa\nKekerasan"
+    }
+   }
+  }
+ }
+}

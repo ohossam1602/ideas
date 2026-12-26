@@ -1,0 +1,71 @@
+ADDRESS: https://store.steampowered.com/events/ajaxgetpartnereventspageable/?clan_accountid=0&appid=1149620&offset=208&count=1&l=english
+READ ON: 2026-12-25
+
+{
+ "events": [
+  {
+   "gid": "3666539867361592180",
+   "clan_steamid": "103582791465284088",
+   "event_name": "Another Major Update for GSS universe is here!🔥",
+   "event_type": 14,
+   "appid": 1149620,
+   "server_address": null,
+   "server_password": null,
+   "rtime32_start_time": 1686324300,
+   "rtime32_end_time": 1686328201,
+   "comment_count": 0,
+   "creator_steamid": "0",
+   "last_update_steamid": "0",
+   "event_notes": "see announcement body",
+   "jsondata": "{\"localized_subtitle\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_summary\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_title_image\":[\"33010aedbe8eb8cf75ae7430935648a617f04ef8.jpg\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_capsule_image\":[\"3471a18c5568e2d37ca494963deabf1e583525ce.png\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"bSaleEnabled\":false,\"sale_show_creator\":false,\"sale_sections\":[],\"sale_browsemore_text\":\"\",\"sale_browsemore_url\":\"\",\"sale_browsemore_color\":\"\",\"sale_browsemore_bgcolor\":\"\",\"localized_sale_header\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_overlay\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_product_banner\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_product_mobile_banner\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_logo\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"sale_font\":\"\",\"sale_background_color\":\"\",\"sale_header_offset\":150,\"referenced_appids\":[],\"bBroadcastEnabled\":false,\"broadcastChatSetting\":\"hide\",\"default_broadcast_title\":\"#Broadcast_default_title_dev\",\"localized_broadcast_title\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_broadcast_left_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_broadcast_right_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"broadcast_whitelist\":[],\"bScheduleEnabled\":false,\"scheduleEntries\":[],\"library_spotlight\":true}",
+   "announcement_body": {
+    "gid": "3666539867361592181",
+    "clanid": "35762680",
+    "posterid": "0",
+    "headline": "Another Major Update for GSS universe is here!🔥",
+    "posttime": 1686324330,
+    "updatetime": 1686452881,
+    "body": "Hey, Gas Jockeys!⛽\n\nWe're back with another Major Update for Gas Station Simulator along with all of the DLCs. Not gonna lie, folks – this one is probably one of the biggest if not the biggest update that we've released so far. I won't bother you too much this time, since we have a plethora of fixes to share with ya. We've created a seperate headings for the base game and its DLCs just to make all the things more clear. Without further ado, let's jump into the patch notes!⬇️\n\n[img]{STEAM_CLAN_IMAGE}/35762680/3471a18c5568e2d37ca494963deabf1e583525ce.png[/img]\n\n[h2]Gas Station Simulator⛽[/h2]\n[list]\n[*]Achievements for popularity events will now trigger correctly\n[*]Visual repairs in the garage when done by employees will now be displayed correctly\n[*]Multiple clicks on new roofs while buying them will remove money only once instead of numerous times\n[*]Now automatic car wash will start by itself after cleaning the sewers\n[*]Dirt highlights related to the car wash now will correctly disappear after moving away from the car wash zone\n[*]The fuel pump attached to the fuel truck will no longer bounce around when not in a “pumping” state\n[*]Highlight on UI in settings now will be correctly removed.\n[*]The player character will no longer be scaled down when spam-buying RVs\n[*]Fixed a bug related to not being able to buy Interactive Decorations\n[*]Now after purchasing all Interactive Decorations, it is possible to go through every one of them and see the preview instead of being locked down on a basketball field\n[*]Now after buying all interactive decorations buy button disappears\n[*]Names of Interactive Decorations will now be correctly displayed\n[*]Red highlight when placing decorations/shelves will now disappear correctly\n[*]UI keybindings related to rotating objects are now displayed in the bottom right corner\n[*]RC car will not move by itself after leaving the minigame\n[*]Loading the game will not duplicate Dennis anymore\n[*]Products/parts left on the ground will now save correctly\n[*]Toilet doors will no longer be closed after loading a game in some specific scenarios\n[*]UI related to Party will no longer block other widgets.\n[*]Lift in the workshop will no longer be jammed in the up position after using reset button\n[*]Employees fixing cars will no longer trigger a countdown as if the player has started a minigame\n[*]The third employee trailer does not spawn with delay anymore\n[*]Using the reset button will no longer lose products taken by customers in certain situations\n[*]Scrolling while the shop list is opened now works correctly\n[*]Capacity in more info Workshop tab now is displayed correctly\n[*]Some textures that were missing are now fixed\n[*]Interactive decorations no longer count into owned landmarks number\n[*]Some levitating objects were removed\n[*]There is no possibility to be stuck in sewers water\n[*]Filters in the warehouse more info tab now work correctly\n[*]Items amount now is correctly displayed in the warehouse more info tab\n[*]RC car can no longer go through the warehouse door\n[*]UI for deleting and selling products is now displayed correctly\n[*]Some dialogues no longer trigger twice in some scenarios\n[*]There is no longer possibility to fix a car with a closed hood\n[*]Fixed an issue that caused the filling shop list with items while clicking on the Spade Cigarettes price chart\n[*]Customers will no longer get out of a car while it is flipped\n[*]Decals no basketball court are now correctly placed\n[*]Now saving and loading the game does not reset the amount of trash in the trash bag tool\n[*]The warehouse lever now is in the correct position after loading a game\n[*]Some of the assets placed on a map have the correct collision now\n[*]Dennis' defense system does not have blurry text anymore\n[*]Some of the longer cars have no longer problems with parking in certain parking spots\n[*]Popularity awards meshes now have the correct collision\n[*]Some of the localization issues were fixed\n[*]There is no longer possible to see through the main road\n[*]Cars no longer float during the intro cinematic\n[*]Ladders collision were adjusted\n[*]There is no longer possibility to throw objects through warehouse doors\n[*]Fixed an issue that caused a blocking menu when the game was paused while outside of playable map bounds\n[*]The menu cursor in Landmarks/Interactive UI now works correctly\n[*]Fixed an issue that blocked quest progression while the game was saved and loaded during the picklock objective\n[*]Warehouse capacity now updates correctly after unpacking delivery\n[*]Employees now fix cars correctly\n[*]Resetting employees during car repair will no longer block car repairing minigame\n[*]Trash thrown by customers now does not spawn on the roof\n[/list]\n\nhttps://store.steampowered.com/app/1149620/Gas_Station_Simulator/\n\n[h2]Can Touch This DLC🖌️[/h2]\n[list]\n[*]Some wall assets are now better placed on a map.\n[*]Valentines decorations have now better LODs\n[*]Changing the roof will now correctly add placed there decorations back to the inventory\n[/list]\n\nhttps://store.steampowered.com/app/1940030/Gas_Station_Simulator__Can_Touch_This_DLC/\n\n[h2]Party Time🥳🎊[/h2]\n[list]\n[*]Decorations will not be displayed twice while buying them via the PC\n[*]The Ferris Wheel cabin floor will no longer have moving textures.\n[*]Names of items on Party Buckets now will be correct\n[*]Fireworks will now always turn off after the party has ended\n[*]The disco ball switch now has the correct collision\n[*]The Party Time timer now correctly starts after loading a game\n[*]Ice Cream Truck no longer crashes into warehouse doors\n[*]UFO now will correctly disappear after party is over\n[/list]\n\nhttps://store.steampowered.com/app/2126170/Gas_Station_Simulator__Party_Time_DLC/\n\n[h2]Airstrip DLC✈️[/h2]\n[list]\n[*]Using planes fuel pumps will now display the correct tutorial\n[*]Columns in Barn now have the proper collision\n[*]Popup windows about items received from Joe or as a bonus from Pilots will now close correctly\n[*]After using the “Extra Time” card/skill time will be correctly stopped\n[*]Now it is not possible to pick up a tool during the last cutscene\n[*]Planes indicators in the top left corner will now work correctly after loading the game\n[*]Storage Level 1 upgrade no longer has colliding assets\n[*]Fixed issues related to LODs in the Barn area\n[*]The difference in trading values is now correctly displayed after using the “Cogency” card/skill\n[*]“Expression of Gratitude” card/skill will now work only for one trade\n[*]The container will no longer scale down after upgrading Barn to level 6th\n[*]Now during marshall wands minigame plane icon disappears\n[*]Now trade boost icon is displayed on products instead of under \n[*]The tutorial dot for buying duct tape and airplane fuel now is displayed correctly\n[*]Plane indicators in the top left corner are no longer stretched in different languages\n[*]Fixed an issue that caused Joe to get stuck in engine fixing animation while we saved a game right after finishing fixing plane\n[*]There is no longer possibility to deny a plane during the sandstorm\n[*]Cogency skill is no longer blocked after trading in some scenarios\n[*]The player character will no longer move while interacting with pilot\n[/list]\n\nhttps://store.steampowered.com/app/2137370/Gas_Station_Simulator__Airstrip_DLC/\n\n[h2]Languages🌍[/h2]\n\nAlso, we didn't want to keep you waiting, which is why we're releasing the update now.  There are some minor translation changes coming soon - we're working on bringing them to you ASAP, and if you want to help us out with that - make sure to click [url=https://crowdin.com/project/drago-gss/invite?h=92551ed2e70036506c25c5f1efd6b4141631447]this link[/url]!\n\n[h2]Stay up-to-date📰[/h2]\n\nPhew... We've finally managed to reach to an end. With the update being live, we cannot wait for you to share your thoughts and feedback with us. If you happen to encounter something that looks kinda weird or if you have any issues playing the game in general, make sure to let us know in the comments below or on our official discord server. For now, have a wonderful weekend and stay tuned for more news coming soon! \n\nhttps://store.steampowered.com/bundle/32134/Gas_Station_DLC_Pack/",
+    "commentcount": 44,
+    "tags": [
+     "workshop",
+     "mod_reviewed",
+     "ModAct_873083815_1686328455_0",
+     "ModAct_441547739_1686455145_4"
+    ],
+    "language": 0,
+    "hidden": 0,
+    "forum_topic_id": "3814032755155053088",
+    "event_gid": "3666539867361592180",
+    "voteupcount": 582,
+    "votedowncount": 35,
+    "ban_check_result": 0,
+    "banned": 0
+   },
+   "published": 1,
+   "hidden": 0,
+   "rtime32_visibility_start": 1686324300,
+   "rtime32_visibility_end": 0,
+   "broadcaster_accountid": 0,
+   "follower_count": 0,
+   "ignore_count": 0,
+   "forum_topic_id": "3814032755155053088",
+   "rtime32_last_modified": 1774255047,
+   "news_post_gid": "0",
+   "rtime_mod_reviewed": 1686455145,
+   "featured_app_tagid": 0,
+   "referenced_appids": [],
+   "build_id": 11165646,
+   "build_branch": "",
+   "unlisted": 0,
+   "rtime_created": 0,
+   "votes_up": 582,
+   "votes_down": 35,
+   "comment_type": "ForumTopic",
+   "gidfeature": "1628537372818270260",
+   "gidfeature2": "3814032755155053088",
+   "clan_steamid_original": "103582791465284088"
+  }
+ ],
+ "success": 1
+}

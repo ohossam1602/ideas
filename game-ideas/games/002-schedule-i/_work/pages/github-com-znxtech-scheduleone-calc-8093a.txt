@@ -1,0 +1,108 @@
+ADDRESS: https://github.com/ZnxTech/scheduleone_calc
+READ ON: 2026-12-25
+
+# GitHub - ZnxTech/scheduleone_calc: A basic Schedule-I mixing calculator. · GitHub
+
+## Repository navigation
+
+scheduleone_calc
+Public
+- NotificationsYou must be signed in to change notification settings
+- Fork0 (0)
+- Star1 (1)You must be signed in to star a repository
+
+## About
+
+A basic Schedule-I mixing calculator.
+
+### Resources
+
+Readme
+
+GPL-3.0 license
+
+Activity
+
+### Stars
+
+1 star
+
+### Watchers
+
+1 watching
+
+### Forks
+
+0 forks
+
+Report repository
+
+BranchesTags
+
+Open more actions menu
+
+## Latest commit
+
+## History
+8 Commits
+
+8 Commits
+
+## Folders and files
+| Name | Name | Last commit message | Last commit date
+| .gitignore | .gitignore | |
+| LICENSE | LICENSE | |
+| README | README | |
+| makefile | makefile | |
+| socalc.c | socalc.c | |
+
+## Repository files navigation
+
+The Schedule-I Drug Mix Calculator.
+Usage: socalc [options...]
+
+-h, --help Prints this help message.
+-l, --list <type> Prints a list of all <type>.
+-b, --brute <drug> <max=4> Brute-force the best profit mix for <drug>.
+-a, --brute-all <max=4> Brute-force the best profit mix for all drugs.
+-r, --recipe <drug> <mixins> Calculates the resulting drug from <drug> and a-
+list of <mixins>.
+
+<type>: [drugs|effects|mixins]
+<drug>: [og_kush|sour_diesel|...(names listed on -l drugs)...]
+<mixins>: Space separated list of mixins name (names listed on -l mixins).
+<max>: Max number of mixins to brute-force with, must be bigger than 0.
+
+## About
+
+A basic Schedule-I mixing calculator.
+
+### Resources
+
+Readme
+
+GPL-3.0 license
+
+Activity
+
+### Stars
+
+1 star
+
+### Watchers
+
+1 watching
+
+### Forks
+
+0 forks
+
+Report repository
+
+## Releases
+
+## Packages
+
+## Contributors
+
+## Languages

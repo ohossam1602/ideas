@@ -1,0 +1,165 @@
+ADDRESS: https://store.steampowered.com/api/appdetails?appids=5610410&l=english
+READ ON: 2026-12-25
+
+{
+ "5610410": {
+  "success": true,
+  "data": {
+   "type": "dlc",
+   "name": "Gas Station Simulator - Bikers DLC",
+   "steam_appid": 5610410,
+   "required_age": 0,
+   "is_free": true,
+   "controller_support": "full",
+   "detailed_description": "<h2 class=\"bb_tag\" ><strong>Your station just became the local biker hangout.</strong></h2><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5610410/extras/3c596af7ef557d587c4aa8478ff604a8.poster.avif?t=1797602650\" width=1170 height=426 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5610410/extras/3c596af7ef557d587c4aa8478ff604a8.webm?t=1797602650\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5610410/extras/3c596af7ef557d587c4aa8478ff604a8.mp4?t=1797602650\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" >A motorcycle gang has rolled into the desert, and your gas station is right on their route. Most of them are ordinary customers. They fill up, grab a snack and use the restroom. But some of them have come to ask you a favour, and you won’t know which ones until they ask for a word. </p><h2 class=\"bb_tag\" ><strong>Earn their Respect</strong></h2><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5610410/extras/435793f5797236c965544196e289b7d7.poster.avif?t=1797602650\" width=1170 height=426 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5610410/extras/435793f5797236c965544196e289b7d7.webm?t=1797602650\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5610410/extras/435793f5797236c965544196e289b7d7.mp4?t=1797602650\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" >Every favour you grant earns you Respect, the gang’s own currency. Collect enough of it to level up your standing with the bikers, expand their parking lot and unlock new rewards along the way.</p><h2 class=\"bb_tag\" ><strong>Spend your Respect at the Wildcard Shop</strong><br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5610410/extras/88e35283073d7cc325013990fc4d7b60.poster.avif?t=1797602650\" width=1170 height=426 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5610410/extras/88e35283073d7cc325013990fc4d7b60.webm?t=1797602650\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5610410/extras/88e35283073d7cc325013990fc4d7b60.mp4?t=1797602650\" type=\"video/mp4\"></video></span></h2><p class=\"bb_paragraph\" >As your reputation grows, you unlock a rotating Wildcard Shop. Its stock changes every hour and gets bigger with each level.</p><h2 class=\"bb_tag\" ><strong>Reach the top and expand the business.</strong><br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5610410/extras/f5f8741c11acb4ef56f549a15ed8fe3f.poster.avif?t=1797602650\" width=1170 height=426 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5610410/extras/f5f8741c11acb4ef56f549a15ed8fe3f.webm?t=1797602650\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5610410/extras/f5f8741c11acb4ef56f549a15ed8fe3f.mp4?t=1797602650\" type=\"video/mp4\"></video></span></h2><p class=\"bb_paragraph\" >At the highest level, you unlock a new shelf with new products to sell, and new section of the Gas Station.</p><h2 class=\"bb_tag\" ><strong>Features</strong></h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >New type of clients</p></li></ul><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >A motorcycle parking lot you can buy and upgrade through 4 levels</p></li><li><p class=\"bb_paragraph\" >4 unique biker favors, each with its own mechanics</p></li><li><p class=\"bb_paragraph\" >A Respect progression system with level-based rewards</p></li><li><p class=\"bb_paragraph\" >A rotating Wildcard Shop  </p></li><li><p class=\"bb_paragraph\" >A new shelves and product lines</p></li><li><p class=\"bb_paragraph\" >A new secret part of the Gas Station</p></li></ul>",
+   "about_the_game": "<h2 class=\"bb_tag\" ><strong>Your station just became the local biker hangout.</strong></h2><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5610410/extras/3c596af7ef557d587c4aa8478ff604a8.poster.avif?t=1797602650\" width=1170 height=426 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5610410/extras/3c596af7ef557d587c4aa8478ff604a8.webm?t=1797602650\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5610410/extras/3c596af7ef557d587c4aa8478ff604a8.mp4?t=1797602650\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" >A motorcycle gang has rolled into the desert, and your gas station is right on their route. Most of them are ordinary customers. They fill up, grab a snack and use the restroom. But some of them have come to ask you a favour, and you won’t know which ones until they ask for a word. </p><h2 class=\"bb_tag\" ><strong>Earn their Respect</strong></h2><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5610410/extras/435793f5797236c965544196e289b7d7.poster.avif?t=1797602650\" width=1170 height=426 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5610410/extras/435793f5797236c965544196e289b7d7.webm?t=1797602650\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5610410/extras/435793f5797236c965544196e289b7d7.mp4?t=1797602650\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" >Every favour you grant earns you Respect, the gang’s own currency. Collect enough of it to level up your standing with the bikers, expand their parking lot and unlock new rewards along the way.</p><h2 class=\"bb_tag\" ><strong>Spend your Respect at the Wildcard Shop</strong><br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5610410/extras/88e35283073d7cc325013990fc4d7b60.poster.avif?t=1797602650\" width=1170 height=426 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5610410/extras/88e35283073d7cc325013990fc4d7b60.webm?t=1797602650\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5610410/extras/88e35283073d7cc325013990fc4d7b60.mp4?t=1797602650\" type=\"video/mp4\"></video></span></h2><p class=\"bb_paragraph\" >As your reputation grows, you unlock a rotating Wildcard Shop. Its stock changes every hour and gets bigger with each level.</p><h2 class=\"bb_tag\" ><strong>Reach the top and expand the business.</strong><br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5610410/extras/f5f8741c11acb4ef56f549a15ed8fe3f.poster.avif?t=1797602650\" width=1170 height=426 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5610410/extras/f5f8741c11acb4ef56f549a15ed8fe3f.webm?t=1797602650\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5610410/extras/f5f8741c11acb4ef56f549a15ed8fe3f.mp4?t=1797602650\" type=\"video/mp4\"></video></span></h2><p class=\"bb_paragraph\" >At the highest level, you unlock a new shelf with new products to sell, and new section of the Gas Station.</p><h2 class=\"bb_tag\" ><strong>Features</strong></h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >New type of clients</p></li></ul><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >A motorcycle parking lot you can buy and upgrade through 4 levels</p></li><li><p class=\"bb_paragraph\" >4 unique biker favors, each with its own mechanics</p></li><li><p class=\"bb_paragraph\" >A Respect progression system with level-based rewards</p></li><li><p class=\"bb_paragraph\" >A rotating Wildcard Shop  </p></li><li><p class=\"bb_paragraph\" >A new shelves and product lines</p></li><li><p class=\"bb_paragraph\" >A new secret part of the Gas Station</p></li></ul>",
+   "short_description": "The bikers are in town, and they need a few favors. Build a motorcycle parking lot, earn their Respect and a brand-new shelf in this free DLC for Gas Station Simulator.",
+   "fullgame": {
+    "appid": "1149620",
+    "name": "Gas Station Simulator"
+   },
+   "supported_languages": "English<strong>*</strong>, French, German, Spanish - Spain, Polish, Russian, Simplified Chinese, Turkish, Czech, Portuguese - Brazil, Ukrainian, Italian, Thai, Portuguese - Portugal, Vietnamese, Korean, Japanese<br><strong>*</strong>languages with full audio support",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5610410/a4696ee1581fb14d043fe62cf86e9d904c33467c/header.jpg?t=1797602650",
+   "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5610410/1afeac203fb8257fcdb92974429d374b1d56e682/capsule_231x87.jpg?t=1797602650",
+   "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5610410/1afeac203fb8257fcdb92974429d374b1d56e682/capsule_184x69.jpg?t=1797602650",
+   "website": "https://gasstationsimulatorthegame.com/",
+   "pc_requirements": {
+    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system</li></ul>",
+    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system</li></ul>"
+   },
+   "mac_requirements": {
+    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"></ul>",
+    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"></ul>"
+   },
+   "linux_requirements": {
+    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"></ul>",
+    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"></ul>"
+   },
+   "developers": [
+    "DRAGO entertainment"
+   ],
+   "package_groups": [],
+   "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": false
+   },
+   "categories": [
+    {
+     "id": 2,
+     "description": "Single-player"
+    },
+    {
+     "id": 21,
+     "description": "Downloadable Content"
+    },
+    {
+     "id": 22,
+     "description": "Steam Achievements"
+    },
+    {
+     "id": 28,
+     "description": "Full controller support"
+    },
+    {
+     "id": 29,
+     "description": "Steam Trading Cards"
+    },
+    {
+     "id": 23,
+     "description": "Steam Cloud"
+    },
+    {
+     "id": 62,
+     "description": "Family Sharing"
+    }
+   ],
+   "genres": [
+    {
+     "id": "4",
+     "description": "Casual"
+    },
+    {
+     "id": "23",
+     "description": "Indie"
+    },
+    {
+     "id": "28",
+     "description": "Simulation"
+    },
+    {
+     "id": "37",
+     "description": "Free To Play"
+    }
+   ],
+   "screenshots": [
+    {
+     "id": 0,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5610410/a88676d8b0b588ebe8a4d388350632bd483d9531/ss_a88676d8b0b588ebe8a4d388350632bd483d9531.600x338.jpg?t=1797602650",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5610410/a88676d8b0b588ebe8a4d388350632bd483d9531/ss_a88676d8b0b588ebe8a4d388350632bd483d9531.1920x1080.jpg?t=1797602650"
+    },
+    {
+     "id": 1,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5610410/45af1b5c98cc4cb2e463a082eb4c2a0ac6195d82/ss_45af1b5c98cc4cb2e463a082eb4c2a0ac6195d82.600x338.jpg?t=1797602650",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5610410/45af1b5c98cc4cb2e463a082eb4c2a0ac6195d82/ss_45af1b5c98cc4cb2e463a082eb4c2a0ac6195d82.1920x1080.jpg?t=1797602650"
+    },
+    {
+     "id": 2,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5610410/309f7cb6280763568e56819eabd1774bd6d4844b/ss_309f7cb6280763568e56819eabd1774bd6d4844b.600x338.jpg?t=1797602650",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5610410/309f7cb6280763568e56819eabd1774bd6d4844b/ss_309f7cb6280763568e56819eabd1774bd6d4844b.1920x1080.jpg?t=1797602650"
+    },
+    {
+     "id": 3,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5610410/7f1c903bf5dddfe09ef76968dcdce14d652b49a9/ss_7f1c903bf5dddfe09ef76968dcdce14d652b49a9.600x338.jpg?t=1797602650",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5610410/7f1c903bf5dddfe09ef76968dcdce14d652b49a9/ss_7f1c903bf5dddfe09ef76968dcdce14d652b49a9.1920x1080.jpg?t=1797602650"
+    },
+    {
+     "id": 4,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5610410/573032cd62587d98b440f8fe83459d52c38af69e/ss_573032cd62587d98b440f8fe83459d52c38af69e.600x338.jpg?t=1797602650",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5610410/573032cd62587d98b440f8fe83459d52c38af69e/ss_573032cd62587d98b440f8fe83459d52c38af69e.1920x1080.jpg?t=1797602650"
+    }
+   ],
+   "movies": [
+    {
+     "id": 257568588,
+     "name": "Gameplay Trailer",
+     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257568588/de7870fea869fcc11874fc745a45eca4708344c7/movie_600x337.jpg?t=1797602649",
+     "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/5610410/1945708997/777e7de908444bf35b4246068be30f6ec5fd93d1/1797601638/dash_av1.mpd?t=1797602649",
+     "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/5610410/1945708997/777e7de908444bf35b4246068be30f6ec5fd93d1/1797601638/dash_h264.mpd?t=1797602649",
+     "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/5610410/1945708997/777e7de908444bf35b4246068be30f6ec5fd93d1/1797601638/hls_264_master.m3u8?t=1797602649",
+     "highlight": true
+    }
+   ],
+   "release_date": {
+    "coming_soon": true,
+    "date": "21 Jan, 2027"
+   },
+   "support_info": {
+    "url": "",
+    "email": "support@drago-entertainment.com"
+   },
+   "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5610410?t=1797602650",
+   "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5610410/8b10f598e58f437984e3736dd2ef163bbe2e92de/page_bg_raw.jpg?t=1797602650",
+   "content_descriptors": {
+    "ids": [],
+    "notes": null
+   },
+   "ratings": {
+    "dejus": {
+     "rating": "12",
+     "descriptors": "Drogas lícitas\r\nViolência",
+     "use_age_gate": "true",
+     "required_age": "12"
+    },
+    "steam_germany": {
+     "rating_generated": "1",
+     "rating": "6",
+     "required_age": "6",
+     "banned": "0",
+     "use_age_gate": "0",
+     "descriptors": "Alkohol / Tabak\nFantasy-Gewalt"
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,216 @@
+ADDRESS: https://www.pcgamingwiki.com/wiki/Lawn_Mowing_Simulator
+READ ON: 2026-12-25
+
+# Lawn Mowing Simulator
+
+- Page
+- Discussion
+- Read
+- View source
+- View history
+
+# Lawn Mowing Simulator
+
+From PCGamingWiki, the wiki about fixing PC games
+
+This page is a stub: it lacks content and/or basic article components. You can help to expand this page by adding an image or additional information.
+
+Lawn Mowing Simulator
+
+| Developers
+| | Skyhook Games
+| Publishers
+| | Curve Digital
+| Engines
+| | Unity
+| Release dates
+| Windows | August 10, 2021
+| Reception
+| Metacritic | 69
+| OpenCritic | 71
+| Taxonomy
+| Monetization | One-time game purchase, DLC
+| Modes | Singleplayer
+| Pacing | Real-time
+| Perspectives | Third-person
+| Controls | Direct control
+| Genres | Simulation
+| Art styles | Realistic
+| Themes | Europe
+
+| ## Contents; 1 Availability; 2 Monetization; 2.1 Microtransactions; 2.2 DLC and expansion packs; 3 Game data; 3.1 Configuration file(s) location; 3.2 Save game data location; 3.3 Save game cloud syncing; 4 Video; 5 Input; 6 Audio; 6.1 Localizations; 7 Other information; 7.1 API; 7.2 Middleware; 8 System requirements; 9 Notes; 10 References
+
+Lawn Mowing Simulator is a singleplayer third-person simulation game.
+
+General information
+
+Steam Community Discussions
+
+## Availability
+| Source | DRM | Notes | Keys | OS
+| Epic Games Store | | | |
+| GamersGate | | | |
+| Green Man Gaming | | | |
+| Humble Store | | | |
+| Microsoft Store | | Xbox Play Anywhere. | |
+| Steam | | Landmark Edition also available. | |
+
+## Monetization
+| Type | Notes
+| DLC | The Ancient Britain and Dino Safari DLC each add four new locations to the game.
+| One-time game purchase | The game requires an upfront purchase to access.
+
+### Microtransactions
+
+No microtransactions information; you can edit this page to add it.
+
+### DLC and expansion packs
+| Name | Notes |
+| Ancient Britain | |
+| Dino Safari | |
+
+## Game data
+
+### Configuration file(s) location
+| System | Location
+| Windows |
+| Microsoft Store |
+| Steam Play (Linux) | <SteamLibrary-folder>/steamapps/compatdata/1480560/pfx/[Note 1]
+
+### Save game data location
+| System | Location
+| Windows | %USERPROFILE%\AppData\LocalLow\Curve Digital\Lawn Mowing Simulator
+| Microsoft Store |
+| Steam Play (Linux) | <SteamLibrary-folder>/steamapps/compatdata/1480560/pfx/[Note 1]
+
+### Save game cloud syncing
+| System | Native | Notes
+| Epic Games Launcher | |
+| Steam Cloud | |
+| Xbox Cloud | |
+
+## Video
+| Graphics feature | State | Notes
+| Widescreen resolution | |
+| Multi-monitor | |
+| Ultra-widescreen | |
+| 4K Ultra HD | |
+| Field of view (FOV) | |
+| Windowed | |
+| Borderless fullscreen windowed | |
+| Anisotropic filtering (AF) | |
+| Anti-aliasing (AA) | |
+| Vertical sync (Vsync) | |
+| 60 FPS | |
+| 120+ FPS | |
+| High dynamic range display (HDR) | |
+| Ray tracing (RT) | |
+| Color blind mode | | See the glossary page for potential alternatives.
+
+The game engine may allow for manual configuration of the game via its variables. See the Unity page for more details.
+
+## Input
+| Keyboard and mouse | State | Notes
+| Remapping | |
+| Mouse sensitivity | |
+| Mouse acceleration | |
+| Mouse input in menus | |
+| Keyboard and mouse prompts | |
+| Mouse Y-axis inversion | |
+| Controller | |
+| Controller support | |
+| Full controller support | |
+| Controller remapping | |
+| Controller sensitivity | |
+| Controller Y-axis inversion | |
+| Controller types | |
+| XInput-compatible controllers | |
+| Xbox button prompts | |
+| Impulse Trigger support | |
+| DirectInput-compatible controllers | |
+| Directinput button prompts | |
+| PlayStation controllers | |
+| PlayStation button prompts | |
+| Motion sensors support | |
+| Light bar support | |
+| Adaptive trigger support | |
+| DualSense haptic feedback support | |
+| Connection modes |
+| Nintendo controllers | |
+| Nintendo button prompts | |
+| Face button layout support | |
+| Motion sensors support | |
+| Connection modes |
+| Other controller(s) | |
+| Peripheral devices support | |
+| Additional button prompts | |
+| Additional information | |
+| Controller hotplugging | |
+| Input prompt override | |
+| Haptic feedback | |
+| Simultaneous controller+KB/M | |
+
+## Audio
+| Audio feature | State | Notes
+| Separate volume controls | |
+| Surround sound | |
+| Subtitles | |
+| Closed captions | |
+| Mute on focus lost | |
+
+### Localizations
+| Language | UI | Audio | Sub | Notes
+| English | | | |
+| French | | | |
+| German | | | |
+| Japanese | | | |
+| Korean | | | |
+| Brazilian Portuguese | | | |
+| Spanish | | | |
+
+## Other information
+
+### API
+| Executable | 32-bit | 64-bit | Notes
+| Windows | | |
+
+### Middleware
+
+No middleware information; you can edit this page to add it.
+
+## System requirements
+| Windows
+| | Minimum | Recommended
+| Operating system (OS) | 10 |
+| Processor (CPU) | Intel Core i7-7700HQ 2.8 GHz AMD FX-9590 4.7 GHz | Intel Core i7-6950X 3.0 GHz AMD Ryzen 7 1700X 3.4 GHz
+| System memory (RAM) | 8 GB |
+| Storage drive (HDD/SSD) | 20 GB |
+| Video card (GPU) | Nvidia GeForce GTX 1050 Ti AMD Radeon R9 390X 4 GB (Nvidia), 8 GB (AMD) of VRAM DirectX 11 compatible | Nvidia GeForce RTX 2060 Super AMD Radeon RX 5700 XT 6 GB (Nvidia), 8 GB (AMD) of VRAM DirectX 12 compatible
+
+## Notes
+- ↑ 1.0 1.1 Notes regarding Steam Play (Linux) data:
+- File/folder structure within this directory reflects the path(s) listed for Windows and/or Steam game data.
+- Games with Steam Cloud support may also store data in ~/.steam/steam/userdata/<user-id>/1480560/.
+- Use Wine's registry editor to access any Windows registry paths.
+- The app ID (1480560) may differ in some cases.
+- Treat backslashes as forward slashes.
+- See the glossary page for details on Windows data paths.
+
+## References
+- ↑ Steam - Lawn Mowing Simulator - last accessed on 2022-07-25
+
+"Toro, SCAG and STIGA front line Lawn Mowing Simulator with their real-world machines painstakingly re-created visually and physically."
+
+Categories:
+- Stubs
+- Windows
+- One-time game purchase
+- DLC
+- Singleplayer
+- Real-time
+- Third-person
+- Direct control
+- Simulation
+- Realistic
+- Europe
+- Games

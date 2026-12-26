@@ -1,0 +1,378 @@
+ADDRESS: https://noceilinggames.com/game-detail
+READ ON: 2026-12-25
+
+# Fast Food Simulator — No Ceiling Games
+
+LATEST UPDATE · v0.6.0 · NOV 21, 2026
+
+### THE OPEN WORLD UPDATE
+
+You're no longer stuck in a small restaurant. Explore a mini open world, take online orders and deliver them across town, or hire a rider to do it for you.
+
+#### Mini open world
+
+Step outside and explore a small town around your restaurant.
+
+#### Online orders
+
+A new order type: take orders online and deliver them to customers' doors.
+
+#### Delivery Rider
+
+Hire a rider who takes online orders out for delivery.
+
+#### Full controller support
+
+Play everything with a gamepad, including the computer and order screens.
+
+#### Choose your order types
+
+Switch dine-in, drive-thru or online orders off from the computer's Management tab.
+
+#### Unreal Engine 5.8
+
+Moved from Unreal Engine 5.3 to 5.8 for better performance and lower VRAM use.
+
+#### Epic Online Services
+
+A new multiplayer backbone for playing with friends.
+
+#### Rebuilt menus
+
+Every menu improved and adjusted for controllers.
+
+Patches since this update
+
+PATCHv0.6.2Nov 26, 2026Online order burgers can be labeled, plus order screen, cargo truck and ESC menu fixes.
+
+###### Added
+- Online order burgers can now be labeled.
+
+###### Changed
+- All players can se the Popularity/Money/XP earns for delivery driver deliveries.
+
+###### Fixed
+- Fixed a bug where the clients see the order screens black when joined an already open restaurant.
+- Fixed an issue with the cargo truck's route and arrival time on the open-world map.
+- Fixed a bug in ESC menu where windows would open on top of each other.
+
+Patch notes on Steam
+
+PATCHv0.6.1Nov 23, 2026Unstuck button for the motorcycle, plus scrolling, credits, lobby and receipt fixes.
+
+###### Added
+- Added unstuck button for motorcycle.
+
+###### Changed
+- Turned off the collision of the bushes near the store in classic map.
+
+###### Fixed
+- Fixed the scrolling bug in order screen.
+- Fixed the text in credits screen jumping up and down when using mouse wheel.
+- Fixed a bug where employees' names remained stuck in the language they were originally hired in.
+- Fixed the refresh button in lobby list not working if there's any lobby.
+- Fixed a bug where the receipt remained stuck in the player's hand after riding the motorcycle while holding a package.
+
+Patch notes on Steam
+
+Released on our roadmap board
+- Epic Online Services (EOS)
+- Drivable Vehicles
+- Delivery Rider
+- Full Controller Support
+- Online Orders and Delivering them to Customers
+- Mini Open World
+- Unreal Engine 5.8 Migration
+- Unreal Engine 5.5 Migration
+- Traffic and Crowd System for Open World
+- UI Adjustments for Controller Support
+
+##### Also new
+- Locomotion animations for female characters
+- Menu visuals tuned for controllers
+
+##### Fixed
+- BiB Rack input prompts not showing
+- Pixelated logo on the main menu
+- Session password blur and Copy button
+- Localization fixes
+
+Open to everyone as a public playtest from Oct 20, 2026.
+
+Update notes on Steam Playtest announcement
+
+COMING SOON
+
+In developmentNext
+
+#### COOK
+
+A new staff member for the kitchen who keeps the patties cooking on the grill.
+
+Already on the hiring screen as Coming Soon.
+
+COMING SOON
+
+In developmentNext
+
+#### BURGER MAKER
+
+A new staff member who builds and wraps burgers to order.
+
+Already on the hiring screen as Coming Soon.
+
+COMING SOON
+
+In developmentNext
+
+#### UI REWORK
+
+A fresh look for the game's menus and screens.
+
+In progress on our Trello board.
+
+WINTER
+
+SeasonalWinter
+
+#### WINTER SEASON
+
+Seasonal winter content for the open world.
+
+More details soon.
+
+PATCHfor v0.6.0Current version
+
+#### Online Order Labels & Fixes
+
+Online order burgers can be labeled, plus order screen, cargo truck and ESC menu fixes.
+
+Patch notes5 changes
+
+###### Added
+- Online order burgers can now be labeled.
+
+###### Changed
+- All players can se the Popularity/Money/XP earns for delivery driver deliveries.
+
+###### Fixed
+- Fixed a bug where the clients see the order screens black when joined an already open restaurant.
+- Fixed an issue with the cargo truck's route and arrival time on the open-world map.
+- Fixed a bug in ESC menu where windows would open on top of each other.
+
+Patch notes on Steam
+
+PATCHfor v0.6.0
+
+#### Unstuck Button & Fixes
+
+Unstuck button for the motorcycle, plus scrolling, credits, lobby and receipt fixes.
+
+Patch notes7 changes
+
+###### Added
+- Added unstuck button for motorcycle.
+
+###### Changed
+- Turned off the collision of the bushes near the store in classic map.
+
+###### Fixed
+- Fixed the scrolling bug in order screen.
+- Fixed the text in credits screen jumping up and down when using mouse wheel.
+- Fixed a bug where employees' names remained stuck in the language they were originally hired in.
+- Fixed the refresh button in lobby list not working if there's any lobby.
+- Fixed a bug where the receipt remained stuck in the player's hand after riding the motorcycle while holding a package.
+
+Patch notes on Steam
+
+#### The Open World Update
+- A mini open world around the restaurant
+- Online orders, delivered to customers' doors
+- A Delivery Rider you can hire
+- Full controller support, computer and order screens included
+- Turn dine-in, drive-thru or online orders off from the Management tab
+- Unreal Engine 5.8 and Epic Online Services
+- Rebuilt menus and lower VRAM use
+
+Released on our roadmap board
+- Epic Online Services (EOS)
+- Drivable Vehicles
+- Delivery Rider
+- Full Controller Support
+- Online Orders and Delivering them to Customers
+- Mini Open World
+- Unreal Engine 5.8 Migration
+- Unreal Engine 5.5 Migration
+- Traffic and Crowd System for Open World
+- UI Adjustments for Controller Support
+
+PATCHESv0.6.1v0.6.2
+Patch notes on Steam
+
+PATCHfor v0.5.0
+
+#### Cashier Hiring Fix
+
+A fired cashier no longer comes back on their own.
+
+Patch notes1 change
+
+###### Changes
+- Fixed the issue where the cashier gets hired automatically and keeps coming back even after being fired.
+
+Patch notes on Steam
+
+PATCHfor v0.5.0
+
+#### Cashier Tray Fix
+
+Cashier no longer gets stuck with an empty tray.
+
+Patch notes1 change
+
+###### Changes
+- This is a patch that fixes the cashier getting stuck with an empty tray in hand.
+
+Patch notes on Steam
+
+#### Order Monitors & Trash
+- Order monitor filters, saved between sessions
+- Redesigned order monitors, easier to read from afar and on the move
+- An extra monitor near the fries warmer
+- Trash system, with trash bags in the market
+- Unlocked market products sorted by category
+
+Released on our roadmap board
+- Trash Bag & Emptying Trash Bin
+- Orders Monitor UI Redesign & Filters
+
+PATCHESv0.5.1v0.5.2
+Patch notes on Steam
+
+PATCHfor v0.4.0
+
+#### Cashier, Cheese & Save Fixes
+
+8 fixes: cashier, cheese, fryer basket, customization saves and road lines.
+
+Patch notes8 changes
+
+###### Fixed
+- Cashier not working when hired midday
+- Cheese slice container issue
+- Cheese holding issue
+- Adding uncooked nuggets to cooked ones when clicked with a fryer basket
+- Cashier customization save issue
+- Worker customization save issue for older saves
+- Renovation app localization fixes
+- Lane lines of roads
+
+Patch notes on Steam
+
+#### AI Cashier & Restaurant Customization
+- AI Cashier joins the crew
+- Renovation app with 3 customization sets
+- Flip patties right on the grill, with a new flipping animation
+- A screen that shows ready-to-serve orders
+- Hold several burger ingredients at once
+- Redesigned computer with buyable backgrounds
+- New dining area designs and renewed traffic cars
+
+Released on our roadmap board
+- Restaurant Customization
+- Hiding tutorial notes
+- Holding multiple of the same ingredients in hand
+- Chicken patties can now be cooked individually
+- Computer UI Rework
+- AI Cashier
+
+PATCHESv0.4.1
+Patch notes on Steam
+
+PATCHfor v0.3.0
+
+#### Market Cart Counts & Fixes
+
+Cart counts on market cards, plus market and localization fixes.
+
+Patch notes6 changes
+
+###### Changed
+- Product cards in the market will now show which product is in the cart and how many are there.
+- Removed the "Add To Cart" button section in the product detail panel
+
+###### Fixed
+- Items that were placed behind the BIB Rack couldn't be taken, they are now teleported to the table next to the computer
+- The issue where texts in some languages would not fit in the market UI and overflow
+- Japanese, Spanish(Spain), Polish, Ukrainian localization fixes
+- In Q Mode (motion sickness mode) after labeling the burger, mouse cursor was disappearing
+
+Patch notes on Steam
+
+#### AI Restocker & Soda Refills
+- AI Restocker
+- Refillable soda machine with a bag-in-box syrup rack
+- Pause in single-player
+- Personal ban list
+- Day and difficulty shown in lobby listings
+- Redesigned market with an order follow-up panel
+- Longer day length limit and new soda cups
+
+Released on our roadmap board
+- More game details in the lobby list
+- Soda and soda cup visual enhancements
+- AI Restocker
+- Personal Ban List
+- Refilling Soda Machine
+- Market UI Rework
+- Pause Game in Singleplayer
+
+PATCHESv0.3.1
+Patch notes on Steam
+
+#### A New Normal
+
+Players found Normal too hard once the drive-thru opened, so a new mode now sits between Easy and the old Normal. Modes are now Easy, Normal, Hard, Very Hard and Nightmare.
+
+EASYNORMALHARDVERY HARDNIGHTMARE
+Patch notes on Steam
+
+#### Early Access Launch
+- Drive-Thru
+- Co-op for up to 6 players
+- New AI employees
+- Coffee machine
+- Character customization
+- Manager's office
+- Burger labeling
+- Order receipts
+- Customer feedback
+- Color blindness accessibility
+- Adjustable day length
+- Localization improved by native speakers
+
+Released on our roadmap board
+- Drive Thru
+- AI Server
+- AI Busser
+- Customers' Order Feedback
+- Restaurant Name Text Materials
+- More Meals & Ingredients
+- FOV Setting 70-110
+- Coffee Machine
+- Receipt for trays and bags
+- Co-op for up to 6 people
+- Burger labeling
+- Color Blindness Accessibility
+- Sprint
+- Character Customization
+- Game Difficulty Settings
+- Restroom
+- Option to disable collision
+
+Launch notes on Steam
+
+#### Fast Food Simulator: Prologue
+
+The first playable slice of the game on Steam. Player feedback from the Prologue shaped the Early Access release.
+Announcement on Steam

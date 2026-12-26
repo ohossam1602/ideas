@@ -1,0 +1,1 @@
+\brain(s|y|ing)?\b|\bstorm|\bsnow|\bweather|\bfog|\bwetter\b|regen|regnet|schnee|дожд|снег|погод|туман|下雨|雨|下雪|天气|天氣|雪|날씨|눈이|비가|비 오|pluie|météo|lluvia|clima|chuva|pioggia|deszcz|pogod|yağmur|hava durumu

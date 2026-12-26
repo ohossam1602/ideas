@@ -1,0 +1,71 @@
+ADDRESS: https://store.steampowered.com/events/ajaxgetpartnereventspageable/?clan_accountid=0&appid=1149620&offset=116&count=1&l=english
+READ ON: 2026-12-25
+
+{
+ "events": [
+  {
+   "gid": "4515514058306224377",
+   "clan_steamid": "103582791465284088",
+   "event_name": "Let's talk about Gas Station Simulator's Road Map👀",
+   "event_type": 28,
+   "appid": 1149620,
+   "server_address": null,
+   "server_password": null,
+   "rtime32_start_time": 1730136600,
+   "rtime32_end_time": 1730156400,
+   "comment_count": 0,
+   "creator_steamid": "0",
+   "last_update_steamid": "0",
+   "event_notes": "see announcement body",
+   "jsondata": "{\"localized_subtitle\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_summary\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_title_image\":[\"97726bfe149b80ccede9f44b4c870cb7846ce95a.jpg\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_capsule_image\":[\"0e8c62fd749d3e9d282e075f892bd9b5a1c2e64b.jpg\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"bSaleEnabled\":false,\"sale_show_creator\":false,\"sale_sections\":[],\"sale_browsemore_text\":\"\",\"sale_browsemore_url\":\"\",\"sale_browsemore_color\":\"\",\"sale_browsemore_bgcolor\":\"\",\"localized_sale_header\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_overlay\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_product_banner\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_product_mobile_banner\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_logo\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"sale_font\":\"\",\"sale_background_color\":\"\",\"sale_header_offset\":530,\"referenced_appids\":[],\"bBroadcastEnabled\":false,\"broadcastChatSetting\":\"hide\",\"default_broadcast_title\":\"#Broadcast_default_title_dev\",\"localized_broadcast_title\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_broadcast_left_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_broadcast_right_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"broadcast_whitelist\":[],\"bScheduleEnabled\":false,\"scheduleEntries\":[],\"library_spotlight\":true}",
+   "announcement_body": {
+    "gid": "4515514058306224378",
+    "clanid": "35762680",
+    "posterid": "0",
+    "headline": "Let's talk about Gas Station Simulator's Road Map👀",
+    "posttime": 1730136618,
+    "updatetime": 1730271900,
+    "body": "[h1]Hey, Gas Jockeys! ⛽[/h1]\n\nThroughout the year and many Steam announcements that we’ve posted so far, we couldn’t emphasize enough the importance of your support and feedback. Since the Gas Station Simulator launch day we’ve always had in mind the invaluable community that is willing to help us shape the future of not only GSS, but also our other projects including Road Diner Simulator or Motel Simulator. \n\nWe did our best to bring you much anticipated updates including [b]Employee Update or Economy Update[/b] but also some new content in the form of the DLCs. However, we’re still fully aware that there are many features that haven’t found their way into Route 66 yet (yes, I’m talking about restocking shelves or gamepad support for example). But, things are about to change – and I totally understand that rather than empty words you folks would rather see some action going on. And that’s exactly what we plan to do till the end of the year starting with the long-awaited Road Map 🗺️\n\n[img]{STEAM_CLAN_IMAGE}/35762680/cddf20411b14972e2269e9e754b68fd30abff5e3.jpg[/img]\n\n[h2]Road Map till the end of 2024👀[/h2]\n\nBefore I’m gonna show you the road map there are two things that need further clarification. Firstly, we didn’t include any specific dates in the Road Map simply because we don’t want to give you any promises and later on, due to some unexpected issues, don’t stick to it. In general the plan is simple: As soon as we’re happy with the quality we’ve achieved, we’ll update the game with new features and obviously will share this information with awesome folks from our community. We’ve learnt our lesson from our previous updates and announcements, and we want to avoid any form of disappointment from your side. \n\nSecondly, you might be thinking – [b]why is the Road Map till the end of 2024 only?[/b] Well, that’s a good question and here I come to give you an answer. In general we have a plethora of things in our mind that we want to bring to table. The hardest part in fact is to prioritize them and put them into the schedule, so everyone knows what goes where and why. I’ll make sure to keep you updated and as soon as we’re ready to reveal what’s coming in 2025, we’ll definitely do that. Now, finally it’s time to share with you our brand-new Road Map. Enjoy and let me know what you think in the comments down below 👇\n\n[img]{STEAM_CLAN_IMAGE}/35762680/2f1215725c2cfd95702612bc4b6b4cc64dcd47e7.jpg[/img]\n\n[h2]First update is just around the corner 🤫[/h2]\n\nBefore we finish this announcement, let’s talk a little bit about the [b]upcoming update[/b], shall we? First and foremost, the production team has done a tremendous amount of work when it comes to [b]improving both visuals and performance of Gas Station Simulator[/b] which is something that have been heavily requested. All I can say right now is that you can expect a new level of graphic scalability that basically is aimed for PCs with integrated GPU. Obviously, that’s just one thing among many, but more on that in the future announcements. Apart from that, you can expect some balance to Car Junkyard DLC (mostly regarding contracts), and much, much more, so stay tuned!\n\n[h2]Stay up-to-date 📰[/h2]\n\nPhew…We’ve made it till the end. I hope you’ve enjoyed this little sneak peak of what’s coming to the Gas Station Simulator. It brings me joy when I think about how many things we’ve covered today, yet there is still so much more to talk about. Rest assured, we’re still looking at your comments, suggestions, and ideas, so don’t hesitate and keep those comments coming. Together we will shape the better future for the Gas Station Simulator. Have a wonderful rest of your day, play some fantastic games, and we will see each other in the next devlog. \n\n[i]P.S Our friends over Codebusters have just released a fresh Family Land: Prologue Steam page, so I though it would be worth to share this information with you. Any farmers wanna be here?[/i]\n\nhttps://store.steampowered.com/app/3185480/Family_Land__Farmer_Simulator_Prologue/\n\n[i]~Sewek[/i]",
+    "commentcount": 30,
+    "tags": [
+     "mod_reviewed",
+     "ModAct_1294976491_1730141791_0",
+     "ModAct_1608389043_1730270421_4",
+     "ModAct_1608389043_1730271970_4"
+    ],
+    "language": 0,
+    "hidden": 0,
+    "forum_topic_id": "4703539571985671909",
+    "event_gid": "4515514058306224377",
+    "voteupcount": 414,
+    "votedowncount": 9,
+    "ban_check_result": 0,
+    "banned": 0
+   },
+   "published": 1,
+   "hidden": 0,
+   "rtime32_visibility_start": 1730136600,
+   "rtime32_visibility_end": 0,
+   "broadcaster_accountid": 0,
+   "follower_count": 0,
+   "ignore_count": 0,
+   "forum_topic_id": "4703539571985671909",
+   "rtime32_last_modified": 1776794466,
+   "news_post_gid": "0",
+   "rtime_mod_reviewed": 1730271970,
+   "featured_app_tagid": 0,
+   "referenced_appids": [],
+   "build_id": 0,
+   "build_branch": "",
+   "unlisted": 0,
+   "rtime_created": 0,
+   "votes_up": 414,
+   "votes_down": 9,
+   "comment_type": "ForumTopic",
+   "gidfeature": "1628537372818270260",
+   "gidfeature2": "4703539571985671909",
+   "clan_steamid_original": "103582791465284088"
+  }
+ ],
+ "success": 1
+}

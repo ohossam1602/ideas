@@ -1,0 +1,15 @@
+import glob
+def rep(n,a,b,count=1):
+    p=glob.glob(n+'-*.md')[0]; t=open(p,encoding='utf-8',newline='').read()
+    assert t.count(a)==count,(n,t.count(a),a[:80]); open(p,'w',encoding='utf-8',newline='').write(t.replace(a,b))
+rep('01','plus random "tickets" |','plus random tickets |')
+rep('01','"happier than anyone" (P238)','"happier than anyone" (P238, translated)')
+rep('02','the first workshop was called "very ugly" against the paid ones;','the first workshop was called "quite ugly" (P369, translated) against the paid ones;')
+rep('03','the screws are only "content" until you may skip them:','the screws count as content only until you may skip them:')
+rep('04','misses the "pshiiit" and flying dust (P31)','misses the "pshiiiit" and flying dust (P31)')
+rep('06','a French player asks for a real "pshiiit" (P31)','a French player asks for a real "pshiiiit" (P31)')
+rep('05','"I was dumbstruck" (P200, from Chinese).','"I was dumbstruck" (P200, translated from Chinese).')
+rep('05','"to watch series" (P241).','"to watch series" (P241, translated).')
+rep('09','"from level 5" (N31);','"from level 5" (N31, translated);')
+rep('09','level 12 to 17: "no more desire" |','level 12 to 17: "I am so utterly fed up" (translated) |')
+print('ok')

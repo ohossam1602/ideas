@@ -1,0 +1,44 @@
+ADDRESS: https://steamspy.com/api.php?request=appdetails&appid=1233780
+READ ON: 2026-12-25
+
+{
+ "appid": 1233780,
+ "name": "Balls Royale",
+ "developer": "Meaty Ore Games",
+ "publisher": "Meaty Ore Games",
+ "score_rank": 52,
+ "positive": 64,
+ "negative": 22,
+ "userscore": 74,
+ "owners": "20,000 .. 50,000",
+ "average_forever": 0,
+ "average_2weeks": 0,
+ "median_forever": 0,
+ "median_2weeks": 0,
+ "price": "199",
+ "initialprice": "199",
+ "discount": "0",
+ "ccu": 0,
+ "languages": "English",
+ "genre": "Action, Casual, Indie, Massively Multiplayer",
+ "tags": {
+  "Indie": 107,
+  "Action": 100,
+  "Casual": 97,
+  "Battle Royale": 75,
+  "Multiplayer": 72,
+  "Fast-Paced": 66,
+  "Arcade": 64,
+  "e-sports": 60,
+  "Abstract": 57,
+  "Colorful": 55,
+  "Massively Multiplayer": 54,
+  "3D": 53,
+  "PvP": 49,
+  "Character Customization": 42,
+  "Physics": 40,
+  "PvE": 38,
+  "Quick-Time Events": 36,
+  "Singleplayer": 31
+ }
+}

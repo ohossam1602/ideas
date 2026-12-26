@@ -1,0 +1,188 @@
+ADDRESS: https://farming-simulator.com/newsArticle.php?&news_id=641
+READ ON: 2026-12-25
+
+# News | Farming Simulator
+
+- Merch-Shop
+- Downloads
+- Forum
+- Updates
+- Support
+- Company
+- Jobs
+- Argentina (en)
+- Australia (en)
+- Belgien (de)
+- Belgique (fr)
+- België (en)
+- Brasil (en)
+- Canada (en)
+- Canada (fr)
+- Česko (en)
+- Chile (en)
+- Danmark (en)
+- Deutschland (de)
+- España (en)
+- France (fr)
+- Hrvatska (en)
+- Ireland (en)
+- Italia (en)
+- Magyarország (en)
+- Nederland (en)
+- Norge (en)
+- Österreich (de)
+- Polska (pl)
+- Portugal (en)
+- România (en)
+- Schweiz (de)
+- Slovenija (en)
+- Slovensko (en)
+- South Africa (en)
+- Srbija (en)
+- Suisse (fr)
+- Suomi (en)
+- Sverige (en)
+- Svizzera (en)
+- United Kingdom (en)
+- United States (en)
+- Россия (en)
+- Україна (en)
+- 日本 (en)
+- BLOG
+- GAMES
+- MEDIA
+- DLC
+- MODS
+- TUTORIALS
+
+BUY NOW
+
+# Patch 1.13 Now Available for FS25
+October 07, 2025
+
+Patch 1.13 for Farming Simulator 25 is now available for download on PC and consoles. Find out what improvements are in the changelog below! It brings improvements to the main game, the Mercedes-Benz Trucks Pack, Precision Farming and more.
+
+Please Note! The patch is being rolled out across platforms. It can take some time until the update becomes available on your system. Crossplay services may be affected in the meantime.
+
+## Found a Bug?
+
+We continue to gather bug reports, feedback, and other data to identify what needs fixing or improving in the future.
+
+👉 Report bugs via our Bug Tracker
+
+Please note, that we don't answer individual reports as you will most likely not be the only one to report a specific problem. Don't worry: Receiving multiple reports on an issue sends us the signal that it must be important to fix - so our support team concentrates on collecting and communicating this internally.
+
+👉 More Info & Patch FAQ
+
+## Changelog for Patch 1.13
+
+Please Note! As with all major updates, you may experience stuttering on the first game launch after updating. Especially when using mods or custom graphics settings due to shaders being recompiled.
+
+Changes & Improvements
+- Changes & Improvements
+- Disabled resolution scaling settings when actively using upscaling technologies.
+- Fixed a beacon light that appeared see-through from below
+- Fixed achievement for collecting stones in the Epic Games version
+- Fixed AI herbicide logic so workers correctly detect already treated areas in weed-infested fields
+- Fixed an issue where engine sounds could cause audio output to stop working
+- Fixed an issue where mower work areas were calculated incorrectly
+- Fixed attaching implements when multiple implements were already attached to it
+- Fixed collisions between multiple containers affecting each other
+- Fixed hold strength of mounted objects such as containers
+- Fixed issue preventing containers from being opened while loaded
+- Fixed issue where mission vehicles would remain persistent
+- Fixed issue where multiplayer players did not have access to a flashlight
+- Fixed issue where the game could rarely get stuck load past 89% due to an invalid liftableAxle state
+- Fixed mud not accumulating on Michelin XM47 tire variants
+- Fixed Streumaster spreader shovel not being functional in multiplayer
+- Fixed tension belts not spanning over the fillable pallets
+- Fixed unloading value calculations that caused invalid fill percentages (e.g., Nexat seeder tank)
+- Improved AI behavior on certain vehicle types to more optimally handle headland corners
+- Improved AI harvesting behavior for headlands to follow optimal clockwise/counter-clockwise rotation
+- Improved prioritization of button mappings shown in the help menu (top-left corner)
+
+Modding
+- Added new carbon material (carbonPattern02)
+
+Mercedes-Benz Trucks Pack 1.1
+- Added grain extension for U2400
+- Added missing gps sounds
+- Adjusted CZ translation
+- Improved manual shifting behavior on automatic transmissions
+- Various adjustments on several machines
+- Visual upgrades on Arocs and Actros
+
+Precision Farming 1.3
+- Added setting to control tramline track spacing (So it fits the Fendt Rogator for example)
+- Added support for custom fertilizer types from map.xml
+- Improved pH and Nitrogen value detection in some cases to still apply the correct value
+- Adjusted orientation of John Deere R975i PowrSpray working lights
+- Fixed displayed field size calculation for multiplayer clients
+- Fixed nitrogen and pH value in the tramlines
+- Fixed UI displaying a perfect 100 environmental score incorrectly
+- Improved accuracy of costs and earnings in the eco analysis
+- Improved AI behavior on fields that were already partially limed or fertilized
+- Improved pH visualization on the minimap
+
+Plains & Prairies Pack 1.3
+- Updated colors of several vehicles with scanned color data
+- Fixed usage of manual shifters on Versatile Nemesis
+- Various adjustments on several machines
+
+NEXAT Pack 1.3
+- Fixed UI conflict with other help menu extensions
+- Various adjustments on several machines
+
+## 👉 Year 1 Season Pass 👈
+
+## New Packs & Expansion
+
+Get new content for Farming Simulator 25 and save up to 25% compared to purchasing the new content separately! Check out below what's included in the Season Pass.
+
+The Year 1 Season Pass includes 3 content packs & 1 expansion to extend to your game as soon as the additional content releases.
+
+Highlights
+
+We're Hiring! Open Positions at GIANTS
+
+We're Hiring!
+
+Modding Contest: Submission Start! | Create a Mod for Farming Simulator 25 and win!
+
+Barnyard MeetUps - Info & Schedule for Upcoming Events
+
+Introducing the Community Cultivators Program!
+
+Getting closer to GIANTS? Let's do it!
+
+Patch Creation - What You Should Know
+
+Behind the scenes: Learn how patches are made!
+
+Mods & Testing - What You Should Know
+
+We discuss modding, testing & more. FAQ included.
+
+Follow
+
+🦙 Happy Holidays, farmers! 🎄 From all of us at GIANTS Software, we wish you & your loved ones a wonderful holiday season! 💚 Check out our blog for festive Christmas cards, support information & updates on mod testing. 👇 🔗 https://t.co/5UsAP4CP0T https://t.co/bFkFtOoQLy
+
+7 hours ago
+
+News Harvest XMAS Special is here! 🎄 Catch up on the latest Farming Simulator news, delivered straight from… an air duct? 🤔 Watch the full episode now! 👇 🔗 https://t.co/6HivESAxyC https://t.co/YWrW09VHS0
+
+yesterday
+
+📱 Hotfix 1.6.1 for Farming Simulator 26 is now available on Android! This update improves graphics performance and stability, fixes memory leaks on AMD Xclipse GPUs and resolves compatibility issues on Adreno 650 GPUs. 🔧 https://t.co/hgmfjqKzRM
+
+2 days ago
+
+🎄 Our final Advent giveaway is live! Win 1 of 3 Farming Simulator merch boxes, including the FS25 Collector’s Edition, Year 2 Season Pass and more! 🎁 Head to Instagram or Facebook to enter! 👇 🔗 https://t.co/1dMNOgDnSA 🔗 https://t.co/uS9MOceZM8 https://t.co/Y7F5qMgCZu
+
+4 days ago
+
+## Social Media
+
+🦙 Happy Holidays, farmers! 🎄 From all of us at GIANTS Software, we wish you & your loved ones a wonderful holiday season! 💚 Check out our blog for festive Christmas cards, support information & updates on mod testing. 👇 🔗 https://t.co/5UsAP4CP0T https://t.co/bFkFtOoQLy
+
+We use cookies and analytics tools to improve the user friendliness of the Internet website. By continuing to use our website you are agreeing to our use of cookies.

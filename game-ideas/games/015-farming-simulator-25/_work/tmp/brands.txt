@@ -1,0 +1,200 @@
+Abi
+AGCO
+AGI (returned in 1.11)
+AGI Batco
+AGI Sentinel
+AGI STORM
+AGI Westeel
+AGI Westfield
+Agrio
+AGRISEM
+AGROMASZ
+Albutt
+ALPEGO
+AMAZONE
+AMITYTECH
+Anderson Group
+ANNABURGER
+Antonio Carraro
+Arcusin
+Bednar
+BERGMANN
+Berthoud (returned in 1.11)
+Bomech
+Brantner
+BREDAL
+Brielmaier
+Case IH
+Challenger
+CLAAS
+Convey-All
+Corteva
+Dalbo
+Damcon
+Demco
+DEUTZ-FAHR
+Dewulf
+EasySheds
+Einböck
+ELHO
+Elmer's Manufacturing
+ERO
+FARESIN
+Farmax
+Farmet
+Farmtech
+Fendt
+Fiat (returned in 1.8)
+Fliegl
+Fuhrmann
+Gessner Industries
+Gorenc
+GÖWEIL
+Grimme
+GROHA
+Hardi
+Hauer
+Hawe
+Heizomat
+HELM
+Holaras
+HORSCH
+HÖRMANN
+Husqvarna
+IMPEX
+Iseki
+JCB
+JENZ
+John Deere
+Jonsered
+Jungheinrich
+Kärcher
+Kaweco
+KEMPER
+Kesla
+Kingston Trailers
+KINZE
+Knoche
+Köckerling
+Koller Forsttechnik
+Komatsu
+Kotte
+Krampe
+Kröger
+KRONE
+KRONE Trailer
+Kubota
+KUHN
+Kverneland
+Lacotec
+Landini
+LEMKEN
+Lizard
+LODE KING
+Mack Trucks
+MAGSI
+Manitou
+Massey Ferguson
+McCormack
+McCormick
+McCulloch
+MERIDIAN
+Nardi
+New Holland
+Oxbo
+Paladin
+Pessl Instruments
+Pfanzelt
+PITTS Trailers
+PlanET
+PÖTTINGER
+PONSSE
+Prinoth
+Provitis
+Quicke
+Reiter
+Rigitrac
+Risutec
+Ropa
+Rottne
+Rudolph
+Salek
+Samasz
+Samson Agro
+Schäffer
+Schuitemaker
+Schwarzmüller
+SILOKING
+SIP
+STIHL
+STEYR
+Tajfun
+Thunder Creek Equipment
+TMC Cancela
+Treffler
+TT
+Unia
+Väderstad
+Valtra
+Vermeer
+Volvo
+Walkabout
+WesttecH
+WIFO
+Wilson Trailer
+Zetor
+Zunhammer
+Agrifac
+Aprilia
+Brandt
+GERINGHOFF
+Grégoire
+INTERNATIONAL
+J&M
+MacDon
+Merlo
+MZURI
+Novag
+Piaggio
+PITTS Trailers
+RANI PLAST
+Riedler Fahrzeugbau
+Sennebogen
+Skoda
+STEMA
+STREUMASTER (added in 1.11)
+Summers
+Great Plains
+HOLMER
+Kramer (returned in 1.17)
+SAME
+2G (Pumps n'Hoses Pack)
+Agri-Spread (Highlands Fishing Expansion)
+Bressel und Lade (Straw Harvest Pack)
+BVL (Pumps n'Hoses Pack)
+Can-Am (Highlands Fishing Expansion)
+Colombo (Beans & Alpacas Expansion)
+Dammann (NEXAT Pack, later being expanded in Highlands Fishing DLC)
+Evers Agro (NEXAT Pack, later being expanded in Vredo DLC)
+Ford (Plains & Prairies Pack, later being expanded in Beans & Alpacas DLC)
+GEA (Plains & Prairies Pack)
+GT Bunning (Highlands Fishing Expansion)
+Hallsys (Straw Harvest Pack)
+ISARIA (Precision Farming 3.0 Free Pack)
+Mercedes-Benz (Mercedes-Benz Pack, later being expanded in Beans & Alpacas DLC)
+Monosem (Highlands Fishing Expansion)
+NEXAT (NEXAT Pack)
+Randon (Beans & Alpacas Expansion) - brand that was not seen in FS22 returning as a DLC for FS25
+Salford (Plains & Prairies Pack) - brand that was not seen in FS22 returning as a DLC for FS25
+Schouten (Pumps n'Hoses Pack) - brand from FS22 returning as a DLC for FS25
+Schlingmann (Emergency Pack)
+Sirch (Mercedes-Benz Pack)
+SKY Agriculture (SKY Agriculture Pack)
+Stallkamp (Pumps n'Hoses Pack)
+Stara (Beans & Alpacas Expansion) - brand that was not seen in FS22 returning as a DLC for FS25
+Stoll (Mercedes-Benz Pack) - brand that was not seen in FS22 returning as a DLC for FS25
+Trout River Industries (Plains & Prairies Pack)
+Versatile (Plains & Prairies Pack) - brand from FS22 returning as a DLC for FS25
+Vredo (Vredo Pack)
+Weidegut (Straw Harvest Pack)
+Wienhoff (NEXAT Pack)

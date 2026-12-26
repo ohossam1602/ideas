@@ -1,0 +1,72 @@
+ADDRESS: https://store.steampowered.com/events/ajaxgetpartnereventspageable/?clan_accountid=0&appid=1149620&offset=93&count=1&l=english
+READ ON: 2026-12-25
+
+{
+ "events": [
+  {
+   "gid": "502822644424376723",
+   "clan_steamid": "103582791465284088",
+   "event_name": "New Pretty Characters Update is finally available!",
+   "event_type": 28,
+   "appid": 1149620,
+   "server_address": null,
+   "server_password": null,
+   "rtime32_start_time": 1745341200,
+   "rtime32_end_time": 1745359200,
+   "comment_count": 0,
+   "creator_steamid": "0",
+   "last_update_steamid": "0",
+   "event_notes": "see announcement body",
+   "jsondata": "{\"localized_subtitle\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_summary\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_title_image\":[\"194f2b370ab40f9542a006935567e12218d77c67.jpg\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_capsule_image\":[\"fb151f7eac7cb7f1c55bb08dce4a394b9fd46c18.jpg\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"bSaleEnabled\":false,\"sale_show_creator\":false,\"sale_sections\":[],\"sale_browsemore_text\":\"\",\"sale_browsemore_url\":\"\",\"sale_browsemore_color\":\"\",\"sale_browsemore_bgcolor\":\"\",\"localized_sale_header\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_overlay\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_product_banner\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_product_mobile_banner\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_logo\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"sale_font\":\"\",\"sale_background_color\":\"\",\"sale_header_offset\":530,\"referenced_appids\":[],\"bBroadcastEnabled\":false,\"broadcastChatSetting\":\"hide\",\"default_broadcast_title\":\"#Broadcast_default_title_dev\",\"localized_broadcast_title\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_broadcast_left_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_broadcast_right_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"broadcast_whitelist\":[],\"bScheduleEnabled\":false,\"scheduleEntries\":[],\"automatically_push_updated_source\":false}",
+   "announcement_body": {
+    "gid": "502822644424376724",
+    "clanid": "35762680",
+    "posterid": "0",
+    "headline": "New Pretty Characters Update is finally available!",
+    "posttime": 1745341228,
+    "updatetime": 1746002016,
+    "body": "[img]{STEAM_CLAN_IMAGE}/35762680/fb151f7eac7cb7f1c55bb08dce4a394b9fd46c18.jpg[/img]\n\nHey, Gas Jockeys!  \n\nBig news straight from the desert: the New Pretty Characters Update is officially LIVE! 🎉\nYep, it's finally time to say goodbye to some of those, uh... “charmingly outdated” faces passing through your gas station and welcome a fresh new crowd with cleaner models, updated outfits, and more variety than ever before!\n\nThese new NPC models don’t just look better – they’re also part of our ongoing quest to optimize the game. Thanks to tech improvements under the hood, we were able to make them both prettier and more efficient.\n\n[img]{STEAM_CLAN_IMAGE}/35762680/2ccbf6568951dd3f200f6e8f22215e421538fa75.jpg[/img]\n\nAs we mentioned earlier, this update focuses solely on visuals – the behavior of your customers remains unchanged (yes, they will still honk if you leave them waiting too long). But we promise, they’ll look way better doing it now.\n\n[h2]📝 Patch Notes:[/h2] \n\n[h2][b]Bugfixes[/b][/h2]\n\n[b]Base game:[/b]\n[list]\n[*] Fixed a bug where the Employee UI was not interactable, as reported by players.\n[*] Fixed a bug in the Chinese localization where the timer was missing in the ticket minigame.\n[*] Fixed a bug where cars could still have issues leaving parking spots, based on player reports.\n[*] Fixed missing sounds on the lottery machine.\n[*] Fixed a bug where music would disappear after loading a save during an active sandstorm.\n[*] Fixed a bug where the game could freeze during lockpicking, as reported by players.\n[*] Fixed a bug where a specific row in the Statistics tab was non-functional.\n[*] Fixed a bug where Christmas decorations could appear levitating, based on player reports.\n[*] Fixed a bug where the road at the gas station entrance required correction.\n[*] Fixed a traffic issue where delivery vehicles could still crash with cars coming from the opposite direction at the gas station entrance, as reported by players.\n[*] Fixed a bug where NPCs would stutter on the porch area when entering the gas station building, based on player reports.\n[*] Fixed a bug where NPCs could become blocked at the fuel pumps, as reported by players.\n[*] Fixed a crash when loading a game on build 31637s, as reported by a players.\n[*] Fixed a bug where NPCs could not be removed using the reset button.\n[*] Fixed an issue in Arabic where objectives with counters showed improper icons instead of numbers.\n[*] Fixed a bug in the Drive-In Cinema where the 12-hour clock did not correctly display the end of display hours.\n[*] Fixed an issue where the default graphic quality preset was incorrect, it’s was changed from Notebook to High.\n[*] Fixed a bug in the PC UI where the red dot marker did not disappear upon changing the questline.\n[*] Fixed a UI bug where some elements in the Key Bindings settings were out of bounds.\n[*] Fixed a bug allowing players to drop sand in the Drive-In Cinema zone.\n[*] Fixed a bug where cars could still be taken by the UFO during a restart, even if the gas station was empty.\n[/list]\n[b]Airstrip:[/b]\n[list]\n[*] Fixed an issue where cleaning the barn too early at the AirStrip could block progress in the questline.\n[/list]\n[b]Tidal Wave:[/b]\n[list]\n[*] Fixed a bug where music would stop on Tidal Wave when transferring from Route 66 during an active sandstorm.\n[/list]\n[b]Car Junkyard:[/b]\n[list]\n[*] Fixed an exploit in the Junkyard where a single contract could be completed multiple times by pressing Enter.\n[*] Fixed an issue in the Junkyard where cars could not be moved from the design spot.\n[/list]\n\nWe're pleased to have prepared this update for you, but we’re even more excited about what’s to come. Our team is hard at work on future updates, and we’ll be sharing more information with you soon. Trust us – we're working on something you really wanted.\n\nUntil then, enjoy the new look, keep the shelves stocked, and maybe... sweep the floor once in a while?\n\nCatch you at the pump – and don’t forget to overcharge the tourists! 😉\n\n~ Sewek\n\nhttps://store.steampowered.com/app/1149620/Gas_Station_Simulator/\n\n[i]P.S. Tired of routine jobs? Become a car dealer with questionable morals and even more questionable customers.\nPlay the [b]Car Dealer Simulator Demo[/b] from our friends at Garage Monkeys.[/i]\n\nhttps://store.steampowered.com/app/2404880/Car_Dealer_Simulator/",
+    "commentcount": 72,
+    "tags": [
+     "mod_reviewed",
+     "ModAct_1425147233_1745341469_0",
+     "ModAct_1278681683_1745377076_4",
+     "ModAct_1510227092_1745394889_4",
+     "ModAct_487486347_1746003244_4"
+    ],
+    "language": 0,
+    "hidden": 0,
+    "forum_topic_id": "599650563430351129",
+    "event_gid": "502822644424376723",
+    "voteupcount": 594,
+    "votedowncount": 29,
+    "ban_check_result": 0,
+    "banned": 0
+   },
+   "published": 1,
+   "hidden": 0,
+   "rtime32_visibility_start": 1745341200,
+   "rtime32_visibility_end": 0,
+   "broadcaster_accountid": 0,
+   "follower_count": 0,
+   "ignore_count": 0,
+   "forum_topic_id": "599650563430351129",
+   "rtime32_last_modified": 1776794347,
+   "news_post_gid": "0",
+   "rtime_mod_reviewed": 1746003244,
+   "featured_app_tagid": 0,
+   "referenced_appids": [],
+   "build_id": 0,
+   "build_branch": "",
+   "unlisted": 0,
+   "rtime_created": 0,
+   "votes_up": 594,
+   "votes_down": 29,
+   "comment_type": "ForumTopic",
+   "gidfeature": "1628537372818270260",
+   "gidfeature2": "599650563430351129",
+   "clan_steamid_original": "103582791465284088"
+  }
+ ],
+ "success": 1
+}

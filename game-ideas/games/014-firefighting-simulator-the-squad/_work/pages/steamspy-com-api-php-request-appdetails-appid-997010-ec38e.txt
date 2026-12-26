@@ -1,0 +1,46 @@
+ADDRESS: https://steamspy.com/api.php?request=appdetails&appid=997010
+READ ON: 2026-12-25
+
+{
+ "appid": 997010,
+ "name": "Police Simulator: Patrol Officers",
+ "developer": "Aesir Interactive",
+ "publisher": "astragon Entertainment",
+ "score_rank": 54,
+ "positive": 14538,
+ "negative": 4791,
+ "userscore": 75,
+ "owners": "1,000,000 .. 2,000,000",
+ "average_forever": 534,
+ "average_2weeks": 44,
+ "median_forever": 323,
+ "median_2weeks": 44,
+ "price": "299",
+ "initialprice": "2999",
+ "discount": "90",
+ "ccu": 1342,
+ "languages": "English, German, Simplified Chinese, Traditional Chinese, French, Italian, Spanish - Spain, Japanese, Korean, Polish, Russian, Turkish, Portuguese - Brazil, Spanish - Latin America",
+ "genre": "Simulation",
+ "tags": {
+  "Simulation": 1254,
+  "Crime": 1192,
+  "Multiplayer": 1187,
+  "Open World": 1158,
+  "Realistic": 1126,
+  "Online Co-Op": 1106,
+  "Investigation": 1101,
+  "Co-op": 1093,
+  "Singleplayer": 1076,
+  "Immersive Sim": 1075,
+  "Third Person": 1063,
+  "3D": 1055,
+  "Exploration": 1052,
+  "Character Customization": 1051,
+  "Automobile Sim": 1050,
+  "Choices Matter": 1045,
+  "Education": 1040,
+  "Early Access": 1002,
+  "Female Protagonist": 944,
+  "Beat 'em up": 130
+ }
+}

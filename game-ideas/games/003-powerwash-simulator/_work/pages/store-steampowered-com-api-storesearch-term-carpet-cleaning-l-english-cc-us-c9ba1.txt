@@ -1,0 +1,124 @@
+ADDRESS: https://store.steampowered.com/api/storesearch/?term=carpet+cleaning&l=english&cc=US
+READ ON: 2026-12-25
+
+{
+ "total": 8,
+ "items": [
+  {
+   "type": "app",
+   "name": "Carpet Cleaning Master",
+   "id": 3902040,
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3902040/bd6bffa65e560472af32da3b84e24a23de3a3fe6/capsule_231x87.jpg?t=1797240914",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Clean Those Carpets! - Carpet Cleaning Simulator",
+   "id": 4809540,
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4809540/65ffb03298907bf4a07688089c6d147f64bba226/capsule_231x87.jpg?t=1798103570",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": true
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Carpet Cleaning Simulator",
+   "id": 4634560,
+   "price": {
+    "currency": "USD",
+    "initial": 699,
+    "final": 559
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4634560/c75730abffd7d446877232a4812e152def618de9/capsule_231x87.jpg?t=1783917119",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": false
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  },
+  {
+   "type": "app",
+   "name": "Carpetorium: A Carpet-Cleaning Purgatory",
+   "id": 5006260,
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5006260/e03a9f2c5880110a7f5f7ac02ff3b87d9a56c6b0/capsule_231x87.jpg?t=1787330362",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Refluff: Carpet Cleaning ASMR",
+   "id": 5304930,
+   "price": {
+    "currency": "USD",
+    "initial": 499,
+    "final": 499
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5304930/ae5d4da2e71ba105b47ee6c9ae29d3fc8d0d81a9/capsule_231x87.jpg?t=1795760254",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Carpet Cleaning Simulator Demo",
+   "id": 4798550,
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4798550/88180d01cd775c2f86423bf76dc82a11b443c51b/capsule_231x87.jpg?t=1781432113",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": false
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  },
+  {
+   "type": "app",
+   "name": "Carpet Cleaning Master Demo",
+   "id": 4937680,
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4937680/7c0cbae126bca57cc7291be89f125cd9317bb173/capsule_231x87.jpg?t=1792191453",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Clean Those Carpets! - Carpet Cleaning Simulator Demo",
+   "id": 4954000,
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4954000/6e1fbdb9962a52d6f8329fb614f5d601f5e4e126/capsule_231x87.jpg?t=1797864268",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": true
+   },
+   "streamingvideo": false
+  }
+ ]
+}

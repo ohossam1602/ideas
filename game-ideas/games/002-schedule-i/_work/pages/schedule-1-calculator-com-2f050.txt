@@ -1,0 +1,365 @@
+ADDRESS: https://schedule-1-calculator.com/
+READ ON: 2026-12-25
+
+# Schedule 1 Calculator - Maximize Your Profits in Schedule 1
+
+# Schedule 1 Calculator
+
+Optimize your mixes with our advanced calculator. Create, share, and perfect your recipes for maximum profit.
+
+Mixing CalculatorEffects OptimizerProfit Maximizer
+
+Base Product
+
+Load a Recipe
+
+Ingredients
+
+0/20
+
+Select a product to start mixing
+
+or load an existing mix
+
+No Results Yet
+
+Select a product and add ingredients to see your mix results here.
+
+Base Product
+
+Load a Recipe
+
+Ingredients
+
+0/20
+
+Select a product to start mixing
+
+or load an existing mix
+
+Select a product first
+
+Disclaimer: This tool is based on the "Schedule 1" video game and simulates only virtual substances and effects. We do not endorse any real-life use or handling of illegal drugs.
+
+## Best Schedule 1 Mixing Recipes
+
+These high-profit mixing recipes from our community can earn you massive returns in the Schedule 1 game
+
+Cocaine
+
+Hustler III
+
+$62
+
+$777
+
+$715
+
+100%
+
+$5
+
+$2
+
+$7
+
+Meth
+
+Peddler V
+
+$33
+
+$342
+
+$309
+
+100%
+
+$2
+
+$3
+
+$2
+
+Green Crack
+
+Peddler V
+
+$31
+
+$171
+
+$140
+
+100%
+
+$3
+
+$2
+
+$5
+
+OG Kush
+
+Peddler V
+
+$31
+
+$171
+
+$140
+
+100%
+
+$2
+
+$5
+
+$3
+
+Sour Diesel
+
+Hustler I
+
+$39
+
+$171
+
+$132
+
+100%
+
+$2
+
+$8
+
+$3
+
+Granddaddy Purple
+
+Peddler V
+
+$31
+
+$165
+
+$134
+
+100%
+
+$2
+
+$3
+
+$5
+
+### Discover All Recipes
+
+Browse all 2627 recipes in our community collection
+
+•
+Filter by Product Types
+
+•
+Filter by Desired / Unwanted effects
+
+•
+Sort by Profit, Step count, or Cost
+
+•
+Find the most Profitable Mixes
+
+## Schedule 1 Mix Categories
+
+### Best Weed Mix
+
+Highest profit weed recipes
+
+### Best Meth Mix
+
+Top meth combinations
+
+### Best Cocaine Mix
+
+Premium cocaine recipes
+
+Discover All Mixes
+
+## Your Guide to the Schedule 1 Mixing Calculator
+
+Welcome, mixer! This Schedule 1 Mixing Calculator is your secret weapon for mastering the art of substance mixing in Schedule 1 Game. Figure out the best mix recipes, predict effects, maximize your profits, and understand the why behind your mixes without wasting precious ingredients in-game.
+
+Whether you're a newcomer looking for your first taste of success or a seasoned drug empire veteran, our guide will help you harness the full potential of the schedule 1 calculator (or schedule1 calculator, schedule one calculator, schedule 1 calc) to create the most effective mix and profitable mixing recipes. From choosing your base product to experimenting with diverse substances, discover how this powerful mixing tool can revolutionize your gameplay.
+
+## What is Schedule 1 (Schedule I)?
+
+Schedule 1 (Schedule I) Game is a drug-dealing simulation and management game that has taken the gaming world by storm. Released in early access on Steam by indie developer TVGS (Tyler) on March 24, 2025, the game challenges you to evolve from a small-time dealer into a formidable drug empire leader in the sprawling city of Hyland Point. With its unique blend of strategy, management, and a satirical twist on the dark subject matter of drug dealing, Schedule 1 has attracted a vibrant community of gamers.
+
+## Why Use Schedule 1 Mixing Calculator?
+
+Mixing in Schedule 1 involves complex interactions. Central to your success in Schedule one game is understanding the intricate mixing system in mixing station that enables you to create high-value mix. Will adding that Cuke make you rich, or just give your customers a bad trip?
+
+Schedule 1 has a quest called Mixing Mania that forces you to create a new strain that's worth at least $60, if you not sure about how to make it, this Schedule 1 strain calculator helps!
+
+Our Schedule 1 recipe calculator removes the guesswork, it mimic the Schedule 1 mixing process and offer real-time insights into the effects, cost, and potential sale price of your mix:
+
+See the Future: Know exactly what effects your mix will have before you craft it in the game by using our Schedule 1 calc.
+
+Boost Your Profits: Discover best Schedule 1 recipes with the highest sell price or best profit margin by understanding the underlying mix formulas.
+
+Become an Effects Master: Learn how substances interact via specific rules to create mix that have powerful (or hilarious) effects like Anti-Gravity, Zombifying, Athletic, or Shrinking.
+
+Avoid Disasters: Steer clear of unwanted effects like Toxic, Disorienting, or Explosive by testing here first.
+
+Track Addiction: Keep an eye on how addictive your mix might become based on their effects.
+
+Save Time & Cash: Perfect your mixing recipes right here in the mix calculator, so you don't waste ingredients on the real mix in the game.
+
+Share Your Genius: Found an amazing mix? Use the "Share Mix" feature in Schedule 1 calc to get a link you can give to friends!
+
+## How Schedule 1 Mix Calculator Works (The Rules & Formulas)
+
+Schedule 1 calculator simulates the game's mixing rules in mixing station based on known data. Here's a breakdown:
+
+### Base Components in Schedule 1 Mix Calculator:
+
+Products: Your starting item (e.g., 'OG Kush', 'Meth'). Found in the "Base Product" dropdown in the Calculator. Each has a base price and may have starting effects.
+
+Substances: Ingredients you add (e.g., 'Flu Medicine', 'Gasoline'). Each has a cost and potentially adds its own effect(s).
+
+Effects: The final properties of the mix (e.g., 'Calming', 'Euphoric'). Each effect has a name, description, tier, a value that influences the price, and an addiction value. A mix can have a maximum of 8 effects in Schedule 1 Calculator.
+
+### The Magic of Transformations in Calculator (Basic Rules):
+
+This is where it gets interesting! Adding a substance doesn't just add its effect; it can change effects already in the mix based on specific rules.
+
+Rule Structure: Each substance has a list of potential rules. A typical rule looks like this: "IF effect 'X' is present AND effect 'Y' is NOT present, THEN replace effect 'X' with effect 'Z'."
+
+Example: 'Cuke' has a rule: IF 'Toxic' is present AND 'Euphoric' is NOT present, THEN replace 'Toxic' with 'Euphoric'. Adding Cuke to a mix that only has 'Toxic' could potentially remove the negative 'Toxic' effect and add the positive 'Euphoric' effect!
+
+Two-Phase Check: The Schedule 1 Mix Calculator is smart! It first checks all rules based on the initial effects. Then, it checks again in case removing an effect in the first pass makes another rule applicable. This simulates complex chain reactions.
+
+Inherent Effects Added Last: Only after all transformations are checked does the substance's own basic effect (like 'En' for Cuke) get added, if there's still room (max 8 effects).
+
+### Schedule 1 Calculator Pricing and Profit Formula:
+
+Cost: Simple sum of the prices of all substances you added.
+
+Effect Value Multiplier: Each final effect in your mix has a hidden 'price' value (e.g., 'Calming' = 0.1, 'Energizing' = 0.22). The calculator sums these up.
+
+Sell Price: Product Base Price * (1 + Total Effect Value Multiplier) (The result is rounded).
+
+Profit: Sell Price - Cost.
+
+Addiction: Sum of the 'addiction' values of all final effects (rounded).
+
+## How the Schedule 1 Mixing Calculator Works (Behind the Scenes)
+
+You don't need to know the code behind the calculator, but understanding the process helps:
+
+Loads Data: The Schedule 1 calc has built-in lists of all Products, Substances, and Effects, including their costs, base effects, price multipliers, addiction values, and crucially, all the transformation rules for each substance.
+
+Takes Your Input: It notes the Base Product you selected and the list of Substances you've added.
+
+Applies Logic Sequentially: For each substance you add, it performs the two-phase rule check described above, modifying the list of active effects.
+
+Adds Inherent Effects: After rules, it adds the substance's own effect(s) if space allows.
+
+Calculates Finals: Once all substances are processed, the calc calculates the final Cost, Sell Price, Profit, Margin, and Addiction based on the resulting effects and the formulas mentioned earlier.
+
+Displays Results: It shows you the final effects list and the calculated numbers instantly.
+
+## How to Use Schedule 1 Mixing Calculator (Online Tool)
+
+The following steps will show you exactly how to use the schedule1 calculator effectively to optimize your in-game mixes:
+
+### Step 1: Select Base Product in Schedule 1 Mixer
+
+Use the dropdown menu under "Base Product" to choose your starting item. It lists all available base products—such as "OG Kush," "Sour Diesel," "Green Crack," "Granddaddy Purple," "Cocaine," and "Meth". Each product (e.g., "OG Kush" or "Sour Diesel") comes with its preset price and effects. This selection forms the foundation of your mix.
+
+Pro Tip: New players should start with the simpler products to gradually build a solid understanding of how the mixing combos work.
+
+### Step 2: Add Substances in Schedule 1 Mixer
+
+Click available ingredients to add them to your virtual mixing tool. As you select a substance—such as "Cuke," "Flu Medicine," or "Banana", the results panel (showing Effects, Price, Profit and Addiction.) should update immediately.
+
+### Step 3: Review the Outcome in Schedule 1 Mixer Result Panel
+
+Check the calculated effects, cost, sell price, profit, profit margin, and addiction level. Does this mix meet your goals?
+
+### Step 4: Experiment with the tool in Schedule 1 Calc
+
+Add or remove substances, or changing the order of them. See how a single change can affect the outcome due to the transformation rules!
+
+### Step 5: Share Your Mix in Schedule 1 Mix Calculator
+
+Happy with your creation? Click "Share Mix" to get a link with unique seed (mix hash). Copy and share it with other players!
+
+### Load a Mix in Schedule 1 Mix Calculator (Optional)
+
+Got a recipe code? Paste it into the "Load a Recipe" box and load it to see the exact mix.
+
+### Save a Mix in Schedule 1 Mix Calculator (Optional)
+
+Use the "Save Recipe" button if available to store your favorite mixes in your browser.
+
+### Reset a Mix in Schedule 1 Mix Calculator (Optional)
+
+Click "Reset Mix" to clear everything and start fresh.
+
+### Explore the Schedule 1 Effect Calculator (Optional)
+
+For those looking to target specific effects, switch the calculator mode to schedule 1 effect calculator. By entering desired effects (up to eight), you receive the cheapest and most effective mix suggestions to achieve your target outcome. This is a great complement to the main Schedule 1 strain calculator for players who want to fine-tune their approach.
+
+## Pro Tips for Master Schedule 1 Mix Calculator
+
+Rule the Rules: Now that you know about transformations, actively look for them! Which substance gets rid of 'Toxic'? Which one turns 'Calming' into something better? Experiment here to find out.
+
+Aim High (Tier Effects): Effects are tiered. Higher tiers (4 or 5) usually have bigger price multipliers. Target mix recipes that result in these valuable effects.
+
+Balance Cost & Reward: Use the Schedule 1 Mix Calculator to see if adding that expensive 'Horse Semen' really increases the final profit enough to justify its cost, or if a cheaper substance creates a better margin.
+
+Addiction Awareness: Keep tabs on the addiction score. Sometimes the most profitable mix in Schedule 1 are also the most addictive - balance accordingly!
+
+Negative Effects as Stepping Stones: Don't immediately dismiss a mix if it temporarily has a negative effect. Adding another specific substance might transform that negative effect into something amazing according to the rules.
+
+## Frequently Asked Questions (FAQ) about Schedule 1 Mix Calculator
+
+### What If I Want Specific Effects by using Schedule 1 Calculator?
+
+For targeted effects, check out the Schedule 1 Effects Reverse Calculator. By inputting base product and desired effects, it calculates the most effective mix that meets your exact needs.
+
+### What If I Want the Maximize Profits from My Available Substances?
+
+You can try out the Schedule 1 Profit Reverse Calculator. This Reverse Calculator is designed for players who want to make the most profit from their available ingredients.
+
+### How to Make the Best Meth Mix Recipes in Schedule 1?
+
+Use the Schedule 1 best mix calculator on https://schedule-1-calculator.com, or copy some existing best meth mix from our best mix collection.
+
+### What If I Want to Copy the Best Mixing Recipes Made by Schedule 1 Community?
+
+You can discover all the 2500+ Schedule 1 best mixing recipes in our huge collection. It can be filter by product types, ingredients count, desired effects and sort by profit and find the most profitable Schedule 1 mixes, etc.
+
+### What's the "Recipe Code" in Schedule 1 Calculator for?
+
+It's a short, unique hash code generated when you click "Share Mix", representing your exact Base Product and Substance mixing combos. It makes sharing and loading specific recipes super easy.
+
+### Where do the prices, effects, and rules data come from being used in Schedule 1 Calculator?
+
+They are based on data gathered by the community from the Schedule 1 game. While aiming for accuracy, slight discrepancies with live game updates are always possible. They should generally match what you see in-game.
+
+### Where can I find the most profitable recipes in Schedule 1?
+
+You can find the most profitable recipes in Schedule 1.
+
+You can also find the most profitable mix recipes by based product:
+- Best Weed Mix
+- Best OG Kush Mix
+- Best Sour Diesel Mix
+- Best Green Crack Mix
+- Best Granddaddy Purple Mix
+- Best Cocaine Mix
+- Best Meth Mix
+
+Now you're equipped with both the tool and the knowledge! Go experiment, understand the mechanics, find those killer recipes, and become the ultimate Schedule 1 mixer. Good luck!

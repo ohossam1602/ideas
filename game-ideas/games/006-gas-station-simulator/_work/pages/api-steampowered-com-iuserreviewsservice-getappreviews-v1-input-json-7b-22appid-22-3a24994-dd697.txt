@@ -1,0 +1,142 @@
+ADDRESS: https://api.steampowered.com/IUserReviewsService/GetAppReviews/v1/?input_json=%7B%22appid%22%3A2499470%2C%22filter%22%3A0%2C%22languages%22%3A%5B%22english%22%5D%2C%22day_range%22%3A0%2C%22review_type%22%3A0%2C%22purchase_type%22%3A1%2C%22num_per_page%22%3A5%2C%22cursor%22%3A%22%2A%22%7D
+READ ON: 2026-12-25
+
+{
+ "response": {
+  "query_summary": {
+   "num_reviews": 5,
+   "review_score": 8,
+   "review_score_desc": "Very Positive",
+   "total_positive": 687,
+   "total_negative": 45,
+   "total_reviews": 732
+  },
+  "reviews": [
+   {
+    "recommendationid": "149334812",
+    "author": {
+     "num_reviews": 13,
+     "playtime_forever": 835,
+     "playtime_last_two_weeks": 0,
+     "playtime_at_review": 596,
+     "last_played": 1789438435
+    },
+    "language": "english",
+    "review": "I saw this game from a youtuber called Drae and looked into it, and bought it and wow it is super fun, it's a tycoon game with a twist to do illegal stuff as well. \n\nGraphics: 8.5 / 10\nStory: 2.5 (Very minimal)\nReplay ability: 7\nBugs: 9.6 (There are bugs but they deal with it quickly) \n\nFinal score: 7.2/10",
+    "timestamp_created": 1698873269,
+    "timestamp_updated": 1698873269,
+    "voted_up": true,
+    "votes_up": 62,
+    "votes_funny": 2,
+    "weighted_vote_score": 0.8060302734375,
+    "comment_count": 0,
+    "steam_purchase": true,
+    "received_for_free": false,
+    "written_during_early_access": false,
+    "primarily_steam_deck": false,
+    "refunded": false
+   },
+   {
+    "recommendationid": "150515416",
+    "author": {
+     "num_reviews": 22,
+     "playtime_forever": 1775,
+     "playtime_last_two_weeks": 0,
+     "playtime_at_review": 618,
+     "last_played": 1700999098
+    },
+    "language": "english",
+    "review": "the best simulator game that i've ever played. pls keep updating the game, great job dev",
+    "timestamp_created": 1700517625,
+    "timestamp_updated": 1700517625,
+    "voted_up": true,
+    "votes_up": 25,
+    "votes_funny": 4,
+    "weighted_vote_score": 0.7407578229904175,
+    "comment_count": 0,
+    "steam_purchase": true,
+    "received_for_free": false,
+    "written_during_early_access": false,
+    "primarily_steam_deck": false,
+    "refunded": false
+   },
+   {
+    "recommendationid": "148449083",
+    "author": {
+     "num_reviews": 21,
+     "playtime_forever": 2948,
+     "playtime_last_two_weeks": 0,
+     "playtime_at_review": 1229,
+     "last_played": 1715033364
+    },
+    "language": "english",
+    "review": "I enjoyed this game, literally binged it for a day or so and at the end of it i was left wanting more.\n\nI said to myself \"this was fun building up my empire and upgrading everything to max, but they need to add a management role for an employee to fill\" for the main reason being that the manager should be able to order stock and run things and when i logged out of the game that afternoon i realised there was indeed an update just released, and there was a manager role added :D amongst other things.\n\nSo i have no idea of the roadmap the devs have in mind, but i am just happy to have played it in its current state and look forward to seeing the final product, the devs clearly have a sense of humor with regard to how the customers eyes track you lol, it does lead to some moments that can be strangely hilarious in a creepy sort of way, so extra points for the game not taking itself too seriously to the point where it harms the game, features like creepy staring and tracking done in a bit of a goofy way definitely adds an extra layer of charm to the game and i think that needs to be pointed out.\n\nAlso....when it comes to my last point about the game not taking itself too seriously, i wasn't expecting to \"literally\" have a family in the game, much less the gestation period not existing, much less the newborn baby is capable of standing upright a few seconds after it was conceived, this was rather amusing to open the bedroom door and see my family all standing there staring at me, with all the kids identical and the entire scene looking like something out of a creepy horror movie, this game had me totally immersed.\n\nOne of my favourite features was the TV, being able to play youtube videos through it without any ads was pretty hilarious if i must be honest!\n\nWouldnt recommend it for anyone under the legal age *Wink Wink* Not Particularly graphic in nature, however still adult themed.\n\nOctober 20th update: I was happy to report that i ended my working week by coming home to the nice surprise that there had been another update to the game, Kudos to the dev/devs for regular updates at this moment in time.",
+    "timestamp_created": 1697652963,
+    "timestamp_updated": 1697820086,
+    "voted_up": true,
+    "votes_up": 25,
+    "votes_funny": 1,
+    "weighted_vote_score": 0.7175208330154419,
+    "comment_count": 0,
+    "steam_purchase": true,
+    "received_for_free": false,
+    "written_during_early_access": false,
+    "primarily_steam_deck": false,
+    "refunded": false
+   },
+   {
+    "recommendationid": "149277792",
+    "author": {
+     "num_reviews": 28,
+     "playtime_forever": 8177,
+     "playtime_last_two_weeks": 0,
+     "playtime_at_review": 3145,
+     "last_played": 1777785715
+    },
+    "language": "english",
+    "review": "I bought this game 92 hours ago and I have played it for 53 hours so far. Good thing I discovered this game while on my 2 week vacation!\n\nIt's everything I wish Gas Station Simulator was, and so much more.\n\nI have had no technical issues whatsoever, and any gameplay issues are quickly addressed by the dev, who is the most active dev I have ever seen in Steam Forums. You don't even have to go to a Discord.\n\nWorth every penny. I paid $19.47 after taxes, and I have played for 53 hours, so that's currently 37 cents per hour of entertainment, and I am nowhere near done playing.",
+    "timestamp_created": 1698790059,
+    "timestamp_updated": 1698790059,
+    "voted_up": true,
+    "votes_up": 25,
+    "votes_funny": 2,
+    "weighted_vote_score": 0.7158617377281189,
+    "comment_count": 0,
+    "steam_purchase": true,
+    "received_for_free": false,
+    "written_during_early_access": false,
+    "primarily_steam_deck": false,
+    "refunded": false
+   },
+   {
+    "recommendationid": "205399567",
+    "author": {
+     "num_reviews": 64,
+     "playtime_forever": 1827,
+     "playtime_last_two_weeks": 0,
+     "playtime_at_review": 1497,
+     "last_played": 1759085994
+    },
+    "language": "english",
+    "review": "Unfortunately, I can't recommend the game, even though I wish I could. It's still riddled with bugs—some are minor and can be ignored, but others are serious, like items or staff disappearing, which ends up costing a lot of time and money. The developer doesn't respond to feedback.\n\nThat said, the game has an interesting concept. I really like the system where you can place objects only in specific spots, and the upgrade system applies to almost everything you purchase. You can even indulge in drugs and sex :-P\n\nThe music is oddly chopped—it only plays sporadically and seems to start mid-track, as if ripped from somewhere else.\n\nSo to sum it up: in its current state, it's a big no from me.",
+    "timestamp_created": 1759067251,
+    "timestamp_updated": 1759067324,
+    "voted_up": false,
+    "votes_up": 10,
+    "votes_funny": 2,
+    "weighted_vote_score": 0.649088978767395,
+    "comment_count": 1,
+    "steam_purchase": true,
+    "received_for_free": false,
+    "written_during_early_access": false,
+    "developer_response": "Hello, thanks for your review. I apologize for making you feel that way. I'll be releasing a major update soon. Since the game has been out for so long, it's taking me a while to get used to its project again, so I apologize for that.\n\nAnd I'm always ready to support you. May I ask where you tried to reach me? Because I didn't see your feedback",
+    "timestamp_dev_responded": 1759151678,
+    "primarily_steam_deck": false,
+    "refunded": false
+   }
+  ],
+  "cursor": "AoIFQFXBKoAAAAB/4MSPBg==",
+  "day_range_used": 0,
+  "total_matching": 732
+ }
+}

@@ -1,0 +1,143 @@
+ADDRESS: https://xgamingserver.com/tools/schedule-1/map
+READ ON: 2026-12-25
+
+# Schedule 1 Hyland Point Map — Free Online Tool | XGamingServer Tools
+
+# Schedule 1 Hyland Point Map
+
+Interactive Hyland Point map — customers, dealers, properties, suppliers, police stations. Filter by area and entity type. Click any marker for details.
+
+Schedule 1 server hosting from XGamingServer — instant setup, DDoS protection, mod support, and 24/7 help. 30% off your first month.
+
+Show customers (54)Show properties (6)
+
+## Hyland Point Districts
+
+Click an area for details
+
+This is a logical district map — not a top-down geographic render. For full geographic detail, watch for the full interactive map in a future release.
+
+Select a district on the grid to see its customers and properties.
+
+## Hyland Point — Schedule 1's only city, broken down by district
+
+Schedule 1 takes place in Hyland Point, a fictional American city built around six distinct districts. Each district has its own customer base with different quality standards, its own property options, and its own NPC schedules. Knowing which district to sell which mix to is the difference between a $30 weed sale and a $300 cocaine sale.
+
+Customer standards rise as you move from the starting Northtown / Westville areas (Low — accept almost anything) through Downtown / Docks (Moderate) to Suburbia / Uptown (High — won't touch anything but top-tier mixes with 4+ effects). Match your supply chain to where you sell.
+
+## Schedule 1 districts and what each is good for
+| District | Standards | Customers | Best for
+| Northtown | Low | 14 | Starter area. Cheap weed mixes (OG Kush + 1-3 ingredients) sell easily. Best place to grind early money.
+| Westville | Low | 10 | Spread-out, low-pressure customers. Pair with a Barn property for production scale.
+| Downtown | Moderate | 8 | Higher payouts. Customers like Toxic / Tropic Thunder. Weed strains with 3-4 effects work well.
+| Docks | Moderate | 8 | Pair with the Docks Warehouse property. Mixed customer preferences — diversify your inventory.
+| Suburbia | High | 7 | High-standard customers. Need at least 4-effect mixes. Cocaine + heavy ingredients pays here.
+| Uptown | High | 7 | Endgame customers. Full 8-effect Cocaine mixes can sell for $400-$600 per unit.
+
+## Hyland Point map FAQ
+
+Where is the best area to start in Schedule 1?
+
+Northtown is the default starter zone — you live in the Hyland Motel there. Customers in Northtown have Low standards and accept almost any mix, so it's the safest place to learn the production loop. Move to Westville next for similar low-standards customers with a wider geographic spread.
+
+How do customer standards actually work?
+
+Each customer has a minimum quality tier they'll accept. Low-standards customers will buy almost any product. Moderate-standards customers reject low-quality mixes (1-2 cheap effects). High-standards customers only buy top-quality products with 4+ premium effects. Match your mix complexity to the area you're selling in.
+
+When should I start selling to Uptown?
+
+Wait until you have at least a Barn or Docks Warehouse, a full chemist team, and a Cocaine supply line. Uptown customers reject low-tier mixes outright, so you waste production trying to sell early. Build the supply chain first, then ladder up.
+
+## Related Schedule 1 tools
+- Customer Database — Filter by area, find each NPC's favorite effects
+- Property ROI Calculator — Plan property upgrades by district
+- Mixer Calculator — Build mixes matched to district standards
+
+## Schedule 1 Hyland Point Map — FAQ
+
+### Is this Schedule 1 Hyland Point Map free to use?
+
+Yes, the Schedule 1 Hyland Point Map is 100% free — no signup required, no hidden fees, no downloads. Everything runs in your browser.
+
+### How accurate is the Schedule 1 Hyland Point Map?
+
+Values are pulled from the Schedule 1 game files and community-verified formulas. Results match what you see in-game, and we update the tool when the game gets major patches.
+
+### Can I host a Schedule 1 server with XGamingServer?
+
+Yes. XGamingServer offers instant Schedule 1 server hosting with mod support, automatic backups, DDoS protection, and 24/7 support. All popular game settings are pre-configured.
+
+### Does the Hyland Point Map work on mobile?
+
+Yes, the Hyland Point Map is fully responsive and works on desktop, tablet, and mobile browsers.
+
+## Schedule 1 guides
+
+Best Schedule 1 Mixing Recipes by Hyland Point DistrictSchedule 1 DedicatedServerMod: Headless Setup with MelonLoaderHow to Install MultiplayerPlus on Schedule 1 (4 to 20 Players)
+
+## You might also need
+
+Mixer Recipe Calculator
+
+Pick a base product (OG Kush, Sour Diesel, Green Crack, Granddaddy Purple, Meth, Cocaine), stack up to 8 ingredients, and see resulting effects, addictiveness, and sell price in real time. Mirrors the in-game mixing transformation rules.
+
+Effects Database
+
+All 34 effects in Schedule 1 — name, market multiplier, addictiveness, and which substances trigger each. Search and filter by tag.
+
+Best Mixes Database
+
+Curated profit-optimized mixes for cocaine, meth, and weed strains. Sortable by sell price, addictiveness, or effect count. With ingredient lists.
+
+Customer Database
+
+Every Hyland Point customer with their area, favorite effects, standards, and character ID. Filter by what to sell them.
+
+## Schedule 1 server admin docs
+
+Read the full Schedule 1 server docs →
+
+Step-by-step guides for installing mods, configuring your server, joining, troubleshooting, and admin commands.
+
+Ready to play?
+
+## Run your own Schedule 1 server with XGamingServer
+
+Instant setup, mods & plugins, DDoS protection and 24/7 human support — your server is live in minutes, no port-forwarding required.
+
+99.9%
+
+Uptime SLA
+
+< 5 min
+
+Instant setup
+
+24/7
+
+Human support
+
+DDoS
+
+Protected
+
+### Pick your plan
+See all plans
+
+Rookie$17.50/mo8 GB RAMRenews $25/moBuy now
+
+PopularPro$24.50/mo12 GB RAMRenews $35/moBuy now
+
+ProMax$31.50/mo16 GB RAMRenews $45/moBuy now
+
+Ultimate$42.00/mo24 GB RAMRenews $60/moBuy now
+
+Built-In Tool
+
+### Schedule 1 Server Hosting
+
+Get managed Schedule 1 server hosting with this tool built into your panel — configure, deploy, and play in minutes. Instant setup, DDoS protection, 24/7 support.
+
+Built-In Config ToolInstant Server SetupDDoS ProtectionExpert 24/7 Support
+
+Get 40% OFFNo setup fees · Cancel anytime

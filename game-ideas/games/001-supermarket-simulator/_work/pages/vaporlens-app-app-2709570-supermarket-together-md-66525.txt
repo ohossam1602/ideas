@@ -1,0 +1,195 @@
+ADDRESS: https://vaporlens.app/app/2709570/supermarket_together.md
+READ ON: 2026-12-25
+
+Info about Supermarket Together:
+
+Official game description:
+Up to 16 players or go solo
+---------------------------
+Split the action with your friends: the more players in your supermarket, the more demanding customers will become. You can also choose to go solo and inflate the difficulty artificially if you are feeling hard-working.  
+Unlock franchises and perks in the skills blackboard
+----------------------------------------------------
+Owning a successful supermarket grants Franchise Points: use these to advance in the skills blackboard and add more advantages to your business like unlocking products or improving your employees performance.  
+Acquire shop space, storage or extra facilities
+-----------------------------------------------
+Expanding public space allows player to offer more and better merchandises. A fully improved store can harbor up to 49,000 products in its shelves.  
+Over 300 different products
+---------------------------
+Discover over 300 products including the basics. Updates have progressively added new categories like pharmacy, produce, electronics, child care or gardening.  
+Departments are here to stay
+----------------------------
+Once your business thrives you can start thinking in acquiring departments. Prepare online packages for your customers or make your employees do it. Manufacturing department is going to arrive quite soon!  
+Do not neglect secondary duties
+-------------------------------
+Extra activities like cleaning make customers happier. Careful with shoplifters, catching them red handed will prevent finances leaking at the end of the working day, acquire a CCTV system to monitor their activities! Also demolish those pesky pillars for better decoration placing and navigation for your customers.  
+Eighteen employees available for hiring
+---------------------------------------
+Going solo? No problem, you will be able to hire your own crew. Name them and level them up in 7 different roles: cashier, restock, storage, security, technician, packaging and manufacturing. When assigned to a role they will earn experience in that respective job and earn advantages from it!
+
+Release date: Aug 9, 2024
+
+Categories: Cooperative Multiplayer, Management Simulation, Automation Game, Inventory Management, Resource Management, Crew Management, Skill Tree Progression System
+
+Feature scans:
+- MTX: score 10; verdict: Fair (Optional Cosmetic DLC); summary: The game is free-to-play with an optional, purely cosmetic paid DLC (Cool Pack). Reviews consistently state there is no pay-to-win, no real-money buffs, and no predatory mechanics. The DLC is widely seen as a way to support the developers rather than a necessity. Minor complaints about DLC value exist but do not indicate aggressive or predatory monetization.
+- Wiki: score 75; verdict: The Hoarder; summary: The primary user complaint is the need for external spreadsheets to manage inventory and pricing (Tier 2: The Hoarder), as evidenced by multiple reviews mentioning Excel for valuation and organization. Secondary issues include poor tutorials (Tier 3) and technical bugs (Tier 4), but the strict priority algorithm assigns a score of 75 based on explicit Tier 2 keywords.
+- Proton/Linux: score 35; verdict: Minor Tweaks Required; summary: The game has a native Linux build and some users report it works without Proton, but there are notable reports of poor performance, regression in multiplayer, and requests for fixes. Overall, Linux compatibility requires minor tweaks or patience with version-specific issues.
+- Steam Deck: score 85; verdict: Broken; summary: The game exhibits severe instability on Steam Deck, with frequent crashes, lack of native controller support, extreme lag, overheating, and failure to load critical game elements. While some users have found workarounds (community controller mappings, desktop mode), the overwhelming majority of feedback describes a broken or tinkering-intensive experience that does not function reliably out of the box.
+
+- Hardware Profile:
+  - Summary: The game shows a mixed performance picture across low-VRAM/VRAM configurations, with lower-spec systems experiencing crashes while higher-end systems report smooth play, though isolated issues remain.
+  - Sample size: 599 (2% coverage)
+  - Audience skew: Review sample is mostly Windows-based.
+  - Windows <8GB VRAM / <16GB RAM (mixed, 302 reports): The cohort reports a split: many praise stable 60 FPS and good optimization on older hardware, while several others describe constant crashes, loading freezes, and overheating that break the system.
+  - Windows <8GB VRAM / 16-31GB RAM (positive, 102 reports): All four snippets report smooth performance with no lag, praising CPU optimization and stable frame rates on low-spec PCs.
+  - Windows 8-11GB VRAM (positive, 97 reports): Two of three snippets report high FPS and no issues, with one isolated report of severe lag; overall the game runs well on this hardware.
+  - Windows 12-15GB VRAM (mixed, 57 reports): Most snippets describe smooth, balanced gameplay without crashes, but two report persistent stuttering every 5 seconds and multiplayer crashes that break the game.
+  - Windows 16GB+ VRAM (positive, 15 reports): The single snippet reports that the game runs well and is highly enjoyable, even when pushing performance near the limit.
+  - Caveats: 599 of 27046 reviews expose hardware metadata.; Review sample is mostly Windows-based.
+Feature extractions:
+- Community Price:
+  - Community fair range: $5.00 - $10.00
+  - Reasoning: Reviews consistently highlight that the game is free and offers excellent value, with multiple players explicitly stating it could reasonably be priced at $5-10. Comparisons to a $20 competitor that lacks multiplayer further reinforce that the community sees a $5-10 price as fair for the base game's content and quality. While the game is currently free, this range represents what the community considers a justified price if it were not.
+- Playtime Metrics:
+  - Game completion: 35.0h
+  - Story completion: 11.0h
+  - Session length: 2.5h
+  - Endgame: 30.0h
+  - Reasoning: The first quote directly states that after 5 hours the core gameplay loop ends and the remaining 35+ hours are spent on achievements (restocking/afk), establishing both a typical game completion target (~35 hours for achievements) and the endgame grind (~30 hours of repetitive tasks). The second and third quotes describe the main fun period ending around 10-11 hours or requiring ~10+ hours to reach an ideal store, indicating the main story/campaign progression lasts about 10-15 hours. The fourth quote gives a clear typical single-session length of 2-3 hours, consistent with other reviews mentioning 1-2 or 2-3 hour sessions. All quotes are from reviews of Supermarket Together only.
+- Time-to-fun:
+  - Summary: Supermarket Together delivers immediate chaotic co-op fun after a brief 10-minute tutorial, but the experience becomes repetitive in solo play. Multiplayer is the key to sustained enjoyment.
+  - Stance: Fun immediately
+  - Anchor: After completing the tutorial and starting a co-op session with friends
+  - Time to anchor: 0h 10m
+  - Friction: Tutorial is unclear and can be frustrating; Solo mode becomes repetitive quickly; Controls and interface can be unintuitive; Occasional bugs and instability
+  - Unlock drivers: Playing with friends in co-op; Completing the initial tutorial; Unlocking new products, upgrades, and employees; Getting used to the game's mechanics and chaos
+  - Conditions: Best with 2-4 players in co-op; Works for casual short sessions with frequent saving; Voice chat or group coordination amplifies fun; Higher difficulty settings add enjoyable stress; Accepting the game's 'easy to pick up, hard to master' philosophy
+- Player Archetypes:
+  - Co-op Chaos Conductor (buy)
+    - Motivation: Laughing with friends through chaotic retail scenarios
+    - Playstyle: Impulsive, focuses on roleplaying the absurdity, often causing mayhem and creating memorable moments with the group.
+    - Experience: mixed
+    - Purchase stance: buy
+    - Labels: party gamer; chaos lover; Overcooked fan
+    - Reference games: Overcooked
+  - Solo Management Grinder (sale)
+    - Motivation: Progressive shop expansion and optimization
+    - Playstyle: Methodical, focuses on efficiency, resource management, and gradually automating tasks to build a successful supermarket.
+    - Experience: familiar
+    - Purchase stance: sale
+    - Labels: tycoon enthusiast; sim lover; grinder
+    - Reference games: Supermarket Simulator
+  - Free-to-Play Budget Adventurer (buy)
+    - Motivation: Free entertainment with no commitment
+    - Playstyle: Casual, often tries the game out of curiosity, may switch to other games, but appreciates the constant updates and lack of paywalls.
+    - Experience: newcomer
+    - Purchase stance: buy
+    - Labels: free game hunter; F2P player; bargain seeker
+    - Reference games: N/A
+
+
+Below are summaries of things people say about the game per category.
+Each point is assigned a weight that represents how often it is mentioned across all reviews.
+What players like:
+- Fun with friends and solo (weight 0.42): Players consistently report that the game is enjoyable both alone and with friends, highlighting its versatility and social appeal.
+- Great free-to-play experience (weight 0.27): The game is highly valued for being free, with many players impressed by the quality, content, and updates it offers at no cost.
+- DLC support from players (weight 0.17): Players appreciate the optional DLC, often buying it to support developers, and enjoy the cosmetic additions it provides.
+- Variety of tasks and progression (weight 0.15): Players enjoy the diverse range of tasks and find the progression system rewarding and satisfying, keeping them engaged.
+- Relaxing and easy gameplay (weight 0.14): The game is described as simple, relaxing, and chill, making it a good way to unwind after a long day.
+- Better than paid alternatives (weight 0.11): The game is often compared favorably to paid games like Supermarket Simulator, offering a smoother and more polished experience for free.
+
+Common complaints:
+- Boring and repetitive gameplay (weight 0.25): Players find the game becomes boring quickly, especially in solo mode. The gameplay is described as monotonous and repetitive, which reduces long-term engagement.
+- Solo play is unenjoyable (weight 0.13): Several reviews note that playing alone loses most of the game's charm and is not recommended. The solo experience is described as boring and lacking appeal.
+- Bugs and glitches present (weight 0.12): Players report occasional bugs and specific issues like item duplication and workers getting stuck, which affect gameplay stability and reliability.
+- Graphics quality issues (weight 0.12): Multiple reviews report weak or mediocre visual quality, with some calling graphics forgettable. This lowers the overall visual appeal of the game.
+- Save system problems (weight 0.11): Complaints highlight problems with saving, including a buggy save system and lost progress. This can lead to frustration and data loss for players.
+- Pricing is tedious and problematic (weight 0.08): The math for pricing is mentioned as insufficient, and changing prices product by product is tedious, especially with a large number of items. This creates a cumbersome experience.
+- Content feels insufficient (weight 0.07): Feedback indicates a lack of content, with the game feeling thin or not having enough to sustain interest. This contributes to the game feeling incomplete.
+- Difficulty in experience system (weight 0.04): The experience system is described as too difficult, particularly at high levels, making progress feel overly challenging or grindy for players.
+- Missing friend invite system (weight 0.04): Players report a lack of a friend invite system, which hinders the ability to play together and impacts the social or multiplayer aspect of the game.
+- Lack of guidance and explanations (weight 0.04): There is a lack of explanation for essential game mechanics, leaving players without proper guidance on how certain elements work. This can cause confusion and frustration.
+
+Gameplay feedback:
+- Supermarket simulation focus (weight 0.34): The game is primarily a supermarket management simulator where players start with a small convenience store and expand into a larger conglomerate, featuring tasks like ordering, shelf sorting, and employee management. This core theme is reinforced across multiple clusters describing different aspects of the simulation.
+- Progression and expansion system (weight 0.29): Players unlock new products, skills, and store expansions as they progress, building from a small setup to a franchise tree with DLC opportunities. This growth system is highlighted as a core driver of gameplay.
+- Store management mechanics (weight 0.25): Players manage store operations including staffing, stocking shelves, and operating cash registers, with a focus on automation and business simulation. Multiple clusters highlight these as central gameplay elements.
+- Multiplayer co-op mode (weight 0.24): The game supports cooperative multiplayer for 2-16 players, with options for solo play or teaming up with friends in a chaotic management setting. This feature is frequently mentioned as a key selling point.
+- Broom as versatile tool (weight 0.2): The broom is a notable item used for cleaning, hitting customers, and even as a weapon against friends, adding a playful and chaotic element to the simulation. Multiple clusters emphasize this as a distinctive gameplay feature.
+- Automation features (weight 0.14): The game includes automation for repetitive tasks like restocking, helping reduce manual work and streamline gameplay. This is noted as a useful addition.
+- Cooperative and chaotic gameplay (weight 0.12): The game emphasizes teamwork and organization in co-op, but also includes chaotic elements like shopping cart mayhem and broom fights, appealing to players seeking both structured and fun experiences. Several clusters describe this blend.
+- Shelf stocking and restocking (weight 0.1): Stocking and restocking shelves is a core activity, requiring players to manage inventory and maintain store organization. This task is repeatedly cited as a fundamental mechanic.
+- Cash register and cashier role (weight 0.1): Players often operate as a cashier, managing cash register interactions and customer service, which is a key part of the store simulation. This role is highlighted in multiple feedback points.
+- Employee and staff management (weight 0.1): Managing employees, including hiring, role assignment, and handling storage, is an important aspect of the simulation, though staff may sometimes act randomly. This is noted as a core feature.
+- Pricing and discounts (weight 0.1): Players can set pricing strategies and discounts for products, allowing for customization of store operations and customer attraction. This is a moderately mentioned feature.
+- Free-to-play model (weight 0.09): The game is free to play with growing possibilities and additional content available through DLC, making it accessible without upfront cost. Multiple references confirm this pricing model.
+- Inventory and warehouse management (weight 0.07): Managing inventory and warehouse storage is required for efficient store operations, with tasks like ordering and organizing items. This is a secondary but consistent mechanic.
+- Realism and simulation (weight 0.06): The game aims to be a realistic simulation of retail work and supermarket management, appealing to players who enjoy authentic experiences. This is a low-frequency but clear goal.
+- Fire extinguisher use (weight 0.04): Using a fire extinguisher is a specific gameplay action, likely for dealing with emergencies or chaos in the store, adding a unique mechanic. This is a niche but memorable element.
+- Shopping cart mayhem (weight 0.04): Players can create chaos with shopping carts, possibly as a humorous or destructive activity, enhancing the game's fun factor. This is a minor but distinctive feature.
+- Collector mechanics (weight 0.03): There may be a collector system encouraging players to gather items or achievements, adding extra depth. This is a rarely mentioned mechanic.
+- Loan and bank system (weight 0.03): A loan system allows players to borrow money, possibly with friends, to fund store expansion, adding financial strategy. This is a minor feature cited in a few clusters.
+
+Performance notes:
+- General performance issues (weight 0.23): Many reviews report lag, stuttering, and performance drops, especially in late-game or on weaker hardware. Clusters 2, 4, 9, 10, 11, 14, 15, 20, 38, 42, 43, 45, 28, 27 highlight widespread optimization problems and high RAM usage.
+- High RAM usage (weight 0.1): The game requires 8GB RAM and suffers from poor memory allocation, leading to overheating and high resource use. Clusters 27, 32, 33, 44, 18 emphasize this.
+- Crashes on loading (weight 0.08): Game crashes during loading screens or when charging laptop, as reported in clusters 22, 23, 29, 39. These are common on specific hardware setups.
+- Late-game lag (weight 0.07): Lag worsens in mid to end-game stages, requiring a strong PC. Clusters 2 and 25 specifically mention performance drops when customer count exceeds 150-200.
+- Heating and hardware strain (weight 0.06): The game overheats laptops and causes high CPU usage, especially with large inventories or many players. Clusters 18, 47, 36 show this.
+- Steam Deck issues (weight 0.05): The game crashes consistently on Steam Deck and needs fixing, as noted in clusters 12 and 35. Performance is compromised on this platform.
+- Optimization needs (weight 0.04): Performance settings like Vsync and mode tweaks are needed to avoid lag, as per clusters 21 and 46. The game runs poorly on weak hardware without adjustments.
+- Multiplayer sync bugs (weight 0.04): Small technical issues and sync problems occur in multiplayer, causing disconnects and crashes. Clusters 41 and 34 highlight these problems.
+- Long loading time (weight 0.03): Cluster 13 points to long loading times, a common performance complaint.
+- Won't load on weak PCs (weight 0.02): Cluster 24 says the game won't load on weaker systems, tying to hardware demands.
+- Lag when buying all at once (weight 0.02): Cluster 19 reports lag when purchasing everything at once, a specific UX issue.
+- Minimal resolution (weight 0.02): Cluster 7 mentions minimal resolution as a minor issue, but not widespread.
+- Maximum latency (weight 0.02): Cluster 8 reports maximum latency issues, likely in specific scenarios.
+- Cheater-related FPS drops (weight 0.02): Cluster 16 describes extreme FPS drops to 1 due to cheaters, a rare issue.
+
+Recommendations:
+- Best played with friends (weight 0.44): The game is repeatedly described as a great co-op experience, best enjoyed with 2-3 close friends. Multiple clusters stress its chaotic, cooperative nature and warn that solo play is not recommended.
+- Free to play value (weight 0.38): Many reviews highlight that the game is free, making it a low-risk, worthwhile trial. The price is seen as a major positive, even if the game has flaws or is short.
+- Recommended for co-op fans (weight 0.3): The game is repeatedly described as perfect for fans of chaotic co-op, management sims, and party-style teamwork. It excels when shared with friends who enjoy similar genres.
+- Overwhelmingly positive reception (weight 0.18): The game receives an overall strong recommendation with many reviewers calling it a must-try, especially if it's free. The positive tone is consistent across clusters.
+- Perfect for short sessions (weight 0.15): The game is said to be good for a night or two of play with friends, implying it's not a long-term commitment but a fun, short-lived experience.
+- Co-op chaos is key (weight 0.15): The core gameplay loop is described as chaotic co-op, which is a major draw for groups. The fun comes from the uncoordinated teamwork and resulting mayhem.
+- High overall rating (weight 0.14): Several reviews give the game a 10/10 or 9/10 rating, calling it a masterpiece of goofy, casual fun. The high score is often tied to its free price and co-op nature.
+- Good value for money (weight 0.13): Beyond being free, the game is described as worth the time and effort. The value for money is high, especially with the DLC add-on.
+- Management and simulation fans (weight 0.11): The game appeals to fans of tycoon/management and simulation games. It blends those elements with co-op chaos.
+- Needs updates or fixes (weight 0.1): There is feedback recommending the game but only if bugs are fixed or if future updates are made. This suggests a wait-and-see approach for some players.
+- Best free co-op game (weight 0.06): Some reviews state it's one of the best free co-op games on Steam. This high praise elevates its status among similar titles.
+- Low-end device friendly (weight 0.06): The game is recommended for low-end devices, particularly for co-op play. This expands the potential audience and makes it accessible to more players.
+- Not for competitive players (weight 0.06): The game is recommended for those who want a laidback, non-competitive experience. It's specifically suggested for players tired of competitive games.
+- DLC not required but helpful (weight 0.05): The DLC is described as not needed for the core experience but worth purchasing if you enjoy the game. It adds value without being mandatory.
+- High initial recommendation (weight 0.04): Many reviewers give a direct, strong recommendation without specific caveats. The general tone is positive and encouraging.
+- Steam Deck issues (weight 0.04): A few reviewers caution that the game is not recommended on Steam Deck due to crashes or performance issues. This is a niche but important warning for that audience.
+
+Other player notes:
+- Visual customization requests (weight 0.04): Feedback includes requests for options like not discarding boxes and addressing visible underwear on female characters, pointing to cosmetic improvements.
+- Unusual gameplay suggestions (weight 0.04): Some players offer quirky suggestions, like using a shoulder massager while playing or recycling a friend in-game, reflecting humorous or niche feedback.
+- Request for more content updates (weight 0.03): Players express a wish for more decorations, features, and updates to enhance the game experience, showing engagement with ongoing development.
+- Real-world game relevance noted (weight 0.03): A reviewer who works as a cleaner finds the game useful for learning about supermarket cleaning, highlighting practical value in gameplay.
+- DLC mentioned in feedback (weight 0.03): DLC is referenced directly in player comments, suggesting it is a notable part of the game experience or conversation.
+- Compensation and gratitude remarks (weight 0.02): One player mentions receiving fries and a handshake as compensation, indicating a positive but minor personal interaction with the game.
+
+Emotions:
+- Frustration (weight 0.17): The primary causes are widespread technical issues such as crashes, bugs with saving and progress, and poor optimization causing lag and long load times. Additionally, the game's design leads to frustration through unclear mechanics, slow progression, tedious pricing systems, and a lack of guidance or end-game content.
+- Satisfaction (weight 0.12): Satisfaction stems from the core loop of building, managing, and growing a successful store, which provides a clear sense of accomplishment. This is reinforced by positive feedback from automation, progression systems, and the sense of finding order in the game's inherent chaos.
+- Excitement (weight 0.09): Excitement is driven by the novel and chaotic experiences of the emergent gameplay, particularly the humorous and unexpected situations that arise from physics and player interactions. The anticipation of growing the store, discovering new features, and the overall potential of the cooperative management also contribute.
+- Amusement (weight 0.08): Amusement is generated primarily from the absurd and comedic situations created by the game's physics and mechanics, such as hitting customers or friends with a broom or witnessing chaotic mishaps. The overall tone of the game and the humor derived from bugs and social interactions with friends also play a significant role.
+- Enjoyment (weight 0.08): The main cause of enjoyment is the fun and addictive nature of the cooperative gameplay, especially when playing with friends. This is enhanced by the satisfaction of organizing a store and the feeling of progression, even when the game has technical flaws.
+- Disappointment (weight 0.04): Disappointment arises from a mismatch between expectations and reality, particularly regarding a perceived lack of depth, content, or realism. This is often coupled with disappointment over technical issues like bugs and crashes that undermine the overall experience, as well as a sense that the game's potential is not fully realized.
+- Addiction (weight 0.03): The game's addictive nature is primarily driven by its simple but highly engaging core loop of automation and management. This is reinforced by a strong sense of progression that makes players lose track of time, with many reporting play sessions of several hours.
+- Surprise (weight 0.03): The key cause is the positive shock of finding a high-quality, or complete game that is completely free to play. This contrasts sharply with low initial expectations or the expectation of having to pay for a similar experience.
+- Fun (weight 0.02): The core cause of fun is the chaotic and humorous gameplay, particularly the ability to interact with the game's physics and mechanics in a silly way, like beating people with a broom. This is greatly amplified when shared with friends in cooperative play.
+- Boredom (weight 0.02): Boredom stems from the game's repetitive nature, especially in the early game or after reaching a high level of automation. This is due to a perceived lack of content or engaging tasks once the core loop of restocking and managing becomes routine.
+- Relaxation (weight 0.02): Relaxation is derived from the calming and low-stress nature of the game's core loop, such as organizing and sorting. This contrasts with expectations of a stressful management sim, and is aided by the ability to play casually and the game's simple, automated mechanics.
+- Joy (weight 0.02): Joy is primarily caused by the laughter and positive social experiences shared when playing the game with friends or family. This is complemented by satisfying gameplay moments, such as perfecting a stock layout or discovering an easter egg.
+- Love (weight 0.01): The emotion of love for the game is driven by a strong appreciation for its depth, quality, and the developer's commitment to providing free updates. This is often cited alongside the simple joy of engaging with its core mechanics, such as the ability to imprison friends or beat a loan shark.
+- Anger (weight 0.01): Anger is a direct response to specific negative experiences, such as losing all progress to a game-breaking bug or encountering offensive content from other players. It is also triggered by frustrating design choices, like a lack of a local connection option or a difficult-to-use interface that leads to physical discomfort.
+- Relief (weight 0.01): Relief comes from the game fulfilling a specific need or avoiding a common pitfall, such as being a free-to-play game that does not force DLC purchases or runs well on lower-end hardware. It is also felt when resolving a specific frustrating issue, like fixing a control problem or finally achieving a gameplay goal like making a profit.
+- Confusion (weight 0.01): Confusion is a direct result of the game's lack of clear tutorials and explanations for its core mechanics, leading to players not understanding how systems like recycling or item pricing work. This is often paired with specific moments of unclear UI or unexpected behavior from the game's systems.
+- Appreciation (weight 0.01): Appreciation is directed at the developers for creating a free game of substantial quality and depth, and for their continued support through updates. This is often contrasted with the perceived shortcomings or pay-to-win models of other games in the genre.
+- Desire (weight 0.01): The primary desires are for improvements and additions to the game, specifically for features that would make the early game easier, such as more starting money, and for better quality-of-life features like an easier friend invite system. This also includes a general wish for more content and better implementation of existing mechanics.
+- Delight (weight 0.01): Delight is caused by the discovery that the game is of unexpectedly high quality despite being free, and by small, charming features like the ability to pet a cat. This pleasant surprise is a key driver for the positive emotional response to the game.
+- Annoyance (weight 0.01): Annoyance stems from minor but persistent quality-of-life issues, such as inconsistent UI elements, having to repeatedly reconnect to a game, and general polish problems. These are not game-breaking but create a steady source of irritation for the player.}

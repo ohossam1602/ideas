@@ -1,0 +1,100 @@
+ADDRESS: https://farmingsimulator.wiki.gg/wiki/HORSCH_AgroVation/Farming_Simulator_25
+READ ON: 2026-12-25
+
+# HORSCH AgroVation: Farming Simulator 25 - The Farming Simulator Wiki
+
+From Farming Simulator Wiki
+
+Jump to navigation Jump to search
+
+## HORSCH AgroVation
+
+### Location
+
+Kněžmost, Czech Republic
+
+HORSCH AgroVation is a map from Farming Simulator 22's HORSCH AgroVation Pack returning to Farming Simulator 25 as an official mod by GIANTS Software.
+
+HORSCH AgroVation was confirmed as a second remastered map (unnamed) for Farming Simulator 25 in State of the Farm blog of 6 February 2025 and released on 5 March 2025 as a separate mod. The mod also requires HORSCH Pronto Pack (it adds HORSCH Pronto 3 DC and HORSCH Pronto 6 DC seeders) mod for compatibility.
+
+## Contents
+- 1 Summary
+- 1.1 Play with NEXAT!
+- 2 First Machines
+- 3 Media
+- 4 Update history
+- 5 Trivia & Tips
+- 5.1 Trivia
+- 5.2 Tips
+
+## Summary
+| “ | This map is a faithfully recreated environment from the real world: The HORSCH AgroVation farm located in Kněžmost, Czech Republic. The farm layout with small to large fields and various storage buildings provides you enough space to realize your own farming operation. | ”
+
+### Play with NEXAT!
+| “ | Thanks to the spacious land with large fields, the HORSCH AgroVation map is ideal to play with the upcoming NEXAT Pack and the world's first holistic crop production system. The pack releases on March 11th, is part of the Year 1 Season Pass and is still available for pre-order with a 10% discount! | ”
+
+## First Machines
+
+Unlike in FS22, first machines of HORSCH AgroVation are very different.
+| Brand | Vehicle | Type | Image
+| AGCO | 8010 Series | Tractor |
+| CLAAS | LEXION 6900 | Combine Harvester |
+| CLAAS | CONVIO FLEX 1080 | Grain Header |
+| Fendt | 700 Vario | Tractor |
+| Fliegl | ASW 271 | Trailer |
+| HORSCH | Maestro 9.75 RX | Planter |
+| HORSCH | Partner 1600 FT | Seed Tank |
+| HORSCH | Pronto 6 DC | Seeder |
+| HORSCH | Tiger 8 MT | Disc Harrow |
+| John Deere | 8RT Series | Tractor |
+| Kärcher | HDS 9/18-4M | Vehicle Washer |
+| Lizard | Pickup 2017 | Pickup Truck |
+| Nardi | N60-35 | Header Trailer |
+
+## Media
+
+Load video
+
+YouTube
+
+YouTube might collect personal data. Privacy Policy
+
+## Update history
+
+1.1.0.1: released on September 2, 2025.
+Changelog Version 1.1.0.1:
+- Added support for Shipping Container
+- Updated texture references
+
+1.1.0.0: released on March 26, 2025.
+
+Changelog Version 1.1.0.0:
+- Added dynamic bollards
+- Fixed missing textures
+- Fixed road intersection outside the map not being visible
+- Fixed terrain issues at the farm and underneath parked cars
+- Fixed gates blocking access to NPC locations
+- Improved AI Go-To behavior
+- Improved collisions on various objects
+- Improved railroad crossings
+- Removed objects below the map
+- Removed some parked cars in undesired locations
+
+1.0.0.0: released on March 5, 2025.
+
+## Trivia & Tips
+
+### Trivia
+- The map is same as in Farming Simulator 22, but different than the HORSCH AgroVation mod map in Farming Simulator 17 and Farming Simulator 19.
+
+### Tips
+- This is one of the best maps (alongside with Hutan Pantai) to try the new NEXAT Pack - there are many large fields.
+
+Retrieved from "https://farmingsimulator.wiki.gg/wiki/HORSCH_AgroVation/Farming_Simulator_25?oldid=63956"
+
+Categories:
+- Farming Simulator 25 maps
+- Maps in Europe
+
+Hidden category:
+- Pages using Tabber parser tag

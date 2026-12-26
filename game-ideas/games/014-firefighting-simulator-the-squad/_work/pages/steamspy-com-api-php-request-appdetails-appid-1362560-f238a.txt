@@ -1,0 +1,46 @@
+ADDRESS: https://steamspy.com/api.php?request=appdetails&appid=1362560
+READ ON: 2026-12-25
+
+{
+ "appid": 1362560,
+ "name": "Fire Commander",
+ "developer": "Atomic Wolf, Pixel Crow Games",
+ "publisher": "Feel Good Games",
+ "score_rank": 44,
+ "positive": 220,
+ "negative": 108,
+ "userscore": 67,
+ "owners": "0 .. 20,000",
+ "average_forever": 24,
+ "average_2weeks": 0,
+ "median_forever": 24,
+ "median_2weeks": 0,
+ "price": "1499",
+ "initialprice": "1499",
+ "discount": "0",
+ "ccu": 1,
+ "languages": "English, French, German, Spanish - Spain, Polish, Simplified Chinese",
+ "genre": "Action, Indie, Simulation, Strategy",
+ "tags": {
+  "Strategy": 414,
+  "Simulation": 411,
+  "Real Time Tactics": 402,
+  "Singleplayer": 401,
+  "Realistic": 394,
+  "RTS": 384,
+  "Real-Time with Pause": 382,
+  "Real-Time": 381,
+  "Tactical": 376,
+  "3D": 372,
+  "Action RTS": 361,
+  "Physics": 352,
+  "Isometric": 350,
+  "Management": 346,
+  "Atmospheric": 343,
+  "Modern": 340,
+  "Class-Based": 331,
+  "Family Friendly": 328,
+  "Destruction": 315,
+  "Indie": 300
+ }
+}

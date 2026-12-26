@@ -1,0 +1,289 @@
+ADDRESS: https://www.pcgamingwiki.com/wiki/Viscera_Cleanup_Detail
+READ ON: 2026-12-25
+
+# Viscera Cleanup Detail
+
+- Page
+- Discussion
+- Read
+- View source
+- View history
+
+# Viscera Cleanup Detail
+
+From PCGamingWiki, the wiki about fixing PC games
+
+Viscera Cleanup Detail
+
+| Developers
+| | RuneStorm
+| Engines
+| | Unreal Engine 3
+| Release dates
+| Windows | October 23, 2015
+| macOS (OS X) | January 27, 2017
+| AI usage
+| REAL | AI Level: 0 (No AI)
+| Taxonomy
+| Monetization | One-time game purchase, DLC
+| Microtransactions | None
+| Modes | Singleplayer, Multiplayer
+| Pacing | Real-time
+| Perspectives | First-person
+| Controls | Direct control
+| Genres | Sandbox
+| Art styles | Realistic
+| Themes | Sci-fi, Space, Comedy, Horror
+| Series | Viscera Cleanup Detail
+
+| Viscera Cleanup Detail
+| Viscera Cleanup Detail: Shadow Warrior | 2013
+| Viscera Cleanup Detail: Santa's Rampage | 2013
+| Viscera Cleanup Detail | 2015
+| ## Contents; 1 Availability; 2 Monetization; 2.1 DLC and expansion packs; 3 Essential improvements; 3.1 Skip intro videos; 4 Game data; 4.1 Configuration file(s) location; 4.2 Save game data location; 4.3 Save game cloud syncing; 5 Video; 5.1 High frame rate; 6 Input; 7 Audio; 7.1 Localizations; 8 Network; 8.1 Multiplayer types; 8.2 Connection types; 9 VR support; 10 Issues unresolved; 10.1 (macOS) Incompatibility with Steamworks; 11 Other information; 11.1 AI usage; 11.2 API; 11.3 Middleware; 12 System requirements; 13 Notes; 14 References
+
+Viscera Cleanup Detail is a singleplayer and multiplayer first-person sandbox game in the Viscera Cleanup Detail series.
+
+The macOS (OS X) version does not support various Steamworks functionalities. See Incompatibility with Steamworks.
+
+General information
+
+Official forum
+
+Steam Community Discussions
+
+## Availability
+| Source | DRM | Notes | Keys | OS
+| Official website | | | |
+| Green Man Gaming | | | |
+| Humble Store | | | |
+| Steam | | DRM-free when launched directly from its executable at <path-to-game>/Binaries/Win64/UDK.exe | |
+
+Purchase includes Viscera Cleanup Detail: Shadow Warrior and Viscera Cleanup Detail: Santa's Rampage.
+
+A free alpha prototype is available here.
+
+## Monetization
+
+### DLC and expansion packs
+| Name | Notes |
+| House of Horror | |
+| The Vulcan Affair | |
+
+## Essential improvements
+
+### Skip intro videos
+| Move, delete or remove files
+| Go to <path-to-game>\UDKGame\Movies; Delete or rename UE3_logo.bik and rslogo.bik
+
+## Game data
+
+### Configuration file(s) location
+| System | Location
+| Windows | <path-to-game>\UDKGame\Config\[Note 1]
+| macOS (OS X) | $HOME/Library/Application Support/Viscera/UDKGame/Config/
+| Steam Play (Linux) | <SteamLibrary-folder>/steamapps/compatdata/246900/pfx/[Note 2]
+
+### Save game data location
+| System | Location
+| Windows | <path-to-game>\Saves\[Note 1]
+| macOS (OS X) | $HOME/Library/Application Support/Viscera/Saves/
+| Steam Play (Linux) | <SteamLibrary-folder>/steamapps/compatdata/246900/pfx/[Note 2]
+
+### Save game cloud syncing
+| System | Native | Notes
+| Steam Cloud | |
+
+## Video
+
+General settings.
+
+Graphics settings.
+| Graphics feature | State | Notes
+| Widescreen resolution | | Vert-
+| Multi-monitor | |
+| Ultra-widescreen | | Text overlaps but gameplay is fine. Increase FOV to compensate for Vert-.
+| 4K Ultra HD | |
+| Field of view (FOV) | | Adjustable from 80° to 160°.
+| Windowed | |
+| Borderless fullscreen windowed | | See the glossary page for potential workarounds.
+| Anisotropic filtering (AF) | | Up to 16x.
+| Anti-aliasing (AA) | | Up to 8x.
+| Vertical sync (Vsync) | |
+| 60 FPS | |
+| 120+ FPS | | Frame rate capped at 62 FPS. See High frame rate.
+| High dynamic range display (HDR) | | See the glossary page for potential alternatives.
+| Color blind mode | | See the glossary page for potential alternatives.
+
+The game engine may allow for manual configuration of the game via its variables. See the Unreal Engine 3 page for more details.
+
+### High frame rate
+| Change frame rate smoothing
+| Go to the configuration file(s) location.; Open UDKEngine.ini.; Set bSmoothFrameRate to FALSE or increase MaxSmoothedFrameRate value.; Save. Frame rates above 144, increase walking speed. For more information, see the Unreal Engine 3 page.
+
+## Input
+
+Input settings.
+| Keyboard and mouse | State | Notes
+| Remapping | |
+| Mouse sensitivity | |
+| Mouse acceleration | |
+| Mouse input in menus | |
+| Keyboard and mouse prompts | |
+| Mouse Y-axis inversion | |
+| Controller | |
+| Controller support | | XInput and DInput support.
+| Full controller support | |
+| Controller remapping | | Combined with keyboard rebinding.
+| Controller sensitivity | |
+| Controller Y-axis inversion | |
+| Controller types | |
+| XInput-compatible controllers | |
+| Xbox button prompts | |
+| Impulse Trigger support | |
+| DirectInput-compatible controllers | |
+| Directinput button prompts | |
+| PlayStation controllers | | See the glossary page for potential workarounds.
+| PlayStation button prompts | |
+| Motion sensors support | |
+| Light bar support | |
+| Adaptive trigger support | |
+| DualSense haptic feedback support | |
+| Connection modes |
+| Nintendo controllers | |
+| Nintendo button prompts | |
+| Face button layout support | |
+| Motion sensors support | |
+| Connection modes |
+| Other controller(s) | | See the glossary page for potential workarounds.
+| Peripheral devices support | |
+| Additional button prompts | |
+| Additional information | |
+| Controller hotplugging | |
+| Input prompt override | |
+| Haptic feedback | |
+| Simultaneous controller+KB/M | |
+
+## Audio
+
+Audio settings.
+| Audio feature | State | Notes
+| Separate volume controls | | Sliders for master, music, effects and ambient sound.
+| Surround sound | | Up to 7.0 output
+| Subtitles | |
+| Closed captions | |
+| Mute on focus lost | |
+| Royalty free audio | |
+
+### Localizations
+| Language | UI | Audio | Sub | Notes
+| English | | | | Audio comments are present only on Shadow Warrior level.
+
+## Network
+
+### Multiplayer types
+| Type | Native | Players | Notes
+| Local play | | 4 | All players must have controllers. One player may use keyboard/mouse, but still has to have controller connected.
+| LAN play | | 32 |
+| Online play | | 32 |
+
+### Connection types
+| Type | Native | Notes
+| Matchmaking | |
+| Peer-to-peer | |
+| Dedicated | | Officially not supported.
+| Self-hosting | |
+| Direct IP | |
+
+## VR support
+| 3D modes | State | Notes
+| Native 3D | |
+| Nvidia 3D Vision | | Use Helix Mod: Viscera Cleanup Detail.
+
+## Issues unresolved
+
+### (macOS) Incompatibility with Steamworks
+
+The macOS (OS X) version does not support various Steam functionalities, including multiplayer connectivity, achievements and the Steam Workshop.
+
+## Other information
+
+### AI usage
+| Rating | Explanation
+| | No intentional AI usage in production. Programs with AI features ok if those features are not used. Note that this is not just generative AI, but ALL AI. You may be surprised what features are supported by AI, such as automatic transcription, automated green screen effects, etc.
+
+This game was released before the existence of generative AI.
+
+### API
+| Technical specs | Supported | Notes
+| Direct3D | 9.0c | Enable Direct3D 11 by passing -DX11 as a launch option.
+| OpenGL | | OS X only.
+| Executable | 32-bit | 64-bit | Notes
+| Windows | | | Available as a separate launch option.
+| macOS (OS X) | | |
+
+### Middleware
+| | Middleware | Notes
+| Physics | PhysX |
+| Multiplayer | Steamworks |
+
+## System requirements
+| Windows | macOS (OS X)
+| Windows
+| | Minimum | Recommended
+| Operating system (OS) | XP SP3, 7 |
+| Processor (CPU) | 2.4 GHz Dual Core | 2.6 GHz Quad Core
+| System memory (RAM) | 4 GB | 8 GB
+| Storage drive (HDD/SSD) | 5 GB |
+| Video card (GPU) | Nvidia GeForce 8800 GT ATI Radeon HD 3870 512 MB of VRAM DirectX 9.0c compatible Shader model 3.0 support | Nvidia GeForce GTX 560 ATI Radeon HD 5850 1 GB of VRAM
+| macOS (OS X)
+| | Minimum | Recommended
+| Operating system (OS) | 10.8 | 10.10
+| Processor (CPU) | Intel Core i5 2.0 GHz Dual Core | Intel Core i7 2.4 GHz
+| System memory (RAM) | 4 GB | 8 GB
+| Storage drive (HDD/SSD) | 5 GB |
+| Video card (GPU) | Intel HD Graphics 5000 Intel Iris Graphics | Intel HD Graphics 530 Nvidia GeForce GT 640M
+
+A 64-bit operating system is required.
+
+## Notes
+- ↑ 1.0 1.1 When running this game without elevated privileges (Run as administrator option), write operations against a location below %PROGRAMFILES%, %PROGRAMDATA%, or %WINDIR% might be redirected to %LOCALAPPDATA%\VirtualStore on Windows Vista and later (more details).
+- ↑ 2.0 2.1 Notes regarding Steam Play (Linux) data:
+- File/folder structure within this directory reflects the path(s) listed for Windows and/or Steam game data.
+- Games with Steam Cloud support may also store data in ~/.steam/steam/userdata/<user-id>/246900/.
+- Use Wine's registry editor to access any Windows registry paths.
+- The app ID (246900) may differ in some cases.
+- Treat backslashes as forward slashes.
+- See the glossary page for details on Windows data paths.
+
+## References
+- ↑ OSX/Mac version officially released! - last accessed on 2019-03-23
+- ↑ 2.0 2.1 Verified by User:Mastan on 2021-01-22
+- ↑ PC Gaming Surround Sound Round-up - last accessed on May 2023
+- ↑ Local Multiplayer? :: Viscera Cleanup Detail General Discussions - last accessed on May 2023
+- ↑ How many players can split screen on one PC? Is their LAN? :: Viscera Cleanup Detail General Discussions - last accessed on May 2023
+- ↑ Viscera Cleanup Detail Dedicated Server :: Viscera Cleanup Detail General Discussions - last accessed on May 2023
+- ↑ Sanitation Developers Log :: Viscera Cleanup Detail General Discussions - last accessed on May 2023
+- ↑ OSX Feedback - last accessed on 2019-03-23
+
+Categories:
+- Windows
+- OS X
+- REAL AI Level 0 games
+- One-time game purchase
+- DLC
+- No microtransactions
+- Singleplayer
+- Multiplayer
+- Real-time
+- First-person
+- Direct control
+- Sandbox
+- Realistic
+- Sci-fi
+- Space
+- Comedy
+- Horror
+- Games
+- Local multiplayer games
+- Self-hosting

@@ -1,0 +1,25 @@
+ADDRESS: https://steamspy.com/api.php?request=appdetails&appid=1190340
+READ ON: 2026-12-25
+
+{
+ "appid": 1190340,
+ "name": "SUPER PEOPLE",
+ "developer": "Wonder People",
+ "publisher": "Wonder Games",
+ "score_rank": "",
+ "positive": 0,
+ "negative": 0,
+ "userscore": 0,
+ "owners": "0 .. 20,000",
+ "average_forever": 569,
+ "average_2weeks": 0,
+ "median_forever": 94,
+ "median_2weeks": 0,
+ "price": "1499",
+ "initialprice": "1499",
+ "discount": "0",
+ "ccu": 0,
+ "languages": "English, French, German, Spanish - Spain, Russian, Japanese, Simplified Chinese, Portuguese - Portugal, Korean, Italian, Dutch, Polish, Portuguese - Brazil, Spanish - Latin America, Thai, Traditional Chinese, Turkish, Ukrainian, Vietnamese",
+ "genre": "Action, Casual, Massively Multiplayer, Free To Play, Early Access",
+ "tags": []
+}

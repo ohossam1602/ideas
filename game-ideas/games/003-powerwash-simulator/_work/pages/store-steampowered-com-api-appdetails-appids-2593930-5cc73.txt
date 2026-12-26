@@ -1,0 +1,195 @@
+ADDRESS: https://store.steampowered.com/api/appdetails?appids=2593930
+READ ON: 2026-12-25
+
+{
+ "2593930": {
+  "success": true,
+  "data": {
+   "type": "dlc",
+   "name": "PowerWash Simulator – Muckingham Files – Part 3",
+   "steam_appid": 2593930,
+   "required_age": 0,
+   "is_free": true,
+   "controller_support": "full",
+   "detailed_description": "<span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2593930/extras/984e49bfd795b7443c6c6d8a1087e6e6.avif?t=1790766463\" width=616 height=230 /></span><br>The third instalment of the Muckingham Files is the ultimate clean-up for aquatic fanatics, expanding PowerWash Simulator’s in-game universe with two nautical new Bonus Jobs. In this update, dredge up new lore on local personalities and native sea creatures. The best part? These jobs were suggested and voted for by the PowerWash Simulator community!<br><br>Return to Crab Bay, where a freak wave has wreaked havoc on the aquarium and its research submarine. Help get Muckingham’s sea life conservation programme back on its feet (or rather, fins) by taking these maritime monuments from briny and grimy to gleaming and shiny.<br><br>Feel a sense of calm wash over you as you restore the aquarium’s fish tanks from encrusted enclosures to serene sea life showcases, and blast barnacles off the hull of Rowdy C. Life, Caldera University’s research submarine. If all goes swimmingly, the fishes will have you to thank!<br><br><strong>About the Muckingham Files</strong><br>The Muckingham Files is a series of free Bonus Job updates that take you to never-before-seen places from the original universe of PowerWash Simulator, with new characters, locations and stories. Get to know more about your stomping ground and its inhabitants as the most in-demand power washer in town.",
+   "about_the_game": "<span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2593930/extras/984e49bfd795b7443c6c6d8a1087e6e6.avif?t=1790766463\" width=616 height=230 /></span><br>The third instalment of the Muckingham Files is the ultimate clean-up for aquatic fanatics, expanding PowerWash Simulator’s in-game universe with two nautical new Bonus Jobs. In this update, dredge up new lore on local personalities and native sea creatures. The best part? These jobs were suggested and voted for by the PowerWash Simulator community!<br><br>Return to Crab Bay, where a freak wave has wreaked havoc on the aquarium and its research submarine. Help get Muckingham’s sea life conservation programme back on its feet (or rather, fins) by taking these maritime monuments from briny and grimy to gleaming and shiny.<br><br>Feel a sense of calm wash over you as you restore the aquarium’s fish tanks from encrusted enclosures to serene sea life showcases, and blast barnacles off the hull of Rowdy C. Life, Caldera University’s research submarine. If all goes swimmingly, the fishes will have you to thank!<br><br><strong>About the Muckingham Files</strong><br>The Muckingham Files is a series of free Bonus Job updates that take you to never-before-seen places from the original universe of PowerWash Simulator, with new characters, locations and stories. Get to know more about your stomping ground and its inhabitants as the most in-demand power washer in town.",
+   "short_description": "The third instalment of the Muckingham Files is the ultimate clean-up for aquatic fanatics, expanding PowerWash Simulator’s in-game universe with two free new Bonus Jobs.",
+   "fullgame": {
+    "appid": "1290000",
+    "name": "PowerWash Simulator"
+   },
+   "supported_languages": "English, Korean, Russian, French, German, Spanish - Spain, Japanese, Simplified Chinese, Traditional Chinese, Italian, Portuguese - Portugal, Turkish",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2593930/header.jpg?t=1790766463",
+   "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2593930/capsule_231x87.jpg?t=1790766463",
+   "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2593930/capsule_184x69.jpg?t=1790766463",
+   "website": "https://powerwashsimulator.com",
+   "pc_requirements": {
+    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system</li></ul>",
+    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system</li></ul>"
+   },
+   "mac_requirements": {
+    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"></ul>",
+    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"></ul>"
+   },
+   "linux_requirements": {
+    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"></ul>",
+    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"></ul>"
+   },
+   "legal_notice": "POWERWASH SIMULATOR © 2021, 2022, 2023 FuturLab Limited. All Rights Reserved. Published by Square Enix Limited (console versions in select territories in Asia published by Square Enix Co. Ltd). Developed by FuturLab Limited. FUTURLAB and the POWERWASH SIMULATOR logo are registered trademarks or trademarks of FuturLab Limited. SQUARE ENIX, the SQUARE ENIX logo, SQUARE ENIX COLLECTIVE, and the SQUARE ENIX COLLECTIVE logo are registered trademarks or trademarks of Square Enix Holdings Co., Ltd. CRYSTAL DYNAMICS, CRYSTAL NORTHWEST, CRYSTAL SOUTHWEST, TOMB RAIDER, LARA CROFT, and LEGACY OF KAIN are registered trademarks or trademarks of the Crystal Dynamics group of companies. FINAL FANTASY VII 🄫 1997, 2020 SQUARE ENIX CO., LTD. All Rights Reserved. CHARACTER DESIGN: TETSUYA NOMURA/ROBERTO FERRARI. FINAL FANTASY and MIDGAR are registered trademarks or trademarks of Square Enix Holdings Co., Ltd.   All other trademarks are the property of their respective owners.",
+   "developers": [
+    "FuturLab"
+   ],
+   "publishers": [
+    "FuturLab"
+   ],
+   "package_groups": [],
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "categories": [
+    {
+     "id": 2,
+     "description": "Single-player"
+    },
+    {
+     "id": 1,
+     "description": "Multi-player"
+    },
+    {
+     "id": 9,
+     "description": "Co-op"
+    },
+    {
+     "id": 38,
+     "description": "Online Co-op"
+    },
+    {
+     "id": 27,
+     "description": "Cross-Platform Multiplayer"
+    },
+    {
+     "id": 21,
+     "description": "Downloadable Content"
+    },
+    {
+     "id": 28,
+     "description": "Full controller support"
+    },
+    {
+     "id": 23,
+     "description": "Steam Cloud"
+    },
+    {
+     "id": 62,
+     "description": "Family Sharing"
+    }
+   ],
+   "genres": [
+    {
+     "id": "4",
+     "description": "Casual"
+    },
+    {
+     "id": "23",
+     "description": "Indie"
+    },
+    {
+     "id": "28",
+     "description": "Simulation"
+    },
+    {
+     "id": "37",
+     "description": "Free To Play"
+    }
+   ],
+   "screenshots": [
+    {
+     "id": 0,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2593930/ss_af3e3a54d0aea14a7f3834f59362bd0d8360e116.600x338.jpg?t=1790766463",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2593930/ss_af3e3a54d0aea14a7f3834f59362bd0d8360e116.1920x1080.jpg?t=1790766463"
+    },
+    {
+     "id": 1,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2593930/ss_e5b1c9167d771507bebf3855e231cf2fe553b2d4.600x338.jpg?t=1790766463",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2593930/ss_e5b1c9167d771507bebf3855e231cf2fe553b2d4.1920x1080.jpg?t=1790766463"
+    },
+    {
+     "id": 2,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2593930/ss_f3fea122ff85366ba727aff825727051238e2fb5.600x338.jpg?t=1790766463",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2593930/ss_f3fea122ff85366ba727aff825727051238e2fb5.1920x1080.jpg?t=1790766463"
+    },
+    {
+     "id": 3,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2593930/ss_a47bef6d8cb1af319371c35983588517e5bfc364.600x338.jpg?t=1790766463",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2593930/ss_a47bef6d8cb1af319371c35983588517e5bfc364.1920x1080.jpg?t=1790766463"
+    },
+    {
+     "id": 4,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2593930/ss_c47ae85845704f80440ca6d25dac5812bbf916a3.600x338.jpg?t=1790766463",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2593930/ss_c47ae85845704f80440ca6d25dac5812bbf916a3.1920x1080.jpg?t=1790766463"
+    }
+   ],
+   "movies": [
+    {
+     "id": 257036926,
+     "name": "PEGI EN PWS MUCK 3",
+     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257036926/movie.293x165.jpg?t=1721307461",
+     "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/2593930/724383/5519755ca245d09ae23d001ce10ae3679d21834d/1750934621/dash_av1.mpd?t=1721307461",
+     "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/2593930/724383/5519755ca245d09ae23d001ce10ae3679d21834d/1750934621/dash_h264.mpd?t=1721307461",
+     "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/2593930/724383/5519755ca245d09ae23d001ce10ae3679d21834d/1750934621/hls_264_master.m3u8?t=1721307461",
+     "highlight": true
+    }
+   ],
+   "release_date": {
+    "coming_soon": false,
+    "date": "18 Jul, 2024"
+   },
+   "support_info": {
+    "url": "www.futurlab.co.uk",
+    "email": ""
+   },
+   "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/2593930?t=1790766463",
+   "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2593930/page_bg_raw.jpg?t=1790766463",
+   "content_descriptors": {
+    "ids": [],
+    "notes": null
+   },
+   "ratings": {
+    "dejus": {
+     "rating": "l"
+    },
+    "csrr": {
+     "rating": "P6",
+     "descriptors": "暴力"
+    },
+    "esrb": {
+     "rating": "e"
+    },
+    "kgrb": {
+     "rating": "all"
+    },
+    "cero": {
+     "rating": "a"
+    },
+    "steam_germany": {
+     "rating_generated": "1",
+     "rating": "12",
+     "required_age": "12",
+     "banned": "0",
+     "use_age_gate": "0",
+     "descriptors": ""
+    },
+    "igrs": {
+     "rating_generated": "1",
+     "rating": "3",
+     "required_age": "3",
+     "banned": "0",
+     "use_age_gate": "0",
+     "descriptors": "Interaksi Daring"
+    }
+   }
+  }
+ }
+}

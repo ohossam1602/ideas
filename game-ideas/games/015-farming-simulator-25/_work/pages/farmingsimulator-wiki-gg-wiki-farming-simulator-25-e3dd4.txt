@@ -1,0 +1,1682 @@
+ADDRESS: https://farmingsimulator.wiki.gg/wiki/Farming_Simulator_25
+READ ON: 2026-12-25
+
+# Farming Simulator 25 - The Farming Simulator Wiki
+
+From Farming Simulator Wiki
+
+Jump to navigation Jump to search
+
+##
+- Cover
+- Title Screen (Beans & Alpacas)
+- Title Screen (Highlands Fishing)
+- Title Screen (Original)
+
+### Latest Version
+
+1.26.1.0
+
+### Also Known As
+
+Landwirtschafts-Simulator 25 (DE)
+
+## Information
+
+### Developer(s)
+
+GIANTS Software
+
+### Publisher(s)
+
+GIANTS Software
+
+### Platform
+
+PC, Mac, XBox Series X/S, PlayStation 5
+
+### Released
+
+November 12, 2024
+
+### Store
+
+Steam
+
+### Genre(s)
+
+Simulation, Economic
+
+### Engine
+
+GIANTS Engine 10.0
+
+### List of maps
+- Riverbend Springs
+- Hutan Pantai
+- Zielonka
+- Silverrun Forest (mod)
+- HORSCH AgroVation (mod)
+- Kinlaig (Highlands Fishing Expansion)
+- Catuai (Beans & Alpacas Expansion)
+- Swiss Future Farm (mod)
+
+### Number of maps
+
+8 (3 base + 3 mod + 2 DLC)
+
+### System Requirements
+
+See article
+
+### Previous
+
+Farming Simulator 22
+
+### Title Music
+| “ | "This farm is your farm" | ”
+| | ~ Main words of the game |
+
+Farming Simulator 25 (also known as "The Future of Farming Simulator" before official announcement and "Next Generation Farming Simulator") is a farming simulator game developed and published by GIANTS Software. It is the latest game in the Farming Simulator series that released on November 12, 2024. The latest version of the game, 1.26.1.0, released on December 10, 2026.
+
+The Nintendo Switch 2 spin-off of the game, the Farming Simulator Signature Edition, released on 9 December 2025.
+
+## Contents
+- 1 Cover and title screen
+- 2 Description
+- 3 Features
+- 3.1 Crops
+- 3.2 Production Items
+- 3.3 Animals
+- 3.4 Maps
+- 3.5 Other features
+- 4 Content
+- 5 History of the game
+- 5.1 2024: Announcement and release
+- 5.2 2025: State of the farm - what's next
+- 5.3 2026: What's next in 2026 (State of the Farm)
+- 6 Brands
+- 7 Update History
+- 8 System Requirements
+- 9 DLC
+- 10 Collector's Edition
+- 11 Media
+- 12 Trivia
+- 12.1 Facts
+- 12.2 Pre-release facts
+- 12.3 Maps
+- 12.4 Crops
+- 12.5 Brands
+- 12.6 Shop
+- 12.7 Vehicles and equipment
+- 12.8 Game mechanics
+- 12.9 Extra trivia
+- 13 External links
+- 14 References
+
+## Cover and title screen
+
+Cover of the game features different kind of tractor driving towards the farm: CLAAS XERION 12.650, Case IH Steiger 715 Quadtrac, Valtra S 416 or Massey Ferguson MF 9S.425. Left side features long grain rice-like field with growing rice on the left side of the background with blue farm-like building, and right side of the foreground features rice that is ready to be harvested, following towards the American barn building with cows standing near the barn. In the sky, there is a flying stork based on Zielonka-like stork on one of the pre-release images of FS22 Premium Expansion, more fields on the right side of the background and hills. The cover takes places in sunrise time.
+
+Farming Simulator 25 is also one of the games which title screen changes during any major expansion release. At the initial release of the game, title screen features a Riverbend Springs-based farm, with trees on left and right sides of foreground and background featuring several fields and farm, with mountains on backgrounds also.
+Highlands Fishing Expansion changes title screen with Scottish Highlands style: now there are sheep walking through the farm, same trees standing on left and right sides, onion fields on left side and man fishing, and main farm on the right side with four highland cows, growing wheat and farmhouse. Background also features flying seagulls, a sea with cargo vessel and mountains with old Scottish-styled castle in the right corner.
+
+## Description
+| “ | Farming Simulator 25 invites you to join the rewarding farm life. Whether you build your legacy single-handedly or cooperatively in multiplayer - you decide: This Farm is Your Farm! New features include:; Three maps in North America, East Asia & Central Europe; Crops: Rice, spinach, peas & green beans; Animals: Goats, water buffalo & baby animals; 400+ machines from 150+ agricultural brands; Weather events (Twister & Hail) and improved effects; Ground deformation & GPS-assisted steering; New production chains & farm shops & constructions; Many quality-of-farming improvements | ”
+
+## Features
+
+Farming Simulator 25, the next generation Farming Simulator, introduces twisters and hail with a chance of fog, five new crops - spinach, peas, green beans, rice and long grain rice, three maps: one is North American - Riverbend Springs, one is East Asian - Hutan Pantai, and one is Central European - Zielonka, which returns from Farming Simulator 22's Premium Expansion, new construction projects like Riverbend Springs playground and grain elevator museum or Hutan Pantai temple grounds, new town projects like wagon building and toy building, crop orbs as a collectibles, talking to townsfolk, RANI PLAST consumables and putting away hand tools, ground deformation, updated AI Workers and new GPS Steering, two new animals - water buffalos and goats, alongside with a baby animals and dynamic pastures, new selling points (farming shops) and more production chains.
+
+### Crops
+
+Wheat
+
+Barley
+
+Canola
+
+Oats
+
+Corn
+
+Sunflowers
+
+Soybeans
+
+Potatoes
+
+Rice (new)
+
+Long Grain Rice (new)
+
+Sugar Beet
+
+Sugarcane
+
+Cotton
+
+Sorghum
+
+Grapes
+
+Olives
+
+Poplar
+
+Red Beet
+
+Carrots
+
+Parsnip
+
+Green Beans (new)
+
+Peas (new)
+
+Spinach (new)
+
+Grass
+
+Oilseed Radish
+
+Onions (New, DLC)
+
+Bananas (New, DLC)
+
+Coffee Cherries (New, DLC)
+
+### Production Items
+This section is currently work in progress.
+
+Barrel
+
+Bath Tub
+
+Boards
+
+Bread
+
+Bucket
+
+Buffalo Milk (Bottled)
+
+Butter
+
+Cake
+
+Canned Peas
+
+Canola Oil
+
+Carton Roll
+
+Cement Bags
+
+Cement Bricks
+
+Chili Peppers
+
+Clothes
+
+Cow Milk (Bottled)
+
+Digestate
+
+Fabric
+
+Fish Food (DLC)
+
+Flour
+
+Furniture
+
+Garlic
+
+Goat Milk (Bottled)
+
+Jarred Green Beans
+
+Kimchi
+
+Noodle Soup
+
+Olive Oil
+
+Paper Roll
+
+Planks
+
+Prefab Wall
+
+Preserved Food Carrots
+
+Preserved Food Parsnips
+
+Preserved Food Red Beet
+
+Rice Bags
+
+Rice Boxes
+
+Rice Flour
+
+Rice Oil
+
+Rice Rolls
+
+Roof Plate
+
+Rope
+
+Spinach Bag
+
+Spring Onions
+
+Sugar
+
+Sunflower Oil
+
+Strawberry
+
+Toy Tractor
+
+Wagon
+
+Wood Beams
+
+### Animals
+
+Alpacas (new, DLC)
+
+Bees
+
+Brahman Cows (new, DLC)
+
+Chickens
+
+Cows
+
+Goats (new)
+
+Highland Cattle (new, DLC)
+
+Horses
+
+Pigs
+
+Sheep
+
+Water Buffalos (new)
+
+Dynamic Pastures
+
+Baby Animals
+
+### Maps
+
+Riverbend Springs
+
+Hutan Pantai
+
+Zielonka
+
+Silverrun Forest (mod)
+
+HORSCH AgroVation (mod)
+
+Kinlaig (DLC)
+
+Catuaí (DLC)
+
+Swiss Future Farm (mod)
+
+### Other features
+
+Twisters
+
+Hail
+
+Sunrise
+
+Town Projects (Wagon Building, Toy Building, etc.)
+
+Construction projects
+
+Building your own house
+
+Talking to NPCs
+
+Hand Tools
+
+Bale Wrap Consumables
+
+Ground Deformation
+
+Steering Assist
+
+MORE Production Chains
+
+Farmer's Market
+
+Fishing (DLC)
+
+## Content
+- Manual - basic information about the game
+- Maps
+- Tractors
+- Harvesters
+- Equipment
+- Animals
+- Forestry
+- Crops
+- Season Pass
+- Production Chains
+- GPS Steering
+- Ground Deformation
+- AI Worker
+- GIANTS Engine/Version 10.0
+- Fishing (DLC)
+- Downloadable Content Packs
+- Patch Notes
+
+### Machines
+- New types of machines are joining the game, like the Iseki PRJ8D rice transplanter, Oxbo MKB-4TR spinach harvester and Aprilia RX125 motorcycle.
+- There are more than 150 brands in game, notable brands are AGRIFAC, INTERNATIONAL, MacDon, MERLO, MZURI and Sennebogen.
+- Motorcycles confirmed with confirmation of Aprilia license.
+- Telehandlers with unique features included - Sennebogen 340G appears with a liftable cabin, and Merlo MF44.9CS-170-CVTRONIC appears with a rear hydraulic attacher.
+- Shop has been totally reworked.
+- Now you can sell your vehicles from "Vehicles" menu in shop, which is also available with statistics together.
+
+### Contracts
+- Contracts menu was fully updated.
+- New contracts:
+- Mowing
+- Baling
+- Bale Wrapping
+
+## History of the game
+
+Farming Simulator 25 has a large history of its development as a future of Farming Simulator. Here are topics of its history:
+- 2024: year when Farming Simulator 25 released.
+- 2025: game expansion with Year 1 Season Pass, new patches and content update releases, return of Precision Farming DLC and two free remastered maps.
+
+### 2024: Announcement and release
+
+Officially announced on 25 June 2024, the future of Farming Simulator, Farming Simulator 25, had a lot of bonuses after pre-ordering: MacDon Pack, which adds swathing and new MacDon M1170/M1240 swather with headers for it, new grain header and swathing pickup header and New Holland CR11 Gold Edition combine harvester. Also included Farming Simulator 16-bit Retro Edition and Year 1 Season Pass.. These are a part of Collector's Edition, which also includes ignition keys. The game released on 12 November 2024.
+
+Farming Simulator 25 features 3 base game maps - Riverbend Springs (America), Hutan Pantai (Asia) and Zielonka (Europe). The game adds 5 new crops - Rice and Long Grain Rice, Spinach, Peas and Green Beans, twisters and hail with a chance of fog, two new animals - Water Buffalos and Goats, baby animals and dynamic pastures, new constructions and town projects, talking to NPCs, putting away hand tools and new bale wrap consumables, Ground Deformation, Steering Assist and updated AI Workers, and new production chains with selling point.
+
+Update 1.3 released on 27 November 2024, with various bugfixes and changes. Later, on 12 December 2024, Update 1.4 released, again with various bugfixes and changes.
+
+### 2025: State of the farm - what's next
+
+Update 1.5 released on 28 January 2025, 1 day later, on 29 January 2025, 1.5.0.1 hotfix update released.
+
+Overall, in 2025, Farming Simulator 25 got Wide-Span System (see NEXAT Pack), North American equipment by Ford, Versatile and more (see Plains & Prairies Pack), new scottish map with fishing and onions (see Highlands Fishing Expansion), got more machines in content updates, like John Deere 9RX 830, Case IH Steiger 785 Quadtrac and more. The below table shows full list of what was released for FS25 in 2025:
+| Date | Type | Content | Details / Note
+| 20 February 2025 | Patch + Content Update | Patch 1.6 + Content Update #1 | Added two new tractors by CLAAS and John Deere, front loaders for them and Albutt Bale Fork F155A
+| 26 February 2025 | Mod map | Silverrun Forest | New map: Silverrun Forest - a remaster map from FS22 Platinum Expansion
+| Vehicle pack mod | Volvo Pack | Classic Volvo machines
+| Vehicle mod | Komatsu Harvester 911 | Komatsu 911.5 X3M (2011) tree harvester
+| 5 March 2025 | Mod map | HORSCH AgroVation | New map: HORSCH AgroVation - a remaster map from FS22 Horsch AgroVation Pack
+| Vehicle mods | Mod machines by CLAAS, Farmet, Hardi, Kongskilde, Lode King, Mack and Massey Ferguson | Released separately: CLAAS SCORPION 1033, CLAAS TORION 1914, CLAAS TORION 956 SINUS, Farmet Fantom 1250Pro, Hardi Navigator 4000 Delta Force, Kongskilde Mower Pack, Lode King Distinction Super-B, Mack Pinnacle 6x4, Massey Ferguson Series 6S
+| 11 March 2025 | DLC | NEXAT Pack | NEXAT Wide-Span System and attachments for it
+| 10 April 2025 | Patch | Patch 1.7 | Adds eAutoPowr configuration for John Deere 8R 410, also Goeweil G4010Q Profi stationary bale wrapper
+| 8 May 2025 | Patch | Patch 1.8 | Returns machines from FS22 by Goeweil, New Holland, Case IH, Fiat and Pfanzelt
+| Free Pack | Precision Farming | Adds precision farming and new machines by John Deere, ISARIA and Wienhoff
+| 29 May 2025 | Patch + Content Update | Patch 1.9 + Content Update #2 | New machines by John Deere, Skoda, Poettinger and Väderstad
+| 3 June 2025 | DLC | Plains & Prairies Pack | New machines by Versatile, Ford, Salford, Väderstad, Fendt, GEA and International
+| 8 July 2025 | Patch | Patch 1.10 | Returns machines from FS22 by JCB, Poettinger, Unia, Fendt and Massey Ferguson
+| 12 August 2025 | DLC | Straw Harvest Pack | New machines by Krone, the main feature is Pellet Production
+| 2 September 2025 | Patch + Content Update | Patch 1.11 + Content Update #3 | New machines by Fliegl, KRONE, Lemken and STREUMASTER, also returning machines from FS22 by HORSCH, Schwarzmüller, Berthoud and conveyor belts from AGI Pack
+| 9 September 2025 | DLC | Mercedes-Benz Trucks Pack | Machines by Mercedes-Benz
+| 3 October 2025 | Patch | Patch 1.13 | Overall fixes for NEXAT, Precision Farming, Plains & Prairies and Mercedes-Benz DLCs
+| 28 October 2025 | Patch | Patch 1.14 | GEA feeding robots, Border Collie dog breed
+| 4 November 2025 | DLC | Highlands Fishing Expansion | New map in Scotland - Kinlaig, fishing and many more!
+| 18 November 2025 | DLC | JCB - WFT | JCB World's Fastest Tractor
+| DLC | Year 2 Season Pass | Includes 2 packs and 1 expansion, also JCB WFT bonus
+| 2 December 2025 | Patch + Content Update | Patch 1.15 + Content Update #4 | New machines by Case IH and John Deere
+
+### 2026: What's next in 2026 (State of the Farm)
+
+Overall, in 2026, Farming Simulator 25 got more equipment in the content updates, including returning ones from FS22, the second major expansion - Beans & Alpacas Expansion, which adds new brazilian-styled map, coffee and bananas, alpacas and brahman cows, and many more. The below table shows full list of what was released for FS25 in 2026:
+| Date | Type | Content | Details / Note
+| 3 February 2026 | Patch | Patch 1.16 | New machines by Zetor, Dewulf, KRONE and Oxbo
+| 17 March 2026 | Patch + Content Update | Patch 1.17 + Content Update #5 | New machines by Kramer and Berthoud
+| 24 March 2026 | DLC | Vredo Pack | Overseeding seeders and slurry spreading equipment by Vredo, also wild boars that can cause crop damage
+| 14 April 2026 | Patch | Patch 1.18 | Fixes and methane fueling station
+| 27 May 2026 | Patch + Content Update | Patch 1.19 + Content Update #6 | New machines by John Deere
+| 23 June 2026 | Patch | Patch 1.20 | Bugfixes + new addition for Case IH Quadtrac 715
+| 25 June 2026 | DLC | Emergency Pack | New emergency missions like firefighting, falling trees removal, etc.
+| 30 June 2026 | DLC | SKY Agriculture Pack | New equipment by SKY Agriculture with enhanced physics
+| 28 July 2026 | Patch | Patch 1.21 | Fixes for the game and DLCs
+| 8 September 2026 | DLC + Patch | Pumps n'Hoses Pack + Patch 1.23 | Umbilical Systems, manure separation and biogas plant building
+| 29 September 2026 | Patch + Content Update | Patch 1.24 + Content Update #7 | New machines by Skoda, Merlo and Sola
+| 20 October 2026 | Patch | Patch 1.25 | Animal Worker, updated Grape & Olive planting, etc.
+| 27 October 2026 | DLC | Beans & Alpacas Expansion | New map - Catuai, coffee, alpacas, brahman cows and many, many more!
+| 8 December 2026 | Patch + Content Update | Patch 1.26 + Content Update #8 | New machines by American manufacturers J&M and Summers
+
+## Brands
+Scroll more to see all Farming Simulator 25 brands.
+- Abi
+- AGCO
+- AGI (returned in 1.11)
+- AGI Batco
+- AGI Sentinel
+- AGI STORM
+- AGI Westeel
+- AGI Westfield
+- Agrio
+- AGRISEM
+- AGROMASZ
+- Albutt
+- ALPEGO
+- AMAZONE
+- AMITYTECH
+- Anderson Group
+- ANNABURGER
+- Antonio Carraro
+- Arcusin
+- Bednar
+- BERGMANN
+- Berthoud (returned in 1.11)
+- Bomech
+- Brantner
+- BREDAL
+- Brielmaier
+- Case IH
+- Challenger
+- CLAAS
+- Convey-All
+- Corteva
+- Dalbo
+- Damcon
+- Demco
+- DEUTZ-FAHR
+- Dewulf
+- EasySheds
+- Einböck
+- ELHO
+- Elmer's Manufacturing
+- ERO
+- FARESIN
+- Farmax
+- Farmet
+- Farmtech
+- Fendt
+- Fiat (returned in 1.8)
+- Fliegl
+- Fuhrmann
+- Gessner Industries
+- Gorenc
+- GÖWEIL
+- Grimme
+- GROHA
+- Hardi
+- Hauer
+- Hawe
+- Heizomat
+- HELM
+- Holaras
+- HORSCH
+- HÖRMANN
+- Husqvarna
+- IMPEX
+- Iseki
+- JCB
+- JENZ
+- John Deere
+- Jonsered
+- Jungheinrich
+- Kärcher
+- Kaweco
+- KEMPER
+- Kesla
+- Kingston Trailers
+- KINZE
+- Knoche
+- Köckerling
+- Koller Forsttechnik
+- Komatsu
+- Kotte
+- Krampe
+- Kröger
+- KRONE
+- KRONE Trailer
+- Kubota
+- KUHN
+- Kverneland
+- Lacotec
+- Landini
+- LEMKEN
+- Lizard
+- LODE KING
+- Mack Trucks
+- MAGSI
+- Manitou
+- Massey Ferguson
+- McCormack
+- McCormick
+- McCulloch
+- MERIDIAN
+- Nardi
+- New Holland
+- Oxbo
+- Paladin
+- Pessl Instruments
+- Pfanzelt
+- PITTS Trailers
+- PlanET
+- PÖTTINGER
+- PONSSE
+- Prinoth
+- Provitis
+- Quicke
+- Reiter
+- Rigitrac
+- Risutec
+- Ropa
+- Rottne
+- Rudolph
+- Salek
+- Samasz
+- Samson Agro
+- Schäffer
+- Schuitemaker
+- Schwarzmüller
+- SILOKING
+- SIP
+- STIHL
+- STEYR
+- Tajfun
+- Thunder Creek Equipment
+- TMC Cancela
+- Treffler
+- TT
+- Unia
+- Väderstad
+- Valtra
+- Vermeer
+- Volvo
+- Walkabout
+- WesttecH
+- WIFO
+- Wilson Trailer
+- Zetor
+- Zunhammer
+- Agrifac
+- Aprilia
+- Brandt
+- GERINGHOFF
+- Grégoire
+- INTERNATIONAL
+- J&M
+- MacDon
+- Merlo
+- MZURI
+- Novag
+- Piaggio
+- PITTS Trailers
+- RANI PLAST
+- Riedler Fahrzeugbau
+- Sennebogen
+- Skoda
+- STEMA
+- STREUMASTER (added in 1.11)
+- Summers
+- Great Plains
+- HOLMER
+- Kramer (returned in 1.17)
+- SAME
+- 2G (Pumps n'Hoses Pack)
+- Agri-Spread (Highlands Fishing Expansion)
+- Bressel und Lade (Straw Harvest Pack)
+- BVL (Pumps n'Hoses Pack)
+- Can-Am (Highlands Fishing Expansion)
+- Colombo (Beans & Alpacas Expansion)
+- Dammann (NEXAT Pack, later being expanded in Highlands Fishing DLC)
+- Evers Agro (NEXAT Pack, later being expanded in Vredo DLC)
+- Ford (Plains & Prairies Pack, later being expanded in Beans & Alpacas DLC)
+- GEA (Plains & Prairies Pack)
+- GT Bunning (Highlands Fishing Expansion)
+- Hallsys (Straw Harvest Pack)
+- ISARIA (Precision Farming 3.0 Free Pack)
+- Mercedes-Benz (Mercedes-Benz Pack, later being expanded in Beans & Alpacas DLC)
+- Monosem (Highlands Fishing Expansion)
+- NEXAT (NEXAT Pack)
+- Randon (Beans & Alpacas Expansion) - brand that was not seen in FS22 returning as a DLC for FS25
+- Salford (Plains & Prairies Pack) - brand that was not seen in FS22 returning as a DLC for FS25
+- Schouten (Pumps n'Hoses Pack) - brand from FS22 returning as a DLC for FS25
+- Schlingmann (Emergency Pack)
+- Sirch (Mercedes-Benz Pack)
+- SKY Agriculture (SKY Agriculture Pack)
+- Stallkamp (Pumps n'Hoses Pack)
+- Stara (Beans & Alpacas Expansion) - brand that was not seen in FS22 returning as a DLC for FS25
+- Stoll (Mercedes-Benz Pack) - brand that was not seen in FS22 returning as a DLC for FS25
+- Trout River Industries (Plains & Prairies Pack)
+- Versatile (Plains & Prairies Pack) - brand from FS22 returning as a DLC for FS25
+- Vredo (Vredo Pack)
+- Weidegut (Straw Harvest Pack)
+- Wienhoff (NEXAT Pack)
+
+## Update History
+- 22 May 2024: Farming Simulator 22 in a Nutshell video released, which shows history of Farming Simulator 22 development. According to comments, some people who watched this video think that this is the end of development of Farming Simulator 22, and the next Farming Simulator game development will start.
+- 14 June 2024: Farming Simulator 25 was leaked in the Epic Games Database, in the spotted titles and codenames.
+- 19 June 2024: A mysterious video was posted on GIANTS Software's YouTube channel and Twitter account, which shows the Farming Simulator 22's logo colour and its HEX code (#2AC1ED), it then changes to a new green colour (#A0C213), which most likely shows the logo of Farming Simulator 25, the next game after Farming Simulator 22.
+- 21 June 2024: GIANTS Software planned to premiere what the "future of Farming Simulator" looks like, the video will be premiered on 25 June.
+- 22 June 2024: Information was leaked, but it was taken down immediately after.
+- 23 June 2024: Cinematic trailer for the game was teased.
+- 25 June 2024: Farming Simulator 25 was officially announced, alongside with a cinematic trailer and first screenshots of the game were released.
+- In same date, DjGoHam released the "Farm Sim Show" podcast, where he and Klutch talks to GIANTS Software about Farming Simulator 25, and GIANTS Software revealed new American map on screenshots.
+- 26 June 2024: More info about Farming Simulator 25 revealed since YouTuber Cornhub interviewed with Chaki.
+- 3 July 2024: GIANTS announced that they will release the first gameplay video of Farming Simulator 25 today at 19:00 CEST.
+- 16:00 CEST: GIANTS published video about FarmCon Pre-Show of FS25 gameplay, which will be premiered later, at 19:00 CEST.
+- 19:00 CEST: GIANTS premiered the gameplay of Farming Simulator 25.
+- 4 July 2024: 1 day ago (counting from the 4 July 2024), GIANTS Software reached 1 million subscribers, thanks to everyone who decided to subscribe on their YouTube Channel during the first gameplay reveal of Farming Simulator 25.
+- 6 July 2024: FarmCon 24 was started, and GIANTS showcased new features of FS25:
+- Rice Cultivation: Rice Saplings Greenhouse, field flooding, planting rice, harvesting rice with Iseki HJ6130 and harvesting long grain rice with New Holland CR11
+- New GPS system and updated AI worker
+- MacDon Pack showcase: swathing
+- RaniWrap: filling the John Deere C441R baler with RaniWrap bale wrap (how RaniWrap works in game), alongside with many other consumables
+- Ground Deformation: Tire Tracks through the field, driving on flooded field
+- Riverbend Springs: map showcase, boats, construction buildings, production chains and waterways
+- 11 July 2024: All FarmCon 24 presentations were uploaded on Youtube and shown in the blog post.
+- 12 July 2024: GIANTS showed the new feature of Farming Simulator 25 on their X account, YouTube Channel Community, Facebook and Instagram accounts - the ground deformation, which makes tire tracks left on the plowed ground.
+- 23 July 2024: Issue #6 for Farming Simulator Magazine was released, which included the first look at the new Farming Simulator 25 game and making of CGI trailer of it.
+- 24 July 2024: GIANTS announced that from August 21st to 25th, they will be at gamescom 2024, in Cologne, Germany, in hall 6 with the CLAAS XERION 12.650 TERRA TRAC and its 650 units of horsepower, and players who don't want to wait until November 12th, can play a special preview version of the game to take a look at Riverbend Springs and a careful selection of the machines.
+- 25 July 2024: Information about Farming Simulator 25 USB ignition lock which is included in the Collector's Edition of the game was released.
+- 2 August 2024: More info about Riverbend Springs map was revealed, alongside with the map overview showcase.
+- 9 August 2024: More info about Spinach crop was revealed: how to sow and harvest it, unique things of the crop, alongside with its grow state showcase.
+- 13 August 2024: GIANTS showed the new feature of Farming Simulator 25 on their X account, YouTube Channel Community, Facebook and Instagram accounts - the weather shift, which is a twister with a chance of hail.
+- 21 August 2024: Gamescom trailer of Farming Simulator 25 was released. Besides that, the press media was released about revealed features at Gamescom 2024 of Farming Simulator 25: water buffalos and goats join the game, animals now get offspring with baby animals introduced, and twisters join the game.
+- 22 August 2024:
+- 12:00 UTC: Blog post about twisters and hail and what to do when this weather.
+- 13:12 UTC: Merlo, the Italian telescopic handler manufacturer, was confirmed for Farming Simulator 25 with a Merlo Multifarmer 44.9 CS telehandler, which has rear hydraulic attacher that means he can be used for both farming and lifting operations.
+- 23 August 2024: Blog post on the Japanese 4games.net website was released, revealing new screenshots of the game: sheep pasture, Riverbend Springs areas (including sunflower and wheat fields), in-game screenshots of water buffalos, and rice harvesting with Iseki HJ6130 rice harvester, which unloading it to Farmtech EDK 650 tipper trailer, which is attached to Iseki TJW 1233 tractor.
+- 24 August 2024:
+- 9 minutes gameplay video of Farming Simulator 25 at Gamescom 2024 was posted at almost all YouTube channels who wait Farming Simulator 25.
+- DjGoHam posted The Farm Sim Show podcast with GIANTS Community Coordinator Kermit with some Q&A. It was revealed that the tornadoes will happen at most once one year, they will destroy crops, trees and bales (if bales are unroofed), you can turn off them in settings, you can harvest destroyed trees with a chainsaws, and Riverbend Springs is located in Arkansas. Also, it was revealed that they will reveal East Asian map at Tokyo Game Show 2024, in Late September - Early October.
+- 29 August 2024: In the new screenshots from Gamescom 2024 video by The FarmSim Guy YouTuber, he showed the image of Farming Simulator 25 game station with a pea field, confirming that Farming Simulator 25 will feature peas.
+- 30 August 2024: First factsheets of the game were released. There are included Valtra S Series large tractor with a Brantner TR 34090/2 PT+ trailer, Merlo MF44.9CS-170-CVTRONIC telehandler, Oxbo MKB-4TR spinach harvester, and Iseki TJW small tractor with a Farmtech EDK 650 trailer.
+- 1 September 2024: The exclusive gameplay video of Farming Simulator 25 on some Farming Simulator players' (e.g. DjGoHam and Farmer Cop) on YouTube was released, showcasing the extended version of the Gamescom 2024 gameplay which is exclusive for them: it officially confirms green beans and peas for the game, showcasing the updated fuel tank placeable fuel adding limit and updated sleep limit, alongside with a gameplay on night.
+- 3 September 2024: More info about water buffalos was revealed: why they're awesome, what you can produce with them, alongside with the development of water buffalos info from Roman, GIANTS' lead character artist was revealed.
+- 5 September 2024: Small Farmer's Kiosk was confirmed for Farming Simulator 25, where you can sell carrots, grapes, parsnips, spinach, peppers, strawberries, tomatoes, mushrooms and onions.
+- 6 September 2024: New factsheets of the game were released. There are included Case IH AF11 harvester with a Case IH 4418 N corn header, MacDon M1240 windrower (swather) with a MacDon D 140 XL swathing header, Agrifac Condor Endurance II self-propelled sprayer, and John Deere 3650 small tractor with a Great Plains SOLID STAND 1500 seeder.
+- 10 September 2024: Short 25-second video about spinach in Farming Simulator 25 was released on GIANTS' social media channels.
+- 11 September 2024: GIANTS posted on their social accounts new crop for Farming Simulator 25 - rice, which available in two variants - base (wet) rice and long grain rice.
+- 12 September 2024: Peas were officially confirmed by GIANTS Software as a new crop for Farming Simulator 25.
+- 13 September 2024: New factsheets of the game were released. There are included Fendt 700 Vario medium tractor and Bednar Omega OO 6000 FL direct seeder, DEUTZ-FAHR 6C RVShift small tractor with KRONE VariPack V 190 XC Plus round baler, the return of JCB 435S wheel loader, and AGCO White 8010 Series medium tractor with Anderson Group MERGEPRO 915 windrower.
+- 17 September 2024: Short 25-second video about water buffalos in Farming Simulator 25 was released on GIANTS' social media channels.
+- 18 September 2024: GIANTS leaked what will be in the next Farming Simulator 25 blog preview - green beans will be officially confirmed here.
+- 19 September 2024: Green beans were officially confirmed by GIANTS Software as a new crop for Farming Simulator 25.
+- 20 September 2024: New factsheets of the game were released. There are included Oxbo BP2140e green bean harvester, ANNABURGER HTS 22B.79 (part of changing system trailers) and ANNABURGER AW 22.17 trailers, CLAAS EVION 450 harvester with CLAAS VARIO 620 grain header, and Dalbo Powerchain 800 disc harrow.
+- 22 September 2024: GIANTS said that on TwitchCon San Diego, Ultrasaurus and Sparx, which met them there, got to try out a preview build of Farming Simulator 25, and said that visitors can try out for theirselves, too.
+- 24 September 2024: Short 25-second video about Rice in Farming Simulator 25 was released on GIANTS' social media channels.
+- 25 September 2024: GIANTS Software planned to premiere the Farming Simulator 25 trailer revealing new East Asian map.
+- 26 September 2024: The East Asian map, Hutan Pantai, was officially revealed for Farming Simulator 25.
+- 1 October 2024: Short 25-second video about Peas in Farming Simulator 25 was released on GIANTS' social media channels.
+- 3 October 2024: More information about Rice and Long Grain Rice was revealed.
+- 4 October 2024: New factsheets of the game were released. There are included John Deere 9RX Series and Bednar SWIFTERDISC XE 18400 MEGA disc harrow, Manitou MLT 841-145 PS+ telehandler, Oxbo EPD540e pea harvester, and SILOKING TrailedLine 4.0 System 1000+ TMR mixer.
+- 7 October 2024: The short video trailer was released on GIANTS' social media channels about New Holland CR11 Gold Edition coming to Farming Simulator 25 for owners of collector's edition and Year 1 Season Pass.
+- 8 October 2024: Short 25-second video about goats was released on GIANTS' social media channels.
+- 9 October 2024: The short video trailer was released on GIANTS' social media channels about MacDon Pack.
+- 10 October 2024: More information about goats was revealed.
+- 11 October 2024: New factsheets of the game were released. There are included Massey Ferguson MF 8570 combine harvester with its grain header, Agrifac LightTraxx sugar beet harvester, AMITYTECH 2720 Harvester Scrub sugar beet harvester and AMITYTECH Crop Chaser 1000 auger wagon, and Köckerling Ultima 800 direct seeder.
+- 15 October 2024: Short 25-second video about Grandpa Walter (NPC) was released on GIANTS' social media channels.
+- 16 October 2024: Short 25-second video about David (NPC) was released on GIANTS' social media channels.
+- 17 October 2024: Information about construction projects, town projects and collectibles was revealed.
+- 18 October 2024: New factsheets of the game were released. There are included Riedler Fahrzeugbau FH16 RUL-HKR and Riedler Fahrzeugbau RUH327 wood transporters, CLAAS XERION 12 tractor, Samasz XT 390 disc mower and Same Virtus 135 RVShift tractor, and Grimme MATRIX 1800 planter.
+- 21 October 2024: More information about NPCs was revealed and neighbors for the game were confirmed - Grandpa Walter, Helper Ben, Neighbor David, Animal Farmer Katie, and Lumberjack Noah.
+- 22 October 2024: Feature trailer of the game was released. Later on that day, Farming Simulator YouTube players that got early access (e.g. DjGoHam Gaming and SMI Modding Team) showed how GPS Steering works and showcase of Riverbend Springs and Hutan Pantai maps, with some new machines that have not yet revealed by GIANTS on the FS25 page being revealed:
+- Case IH Puma AFS Connect - tractor
+- Challenger MT600 Series - tractor
+- DEUTZ-FAHR AgroStar 8.31 - tractor
+- HOLMER Terra Dos 5-40 - self-propelled sugar beet harvester
+- Knoche CROSSMAX 300 - cultivator
+- Volvo FH Electric - electric truck
+- 23 October 2024: Riverbend Springs map trailer was released.
+- 24 October 2024: More information about Bale Wrap Consumables was revealed, and new function of putting away hand tools was confirmed.
+- 25 October 2024: New factsheets of the game were released. There are included Aprilia RX 125 motorcycle, Case IH Puma AFS Connect tractor with Case IH RB 456 HD Pro round baler, New Holland T7 LWB PLMI tractor with Väderstad Rexius 1230 roller, CLAAS JAGUAR 990 TERRA TRAC forage harvester and CLAAS ORBIS 900 header, and APE 50 car.
+- 27 October 2024: In the DjGoHam's video, dynamic pastures were confirmed, and all new brands were revealed - Agrifac, Aprilia, Brandt, Geringhoff, Gregoire, INTERNATIONAL, J&M, MacDon, MZURI, Novag, Piaggio, Pitts Trailers, RaniWrap, Riedler Fahrzeugbau, Sennebogen, STEMA and Summers. It was all revealed from Issue #7 of Farming Simulator Magazine, which was released a few days early over there.
+- 28 October 2024: Issue #7 of Farming Simulator Magazine released, which included the feature previews of Farming Simulator 25.
+- 29 October 2024: 25-second video about Ground Deformation was released.
+- 30 October 2024: Hutan Pantai map trailer was released.
+- 31 October 2024: Development of Ground Deformation was released.
+- 1 November 2024: New factsheets of the game were released. There are included HOLMER Terra Dos 5-40 self-propelled sugar beet harvester with its HOLMER HR 6 header, Sennebogen 340G telehandler, John Deere S7 combine harvester with its John Deere RDF35 grain header, and INTERNATIONAL Transtar II Eagle truck with Brandt H550 Beavertail low loader.
+- 5 November 2024: Garage trailer of the game was released.
+- 6 November 2024: Zielonka map trailer was released.
+- 7 November 2024: More information about GPS Steering and AI Workers was released.
+- 8 November 2024:
+- More information about Hutan Pantai, the East Asian map for FS25 was released, alongside with a interview with Horia Serban.
+- Final factsheets of the game were released. There are included Elmer's Manufacturing Super 7 weeder, INTERNATIONAL CV Series cargo truck, Case IH Steiger 715 Quadtrac tractor with J&M X-Tended Reach 1112 auger wagon, and Massey Ferguson MF 9S tractor with Samson Agro PG II 28 Genesis.
+- Early access version released.
+- Farming Simulator 25 release schedule showed.
+- 10 November 2024: More information about baby animals and dynamic pastures was released.
+- 11 November 2024:
+- Information about new production chains and selling points was released.
+- Bonus factsheets were released on monday at the same date (Nov. 11). There are included CLAAS LEXION 6900 combine harvester with its CLAAS CONVIO FLEX 1080 grain header, John Deere 3650 tractor with Great Plains SOLID STAND 1500 seeder (they did it once again), MZURI PRO-TIL 4T Xzact planter and DEUTZ-FAHR AgroStar 8.31 tractor, AGROMASZ GRIZZLY X4 cultivator and STEYR Absolut CVT tractor, and Grégoire GL grape/olive harvester.
+- Benni and Kermit show off Farming Simulator 25 on Youtube/Twitch livestream and talk to developers about creating the game.
+- 12 November 2024: Farming Simulator 25 released.
+
+After the release of the game, the game being expanded with DLCs and updates.
+- 27 November 2024: Update 1.3.0.0 (Patch 1.3) released with multiple bugfixes and changes.
+- 12 December 2024: Update 1.4.0.0 (Patch 1.4) released with multiple bugfixes and changes.
+- 28 January 2025: Update 1.5.0.0 (Patch 1.5) released with multiple bugfixes and changes.
+- 29 January 2025: Update 1.5.0.1 Hotfix released with fixes.
+- Q1 2025:
+- 20 February 2025: Patch 1.6 and Content Update #1 released.
+- 26 February 2025: Silverrun Forest map released for free.
+- 5 March 2025: HORSCH AgroVation map released for free.
+- 11 March 2025: NEXAT Pack released.
+- Q2 2025:
+- 10 April 2025: Patch 1.7 released.
+- 8 May 2025: Patch 1.8 released with new machines.
+- Also released: Precision Farming DLC released.
+- 27 May 2025: Patch 1.9 and Content Update #2 released.
+- 3 June 2025: Plains & Prairies Pack released.
+- 5 July 2025: Lindner Geotrac 134 ep tractor mod dedicated to FarmCon 25 released during the event.
+- 8 July 2025: Patch 1.10 released.
+- Q3 2025:
+- '12 August 2025: Free Straw Harvest Pack by Creative Mesh released.
+- 2 September 2025: Patch 1.11 and Content Update #3 released.
+- 9 September 2025: Mercedes-Benz Trucks Pack released.
+- Q4 2025:
+- 7 October 2025: Patch 1.13 released.
+- 28 October 2025: Patch 1.14 released.
+- 4 November 2025: Highlands Fishing Expansion released.
+- 18 November 2025: Year 2 Season Pass announced, and JCB WFT released.
+- 2 December 2025: Patch 1.15 and Content Update #4 released.
+- Q1 2026:
+- 3 February 2026: Patch 1.16 released.
+- 17 March 2026: Patch 1.17 and Content Update #5 released.
+- 24 March 2026: Vredo Pack.
+- Q2 2026:
+- 14 April 2026: Patch 1.18 released.
+- 27 May 2026: Patch 1.19 and Content Update #6 released.
+- 23 June 2026: Patch 1.20 released.
+- 25 June 2026: Emergency Pack released.
+- 30 June 2026: SKY Agriculture Pack released.
+- Q3 2026:
+- 28 July 2026: Patch 1.21 released.
+- 8 September 2026: Pumps n'Hoses Pack and Patch 1.23 released.
+- 29 September 2026: Patch 1.24 and Content Update #7 released.
+- 20 October 2026: Patch 1.25 released.
+- 27 October 2026: Beans & Alpacas Expansion released.
+- 8 December 2026: Patch 1.26 and Content Update #8 released.
+
+Mods are also being released on GIANTS official ModHub:
+- 12 November 2024 (release): Kuhn DC 401, Kuhn GMD 4411, Kuhn GF 8712, Kuhn MergeMaxx 950, Nordsten NS 3030, Kuhn HR 4040 + VENTA 4030, John Deere 1775NT, John Deere 7810, AGCO Allis Series 9700
+- 26 November 2024: Kverneland Qualidisc Pro 6001T, John Deere XUV865M, John Deere 4755, John Deere T560 Pack, AGCO IDEAL Pack
+- 27 November 2024 (v1.3 release): Unlimited Color Configurator
+- 10 December 2024: Poettinger Impress 3190 VC Pro, Vicon FastBale, Schwarzmüller Timber Trailer Semi, FarmCon 24 - Fendt Pack
+- 24 December 2024: Hawe ULW 4000, Agrio Mamut XL, BEDNAR COMBO SYSTEM CS 5000, Horsch Pronto Pack, Deutz-Fahr Series 6 TTV, CLAAS AXION 960-920, CLAAS AXION 960-930 TERRA TRAC
+- 7 January 2025: Kuhn GA 15131, Rigitrac SKH 150, Lindner Unitrac Pack
+- 21 January 2025: CLAAS ROLLANT 455 RC UNIWRAP, Väderstad Rapid A800S, Horsch Transformer 12 VF, Landini Serie 7 Robo-Six, Massey Ferguson Series 8S, CLAAS AXION 870-800, Grimme Rexor 6300 Platinum
+- 28 January 2025 (v1.5 release): Horsch Joker 8 RT
+- 4 February 2025: Kuhn SLC 141, Unia Apollo 16 Premium, Reiter RESPIRO R9 profi, CLAAS Liner 4900, Dalbo MegaRoll 2430, Farmet FALCON 6 Pro Fert+, Kubota M7, Valtra Valmet Series 8750, Valtra N Series, CLAAS XERION 5000-4500
+- 19 February 2025: CLAAS Arion 660, CLAAS TRION 750-720 Pack, Demco Series 2200, Horsch Cura 24 ST, Kröger MUK 303, Valtra Q Series, Vervaet Hydro Trike 5x5
+- 26 February 2025: Silverrun Forest, Volvo Pack, Komatsu 911.5 X3M (2011), Schwarzmuller Low Loader 3A
+- 5 March 2025: Kongskilde Mower Pack, LodeKing Distinction Super-B, Mack Pinnacle 6x4, CLAAS TORION 956 SINUS, CLAAS TORION 1914, CLAAS SCORPION 1033, Massey Ferguson Series 6S, HORSCH AgroVation Pack
+- 26 March 2025: Vermeer BPX 9010, Köckerling Vector 5.70, CNH Square Balers Pack, Agrio Gigant, McCormick X7 VT-Drive, Kotschenreuther K300r, Volvo F16 Globetrotter
+- 9 April 2025: Kverneland Ecomat, New Holland CR10.90 Pack, Oxbo 6030
+- 23 April 2025: Heizomat HM 8-400 KLC, Salek Winea 57 HTD Excellent, CLAAS XERION SADDLE TRAC Pack
+
+## System Requirements
+| | Minimum | Recommended
+| OS | Windows 10 64-bit | Windows 10 64-bit
+| Processor | Intel Core i5-6400, AMD Ryzen 5 1400 or better | Intel Core i7-10700, AMD Ryzen 5 1500X or better
+| GPU | Nvidia GeForce GTX 1050Ti, AMD Radeon RX 470 graphics card or better (min 3GB VRAM, DX12 support) | Nvidia GeForce RTX 2070, AMD Radeon RX 5700 XT, Intel Arc A750 graphics card or better (min 8GB VRAM, DX12 support)
+| DirectX | Version 12 | Version 12
+| HD Space | 45 GB | 45 GB
+| RAM | 8 GB | 12 GB
+| | Minimum | Recommended
+| OS | MacOS 11.3 or newer | MacOS 11.3 or newer
+| Processor | Intel Core i5-6400, Apple M1, or better | Apple M1 Pro or better
+| GPU | AMD Radeon RX 470 or Apple M1 or better (min. 3 GB VRAM, DX12 support) | Apple M1 Pro or better
+| HD Space | 50 GB | 50 GB
+| RAM | 8 GB | 16 GB
+
+## DLC
+- Farming Simulator 25 - MacDon Pack: the pre-order bonus that introduced swathing and added new MacDon M1240 self-propelled windrower (swather), alongside with FD140 FlexDraper® and D 140 XL swathing draper headers, R216 SP disc grass ripper, and PW8 combine harvester pickup header.
+- Farming Simulator 25 - New Holland CR11 Gold Edition: bonus that added New Holland CR11 Gold Edition combine harvester with its own New Holland FD250 FlexDraper® Gold Edition grain header.
+- Farming Simulator 25 - Year 1 Season Pass: includes 3 packs and expansion, all DLCs were released in 2025.
+- Farming Simulator 25 - NEXAT Pack: first Year 1 Season Pass pack that adds NEXAT all-in-one system and addons for it to do all basic farming operations with one machine on March 11th, 2025.
+- Farming Simulator 25 - Plains & Prairies Pack: second Year 1 Season Pass pack that adds american farming machines, welcoming Ford on June 3rd, 2025.
+- Farming Simulator 25 - Straw Harvest Pack: added new machines by KRONE and Bressel und Lade and introduces pellet production on August 12th, 2025.
+- Farming Simulator 25 - Mercedes-Benz Trucks Pack: third Year 1 Season Pass pack that adds new Mercedes-Benz machines, alongside the Heizotruck that looks like Arocs and equipment for Meiller's TECTRUM that installed on Arocs and Actros as separate variants on September 9th, 2025.
+- Farming Simulator 25 - Highlands Fishing Expansion: the Year 1 Season Pass expansion that adds new map: Kinlaig (Scottish map), alongside with a fishing, highland cattle, onions, and new machines and brands on November 4th, 2025.
+- Farming Simulator 25 - Year 2 Season Pass: includes one bonus, 2 packs and one expansion.
+- Farming Simulator 25 - JCB - WFT: added JCB World's Fastest Tractor with 243 km/h max speed on November 18th, 2025.
+- Farming Simulator 25 - Vredo Pack: first Year 2 Season Pass pack that added overseeding seeders and slurry spreading equipment by Vredo, alongside wild boars that can cause crop damage also on March 24th, 2026.
+- Farming Simulator 25 - Emergency Pack: added new machines by Schlingmann and Lizard with firefighting and other emergency missions.
+- Farming Simulator 25 - SKY Agriculture Pack: second Year 2 Season Pass pack that added new equipment by SKY Agriculture that feature enhanced physics also on June 30th, 2026.
+- Farming Simulator 25 - Pumps n'Hoses Pack: adds umbilical system, manure separation and configurable biogas plants on September 2026.
+- Farming Simulator 25 - Beans & Alpacas Expansion: the Year 2 Season Pass expansion that adds new map: Catuai (Brazilian map), alongside with coffee, alpacas, brahman cows and new machines that mostly focused on coffee and sugarcane on October 27th, 2026.
+
+## Collector's Edition
+
+The collector's edition includes:
+- Collector's box
+- GIANTS USB Ignition Lock
+- Farming Simulator 25 PC game + MacDon Pack
+- Farming Simulator 16-Bit Retro Edition + Soundtrack CD by Chris Hülsbeck
+- GIANTS Software/Farming Simulator Key Chain
+- 3x A2 Posters
+- Modding Tutorials v6.0
+- 32x Brand Stickers
+- New Holland CR11 Gold Edition
+
+## Media
+
+For more media, head to Farming Simulator 25/Media article.
+
+### Official Videos
+
+Load video
+
+YouTube
+
+YouTube might collect personal data. Privacy Policy
+
+Load video
+
+YouTube
+
+YouTube might collect personal data. Privacy Policy
+
+Load video
+
+YouTube
+
+YouTube might collect personal data. Privacy Policy
+
+Load video
+
+YouTube
+
+YouTube might collect personal data. Privacy Policy
+
+Load video
+
+YouTube
+
+YouTube might collect personal data. Privacy Policy
+
+Load video
+
+YouTube
+
+YouTube might collect personal data. Privacy Policy
+
+Load video
+
+YouTube
+
+YouTube might collect personal data. Privacy Policy
+
+Load video
+
+YouTube
+
+YouTube might collect personal data. Privacy Policy
+
+Load video
+
+YouTube
+
+YouTube might collect personal data. Privacy Policy
+
+Load video
+
+YouTube
+
+YouTube might collect personal data. Privacy Policy
+
+Load video
+
+YouTube
+
+YouTube might collect personal data. Privacy Policy
+
+Load video
+
+YouTube
+
+YouTube might collect personal data. Privacy Policy
+
+Load video
+
+YouTube
+
+YouTube might collect personal data. Privacy Policy
+
+Load video
+
+YouTube
+
+YouTube might collect personal data. Privacy Policy
+
+Load video
+
+YouTube
+
+YouTube might collect personal data. Privacy Policy
+
+### In 25 seconds
+
+Load video
+
+YouTube
+
+YouTube might collect personal data. Privacy Policy
+
+Load video
+
+YouTube
+
+YouTube might collect personal data. Privacy Policy
+
+Load video
+
+YouTube
+
+YouTube might collect personal data. Privacy Policy
+
+Load video
+
+YouTube
+
+YouTube might collect personal data. Privacy Policy
+
+Load video
+
+YouTube
+
+YouTube might collect personal data. Privacy Policy
+
+Load video
+
+YouTube
+
+YouTube might collect personal data. Privacy Policy
+
+Load video
+
+YouTube
+
+YouTube might collect personal data. Privacy Policy
+
+Load video
+
+YouTube
+
+YouTube might collect personal data. Privacy Policy
+
+Load video
+
+YouTube
+
+YouTube might collect personal data. Privacy Policy
+
+Load video
+
+YouTube
+
+YouTube might collect personal data. Privacy Policy
+
+### FarmCon 24 Presentations
+
+Load video
+
+YouTube
+
+YouTube might collect personal data. Privacy Policy
+
+Load video
+
+YouTube
+
+YouTube might collect personal data. Privacy Policy
+
+Load video
+
+YouTube
+
+YouTube might collect personal data. Privacy Policy
+
+Load video
+
+YouTube
+
+YouTube might collect personal data. Privacy Policy
+
+Load video
+
+YouTube
+
+YouTube might collect personal data. Privacy Policy
+
+### Pre-release screenshots
+
+Collector's Edition of the game
+
+The Year 1 Season Pass
+
+Flooded rice field (footage not taken in-game)
+
+Iseki PRJ8D rice transplanter (footage not taken in-game)
+
+CLAAS XERION 12 confirmed!
+
+GIANTS Engine 10 in job!
+
+Case IH AF11 confirmed!
+
+The new Fendt 700 Vario Gen7 confirmed to game! (Notice that the ground deformation confirmed)
+
+MacDon M1240 cutting grass with MacDon R216 SP grass chopper
+
+CLAAS XERION 12.650 TERRA TRAC cultivating the field with the Bednar SWIFTERDISC XE 18400 MEGA disc harrow
+
+Just a cow sitting on grass in the cow pasture
+
+Rear view of New Holland CR11 Gold Edition combine harvester (Notice that the crop's density and details are also increased)
+
+Side view of New Holland CR11 Gold Edition combine harvester (Notice that the crop's density and details are also increased)
+
+Front view of New Holland CR11 Gold Edition combine harvester (Notice that the crop's density and details are also increased)
+
+Riverbend Springs Water Body
+
+Rice field in Riverbend Springs
+
+Massey Ferguson MF 9S standing on the small port bridge
+
+Port of Riverbend Springs
+
+Little Creek of Riverbend Springs map
+
+Little Stream of Riverbend Springs map
+
+One of the new factories
+
+Paper Mill at the river
+
+"Quill & Co. Paper Works" paper mill at the river
+
+Riverbend Springs old grain elevator (outside view 1)
+
+Riverbend Springs old grain elevator (outside view 2)
+
+Riverbend Springs old grain elevator (inside view)
+
+Making Memories at Sunset Sunflower Farm
+
+Riverbend Springs forest
+
+Riverbend Springs building
+
+Riverbend Springs Railroad Silo
+
+"Crossing Point Ropes" ropes factory (see the Kubota R640 self-propelled front loader)
+
+"Morrison Cement" cement plant (see the John Deere 3650 tractor with the Farmtech EDK 650 trailer)
+
+Riverbend Springs dairy
+
+Riverbend Springs spinach field
+
+Farmer running back to Massey Ferguson MF 9S tractor due to rain
+
+Farmer running back to Massey Ferguson MF 9S tractor due to rain
+
+John Deere 9R Series tractor driving in the rainy weather
+
+Rain on Riverbend Springs port
+
+Twister runs on the wheat field
+
+Twister on one of the Riverbend Springs streets
+
+Twister on the road, there's a spinach field on it
+
+Case IH Magnum AFS Connect Series tractor on the road (see twister on the background)
+
+Wheat field after twister in the hail
+
+One of the Riverbend Springs areas in the hail
+
+The destroyed spinach field after twister
+
+Sunrise
+
+Riverbend Springs farm at sunrise
+
+Destroyed forest
+
+Sunrise as seen from wheat field
+
+Sunrise as seen from sunflower field
+
+Hutan Pantai at night
+
+Massey Ferguson MF 8570 combine harvester
+
+Harvesting rice with Iseki HJ6130 rice harvester
+
+Hutan Pantai lake area
+
+Hutan Pantai port
+
+One of Hutan Pantai streets
+
+Hutan Pantai uphill
+
+### New crops
+
+Seeding spinach with a AGROMASZ AQUILA DRIVE 400 seeder
+
+Harvesting spinach with special harvester
+
+Oxbo MKB-4TR, spinach harvester of the game
+
+Another view of the Oxbo MKB-4TR
+
+Unloading spinach to the Krampe SKS 30/1050 semi-trailer which attached to the Volvo FH16 truck (View 1)
+
+Unloading spinach to the Krampe SKS 30/1050 semi-trailer which attached to the Volvo FH16 truck (View 2)
+
+Unloading spinach to the Krampe SKS 30/1050 semi-trailer which attached to the Volvo FH16 truck (View 3)
+
+Peas field
+
+John Deere 3650 tractor seeding peas with Great Plains SOLID STAND 1500 seeder - front view
+
+John Deere 3650 tractor seeding peas with Great Plains SOLID STAND 1500 seeder - rear view
+
+Peas fields
+
+Peas field
+
+Oxbo EPD540E pea harvester - above view
+
+Oxbo EPD540E pea harvester
+
+Oxbo EPD540E unloading peas to Brantner DD 24073/2 XXL trailer, which is attached to Fendt 700 Vario tractor - front view
+
+Oxbo EPD540E unloading peas to Brantner DD 24073/2 XXL trailer, which is attached to Fendt 700 Vario tractor - rear view
+
+Green beans field
+
+Oxbo BP2140E, main green bean harvester of the game
+
+Unloading green beans to the trailer
+
+Oxbo BP2140E green bean harvester
+
+Oxbo BP2140E green bean harvester
+
+Oxbo BP2140E green bean harvester
+
+Oxbo BP2140E green bean harvester
+
+Oxbo BP2140E green bean harvester
+
+Oxbo BP2140E green bean harvester
+
+Unloading green beans to the trailer
+
+Rice Field in build mode (see its updated interface)
+
+Rice Field in build mode (see its updated interface)
+
+Rice Field in build mode (see its updated interface)
+
+Rice Saplings Greenhouse, where you can grow rice saplings for yourself (inside view)
+
+Rice Saplings Greenhouse, where you can grow rice saplings for yourself (outside view 1)
+
+Rice Saplings Greenhouse, where you can grow rice saplings for yourself (outside view 3)
+
+Planting rice with Iseki PRJ8D rice transplanter
+
+Harvesting rice with Iseki HJ6130 rice harvester
+
+Rice Field
+
+Fertilizing field with BREDAL K105 fertilizer spreader
+
+Seeding long grain rice with Unia FENIX 3000/4 seeder
+
+Managing Rice Field
+
+Flooding Long Grain Rice Field (with player)
+
+Flooding Long Grain Rice Field (without player)
+
+Harvesting long grain rice with John Deere S7 combine harvester (rear view)
+
+Harvesting long grain rice with John Deere S7 combine harvester (front view)
+
+### Crops growth state
+
+Spinach growth state in April
+
+Spinach growth state in May
+
+Spinach ready to harvest in June
+
+Harvested Spinach
+
+Spinach grows again in July
+
+Spinach growth state in August (regrow)
+
+Spinach ready to harvest again in September
+
+Withered (dead) spinach
+
+Peas growing in April
+
+Peas growing in June
+
+Peas growing in July
+
+Peas ready to harvest in August
+
+Harvested peas
+
+Withered (dead) peas
+
+Green Beans Growth Stage 1
+
+Green Beans Growth Stage 2
+
+Green Beans Growth Stage 3
+
+Green Beans Growth Stage 4 - Ready to Harvest
+
+Harvested green beans
+
+Withered green beans
+
+Rice growth stage - 1
+
+Rice growth stage - 2
+
+Rice growth stage - 3
+
+Rice ready to harvest
+
+Harvested rice
+
+Withered (dead) rice
+
+Long Grain Rice growth stage - 1
+
+Long Grain Rice growth stage - 2
+
+Long Grain Rice growth stage - 3
+
+Long Grain Rice ready to harvest
+
+Harvested long grain rice
+
+Withered (dead) long grain rice
+
+### New animals
+
+Water Buffalo
+
+Water Buffalo
+
+Water Buffalos
+
+Mozarella, one of the products from water buffalos
+
+Buffalo Milk, one of the products from water buffalos
+
+Water Buffalos in their pasture
+
+Water Buffalo with its babies
+
+Water Buffalo babies
+
+Water Buffalo babies
+
+### Fact Sheets
+
+Valtra S Series tractor and Brantner TR 34090/2 PT+ tipper (introduction)
+
+Valtra S Series tractor and Brantner TR 34090/2 PT+ tipper (information)
+
+Merlo MF44.9CS-170-CVTRONIC telehandler (introduction)
+
+Merlo MF44.9CS-170-CVTRONIC telehandler (information)
+
+Oxbo MKB-4TR spinach harvester (introduction)
+
+Oxbo MKB-4TR spinach harvester (information)
+
+Iseki TJW tractor and Farmtech EDK 650 tipper (introduction)
+
+Iseki TJW tractor and Farmtech EDK 650 tipper (information)
+
+Case IH AF11 combine harvester with its Case IH 4418 N corn header (introduction)
+
+Case IH AF11 combine harvester with its Case IH 4418 N corn header (information)
+
+MacDon M1240 swather with its MacDon D 140 XL header (introduction)
+
+MacDon M1240 swather with its MacDon D 140 XL header (information)
+
+Agrifac Condor Endurance II self-propelled sprayer (introduction)
+
+Agrifac Condor Endurance II self-propelled sprayer (information)
+
+John Deere 3650 tractor with Great Plains SOLID STAND 1500 seeder (introduction)
+
+John Deere 3650 tractor with Great Plains SOLID STAND 1500 seeder (information)
+
+Fendt 700 Vario tractor with Bednar Omega OO 6000 FL direct seeder
+
+DEUTZ-FAHR 6C RVShift tractor with KRONE VariPack V 190 XC Plus round baler
+
+JCB 435S wheel loader
+
+AGCO White 8010 Series tractor with Anderson Group MERGEPRO 915 windrower
+
+Oxbo BP2140e green bean harvester
+
+ANNABURGER HTS 22B.79 trailer with ANNABURGER AW 22.17 grain bunker
+
+CLAAS EVION 450 with CLAAS VARIO 620 grain header
+
+Dalbo Powerchain 800 disc harrow
+
+John Deere C441R round baler with wrapper
+
+Iseki HJ6130 rice harvester and Lizard Dragon transport truck
+
+Novag T-Force Plus 950 seeder
+
+Iseki PRJ8D rice transplanter
+
+John Deere 9RX Series tractor with Bednar SWIFTERDISC XE 18400 MEGA disc harrow
+
+Manitou MLT 841-145 PS+ telehandler
+
+Oxbo EPD540e pea harvester
+
+SILOKING TrailedLine 4.0 System 1000+ forage wagon
+
+Agrifac LightTraxx self-propelled sugar beet harvester
+
+AMITYTECH 2720 Harvester Scrub trailer sugar beet harvester with AMITYTECH Crop Chaser 1000 auger wagon
+
+Massey Ferguson MF 8570 combine harvester with its header
+
+Köckerling Ultima 800 direct seeder
+
+CLAAS XERION 12 tractor
+
+Riedler Fahrzeugbau FH16 RUL-HKR tree transport truck and Riedler Fahrzeugbau RUH327 log transport trailer
+
+Grimme MATRIX 1800 planter
+
+Samasz XT 390 disc mower and Same Virtus 135 RVShift tractor
+
+CLAAS JAGUAR 990 TERRA TRAC forage harvester with its CLAAS ORBIS 900 corn header
+
+New Holland T7 LWB PLMI tractor with Väderstad Rexius 1230 roller
+
+Case IH Puma AFS Connect tractor with Case IH RB 456 HD Pro round baler
+
+Aprilia RX 125 motorcycle
+
+APE 50 3-wheeler car
+
+### Behind the scenes
+
+### New features screenshots and videos on social accounts
+
+#### Videos
+
+Load video
+
+YouTube
+
+YouTube might collect personal data. Privacy Policy
+
+#### Images
+
+Dynamic Weather Effects
+
+Small Farmer's Kiosk
+
+Rice and Long Grain Rice
+
+## Trivia
+
+### Facts
+- Farming Simulator 25 released on November 12, 2024. On same date, back in 2020, the Alpine Farming DLC for Farming Simulator 19 released, 4 years ago before Farming Simulator 25 release, and more years ago at same date, back in 2013, the Väderstad DLC for Farming Simulator 13 released, 11 years ago before Farming Simulator 25 release.
+- This is the first Farming Simulator game which is not available for PlayStation 4 and XBox One consoles, since PlayStation 5 and XBox Series X/S replaced them.
+- Like with Farming Simulator 22, in different regions of Farming Simulator website appears different tractor:
+- Case IH Steiger Series (US) - Argentina, Australia, Brazil, Canada, Chile, United States
+- Case IH Steiger Series (EU) - Belgium, France, The Netherlands
+- CLAAS XERION 12 - Austria, Czech Republic, Germany, Spain, Ireland, Italy, Hungary, Romania, Slovakia, Switzerland, Poland, United Kingdom
+- Valtra S Series - Denmark, Croatia, Norway, Portugal, Slovenia, South Africa, Serbia, Finland, Sweden, Russia, Ukraine
+- Massey Ferguson MF 9S - Japan
+- In Farming Simulator 25 announcement blog, GIANTS made the unique format for their blog, like for Farming Simulator Kids release blog. Same formatting was made with FS25 release blog.
+- GIANTS were making unique videos for Farming Simulator 25 with a new features preview in 25 seconds. Playlist with them called "Farming Simulator 25 in 25 seconds".
+
+### Pre-release facts
+- The Collector's Edition of Farming Simulator 25 was available at both GameStop and Best Buy online in the US region.
+- Long Grain Rice appears in cinematic trailer before official reveal on FarmCon 24 (where New Holland CR11 combine harvester harvests it in-game) - the John Deere S7 combine harvester worked on the long grain rice field and unloaded it to the J&M Grain Cart, which was attached to the John Deere 9R Series.
+- There are two release dates mentioned in the blog post about twisters and hail: one - An August summer night, local farmers and residents are encouraged to take general precautions., which refers to the blog's release date, 22 August 2024, and We’ll be revisiting Riverbend Springs in November to see how the weather has impacted the local farming community. Maybe you want to visit yourself and ask the locals some questions., which refers to the Farming Simulator 25's release date, the 12 November 2024.
+
+### Maps
+- This is for the first time when Farming Simulator game series includes map inspired by East Asian environment.
+
+### Crops
+- This is for the first time when two unrevealed new crops - peas and green beans were leaked before the official reveal by GIANTS Software. That's why two unrevealed crop icons were under the questions on Brantner TR 34090/2 PT+, Farmtech EDK 650 and Great Plains SOLID STAND 1500 factsheets.
+- 2 unannounced crops, one are peas and another one are green beans, appeared on FS25 crop calendar of Farming Simulator 25 Collector's Edition.
+- Peas were officially confirmed in Farming Simulator 25 at Gamescom 2024 exclusive gameplay. One of the field has peas planted.
+- The Oxbo EPD540E pea harvester appears on the title image of FS25 Fact Sheet collection.
+- Peas and Green Beans grow on fields number 44 (peas) and 64 (green beans) of Riverbend Springs map. Also, it was revealed that peas can be planted with a seeder.
+
+### Brands
+- With the release of Farming Simulator 25, six brand logos were updated on Farming Simulator website: Case IH, DEUTZ-FAHR, Farmtech, Massey Ferguson, New Holland and Zunhammer. Valtra was updated too, but its logo was updated since update 1.7.1 release in Farming Simulator 22.
+
+### Shop
+- In this game, vehicles and equipment got separate shop categories:
+- "Beet Technology": Ropa Tiger 6S, HOLMER Terra Dos 5-40, AMITYTECH 2720 Harvester Scrub trailed beet harvester, AMITYTECH 3750 Defoliator haulm topper, and Agrifac LightTraxx are in "Beet Harvesters" category, and Ropa Maus 5 is in "Beet Loading" category.
+- "Crop Technology" categories were renamed to "Crop Harvesters" (e.g. "Grape Harvesters", "Pea Harvesters").
+- "Forest Machinery" vehicles got their separate categories - "Forwarders", and tree harvesters are in "Harvesters" category alongside with all forage harvesters.
+- "Animals" category with self-propelled TMR mixers renamed to "Forage Mixers".
+- With a confirmation of motorcycles, "Cars" category is now known as "Cars and Bikes".
+- Semi-Trailers, which were in "Trailers" category in previous games, moved to separate "Semi Trailers" category.
+- "Headers" category is now for forage harvester headers. "Grain Headers" is a separate category for combine harvesters' headers.
+- In Farming Simulator 22's "Beet Technology" category, there were Ropa harvester headers and sugar beet haulm toppers and trailed harvesters. Haulm Toppers and Trailed Harvesters got separate "Beet Harvesters" category, and Ropa headers got separate "Beet Harvester Headers" category. Same goes with cotton, sugarcane, vegetable and grape machines.
+- Extra Seed Tanks got separate category "Seed Tanks".
+- All Slurry tools have their separate categories: Slurry Spreaders are in "Slurry Tankers" category, Slurry Distributors are in "Slurry Tools" category, and Slurry Transport Tanks with Kotte FRC 65 slurry container are in "Slurry Transport" category.
+- Round Balers and Square Balers got their separate categories.
+- Equipment from "Animals" category got separate categories: Water and Milk Tanks are in "Barrels" category, TMR Mixers are in "Forage Mixers" category, and straw blowers are in their own category. Same goes with machines from "Forest Equipment" category - tree planters, winches and wood transporters are in their own categories.
+
+### Vehicles and equipment
+- Both New Holland CR11 and Massey Ferguson MF 9S were shown at Agritechnica feature video in Farming Simulator 22 game style, which was a sign that these machines may appear either as a mod, as a free update/DLC, or in the future game. Massey Ferguson MF 9S was shown at Agritechnica gameplay of Farming Simulator 22, but, it was not later featured in the game, however, it made its debut in Farming Simulator 25, alongside with a New Holland CR11 harvester.
+- Novag was confirmed to be featured in Farming Simulator 25 to NPLAY upon request: the Novag T-Force Plus 950 direct seed drill with a 9 meter working width available as a part of base game.
+- Dammann was also confirmed to be featured in FS25 as they told it to NPLAY, but it did not make its appearance in base game release. The Dammann brand added later in NEXAT Pack with Dammann SFP22056 - PROFI-CLASS sprayer, and it was later expanded in Highlands Fishing Expansion with Dammann Profi-Class Tridem trailed sprayer and Dammann DT 2800H S5 self-propelled one.
+- This is another game that features brand that did not appear in previous games before it: HOLMER, Great Plains and Same were not featured in Farming Simulator 22, but they finally return Farming Simulator 25.
+- SAME also was not included in Farming Simulator 19.
+- This is for the second time where American trucks appear as a licensed - INTERNATIONAL is featured in the game as a second licensed American truck manufacturer with INTERNATIONAL Transtar II Eagle truck, alongside with an INTERNATIONAL CV Series cargo truck and INTERNATIONAL Series 200 pickup.
+
+### Game mechanics
+- This is for the first time when ferries were introduced in the game: to cross the river of the American Riverbend Springs map, you need either find the bridge, or use the ferry for it.
+- Animal pens are totally revamped on Riverbend Springs map: cow pasture and sheep pen looks different than in FS22.
+
+### Extra trivia
+- This is a third game which was included in the Farming Simulator Magazine issues. There are other games, game updates and DLCs appear on the covers of Farming Simulator Magazines:
+- Issue #1 - Farming Simulator 23
+- Issue #2 - FS22 Update 1.10.0.0: arena and bale stacking modes
+- Issue #3 - Farming Simulator 22 - Premium Expansion
+- Issue #4 - Farming Simulator 22 - Case IH Farmall Anniversary Pack
+- Issue #5 - Farming Simulator Kids
+- Issue #6 - Farming Simulator 25 (footage from cinematic trailer)
+- Issue #7 - Farming Simulator 25 (cover)
+- Celebrating Farming Simulator 25's release, new contest was started by GIANTS Software, "Farming Simulator 25 Screenshot Contest", which takes time period from 13 November 2024 to 20 November 2024.
+- Farming Simulator 25 received 2 million (2,000,000) sales since 19 November 2024, 1 week later after the release.
+- Because tutorials being posted on Farming Simulator Academy, Farming Simulator 25 is a second game which has no tutorials menu.
+- Farming Simulator 25 received 3 million (3,000,000) sales sice 6 February 2025. Celebrating this, GIANTS Software released accolades trailer video.
+- On 12 November 2025, GIANTS asked a question to community how many hours they spent in FS25, dedicated to Farming Simulator 25's 1 Year Anniversary.
+
+## External links
+- Official game page - PC
+- Steam Store page
+- Epic Games Store page
+
+## References
+- ↑ MacDon Pack, 12 November 2024
+- ↑ New Holland CR11 Gold Edition, 12 November 2024
+- ↑ Farming Simulator 16bit Edition, 12 November 2024
+- ↑ Year 1 Season Pass, 12 November 2024
+- ↑ Get Your (Ignition) Keys for Farming Simulator 25!, 25 July 2024
+- ↑ Farming Simulator 25 Now Available on PC & Consoles - Launch Trailer!, 12 November 2024
+- ↑ Preview: Riverbend Springs, 2 August 2024
+- ↑ Hutan Pantai - First Look at New East-Asian Map, 26 September 2024
+- ↑ Preview & Interview: Hutan Pantai, 8 November 2024
+- ↑ Preview - New Crop: Rice & Long Grain Rice, 3 October 2024
+- ↑ Preview - New Crop: Spinach, 9 August 2024
+- ↑ Preview - New Crop: Peas, 12 September 2024
+- ↑ Preview - New Crop: Green Beans, 19 September 2024
+- ↑ Weather Change: Twisters & Hail With a Chance of Fog (Preview), 22 August 2024
+- ↑ Preview: Water Buffalos + Interview with our Lead Character Artist, 3 September 2024
+- ↑ Goats!, 10 October 2024
+- ↑ Cutest Preview & Interview: Baby Animals, Variety & Dynamic Pastures, 10 November 2024
+- ↑ Preview - Constructions, Town Projects, Collectibles, 17 October 2024
+- ↑ Talking to the townsfolk..., 21 October 2024
+- ↑ Preview: Hand Tools & Bale Wrap Consumables, 24 October 2024
+- ↑ Preview & Engine Interview: Ground Deformation, 31 October 2024
+- ↑ Preview: Steering Assist (GPS) & AI Workers, 7 November 2024
+- ↑ Preview: Farm Shops, Farmer's Markets, Greenhouses & Products, 11 November 2024
+- ↑ Download Patch 1.3 for Farming Simulator 25!, 27 November 2024
+- ↑ Download Patch 1.4 for Farming Simulator 25!, 12 December 2024
+- ↑ Download Patch 1.5 for Farming Simulator 25!, 28 January 2025 (Updated 29 January 2025)
+- ↑ Farming Simulator on YouTube, Recap: Farming Simulator 22 in a Nutshell, 22 May 2024 (see comments)
+- ↑ DjGoHam on Youtube, FARM SIM 25 LEAKED! IT'S REAL!, 14 June 2024
+- ↑ Farming Simulator on YouTube, 🔵🔄️🟢, 19 June 2024
+- ↑ Farming Simulator on YouTube, The Future of Farming Simulator, premiere is going on 25 June 2024
+- ↑ Landwirtschafts-Simulator 25: Mit diesen Neuerungen geht es im November aufs Feld, 22 June 2024
+- ↑ Trailer: waited years for this, but its just lowbudget CGI trying mesmerize us with rice for 2 minutes Ingame graphics and physics are same as FS22, 23 June 2024 (removed later because it was leaked content before GIANTS Software's official announcement)
+- ↑ Farming Simulator on YouTube, Farming Simulator 25: Cinematic Trailer (Announcement), 25 June 2024
+- ↑ DjGoHam Gaming on YouTube, Farm Sim 25 - Q&A with GIANTS Software | Farm Sim Show, 25 June 2024
+- ↑ LS25 Interview #01 - Neue Details zum dynamischen Boden, neues Tiersystem? & Mehr! (German only), 26 June 2024
+- ↑ First Gameplay of Farming Simulator 25 - today!, 3 July 2024
+- ↑ 37.0 37.1 Farming Simulator on YouTube, Farming Simulator 25 - First Gameplay - FarmCon Pre-Show, 3 July 2024
+- ↑ This was FarmCon 24 - Aftermovie, Presentations, Fendt Pack, 11 July 2024
+- ↑ Farming Simulator on X, 12 July 2024
+- ↑ Farming Simulator Magazine - Issue #6 out now!, 23 July 2024
+- ↑ Play Farming Simulator 25 at gamescom!, 24 July 2024
+- ↑ Get Your (Ignition) Keys for Farming Simulator 25!, 25 July 2024
+- ↑ Preview: Riverbend Springs, 2 August 2024
+- ↑ Preview - New Crop: Spinach, 9 August 2024
+- ↑ 🌥️, 13 August 2024
+- ↑ 🚨 Farming Simulator 25 Gameplay Trailer - Gamescom, 21 August 2024
+- ↑ Weather Events & Baby Animals: More Farming Simulator 25 Features Revealed at gamescom, 21 August 2024
+- ↑ 48.0 48.1 Weather Change: Twisters & Hail With a Chance of Fog (Preview), 22 August 2024
+- ↑ Landwirtschafts-Simulator 25: Wir enthüllen exklusiv eine neue Maschine mit Heckhydraulik, 22 August 2024
+- ↑ ついにお米も作れるように！ 大規模農業シム最新作「Farming Simulator 25」が，PS5向けパッケージ版の予約受付を開始 (Japanese only), 23 August 2024
+- ↑ FS25 Q&A with GIANTS Software! | The Farm Sim Show Podcast, 24 August 2024
+- ↑ Farming Simulator 25 - New Screenshots and PEAS confirmed!, 29 August 2024
+- ↑ Farming Simulator 25 - Fact Sheet Collection, 30 August 2024 (updates each friday until FS25 release)
+- ↑ Preview: Water Buffalos + Interview with our Lead Character Artist, 3 September 2024
+- ↑ Farming Simulator on X, 5 September 2024
+- ↑ Spinach in 25 Seconds | Farming Simulator 25, 10 September 2024
+- ↑ Farming Simulator on X, 11 September 2024
+- ↑ Preview - New Crop: Peas, 12 September 2024
+- ↑ (Baby) Water Buffalos in 25 Seconds | Farming Simulator 25, 10 September 2024
+- ↑ Farming Simulator on X, 18 September 2024
+- ↑ Preview - New Crop: Green Beans, 19 September 2024
+- ↑ Farming Simulator on X, 22 September 2024
+- ↑ Rice in 25 Seconds | Farming Simulator 25, 24 September 2024
+- ↑ Farming in Asia - Tokyo Game Show Trailer | FS25, premiered at 26 September 2024
+- ↑ Hutan Pantai - First Look at New East-Asian map, 26 September 2024
+- ↑ 🫛 Peas in 25 Seconds | Farming Simulator 25, 1 October 2024
+- ↑ Preview - New Crop: Rice and Long Grain Rice, 3 October 2024
+- ↑ New Holland CR11 Gold Edition, 7 October 2024
+- ↑ 🐐 Goats in 25 Seconds | FS25, 8 October 2024
+- ↑ Farming Simulator 25 - MacDon Pack Trailer, 9 October 2024
+- ↑ Goats!, 10 October 2024
+- ↑ 👨‍🦳 Grandpa Walter (NPC) in 25 Seconds | Farming Simulator 25, 15 October 2024
+- ↑ 🤷‍♂️ David (NPC) in 25 Seconds | Farming Simulator 25, 16 October 2024
+- ↑ Preview - Constructions, Town Projects, Collectibles, 17 October 2024
+- ↑ Talking to the townsfolk..., 21 October 2024
+- ↑ Farming Simulator 25 - Feature Trailer, 22 October 2024
+- ↑ Farming Simulator 25 - Riverbend Springs Map Trailer, 23 October 2024
+- ↑ Preview: Hand Tools & Bale Wrap Consumables, 24 October 2024
+- ↑ BREAKING NEWS - Dynamic Pastures CONFIRMED for Farming Simulator 25!!!, 27 October 2024
+- ↑ Farming Simulator Magazine - Issue #7 out now!, 28 October 2024
+- ↑ 🚜 Ground Deformation in 25 Seconds | Farming Simulator 25, 29 October 2024
+- ↑ Farming Simulator 25 - Hutan Pantai Map Trailer, 30 October 2024
+- ↑ Preview & Engine Interview: Ground Deformation, 31 October 2024
+- ↑ 🚜 Machines of Farming Simulator 25 - GARAGE TRAILER, 5 November 2024
+- ↑ Farming Simulator 25 - Zielonka Map Trailer, 6 November 2024
+- ↑ Preview: Steering Assist (GPS) & AI Workers, 7 November 2024
+- ↑ Preview & Interview: Hutan Pantai, 8 November 2024
+- ↑ Cutest Preview & Interview: Baby Animals, Variety & Dynamic Pastures, 10 November 2024
+- ↑ Preview: Farm Shops, Farmer's Markets, Greenhouses & Products, 11 November 2024
+- ↑ Farming Simulator 25 Now Available on PC & Consoles - Launch Trailer!, 12 November 2024
+- ↑ Download Patch 1.3 for Farming Simulator 25!, 27 November 2024
+- ↑ Download Patch 1.4 for Farming Simulator 25!, 12 December 2024
+- ↑ Download Patch 1.5 for Farming Simulator 25!, 28 January 2025
+- ↑ Cite error: Invalid <ref> tag; no text was provided for refs named 1.6
+- ↑ Cite error: Invalid <ref> tag; no text was provided for refs named 1.7
+- ↑ Patch 1.8 Available for FS25 - Including new machines!, 8 May 2025
+- ↑ Precision Farming 3.0 now available!, 8 May 2025
+- ↑ Cite error: Invalid <ref> tag; no text was provided for refs named :1.9
+- ↑ Cite error: Invalid <ref> tag; no text was provided for refs named Plains & Prairies
+- ↑ Cite error: Invalid <ref> tag; no text was provided for refs named 1.10
+- ↑ Straw Harvest is back! Free Pack Now Available for FS25, 12 August 2025
+- ↑ Cite error: Invalid <ref> tag; no text was provided for refs named 1.11
+- ↑ Cite error: Invalid <ref> tag; no text was provided for refs named Mercedes
+- ↑ Cite error: Invalid <ref> tag; no text was provided for refs named 1.13
+- ↑ Cite error: Invalid <ref> tag; no text was provided for refs named 1.14
+- ↑ Cite error: Invalid <ref> tag; no text was provided for refs named Fishing
+- ↑ Cite error: Invalid <ref> tag; no text was provided for refs named Y2P
+- ↑ Cite error: Invalid <ref> tag; no text was provided for refs named 1.15
+- ↑ Cite error: Invalid <ref> tag; no text was provided for refs named 1.16
+- ↑ New Machines with Free Content Update #5 - Patch 1.17 included!, 17 March 2026
+- ↑ Vredo Pack: Overseeding & Wild Boar Now Available!, 24 March 2026
+- ↑ Patch 1.18 is now available for FS25!, 14 April 2026
+- ↑ More John Deere: Download Free Content Update #6 + Patch 1.19 for FS25, 27 May 2026
+- ↑ Patch 1.20 for Farming Simulator 25 now available, 23 June 2026
+- ↑ Emergencies in Farming Simulator 25: Free Emergency Pack Now Available!, 25 June 2026
+- ↑ SKY Agriculture Pack Now Available, 30 June 2026
+- ↑ Patch 1.21 for Farming Simulator 25 now available, 28 July 2026
+- ↑ Free Pumps N' Hoses Pack - Now Available for FS25, 8 September 2026
+- ↑ Free Content Update #7 + Patch 1.24 for FS25, 29 September 2026
+- ↑ Free Content Update #8 + Patch 1.26 for FS25, 8 December 2026
+| Farming Simulator Series
+
+| PC - Modern | Farming Simulator 25 (2024) • Farming Simulator 22 (2021) • Farming Simulator 19 (2018) • Farming Simulator 17 (2016) • Farming Simulator 15 (2014)
+
+| PC - Classic | Farming Simulator 13 (2012) • Farming Simulator 11 (2010) • Farming Simulator 09 (2009) • Farming Simulator 08 (2008)
+
+| Mobile | Farming Simulator 26 (2026) • Farming Simulator Kids (2024) • Farming Simulator 23 (2023) • Farming Simulator 20 (2019) • Farming Simulator 18 (2017) • Farming Simulator 16 (2015) • Farming Simulator 14 (2013) • Farming Simulator 12 (2012)
+
+| Nintendo | Farming Simulator 26 (2026, Switch) Farming Simulator Signature Edition (2025, Switch 2) • Farming Simulator 23 (2023, Switch) • Farming Simulator 20 (2019, Switch) • Farming Simulator Nintendo Switch Edition (2017, Switch) • Farming Simulator 18 (2018, 3DS) • Farming Simulator 14 (2013, 3DS) • Farming Simulator 12 (2012, 3DS)
+
+| Meta Quest (VR) | Farming Simulator VR (2025)
+
+| Retro | Farming Simulator 16-bit Edition (2024, SEGA Mega Drive) • Farming Simulator C64 Edition (2018, Commodore 64)
+
+Retrieved from "https://farmingsimulator.wiki.gg/wiki/Farming_Simulator_25?oldid=83779"
+
+Categories:
+- Pages with reference errors
+- Games
+- Farming Simulator 25
+
+Hidden category:
+- Pages using Tabber parser tag

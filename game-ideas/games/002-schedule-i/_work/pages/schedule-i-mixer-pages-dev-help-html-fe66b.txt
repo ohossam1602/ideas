@@ -1,0 +1,50 @@
+ADDRESS: https://schedule-i-mixer.pages.dev/help.html
+READ ON: 2026-12-25
+
+# Help - Schedule I Mix Simulator
+
+# Help & FAQs
+
+## Overview
+
+Welcome to the Schedule I Mix Simulator—your one-stop-shop for simulating high-stakes mixes. This tool lets you experiment with various ingredients and effects to see how they transform your mix, calculate final prices and profit margins, and even reverse-engineer the cheapest chain for your desired outcomes.
+
+## How to Use the Simulator
+
+### Mix Calculator
+- Select a base drug: Choose between Weed, Meth, or Cocaine, each with its own base price.
+- Pick starting effects: Toggle the available effects to form your initial strain.
+- Add ingredients: Click on an ingredient to see a real-time preview of how it transforms your mix. When you’re happy, click Calculate Price to lock in the changes.
+- Chain ingredients: Repeat the process to iteratively evolve your strain. Each ingredient adds to the total cost.
+
+### Reverse Engineer
+- Select your desired final effects: Click on the effects you want your mix to include.
+- Hit Reverse Engineer: The tool will search through potential ingredient chains to find the cheapest ways to reach your target. (Be patient—it might take a few seconds if the degen math gets wild!)
+
+## Transformation Rules
+
+Every ingredient in the simulator follows a set of transformation rules. For example:
+- Cuke: If the mix contains Toxic, Cuke will replace it with Euphoric; if it finds Slippery, it swaps it for Munchies, and so on.
+- Paracetamol: Replace Energizing with Paranoia (if Munchies aren’t present) or add Sneaky, etc.
+
+For full details, check out the code. But trust us—it's a wild ride.
+
+## FAQs
+
+### Q: Why does the search sometimes take a while?
+
+A: We're running millions of possible ingredient combinations under the hood. Certain effects -- such as focused and shrinking -- take very specific combos of ingredient chains and base effects. If the desired effects are hard to reach, the search might run longer. Our loading spinner will let you know it's still working its magic.
+
+### Q: What if I can’t find a solution?
+
+A: It might be that the effects you selected are impossible to reach with the current ingredients, or the search timed out. Try selecting fewer or different effects.
+
+### Q: I’m a degen—can I tweak the rules?
+
+A: Absolutely. The transformation rules and effect multipliers are all in the code. Tinker away and share your custom mix formulas! Send a pull request!
+
+## Troubleshooting
+
+If you experience issues like unresponsive pages or strange results, check your console for errors or try clearing your selections and starting fresh.
+
+And remember, we’re all just some degens trying to simulate drug dealing here—so relax, experiment, and have fun!

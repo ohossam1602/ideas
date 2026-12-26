@@ -1,0 +1,237 @@
+ADDRESS: https://powerwashsimulator.wiki.gg/wiki/Clean_The_Steam_Locomotive
+READ ON: 2026-12-25
+
+# Clean The Steam Locomotive - Official PowerWash Simulator Wiki
+
+From PowerWash Simulator Wiki
+
+Jump to navigation Jump to search
+
+Steam Locomotive
+
+Thumbnail of the Steam Locomotive level.
+
+Job Details
+
+Job Type
+
+Bonus Job
+
+Address
+
+Mauka Aitu Desert
+
+Client
+
+Bertha Jefferson
+Bertha Jefferson
+
+Job Income
+
+Detail Value
+
+$300.00
+
+Completion
+
+$0.00
+
+Total Price
+
+$300.00
+
+"Hello Dirtfinder, I'm the mayor's sister. But don't judge me too harshly, I didn't choose to be! Anyway, whilst he's busying himself with who knows what, I've been exploring the recesses of our vast familial estate (none of which is mine) and came across this curiosity, a steam locomotive out in the back of beyond!
+
+To be honest, I've no idea what it amounts to, but if you can clean it down for me, it might reveal some interesting family history, or something...
+
+Thanks, Bertha"
+
+-Bertha Jefferson
+
+Clean The Steam Locomotive is one of four Bonus Jobs available at the start of the game, with no unlock requirements. The Prime Vista PRO is the only Power Washer that can be used. The job takes place in the Mauka Aitu Desert, and Bertha Jefferson is the client who found the Locomotive on her family's estate.
+
+## Contents
+- 1 Types of Dirt
+- 2 Details
+- 3 Messages
+- 4 Equipment
+- 5 Achievements
+- 6 Trivia
+- 7 Gallery
+- 8 History
+- 9 References
+
+## Types of Dirt
+
+Main article: Dirt
+- Grime
+- Oil
+- Oily Grime
+- Rust
+- Sand
+- Verdigris
+
+## Details
+
+Details
+| Description | Value
+| Bell | $1.25
+| Boiler | $10.00
+| Cab Bell Handle | $1.25
+| Cab Buffers (2) | $2.00
+| Cab Ceiling | $2.50
+| Cab Coupler Hook | $0.75
+| Cab Floor | $2.50
+| Cab Furnace Handle | $0.50
+| Cab Panels (4) | $15.00
+| Cab Roof | $6.25
+| Cab Skirting | $5.00
+| Cab Steps (2) | $4.00
+| Cab Walls (4) | $15.00
+| Coal Car Buffers (4) | $4.00
+| Coal Car Doors (2) | $3.00
+| Coal Car Handles (2) | $1.00
+| Coal Car Hinges (4) | $1.00
+| Coal Car Panels (4) | $20.00
+| Coal Car Platform | $7.50
+| Coal Car Skirtings (2) | $5.00
+| Coal Car Top Hatch | $3.75
+| Coal Car Valve | $1.50
+| Coal Car Wheel Trucks (4) | $12.00
+| Control Desk | $1.25
+| Brake Controller | $1.00
+| Direction Controller | $1.00
+| Speed Controller | $1.00
+| Coal Car Coupler Hooks (2) | $1.50
+| Coupler Ring | $0.50
+| Cow Catcher | $3.75
+| Crossheads (2) | $3.00
+| Front Board | $2.50
+| Furnace | $6.25
+| Furnace Dials (4) | $2.00
+| Furnace Door | $2.00
+| Furnace Hatches (2) | $2.50
+| Furnace Panels (2) | $6.00
+| Furnace Pipes (7) | $3.50
+| Furnace Valve | $1.00
+| Gauges (6) | $3.00
+| Gauge Boxes (2) | $3.00
+| Guides (2) | $4.00
+| Handrail | $2.00
+| Headlamp | $2.00
+| Number Plates (3) | $1.50
+| Side Panels (2) | $5.00
+| Wheel Well Panels (2) | $6.00
+| Coupling Rods (2) | $3.00
+| Crank Rods (8) | $8.00
+| Drive Rods (2) | $3.00
+| Piston Rods (2) | $2.00
+| Run Boards (2) | $12.50
+| Sand Dome | $3.00
+| Signal Lamps (2) | $3.00
+| Smokebox | $6.25
+| Smokebox Door | $2.50
+| Smokebox Door Handles (2) | $1.00
+| Smokestack | $3.75
+| Steam Chests (2) | $5.00
+| Steam Dome | $3.00
+| Steam Exhaust Pipes (2) | $2.00
+| Steam Exhaust Shells (2) | $4.00
+| Driving Wheels (6) | $22.50
+| Wheel Frames (4) | $10.00
+| Front Wheel Trucks (2) | $4.00
+| Trailing Wheel Trucks (2) | $4.00
+| Coal Car Platform Bases (2) | $6.00
+| Coal Car Inner Wall | $1.50
+
+## Messages
+
+Messages
+| When starting to clean Bertha Jefferson Bertha Jefferson; Aren't steam locomotives extraordinary pieces of engineering? Would you like to know more about how they work?; Or would you like some salacious gossip on my brother? I got plenty of that.; Reply 'yes please' for gossip, or stay silent for locomotive facts.
+| At 1 star Bertha Jefferson Bertha Jefferson; In order to work, a steam locomotive needs water and fuel, usually coal, but sometimes even wood or oil.; The fuel is stored in the coal car at the back of this one.
+| At 2 stars Bertha Jefferson Bertha Jefferson; When it's time to go, the locomotive's boiler is filled with water.; The boiler is found in the long cylinder part at the front.; Then, as the drivers pump coal into the furnace, the water is heated to become steam, which powers the pistons and makes the train move forward.
+| At 3 stars Bertha Jefferson Bertha Jefferson; At the front you'll find a cowcatcher, though it's not designed to catch the cows as much as it is to encourage them to exist in a space other than that occupied by the train itself.; And to do so at their earliest convenience.
+| At 4 stars Bertha Jefferson Bertha Jefferson; Looks like you're nearly done, so unfortunately I haven't got time to go into why I think my brother keeps taking nocturnal visits to the National Park.; Maybe next time.
+| At 5 stars Bertha Jefferson Bertha Jefferson; What an extraordinary job you've done, thank you! I had no idea that it would scrub up so beautifully, almost like it's emerged from a time capsule. Also, did you notice that sign? Apparently, my great grandfather did a runner from here in 1885 (with goodness knows what) only to return for the opening of the Muckingham subway station in 1922. The plot thickens...
+
+## Equipment
+
+Equipment
+| Power Washer | Prime Vista PRO
+| Extensions | Short Extension, Long Extension, Extra Long Extension
+| Nozzles and Cleaning Liquids | Soap Nozzle, Turbo Nozzle, Triple Tip Nozzle Metal Cleaner 5L, Wood Cleaner 2L
+| Access | Step Stool x1, Ladder x1
+
+## Achievements
+| File:Specialist Achievement.png | Specialist — 30 Complete a Bonus Job
+
+The Specialist Achievement has been renamed to the Side Hustle Achievement. This is earned after the first Bonus Job is completed.
+
+## Trivia
+- This level's gnome is located in the boarded up door opening of the souvenir shop. This is to the left of the player's starting position.
+- Mayor Jeff Jefferson X is the great-grandfather of Bertha Jefferson and Mayor Jeff Jefferson XIII. Based on Bertha's completion message during this job and Commissioner Barry Onyx's messages during Clean The Subway Platform, a potential timeline can be made:
+- Jeff Jefferson X was the Mayor from 1865-1885. He ran away by rail in 1885.
+- Construction began on the Muckingham subway station in 1920.
+- Jeff Jefferson X returned for the opening of the subway station in 1922. He passed away on the same day as the unveiling, due to the station's sub-standard construction.
+- The Steam Locomotive was the second winner of the first Community Map Request Vote, which was held on the official PowerWash Simulator Discord during July-September 2021. The other options were a Submarine, Double Decker Bus, Viking Longboat, Swamp Hovercraft, Excavator, Cement Truck, or Zamboni.
+- Prior to The Muckingham Files content update, the level did not feature messages throughout the job. The previous overview message stated: "A Powerwash Community Job! This locomotive is in need of more than a steam clean."
+- The Locomotive's design is based off of a mix of various locomotives from the late 1800s.
+- Originally, the developers planned to have the Steam Locomotive inside a hanger. However, they decided that a Wild West theme in the desert would fit better with the design. This led to the creation of the road-side 'Dune Rocket' exhibit.
+- The designers tried to make the names of the Locomotive parts both historically accurate and easy to identify. They hoped players would get some educational value from this.
+- The interior of the Cab was deliberately filled with many small objects to clean, so that players could enjoy the "satisfying combo of dings". This area was meant to be a reward and change of pace from the larger areas to clean on the exterior of the job.
+
+## Gallery
+
+Fully cleaned Steam Locomotive.
+
+'The Dune Rocket' exhibit, in memory of Mayor JJX.
+
+Steam Locomotive gnome.
+
+Specialist/Side Hustle Achievement.
+
+Specialist/Side Hustle Achievement.
+
+Final round of voting on the official Discord.
+
+Planning out the labels for the front of the Locomotive.
+
+Planning the individual subtasks in the interior Cab area.
+
+## History
+- 0.9: Level added as a community-voted Specials job.
+- 1.0: Achievements added.
+- 1.1: Moved from Specials to Bonus Jobs.
+- 1.2: New story added, via messages, to supplement the main story in Career Mode.
+
+## References
+- ↑ New Map Spoilers, Community Map Vote 2 & More! - Dev Log #21 (2021-07-23). Archived from the original on July 25, 2021. Retrieved on October 9, 2023.
+- ↑ 2.0 2.1 Steam Locomotive - Dev Log 55 (2022-05-06). Archived from the original on October 10, 2023. Retrieved on October 9, 2023.
+- ↑ 3.0 3.1 Name that Ding! - Dev Log 58 (2022-06-02). Archived from the original on October 23, 2023. Retrieved on October 23, 2023.
+| Career, Bonus, and Special Jobs
+| Locations
+| Neighbourhood | Clean The Back Garden • Clean The Bungalow • Clean The Detached House
+| Recreation Ground | Clean The Playground • Clean The Skatepark • Clean The Carousel • Clean The Helter Skelter • Clean The Ferris Wheel • Clean The Fortune Teller's Wagon
+| National Park | Clean The Shoe House • Clean The Forest Cottage • Clean The Tree House
+| Town | Clean The Fire Station • Clean The Washroom • Clean The Subway Platform
+| Desert | Clean The Ancient Statue • Clean The Ancient Monument
+| Other | Clean The Mayor's Mansion (Jefferson Avenue) • Clean The Temple (Countryside) • Clean The Lost City Palace (Pacific Ocean)
+| Vehicles
+| Home Garage | Clean The Van • Clean The Dirt Bike • Clean The Golf Cart • Clean The Motorbike and Sidecar • Clean The SUV • Clean The Penny Farthing • Clean The Drill
+| Neighbourhood | Clean The Vintage Car • Clean Grandpa Miller's Car • Clean The Recreation Vehicle
+| Town | Clean The Fire Truck • Clean The Fire Helicopter
+| Airport | Clean The Private Jet • Clean The Monster Truck • Clean The Stunt Plane
+| Other | Clean The Frolic Boat (Jefferson Avenue) • Clean The Fishing Boat (Marina) • Clean The Recreational Vehicle (Again) (Desert)
+| Bonus Jobs
+| Odd Jobs | Clean The Mars Rover • Clean The Gnome Fountain • Clean The Mini Golf Course • Clean The Steam Locomotive
+
+Retrieved from "https://powerwashsimulator.wiki.gg/wiki/Clean_The_Steam_Locomotive?oldid=5168"
+
+Categories:
+- Pages with broken file links
+- Levels
+- Maps
+- Bonus Jobs
+
+Hidden category:
+- Pages with DRUID infoboxes

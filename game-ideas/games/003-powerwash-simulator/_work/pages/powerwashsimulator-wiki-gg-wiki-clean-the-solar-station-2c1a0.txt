@@ -1,0 +1,209 @@
+ADDRESS: https://powerwashsimulator.wiki.gg/wiki/Clean_The_Solar_Station
+READ ON: 2026-12-25
+
+# Clean The Solar Station - Official PowerWash Simulator Wiki
+
+From PowerWash Simulator Wiki
+
+Jump to navigation Jump to search
+
+Solar Station
+
+Thumbnail of the Solar Station level.
+
+Job Details
+
+Job Type
+
+Bonus Job
+
+Address
+
+Mauka Aitu Desert
+
+Client
+
+Thrust Industries
+Thrust Industries
+
+Job Income
+
+Detail Value
+
+$1,000.00
+
+Completion
+
+$0.00
+
+Total Price
+
+$1,000.00
+
+Job Unlock Details
+
+Unlocked At
+
+160 Stars
+
+Helps to Unlock
+
+N/A
+
+"Dirtfinder General, hi! How are you? All good, I hope. Excellent! Same, same.
+
+I'm Anna, Head of Coordinistics at Thrust Industries and I have an exciting opportunity for you. Now, I don't know how much you know about solar energy and, in particular, solar farming? Don't worry, we're not putting cows on the surface of the Sun, nothing like that! No, we utilise the energy from the Sun by trapping it in complex photovoltaic cells that form structures that we call solar panels.
+
+Let me riddle you this: what's good for you, but bad for us? Give up? I'll tell you. Dirt! Lol! We're talking major reductions in efficiency when the cells are obscured, and that's the sitch we currently find ourselves in. Which is where you come in.
+
+You'll be delighted to learn that we've secured funding to get the entire facility cleaned, so don't think you're coming all this way just to wipe down a few dirty panels, we wouldn't do that to you!"
+
+-Thrust Industries
+
+Clean The Solar Station is a Bonus Job requiring 160 stars earned in Career Mode to be unlocked. The Prime Vista PRO is the only Power Washer that can be used. The job takes place in the Mauka Aitu Desert. Thrust Industries is the client represented by Anna, who is the Head of Coordinistics for the company.
+
+## Contents
+- 1 Types of Dirt
+- 2 Details
+- 3 Messages
+- 4 Equipment
+- 5 Achievements
+- 6 Trivia
+- 7 Gallery
+- 8 History
+
+## Types of Dirt
+
+Main article: Dirt
+- Grime
+- Rust
+- Sand
+
+## Details
+
+Details
+| Description | Value
+| Pressure Control Input Pipes (3) | $18.00
+| Pressure Control Output Pipe | $3.00
+| Pressure Control Units (2) | $10.00
+| Pressure Pump Barrels (3) | $24.00
+| Pressure Pump Cylinders (3) | $45.00
+| Pressure Pump Elbow Pipes (4) | $12.00
+| Pressure Pump Large Pipes (2) | $12.00
+| Pressure Pump Small Pipes (2) | $6.00
+| Pressure Pump Pistons (3) | $15.00
+| Pressure Control Unit Valves (2) | $2.00
+| Outtake Elbow Pipe | $7.00
+| Outtake Large Pipe | $9.00
+| Outtake Pipe Valve | $2.00
+| Outtake Pipe | $7.00
+| Intake Elbow Pipes (4) | $28.00
+| Intake Large Pipes (2) | $12.00
+| Intake Large Tee Pipe | $20.00
+| Intake Small Pipe | $4.00
+| Intake Small Tee Pipe | $5.00
+| Converter Unit | $8.00
+| Inverter Unit | $10.00
+| Inverter Unit Large Doors (2) | $6.00
+| Inverter Unit Small Doors (2) | $4.00
+| Inverter Unit Roof | $5.00
+| Converter Pipe | $2.00
+| Solar Canopy Frames (2) | $12.00
+| Solar Canopy Lower Edge | $4.00
+| Solar Canopy Panels (16) | $96.00
+| Solar Canopy Anchors (4) | $20.00
+| Solar Canopy Support Arms (8) | $24.00
+| Solar Canopy Support Beams (2) | $32.00
+| Solar Canopy Trims (16) | $32.00
+| Solar Canopy Large Underside | $20.00
+| Solar Canopy Small Undersides (2) | $20.00
+| Solar Canopy Upper Edge | $4.00
+| Large Solar Panels (3) | $60.00
+| Large Solar Panel Frames (3) | $36.00
+| Lower Platform Frame | $12.00
+| Lower Platform Ladder | $8.00
+| Lower Platform Panels (4) | $20.00
+| Lower Platform Railings (2) | $16.00
+| Lower Platform Supports (4) | $16.00
+| Small Solar Panels (3) | $36.00
+| Small Solar Panel Frames (3) | $24.00
+| Upper Platform Frame | $12.00
+| Upper Platform Ladder | $6.00
+| Upper Platform Panels (4) | $20.00
+| Upper Platform Railing | $20.00
+| Upper Platform Supports (4) | $16.00
+| Water Tank Ladder | $7.00
+| Water Tank Rims (5) | $25.00
+| Water Tank Rings (6) | $84.00
+| Water Tank Roof | $20.00
+| Water Tank Roof Seal | $10.00
+| Water Tank Roof Cap | $12.00
+
+## Messages
+
+Messages
+| When starting to clean Thrust Industries Thrust Industries; Please, feel free to clean the facility in whichever way you please, so long as it is systematic, efficient and allows for its reopening at the earliest possible opportunity.; Mega appreciated.
+| At 1 star Thrust Industries Thrust Industries; You may notice, as you work, that some of the apparatus appears - at least to the uninformed - to be linked to the water industry.; Nothing could be further from the truth.; That said, it is linked to the water industry, but those parts are purely legacy, and not integral to the current operations.
+| At 2 stars Thrust Industries Thrust Industries; You may well ask, why install a solar farm in the middle of the desert, on top of a water station?; Of course, it goes without saying that asking a question doesn't necessitate an answer.; I think we're all too fixated on having our questions answered these days, don't you agree?
+| At 3 stars Thrust Industries Thrust Industries; You may well also ask, why wash down the water facilities when they are purely legacy and not involved in the day to day operations?
+| At 4 stars Thrust Industries Thrust Industries; You may further ask, is this alleged facility in any way linked to Muckingham's alleged water shortage and the mayor's alleged mining rig?; At this point, I'd probably ask you to wind your neck in and get on with finishing the job.
+| At 5 stars Thrust Industries Thrust Industries; I must commend you on the quality of your work. Remarkably, the panels have increased in efficiency beyond the levels achieved directly after installation. Many thanks, we won't hesitate to contact you again, should we be in need, although I would ask that you dial down the questioning during any future opportunities. Anna
+
+## Equipment
+
+Equipment
+| Power Washer | Prime Vista PRO
+| Extensions | Short Extension, Long Extension, Extra Long Extension
+| Nozzles and Cleaning Liquids | Soap Nozzle, Turbo Nozzle, Triple Tip Nozzle Glass Cleaner 3L, Metal Cleaner 5L
+| Access | Step Stool x1, Ladder x1, Scaffolding x1
+
+## Achievements
+| File:Specialist Achievement.png | Specialist — 30 Complete a Bonus Job
+
+The Specialist Achievement has been renamed to the Side Hustle Achievement. This is earned after the first Bonus Job is completed.
+
+## Trivia
+- This level's gnome is located by walking straight from the left side of the blue van towards the invisible level barrier. In the distance, there is a gnome on top of a rock formation.
+- Thrust Industries is presumably owned by Blake Thrust, and the solar plant is powering the water station. The Mayor's pipeline is diverting Muckingham's water to help run Blake Thrust's illicit mining rig. This is mentioned in messages throughout the game, but the topic is most clearly discussed during Clean The Temple and Clean The Frolic Boat.
+
+## Gallery
+
+Fully cleaned Solar Station.
+
+Pipeline diverting water from Muckingham.
+
+Solar Station gnome.
+
+Specialist/Side Hustle Achievement.
+
+Specialist/Side Hustle Achievement.
+
+## History
+- 1.2: Level added as a Bonus Job with Achievements and story messages.
+| Career, Bonus, and Special Jobs
+| Locations
+| Neighbourhood | Clean The Back Garden • Clean The Bungalow • Clean The Detached House
+| Recreation Ground | Clean The Playground • Clean The Skatepark • Clean The Carousel • Clean The Helter Skelter • Clean The Ferris Wheel • Clean The Fortune Teller's Wagon
+| National Park | Clean The Shoe House • Clean The Forest Cottage • Clean The Tree House
+| Town | Clean The Fire Station • Clean The Washroom • Clean The Subway Platform
+| Desert | Clean The Ancient Statue • Clean The Ancient Monument
+| Other | Clean The Mayor's Mansion (Jefferson Avenue) • Clean The Temple (Countryside) • Clean The Lost City Palace (Pacific Ocean)
+| Vehicles
+| Home Garage | Clean The Van • Clean The Dirt Bike • Clean The Golf Cart • Clean The Motorbike and Sidecar • Clean The SUV • Clean The Penny Farthing • Clean The Drill
+| Neighbourhood | Clean The Vintage Car • Clean Grandpa Miller's Car • Clean The Recreation Vehicle
+| Town | Clean The Fire Truck • Clean The Fire Helicopter
+| Airport | Clean The Private Jet • Clean The Monster Truck • Clean The Stunt Plane
+| Other | Clean The Frolic Boat (Jefferson Avenue) • Clean The Fishing Boat (Marina) • Clean The Recreational Vehicle (Again) (Desert)
+| Bonus Jobs
+| Odd Jobs | Clean The Mars Rover • Clean The Gnome Fountain • Clean The Mini Golf Course • Clean The Steam Locomotive
+
+Retrieved from "https://powerwashsimulator.wiki.gg/wiki/Clean_The_Solar_Station?oldid=5218"
+
+Categories:
+- Pages with broken file links
+- Levels
+- Maps
+- Bonus Jobs
+
+Hidden category:
+- Pages with DRUID infoboxes

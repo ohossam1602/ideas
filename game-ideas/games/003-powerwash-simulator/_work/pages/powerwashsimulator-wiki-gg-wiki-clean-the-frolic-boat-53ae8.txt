@@ -1,0 +1,196 @@
+ADDRESS: https://powerwashsimulator.wiki.gg/wiki/Clean_The_Frolic_Boat
+READ ON: 2026-12-25
+
+# Clean The Frolic Boat - Official PowerWash Simulator Wiki
+
+From PowerWash Simulator Wiki
+
+Jump to navigation Jump to search
+
+Frolic Boat
+
+Thumbnail of the Frolic Boat level.
+
+Job Details
+
+Job Type
+
+Vehicle
+
+Address
+
+Jefferson Mansion, Jefferson Avenue
+
+Client
+
+Mayor
+Mayor
+
+Mayor Jeff Jefferson XIII
+
+Job Income
+
+Detail Value
+
+$500.00
+
+Completion
+
+$0.00
+
+Total Price
+
+$500.00
+
+Job Unlock Details
+
+Unlocked At
+
+Clean The Tree House
+(5 Stars)
+
+Clean The Private Jet
+(3 Stars)
+
+Helps to Unlock
+
+Clean The Monster Truck
+(5 Stars)
+
+"Dirtfinder, are you as mesmerized by the principle of Archimedes as I am? There's barely a day goes by when I don't undertake some kind of minor water displacement experiment. Today, I'm seeing what happens when I pack all my worldly goods onto my frolic boat and take it for a trip down river some place.
+
+I've granted you full access to my property to assist the clean, which will be rescinded following the removal of the final fleck.
+
+I'd appreciate it if we kept this between ourselves - I don't want anyone to get the ridiculous idea that I'm skipping town.
+
+JJXIII"
+
+-Mayor Jeff Jefferson XIII
+
+Clean The Frolic Boat is a Vehicle in Career Mode. In Free Play, it is found in the Water section. The job takes place at Jefferson Mansion, on Jefferson Avenue. Mayor Jeff Jefferson XIII is the client who owns the Frolic Boat.
+
+## Contents
+- 1 Types of Dirt
+- 2 Details
+- 3 Messages
+- 4 Trivia
+- 5 Gallery
+- 6 History
+- 7 References
+
+## Types of Dirt
+
+Main article: Dirt
+- Algae
+- Dirt Streaks
+- Dust
+- Grime
+- Grime Stains
+- Lichen
+- Mould
+- Mud
+- Mud Splats
+- Rust
+- Slimey Moss
+- Verdigris
+
+## Details
+
+Details
+| Description | Value
+| Cabin Walls (8) | $40.00
+| Canopy | $30.00
+| Canopy Supports (6) | $12.00
+| Canopy Trim | $10.00
+| Canopy Undersides (8) | $40.00
+| Cleats (2) | $4.00
+| Coaming | $8.00
+| Control Box | $3.00
+| Control Panel | $2.00
+| Doors (2) | $10.00
+| Door Frames (2) | $4.00
+| Door Handles (2) | $2.00
+| Fairleads (2) | $4.00
+| Figurehead | $25.00
+| Gold Trims (4) | $12.00
+| Gunwale | $30.00
+| Helm | $4.00
+| Hull | $80.00
+| Keel | $20.00
+| Decks (2) | $30.00
+| Deck Walls (5) | $25.00
+| Poles (2) | $8.00
+| Propeller | $4.00
+| Rudder | $5.00
+| Seats (2) | $6.00
+| Steering Wheel | $8.00
+| Throttle | $3.00
+| Windows (13) | $26.00
+| Window Frames (13) | $13.00
+| Cabin Pillars (8) | $32.00
+
+## Messages
+
+Messages
+| At unlock Mayor Jeff Jefferson Mayor Jeff Jefferson Mayor Jeff Jefferson XIII; Say Dirtfinder, if you can discreetly find your way over the mansion as soon as is humanly possible, I'd sure appreciate it.
+| When starting to clean Harper Shaw Harper Shaw; Hey it's Harper, what on Earth's going on in Muckingham?!; Just read a piece in Real News Now, 'The Town With No Cats'!; Is there really not a single cat left?!
+| At 1 star Harper Shaw Harper Shaw; I also read in the Daily Opinion that the Mayor's water pipeline is just the tip of the iceberg.; It's what he's doing with all that water that's the dodgy bit...
+| At 2 stars Harper Shaw Harper Shaw; Rumor has it he's funneling the water to some billionaire guy running an illicit mining rig...; Can't be true, can it? And is it related to the missing cats?
+| At 3 stars Harper Shaw Harper Shaw; The worst thing is that it only starts happening once I finally split town!; Although, hey, mustn't grumble, the desert dig I'm working on is amazing, you should come visit.
+| At 4 stars Mayor Jeff Jefferson XIII Mayor Jeff Jefferson XIII Mayor Jeff Jefferson XIII; By the way, Dirtfinder, you may find a few people asking questions over the coming days, months and years.; Just tell them that you don't know where I went, only that I went by car.
+| At 5 stars Mayor Jeff Jefferson XIII Mayor Jeff Jefferson XIII Mayor Jeff Jefferson XIII; Another top job, Dirtfinder, much obliged. Hopefully there's still enough water left in the river to ride this out of town. Oh, nearly forgot... should that cursed, ungrateful cat show its face at any point, it's yours, I wash my hands of the thing. And remember what my Mama and Grandmama before her said - if you can't say anything nice about the mayor, don't say anything at all. Farewell, JJXIII
+
+## Trivia
+- The access equipment available in the level is: Ladder x1.
+- This level has 5 gnomes that can be seen when standing on the front of the Frolic Boat's Canopy and facing the forest (away from the Mayor's Mansion). All 5 are behind trees: 3 are stacked on top of each other on the left, 1 is in the middle, and 1 is on the right.
+- The Mayor is running away from town, possibly as an attempt to avoid consequences following the news coverage of his water pipeline and Blake Thrust's mining drill. In Clean The Monster Truck, the miners were likely not paid because the Mayor left.
+- The Frolic Boat is a "classic luxurious River Launch... [with] gold detailing and a pretentious name". The boat's name is Magnificus, which is Latin for 'great' or 'splendid'.
+- Since this was the first water vehicle, the level introduced new water-based dirt types like Algae and Slimey Moss. This job also added another new dirt type with the Verdigris on the bronze portions of the boat.
+- The Figurehead is modeled after Ulysses the cat. Since it was intended to help players reach the roof without using ladders, the developers decided to make the cat's head flatter by adding a hat. The hat is a reference to Harper Shaw's message, regarding the Spring festival, during Clean The Playground.
+
+## Gallery
+
+Fully cleaned Frolic Boat.
+
+The Frolic Boat is in the driveway of the Mayor's Mansion.
+
+The boat is named Magnificus.
+
+The Ulysses Figurehead is wearing a hat.
+
+Frolic Boat gnomes.
+
+## History
+- 0.6: Level added as part of Career Mode.
+
+## References
+- ↑ 1.0 1.1 1.2 Frolic Boat - Dev Log #30 (2021-10-01). Archived from the original on October 3, 2021. Retrieved on November 2, 2023.
+| Career, Bonus, and Special Jobs
+| Locations
+| Neighbourhood | Clean The Back Garden • Clean The Bungalow • Clean The Detached House
+| Recreation Ground | Clean The Playground • Clean The Skatepark • Clean The Carousel • Clean The Helter Skelter • Clean The Ferris Wheel • Clean The Fortune Teller's Wagon
+| National Park | Clean The Shoe House • Clean The Forest Cottage • Clean The Tree House
+| Town | Clean The Fire Station • Clean The Washroom • Clean The Subway Platform
+| Desert | Clean The Ancient Statue • Clean The Ancient Monument
+| Other | Clean The Mayor's Mansion (Jefferson Avenue) • Clean The Temple (Countryside) • Clean The Lost City Palace (Pacific Ocean)
+| Vehicles
+| Home Garage | Clean The Van • Clean The Dirt Bike • Clean The Golf Cart • Clean The Motorbike and Sidecar • Clean The SUV • Clean The Penny Farthing • Clean The Drill
+| Neighbourhood | Clean The Vintage Car • Clean Grandpa Miller's Car • Clean The Recreation Vehicle
+| Town | Clean The Fire Truck • Clean The Fire Helicopter
+| Airport | Clean The Private Jet • Clean The Monster Truck • Clean The Stunt Plane
+| Other | Clean The Frolic Boat (Jefferson Avenue) • Clean The Fishing Boat (Marina) • Clean The Recreational Vehicle (Again) (Desert)
+| Bonus Jobs
+| Odd Jobs | Clean The Mars Rover • Clean The Gnome Fountain • Clean The Mini Golf Course • Clean The Steam Locomotive
+
+Retrieved from "https://powerwashsimulator.wiki.gg/wiki/Clean_The_Frolic_Boat?oldid=5173"
+
+Categories:
+- Pages with broken file links
+- Levels
+- Maps
+- Water
+- Vehicles
+- Career Mode
+
+Hidden category:
+- Pages with DRUID infoboxes

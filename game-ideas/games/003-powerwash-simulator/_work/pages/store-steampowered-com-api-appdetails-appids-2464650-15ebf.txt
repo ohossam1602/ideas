@@ -1,0 +1,227 @@
+ADDRESS: https://store.steampowered.com/api/appdetails?appids=2464650
+READ ON: 2026-12-25
+
+{
+ "2464650": {
+  "success": true,
+  "data": {
+   "type": "dlc",
+   "name": "PowerWash Simulator – Back to the Future Special Pack",
+   "steam_appid": 2464650,
+   "required_age": 0,
+   "is_free": false,
+   "controller_support": "full",
+   "detailed_description": "Great Scott! Crank that water pressure to 88 miles per hour and travel back in time to hose down iconic movie sets from the Back to the Future trilogy! <br><br>The future may be ‘heavy’, but the past sure is dirty. You’ve arrived on set in the nick of time to make every legendary location sparkle and every prop ‘pop’, even if it takes a whole 1.21 gigawatts of pressure washing power! <br><br>With filming schedules running tight, you’re in for one electrifying ride to spray down everything from the Time Machine to the Holomax Theater before you’re “OUTATIME”.<br><br>Make power wash history by blasting every spec of dirt and grime from heavy use, debris from explosive scenes and temporal ice from... well, we’re not actually sure where that came from. <br> <br>Wash and explore five new levels:<br><ul class=\"bb_ul\"><li> Doc Brown’s Van<br></li><li> Time Machine<br></li><li> Hill Valley Clocktower<br></li><li> Holomax Theater<br></li><li> Doc’s Time Train</li></ul><br>Well, better get to it! There’s no time like the present! Or the past, or the future for that matter.",
+   "about_the_game": "Great Scott! Crank that water pressure to 88 miles per hour and travel back in time to hose down iconic movie sets from the Back to the Future trilogy! <br><br>The future may be ‘heavy’, but the past sure is dirty. You’ve arrived on set in the nick of time to make every legendary location sparkle and every prop ‘pop’, even if it takes a whole 1.21 gigawatts of pressure washing power! <br><br>With filming schedules running tight, you’re in for one electrifying ride to spray down everything from the Time Machine to the Holomax Theater before you’re “OUTATIME”.<br><br>Make power wash history by blasting every spec of dirt and grime from heavy use, debris from explosive scenes and temporal ice from... well, we’re not actually sure where that came from. <br> <br>Wash and explore five new levels:<br><ul class=\"bb_ul\"><li> Doc Brown’s Van<br></li><li> Time Machine<br></li><li> Hill Valley Clocktower<br></li><li> Holomax Theater<br></li><li> Doc’s Time Train</li></ul><br>Well, better get to it! There’s no time like the present! Or the past, or the future for that matter.",
+   "short_description": "Great Scott! Crank that water pressure to 88 miles per hour and travel back in time to hose down iconic movie sets from the Back to the Future trilogy in five new maps for PowerWash Simulator!",
+   "fullgame": {
+    "appid": "1290000",
+    "name": "PowerWash Simulator"
+   },
+   "supported_languages": "English, Korean, Russian, French, German, Spanish - Spain, Japanese, Simplified Chinese, Traditional Chinese",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2464650/header.jpg?t=1790767177",
+   "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2464650/capsule_231x87.jpg?t=1790767177",
+   "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2464650/capsule_184x69.jpg?t=1790767177",
+   "website": "https://powerwashsimulator.com",
+   "pc_requirements": {
+    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system<br></li><li><strong>OS *:</strong> Windows 8 (64-bit) or newer<br></li><li><strong>Processor:</strong> Intel i5-760 (4*2800), AMD Phenom II<br></li><li><strong>Memory:</strong> 4 GB RAM<br></li><li><strong>Graphics:</strong> GeForce GTX 760, AMD R7-260X<br></li><li><strong>DirectX:</strong> Version 11<br></li><li><strong>Network:</strong> Broadband Internet connection<br></li><li><strong>Storage:</strong> 6 GB available space<br></li><li><strong>Additional Notes:</strong> Requires a 64-bit processor and operating system</li></ul>",
+    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system</li></ul>"
+   },
+   "mac_requirements": {
+    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"></ul>",
+    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"></ul>"
+   },
+   "linux_requirements": {
+    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"></ul>",
+    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"></ul>"
+   },
+   "legal_notice": "POWERWASH SIMULATOR © 2021, 2022, 2023 FuturLab Limited. All Rights Reserved. Published by Square Enix Limited (console versions in select territories in Asia published by Square Enix Co. Ltd). Developed by FuturLab Limited. FUTURLAB and the POWERWASH SIMULATOR logo are registered trademarks or trademarks of FuturLab Limited. SQUARE ENIX, the SQUARE ENIX logo, SQUARE ENIX COLLECTIVE, and the SQUARE ENIX COLLECTIVE logo are registered trademarks or trademarks of Square Enix Holdings Co., Ltd. CRYSTAL DYNAMICS, CRYSTAL NORTHWEST, CRYSTAL SOUTHWEST, TOMB RAIDER, LARA CROFT, and LEGACY OF KAIN are registered trademarks or trademarks of the Crystal Dynamics group of companies. FINAL FANTASY VII 🄫 1997, 2020 SQUARE ENIX CO., LTD. All Rights Reserved. CHARACTER DESIGN: TETSUYA NOMURA/ROBERTO FERRARI. FINAL FANTASY and MIDGAR are registered trademarks or trademarks of Square Enix Holdings Co., Ltd.   All other trademarks are the property of their respective owners.",
+   "developers": [
+    "FuturLab"
+   ],
+   "publishers": [
+    "FuturLab"
+   ],
+   "price_overview": {
+    "currency": "USD",
+    "initial": 649,
+    "final": 486,
+    "discount_percent": 25,
+    "initial_formatted": "$6.49",
+    "final_formatted": "$4.86 USD"
+   },
+   "packages": [
+    887116
+   ],
+   "package_groups": [
+    {
+     "name": "default",
+     "title": "Buy PowerWash Simulator – Back to the Future Special Pack",
+     "description": "",
+     "selection_text": "Select a purchase option",
+     "save_text": "",
+     "display_type": 0,
+     "is_recurring_subscription": "false",
+     "subs": [
+      {
+       "packageid": 887116,
+       "percent_savings_text": "-25% ",
+       "percent_savings": 0,
+       "option_text": "PowerWash Simulator – Back to the Future Special Pack - <span class=\"discount_original_price\">$6.49</span> $4.86 USD",
+       "option_description": "",
+       "can_get_free_license": "0",
+       "is_free_license": false,
+       "price_in_cents_with_discount": 486
+      }
+     ]
+    }
+   ],
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "categories": [
+    {
+     "id": 2,
+     "description": "Single-player"
+    },
+    {
+     "id": 1,
+     "description": "Multi-player"
+    },
+    {
+     "id": 9,
+     "description": "Co-op"
+    },
+    {
+     "id": 38,
+     "description": "Online Co-op"
+    },
+    {
+     "id": 27,
+     "description": "Cross-Platform Multiplayer"
+    },
+    {
+     "id": 21,
+     "description": "Downloadable Content"
+    },
+    {
+     "id": 28,
+     "description": "Full controller support"
+    },
+    {
+     "id": 23,
+     "description": "Steam Cloud"
+    },
+    {
+     "id": 62,
+     "description": "Family Sharing"
+    }
+   ],
+   "genres": [
+    {
+     "id": "4",
+     "description": "Casual"
+    },
+    {
+     "id": "23",
+     "description": "Indie"
+    },
+    {
+     "id": "28",
+     "description": "Simulation"
+    }
+   ],
+   "screenshots": [
+    {
+     "id": 0,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2464650/ss_fa863c3b8b966315e9aeee09018e524eef2cf33f.600x338.jpg?t=1790767177",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2464650/ss_fa863c3b8b966315e9aeee09018e524eef2cf33f.1920x1080.jpg?t=1790767177"
+    },
+    {
+     "id": 1,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2464650/ss_86b1eaa8afaa3685190d6c084e13c781d99099af.600x338.jpg?t=1790767177",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2464650/ss_86b1eaa8afaa3685190d6c084e13c781d99099af.1920x1080.jpg?t=1790767177"
+    },
+    {
+     "id": 2,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2464650/ss_899501e4cfc85bc35a1d317b18f344efe92a06b7.600x338.jpg?t=1790767177",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2464650/ss_899501e4cfc85bc35a1d317b18f344efe92a06b7.1920x1080.jpg?t=1790767177"
+    },
+    {
+     "id": 3,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2464650/ss_c4327daeaa30c005dcff71f2dae0683de6d2785d.600x338.jpg?t=1790767177",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2464650/ss_c4327daeaa30c005dcff71f2dae0683de6d2785d.1920x1080.jpg?t=1790767177"
+    },
+    {
+     "id": 4,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2464650/ss_afbeb4a8b10c131e03a1d826863660bdc64c215c.600x338.jpg?t=1790767177",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2464650/ss_afbeb4a8b10c131e03a1d826863660bdc64c215c.1920x1080.jpg?t=1790767177"
+    }
+   ],
+   "movies": [
+    {
+     "id": 256976622,
+     "name": "PEGI EN BTTF",
+     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256976622/movie.293x165.jpg?t=1700143058",
+     "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/2464650/619918/bba8947da6e8d652bd48bab44b6eff8e9033fe01/1750815428/dash_av1.mpd?t=1700143058",
+     "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/2464650/619918/bba8947da6e8d652bd48bab44b6eff8e9033fe01/1750815428/dash_h264.mpd?t=1700143058",
+     "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/2464650/619918/bba8947da6e8d652bd48bab44b6eff8e9033fe01/1750815428/hls_264_master.m3u8?t=1700143058",
+     "highlight": true
+    }
+   ],
+   "recommendations": {
+    "total": 259
+   },
+   "release_date": {
+    "coming_soon": false,
+    "date": "16 Nov, 2023"
+   },
+   "support_info": {
+    "url": "www.futurlab.co.uk",
+    "email": ""
+   },
+   "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/2464650?t=1790767177",
+   "background_raw": "https://store.akamai.steamstatic.com/images/storepagebackground/app/2464650?t=1790767177",
+   "content_descriptors": {
+    "ids": [],
+    "notes": null
+   },
+   "ratings": {
+    "dejus": {
+     "rating": "l"
+    },
+    "csrr": {
+     "rating": "P6",
+     "descriptors": "暴力"
+    },
+    "esrb": {
+     "rating": "e"
+    },
+    "kgrb": {
+     "rating": "all"
+    },
+    "cero": {
+     "rating": "a"
+    },
+    "steam_germany": {
+     "rating_generated": "1",
+     "rating": "12",
+     "required_age": "12",
+     "banned": "0",
+     "use_age_gate": "0",
+     "descriptors": ""
+    },
+    "igrs": {
+     "rating_generated": "1",
+     "rating": "3",
+     "required_age": "3",
+     "banned": "0",
+     "use_age_gate": "0",
+     "descriptors": "Interaksi Daring"
+    }
+   }
+  }
+ }
+}

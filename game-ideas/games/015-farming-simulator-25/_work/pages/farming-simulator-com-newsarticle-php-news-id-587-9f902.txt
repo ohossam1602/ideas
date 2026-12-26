@@ -1,0 +1,183 @@
+ADDRESS: https://farming-simulator.com/newsArticle.php?&news_id=587
+READ ON: 2026-12-25
+
+# News | Farming Simulator
+
+- Merch-Shop
+- Downloads
+- Forum
+- Updates
+- Support
+- Company
+- Jobs
+- Argentina (en)
+- Australia (en)
+- Belgien (de)
+- Belgique (fr)
+- België (en)
+- Brasil (en)
+- Canada (en)
+- Canada (fr)
+- Česko (en)
+- Chile (en)
+- Danmark (en)
+- Deutschland (de)
+- España (en)
+- France (fr)
+- Hrvatska (en)
+- Ireland (en)
+- Italia (en)
+- Magyarország (en)
+- Nederland (en)
+- Norge (en)
+- Österreich (de)
+- Polska (pl)
+- Portugal (en)
+- România (en)
+- Schweiz (de)
+- Slovenija (en)
+- Slovensko (en)
+- South Africa (en)
+- Srbija (en)
+- Suisse (fr)
+- Suomi (en)
+- Sverige (en)
+- Svizzera (en)
+- United Kingdom (en)
+- United States (en)
+- Россия (en)
+- Україна (en)
+- 日本 (en)
+- BLOG
+- GAMES
+- MEDIA
+- DLC
+- MODS
+- TUTORIALS
+
+BUY NOW
+
+# Patch Creation - What You Should Know
+January 24, 2025
+
+We're constantly working on improving Farming Simulator. Want to know how the process of creating patches looks like? Find out below!
+
+👉 Jump to Reporting Bugs
+
+👉 Jump to Patch Creation Process
+
+👉 Jump to Patch FAQ
+
+## Found a Bug?
+
+We continue to gather bug reports, feedback, and other data to identify what needs fixing or improving in the future. Via our Bug Tracker, you can submit what requires improvement. Please mind that we do not answer every submission individually. More on that below in the FAQ!
+
+👉 Report bugs via our Bug Tracker
+
+## How are patches created?
+
+### Some info on the process...
+
+From the outside, creating a patch probably looks like a simple thing: You tell us what's wrong, we fix it, and upload it somewhere for you to download. In reality, there are several steps, many factors, dependencies, and rules that we have to take into account. This is how it usually works:
+
+Identifying Issues: We gather bug reports, feedback, and other data to identify what needs fixing or improving. You can report bugs via our Bug Tracker.
+
+Planning: Goals for the patch are defined and priorities set. What fixes are the most crucial? How complex are they and how many resources are needed? What is possible in a timely-manner? Which dependencies need to be kept in mind?
+
+Development: Programmers create fixes and improvements, and sometimes new functionalities if required. This includes testing individual changes locally to ensure they generally work as intended before they enter a broader testing phase.
+
+Internal Testing: The patch undergoes quality assurance (QA) testing to identify bugs, compatibility issues, or unintended side effects.
+
+Iterative fixes & testing: Things not working or colliding with other changes get back into the development phase so they can be adjusted. The puzzle pieces must fit. They get tested again.
+
+Platform-specific adjustments: Since PC and console platforms differ in architecture, controls, and requirements, the patch is adjusted for each platform. Each version of the game is its own entity requiring attention.
+
+Certification: Console patches must pass platform-holder (e.g., Sony, Microsoft) certification. This process checks for technical compliance with platform guidelines.
+
+Approval: Once certification is passed, the patch is approved for release. Only at this phase, we can discuss a potential release date, as certification times can vary, and we need to release the patch simultaneously for all platforms to guarantee multiplayer functionality.
+
+Release: The patch is deployed to the respective platforms via digital distribution systems (e.g., Steam, PlayStation Store) and the rollout can take a couple of hours across regions until the download is available for everyone.
+
+Post-Release Monitoring: We monitor player feedback and start the process again for the following patch.
+
+## FAQ
+
+### Having more questions?
+
+Why aren’t patches coming quicker?
+
+As described above, the process of patch creation takes time, as there are many variables and dependencies - internally and externally. As software development, especially for a variety of systems, is complex, it takes some time.
+
+Why don’t you name specific release-dates?
+
+We don’t talk about specific release-dates because they might not be held due to unforeseen occurrences and external processes, e.g. certification on platforms etc. We don’t like to name a date we can’t guarantee. The farther away from release, the more uncertain any prediction would be.
+
+Why haven’t I received a reply to my bug report?
+
+Don’t worry, your bug report is important and was received! Answering every single report is not possible, especially since you will not be the only one to report a specific problem. That doesn’t mean your report is in vain - it’s the opposite: receiving multiple reports on a issue sends us the signal that it must be important to fix.
+
+Our dedicated support team will answer individual issues, e.g. key activation difficulties, and take care of your specific needs.
+
+When it comes to bug reports, the support team is dedicated to work efficient with the goal of helping our programmers to create fixes. Meaning: they will use their resources for collecting, categorizing, prioritizing and internally reporting and discussing what you report instead of creating individual responses.
+
+The patch did not fix X for me.
+
+Please note that certain issues may arise due to specific conditions, e.g. installation of mods, corrupted save games, individual hardware configurations etc.
+
+The game is stuttering after installing the patch.
+
+After installation of a new patch, shaders need to be recompiled. This can take a few minutes and will solve itself after a bit of playing or simply waiting after starting up the game.
+
+How do I report bugs?
+
+You can report bugs via our Bug Tracker. This way, we can collect, prioritize, and plan what the next patch needs to address.
+
+Much explain, but patch when?
+
+Patch very soon! More patches after - promise!
+
+Highlights
+
+We're Hiring! Open Positions at GIANTS
+
+We're Hiring!
+
+Modding Contest: Submission Start! | Create a Mod for Farming Simulator 25 and win!
+
+Barnyard MeetUps - Info & Schedule for Upcoming Events
+
+Introducing the Community Cultivators Program!
+
+Getting closer to GIANTS? Let's do it!
+
+Patch Creation - What You Should Know
+
+Behind the scenes: Learn how patches are made!
+
+Mods & Testing - What You Should Know
+
+We discuss modding, testing & more. FAQ included.
+
+Follow
+
+🦙 Happy Holidays, farmers! 🎄 From all of us at GIANTS Software, we wish you & your loved ones a wonderful holiday season! 💚 Check out our blog for festive Christmas cards, support information & updates on mod testing. 👇 🔗 https://t.co/5UsAP4CP0T https://t.co/bFkFtOoQLy
+
+7 hours ago
+
+News Harvest XMAS Special is here! 🎄 Catch up on the latest Farming Simulator news, delivered straight from… an air duct? 🤔 Watch the full episode now! 👇 🔗 https://t.co/6HivESAxyC https://t.co/YWrW09VHS0
+
+yesterday
+
+📱 Hotfix 1.6.1 for Farming Simulator 26 is now available on Android! This update improves graphics performance and stability, fixes memory leaks on AMD Xclipse GPUs and resolves compatibility issues on Adreno 650 GPUs. 🔧 https://t.co/hgmfjqKzRM
+
+2 days ago
+
+🎄 Our final Advent giveaway is live! Win 1 of 3 Farming Simulator merch boxes, including the FS25 Collector’s Edition, Year 2 Season Pass and more! 🎁 Head to Instagram or Facebook to enter! 👇 🔗 https://t.co/1dMNOgDnSA 🔗 https://t.co/uS9MOceZM8 https://t.co/Y7F5qMgCZu
+
+4 days ago
+
+## Social Media
+
+🦙 Happy Holidays, farmers! 🎄 From all of us at GIANTS Software, we wish you & your loved ones a wonderful holiday season! 💚 Check out our blog for festive Christmas cards, support information & updates on mod testing. 👇 🔗 https://t.co/5UsAP4CP0T https://t.co/bFkFtOoQLy
+
+We use cookies and analytics tools to improve the user friendliness of the Internet website. By continuing to use our website you are agreeing to our use of cookies.

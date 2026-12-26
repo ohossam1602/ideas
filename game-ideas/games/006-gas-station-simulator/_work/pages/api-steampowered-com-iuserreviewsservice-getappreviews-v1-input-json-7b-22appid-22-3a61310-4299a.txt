@@ -1,0 +1,44 @@
+ADDRESS: https://api.steampowered.com/IUserReviewsService/GetAppReviews/v1/?input_json=%7B%22appid%22%3A613100%2C%22filter%22%3A0%2C%22languages%22%3A%5B%22all%22%5D%2C%22day_range%22%3A0%2C%22review_type%22%3A0%2C%22purchase_type%22%3A1%2C%22num_per_page%22%3A1%2C%22cursor%22%3A%22%2A%22%7D
+READ ON: 2026-12-25
+
+{
+ "response": {
+  "query_summary": {
+   "num_reviews": 1,
+   "review_score": 8,
+   "review_score_desc": "Very Positive",
+   "total_positive": 106985,
+   "total_negative": 6884,
+   "total_reviews": 113869
+  },
+  "reviews": [
+   {
+    "recommendationid": "55561937",
+    "author": {
+     "num_reviews": 112,
+     "playtime_forever": 1996,
+     "playtime_last_two_weeks": 0,
+     "playtime_at_review": 366,
+     "last_played": 1775920159
+    },
+    "language": "schinese",
+    "review": "通过这个游戏，我总算知道为什么我妈打扫卫生的时候总爱找我茬了。\n\n在游戏里扔垃圾，鼠标一点就消失，垃圾种类还很固定，什么要扔什么不要扔一目了然；现实里得用手一个一个捡、用扫把扫，有些是不是垃圾用不用扔还得问问孩子的意见。\n在游戏里扫地拖地，鼠标一点就完事，点不了吃亏、点不了上当，连洗脸池和盘子都能用扫把一站式解决；在现实中得先用扫把扫一遍，用簸箕接着，再用拖把拖一遍，再用抹布擦一遍，沙发和床铺还得拆下来洗。\n在游戏里擦窗户，像刮胡刀一样一推完事，还只用推单面；在现实里擦窗户，先喷洗涤剂、再用拖布擦，最后再用报纸擦干，完事还得冒着危险擦另一面。\n在游戏里搬东西，不管多重，鼠标一拖就完事；在现实里搬东西，实在是很耗费体力啊。\n最重要的是，游戏里干活给钱，扔垃圾1000块，擦一个窗户2000块，扫地拖地一个房间也有好几千，而妈妈打扫房间又有什么回报呢？\n\n这样的游戏，你可以玩一个小时，可以玩一天，可以玩一年，总有感到厌倦的时候。这时候你能退出游戏了事，但是妈妈不会，她一扫就是一辈子。",
+    "timestamp_created": 1570857305,
+    "timestamp_updated": 1570857305,
+    "voted_up": true,
+    "votes_up": 989,
+    "votes_funny": 67,
+    "weighted_vote_score": 0.9780458807945251,
+    "comment_count": 13,
+    "steam_purchase": false,
+    "received_for_free": false,
+    "written_during_early_access": false,
+    "primarily_steam_deck": false,
+    "refunded": false
+   }
+  ],
+  "cursor": "AoMFQFQcGeAAAAAFP+9MJyAAAABx7fnTAQ==",
+  "day_range_used": 0,
+  "total_matching": 113869
+ }
+}

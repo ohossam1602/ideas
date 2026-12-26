@@ -1,0 +1,206 @@
+ADDRESS: https://store.steampowered.com/api/appdetails?appids=1747470&l=english&cc=us
+READ ON: 2026-12-25
+
+{
+ "1747470": {
+  "success": true,
+  "data": {
+   "type": "game",
+   "name": "Road Diner Simulator",
+   "steam_appid": 1747470,
+   "required_age": 0,
+   "is_free": false,
+   "dlc": [
+    5125090,
+    5214580
+   ],
+   "detailed_description": "<p class=\"bb_paragraph\" >Start as a simple cook and rise to a diner owner. Build meaningful connections through the food you serve and turn them into a thriving business.</p><p class=\"bb_paragraph\" ><strong>Cook. Serve. Connect. Manage. Expand. Decorate.</strong></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1747470/extras/8490db9c0a1676a14038aee339f3c936.avif?t=1797615393\" width=1232 height=208 /></span><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1747470/extras/e611cdb44e9e578b91519f6e3210485a.poster.avif?t=1797615393\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1747470/extras/e611cdb44e9e578b91519f6e3210485a.webm?t=1797615393\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1747470/extras/e611cdb44e9e578b91519f6e3210485a.mp4?t=1797615393\" type=\"video/mp4\"></video></span><strong>Your customers come first.</strong></p><p class=\"bb_paragraph\" >Seat guests, take orders, cook and serve dishes, clean tables. Keep the service smooth and efficient during the shift. </p><p class=\"bb_paragraph\" >Cook from dozens of recipes, from scrambled eggs and juicy burgers to fried specialties. Test your skills and let guests judge your food. If they love it, they’ll return. If not… they won’t be shy about it.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1747470/extras/c9c24e7ba35c39a496b3885a8e7c3891.avif?t=1797615393\" width=1232 height=208 /></span><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1747470/extras/a78dd0801498d82a56d521b3c7cf3635.poster.avif?t=1797615393\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1747470/extras/a78dd0801498d82a56d521b3c7cf3635.webm?t=1797615393\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1747470/extras/a78dd0801498d82a56d521b3c7cf3635.mp4?t=1797615393\" type=\"video/mp4\"></video></span>  </p><p class=\"bb_paragraph\" ><strong> </strong><br><strong>A diner doesn’t run on good food alone.</strong></p><p class=\"bb_paragraph\" >Hire employees, assign tasks, and keep operations running smoothly, especially when the place is packed. Every staff member has a unique skill set, so putting the right person in the right position is crucial.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1747470/extras/dca5c1db2e20f9974b61c704432d4a5f.avif?t=1797615393\" width=1232 height=208 /></span></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1747470/extras/7af40e5e3194292e3c32f46f8db8c264.poster.avif?t=1797615393\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1747470/extras/7af40e5e3194292e3c32f46f8db8c264.webm?t=1797615393\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1747470/extras/7af40e5e3194292e3c32f46f8db8c264.mp4?t=1797615393\" type=\"video/mp4\"></video></span><strong></strong><br><br><br><strong>Grow your diner at your own pace.</strong></p><p class=\"bb_paragraph\" >Choose from different building sizes and layouts to match your ambitions. Decide how much traffic you’re ready to handle.</p><p class=\"bb_paragraph\" >Unlock new recipes, invest in additional cooking stations, and gain access to upgraded equipment and services. Expansion brings new possibilities and new challenges.</p><p class=\"bb_paragraph\" >   </p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1747470/extras/4c4a25cba788d05fd68b64a89dd10422.avif?t=1797615393\" width=1232 height=208 /></span><strong></strong><br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1747470/extras/976e115377b5402fba8f35f5730bda26.poster.avif?t=1797615393\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1747470/extras/976e115377b5402fba8f35f5730bda26.webm?t=1797615393\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1747470/extras/976e115377b5402fba8f35f5730bda26.mp4?t=1797615393\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ><strong>Create a space that reflects your vision.</strong></p><p class=\"bb_paragraph\" >Design the interior, arrange tables, decorate walls and floors, and define the atmosphere. The Diner is your space to express yourself. </p><p class=\"bb_paragraph\" >The style is yours to choose!</p>",
+   "about_the_game": "<p class=\"bb_paragraph\" >Start as a simple cook and rise to a diner owner. Build meaningful connections through the food you serve and turn them into a thriving business.</p><p class=\"bb_paragraph\" ><strong>Cook. Serve. Connect. Manage. Expand. Decorate.</strong></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1747470/extras/8490db9c0a1676a14038aee339f3c936.avif?t=1797615393\" width=1232 height=208 /></span><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1747470/extras/e611cdb44e9e578b91519f6e3210485a.poster.avif?t=1797615393\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1747470/extras/e611cdb44e9e578b91519f6e3210485a.webm?t=1797615393\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1747470/extras/e611cdb44e9e578b91519f6e3210485a.mp4?t=1797615393\" type=\"video/mp4\"></video></span><strong>Your customers come first.</strong></p><p class=\"bb_paragraph\" >Seat guests, take orders, cook and serve dishes, clean tables. Keep the service smooth and efficient during the shift. </p><p class=\"bb_paragraph\" >Cook from dozens of recipes, from scrambled eggs and juicy burgers to fried specialties. Test your skills and let guests judge your food. If they love it, they’ll return. If not… they won’t be shy about it.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1747470/extras/c9c24e7ba35c39a496b3885a8e7c3891.avif?t=1797615393\" width=1232 height=208 /></span><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1747470/extras/a78dd0801498d82a56d521b3c7cf3635.poster.avif?t=1797615393\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1747470/extras/a78dd0801498d82a56d521b3c7cf3635.webm?t=1797615393\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1747470/extras/a78dd0801498d82a56d521b3c7cf3635.mp4?t=1797615393\" type=\"video/mp4\"></video></span>  </p><p class=\"bb_paragraph\" ><strong> </strong><br><strong>A diner doesn’t run on good food alone.</strong></p><p class=\"bb_paragraph\" >Hire employees, assign tasks, and keep operations running smoothly, especially when the place is packed. Every staff member has a unique skill set, so putting the right person in the right position is crucial.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1747470/extras/dca5c1db2e20f9974b61c704432d4a5f.avif?t=1797615393\" width=1232 height=208 /></span></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1747470/extras/7af40e5e3194292e3c32f46f8db8c264.poster.avif?t=1797615393\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1747470/extras/7af40e5e3194292e3c32f46f8db8c264.webm?t=1797615393\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1747470/extras/7af40e5e3194292e3c32f46f8db8c264.mp4?t=1797615393\" type=\"video/mp4\"></video></span><strong></strong><br><br><br><strong>Grow your diner at your own pace.</strong></p><p class=\"bb_paragraph\" >Choose from different building sizes and layouts to match your ambitions. Decide how much traffic you’re ready to handle.</p><p class=\"bb_paragraph\" >Unlock new recipes, invest in additional cooking stations, and gain access to upgraded equipment and services. Expansion brings new possibilities and new challenges.</p><p class=\"bb_paragraph\" >   </p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1747470/extras/4c4a25cba788d05fd68b64a89dd10422.avif?t=1797615393\" width=1232 height=208 /></span><strong></strong><br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1747470/extras/976e115377b5402fba8f35f5730bda26.poster.avif?t=1797615393\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1747470/extras/976e115377b5402fba8f35f5730bda26.webm?t=1797615393\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1747470/extras/976e115377b5402fba8f35f5730bda26.mp4?t=1797615393\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ><strong>Create a space that reflects your vision.</strong></p><p class=\"bb_paragraph\" >Design the interior, arrange tables, decorate walls and floors, and define the atmosphere. The Diner is your space to express yourself. </p><p class=\"bb_paragraph\" >The style is yours to choose!</p>",
+   "short_description": "Start as a cook in Becky’s roadside diner and become her business partner. Cook dozens of dishes, keep guests happy, hire and manage staff, then expand and decorate the place your way. Play solo or in online co-op.",
+   "supported_languages": "English<strong>*</strong>, French, Italian, German, Spanish - Spain, Polish, Russian, Simplified Chinese, Turkish, Ukrainian, Portuguese - Brazil<br><strong>*</strong>languages with full audio support",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1747470/4113e8bf7541c2fe3138b31c016eeecabe1bb9d2/header_alt_assets_31.jpg?t=1797615393",
+   "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1747470/27df5af90ef33942ddd23ba8886f7ee91ce79f92/capsule_231x87_alt_assets_31.jpg?t=1797615393",
+   "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1747470/27df5af90ef33942ddd23ba8886f7ee91ce79f92/capsule_184x69_alt_assets_31.jpg?t=1797615393",
+   "website": "https://www.roaddinerthegame.com/",
+   "pc_requirements": {
+    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system<br></li><li><strong>OS:</strong> Windows 10<br></li><li><strong>Processor:</strong> Intel Core i3 (recent generation) or equivalent<br></li><li><strong>Memory:</strong> 4 GB RAM<br></li><li><strong>Graphics:</strong> NVidia GeForce GTX 900-series 4GB VRAM<br></li><li><strong>DirectX:</strong> Version 11<br></li><li><strong>Storage:</strong> 10 GB available space</li></ul>",
+    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system<br></li><li><strong>OS:</strong> Windows 10<br></li><li><strong>Processor:</strong> Intel Core i5 (recent generation)<br></li><li><strong>Memory:</strong> 8 GB RAM<br></li><li><strong>Graphics:</strong> Modern mid-range GPU<br></li><li><strong>DirectX:</strong> Version 11<br></li><li><strong>Storage:</strong> 15 GB available space</li></ul>"
+   },
+   "mac_requirements": {
+    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"></ul>",
+    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"></ul>"
+   },
+   "linux_requirements": {
+    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"></ul>",
+    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"></ul>"
+   },
+   "developers": [
+    "DRAGO entertainment"
+   ],
+   "publishers": [
+    "DRAGO entertainment"
+   ],
+   "demos": [
+    {
+     "appid": 5125090,
+     "description": ""
+    }
+   ],
+   "package_groups": [],
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "categories": [
+    {
+     "id": 2,
+     "description": "Single-player"
+    },
+    {
+     "id": 1,
+     "description": "Multi-player"
+    },
+    {
+     "id": 9,
+     "description": "Co-op"
+    },
+    {
+     "id": 38,
+     "description": "Online Co-op"
+    },
+    {
+     "id": 22,
+     "description": "Steam Achievements"
+    },
+    {
+     "id": 18,
+     "description": "Partial Controller Support"
+    },
+    {
+     "id": 62,
+     "description": "Family Sharing"
+    }
+   ],
+   "genres": [
+    {
+     "id": "1",
+     "description": "Action"
+    },
+    {
+     "id": "4",
+     "description": "Casual"
+    },
+    {
+     "id": "23",
+     "description": "Indie"
+    },
+    {
+     "id": "28",
+     "description": "Simulation"
+    }
+   ],
+   "screenshots": [
+    {
+     "id": 0,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1747470/1f9bd0e682b084c033c89c6b0455cc2c149aa110/ss_1f9bd0e682b084c033c89c6b0455cc2c149aa110.600x338.jpg?t=1797615393",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1747470/1f9bd0e682b084c033c89c6b0455cc2c149aa110/ss_1f9bd0e682b084c033c89c6b0455cc2c149aa110.1920x1080.jpg?t=1797615393"
+    },
+    {
+     "id": 1,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1747470/e3a5ca49c84dbe07b77e0a65c5294867bb44d631/ss_e3a5ca49c84dbe07b77e0a65c5294867bb44d631.600x338.jpg?t=1797615393",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1747470/e3a5ca49c84dbe07b77e0a65c5294867bb44d631/ss_e3a5ca49c84dbe07b77e0a65c5294867bb44d631.1920x1080.jpg?t=1797615393"
+    },
+    {
+     "id": 2,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1747470/4b04d4f3590b893b7582937c7ed061a105211b23/ss_4b04d4f3590b893b7582937c7ed061a105211b23.600x338.jpg?t=1797615393",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1747470/4b04d4f3590b893b7582937c7ed061a105211b23/ss_4b04d4f3590b893b7582937c7ed061a105211b23.1920x1080.jpg?t=1797615393"
+    },
+    {
+     "id": 3,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1747470/4845543de536eacc44cad3192b7cc2793ea0d65d/ss_4845543de536eacc44cad3192b7cc2793ea0d65d.600x338.jpg?t=1797615393",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1747470/4845543de536eacc44cad3192b7cc2793ea0d65d/ss_4845543de536eacc44cad3192b7cc2793ea0d65d.1920x1080.jpg?t=1797615393"
+    },
+    {
+     "id": 4,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1747470/124c573e9329a52907313b179f85f5581dc75f38/ss_124c573e9329a52907313b179f85f5581dc75f38.600x338.jpg?t=1797615393",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1747470/124c573e9329a52907313b179f85f5581dc75f38/ss_124c573e9329a52907313b179f85f5581dc75f38.1920x1080.jpg?t=1797615393"
+    },
+    {
+     "id": 5,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1747470/207a3b85d6e2a1fb076de2471fa3778ebcdfd07e/ss_207a3b85d6e2a1fb076de2471fa3778ebcdfd07e.600x338.jpg?t=1797615393",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1747470/207a3b85d6e2a1fb076de2471fa3778ebcdfd07e/ss_207a3b85d6e2a1fb076de2471fa3778ebcdfd07e.1920x1080.jpg?t=1797615393"
+    },
+    {
+     "id": 6,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1747470/e352d8d376c9fed16452f913adca256b43cdde18/ss_e352d8d376c9fed16452f913adca256b43cdde18.600x338.jpg?t=1797615393",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1747470/e352d8d376c9fed16452f913adca256b43cdde18/ss_e352d8d376c9fed16452f913adca256b43cdde18.1920x1080.jpg?t=1797615393"
+    },
+    {
+     "id": 7,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1747470/bce5dd8b8f1298344dcc292f237cf12228ec6d5a/ss_bce5dd8b8f1298344dcc292f237cf12228ec6d5a.600x338.jpg?t=1797615393",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1747470/bce5dd8b8f1298344dcc292f237cf12228ec6d5a/ss_bce5dd8b8f1298344dcc292f237cf12228ec6d5a.1920x1080.jpg?t=1797615393"
+    }
+   ],
+   "movies": [
+    {
+     "id": 257548099,
+     "name": "Road Diner Demo Trailer",
+     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257548099/dc826c42f4af3b82e6bd76890959549d589b8846/movie_600x337.jpg?t=1796914062",
+     "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/1747470/203053460/628d4524555058a3c899ab5b0f81738f916a62b6/1796907913/dash_av1.mpd?t=1796914062",
+     "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/1747470/203053460/628d4524555058a3c899ab5b0f81738f916a62b6/1796907913/dash_h264.mpd?t=1796914062",
+     "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/1747470/203053460/628d4524555058a3c899ab5b0f81738f916a62b6/1796907913/hls_264_master.m3u8?t=1796914062",
+     "highlight": true
+    },
+    {
+     "id": 257548167,
+     "name": "Road Diner Prologue Launch Trailer",
+     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257548167/54c160c15f90d9189a56ea5512f63782820aecc5/movie_600x337.jpg?t=1796909551",
+     "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/1747470/851055790/fbb8d1107e67562a2b2a29d8402c86369594eb88/1796909142/dash_av1.mpd?t=1796909551",
+     "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/1747470/851055790/fbb8d1107e67562a2b2a29d8402c86369594eb88/1796909142/dash_h264.mpd?t=1796909551",
+     "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/1747470/851055790/fbb8d1107e67562a2b2a29d8402c86369594eb88/1796909142/hls_264_master.m3u8?t=1796909551",
+     "highlight": true
+    },
+    {
+     "id": 257377523,
+     "name": "Road Diner Simulator Prologue Date teaser",
+     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257377523/8c70498e31cf49626f9c5c0d9a81497ff2c43620/movie_600x337.jpg?t=1784126969",
+     "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/1747470/61396627/ad6ad39a8bb95eff4560b6f970dd3116b904377f/1784119365/dash_av1.mpd?t=1784126969",
+     "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/1747470/61396627/ad6ad39a8bb95eff4560b6f970dd3116b904377f/1784119365/dash_h264.mpd?t=1784126969",
+     "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/1747470/61396627/ad6ad39a8bb95eff4560b6f970dd3116b904377f/1784119365/hls_264_master.m3u8?t=1784126969",
+     "highlight": false
+    }
+   ],
+   "release_date": {
+    "coming_soon": true,
+    "date": "Feb 4, 2027"
+   },
+   "support_info": {
+    "url": "",
+    "email": "support@drago-entertainment.com"
+   },
+   "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/1747470?t=1797615393",
+   "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1747470/57175fdf31ea1ed56bfa3aca3ea462f1d63e25ae/page_bg_raw.jpg?t=1797615393",
+   "content_descriptors": {
+    "ids": [],
+    "notes": null
+   },
+   "ratings": {
+    "dejus": {
+     "rating": "12",
+     "descriptors": "Linguagem imprópria\r\nAtos criminosos",
+     "use_age_gate": "true",
+     "required_age": "12"
+    },
+    "steam_germany": {
+     "rating_generated": "1",
+     "rating": "12",
+     "required_age": "12",
+     "banned": "0",
+     "use_age_gate": "0",
+     "descriptors": "Alkohol / Tabak\nFantasy-Gewalt"
+    }
+   }
+  }
+ }
+}

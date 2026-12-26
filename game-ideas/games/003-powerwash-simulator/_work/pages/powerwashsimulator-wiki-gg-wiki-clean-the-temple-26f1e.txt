@@ -1,0 +1,186 @@
+ADDRESS: https://powerwashsimulator.wiki.gg/wiki/Clean_The_Temple
+READ ON: 2026-12-25
+
+# Clean The Temple - Official PowerWash Simulator Wiki
+
+From PowerWash Simulator Wiki
+
+Jump to navigation Jump to search
+
+Temple
+
+Thumbnail of the Temple level.
+
+Job Details
+
+Job Type
+
+Location
+
+Address
+
+Annie Mall Farm, Muckingham
+
+Client
+
+Annie Mall
+Annie Mall
+
+Job Income
+
+Detail Value
+
+$700.00
+
+Completion
+
+$50.00
+
+Total Price
+
+$750.00
+
+Job Unlock Details
+
+Unlocked At
+
+Clean The Drill
+(5 Stars)
+
+Clean The Carousel
+(3 Stars)
+
+Helps to Unlock
+
+Clean The Washroom
+(5 Stars)
+
+"Next door to my farm lives an order of the nicest, kindest, non-verbal monks whose temple is currently caked in manure, top to bottom. It's a heck of a story, I'll fill you in as you go, but basically, they're not here right now, and I thought it'd only be right and neighborly of me to get it hosed down in their absence. Something to give them a boost for when they return. They sure could do with one."
+
+-Annie Mall
+
+Clean The Temple is a Location in Career Mode. The job takes place next to the Annie Mall Farm, which is in the countryside of Muckingham. Annie Mall is the client who is the next-door neighbour of the monks living in the Temple.
+
+## Contents
+- 1 Types of Dirt
+- 2 Details
+- 3 Messages
+- 4 Achievements
+- 5 Trivia
+- 6 Gallery
+- 7 History
+- 8 References
+
+## Types of Dirt
+
+Main article: Dirt
+- Bird Poo
+- Dirt Streaks
+- Grime
+- Lichen
+- Manure
+- Moss
+- Mould
+- Rust
+
+## Details
+
+Details
+| Description | Value
+| Barge Boards (7) | $35.00
+| Braziers (2) | $4.00
+| Buttresses (8) | $64.00
+| Corner Posts (8) | $8.00
+| Doors (2) | $10.00
+| Door Decoration | $4.00
+| Eaves (10) | $60.00
+| Figureheads (6) | $24.00
+| Ledges (2) | $10.00
+| Overhangs (4) | $16.00
+| Pedestals (6) | $18.00
+| Roofs (12) | $84.00
+| Roof Ridges (7) | $21.00
+| Stairs | $3.00
+| Towers (2) | $16.00
+| Walls (27) | $135.00
+| Wall Bases (14) | $42.00
+| Wall Decoration | $3.00
+| Windows (13) | $39.00
+| Window Decorations (8) | $16.00
+| Window Frames (13) | $52.00
+| Wooden Trims (9) | $18.00
+| Stone Bases (9) | $18.00
+
+## Messages
+
+Messages
+| When unlocked Annie Mall Annie Mall; I've heard you're the unofficial top dog of the pressure washing game, but do you travel outta town? I've got a temple that's urgently in need of some TLC...
+| When starting to clean Annie Mall Annie Mall; So, where to start?; Well, you know all about the Mayor's pipeline, diverting all the water from the river to a 'secret' mining rig, right?; These monks have relied on that river to water their crops for time immemorial and now those crops are failing.
+| At 1 star Annie Mall Annie Mall; In a desperate act, the head monk's sent them all out on a pilgrimage of faith.; Now, I've no mind where they were headed, only that they took with them a vast multitude of eggs.
+| At 2 stars Annie Mall Annie Mall; Anyhoo, while the monks were gone we had a freakish twister.; Cursed thing scooped up all the freshly laid manure from my farm and deposited it all over their temple.
+| At 3 stars Annie Mall Annie Mall; Can you imagine how the monks would have felt if they returned to find their temple completely caked in cow excrement?; I mean for anyone, you'd see it as a sign, right?
+| At 4 stars Annie Mall Annie Mall; So, I thought, get the whole thing cleaned off, say the twister gave the temple some kind of sacred hose down, instead.; A secret lil 'miracle', just between the two of us.
+| At 5 stars Annie Mall Annie Mall; Goodness me! They said you were the best and now I'm a believer! The temple looks immaculate! That is going to give them such a lift, and I can look forward to many more years of free labor on the farm. Thanks again.
+
+## Achievements
+| | Gnome Sweet Gnome — 30 In the Temple, ensure the gnome is on the tower roof once the job is complete
+
+The Gnome Sweet Gnome Achievement can be earned during Career Mode or Free Play. If a player accidentally knocks off the gnome while washing the roof, they can exit the level before completing the job. Upon reload, the gnome should return to its spawn point on the roof.
+
+## Trivia
+- The access equipment available in the level are: Step Stool x1, Ladder x2, Scaffolding x1.
+- This level's gnome is the monk variation. The gnome is located on top of the highest Roof Ridge of the Temple's Tower.
+- The monks that reside in this temple likely threw eggs at the Mayor's mansion prior to the events of Clean The Mayor's Mansion.
+- In Clean The Stunt Plane, the Mayor tries and fails at a revenge egg-drop mission on the Temple.
+- The Mayor's pipeline and 'secret' mining rig are mentioned in several other jobs, including Clean The Frolic Boat and Clean The Solar Station.
+- Some of the Annie Mall Farm buildings can be seen behind the blue van. These include a silo, barn, and some barrels.
+- The first references for the design of the Temple were Norwegian stave churches built by the Norse. To avoid any real-world religious references, the level was "run through a blender of fantasy concept art with Norse, dwarven and Celtic styling".
+
+## Gallery
+
+Fully cleaned Temple.
+
+Annie Mall Farm buildings can be seen behind the van.
+
+Temple monk gnome.
+
+Gnome Sweet Gnome Achievement.
+
+Gnome Sweet Gnome Achievement.
+
+Rough early concept art of the Temple.
+
+## History
+- 0.5: Level added as part of Career Mode.
+- 1.0: Achievements added.
+
+## References
+- ↑ New Temple Level Coming in 0.5 - Dev Log #24 (2021-08-13). Archived from the original on August 13, 2021. Retrieved on October 15, 2023.
+| Career, Bonus, and Special Jobs
+| Locations
+| Neighbourhood | Clean The Back Garden • Clean The Bungalow • Clean The Detached House
+| Recreation Ground | Clean The Playground • Clean The Skatepark • Clean The Carousel • Clean The Helter Skelter • Clean The Ferris Wheel • Clean The Fortune Teller's Wagon
+| National Park | Clean The Shoe House • Clean The Forest Cottage • Clean The Tree House
+| Town | Clean The Fire Station • Clean The Washroom • Clean The Subway Platform
+| Desert | Clean The Ancient Statue • Clean The Ancient Monument
+| Other | Clean The Mayor's Mansion (Jefferson Avenue) • Clean The Temple (Countryside) • Clean The Lost City Palace (Pacific Ocean)
+| Vehicles
+| Home Garage | Clean The Van • Clean The Dirt Bike • Clean The Golf Cart • Clean The Motorbike and Sidecar • Clean The SUV • Clean The Penny Farthing • Clean The Drill
+| Neighbourhood | Clean The Vintage Car • Clean Grandpa Miller's Car • Clean The Recreation Vehicle
+| Town | Clean The Fire Truck • Clean The Fire Helicopter
+| Airport | Clean The Private Jet • Clean The Monster Truck • Clean The Stunt Plane
+| Other | Clean The Frolic Boat (Jefferson Avenue) • Clean The Fishing Boat (Marina) • Clean The Recreational Vehicle (Again) (Desert)
+| Bonus Jobs
+| Odd Jobs | Clean The Mars Rover • Clean The Gnome Fountain • Clean The Mini Golf Course • Clean The Steam Locomotive
+
+Retrieved from "https://powerwashsimulator.wiki.gg/wiki/Clean_The_Temple?oldid=5185"
+
+Categories:
+- Pages with broken file links
+- Levels
+- Maps
+- Locations
+- Career Mode
+
+Hidden category:
+- Pages with DRUID infoboxes

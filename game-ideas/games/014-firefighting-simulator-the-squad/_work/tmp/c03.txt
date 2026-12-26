@@ -1,0 +1,4 @@
+P975|50 missions|90%|layout|maps
+P84|XP|point|bonus|speed|trash|dumpster
+P718|park|mark|truck
+N331|vteř|sekund|5 s

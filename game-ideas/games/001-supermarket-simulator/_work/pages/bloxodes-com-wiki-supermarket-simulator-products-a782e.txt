@@ -1,0 +1,2482 @@
+ADDRESS: https://bloxodes.com/wiki/supermarket-simulator/products
+READ ON: 2026-12-25
+
+# All 186 Products and Brands in Supermarket Simulator
+
+Products are the goods you order, stock, price and sell to shoppers in Supermarket Simulator, from cereal and milk to frozen pizza and cleaning supplies. Each one has its own display type, so where it sits in your store matters just as much as what it is.
+
+Find an item in this collection
+
+Supermarket Simulator collection
+
+Jump to section
+
+View
+
+Showing 101 of 186 items.
+
+Display Type
+
+## Shelf
+
+105 items
+
+### Cereal (Chokipik)
+
+Stored on shelves; each delivery box contains 12 units.
+
+Brand
+
+Chokipik
+
+Display Type
+
+Shelf
+
+Units per Box
+
+12
+
+Unlocking License
+
+No license
+
+Required Store Level
+
+1
+
+### Sliced Bread (Ron's)
+
+Stored on shelves; each delivery box contains 12 units.
+
+Brand
+
+Ron's
+
+Display Type
+
+Shelf
+
+Units per Box
+
+12
+
+Unlocking License
+
+No license
+
+Required Store Level
+
+1
+
+### Flour (Kraftung)
+
+Stored on shelves; each delivery box contains 8 units.
+
+Brand
+
+Kraftung
+
+Display Type
+
+Shelf
+
+Units per Box
+
+8
+
+Unlocking License
+
+No license
+
+Required Store Level
+
+1
+
+### Oil (Lespieds)
+
+Stored on shelves; each delivery box contains 12 units.
+
+Brand
+
+Lespieds
+
+Display Type
+
+Shelf
+
+Units per Box
+
+12
+
+Unlocking License
+
+No license
+
+Required Store Level
+
+1
+
+### Pasta (Panzati)
+
+Stored on shelves; each delivery box contains 8 units.
+
+Brand
+
+Panzati
+
+Display Type
+
+Shelf
+
+Units per Box
+
+8
+
+Unlocking License
+
+No license
+
+Required Store Level
+
+1
+
+### Sugar Powdered (Susu)
+
+Stored on shelves; each delivery box contains 12 units.
+
+Brand
+
+Susu
+
+Display Type
+
+Shelf
+
+Units per Box
+
+12
+
+Unlocking License
+
+No license
+
+Required Store Level
+
+1
+
+### Coffee Dark Roast (Narvalo)
+
+Stored on shelves; each delivery box contains 8 units.
+
+Brand
+
+Narvalo
+
+Display Type
+
+Shelf
+
+Units per Box
+
+8
+
+Unlocking License
+
+Product License 1
+
+Required Store Level
+
+3
+
+### Tea Black (Tea Palace)
+
+Stored on shelves; each delivery box contains 20 units.
+
+Brand
+
+Tea Palace
+
+Display Type
+
+Shelf
+
+Units per Box
+
+20
+
+Unlocking License
+
+Product License 1
+
+Required Store Level
+
+3
+
+### Peanut Butter (PB's)
+
+Stored on shelves; each delivery box contains 12 units.
+
+Brand
+
+PB's
+
+Display Type
+
+Shelf
+
+Units per Box
+
+12
+
+Unlocking License
+
+Product License 2
+
+Required Store Level
+
+6
+
+### Flour (Farine)
+
+Stored on shelves; each delivery box contains 8 units.
+
+Brand
+
+Farine
+
+Display Type
+
+Shelf
+
+Units per Box
+
+8
+
+Unlocking License
+
+Product License 2
+
+Required Store Level
+
+6
+
+### Olive Oil (Tupiges)
+
+Stored on shelves; each delivery box contains 12 units.
+
+Brand
+
+Tupiges
+
+Display Type
+
+Shelf
+
+Units per Box
+
+12
+
+Unlocking License
+
+Product License 2
+
+Required Store Level
+
+6
+
+### Pasta Spaghetti (Elo)
+
+Stored on shelves; each delivery box contains 8 units.
+
+Brand
+
+Elo
+
+Display Type
+
+Shelf
+
+Units per Box
+
+8
+
+Unlocking License
+
+Product License 2
+
+Required Store Level
+
+6
+
+### Rice Basmati (Lustupacru)
+
+Stored on shelves; each delivery box contains 10 units.
+
+Brand
+
+Lustupacru
+
+Display Type
+
+Shelf
+
+Units per Box
+
+10
+
+Unlocking License
+
+Product License 2
+
+Required Store Level
+
+6
+
+### Salt (Labalaine)
+
+Stored on shelves; each delivery box contains 16 units.
+
+Brand
+
+Labalaine
+
+Display Type
+
+Shelf
+
+Units per Box
+
+16
+
+Unlocking License
+
+Product License 2
+
+Required Store Level
+
+6
+
+### Milk 6-Pack (Labol)
+
+Stored on shelves; each delivery box contains 6 units.
+
+Brand
+
+Labol
+
+Display Type
+
+Shelf
+
+Units per Box
+
+6
+
+Unlocking License
+
+Product License 3
+
+Required Store Level
+
+9
+
+### Cake (Bon Papa)
+
+Stored on shelves; each delivery box contains 15 units.
+
+Brand
+
+Bon Papa
+
+Display Type
+
+Shelf
+
+Units per Box
+
+15
+
+Unlocking License
+
+Product License 4
+
+Required Store Level
+
+9
+
+### Cake (Pépites)
+
+Stored on shelves; each delivery box contains 18 units.
+
+Brand
+
+Pépites
+
+Display Type
+
+Shelf
+
+Units per Box
+
+18
+
+Unlocking License
+
+Product License 4
+
+Required Store Level
+
+9
+
+### Candy (Bonbek)
+
+Stored on shelves; each delivery box contains 12 units.
+
+Brand
+
+Bonbek
+
+Display Type
+
+Shelf
+
+Units per Box
+
+12
+
+Unlocking License
+
+Product License 4
+
+Required Store Level
+
+9
+
+### Cereal (Crispy Chibi)
+
+Stored on shelves; each delivery box contains 12 units.
+
+Brand
+
+Crispy Chibi
+
+Display Type
+
+Shelf
+
+Units per Box
+
+12
+
+Unlocking License
+
+Product License 4
+
+Required Store Level
+
+9
+
+### Chocolate Bar (Chocotte)
+
+Stored on shelves; each delivery box contains 12 units.
+
+Brand
+
+Chocotte
+
+Display Type
+
+Shelf
+
+Units per Box
+
+12
+
+Unlocking License
+
+Product License 4
+
+Required Store Level
+
+9
+
+### Bleach (Jaja Vevel)
+
+Stored on shelves; each delivery box contains 8 units.
+
+Brand
+
+Jaja Vevel
+
+Display Type
+
+Shelf
+
+Units per Box
+
+8
+
+Unlocking License
+
+Product License 5
+
+Required Store Level
+
+12
+
+### Cleaner (Touprop)
+
+Stored on shelves; each delivery box contains 12 units.
+
+Brand
+
+Touprop
+
+Display Type
+
+Shelf
+
+Units per Box
+
+12
+
+Unlocking License
+
+Product License 5
+
+Required Store Level
+
+12
+
+### Dishwasher Tablet (Cleandish)
+
+Stored on shelves; each delivery box contains 12 units.
+
+Brand
+
+Cleandish
+
+Display Type
+
+Shelf
+
+Units per Box
+
+12
+
+Unlocking License
+
+Product License 5
+
+Required Store Level
+
+12
+
+### Hand Soap (Savion)
+
+Stored on shelves; each delivery box contains 12 units.
+
+Brand
+
+Savion
+
+Display Type
+
+Shelf
+
+Units per Box
+
+12
+
+Unlocking License
+
+Product License 5
+
+Required Store Level
+
+12
+
+### Shampoo (Kaya)
+
+Stored on shelves; each delivery box contains 12 units.
+
+Brand
+
+Kaya
+
+Display Type
+
+Shelf
+
+Units per Box
+
+12
+
+Unlocking License
+
+Product License 5
+
+Required Store Level
+
+12
+
+### Toilet Paper (Poudou)
+
+Stored on shelves; each delivery box contains 4 units.
+
+Brand
+
+Poudou
+
+Display Type
+
+Shelf
+
+Units per Box
+
+4
+
+Unlocking License
+
+Product License 5
+
+Required Store Level
+
+12
+
+### Honey (Hone)
+
+Stored on shelves; each delivery box contains 12 units.
+
+Brand
+
+Hone
+
+Display Type
+
+Shelf
+
+Units per Box
+
+12
+
+Unlocking License
+
+Product License 6
+
+Required Store Level
+
+12
+
+### Sugar Powdered (Pablo)
+
+Stored on shelves; each delivery box contains 12 units.
+
+Brand
+
+Pablo
+
+Display Type
+
+Shelf
+
+Units per Box
+
+12
+
+Unlocking License
+
+Product License 6
+
+Required Store Level
+
+12
+
+### Cereal (Honey Bees)
+
+Stored on shelves; each delivery box contains 12 units.
+
+Brand
+
+Honey Bees
+
+Display Type
+
+Shelf
+
+Units per Box
+
+12
+
+Unlocking License
+
+Product License 8
+
+Required Store Level
+
+13
+
+### Potato Bag (Miam)
+
+Stored on shelves; each delivery box contains 4 units.
+
+Brand
+
+Miam
+
+Display Type
+
+Shelf
+
+Units per Box
+
+4
+
+Unlocking License
+
+Product License 8
+
+Required Store Level
+
+13
+
+### Coffee Light Roast (Narvalo)
+
+Stored on shelves; each delivery box contains 8 units.
+
+Brand
+
+Narvalo
+
+Display Type
+
+Shelf
+
+Units per Box
+
+8
+
+Unlocking License
+
+Product License 9
+
+Required Store Level
+
+16
+
+### Pasta Elbows (Lustupacru)
+
+Stored on shelves; each delivery box contains 8 units.
+
+Brand
+
+Lustupacru
+
+Display Type
+
+Shelf
+
+Units per Box
+
+8
+
+Unlocking License
+
+Product License 9
+
+Required Store Level
+
+16
+
+### Sugar Brown (Susu)
+
+Stored on shelves; each delivery box contains 12 units.
+
+Brand
+
+Susu
+
+Display Type
+
+Shelf
+
+Units per Box
+
+12
+
+Unlocking License
+
+Product License 9
+
+Required Store Level
+
+16
+
+### Tea Green (Tea Palace)
+
+Stored on shelves; each delivery box contains 20 units.
+
+Brand
+
+Tea Palace
+
+Display Type
+
+Shelf
+
+Units per Box
+
+20
+
+Unlocking License
+
+Product License 9
+
+Required Store Level
+
+16
+
+### Hot Sauce (Hothot)
+
+Stored on shelves; each delivery box contains 12 units.
+
+Brand
+
+Hothot
+
+Display Type
+
+Shelf
+
+Units per Box
+
+12
+
+Unlocking License
+
+Product License 11
+
+Required Store Level
+
+20
+
+### Ketchup (Kekette)
+
+Stored on shelves; each delivery box contains 12 units.
+
+Brand
+
+Kekette
+
+Display Type
+
+Shelf
+
+Units per Box
+
+12
+
+Unlocking License
+
+Product License 11
+
+Required Store Level
+
+20
+
+### Mayonnaise (Yoyo)
+
+Stored on shelves; each delivery box contains 12 units.
+
+Brand
+
+Yoyo
+
+Display Type
+
+Shelf
+
+Units per Box
+
+12
+
+Unlocking License
+
+Product License 11
+
+Required Store Level
+
+20
+
+### Beer Blonde Ale 6-Pack (Fess)
+
+Stored on shelves; each delivery box contains 18 units.
+
+Brand
+
+Fess
+
+Display Type
+
+Shelf
+
+Units per Box
+
+18
+
+Unlocking License
+
+Product License 13
+
+Required Store Level
+
+30
+
+### Beer Blonde Ale Keg (Fess)
+
+Stored on shelves; each delivery box contains 6 units.
+
+Brand
+
+Fess
+
+Display Type
+
+Shelf
+
+Units per Box
+
+6
+
+Unlocking License
+
+Product License 13
+
+Required Store Level
+
+30
+
+### Chips (Covidos)
+
+Stored on shelves; each delivery box contains 16 units.
+
+Brand
+
+Covidos
+
+Display Type
+
+Shelf
+
+Units per Box
+
+16
+
+Unlocking License
+
+Product License 13
+
+Required Store Level
+
+30
+
+### Vodka (Eay)
+
+Stored on shelves; each delivery box contains 12 units.
+
+Brand
+
+Eay
+
+Display Type
+
+Shelf
+
+Units per Box
+
+12
+
+Unlocking License
+
+Product License 13
+
+Required Store Level
+
+30
+
+### Chips (Chipos)
+
+Stored on shelves; each delivery box contains 16 units.
+
+Brand
+
+Chipos
+
+Display Type
+
+Shelf
+
+Units per Box
+
+16
+
+Unlocking License
+
+Product License 14
+
+Required Store Level
+
+30
+
+### Flour (Sublett's)
+
+Stored on shelves; each delivery box contains 8 units.
+
+Brand
+
+Sublett's
+
+Display Type
+
+Shelf
+
+Units per Box
+
+8
+
+Unlocking License
+
+Product License 14
+
+Required Store Level
+
+30
+
+### Mashed Potatoes (Puray)
+
+Stored on shelves; each delivery box contains 12 units.
+
+Brand
+
+Puray
+
+Display Type
+
+Shelf
+
+Units per Box
+
+12
+
+Unlocking License
+
+Product License 14
+
+Required Store Level
+
+30
+
+### Pepper (Afyon)
+
+Stored on shelves; each delivery box contains 16 units.
+
+Brand
+
+Afyon
+
+Display Type
+
+Shelf
+
+Units per Box
+
+16
+
+Unlocking License
+
+Product License 14
+
+Required Store Level
+
+30
+
+### Rice (Elo)
+
+Stored on shelves; each delivery box contains 10 units.
+
+Brand
+
+Elo
+
+Display Type
+
+Shelf
+
+Units per Box
+
+10
+
+Unlocking License
+
+Product License 14
+
+Required Store Level
+
+30
+
+### Sandwich Bread (Ron's)
+
+Stored on shelves; each delivery box contains 8 units.
+
+Brand
+
+Ron's
+
+Display Type
+
+Shelf
+
+Units per Box
+
+8
+
+Unlocking License
+
+Product License 14
+
+Required Store Level
+
+30
+
+### Sugar Powdered (Boully)
+
+Stored on shelves; each delivery box contains 12 units.
+
+Brand
+
+Boully
+
+Display Type
+
+Shelf
+
+Units per Box
+
+12
+
+Unlocking License
+
+Product License 14
+
+Required Store Level
+
+30
+
+### Bleach (WC Boeff)
+
+Stored on shelves; each delivery box contains 6 units.
+
+Brand
+
+WC Boeff
+
+Display Type
+
+Shelf
+
+Units per Box
+
+6
+
+Unlocking License
+
+Product License 15
+
+Required Store Level
+
+42
+
+### Cleaner (Kilemol)
+
+Stored on shelves; each delivery box contains 12 units.
+
+Brand
+
+Kilemol
+
+Display Type
+
+Shelf
+
+Units per Box
+
+12
+
+Unlocking License
+
+Product License 15
+
+Required Store Level
+
+42
+
+### Dishwasher Tablet (Boum)
+
+Stored on shelves; each delivery box contains 12 units.
+
+Brand
+
+Boum
+
+Display Type
+
+Shelf
+
+Units per Box
+
+12
+
+Unlocking License
+
+Product License 15
+
+Required Store Level
+
+42
+
+### Cleaner (Yamo)
+
+Stored on shelves; each delivery box contains 12 units.
+
+Brand
+
+Yamo
+
+Display Type
+
+Shelf
+
+Units per Box
+
+12
+
+Unlocking License
+
+Product License 15
+
+Required Store Level
+
+42
+
+### Dish Soap Durian (Sapu)
+
+Stored on shelves; each delivery box contains 12 units.
+
+Brand
+
+Sapu
+
+Display Type
+
+Shelf
+
+Units per Box
+
+12
+
+Unlocking License
+
+Product License 15
+
+Required Store Level
+
+42
+
+### Toilet Paper (Bidet)
+
+Stored on shelves; each delivery box contains 4 units.
+
+Brand
+
+Bidet
+
+Display Type
+
+Shelf
+
+Units per Box
+
+4
+
+Unlocking License
+
+Product License 15
+
+Required Store Level
+
+42
+
+### Coffee Medium Roast (Narvalo)
+
+Stored on shelves; each delivery box contains 8 units.
+
+Brand
+
+Narvalo
+
+Display Type
+
+Shelf
+
+Units per Box
+
+8
+
+Unlocking License
+
+Product License 17
+
+Required Store Level
+
+42
+
+### Sugar Light Brown (Daron)
+
+Stored on shelves; each delivery box contains 12 units.
+
+Brand
+
+Daron
+
+Display Type
+
+Shelf
+
+Units per Box
+
+12
+
+Unlocking License
+
+Product License 17
+
+Required Store Level
+
+42
+
+### Beer Lager 6-Pack (Teochew)
+
+Stored on shelves; each delivery box contains 18 units.
+
+Brand
+
+Teochew
+
+Display Type
+
+Shelf
+
+Units per Box
+
+18
+
+Unlocking License
+
+Product License 19
+
+Required Store Level
+
+56
+
+### Beer Lager Keg (Teochew)
+
+Stored on shelves; each delivery box contains 6 units.
+
+Brand
+
+Teochew
+
+Display Type
+
+Shelf
+
+Units per Box
+
+6
+
+Unlocking License
+
+Product License 19
+
+Required Store Level
+
+56
+
+### Vodka (Magnat)
+
+Stored on shelves; each delivery box contains 12 units.
+
+Brand
+
+Magnat
+
+Display Type
+
+Shelf
+
+Units per Box
+
+12
+
+Unlocking License
+
+Product License 19
+
+Required Store Level
+
+56
+
+### Whiskey (Grand Marnier)
+
+Stored on shelves; each delivery box contains 12 units.
+
+Brand
+
+Grand Marnier
+
+Display Type
+
+Shelf
+
+Units per Box
+
+12
+
+Unlocking License
+
+Product License 19
+
+Required Store Level
+
+56
+
+### Wine (Chebon)
+
+Stored on shelves; each delivery box contains 12 units.
+
+Brand
+
+Chebon
+
+Display Type
+
+Shelf
+
+Units per Box
+
+12
+
+Unlocking License
+
+Product License 19
+
+Required Store Level
+
+56
+
+### Pasta Penne (Parillo)
+
+Stored on shelves; each delivery box contains 8 units.
+
+Brand
+
+Parillo
+
+Display Type
+
+Shelf
+
+Units per Box
+
+8
+
+Unlocking License
+
+Product License 20
+
+Required Store Level
+
+56
+
+### Rice Long Grain (Uncle Tony's)
+
+Stored on shelves; each delivery box contains 10 units.
+
+Brand
+
+Uncle Tony's
+
+Display Type
+
+Shelf
+
+Units per Box
+
+10
+
+Unlocking License
+
+Product License 20
+
+Required Store Level
+
+56
+
+### Sugar Cane (Daron)
+
+Stored on shelves; each delivery box contains 12 units.
+
+Brand
+
+Daron
+
+Display Type
+
+Shelf
+
+Units per Box
+
+12
+
+Unlocking License
+
+Product License 20
+
+Required Store Level
+
+56
+
+### Cleaner (Wesh)
+
+Stored on shelves; each delivery box contains 12 units.
+
+Brand
+
+Wesh
+
+Display Type
+
+Shelf
+
+Units per Box
+
+12
+
+Unlocking License
+
+Product License 22
+
+Required Store Level
+
+70
+
+### Dishwasher Tablet (Cemagik)
+
+Stored on shelves; each delivery box contains 8 units.
+
+Brand
+
+Cemagik
+
+Display Type
+
+Shelf
+
+Units per Box
+
+8
+
+Unlocking License
+
+Product License 22
+
+Required Store Level
+
+70
+
+### Dish Soap Lemon (Mouss)
+
+Stored on shelves; each delivery box contains 12 units.
+
+Brand
+
+Mouss
+
+Display Type
+
+Shelf
+
+Units per Box
+
+12
+
+Unlocking License
+
+Product License 22
+
+Required Store Level
+
+70
+
+### Fabric Softener (Souplesse)
+
+Stored on shelves; each delivery box contains 12 units.
+
+Brand
+
+Souplesse
+
+Display Type
+
+Shelf
+
+Units per Box
+
+12
+
+Unlocking License
+
+Product License 22
+
+Required Store Level
+
+70
+
+### Book (Abc)
+
+Stored on shelves; each delivery box contains 8 units.
+
+Brand
+
+Abc
+
+Display Type
+
+Shelf
+
+Units per Box
+
+8
+
+Unlocking License
+
+Product License 23
+
+Required Store Level
+
+70
+
+### Book (Colors)
+
+Stored on shelves; each delivery box contains 8 units.
+
+Brand
+
+Colors
+
+Display Type
+
+Shelf
+
+Units per Box
+
+8
+
+Unlocking License
+
+Product License 23
+
+Required Store Level
+
+70
+
+### Book (Donnine)
+
+Stored on shelves; each delivery box contains 8 units.
+
+Brand
+
+Donnine
+
+Display Type
+
+Shelf
+
+Units per Box
+
+8
+
+Unlocking License
+
+Product License 23
+
+Required Store Level
+
+70
+
+### Book (Electromagnetic Field)
+
+Stored on shelves; each delivery box contains 8 units.
+
+Brand
+
+Electromagnetic Field
+
+Display Type
+
+Shelf
+
+Units per Box
+
+8
+
+Unlocking License
+
+Product License 23
+
+Required Store Level
+
+70
+
+### Book (I Won't Share)
+
+Stored on shelves; each delivery box contains 8 units.
+
+Brand
+
+I Won't Share
+
+Display Type
+
+Shelf
+
+Units per Box
+
+8
+
+Unlocking License
+
+Product License 23
+
+Required Store Level
+
+70
+
+### Book (Mother And Child)
+
+Stored on shelves; each delivery box contains 8 units.
+
+Brand
+
+Mother And Child
+
+Display Type
+
+Shelf
+
+Units per Box
+
+8
+
+Unlocking License
+
+Product License 23
+
+Required Store Level
+
+70
+
+### Cleaner (Le Triangle)
+
+Stored on shelves; each delivery box contains 12 units.
+
+Brand
+
+Le Triangle
+
+Display Type
+
+Shelf
+
+Units per Box
+
+12
+
+Unlocking License
+
+Product License 24
+
+Required Store Level
+
+70
+
+### Cat Food (Miaoumiam)
+
+Stored on shelves; each delivery box contains 12 units.
+
+Brand
+
+Miaoumiam
+
+Display Type
+
+Shelf
+
+Units per Box
+
+12
+
+Unlocking License
+
+Product License 24
+
+Required Store Level
+
+70
+
+### Cat Food (Patpat)
+
+Stored on shelves; each delivery box contains 12 units.
+
+Brand
+
+Patpat
+
+Display Type
+
+Shelf
+
+Units per Box
+
+12
+
+Unlocking License
+
+Product License 24
+
+Required Store Level
+
+70
+
+### Dog Food (Patpat)
+
+Stored on shelves; each delivery box contains 16 units.
+
+Brand
+
+Patpat
+
+Display Type
+
+Shelf
+
+Units per Box
+
+16
+
+Unlocking License
+
+Product License 24
+
+Required Store Level
+
+70
+
+### Cake (Gerbe)
+
+Stored on shelves; each delivery box contains 15 units.
+
+Brand
+
+Gerbe
+
+Display Type
+
+Shelf
+
+Units per Box
+
+15
+
+Unlocking License
+
+Product License 25
+
+Required Store Level
+
+81
+
+### Cake (Marbré)
+
+Stored on shelves; each delivery box contains 18 units.
+
+Brand
+
+Marbré
+
+Display Type
+
+Shelf
+
+Units per Box
+
+18
+
+Unlocking License
+
+Product License 25
+
+Required Store Level
+
+81
+
+### Chips (Vin's)
+
+Stored on shelves; each delivery box contains 16 units.
+
+Brand
+
+Vin's
+
+Display Type
+
+Shelf
+
+Units per Box
+
+16
+
+Unlocking License
+
+Product License 25
+
+Required Store Level
+
+81
+
+### Chocolate Spread (Patatartine)
+
+Stored on shelves; each delivery box contains 12 units.
+
+Brand
+
+Patatartine
+
+Display Type
+
+Shelf
+
+Units per Box
+
+12
+
+Unlocking License
+
+Product License 25
+
+Required Store Level
+
+81
+
+### Soda Can 6-Pack (Cola)
+
+Stored on shelves; each delivery box contains 24 units.
+
+Brand
+
+Cola
+
+Display Type
+
+Shelf
+
+Units per Box
+
+24
+
+Unlocking License
+
+Product License 25
+
+Required Store Level
+
+81
+
+### Soda Can 6-Pack (Zap)
+
+Stored on shelves; each delivery box contains 24 units.
+
+Brand
+
+Zap
+
+Display Type
+
+Shelf
+
+Units per Box
+
+24
+
+Unlocking License
+
+Product License 25
+
+Required Store Level
+
+81
+
+### Fabric Softener (Toudou)
+
+Stored on shelves; each delivery box contains 12 units.
+
+Brand
+
+Toudou
+
+Display Type
+
+Shelf
+
+Units per Box
+
+12
+
+Unlocking License
+
+Product License 26
+
+Required Store Level
+
+81
+
+### Paper Towel (Compact)
+
+Stored on shelves; each delivery box contains 4 units.
+
+Brand
+
+Compact
+
+Display Type
+
+Shelf
+
+Units per Box
+
+4
+
+Unlocking License
+
+Product License 26
+
+Required Store Level
+
+81
+
+### Toilet Paper (Petus)
+
+Stored on shelves; each delivery box contains 4 units.
+
+Brand
+
+Petus
+
+Display Type
+
+Shelf
+
+Units per Box
+
+4
+
+Unlocking License
+
+Product License 26
+
+Required Store Level
+
+81
+
+### Toothpaste (Signoulos)
+
+Stored on shelves; each delivery box contains 16 units.
+
+Brand
+
+Signoulos
+
+Display Type
+
+Shelf
+
+Units per Box
+
+16
+
+Unlocking License
+
+Product License 26
+
+Required Store Level
+
+81
+
+### Book (Krok)
+
+Stored on shelves; each delivery box contains 8 units.
+
+Brand
+
+Krok
+
+Display Type
+
+Shelf
+
+Units per Box
+
+8
+
+Unlocking License
+
+Product License 27
+
+Required Store Level
+
+81
+
+### Book (Once Upon A Time)
+
+Stored on shelves; each delivery box contains 8 units.
+
+Brand
+
+Once Upon A Time
+
+Display Type
+
+Shelf
+
+Units per Box
+
+8
+
+Unlocking License
+
+Product License 27
+
+Required Store Level
+
+81
+
+### Book (Piticha)
+
+Stored on shelves; each delivery box contains 8 units.
+
+Brand
+
+Piticha
+
+Display Type
+
+Shelf
+
+Units per Box
+
+8
+
+Unlocking License
+
+Product License 27
+
+Required Store Level
+
+81
+
+### Book (The Surprise)
+
+Stored on shelves; each delivery box contains 8 units.
+
+Brand
+
+The Surprise
+
+Display Type
+
+Shelf
+
+Units per Box
+
+8
+
+Unlocking License
+
+Product License 27
+
+Required Store Level
+
+81
+
+### Book (Vintage Story)
+
+Stored on shelves; each delivery box contains 8 units.
+
+Brand
+
+Vintage Story
+
+Display Type
+
+Shelf
+
+Units per Box
+
+8
+
+Unlocking License
+
+Product License 27
+
+Required Store Level
+
+81
+
+### Book (Wombat)
+
+Stored on shelves; each delivery box contains 8 units.
+
+Brand
+
+Wombat
+
+Display Type
+
+Shelf
+
+Units per Box
+
+8
+
+Unlocking License
+
+Product License 27
+
+Required Store Level
+
+81
+
+### Cake (Prairie)
+
+Stored on shelves; each delivery box contains 18 units.
+
+Brand
+
+Prairie
+
+Display Type
+
+Shelf
+
+Units per Box
+
+18
+
+Unlocking License
+
+Product License 28
+
+Required Store Level
+
+81
+
+### Cake (St Michmich)
+
+Stored on shelves; each delivery box contains 15 units.
+
+Brand
+
+St Michmich
+
+Display Type
+
+Shelf
+
+Units per Box
+
+15
+
+Unlocking License
+
+Product License 28
+
+Required Store Level
+
+81
+
+### Chocolate Bar (Denorme)
+
+Stored on shelves; each delivery box contains 12 units.
+
+Brand
+
+Denorme
+
+Display Type
+
+Shelf
+
+Units per Box
+
+12
+
+Unlocking License
+
+Product License 28
+
+Required Store Level
+
+81
+
+### Chocolate Powder (Boudain)
+
+Stored on shelves; each delivery box contains 8 units.
+
+Brand
+
+Boudain
+
+Display Type
+
+Shelf
+
+Units per Box
+
+8
+
+Unlocking License
+
+Product License 28
+
+Required Store Level
+
+81
+
+### Sugar (Daron)
+
+Stored on shelves; each delivery box contains 12 units.
+
+Brand
+
+Daron
+
+Display Type
+
+Shelf
+
+Units per Box
+
+12
+
+Unlocking License
+
+Product License 28
+
+Required Store Level
+
+81
+
+### Beer Blonde Ale 6-Pack (BK)
+
+Stored on shelves; each delivery box contains 18 units.
+
+Brand
+
+BK
+
+Display Type
+
+Shelf
+
+Units per Box
+
+18
+
+Unlocking License
+
+Product License 29
+
+Required Store Level
+
+90
+
+### Beer Blonde Ale Keg (Degl)
+
+Stored on shelves; each delivery box contains 6 units.
+
+Brand
+
+Degl
+
+Display Type
+
+Shelf
+
+Units per Box
+
+6
+
+Unlocking License
+
+Product License 29
+
+Required Store Level
+
+90
+
+## What Products Are in Supermarket Simulator
+
+The range looks a lot like a real supermarket. You start with the staples, such as cereal, bread, flour, cooking oil, pasta and sugar. Later come dairy and eggs, bottled water and juice, frozen food like pizza and fries, and drinks such as soda, beer and wine. Household goods like bleach, dish soap, toilet paper and toothpaste sit alongside pet food, books, and fresh fruit and vegetables. A wide range matters because shoppers leave happier when they can find what they came for.
+
+## How to Get Products for Your Store
+
+You place stock orders through an in-game computer, and the boxes are delivered to your store. Once they arrive, you carry them into the storage room, unpack them and get them ready for display. You can also buy goods from local markets around town, which sell them for less. The catch is that you have to go there and bring the boxes back yourself, so they take more of your time. Stock sitting in the storage room earns nothing, so the quicker it reaches the floor, the sooner it sells.
+
+## Where Products Go: Shelves, Fridges, Freezers and Produce
+
+Every product has a display type, and that decides where you put it. Most products go on shelves, including dry food, snacks, cleaning supplies and many drinks. Fridges hold dairy, eggs, cheese, yogurt, chilled meals, fish and meat, along with bottled water and some soda. Freezers are for frozen food like chicken, fries, pizza, ice cream and frozen vegetables.
+
+Fresh fruit and vegetables are the exception. They sit on their own produce stalls and are sold by weight, so you need a scale, and each one comes from one of the three fruit and vegetable licenses. Knowing which display a product needs before you start unpacking saves a lot of back-and-forth in the storage room.
+
+## How to Unlock New Products
+
+New products come from licenses, and you unlock them as your store grows. Store level decides which licenses are open to you, and cash decides whether you can afford them. Dairy and eggs come with the first license you can buy, and frozen food follows a little later. Later licenses cost more, so the range grows in stages rather than all at once. A wider range gives shoppers more to choose from, so it pays to unlock new licenses as soon as you can afford them.
+
+## How Pricing and Restocking Work
+
+You set the prices yourself, and some products change price every day, so it pays to check prices before you buy. Buying when costs drop keeps your spending down. The goal is to price high enough to make a profit but low enough that customers still buy. Low prices sell out quickly and mean more restocking trips, while high prices slow sales and cut down on refills.
+
+Shelves can't be left empty, and restocking takes you away from the checkout, so customers may wait in line while you do it. Box sizes change how often that happens. A box of toilet paper holds only a few rolls, while a box of tea holds many times more, so one box of tea covers far more sales than one box of toilet paper.
+
+## FAQ
+
+Q.
+Can I stop selling a product I don't want?
+
+Yes. You can switch a purchased license off, which hides its products from the Market and Pricing screens. You can bring them back later without buying the license again.
+
+Q.
+Can I hire someone to restock shelves?
+
+Yes, restockers can be hired, but you first need the storage room upgrade and some racks for them. Once hired, they handle the restocking runs instead of you.

@@ -1,0 +1,75 @@
+<<<OLD
+| https://futurlab.freshdesk.com/support/solutions/articles/204000086285-powerwash-splashout-faq | the Fortnite island |
+===NEW
+| https://futurlab.freshdesk.com/support/solutions/articles/204000086285-powerwash-splashout-faq | the Fortnite island |
+| https://futurlab.freshdesk.com/support/solutions/articles/204000077179-stuck-on-99-and-can-t-finish-the-job | the studio's advice for the last dirt |
+| https://www.xbox.com/en-GB/games/store/powerwash-simulator/9nhdjc0nw20m | PEGI 3, release on Xbox, cloud play |
+| https://www.playstation.com/en-gb/games/powerwash-simulator/ | players, vibration, languages |
+| https://www.nintendo.com/us/store/products/powerwash-simulator-switch/ | size, play modes, languages |
+| https://www.esrb.org/ratings/38056/power-wash-simulator/ | USA age rating |
+| https://www.gamedeveloper.com/business/report-futurlab-makes-layoffs-without-informing-team-leads-or-managers | the studio's job cuts |
+>>>
+<<<OLD
+| https://steamcommunity.com/app/1290000/guides/?browsefilter=toprated | list of players' guides |
+===NEW
+| https://steamcommunity.com/app/1290000/guides/?browsefilter=toprated | list of players' guides |
+| https://steamcommunity.com/sharedfiles/filedetails/?id=2835292460 | a players' guide; its text did not come through, nothing used |
+| https://godisageek.com/2023/06/powerwash-simulator-gets-boxed-edition-out-now/ | boxed editions, June 2023 |
+| https://platprices.com/guides/platget/powerwash-simulator-trophy-guide/ | PlayStation shares of the achievements Steam does not show |
+| https://www.ludo.guide/guide/powerwash-simulator/getting-started/basic-controls-movement | read, not used: looks unreliable |
+| https://www.steaminputdb.com/app/1290000 | read, not used: players' controller layouts |
+
+**The independent wiki** (players' wiki, read page by page; used for part lists, dirt per job, climbing aids, job messages, challenge limits, shop prices, clothes, options):
+
+| Address | What came from it |
+|---|---|
+| https://powerwashsimulator.wiki.gg/ , /wiki/Career_Mode , /wiki/Category:Levels , /wiki/Free_Play | lists of jobs, rules |
+| https://powerwashsimulator.wiki.gg/wiki/Challenge_Mode | all challenge limits |
+| https://powerwashsimulator.wiki.gg/wiki/Shop and /wiki/Power_Washers_%26_Extensions and /wiki/Nozzles | prices, ranges, soap totals |
+| https://powerwashsimulator.wiki.gg/wiki/Clothing and /wiki/Modifications | suits, gloves, washer skins |
+| https://powerwashsimulator.wiki.gg/wiki/Options and /wiki/Controls | settings (the Controls page is empty) |
+| https://powerwashsimulator.wiki.gg/wiki/Dirt | dirt layers |
+| https://powerwashsimulator.wiki.gg/wiki/Clients and /wiki/Bonus_Jobs | clients, bonus jobs and their versions |
+| https://powerwashsimulator.wiki.gg/wiki/Clean_The_NAME (NAME as the job is called, for all 38 career jobs and 12 bonus jobs), /wiki/Clean_Grandpa_Miller%27s_Car , /wiki/Clean_Santa%27s_Workshop , /wiki/Clean_The_Cruise_Ship_Sun_Deck | one page per job: parts with values, dirt, aids, messages, gnome |
+| https://powerwashsimulator.wiki.gg/wiki/Airbuster , /wiki/Bikini_Bottom_Bus , /wiki/Caterpillar%27s_Mushroom | three pack jobs, looked at |
+>>>
+<<<OLD
+| https://apps.apple.com/us/app/id1599774747 | Power Wash Cleaning Games: the same |
+===NEW
+| https://apps.apple.com/us/app/id1599774747 | Power Wash Cleaning Games: the same |
+| https://opencritic.com/game/18490/spray-paint-simulator | marks of Spray Paint Simulator |
+| https://store.steampowered.com/app/NUMBER/ for 1290000, 2968420, 2464650, 246900, 613100, 1190970, 1040200, 1480560, 1161580, 1135690, 2240080, 1644940, 1856030, 1811340, 3402720 | share of positive reviews, store pictures |
+| https://api.steampowered.com/IUserReviewsService/GetAppReviews/v1/ for 2968420, 246900, 1190970, 1040200, 1644940, 1811340, 3402720 | what players of the rivals praise and blame |
+>>>
+<<<OLD
+| https://store.steampowered.com/api/appdetails?appids=2983900 | Ice Rink, winter 2024 |
+===NEW
+| https://store.steampowered.com/api/appdetails?appids=2983900 | Ice Rink, winter 2024 |
+| https://store.steampowered.com/api/appdetails?appids=1290000, 2968420 and the pack numbers, with `&l=english` or `&cc=us` added | the same data in other forms |
+>>>
+<<<OLD
+| https://www.familygamingdatabase.com/game/PowerWash+Simulator | refuses programs | the PEGI number |
+===NEW
+| https://www.familygamingdatabase.com/game/PowerWash+Simulator and /accessibility/PowerWash+Simulator | refuses programs | nothing important; PEGI came from the Xbox store |
+| https://pegi.info/search-pegi?q=PowerWash%20Simulator | refuses programs | the same |
+| https://www.trueachievements.com/game/PowerWash-Simulator/walkthrough/4 | refuses programs | nothing important |
+| https://api.steampowered.com/ISteamUserStats/GetGlobalAchievementPercentagesForApp/ (two forms) | robots.txt | the Steam share of 14 achievements |
+| https://powerwashsimulator.wiki.gg/wiki/Special:AllPages , /wiki/Multiplayer | refused / gone | nothing important |
+| https://steamcommunity.com/sharedfiles/filedetails/?id=2549377715 and ?id=2652081283 , guide list page 1 | site asked for a pause; not tried again | two players' guides |
+| https://en.wikipedia.org/wiki/Spray_Paint_Simulator , https://www.thegamer.com/spray-paint-simulator-review/ | gone | more about that rival |
+>>>
+<<<OLD
+| Age number of PEGI | Steam, Apple, Common Sense Media, family database (refused) |
+===NEW
+| Part lists, gnome places and pay of the five later bonus jobs; part lists of Halloween House, Ice Rink and the pack jobs | wiki, player sheet, bloxodes |
+>>>
+<<<OLD
+| Stock of soap per job | wiki, table, reviews; only the first van is known |
+| All limits of silver and bronze, and most challenge limits outside the guides | three trophy guides |
+| All clothes and washer looks with prices | Game Rant, wiki, patch notes |
+| Pay of some late bonus jobs | wiki, table |
+===NEW
+| How many soap bottles each single job offers | wiki (career totals only), table, reviews; only the first van is known |
+| Keys for jump and run | official FAQ, guides, wiki (Controls page empty) |
+| Steam share of 14 achievements | Steam page (needs sign-in), Steam data address (robots.txt) |
+>>>

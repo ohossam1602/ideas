@@ -1,0 +1,168 @@
+ADDRESS: https://farming-simulator.com/newsArticle.php?&news_id=580
+READ ON: 2026-12-25
+
+# News | Farming Simulator
+
+- Merch-Shop
+- Downloads
+- Forum
+- Updates
+- Support
+- Company
+- Jobs
+- Argentina (en)
+- Australia (en)
+- Belgien (de)
+- Belgique (fr)
+- België (en)
+- Brasil (en)
+- Canada (en)
+- Canada (fr)
+- Česko (en)
+- Chile (en)
+- Danmark (en)
+- Deutschland (de)
+- España (en)
+- France (fr)
+- Hrvatska (en)
+- Ireland (en)
+- Italia (en)
+- Magyarország (en)
+- Nederland (en)
+- Norge (en)
+- Österreich (de)
+- Polska (pl)
+- Portugal (en)
+- România (en)
+- Schweiz (de)
+- Slovenija (en)
+- Slovensko (en)
+- South Africa (en)
+- Srbija (en)
+- Suisse (fr)
+- Suomi (en)
+- Sverige (en)
+- Svizzera (en)
+- United Kingdom (en)
+- United States (en)
+- Россия (en)
+- Україна (en)
+- 日本 (en)
+- BLOG
+- GAMES
+- MEDIA
+- DLC
+- MODS
+- TUTORIALS
+
+BUY NOW
+
+# Download Patch 1.4 for Farming Simulator 25!
+December 12, 2024
+
+Patch 1.4 for Farming Simulator 25 is now available to download on PC and consoles. Find out what improvements are included in the changelog below!
+
+Please Note! The patch is being rolled out across platforms. It can take some time until the update becomes available on your system. Crossplay services may be affected in the meantime.
+
+## Changelog for Patch 1.4
+
+Please Note! As with all major updates, you may experience stuttering on the first game launch after updating. Especially when using mods or custom graphics settings due to shaders being recompiled.
+
+Improvements & Changes
+- Major improvements towards game stability
+- Improved performance for various foliage types
+- Various improvements for Field AI workers
+- Various improvements for Go-To AI workers
+- Various localization fixes and improvements
+- Various visual adjustments on several machines
+- Improved advanced graphic settings menu
+- Improved check to fill water trailers on smaller water sources
+- Improved forestry mulchers removing stumps
+- Improved guidance steering line visualization
+- Improved wave simulation on rice fields
+
+Fixes and changes
+- Allow starting the game with some GPUs again that only support DirectX 12 feature level 11 (e.g. Geforce 700series). Note that this is below the offical minimum specifications and performance and stability might not be ideal
+- Disabled poplar being destructed when driving over it
+- Fixed "Gone but not for cotton" achievement (sell 40 cotton bales) not saving progress properly
+- Fixed "Trailer fill limit reached" icon for trailers not relibably showing for clients
+- Fixed beetroots displayed on belt systems
+- Fixed clipDistance mismatch on the large windmill
+- Fixed color selection on geringhoff headers
+- Fixed cut ravaged trees (created by twister) not being saved properly
+- Fixed deletion of weeds with dynamic husbandries
+- Fixed effect particles being displayed too dark in certain scenarios
+- Fixed guidance steering working width on Agrio Dino II
+- Fixed landscaping delay
+- Fixed mission "deadwood" trees being sometimes outside the map border
+- Fixed mission "planting soybeans" spawning with incompatible machinery
+- Fixed missions for fieldwork not progressing in some cases
+- Fixed mod filter for crossplay refreshing in the mods overview
+- Fixed terrain paint brush not having option to switch to round shape
+- Fixed texture flickering issue on the sunflower silo
+- Fixed various placeables with configurable solar panels not having an income
+- Fixed various weeders wheels destroying crops
+- Fixed winch sync with more than 3 trees attached
+- Increased fill speed from the larger water tank
+- Increased height of sawmill unloading triggers to support higher trailers
+- Limited amount of straw buffered in combines to avoid large heaps when leaving blocked area
+- Removed limestation pipe collision to support higher trailers
+- Tweaked steering sensitivity for gamepads introduced with 1.3.0.0 and increased available settings range
+
+New additions:
+- Massey Ferguson Prime Twine & Netwrap+ are now available as branded consumables
+- JD wheel weight support to Groundking & TM1000 wheels
+- Graphic setting control of foliage LOD distance to allow larger foliage view distances without hurting the performance too much
+- Visible checkmark to downloaded mods in the mods overview
+
+Modding
+- Added "shallowWaterSimulation" placeable specialization to allow for simulated water in placeables
+
+Additional note for console players
+- We are continuing to work on further console related issues to improve stability and performance. You may expect additional patches and game updates in the coming time.
+
+Highlights
+
+We're Hiring! Open Positions at GIANTS
+
+We're Hiring!
+
+Modding Contest: Submission Start! | Create a Mod for Farming Simulator 25 and win!
+
+Barnyard MeetUps - Info & Schedule for Upcoming Events
+
+Introducing the Community Cultivators Program!
+
+Getting closer to GIANTS? Let's do it!
+
+Patch Creation - What You Should Know
+
+Behind the scenes: Learn how patches are made!
+
+Mods & Testing - What You Should Know
+
+We discuss modding, testing & more. FAQ included.
+
+Follow
+
+🦙 Happy Holidays, farmers! 🎄 From all of us at GIANTS Software, we wish you & your loved ones a wonderful holiday season! 💚 Check out our blog for festive Christmas cards, support information & updates on mod testing. 👇 🔗 https://t.co/5UsAP4CP0T https://t.co/bFkFtOoQLy
+
+7 hours ago
+
+News Harvest XMAS Special is here! 🎄 Catch up on the latest Farming Simulator news, delivered straight from… an air duct? 🤔 Watch the full episode now! 👇 🔗 https://t.co/6HivESAxyC https://t.co/YWrW09VHS0
+
+yesterday
+
+📱 Hotfix 1.6.1 for Farming Simulator 26 is now available on Android! This update improves graphics performance and stability, fixes memory leaks on AMD Xclipse GPUs and resolves compatibility issues on Adreno 650 GPUs. 🔧 https://t.co/hgmfjqKzRM
+
+2 days ago
+
+🎄 Our final Advent giveaway is live! Win 1 of 3 Farming Simulator merch boxes, including the FS25 Collector’s Edition, Year 2 Season Pass and more! 🎁 Head to Instagram or Facebook to enter! 👇 🔗 https://t.co/1dMNOgDnSA 🔗 https://t.co/uS9MOceZM8 https://t.co/Y7F5qMgCZu
+
+4 days ago
+
+## Social Media
+
+🦙 Happy Holidays, farmers! 🎄 From all of us at GIANTS Software, we wish you & your loved ones a wonderful holiday season! 💚 Check out our blog for festive Christmas cards, support information & updates on mod testing. 👇 🔗 https://t.co/5UsAP4CP0T https://t.co/bFkFtOoQLy
+
+We use cookies and analytics tools to improve the user friendliness of the Internet website. By continuing to use our website you are agreeing to our use of cookies.

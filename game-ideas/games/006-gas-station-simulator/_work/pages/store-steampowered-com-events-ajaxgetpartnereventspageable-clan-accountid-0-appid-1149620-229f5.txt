@@ -1,0 +1,70 @@
+ADDRESS: https://store.steampowered.com/events/ajaxgetpartnereventspageable/?clan_accountid=0&appid=1149620&offset=273&count=1&l=english
+READ ON: 2026-12-25
+
+{
+ "events": [
+  {
+   "gid": "3337746834974969557",
+   "clan_steamid": "103582791465284088",
+   "event_name": "What are we working on?",
+   "event_type": 28,
+   "appid": 1149620,
+   "server_address": null,
+   "server_password": null,
+   "rtime32_start_time": 1657814340,
+   "rtime32_end_time": 1657817940,
+   "comment_count": 0,
+   "creator_steamid": "0",
+   "last_update_steamid": "0",
+   "event_notes": "see announcement body",
+   "jsondata": "{\"localized_subtitle\":[\"This DevLog looks into things we are currently working on for the next major update to Gas Station Simulator.\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_summary\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_title_image\":[\"8bc83114ad0807499f11dff0da18e50627cf9730.jpg\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_capsule_image\":[\"09ffe1705a39cbf9f23d0ae54a4f89532067dc99.png\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_spotlight_image\":[\"32dc1792e762852f0274ecd3cf11efed85a0fdd4.jpg\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"bSaleEnabled\":false,\"sale_show_creator\":false,\"sale_sections\":[],\"sale_browsemore_text\":\"\",\"sale_browsemore_url\":\"\",\"sale_browsemore_color\":\"\",\"sale_browsemore_bgcolor\":\"\",\"localized_sale_header\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_overlay\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_product_banner\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_product_mobile_banner\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_logo\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"sale_font\":\"\",\"sale_background_color\":\"\",\"sale_header_offset\":150,\"referenced_appids\":[],\"bBroadcastEnabled\":false,\"broadcastChatSetting\":\"hide\",\"default_broadcast_title\":\"#Broadcast_default_title_dev\",\"localized_broadcast_title\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_broadcast_left_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_broadcast_right_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"broadcast_whitelist\":[],\"bScheduleEnabled\":false,\"scheduleEntries\":[],\"library_spotlight\":true,\"library_spotlight_text\":true}",
+   "announcement_body": {
+    "gid": "3337746834974969558",
+    "clanid": "35762680",
+    "posterid": "0",
+    "headline": "What are we working on?",
+    "posttime": 1657814360,
+    "updatetime": 1658221405,
+    "body": "[img]{STEAM_CLAN_IMAGE}/35762680/09ffe1705a39cbf9f23d0ae54a4f89532067dc99.png[/img]\n\nTime for a small preview of an upcoming update to Gas Station Simulator.\nDespite Food Truck Simulator ramping up to its release in September and our Winter Survival entering Early Access soon after, Gas Station Simulator is still very high on the team’s priority list and we are working on new content and optimisations for while now. We reached a point where are pretty confident what will make its way into Update #7 of the game and that is a good point in time to let you know at least about some of those things. And we do have nice mix of things planed for you :)\n\n\n[h2]Stability & Performance[/h2]\nAside from various fixes, especially those related to random crash issues, we continued the work from Update #4 and major optimisation overhauls. We tackled both CPU and GPU optimisations as well as physics related performance issues. Those combined should greatly improve the performance of the game especially on medium and high spec systems.\n\n[h3]CPU Optimisations[/h3]\nWhile the game isn’t really bottlenecked by the CPU in general, we addressed a lot of instances where the game on occasions got severely bottlenecked. Just for a moment or two, but that in turn caused the GPU performance to falter and then the recovery phase from those performance dips wasn’t short either. We rewrote a lot of code, especially in areas where the CPU is constantly kept busy to make some breathing room for the performance spikes that will occur no matter what - especially in the later stages of the game. \n\nDepending on the system and CPU, we freed up even [b]as much as 40%[/b] of CPU resources which is quite massive. This will not only result in overall better performance and more stable FPS, but also alleviate most of the massive performance spikes.\n\n[h3]GPU Optimisations[/h3]\nWith the optimisation on the CPU side, we are now seeing much more stable GPU performance. This in turn allows us to optimise GPU even more, since the performance spikes caused by the CPU are dealt with. This is still ongoing and while we are not certain that all the optimisations we planned in this area will make it into the upcoming Update #7, a lot of them will. \n\nGPU performance will also benefit from another source. We are internally working on a native version of Gas Station Simulator for Macs and especially the changes required for Apple’s own silicon (M1/M2) are also beneficial performance-wise for the PC version of the game - especially on the low end of the machine spectrum. So when it comes to GPU performance, there will be something for every system tier.\n\n\n[h2]New Features[/h2]\nWhile Update #7 is mostly about optimisations and stability of the game, there will also be new things when it comes to content. Here are some of the highlights you can look forward to:\n\n[list]\n[*] An additional employee to help around the gas station.\n[*] Open and close areas of the gas station separately.\n[*] Remote accessing to the PC.\n[*] New boosts for popularity levels.\n[/list]\n\n[img]{STEAM_CLAN_IMAGE}/35762680/908afe6bb7be9419d1a9e48541e156345adc28ed.jpg[/img]\n\nYes, you will be able to not only access the PC inside the gas station from anyplace with a tablet like device, but you will be finally able to open or close each of the parking spots separately (which in turn are responsible for the customer influx at the cash register or the toilets), the car wash, fuel pumps (also separately) or the work spots in the garage. \n\nWe will give more details about the added features as we will be getting closer to the release of Update #7, but we hope what we already provided today enough for you to get a taste what’s coming and whet your appetite a little. Yes, the food pun is here for a reason as there will be some cool Food Truck Simulator related things that fit a gas station nicely added as well…\n",
+    "commentcount": 71,
+    "tags": [
+     "mod_reviewed",
+     "ModAct_848996086_1657818071_0",
+     "ModAct_487486347_1658223033_4"
+    ],
+    "language": 0,
+    "hidden": 0,
+    "forum_topic_id": "6021892758155348947",
+    "event_gid": "3337746834974969557",
+    "voteupcount": 780,
+    "votedowncount": 8,
+    "ban_check_result": 0,
+    "banned": 0
+   },
+   "published": 1,
+   "hidden": 0,
+   "rtime32_visibility_start": 1657814340,
+   "rtime32_visibility_end": 0,
+   "broadcaster_accountid": 0,
+   "follower_count": 0,
+   "ignore_count": 0,
+   "forum_topic_id": "6021892758155348947",
+   "rtime32_last_modified": 1774255143,
+   "news_post_gid": "0",
+   "rtime_mod_reviewed": 1658223034,
+   "featured_app_tagid": 0,
+   "referenced_appids": [],
+   "build_id": 0,
+   "build_branch": "",
+   "unlisted": 0,
+   "rtime_created": 0,
+   "votes_up": 780,
+   "votes_down": 8,
+   "comment_type": "ForumTopic",
+   "gidfeature": "1628537372818270260",
+   "gidfeature2": "6021892758155348947",
+   "clan_steamid_original": "103582791465284088"
+  }
+ ],
+ "success": 1
+}

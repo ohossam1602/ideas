@@ -1,0 +1,41 @@
+<<<OLD
+Ulysses, the cat of Mayor Jeff Jefferson XIII, is missing. By old custom the spring festival may not start without her, so the whole town must search. The fire chief writes to you from a tree.
+===NEW
+Ulysses, the cat of Mayor Jeff Jefferson XIII, is missing. By old custom the spring festival may not start without her, so the whole town must search. The fire chief sends you the Fire Station job while climbing a tree after the cat.
+>>>
+<<<OLD
+The mayor lets you clean his boat, flees with it, and writes: if the cat turns up, she is yours. The subway job shows that the families Jefferson and Thrust already stole from the town in 1923.
+===NEW
+The mayor lets you clean his boat, flees with it, and writes: if the cat turns up, she is yours. The subway job tells an old version of the same crime: the station was paid for by Thrust's great-grandfather and opened by the mayor's, and it was closed in the 1920s when it came out that the old Thrust shipped stolen money out of town on its trains (job messages, independent wiki).
+>>>
+<<<OLD
+The face of the statue looks like your own mask. A "Tim Timmerson I" at the airfield is happy to meet you "for the first time ever" and signs the next message JJ: it is the mayor.
+===NEW
+Harper notices that the statue is your own likeness, with a face under the mask (TV Tropes). A "Timmy Timmerson I" at the airfield is happy to meet you "for the very first time ever" and signs JJXIV: it is the mayor.
+>>>
+<<<OLD
+Harper orders a second wash of his camper. But Harper had lost that telephone, and the message is colder than usual. The camper flickers and becomes a flying saucer: a time machine.
+===NEW
+A message from Harper's old number asks you to wash a green camper again, this time in the desert. But Harper had lost that telephone, and the message sounds strange. The camper shimmers and becomes a flying saucer: a time machine.
+>>>
+<<<OLD
+- **Looks:** full suit, rubber boots, water tank, hood, breathing mask with a mirror for a face (`001-key-art-washer-van-half-clean-house.jpg`). Never seen in single play, only in the time-lapse film and in co-op.
+- **Personality:** none on purpose. Harper calls you "Wishy".
+- **Running joke:** Harper never decided on a name for the firm, so each client calls it something different.
+===NEW
+- **Looks:** full suit, blue unless you buy another colour, rubber boots, yellow rubber gloves, a tank on the back, hood, breathing mask with a mirror for a face (`001-key-art-washer-van-half-clean-house.jpg`). Never seen in single play, only in the time-lapse film and in co-op.
+- **Personality:** none on purpose. Harper calls you "Wishy".
+- **Running joke:** Harper never decided on a name for the firm, so each client calls it something different: "the Extraordinary Doctor Power Wash" (Aura and Jenny), "the Grime Bandits" (Martha), "F.A." (the fire chief), "Dirtfinder" (Blake Thrust) (job messages, independent wiki).
+>>>
+<<<OLD
+| Clement Weathers | Washroom | Turns an old public toilet into a nightclub | see "not for ours" |
+| Commissioner Barry Onyx | Subway | Proud of a station that opened and closed in 1923 | the old crime |
+===NEW
+| Clement Weathers | Washroom | Wants to turn an old public toilet into a nightclub with soft drinks; when it shines he thinks of a smart public washroom instead | glitter balls and urinals, one soft drink each |
+| Commissioner Barry Onyx | Subway | Wants the old station clean before its grand unveiling and tells its long, dark history while you work | the old crime |
+>>>
+<<<OLD
+| Nightclub in the washroom, drinks in the urinals; bar "Seventh Heaven" | a small public bath, a library, a juice stand |
+===NEW
+| Bar "Seventh Heaven" (pack); the washroom nightclub plan (only soft drinks since version 0.7, harmless) | a juice stand, a small public bath, a library |
+>>>

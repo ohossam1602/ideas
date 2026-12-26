@@ -1,0 +1,90 @@
+ADDRESS: https://store.steampowered.com/api/storesearch/?term=crime+scene+cleaner&l=english&cc=US
+READ ON: 2026-12-25
+
+{
+ "total": 5,
+ "items": [
+  {
+   "type": "app",
+   "name": "Crime Scene Cleaner",
+   "id": 1040200,
+   "price": {
+    "currency": "USD",
+    "initial": 2999,
+    "final": 2099
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1040200/1ea0d2730dd8f54641d6a8ff436f55b282d8560a/capsule_231x87.jpg?t=1790922726",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  },
+  {
+   "type": "app",
+   "name": "Crime Scene Cleaner - Biohazard",
+   "id": 4492060,
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4492060/4d7465921c90cb5b14333145d02a8ba712d585b3/capsule_231x87.jpg?t=1786626163",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  },
+  {
+   "type": "app",
+   "name": "Crime Scene Cleaner: Prologue",
+   "id": 2540100,
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2540100/capsule_231x87.jpg?t=1724758491",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Crime Scene Cleaner Soundtrack",
+   "id": 3153150,
+   "price": {
+    "currency": "USD",
+    "initial": 399,
+    "final": 279
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3153150/capsule_231x87.jpg?t=1724768528",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": true
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "CrimeSceneCleaners｜特殊清掃",
+   "id": 3137220,
+   "price": {
+    "currency": "USD",
+    "initial": 499,
+    "final": 499
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3137220/capsule_231x87.jpg?t=1740138212",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  }
+ ]
+}

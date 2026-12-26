@@ -1,0 +1,193 @@
+ADDRESS: https://store.steampowered.com/api/appdetails?appids=1591920&cc=us&l=english
+READ ON: 2026-12-25
+
+{
+ "1591920": {
+  "success": true,
+  "data": {
+   "type": "dlc",
+   "name": "PC Building Simulator - EVGA Workshop",
+   "steam_appid": 1591920,
+   "required_age": 0,
+   "is_free": false,
+   "detailed_description": "Welcome to the brand new EVGA workshop inspired by the EVGA Game Arena. Build and test cutting edge PCs, customise your supersized display, and check out the interactive GPU exhibits.<br><br><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1591920/extras/fca1e7683696cd250f967b746beb2d86.avif?t=1619618680\" width=608 height=165 /></span><br><br>Created in collaboration with the EVGA design team, this high-tech command centre is focused around a huge customisable display. You can add your own custom wallpapers to the display alongside a video of EVGA’s latest parts!<br><br>Once purchased, you can use this workshop in both Career and Free Build modes of the game, and switch between available workshops whenever you feel like a change of scenery.<h2 class=\"bb_tag\" >Features:</h2><ul class=\"bb_ul\"><li>Brand new EVGA themed design and aesthetic<br></li><li>New workshop layout<br></li><li>Custom wallpapers for your big-screen display<br></li><li>Interactive GPU exhibits</li></ul><br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1591920/extras/16ca9cc95845d3594ff925b46ddd4798.poster.avif?t=1619618680\" width=524 height=294 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1591920/extras/16ca9cc95845d3594ff925b46ddd4798.webm?t=1619618680\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1591920/extras/16ca9cc95845d3594ff925b46ddd4798.mp4?t=1619618680\" type=\"video/mp4\"></video></span><h2 class=\"bb_tag\" >Screenshots:</h2><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1591920/extras/7f70e1094be987ef37cde66dd0729f3a.avif?t=1619618680\" width=608 height=342 /></span><br><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1591920/extras/18c392dbf46dd43b50e1e823ed009aa9.avif?t=1619618680\" width=608 height=342 /></span><br><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1591920/extras/50da67e980164ef4520c13ed3040dae3.avif?t=1619618680\" width=608 height=342 /></span><br><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1591920/extras/0d83d36c78ff481d603f0407330290d7.avif?t=1619618680\" width=608 height=342 /></span><br><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1591920/extras/1d12632ee5af53ce738570429c7a70ee.avif?t=1619618680\" width=610 height=342 /></span><br><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1591920/extras/68f7a42947d3f13e105de49745630cb6.avif?t=1619618680\" width=610 height=342 /></span>",
+   "about_the_game": "Welcome to the brand new EVGA workshop inspired by the EVGA Game Arena. Build and test cutting edge PCs, customise your supersized display, and check out the interactive GPU exhibits.<br><br><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1591920/extras/fca1e7683696cd250f967b746beb2d86.avif?t=1619618680\" width=608 height=165 /></span><br><br>Created in collaboration with the EVGA design team, this high-tech command centre is focused around a huge customisable display. You can add your own custom wallpapers to the display alongside a video of EVGA’s latest parts!<br><br>Once purchased, you can use this workshop in both Career and Free Build modes of the game, and switch between available workshops whenever you feel like a change of scenery.<h2 class=\"bb_tag\" >Features:</h2><ul class=\"bb_ul\"><li>Brand new EVGA themed design and aesthetic<br></li><li>New workshop layout<br></li><li>Custom wallpapers for your big-screen display<br></li><li>Interactive GPU exhibits</li></ul><br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1591920/extras/16ca9cc95845d3594ff925b46ddd4798.poster.avif?t=1619618680\" width=524 height=294 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1591920/extras/16ca9cc95845d3594ff925b46ddd4798.webm?t=1619618680\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1591920/extras/16ca9cc95845d3594ff925b46ddd4798.mp4?t=1619618680\" type=\"video/mp4\"></video></span><h2 class=\"bb_tag\" >Screenshots:</h2><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1591920/extras/7f70e1094be987ef37cde66dd0729f3a.avif?t=1619618680\" width=608 height=342 /></span><br><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1591920/extras/18c392dbf46dd43b50e1e823ed009aa9.avif?t=1619618680\" width=608 height=342 /></span><br><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1591920/extras/50da67e980164ef4520c13ed3040dae3.avif?t=1619618680\" width=608 height=342 /></span><br><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1591920/extras/0d83d36c78ff481d603f0407330290d7.avif?t=1619618680\" width=608 height=342 /></span><br><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1591920/extras/1d12632ee5af53ce738570429c7a70ee.avif?t=1619618680\" width=610 height=342 /></span><br><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1591920/extras/68f7a42947d3f13e105de49745630cb6.avif?t=1619618680\" width=610 height=342 /></span>",
+   "short_description": "Welcome to the brand new EVGA workshop inspired by the EVGA Game Arena. Build and test cutting edge PCs, customise your supersized display, and check out the interactive GPU exhibits.",
+   "fullgame": {
+    "appid": "621060",
+    "name": "PC Building Simulator"
+   },
+   "supported_languages": "English, French, German, Japanese, Portuguese - Brazil, Russian, Simplified Chinese, Spanish - Spain, Korean, Polish",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1591920/header.jpg?t=1619618680",
+   "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1591920/capsule_231x87.jpg?t=1619618680",
+   "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1591920/capsule_184x69.jpg?t=1619618680",
+   "website": "http://www.pcbuildingsim.com/",
+   "pc_requirements": {
+    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li><strong>OS *:</strong> Windows 7 or higher<br></li><li><strong>Processor:</strong> Intel Core i5-2500K or AMD Athlon X4 740 (or equivalent)<br></li><li><strong>Graphics:</strong> GeForce GTX 660 (2048 MB) or Radeon R9 285 (2048 MB) - Integrated GPUs may work but are not supported.<br></li><li><strong>Sound Card:</strong> DirectX compatible</li></ul>"
+   },
+   "mac_requirements": [],
+   "linux_requirements": [],
+   "developers": [
+    "Claudiu Kiss",
+    "The Irregular Corporation",
+    "Spiral House"
+   ],
+   "publishers": [
+    "The Irregular Corporation"
+   ],
+   "price_overview": {
+    "currency": "USD",
+    "initial": 599,
+    "final": 599,
+    "discount_percent": 0,
+    "initial_formatted": "",
+    "final_formatted": "$5.99"
+   },
+   "packages": [
+    563627
+   ],
+   "package_groups": [
+    {
+     "name": "default",
+     "title": "Buy PC Building Simulator - EVGA Workshop",
+     "description": "",
+     "selection_text": "Select a purchase option",
+     "save_text": "",
+     "display_type": 0,
+     "is_recurring_subscription": "false",
+     "subs": [
+      {
+       "packageid": 563627,
+       "percent_savings_text": " ",
+       "percent_savings": 0,
+       "option_text": "PC Building Simulator - EVGA Workshop - $5.99",
+       "option_description": "",
+       "can_get_free_license": "0",
+       "is_free_license": false,
+       "price_in_cents_with_discount": 599
+      }
+     ]
+    }
+   ],
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "categories": [
+    {
+     "id": 2,
+     "description": "Single-player"
+    },
+    {
+     "id": 21,
+     "description": "Downloadable Content"
+    },
+    {
+     "id": 22,
+     "description": "Steam Achievements"
+    },
+    {
+     "id": 29,
+     "description": "Steam Trading Cards"
+    },
+    {
+     "id": 30,
+     "description": "Steam Workshop"
+    },
+    {
+     "id": 18,
+     "description": "Partial Controller Support"
+    },
+    {
+     "id": 23,
+     "description": "Steam Cloud"
+    },
+    {
+     "id": 41,
+     "description": "Remote Play on Phone"
+    },
+    {
+     "id": 42,
+     "description": "Remote Play on Tablet"
+    },
+    {
+     "id": 62,
+     "description": "Family Sharing"
+    }
+   ],
+   "genres": [
+    {
+     "id": "23",
+     "description": "Indie"
+    },
+    {
+     "id": "28",
+     "description": "Simulation"
+    }
+   ],
+   "screenshots": [
+    {
+     "id": 0,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1591920/ss_9e868a36746f2652905ae70e51fe5bf9e22e4c69.600x338.jpg?t=1619618680",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1591920/ss_9e868a36746f2652905ae70e51fe5bf9e22e4c69.1920x1080.jpg?t=1619618680"
+    },
+    {
+     "id": 1,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1591920/ss_8bf6185b67f3ba430cf2ca8c67953decbb3fdee6.600x338.jpg?t=1619618680",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1591920/ss_8bf6185b67f3ba430cf2ca8c67953decbb3fdee6.1920x1080.jpg?t=1619618680"
+    },
+    {
+     "id": 2,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1591920/ss_5165df557d6b47da1a975efbebb1c3e2e2941677.600x338.jpg?t=1619618680",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1591920/ss_5165df557d6b47da1a975efbebb1c3e2e2941677.1920x1080.jpg?t=1619618680"
+    },
+    {
+     "id": 3,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1591920/ss_bc7564eee8fcb5c51999c9fea228f7c8a1cf003c.600x338.jpg?t=1619618680",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1591920/ss_bc7564eee8fcb5c51999c9fea228f7c8a1cf003c.1920x1080.jpg?t=1619618680"
+    },
+    {
+     "id": 4,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1591920/ss_1f471ef0074d8c06e03c23bc0122a82902c83132.600x338.jpg?t=1619618680",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1591920/ss_1f471ef0074d8c06e03c23bc0122a82902c83132.1920x1080.jpg?t=1619618680"
+    },
+    {
+     "id": 5,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1591920/ss_1a920cf85b355f9d1c77681070684b4e210ab2ff.600x338.jpg?t=1619618680",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1591920/ss_1a920cf85b355f9d1c77681070684b4e210ab2ff.1920x1080.jpg?t=1619618680"
+    }
+   ],
+   "movies": [
+    {
+     "id": 256832398,
+     "name": "PC Building Simulator EVGA Workshop",
+     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256832398/movie.293x165.jpg?t=1619618665",
+     "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/1591920/365361/b20b033877d92daf82a425ebd04b37613490eaab/1750707982/dash_av1.mpd?t=1619618665",
+     "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/1591920/365361/b20b033877d92daf82a425ebd04b37613490eaab/1750707982/dash_h264.mpd?t=1619618665",
+     "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/1591920/365361/b20b033877d92daf82a425ebd04b37613490eaab/1750707982/hls_264_master.m3u8?t=1619618665",
+     "highlight": true
+    }
+   ],
+   "release_date": {
+    "coming_soon": false,
+    "date": "Apr 28, 2021"
+   },
+   "support_info": {
+    "url": "https://www.pcbuildingsim.com/",
+    "email": "support@theirregularcorp.com"
+   },
+   "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/1591920?t=1619618680",
+   "background_raw": "https://store.akamai.steamstatic.com/images/storepagebackground/app/1591920?t=1619618680",
+   "content_descriptors": {
+    "ids": [],
+    "notes": null
+   },
+   "ratings": {
+    "dejus": {
+     "rating": "l"
+    }
+   }
+  }
+ }
+}

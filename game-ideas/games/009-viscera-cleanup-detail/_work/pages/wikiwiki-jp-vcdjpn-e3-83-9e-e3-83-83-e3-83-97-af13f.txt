@@ -1,0 +1,182 @@
+ADDRESS: https://wikiwiki.jp/vcdjpn/%E3%83%9E%E3%83%83%E3%83%97
+READ ON: 2026-12-25
+
+# マップ - Viscera Cleanup Detail Wiki*
+
+Viscera Cleanup Detail Wiki*
+
+[ ホーム | 新規 | 編集 | 添付 ]
+
+Menu
+- 新規
+- 編集
+- 添付
+- 一覧
+- 最終更新
+- 差分
+- バックアップ
+- 凍結
+- 複製
+- 名前変更
+- ヘルプ
+
+> マップ
+
+# マップ
+
+Last-modified: 2025-01-30 (木) 19:09:24
+
+これらのキーワードがハイライトされています：
+- マップ
+- Waste Disposal
+- Paintenance Tunnels
+- Frostbite
+- Athenas Wrath
+- Overgrowth
+- Caduceus
+- Gravity Drive
+- Hydroponic Hell
+- Revolutionary Robotics
+- Unearthly Excavation
+- Cryogenesis
+- Evil Science
+- Unrefinery
+- Zero-G Therapy
+- Section 8
+- Rust-Station East
+- Splatter Station
+- Incubation Emergency
+- Uprinsing
+- 予備
+
+## マップ
+
+### Waste Disposal
+| #attachref(Waste_Disposal.jpg,nolink) | マップ名: Waste Disposal 惑星: 不明 契約時間(最高): 01時間 26分 23秒まで 一言: "Waste No Profit" -Blackwash & Co.
+- 開始地点の区画に下水路があるが、この中にゴミが沈むと後で面倒なので注意したい。
+- 見えにくい天井の弾痕にも注意。
+- 下水にスニファーが反応するが清掃する必要はない。
+
+### Paintenance Tunnels
+| #attachref(Paintenance_Tunnels.jpg,nolink) | マップ名: Paintenance Tunnels 惑星: 契約時間(最高): --時間 --分 --秒まで 一言:
+- ライティングと汚れの色の関係でモップの汚れがわかりづらい。
+- クレートを狭い場所に大量に積み重ねる必要があるため、慎重に積んでいこう。
+- 長い蛸足？はレーザー溶接機で圧縮しよう。
+- 弾痕がかなり見つけづらいので、ガンマ値を上げるか、よく目を凝らしてくまなく探そう。
+
+### Frostbite
+| #attachref(Frostbite.jpg,nolink) | マップ名: Frostbite 惑星: 契約時間(最高): --時間 --分 --秒まで 一言:
+- 中庭のコンテナの上にある死体を忘れないように。
+
+### Athenas Wrath
+| #attachref(Athenas_Wrath.jpg,nolink) | マップ名: Athena's Wrath 惑星: Unnamed planet 契約時間(最高): 00時間 39分 12秒まで 一言: "Cultivating the Acorns of Science" -Botanacula Enterprises
+- 初めて掃除を行う場合はここがオススメ。
+- マップも大きくなく、見通しがいいので慣れるためにまずはここで練習しよう。
+
+### Overgrowth
+| #attachref(Overgrowth.jpg,nolink) | マップ名: Overgrowth 惑星: 契約時間(最高): --時間 --分 --秒まで 一言:
+- 落ち葉の所に落ちている薬莢は見逃しやすいので気付き次第片付けてしまいたい。
+- 林や茂みの中も忘れずに。
+- 岩や壁の弾痕がかなり見づらいので、スニファーだけでなくライトも使用すると良い。柱や階段にも弾痕があるので注意
+
+### Caduceus
+| #attachref(Caduceus.jpg,nolink) | マップ名: Caduceus 惑星: 不明 契約時間(最高): 00時間 39分 02秒まで 一言: この一言は削除されました)
+
+### Gravity Drive
+| #attachref(Gravity_Drive.jpg,nolink) | マップ名: Gravity Drive 惑星: 契約時間(最高): --時間 --分 --秒まで 一言:
+- 重力の切り替えが重要となるマップ。
+- 焼却炉がないのでゴミはエアロックから宇宙へ廃棄する事になる。
+- 汚水バケツは無重力状態で溢せば床が汚れない。汚水がどこへ消えたかは気にしてはいけない。
+
+### Hydroponic Hell
+| #attachref(Hydroponic_Hell.jpg,nolink) | マップ名: Hydroponic Hell 惑星: 契約時間(最高): --時間 --分 --秒まで 一言:
+- 食人植物やエイリアンの卵はレーザー溶接で焼却できるが、転がしたり、オーバーヒートさせて余計な汚れを増やさないように注意。
+- ライトセイバーがあると簡略化できる。
+
+### Revolutionary Robotics
+| #attachref(Revolutionary_Robotics.jpg,nolink) | マップ名: Revolutionary Robotics 惑星: Unnamed Space Station 契約時間(最高): 02時間 39分 09秒まで 一言: "OmniPresent. OmniPotent. OmniScient. OmniCorp!" -Omnicorp...
+- 通路の青いシールドはビン、バケツ、特定の段ボール箱、J-HARM、およびレーザー溶接機を含めた複数種(未確認)のオブジェクトに反応する。
+初期状態では特に問題ないが、タレット交換後は機銃が作動するので注意。
+- 血まみれのトイレの水は清掃する必要はない。
+
+### Unearthly Excavation
+| #attachref(Unearthly__Excavation.jpg,nolink) | マップ名: Unearthly Excavation 惑星: Unnamed planet 契約時間(最高): 1時間22分19秒まで 一言: Despite the catastrophic events that unfolded within this excavation site, you will perform your job with utmost delicacy and discretion. Unicorp officials will be inspecting the site this week, so work with haste to clean, sanitize and neaten the facility. Failure to complete your work here within the time frame will result in termination of your contract, possibly more... Do not be alarmed by any residual entities or artifacts that remain as a result of the events; it is your duty to conduct yourself professionally despite such obstructions.
+- 3ヶ所にサンドピットがあり、落ちると即死。
+アイテム等を放り込めるが一定量(?)たまると吐き出される。
+また、吐き出した際にランダムで肉片を放出する他、唾液(?)で周囲が汚れる。
+実績用のアイテムはランダムで吐き出され、複数個入手できる。(5個まで確認)
+- ある実績に関係する重要なマップでもある。(上記とは別の実績)
+
+### Cryogenesis
+| #attachref(Cryogenesis.jpg,nolink) | マップ名: Cryogenesis 惑星: 不明 契約時間(最高): 01時間 34分 07秒まで 一言: "Absolute-Zero Tolerance" -Izanagi Corporation
+
+### Evil Science
+| #attachref(Evil_Science.jpg,nolink) | マップ名: Evil Science 惑星: 不明 契約時間(最高): 01時間 36分 01秒まで 一言: 'この一言は削除されました)
+- エレベーターで2階へ移動できるので忘れずに。
+- 二階の突き当たりのトイレの水はバケツの水と同じ要領で使える。（ただし汚れても水は替えられない
+
+### Unrefinery
+| #attachref(Unrefinery.jpg,nolink) | マップ名: Unrefinery 惑星: 契約時間(最高): --時間 --分 --秒まで 一言:
+- マップ自体は狭いものの高低差が激しく、高所の汚れ・弾痕にも注意が必要。
+
+### Zero-G Therapy
+| #attachref(Zero-G_Therapy.jpg,nolink) | マップ名: Zero-G Therapy 惑星: 契約時間(最高): --時間 --分 --秒まで 一言:
+- 小規模な無重力ステージ。
+- 重力ON/OFFスイッチとハッチ開閉スイッチがある。
+ハッチが開いている間は強制的に無重力となる。
+
+### Section 8
+| #attachref(Section 8.jpg,nolink) | マップ名: Section 8 惑星: 契約時間(最高): --時間 --分 --秒まで 一言:
+- 壁や天井のマンホールの中、高所に肉片が隠されているので注意。
+血の跡を辿れば見つけやすい。
+
+### Rust-Station East
+| #attachref(Rust-Station_East.jpg,nolink) | マップ名: Rust-Station East 惑星: 契約時間(最高): --時間 --分 --秒まで 一言:
+- 中央の区画は地面の凹凸で薬莢を見逃しやすい。
+
+### Splatter Station
+| #attachref(Splatter_Station.jpg,nolink) | マップ名: Splatter Station 惑星: 契約時間(最高): --時間 --分 --秒まで 一言:
+- 高所に肉片が隠されているので注意。
+
+### Incubation Emergency
+| #attachref(map_Incubation.jpg,nolink) | マップ名: Incubation Emergency 惑星: 契約時間(最高): --時間 --分 --秒まで 一言:
+- レーザー溶接機で多数のエイリアンの巣を圧縮、焼却するため時間がかかる。
+- 展示ボックスにライト、エイリアンの卵を補充し、ウインドウを閉めておくこと。
+- クレートの数が多いため積み上げは慎重に。
+
+### Uprinsing
+| #attachref(map_Incubation.jpg,nolink) | マップ名: Uprinsing 惑星: 契約時間(最高): --時間 --分 --秒まで 一言:
+- バイアルの酸(緑色の試験管)を落書きに上塗り(ぶつける)することで落書きをモップで消せるようになる。(大きさによっては2個以上必要)
+- 机の下にゴミが入り込むと除去不能になることがあるので注意。
+- ダンボールもクレート扱いなので積み上げ領域へ。
+
+## 予備
+| #attachref(map_null.jpg,nolink) | マップ名: 惑星: 契約時間(最高): --時間 --分 --秒まで 一言:
+
+## 概要
+
+Viscera Cleanup Detailとは
+初心者ガイド
+動作環境
+よくある質問
+Tips
+マルチプレイ
+アップデート情報
+
+## ゲーム詳細
+
+アイテム
+マップ
+効率的な掃除方法
+実績
+
+## その他
+
+マルチプレイ募集
+運営板
+MenuBar
+
+T.? Y.?
+NOW.? TOTAL.?
+
+レンタルWIKI by WIKIWIKI.jp* / Designed by Olivia / 広告について / 無料レンタル掲示板 zawazawa

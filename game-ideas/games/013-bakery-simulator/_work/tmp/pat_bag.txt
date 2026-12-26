@@ -1,0 +1,1 @@
+(baguette|croissant|croisant|roller|法棍|牛角|羊角|可颂|バゲット|バケット|クロワッサン|크루아상|바게트|багет|круассан|bagietk).{0,200}(penalt|quality|score|percent|%|points|lower|bewertung|abzug|扣|分数|质量|評価|감점|점수|품질|оценк|штраф|качеств|ocen|kara)|(penalt|quality|score|lower|bewertung|abzug|扣分|評価|감점|оценк|штраф).{0,200}(baguette|croissant|roller|法棍|牛角|羊角|可颂|バゲット|バケット|クロワッサン|크루아상|바게트|багет|круассан)

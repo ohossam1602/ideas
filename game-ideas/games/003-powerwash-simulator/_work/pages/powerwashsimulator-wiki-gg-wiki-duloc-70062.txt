@@ -1,0 +1,277 @@
+ADDRESS: https://powerwashsimulator.wiki.gg/wiki/Duloc
+READ ON: 2026-12-25
+
+# Duloc - Official PowerWash Simulator Wiki
+
+From PowerWash Simulator Wiki
+
+Jump to navigation Jump to search
+
+Duloc
+
+Thumbnail of the Duloc level.
+
+Job Details
+
+Job Type
+
+Special
+
+Address
+
+City of Duloc
+
+Client
+
+Lord Farquaad
+Lord Farquaad
+
+Job Income
+
+Detail Value
+
+$600.00
+
+Completion
+
+$0.00
+
+Total Price
+
+$600.00
+
+Job Unlock Details
+
+Unlocked At
+
+N/A
+
+Helps to Unlock
+
+Hansel's Honeymoon Hideaway
+(2 Stars)
+
+Ah... there you are. What took you so long? Encounter a curious and stubborn stain on the way?
+
+As you are no doubt aware, I'm soon to be made king by marrying the most beautiful damsel in all the world - Snow White. No, wait, I rejected her, it was the one after.
+
+No matter. The point is that the privilege of rescuing said maiden from her dragonly abode was won by a flatulent ogre, which left the vanquished knights here in Duloc somewhat aggrieved.
+
+Consequently, they let vent their frustrations, rampaging through the town on their way out, and I'm not having my bridge-to-be's imminent procession soured by the unruly actions of ignoble ingrates.
+- Lord Farquaad
+
+Duloc is the first Special level in the Shrek Special Pack, a paid DLC pack with locations from the Shrek franchise. The Muxcalibur is the only Power Washer that can be used.
+
+## Contents
+- 1 Types of Dirt
+- 2 Details
+- 3 Messages
+- 4 Equipment
+- 5 Achievements
+- 6 History
+
+### Types of Dirt
+- Egg
+- Graffiti
+- Grime
+- Mud
+
+## Details
+
+Details
+| Description | Quantity | Value
+| Aisle Sidewalk | 1 | $5.00
+| Bakery Awning | 1 | $2.00
+| Bakery Door | 1 | $0.75
+| Bakery Door Frame | 1 | $0.50
+| Bakery Door Handle | 1 | $0.25
+| Bakery Door Step | 1 | $0.25
+| Bakery Door Surround | 1 | $1.00
+| Bakery Flower Boxes | 5 | $2.50
+| Bakery Lower Walls | 4 | $8.00
+| Bakery Sign | 1 | $0.50
+| Bakery Upper Walls | 4 | $12.00
+| Bakery Wall Quoins | 2 | $3.00
+| Bakery Window Shutters | 8 | $4.00
+| Bakery Windows | 5 | $3.75
+| Barber Door | 1 | $0.75
+| Barber Door Frame | 1 | $0.50
+| Barber Door Handle | 1 | $0.25
+| Barber Door Step | 1 | $0.25
+| Barber Door Surround | 1 | $1.00
+| Barber Dormer | 1 | $1.50
+| Barber Dormer Roof | 1 | $1.75
+| Barber Flower Boxes | 2 | $1.00
+| Barber Roof | 1 | $3.50
+| Barber Sign | 1 | $0.50
+| Barber Wall | 1 | $3.00
+| Windows | 2 | $1.50
+| Center Display Floor | 1 | $5.00
+| Center Display Floor Trim | 1 | $3.00
+| Center Display Hedge | 1 | $4.00
+| Center Display Sidewalk | 1 | $6.00
+| Center Tree Planters | 4 | $2.00
+| Center Trees | 4 | $17.00
+| City Road Trims | 1 | $4.50
+| City Roads | 8 | $80.00
+| City Wall Banners | 10 | $35.00
+| City Walls | 6 | $60.00
+| Dairy Shoppe Awning | 1 | $2.00
+| Dairy Shoppe Chimney | 1 | $1.75
+| Dairy Shoppe Door | 1 | $0.75
+| Dairy Shoppe Door Frame | 1 | $0.50
+| Dairy Shoppe Door Handle | 1 | $0.25
+| Dairy Shoppe Door Step | 1 | $0.25
+| Dairy Shoppe Door Surround | 1 | $1.00
+| Dairy Shoppe Flower Boxes | 8 | $4.00
+| Dairy Shoppe Lower Walls | 7 | $14.00
+| Dairy Shoppe Sign | 1 | $0.50
+| Dairy Shoppe Upper Walls | 7 | $21.00
+| Dairy Shoppe Wall Quoins | 3 | $4.50
+| Dairy Shoppe Window Shutters | 12 | $6.00
+| Dairy Shoppe Windows | 8 | $6.00
+| Entrance Road | 1 | $8.75
+| Entrance Towers | 2 | $20.00
+| Entrance Tree Planters | 2 | $1.00
+| Entrance Trees | 2 | $8.50
+| Entrance Turnstile Barriers | 4 | $2.00
+| Entrance Turnstiles | 6 | $6.00
+| Entrance Wall | 1 | $5.00
+| Entrance Wall Banner | 1 | $4.00
+| Farquaad Flower Display | 1 | $3.75
+| Farquaad Head | 1 | $0.75
+| Farquaad Head Hair | 1 | $0.50
+| Farquaad Head Hat | 1 | $0.50
+| Flower Cart Axles | 2 | $0.50
+| Flower Cart Beds | 2 | $1.50
+| Flower Cart Handles | 2 | $1.00
+| Flower Cart Legs | 4 | $1.00
+| Flower Cart Wheels | 4 | $2.00
+| Forge Awning | 1 | $2.00
+| Forge Chimney | 1 | $1.75
+| Forge Door | 1 | $0.75
+| Forge Door Frame | 1 | $0.50
+| Forge Door Handle | 1 | $0.25
+| Forge Door Step | 1 | $0.25
+| Forge Door Surround | 1 | $1.00
+| Forge Flower Boxes | 8 | $4.00
+| Forge Lower Walls | 7 | $14.00
+| Forge Sign | 1 | $0.50
+| Forge Upper Walls | 7 | $21.00
+| Forge Wall Quoins | 3 | $4.50
+| Forge Window Shutters | 12 | $6.00
+| Forge Windows | 8 | $6.00
+| Guard Booth Door Handles | 4 | $1.00
+| Guard Booth Doors | 4 | $3.00
+| Guard Booth Parapets | 3 | $6.00
+| Guard Booths | 3 | $4.50
+| Information Stand Base | 1 | $0.75
+| Information Stand Doors | 4 | $2.00
+| Information Stand Farquaad Crest | 1 | $0.25
+| Information Stand Floor | 1 | $0.50
+| Information Stand Frame | 1 | $0.25
+| Information Stand Hanging Sign | 1 | $0.50
+| Information Stand Lever | 1 | $0.25
+| Information Stand Lever Mechanism | 1 | $0.25
+| Information Stand Panels | 7 | $1.75
+| Information Stand Picture Slot | 1 | $0.25
+| Information Stand Roof | 1 | $0.75
+| Information Stand Sign | 1 | $0.50
+| Information Stand Stage Backdrop | 1 | $0.50
+| Information Stand Clouds | 2 | $0.50
+| Information Stand Sun | 1 | $0.25
+| Lamp Post Flower Boxes | 4 | $1.00
+| Lamp Post Lanterns | 2 | $1.00
+| Lamp Posts | 2 | $1.00
+| Loud Speaker Poles | 2 | $1.00
+| Loud Speakers | 2 | $1.00
+| Puppet Stages | 4 | $1.00
+| Puppets | 60 | $15.00
+| Shoppe Sidewalks | 6 | $12.00
+| Souvenir Shoppe Door | 1 | $0.75
+| Souvenir Shoppe Door Frame | 1 | $0.50
+| Souvenir Shoppe Door Handle | 1 | $0.25
+| Souvenir Shoppe Door Step | 1 | $0.25
+| Souvenir Shoppe Door Surround | 1 | $1.00
+| Souvenir Shoppe Dormer | 1 | $1.50
+| Souvenir Shoppe Dormer Roof | 1 | $1.75
+| Souvenir Shoppe Flower Boxes | 2 | $1.00
+| Souvenir Shoppe Roof | 1 | $3.50
+| Souvenir Shoppe Sign | 1 | $0.50
+| Souvenir Shoppe Wall | 1 | $3.00
+| Souvenir Shoppe Windows | 2 | $0.75
+| Tavern Awning | 1 | $2.00
+| Tavern Door | 1 | $0.75
+| Tavern Door Frame | 1 | $0.50
+| Tavern Door Handle | 1 | $0.25
+| Tavern Door Step | 1 | $0.25
+| Tavern Door Surround | 1 | $1.00
+| Tavern Flower Boxes | 5 | $2.50
+| Tavern Lower Walls | 4 | $8.00
+| Tavern Sign | 1 | $0.50
+| Tavern Upper Walls | 4 | $12.00
+| Tavern Wall Quoins | 2 | $3.00
+| Tavern Window Shutters | 8 | $4.00
+| Tavern Windows | 5 | $3.75
+| Trash Cans | 4 | $2.00
+| Wagon Axles | 6 | $1.50
+| Wagon Beds | 3 | $6.00
+| Wagon Canopies | 3 | $3.00
+| Wagon Hardness Shaft | 1 | $0.50
+| Wagon Seats | 9 | $6.75
+| Wagon Wheels | 12 | $3.00
+
+## Messages
+
+Messages
+| At 1 star Lord Farquaad Lord Farquaad; Rest assured knight, those responsible for this outrage have been incarcerated.; I may, or may not, wheel them out on the big day, depending on whether the congregation looks like it needs a boost at the back.; Right now, though, I think it's best to concentrate on making everything perfect for my coronation.; I mean the wedding.
+| At 2 stars Lord Farquaad Lord Farquaad; I hear that your Court of Sprayalot has a large, round table, where every knight has a seat to discuss the orders of the day.; Duloc has a larger table, with just one seat - mine.
+| At 3 stars Lord Farquaad Lord Farquaad; You are a quiet one, aren't you? Much like myself.; I pride myself on speaking only when absolutely necessary, using the fewest words that it is possible to use to articulate my train of thought.; No more, no less.; Just the absolute minimum number of words to get across the brilliance of the idea itself.
+| At 4 stars Lord Farquaad Lord Farquaad; I suppose you may be wondering why I didn't go rescue my betrothed personally.; I would have, of course, had I not scheduled the quest to commence on the same day as my official crown fitting.
+| At 5 stars Lord Farquaad Lord Farquaad; People underestimate how difficult it is to rule. To be the one to make those difficult decisions.; For example, every day I must deprive hard-working citizens of life's pleasures.; But, as ruler, their dull, uneventful existence is a burden that I alone must carry.
+| Upon job completion Lord Farquaad Lord Farquaad; Well, what can I say? What a job! I've done it again! You may go, while I announce my success to the citizens.
+
+## Equipment
+
+Equipment
+| Power Washer | Muxcalibur
+| Extensions | Short Extension, Long Extension, Extra Long Extension
+| Nozzles and Cleaning Liquids | Soap Nozzle, Turbo Nozzle, Triple Tip Nozzle Stone Cleaner Infinite L, Multi-Purpose Cleaner Infinite L, Wood Cleaner Infinite L
+| Access | Step Stool x1, Ladders x2, Scaffolding x2
+
+## Achievements
+
+The following achievements are obtainable on this job.
+| | Welcome to Duloc... — | 10 In the Duloc job, interact with the information Stand Lever
+| | A Sacrifice I am Willing to Make — | 20 Complete the Duloc job
+
+## History
+- Shrek Special Pack: Level added as part of the DLC pack.
+| Shrek Locations
+| Shrek | Duloc • Hansel's Honeymoon Hideaway • Shrek's Swamp • Fairy Godmother's Potion Factory • Dragon's Lair
+| Career, Bonus, and Special Jobs
+| Locations
+| Neighbourhood | Clean The Back Garden • Clean The Bungalow • Clean The Detached House
+| Recreation Ground | Clean The Playground • Clean The Skatepark • Clean The Carousel • Clean The Helter Skelter • Clean The Ferris Wheel • Clean The Fortune Teller's Wagon
+| National Park | Clean The Shoe House • Clean The Forest Cottage • Clean The Tree House
+| Town | Clean The Fire Station • Clean The Washroom • Clean The Subway Platform
+| Desert | Clean The Ancient Statue • Clean The Ancient Monument
+| Other | Clean The Mayor's Mansion (Jefferson Avenue) • Clean The Temple (Countryside) • Clean The Lost City Palace (Pacific Ocean)
+| Vehicles
+| Home Garage | Clean The Van • Clean The Dirt Bike • Clean The Golf Cart • Clean The Motorbike and Sidecar • Clean The SUV • Clean The Penny Farthing • Clean The Drill
+| Neighbourhood | Clean The Vintage Car • Clean Grandpa Miller's Car • Clean The Recreation Vehicle
+| Town | Clean The Fire Truck • Clean The Fire Helicopter
+| Airport | Clean The Private Jet • Clean The Monster Truck • Clean The Stunt Plane
+| Other | Clean The Frolic Boat (Jefferson Avenue) • Clean The Fishing Boat (Marina) • Clean The Recreational Vehicle (Again) (Desert)
+| Bonus Jobs
+| Odd Jobs | Clean The Mars Rover • Clean The Gnome Fountain • Clean The Mini Golf Course • Clean The Steam Locomotive
+
+Retrieved from "https://powerwashsimulator.wiki.gg/wiki/Duloc?oldid=4963"
+
+Categories:
+- Levels
+- Special Levels
+- Shrek DLC Content
+
+Hidden category:
+- Pages with DRUID infoboxes

@@ -1,0 +1,33 @@
+ADDRESS: https://powerwashsimulator.wiki.gg/wiki/Dirt
+READ ON: 2026-12-25
+
+# Dirt - Official PowerWash Simulator Wiki
+
+From PowerWash Simulator Wiki
+
+Jump to navigation Jump to search
+
+Objects are covered with different types of dirt. These types of dirt are divided into layers and are often stacked on top of each other. When dirt layers are stacked, it is done so in order, with the toughest dirt layers on the bottom. For tougher dirt layers you will need a narrower nozzle or a better Power Washer to remove it. Each Power Washer has a specific power rating for each dirt layer.
+
+## Dirt Types and Layers[edit | edit source]
+
+Dirt types have different levels of toughness to be removed, rated by ‘Layer’.
+- Layer 1: Surface
+- Bird Poo, Clay, Cobwebs, Concrete Dust, Dust, Egg, Grime, Manure, Martian Dust, Martian Sand, Mud, Mud Splats, Sand, Slime, Thick Dust, Thick Grime, Volcanic Clay
+- Layer 2: Encrusted
+- Dirt Streaks, Milkshake
+- Layer 3: Embedded
+- Algae, Grime Stains, Lichen, Moss, Slimey Moss
+- Layer 4: Tough
+- Mould
+- Layer 5: Stubborn
+- Bubble Gum, Chewing Gum, Flaky Paint, Graffiti
+- Layer 6: Ingrained
+- Barnacle Shells, Concrete, Ore, Rust, Verdigris
+- Layer 7: Oily
+- Oil, Oily Grime
+
+Retrieved from "https://powerwashsimulator.wiki.gg/wiki/Dirt?oldid=2552"
+
+Category:
+- Dirt Types

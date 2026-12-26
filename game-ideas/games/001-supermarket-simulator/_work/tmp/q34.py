@@ -1,0 +1,11 @@
+exec(open('tmp/chk.py',encoding='utf-8').read())
+def around(i,rx,w=130):
+    t=N[i]['text'].replace('\n',' ')
+    m=re.search(rx,t,re.I)
+    print(i,N[i]['date'],'|',t[max(0,m.start()-w):m.end()+w] if m else 'NO MATCH['+rx+']: '+t[:260])
+around('N636','talent|skill')
+around('P582','light|shader|vehicle|map',200)
+around('N910','Together',200)
+around('N583','terminal|button|card',160)
+around('N415','カード|開封|パック|TCG',180)
+around('N293','staff|员工|雇|DLC',200)

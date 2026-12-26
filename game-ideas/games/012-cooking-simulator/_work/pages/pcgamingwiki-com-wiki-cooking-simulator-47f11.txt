@@ -1,0 +1,230 @@
+ADDRESS: https://www.pcgamingwiki.com/wiki/Cooking_Simulator
+READ ON: 2026-12-25
+
+# Cooking Simulator
+
+- Page
+- Discussion
+- Read
+- View source
+- View history
+
+# Cooking Simulator
+
+From PCGamingWiki, the wiki about fixing PC games
+
+This page is a stub: it lacks content and/or basic article components. You can help to expand this page by adding an image or additional information.
+
+Cooking Simulator
+
+| Developers
+| | Big Cheese Studio
+| Publishers
+| | PlayWay
+| Engines
+| | Unity
+| Release dates
+| Windows | June 6, 2019
+| Reception
+| Metacritic | 64
+| OpenCritic | 70
+| Taxonomy
+| Monetization | One-time game purchase, Expansion pack
+| Microtransactions | None
+| Modes | Singleplayer
+| Pacing | Real-time
+| Perspectives | First-person
+| Controls | Direct control
+| Genres | Simulation
+| Art styles | Realistic
+| Series | Cooking Simulator
+
+| Cooking Simulator
+| Cooking Simulator | 2019
+| Cooking Simulator VR | 2021
+| ## Contents; 1 Availability; 2 Monetization; 2.1 Microtransactions; 2.2 DLC and expansion packs; 3 Game data; 3.1 Configuration file(s) location; 3.2 Save game data location; 3.3 Save game cloud syncing; 4 Video; 5 Input; 6 Audio; 6.1 Localizations; 7 Other information; 7.1 API; 8 System requirements; 9 Notes; 10 References
+
+Cooking Simulator is a singleplayer first-person simulation game in the Cooking Simulator series.
+
+General information
+
+GOG.com Community Discussions
+
+GOG.com Support Page
+
+Steam Community Discussions
+
+## Availability
+| Source | DRM | Notes | Keys | OS
+| Microsoft Store | | Included with Xbox Game Pass for PC. | |
+| Steam | | | |
+| GOG.com (unavailable) | | Delisted April 14th, 2021. | |
+
+## Monetization
+| Type | Notes
+| Expansion pack | Themed DLC expansions.
+| One-time game purchase | The game requires an upfront purchase to access.
+
+### Microtransactions
+| Type | Notes
+| No microtransactions | None
+
+### DLC and expansion packs
+| Name | Notes |
+| Cooking with Food Network | Contest mode with recipes from Food Network TV shows and includes Studio mode. |
+| Cakes and Cookies | Adds the ability to bake and decorate pastries, cakes and cookies. |
+| Chaos Tool | Free. |
+| Pizza | |
+| Shelter | |
+| Sushi | |
+
+## Game data
+
+### Configuration file(s) location
+| System | Location
+| Windows | <path-to-game>\CookingSim_Data\StreamingAssets\settings.ini[Note 1]
+| Microsoft Store |
+| Steam Play (Linux) | <SteamLibrary-folder>/steamapps/compatdata/641320/pfx/[Note 2]
+
+### Save game data location
+| System | Location
+| Windows | %USERPROFILE%\Documents\Wastelands-Interactive\CookingSim\Saves
+| Microsoft Store |
+| Steam Play (Linux) | <SteamLibrary-folder>/steamapps/compatdata/641320/pfx/[Note 2]
+
+### Save game cloud syncing
+| System | Native | Notes
+| GOG Galaxy | |
+| OneDrive | | Requires enabling backup of the Documents folder in OneDrive on all computers.
+| Steam Cloud | |
+| Xbox Cloud | |
+
+## Video
+| Graphics feature | State | Notes
+| Widescreen resolution | |
+| Multi-monitor | |
+| Ultra-widescreen | |
+| 4K Ultra HD | |
+| Field of view (FOV) | | Max FOV of 110
+| Windowed | |
+| Borderless fullscreen windowed | | Enable windowed mode and use the -popupwindow parameter (or see the glossary page).
+| Anisotropic filtering (AF) | |
+| Anti-aliasing (AA) | |
+| Vertical sync (Vsync) | | Every V Blank and 2nd V Blank options
+| 60 FPS and 120+ FPS | | Unlimited framerate option
+| High dynamic range display (HDR) | |
+| Color blind mode | | See the glossary page for potential alternatives.
+
+The game engine may allow for manual configuration of the game via its variables. See the Unity page for more details.
+
+## Input
+| Keyboard and mouse | State | Notes
+| Remapping | |
+| Mouse sensitivity | |
+| Mouse acceleration | |
+| Mouse input in menus | |
+| Keyboard and mouse prompts | |
+| Mouse Y-axis inversion | |
+| Controller | |
+| Controller support | |
+| Full controller support | |
+| Controller remapping | |
+| Controller sensitivity | |
+| Controller Y-axis inversion | |
+| Controller types | |
+| XInput-compatible controllers | |
+| Xbox button prompts | |
+| Impulse Trigger support | |
+| DirectInput-compatible controllers | |
+| Directinput button prompts | |
+| PlayStation controllers | |
+| PlayStation button prompts | |
+| Motion sensors support | |
+| Light bar support | |
+| Adaptive trigger support | |
+| DualSense haptic feedback support | |
+| Connection modes |
+| Nintendo controllers | |
+| Nintendo button prompts | |
+| Face button layout support | |
+| Motion sensors support | |
+| Connection modes |
+| Other controller(s) | |
+| Peripheral devices support | |
+| Additional button prompts | |
+| Additional information | |
+| Controller hotplugging | |
+| Input prompt override | |
+| Haptic feedback | |
+| Simultaneous controller+KB/M | |
+
+## Audio
+| Audio feature | State | Notes
+| Separate volume controls | |
+| Surround sound | |
+| Subtitles | |
+| Closed captions | |
+| Mute on focus lost | |
+| Royalty free audio | |
+
+### Localizations
+| Language | UI | Audio | Sub | Notes
+| English | | | | Metric measurements
+| Simplified Chinese | | | |
+| Czech | | | | Fan - #1
+| French | | | |
+| German | | | |
+| Italian | | | |
+| Japanese | | | |
+| Korean | | | |
+| Polish | | | |
+| Portuguese | | | |
+| Russian | | | |
+| Spanish | | | |
+| Turkish | | | |
+
+## Other information
+
+### API
+| Executable | 32-bit | 64-bit | Notes
+| Windows | | |
+
+## System requirements
+| Windows
+| | Minimum | Recommended
+| Operating system (OS) | 7 | 10
+| Processor (CPU) | Intel Core i5-3550 AMD FX-8350 | Intel Core i5-4570 AMD Ryzen 7 1700X
+| System memory (RAM) | 6 GB | 16 GB
+| Storage drive (HDD/SSD) | 6 GB |
+| Video card (GPU) | Nvidia GeForce GTX 660 Ti AMD Radeon R9 270 X 3 GB (Nvidia) / 4 GB (AMD) of VRAM DirectX 9.0c compatible | Nvidia GeForce GTX 1060 AMD Radeon RX 480 6 GB (Nvidia) / 8 GB (AMD) of VRAM DirectX 11 compatible
+
+A 64-bit operating system is required.
+
+A 64-bit operating system is required.
+
+## Notes
+- ↑ When running this game without elevated privileges (Run as administrator option), write operations against a location below %PROGRAMFILES%, %PROGRAMDATA%, or %WINDIR% might be redirected to %LOCALAPPDATA%\VirtualStore on Windows Vista and later (more details).
+- ↑ 2.0 2.1 Notes regarding Steam Play (Linux) data:
+- File/folder structure within this directory reflects the path(s) listed for Windows and/or Steam game data.
+- Games with Steam Cloud support may also store data in ~/.steam/steam/userdata/<user-id>/641320/.
+- Use Wine's registry editor to access any Windows registry paths.
+- The app ID (641320) may differ in some cases.
+- Treat backslashes as forward slashes.
+- See the glossary page for details on Windows data paths.
+
+## References
+- ↑ Cooking Simulator delisting - Forum - GOG.com - last accessed on 2024-08-03
+
+Categories:
+- Stubs
+- Windows
+- One-time game purchase
+- Expansion pack
+- No microtransactions
+- Singleplayer
+- Real-time
+- First-person
+- Direct control
+- Simulation
+- Realistic
+- Games

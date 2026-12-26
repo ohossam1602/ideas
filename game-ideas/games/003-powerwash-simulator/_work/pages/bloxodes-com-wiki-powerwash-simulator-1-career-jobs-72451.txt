@@ -1,0 +1,786 @@
+ADDRESS: https://bloxodes.com/wiki/powerwash-simulator-1/career-jobs
+READ ON: 2026-12-25
+
+# All 38 Career Jobs and Unlock Order in PowerWash Simulator
+
+Career is the main story mode of PowerWash Simulator, where you start by cleaning a van and work through cleaning jobs one after another. The Career jobs range from locations like the Bungalow and the Ferris Wheel to vehicles like the Dirt Bike and the Fire Helicopter, and each one pays money and stars for the work you do.
+
+PowerWash Simulator collection
+
+View
+
+0 of 38 completed · 0% complete
+
+Search Career JobsFilter by progress
+
+## Items
+
+0/38
+
+### Van
+#1
+
+Job Type
+
+Land vehicle
+
+Where
+
+Home Garage
+
+Client
+
+Harper Shaw
+
+Unlocked By
+
+Start of Career Mode
+
+### Back Garden
+#2
+
+Job Type
+
+Location
+
+Where
+
+213 Walnut Street, Muckingham
+
+Client
+
+Calvin Miller
+
+Unlocked By
+
+Earn 5 stars on Van
+
+### Dirt Bike
+#3
+
+Job Type
+
+Land vehicle
+
+Where
+
+Home Garage
+
+Client
+
+Joe Averidge
+
+Unlocked By
+
+Earn 1 star on Back Garden
+
+### Bungalow
+#4
+
+Job Type
+
+Location
+
+Where
+
+113 Apple Avenue, Muckingham
+
+Client
+
+Calvin Miller
+
+Unlocked By
+
+Earn 5 stars on Back Garden
+
+### Playground
+#5
+
+Job Type
+
+Location
+
+Where
+
+Muckingham Recreation Ground
+
+Client
+
+Park Warden
+
+Unlocked By
+
+Earn 3 stars on Back Garden
+
+### Golf Cart
+#6
+
+Job Type
+
+Land vehicle
+
+Where
+
+Home Garage
+
+Client
+
+Mayor Jeff Jefferson XIII
+
+Unlocked By
+
+Earn 5 stars on Dirt Bike
+
+### Detached House
+#7
+
+Job Type
+
+Location
+
+Where
+
+212 Acacia Avenue, Muckingham
+
+Client
+
+Aura Smith and Jenny Pebbles
+
+Unlocked By
+
+Earn 3 stars on Playground
+
+### Shoe House
+#8
+
+Job Type
+
+Location
+
+Where
+
+Great River County National Park
+
+Client
+
+Martha Hubbard
+
+Unlocked By
+
+Earn 3 stars on Detached House
+
+### Vintage Car
+#9
+
+Job Type
+
+Land vehicle
+
+Where
+
+212 Acacia Avenue, Muckingham
+
+Client
+
+Aura Smith
+
+Unlocked By
+
+Earn 5 stars on Detached House
+
+### Skatepark
+#10
+
+Job Type
+
+Location
+
+Where
+
+Muckingham Recreation Ground
+
+Client
+
+Park Warden
+
+Unlocked By
+
+Earn 5 stars on Playground
+
+### Motorbike and Sidecar
+#11
+
+Job Type
+
+Land vehicle
+
+Where
+
+Home Garage
+
+Client
+
+Sue Berry
+
+Unlocked By
+
+Earn 5 stars on Golf Cart
+
+### Fire Station
+#12
+
+Job Type
+
+Location
+
+Where
+
+Muckingham Fire Station, Main Street
+
+Client
+
+Denver Drill
+
+Unlocked By
+
+Earn 3 stars on Vintage Car
+
+### Forest Cottage
+#13
+
+Job Type
+
+Location
+
+Where
+
+Great River County National Park
+
+Client
+
+H Hexenjager and G Hexenjager
+
+Unlocked By
+
+Earn 5 stars on Shoe House
+
+### Grandpa Miller's Car
+#14
+
+Job Type
+
+Land vehicle
+
+Where
+
+113 Apple Avenue, Muckingham
+
+Client
+
+Leonard Miller
+
+Unlocked By
+
+Earn 5 stars on Bungalow
+
+### SUV
+#15
+
+Job Type
+
+Land vehicle
+
+Where
+
+Home Garage
+
+Client
+
+Beth Ryerson
+
+Unlocked By
+
+Earn 5 stars on Motorbike and Sidecar
+
+### Fire Truck
+#16
+
+Job Type
+
+Land vehicle
+
+Where
+
+Muckingham Fire Station, Main Street
+
+Client
+
+Denver Drill
+
+Unlocked By
+
+Earn 5 stars on Fire Station
+
+### Penny Farthing
+#17
+
+Job Type
+
+Land vehicle
+
+Where
+
+Home Garage
+
+Client
+
+Algernon Evans
+
+Unlocked By
+
+Earn 5 stars on SUV
+
+### Recreation Vehicle
+#18
+
+Job Type
+
+Land vehicle
+
+Where
+
+212 Acacia Avenue, Muckingham
+
+Client
+
+Aura Smith and Jenny Pebbles
+
+Unlocked By
+
+Earn 5 stars on Vintage Car
+
+### Fire Helicopter
+#19
+
+Job Type
+
+Air vehicle
+
+Where
+
+Muckingham Fire Station, Main Street
+
+Client
+
+Denver Drill
+
+Unlocked By
+
+Earn 5 stars on Skatepark
+
+### Mayor's Mansion
+#20
+
+Job Type
+
+Location
+
+Where
+
+Jefferson Mansion, Jefferson Avenue
+
+Client
+
+Mayor Jeff Jefferson XIII
+
+Unlocked By
+
+Earn 5 stars on Penny Farthing
+
+### Carousel
+#21
+
+Job Type
+
+Location
+
+Where
+
+Muckingham Recreation Ground
+
+Client
+
+Stacey Peachy
+
+Unlocked By
+
+Earn 3 stars on Mayor's Mansion
+
+### Drill
+#22
+
+Job Type
+
+Land vehicle
+
+Where
+
+Home Garage
+
+Client
+
+Blake Thrust
+
+Unlocked By
+
+Earn 5 stars on Mayor's Mansion
+
+### Tree House
+#23
+
+Job Type
+
+Location
+
+Where
+
+Great River County National Park
+
+Client
+
+Hunter Lode
+
+Unlocked By
+
+Earn 1 star on Carousel
+
+### Temple
+#24
+
+Job Type
+
+Location
+
+Where
+
+Annie Mall Farm, Muckingham
+
+Client
+
+Annie Mall
+
+Unlocked By
+
+Earn 5 stars on Drill
+
+### Washroom
+#25
+
+Job Type
+
+Location
+
+Where
+
+Muckingham WC, Glee Street, Muckingham
+
+Client
+
+Clement Weathers
+
+Unlocked By
+
+Earn 5 stars on Temple
+
+### Helter Skelter
+#26
+
+Job Type
+
+Location
+
+Where
+
+Muckingham Recreation Ground
+
+Client
+
+Kevin Bernard
+
+Unlocked By
+
+Earn 5 stars on Carousel
+
+### Private Jet
+#27
+
+Job Type
+
+Air vehicle
+
+Where
+
+Main Hangar, Blake Private Airport
+
+Client
+
+Blake Thrust
+
+Unlocked By
+
+Earn 3 stars on Helter Skelter
+
+### Frolic Boat
+#28
+
+Job Type
+
+Water vehicle
+
+Where
+
+Jefferson Mansion, Jefferson Avenue
+
+Client
+
+Mayor Jeff Jefferson XIII
+
+Unlocked By
+
+Earn 5 stars on Tree House
+
+### Monster Truck
+#29
+
+Job Type
+
+Land vehicle
+
+Where
+
+Main Hangar, Blake Private Airport
+
+Client
+
+Sarah Sawatis
+
+Unlocked By
+
+Earn 5 stars on Private Jet
+
+### Ferris Wheel
+#30
+
+Job Type
+
+Location
+
+Where
+
+Muckingham Recreation Ground
+
+Client
+
+Bri Strobe
+
+Unlocked By
+
+Earn 5 stars on Helter Skelter
+
+### Subway Platform
+#31
+
+Job Type
+
+Location
+
+Where
+
+Muckingham Subway Station
+
+Client
+
+Commissioner Barry Onyx
+
+Unlocked By
+
+Earn 5 stars on Washroom
+
+### Fortune Teller's Wagon
+#32
+
+Job Type
+
+Location
+
+Where
+
+Muckingham Recreation Ground
+
+Client
+
+The Uncanny Franny
+
+Unlocked By
+
+Earn 5 stars on Ferris Wheel
+
+### Ancient Statue
+#33
+
+Job Type
+
+Location
+
+Where
+
+Mauka Aitu Desert
+
+Client
+
+Sonya Alamuddin
+
+Unlocked By
+
+Earn 5 stars on Monster Truck
+
+### Stunt Plane
+#34
+
+Job Type
+
+Air vehicle
+
+Where
+
+High Fallooting Aerodrome
+
+Client
+
+Jean-Claude Flambeau
+
+Unlocked By
+
+Earn 5 stars on Ancient Statue
+
+### Ancient Monument
+#35
+
+Job Type
+
+Location
+
+Where
+
+Mauka Aitu Desert
+
+Client
+
+Sonya Alamuddin
+
+Unlocked By
+
+Earn 3 stars on Stunt Plane
+
+### Fishing Boat
+#36
+
+Job Type
+
+Water vehicle
+
+Where
+
+Crab Bay Marina
+
+Client
+
+Gerry Jambalaya
+
+Unlocked By
+
+Earn 3 stars on Ancient Monument
+
+### Recreational Vehicle (Again)
+#37
+
+Job Type
+
+Air vehicle
+
+Where
+
+Mauka Aitu Desert
+
+Client
+
+Unlocked By
+
+Earn 5 stars on Subway Platform
+
+### Lost City Palace
+#38
+
+Job Type
+
+Location
+
+Where
+
+Somewhere in the Pacific Ocean
+
+Client
+
+Sonya Alamuddin
+
+Unlocked By
+
+Earn 5 stars on Recreational Vehicle (Again)
+
+No entries match those filters.
+
+## What Are PowerWash Simulator Career Jobs?
+
+Career jobs make up the main story, and they mix locations with vehicles. The locations include places like the Playground, the Carousel and the Temple, while the vehicles run from the Van and the Dirt Bike to the Monster Truck and the Fishing Boat, across land, water and air.
+
+Bonus jobs are a separate set of special levels in the Career category. They aren't part of the main story, so you don't need them to progress. Each one has a limited amount of equipment, and finishing one earns the Side Hustle achievement.
+
+## How PowerWash Simulator Career Jobs Unlock
+
+You don't get all the jobs at once. New ones open as you make progress on the jobs you already have: reaching a set number of stars on one job opens the next. The Van is the first job, and it's where the game teaches you the main controls and tools. After that, the Back Garden opens several more: the Dirt Bike at 1 star, the Playground at 3 and the Bungalow at 5.
+
+## How Stars Work and What They Unlock
+
+Stars show how much of a job you've finished, and a fully cleaned job gives you five. Your running total also decides what you can buy, since stronger power washers unlock as it climbs: the Urban X U2 at 15 stars, the Prime Vista 3000 at 40 and the Prime Vista PRO at 90.
+
+The Prime Vista PRO's Triple Tip Nozzle needs 165 stars, and reaching 5, 50, 100 and 150 stars each earns an achievement. Stopping partway still earns stars for what you finished, but a full clean gets you the most from each job.
+
+## How Money Works in Career Mode
+
+Each job pays money for the items you clean, and that cash is what you spend on gear. Most gear has a price, from washers and extensions to nozzles, cleaning liquids, gloves and outfits. Cleaning liquids come in limited stock, and the shop restocks them as you unlock more Career jobs. Finishing every Career job doesn't pay enough to buy the whole shop, so you'll need extra money from replays and bonus jobs to buy everything.
+
+## Which Career Jobs Matter Most
+
+A few jobs stand out for what they unlock or where they sit in the story. Mayor's Mansion matters because unlocking it opens the Extra Long extension in the shop.
+
+The Lost City Palace is the final job, and finishing it completes Career Mode and earns the As It Was Foretold achievement.
+
+## Replaying Career Jobs in Free Play and Challenge Mode
+
+Once you've finished a Career job, you can play it again in Free Play. Replays pay a reduced amount, which is 25 percent of what the job's details paid in Career. Some Career jobs also appear in Challenge Mode, where you have to finish within a time or water limit, and earning gold medals there unlocks its own achievements.
+
+## Can You Play Career Jobs With a Friend?
+
+Yes. Career supports campaign co-op for up to two players, so you and a friend can take on the jobs together. Your partner earns 25 percent of each job's total.
+
+## FAQ
+
+Q.
+Do Career jobs have to be cleaned in a set order?
+
+Not strictly. Several jobs often open at the same time, so you can pick which one to do next, and the order you play them in can differ a little from someone else's.
+
+Q.
+Are there achievements for how you clean certain Career jobs?
+
+Yes. Several of them depend on finishing one part of a job first or last. Impeccable Balance asks you to stand on the Penny Farthing for 10 seconds, Gutted asks you to clean the Bungalow gutters last, and Sole Task asks you to clean the Shoe House's sole last.

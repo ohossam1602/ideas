@@ -1,0 +1,44 @@
+ADDRESS: https://api.steampowered.com/IUserReviewsService/GetAppReviews/v1/?input_json=%7B%22appid%22%3A2499470%2C%22filter%22%3A0%2C%22languages%22%3A%5B%22all%22%5D%2C%22day_range%22%3A0%2C%22review_type%22%3A0%2C%22purchase_type%22%3A1%2C%22num_per_page%22%3A1%2C%22cursor%22%3A%22%2A%22%7D
+READ ON: 2026-12-25
+
+{
+ "response": {
+  "query_summary": {
+   "num_reviews": 1,
+   "review_score": 8,
+   "review_score_desc": "Very Positive",
+   "total_positive": 1575,
+   "total_negative": 136,
+   "total_reviews": 1711
+  },
+  "reviews": [
+   {
+    "recommendationid": "150608007",
+    "author": {
+     "num_reviews": 21,
+     "playtime_forever": 438,
+     "playtime_last_two_weeks": 0,
+     "playtime_at_review": 438,
+     "last_played": 1700593757
+    },
+    "language": "turkish",
+    "review": "Yerli ve milli oyun olduğundan TR özel fiyatlandırma gelmeli. 8 Dolar bize çok. Onun haricinde oyun güzel ve keyifli. Her hafta hotfix ve çeşitli updateler geliyor. Yayında ve yapımda geçen herkesi tebrik ederim.",
+    "timestamp_created": 1700593874,
+    "timestamp_updated": 1700593874,
+    "voted_up": true,
+    "votes_up": 53,
+    "votes_funny": 1,
+    "weighted_vote_score": 0.8231949806213379,
+    "comment_count": 0,
+    "steam_purchase": false,
+    "received_for_free": false,
+    "written_during_early_access": false,
+    "primarily_steam_deck": false,
+    "refunded": false
+   }
+  ],
+  "cursor": "AoMFQFTiT4AAAAAFP+pXnQAAAAB3iMO+BA==",
+  "day_range_used": 0,
+  "total_matching": 1711
+ }
+}

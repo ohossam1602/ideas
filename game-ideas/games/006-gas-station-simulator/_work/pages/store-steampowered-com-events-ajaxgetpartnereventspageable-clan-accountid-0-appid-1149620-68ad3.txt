@@ -1,0 +1,70 @@
+ADDRESS: https://store.steampowered.com/events/ajaxgetpartnereventspageable/?clan_accountid=0&appid=1149620&offset=253&count=1&l=english
+READ ON: 2026-12-25
+
+{
+ "events": [
+  {
+   "gid": "3317486166916147562",
+   "clan_steamid": "103582791465284088",
+   "event_name": "Update #7 is here!",
+   "event_type": 14,
+   "appid": 1149620,
+   "server_address": null,
+   "server_password": null,
+   "rtime32_start_time": 1663416180,
+   "rtime32_end_time": 1663421401,
+   "comment_count": 0,
+   "creator_steamid": "0",
+   "last_update_steamid": "0",
+   "event_notes": "see announcement body",
+   "jsondata": "{\"localized_subtitle\":[\"A major update to Gas Station Simulator is now available. Update your game for new content and tons of improvements!\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_summary\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_title_image\":[\"8bc83114ad0807499f11dff0da18e50627cf9730.jpg\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_capsule_image\":[\"34325423dd079f8701b01a86a36b3b8406abdbfc.jpg\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_spotlight_image\":[\"32dc1792e762852f0274ecd3cf11efed85a0fdd4.jpg\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"bSaleEnabled\":false,\"sale_show_creator\":false,\"sale_sections\":[],\"sale_browsemore_text\":\"\",\"sale_browsemore_url\":\"\",\"sale_browsemore_color\":\"\",\"sale_browsemore_bgcolor\":\"\",\"localized_sale_header\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_overlay\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_product_banner\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_product_mobile_banner\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_logo\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"sale_font\":\"\",\"sale_background_color\":\"\",\"sale_header_offset\":150,\"referenced_appids\":[],\"bBroadcastEnabled\":false,\"broadcastChatSetting\":\"hide\",\"default_broadcast_title\":\"#Broadcast_default_title_dev\",\"localized_broadcast_title\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_broadcast_left_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_broadcast_right_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"broadcast_whitelist\":[],\"bScheduleEnabled\":false,\"scheduleEntries\":[],\"library_spotlight\":true,\"library_spotlight_text\":true}",
+   "announcement_body": {
+    "gid": "3317486166916147563",
+    "clanid": "35762680",
+    "posterid": "0",
+    "headline": "Update #7 is here!",
+    "posttime": 1663416204,
+    "updatetime": 1663473694,
+    "body": "[img]{STEAM_CLAN_IMAGE}/35762680/063c1681b53344e1533af0823d527c594e69ed4a.jpg[/img]\n\nUpdate #7 is here! While the major goal of this update has been stability and especially CPU performance, we also added some new features and general gameplay improvements.\nThe CPU focus allows us to further increase frame rates going forward.\nWe also moved to an updated version of the game’s engine and switched to DirectX 12 which in itself should provide even further improvements.\n\nThis update also introduces some changes to the AI. In order to avoid problems with traffic or customers, it might be necessary to reset the traffic using the Big Red Button at the Dust Bowl sign when you first start the game after the update.\n\n\n[h3]Features & Content[/h3]\n[list]\n[*] There is now a management tab on the PC that allows you to open/close all areas of the gas station. This allows you better control of how busy you want things to be at any given time.\n[*] A new caravan section has been added allowing you to hire an additional employee for a total of 6 employees helping you out on the gas station.\n[*] Enjoy even more freedom to customize your station thanks to the new Landmark list which allows you to hide any large decorations around the station.\n[*] A new landmark has been added. It’s a wreck of an old food truck.\n[*] A new unique NPC has been added. Clara is a reference to our other game [url=https://store.steampowered.com/app/1160920/Food_Truck_Simulator/]Food Truck Simulator[/url] where she plays a major role.\n[/list]\n\n[h3]Gameplay[/h3]\n[list]\n[*] Sprint is finally here. Serve your gas station customers even more efficiently thanks to faster movement by using the SHIFT button.\n[*] A new AI task randomization system has been implemented that should provide a bit more randomness in customer arrival orders to make it feel a bit less superficial.\n[*] The thresholds for popularity levels have been significantly lowered across the board. We also added 9 new popularity levels in preparation for the upcoming [url=https://store.steampowered.com/app/2126170/Gas_Station_Simulator__Party_Time_DLC/]Party Time DLC[/url] that will further improve the popularity situation many players complained about.\n[*] Fuel Capacity saving/loading should now always be working properly. In certain cases when loading a saved game you could lose the fuel in the truck that was about to deliver it to your gas station.\n[*] Warehouse Capacity should now be calculated correctly when saving/loading games. In some conditions they did previously show the wrong values.\n[/list]\n\n[h3]Visuals[/h3]\n[list]\n[*] The “artworks” created by Dennis will now be destroyed after customizing a new wall with the hammer tool and paying the price.\n[*] Tools in hand should no longer wrongly rotate under certain conditions.\n[*] Fixes an issue that caused customers to \"drive in air\" while returning to their vehicle.\n[/list]\n\n[h3]Employees[/h3]\n[list]\n[*] Employees should now be smarter when cleaning and will no longer go for the same trash items or objects all the time.\n[*] You can hire one more employee for up to 6 total.\n[*] The scanner and baskets will now appear when an employee is serving customers at the cash register.\n[/list]\n\n[h3]Stability[/h3]\nWe did quite a lot of small fixes in many areas when it comes to stability and you should see a significant improvement in that area. As for the bigger fixes, this update does:\n[list]\n[*] Fixes an issue within the physics subsystem that was responsible for a significant amount of crashes, especially in later stages of the game.\n[*] Fixes various memory issues within the UI that would eventually lead to the game crashing. \n[*] Fixes another nasty memory leak when invoking the in-game menu (ESC) on system with 8GB of RAM or less.\n[/list]\n\n[h3]Performance[/h3]\n[list]\n[*] Gas Station Simulator has been moved to a new engine version and now by default supports DirectX 12. This helps with some of the performance improvements. Should your GPU not support DirectX 12, you can still run the game in DirectX 11 mode by launching the game with the optional parameter -d3d11. \n[*] Switching to the new engine also allowed us to use various package and asset optimizations which resulted in reducing the size game assets take on your SDD/HDD (about 3-5GB depending on DLCs). Storage space saving however were not our primary consideration, but the fact that the less storage space game assets take, the less time it takes to load them.\n[*] This update also features a series of optimizations and improvements across the board when it comes to CPU, GPU and memory usage with gains up to 40%.\n[*] We greatly optimized all physics systems in the game so that they’re now a lot more efficient when performing calculations on the CPU.\n[*] Many of the gameplay related calculations have been reworked and more things are loaded and handles asynchronously now. This should result in less hitches and smoother overall gameplay performance.\n[*] Car Wash related calculations were rewritten for better performance and strain the CPU a lot less now. Car Wash related game logic and calculations take about 90% less CPU resources now.\n[*] VFX and Lighting systems has seen major improvements to avoid a situation when in certain conditions those system would cause high performance costs over time on the entire level.\n[*] Optimized the lighting system and settings to consume less resources in general.\n[*] Optimized the character animation system to costume less resources as well. This should help with performance especially in later stages of the game.\n[*] Certain heavy textures were downsampled to further speed up loading times. These alone should decrease loading time by about 10-15%.\n[*] LODs on most vehicles have been improved to look better at closer distances or lower settings.\n[*] LODs for characters have been reworked to reduce the amount of weird clipping at lower settings.\n[*] LODs for most objects in the game world has been improved upon to further improve GPU performance.\n[*] Many optimizations to quest condition checking have been made. Cases where certain objects (like: the grandfather clock from the beginning of the game) when not removed could keep checking overlaps for the remainder of the game causing a minor drop in performance. While each drop on its own was indeed minor, they could add up which would make a noticeable difference especially on lower specs systems.\n[/list]\n\n[h3]Other Bug Fixes[/h3]\n[list]\n[*] Discord link in the main menu should work again allowing you to join our Discord community.\n[*] Minor translation fixes in various languages.\n[/list]\n\n[h3]Can Touch This DLC[/h3]\n[list]\n[*] New roof selections have been added to allow you better match roofs with walls.\n[/list]\n\nWe are very interested how the fixes and especially performance improvements are working for you. Please let us know. And while you do that, we continue working on update #8 that will focus mostly on GPU improvements. \n\n",
+    "commentcount": 133,
+    "tags": [
+     "mod_reviewed",
+     "ModAct_487791598_1663418659_0",
+     "ModAct_872554997_1663475281_4"
+    ],
+    "language": 0,
+    "hidden": 0,
+    "forum_topic_id": "5179725348512183933",
+    "event_gid": "3317486166916147562",
+    "voteupcount": 1053,
+    "votedowncount": 25,
+    "ban_check_result": 0,
+    "banned": 0
+   },
+   "published": 1,
+   "hidden": 0,
+   "rtime32_visibility_start": 0,
+   "rtime32_visibility_end": 0,
+   "broadcaster_accountid": 0,
+   "follower_count": 0,
+   "ignore_count": 0,
+   "forum_topic_id": "5179725348512183933",
+   "rtime32_last_modified": 1774255113,
+   "news_post_gid": "0",
+   "rtime_mod_reviewed": 1663475281,
+   "featured_app_tagid": 0,
+   "referenced_appids": [],
+   "build_id": 0,
+   "build_branch": "",
+   "unlisted": 0,
+   "rtime_created": 0,
+   "votes_up": 1053,
+   "votes_down": 25,
+   "comment_type": "ForumTopic",
+   "gidfeature": "1628537372818270260",
+   "gidfeature2": "5179725348512183933",
+   "clan_steamid_original": "103582791465284088"
+  }
+ ],
+ "success": 1
+}

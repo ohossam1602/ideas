@@ -1,0 +1,137 @@
+ADDRESS: https://steamcommunity.com/app/246900/discussions/1/1728701877489883420/?l=english
+READ ON: 2026-12-25
+
+# Xbox controller button mapping :: Viscera Cleanup Detail Technical Support
+
+Store Page
+
+Viscera Cleanup Detail
+
+All Discussions Screenshots Artwork Broadcasts Videos Workshop News Guides Reviews
+
+### Viscera Cleanup Detail
+
+Store Page
+
+View Stats:
+
+Global Achievements
+
+Viscera Cleanup Detail > Technical Support > Topic Details
+
+user
+
+View Profile View Posts
+
+30 Jun, 2018 @ 3:57pm
+
+Report this post
+
+Xbox controller button mapping
+
+Can the developer or someone in power make it so the buttons actually work and are mapped correctly or make it so when you want to make the 'Hit' button Right Trigger make it so it does actully go to Right Trigger and not the back button which isn't even on the friken xbox one s controller. Thx love you.
+
+< >
+
+Showing 1-1 of 1 comments
+
+A Monster
+
+View Profile View Posts
+
+30 Jun, 2018 @ 5:01pm
+
+Report this post
+
+vcd supports xbox 360 controller for windows controller by default
+in vcd's config folder you can find udkinput.ini
+
+i guess you can change the controller keys if google the input key names for your xbox one s controller
+
+if editing the ini file makes it worse delete udkinput.ini file
+start vcd and it will make a new udkinput.ini file (reset controls to default) then can try again until you get your controller working the way ya want it to!
+
+if your xbox one s controller works in vcd you can swap the inputs around
+you may have to google xbox one s input keys for udk3 to bind to buttons that dont exist in the
+udkinput.ini file (adding or changing an existing line in the file etc!
+
+here are the xbox 360 controller bindings in the default unchanged udkinput.ini file=
+Bindings=(Name="XboxTypeS_X",Command="Use")
+Bindings=(Name="XboxTypeS_A",Command="Jump")
+Bindings=(Name="XboxTypeS_B",Command="ChangePosture")
+Bindings=(Name="XboxTypeS_LeftTriggerAxis",Command="Axis aLeftAnalogTrigger Speed=1.0 DeadZone=0.11")
+Bindings=(Name="XboxTypeS_RightTriggerAxis",Command="Axis aRightAnalogTrigger Speed=1.0 DeadZone=0.11")
+
+Bindings=(Name="XboxTypeS_Start",Command="GBA_ShowMenu")
+Bindings=(Name="XboxTypeS_LeftX",Command="GBA_StrafeLeft_Gamepad")
+Bindings=(Name="XboxTypeS_LeftY",Command="GBA_MoveForward_Gamepad")
+Bindings=(Name="XboxTypeS_RightX",Command="GBA_TurnLeft_Gamepad")
+Bindings=(Name="XboxTypeS_RightY",Command="GBA_Look_Gamepad")
+Bindings=(Name="XboxTypeS_RightShoulder",Command="GBA_NextWeapon")
+Bindings=(Name="XboxTypeS_LeftShoulder",Command="GBA_PrevWeapon")
+Bindings=(Name="XboxTypeS_A",Command="GBA_Jump_Gamepad")
+Bindings=(Name="XboxTypeS_X",Command="GBA_SwitchWeapon5")
+Bindings=(Name="XboxTypeS_Y",Command="GBA_DropWeapon")
+Bindings=(Name="XboxTypeS_RightTrigger",Command="GBA_Fire")
+Bindings=(Name="XboxTypeS_LeftTrigger",Command="GBA_AltFire")
+Bindings=(Name="XboxTypeS_RightThumbstick",Command="GBA_ToggleSpeaking")
+Bindings=(Name="XboxTypeS_Back",Command="GBA_ShowScores")
+Bindings=(Name="XboxTypeS_DPad_Up",Command="GBA_SwitchWeapon1")
+Bindings=(Name="XboxTypeS_DPad_Down",Command="GBA_SwitchWeapon2")
+Bindings=(Name="XboxTypeS_DPad_Left",Command="GBA_SwitchWeapon4")
+Bindings=(Name="XboxTypeS_DPad_Right",Command="GBA_SwitchWeapon3")
+
+the above default controller bindings work fine with my microsoft xbox 360 controller for windows!
+
+hope this helps you bind your xbox one s controller to VCD successfully=good luck
+
+if you do get it working the way you want it to=copy the udinput.ini file to desktop as a backup cuz if you verify the game cache or the game gets updated it will reset the controls to default!
+
+if i play vcd with my xbox 360 controller i only use the left stick to walk with my left hand and i use the mouse in my right hand for everything else=controller and mouse at same time=controls are a match made in heaven:)
+esc or start to pause etc
+keyboard to type txt on the pda and punchout machine etc
+
+for splitscreen coop to work you need 2 of the same controller=preferably xbox 360 for windows controllers!
+-----------------------------------------------------------------
+@devs
+for some reason there is some annoying bug that xbox 360 controller wont work in 32 bit VCD if i use the steam play button to start vcd(repeatedly loading and leaving any map sometimes fixes it)
+unplug and plug it back in repeatedly=nothing happens!!!!
+if i exit steam my controller works fine in 32 bit vcd while playing offline
+when using steam play button for 32 bit vcd my controller works when it feels like it=totally random 1 out of 10 or 20 startups my controller decides to work in 32 bit vcd while steam is running????
+if i close/exit steam my controller works everytime in 32 bit vcd in offline=start 32 bit vcd from udk.exe file????
+controller works fine in other 32 bit ue3 games in my steam library while steam is running????
+
+conclusion=Steam is interfering with xbox 360 controller support in 32 bit VCD!!!
+
+this doesn't happen in 64 bit VCD=controller is fine in 64 bit vcd weather steam is running or not????
+I have microsoft xbox 360 controller for windows which is hard coded/supported by default in unreal engine 3:)
+
+1 update before vcd 1.0 is when 32 bit vcd decided to randomly not let me play with xbox controller while steam is running????
+controller work fine in 32 bit vcd if steam isn't running???
+controller also works fine in 32 and 64 bit level editor in pie while steam is running???
+
+not too much of a hassel but if ones pc cant run 64 bit vcd then it becomes frustrating for players with 32 bit windows!!!
+my pc runs both 64 and 32 bit VCD:)
+i mainly use 32 bit vcd for txt to speech in multiplayer and i use the 64 bit level editor as 32 bit level editor has a memory bug=no video card=ran out of virtual memory when press pie button
+solution press play from here=32 bit editor wont crash as often! (known bug on epic forums)
+64 bit level editor works fine without a video card=i still have no video card and i can still make maps and play vcd @60 fps off my 32mb internal intel video=nvidia=the way it was meant to lag
+who needs one of those nvidia cards lol it works fine without one:)
+if i get a new video card it will be an AMD card as i dislike nvidia hardware=AMD doesn't lag
+
+Last edited by A Monster; 30 Jun, 2018 @ 6:20pm
+
+#1
+
+< >
+
+Showing 1-1 of 1 comments
+
+Per page: 1530 50
+
+Viscera Cleanup Detail > Technical Support > Topic Details
+
+Date Posted: 30 Jun, 2018 @ 3:57pm
+
+Posts: 1
+
+Discussions Rules and Guidelines

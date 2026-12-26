@@ -1,0 +1,289 @@
+ADDRESS: https://powerwashsimulator.wiki.gg/wiki/Clean_Santa%27s_Workshop
+READ ON: 2026-12-25
+
+# Clean Santa's Workshop - Official PowerWash Simulator Wiki
+
+From PowerWash Simulator Wiki
+
+Jump to navigation Jump to search
+
+Santa's Workshop
+
+Thumbnail of the Santa's Workshop level.
+
+Job Details
+
+Job Type
+
+Special
+
+Address
+
+Winter 2023
+
+Client
+
+French Bob
+French Bob
+
+Job Income
+
+Detail Value
+
+$500.00
+
+Completion
+
+$0.00
+
+Total Price
+
+$500.00
+
+Thank goodness there's someone on Santa's list who's really good at powerwashing AND keeping secrets. It's exactly what we need right now. As you can probably gather, Santa's workshop has seen better days. Every day before yesterday, in fact. Since yesterday, it's become coated in a mixture of soot and the gloopiest, stickiest, most delicious mess ever! With only one sleep left til Christmas, and still so much to do, we're needing our very own Christmas miracle!
+- French Bob
+
+Santa's Workshop is the first Special level in the Seasonal Specials pack, a free DLC pack with various original locations. The Prime Vista PRO is the only Power Washer that can be used.
+
+## Contents
+- 1 Types of Dirt
+- 2 Details
+- 3 Messages
+- 4 Equipment
+- 5 History
+
+### Types of Dirt
+- Chocolate Ice Cream
+- Coal
+- Mint Ice Cream
+- Soot
+- Strawberry Ice Cream
+- Toy Paint
+
+## Details
+
+Details
+| Description | Quantity | Value
+| Balcony | 1 | $7.50
+| Balcony Balusters | 13 | $6.50
+| Balcony Candy Canes | 3 | $5.25
+| Balcony Railing | 1 | $4.50
+| Balcony Rug | 1 | $5.00
+| Balcony Staircase Wall | 1 | $1.50
+| Bunting | 6 | $7.50
+| Cheer Checker Base | 1 | $1.00
+| Cheer Checker Base Light | 1 | $0.50
+| Cheer Checker Dome | 1 | $1.25
+| Cheer Checker Input Curtain | 1 | $0.50
+| Cheer Checker Machine | 1 | $3.50
+| Cheer Checker Output Curtain | 1 | $0.50
+| Cheer Checker Output Slide | 1 | $3.00
+| Cheer Checker Star | 1 | $0.50
+| Cheer Checker Window | 1 | $1.00
+| Christmas Tree | 1 | $3.00
+| Christmas Tree Base | 1 | $0.75
+| Christmas Tree Lights | 28 | $7.00
+| Christmas Tree Presents | 23 | $11.50
+| Christmas Tree Rug | 1 | $1.25
+| Christmas Tree Star | 1 | $0.50
+| Conveyor Belt Casing | 1 | $1.50
+| Conveyor Belt Window | 1 | $0.75
+| Decoration Machine | 1 | $4.50
+| Decoration Machine Buttons | 7 | $1.75
+| Decoration Machine Control Panel | 1 | $0.75
+| Decoration Machine Output Curtain | 1 | $0.50
+| Decoration Machine Output Slide | 1 | $3.00
+| Decoration Machine Paper Mount | 1 | $1.25
+| Decoration Machine Papers | 3 | $1.50
+| Decoration Machine Pipes | 3 | $3.00
+| Decoration Machine Vent | 1 | $1.25
+| Decoration Machine Vent Panel | 1 | $0.50
+| Decoration Machine Vent Pipes | 2 | $2.00
+| Decoration Machine Window | 1 | $1.50
+| Elf Boots | 8 | $2.00
+| Elf Coats | 4 | $3.00
+| Elf Hats | 6 | $1.50
+| Elf Schedule Board | 1 | $1.25
+| Employee Door | 1 | $0.75
+| Employee Door Handle | 1 | $0.25
+| Employee Door Sign | 1 | $0.50
+| Entrance Archway | 1 | $4.00
+| Entrance Archway Trim | 1 | $3.00
+| Entrance Door Frame | 1 | $1.25
+| Entrance Door Handles | 2 | $0.50
+| Entrance Door Hinges | 2 | $1.00
+| Entrance Doors | 2 | $3.00
+| Entrance Floor | 1 | $3.50
+| Entrance Hangers | 3 | $1.50
+| Entrance Rug | 1 | $1.00
+| Entrance Stairs | 1 | $1.50
+| Entrance Star Decoration | 1 | $0.50
+| Exit Archway | 1 | $4.00
+| Exit Door Frame | 1 | $1.25
+| Exit Door Handles | 2 | $0.50
+| Exit Door Windows | 2 | $1.50
+| Exit Doors | 2 | $3.00
+| Fireplace | 1 | $4.50
+| Fireplace Candles | 7 | $1.75
+| Fireplace Cover | 1 | $0.75
+| Fireplace Gonk | 1 | $0.25
+| Fireplace Mantle | 1 | $1.00
+| Fireplace Mantle Beam | 1 | $1.00
+| Fireplace Mantle Pillars | 2 | $2.00
+| Fireplace Presents | 14 | $7.00
+| Fireplace Rug | 1 | $2.50
+| Fireplace Stockings | 7 | $1.75
+| Giant Bauble Tops | 4 | $1.00
+| Giant Baubles | 4 | $6.00
+| Grotto Ceilings | 6 | $24.00
+| Grotto Columns | 7 | $14.00
+| Grotto Floor | 1 | $12.50
+| Grotto Presents | 7 | $3.50
+| Grotto Skirting | 10 | $7.50
+| Grotto Wall Panellings | 6 | $9.00
+| Grotto Wall Trims | 7 | $8.75
+| Grotto Walls | 9 | $31.50
+| Grotto Window | 1 | $1.25
+| Lanterns | 17 | $8.50
+| Large Grotto Ceiling Beams | 2 | $7.00
+| Large Grotto Wall Beams | 2 | $7.00
+| Log Stools | 4 | $2.00
+| Nutcracker Hats | 2 | $1.00
+| Nutcracker Staves | 2 | $1.00
+| Nutcrackers | 2 | $2.50
+| Painting Frames | 4 | $3.00
+| Paintings | 4 | $3.00
+| Post Box | 1 | $1.50
+| Post Pipes | 4 | $5.00
+| Posters | 5 | $2.50
+| Present Collection Box | 1 | $1.50
+| Present Collection Box Bow | 1 | $0.50
+| Present Collection Box Presents | 9 | $4.50
+| Processing Machine | 1 | $3.00
+| Processing Machine Control Panel | 1 | $1.00
+| Processing Machine Input Curtain | 1 | $0.50
+| Processing Machine Input Slide | 1 | $1.75
+| Processing Machine Levers | 3 | $1.50
+| Processing Machine Lights | 3 | $1.50
+| Processing Machine Quality Inspector | 1 | $1.00
+| Processing Machine Quality Inspector Dome | 1 | $0.75
+| Processing Machine Quality Inspector Light | 1 | $0.50
+| Processing Machine Window | 1 | $0.75
+| Santa's Boots | 2 | $0.50
+| Santa's Chair Candy Cane Decoration | 1 | $0.25
+| Santa's Chair Cushion | 1 | $0.75
+| Santa's Chair Frame | 1 | $2.00
+| Santa's Chair Holly Decoration | 1 | $0.25
+| Santa's Coat | 1 | $1.00
+| Santa's Hat | 1 | $0.25
+| Santa's List | 1 | $0.75
+| Santa's Office Door | 1 | $3.00
+| Santa's Office Door Bow | 1 | $0.50
+| Santa's Office Door Frame | 1 | $2.00
+| Santa's Office Door Handle | 1 | $0.25
+| Sleigh | 1 | $3.50
+| Sleigh Base | 1 | $1.25
+| Sleigh Bells | 2 | $0.50
+| Sleigh Cushioned Rim | 1 | $1.50
+| Sleigh Decorative Panels | 2 | $1.50
+| Sleigh Footwell | 1 | $1.25
+| Sleigh Lantern Hooks | 4 | $2.00
+| Sleigh Lanterns | 4 | $2.00
+| Sleigh Sack | 1 | $3.00
+| Sleigh Sack Cord | 1 | $0.50
+| Sleigh Sack Presents | 3 | $1.50
+| Sleigh Seat | 1 | $1.25
+| Sleigh Ski Crossbars | 3 | $2.25
+| Sleigh Skis | 2 | $2.00
+| Sleigh Steps | 2 | $1.50
+| Sleigh Tracks | 2 | $6.00
+| Small Grotto Ceiling Beams | 3 | $4.50
+| Small Grotto Wall Beams | 7 | $10.50
+| Step Ladders | 4 | $4.00
+| Stock Cabinet Doors | 4 | $2.00
+| Stock Cabinets | 2 | $4.00
+| Stock Shelves | 4 | $10.00
+| Stock Shelves Drawers | 1 | $4.50
+| Stools | 8 | $6.00
+| Toy Doll | 1 | $0.25
+| Toy Drum | 1 | $0.25
+| Toy Plane | 1 | $0.25
+| Toy Rocket | 1 | $0.25
+| Toy Soldier | 1 | $0.25
+| Toy Xylophone | 1 | $0.25
+| Workbench Button Press | 1 | $0.50
+| Workbench Drawers | 7 | $1.75
+| Workbench Easel | 1 | $1.00
+| Workbench Easel Blueprint | 1 | $0.25
+| Workbench Fabric Cutter | 1 | $0.50
+| Workbench Fabric Cutting Mat | 1 | $0.25
+| Workbench Fabric Dispenser | 1 | $0.75
+| Workbench Fabric Shelf | 1 | $0.50
+| Workbench Ladder Rails | 3 | $1.50
+| Workbench Ladders | 3 | $2.25
+| Workbench Lamp | 1 | $0.75
+| Workbench Magnifying Glasses | 3 | $1.50
+| Workbench Mats | 5 | $3.75
+| Workbench Organiser | 1 | $1.00
+| Workbench Paint Pots | 6 | $1.50
+| Workbench Paint Tins | 6 | $1.50
+| Workbench Pedestal | 1 | $0.50
+| Workbench Press Drill | 1 | $1.00
+| Workbench Spools | 1 | $1.00
+| Workbench Vice | 1 | $0.75
+| Workbenches | 8 | $16.00
+| Workshop Floor | 1 | $12.50
+| Workshop Presents | 12 | $6.00
+| Workshop Walls | 2 | $7.00
+| World Clocks | 5 | $2.50
+| World Map | 1 | $1.25
+| World Map Frame | 1 | $1.25
+
+## Messages
+
+Messages
+| At 1 star French Bob French Bob; It was Christmas Eve-Eve - a night we look forward to for one special reason.; It's the night that our inventor, Ivor Nydea, pitches next year's star toy to Santa.; However, this year Ivor was told to carry them through to Santa's office in a big box to stop any peeks.; We knew they had to be really good.
+| At 2 stars French Bob French Bob; Everyone was hard at work.; Bangs was testing the durability of their rocket ships on the ceiling, whilst Mullet was fine tuning the high notes of their xylophones.; Across the way, Hi-Top Fade had some planes with precision engineering, whilst Pompadour had some dolls that probably needed more work, really.
+| At 3 stars French Bob French Bob; Hi-Top Fade suspected a fault on one of their planes and was about to give it a test flight, when Ivor came skipping into the workshop, carrying their box of secrets.; Distracted, Hi-Top Fade launched their plane across the room where, in a one-in-a-million shot, it wedged itself deep in the mechanism of the present wrapping machine!
+| At 4 stars French Bob French Bob; The present wrapping machine immediately ceased up.; Bellowing with soot, it sent coal pellets flying in all directions!; All of us immediately realised that we needed to do something.; The only problem was that nobody knew what that thing was.; Except Ivor.
+| At 5 stars French Bob French Bob; Ivor threw open his box and started dishing out his new invention to everyone.; They were incredible! Like bags with handles that connected to a wandy thing that you hold in your hand.; A bit like your washer thing, actually.; Only when you pressed the button it didn't squirt water, but ice cream!; Within seconds we'd put out the fire.; Probably should've stopped there but they were just too fun, fun, fun!
+| Upon job completion French Bob French Bob; Thanks to you Christmas is saved! All the machines are back up and running and every present has been made, wrapped and packed tightly into Santa's Sack of Infinity, ready for delivery! Unsurprisingly, Ivor's new invention was a flat no from Santa. Whilst it saved us on this occasion, Santa reasoned that the occasion itself was quite niche, and that a spraying machine that covers any surface in a delicious coating of ice cream might not be what the grown-ups of this world need right now. Oh well, back to the drawing board for Ivor, but at least we'll all get to have fun at our Christmas party! P.S. Santa says you've shot straight to the top of the 'Good' List.
+
+## Equipment
+
+Equipment
+| Power Washer | Prime Vista PRO
+| Extensions | Short Extension, Long Extension, Extra Long Extension
+| Nozzles and Cleaning Liquids | Soap Nozzle, Turbo Nozzle, Triple Tip Nozzle Metal Cleaner 1.0L, Multi-Purpose Cleaner 3.0 L, Wood Cleaner 3.0 L
+| Access | Step Stool x1, Ladders x1
+
+## History
+- Version 1.6: Level added as the first Seasonal Specials level.
+
+Template:Navbox Seasonal
+| Career, Bonus, and Special Jobs
+| Locations
+| Neighbourhood | Clean The Back Garden • Clean The Bungalow • Clean The Detached House
+| Recreation Ground | Clean The Playground • Clean The Skatepark • Clean The Carousel • Clean The Helter Skelter • Clean The Ferris Wheel • Clean The Fortune Teller's Wagon
+| National Park | Clean The Shoe House • Clean The Forest Cottage • Clean The Tree House
+| Town | Clean The Fire Station • Clean The Washroom • Clean The Subway Platform
+| Desert | Clean The Ancient Statue • Clean The Ancient Monument
+| Other | Clean The Mayor's Mansion (Jefferson Avenue) • Clean The Temple (Countryside) • Clean The Lost City Palace (Pacific Ocean)
+| Vehicles
+| Home Garage | Clean The Van • Clean The Dirt Bike • Clean The Golf Cart • Clean The Motorbike and Sidecar • Clean The SUV • Clean The Penny Farthing • Clean The Drill
+| Neighbourhood | Clean The Vintage Car • Clean Grandpa Miller's Car • Clean The Recreation Vehicle
+| Town | Clean The Fire Truck • Clean The Fire Helicopter
+| Airport | Clean The Private Jet • Clean The Monster Truck • Clean The Stunt Plane
+| Other | Clean The Frolic Boat (Jefferson Avenue) • Clean The Fishing Boat (Marina) • Clean The Recreational Vehicle (Again) (Desert)
+| Bonus Jobs
+| Odd Jobs | Clean The Mars Rover • Clean The Gnome Fountain • Clean The Mini Golf Course • Clean The Steam Locomotive
+
+Retrieved from "https://powerwashsimulator.wiki.gg/wiki/Clean_Santa%27s_Workshop?oldid=5281"
+
+Categories:
+- Levels
+- Special Levels
+- Seasonal Levels
+
+Hidden category:
+- Pages with DRUID infoboxes

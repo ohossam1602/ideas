@@ -1,0 +1,16 @@
+     ?  og:image  ->  https://www.nationhive.com/sites/www.nationhive.com/files/styles/article_node/public/2023-07/pizza_bien_histoire_guide.jpg?itok=jH3bi3aL
+     ?  -  ->  https://www.nationhive.com/sites/www.nationhive.com/files/games/bonne-pizza-super-pizza/1_pizza_attention_commandes.jpg
+     ?  -  ->  https://www.nationhive.com/sites/www.nationhive.com/files/games/bonne-pizza-super-pizza/2_pizza_couper.jpg
+     ?  linked picture  ->  https://www.nationhive.com/sites/www.nationhive.com/files/games/bonne-pizza-super-pizza/3.4_pizza_calculer_garnitures.jpg
+   500  -  ->  https://www.nationhive.com/sites/www.nationhive.com/files/games/bonne-pizza-super-pizza/3.4_pizza_calculer_garnitures-mini.jpg
+     ?  linked picture  ->  https://www.nationhive.com/sites/www.nationhive.com/files/games/bonne-pizza-super-pizza/3.5_pizza_calculer_garnitures.jpg
+   500  -  ->  https://www.nationhive.com/sites/www.nationhive.com/files/games/bonne-pizza-super-pizza/3.5_pizza_calculer_garnitures-mini.jpg
+     ?  linked picture  ->  https://www.nationhive.com/sites/www.nationhive.com/files/games/bonne-pizza-super-pizza/3_pizza_garnitures.jpg
+   500  -  ->  https://www.nationhive.com/sites/www.nationhive.com/files/games/bonne-pizza-super-pizza/3_pizza_garnitures-mini.jpg
+     ?  -  ->  https://www.nationhive.com/sites/www.nationhive.com/files/games/bonne-pizza-super-pizza/4_pizza_attention_commande.jpg
+     ?  -  ->  https://www.nationhive.com/sites/www.nationhive.com/files/games/bonne-pizza-super-pizza/5_pizza_prioriser_garniture.jpg
+     ?  -  ->  https://www.nationhive.com/sites/www.nationhive.com/files/games/bonne-pizza-super-pizza/6_pizza_bien_comprendre.jpg
+     ?  -  ->  https://www.nationhive.com/sites/www.nationhive.com/files/games/bonne-pizza-super-pizza/7_pizza_bien_cuit.jpg
+     ?  -  ->  https://www.nationhive.com/sites/www.nationhive.com/files/games/bonne-pizza-super-pizza/9_pizza_sauver_temps.jpg
+     ?  -  ->  https://www.nationhive.com/sites/www.nationhive.com/files/games/bonne-pizza-super-pizza/10_pizza_homeless.jpg
+[15 pictures; fetch good ones with: gm add NNN https://www.nationhive.com/en/games/good-pizza-great-pizza/guide/getting-started-good-pizza-great-pizza ADDRESS ...]

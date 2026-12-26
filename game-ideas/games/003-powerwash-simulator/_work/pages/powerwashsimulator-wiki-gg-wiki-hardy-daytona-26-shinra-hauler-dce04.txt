@@ -1,0 +1,207 @@
+ADDRESS: https://powerwashsimulator.wiki.gg/wiki/Hardy-Daytona_%26_Shinra_Hauler
+READ ON: 2026-12-25
+
+# Hardy-Daytona & Shinra Hauler - Official PowerWash Simulator Wiki
+
+From PowerWash Simulator Wiki
+
+Jump to navigation Jump to search
+
+Hardy-Daytona & Shinra Hauler
+
+Thumbnail of the Hardy-Daytona & Shinra Hauler level.
+
+Job Details
+
+Job Type
+
+Special
+
+Address
+
+Shinra Building
+
+Client
+
+Reeve Tuesti
+Reeve Tuesti
+
+Job Income
+
+Detail Value
+
+$75.00
+
+Completion
+
+$0.00
+
+Total Price
+
+$75.00
+
+Job Unlock Details
+
+Unlocked At
+
+N/A
+
+Helps to Unlock
+
+Scorpion Sentinel
+(5 Stars)
+
+"On behalf of everyone at the Shinra Electric Power Company, I'd like to welcome you to Midgar. It could not have been easy to come all the way out here, so your presence is much appreciated.
+
+To raise our population's morale, we are opening an exhibition to celebrate the long and varied history of our fair city's motor industry. Two of its key pieces, however, have emerged from storage in... let's just say 'less than pristine condition'.
+
+If they're to take centre stage at the exhibition, they must be spotless, and that requires the attention of someone who understands the full meaning of that word - none other than you.
+
+-Reeve Tuesti"
+
+-Reeve Tuesti
+
+Hardy-Daytona & Shinra Hauler is the first Special level in the Midgar Special Pack, a free DLC pack with locations from the Final Fantasy VII Remake. When this job is 100% completed, Scorpion Sentinel is unlocked.
+
+## Types of Dirt
+
+Main article: Dirt
+- Cobwebs
+- Dust
+- Grime
+- Paint Flakes
+- Soot
+- Thick Dust
+- Thick Grime
+
+## Details
+
+Details
+| Description | Value
+| Bike - Air Intakes (2) | $1.00
+| Bike - Engine | $2.00
+| Bike - Engine Frames (2) | $1.00
+| Bike - Engine Plating (2) | $1.00
+| Bike - Exhaust Pipes (4) | $4.00
+| Bike - Foot Rests (2) | $0.50
+| Bike - Front Forks (2) | $2.00
+| Bike - Front Fork Brace | $0.50
+| Bike - Front Wheel Guard | $0.75
+| Bike - Handles (2) | $0.50
+| Bike - Headlight | $0.25
+| Bike - Headlight Mount | $0.50
+| Bike - Kickstand | $0.25
+| Bike - Ramming Bumper | $0.75
+| Bike - Ramming Spikes (11) | $2.75
+| Bike - Ramming Spike Suspensions (4) | $2.00
+| Bike - Rearlight | $0.50
+| Bike - Rear Plating | $0.75
+| Bike - Rear Wheel Axle | $0.50
+| Bike - Rear Wheel Guard | $0.25
+| Bike - Seat | $0.50
+| Bike - Seat Plating | $0.25
+| Bike - Side Fairings (2) | $1.50
+| Bike - Skid Plate | $0.50
+| Bike - Swing Arm | $0.50
+| Bike - Top Console | $0.25
+| Bike - Top Fairing | $1.00
+| Bike - Tyres (3) | $2.25
+| Bike - Wheels (3) | $1.50
+| Hauler - Brake Lights (2) | $1.00
+| Hauler - Bumper | $0.50
+| Hauler - Bumper Guard | $0.75
+| Hauler - Cab Door Frames (2) | $1.50
+| Hauler - Cab Panel | $1.00
+| Hauler - Cab Window | $0.50
+| Hauler - Cab Window Guard | $0.50
+| Hauler - Doors (2) | $3.00
+| Hauler - Door Handles (2) | $0.50
+| Hauler - Door Hinges (4) | $1.00
+| Hauler - Door Steps (2) | $1.00
+| Hauler - Door Windows (2) | $1.00
+| Hauler - Exhausts (2) | $2.00
+| Hauler - Front Fender (2) | $3.00
+| Hauler - Fuel Cap | $0.25
+| Hauler - Headlights (2) | $1.00
+| Hauler - Hood | $2.00
+| Hauler - Hood Latches (2) | $0.50
+| Hauler - Hood Ornament | $0.25
+| Hauler - Hood Scoop | $0.75
+| Hauler - Indicators (2) | $0.50
+| Hauler - License Plates (2) | $0.50
+| Hauler - Rear Fender | $1.75
+| Hauler - Rear Wheel Mount | $0.75
+| Hauler - Roof | $1.00
+| Hauler - Roof Railing | $0.75
+| Hauler - Trailer | $4.50
+| Hauler - Tray Bar | $1.50
+| Hauler - Tray Bed | $2.50
+| Hauler - Tray Rim | $1.25
+| Hauler - Tray Wall | $2.50
+| Hauler - Tyres (3) | $1.50
+| Hauler - Wheels (3) | $1.50
+| Hauler - Windscreen | $1.00
+| Hauler - Windscreen Frame | $0.75
+| Hauler - Windscreen Wiper | $0.25
+| Hauler - Wing Mirrors (2) | $0.50
+
+## Messages
+
+Messages
+| When starting to clean Reeve Tuesti Reeve Tuesti; As you are new to Midgar, allow me to say a few words by way of introduction.; I am the Director of Urban Planning, responsible for the design of the entire city, including its heart - the Shinra Building, in which you're currently working.
+| At 1 star Reeve Tuesti Reeve Tuesti; Our organisation, run by the lauded President Shinra, is split into five divisions: 'Urban Planning', 'Space and Aeronautics', 'Advanced Weaponry', 'Research and Development' and 'Public Security'.
+| At 2 stars Reeve Tuesti Reeve Tuesti; I expect either Heidegger of Public Security or Professor Hojo of Research and Development to call upon your services at some point as well.; As head of Public Security, Heidegger commands the city's military, while Hojo concerns himself with pushing the boundaries of science.; Due to the highly secretive nature of their jobs - as well as their eccentric personalities - I recommend not making any ripples, let alone waves, when working for them.
+| At 3 stars Reeve Tuesti Reeve Tuesti; Now, on to the vehicles themselves.; The motorcycle is a Hardy-Daytona - highly manoeuvrable and powered by our company's first V-type DOHC engine.; This engine is the same as those used in small aircraft, so it does 0-60 in 'I see we've already arrived'.
+| At 4 stars Reeve Tuesti Reeve Tuesti; The Shinra Hauler is a classic, all-purpose vehicle that has always been an integral part of city life.; While it may look clunky and unstable with its unusual three-wheel design, I assure you its appearance belies its true power.; On an open freeway, the Hauler could theoretically keep pace with the Hardy-Daytona.
+| At 5 stars Reeve Tuesti Reeve Tuesti; Your dedication to your craft is everything we'd heard it was. So much so, we're moving these two exhibits to the atrium. You have our deepest gratitude. Before I forget... After hearing my assessment of your work, Heidegger - director of Public Security - insisted on contracting you for his own division. While he does have a tendency to come off as rough around the edges, I assure you it's a byproduct of his passion and military background. That said, his style does not mesh with everyone, so if it doesn't mesh with yours, tread lightly. Yes, this request is vastly different from our first, but think of it as proof of our trust in you. After all, we wouldn't bring someone of your caliber all this way just to wash down a few sets of dirty wheels. -Reeve
+
+## Equipment
+
+Equipment
+| Power Washer | Prime Vista PRO
+| Extensions | Short Extension, Long Extension, Extra Long Extension
+| Nozzles and Cleaning Liquids | Soap Nozzle, Turbo Nozzle, Triple Tip Nozzle Metal Cleaner 2L
+| Access | N/A
+
+## Trivia
+- There are no gnomes in this level.
+- During Chapter 16 of the Final Fantasy VII Remake, both vehicles are located in the Exhibition Hall and showroom on the 3rd floor of the Shinra Building. The Exhibition Hall can be seen in this video.
+- The Hardy-Daytona and Shinra Hauler are used by Cloud Strife, Tifa Lockhart, and other party members during the end of Chapter 17 and the beginning of Chapter 18.
+- Note: Since these are the final chapters of the game, the following links to videos may contain story spoilers.
+- Chapter 17's ending cutscene features those vehicles and transitions to Chapter 18's cutscene and gameplay.
+
+## Gallery
+
+Fully cleaned Hardy-Daytona & Shinra Hauler.
+
+## History
+- Midgar Special Pack: Level added as part of DLC pack.
+| Final Fantasy VII Locations
+| Midgar | Hardy-Daytona & Shinra Hauler • Scorpion Sentinel • Seventh Heaven • Mako Energy Exhibit • Airbuster
+| Career, Bonus, and Special Jobs
+| Locations
+| Neighbourhood | Clean The Back Garden • Clean The Bungalow • Clean The Detached House
+| Recreation Ground | Clean The Playground • Clean The Skatepark • Clean The Carousel • Clean The Helter Skelter • Clean The Ferris Wheel • Clean The Fortune Teller's Wagon
+| National Park | Clean The Shoe House • Clean The Forest Cottage • Clean The Tree House
+| Town | Clean The Fire Station • Clean The Washroom • Clean The Subway Platform
+| Desert | Clean The Ancient Statue • Clean The Ancient Monument
+| Other | Clean The Mayor's Mansion (Jefferson Avenue) • Clean The Temple (Countryside) • Clean The Lost City Palace (Pacific Ocean)
+| Vehicles
+| Home Garage | Clean The Van • Clean The Dirt Bike • Clean The Golf Cart • Clean The Motorbike and Sidecar • Clean The SUV • Clean The Penny Farthing • Clean The Drill
+| Neighbourhood | Clean The Vintage Car • Clean Grandpa Miller's Car • Clean The Recreation Vehicle
+| Town | Clean The Fire Truck • Clean The Fire Helicopter
+| Airport | Clean The Private Jet • Clean The Monster Truck • Clean The Stunt Plane
+| Other | Clean The Frolic Boat (Jefferson Avenue) • Clean The Fishing Boat (Marina) • Clean The Recreational Vehicle (Again) (Desert)
+| Bonus Jobs
+| Odd Jobs | Clean The Mars Rover • Clean The Gnome Fountain • Clean The Mini Golf Course • Clean The Steam Locomotive
+
+Retrieved from "https://powerwashsimulator.wiki.gg/wiki/Hardy-Daytona_%26_Shinra_Hauler?oldid=5206"
+
+Categories:
+- Levels
+- Maps
+- Specials
+- Midgar DLC Content
+
+Hidden category:
+- Pages with DRUID infoboxes

@@ -1,0 +1,70 @@
+ADDRESS: https://store.steampowered.com/events/ajaxgetpartnereventspageable/?clan_accountid=0&appid=1149620&offset=104&count=1&l=english
+READ ON: 2026-12-25
+
+{
+ "events": [
+  {
+   "gid": "631169711261876254",
+   "clan_steamid": "103582791465284088",
+   "event_name": "Let's talk about some key features in Drive-In Cinema DLC🔑",
+   "event_type": 28,
+   "appid": 1149620,
+   "server_address": null,
+   "server_password": null,
+   "rtime32_start_time": 1739555700,
+   "rtime32_end_time": 1739574000,
+   "comment_count": 0,
+   "creator_steamid": "0",
+   "last_update_steamid": "0",
+   "event_notes": "see announcement body",
+   "jsondata": "{\"localized_subtitle\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_summary\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_title_image\":[\"326de59851d0e1cf65ed36707c9eaa8325ed668f.png\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_capsule_image\":[\"c472e6cc5d0d650261254934cee8e1bfcb806e15.png\",\"0b2c8722bfd44edc0ce2e991106eeb9849601397.jpg\",\"7b949b63bc0d20db62a375112da08fd797baaf5c.jpg\",\"943f4518e9244283b043e2e6f9438fba8d3e09a0.jpg\",null,\"952cc80da254181b6c1c6b3d01f7f736b7a616dd.jpg\",null,null,\"74e026e4dc912bf25672b16126fdc6dda9c67726.jpg\",null,null,\"ec7d5c09153af6806f53d2de6c096bd9cea75298.jpg\",\"01fb673791f30879713f63eb01f35dc32faa6987.jpg\",null,null,null,null,null,null,null,null,\"c5e627d1548282da104b511450b974b9221b75cf.jpg\",null,null,null,null,\"daa4042d1c0b759fbf46eec2bf09409c27a0c6e0.jpg\",null,null,null,null],\"bSaleEnabled\":false,\"sale_show_creator\":false,\"sale_sections\":[],\"sale_browsemore_text\":\"\",\"sale_browsemore_url\":\"\",\"sale_browsemore_color\":\"\",\"sale_browsemore_bgcolor\":\"\",\"localized_sale_header\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_overlay\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_product_banner\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_product_mobile_banner\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_logo\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"sale_font\":\"\",\"sale_background_color\":\"\",\"sale_header_offset\":530,\"referenced_appids\":[],\"bBroadcastEnabled\":false,\"broadcastChatSetting\":\"hide\",\"default_broadcast_title\":\"#Broadcast_default_title_dev\",\"localized_broadcast_title\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_broadcast_left_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_broadcast_right_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"broadcast_whitelist\":[],\"bScheduleEnabled\":false,\"scheduleEntries\":[],\"automatically_push_updated_source\":false,\"library_spotlight\":true}",
+   "announcement_body": {
+    "gid": "631169711261876255",
+    "clanid": "35762680",
+    "posterid": "0",
+    "headline": "Let's talk about some key features in Drive-In Cinema DLC🔑",
+    "posttime": 1739555728,
+    "updatetime": 1739760126,
+    "body": "[h1]Hey, Gas Jockeys! ⛽[/h1] \n\nIt’s time for another development update for our upcoming, brand-new DLC for Gas Station Simulator – Drive-In Cinema DLC. Last time we talked about what is Drive-In Cinema DLC and its own employees. If you somehow missed the last announcement, you can freely check it out right now by [url=https://store.steampowered.com/news/app/1149620/view/515201205637480519]clicking this link[/url]. \n\nToday, I want to walk you through some of the structures that are crucial to have a remarkable night in the cinema. That’s obviously a project and a popcorn machine. At the end of the announcement we will also talk a little bit about Drive-In Cinema’s renown, so stick with me till the end. Shall we begin then? 🤩\n\nhttps://store.steampowered.com/app/3014630/Gas_Station_Simulator__DriveIn_Cinema_DLC/\n\n[h2]The Projector 🎥[/h2]\n\nFirst things first — every memorable outdoor movie night needs an old, good, and reliable projector. In the Drive-In Cinema DLC, the projector is your go-to tool. Here you can schedule the movies you want to show to your customers from a wide range of those available. You can decide when the showtimes start. Plan your nights around peak traffic hours or align them with special in-game events. Who doesn’t love a midnight horror marathon? 👻\n\n[img]{STEAM_CLAN_IMAGE}/35762680/65f8e9cc866e5f38b29bc8704ed2d58715a04d54.jpg[/img]\n\n[h2]The Popcorn Machine 🍿[/h2]\n\nNo cinema experience is complete without a bucket of hot, buttery popcorn. That’s where the Popcorn Machine comes in! This nifty gadget doesn’t just add to the movie-watching ambiance; it also benefits you and your gas station in a couple of ways:\n\n[list]\n[*] Boost Your Gold Income 💰 – Serving popcorn to moviegoers gives you extra revenue. Customers love a tasty snack, so you’ll see a steady increase in profits.\n[/list]\n[list]\n[*] Increase Your Renown 📈 – Providing a great snack is part of delivering an excellent cinema experience. The more satisfied your customers are, the more they’ll spread the word about your drive-in cinema.\n[/list]\n[list]\n[*] More ways to deal with… Dennis! 😃 – That’s right! If you’re tired of that pesky Dennis messing around your station, you can easily turn your frustration into fun! Use the Popcorn Machine to grab a bucket or two and throw them at the Dennis dummy when it appears. It might just be the ultimate stress reliever or simply hilarious moment for you 🔥\n[/list]\n\n[img]{STEAM_CLAN_IMAGE}/35762680/60546e329e48d0da3e65f6df6d9d98ca486d282a.png[/img]\n\n[h2]Renown 🤩[/h2]\n\nIn this DLC, your new Drive-In Cinema has its very own Renown mechanic. Think of it like a progress bar that reflects how popular your drive-in theater is. Every time a customer drives in to watch a movie (and hopefully buy some popcorn), your renown ticks up. The higher the renown, the better upgrades you’ll be able to unlock. \n\nFrom improved projector settings which allows you to schedule more movies in advance, or an automatic tool that will help you keep the cinema clean – the more you invest in your drive-in cinema experience, the more it’ll pay off in both satisfaction and sweet, sweet profits.\n\n[h2]Stay up-to-date 📰[/h2]\n\nAnd that’s a wrap for our another sneak peek into the Gas Station Simulator – Drive-In Cinema DLC! We can’t wait to hear what you think about the projector, the popcorn machine, and the new renown system. Your feedback helps us refine the experience and make the Gas Station Simulator as enjoyable as possible. Let us know in the comments which features you’re most excited for and what you’d love to see next. Until the next devlog! 👋\n\n[i]P.S Looking for some great ways to combine business with pleasure? Together with Garage Monkeys we've got you covered. Check out the Car Dealer Simulator: Prologue and see if you've got what it takes to become the number one car dealer in the world.[/i]\n\nhttps://store.steampowered.com/app/3115010/Car_Dealer_Simulator_Prologue__Early_Days/\n\n~Sewek",
+    "commentcount": 21,
+    "tags": [
+     "mod_reviewed",
+     "ModAct_1278681683_1739556710_0",
+     "ModAct_871423085_1739761603_4"
+    ],
+    "language": 0,
+    "hidden": 0,
+    "forum_topic_id": "715612249814754074",
+    "event_gid": "631169711261876254",
+    "voteupcount": 314,
+    "votedowncount": 11,
+    "ban_check_result": 0,
+    "banned": 0
+   },
+   "published": 1,
+   "hidden": 0,
+   "rtime32_visibility_start": 1739555700,
+   "rtime32_visibility_end": 0,
+   "broadcaster_accountid": 0,
+   "follower_count": 0,
+   "ignore_count": 0,
+   "forum_topic_id": "715612249814754074",
+   "rtime32_last_modified": 1776794415,
+   "news_post_gid": "0",
+   "rtime_mod_reviewed": 1739761603,
+   "featured_app_tagid": 0,
+   "referenced_appids": [],
+   "build_id": 0,
+   "build_branch": "",
+   "unlisted": 0,
+   "rtime_created": 0,
+   "votes_up": 314,
+   "votes_down": 11,
+   "comment_type": "ForumTopic",
+   "gidfeature": "1628537372818270260",
+   "gidfeature2": "715612249814754074",
+   "clan_steamid_original": "103582791465284088"
+  }
+ ],
+ "success": 1
+}

@@ -1,0 +1,86 @@
+ADDRESS: https://en.wikipedia.org/wiki/Cooking_Simulator
+READ ON: 2026-12-25
+
+# Cooking Simulator - Wikipedia
+
+From Wikipedia, the free encyclopedia
+
+2019 video game
+
+2019 video game
+| Cooking Simulator
+
+| Developer | Big Cheese Studio
+| Publishers | PlayWay S.A. (Windows) Forever Entertainment (Switch) Big Cheese Studio (PS4, XBO)
+| Engine | Unity
+| Platforms | Microsoft Windows Nintendo Switch Android Xbox One PlayStation 4
+| Release | Microsoft Windows; WW: 6 June 2019 Nintendo Switch; WW: 14 May 2020 Xbox One; WW: 14 August 2020 Android; WW: 20 October 2020 PlayStation 4; EU/AU: 20 May 2021; NA: 8 June 2021
+| Genres | Simulation, cooking
+| Mode | Single-player
+
+Cooking Simulator is a simulation cooking game developed by Polish team Big Cheese Studio and published by PlayWay S.A. on 6 June 2019 for Microsoft Windows. The Nintendo Switch version was released on 14 May 2020, published on the system by Forever Entertainment. The Xbox One version was released on 14 August 2020. A mobile port, titled Cooking Simulator Mobile, launched on Android devices on 20 October 2020. It is available on iOS in a few countries, and the worldwide release is available for pre-register by PlayWay S.A. The PlayStation 4 version released on 20 May 2021 exclusively in Europe and Australia, and on 8 June 2021 in North America.
+
+## Gameplay
+
+Cooking Simulator uses a physics integrated engine and cooking mechanics to simulate a realistic cooking experience. In its current state, the game allows the player to prepare over 80 recipes using more than 140 ingredients. There are various game modes including Career Mode, Sandbox Mode, Cooking School, Pizza, Cakes and Cookies, Shelter, Leaderboard Challenge, Winter Holidays, and SUPERHOT Challenge. In Career Mode, the players take control over a kitchen while progressively earning fame and experience by serving dishes according to orders. A fee is automatically charged each time the ingredients are picked up from the shelf. The goal is to reach the fifth Fame Star. Sandbox Mode offers a fully equipped kitchen with no time limits. Cooking School is a series of tutorials explaining all the game mechanics. Leaderboard Challenge is a game mode in which players compete by trying to prepare a single dish according to a recipe, with each dish having its own scoreboard. Winter Holidays offers a new kitchen and allows to serve a dinner to a number of guests by preparing dishes containing requested ingredients.
+
+In the Pizza DLC, the player works in a pizzeria and has the task of preparing different pizzas with different doughs and toppings. The Cakes and Cookies DLC allows the player to prepare a wide range of cakes, tarts and cookies in a pastry shop.
+
+The SUPERHOT Challenge was added in a free update on February 25, 2020, inspired by SUPERHOT to celebrate its fourth anniversary on Steam. It modifies the appearance of products, utensils and kitchen and introduces a new mechanic that slows down the time when the player's not moving.
+
+In the Shelter DLC, set after a nuclear holocaust in the 1980s, the player must ration and prepare food for their bunker, Sector 12, while searching for their lost family. The mode centers around the ability to go out into the wasteland to trade meals for favors, hunt mutants for meat, and gather radioactive plants as ingredients.
+
+Some versions of the game such as the Nintendo Switch version have features removed, such as some DLCs.
+
+## Reception
+
+Reception
+
+Aggregate score
+| Aggregator | Score
+| Metacritic | 64/100
+
+Review scores
+| Publication | Score
+| GameStar | 65%
+| PC Games (DE) | 7/10
+
+Due to its initial flaws, Cooking Simulator received mixed reviews from review outlets. It scored 64/100 on Metacritic based on 4 reviews. PC Games appreciated the game's graphics, various recipes while pointing out difficult controls, unengaging career mode and performance issues. GameStar pointed out unlockable recipes and perks, tutorial, dish review system and a small number of ingredients, recipes and utensils as pros. The cons included difficult controls, repetitiveness, lack of difficulty levels, physics bugs and no replay value in career mode. In their review, Screen Rant stated that the game's challenging timing and controls were fun in short sessions and frustrating in the long run.
+
+## References
+- ↑ Simulator, Cooking (May 20, 2021). "Cooking Simulator is now available for PS4 in Europe and Australia! Other regions coming soon!". Twitter. Archived from the original on June 5, 2022. Retrieved June 5, 2022.
+- ↑ "Cooking Simulator developers share the first teaser for the upcoming expansion Cakes and Cookies". Gamasutra. Archived from the original on January 30, 2020.
+- ↑ "【PCゲーム極☆道】第四十五回：『Cooking Simulator 』リアルでリアルじゃない物理演算クッキングゲーム". IGN Japan. 30 June 2019. Archived from the original on 4 March 2020. Retrieved 4 March 2020.
+- ↑ "Save 37% on Cooking Simulator - Pizza on Steam". store.steampowered.com. Archived from the original on 2022-03-25. Retrieved 2022-03-25.
+- ↑ "Save 43% on Cooking Simulator - Cakes and Cookies on Steam". store.steampowered.com. Archived from the original on 2022-03-25. Retrieved 2022-03-25.
+- ↑ "Cooking Simulator - Shelter on Steam". store.steampowered.com. Archived from the original on 2023-03-09. Retrieved 2023-03-09.
+- ↑ "Review: Cooking Simulator". Australian Broadcasting Corporation. 19 August 2019. Archived from the original on 16 August 2022. Retrieved 4 March 2020.
+- ↑ "Cooking Simulator - Recenzja: wirtualne kotlety". Eurogamer.pl. 14 June 2019. Archived from the original on 2020-03-04. Retrieved 2020-03-04.
+- ↑ Livingston, Christopher (18 January 2019). "I dropped baked trout on the floor and served it to a food inspector in Cooking Simulator". PC Gamer. Archived from the original on 4 March 2020. Retrieved 4 March 2020.
+- ↑ "Superhot and Cooking Simulator bundle on sale to celebrate anniversary". PC Invasion. 26 February 2020. Archived from the original on 2 March 2020. Retrieved 2 March 2020.
+- 1 2 "Cooking Simulator". Metacritic. Archived from the original on August 24, 2025. Retrieved March 4, 2020.
+- 1 2 Fränkel, Harald (June 7, 2019). "Cooking Simulator im Test - Das defekte Dinner". GameStar. Archived from the original on November 17, 2019. Retrieved March 4, 2020.
+- 1 2 Paffrat, Maximilian (August 3, 2019). "Cooking Simulator im Test: Kochsimulation überzeugt mit frischen Zutaten". PC Games. Retrieved March 4, 2020.
+- ↑ "Cooking Simulator Screen Rant review". screenrant.com. 18 June 2019. Archived from the original on 26 February 2020. Retrieved 26 February 2020.
+
+Retrieved from "https://en.wikipedia.org/w/index.php?title=Cooking_Simulator&oldid=1369058829"
+
+Categories:
+- 2019 video games
+- Android (operating system) games
+- Business simulation games
+- Cooking video games
+- Forever Entertainment games
+- Nintendo Switch games
+- PlayWay games
+- Simulation video games
+- Single-player video games
+- Video games developed in Poland
+- Windows games
+
+Hidden categories:
+- Articles with short description
+- Short description matches Wikidata
+- Articles using Infobox video game using locally defined parameters
+- Articles using Wikidata infoboxes with locally defined images
+- Articles using Video game reviews template in single platform mode

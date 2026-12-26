@@ -1,0 +1,46 @@
+ADDRESS: https://steamspy.com/api.php?request=appdetails&appid=1062830
+READ ON: 2026-12-25
+
+{
+ "appid": 1062830,
+ "name": "Embr",
+ "developer": "Muse Games",
+ "publisher": "Curve Games",
+ "score_rank": 76,
+ "positive": 1240,
+ "negative": 184,
+ "userscore": 87,
+ "owners": "50,000 .. 100,000",
+ "average_forever": 357,
+ "average_2weeks": 0,
+ "median_forever": 178,
+ "median_2weeks": 0,
+ "price": "1999",
+ "initialprice": "1999",
+ "discount": "0",
+ "ccu": 0,
+ "languages": "English, French, Italian, German, Spanish - Spain, Japanese, Korean, Polish, Portuguese - Brazil, Russian, Simplified Chinese, Traditional Chinese",
+ "genre": "Action, Casual, Indie, Simulation, Strategy",
+ "tags": {
+  "Action": 538,
+  "Simulation": 533,
+  "Casual": 528,
+  "Strategy": 527,
+  "Co-op": 432,
+  "Multiplayer": 431,
+  "Co-op Campaign": 414,
+  "Funny": 412,
+  "Singleplayer": 408,
+  "Indie": 398,
+  "Online Co-Op": 384,
+  "First-Person": 375,
+  "Controller": 370,
+  "Replay Value": 367,
+  "Colorful": 366,
+  "Cartoony": 364,
+  "Character Customization": 363,
+  "Early Access": 339,
+  "3D": 337,
+  "Stylized": 337
+ }
+}

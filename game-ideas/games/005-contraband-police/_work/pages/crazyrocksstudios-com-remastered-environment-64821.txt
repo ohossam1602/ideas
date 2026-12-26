@@ -1,0 +1,26 @@
+ADDRESS: https://www.crazyrocksstudios.com/remastered-environment/
+READ ON: 2026-12-25
+
+# Remastered Environment! | Crazy Rocks Studio
+
+# Remastered Environment!
+
+26.10.2023
+
+### Comrades!
+
+A new day is coming to Acaristan, and the sun, like a faithful guardian, is once again at its post.
+
+We all spend many hours in the world of Contraband Police, so in parallel to the development of mechanics and numerous corrections, our goal is to develop the quality of graphics. In the latest update, we introduce you to the improved environmental effects that we have been working on recently.
+- New colors of the sky and clouds at different times of the day.
+- Refined volumetric fog.
+- Improved quality of the sun, moon and stars.
+- Enhanced glow effect for all light sources.
+- Greater contrast in weather effects.
+- Tuned power of lighting and shadows.
+- Eye adaptation effect is more visible now.
+
+Our next step towards improving graphics quality is to change the rendering method to Unity HDRP. This version will improve aspects such as lighting, anti-aliasing, precise shadows, depth of field and many others.
+
+May the radiance of Igor Acarov always illuminate your path!
+Crazy Rocks Team

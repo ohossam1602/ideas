@@ -1,0 +1,124 @@
+ADDRESS: https://www.pcgamingwiki.com/wiki/Firefighters_-_The_Simulation
+READ ON: 2026-12-25
+
+# Firefighters - The Simulation
+
+- Page
+- Discussion
+- Read
+- View source
+- View history
+
+# Firefighters - The Simulation
+
+From PCGamingWiki, the wiki about fixing PC games
+
+This page is a stub: it lacks content and/or basic article components. You can help to expand this page by adding an image or additional information.
+
+Firefighters - The Simulation
+
+| Developers
+| | VIS Games
+| Publishers
+| | United Independent Entertainment
+| Release dates
+| Windows | September 18, 2012
+
+| ## Contents; 1 Availability; 2 Game data; 2.1 Configuration file(s) location; 2.2 Save game data location; 2.3 Save game cloud syncing; 3 Video; 4 Input; 5 Audio; 5.1 Localizations; 6 Other information; 6.1 API; 7 System requirements; 8 Notes; 9 References
+
+General information
+
+Steam Community Discussions
+
+## Availability
+| Source | DRM | Notes | Keys | OS
+| Steam | | | |
+
+## Game data
+
+### Configuration file(s) location
+| System | Location
+| Windows |
+| Steam Play (Linux) | <SteamLibrary-folder>/steamapps/compatdata/502420/pfx/[Note 1]
+
+### Save game data location
+| System | Location
+| Windows |
+| Steam Play (Linux) | <SteamLibrary-folder>/steamapps/compatdata/502420/pfx/[Note 1]
+
+### Save game cloud syncing
+| System | Native | Notes
+| Steam Cloud | |
+
+## Video
+| Graphics feature | State | Notes
+| Widescreen resolution | |
+| Multi-monitor | |
+| Ultra-widescreen | |
+| 4K Ultra HD | |
+| Field of view (FOV) | |
+| Windowed | |
+| Borderless fullscreen windowed | |
+| Anisotropic filtering (AF) | |
+| Anti-aliasing (AA) | |
+| Vertical sync (Vsync) | |
+| 60 FPS and 120+ FPS | |
+| Color blind mode | | See the glossary page for potential alternatives.
+
+## Input
+| Keyboard and mouse | State | Notes
+| Remapping | |
+| Mouse sensitivity | |
+| Mouse acceleration | |
+| Mouse input in menus | |
+| Keyboard and mouse prompts | |
+| Mouse Y-axis inversion | |
+| Controller | |
+| Controller support | |
+
+## Audio
+| Audio feature | State | Notes
+| Separate volume controls | |
+| Surround sound | |
+| Subtitles | |
+| Closed captions | |
+| Mute on focus lost | |
+| Royalty free audio | |
+
+### Localizations
+| Language | UI | Audio | Sub | Notes
+| English | | | |
+| French | | | |
+| German | | | |
+| Polish | | | |
+| Spanish | | | |
+
+## Other information
+
+### API
+| Executable | 32-bit | 64-bit | Notes
+| Windows | | |
+
+## System requirements
+| Windows
+| | Minimum
+| Operating system (OS) |
+| Processor (CPU) | Intel Core 2 Duo AMD Athlon X2, min. 2.8 GHz
+| System memory (RAM) | 4 GB
+| Storage drive (HDD/SSD) | 1 GB
+| Video card (GPU) | Nvidia AMD 512 MB of VRAM DirectX 9.0c compatible
+
+## Notes
+- ↑ 1.0 1.1 Notes regarding Steam Play (Linux) data:
+- File/folder structure within this directory reflects the path(s) listed for Windows and/or Steam game data.
+- Use Wine's registry editor to access any Windows registry paths.
+- The app ID (502420) may differ in some cases.
+- Treat backslashes as forward slashes.
+- See the glossary page for details on Windows data paths.
+
+## References
+
+Categories:
+- Stubs
+- Windows
+- Games

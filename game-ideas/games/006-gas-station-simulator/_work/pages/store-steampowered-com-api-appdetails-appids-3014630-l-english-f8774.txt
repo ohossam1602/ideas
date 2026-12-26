@@ -1,0 +1,171 @@
+ADDRESS: https://store.steampowered.com/api/appdetails?appids=3014630&l=english
+READ ON: 2026-12-25
+
+{
+ "3014630": {
+  "success": true,
+  "data": {
+   "type": "dlc",
+   "name": "Gas Station Simulator - Drive-In Cinema DLC",
+   "steam_appid": 3014630,
+   "required_age": 0,
+   "is_free": true,
+   "detailed_description": "<br><br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3014630/extras/10118b3f0e39f2da621819e38788aa05.poster.avif?t=1766105760\" width=622 height=150 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3014630/extras/10118b3f0e39f2da621819e38788aa05.webm?t=1766105760\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3014630/extras/10118b3f0e39f2da621819e38788aa05.mp4?t=1766105760\" type=\"video/mp4\"></video></span><br><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3014630/extras/a19b5789757698300e8e9bd99d903225.avif?t=1766105760\" width=622 height=75 /></span><br>Gas Station Simulator expands, as Route 66 calls for a drive-in cinema. You wouldn’t let such an opportunity slip through your fingers, would you? So, roll up your sleeves and get to work because time is the most valuable thing. Acquire some additional space, purchase much needed projector and screen, and invite your old as well as new clients to witness some of the best movies in the history of cinematography.  <br><br><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3014630/extras/c27e1272de2eeb65a8509b604a3596ba.avif?t=1766105760\" width=622 height=131 /></span><br>New business opportunity equals new source of income. Alas, it’s all about making some additional money to keep things going. Validate tickets from customers coming in – some might want to be a little sneaky peaky, so you’ll have to pay close attention to them. Invest your money into the further expansion of your cinema, and expand upon offering services. A popcorn machine would definitely be a great add-on. <br><br><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3014630/extras/eca491a016329f146d63e91ad587e4c5.avif?t=1766105760\" width=622 height=75 /></span><br>With great power comes great responsibility. The more your renown grows, the more clients would love to check your services. Prepare yourself and plan everything ahead, and you shall see the fruits of your hard work.",
+   "about_the_game": "<br><br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3014630/extras/10118b3f0e39f2da621819e38788aa05.poster.avif?t=1766105760\" width=622 height=150 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3014630/extras/10118b3f0e39f2da621819e38788aa05.webm?t=1766105760\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3014630/extras/10118b3f0e39f2da621819e38788aa05.mp4?t=1766105760\" type=\"video/mp4\"></video></span><br><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3014630/extras/a19b5789757698300e8e9bd99d903225.avif?t=1766105760\" width=622 height=75 /></span><br>Gas Station Simulator expands, as Route 66 calls for a drive-in cinema. You wouldn’t let such an opportunity slip through your fingers, would you? So, roll up your sleeves and get to work because time is the most valuable thing. Acquire some additional space, purchase much needed projector and screen, and invite your old as well as new clients to witness some of the best movies in the history of cinematography.  <br><br><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3014630/extras/c27e1272de2eeb65a8509b604a3596ba.avif?t=1766105760\" width=622 height=131 /></span><br>New business opportunity equals new source of income. Alas, it’s all about making some additional money to keep things going. Validate tickets from customers coming in – some might want to be a little sneaky peaky, so you’ll have to pay close attention to them. Invest your money into the further expansion of your cinema, and expand upon offering services. A popcorn machine would definitely be a great add-on. <br><br><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3014630/extras/eca491a016329f146d63e91ad587e4c5.avif?t=1766105760\" width=622 height=75 /></span><br>With great power comes great responsibility. The more your renown grows, the more clients would love to check your services. Prepare yourself and plan everything ahead, and you shall see the fruits of your hard work.",
+   "short_description": "A drive-in cinema in the middle of Nowhere? That’s all possible thanks to this free DLC. Embellish your gas station empire with a spanking new structure, attract new clientele, and together with them relax while watching world-class movies!",
+   "fullgame": {
+    "appid": "1149620",
+    "name": "Gas Station Simulator"
+   },
+   "supported_languages": "English<strong>*</strong>, French, German, Spanish - Spain, Polish, Russian, Simplified Chinese, Turkish, Czech, Portuguese - Brazil, Ukrainian, Italian, Portuguese - Portugal, Traditional Chinese, Japanese<br><strong>*</strong>languages with full audio support",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3014630/header.jpg?t=1766105760",
+   "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3014630/f9ddc243bae6ded37240655224b27d06fe009296/capsule_231x87.jpg?t=1766105760",
+   "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3014630/f9ddc243bae6ded37240655224b27d06fe009296/capsule_184x69.jpg?t=1766105760",
+   "website": "https://gasstationsimulatorthegame.com/",
+   "pc_requirements": {
+    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system</li></ul>",
+    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system</li></ul>"
+   },
+   "mac_requirements": {
+    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"></ul>",
+    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"></ul>"
+   },
+   "linux_requirements": {
+    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"></ul>",
+    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"></ul>"
+   },
+   "developers": [
+    "DRAGO entertainment"
+   ],
+   "publishers": [
+    "DRAGO entertainment"
+   ],
+   "package_groups": [],
+   "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": false
+   },
+   "categories": [
+    {
+     "id": 2,
+     "description": "Single-player"
+    },
+    {
+     "id": 21,
+     "description": "Downloadable Content"
+    },
+    {
+     "id": 22,
+     "description": "Steam Achievements"
+    },
+    {
+     "id": 29,
+     "description": "Steam Trading Cards"
+    },
+    {
+     "id": 18,
+     "description": "Partial Controller Support"
+    },
+    {
+     "id": 23,
+     "description": "Steam Cloud"
+    },
+    {
+     "id": 62,
+     "description": "Family Sharing"
+    }
+   ],
+   "genres": [
+    {
+     "id": "23",
+     "description": "Indie"
+    },
+    {
+     "id": "28",
+     "description": "Simulation"
+    },
+    {
+     "id": "37",
+     "description": "Free To Play"
+    }
+   ],
+   "screenshots": [
+    {
+     "id": 0,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3014630/ss_3076a2732ba7938a498ee68b5066bf507db1faf9.600x338.jpg?t=1766105760",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3014630/ss_3076a2732ba7938a498ee68b5066bf507db1faf9.1920x1080.jpg?t=1766105760"
+    },
+    {
+     "id": 1,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3014630/ss_35f37ed671223325ca5bdc4bb30712c2be167916.600x338.jpg?t=1766105760",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3014630/ss_35f37ed671223325ca5bdc4bb30712c2be167916.1920x1080.jpg?t=1766105760"
+    },
+    {
+     "id": 2,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3014630/ss_1a7c5ee7c2bec04af1f9a41f84d9b3e074f5fc20.600x338.jpg?t=1766105760",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3014630/ss_1a7c5ee7c2bec04af1f9a41f84d9b3e074f5fc20.1920x1080.jpg?t=1766105760"
+    },
+    {
+     "id": 3,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3014630/ss_f134731668826eea5d0116eeafa7917cf31a4bca.600x338.jpg?t=1766105760",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3014630/ss_f134731668826eea5d0116eeafa7917cf31a4bca.1920x1080.jpg?t=1766105760"
+    },
+    {
+     "id": 4,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3014630/ss_235685555aad0d8b24ba34fb92363edc44f60ff1.600x338.jpg?t=1766105760",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3014630/ss_235685555aad0d8b24ba34fb92363edc44f60ff1.1920x1080.jpg?t=1766105760"
+    }
+   ],
+   "movies": [
+    {
+     "id": 257110954,
+     "name": "Drive-In Cinema DLC - Launch Trailer",
+     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257110954/99023fc4bdc7628bbb946fc606ada58ee80c71a0/movie_600x337.jpg?t=1741280708",
+     "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/3014630/845926/7bf5917dfda761192e67bfae1b205678271853c3/1750957934/dash_av1.mpd?t=1741280708",
+     "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/3014630/845926/7bf5917dfda761192e67bfae1b205678271853c3/1750957934/dash_h264.mpd?t=1741280708",
+     "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/3014630/845926/7bf5917dfda761192e67bfae1b205678271853c3/1750957934/hls_264_master.m3u8?t=1741280708",
+     "highlight": true
+    }
+   ],
+   "release_date": {
+    "coming_soon": false,
+    "date": "6 Mar, 2025"
+   },
+   "support_info": {
+    "url": "",
+    "email": "support@drago-entertainment.com"
+   },
+   "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/3014630?t=1766105760",
+   "background_raw": "https://store.akamai.steamstatic.com/images/storepagebackground/app/3014630?t=1766105760",
+   "content_descriptors": {
+    "ids": [],
+    "notes": null
+   },
+   "ratings": {
+    "dejus": {
+     "rating": "12",
+     "descriptors": "Drogas lícitas\r\nViolência",
+     "use_age_gate": "true",
+     "required_age": "12"
+    },
+    "steam_germany": {
+     "rating_generated": "1",
+     "rating": "0",
+     "required_age": "0",
+     "banned": "0",
+     "use_age_gate": "0",
+     "descriptors": ""
+    },
+    "igrs": {
+     "rating_generated": "1",
+     "rating": "3",
+     "required_age": "0",
+     "banned": "0",
+     "use_age_gate": "0",
+     "descriptors": ""
+    }
+   }
+  }
+ }
+}

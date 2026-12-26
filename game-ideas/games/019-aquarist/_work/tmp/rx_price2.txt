@@ -1,0 +1,1 @@
+worth|cheap|\bprice|\bpriced|\bpreis|\bprix\b|precio|preço|(?<![a-zо])cena\b|цен[аеуы](?!ри)|价|價|値段|가격|fiyat|\bsale\b|angebot|\$\d|\d ?(dollar|bucks|euro|eur)|€

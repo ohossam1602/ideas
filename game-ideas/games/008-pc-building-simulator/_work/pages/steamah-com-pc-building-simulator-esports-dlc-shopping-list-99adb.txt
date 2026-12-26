@@ -1,0 +1,984 @@
+ADDRESS: https://steamah.com/pc-building-simulator-esports-dlc-shopping-list/
+READ ON: 2026-12-25
+
+# PC Building Simulator eSports DLC Shopping List - SteamAH
+
+# PC Building Simulator eSports DLC Shopping List
+
+Posted on August 25, 2020
+
+For PC Building Simulator players, this guide will present a list of possible purchases that will allow you to complete the PC Building Simulator eSports DLC with a minimum of trouble, all without requiring you to re-use or sell old parts to stay under budget.
+
+### How to Use This Guide
+
+The shopping list is separated by team – Vandals, Dragons, Trinity – and week (1-9).
+Each week will list out the players of that team by name with all the parts needed to address their issues and requests, followed by side jobs – identified by the subject of their respective e-mail – and then any problems coming up during the match that need parts.Many parts listed will be self-explanatory in their use – add to a new PC, or replace a broken part in a PC. Additional notes in parenthesis may indicate how or when you should use the part – replacement means you replace a broken or undesired part, for instance – ‘additional’ means to install it along another component, in the case of RAM or GPUs. If a day of the week is specified, avoid installing that part until that day. Some common sense should be applied.
+A disclaimer: You should have knowledge of PC Building Simulator’s features before using this guide. This includes knowing how to overclock CPU, GPU and RAM, using OCCT to test system temperatures and stability, and a general knowledge of water cooling installation.
+
+While these components have all been tested to ensure there are no conflicts and will generally fulfill the player requirements, they do not guarantee that you will receive maximum likes. It is up to you to follow the player, team and sponsor requests – this guide will not hold your hand and tell you how to install each component. This list of parts should be sufficient, if used with care, to guide you towards every player’s gift and gold watches with every team while remaining under budget.
+
+Also: This guide is written assuming a player will play through the teams in one of the following orders:
+
+Vandals HoS -> Vandals FF -> Vandals SC -> Vandals SBGO
+Vandals HoS -> Dragons FF -> Dragons SC -> Dragons SBGO
+Vandals HoS -> Dragons FF -> Trinity SC -> Trinity SBGO
+
+If you are not playing the teams in that order, then you may be missing certain cable colors and need to pick them up when not specified.
+
+In addition, the Vandals storyline contains some randomly selected side jobs similar to the main career mode. You figure them out. Beware of overclocking jobs, or budgets set too low to be attainable.
+
+### Vandals Week 1 (Heart of Stone)
+
+GraSh
+- 8GB Ripjaws V Black 3200
+- Corsair HD120 RGB LED fan
+
+a lil request
+- Cooler Master MWE Bronze 650
+
+my old pc
+- MSI Radeon R9 370 GAMING 2G
+
+Additional (team-related) job
+- Intel Celeron G3900
+- Mortoni Thermal 100
+
+Match Day Problems
+- Barracuda 2TB (GraSh)
+
+### Vandals Week 2 (Fortfight Week 1)
+
+picard
+- CORSAIR Force Series – MP500 M.2 240GB
+- be quiet! Shadow Rock Slim
+
+M.G.
+- EVGA X299 FTW K
+- GIGABYTE AORUS GTX 1060 Xtreme Edition 6G
+- Mortoni Heat Away RGB 120
+- Green cables
+
+Little upgrade for my PC
+- Intel Core i5-6500
+- ADATA Premier Series 8GB 2133MHz
+
+No more whirring?
+- Cryorig QF120 – Performance
+
+finish this for me?
+- Intel Core i5-7640X
+- Mortoni Thermal 100
+- Mortoni Value Supreme 2GB 2133MHz
+- GIGABYTE GT 1030 OC 2G
+- Mortoni EZStore 120GB
+- Shean Powerking 250
+
+### Vandals Week 3 (Fortfight Week 2)
+
+picard
+- CORSAIR Dominator 8GB 3600MHz
+- EVGA SuperNOVA 1600 T2
+- MSI GTX 1070 GAMING X 8G (Thursday)
+- EVGA CLC 280
+
+M.G.
+- EVGA CLC 280
+
+Need some help
+- DFL MOTIV8OR 8GB 2400MHz
+
+something for my personal collection
+- ADATA XPG SX950U 960GB
+
+Games for my daughter
+- Intel Core i5-7600
+
+Urgent help needed for another Vandals machine!
+- ASRock Phantom Gaming D RX580 8G OC
+
+Match Day Problems
+- Intel Core i9-9820X (picard)
+
+### Vandals Week 4 (SocCar Week 1)
+
+BoB
+- ASRock Z390 Taichi Ultimate
+- EVGA 450 B3
+- Mortoni Thermal 100
+- ADATA Premier Series 8GB 2133MHz
+
+neverNoob
+- ASRock Z390 Taichi Ultimate
+- ASRock Phantom Gaming D RX580 8G OC
+- EVGA 450 B3
+- Purple cables
+
+DaddyClout
+- ASRock Z390 Taichi Ultimate
+- EVGA 450 B3
+- Intel Core i7-8700
+- ADATA Premier Series 8GB 2133MHz (additional)
+
+Guess who!
+- ADATA XPG Z1 8GB 4000MHz
+
+something for my buddy
+- EVGA 450 B3
+- 2x Mortoni Heat Away RGB 120
+- Orange cables
+
+Podcast problems
+- Patriot Scorch M.2 512GB
+
+Inner beauty
+- Red cables
+
+### Vandals Week 5 (SocCar Week 2)
+
+BoB
+- ASRock Phantom Gaming D RX580 8G OC
+- Blue cables
+- MSI RX 580 GAMING X 8G (Thursday)
+- T-Force Dark Red 16GB 2400MHz
+
+DaddyClout
+- ASRock Phantom Gaming D RX580 8G OC
+- ARCTIC BioniX F120 Green
+- ARCTIC BioniX F120 Yellow
+- ARCTIC BioniX F120 Red
+- MSI RX 580 GAMING X 8G (Thursday)
+- Yellow cables
+
+neverNoob
+- ASRock Phantom Gaming X Radeon RX VEGA 56 8G
+- 2x MSI GTX 1070 GAMING 8G (Thursday)
+- Mortoni Heat Away RGB 120
+
+Can’t believe it
+- Shean GTX 750 Ti GAMER
+
+Random Job 1
+- Whatever you need
+
+Need a new PC to get me flying
+- Patriot Viper Steel Series 8GB 3600MHz
+- 2x In Win Polaris LED White
+
+Random Job 2
+- Whatever you need
+
+Random Job 3
+- Whatever you need
+
+Match Day Problems
+- GIGABYTE M.2 PCIe SSD 256GB (DaddyClout)
+
+### Vandals Week 6 (SocCar Week 3)
+
+BoB
+- Intel Core i7-8086K
+- MSI RX 470 GAMING 8G
+- Mortoni Thermal 100
+- ADATA Premier Series 8GB 2133MHz
+- 2x Mortoni Heat Away RGB 120
+- Barracuda 2TB (Thursday)
+
+DaddyClout
+- CORSAIR Dominator Platinum 8GB 2400MHz
+- MSI RX 470 GAMING 8G
+- Mortoni Thermal 100
+- Shean Powerking 250
+- CORSAIR Force Series – MP500 M.2 120GB
+- CORSAIR Hydro X Series XC7 RGB 115X/AM4 Black (Thursday)
+- CORSAIR Hydro X Series XR7 240 (Thursday)
+- Alphacool Eisstation DC-Ultra (Thursday)
+
+neverNoob
+- 2x MSI GTX 1080 Ti GAMING X 11G
+- MSI Z370 Gaming Pro Carbon
+- Intel Core i7-8086K
+- ADATA XPG Core Reactor 850W
+- GIGABYTE M.2 PCIe SSD 128GB
+- SilverStone HE01
+- 4x T-Force Dark Red 16GB 2400MHz
+
+IMPORTANT: I need an expert
+- EKWB EK-Supremacy EVO – Nickel
+
+Random Job 1
+- Whatever you need
+
+Random Job 2
+- Whatever you need
+
+Match Day Problems
+- CORSAIR Dominator 8GB 2400MHz (DaddyClout)
+- ADATA XPG Core Reactor 850W (neverNoob)
+
+### Vandals Week 7 (Strike-Back:GO Week 1)
+
+Sn1perX
+- Ryzen 5 1600
+- MSI R9 390 GAMING 8G LE
+- 2x EVGA 450 B3
+- Raijintek JUNO PRO RBW
+
+silence
+- Mortoni Heat Away RGB 140
+- GIGABYTE M.2 PCIe SSD 128GB
+- HyperX Predator DDR4 16GB 3000MHz
+- Raijintek JUNO PRO RBW
+- Shean Powerking 350
+- Cyan cables
+
+Magnum7
+- NZXT N7 Z370 White
+- Intel Core i3-8350K
+- ASUS ROG Strix GTX 1070 OC Edition
+- Raijintek JUNO PRO RBW
+- Shean Powerking 350
+
+CaptainMacaroni
+- Raijintek JUNO PRO RBW
+- Ryzen 5 1400
+- Mortoni Value Supreme 2GB 2133MHz
+- Shean Powerking 350
+- Mortoni Heat Away RGB 120
+
+Small request
+- Mortoni H170 Mtech
+- Intel Core i3-6300
+- ADATA Premier Series 4GB 2133MHz
+- Mortoni Thermal 100
+- Shean GTX 750 Ti GAMER
+- Mortoni EZStore 120GB
+- Shean Powerking 250
+- SilverStone PS14 Black+Window
+
+Random Job 1
+- Whatever you need
+
+Match Day Problems
+- 2x Raijintek IRIS 12 (Magnum7)
+
+### Vandals Week 8 (Strike-Back:GO Week 2)
+
+silence
+- HyperX Predator DDR4 16GB 3000MHz
+- NVIDIA GTX 1060 Founders Edition
+- Ryzen 5 1400 (Thursday)
+
+CaptainMacaroni
+- NVIDIA GTX 1060 Founders Edition
+
+Magnum7
+- 2x NVIDIA GTX 1070 Founders Edition
+- EVGA 450 B3
+- 2x Alphacool NexXxoS ST30 120
+- Alphacool Eisstation DC-Ultra
+- Alphacool Eisblock XPX Black
+
+Sn1perX
+- NVIDIA GTX 1070 Founders Edition
+- Barracuda 4TB
+
+Me again
+- ASRock B450 Steel Legend
+- Ryzen 5 3600
+- MSI R9 390 GAMING 8G LE
+- Cooler Master MWE Bronze 450
+
+Match Day Problems
+- ARCTIC Freezer 34 eSports Green (CaptainMacaroni)
+- Shean Powerking 350 (silence)
+
+### Vandals Week 9 (Strike-Back:GO Week 3)
+
+CaptainMacaroni
+- ASRock B450 Steel Legend
+- Ryzen 5 3600
+- 4x T-Force Delta II RGB Series Black 8GB 2400MHz
+- GIGABYTE M.2 PCIe SSD 128GB
+- Barracuda 3TB
+- EVGA 450 B3
+- 2x Alphacool NexXxoS ST30 120
+- Alphacool Eisstation DC-Ultra
+- Alphacool Eisblock XPX Black
+- GeForce GTX 1080 Ti | EKWB EK-FC Acetal
+
+Magnum7
+- Raijintek ENYO
+- MSI MEG X570 Godlike
+- Ryzen 9 3950X
+- ARCTIC Freezer 33 eSports Edition White
+- GIGABYTE M2. PCIe SSD 128GB
+- 2x NVIDIA RTX 2080 Ti Founders Edition
+- 4x G.SKILL Trident Z RGB 16GB 3866 MHz
+- SilverStone ST1300-TI
+- 4x In Win Polaris RGB Aluminium
+
+Sn1perX
+- Raijintek ENYO
+- ASRock B450 Steel Legend
+- Ryzen 7 3700X
+- GIGABYTE M.2 PCIe SSD 128GB
+- 2x G.SKILL Trident Z RGB 16GB 3866MHz
+- 2x NVIDIA RTX 2080 Ti Founders Edition (overclock these at least a bit)
+- Thermaltake Smart Pro RGB 850W
+- 2x Alphacool NexXxoS ST30 120
+- Alphacool Eisstation DC-Ultra
+- Alphacool Eisblock XPX Black
+
+silence
+- MSI MPG Gungnir 100
+- ASRock B450 Steel Legend
+- Ryzen 7 3700X
+- SilverStone HE01
+- 4x G.SKILL Trident Z RGB 16GB 3866MHz
+- GIGABYTE M.2 PCIe SSD 128GB
+- 2x NVIDIA RTX 2080 Founders Edition (slight overclock needed)
+- Thermaltake Smart Pro RGB 850W
+
+Keep this between us
+- Intel Core i7-8086K
+
+Match Day Problems
+- Thermaltake Smart Pro RGB 850W (silence)
+
+### Dragons Week 2 (Fortfight Week 1)
+
+Conkerer
+- Intel Core i3-8100
+- NZXT N7 Z370 White
+- Mortoni Thermal 100
+- ADATA 8GB Premier 2133MHz
+- NVIDIA GeForce GTX 1070 Founders Edition
+- Mortoni EZStore 120GB
+- Shean Powerking 250
+- 3x Mortoni Heat Away RGB 120
+- Green cables
+
+drip
+- AMD Radeon RX Vega 56
+- NZXT N7 Z370 White
+- ADATA Premier 4GB 2133MHz
+- Raijintek JUNO PRO RBW
+
+An upgrade for my video workstation
+- 2x T-Force Night Hawk Blue LED 16GB 3200MHz
+
+Can you fix this show-stopper?
+- 2x NZXT Aer P 120mm Red
+
+Second-hand problems
+- GamerStorm DQ750-M
+
+Match Day Problems
+- Intel Core i5-8400 (drip)
+- GTX 1070 Founders Edition (Conkerer)
+- Mortoni Thermal 100 (Conkerer)
+
+### Dragons Week 3 (Fortfight Week 2)
+
+Conkerer
+- NVIDIA GTX 1080 Founders Edition
+- Barracuda 2TB
+- Intel Core i5-8400
+- Shean Powerking 350
+- 2x NZXT Kraken Z63 (replace when broken)
+- 2x T-Force Dark Red 16GB 2400
+
+drip
+- AMD Radeon Vega 64
+- 2x T-Force Delta RGB Black 8GB 2400MHz
+- NZXT Kraken Z63
+- 1x Mortoni Heat Away RGB 120
+- Intel Core i5-8400 (replace when broken)
+
+CPU too hot at idle?
+- Nothing
+
+Gift for my nephew
+- G.SKILL Trident Z RGB 16GB 3866MHz
+- Ribbon Plastic Striped White Red
+
+A request for my friend
+- Intel Core i7-6700
+
+All gummied up
+- EVGA SuperNova 1000 T2
+- Patriot Viper LED Red 4GB 3000MHz
+
+Match Day Problems
+- Mortoni EZStore 120 OR Barracuda 2TB (buy both to be sure)
+
+### Dragons Week 4 (SocCar Week 1)
+
+forkLIFT
+- Kingston A2000 NVMe PCIe SSD 500GB
+- 2x Mortoni Thermal RGB 120 (use GPU and Mobo for other 2)
+- ASUS ROG Strix GTX 1070 OC Edition
+- T-Force Dark Red 16GB 2400MHz
+- EVGA SuperNova 850 T2
+
+PlsNo
+- ASUS ROG Strix GTX 1070 OC Edition
+- 2x Mortoni Thermal RGB 120 (use GPU and Mobo for other 2)
+- Intel Core i7-8700
+- EVGA 450 B3
+- HyperX Predator 8GB 3000MHz
+
+DahliaGr1mm
+- Barracuda 4TB
+- ASUS ROG Strix GTX 1070 OC Edition
+- AMD Ryzen 5 1600
+- 2x Mortoni Thermal 120 RGB (use GPU and Mobo for other 2)
+- Red Cables
+
+PC needs TLC
+- Mortoni Thermal 100
+- MSI Radeon RX 470 GAMING 8G
+
+My home PC
+- NZXT N7 Z370 White
+- Corsair Dominator Platinum 4GB 4000MHz
+
+Match Day Problems
+- Gigabyte Aorus P750W (DahliaGr1mm)
+- Mortoni 120 or 120 RGB or both just in case (forkLIFT)
+- Cryorig M9a (forkLIFT)
+- Intel Core i7-8700 (PlsNo)
+
+### Dragons Week 5 (SocCar Week 2)
+
+DahliaGr1mm
+- T-Force Dark Red 16GB 2400MHz
+- 2x AMD Ryzen 7 3700X
+- ARCTIC Freezer 33 eSports Edition Red
+- ASUS ROG Strix RTX 2070 SUPER Series
+
+PlsNo
+- HyperX FURY RGB 240GB
+- Yellow cables
+- Antec K120
+- ASRock Z390 Phantom Gaming ITX/ac
+- HyperX Predator 8GB 3000MHz
+
+forkLIFT
+- AMD Ryzen 5 1600
+- Blue cables
+- Kingston A2000 NVMe PCIe SSD 500GB
+
+Backup build for SB:GO
+- Intel Core i5-8600K
+- MSI Radeon R9 390 GAMING 8G LE
+- T-Force Delta II RGB Series White 4GB 2400MHz
+
+Disaster…
+- Shean Powerking 600
+- ASRock Z390 Taichi Ultimate
+- ASUS ROG Strix GTX 1080 Ti OC Edition
+
+Match Day Problems
+- ASUS ROG Strix RTX 2070 SUPER Series (PlsNo)
+- Antec K120 (forkLIFT)
+
+### Dragons Week 6 (SocCar Week 3)
+
+DahliaGr1mm
+- ASUS ROG Strix GTX 2080 SUPER Series
+- 2x G.SKILL Ripjaws V Black 16GB 3200MHz
+- 2x Mortoni Thermal 120 RGB
+- Ryzen 9 3950X (or a second GPU to make the benchmark easier)
+- NZXT Kraken X42
+
+PlsNo
+- 2x ASUS ROG Strix GTX 2080 SUPER Series
+- Antec High Current Gamer Extreme Series 1000W
+- ASUS ROG Maximus X Formula
+- Antec K120
+- ADATA XPG SX950U 120GB
+- HyperX Predator 8GB 3000MHz
+
+forkLIFT
+- ASUS ROG Strix GTX 2080 SUPER Series
+- Ryzen 5 1600 (or better to make the benchmark easier)
+- T-Force Delta RGB 1TB White
+- T-Force Dark Red 16GB 2400MHz
+
+Upgrade please
+- Intel Core i7-8700
+
+last time I let him buy anythin off the net
+- Nothing
+
+Can you help me?
+- EKWB EK-Supremacy EVO RGB – Nickel
+- Raijintek CALORE C360D
+
+Lost my gaming PC?
+- Shean Titan XL 8GB 2133MHz
+- MSI RX 470 GAMING 8G
+- 3x Raijintek IRIS 12
+
+Match Day Problems
+- Antec High Curent Gamer Extreme Series 1000W (NoPls)
+- EVGA SuperNova 850 T2 (forkLIFT)
+- ASUS ROG Strix RTX 2080 SUPER Series (NoPls)
+
+### Dragons Week 7 (Strike-Back:GO Week 1)
+
+Shishi
+- AMD Radeon Vega 64
+- ADATA XPG Core Reactor 650W
+- Barracuda 2TB
+- 3x CORSAIR HD120 RGB LED
+- Purple Cables
+- Mortoni Thermal 100 (at first)
+- ARCTIC Freezer 33 eSports Edition White (after the first cooler breaks)
+- AMD Ryzen 7 1800X
+
+Setharoth01
+- AMD Radeon Vega 64
+- Intel Core i9-9920X
+- ADATA XPG Core Reactor 650W
+- Alphacool NexXxoS ST30 120
+- Alphacool Eisstation DC-Ultra
+- Alphacool Eisblock XPX Black
+- 3x Mortoni Heat Away 120 RGB
+
+pp
+- ADATA XPG Core Reactor 650W
+- Intel Core i7-8086K
+- AMD Radeon Vega 64
+- Alphacool NexXxoS ST30 120
+- Alphacool Eisstation DC-Ultra
+- Alphacool Eisblock XPX Black
+- Red Flexible Pipe
+
+Frink
+- ADATA XPG Core Reactor 650W
+- AMD Radeon Vega 64
+- Intel Core i7-7820X
+- Mortoni Thermal 100
+- Mortoni EZStore 120
+- 6x ARCTIC Bionix F120 Yellow
+
+Good Company, bad reading skills
+- Intel Core i5-7600
+- DFL MOTIV8OR 4GB 2400MHz
+- Orange Cables
+
+need you to repair something
+- GIGABYTE AORUS P850W
+
+Match Day Problems
+- ADATA XPG Core Reactor 650W (Setharoth)
+- Alphacool Eisblock XPX Black (pp)
+- T-Force Night Hawk RGB Black 8GB 3000MHz (Frink)
+
+### Dragons Week 8 (Strike-Back:GO Week 2)
+
+Frink
+- MSI MEG X570 Godlike
+- AMD Ryzen 7 3700X
+- 2x AMD Radeon RX 5700 XT (one to replace broken)
+- 12x ARCTIC BioniX F120 Green
+- ADATA XPG Core Reactor 650W
+
+Shishi
+- 3x Alphacool NexXxoS ST30 120 (2 installed, 1 more to replace)
+- Alphacool Eisstation DC-Ultra (at first)
+- EKWB EK-XRES 100 Revo D5 (later)
+- Alphacool Eisblock XPX (Black)
+- Radeon Vega 64 | EKWB EK-FC Acetal
+- Patriot Viper RGB Black 8GB 2666MHz
+- ADATA XPG Core Reactor 650W
+- Corsair HD120 RGB LED
+- Rainbow cables
+
+Setharoth01
+- MSI MEG X570 Godlike
+- 2x Ryzen 7 3900X
+- T-Force Dark Red 16GB 2400MHz
+- Radeon Vega 64 | EKWB EK-FC Acetal
+- Alphacool Eisblock XPX Black
+- Thermaltake Smart Pro RGB 850W (install Thursday or later)
+
+pp
+- 2x MSI GTX 1080 GAMING X+ 8G
+
+Mousemats problem…
+- Nothing
+
+I AM THE REAL PP
+- FSP Dagger Pro 550W
+
+Divesting my skillset – requires assistance
+- Cyan cables
+- CORSAIR Force Series – LE200 960GB
+
+Match Day Problems
+- T-Force Dark Red 16GB 2400MHz (Setharoth01)
+- Thermaltake Smart Pro RGB 850W (Frink)
+- Razer Lancehead Tournament Edition Mercury White (pp)
+- ADATA XPG Core Reactor 650W (pp)
+- Radeon Vega 64 | EKWB EK-FC Acetal (Setharoth01)
+
+### Dragons Week 9 (Strike-Back:GO Week 3)
+
+Shishi
+- 2x AMD Ryzen 7 3700X
+- 2x ZOTAC GAMING RTX 2080 Super Twin Fan
+- 2x HyperX Predator 16GB 3000MHz
+- Antec Mercury360 RGB
+- ASRock B450 Steel Legend
+- Thermaltake Smart Pro RGB 850W (at first)
+- ADATA XPG Core Reactor 850W (later)
+- MSI MPG Gungnir 100
+- HyperX FURY RGB 960GB
+
+Setharoth01
+- Intel Core i9-10940X
+- EVGA X299 FTW K
+- Raijintek ENYO
+- EVGA SuperNOVA 1300 T2
+- 4x HyperX Predator 16GB 3000MHz
+- 2x GeForce RTX 2080 Ti FTW3 ULTRA HYDRO COPPER GAMING
+- HyperX FURY RGB 960GB
+- 4x Alphacool NexXxoS ST30 120
+- Alphacool Eisblock XPX Black
+- 2x Alphacool Eisstation DC-Ultra
+
+Frink
+- AMD Ryzen 7 3700X
+- 2x ZOTAC GAMING RTX 2080 Super Twin Fan
+- 5x HyperX Predator 16GB 3000MHz
+- SilverStone HE01
+- ASRock B450 Steel Legend
+- Thermaltake Smart Pro RGB 850W
+- 2x HyperX FURY RGB 960GB
+- 3x Raijintek IRIS 12
+
+pp
+- AMD Ryzen 7 3700X (use 3900X to not need to overclock)
+- 2x AORUS RTX 2080 SUPER WATERFORCE WB 8G (need overclocking – use 2080tis for easier benchmarking)
+- 2x HyperX Predator 16GB 3000MHz
+- 3x Alphacool NexXxoS ST30 120
+- EKWB EK-XRES 140 Revo D5
+- Alphacool Eisblock XPX Black
+- ASRock B450 Steel Legend
+- EVGA SuperNOVA 1300 G2
+- HyperX FURY RGB 960GB
+- MSI MPG Gungnir 100
+
+Speeding up a slow booter from home (bugged)
+- CORSAIR Force Series – MP600 M.2 512GB
+
+The zoo
+- Intel Core i7-9700K
+
+Open case needs a close look
+- EKWB EK-XRES 140 Revo D5 RGB
+- Clear Rigid Pipes
+
+Match Day Problems
+- AMD Ryzen 7 3700X (Frink)
+- Alphacool Eisblock XPX Black (pp)
+- HyperX Alloy FPS RGB Keyboard (all players)
+- HyperX Pulsefire Surge Mouse (all players)
+
+### Trinity Week 4 (SocCar Week 1)
+
+BladeSasha
+- GIGABYTE GA-AB350M-Gaming 3
+- Patriot Scorch M.2 256GB
+- Colorful iGame RTX 2080 Ti Advanced OC
+- Shean Powerking 350
+- Ryzen 5 1500X
+- Red cables
+
+lilToot
+- Ryzen 5 3600X
+- ADATA Premier Series 8GB 2133MHz
+- Shean Powerking 600
+- Mortoni Thermal 100
+- Colorful iGame RTX 2080 Ti Advanced OC
+
+VOiDx
+- Mortoni Value Supreme 2GB 2133MHz
+- CORSAIR HD120 RGB LED
+- Raijintek JUNO PRO RBW (Wednesday or later)
+- Colorful iGame RTX 2080 Ti Advanced OC
+- Shean Powerking 350
+
+My nemesis returns…
+- Shean TITAN XL 8GB 2133MHz
+
+Important preservation work
+- Barracuda 2TB
+
+Match Day Problems
+- G.SKILL Trident Z Silver 16GB 4000MHz (BladeSlasha)
+- DFL ExtraVision Blue Edition (VOiDx)
+- Mortoni EZStore 120GB (VOiDx)
+
+### Trinity Week 5 (SocCar Week 2)
+
+VOiDx
+- Raijintek JUNO PRO RBW
+- 2x T-Force Delta II RGB Series Black 4GB 2400MHz
+- Shean Powerking 400 (Friday)
+- Blue cables
+
+lilToot
+- Raijintek JUNO PRO RBW
+- Mortoni Heat Away RGB 120
+- Colorful CVN Z390M GAMING PRO V20
+- Intel Core i7-8700
+- Colorful iGame RTX 2080 Ti Advanced OC (replacement)
+- ARCTIC Freezer 33 eSports Edition Yellow (Friday)
+
+BladeSlasha
+- 2x Raijintek DELOS RBW
+- EKWB EK-Vardar EVO 120ER RGB
+- 2x G.SKILL Trident Z RGB 3200MHz
+- GIGABYTE B450 AORUS M (Thursday or later)
+- Colorful iGame RTX 2080 Ti Advanced OC (replacement)
+- Patriot Scorch M.2 256GB (replacement)
+
+<3
+- Intel Core i5-8600K
+
+Sensei’s PC
+- SilverStone AR08
+
+Match Day Problems
+- ASUS Tuf Gaming K7 Keyboard (BladeSlasha)
+
+### Trinity Week 6 (SocCar Week 3)
+
+BladeSlasha
+- Colorful CVN Z390M GAMING PRO V20
+- 2x G.SKILL Trident Z RGB 16GB 3200MHz (additional)
+- Intel Core i9-9900K
+- Shean Powerking 400
+- EVGA CLC 120
+
+lilToot
+- 2x Alphacool NexXxoS ST30 120 (1 installed, 1 to replace)
+- Alphacool Eisstation DC-Ultra
+- Alphacool Eisblock XPX Black
+- Purple cables
+
+VOiDx
+- Colorful CVN Z390M GAMING PRO V20
+- Intel Core i7-8700
+- Alphacool NexXxoS ST30 120
+- Alphacool Eisstation DC-Ultra
+- Alphacool Eisblock XPX Black
+- RTX 2080Ti | Alphacool Eisblock GPX-N Acetal M02
+- Clear Rigid Pipes
+- Barracuda 4TB
+- Cyan Cables
+
+The perfect plan…
+- Nothing
+
+2nd PC for workshop
+- Ryzen 5 1500X
+- MSI RX 470 GAMING 8G
+- Gigabyte GA-AB350M-Gaming 3
+- Mortoni Thermal 100
+- ADATA Premium Series 4GB 2133MHz
+- Mortoni EZStore 120GB
+- Shean Powerking 250
+- SilverStone PS14 Black+Window
+
+Exclusive new scripts!
+- ASUS PRIME X299-DELUXE
+
+Match Day Problems
+- Alphacool Eisblock XPX Black (lilToot)
+- ADATA Premier Series 8GB 2133 (lilToot – replace)
+- Shean Powerking 400 (BladeSlasha)
+
+### Trinity Week 7 (Strike-Back:GO Week 1)
+
+ZE-nith
+- 2x G.SKILL FORTIS 8GB 2400MHz
+- EVGA CLC 120
+- Nvidia RTX 2080 Ti Founders Edition
+- Mortoni Heat Away RGB 120
+
+dream
+- MSI R9 390 GAMING 8G
+- ADATA XPG Core Reactor 650W
+- G.SKILL FORTIS 8GB 2400MHz
+- ADATA XPG Core Reactor 750W (Thursday)
+
+BaiBai
+- CORSAIR Force Series – LE200 120GB
+- CORSAIR RM750i
+- CORSAIR HD120 RGB LED
+- 2x Mortoni Thermal 100
+- G.SKILL FORTIS 8GB 2400MHz
+- Rainbow cables
+
+rockinsockz
+- 2x MSI GTX 1070 GAMING 8G
+- ASUS ROG Strix X299-E Gaming
+- Intel Core i7-7820X
+- ADATA XPG Core Reactor 650W
+- NZXT Kraken X72
+- EKWB EK-Vardar EVO 120ER RGB
+- 3x Cryorig QF140 – Performance
+- G.SKILL Ripjaws V Black 8GB 3200MHz (additional)
+
+PC for RPG nights
+- Ryzen 3 1300X
+- MSI GTX 960 GAMING LE 100ME
+- GIGABYTE GA-AB350M-Gaming 3
+- Mortoni Thermal 100
+- G.SKILL FORTIS 8GB 2400MHz
+- Mortoni EZStore 120GB
+- Shean Powerking 250
+- SilverStone PS14 Black+Window
+
+Ugh. “Team building”.
+- Shean GTX 980 GAMER
+
+URGENT request!!!!
+- ADATA Premier Series 8GB 2133MHz
+- be quiet! Shadow Rock Slim
+
+### Trinity Week 8 (Strike-Back:GO Week 2)
+
+ZE-nith
+- Intel Core i9-9960X
+- GIGABYTE X299 AORUS Gaming 9
+- 2x G.SKILL Trident Z RGB 8GB 4800MHz
+- 2x Alphacool NexXxoS ST30 120
+- Alphacool Eisstation DC-Ultra
+- Alphacool Eisblock XPX Black
+
+dream
+- Kingston A2000 NVMe PCIe SSD 250GB
+- Intel Core i7-7820X
+- 2x MSI GTX 1070 GAMING 8G
+- 2x G.SKILL Trident Z RGB 8GB 4800MHz
+
+Baibai
+- 2x G.SKILL Trident Z RGB 8GB 4800MHz
+- 2x CORSAIR Hydro X Series 140 (360)
+- CORSAIR Hydro X Series 120
+- CORSAIR XD5 RGB Combo Black (150)
+- CORSAIR Hydro X Series XC9 RGB 2066 Black (75)
+- RTX2080Ti | AlphaCool Eisblock GPX-N Acetal M02 (1550)
+- Flexible Blue Pipes
+
+rockinsockz
+- Thermaltake Smart Pro RGB 850W
+- MSI GTX 1070 GAMING 8G (replace)
+- 2x G.SKILL Trident Z RGB 8GB 4800MHz
+- Kingston A2000 NVMe PCIe SSD 250GB (Friday)
+
+more family problems
+- Intel Core i7-8086K
+
+Avo’s last PC
+- Patriot Viper LED Red LED 8GB 2400MHz
+
+still haven’t told mom…
+- Nothing
+
+Match Day Problems
+- Razer Basilisk Classic Black Mouse (all players)
+- Razer BlackWidow Lite Keyboard (all players)
+- 2x G.SKILL Trident Z RGB 8GB 4800MHz (dream)
+
+### Trinity Week 9 (Strike-Back:GO Week 3)
+
+ZE-nith
+- Ryzen 7 3700X
+- MSI B450M Mortar Max
+- 2x G.SKILL Trident Z RGB 8GB 3200MHz
+- GIGABYTE M.2 PCIe SSD 128GB
+- ADATA XPG Core Reactor 650W
+- MSI MPG Gungnir 100
+- 3x Alphacool NexXxoS ST30 120
+- Alphacool Eisblock XPX Black
+- EKWB EK-XRES 140 Revo D5
+- GeForce RTX 2080 Ti FTW3 ULTRA HYDRO COPPER GAMING (3000)
+
+dream
+- 2x Ryzen 7 3700X
+- ASUS ROG Strix X570-I Gaming
+- 2x Mortoni Thermal 100
+- GIGABYTE AORUS RTX 2080 Ti XTREME 11G
+- 2x G.SKILL Trident Z RGB 8GB 3200MHz (240)
+- GIGABYTE M.2 PCIe SSD 128GB
+- ADATA XPG Core Reactor 650W
+- Braided Gray cables
+
+BaiBai
+- Ryzen 7 3700X
+- MSI B450M Mortar Max
+- Raijintek ENYO
+- CORSAIR RM1000x
+- 4x G.SKILL Trident Z RGB 16GB 3200MHz
+- CORSAIR Force Series – MP500 M.2 960GB
+- Yellow cables
+- 4x Alphacool NexXxoS ST30 120
+- Alphacool Eisblock XPX Black
+- 2x Alphacool Eisstation DC-Ultra
+- 2x GeForce RTX 2080 Ti FTW3 ULTRA HYDRO COPPER GAMING
+
+rockinsockz
+- Ryzen 5 3600
+- ASRock B450M Steel Legend
+- 2x G.SKILL Trident Z RGB 8GB 3200MHz
+- ADATA XPG Core Reactor 850W
+- GIGABYTE M.2 PCIe SSD 128GB
+- 2x Barracuda 4TB
+- MSI MPG Gungnir 100
+- 3x Alphacool NexXxoS ST30 120
+- Alphacool Eisblock XPX Black
+- EKWB EK-XRES 140 Revo D5
+- 2x GeForce RTX 2080 Ti FTW3 ULTRA HYDRO COPPER GAMING
+
+I did it
+- SilverStone ST1000-PT
+
+IT’S ALIVE (almost)
+- SilverStone ET550-B
+- ASRock Z390 Phantom Gaming 4
+
+woah
+- Cryorig C7
+- Ryzen 3 1200
+- Patriot Viper LED Red LED 4GB 3000 MHz
+
+My cousin…
+- Cryorig R1 Ultimate
+- GIGABYTE AORUS RTX 2070 XTREME 8G
+- Intel Core i7-7700K
+- Antec High Current Gamer 850W
+
+Match Day Problems
+- Razer Basilisk Quartz Pink Mouse (all players)
+- Razer Huntsman Quartz Pink Keyboard (all players)
+- Alphacool Eisblock XPX Black (rockinsockz)
+- Pink cables (dream)
+- ADATA XPG Core Reactor 750W (ZE-nith)
+- GeForce RTX 2080 Ti FTW3 ULTRA HYDRO COPPER GAMING (rockinsockz)
+
+That’s all we are sharing today in PC Building Simulator eSports DLC Shopping List, if there are anything you want to add please feel free to leave a comment below and we’ll see you soon.
+
+Credit to Ryalseth
+
+### Related Posts:
+- PC Building Simulator: Stop It Achievement Guide
+- PC Building Simulator: 100% Achievement Guide
+
+### Leave a Reply Cancel reply

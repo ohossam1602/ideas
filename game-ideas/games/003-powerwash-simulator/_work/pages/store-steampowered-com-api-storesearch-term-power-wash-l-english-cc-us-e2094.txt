@@ -1,0 +1,190 @@
+ADDRESS: https://store.steampowered.com/api/storesearch/?term=power+wash&l=english&cc=US
+READ ON: 2026-12-25
+
+{
+ "total": 10,
+ "items": [
+  {
+   "type": "app",
+   "name": "PowerWash Simulator 2",
+   "id": 2968420,
+   "price": {
+    "currency": "USD",
+    "initial": 2499,
+    "final": 1874
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2968420/33ef3ac597ce9813b4eb8da4eace0f5cb51869e5/capsule_231x87.jpg?t=1796312896",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  },
+  {
+   "type": "app",
+   "name": "PowerWash Simulator",
+   "id": 1290000,
+   "price": {
+    "currency": "USD",
+    "initial": 2499,
+    "final": 999
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1290000/9d9f1f777477c1b7286f153be8f9e317eeabbfd3/capsule_231x87.jpg?t=1795772985",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  },
+  {
+   "type": "app",
+   "name": "PowerWash Simulator 2 - Barbie™ Pack",
+   "id": 4556380,
+   "price": {
+    "currency": "USD",
+    "initial": 799,
+    "final": 799
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4556380/faae6b72592e40724c1e7c30e70432d4b41573d9/capsule_231x87.jpg?t=1796309603",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  },
+  {
+   "type": "app",
+   "name": "PowerWash Simulator 2 - STAR WARS Pack",
+   "id": 4229450,
+   "price": {
+    "currency": "USD",
+    "initial": 999,
+    "final": 849
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4229450/380c0b5d839ef6d88dcf18f1f72c1538ebef21e5/capsule_231x87.jpg?t=1784209747",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  },
+  {
+   "type": "app",
+   "name": "PowerWash Adventure",
+   "id": 2699660,
+   "price": {
+    "currency": "USD",
+    "initial": 799,
+    "final": 799
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2699660/capsule_231x87.jpg?t=1725431492",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "PowerWash Simulator 2 - Adventure Time Pack",
+   "id": 4173830,
+   "price": {
+    "currency": "USD",
+    "initial": 799,
+    "final": 639
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4173830/36a470889811666feec53bd15b4084c8263db6cc/capsule_231x87.jpg?t=1775742337",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  },
+  {
+   "type": "app",
+   "name": "PowerWash Adventure VR",
+   "id": 2589440,
+   "price": {
+    "currency": "USD",
+    "initial": 699,
+    "final": 699
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2589440/capsule_231x87.jpg?t=1727601819",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "PowerWash Simulator – Single",
+   "id": 2182380,
+   "price": {
+    "currency": "USD",
+    "initial": 199,
+    "final": 199
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2182380/capsule_231x87.jpg?t=1790765282",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": true
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "PowerWash Simulator – Shrek Special Pack",
+   "id": 2983890,
+   "price": {
+    "currency": "USD",
+    "initial": 799,
+    "final": 599
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2983890/aca5c59e30b0ff401cd22f64d69b3957b7aec7a3/capsule_231x87.jpg?t=1790766214",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  },
+  {
+   "type": "app",
+   "name": "PowerWash Simulator Demo",
+   "id": 2633700,
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2633700/96a4b95ab028cf124fc6999e625a7183d9f14cee/capsule_231x87.jpg?t=1790765146",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  }
+ ]
+}

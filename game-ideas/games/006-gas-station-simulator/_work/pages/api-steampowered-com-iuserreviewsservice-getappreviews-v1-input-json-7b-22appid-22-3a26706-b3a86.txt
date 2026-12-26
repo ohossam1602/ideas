@@ -1,0 +1,44 @@
+ADDRESS: https://api.steampowered.com/IUserReviewsService/GetAppReviews/v1/?input_json=%7B%22appid%22%3A2670630%2C%22filter%22%3A0%2C%22languages%22%3A%5B%22all%22%5D%2C%22day_range%22%3A0%2C%22review_type%22%3A0%2C%22purchase_type%22%3A1%2C%22num_per_page%22%3A1%2C%22cursor%22%3A%22%2A%22%7D
+READ ON: 2026-12-25
+
+{
+ "response": {
+  "query_summary": {
+   "num_reviews": 1,
+   "review_score": 8,
+   "review_score_desc": "Very Positive",
+   "total_positive": 78640,
+   "total_negative": 6865,
+   "total_reviews": 85505
+  },
+  "reviews": [
+   {
+    "recommendationid": "162667096",
+    "author": {
+     "num_reviews": 1,
+     "playtime_forever": 7978,
+     "playtime_last_two_weeks": 0,
+     "playtime_at_review": 7730,
+     "last_played": 1784147596
+    },
+    "language": "english",
+    "review": "This is such a simple but addictive game. \n\nRecommendations:\n1. Being able to see my inventory in the computer while ordering \n2. Customize my workers and be able to upgrade them to work faster\n3. Be able to order more than 10 items at a time\n4. Online Mode!!! (would love to play this game with my friends)\n5. A way to see what the customers are saying about prices or out of stocks\n6. Being able to move items on shelves without using a box \n7. Maybe a grid while putting up lights or shelves my OCD cant take it anymore lol\n8. I need a worker turn off switch so I don't have to fire every time I rearrange my store.\n9. Higher end products I get its a grocery store but so is Walmart and Target and they have stuff other than food. \n10. Rotate storage inventory annoying when I order and the full box gets put in front of a half stored box. \n\nI know your working hard on making a fantastic game. Keep up the great work! And for anyone on the fence on getting this game it is most definitely worth it.\n\nUpdate 7-4-24\nHappy Independence Day to all my fellow Americans. I would like to add that this recent update for me was a game changer. Before this update I felt like all I was doing was moving boxes to my storage room. And now that my workers can take boxes from the street to the storage room or sales floor. Hands down my favorite feature. the customization is finally here as well. Paint your walls, change the floors, name your store its all here and makes it feel like my own store. I just want to tell the developer and his team your doing a fantastic job and I see and appreciate the hard work your doing in making a great game.\n\nUpdate 6-5-2026\nWell hello there shoppers. This game is amazing!! So thankful for the team listening to our feedback and suggestions to make their game better. The fact they are still working on the game shows the dedication they have for their game. The new location highlight mode is such a time saver, how you can filter the menus is easy to find items.  I just saw the want to add the ability to \"Snap\" in the game I can not support this enough. Being OCD I like my lights and shelves perfect so this function will help. One thing I've noticed is the stockers if my shelves and storage is full will just hold on to the box and not do anything. If we could have them toss the box on the ground so they can keep working that would be nice. I also don't see the point in cars. I know its cheaper to go to the other stores but I don't have time. If I could get a discount for ordering a bunch of stuff from their store that would be helpful. I haven't gotten the DLC yet but it's only a matter of time and can't wait to see all the new stuff from that. So if your still sitting on the fence may I recommend a stress free cozy game!! Buy This Now you can thank me latter.",
+    "timestamp_created": 1712848555,
+    "timestamp_updated": 1780702314,
+    "voted_up": true,
+    "votes_up": 1145,
+    "votes_funny": 13,
+    "weighted_vote_score": 0.9774461388587952,
+    "comment_count": 9,
+    "steam_purchase": true,
+    "received_for_free": false,
+    "written_during_early_access": true,
+    "primarily_steam_deck": false,
+    "refunded": false
+   }
+  ],
+  "cursor": "AoMFQFQc3oAAAAAFP+9HPOAAAAB4pcPsBA==",
+  "day_range_used": 0,
+  "total_matching": 85505
+ }
+}

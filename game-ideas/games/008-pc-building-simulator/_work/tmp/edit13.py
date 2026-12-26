@@ -1,0 +1,12 @@
+import glob
+def rep(n,a,b,count=1):
+    p=glob.glob(n+'-*.md')[0]; t=open(p,encoding='utf-8',newline='').read()
+    assert t.count(a)==count,(n,t.count(a),a[:80]); open(p,'w',encoding='utf-8',newline='').write(t.replace(a,b))
+rep('00','| Add-ons | 11 on Steam: 1 paid campaign, 6 paid brand workshops, 1 case pack, 1 soundtrack, 2 free cases | Steam |','| Add-ons | 12 on Steam: 1 paid campaign, 7 paid brand workshops, 1 case pack with the songs, 1 soundtrack, 2 free cases (the Deadstick case is no longer offered) | Steam; PCGamingWiki |')
+rep('00','| Six brand workshops (2019 to 2021, 5.99 USD each) | Only new rooms, no new play |','| Seven brand workshops (2019 to 2021, 5.99 USD each) | Only new rooms, no new play |')
+rep('02','cards with factory block (11 to 29); fittings, soft and stiff tubes, coloured liquid','43 graphics cards with a water block (levels 16 to 33, from the database); fittings, soft and stiff tubes, coloured liquid')
+rep('03',"Who decides about profit? Before 28 November 2018 one sum paid everything, so cheap parts meant profit. Since then **only the labour pay is yours**; saving on parts gains nothing.","Who decides about profit? Before 28 November 2018 one sum paid everything, so cheap parts meant profit. Since then the labour pay is yours and the unspent parts budget is not, so buying a cheaper new part gains nothing; the other gain lies in stock: a part taken out of one PC is yours and, fitted into another customer's PC, is billed at 1.25 times its used worth (`01-gameplay.md`, section 12).")
+rep('09',"- **What exactly:** since November 2018 only the labour pay is yours. Whoever builds cheaper earns nothing, whoever builds dearer loses nothing until the limit. Delivery is at your cost.","- **What exactly:** since November 2018 the labour pay is yours and the unspent parts budget is not. Whoever buys a cheaper new part earns nothing by it, whoever buys a dearer one loses nothing until the limit; only used parts from one's own stock turn into money. Delivery is at your cost.")
+rep('00',"**Whole game** | Money and stars, levels 1 to 34,","**Whole game** | Money and stars, levels 1 to 34 and more (the last parts open at 34),")
+rep('03',"| **Experience and level** (1 to 34) | finished jobs | never | opens parts, tools, stories |","| **Experience and level** (parts open at 1 to 34; one player's picture shows level 40, a mod not excluded: https://steamcommunity.com/sharedfiles/filedetails/?id=3717798528) | finished jobs | never | opens parts, tools, stories |")
+print('ok')

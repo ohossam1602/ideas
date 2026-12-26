@@ -1,0 +1,446 @@
+ADDRESS: https://store.steampowered.com/api/appdetails?appids=3402720&cc=us&l=english
+READ ON: 2026-12-25
+
+{
+ "3402720": {
+  "success": true,
+  "data": {
+   "type": "game",
+   "name": "Clean Up Earth",
+   "steam_appid": 3402720,
+   "required_age": 0,
+   "is_free": false,
+   "controller_support": "full",
+   "dlc": [
+    5167450,
+    4626080,
+    5167440
+   ],
+   "detailed_description": "<h2 class=\"bb_tag\" ><strong>Satisfying Cleaning, Visible Transformation</strong></h2><p class=\"bb_paragraph\" >Use your modular Terra Cleaner to vacuum waste, recycle materials, and rebuild damaged structures. Every action creates immediate change: plants grow back, wildlife returns, and polluted environments come back to life. <strong>Relaxing, rewarding, and deeply satisfying.</strong></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong> </strong></p><p class=\"bb_paragraph\" style=\"text-align: center\"><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3402720/extras/a6e24506e616eba3c523cdefce185f49.poster.avif?t=1791446255\" width=600 height=336 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3402720/extras/a6e24506e616eba3c523cdefce185f49.webm?t=1791446255\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3402720/extras/a6e24506e616eba3c523cdefce185f49.mp4?t=1791446255\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" ><strong>Solo, Co-op or Community Multiplayer</strong></h2><p class=\"bb_paragraph\" >Start alone, invite close friends (up to 8), or join larger shared cleanup zones (up to 25 players and more) when you choose. Clean Up Earth <strong>always respects your comfort level</strong> while allowing you to <strong>scale up</strong> and feel the impact of <strong>positive collective action</strong>.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" style=\"text-align: center\"><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3402720/extras/a92b2b0aaf9020e20f2646b178e69939.poster.avif?t=1791446255\" width=600 height=336 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3402720/extras/a92b2b0aaf9020e20f2646b178e69939.webm?t=1791446255\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3402720/extras/a92b2b0aaf9020e20f2646b178e69939.mp4?t=1791446255\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" ><strong>Gameplay with Real-World Impact</strong></h2><p class=\"bb_paragraph\" >Select a partner organization to represent in-game. Cleaning activities build support for your cause. During large online sessions, community progress <strong>can trigger real micro-donations</strong> to environmental initiatives working on the ground. No extra purchases. Just play.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" style=\"text-align: center\"><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3402720/extras/d71df1324c0f82c4d8f0416252b2986f.poster.avif?t=1791446255\" width=600 height=336 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3402720/extras/d71df1324c0f82c4d8f0416252b2986f.webm?t=1791446255\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3402720/extras/d71df1324c0f82c4d8f0416252b2986f.mp4?t=1791446255\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" ><strong>Beneath the Waste, Stories Await</strong></h2><p class=\"bb_paragraph\" >Beneath the waste lie ancient artifacts and forgotten echoes of past civilizations. As you clean each area, these relics and playful quantum memories are revealed. From Area 51 to the Bermuda Triangle and beyond, <strong>each map hides secrets</strong> waiting to be uncovered. Clean Up Earth is more than a cleaning game. It’s an exploration experience. Hidden structures, mysterious remnants, and environmental clues turn every restoration into a discovery.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" style=\"text-align: center\"><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3402720/extras/fa767a09e83ca5892f1649d56a354865.poster.avif?t=1791446255\" width=600 height=336 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3402720/extras/fa767a09e83ca5892f1649d56a354865.webm?t=1791446255\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3402720/extras/fa767a09e83ca5892f1649d56a354865.mp4?t=1791446255\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" ><strong>Massive Maps Made for Community Play</strong></h2><p class=\"bb_paragraph\" >Designed for large online multiplayer sessions, these expansive maps transform cleanup into a shared community adventure. Massive waste zones and reconstruction projects become coordinated efforts, where players meet, collaborate, discover hidden secrets, and celebrate collective progress together. What feels overwhelming alone turns into joyful cooperation when 25 players unite around the same goal.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" style=\"text-align: center\"><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3402720/extras/7d534c6cee32565acc37ae1e25223980.poster.avif?t=1791446255\" width=600 height=336 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3402720/extras/7d534c6cee32565acc37ae1e25223980.webm?t=1791446255\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3402720/extras/7d534c6cee32565acc37ae1e25223980.mp4?t=1791446255\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p>",
+   "about_the_game": "<h2 class=\"bb_tag\" ><strong>Satisfying Cleaning, Visible Transformation</strong></h2><p class=\"bb_paragraph\" >Use your modular Terra Cleaner to vacuum waste, recycle materials, and rebuild damaged structures. Every action creates immediate change: plants grow back, wildlife returns, and polluted environments come back to life. <strong>Relaxing, rewarding, and deeply satisfying.</strong></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong> </strong></p><p class=\"bb_paragraph\" style=\"text-align: center\"><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3402720/extras/a6e24506e616eba3c523cdefce185f49.poster.avif?t=1791446255\" width=600 height=336 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3402720/extras/a6e24506e616eba3c523cdefce185f49.webm?t=1791446255\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3402720/extras/a6e24506e616eba3c523cdefce185f49.mp4?t=1791446255\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" ><strong>Solo, Co-op or Community Multiplayer</strong></h2><p class=\"bb_paragraph\" >Start alone, invite close friends (up to 8), or join larger shared cleanup zones (up to 25 players and more) when you choose. Clean Up Earth <strong>always respects your comfort level</strong> while allowing you to <strong>scale up</strong> and feel the impact of <strong>positive collective action</strong>.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" style=\"text-align: center\"><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3402720/extras/a92b2b0aaf9020e20f2646b178e69939.poster.avif?t=1791446255\" width=600 height=336 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3402720/extras/a92b2b0aaf9020e20f2646b178e69939.webm?t=1791446255\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3402720/extras/a92b2b0aaf9020e20f2646b178e69939.mp4?t=1791446255\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" ><strong>Gameplay with Real-World Impact</strong></h2><p class=\"bb_paragraph\" >Select a partner organization to represent in-game. Cleaning activities build support for your cause. During large online sessions, community progress <strong>can trigger real micro-donations</strong> to environmental initiatives working on the ground. No extra purchases. Just play.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" style=\"text-align: center\"><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3402720/extras/d71df1324c0f82c4d8f0416252b2986f.poster.avif?t=1791446255\" width=600 height=336 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3402720/extras/d71df1324c0f82c4d8f0416252b2986f.webm?t=1791446255\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3402720/extras/d71df1324c0f82c4d8f0416252b2986f.mp4?t=1791446255\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" ><strong>Beneath the Waste, Stories Await</strong></h2><p class=\"bb_paragraph\" >Beneath the waste lie ancient artifacts and forgotten echoes of past civilizations. As you clean each area, these relics and playful quantum memories are revealed. From Area 51 to the Bermuda Triangle and beyond, <strong>each map hides secrets</strong> waiting to be uncovered. Clean Up Earth is more than a cleaning game. It’s an exploration experience. Hidden structures, mysterious remnants, and environmental clues turn every restoration into a discovery.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" style=\"text-align: center\"><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3402720/extras/fa767a09e83ca5892f1649d56a354865.poster.avif?t=1791446255\" width=600 height=336 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3402720/extras/fa767a09e83ca5892f1649d56a354865.webm?t=1791446255\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3402720/extras/fa767a09e83ca5892f1649d56a354865.mp4?t=1791446255\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" ><strong>Massive Maps Made for Community Play</strong></h2><p class=\"bb_paragraph\" >Designed for large online multiplayer sessions, these expansive maps transform cleanup into a shared community adventure. Massive waste zones and reconstruction projects become coordinated efforts, where players meet, collaborate, discover hidden secrets, and celebrate collective progress together. What feels overwhelming alone turns into joyful cooperation when 25 players unite around the same goal.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" style=\"text-align: center\"><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3402720/extras/7d534c6cee32565acc37ae1e25223980.poster.avif?t=1791446255\" width=600 height=336 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3402720/extras/7d534c6cee32565acc37ae1e25223980.webm?t=1791446255\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3402720/extras/7d534c6cee32565acc37ae1e25223980.mp4?t=1791446255\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p>",
+   "short_description": "A relaxing co-op restoration game where you vacuum waste, rebuild ecosystems, and watch nature return in real time. Play solo, with friends, or in online multiplayer sessions with up to 25 players. Community gameplay can help support real environmental initiatives with no extra spending required.",
+   "supported_languages": "English, French, Italian, German, Spanish - Spain, Dutch, Japanese, Polish, Portuguese - Portugal, Simplified Chinese, Traditional Chinese, Korean, Russian, Czech",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3402720/8cd6b86570b33fbd02b2404c911500c4a7fdc8b8/header.jpg?t=1791446255",
+   "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3402720/3ba864cea6cbc0a33943125ac3f4c423c39ad9f6/capsule_231x87.jpg?t=1791446255",
+   "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3402720/3ba864cea6cbc0a33943125ac3f4c423c39ad9f6/capsule_184x69.jpg?t=1791446255",
+   "website": null,
+   "pc_requirements": {
+    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system<br></li><li><strong>OS:</strong> Windows 10<br></li><li><strong>Processor:</strong> AMD Ryzen 5 1st gen / Intel Core i5 7th gen<br></li><li><strong>Memory:</strong> 8 GB RAM<br></li><li><strong>Graphics:</strong> AMD Radeon RX 580 4GB / NVIDIA GeForce GTX 1060 6GB<br></li><li><strong>DirectX:</strong> Version 12<br></li><li><strong>Storage:</strong> 3 GB available space</li></ul>",
+    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system<br></li><li><strong>OS:</strong> Windows 10<br></li><li><strong>Processor:</strong> AMD Ryzen 5 3rd gen / Intel Core i5 10th gen<br></li><li><strong>Memory:</strong> 16 GB RAM<br></li><li><strong>Graphics:</strong> AMD Radeon RX 5700XT 8GB / NVIDIA RTX 2070 8GB<br></li><li><strong>DirectX:</strong> Version 12<br></li><li><strong>Storage:</strong> 3 GB available space</li></ul>"
+   },
+   "mac_requirements": {
+    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"></ul>",
+    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"></ul>"
+   },
+   "linux_requirements": {
+    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"></ul>",
+    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"></ul>"
+   },
+   "legal_notice": "©2026 Magic Pockets SAS. Clean Up Earth™ is a registered trademark of Magic Pockets SAS",
+   "developers": [
+    "Magic Pockets"
+   ],
+   "publishers": [
+    "Magic Pockets"
+   ],
+   "demos": [
+    {
+     "appid": 3970630,
+     "description": ""
+    }
+   ],
+   "price_overview": {
+    "currency": "USD",
+    "initial": 2999,
+    "final": 1499,
+    "discount_percent": 50,
+    "initial_formatted": "$29.99",
+    "final_formatted": "$14.99"
+   },
+   "packages": [
+    1224052
+   ],
+   "package_groups": [
+    {
+     "name": "default",
+     "title": "Buy Clean Up Earth",
+     "description": "",
+     "selection_text": "Select a purchase option",
+     "save_text": "",
+     "display_type": 0,
+     "is_recurring_subscription": "false",
+     "subs": [
+      {
+       "packageid": 1224052,
+       "percent_savings_text": "-50% ",
+       "percent_savings": 0,
+       "option_text": "Clean Up Earth - <span class=\"discount_original_price\">$29.99</span> $14.99",
+       "option_description": "",
+       "can_get_free_license": "0",
+       "is_free_license": false,
+       "price_in_cents_with_discount": 1499
+      }
+     ]
+    }
+   ],
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "categories": [
+    {
+     "id": 2,
+     "description": "Single-player"
+    },
+    {
+     "id": 1,
+     "description": "Multi-player"
+    },
+    {
+     "id": 9,
+     "description": "Co-op"
+    },
+    {
+     "id": 38,
+     "description": "Online Co-op"
+    },
+    {
+     "id": 27,
+     "description": "Cross-Platform Multiplayer"
+    },
+    {
+     "id": 22,
+     "description": "Steam Achievements"
+    },
+    {
+     "id": 28,
+     "description": "Full controller support"
+    },
+    {
+     "id": 60,
+     "description": "Gamepad Recommended"
+    },
+    {
+     "id": 55,
+     "description": "DualShock Controller Support"
+    },
+    {
+     "id": 56,
+     "description": "DualShock Controller Support"
+    },
+    {
+     "id": 57,
+     "description": "DualSense Controller Support"
+    },
+    {
+     "id": 58,
+     "description": "DualSense Controller Support"
+    },
+    {
+     "id": 43,
+     "description": "Remote Play on TV"
+    },
+    {
+     "id": 62,
+     "description": "Family Sharing"
+    }
+   ],
+   "genres": [
+    {
+     "id": "1",
+     "description": "Action"
+    },
+    {
+     "id": "4",
+     "description": "Casual"
+    },
+    {
+     "id": "23",
+     "description": "Indie"
+    },
+    {
+     "id": "29",
+     "description": "Massively Multiplayer"
+    },
+    {
+     "id": "28",
+     "description": "Simulation"
+    }
+   ],
+   "screenshots": [
+    {
+     "id": 0,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3402720/cb73ebb4f340d2c598a64b6a7e8e93cf5aa35d68/ss_cb73ebb4f340d2c598a64b6a7e8e93cf5aa35d68.600x338.jpg?t=1791446255",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3402720/cb73ebb4f340d2c598a64b6a7e8e93cf5aa35d68/ss_cb73ebb4f340d2c598a64b6a7e8e93cf5aa35d68.1920x1080.jpg?t=1791446255"
+    },
+    {
+     "id": 1,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3402720/c30602f06f72571255b903d1a31e2d563021c383/ss_c30602f06f72571255b903d1a31e2d563021c383.600x338.jpg?t=1791446255",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3402720/c30602f06f72571255b903d1a31e2d563021c383/ss_c30602f06f72571255b903d1a31e2d563021c383.1920x1080.jpg?t=1791446255"
+    },
+    {
+     "id": 2,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3402720/22c56ff70afa4b429ead5212cccbb17dc7f4ec64/ss_22c56ff70afa4b429ead5212cccbb17dc7f4ec64.600x338.jpg?t=1791446255",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3402720/22c56ff70afa4b429ead5212cccbb17dc7f4ec64/ss_22c56ff70afa4b429ead5212cccbb17dc7f4ec64.1920x1080.jpg?t=1791446255"
+    },
+    {
+     "id": 3,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3402720/a1012806548b005ff8152fdeaaa6969dc7acd098/ss_a1012806548b005ff8152fdeaaa6969dc7acd098.600x338.jpg?t=1791446255",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3402720/a1012806548b005ff8152fdeaaa6969dc7acd098/ss_a1012806548b005ff8152fdeaaa6969dc7acd098.1920x1080.jpg?t=1791446255"
+    },
+    {
+     "id": 4,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3402720/92243c89415dc6454346652d6c86c5b842a93ef7/ss_92243c89415dc6454346652d6c86c5b842a93ef7.600x338.jpg?t=1791446255",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3402720/92243c89415dc6454346652d6c86c5b842a93ef7/ss_92243c89415dc6454346652d6c86c5b842a93ef7.1920x1080.jpg?t=1791446255"
+    },
+    {
+     "id": 5,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3402720/301c9535a1dff58ce00e0441bcf0394f18ca604c/ss_301c9535a1dff58ce00e0441bcf0394f18ca604c.600x338.jpg?t=1791446255",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3402720/301c9535a1dff58ce00e0441bcf0394f18ca604c/ss_301c9535a1dff58ce00e0441bcf0394f18ca604c.1920x1080.jpg?t=1791446255"
+    },
+    {
+     "id": 6,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3402720/0dd1f151fd909f370091e8441b481df1a8c5e904/ss_0dd1f151fd909f370091e8441b481df1a8c5e904.600x338.jpg?t=1791446255",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3402720/0dd1f151fd909f370091e8441b481df1a8c5e904/ss_0dd1f151fd909f370091e8441b481df1a8c5e904.1920x1080.jpg?t=1791446255"
+    },
+    {
+     "id": 7,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3402720/c0b54caa55b9c409e72ae7357f70341b000ccd87/ss_c0b54caa55b9c409e72ae7357f70341b000ccd87.600x338.jpg?t=1791446255",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3402720/c0b54caa55b9c409e72ae7357f70341b000ccd87/ss_c0b54caa55b9c409e72ae7357f70341b000ccd87.1920x1080.jpg?t=1791446255"
+    },
+    {
+     "id": 8,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3402720/20d50384165c44efa5f31fc753de62868166c7b4/ss_20d50384165c44efa5f31fc753de62868166c7b4.600x338.jpg?t=1791446255",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3402720/20d50384165c44efa5f31fc753de62868166c7b4/ss_20d50384165c44efa5f31fc753de62868166c7b4.1920x1080.jpg?t=1791446255"
+    },
+    {
+     "id": 9,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3402720/40138878c8a58f25577ca835baed536cb06dc040/ss_40138878c8a58f25577ca835baed536cb06dc040.600x338.jpg?t=1791446255",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3402720/40138878c8a58f25577ca835baed536cb06dc040/ss_40138878c8a58f25577ca835baed536cb06dc040.1920x1080.jpg?t=1791446255"
+    },
+    {
+     "id": 10,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3402720/255cd4a75f95c8c0caf603deba428f1ba4d3f542/ss_255cd4a75f95c8c0caf603deba428f1ba4d3f542.600x338.jpg?t=1791446255",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3402720/255cd4a75f95c8c0caf603deba428f1ba4d3f542/ss_255cd4a75f95c8c0caf603deba428f1ba4d3f542.1920x1080.jpg?t=1791446255"
+    },
+    {
+     "id": 11,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3402720/80688d98c3783ff9981f5fa6d32193bdf33d59d1/ss_80688d98c3783ff9981f5fa6d32193bdf33d59d1.600x338.jpg?t=1791446255",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3402720/80688d98c3783ff9981f5fa6d32193bdf33d59d1/ss_80688d98c3783ff9981f5fa6d32193bdf33d59d1.1920x1080.jpg?t=1791446255"
+    },
+    {
+     "id": 12,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3402720/bb535a910d1e91d5896ff05e330a874c1e9cc41f/ss_bb535a910d1e91d5896ff05e330a874c1e9cc41f.600x338.jpg?t=1791446255",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3402720/bb535a910d1e91d5896ff05e330a874c1e9cc41f/ss_bb535a910d1e91d5896ff05e330a874c1e9cc41f.1920x1080.jpg?t=1791446255"
+    },
+    {
+     "id": 13,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3402720/1a59ee1067081e55947b4084063851845d8982de/ss_1a59ee1067081e55947b4084063851845d8982de.600x338.jpg?t=1791446255",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3402720/1a59ee1067081e55947b4084063851845d8982de/ss_1a59ee1067081e55947b4084063851845d8982de.1920x1080.jpg?t=1791446255"
+    },
+    {
+     "id": 14,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3402720/83cd40e8c0c43772f1ebc32129cbc19e4abc23c6/ss_83cd40e8c0c43772f1ebc32129cbc19e4abc23c6.600x338.jpg?t=1791446255",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3402720/83cd40e8c0c43772f1ebc32129cbc19e4abc23c6/ss_83cd40e8c0c43772f1ebc32129cbc19e4abc23c6.1920x1080.jpg?t=1791446255"
+    },
+    {
+     "id": 15,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3402720/14ebe3cd3736e7e72bb90b432629c137e9b4be17/ss_14ebe3cd3736e7e72bb90b432629c137e9b4be17.600x338.jpg?t=1791446255",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3402720/14ebe3cd3736e7e72bb90b432629c137e9b4be17/ss_14ebe3cd3736e7e72bb90b432629c137e9b4be17.1920x1080.jpg?t=1791446255"
+    },
+    {
+     "id": 16,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3402720/2c68d71f0baa6693c1d36be53e1a4170098f20bb/ss_2c68d71f0baa6693c1d36be53e1a4170098f20bb.600x338.jpg?t=1791446255",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3402720/2c68d71f0baa6693c1d36be53e1a4170098f20bb/ss_2c68d71f0baa6693c1d36be53e1a4170098f20bb.1920x1080.jpg?t=1791446255"
+    },
+    {
+     "id": 17,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3402720/8eb6c3658003f691404e41207b1d2846f68f23d5/ss_8eb6c3658003f691404e41207b1d2846f68f23d5.600x338.jpg?t=1791446255",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3402720/8eb6c3658003f691404e41207b1d2846f68f23d5/ss_8eb6c3658003f691404e41207b1d2846f68f23d5.1920x1080.jpg?t=1791446255"
+    },
+    {
+     "id": 18,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3402720/ad21cc064b6aba16e904e6b86d0a0c3bdc552a02/ss_ad21cc064b6aba16e904e6b86d0a0c3bdc552a02.600x338.jpg?t=1791446255",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3402720/ad21cc064b6aba16e904e6b86d0a0c3bdc552a02/ss_ad21cc064b6aba16e904e6b86d0a0c3bdc552a02.1920x1080.jpg?t=1791446255"
+    },
+    {
+     "id": 19,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3402720/f180bfb18d06c9c1b29cd76c675fb82076a5eec8/ss_f180bfb18d06c9c1b29cd76c675fb82076a5eec8.600x338.jpg?t=1791446255",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3402720/f180bfb18d06c9c1b29cd76c675fb82076a5eec8/ss_f180bfb18d06c9c1b29cd76c675fb82076a5eec8.1920x1080.jpg?t=1791446255"
+    },
+    {
+     "id": 20,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3402720/e1a9c44503609126d9d06e5d819d331533e83cdb/ss_e1a9c44503609126d9d06e5d819d331533e83cdb.600x338.jpg?t=1791446255",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3402720/e1a9c44503609126d9d06e5d819d331533e83cdb/ss_e1a9c44503609126d9d06e5d819d331533e83cdb.1920x1080.jpg?t=1791446255"
+    }
+   ],
+   "movies": [
+    {
+     "id": 257303292,
+     "name": "Coop Trailer",
+     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257303292/9222c1ec117fa16c105367c36abe57018ce524a9/movie_600x337.jpg?t=1773590681",
+     "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/3402720/285416635/da34056f2e82edd371bb346db3036741f8d23785/1773426051/dash_av1.mpd?t=1773590681",
+     "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/3402720/285416635/da34056f2e82edd371bb346db3036741f8d23785/1773426051/dash_h264.mpd?t=1773590681",
+     "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/3402720/285416635/da34056f2e82edd371bb346db3036741f8d23785/1773426051/hls_264_master.m3u8?t=1773590681",
+     "highlight": true
+    },
+    {
+     "id": 257294384,
+     "name": "Steam Next Fest Demo",
+     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257294384/46d86669b2c62df8c933c5d98596ef67fb6b39e0/movie_600x337.jpg?t=1772030650",
+     "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/3402720/34243350/6047723e28ff7e2ffe5daca949389d5ba2925ba6/1772029938/dash_av1.mpd?t=1772030650",
+     "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/3402720/34243350/6047723e28ff7e2ffe5daca949389d5ba2925ba6/1772029938/dash_h264.mpd?t=1772030650",
+     "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/3402720/34243350/6047723e28ff7e2ffe5daca949389d5ba2925ba6/1772029938/hls_264_master.m3u8?t=1772030650",
+     "highlight": true
+    },
+    {
+     "id": 257221714,
+     "name": "Clean Up Earth - Gameplay Trailer",
+     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257221714/bd9f97768656b50d51671914d1774641f84aa371/movie_600x337.jpg?t=1772030651",
+     "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/3402720/510520428/992faea635d54d25d732473e1f8234467e41bfa0/1772009778/dash_av1.mpd?t=1772030651",
+     "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/3402720/510520428/992faea635d54d25d732473e1f8234467e41bfa0/1772009778/dash_h264.mpd?t=1772030651",
+     "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/3402720/510520428/992faea635d54d25d732473e1f8234467e41bfa0/1772009778/hls_264_master.m3u8?t=1772030651",
+     "highlight": true
+    },
+    {
+     "id": 257170159,
+     "name": "Clean Up Earth - Announcement Trailer",
+     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257170159/2f9eae100ae0f2bd437add1e55104fb354eccf44/movie_600x337.jpg?t=1752753328",
+     "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/3402720/1497066317/7536c3722fbe6912f3a0ff17da23ab02ba206f15/1752744891/dash_av1.mpd?t=1752753328",
+     "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/3402720/1497066317/7536c3722fbe6912f3a0ff17da23ab02ba206f15/1752744891/dash_h264.mpd?t=1752753328",
+     "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/3402720/1497066317/7536c3722fbe6912f3a0ff17da23ab02ba206f15/1752744891/hls_264_master.m3u8?t=1752753328",
+     "highlight": true
+    }
+   ],
+   "recommendations": {
+    "total": 132
+   },
+   "achievements": {
+    "total": 33,
+    "highlighted": [
+     {
+      "icon": "5b4d64aef54151a4e78bfd67cc9cd49cbc711501.jpg",
+      "localized_name": "First vacuuming",
+      "archived": 0,
+      "hidden": 0,
+      "name": "First vacuuming",
+      "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3402720/5b4d64aef54151a4e78bfd67cc9cd49cbc711501.jpg"
+     },
+     {
+      "icon": "d256c49647b78a2ff770487eb5f32a5c5eefc2ab.jpg",
+      "localized_name": "Enhanced improvement",
+      "archived": 0,
+      "hidden": 0,
+      "name": "Enhanced improvement",
+      "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3402720/d256c49647b78a2ff770487eb5f32a5c5eefc2ab.jpg"
+     },
+     {
+      "icon": "1f519d3bef6ddb563a8cdec9e9324371a0c3f737.jpg",
+      "localized_name": "Deep Cleaning",
+      "archived": 0,
+      "hidden": 0,
+      "name": "Deep Cleaning",
+      "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3402720/1f519d3bef6ddb563a8cdec9e9324371a0c3f737.jpg"
+     },
+     {
+      "icon": "da7e439cfada55d51ac4f9d0be8e7d26e326d8dd.jpg",
+      "localized_name": "Master of Cleaning",
+      "archived": 0,
+      "hidden": 0,
+      "name": "Master of Cleaning",
+      "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3402720/da7e439cfada55d51ac4f9d0be8e7d26e326d8dd.jpg"
+     },
+     {
+      "icon": "3b8e3ec2cfbcbdfaf5fd6ba36850412ade5dd361.jpg",
+      "localized_name": "Nozzle Collector",
+      "archived": 0,
+      "hidden": 0,
+      "name": "Nozzle Collector",
+      "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3402720/3b8e3ec2cfbcbdfaf5fd6ba36850412ade5dd361.jpg"
+     },
+     {
+      "icon": "e988b3778ec3885a0ab065c209a49f7b20125e47.jpg",
+      "localized_name": "Gadget Guru",
+      "archived": 0,
+      "hidden": 0,
+      "name": "Gadget Guru",
+      "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3402720/e988b3778ec3885a0ab065c209a49f7b20125e47.jpg"
+     },
+     {
+      "icon": "5d84a70a9ce06f39fbf5daf3049136ad8551293e.jpg",
+      "localized_name": "Spotless",
+      "archived": 0,
+      "hidden": 0,
+      "name": "Spotless",
+      "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3402720/5d84a70a9ce06f39fbf5daf3049136ad8551293e.jpg"
+     },
+     {
+      "icon": "94898f35f06e0e87a6b88c98d7e849779e6ee918.jpg",
+      "localized_name": "Certified Cleaner",
+      "archived": 0,
+      "hidden": 0,
+      "name": "Certified Cleaner",
+      "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3402720/94898f35f06e0e87a6b88c98d7e849779e6ee918.jpg"
+     },
+     {
+      "icon": "0663bd79ddaed4ad5b5b7007adbd75cd35ea9dfe.jpg",
+      "localized_name": "Cleaning Legend",
+      "archived": 0,
+      "hidden": 0,
+      "name": "Cleaning Legend",
+      "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3402720/0663bd79ddaed4ad5b5b7007adbd75cd35ea9dfe.jpg"
+     },
+     {
+      "icon": "5b397bfa728de5ec499f91e634eec2734f781980.jpg",
+      "localized_name": "Sharp Nozzle",
+      "archived": 0,
+      "hidden": 0,
+      "name": "Sharp Nozzle",
+      "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3402720/5b397bfa728de5ec499f91e634eec2734f781980.jpg"
+     }
+    ]
+   },
+   "release_date": {
+    "coming_soon": false,
+    "date": "Apr 2, 2026"
+   },
+   "support_info": {
+    "url": "www.magicpockets.com",
+    "email": "bizdev@magicpockets.com"
+   },
+   "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/3402720?t=1791446255",
+   "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3402720/0a57407527358842c6b93178adb1fcbba10027c9/page_bg_raw.jpg?t=1791446255",
+   "content_descriptors": {
+    "ids": [],
+    "notes": null
+   },
+   "ratings": {
+    "dejus": {
+     "rating_generated": "1",
+     "rating": "6",
+     "required_age": "6",
+     "banned": "0",
+     "use_age_gate": "0",
+     "descriptors": ""
+    },
+    "steam_germany": {
+     "rating_generated": "1",
+     "rating": "12",
+     "required_age": "12",
+     "banned": "0",
+     "use_age_gate": "0",
+     "descriptors": ""
+    },
+    "igrs": {
+     "rating_generated": "1",
+     "rating": "3",
+     "required_age": "3",
+     "banned": "0",
+     "use_age_gate": "0",
+     "descriptors": "Interaksi Daring"
+    }
+   }
+  }
+ }
+}

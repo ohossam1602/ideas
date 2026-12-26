@@ -1,0 +1,10 @@
+<<<OLD
+The gloves are the only part of the body that is always in view, so they are the best place for cheap, visible decoration
+===NEW
+With a lance fitted the gloves are the one part of yourself you see while working, so they are a good place for cheap, visible decoration
+>>>
+<<<OLD
+pink sauce runs down the walls, waffle ceiling, glass counter
+===NEW
+pink sauce runs down the walls, pink-and-white striped ceiling, glass counter
+>>>

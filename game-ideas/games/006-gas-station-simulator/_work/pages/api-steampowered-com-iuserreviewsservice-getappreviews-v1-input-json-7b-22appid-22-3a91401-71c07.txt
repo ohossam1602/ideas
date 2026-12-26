@@ -1,0 +1,44 @@
+ADDRESS: https://api.steampowered.com/IUserReviewsService/GetAppReviews/v1/?input_json=%7B%22appid%22%3A914010%2C%22filter%22%3A0%2C%22languages%22%3A%5B%22all%22%5D%2C%22day_range%22%3A0%2C%22review_type%22%3A0%2C%22purchase_type%22%3A1%2C%22num_per_page%22%3A1%2C%22cursor%22%3A%22%2A%22%7D
+READ ON: 2026-12-25
+
+{
+ "response": {
+  "query_summary": {
+   "num_reviews": 1,
+   "review_score": 8,
+   "review_score_desc": "Very Positive",
+   "total_positive": 2278,
+   "total_negative": 518,
+   "total_reviews": 2796
+  },
+  "reviews": [
+   {
+    "recommendationid": "112277269",
+    "author": {
+     "num_reviews": 10,
+     "playtime_forever": 311,
+     "playtime_last_two_weeks": 0,
+     "playtime_at_review": 311,
+     "last_played": 1647412699
+    },
+    "language": "english",
+    "review": "At first I found the game relaxing but  it kept frustrating me because of basic things. I wanted to like the game, but the whole thing plays like the demo.  Just basic clean-up and renovations that can be totally nonsensical.  Part of the goal of each station is to renovate the level's rooms.  I passed the last bathroom check by placing 16 sinks wherever I wanted.  No, the bathroom didn't need  any toilets or paper towel dispensers to pass as a real bathroom.  Just good old fashioned sinks everywhere.  No mirrors though, they don't have that in the game.  Oh, but the bathroom needs 6 decorations?  It's a good thing there's a Christmas update, I can put Santa cookies on the bathroom sinks.\n\nI now get why people like Trucker Simulator 5000 or Hunter In The Woods 2042, I just wish I had a game where I could clean up a train station and not be sad.  The game does have some fun details and easter eggs that made me laugh, it just wasn't enough to make me keep playing (Full disclosure I had to stop after 4th train station, just couldn't do it). They did try! And I genuinely enjoyed crashing my model train!  Graphics wouldn't have been an issue but the game-play made me stop.  A great shame it was too repetitive.  I really hope we'll get a good one with Train Station Renovation 2.  If there's a sequel I hope to be one of the first to recommend the game.\n\nLike I said, I really wanted to like the game.  I'll finish it bits and pieces.  If there's some amazing revelation by playing the game then I'll delete this whole review.  I never even review unless I'm extremely impressed or upset.  Golly Gee Whiz I wanted to like this game.  Does Steam still censor curse words?  Fuck.  Ass  Damn.  Bunghole.",
+    "timestamp_created": 1647414919,
+    "timestamp_updated": 1647414919,
+    "voted_up": false,
+    "votes_up": 43,
+    "votes_funny": 16,
+    "weighted_vote_score": 0.8051697611808777,
+    "comment_count": 1,
+    "steam_purchase": false,
+    "received_for_free": false,
+    "written_during_early_access": false,
+    "primarily_steam_deck": false,
+    "refunded": false
+   }
+  ],
+  "cursor": "AoMFQFT5YeAAAAAFP+nD8+AAAAB18aasAw==",
+  "day_range_used": 0,
+  "total_matching": 2796
+ }
+}

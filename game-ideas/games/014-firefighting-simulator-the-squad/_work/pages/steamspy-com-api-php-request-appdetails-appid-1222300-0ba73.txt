@@ -1,0 +1,46 @@
+ADDRESS: https://steamspy.com/api.php?request=appdetails&appid=1222300
+READ ON: 2026-12-25
+
+{
+ "appid": 1222300,
+ "name": "Into The Flames",
+ "developer": "Fully Involved Game Studios",
+ "publisher": "PlayWay S.A.",
+ "score_rank": 62,
+ "positive": 1263,
+ "negative": 310,
+ "userscore": 80,
+ "owners": "50,000 .. 100,000",
+ "average_forever": 142,
+ "average_2weeks": 0,
+ "median_forever": 143,
+ "median_2weeks": 0,
+ "price": "999",
+ "initialprice": "999",
+ "discount": "0",
+ "ccu": 5,
+ "languages": "English, French, Italian, German, Spanish - Spain, Polish, Portuguese - Brazil, Russian, Simplified Chinese, Thai, Turkish",
+ "genre": "Action, Casual, Indie, Simulation",
+ "tags": {
+  "Simulation": 256,
+  "Action": 240,
+  "Casual": 234,
+  "Multiplayer": 232,
+  "Indie": 226,
+  "Third Person": 219,
+  "Sandbox": 218,
+  "Early Access": 210,
+  "Third-Person Shooter": 209,
+  "FPS": 207,
+  "Immersive Sim": 204,
+  "First-Person": 200,
+  "Driving": 192,
+  "Education": 178,
+  "Family Friendly": 164,
+  "Modern": 163,
+  "Open World": 157,
+  "PvE": 143,
+  "Tutorial": 126,
+  "Co-op": 124
+ }
+}

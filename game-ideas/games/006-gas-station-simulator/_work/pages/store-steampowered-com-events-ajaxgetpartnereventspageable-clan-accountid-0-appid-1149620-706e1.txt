@@ -1,0 +1,70 @@
+ADDRESS: https://store.steampowered.com/events/ajaxgetpartnereventspageable/?clan_accountid=0&appid=1149620&offset=321&count=1&l=english
+READ ON: 2026-12-25
+
+{
+ "events": [
+  {
+   "gid": "2860339179238145209",
+   "clan_steamid": "103582791465284088",
+   "event_name": "Update #2",
+   "event_type": 28,
+   "appid": 1149620,
+   "server_address": null,
+   "server_password": null,
+   "rtime32_start_time": 1632556980,
+   "rtime32_end_time": 1632560160,
+   "comment_count": 0,
+   "creator_steamid": "0",
+   "last_update_steamid": "0",
+   "event_notes": "see announcement body",
+   "jsondata": "{\"localized_subtitle\":[\"The second update\\/patch for the game is here. More bug fixes and improvements!\",null,null,null,null,null,\"\\u8fd9\\u91cc\\u662f\\u6e38\\u620f\\u7684\\u7b2c\\u4e8c\\u4e2a\\u66f4\\u65b0\\u5185\\u5bb9\\uff0c\\u5305\\u542b\\u4e00\\u5927\\u5768\\u4fee\\u590d\\u548c\\u4f53\\u9a8c\\u6539\\u8fdb\\u3002\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_summary\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_title_image\":[\"a407d996693a219d9026e6d44dd1ac311ce4cb51.jpg\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_capsule_image\":[\"64e0273b1172f0a3e361f6068428d536fe8dc998.jpg\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_spotlight_image\":[\"ba269b9ec9f93703ece19ec1751926be711d4970.jpg\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"bSaleEnabled\":false,\"sale_show_creator\":false,\"sale_sections\":[],\"sale_browsemore_text\":\"\",\"sale_browsemore_url\":\"\",\"sale_browsemore_color\":\"\",\"sale_browsemore_bgcolor\":\"\",\"localized_sale_header\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_overlay\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_product_banner\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_product_mobile_banner\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"sale_font\":\"\",\"sale_background_color\":\"\",\"sale_header_offset\":150,\"referenced_appids\":[],\"bBroadcastEnabled\":false,\"broadcastChatSetting\":\"hide\",\"default_broadcast_title\":\"#Broadcast_default_title_dev\",\"localized_broadcast_title\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_broadcast_left_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_broadcast_right_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"broadcast_whitelist\":[],\"bScheduleEnabled\":false,\"scheduleEntries\":[],\"library_spotlight_text\":true,\"library_spotlight\":true}",
+   "announcement_body": {
+    "gid": "2860339179238145210",
+    "clanid": "35762680",
+    "posterid": "0",
+    "headline": "Update #2",
+    "posttime": 1632557036,
+    "updatetime": 1632583171,
+    "body": "[img]{STEAM_CLAN_IMAGE}/35762680/64e0273b1172f0a3e361f6068428d536fe8dc998.jpg[/img]\n[h1]Game Update #2[/h1]\n\nThis is the second update in a series of updates we are working in ordern to improve the game.\nThe next update is already being work on, but we would rather do smaller, more frequent updates than have you wait for weeks on a large one.\n\n\n[h3]Stability & Performance[/h3]\n- Fixed crashes related to DetachFromActor in Cash Register and Fueling mini-games.\n- Ultra Dynamic Sky should no longer update as often which increases performance.\n- FPS Lock is now set to 60 FPS by default. The setting will reset any current settings and activate on first run of the game after the update.\n- Early game dust particles were removed inside the station at Station Level 4+ as part of the upgrade (minor optimization).\n- NPC's were optimized a bit and should now take less resources, resulting in a performance increase.\n- Various performance improvements for level 4 and level 5 gas stations.\n\n[h3]Employees[/h3]\n- Employees can now jog to get around faster if they have to cover a longer distance.\n- Employees should not get stuck in warehouse anymore. They will still go there for now, but they should be able to open doors and not get stuck. In the future will will prevent them from going to warehouse completely.\n\n[h3]Gameplay[/h3]\n- All walls and roofs should again be paintable.\n- You should now be able to quit the Cash Register mini-game at any time with [F].\n- Sandstorms should now correctly spawn sand piles again.\n- If you hold a product in hand and put it on a shelf, it should no longer open the product placement menu.\n- Workshop mini-games should now show a 'key legend' displayed on the side. These might not be  localized yet.\n- Items should now overlap less during the Cash Register mini-game. We also changed the scale of some items (newspapers, chips bags, etc.). Both these measures should result in making them less likely to go to the moon randomly.\n- Dennis should again make more sounds to make him more easily noticeable.\n- Calling the UFO using the Big Red Button when fuel truck arrives should no longer make the fuel from the fuel truck disappear. There will still be two trucks, of which one is empty, but that is a visual glitch to be fixed in an upcoming patch.\n- You should now be able to toggle Sandstorms, Dennis Stealing from Warehouse and Party Bus from the Gameplay Options menu to turn them off if you don't like any of them.\n\n[h3]Visuals[/h3]\n- 87 Resolution Scale issue has been resolved and resolution scale should now save properly.\n- You should no longer see NPC overhead widgets when driving the digger or RC car.\n- The animations for no products founds on shelf has been tweaked.\n\n[h3]Save Game[/h3]\n- Quicksave (F5) and Quickload (F9) have been added. These keys can't be currently remapped, but that will come in the next update.\n- Autosaves now scale up to 5. The newest auto-save will now correctly overwrite the oldest auto-save if 5 auto-saves are already present.\n- There should no longer be sparks on the cables after loading a saved game.\n\n[h3]Achievements[/h3]\n- We made a lot of fixes to achievements. We also tried as often as possible to have achievements be triggered retroactively. We continue to work on achievements not triggering, but we figured we add at least some fixes to update rather than to wait for all of them. Please give it another try.\n\n[h3]Languages[/h3]\n- Translations fixes and added some of the missing translations in various languges.\n- Employee UI in non-english languages should look nicer now.\n\n[h3]Other[/h3] \n- Added Reset Character button to the in-game menu. When your character gets stuck somewhere, use it to free yourself.\n- Steam Cloud Saving is now available.\n- Minor fixes to various UI elements.\n\n\nMore to come in Update #3, especially reworks to [b]dirtiness[/b] and[b] improvements to employees.[/b]\n",
+    "commentcount": 226,
+    "tags": [
+     "mod_reviewed",
+     "ModAct_487888941_1632558805_0",
+     "ModAct_848946987_1632585111_4"
+    ],
+    "language": 0,
+    "hidden": 0,
+    "forum_topic_id": "2953788788208091112",
+    "event_gid": "2860339179238145209",
+    "voteupcount": 1916,
+    "votedowncount": 22,
+    "ban_check_result": 0,
+    "banned": 0
+   },
+   "published": 1,
+   "hidden": 0,
+   "rtime32_visibility_start": 1632556980,
+   "rtime32_visibility_end": 0,
+   "broadcaster_accountid": 0,
+   "follower_count": 0,
+   "ignore_count": 0,
+   "forum_topic_id": "2953788788208091112",
+   "rtime32_last_modified": 1774255199,
+   "news_post_gid": "0",
+   "rtime_mod_reviewed": 1632585112,
+   "featured_app_tagid": 0,
+   "referenced_appids": [],
+   "build_id": 0,
+   "build_branch": "",
+   "unlisted": 0,
+   "rtime_created": 0,
+   "votes_up": 1916,
+   "votes_down": 22,
+   "comment_type": "ForumTopic",
+   "gidfeature": "1628537372818270260",
+   "gidfeature2": "2953788788208091112",
+   "clan_steamid_original": "103582791465284088"
+  }
+ ],
+ "success": 1
+}

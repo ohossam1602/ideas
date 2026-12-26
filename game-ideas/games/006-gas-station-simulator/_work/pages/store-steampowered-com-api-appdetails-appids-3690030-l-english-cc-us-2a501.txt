@@ -1,0 +1,453 @@
+ADDRESS: https://store.steampowered.com/api/appdetails?appids=3690030&l=english&cc=us
+READ ON: 2026-12-25
+
+{
+ "3690030": {
+  "success": true,
+  "data": {
+   "type": "game",
+   "name": "The Last Gas Station",
+   "steam_appid": 3690030,
+   "required_age": 0,
+   "is_free": false,
+   "controller_support": "full",
+   "dlc": [
+    5374070,
+    5124460,
+    4580230
+   ],
+   "detailed_description": "<h1>Roadmap</h1><p><p class=\"bb_paragraph\" >We are continuing to actively work on the game - patches and updates will keep improving The Last Gas Station. Thanks to you, this cozy little shop is becoming even better! </p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3690030/extras/e3a675d2e2d3eae7da6ad081066d8b8f.avif?t=1796794744\" data-big-src=https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3690030/extras_big/e3a675d2e2d3eae7da6ad081066d8b8f.avif?t=1796794744 width=1560 height=878 /></span></p><p class=\"bb_paragraph\" ></p></p><br><h1>About the Game</h1><p class=\"bb_paragraph\" >You are the new owner of an old gas station and a cozy little store next to it. The previous owner disappeared under mysterious circumstances, and now it is your turn to maintain order here.</p><p class=\"bb_paragraph\" >Grow your business: clear out the trash, organize the space, set up trade, order goods, set prices, work the cash register and monitor the fuel levels. Turn the old ruin into a beacon for travelers stuck in time!</p><p class=\"bb_paragraph\" >But no matter what happens, do not go out at night unless you want to share the fate of the previous owner.</p><h2 class=\"bb_tag\" >MODERNIZE THE GAS STATION</h2><p class=\"bb_paragraph\" >Get rid of the old equipment and order new things. Expand the list of services provided: install a tire pumping machine and outfit an area for oil changes and maintenance. Arrange gasoline supplies and customize your neon sign so the station will be noticed even on the darkest of nights.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3690030/extras/b08a45a57ccc3014744b6fef68018a97.poster.avif?t=1796794744\" width=1170 height=464 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3690030/extras/b08a45a57ccc3014744b6fef68018a97.webm?t=1796794744\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3690030/extras/b08a45a57ccc3014744b6fef68018a97.mp4?t=1796794744\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" >SET UP YOUR STORE</h2><p class=\"bb_paragraph\" >Fix up your gas station store and turn it into a stable source of income. Buy shelves, fridges and equipment, improve the retail space and customize it to fit your style. Expand the building, increase the range of products and optimize the layout to serve more customers and earn money faster.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3690030/extras/af806d9aff9a917cdb78f661a30c880c.poster.avif?t=1796794744\" width=1170 height=464 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3690030/extras/af806d9aff9a917cdb78f661a30c880c.webm?t=1796794744\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3690030/extras/af806d9aff9a917cdb78f661a30c880c.mp4?t=1796794744\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" >ESTABLISH TRADE AND SERVE CUSTOMERS</h2><p class=\"bb_paragraph\" >Stock shelves and fridges with snacks, drinks and dozens of useful road trip items and car supplies. Set your prices and make profit to buy new upgrades. Don't forget to serve customers at the checkout on time- let happy clients spread the word that the old gas station is back in business.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3690030/extras/14d39c0c15443d5b96ac69da0b271317.poster.avif?t=1796794744\" width=1170 height=464 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3690030/extras/14d39c0c15443d5b96ac69da0b271317.webm?t=1796794744\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3690030/extras/14d39c0c15443d5b96ac69da0b271317.mp4?t=1796794744\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" >DO NOT GO OUT AT NIGHT</h2><p class=\"bb_paragraph\" >They say it's best not to go out here at night. The previous owner didn't listen... and no one has seen him since.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3690030/extras/8f34fc51aa36903aa18afd0c909f5f79.poster.avif?t=1796794744\" width=1170 height=464 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3690030/extras/8f34fc51aa36903aa18afd0c909f5f79.webm?t=1796794744\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3690030/extras/8f34fc51aa36903aa18afd0c909f5f79.mp4?t=1796794744\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" >RUN THE GAS STATION TOGETHER</h2><p class=\"bb_paragraph\" >Invite a friend, pick your work outfits, and run the gas station together in two-player co-op. Split up the work, serve customers, keep the station running, and grow your business side by side. When night falls, explore the area together and uncover its secrets.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3690030/extras/d732593a50b1abd6b52b8ac2d61d6a85.poster.avif?t=1796794744\" width=1170 height=464 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3690030/extras/d732593a50b1abd6b52b8ac2d61d6a85.webm?t=1796794744\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3690030/extras/d732593a50b1abd6b52b8ac2d61d6a85.mp4?t=1796794744\" type=\"video/mp4\"></video></span></p>",
+   "about_the_game": "<p class=\"bb_paragraph\" >You are the new owner of an old gas station and a cozy little store next to it. The previous owner disappeared under mysterious circumstances, and now it is your turn to maintain order here.</p><p class=\"bb_paragraph\" >Grow your business: clear out the trash, organize the space, set up trade, order goods, set prices, work the cash register and monitor the fuel levels. Turn the old ruin into a beacon for travelers stuck in time!</p><p class=\"bb_paragraph\" >But no matter what happens, do not go out at night unless you want to share the fate of the previous owner.</p><h2 class=\"bb_tag\" >MODERNIZE THE GAS STATION</h2><p class=\"bb_paragraph\" >Get rid of the old equipment and order new things. Expand the list of services provided: install a tire pumping machine and outfit an area for oil changes and maintenance. Arrange gasoline supplies and customize your neon sign so the station will be noticed even on the darkest of nights.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3690030/extras/b08a45a57ccc3014744b6fef68018a97.poster.avif?t=1796794744\" width=1170 height=464 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3690030/extras/b08a45a57ccc3014744b6fef68018a97.webm?t=1796794744\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3690030/extras/b08a45a57ccc3014744b6fef68018a97.mp4?t=1796794744\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" >SET UP YOUR STORE</h2><p class=\"bb_paragraph\" >Fix up your gas station store and turn it into a stable source of income. Buy shelves, fridges and equipment, improve the retail space and customize it to fit your style. Expand the building, increase the range of products and optimize the layout to serve more customers and earn money faster.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3690030/extras/af806d9aff9a917cdb78f661a30c880c.poster.avif?t=1796794744\" width=1170 height=464 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3690030/extras/af806d9aff9a917cdb78f661a30c880c.webm?t=1796794744\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3690030/extras/af806d9aff9a917cdb78f661a30c880c.mp4?t=1796794744\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" >ESTABLISH TRADE AND SERVE CUSTOMERS</h2><p class=\"bb_paragraph\" >Stock shelves and fridges with snacks, drinks and dozens of useful road trip items and car supplies. Set your prices and make profit to buy new upgrades. Don't forget to serve customers at the checkout on time- let happy clients spread the word that the old gas station is back in business.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3690030/extras/14d39c0c15443d5b96ac69da0b271317.poster.avif?t=1796794744\" width=1170 height=464 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3690030/extras/14d39c0c15443d5b96ac69da0b271317.webm?t=1796794744\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3690030/extras/14d39c0c15443d5b96ac69da0b271317.mp4?t=1796794744\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" >DO NOT GO OUT AT NIGHT</h2><p class=\"bb_paragraph\" >They say it's best not to go out here at night. The previous owner didn't listen... and no one has seen him since.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3690030/extras/8f34fc51aa36903aa18afd0c909f5f79.poster.avif?t=1796794744\" width=1170 height=464 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3690030/extras/8f34fc51aa36903aa18afd0c909f5f79.webm?t=1796794744\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3690030/extras/8f34fc51aa36903aa18afd0c909f5f79.mp4?t=1796794744\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" >RUN THE GAS STATION TOGETHER</h2><p class=\"bb_paragraph\" >Invite a friend, pick your work outfits, and run the gas station together in two-player co-op. Split up the work, serve customers, keep the station running, and grow your business side by side. When night falls, explore the area together and uncover its secrets.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3690030/extras/d732593a50b1abd6b52b8ac2d61d6a85.poster.avif?t=1796794744\" width=1170 height=464 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3690030/extras/d732593a50b1abd6b52b8ac2d61d6a85.webm?t=1796794744\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3690030/extras/d732593a50b1abd6b52b8ac2d61d6a85.mp4?t=1796794744\" type=\"video/mp4\"></video></span></p>",
+   "short_description": "In a world where electric cars reign supreme, you are now the owner of an old gas station out in the wilderness. Establish trade, develop your business and uncover the secret of this strange place in the compact gas station simulator.",
+   "supported_languages": "English, French, German, Spanish - Spain, Portuguese - Brazil, Simplified Chinese, Korean, Russian, Japanese, Traditional Chinese",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3690030/8a63f31092685aca91c38a26ca1607b173f6c4be/header.jpg?t=1796794744",
+   "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3690030/5bbe1f84e473100f2a6f6797e259022f8b3c601b/capsule_231x87.jpg?t=1796794744",
+   "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3690030/5bbe1f84e473100f2a6f6797e259022f8b3c601b/capsule_184x69.jpg?t=1796794744",
+   "website": "https://alawar.com/games/the-last-gas-station",
+   "pc_requirements": {
+    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li><strong>OS:</strong> Windows 10 64 bit<br></li><li><strong>Processor:</strong>  Intel® Core™ i5-6402p CPU/AMD Ryzen 5 1600 or higher<br></li><li><strong>Memory:</strong> 8 GB RAM<br></li><li><strong>Graphics:</strong> NVIDIA GeForce GTX 960/AMD Radeon RX550<br></li><li><strong>Storage:</strong> 800 MB available space<br></li><li><strong>Additional Notes:</strong> Stay Hydrated</li></ul>"
+   },
+   "mac_requirements": {
+    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li><strong>OS:</strong> OSX Big Sur 11.7.10 or newer<br></li><li><strong>Processor:</strong> Apple M1<br></li><li><strong>Memory:</strong> 8 GB RAM<br></li><li><strong>Storage:</strong> 800 MB available space</li></ul>"
+   },
+   "linux_requirements": [],
+   "developers": [
+    "Alawar"
+   ],
+   "publishers": [
+    "Alawar"
+   ],
+   "price_overview": {
+    "currency": "USD",
+    "initial": 1399,
+    "final": 559,
+    "discount_percent": 60,
+    "initial_formatted": "$13.99",
+    "final_formatted": "$5.59"
+   },
+   "packages": [
+    1299485
+   ],
+   "package_groups": [
+    {
+     "name": "default",
+     "title": "Buy The Last Gas Station",
+     "description": "",
+     "selection_text": "Select a purchase option",
+     "save_text": "",
+     "display_type": 0,
+     "is_recurring_subscription": "false",
+     "subs": [
+      {
+       "packageid": 1299485,
+       "percent_savings_text": "-60% ",
+       "percent_savings": 0,
+       "option_text": "The Last Gas Station - <span class=\"discount_original_price\">$13.99</span> $5.59",
+       "option_description": "",
+       "can_get_free_license": "0",
+       "is_free_license": false,
+       "price_in_cents_with_discount": 559
+      }
+     ]
+    }
+   ],
+   "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": false
+   },
+   "categories": [
+    {
+     "id": 2,
+     "description": "Single-player"
+    },
+    {
+     "id": 1,
+     "description": "Multi-player"
+    },
+    {
+     "id": 9,
+     "description": "Co-op"
+    },
+    {
+     "id": 38,
+     "description": "Online Co-op"
+    },
+    {
+     "id": 39,
+     "description": "Shared/Split Screen Co-op"
+    },
+    {
+     "id": 24,
+     "description": "Shared/Split Screen"
+    },
+    {
+     "id": 22,
+     "description": "Steam Achievements"
+    },
+    {
+     "id": 28,
+     "description": "Full controller support"
+    },
+    {
+     "id": 29,
+     "description": "Steam Trading Cards"
+    },
+    {
+     "id": 55,
+     "description": "DualShock Controller Support"
+    },
+    {
+     "id": 56,
+     "description": "DualShock Controller Support"
+    },
+    {
+     "id": 57,
+     "description": "DualSense Controller Support"
+    },
+    {
+     "id": 58,
+     "description": "DualSense Controller Support"
+    },
+    {
+     "id": 23,
+     "description": "Steam Cloud"
+    },
+    {
+     "id": 44,
+     "description": "Remote Play Together"
+    },
+    {
+     "id": 62,
+     "description": "Family Sharing"
+    }
+   ],
+   "genres": [
+    {
+     "id": "25",
+     "description": "Adventure"
+    },
+    {
+     "id": "4",
+     "description": "Casual"
+    },
+    {
+     "id": "23",
+     "description": "Indie"
+    },
+    {
+     "id": "28",
+     "description": "Simulation"
+    }
+   ],
+   "screenshots": [
+    {
+     "id": 0,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3690030/af4d350f0372a4d1ab47ae79b6779e5d81891f43/ss_af4d350f0372a4d1ab47ae79b6779e5d81891f43.600x338.jpg?t=1796794744",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3690030/af4d350f0372a4d1ab47ae79b6779e5d81891f43/ss_af4d350f0372a4d1ab47ae79b6779e5d81891f43.1920x1080.jpg?t=1796794744"
+    },
+    {
+     "id": 1,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3690030/9827beadf829f8d91d2a8eed953c5f4c8e1125c1/ss_9827beadf829f8d91d2a8eed953c5f4c8e1125c1.600x338.jpg?t=1796794744",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3690030/9827beadf829f8d91d2a8eed953c5f4c8e1125c1/ss_9827beadf829f8d91d2a8eed953c5f4c8e1125c1.1920x1080.jpg?t=1796794744"
+    },
+    {
+     "id": 2,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3690030/21299e6ca1a5c8a0dcec8ff97b1b3c9d9638cab1/ss_21299e6ca1a5c8a0dcec8ff97b1b3c9d9638cab1.600x338.jpg?t=1796794744",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3690030/21299e6ca1a5c8a0dcec8ff97b1b3c9d9638cab1/ss_21299e6ca1a5c8a0dcec8ff97b1b3c9d9638cab1.1920x1080.jpg?t=1796794744"
+    },
+    {
+     "id": 3,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3690030/1b06c60c388a376ab475b1a24e20b7d20bebc482/ss_1b06c60c388a376ab475b1a24e20b7d20bebc482.600x338.jpg?t=1796794744",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3690030/1b06c60c388a376ab475b1a24e20b7d20bebc482/ss_1b06c60c388a376ab475b1a24e20b7d20bebc482.1920x1080.jpg?t=1796794744"
+    },
+    {
+     "id": 4,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3690030/48bb4225178db253c69f905977ac8d56abeb06bf/ss_48bb4225178db253c69f905977ac8d56abeb06bf.600x338.jpg?t=1796794744",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3690030/48bb4225178db253c69f905977ac8d56abeb06bf/ss_48bb4225178db253c69f905977ac8d56abeb06bf.1920x1080.jpg?t=1796794744"
+    },
+    {
+     "id": 5,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3690030/d6829eb4f74cff75fc36dd87c2852797f849f191/ss_d6829eb4f74cff75fc36dd87c2852797f849f191.600x338.jpg?t=1796794744",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3690030/d6829eb4f74cff75fc36dd87c2852797f849f191/ss_d6829eb4f74cff75fc36dd87c2852797f849f191.1920x1080.jpg?t=1796794744"
+    },
+    {
+     "id": 6,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3690030/43d4afee471071d17a1c8788617ed1c97d6ce990/ss_43d4afee471071d17a1c8788617ed1c97d6ce990.600x338.jpg?t=1796794744",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3690030/43d4afee471071d17a1c8788617ed1c97d6ce990/ss_43d4afee471071d17a1c8788617ed1c97d6ce990.1920x1080.jpg?t=1796794744"
+    },
+    {
+     "id": 7,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3690030/71fc7e33d63c71da2d098e4aee736098b9bab006/ss_71fc7e33d63c71da2d098e4aee736098b9bab006.600x338.jpg?t=1796794744",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3690030/71fc7e33d63c71da2d098e4aee736098b9bab006/ss_71fc7e33d63c71da2d098e4aee736098b9bab006.1920x1080.jpg?t=1796794744"
+    },
+    {
+     "id": 8,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3690030/18421127639c4c931cccff3971a0a9f6fcffef53/ss_18421127639c4c931cccff3971a0a9f6fcffef53.600x338.jpg?t=1796794744",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3690030/18421127639c4c931cccff3971a0a9f6fcffef53/ss_18421127639c4c931cccff3971a0a9f6fcffef53.1920x1080.jpg?t=1796794744"
+    },
+    {
+     "id": 9,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3690030/a851c496ed7780375b60bfc5f1a1c56a37719fc9/ss_a851c496ed7780375b60bfc5f1a1c56a37719fc9.600x338.jpg?t=1796794744",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3690030/a851c496ed7780375b60bfc5f1a1c56a37719fc9/ss_a851c496ed7780375b60bfc5f1a1c56a37719fc9.1920x1080.jpg?t=1796794744"
+    },
+    {
+     "id": 10,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3690030/604d7b20cfa350b8fe2a403929e5b31b2c04d261/ss_604d7b20cfa350b8fe2a403929e5b31b2c04d261.600x338.jpg?t=1796794744",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3690030/604d7b20cfa350b8fe2a403929e5b31b2c04d261/ss_604d7b20cfa350b8fe2a403929e5b31b2c04d261.1920x1080.jpg?t=1796794744"
+    },
+    {
+     "id": 11,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3690030/918f3f73d3e36ee8962747072f19f56af735da51/ss_918f3f73d3e36ee8962747072f19f56af735da51.600x338.jpg?t=1796794744",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3690030/918f3f73d3e36ee8962747072f19f56af735da51/ss_918f3f73d3e36ee8962747072f19f56af735da51.1920x1080.jpg?t=1796794744"
+    },
+    {
+     "id": 12,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3690030/cc454af63877ce29debbc8e60033e4d85aef675d/ss_cc454af63877ce29debbc8e60033e4d85aef675d.600x338.jpg?t=1796794744",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3690030/cc454af63877ce29debbc8e60033e4d85aef675d/ss_cc454af63877ce29debbc8e60033e4d85aef675d.1920x1080.jpg?t=1796794744"
+    },
+    {
+     "id": 13,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3690030/961ba121ef85b2b7286020788fcda9a701657569/ss_961ba121ef85b2b7286020788fcda9a701657569.600x338.jpg?t=1796794744",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3690030/961ba121ef85b2b7286020788fcda9a701657569/ss_961ba121ef85b2b7286020788fcda9a701657569.1920x1080.jpg?t=1796794744"
+    },
+    {
+     "id": 14,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3690030/7469b5bdff0e2e8603552bc3c715aac3a6e025f5/ss_7469b5bdff0e2e8603552bc3c715aac3a6e025f5.600x338.jpg?t=1796794744",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3690030/7469b5bdff0e2e8603552bc3c715aac3a6e025f5/ss_7469b5bdff0e2e8603552bc3c715aac3a6e025f5.1920x1080.jpg?t=1796794744"
+    },
+    {
+     "id": 15,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3690030/5676696c6fef277a3fdbf7067d34333379e38b37/ss_5676696c6fef277a3fdbf7067d34333379e38b37.600x338.jpg?t=1796794744",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3690030/5676696c6fef277a3fdbf7067d34333379e38b37/ss_5676696c6fef277a3fdbf7067d34333379e38b37.1920x1080.jpg?t=1796794744"
+    },
+    {
+     "id": 16,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3690030/b288716da58de7c22c25a285dfcb9a88506fba9f/ss_b288716da58de7c22c25a285dfcb9a88506fba9f.600x338.jpg?t=1796794744",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3690030/b288716da58de7c22c25a285dfcb9a88506fba9f/ss_b288716da58de7c22c25a285dfcb9a88506fba9f.1920x1080.jpg?t=1796794744"
+    },
+    {
+     "id": 17,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3690030/277c7f9f2a57ea0977df0c523c39de60e5b874f2/ss_277c7f9f2a57ea0977df0c523c39de60e5b874f2.600x338.jpg?t=1796794744",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3690030/277c7f9f2a57ea0977df0c523c39de60e5b874f2/ss_277c7f9f2a57ea0977df0c523c39de60e5b874f2.1920x1080.jpg?t=1796794744"
+    },
+    {
+     "id": 18,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3690030/e0cc196fd9dd12aae27f75f947698e639d37e569/ss_e0cc196fd9dd12aae27f75f947698e639d37e569.600x338.jpg?t=1796794744",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3690030/e0cc196fd9dd12aae27f75f947698e639d37e569/ss_e0cc196fd9dd12aae27f75f947698e639d37e569.1920x1080.jpg?t=1796794744"
+    },
+    {
+     "id": 19,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3690030/ecd79646fbb0f88589338227a91ca8cecf02a1d3/ss_ecd79646fbb0f88589338227a91ca8cecf02a1d3.600x338.jpg?t=1796794744",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3690030/ecd79646fbb0f88589338227a91ca8cecf02a1d3/ss_ecd79646fbb0f88589338227a91ca8cecf02a1d3.1920x1080.jpg?t=1796794744"
+    },
+    {
+     "id": 20,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3690030/98393bca34ac2a203e2269e5a387ca83b9418c89/ss_98393bca34ac2a203e2269e5a387ca83b9418c89.600x338.jpg?t=1796794744",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3690030/98393bca34ac2a203e2269e5a387ca83b9418c89/ss_98393bca34ac2a203e2269e5a387ca83b9418c89.1920x1080.jpg?t=1796794744"
+    },
+    {
+     "id": 21,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3690030/12bee9f275faf1a7f5985403006ad96742f4ba3b/ss_12bee9f275faf1a7f5985403006ad96742f4ba3b.600x338.jpg?t=1796794744",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3690030/12bee9f275faf1a7f5985403006ad96742f4ba3b/ss_12bee9f275faf1a7f5985403006ad96742f4ba3b.1920x1080.jpg?t=1796794744"
+    },
+    {
+     "id": 22,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3690030/b1e247007db9606e187cec37f87fc036bb1f8358/ss_b1e247007db9606e187cec37f87fc036bb1f8358.600x338.jpg?t=1796794744",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3690030/b1e247007db9606e187cec37f87fc036bb1f8358/ss_b1e247007db9606e187cec37f87fc036bb1f8358.1920x1080.jpg?t=1796794744"
+    },
+    {
+     "id": 23,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3690030/293b26a524633411b65ef23f27914e02932ff58d/ss_293b26a524633411b65ef23f27914e02932ff58d.600x338.jpg?t=1796794744",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3690030/293b26a524633411b65ef23f27914e02932ff58d/ss_293b26a524633411b65ef23f27914e02932ff58d.1920x1080.jpg?t=1796794744"
+    }
+   ],
+   "movies": [
+    {
+     "id": 257325505,
+     "name": "Launch Trailer",
+     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257325505/009194c3befd43a1da8295a3ff827d29ac19d134/movie_600x337.jpg?t=1777381135",
+     "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/3690030/1781555256/3e385dd5f00219456008fa5ba2d5f4f89f8c37a1/1777012127/dash_av1.mpd?t=1777381135",
+     "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/3690030/1781555256/3e385dd5f00219456008fa5ba2d5f4f89f8c37a1/1777012127/dash_h264.mpd?t=1777381135",
+     "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/3690030/1781555256/3e385dd5f00219456008fa5ba2d5f4f89f8c37a1/1777012127/hls_264_master.m3u8?t=1777381135",
+     "highlight": true
+    },
+    {
+     "id": 257425669,
+     "name": "Co-op Mode Trailer",
+     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257425669/6441a6a3a72a856ef7f9299d4f17854161d58334/movie_600x337.jpg?t=1789476270",
+     "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/3690030/64354855/63c9c0aa5acf7b5bbd00751e650651e4b425d101/1789474910/dash_av1.mpd?t=1789476270",
+     "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/3690030/64354855/63c9c0aa5acf7b5bbd00751e650651e4b425d101/1789474910/dash_h264.mpd?t=1789476270",
+     "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/3690030/64354855/63c9c0aa5acf7b5bbd00751e650651e4b425d101/1789474910/hls_264_master.m3u8?t=1789476270",
+     "highlight": true
+    },
+    {
+     "id": 257392916,
+     "name": "Car Update Trailer",
+     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257392916/d3b04f13f876d80b60098431f7ef1819c82b742c/movie_600x337.jpg?t=1786012705",
+     "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/3690030/1957373591/20cbadc5a6bf14f13ede8c41564754e95da88652/1786012364/dash_av1.mpd?t=1786012705",
+     "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/3690030/1957373591/20cbadc5a6bf14f13ede8c41564754e95da88652/1786012364/dash_h264.mpd?t=1786012705",
+     "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/3690030/1957373591/20cbadc5a6bf14f13ede8c41564754e95da88652/1786012364/hls_264_master.m3u8?t=1786012705",
+     "highlight": false
+    },
+    {
+     "id": 257365315,
+     "name": "Fishing Update Trailer",
+     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257365315/941035d02466a1b16faa6d8bbbe1a9b4c0cea1e6/movie_600x337.jpg?t=1782376638",
+     "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/3690030/449237233/3f3e9fa6d21fcaa095be7477efaccc6ad68e04b5/1782376010/dash_av1.mpd?t=1782376638",
+     "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/3690030/449237233/3f3e9fa6d21fcaa095be7477efaccc6ad68e04b5/1782376010/dash_h264.mpd?t=1782376638",
+     "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/3690030/449237233/3f3e9fa6d21fcaa095be7477efaccc6ad68e04b5/1782376010/hls_264_master.m3u8?t=1782376638",
+     "highlight": false
+    }
+   ],
+   "recommendations": {
+    "total": 2270
+   },
+   "achievements": {
+    "total": 93,
+    "highlighted": [
+     {
+      "icon": "7b1f93dc8b614f200fb989663a399a7d46bfbb22.jpg",
+      "localized_name": "Woodrow",
+      "archived": 0,
+      "hidden": 0,
+      "name": "Woodrow",
+      "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3690030/7b1f93dc8b614f200fb989663a399a7d46bfbb22.jpg"
+     },
+     {
+      "icon": "42a800bd0a175ff76ea9bc66b2ae79ae24b44aa4.jpg",
+      "localized_name": "Willy",
+      "archived": 0,
+      "hidden": 0,
+      "name": "Willy",
+      "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3690030/42a800bd0a175ff76ea9bc66b2ae79ae24b44aa4.jpg"
+     },
+     {
+      "icon": "9df7cf7985164b85c61e4720f8e793e9d3ee9062.jpg",
+      "localized_name": "Walter",
+      "archived": 0,
+      "hidden": 0,
+      "name": "Walter",
+      "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3690030/9df7cf7985164b85c61e4720f8e793e9d3ee9062.jpg"
+     },
+     {
+      "icon": "b76725c3531cec935525246fd1bf009f8e538079.jpg",
+      "localized_name": "Rookie Attendant",
+      "archived": 0,
+      "hidden": 0,
+      "name": "Rookie Attendant",
+      "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3690030/b76725c3531cec935525246fd1bf009f8e538079.jpg"
+     },
+     {
+      "icon": "029f1f161c94a4714bed1f9a19c671e7505f9720.jpg",
+      "localized_name": "Pump Specialist",
+      "archived": 0,
+      "hidden": 0,
+      "name": "Pump Specialist",
+      "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3690030/029f1f161c94a4714bed1f9a19c671e7505f9720.jpg"
+     },
+     {
+      "icon": "05c968d553636e6c242f7bc87e2cb929d68ec013.jpg",
+      "localized_name": "Gas Pump Queen",
+      "archived": 0,
+      "hidden": 0,
+      "name": "Gas Pump Queen",
+      "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3690030/05c968d553636e6c242f7bc87e2cb929d68ec013.jpg"
+     },
+     {
+      "icon": "ff44c87d1ad9b60fea73feb4015654c5d01ce176.jpg",
+      "localized_name": "Tanker Truck",
+      "archived": 0,
+      "hidden": 0,
+      "name": "Tanker Truck",
+      "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3690030/ff44c87d1ad9b60fea73feb4015654c5d01ce176.jpg"
+     },
+     {
+      "icon": "e05221a13dba7e430d6c4e29da7682aa32d6a568.jpg",
+      "localized_name": "Supertanker",
+      "archived": 0,
+      "hidden": 0,
+      "name": "Supertanker",
+      "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3690030/e05221a13dba7e430d6c4e29da7682aa32d6a568.jpg"
+     },
+     {
+      "icon": "003f76b9be602af90c3391164f50e976a2275cc1.jpg",
+      "localized_name": "Trainee",
+      "archived": 0,
+      "hidden": 0,
+      "name": "Trainee",
+      "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3690030/003f76b9be602af90c3391164f50e976a2275cc1.jpg"
+     },
+     {
+      "icon": "d83842f410951b25ff578feddf52c1afc4d53de3.jpg",
+      "localized_name": "Cashier of the Year",
+      "archived": 0,
+      "hidden": 0,
+      "name": "Cashier of the Year",
+      "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3690030/d83842f410951b25ff578feddf52c1afc4d53de3.jpg"
+     }
+    ]
+   },
+   "release_date": {
+    "coming_soon": false,
+    "date": "Apr 28, 2026"
+   },
+   "support_info": {
+    "url": "https://support.alawar.com/",
+    "email": "steamsupport@alawar.com"
+   },
+   "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/3690030?t=1796794744",
+   "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3690030/10cbc00a70142325e853ca396ea88f28af7c2e61/page_bg_raw.jpg?t=1796794744",
+   "content_descriptors": {
+    "ids": [],
+    "notes": null
+   },
+   "ratings": {
+    "dejus": {
+     "rating_generated": "1",
+     "rating": "l",
+     "required_age": "0",
+     "banned": "0",
+     "use_age_gate": "0",
+     "descriptors": ""
+    },
+    "steam_germany": {
+     "rating_generated": "1",
+     "rating": "0",
+     "required_age": "0",
+     "banned": "0",
+     "use_age_gate": "0",
+     "descriptors": ""
+    },
+    "igrs": {
+     "rating_generated": "1",
+     "rating": "3",
+     "required_age": "0",
+     "banned": "0",
+     "use_age_gate": "0",
+     "descriptors": ""
+    }
+   }
+  }
+ }
+}

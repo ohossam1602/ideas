@@ -1,0 +1,63 @@
+ADDRESS: https://store.steampowered.com/api/storesearch/?term=garbage+simulator&l=english&cc=US
+READ ON: 2026-12-25
+
+{
+ "total": 3,
+ "items": [
+  {
+   "type": "app",
+   "name": "Not Another Garbage Simulator",
+   "id": 5372700,
+   "price": {
+    "currency": "USD",
+    "initial": 1299,
+    "final": 1039
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5372700/8cecec61c846898a1e94abee64f290c72f4cf24b/capsule_231x87.jpg?t=1797725484",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  },
+  {
+   "type": "app",
+   "name": "Garbage Truck Simulator",
+   "id": 2241020,
+   "price": {
+    "currency": "USD",
+    "initial": 499,
+    "final": 499
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2241020/capsule_231x87.jpg?t=1728329766",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Garbage Truck Driving Simulator",
+   "id": 2477070,
+   "price": {
+    "currency": "USD",
+    "initial": 99,
+    "final": 49
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2477070/20b1f73797100eb25f21ff91b0f65f2ab61a03d8/capsule_231x87.jpg?t=1769946109",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": false
+   },
+   "streamingvideo": false
+  }
+ ]
+}

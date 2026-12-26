@@ -1,0 +1,71 @@
+ADDRESS: https://store.steampowered.com/events/ajaxgetpartnereventspageable/?clan_accountid=0&appid=1149620&offset=173&count=1&l=english
+READ ON: 2026-12-25
+
+{
+ "events": [
+  {
+   "gid": "4000953071948034947",
+   "clan_steamid": "103582791465284088",
+   "event_name": "Ease Chunchumanchu's wrath and lead your gas station empire to prosperity🔥",
+   "event_type": 28,
+   "appid": 1149620,
+   "server_address": null,
+   "server_password": null,
+   "rtime32_start_time": 1706551500,
+   "rtime32_end_time": 1706569200,
+   "comment_count": 0,
+   "creator_steamid": "0",
+   "last_update_steamid": "0",
+   "event_notes": "see announcement body",
+   "jsondata": "{\"localized_subtitle\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_summary\":[\"Learn everything you need to know about the Chunchumanchu and how it plays a pivotal role in our upcoming Tidal Wave DLC.\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_title_image\":[\"ed783d0aabae92141a2bf5531cb888a7a65b1f97.jpg\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_capsule_image\":[\"dbdcc5c4463910eb964eda203b5b9e920b2e0202.jpg\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"bSaleEnabled\":false,\"sale_show_creator\":false,\"sale_sections\":[],\"sale_browsemore_text\":\"\",\"sale_browsemore_url\":\"\",\"sale_browsemore_color\":\"\",\"sale_browsemore_bgcolor\":\"\",\"localized_sale_header\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_overlay\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_product_banner\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_product_mobile_banner\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_logo\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"sale_font\":\"\",\"sale_background_color\":\"\",\"sale_header_offset\":530,\"referenced_appids\":[],\"bBroadcastEnabled\":false,\"broadcastChatSetting\":\"hide\",\"default_broadcast_title\":\"#Broadcast_default_title_dev\",\"localized_broadcast_title\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_broadcast_left_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_broadcast_right_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"broadcast_whitelist\":[],\"bScheduleEnabled\":false,\"scheduleEntries\":[],\"library_spotlight\":true}",
+   "announcement_body": {
+    "gid": "4000953071948034948",
+    "clanid": "35762680",
+    "posterid": "0",
+    "headline": "Ease Chunchumanchu's wrath and lead your gas station empire to prosperity🔥",
+    "posttime": 1706551506,
+    "updatetime": 1706604290,
+    "body": "[h1]Hey, Gas Jockeys! ⛽[/h1]\n\nWelcome to another development update related to Gas Station Simulator - Tidal Wave DLC. Previously I’ve talked in-detail about the Mortal Business system which will be one of the most important mechanics in the upcoming DLC. Feel free to [url=https://store.steampowered.com/news/app/1149620/view/3884981746126690760]check it out here[/url] if you’d like to learn more. \n\n[img]{STEAM_CLAN_IMAGE}/35762680/dbdcc5c4463910eb964eda203b5b9e920b2e0202.jpg[/img]\n\nIn today’s devlog I’ll introduce you to the Chunchumanchu God himself. After reading this development update you’ll know exactly what to do if you want to keep the Chunchumanchu’s anger at bay. And trust me – don’t make the god angry, you won’t like him when he is angry. Without further ado, let’s roll! 🔥\n\n[h2]How does the Chunchumanchu work?🌋[/h2]\n\nRunning your gas station on a tropical island is not an easy task. Especially when there is a local god watching over your actions. In Gas Station Simulator - Tidal Wave DLC you want to make sure that Chunchumanchu is constantly happy by providing your services with proper care. \n\nEvery single action that leads to an accident will make the local god angry, resulting in the anger bar filling up (the bar itself will replace popularity, by the way). In addition, if your customers won’t be served with proper care, the anger bar will fill as well. Don’t worry tho’ – you will get a warning every single time from the Chunchumanchu itself as soon as you cross a certain threshold. \n\n[img]{STEAM_CLAN_IMAGE}/35762680/7aa0c9a79bb7a3ed10d15605b3fc59ad32ef3865.jpg[/img]\n\nIf you manage to fulfill the bar 100%, the volcano will erupt causing your customers to run. In addition, if you fail to pay back the loan, a volcano eruption will also take back some of your decorations. Think about it as an unruly biker but much, much bigger. \n\n[img]{STEAM_CLAN_IMAGE}/35762680/56e5dfeeaa4c41c7298a9da26d2ecf4ce4c2ebf8.jpg[/img]\n\nBut every cloud has a silver lining right? It’s the same here. There are ways to please Chunchumanchu if you somehow manage to cross the line a little bit further than you should have. \n\n[img]{STEAM_CLAN_IMAGE}/35762680/d1ab6b0530f1a58420dc4174104d6113ac786bab.jpg[/img]\n\nFor instance, you can collect special coconuts and sacrifice them in the altar which will speed up the recovery process. The further the distance, the better score you will get. By the way – the altar looks amazing, don’t you think? Looks good enough to throw a party - and a good song and dance at the party spot will help keep the god at bay. Finally, every time you make sure a client is happy with the services of your station, the god may nod his head in approval, calming down just a little bit.\n\n[img]{STEAM_CLAN_IMAGE}/35762680/6b7075ab01d4de0b0a3f3312ddc94b88a679eb4b.jpg[/img]\n\n[h2]Section for our friends and other titles 🔥[/h2]\n\nBefore I finish, let me quickly share some exciting news from us and our friends over at Duality Games. So first thing’s first – I just wanted to let you know that we’ve just released a brand-new demo for our other game – Winter Survival. I understand that most of your prefer to spend some casual time while running your own gas station empire, but if some of you fancy more of a challenging gameplay, give Winter Survival a try 👇\n\nhttps://store.steampowered.com/app/1394960/Winter_Survival/\n\nSecond of all, I’m thrilled to announce that we’ve become the publisher of Superstore Simulator. I’m excited to tell you a little bit more about it in the future, but for now head over to the freshly announced Steam page and get as much details as you need. \n\nhttps://store.steampowered.com/app/2466000/Superstore_Simulator/\n\nAnd last but not least, make sure to check Barn Finders as well. From what I’ve heard they’ve been cooking somethin spicy recently, and if you combine that with a special deal that they’re running right now you’ve got the mix that you don’t want to miss.\n\nhttps://store.steampowered.com/app/991170/Barn_Finders/\n\n[h2]Stay up-to-date 📰[/h2]\n\nAnd that’s it for today, fellow jockeys! So, how do you like this development update? What would you like to see next? Maybe there is something that you’d like to change? Don’t hesitate and throw your feedback in the comments below. I’m always here to help you, folks, so the more info I gather from you, the better our communication will be. If you want to stay in the loop of everything Tidal Wave DLC related, consider adding it to your wishlist 🙇Until the next devlog!\n\nhttps://store.steampowered.com/app/2600880/Gas_Station_Simulator__Tidal_Wave_DLC/\n\n[i]~Your humble marketing guy – Sewek[/i]",
+    "commentcount": 16,
+    "tags": [
+     "workshop",
+     "mod_reviewed",
+     "ModAct_1400956464_1706554224_0",
+     "ModAct_487888941_1706609520_4"
+    ],
+    "language": 0,
+    "hidden": 0,
+    "forum_topic_id": "4146194656549478554",
+    "event_gid": "4000953071948034947",
+    "voteupcount": 267,
+    "votedowncount": 20,
+    "ban_check_result": 0,
+    "banned": 0
+   },
+   "published": 1,
+   "hidden": 0,
+   "rtime32_visibility_start": 1706551500,
+   "rtime32_visibility_end": 0,
+   "broadcaster_accountid": 0,
+   "follower_count": 0,
+   "ignore_count": 0,
+   "forum_topic_id": "4146194656549478554",
+   "rtime32_last_modified": 1774255000,
+   "news_post_gid": "0",
+   "rtime_mod_reviewed": 1706609520,
+   "featured_app_tagid": 0,
+   "referenced_appids": [],
+   "build_id": 0,
+   "build_branch": "",
+   "unlisted": 0,
+   "rtime_created": 0,
+   "votes_up": 267,
+   "votes_down": 20,
+   "comment_type": "ForumTopic",
+   "gidfeature": "1628537372818270260",
+   "gidfeature2": "4146194656549478554",
+   "clan_steamid_original": "103582791465284088"
+  }
+ ],
+ "success": 1
+}

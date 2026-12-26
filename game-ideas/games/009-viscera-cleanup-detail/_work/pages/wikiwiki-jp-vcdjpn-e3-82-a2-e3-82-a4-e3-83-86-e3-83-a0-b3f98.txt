@@ -1,0 +1,108 @@
+ADDRESS: https://wikiwiki.jp/vcdjpn/%E3%82%A2%E3%82%A4%E3%83%86%E3%83%A0
+READ ON: 2026-12-25
+
+# アイテム（ツール）一覧 - Viscera Cleanup Detail Wiki*
+
+Viscera Cleanup Detail Wiki*
+
+[ ホーム | 新規 | 編集 | 添付 ]
+
+Menu
+- 新規
+- 編集
+- 添付
+- 一覧
+- 最終更新
+- 差分
+- バックアップ
+- 凍結
+- 複製
+- 名前変更
+- ヘルプ
+
+> アイテム
+
+# アイテム（ツール）一覧
+
+Last-modified: 2023-11-11 (土) 18:45:23
+
+これらのキーワードがハイライトされています：
+
+これらのアイテムや設備、その他は公式情報の翻訳として掲載しています。ソースの無い記述はしないようお願いします。
+- ツール一覧
+- 設備一覧
+- 事務所
+- サプライ自動販売機
+- 予備用
+- コメント
+
+### ツール一覧
+| 画像 | 名前 | 使い方
+| | Sniffer [スニファー] | Sniffer(もしくはMuckGyver)は、三種類のゴミ検出機能があります。 有機廃棄物 - 血液(人間とエイリアン)、内臓(人間エイリアン)、死体(袋も含む)、汚いバケツ 無機廃棄物 - ゴミ箱、残弾、すす、弾痕、汚いバケツ、紙のノート 検出不可 - ベンダー関連アイテム、樽、調剤アイテム、未使用のバケツ、処分ビン、爆弾、電子文書
+| | Laser Welder [レーザー溶接機] | このレーザー溶接機(通称: プラズマ溶接機)は、高エネルギーを使用して 弾痕を修復したりします。弾痕以外にも高エネルギーの溶接機は 樽、人間(エイリアンも含む)など汎ゆる物を圧縮し固形化します。 範囲は6～7メートル(20～25フィート)内で、 ランタンとして短時間使用にも利用出来ます。 注："Company Property（会社の財産）"に該当するため焼却またはトランクで持ち帰るとペナルティを受けます。
+| | Shovel [シャベル] | シャベルは、その名の通りスコップですが土を掘り起こす為ではありません。 初期装備でもありません。シャベルの用途としては PitMonster(ﾋﾟｯﾄﾓﾝｽﾀｰ)という生き物に砂を掛けて埋める道具です。 またダイナマイト(マイニング爆弾)を押す事で摩擦により爆発させる事が出来ます。 砂地を左クリックすると砂をすくい、再度左クリックで砂を置きます。
+| | Broom [ホウキ] | 箒(日本語訳)は、モップより強力な掃除道具です。 小さい物をかき集めたりするのに役立ち、更には物を飛ばす事も。 但し、汚れたホウキを使用すると地面に汚れが反映されますので気をつけて。
+| | Mop [モップ] | 血液(人間やエイリアンなど)や唾液、ススなど言った汚れを拭き取る清掃道具です。 一度に拭き取れる量は決まっており、人間の血は500ml、エイリアンは200ml、 唾液は300mlとされる。 汚れを落とすには「Slosh-O-Matic」というバケツ水生成機を 使用してバケツの水を使えば綺麗になる。 またレベルマップでは、川やトイレ等の綺麗な水でも汚れを落とせる。 尚、汚れている川や下水、トイレの便器の中が汚れている場合は 落すことが出来ない。
+| | Personal Data Assistant (PDA) [(個人データアシスタント)] | 個人データアシスタントは、プレイヤーの詳細や年齢、メモ帳として 利用する事が出来る。 PDAは最大5ページまで参照する事ができ、 それぞれページを参照してプレイヤーがテキストを入力する事が出来ます。 詳細や年齢、メモ帳代わりとして便利です。(v0.60から実装)
+| | Hands [両手] | 説明は不要だと思いますが、 物を取ったり、キー入力する際に使用します。
+
+### 設備一覧
+| | Punchomatic [(パンチング機] | Punchomaticは、Aerospace Sanitation Inc.(宇宙航空衛星社)が 管理するカードスワイプ機器という物です。 この機器はUSBメモリを読み込んだり、素地完了時にタイムスタンプとして利用します。 終了時はいくつかの選択肢があります。選択肢は以下の通りです ・I wish I could do more for my company. Give me some paperwork to fill out for extra marks... [日本語訳: もっと会社に尽くしたい所存です。 更なる評価を頂きたいので書類を記入させてください...] ・I am proud of my performance and certain it will meet with approval... [日本語訳: 誇らしい出来栄えです。きっと認めて頂けるでしょう。 ] ・I don't care. I'm done here and the union's got my back... [日本語訳: もういい。上がらせてもらうし、こっちには組合がついてるんだ...] ・No, I'm not done yet. I was just checking the machine... [日本語訳:まだ完了していません。動作を確認しただけです ] 個人識別装置(USB型)はPDAで確認する事が出来ます。 死亡定義については別途ページを用意してるでご覧ください。
+| | Slosh-O-Matic [SOM(ソム))] | 「Slosh-O-Matic」はバケツ水生成器です。これはトイレ等の新鮮な水から ホースで機器に繋ぎ、汚い水を邪悪な科学の力によって綺麗な水に変換され、 バケツを生成され水をバケツへ排出しています。
+| | Bin dispenser [廃棄ビン] | 「What A Load Disposal Bins(シンプル名として「Bin dispenser」)と呼ばれています。 これはバケツや廃棄物、残弾、あらゆる廃棄物を入れる道具として使われます。
+| | Incinerator [(焼却炉)] | あらゆる物を燃やし尽くす焼却炉です。焼却炉の時間効果は以下の通りです。 <<焼却炉効果>> ・両面ドア開閉時: 25% ・片面ドア開閉状態: 62.5%以上 ・完全開閉: 100% このパーセンテージは1%=10msに相当します。
+| | J-HARM [(通称: ｼﾞｪｰﾊｰﾑ)] | J-HARMとは、届きにくい場所やアクセス出来ない場所へ入る事が出来るリフト機械です。 平坦な場所に設置する必要性があり、絶妙な角度で設置し、 エラーを起こすと空中にジェーハームが飛ぶ瞬間が見られます
+
+### 事務所
+| | Janitor's Trunk [掃除員のトランク] | 掃除員(用務員)のトランクです。これは事務所に転送することが可能で、 パンチングマシーンのスコアには影響しません。 Version0.45で実装されました。 様々なコレクションアイテムを収集したりする事が出来ます。 また道具の転送も可能です。 注意として未掃除のまま回収すると解雇時にリセットされてしまいます。
+| | BitterMan 500 Computer [ビッターPC] | BitterMan 500 Computerは、前に働いていた労働者の参考ファイルを閲覧出来ます。 いくつか権限不足やネットワークの故障により閲覧が出来ないファイルがありますが、 モンスター情報や勤務地のスクショなど様々な記録にアクセスする事が出来ます。 他におまけ要素として「BROOM」「DOOM」などがインストールされており、遊ぶ事が出来ます。
+
+### サプライ自動販売機
+| | "Vendor" "iVend Supply Machine" [販売装置] | その名の通り、販売機器です。アイテムを選択して購入する事が出来ます。 なお、費用は全て宇宙航空衛星社が負担します。 スコアには影響せず、試用期間という名目で設置されています。
+| | Aerospace Sanitation Inc. [宇宙航空衛生社の広告] | [広告内容] With over 50 years of service, Aerospace Sanitation have tackled countless cleanup jobs across the galaxy! No job is too tough, no job is too unusual, no job is too clandestine for Aerospace Sanitation's unique services. We'll cleanup your mess! Premium package now *1,299,999 Vaders!"
+| | Exo-Planetary Liberation Corps [エキソ惑星解放隊] | [広告内容] When there's an invasion, our squad of ultimate badasses will protect you! Out alien blasting, roach slaying, steroid driven army of hardcore Star Troopers will kick ass in your target area. We've got tactical smart missiles, phase-plasma pulse rifles, RPGs, sonic electronic hull-breakers. We got nukes, we got knives, sharp sticks! "Lets kick some alien ass, double time!"
+| | Lantern [ランタン] | 暗い場所を照らしてくれます。' 但し衝撃に弱く破損した場合、周りがすすだらけになります。 持ち上げた際にONになるほか、マウス左ボタン長押しでON/OFF切り替えも可能。
+| | Solar Flare [ソーラーフレア] | フレアは宇宙の星をイオン化し、それをプラズマ高エネルギーとして放射し、 赤い光を出します。 これはランタンと同じで暗い場所を照らしたり、TNTに点火させたり出来ます。 このフレアは最大90秒(1分半)明るい光を放ちます。 マウス左ボタン長押しで着火。 発火している状態で紙くずなどに近づけると燃やせる。
+| | Big John Human Waste Receptacles [トイレの広告] | 水を消費しない悪の科学で発明されたブランド名のトイレ広告です。(循環式) このトイレは一度汚染されると使用する事は出来ません。 [広告内容] When it comes to human waste, we know it inside and out. That's why our Receptacles are second to none! With state of the art keypad control and dual tank flow, the new yet classic Big John look is a true champion. With a wide range of Receptacle sizes, no man or beast is uncatered for, now any state of wealth. Your cheeks deserve a luxury throne!
+| | Spartan Phoenix [スパルタン フェニックス] | スパルタンとは革命ロボットの事で、デュアルマシンガンタレットを搭載したタレットです。 ベンダーから新品のタレットと弾薬を購入する必要性があります。 タレットはレーザーウォール(青い壁)や銃、廃棄ベンに反応し、 所持している者を殺害します。 このタレットは最大50弾を装備する事ができ、 もちろん発砲も50発までとなります。 生き残るためにタレットは最後に設置する事をお勧めします。
+| | First Aid Supplies [応急処置用品] | 各レベルマップで初期配置されているステーションに補充する必要があります。 ベンダーから購入する事が出来ます
+| | Pizza Slicer [ピザスライサ] | 特に意味はありません。 *スコアには影響しません
+| | Plant Seed [種] | ただの人工的に作られた種 *スコアには影響しません Hydroponic Hellにて、StatusがEmptyまたはPartialになっているプランターに植えることが出来る。
+| | Toilet Seat [トイレシート] | 悪の科学で作らえた偉大なトイレシート *スコアには影響しません
+| | Wet Floor Sign [ウェットフロアサイン] | 特に意味はありません。 Evil Scienceでは第二目標として2階にSignsエリアがありますが、スコアには影響しません（Ver.1.05現在）
+
+### 予備用
+| | # [日本語訳] | ####
+| | # [日本語訳] | ####
+
+## コメント
+- 廃棄袋の装置と水バケツの装置から死体がたまに排出されるのは記述しておいた方がいいですか？ -- 2023-11-11 (土) 18:45:23
+- First Aid SuppliesとWet Floor Signがスコアに影響するかについて、EvilScienceで簡単に検証しました。撤収直前のセーブデータ（達成度100%）をロードして救急キットを２個未補充にすると達成度が99%に減少、またその状態でSignをStackinAreaに設置しても達成率は99%のままでした。なお100%時に片付けてもやはり変化せず。ということでFASは影響あり、WFSは無しということのようです、今のところ。 -- 2016-01-19 (火) 09:58:30
+
+## 概要
+
+Viscera Cleanup Detailとは
+初心者ガイド
+動作環境
+よくある質問
+Tips
+マルチプレイ
+アップデート情報
+
+## ゲーム詳細
+
+アイテム
+マップ
+効率的な掃除方法
+実績
+
+## その他
+
+マルチプレイ募集
+運営板
+MenuBar
+
+T.? Y.?
+NOW.? TOTAL.?
+
+レンタルWIKI by WIKIWIKI.jp* / Designed by Olivia / 広告について / 無料レンタル掲示板 zawazawa

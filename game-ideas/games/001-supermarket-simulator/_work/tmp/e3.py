@@ -1,0 +1,15 @@
+E=[
+('01-gameplay.md',"store points; income, goods, wages, rent, bills, profit, balance (`010-day-one-result-page.jpg`) | game saves by itself |",
+ "store points; income, goods, wages, rent, bills, profit, balance (`010-day-one-result-page.jpg`); a tap anywhere skips the counting animation (since 2024-10-04) | game saves by itself |"),
+('01-gameplay.md',"for quick cash. Can be switched off since 2026-08-20.","for quick cash. The offer window runs on a timer (News, 2025-10-10). Can be switched off since 2026-08-20."),
+('01-gameplay.md',"- **The crate** (since 2024-12-21):","- **Product locator** (since 2026-06-04): picking up a box lights up the shelves and racks that already hold that item (News).\n- **The crate** (since 2024-12-21):"),
+('01-gameplay.md',"| Cashier | scans at one till, takes cards and cash | no refilling, no moving between jobs |",
+ "| Cashier | scans at one till, takes cards and cash; if the player packs up the till, he walks to another open one (since 2024-03-29) | no refilling, no other job |"),
+('01-gameplay.md',"| Restocker | brings boxes from pavement to storage, from storage to shelf, merges, throws empties away; switches in `029-restocker-switches.jpg` | orders nothing, sets no price |",
+ "| Restocker | brings boxes from pavement to storage, from storage to shelf, merges, throws empties away, opens car boots to get boxes (since 2026-04-21); switches in `029-restocker-switches.jpg` | orders nothing, sets no price |"),
+('01-gameplay.md',"Conditions: shop level; for cashiers also a number of finished tills (200 to 2,700); for restockers a number of racks.",
+ "Conditions: shop level; for cashiers also a number of finished checkouts (200 to 2,700; since 2024-10-04 cashiers' and self-checkouts' sales both count); for restockers a number of racks; customer helpers are unlocked by use of the self-checkouts (News, 2024-12-25).\n- **Work orders:** since 2026-09-28 the customer helper and the cleaner (janitor) each have switches for what they may do (News)."),
+('01-gameplay.md',"- **Sell** at half price (P762).","- **Sell** at half price (P762).\n- **Light switches** of shop and storage can be moved and put on any wall (since 2025-11-14; News)."),
+('01-gameplay.md',"One at a time (N620).","One at a time (N620). A vehicle can be sold again (the game warns if goods are still in the boot, News 2025-05-01), and buying needs a free parking place (News, 2026-03-06)."),
+('01-gameplay.md',"Since 2024-11-04 the game gives a rescue loan; for some","Since 2024-11-04 the game gives a rescue loan (2,000 $ in one player's account, P957); for some"),
+]

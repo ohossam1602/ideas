@@ -1,0 +1,70 @@
+ADDRESS: https://store.steampowered.com/events/ajaxgetpartnereventspageable/?clan_accountid=0&appid=1149620&offset=105&count=1&l=english
+READ ON: 2026-12-25
+
+{
+ "events": [
+  {
+   "gid": "515201205637480519",
+   "clan_steamid": "103582791465284088",
+   "event_name": "All the ins and outs of Drive-In Cinema DLC 🎥",
+   "event_type": 28,
+   "appid": 1149620,
+   "server_address": null,
+   "server_password": null,
+   "rtime32_start_time": 1738951200,
+   "rtime32_end_time": 1738969200,
+   "comment_count": 0,
+   "creator_steamid": "0",
+   "last_update_steamid": "0",
+   "event_notes": "see announcement body",
+   "jsondata": "{\"localized_subtitle\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_summary\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_title_image\":[\"326de59851d0e1cf65ed36707c9eaa8325ed668f.png\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_capsule_image\":[\"57084698022739233017741beb5e38f1aa9e750f.jpg\",\"a18dbe7d6e7c5546d4c989539e3d9b26b8726469.jpg\",\"dd454eefb82626481330178153637501c2918c72.jpg\",\"975660633ad436e1424e939149366362004bf719.jpg\",null,\"099356f9e81ab5f29361a34918b505585cdd460d.jpg\",null,null,\"5ab97ca573d67866646af93d5630e0971169333f.jpg\",null,null,\"7970dc3a22009aa9a00878a3edd374e33123f677.jpg\",\"41174e548ede299f58fdef282fd0b92470622454.jpg\",null,null,null,null,null,null,null,null,\"cc8f882f0cbc1813f3688889699678335d973cd3.jpg\",null,null,null,null,\"e46274644f49b8d8461bbe953055f82c03236723.jpg\",null,null,null,null],\"bSaleEnabled\":false,\"sale_show_creator\":false,\"sale_sections\":[],\"sale_browsemore_text\":\"\",\"sale_browsemore_url\":\"\",\"sale_browsemore_color\":\"\",\"sale_browsemore_bgcolor\":\"\",\"localized_sale_header\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_overlay\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_product_banner\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_product_mobile_banner\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_logo\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"sale_font\":\"\",\"sale_background_color\":\"\",\"sale_header_offset\":530,\"referenced_appids\":[],\"bBroadcastEnabled\":false,\"broadcastChatSetting\":\"hide\",\"default_broadcast_title\":\"#Broadcast_default_title_dev\",\"localized_broadcast_title\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_broadcast_left_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_broadcast_right_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"broadcast_whitelist\":[],\"bScheduleEnabled\":false,\"scheduleEntries\":[],\"automatically_push_updated_source\":false}",
+   "announcement_body": {
+    "gid": "515201205637480520",
+    "clanid": "35762680",
+    "posterid": "0",
+    "headline": "All the ins and outs of Drive-In Cinema DLC 🎥",
+    "posttime": 1738951253,
+    "updatetime": 1738979133,
+    "body": "[h1]Hey, Gas Jockeys ⛽[/h1]\n\nWelcome to another development update where I’m showing you what we’ve been cooking up for your beloved Gas Station Simulator. I’m so delighted to see that the recent Restocking Shelves Update has met your expectations (for most of you at least). On behalf of the entire DRAGO entertainment team, I’d like to really thank you from the bottom of our hearts for all of the amazing comments that we’ve received. ❤️\n\nNow, on the main topic. I’m fully aware that it’s been a while since our announcement of Gas Station Simulator – Drive-In Cinema DLC. Moreover, we haven’t revealed much information about it so far, apart from releasing the Steam Page. But… Today we’re finally able to share some insights from the Drive-In Cinema DLC. We might even have a little tease regarding the release date, so stick with me till the end of this announcement. For now, let’s grab a favourite drink of yours, cover yourself with a warm blanket to create a cozy atmosphere, and let’s roll 🔥\n\n[img]{STEAM_CLAN_IMAGE}/35762680/57084698022739233017741beb5e38f1aa9e750f.jpg[/img]\n\n[h2]What is Drive-In Cinema DLC? 🤔[/h2]\n\nThe Drive-In Cinema DLC is a brand-new, free of charge addition to the Gas Station Simulator that brings extra revenue streams and possibility of further expansion. Your main goal? Acquiring additional space and setting up a drive-in theater complete with a modern projector and a giant screen. \n\nWhen all is set and one, it’s high time to introduce the cinema to your demanding clientele. Validate tickets, manage sneaky customers trying to get in for free, and invest in further upgrades like a popcorn machine to provide a complete movie-going experience. Grow your renown in order to attract more customers and expand your clientele. All of this coming soon for free! Oh… You may even use the popcorn to throw at Dennis, but more on that in the future announcements. \n\n[img]{STEAM_CLAN_IMAGE}/35762680/f3275fd6de83b241bb93f54ae7bb681a886c373b.jpg[/img]\n\n[h2]Will Drive-In Cinema have its own employees? 🧑‍🏭[/h2]\n\nThe answer is – yes, but actually no. At the beginning the goal of the DLC is to give you complete control over what’s happening in the drive-in cinema. However, as you grow your renown (yes, drive-in cinema will have its own renown) you’ll be able to purchase more upgrades that will automate most of the activities there (well… You still need to use a popcorn machine to fend off Dennis right?). \n\n[img]{STEAM_CLAN_IMAGE}/35762680/47dd0b6b500a14ed9d807e15e2b91af867a90b53.jpg[/img]\n\n[h2]Join us on a live stream next week 💥[/h2]\n\nThat’s right! We’ll be live streaming next Tuesday, 11th of February at 6 p.m CET. We’ll be talking about Drive-In Cinema DLC, answering your most common questions (about consoles and other games that are in development as well), and chilling while playing our beloved Gas Station Simulator. The stream will take place on our official twitch.tv channel, so don’t forget to follow us if you don’t want to miss the stream 👇\n\n[img]{STEAM_CLAN_IMAGE}/35762680/b53a8ddf534229d14f381522c4c1c34b3b5ac21e.jpg[/img]\n\n[h2]Stay up-to-date 📰[/h2] \n\nSo, that’s gonna be it for today’s announcement. Let me know your thoughts in the comment section below. As always, I’m more than happy to hear your feedback regarding projects that we’re working on. You can expect the next announcement coming next week in which I’ll be talking about how the projector, popcorn machine and the Drive-In Cinema renown works. Last but not least, if you want to stay in the loop of everything Gas Station Sim, consider adding Drive-In Cinema to your wishlist.\n\nhttps://store.steampowered.com/app/3014630/Gas_Station_Simulator__DriveIn_Cinema_DLC/?l=polish\n\n[i]P.S. Ever wondered what it’s like to run your own car dealership? Car Dealer Simulator Prologue from our friends at Garage Monkeys lets you step into the world of buying, selling, and negotiating deals! [/i]\n\nhttps://store.steampowered.com/app/3115010/Car_Dealer_Simulator_Prologue__Early_Days/\n",
+    "commentcount": 25,
+    "tags": [
+     "mod_reviewed",
+     "ModAct_1294976491_1738953666_0",
+     "ModAct_1598046824_1738980152_4"
+    ],
+    "language": 0,
+    "hidden": 0,
+    "forum_topic_id": "603021563739044202",
+    "event_gid": "515201205637480519",
+    "voteupcount": 368,
+    "votedowncount": 9,
+    "ban_check_result": 0,
+    "banned": 0
+   },
+   "published": 1,
+   "hidden": 0,
+   "rtime32_visibility_start": 1738951200,
+   "rtime32_visibility_end": 0,
+   "broadcaster_accountid": 0,
+   "follower_count": 0,
+   "ignore_count": 0,
+   "forum_topic_id": "603021563739044202",
+   "rtime32_last_modified": 1776794419,
+   "news_post_gid": "0",
+   "rtime_mod_reviewed": 1738980153,
+   "featured_app_tagid": 0,
+   "referenced_appids": [],
+   "build_id": 0,
+   "build_branch": "",
+   "unlisted": 0,
+   "rtime_created": 0,
+   "votes_up": 368,
+   "votes_down": 9,
+   "comment_type": "ForumTopic",
+   "gidfeature": "1628537372818270260",
+   "gidfeature2": "603021563739044202",
+   "clan_steamid_original": "103582791465284088"
+  }
+ ],
+ "success": 1
+}

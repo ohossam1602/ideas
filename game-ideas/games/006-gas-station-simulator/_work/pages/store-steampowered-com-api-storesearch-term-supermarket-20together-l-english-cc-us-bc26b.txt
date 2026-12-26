@@ -1,0 +1,58 @@
+ADDRESS: https://store.steampowered.com/api/storesearch/?term=Supermarket%20Together&l=english&cc=us
+READ ON: 2026-12-25
+
+{
+ "total": 3,
+ "items": [
+  {
+   "type": "app",
+   "name": "Supermarket Together",
+   "id": 2709570,
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2709570/capsule_231x87.jpg?t=1770930541",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Supermarket Together - The Cool Pack",
+   "id": 3146530,
+   "price": {
+    "currency": "USD",
+    "initial": 499,
+    "final": 499
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3146530/32f2550c25370091f596e173ccd108153f6115d9/capsule_231x87.jpg?t=1743196018",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Supermarket Empire Together",
+   "id": 5095460,
+   "price": {
+    "currency": "USD",
+    "initial": 199,
+    "final": 99
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5095460/a5673d496005adcd53e9e2a2cf1476c967fe28c3/capsule_231x87.jpg?t=1788458297",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  }
+ ]
+}

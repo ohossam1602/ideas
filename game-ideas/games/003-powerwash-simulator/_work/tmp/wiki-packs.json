@@ -1,0 +1,1256 @@
+[
+{
+"pack": "Tomb Raider",
+"name": "Croft Manor",
+"client": "Winston Smith",
+"address": "Croft Manor, England",
+"value": "$400.00",
+"dirt": [
+"Algae",
+"Bird Poo",
+"Dirt Streaks",
+"Grime",
+"Lichen",
+"Rust",
+"Slimey Moss"
+],
+"kinds": 54,
+"parts": 247,
+"top": [
+[
+"Manor Walls",
+19
+],
+[
+"Battlement Decorations",
+14
+],
+[
+"Decorative Window Arches",
+14
+]
+],
+"sum": 400.0,
+"access": "",
+"gnome": "This level's gnome is the cherub variation. The gnome is located on top of the corner between the tall hedge wall and the outer wall."
+},
+{
+"pack": "Tomb Raider",
+"name": "Lara Croft's Obstacle Course and Quad Bike",
+"client": "Lara Croft",
+"address": "Croft Manor, England",
+"value": "$300.00",
+"dirt": [
+"Algae",
+"Flaky Paint",
+"Grime",
+"Lichen",
+"Moss",
+"Mud",
+"Mud Splats",
+"Rust",
+"Sand"
+],
+"kinds": 100,
+"parts": 312,
+"top": [
+[
+"Obstacle Eleven - Box Connectors",
+20
+],
+[
+"Obstacle Twelve - Box Connectors",
+18
+],
+[
+"Obstacle Seven - Boxes",
+14
+]
+],
+"sum": 300.0,
+"access": "",
+"gnome": "This level's gnome is the cherub variation. The gnome is located on the manor's balcony near Obstacle Nine and Obstacle Ten, in front of the potted plant."
+},
+{
+"pack": "Tomb Raider",
+"name": "Lara Croft's Jeep and Motorboat",
+"client": "Lara Croft",
+"address": "Croft Manor, England",
+"value": "$75.00",
+"dirt": [
+"Algae",
+"Barnacle Shells",
+"Dirt Streaks",
+"Grime",
+"Grime Stains",
+"Moss",
+"Mould",
+"Mud",
+"Rust",
+"Sand"
+],
+"kinds": 69,
+"parts": 118,
+"top": [
+[
+"Motorboat - Water Valves",
+6
+],
+[
+"Jeep - Indicators",
+6
+],
+[
+"Jeep - Tyres",
+4
+]
+],
+"sum": 75.0,
+"access": "",
+"gnome": "This level's gnome is the cherub variation. The gnome is located on top of the entrance to the Croft Manor."
+},
+{
+"pack": "Tomb Raider",
+"name": "Croft Manor's Maze",
+"client": "Lara Croft",
+"address": "Croft Manor, England",
+"value": "$112.50",
+"dirt": [
+"Algae",
+"Bird Poo",
+"Grime",
+"Lichen",
+"Mud",
+"Oil",
+"Rust",
+"Slimey Moss",
+"Verdigris"
+],
+"kinds": 48,
+"parts": 78,
+"top": [
+[
+"Green Flower Pergola Posts",
+8
+],
+[
+"Blue Flower Pergola Posts",
+4
+],
+[
+"Maze Center Steps",
+4
+]
+],
+"sum": 112.5,
+"access": "",
+"gnome": "This level's gnome is the golden variation. The gnome is located on top of the Maze Center Pedestal."
+},
+{
+"pack": "Tomb Raider",
+"name": "Croft Manor's Treasure Room",
+"client": "Lara Croft",
+"address": "Croft Manor, England",
+"value": "$300.00",
+"dirt": [
+"Cobwebs",
+"Dirt Streaks",
+"Dust",
+"Grime",
+"Grime Stains",
+"Moss",
+"Mould",
+"Mud Splats",
+"Oil",
+"Rust",
+"Verdigris"
+],
+"kinds": 72,
+"parts": 177,
+"top": [
+[
+"Arched Ceiling Sections",
+16
+],
+[
+"Bookcase Cabinet Doors",
+10
+],
+[
+"Ceiling Arched Beams",
+9
+]
+],
+"sum": 300.0,
+"access": "",
+"gnome": "This level's gnome is the golden variation. The gnome is located inside of the Globe to the right of the Fireplace."
+},
+{
+"pack": "Midgar",
+"name": "Hardy-Daytona & Shinra Hauler",
+"client": "Reeve Tuesti",
+"address": "Shinra Building",
+"value": "$75.00",
+"dirt": [
+"Cobwebs",
+"Dust",
+"Grime",
+"Paint Flakes",
+"Soot",
+"Thick Dust",
+"Thick Grime"
+],
+"kinds": 66,
+"parts": 113,
+"top": [
+[
+"Bike - Ramming Spikes",
+11
+],
+[
+"Bike - Exhaust Pipes",
+4
+],
+[
+"Bike - Ramming Spike Suspensions",
+4
+]
+],
+"sum": 75.0,
+"access": "",
+"gnome": "There are no gnomes in this level."
+},
+{
+"pack": "Midgar",
+"name": "Scorpion Sentinel",
+"client": "Heidegger",
+"address": "Shinra Warehouse",
+"value": "$150.00",
+"dirt": [
+"Battle Damage",
+"Bio Residue",
+"Grime",
+"Mako Residue",
+"Mud",
+"Rust"
+],
+"kinds": 60,
+"parts": 145,
+"top": [
+[
+"Tail Bellows",
+8
+],
+[
+"Tail Casings",
+7
+],
+[
+"Leg Ball Joints",
+6
+]
+],
+"sum": 150.0,
+"access": "",
+"gnome": "There are no gnomes in this level."
+},
+{
+"pack": "Midgar",
+"name": "Seventh Heaven",
+"client": "Tifa Lockhart",
+"address": "Midgar, Sector 7",
+"value": "$350.00",
+"dirt": [
+"Bio Residue",
+"Bubblegum",
+"Chalk",
+"Dirt Streaks",
+"Dried Stains",
+"Dust",
+"Grease",
+"Grime",
+"Hot Sauce",
+"Mould",
+"Mud Splats",
+"Rust"
+],
+"kinds": 122,
+"parts": 276,
+"top": [
+[
+"Wall Beams",
+13
+],
+[
+"Wall Columns",
+13
+],
+[
+"Lower Walls",
+13
+]
+],
+"sum": 350.0,
+"access": "",
+"gnome": "There are no gnomes in this level."
+},
+{
+"pack": "Midgar",
+"name": "Mako Energy Exhibit",
+"client": "Reeve Tuesti",
+"address": "Shinra Building",
+"value": "$225.00",
+"dirt": [
+"Bio Residue",
+"Mako Residue",
+"Soot"
+],
+"kinds": 66,
+"parts": 193,
+"top": [
+[
+"Shinra Building Piping",
+28
+],
+[
+"Base Walls",
+24
+],
+[
+"Base Wall Small Dividers",
+18
+]
+],
+"sum": 225.0,
+"access": "",
+"gnome": "There are no gnomes in this level."
+},
+{
+"pack": "Midgar",
+"name": "Airbuster",
+"client": "Heidegger",
+"address": "Shinra Warehouse",
+"value": "$150.00",
+"dirt": [
+"Battle Damage",
+"Concrete Dust",
+"Mako Residue",
+"Oil",
+"Soot"
+],
+"kinds": 62,
+"parts": 138,
+"top": [
+[
+"Base Side Plates",
+12
+],
+[
+"Fingers",
+8
+],
+[
+"Finger Beam Muzzles",
+8
+]
+],
+"sum": 151.0,
+"access": "",
+"gnome": "There are no gnomes in this level."
+},
+{
+"pack": "SpongeBob",
+"name": "Conch Street",
+"client": "SpongeBob SquarePants",
+"address": "Conch Street, Bikini Bottom",
+"value": "$125.00",
+"dirt": [
+"Algae",
+"Barnacle Shells",
+"Grime",
+"Mud",
+"Rust",
+"Sand",
+"Sea Fungus",
+"Snail Trail"
+],
+"kinds": 0,
+"parts": 0,
+"top": [],
+"sum": 0.0,
+"access": "",
+"gnome": ""
+},
+{
+"pack": "SpongeBob",
+"name": "Bikini Bottom Bus",
+"client": "Squidward Tentacles",
+"address": "Bus Station, Rock Bottom",
+"value": "$65.00",
+"dirt": [
+"Deep Sea Grime",
+"Deep Sea Sludge",
+"Grime Stains",
+"Rust"
+],
+"kinds": 19,
+"parts": 73,
+"top": [
+[
+"Porthole Frames",
+10
+],
+[
+"Porthole Windows",
+10
+],
+[
+"Tail Tip Panels",
+6
+]
+],
+"sum": 65.0,
+"access": "",
+"gnome": ""
+},
+{
+"pack": "SpongeBob",
+"name": "Krusty Krab",
+"client": "Mr. Krabs",
+"address": "Bottom Feeder Lane, Bikini Bottom",
+"value": "$300.00",
+"dirt": [
+"Chum",
+"Graffiti",
+"Grime",
+"Grime Stains",
+"Mayo",
+"Mud",
+"Rust",
+"Sand",
+"Sea Fungus"
+],
+"kinds": 42,
+"parts": 120,
+"top": [
+[
+"Krusty Crab - Nails",
+16
+],
+[
+"Krusty Crab - Roof Planks",
+13
+],
+[
+"Krusty Crab - Sign Letters",
+13
+]
+],
+"sum": 297.0,
+"access": "",
+"gnome": ""
+},
+{
+"pack": "SpongeBob",
+"name": "Patty Wagon",
+"client": "SpongeBob SquarePants",
+"address": "Bottom Feeder Lane, Bikini Bottom",
+"value": "$45.00",
+"dirt": [
+"Grease",
+"Grime",
+"Mould",
+"Mud",
+"Rust",
+"Sand"
+],
+"kinds": 35,
+"parts": 55,
+"top": [
+[
+"Cheese",
+4
+],
+[
+"Engine Dials",
+4
+],
+[
+"Pickles",
+4
+]
+],
+"sum": 45.0,
+"access": "",
+"gnome": ""
+},
+{
+"pack": "SpongeBob",
+"name": "The Invisible Boatmobile",
+"client": "Mermaidman",
+"address": "Jellyfish Fields, Bikini Bottom",
+"value": "$40.00",
+"dirt": [
+"Grime",
+"Jellyfish Jelly",
+"Mud",
+"Oil"
+],
+"kinds": 22,
+"parts": 33,
+"top": [
+[
+"Gauges",
+4
+],
+[
+"Wheels",
+3
+],
+[
+"Brake Lights",
+2
+]
+],
+"sum": 40.0,
+"access": "",
+"gnome": ""
+},
+{
+"pack": "SpongeBob",
+"name": "The Mermalair",
+"client": "Mermaidman",
+"address": "Shady Shoals, Bikini Bottom",
+"value": "$175.00",
+"dirt": [],
+"kinds": 0,
+"parts": 0,
+"top": [],
+"sum": 0.0,
+"access": "",
+"gnome": ""
+},
+{
+"pack": "Back to the Future",
+"name": "Doc Brown's Van",
+"client": "Film Producer",
+"address": "Twin Pines Mall, 1984",
+"value": "$45.00",
+"dirt": [
+"Flaky Paint",
+"Grime",
+"Mud Splats",
+"Slimey Moss"
+],
+"kinds": 34,
+"parts": 74,
+"top": [
+[
+"Roof Reflectors",
+7
+],
+[
+"Rear Lights",
+6
+],
+[
+"Roof Spotlights",
+6
+]
+],
+"sum": 45.0,
+"access": "",
+"gnome": "There are no gnomes in this level."
+},
+{
+"pack": "Back to the Future",
+"name": "The Time Machine",
+"client": "Film Producer",
+"address": "Twin Pines Mall, 1984",
+"value": "$60.00",
+"dirt": [
+"Ice",
+"Ice Chunks",
+"Icy Grime",
+"Mud"
+],
+"kinds": 68,
+"parts": 124,
+"top": [
+[
+"Flux Cables",
+7
+],
+[
+"Steam Release Pipes",
+6
+],
+[
+"Headlights",
+4
+]
+],
+"sum": 59.5,
+"access": "",
+"gnome": "There are no gnomes in this level."
+},
+{
+"pack": "Back to the Future",
+"name": "Hill Valley Clocktower",
+"client": "Film Producer",
+"address": "Hill Valley Town Square, 1984",
+"value": "$375.00",
+"dirt": [],
+"kinds": 0,
+"parts": 0,
+"top": [],
+"sum": 0.0,
+"access": "",
+"gnome": "There are no gnomes in this level."
+},
+{
+"pack": "Back to the Future",
+"name": "The Holomax Theater",
+"client": "Film Producer",
+"address": "Hill Valley Town Square, 1989",
+"value": "$250.00",
+"dirt": [],
+"kinds": 0,
+"parts": 0,
+"top": [],
+"sum": 0.0,
+"access": "",
+"gnome": "There are no gnomes in this level."
+},
+{
+"pack": "Back to the Future",
+"name": "Doc's Time Train",
+"client": "Film Producer",
+"address": "Carson Spur, 1990",
+"value": "$350.00",
+"dirt": [],
+"kinds": 0,
+"parts": 0,
+"top": [],
+"sum": 0.0,
+"access": "",
+"gnome": "There are no gnomes in this level."
+},
+{
+"pack": "Warhammer",
+"name": "Land Raider",
+"client": "Magos Pertinax Pius",
+"address": "Forge Template, Ring of Iron, Mars",
+"value": "$200.00",
+"dirt": [
+"Dirt1"
+],
+"kinds": 47,
+"parts": 77,
+"top": [
+[
+"Engine Pipes",
+4
+],
+[
+"Exhaust Stacks",
+4
+],
+[
+"Lascannons",
+4
+]
+],
+"sum": 200.0,
+"access": "",
+"gnome": ""
+},
+{
+"pack": "Warhammer",
+"name": "Redemptor Dreadnought",
+"client": "Magos Pertinax Pius",
+"address": "Forge Template, Ring of Iron, Mars",
+"value": "$100.00",
+"dirt": [
+"Dirt1"
+],
+"kinds": 0,
+"parts": 0,
+"top": [],
+"sum": 0.0,
+"access": "",
+"gnome": ""
+},
+{
+"pack": "Warhammer",
+"name": "Imperial Knight Paladin",
+"client": "Magos Pertinax Pius",
+"address": "Forge Template, Ring of Iron, Mars",
+"value": "$250.00",
+"dirt": [
+"Dirt1"
+],
+"kinds": 0,
+"parts": 0,
+"top": [],
+"sum": 0.0,
+"access": "",
+"gnome": ""
+},
+{
+"pack": "Warhammer",
+"name": "Rogal Dorn Battle Tank",
+"client": "Magos Pertinax Pius",
+"address": "Forge Template, Ring of Iron, Mars",
+"value": "$150.00",
+"dirt": [
+"Dirt1"
+],
+"kinds": 0,
+"parts": 0,
+"top": [],
+"sum": 0.0,
+"access": "",
+"gnome": ""
+},
+{
+"pack": "Warhammer",
+"name": "Thunderhawk",
+"client": "Magos Pertinax Pius",
+"address": "Forge Template, Ring of Iron, Mars",
+"value": "$475.00",
+"dirt": [
+"Dirt1"
+],
+"kinds": 0,
+"parts": 0,
+"top": [],
+"sum": 0.0,
+"access": "",
+"gnome": ""
+},
+{
+"pack": "Alice",
+"name": "Wonderland Entrance Hall",
+"client": "White Rabbit",
+"address": "Down the Rabbit-hole",
+"value": "$200.00",
+"dirt": [
+"Algae",
+"Grime",
+"Mould",
+"Salt",
+"Verdigris"
+],
+"kinds": 76,
+"parts": 217,
+"top": [
+[
+"Hall Floor Trims",
+21
+],
+[
+"Room Ceiling Windows",
+16
+],
+[
+"Hall Melting Doors",
+12
+]
+],
+"sum": 200.0,
+"access": "",
+"gnome": ""
+},
+{
+"pack": "Alice",
+"name": "White Rabbit's House",
+"client": "Bill the Lizard",
+"address": "Eleventy Seven, Carroot Lane",
+"value": "$250.00",
+"dirt": [
+"Cake Smears",
+"Cake Splats",
+"Grime",
+"Moss",
+"Mud"
+],
+"kinds": 106,
+"parts": 244,
+"top": [
+[
+"Clocks",
+24
+],
+[
+"Kitchen Cabinet Doors",
+24
+],
+[
+"Kitchen Cabinets",
+10
+]
+],
+"sum": 248.5,
+"access": "",
+"gnome": ""
+},
+{
+"pack": "Alice",
+"name": "Caterpillar's Mushroom",
+"client": "Caterpillar",
+"address": "Mushroom Forest",
+"value": "$300.00",
+"dirt": [
+"Grime",
+"Moss",
+"Spores"
+],
+"kinds": 32,
+"parts": 142,
+"top": [
+[
+"Bridge Posts",
+28
+],
+[
+"Bridge Railings",
+24
+],
+[
+"Washing Line Pegs",
+11
+]
+],
+"sum": 300.0,
+"access": "",
+"gnome": ""
+},
+{
+"pack": "Alice",
+"name": "Mad Tea Party",
+"client": "Mad Hatter",
+"address": "March Hare's Garden",
+"value": "$300.00",
+"dirt": [
+"Blackberry Jam",
+"Cake Smears",
+"Grime",
+"Mould",
+"Mud",
+"Strawberry Jam",
+"Tea Grime",
+"Tea Splats",
+"Verdigris"
+],
+"kinds": 84,
+"parts": 177,
+"top": [
+[
+"Stacked Teacup Handles",
+11
+],
+[
+"Stacked Teacups",
+11
+],
+[
+"Cake Tower Plates",
+7
+]
+],
+"sum": 286.25,
+"access": "",
+"gnome": ""
+},
+{
+"pack": "Alice",
+"name": "Queen of Hearts' Court",
+"client": "Queen of Hearts",
+"address": "Wonderland Royal Palace",
+"value": "$300.00",
+"dirt": [
+"Black Paint",
+"Dirt Streaks",
+"Grime",
+"Moss",
+"Mud",
+"Mud Splats",
+"Red Paint",
+"Strawberry Jam",
+"White Paint"
+],
+"kinds": 67,
+"parts": 250,
+"top": [
+[
+"Garden Wall Heart Decorations",
+28
+],
+[
+"Garden Wall Rose Decorations",
+18
+],
+[
+"Giant Roses",
+16
+]
+],
+"sum": 294.0,
+"access": "",
+"gnome": ""
+},
+{
+"pack": "Shrek",
+"name": "Duloc",
+"client": "Lord Farquaad",
+"address": "City of Duloc",
+"value": "$600.00",
+"dirt": [
+"Egg",
+"Graffiti",
+"Grime",
+"Mud"
+],
+"kinds": 140,
+"parts": 438,
+"top": [
+[
+"Puppets",
+60
+],
+[
+"Dairy Shoppe Window Shutters",
+12
+],
+[
+"Forge Window Shutters",
+12
+]
+],
+"sum": 600.0,
+"access": "",
+"gnome": ""
+},
+{
+"pack": "Shrek",
+"name": "Hansel's Honeymoon Hideaway",
+"client": "Fiona",
+"address": "Hansel and Gretel's Holiday Resort",
+"value": "$200.00",
+"dirt": [
+"Frosting",
+"Grime",
+"Moss",
+"Ogre Snot",
+"Pixie Dust",
+"Sugar"
+],
+"kinds": 65,
+"parts": 212,
+"top": [
+[
+"Side Window Frame Candies",
+24
+],
+[
+"Side Skirting Large Candies",
+15
+],
+[
+"Side Skirting Small Candies",
+14
+]
+],
+"sum": 200.0,
+"access": "",
+"gnome": ""
+},
+{
+"pack": "Shrek",
+"name": "Shrek's Swamp",
+"client": "Donkey",
+"address": "The Swamplands",
+"value": "$200.00",
+"dirt": [
+"Flower Petals",
+"Glitter",
+"Grime",
+"Moss"
+],
+"kinds": 89,
+"parts": 184,
+"top": [
+[
+"Doorway Stones",
+11
+],
+[
+"Porch Planks",
+11
+],
+[
+"House Outer Roots",
+7
+]
+],
+"sum": 194.5,
+"access": "",
+"gnome": ""
+},
+{
+"pack": "Shrek",
+"name": "Fairy Godmother's Potion Factory",
+"client": "Fairy Godmother",
+"address": "Kingdom of Far Far Away",
+"value": "$650.00",
+"dirt": [
+"Bird Poo",
+"Dust",
+"Grime",
+"Pixie Dust",
+"Potion",
+"Rust"
+],
+"kinds": 131,
+"parts": 284,
+"top": [
+[
+"Conveyor Rollers",
+12
+],
+[
+"Wall Skirtings",
+12
+],
+[
+"Walls",
+11
+]
+],
+"sum": 652.5,
+"access": "",
+"gnome": ""
+},
+{
+"pack": "Shrek",
+"name": "Dragon's Lair",
+"client": "Donkey",
+"address": "The Abandoned Keep",
+"value": "$400.00",
+"dirt": [
+"Algae",
+"Cobwebs",
+"Dust",
+"Fire Damage",
+"Grime",
+"Hot Sauce",
+"Soot"
+],
+"kinds": 80,
+"parts": 374,
+"top": [
+[
+"Gallery Arch Walls",
+26
+],
+[
+"Amethyst Gemstones",
+17
+],
+[
+"Aquamarine Gemstones",
+14
+]
+],
+"sum": 400.0,
+"access": "",
+"gnome": ""
+},
+{
+"pack": "Wallace & Gromit",
+"name": "Wallace & Gromit's Dining Room & Kitchen",
+"client": "Wallace",
+"address": "62 West Wallaby Street",
+"value": "$300.00",
+"dirt": [
+"Bubble Suds",
+"Dust",
+"Egg",
+"Grime",
+"Milk",
+"Porridge",
+"Soot",
+"Strawberry Ice Cream",
+"Strawberry Jam",
+"Tea Splats"
+],
+"kinds": 136,
+"parts": 272,
+"top": [
+[
+"Kitchen Cabinet Doors",
+15
+],
+[
+"Kitchen Cupboard Doors",
+11
+],
+[
+"Kitchen Cabinet Drawers",
+10
+]
+],
+"sum": 300.0,
+"access": "",
+"gnome": ""
+},
+{
+"pack": "Wallace & Gromit",
+"name": "Wallace & Gromit's House",
+"client": "Wallace",
+"address": "62 West Wallaby Street",
+"value": "$250.00",
+"dirt": [
+"Dirt Streaks",
+"Cheese Splats",
+"Grime",
+"Moss",
+"Mud",
+"Mud Splats",
+"Oil",
+"Soot"
+],
+"kinds": 121,
+"parts": 209,
+"top": [
+[
+"House Bay Windows",
+16
+],
+[
+"Front Wall Posts",
+6
+],
+[
+"House Bay Walls",
+6
+]
+],
+"sum": 248.75,
+"access": "",
+"gnome": ""
+},
+{
+"pack": "Wallace & Gromit",
+"name": "The Knit-O-Matic",
+"client": "Wallace",
+"address": "62 West Wallaby Street",
+"value": "$400.00",
+"dirt": [
+"Blue Paint",
+"Bubble Suds",
+"Cobwebs",
+"Dirt Streaks",
+"Dust",
+"Dye",
+"Grime",
+"Red Paint",
+"Verdigris",
+"Yellow Paint"
+],
+"kinds": 105,
+"parts": 277,
+"top": [
+[
+"Wall Light Pipes",
+24
+],
+[
+"Basement Upper Walls",
+13
+],
+[
+"Basement Walls",
+13
+]
+],
+"sum": 393.75,
+"access": "",
+"gnome": ""
+},
+{
+"pack": "Wallace & Gromit",
+"name": "Wallace & Gromit's Vehicles",
+"client": "Wallace",
+"address": "62 West Wallaby Street",
+"value": "$125.00",
+"dirt": [
+"Flour",
+"Grime",
+"Ice",
+"Moss",
+"Mud",
+"Rust",
+"Salt",
+"Strawberry Jam"
+],
+"kinds": 95,
+"parts": 151,
+"top": [
+[
+"Snowmanotron Hubcaps",
+6
+],
+[
+"Snowmanotron Tyres",
+5
+],
+[
+"Bakery Truck Hubcaps",
+4
+]
+],
+"sum": 125.0,
+"access": "",
+"gnome": ""
+},
+{
+"pack": "Wallace & Gromit",
+"name": "The Moon Rocket",
+"client": "Wallace",
+"address": "The Moon",
+"value": "$150.00",
+"dirt": [
+"Cheese Dust",
+"Cheese Splats",
+"Dirt Streaks",
+"Grime",
+"Ice",
+"Oil",
+"Orange Paint",
+"Soot",
+"Strawberry Jam",
+"Tea Splats"
+],
+"kinds": 68,
+"parts": 129,
+"top": [
+[
+"Rocket Lower Body",
+12
+],
+[
+"Rocket Upper Body",
+12
+],
+[
+"Rocket Interior Skirting",
+7
+]
+],
+"sum": 150.0,
+"access": "",
+"gnome": ""
+}
+]

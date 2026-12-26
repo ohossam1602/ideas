@@ -1,0 +1,180 @@
+ADDRESS: https://www.pcgamingwiki.com/wiki/Good_Pizza,_Great_Pizza
+READ ON: 2026-12-25
+
+# Good Pizza, Great Pizza
+
+- Page
+- Discussion
+- Read
+- View source
+- View history
+
+# Good Pizza, Great Pizza
+
+From PCGamingWiki, the wiki about fixing PC games
+
+This page is a stub: it lacks content and/or basic article components. You can help to expand this page by adding an image or additional information.
+
+Good Pizza, Great Pizza
+
+| Developers
+| | TapBlaze
+| Engines
+| | Cocos2d
+| Release dates
+| Windows | January 6, 2023
+| macOS (OS X) | January 6, 2023
+| Taxonomy
+| Monetization | One-time game purchase, DLC
+| Microtransactions | Cosmetic, Finite spend, Time-limited, Free-to-grind
+| Modes | Singleplayer
+| Genres | Business
+| Art styles | Cartoon
+
+| ## Contents; 1 Availability; 2 Monetization; 2.1 Microtransactions; 3 Game data; 3.1 Configuration file(s) location; 3.2 Save game data location; 3.3 Save game cloud syncing; 4 Video; 5 Input; 6 Audio; 6.1 Localizations; 7 Other information; 7.1 API; 8 System requirements; 9 Notes; 10 References
+
+Good Pizza, Great Pizza is a singleplayer business game.
+
+General information
+
+Steam Community Discussions
+
+## Availability
+| Source | DRM | Notes | Keys | OS
+| Steam | | | |
+
+## Monetization
+| Type | Notes
+| One-time game purchase | The game requires an upfront purchase to access.
+
+### Microtransactions
+| Type | Notes
+| Cosmetic | Can purchase decor for your restaurant and skins for various equipment
+| Finite spend | Items can only be purchased once
+| Free-to-grind | Some cosmetics can be purchased using the money you make by completing orders
+| Time-limited | Some items are available for a limited time with countdown timers
+
+## Game data
+
+### Configuration file(s) location
+| System | Location
+| Windows |
+| macOS (OS X) |
+| Steam Play (Linux) | <SteamLibrary-folder>/steamapps/compatdata/770810/pfx/[Note 1]
+
+### Save game data location
+| System | Location
+| Windows |
+| macOS (OS X) |
+| Steam Play (Linux) | <SteamLibrary-folder>/steamapps/compatdata/770810/pfx/[Note 1]
+
+### Save game cloud syncing
+| System | Native | Notes
+| Steam Cloud | | Data is saved on the developer's server ('TapBlaze ID'), opt-out possible.
+
+## Video
+| Graphics feature | State | Notes
+| Widescreen resolution | |
+| Multi-monitor | |
+| Ultra-widescreen | |
+| 4K Ultra HD | |
+| Field of view (FOV) | |
+| Windowed | |
+| Borderless fullscreen windowed | |
+| Anisotropic filtering (AF) | |
+| Anti-aliasing (AA) | |
+| Vertical sync (Vsync) | |
+| 60 FPS | |
+| 120+ FPS | |
+| High dynamic range display (HDR) | |
+| Color blind mode | | See the glossary page for potential alternatives.
+
+## Input
+| Keyboard and mouse | State | Notes
+| Remapping | | Mobile port without any use of keys.
+| Mouse sensitivity | |
+| Mouse acceleration | |
+| Mouse input in menus | |
+| Keyboard and mouse prompts | |
+| Mouse Y-axis inversion | |
+| Touchscreen support | | Mobile port. Mouse pointer cannot be turned off at the time, but game can be played without restrictions.
+| Controller | |
+| Controller support | |
+
+## Audio
+| Audio feature | State | Notes
+| Separate volume controls | | Music, SFX
+| Surround sound | |
+| Subtitles | |
+| Closed captions | |
+| Mute on focus lost | |
+| Royalty free audio | |
+
+### Localizations
+| Language | UI | Audio | Sub | Notes
+| English | | | |
+| French | | | |
+| Italian | | | |
+| Spanish | | | |
+| Japanese | | | |
+| Brazilian Portuguese | | | |
+| Russian | | | |
+| Simplified Chinese | | | |
+| German | | | |
+| Korean | | | |
+| Traditional Chinese | | | |
+| Polish | | | |
+| Turkish | | | |
+| Latin American Spanish | | | |
+| Arabic | | | |
+| Portuguese | | | |
+| Indonesian | | | |
+
+## Other information
+
+### API
+| Executable | 32-bit | 64-bit | Notes
+| Windows | | | 32-bit executables may need the LAA flag applied to work properly on modern machines.
+| macOS (OS X) | | |
+
+## System requirements
+| Windows | macOS (OS X)
+| Windows
+| | Minimum | Recommended
+| Operating system (OS) | 7 | 8, 10
+| Processor (CPU) | 1.4 GHz |
+| System memory (RAM) | 2 GB | 4 GB
+| Storage drive (HDD/SSD) | 300 MB |
+| Video card (GPU) | Intel HD graphics |
+| macOS (OS X)
+| | Minimum
+| Operating system (OS) | 10.7
+| Processor (CPU) | 1.4 GHz
+| System memory (RAM) | 2 GB
+| Storage drive (HDD/SSD) | 300 MB
+
+## Notes
+- ↑ 1.0 1.1 Notes regarding Steam Play (Linux) data:
+- File/folder structure within this directory reflects the path(s) listed for Windows and/or Steam game data.
+- Use Wine's registry editor to access any Windows registry paths.
+- The app ID (770810) may differ in some cases.
+- Treat backslashes as forward slashes.
+- See the glossary page for details on Windows data paths.
+
+## References
+
+Categories:
+- Stubs
+- Windows
+- OS X
+- One-time game purchase
+- DLC
+- Cosmetic
+- Finite spend
+- Time-limited
+- Free-to-grind
+- Singleplayer
+- Business
+- Cartoon
+- Games
+- Missing section (DLC)

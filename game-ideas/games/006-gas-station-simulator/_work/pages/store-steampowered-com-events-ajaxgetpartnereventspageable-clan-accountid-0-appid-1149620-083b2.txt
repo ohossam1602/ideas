@@ -1,0 +1,70 @@
+ADDRESS: https://store.steampowered.com/events/ajaxgetpartnereventspageable/?clan_accountid=0&appid=1149620&offset=210&count=1&l=english
+READ ON: 2026-12-25
+
+{
+ "events": [
+  {
+   "gid": "3721705159474906459",
+   "clan_steamid": "103582791465284088",
+   "event_name": "Bonuses & Penalties in the Gas Station Universe",
+   "event_type": 28,
+   "appid": 1149620,
+   "server_address": null,
+   "server_password": null,
+   "rtime32_start_time": 1683381720,
+   "rtime32_end_time": 1683385320,
+   "comment_count": 0,
+   "creator_steamid": "0",
+   "last_update_steamid": "0",
+   "event_notes": "see announcement body",
+   "jsondata": "{\"localized_subtitle\":[\"Have a read about bonuses and penalties that will work across Gas Station Simulator, Road Diner and Motel Simulator.\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_summary\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_title_image\":[\"76d5846b30cbb631bf5ca873b199d575b667ad59.jpg\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_capsule_image\":[\"3a904f3588bc5c674023342c32c76dab1460429d.jpg\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_spotlight_image\":[\"d371f16549f232506b8ba5102a4d4fc77b2de83f.jpg\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"bSaleEnabled\":false,\"sale_show_creator\":false,\"sale_sections\":[],\"sale_browsemore_text\":\"\",\"sale_browsemore_url\":\"\",\"sale_browsemore_color\":\"\",\"sale_browsemore_bgcolor\":\"\",\"localized_sale_header\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_overlay\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_product_banner\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_product_mobile_banner\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_logo\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"sale_font\":\"\",\"sale_background_color\":\"\",\"sale_header_offset\":150,\"referenced_appids\":[],\"bBroadcastEnabled\":false,\"broadcastChatSetting\":\"hide\",\"default_broadcast_title\":\"#Broadcast_default_title_dev\",\"localized_broadcast_title\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_broadcast_left_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_broadcast_right_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"broadcast_whitelist\":[],\"bScheduleEnabled\":false,\"scheduleEntries\":[]}",
+   "announcement_body": {
+    "gid": "3721705159474906460",
+    "clanid": "35762680",
+    "posterid": "0",
+    "headline": "Bonuses & Penalties in the Gas Station Universe",
+    "posttime": 1683381733,
+    "updatetime": 1683523475,
+    "body": "[img]{STEAM_CLAN_IMAGE}/35762680/3a904f3588bc5c674023342c32c76dab1460429d.jpg[/img]\n\nWhile the Gas Station developers are busy fixing things when it comes to the recent release of the Airstrip DLC and the game in general and the Road Diner team is making their game, the designers are right now in the process of finalizing the bonuses that Gas Station Simulator will provide to Road Diner and later Motel Simulator. \n\nThere has been quite some interest in those when we first gave you a glimpse into what's coming and now we can finally expand on some of the aspects.\n\nOne of the major bonuses will be linked to the level of your gas station. Each level increases the pool and probability of normal customers appearing at the diner and motel. Additionally, every second level of the gas station increases the chance for local and special customers. \n\nNormal customers are just like the customers you know from Gas Station Simulator. Generic folks. Local and special customers are new categories introduced in Road Diner and later Motel Simulator. Local customers are locals with their own backstories who will frequent your establishments a lot more often if you provide the services they are looking for. \n\nhttps://store.steampowered.com/app/1747470/Road_Diner_Simulator/\n\nSpecial customers are another new category and this is a big one. These are rare customers with deeply developed backgrounds and dialogs that can leave a lasting impression on you as the player and your establishment by introducing new features and even mechanics. \n\nWhile local and specials customers will be first introduced in Road Diner, the way this whole \"gas station universe\" works means they will also find their way to Gas Station Simulator in an update. This way the road diner (and later motel) will also impact your gas station the same way: their levels and expansions will boost the chance for these customers to appear on your gas station.\n\nhttps://store.steampowered.com/app/1792100/Motel_Simulator/\n\nAnother interesting bonus type is being designed for Motel Simulator that will benefit the gas station and the diner as well: local economy. It is a rather complex system, but to greatly simplify it: the expansions and services provided by your motel will encourage spending by customers. So a nicely developed motel will not only boost spending in general, but also increase the tips you receive at your gas station or the diner, too.\n\nIt is not all bonuses that we are working on, though. Some penalties will come into play as well. Certain actions may have consequences across all games. To give you an example of a penalty: stealing a lot of stuff from customer trunks on the gas station will influence a variable aptly called LocalSafety that can reduce customer flow at the diner and motel by up to  8% and 15% respectively. When people don't feel safe, some will just choose to drive through rather than stop at your business.\n\nAnd now enough about what the future holds. We released 2 updates for the Airstrip DLC and another hotfix yesterday so go and check that out:\n\nhttps://store.steampowered.com/app/2137370/Gas_Station_Simulator__Airstrip_DLC/\n\nDon't Miss Out on Our Exclusive \"Fly Me to the Moon\" Bundle Deal!\n\nWe know some of you might have missed the chance to grab Airstrip DLC at its premier discount. But don't worry! We've got you covered with an offer that's bound to lift your spirits and elevate your gaming experience!\n\nIntroducing the \"Fly Me to the Moon\" bundle, your ultimate pass to soar through the skies and explore uncharted territories. Until May 10th, we're offering you the chance to get this flying package for 36% off its regular price. \n\nThis bundle is packed with everything you need to immerse yourself in the world of gas station aviation. So, if you didn't manage to get on board during the initial promotion, now's your chance to buckle up and join the fun.\n\nRemember, this 36% off deal is only available until May 10th, so act fast and secure your bundle today. Get ready, Pilots – it's time to embark on the adventure of a lifetime!\n\nClear skies and happy flying!\n\nhttps://store.steampowered.com/bundle/32176/Fly_Me_to_the_Moon/\n\n\n",
+    "commentcount": 32,
+    "tags": [
+     "mod_reviewed",
+     "ModAct_487997664_1683382665_0",
+     "ModAct_487791598_1683525029_4"
+    ],
+    "language": 0,
+    "hidden": 0,
+    "forum_topic_id": "3825288583729481633",
+    "event_gid": "3721705159474906459",
+    "voteupcount": 370,
+    "votedowncount": 25,
+    "ban_check_result": 0,
+    "banned": 0
+   },
+   "published": 1,
+   "hidden": 0,
+   "rtime32_visibility_start": 1683381720,
+   "rtime32_visibility_end": 0,
+   "broadcaster_accountid": 0,
+   "follower_count": 0,
+   "ignore_count": 0,
+   "forum_topic_id": "3825288583729481633",
+   "rtime32_last_modified": 1774255048,
+   "news_post_gid": "0",
+   "rtime_mod_reviewed": 1683525029,
+   "featured_app_tagid": 0,
+   "referenced_appids": [],
+   "build_id": 0,
+   "build_branch": "",
+   "unlisted": 0,
+   "rtime_created": 0,
+   "votes_up": 370,
+   "votes_down": 25,
+   "comment_type": "ForumTopic",
+   "gidfeature": "1628537372818270260",
+   "gidfeature2": "3825288583729481633",
+   "clan_steamid_original": "103582791465284088"
+  }
+ ],
+ "success": 1
+}

@@ -1,0 +1,15 @@
+<<<OLD
+fills up to a quarter of the picture, with one gloved hand; long lances reach far into the picture. It moves with the aim, bobs when walking and kicks a little when spraying (Dev Log 2).
+===NEW
+fills up to a quarter of the picture; with a lance fitted a gloved hand comes into view and the lance reaches far into the picture (`007-show-dirt-last-traces-on-fence.jpg` shows the bare tool). It moves with the aim, bobs when walking and kicks a little when spraying (Dev Log 2).
+>>>
+<<<OLD
+- Gloves are always in view, so they are the cheapest personal decoration.
+===NEW
+- Gloves come into view whenever a lance is fitted, so they are the cheapest decoration that the player sees while working.
+>>>
+<<<OLD
+a slim adult in a one-piece shiny suit with drop sign
+===NEW
+a slim adult in a one-piece shiny suit, blue unless another colour is bought, with drop sign
+>>>

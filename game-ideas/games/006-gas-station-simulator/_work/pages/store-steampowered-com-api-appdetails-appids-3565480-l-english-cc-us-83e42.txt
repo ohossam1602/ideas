@@ -1,0 +1,341 @@
+ADDRESS: https://store.steampowered.com/api/appdetails?appids=3565480&l=english&cc=us
+READ ON: 2026-12-25
+
+{
+ "3565480": {
+  "success": true,
+  "data": {
+   "type": "game",
+   "name": "Roadhouse Simulator",
+   "steam_appid": 3565480,
+   "required_age": 0,
+   "is_free": false,
+   "detailed_description": "<h1>Special Offer</h1><p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3565480/extras/d3baefbde259dc21778ec752d020c6a7.avif?t=1796822727\" data-big-src=https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3565480/extras_big/d3baefbde259dc21778ec752d020c6a7.avif?t=1796822727 width=1560 height=878 /></span></p></p><br><h1>About the Game</h1><p class=\"bb_paragraph\" ><strong>Welcome back to Route 66. This story starts a little earlier.</strong></p><p class=\"bb_paragraph\" >Pour beer. Break up brawls. Run pig races. Distill your own liquor. Make deals out back. And when the cops show up, act natural.</p><p class=\"bb_paragraph\" ><strong>Roadhouse Simulator</strong> is a standalone prelude to <i>Gas Station Simulator</i>, following Uncle as he takes charge of a rundown roadside bar with more problems than customers — and turns it into the rowdiest stop on the highway.</p><h2 class=\"bb_tag\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3565480/extras/68ecf5f2d57154bf2ae67e31a26b46dc.avif?t=1796822727\" width=1232 height=193 /></span></h2><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3565480/extras/3e8df5dd9d4b9545f30536ea3562feaa.poster.avif?t=1796822727\" width=1170 height=426 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3565480/extras/3e8df5dd9d4b9545f30536ea3562feaa.webm?t=1796822727\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3565480/extras/3e8df5dd9d4b9545f30536ea3562feaa.mp4?t=1796822727\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" >You start at the bottom…keeping the peace, watching the door, and dealing with rival gang members and drunks who can turn a quiet night into a brawl in seconds.</p><p class=\"bb_paragraph\" >Step in when you have to. Then build your way up with new stations, staff, and attractions until the whole Road House runs on your terms.</p><h2 class=\"bb_tag\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3565480/extras/a32830477f9c4913fb33c8b358cb63d3.avif?t=1796822727\" width=1232 height=193 /></span></h2><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3565480/extras/48d7494f188d5d72631e86abefc2eea6.poster.avif?t=1796822727\" width=1170 height=426 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3565480/extras/48d7494f188d5d72631e86abefc2eea6.webm?t=1796822727\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3565480/extras/48d7494f188d5d72631e86abefc2eea6.mp4?t=1796822727\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" >Different brews can affect your customers in different ways, and serving the wrong person at the wrong time can get messy fast.</p><p class=\"bb_paragraph\" >Distill your own liquor, keep the beer flowing, the shelves stocked, and the staff paid.</p><p class=\"bb_paragraph\" >And keep some spare furniture around. </p><h2 class=\"bb_tag\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3565480/extras/7f78a6ca824b407a6d67ff0c6399c4f3.avif?t=1796822727\" width=1232 height=193 /></span></h2><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3565480/extras/d7e6f7f4916d6aaf58dfee8dcffc9f91.poster.avif?t=1796822727\" width=1170 height=426 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3565480/extras/d7e6f7f4916d6aaf58dfee8dcffc9f91.webm?t=1796822727\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3565480/extras/d7e6f7f4916d6aaf58dfee8dcffc9f91.mp4?t=1796822727\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" >Fire up the slots. Run pig races. Bring in the Hype Girls. Open the Fight Club…just don’t talk about that one. </p><p class=\"bb_paragraph\" >The more Hype you build, the faster the progression. </p><p class=\"bb_paragraph\" >But be careful - more people means more money, but also more chaos. </p><h2 class=\"bb_tag\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3565480/extras/f96fd6480826976aeaf55d40d5d13fbd.avif?t=1796822727\" width=1232 height=193 /></span></h2><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3565480/extras/83aaf8cca220240c8ad06456594f264e.poster.avif?t=1796822727\" width=1170 height=426 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3565480/extras/83aaf8cca220240c8ad06456594f264e.webm?t=1796822727\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3565480/extras/83aaf8cca220240c8ad06456594f264e.mp4?t=1796822727\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" >You can't do everything yourself forever.</p><p class=\"bb_paragraph\" >Hire bartenders, servers, cleaners, and bouncers to handle the daily grind while you focus on growing the business or having fun with the pigs out back. </p><h2 class=\"bb_tag\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3565480/extras/0ac6db496f8c6b97a2a66c3038669d96.avif?t=1796822727\" width=1232 height=193 /></span></h2><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3565480/extras/94d50c96899cffc0e20386209a1078fb.poster.avif?t=1796822727\" width=1170 height=426 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3565480/extras/94d50c96899cffc0e20386209a1078fb.webm?t=1796822727\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3565480/extras/94d50c96899cffc0e20386209a1078fb.mp4?t=1796822727\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" >Crime leaves evidence, and when you run the Road House, every mess becomes your problem.</p><p class=\"bb_paragraph\" >Keep things clean, earn the law's trust, pay the price when things go wrong.</p><h2 class=\"bb_tag\" >MAIN FEATURES</h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>From Bouncer to Boss</strong> - serve, manage, fight, and eventually run the whole Road House.</p></li><li><p class=\"bb_paragraph\" ><strong>Every Drink Has Consequences</strong> -alcohol comes with risks that can trigger new problems around the Road House. </p></li><li><p class=\"bb_paragraph\" ><strong>Distill Your Own Liquor</strong> - process, improve, and bottle your own alcohol.</p></li><li><p class=\"bb_paragraph\" ><strong>Work Out the Back</strong> - stash, package, and deliver questionable cargo.</p></li><li><p class=\"bb_paragraph\" ><strong>Draw a Crowd</strong> - pig races, gambling, entertainment, and an underground Fight Club.</p></li><li><p class=\"bb_paragraph\" ><strong>Build a Crew</strong> - hire bartenders, cleaners, servers, and bouncers.</p></li><li><p class=\"bb_paragraph\" ><strong>Deal With the Law</strong> - manage inspections, fines, and bribes.</p></li><li><p class=\"bb_paragraph\" ><strong>Grow the Business</strong> - expand the Road House and turn it into the wildest stop on Route 66</p></li></ul><p class=\"bb_paragraph\" ></p>",
+   "about_the_game": "<p class=\"bb_paragraph\" ><strong>Welcome back to Route 66. This story starts a little earlier.</strong></p><p class=\"bb_paragraph\" >Pour beer. Break up brawls. Run pig races. Distill your own liquor. Make deals out back. And when the cops show up, act natural.</p><p class=\"bb_paragraph\" ><strong>Roadhouse Simulator</strong> is a standalone prelude to <i>Gas Station Simulator</i>, following Uncle as he takes charge of a rundown roadside bar with more problems than customers — and turns it into the rowdiest stop on the highway.</p><h2 class=\"bb_tag\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3565480/extras/68ecf5f2d57154bf2ae67e31a26b46dc.avif?t=1796822727\" width=1232 height=193 /></span></h2><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3565480/extras/3e8df5dd9d4b9545f30536ea3562feaa.poster.avif?t=1796822727\" width=1170 height=426 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3565480/extras/3e8df5dd9d4b9545f30536ea3562feaa.webm?t=1796822727\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3565480/extras/3e8df5dd9d4b9545f30536ea3562feaa.mp4?t=1796822727\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" >You start at the bottom…keeping the peace, watching the door, and dealing with rival gang members and drunks who can turn a quiet night into a brawl in seconds.</p><p class=\"bb_paragraph\" >Step in when you have to. Then build your way up with new stations, staff, and attractions until the whole Road House runs on your terms.</p><h2 class=\"bb_tag\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3565480/extras/a32830477f9c4913fb33c8b358cb63d3.avif?t=1796822727\" width=1232 height=193 /></span></h2><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3565480/extras/48d7494f188d5d72631e86abefc2eea6.poster.avif?t=1796822727\" width=1170 height=426 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3565480/extras/48d7494f188d5d72631e86abefc2eea6.webm?t=1796822727\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3565480/extras/48d7494f188d5d72631e86abefc2eea6.mp4?t=1796822727\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" >Different brews can affect your customers in different ways, and serving the wrong person at the wrong time can get messy fast.</p><p class=\"bb_paragraph\" >Distill your own liquor, keep the beer flowing, the shelves stocked, and the staff paid.</p><p class=\"bb_paragraph\" >And keep some spare furniture around. </p><h2 class=\"bb_tag\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3565480/extras/7f78a6ca824b407a6d67ff0c6399c4f3.avif?t=1796822727\" width=1232 height=193 /></span></h2><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3565480/extras/d7e6f7f4916d6aaf58dfee8dcffc9f91.poster.avif?t=1796822727\" width=1170 height=426 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3565480/extras/d7e6f7f4916d6aaf58dfee8dcffc9f91.webm?t=1796822727\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3565480/extras/d7e6f7f4916d6aaf58dfee8dcffc9f91.mp4?t=1796822727\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" >Fire up the slots. Run pig races. Bring in the Hype Girls. Open the Fight Club…just don’t talk about that one. </p><p class=\"bb_paragraph\" >The more Hype you build, the faster the progression. </p><p class=\"bb_paragraph\" >But be careful - more people means more money, but also more chaos. </p><h2 class=\"bb_tag\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3565480/extras/f96fd6480826976aeaf55d40d5d13fbd.avif?t=1796822727\" width=1232 height=193 /></span></h2><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3565480/extras/83aaf8cca220240c8ad06456594f264e.poster.avif?t=1796822727\" width=1170 height=426 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3565480/extras/83aaf8cca220240c8ad06456594f264e.webm?t=1796822727\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3565480/extras/83aaf8cca220240c8ad06456594f264e.mp4?t=1796822727\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" >You can't do everything yourself forever.</p><p class=\"bb_paragraph\" >Hire bartenders, servers, cleaners, and bouncers to handle the daily grind while you focus on growing the business or having fun with the pigs out back. </p><h2 class=\"bb_tag\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3565480/extras/0ac6db496f8c6b97a2a66c3038669d96.avif?t=1796822727\" width=1232 height=193 /></span></h2><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3565480/extras/94d50c96899cffc0e20386209a1078fb.poster.avif?t=1796822727\" width=1170 height=426 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3565480/extras/94d50c96899cffc0e20386209a1078fb.webm?t=1796822727\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3565480/extras/94d50c96899cffc0e20386209a1078fb.mp4?t=1796822727\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" >Crime leaves evidence, and when you run the Road House, every mess becomes your problem.</p><p class=\"bb_paragraph\" >Keep things clean, earn the law's trust, pay the price when things go wrong.</p><h2 class=\"bb_tag\" >MAIN FEATURES</h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>From Bouncer to Boss</strong> - serve, manage, fight, and eventually run the whole Road House.</p></li><li><p class=\"bb_paragraph\" ><strong>Every Drink Has Consequences</strong> -alcohol comes with risks that can trigger new problems around the Road House. </p></li><li><p class=\"bb_paragraph\" ><strong>Distill Your Own Liquor</strong> - process, improve, and bottle your own alcohol.</p></li><li><p class=\"bb_paragraph\" ><strong>Work Out the Back</strong> - stash, package, and deliver questionable cargo.</p></li><li><p class=\"bb_paragraph\" ><strong>Draw a Crowd</strong> - pig races, gambling, entertainment, and an underground Fight Club.</p></li><li><p class=\"bb_paragraph\" ><strong>Build a Crew</strong> - hire bartenders, cleaners, servers, and bouncers.</p></li><li><p class=\"bb_paragraph\" ><strong>Deal With the Law</strong> - manage inspections, fines, and bribes.</p></li><li><p class=\"bb_paragraph\" ><strong>Grow the Business</strong> - expand the Road House and turn it into the wildest stop on Route 66</p></li></ul><p class=\"bb_paragraph\" ></p>",
+   "short_description": "Pour beer, break up brawls, distill your own liquor, run pig races, deal with gangs and keep the cops off your back as you turn a rundown Route 66 bar into one hell of a Road House.",
+   "supported_languages": "English<strong>*</strong>, French, German, Spanish - Spain, Polish, Portuguese - Brazil, Russian, Turkish, Ukrainian, Simplified Chinese<br><strong>*</strong>languages with full audio support",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3565480/7c0c6cfb92710089336fccd8557d251f867fb221/header.jpg?t=1796822727",
+   "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3565480/9587d0548863b48529af45bc70ff9c817b7319f7/capsule_231x87.jpg?t=1796822727",
+   "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3565480/9587d0548863b48529af45bc70ff9c817b7319f7/capsule_184x69.jpg?t=1796822727",
+   "website": "https://drago-entertainment.com/",
+   "pc_requirements": {
+    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system<br></li><li><strong>OS:</strong> Windows 10 64-bit<br></li><li><strong>Processor:</strong> Intel Core i3 3.0 GHz or Ryzen 3xxx<br></li><li><strong>Memory:</strong> 12 GB RAM<br></li><li><strong>Graphics:</strong> Nvidia GeForce GTX 960 4GB VRAM<br></li><li><strong>DirectX:</strong> Version 11<br></li><li><strong>Storage:</strong> 10 GB available space</li></ul>",
+    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system<br></li><li><strong>OS:</strong> Windows 11 64-bit<br></li><li><strong>Processor:</strong> Intel Core i5 (recent generetion)<br></li><li><strong>Memory:</strong> 16 GB RAM<br></li><li><strong>Graphics:</strong> Nvidia GeForce GTX 1070 or better 6GB VRAM<br></li><li><strong>DirectX:</strong> Version 11<br></li><li><strong>Storage:</strong> 15 GB available space</li></ul>"
+   },
+   "mac_requirements": {
+    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li><strong>OS:</strong> macOS Big Sur (11.6.8)<br></li><li><strong>Processor:</strong> Any M1 or Intel Macs 2016 or newer.<br></li><li><strong>Memory:</strong> 8 GB RAM</li></ul>",
+    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li><strong>OS:</strong> MacOS Monterey<br></li><li><strong>Processor:</strong> M1Pro<br></li><li><strong>Memory:</strong> 10 GB RAM</li></ul>"
+   },
+   "linux_requirements": {
+    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"></ul>",
+    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"></ul>"
+   },
+   "developers": [
+    "DRAGO entertainment"
+   ],
+   "publishers": [
+    "DRAGO entertainment"
+   ],
+   "demos": [
+    {
+     "appid": 4704270,
+     "description": ""
+    }
+   ],
+   "price_overview": {
+    "currency": "USD",
+    "initial": 1999,
+    "final": 1599,
+    "discount_percent": 20,
+    "initial_formatted": "$19.99",
+    "final_formatted": "$15.99"
+   },
+   "packages": [
+    1258080
+   ],
+   "package_groups": [
+    {
+     "name": "default",
+     "title": "Buy Roadhouse Simulator",
+     "description": "",
+     "selection_text": "Select a purchase option",
+     "save_text": "",
+     "display_type": 0,
+     "is_recurring_subscription": "false",
+     "subs": [
+      {
+       "packageid": 1258080,
+       "percent_savings_text": "-20% ",
+       "percent_savings": 0,
+       "option_text": "Roadhouse Simulator - <span class=\"discount_original_price\">$19.99</span> $15.99",
+       "option_description": "",
+       "can_get_free_license": "0",
+       "is_free_license": false,
+       "price_in_cents_with_discount": 1599
+      }
+     ]
+    }
+   ],
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "categories": [
+    {
+     "id": 2,
+     "description": "Single-player"
+    },
+    {
+     "id": 22,
+     "description": "Steam Achievements"
+    },
+    {
+     "id": 23,
+     "description": "Steam Cloud"
+    },
+    {
+     "id": 62,
+     "description": "Family Sharing"
+    }
+   ],
+   "genres": [
+    {
+     "id": "4",
+     "description": "Casual"
+    },
+    {
+     "id": "23",
+     "description": "Indie"
+    },
+    {
+     "id": "28",
+     "description": "Simulation"
+    }
+   ],
+   "screenshots": [
+    {
+     "id": 0,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3565480/681abd28b7feb7b3e64d33e091495c9de9cf9a70/ss_681abd28b7feb7b3e64d33e091495c9de9cf9a70.600x338.jpg?t=1796822727",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3565480/681abd28b7feb7b3e64d33e091495c9de9cf9a70/ss_681abd28b7feb7b3e64d33e091495c9de9cf9a70.1920x1080.jpg?t=1796822727"
+    },
+    {
+     "id": 1,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3565480/27e4f30890393697ae8ba53e2ea576f27c5ade2a/ss_27e4f30890393697ae8ba53e2ea576f27c5ade2a.600x338.jpg?t=1796822727",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3565480/27e4f30890393697ae8ba53e2ea576f27c5ade2a/ss_27e4f30890393697ae8ba53e2ea576f27c5ade2a.1920x1080.jpg?t=1796822727"
+    },
+    {
+     "id": 2,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3565480/cfb8d9eec45b45930ad6da37ecc6ea1db6aeeadf/ss_cfb8d9eec45b45930ad6da37ecc6ea1db6aeeadf.600x338.jpg?t=1796822727",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3565480/cfb8d9eec45b45930ad6da37ecc6ea1db6aeeadf/ss_cfb8d9eec45b45930ad6da37ecc6ea1db6aeeadf.1920x1080.jpg?t=1796822727"
+    },
+    {
+     "id": 3,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3565480/95298712dc1e6cad2b680288ec31b8101800c849/ss_95298712dc1e6cad2b680288ec31b8101800c849.600x338.jpg?t=1796822727",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3565480/95298712dc1e6cad2b680288ec31b8101800c849/ss_95298712dc1e6cad2b680288ec31b8101800c849.1920x1080.jpg?t=1796822727"
+    },
+    {
+     "id": 4,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3565480/6394f92aa893c6436cadcc095a794b4b06242046/ss_6394f92aa893c6436cadcc095a794b4b06242046.600x338.jpg?t=1796822727",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3565480/6394f92aa893c6436cadcc095a794b4b06242046/ss_6394f92aa893c6436cadcc095a794b4b06242046.1920x1080.jpg?t=1796822727"
+    },
+    {
+     "id": 5,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3565480/44d653a7f98248b22b74abc25bf4cae16d9baf14/ss_44d653a7f98248b22b74abc25bf4cae16d9baf14.600x338.jpg?t=1796822727",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3565480/44d653a7f98248b22b74abc25bf4cae16d9baf14/ss_44d653a7f98248b22b74abc25bf4cae16d9baf14.1920x1080.jpg?t=1796822727"
+    },
+    {
+     "id": 6,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3565480/80eaad291c705a7e5cf70be3d9e62983d3fda7dc/ss_80eaad291c705a7e5cf70be3d9e62983d3fda7dc.600x338.jpg?t=1796822727",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3565480/80eaad291c705a7e5cf70be3d9e62983d3fda7dc/ss_80eaad291c705a7e5cf70be3d9e62983d3fda7dc.1920x1080.jpg?t=1796822727"
+    },
+    {
+     "id": 7,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3565480/14b31a8379b1afa05a83553f7e732fcfd31f244d/ss_14b31a8379b1afa05a83553f7e732fcfd31f244d.600x338.jpg?t=1796822727",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3565480/14b31a8379b1afa05a83553f7e732fcfd31f244d/ss_14b31a8379b1afa05a83553f7e732fcfd31f244d.1920x1080.jpg?t=1796822727"
+    },
+    {
+     "id": 8,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3565480/dfe1badfe34ab1a48f9e6c042101f4db2ccd3ffb/ss_dfe1badfe34ab1a48f9e6c042101f4db2ccd3ffb.600x338.jpg?t=1796822727",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3565480/dfe1badfe34ab1a48f9e6c042101f4db2ccd3ffb/ss_dfe1badfe34ab1a48f9e6c042101f4db2ccd3ffb.1920x1080.jpg?t=1796822727"
+    },
+    {
+     "id": 9,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3565480/2cf27c394d6c47d9f240365de300b9509c98f2f4/ss_2cf27c394d6c47d9f240365de300b9509c98f2f4.600x338.jpg?t=1796822727",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3565480/2cf27c394d6c47d9f240365de300b9509c98f2f4/ss_2cf27c394d6c47d9f240365de300b9509c98f2f4.1920x1080.jpg?t=1796822727"
+    },
+    {
+     "id": 10,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3565480/173c63443d3956aa5e26f2008c8e53610f71a812/ss_173c63443d3956aa5e26f2008c8e53610f71a812.600x338.jpg?t=1796822727",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3565480/173c63443d3956aa5e26f2008c8e53610f71a812/ss_173c63443d3956aa5e26f2008c8e53610f71a812.1920x1080.jpg?t=1796822727"
+    }
+   ],
+   "movies": [
+    {
+     "id": 257430756,
+     "name": "Roadhouse Simulator - Launch Trailer",
+     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257430756/4d0646d67872389ae8dc8fab6be741478c3b301a/movie_600x337.jpg?t=1790009112",
+     "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/3565480/391040727/a461ccbad0fc750da168b0143d993bf9564cfd03/1790005530/dash_av1.mpd?t=1790009112",
+     "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/3565480/391040727/a461ccbad0fc750da168b0143d993bf9564cfd03/1790005530/dash_h264.mpd?t=1790009112",
+     "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/3565480/391040727/a461ccbad0fc750da168b0143d993bf9564cfd03/1790005530/hls_264_master.m3u8?t=1790009112",
+     "highlight": true
+    },
+    {
+     "id": 257398102,
+     "name": "Demo Launch Trailer",
+     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257398102/17772bb2175a4ae72e87d3a21fdfbb19605c4aca/movie_600x337.jpg?t=1786619993",
+     "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/3565480/2095672960/6603a44d6c77e22998c183d54828efb6251c9711/1786617476/dash_av1.mpd?t=1786619993",
+     "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/3565480/2095672960/6603a44d6c77e22998c183d54828efb6251c9711/1786617476/dash_h264.mpd?t=1786619993",
+     "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/3565480/2095672960/6603a44d6c77e22998c183d54828efb6251c9711/1786617476/hls_264_master.m3u8?t=1786619993",
+     "highlight": false
+    },
+    {
+     "id": 257281444,
+     "name": "Official Teaser Trailer",
+     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257281444/12679f2b52630015ce9b83257ebbbb67b6414aac/movie_600x337.jpg?t=1770393378",
+     "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/3565480/2103854923/ff0b02f09800bb5ff5faaac9149fd9446bc8cc56/1770391657/dash_av1.mpd?t=1770393378",
+     "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/3565480/2103854923/ff0b02f09800bb5ff5faaac9149fd9446bc8cc56/1770391657/dash_h264.mpd?t=1770393378",
+     "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/3565480/2103854923/ff0b02f09800bb5ff5faaac9149fd9446bc8cc56/1770391657/hls_264_master.m3u8?t=1770393378",
+     "highlight": false
+    },
+    {
+     "id": 257339498,
+     "name": "Gameplay Teaser",
+     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257339498/996809cdc8ffbd71b51e10dcf374b993f539ae06/movie_600x337.jpg?t=1779203060",
+     "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/3565480/295792124/44795bbce7da2c634055a704d4a50596498a2997/1779202584/dash_av1.mpd?t=1779203060",
+     "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/3565480/295792124/44795bbce7da2c634055a704d4a50596498a2997/1779202584/dash_h264.mpd?t=1779203060",
+     "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/3565480/295792124/44795bbce7da2c634055a704d4a50596498a2997/1779202584/hls_264_master.m3u8?t=1779203060",
+     "highlight": false
+    }
+   ],
+   "recommendations": {
+    "total": 362
+   },
+   "achievements": {
+    "total": 50,
+    "highlighted": [
+     {
+      "icon": "5884d2aa4c02caf76988e645068884a41bb64c25.jpg",
+      "localized_name": "Fast Hands",
+      "archived": 0,
+      "hidden": 0,
+      "name": "Fast Hands",
+      "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3565480/5884d2aa4c02caf76988e645068884a41bb64c25.jpg"
+     },
+     {
+      "icon": "14cb488d21565517076e86a4b2f826133f0705c7.jpg",
+      "localized_name": "Business Cost",
+      "archived": 0,
+      "hidden": 0,
+      "name": "Business Cost",
+      "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3565480/14cb488d21565517076e86a4b2f826133f0705c7.jpg"
+     },
+     {
+      "icon": "09f7c5d3438c9a4decb38adf675e8f564e3f7f06.jpg",
+      "localized_name": "Risky Business",
+      "archived": 0,
+      "hidden": 0,
+      "name": "Risky Business",
+      "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3565480/09f7c5d3438c9a4decb38adf675e8f564e3f7f06.jpg"
+     },
+     {
+      "icon": "e53589bb9668b0fae93bfd1df53f6fe25f34cd2e.jpg",
+      "localized_name": "Crowd Pleaser",
+      "archived": 0,
+      "hidden": 0,
+      "name": "Crowd Pleaser",
+      "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3565480/e53589bb9668b0fae93bfd1df53f6fe25f34cd2e.jpg"
+     },
+     {
+      "icon": "95a165adfe899c081a23ace90cadea3d4ad2d9ad.jpg",
+      "localized_name": "Steady Under Fire",
+      "archived": 0,
+      "hidden": 0,
+      "name": "Steady Under Fire",
+      "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3565480/95a165adfe899c081a23ace90cadea3d4ad2d9ad.jpg"
+     },
+     {
+      "icon": "9f85d8df4aba58811a18529f13c658a5c5efd210.jpg",
+      "localized_name": "Three-Pointer",
+      "archived": 0,
+      "hidden": 0,
+      "name": "Three-Pointer",
+      "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3565480/9f85d8df4aba58811a18529f13c658a5c5efd210.jpg"
+     },
+     {
+      "icon": "425cf4ac1b07daf7dacd5f29fd17844736513cba.jpg",
+      "localized_name": "Regular Miracle",
+      "archived": 0,
+      "hidden": 0,
+      "name": "Regular Miracle",
+      "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3565480/425cf4ac1b07daf7dacd5f29fd17844736513cba.jpg"
+     },
+     {
+      "icon": "cb9db939d564131a9a0dc7dca5ab813399435a0e.jpg",
+      "localized_name": "Fresh Start",
+      "archived": 0,
+      "hidden": 0,
+      "name": "Fresh Start",
+      "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3565480/cb9db939d564131a9a0dc7dca5ab813399435a0e.jpg"
+     },
+     {
+      "icon": "13a36710851ebafc6f743bdb58157e41c8bf9aad.jpg",
+      "localized_name": "Snakes on a Bar",
+      "archived": 0,
+      "hidden": 0,
+      "name": "Snakes on a Bar",
+      "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3565480/13a36710851ebafc6f743bdb58157e41c8bf9aad.jpg"
+     },
+     {
+      "icon": "fe4e96b0d9aef0249afb9dae5c312e0bbec047f2.jpg",
+      "localized_name": "House Pour",
+      "archived": 0,
+      "hidden": 0,
+      "name": "House Pour",
+      "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3565480/fe4e96b0d9aef0249afb9dae5c312e0bbec047f2.jpg"
+     }
+    ]
+   },
+   "release_date": {
+    "coming_soon": false,
+    "date": "Sep 21, 2026"
+   },
+   "support_info": {
+    "url": "",
+    "email": "support@drago-entertainment.com"
+   },
+   "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/3565480?t=1796822727",
+   "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3565480/bc2eb254cc366f65c80386deeefb3a5b36ebb583/page_bg_raw.jpg?t=1796822727",
+   "content_descriptors": {
+    "ids": [],
+    "notes": null
+   },
+   "ratings": {
+    "dejus": {
+     "rating_generated": "1",
+     "rating": "12",
+     "required_age": "12",
+     "banned": "0",
+     "use_age_gate": "0",
+     "descriptors": "Drogas lícitas\nAtos criminosos\nViolência"
+    },
+    "steam_germany": {
+     "rating_generated": "1",
+     "rating": "12",
+     "required_age": "12",
+     "banned": "0",
+     "use_age_gate": "0",
+     "descriptors": "Alkohol / Tabak\nGewalt"
+    },
+    "igrs": {
+     "rating_generated": "1",
+     "rating": "18",
+     "required_age": "18",
+     "banned": "0",
+     "use_age_gate": "0",
+     "descriptors": "Simulasi dan/atau kegiatan judi\nRokok dan/atau rokok elektronik, minuman beralkohol, narkotika, psikotropika, dan/atau zat adiktif lainnya\nKekerasan"
+    }
+   }
+  }
+ }
+}

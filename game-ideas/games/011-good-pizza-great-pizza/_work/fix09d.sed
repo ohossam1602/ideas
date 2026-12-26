@@ -1,0 +1,2 @@
+s/ "This isn't a resource-intensive game to play", writes N762, who like others could not get it to run for months\.$/ "As several people have reported over the past SEVERAL MONTHS, the game no longer works." (N762, August 2026; his copy starts and then crashes at random points)./
+s/^- \*\*How often:\*\* read about 60, often together with points 4 and 6\.$/- **How often:** 61 negative reviews hold words such as relaxing, cosy or stressful (keyword count), mostly in the sense "this is not relaxing" and together with points 4 and 6./

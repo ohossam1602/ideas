@@ -1,0 +1,70 @@
+ADDRESS: https://store.steampowered.com/events/ajaxgetpartnereventspageable/?clan_accountid=0&appid=1149620&offset=264&count=1&l=english
+READ ON: 2026-12-25
+
+{
+ "events": [
+  {
+   "gid": "3337750462923055946",
+   "clan_steamid": "103582791465284088",
+   "event_name": "Managing Crucial Aspects",
+   "event_type": 28,
+   "appid": 1149620,
+   "server_address": null,
+   "server_password": null,
+   "rtime32_start_time": 1661188920,
+   "rtime32_end_time": 1661192520,
+   "comment_count": 0,
+   "creator_steamid": "0",
+   "last_update_steamid": "0",
+   "event_notes": "see announcement body",
+   "jsondata": "{\"localized_subtitle\":[\"A look into the main areas to focus on and how they apply to two of our games.\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_summary\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_title_image\":[\"8bc83114ad0807499f11dff0da18e50627cf9730.jpg\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_capsule_image\":[\"721099f8a01b08537aa90b5a7f4171205cd479cd.jpg\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_spotlight_image\":[\"32dc1792e762852f0274ecd3cf11efed85a0fdd4.jpg\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"bSaleEnabled\":false,\"sale_show_creator\":false,\"sale_sections\":[],\"sale_browsemore_text\":\"\",\"sale_browsemore_url\":\"\",\"sale_browsemore_color\":\"\",\"sale_browsemore_bgcolor\":\"\",\"localized_sale_header\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_overlay\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_product_banner\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_product_mobile_banner\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_logo\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"sale_font\":\"\",\"sale_background_color\":\"\",\"sale_header_offset\":150,\"referenced_appids\":[],\"bBroadcastEnabled\":false,\"broadcastChatSetting\":\"hide\",\"default_broadcast_title\":\"#Broadcast_default_title_dev\",\"localized_broadcast_title\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_broadcast_left_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_broadcast_right_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"broadcast_whitelist\":[],\"bScheduleEnabled\":false,\"scheduleEntries\":[],\"library_spotlight\":true,\"library_spotlight_text\":true}",
+   "announcement_body": {
+    "gid": "3337750462923055947",
+    "clanid": "35762680",
+    "posterid": "0",
+    "headline": "Managing Crucial Aspects",
+    "posttime": 1661188981,
+    "updatetime": 1661240650,
+    "body": "[img]{STEAM_CLAN_IMAGE}/35762680/450031e3a02457e7a002462ffe3069a41c284ed9.jpg[/img]\n\nWhether your business is handling or running four wheels or running on four wheels, there are a few basic rules to follow. When you master these common factors, you will become really a business shark in an ocean of opportunities. Let's analyze two economic activities that may become yours even today: [url=https://store.steampowered.com/app/1160920/Food_Truck_Simulator/]Food Truck[/url] and [url=https://store.steampowered.com/app/1149620/Gas_Station_Simulator/]Gas Station[/url]. \n\n[h3]Renown[/h3]\nFame has different appearances and in Gas Station Simulator we like to call it \"popularity\". If an adventure on Route 66 is still ahead of you, popularity is a system that tracks feedback from your customers. Do not exceed the required amount of fuel while fulfilling the order. Check out each product carefully and do not scatter them on the floor. Take care of the gas station so that it is clean and its shelves are not empty. These and many other activities contribute to increased popularity, which means higher traffic, the possibility of further expanding and developing the gas station and unique visual rewards. For those who are struggling to reach the maximum popularity level, we hear you! We are working on a new way to increase popularity to make leveling more enjoyable.\n\n[img]{STEAM_CLAN_IMAGE}/35762680/f21b9cefc2d1d79f4434bacc75a79d4280962c00.jpg[/img]\n\nFor [url=https://store.steampowered.com/app/1160920/Food_Truck_Simulator/]Food Truck Simulator[/url], based on the experience and feedback in Gas Station Simulator, we have created a new system called  “prestige” that approaches this topic slightly differently. There is nothing more sensitive than a customer with an empty belly, and as a chef and salesman you will meet many of them. Be careful because such a customer might be a ticking bomb that will damage your prestige when exploding. How to avoid it? Feed them properly. Keep an eye on the ingredients and don't make them wait too long. Take care of cleanliness! Nobody wants to eat a grilled burger that's wrapped in burnt fat. If you manage to do it, it will open up a whole host of new opportunities.\n\n[img]{STEAM_CLAN_IMAGE}/35762680/1413f6765a67eb9326be89cdda6f483e01cfe561.jpg[/img]\n\n[h3]Time[/h3]\nIf you thought you would have peace of mind at a gas station in the middle of nowhere, then you are almost right. The business beginnings are usually slow, and later on you can either take a break by closing the gas station or get help by hiring employees. Nevertheless, once you spread your wings and start offering fuel, a cool drink or a bathroom as the only place within dozens of miles, don't be surprised when a wave of customers floods you. May you be prepared for this in advance and have a warehouse full of products and tanks full of fuel. Time is not your ally, so keep an eye on it.\nIn Food Truck Simulator, time management begins in the garage. Plan a route, analyze all strategic places, and when you are ready, start the engine and show off with your driving skills. If you manage to get to the supply store on time before the competition, you will get a better offer. Be late and pay full price like any other. The next stop? The selling point where the time and mass of hungry customers stand against your kitchen under your command.\n\n[img]{STEAM_CLAN_IMAGE}/35762680/6cbdd52502c4de4ffafa88c2d538216e8390b97b.jpg[/img]\n\t\n[h3]Progress[/h3]\n\tThis point applies to both your business and you personally. Let's start with the Food Truck. Traveling through the corners of the city, makes you discover new locations that will provide a greater business range. You meet new people, thanks to whom you will expand your service scope. Over time, your vehicle will become a better mobile kitchen, and you will become a better driver which will allow you to get to further places faster. However, you can also focus on any single selling point. Focus on your favorite type of kitchen, which will please both you and the consumer. Some say that a good cook is not one who has trained 10,000 dishes, but one who practiced a dish  10,000 times. \n\tAnd how to manage this in a desert? Las Vegas and Dubai were also built on empty sand. So remember the day you wake up for the first time as the owner of this not very spectacular abandoned gas station. Think of it a month later as you enter a huge and refurbished facility. Recall the initial silence when you hear the clamor of constant engines and people around you. When you go inside the workshop to save a customer's vacation or use the car wash to make sure someone's date goes well, think of the piles of sand that stood where these structures are now. The future is in your hands.\n\n[img]{STEAM_CLAN_IMAGE}/35762680/823299ccf1a1bce6258c454be19772c285b70db1.jpg[/img]\n\n[img]{STEAM_CLAN_IMAGE}/35762680/4b3917b75a739cc1f55879351e151dd700d45d1b.jpg[/img]\n\n[h3]Express yourself[/h3]\n\tThis is your business. You are your own boss and don't be afraid to show it in an artistic way. Whether it's a gas station or a food truck, you'll start your working day with a smile when you look at your handiwork with pride. There are plenty of customisation options in both games and we intend to add even more! \n\nGas Station Simulator is obviously available already and Food Truck Simulator will be released in few weeks on [b]September, 14th[/b]:\n\nhttps://store.steampowered.com/app/1160920/Food_Truck_Simulator/\n",
+    "commentcount": 24,
+    "tags": [
+     "mod_reviewed",
+     "ModAct_848946987_1661189261_0",
+     "ModAct_487486347_1661240822_4"
+    ],
+    "language": 0,
+    "hidden": 0,
+    "forum_topic_id": "3431200155190428766",
+    "event_gid": "3337750462923055946",
+    "voteupcount": 280,
+    "votedowncount": 23,
+    "ban_check_result": 0,
+    "banned": 0
+   },
+   "published": 1,
+   "hidden": 0,
+   "rtime32_visibility_start": 1661188920,
+   "rtime32_visibility_end": 0,
+   "broadcaster_accountid": 0,
+   "follower_count": 0,
+   "ignore_count": 0,
+   "forum_topic_id": "3431200155190428766",
+   "rtime32_last_modified": 1774255133,
+   "news_post_gid": "0",
+   "rtime_mod_reviewed": 1661240822,
+   "featured_app_tagid": 0,
+   "referenced_appids": [],
+   "build_id": 0,
+   "build_branch": "",
+   "unlisted": 0,
+   "rtime_created": 0,
+   "votes_up": 280,
+   "votes_down": 23,
+   "comment_type": "ForumTopic",
+   "gidfeature": "1628537372818270260",
+   "gidfeature2": "3431200155190428766",
+   "clan_steamid_original": "103582791465284088"
+  }
+ ],
+ "success": 1
+}

@@ -1,0 +1,189 @@
+ADDRESS: https://xgamingserver.com/tools/schedule-1/customers
+READ ON: 2026-12-25
+
+# Schedule 1 Customer Database — Free Online Tool | XGamingServer Tools
+
+# Schedule 1 Customer Database
+
+Every Hyland Point customer with their area, favorite effects, standards, and character ID. Filter by what to sell them.
+
+Schedule 1 server hosting from XGamingServer — instant setup, DDoS protection, mod support, and 24/7 help. 30% off your first month.
+
+54 of 54 customers. Northtown / Westville have low standards (easy money), Suburbia / Uptown have high standards (need top-tier mixes).
+| Name | Area | Standards | Favorite Effects | Character ID
+| Kyle Cooley | Northtown | Low | CalmingMunchiesSmelly | Kyle_Cooley
+| Austin Steiner | Northtown | Low | Calorie-DenseEuphoricMunchies | Austin_Steiner
+| Jessi Waters | Northtown | Low | EnergizingParanoiaSneaky | Jessi_Waters
+| Kathy Henderson | Northtown | Low | AthleticEnergizingFocused | Kathy_Henderson
+| Mick Lubbin | Northtown | Low | EuphoricBright-EyedSneaky | Mick_Lubbin
+| Sam Thompson | Northtown | Low | MunchiesAthleticSmelly | Sam_Thompson
+| Peter File | Northtown | Low | FocusedRefreshingSneaky | Peter_File
+| Donna Martin | Northtown | Low | RefreshingLethalMunchies | Donna_Martin
+| Geraldine Poon | Northtown | Low | BaldingLong FacedSedating | Geraldine_Poon
+| Chloe Bowers | Northtown | Low | EuphoricShrinkingMunchies | Chloe_Bowers
+| Peggy Mayers | Northtown | Low | Bright-EyedRefreshingEnergizing | Peggy_Mayers
+| Ludwig Meyer | Northtown | Low | EuphoricRefreshingEnergizing | Ludwig_Meyer
+| Beth Penn | Northtown | Low | SchizophrenicLethalSeizure-Inducing | Beth_Penn
+| Mrs. Ming | Northtown | Low | GingeritisShrinkingElectrifying | Mrs_Ming
+| Trent Sherman | Westville | Low | AthleticBaldingCalorie-Dense | Trent_Sherman
+| Meg Cooley | Westville | Low | SneakySlipperyThought-Provoking | Meg_Cooley
+| Joyce Ball | Westville | Low | EuphoricThought-ProvokingCalorie-Dense | Joyce_Ball
+| Keith Wagner | Westville | Low | SlipperySneakyTropic Thunder | Keith_Wagner
+| Doris Lubbin | Westville | Low | SpicyTropic ThunderBalding | Doris_Lubbin
+| Jerry Montero | Westville | Low | GingeritisSmellyThought-Provoking | Jerry_Montero
+| Kim Delaney | Westville | Low | ShrinkingJennerisingFocused | Kim_Delaney
+| Dean Webster | Westville | Low | GlowingLaxativeSpicy | Dean_Webster
+| Charles Rowland | Westville | Low | SedatingDisorientingFoggy | Charles_Rowland
+| George Greene | Westville | Low | EnergizingFocusedThought-Provoking | George_Greene
+| Elizabeth Homley | Downtown | Moderate | SedatingTropic ThunderToxic | Elizabeth_Homley
+| Jennifer Rivera | Downtown | Moderate | ShrinkingSlipperyToxic | Jennifer_Rivera
+| Lucy Pennington | Downtown | Moderate | Calorie-DenseEuphoricGlowing | Lucy_Pennington
+| Louis Fourier | Downtown | Moderate | ShrinkingSeizure-InducingParanoia | Louis_Fourier
+| Eugene Buckley | Downtown | Moderate | SchizophrenicToxicCalming | Eugene_Buckley
+| Greg Figgle | Downtown | Moderate | EuphoricTropic ThunderToxic | Greg_Figgle
+| Jeff Gilmore | Downtown | Moderate | SedatingLong FacedLaxative | Jeff_Gilmore
+| Philip Wentworth | Downtown | Moderate | RefreshingShrinkingFoggy | Philip_Wentworth
+| Lisa Gardener | Docks | Moderate | LaxativeSchizophrenicAnti-Gravity | Lisa_Gardener
+| Anna Chesterfield | Docks | Moderate | RefreshingTropic ThunderToxic | Anna_Chesterfield
+| Genghis Barn | Docks | Moderate | ElectrifyingGingeritisAthletic | Genghis_Barn
+| Cranky Frank | Docks | Moderate | LaxativeToxicTropic Thunder | Cranky_Frank
+| Marco Barone | Docks | Moderate | SneakyLong FacedRefreshing | Marco_Barone
+| Melissa Wood | Docks | Moderate | Anti-GravityRefreshingSlippery | Melissa_Wood
+| Mac Cooper | Docks | Moderate | FocusedSpicyLong Faced | Mac_Cooper
+| Billy Kramer | Docks | Moderate | SpicySchizophrenicLong Faced | Billy_Kramer
+| Chris Sullivan | Suburbia | High | SneakyEuphoricElectrifying | Chris_Sullivan
+| Hank Stevenson | Suburbia | High | SneakyToxicSchizophrenic | Hank_Stevenson
+| Jeremy Wilkinson | Suburbia | High | BaldingSlipperyCalorie-Dense | Jeremy_Wilkinson
+| Carl Bundy | Suburbia | High | GlowingAthleticDisorienting | Carl_Bundy
+| Harold Colt | Suburbia | High | FoggySpicyJennerising | Harold_Colt
+| Jack Knight | Suburbia | High | ShrinkingThought-ProvokingLethal | Jack_Knight
+| Dennis Kennedy | Suburbia | High | AthleticFocusedBright-Eyed | Dennis_Kennedy
+| Fiona Hancock | Uptown | High | LethalThought-ProvokingTropic Thunder | Fiona_Hancock
+| Jen Heard | Uptown | High | DisorientingEnergizingSneaky | Jen_Heard
+| Walter Cussler | Uptown | High | SchizophrenicCalmingBalding | Walter_Cussler
+| Herbert Bleuball | Uptown | High | SlipperyFoggyExplosive | Herbert_Bleuball
+| Michael Boog | Uptown | High | JennerisingCalmingSchizophrenic | Michael_Boog
+| Tobas Wentworth | Uptown | High | LethalDisorientingSpicy | Tobas_Wentworth
+| Pearl Moore | Uptown | High | SchizophrenicGingeritisExplosive | Pearl_Moore
+
+## Every Schedule 1 customer in Hyland Point
+
+Hyland Point's customer base is split across six districts. Each customer (NPC) has up to three favorite effects — selling them a mix that hits one or more of their favorites raises both the sale price and their satisfaction score (which builds long-term dependence). The table above lists all 50+ customers we've documented along with their favorite effects, their district, and their standards tier (Low / Moderate / High).
+
+Use the filters to find customers in a specific area, customers who like a specific effect (so you know who to sell your latest mix to), or to look up character IDs for use with admin commands like addemployee or setpref in modded games.
+
+## Customer standards by district
+- Northtown (14 customers, Low Standards) — Default starting area. Customers accept almost any mix, even cheap 1-2 effect recipes.
+- Westville (10 customers, Low Standards) — Similar to Northtown but spread out. Good for a second sales route.
+- Downtown (8 customers, Moderate Standards) — Reject low-quality mixes. Need 3+ effects to sell consistently.
+- Docks (8 customers, Moderate Standards) — Mixed preferences, lots of Tropic Thunder / Toxic / Schizophrenic fans. Pair with the Docks Warehouse property.
+- Suburbia (7 customers, High Standards) — Need 4+ effects, mostly want premium mixes (Euphoric, Glowing, Electrifying).
+- Uptown (7 customers, High Standards) — Endgame customers. Heavy stack mixes only — Cocaine + 4-6 high-multiplier effects.
+
+## Schedule 1 customer FAQ
+
+How do I find a customer's favorite drug?
+
+Use the search and filter above — type a customer name or filter by area / effect preference. Their three favorite effects are listed; match any of them in your mix for a price bonus and faster relationship build.
+
+Why do some customers say "No Preference"?
+
+A handful of Hyland Point NPCs are documented in community sources as not having specific favorite effects (Karen Kennedy, Jackie Stevenson, Lily Turner, Ray Hoffman, Kevin Oakley, Randy Caulfield, Javier Pérez, Alison Knight). They'll buy any quality-appropriate mix without a specific preference bonus. Update may come in future Schedule 1 patches.
+
+What are character IDs used for?
+
+Character IDs (e.g. Kyle_Cooley) are the internal NPC identifiers used by admin commands and mods like the S1 DedicatedServerMod for permission grants, custom dialogue triggers, or modded preference overrides. Vanilla single-player doesn't usually need them.
+
+## Related Schedule 1 tools
+- Mixer Recipe Calculator — Build a mix matched to a customer's favorites
+- Effects Database — Look up what each effect does
+- Hyland Point Map — Visualize customers by district
+
+## Schedule 1 Customer Database — FAQ
+
+### Is this Schedule 1 Customer Database free to use?
+
+Yes, the Schedule 1 Customer Database is 100% free — no signup required, no hidden fees, no downloads. Everything runs in your browser.
+
+### How accurate is the Schedule 1 Customer Database?
+
+Values are pulled from the Schedule 1 game files and community-verified formulas. Results match what you see in-game, and we update the tool when the game gets major patches.
+
+### Can I host a Schedule 1 server with XGamingServer?
+
+Yes. XGamingServer offers instant Schedule 1 server hosting with mod support, automatic backups, DDoS protection, and 24/7 support. All popular game settings are pre-configured.
+
+### Does the Customer Database work on mobile?
+
+Yes, the Customer Database is fully responsive and works on desktop, tablet, and mobile browsers.
+
+## Schedule 1 guides
+
+Best Schedule 1 Mixing Recipes by Hyland Point DistrictSchedule 1 DedicatedServerMod: Headless Setup with MelonLoaderHow to Install MultiplayerPlus on Schedule 1 (4 to 20 Players)
+
+## You might also need
+
+Mixer Recipe Calculator
+
+Pick a base product (OG Kush, Sour Diesel, Green Crack, Granddaddy Purple, Meth, Cocaine), stack up to 8 ingredients, and see resulting effects, addictiveness, and sell price in real time. Mirrors the in-game mixing transformation rules.
+
+Effects Database
+
+All 34 effects in Schedule 1 — name, market multiplier, addictiveness, and which substances trigger each. Search and filter by tag.
+
+Hyland Point Map
+
+Interactive Hyland Point map — customers, dealers, properties, suppliers, police stations. Filter by area and entity type. Click any marker for details.
+
+Best Mixes Database
+
+Curated profit-optimized mixes for cocaine, meth, and weed strains. Sortable by sell price, addictiveness, or effect count. With ingredient lists.
+
+## Schedule 1 server admin docs
+
+Read the full Schedule 1 server docs →
+
+Step-by-step guides for installing mods, configuring your server, joining, troubleshooting, and admin commands.
+
+Ready to play?
+
+## Run your own Schedule 1 server with XGamingServer
+
+Instant setup, mods & plugins, DDoS protection and 24/7 human support — your server is live in minutes, no port-forwarding required.
+
+99.9%
+
+Uptime SLA
+
+< 5 min
+
+Instant setup
+
+24/7
+
+Human support
+
+DDoS
+
+Protected
+
+### Pick your plan
+See all plans
+
+Rookie$17.50/mo8 GB RAMRenews $25/moBuy now
+
+PopularPro$24.50/mo12 GB RAMRenews $35/moBuy now
+
+ProMax$31.50/mo16 GB RAMRenews $45/moBuy now
+
+Ultimate$42.00/mo24 GB RAMRenews $60/moBuy now
+
+Built-In Tool
+
+### Schedule 1 Server Hosting
+
+Get managed Schedule 1 server hosting with this tool built into your panel — configure, deploy, and play in minutes. Instant setup, DDoS protection, 24/7 support.
+
+Built-In Config ToolInstant Server SetupDDoS ProtectionExpert 24/7 Support
+
+Get 40% OFFNo setup fees · Cancel anytime

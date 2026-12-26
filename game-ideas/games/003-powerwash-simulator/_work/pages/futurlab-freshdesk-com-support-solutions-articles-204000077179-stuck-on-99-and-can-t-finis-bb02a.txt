@@ -1,0 +1,62 @@
+ADDRESS: https://futurlab.freshdesk.com/support/solutions/articles/204000077179-stuck-on-99-and-can-t-finish-the-job
+READ ON: 2026-12-25
+
+# Stuck on 99% and Can't Finish the Job : FuturLab
+
+# Stuck on 99% and Can't Finish the Job
+
+Modified on Thu, 19 Mar at 3:29 PM
+
+Some tasks are intentionally designed with tight corners, small crevices, and awkward angles. These tricky spots can make the final bits of dirt harder to reach, adding a bit of challenge to the job.
+If you’re having trouble completing a task, try the tips below.
+
+• Use the red nozzle on your strongest washer. Spray along every edge, corner, and groove from different angles to catch any hidden dirt.
+• Change your stance. Jumping, crouching, or going prone can help you reach stubborn areas you can’t hit from standing height.
+• Highlight remaining dirt.
+Press Q (or the equivalent button on your platform) to highlight dirt in orange. If it’s still hard to see, try changing the highlight colour in the options menu.
+• Track unfinished tasks.
+Press TAB (or the equivalent button on your platform) to open the task list. Selecting any incomplete task will show an orange indicator pointing you toward the remaining dirty surfaces.
+• Restart the job if needed.
+As a last resort, quit to the main menu and reload the job. This can sometimes trigger the “level complete” prompt if everything is already clean.
+• Reset Unfinished Tasks
+Press Esc (pause) and click on the reset icon (X on PC) in the bottom right corner of the screen. This should revert any unfinished tasks.
+
+Platform‑Specific Tips
+
+PowerWash Simulator
+- Use the Show Dirt feature (press TAB or your platform’s equivalent). Adjust the highlight colour in the options menu if needed.
+
+PowerWash Simulator on Apple Arcade
+
+• In the options menu, make sure you’re playing on Relaxed difficulty.
+If you already are, switch to Regular, then back to Relaxed, and try completing the task again.
+
+## Was this article helpful?
+
+That’s Great!
+
+Thank you for your feedback
+
+Sorry! We couldn't be helpful
+
+Thank you for your feedback
+
+Feedback sent
+
+We appreciate your effort and will try to fix the article
+
+Print
+
+## Articles in this folder -
+- Progress Loss in PWS - Apple Arcade
+- PC Crash Master Troubleshooting Guide
+- PC Connectivity Issue Master Troubleshooter
+- Minimum and Recommended System Requirements for PowerWash Simulator
+
+## You may like to read -
+- PWS - Can't get past the barrier in Lost City Palace - Apple Arcade
+- Known Issues
+- PWSA - Cannot clean portholes in Squidward's house
+- PWS2 - 1.2.0 Update and Patch Notes
+
+0 of 0

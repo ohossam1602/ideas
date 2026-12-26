@@ -1,0 +1,27 @@
+ADDRESS: https://store.steampowered.com/api/appdetails?appids=5595880&filters=screenshots
+READ ON: 2026-12-25
+
+{
+ "5595880": {
+  "success": true,
+  "data": {
+   "screenshots": [
+    {
+     "id": 0,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5595880/3197f7820dda003d1e5c93ae9b0469375d90d8f6/ss_3197f7820dda003d1e5c93ae9b0469375d90d8f6.600x338.jpg?t=1797509897",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5595880/3197f7820dda003d1e5c93ae9b0469375d90d8f6/ss_3197f7820dda003d1e5c93ae9b0469375d90d8f6.1920x1080.jpg?t=1797509897"
+    },
+    {
+     "id": 1,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5595880/1d16a4f607d0f8848f8e2e60a4823addf89674b1/ss_1d16a4f607d0f8848f8e2e60a4823addf89674b1.600x338.jpg?t=1797509897",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5595880/1d16a4f607d0f8848f8e2e60a4823addf89674b1/ss_1d16a4f607d0f8848f8e2e60a4823addf89674b1.1920x1080.jpg?t=1797509897"
+    },
+    {
+     "id": 2,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5595880/9135f684bc2f6f949161d83fce1a0ae4dd034db3/ss_9135f684bc2f6f949161d83fce1a0ae4dd034db3.600x338.jpg?t=1797509897",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5595880/9135f684bc2f6f949161d83fce1a0ae4dd034db3/ss_9135f684bc2f6f949161d83fce1a0ae4dd034db3.1920x1080.jpg?t=1797509897"
+    }
+   ]
+  }
+ }
+}

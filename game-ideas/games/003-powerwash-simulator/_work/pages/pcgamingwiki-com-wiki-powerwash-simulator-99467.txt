@@ -1,0 +1,292 @@
+ADDRESS: https://www.pcgamingwiki.com/wiki/PowerWash_Simulator
+READ ON: 2026-12-25
+
+# PowerWash Simulator
+
+- Page
+- Discussion
+- Read
+- View source
+- View history
+
+# PowerWash Simulator
+
+From PCGamingWiki, the wiki about fixing PC games
+
+PowerWash Simulator
+
+| Developers
+| | FuturLab
+| Publishers
+| | Square Enix
+| Engines
+| | Unity
+| Release dates
+| Windows | July 14, 2022
+| macOS (OS X) | December 4, 2025
+| Reception
+| Metacritic | 76
+| OpenCritic | 74
+| Taxonomy
+| Monetization | One-time game purchase, DLC, Subscription gaming service
+| Microtransactions | None
+| Modes | Singleplayer, Multiplayer
+| Pacing | Real-time, Relaxed
+| Perspectives | First-person
+| Controls | Direct control
+| Genres | Simulation
+| Art styles | Stylized
+| Series | PowerWash Simulator
+
+| PowerWash Simulator
+| PowerWash Simulator | 2022
+| PowerWash Simulator 2 | 2025
+| ## Contents; 1 Availability; 2 Monetization; 2.1 DLC and expansion packs; 3 Game data; 3.1 Configuration file(s) location; 3.2 Save game data location; 3.3 Save game cloud syncing; 4 Video; 5 Input; 6 Audio; 6.1 Localizations; 7 Network; 7.1 Multiplayer types; 7.2 Connection types; 8 Other information; 8.1 API; 8.2 Middleware; 9 System requirements; 10 Notes; 11 References
+
+PowerWash Simulator is a singleplayer and multiplayer first-person simulation game in the PowerWash Simulator series.
+
+General information
+
+Steam Community Discussions
+
+## Availability
+| Source | DRM | Notes | Keys | OS
+| Publisher website | | | |
+| Green Man Gaming | | | |
+| Humble Store | | | |
+| Mac App Store | | Included with Apple Arcade. | |
+| Microsoft Store | | Xbox Play Anywhere. | |
+| Steam | | | |
+
+A demo is available on Steam.
+
+## Monetization
+| Type | Notes
+| DLC | Includes new themed levels.
+| One-time game purchase | The game requires an upfront purchase to access.
+| Subscription gaming service | Available via Apple Arcade.
+
+### DLC and expansion packs
+| Name | Notes |
+| Muckingham Files – Part 6 | Available for free |
+| Muckingham Files – Part 5 | Available for free |
+| Wallace & Gromit Special Pack | |
+| Ice Rink - Winter 2024 | Available for free |
+| Halloween Seasonal 2024 | Available for free |
+| Shrek Special Pack | |
+| Muckingham Files – Part 4 | Available for free |
+| Cruise Ship Sun Deck – Summer 2024 | Available for free |
+| Muckingham Files - Part 3 | Available for free |
+| Alice’s Adventures Special Pack | |
+| Warhammer 40,000 Special Pack | |
+| Santa's Workshop - Winter 2023 | Available for free |
+| Back to the Future Special Pack | |
+| SpongeBob Squarepants Special Pack | |
+| Midgar Special Pack | Available for free |
+| Tomb Raider Special Pack | Available for free |
+
+## Game data
+
+### Configuration file(s) location
+| System | Location
+| Windows | %USERPROFILE%\AppData\LocalLow\FuturLab\PowerWash Simulator\SaveData\Preferences
+| macOS (OS X) |
+| Microsoft Store |
+| Steam Play (Linux) | <SteamLibrary-folder>/steamapps/compatdata/1290000/pfx/[Note 1]
+
+### Save game data location
+| System | Location
+| Windows | %USERPROFILE%\AppData\LocalLow\FuturLab\PowerWash Simulator\SaveData
+| macOS (OS X) |
+| Microsoft Store | %LOCALAPPDATA%\Packages\39C668CD.PowerWashSimulator_r7bfsmp40f67j\SystemAppData\wgs
+| Steam Play (Linux) | <SteamLibrary-folder>/steamapps/compatdata/1290000/pfx/[Note 1]
+
+### Save game cloud syncing
+| System | Native | Notes
+| Steam Cloud | | 238.42 MB Allocated
+| Xbox Cloud | |
+
+## Video
+
+Graphics settings.
+| Graphics feature | State | Notes
+| Widescreen resolution | |
+| Multi-monitor | |
+| Ultra-widescreen | |
+| 4K Ultra HD | |
+| Field of view (FOV) | |
+| Windowed | |
+| Borderless fullscreen windowed | |
+| Anisotropic filtering (AF) | |
+| Anti-aliasing (AA) | |
+| Vertical sync (Vsync) | |
+| 60 FPS and 120+ FPS | | Options to lock FPS at different values, with a maximum of 240 FPS
+| High dynamic range display (HDR) | | Broken as of 1.1 game update
+| Ray tracing (RT) | |
+| Color blind mode | | See the glossary page for potential alternatives.
+
+The game engine may allow for manual configuration of the game via its variables. See the Unity page for more details.
+
+## Input
+
+Keyboard and mouse settings.
+| Keyboard and mouse | State | Notes
+| Remapping | |
+| Mouse sensitivity | |
+| Mouse acceleration | |
+| Mouse input in menus | |
+| Keyboard and mouse prompts | |
+| Mouse Y-axis inversion | |
+| Controller | |
+| Controller support | |
+| Full controller support | |
+| Controller remapping | |
+| Controller sensitivity | |
+| Controller Y-axis inversion | |
+| Controller types | |
+| XInput-compatible controllers | |
+| Xbox button prompts | |
+| Impulse Trigger support | |
+| DirectInput-compatible controllers | |
+| Directinput button prompts | |
+| PlayStation controllers | | DualShock 4, DualSense While the game can detect the DualSense Edge, it has incorrect mapping on that controller.
+| PlayStation button prompts | | DualShock 4 and DualSense button prompts are supported, but the Controller Overlay image will always show an DualShock 4.
+| Motion sensors support | |
+| Light bar support | |
+| Adaptive trigger support | |
+| DualSense haptic feedback support | |
+| Connection modes | Wired, Wireless (Bluetooth)
+| Nintendo controllers | |
+| Nintendo button prompts | |
+| Face button layout support | |
+| Motion sensors support | |
+| Connection modes |
+| Other controller(s) | |
+| Peripheral devices support | |
+| Additional button prompts | |
+| Additional information | |
+| Controller hotplugging | |
+| Input prompt override | |
+| Haptic feedback | |
+| Simultaneous controller+KB/M | | Vibration is always active, even when using Keyboard/Mouse , unless it's disabled completely. The button prompts will flicker when both the Controller and Keyboard/Mouse are used at the same time, but Gamepad prompts will be prioritized.
+
+Xbox controller settings.
+
+DualSense controller settings.
+
+## Audio
+
+Audio settings.
+| Audio feature | State | Notes
+| Separate volume controls | |
+| Surround sound | |
+| Subtitles | | No speech.
+| Closed captions | |
+| Mute on focus lost | |
+| Royalty free audio | |
+
+### Localizations
+| Language | UI | Audio | Sub | Notes
+| English | | | |
+| Simplified Chinese | | | |
+| Traditional Chinese | | | |
+| French | | | |
+| German | | | |
+| Japanese | | | |
+| Korean | | | |
+| Polish | | | | AI Translation AI Translation by VetSpolszczenia
+| Russian | | | |
+| Spanish | | | |
+| Italian | | | |
+| Turkish | | | |
+| Brazilian Portuguese | | | |
+
+## Network
+
+### Multiplayer types
+| Type | Native | Players | Notes
+| Local play | |
+| LAN play | |
+| Online play | | 6 | Co-op Career Mode: 2 players Specials/Free Play: 6 players
+| Asynchronous multiplayer | |
+| Crossplay | |
+
+### Connection types
+| Type | Native | Notes
+| Matchmaking | |
+| Peer-to-peer | |
+| Dedicated | |
+| Self-hosting | |
+| Direct IP | |
+
+## Other information
+
+General settings.
+
+### API
+| Technical specs | Supported | Notes
+| Direct3D | 11 |
+| Executable | 32-bit | 64-bit | Notes
+| Windows | | |
+| macOS (OS X) | | |
+
+### Middleware
+| | Middleware | Notes
+| Audio | FMOD |
+| Input | DirectInput |
+| Multiplayer | Steamworks |
+
+## System requirements
+| Windows | macOS (OS X)
+| Windows
+| | Minimum
+| Operating system (OS) | 8
+| Processor (CPU) | Intel Core i5-760 2.8 GHz AMD Phenom II
+| System memory (RAM) | 4 GB
+| Storage drive (HDD/SSD) | 6 GB
+| Video card (GPU) | Nvidia GeForce GTX 760 AMD Radeon R7 260X DirectX 11 compatible
+
+A 64-bit operating system is required.
+
+## Notes
+- ↑ 1.0 1.1 Notes regarding Steam Play (Linux) data:
+- File/folder structure within this directory reflects the path(s) listed for Windows and/or Steam game data.
+- Games with Steam Cloud support may also store data in ~/.steam/steam/userdata/<user-id>/1290000/.
+- Use Wine's registry editor to access any Windows registry paths.
+- The app ID (1290000) may differ in some cases.
+- Treat backslashes as forward slashes.
+- See the glossary page for details on Windows data paths.
+
+## References
+- ↑ PowerWash Simulator | Apple Arcade Announce Trailer - YouTube - last accessed on 2025-11-12
+
+"Coming to iPhone, iPad, Mac and Apple TV on December 4th"
+- ↑ 1.1 Update Announcement - last accessed on 2023-02-04
+- ↑ Verified by User:Yuuyatails on 2025-10-18
+
+Both the demo on Steam, and the Xbox Store version on Windows, has the same issue with my DualSense Edge.
+- ↑ Verified by User:Al2009man on 2024-10-12
+
+Checked by plugging both DualShock 4 Controller and DualSense Controller and checked the game settings.
+
+As of Shrek Special Pack update, Gyro Aiming features are not supported on PC.
+- ↑ PowerWash Simulator multiplayer: How to play co-op with friends - last accessed on 2024-11-19
+
+Categories:
+- Windows
+- OS X
+- One-time game purchase
+- DLC
+- Subscription gaming service
+- No microtransactions
+- Singleplayer
+- Multiplayer
+- Real-time
+- Relaxed
+- First-person
+- Direct control
+- Simulation
+- Stylized
+- Games
+- Crossplay games
+- Self-hosting

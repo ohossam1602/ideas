@@ -1,0 +1,5 @@
+<<<OLD
+key names for jump and run not found in a reliable source |
+===NEW
+key names for jump and run not found in a reliable source; guess: Space and left Shift, as in the Classic preset of part 2 (Prima Games) |
+>>>

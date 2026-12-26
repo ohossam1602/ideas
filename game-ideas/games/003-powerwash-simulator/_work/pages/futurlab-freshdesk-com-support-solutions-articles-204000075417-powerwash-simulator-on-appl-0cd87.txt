@@ -1,0 +1,123 @@
+ADDRESS: https://futurlab.freshdesk.com/support/solutions/articles/204000075417-powerwash-simulator-on-apple-arcade-faqs
+READ ON: 2026-12-25
+
+# PowerWash Simulator on Apple Arcade: FAQs : FuturLab
+
+# PowerWash Simulator on Apple Arcade: FAQs
+
+Modified on Thu, 4 Dec, 2025 at 3:55 PM
+
+Will PowerWash Simulator Mobile be coming to Android?
+No, we don’t currently have plans to bring PowerWash Simulator mobile to Android Devices.
+
+Is there cross-save with other platforms?
+
+You can pick up your Apple Arcade save across your different compatible Apple devices. For example, when switching between iPhone and iPad. There is no cross-save between Apple devices and other devices, such as between iPhone and PlayStation.
+
+Will PWS also become compatible with macOS on Steam?
+
+No. As PowerWash Simulator is exclusive to Apple Arcade, it is currently distributed through the App Store to Arcade subscribers only.
+
+Will there be DLC for PWS Mobile?
+
+The SpongeBob SquarePants Special Pack will be available to play at launch, included with your Apple Arcade subscription. Follow our socials or join the Discord for news on future releases.
+
+Is there cross-play between platforms?
+
+On Apple Arcade, you will be able to play online multiplayer with other Apple devices, but not other platforms, such as PlayStation, Xbox, etc.
+
+Will any of the new features be on other platforms?
+
+All the features in PWS Mobile are custom to the Apple Arcade port and will not be coming to other platforms.
+
+Will I have to pay for the game/DLC?
+
+PWS Mobile is available through the Apple Arcade subscription service. There are no in-app purchases.
+
+I have faced an issue/bug in PWS Mobile
+
+Please log a ticket with our support portal - FuturLab Support
+
+How much is PWS Mobile?
+
+PWS Mobile is included in the Apple Arcade subscription, which costs £6.99/$6.99 per month.
+
+What custom features are included?
+
+PWS Mobile is essentially 1:1 when it comes to the core game experience, with a few notable changes and new features to make it more suitable for mobile gaming.
+
+UI: the UI was reskinned for Arcade so it feels more at home in mobile devices.
+
+Job Progress Smart List: new Arcade-exclusive feature that displays the remaining washables, with each being selectable. When a specific washable is selected by the player, an on-screen arrow indicates its direction, distance and elevation and the washable itself flashes to better highlight its location. Very helpful to locate the last bits of dirt hiding away.
+
+Quick Options menu: certain actions are in a quick-to-access dropdown menu, keeping full control at the player's fingertips but out of the main HUD.
+
+Hidable UI: button to fadeout or hide UI elements for players that prefer their HUD uncluttered.
+
+Controls: twin-stick touchscreen controls implementation on iOS, gamepad support on tvOS and visionOS, and mouse and keyboard on macOS. Controllers can be used on all platforms.
+
+Scratch Mode: a new mobile-friendly washing method that so far has been resonating the strongest with the people who have sampled the builds. Dubbed “Scratch Mode” by the devs, players can use their finger over the screen to engage the power washer and wash away the dirt! There’s an Offset setting in the Options menu that allows to determine the exact location where the washing action happens (either exactly under the player’s finger, or roughly up to 2cm above it).
+
+Nozzle Auto-Rotation: in the mobile version the nozzle rotates automatically to the most optimal orientation based on the player’s direction, making washing more fun and automating an action that requires an extra button press on other platforms.
+
+Auto-sprinting: sprinting happens automatically on mobile after pulling the left stick all the way up for about a second.
+
+Warp Points: to better simplify the experience of playing PowerWash Simulator on mobile, warp points were introduced in levels which allow players to teleport to higher places within them, reducing the reliance on scaffolding and ladders for traversal.
+
+Dirt Highlight colours: also available on other platforms, but we have an accessibility option allowing players to choose the colour of the dirt.
+
+Gyroscope support: also supported on PS5 and Switch, but mobile introduces an easy on/off button on screen. Also made an adjustment for auto-spraying mode, so players don't have to hold their finger on the screen at all times if auto-spraying and gyro looking.
+
+Haptics: supported on compatible Apple devices.
+
+Difficulty balance: washable thresholds and spray strength of washers have been tweaked to make the mobile experience more enjoyable. An option in the Settings lets players choose between 2 difficulty settings.
+
+First Time User Experience: intended as an introduction to the game, the first thing players see on their first run of the game is a 3D PWS logo they can wash using simplified controls, earning their first Game Center achievement for completing it.
+
+Multiplayer: Freeplay player cap reduced from 6 on the base game to 4 on the mobile version. Career maintains 2 players.
+
+Native builds: the game has native builds for iOS, tvOS, macOS and visionOS.
+
+What are the requirements to run PWS Mobile?
+
+iPhone - iOS 15.0 or later
+
+iPad - iPadOS 15.0 or later
+
+iPod touch - iOS 15.0 or later
+
+Mac - macOS 12.0 or later
+
+Apple Vision - visionOS 1.0 or later
+
+Apple TV - tvOS 15.0 or later
+
+## Was this article helpful?
+
+That’s Great!
+
+Thank you for your feedback
+
+Sorry! We couldn't be helpful
+
+Thank you for your feedback
+
+Feedback sent
+
+We appreciate your effort and will try to fix the article
+
+Print
+
+## Articles in this folder -
+- PowerWash Simulator 2: FAQs
+- PowerWash Simulator: FAQs
+- PowerWash Simulator on Apple Arcade: FAQs
+- PowerWash SPLASHOUT: FAQ
+
+## You may like to read -
+- PowerWash Simulator 2: FAQs
+- Supported Languages
+- PWSA - Multiplayer Connection Issues
+- PowerWash Simulator: FAQs
+
+0 of 0

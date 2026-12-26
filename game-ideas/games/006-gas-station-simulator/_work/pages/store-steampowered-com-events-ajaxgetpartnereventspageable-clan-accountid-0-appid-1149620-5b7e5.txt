@@ -1,0 +1,69 @@
+ADDRESS: https://store.steampowered.com/events/ajaxgetpartnereventspageable/?clan_accountid=0&appid=1149620&offset=260&count=1&l=english
+READ ON: 2026-12-25
+
+{
+ "events": [
+  {
+   "gid": "3347884906097397800",
+   "clan_steamid": "103582791465284088",
+   "event_name": "A little background",
+   "event_type": 28,
+   "appid": 1149620,
+   "server_address": null,
+   "server_password": null,
+   "rtime32_start_time": 1662138420,
+   "rtime32_end_time": 1662142020,
+   "comment_count": 0,
+   "creator_steamid": "0",
+   "last_update_steamid": "0",
+   "event_notes": "see announcement body",
+   "jsondata": "{\"localized_subtitle\":[\"We’d like to give you some insight into what in happening at the studio and what to expect going forward.\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_summary\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_title_image\":[\"8bc83114ad0807499f11dff0da18e50627cf9730.jpg\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_capsule_image\":[\"842debd21d9dd4ff3d7f16980c6e168fd9b4e9b7.jpg\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_spotlight_image\":[\"32dc1792e762852f0274ecd3cf11efed85a0fdd4.jpg\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"bSaleEnabled\":false,\"sale_show_creator\":false,\"sale_sections\":[],\"sale_browsemore_text\":\"\",\"sale_browsemore_url\":\"\",\"sale_browsemore_color\":\"\",\"sale_browsemore_bgcolor\":\"\",\"localized_sale_header\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_overlay\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_product_banner\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_product_mobile_banner\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_logo\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"sale_font\":\"\",\"sale_background_color\":\"\",\"sale_header_offset\":150,\"referenced_appids\":[],\"bBroadcastEnabled\":false,\"broadcastChatSetting\":\"hide\",\"default_broadcast_title\":\"#Broadcast_default_title_dev\",\"localized_broadcast_title\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_broadcast_left_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_broadcast_right_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"broadcast_whitelist\":[],\"bScheduleEnabled\":false,\"scheduleEntries\":[],\"library_spotlight\":true,\"library_spotlight_text\":true}",
+   "announcement_body": {
+    "gid": "3347884906097397801",
+    "clanid": "35762680",
+    "posterid": "0",
+    "headline": "A little background",
+    "posttime": 1662138480,
+    "updatetime": 1662138480,
+    "body": "[img]{STEAM_CLAN_IMAGE}/35762680/d7f195cf6a6124e02f6d16d8bb0880172978eb89.jpg[/img]\n\nWith our small wave of releases ahead of us, we figured it to be a good opportunity to give you some background information what is happening here at DRAGO entertainment and how those things impact Gas Station Simulator and its future.\n\nLet’s start with a bit of background. DRAGO entertainment is developing games since 1998. Most of the time we were creating games for others, but a few years back we decided to not do that anymore and switch to creating only our own games. \n\nThe initial plan for this new strategy was to reach its next major milestone after the release of Gas Station Simulator and [url=https://store.steampowered.com/app/1160920/Food_Truck_Simulator/]Food Truck Simulator[/url] as well as having [url=https://store.steampowered.com/app/1394960/Winter_Survival/]Winter Survival[/url] entered Early Access. We assumed all 3 games will be successful and earn the company a decent income. Thanks to all of you who bought Gas Station Simulator and made it that big of a success for us, we reached that milestone with the first game already. We did expect the game to be successful, but not [b]that[/b] successful. \n\nThat lead to massive changes in the studio. Things that we planned to start to happen around halfway through 2023 suddenly had to happen in mid-2022. Don’t us wrong, it is absolutely amazing that it happened, but it also caught us quite a bit off-guard and made us face some unexpected challenges.\n\nWe take great effort to remain a rather small, independent development studio and try to avoid the “bloat” that often comes with achieving a success earlier than expected, because in our experience that rarely ends well in the long run. This in turn makes us face various challenges. Most of them we handle really well, but we are still struggling a bit whenever we approach the release of projects. \n\nAnd this year we still have the launch of [url=https://store.steampowered.com/app/1160920/Food_Truck_Simulator/]Food Truck Simulator[/url] on September, 14th, [url=https://store.steampowered.com/app/1394960/Winter_Survival/]Winter Survival[/url]’s Early Access on October, 27th and before that a small DLC for Gas Station Simulator followed by another DLC at the end of the year. Yes, we will post more about those, soon.\n\nAnyway, that is a lot of things for a rather small team like us. To be able to make it happen, we have a portion of our developers switch from project to project whenever the pre-release phase is reached. This in turn slows down the work on their initial project, which clearly is a bit of a downside. \n\nOn the other hand, there is a massive upside to that approach: most of the developers here have deep knowledge of all the project which in turn allows us to use something from one game in another. Grab some nice feature, adapt it to the new environment and release it within a reasonable time. Something that would not be otherwise possible. \n\nThe way we work is also the reason, why on occasion we are a bit late with stuff. We have the best intentions and what to release things as soon as possible, but sometimes there are multiple members of the team of one game temporary working on another (like right now is the case with Gas Station Simulator and Food Truck Simulator) and there is just no way to avoid a delay here and there. Then again, once Food Truck Simulator and Winter Survival are released, some of the developers on those will help to speed things up on Gas Station Simulator so we should be able to provide a lot more content for the game next year.\n\nhttps://store.steampowered.com/app/1160920/Food_Truck_Simulator/\nWith Food Truck Simulator being tested and retested, some of the devs are back to Gas Station Simulator and ready to speed some things up, where the now smaller food truck team prepares to deal with any post-release issues and plans out further content for the game. This also means that for gas station our next step is the release of the next major update and will definitely happen within weeks, possibly even earlier with a few more folks now working on it. The two DLCs mentioned earlier are already being worked on for a while and we hope to speed the work on one of them considerably. \n\n\nhttps://store.steampowered.com/app/1394960/Winter_Survival/\nWhile Winter Survival's Early Access on 27.10.2022 is also pretty close, the situation here is a bit different. We initially planned to release a lot earlier, but there were some marketing bottlenecks and we decided to rather postpone. So for once we don't have the neck-breaking pre-release madness to deal with (or at least not nowhere to the extend we had with gas station or now with food truck) and won't be moving more developers from Gas Station Simulator there. They will continue to work on new improvements and content for the gas station so we really should be able to pick up the pace going forward :)\n\n\n",
+    "commentcount": 39,
+    "tags": [
+     "mod_reviewed",
+     "ModAct_969847436_1662143083_0"
+    ],
+    "language": 0,
+    "hidden": 0,
+    "forum_topic_id": "3423320123814606746",
+    "event_gid": "3347884906097397800",
+    "voteupcount": 422,
+    "votedowncount": 23,
+    "ban_check_result": 0,
+    "banned": 0
+   },
+   "published": 1,
+   "hidden": 0,
+   "rtime32_visibility_start": 0,
+   "rtime32_visibility_end": 0,
+   "broadcaster_accountid": 0,
+   "follower_count": 0,
+   "ignore_count": 0,
+   "forum_topic_id": "3423320123814606746",
+   "rtime32_last_modified": 1774255129,
+   "news_post_gid": "0",
+   "rtime_mod_reviewed": 1662143084,
+   "featured_app_tagid": 0,
+   "referenced_appids": [],
+   "build_id": 0,
+   "build_branch": "",
+   "unlisted": 0,
+   "rtime_created": 0,
+   "votes_up": 422,
+   "votes_down": 23,
+   "comment_type": "ForumTopic",
+   "gidfeature": "1628537372818270260",
+   "gidfeature2": "3423320123814606746",
+   "clan_steamid_original": "103582791465284088"
+  }
+ ],
+ "success": 1
+}

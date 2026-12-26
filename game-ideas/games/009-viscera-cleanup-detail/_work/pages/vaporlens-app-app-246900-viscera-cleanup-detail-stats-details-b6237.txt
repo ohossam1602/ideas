@@ -1,0 +1,153 @@
+ADDRESS: https://vaporlens.app/app/246900/viscera_cleanup_detail/stats/details
+READ ON: 2026-12-25
+
+# Viscera Cleanup Detail Stats Breakdown | VaporLens
+
+# Viscera Cleanup Detail Review Summary
+
+Last updated: 2026-04-03
+
+CardReview summary
+- Satisfying and unique cleaning mechanics gameplay
+- Good level, map design and cooperative gameplay
+- Positive overall game experience
+- Physics engine issues and bugs
+- Frustrating and tedious repetitive gameplay
+- Lack of tutorial, instructions and progression system
+
+## Categories
+
+Cleaning SimulationSandboxCooperative MultiplayerPhysics SimulationSingle-playerRelaxationComedy
+
+## Emotions
+
+## Archetypes
+
+Core metrics
+
+### Core business metrics
+
+Steam review mix, revenue model, and refund leakage.
+
+Steam review stats
+
+Steam rating
+
+Very Positive (8/10)
+
+Total reviews
+
+23,396
+
+Positive
+
+21,57892.2%
+
+Negative
+
+1,8187.8%
+
+Sales estimations
+
+Estimated sales count
+
+1,681,417
+
+Estimated revenue
+
+$21,841,607
+
+Game price
+
+$13
+
+Review → sale ratio
+
+Refund leakage
+
+Refund-intent reviews
+
+1035.78%
+
+Estimated copies lost
+
+7,402
+
+Estimated revenue lost
+
+$96,152
+
+Review pace
+
+### Statistical analysis
+
+Sentiment vs playtime and velocity signals.
+
+Sentiment × Playtime
+review counts
+| Bucket | Neg | Pos
+| ≤ 2h playtime | 1035.8% Avg playtime 0.8h | 683.8% Avg playtime 1.2h
+| > 2h playtime | 1528.5% Avg playtime 19.9h | 1,45881.9% Avg playtime 39.9h
+
+Velocity
+review pace
+| Avg/day | 0.4 rev/day
+| Last 30d | 3.6 rev/day
+| Quarterly | 25.9 rev/qtr
+| Days covered | 4,381.7 days
+
+Audience segments
+
+### Who is reviewing
+
+Buyer mixes, lifecycle phase, and Steam Deck signals.
+
+Buyer vs key activations
+
+Share of review volume
+
+1,781 total
+
+Organic purchasers1,38177.5%
+
+Voted up: 87%
+
+Key activations40022.5%
+
+Voted up: 82%
+
+Honeymoon vs endgame
+
+Based on hours played
+
+1,781 total
+
+First impression0-2h21512.1%
+
+Voted up: 47%
+
+Mid game2-10h66937.6%
+
+Voted up: 88%
+
+Late game10-20h33118.6%
+
+Voted up: 89%
+
+Endgame20h+56631.8%
+
+Voted up: 96%
+
+Steam Deck monitor
+
+Deck vs global sentiment
+
+0.79% of reviews
+
+Deck satisfaction
+
+71.4%
+
+Global baseline 85.7%
+
+14 Steam Deck-tagged reviews out of 23,396 total.

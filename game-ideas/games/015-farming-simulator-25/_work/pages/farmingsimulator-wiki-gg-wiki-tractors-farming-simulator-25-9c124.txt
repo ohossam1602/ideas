@@ -1,0 +1,630 @@
+ADDRESS: https://farmingsimulator.wiki.gg/wiki/Tractors/Farming_Simulator_25
+READ ON: 2026-12-25
+
+# Tractors: Farming Simulator 25 - The Farming Simulator Wiki
+
+From Farming Simulator Wiki
+
+< Tractors
+
+Jump to navigation Jump to search
+
+Not all tractors have same size, different tractor has different size, there are three types of tractor sizes - small (example on image: Same Virtus 135 RVShift and Massey Ferguson MF 5700 S), medium (example on image: Challenger MT600 Series, Valtra T Series and JCB Fastrac 4000 iCON Series) and large (example on image: Ford 976 Versatile and Case IH Steiger 715 Quadtrac).
+
+Tractors are vehicles capable of towing and operating almost any type of equipment in the game. Most of them can attach front loaders, most of them are perfect for grape and olive farming.
+
+A single tractor can perform nearly any job on your farm given the correct equipment, with very few exceptions. Although tractors are typically not the best vehicles for most jobs (e.g. Forestry, towing tippers, stacking pallets), a good tractor can fill in for any expensive machine you can't afford yet, and often costs much less to buy.
+
+Tractors include three categories in the shop: small, medium and large.
+
+The base game of Farming Simulator 25 offers 81 tractor models in total: 54 in base game (47 as of initial release, 8 more were added in various patches and content updates, 1 is an extra content that unlockable entering a code key), 8 are a parts of Plains & Prairies Pack, 6 are a parts of Mercedes-Benz Trucks Pack, 5 are a parts of Highlands Fishing Expansion and 6 are a parts of Beans & Alpacas Expansion.
+
+## Contents
+- 1 Update history
+- 2 List of tractors
+- 2.1 Small
+- 2.2 Medium
+- 2.3 Large
+- 3 Tractor Categories
+- 3.1 Small
+- 3.2 Medium
+- 3.3 Large
+- 3.4 Super-Large (Crawler Track/Articulated)
+- 4 Full tractor lists (not comparison with engine models)
+- 4.1 Sorted by year of production
+- 4.2 Sorted by minimal horsepower range
+- 4.3 Sorted by weight
+- 5 Media
+- 5.1 In-game tractor screenshots
+- 6 Trivia
+
+## Update history
+- 27 October 2026: Beans & Alpacas Expansion adds 1 Valtra brazilian tractor (BH4 HiTech), 2 New Holland brazilian tractors (8030 and T8 Series SA) and 3 John Deere worldwide tractors (5GF, 8R and 8RX High Horsepower Models).
+- 27 May 2026: Patch 1.19 adds John Deere 6M Series tractor.
+- 3 February 2026: Patch 1.16 adds Zetor Crystal 16045 tractor.
+- January 2026: Launch of ERTL 1:64 diecast model of Case IH Steiger 715 Quadtrac Farming Simulator Special Black Edition has a code that unlocks Case IH Steiger 715-785 Quadtrac Black Edition tractor in the game.
+- 2 December 2025: Patch 1.15 adds Case IH Vestrum Series and John Deere 9RX 710-830 tractors, it also updates Steiger Quadtrac tractor with adding Steiger 785 Quadtrac motor, front weight configuration and Steiger Special Edition skin.
+- 4 November 2025: Highlands Fishing Expansion adds 3 JCB Fastrac tractors (2000 4WS, 4000 iCON and 8000 iCON), the DEUTZ-FAHR Series 6230 TTV and New Holland T8000 Series tractors.
+- 9 September 2025: Mercedes-Benz Trucks Pack adds 6 tractors by Mercedes-Benz.
+- 3 June 2025: Plains & Prairies Pack adds 6 tractors by Versatile and 2 tractors by Ford.
+- 8 May 2025: Patch 1.8 adds Case IH Farmall C Series and Fiat 160-90 DT, it also adds ARION 570 motor for CLAAS ARION 500.
+- 20 February 2025: Patch 1.6 adds CLAAS ARION 500 and John Deere 6R 230-250 tractors.
+- 12 November 2024: During the initial release of Farming Simulator 25, the game included 47 tractors by different manufacturers.
+
+Because the game is based on Farming Simulator 25, it will be included here too.
+- 17 June 2026: Patch 1.19 adds John Deere 6M Series tractor.
+- 19 February 2026: Update 1.2.0.0 adds Case IH Vestrum Series, John Deere 9RX 710-830 and Zetor Crystal 16045 tractors, it also updates Steiger Quadtrac tractor with adding Steiger 785 Quadtrac motor, front weight configuration and Steiger Special Edition skin.
+- 9 December 2025: During the initial release of Farming Simulator Signature Edition, the game included 51 tractor from base game of Farming Simulator 25 and 6 Mercedes-Benz tractors from Mercedes-Benz Trucks Pack.
+
+## List of tractors
+
+### Small
+| Model | Brand | Image | Price | Minimum power HP | Maximum power HP | Year
+| Mercedes-Benz MB-Trac 700-900 | Mercedes-benz | FS25_Mercedes-Benz_MB-Trac_700-900.png | 35,000 | 65 | 85 | 1982
+| Landini REX 4 GT | Landini | FS25_Landini_REX_4_GT.png | 39,500 | 70 | 112 | 2019
+| John Deere 3650 | John-deere | FS25_John_Deere_3650.png | 45,000 | 116 | 116 | 1986
+| New Holland 8030 | John-deere | FS25_New Holland 30 Series.png | 47,500 | 122 | 122 | 2018
+| Mercedes-Benz MB-Trac 1000-1100 | Mercedes-benz | FS25_Mercedes-Benz_MB-Trac_1000-1100.png | 50,000 | 100 | 110 | 1987
+| JCB Fastrac 2000 4WS Series | JCB | FS25_JCB_Fastrac_2000_4WS_Series.png | 51,500 | 130 | 150 | 1998
+| Zetor Crystal 16045 | Zetor | FS25 Zetor Crystal 16045.png | 55,000 | 150 | 150 | 1978
+| New Holland TK4.80 Methane Power | New-holland | FS25_New_Holland_TK4.80_Methane_Power.png | 57,500 | 75 | 75 | 2021
+| Zetor PROXIMA HS | Zetor | FS25_Zetor_PROXIMA_HS.png | 60,000 | 76 | 117 | 2018
+| John Deere 5GF Series | John-deere | FS25_John_Deere_5GF_Series.png | 67,500 | 75 | 120 | 2022
+| Case IH Farmall C Series | Case-ih | FS25_Case_IH_Farmall_C_Series.png | 82,000 | 90 | 117 | 2015
+| Antonio Carraro Tony 10900 TTR | Antonio-carraro | FS25_Antonio_Carraro_Tony_10900_TTR.png | 83,500 | 98 | 98 | 2020
+| Fendt 200 V Vario | Fendt | FS25_Fendt_200_V_Vario.png | 91,000 | 79 | 114 | 2020
+| CLAAS ARION 470-410 | Claas | FS25_CLAAS_ARION_470-410.png | 91,500 | 90 | 155 | 2022
+| Iseki TJW | Iseki | FS25_Iseki_TJW.png | 92,000 | 123 | 123 | 2021
+| Massey Ferguson MF 5700 S | Massey-ferguson | FS25_Massey_Ferguson_MF_5700_S.png | 92,500 | 95 | 130 | 2018
+| Same Virtus 135 RVShift | Same | FS25_Same_Virtus_135_RVShift.png | 95,000 | 126 | 143 | 2023
+| Zetor FORTERRA HSX | Zetor | FS25_Zetor_FORTERRA_HSX.png | 95,000 | 117 | 136 | 2021
+| DEUTZ-FAHR 6C RVShift | Deutz-fahr | FS25_DEUTZ-FAHR_6C_RVShift.png | 95,000 | 126 | 143 | 2021
+| Antonio Carraro Mach 4R | Antonio-carraro | FS25_Antonio_Carraro_Mach_4R.png | 96,000 | 98 | 98 | 2018
+| Case IH Vestrum Series | Case-ih | Store vestrum130.png | 111,500 | 110 | 140 | 2021
+| John Deere 6M Series (95-125) | John-deere | FS25_John_Deere_6M_Series_95-125.png | 115,500 | 120 | 150 | 2024
+| Lindner Lintrac 130 | Lindner | FS25_Lindner_Lintrac_130.png | 123,000 | 136 | 136 | 2019
+| Rigitrac SKH 60 | Rigitrac | FS25_Rigitrac_SKH_60.png | 127,500 | 75 | 75 | 2021
+| Fendt 300 Vario | Fendt | FS25_Fendt_300_Vario.png | 134,500 | 113 | 142 | 2021
+| Fendt 500 Vario | Fendt | FS25_Fendt_500_Vario.png | 152,500 | 131 | 171 | 2021
+| CLAAS ARION 570-530 | Claas | FS25_CLAAS_ARION_550-530.png | 153,000 | 145 | 180 | 2025
+
+### Medium
+| Model | Brand | Image | Price | Minimum power HP | Maximum power HP | Year
+| Mercedes-Benz MB-Trac 1100-1500 | Mercedes-benz | FS25_Mercedes-Benz_MB-Trac_1100-1500.png | 55,000 | 110 | 150 | 1984
+| AGCO White 8010 Series | Agco-White | FS25_AGCO_White_8010_Series.png | 58,500 | 160 | 225 | 1998
+| Challenger MT600 Series | Challenger | FS25_Challenger_MT600_Series.png | 58,500 | 160 | 225 | 2002
+| Fiat 160-90 DT | Fiat | FS25_Fiat_160-90_DT.png | 63,500 | 160 | 180 | 1990
+| Mercedes-Benz MB-Trac 1300-1800 Turbo | Mercedes-benz | FS25_Mercedes-Benz_MB-Trac_1300-1800_Turbo.png | 70,000 | 125 | 180 | 1990
+| Mercedes-Benz Unimog U 1800-2400 | Mercedes-benz | FS25_Mercedes-Benz_Unimog_U_1800-2400.png | 70,500 | 180 | 240 | 1996
+| DEUTZ-FAHR AgroStar 8.31 | Deutz-fahr | FS25_DEUTZ-FAHR_AgroStar_8.31.png | 89,500 | 230 | 230 | 1994
+| Valtra BH4 HiTech Series | Valtra | FS25_Valtra BH4 HiTech Series.png | 98,500 | 154 | 208 | 2023
+| Zetor CRYSTAL HD | Zetor | FS25_Zetor_CRYSTAL_HD.png | 130,000 | 171 | 171 | 2021
+| Massey Ferguson MF 7S | Massey-ferguson | FS25_Massey_Ferguson_MF_7S.png | 149,500 | 155 | 210 | 2021
+| Kubota M8 SERIES | Kubota | FS25_Kubota_M8_SERIES.png | 153,500 | 180 | 200 | 2020
+| Valtra T Series | Valtra | FS25_Valtra_T_Series.png | 168,000 | 210 | 271 | 2021
+| JCB Fastrac 4000 iCON Series | JCB | FS25_JCB_Fastrac_4000_iCON_Series.png | 171,000 | 178 | 235 | 2022
+| John Deere 6R Series (145-185) | John-deere | FS25_John_Deere_6R_Series.png | 182,000 | 192 | 234 | 2022
+| Versatile Nemesis | Versatile | FS25_Versatile_Nemesis.png | 182,500 | 195 | 272 | 2020
+| DEUTZ-FAHR Series 6230 TTV | Deutz-fahr | FS25_DEUTZ-FAHR_Series_6230_TTV.png | 215,500 | 216 | 230 | 2021
+| STEYR Absolut CVT | Steyr | FS25_STEYR_Absolut_CVT.png | 239,500 | 224 | 302 | 2023
+| Case IH Puma Series | Case-ih | FS25_Case_IH_Puma_AFS_Connect.png | 239,500 | 224 | 302 | 2023
+| New Holland T7 LWB PLMI | New-holland | FS25_New_Holland_T7_LWB_PLMI.png | 239,500 | 224 | 302 | 2023
+| Fendt 700 Vario | Fendt | FS25_Fendt_700_Vario.png | 249,500 | 203 | 303 | 2022
+| DEUTZ-FAHR Series 7 TTV HD | Deutz-fahr | FS25_DEUTZ-FAHR_Series_7_TTV_HD.png | 251,500 | 247 | 247 | 2019
+| Mercedes-Benz Unimog U 527-535 | Mercedes-benz | FS25_Mercedes-Benz_Unimog_U_527-535.png | 261,000 | 272 | 354 | 2021
+| McCormick X8 VT-Drive | Mccormick | FS25_McCormick_X8_VT-Drive.png | 262,000 | 264 | 310 | 2022
+| DEUTZ-FAHR Series 8 TTV | Deutz-fahr | FS25_DEUTZ-FAHR_Series_8_TTV.png | 267,000 | 287 | 287 | 2020
+| John Deere 6R Series (230-250) | John-deere | FS25_John_Deere_6R_Series_230-250.png | 268,000 | 281 | 301 | 2022
+
+### Large
+| Model | Brand | Image | Price | Minimum power HP | Maximum power HP | Year
+| New Holland T8000 Series | New-holland | FS25_New_Holland_T8000_Series.png | 111,500 | 281 | 359 | 2007
+| Versatile 976 | Versatile | FS25_Versatile_976.png | 133,000 | 365 | 365 | 1985
+| Ford 976 Versatile | Ford | FS25_Ford_976_Versatile.png | 133,000 | 365 | 365 | 1988
+| Versatile 1156 | Versatile | FS25_Versatile_1156.png | 171,500 | 470 | 470 | 1986
+| Ford 1156 Versatile | Ford | FS25_Ford_1156_Versatile.png | 171,500 | 470 | 470 | 1988
+| New Holland T8 Series (South America) | New-holland | FS25_New Holland T8 Series SA.png | 204,500 | 315 | 429 | 2025
+| Versatile 1080 "Big Roy" | Versatile | FS25_Versatile_1080_Big_Roy.png | 219,000 | 600 | 600 | 1977
+| JCB Fastrac 8000 iCON Series | JCB | FS25_JCB_Fastrac_8000_iCON_Series.png | 224,000 | 306 | 348 | 2022
+| Valtra S Series | Valtra | FS25_Valtra_S_Series.png | 254,500 | 280 | 420 | 2023
+| Massey Ferguson MF 9S | Massey-ferguson | FS25_Massey_Ferguson_MF_9S.png | 259,000 | 285 | 425 | 2023
+| Versatile MFWD | Versatile | FS25_Versatile_MFWD.png | 259,500 | 300 | 400 | 2016
+| New Holland T8 GENESIS Series | New-holland | FS25_New_Holland_T8_GENESIS_Series.png | 292,000 | 351 | 415 | 2021
+| John Deere 7R Series | John-deere | FS25_John_Deere_7R_Series.png | 298,500 | 305 | 388 | 2020
+| John Deere 8R Series | John-deere | FS25_John_Deere_8R_Series.png | 312,500 | 326 | 458 | 2020
+| Fendt 900 Vario | Fendt | FS25_Fendt_900_Vario.png | 327,500 | 296 | 415 | 2019
+| Case IH Magnum Series | Case-ih | FS25_Case_IH_Magnum_AFS_Connect_Series.png | 351,000 | 374 | 435 | 2021
+| Fendt 1000 Vario | Fendt | FS25_Fendt_1000_Vario.png | 382,000 | 396 | 517 | 2015
+| John Deere 8RT Series | John-deere | FS25_John_Deere_8RT_Series.png | 405,500 | 357 | 458 | 2020
+| John Deere 8R Series (440-540) | John-deere | FS25_John Deere 8R Series High Horsepower.png | 452,500 | 496 | 599 | 2026
+| Fendt 1100 Vario MT | Fendt | FS25_Fendt_1100_Vario_MT.png | 465,000 | 511 | 673 | 2021
+| John Deere 9R Series (440-640) | John-deere | FS25_John_Deere_9R_Series.png | 468,500 | 484 | 691 | 2021
+| John Deere 8RX Series | John-deere | FS25_John_Deere_8RX_Series.png | 478,000 | 357 | 458 | 2020
+| Versatile DeltaTrack | Versatile | FS25_Versatile_DeltaTrack.png | 495,500 | 583 | 665 | 2022
+| John Deere 9RX Series (490-640) | John-deere | FS25_John_Deere_9RX_Series.png | 545,500 | 539 | 691 | 2021
+| CLAAS XERION 12 | Claas | FS25_CLAAS_XERION_12.png | 565,000 | 585 | 653 | 2024
+| John Deere 8RX Series (440-540) | John-deere | FS25_John Deere 8RX 440-540.png | 656,000 | 524 | 634 | 2026
+| Case IH Steiger Series | Case-ih | FS25_Case_IH_Steiger_715_Quadtrac.png | 685,000 | 778 | 853 | 2025
+| Case IH Steiger 715-785 Quadtrac Black Edition | Case-ih | FS25_Case_IH_Steiger_715-785_Quadtrac_Black_Edition.png | 685,000 | 778 | 853 | 2025
+| John Deere 9RX Series (710-830) | John-deere | Store series9RX830.png | 695,000 | 781 | 913 | 2024
+
+## Tractor Categories
+
+Tractors differ from one another mostly by Horsepower. A tractor's horsepower determines how much weight it can pull comfortably, and therefore what Implements it can operate and what Trailers it can tow. Therefore, tractors can be split into rough groups to show which tractors are suitable for which jobs.
+- Small (65 - 180 hp range)
+- Compact (less than 100 hp power)
+- Small (over 100 hp power)
+- Medium (110 - 354 hp range)
+- Medium Utility (≥150 hp power)
+- Medium (over 200 hp power)
+- Large (280 - 634 hp range)
+- Standard Large
+- Large with Unique Abilities
+- Super-Large - Crawler/Articulated (357 - 913 hp)
+- Super-Large Crawler
+- Suoer-Large Articulated 4WDs
+- Super-Large Articulated 4WD Crawlers
+- Super-Large 4WDs with configuration between wheels and crawlers
+- Super-Large Articulated w/ Unique Abilities
+
+### Small
+
+Example: New Holland 8030
+Horsepower range: 65 - 180 hp
+
+Small tractors are the cheapest and weakest of all tractors. Their low cost is pretty much their only advantage over other tractor categories. Most scenarios give the player at least one Small Tractor for free to start with, and more can easily be bought early on.
+
+Small tractors are not really suitable for fieldwork, since they can only operate the smallest Implements. Almost every type of Implement (such as Sowing Machines, Cultivators, Mowers, etc.) includes at least one model that's small enough to be carried and operated by a Small Tractor. These small Implements are really quite small, and take a lot of time to process even a single small field.
+
+Small tractors are technically capable of towing Tippers and Loading Wagons - but again, only the smallest models. Even the smallest tipper, when fully loaded, can pose a problem for a Small Tractor. Even a Car should be able to out-perform a Small Tractor when towing.
+
+Most Small tractors can be fitted a Front Loading Arm, allowing them to move cargo and Pallets. With an arm installed, a Small Tractor is a relatively decent choice for Animal Husbandry work. Nonetheless, it's important to remember that a Small Tractor is a very light vehicle - they tend to tip over when lifting heavy cargo, or when making sharp turns while carrying such cargo. Driving carefully, and attaching a Weight to the back of the Tractor, can help mitigate this problem.
+
+Overall, Small Tractors gradually become obsolete as you get the money to buy larger Tractor models.
+
+### Medium
+
+Example: Valtra BH4 HiTech Series
+Horsepower range: 110 - 354 hp
+
+Medium Tractors are a significant step up from Small Tractors in many different ways, mostly thanks to their powerful engine and increased stability.
+
+The engine of a Medium Tractor is powerful enough to operate medium field Implements, or a couple of small Implements simultaneously (e.g. two Mowers). When using these tools, a Medium tractor can complete its fieldwork a lot faster than a Small tractor would.
+
+Medium Tractors are the best vehicles for operating a Front Loading Arm. They are much heavier than Small Tractors, and this weight gives them much-needed stability when front-loading heavy cargo; they don't tip over as easily. All Medium Tractors in the base game can be upgraded with Wheel Weights or even Twin Wheels, increasing stability even more. This Stability when Front-Loading, coupled with a Tractor's innate ability to operate machinery and perform a wide variety of different jobs, makes Medium Front-Loading Tractors some of the best Loaders for Animal Husbandry.
+
+Medium MB-trac tractors have loader attacher on its back, they are compatible with STOLL ROBUST 30 HDPM back loader. Both MB-trac 1100-1500 and MB-trac 1300-1800 Turbo have unique ability to have back loader. John Deere 6R 230-250 can also attach Laforge EZ 1700 if has a configuration for attaching it.
+
+Finally, Medium Tractors are also powerful enough to tow most Tippers and Loading Wagons even when they are full of cargo. Medium Tractors are not very speedy, but if you need towing and can't get a faster (or stronger) vehicle to do it, a Medium Tractor should be able to fill in temporarily.
+
+Unimogs, which are also in Medium Tractors category, also good for tractor jobs - they are compatible for farming, grassland and transport. Unimogs are equipped with agriculture platform with capacity over 2000 L, which can be taken off. Unimogs without agriculture platform have bare frame, which is simply known as Agriculture Frame.
+
+### Large
+
+Example: John Deere 8RX Series (440-540)
+Horsepower range: 280 - 634 hp
+
+Large tractors are designed for field work, and have the necessary horsepower to operate any field machinery comfortably - with the exception of a few pieces of super-heavy equipment that require upwards of 500hp. Large implements make fieldwork - even on large fields - go smoothly and quickly. There are no vehicles more suitable for standard field work than Large tractors.
+
+Large tractors are also very good at towing Containers, even when they are fully loaded. Large tractors generally have the highest Maximum Speed of all tractor categories, and can move both containers and machinery from place to place rather quickly. The largest of the Large tractors have no problem towing massive Tippers to your silo or selling point, although they are not as good as a Truck for this job.
+
+Finally, note that Large Tractors do not have an attachment point for a Front Loading Arm, and therefore cannot do any lifting (the main exception is John Deere 7R Series tractor, which can attach unique front loader for it, it also has is a Laforge EZ 1700 weight which goes under the tractor). If you need a powerful vehicle for this (e.g. for Silage work), consider buying a Wheel Loader or Telehandler instead.
+
+### Super-Large (Crawler Track/Articulated)
+
+Example: John Deere 9RX Series (710-830), the strongest tractor of the game
+Horsepower range: 357 - 913 hp
+
+Super-Large tractors are incredibly powerful machines that rival (or even surpass) Trucks in sheer horsepower - but their cost is respectively high. These gigantic vehicles can perform field work using any machinery with ease, but their primary purpose is to operate super-heavy Implements, which even Large tractors may struggle with.
+
+Most Super-Large Tractors are fitted with a crawler track instead of wheels, giving them excellent traction on pretty much any surface. Wheeled Super-Large Tractors can instead be fitted with Triple Wheel upgrades to make them virtually impossible to flip over. All wheeled super-large tractors are often articulated (exception - CLAAS XERION 12). Versatile 1080 "Big Roy" is a super-large articulated tractor which has 8x8 drivetrain, this is the most unique tractor in Farming Simulator series which has more than 2 axles.
+
+The strongest of the Super-Large tractors are actually powerful enough to pull a massive Tipper when it is fully loaded, even uphill. On some maps, they may perform better than the strongest Truck when pulling such tippers.
+
+## Full tractor lists (not comparison with engine models)
+
+### Sorted by year of production
+- Versatile 1080 "Big Roy" (DLC): 1977
+- Zetor Crystal 16045: 1978
+- Mercedes-Benz MB-Trac 700-900 (DLC): 1982
+- Mercedes-Benz MB-Trac 1100-1500 (DLC): 1984
+- Versatile 976 (DLC): 1985
+- John Deere 3650: 1986
+- Versatile 1156 (DLC): 1986
+- Mercedes-Benz MB-Trac 1000-1100 (DLC): 1987
+- Ford 976 Versatile (DLC): 1988
+- Ford 1156 Versatile (DLC): 1988
+- Fiat 160-90 DT: 1990
+- Mercedes-Benz MB-Trac 1300-1800 Turbo (DLC): 1990
+- DEUTZ-FAHR AgroStar 8.31: 1994
+- Mercedes-Benz Unimog U 1800-2400 (DLC): 1996
+- AGCO White 8010 Series: 1998
+- JCB Fastrac 2000 4WS Series (DLC): 1998
+- Challenger MT600 Series: 2002
+- New Holland T8000 Series: 2008
+- Case IH Farmall C Series: 2015
+- Fendt 1000 Vario: 2015
+- Versatile MFWD (DLC): 2016
+- Zetor PROXIMA HS: 2018
+- Massey Ferguson MF 5700 S: 2018
+- Antonio Carraro Mach 4R: 2018
+- New Holland 8030: 2018
+- Landini REX 4 GT: 2019
+- Lindner Lintrac 130: 2019
+- DEUTZ-FAHR Series 7 TTV HD: 2019
+- Versatile Nemesis (DLC): 2019
+- Fendt 900 Vario: 2019
+- Fendt 200 V Vario: 2020
+- Antonio Carraro Tony 10900 TTR: 2020
+- Kubota M8 SERIES: 2020
+- DEUTZ-FAHR Series 8 TTV: 2020
+- John Deere 7R Series: 2020
+- John Deere 8R Series: 2020
+- John Deere 8RT Series: 2020
+- John Deere 8RX Series: 2020
+- Case IH Vestrum Series: 2021
+- New Holland TK4.80 Methane Power: 2021
+- Rigitrac SKH 60: 2021
+- Fendt 300 Vario: 2021
+- Zetor FORTERRA HSX: 2021
+- Iseki TJW: 2021
+- Fendt 500 Vario: 2021
+- DEUTZ-FAHR 6C RVShift: 2021
+- Massey Ferguson MF 7S: 2021
+- Zetor CRYSTAL HD: 2021
+- Valtra T Series: 2021
+- New Holland T8 GENESIS Series: 2021
+- Case IH Magnum AFS Connect Series: 2021
+- DEUTZ-FAHR Series 6230 TTV: 2021
+- John Deere 9R Series: 2021
+- Fendt 1100 Vario MT: 2021
+- John Deere 9RX Series (490-640): 2021
+- Mercedes-Benz Unimog U 527-535 (DLC): 2021
+- CLAAS ARION 470-410: 2022
+- John Deere 5GF Series: 2022
+- JCB Fastrac 4000 iCON Series: 2022
+- JCB Fastrac 8000 iCON Series: 2022
+- John Deere 6R Series (145-185): 2022
+- Fendt 700 Vario: 2022
+- McCormick X8 VT-Drive: 2022
+- John Deere 6R Series (230-250): 2022
+- Versatile DeltaTrack (DLC): 2022
+- Same Virtus 135 RVShift: 2023
+- Case IH Puma AFS Connect: 2023
+- New Holland T7 LWB PLMI: 2023
+- STEYR Absolut CVT: 2023
+- Valtra BH4 HiTech Series: 2023
+- Valtra S Series: 2023
+- John Deere 6M Series: 2024
+- Massey Ferguson MF 9S: 2024
+- CLAAS XERION 12: 2024
+- John Deere 9RX Series (710-830): 2024
+- CLAAS ARION 570-530: 2025
+- Case IH Steiger Series: 2025
+- New Holland T8 Series (South America): 2025
+- John Deere 8R Series (440-540): 2026
+- John Deere 8RX Series (440-540): 2026
+
+### Sorted by minimal horsepower range
+
+Fact that all tractors (except DLC ones) in vehicle store are sorted by minimal horsepower, the list sorts all base game and DLC tractors by minimal horsepower range without DLCs at the end:
+- Mercedes-Benz MB-Trac 700-900 (65-85 hp)
+- Landini REX 4 GT (70-112 hp)
+- New Holland TK4 Methane Power (75 hp)
+- Rigitrac SKH 60 (75 hp)
+- John Deere 5GF Series (75-120 hp)
+- Zetor Proxima HS (76-117 hp)
+- Fendt 200 V Vario (79-114 hp)
+- Case IH Farmall C Series (90-117 hp)
+- CLAAS ARION 470-410 (90-155 hp)
+- Massey Ferguson 5700 S (95-130 hp)
+- Antonio Carraro Tony 10900 TTR (98 hp)
+- Antonio Carraro Mach 4R (98 hp)
+- Mercedes-Benz MB-Trac 1000-1100 (100-110 hp)
+- John Deere 6M Series (105-138 hp)
+- Case IH Vestrum Series (110-140 hp)
+- Mercedes-Benz MB-Trac 1100-1500 (110-150 hp)
+- Fendt 300 Vario (113-142 hp)
+- John Deere 3650 (116 hp)
+- Zetor Forterra HSX (117-136 hp)
+- New Holland 8030 (122 hp)
+- Iseki TJW (123 hp)
+- Mercedes-Benz MB-Trac 1300-1800 Turbo (125-180 hp)
+- SAME Virtus (126-143 hp)
+- Deutz-Fahr 6C (126-143 hp)
+- JCB Fastrac 2000 4WS Series (130-150 hp)
+- Fendt 500 Vario (131-171 hp)
+- Lindner Lintrac 130 (136 hp)
+- CLAAS ARION 500 (145-180 hp)
+- Zetor Crystal 16045 (150 hp)
+- Valtra BH4 HiTech (154-208 hp)
+- Massey Ferguson 7S (155-210 hp)
+- Fiat 160-90 DT (160-180 hp)
+- Challenger MT600 (160-225 hp)
+- Agco White 8010 (160-225 hp)
+- Zetor Crystal HD (171 hp)
+- JCB Fastrac 4000 iCON Series (178-235 hp)
+- Kubota M8 Series (180-200 hp)
+- Mercedes-Benz Unimog U 1800-2400 (180 - 241 hp)
+- John Deere 6R 145-185 (192-234 hp)
+- Versatile Nemesis (DLC) (195-272 hp)
+- Fendt 700 Vario (203-303 hp)
+- Valtra T Series (210-271 hp)
+- DEUTZ-FAHR Series 6230 TTV (216-230 hp)
+- Case IH Puma AFS Connect (224-302 hp)
+- New Holland T7 LWB (224-302 hp)
+- Steyr Absolut (224-302 hp)
+- Deutz Agrostar 8.31 (230 hp)
+- Deutz-Fahr 7250 TTV HD (247 hp)
+- McCormick X8 VT-Drive (264-310 hp)
+- Mercedes-Benz Unimog U 527-535 (272 - 354 hp)
+- John Deere 6R 230-250 (281-301 hp)
+- New Holland T8000 Series (281-359 hp)
+- Deutz-Fahr Series 8 TTV (287 hp)
+- Valtra S Series (280-420 hp)
+- Massey Ferguson 9S (285-425 hp)
+- Fendt 900 Vario (296-415 hp)
+- Versatile MFWD (DLC) (300-400 hp)
+- John Deere 7R Series (305-388 hp)
+- JCB Fastrac 8000 iCON Series (306-348 hp)
+- New Holland T8 Series SA (315-429 hp)
+- John Deere 8R Series (326-458 hp)
+- New Holland T8 Genesis (351-435 hp)
+- John Deere 8RT Series (357-458 hp)
+- John Deere 8RX Series (357-458 hp)
+- Ford 976 Versatile (DLC) (365 hp)
+- Versatile 976 (365 hp)
+- Case IH Magnum AFS Connect (374-435 hp)
+- Fendt 1000 Vario (396-517 hp)
+- Ford 1156 Versatile (470 hp)
+- Versatile 1156 (470 hp)
+- John Deere 9R Series (484-691 hp)
+- John Deere 8R High Horsepower Series (496-599 hp)
+- Fendt 1100 Vario MT (511-673 hp)
+- John Deere 8RX High Horsepower Series (524-634 hp)
+- John Deere 9RX Series (539-691 hp)
+- Versatile DeltaTrack (583-665 hp)
+- CLAAS XERION 12 (585-653 hp)
+- Versatile 1080 "Big Roy" (600 hp)
+- Case IH Steiger Series (778-853 hp)
+- John Deere 9RX High Horsepower (781-913 hp)
+
+### Sorted by weight
+- Antonio Carraro Tony 10900 TTR (2.8 tons)
+- Landini REX 4 GT (2.9 tons)
+- Fendt 200 V Vario (3.1 tons)
+- Rigitrac SKH 60 (3.3 tons)
+- Antonio Carraro Mach 4R (3.3 tons)
+- John Deere 5GF (3.3 tons)
+- Mercedes-Benz MB-trac 700-900 (3.6 tons)
+- New Holland TK4 Methane Power (3.6 tons)
+- Case IH Farmall C Series (4 tons)
+- Zetor Proxima HS (4.5 tons)
+- Mercedes-Benz MB-trac 1000-1100 (4.5 tons)
+- Lindner Lintrac 130 (4.5 tons)
+- New Holland 8030 (4.5 tons)
+- Iseki TJW (4.6 tons)
+- Massey Ferguson 5700 S (4.8 tons)
+- Zetor Forterra HSX (4.9 tons)
+- Fendt 300 Vario (5 tons)
+- John Deere 3650 (5 tons)
+- Zetor Crystal 16045 (5 tons)
+- CLAAS ARION 470-410 (5.3 tons)
+- Case IH Vestrum Series (5.5 tons)
+- SAME Virtus RVShift (5.5 tons)
+- DEUTZ-FAHR 6C RVShift (5.5 tons)
+- Mercedes-Benz MB-trac 1100-1500 (5.6 tons)
+- Zetor Crystal HD (5.8 tons)
+- John Deere 6M Series (5.9 tons)
+- JCB Fastrac 2000 4WS Series (5.9 tons)
+- Mercedes-Benz MB-trac 1300-1800 Turbo (6.3 tons)
+- Fendt 500 Vario (6.5 tons)
+- CLAAS ARION 500 (6.6 tons)
+- Fiat 160-90 DT (6.7 tons)
+- Mercedes-Benz Unimog U 1800-2400 (6.8 tons)
+- Mercedes-Benz Unimog U 527-535 (6.9 tons)
+- Valtra T Series (7.3 tons)
+- Case IH Puma AFS Connect (7.3 tons)
+- New Holland T7 LWB PLMI (7.3 tons)
+- Steyr Absolut CVT (7.3 tons)
+- Massey Ferguson 7S (7.5 tons)
+- John Deere 6R 145-185 (7.9 tons)
+- Kubota M8 Series (8 tons)
+- Versatile Nemesis (8 tons)
+- Valtra BH4 HiTech (8.2 tons)
+- Deutz-Fahr AgroStar 8.31 (8.6 tons)
+- Deutz-Fahr Series 6230 TTV (8.8 tons)
+- Fendt 700 Vario (8.8 tons)
+- New Holland T8000 Series (9.1 tons)
+- Deutz-Fahr 7250 TTV HD (9.2 tons)
+- JCB Fastrac 4000 ICON Series (9.4 tons)
+- John Deere 6R 230-250 (9.5 tons)
+- Deutz-Fahr 8280 TTV (9.5 tons)
+- Challenger MT600 (10.3 tons)
+- AGCO White 8010 (10.3 tons)
+- New Holland T8 Series SA (10.4 tons)
+- McCormick X8 VT-Drive (11 tons)
+- New Holland T8 GENESIS Series (11 tons)
+- Fendt 900 Vario (11.3 tons)
+- John Deere 7R (11.4 tons)
+- Ford 1156 Versatile (11.6 tons)
+- Versatile 1156 (11.6 tons)
+- Valtra S Series (11.9 tons)
+- Massey Ferguson 9S (12 tons)
+- Case IH Magnum AFS Connect (12.2 tons)
+- JCB Fastrac 8000 iCON Series (12.4 tons)
+- Fendt 1000 Vario (14 tons)
+- John Deere 8R (15.3 tons)
+- John Deere 8RT (15.3 tons)
+- John Deere 8RX (15.3 tons)
+- Versatile MFWD (15.4 tons)
+- Ford 976 Versatile (16.4 tons)
+- Versatile 976 (16.4 tons)
+- John Deere 8R 440-540 (17 tons)
+- John Deere 9R 440-640 (20.9 tons)
+- John Deere 9RX 490-640 (20.9 tons)
+- Fendt 1100 Vario MT (21.3 tons)
+- John Deere 8RX 440-540 (22.7 tons)
+- CLAAS XERION 12 (26 tons)
+- Versatile 1080 "Big Roy" (26.1 tons)
+- Case IH Steiger Series (27.8 tons)
+- Versatile DeltaTrack (28.1 tons)
+- John Deere 9RX 710-830 (33.5 tons)
+
+## Media
+
+### In-game tractor screenshots
+
+Zetor Proxima HS
+
+Case IH Farmall C Series
+
+Antonio Carraro Tony 10900 TTR
+
+Antonio Carraro Mach 4R
+
+CLAAS ARION 470-410
+
+Case IH Vestrum Series
+
+John Deere 3650
+
+Iseki TJW
+
+Deutz-Fahr 6C RVShift
+
+CLAAS ARION 570-530
+
+Zetor Crystal 16045
+
+Mercedes-Benz MB-trac 700-900
+
+JCB Fastrac 2000 4WS Series (right of MF 8570 harvester)
+
+Fiat 160-90 DT
+
+Challenger MT600 Series
+
+AGCO White 8010 Series
+
+John Deere 6R 145-185
+
+Valtra T Series
+
+Case IH Puma Series
+
+New Holland T7 LWB PLMI
+
+Steyr Absolut CVT
+
+Deutz-Fahr AgroStar 8.31
+
+Deutz-Fahr 7250 TTV HD
+
+McCormick X8 VT-Drive
+
+John Deere 6R 230-250
+
+Versatile Nemesis
+
+Mercedes-Benz MB-trac 1300-1800 Turbo
+
+Mercedes-Benz Unimog U 1800-2400
+
+Valtra S Series
+
+Massey Ferguson 9S
+
+Fendt 900 Vario
+
+John Deere 7R Series
+
+John Deere 8R Series
+
+New Holland T8 GENESIS Series
+
+John Deere 8RT Series
+
+John Deere 8RX Series
+
+John Deere 9R 440-640
+
+John Deere 9RX 490-640
+
+Fendt 1100 Vario MT
+
+CLAAS XERION 12
+
+Case IH Steiger Series
+
+John Deere 9RX 710-830
+
+Versatile MFWD
+
+Ford 976 Versatile
+
+Versatile 1156
+
+Versatile 1080 Big Roy
+
+Versatile DeltaTrack
+
+New Holland T8000 Series
+
+JCB Fastrac 8000 iCON Series
+
+## Trivia
+- Most of tractors look same because of part of any group or the brand was acquired by different one:
+- Same Virtus and Deutz-Fahr 6C - Same and Deutz-Fahr are parts of SDF Group.
+- AGCO White 8010 and Challenger MT600 - Challenger and White are parts of AGCO, but MT600 was produced later than White.
+- Kubota M8 and Versatile Nemesis - both tractors were created with collaboration of Versatile and Kubota.
+- Case IH Puma AFS Connect, New Holland T7 LWB PLMI and Steyr Absolut CVT - Case IH, New Holland and Steyr are parts of CNH Industrial.
+- Versatile 976 and Ford Versatile 976, also Versatile 1156 and Ford Versatile 1156 - after Ford-New Holland bought Versatile in 1987, all Versatile tractors were produced under Ford-New Holland (with Versatile mention) brand from 1988 to 1993.
+- The Antonio Carraro Tigrecar 3200 GST was moved from "Small Tractors" (it was here in Farming Simulator 22) category to "Cars & Bikes" category because it appears to have a purpose like a car.
+- As of Patch 1.6, there are two John Deere 6R Series tractors - one is smaller, 6R Series (145-185), and one is large (230-250).
+- In FS25 game files, John Deere 6R Series 145-185 and 6R 230-250 are in the same folder with 6R Series series6R because the models are literally same but bigger and stronger:
+- 6R 145-185 is called in files as series6RLarge.
+- 6R 230-250 is called in files as series6RExtraLarge.
+- Originally there was another version of 6R Series in the files, a 6R 175-215, but later was replaced by 6R 145-185.
+- Same strategy as with 6R Series goes with John Deere 9RX Series after Patch 1.15 - one is standard 9RX Series (490-640), and one is a high horsepower 9RX Series (710-830).
+- Althrough it does not have the higher horsepower variant, 9R Series in Patch 1.15 was renamed to 9R Series (440-640).
+- Since Patch 1.6, all John Deere transmission names were fully revamped:
+- 6R Series (145-185)'s Variable (CVT) transmission was renamed to Variable (AUTOPOWR IVT).
+- 8R/RT/RX Series's Powershift transmission on 410 engine was renamed to eAutoPowr.
+- Most of tractors have compatibility with their branded front loaders, e.g. John Deere 6R 145-185 with 663R, John Deere 7R with 700M, 6R 230-250 with 683R, and Farmall C Series with L630.
+- Versatile 1080 "Big Roy" is the first only tractor in the series which has more than 2 axles, it has 8x8 articulated drivetrain.
+- Without counting DLCs, the oldest tractor in FS25 is a John Deere 3650, it was manufactured from 1986 to 1992 (first one built on 1986), and the most modern is Case IH Steiger 715-785 Quadtrac (if counting 785 Quadtrac), which was introduced in 2025.
+- If count DLCs, the oldest tractor in FS25 is a Versatile 1080 "Big Roy", it was designed and built in 1977, and the most modern are John Deere 8R and 8RX High Horsepower models, which were introduced in 2026.
+- The strongest tractor in FS25 is John Deere 9RX 710-830, with its max power on 9RX 830 motor is 913 hp.
+- It is also the heaviest tractor in the game with the maximal weight of 33.5 tons without any extra weight configuration.
+- Althrough does not counted as tractors, self-propelled slurry distributors by Vredo and Oxbo AT5105 have a function description of tractors.
+| Tractors in Farming Simulator 25
+
+| Small
+
+| Compact (≤100 hp) | Landini REX 4 GT - New Holland TK4.80 Methane Power - Rigitrac SKH 60 - Zetor PROXIMA HS - Fendt 200 V Vario - Case IH Farmall C Series - CLAAS ARION 470-410 - Massey Ferguson MF 5700 S - Antonio Carraro Tony 10900 TTR - Antonio Carraro Mach 4R - Mercedes-Benz MB-trac 700-900 (DLC) - John Deere 5GF Series (DLC)
+
+| Small (Over 100 hp) | Case IH Vestrum Series - Fendt 300 Vario - John Deere 3650 - Zetor FORTERRA HSX - John Deere 6M Series (95-125) - Iseki TJW - Fendt 500 Vario - Lindner Lintrac 130 - Same Virtus 135 RVShift - DEUTZ-FAHR 6C RVShift - CLAAS ARION 570-530 - Zetor Crystal 16045 - Mercedes-Benz MB-trac 1000-1100 (DLC - JCB Fastrac 2000 4WS Series (DLC) - New Holland 8030 (DLC)
+
+| Medium
+
+| Medium Utility (≤200 hp) | Massey Ferguson MF 7S - Challenger MT600 Series - AGCO White 8010 Series - Fiat 160-90 DT - Zetor Crystal HD - Kubota M8 SERIES - John Deere 6R Series (145-185) - Versatile Nemesis (DLC) - Mercedes-Benz MB-trac 1100-1500 (DLC) - Mercedes-Benz MB-trac 1300-1800 Turbo (DLC) - Mercedes-Benz Unimog U 1800-2400 (DLC) - JCB Fastrac 4000 iCON Series (DLC) - Valtra BH4 HiTech Series (DLC)
+
+| Medium (Over 200 hp) | Fendt 700 Vario - Valtra T Series - Case IH Puma Series - New Holland T7 LWB PLMI - STEYR Absolut CVT - DEUTZ-FAHR AgroStar 8.31 - DEUTZ-FAHR Series 7 TTV HD - McCormick X8 VT-Drive - John Deere 6R Series (230-250) - DEUTZ-FAHR Series 8 TTV - Mercedes-Benz Unimog U 527-535 (DLC) - DEUTZ-FAHR Series 6230 TTV (DLC)
+
+| Large
+
+| Large Low HP (Over 200 hp) | Valtra S Series - Massey Ferguson MF 9S - Fendt 900 Vario - New Holland T8000 Series (DLC)
+
+| Large Mid HP (Over 300 hp) | John Deere 7R Series - John Deere 8R Series (280-410) - New Holland T8 GENESIS Series - John Deere 8RT Series (310-410) - John Deere 8RX Series (310-410) - Case IH Magnum Series - Fendt 1000 Vario - Versatile MFWD (DLC) - Ford 976 Versatile (DLC) - Versatile 976 (DLC) - JCB Fastrac 8000 iCON Series (DLC) - New Holland T8 Series (South America) (DLC)
+
+| Large High HP (400-700 hp) | John Deere 9R Series (440-640) - Fendt 1100 Vario MT - John Deere 9RX Series (490-640) - CLAAS XERION 12 - Case IH Steiger Series - John Deere 9RX Series (710-830) - Ford 1156 Versatile (DLC) - Versatile 1156 (DLC) - Versatile 1080 "Big Roy" (DLC) - Versatile DeltaTrack (DLC) - John Deere 8R Series (440-540) (DLC) - John Deere 8RX Series (440-540) (DLC)
+
+Retrieved from "https://farmingsimulator.wiki.gg/wiki/Tractors/Farming_Simulator_25?oldid=82715"
+
+Categories:
+- Farming Simulator 25
+- Farming Simulator 25 Tractors
+
+Hidden category:
+- Pages using Tabber parser tag

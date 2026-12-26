@@ -1,0 +1,7348 @@
+ADDRESS: https://steamcommunity.com/sharedfiles/filedetails/?id=3671962454
+READ ON: 2026-12-25
+
+# Steam Community :: Guide :: Supermarket Simulator - Complete Product/Profit Guide (All DLCs included) + Profit Tracker Tool (Fan-made) - 04/2026
+
+Store Page
+
+Supermarket Simulator
+
+All Discussions Screenshots Artwork Broadcasts Videos News Guides Reviews
+
+### Supermarket Simulator
+
+Store Page
+
+Supermarket Simulator > Guides > Erèbes's Guides
+
+This item has been removed from the community because it violates Steam Community & Content Guidelines. It is only visible to you. If you believe your item has been removed by mistake, please contact Steam Support.
+
+This item is incompatible with Supermarket Simulator. Please see the instructions page for reasons why this item might not work within Supermarket Simulator.
+
+59 ratings
+
+Supermarket Simulator - Complete Product/Profit Guide (All DLCs included) + Profit Tracker Tool (Fan-made) - 04/2026
+
+By Erèbes
+
+A complete, tier-based breakdown of all products in Supermarket Simulator, including storage type, box size, shelf capacity, and profit calculations for V1.2.7(179) with all DLCs included.
+Perfect for optimizing your store layout, reducing restocking time, and maximizing profit at every stage of the game.
+
+You will also find a link to a Profit Tracker Tool. An unofficial fan-made profit tracking tool for Supermarket Simulator. Log your market prices, calculate online vs pickup profits, compare products side by side, and visualise your most profitable items live - all in a single HTML file that runs directly in your browser with no installation required.
+
+6
+
+2
+
+2
+
+Award
+
+Favorite
+
+Favorited
+
+Unfavorite
+
+Share
+
+This item has been added to your Favorites.
+
+Created by
+
+Erèbes
+Offline
+
+Category: Gameplay Basics, Loot, Maps or Levels, Modding or Configuration, Trading
+
+Languages: English
+
+Posted
+
+Updated
+
+26 Feb @ 4:13am
+
+19 Apr @ 8:32am
+| 5,474 | Unique Visitors
+| 137 | Current Favorites
+
+Guide Index
+
+Overview
+
+Introduction
+
+📊 Profit Tracker Tool (Fan-made) - New version 2.9
+
+Unique Items & Brands
+
+How to read the Tables
+
+Product License 0 - Store Lv1 - BASE PRODUCTS (No License Required)
+
+Product License 1 - Store Lv3 - $200
+
+Product License 2 - Store Lv6 - $400
+
+Product License 3 - Store Lv9 - $550
+
+Product License 4 - Store Lv9 - $550
+
+🪣 Product License 5 - Store Lv12 - $750
+
+Product License 6 - Store Lv12 - $750
+
+🍎 Product License 7 - Store Lv12 - $750 🥕
+
+❄️ Product License 8 - Store Lv13 - $1,100
+
+Product License 9 - Store Lv16 - $1,950
+
+Product License 10 - Store Lv16 - $1,950
+
+Product License 11 - Store Lv20 - $2,800
+
+🍎 Product License 12 - Store Lv25 - $3,000 🥕
+
+🍺 Product License 13 - Store Lv30 - $3,500
+
+Product License 14 - Store Lv30 - $3,500
+
+🪣 Product License 15 - Store Lv42 - $5,000
+
+Product License 16 - Store Lv42 - $5,000
+
+Product License 17 - Store Lv42 - $5,000
+
+Product License 18 - Store Lv56 - $9,500
+
+🍺 Product License 19 - Store Lv56 - $9,500
+
+Product License 20 - Store Lv56 - $9,500
+
+🍎 Product License 21 - Store Lv63 - $12,000 🥕
+
+🪣 Product License 22 - Store Lv70 - $16,000
+
+📖 Product License 23 - Store Lv70 - $16,000
+
+🐶 Product License 24 - Store Lv70 - $16,000 😺
+
+Product License 25 - Store Lv81 - $22,000
+
+🪣 Product License 26 - Store Lv81 - $22,000
+
+📖 Product License 27 - Store Lv81 - $22,000
+
+Product License 28 - Store Lv81 - $22,000
+
+🍺 Product License 29 - Store Lv90 - $30,000
+
+🥐 Bakery DLC 🥐
+
+👕 Clothing DLC 👖🥾
+
+📱 Electronics DLC 🔋
+
+🛠️ Hardware DLC 🪛
+
+🥫 Essentials DLC 🍼
+
+🍦 Ice Cream DLC 🍦
+
+🍨 Ice Cream Storage
+
+Profit Calculation
+
+🍎 Fruits & Vegetables : Special Profit Calculation 🥕
+
+Profit Calculation Breakdown
+
+Enjoy the game and happy managing 🛒
+
+Comments
+
+Introduction
+
+This guide is a structured breakdown of all products in Supermarket Simulator, organized by license tier to help you make smarter stocking and progression decisions.
+
+Instead of focusing on raw buy and sell prices (which can vary), this guide highlights what actually matters for optimizing your store: profit per item and profit per box, combined with storage type and shelf capacity. This allows you to quickly compare products and choose the most efficient ones for your layout and playstyle.
+
+General rule of thumb :
+- The money you spend to buy a box from the markets is included in the profit you make when you sell what’s inside.
+- If an item is expensive in the market, it’s usually better to go pick it up yourself instead of ordering it online.
+- If you don’t have much money, buy from the markets ! Everything is about 50% cheaper, so you can afford to buy more items.
+
+📊 Profit Tracker Tool (Fan-made) - New version 2.9
+
+Want to track your product profits, compare online vs pickup margins, and find your best earners like a true maniac ? I built a free browser-based tool for this - no install, no server, no account needed, just open the HTML file. Hope you'll try it 😊 and hopefully you'll like it
+
+🔗 Supermarket Simulator Profit Tracker[github.com]
+
+Download the HTML file, open it in your browser, and you're good to go. It includes default prices for game version 1.2.7 all DLC included - and if prices change with future updates or new products get added, no need to wait for an update, you can update the data yourself using the included CSV file.
+
+You can find more pictures of the tool here: Supermarket Simulator UI pictures[github.com] if you want to take a look.
+
+🪲 Found a bug? You can open an issue Here[github.com]
+💬 Want to chat? You can find me in the Supermarket Simulator Discord[discord.gg] under the username Nix - Erebe6666
+
+Unique Items & Brands
+
+Supermarket Simulator currently includes (without DLC):
+- 186 Total Products
+- 128 Product Categories
+- 135 Brands
+
+Supermarket Simulator currently includes (WITH all DLCs):
+- 294 Total Products
+- 235 Product Categories
+- 211 Brands
+
+With 27 articles 🟦🟥 Vending Machine compatible (Vending Machine DLC)
+
+Product variety plays an important role: stocking a wider range of items helps you gain more XP to increase Stoare level and unlock new licenses faster.
+
+However, not all products are equally profitable, so balancing variety (for progression) and efficiency (for profit) is key.
+
+How to read the Tables
+
+💻/Item Online 📦/Box Online 🚗/Item Pick up 📦/Box Pick up
+
+Product Category - Brand
+
+Storage type
+
+Items / Box
+
+Shelf Cap
+
+💻/Item
+
+📦/Box
+
+🚗/Item
+
+📦/Box
+
+Local Market
+
+📦Profit Difference per box
+
+⭐ Pick up Value
+
+Soda - Cola
+
+Fridge
+
+24
+
+12
+
+$2.08
+
+$49.92
+
+$2.33
+
+$55.92
+
+Deli and Grocery
+
+$6.00
+
+☆☆☆☆☆
+
+Small Recap: Profit is the money you keep after subtracting the cost of buying a product from its selling price
+
+In this table you can see that:
+- You'll need a fridge to display the article
+- Each box you buy contains 24 articles and only 12 can fit on a shelf, so 2 shelves will be needed to fit the content of 1 box.
+
+When ordering a box of Soda - Cola Online via the computer
+- Each sold bottle will give you a profit of $2.08
+- Each box of 24 bottles (or 2 shelves) sold will give you a profit of $49.92
+
+Compared to buying a box of Soda - Cola in the Deli and Grocery market
+- Each sold bottle will give you a profit of $2.33(so +$0.25 per bottle sold)
+- Each box of 24 bottles (or 2 shelves) sold will give you a profit of $55.92 (so +$6.00 per box sold)
+
+So you lose more time going by foot (at least until you can buy a car) but you get an extra $6.00 out of selling a full box of Cola.
+The more important the difference between ordering online and going on site, the more interesting it is for you to fetch it yourself.
+
+So this article offers you a nice profit but the difference between online order and pick up is below $10, so almost no added value in fetching it manually, might as well order it online.
+
+Product License 0 - Store Lv1 - BASE PRODUCTS (No License Required)
+
+💻/Item Online 📦/Box Online 🚗/Item Pick up 📦/Box Pick up 📦Profit Difference ⭐ Pick up Value
+
+On you very first day it's recommended to fetch all the articles manually to the Dely and Grocery Market as you will be able to buy twice as much.
+
+Product Category - Brand
+
+Storage type
+
+Items / Box
+
+Shelf Cap
+
+💻/Item
+
+📦/Box
+
+🚗/Item
+
+📦/Box
+
+Local Market
+
+📦Profit Difference per box
+
+⭐ Pick up Value
+
+Cereal - Chokipik
+
+Shelf
+
+12
+
+12
+
+$2.99
+
+$35.88
+
+$4.49
+
+$53.82
+
+Deli and Grocery
+
+$17.94
+
+⭐☆☆☆☆
+
+Sliced Bread - Ron's
+
+Shelf
+
+12
+
+12
+
+$2.97
+
+$35.64
+
+$3.47
+
+$41.58
+
+Deli and Grocery
+
+$5.94
+
+☆☆☆☆☆
+
+Flour - Kraftung
+
+Shelf
+
+8
+
+8
+
+$2.92
+
+$23.36
+
+$3.32
+
+$26.52
+
+Deli and Grocery
+
+$3.16
+
+☆☆☆☆☆
+
+Oil - Lespieds
+
+Shelf
+
+12
+
+12
+
+$3.00
+
+$36.00
+
+$3.75
+
+$45.00
+
+Deli and Grocery
+
+$9.00
+
+☆☆☆☆☆
+
+Pasta - Panzati
+
+Shelf
+
+8
+
+8
+
+$2.13
+
+$17.04
+
+$2.63
+
+$21.00
+
+Deli and Grocery
+
+$3.96
+
+☆☆☆☆☆
+
+Sugar Powdered - Susu
+
+Shelf
+
+12
+
+12
+
+$3.68
+
+$44.16
+
+$4.26
+
+$51.06
+
+Deli and Grocery
+
+$6.90
+
+☆☆☆☆☆
+
+Product License 1 - Store Lv3 - $200
+
+💻/Item Online 📦/Box Online 🚗/Item Pick up 📦/Box Pick up 📦Profit Difference ⭐ Pick up Value (🟦🟥 Vending Machine compatible)
+
+Product Category - Brand
+
+Storage type
+
+Items / Box
+
+Shelf Cap
+
+💻/Item
+
+📦/Box
+
+🚗/Item
+
+📦/Box
+
+Local Market
+
+📦Profit Difference per box
+
+⭐ Pick up Value
+
+🟦🟥 Bottled Water - Aoette
+
+Fridge
+
+16
+
+8
+
+$1.71
+
+$27.36
+
+$2.19
+
+$34.96
+
+Deli and Grocery
+
+$7.60
+
+☆☆☆☆☆
+
+Cheese - Compté
+
+Fridge
+
+9
+
+9
+
+$1.61
+
+$14.49
+
+$2.50
+
+$22.54
+
+Meat and Dairy
+
+$8.05
+
+☆☆☆☆☆
+
+Coffee Dark Roast - Narvalo
+
+Shelf
+
+8
+
+8
+
+$3.49
+
+$27.92
+
+$6.99
+
+$55.90
+
+Deli and Grocery
+
+$27.98
+
+⭐⭐☆☆☆
+
+Eggs - 8 pack - Bio
+
+Fridge
+
+12
+
+12
+
+$1.99
+
+$23.88
+
+$2.99
+
+$35.82
+
+Meat and Dairy
+
+$11.94
+
+⭐☆☆☆☆
+
+Milk - Bourlait
+
+Fridge
+
+16
+
+8
+
+$1.65
+
+$26.40
+
+$2.03
+
+$32.40
+
+Meat and Dairy
+
+$6.00
+
+☆☆☆☆☆
+
+Black Tea - Tea Palace
+
+Shelf
+
+20
+
+20
+
+$3.03
+
+$60.60
+
+$4.41
+
+$88.10
+
+Deli and Grocery
+
+$27.50
+
+⭐⭐☆☆☆
+
+Product License 2 - Store Lv6 - $400
+
+💻/Item Online 📦/Box Online 🚗/Item Pick up 📦/Box Pick up 📦Profit Difference ⭐ Pick up Value
+
+Product Category - Brand
+
+Storage type
+
+Items / Box
+
+Shelf Cap
+
+💻/Item
+
+📦/Box
+
+🚗/Item
+
+📦/Box
+
+Local Market
+
+📦Profit Difference per box
+
+⭐ Pick up Value
+
+Peanut Butter - PB's
+
+Shelf
+
+12
+
+12
+
+$2.45
+
+$29.40
+
+$3.93
+
+$47.10
+
+Deli and Grocery
+
+$17.70
+
+⭐☆☆☆☆
+
+Flour - Farine
+
+Shelf
+
+8
+
+8
+
+$2.79
+
+$22.32
+
+$4.79
+
+$38.28
+
+Deli and Grocery
+
+$15.96
+
+⭐☆☆☆☆
+
+Olive Oil - Tupiges
+
+Shelf
+
+12
+
+12
+
+$2.69
+
+$32.28
+
+$4.19
+
+$50.22
+
+Deli and Grocery
+
+$17.94
+
+⭐☆☆☆☆
+
+Pasta Spaghetti - €lo
+
+Shelf
+
+8
+
+8
+
+$2.77
+
+$22.16
+
+$4.70
+
+$37.56
+
+Deli and Grocery
+
+$15.40
+
+⭐☆☆☆☆
+
+Rice Basmati - Lustupacru
+
+Shelf
+
+10
+
+10
+
+$2.96
+
+$29.60
+
+$4.94
+
+$49.35
+
+Deli and Grocery
+
+$19.75
+
+⭐☆☆☆☆
+
+Salt - Laba
+
+Shelf
+
+16
+
+16
+
+$1.42
+
+$22.72
+
+$1.80
+
+$28.72
+
+Deli and Grocery
+
+$6.00
+
+☆☆☆☆☆
+
+Product License 3 - Store Lv9 - $550
+
+💻/Item Online 📦/Box Online 🚗/Item Pick up 📦/Box Pick up 📦Profit Difference ⭐ Pick up Value (🟦🟥 Vending Machine compatible)
+
+Product Category - Brand
+
+Storage type
+
+Items / Box
+
+Shelf Cap
+
+💻/Item
+
+📦/Box
+
+🚗/Item
+
+📦/Box
+
+Local Market
+
+📦Profit Difference per box
+
+⭐ Pick up Value
+
+🟦🟥 Bio Juice - Orange Juice
+
+Fridge
+
+16
+
+8
+
+$1.96
+
+$31.36
+
+$2.39
+
+$38.16
+
+Deli and Grocery
+
+$6.80
+
+☆☆☆☆☆
+
+🟦🟥 Soda - Cola
+
+Fridge
+
+24
+
+12
+
+$2.08
+
+$49.92
+
+$2.33
+
+$55.92
+
+Deli and Grocery
+
+$6.00
+
+☆☆☆☆☆
+
+🟦🟥 Soda - Zap
+
+Fridge
+
+24
+
+12
+
+$1.95
+
+$46.80
+
+$2.28
+
+$54.60
+
+Deli and Grocery
+
+$7.80
+
+☆☆☆☆☆
+
+🟦🟥 Bio Juice - Apple Juice
+
+Fridge
+
+16
+
+8
+
+$1.96
+
+$31.36
+
+$2.39
+
+$38.16
+
+Deli and Grocery
+
+$6.80
+
+☆☆☆☆☆
+
+Milk 6-pack - Labol
+
+Shelf
+
+6
+
+6
+
+$7.50
+
+$45.00
+
+$9.38
+
+$56.25
+
+Meat and Dairy
+
+$11.25
+
+⭐☆☆☆☆
+
+🟦🟥 Soda - Turko
+
+Fridge
+
+24
+
+12
+
+$1.72
+
+$41.28
+
+$1.92
+
+$46.08
+
+Deli and Grocery
+
+$4.80
+
+☆☆☆☆☆
+
+Product License 4 - Store Lv9 - $550
+
+💻/Item Online 📦/Box Online 🚗/Item Pick up 📦/Box Pick up 📦Profit Difference ⭐ Pick up Value (🟦🟥 Vending Machine compatible)
+
+Product Category - Brand
+
+Storage type
+
+Items / Box
+
+Shelf Cap
+
+💻/Item
+
+📦/Box
+
+🚗/Item
+
+📦/Box
+
+Local Market
+
+📦Profit Difference per box
+
+⭐ Pick up Value
+
+🟦🟥 Cake - Bon Papa
+
+Shelf
+
+15
+
+15
+
+$1.35
+
+$20.25
+
+$1.73
+
+$25.88
+
+Deli and Grocery
+
+$5.63
+
+☆☆☆☆☆
+
+Cake - Pépites
+
+Shelf
+
+18
+
+18
+
+$2.10
+
+$37.80
+
+$3.15
+
+$56.70
+
+Deli and Grocery
+
+$18.90
+
+⭐☆☆☆☆
+
+🟦🟥 Candy - Bonbek
+
+Shelf
+
+12
+
+12
+
+$2.19
+
+$26.28
+
+$3.19
+
+$38.22
+
+Deli and Grocery
+
+$11.94
+
+⭐☆☆☆☆
+
+Cereal - Crispy Chibli
+
+Shelf
+
+12
+
+12
+
+$3.12
+
+$37.44
+
+$4.37
+
+$52.44
+
+Deli and Grocery
+
+$15.00
+
+⭐☆☆☆☆
+
+🟦🟥 Chocolate Bar - Chocotte
+
+Shelf
+
+12
+
+12
+
+$2.14
+
+$25.68
+
+$3.03
+
+$36.36
+
+Deli and Grocery
+
+$10.68
+
+⭐☆☆☆☆
+
+🟦🟥 Yoghurt - Frügen
+
+Fridge
+
+30
+
+30
+
+$1.11
+
+$33.3
+
+$1.56
+
+$46.65
+
+Deli and Grocery
+
+$13.35
+
+⭐☆☆☆☆
+
+🪣 Product License 5 - Store Lv12 - $750
+
+💻/Item Online 📦/Box Online 🚗/Item Pick up 📦/Box Pick up 📦Profit Difference ⭐ Pick up Value
+
+Product Category - Brand
+
+Storage type
+
+Items / Box
+
+Shelf Cap
+
+💻/Item
+
+📦/Box
+
+🚗/Item
+
+📦/Box
+
+Local Market
+
+📦Profit Difference per box
+
+⭐ Pick up Value
+
+Bleach - Jajavevel
+
+Shelf
+
+8
+
+8
+
+$2.53
+
+$20.24
+
+$3.63
+
+$29.04
+
+Janitorial Supply
+
+$8.80
+
+☆☆☆☆☆
+
+Cleaner - Touprop
+
+Shelf
+
+12
+
+12
+
+$1.40
+
+$16.80
+
+$2.23
+
+$26.70
+
+Janitorial Supply
+
+$9.90
+
+☆☆☆☆☆
+
+Dishwasher Tablet - Cleandish
+
+Shelf
+
+12
+
+6
+
+$7.29
+
+$87.48
+
+$13.92
+
+$166.98
+
+Janitorial Supply
+
+$79.50
+
+⭐⭐⭐ ☆☆
+
+Hand Soap - Savion
+
+Shelf
+
+12
+
+12
+
+$1.35
+
+$16.20
+
+$1.73
+
+$20.70
+
+Janitorial Supply
+
+$4.50
+
+☆☆☆☆☆
+
+Shampoo - Kaya
+
+Shelf
+
+12
+
+12
+
+$2.39
+
+$28.68
+
+$4.23
+
+$50.70
+
+Janitorial Supply
+
+$22.02
+
+⭐☆☆☆☆
+
+Toilet Paper - Poudou
+
+Shelf
+
+4
+
+2
+
+$5.14
+
+$20.56
+
+$10.28
+
+$41.10
+
+Janitorial Supply
+
+$20.54
+
+⭐☆☆☆☆
+
+Product License 6 - Store Lv12 - $750
+
+💻/Item Online 📦/Box Online 🚗/Item Pick up 📦/Box Pick up 📦Profit Difference ⭐ Pick up Value
+
+Product Category - Brand
+
+Storage type
+
+Items / Box
+
+Shelf Cap
+
+💻/Item
+
+📦/Box
+
+🚗/Item
+
+📦/Box
+
+Local Market
+
+📦Profit Difference per box
+
+⭐ Pick up Value
+
+Cheese Mozzarella - Don Bernardo
+
+Fridge
+
+9
+
+9
+
+$2.30
+
+$20.70
+
+$3.74
+
+$33.66
+
+Meat and Dairy
+
+$12.96
+
+⭐☆☆☆☆
+
+Cheese Parmesan - Don Bernardo
+
+Fridge
+
+9
+
+9
+
+$2.33
+
+$20.97
+
+$3.88
+
+$34.92
+
+Meat and Dairy
+
+$13.95
+
+⭐☆☆☆☆
+
+Honey - Hone
+
+Shelf
+
+12
+
+12
+
+$4.61
+
+$55.32
+
+$7.91
+
+$94.86
+
+Deli and Grocery
+
+$39.54
+
+⭐⭐☆☆☆
+
+Tuna - Stark
+
+Fridge
+
+16
+
+8
+
+$2.45
+
+$39.20
+
+$4.90
+
+$78.32
+
+Meat and Dairy
+
+$39.12
+
+⭐⭐☆☆☆
+
+Eggs - 4 pack - Bio
+
+Fridge
+
+12
+
+12
+
+$1.14
+
+$13.68
+
+$1.64
+
+$19.62
+
+Meat and Dairy
+
+$5.94
+
+☆☆☆☆☆
+
+Sugar Powdered - Pablo
+
+Shelf
+
+12
+
+12
+
+$6.00
+
+$72.00
+
+$9.00
+
+$108.00
+
+Deli and Grocery
+
+$36.00
+
+⭐⭐☆☆☆
+
+🍎 Product License 7 - Store Lv12 - $750 🥕
+
+💻/Weight Online 📦/Box Online 🚗/Weight Pick up 📦/Box Pick up 📦Profit Difference ⭐ Pick up Value
+
+Product
+
+Storage type
+
+Weight / Box
+
+💻 / Weight Unit
+
+📦 / Box
+
+🚗 / Weight Unit
+
+📦 / Box
+
+Local Market
+
+📦Profit Difference per box
+
+⭐ Pick up Value
+
+Apple
+
+Produce Stall
+
+5.04
+
+$14.70
+
+$74.09
+
+$20.83
+
+$104.96
+
+Green Market
+
+$30.87
+
+⭐⭐☆☆☆
+
+Tomato
+
+Produce Stall
+
+5.040302267
+
+$14.29
+
+$72.03
+
+$20.25
+
+$102.05
+
+Green Market
+
+$30.02
+
+⭐⭐☆☆☆
+
+Carrot
+
+Produce Stall
+
+4.021212121
+
+$3.90
+
+$15.68
+
+$5.55
+
+$22.32
+
+Green Market
+
+$6.64
+
+☆☆☆☆☆
+
+Garlic
+
+Produce Stall
+
+4.02
+
+$13.20
+
+$53.06
+
+$18.70
+
+$75.17
+
+Green Market
+
+$22.11
+
+⭐☆☆☆☆
+
+Kiwi
+
+Produce Stall
+
+5.04
+
+$7.50
+
+$37.80
+
+$10.63
+
+$53.55
+
+Green Market
+
+$15.75
+
+⭐☆☆☆☆
+
+Lemon
+
+Produce Stall
+
+5.004780115
+
+$12.55
+
+$62.81
+
+$17.78
+
+$88.99
+
+Green Market
+
+$26.18
+
+⭐⭐☆☆☆
+
+Mango
+
+Produce Stall
+
+5.099688474
+
+$7.70
+
+$39.27
+
+$10.91
+
+$55.64
+
+Green Market
+
+$16.37
+
+⭐☆☆☆☆
+
+Mushroom
+
+Produce Stall
+
+1.008433735
+
+$9.96
+
+$10.04
+
+$14.11
+
+$14.23
+
+Green Market
+
+$4.19
+
+☆☆☆☆☆
+
+❄️ Product License 8 - Store Lv13 - $1,100
+
+💻/Item Online 📦/Box Online 🚗/Item Pick up 📦/Box Pick up 📦Profit Difference ⭐ Pick up Value
+
+Product Category - Brand
+
+Storage type
+
+Items / Box
+
+Shelf Cap
+
+💻/Item
+
+📦/Box
+
+🚗/Item
+
+📦/Box
+
+Local Market
+
+📦Profit Difference per box
+
+⭐ Pick up Value
+
+Butter - Paysan
+
+Fridge
+
+24
+
+24
+
+$1.08
+
+$25.92
+
+$1.86
+
+$44.52
+
+Deli and Grocery
+
+$18.60
+
+⭐☆☆☆☆
+
+Cereal - Honey Bees
+
+Shelf
+
+12
+
+12
+
+$2.47
+
+$29.64
+
+$3.85
+
+$46.14
+
+Deli and Grocery
+
+$16.50
+
+⭐☆☆☆☆
+
+Chicken - Mwef
+
+Freezer
+
+4
+
+4
+
+$3.67
+
+$14.68
+
+$6.50
+
+$25.98
+
+Meat and Dairy
+
+$11.30
+
+⭐☆☆☆☆
+
+French Fries - Vandame's
+
+Freezer
+
+12
+
+12
+
+$2.40
+
+$28.80
+
+$4.25
+
+$50.94
+
+Deli and Grocery
+
+$22.14
+
+⭐☆☆☆☆
+
+Pizza Mixed - DeNiro
+
+Freezer
+
+32
+
+16
+
+$2.28
+
+$72.96
+
+$3.71
+
+$118.56
+
+Deli and Grocery
+
+$45.60
+
+⭐⭐☆☆☆
+
+Potato Bag - Miam
+
+Shelf
+
+4
+
+2
+
+$1.77
+
+$7.08
+
+$3.55
+
+$14.18
+
+Deli and Grocery
+
+$7.10
+
+☆☆☆☆☆
+
+Product License 9 - Store Lv16 - $1,950
+
+💻/Item Online 📦/Box Online 🚗/Item Pick up 📦/Box Pick up 📦Profit Difference ⭐ Pick up Value (🟦🟥 Vending Machine compatible)
+
+Product Category - Brand
+
+Storage type
+
+Items / Box
+
+Shelf Cap
+
+💻/Item
+
+📦/Box
+
+🚗/Item
+
+📦/Box
+
+Local Market
+
+📦Profit Difference per box
+
+⭐ Pick up Value
+
+Cheese - Mimolette
+
+Fridge
+
+9
+
+9
+
+$1.87
+
+$16.83
+
+$2.97
+
+$26.73
+
+Meat and Dairy
+
+$9.90
+
+☆☆☆☆☆
+
+Coffee Light Roast - Narvalo
+
+Shelf
+
+8
+
+8
+
+$4.69
+
+$37.52
+
+$8.30
+
+$66.40
+
+Deli and Grocery
+
+$28.88
+
+⭐⭐☆☆☆
+
+🟦🟥 Bottled Water - Montcuq
+
+Fridge
+
+16
+
+8
+
+$1.83
+
+$29.28
+
+$2.33
+
+$37.20
+
+Deli and Grocery
+
+$7.92
+
+☆☆☆☆☆
+
+Eggs - 12 pack - Bio
+
+Fridge
+
+12
+
+12
+
+$3.29
+
+$39.48
+
+$4.79
+
+$57.42
+
+Meat and Dairy
+
+$17.94
+
+⭐☆☆☆☆
+
+Pasta Elbows - Lustupacru
+
+Shelf
+
+8
+
+8
+
+$2.56
+
+$20.48
+
+$4.34
+
+$34.68
+
+Deli and Grocery
+
+$14.20
+
+⭐☆☆☆☆
+
+Sugar Brown - Susu
+
+Shelf
+
+12
+
+12
+
+$2.28
+
+$27.36
+
+$4.56
+
+$54.66
+
+Deli and Grocery
+
+$27.30
+
+⭐⭐☆☆☆
+
+Tea Green - Tea Palace
+
+Shelf
+
+20
+
+20
+
+$2.09
+
+$41.80
+
+$4.71
+
+$94.10
+
+Deli and Grocery
+
+$52.30
+
+⭐⭐⭐ ☆☆
+
+Product License 10 - Store Lv16 - $1,950
+
+💻/Item Online 📦/Box Online 🚗/Item Pick up 📦/Box Pick up 📦Profit Difference ⭐ Pick up Value
+
+Product Category - Brand
+
+Storage type
+
+Items / Box
+
+Shelf Cap
+
+💻/Item
+
+📦/Box
+
+🚗/Item
+
+📦/Box
+
+Local Market
+
+📦Profit Difference per box
+
+Pick up Value
+
+Moussaka - Ronpoint
+
+Fridge
+
+24
+
+12
+
+$6.76
+
+$162.24
+
+$10.32
+
+$247.68
+
+Deli and Grocery
+
+$85.44
+
+⭐⭐⭐ ☆☆
+
+Salmon - Nordic Harbor
+
+Fridge
+
+20
+
+20
+
+$3.78
+
+$75.60
+
+$6.93
+
+$138.60
+
+Meat and Dairy
+
+$63.00
+
+⭐⭐⭐ ☆☆
+
+Scallop Gratin - Prypiat
+
+Fridge
+
+24
+
+12
+
+$1.69
+
+$40.56
+
+$2.63
+
+$63.12
+
+Deli and Grocery
+
+$22.56
+
+⭐☆☆☆☆
+
+Steak - Bovora
+
+Fridge
+
+32
+
+32
+
+$4.05
+
+$129.60
+
+$8.55
+
+$273.44
+
+Meat and Dairy
+
+$143.84
+
+⭐⭐⭐ ⭐⭐
+
+Sushi Large - Ulego
+
+Fridge
+
+8
+
+4
+
+$7.28
+
+$58.24
+
+$16.39
+
+$131.08
+
+Meat and Dairy
+
+$72.84
+
+⭐⭐⭐ ☆☆
+
+Sushi Small- Ulego
+
+Fridge
+
+16
+
+8
+
+$5.44
+
+$87.04
+
+$13.22
+
+$211.44
+
+Meat and Dairy
+
+$124.40
+
+⭐⭐⭐ ⭐☆
+
+Veal Chop - Bovora
+
+Fridge
+
+32
+
+32
+
+$5.95
+
+$190.40
+
+$10.91
+
+$349.12
+
+Meat and Dairy
+
+$158.72
+
+⭐⭐⭐ ⭐⭐
+
+Product License 11 - Store Lv20 - $2,800
+
+💻/Item Online 📦/Box Online 🚗/Item Pick up 📦/Box Pick up 📦Profit Difference ⭐ Pick up Value
+
+Product Category - Brand
+
+Storage type
+
+Items / Box
+
+Shelf Cap
+
+💻/Item
+
+📦/Box
+
+🚗/Item
+
+📦/Box
+
+Local Market
+
+📦Profit Difference per box
+
+⭐ Pick up Value
+
+Crab Stick - Sans
+
+Freezer
+
+24
+
+24
+
+$4.09
+
+$98.16
+
+$7.02
+
+$168.36
+
+Deli and Grocery
+
+$70.20
+
+⭐⭐⭐ ☆☆
+
+Hot Sauce - Hothot
+
+Shelf
+
+12
+
+12
+
+$1.70
+
+$20.40
+
+$2.84
+
+$34.02
+
+Deli and Grocery
+
+$13.62
+
+⭐☆☆☆☆
+
+Icecream Chocolate - MaxiCone
+
+Freezer
+
+24
+
+12
+
+$1.87
+
+$44.88
+
+$3.43
+
+$82.32
+
+Deli and Grocery
+
+$37.44
+
+⭐⭐☆☆☆
+
+Ketchup - Kekette
+
+Shelf
+
+12
+
+12
+
+$1.09
+
+$13.08
+
+$2.09
+
+$25.02
+
+Deli and Grocery
+
+$11.94
+
+⭐☆☆☆☆
+
+Mayonnaise - Yoyo
+
+Shelf
+
+12
+
+12
+
+$3.14
+
+$37.68
+
+$6.63
+
+$79.56
+
+Deli and Grocery
+
+$41.88
+
+⭐⭐☆☆☆
+
+Pizza Cheddar - ChezzyPizz
+
+Freezer
+
+32
+
+16
+
+$3.13
+
+$100.16
+
+$5.74
+
+$183.52
+
+Deli and Grocery
+
+$83.36
+
+⭐⭐⭐ ☆☆
+
+🍎 Product License 12 - Store Lv25 - $3,000 🥕
+
+💻/Weight Online 📦/Box Online 🚗/Weight Pick up 📦/Box Pick up 📦Profit Difference ⭐ Pick up Value
+
+Product
+
+Storage type
+
+Weight / Box
+
+💻 / Weight Unit
+
+📦 / Box
+
+🚗 / Weight Unit
+
+📦 / Box
+
+Local Market
+
+📦Profit Difference per box
+
+⭐ Pick up Value
+
+Melon
+
+Produce Stall
+
+9
+
+$2.50
+
+$22.50
+
+$3.54
+
+$31.86
+
+Green Market
+
+$9.36
+
+☆☆☆☆☆
+
+Onion
+
+Produce Stall
+
+5.040776699
+
+$6.18
+
+$31.15
+
+$8.76
+
+$44.13
+
+Green Market
+
+$12.98
+
+⭐☆☆☆☆
+
+Pear
+
+Produce Stall
+
+5.03963964
+
+$6.66
+
+$33.56
+
+$9.44
+
+$47.55
+
+Green Market
+
+$13.99
+
+⭐☆☆☆☆
+
+Pineapple
+
+Produce Stall
+
+5
+
+$2.74
+
+$13.70
+
+$3.88
+
+$19.40
+
+Green Market
+
+$5.70
+
+☆☆☆☆☆
+
+Potato
+
+Produce Stall
+
+5.118932039
+
+$4.94
+
+$25.29
+
+$7.00
+
+$35.83
+
+Green Market
+
+$10.55
+
+⭐☆☆☆☆
+
+Squash
+
+Produce Stall
+
+10.40068493
+
+$3.50
+
+$36.40
+
+$4.96
+
+$51.59
+
+Green Market
+
+$15.19
+
+⭐☆☆☆☆
+
+Zucchini
+
+Produce Stall
+
+4.92
+
+$9.30
+
+$45.76
+
+$13.18
+
+$64.82
+
+Green Market
+
+$19.07
+
+⭐☆☆☆☆
+
+Watermelon
+
+Produce Stall
+
+40
+
+$0.49
+
+$19.60
+
+$0.70
+
+$27.80
+
+Green Market
+
+$8.20
+
+☆☆☆☆☆
+
+Artichoke
+
+Produce Stall
+
+4.800539084
+
+$8.90
+
+$42.73
+
+$12.61
+
+$60.54
+
+Green Market
+
+$17.81
+
+⭐☆☆☆☆
+
+🍺 Product License 13 - Store Lv30 - $3,500
+
+💻/Item Online 📦/Box Online 🚗/Item Pick up 📦/Box Pick up 📦Profit Difference ⭐ Pick up Value (🟦🟥 Vending Machine compatible)
+
+Product Category - Brand
+
+Storage type
+
+Items / Box
+
+Shelf Cap
+
+💻/Item
+
+📦/Box
+
+🚗/Item
+
+📦/Box
+
+Local Market
+
+📦Profit Difference per box
+
+⭐ Pick up Value
+
+Beer Blonde Ale - 6 pack - Fess
+
+Shelf
+
+18
+
+18
+
+$3.38
+
+$60.84
+
+$7.61
+
+$136.89
+
+Liquor Store
+
+$76.05
+
+⭐⭐⭐ ☆☆
+
+Beer Blonde Ale - Keg - Fess
+
+Shelf
+
+6
+
+6
+
+$4.40
+
+$26.40
+
+$15.39
+
+$92.34
+
+Liquor Store
+
+$65.94
+
+⭐⭐⭐ ☆☆
+
+🟦🟥 Beer Blonde Ale - Fess
+
+Fridge
+
+15
+
+15
+
+$1.40
+
+$21.00
+
+$2.23
+
+$33.38
+
+Liquor Store
+
+$12.38
+
+⭐☆☆☆☆
+
+🟦🟥 Beer Lager - Teochew
+
+Fridge
+
+15
+
+15
+
+$1.75
+
+$26.25
+
+$3.00
+
+$45.00
+
+Liquor Store
+
+$18.75
+
+⭐☆☆☆☆
+
+🟦🟥 Chips - Covidos
+
+Shelf
+
+16
+
+8
+
+$2.28
+
+$36.48
+
+$3.91
+
+$62.48
+
+Deli and Grocery
+
+$26.00
+
+⭐⭐☆☆☆
+
+Houmous - Bibi
+
+Fridge
+
+16
+
+8
+
+$1.44
+
+$23.04
+
+$2.75
+
+$43.92
+
+Deli and Grocery
+
+$20.88
+
+⭐☆☆☆☆
+
+Vodka - Eay
+
+Shelf
+
+12
+
+12
+
+$3.46
+
+$41.52
+
+$7.79
+
+$93.48
+
+Liquor Store
+
+$51.96
+
+⭐⭐⭐ ☆☆
+
+Product License 14 - Store Lv30 - $3,500
+
+💻/Item Online 📦/Box Online 🚗/Item Pick up 📦/Box Pick up 📦Profit Difference ⭐ Pick up Value (🟦🟥 Vending Machine compatible)
+
+Product Category - Brand
+
+Storage type
+
+Items / Box
+
+Shelf Cap
+
+💻/Item
+
+📦/Box
+
+🚗/Item
+
+📦/Box
+
+Local Market
+
+📦Profit Difference per box
+
+⭐ Pick up Value
+
+🟦🟥 Chips - Chipos
+
+Shelf
+
+16
+
+8
+
+$2.09
+
+$33.44
+
+$4.18
+
+$66.88
+
+Deli and Grocery
+
+$33.44
+
+⭐⭐☆☆☆
+
+Flour - Sublett's
+
+Shelf
+
+8
+
+8
+
+$3.91
+
+$31.28
+
+$6.70
+
+$53.60
+
+Deli and Grocery
+
+$22.32
+
+⭐☆☆☆☆
+
+Mashed Potatoes - Puray
+
+Shelf
+
+12
+
+12
+
+$1.20
+
+$14.40
+
+$3.20
+
+$38.34
+
+Deli and Grocery
+
+$23.94
+
+⭐☆☆☆☆
+
+Pepper - Afyon
+
+Shelf
+
+16
+
+16
+
+$2.58
+
+$41.28
+
+$5.80
+
+$92.80
+
+Deli and Grocery
+
+$51.52
+
+⭐⭐⭐ ☆☆
+
+Rice - €lo
+
+Shelf
+
+10
+
+10
+
+$1.92
+
+$19.20
+
+$3.40
+
+$33.95
+
+Deli and Grocery
+
+$14.75
+
+⭐☆☆☆☆
+
+Sandwich Bread - Ron's
+
+Shelf
+
+8
+
+8
+
+$0.98
+
+$7.84
+
+$1.41
+
+$11.24
+
+Deli and Grocery
+
+$3.40
+
+☆☆☆☆☆
+
+Sugar Powdered - Boully
+
+Shelf
+
+12
+
+12
+
+$1.76
+
+$21.12
+
+$3.96
+
+$47.52
+
+Deli and Grocery
+
+$26.40
+
+⭐⭐☆☆☆
+
+🪣 Product License 15 - Store Lv42 - $5,000
+
+💻/Item Online 📦/Box Online 🚗/Item Pick up 📦/Box Pick up 📦Profit Difference ⭐ Pick up Value
+
+Product Category - Brand
+
+Storage type
+
+Items / Box
+
+Shelf Cap
+
+💻/Item
+
+📦/Box
+
+🚗/Item
+
+📦/Box
+
+Local Market
+
+📦Profit Difference per box
+
+⭐ Pick up Value
+
+Bleach - WC Boeff
+
+Shelf
+
+6
+
+6
+
+$2.14
+
+$12.84
+
+$4.52
+
+$27.12
+
+Janitorial Supply
+
+$14.28
+
+⭐☆☆☆☆
+
+Cleaner - Kilemol
+
+Shelf
+
+12
+
+12
+
+$3.06
+
+$36.72
+
+$6.13
+
+$73.50
+
+Janitorial Supply
+
+$36.78
+
+⭐⭐☆☆☆
+
+Dishwasher Tablet - Boum
+
+Shelf
+
+12
+
+6
+
+$4.95
+
+$59.40
+
+$10.45
+
+$125.34
+
+Janitorial Supply
+
+$65.94
+
+⭐⭐⭐ ☆☆
+
+Cleaner - Yamo
+
+Shelf
+
+12
+
+6
+
+$2.86
+
+$34.32
+
+$5.24
+
+$62.88
+
+Janitorial Supply
+
+$28.56
+
+⭐⭐☆☆☆
+
+Dish Soap Durian - Sapu
+
+Shelf
+
+12
+
+12
+
+$1.98
+
+$23.76
+
+$3.97
+
+$47.58
+
+Janitorial Supply
+
+$23.82
+
+⭐☆☆☆☆
+
+Toilet Paper - Bidet
+
+Shelf
+
+4
+
+2
+
+$6.54
+
+$26.16
+
+$11.99
+
+$47.96
+
+Janitorial Supply
+
+$21.80
+
+⭐☆☆☆☆
+
+Product License 16 - Store Lv42 - $5,000
+
+💻/Item Online 📦/Box Online 🚗/Item Pick up 📦/Box Pick up 📦Profit Difference ⭐ Pick up Value
+
+Product Category - Brand
+
+Storage type
+
+Items / Box
+
+Shelf Cap
+
+💻/Item
+
+📦/Box
+
+🚗/Item
+
+📦/Box
+
+Local Market
+
+📦Profit Difference per box
+
+Pick up Value
+
+Galette Ham & Cheese - Prypiat
+
+Fridge
+
+24
+
+12
+
+$3.75
+
+$90.00
+
+$7.16
+
+$171.72
+
+Deli and Grocery
+
+$81.72
+
+⭐⭐⭐ ☆☆
+
+Ground Beef - Bovora
+
+Fridge
+
+20
+
+20
+
+$3.02
+
+$60.40
+
+$5.77
+
+$115.40
+
+Meat and Dairy
+
+$55.00
+
+⭐⭐⭐ ☆☆
+
+Ham Pastry - Ronpoint
+
+Fridge
+
+24
+
+12
+
+$4.28
+
+$102.72
+
+$8.17
+
+$196.08
+
+Deli and Grocery
+
+$93.36
+
+⭐⭐⭐ ⭐☆
+
+Ham - B&K
+
+Fridge
+
+20
+
+20
+
+$1.86
+
+$37.20
+
+$3.72
+
+$74.30
+
+Meat and Dairy
+
+$37.10
+
+⭐⭐☆☆☆
+
+Lasagna - Ronpoint
+
+Fridge
+
+24
+
+12
+
+$3.60
+
+$86.40
+
+$9.60
+
+$230.28
+
+Deli and Grocery
+
+$143.88
+
+⭐⭐⭐ ⭐⭐
+
+Proscuito - Sapore
+
+Fridge
+
+20
+
+20
+
+$2.78
+
+$55.60
+
+$5.10
+
+$101.90
+
+Meat and Dairy
+
+$46.30
+
+⭐⭐☆☆☆
+
+Chicken leg - Bovora
+
+Fridge
+
+16
+
+16
+
+$2.15
+
+$34.40
+
+$3.59
+
+$57.36
+
+Meat and Dairy
+
+$22.96
+
+⭐☆☆☆☆
+
+Product License 17 - Store Lv42 - $5,000
+
+💻/Item Online 📦/Box Online 🚗/Item Pick up 📦/Box Pick up 📦Profit Difference ⭐ Pick up Value (🟦🟥 Vending Machine compatible)
+
+Product Category - Brand
+
+Storage type
+
+Items / Box
+
+Shelf Cap
+
+💻/Item
+
+📦/Box
+
+🚗/Item
+
+📦/Box
+
+Local Market
+
+📦Profit Difference per box
+
+⭐ Pick up Value
+
+Coffee Medium Roast - Narvalo
+
+Shelf
+
+8
+
+8
+
+$4.70
+
+$37.60
+
+$8.97
+
+$71.76
+
+Deli and Grocery
+
+$34.16
+
+⭐⭐☆☆☆
+
+🟦🟥 Soda - Justsistu
+
+Fridge
+
+24
+
+12
+
+$1.95
+
+$46.80
+
+$2.28
+
+$54.60
+
+Deli and Grocery
+
+$7.80
+
+☆☆☆☆☆
+
+🟦🟥 Soda - Kouje
+
+Fridge
+
+24
+
+12
+
+$2.10
+
+$50.40
+
+$2.45
+
+$58.80
+
+Deli and Grocery
+
+$8.40
+
+☆☆☆☆☆
+
+🟦🟥 Soda - Pulp
+
+Fridge
+
+24
+
+12
+
+$2.01
+
+$48.24
+
+$2.35
+
+$56.28
+
+Deli and Grocery
+
+$8.04
+
+☆☆☆☆☆
+
+🟦🟥 Soda - Ropico
+
+Fridge
+
+24
+
+12
+
+$2.40
+
+$57.60
+
+$2.80
+
+$67.20
+
+Deli and Grocery
+
+$9.60
+
+☆☆☆☆☆
+
+Sugar Light Brown - Daron
+
+Shelf
+
+12
+
+12
+
+$2.08
+
+$24.96
+
+$4.16
+
+$49.92
+
+Deli and Grocery
+
+$24.96
+
+⭐☆☆☆☆
+
+Product License 18 - Store Lv56 - $9,500
+
+💻/Item Online 📦/Box Online 🚗/Item Pick up 📦/Box Pick up 📦Profit Difference ⭐ Pick up Value
+
+Product Category - Brand
+
+Storage type
+
+Items / Box
+
+Shelf Cap
+
+💻/Item
+
+📦/Box
+
+🚗/Item
+
+📦/Box
+
+Local Market
+
+📦Profit Difference per box
+
+⭐ Pick up Value
+
+Green Beans - MrBean
+
+Freezer
+
+12
+
+12
+
+$1.45
+
+$17.40
+
+$2.26
+
+$27.06
+
+Deli and Grocery
+
+$9.66
+
+☆☆☆☆☆
+
+Icecream Vanilla - MaxiCone
+
+Freezer
+
+24
+
+12
+
+$2.05
+
+$49.20
+
+$3.63
+
+$87.00
+
+Deli and Grocery
+
+$37.80
+
+⭐⭐☆☆☆
+
+Icecream - Bonbek
+
+Freezer
+
+24
+
+12
+
+$2.88
+
+$69.12
+
+$4.94
+
+$118.44
+
+Deli and Grocery
+
+$49.32
+
+⭐⭐☆☆☆
+
+Pizza - Bigtony
+
+Freezer
+
+32
+
+16
+
+$3.69
+
+$118.08
+
+$6.77
+
+$216.48
+
+Deli and Grocery
+
+$98.40
+
+⭐⭐⭐ ⭐☆
+
+Potato Pops - Spok
+
+Freezer
+
+12
+
+12
+
+$2.96
+
+$35.52
+
+$6.67
+
+$79.98
+
+Deli and Grocery
+
+$44.46
+
+⭐⭐☆☆☆
+
+Veggie Mix - Ege
+
+Freezer
+
+12
+
+12
+
+$2.40
+
+$28.80
+
+$4.25
+
+$50.94
+
+Deli and Grocery
+
+$22.14
+
+⭐☆☆☆☆
+
+🍺 Product License 19 - Store Lv56 - $9,500
+
+💻/Item Online 📦/Box Online 🚗/Item Pick up 📦/Box Pick up 📦Profit Difference ⭐ Pick up Value (🟦🟥 Vending Machine compatible)
+
+Product Category - Brand
+
+Storage type
+
+Items / Box
+
+Shelf Cap
+
+💻/Item
+
+📦/Box
+
+🚗/Item
+
+📦/Box
+
+Local Market
+
+📦Profit Difference per box
+
+⭐ Pick up Value
+
+🟦🟥 Beer Blonde Ale - BK
+
+Fridge
+
+15
+
+15
+
+$0.99
+
+$14.85
+
+$1.54
+
+$23.10
+
+Liquor Store
+
+$8.25
+
+☆☆☆☆☆
+
+Beer Lager - 6 pack - Teochew
+
+Shelf
+
+18
+
+18
+
+$4.05
+
+$72.90
+
+$8.55
+
+$153.81
+
+Liquor Store
+
+$80.91
+
+⭐⭐⭐ ☆☆
+
+Beer Lager - Keg - Teochew
+
+Shelf
+
+6
+
+6
+
+$4.43
+
+$26.58
+
+$15.50
+
+$92.97
+
+Liquor Store
+
+$66.39
+
+⭐⭐⭐ ☆☆
+
+Vodka - Magnat
+
+Shelf
+
+12
+
+12
+
+$4.56
+
+$54.72
+
+$9.13
+
+$109.50
+
+Liquor Store
+
+$54.78
+
+⭐⭐⭐ ☆☆
+
+Whiskey - Grand Marnier
+
+Shelf
+
+12
+
+12
+
+$3.73
+
+$44.76
+
+$13.06
+
+$156.72
+
+Liquor Store
+
+$111.96
+
+⭐⭐⭐ ⭐☆
+
+Wine - Chebon
+
+Shelf
+
+12
+
+12
+
+$6.29
+
+$75.48
+
+$10.78
+
+$129.36
+
+Liquor Store
+
+$53.88
+
+⭐⭐⭐ ☆☆
+
+Product License 20 - Store Lv56 - $9,500
+
+💻/Item Online 📦/Box Online 🚗/Item Pick up 📦/Box Pick up 📦Profit Difference ⭐ Pick up Value (🟦🟥 Vending Machine compatible)
+
+Product Category - Brand
+
+Storage type
+
+Items / Box
+
+Shelf Cap
+
+💻/Item
+
+📦/Box
+
+🚗/Item
+
+📦/Box
+
+Local Market
+
+📦Profit Difference per box
+
+⭐ Pick up Value
+
+Cheese Parmesan - Eros
+
+Fridge
+
+9
+
+9
+
+$2.62
+
+$23.58
+
+$4.37
+
+$39.33
+
+Meat and Dairy
+
+$15.75
+
+⭐☆☆☆☆
+
+Cheese - Gruyere
+
+Fridge
+
+9
+
+9
+
+$3.58
+
+$32.22
+
+$5.37
+
+$48.33
+
+Meat and Dairy
+
+$16.11
+
+⭐☆☆☆☆
+
+Clotted Cream - Etron
+
+Fridge
+
+16
+
+8
+
+$4.65
+
+$74.40
+
+$12.40
+
+$198.40
+
+Meat and Dairy
+
+$124.00
+
+⭐⭐⭐ ☆☆
+
+Pasta Penne - Parillo
+
+Shelf
+
+8
+
+8
+
+$1.97
+
+$15.76
+
+$2.21
+
+$17.68
+
+Deli and Grocery
+
+$1.92
+
+☆☆☆☆☆
+
+Rice - Uncle Tony's
+
+Shelf
+
+10
+
+10
+
+$4.79
+
+$47.90
+
+$7.79
+
+$77.85
+
+Deli and Grocery
+
+$29.95
+
+⭐⭐☆☆☆
+
+Sugar Cane - Daron
+
+Shelf
+
+12
+
+12
+
+$2.31
+
+$27.72
+
+$2.70
+
+$32.24
+
+Deli and Grocery
+
+$4.62
+
+☆☆☆☆☆
+
+🟦🟥 Yoghurt - Madone
+
+Fridge
+
+30
+
+30
+
+$1.10
+
+$33.00
+
+$1.38
+
+$41.25
+
+Deli and Grocery
+
+$8.25
+
+☆☆☆☆☆
+
+🍎 Product License 21 - Store Lv63 - $12,000 🥕
+
+💻/Weight Online 📦/Box Online 🚗/Weight Pick up 📦/Box Pick up 📦Profit Difference ⭐ Pick up Value
+
+Product
+
+Storage type
+
+Weight / Box
+
+💻 / Weight Unit
+
+📦 / Box
+
+🚗 / Weight Unit
+
+📦 / Box
+
+Local Market
+
+📦Profit Difference per box
+
+⭐ Pick up Value
+
+Avocado
+
+Produce Stall
+
+5
+
+$5.28
+
+$26.40
+
+$7.48
+
+$37.40
+
+Green Market
+
+$11.00
+
+⭐☆☆☆☆
+
+Banana
+
+Produce Stall
+
+5.069565217
+
+$2.76
+
+$13.99
+
+$3.91
+
+$19.82
+
+Green Market
+
+$5.83
+
+☆☆☆☆☆
+
+Grapefruit
+
+Produce Stall
+
+5
+
+$5.66
+
+$28.30
+
+$8.02
+
+$40.10
+
+Green Market
+
+$11.80
+
+⭐☆☆☆☆
+
+Pumpkin
+
+Produce Stall
+
+10
+
+$1.64
+
+$16.40
+
+$2.33
+
+$23.25
+
+Green Market
+
+$6.85
+
+☆☆☆☆☆
+
+Papaya
+
+Produce Stall
+
+10.35019157
+
+$15.66
+
+$162.08
+
+$22.19
+
+$229.62
+
+Green Market
+
+$67.54
+
+⭐⭐⭐ ☆☆
+
+Clementine
+
+Produce Stall
+
+4
+
+$3.60
+
+$14.40
+
+$5.10
+
+$20.40
+
+Green Market
+
+$6.00
+
+☆☆☆☆☆
+
+🪣 Product License 22 - Store Lv70 - $16,000
+
+💻/Item Online 📦/Box Online 🚗/Item Pick up 📦/Box Pick up 📦Profit Difference ⭐ Pick up Value
+
+Product Category - Brand
+
+Storage type
+
+Items / Box
+
+Shelf Cap
+
+💻/Item
+
+📦/Box
+
+🚗/Item
+
+📦/Box
+
+Local Market
+
+📦Profit Difference per box
+
+⭐ Pick up Value
+
+Cleaner - Wesh
+
+Shelf
+
+12
+
+12
+
+$4.10
+
+$49.20
+
+$6.66
+
+$79.92
+
+Janitorial Supply
+
+$30.72
+
+⭐⭐☆☆☆
+
+Dishwasher Tablet - Cemagik
+
+Shelf
+
+8
+
+8
+
+$7.45
+
+$59.60
+
+$9.94
+
+$79.48
+
+Janitorial Supply
+
+$19.88
+
+⭐☆☆☆☆
+
+Dish Soap Lemon - Mouss
+
+Shelf
+
+12
+
+12
+
+$5.60
+
+$67.20
+
+$7.35
+
+$88.20
+
+Janitorial Supply
+
+$21.00
+
+⭐☆☆☆☆
+
+Fabric Softener - Souplesse
+
+Shelf
+
+12
+
+6
+
+$4.76
+
+$57.12
+
+$7.14
+
+$85.68
+
+Janitorial Supply
+
+$28.56
+
+⭐⭐☆☆☆
+
+📖 Product License 23 - Store Lv70 - $16,000
+
+💻/Item Online 📦/Box Online 🚗/Item Pick up 📦/Box Pick up 📦Profit Difference ⭐ Pick up Value
+
+Product Category - Brand
+
+Storage type
+
+Items / Box
+
+Shelf Cap
+
+💻 / Item
+
+📦 / Box
+
+🚗/Item
+
+📦/Box
+
+Local Market
+
+📦Profit Difference per box
+
+⭐ Pick up Value
+
+Book - ABC
+
+Shelf
+
+8
+
+8
+
+$5.57
+
+$44.56
+
+$6.84
+
+$54.68
+
+Deli and Grocery
+
+$10.12
+
+⭐☆☆☆☆
+
+Book - Colors
+
+Shelf
+
+8
+
+8
+
+$5.50
+
+$44.00
+
+$6.75
+
+$54.00
+
+Deli and Grocery
+
+$10.00
+
+⭐☆☆☆☆
+
+Book - Donnine
+
+Shelf
+
+8
+
+8
+
+$7.29
+
+$58.32
+
+$9.32
+
+$74.52
+
+Deli and Grocery
+
+$16.20
+
+⭐☆☆☆☆
+
+Book - Electromagnetic Field
+
+Shelf
+
+8
+
+8
+
+$5.99
+
+$47.92
+
+$7.99
+
+$63.88
+
+Deli and Grocery
+
+$15.96
+
+⭐☆☆☆☆
+
+Book - I Won't Share
+
+Shelf
+
+8
+
+8
+
+$3.98
+
+$31.84
+
+$4.98
+
+$39.80
+
+Deli and Grocery
+
+$7.96
+
+☆☆☆☆☆
+
+Book - Mother and Child
+
+Shelf
+
+8
+
+8
+
+$6.82
+
+$54.56
+
+$8.45
+
+$67.56
+
+Deli and Grocery
+
+$13.00
+
+⭐☆☆☆☆
+
+🐶 Product License 24 - Store Lv70 - $16,000 😺
+
+💻/Item Online 📦/Box Online 🚗/Item Pick up 📦/Box Pick up 📦Profit Difference ⭐ Pick up Value
+
+Product Category - Brand
+
+Storage type
+
+Items / Box
+
+Shelf Cap
+
+💻/Item
+
+📦/Box
+
+🚗/Item
+
+📦/Box
+
+Local Market
+
+📦Profit Difference per box
+
+⭐ Pick up Value
+
+Cleaner - Le Triangle
+
+Shelf
+
+12
+
+12
+
+$3.34
+
+$40.08
+
+$4.22
+
+$50.64
+
+Janitorial Supply
+
+$10.56
+
+⭐☆☆☆☆
+
+Cat Food - Miaoumiam
+
+Shelf
+
+12
+
+6
+
+$2.87
+
+$34.44
+
+$3.37
+
+$40.38
+
+Deli and Grocery
+
+$5.94
+
+☆☆☆☆☆
+
+Cat Food - Patpat
+
+Shelf
+
+12
+
+6
+
+$1.37
+
+$16.44
+
+$1.73
+
+$20.76
+
+Deli and Grocery
+
+$4.32
+
+☆☆☆☆☆
+
+Dog Food - Patpat
+
+Shelf
+
+16
+
+8
+
+$10.18
+
+$162.88
+
+$20.36
+
+$325.76
+
+Deli and Grocery
+
+$162.88
+
+⭐⭐⭐ ⭐⭐
+
+Product License 25 - Store Lv81 - $22,000
+
+💻/Item Online 📦/Box Online 🚗/Item Pick up 📦/Box Pick up 📦Profit Difference ⭐ Pick up Value (🟦🟥 Vending Machine compatible)
+
+Product Category - Brand
+
+Storage type
+
+Items / Box
+
+Shelf Cap
+
+💻/Item
+
+📦/Box
+
+🚗/Item
+
+📦/Box
+
+Local Market
+
+📦Profit Difference per box
+
+⭐ Pick up Value
+
+🟦🟥 Cake - Gerbe
+
+Shelf
+
+15
+
+15
+
+$6.01
+
+$90.15
+
+$18.04
+
+$270.53
+
+Deli and Grocery
+
+$180.38
+
+⭐⭐⭐ ⭐⭐
+
+Cake - Marbré
+
+Shelf
+
+18
+
+18
+
+$3.35
+
+$60.30
+
+$4.64
+
+$83.52
+
+Deli and Grocery
+
+$23.22
+
+⭐☆☆☆☆
+
+🟦🟥 Chips - Vin's
+
+Shelf
+
+16
+
+8
+
+$3.23
+
+$51.68
+
+$4.31
+
+$68.88
+
+Deli and Grocery
+
+$17.20
+
+⭐☆☆☆☆
+
+Chocolate Spread - Patatartine
+
+Shelf
+
+12
+
+12
+
+$3.74
+
+$44.88
+
+$4.68
+
+$56.10
+
+Deli and Grocery
+
+$11.22
+
+⭐☆☆☆☆
+
+Soda Can - 6 pack - Cola
+
+Shelf
+
+24
+
+12
+
+$3.20
+
+$76.80
+
+$3.84
+
+$92.16
+
+Deli and Grocery
+
+$15.36
+
+⭐☆☆☆☆
+
+Soda Can - 6 pack - Zap
+
+Shelf
+
+24
+
+12
+
+$3.00
+
+$72.00
+
+$3.63
+
+$87.00
+
+Deli and Grocery
+
+$15.00
+
+⭐☆☆☆☆
+
+🟦🟥 Bottled Water - Fort-Lacs
+
+Fridge
+
+16
+
+8
+
+$2.25
+
+$36.00
+
+$2.88
+
+$46.00
+
+Deli and Grocery
+
+$10.00
+
+⭐☆☆☆☆
+
+🪣 Product License 26 - Store Lv81 - $22,000
+
+💻/Item Online 📦/Box Online 🚗/Item Pick up 📦/Box Pick up 📦Profit Difference ⭐ Pick up Value
+
+Product Category - Brand
+
+Storage type
+
+Items / Box
+
+Shelf Cap
+
+💻/Item
+
+📦/Box
+
+🚗/Item
+
+📦/Box
+
+Local Market
+
+📦Profit Difference per box
+
+⭐ Pick up Value
+
+Fabric Softener - Toudou
+
+Shelf
+
+12
+
+6
+
+$4.76
+
+$57.12
+
+$7.14
+
+$85.68
+
+Janitorial Supply
+
+$28.56
+
+⭐⭐☆☆☆
+
+Paper Towel - Compact
+
+Shelf
+
+4
+
+2
+
+$7.14
+
+$28.56
+
+$13.09
+
+$52.36
+
+Janitorial Supply
+
+$23.80
+
+⭐☆☆☆☆
+
+Toilet Paper - Petus
+
+Shelf
+
+4
+
+2
+
+$7.70
+
+$30.80
+
+$13.20
+
+$52.80
+
+Janitorial Supply
+
+$22.00
+
+⭐☆☆☆☆
+
+Toothpaste - Signoulos
+
+Shelf
+
+24
+
+24
+
+$4.65
+
+$111.60
+
+$6.20
+
+$148.80
+
+Janitorial Supply
+
+$37.20
+
+⭐⭐☆☆☆
+
+📖 Product License 27 - Store Lv81 - $22,000
+
+💻/Item Online 📦/Box Online 🚗/Item Pick up 📦/Box Pick up 📦Profit Difference ⭐ Pick up Value
+
+Product Category - Brand
+
+Storage type
+
+Items / Box
+
+Shelf Cap
+
+💻/Item
+
+📦/Box
+
+🚗/Item
+
+📦/Box
+
+Local Market
+
+📦Profit Difference per box
+
+⭐ Pick up Value
+
+Book - Krok
+
+Shelf
+
+8
+
+8
+
+$6.30
+
+$50.40
+
+$7.88
+
+$63.00
+
+Deli and Grocery
+
+$12.60
+
+⭐☆☆☆☆
+
+Book - Once Upon a Time
+
+Shelf
+
+8
+
+8
+
+$6.44
+
+$51.52
+
+$8.05
+
+$64.40
+
+Deli and Grocery
+
+$12.88
+
+⭐☆☆☆☆
+
+Book - Piticha
+
+Shelf
+
+8
+
+8
+
+$6.80
+
+$54.40
+
+$8.50
+
+$68.00
+
+Deli and Grocery
+
+$13.60
+
+⭐☆☆☆☆
+
+Book - The Surprise
+
+Shelf
+
+8
+
+8
+
+$6.56
+
+$52.48
+
+$8.20
+
+$65.60
+
+Deli and Grocery
+
+$13.12
+
+⭐☆☆☆☆
+
+Book - Vintage Storybook
+
+Shelf
+
+8
+
+8
+
+$7.30
+
+$58.40
+
+$9.13
+
+$73.00
+
+Deli and Grocery
+
+$14.60
+
+⭐☆☆☆☆
+
+Book - Wombat
+
+Shelf
+
+8
+
+8
+
+$8.04
+
+$64.32
+
+$10.05
+
+$80.40
+
+Deli and Grocery
+
+$16.80
+
+⭐☆☆☆☆
+
+Product License 28 - Store Lv81 - $22,000
+
+💻/Item Online 📦/Box Online 🚗/Item Pick up 📦/Box Pick up 📦Profit Difference ⭐ Pick up Value (🟦🟥 Vending Machine compatible)
+
+Product Category - Brand
+
+Storage type
+
+Items / Box
+
+Shelf Cap
+
+💻/Item
+
+📦/Box
+
+🚗/Item
+
+📦/Box
+
+Local Market
+
+📦Profit Difference per box
+
+⭐ Pick up Value
+
+Cake - Prairie
+
+Shelf
+
+18
+
+18
+
+$3.51
+
+$63.18
+
+$4.86
+
+$87.48
+
+Deli and Grocery
+
+$24.30
+
+⭐☆☆☆☆
+
+🟦🟥 Cake - St Michmich
+
+Shelf
+
+15
+
+15
+
+$6.12
+
+$91.80
+
+$18.37
+
+$275.55
+
+Deli and Grocery
+
+$183.75
+
+⭐⭐⭐ ⭐⭐
+
+🟦🟥 Chocolate Bar - Denorme
+
+Shelf
+
+12
+
+12
+
+$3.61
+
+$43.32
+
+$4.31
+
+$51.66
+
+Deli and Grocery
+
+$8.34
+
+☆☆☆☆☆
+
+Chocolate Powder - Boudain
+
+Shelf
+
+16
+
+16
+
+$3.50
+
+$56.00
+
+$4.30
+
+$68.72
+
+Deli and Grocery
+
+$12.72
+
+⭐☆☆☆☆
+
+Sugar - Daron
+
+Shelf
+
+12
+
+12
+
+$2.29
+
+$27.48
+
+$4.37
+
+$52.44
+
+Deli and Grocery
+
+$24.96
+
+⭐☆☆☆☆
+
+🟦🟥 Yoghurt - Yowp
+
+Frisge
+
+30
+
+30
+
+$1.20
+
+$36.00
+
+$1.50
+
+$45.00
+
+Deli and Grocery
+
+$9.00
+
+☆☆☆☆☆
+
+🍺 Product License 29 - Store Lv90 - $30,000
+
+💻/Item Online 📦/Box Online 🚗/Item Pick up 📦/Box Pick up 📦Profit Difference ⭐ Pick up Value
+
+Product Category - Brand
+
+Storage type
+
+Items / Box
+
+Shelf Cap
+
+💻/Item
+
+📦/Box
+
+🚗/Item
+
+📦/Box
+
+Local Market
+
+📦Profit Difference per box
+
+⭐ Pick up Value
+
+Beer Blonde Ale - 6 pack - BK
+
+Shelf
+
+18
+
+18
+
+$4.99
+
+$89.82
+
+$9.98
+
+$179.64
+
+Liquor Store
+
+$89.82
+
+⭐⭐⭐ ☆☆
+
+Beer Blonde Ale - Keg - Dehl
+
+Shelf
+
+6
+
+6
+
+$4.62
+
+$27.72
+
+$16.16
+
+$96.96
+
+Liquor Store
+
+$69.24
+
+⭐⭐⭐ ☆☆
+
+Whiskey - Jack Sublett
+
+Shelf
+
+12
+
+12
+
+$6.75
+
+$81.00
+
+$13.50
+
+$162.00
+
+Liquor Store
+
+$81.00
+
+⭐⭐⭐ ☆☆
+
+Whisky - Japanese
+
+Shelf
+
+12
+
+12
+
+$6.76
+
+$81.12
+
+$20.28
+
+$243.30
+
+Liquor Store
+
+$162.18
+
+⭐⭐⭐ ⭐⭐
+
+Wine - Heng
+
+Shelf
+
+12
+
+12
+
+$3.90
+
+$46.80
+
+$7.15
+
+$85.80
+
+Liquor Store
+
+$39.00
+
+⭐⭐☆☆☆
+
+Wine - Pouilleux
+
+Shelf
+
+12
+
+12
+
+$4.98
+
+$59.76
+
+$8.54
+
+$102.48
+
+Liquor Store
+
+$42.72
+
+⭐⭐☆☆☆
+
+🥐 Bakery DLC 🥐
+
+The Bakery DLC expands your store with 15 new Bakery items and introduces a new preparation step compared to regular products. Bakery goods are not ready to sell immediately and must first be baked.
+
+🔄 Bakery Workflow
+All bakery products follow the same preparation process:
+- Order the bakery item in its frozen form
+- Place the frozen product into an oven
+- Wait for the baking process to complete
+- Move the finished goods to a Bakery Shelf to sell
+
+⚙️ Important Mechanics
+- The entire content of a frozen box always fits into a single oven
+- Bakery goods cannot burn
+- Leaving items in the oven will not damage them - No timer
+- Restarting the oven with cooked goods inside will not ruin the product
+
+There is No pickup option available for the moment
+
+Product License 1 - Store Lv1 - $2,000
+
+💻/Profit per Item Online sold 📦/Profit per Box Online sold
+
+Product Category - Brand
+
+Storage type
+
+Items / Box
+
+Shelf Cap
+
+Shelfs needed per Box
+
+💻 / Item
+
+📦 / Box
+
+Bagel Frozen / Bagel
+
+Oven → Bakery Shelf
+
+24
+
+8
+
+3
+
+$2.23
+
+$53.52
+
+Bread Frozen / Bread
+
+Oven → Bakery Shelf
+
+4
+
+2
+
+2
+
+$1.86
+
+$7.44
+
+Croissant Frozen / Croissant
+
+Oven → Bakery Shelf
+
+18
+
+9
+
+2
+
+$3.32
+
+$59.76
+
+Donut Frozen / Donut
+
+Oven → Bakery Shelf
+
+16
+
+8
+
+2
+
+$2.37
+
+$37.92
+
+Muffin Frozen / Muffin
+
+Oven → Bakery Shelf
+
+24
+
+12
+
+2
+
+$2.65
+
+$63.60
+
+Product License 2 - Store Lv1 - $2,000
+
+💻/Profit per Item Online sold 📦/Profit per Box Online sold
+
+Product Category - Brand
+
+Storage type
+
+Items / Box
+
+Shelf Cap
+
+Shelfs needed per Box
+
+💻 / Item
+
+📦 / Box
+
+Baguette Frozen / Baguette
+
+Oven → Bakery Shelf
+
+6
+
+6
+
+1
+
+$2.04
+
+$12.24
+
+Cinnamon Swirl Frozen / Cinnamon Swirl
+
+Oven → Bakery Shelf
+
+24
+
+8
+
+3
+
+$3.30
+
+$79.20
+
+Puff Pastry Swirl Frozen / Puff Pastry Swirl
+
+Oven → Bakery Shelf
+
+16
+
+16
+
+1
+
+$1.80
+
+$28.80
+
+Cookie Frozen / Cookie
+
+Oven → Bakery Shelf
+
+18
+
+18
+
+1
+
+$2.37
+
+$42.66
+
+Dinner Rolls Frozen / Dinner Rolls
+
+Oven → Bakery Shelf
+
+16
+
+8
+
+2
+
+$2.65
+
+$42.40
+
+Product License 3 - Store Lv1 - $2,000
+
+💻/Profit per Item Online sold 📦/Profit per Box Online sold
+
+Product Category - Brand
+
+Storage type
+
+Items / Box
+
+Shelf Cap
+
+Shelfs needed per Box
+
+💻 / Item
+
+📦 / Box
+
+Empanadas Frozen / Empanadas
+
+Oven → Bakery Shelf
+
+18
+
+18
+
+1
+
+$2.04
+
+$36.72
+
+Focaccia Frozen / Focaccia
+
+Oven → Bakery Shelf
+
+12
+
+6
+
+2
+
+$3.46
+
+$41.52
+
+Obi-non Frozen / Obi-non
+
+Oven → Bakery Shelf
+
+6
+
+6
+
+1
+
+$1.80
+
+$10.80
+
+Pastel de Nata Frozen / Pastel de Nata
+
+Oven → Bakery Shelf
+
+24
+
+24
+
+1
+
+$2.04
+
+$48.96
+
+Pretzel Frozen / Pretzel
+
+Oven → Bakery Shelf
+
+24
+
+12
+
+2
+
+$3.20
+
+$76.80
+
+👕 Clothing DLC 👖🥾
+
+The Clothing DLC expands your store with 19 new clothing items that customers can purchase.
+
+To support these products, the DLC also introduces new display items :
+- Pegboard : Provides 6 shelf slots for displaying items
+- Garment Rack / Hanger : Designed for hanging clothes and counts as 2 shelf slots (price tag are on each end of the rack)
+
+There is No pickup option available for the moment.
+
+Product License 1 - Store Lv6 - $2,000
+
+💻/Profit per Item Online sold 📦/Profit per Box Online sold
+
+Product Category - Brand
+
+Storage type
+
+Items / Box
+
+Shelf Cap
+
+Shelfs needed per Box
+
+💻 / Item
+
+📦 / Box
+
+Women High Heels - Aurelia
+
+Shelf
+
+8
+
+4
+
+2
+
+$5.74
+
+$45.92
+
+Basic Tank Top - Bareform
+
+Hanger / Garment Rack
+
+8
+
+4
+
+2 (1 Rack)
+
+$4.95
+
+$39.60
+
+Hoodie - CoverCraft
+
+Hanger / Garment Rack
+
+6
+
+3
+
+2 (1 Rack)
+
+$5.85
+
+$35.10
+
+Training Shoes - Dadydas
+
+Shelf
+
+4
+
+2
+
+2
+
+$8.74
+
+$34.96
+
+Hat - Fendergo
+
+Pegboard
+
+8
+
+4
+
+2
+
+$3.29
+
+$26.32
+
+Flip-Flop - Hawai
+
+Shelf
+
+8
+
+4
+
+2
+
+$5.99
+
+$47.92
+
+Leather Belt - IronHide
+
+Hanger / Garment Rack
+
+20
+
+10
+
+2 (1 Rack)
+
+$5.26
+
+$105.20
+
+Product License 2 - Store Lv6 - $2,000
+
+💻/Profit per Item Online sold 📦/Profit per Box Online sold
+
+Product Category - Brand
+
+Storage type
+
+Items / Box
+
+Shelf Cap
+
+Shelfs needed per Box
+
+💻 / Item
+
+📦 / Box
+
+Men's Cotton T-Shirt - AtlasCotton
+
+Hanger / Garment Rack
+
+8
+
+4
+
+2 (1 Rack)
+
+$5.39
+
+$43.12
+
+Crew Socks - Montford
+
+Pegboard
+
+12
+
+6
+
+2
+
+$5.39
+
+$64.68
+
+Lounge Pants - Nestwear
+
+Hanger / Garment Rack
+
+12
+
+6
+
+2 (1 Rack)
+
+$6.75
+
+$81.00
+
+Men's Boxer Briefs - Raven
+
+Shelf
+
+12
+
+6
+
+2
+
+$8.10
+
+$97.20
+
+Classic Men's Shoe - Regal
+
+Shelf
+
+8
+
+4
+
+2
+
+$6.84
+
+$54.72
+
+Women's Cotton Underwear - Reiss
+
+Shelf
+
+12
+
+6
+
+2
+
+$5.22
+
+$62.64
+
+Product License 3 - Store Lv6 - $2,000
+
+💻/Profit per Item Online sold 📦/Profit per Box Online sold
+
+Product Category - Brand
+
+Storage type
+
+Items / Box
+
+Shelf Cap
+
+Shelfs needed per Box
+
+💻 / Item
+
+📦 / Box
+
+Women's Shoe - Lumina
+
+Shelf
+
+4
+
+2
+
+2
+
+$6.24
+
+$24.96
+
+Raincoat - Stormborne
+
+Hanger / Garment Rack
+
+4
+
+2
+
+2 (1 Rack)
+
+$5.85
+
+$23.40
+
+Shorts - SunHem
+
+Hanger / Garment Rack
+
+10
+
+5
+
+2 (1 Rack)
+
+$6.30
+
+$63.00
+
+Trousers - Tailorstride
+
+Hanger / Garment Rack
+
+12
+
+6
+
+2 (1 Rack)
+
+$8.99
+
+$107.88
+
+Women's V-Neck Tee - Veloura
+
+Hanger / Garment Rack
+
+12
+
+6
+
+2 (1 Rack)
+
+$5.53
+
+$44.24
+
+Men's Sports Shoe - Vortex
+
+Shelf
+
+4
+
+2
+
+2
+
+$8.09
+
+$32.36
+
+📱 Electronics DLC 🔋
+
+The Electronics DLC expands your store with 19 new Electronic items that customers can purchase.
+
+To support these products, the DLC also introduces a new display item :
+- Pegboard : Provides 6 shelf slots for displaying items
+
+There is No pickup option available for the moment.
+
+Product License 1 - Store Lv6 - $2,000
+
+💻/Profit per Item Online sold 📦/Profit per Box Online sold
+
+Product Category - Brand
+
+Storage type
+
+Items / Box
+
+Shelf Cap
+
+Shelfs needed per Box
+
+💻 / Item
+
+📦 / Box
+
+Emergency LED - BrightLite
+
+Pegboard
+
+9
+
+3
+
+3
+
+$4.58
+
+$41.22
+
+Emergency LED Soft - BrightLite
+
+Pegboard
+
+9
+
+3
+
+3
+
+$4.73
+
+$42.57
+
+Powerbank - ChargeWave
+
+Pegboard
+
+6
+
+3
+
+2
+
+$8.93
+
+$53.58
+
+Lightning Charging Cable - VoltEdge
+
+Pegboard
+
+10
+
+5
+
+2
+
+$4.49
+
+$44.90
+
+USB-C Charging Cable - VoltEdge
+
+Pegboard
+
+12
+
+6
+
+2
+
+$4.56
+
+$54.72
+
+Wall Adapter - WoltEdge
+
+Pegboard
+
+10
+
+5
+
+2
+
+$2.50
+
+$25.00
+
+Product License 2 - Store Lv6 - $2,000
+
+💻/Profit per Item Online sold 📦/Profit per Box Online sold
+
+Product Category - Brand
+
+Storage type
+
+Items / Box
+
+Shelf Cap
+
+Shelfs needed per Box
+
+💻 / Item
+
+📦 / Box
+
+Flashlight - GearLite
+
+Shelf
+
+16
+
+8
+
+2
+
+$5.26
+
+$84.16
+
+Battery 6x - PowerMax
+
+Pegboard
+
+18
+
+9
+
+2
+
+$2.07
+
+$37.26
+
+Phone - TalkBox
+
+Shelf
+
+20
+
+10
+
+2
+
+$6.30
+
+$126.00
+
+Fast Car Charger - VoltDrive
+
+Pegboard
+
+12
+
+6
+
+2
+
+$3.99
+
+$47.88
+
+HDMI Cable - VoltLink
+
+Pegboard
+
+10
+
+5
+
+2
+
+$2.11
+
+$21.10
+
+Walkie-Talkie - Vox-Pax
+
+Shelf
+
+20
+
+10
+
+2
+
+$6.75
+
+$135.00
+
+Product License 3 - Store Lv6 - $2,000
+
+💻/Profit per Item Online sold 📦/Profit per Box Online sold
+
+Product Category - Brand
+
+Storage type
+
+Items / Box
+
+Shelf Cap
+
+Shelfs needed per Box
+
+💻 / Item
+
+📦 / Box
+
+HeadPhones - AuraSound
+
+Pegboard
+
+6
+
+3
+
+2
+
+$4.44
+
+$26.64
+
+Flash Drive - Diskora
+
+Pegboard
+
+24
+
+12
+
+2
+
+$4.99
+
+$119.76
+
+Keyboard - Keynova
+
+Shelf
+
+8
+
+4
+
+2
+
+$4.66
+
+$37.28
+
+Electric Toothbrush - OralWave
+
+Shelf
+
+28
+
+14
+
+2
+
+$3.97
+
+$111.16
+
+Video Doorbel - Secure
+
+Pegboard
+
+8
+
+4
+
+2
+
+$7.19
+
+$57.52
+
+Wireless Mouse - SoftTech
+
+Pegboard
+
+6
+
+3
+
+2
+
+$4.94
+
+$29.64
+
+Bluetooth Speaker - SonicDrop
+
+Shelf
+
+16
+
+8
+
+2
+
+$5.85
+
+$93.60
+
+🛠️ Hardware DLC 🪛
+
+The Hardaware DLC expands your store with 14 new items that customers can purchase.
+
+To support these products, the DLC also introduces a new display item :
+- Pegboard : Provides 6 shelf slots for displaying items
+
+There is No pickup option available for the moment.
+
+Product License 1 - Store Lv6 - $2,000
+
+💻/Profit per Item Online sold 📦/Profit per Box Online sold
+
+Product Category - Brand
+
+Storage type
+
+Items / Box
+
+Shelf Cap
+
+Shelfs needed per Box
+
+💻 / Item
+
+📦 / Box
+
+Hammer Multitool - Forge
+
+Pegboard
+
+8
+
+4
+
+2
+
+$9.00
+
+$72.00
+
+Multiscrewdriver - Gripx
+
+Pegboard
+
+8
+
+4
+
+2
+
+$5.59
+
+$44.72
+
+Tape Measure - Mezurex
+
+Pegboard
+
+8
+
+4
+
+2
+
+$2.99
+
+$23.92
+
+Precision Nail Kit - Nailcore
+
+Pegboard
+
+10
+
+5
+
+2
+
+$6.72
+
+$67.20
+
+Product License 2 - Store Lv6 - $2,000
+
+💻/Profit per Item Online sold 📦/Profit per Box Online sold
+
+Product Category - Brand
+
+Storage type
+
+Items / Box
+
+Shelf Cap
+
+Shelfs needed per Box
+
+💻 / Item
+
+📦 / Box
+
+Glue Gun - Glusim
+
+Pegboard
+
+6
+
+3
+
+2
+
+$5.03
+
+$30.18
+
+Wall Hook - Ironit
+
+Pegboard
+
+16
+
+8
+
+2
+
+$2.39
+
+$38.24
+
+Cable Clips - Nanoco
+
+Pegboard
+
+12
+
+6
+
+2
+
+$1.67
+
+$20.04
+
+Superglue - Penfix
+
+Pegboard
+
+12
+
+6
+
+2
+
+$3.29
+
+$39.48
+
+Mounting Tape - Syneon
+
+Pegboard
+
+12
+
+6
+
+2
+
+$1.91
+
+$22.92
+
+Product License 3 - Store Lv6 - $2,000
+
+💻/Profit per Item Online sold 📦/Profit per Box Online sold
+
+Product Category - Brand
+
+Storage type
+
+Items / Box
+
+Shelf Cap
+
+Shelfs needed per Box
+
+💻 / Item
+
+📦 / Box
+
+Nose Pliers - Forge
+
+Pegboard
+
+12
+
+6
+
+2
+
+$3.40
+
+$40.80
+
+Level Set - Hyunda
+
+Pegboard
+
+12
+
+6
+
+2
+
+$4.70
+
+$56.40
+
+Portable Toolbox - Kaldra
+
+Shelf
+
+4
+
+2
+
+2
+
+$5.80
+
+$23.20
+
+Screwdriver Set - SteelZone
+
+Pegboard
+
+12
+
+6
+
+2
+
+$4.66
+
+$55.92
+
+Hex Key Set - Ventune
+
+Pegboard
+
+12
+
+6
+
+2
+
+$4.39
+
+$52.68
+
+🥫 Essentials DLC 🍼
+
+The Essentials DLC expands your store with 32 new items that customers can purchase.
+
+There is No pickup option available for the moment.
+
+Product License 1 - Store Lv6 - $2,000
+
+💻/Profit per Item Online sold 📦/Profit per Box Online sold
+
+Product Category - Brand
+
+Storage type
+
+Items / Box
+
+Shelf Cap
+
+Shelfs needed per Box
+
+💻 / Item
+
+📦 / Box
+
+Baby Lotion - Freshscent
+
+Shelf
+
+24
+
+12
+
+2
+
+$3.11
+
+$74.64
+
+Baby Oil - LullaSoft
+
+Shelf
+
+24
+
+12
+
+2
+
+$3.08
+
+$73.92
+
+Baby Powder - SoftNest
+
+Shelf
+
+24
+
+12
+
+2
+
+$4.41
+
+$105.84
+
+Baby Shampoo - SnuggleDrop
+
+Shelf
+
+24
+
+12
+
+2
+
+$3.82
+
+$91.68
+
+Baby Diapers - BabyJoy
+
+Shelf
+
+4
+
+2
+
+2
+
+$10.49
+
+$41.96
+
+Baby Wipes - BabyJoy
+
+Shelf
+
+24
+
+12
+
+2
+
+$1.90
+
+$45.60
+
+Pacifier - TinyTot
+
+Shelf
+
+24
+
+12
+
+2
+
+$1.83
+
+$43.92
+
+Product License 2 - Store Lv6 - $2,000
+
+💻/Profit per Item Online sold 📦/Profit per Box Online sold
+
+Product Category - Brand
+
+Storage type
+
+Items / Box
+
+Shelf Cap
+
+Shelfs needed per Box
+
+💻 / Item
+
+📦 / Box
+
+Packed Baby Food - Purebeb
+
+Shelf
+
+24
+
+12
+
+2
+
+$5.35
+
+$128.40
+
+Banana Puree - NanaJoy
+
+Shelf
+
+24
+
+12
+
+2
+
+$3.02
+
+$72.48
+
+Strawberry Puree - NanaJoy
+
+Shelf
+
+24
+
+12
+
+2
+
+$3.22
+
+$77.28
+
+Vegetable Puree - NanaJoy
+
+Shelf
+
+24
+
+12
+
+2
+
+$2.35
+
+$56.40
+
+Baby Bottle - Bango
+
+Shelf
+
+24
+
+12
+
+2
+
+$4.49
+
+$107.76
+
+Product License 3 - Store Lv6 - $2,000
+
+💻/Profit per Item Online sold 📦/Profit per Box Online sold
+
+Product Category - Brand
+
+Storage type
+
+Items / Box
+
+Shelf Cap
+
+Shelfs needed per Box
+
+💻 / Item
+
+📦 / Box
+
+Canned Green Beans - Beaneto
+
+Shelf
+
+24
+
+12
+
+2
+
+$2.25
+
+$54.00
+
+Canned Cayenne Pepper - BellaCasa
+
+Shelf
+
+24
+
+12
+
+2
+
+$2.90
+
+$69.60
+
+Canned Crushed Pineapple - GoldenTropics
+
+Shelf
+
+24
+
+12
+
+2
+
+$2.98
+
+$71.52
+
+Canned Beans - Kidney Cool Beans
+
+Shelf
+
+24
+
+12
+
+2
+
+$1.64
+
+$39.36
+
+Canned Mixed Fruit - Latsbite
+
+Shelf
+
+24
+
+12
+
+2
+
+$2.92
+
+$70.08
+
+Product License 4 - Store Lv6 - $2,000
+
+💻/Profit per Item Online sold 📦/Profit per Box Online sold
+
+Product Category - Brand
+
+Storage type
+
+Items / Box
+
+Shelf Cap
+
+Shelfs needed per Box
+
+💻 / Item
+
+📦 / Box
+
+Canned Peaches - Mon-key
+
+Shelf
+
+24
+
+12
+
+2
+
+$1.74
+
+$41.76
+
+Canned Tuna - OceanBay
+
+Shelf
+
+48
+
+24
+
+2
+
+$2.12
+
+$101.76
+
+Canned Tomatoes - RedRock
+
+Shelf
+
+24
+
+12
+
+2
+
+$2.44
+
+$58.56
+
+Canned Tuna - Stark
+
+Shelf
+
+48
+
+24
+
+2
+
+$2.28
+
+$109.44
+
+Canned Corn - SunValley
+
+Shelf
+
+24
+
+12
+
+2
+
+$2.25
+
+$54.00
+
+Product License 5 - Store Lv6 - $2,000
+
+💻/Profit per Item Online sold 📦/Profit per Box Online sold
+
+Product Category - Brand
+
+Storage type
+
+Items / Box
+
+Shelf Cap
+
+Shelfs needed per Box
+
+💻 / Item
+
+📦 / Box
+
+Aluminum Foil - SureWrap
+
+Shelf
+
+36
+
+18
+
+2
+
+$2.09
+
+$75.24
+
+Chopping Board - Beaneto
+
+Shelf
+
+24
+
+12
+
+2
+
+$1.87
+
+$44.88
+
+Cutlery Set - SilverNest
+
+Shelf
+
+24
+
+12
+
+2
+
+$6.30
+
+$151.20
+
+Dish Sponge - EzClean
+
+Shelf
+
+24
+
+12
+
+2
+
+$4.19
+
+$100.56
+
+Garbage Bags - Waste Management
+
+Shelf
+
+36
+
+18
+
+2
+
+$1.26
+
+$45.36
+
+Product License 6 - Store Lv6 - $2,000
+
+💻/Profit per Item Online sold 📦/Profit per Box Online sold
+
+Product Category - Brand
+
+Storage type
+
+Items / Box
+
+Shelf Cap
+
+Shelfs needed per Box
+
+💻 / Item
+
+📦 / Box
+
+Grater - Grater
+
+Shelf
+
+12
+
+6
+
+2
+
+$5.78
+
+$69.36
+
+Kitchen Knife - KitchenKnife
+
+Shelf
+
+36
+
+18
+
+2
+
+$5.31
+
+$191.16
+
+Plastic Cups - PlasticCap
+
+Shelf
+
+40
+
+20
+
+2
+
+$2.23
+
+$89.20
+
+Stretch Film - Kitchen Fresh
+
+Shelf
+
+36
+
+18
+
+2
+
+$4.05
+
+$145.80
+
+Vegetable Peeler - Vegetable Peeler
+
+Pegboard
+
+12
+
+6
+
+2
+
+$3.88
+
+$46.56
+
+🍦 Ice Cream DLC 🍦
+
+The Ice Cream DLC introduces a new interactive selling system using the Ice Cream Stand. Unlike normal products, ice cream must be prepared manually by assembling cones, scoops, and toppings based on the customer’s order.
+
+🏪 Ice Cream Stand Layout
+
+The stand is composed of four main areas:
+- Cone Area: Where you store the three cone types (A, B, C). Cones are placed in a fixed order. (see picture below)
+- Ice Cream Area: Where you scoop ice cream flavours.
+- Toppings Area: Used to add a finishing topping.
+- Bin: Allows you to discard cones at any stage of preparation.
+
+🔄 Serving Customers
+To serve an ice cream order:
+- Look at the visual order displayed by the customer
+- Pick the correct cone type
+- Add the requested one or two scoops
+- Add the topping
+- Give the cone to the customer
+
+🍨 Ice Cream Storage
+- Ice cream is supplied in buckets used to fill the stand containers
+- The stand has 6 flavour slots (maximum)
+- There are 6 available flavours, allowing one per slot
+- Unlike cones, flavours have no designated position on the stand
+- Once placed, ice cream cannot be returned to the bucket
+
+If you need to remove a flavour, you must use it until the container is empty by making cones.
+1 bucket = 50 scoops of ice cream
+
+A fully stocked Ice Cream Stand contains:
+- 6 Ice Cream Buckets → 50 scoops each = 300 scoops
+- 3 Boxes of Cones → 30 cones each = 90 cones
+
+🍦 Building an Ice Cream Cone
+There is no limit to how many scoops you can add to a cone before adding a topping. This can be useful if you need to empty an ice cream container.
+
+The orders will always be:
+- 1 Cone
+- 1 or 2 scoops (1 scoop for 2$ / 2 scoops for 3$)
+- 1 Topping
+
+Once the topping is added, the cone is complete and must either be:
+- Given to the customer
+- Thrown away in the bin
+
+There is No pickup option available for the moment
+
+Product License 1 - Store Lv6 - $2,000
+
+Product Category - Brand
+
+Storage type
+
+Items / Box
+
+Shelf Cap
+
+Shelfs needed per Box
+
+Vanilla Flavour
+
+Ice Cream Stand
+
+50
+
+50
+
+1
+
+Chocolate Flavour
+
+Ice Cream Stand
+
+50
+
+50
+
+1
+
+Strawberry Flavor
+
+Ice Cream Stand
+
+50
+
+50
+
+1
+
+Lemon Flavour
+
+Ice Cream Stand
+
+50
+
+50
+
+1
+
+Blue Moon Flavour
+
+Ice Cream Stand
+
+50
+
+50
+
+1
+
+Forest Fruit Flavour
+
+Ice Cream Stand
+
+50
+
+50
+
+1
+
+Cone A
+
+Ice Cream Stand
+
+30
+
+30
+
+1
+
+Cone B
+
+Ice Cream Stand
+
+30
+
+30
+
+1
+
+Cone C
+
+Ice Cream Stand
+
+30
+
+30
+
+1
+
+🍦 Profit Comparison
+
+Cone Refills
+
+Total Cones
+
+Total Cost
+
+Max Orders (1 Scoop)
+
+Max Orders (2 Scoops)
+
+Profit 1-Scoop
+
+Profit 2-Scoop
+
+0
+
+90
+
+$186
+
+90
+
+90
+
+-$6
+
+$84
+
+1
+
+120
+
+$198
+
+120
+
+120
+
+$42
+
+$162
+
+2 (Optimal for 2 Scoops)
+
+150
+
+$210
+
+150
+
+150 → capped
+
+$90
+
+$240
+
+3
+
+180
+
+$222
+
+180
+
+150
+
+$138
+
+$228 (Starts decreasing with cone cost
+
+4 (Optimal)
+
+210
+
+$234
+
+210
+
+150
+
+$186
+
+$216
+
+5
+
+240
+
+$246
+
+240
+
+150
+
+$234
+
+$204
+
+6
+
+270
+
+$258
+
+270
+
+150
+
+$282
+
+$192
+
+7 (Optimal for 1 Scoop)
+
+300
+
+$270
+
+300
+
+150
+
+$330
+
+$180
+
+Profit Calculation
+
+All profit values in this guide are based on simple formulas:
+Unlike simple product lists, this guide accounts for the two different supply methods available in the game:
+- Online Order : Faster restocking at standard buy price (via computer)
+- Self Pick up : Manual collection with a ~50% discount on buy price (via local markets around the map)
+
+Because supply method directly affects profit margins, all products are evaluated using both pricing models.
+
+Online Profit per Item - 💻/Item
+a = Market Price - Buy Price (online)
+
+Pick up Profit per Item - 🚗/Item
+b = Market Price - Buy Price (in stores)
+or
+b = Market Price - (Buy Price (online) × 0.5)
+
+Profit per Box for Online Order - 💻📦/Box
+c = Profit per Item (Online) × Items per Box
+
+Profit per Box for Self Pick up - 🚗📦/Box
+d = Profit per Item (Self Pick up) × Items per Box
+
+This allows you to compare products based on:
+- Pure margin potential
+- Restocking efficiency
+- Time vs profit tradeoff (Order Online vs pick up)
+
+There is a Profit Calculation Breakdown section at the end where you can see how to get the numbers and not be impacted by the rounding up.
+
+Please note that all calculations were made with initial products' prices and initial market selling prices without discount. Even though the prices will go up and down you can use the default values as a point of reference.
+
+🍎 Fruits & Vegetables : Special Profit Calculation 🥕
+
+Unlike regular products, fruits and vegetables introduce a new variable: weight.
+
+While a box still contains a number of items, this value is not used for profit or pricing calculations. Instead, all prices are based on this weight variable (kilograms (kg) or pounds (lbs) depending where you are from), meaning total weight is what matters.
+
+⚠️ Weight Rounding Issue
+
+The weight displayed in-game is rounded to one decimal place, but the actual value used internally is more precise.
+
+Example:
+A box of mangoes is displayed as: Weight = 5.1
+
+But the real value is approximately: Weight = 5.099688474
+
+Because of this rounding, using the displayed value can lead to small calculation errors, especially when comparing profits.
+
+For best accuracy, use the real weight value from this guide rather than the rounded number shown in-game.
+
+Profit Calculation Breakdown
+
+This section shows how profit values are calculated using different product types.
+
+📦 Example 1: Regular Product - Dishwasher Tablet - Cleandish
+
+Known value for Online prices (via the computer)
+Product: Dishwasher Tablet - Cleandish
+Market Sell Price per item: $20.54
+Unit Price: $13.25
+Box Price: $159.00
+Items per Box: 12
+
+Calculation
+
+Profit per Item (Online)
+
+= Market Sell Price - Unit Price = 20.54 - 13.25 = 7.29 → $7.29
+
+Profit per Box (Online)
+
+= Profit per Item (Online) * Items per Box = 7.29 * 12 = 87.48 → $87.48
+
+Pick up Buy Price (50%):
+New Box Price: Box Price * 0.5 = 159 * 0.5 = 79.5 → $79.50
+New Unit Price: New Box Price / Items per Box = 79.5 / 12 = 6.625 → $6.63
+
+Profit per Item (Pick up)
+
+= Market Sell Price - New Unit Price = 20.54 - 6.625 = 13.915 → $13.92
+
+Profit per Box (Pick up)
+
+= Profit per Item (Pick up) * Items per Box = 13.915 * 12 = 166.98 → $166.98
+
+🍋 Example 2: Fruits & Vegetables - Lemon
+
+Known value for Online prices (via the computer)
+Product: Lemon
+Market Sell Price per weight unit: $23.01
+Unit Price: $10.46
+Box Price: $52.35
+Items per Box: 77 ❌
+Box Weight: 5.0 ❌
+
+Calculation
+First we need to find out the real weight
+Real Weight: Box Price / Unit Price = 52.35 / 10.46 = 5.004780115
+
+Profit per Weight Unit (Online)
+
+= Market Sell Price - Unit Price = 23.01 - 10.46 = 12.55 → $12.55
+
+Profit per Box (Online)
+
+= Profit per Weight (Online) * Real Weight = 12.55 * 5.004780115 = 62.80999044 → $62.81
+
+Pick up Buy Price (50%):
+New Box Price: Box Price * 0.5 = 52.35 * 0.5 = 26.175 → $26.18
+New Unit Price: New Box Price / Real Weight = 26.175 / 5.004780115 = 5.23 → $5.23
+
+Profit per Item (Pick up)
+
+= Market Sell Price - New Unit Price = 23.01 - 5.23 = 17.78 → $17.78
+
+Profit per Box (Pick up)
+
+= Profit per Item (Pick up) * Real Weight = 17.78 * 5.004780115 = 88.98499044 → $88.99
+
+Now there is still an issue with the Real Weight method, when the price changes, the weight will change ever so slightly, instead of 4.2 → 4.190045678 so rounding still work.
+But if anyone manages to know the real weight from the config files, i'm interested ;)
+
+Enjoy the game and happy managing 🛒
+
+Thanks for checking out this guide!
+
+I hope it helps you optimize your store, increase your profits, and progress faster through each license tier as much as it did for me.
+
+15 Comments
+
+< >
+
+Erèbes [author]
+
+4 Jul @ 9:52am
+
+@Area_51: Happy it worked :) Thanks, yes for this one i even did the product list from scratch, took quite some time :p, I'm playing also megastore, and was thinking to adapt it for it but its also quite some work and since the game is still in EA might not be worth for the moment, plus it takes for ever to level up, so i published a money editor instead XD
+
+area_51
+
+30 Jun @ 9:23pm
+
+Thanks, that worked! You have to start from scratch when building tin this app right?
+One heck of a cool project/spreadsheet you built!
+I play this and megastore simulator. They are both tons of fun.
+Have fun!
+
+Erèbes [author]
+
+28 Jun @ 5:10am
+
+Hey @Area_51: Easiest for me is when on the github page, you have a green button "Code" click on it and then click "Download Zip" il will give you a zipped folder with all the files. then just unzip the folder and double click the HTML. you can even dupplicate the HTML if you want to use one for each of your store.
+
+If you want only the HTML: open the github link then in the file list click on the html file, you'll see a page full of code. on the top right corner (just above history) there is a button with 3 dots [...], click on it then click on download.
+
+Hope this help :)
+
+area_51
+
+26 Jun @ 3:30pm
+
+How do I download this? I have gone to the GIThub site, however I cannot figure out how to get the program.
+Thanks in advance for the help.
+
+Erèbes [author]
+
+10 Jun @ 12:03am
+
+Hi Nedi, thanks, really appreciate it! On my side I have absolutely no modding knowledge, but the tool is open source, so feel free to change it however you like if you've got the skills (or know a goated modder who does). Having it fully automated would absolutely fantastic or even better a similar tool built right into the game ;)
+
+nEdi
+
+5 Jun @ 7:29am
+
+When I initially started using the tracker, I uploaded the CSV format, my save file and a list of product IDs to GenAI, so it could fetch all the current market values and prices from the save, ready to import to the tool. Having a way to automate the process would be a huge QoL upgrade to a already super cool system :)
+
+nEdi
+
+5 Jun @ 7:25am
+
+This list and the tracker tool are absolutely amazing, kudos for setting it up!
+
+Now, the only possible improvement I can think of, would be if we could just find a goated modder to make a mod that can export all the relevant information into a pop-up (for easy copying to the tracker). I assume the easiest way would be a collaboration, coming up with a way for both endpoints to support a unified string format, removing the need to update and import the CSV.
+
+Erèbes [author]
+
+4 Apr @ 11:56pm
+
+Thanks @RiceChild, Thanks @thatgoosegoose
+I highly recommend using the tracker tool as it's dynamic and it follows the changes of prices as you go, also its way easier to filter and look for specific products
+
+Erèbes [author]
+
+4 Apr @ 12:43pm
+
+@HideOnTeddy: By the way i found out that there is on the computer > Market Place > Category dropdown menu > Vending and it will filter out all vending machine items
+
+thatgoosegoose
+
+4 Apr @ 8:18am
+
+thanks!
+
+< >
+
+Share to your Steam activity feed
+
+You need to sign in or create an account to do that.
+
+Sign In Create an Account Cancel

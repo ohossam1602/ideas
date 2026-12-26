@@ -1,0 +1,60 @@
+ADDRESS: https://store.steampowered.com/api/storesearch/?term=spray+paint+simulator&l=english&cc=US
+READ ON: 2026-12-25
+
+{
+ "total": 3,
+ "items": [
+  {
+   "type": "app",
+   "name": "Spray Paint Simulator",
+   "id": 1811340,
+   "price": {
+    "currency": "USD",
+    "initial": 1499,
+    "final": 1049
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1811340/f5c0aef21e46a5a449cd244328b78969030a3674/capsule_231x87.jpg?t=1787173033",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  },
+  {
+   "type": "app",
+   "name": "Spray Paint Simulator - Submariner",
+   "id": 3053730,
+   "price": {
+    "currency": "USD",
+    "initial": 399,
+    "final": 359
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3053730/e9357ddb38be18f411e527133a6e1f69680e6793/capsule_231x87.jpg?t=1779907225",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  },
+  {
+   "type": "app",
+   "name": "Spray Paint Simulator Demo",
+   "id": 3301340,
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3301340/f5c0aef21e46a5a449cd244328b78969030a3674/capsule_231x87.jpg?t=1746480457",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  }
+ ]
+}

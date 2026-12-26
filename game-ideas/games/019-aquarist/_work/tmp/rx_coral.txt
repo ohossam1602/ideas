@@ -1,0 +1,1 @@
+coral.{0,80}(grow|sell|frag|propagat|money)|(grow|sell|frag|propagat|money).{0,80}coral|pearl.{0,60}(sell|money|exhibit|visitor)|(sell|money).{0,60}pearl

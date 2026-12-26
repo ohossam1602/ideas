@@ -1,0 +1,291 @@
+ADDRESS: https://store.steampowered.com/api/appdetails?appids=5424560&cc=us&l=english
+READ ON: 2026-12-25
+
+{
+ "5424560": {
+  "success": true,
+  "data": {
+   "type": "game",
+   "name": "SqueeGee: Window Cleaning Simulator",
+   "steam_appid": 5424560,
+   "required_age": 0,
+   "is_free": false,
+   "detailed_description": "<p class=\"bb_paragraph\" ><strong>SqueeGee </strong>is a building window cleaning simulator across multiple different locations, each unique in their style, size and sights to see. Start at the bottom and earn as you unlocking better equipment and abilities. Relax and go at your own pace or work fast to maintain your cleaning streak. The skies await. </p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5424560/extras/07013c76bd0f10c1be4f796d907e3bf5.avif?t=1796758996\" width=1170 height=108 /></span></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5424560/extras/4a2ac68f7aca2f9f6fbd12500c3233cf.poster.avif?t=1796758996\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5424560/extras/4a2ac68f7aca2f9f6fbd12500c3233cf.webm?t=1796758996\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5424560/extras/4a2ac68f7aca2f9f6fbd12500c3233cf.mp4?t=1796758996\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" >Soak the dirt and grime with the washer.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5424560/extras/3e1670fdac1432d302d1c846286558a5.avif?t=1796758996\" width=1170 height=108 /></span></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5424560/extras/8f935b4a08cbe42865d4a1f071df983e.poster.avif?t=1796758996\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5424560/extras/8f935b4a08cbe42865d4a1f071df983e.webm?t=1796758996\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5424560/extras/8f935b4a08cbe42865d4a1f071df983e.mp4?t=1796758996\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" >Pull the squeegee through for that beautiful finish, and scrape off stickers and stubborn gunk.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5424560/extras/bd5c7bbbda23867c10dcfda4b67b5d35.avif?t=1796758996\" width=1170 height=108 /></span></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5424560/extras/c335714439865564ee3885266bdbd045.poster.avif?t=1796758996\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5424560/extras/c335714439865564ee3885266bdbd045.webm?t=1796758996\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5424560/extras/c335714439865564ee3885266bdbd045.mp4?t=1796758996\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" >Spend your pay on wider blades, stronger soap and faster hoists. Set off Soap Bombs and Wide Sweeps, and bring in drones and robot helpers to work alongside you.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5424560/extras/693aac73d547ab6b44a6cd811b0d106f.avif?t=1796758996\" width=1170 height=108 /></span></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5424560/extras/10c9c5f81e9545db9c1f99baf024408f.poster.avif?t=1796758996\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5424560/extras/10c9c5f81e9545db9c1f99baf024408f.webm?t=1796758996\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5424560/extras/10c9c5f81e9545db9c1f99baf024408f.mp4?t=1796758996\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" >Take a breather and look out over five maps from high above. Spot airships, balloons, yachts and more through your binoculars and fill your album.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>Features:</strong></p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Five towers, from a quiet valley office to a needle above the clouds</p></li><li><p class=\"bb_paragraph\" >Spray, squeegee and scrape your way to a streak-free shine</p></li><li><p class=\"bb_paragraph\" > Every clean pane pays, and a streak pays more</p></li><li><p class=\"bb_paragraph\" >Upgrade your gear: wider blades, stronger soap, longer poles, faster hoists</p></li><li><p class=\"bb_paragraph\" >Unlock abilities like Soap Bomb, Wide Sweep and Overdrive</p></li><li><p class=\"bb_paragraph\" >Bring in drones and robot helpers to clean alongside you</p></li><li><p class=\"bb_paragraph\" >Spot airships, balloons and yachts, and fill your photo album</p></li><li><p class=\"bb_paragraph\" >Finish a map and start over for prestige badges</p></li><li><p class=\"bb_paragraph\" >Choose from multiple player characters, radio on, no pressure, no rush</p></li></ul>",
+   "about_the_game": "<p class=\"bb_paragraph\" ><strong>SqueeGee </strong>is a building window cleaning simulator across multiple different locations, each unique in their style, size and sights to see. Start at the bottom and earn as you unlocking better equipment and abilities. Relax and go at your own pace or work fast to maintain your cleaning streak. The skies await. </p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5424560/extras/07013c76bd0f10c1be4f796d907e3bf5.avif?t=1796758996\" width=1170 height=108 /></span></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5424560/extras/4a2ac68f7aca2f9f6fbd12500c3233cf.poster.avif?t=1796758996\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5424560/extras/4a2ac68f7aca2f9f6fbd12500c3233cf.webm?t=1796758996\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5424560/extras/4a2ac68f7aca2f9f6fbd12500c3233cf.mp4?t=1796758996\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" >Soak the dirt and grime with the washer.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5424560/extras/3e1670fdac1432d302d1c846286558a5.avif?t=1796758996\" width=1170 height=108 /></span></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5424560/extras/8f935b4a08cbe42865d4a1f071df983e.poster.avif?t=1796758996\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5424560/extras/8f935b4a08cbe42865d4a1f071df983e.webm?t=1796758996\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5424560/extras/8f935b4a08cbe42865d4a1f071df983e.mp4?t=1796758996\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" >Pull the squeegee through for that beautiful finish, and scrape off stickers and stubborn gunk.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5424560/extras/bd5c7bbbda23867c10dcfda4b67b5d35.avif?t=1796758996\" width=1170 height=108 /></span></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5424560/extras/c335714439865564ee3885266bdbd045.poster.avif?t=1796758996\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5424560/extras/c335714439865564ee3885266bdbd045.webm?t=1796758996\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5424560/extras/c335714439865564ee3885266bdbd045.mp4?t=1796758996\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" >Spend your pay on wider blades, stronger soap and faster hoists. Set off Soap Bombs and Wide Sweeps, and bring in drones and robot helpers to work alongside you.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5424560/extras/693aac73d547ab6b44a6cd811b0d106f.avif?t=1796758996\" width=1170 height=108 /></span></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5424560/extras/10c9c5f81e9545db9c1f99baf024408f.poster.avif?t=1796758996\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5424560/extras/10c9c5f81e9545db9c1f99baf024408f.webm?t=1796758996\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5424560/extras/10c9c5f81e9545db9c1f99baf024408f.mp4?t=1796758996\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" >Take a breather and look out over five maps from high above. Spot airships, balloons, yachts and more through your binoculars and fill your album.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>Features:</strong></p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Five towers, from a quiet valley office to a needle above the clouds</p></li><li><p class=\"bb_paragraph\" >Spray, squeegee and scrape your way to a streak-free shine</p></li><li><p class=\"bb_paragraph\" > Every clean pane pays, and a streak pays more</p></li><li><p class=\"bb_paragraph\" >Upgrade your gear: wider blades, stronger soap, longer poles, faster hoists</p></li><li><p class=\"bb_paragraph\" >Unlock abilities like Soap Bomb, Wide Sweep and Overdrive</p></li><li><p class=\"bb_paragraph\" >Bring in drones and robot helpers to clean alongside you</p></li><li><p class=\"bb_paragraph\" >Spot airships, balloons and yachts, and fill your photo album</p></li><li><p class=\"bb_paragraph\" >Finish a map and start over for prestige badges</p></li><li><p class=\"bb_paragraph\" >Choose from multiple player characters, radio on, no pressure, no rush</p></li></ul>",
+   "short_description": "SqueeGee is a cozy window cleaning game where you ride a gondola up towering skyscrapers and make every pane sparkle. Spray, squeegee and scrape away the grime, upgrade your gear, unlock abilities and robot helpers, and spot sightings from the top in a no pressure, no rush world.",
+   "supported_languages": "English, French, Italian, German, Japanese, Korean, Portuguese - Brazil, Russian, Simplified Chinese",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5424560/a74d5a3b993ada45038903c7d0dc2b4e85802819/header.jpg?t=1796758996",
+   "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5424560/ec83afbc01f5e933a644b0a982613de21f71b2f4/capsule_231x87.jpg?t=1796758996",
+   "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5424560/ec83afbc01f5e933a644b0a982613de21f71b2f4/capsule_184x69.jpg?t=1796758996",
+   "website": null,
+   "pc_requirements": {
+    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system<br></li><li><strong>OS:</strong> Windows 10 64 bit<br></li><li><strong>Processor:</strong> AMD Ryzen 5 1st gen / Intel Core i5 7th gen<br></li><li><strong>Memory:</strong> 8 GB RAM<br></li><li><strong>Graphics:</strong> AMD Radeon RX 580 4GB / NVIDIA GeForce GTX 1060 6GB<br></li><li><strong>Storage:</strong> 5 GB available space</li></ul>",
+    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system</li></ul>"
+   },
+   "mac_requirements": {
+    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"></ul>",
+    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"></ul>"
+   },
+   "linux_requirements": {
+    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"></ul>",
+    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"></ul>"
+   },
+   "developers": [
+    "Thrilling Cleans"
+   ],
+   "publishers": [
+    "Thrilling Cleans"
+   ],
+   "demos": [
+    {
+     "appid": 5483510,
+     "description": ""
+    }
+   ],
+   "price_overview": {
+    "currency": "USD",
+    "initial": 299,
+    "final": 299,
+    "discount_percent": 0,
+    "initial_formatted": "",
+    "final_formatted": "$2.99"
+   },
+   "packages": [
+    1872483
+   ],
+   "package_groups": [
+    {
+     "name": "default",
+     "title": "Buy SqueeGee: Window Cleaning Simulator",
+     "description": "",
+     "selection_text": "Select a purchase option",
+     "save_text": "",
+     "display_type": 0,
+     "is_recurring_subscription": "false",
+     "subs": [
+      {
+       "packageid": 1872483,
+       "percent_savings_text": " ",
+       "percent_savings": 0,
+       "option_text": "SqueeGee: Window Cleaning Simulator - $2.99",
+       "option_description": "",
+       "can_get_free_license": "0",
+       "is_free_license": false,
+       "price_in_cents_with_discount": 299
+      }
+     ]
+    }
+   ],
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "categories": [
+    {
+     "id": 2,
+     "description": "Single-player"
+    },
+    {
+     "id": 22,
+     "description": "Steam Achievements"
+    },
+    {
+     "id": 62,
+     "description": "Family Sharing"
+    }
+   ],
+   "genres": [
+    {
+     "id": "28",
+     "description": "Simulation"
+    }
+   ],
+   "screenshots": [
+    {
+     "id": 0,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5424560/9ab79ae1844aaa4db5d03cc005021b1426ae825e/ss_9ab79ae1844aaa4db5d03cc005021b1426ae825e.600x338.jpg?t=1796758996",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5424560/9ab79ae1844aaa4db5d03cc005021b1426ae825e/ss_9ab79ae1844aaa4db5d03cc005021b1426ae825e.1920x1080.jpg?t=1796758996"
+    },
+    {
+     "id": 1,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5424560/fb7b01da42ec7c7216f8de4279b124795f0d975c/ss_fb7b01da42ec7c7216f8de4279b124795f0d975c.600x338.jpg?t=1796758996",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5424560/fb7b01da42ec7c7216f8de4279b124795f0d975c/ss_fb7b01da42ec7c7216f8de4279b124795f0d975c.1920x1080.jpg?t=1796758996"
+    },
+    {
+     "id": 2,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5424560/7b0103ee56f8878fba0a439f60accdcfa4989116/ss_7b0103ee56f8878fba0a439f60accdcfa4989116.600x338.jpg?t=1796758996",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5424560/7b0103ee56f8878fba0a439f60accdcfa4989116/ss_7b0103ee56f8878fba0a439f60accdcfa4989116.1920x1080.jpg?t=1796758996"
+    },
+    {
+     "id": 3,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5424560/0b5951bf7378bd5d2eb7e8506e2ae37f2f09f249/ss_0b5951bf7378bd5d2eb7e8506e2ae37f2f09f249.600x338.jpg?t=1796758996",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5424560/0b5951bf7378bd5d2eb7e8506e2ae37f2f09f249/ss_0b5951bf7378bd5d2eb7e8506e2ae37f2f09f249.1920x1080.jpg?t=1796758996"
+    },
+    {
+     "id": 4,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5424560/923ea90fc9e692ea01db7056d58c76a40af5e682/ss_923ea90fc9e692ea01db7056d58c76a40af5e682.600x338.jpg?t=1796758996",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5424560/923ea90fc9e692ea01db7056d58c76a40af5e682/ss_923ea90fc9e692ea01db7056d58c76a40af5e682.1920x1080.jpg?t=1796758996"
+    },
+    {
+     "id": 5,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5424560/8cb0be11b181b9f0f34a17482aae2f5c65c269cc/ss_8cb0be11b181b9f0f34a17482aae2f5c65c269cc.600x338.jpg?t=1796758996",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5424560/8cb0be11b181b9f0f34a17482aae2f5c65c269cc/ss_8cb0be11b181b9f0f34a17482aae2f5c65c269cc.1920x1080.jpg?t=1796758996"
+    },
+    {
+     "id": 6,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5424560/b185f14919e5bcc6e513f1967a2254b07c7ed730/ss_b185f14919e5bcc6e513f1967a2254b07c7ed730.600x338.jpg?t=1796758996",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5424560/b185f14919e5bcc6e513f1967a2254b07c7ed730/ss_b185f14919e5bcc6e513f1967a2254b07c7ed730.1920x1080.jpg?t=1796758996"
+    },
+    {
+     "id": 7,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5424560/36cbbd1dccf5f2723855081287d291fb0f92c8b8/ss_36cbbd1dccf5f2723855081287d291fb0f92c8b8.600x338.jpg?t=1796758996",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5424560/36cbbd1dccf5f2723855081287d291fb0f92c8b8/ss_36cbbd1dccf5f2723855081287d291fb0f92c8b8.1920x1080.jpg?t=1796758996"
+    },
+    {
+     "id": 8,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5424560/acb666d3e6fe732116522935bf09c54b7073ee4f/ss_acb666d3e6fe732116522935bf09c54b7073ee4f.600x338.jpg?t=1796758996",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5424560/acb666d3e6fe732116522935bf09c54b7073ee4f/ss_acb666d3e6fe732116522935bf09c54b7073ee4f.1920x1080.jpg?t=1796758996"
+    },
+    {
+     "id": 9,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5424560/3a0de23b7887906071d6fd0dddbd9a9e0c5b3f94/ss_3a0de23b7887906071d6fd0dddbd9a9e0c5b3f94.600x338.jpg?t=1796758996",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5424560/3a0de23b7887906071d6fd0dddbd9a9e0c5b3f94/ss_3a0de23b7887906071d6fd0dddbd9a9e0c5b3f94.1920x1080.jpg?t=1796758996"
+    },
+    {
+     "id": 10,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5424560/d46894447dae29a230dfb42458a3da8921ea6c56/ss_d46894447dae29a230dfb42458a3da8921ea6c56.600x338.jpg?t=1796758996",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5424560/d46894447dae29a230dfb42458a3da8921ea6c56/ss_d46894447dae29a230dfb42458a3da8921ea6c56.1920x1080.jpg?t=1796758996"
+    }
+   ],
+   "movies": [
+    {
+     "id": 257455603,
+     "name": "SqueeGee: Window Cleaning Simulator",
+     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257455603/e2a24343b0659dd3b5501ff6a4206f8c687cce86/movie_600x337.jpg?t=1792019395",
+     "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/5424560/194428589/cc4f65afb11230d6e1fdb929ef984b7ddde64302/1792018717/dash_av1.mpd?t=1792019395",
+     "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/5424560/194428589/cc4f65afb11230d6e1fdb929ef984b7ddde64302/1792018717/dash_h264.mpd?t=1792019395",
+     "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/5424560/194428589/cc4f65afb11230d6e1fdb929ef984b7ddde64302/1792018717/hls_264_master.m3u8?t=1792019395",
+     "highlight": true
+    }
+   ],
+   "achievements": {
+    "total": 28,
+    "highlighted": [
+     {
+      "icon": "fb586137bac5ed00a14890097545bff56f1c578a.jpg",
+      "localized_name": "Valley Shine",
+      "archived": 0,
+      "hidden": 0,
+      "name": "Valley Shine",
+      "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5424560/fb586137bac5ed00a14890097545bff56f1c578a.jpg"
+     },
+     {
+      "icon": "7de0d9fd337bee7797c43b2dfae7a185fb75c335.jpg",
+      "localized_name": "Island Sparkle",
+      "archived": 0,
+      "hidden": 0,
+      "name": "Island Sparkle",
+      "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5424560/7de0d9fd337bee7797c43b2dfae7a185fb75c335.jpg"
+     },
+     {
+      "icon": "2711b0d65f24b36792786ebeaff929e0ec83baa6.jpg",
+      "localized_name": "Skyline Spotless",
+      "archived": 0,
+      "hidden": 0,
+      "name": "Skyline Spotless",
+      "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5424560/2711b0d65f24b36792786ebeaff929e0ec83baa6.jpg"
+     },
+     {
+      "icon": "8c89d558dfeabb9eb745ec5b18034642040897d8.jpg",
+      "localized_name": "Desert Glass",
+      "archived": 0,
+      "hidden": 0,
+      "name": "Desert Glass",
+      "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5424560/8c89d558dfeabb9eb745ec5b18034642040897d8.jpg"
+     },
+     {
+      "icon": "4592833d528cc7efa265ba4fe9b42cc529aac2ae.jpg",
+      "localized_name": "Head in the Clouds",
+      "archived": 0,
+      "hidden": 0,
+      "name": "Head in the Clouds",
+      "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5424560/4592833d528cc7efa265ba4fe9b42cc529aac2ae.jpg"
+     },
+     {
+      "icon": "a1aab5eb91b9944cc19853f5a67bfdeed9c29f4e.jpg",
+      "localized_name": "First Squeak",
+      "archived": 0,
+      "hidden": 0,
+      "name": "First Squeak",
+      "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5424560/a1aab5eb91b9944cc19853f5a67bfdeed9c29f4e.jpg"
+     },
+     {
+      "icon": "6b4d33a259a22f26edf4f5afe1ff4d498f11de01.jpg",
+      "localized_name": "Getting the Hang of It",
+      "archived": 0,
+      "hidden": 0,
+      "name": "Getting the Hang of It",
+      "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5424560/6b4d33a259a22f26edf4f5afe1ff4d498f11de01.jpg"
+     },
+     {
+      "icon": "eddec6b04ef522b151c99ca95b051deb74111e5d.jpg",
+      "localized_name": "Glass Act",
+      "archived": 0,
+      "hidden": 0,
+      "name": "Glass Act",
+      "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5424560/eddec6b04ef522b151c99ca95b051deb74111e5d.jpg"
+     },
+     {
+      "icon": "530a65afee43e4739f897624f6fbbb708727b7ee.jpg",
+      "localized_name": "Pane Professional",
+      "archived": 0,
+      "hidden": 0,
+      "name": "Pane Professional",
+      "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5424560/530a65afee43e4739f897624f6fbbb708727b7ee.jpg"
+     },
+     {
+      "icon": "0fb1e68dd1d54f99c9ab5be78c177d4cd546fd01.jpg",
+      "localized_name": "Ten Thousand Panes",
+      "archived": 0,
+      "hidden": 0,
+      "name": "Ten Thousand Panes",
+      "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/5424560/0fb1e68dd1d54f99c9ab5be78c177d4cd546fd01.jpg"
+     }
+    ]
+   },
+   "release_date": {
+    "coming_soon": false,
+    "date": "Dec 8, 2026"
+   },
+   "support_info": {
+    "url": "",
+    "email": "coldspire@proton.me"
+   },
+   "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5424560?t=1796758996",
+   "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5424560/4bfc8c6973344ae2e1d6d4db502bb15166509d99/page_bg_raw.jpg?t=1796758996",
+   "content_descriptors": {
+    "ids": [],
+    "notes": null
+   },
+   "ratings": {
+    "dejus": {
+     "rating_generated": "1",
+     "rating": "l",
+     "required_age": "0",
+     "banned": "0",
+     "use_age_gate": "0",
+     "descriptors": ""
+    },
+    "steam_germany": {
+     "rating_generated": "1",
+     "rating": "0",
+     "required_age": "0",
+     "banned": "0",
+     "use_age_gate": "0",
+     "descriptors": ""
+    }
+   }
+  }
+ }
+}

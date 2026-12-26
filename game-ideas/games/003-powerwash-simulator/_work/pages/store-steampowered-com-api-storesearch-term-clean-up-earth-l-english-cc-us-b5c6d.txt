@@ -1,0 +1,97 @@
+ADDRESS: https://store.steampowered.com/api/storesearch/?term=clean+up+earth&l=english&cc=US
+READ ON: 2026-12-25
+
+{
+ "total": 5,
+ "items": [
+  {
+   "type": "app",
+   "name": "Clean Up Earth",
+   "id": 3402720,
+   "price": {
+    "currency": "USD",
+    "initial": 2999,
+    "final": 1499
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3402720/3ba864cea6cbc0a33943125ac3f4c423c39ad9f6/capsule_231x87.jpg?t=1791446255",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  },
+  {
+   "type": "app",
+   "name": "Clean Up Earth Demo",
+   "id": 3970630,
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3970630/159b222d606ba0447a2c8206d90e68b86bf64cde/capsule_231x87.jpg?t=1772448815",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Clean Up Earth - Quiet Night",
+   "id": 5167450,
+   "price": {
+    "currency": "USD",
+    "initial": 999,
+    "final": 849
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5167450/f168451396ed85bdb503d050fa6b6c4d4e29ec29/capsule_231x87.jpg?t=1791445930",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  },
+  {
+   "type": "app",
+   "name": "Clean Up Earth - Accessories Expansion",
+   "id": 5167440,
+   "price": {
+    "currency": "USD",
+    "initial": 299,
+    "final": 299
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5167440/5fffe4401664fa6b8271648f3294c0253941126a/capsule_231x87.jpg?t=1791445900",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  },
+  {
+   "type": "app",
+   "name": "Clean Up Earth - Outfit Expansion",
+   "id": 4626080,
+   "price": {
+    "currency": "USD",
+    "initial": 199,
+    "final": 199
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4626080/f4f3cd6b4c918af1f339b9f3ba85cfd2470a7ed1/capsule_231x87.jpg?t=1791445915",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+ADDRESS: https://api.steampowered.com/IUserReviewsService/GetAppReviews/v1/?input_json=%7B%22appid%22%3A671970%2C%22filter%22%3A0%2C%22languages%22%3A%5B%22all%22%5D%2C%22day_range%22%3A0%2C%22review_type%22%3A0%2C%22purchase_type%22%3A1%2C%22num_per_page%22%3A1%2C%22cursor%22%3A%22%2A%22%7D
+READ ON: 2026-12-25
+
+{
+ "response": {
+  "query_summary": {
+   "num_reviews": 1,
+   "review_score": 5,
+   "review_score_desc": "Mixed",
+   "total_positive": 1479,
+   "total_negative": 802,
+   "total_reviews": 2281
+  },
+  "reviews": [
+   {
+    "recommendationid": "101078958",
+    "author": {
+     "num_reviews": 10,
+     "playtime_forever": 1357,
+     "playtime_last_two_weeks": 0,
+     "playtime_at_review": 429,
+     "last_played": 1668169177
+    },
+    "language": "german",
+    "review": "Also ich kann die negativen Kommentare klar verstehen...\nGrafik... vor allem die Texturen beim renovieren müssen definitiv überarbeitet werden.\nSteuerung ist aktuell noch nicht anpassbar, da freue ich mich persönlich schon auf die Gamepad Unterstützung für den Crusher.\n\nEs braucht eine Zeit bis man die Mechaniken und Orte verinnerlicht hat. Ist nicht immer klar wo was ist.\nUnd warum zum teufel liegt das Schrottlager und Crusher so weit auseinander. \nEine Zentrale Entsorgung bzw Sortierung (Metalle, Kunststoff, renovierbares usw...  \n\nEs hat noch seine Ecken und Kanten ja...\n\nABER es ist ein Nischen Simulator im EA! für 12€!!!\nDafür hatte ich schon 7 Stunden Spass das Spiel zu entdecken und freu mich auf das was noch kommt.\n\nVll. bin ich auch so entspannt, ich komme aus einer Generation ohne Internet. Da kaufte man sich Zeitschriften für 10 Mark um mal ein paar kurze Demos zu bekommen. \nDas finde ich diese EA Geschichte deutlich lukrativer für mich. Spielzeit vs Geldeinsatz.\n\nSimulator Fans die kein AAA Titel erwarten können bedenkenlos zugreifen.\n\nGruüße aus dem Ruhrpott.",
+    "timestamp_created": 1634293210,
+    "timestamp_updated": 1634305493,
+    "voted_up": true,
+    "votes_up": 139,
+    "votes_funny": 2,
+    "weighted_vote_score": 0.9251836538314819,
+    "comment_count": 10,
+    "steam_purchase": true,
+    "received_for_free": false,
+    "written_during_early_access": true,
+    "primarily_steam_deck": false,
+    "refunded": false
+   }
+  ],
+  "cursor": "AoMFQFRfw8AAAAAFP+2bG4AAAAB++sqBAw==",
+  "day_range_used": 0,
+  "total_matching": 2281
+ }
+}

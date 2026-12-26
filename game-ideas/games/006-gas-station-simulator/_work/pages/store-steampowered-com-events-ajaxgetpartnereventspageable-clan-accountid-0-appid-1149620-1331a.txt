@@ -1,0 +1,71 @@
+ADDRESS: https://store.steampowered.com/events/ajaxgetpartnereventspageable/?clan_accountid=0&appid=1149620&offset=83&count=1&l=english
+READ ON: 2026-12-25
+
+{
+ "events": [
+  {
+   "gid": "502831145134589810",
+   "clan_steamid": "103582791465284088",
+   "event_name": "A glimpse into some minigames coming to RV Camp DLC – Development Update #3",
+   "event_type": 28,
+   "appid": 1149620,
+   "server_address": null,
+   "server_password": null,
+   "rtime32_start_time": 1753290000,
+   "rtime32_end_time": 0,
+   "comment_count": 0,
+   "creator_steamid": "0",
+   "last_update_steamid": "0",
+   "event_notes": "see announcement body",
+   "jsondata": "{\"localized_subtitle\":[\"A Gas Station Simulator DLC without new minigames? Not gonna happen. Here are just some of them coming to RV Camp DLC.\",\"Ein Gas Station Simulator DLC ohne neue Minispiele? Undenkbar.\",\"Un DLC Gas Station Simulator sans nouveaux mini-jeux ? Impossible.\",null,null,\"¿Un DLC de Gas Station Simulator sin nuevos minijuegos? Eso no va a pasar.\",\"《加油站大亨》的 DLC 没有新的小游戏？不可能！绝对不可能。以下是即将在《露营地》DLC 中推出的部分小游戏。\",\"《加油站大亨》的 DLC 沒有新的小遊戲？不可能！絕對不可能。以下是即將在《露營地》DLC 中推出的部分小遊戲。\",\"DLC для Gas Station Simulator без новых мини-игр? Такого не будет.\",null,null,null,\"DLC do Gas Station Simulator bez nowych minigier? Nie ma mowy. Oto kilka z nich, które pojawią się w dodatku RV Camp.\",null,null,null,null,null,null,null,null,\"Yeni mini oyunlar olmadan bir Gas Station Simulator DLC’si mi? Olmaz. İşte RV Camp DLC’ye gelecek bazı mini oyunlar.\",null,null,null,null,null,null,null,null,null],\"localized_summary\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_title_image\":[\"3d9b1e40ade3a4410ab1ebc5d4801781aa6c5826.png\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_capsule_image\":[\"f1112048db7a9a4700a8d3495aac92f664dd31f5.png\",\"08fe86fa05d047ad012bca7f1fab03e7f1474f6e.jpg\",\"29cc1f8c2652734373a1dd7f4dd9ee37c2650576.jpg\",null,null,\"3316eabf240ae5c061040017eef16f0ec8bcc335.jpg\",null,null,\"31b3415cb5cac5b9d1911d7cb004ade216228b4f.jpg\",null,null,null,\"e7d6ec57125b9ed7f92d472a4f9d7d5e54b86ff5.jpg\",null,null,null,null,null,null,null,null,\"e0be4e43f6f464e56562354d64f7e35d5eceae85.jpg\",null,null,null,null,null,null,null,null,null],\"bSaleEnabled\":false,\"sale_show_creator\":false,\"sale_sections\":[],\"sale_browsemore_text\":\"\",\"sale_browsemore_url\":\"\",\"sale_browsemore_color\":\"\",\"sale_browsemore_bgcolor\":\"\",\"localized_sale_header\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_overlay\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_product_banner\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_product_mobile_banner\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_logo\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"sale_font\":\"\",\"sale_background_color\":\"\",\"sale_header_offset\":530,\"referenced_appids\":[],\"bBroadcastEnabled\":false,\"broadcastChatSetting\":\"hide\",\"default_broadcast_title\":\"#Broadcast_default_title_dev\",\"localized_broadcast_title\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_broadcast_left_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_broadcast_right_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"broadcast_whitelist\":[],\"bScheduleEnabled\":false,\"scheduleEntries\":[],\"automatically_push_updated_source\":false,\"library_spotlight\":true}",
+   "announcement_body": {
+    "gid": "502831145134589811",
+    "clanid": "35762680",
+    "posterid": "0",
+    "headline": "A glimpse into some minigames coming to RV Camp DLC – Development Update #3",
+    "posttime": 1753290028,
+    "updatetime": 1756104895,
+    "body": "[h1]Hey, Gas Jockeys! ⛽[/h1][p]It’s been a while since we last shared something about our upcoming Gas Station Simulator – RV Camp DLC. But hey – it’s summertime, so a little break is more than welcome, right? And speaking of summertime – what are your plans for the holidays? Maybe even a trip to an RV camp with your loved ones? Or simply charging up your batteries while playing your favourite games (which obviously means Gas Station Sim, of course)? Don’t hesitate to let me know in the comments! ☀️[/p][p]Now, let’s get back on track. Today, it’s high time [b]we finally talk a little more about the gameplay itself[/b]. And if we’re talking gameplay, that obviously means minigames. Otherwise, it wouldn’t be a proper Gas Station Simulator DLC, right? Anyway, let’s not waste any more time—grab something refreshing to drink, and let’s get the party started. 🔥[/p][p][/p][p][img src=\"{STEAM_CLAN_IMAGE}/35762680/f1112048db7a9a4700a8d3495aac92f664dd31f5.png\"][/img][/p][h2]Shooting Range 🔫[/h2][p]First of all, let me ask you one more question – is there anyone here who remembers the good old Chicken Shoot game? I remember when I was eight, I would constantly make fun of my mum and kind of bully her for a terrible score – only to find out later that I couldn’t even beat her lowest one. But wait a second – why am I even bothering you with this nonsense, you might ask? Well, it’s because the [b]shooting range minigame in the RV Camp DLC is kind of similar to Chicken Shoot[/b].[/p][p][/p][p][img src=\"{STEAM_CLAN_IMAGE}/35762680/f684163bb47b8d25ce252ba30d3946a8eb2d3daf.gif\"][/img][/p][p][i]Please keep in mind that everything you see above is still work in progress. I just wanted to show you this material, so you can get a better glimpse of how the minigame looks like.[/i][/p][p]\nThe idea is pretty simple – [b]you face off against a guest to see who can score more points within 60 seconds[/b]. You’ll use your mouse to aim and shoot red targets while avoiding blue ones, which subtract points from your score. But watch out for special neutral targets like UFOs and coyotes – shooting them before your opponent gives you valuable extra points. Just like any other minigame in the RV Camp DLC, the shooting range offers three different difficulty levels to push your boundaries even further.[/p][p][/p][h2]Dishwashing 🍽️[/h2][p]Now it’s time to talk about everyone’s favourite task of the day – dishwashing. Well, I feel like the name speaks for itself, but just in case you need a bit more explanation: you’ll need to wash a stack of dirty dishes before the water consumption bar runs out.[/p][p]As simple as it sounds, it might be much harder than you expect. First, after you clean the dish [b]you need to place it in the correct category[/b], and all of this while managing water usage efficiently. The upper bar (which right now shows the ECO phase, but it will be changed) will be divided into three sections. [b]Depending on which section you finish, the higher the score will be[/b]. Fail to wash the dishes in time, and the service remains incomplete and you’ll have to try again. Now, enjoy this high-quality GIF of me cleaning the nasty dishes left by those pesky guests.[/p][p][img src=\"{STEAM_CLAN_IMAGE}/35762680/6870156426d258a33f1a3ed9e0326208f1a56004.gif\"][/img][/p][h2]BBQ 🔥[/h2][p]It wouldn’t be a proper RV camp without the smell of juicy sausages and the sound of sizzling on the grill. In the barbecue minigame, you’ll take charge of the cookinging– duh. It’s a simple and relaxing minigame, in [b]which you have to wait for the exact moment to take the meat from the grill[/b]. However, you’ll need to work fast and smart: serve everything before it burns, but on the other hand make sure it’s properly cooked. Otherwise the whole meal’s ruined. Choose your difficulty to spice things up, with more food types and a chance to earn bigger service cooldown bonuses. But be careful – burn even one item, and the guests won’t be impressed..[/p][p][img src=\"{STEAM_CLAN_IMAGE}/35762680/260fad5376f156001cf289c5cb562faefb55adf4.gif\"][/img][/p][p][/p][h2]Stay Up-to-Date 📰[/h2][p]And unfortunately, that’s it for today. So, how did you enjoy this development update? Which minigame excites you the most? Or maybe you have some brand-new ones you’d like to see next? Don’t hesitate to leave a comment down below. Work on the DLC continues, and you can expect another sneak peek at the end of August. Until then, don’t forget to add the DLC to your wishlist.[/p][p]Have a wonderful rest of your day and a great weekend ahead. Cheers! 👋[/p][p][dynamiclink href=\"https://store.steampowered.com/app/3543920/Gas_Station_Simulator__RV_Camp_DLC/\"][/dynamiclink][i]P.S. Just before I let you go, there’s one more thing I’d like to share...[/i][/p][p][i]Our friends from [b]Garage Monkeys[/b] have announced another update for [b]Car Dealer Simulator[/b], which will include an online parts store.[/i][/p][p][dynamiclink href=\"https://store.steampowered.com/app/2404880/Car_Dealer_Simulator/\"][/dynamiclink][i]~Sewek[/i][/p][p][/p]",
+    "commentcount": 39,
+    "tags": [
+     "mod_reviewed",
+     "ModAct_1301790999_1753290751_0",
+     "ModAct_871423085_1753325466_4",
+     "ModAct_1608389043_1756108157_4"
+    ],
+    "language": 0,
+    "hidden": 0,
+    "forum_topic_id": "599658915298327938",
+    "event_gid": "502831145134589810",
+    "voteupcount": 412,
+    "votedowncount": 22,
+    "ban_check_result": 0,
+    "banned": 0
+   },
+   "published": 1,
+   "hidden": 0,
+   "rtime32_visibility_start": 1753290000,
+   "rtime32_visibility_end": 0,
+   "broadcaster_accountid": 0,
+   "follower_count": 0,
+   "ignore_count": 0,
+   "forum_topic_id": "599658915298327938",
+   "rtime32_last_modified": 1776794278,
+   "news_post_gid": "0",
+   "rtime_mod_reviewed": 1756108157,
+   "featured_app_tagid": 0,
+   "referenced_appids": [],
+   "build_id": 0,
+   "build_branch": "",
+   "unlisted": 0,
+   "rtime_created": 0,
+   "votes_up": 412,
+   "votes_down": 22,
+   "comment_type": "ForumTopic",
+   "gidfeature": "1628537372818270260",
+   "gidfeature2": "599658915298327938",
+   "clan_steamid_original": "103582791465284088"
+  }
+ ],
+ "success": 1
+}

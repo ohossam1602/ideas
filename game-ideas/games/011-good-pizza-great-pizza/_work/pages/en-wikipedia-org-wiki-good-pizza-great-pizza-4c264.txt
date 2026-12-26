@@ -1,0 +1,125 @@
+ADDRESS: https://en.wikipedia.org/wiki/Good_Pizza,_Great_Pizza
+READ ON: 2026-12-25
+
+# Good Pizza, Great Pizza - Wikipedia
+
+From Wikipedia, the free encyclopedia
+
+2014 restaurant management video game
+
+2014 video game
+| Good Pizza, Great Pizza
+| App icon
+| Developer | TapBlaze
+| Publisher | TapBlaze[a]
+| Engine | cocos2d
+| Platforms | iOS; Android; Fire OS; Nintendo Switch; macOS; Windows
+| Release | December 2, 2014; iOS; December 2, 2014; Android; February 6, 2015; Fire OS; June 23, 2016; Nintendo Switch; September 3, 2020; macOS, Windows; January 6, 2023
+| Genre | Management
+| Mode | Single-player
+
+Good Pizza, Great Pizza is a restaurant management video game developed by TapBlaze for iOS, Android, Fire OS, Nintendo Switch, macOS, and Windows. The player focuses on taking orders from customers and cooking pizzas to be the best Ovenist on the street.
+
+## Gameplay
+
+Players take on the role of an Ovenist, a pizza maker who runs a pizza shop. The goal is to fulfill customer orders and compete with a rival pizza shop across the street. As customers arrive with unique orders and personalities, the player must balance speed and accuracy in following the pizza-making process, which includes making dough, selecting a sauce, adding toppings, baking, slicing, boxing, and delivering the pizza to the customer at the counter. The main rival is Alicante who pops in the store as the player progresses through the story.
+
+While players spend money on ingredients, they also make a profit, which can be used to purchase upgrades such as new ingredients, better equipment, or necessary repairs. Players must learn how to balance using a good amount of ingredients and choosing to use less in order to save money. Some ingredients can be purchased, while others are obtained by growing plants that require daily watering to ensure a steady supply. Toppings are not labeled in the kitchen, so as more ingredients are purchased and the options fill up the screen, players must remember the specific toppings based on sight. The game begins to rely more on memory and motor skills as players must scan for what they need.
+
+There are over 100 unique customers in the game and each has a different personality and look. As more customers order, the game's story develops. There are two recognizable, reoccurring homeless customers and stop in to ask you for free food. If the player chooses to give them help, they will return and assist the shop in different ways. Other customers may come in with money, but it may not be enough to cover the whole order. The player needs to decide whether to accept the order or not.
+
+In the game some customers place straight-forward orders, while others aren't so clear and make the process complicated. There are many ways that the orders will be personalized. This includes the right amount of toppings, cheese, and sauce, and any amount of slices customers may want. Some customers may even ask for nothing at all. Thousands of combinations can be made. It is up to the player to navigate the tricky ordering process and learn what the customer wants. If a customer is given the wrong order, players must issue a refund. If players are confused by what the customer is asking for, they can ask the customer once for clarification and also refer to the order receipt. Happy customers will leave tips.
+
+As players progress through Good Pizza, Great Pizza, they learn about the unique world within it. There is an in-game news network called Pizza News Network (PNN) that discusses all pizza-related news. It is a spoof of CNN.
+
+## Development
+
+Anthony Lai is the CEO of app developer company TapBlaze. In 2012, he began publishing simple games on the App Store. Hoping to build some more complicated games that would attract audiences for the long term, Lai hired a team. After deciding to make a food-based game, Lai settled on pizza being the star. The lead designer says much of the character design and gameplay was based on his many years of experience when he worked at Costco's pizza kitchen. Good Pizza, Great Pizza first became available on the App Store in 2014. While Lai says it had a strong player base at first, the game did not originally have a good retention rate.
+
+The game was briefly abandoned until 2016 when Lai attended the Game Developers Conference. An editor encouraged him to polish up the game's design, user interface, and monetization strategies, and Lai began to realize the game had more potential. Lai developed a small team and made the suggested adjustments. The Los Angeles-based team says after making these changes, Good Pizza, Great Pizza's audience jumped from 1,000 daily active users to 30,000 in four months.
+
+## Release
+
+Good Pizza, Great Pizza was initially released for iOS on December 2, 2014, Android devices on February 6, 2015, and for Amazon devices via Fire OS on June 23, 2016. Published by PM Studios, a port for Nintendo Switch was released on September 3, 2020. The game entered early access for macOS and Windows via Steam in 2018 and was fully released on January 6, 2023.
+
+In 2020, TapBlaze announced the Nintendo Switch release at the New Game+ Expo. A limited number of physical editions were also released, including a steelbook and a plush.
+
+On February 27, 2025, Good Coffee, Great Coffee, a spin-off game for iOS and Android devices was released. It has a similar gameplay and aesthetics, but it is placed in a coffeehouse instead of a pizzeria. There is also another spoof of CNN called Coffee News Station (CNS).
+
+## Reception
+
+Good Pizza, Great Pizza has received generally favorable reviews from both critics and players. AppAdvice praised the game for its "eccentric and full of personality" art style, intuitive controls, and engaging challenge, noting that it effectively simulates the experience of running a pizzeria. On Metacritic, the iOS version has a user score of 7.4 out of 10, based on 16 user ratings, indicating mixed or average reviews.
+
+## Awards
+
+Good Pizza, Great Pizza received an honorable mention at the MENA Games Industry Awards for 'Best Arabic Localization' at the Dubai GameExpo Summit 2024.
+
+Good Pizza, Great Pizza received the NYX Game Awards 2024 Gold Winner in the 'PC Game - Best Visual Art' and 'PC Game - Best Character Design' categories.
+
+## Notes
+- ↑ Nintendo Switch version published by PM Studios.
+
+## References
+- ↑ Waszkiewicz, Agata (2022). Delicious Pixels: Food in Video Games. De Gruyter Oldenbourg. pp. 52–53. ISBN 978-3-11-071647-4.
+- 1 2 3 Chan, Christine (March 16, 2018). "Become a Master Ovenist and Roll in the Dough in Good Pizza, Great Pizza". Archived from the original on January 8, 2023. Retrieved May 27, 2024.
+- 1 2 Earle, Sharnelle; Castania, Gabrielle; Jain, Sanyam (April 2, 2024). "The Best Cooking Games Available On The Switch". TheGamer. Archived from the original on September 26, 2024. Retrieved May 29, 2024.
+- 1 2 3 Pimpale, Rajit (August 29, 2023). "A pizza for your thoughts". telegraphindia.com. Archived from the original on May 26, 2024. Retrieved May 26, 2024.
+- 1 2 3 4 Leong, Lewis (February 13, 2019). "Ask the Developer: How TapBlaze found success with a quirky pizza simulation game". applovin.com. Archived from the original on May 27, 2024. Retrieved May 27, 2024.
+- ↑ Brinkman, Tyler (April 2023). Database of Video Games and Their Therapeutic Properties (Doctor of Occupational Therapy thesis). Archived from the original on July 25, 2024. Retrieved May 28, 2024.
+- ↑ Sattar, Maya (September 19, 2023). "13 Most Immersive Cooking Games".
+- 1 2 3 Strampe, Louryn (January 23, 2024). "The Best Cozy Games". Wired. Archived from the original on January 12, 2026. Retrieved May 29, 2024.
+- ↑ Galiz-Rowe, Ty (2020). "Good Pizza, Great Pizza Understands the Best Ingredient is Kindness". uppercutcrit.com.
+- ↑ Zalace, Jacqueline; Cotten, Shailyn (October 25, 2023). "19 Best Cooking Games For Android And iPhone". Archived from the original on September 7, 2024. Retrieved May 26, 2024.
+- 1 2 Hagues, Alana (August 2, 2023). "Best Cooking Games On Nintendo Switch". nintendolife. Archived from the original on August 27, 2024. Retrieved May 29, 2024.
+- ↑ Iqbal, Abdullah (May 23, 2023). "Good Pizza Great Pizza – Beginners Game Guide". Talk Android. Archived from the original on May 29, 2024. Retrieved May 29, 2024.
+- ↑ Snow, Nathan (February 7, 2018). "'Good Pizza, Great Pizza:' Anyone else craving a slice?". The Spectrum. USA Today.
+- ↑ "Speaker Bio: Anthony Lai". GamesBeat Summit 2024. Archived from the original on May 29, 2024. Retrieved May 29, 2024.
+- ↑ "Good Pizza, Great Pizza". apptopia.com. Archived from the original on November 27, 2024. Retrieved May 27, 2024.
+- ↑ Salisbury, Joe (March 8, 2016). "App Monetization Insights: How TapBlaze designed their game app for user retention". Google. Archived from the original on May 27, 2024. Retrieved May 27, 2024.
+- ↑ Sattar, Maya (October 8, 2022). "13 Most Immersive Cooking Games". Game Rant. Archived from the original on January 12, 2024. Retrieved July 4, 2024.
+- ↑ TapBlaze (February 6, 2015). "#GoodPizzaGreatPizza is now on @GooglePlay!". Twitter. Retrieved July 4, 2024.
+- ↑ "How TapBlaze, Developers of "Good Pizza, Great Pizza," Created Their Game and Optimized it for Amazon Devices". SmartNest Home Automation. September 13, 2019. Retrieved July 4, 2024.[dead link]
+- ↑ TapBlaze (June 23, 2016). "#GoodPizzaGreatPizza is now available on @amazonappstore!". Twitter. Retrieved July 4, 2024.
+- ↑ "Good Pizza, Great Pizza for Switch launches September 3". Gematsu. August 25, 2020. Archived from the original on June 20, 2024. Retrieved July 4, 2024.
+- ↑ Estrada, Marcus (June 5, 2018). "Good Pizza, Great Pizza Gets Cooking in Steam Early Access". Archived from the original on January 5, 2025. Retrieved May 27, 2024.
+- ↑ "Good Pizza, Great Pizza - Cooking Simulator Game". Archived from the original on May 27, 2024. Retrieved May 27, 2024.
+- ↑ Romano, Sal (June 23, 2020). "Good Pizza, Great Pizza coming to Switch in July". Archived from the original on May 28, 2024. Retrieved May 28, 2024.
+- ↑ Richards, Brian (July 25, 2022). "Good Pizza, Great Pizza getting a physical release on Switch". Nintendo Everything. Archived from the original on June 4, 2024. Retrieved June 4, 2024.
+- ↑ McDaniel, Allison (March 17, 2025). "Good Coffee, Great Coffee Review: Good Game, Great Game". The Punished Backlog. Archived from the original on October 8, 2025. Retrieved October 26, 2025.
+- ↑ "Good Coffee, Great Coffee Is The Goldilocks Of Coffee Games | Sprudge Coffee". sprudge.com. Retrieved October 26, 2025.
+- ↑ Chan, Christine. "Become a Master Ovenist and Roll in the Dough in Good Pizza, Great Pizza". AppAdvice. Archived from the original on January 8, 2023. Retrieved April 1, 2025.
+- ↑ "Good Pizza, Great Pizza Reviews". www.metacritic.com. Retrieved April 1, 2025.
+- ↑ Chapple, Craig (May 2, 2024). "MENA Games Industry Awards 2024 winners revealed". pocketgamer.biz. Archived from the original on May 28, 2024. Retrieved May 28, 2024.
+- ↑ Awards, NYX Game. "NYX Game Awards | Good Pizza, Great Pizza". nyxgameawards.com. Retrieved March 19, 2026.
+- ↑ Awards, NYX Game. "NYX Game Awards | Good Pizza, Great Pizza". nyxgameawards.com. Retrieved March 19, 2026.
+
+## External links
+- Official website
+
+Retrieved from "https://en.wikipedia.org/w/index.php?title=Good_Pizza,_Great_Pizza&oldid=1379172036"
+
+Categories:
+- 2014 video games
+- Android (operating system) games
+- Casual games
+- IOS games
+- MacOS games
+- Nintendo Switch games
+- PM Studios games
+- Single-player video games
+- Time management games
+- Video games about businesses
+- Video games about pizza
+- Video games developed in the United States
+- Windows games
+
+Hidden categories:
+- Articles with short description
+- Short description is different from Wikidata
+- Use mdy dates from May 2024
+- Short description matches Wikidata
+- Articles using Infobox video game using locally defined parameters
+- Articles using Wikidata infoboxes with locally defined images
+- All articles with dead external links
+- Articles with dead external links from November 2025
+- Official website different in Wikidata and Wikipedia

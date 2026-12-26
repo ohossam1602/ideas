@@ -1,0 +1,190 @@
+ADDRESS: https://store.steampowered.com/api/appdetails?appids=2736330
+READ ON: 2026-12-25
+
+{
+ "2736330": {
+  "success": true,
+  "data": {
+   "type": "dlc",
+   "name": "PowerWash Simulator – Muckingham Files – Part 4",
+   "steam_appid": 2736330,
+   "required_age": 0,
+   "is_free": true,
+   "controller_support": "full",
+   "detailed_description": "Part four of the Muckingham Files series brings you two new Bonus Jobs from friends in high places. Clean up local crypto enthusiast, Devon King’s vandalised modern mansion and pilot Floraine Perez’ fire plane following a flight over Mount Rushless.<br><br>Resident technophile, Devon King, has made a small fortune by investing a substantially larger fortune in crypto currency, inspiring the creation of his very own ‘MuckCoin’. The builders at his newly completed mansion have protested Devon’s attempt to pay them in his new currency by defacing the place before the move-in date, and he just can’t make cents of their ire. An indebted investor might not be the wisest choice of client, but dirt is your crypto-nite - and he has a substantial deposit of it. The large, flat surfaces of the modern mansion make for super-satisfying cleaning, whilst some witty graffiti makes for great entertainment while you wash.<br><br>Another call for your cleaning services is coming in hot. Local fire plane, the Sky Whale, is in need of a proper good hose-down. Despite the name, staying aloft isn’t the problem: a serious lack of visibility is. One trip through Mount Rushless’ ominous plume has left the plane coated in a thick layer of ash. Wipe down this seriously impressive set of wings to get pilot Perez back on course. A ‘stationery supply drop’ to a neighbouring town is on the line; if that doesn’t light a fire under you, what will?!<h2 class=\"bb_tag\" >About the Muckingham Files</h2>The Muckingham Files is a series of free updates that take you to never-before-seen places from the original universe of PowerWash Simulator, with new characters, locations and stories. Get to know more about your stomping ground and its inhabitants as the most in-demand power washer in town.",
+   "about_the_game": "Part four of the Muckingham Files series brings you two new Bonus Jobs from friends in high places. Clean up local crypto enthusiast, Devon King’s vandalised modern mansion and pilot Floraine Perez’ fire plane following a flight over Mount Rushless.<br><br>Resident technophile, Devon King, has made a small fortune by investing a substantially larger fortune in crypto currency, inspiring the creation of his very own ‘MuckCoin’. The builders at his newly completed mansion have protested Devon’s attempt to pay them in his new currency by defacing the place before the move-in date, and he just can’t make cents of their ire. An indebted investor might not be the wisest choice of client, but dirt is your crypto-nite - and he has a substantial deposit of it. The large, flat surfaces of the modern mansion make for super-satisfying cleaning, whilst some witty graffiti makes for great entertainment while you wash.<br><br>Another call for your cleaning services is coming in hot. Local fire plane, the Sky Whale, is in need of a proper good hose-down. Despite the name, staying aloft isn’t the problem: a serious lack of visibility is. One trip through Mount Rushless’ ominous plume has left the plane coated in a thick layer of ash. Wipe down this seriously impressive set of wings to get pilot Perez back on course. A ‘stationery supply drop’ to a neighbouring town is on the line; if that doesn’t light a fire under you, what will?!<h2 class=\"bb_tag\" >About the Muckingham Files</h2>The Muckingham Files is a series of free updates that take you to never-before-seen places from the original universe of PowerWash Simulator, with new characters, locations and stories. Get to know more about your stomping ground and its inhabitants as the most in-demand power washer in town.",
+   "short_description": "Part four of the Muckingham Files series brings you two new Bonus Jobs from friends in high places. Clean up local crypto enthusiast, Devon King’s vandalised modern mansion and pilot Floraine Perez’ fire plane following a flight over Mount Rushless.",
+   "fullgame": {
+    "appid": "1290000",
+    "name": "PowerWash Simulator"
+   },
+   "supported_languages": "English, Korean, Russian, French, German, Spanish - Spain, Japanese, Simplified Chinese, Traditional Chinese, Italian, Portuguese - Portugal, Turkish",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2736330/header.jpg?t=1790766257",
+   "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2736330/capsule_231x87.jpg?t=1790766257",
+   "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2736330/capsule_184x69.jpg?t=1790766257",
+   "website": "https://powerwashsimulator.com",
+   "pc_requirements": {
+    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system</li></ul>",
+    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system</li></ul>"
+   },
+   "mac_requirements": {
+    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"></ul>",
+    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"></ul>"
+   },
+   "linux_requirements": {
+    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"></ul>",
+    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"></ul>"
+   },
+   "legal_notice": "POWERWASH SIMULATOR © 2021, 2022, 2023 FuturLab Limited. All Rights Reserved. Published by Square Enix Limited (console versions in select territories in Asia published by Square Enix Co. Ltd). Developed by FuturLab Limited. FUTURLAB and the POWERWASH SIMULATOR logo are registered trademarks or trademarks of FuturLab Limited. SQUARE ENIX, the SQUARE ENIX logo, SQUARE ENIX COLLECTIVE, and the SQUARE ENIX COLLECTIVE logo are registered trademarks or trademarks of Square Enix Holdings Co., Ltd. CRYSTAL DYNAMICS, CRYSTAL NORTHWEST, CRYSTAL SOUTHWEST, TOMB RAIDER, LARA CROFT, and LEGACY OF KAIN are registered trademarks or trademarks of the Crystal Dynamics group of companies. FINAL FANTASY VII 🄫 1997, 2020 SQUARE ENIX CO., LTD. All Rights Reserved. CHARACTER DESIGN: TETSUYA NOMURA/ROBERTO FERRARI. FINAL FANTASY and MIDGAR are registered trademarks or trademarks of Square Enix Holdings Co., Ltd.   All other trademarks are the property of their respective owners.",
+   "developers": [
+    "FuturLab"
+   ],
+   "publishers": [
+    "FuturLab"
+   ],
+   "package_groups": [],
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "categories": [
+    {
+     "id": 2,
+     "description": "Single-player"
+    },
+    {
+     "id": 1,
+     "description": "Multi-player"
+    },
+    {
+     "id": 9,
+     "description": "Co-op"
+    },
+    {
+     "id": 38,
+     "description": "Online Co-op"
+    },
+    {
+     "id": 27,
+     "description": "Cross-Platform Multiplayer"
+    },
+    {
+     "id": 21,
+     "description": "Downloadable Content"
+    },
+    {
+     "id": 28,
+     "description": "Full controller support"
+    },
+    {
+     "id": 23,
+     "description": "Steam Cloud"
+    },
+    {
+     "id": 62,
+     "description": "Family Sharing"
+    }
+   ],
+   "genres": [
+    {
+     "id": "4",
+     "description": "Casual"
+    },
+    {
+     "id": "23",
+     "description": "Indie"
+    },
+    {
+     "id": "28",
+     "description": "Simulation"
+    },
+    {
+     "id": "37",
+     "description": "Free To Play"
+    }
+   ],
+   "screenshots": [
+    {
+     "id": 0,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2736330/ss_665bb2d0c771a38870590ea862c88a515fc66832.600x338.jpg?t=1790766257",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2736330/ss_665bb2d0c771a38870590ea862c88a515fc66832.1920x1080.jpg?t=1790766257"
+    },
+    {
+     "id": 1,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2736330/ss_13b17d0a3681062389ef69ad7ba7b2706c0d357b.600x338.jpg?t=1790766257",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2736330/ss_13b17d0a3681062389ef69ad7ba7b2706c0d357b.1920x1080.jpg?t=1790766257"
+    },
+    {
+     "id": 2,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2736330/ss_c33bd5f213297d88ddb5324d1e2dcce77546c15d.600x338.jpg?t=1790766257",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2736330/ss_c33bd5f213297d88ddb5324d1e2dcce77546c15d.1920x1080.jpg?t=1790766257"
+    },
+    {
+     "id": 3,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2736330/ss_ee56ff1fb127049427cf73e8b37a8e0c45147764.600x338.jpg?t=1790766257",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2736330/ss_ee56ff1fb127049427cf73e8b37a8e0c45147764.1920x1080.jpg?t=1790766257"
+    }
+   ],
+   "movies": [
+    {
+     "id": 257042923,
+     "name": "PEGI EN M4",
+     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257042923/movie.293x165.jpg?t=1722606844",
+     "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/2736330/734731/375834cfe6a7f5f6726bc689a36e9664a98cdb02/1750895532/dash_av1.mpd?t=1722606844",
+     "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/2736330/734731/375834cfe6a7f5f6726bc689a36e9664a98cdb02/1750895532/dash_h264.mpd?t=1722606844",
+     "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/2736330/734731/375834cfe6a7f5f6726bc689a36e9664a98cdb02/1750895532/hls_264_master.m3u8?t=1722606844",
+     "highlight": true
+    }
+   ],
+   "release_date": {
+    "coming_soon": false,
+    "date": "1 Aug, 2024"
+   },
+   "support_info": {
+    "url": "www.futurlab.co.uk",
+    "email": ""
+   },
+   "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/2736330?t=1790766257",
+   "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2736330/page_bg_raw.jpg?t=1790766257",
+   "content_descriptors": {
+    "ids": [],
+    "notes": null
+   },
+   "ratings": {
+    "dejus": {
+     "rating": "l"
+    },
+    "csrr": {
+     "rating": "P6",
+     "descriptors": "暴力"
+    },
+    "esrb": {
+     "rating": "e"
+    },
+    "kgrb": {
+     "rating": "all"
+    },
+    "cero": {
+     "rating": "a"
+    },
+    "steam_germany": {
+     "rating_generated": "1",
+     "rating": "12",
+     "required_age": "12",
+     "banned": "0",
+     "use_age_gate": "0",
+     "descriptors": ""
+    },
+    "igrs": {
+     "rating_generated": "1",
+     "rating": "3",
+     "required_age": "3",
+     "banned": "0",
+     "use_age_gate": "0",
+     "descriptors": "Interaksi Daring"
+    }
+   }
+  }
+ }
+}

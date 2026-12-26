@@ -1,0 +1,26 @@
+     ?  og:image  ->  https://www.nationhive.com/sites/www.nationhive.com/files/styles/article_node/public/2023-05/pizza_zazoom_thumbnail.jpg?itok=ELZpZOC8
+     ?  linked picture  ->  https://www.nationhive.com/sites/www.nationhive.com/files/games/bonne-pizza-super-pizza/vlcsnap-2023-05-09-16h05m08s604.jpg
+   500  -  ->  https://www.nationhive.com/sites/www.nationhive.com/files/games/bonne-pizza-super-pizza/vlcsnap-2023-05-09-16h05m08s604-mini.jpg
+     ?  linked picture  ->  https://www.nationhive.com/sites/www.nationhive.com/files/games/bonne-pizza-super-pizza/vlcsnap-2023-05-09-16h05m40s165.jpg
+   500  -  ->  https://www.nationhive.com/sites/www.nationhive.com/files/games/bonne-pizza-super-pizza/vlcsnap-2023-05-09-16h05m40s165-mini.jpg
+     ?  linked picture  ->  https://www.nationhive.com/sites/www.nationhive.com/files/games/bonne-pizza-super-pizza/vlcsnap-2023-05-09-16h05m45s928.jpg
+   500  -  ->  https://www.nationhive.com/sites/www.nationhive.com/files/games/bonne-pizza-super-pizza/vlcsnap-2023-05-09-16h05m45s928-mini.jpg
+     ?  linked picture  ->  https://www.nationhive.com/sites/www.nationhive.com/files/games/bonne-pizza-super-pizza/vlcsnap-2023-05-09-16h06m08s608.jpg
+   500  -  ->  https://www.nationhive.com/sites/www.nationhive.com/files/games/bonne-pizza-super-pizza/vlcsnap-2023-05-09-16h06m08s608-mini.jpg
+     ?  linked picture  ->  https://www.nationhive.com/sites/www.nationhive.com/files/games/bonne-pizza-super-pizza/vlcsnap-2023-05-09-16h06m49s812.jpg
+   500  -  ->  https://www.nationhive.com/sites/www.nationhive.com/files/games/bonne-pizza-super-pizza/vlcsnap-2023-05-09-16h06m49s812-mini.jpg
+     ?  linked picture  ->  https://www.nationhive.com/sites/www.nationhive.com/files/games/bonne-pizza-super-pizza/vlcsnap-2023-05-09-16h06m54s645.jpg
+   500  -  ->  https://www.nationhive.com/sites/www.nationhive.com/files/games/bonne-pizza-super-pizza/vlcsnap-2023-05-09-16h06m54s645-mini.jpg
+     ?  linked picture  ->  https://www.nationhive.com/sites/www.nationhive.com/files/games/bonne-pizza-super-pizza/vlcsnap-2023-05-09-16h07m06s170.jpg
+   500  -  ->  https://www.nationhive.com/sites/www.nationhive.com/files/games/bonne-pizza-super-pizza/vlcsnap-2023-05-09-16h07m06s170-mini.jpg
+     ?  linked picture  ->  https://www.nationhive.com/sites/www.nationhive.com/files/games/bonne-pizza-super-pizza/vlcsnap-2023-05-09-16h07m19s979.jpg
+   500  -  ->  https://www.nationhive.com/sites/www.nationhive.com/files/games/bonne-pizza-super-pizza/vlcsnap-2023-05-09-16h07m19s979-mini.jpg
+     ?  linked picture  ->  https://www.nationhive.com/sites/www.nationhive.com/files/games/bonne-pizza-super-pizza/vlcsnap-2023-05-09-16h07m38s339.jpg
+   500  -  ->  https://www.nationhive.com/sites/www.nationhive.com/files/games/bonne-pizza-super-pizza/vlcsnap-2023-05-09-16h07m38s339-mini.jpg
+     ?  linked picture  ->  https://www.nationhive.com/sites/www.nationhive.com/files/games/bonne-pizza-super-pizza/vlcsnap-2023-05-09-16h07m43s372.jpg
+   500  -  ->  https://www.nationhive.com/sites/www.nationhive.com/files/games/bonne-pizza-super-pizza/vlcsnap-2023-05-09-16h07m43s372-mini.jpg
+     ?  linked picture  ->  https://www.nationhive.com/sites/www.nationhive.com/files/games/bonne-pizza-super-pizza/vlcsnap-2023-05-09-16h08m04s195.jpg
+   500  -  ->  https://www.nationhive.com/sites/www.nationhive.com/files/games/bonne-pizza-super-pizza/vlcsnap-2023-05-09-16h08m04s195-mini.jpg
+     ?  linked picture  ->  https://www.nationhive.com/sites/www.nationhive.com/files/games/bonne-pizza-super-pizza/vlcsnap-2023-05-09-16h08m27s879.jpg
+   500  -  ->  https://www.nationhive.com/sites/www.nationhive.com/files/games/bonne-pizza-super-pizza/vlcsnap-2023-05-09-16h08m27s879-mini.jpg
+[25 pictures; fetch good ones with: gm add NNN https://www.nationhive.com/en/games/good-pizza-great-pizza/guide/good-pizza-great-pizza-how-make-zazoom-order ADDRESS ...]

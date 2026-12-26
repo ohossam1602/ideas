@@ -1,0 +1,7 @@
+exec(open('tmp/findrev.py',encoding='utf-8').read().split("f('grats'")[0])
+f('d12',r'12日目|day 12\b|12 days|第12天|12\. ?Tag',2019,None,4,60)
+f('d15',r'15日目|day 15\b|15 days|第15天|15\. ?Tag|15 дн',2019,None,6,60)
+f('d18',r'18日目|day 18\b|18 days|第18天|18\. ?Tag|18 дн',2019,None,6,60)
+f('d20',r'20天|第20|day 20\b|20日目',2022,'schinese',6,60)
+f('h10',r'\b10 ?(hours|hrs|h\b|Stunden|часов|小时|時間)|十个?小时|10个?小时',2021,None,10,60)
+f('h8',r'8 ?Stunden|acht Stunden',2023,'german',6,80)

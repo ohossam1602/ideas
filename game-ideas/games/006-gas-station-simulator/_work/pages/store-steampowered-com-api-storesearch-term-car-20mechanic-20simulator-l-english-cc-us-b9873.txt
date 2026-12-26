@@ -1,0 +1,183 @@
+ADDRESS: https://store.steampowered.com/api/storesearch/?term=Car%20Mechanic%20Simulator&l=english&cc=us
+READ ON: 2026-12-25
+
+{
+ "total": 10,
+ "items": [
+  {
+   "type": "app",
+   "name": "Car Mechanic Simulator 2021",
+   "id": 1190000,
+   "price": {
+    "currency": "USD",
+    "initial": 2499,
+    "final": 249
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1190000/capsule_231x87.jpg?t=1797604480",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Car Mechanic Simulator 2027",
+   "id": 2692660,
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2692660/e7cfbb48fdcd0dd71944f671d66c90ea72794dce/capsule_231x87.jpg?t=1794912141",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Car Mechanic Simulator 2018",
+   "id": 645630,
+   "price": {
+    "currency": "USD",
+    "initial": 1999,
+    "final": 119
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/645630/capsule_231x87.jpg?t=1797589246",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Car Mechanic Simulator 2021 - Pickup DLC",
+   "id": 4651970,
+   "price": {
+    "currency": "USD",
+    "initial": 599,
+    "final": 449
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4651970/d6e84b3400b336ea98f3224af6d11586518ae94d/capsule_231x87.jpg?t=1783419265",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Car Mechanic Simulator 2015",
+   "id": 320300,
+   "price": {
+    "currency": "USD",
+    "initial": 1999,
+    "final": 119
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/320300/capsule_231x87.jpg?t=1791191750",
+   "metascore": "68",
+   "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Car Mechanic Simulator 2021 - BMW DLC",
+   "id": 2601200,
+   "price": {
+    "currency": "USD",
+    "initial": 699,
+    "final": 139
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2601200/capsule_231x87.jpg?t=1750427006",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Car Mechanic Simulator 2014",
+   "id": 270850,
+   "price": {
+    "currency": "USD",
+    "initial": 699,
+    "final": 83
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/270850/capsule_231x87.jpg?t=1791191666",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Car Mechanic Simulator 2021 - Police DLC",
+   "id": 3660210,
+   "price": {
+    "currency": "USD",
+    "initial": 599,
+    "final": 269
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3660210/9d009f9a6a32add125af5e4b8d96a1d2096d0614/capsule_231x87.jpg?t=1754654528",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Car Mechanic Simulator 2021 - Taxi DLC",
+   "id": 3335470,
+   "price": {
+    "currency": "USD",
+    "initial": 599,
+    "final": 239
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3335470/11fd188bd20dff866206df21520c10bcda31bc65/capsule_231x87.jpg?t=1754039590",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Car Mechanic Simulator 2021 - Nissan DLC",
+   "id": 1685720,
+   "price": {
+    "currency": "USD",
+    "initial": 499,
+    "final": 74
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1685720/capsule_231x87.jpg?t=1767629145",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  }
+ ]
+}

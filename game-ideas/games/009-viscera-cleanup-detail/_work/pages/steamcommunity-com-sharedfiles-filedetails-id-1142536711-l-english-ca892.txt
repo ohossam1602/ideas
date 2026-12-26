@@ -1,0 +1,187 @@
+ADDRESS: https://steamcommunity.com/sharedfiles/filedetails/?id=1142536711&l=english
+READ ON: 2026-12-25
+
+# Steam Community :: Guide :: VCD: Shadow Warrior - Tips and Techniques for 100%
+
+Store Page
+
+Viscera Cleanup Detail: Shadow Warrior
+
+All Discussions Screenshots Artwork Broadcasts Videos News Guides Reviews
+
+### Viscera Cleanup Detail: Shadow Warrior
+
+Store Page
+
+Viscera Cleanup Detail: Shadow Warrior > Guides > Incredible HLK's Guides
+
+This item has been removed from the community because it violates Steam Community & Content Guidelines. It is only visible to you. If you believe your item has been removed by mistake, please contact Steam Support.
+
+This item is incompatible with Viscera Cleanup Detail: Shadow Warrior. Please see the instructions page for reasons why this item might not work within Viscera Cleanup Detail: Shadow Warrior.
+
+26 ratings
+
+VCD: Shadow Warrior - Tips and Techniques for 100%
+
+By Incredible HLK
+
+Tips and technique to complete the game 100% on the first try
+
+2
+
+2
+
+Award
+
+Favorite
+
+Favorited
+
+Unfavorite
+
+Share
+
+This item has been added to your Favorites.
+
+Created by
+
+Incredible HLK
+Offline
+
+Category: Achievements, Gameplay Basics, Loot, Secrets, Walkthroughs
+
+Languages: English
+
+Posted
+
+Updated
+
+22 Sep, 2017 @ 9:38pm
+
+5 Nov, 2017 @ 9:54pm
+| 4,119 | Unique Visitors
+| 28 | Current Favorites
+
+Guide Index
+
+Overview
+
+Controls
+
+Machines
+
+Goals
+
+Things to know
+
+Technique
+
+That's it!
+
+Comments
+
+Controls
+
+old XBox 360 Controller (my preferred method)
+- LB and RB - cycle mop, broom, scanner, and hands
+- RT - use mop/broom, switch scanner mode, pick up (with hands). Sometimes tapping RT quickly will also spin a held, tipped-over bin or bucket to right side up again.
+- LT - Drop object (with hands)
+- Left stick - Look around
+- Right stick - Move
+- Direction pad - Up - Switch to mop
+- Direction pad - Left - Switch to broom
+- Direction pad - Down - Switch to hands
+- Direction pad - Right - Switch to scanner
+- Start - Pause/Exit/Controls menu
+
+Keyboard and Mouse is another option
+
+Machines
+- Incinerators - There are 2 incinerators, one in each large room. Each incinerator has a door on the front and back (open with your hands). They run continuously whether the doors are open or closed. Items can get placed in or very near the incinerator and not burn. Try placing them in again.
+- Bucket machine - There are 2 bucket machines, one in each large room. They will create a bucket full of water for your mop. They drop bloody body parts every few runs.
+- Biohazard bin machine - There is one biohazard bin machine in the first room. It creates a bin you can use to carry items. They drop bloody body parts every few runs. These bins are great for smaller items such as bullet casings, organs, feet, hands, heads, and small pieces of sculptures. They are not great for guns, katanas, torsos, pelvises, large pieces of glass, or large sculptures. The bins can tip over or the items inside can hit each other and be launched into the air due to wonky game physics. I found it easier (albeit more time consuming) to carry every item except very small items individually to the incinerator.
+
+Goals
+- Collect all 22 stacks of money and place them in the blue stickered trunk
+- Pick up and incinerate all body parts, bullet casings, glass, broken statues, etc.
+- Mop up all blood (floor, walls, stairs, and on some display cases)
+- Pick up and incinerate all buckets, biohazard containers, lanterns, and the extra brooms
+- Close the incinerator doors and the lid of the blue stickered trunk full of money
+- Punch out on the time clock near the main door
+
+Things to know
+- Body parts will drip blood if dropped.
+- Walking through blood will create additional bloody footprints to clean up.
+- Everything you can pick up (even buckets full of water) can be incinerated. This also includes money (but you should put the money in the blue box if you want the achievement)
+- There are small "flash drives" with names dropped next to the bodies. You can safely incinerate these and still get all of the achievements. I guess they are the names of the characters in the Shadow Warrior game?
+- The bucket machine and biohazard bin machine will drop body parts (and blood) every few times you run the machine.
+- The broom does not seem to be useful for much in this game, except perhaps pushing items such as bullet casings around on a clean floor to pick up later.
+- You must use the fountain at the start of the level or the buckets from the bucket machine to refresh your mop (by "mopping" the water). Watch for it to be covered with blood and begin dripping to know when to refresh it.
+- If you knock over a used bucket, it will drip blood too.
+- Buckets will get darker and darker red with use. Once the water turns fully red, you need to get a new bucket.
+- You can intentionally knock over an unused bucket. The water will spill and you can use the empty bucket to carry items. They are especially good for carrying money because you can see into the buckets easier to get the money back out.
+
+Technique
+
+There is almost definitely a much better technique, but this is what I found to be easy enough to complete the game 100% on my first try. It took around 3 hours total, including some breaks.
+
+Note: Consider saving when you have picked up all of the items, when you have collected all the money, when you have finished cleaning, and when you have finished scanning. The game can crash upon punching out and having these backup saves can also be good for debugging achievements.
+- Pick up all the items to incinerate first. Save some lamps for later.
+- While you are picking up items to incinerate, you will find money. Place it in the blue box (which can be moved if necessary).
+- Once all of the things are picked up, begin mopping. Start at the entrance and work your way through to the back. You can use the fountain, and then buckets once you have mopped a clean path to the bucket machine. Watch your mop to prevent slopping blood on the clean floor, and avoid walking in bloody areas.
+- Once you have mopped, use the scanner and walk slowly around the level again. If you hear a change in pitch, mop the area where you hear it and check for items such as bullet casings with the broom. Walk around the area. If you create bloody footprints, mop the area well.
+- If the incinerator sets off the scanner, open it and check for un-incinerated items. Larger items may get stuck. Reach in and take them out and place them in again until they incinerate.
+- Be sure all loose items except the money are incinerated.
+- Count the stacks of money. You should have 22.
+- Close the incinerator doors and blue box.
+- Punch out on the time clock. Selecting the option to fill out more paperwork may help.
+
+After punching out, the game will load the "Office". My game has crashed twice on this load screen, hence those extra saves being useful.
+
+The achievements will trigger on this screen when the office loads:
+
+That's it!
+
+Let me know if you have any questions I haven't answered and I will update this guide as I am able :)
+
+5 Comments
+
+< >
+
+Frenne Dilley
+
+20 Jul, 2022 @ 7:21am
+
+so, it's not off limits to touch dojo property? they actually want "the help" to destroy their thigns?
+
+road
+
+28 Dec, 2019 @ 2:11pm
+
+Thanks for the great post. Though could you explain what the lamps are for?
+
+Razzberry
+
+14 Aug, 2019 @ 8:40am
+
+Shurikens too?
+
+ZanyScum
+
+27 Jan, 2019 @ 5:35am
+
+Thanks a lot. The "pushing items with the broom" and "use empty bucket as container" are really good ideas.
+
+StDrake
+
+26 Oct, 2018 @ 1:04am
+
+good thing to know with the 22 money stacks, thanks!
+
+< >
+
+Share to your Steam activity feed
+
+You need to sign in or create an account to do that.
+
+Sign In Create an Account Cancel

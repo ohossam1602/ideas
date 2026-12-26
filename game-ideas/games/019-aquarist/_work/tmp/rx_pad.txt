@@ -1,0 +1,1 @@
+steam ?deck|controller|gamepad|\bpad\b|joystick|manette|\bmando\b|геймпад|джойстик|手柄|コントローラ|패드|\bdeck\b

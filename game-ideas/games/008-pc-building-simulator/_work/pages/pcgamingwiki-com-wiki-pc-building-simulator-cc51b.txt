@@ -1,0 +1,263 @@
+ADDRESS: https://www.pcgamingwiki.com/wiki/PC_Building_Simulator
+READ ON: 2026-12-25
+
+# PC Building Simulator
+
+- Page
+- Discussion
+- Read
+- View source
+- View history
+
+# PC Building Simulator
+
+From PCGamingWiki, the wiki about fixing PC games
+
+PC Building Simulator
+
+| Developers
+| | Claudiu Kiss
+| | The Irregular Corporation
+| Publishers
+| | The Irregular Corporation
+| Engines
+| | Unity 2018[Note 1]
+| Release dates
+| Windows | January 29, 2019
+| Reception
+| OpenCritic | 70
+| IGDB | 65
+| Taxonomy
+| Monetization | One-time game purchase, Expansion pack, DLC
+| Microtransactions | Cosmetic, Finite spend
+| Modes | Singleplayer
+| Pacing | Relaxed
+| Perspectives | First-person
+| Controls | Direct control, Point and select
+| Genres | Business, Simulation
+| Art styles | Realistic
+| Themes | Contemporary
+| Series | PC Building Simulator
+
+| PC Building Simulator
+| PC Building Simulator | 2019
+| PC Building Simulator 2 | 2022
+| ## Contents; 1 Availability; 1.1 Demo; 2 Monetization; 2.1 Microtransactions; 2.2 DLC and expansion packs; 3 Game data; 3.1 Configuration file(s) location; 3.2 Save game data location; 3.3 Save game cloud syncing; 4 Video; 5 Input; 6 Audio; 6.1 Localizations; 7 Other information; 7.1 API; 8 System requirements; 9 Notes; 10 References
+
+PC Building Simulator is a singleplayer first-person business and simulation game in the PC Building Simulator series.
+
+General information
+
+Official Discord server for game series
+
+GOG.com Community Discussions
+
+GOG.com Support Page
+
+Steam Community Discussions
+
+## Availability
+| Source | DRM | Notes | Keys | OS
+| Epic Games Store | | | |
+| GamersGate | | | |
+| GOG.com | | | |
+| Green Man Gaming | | | |
+| Humble Store | | | |
+| Microsoft Store | | Xbox Play Anywhere | |
+| Steam | | | |
+| Official website (unavailable) | | | |
+
+### Demo
+
+A demo was available from itch.io (not anymore).
+
+## Monetization
+| Type | Notes
+| DLC | Several DLC packs are available that add new workshop environments to the game.
+| Expansion pack | The Esports Expansion includes an additional campaign with new gameplay features.
+| One-time game purchase | The game requires an upfront purchase to access.
+
+### Microtransactions
+| Type | Notes
+| Cosmetic | The Overclocked Edition Content and Deadstick Case DLC consist of reskins of existing in-game PC cases. They have no effect on gameplay.
+| Finite spend | The Overclocked Edition Content and Deadstick Case DLC can each be bought only once.
+
+### DLC and expansion packs
+| Name | Notes |
+| Esports Expansion | New campaign that puts the player in the role of tech support for an esports team. |
+| Razer Workshop | Razer themed workshop. |
+| Republic of Gamers Workshop | Republic of Gamers themed workshop. |
+| NZXT Workshop | NZXT themed workshop. |
+| Overclockers UK Workshop | Overclockers UK themed Workshop. |
+| AORUS Workshop | AORUS themed design and aesthetic workshop |
+| EVGA Workshop | EVGA workshop inspired by the EVGA Game Arena |
+| Overclocked Edition Content | Cosmetic. Includes four custom skins for the NZXT H500 and H700 cases. |
+| Deadstick Case | Cosmetic. Deadstick themed NZXT H700i case. No longer available. |
+| Good Company Case | Cosmetic, free. Good Company themed NZXT H700i case. |
+| GOG Galaxy Edition Case | Cosmetic. Free with GOG.com version. Exclusive GOG 'Galaxy Edition' themed NZXT H700i. |
+
+The Esports Expansion and cosmetic DLCs were never released on the Microsoft Store version.
+
+## Game data
+
+### Configuration file(s) location
+| System | Location
+| Windows | HKEY_CURRENT_USER\Software\The Irregular Corp\PC Building Simulator\
+| Microsoft Store |
+| Steam Play (Linux) | <SteamLibrary-folder>/steamapps/compatdata/621060/pfx/[Note 2]
+
+### Save game data location
+| System | Location
+| Windows | <path-to-game>\Saves\[Note 3]
+| Microsoft Store |
+| Steam Play (Linux) | <SteamLibrary-folder>/steamapps/compatdata/621060/pfx/[Note 2]
+
+### Save game cloud syncing
+| System | Native | Notes
+| Epic Games Launcher | |
+| GOG Galaxy | |
+| Steam Cloud | |
+| Xbox Cloud | |
+
+## Video
+
+Video settings.
+| Graphics feature | State | Notes
+| Widescreen resolution | |
+| Multi-monitor | |
+| Ultra-widescreen | |
+| 4K Ultra HD | |
+| Field of view (FOV) | |
+| Windowed | |
+| Borderless fullscreen windowed | | Use the command line arguments: -popupwindow -screen-fullscreen 0 -screen-width 1920 -screen-height 1080 Set 1920 and 1080 to the desired width and height of the window. Used by default in the Microsoft Store version with no exclusive fullscreen available.
+| Anisotropic filtering (AF) | |
+| Anti-aliasing (AA) | | See the glossary page for potential workarounds.
+| Vertical sync (Vsync) | |
+| 60 FPS and 120+ FPS | | 200 fps cap
+| High dynamic range display (HDR) | | See the glossary page for potential alternatives.
+| Color blind mode | | See the glossary page for potential alternatives.
+
+The game engine may allow for manual configuration of the game via its variables. See the Unity page for more details.
+
+## Input
+
+Input and Gameplay settings.
+
+Keybinding menu (with Xbox One controller plugged in).
+| Keyboard and mouse | State | Notes
+| Remapping | | Movement only. Mouse buttons not configurable
+| Mouse sensitivity | | Cursor sensitivity is inherited from operating system.
+| Mouse acceleration | |
+| Mouse input in menus | |
+| Keyboard and mouse prompts | |
+| Mouse Y-axis inversion | |
+| Controller | |
+| Controller support | |
+| Full controller support | |
+| Controller remapping | |
+| Controller sensitivity | |
+| Controller Y-axis inversion | |
+| Controller types | |
+| XInput-compatible controllers | |
+| Xbox button prompts | |
+| Impulse Trigger support | |
+| DirectInput-compatible controllers | |
+| Directinput button prompts | |
+| PlayStation controllers | |
+| PlayStation button prompts | |
+| Motion sensors support | |
+| Light bar support | |
+| Adaptive trigger support | |
+| DualSense haptic feedback support | |
+| Connection modes |
+| Nintendo controllers | |
+| Nintendo button prompts | |
+| Face button layout support | |
+| Motion sensors support | |
+| Connection modes |
+| Other controller(s) | |
+| Peripheral devices support | |
+| Additional button prompts | |
+| Additional information | |
+| Controller hotplugging | |
+| Input prompt override | |
+| Haptic feedback | |
+| Simultaneous controller+KB/M | |
+
+## Audio
+
+Audio settings.
+| Audio feature | State | Notes
+| Separate volume controls | | Music and SFX
+| Surround sound | |
+| Subtitles | |
+| Closed captions | |
+| Mute on focus lost | |
+| Royalty free audio | |
+
+### Localizations
+| Language | UI | Audio | Sub | Notes
+| English | | | |
+| Simplified Chinese | | | |
+| Czech | | | | Fan - #1
+| French | | | |
+| German | | | |
+| Japanese | | | |
+| Korean | | | |
+| Polish | | | |
+| Brazilian Portuguese | | | |
+| Russian | | | |
+| Spanish | | | |
+
+## Other information
+
+### API
+| Technical specs | Supported | Notes
+| Direct3D | 11 |
+| Executable | 32-bit | 64-bit | Notes
+| Windows | | |
+
+## System requirements
+| Windows
+| | Minimum
+| Operating system (OS) | 7
+| Processor (CPU) | Intel Core i5-2500K AMD Athlon X4 740
+| System memory (RAM) | 4 GB
+| Storage drive (HDD/SSD) | 30 GB
+| Video card (GPU) | Nvidia GeForce GTX 660 AMD Radeon R9 285 2 GB of VRAM DirectX 9.0c compatible
+
+Integrated GPUs may work but are not supported.
+
+## Notes
+- ↑ Unity engine build: 2018.4.16f1
+- ↑ 2.0 2.1 Notes regarding Steam Play (Linux) data:
+- File/folder structure within this directory reflects the path(s) listed for Windows and/or Steam game data.
+- Games with Steam Cloud support may also store data in ~/.steam/steam/userdata/<user-id>/621060/.
+- Use Wine's registry editor to access any Windows registry paths.
+- The app ID (621060) may differ in some cases.
+- Treat backslashes as forward slashes.
+- See the glossary page for details on Windows data paths.
+- ↑ When running this game without elevated privileges (Run as administrator option), write operations against a location below %PROGRAMFILES%, %PROGRAMDATA%, or %WINDIR% might be redirected to %LOCALAPPDATA%\VirtualStore on Windows Vista and later (more details).
+
+## References
+- ↑ Verified by User:Aemony on 2021-01-05
+- ↑ https://docs.unity3d.com/Manual/CommandLineArguments.html
+
+Categories:
+- Windows
+- One-time game purchase
+- Expansion pack
+- DLC
+- Cosmetic
+- Finite spend
+- Singleplayer
+- Relaxed
+- First-person
+- Direct control
+- Point and select
+- Business
+- Simulation
+- Realistic
+- Contemporary
+- Games
+- GOG.com Enhancement Project

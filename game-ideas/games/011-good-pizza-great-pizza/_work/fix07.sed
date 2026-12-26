@@ -1,0 +1,4 @@
+s/^| Undo a piece | not possible (N667, P420) | "undo" button (P420) | not found |/| Undo a piece | not possible (N667, P420) | "undo" upgrade, limited by watching adverts (P420) | not found |/
+s/^\*\*Gamepad on PC:\*\* .*$/**Gamepad on PC:** the press kit promises "full controller support"; players disagree. On 15 Nov 2024 a Steam Deck owner wrote "Not a single button works!" and gave the game back (N414); a week later the control update arrived. In 2025 one player enjoys it on the Deck (P817), another finds it "difficult" on a television with a gamepad and wishes "it would play like it did on switch" (P845)./
+s/Three boards, up to 24 boxes and the oven do not fit/Three boards, more than 20 boxes and the oven do not fit/
+s/^4\. \*\*No undo\*\* on PC although the phone has it\./4. **No undo** on PC although the phone has one (for adverts)./

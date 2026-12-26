@@ -1,0 +1,192 @@
+ADDRESS: https://store.steampowered.com/api/appdetails?appids=1642950&cc=us&l=english
+READ ON: 2026-12-25
+
+{
+ "1642950": {
+  "success": true,
+  "data": {
+   "type": "dlc",
+   "name": "PC Building Simulator - Fractal Design Workshop",
+   "steam_appid": 1642950,
+   "required_age": 0,
+   "is_free": false,
+   "detailed_description": "Find your zen and channel your inner overclocker in this minimalist workshop, created in collaboration with the Fractal Design team.<br><br><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1642950/extras/4016bf4d39f37d9bee6be58db8cbf75e.avif?t=1626781137\" width=433 height=120 /></span><br><br>This elegant, modernist design draws inspiration from Fractal’s Scandinavian roots. <br><br>Relax and enjoy building PCs against the serene backdrop of a landscaped garden, or take a break in the cozy relaxation area.<br><br>Once purchased, you can use this workshop in both Career and Free Build modes of the game, and switch between available workshops whenever you feel like a change of scenery.<h2 class=\"bb_tag\" >Features:</h2><ul class=\"bb_ul\"><li>Brand new Fractal Design inspired aesthetic and layout<br></li><li>Relaxation area with furniture and fire chiminea<br></li><li>Accessible outdoor landscaped gardens</li></ul><br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1642950/extras/3cd47ede7bdde06befeb131ebd4cb43e.poster.avif?t=1626781137\" width=608 height=342 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1642950/extras/3cd47ede7bdde06befeb131ebd4cb43e.webm?t=1626781137\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1642950/extras/3cd47ede7bdde06befeb131ebd4cb43e.mp4?t=1626781137\" type=\"video/mp4\"></video></span><h2 class=\"bb_tag\" >Screenshots:</h2><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1642950/extras/3db73dfaa606ce439607e320a5e4ea5e.avif?t=1626781137\" width=608 height=342 /></span><br><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1642950/extras/8c31e6c0fef1644d4470585f4c57a24e.avif?t=1626781137\" width=608 height=342 /></span><br><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1642950/extras/d7c3de3289d8e3e1fd3f56022d292994.avif?t=1626781137\" width=608 height=342 /></span><br><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1642950/extras/e3947296e317ef91c9355b44f70ac7ee.avif?t=1626781137\" width=608 height=342 /></span><br><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1642950/extras/b8dfae480b259935280b81cc7098ed61.avif?t=1626781137\" width=608 height=342 /></span><br><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1642950/extras/967a8413b85a12a41f6db128b88cb91f.avif?t=1626781137\" width=608 height=342 /></span>",
+   "about_the_game": "Find your zen and channel your inner overclocker in this minimalist workshop, created in collaboration with the Fractal Design team.<br><br><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1642950/extras/4016bf4d39f37d9bee6be58db8cbf75e.avif?t=1626781137\" width=433 height=120 /></span><br><br>This elegant, modernist design draws inspiration from Fractal’s Scandinavian roots. <br><br>Relax and enjoy building PCs against the serene backdrop of a landscaped garden, or take a break in the cozy relaxation area.<br><br>Once purchased, you can use this workshop in both Career and Free Build modes of the game, and switch between available workshops whenever you feel like a change of scenery.<h2 class=\"bb_tag\" >Features:</h2><ul class=\"bb_ul\"><li>Brand new Fractal Design inspired aesthetic and layout<br></li><li>Relaxation area with furniture and fire chiminea<br></li><li>Accessible outdoor landscaped gardens</li></ul><br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1642950/extras/3cd47ede7bdde06befeb131ebd4cb43e.poster.avif?t=1626781137\" width=608 height=342 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1642950/extras/3cd47ede7bdde06befeb131ebd4cb43e.webm?t=1626781137\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1642950/extras/3cd47ede7bdde06befeb131ebd4cb43e.mp4?t=1626781137\" type=\"video/mp4\"></video></span><h2 class=\"bb_tag\" >Screenshots:</h2><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1642950/extras/3db73dfaa606ce439607e320a5e4ea5e.avif?t=1626781137\" width=608 height=342 /></span><br><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1642950/extras/8c31e6c0fef1644d4470585f4c57a24e.avif?t=1626781137\" width=608 height=342 /></span><br><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1642950/extras/d7c3de3289d8e3e1fd3f56022d292994.avif?t=1626781137\" width=608 height=342 /></span><br><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1642950/extras/e3947296e317ef91c9355b44f70ac7ee.avif?t=1626781137\" width=608 height=342 /></span><br><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1642950/extras/b8dfae480b259935280b81cc7098ed61.avif?t=1626781137\" width=608 height=342 /></span><br><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1642950/extras/967a8413b85a12a41f6db128b88cb91f.avif?t=1626781137\" width=608 height=342 /></span>",
+   "short_description": "Find your zen and channel your inner overclocker in this minimalist workshop, created in collaboration with the Fractal Design team.",
+   "fullgame": {
+    "appid": "621060",
+    "name": "PC Building Simulator"
+   },
+   "supported_languages": "English, French, German, Japanese, Portuguese - Brazil, Russian, Simplified Chinese, Spanish - Spain, Korean, Polish",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1642950/header.jpg?t=1626781137",
+   "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1642950/capsule_231x87.jpg?t=1626781137",
+   "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1642950/capsule_184x69.jpg?t=1626781137",
+   "website": "http://www.pcbuildingsim.com/",
+   "pc_requirements": {
+    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li><strong>OS *:</strong> Windows 7 or higher<br></li><li><strong>Processor:</strong> Intel Core i5-2500K or AMD Athlon X4 740 (or equivalent)<br></li><li><strong>Graphics:</strong> GeForce GTX 660 (2048 MB) or Radeon R9 285 (2048 MB) - Integrated GPUs may work but are not supported.<br></li><li><strong>Sound Card:</strong> DirectX compatible</li></ul>"
+   },
+   "mac_requirements": [],
+   "linux_requirements": [],
+   "developers": [
+    "Claudiu Kiss",
+    "The Irregular Corporation"
+   ],
+   "publishers": [
+    "The Irregular Corporation"
+   ],
+   "price_overview": {
+    "currency": "USD",
+    "initial": 599,
+    "final": 599,
+    "discount_percent": 0,
+    "initial_formatted": "",
+    "final_formatted": "$5.99"
+   },
+   "packages": [
+    583545
+   ],
+   "package_groups": [
+    {
+     "name": "default",
+     "title": "Buy PC Building Simulator - Fractal Design Workshop",
+     "description": "",
+     "selection_text": "Select a purchase option",
+     "save_text": "",
+     "display_type": 0,
+     "is_recurring_subscription": "false",
+     "subs": [
+      {
+       "packageid": 583545,
+       "percent_savings_text": " ",
+       "percent_savings": 0,
+       "option_text": "PC Building Simulator - Fractal Design Workshop - $5.99",
+       "option_description": "",
+       "can_get_free_license": "0",
+       "is_free_license": false,
+       "price_in_cents_with_discount": 599
+      }
+     ]
+    }
+   ],
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "categories": [
+    {
+     "id": 2,
+     "description": "Single-player"
+    },
+    {
+     "id": 21,
+     "description": "Downloadable Content"
+    },
+    {
+     "id": 22,
+     "description": "Steam Achievements"
+    },
+    {
+     "id": 29,
+     "description": "Steam Trading Cards"
+    },
+    {
+     "id": 30,
+     "description": "Steam Workshop"
+    },
+    {
+     "id": 18,
+     "description": "Partial Controller Support"
+    },
+    {
+     "id": 23,
+     "description": "Steam Cloud"
+    },
+    {
+     "id": 41,
+     "description": "Remote Play on Phone"
+    },
+    {
+     "id": 42,
+     "description": "Remote Play on Tablet"
+    },
+    {
+     "id": 62,
+     "description": "Family Sharing"
+    }
+   ],
+   "genres": [
+    {
+     "id": "23",
+     "description": "Indie"
+    },
+    {
+     "id": "28",
+     "description": "Simulation"
+    }
+   ],
+   "screenshots": [
+    {
+     "id": 0,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1642950/ss_dfca0d17dd41d35692c3ee91e694b2cd4bfeecb2.600x338.jpg?t=1626781137",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1642950/ss_dfca0d17dd41d35692c3ee91e694b2cd4bfeecb2.1920x1080.jpg?t=1626781137"
+    },
+    {
+     "id": 1,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1642950/ss_e004db4f38ae5c80d5dc630badd6434725e29592.600x338.jpg?t=1626781137",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1642950/ss_e004db4f38ae5c80d5dc630badd6434725e29592.1920x1080.jpg?t=1626781137"
+    },
+    {
+     "id": 2,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1642950/ss_271d3b2be0dbb5de7877aa34434654ef62d19d46.600x338.jpg?t=1626781137",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1642950/ss_271d3b2be0dbb5de7877aa34434654ef62d19d46.1920x1080.jpg?t=1626781137"
+    },
+    {
+     "id": 3,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1642950/ss_863903d444e685a709344d4c6735600bd09b2eae.600x338.jpg?t=1626781137",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1642950/ss_863903d444e685a709344d4c6735600bd09b2eae.1920x1080.jpg?t=1626781137"
+    },
+    {
+     "id": 4,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1642950/ss_b4e098ff792023c24e1da2e1682200d3aaa786d1.600x338.jpg?t=1626781137",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1642950/ss_b4e098ff792023c24e1da2e1682200d3aaa786d1.1920x1080.jpg?t=1626781137"
+    },
+    {
+     "id": 5,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1642950/ss_2792d5bcd4323fdb89d7b67a46238e7ed37d7fc3.600x338.jpg?t=1626781137",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1642950/ss_2792d5bcd4323fdb89d7b67a46238e7ed37d7fc3.1920x1080.jpg?t=1626781137"
+    }
+   ],
+   "movies": [
+    {
+     "id": 256839772,
+     "name": "Fractal Design Workshop Trailer [EN]",
+     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256839772/movie.293x165.jpg?t=1624612274",
+     "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/1642950/378614/5506afa7627dc3472ddcd2d9977a2ff3b9831c16/1750714816/dash_av1.mpd?t=1624612274",
+     "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/1642950/378614/5506afa7627dc3472ddcd2d9977a2ff3b9831c16/1750714816/dash_h264.mpd?t=1624612274",
+     "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/1642950/378614/5506afa7627dc3472ddcd2d9977a2ff3b9831c16/1750714816/hls_264_master.m3u8?t=1624612274",
+     "highlight": true
+    }
+   ],
+   "release_date": {
+    "coming_soon": false,
+    "date": "Jun 25, 2021"
+   },
+   "support_info": {
+    "url": "https://www.pcbuildingsim.com/",
+    "email": "support@theirregularcorp.com"
+   },
+   "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/1642950?t=1626781137",
+   "background_raw": "https://store.akamai.steamstatic.com/images/storepagebackground/app/1642950?t=1626781137",
+   "content_descriptors": {
+    "ids": [],
+    "notes": null
+   },
+   "ratings": {
+    "dejus": {
+     "rating": "l"
+    }
+   }
+  }
+ }
+}

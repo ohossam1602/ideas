@@ -1,0 +1,218 @@
+ADDRESS: https://store.steampowered.com/api/appdetails?appids=2910200
+READ ON: 2026-12-25
+
+{
+ "2910200": {
+  "success": true,
+  "data": {
+   "type": "dlc",
+   "name": "House Flipper - Pop Art Furniture Pack",
+   "steam_appid": 2910200,
+   "required_age": 0,
+   "is_free": false,
+   "controller_support": "full",
+   "detailed_description": "<h1>Special Edition</h1><p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2910200/extras/19b13a82991f05561cc012edd44affc2.avif?t=1780687603\" width=1414 height=434 /></span></p></p><br><h1>About the Game</h1>Behold the mind-bending creations from the most twisted imaginations! You'll discover items that defy convention and redefine the meaning of pop-art. Post-modern sofas, freaky chairs and gripping dressers? We've got it all! Prepare to let your inner eccentric loose and transform your house into a vibrant playground of funky delights.<br><br>But first, take a glimpse at some of these eye-catching beauties.<br><br><strong>Bedside table Funky</strong><br>Do you need a comfortable place your cat can sleep on? This nightstand was made especially for you. It will hold up to three cats, books or other things that you can pet or read whenever you like.<br><br><strong>Armchair Funky</strong><br>It needed the meeting of two brilliant minds, such as Veronica Liptson and Gorgio Shanua to create this unique chair. It is not suitable for sitting, but it will look stunning in the living room. If you don't have a living room, for this chair you will definitely get one.<br><br><strong>Floor lamp Funky</strong><br>A lamp solely for people who have a floor. Without it, the lamp might be rendered useless, since it will fall into the abyss and break. If you're reading this, it means you have a floor, and so you're just one step away from owning this beauty.<br><br><strong>The DLC will include over 120 new items</strong>",
+   "about_the_game": "Behold the mind-bending creations from the most twisted imaginations! You'll discover items that defy convention and redefine the meaning of pop-art. Post-modern sofas, freaky chairs and gripping dressers? We've got it all! Prepare to let your inner eccentric loose and transform your house into a vibrant playground of funky delights.<br><br>But first, take a glimpse at some of these eye-catching beauties.<br><br><strong>Bedside table Funky</strong><br>Do you need a comfortable place your cat can sleep on? This nightstand was made especially for you. It will hold up to three cats, books or other things that you can pet or read whenever you like.<br><br><strong>Armchair Funky</strong><br>It needed the meeting of two brilliant minds, such as Veronica Liptson and Gorgio Shanua to create this unique chair. It is not suitable for sitting, but it will look stunning in the living room. If you don't have a living room, for this chair you will definitely get one.<br><br><strong>Floor lamp Funky</strong><br>A lamp solely for people who have a floor. Without it, the lamp might be rendered useless, since it will fall into the abyss and break. If you're reading this, it means you have a floor, and so you're just one step away from owning this beauty.<br><br><strong>The DLC will include over 120 new items</strong>",
+   "short_description": "Behold the mind-bending creations from the most twisted imaginations! You'll discover items that defy convention and redefine the meaning of pop-art. Post-modern sofas, freaky chairs, and gripping dressers? We've got it all!",
+   "fullgame": {
+    "appid": "613100",
+    "name": "House Flipper"
+   },
+   "supported_languages": "English, French, Italian, German, Spanish - Spain, Polish, Russian, Simplified Chinese, Czech, Japanese, Korean, Romanian, Turkish, Hungarian, Portuguese - Brazil, Traditional Chinese, Ukrainian, Greek, Dutch, Norwegian, Portuguese - Portugal, Spanish - Latin America",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2910200/header.jpg?t=1780687603",
+   "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2910200/capsule_231x87.jpg?t=1780687603",
+   "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2910200/capsule_184x69.jpg?t=1780687603",
+   "website": "http://houseflippergame.com/",
+   "pc_requirements": {
+    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system</li></ul>",
+    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system</li></ul>"
+   },
+   "mac_requirements": {
+    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"></ul>",
+    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"></ul>"
+   },
+   "linux_requirements": {
+    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"></ul>",
+    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"></ul>"
+   },
+   "developers": [
+    "Empyrean",
+    "Frozen District",
+    "Frozen Way"
+   ],
+   "publishers": [
+    "Frozen District"
+   ],
+   "price_overview": {
+    "currency": "USD",
+    "initial": 299,
+    "final": 209,
+    "discount_percent": 30,
+    "initial_formatted": "$2.99",
+    "final_formatted": "$2.09 USD"
+   },
+   "packages": [
+    1036986
+   ],
+   "package_groups": [
+    {
+     "name": "default",
+     "title": "Buy House Flipper - Pop Art Furniture Pack",
+     "description": "",
+     "selection_text": "Select a purchase option",
+     "save_text": "",
+     "display_type": 0,
+     "is_recurring_subscription": "false",
+     "subs": [
+      {
+       "packageid": 1036986,
+       "percent_savings_text": "-30% ",
+       "percent_savings": 0,
+       "option_text": "House Flipper - Pop Art Furniture Pack - <span class=\"discount_original_price\">$2.99</span> $2.09 USD",
+       "option_description": "",
+       "can_get_free_license": "0",
+       "is_free_license": false,
+       "price_in_cents_with_discount": 209
+      }
+     ]
+    }
+   ],
+   "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": false
+   },
+   "categories": [
+    {
+     "id": 2,
+     "description": "Single-player"
+    },
+    {
+     "id": 21,
+     "description": "Downloadable Content"
+    },
+    {
+     "id": 28,
+     "description": "Full controller support"
+    },
+    {
+     "id": 23,
+     "description": "Steam Cloud"
+    },
+    {
+     "id": 42,
+     "description": "Remote Play on Tablet"
+    },
+    {
+     "id": 62,
+     "description": "Family Sharing"
+    }
+   ],
+   "genres": [
+    {
+     "id": "4",
+     "description": "Casual"
+    },
+    {
+     "id": "23",
+     "description": "Indie"
+    },
+    {
+     "id": "28",
+     "description": "Simulation"
+    }
+   ],
+   "screenshots": [
+    {
+     "id": 0,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2910200/ss_45698a5e1cf9f4764395444417f68783ff339e79.600x338.jpg?t=1780687603",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2910200/ss_45698a5e1cf9f4764395444417f68783ff339e79.1920x1080.jpg?t=1780687603"
+    },
+    {
+     "id": 1,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2910200/ss_9f3ddb4407a908bebd03faf5958c093574670f7b.600x338.jpg?t=1780687603",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2910200/ss_9f3ddb4407a908bebd03faf5958c093574670f7b.1920x1080.jpg?t=1780687603"
+    },
+    {
+     "id": 2,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2910200/ss_3906fe638f8045d6deacdedfb404b06835c5713e.600x338.jpg?t=1780687603",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2910200/ss_3906fe638f8045d6deacdedfb404b06835c5713e.1920x1080.jpg?t=1780687603"
+    },
+    {
+     "id": 3,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2910200/ss_f997bff8c7ab15eabaa2384cc710cff40528aa9c.600x338.jpg?t=1780687603",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2910200/ss_f997bff8c7ab15eabaa2384cc710cff40528aa9c.1920x1080.jpg?t=1780687603"
+    },
+    {
+     "id": 4,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2910200/ss_c4397a4d9d7313784c9c0ce80320460c11723021.600x338.jpg?t=1780687603",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2910200/ss_c4397a4d9d7313784c9c0ce80320460c11723021.1920x1080.jpg?t=1780687603"
+    },
+    {
+     "id": 5,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2910200/ss_7ba688d1993fa214698bf37f1db24a78fc17ac99.600x338.jpg?t=1780687603",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2910200/ss_7ba688d1993fa214698bf37f1db24a78fc17ac99.1920x1080.jpg?t=1780687603"
+    },
+    {
+     "id": 6,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2910200/ss_d609f8d2ba2420744a6581b15024104a39bae741.600x338.jpg?t=1780687603",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2910200/ss_d609f8d2ba2420744a6581b15024104a39bae741.1920x1080.jpg?t=1780687603"
+    },
+    {
+     "id": 7,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2910200/ss_d003e2ae6a1c31426fc5a71d80991091e2826c43.600x338.jpg?t=1780687603",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2910200/ss_d003e2ae6a1c31426fc5a71d80991091e2826c43.1920x1080.jpg?t=1780687603"
+    },
+    {
+     "id": 8,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2910200/ss_94e9742c14fd88fe7c484ca6f8991b73cee6ef0d.600x338.jpg?t=1780687603",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2910200/ss_94e9742c14fd88fe7c484ca6f8991b73cee6ef0d.1920x1080.jpg?t=1780687603"
+    }
+   ],
+   "movies": [
+    {
+     "id": 257079207,
+     "name": "House Flipper - Pop Art Trailer",
+     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257079207/7c6213f4a9e49cd4d030dd19301701deef4c0c6f/movie_600x337.jpg?t=1733405183",
+     "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/2910200/795494/144ece981cf3010b8ac5d980e3dcbf9d1436f72a/1750821387/dash_av1.mpd?t=1733405183",
+     "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/2910200/795494/144ece981cf3010b8ac5d980e3dcbf9d1436f72a/1750821387/dash_h264.mpd?t=1733405183",
+     "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/2910200/795494/144ece981cf3010b8ac5d980e3dcbf9d1436f72a/1750821387/hls_264_master.m3u8?t=1733405183",
+     "highlight": true
+    }
+   ],
+   "release_date": {
+    "coming_soon": false,
+    "date": "6 Jun, 2024"
+   },
+   "support_info": {
+    "url": "https://krej-net.atlassian.net/wiki/spaces/HFS/overview",
+    "email": ""
+   },
+   "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/2910200?t=1780687603",
+   "background_raw": "https://store.akamai.steamstatic.com/images/storepagebackground/app/2910200?t=1780687603",
+   "content_descriptors": {
+    "ids": [],
+    "notes": null
+   },
+   "ratings": {
+    "dejus": {
+     "rating": "l"
+    },
+    "pegi": {
+     "rating": "3"
+    },
+    "usk": {
+     "rating": "0"
+    },
+    "steam_germany": {
+     "rating_generated": "1",
+     "rating": "0",
+     "required_age": "0",
+     "banned": "0",
+     "use_age_gate": "0",
+     "descriptors": ""
+    }
+   }
+  }
+ }
+}

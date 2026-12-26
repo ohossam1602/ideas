@@ -1,0 +1,73 @@
+ADDRESS: https://store.steampowered.com/events/ajaxgetpartnereventspageable/?clan_accountid=0&appid=1149620&offset=196&count=1&l=english
+READ ON: 2026-12-25
+
+{
+ "events": [
+  {
+   "gid": "7133194656251433680",
+   "clan_steamid": "103582791465284088",
+   "event_name": "Gas Station Simulator – Employee Update is available now!🔥",
+   "event_type": 14,
+   "appid": 1149620,
+   "server_address": null,
+   "server_password": null,
+   "rtime32_start_time": 1695057000,
+   "rtime32_end_time": 1695061801,
+   "comment_count": 0,
+   "creator_steamid": "0",
+   "last_update_steamid": "0",
+   "event_notes": "see announcement body",
+   "jsondata": "{\"localized_subtitle\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_summary\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_title_image\":[\"be898175eec535e1e209ffbc72896bb10583e89d.jpg\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_capsule_image\":[\"068a89f60015c47b0cfe7cc4842bb16093938133.jpg\",null,null,null,null,null,\"84d70e1787914a2e8603cdcd7c7bf3c40c203740.png\",\"84d70e1787914a2e8603cdcd7c7bf3c40c203740.png\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"bSaleEnabled\":false,\"sale_show_creator\":false,\"sale_sections\":[],\"sale_browsemore_text\":\"\",\"sale_browsemore_url\":\"\",\"sale_browsemore_color\":\"\",\"sale_browsemore_bgcolor\":\"\",\"localized_sale_header\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_overlay\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_product_banner\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_product_mobile_banner\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_logo\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"sale_font\":\"\",\"sale_background_color\":\"\",\"sale_header_offset\":150,\"referenced_appids\":[],\"bBroadcastEnabled\":false,\"broadcastChatSetting\":\"hide\",\"default_broadcast_title\":\"#Broadcast_default_title_dev\",\"localized_broadcast_title\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_broadcast_left_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_broadcast_right_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"broadcast_whitelist\":[],\"bScheduleEnabled\":false,\"scheduleEntries\":[],\"library_spotlight\":true}",
+   "announcement_body": {
+    "gid": "7133194656251433681",
+    "clanid": "35762680",
+    "posterid": "0",
+    "headline": "Gas Station Simulator – Employee Update is available now!🔥",
+    "posttime": 1695057032,
+    "updatetime": 1695104910,
+    "body": "Hey, Gas Jockeys! ⛽\n\nNot gonna lie – the excitement is getting off the charts as we’re thrilled to announce that [b]the Employee Update is finally here![/b] I understand that you might be busy playing the new update right now, so I won’t take much time from you today. However, I’d highly advise you to stick with me ‘till the end as I have the privilege to reveal what is coming to the Gas Station Simulator universe. So let’s see what I’ve got for you this time. \n\n[h2]Employee Update 🧑‍💼[/h2]\n\nWith the much anticipated Employee Update, you’ll now have the possibility to hire [b]two additional employees, schedule everyone’s work[/b] thanks to day/night shifts, [b]prioritize their tasks[/b], and pay them their rightful wages – all of this within one tab accessible via the computer. How convenient is that? \n\n[img]{STEAM_CLAN_IMAGE}/35762680/068a89f60015c47b0cfe7cc4842bb16093938133.jpg[/img]\n\n[h2]Employee Update patch notes📒[/h2]\n\nIn addition to all the employee-related stuff, I’ve also managed to sneak around our office and steal the patch notes from the dev team. Just don’t tell them that I just did that, okay? \n\n[h3]Gas Station Simulator⛽[/h3]\n[list]\n[*]Fixed an issue with a certain car causing traffic jam near spawning points\n[*]Fixed an issue that caused drivers to choose the wrong path while driving a car out of a parking lot\n[*]Fixed an issue that caused small car “Maluch” to pick up wrong path when driving away from fuel pump\n[*]Car spawn points are no longer visible\n[*]Collected cards no longer respawn after hiding and showing Landmarks\n[*]The triangular part of the roof is now properly paintable at Gas Station level 2\n[*]Fixed an issue with cleaning employee being stuck if we pick up last trash right before them\n[*]Employee that cleaned everything will now correctly resume his work when new trash/dirt stains appears\n[*]Fixed an issue that created an empty save file\n[*]Tutorial for car fueling no longer pops up twice\n[*]Multiple corrections to environment and assets\n[*]Party Bus Customers no longer have stretched tongues\n[*]Talking to the employee no longer prevents him from continuing his work\n[*]Customers will now pick the correct way into the station if some decorations are placed near the entrance\n[/list]\n\n[h3]Party Time🥳[/h3]\n[list]\n[*]Ice Cream delivery truck no longer leaves before being unpacked\n[/list]\n\n[h3]Gas Station Simulator – Airstrip DLC✈️[/h3]\n[list]\n[*]Broom tutorial no longer blocks the view in Marshall Wands minigame\n[*]Fixed an issue that caused blockade of inputs while clicking on Marshall Wands\n[*]Multiple corrections to environment and assets\n[/list]\n\n[h2]Gas Station Simulator – Tidal Wave DLC is coming🌊 [/h2]\n\nYes, you read that right – the whole DRAGO entertainment team is thrilled to announce the new addition to the Gas Station Simulator universe. Gas Jockeys, welcome the Tidal Wave DLC. \n\n[img]{STEAM_CLAN_IMAGE}/35762680/a2ea454097ea21f84338d41d033a1f80b7dd726f.png[/img]\n\n[h2]Key features 🔑[/h2]\n[list]\n[*][b]Pay attention to the God’s mood[/b] – Experience the wrath and benevolence of Chunchumanchu with the revolutionary Volcano Meter. This unique gauge serves as a direct reflection of the god's mood. As time passes or customer dissatisfaction mounts, Chunchumanchu's anger will grow, bringing unforeseen challenges to your island oasis.\n\n[*][b]Keep up the harmony[/b] – Balance the island's precarious harmony by performing sacred offerings at the altar. Toss coconuts, shells, or other items into the caldera to appease Chunchumanchu. Each action carries a distinct impact on lowering the god's anger and preserving your business.\n\n[*][b]Expand in the way you want to[/b] – In Tidal Wave, players will have the unique opportunity to freely expand their Gas Station empire. No objective limitations – just you and your money. \n\n[*][b]Face the consequences of your actions[/b] – Fail to maintain the god's favor, and prepare for a cataclysmic eruption that transforms your paradise into a fiery hellscape. Business will grind to a halt and customers will flee in terror. Can you keep Chunchumanchu at bay?\n\n[*][b]Mortal Business Logic[/b] – Equip your Gas Station and other structures wisely. Neglecting proper maintenance can lead to accidents, resulting in the escalation of Chunchumanchu's anger. Monitor equipment durability carefully to minimize risks.\n\n[*][b]Engage with a variety of different activities[/b] – Diversify your repertoire by providing scuba diving and surfing rentals. But beware, equipment neglect can lead to accidents that will directly affect the Volcano meter's volatile mood swings.\n\n[*][b]Confront threats that lurk in the ocean[/b] – A lurking shark adds an element of danger as it occasionally targets your customers. Quickly react by throwing objects or deploying underwater mines to protect your patrons and profits.\n\n[*][b]And much, much more[/b] – Fuel jet skis, receive cargo by boat, and confront unexpected weather phenomena such as gray sandstorms and thunders, making each day on the island a new challenge.\n[/list]\n\nWe’ve also just revealed the Steam page for our upcoming DLC, so if you don’t want to miss any future updates, consider adding it to your wishlist 🙇\n\nhttps://store.steampowered.com/app/2600880/Gas_Station_Simulator__Tidal_Wave_DLC/\n\n[h2]Stay up-to-date[/h2]\n\nUnfortunately, this is the end of our announcement. Thank you so much for sticking with me till the end, folks! Last but not the least – we’re open to hear your comments and feedback regarding not only the employee update, but also our freshly announced DLC. The stage is yours, gas jockeys – any comment that you share is valuable, so don’t hesitate to leave those down below. See you in the future devlogs! \n\n~Your humble marketing guy – Sewek",
+    "commentcount": 57,
+    "tags": [
+     "workshop",
+     "mod_reviewed",
+     "ModAct_1428110219_1695057660_0",
+     "ModAct_1428110219_1695061927_4",
+     "ModAct_487486347_1695094525_4",
+     "ModAct_487888941_1695108717_4"
+    ],
+    "language": 0,
+    "hidden": 0,
+    "forum_topic_id": "7008219766209437849",
+    "event_gid": "7133194656251433680",
+    "voteupcount": 464,
+    "votedowncount": 23,
+    "ban_check_result": 0,
+    "banned": 0
+   },
+   "published": 1,
+   "hidden": 0,
+   "rtime32_visibility_start": 1695057000,
+   "rtime32_visibility_end": 0,
+   "broadcaster_accountid": 0,
+   "follower_count": 0,
+   "ignore_count": 0,
+   "forum_topic_id": "7008219766209437849",
+   "rtime32_last_modified": 1774255034,
+   "news_post_gid": "0",
+   "rtime_mod_reviewed": 1695108718,
+   "featured_app_tagid": 0,
+   "referenced_appids": [],
+   "build_id": 11622961,
+   "build_branch": "",
+   "unlisted": 0,
+   "rtime_created": 0,
+   "votes_up": 464,
+   "votes_down": 23,
+   "comment_type": "ForumTopic",
+   "gidfeature": "1628537372818270260",
+   "gidfeature2": "7008219766209437849",
+   "clan_steamid_original": "103582791465284088"
+  }
+ ],
+ "success": 1
+}

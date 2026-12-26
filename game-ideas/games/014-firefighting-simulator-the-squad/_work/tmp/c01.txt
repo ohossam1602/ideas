@@ -1,0 +1,19 @@
+N622|die|dead|fail|victim
+N631|die|dead|fail|victim
+P643|sterben|stirbt|Opfer
+P327|morr|vítima|vitima|tempo
+P935|救助者|死|失敗
+P66|爆|延|回燃|回火
+N3|落ち|体力|ダメージ|歩|走|水|跳ね
+N88|Punkt|Flamme|warten|stehen
+P44|멈춰|중지|내려놓|울타리|사다리차
+P42|air|oxygène|bouteille|respir
+N38|steam
+P94|for show|collapse|floor|through the flames|burn|fire
+N672|effondr|s'écroul|aléatoire|victime|brûl
+N293|39|7:31|minute
+N941|five|5x|times|slow
+P335|Minut|Stunde
+P969|Stunden|Strom|Fenster|Reihenfolge
+N108|cat|bush|shrub
+P187|ratown|medyk|karetk|sanitar

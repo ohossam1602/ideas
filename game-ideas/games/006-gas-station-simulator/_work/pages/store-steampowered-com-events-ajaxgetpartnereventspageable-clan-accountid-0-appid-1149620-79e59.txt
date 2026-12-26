@@ -1,0 +1,70 @@
+ADDRESS: https://store.steampowered.com/events/ajaxgetpartnereventspageable/?clan_accountid=0&appid=1149620&offset=102&count=1&l=english
+READ ON: 2026-12-25
+
+{
+ "events": [
+  {
+   "gid": "527587373100302561",
+   "clan_steamid": "103582791465284088",
+   "event_name": "Let's find out when the Gas Station Simulator – Drive-In Cinema DLC releases👀",
+   "event_type": 28,
+   "appid": 1149620,
+   "server_address": null,
+   "server_password": null,
+   "rtime32_start_time": 1740160800,
+   "rtime32_end_time": 1740178800,
+   "comment_count": 0,
+   "creator_steamid": "0",
+   "last_update_steamid": "0",
+   "event_notes": "see announcement body",
+   "jsondata": "{\"localized_subtitle\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_summary\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_title_image\":[\"326de59851d0e1cf65ed36707c9eaa8325ed668f.png\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_capsule_image\":[\"b4ae3ace9be51cbcee1ce4ba20f77f985939f9c3.jpg\",\"c3950ccfb7a72d5712de21e34c1e46161037499e.jpg\",\"f2323a9b3462e986428e26c211d398026f248bb5.jpg\",\"3215291a7f52c813fd700738a0ce98e3598e0c20.jpg\",null,\"b49c5320eaa13c02be0c4b87f0734f7d9399aaeb.jpg\",null,null,\"d2be08182a8926f622b51b3498deafa255b3c782.jpg\",null,null,\"a1a58a972bcf6a2dd894432a6d93d8de4f7db7d5.jpg\",\"6ea8fe740cb59102f8f68715f9cb70d8eeb4390d.jpg\",null,null,null,null,null,null,null,null,\"7aa43f94d221ac91abccdac2dbd08a28124fee72.jpg\",null,null,null,null,\"20d1ac3380d3e375607162a01eca63ac920da5b3.jpg\",null,null,null,null],\"bSaleEnabled\":false,\"sale_show_creator\":false,\"sale_sections\":[],\"sale_browsemore_text\":\"\",\"sale_browsemore_url\":\"\",\"sale_browsemore_color\":\"\",\"sale_browsemore_bgcolor\":\"\",\"localized_sale_header\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_overlay\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_product_banner\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_product_mobile_banner\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_logo\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"sale_font\":\"\",\"sale_background_color\":\"\",\"sale_header_offset\":530,\"referenced_appids\":[],\"bBroadcastEnabled\":false,\"broadcastChatSetting\":\"hide\",\"default_broadcast_title\":\"#Broadcast_default_title_dev\",\"localized_broadcast_title\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_broadcast_left_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_broadcast_right_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"broadcast_whitelist\":[],\"bScheduleEnabled\":false,\"scheduleEntries\":[],\"automatically_push_updated_source\":false,\"library_spotlight\":true}",
+   "announcement_body": {
+    "gid": "527587373100302562",
+    "clanid": "35762680",
+    "posterid": "0",
+    "headline": "Let's find out when the Gas Station Simulator – Drive-In Cinema DLC releases👀",
+    "posttime": 1740160828,
+    "updatetime": 1740368421,
+    "body": "[h1]Hey, Gas Jockeys! ⛽[/h1]\n\nIt’s me again with another development update for Gas Station Simulator – Drive-In Cinema! 🚗 In the last episode, we delved into some crucial mechanics in the DLC – the projector, popcorn machine, and Drive-In Cinema’s renown system. If you’re curious to learn more about those, click this [url=https://store.steampowered.com/news/app/1149620?emclan=103582791465284088&emgid=631169711261876254]link[/url] and enjoy reading! 🔥\n\nNow, you might be wondering what I have in store for you today. Worry no more—I’m here to answer! Today, I’ll give you insights into the ticket control mini-game and how the Drive-In Cinema cleaning system will work. Additionally, we’ll dive into the nitty-gritty details of some brand-new events that will enhance your cinema experience. And last but not least, I’m thrilled to finally share the release date with you! 🤩 Excited? Then let’s not waste any more time—let’s roll!\n\n[img]{STEAM_CLAN_IMAGE}/35762680/b4ae3ace9be51cbcee1ce4ba20f77f985939f9c3.jpg[/img]\n\n[h2]Ticket Control 👮[/h2]\n\nImagine going to the cinema with a fake ticket—what do you think would happen? You’d probably get kicked out, and your chance to watch that long-awaited movie would slip through your fingers. In the Gas Station Simulator – Drive-In Cinema DLC, you’ll step into the role of a ticket inspector, ensuring that no sneaky moviegoers try to watch films for free.\n\n[img]{STEAM_CLAN_IMAGE}/35762680/49677c8362aab6d1cb144f6e323ad4005d15aac0.gif[/img]\n\n[h2]Cleaning 🧹[/h2]\n\nJust like your gas station and toilets, your Drive-In Cinema needs proper cleaning too! Apart from those pesky customers leaving trash behind, you’ll also sometimes miss your shot at the Dennis dummy, right? At first, it might feel a little tedious—running between your station, toilet, and cinema to keep everything spotless. But don’t worry! As you upgrade your cinema to higher tiers, cleaning will become automated, just like most other systems in this DLC. ⚙️\n\n[h2]Events in Drive-In Cinema 🗓️[/h2]\n\nIt wouldn’t be a proper Gas Station Simulator DLC without some exciting events to boost your renown and income, right? Let’s take a look at two new events that will be available alongside the DLC.\n\n[h3]Rush Hour ⌚[/h3]\n\nAs the name suggests, a single hour between 10 AM and 10 PM will be randomly selected. This chosen hour will be visible in the projector screen UI, and if you schedule a movie for this time slot, you’ll gain special benefits—such as increased popcorn prices and faster renown growth.\n\n[h3]Trending 📈[/h3]\n\nThe Trending event is a special occurrence within the projector, where 1-3 random movies are selected to participate. These movies receive a special tag, making them more visible to you. During the event, ticket prices for these movies increase by 50%, providing a revenue boost.\n\nImportant note: All events start at 12 PM and last 24 hours until the next draw.\n\n[h2]Drive-In Cinema is coming in March 2025! 🔥[/h2]\n\nYep, you read that right! Soon, your beloved gas station will receive a brand-new, free expansion, bringing you exciting new ways to boost your income and popularity. So, make some popcorn, grab your favorite drinks, wrap yourself in a warm blanket, and [b]mark March 6, 2025, in your calendars![/b]\n\n[img]{STEAM_CLAN_IMAGE}/35762680/fd7f83dcc10fd846e0e54e0701fdbad82fdbd327.jpg[/img]\n\n[h2]Stay up-to-date 📰[/h2]\n\nAnd that’s a wrap on another sneak peek into the Gas Station Simulator – Drive-In Cinema DLC! There’s still a lot to share, and I can’t wait to reveal what we’ve been working on. Show your excitement in the comments below, and as always, feel free to share any feedback with us.\n\nLast but not least, you can expect another development update next week—where we’ll be talking about… movies! (Maybe even your own? That depends on how many comments this announcement gets! 😉)For now, have a fantastic rest of your day, enjoy your weekend, and I’ll see you in the next devlog! 👋\n\nhttps://store.steampowered.com/app/3014630/Gas_Station_Simulator__DriveIn_Cinema_DLC/\n\n[i]P.S Oh… Did you know our friends from the world of car dealerships have released Car Dealer Simulator Prologue: Early Days? If negotiating, repairing, and selling vehicles is your cup of tea, then I strongly recommend to check this one out![/i]\n\nhttps://store.steampowered.com/app/3115010/Car_Dealer_Simulator_Prologue__Early_Days/\n\n[i]~ Sewek[/i]",
+    "commentcount": 32,
+    "tags": [
+     "mod_reviewed",
+     "ModAct_1294976491_1740161511_0",
+     "ModAct_1415727794_1740369104_4"
+    ],
+    "language": 0,
+    "hidden": 0,
+    "forum_topic_id": "591763911730012625",
+    "event_gid": "527587373100302561",
+    "voteupcount": 346,
+    "votedowncount": 9,
+    "ban_check_result": 0,
+    "banned": 0
+   },
+   "published": 1,
+   "hidden": 0,
+   "rtime32_visibility_start": 1740160800,
+   "rtime32_visibility_end": 0,
+   "broadcaster_accountid": 0,
+   "follower_count": 0,
+   "ignore_count": 0,
+   "forum_topic_id": "591763911730012625",
+   "rtime32_last_modified": 1776794407,
+   "news_post_gid": "0",
+   "rtime_mod_reviewed": 1740369105,
+   "featured_app_tagid": 0,
+   "referenced_appids": [],
+   "build_id": 0,
+   "build_branch": "",
+   "unlisted": 0,
+   "rtime_created": 0,
+   "votes_up": 346,
+   "votes_down": 9,
+   "comment_type": "ForumTopic",
+   "gidfeature": "1628537372818270260",
+   "gidfeature2": "591763911730012625",
+   "clan_steamid_original": "103582791465284088"
+  }
+ ],
+ "success": 1
+}

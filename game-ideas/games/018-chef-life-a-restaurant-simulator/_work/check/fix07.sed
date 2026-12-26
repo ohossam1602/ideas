@@ -1,0 +1,5 @@
+s/^- \*\*Length:\*\* three game days with Kassim, about one to two hours.*$/- **Length:** three game days with Kassim, for many two hours, for one three (players). That is as long as the time in which Steam gives the money back, so some buyers never see the real game. Since June 2023 "Quick start" skips the lessons./
+s/^- \*\*Good:\*\* you learn by cooking three real dishes; each new station brings a short lesson\.$/- **Good:** you learn by cooking three real dishes; each new station brings a short lesson. "very thorough and helpful" (player, 16 helpful votes)./
+s/^  4\. "I am asked to put an orange circle.*$/  4. Some words don't say what to do: "Instructions are very very vague" (player), and "the game doesn’t explain the packaging concept of the game at all" (player, 16 helpful votes)./
+s/"the pan is about to burn and I cut one slice after the other" (player, translated)/The pan is about to burn, the player hammers the key, and the knife still goes calmly step by step (player)/
+s/"why can't the functions of E, F and Space be the same everywhere?" (player, translated)/Why can't E, F and Space always do the same? (player, translated)/

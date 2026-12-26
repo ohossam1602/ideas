@@ -1,0 +1,45 @@
+ADDRESS: https://steamspy.com/api.php?request=appdetails&appid=328760
+READ ON: 2026-12-25
+
+{
+ "appid": 328760,
+ "name": "SanctuaryRPG: Black Edition",
+ "developer": "Black Shell Media",
+ "publisher": "Plug In Digital",
+ "score_rank": 88,
+ "positive": 944,
+ "negative": 81,
+ "userscore": 92,
+ "owners": "100,000 .. 200,000",
+ "average_forever": 306,
+ "average_2weeks": 0,
+ "median_forever": 316,
+ "median_2weeks": 0,
+ "price": "799",
+ "initialprice": "799",
+ "discount": "0",
+ "ccu": 0,
+ "languages": "English",
+ "genre": "Action, Adventure, Casual, Indie, RPG, Strategy",
+ "tags": {
+  "RPG": 98,
+  "Indie": 79,
+  "Text-Based": 72,
+  "Retro": 68,
+  "Action Roguelike": 66,
+  "Adventure": 59,
+  "Rogue-like": 52,
+  "Great Soundtrack": 49,
+  "Rogue-lite": 39,
+  "Dungeon Crawler": 38,
+  "Strategy": 36,
+  "Loot": 32,
+  "Action": 30,
+  "Strategy RPG": 27,
+  "Casual": 27,
+  "Turn-Based": 12,
+  "Singleplayer": 12,
+  "Funny": 7,
+  "Pixel Graphics": 6
+ }
+}

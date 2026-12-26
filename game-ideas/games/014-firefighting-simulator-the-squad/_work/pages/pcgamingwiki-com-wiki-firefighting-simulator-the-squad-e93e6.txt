@@ -1,0 +1,214 @@
+ADDRESS: https://www.pcgamingwiki.com/wiki/Firefighting_Simulator_-_The_Squad
+READ ON: 2026-12-25
+
+# Firefighting Simulator - The Squad
+
+- Page
+- Discussion
+- Read
+- View source
+- View history
+
+# Firefighting Simulator - The Squad
+
+From PCGamingWiki, the wiki about fixing PC games
+
+This page is a stub: it lacks content and/or basic article components. You can help to expand this page by adding an image or additional information.
+
+Firefighting Simulator - The Squad
+
+| Developers
+| | Chronos Unterhaltungssoftware
+| Publishers
+| | astragon Entertainment
+| Release dates
+| Windows | November 17, 2020
+| Taxonomy
+| Monetization | One-time game purchase
+| Modes | Singleplayer, Multiplayer
+| Pacing | Real-time
+| Perspectives | Third-person
+| Controls | Direct control
+| Genres | Action, Simulation
+| Art styles | Realistic
+| Themes | Contemporary
+| Series | Firefighting Simulator
+
+| Firefighting Simulator
+| Firefighting Simulator - The Squad | 2020
+| Firefighting Simulator: Ignite | 2025
+
+</onlyinclude>
+| ## Contents; 1 Availability; 2 Game data; 2.1 Configuration file(s) location; 2.2 Save game data location; 2.3 Save game cloud syncing; 3 Video; 4 Input; 5 Audio; 5.1 Localizations; 6 Network; 6.1 Multiplayer types; 6.2 Connection types; 7 Other information; 7.1 API; 8 System requirements; 9 Notes; 10 References
+
+General information
+
+Steam Community Discussions
+
+Firefighting Simulator Community Discord
+
+## Availability
+| Source | DRM | Notes | Keys | OS
+| Microsoft Store | | Xbox Play Anywhere. | |
+| Steam | | | |
+
+All versions require Denuvo Anti-Piracy DRM.
+
+A demo is available from Steam.
+
+## Game data
+
+### Configuration file(s) location
+| System | Location
+| Windows |
+| Steam Play (Linux) | <SteamLibrary-folder>/steamapps/compatdata/420560/pfx/[Note 1]
+
+### Save game data location
+| System | Location
+| Windows | %LOCALAPPDATA%\FG\Saved\SaveGames
+| Steam Play (Linux) | <SteamLibrary-folder>/steamapps/compatdata/420560/pfx/[Note 1]
+
+### Save game cloud syncing
+| System | Native | Notes
+| Steam Cloud | |
+| Xbox Cloud | |
+
+## Video
+| Graphics feature | State | Notes
+| Widescreen resolution | |
+| Multi-monitor | |
+| Ultra-widescreen | |
+| 4K Ultra HD | |
+| Field of view (FOV) | |
+| Windowed | |
+| Borderless fullscreen windowed | |
+| Anisotropic filtering (AF) | |
+| Anti-aliasing (AA) | |
+| High-fidelity upscaling | | DLSS 2
+| Frame generation | | See the glossary page for potential workarounds.
+| Vertical sync (Vsync) | |
+| 60 FPS and 120+ FPS | |
+| High dynamic range display (HDR) | |
+| Ray tracing (RT) | |
+| Color blind mode | | See the glossary page for potential alternatives.
+
+## Input
+| Keyboard and mouse | State | Notes
+| Remapping | |
+| Mouse sensitivity | | Mouse Sensitivity within the Controls tab in the Settings menu.
+| Mouse acceleration | |
+| Mouse input in menus | |
+| Keyboard and mouse prompts | |
+| Mouse Y-axis inversion | | Invert Mouse Y within the Controls tab in the Settings menu
+| Controller | |
+| Controller support | |
+| Full controller support | |
+| Controller remapping | | The game provide four per-defined controller mappings.
+| Controller sensitivity | |
+| Controller Y-axis inversion | | Invert Camera Y within the Gameplay tab in the Settings menu
+| Controller types | |
+| XInput-compatible controllers | |
+| Xbox button prompts | |
+| Impulse Trigger support | |
+| DirectInput-compatible controllers | |
+| Directinput button prompts | |
+| PlayStation controllers | | See the glossary page for potential workarounds.
+| PlayStation button prompts | |
+| Motion sensors support | |
+| Light bar support | |
+| Adaptive trigger support | |
+| DualSense haptic feedback support | |
+| Connection modes |
+| Nintendo controllers | |
+| Nintendo button prompts | |
+| Face button layout support | |
+| Motion sensors support | |
+| Connection modes |
+| Other controller(s) | |
+| Peripheral devices support | |
+| Additional button prompts | |
+| Additional information | |
+| Controller hotplugging | |
+| Input prompt override | |
+| Haptic feedback | |
+| Simultaneous controller+KB/M | |
+
+## Audio
+| Audio feature | State | Notes
+| Separate volume controls | | Separate sliders for Master, Menu, Ambient, Effect, Music and Dialogue within the Audio tab in the Settings menu.
+| Surround sound | |
+| Subtitles | | Can be disabled with the Subtitles toggle within the Audio tab in the Settings menu.
+| Closed captions | |
+| Mute on focus lost | |
+
+### Localizations
+| Language | UI | Audio | Sub | Notes
+| English | | | |
+| Simplified Chinese | | | |
+| Traditional Chinese | | | |
+| French | | | |
+| German | | | |
+| Italian | | | |
+| Japanese | | | |
+| Korean | | | |
+| Polish | | | |
+| Brazilian Portuguese | | | |
+| Russian | | | |
+| Spanish | | | |
+| Turkish | | | |
+
+## Network
+
+### Multiplayer types
+| Type | Native | Players | Notes
+| Local play | |
+| LAN play | |
+| Online play | | 4 | Co-op
+
+### Connection types
+| Type | Native | Notes
+| Matchmaking | |
+| Peer-to-peer | |
+
+## Other information
+
+### API
+| Executable | 32-bit | 64-bit | Notes
+| Windows | | |
+
+## System requirements
+| Windows
+| | Minimum | Recommended
+| Operating system (OS) | 10 |
+| Processor (CPU) | Intel Core i5-4440 AMD FX-8150 | Intel Core i7-3820 AMD FX-8350
+| System memory (RAM) | 8 GB | 16 GB
+| Storage drive (HDD/SSD) | 25 GB |
+| Video card (GPU) | Nvidia GeForce GTX 750 Ti AMD Radeon RX 460 2 GB of VRAM DirectX 11 compatible | Nvidia GeForce GTX 1070 AMD Radeon RX 5600 XT 8 GB of VRAM
+
+A 64-bit operating system is required.
+
+## Notes
+- ↑ 1.0 1.1 Notes regarding Steam Play (Linux) data:
+- File/folder structure within this directory reflects the path(s) listed for Windows and/or Steam game data.
+- Use Wine's registry editor to access any Windows registry paths.
+- The app ID (420560) may differ in some cases.
+- Treat backslashes as forward slashes.
+- See the glossary page for details on Windows data paths.
+
+## References
+- ↑ Firefighting Simulator - The Squad Available Now With DLSS 2 - last accessed on 2022-12-01
+
+Categories:
+- Stubs
+- Windows
+- One-time game purchase
+- Singleplayer
+- Multiplayer
+- Real-time
+- Third-person
+- Direct control
+- Action
+- Simulation
+- Realistic
+- Contemporary
+- Games

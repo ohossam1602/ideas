@@ -1,0 +1,467 @@
+ADDRESS: https://www.indiedb.com/games/viscera-cleanup-detail/downloads/viscera-cleanup-detail-alpha-v012-with-co-op
+READ ON: 2026-12-25
+
+# Viscera Cleanup Detail - Alpha v0.12 (with Co-op) file - IndieDB
+
+# Viscera Cleanup Detail - Alpha v0.12 (with Co-op) file
+- ?
+- Hello guest! Join the IndieDB community.
+- Network
+- ModDB
+- Register
+- Sign In
+Or Sign In With:
+
+## Viscera Cleanup Detail
+
+### RuneStorm | Released 2015
+
+Disaster! An alien invasion and subsequent infestation have decimated this facility. Many lives were lost, the facility was ruined and the aliens were unstoppable. All hope was lost until one survivor found the courage to fight back and put the aliens in their place! It was a long and horrific battle as the survivor dueled with all manner of horrific life-forms and alien mutations, but our hero won out in the end and destroyed the alien menace! Humanity was saved! Unfortunately, the alien infestation and the heroic efforts of the courageous survivors have left rather a mess throughout the facility. As the janitor, it is your duty to get this place cleaned up. So grab your mop and roll up your sleeves, this is gonna be one messy job! Today you're on Viscera Cleanup Detail. PLEASE CHECK US OUT ON GREENLIGHT! Thanks!
+
+Add file Report Viscera Cleanup Detail - Alpha v0.12 (with Co-op)
+
+##### Location
+Games : Viscera Cleanup Detail : Files
+
+##### Filename
+viscera_alpha_v0.12.exe
+
+##### Category
+Demo
+
+##### Uploader
+RuneStorm
+
+##### Added
+Jul 22nd, 2013
+
+##### Size
+375.33mb (393,559,675 bytes)
+
+##### Downloads
+65,073 (1 today)
+
+##### MD5 Hash
+7186d672307108b6370f6aeb6c522fbe
+
+##### Embed Button
+
+##### Embed Widget
+
+375.33mbDownload Now
+
+Description
+
+Note: This is a full alpha install, no need for previous version. Major changes include co-op multiplayer, 2 new maps, a "punch-out" panel, and the inclusion of some new objects, such as trash and lanterns.
+
+Changes and fixes in brief:
+
+-Co-op multiplayer.
+-Two new maps.
+-'Punch-out' panel.
+-Lanterns for extra light. Be careful, they are limited and fragile!
+-Extra trash objects.
+-Blood graffiti.
+
+Please note that there are still many bugs, especially around the multiplayer component.
+
+Preview
+
+Post comment Comments (0 - 50 of 83)
+
+Guest - Jul 22 2013 - 794,610 comments
+
+Im a noob I couldn't work out how to launch it XD.
+I wish I knew...
+
+Reply Good karma Bad karma0 votes
+
+Author
+
+RuneStorm - Jul 22 2013 - 75 comments
+
+If no icon shows up on the desktop or start menu, open the folder where you installed the game to, and look under "Binaries/Win32/UDK.exe". :)
+
+Reply Good karma+3 votes
+
+Guest - Aug 3 2013 - 794,610 comments
+
+Mine did not go into a folder just a shortcut, Wont work please help
+
+Reply Good karma Bad karma0 votes
+
+DaVince21 - Aug 5 2013 - 31 comments
+
+No, it goes into a folder. A shortcut is just a link pointing to the actual folder (or executable), after all. Just make sure to pay attention to the location that the installer is installing your files to.
+
+Reply Good karma Bad karma+1 vote
+
+Guest - May 21 2018 - 794,610 comments
+
+This comment is currently awaiting admin approval, join now to view.
+
+Ikiosta - Jul 22 2013 - 29 comments
+
+You guys released this new version much faster than I expected!
+Can't wait to go mop up some delicious human remains with friends! :D
+
+Reply Good karma Bad karma+3 votes
+
+slendykiller007 - Aug 5 2013 - 2 comments
+
+lol
+
+Reply Good karma Bad karma+1 vote
+
+Guest - Dec 4 2013 - 794,610 comments
+
+This comment is currently awaiting admin approval, join now to view.
+
+ilikepotatoes - Jul 23 2013 - 15 comments
+
+hope the the untouchable box glitch was fixed
+
+Reply Good karma Bad karma+1 vote
+
+ilikepotatoes - Jul 23 2013 - 15 comments
+
+how do i start a server? i don't kno
+
+Reply Good karma Bad karma+2 votes
+
+ilikepotatoes - Jul 23 2013 - 15 comments
+
+i also want t know my ip adress
+
+Reply Good karma Bad karma-2 votes
+
+billyboob - Jul 23 2013 - 295 comments
+
+Whatsmyip.org
+
+Reply Good karma Bad karma+3 votes
+
+ilikepotatoes - Jul 23 2013 - 15 comments
+
+i mean my server's ip adress
+
+Reply Good karma Bad karma0 votes
+
+Guest - Jul 23 2013 - 794,610 comments
+
+That is your server ip..
+
+Reply Good karma Bad karma+3 votes
+
+DaVince21 - Aug 5 2013 - 31 comments
+
+Any server ever always uses your computer's IP address. You see, an IP address is a number that identifies your system, and software (like a server or a client) then proceeds to use that number.
+
+You might need to set up port forwarding to get your server to connect to others on the internet, however. Check out Portforward.com for help on that.
+
+Reply Good karma Bad karma+1 vote
+
+Author
+
+RuneStorm - Jul 23 2013 - 75 comments
+
+To start a server, open the main menu and go "Host", and choose a map. Other players can then connect to your game by going "Join" and entering you IP address. billyboob pointed out the page you need to go to get you IP address :)
+
+Reply Good karma+5 votes
+
+ilikepotatoes - Jul 23 2013 - 15 comments
+
+thank you :)
+
+Reply Good karma Bad karma+1 vote
+
+DDDDestroyer - Jul 26 2013 - 1 comments
+
+What port is the game using? From my experience every single server I tried to host needed its own personal port forwarded at the router.
+
+Reply Good karma Bad karma+1 vote
+
+Guest - Jul 27 2013 - 794,610 comments
+
+The game's port is 7777 if fail to connect otherwise and need to forward it.
+
+Reply Good karma Bad karma+2 votes
+
+Guest - Nov 13 2024 - 794,610 comments
+
+This comment is currently awaiting admin approval, join now to view.
+
+Guest - Jul 23 2013 - 794,610 comments
+
+I just want to say that RuneStorm are my new favorite indie game developers, well, dunno if you count as "indie" but y'know.
+I've been reading the comments and you actually reply! ;D How nice.
+As soon as I get paid I'm going to buy this game, even if it's in alpha.
+Call it a hunch. ;D
+I can't wait to see what this game turns into. Can I ask a question? :P
+Are you by any chance making more levels for this? It's oddly fun cleaning. ;D
+
+Reply Good karma Bad karma+2 votes
+
+Creator
+
+Captain_Xavious - Jul 24 2013 - 48 comments
+
+Three brothers in the middle of South Africa making a space janitor simulator in ten days? I'd say that's about as "indie" as you can get. :P
+
+Reply Good karma+2 votes
+
+Author
+
+RuneStorm - Jul 24 2013 - 75 comments
+
+Thank you :)
+
+Yes, we plan on a bunch of levels with varying situations and mechanics for the full thing ;)
+
+Reply Good karma+1 vote
+
+muchoo - Jul 23 2013 - 43 comments
+
+I am installing this strange curiosity discovered on youtube.
+Strange idea. Like a movie "Cleaner". But i have to play to know.
+Good work !
+
+Reply Good karma Bad karma+1 vote
+
+muchoo - Jul 24 2013 - 43 comments
+
+Interesting and beautiful. Miss atmospheric music. And WTF the gameplay. Impossible to reverse the object. Always it turns in all directions. It's too quick in movement. I have an headheach... Wait for following version. I stop fo the moment. And for coop ? explain a little ?
+
+Reply Good karma Bad karma+1 vote
+
+Author
+
+RuneStorm - Jul 24 2013 - 75 comments
+
+We still have much to fix, improve and add :) Only been a couple weeks so far ;)
+
+What would you like to know about co-op?
+
+Reply Good karma+1 vote
+
+StuartX - Jul 24 2013 - 1 comments
+
+This is very funny game but I'm missing fully functional Save-Game feature.
+
+Reply Good karma Bad karma+1 vote
+
+muchoo - Jul 30 2013 - 43 comments
+
+Just the way of playing, the objectives. Lol. I think once again to your game. I am laughing. U'r mad like me surely.
+
+Reply Good karma Bad karma+1 vote
+
+Guest - Jul 24 2013 - 794,610 comments
+
+This comment is currently awaiting admin approval, join now to view.
+
+lakymaycry - Jul 24 2013 - 3 comments
+
+Damn, this game is fancy. I like the mechanics. I would love to see this game on steam(i voted for greenlight).And i suggest you to add different mops with unique pros and cons. Keep up the good work :D
+
+Reply Good karma Bad karma+1 vote
+
+Guest - Jul 25 2013 - 794,610 comments
+
+This comment is currently awaiting admin approval, join now to view.
+
+Sumurai - Jul 25 2013 - 1 comments
+
+Я как уполномоченный представитель Soviet Station 13 адабряю игру.
+Продолжайте, разрешаю.
+
+Reply Good karma Bad karma-1 votes
+
+Ravebot - Jul 25 2013 - 97 comments
+
+Can't wait to try it! Normally it's hard to get my friends interested in indies, but "Co-op cleaning" is sure to turns some heads.
+
+Reply Good karma Bad karma+2 votes
+
+Guest - Jul 26 2013 - 794,610 comments
+
+This comment is currently awaiting admin approval, join now to view.
+
+KnuttheBear - Jul 27 2013 - 1 comments
+
+Awesome game!
+
+Reply Good karma Bad karma+1 vote
+
+Guest - Jul 27 2013 - 794,610 comments
+
+This comment is currently awaiting admin approval, join now to view.
+
+Guest - Jul 27 2013 - 794,610 comments
+
+when i press download the game why it's saying not available in any via mirror ?
+
+Reply Good karma Bad karma+1 vote
+
+MRkiller702 - Jul 27 2013 - 1 comments
+
+the same is happening to me! Runestorm! Answer us!
+
+Reply Good karma Bad karma+1 vote
+
+Author
+
+RuneStorm - Aug 2 2013 - 75 comments
+
+I have no idea.. IndieDB having issues perhaps..
+
+Reply Good karma+1 vote
+
+Ghost5231 - Aug 7 2013 - 2 comments
+
+You need to have an account on IndieDB. It solved the issue for me.
+
+Reply Good karma Bad karma+1 vote
+
+MonkeyRaff - Jul 27 2013 - 1 comments
+
+There is never any mirror to download the game..?!?
+
+Reply Good karma Bad karma+1 vote
+
+Great123Mad - Jul 27 2013 - 2 comments
+
+NEED HELP WHEN TRIED INSTALLING IT SAYS NOT INCOMPLETED SUCCESSFULLY PLEASE HELP O_O
+
+Reply Good karma Bad karma+1 vote
+
+Guest - Jul 27 2013 - 794,610 comments
+
+The download link is broken, is there other download link?
+
+Reply Good karma Bad karma0 votes
+
+Author
+
+RuneStorm - Aug 2 2013 - 75 comments
+
+AtomicGamer has it too: Runestorm.com
+
+Reply Good karma+1 vote
+
+Guest - Jul 27 2013 - 794,610 comments
+
+This comment is currently awaiting admin approval, join now to view.
+
+Guest - Jul 27 2013 - 794,610 comments
+
+If someone know the solution* pls help
+
+Reply Good karma Bad karma0 votes
+
+Author
+
+RuneStorm - Aug 2 2013 - 75 comments
+
+Are you connected via LAN? If so, you will have different local addresses, eg: 192.168.0.2, etc
+
+Reply Good karma+2 votes
+
+Author
+
+RuneStorm - Aug 2 2013 - 75 comments
+
+Also, check here: Steamcommunity.com
+
+Reply Good karma+1 vote
+
+Guest - Aug 5 2013 - 794,610 comments
+
+This comment is currently awaiting admin approval, join now to view.
+
+Guest - Jul 27 2013 - 794,610 comments
+
+Really would like to play this game. Any chance of us getting a Mac version?
+
+Reply Good karma Bad karma0 votes
+
+Author
+
+RuneStorm - Aug 2 2013 - 75 comments
+
+We shall see down the line ;)
+
+Reply Good karma+1 vote
+
+« Previous Next »
+1 2
+
+Post a comment
+
+Follow Report Profile
+
+552.9KDownload
+DEMOViscera Cleanup Detail - Alpha v0.1
+66.7K333.89mbDEMOViscera Cleanup Detail - Alpha v0.11
+19.2K338.7mbDEMOViscera Cleanup Detail - Alpha v0.15
+349.5K411.65mbDEMOViscera Cleanup Detail - Alpha v0.13
+18.9K380.7mbDEMOViscera Cleanup Detail - Alpha v0.14
+28.2K383.5mbDEMOViscera Cleanup Detail v1.09 - OSX Demo
+5.3K695.16mbDEMOViscera Cleanup Detail - Alpha v0.12 (with Co-op)
+65.1K375.33mb
+Explore 4 more addons & downloads or add content.
+
+427Follow
+
+##### Icon
+
+##### Platforms
+Windows
+
+##### Developer & Publisher
+RuneStorm
+
+##### Engine
+Unreal Development Kit
+
+##### Contact
+Send Message
+
+##### Homepage
+Runestorm.com
+
+##### Release date
+Released 2015
+
+Purchase
+
+Buy$12.99 $3.89 -70%
+
+BuyView
+
+File
+
+##### Browse
+Files
+
+##### New
+Add file
+
+##### Report
+Report
+
+##### Share
+
+Related Games
+
+Viscera Cleanup Detail Futuristic Sim
+
+Related Engines
+
+Unreal Development Kit Commercial Released 2009
+
+Related Groups
+
+RuneStorm Developer
+
+Tags

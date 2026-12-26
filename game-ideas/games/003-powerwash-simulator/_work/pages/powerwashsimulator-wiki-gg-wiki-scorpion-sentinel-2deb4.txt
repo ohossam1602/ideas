@@ -1,0 +1,204 @@
+ADDRESS: https://powerwashsimulator.wiki.gg/wiki/Scorpion_Sentinel
+READ ON: 2026-12-25
+
+# Scorpion Sentinel - Official PowerWash Simulator Wiki
+
+From PowerWash Simulator Wiki
+
+Jump to navigation Jump to search
+
+Scorpion Sentinel
+
+Thumbnail of the Scorpion Sentinel level.
+
+Job Details
+
+Job Type
+
+Special
+
+Address
+
+Shinra Warehouse
+
+Client
+
+Heidegger
+Heidegger
+
+Job Income
+
+Detail Value
+
+$150.00
+
+Completion
+
+$0.00
+
+Total Price
+
+$150.00
+
+Job Unlock Details
+
+Unlocked At
+
+Hardy-Daytona & Shinra Hauler
+(5 Stars)
+
+Helps to Unlock
+
+Seventh Heaven
+(1 Star)
+
+Mako Energy Exhibit
+(5 Stars)
+
+"Reeve tells me you're quite the shot. Shame those skills are wasted on cleaning up literal filth instead of enemies of the state, but no matter.
+
+As head of Public Security, my job is to keep the city safe, and one of the most effective ways to do that is through the deployment of devastating weaponry. My Scorpion Sentinel can snuff out insurgents before they can even start reaching for their white flag.
+
+But Professor Hojo thinks his test subjects could quell riots better than a heavy weapons platform! To prove just how wrong he is, I proposed a challenge for him: if one of his juiced-up lab rats could even scratch my sentinel, I'd volunteer to be his next test subject!
+
+I have no doubt my machine stood the test against his mewling varmints, but I still need the sentinel washed down. After all, isn't that what his beloved scientific process calls for? Evidence?"
+
+-Heidegger
+
+Scorpion Sentinel is the second Special level in the Midgar Special Pack, a free DLC pack with locations from the Final Fantasy VII Remake. When this job is 20% complete, Seventh Heaven is unlocked. 100% completion of this level is one of the requirements to unlock Mako Energy Exhibit.
+
+## Types of Dirt
+
+Main article: Dirt
+- Battle Damage
+- Bio Residue
+- Grime
+- Mako Residue
+- Mud
+- Rust
+
+## Details
+
+Details
+| Description | Value
+| Abdomen Bolts (2) | $0.50
+| Abdomen Casing | $3.50
+| Abdomen Exhausts (2) | $1.00
+| Abdomen Light | $0.50
+| Abdomen Swivel Joints (2) | $3.00
+| Abdomen Turret | $0.50
+| Back Plate | $1.25
+| Eye Socket | $0.50
+| Eye Frame | $0.50
+| Eye Lens | $0.25
+| Headlights (2) | $0.50
+| Face Plates (3) | $1.50
+| Fan Belts (2) | $1.00
+| Fan Belt Guards (2) | $1.50
+| Field Generator | $1.00
+| Field Generator Hoods (4) | $1.00
+| Field Generator Pipes (2) | $1.00
+| Field Generator Well | $0.50
+| Front Wheel Casing | $1.00
+| Front Wheel Hood | $0.50
+| Front Wheel Mount | $0.75
+| Front Wheel Mount Cover | $0.75
+| Head Casing | $4.50
+| Leg Ball Joints (6) | $6.00
+| Leg Grippers (6) | $18.00
+| Leg Guards (6) | $9.00
+| Leg Hinge Lowers (6) | $6.00
+| Leg Hinge Uppers (6) | $6.00
+| Leg Suspensions (6) | $10.50
+| Leg Wells (2) | $3.00
+| Scanner | $1.25
+| Scanner Antenna | $0.25
+| Scanner Lenses (3) | $0.75
+| Scanner Base | $0.75
+| Shoulders (2) | $2.50
+| Shoulder Connectors (2) | $2.50
+| Mark 98 Cannon Casings (2) | $8.00
+| Claws (6) | $1.50
+| Arm Laser Casings (2) | $1.50
+| Arm Lasers (2) | $0.50
+| Claw Wrists (2) | $0.50
+| Mark 98 Cannons (2) | $5.00
+| Mark 98 Cannon Barrels (2) | $0.50
+| Mark 98 Cannon Barrel Vents (2) | $0.50
+| Mark 98 Cannon Rear Exhausts (2) | $1.50
+| Mark 98 Cannon Side Exhausts (2) | $1.00
+| Mark 99 Arm Launchers (2) | $1.00
+| Mark 99 Arm Launcher Casings (2) | $2.50
+| Shoulder Plates (2) | $1.00
+| Shoulder Wells (2) | $1.50
+| Skid Plates (2) | $2.00
+| Tail Base | $1.50
+| Tail Bellows (8) | $6.00
+| Tail Casings (7) | $8.75
+| Tail Laser | $1.25
+| Tail Laser Base | $2.00
+| Tail Laser Claws (4) | $3.00
+| Underbelly | $2.50
+| Underbelly Bolts (2) | $1.50
+| Wheels (3) | $1.50
+
+## Messages
+
+Messages
+| When starting to clean Heidegger Heidegger; Behold, the Scorpion Sentinel - one of Shinra's greatest achievements in military robotics!; Your identity has already been stored in its database as a 'non-target', so stop worrying about getting shot at and start scrubbing.; You're quite safe - for now.
+| At 1 star Heidegger Heidegger; I know you're eager to know more about the sentinel's myriad capabilities.; Its tail is far deadlier than that of the creature it's modeled after, and its six tapered legs let it get 'straight to the point', if you will.; And for those craven foes who want to shoot the scorpion at a distance, it has Mark 98 Cannons and Mark 99 Launchers!
+| At 2 stars Heidegger Heidegger; But you think we would stop there? Of course not!; We also outfitted it with a close-range EM field and a self-repair functionality. With this bevy of features, it's nigh unstoppable.
+| At 3 stars Heidegger Heidegger; We've received reports of gang activity in the Sector 5 undercity - most likely Don Corneo's lackeys.; I briefly considered deploying the scorpion against them, but realised they are the definition of small fry. It would be a waste of company resources to eliminate them.; A much more fitting target would be those eco-terrorists that go by the name 'Avalanche'.; If they want to poke the bear, they had best be ready to deal with its claws!
+| At 4 stars Heidegger Heidegger; I imagine Reeve fed you some feel-good tripe about his plans for the future, didn't he?; He sees the world through rose-coloured glasses, but what he doesn't realize is those lenses are coated with the blood of our adversaries. After all, our company began as a weapons manufacturer for a reason...
+| At 5 stars Heidegger Heidegger; Hahaha! As I suspected, not even a fleck of paint out of place! I couldn't ask for a better condition in which to present this to Hojo. Perhaps that smug hack needs to spend more time ensuring his specimens' combat capabilities and less turning them into macabre monstrosities. Either way, I shall relish the look on his face when I break the news.
+
+## Equipment
+
+Equipment
+| Power Washer | Prime Vista PRO
+| Extensions | Short Extension, Long Extension, Extra Long Extension
+| Nozzles and Cleaning Liquids | Soap Nozzle, Turbo Nozzle, Triple Tip Nozzle Metal Cleaner 3L, Multi-Purpose Cleaner 1L
+| Access | Step Stool x1, Ladder x1, Scaffolding x1
+
+## Trivia
+- There are no gnomes in this level.
+- Both of the Scorpion Sentinel's Arms can be raised and lowered with the equipment/object interaction key (default: F on keyboard; D-Pad Down on controller).
+- The Scorpion Sentinel's Eye, Scanner, and Tail Laser Claws are constantly moving, since the machine is turned on.
+- The Scorpion Sentinel is a boss fought by Cloud Strife and Barret Wallace during Chapter 1 of the Final Fantasy VII Remake. The boss fight can be viewed here.
+- The Shinra Warehouse is in the Sector 7-6 Annex, a location visited during Chapter 4. Multiple battles in the Warehouse can be viewed here.
+
+## Gallery
+
+Fully cleaned Scorpion Sentinel.
+
+## History
+- Midgar Special Pack: Level added as part of DLC pack.
+| Final Fantasy VII Locations
+| Midgar | Hardy-Daytona & Shinra Hauler • Scorpion Sentinel • Seventh Heaven • Mako Energy Exhibit • Airbuster
+| Career, Bonus, and Special Jobs
+| Locations
+| Neighbourhood | Clean The Back Garden • Clean The Bungalow • Clean The Detached House
+| Recreation Ground | Clean The Playground • Clean The Skatepark • Clean The Carousel • Clean The Helter Skelter • Clean The Ferris Wheel • Clean The Fortune Teller's Wagon
+| National Park | Clean The Shoe House • Clean The Forest Cottage • Clean The Tree House
+| Town | Clean The Fire Station • Clean The Washroom • Clean The Subway Platform
+| Desert | Clean The Ancient Statue • Clean The Ancient Monument
+| Other | Clean The Mayor's Mansion (Jefferson Avenue) • Clean The Temple (Countryside) • Clean The Lost City Palace (Pacific Ocean)
+| Vehicles
+| Home Garage | Clean The Van • Clean The Dirt Bike • Clean The Golf Cart • Clean The Motorbike and Sidecar • Clean The SUV • Clean The Penny Farthing • Clean The Drill
+| Neighbourhood | Clean The Vintage Car • Clean Grandpa Miller's Car • Clean The Recreation Vehicle
+| Town | Clean The Fire Truck • Clean The Fire Helicopter
+| Airport | Clean The Private Jet • Clean The Monster Truck • Clean The Stunt Plane
+| Other | Clean The Frolic Boat (Jefferson Avenue) • Clean The Fishing Boat (Marina) • Clean The Recreational Vehicle (Again) (Desert)
+| Bonus Jobs
+| Odd Jobs | Clean The Mars Rover • Clean The Gnome Fountain • Clean The Mini Golf Course • Clean The Steam Locomotive
+
+Retrieved from "https://powerwashsimulator.wiki.gg/wiki/Scorpion_Sentinel?oldid=5205"
+
+Categories:
+- Levels
+- Maps
+- Specials
+- Midgar DLC Content
+
+Hidden category:
+- Pages with DRUID infoboxes

@@ -1,0 +1,28 @@
+ADDRESS: https://steamspy.com/api.php?request=appdetails&appid=502420
+READ ON: 2026-12-25
+
+{
+ "appid": 502420,
+ "name": "Firefighters - The Simulation",
+ "developer": "VIS-Games",
+ "publisher": "United Independent Entertainment",
+ "score_rank": 32,
+ "positive": 33,
+ "negative": 42,
+ "userscore": 44,
+ "owners": "0 .. 20,000",
+ "average_forever": 125,
+ "average_2weeks": 0,
+ "median_forever": 125,
+ "median_2weeks": 0,
+ "price": "799",
+ "initialprice": "799",
+ "discount": "0",
+ "ccu": 0,
+ "languages": "English, French, German, Spanish - Spain, Polish",
+ "genre": "Action, Simulation",
+ "tags": {
+  "Simulation": 27,
+  "Action": 25
+ }
+}

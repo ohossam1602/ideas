@@ -1,0 +1,161 @@
+ADDRESS: https://store.steampowered.com/api/storesearch/?term=the+cleaner&l=english&cc=US
+READ ON: 2026-12-25
+
+{
+ "total": 10,
+ "items": [
+  {
+   "type": "app",
+   "name": "The Cleaner",
+   "id": 2243040,
+   "price": {
+    "currency": "USD",
+    "initial": 99,
+    "final": 99
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2243040/capsule_231x87.jpg?t=1685616959",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "The Cleaner",
+   "id": 1389020,
+   "price": {
+    "currency": "USD",
+    "initial": 999,
+    "final": 999
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1389020/capsule_231x87.jpg?t=1653578043",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "The Cleaner",
+   "id": 5806080,
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5806080/7709884bf3546fb211a2a1b685999d8e91abd37e/capsule_231x87.jpg?t=1797899423",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "The Cleaner",
+   "id": 4443000,
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4443000/d691b2287664d237825162e0a1e360da8867f331/capsule_231x87.jpg?t=1792329873",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": true
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  },
+  {
+   "type": "app",
+   "name": "The Cleaner",
+   "id": 5817760,
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5817760/6a9eb608d3cdcce7e3fb62b0e8321f48d29aeb3c/capsule_231x87.jpg?t=1797600473",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "The Cleaner: Prologue",
+   "id": 4443460,
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4443460/d691b2287664d237825162e0a1e360da8867f331/capsule_231x87.jpg?t=1792331608",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": true
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  },
+  {
+   "type": "app",
+   "name": "(BURIED TAPES) The Cleaner",
+   "id": 3949740,
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3949740/c10104d90583c697ac64a0266e1805c9cb712a5e/capsule_231x87.jpg?t=1761225028",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "The Cleaner's Contract",
+   "id": 4646080,
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4646080/af28c692463b74b68bf2e2ae6c04590c25c8fb3b/capsule_231x87.jpg?t=1788981573",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  },
+  {
+   "type": "app",
+   "name": "The Night Cleaner",
+   "id": 4226350,
+   "price": {
+    "currency": "USD",
+    "initial": 299,
+    "final": 209
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4226350/4f7dfc0bbce576cdea16ee45dfb884e1ba855aaf/capsule_231x87.jpg?t=1771140617",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Slime: The Cleaner",
+   "id": 3159310,
+   "price": {
+    "currency": "USD",
+    "initial": 399,
+    "final": 399
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3159310/5e9662ae67c8914da84236dc437c027aea153eee/capsule_231x87.jpg?t=1742758453",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  }
+ ]
+}

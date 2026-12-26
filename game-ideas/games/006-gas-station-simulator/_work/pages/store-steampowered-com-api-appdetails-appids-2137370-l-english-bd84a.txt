@@ -1,0 +1,231 @@
+ADDRESS: https://store.steampowered.com/api/appdetails?appids=2137370&l=english
+READ ON: 2026-12-25
+
+{
+ "2137370": {
+  "success": true,
+  "data": {
+   "type": "dlc",
+   "name": "Gas Station Simulator - Airstrip DLC",
+   "steam_appid": 2137370,
+   "required_age": 0,
+   "is_free": false,
+   "detailed_description": "<h1>DLC</h1><p></p><br><h1>About the Game</h1><br><br>The Airstrip is a DLC for Gas Station Simulator. It is more story-driven than what we did in the past and it allows you build a small airstrip close to your gas station.<h2 class=\"bb_tag\" >Meet Joe</h2>Joe is an old pilot flying an old single engine plane. He is a bit strange and one day approaches you to help him with his endeavours. For that he needs a place to land in the middle of nowhere to make a stop halfway to his destination. In return he is willing to cut you in on his deals.<h2 class=\"bb_tag\" >The Airstrip</h2>You have plenty of space and as it turned out, there used to be an old military landing strip during WWII close to your gas station. Should be that hard to make it work again, right? <br>You might even go a step further, order some aviation fuel and some parts for planes. A windsock wouldn’t probably hurt and some lights might turn out to be useful, since you will on occasion also need to help him land. Let’s see how things develop and what Joe is up to…<h2 class=\"bb_tag\" >The Plane</h2>Joe’s plane is like its pilot: old. It’s also simple. The most advanced technology on this thing is the LED reading light Joe uses to find his way on the chart. How hard can it be to fix some simple things on a small plane? It isn’t a Boing or an Airbus, right? And it’s not like you are doing it for free.<h2 class=\"bb_tag\" >The Gameplay</h2>The Airstrip DLC bring new game mechanics and content to Gas Station Simulator based on events. Unlike the content we introduced in the past, it does not require your constant attention, it is more something to happen every now and then. But when it happens, it will need your full attention and you won’t be able to dump the workload onto an employee.",
+   "about_the_game": "<br><br>The Airstrip is a DLC for Gas Station Simulator. It is more story-driven than what we did in the past and it allows you build a small airstrip close to your gas station.<h2 class=\"bb_tag\" >Meet Joe</h2>Joe is an old pilot flying an old single engine plane. He is a bit strange and one day approaches you to help him with his endeavours. For that he needs a place to land in the middle of nowhere to make a stop halfway to his destination. In return he is willing to cut you in on his deals.<h2 class=\"bb_tag\" >The Airstrip</h2>You have plenty of space and as it turned out, there used to be an old military landing strip during WWII close to your gas station. Should be that hard to make it work again, right? <br>You might even go a step further, order some aviation fuel and some parts for planes. A windsock wouldn’t probably hurt and some lights might turn out to be useful, since you will on occasion also need to help him land. Let’s see how things develop and what Joe is up to…<h2 class=\"bb_tag\" >The Plane</h2>Joe’s plane is like its pilot: old. It’s also simple. The most advanced technology on this thing is the LED reading light Joe uses to find his way on the chart. How hard can it be to fix some simple things on a small plane? It isn’t a Boing or an Airbus, right? And it’s not like you are doing it for free.<h2 class=\"bb_tag\" >The Gameplay</h2>The Airstrip DLC bring new game mechanics and content to Gas Station Simulator based on events. Unlike the content we introduced in the past, it does not require your constant attention, it is more something to happen every now and then. But when it happens, it will need your full attention and you won’t be able to dump the workload onto an employee.",
+   "short_description": "Cars are nice, but maybe airplanes are nicer? Build a small airstrip at your gas station and help Joe with his air routes in this DLC.",
+   "fullgame": {
+    "appid": "1149620",
+    "name": "Gas Station Simulator"
+   },
+   "supported_languages": "English<strong>*</strong>, French, German, Spanish - Spain, Polish, Russian, Simplified Chinese, Turkish, Portuguese - Brazil, Ukrainian, Italian, Portuguese - Portugal, Korean, Japanese<br><strong>*</strong>languages with full audio support",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2137370/header.jpg?t=1766105382",
+   "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2137370/capsule_231x87.jpg?t=1766105382",
+   "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2137370/capsule_184x69.jpg?t=1766105382",
+   "website": null,
+   "pc_requirements": {
+    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system<br></li><li><strong>OS:</strong> Windows 10 64-bit<br></li><li><strong>Processor:</strong> Intel Core i3 3.0 GHz or Ryzen 3xxx<br></li><li><strong>Memory:</strong> 8 GB RAM<br></li><li><strong>Graphics:</strong> Nvidia GeForce GTX 960 4GB VRAM<br></li><li><strong>DirectX:</strong> Version 11<br></li><li><strong>Storage:</strong> 5 GB available space</li></ul>",
+    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system<br></li><li><strong>OS:</strong> Windows 11 64-bit<br></li><li><strong>Processor:</strong> Intel Core i5 (recent generation)<br></li><li><strong>Memory:</strong> 16 GB RAM<br></li><li><strong>Graphics:</strong> Nvidia GeForce GTX 1070 6GB VRAM<br></li><li><strong>DirectX:</strong> Version 11<br></li><li><strong>Storage:</strong> 5 GB available space</li></ul>"
+   },
+   "mac_requirements": {
+    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li><strong>OS:</strong> macOS Big Sur (11.6.8)<br></li><li><strong>Processor:</strong> Any M1 or Intel Macs 2016 or newer<br></li><li><strong>Memory:</strong> 8 GB RAM<br></li><li><strong>Graphics:</strong> M1 or for Intel Macs: Mac mini 2018, MacBook Air 2017, MacBook Pro 13” 2016. HD Graphics 6000 or UHD 630 is the minimum requirement for 720p at low settings. Higher resolutions and/or better visual quality on Intel-Macs require a Mac with dedicated GPU.<br></li><li><strong>Storage:</strong> 10 GB available space</li></ul>",
+    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li><strong>OS:</strong> macOS Monterey<br></li><li><strong>Processor:</strong> M1Pro<br></li><li><strong>Memory:</strong> 16 GB RAM<br></li><li><strong>Graphics:</strong> Any recent Mac with dedicated GPU with 4GB video RAM or more, i.e. iMac 2015 M395X, iMac 2019 with Vega48 or similar.<br></li><li><strong>Storage:</strong> 10 GB available space</li></ul>"
+   },
+   "linux_requirements": {
+    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"></ul>",
+    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"></ul>"
+   },
+   "developers": [
+    "DRAGO entertainment"
+   ],
+   "publishers": [
+    "DRAGO entertainment",
+    "HeartBeat Games",
+    "Shochiku"
+   ],
+   "price_overview": {
+    "currency": "USD",
+    "initial": 230,
+    "final": 138,
+    "discount_percent": 40,
+    "initial_formatted": "$2.30",
+    "final_formatted": "$1.38 USD"
+   },
+   "packages": [
+    764515
+   ],
+   "package_groups": [
+    {
+     "name": "default",
+     "title": "Buy Gas Station Simulator - Airstrip DLC",
+     "description": "",
+     "selection_text": "Select a purchase option",
+     "save_text": "",
+     "display_type": 0,
+     "is_recurring_subscription": "false",
+     "subs": [
+      {
+       "packageid": 764515,
+       "percent_savings_text": "-40% ",
+       "percent_savings": 0,
+       "option_text": "Gas Station Simulator - Airstrip DLC - <span class=\"discount_original_price\">$2.30</span> $1.38 USD",
+       "option_description": "",
+       "can_get_free_license": "0",
+       "is_free_license": false,
+       "price_in_cents_with_discount": 138
+      }
+     ]
+    }
+   ],
+   "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": false
+   },
+   "categories": [
+    {
+     "id": 2,
+     "description": "Single-player"
+    },
+    {
+     "id": 21,
+     "description": "Downloadable Content"
+    },
+    {
+     "id": 22,
+     "description": "Steam Achievements"
+    },
+    {
+     "id": 18,
+     "description": "Partial Controller Support"
+    },
+    {
+     "id": 23,
+     "description": "Steam Cloud"
+    },
+    {
+     "id": 62,
+     "description": "Family Sharing"
+    }
+   ],
+   "genres": [
+    {
+     "id": "23",
+     "description": "Indie"
+    },
+    {
+     "id": "28",
+     "description": "Simulation"
+    }
+   ],
+   "screenshots": [
+    {
+     "id": 0,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2137370/ss_07ba0442c571964d7a174bee85656d6c72ae5bff.600x338.jpg?t=1766105382",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2137370/ss_07ba0442c571964d7a174bee85656d6c72ae5bff.1920x1080.jpg?t=1766105382"
+    },
+    {
+     "id": 1,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2137370/ss_1b5921dce511671b9a169405f4d786520293c242.600x338.jpg?t=1766105382",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2137370/ss_1b5921dce511671b9a169405f4d786520293c242.1920x1080.jpg?t=1766105382"
+    },
+    {
+     "id": 2,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2137370/ss_723dcd1bd927ad191c953340501de9716d7aa091.600x338.jpg?t=1766105382",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2137370/ss_723dcd1bd927ad191c953340501de9716d7aa091.1920x1080.jpg?t=1766105382"
+    },
+    {
+     "id": 3,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2137370/ss_e57608a9620d75b57fae1f00094d03a8ff8453d6.600x338.jpg?t=1766105382",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2137370/ss_e57608a9620d75b57fae1f00094d03a8ff8453d6.1920x1080.jpg?t=1766105382"
+    },
+    {
+     "id": 4,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2137370/ss_b67fe4d2730dee40e28a01bd38f50042177c19da.600x338.jpg?t=1766105382",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2137370/ss_b67fe4d2730dee40e28a01bd38f50042177c19da.1920x1080.jpg?t=1766105382"
+    },
+    {
+     "id": 5,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2137370/ss_1705af3cd3318960d721b8a10682ce2ce6a408c1.600x338.jpg?t=1766105382",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2137370/ss_1705af3cd3318960d721b8a10682ce2ce6a408c1.1920x1080.jpg?t=1766105382"
+    },
+    {
+     "id": 6,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2137370/ss_415c23b0c149810d1e7f25fa31614471e0af00ba.600x338.jpg?t=1766105382",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2137370/ss_415c23b0c149810d1e7f25fa31614471e0af00ba.1920x1080.jpg?t=1766105382"
+    },
+    {
+     "id": 7,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2137370/ss_333a9d04ec052027787a748eb2bb11f08481299a.600x338.jpg?t=1766105382",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2137370/ss_333a9d04ec052027787a748eb2bb11f08481299a.1920x1080.jpg?t=1766105382"
+    },
+    {
+     "id": 8,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2137370/ss_1c69291858fca846f4b9574b4f0e51cb2549fef6.600x338.jpg?t=1766105382",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2137370/ss_1c69291858fca846f4b9574b4f0e51cb2549fef6.1920x1080.jpg?t=1766105382"
+    }
+   ],
+   "movies": [
+    {
+     "id": 256943280,
+     "name": "Gas Station Simulator - Airstrip DLC - Launch Trailer",
+     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256943280/movie.293x165.jpg?t=1682520693",
+     "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/2137370/561609/8c161fadab4903af4547d31e0ab8d62ed95c6587/1750837119/dash_av1.mpd?t=1682520693",
+     "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/2137370/561609/8c161fadab4903af4547d31e0ab8d62ed95c6587/1750837119/dash_h264.mpd?t=1682520693",
+     "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/2137370/561609/8c161fadab4903af4547d31e0ab8d62ed95c6587/1750837119/hls_264_master.m3u8?t=1682520693",
+     "highlight": true
+    },
+    {
+     "id": 256942075,
+     "name": "Gas Station Simulator – Airstrip DLC – Gameplay Trailer",
+     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256942075/movie.293x165.jpg?t=1681923306",
+     "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/2137370/559430/7df7a9a9872db8ebdf8e785f8b863907473e5f64/1750747475/dash_av1.mpd?t=1681923306",
+     "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/2137370/559430/7df7a9a9872db8ebdf8e785f8b863907473e5f64/1750747475/dash_h264.mpd?t=1681923306",
+     "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/2137370/559430/7df7a9a9872db8ebdf8e785f8b863907473e5f64/1750747475/hls_264_master.m3u8?t=1681923306",
+     "highlight": true
+    },
+    {
+     "id": 256939428,
+     "name": "Gas Station Simulator - Airstrip DLC Teaser",
+     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256939428/movie.293x165.jpg?t=1680614503",
+     "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/2137370/554885/a1f7950ac3708573a74c47957d5c58d00865c8aa/1750747469/dash_av1.mpd?t=1680614503",
+     "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/2137370/554885/a1f7950ac3708573a74c47957d5c58d00865c8aa/1750747469/dash_h264.mpd?t=1680614503",
+     "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/2137370/554885/a1f7950ac3708573a74c47957d5c58d00865c8aa/1750747469/hls_264_master.m3u8?t=1680614503",
+     "highlight": true
+    }
+   ],
+   "recommendations": {
+    "total": 199
+   },
+   "release_date": {
+    "coming_soon": false,
+    "date": "26 Apr, 2023"
+   },
+   "support_info": {
+    "url": "",
+    "email": "support@drago-entertainment.com"
+   },
+   "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/2137370?t=1766105382",
+   "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2137370/page_bg_raw.jpg?t=1766105382",
+   "content_descriptors": {
+    "ids": [],
+    "notes": null
+   },
+   "ratings": {
+    "dejus": {
+     "rating": "12",
+     "descriptors": "Drogas lícitas\r\nViolência",
+     "use_age_gate": "true",
+     "required_age": "12"
+    },
+    "steam_germany": {
+     "rating_generated": "1",
+     "rating": "0",
+     "required_age": "0",
+     "banned": "0",
+     "use_age_gate": "0",
+     "descriptors": ""
+    }
+   }
+  }
+ }
+}

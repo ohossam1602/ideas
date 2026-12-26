@@ -1,0 +1,71 @@
+ADDRESS: https://store.steampowered.com/events/ajaxgetpartnereventspageable/?clan_accountid=0&appid=1149620&offset=108&count=1&l=english
+READ ON: 2026-12-25
+
+{
+ "events": [
+  {
+   "gid": "515199938040168735",
+   "clan_steamid": "103582791465284088",
+   "event_name": "Restocking Shelves Update is Available Now 🔥",
+   "event_type": 28,
+   "appid": 1149620,
+   "server_address": null,
+   "server_password": null,
+   "rtime32_start_time": 1737651600,
+   "rtime32_end_time": 1737673200,
+   "comment_count": 0,
+   "creator_steamid": "0",
+   "last_update_steamid": "0",
+   "event_notes": "see announcement body",
+   "jsondata": "{\"localized_subtitle\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_summary\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_title_image\":[\"cca349560f3cb2f9507f56e6c165e716caf66eca.jpg\",\"022f14ed11eb2af5d11f0a3097d319ea7558461b.jpg\",\"3650bda55883ef5c0fc76840d30b91157ed3c959.jpg\",null,null,\"2ac7fd55cebc95b51ce8f9f9e2b8385b8bb3f8bb.jpg\",null,null,\"080e60c40923a15ce1aa87a6b8a6bac46010f314.jpg\",null,null,null,\"fa89b6519c7b148c4059512dfe77ec0919676d30.jpg\",null,null,null,null,null,null,null,null,\"8ced898f93fe3f48ac6947031800585350110662.jpg\",null,null,null,null,\"51205512f93a6aea000407866d1a597967c80348.jpg\",null,null,null,null],\"localized_capsule_image\":[\"019089ca6cf631a8366d5e94444f6b97459c5410.jpg\",\"949e35f87fa9967fff1be5bf0aa98a7df32776a5.jpg\",\"1d5f1402b78d3eec868188d50dea2fb8d5e0e5e5.jpg\",null,null,\"58e21af3f10ac1cd532638a14f8fb947e5227161.jpg\",null,null,\"961cf9b6de4f7c0fcf96d43ec0bf5c41deb6dade.jpg\",null,null,null,\"a5daeca591f95f46590b2e5751f4c8a4419f9711.jpg\",null,null,null,null,null,null,null,null,\"d254dfb2ad122e1445424e6bf485c3c2a52f9c99.jpg\",null,null,null,null,\"4e26b61f5a9c276877ca037977b831c8420bae36.jpg\",null,null,null,null],\"bSaleEnabled\":false,\"sale_show_creator\":false,\"sale_sections\":[],\"sale_browsemore_text\":\"\",\"sale_browsemore_url\":\"\",\"sale_browsemore_color\":\"\",\"sale_browsemore_bgcolor\":\"\",\"localized_sale_header\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_overlay\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_product_banner\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_product_mobile_banner\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_logo\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"sale_font\":\"\",\"sale_background_color\":\"\",\"sale_header_offset\":530,\"referenced_appids\":[],\"bBroadcastEnabled\":false,\"broadcastChatSetting\":\"hide\",\"default_broadcast_title\":\"#Broadcast_default_title_dev\",\"localized_broadcast_title\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_broadcast_left_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_broadcast_right_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"broadcast_whitelist\":[],\"bScheduleEnabled\":false,\"scheduleEntries\":[],\"automatically_push_updated_source\":false,\"library_spotlight\":true}",
+   "announcement_body": {
+    "gid": "515199938040168736",
+    "clanid": "35762680",
+    "posterid": "0",
+    "headline": "Restocking Shelves Update is Available Now 🔥",
+    "posttime": 1737651631,
+    "updatetime": 1737721707,
+    "body": "[img]{STEAM_CLAN_IMAGE}/35762680/019089ca6cf631a8366d5e94444f6b97459c5410.jpg[/img]\n\n[h1]Hey, Gas Jockeys! ⛽ [/h1]\n\nI’m more than thrilled to announce that the Restocking Shelves Update is finally available for you to download. Make sure to update the game and while you wait, let’s dive right into what’s in store for you this time around 🤩\n\nYeap, you hear that right! From now on, your employees will finally have the possibility to restock those empty shelves and do the tedious work for you. Of course it’s totally up to you – you can still do it by yourself, but if you feel like you need some well-deserved rest, you can freely assign this task to one of your employees. If you want to see how it looks in the game, make sure to head over to our previous announcement \n\nOh… And along with the update, our team has managed to fix some of the issues you’ve reported previously. Check the full patch notes below and let us know in the comments down below what you think 👇\n\n[h2]Changes🔄[/h2]\n\n[list]\n[*] Automatic Restocking: now you can use your Employees to restock your Shelves. You can pick between automatic restocking and custom set up which allows you to control which products are restocked and when. We also reworked the mechanic of picking up shelves. \n[*] Challenges Rework: Challenges have been balanced in the Base Game and Tidal Wave. In TW, they contribute to reducing the volcano’s anger. For the ones already present in the Base Game, We’ve added two new challenges related to refueling boats. \n[*] In the Base Game, challenges have been modified based on the popularity level – up to level 8, challenges require fewer customers to be served and offer smaller rewards in terms of popularity points. After level 8, challenges require serving more customers but grant more popularity points.\n[*] Show/Hide HUD: we added another Display Option that allows the player to hide HUD.\n[/list]\n\n[h2]Bugfixes⚒️[/h2]\n[h3]Base game⛽[/h3]\n[list]\n[*] Fixed a bug where 12 PM was displayed as 12 AM\n[*] Fixed a bug that allowed player to place cigarettes shelves twice on the same slot after loading the game\n[*] Fixed a FPS drop when Party Bus arrives at the Station\n[*] Fixed a bug that required player to click on screen first in order to be able to skip cutscene\n[*] Fixed a visual bug with wrong material on Fuel Delivery outflow that made it too dark\n[*] Fixed a bug that caused blocking a fixed car on the Workshop lift after Save/Load\n[*] Fixed a bug that showed picklocking challenge during the last cinematic\n[*] Fixed a bug that caused a player to be stuck in sewers\n[*] Fixed a bug that caused a player to coles Shelve UI with pressing any button\n[*] Fixed a bug that caused Tobacco products to be hard to target on Shelves\n[*] Fixed a landscape hole near the Workshop\n[*] Fixed a visual bug that prevented some parts of the Workshop from loading properly on Notebook graphic setting\n[*] Fixed a bug that prevented player from opening Tool menu pressing Tab\n[*] Fixed a bug that stopped music when player entered Rudy\n[*] Fixed a bug that caused incorrect display of Management Tab in 3440x1440 resolution\n[*] Fixed a bug that caused Party Bus customers to be blocked by Police Car waiting for Fuel\n[*] Fixed a bug that caused both levels of Christmas decorations to be displayed incorrectly\n[*] Fixed missing localization for Hammer tool and new Cash Register\n[*] Fixed a bug that caused display of wrong Cash Register model after Save/Load\n[*] Fixed a bug with incorrect font for Party Time Timer in Polish version of the game\n[*] Fixed a bug that caused employees to get stuck in car wash ruins\n[*] Fixed a bug that caused a game to crash when player went back to washing car after popularity cutscene\n[*] Fixed a various problems with spawning Employees \n[/list]\n\n\n[h3]Tidal Wave🏝️[/h3]\n[list]\n[*] Fixed a bug that allowed player to set up multiple queues to the Cash Register\n[*] Fixed a bug that caused music to stop when using PC management tab\n[*] Fixed a visual bug with missing lighting at the entrance of the Level 8 Gas Station\n[*] Fixed a bug that caused a Workshop lights to get turned off i player exited the Workshop holding Shift\n[*] Replaced a wrong picture for Lvl 1 Car Wash in Upgrade Tree\n[*] Removed redundant stone that appeared only on High Graphic setting\n[/list] \n\n\n[h3]Airstrip✈️[/h3]\n[list]\n[*] Fixed bug with Joe’s crash site spawning above the map.\n[*] Fixed a visual bug with incorrect placement of the hats on the hanger\n[*] Fixed a visual bug with disappearing smoke from Joe’s plane\n[*] Fixed a bug that significantly reduced chances for success after a failed trade\n[*] Fixed a bug that started Sandstorms before the first trade\n[*] Fixed a bug that caused Joe to have incorrect position on bench after Save/Load\n[*] Fixed a visual bug that caused Joe’s plane to smoke even after towing it to hangar\n[*] \n[/list]\n\n[h3]Junkyard⚙️[/h3]\n[list]\n[*] Fixed a bug that changed quest to Junkyard questline after loading the game\n[*] Fixed a bug that showed Car Wreck UI during the cutscenes\n[*] Fixed incorrect description in Square Lvl 4 Upgrade\n[*] Fixed a bug that caused to show incorrect “Money Lost” value after a failed delivery\n[*] Removed redundant Projectors tutorial\n[/list]\n\n[h2]Stay up-to-date 📰[/h2]\n\nWe hope this update enhances your Gas Station Simulator experience and helps you keep those shelves looking spick and span. As always, thank you for your continued support, and be sure to let us know your thoughts. Until the next devlog! \n\n[i]~Sewek[/i]\n\n[i]P.S Our friends over Garage Monkeys wanted us to share that Car Dealer Simulator: Prologue just had its release. The free introduction to the base game allows you to get your hands-on the core mechanics of the game, so if you’re looking for something to pass the time over the weekend, feel free to check it out. [/i]\n\nhttps://store.steampowered.com/app/3115010/Car_Dealer_Simulator_Prologue__Early_Days/",
+    "commentcount": 40,
+    "tags": [
+     "mod_reviewed",
+     "ModAct_1294976491_1737651911_0",
+     "ModAct_487486347_1737702731_4",
+     "ModAct_1428110219_1737732049_4"
+    ],
+    "language": 0,
+    "hidden": 0,
+    "forum_topic_id": "603020257754372311",
+    "event_gid": "515199938040168735",
+    "voteupcount": 711,
+    "votedowncount": 18,
+    "ban_check_result": 0,
+    "banned": 0
+   },
+   "published": 1,
+   "hidden": 0,
+   "rtime32_visibility_start": 1737651600,
+   "rtime32_visibility_end": 0,
+   "broadcaster_accountid": 0,
+   "follower_count": 0,
+   "ignore_count": 0,
+   "forum_topic_id": "603020257754372311",
+   "rtime32_last_modified": 1776794431,
+   "news_post_gid": "0",
+   "rtime_mod_reviewed": 1737732049,
+   "featured_app_tagid": 0,
+   "referenced_appids": [],
+   "build_id": 0,
+   "build_branch": "",
+   "unlisted": 0,
+   "rtime_created": 0,
+   "votes_up": 711,
+   "votes_down": 18,
+   "comment_type": "ForumTopic",
+   "gidfeature": "1628537372818270260",
+   "gidfeature2": "603020257754372311",
+   "clan_steamid_original": "103582791465284088"
+  }
+ ],
+ "success": 1
+}

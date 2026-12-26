@@ -1,0 +1,199 @@
+ADDRESS: https://store.steampowered.com/api/appdetails?appids=1416670&cc=us&l=english
+READ ON: 2026-12-25
+
+{
+ "1416670": {
+  "success": true,
+  "data": {
+   "type": "dlc",
+   "name": "PC Building Simulator - AORUS Workshop",
+   "steam_appid": 1416670,
+   "required_age": 0,
+   "is_free": false,
+   "detailed_description": "Grab your lab coat and clipboard: this is your chance to build PCs in the top secret PC and robotic development facility of the renowned AORUS gaming brand!<br><br><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1416670/extras/fc19ac9a932ffbaf0633d8de14c7aa41.avif?t=1607706804\" width=525 height=124 /></span><br><br>This futuristic underground lab workshop is packed with visual flavour from the AORUS team, including a customisable version of their famous AORUS Robot.<br><br>Once purchased, you can use this workshop in both Career and Free Build modes of the game, and switch between available workshops whenever you feel like a change of scenery.<h2 class=\"bb_tag\" >Features:</h2><ul class=\"bb_ul\"><li>Brand new AORUS themed design and aesthetic<br></li><li>New workshop layout<br></li><li>Customisable AORUS Robot!</li></ul><br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1416670/extras/9e3bc3671fd6b035e0631ff385d5600b.poster.avif?t=1607706804\" width=534 height=300 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1416670/extras/9e3bc3671fd6b035e0631ff385d5600b.webm?t=1607706804\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1416670/extras/9e3bc3671fd6b035e0631ff385d5600b.mp4?t=1607706804\" type=\"video/mp4\"></video></span><h2 class=\"bb_tag\" >Screenshots:</h2><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1416670/extras/7419e4f9c8bcc4f54a6af71c8199ee72.avif?t=1607706804\" width=608 height=342 /></span><br><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1416670/extras/506d8a0de9225c9dcbeec8a215820e09.avif?t=1607706804\" width=608 height=342 /></span><br><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1416670/extras/d7fb531470c26a55c60592d33950c9b7.avif?t=1607706804\" width=608 height=342 /></span><br><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1416670/extras/c307027b4d3cb8c3af1ce0e874fb069b.avif?t=1607706804\" width=608 height=342 /></span><br><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1416670/extras/e0bcf6aa11b6004db9dad886a5c835cf.avif?t=1607706804\" width=608 height=342 /></span>",
+   "about_the_game": "Grab your lab coat and clipboard: this is your chance to build PCs in the top secret PC and robotic development facility of the renowned AORUS gaming brand!<br><br><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1416670/extras/fc19ac9a932ffbaf0633d8de14c7aa41.avif?t=1607706804\" width=525 height=124 /></span><br><br>This futuristic underground lab workshop is packed with visual flavour from the AORUS team, including a customisable version of their famous AORUS Robot.<br><br>Once purchased, you can use this workshop in both Career and Free Build modes of the game, and switch between available workshops whenever you feel like a change of scenery.<h2 class=\"bb_tag\" >Features:</h2><ul class=\"bb_ul\"><li>Brand new AORUS themed design and aesthetic<br></li><li>New workshop layout<br></li><li>Customisable AORUS Robot!</li></ul><br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1416670/extras/9e3bc3671fd6b035e0631ff385d5600b.poster.avif?t=1607706804\" width=534 height=300 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1416670/extras/9e3bc3671fd6b035e0631ff385d5600b.webm?t=1607706804\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1416670/extras/9e3bc3671fd6b035e0631ff385d5600b.mp4?t=1607706804\" type=\"video/mp4\"></video></span><h2 class=\"bb_tag\" >Screenshots:</h2><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1416670/extras/7419e4f9c8bcc4f54a6af71c8199ee72.avif?t=1607706804\" width=608 height=342 /></span><br><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1416670/extras/506d8a0de9225c9dcbeec8a215820e09.avif?t=1607706804\" width=608 height=342 /></span><br><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1416670/extras/d7fb531470c26a55c60592d33950c9b7.avif?t=1607706804\" width=608 height=342 /></span><br><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1416670/extras/c307027b4d3cb8c3af1ce0e874fb069b.avif?t=1607706804\" width=608 height=342 /></span><br><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1416670/extras/e0bcf6aa11b6004db9dad886a5c835cf.avif?t=1607706804\" width=608 height=342 /></span>",
+   "short_description": "This is your chance to build PCs in the top secret PC and robotic development facility of the renowned AORUS gaming brand!",
+   "fullgame": {
+    "appid": "621060",
+    "name": "PC Building Simulator"
+   },
+   "supported_languages": "English, French, German, Japanese, Portuguese - Brazil, Russian, Simplified Chinese, Spanish - Spain, Korean, Polish",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1416670/header.jpg?t=1607706804",
+   "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1416670/capsule_231x87.jpg?t=1607706804",
+   "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1416670/capsule_184x69.jpg?t=1607706804",
+   "website": "http://www.pcbuildingsim.com/",
+   "pc_requirements": {
+    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system<br></li><li><strong>OS *:</strong> Windows 7 or higher<br></li><li><strong>Processor:</strong> Intel Core i5-2500K or AMD Athlon X4 740 (or equivalent)<br></li><li><strong>Graphics:</strong> GeForce GTX 660 (2048 MB) or Radeon R9 285 (2048 MB) - Integrated GPUs may work but are not supported.<br></li><li><strong>Sound Card:</strong> DirectX compatible</li></ul>",
+    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system</li></ul>"
+   },
+   "mac_requirements": {
+    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"></ul>",
+    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"></ul>"
+   },
+   "linux_requirements": {
+    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"></ul>",
+    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"></ul>"
+   },
+   "developers": [
+    "Claudiu Kiss",
+    "The Irregular Corporation"
+   ],
+   "publishers": [
+    "The Irregular Corporation"
+   ],
+   "price_overview": {
+    "currency": "USD",
+    "initial": 599,
+    "final": 599,
+    "discount_percent": 0,
+    "initial_formatted": "",
+    "final_formatted": "$5.99"
+   },
+   "packages": [
+    497183
+   ],
+   "package_groups": [
+    {
+     "name": "default",
+     "title": "Buy PC Building Simulator - AORUS Workshop",
+     "description": "",
+     "selection_text": "Select a purchase option",
+     "save_text": "",
+     "display_type": 0,
+     "is_recurring_subscription": "false",
+     "subs": [
+      {
+       "packageid": 497183,
+       "percent_savings_text": " ",
+       "percent_savings": 0,
+       "option_text": "PC Building Simulator - AORUS Workshop (DLC) - $5.99",
+       "option_description": "",
+       "can_get_free_license": "0",
+       "is_free_license": false,
+       "price_in_cents_with_discount": 599
+      }
+     ]
+    }
+   ],
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "categories": [
+    {
+     "id": 2,
+     "description": "Single-player"
+    },
+    {
+     "id": 21,
+     "description": "Downloadable Content"
+    },
+    {
+     "id": 22,
+     "description": "Steam Achievements"
+    },
+    {
+     "id": 29,
+     "description": "Steam Trading Cards"
+    },
+    {
+     "id": 30,
+     "description": "Steam Workshop"
+    },
+    {
+     "id": 18,
+     "description": "Partial Controller Support"
+    },
+    {
+     "id": 23,
+     "description": "Steam Cloud"
+    },
+    {
+     "id": 41,
+     "description": "Remote Play on Phone"
+    },
+    {
+     "id": 42,
+     "description": "Remote Play on Tablet"
+    },
+    {
+     "id": 62,
+     "description": "Family Sharing"
+    }
+   ],
+   "genres": [
+    {
+     "id": "23",
+     "description": "Indie"
+    },
+    {
+     "id": "28",
+     "description": "Simulation"
+    }
+   ],
+   "screenshots": [
+    {
+     "id": 0,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1416670/ss_0bb33e42e95c01b23cffd2c4995ded755ce25db7.600x338.jpg?t=1607706804",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1416670/ss_0bb33e42e95c01b23cffd2c4995ded755ce25db7.1920x1080.jpg?t=1607706804"
+    },
+    {
+     "id": 1,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1416670/ss_49a4247979115d7931bc0b4ffa6855418fc5603b.600x338.jpg?t=1607706804",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1416670/ss_49a4247979115d7931bc0b4ffa6855418fc5603b.1920x1080.jpg?t=1607706804"
+    },
+    {
+     "id": 2,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1416670/ss_727f4110189c01894cbd41831060623c2ee72255.600x338.jpg?t=1607706804",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1416670/ss_727f4110189c01894cbd41831060623c2ee72255.1920x1080.jpg?t=1607706804"
+    },
+    {
+     "id": 3,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1416670/ss_0357e9071baec8e7594f1d6689579726e93b9804.600x338.jpg?t=1607706804",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1416670/ss_0357e9071baec8e7594f1d6689579726e93b9804.1920x1080.jpg?t=1607706804"
+    },
+    {
+     "id": 4,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1416670/ss_96a4907dafae5f97661a90ab50830b70c4859a72.600x338.jpg?t=1607706804",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1416670/ss_96a4907dafae5f97661a90ab50830b70c4859a72.1920x1080.jpg?t=1607706804"
+    },
+    {
+     "id": 5,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1416670/ss_5a8e144a4955f23dc3034282014b3779eb26050e.600x338.jpg?t=1607706804",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1416670/ss_5a8e144a4955f23dc3034282014b3779eb26050e.1920x1080.jpg?t=1607706804"
+    }
+   ],
+   "movies": [
+    {
+     "id": 256807122,
+     "name": "PCBS_AORUS_DLC_EN",
+     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256807122/movie.293x165.jpg?t=1603972242",
+     "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/1416670/322687/fed15fd34633b833ded2d2c609f1250afb6b307c/1750686356/dash_av1.mpd?t=1603972242",
+     "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/1416670/322687/fed15fd34633b833ded2d2c609f1250afb6b307c/1750686356/dash_h264.mpd?t=1603972242",
+     "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/1416670/322687/fed15fd34633b833ded2d2c609f1250afb6b307c/1750686356/hls_264_master.m3u8?t=1603972242",
+     "highlight": true
+    }
+   ],
+   "release_date": {
+    "coming_soon": false,
+    "date": "Oct 29, 2020"
+   },
+   "support_info": {
+    "url": "https://www.pcbuildingsim.com/",
+    "email": "support@theirregularcorp.com"
+   },
+   "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/1416670?t=1607706804",
+   "background_raw": "https://store.akamai.steamstatic.com/images/storepagebackground/app/1416670?t=1607706804",
+   "content_descriptors": {
+    "ids": [],
+    "notes": null
+   },
+   "ratings": {
+    "dejus": {
+     "rating": "l"
+    }
+   }
+  }
+ }
+}

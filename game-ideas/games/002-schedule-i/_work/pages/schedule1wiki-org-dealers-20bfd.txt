@@ -1,0 +1,67 @@
+ADDRESS: https://www.schedule1wiki.org/dealers
+READ ON: 2026-12-25
+
+# Dealers Guide - Schedule 1 Wiki | Complete Dealer Roster
+
+# Dealer Roster
+
+Currently featuring 6 unique dealers across Hyland Point, each with their own turf and specialty.
+
+Our comprehensive database includes detailed information for every Schedule 1 dealer, from locations and buy-in costs to management strategies and efficiency tips. Whether you're just starting your empire or expanding operations, you'll find everything you need to optimize your dealer network.
+
+Data is regularly updated with every game patch, ensuring you always have access to the most current dealer information. Each dealer page includes location details, pricing structure, and recommended customer assignments to help you maximize profits.
+
+Pro tip: You can manage your dealer network through the Dealer Management app on your in-game phone.
+
+## Hyland Point Dealers
+
+The key to expanding your drug empire. Each dealer requires an initial investment (buy-in) but can significantly multiply your revenue through their customer networks. Invest wisely to maximize your return.
+
+BENJI COLEMAN $500
+Motel Room 2 The entry-level dealer. Benji operates out of a cheap motel room on the east side of Hyland Point. Reliable but limited in capacity.
+
+MOLLY PRESLEY $1000
+Brown Apartment A savvy dealer with connections to the local party scene. Operates from a modest apartment in the Brown district.
+
+BRAD CROSBY $2000
+Parking Garage Ex-bouncer who runs his operation from a discreet corner of the downtown parking garage. Has solid connections to the nightclub crowd.
+
+JANE LUCERO $3000
+Docks RV Works out of an RV near the industrial docks. Has connections with dock workers and shipping crews coming through Hyland Point.
+
+WEI LONG $4000
+Suburbia Shack Based in a seemingly normal suburban house. Wei has connections with the city's white-collar professionals looking to experiment.
+
+LEO RIVERS $5000
+Near Church The premium dealer with the highest buy-in. Leo operates near a church, using the regular community events as cover for his dealings.
+
+## Dealer Management Guide
+| Dealer | Buy-In | Cut | Max Customers | Location
+| Benji Coleman | $500 | 20% | 8 | Motel Room 2
+| Molly Presley | $1,000 | 20% | 8 | Brown Apartment
+| Brad Crosby | $2,000 | 20% | 8 | Parking Garage
+| Jane Lucero | $3,000 | 20% | 8 | Docks RV
+| Wei Long | $4,000 | 20% | 8 | Suburbia Shack
+| Leo Rivers | $5,000 | 20% | 8 | Near Church
+
+### Dealer Management Tips
+- • Each dealer can be assigned up to 8 customers
+- • Dealers take a 20% cut of all sales
+- • You can fire dealers at any time (but won't get your buy-in back)
+- • Monitor dealer performance through the phone app
+- • Higher-priced dealers don't necessarily perform better - they just require more initial investment
+- • Strategically assign dealers based on product types and customer preferences
+
+### Related Guides
+
+#### Products Guide
+
+Learn about all available products and how to create custom mixes
+
+#### Customer Types
+
+Understand different customer preferences and spending habits
+
+#### Business Management
+
+Tips for maximizing profits and managing risks

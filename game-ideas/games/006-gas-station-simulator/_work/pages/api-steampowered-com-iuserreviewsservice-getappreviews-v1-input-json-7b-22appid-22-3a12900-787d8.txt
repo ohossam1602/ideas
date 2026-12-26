@@ -1,0 +1,44 @@
+ADDRESS: https://api.steampowered.com/IUserReviewsService/GetAppReviews/v1/?input_json=%7B%22appid%22%3A1290000%2C%22filter%22%3A0%2C%22languages%22%3A%5B%22all%22%5D%2C%22day_range%22%3A0%2C%22review_type%22%3A0%2C%22purchase_type%22%3A1%2C%22num_per_page%22%3A1%2C%22cursor%22%3A%22%2A%22%7D
+READ ON: 2026-12-25
+
+{
+ "response": {
+  "query_summary": {
+   "num_reviews": 1,
+   "review_score": 9,
+   "review_score_desc": "Overwhelmingly Positive",
+   "total_positive": 57024,
+   "total_negative": 2141,
+   "total_reviews": 59165
+  },
+  "reviews": [
+   {
+    "recommendationid": "94379310",
+    "author": {
+     "num_reviews": 5,
+     "playtime_forever": 4648,
+     "playtime_last_two_weeks": 0,
+     "playtime_at_review": 1655,
+     "last_played": 1745093222
+    },
+    "language": "english",
+    "review": "Game where my son or I can play for a bit and whoever picks it up next it is OK, no worries about my save or his and we just keep going and have fun. My son is pretty young but still recognizes the satisfaction of clean.\nSome of the jobs are pretty big. \nPlease add split screen for this game so my son and I can work on a project together at the same time.\n",
+    "timestamp_created": 1624675414,
+    "timestamp_updated": 1624675414,
+    "voted_up": true,
+    "votes_up": 1792,
+    "votes_funny": 37,
+    "weighted_vote_score": 0.9790611863136292,
+    "comment_count": 0,
+    "steam_purchase": true,
+    "received_for_free": false,
+    "written_during_early_access": true,
+    "primarily_steam_deck": false,
+    "refunded": false
+   }
+  ],
+  "cursor": "AoMFQFQazUAAAAAFP+9Ud8AAAAB+0oPoAg==",
+  "day_range_used": 0,
+  "total_matching": 59165
+ }
+}

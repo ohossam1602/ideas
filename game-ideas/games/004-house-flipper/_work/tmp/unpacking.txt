@@ -1,0 +1,207 @@
+# Unpacking (video game) - Wikipedia
+
+From Wikipedia, the free encyclopedia
+
+2021 puzzle video game
+
+2021 video game
+| Unpacking
+
+| Developer | Witch Beam
+| Publisher | Humble Bundle
+| Director | Wren Brier
+| Producers | Kip Bunyea; Erika Mariko Olsen
+| Designers | Wren Brier; Tim Dawson
+| Programmer | Tim Dawson
+| Composer | Jeff van Dyck
+| Engine | Unity
+| Platforms | Windows; macOS; iOS; Android; Linux; Switch; Xbox One; PlayStation 4; PlayStation 5
+| Release | Windows, Switch, Xbox One; WW: 2 November 2021 PS4, PS5; WW: 10 May 2022 iOS, Android; WW: 24 August 2023
+| Genre | Puzzle
+| Mode | Single-player
+
+Unpacking is a 2021 puzzle video game developed by Australian independent developer Witch Beam and published by Humble Bundle for Microsoft Windows, macOS, iOS, Android, Linux, Nintendo Switch, Xbox One, PlayStation 4, and PlayStation 5. The game received positive reviews, and won several awards, including two BAFTA Games Awards, a D.I.C.E. Award for Outstanding Achievement for an Independent Game, and Game of the Year by Eurogamer.
+
+## Gameplay
+
+The game is divided into stages named by the years in which they take place: 1997, 2004, 2007, 2010, 2012, 2013, 2015, and 2018. In each stage, the player unpacks a female character's possessions from boxes into a new dwelling. Each unpacked item must be fit into the living space, learning the unseen and unnamed protagonist's life story through her possessions and the places she lives. Some items have designated places they must be put into in order to complete the stage. There are a total of 35 rooms across all dwellings.
+
+## Development
+
+The development team accepting Best Audio at the 22nd Game Developers Choice Awards
+
+Unpacking was developed by Witch Beam, an independent game studio based in Brisbane, Queensland, Australia. The studio was founded in 2013 and had previously released Assault Android Cactus, a twin-stick shooter, in 2015. The game was first conceptualised by Wren Brier when she moved in with her partner, Witch Beam co-director Tim Dawson, in early 2018. She found that unpacking unlabelled boxes, not knowing what is stored inside, was an experience that could be translated into a video game. The two participated in the Stugan games accelerator program in Sweden, and the game entered full production in early 2019.
+
+Unpacking is mostly a wordless experience, with the narrative mainly told through objects the player unpacks from boxes.
+
+The sound design includes over 14,000 foley effects, with multiple pick-up and placement sound effects unique to each item.
+
+## Release
+
+While Witch Beam managed most of the game's social media channels, the team recruited Victoria Tran, the community director of Among Us, to help operate Unpacking's Discord server and TikTok account. The team initially expected development of the game to take about a year and a half, though actual production of the game took twice as long. Unpacking was released for personal computers, Nintendo Switch and Xbox One on 2 November 2021. Versions for PlayStation 4 and PlayStation 5 were released on 10 May 2022. Physical versions of the game, published and distributed by Limited Run Games, were available for preorder between 29 March and 1 May 2022. The game was ported to iOS and Android on 24 August 2023.
+
+## Reception
+
+Reception
+
+Aggregate score
+| Aggregator | Score
+| Metacritic | PC: 83/100 NS: 86/100 XONE: 81/100 PS5: 84/100
+
+Review scores
+| Publication | Score
+| Easy Allies | 8.5/10
+| GameSpot | 9/10
+| Hardcore Gamer | 4/5
+| IGN | 8/10
+| Nintendo Life | 9/10
+| Nintendo World Report | 6.5/10
+| Push Square | 8/10
+| Shacknews | 7/10
+| The Guardian | 4/5
+| TouchArcade | 4.5/5
+
+Unpacking received "generally favorable" reviews, according to review aggregator Metacritic. The game received positive reviews from Rock Paper Shotgun, GameSpot, Eurogamer, Nintendo Life, IGN, Kotaku, and TouchArcade. It sold over 100,000 copies across all platforms in its first ten days. GamesRadar+ praised it for its innovative narrative, and it was awarded a Can I Play That? award for its accessibility. Unpacking also won 2 IGDA Global Industry Game Awards in 2022, one for 2D Animation and another for 2D Environment Art.
+
+### Awards
+
+Unpacking was named one of the best video games of 2021 by The New Yorker, Los Angeles Times, Forbes, the Financial Times, CNET, and NME. Eurogamer selected Unpacking as their Game of the Year.
+
+With Gayming Magazine, it won Best LGBTQ Indie Game and Authentic Representation Award, and was nominated for Game of the Year.
+| Year | Award | Category | Result | Ref
+| 2021 | Australian Game Developer Awards | Game of the Year | Won |
+| Outstanding Achievement for an Independent Game | Won
+| Excellence in Accessibility | Won
+| 2022 | 25th Annual D.I.C.E. Awards | Outstanding Achievement for an Independent Game | Won |
+| Game Developers Choice Awards | Best Audio | Won |
+| Innovation Award | Won
+| Best Narrative | Nominated
+| Independent Games Festival Awards | Seamus McNally Grand Prize | Nominated |
+| Excellence in Narrative | Nominated
+| Excellence in Design | Nominated
+| Excellence in Audio | Nominated
+| 18th British Academy Games Awards | Family Game | Nominated |
+| Narrative | Won
+| Original Property | Nominated
+| EE Game of the Year | Won
+| IGDA Global Industry Game Awards | 2D Animation | Won |
+| 2D Environmental Art | Won
+| 2023 | Peabody Awards | Interactive & Immersive | Nominated |
+
+## Legacy and similar games
+
+### Clones
+
+In January 2022, Unpacking Master was released, a clone of Unpacking published by SayGames on iOS and Android. The app quickly topped the top downloads chart on App Store. The app was criticised for copying Unpacking's mechanics and room layouts, as well as having excessive in-game advertising and being aggressively marketed on TikTok. Witch Beam acknowledged the clone, stating on the Unpacking's official Twitter account that Unpacking Master "is not [their] game" and calling the situation "demoralising". Following the backlash, Apple removed the app from the App Store, while the Google Play version was delisted by SayGames themselves. CEO of SayGames Egor Vaihanski stated that the resemblance between the two games "goes way beyond the game title" and that they "apologise for [their] lack of research prior to launching the game", wanting to "get in touch" with Witch Beam for a potential resolution.
+
+In December 2024, Wren Brier reported that there were numerous clones of Unpacking on the Nintendo eShop, which were deceptively marketed as DLC for the original game.
+
+### Inspired games
+
+A Storied Life: Tabitha is a game that involves packing up a woman's belongings after her death, and writing a memoir based on the objects the player collects. Several reviewers compared the game to a reverse Unpacking.
+
+## References
+- ↑ Tran, Edmond (2 November 2021). "Unpacking Review - A poignant reflection on the ups and downs of life". GamesHub. Archived from the original on 23 December 2021. Retrieved 19 July 2022.
+- 1 2 3 Petite, Steven (1 November 2021). "Unpacking Review - The Things We Carry". GameSpot. Archived from the original on 12 May 2022. Retrieved 13 February 2022.
+- ↑ Kerr, Chris (16 November 2021). "Intimacy from the inanimate in house-moving puzzler Unpacking". Game Developer. Archived from the original on 23 December 2021. Retrieved 19 July 2022.
+- 1 2 Button, Chris (2 November 2021). "The making of Unpacking: From bullet-hell to domestic heaven". GamesHub. Archived from the original on 8 January 2022. Retrieved 16 May 2022.
+- ↑ Notis, Ari (4 November 2021). "Hit Puzzle Game Unpacking Features 14,000 (!) Audio Files Replicating Ordinary Sounds". Kotaku. Archived from the original on 4 January 2022. Retrieved 19 July 2022.
+- ↑ Dealessandri, Marie (19 October 2021). "How Unpacking kept a steady heartbeat after going viral years before launch". GameIndustry.biz. Archived from the original on 16 June 2022. Retrieved 7 April 2022.
+- ↑ Beckhelling, Imogen (2 November 2021). "Have a chill time moving house in Unpacking, out now". Rock Paper Shotgun. Archived from the original on 23 December 2021. Retrieved 23 December 2021.
+- ↑ "Unpacking for PS5, PS4 launches May 10". Gematsu. 6 May 2022. Archived from the original on 3 June 2022. Retrieved 4 September 2022.
+- ↑ Devore, Jordan (1 April 2022). "Limited Run's Unpacking physical edition is up for pre-order on Switch, PS4, and PS5". Destructoid. Archived from the original on 29 March 2022. Retrieved 7 April 2022.
+- ↑ "Unpacking mobile review - "A lot to unpack in a tiny screen"". www.pocketgamer.com. 2 September 2023. Retrieved 27 June 2025.
+- ↑ Myers, Maddy (27 March 2025). "The 5 best cleaning games". Polygon. Retrieved 27 June 2025.
+- 1 2 "Unpacking for PC Reviews". Metacritic. Archived from the original on 22 March 2022. Retrieved 13 February 2022.
+- 1 2 "Unpacking for Switch Reviews". Metacritic. Archived from the original on 8 June 2022. Retrieved 13 February 2022.
+- 1 2 "Unpacking for Xbox One Reviews". Metacritic. Archived from the original on 22 March 2022. Retrieved 13 February 2022.
+- 1 2 "Unpacking for PlayStation 5 Reviews". Metacritic. Archived from the original on 6 June 2022. Retrieved 19 July 2022.
+- ↑ Jones, Brandon (2 November 2021). "Review: Unpacking". Easy Allies. Retrieved 19 July 2022.
+- ↑ LeClair, Kyle (1 November 2021). "Review: Unpacking". Hardcore Gamer. Archived from the original on 9 June 2022. Retrieved 19 July 2022.
+- 1 2 LeBoeuf, Sarah (1 November 2021). "Unpacking Review". IGN. Archived from the original on 16 March 2022. Retrieved 23 December 2021.
+- 1 2 Ingram, Roland (10 November 2021). "Unpacking Review (Switch eShop)". Nintendo Life. Archived from the original on 30 March 2022. Retrieved 1 July 2022.
+- ↑ Ronaghan, Neal (1 November 2021). "Unpacking (Switch) Review". Nintendo World Report. Archived from the original on 8 July 2022. Retrieved 19 July 2022.
+- ↑ Banas, Graham (12 May 2022). "Mini Review: Unpacking (PS5) - Making Chores Fun". Push Square. Archived from the original on 6 June 2022. Retrieved 19 July 2022.
+- ↑ Mejia, Ozzie (2 November 2021). "Unpacking review: Does it spark joy?". Shacknews. Archived from the original on 13 February 2022. Retrieved 19 July 2022.
+- 1 2 Stuart, Keith (9 November 2021). "Unpacking review – moving house has never been so moving". The Guardian. Guardian Media group plc. Archived from the original on 3 August 2022. Retrieved 13 February 2022.
+- ↑ Musgrave, Shaun (2 November 2021). "SwitchArcade Round-Up: Reviews Featuring 'DUSK' and 'Dungeon Encounters', Plus the Latest Releases and Sales". TouchArcade. Archived from the original on 25 May 2022. Retrieved 23 December 2021.
+- ↑ Bell, Alice (9 November 2021). "Unpacking review: the exact same joy as unwrapping a kinder egg and building the toy inside". Rock Paper Shotgun. Archived from the original on 24 March 2022. Retrieved 19 July 2022.
+- ↑ Hetfeld, Malindy (1 November 2021). "Unpacking review - incredibly satisfying tidy-'em-up". Eurogamer. Archived from the original on 24 March 2022. Retrieved 23 December 2021.
+- ↑ Plunkett, Luke (4 November 2021). "Unpacking: The Kotaku Review". Kotaku. Archived from the original on 24 March 2022. Retrieved 19 July 2022.
+- ↑ Kerr, Chris (14 December 2021). "Unpacking topped 100k sales in 10 days". Game Developer. Archived from the original on 14 May 2022. Retrieved 19 July 2022.
+- ↑ Stuart, Keith (22 December 2021). "7 innovative video game moments that pushed game design forward in 2021". GamesRadar+. Archived from the original on 14 May 2022. Retrieved 19 July 2022.
+- ↑ "Can I Play That? Accessibility Awards 2021 — The Winners". Can I Play That?. 13 December 2021. Archived from the original on 17 February 2022. Retrieved 23 December 2021.
+- 1 2 "2022 IGDA Global Industry Game Awards Winners Announced – IGDA". Archived from the original on 5 December 2022. Retrieved 3 November 2022.
+- ↑ Parkin, Simon (12 December 2021). "The Best Video Games of 2021". The New Yorker. Condé Nast. Archived from the original on 12 May 2022. Retrieved 19 July 2022.
+- ↑ Martens, Todd (14 December 2021). "The 10 essential games of 2021 that helped us define who we are now". Los Angeles Times. Archived from the original on 21 February 2022. Retrieved 19 July 2022.
+- ↑ Gardner, Matt (21 December 2021). "The Top 10 Indie Games Of 2021 On Consoles And PC, Ranked". Forbes. Archived from the original on 9 April 2022. Retrieved 19 July 2022.
+- ↑ Faber, Tom (20 December 2021). "Top 10 games of 2021". Financial Times. Archived from the original on 20 December 2021. Retrieved 23 December 2021.
+- ↑ Fillari, Alessandro (17 December 2021). "CNET's 2021 Game of the Year awards". CNET. Archived from the original on 23 December 2021. Retrieved 19 July 2022.
+- ↑ "The 20 best games of 2021". NME. 6 December 2021. Archived from the original on 14 February 2022. Retrieved 23 December 2021.
+- ↑ Robinson, Martin (30 December 2021). "Eurogamer's game of the year is…". Eurogamer. Archived from the original on 7 April 2022. Retrieved 7 April 2022.
+- ↑ "Gayming Awards 2022". Gayming Magazine. Gray Jones Media Ltd. 28 April 2022. Archived from the original on 21 April 2022. Retrieved 19 July 2022.
+- ↑ "2021 winners announced for the Australian Game Developer Awards". GCAP21 Raising the Bar. 6 October 2021. Archived from the original on 1 March 2022. Retrieved 23 December 2021.
+- ↑ Bankhurst, Adam (25 February 2022). "DICE Awards 2022 Winners: The Full List". IGN. Retrieved 15 March 2022.
+- ↑ Hafford, Hayden (7 December 2021). "The Game Awards 2021: Nominees, start times, and where to watch". Rock Paper Shotgun. Archived from the original on 1 May 2022. Retrieved 8 December 2021.
+- 1 2 Dealessandri, Marie (24 March 2022). "Inscryption wins big at GDC and IGF Awards". GamesIndustry.biz. Archived from the original on 15 April 2022. Retrieved 24 March 2022.
+- ↑ Van Allen, Eric (11 January 2022). "IGF 2022 nominees include Inscryption, Unpacking, and more". Destructoid. Archived from the original on 24 March 2022. Retrieved 29 January 2022.
+- ↑ Purslow, Matt (3 March 2022). "BAFTA Games Awards 2022 Nominations Announced". IGN. Archived from the original on 13 March 2022. Retrieved 6 March 2022.
+- ↑ Hipes, Patrick (13 April 2023). "Peabodys Nominations Include 'Abbott Elementary,' 'Better Call Saul', 'Fire Of Love'; PBS Leads Field". Deadline.com. Retrieved 16 April 2023.
+- ↑ Williams, Hayley. "Unpacking Mobile Clone Tops App Store Downloads". GameSpot. Retrieved 27 June 2025.
+- ↑ Hashim, Natasha (26 January 2022). "Copycat 'Unpacking' Game Appears on Mobile". IGN Southeast Asia. Retrieved 27 June 2025.
+- ↑ Nelson, Will (25 January 2022). "'Unpacking' clone removed from iOS store following complaints". NME. Retrieved 27 June 2025.
+- ↑ Kent, Emma (15 April 2022). "Unpacking and Wordle copycats put game cloning back under the microscope". GamesRadar+. Retrieved 27 June 2025. public outcry led Apple to remove [Unpacking Master] from its store (and [...] prompted an apology from [SayGames], which removed the app from the Google Play store itself)
+- ↑ Brown, Andy (27 January 2022). "'Unpacking' clone publisher apologises for "lack of research"". NME. Retrieved 27 June 2025. SayGames CEO, Egor Vaihanski, apologised "for our lack of research prior to launching the game from one of the developers we work with." "The game clearly resembles Unpacking and this resemblance goes way beyond the game title. We messed up and we apologise," said Vaihanski, before adding that "the game is no longer available for download on both iOS or Android." Vaihanski also said that SayGames has been in touch with Witch Beam to "discuss how we can resolve this".
+- ↑ Phillips, Tom (27 January 2022). "Unpacking clone maker sorry for "lack of research" after ripping off game". Eurogamer.net. Retrieved 27 June 2025.
+- ↑ Radulovic, Petrana (25 January 2022). "Unpacking clone hit the top of the App Store charts, then vanished". Polygon. Retrieved 27 June 2025.
+- ↑ Campbell, Evan. "Unpacking Creative Director Challenges Nintendo To Address "Egregious Scams" On eShop". GameSpot. Retrieved 27 June 2025.
+- ↑ Nightingale, Ed (16 December 2024). "Unpacking developer calls out Nintendo after reporting "cheap fakes" on its eShop". Eurogamer.net. Retrieved 27 June 2025.
+- 1 2 Archer, James (14 April 2026). "A Storied Life: Tabitha review – a cosy yet pensive puzzler where the biggest challenge is getting someone else's story straight". Rock, Paper, Shotgun. Retrieved 5 August 2026.
+- ↑ Taylor, Mollie (21 April 2026). "Combing through a house full of a dead loved one's possessions to figure out who they were feels like the anti-Unpacking". PC Gamer. Retrieved 5 August 2026.
+- ↑ Peterson, Kaitlyn (13 April 2026). "A Storied Life: Tabitha Review - A Story Too Big For Just One Box". The Gamer. Retrieved 5 August 2026.
+
+## External links
+- Official website
+
+Retrieved from "https://en.wikipedia.org/w/index.php?title=Unpacking_(video_game)&oldid=1389989754"
+
+Categories:
+- 2021 video games
+- BAFTA winners (video games)
+- Balor Games games
+- Cozy puzzle games
+- Game Developers Choice Award winners
+- Indie games
+- LGBTQ-related video games
+- Linux games
+- MacOS games
+- Nintendo Switch games
+- PlayStation 4 games
+- PlayStation 5 games
+- Retro-style video games
+- Single-player video games
+- Video games developed in Australia
+- Video games featuring female protagonists
+- Video games scored by Jeff van Dyck
+- Video games set in 1997
+- Video games set in 2004
+- Video games set in 2007
+- Video games set in 2010
+- Video games set in 2012
+- Video games set in 2013
+- Video games set in 2015
+- Video games set in 2018
+- Windows games
+- Witch Beam games
+- Xbox One games
+
+Hidden categories:
+- Articles with short description
+- Short description is different from Wikidata
+- Use dmy dates from November 2025
+- Use Australian English from November 2025
+- All Wikipedia articles written in Australian English
+- Short description matches Wikidata
+- Articles using Infobox video game using locally defined parameters
+- Articles using Wikidata infoboxes with locally defined images
+- Articles using Video game reviews template in single platform mode

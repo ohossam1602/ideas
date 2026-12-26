@@ -1,0 +1,21 @@
+ADDRESS: https://store.steampowered.com/api/storesearch/?term=kaiju+cleanup&l=english&cc=US
+READ ON: 2026-12-25
+
+{
+ "total": 1,
+ "items": [
+  {
+   "type": "app",
+   "name": "Kaiju Cleanup",
+   "id": 3729700,
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3729700/0fd05ae7d056a3df51bee33b8e905662c76377f2/capsule_231x87.jpg?t=1796907349",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  }
+ ]
+}

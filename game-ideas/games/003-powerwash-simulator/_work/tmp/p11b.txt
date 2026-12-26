@@ -1,0 +1,5 @@
+<<<OLD
+| Share positive | 95 to 97 percent in most months | the same: that is hard enough |
+===NEW
+| Share positive | 95 percent or more in two months of three (Steam, by month) | the same: that is hard enough |
+>>>

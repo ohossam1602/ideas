@@ -1,0 +1,1 @@
+hit ?box|hit-?box|precis\w* (click|aim|place|spot)|pixel.?perfect|exact (spot|click|aim)|碰撞箱|判定|判定が|хитбокс|Hitbox

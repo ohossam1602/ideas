@@ -1,0 +1,202 @@
+ADDRESS: https://farming-simulator.com/newsArticle.php?&news_id=583
+READ ON: 2026-12-25
+
+# News | Farming Simulator
+
+- Merch-Shop
+- Downloads
+- Forum
+- Updates
+- Support
+- Company
+- Jobs
+- Argentina (en)
+- Australia (en)
+- Belgien (de)
+- Belgique (fr)
+- België (en)
+- Brasil (en)
+- Canada (en)
+- Canada (fr)
+- Česko (en)
+- Chile (en)
+- Danmark (en)
+- Deutschland (de)
+- España (en)
+- France (fr)
+- Hrvatska (en)
+- Ireland (en)
+- Italia (en)
+- Magyarország (en)
+- Nederland (en)
+- Norge (en)
+- Österreich (de)
+- Polska (pl)
+- Portugal (en)
+- România (en)
+- Schweiz (de)
+- Slovenija (en)
+- Slovensko (en)
+- South Africa (en)
+- Srbija (en)
+- Suisse (fr)
+- Suomi (en)
+- Sverige (en)
+- Svizzera (en)
+- United Kingdom (en)
+- United States (en)
+- Россия (en)
+- Україна (en)
+- 日本 (en)
+- BLOG
+- GAMES
+- MEDIA
+- DLC
+- MODS
+- TUTORIALS
+
+BUY NOW
+
+# Patch 1.5 Available for FS25! | Update: Hotfix!
+January 28, 2025
+
+Update, January 29th: Hotfix 1.5.0.1 is currently rolling out on PC, fixing crashes and more. Consoles are following soon after! This may take a few hours. More info in the changelog below.
+
+More performance, fewer crashes, and a variety of other improvements: Patch 1.5 for Farming Simulator 25 is now available to download on PC and consoles. Find out what improvements are included in the changelog below!
+
+## Patch Highlights
+- Performance Mode on PS5 & Xbox Series X
+- Increased performance on PS5 Pro by default
+- General performance optimization
+- General stability optimization
+- Improved water simulation
+
+Please Note! The patch is being rolled out across platforms. It can take some time until the update becomes available on your system. Crossplay services may be affected in the meantime.
+
+## Found a Bug?
+
+We continue to gather bug reports, feedback, and other data to identify what needs fixing or improving in the future.
+
+👉 Report bugs via our Bug Tracker
+
+Please note, that we don't answer individual reports as you will most likely not be the only one to report a specific problem. Don't worry: Receiving multiple reports on an issue sends us the signal that it must be important to fix - so our support team concentrates on collecting and communicating this internally.
+
+👉 More Info & Patch FAQ
+
+## Changelog for Patch 1.5 + Hotfix
+
+Please Note! As with all major updates, you may experience stuttering on the first game launch after updating. Especially when using mods or custom graphics settings due to shaders being recompiled.
+
+Hotfix 1.5.0.1
+- Fixed: PC version crashing during shader compilation with render resolutions above 4k
+- Fixed: PS5 buttons with Logitech wheels
+- Fixed: Xbox registering duplicate navigation button inputs with Remote Play
+
+New Additions & Improvements
+- Increased performance on PS5 Pro by default
+- Added performance modes for PS5 and Xbox Series X
+- Enabled water reflections on PS5 platforms
+- Added shader generation step when loading into a savegame without or mismatching shader cache
+- Added small cementFactory
+- Added foam to water simulation
+
+Fixes & Changes
+- Various technical changes to significantly improve performance
+- Various stability improvements to prevent crashes
+- Various text / translation adjustments
+- Various visual adjustments on several models
+- Improved advanced settings do not require a game restart anymore.
+- Improved behavior of Go To helper
+- Improved collision checks against the ground (less objects falling through / getting stuck in the ground / bouncing mowers)
+- Improved generated collisions of cut trees
+- Improved color reproduction in HDR mode
+- Improved HDR activation does not require a game restart anymore
+- Improved quality of AMD FSR 3 rendering
+- Improved quality of TAA rendering
+- Improved soft shadows casted from various sources
+- Improved sugarbeet leaves on the ground
+- Improved UI slider behavior with controllers
+- Doubled harvest rate of grapes and olives
+- Reduced planting costs for grape and olive orchards
+- Reduced vehicle paint damage accumulation speed
+- Fixed multiplayer sync of ground tire deformation
+- Fixed placeable extensions losing connection after reloading a savegame
+- Fixed capello diamant8 corn header lowered too far
+- Fixed chicken barn small and from Rudolf Hörmann being unable to add custom pasture
+- Fixed front axle not being limited on a few tractors when frontloader is attached
+- Fixed grain elevator museum interactions and collisions
+- Fixed issues with shader cache when it gets corrupted (e.g. crash while saving or some external tool, like Cloud Sync, breaking it)
+- Fixed missing collision on husbandries with lely vector
+- Fixed momentary hangs when cables on winches are created or removed
+- Fixed obsolete great demand on debris cutter and train selling stations
+- Fixed placement area's of 250kW BGA
+- Fixed Pöttinger SERVO T 6000 P working behavior
+- Fixed sound beep on Hutan Pantai in spring
+- Fixed wheels on bomech machinery not being declared as care wheels
+- Fixed wild animals behavior with various obstacles
+
+Modding
+- Added maxHeight user attribute to splines to limit the vehicles that will use it with GoTo AI
+- Adjusted color and material of rearLight30
+- Fixed loading of mod vehicle types from vehicle type configs
+- Added command descriptions in console
+- Improved scrolling behavior within the console while typing is disabled.
+- scroll to to top' (home) and 'scroll to bottom' (end) (when typing is not enabled)
+- scroll 1 page by holding shift while pressing page up or down (when typing is not enabled)
+
+Additional notes
+- As with all major updates, you may experience stuttering on the first game launch after updating. Especially when using mods or custom graphics settings due to shaders being recompiled.
+
+## 👉 Year 1 Season Pass 👈
+
+## New Packs & Expansion
+
+Get new content for Farming Simulator 25 and save up to 25% compared to purchasing the new content separately! Check out below what's included in the Season Pass.
+
+The Year 1 Season Pass includes 3 content packs & 1 expansion to extend to your game as soon as the additional content releases.
+
+Highlights
+
+We're Hiring! Open Positions at GIANTS
+
+We're Hiring!
+
+Modding Contest: Submission Start! | Create a Mod for Farming Simulator 25 and win!
+
+Barnyard MeetUps - Info & Schedule for Upcoming Events
+
+Introducing the Community Cultivators Program!
+
+Getting closer to GIANTS? Let's do it!
+
+Patch Creation - What You Should Know
+
+Behind the scenes: Learn how patches are made!
+
+Mods & Testing - What You Should Know
+
+We discuss modding, testing & more. FAQ included.
+
+Follow
+
+🦙 Happy Holidays, farmers! 🎄 From all of us at GIANTS Software, we wish you & your loved ones a wonderful holiday season! 💚 Check out our blog for festive Christmas cards, support information & updates on mod testing. 👇 🔗 https://t.co/5UsAP4CP0T https://t.co/bFkFtOoQLy
+
+7 hours ago
+
+News Harvest XMAS Special is here! 🎄 Catch up on the latest Farming Simulator news, delivered straight from… an air duct? 🤔 Watch the full episode now! 👇 🔗 https://t.co/6HivESAxyC https://t.co/YWrW09VHS0
+
+yesterday
+
+📱 Hotfix 1.6.1 for Farming Simulator 26 is now available on Android! This update improves graphics performance and stability, fixes memory leaks on AMD Xclipse GPUs and resolves compatibility issues on Adreno 650 GPUs. 🔧 https://t.co/hgmfjqKzRM
+
+2 days ago
+
+🎄 Our final Advent giveaway is live! Win 1 of 3 Farming Simulator merch boxes, including the FS25 Collector’s Edition, Year 2 Season Pass and more! 🎁 Head to Instagram or Facebook to enter! 👇 🔗 https://t.co/1dMNOgDnSA 🔗 https://t.co/uS9MOceZM8 https://t.co/Y7F5qMgCZu
+
+4 days ago
+
+## Social Media
+
+🦙 Happy Holidays, farmers! 🎄 From all of us at GIANTS Software, we wish you & your loved ones a wonderful holiday season! 💚 Check out our blog for festive Christmas cards, support information & updates on mod testing. 👇 🔗 https://t.co/5UsAP4CP0T https://t.co/bFkFtOoQLy
+
+We use cookies and analytics tools to improve the user friendliness of the Internet website. By continuing to use our website you are agreeing to our use of cookies.

@@ -1,0 +1,194 @@
+ADDRESS: https://powerwashsimulator.wiki.gg/wiki/Clean_The_Private_Jet
+READ ON: 2026-12-25
+
+# Clean The Private Jet - Official PowerWash Simulator Wiki
+
+From PowerWash Simulator Wiki
+
+Jump to navigation Jump to search
+
+Private Jet
+
+Thumbnail of the Private Jet level.
+
+Job Details
+
+Job Type
+
+Vehicle
+
+Address
+
+Main Hangar, Blake Private Airport
+
+Client
+
+Blake Thrust
+Blake Thrust
+
+Job Income
+
+Detail Value
+
+$750.00
+
+Completion
+
+$50.00
+
+Total Price
+
+$800.00
+
+Job Unlock Details
+
+Unlocked At
+
+Clean The Helter Skelter
+(3 Stars)
+
+Helps to Unlock
+
+Clean The Frolic Boat
+(3 Stars)
+
+Clean The Monster Truck
+(5 Stars)
+
+"Perfect timing. As you can see, I've encountered a few issues with my private jet. That's what comes from flying too close to the Sun, or in this case a volcano. And the ocean.
+
+After your application and discretion with my excavation drill, I know you're exactly who I want on the job.
+
+As you'll discover, my jet is not without its 'idiosyncrasies'. I trust you to be your usual discreet self, in return for an excellent rate.
+
+Blake"
+
+-Blake Thrust
+
+Clean The Private Jet is a Vehicle in Career Mode. In Free Play, it is found in the Air section. The job takes place at Blake Private Airport, which is one of Muckingham's airports. Blake Thrust is the client who owns the Private Jet.
+
+## Contents
+- 1 Types of Dirt
+- 2 Details
+- 3 Messages
+- 4 Achievements
+- 5 Trivia
+- 6 Gallery
+- 7 History
+
+## Types of Dirt
+
+Main article: Dirt
+- Dirt Streaks
+- Dust
+- Grime
+- Grime Stains
+- Mould
+- Rust
+
+## Details
+
+Details
+| Description | Value
+| Ailerons (2) | $10.00
+| Antennae (3) | $3.00
+| Cockpit | $45.00
+| Cockpit Sensors (9) | $9.00
+| Door | $5.00
+| Elevators (2) | $30.00
+| Fuel Tank Mount | $3.00
+| Fuselage | $75.00
+| Fuselage Sensors (5) | $5.00
+| Fuselage Wiring (9) | $90.00
+| Horizontal Stabilisers (2) | $50.00
+| Hydraulic Pipes (3) | $12.00
+| Landing Gears (3) | $6.00
+| Landing Gear Bays (3) | $9.00
+| Landing Gear Doors (4) | $8.00
+| Laser | $10.00
+| Laser Mount | $4.00
+| Laser Wiring (2) | $4.00
+| Rudder | $10.00
+| Static Wicks (12) | $12.00
+| Tail Scoops (2) | $6.00
+| Turbo Jet Engines (2) | $60.00
+| Tyres (6) | $6.00
+| Vertical Stabilisers (2) | $50.00
+| Vortex Generators (12) | $12.00
+| Wheels (6) | $6.00
+| Windows (8) | $16.00
+| Windshields (4) | $16.00
+| Windshield Frame | $10.00
+| Wings (2) | $80.00
+| Anti-Gravity Boosters (2) | $8.00
+| Anti-Gravity Panels (2) | $8.00
+| Flaps (4) | $20.00
+| Wing Lights (2) | $2.00
+| Wing Mount | $35.00
+| Wing Mount Sensors (3) | $3.00
+| Wing Wirings (4) | $12.00
+
+## Messages
+
+Messages
+| When unlocked Blake Thrust Blake Thrust; Glad to see you're starting to get out in the world. I need someone with your skill and integrity at my private hangar.
+| At 1 star Blake Thrust Blake Thrust; I imagine you're keen to learn some of the specifications of the jet.; As it's you I'll divulge.
+| At 2 stars Blake Thrust Blake Thrust; Although this jet looks superficially like any other, it's far from it.; Its fuselage is made from a graphene matrix that is lighter than air but stronger than steel.; Not only can it reach speeds of over 888mph, but it is also technically the world's largest pencil.
+| At 3 stars Blake Thrust Blake Thrust; The laser gun situated under the fuselage uses a state-of-the-art crystalline compound to create an energy feedback loop that instantly plasmatizes the air.; Consequently, its beam reaches upwards of three million degrees Fahrenheit, on a hot day.
+| At 4 stars Blake Thrust Blake Thrust; Obviously, going that fast through the air generates a lot of heat.; Once landed, it's possible to cook a beef bourguignon on its wings in less than three minutes.
+| At 5 stars Blake Thrust Blake Thrust; Another exemplary example of powerwashing. I admit I was skeptical of your prospects of cleaning stains created at such high temperatures, but once again you've exceeded my expectations. So I'm exceeding yours; feel free to use this hangar for any larger odd jobs that you may pick up in the future.
+
+## Achievements
+| | Suspicious Modifications — 10 Complete the Private Jet laser and anti-gravity parts first
+
+The Suspicious Modifications Achievement can be earned during Career Mode or Free Play. The following objects must be cleaned first: Laser x1, Anti-Gravity Boosters x2, and Anti-Gravity Panels x2. Only the Laser should be cleaned first, not the Laser Mount nor the 2 Laser Wirings.
+
+## Trivia
+- The access equipment available in the level are: Step Stool x1, Ladder x1.
+- This level's gnome is located above the left back side of the Private Jet. It is outside of the window, in the corner.
+- After completing this level, Blake allows you to use the hangar for "larger odd jobs" like the Monster Truck.
+- Blake flies his Private Jet around a volcano, which is presumably Mount Rushless. The jet is likely tied to the mining operation carried out by his Drill; it is possible that he uses the laser gun to help with excavation.
+- The "state-of-the-art crystalline compound" used in the Laser could be the rare ore that powered the Pacifists' technology, as discussed in Clean The Lost City Palace.
+
+## Gallery
+
+Fully cleaned Private Jet.
+
+Private Jet gnome.
+
+Suspicious Modifications Achievement.
+
+Suspicious Modifications Achievement.
+
+## History
+- 0.6: Level added as part of Career Mode.
+- 1.0: Achievements added.
+| Career, Bonus, and Special Jobs
+| Locations
+| Neighbourhood | Clean The Back Garden • Clean The Bungalow • Clean The Detached House
+| Recreation Ground | Clean The Playground • Clean The Skatepark • Clean The Carousel • Clean The Helter Skelter • Clean The Ferris Wheel • Clean The Fortune Teller's Wagon
+| National Park | Clean The Shoe House • Clean The Forest Cottage • Clean The Tree House
+| Town | Clean The Fire Station • Clean The Washroom • Clean The Subway Platform
+| Desert | Clean The Ancient Statue • Clean The Ancient Monument
+| Other | Clean The Mayor's Mansion (Jefferson Avenue) • Clean The Temple (Countryside) • Clean The Lost City Palace (Pacific Ocean)
+| Vehicles
+| Home Garage | Clean The Van • Clean The Dirt Bike • Clean The Golf Cart • Clean The Motorbike and Sidecar • Clean The SUV • Clean The Penny Farthing • Clean The Drill
+| Neighbourhood | Clean The Vintage Car • Clean Grandpa Miller's Car • Clean The Recreation Vehicle
+| Town | Clean The Fire Truck • Clean The Fire Helicopter
+| Airport | Clean The Private Jet • Clean The Monster Truck • Clean The Stunt Plane
+| Other | Clean The Frolic Boat (Jefferson Avenue) • Clean The Fishing Boat (Marina) • Clean The Recreational Vehicle (Again) (Desert)
+| Bonus Jobs
+| Odd Jobs | Clean The Mars Rover • Clean The Gnome Fountain • Clean The Mini Golf Course • Clean The Steam Locomotive
+
+Retrieved from "https://powerwashsimulator.wiki.gg/wiki/Clean_The_Private_Jet?oldid=5159"
+
+Categories:
+- Pages with broken file links
+- Levels
+- Air
+- Maps
+- Vehicles
+- Career Mode
+
+Hidden category:
+- Pages with DRUID infoboxes

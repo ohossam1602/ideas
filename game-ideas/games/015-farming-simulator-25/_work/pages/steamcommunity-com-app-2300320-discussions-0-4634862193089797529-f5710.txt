@@ -1,0 +1,228 @@
+ADDRESS: https://steamcommunity.com/app/2300320/discussions/0/4634862193089797529
+READ ON: 2026-12-25
+
+# How to add music channels? :: Farming Simulator 25 General Discussions
+
+Store Page
+
+Farming Simulator 25
+
+All Discussions Screenshots Artwork Broadcasts Videos News Guides Reviews
+
+### Farming Simulator 25
+
+Store Page
+
+View Stats:
+
+Global Achievements
+
+Farming Simulator 25 > General Discussions > Topic Details
+
+dragonsphotoworks
+
+View Profile View Posts
+
+23 Nov, 2024 @ 1:31pm
+
+Report this post
+
+How to add music channels?
+
+The ingame ones.. not to my liking lol I listen to a bit heavier music. Where/how to add new stations?
+
+The author of this topic has marked a post as the answer to their question.
+Click here to jump to that post.
+
+Originally posted by sendjes:
+In:
+
+C:\Users\name\Documents\My Games\FarmingSimulator2025\music
+Open the Readme file and have a look.
+
+< >
+
+Showing 1-11 of 11 comments
+
+The author of this thread has indicated that this post answers the original topic.
+
+sendjes
+
+View Profile View Posts
+
+1
+
+1
+
+23 Nov, 2024 @ 1:54pm
+
+Report this post
+
+In:
+
+C:\Users\name\Documents\My Games\FarmingSimulator2025\music
+Open the Readme file and have a look.
+
+#1
+
+dragonsphotoworks
+
+View Profile View Posts
+
+23 Nov, 2024 @ 2:03pm
+
+Report this post
+
+Was hoping for a hand holding but guess its do self :-) Ok thanks for tip.
+
+Edit - Oh hell it does have guide built in never mind lol Well maybe my question will help some one else as well so not wasted time :-)
+
+Last edited by dragonsphotoworks; 23 Nov, 2024 @ 2:06pm
+
+#2
+
+The Big Brzezinski
+
+View Profile View Posts
+
+23 Nov, 2024 @ 2:13pm
+
+Report this post
+
+It sort of has a guide. It'll show you how to add songs to a station that will be called My Music.
+
+If you want to make multiple stations of your own music, you create new folders in \Farming Simulator 25\data\music, and stick the files or shortcuts in there. The folders will become new stations named for said folders and containing the music you added to them.
+
+#3
+
+dragonsphotoworks
+
+View Profile View Posts
+
+23 Nov, 2024 @ 2:30pm
+
+Report this post
+
+Im trying to add online radios. But one thing im running into is I dont know what the correct address to use is...
+Wanted to add a heavy metal, Celtic, Alternative and a gothic stations to game. But just coping the web address wont work as these sites are playing music on site through a web browser addon. So linking to that so music plays where im having issue.
+
+#4
+
+sendjes
+
+View Profile View Posts
+
+23 Nov, 2024 @ 2:38pm
+
+Report this post
+
+One thing you could do is, make a google search like:
+
+heavy metal web radio .m3u
+I clicked a random hit: https://www.internet-radio.com/stations/heavy%20metal/ and to the left, you'll see 3 links you can click on, rightclick and copy the one that says .m3u, paste it into your streamingInternetRadios.xml
+
+ps. If I didn't made much sense, it might be because I'm way too tired for this now, but give it a try.
+
+*EDIT* And the link is being stupid.
+
+Last edited by sendjes; 23 Nov, 2024 @ 2:39pm
+
+#5
+
+dragonsphotoworks
+
+View Profile View Posts
+
+23 Nov, 2024 @ 2:51pm
+
+Report this post
+
+Yes you made perfect sense to me and I got it working now thank you very much. Rocking away on my tractor now :-)
+
+And ya i fixed link to find it.
+
+#6
+
+bullfrog285
+
+View Profile View Posts
+
+23 Nov, 2024 @ 3:38pm
+
+Report this post
+
+I just use the YT music app. Sure it drowns out the in-game sounds, but i dont listen to the engine sounds anyway ...IRL im total opposite though lol
+
+#7
+
+dragonsphotoworks
+
+View Profile View Posts
+
+23 Nov, 2024 @ 3:44pm
+
+Report this post
+
+Ya I could use YT app while play but would need tab out to change channel. This way i hit 4 and keep driving :-)
+
+#8
+
+dragonsphotoworks
+
+View Profile View Posts
+
+23 Nov, 2024 @ 3:46pm
+
+Report this post
+
+And oddly the radio just stopped working on those channels.. Was fine but now wont connect :-/
+
+Redid every thing and still wont work now... Guess I will have to use YT but i hate how it over rides ingame sounds :-/ This is annoying the hell out of me now.
+
+Last edited by dragonsphotoworks; 23 Nov, 2024 @ 4:01pm
+
+#9
+
+bullfrog285
+
+View Profile View Posts
+
+23 Nov, 2024 @ 4:19pm
+
+Report this post
+
+Originally posted by dragonsphotoworks:
+Ya I could use YT app while play but would need tab out to change channel. This way i hit 4 and keep driving :-)
+True. I have playlists of songs already for other games, that i listen to here on FS as well. Also FYI switching channels on the radio is "distracted driving" IRL hence the long long playlists .. or i change over to something else, when i'm safely stopped ... or sitting in a field/ getting one of my workers, out out of a jam, etc. lol.
+
+Last edited by bullfrog285; 23 Nov, 2024 @ 4:21pm
+
+#10
+
+dragonsphotoworks
+
+View Profile View Posts
+
+23 Nov, 2024 @ 4:29pm
+
+Report this post
+
+Lol well sadly im in game as am IRL when comes to music. I hit NEXT often lol
+
+Ya I didnt want to go that route but i will need find nonpatented "forget correct term for free use" songs. And organise them by gene myself. Been streaming for soo long now i dont have "hard" copies anymore. And dont want to "steal" them. So either i find way to fix broken links or what ever it is.. or one day imma have hours of work to do :-/
+
+#11
+
+< >
+
+Showing 1-11 of 11 comments
+
+Per page: 1530 50
+
+Farming Simulator 25 > General Discussions > Topic Details
+
+Date Posted: 23 Nov, 2024 @ 1:31pm
+
+Posts: 11
+
+Discussions Rules and Guidelines

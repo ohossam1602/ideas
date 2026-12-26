@@ -1,0 +1,72 @@
+ADDRESS: https://store.steampowered.com/events/ajaxgetpartnereventspageable/?clan_accountid=0&appid=1149620&offset=99&count=1&l=english
+READ ON: 2026-12-25
+
+{
+ "events": [
+  {
+   "gid": "508448342467936581",
+   "clan_steamid": "103582791465284088",
+   "event_name": "Expand your station with Free Drive-In Cinema DLC – Available Now! 🎬🍿",
+   "event_type": 15,
+   "appid": 1149620,
+   "server_address": null,
+   "server_password": null,
+   "rtime32_start_time": 1741282200,
+   "rtime32_end_time": 1741287601,
+   "comment_count": 0,
+   "creator_steamid": "0",
+   "last_update_steamid": "0",
+   "event_notes": "see announcement body",
+   "jsondata": "{\"localized_subtitle\":[null,null,null,null,null,null,\"\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_summary\":[\"The wait is over! The free Drive-In Cinema DLC for Gas Station Simulator is officially out! This brand-new expansion lets you restore and run your very own drive-in cinema.\",null,null,null,null,null,\"《加油站大亨》免费“汽车影院” DLC 正式上线！全新扩展内容让你亲手打造并经营专属你的汽车影院！\",\"《加油站大亨》免費“汽車影院” DLC 正式上線！全新擴展內容讓你親手打造並經營專屬你的汽車影院！\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_title_image\":[\"e724fdd618435edb5df68e834fb94274b38e2947.jpg\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_capsule_image\":[\"1ba58b84a3d32d2c3d56f1ce29fe22cd12f76164.jpg\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"bSaleEnabled\":false,\"sale_show_creator\":false,\"sale_sections\":[],\"sale_browsemore_text\":\"\",\"sale_browsemore_url\":\"\",\"sale_browsemore_color\":\"\",\"sale_browsemore_bgcolor\":\"\",\"localized_sale_header\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_overlay\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_product_banner\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_product_mobile_banner\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_logo\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"sale_font\":\"\",\"sale_background_color\":\"\",\"sale_header_offset\":530,\"referenced_appids\":[],\"bBroadcastEnabled\":false,\"broadcastChatSetting\":\"hide\",\"default_broadcast_title\":\"#Broadcast_default_title_dev\",\"localized_broadcast_title\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_broadcast_left_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_broadcast_right_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"broadcast_whitelist\":[],\"bScheduleEnabled\":false,\"scheduleEntries\":[],\"automatically_push_updated_source\":false,\"library_spotlight\":true}",
+   "announcement_body": {
+    "gid": "508448342467936582",
+    "clanid": "35762680",
+    "posterid": "0",
+    "headline": "Expand your station with Free Drive-In Cinema DLC – Available Now! 🎬🍿",
+    "posttime": 1741282237,
+    "updatetime": 1741316019,
+    "body": "[h1]Hey, Gas Jockeys! ⛽️[/h1]\n\nThe wait is over! The free Drive-In Cinema DLC for Gas Station Simulator is officially out! This brand-new expansion lets you restore and run your very own drive-in cinema in the middle of nowhere. Fire up the projector, roll out the popcorn, and give your customers an unforgettable movie night under the stars! 🤩\n\nAs always, to celebrate the release of new DLC, our team has managed to prepare their own mov… I mean a trailer that perfectly showcases the magic of drive-in cinema. Check this one out now 👇 \n\n[previewyoutube=38OpYaU4JIc;full][/previewyoutube]\n\nAlong with the DLC release, we've managed to fix some of the issues that were reported by you. Check the full patch notes below. Rest assured, we're still working on some additional fixes that haven't found their way in today's patch. \n\n[h2]Changes[/h2]\n[list]\n[*] Removed old Banners from the intro\n[*] Added various localization improvements\n[*] Added collision avoidance system for cars leaving parking spots\n[*] Spark Plugs are easier to pick up\n[*] Moved the canister to fit the environment properly\n[*] Corrected the position of Junkyard Photo Spot\n[/list]\n\n[h2]Bugfixes[/h2]\n[h3]Base game[/h3]\n[list]\n[*] Fixed a bug that caused a loss of input if the “Party Time is Over” pop-up was shown at the moment of pressing the “Reset” button\n[*] Fixed crash/freeze that occurred when using the “Reset” button after Save/Load\n[*] Fixed a bug where the player couldn’t close “Warning” pop-up if “Party Time is Over” overlayed it\n[*] Fixed a bug with several employees doing the same task\n[*] Fixed a bug that reset the Airbrush color picker to 0 instead of the default value\n[*] Fixed a bug that caused the player to lose input when pressing ‘Esc’ during the Employee Trailer cinematic\n[*] Fixed a bug with immovable decoration over the toilet doors\n[*] Fixed a traffic issue where a car driving to the Car Wash could block cars leaving the parking lot\n[*] Fixed a bug that caused NPC to get stuck in the corner of the Toilet\n[*] Fixed a bug that allowed players to put Tobacco shelves on the Toilet walls\n[*] Fixed a visual bug with an incorrect Upgrade Tree thumbnail for Gas Station lvl 1\n[*] Fixed a bug with missing standing-up animation for Employees\n[*] Fixed a bug that caused Employees to get stuck in one place during a cleaning task\n[*] Fixed visual bug with specific decorations clipping through the walls\n[*] Fixed a bug that caused Employees to miss something to clean\n[*] Fixed a traffic issue that prevented cars from leaving parking from giving way to the cars on the main road\n[*] Fixed a bug that caused Employees to drift from their chairs in certain conditions\n[*] Fixed a bug that caused the Party Evaluation pop-up to block the UI\n[*] Fixed a bug that caused Employees to get stuck between restocking and the Cash Register mini-game\n[*] Fixed a bug that blocked items that fell off the basket\n[*] Fixed a bug that caused Party Bus to block all the other cars leaving the station\n[*] Fixed a text alignment issues in Arabic\n[/list]\n\n[h2]Tidal Wave[/h2]\n[list]\n[*] Fixed a bug that caused Employees to get stuck in the toilet during cleaning\n[/list]\n\n[h2]Stay up-to-date 📰[/h2]\n\nAs always, we’ll be keeping an eye on your feedback and comments. We’d love to hear your thoughts on the new DLC, so let us know what you think in the comment section down below!  We’ve got way more updates in the works, so stay tuned for what’s coming next. Until the next devlog! 👋\n\nhttps://store.steampowered.com/app/3014630/Gas_Station_Simulator__DriveIn_Cinema_DLC/\n\n~Sewek\n\n[i]Once you've gotten the hang of Drive-In Cinema, also try Car Dealer Simulator: Prologue from Garage Monkeys.[/i]\n\nhttps://store.steampowered.com/app/3115010",
+    "commentcount": 32,
+    "tags": [
+     "mod_reviewed",
+     "ModAct_1278681683_1741284378_0",
+     "ModAct_1598046824_1741317639_4"
+    ],
+    "language": 0,
+    "hidden": 0,
+    "forum_topic_id": "601898176917555476",
+    "event_gid": "508448342467936581",
+    "voteupcount": 426,
+    "votedowncount": 6,
+    "ban_check_result": 0,
+    "banned": 0
+   },
+   "published": 1,
+   "hidden": 0,
+   "rtime32_visibility_start": 1741282200,
+   "rtime32_visibility_end": 0,
+   "broadcaster_accountid": 0,
+   "follower_count": 0,
+   "ignore_count": 0,
+   "forum_topic_id": "601898176917555476",
+   "rtime32_last_modified": 1776794383,
+   "news_post_gid": "0",
+   "rtime_mod_reviewed": 1741317639,
+   "featured_app_tagid": 0,
+   "referenced_appids": [],
+   "build_id": 0,
+   "build_branch": "",
+   "unlisted": 0,
+   "rtime_created": 0,
+   "votes_up": 426,
+   "votes_down": 6,
+   "comment_type": "ForumTopic",
+   "gidfeature": "1628537372818270260",
+   "gidfeature2": "601898176917555476",
+   "video_preview_type": "youtube",
+   "video_preview_id": "38OpYaU4JIc",
+   "clan_steamid_original": "103582791465284088"
+  }
+ ],
+ "success": 1
+}

@@ -1,0 +1,80 @@
+008-pc-building-simulator: 222 quotes of four words or more: 144 found word for word, 0 marked as translated or in own words, 78 to look at.
+ - 00: 'I have seen it all' (N877): not found word for word
+ - 00: 'One more order, then I stop' (P52): only in your notes, not in any collected text
+ - 01: 'my son runs it every day': not found word for word
+ - 01: 'I always test after a change': not found word for word
+ - 01: "is it OK that it's so dusty?": only in your notes, not in any collected text
+ - 01: 'I think I clicked on something bad': only in your notes, not in any collected text
+ - 01: 'I saw some great Plastic White ones': only in your notes, not in any collected text
+ - 01: 'Never give a better part than asked' (P933): only in your notes, not in any collected text
+ - 01: 'all players must use our mouse': not found word for word
+ - 01: 'CPU needs thermal paste': not found word for word
+ - 03: 'the only thing that held me in the game for long' (P232): not found word for word
+ - 03: 'I have no more desire' (N108): not found word for word
+ - 03: 'should be in the base game' (N237): not found word for word
+ - 04: 'like a mad dog': not found word for word
+ - 05: 'missions with a story': not found word for word
+ - 05: 'THE company review site.': only in your notes, not in any collected text
+ - 05: "I'll take a potato chip... and eat it!!!": not found word for word
+ - 05: "Thanks for taking over the PC shop for me, sorry it's not in a better state.": not found word for word
+ - 05: 'Remember to use your thermal paste when putting in a CPU, I almost always forget': not found word for word
+ - 05: 'Terrible! A CPU needs thermal paste! What are you playing at!?': not found word for word
+ - 05: 'I like the guy, but really he has no business working on PCs': not found word for word
+ - 05: 'almost no story; the story is that you are begged for money' (P684): not found word for word
+ - 05: 'please try to mend it.': not found word for word
+ - 05: 'without noticing I began to give him the best parts' (P439): not found word for word
+ - 05: 'Every day I start in the hope that his mail is there tomorrow' (P152): not found word for word
+ - 05: 'I need more power!': only in your notes, not in any collected text
+ - 05: 'I am the one you knew as Giovanna': only in your notes, not in any collected text
+ - 05: 'My PC behaves strangely.': not found word for word
+ - 05: 'the kind ghost pays punctually': not found word for word
+ - 05: "HOW DO I SEND AN EMAIL / GOOGLE HOW DO I SEND AN EMAIL / WHY ISN'T THIS WORKING / HELP": not found word for word
+ - 05: 'Except for the special characters all mails are generated' (P486): not found word for word
+ - 05: "Hey champ! How's your head? The doc said you might have some gaps in your memory.": only in your notes, not in any collected text
+ - 05: "just kidding about that last one. You're tech support": only in your notes, not in any collected text
+ - 05: "I don't want to let anybody down": not found word for word
+ - 05: 'must I really clean up after these people?' (P704): not found word for word
+ - 05: 'This update with the new campaign is really nice' (P411): not found word for word
+ - 06: 'I never expected to hear Fleetwood Mac, the Bee Gees, Grover Washington in a video game ... Hearing I Will Survive while' (P556): not found word for word
+ - 06: 'lives in my head forever': cited as P195, but it stands in N857
+ - 07: 'CPU needs thermal paste': not found word for word
+ - 07: 'why does nothing happen?': not found word for word
+ - 07: 'buy the same again': not found word for word
+ - 07: 'Putting the information on the paper note at the bench would have solved this ... let me make my own notes, I am not a c' (N269): not found word for word
+ - 07: 'Please add an estimate sheet' (N122): not found word for word
+ - 07: "I didn't really understand it" (P120): not found word for word
+ - 07: 'I have no arm ... and wanted to use the forward and back buttons of the mouse ... please help me, I want to play': not found word for word
+ - 07: 'what is missing now': not found word for word
+ - 08: 'just one more job': not found word for word
+ - 08: 'I can do this now': not found word for word
+ - 08: 'just one more job': not found word for word
+ - 08: 'Seeing the rating climb steadily from one star when I took over to more than four, I was happier than anyone' (P238): not found word for word
+ - 08: 'Crooks are made, not born': only in your notes, not in any collected text
+ - 08: 'Every day I just want to receive his mail the next day' (P152): not found word for word
+ - 08: 'The moment I chose the light, my Razer gear changed too. That scared me' (P143): not found word for word
+ - 08: 'Thanks to the devs for this great new chance to experience the game' (P411): not found word for word
+ - 08: 'at New Year I cleaned my first computer': not found word for word
+ - 09: 'One PC is curiosity, ten are skill, five hundred are a brain haemorrhage' (N552): not found word for word
+ - 09: 'something is wrong, take it back': not found word for word
+ - 09: 'generation 1 to 12': not found word for word
+ - 09: 'a kind of office' (N237): not found word for word
+ - 09: 'He has a budget, I met his wish within it, he should pay me the whole budget' (N389): only in your notes, not in any collected text
+ - 09: 'a simulator of starting 3DMark' (N43): not found word for word
+ - 09: 'about 3,400 to 3,700': not found word for word
+ - 10: 'now I dare to do it at home': not found word for word
+ - 11: 'Builds on 08-1': not found word for word
+ - 11: 'new PCs with real brands': not found word for word
+ - 11: 'try this at home': not found word for word
+ - 11: 'never do this at home': not found word for word
+ - 11: 'it must not stutter at the wedding film': not found word for word
+ - 11: "it was my mother's, nothing new in it, please": not found word for word
+ - 11: 'two wishes still open. Hand over anyway?': not found word for word
+ - 11: 'The left lamp still flickers': not found word for word
+ - 11: 'Shall screws go by one touch from now on?': not found word for word
+ - 11: 'about 3 to 4 of 5': not found word for word
+ - 11: 'a computer that fits into a bread box': not found word for word
+ - 11: 'the quietest radio of the world': not found word for word
+ - 11: 'Mrs. ... comes for her lamp today': not found word for word
+ - 11: 'Did you hold your breath when you pressed the switch?': not found word for word
+ - 11: 'go on, it must crack': not found word for word
+Look at each: correct the wording or the number; mark a translation with '(translated)'; take the quotation marks off your own words; leave texts read from a picture or the game's screen if you saw them there. Never keep a quote that nobody said.

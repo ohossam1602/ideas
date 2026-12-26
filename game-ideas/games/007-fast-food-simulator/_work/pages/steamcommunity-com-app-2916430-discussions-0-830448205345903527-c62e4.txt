@@ -1,0 +1,92 @@
+ADDRESS: https://steamcommunity.com/app/2916430/discussions/0/830448205345903527/
+READ ON: 2026-12-25
+
+# Your save game slots are not showing? Check here! :: Fast Food Simulator General Discussions
+
+Store Page
+
+Fast Food Simulator
+
+All Discussions Screenshots Artwork Broadcasts Videos News Guides Reviews
+
+### Fast Food Simulator
+
+Store Page
+
+View Stats:
+
+Global Achievements
+
+Fast Food Simulator > General Discussions > Topic Details
+
+This topic has been pinned, so it's probably important
+
+Ayboi
+
+View Profile View Posts
+
+[developer]
+
+12 Dec, 2024 @ 1:22pm
+
+Report this post
+
+Your save game slots are not showing? Check here!
+
+Hello everyone! If you cannot see your save games when trying to play, I am going to provide some steps in order to solve that issue. Let's start!
+
+WARNING!!! THIS WILL OVERRIDE/DELETE YOUR EXISTING SAVES
+
+1. First, go to your steam library, and right click Fast Food Simulator. Then select Properties, and disable Keeping game's saves in the Steam Cloud
+
+2. Then, go to: "C:\Users\YOUR_PC_NAME\AppData\Local\ProjectBakery" and delete this folder. (Replace YOUR_PC_NAME with your pc name)
+
+3. Now you can launch the game and try to create a new save.
+
+If you didn't encounter any problems until here, follow the steps below.
+
+4. Now quit the game after creating a save.
+
+5. Enable Steam Cloud (See first step)
+
+6. Launch the game.
+
+7. You will encounter a pop-up saying Cloud Conflict, select Local Save
+
+And you should now be able to see the save game slots again.
+
+Last edited by Ayboi; 15 Dec, 2024 @ 10:55am
+
+< >
+
+Showing 1-0 of 0 comments
+
+< >
+
+Showing 1-0 of 0 comments
+
+Fast Food Simulator > General Discussions > Topic Details
+
+Date Posted: 12 Dec, 2024 @ 1:22pm
+
+Posts: 0
+
+Discussions Rules and Guidelines
+
+More discussions
+
+462
+
+Bug Reports and Issues: Report Here!
+
+18
+
+Playtest Bug Reports Here!
+
+0
+
+BBQ Sauce
+
+10
+
+Stock disappeared from fridge overnight

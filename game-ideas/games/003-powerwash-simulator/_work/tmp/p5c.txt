@@ -1,0 +1,5 @@
+<<<OLD
+| Fairy Godmother's potion factory, spells in the Alice and Shrek packs | a paint or perfume factory with wrong mixtures |
+===NEW
+| Fairy Godmother's potion factory, spells in the Alice and Shrek packs, the witch's house of the Halloween job | a paint or perfume factory with wrong mixtures; a lighthouse keeper's cottage on a stormy autumn night |
+>>>

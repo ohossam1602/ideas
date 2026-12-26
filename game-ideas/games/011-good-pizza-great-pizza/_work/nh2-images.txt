@@ -1,0 +1,26 @@
+     ?  og:image  ->  https://www.nationhive.com/sites/www.nationhive.com/files/styles/article_node/public/2023-05/pizza_chap2_thumbnail.jpg?itok=nj8yoVUZ
+     ?  linked picture  ->  https://www.nationhive.com/sites/www.nationhive.com/files/games/bonne-pizza-super-pizza/pizza_chap2_proprio1.jpg
+   500  -  ->  https://www.nationhive.com/sites/www.nationhive.com/files/games/bonne-pizza-super-pizza/pizza_chap2_proprio1-mini.jpg
+     ?  linked picture  ->  https://www.nationhive.com/sites/www.nationhive.com/files/games/bonne-pizza-super-pizza/pizza_chap2_proprio2.jpg
+   500  -  ->  https://www.nationhive.com/sites/www.nationhive.com/files/games/bonne-pizza-super-pizza/pizza_chap2_proprio2-mini.jpg
+     ?  linked picture  ->  https://www.nationhive.com/sites/www.nationhive.com/files/games/bonne-pizza-super-pizza/pizza_chap2_proprio3.jpg
+   500  -  ->  https://www.nationhive.com/sites/www.nationhive.com/files/games/bonne-pizza-super-pizza/pizza_chap2_proprio3-mini.jpg
+     ?  linked picture  ->  https://www.nationhive.com/sites/www.nationhive.com/files/games/bonne-pizza-super-pizza/pizza_chap2_members1.jpg
+   500  -  ->  https://www.nationhive.com/sites/www.nationhive.com/files/games/bonne-pizza-super-pizza/pizza_chap2_members1-mini.jpg
+     ?  linked picture  ->  https://www.nationhive.com/sites/www.nationhive.com/files/games/bonne-pizza-super-pizza/pizza_chap2_members2.jpg
+   500  -  ->  https://www.nationhive.com/sites/www.nationhive.com/files/games/bonne-pizza-super-pizza/pizza_chap2_members2-mini.jpg
+     ?  linked picture  ->  https://www.nationhive.com/sites/www.nationhive.com/files/games/bonne-pizza-super-pizza/pizza_chap2_members3.jpg
+   500  -  ->  https://www.nationhive.com/sites/www.nationhive.com/files/games/bonne-pizza-super-pizza/pizza_chap2_members3-mini.jpg
+     ?  linked picture  ->  https://www.nationhive.com/sites/www.nationhive.com/files/games/bonne-pizza-super-pizza/pizza_chap2_momie1.jpg
+   500  -  ->  https://www.nationhive.com/sites/www.nationhive.com/files/games/bonne-pizza-super-pizza/pizza_chap2_momie1-mini.jpg
+     ?  linked picture  ->  https://www.nationhive.com/sites/www.nationhive.com/files/games/bonne-pizza-super-pizza/pizza_chap2_momie2.jpg
+   500  -  ->  https://www.nationhive.com/sites/www.nationhive.com/files/games/bonne-pizza-super-pizza/pizza_chap2_momie2-mini.jpg
+     ?  linked picture  ->  https://www.nationhive.com/sites/www.nationhive.com/files/games/bonne-pizza-super-pizza/pizza_chap2_rufus1.jpg
+   500  -  ->  https://www.nationhive.com/sites/www.nationhive.com/files/games/bonne-pizza-super-pizza/pizza_chap2_rufus1-mini.jpg
+     ?  linked picture  ->  https://www.nationhive.com/sites/www.nationhive.com/files/games/bonne-pizza-super-pizza/pizza_chap2_rufus2.jpg
+   500  -  ->  https://www.nationhive.com/sites/www.nationhive.com/files/games/bonne-pizza-super-pizza/pizza_chap2_rufus2-mini.jpg
+     ?  linked picture  ->  https://www.nationhive.com/sites/www.nationhive.com/files/games/bonne-pizza-super-pizza/pizza_chap2_rufus3.jpg
+   500  -  ->  https://www.nationhive.com/sites/www.nationhive.com/files/games/bonne-pizza-super-pizza/pizza_chap2_rufus3-mini.jpg
+     ?  linked picture  ->  https://www.nationhive.com/sites/www.nationhive.com/files/games/bonne-pizza-super-pizza/pizza_chap2_rufus4.jpg
+   500  -  ->  https://www.nationhive.com/sites/www.nationhive.com/files/games/bonne-pizza-super-pizza/pizza_chap2_rufus4-mini.jpg
+[25 pictures; fetch good ones with: gm add NNN https://www.nationhive.com/en/games/good-pizza-great-pizza/guide/chapter-2 ADDRESS ...]

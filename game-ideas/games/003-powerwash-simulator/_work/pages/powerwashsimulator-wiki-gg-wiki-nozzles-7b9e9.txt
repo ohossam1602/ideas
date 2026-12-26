@@ -1,0 +1,278 @@
+ADDRESS: https://powerwashsimulator.wiki.gg/wiki/Nozzles
+READ ON: 2026-12-25
+
+# Nozzles - Official PowerWash Simulator Wiki
+
+From PowerWash Simulator Wiki
+
+Jump to navigation Jump to search
+
+There are 6 nozzles currently available in the game, 2 of which have to be purchased in the Shop.
+
+## Standard Nozzles
+
+Every model of Power Washer comes with four standard nozzles at no additional cost. There are three standard nozzles which form a fan-shaped stream of water and can be oriented either horizontally or vertically with the Rotate Nozzle key (default: R on keyboard). The stream of the red 0° nozzle has a slight change based on its orientation. The range of the standard nozzles increases by around 15% relative to the previous nozzle in order of wide to narrow.
+
+## White - 40°
+
+Standard
+
+Prime Vista PRO
+
+## Info
+
+### Washer(s)
+- Prime Vista 1500
+- Urban X U2
+- Prime Vista 3000
+
+## Info
+
+### Washer(s)
+
+Prime Vista PRO
+
+### White - 40°
+
+"Forms a wide fan of water at the expense of pressure."
+
+The wide, fan-shaped stream of the white 40° nozzle offers the most coverage, but lowest pressure output. This makes for the best area coverage but at the expense of dirt-cutting power and effective range.
+
+## Green - 25°
+
+Standard
+
+Prime Vista PRO
+
+## Info
+
+### Washer(s)
+- Prime Vista 1500
+- Urban X U2
+- Prime Vista 3000
+
+## Info
+
+### Washer(s)
+
+Prime Vista PRO
+
+### Green - 25°
+
+"Provides a good balance between area of effect and pressure."
+
+The green 25° nozzle creates a fan-shaped stream that has slightly less coverage than the white 40°, but has greater power and effective range.
+
+## Yellow - 15°
+
+Standard
+
+Prime Vista PRO
+
+## Info
+
+### Washer(s)
+- Prime Vista 1500
+- Urban X U2
+- Prime Vista 3000
+
+## Info
+
+### Washer(s)
+
+Prime Vista PRO
+
+### Yellow - 15°
+
+"Creates a narrow fan of water and provides strong pressure."
+
+The yellow 15° nozzle is the narrowest of the fan-type nozzles and as a result has the highest pressure output and effective range.
+
+## Red - 0°
+
+Standard
+
+Prime Vista PRO
+
+## Info
+
+### Washer(s)
+- Prime Vista 1500
+- Urban X U2
+- Prime Vista 3000
+
+## Info
+
+### Washer(s)
+
+Prime Vista PRO
+
+### Red - 0°
+
+"Provides the narrowest beam of water for maximum pressure."
+
+The red 0° nozzle sends out a solid stream roughly the diameter of a pencil that provides the most power and effective range of any nozzle, but has a very small area of effect. It's extremely accurate and can be used even at range to target small, troublesome areas.
+
+## Turbo Nozzle
+
+Prime Vista 1500
+
+Urban X U2
+
+Prime Vista 3000
+
+Prime Vista PRO
+
+## Info
+
+### Washer(s)
+
+Prime Vista 1500
+
+### Price
+
+$15.00
+
+## Info
+
+### Washer(s)
+
+Urban X U2
+
+### Price
+
+$75.00
+
+## Info
+
+### Washer(s)
+
+Prime Vista 3000
+
+### Price
+
+$120.00
+
+## Info
+
+### Washer(s)
+
+Prime Vista PRO
+
+### Price
+
+$180.00
+
+## Turbo Nozzles
+
+"A spinning 0 degree nozzle that increases the area of effect while maintaining maximum pressure."
+
+Turbo Nozzles need to be purchased separately in the Shop for each model of Power Washer.
+
+Turbo 0° nozzles have almost the same size, range and power of the standard 0° nozzle, but the nozzle head quickly rotates the stream in small circles to create a larger area of effect. While less accurate over longer ranges, they cover a larger area when the stream is moved at a slow or moderate speed. The Turbo Nozzles cannot be rotated.
+
+The speed at which the Turbo Nozzle spins is dependent on the Extension and Power Washer. The stronger the Power Washer is, or the longer the Extension is, the faster it spins.
+
+## Soap Nozzle
+
+Prime Vista 1500
+
+Urban X U2
+
+Prime Vista 3000
+
+Prime Vista PRO
+
+## Info
+
+### Washer(s)
+
+Prime Vista 1500
+
+### Price
+
+$75.00
+
+## Info
+
+### Washer(s)
+
+Urban X U2
+
+### Price
+
+$375.00
+
+## Info
+
+### Washer(s)
+
+Prime Vista 3000
+
+### Price
+
+$600.00
+
+## Info
+
+### Washer(s)
+
+Prime Vista PRO
+
+### Price
+
+$900.00
+
+## Soap Nozzles
+
+"Used with cleaning liquids to rapidly cut through all dirt types."
+
+Soap Nozzles need to be purchased separately in the Shop for each model of Power Washer.
+
+Due to their low pressure, they are much less effective at longer ranges. They have slightly more range than the standard green nozzle but have less range than the standard yellow nozzle. The Soap Nozzles cannot be rotated.
+
+They have practically no effect without Cleaning Liquids. With the right Cleaning Liquids for the materials that have to be cleaned, they can get almost any dirt clean and can be used to quickly cover large areas or stubborn dirt types.
+
+## Triple Tip Nozzle
+
+## Info
+
+### Washer(s)
+
+Prime Vista PRO
+
+### Unlocked at
+
+Ancient Statue (5 stars); 165 stars total
+
+### Price
+
+$2,400.00
+
+## Prime Vista PRO Triple Tip Nozzle
+
+"A three pronged nozzle that provides high pressure cleaning over a wide area."
+
+The Prime Vista PRO Triple Tip Nozzle is a nozzle unique to the Prime Vista PRO. It has the same effect as three 0° nozzles, making it highly effective at cleaning.
+
+## Trivia
+- There are four associated Achievements. Nozzles are one type of attachment, with Extensions being the other.
+- Fully Equipped (Own the Prime Vista 1500 and three of its attachments).
+- Urban Xpert (Own the UrbanX U2 and four of its attachments).
+- Heavy Hitter (Own the Prime Vista 3000 and five of its attachments).
+- Unlimited Powerwash (Own the Prime Vista PRO and six of its attachments).
+
+## Gallery
+
+Fully Equipped Achievement
+
+Urban Xpert Achievement
+
+Heavy Hitter Achievement
+
+Unlimited Powerwash Achievement
+
+Retrieved from "https://powerwashsimulator.wiki.gg/wiki/Nozzles?oldid=4964"
+
+Category:
+- Nozzles

@@ -1,0 +1,1 @@
+(money|cash).{0,60}(nothing|useless|pile|what|spend|no use|no need|too much|lots|enough|just)|(nothing|what).{0,40}(spend|buy).{0,30}(money|cash)|\d{2,3}k\b|700k|no (use|point) for money|Geld.{0,40}(nichts|zu viel|ausgeben)|argent.{0,40}(rien|trop)|钱.{0,10}(没|花|用)|金.{0,10}(使い道|余)|돈.{0,15}(쓸|남)|деньг.{0,40}(некуда|копи|тратить)|para.{0,30}(harca|birik)

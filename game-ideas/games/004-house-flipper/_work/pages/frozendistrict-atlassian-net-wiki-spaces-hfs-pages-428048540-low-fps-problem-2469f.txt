@@ -1,0 +1,32 @@
+ADDRESS: https://frozendistrict.atlassian.net/wiki/spaces/HFS/pages/428048540/Low+FPS+problem
+READ ON: 2026-12-25
+
+# Confluence Frozen District
+
+While we are putting constant effort into improving game performance, it works fluently only on a handful of laptops.
+Please keep in mind, that if the tips here won't change much, you can ask for a refund on Steam.
+
+##
+How to check if the game should work properly on my laptop?
+
+You can verify if your machine meets all the needed criteria here. If it does, but still doesn't run the game properly, please use the tips below.
+
+If it does not meet the minimal requirements, the tips below might not help you and the game might be unplayable - in that case, refund seems to be a good choice. Buying the game just to test out if it works and then asking for a Steam refund isn't anything wrong. Please keep in mind that Steam has its own rules which you can check on the mentioned page.
+
+## Tips that can help
+
+### Make sure that the game uses the correct graphics card
+
+Many laptops have two graphics cards - the main one, and the one integrated into the CPU of the laptop. In most cases the integrated card is good enough for office work, but not for 3D games.
+
+In some cases, the operating system is assigning the wrong card for the game. It can happen on start, or during gameplay (for example after switching to web browser, or desktop recording software).
+
+Solutions on how to set default graphic card for a particular game depends on your graphic card vendor. Various instructions on how to do that are available on the internet, for example here.
+
+### Connect the charger to your laptop
+
+Most laptops are slower while unplugged (in order to reduce power consumption).
+
+### Change "Quality" to "Ultra Low"
+
+In Settings → Graphics please choose the option shown below:

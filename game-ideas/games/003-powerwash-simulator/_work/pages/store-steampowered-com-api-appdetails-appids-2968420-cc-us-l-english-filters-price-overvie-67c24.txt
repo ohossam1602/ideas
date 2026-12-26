@@ -1,0 +1,18 @@
+ADDRESS: https://store.steampowered.com/api/appdetails?appids=2968420&cc=us&l=english&filters=price_overview
+READ ON: 2026-12-25
+
+{
+ "2968420": {
+  "success": true,
+  "data": {
+   "price_overview": {
+    "currency": "USD",
+    "initial": 2499,
+    "final": 1874,
+    "discount_percent": 25,
+    "initial_formatted": "$24.99",
+    "final_formatted": "$18.74"
+   }
+  }
+ }
+}

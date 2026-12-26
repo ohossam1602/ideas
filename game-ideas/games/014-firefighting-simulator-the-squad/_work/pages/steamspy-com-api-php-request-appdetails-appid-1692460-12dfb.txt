@@ -1,0 +1,25 @@
+ADDRESS: https://steamspy.com/api.php?request=appdetails&appid=1692460
+READ ON: 2026-12-25
+
+{
+ "appid": 1692460,
+ "name": "ACE COMBAT7: SKIES UNKNOWN 25th Anniversary DLC - Cutting-Edge Aircraft Series Set",
+ "developer": "BANDAI NAMCO Studios Inc.",
+ "publisher": "BANDAI NAMCO Entertainment",
+ "score_rank": "",
+ "positive": 0,
+ "negative": 0,
+ "userscore": 0,
+ "owners": "0 .. 20,000",
+ "average_forever": 0,
+ "average_2weeks": 0,
+ "median_forever": 0,
+ "median_2weeks": 0,
+ "price": "1249",
+ "initialprice": "1249",
+ "discount": "0",
+ "ccu": 0,
+ "languages": "English, French, Italian, German, Spanish - Spain, Japanese, Polish, Portuguese - Brazil, Russian, Korean, Traditional Chinese, Spanish - Latin America, Simplified Chinese",
+ "genre": "Action, Simulation",
+ "tags": []
+}

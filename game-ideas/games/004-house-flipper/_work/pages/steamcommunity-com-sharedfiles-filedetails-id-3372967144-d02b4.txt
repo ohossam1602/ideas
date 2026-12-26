@@ -1,0 +1,226 @@
+ADDRESS: https://steamcommunity.com/sharedfiles/filedetails/?id=3372967144
+READ ON: 2026-12-25
+
+# Steam Community :: Guide :: 100% Achievement Guide - Dine Out DLC
+
+Store Page
+
+House Flipper
+
+All Discussions Screenshots Artwork Broadcasts Videos Workshop News Guides Reviews
+
+### House Flipper
+
+Store Page
+
+House Flipper > Guides > Linshi's Guides
+
+This item has been removed from the community because it violates Steam Community & Content Guidelines. It is only visible to you. If you believe your item has been removed by mistake, please contact Steam Support.
+
+This item is incompatible with House Flipper. Please see the instructions page for reasons why this item might not work within House Flipper.
+
+97 ratings
+
+100% Achievement Guide - Dine Out DLC
+
+By Linshi
+
+A complete guide to unlocking achievements from the Dine Out DLC!
+
+1
+
+1
+
+4
+
+3
+
+1
+
+1
+
+9
+
+Award
+
+Favorite
+
+Favorited
+
+Unfavorite
+
+Share
+
+This item has been added to your Favorites.
+
+Created by
+
+Linshi
+Offline
+
+Category: Achievements
+
+Languages: English
+
+Posted
+
+Updated
+
+28 Nov, 2024 @ 9:42am
+
+29 Nov, 2024 @ 6:32pm
+| 6,401 | Unique Visitors
+| 139 | Current Favorites
+
+Guide Index
+
+Overview
+
+Introduction
+
+Achievements
+
+Credits
+
+Comments
+
+Introduction
+
+If you have any tips that can help other players, please share them in the comments.
+
+Achievements
+
+Appetite comes with eating
+
+Complete the first Dine Out job.
+
+The way to one's heart…
+
+Complete five Dine Out jobs.
+
+The cherry on top
+
+Complete all 10 Dine Out jobs.
+
+5 Flipper stars
+
+Use the Universal Cooker to prepare any 5 dishes.
+
+Why live on bread and water?
+
+Earn ~15000$ in total with renting houses
+
+The money variables are stored in game files in Polish currency. The goal for achievement is set for about 50000 PLN which is equal to 14044$ with dollar exchange rate of 3,56:1.
+
+You can see your progress in:
+
+AppData\LocalLow\Empyrean\House Flipper Game\Profiles\Profile 1\PlayerProgress.dat
+
+Variable name:
+
+"moneyEarnedFromRent": 56172.97,
+
+Property manager
+
+Rent any 5 houses.
+
+Land in hot water
+
+On the "Cloud-high Surprise" job fall inside the hole from one floor to another.
+
+Table, Deck Yourself!
+
+Design 10 tablewares.
+
+Don't judge a restaurant by its sign
+
+Customize a neon sign.
+
+Flavours Hunter
+
+Unlock every recipe.
+
+There are 11 hidden recipes on 10 Dine Out jobs, one on each job except "Espresso Tales" which has two.
+
+Credits
+
+Thanks to Trophy Tom for the YouTube videos which were essential in creating this guide.
+
+If the guide was helpful, please leave a positive rating, add to favorites, or thank Trophy Tom under his videos.
+
+Thank you.
+
+13 Comments
+
+< >
+
+1984 Toyota Corolla
+
+10 Jan @ 11:33pm
+
+Nice guide! Small correction-- I believe the achievement "Land in hot water" just requires you to fall through an entresol. I got it from the "Wine and Dine" job
+
+Just Kadda
+
+15 Dec, 2025 @ 5:54am
+
+If i rent my house for a year do i need to sleep for a year to collect the rent? XD
+
+aliciagrohl
+
+15 Aug, 2025 @ 10:25am
+
+Thank you!
+
+AlexaFaie
+
+14 Aug, 2025 @ 2:23pm
+
+Just came here to find the other achievements and it seems that you don't have to be in the "cloud high surprise" job to get that achievement as I've already unlocked it and I'm only just now about to start the job for the first time. So it might just have to be falling from a particular height which that job lets you do.
+
+Mr. Mer
+
+19 Apr, 2025 @ 12:15pm
+
+wowowow
+
+ShaquilleO'atmeal
+
+22 Mar, 2025 @ 7:33pm
+
+Thank you
+
+Vajtekk
+
+7 Jan, 2025 @ 11:49am
+
+absolute cinema
+
+aapolloo
+
+8 Dec, 2024 @ 6:53am
+
+great!
+
+SMUDGE
+
+2 Dec, 2024 @ 2:58am
+
+It worked!Thank you so so much.Now I can rent my house and continue to complete my achievements.Thanks for your help.
+
+Linshi [author]
+
+30 Nov, 2024 @ 7:43am
+
+@SMUDGE
+You need to click "Selll house" and then select renting tab. If you are on the correct one, you will see sliders for rent amount and number of days.
+
+You can complete the task anyway? It is just visual bug or does it make you unable to finish jobs?
+
+< >
+
+Share to your Steam activity feed
+
+You need to sign in or create an account to do that.
+
+Sign In Create an Account Cancel

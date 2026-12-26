@@ -1,0 +1,1 @@
+reputation|relationship|\bperks?\b.{0,40}(\d+ ?%|percent|quality)|(\d+ ?%|percent).{0,40}\bperk|good order|successful order|Ruf\b|Ansehen|репутац|声望|聲望|信誉|評判|평판

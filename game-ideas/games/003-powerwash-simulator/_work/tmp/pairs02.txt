@@ -1,0 +1,219 @@
+<<<OLD
+Complete here: all 100 jobs by name, all washers, nozzles, lances, soaps, dirt levels, all 100 achievements, all known gnome places. Missing: part lists of the single jobs (only a few seen), the whole list of clothes and skins with prices, bronze and silver limits of the challenges. Places searched for these: Steam pages, patch notes, bloxodes wiki, GameRant, TheGamer, Steam guide list.
+===NEW
+Complete here: all 100 jobs by name, all washers, nozzles, lances, soaps, dirt levels, all 100 achievements, the gnome places of the career and of ten bonus jobs, all clothes and washer skins with prices, all challenge limits (section 1), and for 50 jobs the number of parts, the dirt and the climbing aids (section 14). Missing: part lists of the Aquarium, the Submarine, the five later bonus jobs, Halloween House, Ice Rink and the pack jobs; pay and gnome places of the later bonus jobs. Places searched for these: Steam pages, patch notes, the independent wiki (wiki.gg), bloxodes wiki, GameRant, TheGamer, a player's sheet.
+>>>
+<<<OLD
+| Challenge | about 9 jobs, each against water or time or both | 1 | given set |
+===NEW
+| Challenge | 9 jobs, each against water and against time | 1 | given set |
+
+**Challenge limits** (independent wiki, 2026-12-25). Water in litres, time in minutes:seconds; each job gives a fixed washer, lances, nozzles and soap.
+
+| Job | Washer | Water: gold / silver / bronze | Time: gold / silver / bronze |
+|---|---|---|---|
+| Van | PV 1500 | 15 / 20 / 25 | 3:00 / 5:00 / 10:00 |
+| Dirt Bike | PV 1500 | 4 / 5 / 7.5 | 1:10 / 1:20 / 1:30 |
+| Golf Cart | PV 1500 | 4.25 / 5 / 6 | 1:45 / 2:00 / 2:30 |
+| Motorbike and Sidecar | PV 1500 | 15 / 17 / 20 | 3:15 / 3:40 / 4:15 |
+| Vintage Car | PV 3000 | 15.5 / 17 / 18.5 | 6:30 / 7:30 / 8:30 |
+| Fire Truck | PV 3000 | 24 / 27 / 32 | 10:00 / 11:00 / 13:00 |
+| Stunt Plane | PV PRO | 35 / 37.5 / 40 | 9:45 / 10:45 / 12:30 |
+| Back Garden | Urban X | 80 / 95 / 110 | 25:00 / 30:00 / 35:00 |
+| Bungalow | Urban X | 95 / 105 / 115 | 25:00 / 30:00 / 35:00 |
+>>>
+<<<OLD
+| Triple tip | no | no | no | 2,400 | three 0 degree jets side by side; opens after the Ancient Statue (161 stars by the sheet, 165 by bloxodes) |
+===NEW
+| Triple tip | no | no | no | 2,400 | three 0 degree jets side by side; opens after the Ancient Statue (165 stars by bloxodes and the wiki; the sheet says 161) |
+>>>
+<<<OLD
+| **Sum with washer** | 165 | 2,225 | 4,120 | 10,580 | together 17,090 |
+===NEW
+| **Sum with washer** | 165 | 2,225 | 4,120 | 10,580 | together 17,090 |
+
+A short lance adds about 20 percent of range, a long one about 40, the extra-long one 110 to 145 (wiki). Two prices differ on the wiki's shop page: short lance for the PV 3000 250 instead of 200, long lance for the Urban X 200 instead of 250; the total is the same.
+>>>
+<<<OLD
+| 1 Surface | bird droppings, dust, egg, grime, mud, mud splashes, sand | white / white / white / white or green |
+===NEW
+| 1 Surface | bird droppings, dust, egg, grime, mud, mud splashes, sand; also clay, cobwebs, manure, slime, concrete dust, Martian dust and sand, thick dust and grime (wiki) | white / white / white / white or green |
+>>>
+<<<OLD
+| 3 Embedded | algae, lichen, moss | green / white / white / green or yellow |
+===NEW
+| 3 Embedded | algae, lichen, moss, slimy moss | green / white / white / green or yellow |
+>>>
+<<<OLD
+| 5 Stubborn | graffiti, chewing gum | red / yellow / green / yellow |
+| 6 Ingrained | rust, verdigris on bronze | red / red / red / red |
+===NEW
+| 5 Stubborn | graffiti, chewing gum ("bubble gum"), flaky paint | red / yellow / green / yellow |
+| 6 Ingrained | rust, verdigris on bronze, concrete, ore, barnacle shells | red / red / red / red |
+>>>
+<<<OLD
+Special kinds in single places: cracked paint (Ferris Wheel), "bubble gum" (Forest Cottage), "milkshake" (Subway, Ferris Wheel pods), barnacle shells (Lost City Palace), paintball paint, ice cream and soot (Santa's Workshop), glitter (Shrek), "bio-residue" (Midgar). The PRO column is a guess for levels 2 to 5: the source only says in other words that green takes grime with ease, yellow the rest, red the rust, and white little more than surface dirt.
+===NEW
+Dirt found in only a few places: "milkshake" (Subway, Ferris Wheel), paintball paint (Paintball Arena), ice cream, soot, coal and toy paint (Santa's Workshop), grease and hot sauce (Food Truck), glitter (Shrek), "bio-residue" (Midgar). The levels follow two developer logs of 2021; the wiki today puts grime stains one level lower (3) and milkshake on level 2. Which dirt sits in which job: section 14. The PRO column is a guess for levels 2 to 5: the source only says in other words that green takes grime with ease, yellow the rest, red the rust, and white little more than surface dirt.
+>>>
+<<<OLD
+| Soap | For |
+|---|---|
+| Multi-purpose | everything without a soap of its own, for example a garage roof (picture 024); best-selling (Dev Log 70) |
+| Metal | bodywork, pipes, rust; second best-selling |
+| Glass | windows, mirrors |
+| Wood | fences, huts |
+| Stone | walls, paving, the palace (picture 063) |
+| Plastic | for example the seats of a bench in the subway |
+
+10 dollars a bottle of one litre. In the first version there were also "Wheel" and a dearer "Universal" (15).
+===NEW
+| Soap | For | Bottles on sale over the whole career (wiki) |
+|---|---|---|
+| Multi-purpose | everything without a soap of its own, for example a garage roof (picture 024); best-selling (Dev Log 70) | 43 |
+| Metal | bodywork, pipes, rust; second best-selling | 41 |
+| Glass | windows, mirrors | 25 |
+| Wood | fences, huts | 36 |
+| Stone | walls, paving, the palace (picture 063) | 27 |
+| Plastic | for example the seats of a bench in the subway | 27 |
+
+10 dollars a bottle of one litre; all 199 together cost 1,990. Only some are on sale at any moment, finished jobs open more; free play gives soap without limit, challenges and bonus jobs a fixed amount (wiki). In the first version there were also "Wheel" and a dearer "Universal" (15).
+>>>
+<<<OLD
+Pay = parts + bonus in game dollars (player sheet). "Opens with" = stars needed in earlier jobs. Pictures of nearly all jobs are in `images/`.
+===NEW
+Pay = parts + bonus in game dollars (player sheet; the wiki gives the same 38 pairs). "Opens with" = stars needed in earlier jobs. Pictures of nearly all jobs are in `images/`; sizes and dirt are in section 14.
+>>>
+<<<OLD
+| 15 SUV | Garage, Beth Ryerson | Cottage 5, Motorbike 5 | 100 + 50 | Family car under red-brown mud | standing on the bench |
+===NEW
+| 15 SUV | Garage, Beth Ryerson | Cottage 5, Motorbike 5 | 100 + 50 | Family car under red-brown mud | just standing on the floor, left of the workbench |
+>>>
+<<<OLD
+| 19 Fire Helicopter | Fire Station, Denver Drill | Truck 5, Grandpa 5, Camper 5, Skatepark 5 | 400 + 200 | Large red and yellow machine: 6 rotor blades, mast, snorkel, 13 kinds of parts | bushes in the back corner |
+===NEW
+| 19 Fire Helicopter | Fire Station, Denver Drill | Truck 5, Grandpa 5, Camper 5, Skatepark 5 | 400 + 200 | Large red and yellow machine: 6 rotor blades, mast, snorkel, 13 windows, 8 hydraulic pipes | bushes in the back corner |
+>>>
+<<<OLD
+| 27 Private Jet | Main Hangar, Blake Private Airport, Blake Thrust | Drill 5, Skelter 3 | 750 + 50 |
+===NEW
+| 27 Private Jet | Main Hangar, Blake Private Airport, Blake Thrust | Skelter 3 | 750 + 50 |
+>>>
+<<<OLD
+| Turning wheel with star centre, pods with own small dirt stories, big sign, ticket desk, cracked paint | first in the queue for the Helter Skelter |
+===NEW
+| Turning wheel with star centre, pods with own small dirt stories, big sign, ticket desk, cracked paint | on top of the Helter Skelter behind, as if waiting to slide |
+>>>
+<<<OLD
+| Pyramid on new land from the sea; front gate, halls, wall paintings of all your jobs; barnacles, algae; third giant; ending | royal gnome at the entrance |
+===NEW
+| Pyramid on new land from the sea; front gate, halls, wall paintings of all your jobs; barnacles, algae; third giant; ending | special gnome in the main entrance (royal, TheGamer; dressed as a Pacifist, wiki) |
+>>>
+<<<OLD
+| Job | Came with | Place, client, pay | What it is |
+|---|---|---|---|
+| Mars Rover | early access start, 2021 | Mars, Harper Shaw, 15 | White rover with a drone; low gravity; a hidden hatch in the hill behind; ends as a dream |
+| Steam Locomotive | after a vote, 2022 | Desert, Bertha Jefferson, 300 | Wild West engine with hundreds of named parts; the cab full of small things is a shower of bells |
+| Gnome Fountain | after a vote, 2022 | Recreation Ground, Park Warden, 450 | Round fountain, gnomes make fools of themselves before the gnome king; can be done without ladders |
+| Mini Golf Course | after a vote, 2022 | Recreation Ground, Lady Pip of Loganbury, 575 | "Castle Mini-Putt": 9 holes tell a story from forest to village, dragon cave, castle; about 300 objects |
+| Satellite Dish | Files 1, 2023-04-18 | Desert, Deebo Chubb, 900 | One huge dish on a tower |
+| Solar Station | Files 1 | Desert, Thrust Industries, 1,000 | Panels and water plant; belongs to the mayor's pipeline deal |
+| Food Truck | Files 1 | Recreation Ground, Ella Goode, 500 | Burger truck; her secret ingredient is salt |
+| Paintball Arena | Files 2, 2023-08-31 | Recreation Ground, Dan van Beethoven, 750 | Crates, rocks, barrels under thousands of colour spots |
+| Excavator | Files 2 | 109 Apple Avenue, Maureen Hamilton, 180 | Digger that was itself buried and dug out |
+| Spanish Villa | Files 2 | 9 Jefferson Avenue, Felicia Margarita, 600 | Courtyard with arches, fountain, tiles |
+| Aquarium | Files 3, 2024-07-18, won a vote | Crab Bay, Dr Para Puzosia, 400 | Big windows, tanks, sea signs |
+| Submarine | Files 3, won a vote | Crab Bay Marina, Milly O'Lyda, 125 | Small orange research boat "Rowdy C. Life" at a dock |
+| Modern Mansion | Files 4, 2024 August | Devon King; pay not found | White box house with angry graffiti of unpaid builders |
+| Fire Plane "Sky Whale" | Files 4 | High Fallooting Aerodrome, Floraine Perez; pay not found | Flying boat with a whale's smile |
+| Dessert Parlour | Files 5, 2025-04-17 | Gemma Smetana; pay not found | Ice cream shop, pink sauce and waffle ceiling, after a raccoon's visit |
+| Subway Train | Files 6, 2025-05-29 | client not found | Two cars; adverts in car A recall your jobs, in car B hint at part 2 |
+| Sculpture Park | Files 6 | Darcy d'Arcy; pay not found | Art works of simple shapes: a wave, a fish tail, a giant gnome |
+===NEW
+| Job | Came with | Place, client, pay | What it is | Hidden gnome (wiki) |
+|---|---|---|---|---|
+| Mars Rover | version 0.3, early access, 2021 | Mars, Harper Shaw, 15 | White rover with a drone; low gravity; a hidden hatch in the hill behind; ends as a dream | Martian gnome on the hatch at the end of the footprints |
+| Steam Locomotive | version 0.9, May 2022 | Desert, Bertha Jefferson, 300 | Wild West engine with hundreds of named parts; the cab full of small things is a shower of bells | in the boarded door of the souvenir shop |
+| Gnome Fountain | version 0.9, won a vote | Recreation Ground, Park Warden, 450 | Round fountain, gnomes make fools of themselves before the gnome king; can be done without ladders | on the red umbrella of a food cart |
+| Mini Golf Course | version 0.9, won a vote | Recreation Ground, Lady Pip of Loganbury, 575 | "Castle Mini-Putt": 9 holes tell a story from forest to village, dragon cave, castle; about 300 parts | inside the castle of hole nine |
+| Satellite Dish | Files 1, 2023-04-18 | Desert, Deebo Chubb, 900 | One huge dish on a tower | behind a dead tree by a white camper |
+| Solar Station | Files 1 | Desert, Thrust Industries, 1,000 | Panels and water plant; belongs to the mayor's pipeline deal | on a far rock |
+| Food Truck | Files 1 | Recreation Ground, Ella Goode, 500 | Burger truck; her secret ingredient is salt | on a branch of the big tree |
+| Paintball Arena | Files 2, 2023-08-31 | Recreation Ground, Dan van Beethoven, 750 | Crates, rocks, barrels under thousands of colour spots | in the mine cart under the red fort |
+| Excavator | Files 2 | 109 Apple Avenue, Maureen Hamilton, 180 | Digger that was itself buried and dug out | two: on the hammock, and half buried in the dirt mound |
+| Spanish Villa | Files 2 | 9 Jefferson Avenue, Felicia Margarita, 600 | Courtyard with arches, fountain, tiles | two, sitting in a boat on the lake |
+| Aquarium | Files 3, 2024-07-18, won a vote | Crab Bay, Dr Para Puzosia, 400 | Big windows, tanks, sea signs | none named |
+| Submarine | Files 3, won a vote | Crab Bay Marina, Milly O'Lyda, 125 | Small orange research boat "Rowdy C. Life" at a dock | none named |
+| Modern Mansion | Files 4, 2024 August | Devon King; pay not found | White box house with angry graffiti of unpaid builders | not found |
+| Fire Plane "Sky Whale" | Files 4 | High Fallooting Aerodrome, Floraine Perez; pay not found | Flying boat with a whale's smile | not found |
+| Dessert Parlour | Files 5, 2025-04-17 | Gemma Smetana; pay not found | Ice cream shop with a pink-and-white striped ceiling, pink sauce everywhere, after a raccoon's visit | not found |
+| Subway Train | Files 6, 2025-05-29 | client not found | Two cars; adverts in car A recall your jobs, in car B hint at part 2 | not found |
+| Sculpture Park | Files 6 | Darcy d'Arcy; pay not found | Art works of simple shapes: a wave, a fish tail, a giant gnome | not found |
+>>>
+<<<OLD
+| Santa's Workshop | 2023-12-14 | Soot and ice cream over tree, toys, sweets; knitted suit |
+| Cruise Ship Sun Deck | 2024-08-01 | Pool, slide, deck chairs, a mess of gulls and fried food |
+===NEW
+| Santa's Workshop | 2023-12-14 | Soot and ice cream over tree, toys, sweets; knitted suit; client French Bob, pays 500 |
+| Cruise Ship Sun Deck | 2024-08-01 | Pool, slide, deck chairs, a mess of gulls and fried food; client Mary Seles, pays 300 |
+>>>
+<<<OLD
+100 on Steam: 40 for the main game, 10 for each of the six paid packs. "Steam" = share of owners who have it (2026-12-25); fourteen values are not shown on the page without sign-in.
+===NEW
+100 on Steam: 40 for the main game, 10 for each of the six paid packs. "Steam" = share of owners who have it (2026-12-25). Fourteen values are not shown on the Steam page without sign-in; for them the PlayStation share is given, marked PS (platprices trophy guide, date of the figures not stated).
+>>>
+<<<OLD
+| StegoScore | roll the football up the stegosaurus slide | not shown |
+| Gutted | Bungalow: gutters last | not shown |
+| Sole Task | Shoe House: sole last | not shown |
+| Delaying the Inevitable | Washroom: toilets, seats, lids last | not shown |
+| Shine Bright | Helter Skelter: parts with bulbs first | not shown |
+| Suspicious Modifications | Private Jet: laser and anti-gravity first | not shown |
+| Tyresome | Monster Truck: tyres first | not shown |
+| Blast from the Past | Subway: advert boards first | not shown |
+| Bucket List | Ancient Statue: knock over four buckets | not shown |
+| Delicate Excavation | Ancient Monument only with the white nozzle | not shown |
+| All Hands on Deck | Fishing Boat: bow, steps, main deck first | not shown |
+| Good Dings to Come | clean 95 percent of a job without finishing one part | not shown |
+| Going for Gold | one gold medal in challenge mode | not shown |
+| Gold Standard | five gold medals | not shown |
+===NEW
+| StegoScore | roll the football up the stegosaurus slide | PS 3.9% |
+| Gutted | Bungalow: gutters last | PS 4.0% |
+| Sole Task | Shoe House: sole last | PS 3.9% |
+| Delaying the Inevitable | Washroom: toilets, seats, lids last | PS 2.9% |
+| Shine Bright | Helter Skelter: parts with bulbs first | PS 2.8% |
+| Suspicious Modifications | Private Jet: laser and anti-gravity first | PS 2.9% |
+| Tyresome | Monster Truck: tyres first | PS 3.0% |
+| Blast from the Past | Subway: advert boards first | PS 3.0% |
+| Bucket List | Ancient Statue: knock over four buckets | PS 2.8% |
+| Delicate Excavation | Ancient Monument only with the white nozzle | PS 2.5% |
+| All Hands on Deck | Fishing Boat: bow, steps, main deck first | PS 2.7% |
+| Good Dings to Come | clean 95 percent of a job without finishing one part | PS 3.0% |
+| Going for Gold | one gold medal in challenge mode | PS 1.8% |
+| Gold Standard | five gold medals | PS 1.2% |
+>>>
+<<<OLD
+| Kind | Known pieces and prices |
+|---|---|
+| Gloves | orange rubber (start); PowerWash Logo 50, Blue 50, Lava 100, Lime 100, Octopus 200, Dirt Hunter 200 (picture `020-shop-gloves.jpg`) |
+| Suits | from 50 dollars; many plain colours; most bought: black suit with logo gloves (Dev Log 70); each season and pack brings its own |
+| Washer skins ("Modifications") | Space Cadet (PV 1500, 25), Retro (Urban X), Carbon and others for the PRO, flowers, green with gold ornament, red worn metal, snowflakes, brass with dial (Wallace & Gromit), sword handle (Shrek) |
+| Research rewards | three washer skins and more from the Oxford study, later for everybody |
+| Rule | All bought with game money, never real money, no random boxes (Dev Log 20). Pack clothes could at first be worn only in their own pack; players complained (N683, P533) |
+===NEW
+| Kind | Known pieces and prices |
+|---|---|
+| Suits | 9: blue (worn from the start); black, green, orange, pink, purple, red, white, yellow 50 each (wiki); seasons and packs bring their own |
+| Gloves | 14: yellow rubber (from the start); PowerWash Logo, blue, red, orange, green, purple, white, black, pink 50 each; Lava and Lime 100; Octopus and Dirt Hunter 200 (wiki; shop picture `020-shop-gloves.jpg`) |
+| Washer skins ("Modifications") | 10 on sale: PV 1500 Space Cadet 25; Urban X Retro 50, Jungle 100; PV 3000 Industrial Red 100, Doughnut Pink 250, Ornate 500; PRO Carbon 250, Flower Power 500, Gold 1,000, Pacifist 2,000 (opens after the Lost City). Packs and seasons add their own (brass with a dial for Wallace & Gromit, sword handle for Shrek, snowflakes) |
+| Research rewards | one suit, gloves and three washer skins, at first only for players of the Oxford research version; the skins went into the shop for everybody with the Alice pack (patch note, 2024-07-02) |
+| Sum | all clothes and skins on sale cost 6,225 dollars (my sum); most bought: black suit with logo gloves (Dev Log 70) |
+| Where seen | gloves when a lance is fitted; the suit only in the end film and in co-op (wiki) |
+| Rule | All bought with game money, never real money, no random boxes (Dev Log 20). Pack clothes could at first be worn only in their own pack; players complained (N683, P533) |
+>>>
+<<<OLD
+garden gnomes in every career job, a clown, monk, royal, marble and alien gnome as special forms
+===NEW
+garden gnomes in every career job, clown, monk, Martian and Pacifist (or royal) gnomes and a marble one in Croft Manor as special forms
+>>>

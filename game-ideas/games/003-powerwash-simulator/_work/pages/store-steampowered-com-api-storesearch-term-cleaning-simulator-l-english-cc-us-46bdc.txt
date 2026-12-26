@@ -1,0 +1,176 @@
+ADDRESS: https://store.steampowered.com/api/storesearch/?term=cleaning+simulator&l=english&cc=US
+READ ON: 2026-12-25
+
+{
+ "total": 10,
+ "items": [
+  {
+   "type": "app",
+   "name": "Cleaning Simulator",
+   "id": 3537950,
+   "price": {
+    "currency": "USD",
+    "initial": 799,
+    "final": 559
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3537950/90858e67d998818609cb7de20ca317d98330e9ca/capsule_231x87.jpg?t=1793989641",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  },
+  {
+   "type": "app",
+   "name": "Rug Cleaning Simulator",
+   "id": 2710530,
+   "price": {
+    "currency": "USD",
+    "initial": 1499,
+    "final": 1124
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2710530/c21c09d841721fc2021b769846cfb0db9600a1e2/capsule_231x87.jpg?t=1796495191",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": true
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Fresh Start Cleaning Simulator",
+   "id": 1856030,
+   "price": {
+    "currency": "USD",
+    "initial": 999,
+    "final": 99
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1856030/capsule_231x87.jpg?t=1792436231",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  },
+  {
+   "type": "app",
+   "name": "Extreme Cleaning Simulator",
+   "id": 3586920,
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3586920/828d1829b04b7b6c031a92ee715acd8adda010a3/capsule_231x87.jpg?t=1797333535",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Pore Cleaning Simulator",
+   "id": 4876150,
+   "price": {
+    "currency": "USD",
+    "initial": 99,
+    "final": 69
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4876150/5074e0d99512d9f19e11d46d980c9d0ac7273917/capsule_231x87.jpg?t=1791764102",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Pool Cleaning Simulator",
+   "id": 2165620,
+   "price": {
+    "currency": "USD",
+    "initial": 1599,
+    "final": 399
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2165620/capsule_231x87.jpg?t=1797701354",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Japanese Cleaning Simulator",
+   "id": 5795270,
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5795270/1f434e2b15b726da7011f22af0735c452d79913a/capsule_231x87.jpg?t=1798125105",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "SqueeGee: Window Cleaning Simulator",
+   "id": 5424560,
+   "price": {
+    "currency": "USD",
+    "initial": 299,
+    "final": 299
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5424560/ec83afbc01f5e933a644b0a982613de21f71b2f4/capsule_231x87.jpg?t=1796758996",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Big Scoop: Trash Cleaning Simulator",
+   "id": 5492150,
+   "price": {
+    "currency": "USD",
+    "initial": 599,
+    "final": 479
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5492150/5f57d345205620238d5ac4838beb0bfa40f7ac5a/capsule_231x87.jpg?t=1797206883",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  },
+  {
+   "type": "app",
+   "name": "Diver Cleaning Simulator",
+   "id": 5445350,
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5445350/ede4c8d2ce36b7671ba9e59844a3e4a25e372dc7/capsule_231x87.jpg?t=1797600495",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false
+  }
+ ]
+}

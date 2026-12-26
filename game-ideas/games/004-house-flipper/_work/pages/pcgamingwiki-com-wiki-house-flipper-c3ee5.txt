@@ -1,0 +1,303 @@
+ADDRESS: https://www.pcgamingwiki.com/wiki/House_Flipper
+READ ON: 2026-12-25
+
+# House Flipper
+
+- Page
+- Discussion
+- Read
+- View source
+- View history
+
+# House Flipper
+
+From PCGamingWiki, the wiki about fixing PC games
+
+House Flipper
+
+| Developers
+| | Empyrean
+| Formerly | Red Dot Games
+| Publishers
+| | Frozen District
+| | PlayWay
+| Engines
+| Former | Unity 2018[Note 1]
+| | Unity 2019[Note 2]
+| Release dates
+| Windows | May 17, 2018
+| macOS (OS X) | May 17, 2018
+| Reception
+| Metacritic | 67
+| OpenCritic | 61
+| IGDB | 62
+| Taxonomy
+| Monetization | One-time game purchase, DLC
+| Microtransactions | None
+| Modes | Singleplayer
+| Pacing | Real-time
+| Perspectives | First-person
+| Controls | Direct control
+| Genres | Simulation
+| Art styles | Realistic
+| Themes | Contemporary
+| Series | House Flipper
+
+| House Flipper
+| House Flipper | 2018
+| House Flipper VR | 2020
+| House Flipper Pets VR | 2023
+| House Flipper 2 | 2023
+| House Flipper Remastered Collection | 2026
+| ## Contents; 1 Availability; 2 Monetization; 2.1 Microtransactions; 2.2 DLC and expansion packs; 3 Essential improvements; 3.1 Skip intro videos; 4 Game data; 4.1 Configuration file(s) location; 4.2 Save game data location; 4.3 Save game cloud syncing; 5 Video; 6 Input; 7 Audio; 7.1 Localizations; 8 Other information; 8.1 API; 8.2 Middleware; 9 System requirements; 10 Notes; 11 References
+
+House Flipper is a singleplayer first-person simulation game in the House Flipper series. It's subtitled Generalne Remonty Domów in Poland.
+
+General information
+
+Official Discord server
+
+GOG.com Community Discussions
+
+GOG.com Support Page
+
+Steam Community Discussions
+
+## Availability
+| Source | DRM | Notes | Keys | OS
+| Retail | | Cenega version. Steam key obtainable through entering the code from the box on distributor's website. | |
+| Epic Games Store | | | |
+| Green Man Gaming | | | |
+| Humble Store | | | |
+| Microsoft Store | | Xbox Play Anywhere. Included with Xbox Game Pass for PC. | |
+| Steam | | | |
+| GOG.com (unavailable) | | Delisted on March 31, 2023. | |
+
+## Monetization
+| Type | Notes
+| DLC | New houses and mechanics.
+| One-time game purchase | The game requires an upfront purchase to access.
+
+### Microtransactions
+| Type | Notes
+| No microtransactions | None
+
+### DLC and expansion packs
+| Name | Notes |
+| Farm DLC | 1850+ items, 11 houses, 5 empty plots, 11 new jobs, 9 new game mechanics. Part of Everybody Loves Animals! Bundle. |
+| Pets DLC | 800+ items, 11 houses, 11 jobs, adds animals: dogs, cats, rabbits, turtles, parrots, and guinea pigs. Part of Everybody Loves Animals! Bundle. |
+| Luxury DLC | |
+| Cyberpunk DLC | Free. 70+ items, 1 house, hand skin. |
+| HGTV DLC | Collaboration with HGTV. 400+ items, 10 houses, 10 jobs, before/after view for every job. |
+| Garden DLC | 600+ items, 3 houses, 18 jobs, 8 new game mechanics. |
+| Apocalypse DLC | Free. 40+ items, 6 houses, 3 jobs, flamethrower item. |
+| Pop Art Furniture Pack | 120+ items. |
+
+## Essential improvements
+
+### Skip intro videos
+| Use the --skip-logo command line argument
+
+## Game data
+
+### Configuration file(s) location
+| System | Location
+| Windows | HKEY_CURRENT_USER\Software\Empyrean\House Flipper Game
+| Microsoft Store |
+| macOS (OS X) | $HOME/Library/Preferences/unity.Empyrean.Unity-HouseFlipper.plist
+| Steam Play (Linux) | <SteamLibrary-folder>/steamapps/compatdata/613100/pfx/[Note 3]
+
+### Save game data location
+| System | Location
+| Windows | %USERPROFILE%\AppData\LocalLow\Empyrean\House Flipper Game\Profiles %USERPROFILE%\AppData\LocalLow\Empyrean\House Flipper Game\Profiles.backup
+| Microsoft Store |
+| macOS (OS X) | $HOME/Library/Application Support/Empyrean/House Flipper Game/Profiles
+| Steam Play (Linux) | <SteamLibrary-folder>/steamapps/compatdata/613100/pfx/[Note 3]
+
+### Save game cloud syncing
+| System | Native | Notes
+| Epic Games Launcher | |
+| GOG Galaxy | |
+| Steam Cloud | |
+| Xbox Cloud | |
+
+## Video
+
+Graphics Settings
+
+Advanced Graphics Settings
+| Graphics feature | State | Notes
+| Widescreen resolution | |
+| Multi-monitor | |
+| Ultra-widescreen | | Loading screens are stretched.
+| 4K Ultra HD | |
+| Field of view (FOV) | | Between 45° and 90° vertical.
+| Windowed | |
+| Borderless fullscreen windowed | |
+| Anisotropic filtering (AF) | | See the glossary page for potential workarounds.
+| Anti-aliasing (AA) | |
+| Vertical sync (Vsync) | |
+| 60 FPS and 120+ FPS | | In-game FPS Limiter for 24, 25, 30, 48, 60 and 120fps. 120+ can be achieved by changing this setting to "V-Sync", where the framerate will be capped to the monitor's refresh rate (e.g. 144hz)
+| High dynamic range display (HDR) | | See the glossary page for potential alternatives.
+| Color blind mode | | See the glossary page for potential alternatives.
+
+The game engine may allow for manual configuration of the game via its variables. See the Unity page for more details.
+
+## Input
+| Keyboard and mouse | State | Notes
+| Remapping | |
+| Mouse sensitivity | |
+| Mouse acceleration | |
+| Mouse input in menus | |
+| Keyboard and mouse prompts | |
+| Mouse Y-axis inversion | |
+| Controller | |
+| Controller support | |
+| Full controller support | |
+| Controller remapping | | Limited to four preset assignments.
+| Controller sensitivity | | Acceleration is low compared to many other games and cannot be changed, but Steam Input can simulate higher acceleration.
+| Controller Y-axis inversion | |
+| Controller types | |
+| XInput-compatible controllers | |
+| Xbox button prompts | |
+| Impulse Trigger support | |
+| DirectInput-compatible controllers | |
+| Directinput button prompts | |
+| PlayStation controllers | | See the glossary page for potential workarounds.
+| PlayStation button prompts | |
+| Motion sensors support | |
+| Light bar support | |
+| Adaptive trigger support | |
+| DualSense haptic feedback support | |
+| Connection modes |
+| Nintendo controllers | |
+| Nintendo button prompts | |
+| Face button layout support | |
+| Motion sensors support | |
+| Connection modes |
+| Other controller(s) | |
+| Peripheral devices support | |
+| Additional button prompts | | Can be selected in the controller settings.
+| Additional information | |
+| Controller hotplugging | |
+| Input prompt override | |
+| Haptic feedback | |
+| Simultaneous controller+KB/M | | Looking around with the mouse while pressing on gamepad buttons/sticks causes some jitter.
+| Steam Input | |
+| Steam Input API support | |
+| Steam Virtual Gamepad (Legacy mode/Hook input) | |
+| Steam Input prompt modes | |
+| Steam Deck button prompts | |
+| Steam Controller (1st gen) button prompts | |
+| Motion sensors support | |
+| Official controller preset(s) | |
+| Cursor detection | |
+
+## Audio
+
+Audio Settings
+| Audio feature | State | Notes
+| Separate volume controls | | Master, Music, Sound, Ambience
+| Surround sound | |
+| Subtitles | |
+| Closed captions | |
+| Mute on focus lost | |
+
+### Localizations
+| Language | UI | Audio | Sub | Notes
+| English | | | |
+| Simplified Chinese | | | |
+| Traditional Chinese | | | |
+| Czech | | | |
+| Danish | | | |
+| Dutch | | | |
+| French | | | |
+| German | | | |
+| Greek | | | |
+| Hungarian | | | |
+| Italian | | | |
+| Japanese | | | |
+| Korean | | | |
+| Norwegian | | | |
+| Polish | | | |
+| Brazilian Portuguese | | | |
+| Romanian | | | |
+| Russian | | | |
+| Spanish | | | |
+| Turkish | | | |
+| Ukrainian | | | |
+
+## Other information
+
+### API
+| Technical specs | Supported | Notes
+| Direct3D | 11 | The Play HF (use if first option doesn't work, old DX10 launch option uses DirectX 11 feature level 10.0.
+| OpenGL | 4.1 | Mac OS only. Can be chosen as a launch option in Steam.
+| Metal | |
+| Executable | 32-bit | 64-bit | Notes
+| Windows | | |
+| macOS (OS X) | | |
+
+### Middleware
+| | Middleware | Notes
+| Input | Rewired |
+
+## System requirements
+| Windows | macOS (OS X)
+| Windows
+| | Minimum | Recommended
+| Operating system (OS) | 7 | 10
+| Processor (CPU) | Intel Core i3 3.2 GHz AMD Phenom II X4 955 3.2 GHz | Intel Core i5-8400 AMD Ryzen 5 1600
+| System memory (RAM) | 4 GB | 8 GB
+| Storage drive (HDD/SSD) | 6 GB |
+| Video card (GPU) | Nvidia GeForce GTX 560 AMD Radeon R7-260X DirectX 11 compatible | Nvidia GeForce GTX 970 AMD Radeon RX 580
+
+A 64-bit operating system is required.
+| macOS (OS X)
+| | Minimum | Recommended
+| Operating system (OS) | 10.12+ |
+| Processor (CPU) | Intel Core i3 3.2 GHz | Intel Core i5 3.5 GHz
+| System memory (RAM) | 4 GB | 8 GB
+| Storage drive (HDD/SSD) | 6 GB |
+| Video card (GPU) | AMD Radeon R9 M390 | AMD Radeon Pro 580
+
+A 64-bit operating system is required.
+
+## Notes
+- ↑ Unity engine build: 2018.4.22f1
+- ↑ Unity engine build: 2019.4.22f1
+- ↑ 3.0 3.1 Notes regarding Steam Play (Linux) data:
+- File/folder structure within this directory reflects the path(s) listed for Windows and/or Steam game data.
+- Games with Steam Cloud support may also store data in ~/.steam/steam/userdata/<user-id>/613100/.
+- Use Wine's registry editor to access any Windows registry paths.
+- The app ID (613100) may differ in some cases.
+- Treat backslashes as forward slashes.
+- See the glossary page for details on Windows data paths.
+
+## References
+- ↑ Verified by User:Beastman95 on 2020-07-03
+- ↑ Verified by User:Baronsmoki on 2021-11-02
+- ↑ DELISTING: House Flipper, page 1 - Forum - GOG.com - last accessed on 2023-03-27
+- ↑ Command Line Options - Valve Developer Community - last accessed on May 2023
+- ↑ Verified by User:Macgovern on 2026-04-07
+
+In-game Direct3D version number, found in graphics settings, shows what DirectX version and what feature level is being used. In my case, it shows Direct3D 11 (feature level 11.1), while running using the DX10 launch option shows Direct3D 11 (feature level 10.0)
+- ↑ Verified by User:thebradad1111 on 2026-02-27
+
+Version shown in graphics settings
+
+Categories:
+- Windows
+- OS X
+- One-time game purchase
+- DLC
+- No microtransactions
+- Singleplayer
+- Real-time
+- First-person
+- Direct control
+- Simulation
+- Realistic
+- Contemporary
+- Games
+- Pages needing references

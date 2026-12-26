@@ -1,0 +1,123 @@
+ADDRESS: https://store.steampowered.com/api/storesearch/?term=spilled&l=english&cc=US
+READ ON: 2026-12-25
+
+{
+ "total": 7,
+ "items": [
+  {
+   "type": "app",
+   "name": "Spilled! Demo",
+   "id": 2646600,
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2646600/644f9143d83cc37f500943ef759feda213a8a3c8/capsule_231x87.jpg?t=1773754250",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": false
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  },
+  {
+   "type": "app",
+   "name": "Spilled!",
+   "id": 2240080,
+   "price": {
+    "currency": "USD",
+    "initial": 599,
+    "final": 329
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2240080/644f9143d83cc37f500943ef759feda213a8a3c8/capsule_231x87.jpg?t=1785901533",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": false
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  },
+  {
+   "type": "app",
+   "name": "Blood will be Spilled",
+   "id": 880300,
+   "price": {
+    "currency": "USD",
+    "initial": 599,
+    "final": 89
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/880300/capsule_231x87.jpg?t=1762804146",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": false
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Kabsa Spilled?",
+   "id": 4582550,
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4582550/6b6889239c5e83778bfad6ca7e316790c1cb286a/capsule_231x87.jpg?t=1791054743",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  },
+  {
+   "type": "app",
+   "name": "Spilled! Soundtrack",
+   "id": 3503730,
+   "price": {
+    "currency": "USD",
+    "initial": 299,
+    "final": 164
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3503730/0fffd305c0aa5b807c1d868df31dff3271db5327/capsule_231x87.jpg?t=1743082368",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": true
+   },
+   "streamingvideo": false
+  },
+  {
+   "type": "app",
+   "name": "Kabsa Spilled? Demo",
+   "id": 5043820,
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5043820/825ceba3bf23dfe3c4ebdb68c2b206a615ad4158/capsule_231x87.jpg?t=1788282690",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "streamingvideo": false,
+   "controller_support": "full"
+  },
+  {
+   "type": "app",
+   "name": "Blood will be Spilled - Artbook",
+   "id": 1212880,
+   "price": {
+    "currency": "USD",
+    "initial": 199,
+    "final": 79
+   },
+   "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1212880/capsule_231x87.jpg?t=1576776760",
+   "metascore": "",
+   "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": false
+   },
+   "streamingvideo": false
+  }
+ ]
+}

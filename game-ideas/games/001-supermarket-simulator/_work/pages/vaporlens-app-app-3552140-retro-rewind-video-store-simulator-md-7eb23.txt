@@ -1,0 +1,196 @@
+ADDRESS: https://vaporlens.app/app/3552140/retro_rewind_-_video_store_simulator.md
+READ ON: 2026-12-25
+
+Info about Retro Rewind - Video Store Simulator:
+
+Official game description:
+Relive the golden ages of video rentals by opening your very own video store. Rent, sell, organize and build your business from the ground up. Hire staff, manage your team and become the best rental destination in town!
+From taking reservations and charging late fees to recommending movies and preparing delicious snacks, there’s never a dull moment when running your store!
+Customize your walls and floors, decorate with posters and memorabilia and expand your layout to build the video store of your dreams.
+Fill your shelves with thousands of unique movies and video games, each with their own title, genre and hand-drawn cover art! Order them on your old PC or buy exclusive bootleg films from the shady Tape Dealer. Each week will have new releases inspired by real iconic hits of the 80s and 90s.  
+**Additional** **Game Features:**
+*   Build Your Dream Team: Hire staff to give you a hand on daily tasks to run your store.
+*   Manage Your Returns:  Check-in returns in the system, rewind tapes and set aside reserved movies and games for your customers.
+*   Charge Late & Broken Fees: Keep track of late and damaged returns, charge fees and handle customer complaints.
+*   Ban Customers: Use the Customer Profile system to ban troublesome customers and gradually improve your store's clientele.
+*   Evolving Customer Interactions: Seasons, weather and holidays affect gameplay and what your customers rent! Be ready, rainy Friday nights are crazy busy in the store!
+*   Seasons & Festivals: Play through all four seasons as the environment transforms around you. Each season features special holidays and festivals, all brought to life with unique artwork!
+*   Share Movies & Video Games With Your Friends: Every movie and video game can be ordered on your PC with a unique SKU code that you can share with your friends!
+
+Release date: Mar 17, 2026
+
+Categories: Job Simulation, Management Simulation, Store Management, Employee Management, Store Customization, Nostalgic Gameplay, Time Management
+
+Feature scans:
+- MTX: score 5; verdict: Fair / No MTX Evidence; summary: The reviewed feedback describes a paid management sim with no confirmed real-money microtransactions. Multiple reviews explicitly note the absence of a battle pass, a hard-currency shop, or paywalled decorations. DLC requests and price complaints are present but are either speculative future-content wishes or base-price value judgments, neither of which qualifies as predatory MTX evidence.
+- Mods: score 15; verdict: Vanilla Ready; summary: The feedback shows that Nexus Mods are used mainly for optional immersion, real media content, and quality-of-life preferences. Some users call QoL mods 'mandatory,' but they cite tedious returns management rather than crashes, startup failures, or broken quests. No widespread consensus exists that the vanilla game physically requires a community patch to work.
+- Wiki: score 75; verdict: Tier 2 - Spreadsheet Dependency; summary: The reviews are mostly positive and emphasize relaxation, second-screen media, and low-demand play. The only clear external-data dependency is business profit tracking: one reviewer says they cannot check weekly profits without manually entering daily profits into Excel on another PC and requests more business-management controls. That maps to Tier 2 spreadsheet/valuation data, not Tier 1 farming, Tier 3 instructional data, or Tier 4 spatial/bug issues.
+- Proton/Linux: score 42; verdict: Mostly Playable with Minor Proton Tweaks; summary: Linux/Proton feedback is mostly positive: multiple users report flawless or default-Proton operation, including on Debian and Linux Mint. Recurring issues are Linux-specific TV/custom media failures, missing in-game objects, and some Vulkan/Proton crashes addressed by launch options or GE Proton. These are notable but do not indicate a broken build; overall the game is playable with minor to moderate tweaks.
+- Steam Deck: score 55; verdict: Tinkering Required; summary: The Steam Deck experience is generally playable but not seamless. The most frequent friction comes from missing native controller support, reliance on community layouts or manual remapping, mouse-and-keyboard glyphs that do not switch for controller input, and the need to summon the virtual keyboard for some tasks. Linux/Proton stability and missing visual elements are serious concerns for some users, while other reviews report stable 40-60 FPS performance. The game is listed as Playable rather than Verified, so users should expect setup and interface compromises.
+
+- Hardware Profile:
+  - Summary: Across the six largest Windows hardware cohorts, performance is mostly positive, including on lower-VRAM systems. The main exception is the 12-15GB VRAM / 16-31GB RAM cohort, where smooth reports coexist with substantial crash and stutter complaints.
+  - Sample size: 1537 (14% coverage)
+  - Audience skew: Review sample is mostly Windows-based.
+  - Windows 8-11GB VRAM (positive, 354 reports): Most reports describe smooth performance and good optimization, with only isolated crash or visual-glitch complaints.
+  - Windows <8GB VRAM / <16GB RAM (positive, 316 reports): Low-end systems mostly report smooth play and few crashes, though some mention minor stutter, bugs, or settings issues.
+  - Windows 12-15GB VRAM / 16-31GB RAM (mixed, 263 reports): Many users report smooth high-FPS play, but multiple reports cite severe stutter, save or mid-game crashes, and FPS-cap problems.
+  - Windows <8GB VRAM / 16-31GB RAM (positive, 227 reports): Most reviews report smooth 60 FPS performance and few bugs, with only isolated optimization or Linux crash reports.
+  - Windows 12-15GB VRAM / 32GB+ RAM (positive, 106 reports): Reviews consistently report strong optimization and good performance, with only occasional FPS-drop caveats.
+  - Windows 16GB+ VRAM / 32GB+ RAM (positive, 92 reports): High-end systems report stable, stutter-free performance at max settings, with only occasional issues during longer sessions.
+  - Caveats: 1537 of 11350 reviews expose hardware metadata.; Review sample is mostly Windows-based.
+Feature extractions:
+- Community Price:
+  - Community fair range: $10.00 - $15.00
+  - Reasoning: The reviews repeatedly treat the current $19.90 price as too high for the amount of content, with explicit fair-price anchors clustering around $10–$15. Even positive comments often qualify value by recommending a sale or discount, while negative comments directly call $20 overpriced and suggest waiting. This supports a community fair base-game range of roughly $10–$15.
+- Playtime Metrics:
+  - Game completion: 20.0h
+  - Story completion: N/A
+  - Session length: 3.0h
+  - Endgame: 10.0h
+  - Reasoning: The completion reports support a practical gameCompletion estimate near 20 hours: one review says about 16 hours for all achievements and current content, while another reports about 19.9 hours for 100% achievements. A separate review says 10 hours to reach level 20, which supports an endgame threshold around 10 hours for max-level progression. The German session anecdote says 3 hours later, supporting a sessionLength around 3 hours. storyCompletion is null because the game is a management sim with no narrative completion path reported in the evidence.
+- Time-to-fun:
+  - Summary: Retro Rewind is broadly reported as fun and addictive from the outset, especially for players who enjoy nostalgic shop sims and organizing/decorating. Many players then report the loop becoming repetitive and progression slowing after the early hours, particularly before extra employees and late-game content open up.
+  - Stance: Fun then drops
+  - Anchor: N/A
+  - Time to anchor: N/A
+  - Friction: Slow start before the first employee; Manual register, restocking, and rewinding tasks; Repetitive loop after the early hours; Second employee unlocks too late; Progression slows with little late-game content
+  - Unlock drivers: Hiring employees frees time for other store tasks; Leveling unlocks new film genres, furniture, and store expansions; Store customization and decoration make the loop enjoyable; Seasonal events and themed updates add variety; Mods add extra snacks, toys, stations, and movies; Setting personal goals extends engagement after main progression
+  - Conditions: Liking simulation or management games; Nostalgia for 90s video stores and VHS culture; Enjoying organization and decoration; Patience for repetitive tasks; Playing with music or a movie in the background; Not expecting deep strategic tycoon complexity; Setting personal goals after achievements; Stopping before late-game repetition
+- Player Archetypes:
+  - Nostalgic Cozy Storekeeper (buy)
+    - Motivation: Relive 1990s video-store nostalgia and unwind with low-pressure shop management.
+    - Playstyle: Solo, relaxed organization and decoration; avoids time pressure and min-maxing.
+    - Experience: mixed
+    - Purchase stance: buy
+    - Labels: 90s kid; old player
+    - Reference games: N/A
+  - Shop Sim Management Veteran (no buy)
+    - Motivation: Find deep, systems-driven store management with meaningful economic and staffing decisions.
+    - Playstyle: Min-maxing prices, inventory, staff, and expansion; compares mechanics with other shop sims and notices missing agency.
+    - Experience: veteran
+    - Purchase stance: no buy
+    - Labels: N/A
+    - Reference games: Supermarket Simulator; Game Dev Tycoon; Market Simulator
+  - Achievement Progression Grinder (buy)
+    - Motivation: Unlock every upgrade and achievement and complete the progression ladder.
+    - Playstyle: Efficiently grinds XP and money, chases 100% completion, and evaluates the game by endgame content and grind pacing.
+    - Experience: familiar
+    - Purchase stance: buy
+    - Labels: N/A
+    - Reference games: N/A
+  - Co-op Social Player (buy)
+    - Motivation: Share the store-running experience with friends through cooperative multiplayer.
+    - Playstyle: Wants to run the shop together, divide tasks, and socialize rather than play solo.
+    - Experience: mixed
+    - Purchase stance: buy
+    - Labels: N/A
+    - Reference games: N/A
+
+
+Below are summaries of things people say about the game per category.
+Each point is assigned a weight that represents how often it is mentioned across all reviews.
+What players like:
+- Charming and addictive gameplay (weight 0.44): Players frequently describe the game as charming, addictive, and fun, with a well-crafted and satisfying gameplay loop that keeps them engaged.
+- Strong nostalgia factor (weight 0.4): Many reviewers highlight the game's powerful nostalgic feel, evoking memories of the 80s and 90s and bringing back good old days.
+- Blockbuster and video store nostalgia (weight 0.32): The game specifically triggers nostalgia for the Blockbuster video rental experience, reminding players of renting VHS tapes and visiting video stores as kids.
+- Relaxing and cozy experience (weight 0.29): Reviewers find the game simple, cozy, and relaxing, making it a great way to unwind without becoming boring.
+- Retro 90s video store atmosphere (weight 0.28): The game successfully captures the atmosphere of 90s/00s video rental stores, with a retro vibe that enhances the nostalgic experience.
+- Fulfills video store dream (weight 0.13): Players enjoy the fantasy of working at or running a video store, fulfilling a childhood dream and capturing the feeling of the video rental era.
+- Fun store decoration mechanics (weight 0.11): Decorating and organizing the store is frequently mentioned as an enjoyable and satisfying aspect of the game.
+- Smooth and bug-free performance (weight 0.1): The game runs smoothly with no significant bugs or crashes, providing a hassle-free experience on PC.
+- Developers' love and care (weight 0.1): Reviewers note that the developers clearly put love and heart into making the game, which shines through in the final product.
+
+Common complaints:
+- Repetitive gameplay (weight 0.33): Many players find the core gameplay loop repetitive and stale over time, especially after a few hours. This is a recurring complaint across multiple clusters.
+- Overpriced for content (weight 0.12): Players feel the game is too expensive for what it offers, citing a lack of content and polish. The price point is frequently criticized.
+- Slow progression (weight 0.1): Progression is described as glacial or slow, making the game feel like a grind. This is a common pacing issue.
+- Insufficient content (weight 0.1): The game lacks content and feels barebones, with little to dive into. Players note a lack of mechanics and things to do.
+- Lack of pricing control (weight 0.08): Players are frustrated that they cannot set prices for items in the store, which limits management depth. This is a specific missing feature.
+- No endgame content (weight 0.08): After unlocking everything, there is no endgame content, leading to boredom. Players find the late game empty.
+- Limited employee hiring (weight 0.08): Only two managers can be hired, and the second is unlocked very late, limiting store management. Players find this restrictive.
+- Minor bugs present (weight 0.07): Some small bugs are easily fixable but detract from the experience. These include issues with employees and customers.
+- Limited player control (weight 0.05): Players feel they do all the work despite being told they manage the store, with no control over operations. This breaks the management fantasy.
+- Infrequent updates (weight 0.05): Updates are small, delayed, and do not arrive frequently enough to keep the game fresh. This contributes to the feeling of an unfinished game.
+- Employees fall asleep (weight 0.05): Employees randomly fall asleep, which is an annoying bug that affects store operations. This is a specific and recurring issue.
+- Customers refuse payment (weight 0.05): Customers refuse to pay late fees or broken tape fees and leave the store, causing losses. This is a frustrating mechanic.
+- Few customization options (weight 0.05): There are very few room customization items and decorations, limiting personalization. Players want more variety.
+- Shallow gameplay (weight 0.05): Gameplay is shallow with little strategy, lacking depth. Players find it too simple.
+- Controller placement issues (weight 0.04): Using a controller makes it difficult to place signs and names, indicating poor controller support for certain actions. This is a usability issue.
+- Poor controller support (weight 0.04): Controller support does not fully support DualShock or DualSense and is worse than default Steam Input, causing issues for controller users.
+- Unprofitable arcade machines (weight 0.04): Arcade machines are unprofitable with a long payback period and are not usable, making them a bad investment. Players avoid them.
+- Unrealistic tape repair (weight 0.04): The VHS tape repair method is unrealistic, using screwdrivers and scissors to cut tape, which breaks immersion. Players find it odd.
+- No lose condition (weight 0.04): There is no real way to lose, removing challenge and stakes from the game. Players find this reduces engagement.
+
+Gameplay feedback:
+- Video rental store simulator (weight 0.56): The overwhelming core of the game is managing a retro VHS and movie rental shop, including stocking shelves, renting tapes, and serving customers. Players describe it as a first-person store simulation set in an early 90s video store.
+- Simulation and management genre (weight 0.36): Reviewers consistently classify the game as a simulation and management sim, with shop management, inventory, and business tasks. It sits alongside other store and job simulators in the genre.
+- Employee hiring and management (weight 0.27): Players can hire staff called Hires who handle repetitive tasks, though they may quit or call in sick and each handles limited duties. Hiring is tied to progression and unlocks.
+- Progression via unlocks and leveling (weight 0.27): The game uses a leveling and experience system that unlocks employees, equipment, and events over time. Progression goals and upgrades pace the experience.
+- Store customization and decoration (weight 0.27): Extensive store customization lets players buy shelves, arrange aisles, and decorate the interior to their taste. Store design and layout are core parts of gameplay.
+- Store expansion mechanic (weight 0.19): Expanding the store is a central mechanic that lets players grow their shop over time. Growth is tied to adding genres, concessions, arcade machines, and more space.
+- Customer interaction gameplay (weight 0.19): Gameplay includes customer consultations, returns, restocking, and requests like speaking to a manager. Customers may also donate movies.
+- Snacks and concessions sales (weight 0.18): Players can sell snacks, popcorn, and slushies as an additional revenue stream. Concessions are part of the broader store offering.
+- Video game and console rentals (weight 0.16): Beyond movies, players can rent out video games and consoles to customers, including a dedicated games update. This expands the catalog beyond VHS tapes.
+- Calendar events and film releases (weight 0.11): A calendar tracks holidays, seasons, and special events alongside new movie releases. The film catalog includes limited editions, ratings, and thousands of options.
+- Seasonal events and decorations (weight 0.08): The game features seasonal events such as Valentine's Day and Christmas that change store decorations. These events add variety to the shop over the year.
+- Parody movie new releases (weight 0.08): New releases are playful parodies of real film titles, adding humor to the catalog. Release days feature these parody movies in rotation.
+
+Performance notes:
+- Game runs smoothly (weight 0.19): Many reviewers report that the game runs flawlessly or smoothly, including on low-end and older systems. Specific configurations like ROG Ally and Linux Mint also run without issues.
+- Fatal error crashes (weight 0.11): Several users experience fatal error crashes, sometimes hourly, and one reported an AMD driver crash after five days. These crashes severely impact gameplay.
+- Performance issues on low-end (weight 0.06): Some users experience slowdowns with many movies, minor frame drops, or struggles on laptops until graphics are turned down. These are generally minor but noticeable.
+- Crashes tied to specific actions (weight 0.05): Crashes occur around the slushie machine or during checkout, suggesting specific in-game triggers. Lowering shaders, shadows, and resolution stopped the crashing for one user.
+- Linux compatibility issues (weight 0.05): On Linux without GE-Proton, in-store TVs display black and do not work. However, another user reports smooth operation on Linux Mint, indicating mixed compatibility.
+- Motion sickness and FOV issues (weight 0.05): Some players experience motion sickness, which one reviewer blames on the engine. The FOV slider is insufficient to prevent nausea for another user.
+- High PC heat and fan noise (weight 0.04): The game heats up the PC significantly, but one user reported that optimization issues were fixed and fans no longer run at full speed.
+- Memory leak suspected (weight 0.03): One reviewer suspects a memory leak or engine issue and had to cap the game at 60 FPS to avoid crashes. This indicates a potential performance problem.
+- Game does not fully shut down (weight 0.03): The game does not fully shut down when closed, leading to inflated playtime tracking. This is a specific bug affecting tracking accuracy.
+- Occasional fatal error harmless (weight 0.02): An occasional fatal error message appears but has never caused problems or affected gameplay according to one reviewer. This contrasts with more severe crash reports.
+- Low FPS warning (weight 0.02): One reviewer reports an almost constant Low FPS warning, indicating performance issues even if actual frame rate is unclear.
+- Movement feels slower after update (weight 0.02): After an update, movement feels slower according to one reviewer. This suggests a gameplay change that may affect player experience.
+
+Recommendations:
+- Worth the price (weight 0.25): Reviewers feel the game is worth the money and offers good value. Some mention it is especially worth it at a lower price point.
+- Great for simulator fans (weight 0.23): Fans of simulation games will love this title, as it delivers a solid simulator experience. It is highly recommended for anyone who enjoys the genre.
+- Strong overall recommendation (weight 0.2): Many reviewers highly recommend the game without hesitation, often giving it perfect scores. The overall sentiment is overwhelmingly positive.
+- Good for store simulator fans (weight 0.16): The game is highly recommended for those who enjoy store simulation and management, especially if they want something different from the usual repetitive tasks.
+- Appeals to nostalgia (weight 0.16): The game resonates with players who feel nostalgia for the 90s and early 2000s, particularly those who remember video rental stores. It is recommended for nostalgia hunters.
+- Relaxing and cozy (weight 0.11): Players recommend the game as a relaxing experience to unwind with, perfect for casual gamers looking for a cozy game. It is great for turning off your brain after work.
+- Niche appeal for video store enthusiasts (weight 0.08): It appeals to players who have always wanted to run their own video rental store. Recommended for anyone interested in the video store theme.
+
+Other player notes:
+- Upcoming free updates planned (weight 0.38): Multiple reviewers mention that the game has planned free updates, including specific dates like November 5, 2026. These updates are expected to add new features and content.
+- Nostalgic 90s video store vibe (weight 0.21): The game strongly evokes nostalgia for 90s video rental stores like Blockbuster, capturing the feel of browsing VHS tapes. This nostalgic appeal is a key positive for many players.
+- Comparable to other shop sims (weight 0.18): The game is often compared to other shop simulator games like Supermarket Simulator and TCG Card Shop Sim, with some noting it is almost identical. However, others rank it favorably due to its polish.
+- Active development and community feedback (weight 0.17): Developers are actively updating the game, listening to community feedback, and incorporating ideas. The game is under active development by a small team.
+- Video game rentals coming soon (weight 0.14): Upcoming updates will add video games and consoles to the store, expanding the rental options beyond movies. This is eagerly anticipated by players.
+- Supports mods for customization (weight 0.12): The game supports mods, allowing players to create and use custom covers and other content. The modding community enhances the experience, such as with real movie mods.
+- Frequently discounted and inexpensive (weight 0.08): Reviewers note that the game is often on sale and sold at a low price, making it an affordable purchase. This accessibility is a point of praise.
+- Demo available before purchase (weight 0.08): A demo is available that offers nearly the full game experience with extra mini-games, allowing players to try before buying. Many players appreciated playing the demo for over an hour before deciding to purchase.
+- Feels unfinished, not early access (weight 0.08): Some reviewers feel the game is unfinished and lacks content, and are surprised it is not labeled as early access. It is sold as finished but has the content level of an early access title.
+- Around 20 hours to max level (weight 0.08): Players report reaching the highest level in around 20 hours, with actual gameplay content lasting about 3 hours. Completion time is around 12 to 22 hours.
+- Achievements and unlock progression (weight 0.04): The game includes achievements and store unlock progression, giving players goals to work towards. This adds replay value for some.
+- Not a long-term game (weight 0.04): Reviewers note that it is not a game to play long term, as it lacks the depth of a AAA title that can be played for months. It is seen as a short-term experience.
+
+Emotions:
+- Nostalgia (weight 0.13): The game strongly evokes memories of 1980s and 1990s video rental stores, particularly Blockbuster, Hollywood Video, and local shops. Players recall childhood trips with family, renting VHS tapes and games, and the overall atmosphere of that era. The detailed recreation of the store experience, including VHS tapes, retro decor, and period references, triggers fond memories of youth.
+- Disappointment (weight 0.08): Many players feel let down by the lack of endgame content, shallow economic depth, and repetitive gameplay that becomes tedious after a few hours. The absence of co-op, limited customization, and slow progression also contribute. Some cite technical issues like crashes and poor controller support.
+- Frustration (weight 0.08): Frustration arises from slow progression, grindy mechanics, and ineffective employees that create bottlenecks. Technical problems such as crashes, bugs, and awkward controls add to the annoyance. Customers behaving unreasonably and repetitive tasks further exacerbate the experience.
+- Enjoyment (weight 0.07): Players enjoy the simple, cozy, and customizable gameplay loop of running a video store. The satisfying mechanics, nostalgic atmosphere, and regular updates keep the experience fun. The ability to decorate, restock, and interact with customers provides engaging entertainment.
+- Love (weight 0.06): Reviewers express deep affection for the game's concept, atmosphere, and attention to detail. The nostalgic VHS rental theme, cozy store-growing gameplay, and continuous updates make it a favorite. Many appreciate the freedom to customize and the relaxing yet engaging simulation.
+- Amusement (weight 0.05): The game's humor shines through parody movie titles, ridiculous cover art, and absurd customer behavior. Random phone calls, funny employee traits, and goofy situations like customers throwing merchandise provide comedic relief. These elements make the experience entertaining and lighthearted.
+- Satisfaction (weight 0.05): Satisfaction comes from the detailed management tasks, such as stocking shelves, serving customers, and growing the store. The sense of progression, customization, and seeing investments pay off is rewarding. Players feel productive and organized without it feeling like a chore.
+- Excitement (weight 0.05): Excitement is driven by constant unlocks, upcoming updates, and new content like video game rentals. Seasonal events and hidden features fuel anticipation. Players look forward to expanding their store and discovering new movie references.
+- Relaxation (weight 0.05): The game offers a calm, stress-free experience with no fail states or time pressure. Its cozy atmosphere and simple day-to-day tasks help players unwind. Many use it to relax after work or as a chill activity.
+- Boredom (weight 0.04): Boredom sets in due to repetitive gameplay, linear progression, and a lack of variety after the initial hours. The routine of stocking and checkout becomes monotonous, and unlocks feel unexciting. Many find the game tedious once all content is exhausted.
+- Addiction (weight 0.03): The addictive gameplay loop of stocking, upgrading, and serving customers keeps players hooked. The constant sense of progression and store improvement makes hours pass unnoticed. Many describe it as compelling and hard to put down.
+- Enthusiasm (weight 0.02): Enthusiasm stems from the game's depth, polish, and unique concept. Players praise its management features, progression system, and charming simulator design. Many recommend it to fans of the genre and express eagerness for more content.
+- Annoyance (weight 0.02): Annoyance is caused by repetitive tasks, poor controls, and minor bugs. Customer requests, employee oversights, and tedious decorating processes add to the irritation. Small glitches and unnecessary animations also detract from the experience.
+- Fun (weight 0.02): The game is fun due to its addicting store-running loop, variety of tasks, and charming 90s setting. Expanding the shop, decorating, and interacting with customers provide engaging gameplay. Many find it a delightful simulator.
+- Engagement (weight 0.01): Engagement comes from the constant sense of progression, well-paced unlocks, and seasonal events that keep players interested. The 'just one more turn' feeling and variety of tasks ensure players remain hooked. Regular new content also maintains long-term interest.
+- Anticipation (weight 0.01): Players eagerly await future updates, particularly those adding new features like video game rentals. They look forward to more content, options, and improvements. The game's early access status and developer communication fuel this anticipation.
+- Appreciation (weight 0.01): Appreciation is felt for the developers' care and effort, evident in custom models, seasonal events, and responsive updates. Players value the detailed customization and the love put into the game. The community acknowledges the developers' listening and delivering.
+- Admiration (weight 0.01): Admiration is directed at the love, heart, and soul the developers poured into the game. The beautiful graphics, 90s vibe, and high-quality execution impress players. Many consider it a masterpiece.
+- Mild frustration (weight 0.01): Mild frustration arises from occasional grind, awkward station operation, and limited return stations causing backups. Technical issues like black TVs on Linux and difficulty checking item quantities also contribute. Employees being slow adds to the annoyance.
+- Joy (weight 0.01): Joy is sparked by unlocking new genres, recognizing repeat customers, and the game's cute, nostalgic atmosphere. The vibrant 90s setting and fun interactions bring happiness. Creating and running a VHS store is a joyful experience.}

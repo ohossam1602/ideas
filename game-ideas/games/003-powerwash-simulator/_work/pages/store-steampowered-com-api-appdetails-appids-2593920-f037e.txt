@@ -1,0 +1,177 @@
+ADDRESS: https://store.steampowered.com/api/appdetails?appids=2593920
+READ ON: 2026-12-25
+
+{
+ "2593920": {
+  "success": true,
+  "data": {
+   "type": "dlc",
+   "name": "PowerWash Simulator – Santa's Workshop - Winter 2023",
+   "steam_appid": 2593920,
+   "required_age": 0,
+   "is_free": true,
+   "controller_support": "full",
+   "detailed_description": "Merry Washmas! This winter season we’re giving the gift of sudsy satisfaction in this free seasonal map for PowerWash Simulator. It’s time to chill out with a systematic spray-down of Santa’s Workshop.<br>Santa’s elves have had a major accident involving soot and ice cream... quite how this happened is anyone’s guess, but if anyone can uncover the dirt, it’s you. With Christmas just one sleep away, the incident has been escalated to code: Rudolph red. But all is not frost! You’re here to tackle the clean-up. The best things come in tall packages, and you can reach all the high spots (well, maybe with the help of a ladder here and there)! <br><br>Unwrap a whole new look with a custom festive skin for your power washer and settle in for the coziest clean yet in an all-new cable-knit suit and gloves. <br>Cleaning this place will be easier sled than done; it’ll take nothing short of a Christmas miracle to reveal the wonderous and whimsical workshop that lies beneath. Equip your trusty power washer to spruce up the tree and restore those candy-canes back to mint condition. Have the place looking good as new for the big day and you might just end up on the nice list.<br><br>KEY FEATURES:<br><ul class=\"bb_ul\"><li>Wash and explore Santa’s Workshop<br></li><li>New custom festive suit<br></li><li>New custom festive gloves<br></li><li>New custom festive power washer skin</li></ul>",
+   "about_the_game": "Merry Washmas! This winter season we’re giving the gift of sudsy satisfaction in this free seasonal map for PowerWash Simulator. It’s time to chill out with a systematic spray-down of Santa’s Workshop.<br>Santa’s elves have had a major accident involving soot and ice cream... quite how this happened is anyone’s guess, but if anyone can uncover the dirt, it’s you. With Christmas just one sleep away, the incident has been escalated to code: Rudolph red. But all is not frost! You’re here to tackle the clean-up. The best things come in tall packages, and you can reach all the high spots (well, maybe with the help of a ladder here and there)! <br><br>Unwrap a whole new look with a custom festive skin for your power washer and settle in for the coziest clean yet in an all-new cable-knit suit and gloves. <br>Cleaning this place will be easier sled than done; it’ll take nothing short of a Christmas miracle to reveal the wonderous and whimsical workshop that lies beneath. Equip your trusty power washer to spruce up the tree and restore those candy-canes back to mint condition. Have the place looking good as new for the big day and you might just end up on the nice list.<br><br>KEY FEATURES:<br><ul class=\"bb_ul\"><li>Wash and explore Santa’s Workshop<br></li><li>New custom festive suit<br></li><li>New custom festive gloves<br></li><li>New custom festive power washer skin</li></ul>",
+   "short_description": "Merry Washmas! It’s time to chill out with a systematic spray-down of Santa’s workshop in this free seasonal map for PowerWash Simulator. Have the place looking good as new for the big day and you might just end up on the nice list.",
+   "fullgame": {
+    "appid": "1290000",
+    "name": "PowerWash Simulator"
+   },
+   "supported_languages": "English, Korean, Russian, French, German, Spanish - Spain, Japanese, Simplified Chinese, Traditional Chinese, Italian, Portuguese - Portugal, Turkish",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2593920/header.jpg?t=1790766511",
+   "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2593920/capsule_231x87.jpg?t=1790766511",
+   "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2593920/capsule_184x69.jpg?t=1790766511",
+   "website": "https://powerwashsimulator.com",
+   "pc_requirements": {
+    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system</li></ul>",
+    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system</li></ul>"
+   },
+   "mac_requirements": {
+    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"></ul>",
+    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"></ul>"
+   },
+   "linux_requirements": {
+    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"></ul>",
+    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"></ul>"
+   },
+   "legal_notice": "POWERWASH SIMULATOR © 2021, 2022, 2023 FuturLab Limited. All Rights Reserved. Published by Square Enix Limited (console versions in select territories in Asia published by Square Enix Co. Ltd). Developed by FuturLab Limited. FUTURLAB and the POWERWASH SIMULATOR logo are registered trademarks or trademarks of FuturLab Limited. SQUARE ENIX, the SQUARE ENIX logo, SQUARE ENIX COLLECTIVE, and the SQUARE ENIX COLLECTIVE logo are registered trademarks or trademarks of Square Enix Holdings Co., Ltd. CRYSTAL DYNAMICS, CRYSTAL NORTHWEST, CRYSTAL SOUTHWEST, TOMB RAIDER, LARA CROFT, and LEGACY OF KAIN are registered trademarks or trademarks of the Crystal Dynamics group of companies. FINAL FANTASY VII 🄫 1997, 2020 SQUARE ENIX CO., LTD. All Rights Reserved. CHARACTER DESIGN: TETSUYA NOMURA/ROBERTO FERRARI. FINAL FANTASY and MIDGAR are registered trademarks or trademarks of Square Enix Holdings Co., Ltd.   All other trademarks are the property of their respective owners.",
+   "developers": [
+    "FuturLab"
+   ],
+   "publishers": [
+    "FuturLab"
+   ],
+   "package_groups": [],
+   "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+   },
+   "categories": [
+    {
+     "id": 2,
+     "description": "Single-player"
+    },
+    {
+     "id": 1,
+     "description": "Multi-player"
+    },
+    {
+     "id": 9,
+     "description": "Co-op"
+    },
+    {
+     "id": 38,
+     "description": "Online Co-op"
+    },
+    {
+     "id": 27,
+     "description": "Cross-Platform Multiplayer"
+    },
+    {
+     "id": 21,
+     "description": "Downloadable Content"
+    },
+    {
+     "id": 28,
+     "description": "Full controller support"
+    },
+    {
+     "id": 29,
+     "description": "Steam Trading Cards"
+    },
+    {
+     "id": 23,
+     "description": "Steam Cloud"
+    },
+    {
+     "id": 62,
+     "description": "Family Sharing"
+    }
+   ],
+   "genres": [
+    {
+     "id": "4",
+     "description": "Casual"
+    },
+    {
+     "id": "23",
+     "description": "Indie"
+    },
+    {
+     "id": "28",
+     "description": "Simulation"
+    }
+   ],
+   "screenshots": [
+    {
+     "id": 0,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2593920/ss_5101e56abe0c9eb03a6585e974fd331454249776.600x338.jpg?t=1790766511",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2593920/ss_5101e56abe0c9eb03a6585e974fd331454249776.1920x1080.jpg?t=1790766511"
+    },
+    {
+     "id": 1,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2593920/ss_7a584cc198ac6d1200aa1c68fd6923b29c835a08.600x338.jpg?t=1790766511",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2593920/ss_7a584cc198ac6d1200aa1c68fd6923b29c835a08.1920x1080.jpg?t=1790766511"
+    },
+    {
+     "id": 2,
+     "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2593920/ss_2ff6204d33cfc109a8a33e32a282ec382cd70e71.600x338.jpg?t=1790766511",
+     "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2593920/ss_2ff6204d33cfc109a8a33e32a282ec382cd70e71.1920x1080.jpg?t=1790766511"
+    }
+   ],
+   "movies": [
+    {
+     "id": 256988418,
+     "name": "PEGI EN Christmas 2023",
+     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256988418/movie.293x165.jpg?t=1702562891",
+     "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/2593920/639593/26d8ea43bd0750ea83c1f7f3846d2db3a6d1f89b/1750934616/dash_av1.mpd?t=1702562891",
+     "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/2593920/639593/26d8ea43bd0750ea83c1f7f3846d2db3a6d1f89b/1750934616/dash_h264.mpd?t=1702562891",
+     "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/2593920/639593/26d8ea43bd0750ea83c1f7f3846d2db3a6d1f89b/1750934616/hls_264_master.m3u8?t=1702562891",
+     "highlight": true
+    }
+   ],
+   "release_date": {
+    "coming_soon": false,
+    "date": "14 Dec, 2023"
+   },
+   "support_info": {
+    "url": "www.futurlab.co.uk",
+    "email": ""
+   },
+   "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/2593920?t=1790766511",
+   "background_raw": "https://store.akamai.steamstatic.com/images/storepagebackground/app/2593920?t=1790766511",
+   "content_descriptors": {
+    "ids": [],
+    "notes": null
+   },
+   "ratings": {
+    "dejus": {
+     "rating": "l"
+    },
+    "csrr": {
+     "rating": "P6",
+     "descriptors": "暴力"
+    },
+    "esrb": {
+     "rating": "e"
+    },
+    "kgrb": {
+     "rating": "all"
+    },
+    "cero": {
+     "rating": "a"
+    },
+    "steam_germany": {
+     "rating_generated": "1",
+     "rating": "0",
+     "required_age": "0",
+     "banned": "0",
+     "use_age_gate": "0",
+     "descriptors": ""
+    }
+   }
+  }
+ }
+}

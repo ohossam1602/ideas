@@ -1,0 +1,155 @@
+ADDRESS: https://screenhype.co.uk/schedule-1-weather-guide
+READ ON: 2026-12-25
+
+# Schedule 1 Weather Update Guide (Effects, New Items, & More) - Screen Hype
+
+# Schedule 1 Weather Update Guide (Effects, New Items, & More)
+
+## Schedule 1 Weather Update Guide (Effects, New Items, & More)
+- Post author:Anthony Yates
+- Post published: March 20, 2026
+- Post category:Gaming / Guides
+- Post comments:0 Comments
+
+Tyler has continued to work on additions to Schedule 1 since the massive Shrooms update in December. The latest upgrade to the game is now live and adds stylish weather effects to spice up life in Hyland Point.
+
+These new weather effects make the world feel more alive, and they can affect gameplay. There are also several new additions and tweaks that aren’t immediately obvious when you boot up the game.
+
+With this in mind, here’s everything you need to know about the Schedule 1 weather update and how it may affect your new or existing drug empires.
+
+If you notice your dealers aren’t performing as well as you’d like, check out our guide on the best customers to assign to each dealer, and watch the cash roll in.
+
+Jump to...
+Toggle
+
+## What Is the Weather Update in Schedule 1?
+
+Lightning strikes are a terrifying new addition to the game.
+
+The weather update recently left beta and is now available to all players. You can enjoy the changes in your existing worlds and will need to update your game to use them.
+
+The update does not add any additional content or quests to work through, but the weather can affect how you play. Police spawns have changed, and you can now buy a torch in the hardware store.
+
+NPCs may also mention the weather when you talk to them, which is a subtle but fun addition.
+
+## Every Weather Type in Schedule 1 Explained
+
+The puddles look much better than they should.
+
+Tyler has added four new weather systems to Schedule 1. Each one makes Hyland Point look quite different, but two of them also affect gameplay. The new weather effects roll in at random, but here’s every new addition and what they do.
+
+### Overcast
+
+The overcast weather system darkens the sky above Hyland Point. This is purely a cosmetic change and should not affect how you approach the day.
+
+### Fog
+
+Like overcast weather, fog doesn’t directly affect gameplay. However, it does reduce your visibility at long ranges, which can come into play if the police or Cartel members are chasing you.
+
+### Rain
+
+Rain is the first new weather system that alters gameplay in Schedule 1. Downpours vary in intensity, and NPCs react accordingly. You will notice that some characters pull out umbrellas as they walk around in the rain. Others prefer to run to their destinations.
+
+The rain also affects you if you decide to use a vehicle. Your movement is unaffected if you travel on foot, but it makes the ground slippery if you drive or use a skateboard.
+
+You can slide around corners with a bit of practice, and the rain makes traveling around the map more interesting. You will also earn a ‘rainy bonus’ if you deliver products during a downpour.
+
+### Lightning
+
+Lightning is the most impactful new addition to Schedule 1. It’s rare, but lightning can strike vending machines across the city and damage them. It can also hit NPCs, killing them on the spot.
+
+Beware that the lighting can also hit your workers, and they won’t survive either. Fortunately, death isn’t permanent in Schedule 1, and perished NPCs will respawn in a few days. Just keep in mind that you may need to take a more hands-on role in productions if you get unlucky during a thunderstorm.
+
+Lightning can also hit you, but it actually provides a bonus if it happens. Instead of dying, lightning strikes provide a temporary speed bonus, so it’s actually beneficial to stroll around outside during a storm. The lightning strike also briefly brightens your vision.
+
+## New Items in The Schedule 1 Weather Update
+
+The flashlight is useful if you prefer to deal to your customers at night.
+
+Players can now purchase a flashlight from the hardware store. The item costs $15 and occupies a slot in your inventory as usual. You cannot manually turn it on and off, and it illuminates a small area in front of you when it’s selected.
+
+Per the patch notes, NPCs can use umbrellas, although they are not available to the player. The patch notes say the umbrellas are ‘usable only by NPCs at the moment,’ so this may change in the future.
+
+## The Police Are a Bigger Threat in the Weather Update
+
+Nothing to see here, officer, I’m just taking my mushroom for a walk.
+
+Police behavior appears unchanged in the latest update. However, there are now more police sentry locations, which means you will have to be more careful if you plan to deal at night. There doesn’t seem to be more police on patrol, but traditionally safe locations may be more dangerous now.
+
+## New Weather Update Console Commands
+
+Beware, lightning strikes have an extended range.
+
+You can experience all of the new weather types during regular gameplay in Schedule 1. There are also new console commands you can use to change it manually. Press the Tilde key to access the console and enter the following codes for the desired effects:
+| Console Command | Effect
+| setweather (clear, heavyrain, lightrain, overcast) | Manually changes weather to the player’s choice.
+| triggerdistantthunder | Thunder rumbles in the distance.
+| triggerlightning (NPC name, player name) | Triggers a targeted lightning strike on any player or NPC.
+
+No brackets are required in the console commands, and you must press Enter to activate them. Keep in mind that you must use an NPCs full name to target them with a lightning strike. For example, to target Jessi, you would type ‘triggerlightning jessi_waters.’
+
+## FAQs
+
+Do the new weather effects affect performance in Schedule 1?
+Many users report performance issues in Schedule 1, though the weather update does not seem to worsen them. I noticed no lag spikes or frame drops as weather systems rolled in, even during thunderstorms. Your mileage may vary, but any changes seem to be minimal.
+
+Does the weather update make Schedule 1 more difficult?
+Lightning strikes can cause problems, but they are only short-term and shouldn’t affect your progress overall. The new police spawns will keep you on your toes during the night, but you can still use the best drug mixes to abuse the physics engine and stay ahead.
+
+Is the flashlight worth using in Schedule 1?
+Inventory space is at a premium in Schedule 1, especially if you’re dealing at dusk. The flashlight certainly does improve visibility, but it’s unnecessary if you aren’t already struggling at night.
+
+## The Weather Update Is Another Great Addition to Schedule 1
+
+The Weather update may not add new drugs or threats to the game, but it makes the world feel much more alive. Before the update, the skyboxes were quite basic, and the map looked the same every day.
+
+We now have some variance, which keeps life in Hyland Point interesting. Time will tell what Tyler decides to add to Schedule 1 next, but the latest update already offers enough content to revisit your empire.
+
+Schedule 1 is a perfect example of an indie project done right. If you enjoy games by smaller teams, check out our list of the best indie games of all time. Remember to subscribe to our YouTube channel to see videos about TV, movies, gaming, and board games. We also have a monthly newsletter, where you can discover new content and learn about our exclusive game giveaways.
+
+Tags: Co-Op, Cozy game, Gaming, Indie game, schedule 1
+
+### You Might Also Like
+
+### How to Open the Secret Cupboard in Strange Antiquities
+September 17, 2025
+
+### All Moonlit Forest Spirit Locations in Starsand Island
+February 11, 2026
+
+### Escape Floor Zero Review – Spot the Horror
+February 5, 2025
+
+### Leave a Reply Cancel reply
+
+#### Recent Posts
+- 5 Avengers: Doomsday Fan Theories That Could Tease Avengers: Secret Wars’ Plot
+- 6 Things From Avengers: Doomsday That Avengers: Secret Wars Needs to Address
+- The Vampire Lestat Was the Best TV Show of 2026; I’m Not Taking Any Questions
+- Winter Whiskers Review – Cosy Comfort and Joy
+- Best Games of 2026
+
+#### Screen Hype Newsletter
+
+Signup for Screen Hype's monthly newsletter! Get the latest in the world of TV, movies, and gaming... Exclusive updates, our personal recommendations, game giveaways, and more! Don't miss out!
+
+#### Awesome!
+
+You have successfully joined our subscriber list. Keep an eye out for our monthly email blast!
+
+You should also have received a welcome email. If not, please check your spam folder and remember to mark us as 'not spam' so you can enjoy all our future content :)
+
+#### Categories
+- Board Games
+- Gaming
+- Guides
+- Interviews
+- Movies
+- Opinions
+- Quizzes
+- Rankings and Ratings
+- Reviews
+- TTRPGs
+- TV
+
+Subscribe to our RSS Feed

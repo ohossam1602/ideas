@@ -1,0 +1,4 @@
+s/^- \*\*Where:\*\* on the studio's own server, tied to the Steam account, plus files on the PC\.$/- **Where:** on the studio's own server ("TapBlaze ID", can be switched off, PCGamingWiki), tied to the Steam account, plus files on the PC. Not in Steam's own cloud./
+s/^| Volume | for a long time only on or off (N110, P235); newer versions have a control, but some players must set it again at every start (N620) |$/| Volume | for a long time only on or off (N110, P235); PCGamingWiki lists separate controls for music and effects; some players must set them again at every start (N620) |/
+s/^\*\*Best hardware according to players:\*\*/**Touch screen on a PC:** the game can be played with it "without restrictions", only the mouse pointer stays visible (PCGamingWiki).\
+**Best hardware according to players:**/

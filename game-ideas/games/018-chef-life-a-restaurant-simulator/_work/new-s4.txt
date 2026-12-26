@@ -1,0 +1,14 @@
+## 4. The values the house lives by
+
+| Value | Goes up | Goes down | What it does |
+|---|---|---|---|
+| **Coins** | Bills, tips, extra starters made by assistants, challenges | Goods, stations, decor, clothes | Everything is bought once; no wages, no rent, no interest |
+| **Experience, level 1 to 30** | Every dish served, day bonus, challenges | never | Opens dishes, stations, better goods, larger rooms, decor |
+| **Knowledge points** | Every dish you cook yourself | Spent on new dishes (2, 3 or 5 points each) | Choice of what to learn next |
+| **Mastery of a dish** | Cooking it yourself, about three times or more | never | The dish can be improved to the next version |
+| **Responsibility** (how fair and green the house is) | Local suppliers, some answers in dilemmas | Cheap international suppliers, the rubbish bin, throwing stock away, other answers | High: assistants happy and on time. Low: they come late, sulk or strike. No effect: national suppliers, the packing station, freezing stock |
+| **Hygiene** | An assistant who cleans (one a day is enough) | Every morning by itself; an overfull store room | Brown spots or green sparkles on the floor. Too low: "sanitary emergency", pests in the store room, one assistant must clean it |
+| **Morale of each assistant** | Changing jobs, own speciality, fulfilled wishes, high Responsibility | Dishwashing and cleaning again and again, disliked dishes | Speed and arrival time |
+| **Reputation** | Good services, dishes of a higher style | | Name of your style: Casual, Restaurant, Bistronomic, Gastronomic. Guests of a simple place "forgive your mistakes", later they expect more (`016-choosing-a-dish-for-the-menu.jpg`) |
+
+(Sources: Steam guide, TheGamer, players, pictures 016 to 018.)

@@ -1,0 +1,165 @@
+ADDRESS: https://www.indiedb.com/games/viscera-cleanup-detail/downloads/balanced-mod-for-vcd
+READ ON: 2026-12-25
+
+# Balanced Mod for VCD 2.0 file - Viscera Cleanup Detail - IndieDB
+
+# Balanced Mod for VCD 2.0 file - Viscera Cleanup Detail
+- ?
+- Hello guest! Join the IndieDB community.
+- Network
+- ModDB
+- Register
+- Sign In
+Or Sign In With:
+
+## Viscera Cleanup Detail
+
+### RuneStorm | Released 2015
+
+Disaster! An alien invasion and subsequent infestation have decimated this facility. Many lives were lost, the facility was ruined and the aliens were unstoppable. All hope was lost until one survivor found the courage to fight back and put the aliens in their place! It was a long and horrific battle as the survivor dueled with all manner of horrific life-forms and alien mutations, but our hero won out in the end and destroyed the alien menace! Humanity was saved! Unfortunately, the alien infestation and the heroic efforts of the courageous survivors have left rather a mess throughout the facility. As the janitor, it is your duty to get this place cleaned up. So grab your mop and roll up your sleeves, this is gonna be one messy job! Today you're on Viscera Cleanup Detail. PLEASE CHECK US OUT ON GREENLIGHT! Thanks!
+
+Add file Report Balanced Mod for VCD 2.0
+
+##### Location
+Games : Viscera Cleanup Detail : Files
+
+##### Filename
+balanced_mod2.0.zip
+
+##### Category
+Other
+
+##### Uploader
+kuromiyadesu
+
+##### Added
+Oct 7th, 2026
+
+##### Size
+13.18kb (13,500 bytes)
+
+##### Downloads
+8 (1 today)
+
+##### MD5 Hash
+56c7a3de0c771625c8f9c7a655147542
+
+##### Embed Button
+
+##### Embed Widget
+
+13.18kbDownload Now
+
+Description
+
+I ask Deepseek Harness ai to help me work, now it generates a useable mod which works perfectly fine. This mod enhances our mop and bucket, makes you play easier. You used to clean 0.3 body blood and the mop gets dirty, now you can clean 3 body blood in a single row.
+
+Tweak bucket dirty capacity from 100 to 500, tweak mop dirty capacity from 21 to 105, tweak mop clean radius from 48 to 60.
+
+This mod is used to make the game easier, I modified the index of mop and bucket to do that.
+
+### Video Instruction and Demonstration
+
+[Mods] Global Launch! VCD mods download&install
+
+[模组] 全球首发：内脏清洁工三个模组下载与安装教程
+
+###
+Installation instructions
+
+1. Extract all the files in the zip to your Viscera Cleanup Detail folder
+(usually ...\steamapps\common\Viscera).
+Overwrite if you used Balancedmod1.0
+2. Start the game with the mod enabled. Pick ONE of these:
+
+a) Easiest: double-click "Play with balancedmod2.0.bat" (keep Steam running).
+The file also gets copied next to UDK.exe by the installer.
+
+b) Through Steam: Library -> right-click Viscera Cleanup Detail ->
+Properties -> Launch Options, and paste exactly:
+
+?Mutator=MopMod.MopModMutator,BucketMod.BucketModMutator
+
+Then start the game normally. Note that Steam stores this per user and it can be
+cleared; if the mod stops working, check that the field is still filled in.
+
+Main features
+Tweak bucket dirty capacity from 100 to 500, tweak mop dirty capacity from 21 to 105, tweak mop clean radius from 48 to 60.
+
+Requirements
+no requirements
+
+Shout outs
+Thanks to Deepseek Harness, I didn't quite do anything I just wait and I get this mod.
+
+Preview
+
+Post a comment
+
+Follow Report Profile
+
+552.9KDownload
+DEMOViscera Cleanup Detail - Alpha v0.1
+66.7K333.89mbDEMOViscera Cleanup Detail - Alpha v0.11
+19.2K338.7mbDEMOViscera Cleanup Detail - Alpha v0.15
+349.5K411.65mbDEMOViscera Cleanup Detail - Alpha v0.13
+18.9K380.7mbDEMOViscera Cleanup Detail - Alpha v0.14
+28.2K383.5mbDEMOViscera Cleanup Detail v1.09 - OSX Demo
+5.3K695.16mbDEMOViscera Cleanup Detail - Alpha v0.12 (with Co-op)
+65.1K375.33mb
+Explore 4 more addons & downloads or add content.
+
+427Follow
+
+##### Icon
+
+##### Platforms
+Windows
+
+##### Developer & Publisher
+RuneStorm
+
+##### Engine
+Unreal Development Kit
+
+##### Contact
+Send Message
+
+##### Homepage
+Runestorm.com
+
+##### Release date
+Released 2015
+
+Purchase
+
+Buy$12.99 $3.89 -70%
+
+BuyView
+
+File
+
+##### Browse
+Files
+
+##### New
+Add file
+
+##### Report
+Report
+
+##### Share
+
+Related Games
+
+Viscera Cleanup Detail Futuristic Sim
+
+Related Engines
+
+Unreal Development Kit Commercial Released 2009
+
+Related Groups
+
+RuneStorm Developer
+
+Tags

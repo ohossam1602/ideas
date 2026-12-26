@@ -1,0 +1,12 @@
+<<<OLD
+All tools together cost 17,090 dollars. The career pays 23,385. So careful players own every tool; players who also want all clothes must replay jobs.
+===NEW
+All tools together cost 17,090 dollars. The career pays 23,385. So careful players own every tool. All clothes and washer skins cost 6,225 more, together 23,315, only 70 less than the career pays: whoever wants everything and also buys soap (199 bottles, 1,990) must replay jobs. The wiki says the whole shop costs 26,315; its own price lists add up to 25,305 (my sum).
+>>>
+<<<OLD
+| Bells on a big floor | about two per minute (Skatepark) | Dev Log 70 |
+===NEW
+| Bells on a big floor | about two per minute (Skatepark) | Dev Log 70 |
+| Bells over the whole career | 3,968, so 80 to 115 an hour, one every 32 to 45 seconds; about 5 dollars each | my calculation from the wiki part lists and the official length |
+| Parts in one job | 9 (Penny Farthing) to 287 (Tree House), 104 on average | wiki, my sums |
+>>>

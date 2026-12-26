@@ -1,0 +1,15 @@
+ADDRESS: https://store.steampowered.com/feeds/news/app/3930920/?cc=US&l=english
+READ ON: 2026-12-25
+
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated on Thu, 24 Dec 2026 15:36:25 -0800 -->
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <atom:link href="https://store.steampowered.com/news/app/3930920/" rel="self" type="application/rss+xml" />
+    <title>3930920 RSS Feed</title>
+    <link><![CDATA[https://store.steampowered.com/news/app/3930920/]]></link>
+    <description><![CDATA[Events and Announcements for 3930920]]></description>
+    <language>en-us</language>
+    <generator>Steam News RSS</generator>
+  </channel>
+</rss>

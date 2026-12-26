@@ -1,0 +1,47 @@
+ADDRESS: https://powerwashsimulator.wiki.gg/wiki/Free_Play
+READ ON: 2026-12-25
+
+# Free Play - Official PowerWash Simulator Wiki
+
+From PowerWash Simulator Wiki
+
+Jump to navigation Jump to search
+
+"Re-visit your favourite jobs and spend as much time as you like thoroughly cleaning them."
+
+Jobs completed in Career Mode can be revisited in Free Play mode. These are sorted into Locations and Vehicles. The Vehicle jobs are then sorted into Land, Water and Air; these tabs can be changed at the top of the Vehicles screen. Cleaning Liquids are unlimited in Free Play levels.
+
+## Contents
+- 1 Earnings
+- 2 Co-op
+- 3 Achievements
+- 4 Gallery
+- 5 History
+
+## Earnings
+
+Playing levels in Free Play will earn 25% of the total value of details from the Career Mode job. The Career mode completion bonus is not included in the Free Play earnings. free plaly
+
+## Co-op
+
+Up to six players are able to work on jobs together in Free Play Co-op mode.
+
+## Achievements
+
+Any job-specific Achievement can be earned through Career Mode or Free Play.
+
+## Gallery
+
+Tabs at the top of the screen to switch categories.
+
+## History
+- 0.3: Free Play mode added.
+- 0.7: Added Beta for Multiplayer: Free Play co-op for up to 6 players.
+- 0.9: Earnings beyond Career Mode: co-op partners and replaying levels in Free Play will now earn 25% of the total amount of that job.
+- 1.0: Achievements added. Free Play mode will now only allow a single level in progress and single timelapse to be stored at any single point, to help with Steam Cloud Syncing issues.
+- 1.5: Fix for players having multiple Free Play jobs running at one time.
+
+Retrieved from "https://powerwashsimulator.wiki.gg/wiki/Free_Play?oldid=777"
+
+Category:
+- Game Modes

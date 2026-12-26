@@ -1,0 +1,146 @@
+ADDRESS: https://docs.google.com/spreadsheets/d/16w6pd6VOuY5ptfdyd4e5a1DHXejgzeBVEPaOL3kIVEg/edit
+READ ON: 2026-12-25
+
+# Tower Unite: Items - SUPER IMPORTANT [PUBLIC] - جداول بيانات Googleجارٍ التحميل...
+
+لم يعُد إصدار المتصفح هذا متوفرًا. يُرجى الترقية إلى أحد المتصفّحات المعتمدة.
+
+Tower Unite: Items - SUPER IMPORTANT [PUBLIC]
+
+مشاركة
+
+تسجيل الدخول
+
+ملف
+
+تعديل
+
+عرض
+
+إدراج
+
+التنسيق
+
+البيانات
+
+أدوات
+
+الإضافات
+
+مساعدة
+
+تسهيل الاستخدام
+
+تصحيح الأخطاء
+
+لم يتم حفظ التغييرات في Drive
+
+تسهيل الاستخدام
+
+للعرض فقط
+| | A | B | C | D | | E | F | G | H | I | J | K | L | M | N | O | P | Q | R | S | T | U | V
+| 1 | 🔒 | 🚩 | ID | Name | | Unit Cost | Special Cost | In Store | Store | Description | Tags | Placable | Equippable | Wearable | Unlockable | Unique | Colorable | Light | Canvas | Media | Available Since | Third-Party URL |
+| 2 | 4101/4101 | 3757/4101 | | TOTALS | | 24,402,936 U | | 3378/4101 | 3378/4101 | 4038/4101 | 4067/4101 | 2463/4898 | 337/4898 | 514/4898 | 719/4898 | 1241/4898 | 2/4898 | 126/4898 | 80/4898 | 52/4898 | | 28/4898 |
+| 3 | 🔒 | 🚩 | 0 | Empty | | 0 U | | | None | Select an item from your inventory. | | | | | | | | | | | | |
+| 4 | 🔒 | 🚩 | 1 | Tiny Potion | | 2,500 U | | | Cat | Become extremely small with this magical drink. | Magical, Potion | | | | | | | | | | 0.1.0.0 | |
+| 5 | 🔒 | 🚩 | 2 | Backpack | | 500 U | | | Clothing | A stylish backpack. | Back | | | | | | | | | | 0.1.0.0 | |
+| 6 | 🔒 | 🚩 | 3 | Catsack | | 1,000 U | | | Cat | What could possibly be inside this mysterious cat sack? | Magical, Redeemable, Catsack | | | | | | | | | | 0.1.0.0 | |
+| 7 | 🔒 | 🚩 | 4 | Undefined 1 | | 0 U | | | None | | | | | | | | | | | | | |
+| 8 | 🔒 | 🚩 | 5 | Undefined 2 | | 0 U | | | None | | | | | | | | | | | | | |
+| 9 | 🔒 | 🚩 | 6 | Aviators | | 800 U | | | Clothing | A helicopter pilot's first choice. | Glasses | | | | | | | | | | 0.1.0.0 | |
+| 10 | 🔒 | 🚩 | 7 | Snow Goggles | | 1,200 U | | | Clothing | Keeps the snow at bay. | Glasses | | | | | | | | | | 0.1.0.0 | |
+| 11 | 🔒 | 🚩 | 8 | Star Glasses | | 1,400 U | | | Clothing | The 70s called, they want their glasses back. | Glasses | | | | | | | | | | 0.1.0.0 | |
+| 12 | 🔒 | 🚩 | 9 | 3D Glasses | | 500 U | | | Clothing | Play Tower... in 3D! Only in select theaters. | Glasses | | | | | | | | | | 0.1.0.0 | |
+| 13 | 🔒 | 🚩 | 10 | Afro | | 1,800 U | | | Clothing | Does not improve dance skills. | Hat | | | | | | | | | | 0.1.0.0 | |
+| 14 | 🔒 | 🚩 | 11 | Baseball Cap | | 1,200 U | | | Clothing | Hit the ball out of the park! | Hat | | | | | | | | | | 0.1.0.0 | |
+| 15 | 🔒 | 🚩 | 12 | Chicken Bucket | | 300 U | | | Clothing | Does not improve guitar skills. | Hat | | | | | | | | | | 0.1.0.0 | |
+| 16 | 🔒 | 🚩 | 13 | Cat Beanie | | 1,300 U | | | Clothing | A comfy beanie that really shows the feline side of people. | Hat | | | | | | | | | | 0.1.0.0 | |
+| 17 | 🔒 | 🚩 | 14 | Cat Ears | | 1,400 U | | | Clothing | These cute feline ears will have you meowing all day long. | Hat | | | | | | | | | | 0.1.0.0 | |
+| 18 | 🔒 | 🚩 | 15 | Cowboy Hat | | 2,000 U | | | Clothing | Howdy, y'all. | Hat | | | | | | | | | | 0.1.0.0 | |
+| 19 | 🔒 | 🚩 | 16 | Fancy Top Hat | | 2,100 U | | | Clothing | For those dapper fellows. | Hat | | | | | | | | | | 0.1.0.0 | |
+| 20 | 🔒 | 🚩 | 17 | Fedora | | 50 U | | | Clothing | Don't forget to grab it before the door closes. | Hat | | | | | | | | | | 0.1.0.0 | |
+| 21 | 🔒 | 🚩 | 18 | Flower Hat | | 1,000 U | | | Clothing | Stolen straight from the roots of the plaza planters. | Hat | | | | | | | | | | 0.1.0.0 | |
+| 22 | 🔒 | 🚩 | 19 | Gem Crown | | 10,000 U | | | Clothing | It's true what they say about fine art... | Hat | | | | | | | | | | 0.1.0.0 | |
+| 23 | 🔒 | 🚩 | 20 | Headphones | | 5,000 U | | | Clothing | Puts out more dB than human ears can hear. | Hat | | | | | | | | | | 0.1.0.0 | |
+| 24 | 🔒 | 🚩 | 21 | Medieval Helmet | | 5,000 U | | | Clothing | Be part of the renaissance period. | Hat | | | | | | | | | | 0.1.0.0 | |
+| 25 | 🔒 | 🚩 | 22 | Party Hat | | 500 U | | | Clothing | Be the life of the party with this... paper hat. Oh. | Hat | | | | | | | | | | 0.1.0.0 | |
+| 26 | 🔒 | 🚩 | 23 | Pilgrim Hat | | 500 U | | | Clothing | Celebrate thanksgiving and fall with this hat. | Hat | | | | | | | | | | 0.1.0.0 | |
+| 27 | 🔒 | 🚩 | 24 | Santa Cap | | 500 U | | | Clothing | Be part of the holidays with this warming Santa cap. | Hat | | | | | | | | | | 0.1.0.0 | |
+| 28 | 🔒 | 🚩 | 25 | Sombrero | | 800 U | | | Clothing | It's always fiesta time with this hat. | Hat | | | | | | | | | | 0.1.0.0 | |
+| 29 | 🔒 | 🚩 | 26 | Stripe Hat | | 3,000 U | | | Clothing | The style might be old, but it's a sight to behold! | Hat | | | | | | | | | | 0.1.0.0 | |
+| 30 | 🔒 | 🚩 | 27 | Top Hat | | 500 U | | | Clothing | Look like a true gentlemen with this fancy top hat. | Hat | | | | | | | | | | 0.1.0.0 | |
+| 31 | 🔒 | 🚩 | 28 | Traffic Cone | | 3,000 U | | | Clothing | Beep beep. | Hat | | | | | | | | | | 0.1.0.0 | |
+| 32 | 🔒 | 🚩 | 29 | Witch Hat | | 800 U | | | Clothing | This witch hat is the perfect way to dress up any look on Halloween. | Hat | | | | | | | | | | 0.1.0.0 | |
+| 33 | 🔒 | 🚩 | 30 | Wizard Hat | | 5,000 U | | | Clothing | Fight some dragons in some dungeons. Stolen from an actual wizard. | Hat | | | | | | | | | | 0.1.0.0 | |
+| 34 | 🔒 | 🚩 | 31 | Tie | | 300 U | | | Clothing | Dangerously close to your neck from 9 'til 5. | Neck | | | | | | | | | | 0.1.0.0 | |
+| 35 | 🔒 | 🚩 | 32 | Spiked Wristband | | 300 U | | | Clothing | For the rebel inside. | Wrist | | | | | | | | | | 0.1.0.0 | |
+| 36 | 🔒 | 🚩 | 33 | Watch | | 3,000 U | | | Clothing | Always know what time it is. Does not enable coughing. | Wrist | | | | | | | | | | 0.1.0.0 | |
+| 37 | 🔒 | 🚩 | 34 | Wristband | | 100 U | | | Clothing | Can't have cold wrists. | Wrist | | | | | | | | | | 0.1.0.0 | |
+| 38 | 🔒 | 🚩 | 35 | Fridge | | 2,000 U | | | Electronics | Keeps food all nice and cool. | Appliances, Kitchen, Cabinet | | | | | | | | | | 0.1.0.0 | |
+| 39 | 🔒 | 🚩 | 36 | Microwave | | 1,000 U | | | Electronics | Great for a quick meal. | Appliances, Processor, Kitchen | | | | | | | | | | 0.1.0.0 | |
+| 40 | 🔒 | 🚩 | 37 | Wood Toilet | | 800 U | | | Furniture | Now with 50% more flushes per use. | Seat, Plumbing, Bathroom | | | | | | | | | | 0.1.0.0 | |
+| 41 | 🔒 | 🚩 | 38 | Oven | | 6,000 U | | | Electronics | For when all the fast food joints are closed. | Appliances, Processor, Kitchen | | | | | | | | | | 0.1.0.0 | |
+| 42 | 🔒 | 🚩 | 39 | Water Cooler | | 2,500 U | | | Electronics | Keeps the office water "cold", hidden mic included. | Appliances, Office | | | | | | | | | | 0.1.0.0 | |
+| 43 | 🔒 | 🚩 | 40 | Keyboard | | 300 U | | | Electronics | A must have for any computer enthusiast. | Computer, Office, Electronics | | | | | | | | | | 0.1.0.0 | |
+| 44 | 🔒 | 🚩 | 41 | Monitor | | 1,000 U | | | Electronics | You're staring at one right now. | Media, Computer, Office, Electronics | | | | | | | | | | 0.1.0.0 | |
+| 45 | 🔒 | 🚩 | 42 | Rise Tablet | | 5,000 U | | | Electronics | A portable tablet. | Media, Computer, Electronics | | | | | | | | | | 0.1.0.0 | |
+| 46 | 🔒 | 🚩 | 43 | Scifi Laptop | | 10,000 U | | | Electronics | Complete with a holographic keyboard. | Media, Computer, Electronics | | | | | | | | | | 0.1.0.0 | |
+| 47 | 🔒 | 🚩 | 44 | TV | | 800 U | | | Electronics | Watch YouTube videos with friends. | Media, Recreation, Electronics | | | | | | | | | | 0.1.0.0 | |
+| 48 | 🔒 | 🚩 | 45 | TV Wall Mountable | | 5,000 U | | | Electronics | Watch videos with friends... but on the wall! | Media, Recreation, Electronics | | | | | | | | | | 0.1.0.0 | |
+| 49 | 🔒 | 🚩 | 46 | Bru Ray Player | | 400 U | | | Electronics | Brought to you by Nony. | Recreation, Electronics | | | | | | | | | | 0.1.0.0 | |
+| 50 | 🔒 | 🚩 | 47 | Camera | | 1,000 U | | | Electronics | Take screenshots of favorite moments. | Equippable, Tool | | | | | | | | | | 0.7.0.0 | |
+| 51 | 🔒 | 🚩 | 48 | Cellphone | | 2,100 U | | | Electronics | Nothing smart about this phone. | Media, Electronics | | | | | | | | | | 0.1.0.0 | |
+| 52 | 🔒 | 🚩 | 49 | Clock | | 300 U | | | Electronics | Check the time with this modern clock. | Bedroom, Electronics, Doodad, Clock | | | | | | | | | | 0.1.0.0 | |
+| 53 | 🔒 | 🚩 | 50 | Lava Lamp | | 1,500 U | | | Electronics | The '70s were a funky time. | Light, Antique, Doodad | | | | | | | | | | 0.1.0.0 | |
+| 54 | 🔒 | 🚩 | 51 | Neon Bar | | 250 U | | | Electronics | Light up the place with neon color. | Light | | | | | | | | | | 0.1.0.0 | |
+| 55 | 🔒 | 🚩 | 52 | Office Phone | | 200 U | | | Electronics | Doesn't make any real calls. | Office, Electronics, Clutter | | | | | | | | | | 0.1.0.0 | |
+| 56 | 🔒 | 🚩 | 53 | Radio | | 500 U | | | Electronics | Listen to all the hit tunes, but not actually, because this lacks batteries. | Electronics, Recreation, Media, Music | | | | | | | | | | 0.1.0.0 | |
+| 57 | 🔒 | 🚩 | 54 | Projector | | 10,000 U | | | Electronics | Turns light into moving pictures. | Media, Electronics, Theater, Recreation | | | | | | | | | | 0.1.0.0 | |
+| 58 | 🔒 | 🚩 | 55 | Computer | | 1,800 U | | | Electronics | A virtual computer so you can pretend you're playing a real game. | Computer, Office, Electronics | | | | | | | | | | 0.1.0.0 | |
+| 59 | 🔒 | 🚩 | 56 | Reef Butterflyfish | | 300 U | | | NotInStore | Chaetodon sedentarius. 7cm. | Fishing, Fish, Ingredient, Pet | | | | | | | | | | 0.8.0.0 | |
+| 60 | 🔒 | 🚩 | 57 | Redtail Notho | | 75 U | | | NotInStore | Nothobranchius guentheri. 5cm. | Fishing, Fish, Ingredient, Pet | | | | | | | | | | 0.8.0.0 | |
+| 61 | 🔒 | 🚩 | 58 | Clown Triggerfish | | 450 U | | | NotInStore | Balistoides conspicillum. 11cm. | Fishing, Fish, Ingredient, Pet | | | | | | | | | | 0.8.0.0 | |
+| 62 | 🔒 | 🚩 | 59 | Clown Loach | | 75 U | | | NotInStore | Botia macracantha. 30cm. | Fishing, Fish, Ingredient, Pet | | | | | | | | | | 0.8.0.0 | |
+| 63 | 🔒 | 🚩 | 60 | Royal Angelfish | | 300 U | | | NotInStore | Pygoplites diacanthus. 25cm. | Fishing, Fish, Ingredient, Pet | | | | | | | | | | 0.8.0.0 | |
+| 64 | 🔒 | 🚩 | 61 | Black Sea Bass | | 300 U | | | NotInStore | Centropristis striata. 60cm. | Fishing, Fish, Ingredient, Pet | | | | | | | | | | 0.8.0.0 | |
+| 65 | 🔒 | 🚩 | 62 | Desjardin Sailfin Tang | | 450 U | | | NotInStore | Zebrasoma desjardinii. 11cm. | Fishing, Fish, Ingredient, Pet | | | | | | | | | | 0.8.0.0 | |
+| 66 | 🔒 | 🚩 | 63 | Blue Tang | | 75 U | | | NotInStore | Paracanthurus hepatus. 20cm. | Fishing, Fish, Ingredient, Pet | | | | | | | | | | 0.8.0.0 | |
+| 67 | 🔒 | 🚩 | 64 | Red Zebra Cichlid | | 75 U | | | NotInStore | Metriaclima estherae. 3cm. | Fishing, Fish, Ingredient, Pet | | | | | | | | | | 0.8.0.0 | |
+| 68 | 🔒 | 🚩 | 65 | Yellow Angelfish | | 75 U | | | NotInStore | Centropyge heraldi. 10cm. | Fishing, Fish, Ingredient, Pet | | | | | | | | | | 0.8.0.0 | |
+| 69 | 🔒 | 🚩 | 66 | Yellow Tang | | 300 U | | | NotInStore | Zebrasoma flavescens. 5cm. | Fishing, Fish, Ingredient, Pet | | | | | | | | | | 0.8.0.0 | |
+| 70 | 🔒 | 🚩 | 67 | Demasoni Cichlid | | 450 U | | | NotInStore | Pseudotropheus demasoni. 7cm. | Fishing, Fish, Ingredient, Pet | | | | | | | | | | 0.8.0.0 | |
+| 71 | 🔒 | 🚩 | 68 | Blue Arowana | | 300 U | | | NotInStore | Osteoglossum ferreirai. 120cm. | Fishing, Fish, Ingredient, Pet | | | | | | | | | | 0.8.0.0 | |
+| 72 | 🔒 | 🚩 | 69 | Orange Surgeon | | 75 U | | | NotInStore | Acanthurus olivaceus. 35cm. | Fishing, Fish, Ingredient, Pet | | | | | | | | | | 0.8.0.0 | |
+| 73 | 🔒 | 🚩 | 70 | Yellow Lake Malawi Cichlid | | 500 U | | | NotInStore | Astatotilapia calliptera. 3cm. | Fishing, Fish, Ingredient, Pet | | | | | | | | | | 0.8.0.0 | |
+| 74 | 🔒 | 🚩 | 71 | Tin Can | | 5 U | | | NotInStore | Better than nothing. Technically. | Trash, Fishing | | | | | | | | | | 0.8.0.0 | |
+| 75 | 🔒 | 🚩 | 72 | Gem | | 10,000 U | | | NotInStore | Very shiny, very expensive. | Treasure, Catsack, Fishing | | | | | | | | | | 0.8.0.0 | |
+| 76 | 🔒 | 🚩 | 73 | Pile of Gold | | 15,000 U | | | NotInStore | The ultimate treasure find. | Treasure, SpinToWin, Catsack, Fishing | | | | | | | | | | 0.1.2.0 | |
+| 77 | 🔒 | 🚩 | 74 | Gold | | 3,000 U | | | NotInStore | Go ahead, bite it. It's real. | Treasure, Catsack, Fishing | | | | | | | | | | 0.3.4.0 | |
+| 78 | 🔒 | 🚩 | 75 | Quarter | | 25 U | | | NotInStore | Well, at least it isn't a tin can. | Treasure | | | | | | | | | | 0.6.0.0 | |
+| 79 | 🔒 | 🚩 | 76 | Crab | | 1,500 U | | | NotInStore | A crab that does nothing other than take up space. | Fishing, Pet, Ingredient, Creature, Crab | | | | | | | | | | 0.8.0.0 | |
+| 80 | 🔒 | 🚩 | 77 | Blender | | 1,200 U | | | Food | Blends just about anything, but will it? | Appliances, Processor, Kitchen | | | | | | | | | | 0.1.0.0 | |
+| 81 | 🔒 | 🚩 | 78 | Watermelon Slice | | 50 U | | | Food | A metal band's favorite food. | Ingredient, Fruit, Consumable | | | | | | | | | | 0.1.0.0 | |
+| 82 | 🔒 | 🚩 | 79 | Apple | | 50 U | | | Food | Granny Smith wants her apple back. | Ingredient, Fruit, Food | | | | | | | | | | 0.1.0.0 | |
+| 83 | 🔒 | 🚩 | 80 | Beer | | 50 U | | | Bar | The cause of, and solution to all of life's problems. | Drink, Ingredient, Party, Consumable, Beer | | | | | | | | | | 0.1.0.0 | |
+| 84 | 🔒 | | 81 | Toast | | 50 U | | | NotInStore | Once the bread becomes toast, there's really no going back. | Ingredient, Food | | | | | | | | | | | |
+| 85 | 🔒 | 🚩 | 82 | Bed | | 1,000 U | | | Furniture | A nice and comfy bed to lay on after a long day. | Bed, Bedroom | | | | | | | | | | 0.1.0.0 | |
+| 86 | 🔒 | 🚩 | 83 | Racecar Bed | | 2,000 U | | | Furniture | Vroom, vroom. | Bed, Bedroom | | | | | | | | | | 0.1.0.0 | |
+| 87 | 🔒 | 🚩 | 84 | Pillow | | 150 U | | | Furniture | Rest on this pillow or make a fort. | Bed, Bedroom, Clutter | | | | | | | | | | 0.1.0.0 | |
+| 88 | 🔒 | 🚩 | 85 | Bookshelf | | 500 U | | | Furniture | A great shelf to place great books on. | Office, Shelf | | | | | | | | | | 0.1.0.0 | |
+| 89 | 🔒 | 🚩 | 86 | Bookshelf Long | | 1,000 U | | | Furniture | A long shelf to place long books on. | Shelf, Office | | | | | | | | | | 0.1.0.0 | |
+| 90 | 🔒 | 🚩 | 87 | Bookshelf Rings | | 1,500 U | | | Furniture | A modern elegant bookshelf and media organizer. | Office, Shelf | | | | | | | | | | 0.1.0.0 | |
+| 91 | 🔒 | 🚩 | 88 | Dresser | | 1,000 U | | | Furniture | A simple dresser to hold clothes. | Cabinets, Bedroom | | | | | | | | | | 0.1.0.0 | |
+| 92 | 🔒 | 🚩 | 89 | Filing Cabinet | | 300 U | | | Furniture | Filed under C for Cabinet, Filing. | Cabinets, Office | | | | | | | | | | 0.1.0.0 | |
+| 93 | 🔒 | 🚩 | 90 | Metal Shelf | | 500 U | | | Furniture | Stack them up high. | Office, Shelf | | | | | | | | | | 0.1.0.0 | |
+| 94 | 🔒 | 🚩 | 91 | Modern Entertainment Cabinet | | 1,500 U | | | Furniture | To be used for modern entertainment only. | Recreation, Shelf | | | | | | | | | | 0.1.0.0 | |
+| 95 | 🔒 | 🚩 | 92 | Office Shelf | | 2,000 U | | | Furniture | This shelf can hold an entire office. Wait, that's not what that means. | Table, Office, Shelf | | | | | | | | | | 0.1.0.0 | |
+| 96 | 🔒 | 🚩 | 93 | Office Shelf With Door | | 2,200 U | | | Furniture | Office shelf: now with 100% more door! | Table, Office, Shelf | | | | | | | | | | 0.1.0.0 | |
+| 97 | 🔒 | 🚩 | 94 | Small Drawers | | 300 U | | | Furniture | Certainly not hiding anything in these. | Cabinets, Bedroom, Table | | | | | | | | | | 0.1.0.0 | |
+| 98 | 🔒 | 🚩 | 95 | TV Mount | | 2,000 U | | | Furniture | Organize your entertainment. | Shelf, Recreation | | | | | | | | | | 0.1.0.0 | |
+| 99 | 🔒 | 🚩 | 96 | TV Stand | | 500 U | | | Furniture | A revolutionary new way to keep a TV from sitting on the floor. | Shelf, Recreation | | | | | | | | | | 0.1.0.0 | |
+| 100 | 🔒 | 🚩 | 97 | Wardrobe | | 800 U | | | Furniture | A wardrobe to keep clothes together in Narnia. | Cabinets, Bedroom | | | | | | | | | | 0.1.0.0 | |
+| لا يتم تحديد مصادر عروض الأسعار من كل الأسواق وقد تتأخر لمدة عشرين دقيقة. يتم توفير المعلومات "كما هي" وللأغراض الإعلامية فحسب وليس للأغراض التجارية أو الاستشارية. إخلاء المسؤولية
+| | | Items Upcoming Items Item Currencies Generators | |
+
+حدث خطأ في المتصفح.
+يُرجى الضغط مع الاستمرار على مفتاح Shift ثم النقر على الزر "إعادة تحميل" لإعادة المحاولة.

@@ -1,0 +1,71 @@
+ADDRESS: https://store.steampowered.com/events/ajaxgetpartnereventspageable/?clan_accountid=0&appid=1149620&offset=86&count=1&l=english
+READ ON: 2026-12-25
+
+{
+ "events": [
+  {
+   "gid": "502828986443760008",
+   "clan_steamid": "103582791465284088",
+   "event_name": "Physics & Popularity Balance Update",
+   "event_type": 13,
+   "appid": 1149620,
+   "server_address": null,
+   "server_password": null,
+   "rtime32_start_time": 1750953600,
+   "rtime32_end_time": 1750959001,
+   "comment_count": 0,
+   "creator_steamid": "0",
+   "last_update_steamid": "0",
+   "event_notes": "see announcement body",
+   "jsondata": "{\"localized_subtitle\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_summary\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_title_image\":[\"1ff50a0f124f0d41718244993526fc4208deec38.jpg\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_capsule_image\":[\"31a883e2faa4ece9cdfc9afd5104741e69e821fd.jpg\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"bSaleEnabled\":false,\"sale_show_creator\":false,\"sale_sections\":[],\"sale_browsemore_text\":\"\",\"sale_browsemore_url\":\"\",\"sale_browsemore_color\":\"\",\"sale_browsemore_bgcolor\":\"\",\"localized_sale_header\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_overlay\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_product_banner\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_product_mobile_banner\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_logo\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"sale_font\":\"\",\"sale_background_color\":\"\",\"sale_header_offset\":530,\"referenced_appids\":[],\"bBroadcastEnabled\":false,\"broadcastChatSetting\":\"hide\",\"default_broadcast_title\":\"#Broadcast_default_title_dev\",\"localized_broadcast_title\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_broadcast_left_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_broadcast_right_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"broadcast_whitelist\":[],\"bScheduleEnabled\":false,\"scheduleEntries\":[],\"automatically_push_updated_source\":false,\"library_spotlight\":true,\"rt_migrated_time\":1750935360.342}",
+   "announcement_body": {
+    "gid": "502828986443760009",
+    "clanid": "35762680",
+    "posterid": "0",
+    "headline": "Physics & Popularity Balance Update",
+    "posttime": 1750931430,
+    "updatetime": 1751021523,
+    "body": "[b][h2]New & Improved: 🔧[/h2][/b]\n\n[b]Balance for Custom Gas Prices: [/b]The Custom Gas Prices balance patch fixes gameplay issues where fuel prices led to overly reduced traffic in the early game. Traffic behavior is now more balanced, making the system feel more fair at the beginning of the game. We’ve also made a few UI improvements for clarity and ease of use when managing prices and traffic.\nSetting a New Fuel Price should close/open fuel pumps to reset the Traffic\nSmall changes to the questline in the early game.\nAdded NPCs to the Tidal Wave Volcano cinematic even if Traffic is very low.\n\n[b]Physics Crash Update:[/b] We’ve fixed a critical physics issue that was causing most of the crashes, especially during high-traffic or object-heavy situations. This particular crash has accounted for about 75% total crashes since the release of the game, so we expect the crash frequency for people who had this particular issue to be reduced significantly.\n\n[b]Other:[/b]\nCustomers will now generate shopping lists based only on the shelf types currently placed in the shop, ensuring they always have something to buy.\n\n[b][h2]Bug Fixes: 🐛[/h2][/b]\n[list]\n[*] Fixed a bug where the Change Fuel Price objective would repeatedly appear after save/load.\n[*] Fixed a bug where Streamer Mode did not affect Drive-In Cinema films.\n[*] Fixed a bug where popularity traffic impact points were not functioning properly in the Custom Gas Prices system.\n[*] Fixed a bug where players could repeatedly sell a barrel from a landmark as an exploit.\n[*] Fixed a bug where hanging a painting could block game progression.\n[*] Fixed a bug where sandpiles failed to stop cars in front of them.\n[*] Fixed various localization issues.\n[*] Fixed a bug in the Chinese localization of the Cinema Ticked mini game, where the time of the movie was missing.\n[*] Fixed a bug where cars could still struggle to exit the parking lot.\n[*] Fixed a bug where the “Car Management” UI could be accessed while in the basic inventory.\n[*] Fixed a bug where a redundant square plane would appear near the Drive-In Cinema parking when the cinema was closed.\n[*] Fixed a bug where price board shaders appeared incorrect when viewed from the back.\n[*] Fixed a bug where Tidal Wave customers could become stuck in the shower area.\n[*] Fixed a bug where loading a save with a popularity level of 22 would apply a negative popularity factor.\n[*] Fixed a bug where the Party Spot tutorial pop-up could not be closed on first appearance.\n[*] Fixed a bug where the [Esc] key would not exit the Fuel Price Board UI.\n[*] Fixed a bug where Joe could get stuck in the desert sand.\n[*] Fixed a bug where the automatic chemical bath was usable without having unlocked the required upgrade.\n[*] Fixed a bug where closing the Fuel Price Board UI would not automatically close the tutorial overlay.\n[*] Fixed a bug where the Fuel Price Board tutorial used an outdated image.\n[*] Fixed a bug where the Traffic Meter tutorial in the base game included an outdated image.\n[*] Fixed a bug where the Traffic Meter tutorial image was missing in the Tidal Wave UI.\n[*] Fixed a bug where the Traffic tutorial did not disappear after interacting with the Fuel Price Board in Tidal Wave.\n[*] Fixed a bug where a gamepad binding glyph appeared in the Junkyard Contracts UI while playing with mouse and keyboard.\n[*] Fixed a bug where you could rebind Airbrush Decal Picker and Wrench D-pad buttons and break them.\n[*] Fixed a bug in Junkyard Objective 2 where the dollar amount lent to Sean was not displayed in the popup UI.\n[*] Fixed a bug where the Contracts UI in the Junkyard was missing reward amounts in dollars.\n[/list]\n\n",
+    "commentcount": 31,
+    "tags": [
+     "mod_reviewed",
+     "ModAct_1713390233_1750932761_0",
+     "ModAct_1428110219_1750947852_4",
+     "ModAct_1434278705_1751023685_4"
+    ],
+    "language": 0,
+    "hidden": 0,
+    "forum_topic_id": "599656378433360262",
+    "event_gid": "502828986443760008",
+    "voteupcount": 655,
+    "votedowncount": 11,
+    "ban_check_result": 0,
+    "banned": 0
+   },
+   "published": 1,
+   "hidden": 0,
+   "rtime32_visibility_start": 0,
+   "rtime32_visibility_end": 0,
+   "broadcaster_accountid": 0,
+   "follower_count": 0,
+   "ignore_count": 0,
+   "forum_topic_id": "599656378433360262",
+   "rtime32_last_modified": 1776794300,
+   "news_post_gid": "0",
+   "rtime_mod_reviewed": 1751023686,
+   "featured_app_tagid": 0,
+   "referenced_appids": [],
+   "build_id": 18659856,
+   "build_branch": "",
+   "unlisted": 0,
+   "rtime_created": 0,
+   "votes_up": 655,
+   "votes_down": 11,
+   "comment_type": "ForumTopic",
+   "gidfeature": "1628537372818270260",
+   "gidfeature2": "599656378433360262",
+   "clan_steamid_original": "103582791465284088"
+  }
+ ],
+ "success": 1
+}

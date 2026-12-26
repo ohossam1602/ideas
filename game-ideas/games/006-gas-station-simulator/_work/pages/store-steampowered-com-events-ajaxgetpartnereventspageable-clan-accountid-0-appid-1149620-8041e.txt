@@ -1,0 +1,70 @@
+ADDRESS: https://store.steampowered.com/events/ajaxgetpartnereventspageable/?clan_accountid=0&appid=1149620&offset=226&count=1&l=english
+READ ON: 2026-12-25
+
+{
+ "events": [
+  {
+   "gid": "3720575453111590058",
+   "clan_steamid": "103582791465284088",
+   "event_name": "Airstrip DLC Development Update #2 – Meet Joe👨‍✈️",
+   "event_type": 28,
+   "appid": 1149620,
+   "server_address": null,
+   "server_password": null,
+   "rtime32_start_time": 1678989600,
+   "rtime32_end_time": 1679007600,
+   "comment_count": 0,
+   "creator_steamid": "0",
+   "last_update_steamid": "0",
+   "event_notes": "see announcement body",
+   "jsondata": "{\"localized_subtitle\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_summary\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_title_image\":[\"a6e3ebb5d1f2906f6622e89ee215c54e5c19d8f1.jpg\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_capsule_image\":[\"9a46b5a4b794698f43adcdb588d90d8213e84464.jpg\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_spotlight_image\":[\"b9271dae86aafe658881014ad1bb368c40b0d6bf.jpg\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"bSaleEnabled\":false,\"sale_show_creator\":false,\"sale_sections\":[],\"sale_browsemore_text\":\"\",\"sale_browsemore_url\":\"\",\"sale_browsemore_color\":\"\",\"sale_browsemore_bgcolor\":\"\",\"localized_sale_header\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_overlay\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_product_banner\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_product_mobile_banner\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_logo\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"sale_font\":\"\",\"sale_background_color\":\"\",\"sale_header_offset\":150,\"referenced_appids\":[],\"bBroadcastEnabled\":false,\"broadcastChatSetting\":\"hide\",\"default_broadcast_title\":\"#Broadcast_default_title_dev\",\"localized_broadcast_title\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_broadcast_left_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_broadcast_right_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"broadcast_whitelist\":[],\"bScheduleEnabled\":false,\"scheduleEntries\":[],\"library_spotlight\":true}",
+   "announcement_body": {
+    "gid": "3720575453111590059",
+    "clanid": "35762680",
+    "posterid": "0",
+    "headline": "Airstrip DLC Development Update #2 – Meet Joe👨‍✈️",
+    "posttime": 1678989625,
+    "updatetime": 1679035852,
+    "body": "[img]{STEAM_CLAN_IMAGE}/35762680/9a46b5a4b794698f43adcdb588d90d8213e84464.jpg[/img]\nHey, Gas Jockeys! ⛽\n\nWe're back with another devlog that will familiarize you with the Gas Station Simulator – Airstrip DLC. Recently, we've shared some brief information about the game, but as we've read through the comments, we've realized that some of you don't know what the DLC is going to be about. Thus, in this development update, we'll share some more information about the main character in the game, his background story, and his role in the game. \n\nBefore we move further, we'd like to invite you to our next devlog that will be live on Saturday (we're going to show some new mechanics, so you don't want to miss that one 🔥). Without further ado, let's jump into the main topic of today's devlog! 🤩\n\n[h2]Joe's background story 📝[/h2]\n\nAs we announced in the last devlog, Airstrip DLC will have its own, unique campaign that you'll be able to complete. Along with that, we felt that there is a need to add a brand-new character that is strictly related to the DLC but also is familiar with the area where Gas Station Simulator takes place. As a result, we've created Joe – a US Air Force pilot, and war veteran, who suffers from PTSD due to his traumatic experiences in the past. \n\n[img]{STEAM_CLAN_IMAGE}/35762680/72ca35d7d50052ef13e7bf505fb4b71661083432.jpg[/img]\n\nAt first, he might be unpleasant, but as you progress through the game, you'll realize that he is a warm, honest, and most importantly trustworthy man, who you can rely on. However, the question is – how did Joe end up here? \n\n[img]{STEAM_CLAN_IMAGE}/35762680/4553c5cb77574ce8305fbe50943ec8e327599ff6.png[/img]\n\nFortunately for him, one of his old friends has offered him a share in a business he has been running for a while. Both of them decided to take the path of smugglers – they were responsible for transferring goods to the US from Central and South America. Somehow, Joe became fascinated by Latin American culture and decided to focus his efforts on finding the legendary Aztec and Montezuma gold.   \n\n[img]{STEAM_CLAN_IMAGE}/35762680/e58bb77059aab1c4c6a9cfe6d0feab8d304493b9.png[/img]\n\n[h2]Joe's role in the game✈️[/h2]\n\nAs we said at the beginning, Joe is the main character of the DLC. Apart from that, he will also introduce you to a new area of the game. In addition, you'll be able to interact with Joe, and by doing so, you'll get the chance to upgrade the Airstrip area and unlock new tools that will be useful throughout the rest of the game. \n\n[h2]The new set of animations 💥[/h2]\n\nAs we're getting closer and closer to the release date, we'd like to present to you a new set of animations that we've been recently working on. These are still work-in-progress stuff, but you can already get a glimpse of how Joe looks in the game. Oh, and feel free to share your thoughts regarding the animations and Joe himself. \n\n[list]\n[img]{STEAM_CLAN_IMAGE}/35762680/8ff27671d65b535a15d547c786fb46aa54230ecb.gif[/img]\n[/list]\n[list]\n[img]{STEAM_CLAN_IMAGE}/35762680/dc4f1bddf111d631ae33c88f5e6687982937cd64.gif[/img]\n[/list]\n[list]\n[img]{STEAM_CLAN_IMAGE}/35762680/6b2d0e3b4edc19f34e65c47f921650406f9b3e5e.gif[/img]\n[/list]\n\n[h2]Towy's Sneak Peek👀[/h2]\n\nSurprise, surprise! From today, you might notice a new truck that has been added (but you can't control it just yet) to the base game. This is Towy – a new vehicle that will be helpful in the Airstrip DLC. We'll dive into details on Saturday, so stay tuned for that. We're curious if you can guess in which cases you'll need to use our new friend, so feel free to leave your answers in the comments. \n\n[img]{STEAM_CLAN_IMAGE}/35762680/944a811ef2efd85b40885f787e262c8af26ac72a.png[/img]\n\n[h2]Party Bus Optimization 🚌[/h2]\n\nAs we've read your comments, we also realized that many of you've had some performance issues during the Party Bus event. Fortunately, we can finally say that this has been fixed, and you shouldn't have any problems with that from now on. Additionally, we're still working on fixes and making the game better in general, so your feedback is much appreciated. 🙏\n\n[h2]Stay up-to-date 📰[/h2]\n\nAnd we've come to an end, fellow Jockeys! ⛽ We hope that you've enjoyed the stuff that we showed today. We cannot wait to see your feedback, so feel free to drop it in the comments below. If you don't want to miss any future updates regarding the Airstrip DLC, consider adding it to your wishlist if you haven't done it yet 🙇\n\nhttps://store.steampowered.com/app/2137370/Gas_Station_Simulator__Airstrip_DLC/",
+    "commentcount": 20,
+    "tags": [
+     "mod_reviewed",
+     "ModAct_1294976491_1678994302_0",
+     "ModAct_487486347_1679036330_4"
+    ],
+    "language": 0,
+    "hidden": 0,
+    "forum_topic_id": "3824158244543559934",
+    "event_gid": "3720575453111590058",
+    "voteupcount": 315,
+    "votedowncount": 15,
+    "ban_check_result": 0,
+    "banned": 0
+   },
+   "published": 1,
+   "hidden": 0,
+   "rtime32_visibility_start": 1678989600,
+   "rtime32_visibility_end": 0,
+   "broadcaster_accountid": 0,
+   "follower_count": 0,
+   "ignore_count": 0,
+   "forum_topic_id": "3824158244543559934",
+   "rtime32_last_modified": 1774255069,
+   "news_post_gid": "0",
+   "rtime_mod_reviewed": 1679036330,
+   "featured_app_tagid": 0,
+   "referenced_appids": [],
+   "build_id": 0,
+   "build_branch": "",
+   "unlisted": 0,
+   "rtime_created": 0,
+   "votes_up": 315,
+   "votes_down": 15,
+   "comment_type": "ForumTopic",
+   "gidfeature": "1628537372818270260",
+   "gidfeature2": "3824158244543559934",
+   "clan_steamid_original": "103582791465284088"
+  }
+ ],
+ "success": 1
+}

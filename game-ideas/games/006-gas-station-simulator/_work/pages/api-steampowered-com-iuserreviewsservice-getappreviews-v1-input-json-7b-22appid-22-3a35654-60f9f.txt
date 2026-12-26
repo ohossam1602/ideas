@@ -1,0 +1,46 @@
+ADDRESS: https://api.steampowered.com/IUserReviewsService/GetAppReviews/v1/?input_json=%7B%22appid%22%3A3565480%2C%22filter%22%3A0%2C%22languages%22%3A%5B%22all%22%5D%2C%22day_range%22%3A0%2C%22review_type%22%3A0%2C%22purchase_type%22%3A1%2C%22num_per_page%22%3A1%2C%22cursor%22%3A%22%2A%22%7D
+READ ON: 2026-12-25
+
+{
+ "response": {
+  "query_summary": {
+   "num_reviews": 1,
+   "review_score": 6,
+   "review_score_desc": "Mostly Positive",
+   "total_positive": 297,
+   "total_negative": 96,
+   "total_reviews": 393
+  },
+  "reviews": [
+   {
+    "recommendationid": "235790674",
+    "author": {
+     "num_reviews": 11,
+     "playtime_forever": 67,
+     "playtime_last_two_weeks": 0,
+     "playtime_at_review": 67,
+     "last_played": 1790024431
+    },
+    "language": "english",
+    "review": "Just Lacking content. All this game feel like is serve beer fight and repeat. It doesn't feel like your working from the bottom.  there's no actual customization of the bar like you would expect from a simulator game like hand placed items. All the customers just order beer doesn't matter what type it is its all the same. its just static upgrades. there's potential but i wasn't impressed in the first hour i played. i think this should have just stayed as a dlc for gas station sim as intended. ill keep checking on this game but as of right now its not for me. (sorry I'm not great at writing reviews)",
+    "timestamp_created": 1790025002,
+    "timestamp_updated": 1790025002,
+    "voted_up": false,
+    "votes_up": 84,
+    "votes_funny": 2,
+    "weighted_vote_score": 0.8815870881080627,
+    "comment_count": 4,
+    "steam_purchase": true,
+    "received_for_free": false,
+    "written_during_early_access": false,
+    "developer_response": "We will definitely look into the customisation issue. We actually do have some plans to add decorations on top of the bar upgrades. Right now we will spend the next few days collecting feedback and fixing some of the bugs that already have surfaced and then sit down and see how to address the things the player base wants.",
+    "timestamp_dev_responded": 1790028544,
+    "primarily_steam_deck": false,
+    "refunded": true
+   }
+  ],
+  "cursor": "AoMFQFSXkYAAAAAFP+w19gAAAABylbyDBw==",
+  "day_range_used": 0,
+  "total_matching": 393
+ }
+}

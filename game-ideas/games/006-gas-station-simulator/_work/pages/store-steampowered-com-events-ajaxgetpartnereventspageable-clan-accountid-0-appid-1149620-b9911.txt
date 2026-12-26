@@ -1,0 +1,70 @@
+ADDRESS: https://store.steampowered.com/events/ajaxgetpartnereventspageable/?clan_accountid=0&appid=1149620&offset=89&count=1&l=english
+READ ON: 2026-12-25
+
+{
+ "events": [
+  {
+   "gid": "502826450314854408",
+   "clan_steamid": "103582791465284088",
+   "event_name": "Fuelnomenal Update is Here + New DLC Reveal! 🎉",
+   "event_type": 14,
+   "appid": 1149620,
+   "server_address": null,
+   "server_password": null,
+   "rtime32_start_time": 1748538000,
+   "rtime32_end_time": 1748556000,
+   "comment_count": 0,
+   "creator_steamid": "0",
+   "last_update_steamid": "0",
+   "event_notes": "see announcement body",
+   "jsondata": "{\"localized_subtitle\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_summary\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_title_image\":[\"e67068ead07e67103ee6abeddaa66a532d6a2b37.jpg\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_capsule_image\":[\"ec8ef1b2a7459a1ceee344ed715fca43a2ad32ff.jpg\",\"06b98092394a43848918471ea0525539ba2cfa1a.jpg\",\"18d85b00662063ccb8a850359a4b225dd6307c59.jpg\",null,null,\"36cf29b5732e7b58dd7918c762ccd84a91c1df3c.jpg\",null,null,\"10669999eaf7fe607363f796d5fcb3686db74515.jpg\",null,null,null,\"4a26c8d51c694e66ca6ab8095673e2c4341a28fb.jpg\",null,null,null,null,null,null,null,null,\"ca19400c484bf91682793975c33292c3fa318592.jpg\",null,null,null,null,null,null,null,null,null],\"bSaleEnabled\":false,\"sale_show_creator\":false,\"sale_sections\":[],\"sale_browsemore_text\":\"\",\"sale_browsemore_url\":\"\",\"sale_browsemore_color\":\"\",\"sale_browsemore_bgcolor\":\"\",\"localized_sale_header\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_overlay\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_product_banner\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_product_mobile_banner\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_logo\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"sale_font\":\"\",\"sale_background_color\":\"\",\"sale_header_offset\":530,\"referenced_appids\":[],\"bBroadcastEnabled\":false,\"broadcastChatSetting\":\"hide\",\"default_broadcast_title\":\"#Broadcast_default_title_dev\",\"localized_broadcast_title\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_broadcast_left_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_broadcast_right_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"broadcast_whitelist\":[],\"bScheduleEnabled\":false,\"scheduleEntries\":[],\"automatically_push_updated_source\":false,\"rt_migrated_time\":1748538128.349,\"library_spotlight\":true}",
+   "announcement_body": {
+    "gid": "502826450314854409",
+    "clanid": "35762680",
+    "posterid": "0",
+    "headline": "Fuelnomenal Update is Here + New DLC Reveal! 🎉",
+    "posttime": 1748538033,
+    "updatetime": 1748574787,
+    "body": "[h1]Hey, Gas Jockeys! ⛽[/h1]\n\nToday is the day, folks! The Fuelnomenal Update is officially available to download 🔥\nI don’t want to take too much of your valuable time, so let’s jump straight into what’s in store for today’s update, shall we? 👇\n\n[h2]What’s New? 🔧[/h2]\n\n[list]\n[*] Full Controller Support (Xbox + Steam Input for PlayStation) 🎮 Please keep in mind that gamepad is not supported on MacOS systems. \n[*] Set Your Own Fuel Prices ⛽\n[*] Loads of polish, fixes, and smoother gameplay ⚒️\n[/list]\n\nHere are the full patch notes for today's update: \n\n[h2]Bugfixes[/h2]\n[h3]Base Game[/h3]\n[list]\n[*] Fixed a bug where using \"Store All\" would delete products when storage was full.\n[*] Fixed a bug where cars could park due to workshop and services-bound vehicles.\n[*] Fixed a bug causing the Paint Roller color palette UI to be cut off at specific screen resolutions.\n[*] Fixed a bug with the Portuguese translation for the hammer while the station is open.\n[*] Fixed a bug where NPCs could steal from the player when the customer queue was full.\n[*] Fixed a bug where cars parked at cinema parking lots couldn't be picklocked after completing cinema related questline.\n[*] Fixed a bug with the Witch’s Hat decoration using the wrong material.\n[*] Fixed a bug where the wall painting service was blocked in the Chinese UI due to stretched layout.\n[*] Fixed a bug with broken Turkish translations in the shelf product placement UI.\n[*] Fixed a bug preventing certain decorations from being removed from door frames.\n[*] Fixed a bug causing customers to get stuck in doorways due to wrong collisions.\n[*] Fixed a bug where Employee UI had misleading descriptions.\n[*] Fixed a bug where the Painting tutorial included actions with unbound inputs.\n[*] Fixed a bug where the current task could overlap with the Challenges window in the HUD.\n[*] Fixed a bug with outdated or missing translations for shelf tooltips.\n[*] Fixed a bug where the storage interaction popup was too small.\n[*] Fixed a bug where employees would not clean despite being assigned the task as a secondary job.\n[*] Fixed a bug with incorrect tutorial description in the \"Transfer Between Maps\" tutorial.\n[*] Fixed a bug where biker graffiti disappeared after saving and loading the game.\n[*] Fixed a bug where the tutorial for painting had unbound input instructions.\n[*] Fixed a bug that after placement of an ice cream shelf under a cigarettes shelf could block NPCs in some cases.\n[*] Fixed a bug where the spike afro hairstyle had mismatched hair layers on customer NPCs.\n[*] Fixed a bug where Rudy did not respawn after using the reset button.\n[*] Fixed a bug affecting Rudy's driving behavior and movement properties.\n[*] Fixed a bug where the Ice Cream Stand UI showed a double order list too small after previously having a single order.\n[*] Fixed a bug where the Ice Cream order UI remained visible after serving the last customer.\n[*] Fixed a bug allowing the ice cream scoop to be released by pressing the spacebar.\n[*] Fixed a bug where a visual artifact appeared when taking a cone at the Ice Cream Stand.\n[*] Fixed a bug where the Ice Cream minigame’s first tip included redundant information.\n[*] Fixed a bug where outdated information was shown in the Ice Cream Spot tutorial.\n[*] Fixed a bug where the Ice Cream Stand UI displayed a double order list too small after switching from single orders.\n[*] Fixed a bug where the order UI remained active after serving the last ice cream customer.\n[*] Fixed a bug allowing the player to release an ice cream scoop with the spacebar.\n[*] Fixed a bug where Photo Mode was missing translations in Polish and other languages.\n[*] Fixed a bug causing unnecessary scroll space in tutorials.\n[*] Fixed a bug where Russian localization in emails displayed \"/p\" incorrectly.\n[*] Fixed various crash reports.\n[/list]\n[h3]Tidal Wave[/h3]\n[list]\n[*] Fixed a bug where Tidal Wave clocks were categorized as standing instead of hanging decorations.\n[*] Fixed a bug where a floating sunbed appeared near the Ice Cream Stand.\n[/list]\n[h3]Airstrip[/h3]\n[list]\n[*] Fixed a bug with additional missing Joe event cases.\n[*] Fixed a bug allowing multiple blueprint trades during Joe’s first trade by spamming space.\n[*] Fixed a bug where employees restocking from the airport storage did not actually consume stored items.\n[/list]\n[h3]Junkyard[/h3]\n[list]\n[*] Fixed a bug where the Car Customization tutorial had gamepad input and usability issues.\n[*] Fixed a bug where the cancel button behaved inconsistently during the Car Customization tutorial.\n[*] Fixed a bug where the Car Parts UI \"Sort by Car Model\" menu shifted position with the main button width.\n[*] Fixed a bug where binding hints were missing when operating the Crane with default settings.\n[*] Fixed a bug showing outdated images in the Junkyard deliveries tutorial.\n[*] Fixed a bug with the French translation for the grinding wreck interaction.\n[/list]\n\n[h2]Gas Station Simulator – Franchise Sale is live!💲[/h2]\n\nGrab Gas Station Simulator and all existing DLCs at historic low prices. If you’ve been thinking about upgrading your station, this is the perfect moment to do so! Don’t hesitate and check out the sale page by clicking the link below.\n\n[url=https://store.steampowered.com/news/group/35934053/view/545604485921112299][img]{STEAM_CLAN_IMAGE}/35762680/889324d28cecc505e4fe101f8f9df2258c89c639.jpg[/img][/url]\n\n[h2]RV Camp DLC announcement – New member in the Gas Station Universe!💥[/h2]\n\nThat’s right! In the RV Camp DLC, you take on the role of a campground. Rent out spots to travelers and complete diverse minigames to help them while away the hours. Expand your campsite, tackle various challenges, and help Ruby (the main character of this DLC) create the best resort the world has ever seen. Check the freshly revealed Steam page, and wishlist the DLC now! 🔥\n\nhttps://store.steampowered.com/app/3543920/Gas_Station_Simulator__RV_Camp_DLC/\n\n[h2]But what about the Shady Deals then? 🤔[/h2]\n\nThat’s a hell of a good question, and since we want to be fully transparent with you, we’re here to explain the whole situation, cause there are many of you who are eagerly waiting for this DLC. Now, some time ago, we decided that we need to have more hands on board if we want to keep updating Gas Station Simulator with new content and updates while at the same time working on other titles that we have in our portfolio (you know which in particular I have in mind). \n\nHaving said that, we decided to cooperate with an external partner. Unfortunately, the deal didn’t go the way we expected, even despite the goodwill from our partner. It took us some time to realize that this ain’t going into the direction that we’ve always wanted to, and we decided to terminate the contract with this partner. \n\nSo what’s the situation for now? Well, Shady Deals DLC is in our hands again, but first, we decided that we’ll focus our efforts on the just-revealed RV Camp DLC, as this has been in production for a couple of months already and will be released this year. \n\nNow, I’m fully aware that there will be many of you who will simply be disappointed, and to be honest, I totally get it. It was a really difficult decision for us, and we want to go through this time together with you. Don’t hesitate to share your thoughts with us, we do really appreciate and hope for your understanding of this situation and we do what we can to entertain you Gas Jockeys with all the content being added to the game. \n\n[url=https://discord.gg/dragoent][img]{STEAM_CLAN_IMAGE}/35762680/241fe258372ddb1a36c82e4a35f477bfb1e8f234.gif[/img][/url]\n\n[h2]Stay up-to-date 📰[/h2]\n\nAnd that’s it for today! Now, go, fellow gas jockeys and enjoy a fresh update to your beloved Gas Station Simulator. Don’t hesitate to leave your comments and share your invaluable feedback in the comments down below. We’ll be monitoring it over the course of the next days and weeks, so keep those comments coming. Until the next devlog! 👋\n\n[i]P.S Today is also a very important day for our friends over Garage Monkeys, as the long-awaited premier of Car Dealer Simulator is today as well. If by any chance you’re looking for a great game where you can become a true car dealer, Car Dealer Simulator should be your cup of tea.[/i]\n\nhttps://store.steampowered.com/app/2404880/Car_Dealer_Simulator/\n\n[i]~Sewek[/i]",
+    "commentcount": 38,
+    "tags": [
+     "mod_reviewed",
+     "ModAct_1447077159_1748542630_0",
+     "ModAct_1598046824_1748575117_4"
+    ],
+    "language": 0,
+    "hidden": 0,
+    "forum_topic_id": "599653921546360054",
+    "event_gid": "502826450314854408",
+    "voteupcount": 500,
+    "votedowncount": 26,
+    "ban_check_result": 0,
+    "banned": 0
+   },
+   "published": 1,
+   "hidden": 0,
+   "rtime32_visibility_start": 1748538000,
+   "rtime32_visibility_end": 0,
+   "broadcaster_accountid": 0,
+   "follower_count": 0,
+   "ignore_count": 0,
+   "forum_topic_id": "599653921546360054",
+   "rtime32_last_modified": 1776794330,
+   "news_post_gid": "0",
+   "rtime_mod_reviewed": 1748575118,
+   "featured_app_tagid": 0,
+   "referenced_appids": [],
+   "build_id": 18659856,
+   "build_branch": "",
+   "unlisted": 0,
+   "rtime_created": 0,
+   "votes_up": 500,
+   "votes_down": 26,
+   "comment_type": "ForumTopic",
+   "gidfeature": "1628537372818270260",
+   "gidfeature2": "599653921546360054",
+   "clan_steamid_original": "103582791465284088"
+  }
+ ],
+ "success": 1
+}

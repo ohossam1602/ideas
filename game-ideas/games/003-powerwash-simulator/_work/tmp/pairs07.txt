@@ -1,0 +1,26 @@
+<<<OLD
+| Walk, look, jump, run | usual keys, mouse | sticks and usual buttons | key names for jump and run not found in a source |
+===NEW
+| Walk, look, jump, run | usual keys, mouse | sticks and usual buttons | key names for jump and run not found in a reliable source |
+>>>
+<<<OLD
+| Xbox | crossplay with PC; Game Pass | at the start of 1.0 it crashed when you looked at the sun (Kotaku) |
+| PlayStation 5 | since update 1.4 (August 2023) motion control, resistance in the trigger like a real washer, fine vibration, bell from the controller's loudspeaker | at the start Push Square missed all of this and found the controls fiddly |
+| Switch | plays well in the hand; motion control since 1.4 | small letters "on the cusp" (Siliconera); stiff sticks (Nintendo Life, through OpenCritic) |
+===NEW
+| Xbox | crossplay with PC; Game Pass; cloud play and PC cross-buy ("Play Anywhere") by the Xbox store page | at the start of 1.0 it crashed when you looked at the sun (Kotaku) |
+| PlayStation 5 | since update 1.4 (August 2023) motion control, resistance in the trigger like a real washer, fine vibration, bell from the controller's loudspeaker; up to 6 players online with PS Plus (PlayStation store) | at the start Push Square missed all of this and found the controls fiddly |
+| Switch | plays well in the hand; motion control since 1.4; TV, table and handheld mode, 4.5 GB (Nintendo store) | small letters "on the cusp" (Siliconera); stiff sticks (Nintendo Life, through OpenCritic) |
+>>>
+<<<OLD
+**Aim mode is the star.** The camera stands still
+===NEW
+**The options menu** (independent wiki; some of its lists are older). Camera: field of view 60 to 100 degrees, 70 at the start. Crosshair: always, hidden while spraying ("dynamic") or never. Dirt names: up to three at the top left, and the name of the top layer beside the crosshair, each can be switched off. Stance button (default left Ctrl): either cycles standing, crouching, lying, or crouches on a press and lies down on a hold. Graphics: a "legacy" washing mode for old hardware, and a trail of wetness that can be switched off. Sound: separate sliders for water loudness, echo and pitch, for tool clicks, background loudness and pitch, footsteps and music. Saving: automatic saving can be switched off; a button clears all progress.
+
+**Aim mode is the star.** The camera stands still
+>>>
+<<<OLD
+1. No help to find the last dirt except a flat glow (09-1).
+===NEW
+1. No help to find the last dirt except a flat glow and the list click (09-1). The studio's own help page "Stuck on 99%" (19 March 2026) advises: red nozzle, another stance, another colour for the dirt glow, the task list, reload the job, or reset the unfinished parts.
+>>>
