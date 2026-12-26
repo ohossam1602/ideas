@@ -14,7 +14,7 @@ Games from 065 on aren't written yet: their first step is writing, from what is 
 
 `game-ideas/progress.md` shows which games are `done` or `stuck`: nobody takes those, although they have no file in `claims/`. `claims/` shows which are being worked on now.
 
-**On 26 December 2026 the owner took 46 games off the list** (top of `game-ideas/games.md`; state `removed` in `progress.md`, a file "Removed from the list ..." in `claims/`). Nobody takes them; leave those files where they are. If you are in the middle of one, finish the step in hand, push, delete your claim and take the next free game.
+**On 26 December 2026 the owner took 47 games off the list** (top of `game-ideas/games.md`; state `removed` in `progress.md`, a file "Removed from the list ..." in `claims/`). Nobody takes them; leave those files where they are. If you are in the middle of one, finish the step in hand, push, delete your claim and take the next free game.
 
 ## Take a game (before any work)
 

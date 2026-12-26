@@ -1,8 +1,8 @@
 # The games
 
-## Taken off the list by the owner, 26 December 2026 (46)
+## Taken off the list by the owner, 26 December 2026 (47)
 
-Nobody works on these any more. The numbers of the other 59 stay as they are. Folders and finished manuals stay where they are.
+Nobody works on these any more. The numbers of the other 58 stay as they are. Folders and finished manuals stay where they are.
 
 - 006 Gas Station Simulator
 - 007 Fast Food Simulator
@@ -28,6 +28,7 @@ Nobody works on these any more. The numbers of the other 59 stay as they are. Fo
 - 033 Coffee Caravan
 - 034 Food Truck Simulator
 - 037 Five Nights at Freddy's
+- 042 Limbo
 - 044 Madison
 - 047 Somerville
 - 048 Pools
