@@ -103,7 +103,7 @@ Owners of real mowers add that it is wrong: nothing by that maker "is going to b
 
 ### 5. Steering wheels
 
-**What exactly:** at launch only five Logitech models; stiff or weak forces. Since September 2025 the G29, G920 and G923 often do nothing at all.
+**What exactly:** at launch only five Logitech models; stiff or weak forces. Since September 2025 about 28 negative reviews complain about wheels that work badly or not at all; ten of them name the G29, G920 or G923.
 
 **The reason:** a wheel is the dream device for this game, and its owners spend most; the cause of the later failure is unknown (game update or driver).
 
@@ -291,7 +291,7 @@ Owners of real mowers add that it is wrong: nothing by that maker "is going to b
 | Counter stuck below the target; litter job that will not end | Until Dec 2026 | Open |
 | Mower drives by itself forward | 2025 | Open |
 | Falling through the map in Mill View Park, and the save keeps it | 2026 | Open |
-| Logitech wheels dead | Since Sept 2025 | Open |
+| Steering wheels work badly or not at all, among them the Logitech G29, G920 and G923 | Since Sept 2025 | Open |
 | Upgrade button dead in Traditional Chinese | Dec 2021 | Unknown |
 
 ## Updates that made it worse
