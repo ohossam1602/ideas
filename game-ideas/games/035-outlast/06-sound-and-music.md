@@ -81,8 +81,8 @@ Music and noises are so close that one often cannot say which is which (gamemusi
 
 | Point | Who and how often |
 |---|---|
-| One slider for everything: music cannot be made softer than steps | four reviews say it directly (3 negative, 1 positive, 2021 to 2026); seen in the menu picture |
-| Music is loud enough to cover the enemies' steps, even when nobody hunts you | same reviews |
+| One slider for everything: music cannot be made softer than steps | eight reviews say it directly (N536, N551, N612, N616, N763, N853, N988, P619; January 2021 to November 2026); seen in the menu picture |
+| Music is loud enough to cover the enemies' steps, even when nobody hunts you | N612, N616 and N763; in N853 the hero's own breath does the same |
 | In a chase music, breath and growls become "one big, sloppy noise" | PC Gamer |
 | Own breath covers the enemy | Game Informer: he came out of hiding and the enemy was still there; "I can't hear anything except my character's terrified heavy breathing" (Steam) |
 | Direction of enemies unclear even with head phones, above all Manera's saw; some large enemies make no steps | two Steam reviews (one positive, one negative) |

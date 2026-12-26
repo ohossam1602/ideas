@@ -21,7 +21,7 @@ He decides again and again:
 
 - The goal of each part is one line of text, for example "Escape the asylum. Access Security Control" or "drain the sewers". It shows once and can be read again in the menu (Tab on PC). A Turkish player complains that he saw it once and never again (Steam review), so many people miss the menu.
 - You win by reaching the next part. The game is one straight line of 8 chapters (add-on: 7) with small open areas in between.
-- You lose by being hit too often, by a one-hit killer, or by falling. Then the last checkpoint is loaded. Nothing else is lost.
+- You lose by being hit too often, by a one-hit killer, or by falling. Then the last checkpoint is loaded and nothing else is lost. Only on Insane is the whole run over: there are no checkpoints, and you begin again from the start.
 - There is no score, no grade, no choice that changes the story and only one ending each for game and add-on.
 
 ## What the hero can do
@@ -176,7 +176,7 @@ Bodies and small things have simple physics (guess from pictures); the hero can 
 1. A warning about violence, then the car on the mountain road at sunset, up to the iron gate.
 2. On the seat: the e-mail of an unknown man, the camcorder, batteries (`004-car-seat-folder-camcorder-batteries.jpg`). Reading, picking up and the notebook are learned here, in safety.
 3. You get out and the big gate shuts behind the car. The guard booth is empty. A small gate at the right teaches the two ways to open a door.
-4. The front of the house: raise the camera, film it, first note. A dark shape stands in a lit window. One negative review calls this silent shape far away the only good fright of the game.
+4. The front of the house: raise the camera, film it, first note. A dark shape stands in a lit window. Two negative reviews call this silent shape far away the only good fright of the game (N511, N820); a third player stopped right there, frightened (N466).
 5. The main door is locked. At the left a hole in the fence teaches crouching.
 6. Scaffold: ladder, a gap to jump, a window to pull yourself up.
 7. Inside, the lamp goes out. Night vision is taught because nothing else helps.

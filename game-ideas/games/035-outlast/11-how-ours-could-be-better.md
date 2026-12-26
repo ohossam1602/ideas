@@ -63,7 +63,7 @@ Answers 09-3. At most one loud fright per chapter, written in a list with its re
 
 ### 7. Hold the hunter back
 
-Answers 09-2. First hour: only traces, sounds and one far shape. First full meeting after about 50 minutes, first catch by story not before 70. Players praised Outlast's silent shape in the window at the start; build the whole first hour from such things.
+Answers 09-2. First hour: only traces, sounds and one far shape. First full meeting after about 50 minutes, first catch by story not before 70. A few players praised Outlast's silent shape in the window at the start (N511, N820); build the whole first hour from such things.
 
 ### 8. The true cause is planted in the first hour
 

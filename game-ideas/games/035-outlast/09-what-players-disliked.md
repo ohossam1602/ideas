@@ -68,7 +68,7 @@ Half of the negative reviews were written before 4.9 hours, a quarter before 2.5
 ### 8. Technical faults
 
 - **What:** see the bug table below.
-- **How often:** about 70 reviews, 7 %; more after 2021 (13 of 137, then 10 of 150, then 16 of 127 in the last three parts of the reading).
+- **How often:** about 70 reviews, 7 %. The highest share came from September 2014 to November 2015 (15 of 98; at least four of them, N114, N123, N140 and N145, about the new Mac and Linux version), then few until July 2021 (15 of 414), then more again (13 of 137, 10 of 150 and 16 of 127 in the last three parts of the reading).
 - **Reason:** no technical update since the Mac and Linux version of 31 March 2015 is listed in the Steam news, while Windows went on.
 - **Quotes:** a Turkish player finished the game happily, and the game locked his computer at the end.
 - **For a new game:** test leaving the window, two screens, sleep mode and the last loading screen; plan small repairs for ten years.

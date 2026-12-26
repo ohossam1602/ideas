@@ -29,7 +29,7 @@ Camera time is the red clock in GamesRadar's pictures of one full play on PS4: i
 - **Layout:** in through a window high up, a narrow line of rooms, a fall into the great hall, then three arms from the hall: offices, TV room, security. The cellar is a dark ring around a generator.
 - **Goal:** find the key card, open the front door from the security room; after the power is cut: start two pumps, pull the main switch, start the generator.
 - **Hunter:** one patient with a club upstairs, one or two in the cellar. Walker only in scripted moments.
-- **New:** every move of the game; first loud fright (TV); first hiding place (locker); first dead guard with a key.
+- **New:** the basic moves (doors, camera, crouching, climbing, night vision, squeezing, hiding); walking along ledges comes in chapter 2; first loud fright (TV); first hiding place (locker); first dead guard with a key.
 - **End:** the door computer is used, and the priest puts you to sleep with a needle.
 
 ### 2. Prison Block (from 0:11 on, still there at 0:25)
@@ -112,72 +112,72 @@ The layouts follow gamepressure's add-on walkthrough (read 2026-12-25).
 
 ## Documents and recordings of the base game
 
-One line each, in the order of play. D = blue folder to pick up, R = scene to film.
+One line each, in the order of play, with the chapter (GamesRadar's guide). D = blue folder to pick up, R = scene to film.
 
-| No | Name | Where |
-|---|---|---|
-| D1 | The Whistleblower | car, at the start |
-| R1 | Mount Massive Asylum | front of the house |
-| D2 | Patient Status Report, William Hope | desk in the second office on the left |
-| R2 | I'm Inside | dying guard in the library |
-| D3 | Warrant for Seizure | reception desk |
-| D4 | Patient Status Report, Chris Walker | lit corner office |
-| R3 | Broken Men and Dead Television | three men at the TV |
-| R4 | The Witness | body on a toilet beside the security room |
-| D5 | Project Walrider Profitability Report | room at the end of that corridor |
-| R5 | (three words, the giant; the title swears) | Walker entering the security room, filmed from the locker |
-| D6 | MKULTRA, CIA Hypnotic Suicide | cellar, behind the first gap |
-| R6 | Father Martin's Cell | padded cell, "Rest in Peace" |
-| R7 | Necromantic (**not for ours**) | man in a straitjacket after the ledge |
-| D7 | Father Martin, Finger Painter | end of the corridor beside the man at the bloody wall |
-| D8 | Purge Gate Maintenance Memo | office behind the broken window |
-| R8 | Total Security | Walker killing a man, seen from the long corridor |
-| D9 | Dr. Wernicke Death Certificate | room with two cells after the showers |
-| D10 | Dr. Wernicke Obituary | first cell on the second floor |
-| R9 | Walrider | writing on the lockers of the showers |
-| D11 | The Gospel of Sand | lit place left of the first pipe |
-| R10 | The Doctor Is Dead | talking man after the drained tunnel |
-| D12 | Still Bleeding | behind a door in the flooded dark cellar |
-| R11 | A Feast for Flies | room of bodies at the start of the Male Ward |
-| R12 | Organized Torture | writing on the wall of a dark side room |
-| D13 | Project Walrider Cost Report | end of the hospital room |
-| R13 | Dr. Rick Trager | Trager kills a patient, filmed from under the bed |
-| D14 | Request for Reassignment | toilet after the vent |
-| R14 | Death of Trager | right after the elevator crushes him |
-| D15 | Persecutorial Delusions | locker room, dark corner |
-| R15 | Let It Burn | sad man in the burning cafeteria |
-| D16 | Proximity Stress Disorder Pamphlet | dark room left of the gap after the fire |
-| R16 | Fingers | bowl in the side room of the kitchen |
-| D17 | MKULTRA Program Excerpt | office before the exit to the yard |
-| D18 | Our Own Personal Calvary | steps at the end of the garden |
-| R17 | The Thing in the Dark | the Walrider in the passage after the shed |
-| R18 | Don't Drink the Water | fountain of blood |
-| R19 | The Sound in the Machine | spinning washing drum |
-| D19 | Walrider and Nightmares | under the stairs at the end of the long corridor |
-| R20 | No Safe Place | body in the stuck elevator |
-| D20 | Project Paperclip Excerpt | lowest corner of the stairwell |
-| D21 | You Promised Me a Rose Garden | bed in the corner after the floor breaks |
-| R21 | Lies | writing in the candle room |
-| D22 | Billy's Dreams | side room of the vent |
-| D23 | The Spirit Breach | computer desk in the library |
-| R22 | The Wernicke Exit Interview | film in the theatre, about one minute |
-| D24 | Necrotizing Fasciitis | lit room at the end of the corridor behind the theatre |
-| R23 | Static Prayer | man praying at a TV |
-| D25 | The Gospel of Judas | room B329 |
-| R24 | The Passion of Father Martin | chapel (**not for ours**) |
-| R25 | Under the Mountain | first hall of the lab |
-| D26 | The Pride of Wisdom | behind the front desk |
-| D27 | Variant Postmortem | second lab on the left |
-| R26 | Morphogenic Formula | white board in a side lab |
-| R27 | Death of the Soldier | comes by itself |
-| D28 | Gods and Monsters | desk after the upper air lock |
-| R28 | Wernicke's Machine | the sphere |
-| D29 | Engine Chamber Precautions | on the servers before the sphere |
-| R29 | Billy Hope | man in the sphere |
-| R30 | Life Support | blue tanks |
-| D30 | The Modern Prometheus | small room above the tanks |
-| D31 | Permission to Proceed | desk after the last air lock |
-| R31 | Death of Hope | empty sphere at the end |
+| No | Chapter | Name | Where |
+|---|---|---|---|
+| D1 | 1 | The Whistleblower | car, at the start |
+| R1 | 1 | Mount Massive Asylum | front of the house |
+| D2 | 1 | Patient Status Report, William Hope | desk in the second office on the left |
+| R2 | 1 | I'm Inside | dying guard in the library |
+| D3 | 1 | Warrant for Seizure | reception desk |
+| D4 | 1 | Patient Status Report, Chris Walker | lit corner office |
+| R3 | 1 | Broken Men and Dead Television | three men at the TV |
+| R4 | 1 | The Witness | body on a toilet beside the security room |
+| D5 | 1 | Project Walrider Profitability Report | room at the end of that corridor |
+| R5 | 1 | (three words, the giant; the title swears) | Walker entering the security room, filmed from the locker |
+| D6 | 1 | MKULTRA, CIA Hypnotic Suicide | cellar, behind the first gap |
+| R6 | 2 | Father Martin's Cell | padded cell, "Rest in Peace" |
+| R7 | 2 | Necromantic (**not for ours**) | man in a straitjacket after the ledge |
+| D7 | 2 | Father Martin, Finger Painter | end of the corridor beside the man at the bloody wall |
+| D8 | 2 | Purge Gate Maintenance Memo | office behind the broken window |
+| R8 | 2 | Total Security | Walker killing a man, seen from the long corridor |
+| D9 | 2 | Dr. Wernicke Death Certificate | room with two cells after the showers |
+| D10 | 2 | Dr. Wernicke Obituary | first cell on the second floor |
+| R9 | 2 | Walrider | writing on the lockers of the showers |
+| D11 | 3 | The Gospel of Sand | lit place left of the first pipe |
+| R10 | 3 | The Doctor Is Dead | talking man after the drained tunnel |
+| D12 | 3 | Still Bleeding | behind a door in the flooded dark cellar |
+| R11 | 4 | A Feast for Flies | room of bodies at the start of the Male Ward |
+| R12 | 4 | Organized Torture | writing on the wall of a dark side room |
+| D13 | 4 | Project Walrider Cost Report | end of the hospital room |
+| R13 | 4 | Dr. Rick Trager | Trager kills a patient, filmed from under the bed |
+| D14 | 4 | Request for Reassignment | toilet after the vent |
+| R14 | 4 | Death of Trager | right after the elevator crushes him |
+| D15 | 4 | Persecutorial Delusions | locker room, dark corner |
+| R15 | 4 | Let It Burn | sad man in the burning cafeteria |
+| D16 | 4 | Proximity Stress Disorder Pamphlet | dark room left of the gap after the fire |
+| R16 | 4 | Fingers | bowl in the side room of the kitchen |
+| D17 | 5 | MKULTRA Program Excerpt | office before the exit to the yard |
+| D18 | 5 | Our Own Personal Calvary | steps at the end of the garden |
+| R17 | 5 | The Thing in the Dark | the Walrider in the passage after the shed |
+| R18 | 5 | Don't Drink the Water | fountain of blood |
+| R19 | 6 | The Sound in the Machine | spinning washing drum |
+| D19 | 6 | Walrider and Nightmares | under the stairs at the end of the long corridor |
+| R20 | 6 | No Safe Place | body in the stuck elevator |
+| D20 | 6 | Project Paperclip Excerpt | lowest corner of the stairwell |
+| D21 | 6 | You Promised Me a Rose Garden | bed in the corner after the floor breaks |
+| R21 | 6 | Lies | writing in the candle room |
+| D22 | 7 | Billy's Dreams | side room of the vent |
+| D23 | 7 | The Spirit Breach | computer desk in the library |
+| R22 | 7 | The Wernicke Exit Interview | film in the theatre, about one minute |
+| D24 | 7 | Necrotizing Fasciitis | lit room at the end of the corridor behind the theatre |
+| R23 | 7 | Static Prayer | man praying at a TV |
+| D25 | 7 | The Gospel of Judas | room B329 |
+| R24 | 7 | The Passion of Father Martin | chapel (**not for ours**) |
+| R25 | 8 | Under the Mountain | first hall of the lab |
+| D26 | 8 | The Pride of Wisdom | behind the front desk |
+| D27 | 8 | Variant Postmortem | second lab on the left |
+| R26 | 8 | Morphogenic Formula | white board in a side lab |
+| R27 | 8 | Death of the Soldier | comes by itself |
+| D28 | 8 | Gods and Monsters | desk after the upper air lock |
+| R28 | 8 | Wernicke's Machine | the sphere |
+| D29 | 8 | Engine Chamber Precautions | on the servers before the sphere |
+| R29 | 8 | Billy Hope | man in the sphere |
+| R30 | 8 | Life Support | blue tanks |
+| D30 | 8 | The Modern Prometheus | small room above the tanks |
+| D31 | 8 | Permission to Proceed | desk after the last air lock |
+| R31 | 8 | Death of Hope | empty sphere at the end |
 
 Spread: 6+5 in chapter 1, 4+4, 2+1, 4+6, 2+2, 3+3, 4+3, 6+7 in chapter 8. So the telling is thick at the start and at the end and thin in the middle, which fits the complaint that the plot is "held off until the last half hour" (bit-tech).
 
@@ -198,7 +198,7 @@ Spread: 6+5 in chapter 1, 4+4, 2+1, 4+6, 2+2, 3+3, 4+3, 6+7 in chapter 8. So the
 | Thing | What it does | Where |
 |---|---|---|
 | Camcorder | eye, lamp, zoom, notebook | from the car on; lost for some minutes in chapter 6 |
-| Battery | about 3 minutes of night vision | desks, lockers, dead guards, dead ends |
+| Battery | about 3 minutes of night vision (one player's measurement) | desks, lockers, dead guards, dead ends |
 | Blue folder | document | always lit or alone on a desk |
 | Key card, keys (elevator, yard gate, third floor, theatre, chapel) | open one door each | mostly on bodies or in the farthest room |
 | Fuses | 3 pieces for one cupboard | Female Ward |
