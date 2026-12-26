@@ -1,0 +1,186 @@
+{
+ "time": 1798153316.3339953,
+ "groups": [
+  {
+   "ua": [
+    "mauibot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "semrushbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "ahrefsbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "blexbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "seo spider"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "gptbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/admin/"
+    ],
+    [
+     "disallow",
+     "/auth/"
+    ],
+    [
+     "disallow",
+     "/assets/browser-update*.js"
+    ],
+    [
+     "disallow",
+     "/email/"
+    ],
+    [
+     "disallow",
+     "/session"
+    ],
+    [
+     "disallow",
+     "/user-api-key"
+    ],
+    [
+     "disallow",
+     "/*?api_key*"
+    ],
+    [
+     "disallow",
+     "/*?*api_key*"
+    ],
+    [
+     "disallow",
+     "/badges"
+    ],
+    [
+     "disallow",
+     "/my"
+    ],
+    [
+     "disallow",
+     "/search"
+    ],
+    [
+     "disallow",
+     "/tag/*/l"
+    ],
+    [
+     "disallow",
+     "/g"
+    ],
+    [
+     "disallow",
+     "/t/*/*.rss"
+    ],
+    [
+     "disallow",
+     "/c/*.rss"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "googlebot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/admin/"
+    ],
+    [
+     "disallow",
+     "/auth/"
+    ],
+    [
+     "disallow",
+     "/assets/browser-update*.js"
+    ],
+    [
+     "disallow",
+     "/email/"
+    ],
+    [
+     "disallow",
+     "/session"
+    ],
+    [
+     "disallow",
+     "/user-api-key"
+    ],
+    [
+     "disallow",
+     "/*?api_key*"
+    ],
+    [
+     "disallow",
+     "/*?*api_key*"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

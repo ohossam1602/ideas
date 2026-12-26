@@ -1,0 +1,160 @@
+{
+ "time": 1798153370.9555376,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/*shop/browse/overlay/*"
+    ],
+    [
+     "disallow",
+     "/*shop/iphone/payments/overlay/*"
+    ],
+    [
+     "disallow",
+     "/cn/*/aow/*"
+    ],
+    [
+     "disallow",
+     "/tmall*"
+    ],
+    [
+     "allow",
+     "/ac/globalnav/2.0/*/images/ac-globalnav/globalnav/search/*"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "chatgpt-user",
+    "gptbot",
+    "oai-searchbot"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/*shop/browse/overlay/*"
+    ],
+    [
+     "allow",
+     "/*shop/iphone/payments/overlay/*"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "baiduspider"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/*"
+    ],
+    [
+     "allow",
+     "/cn/*"
+    ],
+    [
+     "allow",
+     "/cn-edu/*"
+    ],
+    [
+     "allow",
+     "/cn-k12/*"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "haosouspider"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/*"
+    ],
+    [
+     "allow",
+     "/cn/*"
+    ],
+    [
+     "allow",
+     "/cn-edu/*"
+    ],
+    [
+     "allow",
+     "/cn-k12/*"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "sogou web spider"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/*"
+    ],
+    [
+     "allow",
+     "/cn/*"
+    ],
+    [
+     "allow",
+     "/cn-k12/*"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "sogou inst spider"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/*"
+    ],
+    [
+     "allow",
+     "/cn/*"
+    ],
+    [
+     "allow",
+     "/cn-k12/*"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "sogou spider2"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/*"
+    ],
+    [
+     "allow",
+     "/cn/*"
+    ],
+    [
+     "allow",
+     "/cn-k12/*"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

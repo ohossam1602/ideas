@@ -1,0 +1,150 @@
+{
+ "time": 1798152344.547454,
+ "groups": [
+  {
+   "ua": [
+    "bard"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "ccbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "gptbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "google-extended"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/content"
+    ],
+    [
+     "disallow",
+     "/e/"
+    ],
+    [
+     "disallow",
+     "/forum/zgloszenie"
+    ],
+    [
+     "disallow",
+     "/forum/wyslij-znajomemu"
+    ],
+    [
+     "disallow",
+     "/forum/twoje-posty"
+    ],
+    [
+     "disallow",
+     "/forum/obserwowane"
+    ],
+    [
+     "disallow",
+     "/forum/obserwuj"
+    ],
+    [
+     "disallow",
+     "/cf/viasms.html"
+    ],
+    [
+     "disallow",
+     "/gielda/notowania/akcje/last_intraday?symbol="
+    ],
+    [
+     "disallow",
+     "/partnerzy"
+    ],
+    [
+     "disallow",
+     "/forum/nowa-wiadomosc"
+    ],
+    [
+     "disallow",
+     "/kredyty-hipoteczne/cenatorium"
+    ],
+    [
+     "disallow",
+     "/gielda/notowania/akcje/charts"
+    ],
+    [
+     "disallow",
+     "/wiadomosc/Australia-zdecyduje-o-przyszlosci-JSW-7539353.html"
+    ],
+    [
+     "disallow",
+     "/forum/temat_wojciech-sobieraj-nowym-prezesem-idea-bank,24967583.html"
+    ],
+    [
+     "disallow",
+     "/forum/temat_re-wojciech-sobieraj-nowym-prezesem-idea-bank,27082265.html"
+    ],
+    [
+     "disallow",
+     "/forum/temat_uwaga-ewelina-sokolowska-oszustka-mieszkaniowa,26040125.html"
+    ],
+    [
+     "disallow",
+     "/wiadomosc/Feerum-ocenia-pozew-Krot-Plon-o-zaplate-44-84-mln-zl-za-bezzasadny-7646880.html"
+    ],
+    [
+     "disallow",
+     "/forum/temat_powiedzmy-wprost-arkadiusz-kuich-to-oszust,11918677.html"
+    ],
+    [
+     "disallow",
+     "/forum/temat_ziemowit-stempin-strzezcie-sie-go,6797506.html"
+    ],
+    [
+     "disallow",
+     "/static/js/forum-link.js"
+    ],
+    [
+     "disallow",
+     "/analiza-techniczna/*"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

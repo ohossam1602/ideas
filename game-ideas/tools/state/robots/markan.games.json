@@ -1,0 +1,126 @@
+{
+ "time": 1798152201.5670369,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/pitch"
+    ],
+    [
+     "disallow",
+     "/admin"
+    ],
+    [
+     "disallow",
+     "/share/manage"
+    ],
+    [
+     "disallow",
+     "/share/merch/confirm"
+    ],
+    [
+     "disallow",
+     "/share/merch/manage"
+    ],
+    [
+     "disallow",
+     "/geo.json"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "googleother",
+    "storebot-google",
+    "shapbot",
+    "mj12bot",
+    "elevenlabscrawler",
+    "keys-so-bot",
+    "gapglebot",
+    "crolbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "keenablebot",
+    "epochal-search",
+    "exasearchbot",
+    "linkupbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/pitch"
+    ],
+    [
+     "disallow",
+     "/admin"
+    ],
+    [
+     "disallow",
+     "/share/manage"
+    ],
+    [
+     "disallow",
+     "/share/merch/confirm"
+    ],
+    [
+     "disallow",
+     "/share/merch/manage"
+    ],
+    [
+     "disallow",
+     "/geo.json"
+    ]
+   ],
+   "delay": 10.0
+  },
+  {
+   "ua": [
+    "semrushbot",
+    "dotbot",
+    "ahrefsbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/pitch"
+    ],
+    [
+     "disallow",
+     "/admin"
+    ],
+    [
+     "disallow",
+     "/share/manage"
+    ],
+    [
+     "disallow",
+     "/share/merch/confirm"
+    ],
+    [
+     "disallow",
+     "/share/merch/manage"
+    ],
+    [
+     "disallow",
+     "/geo.json"
+    ]
+   ],
+   "delay": 20.0
+  }
+ ],
+ "note": ""
+}

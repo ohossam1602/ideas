@@ -1,0 +1,18 @@
+{
+ "time": 1797931190.8117301,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": "robots.txt: ConnectionError at gofdb.com"
+}

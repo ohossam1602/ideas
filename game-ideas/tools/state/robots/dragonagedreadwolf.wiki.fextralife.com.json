@@ -1,0 +1,18 @@
+{
+ "time": 1797895973.3063314,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": "robots.txt: ConnectionError at dragonagedreadwolf.wiki.fextralife.com"
+}

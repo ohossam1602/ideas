@@ -1,0 +1,78 @@
+{
+ "time": 1798180343.1440551,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/api/"
+    ],
+    [
+     "disallow",
+     "/ads-api/"
+    ],
+    [
+     "disallow",
+     "/internal/"
+    ],
+    [
+     "disallow",
+     "/reporting/"
+    ],
+    [
+     "disallow",
+     "/vcq2/"
+    ],
+    [
+     "disallow",
+     "/ad-report"
+    ],
+    [
+     "disallow",
+     "/ad-tester.html"
+    ],
+    [
+     "disallow",
+     "/sandbox"
+    ],
+    [
+     "disallow",
+     "/random$"
+    ],
+    [
+     "disallow",
+     "/random/"
+    ],
+    [
+     "disallow",
+     "/random?"
+    ],
+    [
+     "disallow",
+     "/blog/search/"
+    ],
+    [
+     "disallow",
+     "/blog/*?s="
+    ],
+    [
+     "disallow",
+     "/blog/*?*&s="
+    ],
+    [
+     "disallow",
+     "/*?portal_search_query="
+    ],
+    [
+     "disallow",
+     "/*?*&portal_search_query="
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

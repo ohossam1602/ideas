@@ -1,0 +1,66 @@
+{
+ "time": 1798154616.6399727,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/cgi-bin/"
+    ],
+    [
+     "disallow",
+     "/click/"
+    ],
+    [
+     "disallow",
+     "/documentation/dataformats/"
+    ],
+    [
+     "disallow",
+     "/reference/"
+    ],
+    [
+     "disallow",
+     "/search/"
+    ],
+    [
+     "disallow",
+     "/survey/"
+    ],
+    [
+     "disallow",
+     "/temp/"
+    ],
+    [
+     "disallow",
+     "/unsubscribe/"
+    ],
+    [
+     "disallow",
+     "/forums/create/question"
+    ],
+    [
+     "disallow",
+     "/forums/login"
+    ],
+    [
+     "disallow",
+     "/forums/preferences"
+    ],
+    [
+     "disallow",
+     "/forums/profile"
+    ],
+    [
+     "disallow",
+     "/forums/*?view"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

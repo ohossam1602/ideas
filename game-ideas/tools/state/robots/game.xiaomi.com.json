@@ -1,0 +1,42 @@
+{
+ "time": 1798151769.721716,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/downloadGameCenter"
+    ],
+    [
+     "disallow",
+     "/login"
+    ],
+    [
+     "disallow",
+     "/msg"
+    ],
+    [
+     "disallow",
+     "/publishTopic"
+    ],
+    [
+     "disallow",
+     "/publishVideoqrDownloadGame"
+    ],
+    [
+     "disallow",
+     "/qrDownloadGame"
+    ],
+    [
+     "disallow",
+     "/search"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

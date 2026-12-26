@@ -1,0 +1,842 @@
+[
+ {
+  "no": 1,
+  "name": "Supermarket Simulator",
+  "group": "Tactile Job, Food, Renovation, Animal & Craft Simulators",
+  "folder": "001-supermarket-simulator",
+  "steam": 2670630,
+  "note": "Two Steam entries have this name; ours is the one by Nokta Games (85,504 reviews on 2026-12-25), not the empty entry 1532910."
+ },
+ {
+  "no": 2,
+  "name": "Schedule I",
+  "group": "Tactile Job, Food, Renovation, Animal & Craft Simulators",
+  "folder": "002-schedule-i",
+  "steam": 3164500,
+  "note": ""
+ },
+ {
+  "no": 3,
+  "name": "PowerWash Simulator",
+  "group": "Tactile Job, Food, Renovation, Animal & Craft Simulators",
+  "folder": "003-powerwash-simulator",
+  "steam": 1290000,
+  "note": ""
+ },
+ {
+  "no": 4,
+  "name": "House Flipper",
+  "group": "Tactile Job, Food, Renovation, Animal & Craft Simulators",
+  "folder": "004-house-flipper",
+  "steam": 613100,
+  "note": ""
+ },
+ {
+  "no": 5,
+  "name": "Contraband Police",
+  "group": "Tactile Job, Food, Renovation, Animal & Craft Simulators",
+  "folder": "005-contraband-police",
+  "steam": 756800,
+  "note": ""
+ },
+ {
+  "no": 6,
+  "name": "Gas Station Simulator",
+  "group": "Tactile Job, Food, Renovation, Animal & Craft Simulators",
+  "folder": "006-gas-station-simulator",
+  "steam": 1149620,
+  "note": ""
+ },
+ {
+  "no": 7,
+  "name": "Fast Food Simulator",
+  "group": "Tactile Job, Food, Renovation, Animal & Craft Simulators",
+  "folder": "007-fast-food-simulator",
+  "steam": 2916430,
+  "note": "Two Steam entries have this name; ours is the one by No Ceiling Games (10,223 reviews on 2026-12-25), not 1433960 (7 reviews)."
+ },
+ {
+  "no": 8,
+  "name": "PC Building Simulator",
+  "group": "Tactile Job, Food, Renovation, Animal & Craft Simulators",
+  "folder": "008-pc-building-simulator",
+  "steam": 621060,
+  "note": ""
+ },
+ {
+  "no": 9,
+  "name": "Viscera Cleanup Detail",
+  "group": "Tactile Job, Food, Renovation, Animal & Craft Simulators",
+  "folder": "009-viscera-cleanup-detail",
+  "steam": 246900,
+  "note": ""
+ },
+ {
+  "no": 10,
+  "name": "Lawn Mowing Simulator",
+  "group": "Tactile Job, Food, Renovation, Animal & Craft Simulators",
+  "folder": "010-lawn-mowing-simulator",
+  "steam": 1480560,
+  "note": ""
+ },
+ {
+  "no": 11,
+  "name": "Good Pizza, Great Pizza",
+  "group": "Tactile Job, Food, Renovation, Animal & Craft Simulators",
+  "folder": "011-good-pizza-great-pizza",
+  "steam": 770810,
+  "note": "Title on Steam: Good Pizza, Great Pizza - Cozy Cooking Simulator. Also a big phone game: treat both versions."
+ },
+ {
+  "no": 12,
+  "name": "Cooking Simulator",
+  "group": "Tactile Job, Food, Renovation, Animal & Craft Simulators",
+  "folder": "012-cooking-simulator",
+  "steam": 641320,
+  "note": ""
+ },
+ {
+  "no": 13,
+  "name": "Bakery Simulator",
+  "group": "Tactile Job, Food, Renovation, Animal & Craft Simulators",
+  "folder": "013-bakery-simulator",
+  "steam": 1031120,
+  "note": ""
+ },
+ {
+  "no": 14,
+  "name": "Firefighting Simulator – The Squad",
+  "group": "Tactile Job, Food, Renovation, Animal & Craft Simulators",
+  "folder": "014-firefighting-simulator-the-squad",
+  "steam": 420560,
+  "note": "Title on Steam: Firefighting Simulator - The Squad. Describe the difference to the newer Firefighting Simulator: Ignite (Steam 1669480)."
+ },
+ {
+  "no": 15,
+  "name": "Farming Simulator 25",
+  "group": "Tactile Job, Food, Renovation, Animal & Craft Simulators",
+  "folder": "015-farming-simulator-25",
+  "steam": 2300320,
+  "note": ""
+ },
+ {
+  "no": 16,
+  "name": "Brewmaster: Beer Brewing Simulator",
+  "group": "Tactile Job, Food, Renovation, Animal & Craft Simulators",
+  "folder": "016-brewmaster-beer-brewing-simulator",
+  "steam": 1569200,
+  "note": ""
+ },
+ {
+  "no": 17,
+  "name": "Hotel Renovator",
+  "group": "Tactile Job, Food, Renovation, Animal & Craft Simulators",
+  "folder": "017-hotel-renovator",
+  "steam": 1214470,
+  "note": ""
+ },
+ {
+  "no": 18,
+  "name": "Chef Life: A Restaurant Simulator",
+  "group": "Tactile Job, Food, Renovation, Animal & Craft Simulators",
+  "folder": "018-chef-life-a-restaurant-simulator",
+  "steam": 1122340,
+  "note": ""
+ },
+ {
+  "no": 19,
+  "name": "Aquarist",
+  "group": "Tactile Job, Food, Renovation, Animal & Craft Simulators",
+  "folder": "019-aquarist",
+  "steam": 1430760,
+  "note": ""
+ },
+ {
+  "no": 20,
+  "name": "Electrician Simulator",
+  "group": "Tactile Job, Food, Renovation, Animal & Craft Simulators",
+  "folder": "020-electrician-simulator",
+  "steam": 1080020,
+  "note": ""
+ },
+ {
+  "no": 21,
+  "name": "Planet Zoo",
+  "group": "Tactile Job, Food, Renovation, Animal & Craft Simulators",
+  "folder": "021-planet-zoo",
+  "steam": 703080,
+  "note": ""
+ },
+ {
+  "no": 22,
+  "name": "Two Point Hospital",
+  "group": "Tactile Job, Food, Renovation, Animal & Craft Simulators",
+  "folder": "022-two-point-hospital",
+  "steam": 535930,
+  "note": ""
+ },
+ {
+  "no": 23,
+  "name": "Animal Crossing: New Horizons",
+  "group": "Tactile Job, Food, Renovation, Animal & Craft Simulators",
+  "folder": "023-animal-crossing-new-horizons",
+  "steam": null,
+  "note": "Nintendo only, not on Steam: no Steam reviews and no Steam pictures. Use Nintendo's own pages, press, wikis and open player reviews."
+ },
+ {
+  "no": 24,
+  "name": "Slime Rancher",
+  "group": "Tactile Job, Food, Renovation, Animal & Craft Simulators",
+  "folder": "024-slime-rancher",
+  "steam": 433340,
+  "note": ""
+ },
+ {
+  "no": 25,
+  "name": "Espresso Tycoon",
+  "group": "Tactile Job, Food, Renovation, Animal & Craft Simulators",
+  "folder": "025-espresso-tycoon",
+  "steam": 1543280,
+  "note": ""
+ },
+ {
+  "no": 26,
+  "name": "Garden Life: A Cozy Simulator",
+  "group": "Tactile Job, Food, Renovation, Animal & Craft Simulators",
+  "folder": "026-garden-life-a-cozy-simulator",
+  "steam": 1915380,
+  "note": ""
+ },
+ {
+  "no": 27,
+  "name": "Pets Hotel",
+  "group": "Tactile Job, Food, Renovation, Animal & Craft Simulators",
+  "folder": "027-pets-hotel",
+  "steam": 1714250,
+  "note": ""
+ },
+ {
+  "no": 28,
+  "name": "Animal Shelter Simulator",
+  "group": "Tactile Job, Food, Renovation, Animal & Craft Simulators",
+  "folder": "028-animal-shelter-simulator",
+  "steam": 1239320,
+  "note": "Sold as 'Animal Shelter' (Games Incubator, 2022); 'Animal Shelter Simulator' is taken to mean this game. Describe the difference to Animal Shelter 2 (Steam 2658510)."
+ },
+ {
+  "no": 29,
+  "name": "Zoo Simulator",
+  "group": "Tactile Job, Food, Renovation, Animal & Craft Simulators",
+  "folder": "029-zoo-simulator",
+  "steam": 2129220,
+  "note": ""
+ },
+ {
+  "no": 30,
+  "name": "ContractVille",
+  "group": "Tactile Job, Food, Renovation, Animal & Craft Simulators",
+  "folder": "030-contractville",
+  "steam": 2698780,
+  "note": ""
+ },
+ {
+  "no": 31,
+  "name": "House Builder",
+  "group": "Tactile Job, Food, Renovation, Animal & Craft Simulators",
+  "folder": "031-house-builder",
+  "steam": 1244630,
+  "note": ""
+ },
+ {
+  "no": 32,
+  "name": "Kebab Chefs! Restaurant Simulator",
+  "group": "Tactile Job, Food, Renovation, Animal & Craft Simulators",
+  "folder": "032-kebab-chefs-restaurant-simulator",
+  "steam": 1001270,
+  "note": ""
+ },
+ {
+  "no": 33,
+  "name": "Coffee Caravan",
+  "group": "Tactile Job, Food, Renovation, Animal & Craft Simulators",
+  "folder": "033-coffee-caravan",
+  "steam": 2649080,
+  "note": ""
+ },
+ {
+  "no": 34,
+  "name": "Food Truck Simulator",
+  "group": "Tactile Job, Food, Renovation, Animal & Craft Simulators",
+  "folder": "034-food-truck-simulator",
+  "steam": 1160920,
+  "note": ""
+ },
+ {
+  "no": 35,
+  "name": "Outlast",
+  "group": "Atmospheric, Psychological & Stealth Horror",
+  "folder": "035-outlast",
+  "steam": 238320,
+  "note": ""
+ },
+ {
+  "no": 36,
+  "name": "Amnesia: The Dark Descent",
+  "group": "Atmospheric, Psychological & Stealth Horror",
+  "folder": "036-amnesia-the-dark-descent",
+  "steam": 57300,
+  "note": ""
+ },
+ {
+  "no": 37,
+  "name": "Five Nights at Freddy's",
+  "group": "Atmospheric, Psychological & Stealth Horror",
+  "folder": "037-five-nights-at-freddys",
+  "steam": 319510,
+  "note": ""
+ },
+ {
+  "no": 38,
+  "name": "P.T. (Silent Hills)",
+  "group": "Atmospheric, Psychological & Stealth Horror",
+  "folder": "038-p-t-silent-hills",
+  "steam": null,
+  "note": "Free PS4 teaser of 2014, removed in 2015; never on Steam. Use press, wikis, developer talks and open player reviews."
+ },
+ {
+  "no": 39,
+  "name": "Little Nightmares",
+  "group": "Atmospheric, Psychological & Stealth Horror",
+  "folder": "039-little-nightmares",
+  "steam": 424840,
+  "note": ""
+ },
+ {
+  "no": 40,
+  "name": "Little Nightmares II",
+  "group": "Atmospheric, Psychological & Stealth Horror",
+  "folder": "040-little-nightmares-ii",
+  "steam": 860510,
+  "note": ""
+ },
+ {
+  "no": 41,
+  "name": "Inside",
+  "group": "Atmospheric, Psychological & Stealth Horror",
+  "folder": "041-inside",
+  "steam": 304430,
+  "note": ""
+ },
+ {
+  "no": 42,
+  "name": "Limbo",
+  "group": "Atmospheric, Psychological & Stealth Horror",
+  "folder": "042-limbo",
+  "steam": 48000,
+  "note": ""
+ },
+ {
+  "no": 43,
+  "name": "Visage",
+  "group": "Atmospheric, Psychological & Stealth Horror",
+  "folder": "043-visage",
+  "steam": 594330,
+  "note": ""
+ },
+ {
+  "no": 44,
+  "name": "Madison",
+  "group": "Atmospheric, Psychological & Stealth Horror",
+  "folder": "044-madison",
+  "steam": 1670870,
+  "note": ""
+ },
+ {
+  "no": 45,
+  "name": "Bendy and the Ink Machine",
+  "group": "Atmospheric, Psychological & Stealth Horror",
+  "folder": "045-bendy-and-the-ink-machine",
+  "steam": 622650,
+  "note": ""
+ },
+ {
+  "no": 46,
+  "name": "Bramble: The Mountain King",
+  "group": "Atmospheric, Psychological & Stealth Horror",
+  "folder": "046-bramble-the-mountain-king",
+  "steam": 1623940,
+  "note": ""
+ },
+ {
+  "no": 47,
+  "name": "Somerville",
+  "group": "Atmospheric, Psychological & Stealth Horror",
+  "folder": "047-somerville",
+  "steam": 1671410,
+  "note": ""
+ },
+ {
+  "no": 48,
+  "name": "Pools",
+  "group": "Atmospheric, Psychological & Stealth Horror",
+  "folder": "048-pools",
+  "steam": 2663530,
+  "note": ""
+ },
+ {
+  "no": 49,
+  "name": "Gylt",
+  "group": "Atmospheric, Psychological & Stealth Horror",
+  "folder": "049-gylt",
+  "steam": 2206210,
+  "note": ""
+ },
+ {
+  "no": 50,
+  "name": "White Shadows",
+  "group": "Atmospheric, Psychological & Stealth Horror",
+  "folder": "050-white-shadows",
+  "steam": 1158890,
+  "note": ""
+ },
+ {
+  "no": 51,
+  "name": "Among the Sleep",
+  "group": "Atmospheric, Psychological & Stealth Horror",
+  "folder": "051-among-the-sleep",
+  "steam": 250620,
+  "note": "On Steam as Among the Sleep - Enhanced Edition."
+ },
+ {
+  "no": 52,
+  "name": "Hello Neighbor",
+  "group": "Atmospheric, Psychological & Stealth Horror",
+  "folder": "052-hello-neighbor",
+  "steam": 521890,
+  "note": ""
+ },
+ {
+  "no": 53,
+  "name": "Hello Neighbor 2",
+  "group": "Atmospheric, Psychological & Stealth Horror",
+  "folder": "053-hello-neighbor-2",
+  "steam": 1321680,
+  "note": ""
+ },
+ {
+  "no": 54,
+  "name": "Granny",
+  "group": "Atmospheric, Psychological & Stealth Horror",
+  "folder": "054-granny",
+  "steam": 962400,
+  "note": ""
+ },
+ {
+  "no": 55,
+  "name": "Neighbours from Hell",
+  "group": "Pranks, Mischief, Heists & Clumsy Physics Comedy",
+  "folder": "055-neighbours-from-hell",
+  "steam": 260750,
+  "note": "A series. Main game: Neighbours from Hell (2003); Steam 260750 is the compilation of parts 1 and 2. Also describe the remake Neighbours back From Hell (Steam 1283190) and what it changed."
+ },
+ {
+  "no": 56,
+  "name": "Tonnix Gallery Heist",
+  "group": "Pranks, Mischief, Heists & Clumsy Physics Comedy",
+  "folder": "056-tonnix-gallery-heist",
+  "steam": 5644030,
+  "note": "No game named 'Tonnix Gallery Heist' was found. Taken to mean 'Tontics: Gallery Heist' (Petrikor Studios, Steam 5644030, released 2026-12-16), which fits the list. Very new, so there may be few sources."
+ },
+ {
+  "no": 57,
+  "name": "Untitled Goose Game",
+  "group": "Pranks, Mischief, Heists & Clumsy Physics Comedy",
+  "folder": "057-untitled-goose-game",
+  "steam": 837470,
+  "note": ""
+ },
+ {
+  "no": 58,
+  "name": "Thief Simulator",
+  "group": "Pranks, Mischief, Heists & Clumsy Physics Comedy",
+  "folder": "058-thief-simulator",
+  "steam": 704850,
+  "note": ""
+ },
+ {
+  "no": 59,
+  "name": "Goat Simulator",
+  "group": "Pranks, Mischief, Heists & Clumsy Physics Comedy",
+  "folder": "059-goat-simulator",
+  "steam": 265930,
+  "note": ""
+ },
+ {
+  "no": 60,
+  "name": "Squirrel with a Gun",
+  "group": "Pranks, Mischief, Heists & Clumsy Physics Comedy",
+  "folder": "060-squirrel-with-a-gun",
+  "steam": 2067050,
+  "note": ""
+ },
+ {
+  "no": 61,
+  "name": "Octodad: Dadliest Catch",
+  "group": "Pranks, Mischief, Heists & Clumsy Physics Comedy",
+  "folder": "061-octodad-dadliest-catch",
+  "steam": 224480,
+  "note": ""
+ },
+ {
+  "no": 62,
+  "name": "Donut County",
+  "group": "Pranks, Mischief, Heists & Clumsy Physics Comedy",
+  "folder": "062-donut-county",
+  "steam": 702670,
+  "note": ""
+ },
+ {
+  "no": 63,
+  "name": "DEEEER Simulator",
+  "group": "Pranks, Mischief, Heists & Clumsy Physics Comedy",
+  "folder": "063-deeeer-simulator",
+  "steam": 1018800,
+  "note": "Full title: DEEEER Simulator: Your Average Everyday Deer Game."
+ },
+ {
+  "no": 64,
+  "name": "I Am Bread",
+  "group": "Pranks, Mischief, Heists & Clumsy Physics Comedy",
+  "folder": "064-i-am-bread",
+  "steam": 327890,
+  "note": ""
+ },
+ {
+  "no": 65,
+  "name": "I Am Fish",
+  "group": "Pranks, Mischief, Heists & Clumsy Physics Comedy",
+  "folder": "065-i-am-fish",
+  "steam": 1472560,
+  "note": ""
+ },
+ {
+  "no": 66,
+  "name": "Surgeon Simulator",
+  "group": "Pranks, Mischief, Heists & Clumsy Physics Comedy",
+  "folder": "066-surgeon-simulator",
+  "steam": 233720,
+  "note": ""
+ },
+ {
+  "no": 67,
+  "name": "Overcooked! 2",
+  "group": "Ragdoll Party, Co-op Chaos & Rage-Climbing",
+  "folder": "067-overcooked-2",
+  "steam": 728880,
+  "note": ""
+ },
+ {
+  "no": 68,
+  "name": "Among Us",
+  "group": "Ragdoll Party, Co-op Chaos & Rage-Climbing",
+  "folder": "068-among-us",
+  "steam": 945360,
+  "note": ""
+ },
+ {
+  "no": 69,
+  "name": "Gang Beasts",
+  "group": "Ragdoll Party, Co-op Chaos & Rage-Climbing",
+  "folder": "069-gang-beasts",
+  "steam": 285900,
+  "note": ""
+ },
+ {
+  "no": 70,
+  "name": "Human: Fall Flat",
+  "group": "Ragdoll Party, Co-op Chaos & Rage-Climbing",
+  "folder": "070-human-fall-flat",
+  "steam": 477160,
+  "note": ""
+ },
+ {
+  "no": 71,
+  "name": "Moving Out",
+  "group": "Ragdoll Party, Co-op Chaos & Rage-Climbing",
+  "folder": "071-moving-out",
+  "steam": 996770,
+  "note": ""
+ },
+ {
+  "no": 72,
+  "name": "Fall Guys",
+  "group": "Ragdoll Party, Co-op Chaos & Rage-Climbing",
+  "folder": "072-fall-guys",
+  "steam": 1097150,
+  "note": "Moved to other stores and went free to play in 2022; Steam 1097150 is closed to new players, but its reviews can still be read."
+ },
+ {
+  "no": 73,
+  "name": "Peak",
+  "group": "Ragdoll Party, Co-op Chaos & Rage-Climbing",
+  "folder": "073-peak",
+  "steam": 3527290,
+  "note": ""
+ },
+ {
+  "no": 74,
+  "name": "Getting Over It with Bennett Foddy",
+  "group": "Ragdoll Party, Co-op Chaos & Rage-Climbing",
+  "folder": "074-getting-over-it-with-bennett-foddy",
+  "steam": 240720,
+  "note": ""
+ },
+ {
+  "no": 75,
+  "name": "Only Up!",
+  "group": "Ragdoll Party, Co-op Chaos & Rage-Climbing",
+  "folder": "075-only-up",
+  "steam": 2381590,
+  "note": "The original by SCKR Games (May 2023), removed from Steam in September 2023. Steam entries with nearly the same name, such as 2842590, are other people's games: don't mix them up."
+ },
+ {
+  "no": 76,
+  "name": "A Difficult Game About Climbing",
+  "group": "Ragdoll Party, Co-op Chaos & Rage-Climbing",
+  "folder": "076-a-difficult-game-about-climbing",
+  "steam": 2497920,
+  "note": ""
+ },
+ {
+  "no": 77,
+  "name": "Party Animals",
+  "group": "Ragdoll Party, Co-op Chaos & Rage-Climbing",
+  "folder": "077-party-animals",
+  "steam": 1260320,
+  "note": ""
+ },
+ {
+  "no": 78,
+  "name": "Wobbly Life",
+  "group": "Ragdoll Party, Co-op Chaos & Rage-Climbing",
+  "folder": "078-wobbly-life",
+  "steam": 1211020,
+  "note": ""
+ },
+ {
+  "no": 79,
+  "name": "Totally Accurate Battle Simulator (TABS)",
+  "group": "Ragdoll Party, Co-op Chaos & Rage-Climbing",
+  "folder": "079-totally-accurate-battle-simulator-tabs",
+  "steam": 508440,
+  "note": ""
+ },
+ {
+  "no": 80,
+  "name": "Pummel Party",
+  "group": "Ragdoll Party, Co-op Chaos & Rage-Climbing",
+  "folder": "080-pummel-party",
+  "steam": 880940,
+  "note": ""
+ },
+ {
+  "no": 81,
+  "name": "It Takes Two",
+  "group": "Ragdoll Party, Co-op Chaos & Rage-Climbing",
+  "folder": "081-it-takes-two",
+  "steam": 1426210,
+  "note": ""
+ },
+ {
+  "no": 82,
+  "name": "Unravel Two",
+  "group": "Ragdoll Party, Co-op Chaos & Rage-Climbing",
+  "folder": "082-unravel-two",
+  "steam": 1225570,
+  "note": ""
+ },
+ {
+  "no": 83,
+  "name": "Split Fiction",
+  "group": "Ragdoll Party, Co-op Chaos & Rage-Climbing",
+  "folder": "083-split-fiction",
+  "steam": 2001120,
+  "note": ""
+ },
+ {
+  "no": 84,
+  "name": "Subnautica",
+  "group": "Grounded Survival, Crafting & Wilderness Tension",
+  "folder": "084-subnautica",
+  "steam": 264710,
+  "note": ""
+ },
+ {
+  "no": 85,
+  "name": "Raft",
+  "group": "Grounded Survival, Crafting & Wilderness Tension",
+  "folder": "085-raft",
+  "steam": 648800,
+  "note": ""
+ },
+ {
+  "no": 86,
+  "name": "Stranded Deep",
+  "group": "Grounded Survival, Crafting & Wilderness Tension",
+  "folder": "086-stranded-deep",
+  "steam": 313120,
+  "note": "Steam 313120. Stranded Deep 2 is a separate entry (3976770): describe the difference if it is known."
+ },
+ {
+  "no": 87,
+  "name": "The Forest",
+  "group": "Grounded Survival, Crafting & Wilderness Tension",
+  "folder": "087-the-forest",
+  "steam": 242760,
+  "note": ""
+ },
+ {
+  "no": 88,
+  "name": "Sons of the Forest",
+  "group": "Grounded Survival, Crafting & Wilderness Tension",
+  "folder": "088-sons-of-the-forest",
+  "steam": 1326470,
+  "note": ""
+ },
+ {
+  "no": 89,
+  "name": "Green Hell",
+  "group": "Grounded Survival, Crafting & Wilderness Tension",
+  "folder": "089-green-hell",
+  "steam": 815370,
+  "note": ""
+ },
+ {
+  "no": 90,
+  "name": "The Long Dark",
+  "group": "Grounded Survival, Crafting & Wilderness Tension",
+  "folder": "090-the-long-dark",
+  "steam": 305620,
+  "note": ""
+ },
+ {
+  "no": 91,
+  "name": "Grounded",
+  "group": "Grounded Survival, Crafting & Wilderness Tension",
+  "folder": "091-grounded",
+  "steam": 962130,
+  "note": ""
+ },
+ {
+  "no": 92,
+  "name": "Survival: Fountain of Youth",
+  "group": "Grounded Survival, Crafting & Wilderness Tension",
+  "folder": "092-survival-fountain-of-youth",
+  "steam": 1967630,
+  "note": ""
+ },
+ {
+  "no": 93,
+  "name": "Dying Light",
+  "group": "Grounded Survival, Crafting & Wilderness Tension",
+  "folder": "093-dying-light",
+  "steam": 239140,
+  "note": ""
+ },
+ {
+  "no": 94,
+  "name": "This War of Mine",
+  "group": "Grounded Survival, Crafting & Wilderness Tension",
+  "folder": "094-this-war-of-mine",
+  "steam": 282070,
+  "note": ""
+ },
+ {
+  "no": 95,
+  "name": "Return of the Obra Dinn",
+  "group": "Mind-Bending Puzzles, Deduction & Unique Interfaces",
+  "folder": "095-return-of-the-obra-dinn",
+  "steam": 653530,
+  "note": ""
+ },
+ {
+  "no": 96,
+  "name": "Papers, Please",
+  "group": "Mind-Bending Puzzles, Deduction & Unique Interfaces",
+  "folder": "096-papers-please",
+  "steam": 239030,
+  "note": ""
+ },
+ {
+  "no": 97,
+  "name": "Outer Wilds",
+  "group": "Mind-Bending Puzzles, Deduction & Unique Interfaces",
+  "folder": "097-outer-wilds",
+  "steam": 753640,
+  "note": ""
+ },
+ {
+  "no": 98,
+  "name": "Superliminal",
+  "group": "Mind-Bending Puzzles, Deduction & Unique Interfaces",
+  "folder": "098-superliminal",
+  "steam": 1049410,
+  "note": ""
+ },
+ {
+  "no": 99,
+  "name": "The Witness",
+  "group": "Mind-Bending Puzzles, Deduction & Unique Interfaces",
+  "folder": "099-the-witness",
+  "steam": 210970,
+  "note": ""
+ },
+ {
+  "no": 100,
+  "name": "Her Story",
+  "group": "Mind-Bending Puzzles, Deduction & Unique Interfaces",
+  "folder": "100-her-story",
+  "steam": 368370,
+  "note": ""
+ },
+ {
+  "no": 101,
+  "name": "Viewfinder",
+  "group": "Mind-Bending Puzzles, Deduction & Unique Interfaces",
+  "folder": "101-viewfinder",
+  "steam": 1382070,
+  "note": ""
+ },
+ {
+  "no": 102,
+  "name": "Ori and the Blind Forest",
+  "group": "Atmospheric & Character-Driven Adventures",
+  "folder": "102-ori-and-the-blind-forest",
+  "steam": 261570,
+  "note": ""
+ },
+ {
+  "no": 103,
+  "name": "Firewatch",
+  "group": "Atmospheric & Character-Driven Adventures",
+  "folder": "103-firewatch",
+  "steam": 383870,
+  "note": ""
+ },
+ {
+  "no": 104,
+  "name": "Sackboy: A Big Adventure",
+  "group": "Atmospheric & Character-Driven Adventures",
+  "folder": "104-sackboy-a-big-adventure",
+  "steam": 1599660,
+  "note": ""
+ },
+ {
+  "no": 105,
+  "name": "Stray",
+  "group": "Atmospheric & Character-Driven Adventures",
+  "folder": "105-stray",
+  "steam": 1332010,
+  "note": ""
+ }
+]

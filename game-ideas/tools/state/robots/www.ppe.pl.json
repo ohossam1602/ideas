@@ -1,0 +1,58 @@
+{
+ "time": 1798152806.358781,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/szukaj"
+    ],
+    [
+     "disallow",
+     "/spolecznosc/"
+    ],
+    [
+     "disallow",
+     "/*sort="
+    ],
+    [
+     "disallow",
+     "/*gra="
+    ],
+    [
+     "disallow",
+     "/*fraza="
+    ],
+    [
+     "disallow",
+     "/*kategoria="
+    ],
+    [
+     "disallow",
+     "/*page_rated="
+    ],
+    [
+     "disallow",
+     "/*gatunek="
+    ],
+    [
+     "disallow",
+     "/*category="
+    ],
+    [
+     "disallow",
+     "/*user="
+    ],
+    [
+     "disallow",
+     "/*komentarze.html?page="
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

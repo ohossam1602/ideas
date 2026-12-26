@@ -1,0 +1,1018 @@
+{
+ "time": 1798152515.9405742,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/*_print.html"
+    ],
+    [
+     "disallow",
+     "/*_email.html"
+    ],
+    [
+     "disallow",
+     "/*_singlePage.html"
+    ],
+    [
+     "disallow",
+     "/*_allComments.html"
+    ],
+    [
+     "disallow",
+     "/*_jsn.json"
+    ],
+    [
+     "disallow",
+     "/*_jsonpStatic.js"
+    ],
+    [
+     "disallow",
+     "/*_nitf.xml"
+    ],
+    [
+     "disallow",
+     "/*_newsml.html"
+    ],
+    [
+     "disallow",
+     "/*_qa.html"
+    ],
+    [
+     "disallow",
+     "/*_meta.xml"
+    ],
+    [
+     "disallow",
+     "/*_jsnp.js"
+    ],
+    [
+     "disallow",
+     "/*_json.json"
+    ],
+    [
+     "disallow",
+     "/*_search.html"
+    ],
+    [
+     "disallow",
+     "/*_jsonp.js"
+    ],
+    [
+     "disallow",
+     "/*_jsnpStatic.js"
+    ],
+    [
+     "disallow",
+     "/*_rss.xml"
+    ],
+    [
+     "disallow",
+     "/*_mobile.mobile"
+    ],
+    [
+     "disallow",
+     "/*_mobile.xml"
+    ],
+    [
+     "disallow",
+     "/*_allCommentsClassicBlog.html"
+    ],
+    [
+     "disallow",
+     "/*_seo.html"
+    ],
+    [
+     "disallow",
+     "/*_nimbusJson.json"
+    ],
+    [
+     "disallow",
+     "/*_nimbusJsonp.js"
+    ],
+    [
+     "disallow",
+     "/*_nimbusJsonpStatic.js"
+    ],
+    [
+     "disallow",
+     "/*_modal.html"
+    ],
+    [
+     "disallow",
+     "/todays_paper/"
+    ],
+    [
+     "disallow",
+     "/rw/WashingtonPost/Content/Epaper/"
+    ],
+    [
+     "disallow",
+     "/ac2/"
+    ],
+    [
+     "disallow",
+     "/blogs/slow-ride/"
+    ],
+    [
+     "disallow",
+     "/local/blogsandcolumns/slow-ride-story-tanked"
+    ],
+    [
+     "disallow",
+     "/local/blogsandcolumns/slow-ride-story-achenblog"
+    ],
+    [
+     "disallow",
+     "/local/blogsandcolumns/slow-ride-stream-tanked"
+    ],
+    [
+     "disallow",
+     "/local/blogsandcolumns/slow-ride-front"
+    ],
+    [
+     "disallow",
+     "/utils/"
+    ],
+    [
+     "disallow",
+     "/jobs/JS_JobSearchResult"
+    ],
+    [
+     "disallow",
+     "/jobs/UpdateJobEmployerCounterServlet"
+    ],
+    [
+     "disallow",
+     "/jobs/JS_Login"
+    ],
+    [
+     "disallow",
+     "/jobs/EU_UpdateJobEmployerCounter"
+    ],
+    [
+     "disallow",
+     "/blogs/nationals-journal-beta/"
+    ],
+    [
+     "disallow",
+     "/blogs/test/"
+    ],
+    [
+     "disallow",
+     "/posttv-beta/"
+    ],
+    [
+     "disallow",
+     "/posttv/sponsored-video/"
+    ],
+    [
+     "disallow",
+     "/posttv/c/trendex/"
+    ],
+    [
+     "disallow",
+     "/posttv/c/video_search/"
+    ],
+    [
+     "disallow",
+     "/posttv/posttv/trendex"
+    ],
+    [
+     "disallow",
+     "/posttv/c/embed/"
+    ],
+    [
+     "disallow",
+     "/rweb/"
+    ],
+    [
+     "disallow",
+     "/wp-stat/vrroom/"
+    ],
+    [
+     "disallow",
+     "/classic-apps/"
+    ],
+    [
+     "disallow",
+     "/news/test/"
+    ],
+    [
+     "disallow",
+     "/tablet/"
+    ],
+    [
+     "disallow",
+     "/news/tablet/"
+    ],
+    [
+     "disallow",
+     "/sf/test/"
+    ],
+    [
+     "disallow",
+     "/news/test-liveblog/"
+    ],
+    [
+     "disallow",
+     "/pb/"
+    ],
+    [
+     "allow",
+     "/pb/resources/"
+    ],
+    [
+     "allow",
+     "/pb/gr/"
+    ],
+    [
+     "allow",
+     "/pb/resource/"
+    ],
+    [
+     "disallow",
+     "/homepage-video-test"
+    ],
+    [
+     "disallow",
+     "/testpage-forhomepage"
+    ],
+    [
+     "disallow",
+     "/knowmore"
+    ],
+    [
+     "disallow",
+     "/test/"
+    ],
+    [
+     "disallow",
+     "/sslsingle"
+    ],
+    [
+     "disallow",
+     "/amphtml/news/test/"
+    ],
+    [
+     "disallow",
+     "/amphtml/blogs/test/"
+    ],
+    [
+     "disallow",
+     "/amphtml/classic-apps/"
+    ],
+    [
+     "disallow",
+     "/amphtml/utils/"
+    ],
+    [
+     "disallow",
+     "/newsletter/"
+    ],
+    [
+     "disallow",
+     "/wp-dyn/"
+    ],
+    [
+     "disallow",
+     "/wp-srv/"
+    ],
+    [
+     "disallow",
+     "/bandito/"
+    ],
+    [
+     "disallow",
+     "/Fragment/SysConfig/"
+    ],
+    [
+     "disallow",
+     "/recipes/search/"
+    ],
+    [
+     "disallow",
+     "/talk/"
+    ],
+    [
+     "disallow",
+     "/wp-stat/ad/"
+    ],
+    [
+     "disallow",
+     "/*?*outputType=comment"
+    ],
+    [
+     "disallow",
+     "/pwapi-proxy/pwproxy/*"
+    ],
+    [
+     "disallow",
+     "/pwapiv2/"
+    ],
+    [
+     "disallow",
+     "/*?*outputType=accessibility"
+    ],
+    [
+     "disallow",
+     "/wp-adv/"
+    ],
+    [
+     "disallow",
+     "/newssearch/"
+    ],
+    [
+     "disallow",
+     "/wp-admin/"
+    ],
+    [
+     "disallow",
+     "/gdpr-consent/"
+    ],
+    [
+     "disallow",
+     "/*?*outputType=tracking"
+    ],
+    [
+     "disallow",
+     "/tetro/"
+    ],
+    [
+     "disallow",
+     "/comments/"
+    ],
+    [
+     "disallow",
+     "/comments"
+    ],
+    [
+     "disallow",
+     "/search"
+    ],
+    [
+     "disallow",
+     "/s/*"
+    ],
+    [
+     "disallow",
+     "/embed/"
+    ],
+    [
+     "disallow",
+     "/native/"
+    ],
+    [
+     "disallow",
+     "/subscribe/braintree/"
+    ],
+    [
+     "disallow",
+     "/subscribe/enterpriseportal/"
+    ],
+    [
+     "disallow",
+     "/subscribe/foryouapi/"
+    ],
+    [
+     "disallow",
+     "/subscribe/lagoon/"
+    ],
+    [
+     "disallow",
+     "/subscribe/offers/service/"
+    ],
+    [
+     "disallow",
+     "/subscribe/onsiteapi/"
+    ],
+    [
+     "disallow",
+     "/subscribe/paywall/"
+    ],
+    [
+     "disallow",
+     "/subscribe/person/"
+    ],
+    [
+     "disallow",
+     "/subscribe/preferenceapi/"
+    ],
+    [
+     "disallow",
+     "/subscribe/subscriptionapi/"
+    ],
+    [
+     "disallow",
+     "/subscribe/user/"
+    ],
+    [
+     "disallow",
+     "/subscribe/signin/"
+    ],
+    [
+     "disallow",
+     "/subscribe/signup/"
+    ],
+    [
+     "disallow",
+     "/wpost/proxy"
+    ],
+    [
+     "disallow",
+     "/ehf/"
+    ],
+    [
+     "disallow",
+     "/ehf/*"
+    ],
+    [
+     "disallow",
+     "/subscribe/logging/*"
+    ],
+    [
+     "disallow",
+     "/blogs/*"
+    ],
+    [
+     "disallow",
+     "/gog/*"
+    ],
+    [
+     "disallow",
+     "/arcio/fact-checker/"
+    ],
+    [
+     "disallow",
+     "/recipes/*?q="
+    ],
+    [
+     "disallow",
+     "/cookie-policy/"
+    ],
+    [
+     "disallow",
+     "/discussions/2021/09/13/cookie-policy/"
+    ],
+    [
+     "disallow",
+     "/discussions/2021/09/13/cookie-policy-eea/"
+    ],
+    [
+     "disallow",
+     "/privacy-policy/"
+    ],
+    [
+     "disallow",
+     "/partials/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "twitterbot"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/posttv-beta/"
+    ],
+    [
+     "disallow",
+     "/amphtml/*"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "semrushbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/licensing-syndication"
+    ],
+    [
+     "disallow",
+     "/licensing-syndication/*"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "amazonbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/wp-apps/imrs.php"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "ahrefsbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "anthropic-ai"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/creativegroup/"
+    ],
+    [
+     "allow",
+     "/advertising/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "applebot-extended"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/creativegroup/"
+    ],
+    [
+     "allow",
+     "/advertising/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "archive.org_bot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "archivebot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "arquivo-web-crawler"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "awariorssbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "awariosmartbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "bytespider"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/creativegroup/"
+    ],
+    [
+     "allow",
+     "/advertising/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "ccbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/creativegroup/"
+    ],
+    [
+     "allow",
+     "/advertising/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "claude-web"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/creativegroup/"
+    ],
+    [
+     "allow",
+     "/advertising/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "claudebot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/creativegroup/"
+    ],
+    [
+     "allow",
+     "/advertising/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "cohere-training-data-crawler"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/creativegroup/"
+    ],
+    [
+     "allow",
+     "/advertising/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "dataforseobot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "diffbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/creativegroup/"
+    ],
+    [
+     "allow",
+     "/advertising/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "europarchive.org"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "facebookbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/creativegroup/"
+    ],
+    [
+     "allow",
+     "/advertising/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "heritrix"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "ia_archiver"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "ia_archiver-web.archive.org"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "imagesiftbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "linkarchiver"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "meta-externalagent"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/creativegroup/"
+    ],
+    [
+     "allow",
+     "/advertising/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "meta-externalfetcher"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/creativegroup/"
+    ],
+    [
+     "allow",
+     "/advertising/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "nicecrawler"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "omgili"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/creativegroup/"
+    ],
+    [
+     "allow",
+     "/advertising/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "omgilibot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/creativegroup/"
+    ],
+    [
+     "allow",
+     "/advertising/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "perplexitybot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/creativegroup/"
+    ],
+    [
+     "allow",
+     "/advertising/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "primalbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "web-archive-net.com.bot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "yandexbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/creativegroup/"
+    ],
+    [
+     "allow",
+     "/advertising/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

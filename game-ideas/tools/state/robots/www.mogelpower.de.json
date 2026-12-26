@@ -1,0 +1,49 @@
+{
+ "time": 1798186565.3695803,
+ "groups": [
+  {
+   "ua": [
+    "mediapartners-google"
+   ],
+   "rules": [],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/forum/showmsg.php"
+    ],
+    [
+     "disallow",
+     "/forum/suche.php"
+    ],
+    [
+     "disallow",
+     "/forum/msgbyuser.php"
+    ],
+    [
+     "disallow",
+     "/forum/user_profilsuche.php"
+    ],
+    [
+     "disallow",
+     "/verweise"
+    ],
+    [
+     "disallow",
+     "/webuser"
+    ],
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

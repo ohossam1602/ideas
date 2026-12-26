@@ -1,0 +1,22 @@
+{
+ "time": 1798156217.0928507,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/cdn-cgi/"
+    ],
+    [
+     "disallow",
+     "/api/activity"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

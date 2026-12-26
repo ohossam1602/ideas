@@ -1,0 +1,546 @@
+{
+ "time": 1798152193.4258196,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/wp-admin/admin-ajax.php"
+    ],
+    [
+     "allow",
+     "/*/*.css"
+    ],
+    [
+     "allow",
+     "/*/*.js"
+    ],
+    [
+     "disallow",
+     "/wp-admin/"
+    ],
+    [
+     "disallow",
+     "/wp-includes/"
+    ],
+    [
+     "disallow",
+     "/readme.html"
+    ],
+    [
+     "disallow",
+     "/license.txt"
+    ],
+    [
+     "disallow",
+     "/xmlrpc.php"
+    ],
+    [
+     "disallow",
+     "/wp-login.php"
+    ],
+    [
+     "disallow",
+     "/wp-register.php"
+    ],
+    [
+     "disallow",
+     "*/disclaimer/*"
+    ],
+    [
+     "disallow",
+     "*?attachment_id="
+    ],
+    [
+     "disallow",
+     "/privacy-policy"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "googlebot"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "googlebot-image"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/wp-content/uploads/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "mediapartners-google"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "adsbot-google"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "adsbot-google-mobile"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "bingbot"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "msnbot"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "msnbot-media"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/wp-content/uploads/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "applebot"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "yandex"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "yandeximages"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/wp-content/uploads/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "slurp"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "duckduckbot"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "qwantify"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "ia_archiver"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "archive.org_bot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "siteexplorer"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "spbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "wbsearchbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "linkdexbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "screaming frog seo spider"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "netestate ne crawler"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "moreover"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "sentibot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "aboundexbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "proximic"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "obot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "meanpathbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "nutch"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "turnitinbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "zoominfobot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "zmeu"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "grapeshot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "python-requests"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "go-http-client"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "apache-httpclient"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "libwww-perl"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "curl"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "wget"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "gptbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 5.0
+  }
+ ],
+ "note": ""
+}

@@ -1,0 +1,135 @@
+{
+ "time": 1798151595.4535377,
+ "groups": [
+  {
+   "ua": [
+    "mediapartners-google"
+   ],
+   "rules": [],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "google-display-ads-bot"
+   ],
+   "rules": [],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "008",
+    "amazonbot",
+    "applebot",
+    "applebot-extended",
+    "bytespider",
+    "bytedance",
+    "ccbot",
+    "claude-web",
+    "claudebot",
+    "diffbot",
+    "facebookbot",
+    "gptbot",
+    "httrack",
+    "nutch",
+    "offline explorer",
+    "scrapy",
+    "youbot",
+    "anthropic-ai",
+    "cohere-ai",
+    "omgili"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/settings"
+    ],
+    [
+     "disallow",
+     "/messages"
+    ],
+    [
+     "disallow",
+     "/contact"
+    ],
+    [
+     "disallow",
+     "/privacy"
+    ],
+    [
+     "disallow",
+     "/tos"
+    ],
+    [
+     "disallow",
+     "/chatty"
+    ],
+    [
+     "disallow",
+     "/chatter"
+    ],
+    [
+     "disallow",
+     "/moderators"
+    ],
+    [
+     "disallow",
+     "/account"
+    ],
+    [
+     "disallow",
+     "/login"
+    ],
+    [
+     "disallow",
+     "/ads"
+    ],
+    [
+     "disallow",
+     "/search"
+    ],
+    [
+     "disallow",
+     "/frame_chatty.x"
+    ],
+    [
+     "disallow",
+     "/user"
+    ],
+    [
+     "disallow",
+     "/editorial-search"
+    ],
+    [
+     "disallow",
+     "/gamelist"
+    ],
+    [
+     "disallow",
+     "/games"
+    ],
+    [
+     "disallow",
+     "/game"
+    ],
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

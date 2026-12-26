@@ -1,0 +1,30 @@
+{
+ "time": 1798153546.8743086,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ],
+    [
+     "disallow",
+     "/typo3/"
+    ],
+    [
+     "disallow",
+     "/*?id=*"
+    ],
+    [
+     "disallow",
+     "/*&type=123"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

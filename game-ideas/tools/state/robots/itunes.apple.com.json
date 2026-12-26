@@ -1,0 +1,74 @@
+{
+ "time": 1798152368.6450462,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/WebObjects/MZFastFinance.woa"
+    ],
+    [
+     "disallow",
+     "/WebObjects/MZFinance.woa"
+    ],
+    [
+     "disallow",
+     "/WebObjects/MZPersonalizer.woa"
+    ],
+    [
+     "disallow",
+     "/WebObjects/MZStoreElements.woa"
+    ],
+    [
+     "disallow",
+     "/station/idst."
+    ],
+    [
+     "disallow",
+     "/WebObjects/*"
+    ],
+    [
+     "allow",
+     "/WebObjects/MZStore.woa/wa/viewMultiRoom?*"
+    ],
+    [
+     "disallow",
+     "/search*"
+    ],
+    [
+     "disallow",
+     "/*/rss/*"
+    ],
+    [
+     "disallow",
+     "/*/lookup?"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "googlebot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/*/album/*/*?i=*"
+    ],
+    [
+     "disallow",
+     "/*/tv-season/*/*?i=*"
+    ],
+    [
+     "disallow",
+     "/*/podcast/*/*?i=*"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

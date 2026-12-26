@@ -1,0 +1,90 @@
+{
+ "time": 1798151889.2501566,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "*filter[*"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "mediapartners-google"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "adsbot-google"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "amazonadbot"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "ias_crawler"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "ias_wombles"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "leikibot"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

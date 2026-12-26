@@ -1,0 +1,111 @@
+{
+ "time": 1798153020.9096832,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/wp-admin/"
+    ],
+    [
+     "allow",
+     "/wp-admin/admin-ajax.php"
+    ],
+    [
+     "allow",
+     "/feed/"
+    ],
+    [
+     "allow",
+     "/llms.txt"
+    ],
+    [
+     "allow",
+     "/llms-full.txt"
+    ],
+    [
+     "disallow",
+     "/*wordfence_syncAttackData"
+    ],
+    [
+     "disallow",
+     "/*wordfence_lh"
+    ],
+    [
+     "disallow",
+     "/*wordfence_logHuman"
+    ],
+    [
+     "disallow",
+     "/*wfwaf-authcookie"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "ahrefsbot",
+    "ahrefssiteaudit"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/wp-admin/"
+    ],
+    [
+     "allow",
+     "/wp-admin/admin-ajax.php"
+    ],
+    [
+     "disallow",
+     "/*wordfence_syncAttackData"
+    ],
+    [
+     "disallow",
+     "/*wordfence_lh"
+    ],
+    [
+     "disallow",
+     "/*wordfence_logHuman"
+    ],
+    [
+     "disallow",
+     "/*wfwaf-authcookie"
+    ]
+   ],
+   "delay": 2.0
+  },
+  {
+   "ua": [
+    "gptbot",
+    "claudebot",
+    "anthropic-ai",
+    "google-extended",
+    "applebot-extended",
+    "ccbot",
+    "meta-externalagent",
+    "facebookbot",
+    "bytespider",
+    "cohere-ai",
+    "cohere-training-data-crawler",
+    "diffbot",
+    "omgili",
+    "omgilibot",
+    "timpibot",
+    "imagesiftbot",
+    "ai2bot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

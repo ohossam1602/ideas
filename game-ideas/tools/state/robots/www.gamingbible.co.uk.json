@@ -1,0 +1,38 @@
+{
+ "time": 1798152101.452124,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ],
+    [
+     "disallow",
+     "/cdn-cgi/"
+    ],
+    [
+     "disallow",
+     "/favicon.ico"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "googlebot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/*?*utm*=*"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

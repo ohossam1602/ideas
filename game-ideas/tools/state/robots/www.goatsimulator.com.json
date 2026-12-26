@@ -1,0 +1,18 @@
+{
+ "time": 1797898556.182095,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": "robots.txt: SSLError at www.goatsimulator.com"
+}

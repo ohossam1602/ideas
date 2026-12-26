@@ -1,0 +1,18 @@
+{
+ "time": 1798151626.3568249,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/download/direct"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

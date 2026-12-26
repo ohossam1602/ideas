@@ -1,0 +1,59 @@
+{
+ "time": 1798152829.8754761,
+ "groups": [
+  {
+   "ua": [
+    "mediapartners-google*"
+   ],
+   "rules": [],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "slurp"
+   ],
+   "rules": [],
+   "delay": 1.0
+  },
+  {
+   "ua": [
+    "adsbot-google*"
+   ],
+   "rules": [],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/*.pdf$"
+    ],
+    [
+     "disallow",
+     "/*.txt$"
+    ],
+    [
+     "disallow",
+     "/*.html$"
+    ],
+    [
+     "disallow",
+     "/file/*"
+    ],
+    [
+     "disallow",
+     "/howto/*"
+    ],
+    [
+     "disallow",
+     "/image/*"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

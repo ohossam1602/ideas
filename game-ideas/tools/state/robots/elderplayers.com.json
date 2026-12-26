@@ -1,0 +1,79 @@
+{
+ "time": 1798155475.2526004,
+ "groups": [
+  {
+   "ua": [
+    "*",
+    "*"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/wp-admin/admin-ajax.php"
+    ],
+    [
+     "disallow",
+     "/?s="
+    ],
+    [
+     "disallow",
+     "/search/"
+    ],
+    [
+     "disallow",
+     "/wp-admin/"
+    ],
+    [
+     "disallow",
+     "/wp-includes/"
+    ],
+    [
+     "disallow",
+     "/readme.html"
+    ],
+    [
+     "disallow",
+     "/license.txt"
+    ],
+    [
+     "disallow",
+     "/xmlrpc.php"
+    ],
+    [
+     "disallow",
+     "/wp-login.php"
+    ],
+    [
+     "disallow",
+     "/wp-register.php"
+    ],
+    [
+     "disallow",
+     "*/disclaimer/*"
+    ],
+    [
+     "disallow",
+     "*?attachment_id="
+    ],
+    [
+     "disallow",
+     "/*?filtering="
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

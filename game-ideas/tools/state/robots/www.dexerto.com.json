@@ -1,0 +1,57 @@
+{
+ "time": 1798151527.868928,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/search"
+    ],
+    [
+     "disallow",
+     "/cdn-cgi/"
+    ],
+    [
+     "allow",
+     "/cdn-cgi/image/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "\"008\"",
+    "amazonbot",
+    "applebot",
+    "applebot-extended",
+    "bytespider",
+    "ccbot",
+    "chatgpt-user",
+    "claude-web",
+    "claudebot",
+    "diffbot",
+    "facebookbot",
+    "gptbot",
+    "httrack",
+    "nutch",
+    "offline explorer",
+    "scrapy",
+    "youbot",
+    "anthropic-ai",
+    "cohere-ai",
+    "omgili"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

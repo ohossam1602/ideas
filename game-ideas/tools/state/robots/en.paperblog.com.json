@@ -1,0 +1,101 @@
+{
+ "time": 1798185071.5606518,
+ "groups": [
+  {
+   "ua": [
+    "mediapartners-google"
+   ],
+   "rules": [],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/admin/"
+    ],
+    [
+     "disallow",
+     "/accounts/activate/"
+    ],
+    [
+     "disallow",
+     "/accounts/logout/"
+    ],
+    [
+     "disallow",
+     "/accounts/unregister/"
+    ],
+    [
+     "disallow",
+     "/articles/"
+    ],
+    [
+     "disallow",
+     "/users/order/"
+    ],
+    [
+     "disallow",
+     "/users/authors/"
+    ],
+    [
+     "disallow",
+     "/users/search/"
+    ],
+    [
+     "disallow",
+     "/users/password_reset/"
+    ],
+    [
+     "disallow",
+     "/users/actions/"
+    ],
+    [
+     "disallow",
+     "/espaces/"
+    ],
+    [
+     "disallow",
+     "/flux/"
+    ],
+    [
+     "disallow",
+     "/alaune/"
+    ],
+    [
+     "disallow",
+     "/votes/"
+    ],
+    [
+     "disallow",
+     "/forum/new-fb-comment/"
+    ],
+    [
+     "disallow",
+     "/forum/create/"
+    ],
+    [
+     "disallow",
+     "/1035235/"
+    ],
+    [
+     "disallow",
+     "/r/*"
+    ],
+    [
+     "disallow",
+     "/i/"
+    ],
+    [
+     "disallow",
+     "/plugins/feedback.php"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

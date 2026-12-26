@@ -1,0 +1,133 @@
+{
+ "time": 1798157529.6448746,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/upload/*"
+    ],
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "googlebot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/ae/*"
+    ],
+    [
+     "disallow",
+     "/an/*"
+    ],
+    [
+     "disallow",
+     "/history/"
+    ],
+    [
+     "disallow",
+     "/upload/*"
+    ],
+    [
+     "disallow",
+     "/en/ae/*"
+    ],
+    [
+     "disallow",
+     "/en/an/*"
+    ],
+    [
+     "disallow",
+     "/en/history/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "bingbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/ac/*"
+    ],
+    [
+     "disallow",
+     "/ae/*"
+    ],
+    [
+     "disallow",
+     "/an/*"
+    ],
+    [
+     "disallow",
+     "/history/"
+    ],
+    [
+     "disallow",
+     "/mypage"
+    ],
+    [
+     "disallow",
+     "/mypage/*"
+    ],
+    [
+     "disallow",
+     "/upload/*"
+    ],
+    [
+     "disallow",
+     "/en/ac/*"
+    ],
+    [
+     "disallow",
+     "/en/ae/*"
+    ],
+    [
+     "disallow",
+     "/en/an/*"
+    ],
+    [
+     "disallow",
+     "/en/history/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "gptbot",
+    "google-extended",
+    "anthropic-ai",
+    "claudebot",
+    "facebookbot",
+    "applebot-extended",
+    "meta-externalagent",
+    "cohere-ai",
+    "ccbot",
+    "omgili",
+    "diffbot",
+    "omgilibot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

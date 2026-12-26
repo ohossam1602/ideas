@@ -1,0 +1,402 @@
+{
+ "time": 1798154053.8736057,
+ "groups": [
+  {
+   "ua": [
+    "bowser"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/Mario"
+    ],
+    [
+     "disallow",
+     "/Luigi"
+    ],
+    [
+     "disallow",
+     "/Wario"
+    ],
+    [
+     "allow",
+     "/Koopa"
+    ],
+    [
+     "allow",
+     "/Lakitu"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "amazonbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "applebot-extended"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "bytespider"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "ccbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "claudebot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "anthropic-ai"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "cloudflarebrowserrenderingcrawler"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "google-extended"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "gptbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "meta-externalagent"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "facebookbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "perplexitybot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "perplexity-user"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "ahrefsbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "semrushbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "mj12bot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "dotbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "omgilibot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "imagesiftbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/*?*preview="
+    ],
+    [
+     "disallow",
+     "*/?gclid"
+    ],
+    [
+     "disallow",
+     "*/?_noJs"
+    ],
+    [
+     "disallow",
+     "*/?_sid"
+    ],
+    [
+     "disallow",
+     "*/?_gl"
+    ],
+    [
+     "disallow",
+     "/search/"
+    ],
+    [
+     "disallow",
+     "/mrf4u/"
+    ],
+    [
+     "disallow",
+     "/?s="
+    ],
+    [
+     "disallow",
+     "/tag/"
+    ],
+    [
+     "disallow",
+     "/redactor/"
+    ],
+    [
+     "disallow",
+     "/date/"
+    ],
+    [
+     "disallow",
+     "/*/feed/"
+    ],
+    [
+     "disallow",
+     "/*/trackback/"
+    ],
+    [
+     "disallow",
+     "/comments/feed/"
+    ],
+    [
+     "disallow",
+     "/*?mrfCacheBuster"
+    ],
+    [
+     "disallow",
+     "/*?amp"
+    ],
+    [
+     "disallow",
+     "*/amp/page/"
+    ],
+    [
+     "disallow",
+     "/wp-admin/"
+    ],
+    [
+     "allow",
+     "/wp-admin/admin-ajax.php"
+    ],
+    [
+     "disallow",
+     "/wp-admin/admin-ajax.php?action=eventon_ics_download*"
+    ],
+    [
+     "disallow",
+     "/wp-admin/admin-ajax.php?action=rank_math_overlay_thumb*"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "twitterbot"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/wp-admin/admin-ajax.php?action=rank_math_overlay_thumb*"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "facebot"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/wp-admin/admin-ajax.php?action=rank_math_overlay_thumb*"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "facebookexternalhit"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/wp-admin/admin-ajax.php?action=rank_math_overlay_thumb*"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "amazonadbot"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

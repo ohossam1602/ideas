@@ -1,0 +1,54 @@
+{
+ "time": 1798180363.103752,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ],
+    [
+     "disallow",
+     "/claims"
+    ],
+    [
+     "disallow",
+     "/api/"
+    ],
+    [
+     "disallow",
+     "/dev/"
+    ],
+    [
+     "disallow",
+     "/winner/daniel-finkler"
+    ],
+    [
+     "disallow",
+     "/winner/daniel-finkler-1"
+    ],
+    [
+     "disallow",
+     "/winner/rachel-baskin"
+    ],
+    [
+     "disallow",
+     "/winner/e2elive-profileuser"
+    ],
+    [
+     "disallow",
+     "/winner/kat-aaron"
+    ],
+    [
+     "disallow",
+     "/winner/jonathan-altenmueller"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

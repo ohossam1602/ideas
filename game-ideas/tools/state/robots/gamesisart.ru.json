@@ -1,0 +1,110 @@
+{
+ "time": 1798155701.0023355,
+ "groups": [
+  {
+   "ua": [
+    "yandex"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ],
+    [
+     "disallow",
+     "/*?*"
+    ],
+    [
+     "allow",
+     "/*?clab=0*"
+    ],
+    [
+     "disallow",
+     "/cgi-bin/"
+    ],
+    [
+     "disallow",
+     "/images/screens/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "yandeximages"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/images/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "googlebot"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ],
+    [
+     "disallow",
+     "/*?*"
+    ],
+    [
+     "allow",
+     "/*?clab=0*"
+    ],
+    [
+     "disallow",
+     "/cgi-bin/"
+    ],
+    [
+     "disallow",
+     "/images/screens/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "googlebot-image"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/images/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ],
+    [
+     "disallow",
+     "/*?*"
+    ],
+    [
+     "allow",
+     "/*?clab=0*"
+    ],
+    [
+     "disallow",
+     "/cgi-bin/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

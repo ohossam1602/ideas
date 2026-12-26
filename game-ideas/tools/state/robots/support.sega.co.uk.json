@@ -1,0 +1,18 @@
+{
+ "time": 1797896919.5562267,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": "robots.txt answered 429"
+}

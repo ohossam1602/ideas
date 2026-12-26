@@ -1,0 +1,37 @@
+{
+ "time": 1798151771.9934993,
+ "groups": [
+  {
+   "ua": [
+    "amazonadbot"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "adagiobot"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

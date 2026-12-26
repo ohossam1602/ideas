@@ -1,0 +1,118 @@
+{
+ "time": 1798151945.115455,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/songs/*/metadata"
+    ],
+    [
+     "disallow",
+     "/songs/*/comments"
+    ],
+    [
+     "disallow",
+     "/users/*/top_artist_iq_rank"
+    ],
+    [
+     "disallow",
+     "/artists/*/top_iq_earners"
+    ],
+    [
+     "disallow",
+     "/comments/for_profile_page"
+    ],
+    [
+     "disallow",
+     "/bagon/*"
+    ],
+    [
+     "disallow",
+     "/mecha/*"
+    ],
+    [
+     "disallow",
+     "/account/unsubscribe/*"
+    ],
+    [
+     "disallow",
+     "/email_notifications/*/unsubscribe"
+    ],
+    [
+     "disallow",
+     "/annotations/*/report_as_abusive"
+    ],
+    [
+     "disallow",
+     "/songs/for_profile_page"
+    ],
+    [
+     "disallow",
+     "/api$"
+    ],
+    [
+     "disallow",
+     "/api/*"
+    ],
+    [
+     "disallow",
+     "/search?*"
+    ],
+    [
+     "disallow",
+     "/*/*/leaderboard"
+    ],
+    [
+     "disallow",
+     "/songs/*/apple_music_player*"
+    ],
+    [
+     "disallow",
+     "/songs/*/show_amp_header_play_toggle*"
+    ],
+    [
+     "disallow",
+     "/guiver"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "uniscan",
+    "searchie",
+    "ccbot",
+    "chatgpt-user",
+    "gptbot",
+    "google-extended",
+    "applebot-extended",
+    "anthropic-ai",
+    "claudebot",
+    "omgilibot",
+    "omgili",
+    "facebookbot",
+    "diffbot",
+    "bytespider",
+    "imagesiftbot",
+    "cohere-ai",
+    "meta-externalagent",
+    "meta-externalfetcher",
+    "timpibot",
+    "webzio-extended",
+    "youbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

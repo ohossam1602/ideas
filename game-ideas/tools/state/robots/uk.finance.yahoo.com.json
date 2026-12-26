@@ -1,0 +1,89 @@
+{
+ "time": 1798152544.7854164,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/r/"
+    ],
+    [
+     "disallow",
+     "/__rapidworker-1.2.js"
+    ],
+    [
+     "disallow",
+     "/__blank"
+    ],
+    [
+     "disallow",
+     "/_td_api"
+    ],
+    [
+     "disallow",
+     "/_remote"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "admantx",
+    "alphabot",
+    "amazonbot",
+    "anthropic-ai",
+    "awariorssbot",
+    "awariosmartbot",
+    "blexbot",
+    "buzzbot",
+    "bytespider",
+    "ccbot",
+    "chatgpt-user",
+    "claritybot",
+    "claudebot",
+    "claude-web",
+    "cohere-ai",
+    "diffbot",
+    "facebookbot",
+    "friendlycrawler",
+    "google-extended",
+    "gptbot",
+    "huggingface",
+    "imagesiftbot",
+    "img2dataset",
+    "magpie-crawler",
+    "meltwater",
+    "neevabot",
+    "news-please",
+    "newsnow",
+    "nutch",
+    "omgili",
+    "omgilibot",
+    "panscient.com",
+    "perplexity-ai",
+    "perplexitybot",
+    "petalbot",
+    "piplbot",
+    "scoop.it",
+    "scrapy",
+    "seekr",
+    "sentibot",
+    "seznambot",
+    "turnitinbot",
+    "youbot",
+    "zumbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

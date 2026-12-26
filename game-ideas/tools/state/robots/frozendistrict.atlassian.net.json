@@ -1,0 +1,78 @@
+{
+ "time": 1798153145.5925431,
+ "groups": [
+  {
+   "ua": [
+    "__usage_ai-training"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/wiki/spaces/LGSD/"
+    ]
+   ],
+   "delay": 1.0
+  },
+  {
+   "ua": [
+    "ia_archiver"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 1.0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/wiki/"
+    ],
+    [
+     "disallow",
+     "/sr/"
+    ],
+    [
+     "disallow",
+     "/si/"
+    ],
+    [
+     "disallow",
+     "/charts"
+    ],
+    [
+     "disallow",
+     "/secure/ConfigureReport.jspa"
+    ],
+    [
+     "disallow",
+     "/secure/ConfigureReport!default.jspa"
+    ],
+    [
+     "disallow",
+     "/secure/admin/"
+    ],
+    [
+     "disallow",
+     "/l/cx/"
+    ],
+    [
+     "disallow",
+     "/login"
+    ],
+    [
+     "disallow",
+     "/logout"
+    ]
+   ],
+   "delay": 1.0
+  }
+ ],
+ "note": ""
+}

@@ -1,0 +1,50 @@
+{
+ "time": 1798151498.318481,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/error"
+    ],
+    [
+     "disallow",
+     "/*Search?q*"
+    ],
+    [
+     "disallow",
+     "/*search?q*"
+    ],
+    [
+     "disallow",
+     "/*results?k*"
+    ],
+    [
+     "disallow",
+     "/*Results?k*"
+    ],
+    [
+     "disallow",
+     "/_layouts/"
+    ],
+    [
+     "disallow",
+     "/_vti_bin/"
+    ],
+    [
+     "disallow",
+     "/*/contact-us?isChatCallAvailable=false"
+    ],
+    [
+     "disallow",
+     "/*/play/user/*"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

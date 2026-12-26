@@ -1,0 +1,102 @@
+{
+ "time": 1798152961.3039722,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "*?p=*"
+    ],
+    [
+     "disallow",
+     "/wp-includes/"
+    ],
+    [
+     "disallow",
+     "/wp-login.php"
+    ],
+    [
+     "disallow",
+     "/wp-admin/*"
+    ],
+    [
+     "disallow",
+     "/wp-register.php"
+    ],
+    [
+     "disallow",
+     "/wp-content/themes/pubx/includes/*"
+    ],
+    [
+     "disallow",
+     "*/tag/*"
+    ],
+    [
+     "disallow",
+     "/wp-json/"
+    ],
+    [
+     "disallow",
+     "/feed/"
+    ],
+    [
+     "disallow",
+     "/*feed/*"
+    ],
+    [
+     "disallow",
+     "/*rss/*"
+    ],
+    [
+     "disallow",
+     "*?s=*"
+    ],
+    [
+     "disallow",
+     "/search/*"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "gptbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "google-extended"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "exasearchbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

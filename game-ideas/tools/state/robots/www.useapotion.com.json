@@ -1,0 +1,30 @@
+{
+ "time": 1798151499.413086,
+ "groups": [
+  {
+   "ua": [
+    "googlebot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/nogooglebot/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

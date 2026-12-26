@@ -1,0 +1,46 @@
+{
+ "time": 1798151517.927457,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/Files/File"
+    ],
+    [
+     "disallow",
+     "/Files/Download"
+    ],
+    [
+     "disallow",
+     "/Files/AjaxThumbnailFetch"
+    ],
+    [
+     "disallow",
+     "/User/CheckPayment"
+    ],
+    [
+     "disallow",
+     "/User/PaymentPending"
+    ]
+   ],
+   "delay": 10.0
+  },
+  {
+   "ua": [
+    "petalbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

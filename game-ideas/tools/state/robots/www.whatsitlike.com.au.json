@@ -1,0 +1,22 @@
+{
+ "time": 1798151738.2699447,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/wp-admin/"
+    ],
+    [
+     "allow",
+     "/wp-admin/admin-ajax.php"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

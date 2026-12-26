@@ -1,0 +1,18 @@
+{
+ "time": 1798153122.5098631,
+ "groups": [
+  {
+   "ua": [
+    "yandexvideoparser"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

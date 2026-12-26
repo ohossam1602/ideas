@@ -1,0 +1,18 @@
+{
+ "time": 1797900358.081219,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": "robots.txt: ConnectionError at fastfoodsimulator.org"
+}

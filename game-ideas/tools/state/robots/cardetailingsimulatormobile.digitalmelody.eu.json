@@ -1,0 +1,22 @@
+{
+ "time": 1798152670.702875,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/0,194,plan_podzialu"
+    ],
+    [
+     "disallow",
+     "/pliki/plan_podzialu_dmg_spzoo_31082021.pdf"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

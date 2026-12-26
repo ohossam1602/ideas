@@ -1,0 +1,75 @@
+{
+ "time": 1798152142.5324965,
+ "groups": [
+  {
+   "ua": [
+    "mediapartners-google"
+   ],
+   "rules": [],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/wp-content/uploads/sites/4/wpforms/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/*?s="
+    ],
+    [
+     "disallow",
+     "/*&s="
+    ],
+    [
+     "disallow",
+     "/*ep_filter_"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "gptbot",
+    "claudebot",
+    "meta-externalagent",
+    "ccbot",
+    "applebot-extended",
+    "cohere-training-data-crawler",
+    "ai2bot",
+    "ai2bot-dolma",
+    "webzio-extended",
+    "icc-crawler",
+    "timpibot",
+    "cotoyogi"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

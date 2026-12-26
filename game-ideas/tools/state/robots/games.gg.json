@@ -1,0 +1,83 @@
+{
+ "time": 1798154479.6082108,
+ "groups": [
+  {
+   "ua": [
+    "*",
+    "gptbot",
+    "chatgpt-user",
+    "oai-searchbot",
+    "claudebot",
+    "claude-searchbot",
+    "google-extended",
+    "perplexitybot",
+    "bytespider",
+    "ccbot"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/api/og/"
+    ],
+    [
+     "disallow",
+     "/api/"
+    ],
+    [
+     "disallow",
+     "/upload/"
+    ],
+    [
+     "disallow",
+     "/profile"
+    ],
+    [
+     "disallow",
+     "/*/profile"
+    ],
+    [
+     "disallow",
+     "/profile/my-lists"
+    ],
+    [
+     "disallow",
+     "/*/profile/my-lists"
+    ],
+    [
+     "disallow",
+     "/my-articles/*"
+    ],
+    [
+     "disallow",
+     "/*/my-articles/*"
+    ],
+    [
+     "disallow",
+     "/_next/data/"
+    ],
+    [
+     "disallow",
+     "/*.m3u8$"
+    ],
+    [
+     "disallow",
+     "/upload/*.m3u8$"
+    ],
+    [
+     "disallow",
+     "/uploads/*.m3u8$"
+    ],
+    [
+     "disallow",
+     "/*?keywords="
+    ],
+    [
+     "disallow",
+     "/*&keywords="
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

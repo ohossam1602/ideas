@@ -1,0 +1,318 @@
+{
+ "time": 1798151493.987367,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/gameclip.aspx?*"
+    ],
+    [
+     "disallow",
+     "/gamescreenshot.aspx?*"
+    ],
+    [
+     "disallow",
+     "/mobilewebservice.aspx?*"
+    ],
+    [
+     "disallow",
+     "/admin/*"
+    ],
+    [
+     "disallow",
+     "/staff/*"
+    ],
+    [
+     "disallow",
+     "/*/n23519/multigenre-system-update.htm"
+    ],
+    [
+     "disallow",
+     "/myachievementfeedrss.aspx?gamerid=*"
+    ],
+    [
+     "disallow",
+     "/gamerperiodsummary.aspx?*"
+    ],
+    [
+     "disallow",
+     "/gamer/*/periods*"
+    ],
+    [
+     "disallow",
+     "/comparison.aspx?*"
+    ],
+    [
+     "disallow",
+     "/gamer/*/stats*"
+    ],
+    [
+     "disallow",
+     "/gamer/*/communitychallenges*"
+    ],
+    [
+     "disallow",
+     "/*/*/gamers*"
+    ],
+    [
+     "disallow",
+     "/cdn-cgi/*"
+    ],
+    [
+     "disallow",
+     "/gamingsession.aspx*"
+    ],
+    [
+     "disallow",
+     "/register/xbox-live*"
+    ],
+    [
+     "disallow",
+     "/register-xboxlive*"
+    ],
+    [
+     "disallow",
+     "/subscribe.aspx?*"
+    ],
+    [
+     "disallow",
+     "/forum/search.aspx*"
+    ],
+    [
+     "disallow",
+     "/scanner.aspx?*"
+    ],
+    [
+     "disallow",
+     "/winstreak.aspx*"
+    ],
+    [
+     "disallow",
+     "/ext?*"
+    ],
+    [
+     "disallow",
+     "/login?*"
+    ],
+    [
+     "disallow",
+     "/register?*"
+    ],
+    [
+     "disallow",
+     "/*?gamerid*"
+    ],
+    [
+     "disallow",
+     "/*?filter*"
+    ],
+    [
+     "disallow",
+     "/*?showguides*"
+    ],
+    [
+     "disallow",
+     "/reportcomment.aspx?commentid=*"
+    ],
+    [
+     "disallow",
+     "/solutions.aspx?gamerid=*"
+    ],
+    [
+     "disallow",
+     "/*?anchor=*"
+    ],
+    [
+     "disallow",
+     "/*?order=*"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "applebot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/game/*/completionists*"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "infolinksadstxtcrawler"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "bingbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/gamer/*"
+    ],
+    [
+     "disallow",
+     "/leaderboard*"
+    ],
+    [
+     "disallow",
+     "/searchresults.aspx*"
+    ]
+   ],
+   "delay": 2.0
+  },
+  {
+   "ua": [
+    "mj12bot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/gamer/*"
+    ],
+    [
+     "disallow",
+     "/leaderboard*"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "twitterbot"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/gamer/*/periods*"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "facebookexternalhit"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/gamer/*/periods*"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "grapeshot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "criteobot/0.1"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "punkspider"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "yandex"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "petalbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "semrushbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "clickagy intelligence bot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "clickagy intelligence bot v2"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

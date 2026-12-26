@@ -1,0 +1,78 @@
+{
+ "time": 1798154692.4361486,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/forum/redirect-to/"
+    ],
+    [
+     "disallow",
+     "/forum/login/"
+    ],
+    [
+     "disallow",
+     "/forum/profile/"
+    ],
+    [
+     "disallow",
+     "/forum/topic/*/?do=*"
+    ],
+    [
+     "disallow",
+     "/forum/member.*"
+    ],
+    [
+     "disallow",
+     "/forum/members/"
+    ],
+    [
+     "disallow",
+     "/forum/tags/"
+    ],
+    [
+     "disallow",
+     "/forum/calendar/"
+    ],
+    [
+     "disallow",
+     "/forum/events/"
+    ],
+    [
+     "disallow",
+     "/forum/search/"
+    ],
+    [
+     "disallow",
+     "/forum/discover/"
+    ],
+    [
+     "allow",
+     "/game/*/trophies/$"
+    ],
+    [
+     "disallow",
+     "/game/*/trophies/*"
+    ],
+    [
+     "disallow",
+     "/game/*/leaderboards/"
+    ],
+    [
+     "disallow",
+     "/game/*/showimg*"
+    ],
+    [
+     "disallow",
+     "/profiles/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

@@ -1,0 +1,37 @@
+{
+ "time": 1798151767.456986,
+ "groups": [
+  {
+   "ua": [
+    "mediapartners-google"
+   ],
+   "rules": [],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/*/download/"
+    ],
+    [
+     "disallow",
+     "/*/rh/"
+    ],
+    [
+     "disallow",
+     "/*/rp/"
+    ],
+    [
+     "disallow",
+     "/-/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

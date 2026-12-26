@@ -1,0 +1,46 @@
+{
+ "time": 1798154165.4310868,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/api/"
+    ],
+    [
+     "disallow",
+     "/draft/"
+    ],
+    [
+     "disallow",
+     "/preview"
+    ],
+    [
+     "disallow",
+     "/iframe/hatena_bookmark_comment"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "mediapartners-google"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/draft/"
+    ],
+    [
+     "disallow",
+     "/preview"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

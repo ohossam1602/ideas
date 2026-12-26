@@ -1,0 +1,65 @@
+{
+ "time": 1798152245.436817,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/cdn-cgi/image/"
+    ],
+    [
+     "disallow",
+     "/cdn-cgi/"
+    ],
+    [
+     "disallow",
+     "/clients/*&language=*"
+    ],
+    [
+     "disallow",
+     "/clients/*?language=*"
+    ],
+    [
+     "disallow",
+     "/clients/?language=*"
+    ],
+    [
+     "disallow",
+     "/clients/?language=farsi"
+    ],
+    [
+     "disallow",
+     "/jobs.php"
+    ],
+    [
+     "disallow",
+     "/clients/contact.php"
+    ],
+    [
+     "disallow",
+     "/forum/*"
+    ],
+    [
+     "disallow",
+     "/blog_cms/*"
+    ],
+    [
+     "disallow",
+     "/blog_cms"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "siteauditbot"
+   ],
+   "rules": [],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

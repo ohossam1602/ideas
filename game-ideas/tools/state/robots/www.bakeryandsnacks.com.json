@@ -1,0 +1,237 @@
+{
+ "time": 1798152679.4230442,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/search/"
+    ],
+    [
+     "disallow",
+     "/newsletter/"
+    ],
+    [
+     "disallow",
+     "*/pf/api/"
+    ],
+    [
+     "disallow",
+     "/Info/Subscribe/?campaign=renewalMay2026"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "mozilla/5.0 (x11; linux x86_64; rv:87.0) gecko/20100101 firefox/87.0;onetrustbot;"
+   ],
+   "rules": [],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "anthropic-ai",
+    "bytespider",
+    "chatgpt",
+    "claudebot",
+    "gptbot",
+    "oai-searchbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/search/"
+    ],
+    [
+     "disallow",
+     "/newsletter/"
+    ],
+    [
+     "disallow",
+     "*/pf/api/"
+    ]
+   ],
+   "delay": 1.0
+  },
+  {
+   "ua": [
+    "amazonbot",
+    "archive-it",
+    "audacy-podcast-scraper",
+    "discordbot",
+    "facebookexternalhit",
+    "feedburner",
+    "feedly",
+    "feedparser",
+    "feedvalidator",
+    "flipboard",
+    "gofeed",
+    "hubspot crawler",
+    "netnewswire",
+    "pinterestbot",
+    "twitterbot",
+    "whatsapp"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/search/"
+    ],
+    [
+     "disallow",
+     "/newsletter/"
+    ],
+    [
+     "disallow",
+     "*/pf/api/"
+    ]
+   ],
+   "delay": 1.0
+  },
+  {
+   "ua": [
+    "2ip bot",
+    "360spider",
+    "8legs",
+    "adsbot",
+    "aliyunsecbot",
+    "archivebot",
+    "awariobot",
+    "backlinksextendedbot",
+    "baiduspider",
+    "barkrowler",
+    "birdcrawlerbot",
+    "bitsightbot",
+    "blackboardally",
+    "blexbot",
+    "blogtrottr",
+    "bluechipbacklinks",
+    "bpimagewalker",
+    "bravebot",
+    "ccbot",
+    "cincraw",
+    "cis5550-crawler",
+    "cloudservermarketspider",
+    "coccocbot",
+    "coibotparser",
+    "crsspxlbot",
+    "cyberfindcrawler",
+    "cyotekwebcopy",
+    "darwin",
+    "dataforseobot",
+    "deepcrawl",
+    "diffbot",
+    "domainsbot",
+    "domainstatsbot",
+    "domcopbot",
+    "dotbot",
+    "dragonbot",
+    "dubbotbot",
+    "emailwolf",
+    "equellaurlbot",
+    "ev-crawler",
+    "exabot",
+    "facebot",
+    "faraday",
+    "feedbot",
+    "filemaker",
+    "glmslinkanalysis",
+    "grapeshotcrawler",
+    "harsilbot",
+    "iaskspider",
+    "imagesiftbot",
+    "inetdex-bot",
+    "informa java api",
+    "intently",
+    "io_bot",
+    "isscyberriskcrawler",
+    "istellabot",
+    "kazbtbot",
+    "linguee bot",
+    "linkanalyser",
+    "linkdexbot",
+    "linkfluence",
+    "livelapbot",
+    "magus bot",
+    "maxthon",
+    "mixrankbot",
+    "mj12bot",
+    "mj12bot",
+    "mojeekbot",
+    "monsidobot",
+    "moodlebot",
+    "netcraftsurveyagent",
+    "netestate ne crawler",
+    "neticle crawler",
+    "netpeak",
+    "newsify",
+    "nicecrawler",
+    "nodeping",
+    "online-webceo-bot",
+    "openindexspider",
+    "orbbot",
+    "paqlebot",
+    "petalbot",
+    "pocketparser",
+    "pubmatic crawler bot",
+    "rankurbot",
+    "scrapy",
+    "searchbot",
+    "sebot",
+    "seekport crawler",
+    "seekportbot",
+    "seekrbot",
+    "semanticscholarbot",
+    "sentibot",
+    "seo-audit-check-bot",
+    "seobilitybot",
+    "serpstatbot",
+    "seznambot",
+    "seznambot",
+    "simplepie",
+    "siteauditbot",
+    "sitebulb",
+    "siteone-crawler",
+    "smtbot",
+    "sprinklr",
+    "srcedamp",
+    "staffbase",
+    "startmebot",
+    "storebot",
+    "superbot",
+    "superpagesbot2",
+    "surdotlybot",
+    "tentacles",
+    "timpibot",
+    "trendictionbot0",
+    "turnitin",
+    "uk_lddc_bot",
+    "ultimate_sitemap_parser",
+    "vebidoobot",
+    "velenpublicwebcrawler",
+    "wallabyupbot",
+    "webwikibot",
+    "wellknownbot",
+    "wepchsearchengine",
+    "xbot",
+    "yeti",
+    "yisouspider",
+    "zoominfobot",
+    "ahrefsbot",
+    "ahrefssiteaudit"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

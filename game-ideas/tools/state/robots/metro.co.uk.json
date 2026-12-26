@@ -1,0 +1,276 @@
+{
+ "time": 1798153006.2267573,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/wp-admin/"
+    ],
+    [
+     "allow",
+     "/wp-admin/admin-ajax.php"
+    ],
+    [
+     "disallow",
+     "/search/"
+    ],
+    [
+     "disallow",
+     "/*.pdf"
+    ],
+    [
+     "disallow",
+     "/post-style/*"
+    ],
+    [
+     "disallow",
+     "/jobs-scrape/*"
+    ],
+    [
+     "disallow",
+     "/*ia_markup=*"
+    ],
+    [
+     "disallow",
+     "/dmg_liveblog/*"
+    ],
+    [
+     "disallow",
+     "/wp-includes/*"
+    ],
+    [
+     "disallow",
+     "/wp-content/*.js"
+    ],
+    [
+     "disallow",
+     "/wp-content/*.css"
+    ],
+    [
+     "disallow",
+     "/wp-json/*"
+    ],
+    [
+     "disallow",
+     "/_static/*"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "archive-it.org",
+    "archive.org_bot",
+    "archivebot",
+    "arquivo-web-crawler",
+    "authory",
+    "babel",
+    "bl.uk_ldfc_bot",
+    "bl.uk_ldfc_renderbot",
+    "bne.es_bot",
+    "bnf.fr_bot",
+    "ecoresearch",
+    "ecoresearchcrawler",
+    "europarchive.org",
+    "kb.dk_bot",
+    "kulturarw3",
+    "livelapbot",
+    "mediacloud",
+    "mirrorweb",
+    "msiecrawler",
+    "nationalarchives.gov.uk",
+    "netarkivet.dk",
+    "netestate ne crawler",
+    "nicecrawler",
+    "nl-israel_iaharvester2026",
+    "nlnbot",
+    "nlncrawler",
+    "pagefreezer",
+    "safedns",
+    "smarshbot",
+    "special_archiver",
+    "tkl.iis.u-tokyo.ac.jp",
+    "turnitinbot",
+    "webarchiv.cz",
+    "wordpress.com mshots",
+    "xy-archive-compliance-archiver",
+    "xy-archive-compliance-crawler"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "ahrefsbot",
+    "ai2bot",
+    "ai2bot-dolma",
+    "amazon-bedrock-knowledgebase",
+    "amazon-kendra-",
+    "amazon-quick",
+    "amazonbot",
+    "anthropic-ai",
+    "apify",
+    "apifybot",
+    "apifywebsitecontentcrawler",
+    "applebot-extended",
+    "bedrockbot",
+    "bravebot",
+    "bytespider",
+    "ccbot",
+    "chatglm-spider",
+    "chatgpt-user",
+    "claude-searchbot",
+    "claude-user",
+    "claude-web",
+    "claudebot",
+    "cloudflarebrowserrenderingcrawler",
+    "cohere-ai",
+    "cohere-training-data-crawler",
+    "coherebot",
+    "cotoyogi",
+    "deepseekbot",
+    "diffbot",
+    "doubaobot",
+    "duckassistbot",
+    "echoboxbot",
+    "elevenlabsbot",
+    "elevenlabscrawler",
+    "erniebot",
+    "exabot",
+    "exasearchbot",
+    "facebookbot",
+    "firecrawlagent",
+    "friendlycrawler",
+    "gemini-deep-research",
+    "google-cloudvertexbot",
+    "google-extended",
+    "googleother",
+    "googleother-image",
+    "googleother-video",
+    "gptbot",
+    "gptbot-search",
+    "grok",
+    "hunyuan",
+    "iaskspider/2.0",
+    "icc-crawler",
+    "imagesiftbot",
+    "img2dataset",
+    "isscyberriskcrawler",
+    "kangaroo bot",
+    "keenablebot",
+    "kimibot",
+    "kimicrawler",
+    "kunatocrawler",
+    "linerbot",
+    "linkup-user",
+    "linkupbot",
+    "meltwater",
+    "meta-externalagent",
+    "meta-externalfetcher",
+    "meta-webindexer",
+    "mistralai-training",
+    "mistralai-user",
+    "mistralbot",
+    "newscatcher",
+    "newscatcherbot",
+    "oai-operator",
+    "oai-searchbot",
+    "omgili",
+    "omgilibot",
+    "pangubot",
+    "perplexity-user",
+    "perplexitybot",
+    "petalbot",
+    "qualifiedbot",
+    "qwenbot",
+    "rednote-websearch-bot",
+    "reflectionbot",
+    "scrapy",
+    "seekr",
+    "shapbot",
+    "sidetrade indexer bot",
+    "taragroup intelligent bot",
+    "tavilybot",
+    "tiktokspider",
+    "timpibot",
+    "velenpublicwebcrawler",
+    "wardbot",
+    "webzio-extended",
+    "wpbot",
+    "wrtnbot",
+    "xai-searchbot",
+    "yibot",
+    "youbot",
+    "agentdatabot",
+    "artsdata-crawler",
+    "beansllm-corpusbot",
+    "bixelbot",
+    "brightbot",
+    "cloudvertexbot",
+    "cragcrawler",
+    "crawlspace",
+    "datenbank crawler",
+    "desearchbot",
+    "henkbot",
+    "imagebot",
+    "imagespider",
+    "keenable-user",
+    "laion-huggingface-processor",
+    "lcc",
+    "micro-crawl",
+    "moonshotbot",
+    "moonspider",
+    "mozilla-tabstack",
+    "netestate imprint crawler",
+    "quartr crawler",
+    "querit-searchbot",
+    "queritbot",
+    "recraft-image-dataset",
+    "riverbot",
+    "salamandravlm",
+    "sbintuitionsbot",
+    "scrybot",
+    "serpapidensitybench",
+    "sofyabot",
+    "speridlabsresearchcrawler",
+    "spider",
+    "talarionfrontiercrawler",
+    "terra cotta",
+    "terracotta"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "googleother"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/.well-known/privacy-sandbox-attestations.json"
+    ],
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

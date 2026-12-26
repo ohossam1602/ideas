@@ -1,0 +1,84 @@
+{
+ "time": 1798152836.3602462,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ],
+    [
+     "disallow",
+     "/api/"
+    ],
+    [
+     "allow",
+     "/api/comments?path="
+    ],
+    [
+     "allow",
+     "/api/community/avatars/avatar_"
+    ],
+    [
+     "allow",
+     "/api/community/avatars/comment_"
+    ],
+    [
+     "allow",
+     "/api/community/avatars/review_"
+    ],
+    [
+     "allow",
+     "/api/community/covers/cover_"
+    ],
+    [
+     "allow",
+     "/api/community/quizzes/images/qm_"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "gptbot",
+    "claudebot",
+    "google-extended",
+    "applebot-extended",
+    "ccbot",
+    "bytespider",
+    "amazonbot",
+    "meta-externalagent"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "httrack",
+    "webcopier",
+    "sitesnagger",
+    "webstripper",
+    "webzip",
+    "teleport",
+    "teleportpro",
+    "webreaper"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

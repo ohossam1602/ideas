@@ -1,0 +1,114 @@
+{
+ "time": 1798152649.550716,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/user.php"
+    ],
+    [
+     "disallow",
+     "/admin.php"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "mj12bot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "semrushbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "semrushbot-sa"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "ahrefsbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "googlebot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/?s=*"
+    ],
+    [
+     "disallow",
+     "*?s="
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "bingbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/?s=*"
+    ],
+    [
+     "disallow",
+     "*?s="
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "gptbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

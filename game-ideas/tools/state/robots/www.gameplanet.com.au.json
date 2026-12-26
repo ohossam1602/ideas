@@ -1,0 +1,34 @@
+{
+ "time": 1798155645.20079,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/cpx.php"
+    ],
+    [
+     "disallow",
+     "/medios1.php"
+    ],
+    [
+     "disallow",
+     "/toolbar.php"
+    ],
+    [
+     "disallow",
+     "/check_image.php"
+    ],
+    [
+     "disallow",
+     "/check_popunder.php"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

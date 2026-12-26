@@ -1,0 +1,250 @@
+{
+ "time": 1798154749.3944862,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/*.psd$"
+    ],
+    [
+     "disallow",
+     "/admin/"
+    ],
+    [
+     "disallow",
+     "*/admin/"
+    ],
+    [
+     "disallow",
+     "/se/"
+    ],
+    [
+     "disallow",
+     "/m/load_videos*"
+    ],
+    [
+     "disallow",
+     "/m/load_articles*"
+    ],
+    [
+     "disallow",
+     "/_views/"
+    ],
+    [
+     "disallow",
+     "/apiproxy/"
+    ],
+    [
+     "disallow",
+     "*/empty/"
+    ],
+    [
+     "disallow",
+     "/forum/search/"
+    ],
+    [
+     "disallow",
+     "/debug/"
+    ],
+    [
+     "disallow",
+     "/sugarfif.html"
+    ],
+    [
+     "disallow",
+     "/u/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "msnbot",
+    "bingbot",
+    "yandex",
+    "ahrefsbot"
+   ],
+   "rules": [],
+   "delay": 1.0
+  },
+  {
+   "ua": [
+    "ai2bot-dolma",
+    "amazonbot",
+    "anthropic-ai",
+    "applebot-extended",
+    "bytespider",
+    "ccbot",
+    "chatgpt-user",
+    "claude-web",
+    "claudebot",
+    "cohere-ai",
+    "diffbot",
+    "duckassistbot",
+    "facebookbot",
+    "gptbot",
+    "meta-externalagent",
+    "meta-externalfetcher",
+    "oai-searchbot",
+    "omgili",
+    "perplexity-user",
+    "perplexitybot",
+    "timpibot",
+    "youbot",
+    "addsearchbot",
+    "ai2bot",
+    "applebot",
+    "bigsur.ai",
+    "chatglm-spider",
+    "claude-searchbot",
+    "claude-user",
+    "claudebot",
+    "cohere-training-data-crawler",
+    "cotoyogi",
+    "datenbank crawler",
+    "deepseekbot",
+    "devin",
+    "iask",
+    "icc-crawler",
+    "imagesiftbot",
+    "kangaroo bot",
+    "kunato",
+    "linerbot",
+    "mistral.ai",
+    "mistralai-user",
+    "netestate imprint crawler",
+    "novaact",
+    "pangubot",
+    "petalbot",
+    "qualifiedbot",
+    "seekrbot",
+    "velen crawler",
+    "webzio-extended",
+    "wrtn",
+    "zanistabot",
+    "ai2bot-deepresearcheval",
+    "velenpublicwebcrawler",
+    "meta-webindexer",
+    "anchor browser",
+    "atlassian-bot",
+    "awariosmartbot",
+    "big sur ai",
+    "echobot bot",
+    "factset_spyderbot",
+    "icc crawler",
+    "klaviyoaibot",
+    "liner bot",
+    "brandwatch",
+    "novellum ai crawl",
+    "semrushbotswa",
+    "semrushbot-ocob",
+    "shapbot",
+    "autorag",
+    "bravebot",
+    "direqt anomura",
+    "peopleinc-dcipher-scraper/1.1.0",
+    "amazonbuyforme",
+    "manus-user",
+    "twinagent",
+    "poggio-citations",
+    "tavilybot",
+    "imagespider",
+    "laion-huggingface-processor",
+    "lcc",
+    "sbintuitionsbot",
+    "spider",
+    "channel3bot",
+    "linkupbot",
+    "crawl4ai",
+    "iaskspider",
+    "opencode",
+    "trae",
+    "apifybot",
+    "apifywebsitecontentcrawler",
+    "brightbot",
+    "exabot",
+    "firecrawlagent",
+    "amzn-searchbot",
+    "azureai-searchbot",
+    "iaskbot",
+    "terracotta"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/samsung-galaxy-s25-series/78156/"
+    ],
+    [
+     "allow",
+     "/samsung-galaxy-s25-series/78156/feature/comment-les-jeux-assistes-par-ia-sur-le-galaxy-s25-se-traduisent-par-un-temps-de-jeu-prolonge-et-des"
+    ],
+    [
+     "allow",
+     "/tech/78155/"
+    ],
+    [
+     "allow",
+     "/tech/78155/feature/on-essaye-les-fonctionnalites-de-lappareil-photo-galaxy-ai-comme-le-mode-nuit-ledition-generative-et"
+    ],
+    [
+     "allow",
+     "/samsung/218207/"
+    ],
+    [
+     "allow",
+     "/samsung/218207/news/experimentando-con-las-funciones-de-la-camara-galaxy-ai-como-el-modo-nocturno-la-edicion-generativa"
+    ],
+    [
+     "allow",
+     "/samsung/218199/"
+    ],
+    [
+     "allow",
+     "/samsung/218199/news/asi-es-como-los-juegos-asistidos-por-ia-en-el-galaxy-s25-permiten-prolongar-el-tiempo-de-juego-y-opt"
+    ],
+    [
+     "allow",
+     "/samsung/219656/"
+    ],
+    [
+     "allow",
+     "/samsung/219656/news/explorando-la-ia-de-galaxy-y-como-samsung-esta-integrando-funciones-inteligentes-en-sus-telefonos"
+    ],
+    [
+     "allow",
+     "/samsung/219655/"
+    ],
+    [
+     "allow",
+     "/samsung/219655/news/como-la-inteligencia-artificial-integrada-del-samsung-galaxy-s25-ultra-mejora-estos-5-juegos"
+    ],
+    [
+     "allow",
+     "/samsung-galaxy-s25-series/79443/"
+    ],
+    [
+     "allow",
+     "/samsung-galaxy-s25-series/79443/feature/on-explore-galaxy-ai-et[…]samsung-integre-des-fonctions-intelligentes-dans-ses-telephones"
+    ],
+    [
+     "allow",
+     "/samsung-galaxy-s25-ultra/79444/"
+    ],
+    [
+     "allow",
+     "/samsung-galaxy-s25-ultra/79444/feature/comment-lia-integree-au-samsung-galaxy-s25-ameliore-ces-5-jeux"
+    ],
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

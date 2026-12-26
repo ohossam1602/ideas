@@ -1,0 +1,34 @@
+{
+ "time": 1798152302.0296547,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/submit-article/"
+    ],
+    [
+     "disallow",
+     "/usercp.php"
+    ],
+    [
+     "disallow",
+     "/admin.php"
+    ],
+    [
+     "disallow",
+     "/index.php?module=login"
+    ],
+    [
+     "disallow",
+     "/register/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

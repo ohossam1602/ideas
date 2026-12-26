@@ -1,0 +1,30 @@
+{
+ "time": 1798153295.6415017,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ],
+    [
+     "disallow",
+     "/panel/"
+    ],
+    [
+     "disallow",
+     "/_api/"
+    ],
+    [
+     "disallow",
+     "/dist/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

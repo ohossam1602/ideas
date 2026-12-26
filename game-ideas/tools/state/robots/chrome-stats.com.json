@@ -1,0 +1,150 @@
+{
+ "time": 1798154009.491851,
+ "groups": [
+  {
+   "ua": [
+    "claudebot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/api/"
+    ],
+    [
+     "disallow",
+     "/images/"
+    ],
+    [
+     "disallow",
+     "/assets/"
+    ],
+    [
+     "disallow",
+     "/icons/"
+    ],
+    [
+     "disallow",
+     "/res/"
+    ]
+   ],
+   "delay": 10.0
+  },
+  {
+   "ua": [
+    "ahrefsbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/api/"
+    ],
+    [
+     "disallow",
+     "/images/"
+    ],
+    [
+     "disallow",
+     "/assets/"
+    ],
+    [
+     "disallow",
+     "/icons/"
+    ],
+    [
+     "disallow",
+     "/res/"
+    ],
+    [
+     "disallow",
+     "/image-proxy/"
+    ]
+   ],
+   "delay": 10.0
+  },
+  {
+   "ua": [
+    "baiduspider"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/api/"
+    ],
+    [
+     "disallow",
+     "/images/"
+    ],
+    [
+     "disallow",
+     "/assets/"
+    ],
+    [
+     "disallow",
+     "/icons/"
+    ],
+    [
+     "disallow",
+     "/res/"
+    ]
+   ],
+   "delay": 10.0
+  },
+  {
+   "ua": [
+    "dataforseobot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/api/"
+    ],
+    [
+     "disallow",
+     "/images/"
+    ],
+    [
+     "disallow",
+     "/assets/"
+    ],
+    [
+     "disallow",
+     "/icons/"
+    ],
+    [
+     "disallow",
+     "/res/"
+    ]
+   ],
+   "delay": 10.0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/api/"
+    ],
+    [
+     "disallow",
+     "/images/"
+    ],
+    [
+     "disallow",
+     "/assets/"
+    ],
+    [
+     "disallow",
+     "/icons/"
+    ],
+    [
+     "disallow",
+     "/res/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

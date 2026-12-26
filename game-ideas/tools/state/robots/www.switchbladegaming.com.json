@@ -1,0 +1,18 @@
+{
+ "time": 1797894770.1748307,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": "robots.txt: ConnectTimeout at www.switchbladegaming.com"
+}

@@ -1,0 +1,34 @@
+{
+ "time": 1798153048.0437741,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/admin/"
+    ],
+    [
+     "disallow",
+     "/backend/"
+    ],
+    [
+     "disallow",
+     "/scripts/"
+    ],
+    [
+     "allow",
+     "/public/"
+    ],
+    [
+     "allow",
+     "/social-buttons/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

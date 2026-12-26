@@ -1,0 +1,149 @@
+{
+ "time": 1798156811.9814386,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ],
+    [
+     "disallow",
+     "/calls/"
+    ],
+    [
+     "disallow",
+     "/playwire/"
+    ],
+    [
+     "disallow",
+     "/mediavine/"
+    ],
+    [
+     "disallow",
+     "/avatar/"
+    ],
+    [
+     "disallow",
+     "/fonts/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "semrushbot",
+    "semrushbot-sa",
+    "semrushbot-si",
+    "siteauditbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "ahrefsbot",
+    "ahrefsbot-mobile",
+    "ahrefssiteaudit"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "sistrix",
+    "sistrix crawler"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "serankingbot",
+    "serpstatbot",
+    "spyfubot",
+    "seokicks-robot",
+    "blexbot",
+    "megaindex.ru",
+    "linkdexbot",
+    "linkpadbot",
+    "exabot",
+    "searchmetricsbot",
+    "cocolyzebot",
+    "rankactivelinkbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "mj12bot",
+    "rogerbot",
+    "dotbot",
+    "seoscanners",
+    "seolyzer",
+    "seobilitybot",
+    "swbbot",
+    "similarwebbot",
+    "sw-url-resolver",
+    "sw-crawler",
+    "swbot",
+    "dataforseobot",
+    "accoona-ai-agent",
+    "netcraftsurveyagent",
+    "ia_archiver",
+    "archive.org_bot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "scrapy",
+    "python-requests",
+    "curl",
+    "wget",
+    "java",
+    "go-http-client",
+    "httpclient",
+    "linkchecker"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

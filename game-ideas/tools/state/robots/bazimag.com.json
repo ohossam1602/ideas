@@ -1,0 +1,94 @@
+{
+ "time": 1798154741.5830493,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/*.js*"
+    ],
+    [
+     "allow",
+     "/*.css*"
+    ],
+    [
+     "allow",
+     "/*.png*"
+    ],
+    [
+     "allow",
+     "/*.jpg*"
+    ],
+    [
+     "allow",
+     "/*.gif*"
+    ],
+    [
+     "disallow",
+     "/administrator/"
+    ],
+    [
+     "disallow",
+     "/bin/"
+    ],
+    [
+     "disallow",
+     "/cache/"
+    ],
+    [
+     "disallow",
+     "/cli/"
+    ],
+    [
+     "disallow",
+     "/includes/"
+    ],
+    [
+     "disallow",
+     "/installation/"
+    ],
+    [
+     "disallow",
+     "/language/"
+    ],
+    [
+     "disallow",
+     "/layouts/"
+    ],
+    [
+     "disallow",
+     "/libraries/"
+    ],
+    [
+     "disallow",
+     "/logs/"
+    ],
+    [
+     "disallow",
+     "/index.php?start="
+    ],
+    [
+     "disallow",
+     "/*?start="
+    ],
+    [
+     "disallow",
+     "/*limit=*"
+    ],
+    [
+     "allow",
+     "/templates/system/css/system.css"
+    ],
+    [
+     "disallow",
+     "/tmp/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

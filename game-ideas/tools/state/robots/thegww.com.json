@@ -1,0 +1,41 @@
+{
+ "time": 1798154734.0801969,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "ahrefsbot"
+   ],
+   "rules": [],
+   "delay": 10.0
+  },
+  {
+   "ua": [
+    "semrushbot"
+   ],
+   "rules": [],
+   "delay": 10.0
+  },
+  {
+   "ua": [
+    "barkrowler"
+   ],
+   "rules": [],
+   "delay": 10.0
+  },
+  {
+   "ua": [
+    "dotbot"
+   ],
+   "rules": [],
+   "delay": 10.0
+  }
+ ],
+ "note": ""
+}

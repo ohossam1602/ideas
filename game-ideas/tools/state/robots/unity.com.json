@@ -1,0 +1,74 @@
+{
+ "time": 1798153454.1845617,
+ "groups": [
+  {
+   "ua": [
+    "bytespider"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "baiduspider"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "sosospider"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "sogou spider"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/blog/rss"
+    ],
+    [
+     "disallow",
+     "/blog/rss/"
+    ],
+    [
+     "disallow",
+     "/blog/rss/*"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

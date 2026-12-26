@@ -1,0 +1,22 @@
+{
+ "time": 1798152163.5910976,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/nbcbattery/"
+    ],
+    [
+     "disallow",
+     "/cdn-cgi/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

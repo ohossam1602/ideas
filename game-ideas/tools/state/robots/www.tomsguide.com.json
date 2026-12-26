@@ -1,0 +1,167 @@
+{
+ "time": 1798152020.6051583,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "*/deals/compare"
+    ],
+    [
+     "disallow",
+     "*/html/"
+    ],
+    [
+     "disallow",
+     "*/p/*/embed/captioned"
+    ],
+    [
+     "disallow",
+     "*/outlink*"
+    ],
+    [
+     "disallow",
+     "*.freyr.*"
+    ],
+    [
+     "disallow",
+     "*/comments/*"
+    ],
+    [
+     "disallow",
+     "*/.events-handler*"
+    ],
+    [
+     "disallow",
+     "*CoreWebVitalsThresholdEvent*"
+    ],
+    [
+     "disallow",
+     "*/partials/*"
+    ],
+    [
+     "disallow",
+     "*/future.adtech.freyr.v1.PageViewEvent"
+    ],
+    [
+     "disallow",
+     "*searchTerm=*"
+    ],
+    [
+     "disallow",
+     "*sortBy=*"
+    ],
+    [
+     "disallow",
+     "*productBrand=*"
+    ],
+    [
+     "disallow",
+     "*%7B*%7D*"
+    ],
+    [
+     "disallow",
+     "*seenMatchId=*"
+    ],
+    [
+     "disallow",
+     "*q=*"
+    ],
+    [
+     "disallow",
+     "/infinite-scroll-article/*"
+    ],
+    [
+     "disallow",
+     "/infinite-scroll-review/*"
+    ],
+    [
+     "disallow",
+     "/infinite-scroll-recipe/*"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "amazonadbot"
+   ],
+   "rules": [],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "bytespider",
+    "mistralai",
+    "cohere",
+    "ai2bot",
+    "youbot",
+    "omgili",
+    "diffbot",
+    "kangaroo",
+    "img2dataset",
+    "amazonbot",
+    "amazon-qbusiness",
+    "meta-externalagent",
+    "meta-webindexer",
+    "applebot",
+    "applebot-extended"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/r/"
+    ],
+    [
+     "disallow",
+     "/?*"
+    ],
+    [
+     "disallow",
+     "/us/s/"
+    ],
+    [
+     "disallow",
+     "*/primary-style"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "applebot",
+    "applebot-extended"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

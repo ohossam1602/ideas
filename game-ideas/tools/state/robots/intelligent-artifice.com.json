@@ -1,0 +1,18 @@
+{
+ "time": 1797898438.5620992,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": "robots.txt: ConnectTimeout at www.intelligent-artifice.com"
+}

@@ -1,0 +1,62 @@
+{
+ "time": 1798152105.1096144,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/feeds/*"
+    ],
+    [
+     "disallow",
+     "/system/"
+    ],
+    [
+     "disallow",
+     "/rss/articles/specialcat/"
+    ],
+    [
+     "disallow",
+     "/addineyeV2l"
+    ],
+    [
+     "disallow",
+     "/eyeblaster"
+    ],
+    [
+     "disallow",
+     "/doubleclick"
+    ],
+    [
+     "disallow",
+     "/ads/sponsored"
+    ],
+    [
+     "disallow",
+     "/comment/*"
+    ],
+    [
+     "disallow",
+     "/search?q=*"
+    ],
+    [
+     "disallow",
+     "/search/site*"
+    ],
+    [
+     "disallow",
+     "/tool/logout*"
+    ],
+    [
+     "disallow",
+     "/corporate/newsletter/signup?*"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

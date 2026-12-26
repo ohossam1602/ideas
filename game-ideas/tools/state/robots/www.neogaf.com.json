@@ -1,0 +1,73 @@
+{
+ "time": 1798152561.974533,
+ "groups": [
+  {
+   "ua": [
+    "mediapartners-google"
+   ],
+   "rules": [],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/misc/"
+    ],
+    [
+     "disallow",
+     "/members/"
+    ],
+    [
+     "disallow",
+     "/login/"
+    ],
+    [
+     "disallow",
+     "/register/"
+    ],
+    [
+     "disallow",
+     "/lost-password/"
+    ],
+    [
+     "disallow",
+     "/account/"
+    ],
+    [
+     "disallow",
+     "/conversations/"
+    ],
+    [
+     "disallow",
+     "/search/"
+    ],
+    [
+     "disallow",
+     "/whats-new/"
+    ],
+    [
+     "disallow",
+     "/online/"
+    ],
+    [
+     "disallow",
+     "/find-threads/"
+    ],
+    [
+     "disallow",
+     "/goto/"
+    ],
+    [
+     "disallow",
+     "/help/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

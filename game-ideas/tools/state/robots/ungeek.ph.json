@@ -1,0 +1,25 @@
+{
+ "time": 1798153261.7071977,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/wp-content/uploads/wpo/wpo-plugins-tables-list.json"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

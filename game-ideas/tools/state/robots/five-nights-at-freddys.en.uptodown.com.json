@@ -1,0 +1,66 @@
+{
+ "time": 1798153849.057115,
+ "groups": [
+  {
+   "ua": [
+    "adagiobot"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/ads.txt"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "*/apps$"
+    ],
+    [
+     "disallow",
+     "/dwn/*"
+    ],
+    [
+     "disallow",
+     "/script/$"
+    ],
+    [
+     "disallow",
+     "/*SSM_INTERSTITIAL"
+    ],
+    [
+     "disallow",
+     "/dw*"
+    ],
+    [
+     "disallow",
+     "*/search?query=*"
+    ],
+    [
+     "disallow",
+     "*/buscar?query=*"
+    ],
+    [
+     "allow",
+     "/windows/apps$"
+    ],
+    [
+     "allow",
+     "/android/apps$"
+    ],
+    [
+     "allow",
+     "/mac/apps$"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

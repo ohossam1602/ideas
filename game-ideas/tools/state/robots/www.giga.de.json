@@ -1,0 +1,144 @@
+{
+ "time": 1798151841.624333,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/wp-login.php"
+    ],
+    [
+     "disallow",
+     "/wp-admin/"
+    ],
+    [
+     "disallow",
+     "/api/"
+    ],
+    [
+     "disallow",
+     "/wp-cron.php"
+    ],
+    [
+     "disallow",
+     "/:preview/*"
+    ],
+    [
+     "disallow",
+     "/app-xwkizxr-*"
+    ],
+    [
+     "disallow",
+     "*/false$"
+    ],
+    [
+     "disallow",
+     "/oembed/"
+    ],
+    [
+     "disallow",
+     "/structure/"
+    ],
+    [
+     "disallow",
+     "/gtm.js"
+    ],
+    [
+     "disallow",
+     "/metatag/"
+    ],
+    [
+     "disallow",
+     "/quiz-enricher/*"
+    ],
+    [
+     "disallow",
+     "/quiz-suggestions/*"
+    ],
+    [
+     "disallow",
+     "/watch/*"
+    ],
+    [
+     "disallow",
+     "/se/*"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "amazonadbot"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/se/*"
+    ],
+    [
+     "allow",
+     "/watch/*"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "gptbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "perplexitybot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "claudebot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "peer39_crawler",
+    "applebot-extended",
+    "bytespider",
+    "ccbot",
+    "google-extended",
+    "meta-externalagent",
+    "meta-externalagent"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

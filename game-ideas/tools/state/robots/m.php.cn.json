@@ -1,0 +1,78 @@
+{
+ "time": 1798153217.6772618,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/tpl/*.php"
+    ],
+    [
+     "disallow",
+     "/video_url.html"
+    ],
+    [
+     "disallow",
+     "/bsearch/"
+    ],
+    [
+     "disallow",
+     "/search?"
+    ],
+    [
+     "disallow",
+     "/search/"
+    ],
+    [
+     "allow",
+     "/*?p=*"
+    ],
+    [
+     "disallow",
+     "/*?*"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "ahrefsbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "semrushbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "thinkbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

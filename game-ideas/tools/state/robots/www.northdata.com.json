@@ -1,0 +1,36 @@
+{
+ "time": 1798157858.298069,
+ "groups": [
+  {
+   "ua": [
+    "linguee",
+    "slurp",
+    "ia_archiver",
+    "amazonbot",
+    "applebot-extended",
+    "bytespider",
+    "ccbot",
+    "diffbot",
+    "facebookbot",
+    "friendlycrawler",
+    "imagesiftbot",
+    "img2dataset",
+    "meta-externalagent",
+    "omgili",
+    "omgilibot",
+    "scrapy",
+    "timpibot",
+    "velenpublicwebcrawler",
+    "youbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

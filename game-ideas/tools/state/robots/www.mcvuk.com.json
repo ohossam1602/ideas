@@ -1,0 +1,66 @@
+{
+ "time": 1798152315.157686,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/calendar/action~posterboard/"
+    ],
+    [
+     "disallow",
+     "/calendar/action~agenda/"
+    ],
+    [
+     "disallow",
+     "/calendar/action~oneday/"
+    ],
+    [
+     "disallow",
+     "/calendar/action~month/"
+    ],
+    [
+     "disallow",
+     "/calendar/action~week/"
+    ],
+    [
+     "disallow",
+     "/calendar/action~stream/"
+    ],
+    [
+     "disallow",
+     "/calendar/action~undefined/"
+    ],
+    [
+     "disallow",
+     "/calendar/action~http:/"
+    ],
+    [
+     "disallow",
+     "/calendar/action~default/"
+    ],
+    [
+     "disallow",
+     "/calendar/action~poster/"
+    ],
+    [
+     "disallow",
+     "/calendar/action~*/"
+    ],
+    [
+     "disallow",
+     "/*controller=ai1ec_exporter_controller*"
+    ],
+    [
+     "disallow",
+     "/*/action~*/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

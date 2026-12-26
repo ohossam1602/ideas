@@ -1,0 +1,147 @@
+{
+ "time": 1798151718.348448,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/wp-admin/"
+    ],
+    [
+     "allow",
+     "/wp-admin/admin-ajax.php"
+    ],
+    [
+     "disallow",
+     "/*?*"
+    ],
+    [
+     "disallow",
+     "/wp-json/esrb/v1/"
+    ]
+   ],
+   "delay": 20.0
+  },
+  {
+   "ua": [
+    "chatgpt-user",
+    "oai-searchbot",
+    "claude-user",
+    "claude-searchbot",
+    "perplexitybot",
+    "perplexity-user"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/wp-json/esrb/v1/"
+    ],
+    [
+     "disallow",
+     "/wp-admin/"
+    ],
+    [
+     "allow",
+     "/wp-admin/admin-ajax.php"
+    ],
+    [
+     "disallow",
+     "/*?*"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "gptbot",
+    "claudebot",
+    "anthropic-ai",
+    "google-extended",
+    "ccbot",
+    "amazonbot",
+    "applebot-extended",
+    "meta-externalagent",
+    "bytespider"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/ratings/$"
+    ],
+    [
+     "allow",
+     "/ratings/principles-guidelines/"
+    ],
+    [
+     "allow",
+     "/ratings/retail-council/"
+    ],
+    [
+     "allow",
+     "/ratings/ratings-process/"
+    ],
+    [
+     "allow",
+     "/ratings/where-to-find-ratings/"
+    ],
+    [
+     "disallow",
+     "/ratings/"
+    ],
+    [
+     "disallow",
+     "/wp-admin/"
+    ],
+    [
+     "disallow",
+     "/*?*"
+    ],
+    [
+     "disallow",
+     "/wp-json/esrb/v1/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "ahrefsbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "semrushbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "blexbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

@@ -1,0 +1,185 @@
+{
+ "time": 1798152226.1211462,
+ "groups": [
+  {
+   "ua": [
+    "googlebot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/info/"
+    ],
+    [
+     "disallow",
+     "/search/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "mediapartners-google"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/info/"
+    ],
+    [
+     "disallow",
+     "/search/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "yahoo! slurp"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/$"
+    ],
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "bingbot"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/$"
+    ],
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "yandex"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/$"
+    ],
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "baiduspider"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "sogou"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "ia_archiver"
+   ],
+   "rules": [],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "ips-agent"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/parking.php4"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "blexbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "pandalytics"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/info/"
+    ],
+    [
+     "disallow",
+     "/search/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "ioncrawl"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/info/"
+    ],
+    [
+     "disallow",
+     "/search/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

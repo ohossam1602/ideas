@@ -1,0 +1,249 @@
+{
+ "time": 1798151781.94166,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/wp-admin/"
+    ],
+    [
+     "disallow",
+     "/widgets/"
+    ],
+    [
+     "disallow",
+     "/constellationwidget/"
+    ],
+    [
+     "disallow",
+     "/mediaapi/"
+    ],
+    [
+     "disallow",
+     "/wp_cron.php"
+    ],
+    [
+     "disallow",
+     "/xmlrpc.php"
+    ],
+    [
+     "disallow",
+     "/.well-known/amphtml/apikey.pub"
+    ],
+    [
+     "disallow",
+     "/search/*"
+    ],
+    [
+     "disallow",
+     "/tag/*"
+    ],
+    [
+     "disallow",
+     "/user/*"
+    ],
+    [
+     "disallow",
+     "/profile/*"
+    ],
+    [
+     "disallow",
+     "/taxonomy/*"
+    ],
+    [
+     "disallow",
+     "/filter/*"
+    ],
+    [
+     "disallow",
+     "/custom-home"
+    ],
+    [
+     "disallow",
+     "/wp-json/*"
+    ],
+    [
+     "disallow",
+     "/profiles/*"
+    ],
+    [
+     "disallow",
+     "/*?*live-news"
+    ],
+    [
+     "disallow",
+     "/ext/*"
+    ],
+    [
+     "disallow",
+     "/wp-content/uploads/"
+    ],
+    [
+     "disallow",
+     "/wp-admin/admin-ajax.php"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "adstxt/1.0"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/ads.txt"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "ahrefsbot",
+    "semrushbot",
+    "dotbot",
+    "mauibot",
+    "mj12bot",
+    "ias_crawler",
+    "weborama-fetcher"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "amzn-searchbot",
+    "apifybot",
+    "apifywebsitecontentcrawler",
+    "azureai-searchbot",
+    "brightbot",
+    "chatgpt-user",
+    "exabot",
+    "firecrawlagent",
+    "gptbot",
+    "iaskbot",
+    "oai-searchbot",
+    "opencode",
+    "terracotta",
+    "trae",
+    "\"008\"",
+    "addsearchbot",
+    "ai2bot",
+    "ai2bot-deepresearcheval",
+    "ai2bot-dolma",
+    "amazonbot",
+    "amazonbuyforme",
+    "anchor browser",
+    "anthropic-ai",
+    "applebot",
+    "applebot-extended",
+    "atlassian-bot",
+    "autorag",
+    "awariosmartbot",
+    "big sur ai",
+    "bigsur.ai",
+    "brandwatch",
+    "bravebot",
+    "bytespider",
+    "ccbot",
+    "channel3bot",
+    "chatglm-spider",
+    "claude-searchbot",
+    "claude-user",
+    "claude-web",
+    "claudebot",
+    "cohere-ai",
+    "cohere-training-data-crawler",
+    "cotoyogi",
+    "crawl4ai",
+    "datenbank crawler",
+    "ddm*",
+    "ddm-dcipher*",
+    "ddm-dcipher/1.0.7",
+    "deepseekbot",
+    "devin",
+    "diffbot",
+    "direqt anomura",
+    "duckassistbot",
+    "echobot bot",
+    "facebookbot",
+    "factset_spyderbot",
+    "httrack",
+    "iask",
+    "iaskspider",
+    "icc crawler",
+    "icc-crawler",
+    "imagesiftbot",
+    "imagespider",
+    "kangaroo bot",
+    "klaviyoaibot",
+    "kunato",
+    "laion-huggingface-processor",
+    "lcc",
+    "liner bot",
+    "linerbot",
+    "linkupbot",
+    "manus-user",
+    "meta-externalagent",
+    "meta-externalfetcher",
+    "meta-webindexer",
+    "mistral.ai",
+    "mistralai-user",
+    "netestate imprint crawler",
+    "novaact",
+    "novellum ai crawl",
+    "nutch",
+    "offline explorer",
+    "omgili",
+    "pangubot",
+    "peopleinc-dcipher-scraper/1.1.0",
+    "perplexity-user",
+    "perplexitybot",
+    "petalbot",
+    "poggio-citations",
+    "qualifiedbot",
+    "sbintuitionsbot",
+    "scrapy",
+    "seekrbot",
+    "semrushbot-ocob",
+    "semrushbotswa",
+    "shapbot",
+    "spider",
+    "tavilybot",
+    "timpibot",
+    "twinagent",
+    "velen crawler",
+    "velenpublicwebcrawler",
+    "webzio-extended",
+    "wrtn",
+    "youbot",
+    "zanistabot"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/best-pc-games$"
+    ],
+    [
+     "allow",
+     "/best-strategy-games$"
+    ],
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

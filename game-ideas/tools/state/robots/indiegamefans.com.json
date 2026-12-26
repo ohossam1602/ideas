@@ -1,0 +1,42 @@
+{
+ "time": 1798152929.5975778,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/wp-admin/"
+    ],
+    [
+     "allow",
+     "/wp-admin/admin-ajax.php"
+    ],
+    [
+     "allow",
+     "/wp-content/uploads/*"
+    ],
+    [
+     "allow",
+     "/wp-includes/js/*"
+    ],
+    [
+     "disallow",
+     "/author/"
+    ],
+    [
+     "disallow",
+     "/wp-content/plugins/*"
+    ],
+    [
+     "disallow",
+     "/elementskit-content/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

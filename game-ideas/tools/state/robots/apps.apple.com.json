@@ -1,0 +1,34 @@
+{
+ "time": 1798151501.2986717,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/WebObjects/*"
+    ],
+    [
+     "disallow",
+     "/api/*"
+    ],
+    [
+     "disallow",
+     "/includes/*"
+    ],
+    [
+     "disallow",
+     "/v1/*"
+    ],
+    [
+     "disallow",
+     "*/search?*"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

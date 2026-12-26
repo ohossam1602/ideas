@@ -1,0 +1,172 @@
+{
+ "time": 1798152491.9265838,
+ "groups": [
+  {
+   "ua": [
+    "ai2bot",
+    "chatglm",
+    "chatglm-spider",
+    "cohere-training-data-crawler",
+    "diffbot",
+    "omigilibot",
+    "petalbot",
+    "youbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "applebot-extended",
+    "bytespider",
+    "ccbot",
+    "chatgpt-user",
+    "claudebot",
+    "claude-searchbot",
+    "claude-user",
+    "gptbot",
+    "meta-externalagent",
+    "oai-searchbot",
+    "perplexity-user",
+    "perplexitybot"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ],
+    [
+     "disallow",
+     "/xenforo/"
+    ],
+    [
+     "disallow",
+     "/gs_cb/index.cfm?event=comment"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "larbin",
+    "strucr",
+    "psbot",
+    "python-urllib",
+    "lwp-trivial/1.34",
+    "lwp-trivial",
+    "lwp-request",
+    "magpierss",
+    "custo",
+    "ichiro",
+    "sensis web crawler",
+    "irlbot",
+    "exabot",
+    "cfnetwork",
+    "tencenttraveler",
+    "yandex",
+    "ahrefsbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/admin/"
+    ],
+    [
+     "disallow",
+     "/sfmxutils/"
+    ],
+    [
+     "disallow",
+     "/lucee/"
+    ],
+    [
+     "disallow",
+     "/cgi-bin/"
+    ],
+    [
+     "disallow",
+     "/preisvergleich/suche/?search*"
+    ],
+    [
+     "disallow",
+     "/community/*"
+    ],
+    [
+     "allow",
+     "/community/leser-rezensionen/*"
+    ],
+    [
+     "disallow",
+     "/*_comments.html"
+    ],
+    [
+     "disallow",
+     "/_misc/polls/"
+    ],
+    [
+     "disallow",
+     "/index.cfm*webcode=*"
+    ],
+    [
+     "disallow",
+     "/_misc/videos/portal/teaserScreen.cfm*"
+    ],
+    [
+     "disallow",
+     "/lookuplink/"
+    ],
+    [
+     "disallow",
+     "/gs_cb/index.cfm*"
+    ],
+    [
+     "allow",
+     "/gs_cb/index.cfm?event=comment*"
+    ],
+    [
+     "allow",
+     "/gs_cb/index.cfm?event=article*"
+    ],
+    [
+     "disallow",
+     "/gp_cb/index.cfm*"
+    ],
+    [
+     "disallow",
+     "/xenforo/search/*"
+    ],
+    [
+     "disallow",
+     "/xenforo/members/*"
+    ],
+    [
+     "disallow",
+     "/xenforo/find-new/*"
+    ],
+    [
+     "disallow",
+     "/xenforo/posts/*/report"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

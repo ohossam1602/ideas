@@ -1,0 +1,601 @@
+{
+ "time": 1798152689.1820512,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "amazonbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "applebot-extended"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "bytespider"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "ccbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "claudebot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "diffbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "google-extended"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "gptbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "omgili"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "anthropic-ai"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "claude-web"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "cohere-ai"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "mistralai-training"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "meta-externalagent"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "googleother"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "baiduspider"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "petalbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "awariosmartbot",
+    "awariorssbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "google-cloudvertexbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "qualifiedbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "cotoyogi"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "icc-crawler"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "atlassian-bot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "fishbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "borderxbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "navubot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "semrushbot-swa"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "wardbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "magpie-crawler"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "kimibot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "citibotsitecrawler"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/forum/admin/"
+    ],
+    [
+     "disallow",
+     "/forum/profile/"
+    ],
+    [
+     "disallow",
+     "/forum/search/"
+    ],
+    [
+     "disallow",
+     "/forum/messenger/"
+    ],
+    [
+     "disallow",
+     "/forum/followed/"
+    ],
+    [
+     "disallow",
+     "/forum/settings/"
+    ],
+    [
+     "disallow",
+     "/forum/notifications/"
+    ],
+    [
+     "disallow",
+     "/forum/ignore/"
+    ],
+    [
+     "disallow",
+     "/forum/logout/"
+    ],
+    [
+     "disallow",
+     "/forum/login/"
+    ],
+    [
+     "disallow",
+     "/forum/modcp/"
+    ],
+    [
+     "disallow",
+     "/forum/tags/"
+    ],
+    [
+     "disallow",
+     "/forum/applications/"
+    ],
+    [
+     "disallow",
+     "/forum/online/"
+    ],
+    [
+     "disallow",
+     "/news/report/"
+    ],
+    [
+     "disallow",
+     "/news/main/"
+    ],
+    [
+     "disallow",
+     "/ads/"
+    ],
+    [
+     "disallow",
+     "/rss/"
+    ],
+    [
+     "disallow",
+     "/admin/"
+    ],
+    [
+     "disallow",
+     "/forum/?app=core&module=search"
+    ],
+    [
+     "disallow",
+     "/search/"
+    ],
+    [
+     "disallow",
+     "/comments/quote/"
+    ],
+    [
+     "disallow",
+     "/comments/like/"
+    ],
+    [
+     "disallow",
+     "/comments/reply/"
+    ],
+    [
+     "disallow",
+     "/forum/startTopic/"
+    ],
+    [
+     "disallow",
+     "/forum/*?do=add"
+    ],
+    [
+     "disallow",
+     "/forum/*?do=submit"
+    ],
+    [
+     "disallow",
+     "/forum/discover/unread/"
+    ],
+    [
+     "disallow",
+     "/forum/markallread/"
+    ],
+    [
+     "disallow",
+     "/forum/staff/"
+    ],
+    [
+     "disallow",
+     "/forum/online/"
+    ],
+    [
+     "disallow",
+     "/forum/discover/"
+    ],
+    [
+     "disallow",
+     "/forum/leaderboard/"
+    ],
+    [
+     "disallow",
+     "/forum/search/"
+    ],
+    [
+     "disallow",
+     "/forum/*?advancedSearchForm="
+    ],
+    [
+     "disallow",
+     "/forum/register/"
+    ],
+    [
+     "disallow",
+     "/forum/lostpassword/"
+    ],
+    [
+     "disallow",
+     "/forum/login/"
+    ],
+    [
+     "disallow",
+     "/forum/*?sortby="
+    ],
+    [
+     "disallow",
+     "/forum/*?filter="
+    ],
+    [
+     "disallow",
+     "/forum/*?tab=comments"
+    ],
+    [
+     "disallow",
+     "/forum/*?do=email"
+    ],
+    [
+     "disallow",
+     "/forum/*?do=findComment"
+    ],
+    [
+     "disallow",
+     "/forum/*?do=getLastComment"
+    ],
+    [
+     "disallow",
+     "/forum/*?do=getNewComment"
+    ],
+    [
+     "disallow",
+     "/forum/*?do=markRead"
+    ],
+    [
+     "disallow",
+     "/forum/profile/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "slurp"
+   ],
+   "rules": [],
+   "delay": 1.0
+  },
+  {
+   "ua": [
+    "ahrefsbot"
+   ],
+   "rules": [],
+   "delay": 1.0
+  }
+ ],
+ "note": ""
+}

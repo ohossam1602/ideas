@@ -1,0 +1,60 @@
+{
+ "time": 1798152418.3265707,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ],
+    [
+     "disallow",
+     "/_admin"
+    ],
+    [
+     "disallow",
+     "/_admin/"
+    ],
+    [
+     "disallow",
+     "/api/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "ahrefsbot",
+    "ahrefssiteaudit",
+    "semrushbot",
+    "siteauditbot",
+    "mj12bot",
+    "dotbot",
+    "blexbot",
+    "dataforseobot",
+    "serpstatbot",
+    "barkrowler",
+    "petalbot",
+    "aspiegelbot",
+    "amazonbot",
+    "bytespider",
+    "keenablebot",
+    "desearchbot",
+    "reflectionbot",
+    "imagesiftbot",
+    "timpibot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

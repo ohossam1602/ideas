@@ -1,0 +1,458 @@
+{
+ "time": 1798153921.8405483,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/classic/contact/concerts.htm"
+    ],
+    [
+     "disallow",
+     "/classic/contact/default.htm"
+    ],
+    [
+     "disallow",
+     "/classic/contact/eventsdiary.htm"
+    ],
+    [
+     "disallow",
+     "/classic/contact/formerror.htm"
+    ],
+    [
+     "disallow",
+     "/classic/contact/formthanks.htm"
+    ],
+    [
+     "disallow",
+     "/classic/contact/general.htm"
+    ],
+    [
+     "disallow",
+     "/classic/contact/limelight.htm"
+    ],
+    [
+     "disallow",
+     "/classic/contact/mailinglist.htm"
+    ],
+    [
+     "disallow",
+     "/classic/contact/music.htm"
+    ],
+    [
+     "disallow",
+     "/classic/contact/presenter.htm"
+    ],
+    [
+     "disallow",
+     "/classic/contact/website.htm"
+    ],
+    [
+     "disallow",
+     "/classic/contact/word.htm"
+    ],
+    [
+     "disallow",
+     "/xmlcontent/"
+    ],
+    [
+     "disallow",
+     "/classicfm/"
+    ],
+    [
+     "disallow",
+     "/iview/"
+    ],
+    [
+     "disallow",
+     "/site-archive/"
+    ],
+    [
+     "disallow",
+     "/corp/"
+    ],
+    [
+     "disallow",
+     "/contact/"
+    ],
+    [
+     "disallow",
+     "/homepage/2013/"
+    ],
+    [
+     "disallow",
+     "/beta/"
+    ],
+    [
+     "disallow",
+     "/abc4000/"
+    ],
+    [
+     "disallow",
+     "/res/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "googlebot"
+   ],
+   "rules": [],
+   "delay": 5.0
+  },
+  {
+   "ua": [
+    "googlebot-image"
+   ],
+   "rules": [],
+   "delay": 5.0
+  },
+  {
+   "ua": [
+    "bingbot"
+   ],
+   "rules": [],
+   "delay": 5.0
+  },
+  {
+   "ua": [
+    "slurp"
+   ],
+   "rules": [],
+   "delay": 5.0
+  },
+  {
+   "ua": [
+    "flipboardproxy"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/news/image/"
+    ]
+   ],
+   "delay": 2.0
+  },
+  {
+   "ua": [
+    "isec_bot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "turnitinbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "icc-crawler"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "trendkite-akashic-crawler"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "tineye-bot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "r6_commentreader"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "blexbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "nutch"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "chatgpt-user"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "claudebot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "claude-web"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "timpibot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "omgili"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "cohere-ai"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "anthropic-ai"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "bytespider"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "ccbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "diffbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "meta-externalagent"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "google-extended"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "gptbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "perplexitybot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "omgilibot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "webzio-extended"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "youbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/gives*?query=*"
+    ],
+    [
+     "disallow",
+     "/gives*&query=*"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

@@ -1,0 +1,277 @@
+{
+ "time": 1798152296.3013613,
+ "groups": [
+  {
+   "ua": [
+    "blexbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "twitterbot"
+   ],
+   "rules": [],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "gptbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "claudebot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "anthropic-ai"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "claude-web"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "ccbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "bytespider"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "amazonbot"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/feed/alexa"
+    ],
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "meta-externalagent"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "cohere-ai"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "cohere-training-data-crawler"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "ai2bot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "ai2bot-dolma"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "applebot-extended"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "google-extended"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/action/"
+    ],
+    [
+     "disallow",
+     "/publish"
+    ],
+    [
+     "disallow",
+     "/sign-in"
+    ],
+    [
+     "disallow",
+     "/channel-frame"
+    ],
+    [
+     "disallow",
+     "/session-attribution-frame"
+    ],
+    [
+     "disallow",
+     "/visited-surface-frame"
+    ],
+    [
+     "disallow",
+     "/feed/private"
+    ],
+    [
+     "disallow",
+     "/feed/podcast/*/private/*.rss"
+    ],
+    [
+     "disallow",
+     "/subscribe"
+    ],
+    [
+     "disallow",
+     "/lovestack/*"
+    ],
+    [
+     "disallow",
+     "/p/*/comment/*"
+    ],
+    [
+     "disallow",
+     "/inbox/post/*"
+    ],
+    [
+     "disallow",
+     "/notes/post/*"
+    ],
+    [
+     "disallow",
+     "/embed"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "facebookexternalhit"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ],
+    [
+     "allow",
+     "/subscribe"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

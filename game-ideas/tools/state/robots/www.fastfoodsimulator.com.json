@@ -1,0 +1,18 @@
+{
+ "time": 1797900356.7240703,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": "robots.txt: SSLError at www.fastfoodsimulator.com"
+}

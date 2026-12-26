@@ -1,0 +1,86 @@
+{
+ "time": 1798153270.6869678,
+ "groups": [
+  {
+   "ua": [
+    "googlebot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/home/file"
+    ],
+    [
+     "disallow",
+     "/home/ucenter"
+    ],
+    [
+     "disallow",
+     "/doc/"
+    ],
+    [
+     "disallow",
+     "/editor/"
+    ],
+    [
+     "disallow",
+     "/payres/"
+    ],
+    [
+     "disallow",
+     "/promotion/"
+    ],
+    [
+     "disallow",
+     "*/feed/"
+    ],
+    [
+     "disallow",
+     "/blog/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/home/file"
+    ],
+    [
+     "disallow",
+     "/home/ucenter"
+    ],
+    [
+     "disallow",
+     "/doc/"
+    ],
+    [
+     "disallow",
+     "/editor/"
+    ],
+    [
+     "disallow",
+     "/payres/"
+    ],
+    [
+     "disallow",
+     "/promotion/"
+    ],
+    [
+     "disallow",
+     "*/feed/"
+    ],
+    [
+     "disallow",
+     "/blog/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

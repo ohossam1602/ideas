@@ -1,0 +1,82 @@
+{
+ "time": 1798152330.0946531,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ],
+    [
+     "allow",
+     "/user$"
+    ],
+    [
+     "allow",
+     "/games$"
+    ],
+    [
+     "allow",
+     "/tags$"
+    ],
+    [
+     "allow",
+     "/api/bundle/"
+    ],
+    [
+     "disallow",
+     "/api/"
+    ],
+    [
+     "disallow",
+     "/user/"
+    ],
+    [
+     "disallow",
+     "/games/"
+    ],
+    [
+     "disallow",
+     "/tags/"
+    ],
+    [
+     "disallow",
+     "/m/"
+    ],
+    [
+     "disallow",
+     "/prompt/"
+    ],
+    [
+     "disallow",
+     "/admin/"
+    ],
+    [
+     "disallow",
+     "/admin"
+    ],
+    [
+     "disallow",
+     "/test-explorer/"
+    ],
+    [
+     "disallow",
+     "/*?*model="
+    ],
+    [
+     "disallow",
+     "/*?*sort="
+    ],
+    [
+     "disallow",
+     "/*?*filter="
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

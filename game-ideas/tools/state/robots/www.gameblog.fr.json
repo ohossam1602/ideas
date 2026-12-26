@@ -1,0 +1,45 @@
+{
+ "time": 1798153274.113808,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/v5/"
+    ],
+    [
+     "disallow",
+     "/api/"
+    ],
+    [
+     "disallow",
+     "/recherche"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "8legs",
+    "aspiegelbot",
+    "blexbot",
+    "barkrowler",
+    "dotbot",
+    "mauibot",
+    "nimbostratus-bot",
+    "petalbot",
+    "seznambot",
+    "sogou",
+    "serpstatbot",
+    "trendiction",
+    "textbulkerbot"
+   ],
+   "rules": [],
+   "delay": 180.0
+  }
+ ],
+ "note": ""
+}

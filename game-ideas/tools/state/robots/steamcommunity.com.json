@@ -1,0 +1,34 @@
+{
+ "time": 1798150839.396576,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/actions/"
+    ],
+    [
+     "disallow",
+     "/linkfilter/"
+    ],
+    [
+     "disallow",
+     "/tradeoffer/"
+    ],
+    [
+     "disallow",
+     "/trade/"
+    ],
+    [
+     "disallow",
+     "/email/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

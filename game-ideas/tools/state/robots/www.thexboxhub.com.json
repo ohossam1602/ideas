@@ -1,0 +1,73 @@
+{
+ "time": 1798151498.4162505,
+ "groups": [
+  {
+   "ua": [
+    "ahrefsbot"
+   ],
+   "rules": [],
+   "delay": 5.0
+  },
+  {
+   "ua": [
+    "semrushbot"
+   ],
+   "rules": [],
+   "delay": 5.0
+  },
+  {
+   "ua": [
+    "blexbot"
+   ],
+   "rules": [],
+   "delay": 5.0
+  },
+  {
+   "ua": [
+    "mj12bot"
+   ],
+   "rules": [],
+   "delay": 5.0
+  },
+  {
+   "ua": [
+    "dotbot"
+   ],
+   "rules": [],
+   "delay": 5.0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/calendar/action~posterboard/"
+    ],
+    [
+     "disallow",
+     "/calendar/action~agenda/"
+    ],
+    [
+     "disallow",
+     "/calendar/action~oneday/"
+    ],
+    [
+     "disallow",
+     "/calendar/action~month/"
+    ],
+    [
+     "disallow",
+     "/calendar/action~week/"
+    ],
+    [
+     "disallow",
+     "/calendar/action~stream/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

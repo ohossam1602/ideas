@@ -1,0 +1,314 @@
+{
+ "time": 1798152497.329407,
+ "groups": [
+  {
+   "ua": [
+    "applebot"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ],
+    [
+     "disallow",
+     "/api/"
+    ],
+    [
+     "disallow",
+     "/cdn-cgi/"
+    ],
+    [
+     "disallow",
+     "/redeem"
+    ],
+    [
+     "disallow",
+     "/health"
+    ]
+   ],
+   "delay": 10.0
+  },
+  {
+   "ua": [
+    "bingbot"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ],
+    [
+     "disallow",
+     "/api/"
+    ],
+    [
+     "disallow",
+     "/cdn-cgi/"
+    ],
+    [
+     "disallow",
+     "/redeem"
+    ],
+    [
+     "disallow",
+     "/health"
+    ]
+   ],
+   "delay": 5.0
+  },
+  {
+   "ua": [
+    "oai-searchbot"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ],
+    [
+     "disallow",
+     "/api/"
+    ],
+    [
+     "disallow",
+     "/cdn-cgi/"
+    ],
+    [
+     "disallow",
+     "/redeem"
+    ],
+    [
+     "disallow",
+     "/health"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "chatgpt-user"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ],
+    [
+     "disallow",
+     "/api/"
+    ],
+    [
+     "disallow",
+     "/cdn-cgi/"
+    ],
+    [
+     "disallow",
+     "/redeem"
+    ],
+    [
+     "disallow",
+     "/health"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "perplexitybot"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ],
+    [
+     "disallow",
+     "/api/"
+    ],
+    [
+     "disallow",
+     "/cdn-cgi/"
+    ],
+    [
+     "disallow",
+     "/redeem"
+    ],
+    [
+     "disallow",
+     "/health"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "perplexity-user"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ],
+    [
+     "disallow",
+     "/api/"
+    ],
+    [
+     "disallow",
+     "/cdn-cgi/"
+    ],
+    [
+     "disallow",
+     "/redeem"
+    ],
+    [
+     "disallow",
+     "/health"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "google-extended"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ],
+    [
+     "disallow",
+     "/api/"
+    ],
+    [
+     "disallow",
+     "/cdn-cgi/"
+    ],
+    [
+     "disallow",
+     "/redeem"
+    ],
+    [
+     "disallow",
+     "/health"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "gptbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "claudebot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "anthropic-ai"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "ccbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "bytespider"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "applebot-extended"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "meta-externalagent"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ],
+    [
+     "disallow",
+     "/api/"
+    ],
+    [
+     "disallow",
+     "/cdn-cgi/"
+    ],
+    [
+     "disallow",
+     "/redeem"
+    ],
+    [
+     "disallow",
+     "/health"
+    ]
+   ],
+   "delay": 5.0
+  }
+ ],
+ "note": ""
+}

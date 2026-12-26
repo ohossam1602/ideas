@@ -1,0 +1,42 @@
+{
+ "time": 1798156797.2652168,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/accounts/ClientAuth"
+    ],
+    [
+     "disallow",
+     "/accounts/ClientLogin"
+    ],
+    [
+     "disallow",
+     "/AccountDisavow?"
+    ],
+    [
+     "disallow",
+     "/ClientAuth"
+    ],
+    [
+     "disallow",
+     "/ClientLogin"
+    ],
+    [
+     "disallow",
+     "/ReportBug"
+    ],
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

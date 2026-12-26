@@ -1,0 +1,25 @@
+{
+ "time": 1798154848.324027,
+ "groups": [
+  {
+   "ua": [
+    "twitterbot"
+   ],
+   "rules": [],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

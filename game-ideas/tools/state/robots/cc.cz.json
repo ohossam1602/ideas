@@ -1,0 +1,58 @@
+{
+ "time": 1798151637.9285786,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/wp-admin/"
+    ],
+    [
+     "disallow",
+     "/*?s=*"
+    ],
+    [
+     "disallow",
+     "/wp-json/skwp/v1/next-post/"
+    ],
+    [
+     "disallow",
+     "/preview/"
+    ],
+    [
+     "allow",
+     "/wp-admin/admin-ajax.php"
+    ],
+    [
+     "disallow",
+     "/prihlasit"
+    ],
+    [
+     "disallow",
+     "/registrace"
+    ],
+    [
+     "disallow",
+     "/muj-ucet"
+    ],
+    [
+     "disallow",
+     "/wp-content/ajax-handler.php"
+    ],
+    [
+     "disallow",
+     "/wp-json/"
+    ],
+    [
+     "disallow",
+     "/graphql"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

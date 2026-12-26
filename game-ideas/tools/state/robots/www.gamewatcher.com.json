@@ -1,0 +1,26 @@
+{
+ "time": 1798152016.4503875,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/admin/*"
+    ],
+    [
+     "disallow",
+     "/*/hit$"
+    ],
+    [
+     "disallow",
+     "/comments"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

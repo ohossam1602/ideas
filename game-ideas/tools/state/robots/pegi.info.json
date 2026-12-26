@@ -1,0 +1,18 @@
+{
+ "time": 1797930946.1838627,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": "robots.txt: ConnectionError at pegi.info"
+}

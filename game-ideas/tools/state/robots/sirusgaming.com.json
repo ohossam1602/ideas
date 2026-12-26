@@ -1,0 +1,78 @@
+{
+ "time": 1798152122.8042448,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/search/"
+    ],
+    [
+     "disallow",
+     "/*?s="
+    ],
+    [
+     "disallow",
+     "/page/"
+    ],
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "shapbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/search/"
+    ],
+    [
+     "disallow",
+     "/*?s="
+    ],
+    [
+     "disallow",
+     "/page/"
+    ],
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 5.0
+  },
+  {
+   "ua": [
+    "ahrefsbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/search/"
+    ],
+    [
+     "disallow",
+     "/*?s="
+    ],
+    [
+     "disallow",
+     "/page/"
+    ],
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 5.0
+  }
+ ],
+ "note": ""
+}

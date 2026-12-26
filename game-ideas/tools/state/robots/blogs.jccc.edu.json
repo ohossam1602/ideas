@@ -1,0 +1,38 @@
+{
+ "time": 1798152982.6119437,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/wp-admin/"
+    ],
+    [
+     "disallow",
+     "/etc/mhogan/"
+    ],
+    [
+     "disallow",
+     "/campusledger/wp-json/"
+    ],
+    [
+     "disallow",
+     "/campusledger/wp-includes/"
+    ],
+    [
+     "disallow",
+     "/campusledger/category/"
+    ],
+    [
+     "disallow",
+     "/campusledger/tag/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

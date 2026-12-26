@@ -1,0 +1,22 @@
+{
+ "time": 1798180634.4841418,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/includes/"
+    ],
+    [
+     "disallow",
+     "/partials/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

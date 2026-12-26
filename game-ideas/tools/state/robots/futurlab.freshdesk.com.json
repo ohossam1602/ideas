@@ -1,0 +1,50 @@
+{
+ "time": 1798152641.1575387,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/support/search"
+    ],
+    [
+     "disallow",
+     "/support/tickets/"
+    ],
+    [
+     "disallow",
+     "/support/login"
+    ],
+    [
+     "disallow",
+     "/support/login-verification"
+    ],
+    [
+     "disallow",
+     "/login/normal/"
+    ],
+    [
+     "allow",
+     "/helpdesk/attachments"
+    ],
+    [
+     "disallow",
+     "/helpdesk/"
+    ],
+    [
+     "disallow",
+     "/public/tickets/"
+    ],
+    [
+     "disallow",
+     "/*/hit$"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

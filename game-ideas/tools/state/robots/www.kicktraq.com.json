@@ -1,0 +1,18 @@
+{
+ "time": 1797895598.8043666,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": "robots.txt: ConnectTimeout at www.kicktraq.com"
+}

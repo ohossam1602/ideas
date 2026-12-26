@@ -1,0 +1,46 @@
+{
+ "time": 1798152893.9655652,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ],
+    [
+     "allow",
+     "/ads.txt"
+    ],
+    [
+     "allow",
+     "/15d416fdfac119a564f193c97a8e934d.txt"
+    ],
+    [
+     "disallow",
+     "/api/"
+    ],
+    [
+     "disallow",
+     "/dashboard"
+    ],
+    [
+     "disallow",
+     "/generate"
+    ],
+    [
+     "disallow",
+     "/review"
+    ],
+    [
+     "disallow",
+     "/*.txt$"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

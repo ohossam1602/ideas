@@ -1,0 +1,266 @@
+{
+ "time": 1798152205.2731383,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/admin/"
+    ],
+    [
+     "disallow",
+     "/sfmxutils/"
+    ],
+    [
+     "disallow",
+     "/lucee/"
+    ],
+    [
+     "disallow",
+     "/cgi-bin/"
+    ],
+    [
+     "disallow",
+     "/lookuplink/"
+    ],
+    [
+     "disallow",
+     "/gs_cb/index.cfm*"
+    ],
+    [
+     "disallow",
+     "/gp_cb/index.cfm*"
+    ],
+    [
+     "allow",
+     "/gp_cb/index.cfm?event=comment*"
+    ],
+    [
+     "allow",
+     "/gp_cb/index.cfm?event=article*"
+    ],
+    [
+     "disallow",
+     "/*/my_ad_integration*.js"
+    ],
+    [
+     "allow",
+     "/xenforo/*"
+    ],
+    [
+     "disallow",
+     "/xenforo/search/*"
+    ],
+    [
+     "disallow",
+     "/xenforo/find-new/*"
+    ],
+    [
+     "disallow",
+     "/xenforo/posts/*/report"
+    ],
+    [
+     "disallow",
+     "/xenforo/members/*"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "larbin"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "psbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "python-urllib"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "lwp-trivial/1.34"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "lwp-trivial"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "lwp-request"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "magpierss"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "custo"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "ichiro"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "sensis web crawler"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "irlbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "exabot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "cfnetwork"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "tencenttraveler"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "yandex"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "ahrefsbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

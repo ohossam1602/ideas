@@ -1,0 +1,26 @@
+{
+ "time": 1798152918.1770298,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/cdn-cgi/"
+    ],
+    [
+     "disallow",
+     "/cp"
+    ],
+    [
+     "disallow",
+     "/hosting/server/minecraft/free"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

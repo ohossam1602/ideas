@@ -1,0 +1,46 @@
+{
+ "time": 1798155230.5745683,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/search"
+    ],
+    [
+     "disallow",
+     "/*?term*"
+    ],
+    [
+     "disallow",
+     "/*?utm*"
+    ],
+    [
+     "disallow",
+     "/*?time*"
+    ],
+    [
+     "disallow",
+     "/*?skip*"
+    ],
+    [
+     "disallow",
+     "/*?url*"
+    ],
+    [
+     "disallow",
+     "/*.asp"
+    ],
+    [
+     "disallow",
+     "/api/*"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

@@ -1,0 +1,54 @@
+{
+ "time": 1798152675.4344316,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ],
+    [
+     "allow",
+     "/_next/image"
+    ],
+    [
+     "allow",
+     "/_next/static/"
+    ],
+    [
+     "disallow",
+     "/reset"
+    ],
+    [
+     "disallow",
+     "/register"
+    ],
+    [
+     "disallow",
+     "/user"
+    ],
+    [
+     "disallow",
+     "/_next"
+    ],
+    [
+     "disallow",
+     "/api/"
+    ],
+    [
+     "disallow",
+     "/*?_rsc="
+    ],
+    [
+     "disallow",
+     "/*&_rsc="
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

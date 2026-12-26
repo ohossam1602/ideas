@@ -1,0 +1,127 @@
+{
+ "time": 1798155927.7505767,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/tag"
+    ],
+    [
+     "disallow",
+     "/search"
+    ],
+    [
+     "disallow",
+     "/author"
+    ],
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "mediapartners-google",
+    "googlebot-image",
+    "dotbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "ai2bot",
+    "ai2bot-dolma",
+    "aihitbot",
+    "amazonbot",
+    "andibot",
+    "anthropic-ai",
+    "applebot",
+    "applebot-extended",
+    "bedrockbot",
+    "brightbot 1.0",
+    "bytespider",
+    "ccbot",
+    "chatgpt-user",
+    "claude-searchbot",
+    "claude-user",
+    "claude-web",
+    "claudebot",
+    "cohere-ai",
+    "cohere-training-data-crawler",
+    "cotoyogi",
+    "crawlspace",
+    "diffbot",
+    "duckassistbot",
+    "facebookbot",
+    "factset_spyderbot",
+    "firecrawlagent",
+    "friendlycrawler",
+    "google-cloudvertexbot",
+    "google-extended",
+    "googleother",
+    "googleother-image",
+    "googleother-video",
+    "gptbot",
+    "iaskspider/2.0",
+    "icc-crawler",
+    "imagesiftbot",
+    "img2dataset",
+    "isscyberriskcrawler",
+    "kangaroo bot",
+    "meta-externalagent",
+    "meta-externalagent",
+    "meta-externalfetcher",
+    "meta-externalfetcher",
+    "mistralai-user/1.0",
+    "novaact",
+    "oai-searchbot",
+    "omgili",
+    "omgilibot",
+    "operator",
+    "pangubot",
+    "panscient",
+    "panscient.com",
+    "perplexity-user",
+    "perplexitybot",
+    "petalbot",
+    "phindbot",
+    "qualifiedbot",
+    "quillbot",
+    "quillbot.com",
+    "sbintuitionsbot",
+    "scrapy",
+    "semrushbot-ocob",
+    "semrushbot-swa",
+    "sidetrade indexer bot",
+    "tiktokspider",
+    "timpibot",
+    "velenpublicwebcrawler",
+    "webzio-extended",
+    "wpbot",
+    "yandexadditional",
+    "yandexadditionalbot",
+    "youbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

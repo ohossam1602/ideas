@@ -1,0 +1,18 @@
+{
+ "time": 1797895492.9386194,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": "robots.txt: SSLError at www.garden-life-a-cozy-simulator.com"
+}

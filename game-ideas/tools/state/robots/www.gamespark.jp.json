@@ -1,0 +1,39 @@
+{
+ "time": 1798151589.8743522,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/test/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "bingbot"
+   ],
+   "rules": [],
+   "delay": 5.0
+  },
+  {
+   "ua": [
+    "claudebot"
+   ],
+   "rules": [],
+   "delay": 5.0
+  },
+  {
+   "ua": [
+    "baiduspider"
+   ],
+   "rules": [],
+   "delay": 5.0
+  }
+ ],
+ "note": ""
+}

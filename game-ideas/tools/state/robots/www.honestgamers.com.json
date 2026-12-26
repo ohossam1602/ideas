@@ -1,0 +1,58 @@
+{
+ "time": 1798151801.225168,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/ajax/"
+    ],
+    [
+     "disallow",
+     "/staff/"
+    ],
+    [
+     "disallow",
+     "/staff.html"
+    ],
+    [
+     "disallow",
+     "/accounts/"
+    ],
+    [
+     "disallow",
+     "/ads/"
+    ],
+    [
+     "disallow",
+     "/tools/"
+    ],
+    [
+     "disallow",
+     "/articles/$"
+    ],
+    [
+     "disallow",
+     "/articles/*.php"
+    ],
+    [
+     "disallow",
+     "/search.html"
+    ],
+    [
+     "disallow",
+     "/settings/"
+    ],
+    [
+     "disallow",
+     "/mail/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

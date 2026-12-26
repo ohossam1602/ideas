@@ -1,0 +1,116 @@
+{
+ "time": 1798151670.5535989,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/mypage"
+    ],
+    [
+     "disallow",
+     "/mypage/"
+    ],
+    [
+     "disallow",
+     "/projects/*/backers/"
+    ],
+    [
+     "disallow",
+     "/projects/start_creating"
+    ],
+    [
+     "disallow",
+     "/password_mail"
+    ],
+    [
+     "disallow",
+     "/inquiries"
+    ],
+    [
+     "disallow",
+     "/counsels"
+    ],
+    [
+     "disallow",
+     "/users/auth/"
+    ],
+    [
+     "disallow",
+     "/users/registered"
+    ],
+    [
+     "disallow",
+     "/mail_analytics/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "gptbot",
+    "claudebot",
+    "amazonbot",
+    "meta-externalagent",
+    "ccbot",
+    "applebot-extended",
+    "google-extended"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/profile/"
+    ],
+    [
+     "disallow",
+     "/projects/*/preview"
+    ],
+    [
+     "disallow",
+     "/mypage"
+    ],
+    [
+     "disallow",
+     "/mypage/"
+    ],
+    [
+     "disallow",
+     "/projects/*/backers/"
+    ],
+    [
+     "disallow",
+     "/projects/start_creating"
+    ],
+    [
+     "disallow",
+     "/password_mail"
+    ],
+    [
+     "disallow",
+     "/inquiries"
+    ],
+    [
+     "disallow",
+     "/counsels"
+    ],
+    [
+     "disallow",
+     "/users/auth/"
+    ],
+    [
+     "disallow",
+     "/users/registered"
+    ],
+    [
+     "disallow",
+     "/mail_analytics/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

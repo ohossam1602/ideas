@@ -1,0 +1,1146 @@
+{
+ "time": 1798152380.211321,
+ "groups": [
+  {
+   "ua": [
+    "__usage_ai-training"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "amazonbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "applebot-extended"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "brightbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "claudebot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "google-extended"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "gptbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "perplexitybot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "petalbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "scrapy"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "uptimerobot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "viberbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "yak"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "yandex"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "yeti"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "applebot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/accounts/login/*?next="
+    ],
+    [
+     "disallow",
+     "/ajax/"
+    ],
+    [
+     "disallow",
+     "/client_error/"
+    ],
+    [
+     "disallow",
+     "/direct/"
+    ],
+    [
+     "disallow",
+     "/logging/"
+    ],
+    [
+     "disallow",
+     "/publicapi/"
+    ],
+    [
+     "disallow",
+     "/qp/batch_fetch_web/"
+    ],
+    [
+     "disallow",
+     "/query/"
+    ],
+    [
+     "allow",
+     "/places/c/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "bingbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/*/c/"
+    ],
+    [
+     "disallow",
+     "/*/comments/"
+    ],
+    [
+     "disallow",
+     "/*/liked_by/"
+    ],
+    [
+     "disallow",
+     "/accounts/login/*?next="
+    ],
+    [
+     "disallow",
+     "/ajax/"
+    ],
+    [
+     "disallow",
+     "/client_error/"
+    ],
+    [
+     "disallow",
+     "/direct/"
+    ],
+    [
+     "disallow",
+     "/logging/"
+    ],
+    [
+     "disallow",
+     "/publicapi/"
+    ],
+    [
+     "disallow",
+     "/qp/batch_fetch_web/"
+    ],
+    [
+     "disallow",
+     "/query/"
+    ],
+    [
+     "allow",
+     "/places/c/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "deepcrawl"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/accounts/login/*?next="
+    ],
+    [
+     "disallow",
+     "/ajax/"
+    ],
+    [
+     "disallow",
+     "/client_error/"
+    ],
+    [
+     "disallow",
+     "/direct/"
+    ],
+    [
+     "disallow",
+     "/logging/"
+    ],
+    [
+     "disallow",
+     "/publicapi/"
+    ],
+    [
+     "disallow",
+     "/qp/batch_fetch_web/"
+    ],
+    [
+     "disallow",
+     "/query/"
+    ],
+    [
+     "allow",
+     "/places/c/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "discordbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/accounts/login/*?next="
+    ],
+    [
+     "disallow",
+     "/ajax/"
+    ],
+    [
+     "disallow",
+     "/client_error/"
+    ],
+    [
+     "disallow",
+     "/direct/"
+    ],
+    [
+     "disallow",
+     "/logging/"
+    ],
+    [
+     "disallow",
+     "/publicapi/"
+    ],
+    [
+     "disallow",
+     "/qp/batch_fetch_web/"
+    ],
+    [
+     "disallow",
+     "/query/"
+    ],
+    [
+     "allow",
+     "/places/c/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "duckduckbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/accounts/login/*?next="
+    ],
+    [
+     "disallow",
+     "/ajax/"
+    ],
+    [
+     "disallow",
+     "/client_error/"
+    ],
+    [
+     "disallow",
+     "/direct/"
+    ],
+    [
+     "disallow",
+     "/logging/"
+    ],
+    [
+     "disallow",
+     "/publicapi/"
+    ],
+    [
+     "disallow",
+     "/qp/batch_fetch_web/"
+    ],
+    [
+     "disallow",
+     "/query/"
+    ],
+    [
+     "allow",
+     "/places/c/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "facebookexternalhit"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/accounts/login/*?next="
+    ],
+    [
+     "disallow",
+     "/ajax/"
+    ],
+    [
+     "disallow",
+     "/client_error/"
+    ],
+    [
+     "disallow",
+     "/direct/"
+    ],
+    [
+     "disallow",
+     "/logging/"
+    ],
+    [
+     "disallow",
+     "/publicapi/"
+    ],
+    [
+     "disallow",
+     "/qp/batch_fetch_web/"
+    ],
+    [
+     "disallow",
+     "/query/"
+    ],
+    [
+     "allow",
+     "/places/c/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "googlebot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/*/c/"
+    ],
+    [
+     "disallow",
+     "/*/comments/"
+    ],
+    [
+     "disallow",
+     "/*/liked_by/"
+    ],
+    [
+     "disallow",
+     "/accounts/login/*?next="
+    ],
+    [
+     "disallow",
+     "/ajax/"
+    ],
+    [
+     "disallow",
+     "/client_error/"
+    ],
+    [
+     "disallow",
+     "/direct/"
+    ],
+    [
+     "disallow",
+     "/logging/"
+    ],
+    [
+     "disallow",
+     "/publicapi/"
+    ],
+    [
+     "disallow",
+     "/qp/batch_fetch_web/"
+    ],
+    [
+     "disallow",
+     "/query/"
+    ],
+    [
+     "allow",
+     "/places/c/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "googlebot-image"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/accounts/login/*?next="
+    ],
+    [
+     "disallow",
+     "/ajax/"
+    ],
+    [
+     "disallow",
+     "/client_error/"
+    ],
+    [
+     "disallow",
+     "/direct/"
+    ],
+    [
+     "disallow",
+     "/logging/"
+    ],
+    [
+     "disallow",
+     "/publicapi/"
+    ],
+    [
+     "disallow",
+     "/qp/batch_fetch_web/"
+    ],
+    [
+     "disallow",
+     "/query/"
+    ],
+    [
+     "allow",
+     "/places/c/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "googlebot-video"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/accounts/login/*?next="
+    ],
+    [
+     "disallow",
+     "/ajax/"
+    ],
+    [
+     "disallow",
+     "/client_error/"
+    ],
+    [
+     "disallow",
+     "/direct/"
+    ],
+    [
+     "disallow",
+     "/logging/"
+    ],
+    [
+     "disallow",
+     "/publicapi/"
+    ],
+    [
+     "disallow",
+     "/qp/batch_fetch_web/"
+    ],
+    [
+     "disallow",
+     "/query/"
+    ],
+    [
+     "allow",
+     "/places/c/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "googlebot-news"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/accounts/login/*?next="
+    ],
+    [
+     "disallow",
+     "/ajax/"
+    ],
+    [
+     "disallow",
+     "/client_error/"
+    ],
+    [
+     "disallow",
+     "/direct/"
+    ],
+    [
+     "disallow",
+     "/logging/"
+    ],
+    [
+     "disallow",
+     "/publicapi/"
+    ],
+    [
+     "disallow",
+     "/qp/batch_fetch_web/"
+    ],
+    [
+     "disallow",
+     "/query/"
+    ],
+    [
+     "allow",
+     "/places/c/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "google-inspectiontool"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/accounts/login/*?next="
+    ],
+    [
+     "disallow",
+     "/ajax/"
+    ],
+    [
+     "disallow",
+     "/client_error/"
+    ],
+    [
+     "disallow",
+     "/direct/"
+    ],
+    [
+     "disallow",
+     "/logging/"
+    ],
+    [
+     "disallow",
+     "/publicapi/"
+    ],
+    [
+     "disallow",
+     "/qp/batch_fetch_web/"
+    ],
+    [
+     "disallow",
+     "/query/"
+    ],
+    [
+     "allow",
+     "/places/c/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "lumar"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/accounts/login/*?next="
+    ],
+    [
+     "disallow",
+     "/ajax/"
+    ],
+    [
+     "disallow",
+     "/client_error/"
+    ],
+    [
+     "disallow",
+     "/direct/"
+    ],
+    [
+     "disallow",
+     "/logging/"
+    ],
+    [
+     "disallow",
+     "/publicapi/"
+    ],
+    [
+     "disallow",
+     "/qp/batch_fetch_web/"
+    ],
+    [
+     "disallow",
+     "/query/"
+    ],
+    [
+     "allow",
+     "/places/c/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "linkedinbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/accounts/login/*?next="
+    ],
+    [
+     "disallow",
+     "/ajax/"
+    ],
+    [
+     "disallow",
+     "/client_error/"
+    ],
+    [
+     "disallow",
+     "/direct/"
+    ],
+    [
+     "disallow",
+     "/logging/"
+    ],
+    [
+     "disallow",
+     "/publicapi/"
+    ],
+    [
+     "disallow",
+     "/qp/batch_fetch_web/"
+    ],
+    [
+     "disallow",
+     "/query/"
+    ],
+    [
+     "allow",
+     "/places/c/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "msnbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/accounts/login/*?next="
+    ],
+    [
+     "disallow",
+     "/ajax/"
+    ],
+    [
+     "disallow",
+     "/client_error/"
+    ],
+    [
+     "disallow",
+     "/direct/"
+    ],
+    [
+     "disallow",
+     "/logging/"
+    ],
+    [
+     "disallow",
+     "/publicapi/"
+    ],
+    [
+     "disallow",
+     "/qp/batch_fetch_web/"
+    ],
+    [
+     "disallow",
+     "/query/"
+    ],
+    [
+     "allow",
+     "/places/c/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "pinterestbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/accounts/login/*?next="
+    ],
+    [
+     "disallow",
+     "/ajax/"
+    ],
+    [
+     "disallow",
+     "/client_error/"
+    ],
+    [
+     "disallow",
+     "/direct/"
+    ],
+    [
+     "disallow",
+     "/logging/"
+    ],
+    [
+     "disallow",
+     "/publicapi/"
+    ],
+    [
+     "disallow",
+     "/qp/batch_fetch_web/"
+    ],
+    [
+     "disallow",
+     "/query/"
+    ],
+    [
+     "allow",
+     "/places/c/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "screaming frog seo spider"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/accounts/login/*?next="
+    ],
+    [
+     "disallow",
+     "/ajax/"
+    ],
+    [
+     "disallow",
+     "/client_error/"
+    ],
+    [
+     "disallow",
+     "/direct/"
+    ],
+    [
+     "disallow",
+     "/logging/"
+    ],
+    [
+     "disallow",
+     "/publicapi/"
+    ],
+    [
+     "disallow",
+     "/qp/batch_fetch_web/"
+    ],
+    [
+     "disallow",
+     "/query/"
+    ],
+    [
+     "allow",
+     "/places/c/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "seznambot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/accounts/login/*?next="
+    ],
+    [
+     "disallow",
+     "/ajax/"
+    ],
+    [
+     "disallow",
+     "/client_error/"
+    ],
+    [
+     "disallow",
+     "/direct/"
+    ],
+    [
+     "disallow",
+     "/logging/"
+    ],
+    [
+     "disallow",
+     "/publicapi/"
+    ],
+    [
+     "disallow",
+     "/qp/batch_fetch_web/"
+    ],
+    [
+     "disallow",
+     "/query/"
+    ],
+    [
+     "allow",
+     "/places/c/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "slurp"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/accounts/login/*?next="
+    ],
+    [
+     "disallow",
+     "/ajax/"
+    ],
+    [
+     "disallow",
+     "/client_error/"
+    ],
+    [
+     "disallow",
+     "/direct/"
+    ],
+    [
+     "disallow",
+     "/logging/"
+    ],
+    [
+     "disallow",
+     "/publicapi/"
+    ],
+    [
+     "disallow",
+     "/qp/batch_fetch_web/"
+    ],
+    [
+     "disallow",
+     "/query/"
+    ],
+    [
+     "allow",
+     "/places/c/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "teoma"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/accounts/login/*?next="
+    ],
+    [
+     "disallow",
+     "/ajax/"
+    ],
+    [
+     "disallow",
+     "/client_error/"
+    ],
+    [
+     "disallow",
+     "/direct/"
+    ],
+    [
+     "disallow",
+     "/logging/"
+    ],
+    [
+     "disallow",
+     "/publicapi/"
+    ],
+    [
+     "disallow",
+     "/qp/batch_fetch_web/"
+    ],
+    [
+     "disallow",
+     "/query/"
+    ],
+    [
+     "allow",
+     "/places/c/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "telegrambot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/accounts/login/*?next="
+    ],
+    [
+     "disallow",
+     "/ajax/"
+    ],
+    [
+     "disallow",
+     "/client_error/"
+    ],
+    [
+     "disallow",
+     "/direct/"
+    ],
+    [
+     "disallow",
+     "/logging/"
+    ],
+    [
+     "disallow",
+     "/publicapi/"
+    ],
+    [
+     "disallow",
+     "/qp/batch_fetch_web/"
+    ],
+    [
+     "disallow",
+     "/query/"
+    ],
+    [
+     "allow",
+     "/places/c/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "twitterbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/accounts/login/*?next="
+    ],
+    [
+     "disallow",
+     "/ajax/"
+    ],
+    [
+     "disallow",
+     "/client_error/"
+    ],
+    [
+     "disallow",
+     "/direct/"
+    ],
+    [
+     "disallow",
+     "/logging/"
+    ],
+    [
+     "disallow",
+     "/publicapi/"
+    ],
+    [
+     "disallow",
+     "/qp/batch_fetch_web/"
+    ],
+    [
+     "disallow",
+     "/query/"
+    ],
+    [
+     "allow",
+     "/places/c/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

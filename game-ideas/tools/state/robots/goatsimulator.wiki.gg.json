@@ -1,0 +1,1030 @@
+{
+ "time": 1798152481.573013,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "amazonbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "applebot-extended"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "bytespider"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "ccbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "claudebot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "diffbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "google-extended"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "gptbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "omgili"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "anthropic-ai"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "claude-web"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "cohere-ai"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "mistralai-training"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "meta-externalagent"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "googleother"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "baiduspider"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "petalbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "awariosmartbot",
+    "awariorssbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "google-cloudvertexbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "qualifiedbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "cotoyogi"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "icc-crawler"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "atlassian-bot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "fishbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "borderxbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "navubot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "semrushbot-swa"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "wardbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "magpie-crawler"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "kimibot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "citibotsitecrawler"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/index.php"
+    ],
+    [
+     "disallow",
+     "/api.php"
+    ],
+    [
+     "disallow",
+     "/rest.php"
+    ],
+    [
+     "disallow",
+     "/mw-1.41"
+    ],
+    [
+     "disallow",
+     "/mw-1.43"
+    ],
+    [
+     "disallow",
+     "/mw-1.45"
+    ],
+    [
+     "disallow",
+     "/cdn-cgi"
+    ],
+    [
+     "disallow",
+     "/wiki/File:"
+    ],
+    [
+     "disallow",
+     "/wiki/File%3A"
+    ],
+    [
+     "disallow",
+     "/wiki/file:"
+    ],
+    [
+     "disallow",
+     "/*?title=File:"
+    ],
+    [
+     "disallow",
+     "/*?title=File%3A"
+    ],
+    [
+     "disallow",
+     "/*?*&title=File:"
+    ],
+    [
+     "disallow",
+     "/*?*&title=File%3A"
+    ],
+    [
+     "disallow",
+     "/*?action="
+    ],
+    [
+     "disallow",
+     "/*?*&action="
+    ],
+    [
+     "disallow",
+     "/*?veaction="
+    ],
+    [
+     "disallow",
+     "/*?*&veaction="
+    ],
+    [
+     "disallow",
+     "/*?diff="
+    ],
+    [
+     "disallow",
+     "/*?*&diff="
+    ],
+    [
+     "disallow",
+     "/*?diff-type="
+    ],
+    [
+     "disallow",
+     "/*?*&diff-type="
+    ],
+    [
+     "disallow",
+     "/*?oldid="
+    ],
+    [
+     "disallow",
+     "/*?*&oldid="
+    ],
+    [
+     "disallow",
+     "/*?curid="
+    ],
+    [
+     "disallow",
+     "/*?*&curid="
+    ],
+    [
+     "disallow",
+     "/*?cmpscreen"
+    ],
+    [
+     "disallow",
+     "/*?*&cmpscreen"
+    ],
+    [
+     "disallow",
+     "/*?search="
+    ],
+    [
+     "disallow",
+     "/*?*&search="
+    ],
+    [
+     "disallow",
+     "/*?feed="
+    ],
+    [
+     "disallow",
+     "/*?*&feed="
+    ],
+    [
+     "disallow",
+     "/*?from="
+    ],
+    [
+     "disallow",
+     "/*?*&from="
+    ],
+    [
+     "disallow",
+     "/*?redirect="
+    ],
+    [
+     "disallow",
+     "/*?*&redirect="
+    ],
+    [
+     "disallow",
+     "/*?pagefrom="
+    ],
+    [
+     "disallow",
+     "/*?*&pagefrom="
+    ],
+    [
+     "disallow",
+     "/*?pageuntil="
+    ],
+    [
+     "disallow",
+     "/*?*&pageuntil="
+    ],
+    [
+     "disallow",
+     "/*?filefrom="
+    ],
+    [
+     "disallow",
+     "/*?*&filefrom="
+    ],
+    [
+     "disallow",
+     "/*?fileuntil="
+    ],
+    [
+     "disallow",
+     "/*?*&fileuntil="
+    ],
+    [
+     "disallow",
+     "/*?uselang="
+    ],
+    [
+     "disallow",
+     "/*?*&uselang="
+    ],
+    [
+     "disallow",
+     "/*?useskin="
+    ],
+    [
+     "disallow",
+     "/*?*&useskin="
+    ],
+    [
+     "disallow",
+     "/*?printable="
+    ],
+    [
+     "disallow",
+     "/*?*&printable="
+    ],
+    [
+     "disallow",
+     "/wiki/Special:Search"
+    ],
+    [
+     "disallow",
+     "/wiki/Special:RunQuery"
+    ],
+    [
+     "disallow",
+     "/wiki/Special:Drilldown"
+    ],
+    [
+     "disallow",
+     "/wiki/Special:CargoTables"
+    ],
+    [
+     "disallow",
+     "/zh/wiki/Special:%E6%B7%B1%E5%85%A5%E5%88%86%E6%9E%90"
+    ],
+    [
+     "disallow",
+     "/wiki/MediaWiki:"
+    ],
+    [
+     "disallow",
+     "/de/wiki/Spezial:"
+    ],
+    [
+     "disallow",
+     "/wiki/Special:"
+    ],
+    [
+     "disallow",
+     "/wiki/Special%3A"
+    ],
+    [
+     "disallow",
+     "/wiki/special:"
+    ],
+    [
+     "disallow",
+     "/cs/wiki/Speciální:"
+    ],
+    [
+     "disallow",
+     "/cs/wiki/Speci%C3%A1ln%C3%AD:"
+    ],
+    [
+     "disallow",
+     "/es/wiki/Especial:"
+    ],
+    [
+     "disallow",
+     "/fr/wiki/Sp%C3%A9cial:"
+    ],
+    [
+     "disallow",
+     "/hu/wiki/Speciális:"
+    ],
+    [
+     "disallow",
+     "/hu/wiki/Speci%C3%A1lis:"
+    ],
+    [
+     "disallow",
+     "/id/wiki/Istimewa:"
+    ],
+    [
+     "disallow",
+     "/it/wiki/Speciale:"
+    ],
+    [
+     "disallow",
+     "/ja/wiki/%E7%89%B9%E5%88%A5:"
+    ],
+    [
+     "disallow",
+     "/ko/wiki/특수:"
+    ],
+    [
+     "disallow",
+     "/ko/wiki/%ED%8A%B9%EC%88%98:"
+    ],
+    [
+     "disallow",
+     "/pl/wiki/Specjalna:"
+    ],
+    [
+     "disallow",
+     "/pt/wiki/Especial:"
+    ],
+    [
+     "disallow",
+     "/pt-br/wiki/Especial:"
+    ],
+    [
+     "disallow",
+     "/ru/wiki/Служебная:"
+    ],
+    [
+     "disallow",
+     "/ru/wiki/%D0%A1%D0%BB%D1%83%D0%B6%D0%B5%D0%B1%D0%BD%D0%B0%D1%8F:"
+    ],
+    [
+     "disallow",
+     "/th/wiki/พิเศษ:"
+    ],
+    [
+     "disallow",
+     "/th/wiki/%E0%B8%9E%E0%B8%B4%E0%B9%80%E0%B8%A8%E0%B8%A9:"
+    ],
+    [
+     "disallow",
+     "/tr/wiki/Özel:"
+    ],
+    [
+     "disallow",
+     "/tr/wiki/%C3%96zel:"
+    ],
+    [
+     "disallow",
+     "/uk/wiki/Спеціальна:"
+    ],
+    [
+     "disallow",
+     "/uk/wiki/%D0%A1%D0%BF%D0%B5%D1%86%D1%96%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0:"
+    ],
+    [
+     "disallow",
+     "/vi/wiki/Đặc_biệt:"
+    ],
+    [
+     "disallow",
+     "/vi/wiki/%C4%90%E1%BA%B7c_bi%E1%BB%87t:"
+    ],
+    [
+     "disallow",
+     "/zh/wiki/特殊:"
+    ],
+    [
+     "disallow",
+     "/zh/wiki/%E7%89%B9%E6%AE%8A:"
+    ],
+    [
+     "disallow",
+     "/zh-tw/wiki/特殊:"
+    ],
+    [
+     "disallow",
+     "/zh-tw/wiki/%E7%89%B9%E6%AE%8A:"
+    ],
+    [
+     "disallow",
+     "/*?title=Special:"
+    ],
+    [
+     "disallow",
+     "/*?title=Special%3A"
+    ],
+    [
+     "disallow",
+     "/*?*&title=Special:"
+    ],
+    [
+     "disallow",
+     "/*?*&title=Special%3A"
+    ],
+    [
+     "disallow",
+     "/wiki/Data:"
+    ],
+    [
+     "disallow",
+     "/wiki/Data%3A"
+    ],
+    [
+     "disallow",
+     "/wiki/User:"
+    ],
+    [
+     "disallow",
+     "/wiki/User%3A"
+    ],
+    [
+     "disallow",
+     "/wiki/Template:*/doc"
+    ],
+    [
+     "disallow",
+     "/wiki/Module:*/doc"
+    ],
+    [
+     "disallow",
+     "/*?wprov="
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "ahrefsbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "dataforseobot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "imagesiftbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "semrushbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "barkrowler"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "blexbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "mj12bot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "petalbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "gptbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "bytespider"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "claudebot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "timpibot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "extecontextcrawl"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "meta-externalagent"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "carbon-umbrella-bot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "perplexitybot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "shapbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "wget"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "scrapy"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "sitesucker"
+   ],
+   "rules": [],
+   "delay": 1.0
+  }
+ ],
+ "note": ""
+}

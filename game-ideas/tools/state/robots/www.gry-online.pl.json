@@ -1,0 +1,58 @@
+{
+ "time": 1798151791.0228226,
+ "groups": [
+  {
+   "ua": [
+    "stress-agent"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/ist/"
+    ],
+    [
+     "disallow",
+     "/ajax/"
+    ],
+    [
+     "disallow",
+     "/user.asp*"
+    ],
+    [
+     "disallow",
+     "/user-gry.asp*"
+    ],
+    [
+     "disallow",
+     "/forum_user_info.asp*"
+    ],
+    [
+     "disallow",
+     "/ankieta.asp"
+    ],
+    [
+     "disallow",
+     "/beta-testy.asp?ID="
+    ],
+    [
+     "disallow",
+     "/primispreview.asp*"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

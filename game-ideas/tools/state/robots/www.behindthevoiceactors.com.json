@@ -1,0 +1,103 @@
+{
+ "time": 1798156620.7508047,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/comments_get.php"
+    ],
+    [
+     "disallow",
+     "/comments_reply_box.php"
+    ],
+    [
+     "disallow",
+     "/actors_chars_ga.php"
+    ],
+    [
+     "disallow",
+     "/voice_actors__mock.php"
+    ],
+    [
+     "disallow",
+     "/voice_actors_notable.php"
+    ]
+   ],
+   "delay": 7.0
+  },
+  {
+   "ua": [
+    "amazonbot"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 7.0
+  },
+  {
+   "ua": [
+    "leikibot"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 7.0
+  },
+  {
+   "ua": [
+    "opebot-v (https://www.1plusx.com (https://www.1plusx.com/))"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/forums/"
+    ],
+    [
+     "disallow",
+     "/members/"
+    ],
+    [
+     "disallow",
+     "/_audio/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "meta-webindexer",
+    "sirdatabot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

@@ -1,0 +1,94 @@
+{
+ "time": 1798151597.1609826,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/wp-admin/"
+    ],
+    [
+     "allow",
+     "/wp-admin/admin-ajax.php"
+    ],
+    [
+     "disallow",
+     "/wp-content/gamecard/gamecard.php"
+    ],
+    [
+     "disallow",
+     "/wp-content/gamecard/database_gamecard"
+    ],
+    [
+     "disallow",
+     "/wp-content/gamecard/database_gamecard.xml"
+    ],
+    [
+     "disallow",
+     "/wp-content/gamecard/database_gamecard.xml.bkp"
+    ],
+    [
+     "disallow",
+     "/wp-content/gamecard/database_gamecard.xml.gz"
+    ],
+    [
+     "disallow",
+     "/wp-content/gamecard/database_gamecard.xml.gz.bkp"
+    ],
+    [
+     "disallow",
+     "/wp-content/gamecard/latestURL.txt"
+    ],
+    [
+     "disallow",
+     "/wp-content/gamecard/loadmore-recommendedgames.js"
+    ],
+    [
+     "disallow",
+     "/wp-content/gamecard/loadmore.js"
+    ],
+    [
+     "disallow",
+     "/wp-content/gamecard/bigger-first-p.js"
+    ],
+    [
+     "disallow",
+     "/wp-content/gamecard/gallery-to-carousel.js"
+    ],
+    [
+     "disallow",
+     "/wp-content/gamecard/recensioni.txt"
+    ],
+    [
+     "disallow",
+     "/wp-content/gamecard/termini.xml"
+    ],
+    [
+     "disallow",
+     "/wp-content/gamecard/termini.xml.gz"
+    ],
+    [
+     "disallow",
+     "/wp-content/gamecard/.inUseHome"
+    ],
+    [
+     "disallow",
+     "/wp-content/gamecard/.inUseTermini"
+    ],
+    [
+     "disallow",
+     "/wp-content/gamecard/.inUseRecensioni"
+    ],
+    [
+     "disallow",
+     "/wp-content/cgc_databasemanager/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

@@ -1,0 +1,122 @@
+{
+ "time": 1798151637.9138849,
+ "groups": [
+  {
+   "ua": [
+    "gptbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "claudebot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "ccbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/preview"
+    ],
+    [
+     "disallow",
+     "/cgi-bin"
+    ],
+    [
+     "disallow",
+     "/newsletter/manage"
+    ],
+    [
+     "disallow",
+     "/newadmin/"
+    ],
+    [
+     "allow",
+     "/newadmin/login.php"
+    ],
+    [
+     "disallow",
+     "/admin/"
+    ],
+    [
+     "allow",
+     "/admin/login.php"
+    ],
+    [
+     "disallow",
+     "/mailer/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "cloudflare-verifier"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/preview"
+    ],
+    [
+     "disallow",
+     "/cgi-bin"
+    ],
+    [
+     "disallow",
+     "/newsletter/manage"
+    ],
+    [
+     "disallow",
+     "/newadmin/"
+    ],
+    [
+     "allow",
+     "/newadmin/login.php"
+    ],
+    [
+     "disallow",
+     "/admin/"
+    ],
+    [
+     "allow",
+     "/admin/login.php"
+    ],
+    [
+     "disallow",
+     "/mailer/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

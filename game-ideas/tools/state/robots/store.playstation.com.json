@@ -1,0 +1,25 @@
+{
+ "time": 1798151524.5260708,
+ "groups": [
+  {
+   "ua": [
+    "adsbot-google",
+    "googlebot",
+    "googlebot-image",
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/chihiro-api/"
+    ],
+    [
+     "disallow",
+     "/event/batch"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

@@ -1,0 +1,334 @@
+{
+ "time": 1798151754.2497404,
+ "groups": [
+  {
+   "ua": [
+    "claudebot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "anthropic-ai"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "gptbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "bytespider"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "amazonbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "serankingbacklinksbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "semrushbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "ahrefsbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "mj12bot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "dotbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "ccbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "perplexitybot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "google-extended"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "meta-externalagent"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "tiktokspider"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ],
+    [
+     "disallow",
+     "/admin/"
+    ],
+    [
+     "disallow",
+     "/api/"
+    ],
+    [
+     "disallow",
+     "/staff/"
+    ],
+    [
+     "disallow",
+     "/monitoring/"
+    ],
+    [
+     "disallow",
+     "/design/"
+    ],
+    [
+     "disallow",
+     "/mod/"
+    ],
+    [
+     "disallow",
+     "/guides/"
+    ],
+    [
+     "disallow",
+     "/my-guides/"
+    ],
+    [
+     "disallow",
+     "/my-lists/"
+    ],
+    [
+     "disallow",
+     "/community/lists/create/"
+    ],
+    [
+     "disallow",
+     "/community/lists/*/search/"
+    ],
+    [
+     "disallow",
+     "/community/lists/*/update/"
+    ],
+    [
+     "disallow",
+     "/community/lists/*/reorder/"
+    ],
+    [
+     "disallow",
+     "/community/lists/*/like/"
+    ],
+    [
+     "disallow",
+     "/community/lists/*/follow/"
+    ],
+    [
+     "disallow",
+     "/community/lists/*/add/"
+    ],
+    [
+     "disallow",
+     "/community/lists/*/items/"
+    ],
+    [
+     "disallow",
+     "/community/lists/for-game/"
+    ],
+    [
+     "disallow",
+     "/community/lists/new-with-game/"
+    ],
+    [
+     "disallow",
+     "/community/lists/*/sections/"
+    ],
+    [
+     "disallow",
+     "/community/lists/*/edit/"
+    ],
+    [
+     "disallow",
+     "/my-challenges/"
+    ],
+    [
+     "disallow",
+     "/community/challenges/*/day/"
+    ],
+    [
+     "disallow",
+     "/jobs/*/ranks/"
+    ],
+    [
+     "disallow",
+     "/jobs/*/contracts/"
+    ],
+    [
+     "disallow",
+     "/badge-ranks/"
+    ],
+    [
+     "disallow",
+     "/leaderboards/rows/"
+    ],
+    [
+     "disallow",
+     "/group-badge-peek/"
+    ],
+    [
+     "disallow",
+     "/group-badge-progress-peek/"
+    ],
+    [
+     "disallow",
+     "/career/contracts/"
+    ],
+    [
+     "disallow",
+     "/games/*/leaderboard/"
+    ],
+    [
+     "disallow",
+     "/hunters/*/?*"
+    ],
+    [
+     "disallow",
+     "/profiles/*/?*"
+    ],
+    [
+     "disallow",
+     "/community/profiles/*/?*"
+    ]
+   ],
+   "delay": 5.0
+  }
+ ],
+ "note": ""
+}

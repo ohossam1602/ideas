@@ -1,0 +1,54 @@
+{
+ "time": 1798153551.869588,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/mail"
+    ],
+    [
+     "disallow",
+     "/webmail"
+    ],
+    [
+     "disallow",
+     "/roundcube"
+    ],
+    [
+     "disallow",
+     "/phpldapadmin"
+    ],
+    [
+     "disallow",
+     "/ldap"
+    ],
+    [
+     "disallow",
+     "/mysql"
+    ],
+    [
+     "disallow",
+     "/phpmyadmin"
+    ],
+    [
+     "disallow",
+     "/awstats"
+    ],
+    [
+     "disallow",
+     "/iredadmin"
+    ],
+    [
+     "disallow",
+     "/images/tmgMyAss.png"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

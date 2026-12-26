@@ -1,0 +1,49 @@
+{
+ "time": 1798152810.4572818,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/api/"
+    ],
+    [
+     "disallow",
+     "/login$"
+    ],
+    [
+     "disallow",
+     "/login?"
+    ],
+    [
+     "disallow",
+     "/search$"
+    ],
+    [
+     "disallow",
+     "/search/"
+    ],
+    [
+     "disallow",
+     "/search?"
+    ],
+    [
+     "disallow",
+     "/*?s="
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

@@ -1,0 +1,70 @@
+{
+ "time": 1798153840.9811497,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ],
+    [
+     "disallow",
+     "/api/"
+    ],
+    [
+     "disallow",
+     "/admin/"
+    ],
+    [
+     "disallow",
+     "/settings/"
+    ],
+    [
+     "disallow",
+     "/lists/editorial/mine/"
+    ],
+    [
+     "disallow",
+     "/lists/tiers/mine/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "ahrefsbot",
+    "barkrowler",
+    "blexbot",
+    "dataforseobot",
+    "dotbot",
+    "mj12bot",
+    "rogerbot",
+    "semrushbot",
+    "serpstatbot",
+    "zoominfobot",
+    "anthropic-ai",
+    "bytespider",
+    "ccbot",
+    "claudebot",
+    "diffbot",
+    "facebookbot",
+    "google-extended",
+    "gptbot",
+    "omgilibot",
+    "exabot",
+    "exasearchbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

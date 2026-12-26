@@ -1,0 +1,18 @@
+{
+ "time": 1797894161.206017,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": "robots.txt: ConnectTimeout at www.slimerancher.com"
+}

@@ -1,0 +1,26 @@
+{
+ "time": 1798155718.1653495,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/go/*"
+    ],
+    [
+     "disallow",
+     "/templates/php/go.php"
+    ],
+    [
+     "disallow",
+     "/templates/json/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

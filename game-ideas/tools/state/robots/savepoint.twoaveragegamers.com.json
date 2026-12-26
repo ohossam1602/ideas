@@ -1,0 +1,70 @@
+{
+ "time": 1798152312.1999762,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ],
+    [
+     "disallow",
+     "/api/"
+    ],
+    [
+     "disallow",
+     "/dashboard"
+    ],
+    [
+     "disallow",
+     "/library"
+    ],
+    [
+     "disallow",
+     "/feed"
+    ],
+    [
+     "disallow",
+     "/decide"
+    ],
+    [
+     "disallow",
+     "/backlog-score"
+    ],
+    [
+     "disallow",
+     "/settings/"
+    ],
+    [
+     "disallow",
+     "/household/"
+    ],
+    [
+     "disallow",
+     "/log/"
+    ],
+    [
+     "disallow",
+     "/imports/"
+    ],
+    [
+     "disallow",
+     "/search"
+    ],
+    [
+     "disallow",
+     "/login"
+    ],
+    [
+     "disallow",
+     "/upgrade"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

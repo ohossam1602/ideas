@@ -1,0 +1,269 @@
+{
+ "time": 1798151565.0775466,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/wp-admin/"
+    ],
+    [
+     "allow",
+     "/wp-admin/admin-ajax.php"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/category/"
+    ],
+    [
+     "disallow",
+     "/tag/"
+    ],
+    [
+     "disallow",
+     "/author/"
+    ],
+    [
+     "disallow",
+     "/?s=*"
+    ],
+    [
+     "disallow",
+     "/search/"
+    ],
+    [
+     "disallow",
+     "/page/"
+    ],
+    [
+     "disallow",
+     "/archive/"
+    ],
+    [
+     "disallow",
+     "/tachyon/"
+    ]
+   ],
+   "delay": 5.0
+  },
+  {
+   "ua": [
+    "bingbot",
+    "gptbot",
+    "semrushbot",
+    "yandexbot"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/2026/"
+    ],
+    [
+     "allow",
+     "/2025/"
+    ],
+    [
+     "allow",
+     "/2024/"
+    ],
+    [
+     "disallow",
+     "/2010/"
+    ],
+    [
+     "disallow",
+     "/2009/"
+    ],
+    [
+     "disallow",
+     "/2008/"
+    ],
+    [
+     "disallow",
+     "/2007/"
+    ]
+   ],
+   "delay": 20.0
+  },
+  {
+   "ua": [
+    "twitterbot"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/tachyon/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "facebookexternalhit"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/tachyon/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "facebot"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/tachyon/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "meta-externalagent"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/tachyon/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "linkedinbot"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/tachyon/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "slackbot"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/tachyon/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "slackbot-linkexpanding"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/tachyon/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "discordbot"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/tachyon/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "pinterest"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/tachyon/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "pinterestbot"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/tachyon/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "telegrambot"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/tachyon/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "redditbot"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/tachyon/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "applebot"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/tachyon/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "googlebot"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/tachyon/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

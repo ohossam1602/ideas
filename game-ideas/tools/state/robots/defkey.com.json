@@ -1,0 +1,226 @@
+{
+ "time": 1798154789.646271,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/tr"
+    ],
+    [
+     "allow",
+     "/de/tastaturtester"
+    ],
+    [
+     "disallow",
+     "/en/"
+    ],
+    [
+     "disallow",
+     "*/Account/Login?"
+    ],
+    [
+     "disallow",
+     "*/Account/Register?"
+    ],
+    [
+     "disallow",
+     "/xhr/"
+    ],
+    [
+     "disallow",
+     "/search?s=*"
+    ],
+    [
+     "disallow",
+     "/tr/arama?s=*"
+    ],
+    [
+     "disallow",
+     "/fr/recherche?s=*"
+    ],
+    [
+     "disallow",
+     "/embed/*"
+    ],
+    [
+     "disallow",
+     "/tr/shortcutarticle/incrementviewcount"
+    ],
+    [
+     "disallow",
+     "/shortcutarticle/incrementviewcount"
+    ],
+    [
+     "disallow",
+     "/emaillist/addtolistjson"
+    ],
+    [
+     "disallow",
+     "/partial/"
+    ],
+    [
+     "disallow",
+     "/partial/getprogramcomment"
+    ],
+    [
+     "disallow",
+     "/tr/emailList/addToListJson"
+    ],
+    [
+     "disallow",
+     "/emailList/addToListJson"
+    ],
+    [
+     "disallow",
+     "/tr/newsArticle/incrementNewsArticleViewCount"
+    ],
+    [
+     "disallow",
+     "/newsArticle/incrementNewsArticleViewCount"
+    ],
+    [
+     "disallow",
+     "/newsArticle/*"
+    ],
+    [
+     "disallow",
+     "/*?CurrentProgram=*"
+    ],
+    [
+     "disallow",
+     "/*?sortBy=*"
+    ],
+    [
+     "disallow",
+     "/ShortcutActions/"
+    ],
+    [
+     "disallow",
+     "*/shortcutactions/popularactionspartial*"
+    ],
+    [
+     "disallow",
+     "/tools/randomprogram/*"
+    ],
+    [
+     "disallow",
+     "/visualizeshortcut/"
+    ],
+    [
+     "disallow",
+     "/*?plainText=True*"
+    ],
+    [
+     "disallow",
+     "/*?pdf=True*"
+    ],
+    [
+     "disallow",
+     "/*?CategoryId=*"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "amazonbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "applebot-extended"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "bytespider"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "ccbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "claudebot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "google-extended"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "gptbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "meta-externalagent"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

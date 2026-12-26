@@ -1,0 +1,30 @@
+{
+ "time": 1798151859.9108698,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/articles.atom"
+    ],
+    [
+     "disallow",
+     "/articles.rss"
+    ],
+    [
+     "disallow",
+     "/search?*"
+    ],
+    [
+     "disallow",
+     "/search/?*"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

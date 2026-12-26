@@ -1,0 +1,217 @@
+{
+ "time": 1798151799.1629856,
+ "groups": [
+  {
+   "ua": [
+    "googlebot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/*title=Special:CreateAccount"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "mj12bot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/w/"
+    ],
+    [
+     "disallow",
+     "/wiki/Special:"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "semrushbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/w/"
+    ],
+    [
+     "disallow",
+     "/wiki/Special:"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "amazonbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/w/"
+    ],
+    [
+     "disallow",
+     "/wiki/Special:"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "googleother"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/w/"
+    ],
+    [
+     "disallow",
+     "/wiki/Special:"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "oai-searchbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/w/"
+    ],
+    [
+     "disallow",
+     "/wiki/Special:"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "blexbot"
+   ],
+   "rules": [],
+   "delay": 10.0
+  },
+  {
+   "ua": [
+    "claudebot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "gptbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "imagesiftbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "meta-externalagent"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "meta-webindexer/1.1"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/w/load.php"
+    ],
+    [
+     "disallow",
+     "/w/"
+    ],
+    [
+     "disallow",
+     "/wiki/File:"
+    ],
+    [
+     "disallow",
+     "/wiki/Help:"
+    ],
+    [
+     "disallow",
+     "/wiki/Help_talk:"
+    ],
+    [
+     "disallow",
+     "/wiki/MediaWiki:"
+    ],
+    [
+     "disallow",
+     "/w/index.php"
+    ],
+    [
+     "disallow",
+     "/*title=Special:CreateAccount"
+    ],
+    [
+     "disallow",
+     "/*title=Category:Articles_with_invalid_or_missing_terms"
+    ],
+    [
+     "disallow",
+     "/*title=Category:Pages_using_DynamicPageList3_parser_function"
+    ],
+    [
+     "disallow",
+     "/*title=Category:Web_Citations_Needing_Archival"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

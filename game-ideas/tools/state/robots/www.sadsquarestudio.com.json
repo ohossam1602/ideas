@@ -1,0 +1,18 @@
+{
+ "time": 1798154133.3460891,
+ "groups": [
+  {
+   "ua": [
+    "googlebot-image"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/resources/img/visage_test.png"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

@@ -1,0 +1,47 @@
+{
+ "time": 1798153180.5085733,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/*.xml"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "yandexvideoparser",
+    "bytespider",
+    "ccbot",
+    "diffbot",
+    "gptbot",
+    "claudebot",
+    "facebookbot",
+    "google-extended",
+    "applebot-extended",
+    "omgili",
+    "scrapy",
+    "timpibot",
+    "webzio-extended",
+    "meta-externalagent"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

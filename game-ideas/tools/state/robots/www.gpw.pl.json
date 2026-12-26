@@ -1,0 +1,18 @@
+{
+ "time": 1798153993.613173,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/pub/NEWCONNECT/DI/EUROSNACK"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

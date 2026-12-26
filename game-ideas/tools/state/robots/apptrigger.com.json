@@ -1,0 +1,313 @@
+{
+ "time": 1798152150.6211832,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "*/?*utm_source=*"
+    ],
+    [
+     "disallow",
+     "*/?*utm_campaign=*"
+    ],
+    [
+     "disallow",
+     "*/?*utm_medium=*"
+    ],
+    [
+     "disallow",
+     "/*?source=*"
+    ],
+    [
+     "disallow",
+     "*/?*utm_content =*"
+    ],
+    [
+     "disallow",
+     "*/?*utm_newsbreak=*"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/ads.txt"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "*?embed*"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "*/*a_aid=*"
+    ],
+    [
+     "disallow",
+     "/*?partner=*"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "*/*?mm-experiments=*"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/*?*s=*"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "*?app=*"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "*?fbclid=*"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/*?setLocale=*"
+    ],
+    [
+     "disallow",
+     "*?georedirect=*"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/*?term=*"
+    ],
+    [
+     "disallow",
+     "*?ref=*"
+    ],
+    [
+     "disallow",
+     "/*?view_source=*"
+    ],
+    [
+     "disallow",
+     "/*?view_medium=*"
+    ],
+    [
+     "disallow",
+     "/*?initialLeagueId=*"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "*_ga_*"
+    ],
+    [
+     "disallow",
+     "*/?_gl=*"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "*/api/*"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "*/videos/undefinedc_fill,w_360,ar_16:9,f_auto,q_auto,g_auto/undefined"
+    ],
+    [
+     "disallow",
+     "*/teams/mainNavigationChevron_icon.svg?*"
+    ],
+    [
+     "disallow",
+     "*/leagues/mainNavigationChevron_icon.svg?*"
+    ],
+    [
+     "disallow",
+     "*/undefinedc_fill,w_360,ar_16:9,f_auto,q_auto,g_auto/undefined"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "*/files/*"
+    ],
+    [
+     "disallow",
+     "*/wp-admin/*"
+    ],
+    [
+     "disallow",
+     "*/?*utm_newsbreak=*"
+    ],
+    [
+     "disallow",
+     "*/?*utm_content =*"
+    ],
+    [
+     "disallow",
+     "*/wp-content/*"
+    ],
+    [
+     "disallow",
+     "*/wp-includes/*"
+    ],
+    [
+     "disallow",
+     "*/app/*"
+    ],
+    [
+     "disallow",
+     "*/embed_code*"
+    ],
+    [
+     "disallow",
+     "*/{{url/*"
+    ],
+    [
+     "disallow",
+     "*/v2/*"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "twitterbot"
+   ],
+   "rules": [
+    [
+     "allow",
+     "*"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "facebookbot"
+   ],
+   "rules": [
+    [
+     "allow",
+     "*"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

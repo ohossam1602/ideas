@@ -1,0 +1,34 @@
+{
+ "time": 1798152061.87075,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ],
+    [
+     "disallow",
+     "/profile-transactions/*,*"
+    ],
+    [
+     "disallow",
+     "/profile-history/*,*"
+    ],
+    [
+     "disallow",
+     "/transakcje/*,*"
+    ],
+    [
+     "disallow",
+     "/notowania-historyczne/*,*"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

@@ -1,0 +1,34 @@
+{
+ "time": 1798156364.0530121,
+ "groups": [
+  {
+   "ua": [
+    "gptbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ],
+    [
+     "disallow",
+     "/api/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

@@ -1,0 +1,213 @@
+{
+ "time": 1798151873.1551213,
+ "groups": [
+  {
+   "ua": [
+    "googlebot-image"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/*"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "mediapartners-google*"
+   ],
+   "rules": [],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "google-extended",
+    "google-cloudvertexbot",
+    "googleother",
+    "applebot-extended",
+    "meta-webindexer",
+    "meta-externalagent",
+    "meta-externalfetcher",
+    "claudebot",
+    "claude-searchbot",
+    "claude-user",
+    "perplexitybot",
+    "perplexity-user",
+    "cohere-training-data-crawler",
+    "cohere-ai",
+    "ccbot",
+    "pangubot",
+    "petalbot",
+    "bytespider",
+    "diffbot",
+    "duckassistbot",
+    "mistralai-user",
+    "timpibot",
+    "webzio",
+    "webzio-extended",
+    "archive.org_bot",
+    "ia_archiver",
+    "ia_archiver-web.archive.org",
+    "heritrix",
+    "anthropic-ai",
+    "claude-web",
+    "facebookbot",
+    "omgilibot",
+    "youbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "amazonbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/feed/amazon-rss"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/cgi-bin/"
+    ],
+    [
+     "disallow",
+     "/wp/wp-admin/"
+    ],
+    [
+     "disallow",
+     "/wp/wp-includes/"
+    ],
+    [
+     "disallow",
+     "/wp/wp-content/"
+    ],
+    [
+     "disallow",
+     "/wp-content/plugins/"
+    ],
+    [
+     "disallow",
+     "/wp-content/mu_plugins/"
+    ],
+    [
+     "disallow",
+     "/wp-content/cache/"
+    ],
+    [
+     "disallow",
+     "/wp-content/themes/"
+    ],
+    [
+     "disallow",
+     "/trackback/"
+    ],
+    [
+     "disallow",
+     "/comments/"
+    ],
+    [
+     "disallow",
+     "/category/*/*"
+    ],
+    [
+     "disallow",
+     "*/trackback/"
+    ],
+    [
+     "disallow",
+     "*/comments/"
+    ],
+    [
+     "disallow",
+     "/search"
+    ],
+    [
+     "disallow",
+     "*/*comments="
+    ],
+    [
+     "disallow",
+     "*/*comments-page="
+    ],
+    [
+     "disallow",
+     "/services/*"
+    ],
+    [
+     "disallow",
+     "/com.condenast/yv8*"
+    ],
+    [
+     "disallow",
+     "/civis/account/"
+    ],
+    [
+     "disallow",
+     "/civis/members/"
+    ],
+    [
+     "disallow",
+     "/civis/attachments/"
+    ],
+    [
+     "disallow",
+     "/civis/goto/"
+    ],
+    [
+     "disallow",
+     "/civis/help/"
+    ],
+    [
+     "disallow",
+     "/civis/posts/"
+    ],
+    [
+     "disallow",
+     "/civis/login/"
+    ],
+    [
+     "disallow",
+     "/civis/search/"
+    ],
+    [
+     "disallow",
+     "/civis/admin.php"
+    ],
+    [
+     "disallow",
+     "/civis/threads/*in_iframe=1*"
+    ],
+    [
+     "disallow",
+     "/civis/threads/*wp_data=*"
+    ],
+    [
+     "disallow",
+     "*/toggle-*.json?"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

@@ -1,0 +1,70 @@
+{
+ "time": 1798188153.2755656,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/*buscar=*"
+    ],
+    [
+     "disallow",
+     "/*endDateEnd=*"
+    ],
+    [
+     "disallow",
+     "/*endDateIni=*"
+    ],
+    [
+     "disallow",
+     "/*endDate=*"
+    ],
+    [
+     "disallow",
+     "*isFinished=*"
+    ],
+    [
+     "disallow",
+     "*publishDateFrom=*"
+    ],
+    [
+     "disallow",
+     "*publishDateTo=*"
+    ],
+    [
+     "disallow",
+     "*country=*"
+    ],
+    [
+     "disallow",
+     "*province=*"
+    ],
+    [
+     "disallow",
+     "*location=*"
+    ],
+    [
+     "disallow",
+     "*saleType=*"
+    ],
+    [
+     "disallow",
+     "*qualityEscrapalia=*"
+    ],
+    [
+     "disallow",
+     "*/categoria/inmuebles*"
+    ],
+    [
+     "disallow",
+     "*/category/inmuebles*"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

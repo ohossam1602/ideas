@@ -1,0 +1,30 @@
+{
+ "time": 1798152187.0736368,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/feeds"
+    ],
+    [
+     "allow",
+     "/*/_/rsrc/"
+    ],
+    [
+     "allow",
+     "/_/atari/*"
+    ],
+    [
+     "disallow",
+     "/*/_/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

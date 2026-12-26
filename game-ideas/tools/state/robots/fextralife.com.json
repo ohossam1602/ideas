@@ -1,0 +1,158 @@
+{
+ "time": 1798154166.0937386,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/pixel.png*"
+    ],
+    [
+     "disallow",
+     "/search/"
+    ],
+    [
+     "disallow",
+     "/profile/"
+    ],
+    [
+     "disallow",
+     "/strpixel.png*"
+    ],
+    [
+     "disallow",
+     "/public/build/quill*"
+    ],
+    [
+     "disallow",
+     "/fetch/tag/*"
+    ],
+    [
+     "disallow",
+     "/comment-fetch/"
+    ],
+    [
+     "disallow",
+     "/comment-reply-fetch/"
+    ],
+    [
+     "disallow",
+     "/modules-fetch/"
+    ],
+    [
+     "disallow",
+     "/fetch/quick-rating-widgets/"
+    ],
+    [
+     "disallow",
+     "/tag/interaction-card/*"
+    ],
+    [
+     "disallow",
+     "/tag/search/db-home/"
+    ],
+    [
+     "disallow",
+     "/tag/search/listing-page/"
+    ],
+    [
+     "disallow",
+     "/mymodule/tag/"
+    ],
+    [
+     "disallow",
+     "/mymodule/vehicle-sub-model-year-tag/"
+    ],
+    [
+     "disallow",
+     "/mymodule/vehicle-sub-model-year-tag-trim/compare/"
+    ],
+    [
+     "disallow",
+     "/fetch/next/mural"
+    ],
+    [
+     "disallow",
+     "/fetch/next/mural/*"
+    ],
+    [
+     "disallow",
+     "/fetch/next/mural?*"
+    ],
+    [
+     "disallow",
+     "/wiki/*"
+    ],
+    [
+     "disallow",
+     "/author/*/page/"
+    ],
+    [
+     "disallow",
+     "/forums/report.php"
+    ],
+    [
+     "disallow",
+     "/forums/app.php"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "\"008\"",
+    "applebot-extended",
+    "bytespider",
+    "ccbot",
+    "claude-web",
+    "claudebot",
+    "diffbot",
+    "facebookbot",
+    "gptbot",
+    "httrack",
+    "nutch",
+    "offline explorer",
+    "scrapy",
+    "youbot",
+    "anthropic-ai",
+    "cohere-ai",
+    "omgili"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "chatgpt-user"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "amazonadbot"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

@@ -1,0 +1,82 @@
+{
+ "time": 1798152877.600633,
+ "groups": [
+  {
+   "ua": [
+    "mediapartners-google"
+   ],
+   "rules": [
+    [
+     "allow",
+     "*"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/account/"
+    ],
+    [
+     "disallow",
+     "/delete/"
+    ],
+    [
+     "disallow",
+     "/download/"
+    ],
+    [
+     "disallow",
+     "/logout/"
+    ],
+    [
+     "disallow",
+     "/removalrequest/"
+    ],
+    [
+     "disallow",
+     "/search?"
+    ],
+    [
+     "disallow",
+     "/1/"
+    ],
+    [
+     "disallow",
+     "/2/"
+    ],
+    [
+     "allow",
+     "/3/account"
+    ],
+    [
+     "allow",
+     "/3/configuration"
+    ],
+    [
+     "allow",
+     "/3/gallery"
+    ],
+    [
+     "allow",
+     "/3/folders"
+    ],
+    [
+     "allow",
+     "/3/tags"
+    ],
+    [
+     "disallow",
+     "/3/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

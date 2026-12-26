@@ -1,0 +1,42 @@
+{
+ "time": 1798151513.217732,
+ "groups": [
+  {
+   "ua": [
+    "ia_archiver"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/ist/"
+    ],
+    [
+     "disallow",
+     "/ajax/"
+    ],
+    [
+     "allow",
+     "/ajax/S012_kalendarz.asp*"
+    ],
+    [
+     "allow",
+     "/ajax/porownywarka.asp*"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

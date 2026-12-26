@@ -1,0 +1,86 @@
+{
+ "time": 1798151547.308827,
+ "groups": [
+  {
+   "ua": [
+    "amazonbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/wp-json/oembed/"
+    ],
+    [
+     "disallow",
+     "/*/attachment/"
+    ],
+    [
+     "disallow",
+     "/wp-admin/"
+    ],
+    [
+     "disallow",
+     "/?s=*"
+    ],
+    [
+     "disallow",
+     "/search/*"
+    ],
+    [
+     "disallow",
+     "/page/"
+    ],
+    [
+     "disallow",
+     "/*/page/"
+    ],
+    [
+     "disallow",
+     "/feed/"
+    ],
+    [
+     "disallow",
+     "/*/feed/"
+    ],
+    [
+     "disallow",
+     "/wp-json/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ],
+    [
+     "disallow",
+     "/wp-json/oembed/"
+    ],
+    [
+     "disallow",
+     "/*/attachment/"
+    ],
+    [
+     "disallow",
+     "/wp-admin/"
+    ],
+    [
+     "disallow",
+     "/?s=*"
+    ],
+    [
+     "disallow",
+     "/search/*"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

@@ -1,0 +1,18 @@
+{
+ "time": 1798154575.782866,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/wikipedia/commons/archive/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

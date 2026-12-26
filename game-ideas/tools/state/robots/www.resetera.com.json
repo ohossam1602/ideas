@@ -1,0 +1,178 @@
+{
+ "time": 1798152567.258215,
+ "groups": [
+  {
+   "ua": [
+    "ahrefsbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "gptbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "chatgpt-user"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "google-extended"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "applebot-extended"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/account-confirmation/"
+    ],
+    [
+     "disallow",
+     "/lost-password/"
+    ],
+    [
+     "disallow",
+     "/cdn-cgi/"
+    ],
+    [
+     "disallow",
+     "/whats-new/"
+    ],
+    [
+     "disallow",
+     "/find-new/"
+    ],
+    [
+     "disallow",
+     "/account/"
+    ],
+    [
+     "disallow",
+     "/attachments/"
+    ],
+    [
+     "disallow",
+     "/goto/"
+    ],
+    [
+     "disallow",
+     "/login/"
+    ],
+    [
+     "disallow",
+     "/search/"
+    ],
+    [
+     "disallow",
+     "/admin.php"
+    ],
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "yandex"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/account-confirmation/"
+    ],
+    [
+     "disallow",
+     "/lost-password/"
+    ],
+    [
+     "disallow",
+     "/cdn-cgi/"
+    ],
+    [
+     "disallow",
+     "/whats-new/"
+    ],
+    [
+     "disallow",
+     "/find-new/"
+    ],
+    [
+     "disallow",
+     "/account/"
+    ],
+    [
+     "disallow",
+     "/attachments/"
+    ],
+    [
+     "disallow",
+     "/goto/"
+    ],
+    [
+     "disallow",
+     "/login/"
+    ],
+    [
+     "disallow",
+     "/search/"
+    ],
+    [
+     "disallow",
+     "/admin.php"
+    ],
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 1.0
+  }
+ ],
+ "note": ""
+}

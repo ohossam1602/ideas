@@ -1,0 +1,737 @@
+{
+ "time": 1798152158.3589847,
+ "groups": [
+  {
+   "ua": [
+    "orthogaffe"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "ubicrawler"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "doc"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "zao"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "gsa-crawler"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "sitecheck.internetseer.com"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "zealbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "amazonadbot"
+   ],
+   "rules": [],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "msiecrawler"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "sitesnagger"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "webstripper"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "webcopier"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "fetch"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "offline explorer"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "teleport"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "teleportpro"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "webzip"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "linko"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "httrack"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "microsoft.url.control"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "xenu"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "larbin"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "libwww"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "zyborg"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "download ninja"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "wget"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "grub-client"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "k2spider"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "npbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "webreaper"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "cncdialer"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "maxthon"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "mj12bot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "slurp"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/wp-content/"
+    ],
+    [
+     "disallow",
+     "/wp-admin/"
+    ],
+    [
+     "disallow",
+     "/wp-includes/"
+    ],
+    [
+     "disallow",
+     "/wpi/"
+    ],
+    [
+     "disallow",
+     "/trackback/"
+    ],
+    [
+     "disallow",
+     "/*/*/*/feed.xml"
+    ],
+    [
+     "allow",
+     "/retro/*"
+    ],
+    [
+     "disallow",
+     "/retro"
+    ],
+    [
+     "disallow",
+     "/login.php/"
+    ],
+    [
+     "disallow",
+     "/frontend.php/"
+    ],
+    [
+     "disallow",
+     "/api/1.0/migration"
+    ],
+    [
+     "disallow",
+     "/server"
+    ],
+    [
+     "disallow",
+     "/queue"
+    ],
+    [
+     "disallow",
+     "/mobile.php/"
+    ],
+    [
+     "disallow",
+     "/app.php/"
+    ],
+    [
+     "disallow",
+     "/main.php/"
+    ],
+    [
+     "disallow",
+     "/approve"
+    ],
+    [
+     "disallow",
+     "/duplicate"
+    ],
+    [
+     "disallow",
+     "/1018282"
+    ],
+    [
+     "disallow",
+     "/api/"
+    ],
+    [
+     "disallow",
+     "/c/"
+    ],
+    [
+     "disallow",
+     "/morepostcomments"
+    ],
+    [
+     "disallow",
+     "/offtopic"
+    ],
+    [
+     "disallow",
+     "/pda"
+    ],
+    [
+     "disallow",
+     "/preview-main/*"
+    ],
+    [
+     "disallow",
+     "/tracker"
+    ],
+    [
+     "disallow",
+     "/clubcampusparty"
+    ],
+    [
+     "disallow",
+     "/entraenatrix"
+    ],
+    [
+     "disallow",
+     "/espaciohpultrabook"
+    ],
+    [
+     "disallow",
+     "/espaciohtcone"
+    ],
+    [
+     "disallow",
+     "/espaciohuawei"
+    ],
+    [
+     "disallow",
+     "/espaciolgseriex"
+    ],
+    [
+     "disallow",
+     "/espaciolumia"
+    ],
+    [
+     "disallow",
+     "/espacionokia"
+    ],
+    [
+     "disallow",
+     "/espaciotecnologiasford"
+    ],
+    [
+     "disallow",
+     "/espaciotoshiba"
+    ],
+    [
+     "disallow",
+     "/lgmobile"
+    ],
+    [
+     "disallow",
+     "/espaciovisa"
+    ],
+    [
+     "disallow",
+     "/movistartv"
+    ],
+    [
+     "disallow",
+     "/mundogalaxy"
+    ],
+    [
+     "disallow",
+     "/nuevoestilodeti"
+    ],
+    [
+     "disallow",
+     "/philipssmarttv"
+    ],
+    [
+     "disallow",
+     "/tecnologiakia"
+    ],
+    [
+     "disallow",
+     "/vivephilipstv"
+    ],
+    [
+     "disallow",
+     "/vodafoneadslafondo"
+    ],
+    [
+     "disallow",
+     "/wishlistpremiosxataka"
+    ],
+    [
+     "disallow",
+     "/.well-known/amphtml/apikey.pub"
+    ],
+    [
+     "disallow",
+     "/expertos/respuestas/*"
+    ],
+    [
+     "disallow",
+     "/usuario/*"
+    ],
+    [
+     "disallow",
+     "/busqueda?"
+    ],
+    [
+     "disallow",
+     "/search?q="
+    ],
+    [
+     "disallow",
+     "/frontend_dev.php/"
+    ],
+    [
+     "disallow",
+     "/*?render=login"
+    ],
+    [
+     "disallow",
+     "/*?render=menu"
+    ],
+    [
+     "disallow",
+     "/*&render=login"
+    ],
+    [
+     "disallow",
+     "/*&render=menu"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "ai2bot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "chatglm"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "chatglm-spider"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "cohere-training-data-crawler"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "diffbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "omigilibot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "petalbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "youbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

@@ -1,0 +1,30 @@
+{
+ "time": 1798153561.8116388,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/print/*"
+    ],
+    [
+     "disallow",
+     "/admin"
+    ],
+    [
+     "disallow",
+     "/api"
+    ],
+    [
+     "disallow",
+     "/pai-asset/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

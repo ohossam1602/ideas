@@ -1,0 +1,18 @@
+{
+ "time": 1798155919.4887204,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/shadowbox/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

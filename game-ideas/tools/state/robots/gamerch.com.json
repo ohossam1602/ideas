@@ -1,0 +1,26 @@
+{
+ "time": 1798155508.6133308,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/*/entry/*/comment/"
+    ],
+    [
+     "disallow",
+     "/auth/"
+    ],
+    [
+     "disallow",
+     "/*/jump"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

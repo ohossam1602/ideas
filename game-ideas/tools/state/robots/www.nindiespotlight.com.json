@@ -1,0 +1,74 @@
+{
+ "time": 1798151589.3743813,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/App_Data/"
+    ],
+    [
+     "disallow",
+     "/auth/"
+    ],
+    [
+     "disallow",
+     "/blocks/"
+    ],
+    [
+     "disallow",
+     "/cfc/"
+    ],
+    [
+     "disallow",
+     "/login/"
+    ],
+    [
+     "disallow",
+     "/test/"
+    ],
+    [
+     "allow",
+     "/assets/jquery/"
+    ],
+    [
+     "allow",
+     "/assets/js/"
+    ],
+    [
+     "allow",
+     "/assets/vendor/font-awesome/"
+    ],
+    [
+     "allow",
+     "/assets/vendor/bootstrap-icons/"
+    ],
+    [
+     "allow",
+     "/assets/vendor/tiny-slider/"
+    ],
+    [
+     "allow",
+     "/assets/vendor/plyr/"
+    ],
+    [
+     "allow",
+     "/assets/vendor/glightbox/"
+    ],
+    [
+     "allow",
+     "/assets/vendor/bootstrap/"
+    ],
+    [
+     "allow",
+     "/assets/vendor/imagesLoaded/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

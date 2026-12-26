@@ -1,0 +1,18 @@
+{
+ "time": 1797896277.2192926,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": "robots.txt: SSLError at dollars.officialfan.proboards.com"
+}

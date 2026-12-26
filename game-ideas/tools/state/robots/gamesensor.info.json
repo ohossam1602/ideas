@@ -1,0 +1,53 @@
+{
+ "time": 1798152829.681296,
+ "groups": [
+  {
+   "ua": [
+    "shapbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/compare"
+    ],
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 1.0
+  },
+  {
+   "ua": [
+    "mj12bot",
+    "dotbot",
+    "barkrowler",
+    "dataforseobot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/compare"
+    ],
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

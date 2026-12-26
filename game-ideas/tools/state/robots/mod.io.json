@@ -1,0 +1,55 @@
+{
+ "time": 1798155511.3829486,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "amazonbot",
+    "applebot-extended",
+    "bytespider",
+    "ccbot",
+    "claudebot",
+    "diffbot",
+    "facebookbot",
+    "google-extended",
+    "gptbot",
+    "meta-externalagent",
+    "omgili",
+    "scrapy",
+    "timpibot",
+    "webzio-extended"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/bugbounty"
+    ],
+    [
+     "allow",
+     "/legal/bugbounty"
+    ],
+    [
+     "allow",
+     "/.well-known/"
+    ],
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

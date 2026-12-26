@@ -1,0 +1,208 @@
+{
+ "time": 1798152052.4321108,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ],
+    [
+     "disallow",
+     "/wp-admin/"
+    ],
+    [
+     "allow",
+     "/wp-admin/admin-ajax.php"
+    ],
+    [
+     "disallow",
+     "/old-images/"
+    ],
+    [
+     "disallow",
+     "/oovvuu/"
+    ],
+    [
+     "disallow",
+     "/wp-content/ftp/"
+    ],
+    [
+     "disallow",
+     "/wp-content/upgrade/"
+    ],
+    [
+     "disallow",
+     "/wp-content/upgrade-temp-backup/"
+    ],
+    [
+     "disallow",
+     "/wp-content/uploads/colorado/"
+    ],
+    [
+     "disallow",
+     "/wp-content/uploads/logs/"
+    ],
+    [
+     "disallow",
+     "/wp-content/uploads/pongrass/"
+    ],
+    [
+     "disallow",
+     "/wp-content/uploads/redux/"
+    ],
+    [
+     "disallow",
+     "/wp-content/uploads/wp"
+    ],
+    [
+     "disallow",
+     "/wp-content/uploads/Short"
+    ],
+    [
+     "disallow",
+     "/?_attachment_id"
+    ],
+    [
+     "disallow",
+     "/?q="
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "googlebot"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "googlebot-news"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "facebookbot"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "google-extended"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "gptbot"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "amazonbot"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "googleother"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/cars-for-sale/"
+    ],
+    [
+     "disallow",
+     "/*/cars-for-sale/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "petalbot",
+    "baiduspider",
+    "perplexitybot",
+    "exasearchbot",
+    "dotbot",
+    "dataforseobot",
+    "cartographerbot",
+    "generalretrievalbot",
+    "awariobot",
+    "awariosmartbot",
+    "mediahubbot",
+    "mirendilbot",
+    "freeserpaibot",
+    "trendictionbot",
+    "tphotobot",
+    "linkupbot",
+    "cikisibot",
+    "seltzsitemapfetcher",
+    "neticle",
+    "seeronnewssourceengine",
+    "gnowitnewsbot",
+    "archymapnews",
+    "veille-presse",
+    "multimodal-image-fetch",
+    "pressportcrawler",
+    "webdexy-newsbot",
+    "webdexy-bot",
+    "jambot",
+    "pmservice",
+    "claudebot",
+    "reflectionbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

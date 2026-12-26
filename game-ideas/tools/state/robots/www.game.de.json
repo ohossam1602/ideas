@@ -1,0 +1,278 @@
+{
+ "time": 1798152050.4579978,
+ "groups": [
+  {
+   "ua": [
+    "gptbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/guides/guide-zur-betrieblichen-mitbestimmung/"
+    ],
+    [
+     "disallow",
+     "/sepa-lastschriftmandat-fuer-mitgliedsbeitraege/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "chatgpt"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/guides/guide-zur-betrieblichen-mitbestimmung/"
+    ],
+    [
+     "disallow",
+     "/sepa-lastschriftmandat-fuer-mitgliedsbeitraege/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "chatgpt-user"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/guides/guide-zur-betrieblichen-mitbestimmung/"
+    ],
+    [
+     "disallow",
+     "/sepa-lastschriftmandat-fuer-mitgliedsbeitraege/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "ccbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/guides/guide-zur-betrieblichen-mitbestimmung/"
+    ],
+    [
+     "disallow",
+     "/sepa-lastschriftmandat-fuer-mitgliedsbeitraege/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "google-extended"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/guides/guide-zur-betrieblichen-mitbestimmung/"
+    ],
+    [
+     "disallow",
+     "/sepa-lastschriftmandat-fuer-mitgliedsbeitraege/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "bingai"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/guides/guide-zur-betrieblichen-mitbestimmung/"
+    ],
+    [
+     "disallow",
+     "/sepa-lastschriftmandat-fuer-mitgliedsbeitraege/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "perplexitybot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/guides/guide-zur-betrieblichen-mitbestimmung/"
+    ],
+    [
+     "disallow",
+     "/sepa-lastschriftmandat-fuer-mitgliedsbeitraege/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "perplexity"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/guides/guide-zur-betrieblichen-mitbestimmung/"
+    ],
+    [
+     "disallow",
+     "/sepa-lastschriftmandat-fuer-mitgliedsbeitraege/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "xai"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/guides/guide-zur-betrieblichen-mitbestimmung/"
+    ],
+    [
+     "disallow",
+     "/sepa-lastschriftmandat-fuer-mitgliedsbeitraege/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "xai-bot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/guides/guide-zur-betrieblichen-mitbestimmung/"
+    ],
+    [
+     "disallow",
+     "/sepa-lastschriftmandat-fuer-mitgliedsbeitraege/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "anthropic"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/guides/guide-zur-betrieblichen-mitbestimmung/"
+    ],
+    [
+     "disallow",
+     "/sepa-lastschriftmandat-fuer-mitgliedsbeitraege/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "anthropicai"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/guides/guide-zur-betrieblichen-mitbestimmung/"
+    ],
+    [
+     "disallow",
+     "/sepa-lastschriftmandat-fuer-mitgliedsbeitraege/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "mistral"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/guides/guide-zur-betrieblichen-mitbestimmung/"
+    ],
+    [
+     "disallow",
+     "/sepa-lastschriftmandat-fuer-mitgliedsbeitraege/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "mistral.ai"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/guides/guide-zur-betrieblichen-mitbestimmung/"
+    ],
+    [
+     "disallow",
+     "/sepa-lastschriftmandat-fuer-mitgliedsbeitraege/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "mistralbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/guides/guide-zur-betrieblichen-mitbestimmung/"
+    ],
+    [
+     "disallow",
+     "/sepa-lastschriftmandat-fuer-mitgliedsbeitraege/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "openai"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/guides/guide-zur-betrieblichen-mitbestimmung/"
+    ],
+    [
+     "disallow",
+     "/sepa-lastschriftmandat-fuer-mitgliedsbeitraege/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/guides/guide-zur-betrieblichen-mitbestimmung/"
+    ],
+    [
+     "disallow",
+     "/sepa-lastschriftmandat-fuer-mitgliedsbeitraege/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

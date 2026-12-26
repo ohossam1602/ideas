@@ -1,0 +1,66 @@
+{
+ "time": 1798152029.1676803,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/called"
+    ],
+    [
+     "disallow",
+     "/Module"
+    ],
+    [
+     "disallow",
+     "/Classic"
+    ],
+    [
+     "disallow",
+     "/SM/Unsupported"
+    ],
+    [
+     "disallow",
+     "/Unavailable"
+    ],
+    [
+     "disallow",
+     "/?q="
+    ],
+    [
+     "disallow",
+     "/*/search"
+    ],
+    [
+     "disallow",
+     "/fr/recherche"
+    ],
+    [
+     "disallow",
+     "/en/search"
+    ],
+    [
+     "disallow",
+     "/de/suche"
+    ],
+    [
+     "disallow",
+     "/es/busquedas"
+    ],
+    [
+     "disallow",
+     "/it/ricerca"
+    ],
+    [
+     "disallow",
+     "/pt/busca"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

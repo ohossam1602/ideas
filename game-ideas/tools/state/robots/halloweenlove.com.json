@@ -1,0 +1,38 @@
+{
+ "time": 1798151800.0720012,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/countdown"
+    ],
+    [
+     "disallow",
+     "/*?*"
+    ],
+    [
+     "disallow",
+     "/*?"
+    ],
+    [
+     "disallow",
+     "/wp-login.php"
+    ],
+    [
+     "disallow",
+     "/wp-register.php"
+    ],
+    [
+     "disallow",
+     "/bad/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

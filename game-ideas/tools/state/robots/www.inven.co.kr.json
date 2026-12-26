@@ -1,0 +1,121 @@
+{
+ "time": 1798155356.1397607,
+ "groups": [
+  {
+   "ua": [
+    "mediapartners-google"
+   ],
+   "rules": [],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "wget"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/board/prevnext.php"
+    ],
+    [
+     "disallow",
+     "/board/lineagem/5059/"
+    ],
+    [
+     "disallow",
+     "/board/lineagem/5076/"
+    ],
+    [
+     "disallow",
+     "/board/blackm/5176/"
+    ],
+    [
+     "disallow",
+     "/board/blackm/5167/"
+    ],
+    [
+     "disallow",
+     "/board/lineagem/5030/"
+    ],
+    [
+     "disallow",
+     "/board/teram/5184/"
+    ],
+    [
+     "disallow",
+     "/board/tera/4271/"
+    ],
+    [
+     "disallow",
+     "/board/archeage/2648/"
+    ],
+    [
+     "disallow",
+     "/board/archeage/2837/"
+    ],
+    [
+     "disallow",
+     "/board/hs/3655/"
+    ],
+    [
+     "disallow",
+     "/board/ff14/4446/"
+    ],
+    [
+     "disallow",
+     "/board/dchild/4945/"
+    ],
+    [
+     "disallow",
+     "/bts/"
+    ],
+    [
+     "disallow",
+     "/common/admin/"
+    ],
+    [
+     "disallow",
+     "/env/"
+    ],
+    [
+     "disallow",
+     "/mobile/board/prevnext.php"
+    ],
+    [
+     "disallow",
+     "/mobile/powerbbs/prevnext.php"
+    ],
+    [
+     "disallow",
+     "/staff/"
+    ],
+    [
+     "disallow",
+     "/test/"
+    ],
+    [
+     "disallow",
+     "/search/"
+    ],
+    [
+     "disallow",
+     "/webzine/prevnext.php"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

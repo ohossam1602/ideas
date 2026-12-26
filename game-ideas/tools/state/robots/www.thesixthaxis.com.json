@@ -1,0 +1,42 @@
+{
+ "time": 1798151740.1803646,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/wp-admin/"
+    ],
+    [
+     "disallow",
+     "/forum/"
+    ],
+    [
+     "disallow",
+     "/bbforums/"
+    ],
+    [
+     "disallow",
+     "/vertical/"
+    ]
+   ],
+   "delay": 15.0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/wp-content/uploads/wp-import-export-lite/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

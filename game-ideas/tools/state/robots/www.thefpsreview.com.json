@@ -1,0 +1,298 @@
+{
+ "time": 1798153192.8847167,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/tag/"
+    ],
+    [
+     "disallow",
+     "/search/"
+    ],
+    [
+     "disallow",
+     "/?s="
+    ],
+    [
+     "disallow",
+     "/tdb_templates/"
+    ],
+    [
+     "disallow",
+     "/premium-content/"
+    ],
+    [
+     "disallow",
+     "/page/*/?s="
+    ],
+    [
+     "disallow",
+     "/*?filter_by"
+    ],
+    [
+     "disallow",
+     "/*?amp"
+    ],
+    [
+     "disallow",
+     "/*?wordfence"
+    ],
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "dataforseobot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/tag/"
+    ],
+    [
+     "disallow",
+     "/search/"
+    ],
+    [
+     "disallow",
+     "/?s="
+    ],
+    [
+     "disallow",
+     "/tdb_templates/"
+    ],
+    [
+     "disallow",
+     "/premium-content/"
+    ],
+    [
+     "disallow",
+     "/page/*/?s="
+    ],
+    [
+     "disallow",
+     "/*?filter_by"
+    ],
+    [
+     "disallow",
+     "/*?amp"
+    ],
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 15.0
+  },
+  {
+   "ua": [
+    "semrushbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/tag/"
+    ],
+    [
+     "disallow",
+     "/search/"
+    ],
+    [
+     "disallow",
+     "/?s="
+    ],
+    [
+     "disallow",
+     "/tdb_templates/"
+    ],
+    [
+     "disallow",
+     "/premium-content/"
+    ],
+    [
+     "disallow",
+     "/page/*/?s="
+    ],
+    [
+     "disallow",
+     "/*?filter_by"
+    ],
+    [
+     "disallow",
+     "/*?amp"
+    ],
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 15.0
+  },
+  {
+   "ua": [
+    "shapbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/tag/"
+    ],
+    [
+     "disallow",
+     "/search/"
+    ],
+    [
+     "disallow",
+     "/?s="
+    ],
+    [
+     "disallow",
+     "/tdb_templates/"
+    ],
+    [
+     "disallow",
+     "/premium-content/"
+    ],
+    [
+     "disallow",
+     "/page/*/?s="
+    ],
+    [
+     "disallow",
+     "/*?filter_by"
+    ],
+    [
+     "disallow",
+     "/*?amp"
+    ],
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 15.0
+  },
+  {
+   "ua": [
+    "ahrefssiteaudit"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/tag/"
+    ],
+    [
+     "disallow",
+     "/search/"
+    ],
+    [
+     "disallow",
+     "/?s="
+    ],
+    [
+     "disallow",
+     "/tdb_templates/"
+    ],
+    [
+     "disallow",
+     "/premium-content/"
+    ],
+    [
+     "disallow",
+     "/page/*/?s="
+    ],
+    [
+     "disallow",
+     "/*?filter_by"
+    ],
+    [
+     "disallow",
+     "/*?amp"
+    ],
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 15.0
+  },
+  {
+   "ua": [
+    "ahrefsbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/tag/"
+    ],
+    [
+     "disallow",
+     "/search/"
+    ],
+    [
+     "disallow",
+     "/?s="
+    ],
+    [
+     "disallow",
+     "/tdb_templates/"
+    ],
+    [
+     "disallow",
+     "/premium-content/"
+    ],
+    [
+     "disallow",
+     "/page/*/?s="
+    ],
+    [
+     "disallow",
+     "/*?filter_by"
+    ],
+    [
+     "disallow",
+     "/*?amp"
+    ],
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 15.0
+  },
+  {
+   "ua": [
+    "piplbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "imagesiftbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

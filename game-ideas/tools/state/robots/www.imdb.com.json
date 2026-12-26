@@ -1,0 +1,168 @@
+{
+ "time": 1798152419.1472955,
+ "groups": [
+  {
+   "ua": [
+    "googlebot",
+    "googlebot-image",
+    "googlebot-video",
+    "google-pagerenderer",
+    "google-inspectiontool",
+    "google-safety",
+    "google-site-verification",
+    "adsbot-google",
+    "adsbot-google-mobile",
+    "chrome-lighthouse",
+    "storebot-google",
+    "mediapartners-google",
+    "googlestructureddata",
+    "google-read-aloud",
+    "bingbot",
+    "applebot",
+    "duckduckbot",
+    "duckassistbot",
+    "baiduspider",
+    "sogou",
+    "mojeekbot",
+    "facebookexternalhit",
+    "twitterbot",
+    "pinterestbot",
+    "linkedinbot",
+    "whatsapp",
+    "telegrambot",
+    "discordbot",
+    "snapchat",
+    "slackbot-linkexpanding",
+    "amazonbot",
+    "amzn-searchbot",
+    "amzn-user",
+    "claritybot",
+    "citoid"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ],
+    [
+     "disallow",
+     "/register"
+    ],
+    [
+     "disallow",
+     "/*/register"
+    ],
+    [
+     "disallow",
+     "/registration/"
+    ],
+    [
+     "disallow",
+     "/*/registration/"
+    ],
+    [
+     "disallow",
+     "/search/title/*"
+    ],
+    [
+     "disallow",
+     "/*/search/title/*"
+    ],
+    [
+     "disallow",
+     "/search/name/*"
+    ],
+    [
+     "disallow",
+     "/*/search/name/*"
+    ],
+    [
+     "disallow",
+     "/find"
+    ],
+    [
+     "disallow",
+     "/*/find"
+    ],
+    [
+     "disallow",
+     "/find/"
+    ],
+    [
+     "disallow",
+     "/*/find/"
+    ],
+    [
+     "disallow",
+     "/contribute/*"
+    ],
+    [
+     "disallow",
+     "/*/contribute/*"
+    ],
+    [
+     "disallow",
+     "/title/*/review/*"
+    ],
+    [
+     "disallow",
+     "/*/title/*/review/*"
+    ],
+    [
+     "disallow",
+     "/title/*/reviews"
+    ],
+    [
+     "disallow",
+     "/*/title/*/reviews"
+    ],
+    [
+     "disallow",
+     "/user/ur*/reviews"
+    ],
+    [
+     "disallow",
+     "/*/user/ur*/reviews"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "amazonadbot"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "__usage_ai-training"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

@@ -1,0 +1,60 @@
+{
+ "time": 1798153333.2114751,
+ "groups": [
+  {
+   "ua": [
+    "gptbot",
+    "claudebot",
+    "google-extended"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ],
+    [
+     "disallow",
+     "/*?*conversation="
+    ],
+    [
+     "disallow",
+     "/*?*messageId="
+    ],
+    [
+     "disallow",
+     "/*?*searchResult="
+    ],
+    [
+     "disallow",
+     "/*?*notificationId="
+    ],
+    [
+     "disallow",
+     "/*?*wtime="
+    ],
+    [
+     "disallow",
+     "/*?*wvideo="
+    ],
+    [
+     "disallow",
+     "/*?*openSurvey="
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

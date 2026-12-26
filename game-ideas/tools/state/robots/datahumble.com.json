@@ -1,0 +1,70 @@
+{
+ "time": 1798151931.7817354,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sitemap.xml"
+    ],
+    [
+     "allow",
+     "/_next/static/"
+    ],
+    [
+     "disallow",
+     "/_next/data/"
+    ],
+    [
+     "disallow",
+     "/*?_rsc="
+    ],
+    [
+     "disallow",
+     "/*?page=*"
+    ],
+    [
+     "disallow",
+     "/sntry-check"
+    ],
+    [
+     "disallow",
+     "/profile"
+    ],
+    [
+     "disallow",
+     "/profile/"
+    ],
+    [
+     "disallow",
+     "/admin/"
+    ],
+    [
+     "disallow",
+     "/login"
+    ],
+    [
+     "disallow",
+     "/register"
+    ],
+    [
+     "disallow",
+     "/api/"
+    ],
+    [
+     "disallow",
+     "/auth/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

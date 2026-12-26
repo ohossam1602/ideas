@@ -1,0 +1,82 @@
+{
+ "time": 1798152361.9108627,
+ "groups": [
+  {
+   "ua": [
+    "facebookexternalhit"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ],
+    [
+     "allow",
+     "/_next/data"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "meta-externalagent"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ],
+    [
+     "allow",
+     "/_next/data"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "tiktokspyder"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ],
+    [
+     "allow",
+     "/_next/data"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ],
+    [
+     "disallow",
+     "/.next/"
+    ],
+    [
+     "disallow",
+     "/_next/data"
+    ],
+    [
+     "disallow",
+     "/preview/"
+    ],
+    [
+     "disallow",
+     "/undefined/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

@@ -1,0 +1,216 @@
+{
+ "time": 1798152099.1824727,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/w/api.php?action=mobileview&"
+    ],
+    [
+     "allow",
+     "/w/load.php?"
+    ],
+    [
+     "disallow",
+     "/w/"
+    ],
+    [
+     "disallow",
+     "/geoip"
+    ],
+    [
+     "disallow",
+     "/rest_v1/"
+    ],
+    [
+     "disallow",
+     "/*?action="
+    ],
+    [
+     "disallow",
+     "/*?*&action="
+    ],
+    [
+     "disallow",
+     "/*?veaction="
+    ],
+    [
+     "disallow",
+     "/*?*&veaction="
+    ],
+    [
+     "disallow",
+     "/*?mobileaction="
+    ],
+    [
+     "disallow",
+     "/*?*&mobileaction="
+    ],
+    [
+     "disallow",
+     "/*?diff="
+    ],
+    [
+     "disallow",
+     "/*?*&diff="
+    ],
+    [
+     "disallow",
+     "/*?curid="
+    ],
+    [
+     "disallow",
+     "/*?*&curid="
+    ],
+    [
+     "disallow",
+     "/*?oldid="
+    ],
+    [
+     "disallow",
+     "/*?*&oldid="
+    ],
+    [
+     "disallow",
+     "/wiki/Special:"
+    ],
+    [
+     "disallow",
+     "/Special:"
+    ],
+    [
+     "disallow",
+     "/metawiki/wiki/Special:"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "semrushbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "ahrefsbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "bytespider"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "petalbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "dotbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "megaindex"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "serpstatbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "barkrowler"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "seekportbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "mj12bot"
+   ],
+   "rules": [],
+   "delay": 10.0
+  },
+  {
+   "ua": [
+    "yandexbot"
+   ],
+   "rules": [],
+   "delay": 2.5
+  }
+ ],
+ "note": ""
+}

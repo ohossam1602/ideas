@@ -1,0 +1,122 @@
+{
+ "time": 1798152957.9614003,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/wp/wp-admin/"
+    ],
+    [
+     "disallow",
+     "/wp/?"
+    ],
+    [
+     "disallow",
+     "/wp/wp-login.php"
+    ],
+    [
+     "disallow",
+     "/login/"
+    ],
+    [
+     "disallow",
+     "/feed/"
+    ],
+    [
+     "disallow",
+     "/comments/feed/"
+    ],
+    [
+     "disallow",
+     "/trackback/"
+    ],
+    [
+     "disallow",
+     "/*/*?dmode="
+    ],
+    [
+     "disallow",
+     "/*/attachment/*"
+    ],
+    [
+     "allow",
+     "/wp-content/uploads/"
+    ],
+    [
+     "disallow",
+     "/eyeblaster"
+    ],
+    [
+     "disallow",
+     "/addineyeV2.html"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "googlebot-image"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/wp-content/uploads/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "msnbot-media"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/wp-content/uploads/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "msnbot_mobile"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "googlebot-mobile"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "mediapartners-google"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

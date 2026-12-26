@@ -1,0 +1,226 @@
+{
+ "time": 1798153911.384349,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/account/"
+    ],
+    [
+     "disallow",
+     "/admin"
+    ],
+    [
+     "disallow",
+     "/ajax/"
+    ],
+    [
+     "disallow",
+     "/area/"
+    ],
+    [
+     "disallow",
+     "/cdstub/"
+    ],
+    [
+     "disallow",
+     "/cdtoc/attach"
+    ],
+    [
+     "disallow",
+     "/collection/"
+    ],
+    [
+     "disallow",
+     "/edit/"
+    ],
+    [
+     "disallow",
+     "/*/edits"
+    ],
+    [
+     "disallow",
+     "/election/"
+    ],
+    [
+     "disallow",
+     "/elections"
+    ],
+    [
+     "disallow",
+     "/isrc/"
+    ],
+    [
+     "disallow",
+     "/iswc/"
+    ],
+    [
+     "disallow",
+     "/login"
+    ],
+    [
+     "disallow",
+     "/oauth2"
+    ],
+    [
+     "disallow",
+     "/otherlookup"
+    ],
+    [
+     "disallow",
+     "/partners/"
+    ],
+    [
+     "disallow",
+     "/rating/"
+    ],
+    [
+     "disallow",
+     "/recording/"
+    ],
+    [
+     "disallow",
+     "/register"
+    ],
+    [
+     "disallow",
+     "/report/"
+    ],
+    [
+     "disallow",
+     "/reports"
+    ],
+    [
+     "disallow",
+     "/search"
+    ],
+    [
+     "disallow",
+     "/set-beta-preference"
+    ],
+    [
+     "disallow",
+     "/set-language/"
+    ],
+    [
+     "disallow",
+     "/tag/"
+    ],
+    [
+     "disallow",
+     "/taglookup"
+    ],
+    [
+     "disallow",
+     "/tags"
+    ],
+    [
+     "disallow",
+     "/test/"
+    ],
+    [
+     "disallow",
+     "/toggle-legacy-browser"
+    ],
+    [
+     "disallow",
+     "/tops/"
+    ],
+    [
+     "disallow",
+     "/track/"
+    ],
+    [
+     "disallow",
+     "/url/"
+    ],
+    [
+     "disallow",
+     "/user/"
+    ],
+    [
+     "disallow",
+     "/ws"
+    ]
+   ],
+   "delay": 2.0
+  },
+  {
+   "ua": [
+    "ia_archiver"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 1.0
+  },
+  {
+   "ua": [
+    "ahrefsbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "crazywebcrawler-spider"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "semrushbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "semrushbot-sa"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "dotbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

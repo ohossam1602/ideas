@@ -1,0 +1,18 @@
+{
+ "time": 1797894685.1337013,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": "robots.txt: SSLError at thesoundarchitect.co.uk"
+}

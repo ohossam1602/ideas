@@ -1,0 +1,74 @@
+{
+ "time": 1798155430.18545,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/?key"
+    ],
+    [
+     "disallow",
+     "/?s=thanks"
+    ],
+    [
+     "disallow",
+     "/checkout"
+    ],
+    [
+     "disallow",
+     "/membership/checkout"
+    ],
+    [
+     "disallow",
+     "/order/"
+    ],
+    [
+     "disallow",
+     "/home/"
+    ],
+    [
+     "disallow",
+     "/user"
+    ],
+    [
+     "disallow",
+     "/store/wishlist"
+    ],
+    [
+     "disallow",
+     "/store/*/age-gate"
+    ],
+    [
+     "disallow",
+     "/gift/"
+    ],
+    [
+     "disallow",
+     "/auth/"
+    ],
+    [
+     "disallow",
+     "/api/"
+    ],
+    [
+     "disallow",
+     "/monitoring"
+    ],
+    [
+     "disallow",
+     "/test/"
+    ],
+    [
+     "disallow",
+     "/search"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

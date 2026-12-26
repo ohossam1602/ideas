@@ -1,0 +1,50 @@
+{
+ "time": 1798152441.5479007,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/news/t/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "googlebot-news"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/gamily/"
+    ],
+    [
+     "disallow",
+     "/saged/"
+    ],
+    [
+     "disallow",
+     "/vote/"
+    ],
+    [
+     "disallow",
+     "/lottery/"
+    ],
+    [
+     "disallow",
+     "/exchange/"
+    ],
+    [
+     "disallow",
+     "/gacha/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

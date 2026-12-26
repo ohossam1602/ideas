@@ -1,0 +1,50 @@
+{
+ "time": 1798152077.942933,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/cdn-cgi/"
+    ],
+    [
+     "disallow",
+     "/wp-admin/"
+    ],
+    [
+     "disallow",
+     "/wp-json/"
+    ],
+    [
+     "disallow",
+     "/*?s="
+    ],
+    [
+     "disallow",
+     "/*?attachment_id="
+    ],
+    [
+     "disallow",
+     "/*?add-to-cart="
+    ],
+    [
+     "disallow",
+     "/*&add-to-cart="
+    ],
+    [
+     "disallow",
+     "/*?add_to_wishlist="
+    ],
+    [
+     "disallow",
+     "/*&add_to_wishlist="
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

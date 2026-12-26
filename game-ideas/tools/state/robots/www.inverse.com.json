@@ -1,0 +1,32 @@
+{
+ "time": 1798151804.2312715,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/search?*"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "applebot",
+    "applebot-extended",
+    "newswhipbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

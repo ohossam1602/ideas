@@ -1,0 +1,186 @@
+{
+ "time": 1798155745.1566348,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/ecrib/"
+    ],
+    [
+     "disallow",
+     "/ecrib_DEV/"
+    ],
+    [
+     "disallow",
+     "/db/"
+    ],
+    [
+     "disallow",
+     "/design/"
+    ],
+    [
+     "disallow",
+     "/FUNCTIONS/"
+    ],
+    [
+     "disallow",
+     "/MAINT/"
+    ],
+    [
+     "disallow",
+     "/CLASSES/"
+    ],
+    [
+     "disallow",
+     "/DONOVAN/"
+    ],
+    [
+     "disallow",
+     "/scripts/"
+    ],
+    [
+     "disallow",
+     "/girlz/"
+    ],
+    [
+     "disallow",
+     "/dev/"
+    ],
+    [
+     "disallow",
+     "/CRON/"
+    ],
+    [
+     "disallow",
+     "/ARCHIVES/"
+    ],
+    [
+     "disallow",
+     "/gamevortex/ARCHIVES/"
+    ],
+    [
+     "disallow",
+     "/go64/ARCHIVES/"
+    ],
+    [
+     "disallow",
+     "/go64/gameboy/ARCHIVES/"
+    ],
+    [
+     "disallow",
+     "/teamps2/ARCHIVES/"
+    ],
+    [
+     "disallow",
+     "/cw/"
+    ],
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "gptbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "claudebot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "google-extended"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "meta-externalagent"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "meta-externalfetcher"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "perplexitybot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "ccbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "bytespider"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

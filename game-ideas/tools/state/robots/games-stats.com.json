@@ -1,0 +1,839 @@
+{
+ "time": 1798152241.882719,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "amazonbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "applebot-extended"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "bytespider"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "ccbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "claudebot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "diffbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "google-extended"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "gptbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "omgili"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "anthropic-ai"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "claude-web"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "cohere-ai"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "mistralai-training"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "meta-externalagent"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "googleother"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "baiduspider"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "petalbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "awariosmartbot",
+    "awariorssbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "google-cloudvertexbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "qualifiedbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "cotoyogi"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "icc-crawler"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "atlassian-bot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "fishbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "borderxbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "navubot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "semrushbot-swa"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "wardbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "magpie-crawler"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "kimibot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "citibotsitecrawler"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/login"
+    ],
+    [
+     "disallow",
+     "/signup"
+    ],
+    [
+     "disallow",
+     "/accounts/"
+    ],
+    [
+     "disallow",
+     "/language/"
+    ],
+    [
+     "disallow",
+     "/steam/excel/"
+    ],
+    [
+     "disallow",
+     "/ru/steam/excel/"
+    ],
+    [
+     "disallow",
+     "/steam/search/"
+    ],
+    [
+     "disallow",
+     "/ru/steam/search/"
+    ],
+    [
+     "disallow",
+     "/*?*next="
+    ],
+    [
+     "disallow",
+     "/steam/?*page="
+    ],
+    [
+     "disallow",
+     "/steam/?*sort="
+    ],
+    [
+     "disallow",
+     "/steam/?*title="
+    ],
+    [
+     "disallow",
+     "/steam/?*stats="
+    ],
+    [
+     "disallow",
+     "/steam/?*year="
+    ],
+    [
+     "disallow",
+     "/steam/?*platform="
+    ],
+    [
+     "disallow",
+     "/steam/?*release-"
+    ],
+    [
+     "disallow",
+     "/steam/?*revenue"
+    ],
+    [
+     "disallow",
+     "/steam/?*-exclude="
+    ],
+    [
+     "disallow",
+     "/steam/?*genres="
+    ],
+    [
+     "disallow",
+     "/steam/?*self-published="
+    ],
+    [
+     "disallow",
+     "/steam?*page="
+    ],
+    [
+     "disallow",
+     "/steam?*sort="
+    ],
+    [
+     "disallow",
+     "/steam?*title="
+    ],
+    [
+     "disallow",
+     "/steam?*stats="
+    ],
+    [
+     "disallow",
+     "/steam?*year="
+    ],
+    [
+     "disallow",
+     "/steam?*platform="
+    ],
+    [
+     "disallow",
+     "/steam?*release-"
+    ],
+    [
+     "disallow",
+     "/steam?*revenue"
+    ],
+    [
+     "disallow",
+     "/steam?*-exclude="
+    ],
+    [
+     "disallow",
+     "/steam?*genres="
+    ],
+    [
+     "disallow",
+     "/steam?*self-published="
+    ],
+    [
+     "disallow",
+     "/ru/steam/?*page="
+    ],
+    [
+     "disallow",
+     "/ru/steam/?*sort="
+    ],
+    [
+     "disallow",
+     "/ru/steam/?*title="
+    ],
+    [
+     "disallow",
+     "/ru/steam/?*stats="
+    ],
+    [
+     "disallow",
+     "/ru/steam/?*year="
+    ],
+    [
+     "disallow",
+     "/ru/steam/?*platform="
+    ],
+    [
+     "disallow",
+     "/ru/steam/?*release-"
+    ],
+    [
+     "disallow",
+     "/ru/steam/?*revenue"
+    ],
+    [
+     "disallow",
+     "/ru/steam/?*-exclude="
+    ],
+    [
+     "disallow",
+     "/ru/steam/?*genres="
+    ],
+    [
+     "disallow",
+     "/ru/steam/?*self-published="
+    ],
+    [
+     "disallow",
+     "/ru/steam?*page="
+    ],
+    [
+     "disallow",
+     "/ru/steam?*sort="
+    ],
+    [
+     "disallow",
+     "/ru/steam?*title="
+    ],
+    [
+     "disallow",
+     "/ru/steam?*stats="
+    ],
+    [
+     "disallow",
+     "/ru/steam?*year="
+    ],
+    [
+     "disallow",
+     "/ru/steam?*platform="
+    ],
+    [
+     "disallow",
+     "/ru/steam?*release-"
+    ],
+    [
+     "disallow",
+     "/ru/steam?*revenue"
+    ],
+    [
+     "disallow",
+     "/ru/steam?*-exclude="
+    ],
+    [
+     "disallow",
+     "/ru/steam?*genres="
+    ],
+    [
+     "disallow",
+     "/ru/steam?*self-published="
+    ],
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "yandex"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/login"
+    ],
+    [
+     "disallow",
+     "/signup"
+    ],
+    [
+     "disallow",
+     "/accounts/"
+    ],
+    [
+     "disallow",
+     "/language/"
+    ],
+    [
+     "disallow",
+     "/steam/excel/"
+    ],
+    [
+     "disallow",
+     "/ru/steam/excel/"
+    ],
+    [
+     "disallow",
+     "/steam/search/"
+    ],
+    [
+     "disallow",
+     "/ru/steam/search/"
+    ],
+    [
+     "disallow",
+     "/*?*next="
+    ],
+    [
+     "disallow",
+     "/steam/?*page="
+    ],
+    [
+     "disallow",
+     "/steam/?*sort="
+    ],
+    [
+     "disallow",
+     "/steam/?*title="
+    ],
+    [
+     "disallow",
+     "/steam/?*stats="
+    ],
+    [
+     "disallow",
+     "/steam/?*year="
+    ],
+    [
+     "disallow",
+     "/steam/?*platform="
+    ],
+    [
+     "disallow",
+     "/steam/?*release-"
+    ],
+    [
+     "disallow",
+     "/steam/?*revenue"
+    ],
+    [
+     "disallow",
+     "/steam/?*-exclude="
+    ],
+    [
+     "disallow",
+     "/steam/?*genres="
+    ],
+    [
+     "disallow",
+     "/steam/?*self-published="
+    ],
+    [
+     "disallow",
+     "/steam?*page="
+    ],
+    [
+     "disallow",
+     "/steam?*sort="
+    ],
+    [
+     "disallow",
+     "/steam?*title="
+    ],
+    [
+     "disallow",
+     "/steam?*stats="
+    ],
+    [
+     "disallow",
+     "/steam?*year="
+    ],
+    [
+     "disallow",
+     "/steam?*platform="
+    ],
+    [
+     "disallow",
+     "/steam?*release-"
+    ],
+    [
+     "disallow",
+     "/steam?*revenue"
+    ],
+    [
+     "disallow",
+     "/steam?*-exclude="
+    ],
+    [
+     "disallow",
+     "/steam?*genres="
+    ],
+    [
+     "disallow",
+     "/steam?*self-published="
+    ],
+    [
+     "disallow",
+     "/ru/steam/?*page="
+    ],
+    [
+     "disallow",
+     "/ru/steam/?*sort="
+    ],
+    [
+     "disallow",
+     "/ru/steam/?*title="
+    ],
+    [
+     "disallow",
+     "/ru/steam/?*stats="
+    ],
+    [
+     "disallow",
+     "/ru/steam/?*year="
+    ],
+    [
+     "disallow",
+     "/ru/steam/?*platform="
+    ],
+    [
+     "disallow",
+     "/ru/steam/?*release-"
+    ],
+    [
+     "disallow",
+     "/ru/steam/?*revenue"
+    ],
+    [
+     "disallow",
+     "/ru/steam/?*-exclude="
+    ],
+    [
+     "disallow",
+     "/ru/steam/?*genres="
+    ],
+    [
+     "disallow",
+     "/ru/steam/?*self-published="
+    ],
+    [
+     "disallow",
+     "/ru/steam?*page="
+    ],
+    [
+     "disallow",
+     "/ru/steam?*sort="
+    ],
+    [
+     "disallow",
+     "/ru/steam?*title="
+    ],
+    [
+     "disallow",
+     "/ru/steam?*stats="
+    ],
+    [
+     "disallow",
+     "/ru/steam?*year="
+    ],
+    [
+     "disallow",
+     "/ru/steam?*platform="
+    ],
+    [
+     "disallow",
+     "/ru/steam?*release-"
+    ],
+    [
+     "disallow",
+     "/ru/steam?*revenue"
+    ],
+    [
+     "disallow",
+     "/ru/steam?*-exclude="
+    ],
+    [
+     "disallow",
+     "/ru/steam?*genres="
+    ],
+    [
+     "disallow",
+     "/ru/steam?*self-published="
+    ],
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

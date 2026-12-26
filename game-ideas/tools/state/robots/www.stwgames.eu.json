@@ -1,0 +1,58 @@
+{
+ "time": 1798155467.0814598,
+ "groups": [
+  {
+   "ua": [
+    "baiduspider"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "dotbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ],
+    [
+     "disallow",
+     "/*?filtered="
+    ],
+    [
+     "disallow",
+     "/*&filtered="
+    ],
+    [
+     "disallow",
+     "/*customize_changeset_uuid="
+    ],
+    [
+     "disallow",
+     "/*?s="
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

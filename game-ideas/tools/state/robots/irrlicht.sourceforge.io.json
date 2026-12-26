@@ -1,0 +1,45 @@
+{
+ "time": 1798154690.060543,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/forum/memberlist.php"
+    ],
+    [
+     "disallow",
+     "*&view=print"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "gptbot",
+    "chatgpt-user",
+    "petalbot",
+    "meta-externalagent",
+    "meta-externalfetcher",
+    "barkrowler",
+    "bytespider",
+    "tiktokspider",
+    "amazonbot",
+    "baiduspider",
+    "sleepbot",
+    "googleother"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

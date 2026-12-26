@@ -1,0 +1,286 @@
+{
+ "time": 1798151769.8624935,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "*?targetURL=*"
+    ],
+    [
+     "disallow",
+     "/*?vdlp=*"
+    ],
+    [
+     "disallow",
+     "/*&vdlp=*"
+    ],
+    [
+     "disallow",
+     "/*.html_"
+    ],
+    [
+     "disallow",
+     "/_Incapsula_Resource*"
+    ],
+    [
+     "disallow",
+     "/anschaltung-cable/"
+    ],
+    [
+     "disallow",
+     "/app/"
+    ],
+    [
+     "disallow",
+     "/brix/"
+    ],
+    [
+     "disallow",
+     "/cgi-bin/*?"
+    ],
+    [
+     "disallow",
+     "/cprx/"
+    ],
+    [
+     "disallow",
+     "/de/playground/*"
+    ],
+    [
+     "disallow",
+     "/de/tetris/*"
+    ],
+    [
+     "disallow",
+     "/downloadarea/Willkommen-bei-Vodafone.pdf"
+    ],
+    [
+     "disallow",
+     "/dr/cc/"
+    ],
+    [
+     "disallow",
+     "/flash/"
+    ],
+    [
+     "disallow",
+     "/globalfacts/"
+    ],
+    [
+     "disallow",
+     "/immobilienwirtschaft/static/data/"
+    ],
+    [
+     "disallow",
+     "/media/downloads/hilfe-geraete/"
+    ],
+    [
+     "disallow",
+     "/netz-assistent/"
+    ],
+    [
+     "disallow",
+     "/partnercontent/"
+    ],
+    [
+     "disallow",
+     "/playground/"
+    ],
+    [
+     "disallow",
+     "/privat/teaser/"
+    ],
+    [
+     "disallow",
+     "/privat/json/"
+    ],
+    [
+     "disallow",
+     "/sales/"
+    ],
+    [
+     "disallow",
+     "/simplicity/pages/"
+    ],
+    [
+     "disallow",
+     "/simplicity/docs/"
+    ],
+    [
+     "disallow",
+     "/simplicity/draft/"
+    ],
+    [
+     "disallow",
+     "/simplicity/draft1/"
+    ],
+    [
+     "disallow",
+     "/simplicity/draft2/"
+    ],
+    [
+     "disallow",
+     "/simplicity/draft3/"
+    ],
+    [
+     "disallow",
+     "/simplicity/draft4/"
+    ],
+    [
+     "disallow",
+     "/simplicity/draft5/"
+    ],
+    [
+     "disallow",
+     "/simplicity/pattern-library/"
+    ],
+    [
+     "disallow",
+     "/simplicity/templates/"
+    ],
+    [
+     "disallow",
+     "/templates/"
+    ],
+    [
+     "disallow",
+     "/testing/"
+    ],
+    [
+     "disallow",
+     "/ussa/"
+    ],
+    [
+     "disallow",
+     "/wappush/"
+    ],
+    [
+     "allow",
+     "/simplicity/draft4/ajax-json/ecommerce/*.json"
+    ],
+    [
+     "allow",
+     "/templates/ecommerce/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "amazonbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/meinvodafone/"
+    ],
+    [
+     "disallow",
+     "/cprx/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "slysearch"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "smartdownload"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "spankbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "spanner"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "superbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "supperhttp"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "surfbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "ia_archiver"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

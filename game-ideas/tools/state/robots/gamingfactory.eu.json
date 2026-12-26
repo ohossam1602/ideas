@@ -1,0 +1,18 @@
+{
+ "time": 1797900219.905564,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": "robots.txt: ConnectionError at gamingfactory.eu"
+}

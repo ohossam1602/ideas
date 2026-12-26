@@ -1,0 +1,26 @@
+{
+ "time": 1798157486.8649893,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/?s="
+    ],
+    [
+     "disallow",
+     "/page/*/?s="
+    ],
+    [
+     "disallow",
+     "/search/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

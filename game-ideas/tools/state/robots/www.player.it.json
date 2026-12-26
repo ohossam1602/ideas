@@ -1,0 +1,42 @@
+{
+ "time": 1798153180.954138,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/wp-admin/"
+    ],
+    [
+     "allow",
+     "/wp-admin/admin-ajax.php"
+    ],
+    [
+     "disallow",
+     "/search/"
+    ],
+    [
+     "disallow",
+     "/page/"
+    ],
+    [
+     "disallow",
+     "/ps3/page/"
+    ],
+    [
+     "disallow",
+     "/ps-vita/page/"
+    ],
+    [
+     "disallow",
+     "/item/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

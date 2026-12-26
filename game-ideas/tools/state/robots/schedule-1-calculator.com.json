@@ -1,0 +1,30 @@
+{
+ "time": 1798152212.3590295,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "gptbot",
+    "claude-web",
+    "anthropic-ai",
+    "perplexitybot",
+    "googleother",
+    "duckassistbot"
+   ],
+   "rules": [],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

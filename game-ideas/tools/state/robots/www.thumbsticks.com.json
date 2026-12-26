@@ -1,0 +1,34 @@
+{
+ "time": 1798152141.0935247,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/wp-admin/"
+    ],
+    [
+     "disallow",
+     "demo.thumbsticks.com"
+    ],
+    [
+     "disallow",
+     "migration.thumbsticks.com"
+    ],
+    [
+     "disallow",
+     "test.thumbsticks.com"
+    ],
+    [
+     "allow",
+     "/wp-admin/admin-ajax.php"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

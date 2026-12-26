@@ -1,0 +1,30 @@
+{
+ "time": 1798155756.663478,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/forum/search.php"
+    ],
+    [
+     "disallow",
+     "/forum/ucp.php"
+    ],
+    [
+     "disallow",
+     "/forum/memberlist.php"
+    ],
+    [
+     "disallow",
+     "/forum/misc.php"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

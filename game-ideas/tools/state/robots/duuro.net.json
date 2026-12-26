@@ -1,0 +1,50 @@
+{
+ "time": 1798152307.8158326,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ],
+    [
+     "disallow",
+     "/api/"
+    ],
+    [
+     "disallow",
+     "/wp-admin"
+    ],
+    [
+     "disallow",
+     "/wp-admin.php"
+    ],
+    [
+     "disallow",
+     "/wp-login"
+    ],
+    [
+     "disallow",
+     "/wp-login.php"
+    ],
+    [
+     "disallow",
+     "/xmlrpc.php"
+    ],
+    [
+     "disallow",
+     "/files"
+    ],
+    [
+     "disallow",
+     "/uploads"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

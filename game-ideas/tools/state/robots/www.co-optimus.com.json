@@ -1,0 +1,169 @@
+{
+ "time": 1798156176.4431808,
+ "groups": [
+  {
+   "ua": [
+    "mediapartners-google"
+   ],
+   "rules": [],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/cgi-bin/"
+    ],
+    [
+     "disallow",
+     "/cache/"
+    ],
+    [
+     "disallow",
+     "/js/"
+    ],
+    [
+     "disallow",
+     "/rss/"
+    ],
+    [
+     "disallow",
+     "/dev/"
+    ],
+    [
+     "disallow",
+     "/ajax/"
+    ],
+    [
+     "disallow",
+     "/includes/"
+    ],
+    [
+     "disallow",
+     "/admin/"
+    ],
+    [
+     "disallow",
+     "/db.php"
+    ],
+    [
+     "disallow",
+     "/ajax_*"
+    ],
+    [
+     "disallow",
+     "/login.php"
+    ],
+    [
+     "disallow",
+     "/loginprocess.php"
+    ],
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "googlebot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/cgi-bin/"
+    ],
+    [
+     "disallow",
+     "/cache/"
+    ],
+    [
+     "disallow",
+     "/js/"
+    ],
+    [
+     "disallow",
+     "/rss/"
+    ],
+    [
+     "disallow",
+     "/dev/"
+    ],
+    [
+     "disallow",
+     "/admin/"
+    ],
+    [
+     "disallow",
+     "/twitter/"
+    ],
+    [
+     "disallow",
+     "/db.php"
+    ],
+    [
+     "disallow",
+     "/ajax_*"
+    ],
+    [
+     "disallow",
+     "/ajax_cogpost.php"
+    ],
+    [
+     "disallow",
+     "/forums/*"
+    ],
+    [
+     "disallow",
+     "/db.php"
+    ],
+    [
+     "disallow",
+     "/login.php"
+    ],
+    [
+     "disallow",
+     "/loginprocess.php"
+    ],
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "mozilla/5.0 (compatible;contxbot/1.0)"
+   ],
+   "rules": [],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "gptbot",
+    "claudebot",
+    "anthropic-ai",
+    "google-extended",
+    "applebot-extended",
+    "ccbot",
+    "bytespider",
+    "meta-externalagent",
+    "cohere-training-data-crawler",
+    "ai2bot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

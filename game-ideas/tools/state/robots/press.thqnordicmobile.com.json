@@ -1,0 +1,22 @@
+{
+ "time": 1798155842.297345,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/subscribe/*"
+    ],
+    [
+     "disallow",
+     "/unsubscribe"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

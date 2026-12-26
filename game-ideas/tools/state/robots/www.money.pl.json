@@ -1,0 +1,230 @@
+{
+ "time": 1798152606.3956738,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/*.swf$"
+    ],
+    [
+     "disallow",
+     "/*.pdf$"
+    ],
+    [
+     "disallow",
+     "/admin/"
+    ],
+    [
+     "disallow",
+     "/j/"
+    ],
+    [
+     "disallow",
+     "/s/"
+    ],
+    [
+     "disallow",
+     "/d/"
+    ],
+    [
+     "disallow",
+     "/portfel/kup/"
+    ],
+    [
+     "disallow",
+     "/portfel/sprzedaj/"
+    ],
+    [
+     "disallow",
+     "/portfel/informacje/"
+    ],
+    [
+     "disallow",
+     "/portfel/historia/"
+    ],
+    [
+     "disallow",
+     "/portfel/konfiguracja/"
+    ],
+    [
+     "disallow",
+     "/portfel/komentarzep/"
+    ],
+    [
+     "disallow",
+     "/portfel/obserwowane/"
+    ],
+    [
+     "disallow",
+     "/portfel/obserwujacy/"
+    ],
+    [
+     "disallow",
+     "/eurobank/pomocne-narzedzia/"
+    ],
+    [
+     "disallow",
+     "/forum/uwaga-na-eurobank-t113794.html"
+    ],
+    [
+     "disallow",
+     "/forum/czy-sygma-bank-to-bank-czy--t189751.html"
+    ],
+    [
+     "disallow",
+     "/forum/sygma-bank-polska---przestrzegam--t2170193.html"
+    ],
+    [
+     "disallow",
+     "/forum/sygma-bank-opinie-t1072211.html"
+    ],
+    [
+     "disallow",
+     "/forum/sygma-bank-opowiem-po-kolei-t613945.html"
+    ],
+    [
+     "disallow",
+     "/milionnareklame/publikacje/"
+    ],
+    [
+     "disallow",
+     "/artykul-sponsorowany/"
+    ],
+    [
+     "disallow",
+     "/rejestr-firm/kontakt/?id=*"
+    ],
+    [
+     "disallow",
+     "/rejestr-firm/nip/919-18-05-712/kod-pocztowy/22-500/"
+    ],
+    [
+     "disallow",
+     "/89844762/"
+    ],
+    [
+     "disallow",
+     "/firma/pkd/wyszukiwarka/"
+    ],
+    [
+     "disallow",
+     "/firma/pkd-2007/wyszukiwarka/"
+    ],
+    [
+     "disallow",
+     "/firma/pkwiu/wyszukiwarka/"
+    ],
+    [
+     "disallow",
+     "/*?pvid=*&PWA_adbd=*"
+    ],
+    [
+     "disallow",
+     "/*-komentarze.html"
+    ],
+    [
+     "disallow",
+     "/v1/*"
+    ],
+    [
+     "disallow",
+     "/auth/*"
+    ],
+    [
+     "disallow",
+     "/frontendparts/scrollboost*"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "gptbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "ccbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "bytespider"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "perplexitybot"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "perplexity-user"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "oai-searchbot"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "chatgpt-user"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

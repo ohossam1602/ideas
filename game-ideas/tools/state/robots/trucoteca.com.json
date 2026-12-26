@@ -1,0 +1,190 @@
+{
+ "time": 1798152372.5445893,
+ "groups": [
+  {
+   "ua": [
+    "mediapartners-google"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/wp-content/cache/"
+    ],
+    [
+     "disallow",
+     "/wp-content/plugins/appstore/"
+    ],
+    [
+     "disallow",
+     "/wp-admin/"
+    ],
+    [
+     "disallow",
+     "/xmlrpc.php?rsd"
+    ],
+    [
+     "disallow",
+     "/?s="
+    ],
+    [
+     "disallow",
+     "/search/"
+    ],
+    [
+     "allow",
+     "/feed/$"
+    ],
+    [
+     "disallow",
+     "/comments/feed"
+    ],
+    [
+     "disallow",
+     "/*/feed/$"
+    ],
+    [
+     "disallow",
+     "/*/feed/rss/$"
+    ],
+    [
+     "disallow",
+     "/*/*/feed/$"
+    ],
+    [
+     "disallow",
+     "/*/*/feed/rss/$"
+    ],
+    [
+     "disallow",
+     "/*/*/*/feed/$"
+    ],
+    [
+     "disallow",
+     "/*/*/*/feed/rss/$"
+    ],
+    [
+     "disallow",
+     "/*/*/*/trackback/$"
+    ],
+    [
+     "disallow",
+     "*?replytocom"
+    ],
+    [
+     "disallow",
+     "/replytocom="
+    ],
+    [
+     "disallow",
+     "/?format=feed&type=rss"
+    ],
+    [
+     "disallow",
+     "/wp-register.php"
+    ],
+    [
+     "allow",
+     "/wp-content/cache/*.css"
+    ],
+    [
+     "allow",
+     "/wp-content/cache/*.js"
+    ],
+    [
+     "allow",
+     "/*.js$"
+    ],
+    [
+     "allow",
+     "/*.css$"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "googlebot-image"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/wp-content/uploads/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "adsbot-google"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "googlebot-mobile"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "claudebot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "anthropic-ai"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "claude-web"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

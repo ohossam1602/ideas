@@ -1,0 +1,58 @@
+{
+ "time": 1798153035.2351058,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/out/"
+    ],
+    [
+     "disallow",
+     "/en/blogs/search/"
+    ],
+    [
+     "disallow",
+     "/de/blogs/search/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "bingbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/en/blogs/search/"
+    ],
+    [
+     "disallow",
+     "/de/blogs/search/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "bingpreview"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/en/blogs/search/"
+    ],
+    [
+     "disallow",
+     "/de/blogs/search/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

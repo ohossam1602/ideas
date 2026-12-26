@@ -1,0 +1,86 @@
+{
+ "time": 1798153719.499084,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/wp-admin/"
+    ],
+    [
+     "disallow",
+     "/wp-content/plugins/"
+    ],
+    [
+     "disallow",
+     "/wp-content/themes/"
+    ],
+    [
+     "disallow",
+     "/wp-json/optimization-detective/"
+    ],
+    [
+     "disallow",
+     "/wp-content/plugins/image-prioritizer/"
+    ],
+    [
+     "disallow",
+     "/wp-content/plugins/embed-optimizer/"
+    ],
+    [
+     "disallow",
+     "/wp-content/plugins/optimization-detective/"
+    ],
+    [
+     "disallow",
+     "/wp-content/plugins/image-prioritizer/*.js"
+    ],
+    [
+     "disallow",
+     "/wp-content/plugins/embed-optimizer/*.js"
+    ],
+    [
+     "disallow",
+     "/wp-content/plugins/optimization-detective/*.js"
+    ],
+    [
+     "disallow",
+     "/wp-json/wordpress-popular-posts/"
+    ],
+    [
+     "disallow",
+     "/wp-json/optimization-detective/"
+    ],
+    [
+     "allow",
+     "/wp-admin/admin-ajax.php"
+    ],
+    [
+     "allow",
+     "/wp-content/uploads/"
+    ],
+    [
+     "allow",
+     "/*.css$"
+    ],
+    [
+     "allow",
+     "/*.js$"
+    ],
+    [
+     "allow",
+     "/wp-content/plugins/*.css"
+    ],
+    [
+     "allow",
+     "/wp-content/plugins/*.js"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

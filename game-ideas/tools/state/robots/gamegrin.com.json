@@ -1,0 +1,42 @@
+{
+ "time": 1798151508.611076,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/admin"
+    ],
+    [
+     "disallow",
+     "/dev"
+    ],
+    [
+     "disallow",
+     "/?flush"
+    ],
+    [
+     "disallow",
+     "/profile"
+    ],
+    [
+     "disallow",
+     "/dashboard"
+    ],
+    [
+     "disallow",
+     "/staff-info"
+    ],
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

@@ -1,0 +1,168 @@
+{
+ "time": 1798157741.5085008,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/*/history/*"
+    ],
+    [
+     "disallow",
+     "/*/diff/*"
+    ],
+    [
+     "disallow",
+     "/*/edit/*"
+    ],
+    [
+     "disallow",
+     "/*/copy/*"
+    ],
+    [
+     "disallow",
+     "/*/edit?mode=*"
+    ],
+    [
+     "disallow",
+     "/*/edit"
+    ],
+    [
+     "disallow",
+     "/*/search"
+    ],
+    [
+     "disallow",
+     "/*/search_confined"
+    ],
+    [
+     "disallow",
+     "/*/contact"
+    ],
+    [
+     "disallow",
+     "/*/db/*/form/*"
+    ],
+    [
+     "disallow",
+     "/*/db/*/form"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "mediapartners-google"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "ahrefsbot",
+    "siteauditbot",
+    "semrushbot-ba",
+    "semrushbot-si",
+    "semrushbot-swa",
+    "semrushbot-ct",
+    "splitsignalbot",
+    "semrushbot-coub",
+    "petalbot",
+    "dotbot",
+    "mj12bot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "amazonbot",
+    "bingbot",
+    "linespider",
+    "applebot",
+    "facebookexternalhit",
+    "chatgpt",
+    "meta-externalagent",
+    "meta-webindexer",
+    "claudebot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/wiki/"
+    ],
+    [
+     "disallow",
+     "/*/history/*"
+    ],
+    [
+     "disallow",
+     "/*/diff/*"
+    ],
+    [
+     "disallow",
+     "/*/edit/*"
+    ],
+    [
+     "disallow",
+     "/*/copy/*"
+    ],
+    [
+     "disallow",
+     "/*/edit?mode=*"
+    ],
+    [
+     "disallow",
+     "/*/edit"
+    ],
+    [
+     "disallow",
+     "/*/search"
+    ],
+    [
+     "disallow",
+     "/*/search_confined"
+    ],
+    [
+     "disallow",
+     "/*/contact"
+    ],
+    [
+     "disallow",
+     "/*/db/*/form/*"
+    ],
+    [
+     "disallow",
+     "/*/db/*/form"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "femtosearchbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "*"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

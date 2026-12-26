@@ -1,0 +1,88 @@
+{
+ "time": 1798151974.2668006,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/*?s="
+    ],
+    [
+     "disallow",
+     "/search$"
+    ],
+    [
+     "disallow",
+     "/search?"
+    ],
+    [
+     "disallow",
+     "/search/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "applebot-extended",
+    "blexbot",
+    "brightbot",
+    "petalbot",
+    "sentibot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "ahrefsbot",
+    "ahrefssiteaudit",
+    "baiduspider",
+    "barkrowler",
+    "bingbot",
+    "bytespider",
+    "coccocbot",
+    "dotbot",
+    "mj12bot",
+    "screaming frog seo spider",
+    "seekportbot",
+    "semrushbot",
+    "seznambot",
+    "sogou",
+    "timpibot",
+    "universalfeedparser",
+    "yahoo! slurp",
+    "yandexbot",
+    "yeti"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/*?s="
+    ],
+    [
+     "disallow",
+     "/search$"
+    ],
+    [
+     "disallow",
+     "/search?"
+    ],
+    [
+     "disallow",
+     "/search/"
+    ]
+   ],
+   "delay": 1.0
+  }
+ ],
+ "note": ""
+}

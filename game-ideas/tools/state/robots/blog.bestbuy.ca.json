@@ -1,0 +1,38 @@
+{
+ "time": 1798153121.0147493,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/?s="
+    ],
+    [
+     "disallow",
+     "/?filter_by"
+    ],
+    [
+     "disallow",
+     "/comments/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/wp-content/uploads/wp-import-export-lite/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

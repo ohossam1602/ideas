@@ -1,0 +1,54 @@
+{
+ "time": 1798151777.4194393,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/*?title=*"
+    ],
+    [
+     "disallow",
+     "/*?sort=sort*"
+    ],
+    [
+     "disallow",
+     "/*?comment*"
+    ],
+    [
+     "disallow",
+     "/*?category*"
+    ],
+    [
+     "disallow",
+     "/*?p*"
+    ],
+    [
+     "disallow",
+     "/feed"
+    ],
+    [
+     "disallow",
+     "/talent/registration/"
+    ],
+    [
+     "disallow",
+     "/talent/jobs"
+    ],
+    [
+     "disallow",
+     "/cdn/"
+    ],
+    [
+     "disallow",
+     "/*.pdf$"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

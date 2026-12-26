@@ -1,0 +1,22 @@
+{
+ "time": 1798154521.3385334,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "*/blog-article-remove-faq-utms-*.js"
+    ],
+    [
+     "disallow",
+     "/wpm/*.js"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

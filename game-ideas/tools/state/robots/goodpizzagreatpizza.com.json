@@ -1,0 +1,46 @@
+{
+ "time": 1798152178.1457276,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/flags.php"
+    ],
+    [
+     "disallow",
+     "/cat.php"
+    ],
+    [
+     "disallow",
+     "/cacti.php"
+    ],
+    [
+     "disallow",
+     "/boxes.php"
+    ],
+    [
+     "disallow",
+     "/counters.php"
+    ],
+    [
+     "disallow",
+     "/misc.php"
+    ],
+    [
+     "disallow",
+     "/posters.php"
+    ],
+    [
+     "disallow",
+     "/valentines.php"
+    ]
+   ],
+   "delay": 3.0
+  }
+ ],
+ "note": ""
+}

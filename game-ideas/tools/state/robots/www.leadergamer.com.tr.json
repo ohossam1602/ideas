@@ -1,0 +1,18 @@
+{
+ "time": 1797899396.82529,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": "robots.txt: SSLError at www.leadergamer.com.tr"
+}

@@ -1,0 +1,22 @@
+{
+ "time": 1798152929.448061,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/assets/"
+    ],
+    [
+     "disallow",
+     "/*?utm_"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

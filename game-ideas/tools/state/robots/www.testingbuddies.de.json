@@ -1,0 +1,70 @@
+{
+ "time": 1798154795.6216066,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ],
+    [
+     "disallow",
+     "/api/"
+    ],
+    [
+     "disallow",
+     "/analytics"
+    ],
+    [
+     "disallow",
+     "/sendmails"
+    ],
+    [
+     "disallow",
+     "/auswertung"
+    ],
+    [
+     "disallow",
+     "/releaseliste-intern"
+    ],
+    [
+     "disallow",
+     "/admin-tools"
+    ],
+    [
+     "disallow",
+     "/review-guidelines"
+    ],
+    [
+     "disallow",
+     "/profil"
+    ],
+    [
+     "disallow",
+     "/einloggen"
+    ],
+    [
+     "disallow",
+     "/anmelden"
+    ],
+    [
+     "disallow",
+     "/registrieren"
+    ],
+    [
+     "disallow",
+     "/konto"
+    ],
+    [
+     "disallow",
+     "/suche"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

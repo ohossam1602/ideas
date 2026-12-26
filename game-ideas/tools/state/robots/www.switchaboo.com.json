@@ -1,0 +1,38 @@
+{
+ "time": 1798156541.1605778,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/ghost/"
+    ],
+    [
+     "disallow",
+     "/email/"
+    ],
+    [
+     "disallow",
+     "/members/api/comments/counts/"
+    ],
+    [
+     "disallow",
+     "/r/"
+    ],
+    [
+     "disallow",
+     "/webmentions/receive/"
+    ],
+    [
+     "disallow",
+     "/.ghost/analytics/api/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

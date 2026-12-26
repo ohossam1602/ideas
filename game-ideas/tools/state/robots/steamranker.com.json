@@ -1,0 +1,358 @@
+{
+ "time": 1798151822.7139938,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ],
+    [
+     "allow",
+     "/api/og/"
+    ],
+    [
+     "disallow",
+     "/api/"
+    ],
+    [
+     "disallow",
+     "/story-test"
+    ],
+    [
+     "disallow",
+     "/loader-test"
+    ],
+    [
+     "disallow",
+     "/mockup"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "twitterbot"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ],
+    [
+     "allow",
+     "/api/og/"
+    ],
+    [
+     "disallow",
+     "/api/"
+    ],
+    [
+     "disallow",
+     "/story-test"
+    ],
+    [
+     "disallow",
+     "/loader-test"
+    ],
+    [
+     "disallow",
+     "/mockup"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "facebookexternalhit"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ],
+    [
+     "allow",
+     "/api/og/"
+    ],
+    [
+     "disallow",
+     "/api/"
+    ],
+    [
+     "disallow",
+     "/story-test"
+    ],
+    [
+     "disallow",
+     "/loader-test"
+    ],
+    [
+     "disallow",
+     "/mockup"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "gptbot"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ],
+    [
+     "disallow",
+     "/api/"
+    ],
+    [
+     "disallow",
+     "/story-test"
+    ],
+    [
+     "disallow",
+     "/loader-test"
+    ],
+    [
+     "disallow",
+     "/mockup"
+    ]
+   ],
+   "delay": 10.0
+  },
+  {
+   "ua": [
+    "oai-searchbot"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ],
+    [
+     "disallow",
+     "/api/"
+    ],
+    [
+     "disallow",
+     "/story-test"
+    ],
+    [
+     "disallow",
+     "/loader-test"
+    ],
+    [
+     "disallow",
+     "/mockup"
+    ]
+   ],
+   "delay": 10.0
+  },
+  {
+   "ua": [
+    "chatgpt-user"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ],
+    [
+     "disallow",
+     "/api/"
+    ],
+    [
+     "disallow",
+     "/story-test"
+    ],
+    [
+     "disallow",
+     "/loader-test"
+    ],
+    [
+     "disallow",
+     "/mockup"
+    ]
+   ],
+   "delay": 10.0
+  },
+  {
+   "ua": [
+    "claudebot"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ],
+    [
+     "disallow",
+     "/api/"
+    ],
+    [
+     "disallow",
+     "/story-test"
+    ],
+    [
+     "disallow",
+     "/loader-test"
+    ],
+    [
+     "disallow",
+     "/mockup"
+    ]
+   ],
+   "delay": 10.0
+  },
+  {
+   "ua": [
+    "claude-web"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ],
+    [
+     "disallow",
+     "/api/"
+    ],
+    [
+     "disallow",
+     "/story-test"
+    ],
+    [
+     "disallow",
+     "/loader-test"
+    ],
+    [
+     "disallow",
+     "/mockup"
+    ]
+   ],
+   "delay": 10.0
+  },
+  {
+   "ua": [
+    "perplexitybot"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ],
+    [
+     "disallow",
+     "/api/"
+    ],
+    [
+     "disallow",
+     "/story-test"
+    ],
+    [
+     "disallow",
+     "/loader-test"
+    ],
+    [
+     "disallow",
+     "/mockup"
+    ]
+   ],
+   "delay": 10.0
+  },
+  {
+   "ua": [
+    "google-extended"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ],
+    [
+     "disallow",
+     "/api/"
+    ],
+    [
+     "disallow",
+     "/story-test"
+    ],
+    [
+     "disallow",
+     "/loader-test"
+    ],
+    [
+     "disallow",
+     "/mockup"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "ccbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "meta-externalagent"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "bytespider"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "amazonbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "applebot-extended"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

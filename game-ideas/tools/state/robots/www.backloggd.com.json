@@ -1,0 +1,274 @@
+{
+ "time": 1798154165.994446,
+ "groups": [
+  {
+   "ua": [
+    "applebot-extended"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "bytespider"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "ccbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "claudebot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "diffbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "facebookbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "google-extended"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "gptbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "meta-externalagent"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "omgili"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "timpibot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "anthropic-ai"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "claude-web"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "cohere-ai"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "sirdatabot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/users/sign_in"
+    ],
+    [
+     "disallow",
+     "/login"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "ias-ie"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/users/sign_in"
+    ],
+    [
+     "disallow",
+     "/login"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "ias-va"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/users/sign_in"
+    ],
+    [
+     "disallow",
+     "/login"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/u/*/list/*/edit*"
+    ],
+    [
+     "disallow",
+     "/u/*/plays/*"
+    ],
+    [
+     "disallow",
+     "/u/*/logs/*"
+    ],
+    [
+     "disallow",
+     "/u/*/games/*"
+    ],
+    [
+     "disallow",
+     "/u/*/review/*/likes/"
+    ],
+    [
+     "disallow",
+     "/games/*/*/"
+    ],
+    [
+     "disallow",
+     "/logs/*"
+    ],
+    [
+     "disallow",
+     "/api/*"
+    ],
+    [
+     "disallow",
+     "/lists/*"
+    ],
+    [
+     "disallow",
+     "/reviews/friends/*/*/"
+    ],
+    [
+     "disallow",
+     "*__pagy_page__"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

@@ -1,0 +1,78 @@
+{
+ "time": 1798180331.4844065,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/*-password"
+    ],
+    [
+     "disallow",
+     "/*?*key="
+    ],
+    [
+     "disallow",
+     "/edit/*"
+    ],
+    [
+     "disallow",
+     "/email/*"
+    ],
+    [
+     "disallow",
+     "/embed/*"
+    ],
+    [
+     "disallow",
+     "/oembed"
+    ],
+    [
+     "disallow",
+     "/oembed/"
+    ],
+    [
+     "disallow",
+     "/join"
+    ],
+    [
+     "disallow",
+     "/login"
+    ],
+    [
+     "disallow",
+     "/notifications"
+    ],
+    [
+     "disallow",
+     "/oauth/*"
+    ],
+    [
+     "disallow",
+     "/rss/*"
+    ],
+    [
+     "disallow",
+     "/search"
+    ],
+    [
+     "disallow",
+     "/switch-account"
+    ],
+    [
+     "disallow",
+     "/upload"
+    ],
+    [
+     "disallow",
+     "/upload/*"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

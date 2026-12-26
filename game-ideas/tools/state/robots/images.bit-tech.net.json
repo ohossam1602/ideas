@@ -1,0 +1,30 @@
+{
+ "time": 1798153894.3001165,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/max/"
+    ],
+    [
+     "disallow",
+     "/ox/"
+    ],
+    [
+     "disallow",
+     "/images/email/"
+    ],
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

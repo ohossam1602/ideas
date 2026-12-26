@@ -1,0 +1,42 @@
+{
+ "time": 1798151620.3658302,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/wp-admin/*"
+    ],
+    [
+     "disallow",
+     "/.sucuriquarantine/*"
+    ],
+    [
+     "disallow",
+     "/.well-known/*"
+    ],
+    [
+     "disallow",
+     "/cgi-bin/*"
+    ],
+    [
+     "disallow",
+     "/my-applicazioni/*"
+    ],
+    [
+     "disallow",
+     "/wpmvc/*"
+    ],
+    [
+     "disallow",
+     "/2w43/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

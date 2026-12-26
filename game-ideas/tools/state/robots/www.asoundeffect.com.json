@@ -1,0 +1,70 @@
+{
+ "time": 1798153919.7269638,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/wp-admin/"
+    ],
+    [
+     "allow",
+     "/wp-admin/admin-ajax.php"
+    ],
+    [
+     "disallow",
+     "/cart/"
+    ],
+    [
+     "disallow",
+     "/checkout/"
+    ],
+    [
+     "disallow",
+     "/my-account/"
+    ],
+    [
+     "disallow",
+     "/vendor_dashboard/"
+    ],
+    [
+     "disallow",
+     "/affiliate-area/"
+    ],
+    [
+     "disallow",
+     "/?s="
+    ],
+    [
+     "disallow",
+     "/*add-to-cart="
+    ],
+    [
+     "disallow",
+     "/wp-content/uploads/wc-logs/"
+    ],
+    [
+     "disallow",
+     "/wp-content/uploads/woocommerce_transient_files/"
+    ],
+    [
+     "disallow",
+     "/wp-content/uploads/woocommerce_uploads/"
+    ],
+    [
+     "allow",
+     "/wp-json/"
+    ],
+    [
+     "allow",
+     "/_nuxt/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

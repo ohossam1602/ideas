@@ -1,0 +1,105 @@
+{
+ "time": 1798151552.9025526,
+ "groups": [
+  {
+   "ua": [
+    "blexbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "twitterbot"
+   ],
+   "rules": [],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/action/"
+    ],
+    [
+     "disallow",
+     "/publish"
+    ],
+    [
+     "disallow",
+     "/sign-in"
+    ],
+    [
+     "disallow",
+     "/channel-frame"
+    ],
+    [
+     "disallow",
+     "/session-attribution-frame"
+    ],
+    [
+     "disallow",
+     "/visited-surface-frame"
+    ],
+    [
+     "disallow",
+     "/feed/private"
+    ],
+    [
+     "disallow",
+     "/feed/podcast/*/private/*.rss"
+    ],
+    [
+     "disallow",
+     "/subscribe"
+    ],
+    [
+     "disallow",
+     "/lovestack/*"
+    ],
+    [
+     "disallow",
+     "/p/*/comment/*"
+    ],
+    [
+     "disallow",
+     "/inbox/post/*"
+    ],
+    [
+     "disallow",
+     "/notes/post/*"
+    ],
+    [
+     "disallow",
+     "/embed"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "facebookexternalhit"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ],
+    [
+     "allow",
+     "/subscribe"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

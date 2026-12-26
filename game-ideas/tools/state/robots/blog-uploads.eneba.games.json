@@ -1,0 +1,18 @@
+{
+ "time": 1797898293.9615803,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": "robots.txt: ReadTimeout at blog-uploads.eneba.games"
+}

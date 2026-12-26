@@ -1,0 +1,69 @@
+{
+ "time": 1798151522.0017197,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/search"
+    ],
+    [
+     "disallow",
+     "/recipe-portal/search"
+    ],
+    [
+     "disallow",
+     "/api/health"
+    ],
+    [
+     "disallow",
+     "/cdn-cgi/"
+    ],
+    [
+     "disallow",
+     "/live-preview/"
+    ],
+    [
+     "disallow",
+     "/my-purchases/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "amazonbot",
+    "applebot-extended",
+    "awariorssbot",
+    "awariosmartbot",
+    "bytespider",
+    "ccbot",
+    "claudebot",
+    "cohere-ai",
+    "diffbot",
+    "facebookbot",
+    "gptbot",
+    "imagesiftbot",
+    "magpie-crawler",
+    "meta-externalagent",
+    "omgili",
+    "omgilibot",
+    "pangubot",
+    "peer39_crawler",
+    "timpibot",
+    "webzio-extended"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

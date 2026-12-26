@@ -1,0 +1,122 @@
+{
+ "time": 1798152024.5272577,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/wp-admin/"
+    ],
+    [
+     "allow",
+     "/wp-admin/admin-ajax.php"
+    ],
+    [
+     "disallow",
+     "/wp-login.php"
+    ],
+    [
+     "disallow",
+     "/wp-register.php"
+    ],
+    [
+     "disallow",
+     "/?s="
+    ],
+    [
+     "disallow",
+     "/search/"
+    ],
+    [
+     "disallow",
+     "/feed/"
+    ],
+    [
+     "disallow",
+     "/comments/"
+    ],
+    [
+     "disallow",
+     "/trackback/"
+    ],
+    [
+     "disallow",
+     "/xmlrpc.php"
+    ],
+    [
+     "disallow",
+     "/?attachment_id="
+    ],
+    [
+     "disallow",
+     "/cgi-bin/"
+    ],
+    [
+     "disallow",
+     "/wp-content/plugins/"
+    ],
+    [
+     "disallow",
+     "/wp-content/mu-plugins/"
+    ],
+    [
+     "disallow",
+     "/wp-content/cache/"
+    ],
+    [
+     "disallow",
+     "/*?replytocom"
+    ],
+    [
+     "disallow",
+     "/*&utm*"
+    ],
+    [
+     "disallow",
+     "/*?utm*"
+    ],
+    [
+     "allow",
+     "/wp-content/uploads/"
+    ],
+    [
+     "allow",
+     "/wp-content/themes/"
+    ],
+    [
+     "allow",
+     "/wp-includes/js/"
+    ],
+    [
+     "disallow",
+     "/readme.html"
+    ],
+    [
+     "disallow",
+     "/license.txt"
+    ],
+    [
+     "disallow",
+     "/wp-json/wp/v2/users/"
+    ]
+   ],
+   "delay": 5.0
+  },
+  {
+   "ua": [
+    "awariobot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

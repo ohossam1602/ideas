@@ -1,0 +1,30 @@
+{
+ "time": 1798151924.825725,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ],
+    [
+     "disallow",
+     "/cdn-cgi/"
+    ],
+    [
+     "disallow",
+     "/user/oauth/"
+    ],
+    [
+     "disallow",
+     "/signup"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

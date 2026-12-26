@@ -1,0 +1,18 @@
+{
+ "time": 1797896718.4639058,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": "robots.txt: ConnectionError at www.well-played.com.au"
+}

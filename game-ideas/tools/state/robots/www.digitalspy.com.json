@@ -1,0 +1,126 @@
+{
+ "time": 1798153858.960133,
+ "groups": [
+  {
+   "ua": [
+    "ccbot",
+    "anthropic-ai",
+    "omigilibot",
+    "amazonbot",
+    "bytespider"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "amazonadbot",
+    "google-inspectiontool"
+   ],
+   "rules": [],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "gptbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/auth/"
+    ],
+    [
+     "disallow",
+     "/preview/"
+    ],
+    [
+     "disallow",
+     "/au/preview/"
+    ],
+    [
+     "disallow",
+     "/cn/preview/"
+    ],
+    [
+     "disallow",
+     "/dk/preview/"
+    ],
+    [
+     "disallow",
+     "/en/preview/"
+    ],
+    [
+     "disallow",
+     "/es/preview/"
+    ],
+    [
+     "disallow",
+     "/in/preview/"
+    ],
+    [
+     "disallow",
+     "/it/preview/"
+    ],
+    [
+     "disallow",
+     "/jp/preview/"
+    ],
+    [
+     "disallow",
+     "/ng/preview/"
+    ],
+    [
+     "disallow",
+     "/nl/preview/"
+    ],
+    [
+     "disallow",
+     "/no/preview/"
+    ],
+    [
+     "disallow",
+     "/se/preview/"
+    ],
+    [
+     "disallow",
+     "/tw/preview/"
+    ],
+    [
+     "disallow",
+     "/ua/preview/"
+    ],
+    [
+     "disallow",
+     "/uk/preview/"
+    ],
+    [
+     "disallow",
+     "/search"
+    ],
+    [
+     "disallow",
+     "/*moapt-data.js"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

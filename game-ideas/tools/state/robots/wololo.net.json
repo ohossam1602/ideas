@@ -1,0 +1,18 @@
+{
+ "time": 1798154230.2301164,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/wagic/wp-login.php"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

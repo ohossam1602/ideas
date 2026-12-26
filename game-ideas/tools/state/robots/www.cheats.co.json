@@ -1,0 +1,79 @@
+{
+ "time": 1798153579.8061223,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/search"
+    ],
+    [
+     "disallow",
+     "/en/search"
+    ],
+    [
+     "disallow",
+     "/de/search"
+    ],
+    [
+     "disallow",
+     "/fr/search"
+    ],
+    [
+     "disallow",
+     "/ru/search"
+    ],
+    [
+     "disallow",
+     "/pl/search"
+    ],
+    [
+     "disallow",
+     "/pt/search"
+    ],
+    [
+     "disallow",
+     "/advanced_search_result.php"
+    ],
+    [
+     "disallow",
+     "/gameSearch"
+    ],
+    [
+     "disallow",
+     "/*/letter*/page"
+    ],
+    [
+     "disallow",
+     "/*/letter*?"
+    ],
+    [
+     "disallow",
+     "/user/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "semrushbot",
+    "mj12bot",
+    "dotbot",
+    "blexbot",
+    "barkrowler",
+    "serpstatbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

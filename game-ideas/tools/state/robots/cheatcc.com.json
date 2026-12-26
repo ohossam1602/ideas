@@ -1,0 +1,50 @@
+{
+ "time": 1798152907.8450391,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/tdb_templates/*"
+    ],
+    [
+     "disallow",
+     "/wp-admin/*"
+    ],
+    [
+     "disallow",
+     "/workers/cw-cache/*"
+    ],
+    [
+     "disallow",
+     "/workers/alm-cache/*"
+    ],
+    [
+     "disallow",
+     "/cdn-cgi/"
+    ],
+    [
+     "disallow",
+     "/?s="
+    ],
+    [
+     "allow",
+     "/search/$"
+    ],
+    [
+     "disallow",
+     "/search/*"
+    ],
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

@@ -1,0 +1,86 @@
+{
+ "time": 1798153424.931919,
+ "groups": [
+  {
+   "ua": [
+    "exasearchbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/iphoneappimages/"
+    ],
+    [
+     "disallow",
+     "/wp–admin/"
+    ],
+    [
+     "disallow",
+     "/wp–includes/"
+    ],
+    [
+     "allow",
+     "/wp–includes/js/"
+    ],
+    [
+     "disallow",
+     "/*?preview=true"
+    ],
+    [
+     "disallow",
+     "/*?amp=1*"
+    ],
+    [
+     "disallow",
+     "/*?p=*"
+    ],
+    [
+     "disallow",
+     "/*?q=*"
+    ],
+    [
+     "disallow",
+     "/*?utm_content=*"
+    ],
+    [
+     "disallow",
+     "/*?utm_source=*"
+    ],
+    [
+     "disallow",
+     "/*?utm_medium=*"
+    ],
+    [
+     "disallow",
+     "/*?utm_sorce=*"
+    ],
+    [
+     "disallow",
+     "/*?wptouch_view=*"
+    ],
+    [
+     "disallow",
+     "/*type=*"
+    ],
+    [
+     "disallow",
+     "/*?page=0"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

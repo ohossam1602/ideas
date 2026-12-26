@@ -1,0 +1,42 @@
+{
+ "time": 1798153760.3743649,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/api/"
+    ],
+    [
+     "disallow",
+     "/login/"
+    ],
+    [
+     "disallow",
+     "/account-delete/"
+    ],
+    [
+     "disallow",
+     "/review/add/"
+    ],
+    [
+     "disallow",
+     "/review/*/edit/"
+    ],
+    [
+     "disallow",
+     "/u/settings/"
+    ],
+    [
+     "disallow",
+     "/admin/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

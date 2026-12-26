@@ -1,0 +1,26 @@
+{
+ "time": 1798153782.574702,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/wp-admin/"
+    ],
+    [
+     "allow",
+     "/wp-admin/admin-ajax.php"
+    ],
+    [
+     "allow",
+     "/wp-json/rankmath/v1/updateCheck"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

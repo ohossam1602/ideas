@@ -1,4 +1,8 @@
-# Working files and downloaded pages stay out of GitHub
+# Work folders stay out, except the open game's (START-HERE.md)
 _work/
-game-ideas/tools/state/
+!/game-ideas/games/035-outlast/_work/
+# Saved web pages, locks and leftovers
+/game-ideas/tools/state/cache/
+/game-ideas/tools/state/mates-*.txt
+*.lock
 __pycache__/

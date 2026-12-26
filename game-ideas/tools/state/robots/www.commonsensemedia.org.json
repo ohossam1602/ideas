@@ -1,0 +1,778 @@
+{
+ "time": 1798151757.9075189,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/core/*.css$"
+    ],
+    [
+     "allow",
+     "/core/*.css?"
+    ],
+    [
+     "allow",
+     "/core/*.js$"
+    ],
+    [
+     "allow",
+     "/core/*.js?"
+    ],
+    [
+     "allow",
+     "/core/*.avif"
+    ],
+    [
+     "allow",
+     "/core/*.gif"
+    ],
+    [
+     "allow",
+     "/core/*.jpg"
+    ],
+    [
+     "allow",
+     "/core/*.jpeg"
+    ],
+    [
+     "allow",
+     "/core/*.png"
+    ],
+    [
+     "allow",
+     "/core/*.svg"
+    ],
+    [
+     "allow",
+     "/core/*.webp"
+    ],
+    [
+     "allow",
+     "/profiles/*.css$"
+    ],
+    [
+     "allow",
+     "/profiles/*.css?"
+    ],
+    [
+     "allow",
+     "/profiles/*.js$"
+    ],
+    [
+     "allow",
+     "/profiles/*.js?"
+    ],
+    [
+     "allow",
+     "/profiles/*.avif"
+    ],
+    [
+     "allow",
+     "/profiles/*.gif"
+    ],
+    [
+     "allow",
+     "/profiles/*.jpg"
+    ],
+    [
+     "allow",
+     "/profiles/*.jpeg"
+    ],
+    [
+     "allow",
+     "/profiles/*.png"
+    ],
+    [
+     "allow",
+     "/profiles/*.svg"
+    ],
+    [
+     "allow",
+     "/profiles/*.webp"
+    ],
+    [
+     "disallow",
+     "/core/"
+    ],
+    [
+     "disallow",
+     "/profiles/"
+    ],
+    [
+     "disallow",
+     "/README.md"
+    ],
+    [
+     "disallow",
+     "/composer/Metapackage/README.txt"
+    ],
+    [
+     "disallow",
+     "/composer/Plugin/ProjectMessage/README.md"
+    ],
+    [
+     "disallow",
+     "/composer/Plugin/Scaffold/README.md"
+    ],
+    [
+     "disallow",
+     "/composer/Plugin/VendorHardening/README.txt"
+    ],
+    [
+     "disallow",
+     "/composer/Template/README.txt"
+    ],
+    [
+     "disallow",
+     "/modules/README.txt"
+    ],
+    [
+     "disallow",
+     "/sites/README.txt"
+    ],
+    [
+     "disallow",
+     "/themes/README.txt"
+    ],
+    [
+     "disallow",
+     "/admin/"
+    ],
+    [
+     "disallow",
+     "/comment/reply/"
+    ],
+    [
+     "disallow",
+     "/filter/tips"
+    ],
+    [
+     "disallow",
+     "/node/add/"
+    ],
+    [
+     "disallow",
+     "/search/"
+    ],
+    [
+     "disallow",
+     "/search?"
+    ],
+    [
+     "disallow",
+     "/user/register"
+    ],
+    [
+     "disallow",
+     "/user/password"
+    ],
+    [
+     "disallow",
+     "/user/login"
+    ],
+    [
+     "disallow",
+     "/user/logout"
+    ],
+    [
+     "disallow",
+     "/media/oembed"
+    ],
+    [
+     "disallow",
+     "/*/media/oembed"
+    ],
+    [
+     "disallow",
+     "/index.php/admin/"
+    ],
+    [
+     "disallow",
+     "/index.php/comment/reply/"
+    ],
+    [
+     "disallow",
+     "/index.php/filter/tips"
+    ],
+    [
+     "disallow",
+     "/index.php/node/add/"
+    ],
+    [
+     "disallow",
+     "/index.php/search/"
+    ],
+    [
+     "disallow",
+     "/index.php/search?"
+    ],
+    [
+     "disallow",
+     "/index.php/user/password"
+    ],
+    [
+     "disallow",
+     "/index.php/user/register"
+    ],
+    [
+     "disallow",
+     "/index.php/user/login"
+    ],
+    [
+     "disallow",
+     "/index.php/user/logout"
+    ],
+    [
+     "disallow",
+     "/index.php/media/oembed"
+    ],
+    [
+     "disallow",
+     "/index.php/*/media/oembed"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "claudebot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "anthropic-ai"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "claude-web"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "gptbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "bytespider"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "tiktokspider"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "meta-externalagent"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "google-cloudvertexbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "ccbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "petalbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "timpibot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "amazon-kendra"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "bedrockbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "terracotta"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "diffbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "diffbot-user"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "google-extended"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "applebot-extended"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "facebookbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "cohere-ai"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "omgili"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "omgilibot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "youbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "imagesiftbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/user/*"
+    ],
+    [
+     "disallow",
+     "/users/*"
+    ],
+    [
+     "disallow",
+     "/bio/*"
+    ],
+    [
+     "disallow",
+     "/es/usuarios"
+    ],
+    [
+     "disallow",
+     "/es/usuario/*"
+    ],
+    [
+     "disallow",
+     "/es/buscar"
+    ],
+    [
+     "disallow",
+     "/reviews/category/*"
+    ],
+    [
+     "disallow",
+     "/reviews/age/*"
+    ],
+    [
+     "disallow",
+     "/reviews/tag/*"
+    ],
+    [
+     "disallow",
+     "/es/resenas/categoria/*"
+    ],
+    [
+     "disallow",
+     "/es/resenas/edad/*"
+    ],
+    [
+     "disallow",
+     "/ajax/*"
+    ],
+    [
+     "disallow",
+     "/es/user*"
+    ],
+    [
+     "allow",
+     "/*/sitemap.xml?page="
+    ],
+    [
+     "disallow",
+     "/*?page="
+    ],
+    [
+     "disallow",
+     "/*&page="
+    ],
+    [
+     "allow",
+     "/*.pdf$"
+    ],
+    [
+     "disallow",
+     "/*.pdf?"
+    ],
+    [
+     "disallow",
+     "/movie-reviews/xxx"
+    ],
+    [
+     "disallow",
+     "/movie-reviews/xxx/user-reviews/*"
+    ],
+    [
+     "disallow",
+     "/movie-reviews/sexy-baby-educational-version"
+    ],
+    [
+     "disallow",
+     "/movie-reviews/sexy-baby-educational-version/user-reviews/*"
+    ],
+    [
+     "disallow",
+     "/*/user-reviews/manage/"
+    ],
+    [
+     "disallow",
+     "/es/*/resenas-*/administrar/"
+    ],
+    [
+     "disallow",
+     "/*?width=*"
+    ],
+    [
+     "disallow",
+     "/*?sort=*"
+    ],
+    [
+     "disallow",
+     "/*?filter=*"
+    ],
+    [
+     "disallow",
+     "/*?sort_by="
+    ],
+    [
+     "disallow",
+     "/*?term_filter="
+    ],
+    [
+     "disallow",
+     "/lists/*/filter"
+    ],
+    [
+     "disallow",
+     "/es/listas/*/filtrar"
+    ],
+    [
+     "disallow",
+     "/*?utm_*"
+    ],
+    [
+     "disallow",
+     "/*&utm_*"
+    ],
+    [
+     "disallow",
+     "/*?*clid=*"
+    ],
+    [
+     "disallow",
+     "/*&*clid=*"
+    ],
+    [
+     "disallow",
+     "/*?action="
+    ],
+    [
+     "disallow",
+     "/*?className="
+    ],
+    [
+     "disallow",
+     "/*?inline="
+    ],
+    [
+     "disallow",
+     "/*?j="
+    ],
+    [
+     "disallow",
+     "/*?kuid="
+    ],
+    [
+     "disallow",
+     "/*?sm_guid="
+    ],
+    [
+     "disallow",
+     "/*?gate="
+    ],
+    [
+     "disallow",
+     "/*?sfmc_sub=*"
+    ],
+    [
+     "disallow",
+     "/*&sfmc_sub=*"
+    ],
+    [
+     "disallow",
+     "/*?mid=*"
+    ],
+    [
+     "disallow",
+     "/*&mid=*"
+    ],
+    [
+     "disallow",
+     "/*?lid=*"
+    ],
+    [
+     "disallow",
+     "/*&lid=*"
+    ],
+    [
+     "disallow",
+     "/index.php/users/*"
+    ],
+    [
+     "disallow",
+     "/*?rate="
+    ],
+    [
+     "disallow",
+     "/*?tag="
+    ],
+    [
+     "disallow",
+     "/*?ref="
+    ],
+    [
+     "disallow",
+     "/*&rate="
+    ],
+    [
+     "disallow",
+     "/*&tag="
+    ],
+    [
+     "disallow",
+     "/*&ref="
+    ],
+    [
+     "disallow",
+     "/*&action="
+    ],
+    [
+     "disallow",
+     "/flag/*"
+    ],
+    [
+     "disallow",
+     "/*?overridden_route_name="
+    ],
+    [
+     "disallow",
+     "/*?destination="
+    ],
+    [
+     "disallow",
+     "/*&destination="
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

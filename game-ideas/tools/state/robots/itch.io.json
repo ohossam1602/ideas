@@ -1,0 +1,46 @@
+{
+ "time": 1798155703.5704656,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/embed/"
+    ],
+    [
+     "disallow",
+     "/embed-upload/"
+    ],
+    [
+     "disallow",
+     "/search"
+    ],
+    [
+     "disallow",
+     "/checkout/"
+    ],
+    [
+     "disallow",
+     "/game/download/"
+    ],
+    [
+     "disallow",
+     "/bundle/download/"
+    ],
+    [
+     "disallow",
+     "/register-for-purchase/"
+    ],
+    [
+     "disallow",
+     "/email-feedback/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

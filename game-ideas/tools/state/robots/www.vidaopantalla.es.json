@@ -1,0 +1,58 @@
+{
+ "time": 1798154499.3360634,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ],
+    [
+     "disallow",
+     "/wp-admin/"
+    ],
+    [
+     "disallow",
+     "/wp-admin/admin-ajax.php"
+    ],
+    [
+     "disallow",
+     "/wp-includes/"
+    ],
+    [
+     "disallow",
+     "/wp-content/plugins/"
+    ],
+    [
+     "disallow",
+     "/wp-content/cache/"
+    ],
+    [
+     "disallow",
+     "/wp-content/themes/"
+    ],
+    [
+     "allow",
+     "/wp-admin/admin-ajax.phpHost: https://www.vidaopantalla.es"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "Sitemap: https://www.vidaopantalla.es/sitemap_index.xml"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

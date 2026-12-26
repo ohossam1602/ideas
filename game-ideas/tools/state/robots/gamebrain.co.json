@@ -1,0 +1,22 @@
+{
+ "time": 1798151803.808479,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/log/*"
+    ],
+    [
+     "disallow",
+     "/search*"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

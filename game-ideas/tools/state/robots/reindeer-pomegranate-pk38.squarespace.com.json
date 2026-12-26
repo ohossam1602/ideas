@@ -1,0 +1,47 @@
+{
+ "time": 1798153741.0926752,
+ "groups": [
+  {
+   "ua": [
+    "ai2bot",
+    "ai2bot-dolma",
+    "aihitbot",
+    "amazonbot",
+    "anthropic-ai",
+    "applebot-extended",
+    "bytespider",
+    "ccbot",
+    "claudebot",
+    "cohere-ai",
+    "cohere-training-data-crawler",
+    "duckassistbot",
+    "facebookbot",
+    "google-extended",
+    "googleother",
+    "googleother-image",
+    "googleother-video",
+    "gptbot",
+    "img2dataset",
+    "meta-externalagent",
+    "mycentralaiscraperbot",
+    "omgili",
+    "omgilibot",
+    "quora-bot",
+    "tiktokspider",
+    "youbot",
+    "adsbot-google",
+    "adsbot-google-mobile",
+    "adsbot-google-mobile-apps",
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

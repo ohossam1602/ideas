@@ -1,0 +1,106 @@
+{
+ "time": 1798151542.0496583,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/login"
+    ],
+    [
+     "disallow",
+     "/audio/"
+    ],
+    [
+     "disallow",
+     "/admin"
+    ],
+    [
+     "disallow",
+     "/api/"
+    ],
+    [
+     "disallow",
+     "/card-image/"
+    ],
+    [
+     "allow",
+     "/api/app/"
+    ],
+    [
+     "allow",
+     "/og-image/"
+    ],
+    [
+     "allow",
+     "/app/*/*.md$"
+    ],
+    [
+     "allow",
+     "/games/blend$"
+    ],
+    [
+     "disallow",
+     "/games/blend?"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "bingbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/login"
+    ],
+    [
+     "disallow",
+     "/audio/"
+    ],
+    [
+     "disallow",
+     "/admin"
+    ],
+    [
+     "disallow",
+     "/api/"
+    ],
+    [
+     "disallow",
+     "/api/app/"
+    ],
+    [
+     "disallow",
+     "/card-image/"
+    ],
+    [
+     "disallow",
+     "/app/*/*/stats/details"
+    ],
+    [
+     "disallow",
+     "/app/*/*/stats/analysis"
+    ],
+    [
+     "allow",
+     "/og-image/"
+    ],
+    [
+     "allow",
+     "/games/blend$"
+    ],
+    [
+     "disallow",
+     "/games/blend?"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

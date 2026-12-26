@@ -1,0 +1,78 @@
+{
+ "time": 1798180369.0759838,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/ctrviews.html"
+    ],
+    [
+     "disallow",
+     "/ctrclick.html"
+    ],
+    [
+     "disallow",
+     "/contato/*/*/"
+    ],
+    [
+     "disallow",
+     "/*ouvir.html"
+    ],
+    [
+     "disallow",
+     "/adm/"
+    ],
+    [
+     "disallow",
+     "/admin-box/"
+    ],
+    [
+     "disallow",
+     "/eyeblaster*"
+    ],
+    [
+     "disallow",
+     "/eyewonder/*.html"
+    ],
+    [
+     "disallow",
+     "/atlas/atlas_*"
+    ],
+    [
+     "disallow",
+     "/pointroll/*.htm"
+    ],
+    [
+     "disallow",
+     "/pb_frame"
+    ],
+    [
+     "disallow",
+     "/api/v2/survey/"
+    ],
+    [
+     "disallow",
+     "/contribuicoes/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "amazonadbot"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

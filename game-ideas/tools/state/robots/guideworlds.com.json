@@ -1,0 +1,26 @@
+{
+ "time": 1798152207.525618,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/editor/"
+    ],
+    [
+     "disallow",
+     "/desk"
+    ],
+    [
+     "disallow",
+     "/bookmarks"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

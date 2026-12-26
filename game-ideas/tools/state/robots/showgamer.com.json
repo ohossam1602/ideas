@@ -1,0 +1,38 @@
+{
+ "time": 1798151554.1611483,
+ "groups": [
+  {
+   "ua": [
+    "semrushbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/api/"
+    ],
+    [
+     "disallow",
+     "/sign-in/"
+    ],
+    [
+     "disallow",
+     "/search"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

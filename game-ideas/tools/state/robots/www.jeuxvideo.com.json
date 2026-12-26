@@ -1,0 +1,398 @@
+{
+ "time": 1798153285.1425347,
+ "groups": [
+  {
+   "ua": [
+    "amazonadbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "*.pdf"
+    ],
+    [
+     "disallow",
+     "*.swf"
+    ],
+    [
+     "disallow",
+     "/abonnements/"
+    ],
+    [
+     "disallow",
+     "/abonnements/ajax/count_notification_nonlu.php?*"
+    ],
+    [
+     "disallow",
+     "/administration/"
+    ],
+    [
+     "disallow",
+     "/avis/message/*"
+    ],
+    [
+     "disallow",
+     "/bench/"
+    ],
+    [
+     "disallow",
+     "/beta_ferme/"
+    ],
+    [
+     "disallow",
+     "/cache/"
+    ],
+    [
+     "disallow",
+     "/captcha/"
+    ],
+    [
+     "disallow",
+     "/cgi-bin/"
+    ],
+    [
+     "disallow",
+     "/connect/"
+    ],
+    [
+     "disallow",
+     "/contenu/gestion_contenu.php"
+    ],
+    [
+     "disallow",
+     "/contenu/historique/"
+    ],
+    [
+     "disallow",
+     "/contenu/medias/video-config?*"
+    ],
+    [
+     "disallow",
+     "/esi/"
+    ],
+    [
+     "disallow",
+     "/gta/"
+    ],
+    [
+     "disallow",
+     "/jvcode/"
+    ],
+    [
+     "disallow",
+     "/login?*"
+    ],
+    [
+     "disallow",
+     "/moderation/"
+    ],
+    [
+     "disallow",
+     "/partenaire/"
+    ],
+    [
+     "disallow",
+     "/pub/"
+    ],
+    [
+     "disallow",
+     "/rss/"
+    ],
+    [
+     "disallow",
+     "/skin/"
+    ],
+    [
+     "disallow",
+     "/sso/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "fasterfox"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "*.pdf"
+    ],
+    [
+     "disallow",
+     "*.swf"
+    ],
+    [
+     "disallow",
+     "/abonnements/"
+    ],
+    [
+     "disallow",
+     "/abonnements/ajax/count_notification_nonlu.php?*"
+    ],
+    [
+     "disallow",
+     "/administration/"
+    ],
+    [
+     "disallow",
+     "/avis/message/*"
+    ],
+    [
+     "disallow",
+     "/bench/"
+    ],
+    [
+     "disallow",
+     "/beta_ferme/"
+    ],
+    [
+     "disallow",
+     "/cache/"
+    ],
+    [
+     "disallow",
+     "/captcha/"
+    ],
+    [
+     "disallow",
+     "/cgi-bin/"
+    ],
+    [
+     "disallow",
+     "/commentaire/"
+    ],
+    [
+     "disallow",
+     "/connect/"
+    ],
+    [
+     "disallow",
+     "/contenu/gestion_contenu.php"
+    ],
+    [
+     "disallow",
+     "/content/draft/"
+    ],
+    [
+     "disallow",
+     "/contenu/historique/"
+    ],
+    [
+     "disallow",
+     "/contenu/medias/video-config?*"
+    ],
+    [
+     "disallow",
+     "/esi/"
+    ],
+    [
+     "disallow",
+     "/forums/recherche.php"
+    ],
+    [
+     "disallow",
+     "/*/forums/message/*"
+    ],
+    [
+     "disallow",
+     "/forums/message/*"
+    ],
+    [
+     "disallow",
+     "/gta/"
+    ],
+    [
+     "disallow",
+     "/informations/"
+    ],
+    [
+     "disallow",
+     "/jvcode/"
+    ],
+    [
+     "disallow",
+     "/login?*"
+    ],
+    [
+     "disallow",
+     "/messages-prives/"
+    ],
+    [
+     "disallow",
+     "/moderation/"
+    ],
+    [
+     "disallow",
+     "/newsletter/"
+    ],
+    [
+     "disallow",
+     "/partenaire/"
+    ],
+    [
+     "disallow",
+     "/profil/"
+    ],
+    [
+     "disallow",
+     "/pub/"
+    ],
+    [
+     "disallow",
+     "/rechercher.php"
+    ],
+    [
+     "disallow",
+     "/reglements/"
+    ],
+    [
+     "disallow",
+     "/rss/"
+    ],
+    [
+     "disallow",
+     "/screenshots/images/"
+    ],
+    [
+     "disallow",
+     "/skin/"
+    ],
+    [
+     "disallow",
+     "/sso/"
+    ],
+    [
+     "disallow",
+     "/syndication/"
+    ],
+    [
+     "disallow",
+     "/tags/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "arquivo-web-crawler"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "ai2bot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "chatglm"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "chatglm-spider"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "cohere-training-data-crawler"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "diffbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "omigilibot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "petalbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "youbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

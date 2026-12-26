@@ -1,0 +1,106 @@
+{
+ "time": 1798153368.9905195,
+ "groups": [
+  {
+   "ua": [
+    "ahrefsbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "turnitinbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "socialradarbot/2.0"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/Account/*.*"
+    ],
+    [
+     "disallow",
+     "/search.aspx"
+    ],
+    [
+     "disallow",
+     "/error404.aspx"
+    ],
+    [
+     "disallow",
+     "/archive.aspx"
+    ],
+    [
+     "disallow",
+     "/author/"
+    ],
+    [
+     "disallow",
+     "/2011/"
+    ],
+    [
+     "disallow",
+     "/2012/"
+    ],
+    [
+     "disallow",
+     "/2013/"
+    ],
+    [
+     "disallow",
+     "/*rate/1$"
+    ],
+    [
+     "disallow",
+     "/*rate/2$"
+    ],
+    [
+     "disallow",
+     "/*rate/3$"
+    ],
+    [
+     "disallow",
+     "/*rate/4$"
+    ],
+    [
+     "disallow",
+     "/*rate/5$"
+    ],
+    [
+     "disallow",
+     "/extlink.axd"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

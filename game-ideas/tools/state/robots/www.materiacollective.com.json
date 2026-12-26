@@ -1,0 +1,13 @@
+{
+ "time": 1798188131.552559,
+ "groups": [
+  {
+   "ua": [
+    "* disallow: /api disallow: /assets disallow: /system sitemap: https://www.materiacollective.com/sitemap.xml"
+   ],
+   "rules": [],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

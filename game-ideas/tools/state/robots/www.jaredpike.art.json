@@ -1,0 +1,18 @@
+{
+ "time": 1797896913.845747,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": "robots.txt: ConnectTimeout at www.jaredpike.art"
+}

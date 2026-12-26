@@ -1,0 +1,69 @@
+{
+ "time": 1798152082.5989115,
+ "groups": [
+  {
+   "ua": [
+    "gptbot",
+    "claudebot",
+    "anthropic-ai",
+    "meta-externalagent",
+    "ccbot",
+    "bytespider",
+    "amazonbot",
+    "applebot-extended",
+    "cohere-ai",
+    "cohere-training-data-crawler",
+    "diffbot",
+    "elevenlabscrawler",
+    "omgili",
+    "timpibot",
+    "ai2bot",
+    "pangubot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/wp-admin/"
+    ],
+    [
+     "allow",
+     "/wp-admin/admin-ajax.php"
+    ],
+    [
+     "disallow",
+     "/*?s="
+    ],
+    [
+     "disallow",
+     "/search/"
+    ],
+    [
+     "disallow",
+     "/login"
+    ],
+    [
+     "disallow",
+     "/registro"
+    ],
+    [
+     "disallow",
+     "/recuperar-password"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

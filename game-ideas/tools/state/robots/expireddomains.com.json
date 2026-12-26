@@ -1,0 +1,46 @@
+{
+ "time": 1798151742.435979,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/domain/*/backlink"
+    ],
+    [
+     "disallow",
+     "/domain/*/screenshot"
+    ]
+   ],
+   "delay": 2.0
+  },
+  {
+   "ua": [
+    "panscient.com"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "fidget-spinner-bot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

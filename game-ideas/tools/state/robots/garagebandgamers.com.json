@@ -1,0 +1,18 @@
+{
+ "time": 1797894770.7508082,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": "robots.txt: ConnectionError at garagebandgamers.com"
+}

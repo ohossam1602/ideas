@@ -1,0 +1,365 @@
+{
+ "time": 1798151955.373253,
+ "groups": [
+  {
+   "ua": [
+    "googlebot"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/panel201316*"
+    ],
+    [
+     "disallow",
+     "/*?s="
+    ],
+    [
+     "disallow",
+     "/search/"
+    ],
+    [
+     "disallow",
+     "/contact-2/"
+    ],
+    [
+     "disallow",
+     "/unete-al-equipo/"
+    ],
+    [
+     "disallow",
+     "/category/recomendado/"
+    ],
+    [
+     "disallow",
+     "/category/destacada/"
+    ],
+    [
+     "disallow",
+     "/category/slider/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "facebookexternalhit"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "mediapartners-google"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "googlebot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/api/"
+    ],
+    [
+     "disallow",
+     "/admin/"
+    ],
+    [
+     "disallow",
+     "/login"
+    ],
+    [
+     "disallow",
+     "/register"
+    ],
+    [
+     "disallow",
+     "/reset"
+    ],
+    [
+     "disallow",
+     "/profile/"
+    ],
+    [
+     "disallow",
+     "/search"
+    ],
+    [
+     "disallow",
+     "/notifications"
+    ],
+    [
+     "allow",
+     "/d/"
+    ],
+    [
+     "allow",
+     "/t/"
+    ],
+    [
+     "allow",
+     "/assets/"
+    ],
+    [
+     "allow",
+     "/extensions/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "bingbot",
+    "msnbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/api/"
+    ],
+    [
+     "disallow",
+     "/admin/"
+    ],
+    [
+     "disallow",
+     "/login"
+    ],
+    [
+     "disallow",
+     "/register"
+    ],
+    [
+     "disallow",
+     "/reset"
+    ],
+    [
+     "disallow",
+     "/profile/"
+    ],
+    [
+     "disallow",
+     "/search"
+    ],
+    [
+     "disallow",
+     "/notifications"
+    ],
+    [
+     "allow",
+     "/d/"
+    ],
+    [
+     "allow",
+     "/t/"
+    ],
+    [
+     "allow",
+     "/assets/"
+    ],
+    [
+     "allow",
+     "/extensions/"
+    ]
+   ],
+   "delay": 10.0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/api/"
+    ],
+    [
+     "disallow",
+     "/admin/"
+    ],
+    [
+     "disallow",
+     "/login"
+    ],
+    [
+     "disallow",
+     "/register"
+    ],
+    [
+     "disallow",
+     "/reset"
+    ],
+    [
+     "disallow",
+     "/profile/"
+    ],
+    [
+     "disallow",
+     "/search"
+    ],
+    [
+     "disallow",
+     "/notifications"
+    ],
+    [
+     "allow",
+     "/d/"
+    ],
+    [
+     "allow",
+     "/t/"
+    ],
+    [
+     "allow",
+     "/assets/"
+    ],
+    [
+     "allow",
+     "/extensions/"
+    ]
+   ],
+   "delay": 10.0
+  },
+  {
+   "ua": [
+    "gptbot",
+    "claudebot",
+    "anthropic-ai",
+    "claude-web",
+    "ccbot",
+    "google-extended",
+    "applebot-extended",
+    "bytespider",
+    "amazonbot",
+    "diffbot",
+    "cohere-ai",
+    "omgili",
+    "omgilibot",
+    "webzio-extended",
+    "facebookbot",
+    "meta-externalagent",
+    "imagesiftbot",
+    "timpibot",
+    "icc-crawler"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "oai-searchbot",
+    "chatgpt-user",
+    "claude-user",
+    "claude-searchbot",
+    "perplexitybot",
+    "perplexity-user"
+   ],
+   "rules": [],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "ahrefsbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "semrushbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "tiktokspider"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "petalbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "mj12bot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "dotbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

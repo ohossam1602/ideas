@@ -1,0 +1,110 @@
+{
+ "time": 1798151627.3189545,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/?s="
+    ],
+    [
+     "disallow",
+     "/page/*/?s="
+    ],
+    [
+     "disallow",
+     "/search/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "exasearchbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/?s="
+    ],
+    [
+     "disallow",
+     "/page/*/?s="
+    ],
+    [
+     "disallow",
+     "/search/"
+    ],
+    [
+     "disallow",
+     "/ar/"
+    ],
+    [
+     "disallow",
+     "/de/"
+    ],
+    [
+     "disallow",
+     "/es/"
+    ],
+    [
+     "disallow",
+     "/fr/"
+    ],
+    [
+     "disallow",
+     "/id/"
+    ],
+    [
+     "disallow",
+     "/it/"
+    ],
+    [
+     "disallow",
+     "/ja/"
+    ],
+    [
+     "disallow",
+     "/ko/"
+    ],
+    [
+     "disallow",
+     "/no/"
+    ],
+    [
+     "disallow",
+     "/pt/"
+    ],
+    [
+     "disallow",
+     "/ru/"
+    ],
+    [
+     "disallow",
+     "/th/"
+    ],
+    [
+     "disallow",
+     "/tr/"
+    ],
+    [
+     "disallow",
+     "/vi/"
+    ],
+    [
+     "disallow",
+     "/zh-CN/"
+    ],
+    [
+     "disallow",
+     "/zh-TW/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

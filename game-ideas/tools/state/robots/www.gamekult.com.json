@@ -1,0 +1,286 @@
+{
+ "time": 1798154895.942743,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/mon-compte/*"
+    ],
+    [
+     "disallow",
+     "/*https://www.dailymotion.com/cdn/"
+    ],
+    [
+     "disallow",
+     "/images.json"
+    ],
+    [
+     "disallow",
+     "/forum/auth/"
+    ],
+    [
+     "disallow",
+     "/forum/assets/browser-update*.js"
+    ],
+    [
+     "disallow",
+     "/forum/my/"
+    ],
+    [
+     "disallow",
+     "/forum/badges/"
+    ],
+    [
+     "disallow",
+     "/forum/search"
+    ],
+    [
+     "disallow",
+     "/forum/search/"
+    ],
+    [
+     "disallow",
+     "/forum/tags"
+    ],
+    [
+     "disallow",
+     "/forum/tags/"
+    ],
+    [
+     "disallow",
+     "/forum/email/"
+    ],
+    [
+     "disallow",
+     "/forum/session"
+    ],
+    [
+     "disallow",
+     "/forum/session/"
+    ],
+    [
+     "disallow",
+     "/forum/admin"
+    ],
+    [
+     "disallow",
+     "/forum/admin/"
+    ],
+    [
+     "disallow",
+     "/forum/user-api-key"
+    ],
+    [
+     "disallow",
+     "/forum/user-api-key/"
+    ],
+    [
+     "disallow",
+     "/forum/*?api_key*"
+    ],
+    [
+     "disallow",
+     "/forum/*?*api_key*"
+    ],
+    [
+     "disallow",
+     "/forum/groups"
+    ],
+    [
+     "disallow",
+     "/forum/groups/"
+    ],
+    [
+     "disallow",
+     "/forum/t/*/*.rss"
+    ],
+    [
+     "disallow",
+     "/forum/tags/*.rss"
+    ],
+    [
+     "disallow",
+     "/forum/c/*.rss"
+    ],
+    [
+     "disallow",
+     "/communaute/forum/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "magpie"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/forum/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "cliqzbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/forum/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "grapeshot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/forum/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "vagabondo"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/forum/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "fluxiobot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/forum/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "bingbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/forum/auth/"
+    ],
+    [
+     "disallow",
+     "/forum/assets/browser-update*.js"
+    ],
+    [
+     "disallow",
+     "/forum/my/"
+    ],
+    [
+     "disallow",
+     "/forum/badges/"
+    ],
+    [
+     "disallow",
+     "/forum/search"
+    ],
+    [
+     "disallow",
+     "/forum/search/"
+    ],
+    [
+     "disallow",
+     "/forum/tags"
+    ],
+    [
+     "disallow",
+     "/forum/tags/"
+    ],
+    [
+     "disallow",
+     "/forum/email/"
+    ],
+    [
+     "disallow",
+     "/forum/session"
+    ],
+    [
+     "disallow",
+     "/forum/session/"
+    ],
+    [
+     "disallow",
+     "/forum/admin"
+    ],
+    [
+     "disallow",
+     "/forum/admin/"
+    ],
+    [
+     "disallow",
+     "/forum/user-api-key"
+    ],
+    [
+     "disallow",
+     "/forum/user-api-key/"
+    ],
+    [
+     "disallow",
+     "/forum/*?api_key*"
+    ],
+    [
+     "disallow",
+     "/forum/*?*api_key*"
+    ],
+    [
+     "disallow",
+     "/forum/groups"
+    ],
+    [
+     "disallow",
+     "/forum/groups/"
+    ],
+    [
+     "disallow",
+     "/forum/t/*/*.rss"
+    ],
+    [
+     "disallow",
+     "/forum/tags/*.rss"
+    ],
+    [
+     "disallow",
+     "/forum/c/*.rss"
+    ]
+   ],
+   "delay": 60.0
+  },
+  {
+   "ua": [
+    "amazonadbot"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

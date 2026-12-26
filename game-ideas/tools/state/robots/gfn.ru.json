@@ -1,0 +1,30 @@
+{
+ "time": 1798153827.6267421,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/admin/"
+    ],
+    [
+     "disallow",
+     "/django-admin/"
+    ],
+    [
+     "disallow",
+     "/_feed/"
+    ],
+    [
+     "disallow",
+     "/__debug__/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

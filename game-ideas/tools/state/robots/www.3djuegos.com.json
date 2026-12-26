@@ -1,0 +1,557 @@
+{
+ "time": 1798156804.9035172,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/wp-content/"
+    ],
+    [
+     "disallow",
+     "/wp-admin/"
+    ],
+    [
+     "disallow",
+     "/wp-includes/"
+    ],
+    [
+     "disallow",
+     "/wpi/"
+    ],
+    [
+     "disallow",
+     "/trackback/"
+    ],
+    [
+     "disallow",
+     "/*/*/*/feed.xml"
+    ],
+    [
+     "disallow",
+     "/login.php/"
+    ],
+    [
+     "disallow",
+     "/frontend.php/"
+    ],
+    [
+     "disallow",
+     "/api/1.0/migration"
+    ],
+    [
+     "disallow",
+     "/server"
+    ],
+    [
+     "disallow",
+     "/queue"
+    ],
+    [
+     "disallow",
+     "/mobile.php/"
+    ],
+    [
+     "disallow",
+     "/app.php/"
+    ],
+    [
+     "disallow",
+     "/main.php/"
+    ],
+    [
+     "disallow",
+     "/approve"
+    ],
+    [
+     "disallow",
+     "/duplicate"
+    ],
+    [
+     "disallow",
+     "/1018282"
+    ],
+    [
+     "disallow",
+     "/api/"
+    ],
+    [
+     "disallow",
+     "/c/"
+    ],
+    [
+     "disallow",
+     "/preview-main/*"
+    ],
+    [
+     "disallow",
+     "/morepostcomments"
+    ],
+    [
+     "disallow",
+     "/offtopic"
+    ],
+    [
+     "disallow",
+     "/pda"
+    ],
+    [
+     "disallow",
+     "/tracker"
+    ],
+    [
+     "disallow",
+     "/.well-known/amphtml/apikey.pub"
+    ],
+    [
+     "disallow",
+     "/usuario/*"
+    ],
+    [
+     "disallow",
+     "/busqueda?"
+    ],
+    [
+     "disallow",
+     "/search?q="
+    ],
+    [
+     "disallow",
+     "/frontend_dev.php/"
+    ],
+    [
+     "disallow",
+     "*/video/*"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/*.swf$"
+    ],
+    [
+     "disallow",
+     "/foros/utils/karma/"
+    ],
+    [
+     "disallow",
+     "/foros/utils/opciones_foro.php"
+    ],
+    [
+     "disallow",
+     "/*?zona=iniciar_sesion"
+    ],
+    [
+     "disallow",
+     "/*?zona=formulario_registro"
+    ],
+    [
+     "disallow",
+     "/*?zona=info_foro_votos"
+    ],
+    [
+     "disallow",
+     "/*?zona=escribir"
+    ],
+    [
+     "disallow",
+     "/*?zona=amigos_online"
+    ],
+    [
+     "disallow",
+     "/*?zona=amigos_comunes"
+    ],
+    [
+     "disallow",
+     "/juegos/ver-imagen/"
+    ],
+    [
+     "disallow",
+     "*/video/*"
+    ],
+    [
+     "disallow",
+     "/caratula/"
+    ],
+    [
+     "disallow",
+     "/videos/mp4/"
+    ],
+    [
+     "disallow",
+     "/novedades/avances/juegos/"
+    ],
+    [
+     "disallow",
+     "/*f1/video-usu/"
+    ],
+    [
+     "disallow",
+     "/modulos/utils/handle_missing_webp.php"
+    ],
+    [
+     "disallow",
+     "/modulos/portada/busqueda.php"
+    ],
+    [
+     "disallow",
+     "/modulos/gamespace/visor.php"
+    ],
+    [
+     "disallow",
+     "/modulos/gamespace/videos.php"
+    ],
+    [
+     "disallow",
+     "/modulos/gamespace/visor_pub.php"
+    ],
+    [
+     "disallow",
+     "/modulos/comunidad/foro.php"
+    ],
+    [
+     "disallow",
+     "/modulos/encuestas/encuestas.php"
+    ],
+    [
+     "disallow",
+     "/crons/UploadWebpImages.php"
+    ],
+    [
+     "disallow",
+     "/crons/UploadImages.php"
+    ],
+    [
+     "disallow",
+     "/*&ni=1"
+    ],
+    [
+     "disallow",
+     "/js/ni/"
+    ],
+    [
+     "disallow",
+     "/player/related.php"
+    ],
+    [
+     "disallow",
+     "/player/thumbnails.php"
+    ],
+    [
+     "disallow",
+     "/player/inc_video.php"
+    ],
+    [
+     "disallow",
+     "/player/inner_video.php"
+    ],
+    [
+     "disallow",
+     "/player/get_video.php"
+    ],
+    [
+     "disallow",
+     "/player/embed.php"
+    ],
+    [
+     "disallow",
+     "/lanzador4.php"
+    ],
+    [
+     "disallow",
+     "/modulos/gamespace/visor.php"
+    ],
+    [
+     "disallow",
+     "/modulos/gamespace/visor_pub.php"
+    ],
+    [
+     "disallow",
+     "/*&marca_mensaje="
+    ],
+    [
+     "disallow",
+     "/*/navegacion_rapida.php"
+    ],
+    [
+     "disallow",
+     "/index.php?zona=portada-novedades"
+    ],
+    [
+     "disallow",
+     "/*zona=resultados-busqueda"
+    ],
+    [
+     "disallow",
+     "/*zona=resultados-buscador"
+    ],
+    [
+     "disallow",
+     "/*zona=usuario_mensajes_recibidos"
+    ],
+    [
+     "disallow",
+     "/*zona=usuario_mensajes_enviados"
+    ],
+    [
+     "disallow",
+     "/modulos/gamespace/videos.php?get=gs_listado"
+    ],
+    [
+     "disallow",
+     "/modulos/otros/relacionado.php"
+    ],
+    [
+     "disallow",
+     "/modulos/gamespace/trucos.php"
+    ],
+    [
+     "disallow",
+     "/modulos/gamespace/expectativas.php"
+    ],
+    [
+     "disallow",
+     "/*/*/modera_perfil.php"
+    ],
+    [
+     "disallow",
+     "/modulos/encuestas/encuestas.php?get_info=ver_votos_encuesta"
+    ],
+    [
+     "disallow",
+     "/modulos/comunidad/actividad.php?get_info=on_off_mostrar_altas_bajas_act"
+    ],
+    [
+     "disallow",
+     "/modulos/comunidad/actividad.php?get_info=comu_imp_actividad&zona=actividad_amigos"
+    ],
+    [
+     "disallow",
+     "/universo/redirect/ir.php?tipo=msg_foro&"
+    ],
+    [
+     "disallow",
+     "/universo/redirect/ir.php?tipo=xtralife"
+    ],
+    [
+     "disallow",
+     "/universo/redirect/ir.php?tipo=social"
+    ],
+    [
+     "disallow",
+     "/*?nick_v3="
+    ],
+    [
+     "disallow",
+     "/*uAr06vA"
+    ],
+    [
+     "disallow",
+     "/admin/"
+    ],
+    [
+     "disallow",
+     "/?q="
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "seekbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "exabot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "amazonadbot"
+   ],
+   "rules": [],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "slurp"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "cliqzbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "fasterfox"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "ahrefsbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "psbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "ai2bot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "chatglm"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "chatglm-spider"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "cohere-training-data-crawler"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "diffbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "omigilibot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "petalbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "youbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

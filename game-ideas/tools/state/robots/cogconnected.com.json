@@ -1,0 +1,41 @@
+{
+ "time": 1798151756.9078023,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/wp-admin/"
+    ],
+    [
+     "allow",
+     "/wp-admin/admin-ajax.php"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "mozilla/5.0 (compatible;contxbot/1.0)"
+   ],
+   "rules": [],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "verity/1.1"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

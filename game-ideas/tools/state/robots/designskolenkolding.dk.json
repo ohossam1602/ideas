@@ -1,0 +1,34 @@
+{
+ "time": 1798154283.3019078,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/cpresources/"
+    ],
+    [
+     "disallow",
+     "/vendor/"
+    ],
+    [
+     "disallow",
+     "/.env"
+    ],
+    [
+     "disallow",
+     "/cache/"
+    ],
+    [
+     "disallow",
+     "/playground"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

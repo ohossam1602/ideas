@@ -1,0 +1,70 @@
+{
+ "time": 1798151553.9440837,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/wp-admin/"
+    ],
+    [
+     "disallow",
+     "/*?ignorenitro=*"
+    ],
+    [
+     "disallow",
+     "*/?/*"
+    ],
+    [
+     "disallow",
+     "*?s="
+    ],
+    [
+     "disallow",
+     "/cdn-cgi/"
+    ],
+    [
+     "allow",
+     "/wp-admin/admin-ajax.php"
+    ],
+    [
+     "disallow",
+     "/screenshots/*"
+    ],
+    [
+     "disallow",
+     "/videos/*"
+    ],
+    [
+     "disallow",
+     "/forum/*"
+    ],
+    [
+     "disallow",
+     "/top-games/"
+    ],
+    [
+     "disallow",
+     "*/visit/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "ahrefssiteaudit"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

@@ -1,0 +1,82 @@
+{
+ "time": 1798180415.3660579,
+ "groups": [
+  {
+   "ua": [
+    "carbon-umbrella-bot/1.0"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/players/*"
+    ],
+    [
+     "disallow",
+     "/users/*"
+    ],
+    [
+     "disallow",
+     "/forum/*"
+    ],
+    [
+     "disallow",
+     "/account/*"
+    ],
+    [
+     "disallow",
+     "/author/new/*"
+    ],
+    [
+     "disallow",
+     "/quiz/embed/*"
+    ],
+    [
+     "disallow",
+     "/quiz/results/*"
+    ],
+    [
+     "disallow",
+     "/quiz/save_score/*"
+    ],
+    [
+     "disallow",
+     "/promotional_asset/*"
+    ],
+    [
+     "disallow",
+     "/widget/*"
+    ],
+    [
+     "disallow",
+     "/articles/insert_inline_editor"
+    ],
+    [
+     "disallow",
+     "/newsletter/popup_promo*"
+    ],
+    [
+     "disallow",
+     "/content/grid_footer_feed*"
+    ],
+    [
+     "disallow",
+     "/search/auto_complete*"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

@@ -1,0 +1,315 @@
+{
+ "time": 1798155579.4202955,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/$"
+    ],
+    [
+     "allow",
+     "/overview/"
+    ],
+    [
+     "allow",
+     "/top-charts"
+    ],
+    [
+     "allow",
+     "/app-analysis/category-rankings"
+    ],
+    [
+     "allow",
+     "/ios/publisher/"
+    ],
+    [
+     "allow",
+     "/android/publisher/"
+    ],
+    [
+     "allow",
+     "/publisher/ios/"
+    ],
+    [
+     "allow",
+     "/publisher/android/"
+    ],
+    [
+     "allow",
+     "/vgi/"
+    ],
+    [
+     "disallow",
+     "/vgi/api/v1/auth/"
+    ],
+    [
+     "disallow",
+     "/vgi/api/v1/ping"
+    ],
+    [
+     "allow",
+     "/playliner"
+    ],
+    [
+     "allow",
+     "/brand/"
+    ],
+    [
+     "allow",
+     "/users/sign_in"
+    ],
+    [
+     "allow",
+     "/android/"
+    ],
+    [
+     "allow",
+     "/ios/"
+    ],
+    [
+     "allow",
+     "/images/"
+    ],
+    [
+     "allow",
+     "/favicon"
+    ],
+    [
+     "allow",
+     "/packs/"
+    ],
+    [
+     "allow",
+     "/assets/"
+    ],
+    [
+     "allow",
+     "/images/"
+    ],
+    [
+     "allow",
+     "/sitemap.xml"
+    ],
+    [
+     "allow",
+     "/sitemap-*.xml"
+    ],
+    [
+     "allow",
+     "/robots.txt"
+    ],
+    [
+     "allow",
+     "*api/ios/apps/"
+    ],
+    [
+     "allow",
+     "*api/android/apps/"
+    ],
+    [
+     "allow",
+     "*api/ios/category/"
+    ],
+    [
+     "allow",
+     "*api/ios/category_rankings*"
+    ],
+    [
+     "allow",
+     "*api/android/category_rankings*"
+    ],
+    [
+     "allow",
+     "*api/ios/publishers/*/metadata"
+    ],
+    [
+     "allow",
+     "*api/android/publishers/*/metadata"
+    ],
+    [
+     "allow",
+     "*api/ios/publishers/*/apps"
+    ],
+    [
+     "allow",
+     "*api/android/publishers/*/apps"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "ahrefsbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "exabot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "semrushbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "semrush"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "mj12bot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "majestic12"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "dotbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "spbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "digext"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "rogerbot"
+   ],
+   "rules": [],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "ccbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "linkdexbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "cliqzbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "coccoc"
+   ],
+   "rules": [],
+   "delay": 10.0
+  },
+  {
+   "ua": [
+    "zumbot"
+   ],
+   "rules": [],
+   "delay": 10.0
+  }
+ ],
+ "note": ""
+}

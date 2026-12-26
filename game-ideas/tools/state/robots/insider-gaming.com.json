@@ -1,0 +1,95 @@
+{
+ "time": 1798151891.521583,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/wp-admin/admin-ajax.php"
+    ],
+    [
+     "disallow",
+     "/wp-admin/"
+    ],
+    [
+     "disallow",
+     "/?"
+    ],
+    [
+     "disallow",
+     "/visit/"
+    ],
+    [
+     "disallow",
+     "/forum/css.php"
+    ],
+    [
+     "disallow",
+     "/forum/js/"
+    ],
+    [
+     "disallow",
+     "/forum/styles/"
+    ],
+    [
+     "disallow",
+     "/forum/data/"
+    ],
+    [
+     "disallow",
+     "/forum/misc/"
+    ],
+    [
+     "disallow",
+     "/forum/proxy.php"
+    ],
+    [
+     "disallow",
+     "/forum/*_xfToken="
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "adsbot-google",
+    "adsbot-google-mobile"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/forum/css.php"
+    ],
+    [
+     "disallow",
+     "/forum/js/"
+    ],
+    [
+     "disallow",
+     "/forum/styles/"
+    ],
+    [
+     "disallow",
+     "/forum/data/"
+    ],
+    [
+     "disallow",
+     "/forum/misc/"
+    ],
+    [
+     "disallow",
+     "/forum/proxy.php"
+    ],
+    [
+     "disallow",
+     "/forum/*_xfToken="
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

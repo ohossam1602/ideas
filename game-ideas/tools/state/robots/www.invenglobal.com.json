@@ -1,0 +1,30 @@
+{
+ "time": 1798152291.5353584,
+ "groups": [
+  {
+   "ua": [
+    "wget"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/search"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

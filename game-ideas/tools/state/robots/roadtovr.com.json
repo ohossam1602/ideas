@@ -1,0 +1,20 @@
+{
+ "time": 1798152365.3962545,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "amazonadbotallow: /"
+   ],
+   "rules": [],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

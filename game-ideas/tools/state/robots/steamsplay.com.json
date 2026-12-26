@@ -1,0 +1,71 @@
+{
+ "time": 1798156183.3776538,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/user/"
+    ],
+    [
+     "disallow",
+     "/confirm-email/"
+    ],
+    [
+     "disallow",
+     "/messages/"
+    ],
+    [
+     "disallow",
+     "/delete-account-permanently"
+    ],
+    [
+     "disallow",
+     "/permanent-deletion-scheduled"
+    ],
+    [
+     "disallow",
+     "/permanent-deletion-confirmation"
+    ],
+    [
+     "disallow",
+     "*/filter/*"
+    ],
+    [
+     "disallow",
+     "/model-agreement/"
+    ],
+    [
+     "disallow",
+     "/studio-agreement/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "claudebot"
+   ],
+   "rules": [],
+   "delay": 30.0
+  },
+  {
+   "ua": [
+    "amazonbot"
+   ],
+   "rules": [],
+   "delay": 30.0
+  },
+  {
+   "ua": [
+    "facebookexternalhit"
+   ],
+   "rules": [],
+   "delay": 60.0
+  }
+ ],
+ "note": ""
+}

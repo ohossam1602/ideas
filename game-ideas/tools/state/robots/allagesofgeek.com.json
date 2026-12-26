@@ -1,0 +1,36 @@
+{
+ "time": 1798180332.977639,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/wp-admin/"
+    ],
+    [
+     "allow",
+     "/wp-admin/admin-ajax.php"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "ahrefsbot"
+   ],
+   "rules": [],
+   "delay": 10.0
+  },
+  {
+   "ua": [
+    "semrushbot"
+   ],
+   "rules": [],
+   "delay": 10.0
+  }
+ ],
+ "note": ""
+}

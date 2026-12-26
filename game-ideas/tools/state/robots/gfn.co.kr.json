@@ -1,0 +1,54 @@
+{
+ "time": 1798151951.216487,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/app"
+    ],
+    [
+     "disallow",
+     "/en/games/admin/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/en/games/search/"
+    ],
+    [
+     "disallow",
+     "/ko/games/search/"
+    ],
+    [
+     "disallow",
+     "/en/games/admin/"
+    ],
+    [
+     "disallow",
+     "/en/games/django-admin/"
+    ],
+    [
+     "disallow",
+     "/en/games/_feed/"
+    ],
+    [
+     "disallow",
+     "/en/games/__debug__/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

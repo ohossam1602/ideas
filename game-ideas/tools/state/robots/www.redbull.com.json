@@ -1,0 +1,49 @@
+{
+ "time": 1798152231.9629002,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/v3/content/*"
+    ],
+    [
+     "disallow",
+     "/v3/query/*"
+    ],
+    [
+     "disallow",
+     "/v3/feed/*"
+    ],
+    [
+     "disallow",
+     "/geo-redirects*"
+    ],
+    [
+     "allow",
+     "/v3/api/*?*"
+    ],
+    [
+     "allow",
+     "/v3/config/pages?*"
+    ],
+    [
+     "disallow",
+     "/*?*"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "slurp"
+   ],
+   "rules": [],
+   "delay": 5.0
+  }
+ ],
+ "note": ""
+}

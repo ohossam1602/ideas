@@ -1,0 +1,94 @@
+{
+ "time": 1798151850.3354053,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/search"
+    ],
+    [
+     "disallow",
+     "/terms"
+    ],
+    [
+     "disallow",
+     "/gpass_policy"
+    ],
+    [
+     "disallow",
+     "/subscription_policy"
+    ],
+    [
+     "disallow",
+     "/privacy"
+    ],
+    [
+     "disallow",
+     "/signin"
+    ],
+    [
+     "disallow",
+     "/signout"
+    ],
+    [
+     "disallow",
+     "/account/"
+    ],
+    [
+     "disallow",
+     "/mails_with/"
+    ],
+    [
+     "disallow",
+     "/originals/hit"
+    ],
+    [
+     "disallow",
+     "/link"
+    ],
+    [
+     "disallow",
+     "/pages/test"
+    ],
+    [
+     "disallow",
+     "/qrcode"
+    ],
+    [
+     "disallow",
+     "/health-check"
+    ],
+    [
+     "disallow",
+     "/external/"
+    ],
+    [
+     "disallow",
+     "/console"
+    ],
+    [
+     "disallow",
+     "/taobao"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "sogouspider"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

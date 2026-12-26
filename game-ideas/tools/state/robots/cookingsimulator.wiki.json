@@ -1,0 +1,18 @@
+{
+ "time": 1797895274.615967,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": "robots.txt: ConnectionError at cookingsimulator.wiki"
+}

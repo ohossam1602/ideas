@@ -1,0 +1,26 @@
+{
+ "time": 1798152287.574898,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/author/"
+    ],
+    [
+     "disallow",
+     "/category/"
+    ],
+    [
+     "disallow",
+     "/tag/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

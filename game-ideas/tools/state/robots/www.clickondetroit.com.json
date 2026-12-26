@@ -1,0 +1,104 @@
+{
+ "time": 1798152728.53862,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/appfeeds/*"
+    ],
+    [
+     "disallow",
+     "/meta/*"
+    ],
+    [
+     "disallow",
+     "/climate-collaborative/*"
+    ],
+    [
+     "disallow",
+     "/*outputType=rawHTML"
+    ],
+    [
+     "disallow",
+     "/*outputType=appfeeds"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "gptbot",
+    "claudebot",
+    "ccbot",
+    "bytespider",
+    "meta-externalagent",
+    "applebot-extended"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "exasearchbot",
+    "exasearchbot-images",
+    "youbot",
+    "shapbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "amazonbot",
+    "amzn-searchbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "baiduspider",
+    "baiduspider-render",
+    "yisouspider",
+    "sogou web spider",
+    "petalbot",
+    "seekportbot",
+    "ahrefsbot",
+    "semrushbot",
+    "semrushbot-eo",
+    "semrushbot-ba",
+    "dotbot",
+    "arachnysspider",
+    "dataforseobot",
+    "mj12bot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

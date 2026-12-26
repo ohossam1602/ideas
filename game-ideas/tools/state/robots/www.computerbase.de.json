@@ -1,0 +1,113 @@
+{
+ "time": 1798153609.6057992,
+ "groups": [
+  {
+   "ua": [
+    "ahrefsbot",
+    "awariorssbot",
+    "awariosmartbot",
+    "barkrowler",
+    "blexbot",
+    "dataforseobot",
+    "dotbot",
+    "ecoresearch",
+    "meta-externalagent",
+    "meta-webindexer",
+    "mj12bot",
+    "relemindbot",
+    "seekportbot",
+    "semrushbot",
+    "sentibot",
+    "serpstatbot",
+    "sirdatabot",
+    "trendictionbot",
+    "uipbot",
+    "uipbot/1.0",
+    "uipbot/1.0 (uipbot@semasio.net)",
+    "um-ic",
+    "velenpublicwebcrawler",
+    "weborama-fetcher"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/analytics"
+    ],
+    [
+     "disallow",
+     "/api/"
+    ],
+    [
+     "disallow",
+     "/forum/account/"
+    ],
+    [
+     "disallow",
+     "/forum/conversations/"
+    ],
+    [
+     "disallow",
+     "/forum/find-new/"
+    ],
+    [
+     "disallow",
+     "/forum/goto/"
+    ],
+    [
+     "disallow",
+     "/forum/members/"
+    ],
+    [
+     "disallow",
+     "/forum/misc/"
+    ],
+    [
+     "disallow",
+     "/forum/online/"
+    ],
+    [
+     "disallow",
+     "/forum/posts/"
+    ],
+    [
+     "disallow",
+     "/forum/search/"
+    ],
+    [
+     "disallow",
+     "/forum/whats-new/"
+    ],
+    [
+     "disallow",
+     "/forum/admin.php"
+    ],
+    [
+     "disallow",
+     "/forum/proxy.php"
+    ],
+    [
+     "disallow",
+     "/preisvergleich/"
+    ],
+    [
+     "disallow",
+     "/suche/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

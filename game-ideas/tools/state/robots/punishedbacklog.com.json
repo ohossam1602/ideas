@@ -1,0 +1,30 @@
+{
+ "time": 1798153420.1287496,
+ "groups": [
+  {
+   "ua": [
+    "discordbot"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/favicon.ico"
+    ]
+   ],
+   "delay": 20.0
+  }
+ ],
+ "note": ""
+}

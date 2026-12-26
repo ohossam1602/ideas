@@ -1,0 +1,30 @@
+{
+ "time": 1798152192.5645275,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/wp-admin/"
+    ],
+    [
+     "disallow",
+     "/info-redirect"
+    ],
+    [
+     "disallow",
+     "/custom/third-party-favicons"
+    ],
+    [
+     "allow",
+     "/wp-admin/admin-ajax.php"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

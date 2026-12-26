@@ -1,0 +1,94 @@
+{
+ "time": 1798158185.5594397,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/templates/pages/"
+    ],
+    [
+     "disallow",
+     "/templates/items/"
+    ],
+    [
+     "disallow",
+     "/templates/components/"
+    ],
+    [
+     "disallow",
+     "/sprava-obsahu/"
+    ],
+    [
+     "disallow",
+     "/prihlaseni/"
+    ],
+    [
+     "disallow",
+     "/registrace/"
+    ],
+    [
+     "disallow",
+     "/hledani/"
+    ],
+    [
+     "disallow",
+     "/hledani-fulltext/"
+    ],
+    [
+     "disallow",
+     "/*zmeny-hry/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "claudebot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/templates/pages/"
+    ],
+    [
+     "disallow",
+     "/templates/items/"
+    ],
+    [
+     "disallow",
+     "/templates/components/"
+    ],
+    [
+     "disallow",
+     "/sprava-obsahu/"
+    ],
+    [
+     "disallow",
+     "/prihlaseni/"
+    ],
+    [
+     "disallow",
+     "/registrace/"
+    ],
+    [
+     "disallow",
+     "/hledani/"
+    ],
+    [
+     "disallow",
+     "/hledani-fulltext/"
+    ],
+    [
+     "disallow",
+     "/*zmeny-hry/"
+    ]
+   ],
+   "delay": 2.0
+  }
+ ],
+ "note": ""
+}

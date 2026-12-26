@@ -1,0 +1,97 @@
+{
+ "time": 1798152066.760674,
+ "groups": [
+  {
+   "ua": [
+    "bingbot"
+   ],
+   "rules": [],
+   "delay": 10.0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/wp-admin/"
+    ],
+    [
+     "allow",
+     "/wp-admin/admin-ajax.php"
+    ],
+    [
+     "disallow",
+     "/order/"
+    ],
+    [
+     "disallow",
+     "/product/"
+    ],
+    [
+     "disallow",
+     "/brands/"
+    ],
+    [
+     "disallow",
+     "/deals-offers/"
+    ],
+    [
+     "disallow",
+     "/vgs/"
+    ],
+    [
+     "disallow",
+     "/team/"
+    ],
+    [
+     "disallow",
+     "/aggregate"
+    ],
+    [
+     "disallow",
+     "/attachment/"
+    ],
+    [
+     "disallow",
+     "/cdn-cgi/"
+    ],
+    [
+     "disallow",
+     "/*?ignorenitro=*"
+    ],
+    [
+     "disallow",
+     "/feed/atom/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "ahrefssiteaudit"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "gptbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

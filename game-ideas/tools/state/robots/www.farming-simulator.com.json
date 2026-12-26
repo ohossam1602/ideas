@@ -1,0 +1,42 @@
+{
+ "time": 1798156948.7569635,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/brands/"
+    ],
+    [
+     "disallow",
+     "/cached/"
+    ],
+    [
+     "disallow",
+     "/downloads/"
+    ],
+    [
+     "disallow",
+     "/modHub/"
+    ],
+    [
+     "disallow",
+     "/notification/"
+    ],
+    [
+     "disallow",
+     "/sparkle/"
+    ],
+    [
+     "disallow",
+     "/mods.php?*searchMod="
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

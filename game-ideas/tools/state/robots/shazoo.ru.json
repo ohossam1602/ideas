@@ -1,0 +1,22 @@
+{
+ "time": 1798152357.9323287,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/search"
+    ],
+    [
+     "disallow",
+     "/discounts/items"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

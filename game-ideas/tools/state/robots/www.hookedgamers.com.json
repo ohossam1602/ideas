@@ -1,0 +1,58 @@
+{
+ "time": 1798155932.2326517,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/cms/"
+    ],
+    [
+     "disallow",
+     "/cms30/"
+    ],
+    [
+     "disallow",
+     "/cgi-bin/"
+    ],
+    [
+     "disallow",
+     "/layout/"
+    ],
+    [
+     "disallow",
+     "/maillist/"
+    ],
+    [
+     "disallow",
+     "/settings/"
+    ],
+    [
+     "disallow",
+     "/_channeling/"
+    ],
+    [
+     "disallow",
+     "/forums/cache/"
+    ],
+    [
+     "disallow",
+     "/forums/files/"
+    ],
+    [
+     "disallow",
+     "/_files/"
+    ],
+    [
+     "disallow",
+     "/updates/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

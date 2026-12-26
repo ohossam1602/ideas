@@ -1,0 +1,38 @@
+{
+ "time": 1798152963.9330876,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/calendar/action~posterboard/"
+    ],
+    [
+     "disallow",
+     "/calendar/action~agenda/"
+    ],
+    [
+     "disallow",
+     "/calendar/action~oneday/"
+    ],
+    [
+     "disallow",
+     "/calendar/action~month/"
+    ],
+    [
+     "disallow",
+     "/calendar/action~week/"
+    ],
+    [
+     "disallow",
+     "/calendar/action~stream/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

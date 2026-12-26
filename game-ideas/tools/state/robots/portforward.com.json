@@ -1,0 +1,47 @@
+{
+ "time": 1798151589.0196848,
+ "groups": [
+  {
+   "ua": [
+    "mediapartners-google"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "ia_archiver"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "slurp",
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/build/cards/singlerowtop/"
+    ],
+    [
+     "disallow",
+     "/build/cards/singlerowbottom/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

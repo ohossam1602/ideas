@@ -1,0 +1,358 @@
+{
+ "time": 1798154601.682611,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/*index.html$"
+    ],
+    [
+     "disallow",
+     "/sports/includes/"
+    ],
+    [
+     "disallow",
+     "/sports/hockey/includes/"
+    ],
+    [
+     "disallow",
+     "/sports/baseball/includes/"
+    ],
+    [
+     "disallow",
+     "/sports/basketball/includes/"
+    ],
+    [
+     "disallow",
+     "/sports/cfl/includes/"
+    ],
+    [
+     "disallow",
+     "/sports/nfl/includes/"
+    ],
+    [
+     "disallow",
+     "/sports/whatson/"
+    ],
+    [
+     "disallow",
+     "/sports/cfl/whatson/"
+    ],
+    [
+     "disallow",
+     "/sports/cfl/cfl-on-cbc/includes/"
+    ],
+    [
+     "disallow",
+     "/sports/hockey/whatson/"
+    ],
+    [
+     "disallow",
+     "/sports/hockey/fantasypool/"
+    ],
+    [
+     "disallow",
+     "/sports/hockey/hnic/includes/"
+    ],
+    [
+     "disallow",
+     "/sports/hockey/hnic/bios/"
+    ],
+    [
+     "disallow",
+     "/cp/"
+    ],
+    [
+     "disallow",
+     "/m/rich/"
+    ],
+    [
+     "disallow",
+     "/search/"
+    ],
+    [
+     "disallow",
+     "/photogallery/*.xml$"
+    ],
+    [
+     "disallow",
+     "/cgi-bin/"
+    ],
+    [
+     "disallow",
+     "/money/stockChart.jsp"
+    ],
+    [
+     "disallow",
+     "/money/stockQuoteChart.jsp"
+    ],
+    [
+     "disallow",
+     "/money/stockQuote.jsp"
+    ],
+    [
+     "disallow",
+     "/index.new.html"
+    ],
+    [
+     "disallow",
+     "/podcasting/includes/tsoas.xml"
+    ],
+    [
+     "disallow",
+     "/podcasting/includes/theheart.xml"
+    ],
+    [
+     "disallow",
+     "/podcasting/includes/bloodlines.xml"
+    ],
+    [
+     "disallow",
+     "/podcasting/includes/resistance.xml"
+    ],
+    [
+     "disallow",
+     "/podcasting/includes/levillage.xml"
+    ],
+    [
+     "disallow",
+     "/podcasting/includes/histoirecrochie.xml"
+    ],
+    [
+     "disallow",
+     "/podcasting/includes/brainwash.xml"
+    ],
+    [
+     "disallow",
+     "/podcasting/includes/hollywoodexiles.xml"
+    ],
+    [
+     "disallow",
+     "/podcasting/includes/avril.xml"
+    ],
+    [
+     "disallow",
+     "/podcasting/includes/goldscam.xml"
+    ],
+    [
+     "disallow",
+     "/podcasting/includes/benevaasktheexperts.xml"
+    ],
+    [
+     "disallow",
+     "/podcasting/includes/wbtc.xml"
+    ],
+    [
+     "disallow",
+     "/dc/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "bingbot"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/doncherry/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "googlebot-news"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/radio/thisisthat/"
+    ],
+    [
+     "disallow",
+     "/comedy/"
+    ],
+    [
+     "disallow",
+     "/radio/becausenews/"
+    ],
+    [
+     "disallow",
+     "/radio/podcasts/comedy/"
+    ],
+    [
+     "disallow",
+     "/radio/thedebaters/"
+    ],
+    [
+     "disallow",
+     "/radio/irrelevantshow/"
+    ],
+    [
+     "disallow",
+     "/radio/laughoutloud/"
+    ],
+    [
+     "disallow",
+     "/kimsconvenience/"
+    ],
+    [
+     "disallow",
+     "/22minutes/"
+    ],
+    [
+     "disallow",
+     "/workinmoms/"
+    ],
+    [
+     "disallow",
+     "/schittscreek/"
+    ],
+    [
+     "disallow",
+     "/mrd/"
+    ],
+    [
+     "disallow",
+     "/baroness/"
+    ],
+    [
+     "disallow",
+     "/fourinthemorning/"
+    ],
+    [
+     "disallow",
+     "/mercerreport/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "gptbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "chatgpt-user"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "oai-searchbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "perplexitybot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "ccbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "anthropic-ai"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "cohere-ai"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "deepseek"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "deepseekbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "claude-web"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

@@ -1,0 +1,74 @@
+{
+ "time": 1798158009.972848,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/administrator/"
+    ],
+    [
+     "disallow",
+     "/api/"
+    ],
+    [
+     "disallow",
+     "/bin/"
+    ],
+    [
+     "disallow",
+     "/cache/"
+    ],
+    [
+     "disallow",
+     "/cli/"
+    ],
+    [
+     "disallow",
+     "/components/"
+    ],
+    [
+     "disallow",
+     "/includes/"
+    ],
+    [
+     "disallow",
+     "/installation/"
+    ],
+    [
+     "disallow",
+     "/language/"
+    ],
+    [
+     "disallow",
+     "/layouts/"
+    ],
+    [
+     "disallow",
+     "/libraries/"
+    ],
+    [
+     "disallow",
+     "/logs/"
+    ],
+    [
+     "disallow",
+     "/modules/"
+    ],
+    [
+     "disallow",
+     "/plugins/"
+    ],
+    [
+     "disallow",
+     "/tmp/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

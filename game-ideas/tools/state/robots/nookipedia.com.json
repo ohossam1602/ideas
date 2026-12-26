@@ -1,0 +1,90 @@
+{
+ "time": 1798151519.224907,
+ "groups": [
+  {
+   "ua": [
+    "amazonbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/w/"
+    ],
+    [
+     "disallow",
+     "/wiki/Special:"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "oai-searchbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/w/"
+    ],
+    [
+     "disallow",
+     "/wiki/Special:"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "claudebot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "gptbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/w/load.php"
+    ],
+    [
+     "disallow",
+     "/wiki/Help:"
+    ],
+    [
+     "disallow",
+     "/wiki/Help_talk:"
+    ],
+    [
+     "disallow",
+     "/wiki/MediaWiki:"
+    ],
+    [
+     "disallow",
+     "/*title=Special:CreateAccount"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

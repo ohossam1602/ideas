@@ -1,0 +1,50 @@
+{
+ "time": 1798152064.7650676,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/wp-admin/"
+    ],
+    [
+     "disallow",
+     "/wp-includes/"
+    ],
+    [
+     "disallow",
+     "/*?*ajax="
+    ],
+    [
+     "disallow",
+     "/*/s/*"
+    ],
+    [
+     "disallow",
+     "/*/sl/*"
+    ],
+    [
+     "disallow",
+     "/search/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "googlebot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/sponsored/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

@@ -1,0 +1,59 @@
+{
+ "time": 1798154336.2814422,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/wp-admin/"
+    ],
+    [
+     "allow",
+     "/wp-admin/admin-ajax.php"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "gptbot",
+    "claudebot",
+    "anthropic-ai",
+    "google-extended",
+    "applebot-extended",
+    "ccbot",
+    "meta-externalagent",
+    "facebookbot",
+    "bytespider",
+    "amazonbot",
+    "cohere-training-data-crawler",
+    "cohere-ai",
+    "diffbot",
+    "ai2bot",
+    "omgilibot",
+    "timpibot",
+    "imagesiftbot",
+    "pangubot",
+    "img2dataset"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

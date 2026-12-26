@@ -1,0 +1,54 @@
+{
+ "time": 1798153601.5671308,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ],
+    [
+     "allow",
+     "/en-GB/"
+    ],
+    [
+     "allow",
+     "/en-US/"
+    ],
+    [
+     "allow",
+     "/de-DE/"
+    ],
+    [
+     "allow",
+     "/es-ES/"
+    ],
+    [
+     "allow",
+     "/fr-FR/"
+    ],
+    [
+     "allow",
+     "/it-IT/"
+    ],
+    [
+     "allow",
+     "/pt-BR/"
+    ],
+    [
+     "allow",
+     "/ja-JP/"
+    ],
+    [
+     "allow",
+     "/zh-Hans/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

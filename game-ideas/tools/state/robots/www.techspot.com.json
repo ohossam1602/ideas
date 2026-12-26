@@ -1,0 +1,140 @@
+{
+ "time": 1798152736.867064,
+ "groups": [
+  {
+   "ua": [
+    "mediapartners-google"
+   ],
+   "rules": [],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "amazonadbot"
+   ],
+   "rules": [],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/*productsearch="
+    ],
+    [
+     "disallow",
+     "/products/search/"
+    ],
+    [
+     "disallow",
+     "/products?productsearch="
+    ],
+    [
+     "disallow",
+     "/products/prices/"
+    ],
+    [
+     "disallow",
+     "/search"
+    ],
+    [
+     "disallow",
+     "/news/ajax-comments/"
+    ],
+    [
+     "disallow",
+     "/files/"
+    ],
+    [
+     "disallow",
+     "/specs/compare/"
+    ],
+    [
+     "disallow",
+     "/brokenlink"
+    ],
+    [
+     "disallow",
+     "/downloads/downloadnow/"
+    ],
+    [
+     "disallow",
+     "/downloads/downloadnowfile/"
+    ],
+    [
+     "disallow",
+     "/drivers/downloadnow/"
+    ],
+    [
+     "disallow",
+     "/drivers/downloadnowfile/"
+    ],
+    [
+     "disallow",
+     "/community/whats-new/"
+    ],
+    [
+     "disallow",
+     "/community/members/"
+    ],
+    [
+     "disallow",
+     "/community/posts/"
+    ],
+    [
+     "disallow",
+     "/community/attachments/"
+    ],
+    [
+     "disallow",
+     "/community/goto/"
+    ],
+    [
+     "disallow",
+     "/community/login/"
+    ],
+    [
+     "disallow",
+     "/community/register/"
+    ],
+    [
+     "disallow",
+     "/community/account/"
+    ],
+    [
+     "disallow",
+     "/community/search/"
+    ],
+    [
+     "disallow",
+     "/community/file"
+    ],
+    [
+     "disallow",
+     "/community/online/"
+    ],
+    [
+     "disallow",
+     "/community/*/unread$"
+    ],
+    [
+     "disallow",
+     "/community/*/latest$"
+    ],
+    [
+     "allow",
+     "/community/*/topics/post-*"
+    ],
+    [
+     "disallow",
+     "/community/*/post-*"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

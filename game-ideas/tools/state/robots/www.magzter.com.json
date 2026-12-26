@@ -1,0 +1,818 @@
+{
+ "time": 1798152866.1875775,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/android/"
+    ],
+    [
+     "disallow",
+     "/share/"
+    ],
+    [
+     "disallow",
+     "/mailer/"
+    ],
+    [
+     "disallow",
+     "/offers/parents_day/"
+    ],
+    [
+     "disallow",
+     "/preview/"
+    ],
+    [
+     "disallow",
+     "/reader/"
+    ],
+    [
+     "disallow",
+     "/login/"
+    ],
+    [
+     "disallow",
+     "/login_modal/"
+    ],
+    [
+     "disallow",
+     "/connect/"
+    ],
+    [
+     "disallow",
+     "/irctc/"
+    ],
+    [
+     "disallow",
+     "/stories/business/Fortune-India/"
+    ],
+    [
+     "disallow",
+     "/stories/business/3703/Fortune-India-Magazine-Magazine%20%20%20Business/"
+    ],
+    [
+     "disallow",
+     "/stories/Newspaper/Hindustan-Times/"
+    ],
+    [
+     "disallow",
+     "/stories/newspaper/16993/Hindustan-Times-Magazine-Magazine%20%20%20HT/"
+    ],
+    [
+     "disallow",
+     "/stories/newspaper/17006/Mint-Mumbai-Magazine-Magazine%20%20%20HT/"
+    ],
+    [
+     "disallow",
+     "/stories/newspaper/Mint-Mumbai/"
+    ],
+    [
+     "disallow",
+     "/stories/newspaper/The-Washington-Post/"
+    ],
+    [
+     "disallow",
+     "/stories/newspaper/31495/The-Washington-Post-Magazine-Magazine%20%20%20HT/"
+    ],
+    [
+     "disallow",
+     "/stories/sports/1688/The-Football-League-Paper-Magazine-Magazine/"
+    ],
+    [
+     "disallow",
+     "/stories/sports/1687/The-Non-League-Football-Paper-Magazine-Magazine/"
+    ],
+    [
+     "disallow",
+     "/stories/sports/1686/The-Rugby-Paper-Magazine-Magazine/"
+    ],
+    [
+     "disallow",
+     "/stories/news/1690/Late-Tackle-Football-Magazine-Magazine-Magazine/"
+    ],
+    [
+     "disallow",
+     "/stories/sports/3328/Racing-Ahead-Magazine-Magazine/"
+    ],
+    [
+     "disallow",
+     "/stories/newspaper/23703/The-Citizen-Magazine-Magazine/"
+    ],
+    [
+     "disallow",
+     "/stories/newspaper/The-Citizen/"
+    ],
+    [
+     "disallow",
+     "/stories/newspaper/34368/The-Manila-Times"
+    ],
+    [
+     "disallow",
+     "/stories/food-beverage/Bon-Appetit/"
+    ],
+    [
+     "disallow",
+     "/stories/food-beverage/8850/bon-appetit"
+    ],
+    [
+     "disallow",
+     "/stories/lifestyle/GQ-US/"
+    ],
+    [
+     "disallow",
+     "/stories/lifestyle/8858/GQ-US-Magazine"
+    ],
+    [
+     "disallow",
+     "/stories/culture/The-New-Yorker/"
+    ],
+    [
+     "disallow",
+     "/stories/culture/8859/The-New-Yorker-Magazine"
+    ],
+    [
+     "disallow",
+     "/stories/architecture/Architectural-Digest-US/"
+    ],
+    [
+     "disallow",
+     "/stories/architecture/12187/12187-Architectureal-Digest-US-Magazine"
+    ],
+    [
+     "disallow",
+     "/stories/travel/Conde-Nast-Traveler-US/"
+    ],
+    [
+     "disallow",
+     "/stories/travel/12188/Cond-Nast-Traveler-US-Magazine"
+    ],
+    [
+     "disallow",
+     "/stories/culture/Vanity-Fair-US/"
+    ],
+    [
+     "disallow",
+     "/stories/culture/12190/Vanity-Fair-US-Magazine"
+    ],
+    [
+     "disallow",
+     "/stories/fashion/Vogue-US/"
+    ],
+    [
+     "disallow",
+     "/stories/fashion/12191/Vogue-US-Magazine"
+    ],
+    [
+     "disallow",
+     "/stories/science/WIRED/"
+    ],
+    [
+     "disallow",
+     "/stories/science/12193/WIRED-Magazine"
+    ],
+    [
+     "disallow",
+     "/stories/womens-interest/Grihshobha-Hindi/"
+    ],
+    [
+     "disallow",
+     "/stories/womens-interest/861/Grishobha-Hindi-Magazine"
+    ],
+    [
+     "disallow",
+     "/stories/womens-interest/Grihshobha-Gujarati/"
+    ],
+    [
+     "disallow",
+     "/stories/womens-interest/862/Grishobha-Gujarati-Magazine"
+    ],
+    [
+     "disallow",
+     "/stories/womens-interest/Grihshobha-Marathi/"
+    ],
+    [
+     "disallow",
+     "/stories/womens-interest/863/Grishobha-Marathi-Magazine"
+    ],
+    [
+     "disallow",
+     "/stories/womens-interest/Grihshobha-Kannada/"
+    ],
+    [
+     "disallow",
+     "/stories/womens-interest/864/Grishobha-Kannada-Magazine"
+    ],
+    [
+     "disallow",
+     "/stories/womens-interest/Grihshobha-Tamil/"
+    ],
+    [
+     "disallow",
+     "/stories/womens-interest/865/Grishobha-Tamil-Magazine"
+    ],
+    [
+     "disallow",
+     "/stories/womens-interest/Grihshobha-Telugu/"
+    ],
+    [
+     "disallow",
+     "/stories/womens-interest/866/Grishobha-Telugu-Magazine"
+    ],
+    [
+     "disallow",
+     "/stories/womens-interest/Grihshobha-Bangla/"
+    ],
+    [
+     "disallow",
+     "/stories/womens-interest/867/Grishobha-Bangla-Magazine"
+    ],
+    [
+     "disallow",
+     "/stories/womens-interest/Grihshobha-Malayalam/"
+    ],
+    [
+     "disallow",
+     "/stories/womens-interest/868/Grishobha-Malayalam-Magazine"
+    ],
+    [
+     "disallow",
+     "/stories/lifestyle/Mukta/"
+    ],
+    [
+     "disallow",
+     "/stories/lifestyle/870/Mukta-Magazine"
+    ],
+    [
+     "disallow",
+     "/stories/news/Sarita/"
+    ],
+    [
+     "disallow",
+     "/stories/news/871/Sarita-Magazine"
+    ],
+    [
+     "disallow",
+     "/stories/children/Champak-Hindi/"
+    ],
+    [
+     "disallow",
+     "/stories/children/872/Champak-Hindi-Magazine"
+    ],
+    [
+     "disallow",
+     "/stories/children/Champak-Gujarati/"
+    ],
+    [
+     "disallow",
+     "/stories/children/873/Champak-Gujarati-Magazine"
+    ],
+    [
+     "disallow",
+     "/stories/children/Champak-Marathi/"
+    ],
+    [
+     "disallow",
+     "/stories/children/874/Champak-Marathi-Magazine"
+    ],
+    [
+     "disallow",
+     "/stories/children/Champak/"
+    ],
+    [
+     "disallow",
+     "/stories/children/875/Champak-Magazine"
+    ],
+    [
+     "disallow",
+     "/stories/children/Champak-Kannada/"
+    ],
+    [
+     "disallow",
+     "/stories/children/876/Champak-Kannada-Magazine"
+    ],
+    [
+     "disallow",
+     "/stories/children/Champak-Tamil/"
+    ],
+    [
+     "disallow",
+     "/stories/children/877/Champak-Tamil-Magazine"
+    ],
+    [
+     "disallow",
+     "/stories/children/Champak-Telugu/"
+    ],
+    [
+     "disallow",
+     "/stories/children/878/Champak-Telugu-Magazine"
+    ],
+    [
+     "disallow",
+     "/stories/children/Champak-Malayalam/"
+    ],
+    [
+     "disallow",
+     "/stories/children/879/Champak-Malayalam-Magazine"
+    ],
+    [
+     "disallow",
+     "/stories/news/The-Caravan/"
+    ],
+    [
+     "disallow",
+     "/stories/news/881/The-Caravan-Magazine"
+    ],
+    [
+     "disallow",
+     "/stories/food-beverage/Farm-and-Food/"
+    ],
+    [
+     "disallow",
+     "/stories/food-beverage/6498/Farm-and-Food-Magazine"
+    ],
+    [
+     "disallow",
+     "/stories/entertainment/Manohar-Kahaniyan/"
+    ],
+    [
+     "disallow",
+     "/stories/entertainment/6501/Manohar-Kahaniyan-Magazine"
+    ],
+    [
+     "disallow",
+     "/stories/entertainment/Satyakatha/"
+    ],
+    [
+     "disallow",
+     "/stories/entertainment/6502/Satyakatha-Magazine"
+    ],
+    [
+     "disallow",
+     "/stories/entertainment/Saras-Salil-Hindi/"
+    ],
+    [
+     "disallow",
+     "/stories/entertainment/6503/Saras-Sali-Hindi-Magazine"
+    ],
+    [
+     "disallow",
+     "/stories/entertainment/Saras-Salil-Gujarati/"
+    ],
+    [
+     "disallow",
+     "/stories/entertainment/6504/Saras-Sali-Gujarati-Magazine"
+    ],
+    [
+     "disallow",
+     "/stories/entertainment/Saras-Salil-Marathi/"
+    ],
+    [
+     "disallow",
+     "/stories/entertainment/6505/Saras-Sali-Marathi-Magazine"
+    ],
+    [
+     "disallow",
+     "/stories/entertainment/Saras-Salil-Tamil/"
+    ],
+    [
+     "disallow",
+     "/stories/entertainment/6506/Saras-Sali-Tamil-Magazine"
+    ],
+    [
+     "disallow",
+     "/stories/entertainment/Saras-Salil-Telugu/"
+    ],
+    [
+     "disallow",
+     "/stories/entertainment/6507/Saras-Sali-Telugu-Magazine"
+    ],
+    [
+     "disallow",
+     "/stories/news/The-Caravan-Hindi/"
+    ],
+    [
+     "disallow",
+     "/stories/news/31125/The-Caravan-Hindi-Magazine"
+    ],
+    [
+     "disallow",
+     "/stories/fiction/The-Perfect-Suicide/"
+    ],
+    [
+     "disallow",
+     "/stories/fiction/15820/The-Perfect-Suicide-Magazine"
+    ],
+    [
+     "disallow",
+     "/stories/womens-interest/Womans-Era/"
+    ],
+    [
+     "disallow",
+     "/stories/womens-interest/880/Womans-Eal-Magazine"
+    ],
+    [
+     "disallow",
+     "/stories/automotive/Motoring-World/"
+    ],
+    [
+     "disallow",
+     "/stories/automotive/1132/Motoring-World-Magazine"
+    ],
+    [
+     "disallow",
+     "/stories/children/Highlights-Champs/"
+    ],
+    [
+     "disallow",
+     "/stories/children/10533/Highlights-Champs-Magazine"
+    ],
+    [
+     "disallow",
+     "/stories/children/Highlights-Genies/"
+    ],
+    [
+     "disallow",
+     "/stories/children/10534/Highlights-Genies-Magazine"
+    ],
+    [
+     "disallow",
+     "/deactivate-user"
+    ],
+    [
+     "disallow",
+     "/login/"
+    ],
+    [
+     "disallow",
+     "/signup"
+    ],
+    [
+     "disallow",
+     "/account/"
+    ],
+    [
+     "disallow",
+     "/payment/"
+    ],
+    [
+     "disallow",
+     "/forgot_password"
+    ],
+    [
+     "disallow",
+     "/dashboard/"
+    ],
+    [
+     "disallow",
+     "/cart"
+    ],
+    [
+     "disallow",
+     "/scripts/"
+    ],
+    [
+     "disallow",
+     "/icons/"
+    ],
+    [
+     "disallow",
+     "/static/icons/"
+    ],
+    [
+     "disallow",
+     "/static/images/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "anthropic-ai"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "claude-web"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "applebot-extended"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "bytespider"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "ccbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "chatgpt-user"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "cohere-ai"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "diffbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "facebookbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "gptbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "imagesiftbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "perplexitybot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "omigilibot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "omigili"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "claudebot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "youbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "petalbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "tiktokspider"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "chatgpt bot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "coccocbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "googleother"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "yandexbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "ahrefsbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "semrushbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "claude-searchbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "gptbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "amazonbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 1.0
+  }
+ ],
+ "note": ""
+}

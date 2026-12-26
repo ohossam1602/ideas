@@ -1,0 +1,90 @@
+{
+ "time": 1798151812.4728825,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/lists/"
+    ],
+    [
+     "disallow",
+     "/store/"
+    ],
+    [
+     "disallow",
+     "/reviews/"
+    ],
+    [
+     "disallow",
+     "/previews/"
+    ],
+    [
+     "disallow",
+     "/feed/"
+    ],
+    [
+     "disallow",
+     "/staffpreviews/"
+    ],
+    [
+     "disallow",
+     "/staffreviews/"
+    ],
+    [
+     "disallow",
+     "/staff/"
+    ],
+    [
+     "disallow",
+     "/reader/"
+    ],
+    [
+     "disallow",
+     "/awards/"
+    ],
+    [
+     "disallow",
+     "/collection/"
+    ],
+    [
+     "disallow",
+     "/wishlist/"
+    ],
+    [
+     "disallow",
+     "/users/"
+    ],
+    [
+     "disallow",
+     "/wp-admin/admin-ajax.php"
+    ],
+    [
+     "disallow",
+     "/readfacebook.php"
+    ],
+    [
+     "disallow",
+     "/readtwitter.php"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/wp-content/uploads/wp-import-export-lite/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

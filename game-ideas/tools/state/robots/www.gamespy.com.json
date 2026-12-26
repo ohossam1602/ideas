@@ -1,0 +1,22 @@
+{
+ "time": 1798154870.161278,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/stf/"
+    ],
+    [
+     "disallow",
+     "/sugarfif.html"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

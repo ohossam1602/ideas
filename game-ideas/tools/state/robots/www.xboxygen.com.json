@@ -1,0 +1,90 @@
+{
+ "time": 1798151657.5928936,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/wp-login.php"
+    ],
+    [
+     "disallow",
+     "*/trackback"
+    ],
+    [
+     "disallow",
+     "/*/comments"
+    ],
+    [
+     "disallow",
+     "/cgi-bin"
+    ],
+    [
+     "disallow",
+     "/*.php$"
+    ],
+    [
+     "disallow",
+     "/*.inc$"
+    ],
+    [
+     "disallow",
+     "/*.gz"
+    ],
+    [
+     "disallow",
+     "/*.cgi"
+    ],
+    [
+     "disallow",
+     "/*add-to-cart="
+    ],
+    [
+     "disallow",
+     "/*?s="
+    ],
+    [
+     "disallow",
+     "/*?p="
+    ],
+    [
+     "disallow",
+     "/*/feed/"
+    ],
+    [
+     "allow",
+     "/*css?*"
+    ],
+    [
+     "allow",
+     "/*js?*"
+    ],
+    [
+     "allow",
+     "/*?utm*"
+    ],
+    [
+     "allow",
+     "/css/?"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "googlebot-image"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/*"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

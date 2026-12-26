@@ -1,0 +1,42 @@
+{
+ "time": 1798156870.7922106,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/management/"
+    ],
+    [
+     "disallow",
+     "/account/"
+    ],
+    [
+     "disallow",
+     "/steam/"
+    ],
+    [
+     "disallow",
+     "/api/"
+    ],
+    [
+     "disallow",
+     "/playground/"
+    ],
+    [
+     "disallow",
+     "/developers-developers-developers-developers/"
+    ],
+    [
+     "disallow",
+     "/v2/"
+    ]
+   ],
+   "delay": 1.0
+  }
+ ],
+ "note": ""
+}

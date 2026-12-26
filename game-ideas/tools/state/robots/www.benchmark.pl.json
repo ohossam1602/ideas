@@ -1,0 +1,182 @@
+{
+ "time": 1798152691.0605533,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/api/"
+    ],
+    [
+     "disallow",
+     "/blad/"
+    ],
+    [
+     "disallow",
+     "/helpers/"
+    ],
+    [
+     "disallow",
+     "/konto/"
+    ],
+    [
+     "disallow",
+     "/szukaj?*"
+    ],
+    [
+     "disallow",
+     "/*/komentarze$"
+    ],
+    [
+     "disallow",
+     "/*/komentarze?*$"
+    ],
+    [
+     "disallow",
+     "/v1/*"
+    ],
+    [
+     "disallow",
+     "/frontendparts/*"
+    ],
+    [
+     "disallow",
+     "/getfrontendparts/*"
+    ],
+    [
+     "disallow",
+     "/newsletter/*"
+    ],
+    [
+     "disallow",
+     "/comments/*"
+    ],
+    [
+     "disallow",
+     "/dodaj-oferte/*"
+    ],
+    [
+     "disallow",
+     "/mediateka/dodaj/*"
+    ],
+    [
+     "disallow",
+     "/auth/*"
+    ],
+    [
+     "disallow",
+     "/search/?q*"
+    ],
+    [
+     "disallow",
+     "/*?amp="
+    ],
+    [
+     "disallow",
+     "/*szukaj.html$"
+    ],
+    [
+     "disallow",
+     "/*?pvid=*"
+    ],
+    [
+     "disallow",
+     "/*?pvclid=*"
+    ],
+    [
+     "disallow",
+     "/*&pvclid=*"
+    ],
+    [
+     "disallow",
+     "/graphql"
+    ],
+    [
+     "disallow",
+     "/?fCg="
+    ],
+    [
+     "disallow",
+     "/*&sort"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "gptbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "ccbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "perplexitybot"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "perplexity-user"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "oai-searchbot"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "chatgpt-user"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

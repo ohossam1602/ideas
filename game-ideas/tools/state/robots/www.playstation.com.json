@@ -1,0 +1,102 @@
+{
+ "time": 1798151973.263708,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "*/explore/testing/"
+    ],
+    [
+     "disallow",
+     "*/community/community-score*"
+    ],
+    [
+     "disallow",
+     "*/?category*"
+    ],
+    [
+     "disallow",
+     "*/content/usergenerated/asi/mongo/content/sites/activitystreams/activities/community/*"
+    ],
+    [
+     "disallow",
+     "*/search/?q*"
+    ],
+    [
+     "disallow",
+     "*/content/experience-fragments/global_pdc/*"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [],
+   "delay": 5.0
+  },
+  {
+   "ua": [
+    "ahrefsbot"
+   ],
+   "rules": [],
+   "delay": 10.0
+  },
+  {
+   "ua": [
+    "yandexbot"
+   ],
+   "rules": [],
+   "delay": 10.0
+  },
+  {
+   "ua": [
+    "bingbot"
+   ],
+   "rules": [],
+   "delay": 10.0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "*/sitemap_gpdc.xml"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "algolia crawler"
+   ],
+   "rules": [
+    [
+     "allow",
+     "*/sitemap_gpdc.xml"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "petalbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

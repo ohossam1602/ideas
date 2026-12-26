@@ -1,0 +1,20 @@
+{
+ "time": 1798154715.8493922,
+ "groups": [
+  {
+   "ua": [
+    "bingbot"
+   ],
+   "rules": [],
+   "delay": 10.0
+  },
+  {
+   "ua": [
+    "applebot"
+   ],
+   "rules": [],
+   "delay": 10.0
+  }
+ ],
+ "note": ""
+}

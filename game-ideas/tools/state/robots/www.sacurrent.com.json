@@ -1,0 +1,58 @@
+{
+ "time": 1798151764.4120443,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/gyrobase/ArticleArchives"
+    ],
+    [
+     "disallow",
+     "/gyrobase/EventSearch"
+    ],
+    [
+     "disallow",
+     "/gyrobase/FilmSearch"
+    ],
+    [
+     "disallow",
+     "/gyrobase/LocationSearch"
+    ],
+    [
+     "disallow",
+     "/gyrobase/MovieTimes"
+    ],
+    [
+     "disallow",
+     "/gyrobase/Search"
+    ],
+    [
+     "disallow",
+     "/sanantonio/FilmSearch"
+    ],
+    [
+     "disallow",
+     "/sanantonio/Search"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "amazonadbot"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

@@ -1,0 +1,58 @@
+{
+ "time": 1798151783.864265,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/umbraco_client/"
+    ],
+    [
+     "disallow",
+     "/css"
+    ],
+    [
+     "disallow",
+     "/Errorpages/"
+    ],
+    [
+     "disallow",
+     "/scripts/"
+    ],
+    [
+     "disallow",
+     "/Config/"
+    ],
+    [
+     "disallow",
+     "/bin/"
+    ],
+    [
+     "disallow",
+     "/config/"
+    ],
+    [
+     "disallow",
+     "/umbraco/"
+    ],
+    [
+     "disallow",
+     "/views/"
+    ],
+    [
+     "disallow",
+     "/search-results/"
+    ],
+    [
+     "disallow",
+     "/?game="
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

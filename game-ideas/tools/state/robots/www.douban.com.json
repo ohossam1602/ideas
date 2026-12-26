@@ -1,0 +1,150 @@
+{
+ "time": 1798152264.05957,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/subject_search"
+    ],
+    [
+     "disallow",
+     "/amazon_search"
+    ],
+    [
+     "disallow",
+     "/search"
+    ],
+    [
+     "disallow",
+     "/group/search"
+    ],
+    [
+     "disallow",
+     "/event/search"
+    ],
+    [
+     "disallow",
+     "/celebrities/search"
+    ],
+    [
+     "disallow",
+     "/location/drama/search"
+    ],
+    [
+     "disallow",
+     "/forum/"
+    ],
+    [
+     "disallow",
+     "/new_subject"
+    ],
+    [
+     "disallow",
+     "/service/iframe"
+    ],
+    [
+     "disallow",
+     "/j/"
+    ],
+    [
+     "disallow",
+     "/link2/"
+    ],
+    [
+     "disallow",
+     "/recommend/"
+    ],
+    [
+     "disallow",
+     "/doubanapp/card"
+    ],
+    [
+     "disallow",
+     "/update/topic/"
+    ],
+    [
+     "disallow",
+     "/share/"
+    ],
+    [
+     "disallow",
+     "/people/*/collect"
+    ],
+    [
+     "disallow",
+     "/people/*/wish"
+    ],
+    [
+     "disallow",
+     "/people/*/all"
+    ],
+    [
+     "disallow",
+     "/people/*/do"
+    ],
+    [
+     "allow",
+     "/ads.txt"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "wandoujia spider"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "mediapartners-google"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/subject_search"
+    ],
+    [
+     "disallow",
+     "/amazon_search"
+    ],
+    [
+     "disallow",
+     "/search"
+    ],
+    [
+     "disallow",
+     "/group/search"
+    ],
+    [
+     "disallow",
+     "/event/search"
+    ],
+    [
+     "disallow",
+     "/celebrities/search"
+    ],
+    [
+     "disallow",
+     "/location/drama/search"
+    ],
+    [
+     "disallow",
+     "/j/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

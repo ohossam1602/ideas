@@ -1,0 +1,50 @@
+{
+ "time": 1798150838.919095,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/share/"
+    ],
+    [
+     "disallow",
+     "/news/externalpost/"
+    ],
+    [
+     "disallow",
+     "/account/emailoptout/?*token="
+    ],
+    [
+     "disallow",
+     "/account/notificationsettings/?*token="
+    ],
+    [
+     "disallow",
+     "/login/?*guestpasskey="
+    ],
+    [
+     "disallow",
+     "/join/?*redir="
+    ],
+    [
+     "disallow",
+     "/account/ackgift/"
+    ],
+    [
+     "disallow",
+     "/email/"
+    ],
+    [
+     "disallow",
+     "/widget/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

@@ -1,0 +1,26 @@
+{
+ "time": 1798152791.0274196,
+ "groups": [
+  {
+   "ua": [
+    "googlebot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/img/*/html/*.html"
+    ],
+    [
+     "disallow",
+     "/docs/*/img/html/*.html"
+    ],
+    [
+     "disallow",
+     "/video/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

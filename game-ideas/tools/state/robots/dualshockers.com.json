@@ -1,0 +1,76 @@
+{
+ "time": 1798153332.8449361,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/koigen"
+    ],
+    [
+     "disallow",
+     "/profile/account"
+    ],
+    [
+     "disallow",
+     "/auth/"
+    ],
+    [
+     "disallow",
+     "/auth/google"
+    ],
+    [
+     "disallow",
+     "/search-answers/"
+    ],
+    [
+     "disallow",
+     "/api/ai-search"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "\"008\"",
+    "amazon-quick",
+    "anthropic-ai",
+    "applebot-extended",
+    "bytespider",
+    "ccbot",
+    "chatgpt-user",
+    "claude-web",
+    "claudebot",
+    "cohere-ai",
+    "diffbot",
+    "facebookbot",
+    "gptbot",
+    "grok",
+    "grok-deepsearch",
+    "grokbot",
+    "httrack",
+    "meta-externalagent",
+    "nutch",
+    "offline explorer",
+    "omgili",
+    "scrapy",
+    "xai-bot",
+    "xai-grok",
+    "xai-searchbot",
+    "xai-web-crawler",
+    "youbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

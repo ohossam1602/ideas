@@ -1,0 +1,70 @@
+{
+ "time": 1798154107.162048,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ],
+    [
+     "disallow",
+     "/action/"
+    ],
+    [
+     "disallow",
+     "/ajax/"
+    ],
+    [
+     "disallow",
+     "/fichier/"
+    ],
+    [
+     "disallow",
+     "/include/"
+    ],
+    [
+     "disallow",
+     "/libs/"
+    ],
+    [
+     "disallow",
+     "/media/"
+    ],
+    [
+     "disallow",
+     "/page/"
+    ],
+    [
+     "disallow",
+     "/telechargement/"
+    ],
+    [
+     "disallow",
+     "/telechargement-apple/"
+    ],
+    [
+     "disallow",
+     "/telechargement-iphone/"
+    ],
+    [
+     "disallow",
+     "/telechargement-ipad/"
+    ],
+    [
+     "disallow",
+     "/telechargement-iphone-ipad/"
+    ],
+    [
+     "disallow",
+     "/telechargement-android/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

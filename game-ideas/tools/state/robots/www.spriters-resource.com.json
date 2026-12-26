@@ -1,0 +1,58 @@
+{
+ "time": 1798157483.69678,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/*?sortby*"
+    ],
+    [
+     "disallow",
+     "/addasset/"
+    ],
+    [
+     "disallow",
+     "/browse/"
+    ],
+    [
+     "disallow",
+     "/editasset/"
+    ],
+    [
+     "disallow",
+     "/editgame/"
+    ],
+    [
+     "disallow",
+     "/favorites/"
+    ],
+    [
+     "disallow",
+     "/process/"
+    ],
+    [
+     "disallow",
+     "/random"
+    ],
+    [
+     "disallow",
+     "/user_login"
+    ],
+    [
+     "disallow",
+     "/media/assets/*.zip?updated="
+    ],
+    [
+     "disallow",
+     "/media/assets/*.zip$"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

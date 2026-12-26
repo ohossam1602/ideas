@@ -1,0 +1,2122 @@
+{
+ "time": 1798151709.3527524,
+ "groups": [
+  {
+   "ua": [
+    "amazonbot"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "applebot"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "gptbot"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "a6-indexer"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "ahrefsbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "ai2bot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "ai2bot-deepresearcheval"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "ai2bot-dolma"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "aihitbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "anchor browser"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "anthropic-ai"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "apifybot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "apifywebsitecontentcrawler"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "applebot-extended"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "baiduspider"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "betabot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "blexbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "botify"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "brands-bot-logo"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "brightbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "bytespider"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "calculon"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "ccbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "chatglm-spider"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "chatgpt-user"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "claude-searchbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "claude-user"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "claude-web"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "claudebot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "cloudvertexbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "cohere-ai"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "cohere-training-data-crawler"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "collection@infegy.com"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "cotoyogi"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "crawl4ai"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "crunchbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "deepcrawl"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "deepseekbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "diffbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "dirbuster"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "dts"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "duckassistbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "easouspider"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "facebookbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "firecrawlagent"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "friendlycrawler"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "glutencrawler"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "google-extended"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "grapeshotcrawler"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "iaskspider"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "icc-crawler"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "imagesiftbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "img2dataset"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "jackcrawl"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "jetslide"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "linkapedia_bot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "mediatoolkitbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "megaindex"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "meta-externalagent"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "meta-externalfetcher"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "microsoft bits"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "microsoft url control"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "microsoft-webdav-miniredir"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "mistralai-user"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "news-please"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "novellum"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "ntentbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "nutch"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "omgili"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "omgilibot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "openlinkprofiler"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "perplexity-user"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "perplexitybot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "petalbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "primalbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "python-requests"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "re-animator"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "riddler"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "safednsbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "sbintuitionsbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "scrapy"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "searchatlas"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "semanticscholarbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "semrushbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "sentibot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "sogou"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "spider-pig"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "sqlmap"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "storygizebot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "test certificate info"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "tiktokspider"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "timpibot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "turnitin"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "uipbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "vbseo"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "vegebot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "velenpublicwebcrawler"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "web link validator"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "webcruiser"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "webzio-extended"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "xenu"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "youbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ],
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "allow",
+     "/strategist"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/wp-admin/"
+    ],
+    [
+     "allow",
+     "/wp-admin/admin-ajax.php"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "googlebot-news"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/ad/"
+    ],
+    [
+     "disallow",
+     "/sponsored/"
+    ],
+    [
+     "disallow",
+     "/sp/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/sp/"
+    ],
+    [
+     "disallow",
+     "/admin"
+    ],
+    [
+     "disallow",
+     "/newfanshot"
+    ],
+    [
+     "disallow",
+     "/users/*/replies"
+    ],
+    [
+     "disallow",
+     "/users/*/comments"
+    ],
+    [
+     "disallow",
+     "/login"
+    ],
+    [
+     "disallow",
+     "/account"
+    ],
+    [
+     "disallow",
+     "/auth/*"
+    ],
+    [
+     "disallow",
+     "/chorus_auth"
+    ],
+    [
+     "disallow",
+     "/sso"
+    ],
+    [
+     "disallow",
+     "/search"
+    ],
+    [
+     "disallow",
+     "/share$"
+    ],
+    [
+     "disallow",
+     "/share/*"
+    ],
+    [
+     "disallow",
+     "/share?*"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}

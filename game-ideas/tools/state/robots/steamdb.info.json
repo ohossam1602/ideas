@@ -1,0 +1,426 @@
+{
+ "time": 1798151671.7547698,
+ "groups": [
+  {
+   "ua": [
+    "*"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ],
+    [
+     "allow",
+     "/calculator/$"
+    ],
+    [
+     "allow",
+     "/instantsearch/$"
+    ],
+    [
+     "allow",
+     "/login/$"
+    ],
+    [
+     "allow",
+     "/search/$"
+    ],
+    [
+     "disallow",
+     "/*?cc=*"
+    ],
+    [
+     "disallow",
+     "/api/PatchnotesRSS/"
+    ],
+    [
+     "disallow",
+     "/api/Preview/"
+    ],
+    [
+     "disallow",
+     "/api/RenderAppHover/"
+    ],
+    [
+     "disallow",
+     "/app/*.png"
+    ],
+    [
+     "disallow",
+     "/app/*/depots/?branch=*"
+    ],
+    [
+     "disallow",
+     "/app/*/history/?changeid=*"
+    ],
+    [
+     "disallow",
+     "/blog/?q=*"
+    ],
+    [
+     "disallow",
+     "/bundle/*/?changeid=*"
+    ],
+    [
+     "disallow",
+     "/calculator/"
+    ],
+    [
+     "disallow",
+     "/changelist/"
+    ],
+    [
+     "disallow",
+     "/charts/?compare=*"
+    ],
+    [
+     "disallow",
+     "/deal/"
+    ],
+    [
+     "disallow",
+     "/depot/*/history/?changeid=*"
+    ],
+    [
+     "disallow",
+     "/embed/"
+    ],
+    [
+     "disallow",
+     "/instantsearch/"
+    ],
+    [
+     "disallow",
+     "/login/"
+    ],
+    [
+     "disallow",
+     "/patchnotes/*.png"
+    ],
+    [
+     "disallow",
+     "/search/"
+    ],
+    [
+     "disallow",
+     "/sub/*/history/?changeid=*"
+    ],
+    [
+     "disallow",
+     "/topsellers/*.png"
+    ],
+    [
+     "disallow",
+     "/user/"
+    ],
+    [
+     "disallow",
+     "/watching/"
+    ],
+    [
+     "disallow",
+     "/cdn-cgi/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "googlebot"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ],
+    [
+     "disallow",
+     "/calculator/*?*"
+    ],
+    [
+     "disallow",
+     "/app/*.png"
+    ],
+    [
+     "disallow",
+     "/charts/?compare=*"
+    ],
+    [
+     "disallow",
+     "/deal/"
+    ],
+    [
+     "disallow",
+     "/login/?page=*"
+    ],
+    [
+     "disallow",
+     "/patchnotes/*.png"
+    ],
+    [
+     "disallow",
+     "/topsellers/*.png"
+    ],
+    [
+     "disallow",
+     "/cdn-cgi/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "twitterbot"
+   ],
+   "rules": [
+    [
+     "allow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "semrushbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "siteauditbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "ahrefsbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "blexbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "adsbot-google"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "adsbot-google-mobile"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "mj12bot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "dotbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "dataforseobot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "adsbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "barkrowler"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "seekportbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "awariorssbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "awariosmartbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "petalbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "zoombot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "seobility"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "turnitinbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "trendictionbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  },
+  {
+   "ua": [
+    "serpstatbot"
+   ],
+   "rules": [
+    [
+     "disallow",
+     "/"
+    ]
+   ],
+   "delay": 0
+  }
+ ],
+ "note": ""
+}
