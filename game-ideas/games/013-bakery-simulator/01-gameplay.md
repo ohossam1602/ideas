@@ -7,14 +7,14 @@ Sources in short: "guide G1" is the Complete Guide on Steam (July 2022, version 
 - There is no written goal at the start except the welcome text: you own a bakery now, build a name, gain experience, become a success in the baking world (first window of the game, read from a picture on Game*Spark, 2022-05-05).
 - The real goals are the tracks: level 30, six clients with nine good orders each (what makes an order good: see "Clients"), three bakeries, every recipe, machine and style.
 - The end: around level 30 (P832) a party with a muffin tower is shown in your bakery, and a closing text praises "the best baker in town" (`085-ending-party.jpg`, `098-ending-text-over-the-party.jpg`). A window then asks whether you thought this was the end of your journey and sends you back to work, with recipes to unlock and machines to upgrade (`097-window-after-the-finale.jpg`, translated from the Portuguese version). You can go on baking, but nothing new comes (P120, P362).
-- You cannot lose in the usual way. Nobody closes your bakery, clients never leave, bad work only pays less (P217, P333, P497).
-- There is one real dead end: no money, no ingredients and a loan not paid back. A second loan is not given, so only a new profile helps (N16, N480, P56). It hits players in the first two days. Between 13 May and 28 June 2022 it was worse: own driving was switched off and the courier costs money, so without money even finished bread could not be sold (P257).
+- You cannot lose in the usual way. By the reports of players nobody closes the bakery, clients take burnt goods, forgive a delivery that never came, and bad work only pays less (P217, P333, P497); Multiplayer.it (2022-05-02) agrees. The sources do not all agree, though: GameGrin (2022-05-13) and Indie Game Reviewer (2022) write that bad or very late goods hurt your reputation, and Gamereactor (2023-11-25) that it takes "a big hit" from the slightest slip and that after repeated blunders the sign has to come down for good. Most likely a bad order only fails to bring the client's track forward (guess; Cat with Monocle, 2024-05-17, writes that the relation "won't increase").
+- There is one real dead end: no money, no ingredients and a loan not paid back. A second loan is not given, so only a new profile helps (N16, N480, P56). Nine reviews tell of running dry or going broke (N16, N152, N480, N698, P54, P56, P176, P257, P1084); all but P54, which was changed later, were written after 4.5 to 15.6 hours of play. The loan saves you once; after paying back, a new one can be taken (P257, P1084, both translated). Between 13 May and 28 June 2022 it was worse: own driving was switched off and the courier costs money, so without money even finished bread could not be sold (P257).
 
 ## One day, step by step
 
 1. **Morning.** The room is clean and every tool is back in its place. No washing, no sweeping.
-2. **Order board.** A cork board shows each known client with product, number of pieces, pay, experience points and the place on the map. You tick one or more orders and confirm. Until the truck perk only one order a day fits; with it up to six (guide G1; guide G3 of June 2022 says three). The client list with orders cannot be changed or added to after you confirm (N211).
-3. **Clock.** From the confirmation one shared clock runs down for all orders of the day (N768). Seen in pictures: about 9 to 11 minutes for a small early order, 17 to 21 minutes for several orders. Since June 2022 all delivery times are doubled (Steam post, 2022-06-28).
+2. **Order board.** A cork board shows each known client with product, number of pieces, pay, experience points and the place on the map. You tick one or more orders and confirm. Until the truck perk only one order a day fits; with it up to six (guide G1, July 2022). In May and June 2022 it was three (N32, P65, guide G3). The client list with orders cannot be changed or added to after you confirm (N211).
+3. **Clock.** From the confirmation one shared clock runs down for all orders of the day (N768). Seen in pictures: about 9 to 11 minutes for a small early order, 17 to 21 minutes for several orders. Since June 2022 all delivery times are doubled (Steam post, 2022-06-28). The publisher explained that the first limit had been too stressful for most players (answer to P269), and that the clock stays because it gives challenge and some realism (answer to P271, both reviews of the end of June 2022).
 4. **Restock** if something is missing: menu "Resources", the "Baking Market", three groups (flours, liquids, others). Normal delivery takes 3 minutes of the running clock, instant delivery costs extra until a perk makes it free (guide G1, Cat with Monocle 2024-05-17). Ordering between two days costs no time.
 5. **Bake** (next section).
 6. **Crates.** Each client has a crate with logo. Aim a full tray at it and hold the button: the goods drop in. Stack the crates on the blue mat by the green door.
@@ -22,7 +22,7 @@ Sources in short: "guide G1" is the Complete Guide on Steam (July 2022, version 
 8. **Result card.** For every order: pieces delivered, score in percent, delay in percent, pay, experience, "Relationship Improved!".
 9. **Book.** At the end of the day a ring binder shows new level, title, rewards of the day and the tracks of all clients. Then the next morning.
 
-You can also skip a day at any time. It costs the used ingredients and the pay of that day, nothing else (Multiplayer.it, 2022-05-02; P26). Players use it mostly to repair faults.
+You can also skip a day at any time. It costs the used ingredients and the pay of that day, nothing else (Multiplayer.it, 2022-05-02; P26). Players often use it to repair faults.
 
 ## The work steps
 
@@ -74,21 +74,21 @@ Order matters less than in a real bakery: ingredients may go in in any sequence,
 - Small faults in weight cost only a little (N18).
 - A machine can cost quality: the baguette machine (baguettes and croissants) takes about 15 to 30 percent off, depending on the item and the perks earned (guide G3, June 2022). The game gives no reason; players remark on the low score, ask why or count it among the faults (P122 in May 2022, P297 in August 2022, N223 in September 2023).
 - Even a very low score pays back the ingredients (Multiplayer.it, 2022-05-02).
-- The game does not say why points are missing (P1363, N347). This is one of the most named weak spots of the feedback.
+- The game does not say why points are missing (P1363, N347). Machines, steps and scores that nobody explains are named in 64 bad and 122 good reviews (09-8).
 
 ## Spices, the small secret
 
-From the second bakery on a wooden stand with 15 jars is there. The game says: every recipe has one good spice, which gives extra money and experience, and one bad spice, which gives a penalty; you must find out alone (window text, picture from Cat with Monocle, 2024-05-17). One pinch is enough, no weighing. The humorous text of each recipe holds a hint (P597, P1183). One player reckons that it pays about one and a half times as much (P1183, an estimate). A found good spice is written into the recipe book. Not written down: which neutral or bad ones you have tried, so players keep their own tables (P106 used Excel, P1314).
+From the second bakery on a wooden stand with 15 jars is there. The game says: every recipe has one good spice, which gives extra money and experience, and one bad spice, which gives a penalty; you must find out alone (window text, picture from Cat with Monocle, 2024-05-17). One pinch is enough, no weighing. The humorous text of each recipe holds a hint (P597, P1183). One player reckons that it pays about one and a half times as much (P1183, an estimate). A found good spice is written into the recipe book. Twice the reward went wrong or is in doubt: for N223 the right spice sometimes brought a penalty, and P1123 (July 2025, translated) supposes that the lists of 2022 no longer fit since an update; a player who used the list in February 2024 found it helpful (comment under guide G2). Not written down: which neutral or bad ones you have tried, so players keep their own tables (P106 used Excel, P1314).
 
 ## Eggs
 
-Before the third bakery, eggs come as 8 small (45 ml) and 8 large ones (60 ml), while recipes ask for millilitres, so you must do sums such as 240 ml = 4 large (guide G3, P173). Cracking an egg is a small press-in-time puzzle with three results: perfect, too weak, too strong (Steam diary no. 85). The egg tank of the third bakery (150 litres) ends this. Many players were happy about the tank and few about the sums (P1078, P1222).
+Before the third bakery, eggs come as 8 small (45 ml) and 8 large ones (60 ml), while recipes ask for millilitres, so you must do sums such as 240 ml = 4 large (guide G3, P173). Cracking an egg is a small press-in-time puzzle with three results: perfect, too weak, too strong (Steam diary no. 85). The egg tank of the third bakery (150 litres) ends this. Players are happy about the tank and tired of the sums (P1078, P1222). At first eggs could run out in the middle of a recipe; P87 reports after the patch of May 2022 that they are now filled up at once when you order them.
 
 ## Taking things back
 
 - "Pluck": take back what was added last. Loading tip: "Pluck is a really useful tool in your inventory! It removes the last added ingredient from the bowl." (`073-doughnut-diner-and-brownies.jpg`; also Steam diary no. 70). It does not work on eggs (Cat with Monocle, 2024-05-17) or in the big trolley bowl (N518).
 - Part of an amount: at the rack pick a size (Q, E or mouse wheel) and right click before going on to the next ingredient; that takes back just as much as the size holds (guide G3; N647 names the right click). Guide G3's trick: "To get 99 ml of yeast, I add 100 then remove 1". That this right click is the "Pluck" of the loading tip is a guess.
-- Bin: throws away a bowl, dough or finished goods.
+- Bin: throws away a bowl, dough or finished goods. GameGrin (2022-05-13) writes that a click on the bin removes only the last ingredient; P401 says the same, but in nearly the same words as the magazine, so it is no second witness. For the later version only the emptying of the whole bowl is reported (P1181).
 - Key 6 puts all movable things back in place; key 7 runs a check that repairs many faults (P603, P1177). Two buttons to repair the game are part of the normal toolbar, which says a lot.
 - Skip day: the safety net for everything else.
 
@@ -98,15 +98,15 @@ Before the third bakery, eggs come as 8 small (45 ml) and 8 large ones (60 ml), 
 - They are only logos, a crate and a shop front. No client speaks, visits, haggles or gets angry.
 - What they order depends on what you can make: buy the doughnut machine and doughnut orders appear (guide G3).
 - Orders grow with your level, from 3 buns up to 99 pieces. Small orders become rare later (Cat with Monocle, 2024-05-17).
-- Pay is not tied closely to work: 8 corn breads gave 693 and 99 muffins gave 1,246 on the same board (Steam store picture). Good players look for the best pay per effort (N22, P84).
+- Pay is not tied closely to work: 8 corn breads gave 693 and 99 muffins gave 1,246 on the same board (Steam store picture). Good players look for the best pay per effort (N22).
 - Every third good order for a client gives a perk that works for the whole business (list in 02-content.md). An order counts as good when its satisfaction score is high enough; the score looks at completeness, recipe quality and time (guide G3). The score that is needed was not found.
 - Nothing is lost if a client is ignored.
 
 ## Delivery and the city
 
-**Courier.** Open from the end of the tutorial. Costs 5 percent of the order (patch note, 2022-05-13), or 10 percent with a tip. Without the tip 35 percent of the trips fail, with it none (guide G3). Perks lower price and tip to 3 and then 2 percent each (guide G1). No guide or patch note says what a failed trip does to the order: one player says it arrives late and the pay is cut (N646), another that it does not arrive at all (P519, translated).
+**Courier.** Open from the end of the tutorial. Costs 5 percent of the order (patch note, 2022-05-13), or 10 percent with a tip. Without the tip 35 percent of the trips fail, with it none (guide G3, N646; P519 says 30 percent). Perks lower price and tip to 3 and then 2 percent each (guide G1). No guide or patch note says what a failed trip does to the order. Cat with Monocle (2024-05-17) and one player (N646) say it arrives late and costs pay, the magazine adds the relation to the client; another player says it does not arrive at all (P519, translated).
 
-**Driving.** A small blue car at first, a red van after the truck perk. Drive through a night town to a green glowing zone in front of the client's shop. Road blocks (accident, police, parade) change every day and are marked on the map, so the route can be planned before the start (Steam diary no. 91). Red lights, crashes and drives through the park have no punishment (GameGrin, 2022-05-13). Buttons: put the car back at the start, cancel the delivery, call the client for more time (a perk of 5 Min Bakery: once a day, only before you are late, and at a money penalty; tooltip in `050-book-after-first-day.jpg`, ZdobywcyGier.eu, 2024-04-02). Since June 2022 the camera looks from above and the mouse wheel zooms (patch note, 2022-06-28); before, it followed behind the car.
+**Driving.** A small blue car at first, a red van after the truck perk. Drive through a night town to a green glowing zone in front of the client's shop. Road blocks (accident, police, parade) change every day and are marked on the map, so the route can be planned before the start (Steam diary no. 91). In practice one can mostly squeeze past them or cut over the pavement (P55, P96, P384, P504, P1059, N32); TheXboxHub (2024-04-20) had to push through a narrow gap on the only road over the river, and two players found a client closed in completely (N463, N698). Red lights, crashes and drives through the park have no punishment (GameGrin, 2022-05-13). Buttons: put the car back at the start, cancel the delivery, call the client for more time (a perk of 5 Min Bakery: once a day, only before you are late, and at a money penalty; tooltip in `050-book-after-first-day.jpg`, ZdobywcyGier.eu, 2024-04-02). Since June 2022 the camera looks from above and the mouse wheel zooms (patch note, 2022-06-28); before, it followed behind the car.
 
 **Late.** After zero the clock counts on below zero and a red line under it shows the cut of the pay. In one picture it reads "Overtime: -63% Rewards" at 5 minutes 26 seconds late (`082-late-delivery-and-crashed-car.jpg`, from Gamereactor). How fast the cut grows and where it ends was not found. Players tell of it in different ways: one got nothing at all for a late order (N698), one jokes that lateness drives you into bankruptcy (P127, both translated).
 
@@ -120,7 +120,7 @@ There is no difficulty setting, no mode without clock and no hard mode. The time
 
 ## Playing together
 
-Not possible. About 12 good reviews ask for playing together (word search in many languages, hits read).
+Not possible. 14 good and 2 bad reviews ask for it.
 
 ## The first 15 minutes
 

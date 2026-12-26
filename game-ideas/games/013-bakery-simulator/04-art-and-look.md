@@ -48,7 +48,7 @@ The trick worth learning: the room is grey, brown and white, and colour is a lan
 
 - Each product has its own surface picture: cracked crust with flour in the cuts (`035-bronze-breads-close.jpg`), layered shiny croissants with torn edges (`033-chocolate-croissants-at-big-oven.jpg`), seeds that sit on top (`037-nine-buns-in-morning-light.jpg`), yellow corn crust (`040-sunny-loaves-on-trays.jpg`).
 - Goods are carried on a tray that fills the lower third of the screen, so every bake is shown like an advertisement (`036-carrying-three-breads.jpg`).
-- **Three states:** raw is chalk-white and smooth, then it swells and turns yellow, then brown, at the end black. The change can be followed second by second through the glass; players name this again and again as the nicest sight (P401, P874, P1222, P1385).
+- **Three states:** raw is chalk-white and smooth, then it swells and turns yellow, then brown, at the end black. The change can be followed second by second through the glass; 57 good reviews praise the look of dough, bread or oven, several of them this change (P874, P1222, P1385).
 - The dough is the weak side: a white, stiff, plastic-like form that does not stretch, stick or tear (`018-cutting-dough-in-the-green.jpg`, `021-shaping-ring-not-matched.jpg`).
 - Not consistent: chocolate croissants are only a little darker than plain ones, without a filling (N387); brownie dough stays white until it is baked and then turns nearly black (N646); some right buns look burnt (N387). SECTOR.sk (2022-05-30) finds all breads too alike.
 
@@ -97,7 +97,7 @@ There are none, not even your own hands. A white paper-like hand sign is the poi
 | City | Cars flip over like toys, wheels fly off (N18) | Funny for a few, out of place in a calm game |
 | Aiming | White outline round the thing you aim at | Clear, but thin on bright walls |
 
-There is motion blur that cannot be switched off in the menu; it is the most named visual complaint and makes people ill (N176, N346, P722).
+There is motion blur that cannot be switched off in the menu; together with the narrow view it is the most named visual complaint (35 bad and 29 good reviews; poor graphics are named in 15) and makes people ill (N176, P722); for N346 it spoiled the game.
 
 ## The interface as a picture
 
@@ -115,8 +115,8 @@ The pictures `090-early-version-flour-sacks.jpg` to `095-early-version-flour-mac
 
 ## Performance and technical quality
 
-- Unreal Engine 4 with shiny floors and many small lights. In May 2022 it stuttered even on strong computers (N43), above all in the city ("you have to slam your graphics down even when in the kitchen", P87). The June 2022 patch repaired much of that (Steam post, 2022-06-28); N418 still saw the city stutter in 2024.
-- Laptops get hot: a player cannot tell whether he is baking bread or his PC (N411, translated), also N418. No reason is known; an unlimited picture rate in a small bright room is likely (guess).
+- Unreal Engine 4 with shiny floors and many small lights. In May 2022 it stuttered even on strong computers (N43), above all in the city ("you have to slam your graphics down even when in the kitchen", P87). The June 2022 patch is said to have repaired much of that (Steam post, 2022-06-28); N418 still saw the city stutter in 2024. How many name it, and what was mended: 09-18.
+- Laptops get hot: a player cannot tell whether the bread or the computer is being baked (N411, translated), also N418. No reason is known; an unlimited picture rate in a small bright room is likely (guess).
 - Third bakery: freezes of up to five seconds when a loaded cart is grabbed and moved (P1314, N387), jerky picture near rounder and divider (P297).
 - Xbox Series X shows visible 30 pictures a second (ZdobywcyGier.eu, 2024-04-02).
 - On Xbox several surfaces are missing and stay plain white: rounder, flour silo, liquid station, doughnut machine, one floor, rack trolley (Gamecell, 2024-06-06; `088-missing-textures-on-console.jpg`).

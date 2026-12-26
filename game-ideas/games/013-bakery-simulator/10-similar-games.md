@@ -4,7 +4,7 @@
 
 The price is always the normal price without a sale, in US dollars (Steam, 2026-12-25).
 
-**The comparison players make themselves:** 36 reviews speak of Cooking Simulator or of "cooking sims", 30 of GTA (because of the city seen from above); House Flipper, Pizza Connection 3, Builder Simulator and the gas station games are named once each (word search, Steam reviews, 2026-12-25). N32 (translated) says it shortest: this is the bread version of Cooking Simulator's cake add-on, and still needs work.
+**The comparison players make themselves:** 38 reviews (23 good, 15 bad) name Cooking Simulator or "cooking sims", 32 (25 good, 7 bad) GTA, because of the wild driving or the city seen from above; House Flipper, Pizza Connection 3, Builder Simulator and the gas station games are named once each (word search, Steam reviews, 2026-12-25). N32 (translated) says it shortest: this is the bread version of Cooking Simulator's cake add-on, and still needs work.
 
 | No. | Game | First sold | Good reviews on Steam | Price | You mostly |
 |---|---|---|---|---|---|
@@ -34,7 +34,7 @@ The price is always the normal price without a sale, in US dollars (Steam, 2026-
 ### 2. Cakes and Cookies, add-on to Cooking Simulator (2020)
 
 **What it is:** a European bakery of your own: dough, filling, forms, icing, decoration. What guests want follows the trends on the net (Steam shop page).
-**Better:** it has what about 22 good reviews of Bakery Simulator miss: cakes, icing, decorating by hand. The guests' taste changes, so today is not like yesterday.
+**Better:** it has what 25 good reviews of Bakery Simulator miss: cakes, icing, decorating by hand. The guests' taste changes, so today is not like yesterday.
 **Worse:** only 70 % good reviews, clearly under the main game with 85 %; the loose physics of the main game stay (guess).
 **Worth learning:** the last touch by hand (icing, seeds, a cut in the crust) makes the piece yours. Use changing local wishes instead of internet trends.
 
@@ -86,7 +86,7 @@ The price is always the normal price without a sale, in US dollars (Steam, 2026-
 **What it is:** cooking as a party for one to four players in wild kitchens; ingredients can be thrown (Steam shop page).
 **Better:** laughter. Work in a team, each round only a few minutes.
 **Worse:** pure hurry; nobody looks at the food. Alone it is much weaker (guess).
-**Worth learning:** about 12 good reviews of Bakery Simulator ask for playing together. Two people in one kitchen is enough: one shapes, one bakes.
+**Worth learning:** 14 good reviews of Bakery Simulator ask for playing together. Two people in one kitchen is enough: one shapes, one bakes.
 
 ### 10. Pizza Slice (Quest Craft and Gaming Factory, 2026)
 
@@ -129,5 +129,6 @@ The price is always the normal price without a sale, in US dollars (Steam, 2026-
 | Cakes and decoration | Cakes and Cookies |
 | Playing without a clock (09-15) | House Flipper |
 | Settings for eyes, ears and stomach (09-10, 09-15) | Cook, Serve, Delicious! 3 |
+| A choice between easy and hard (09-19) | Cook, Serve, Delicious! 3 |
 
 **And what Bakery Simulator does better than all of them:** the look of dough turning into bread behind glass, the exact weighing in grams, the growth from a hand bowl to a small factory within a few evenings, and a kitchen in which nothing falls down when it works. No other game on this list makes bread itself the main person. This place is still free for a game that adds people and removes the faults.

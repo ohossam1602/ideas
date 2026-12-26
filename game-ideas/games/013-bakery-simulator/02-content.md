@@ -1,6 +1,6 @@
 # Bakery Simulator: content
 
-What is in the game, counted and explained. Main sources: guide G1 (Complete Guide on Steam, July 2022, version 1.3.4), the recipe slips in store, press and players' pictures (read 2026-12-25), the Steam work diaries, and the Steam achievement page (2026-12-25). Since version 1.3.4 nothing was added.
+What is in the game, counted and explained. Main sources: guide G1 (Complete Guide on Steam, July 2022, version 1.3.4), the recipe slips in store, press and players' pictures (read 2026-12-25), the Steam work diaries, and the Steam achievement page (2026-12-25). No patch notes after version 1.3.4 are known; two players speak of an update in 2023 without saying what it brought (N350, P1149).
 
 ## In numbers
 
@@ -111,7 +111,7 @@ All 46 with the spice that raises the pay (guide G1). "Per piece" is worked out 
 
 What this shows: the recipes are families. One base dough gets another flour, one kind of seed or another shape and becomes a new product. Players noticed: there are only a little over ten really different shapes, the others are flavours (P1385). The step order is always the same.
 
-Each recipe has a short funny text, for example that the Old-Fashioned Loaf was found in an ancient tomb in the Sahara and an archaeologist was needed to discover it (recipe slip, Steam store picture). These notes also hide the spice hint.
+Each recipe has a short funny text, for example that the Old-Fashioned Loaf was found in an ancient tomb in the Sahara and an archaeologist was needed to discover it (recipe slip, Steam store picture). These notes also hide the spice hint. The spice list is from July 2022; one player supposes that an update has changed it since (P1123, see 01, "Spices").
 
 ## Ingredients
 
@@ -177,7 +177,7 @@ Each client has nine steps; steps 3, 6 and 9 give something for the whole busine
 | Donut Dude | pink doughnut with chef's hat | Quality plus 5 percent | Flours arrive at once | New style |
 | Ginger House | red, gingerbread house | 20 percent more pay | Courier for 2 percent | New style |
 
-The limit and the price of the delay call come from the tooltip in `050-book-after-first-day.jpg` and from ZdobywcyGier.eu (2024-04-02). A courier trip without the tip fails in 35 of 100 cases; reports differ on what that means: late with less pay (N646) or not at all (P519, translated).
+The limit and the price of the delay call come from the tooltip in `050-book-after-first-day.jpg` and from ZdobywcyGier.eu (2024-04-02). A courier trip without the tip fails in 35 of 100 cases; reports differ on what that means: late with less pay (N646; Cat with Monocle (2024-05-17)) or not at all (P519, translated).
 
 Being able to run is locked behind the sixth order of a client. In rooms with long ways that is a strange place to hide plain comfort (own judgement).
 
@@ -194,7 +194,7 @@ Six parts can be changed: walls, floor, tables, door, rack, bin.
 | Basic | free | White tiles with a band of brown brick, grey shiny floor, green arched door, dented metal bin |
 | Minimalistic | 2,000 | Plain grey-brown walls, large white floor tiles, dark red arched door, grey box bin on legs |
 | Fancy | 2,000 | White painted stone blocks, terracotta floor of small eight-sided tiles, yellow wooden door and table top |
-| Colonial | 2,900 | Dark red brick, very dark shiny wooden floor, white barn door, table with turned white legs, cream bin. One player names it as his favourite (P1220) |
+| Colonial | 2,900 | Dark red brick, very dark shiny wooden floor, white barn door, table with turned white legs, cream bin. P1220 names it as the favourite |
 | Rustic | 2,900 | Plain pale lilac walls, small brown floor tiles, white wooden door in a light wood frame, pink bin |
 | Modern | 3,800 | Pink brick, light oak floor in a herringbone pattern, steel sliding-type door, pale table, cream bin with bands |
 | Industrial | 3,800 | Black brick, grey floor tiles, black steel door, dark steel tables and bin |

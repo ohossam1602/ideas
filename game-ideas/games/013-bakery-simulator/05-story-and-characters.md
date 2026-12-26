@@ -16,7 +16,7 @@ Making something good with your hands, early, before the town wakes up. Bread is
 ## The mood
 
 - **Warm inside, dark outside.** The bakery is lit, tidy and green with plants. The town is empty, dark and a little foggy.
-- **Calm.** About 235 of 1,425 good reviews use words such as relaxing, cosy, calm or healing (word search in many languages). One wrote "exactly what I need on a busy work day to unwind" (P374).
+- **Calm.** 226 of 1,425 good reviews call it relaxing, cosy, calm or healing, more than praise anything else (08-2). One wrote "exactly what I need on a busy work day to unwind" (P374).
 - **Lonely.** The other side of the same thing. P952 feels alone in the world with the oven and wishes for people, weather and light outside the windows. P255 compares it to a prison between three tables. The magazine Gamecell (2024-06-06) puts it this way: "my bakery is the loneliest one I've ever seen".
 - **Light humour.** Small joke texts, funny names, a yellow note "Press me" beside the boost button.
 
@@ -39,19 +39,20 @@ The link between the kind of client and the kind of perk is a nice, quiet touch:
 
 ## The recipe notes: the only voice
 
-Each recipe has a slip in handwriting with four or five lines of fun. Examples (own words, from pictures): the old-fashioned loaf comes from a tomb in the desert and needed an archaeologist; the pretzel is for people bored by normal buns; the magma bun plays with a volcano; the wise muffin helps tired students through exams. P65 likes that these texts sound like a person talking. They also hide the spice hint. Many players never read them, because they lie half hidden behind the recipe slip and need an extra key.
+Each recipe has a slip in handwriting with four or five lines of fun. Examples (own words, from pictures): the old-fashioned loaf comes from a tomb in the desert and needed an archaeologist; the pretzel is for people bored by normal buns; the magma bun plays with a volcano; the wise muffin helps tired students through exams. P65 likes that these texts sound like a person talking. They also hide the spice hint. They are easy to miss, because they lie half hidden behind the recipe slip and need an extra key; P597 (translated) found the hints only near the end.
 
 ## What was planned
 
-- **Promised by the studio:** people in the world and a story mode with extra jobs. In its forum thread "Suggestions & ideas" it answered that both will come (22 June 2020, translated from Polish). Neither came, and missing goals and the lack of people are main complaints (09-6, 09-11).
+- **Promised by the studio:** people in the world and a story mode with extra jobs. In its forum thread "Suggestions & ideas" it answered that both will come (22 June 2020, translated from Polish). Neither came. The missing goals became one of the most frequent complaints (09-6), the empty world a smaller one (09-11).
 - **Announced in 2019 and 2020:** rival bakeries that open and go broke or take your client (Gamepressure; Steam diary no. 40), special orders such as bread sculptures, foods of Italy, Georgia and Poland (Gamepressure).
+- **Promised after the release:** in answers to reviews the publisher spoke of new content and a longer game (to N116, review of 29 September 2022) and of repairs still to come (to N319 and P698, May 2024); earlier it had said that bigger changes would be "more like DLC or a sequel" (to P173, review of 20 May 2022). No patch notes, add-on or sequel followed (09-5).
 - **Only ideas:** fire, broken machines, rats and spiders (Steam diary no. 32, which calls them unusual ideas); in the forum the studio wrote that it was thinking about repairs.
 
 All of this would have given the days something to tell. None of it came.
 
 ## Not for ours
 
-The names and logos are the property of others. The slip of the Bronze Bread recommends it with ham or cheese (062-flour-silo-keypad.jpg); leave out pork and write cheese, olives or honey instead. The note of Granny's Loaf jokes about a recipe stolen at grandmother's deathbed and about her ghost (player's picture). Leave out jokes about the dead, spirits or luck charms. A clean replacement: a note by the living grandmother herself, who wants to hear how her bread turned out. The slip of the Surprise Doughnut (`099-doughnut-fryer-with-step-scores.jpg`, Russian version) calls the recipe real magic, says that learning it is like getting a letter from Hogwarts and asks Mr Wizard to cast his spell (translated): magic, and a name from another author's books. A clean replacement: a note about the secret filling that only the baker knows, and the faces of those who bite into it.
+The names and logos are the property of others. The slip of the Bronze Bread recommends it with ham or cheese (062-flour-silo-keypad.jpg), the slip of the Corn Bread names hams, cheese and vegetables (034-corn-breads-in-dark-oven.jpg); leave out pork and write cheese, olives or honey instead. The note of Granny's Loaf jokes about a recipe stolen at grandmother's deathbed and about her ghost (player's picture). Leave out jokes about the dead, spirits or luck charms. A clean replacement: a note by the living grandmother herself, who wants to hear how her bread turned out. The slip of the Surprise Doughnut (`099-doughnut-fryer-with-step-scores.jpg`, Russian version) calls the recipe real magic, says that learning it is like getting a letter from Hogwarts and asks Mr Wizard to cast his spell (translated): magic, and a name from another author's books. A clean replacement: a note about the secret filling that only the baker knows, and the faces of those who bite into it.
 
 ## What players miss, and what it means for a new game
 
@@ -60,7 +61,7 @@ The names and logos are the property of others. The slip of the Bronze Bread rec
 | A reason to bake beyond the bar | N715, P230, P1249 | Small stories in the orders: 40 rolls for the school trip, bread for the new neighbours, a cake stand for the street feast |
 | Somebody who eats the bread | N8, P60, P952, Gamecell | A hatch to the street in the morning: a few minutes of faces, thanks and wishes |
 | A client you get to know | P497, Indie Game Reviewer (2022) | Each client is a family with a shop, a taste and a small problem that bread can help with |
-| A living town | P173, N473, P1162 | Light in windows, first tram, the milk cart, seasons |
+| A living town | N473, P952, P1162 | Light in windows, first tram, the milk cart, seasons |
 | Something at the end | P120, P362 | A yearly town feast for which all clients come into your bakery, so the party has guests |
 
 People in such stories can be families, neighbours, school classes, a hospital kitchen, a farmer and a miller. Dress modestly, speak kindly, no love plots.

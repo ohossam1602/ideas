@@ -8,8 +8,9 @@ All pages were read on 25 December 2026 with the shared tool, one request a seco
 |---|---|
 | N1 to N786 | Bad ("not recommended") Steam reviews with usable text, oldest first, numbered in our list of 2026-12-25 |
 | P1 to P1425 | Good Steam reviews with usable text, same list |
-| "by hand" | Counted while reading, rounded |
-| "word search" | Number of reviews that contain a word of the subject in eleven languages |
+| so many bad and so many good reviews | Exact counts of 2026-12-26: every review was read in full and marked with each point it names; the figures come from these marks by script. One reader gave the marks, so a difference of a few reviews means nothing. All figures, by point, year and hours, with the review numbers: `_work/counts.md` |
+| "word search" | Number of reviews that contain a word of the subject; used only for the names of other games in file 10 |
+| "answer to N87" | The publisher's answer printed under that review. It carries no date of its own, so the date of the review is given; some answers were written much later (the one under P43 of May 2022 already speaks of the end of support) |
 | G1, guide G1 | Player's guide "Complete Guide" on Steam, no. 2830147646 (July 2022, for version 1.3.4: machines, prices, perks, achievements) |
 | G2, guide G2 | Player's guide on Steam, no. 2806848151 (May 2022: spices) |
 | G3, guide G3 | Player's guide on Steam, no. 2821424781, also printed on kosgames.com (June 2022: exact work steps, capacities, scoring) |
@@ -25,7 +26,7 @@ All pages were read on 25 December 2026 with the shared tool, one request a seco
 | Announcements | https://store.steampowered.com/news/app/1031120/ | 155 posts from 2019 to 2026: diaries, patch notes, apologies, adverts |
 | News feed | https://store.steampowered.com/feeds/news/app/1031120/?cc=US&l=english | Newest ten posts only |
 | Achievements | https://steamcommunity.com/achievements/1031120 | 25 achievements with the share of players who have them |
-| Reviews | https://api.steampowered.com/IUserReviewsService/GetAppReviews/v1/ (Valve's documented interface) | All 2,524 reviews: 1,663 good, 861 bad; 2,211 with usable text, all read; 309 with only a word, a number or a sign; 4 not delivered |
+| Reviews | https://api.steampowered.com/IUserReviewsService/GetAppReviews/v1/ (Valve's documented interface) | All 2,524 reviews: 1,663 good, 861 bad; 2,211 with usable text, all read; 309 with only a word, a number or a sign, read too, but not counted in the figures; 4 not delivered |
 | Mood by month | Shop page, review graph | Share of good reviews for each month |
 | Forum, list of threads | https://steamcommunity.com/app/1031120/discussions/ | Titles of the pinned threads; of what stands in them only the thread below is used |
 | Forum thread "Suggestions & ideas" (pinned, 97 comments; pages 1 and 2 read, 30 comments) | https://steamcommunity.com/app/1031120/discussions/0/1754654746115014626/ | The studio's answers: people and a story mode will come, repairs are being thought about (22 June 2020, translated from Polish); further answers of 2021 and 2022 |
@@ -131,8 +132,12 @@ The shared budget for web searches was used up at 01:09 on the day of research. 
 | Subject | Source A | Source B | Used here |
 |---|---|---|---|
 | Price of the courier | Guide G3 (June 2022): 10 percent | Patch note of 2022-05-13: 5 percent | Both are right: 5 percent plus 5 percent tip |
-| Orders a day with the truck (there is one truck perk) | Guide G3 (June 2022, before patch 1.3.4): three | Guide G1 (July 2022, version 1.3.4): up to six | Six; the patch notes do not say that the number changed |
+| Orders a day with the truck (there is one truck perk) | Guide G3 (June 2022, before patch 1.3.4): three | Guide G1 (July 2022, version 1.3.4): up to six | Six. At release it was three (N32, N37, P61, P65, P70, all May 2022); N52 (17 May 2022, translated) says that an update allows six but the game still stopped at three. The patch notes do not name the change |
 | Upgraded ingredient rack | Guide G3: also orders low items by itself | Guide G1: holds more, nothing else | Holds more; the self-ordering is given with G3's name |
-| A failed courier trip | N646: late, with less pay | P519: the order does not arrive | Both given; not settled |
+| What bad work costs | GameGrin (2022-05-13), Indie Game Reviewer (2022), Gamereactor (2023-11-25): bad or very late goods hurt the reputation; Gamereactor even had to close | Multiplayer.it (2022-05-02), P217, P333, P497: bad work only pays less, clients take burnt goods | B for the money, because three players who came far agree; that the client's track then does not move is a guess (Cat with Monocle, 2024-05-17: the relation will not increase). P401 is not counted: it repeats sentences of the two magazines |
+| Road blocks | N152, N535, P41, P1376: long detours; N463, N698: a client closed in completely | P55, P96, P384, P504, P1059, N32: mostly one can drive past or round them | B as the rule, A as the exception |
+| The last update of the PC version | N42, N708: July 2022 | N350: 2023; P1149: November 2023 | The last patch with notes is of 28 June 2022; a later one is likely, its content unknown |
+| Are the spice lists still right? | P1123 (July 2025) supposes that an update changed them | Comment of 1 Feb 2024 under guide G2: the list helped | The lists of 2022, with this doubt named |
+| A failed courier trip | N646 and Cat with Monocle (2024-05-17): late, with less pay | P519: the order does not arrive | Late is likelier (two against one); both given |
 | Copies sold | SteamSpy: 100,000 to 200,000 owners | Raijin: about 51,500 sold | Both, marked as estimates; owners include free and bundled copies |
 | Look speed can be changed | PCGamingWiki: yes | N161, N168: no | Both; the setting may have come later (guess) |

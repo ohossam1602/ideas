@@ -284,3 +284,12 @@ New facts:
 - Done: second teammate's list mended (059 = second bakery and renamed, dummies proven, floor, rows 017/040/058/073/057); 5 pictures added (096-100), 082 swapped for 1600 px copy (c154); new facts into 00-05, 07, 09-12 (recipes, late boards, ending window, -63 % late cut, districts, loading tips, start money); quotes test clean (Pluck tip is on picture 073).
 - check 013: complete, 100 pictures. Next: advisor, mend, final report.
 - After the advisor's answer: all 100 picture rows compared with their pictures (rows 023, 041, 042, 047, 059, 080, 083, 088 and some "learned" lines corrected); door claim in 01 narrowed to guide G3; prices in 10 set to US prices; loading-tip source added to 12; three web searches (loan, recipes) found nothing new.
+
+## Second repair (2026-12-26)
+- All 2,520 reviews read in full and marked by point (codes: tmp/r2/codes-neg.tsv, codes-pos.tsv; rules: tmp/r2/scheme.md; figures and review numbers: counts.md). The old "by hand" and "word search" figures are gone from the manual; use counts.md from now on. To count again: `python3 -I build.py`, `python3 -I write_counts.py` in tmp/r2 (they need all.json there).
+- The 309 reviews without a number are called M1 to M309 in counts.md only.
+- New points 09-18 (slow), 09-19 (too easy, one order a day), 09-20 (unfinished), 08-16 to 08-19. Old numbers unchanged, ranked tables at the top of 08 and 09.
+- The studio's answers (524) and the patch notes were laid beside every complaint. The answers carry no date; the date given is that of the review. The one under P43 (May 2022) was written after support had ended.
+- Weak witnesses: P1190 copies P60 and N304; P401 repeats sentences of GameGrin and Indie Game Reviewer; P544, P778, P1277 share a text; P704 (by its own word), P72, P712, P1197, P1395 read like machine text.
+- Date and hours of a review belong to its first text; P26, P33, P54, P87, P146 were changed later.
+- Still open, only online or in the game: see "Needs a page" in checks/013-2.md.

@@ -10,7 +10,7 @@ How to read this manual: every number has its source right behind it. "(N473)" m
 | Year | 2022 on PC, 2023 and 2024 on consoles |
 | Developer | Live Motion Games, Warsaw and Katowice, Poland. The studio also made Train Station Renovation and Builder Simulator and helped with Car Trader Simulator (studio's website, read 2026-12-25) |
 | Publishers | Ultimate Games S.A., Gaming Factory, PlayWay S.A. (Steam, 2026-12-25) |
-| Team size | Exact number not found (looked in store page, 155 Steam posts, press texts, reviews). The publisher wrote in August 2022 that the game was made by "just a few people whose contract ended" (publisher's reply to N98). The whole company names over 80 people for all its games together (studio's website, page without a date, read 2026-12-25) |
+| Team size | Exact number not found (looked in store page, 155 Steam posts, press texts, reviews). The publisher wrote that the game was made by "just a few people whose contract ended" (answer to N98, review of August 2022). The whole company names over 80 people for all its games together (studio's website, page without a date, read 2026-12-25) |
 | Cost | Not told for this game. The studio says that its games in general cost 0.5 to 2.5 million Polish zloty each and take one to two years, and that it may use the test centre of its main shareholder PlayWay (studio's website, read 2026-12-25) |
 | Advice from a baker | A baker with 10 years of experience advised the team (studio head Michał Kaczmarek in Bakery and Snacks, 2019-07-30) |
 | Engine | Unreal Engine 4 (PCGamingWiki, 2026-12-25; also named in the error text quoted in the Steam post of 2022-07-04) |
@@ -32,7 +32,7 @@ How to read this manual: every number has its source right behind it. "(N473)" m
 - Main game 6 hours, everything 10.5 hours (HowLongToBeat figures shown by DekuDeals, 2026-12-25).
 - Players who write that they finished everything name 7 to 18 hours (for example N308 and P1314 with 7, P312 with 9, P504 with about 10, N672 with 12.5, N646 with 15 to 18).
 - Average play time of all owners 5 hours 6 minutes, middle value 4 hours 15 minutes (SteamSpy, read 2026-12-25; the page is under data recovery and marks its owner data as out of date, so this may be old too: guess).
-- 59 percent finished the tutorial, 35 percent reached level 10, about 20 percent level 20 of 30 (Steam achievement figures, 2026-12-25).
+- 59 percent finished the tutorial (it can be skipped; 64 percent reached level 2), 35 percent reached level 10, about 20 percent level 20 of 30 (Steam achievement figures, 2026-12-25).
 
 ## Sales and players
 
@@ -63,7 +63,7 @@ The two estimates do not agree. Certain is only that a small game kept selling f
 | Cat with Monocle (PlayStation) | 3.25 of 5 | 2024-05-17 |
 | Gamecell (Xbox) | 7 of 10 | 2024-06-06 |
 
-The mood on Steam moved with the studio's work: 67 percent good in May 2022, 90 percent in July 2022 after the big patch, 42 percent in September 2022 after the publisher said that support had ended, 48 percent in July 2023, about 82 percent in spring 2025 and 44 percent in March 2026 (counted from the collected Steam history).
+The share of good Steam reviews by month. The first three figures fit the studio's work; the later months hold only 14 to 50 reviews each and have no known cause: 67 percent good in May 2022, 90 percent in July 2022 after the big patch, 42 percent in September 2022 after the publisher said that support had ended, 48 percent in July 2023, about 82 percent in April and May 2025 (41 of 50; March had 58) and 44 percent in March 2026 (counted from the collected Steam history).
 
 ## The game in five sentences
 
@@ -95,8 +95,8 @@ You run a small bakery alone and work in the night, seen through your own eyes. 
 | 3 May 2022 | Release on Steam with 15 percent off |
 | 4 May 2022 | The publisher Gaming Factory says sorry "for not listening to your feedback before the premiere" (Steam post) |
 | 13 May 2022 | Patch 1.2.8: own driving switched off, courier from the start, more start money |
-| 28 Jun 2022 | Patch 1.3.4: driving back with a view from above, delivery time doubled, start money down from 5,000 to 1,000, faster and more stable. The last patch that changed the game |
-| Aug 2022 | The publisher tells players that the studio has ended its work on the game (quoted in N114) |
+| 28 Jun 2022 | Patch 1.3.4: driving back with a view from above, delivery time doubled, start money down from 5,000 to 1,000, faster and more stable. The last patch with published notes; two players speak of a later update in 2023 (N350; P1149 names November 2023, the month of the Xbox version) |
+| Aug 2022 | The publisher tells players that the studio has ended its work on the game (quoted in N114). Its answers to later reviews still promise new content (to N116, 29 Sep 2022) and repairs (to N319 and P698, May 2024); no patch notes followed |
 | Nov 2023 to Apr 2024 | Xbox, PlayStation and Switch versions |
 
 Promised or announced and never made:

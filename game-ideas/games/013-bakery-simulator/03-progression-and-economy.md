@@ -77,7 +77,7 @@ The industrial oven costs more than all other machines together, and the styles 
 | 99 Surprise or Cheat Day Doughnuts | 1,392 | 903 | late | player's picture |
 | 99 Coconut Doughnuts or Wise Muffins | 1,454 | 943 | late | player's picture |
 
-- Pay for each piece on that board goes from 13 for a muffin to 87 for a corn bread (own sum). On the late boards it goes from about 13 for a triangle bun or cocoa cup to 84 for a baguette (own sum). The amount of hand work differs much more than the pay, so a clever player takes the small bread orders before he has machines, and the 99-piece orders after.
+- Pay for each piece on that board goes from 13 for a muffin to 87 for a corn bread (own sum). On the late boards it goes from about 13 for a triangle bun or cocoa cup to 84 for a baguette (own sum). The amount of hand work differs much more than the pay, so it is clever to take the small bread orders before you have machines, and the 99-piece orders after.
 - By one player's estimate a good spice pays about one and a half times as much (P1183).
 - Ginger House's perk adds 20 percent to all pay.
 - Lateness and low quality cut the pay: one picture shows 63 percent off at 5 minutes 26 seconds late (`082-late-delivery-and-crashed-car.jpg`). Even bad work brings back the ingredients (Multiplayer.it, 2022-05-02).
@@ -86,7 +86,7 @@ The industrial oven costs more than all other machines together, and the styles 
 
 - **Ingredients.** Cheap for each order, dear in bulk. "Order all" once would have cost 1,500 where 500 was enough (guide G3). Bigger racks make "fill up" more expensive, which surprised players (P1243).
 - **Moving house.** Guide G3 says the stock is filled up for free when you move, so run low before you move. N109 lost about half of the stock on the way to the third bakery. The two reports do not agree; the second may be a fault.
-- **Courier.** 5 percent, double with a tip that brings the risk from 35 percent to zero. What a failed trip costs is told differently: a late delivery with less pay (N646) or no delivery at all (P519, translated); no guide or patch note says which.
+- **Courier.** 5 percent, double with a tip that brings the risk from 35 percent to zero. What a failed trip costs is told differently: a late delivery with less pay (N646; Cat with Monocle (2024-05-17)) or no delivery at all (P519, translated); no guide or patch note says which.
 - **Asking a client for more time.** A perk of 5 Min Bakery, once a day and only before you are late, at a money penalty (tooltip in `050-book-after-first-day.jpg`; ZdobywcyGier.eu, 2024-04-02).
 - **Instant delivery of ingredients.** Extra price until the client perks make it free.
 
@@ -106,8 +106,8 @@ The hour and level ranges in this table are a guess from single reports: level 1
 
 Day 22 with level 20 and reputation 39 is one measured point (store picture of the progress book). A finished book shows level 30, reputation 54 and all six clients with nine full steps (`100-finished-progress-book.jpg`).
 
-**Too slow?** Rarely. Only the wait for more than one order a day is named: the truck needs three orders for Grandma's (P65, P281).
-**Too fast?** Often: "the experience gain and money gain is slightly too fast ... the automation upgrades should cost a lot more" (P248). One player had 100,000 and nothing to buy (P366).
+**Too slow?** For 15 bad and 14 good reviews: nearly always the wait for more than one order a day, because the truck needs three good orders for Grandma's (P65, P281); see 09-19. P1415 waits for improvements with money in hand.
+**Too fast?** For 3 bad and 18 good reviews, money or levels come too fast or nothing is left to buy: "the experience gain and money gain is slightly too fast ... the automation upgrades should cost a lot more" (P248). One player had 100,000 and nothing to buy (P366).
 
 ## Grind
 
@@ -125,7 +125,7 @@ The grind is not in waiting for money but in the hands: 32 buns mean 32 cuts and
 
 ## Loans
 
-There is a loan on the finance page. It must be paid back with interest; Multiplayer.it (2022-05-02) calls the rate a shark's rate, and says you never need it, because a quarter of an hour more play earns the same. Some players never saw the page (P1029). Others were caught: money gone, loan open, no second loan (N16, N480, P56). Amount and rate were not found (looked in guides, reviews, news).
+There is a loan on the finance page. It must be paid back with interest; Multiplayer.it (2022-05-02) calls the rate a shark's rate, and says you never need it, because a quarter of an hour more play earns the same. Some players never saw the page (P1029). Others were caught: money gone, loan open, no second loan (N16, N480, P56). Gamecell (2024-06-06) advises to pay it back as soon as possible. Amount and rate were not found (looked in guides, reviews, news).
 
 **Not for ours:** a loan with interest. Clean replacements:
 
@@ -136,9 +136,9 @@ There is a loan on the finance page. It must be paid back with interest; Multipl
 ## Business model of the product
 
 - Sold once, 15.99 USD on PC, 16.99 USD on consoles (Steam and DekuDeals, 2026-12-25). No add-ons, no advertising in play, no in-game shop with real money, no random boxes. That is clean and fits our rules.
-- Deep sales carry the game: 25 percent off in June 2022, 70 percent in June 2023, 90 percent in November 2023, 95 percent later (Steam posts, DekuDeals 2026-12-25). Many reviews say it is good at 1 or 2 dollars and too thin at full price (about 235 of 1,425 good reviews name the sale price; own count).
+- Deep sales carry the game: 25 percent off in June 2022, 70 percent in June 2023, 90 percent in November 2023, 95 percent later (Steam posts, DekuDeals 2026-12-25). 163 of 1,425 good reviews say that it was worth the sale price, and 92 good and 96 bad ones that it is not worth the full one (08-12, 09-16).
 - About 19 bundles with other job games (DekuDeals). One is built around alcohol: **not for ours**; a bundle with a farm, a flower shop or a mill game does the same work.
-- The Steam news page was used after August 2022 nearly only for advertising other games of the publisher. Players noticed and wrote it in bad reviews (own count: about 85 of 786 bad reviews speak of a deserted game).
+- The Steam news page was used after August 2022 nearly only for advertising other games of the publisher. Players noticed: 122 of 786 bad reviews speak of a deserted game (09-5).
 
 ## What a new game can take from this
 

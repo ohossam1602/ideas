@@ -9,7 +9,7 @@ All numbers in this file are proposals for our own game (guess), not facts about
 | Idea | Why it works | Point |
 |---|---|---|
 | The whole chain by hand, order to crate in two to seven minutes | Small, complete piece of honest work | 08-1 |
-| No punishment, no hunger, no game over | One in six friendly reviews uses a word for calm | 08-2 |
+| Hardly any punishment, no hunger, no game over | One in six friendly reviews calls it calm, more than praise anything else | 08-2, 08-9 |
 | From one hand bowl to a small factory | The next machine arrives when you begin to wish for it | 08-3 |
 | Oven with a window; dough turns to bread within seconds | The one picture everybody remembers | 08-4 |
 | Families of recipes: same movement, other taste | Many recipes from little work | 08-5 |
@@ -38,7 +38,7 @@ All numbers in this file are proposals for our own game (guess), not facts about
 
 ### 1. Bread never flies
 
-Answers 09-1. Goods move from place to place: bowl, table, tray, oven, basket. A piece in the hand hangs under the pointer, a pale shape shows where it will land, and a wrong drop slides back into the hand. Only the look is soft (dough sags, buns touch each other and grow together), the logic is a list. A full tray is one single object, so 99 buns cost no more than nine. **Test:** a robot player bakes the largest order on each machine a thousand times before each release.
+Answers 09-1, 09-18. Goods move from place to place: bowl, table, tray, oven, basket. A piece in the hand hangs under the pointer, a pale shape shows where it will land, and a wrong drop slides back into the hand. Only the look is soft (dough sags, buns touch each other and grow together), the logic is a list. A full tray is one single object, so 99 buns cost the computer no more than nine, and a full trolley no more than an empty one. **Test:** a robot player bakes the largest order on each machine a thousand times before each release.
 
 ### 2. Nothing you made can be lost
 
@@ -77,7 +77,7 @@ Answers 09-11, 08-1. The shutter opens at six. For two or three minutes of play 
 
 ### 8. Orders with a character
 
-Answers 09-9, 08-6, 08-8. Each morning five wishes hang on the board, never more than your oven can hold. Each shows what it brings, and the rates differ:
+Answers 09-9, 09-19, 08-6, 08-8. Each morning five wishes hang on the board, never more than your oven can hold. From the second day you may take two, and a small sign on each shows how hard it is, so calm and busy players choose their own day. Each shows what it brings, and the rates differ:
 
 | Kind of order | Gives above all | Example |
 |---|---|---|
@@ -162,7 +162,7 @@ Answers 08-13. Each step has its own rhythm: scoop, thud, slap, roll. The oven t
 
 ### 23. One perfect bun first
 
-Answers 09-1, 09-5, 09-16. Order of work for the team: one bun, one oven, one guest, until testers do it five times without being asked. Then the second bread. Half a year of repairs is part of the budget. A public page lists known faults with their state. The first hour is free, the price is fair from the first day, and there are no paid random packs.
+Answers 09-1, 09-5, 09-16, 09-20. Order of work for the team: one bun, one oven, one guest, until testers do it five times without being asked. Then the second bread. Half a year of repairs is part of the budget. A public page lists known faults with their state. The first hour is free, the price is fair from the first day, and there are no paid random packs.
 
 ## On phones
 

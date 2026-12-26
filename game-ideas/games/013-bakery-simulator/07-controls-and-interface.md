@@ -16,7 +16,7 @@ Sources: pictures in `images/`, Steam posts, guide G3, PCGamingWiki, press revie
 | Space | "Now!" in the cutting puzzle (`018-cutting-dough-in-the-green.jpg`) | Brake (`079-city-from-above.jpg`) |
 | U | Upgrade the aimed object | |
 | F | Change the pinned recipe | |
-| T or 3 (versions differ) | Hide the recipe slip | |
+| T | Hide the recipe slip (`008-first-buns-into-crate.jpg`, `014-bowl-with-all-ingredients-right.jpg`) | |
 | G | Show the hidden second slip with the joke text | |
 | H | Bakerypedia; while aiming at a machine it opens the page of this machine (Steam diary no. 96) | |
 | R | Confirm a text box or a window | Close the result card (hold) |
@@ -25,7 +25,7 @@ Sources: pictures in `images/`, Steam posts, guide G3, PCGamingWiki, press revie
 | 1 to 7 | Toolbar, see below | 6 car back, 7 check, 8 cancel delivery |
 | Esc | Leave a puzzle; game menu; skips the tutorial | |
 
-Keys can be changed, but for some players the game puts them back to the old ones (N713, N716). On a French keyboard the letters shown are wrong (N601).
+Keys can be changed, but one player finds them put back to the old ones (N716) and one cannot change them at all (N713). The French AZERTY keyboard is not recognised (N601).
 
 ## Controls with a gamepad
 
@@ -43,7 +43,7 @@ Keys can be changed, but for some players the game puts them back to the old one
 
 Taken from console pictures (Cat with Monocle, Gamecell, ZdobywcyGier.eu, TheXboxHub); a complete list was not found.
 
-- **PC with a pad:** the pad only imitates mouse and keyboard, and machines cannot be bought or upgraded with it (PCGamingWiki). Players ask for real support, "you want to curl up in bed and play" (P802; also P401, P1237).
+- **PC with a pad:** the pad only imitates mouse and keyboard, and machines cannot be bought or upgraded with it (PCGamingWiki). Players ask for real support, "you want to curl up in bed and play" (P802; also P401, P1237). The publisher answered that it was not planned for the moment, perhaps later (to P82, review of 6 May 2022, translated).
 - **Consoles:** the game was made for the mouse and stays "fiddly" with sticks (Gamecell). Placing trays and pieces needs exact aim: "precision-based to the point of absurdity" (Gamereactor, 2023-11-25).
 - **Steam Deck:** works with a player-made layout (P616); the driving part failed for N160 in January 2023.
 - **Switch:** handheld, table and TV mode (Nintendo UK). No separate touch control is mentioned.
@@ -64,25 +64,25 @@ Taken from console pictures (Cat with Monocle, Gamecell, ZdobywcyGier.eu, TheXbo
 
 **Toolbar:** H help book, 1 orders, 2 progress book, 3 finances, 4 customise and upgrade, 5 resources (buy ingredients), 6 put all things back in place, 7 repair check. Meaning of 2 to 5 is concluded from the drawings and the order of the menus (guess); 6 and 7 are confirmed by players (P603, P1177).
 
-**In the city:** clock, minimap with road-block signs, name of district and street, double speedometer (km and miles), four buttons at the right edge (`074-red-van-at-night-crossing.jpg`). The minimap gets blurred after some seconds for many players, a fault (P424, N232; `080-dark-city-with-blurred-minimap.jpg`).
+**In the city:** clock, minimap with road-block signs, name of district and street, double speedometer (km and miles), four buttons at the right edge (`074-red-van-at-night-crossing.jpg`). The minimap gets blurred after some seconds for some players, a fault (P424, N232; `080-dark-city-with-blurred-minimap.jpg`).
 
 ## Menus
 
 | Menu | What it holds | Good | Clumsy |
 |---|---|---|---|
 | Main menu | Players (profiles), create new, options, credits, quit | A real corner of a store room as background | "Continue" can be grey when there are two or more profiles; you must click the profile first (Steam post, 2022-07-04) |
-| Order window | Client, product, number, pay, experience, map | All facts for a decision on one page | Not clear that several can be chosen; found late by many (P490, P873) |
+| Order window | Client, product, number, pay, experience, map | All facts for a decision on one page | Not clear that several can be chosen; some find it out late (P490, P873) |
 | Resources ("Baking Market") | Three groups; normal or instant delivery; "order all" | Shows what an open order needs (guess from guide texts) | Instant delivery is a small extra tick; numbers overlap the text (P319); on PlayStation eggs could not be selected (Cat with Monocle) |
 | Recipe book | Six coloured bookmarks, page per recipe with the right spice once found, free number, "track recipe" | Looks and works like a real notebook | A wrong pinned recipe cannot be removed (N122); hint for unknown spice is not marked |
 | Progress book | Levels, titles, rewards, client tracks | Next rewards visible | Needs scrolling in a tiny list |
 | Bakerypedia | Help pages in three groups | One key opens the right page | Short and partly wrong; describes things that are not in the game (N468); players still search for videos (P877) |
-| Finance | Income, costs, loan | | Many never open it; P1029 found the loan by chance |
+| Finance | Income, costs, loan | | Easy to overlook; P1029 found the loan by chance |
 | Customise mode | Walk through the room, chosen parts have a white outline; leave with TAB | Change is seen at once in the room (`066-style-fancy.jpg`) | After a change the old part had to be bought or unlocked again (N232) |
 | Door window | Stay, courier, drive; tick the orders | | Nothing is ticked at first, so the button does nothing; the most common "bug" that is none (guide G3) |
 
 ## How it teaches
 
-The first day is a guided tutorial with text boxes, arrows and frames (minute by minute in 01-gameplay.md). It teaches well what it teaches: P251 finds that it "explains everything perfectly". After it, nothing: silo, liquid arm, press, divider, rounder, doughnut paddles, trolley bowl and spices come without a lesson. About 80 of 1,425 good reviews and at least 30 of 786 bad ones say that they did not understand a machine (own count, rounded).
+The first day is a guided tutorial with text boxes, arrows and frames (minute by minute in 01-gameplay.md). It teaches well what it teaches: P251 finds that it "explains everything perfectly". After it, nothing: silo, liquid arm, press, divider, rounder, doughnut paddles, trolley bowl and spices come without a lesson. 122 of 1,425 good reviews and 64 of 786 bad ones say that machines, steps or scores are not explained (09-8).
 
 Typical open questions, collected from reviews:
 
@@ -100,7 +100,7 @@ Typical open questions, collected from reviews:
 
 ## Saving
 
-- Automatic only, after steps of the work and when you go back to the main menu (P511, P640). There is no save button and no second save place per profile (N155, P607).
+- Automatic only, after steps of the work and when you go back to the main menu (P511, P640). There is no save button and no second save place per profile (P607 wishes for save slots). On Xbox the menu line "Create New" for another profile was greyed out (Gamecell, 2024-06-06).
 - No cloud save on Steam (N155, N447, N637, N668), but on Xbox and Switch (store pages). Who changes the computer starts again.
 - Leaving in the middle of a day often brings faults: goods lie on the floor, crates lose pieces, orders cannot be ended (N213, N463).
 - After each big patch the studio asked players to delete their progress (Steam posts, 2022-05-13 and 2022-06-28).
@@ -110,7 +110,7 @@ Typical open questions, collected from reviews:
 
 | Point | State |
 |---|---|
-| Motion blur | On, no switch in the menu. A player's guide shows how to change a file. "players shouldn't be doing that just to be able to play the game without feeling nauseous" (P722, 32 helpful votes) |
+| Motion blur | On, no switch in the menu. A player's guide shows how to change a file; the publisher linked it on 4 July 2022 with the warning that it is "not a supported solution". "players shouldn't be doing that just to be able to play the game without feeling nauseous" (P722, 32 helpful votes) |
 | Field of view | Fixed and narrow; no slider (N176, P251, N378) |
 | Head movement while walking | Cannot be switched off (P584, P1102) |
 | Look speed | Slider exists, but the lowest step is still too fast for some (PCGamingWiki, N347, N503, N531) |
@@ -120,7 +120,7 @@ Typical open questions, collected from reviews:
 | Picture | FXAA, TAA, MSAA, V-Sync, limit of pictures per second (PCGamingWiki). Only odd sizes on very wide screens (P1158) |
 | Languages | 12 menus: English, Chinese, Japanese, Korean, German, French, Italian, Spanish, Portuguese, Polish, Russian, Turkish. Machine-like translation in many of them (see 09-12). In the language list Chinese, Japanese and Korean are shown as empty lines (P784) |
 | Clock | Cannot be switched off |
-| Pause | Not named in any source |
+| Pause | Not explained in any source; N232 speaks of pausing to look at the city map |
 
 ## What works well
 
