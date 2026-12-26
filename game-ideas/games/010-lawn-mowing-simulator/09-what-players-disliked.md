@@ -291,7 +291,7 @@ Owners of real mowers add that it is wrong: nothing by that maker "is going to b
 | Counter stuck below the target; litter job that will not end | Until Dec 2026 | Open |
 | Mower drives by itself forward | 2025 | Open |
 | Falling through the map in Mill View Park, and the save keeps it | 2026 | Open |
-| Steering wheels work badly or not at all, among them the Logitech G29, G920 and G923 | Since Sept 2025 | Open |
+| Steering wheels work badly or not at all, among them the Logitech G29, G920 and G923 | Since launch; many more reports since Sept 2025 | Open |
 | Upgrade button dead in Traditional Chinese | Dec 2021 | Unknown |
 
 ## Updates that made it worse
