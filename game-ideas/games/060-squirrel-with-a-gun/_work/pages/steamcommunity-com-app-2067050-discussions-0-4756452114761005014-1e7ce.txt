@@ -1,0 +1,289 @@
+ADDRESS: https://steamcommunity.com/app/2067050/discussions/0/4756452114761005014/
+READ ON: 2026-12-25
+
+# Pinned bug report thread :: Squirrel with a Gun General Discussions
+
+Store Page
+
+Squirrel with a Gun
+
+All Discussions Screenshots Artwork Broadcasts Videos News Guides Reviews
+
+### Squirrel with a Gun
+
+Store Page
+
+View Stats:
+
+Global Achievements
+
+Squirrel with a Gun > General Discussions > Topic Details
+
+antocularis
+
+View Profile View Posts
+
+3 Sep, 2024 @ 11:49am
+
+Report this post
+
+Pinned bug report thread
+
+Hey Devs. Probably be wise to start a pinned bug report/feedback thread in here because hoo boy you gots bugs....
+
+< >
+
+Showing 1-14 of 14 comments
+
+Dee_Just_Dee
+
+View Profile View Posts
+
+3 Sep, 2024 @ 9:58pm
+
+Report this post
+
+I'm on board with this. I'm one of the players who's encountered relatively few softlocks/crashes (3 in 15+ hours of gameplay), but I've still had them, and so if I've had them, I bet other people have.
+
+For me:
+- Encountered a geometry bug when trying to hop into the tube from waterway back to the main overworld while holding a rocket launcher. Got stuck under the entrance to the tube. Discarding the rocket launcher didn't resolve it. Had to reload last checkpoint.
+- In the ascent of Mother's tower, all game audio went silent. Had to tab out and watch a couple of seconds of a YouTube video to get game audio back.
+- On my first attempt at beating Mother, when the phase prompt got to "take out as many agents as you can", the game froze. All visuals were completely frozen, couldn't escape to the menu, but the background music was still playing. Had to hard-close the game from Windows' Task Manager. Also, oddly enough, this reset my Close Shave achievement tracker from ~5-7 to 0.
+
+Last edited by Dee_Just_Dee; 3 Sep, 2024 @ 10:03pm
+
+#1
+
+Fanfreak
+
+View Profile View Posts
+
+4 Sep, 2024 @ 8:04am
+
+Report this post
+
+Originally posted by Dee_Just_Dee:
+I'm on board with this. I'm one of the players who's encountered relatively few softlocks/crashes (3 in 15+ hours of gameplay), but I've still had them, and so if I've had them, I bet other people have.
+
+For me:
+- Encountered a geometry bug when trying to hop into the tube from waterway back to the main overworld while holding a rocket launcher. Got stuck under the entrance to the tube. Discarding the rocket launcher didn't resolve it. Had to reload last checkpoint.
+- In the ascent of Mother's tower, all game audio went silent. Had to tab out and watch a couple of seconds of a YouTube video to get game audio back.
+- On my first attempt at beating Mother, when the phase prompt got to "take out as many agents as you can", the game froze. All visuals were completely frozen, couldn't escape to the menu, but the background music was still playing. Had to hard-close the game from Windows' Task Manager. Also, oddly enough, this reset my Close Shave achievement tracker from ~5-7 to 0.
+
+I have problem 3. , the Game always crashes at moms fight, sometimes in phase 1 but most time in phase 2. sadly cant progress. Just a message with "A fatal error occured" and game freez with music playing :( anyone knows a fix?
+
+#2
+
+Dysfunction
+
+View Profile View Posts
+
+4 Sep, 2024 @ 8:46am
+
+Report this post
+
+Originally posted by Fanfreak:
+
+Originally posted by Dee_Just_Dee:
+I'm on board with this. I'm one of the players who's encountered relatively few softlocks/crashes (3 in 15+ hours of gameplay), but I've still had them, and so if I've had them, I bet other people have.
+
+For me:
+- Encountered a geometry bug when trying to hop into the tube from waterway back to the main overworld while holding a rocket launcher. Got stuck under the entrance to the tube. Discarding the rocket launcher didn't resolve it. Had to reload last checkpoint.
+- In the ascent of Mother's tower, all game audio went silent. Had to tab out and watch a couple of seconds of a YouTube video to get game audio back.
+- On my first attempt at beating Mother, when the phase prompt got to "take out as many agents as you can", the game froze. All visuals were completely frozen, couldn't escape to the menu, but the background music was still playing. Had to hard-close the game from Windows' Task Manager. Also, oddly enough, this reset my Close Shave achievement tracker from ~5-7 to 0.
+
+I have problem 3. , the Game always crashes at moms fight, sometimes in phase 1 but most time in phase 2. sadly cant progress. Just a message with "A fatal error occured" and game freez with music playing :( anyone knows a fix?
+
+I'm getting a fatal error every time I defeat Father. Three out of three times. It seems to hang when trying to load a cutscene.
+
+#3
+
+PianoMan2112
+
+View Profile View Posts
+
+6 Sep, 2024 @ 3:05pm
+
+Report this post
+
+Mine's minor: While testing graphics options, I lowered resolution to LOW, now I can't go any higher than MED in the screen, and even then, when I ssave, I go back in and it's back at LOW. I tried searching files and registry, and can't see where this is able to be edited. (It's not GameUserSetting.ini; that's just a log of what the settings are; changing it, or deleting it, does not actually change the settings in-game.
+
+#4
+
+Metal Man
+
+View Profile View Posts
+
+6 Sep, 2024 @ 3:07pm
+
+Report this post
+
+Encountered a game crashing bug when redoing the Father Tank fight.
+
+Steps to reproduce.
+
+1) Play the game on Steam Deck
+2) Expose Father and take his health down to 15-20% using bombs
+3) Make sure you have full health and get hit by his electric attack, which should drop your health to around 10%
+4) Jump back on the tank, toss another bomb at Father and get killed in the blast at the same time as him.
+
+If done correctly the game will freeze at the "Aw, Nuts..." screen and crash to desktop after a minute or two. You will still be able to bring up the Steam Deck home menu while the game is frozen.
+
+#5
+
+JimmyD
+
+View Profile View Posts
+
+6 Sep, 2024 @ 4:03pm
+
+Report this post
+
+Originally posted by PianoMan2112:
+Mine's minor: While testing graphics options, I lowered resolution to LOW, now I can't go any higher than MED in the screen, and even then, when I ssave, I go back in and it's back at LOW. I tried searching files and registry, and can't see where this is able to be edited. (It's not GameUserSetting.ini; that's just a log of what the settings are; changing it, or deleting it, does not actually change the settings in-game.
+
+Hey me too! Things I haven't tried yet are finding the settings file (if any) and deleting it, and/or reinstalling 🤷‍♂️
+
+#6
+
+Little Bunny Foo Foo
+
+View Profile View Posts
+
+28 Oct, 2024 @ 10:10pm
+
+Report this post
+
+Crashing after Tank Father fight, as soon as the loading screen comes up. Given the lack of quick save I can not progress.
+
+I have started a new game etc etc still crashes every time at the cutscene end.
+
+The game reloads on death, to the "start" of the fight. Autosave at this point may help.
+
+Last edited by Little Bunny Foo Foo; 30 Oct, 2024 @ 8:58am
+
+#7
+
+A12SwanSauce
+
+View Profile View Posts
+
+30 Aug, 2025 @ 8:54pm
+
+Report this post
+
+I have an audio bug that started after I had a random game crash. Now every time I boot the game up, the music and sound effects do not play. I can turn the music back on in the game menu, but if I try to turn the sound effects back on, it immediately mutes everything as soon as I leave the menu.
+
+#8
+
+GuineaPigJones
+
+View Profile View Posts
+
+1
+
+10 Sep, 2025 @ 2:41pm
+
+Report this post
+
+Some steam deck bugs:
+1) When adjusting the max fps, the game screen compresses into a square until you pass through a loading screen.
+2) In relativity bunker, the agent bodies phase through the metal sheets making the fifth golden acorn impossible to obtain.
+
+#9
+
+DaniSaintDani
+
+View Profile View Posts
+
+13 Mar @ 5:55pm
+
+Report this post
+
+Squirrel has no health and is unable to die or regain health. Also can't interact with anything that requires Y/∆ such as weapon spawners or the car. Squirrel appears to be invisible to all enemies and can no long climb. All this started after a few tries at the Father boss fight. Restarts/reloads did not help.
+
+#10
+
+Psych Ward
+
+View Profile View Posts
+
+9 May @ 9:56pm
+
+Report this post
+
+Originally posted by DaniSaintDani:
+Squirrel has no health and is unable to die or regain health. Also can't interact with anything that requires Y/∆ such as weapon spawners or the car. Squirrel appears to be invisible to all enemies and can no long climb. All this started after a few tries at the Father boss fight. Restarts/reloads did not help.
+Same here.
+
+#11
+
+Joker Kirby
+
+View Profile View Posts
+
+21 Sep @ 5:39pm
+
+Report this post
+
+For me, the battle music sometimes restarts. It happened a few times in normal battle. It happened a few times during one of the times I fought Father, and right now, it's happening while fighting Ratatoskr everytime I damage his shield
+
+#12
+
+TheSpillmonkey
+
+View Profile View Posts
+
+21 Oct @ 11:05pm
+
+Report this post
+
+I also have the no-health invinsible but unable-to-interact glitch. I can no longer proceed in the game....
+
+#13
+
+antocularis
+
+View Profile View Posts
+
+13 Dec @ 8:02pm
+
+Report this post
+
+Well, it sure seems like they never bothered to set up a proper bug report thread here in Steam. Basic first step there for responsible devs. Guess they thought people would show up to a Discord or something. Lazy.
+
+Last edited by antocularis; 13 Dec @ 8:04pm
+
+#14
+
+< >
+
+Showing 1-14 of 14 comments
+
+Per page: 1530 50
+
+Squirrel with a Gun > General Discussions > Topic Details
+
+Date Posted: 3 Sep, 2024 @ 11:49am
+
+Posts: 14
+
+Discussions Rules and Guidelines
+
+More discussions
+
+0
+
+driving the car during the fight...
+
+2
+
+Abandonware?
+
+0
+
+An Ammo Crate of Questions
+
+4
+
+Can't activate anything or die

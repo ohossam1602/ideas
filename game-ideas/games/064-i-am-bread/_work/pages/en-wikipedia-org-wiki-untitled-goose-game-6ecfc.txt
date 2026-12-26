@@ -1,0 +1,281 @@
+ADDRESS: https://en.wikipedia.org/wiki/Untitled_Goose_Game
+READ ON: 2026-12-25
+
+# Untitled Goose Game - Wikipedia
+
+From Wikipedia, the free encyclopedia
+
+2019 video game
+
+Not to be confused with Game of the Goose.
+
+2019 video game
+| Untitled Goose Game
+
+| Developer | House House
+| Publisher | Panic Inc.
+| Designers | Stuart Gillespie-Cook; Nico Disseldorp; Michael McMaster; Jacob Strasser
+| Composer | Dan Golding
+| Engine | Unity
+| Platforms | macOS; Nintendo Switch; Windows; PlayStation 4; Xbox One
+| Release | macOS, Switch, Windows; 20 September 2019; PlayStation 4, Xbox One; 17 December 2019
+| Genres | Puzzle, stealth, role-playing
+| Modes | Single-player, multi-player
+
+Untitled Goose Game is a 2019 indie puzzle stealth game developed by House House and published by Panic Inc. Players control a goose who bothers the inhabitants of an English village. Players must use the goose's abilities to manipulate objects and non-player characters to complete objectives. It was released on macOS, Nintendo Switch, and Windows on 20 September 2019, and PlayStation 4 and Xbox One on 17 December 2019.
+
+The idea for Untitled Goose Game originated from a stock photograph of a goose that a House House employee posted in the company's internal communications. Inspired by Super Mario 64 and the Hitman series, House House worked on combining stealth mechanics with a lack of violence to create humorous in-game scenarios. The game's unusual name came from a last-minute decision in preparing the title as an entry for a games festival. The music, curated by composer Dan Golding, uses short clips from six of Claude Debussy's Préludes. It has been described as "reactive music" because the clips are played after certain actions.
+
+Untitled Goose Game received positive reviews, with critics praising its gameplay and humour. The game received the D.I.C.E. Award for Game of the Year and the Game Developers Choice Award for Game of the Year, among other accolades. Dan Golding was nominated for an ARIA award for the music. By the end of 2019, Untitled Goose Game had sold more than a million copies.
+
+## Gameplay
+
+In this gameplay screenshot, the goose (the playable character) honks and chases after one of the villagers.
+
+Set in a quiet English village, the game follows a domestic goose, most similar to an Emden goose, which is controlled by the player and can honk, duck down, run, flap its wings, and grab objects with its beak to bother villagers. The village is split up into multiple areas, each of which has a "to do" list of objectives, such as stealing certain objects or tricking humans into doing specific tasks. When enough of these objectives are completed, the goose is allowed to move on to the next area.
+
+After completing four areas, the goose enters a miniature model of the village. There, the goose steals a golden bell before going back through the previous areas while the villagers try to stop it. The goose deposits the bell into a ditch full of several other bells.
+
+There are several hidden optional objectives, many of which require traversing multiple areas or completing an area within a time limit. Completing all the optional objectives rewards players with a crown for the goose to wear. A co-operative multiplayer option, added in an update, allows a second player to control a second goose, both geese trying to accomplish the goals together.
+
+## Development and release
+
+A domestic goose like the one featured in Untitled Goose Game
+
+Untitled Goose Game was developed by four-person indie studio House House, based in Melbourne, Australia. The game originated from a stock photograph of a goose that an employee posted in the company's internal communications. The team later realised that a game involving a goose protagonist had good potential. House House cited Super Mario 64 as the initial inspiration for the movement, wanting players to control a character who could run around in a 3D environment. Their previous game, Push Me Pull You, had 2D art with flat colours. They used a similar aesthetic in Untitled Goose Game by choosing to use low poly meshes, flat colours, and untextured 3D models.
+
+The game's playable character, the goose, was originally just a stock image, and the idea was that non-player characters (NPCs) would react to it. The developers implemented a system where the NPCs would tidy up after an item was moved. After restricting the field of view of the NPCs, the gameplay became stealth-focused. Instead of remaining hidden as in most stealth games, the goal was to have the mischief-making goose attract the attention of NPCs and not get caught. House House created a structure using missions with specific targets, similar to the mission structure in the Hitman series. House House member Jake Strasser stated "It has a set-up and a punchline. By removing the violence from it, we just let the situations exist as a joke." The team opted for an English village as the setting, as its "properness" was seen as "the antithesis of what the goose was all about", according to developer Nico Disseldorp. Developer Michael McMaster also stated that, "A major influence for the game was children's TV programming from the UK... Postman Pat, Fireman Sam, Brum, etc. This is probably where the 'storybook' feeling comes from."
+
+When the game was accepted at the Fantastic Arcade part of the Fantastic Fest in Texas, the developers had not yet named the game, and without any other ideas, they used the title of the gameplay video the publisher had used for the submission: Untitled Goose Game. The Untitled Goose Game title stuck with fans when the developers started to promote the game on social media. The only other title the developers had come up with was Some Like it Honk, but they never gave it serious consideration.
+
+Untitled Goose Game was published by Panic for macOS, Nintendo Switch, and Windows on 20 September 2019. The game is House House's second project, and like their debut, was supported by the government organization Film Victoria, who, as developer Stuart Gillespie-Cook described, assisted the studio in "making us sustainable and making us into a real studio."
+
+### Music
+| External videos
+| The First 11 Minutes of Untitled Goose Game - Gameplay on YouTube to see the "reactive music" in action in this short video of gameplay
+
+The trailer, scored by composer Dan Golding, features musical passages from one of Claude Debussy's Préludes, Minstrels. Comments on the trailer praised the apparent "reactive music" system where the music stopped and started depending on the action in the game, though House House later said this was a misconception, as the stops and starts were actually part of Debussy's composition. The positive reception to the trailer's music led House House to include six of Debussy's Préludes as part of the soundtrack, and to develop a "reactive music" system for the game. To accomplish this, Golding sliced two versions of each prelude — one performed as written, and the other more slowly and softly — into 196 to 425 few-second sections, called "stems", categorised based on intensity. The game chooses a stem to play after a certain action is performed. Golding later cited inspiration from music to accompany silent films like L'Arroseur Arrosé and more specifically nickelodeon music.
+
+An official soundtrack was digitally released by Decca Records on 27 March 2020. It features both the regular and quiet versions of each track, as well as two original ones, called "Waltz For House House", which plays on the menu in the PlayStation 4 version, and "Untitled Goose Radio", which includes every track played from the in-game radio. A portion of the score was also released on vinyl by iam8bit, which was pressed with double grooves to emulate the randomness of the in-game music.
+
+### Release
+| External videos
+| Pre-Alpha gameplay trailer from October 2017 for Untitled Goose Game on YouTube which drew interest in the game and led to further incorporation of Debussy's compositions
+
+The game was revealed in October 2017 with a trailer. The trailer gained viral popularity on social media sites, leading the team to recognise they had a popular concept on which to build.
+
+Following the initial trailer's release, Untitled Goose Game was present at the Game Developers Conference, PAX Australia, and PAX West (Prime) events in 2018. At E3 2019, the game was announced for PC on the Epic Games Store. A House House developer stated that Epic's offer of an exclusivity deal allowed the developers the stability to go from part-time to full-time. In October 2019, House House said that they were investigating porting the game to other platforms, including mobile devices. PlayStation 4 and Xbox One versions were released on 17 December 2019. The Xbox One version was included as a part of the Xbox Game Pass service. Physical releases for the PlayStation 4 and Nintendo Switch versions were produced by iam8bit and released on 29 September 2020. iam8bit also published the game's soundtrack on vinyl record for release the same day.
+
+A free update on 23 September 2020 added a co-operative mode for two players. This update was launched alongside the game's release on the Steam and itch.io storefronts. On 6 March 2023, Panic co-founder Cabel Sasser wrote that the publisher had submitted the game to the Apple App Store, but it was rejected because the reviewer "thought you couldn't skip the credits," and that after explaining they could be skipped by holding the spacebar, "It was then rejected for something else and at that point we just gave up."
+
+On December 10, 2026, House House removed Untitled Goose Game from the Xbox Store, following the Boycott, Divestment and Sanctions movement, critical of Microsoft's involvement with Israel over the Israeli–Palestinian conflict. That same night, at The Game Awards 2026, House House won an award for Big Walk, and during their acceptance speech, reiterated their stance for "Free Palestine" and urging viewers to boycott Microsoft products.
+
+## Reception
+
+### Critical
+
+Reception
+
+Aggregate scores
+| Aggregator | Score
+| Metacritic | Switch: 81/100 PC: 79/100 PlayStation 4: 80/100 Xbox One: 81/100
+| OpenCritic | 82% recommend
+
+Review scores
+| Publication | Score
+| 4Players | 77%
+| Destructoid | 8.5/10
+| Game Informer | 7.5/10
+| GameRevolution | 3.5/5
+| GameSpot | 8/10
+| IGN | 8/10
+| Nintendo Life | 8/10
+| Nintendo World Report | 8/10
+| PC Games (DE) | 8/10
+| USgamer | 4/5
+| VideoGamer.com | 8/10
+
+Untitled Goose Game received "generally favorable" reviews according to review aggregator website Metacritic. Fellow review aggregator OpenCritic assessed that the game received strong approval, being recommended by 82% of critics. IGN gave the game an 8/10 rating and praised its silliness, stating, "Untitled Goose Game is a brief but endlessly charming adventure that had me laughing, smiling, and eagerly honking the whole way through." Game Informer praised the game for its silliness and creativity but felt that it was repetitive and too short. Destructoid positively compared the game to Shaun the Sheep, saying, "There's little dialog, plenty of antics, and humans who keep getting outsmarted by birds." Kotaku gave the game a positive review, commending the gameplay and how players find "an insidious joy in drawing out increasingly infuriated reactions from the small town's people". Conversely, The Atlantic published an article titled "Video Games Are Better Without Gameplay", using Untitled Goose Game as an example throughout. The author wrote that the game's task-based nature was more "chore" than curiosity; "The goose isn't really wreaking havoc, it turns out. The goose is running errands."
+
+The music received similarly positive reviews. GameSpot wrote that the soundtrack "is what really sells the goose's charms" and that it gave the gameplay a "feeling of farce ... reminiscent of a Buster Keaton film." The Guardian related the pairing of quick music with comedic actions to the cartoon Looney Tunes. IGN said the music gave the chases a "Benny Hill-style ridiculousness." Untitled Goose Game drew similar attention as Goat Simulator, both sharing the nature of being chaotic animal-based sandbox games. After release, clips and stills from the game were shared on social media, causing the game to become an internet meme.
+
+In June 2022, House House presented Untitled Goose Game Live with the Australian Centre for the Moving Image (ACMI) and Orchestra Victoria. In the show, gameplay was projected onto ACMI's screen and accompanied by arrangements of Golding's soundtrack for Orchestra Victoria. In February 2023, the Australian Government cited the performance as a case study in their "Revive" plan to "renew and revise Australia's arts, entertainment, and cultural sector." The report said Untitled Goose Game Live "brought together multiple genres and art forms and new audiences." The government later introduced the Digital Games Tax Offset to support growth of major development studios and increase investment in indie studios.
+
+### Sales
+
+More than 100,000 copies were sold within its first two weeks of release on the Nintendo Switch. It was noted for having topped the Nintendo Switch sales charts in Australia, the United Kingdom, and the United States, even above the mainline Nintendo game released on the same day, The Legend of Zelda: Link's Awakening. By the end of 2019, it had sold more than a million copies across all platforms.
+
+As part of a nationwide "Pay the Rent" campaign to provide support to Indigenous Australians "for all the time spent living on Aboriginal land", House House said it would donate 1% of their income to Indigenous groups, as their studio is located on "stolen Wurundjeri land". The end credits of the game contain the line "This game was made on the lands of the Wurundjeri people of the Kulin Nation. We pay our respects to their Elders, past and present. Sovereignty was never ceded."
+
+### Awards
+| Year | Award | Category | Result | Ref.
+| 2019 | 2019 Golden Joystick Awards | Breakthrough Award | Won |
+| Ultimate Game of the Year | Nominated
+| The Game Awards 2019 | Best Independent Game | Nominated |
+| Fresh Indie Game | Nominated
+| 2020 | 23rd Annual D.I.C.E. Awards | Game of the Year | Won |
+| Outstanding Achievement for an Independent Game | Won
+| Outstanding Achievement in Game Direction | Nominated
+| Outstanding Achievement in Character (The Goose) | Won
+| Independent Games Festival Awards | Seumas McNally Grand Prize | Nominated |
+| Excellence in Audio | Nominated
+| 20th Game Developers Choice Awards | Game of the Year | Won |
+| Best Audio | Nominated
+| Best Design | Nominated
+| Innovation Award | Nominated
+| 16th British Academy Games Awards | Best Game | Nominated |
+| Audio Achievement | Nominated
+| Family | Won
+| Original Property | Nominated
+| ARIA Music Awards of 2020 | Best Original Soundtrack or Musical Theatre Cast Album | Nominated |
+
+## Television pilot
+
+In September 2024, House House revealed that a pilot for an animated series titled Untitled Goose Programme was developed. It ultimately was not picked up, but the pilot was posted on their official YouTube page. The proof-of-concept took the form of a prerecorded news program, mixed with goose themed commercials and home videos, and featured a reporter asking a gardener about his work, only for the goose to once again rear its ugly head.
+
+## References
+- 1 2 3 4 5 6 Couture, Joel (17 February 2020). "Road to the IGF: House House's Untitled Goose Game". Game Developer. Archived from the original on 17 February 2020. Retrieved 17 February 2020.
+- ↑ Gagnon, Stephanie (3 October 2019). "The Untitled Goose". The National Wildlife Federation Blog. Archived from the original on 17 May 2026. Retrieved 19 July 2026.
+- 1 2 Wiltshire, Alex (22 April 2020). "How Untitled Goose Game Made a Game Out of Everyday Items". Rock, Paper, Shotgun. Archived from the original on 3 July 2022. Retrieved 18 January 2023.
+- ↑ Douglas, Dante (26 March 2018). "Hassling Farmers, Stealing a Picnic and Solving Puzzles in Untitled Goose Game". Polygon. Archived from the original on 5 November 2018. Retrieved 5 November 2018.
+- 1 2 3 4 O'Connor, James (20 September 2019). "Untitled Goose Game Review". GameSpot. Archived from the original on 20 September 2019. Retrieved 20 September 2019.
+- 1 2 Bogost, Ian (22 October 2019). "Video Games Are Better Without Gameplay". The Atlantic. Archived from the original on 31 January 2023. Retrieved 7 April 2023.
+- ↑ Ramos, Jeff (25 September 2019). "Untitled Goose Game guide: The Model Village and the To Do (As Well) to do list". Polygon. Archived from the original on 4 February 2023. Retrieved 18 May 2023.
+- ↑ McFerran, Damien (22 May 2020). "Untitled Goose Game Walkthrough - Puzzle Solutions And To-Do List Objectives". Nintendo Life. Archived from the original on 15 May 2023. Retrieved 15 May 2023.
+- ↑ Wilson, Iain (23 September 2020). "Untitled Goose Game Crown: Where to Get the Crown and How to Wear It". GamesRadar+. Archived from the original on 31 October 2020. Retrieved 29 November 2020.
+- 1 2 Carpenter, Nicole (18 August 2020). "Untitled Goose Game is Getting a Second Goose and Local Co-op". Polygon. Archived from the original on 1 November 2020. Retrieved 25 August 2020.
+- ↑ McMaster, Michael [@mjmcmaster] (11 August 2016). "People think game development means you get to play games all day, but they're wrong - it means you talk about geese" (Tweet). Retrieved 29 October 2019 – via Twitter.
+- ↑ Doolan, Liam (18 September 2019). "Random: 3D Movement In Untitled Goose Game Was Inspired By Super Mario 64". Nintendo Life. Archived from the original on 23 June 2021. Retrieved 18 January 2023.
+- ↑ Future 2018, pp. 9–10.
+- ↑ Future 2018, p. 10.
+- 1 2 3 4 5 6 Fox, Chris (2 October 2019). "How a Horrible Goose Topped the Gaming Chart". BBC News. Archived from the original on 13 October 2019. Retrieved 2 October 2019.
+- 1 2 Lane, Gavin (18 September 2019). "Feature: How A Joke Hatched Gaming's Most Horrible Goose". Nintendo Life. Archived from the original on 24 September 2019. Retrieved 24 September 2019.
+- ↑ Kim, Matt (27 September 2019). "Here's What Untitled Goose Game Was Almost Called". IGN. Archived from the original on 27 September 2019. Retrieved 27 September 2019.
+- ↑ Radulovic, Petrana (28 August 2018). "Mischief-filled Untitled Goose Game is coming to Nintendo Switch". Polygon. Archived from the original on 6 November 2018. Retrieved 5 November 2018.
+- 1 2 Lum, Patrick (30 October 2018). "Fowl play: Untitled Goose Game Captures the Pure Joy of Being a Huge Nuisance". The Guardian. Archived from the original on 4 November 2018. Retrieved 5 November 2018.
+- ↑ Hall, Charlie (4 October 2017). "Watch the Funniest, Most Charming Game Trailer of the Year". Polygon. Archived from the original on 23 September 2019. Retrieved 23 September 2019.
+- 1 2 3 Golding, Dan (2021). "Finding Untitled Goose Game's Dynamic Music in the World of Silent Cinema". Journal of Sound and Music in Games. 2 (1). University of California Press: 1–16. doi:10.1525/jsmg.2021.2.1.1. ISSN 2578-3432. S2CID 234233778.
+- 1 2 Lee, Dami (23 September 2019). "How Untitled Goose Game Adapted Debussy For Its Dynamic Soundtrack". The Verge. Archived from the original on 23 September 2019. Retrieved 23 September 2019.
+- ↑ Golding, Dan [@dangolding] (26 March 2020). "My official soundtrack for @house_house_'s Untitled Goose Game is finally out NOW with @deccaclassics/@umusicAU on Spotify, iTunes, whatever! Hopefully something light and fun to enjoy in these challenging times" (Tweet). Archived from the original on 29 July 2022. Retrieved 6 April 2023 – via Twitter.
+- ↑ O'Connor, James (16 March 2020). "The Honking Great Untitled Goose Game Soundtrack Is Releasing Soon". GameSpot. Archived from the original on 5 April 2020. Retrieved 4 May 2020.
+- ↑ Golding, Dan [@dangolding] (26 March 2020). "This album release has all the Goose Debussy arrangements in a regular performance setting, and then again in a much lower energy version that that game accompanies you with. Now you get to choose which you prefer!" (Tweet). Retrieved 6 April 2023 – via Twitter.
+- ↑ @dangolding (27 March 2020). "It also has two original tracks: something I wrote for the PS4 menu, and ALL of the tunes from the game's radio in their original format. I'm SO excited for people to hear these pieces in particular" (Tweet) – via Twitter.
+- ↑ Smith, Graham (20 July 2020). "Untitled Goose Game's Vinyl Soundtrack is Double-Grooved for Random Tracks". Rock, Paper, Shotgun. Archived from the original on 25 June 2021. Retrieved 19 June 2021.
+- ↑ House House (4 October 2017). Untitled Goose Game by House House - Pre-Alpha Gameplay - Out now! (Trailer). Archived from the original on 8 April 2023. Retrieved 7 April 2023 – via YouTube.
+- 1 2 Macy, Seth G. (4 October 2017). "This May Be the World's First Tactical Goose Game, and It's Adorable". IGN. Archived from the original on 20 February 2022. Retrieved 5 November 2018.
+- ↑ Machkovech, Sam (4 September 2018). "Diablo 3, Untitled Goose Game Lead PAX West's Nintendo Switch lineup". Arstechnica. Archived from the original on 3 February 2019. Retrieved 2 February 2019.
+- ↑ Winslow, Jeremy (10 June 2019). "E3 2019: Shenmue 3, More Games Confirmed As Epic Store Exclusives". GameSpot. Archived from the original on 21 September 2019. Retrieved 21 September 2019.
+- ↑ Winslow, Jeremy (20 September 2019). "Untitled Goose Game Dev Explains Epic Games Store Exclusivity Decision". GameSpot. Archived from the original on 21 September 2019. Retrieved 21 September 2019.
+- 1 2 Silva, Kristian (2 October 2019). "Untitled Goose Game Melbourne-Based Creators Stunned After Topping Nintendo Charts". ABC News. Archived from the original on 14 October 2019. Retrieved 2 October 2019.
+- ↑ Kent, Emma (3 October 2019). "Untitled Goose Game Heading to PlayStation, Xbox and Possibly Mobile". Eurogamer. Archived from the original on 19 August 2022. Retrieved 7 April 2023.
+- ↑ Carpenter, Nicole (10 December 2019). "Untitled Goose Game is Coming to PlayStation 4 Next Week". Polygon. Archived from the original on 10 December 2019. Retrieved 10 December 2019.
+- ↑ Romano, Sal (10 December 2019). "Untitled Goose Game for PS4 and Xbox One Launches December 17". Gematsu. Archived from the original on 10 December 2019. Retrieved 10 December 2019.
+- ↑ Hall, Charlie (17 December 2019). "The Witcher 3, Untitled Goose Game and More Coming to Xbox Game Pass by Dec. 19". Polygon. Archived from the original on 17 December 2019. Retrieved 17 December 2019.
+- ↑ Sitzes, Janae (20 July 2020). "Untitled Goose Game Physical Editions For Switch, PS4 Coming This Fall". GameSpot. Archived from the original on 20 July 2020. Retrieved 20 July 2020.
+- ↑ Williams, Hayley (5 August 2020). "How Untitled Goose Game's Packaging Was Designed To Be Environmentally Friendly". GameSpot. Archived from the original on 15 May 2023. Retrieved 15 May 2023.
+- ↑ Craig, Jo (29 September 2020). "Untitled Goose Game Is Getting A Vinyl Soundtrack (That Isn't Just Incessant Honking)". TheGamer. Archived from the original on 15 May 2023. Retrieved 15 May 2023.
+- ↑ Farokhmanesh, Megan (18 August 2020). "Untitled Goose Game Will Soon Let You Bully Village Dorks With a Friend". The Verge. Archived from the original on 18 August 2020. Retrieved 18 August 2020.
+- ↑ Watts, Steve (23 September 2020). "Untitled Goose Game Co-Op Update Is Now Live". GameSpot. Archived from the original on 24 September 2020. Retrieved 23 September 2020.
+- ↑ Corden, Jez (7 March 2023). "This Major PC Game Was Blocked on Apple Mac for a Spectacularly Dumb Reason". Windows Central. Archived from the original on 6 April 2023. Retrieved 7 April 2023.
+- ↑ Coulson, Josh (7 March 2023). "Untitled Goose Game Was Apparently Rejected Because Apple Didn't Know How To Skip Credits". TheGamer. Archived from the original on 18 March 2023. Retrieved 7 April 2023.
+- ↑ Peters, Jay (10 December 2026). "House House confirms it pulled Untitled Goose Game from Xbox". The Verge. Retrieved 10 December 2026.
+- ↑ Maas, Jennifer (11 December 2026). "Microsoft Responds to 'Big Walk' Developer's Call for Xbox Boycott, 'Free Palestine' Comments in Game Awards Acceptance Speech: 'We Take Human Rights Seriously'". Variety. Retrieved 11 December 2026.
+- 1 2 "Untitled Goose Game for Switch Reviews". Metacritic. CBS Interactive. Archived from the original on 20 October 2019. Retrieved 14 October 2019.
+- 1 2 "Untitled Goose Game for PC Reviews". Metacritic. CBS Interactive. Archived from the original on 15 December 2019. Retrieved 19 December 2019.
+- 1 2 "Untitled Goose Game for PlayStation 4 Reviews". Metacritic. CBS Interactive. Archived from the original on 25 January 2020. Retrieved 20 December 2019.
+- 1 2 "Untitled Goose Game for Xbox One Reviews". Metacritic. CBS Interactive. Archived from the original on 5 June 2020. Retrieved 2 April 2020.
+- 1 2 "Untitled Goose Game". OpenCritic. Archived from the original on 3 August 2025. Retrieved 1 November 2025.
+- ↑ Schmid, Matthias (8 October 2019). "Test: Untitled Goose Game". 4Players. Archived from the original on 15 October 2019. Retrieved 15 October 2019.
+- 1 2 Andriessen, CJ (20 September 2019). "Review: Untitled Goose Game". Destructoid. Archived from the original on 23 September 2019. Retrieved 20 September 2019.
+- 1 2 Wallace, Kimberley (20 September 2019). "Untitled Goose Game". Game Informer. Archived from the original on 11 October 2019. Retrieved 24 September 2019.
+- ↑ Tamburro, Paul (20 September 2019). "Untitled Goose Game Review | This Beak Was Made for Honkin'". Game Revolution. Archived from the original on 15 October 2019. Retrieved 15 October 2019.
+- 1 2 3 Marks, Tom (20 September 2019). "Untitled Goose Game Review". IGN. Archived from the original on 20 September 2019. Retrieved 20 September 2019.
+- ↑ McFerran, Damien (20 September 2019). "Untitled Goose Game Review". Nintendo Life. Archived from the original on 20 September 2019. Retrieved 20 September 2019.
+- ↑ Morningstar, Xander (20 September 2019). "Untitled Goose Game (Switch) Review". Nintendo World Report. Archived from the original on 24 September 2019. Retrieved 24 September 2019.
+- ↑ Schmid, Lukas (5 October 2019). "Test zu Untitled Goose Game: Kurz, Aber Innovativ und Sehr Charmant - Ein Geheimtipp!" [Review of Untitled Goose Game: Short, but Innovative and Very Charming - An Insider Tip!]. PC Games (in German). Archived from the original on 8 December 2019. Retrieved 20 December 2019.
+- ↑ McCarthy, Caty (20 September 2019). "Untitled Goose Game Review". USgamer. Archived from the original on 20 September 2019. Retrieved 20 September 2019.
+- ↑ Ahern, Colm (20 September 2019). "Untitled Goose Game review". VideoGamer.com. Archived from the original on 20 September 2019. Retrieved 20 September 2019.
+- ↑ Grayson, Nathan (20 September 2019). "Untitled Goose Game: The Kotaku Review". Kotaku. Archived from the original on 2 October 2019. Retrieved 2 October 2019.
+- ↑ Lum, Patrick (23 September 2019). "Untitled Goose Game Review – A Honking Good Time". The Guardian. ISSN 0261-3077. Archived from the original on 8 April 2023. Retrieved 6 April 2023.
+- ↑ Livingston, Christopher (30 September 2019). "The Internet Has Honked Out a Ton of Untitled Goose Game Memes and Art". PC Gamer. Archived from the original on 9 October 2019. Retrieved 2 October 2019.
+- ↑ Ohlheiser, Abby; Rao, Sonia (30 September 2019). "Playing 'Untitled Goose Game' Is the New Punching a Wall". The Washington Post. Archived from the original on 9 October 2019. Retrieved 2 October 2019.
+- ↑ Kerr, Chris (30 January 2023). "How a Live Performance of Untitled Goose Game Shaped Government Policy". Game Developer. Archived from the original on 6 March 2023. Retrieved 7 April 2023.
+- ↑ Revive: Australia's Cultural Policy for the Next Five Years (PDF) (Report). Australian Government. 30 January 2023. p. 86. ISBN 978-1-922521-87-3. Archived (PDF) from the original on 23 March 2023. Retrieved 7 April 2023.
+- ↑ Hernandez, Patricia (2 October 2019). "Untitled Goose Game is the Best Selling Game on Switch Right Now". Polygon. Archived from the original on 16 October 2019. Retrieved 19 October 2019.
+- ↑ Moyse, Chris (31 December 2019). "Untitled Goose Game Pinches One Million Sales to Date". Destructoid. Archived from the original on 20 September 2020. Retrieved 31 December 2019.
+- ↑ Kent, Emma (30 January 2020). "Untitled Goose Game Devs Will Donate 1% of Income to Indigenous Groups". Eurogamer. Archived from the original on 30 January 2023. Retrieved 24 April 2022.
+- ↑ Marshall, Cass (29 January 2020). "Untitled Goose Game Devs Donate a Percentage of Profit to Indigenous Groups". Polygon. Archived from the original on 13 January 2021. Retrieved 25 January 2021.
+- ↑ GamesRadar staff (25 October 2019). "Vote Now for Your Ultimate Game of the Year in the Golden Joystick Awards 2019". GamesRadar+. Archived from the original on 6 November 2019. Retrieved 16 November 2019.
+- ↑ GamesRadar staff (15 November 2019). "Here's Every Winner from This Year's Golden Joystick Awards, Including the Ultimate Game of the Year". GamesRadar+. Archived from the original on 15 November 2019. Retrieved 16 November 2019.
+- ↑ Winslow, Jeremy (19 November 2019). "The Game Awards 2019 Nominees Full List". GameSpot. Archived from the original on 23 November 2019. Retrieved 20 November 2019.
+- ↑ Chalk, Andy (13 January 2020). "Control and Death Stranding Get 8 Nominations Each for the 2020 DICE Awards". PC Gamer. Retrieved 17 January 2020.{{cite web}}: CS1 maint: deprecated archival service (link)
+- ↑ Van Allen, Eric (14 February 2020). "Untitled Goose Game Wins Top Bill at the 2020 D.I.C.E. Awards". USgamer. Archived from the original on 14 February 2020. Retrieved 14 February 2020.
+- ↑ "Mutazione, Eliza, Untitled Goose Game Are Some of the Key Nominees for the 22nd Annual Independent Games Festival". GlobeNewswire (Press release). 7 January 2020. Archived from the original on 8 January 2020. Retrieved 8 January 2020.
+- ↑ "Death Stranding Leads the Pack of 2020 Game Developers Choice Awards Nominees". Game Developer. 8 January 2020. Archived from the original on 8 January 2020. Retrieved 8 January 2020.
+- ↑ Makuch, Eddie (18 March 2020). "Untitled Goose Game Wins Another Game Of The Year Award". GameSpot. Archived from the original on 19 March 2020. Retrieved 19 March 2020.
+- ↑ Stuart, Keith (3 March 2020). "Death Stranding and Control Dominate Bafta Games Awards Nominations". The Guardian. Archived from the original on 3 March 2020. Retrieved 4 March 2020.
+- ↑ Chilton, Louis (2 April 2020). "Bafta Games Awards 2020: The Results in Full". The Independent. Archived from the original on 4 April 2020. Retrieved 3 April 2020.
+- ↑ Fuamoli, Sose (12 October 2020). "Lime Cordiale, Sampa The Great and Tame Impala Lead 2020 ARIA Nominations". triple j. Australian Broadcasting Corporation. Archived from the original on 20 November 2020. Retrieved 13 October 2020.
+- ↑ Norman, Jim (20 September 2024). "Random: Hilarious Untitled Goose Programme Proof-Of-Concept Has Us Desperate For More". Nintendo Life. Archived from the original on 21 September 2024. Retrieved 21 September 2024.
+
+### Sources
+- "What Does It Take To Make Untitled Goose Game". GamesTM. No. 206. Future. 1 November 2018. pp. 8–11.
+
+## External links
+- Video games portal
+- Official website
+- Untitled Goose Game entry at Know Your Meme
+| v; t; e House House games
+| Push Me Pull You (2016); Untitled Goose Game (2019); Big Walk (2026)
+| v; t; e Panic Inc.
+| Software | Audion; CandyBar; Transmit; Coda; Unison
+| Video games | Firewatch; Untitled Goose Game; Thank Goodness You're Here!; Arco; Big Walk
+| Hardware | Playdate
+| Category
+| v; t; e D.I.C.E. Award for Game of the Year
+| GoldenEye 007 (1997/1998); The Legend of Zelda: Ocarina of Time (1998/1999); The Sims (1999/2000); Diablo II (2000); Halo: Combat Evolved (2001); Battlefield 1942 (2002); Call of Duty (2003); Half-Life 2 (2004); God of War (2005); Gears of War (2006); Call of Duty 4: Modern Warfare (2007); LittleBigPlanet (2008); Uncharted 2: Among Thieves (2009); Mass Effect 2 (2010); The Elder Scrolls V: Skyrim (2011); Journey (2012); The Last of Us (2013); Dragon Age: Inquisition (2014); Fallout 4 (2015); Overwatch (2016); The Legend of Zelda: Breath of the Wild (2017); God of War (2018); Untitled Goose Game (2019); Hades (2020); It Takes Two (2021); Elden Ring (2022); Baldur's Gate 3 (2023); Astro Bot (2024); Clair Obscur: Expedition 33 (2025)
+| v; t; e Game Developers Choice Award for Game of the Year
+| 2000s | The Sims (2000); Grand Theft Auto III (2001); Metroid Prime (2002); Star Wars: Knights of the Old Republic (2003); Half-Life 2 (2004); Shadow of the Colossus (2005); Gears of War (2006); Portal (2007); Fallout 3 (2008); Uncharted 2: Among Thieves (2009)
+| 2010s | Red Dead Redemption (2010); The Elder Scrolls V: Skyrim (2011); Journey (2012); The Last of Us (2013); Middle-earth: Shadow of Mordor (2014); The Witcher 3: Wild Hunt (2015); Overwatch (2016); The Legend of Zelda: Breath of the Wild (2017); God of War (2018); Untitled Goose Game (2019)
+| 2020s | Hades (2020); Inscryption (2021); Elden Ring (2022); Baldur's Gate 3 (2023); Balatro (2024); Clair Obscur: Expedition 33 (2025)
+
+Retrieved from "https://en.wikipedia.org/w/index.php?title=Untitled_Goose_Game&oldid=1390921921"
+
+Categories:
+- 2019 video games
+- BAFTA winners (video games)
+- Cooperative video games
+- Game Developers Choice Award for Game of the Year winners
+- House House games
+- Indie games
+- Internet memes introduced in 2019
+- MacOS games
+- Multiplayer and single-player video games
+- Nintendo Switch games
+- Panic Inc. games
+- PlayStation 4 games
+- Puzzle video games
+- Stealth video games
+- Video game memes
+- Video games about birds
+- Video games developed in Australia
+- Video games set in England
+- Video games with cel-shaded animation
+- Video games with low poly graphics
+- Windows games
+- Works about geese
+- Xbox One games
+- Xenofiction video games
+
+Hidden categories:
+- Articles with short description
+- Short description matches Wikidata
+- Featured articles
+- Use Australian English from November 2018
+- All Wikipedia articles written in Australian English
+- Use dmy dates from April 2020
+- Articles using Infobox video game using locally defined parameters
+- Articles using Wikidata infoboxes with locally defined images
+- CS1 German-language sources (de)
+- Articles using Video game reviews template in single platform mode
+- CS1 maint: deprecated archival service

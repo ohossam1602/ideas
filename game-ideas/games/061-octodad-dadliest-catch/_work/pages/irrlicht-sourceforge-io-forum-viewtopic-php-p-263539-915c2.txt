@@ -1,0 +1,357 @@
+ADDRESS: https://irrlicht.sourceforge.io/forum/viewtopic.php?p=263539
+READ ON: 2026-12-25
+
+# Octodad 2 - Page 2 - Irrlicht Engine
+
+## Octodad 2
+
+Announce new projects or updates of Irrlicht Engine related tools, games, and applications.
+Also check the Wiki
+
+Post Reply
+- Print view
+
+32 posts
+- Previous
+- 1
+- 2
+- 3
+- Next
+
+serengeor
+
+Posts: 1712
+
+Joined: Tue Jan 13, 2009 7:34 pm
+
+Location: Lithuania
+
+### Re: Octodad 2
+- Quote
+
+Post by serengeor » Wed Feb 01, 2012 12:47 pm
+
+My facial expression was something like the bottom left one when I saw these
+
+The screenshot of the month takes place every month in Competition Time! sub-forum.
+
+Working on game: Marrbles (Currently stopped).
+
+Top
+
+Virion
+
+Competition winner
+
+Posts: 2149
+
+Joined: Mon Dec 18, 2006 5:04 am
+
+### Re: Octodad 2
+- Quote
+
+Post by Virion » Thu Feb 02, 2012 11:43 pm
+
+PTibz wrote:When does the screenshot contest take place Virion?
+
+http://irrlicht.sourceforge.net/forum/v ... m.php?f=10
+
+The beginning of every month! Looking forward. If you won, your ingame screenshot will be put at irrlicht's official gallery.
+
+My company: https://kloena.com
+My profile: https://zhieng.com
+My co-working space: https://deskspace.info
+My game engine: https://kemena3d.com
+
+Top
+
+PTibz
+
+Posts: 6
+
+Joined: Mon Jan 09, 2012 2:31 am
+
+### Re: Octodad 2
+- Quote
+
+Post by PTibz » Mon Mar 05, 2012 11:30 am
+
+Hey everyone!
+
+New trailer and name for the game.
+
+http://youtu.be/03rP_O2k8XM
+
+Top
+
+CuteAlien
+
+Admin
+
+Posts: 10069
+
+Joined: Mon Mar 06, 2006 2:25 pm
+
+Location: Tübingen, Germany
+
+Contact:
+Contact CuteAlien
+
+Website
+
+### Re: Octodad 2
+- Quote
+
+Post by CuteAlien » Mon Mar 05, 2012 12:06 pm
+
+Fantastic trailer :-)
+
+IRC: #irrlicht on irc.libera.chat
+Code snippet repository: https://github.com/mzeilfelder/irr-playground-micha
+Free racer made with Irrlicht: http://www.irrgheist.com/hcraftsource.htm
+
+Top
+
+christianclavet
+
+Posts: 1638
+
+Joined: Mon Apr 30, 2007 3:24 am
+
+Location: Montreal, CANADA
+
+Contact:
+Contact christianclavet
+
+Website
+
+### Re: Octodad 2
+- Quote
+
+Post by christianclavet » Tue Mar 06, 2012 2:24 am
+
+Wow! How will you able to have the expressions? Bones? Morph?
+
+Current projects:
+
+http://irrrpgbuilder.sourceforge.net/
+http://first-king.sourceforge.net
+
+Top
+
+luthyr
+
+Posts: 69
+
+Joined: Wed Dec 30, 2009 5:47 pm
+
+### Re: Octodad 2
+- Quote
+
+Post by luthyr » Tue Mar 06, 2012 4:18 am
+
+We're using lots of bones. Octodad has 75 bones for his entire body, and approximately 60 physics bodies jointed together to make him into a flexible ragdoll.
+
+Top
+
+luthyr
+
+Posts: 69
+
+Joined: Wed Dec 30, 2009 5:47 pm
+
+### Re: Octodad 2
+- Quote
+
+Post by luthyr » Wed Apr 25, 2012 1:01 am
+
+We recently posted a video of different glitches encountered while working on ragdoll animation.
+
+http://www.youtube.com/watch?v=VHiZR_Z4w-s (Warning: loud volume)
+
+Top
+
+PTibz
+
+Posts: 6
+
+Joined: Mon Jan 09, 2012 2:31 am
+
+### Re: Octodad 2
+- Quote
+
+Post by PTibz » Fri Aug 31, 2012 1:22 pm
+
+Hey guys!
+
+We've decided to try out Steam's Greenlight program. If you like the game and would like to see it on Steam please up-vote and favorite us here: http://steamcommunity.com/sharedfiles/f ... 1346416852
+
+If anyone ever has any questions about the game feel free to shoot away. We're always open to answering just about anything we can.
+
+Top
+
+luthyr
+
+Posts: 69
+
+Joined: Wed Dec 30, 2009 5:47 pm
+
+### Re: Octodad 2
+- Quote
+
+Post by luthyr » Tue Sep 04, 2012 6:21 pm
+
+We also recently posted a new gameplay video if you want to check it out:
+http://www.youtube.com/watch?v=xq49ieePbqQ&hd=1
+
+Top
+
+chronologicaldot
+
+Competition winner
+
+Posts: 709
+
+Joined: Mon Sep 10, 2012 8:51 am
+
+### Re: Octodad 2
+- Quote
+
+Post by chronologicaldot » Wed Oct 10, 2012 6:13 pm
+
+Very impressive. I like the physics. However, it looks like a nightmare to control the character.
+
+Top
+
+Cube_
+
+Posts: 1010
+
+Joined: Mon Oct 24, 2011 10:03 pm
+
+Location: 0x45 61 72 74 68 2c 20 69 6e 20 74 68 65 20 73 6f 6c 20 73 79 73 74 65 6d
+
+### Re: Octodad 2
+- Quote
+
+Post by Cube_ » Tue Oct 16, 2012 11:31 am
+
+not really, looks awesomely fun.
+
+Also, this reminds me of a funny glitch in Octodad 1
+
+"this is not the bottleneck you are looking for"
+
+Top
+
+kazymjir
+
+Posts: 727
+
+Joined: Sat Feb 20, 2010 4:05 pm
+
+Location: Munich, Bayern
+
+### Re: Octodad 2
+- Quote
+
+Post by kazymjir » Sun Nov 04, 2012 11:51 pm
+
+luthyr wrote:We also recently posted a new gameplay video if you want to check it out:
+http://www.youtube.com/watch?v=xq49ieePbqQ&hd=1
+
+1:05
+Isn't it a Cthulhu on this stainted glass window?
+
+Top
+
+luthyr
+
+Posts: 69
+
+Joined: Wed Dec 30, 2009 5:47 pm
+
+### Re: Octodad 2
+- Quote
+
+Post by luthyr » Tue Jun 11, 2013 5:30 am
+
+Thought I'd let you guys know that we just announced that Octodad: Dadliest Catch is coming to PS4 at the Sony press conference today:
+http://blog.us.playstation.com/2013/06/ ... on-to-ps4/
+
+We were able to port our game in about 4 weeks and continue to use Irrlicht. I was impressed with how little I had to change Irrlicht in order to get it to work. It was mostly a matter of swapping out OpenGL/DirectX-specific functions and replacing them with PS4 SDK-specific ones.
+
+Top
+
+chronologicaldot
+
+Competition winner
+
+Posts: 709
+
+Joined: Mon Sep 10, 2012 8:51 am
+
+### Re: Octodad 2
+- Quote
+
+Post by chronologicaldot » Tue Jun 11, 2013 11:38 pm
+
+luthyr wrote:We were able to port our game in about 4 weeks and continue to use Irrlicht. I was impressed with how little I had to change Irrlicht in order to get it to work. It was mostly a matter of swapping out OpenGL/DirectX-specific functions and replacing them with PS4 SDK-specific ones.
+
+Congratulations on the port. I hope your game is successful. From the article comments, it sounds like you've already got some interest.
+
+On the development end, I'd like to know how you got ahold of the PS4 SDK (I searched the net and couldn't find it)... and if you'd consider sharing what you did to irrlicht. XD
+
+Top
+
+Nadro
+
+Posts: 1648
+
+Joined: Sun Feb 19, 2006 9:08 am
+
+Location: Warsaw, Poland
+
+### Re: Octodad 2
+- Quote
+
+Post by Nadro » Wed Jun 12, 2013 8:45 am
+
+Congratulations! Good to know that Irrlicht doesn't require too much of changes to support PS4
+
+Library helping with network requests, tasks management, logger etc in desktop and mobile apps: https://github.com/GrupaPracuj/hermes
+
+Top
+
+Post Reply
+- Print view
+
+32 posts
+- Previous
+- 1
+- 2
+- 3
+- Next
+
+Return to “Project Announcements”
+
+Jump to
+- Irrlicht Help
+- ↳ Beginners Help
+- ↳ Advanced Help
+- ↳ FAQs, Tutorials, Howtos, and external tool lists
+- Irrlicht Programming
+- ↳ Code Snippets
+- ↳ Bug reports
+- ↳ Jirr
+- Other Irrlicht Stuff
+- ↳ Project Announcements
+- ↳ Competition Time!
+- ↳ Open Discussion and Dev Announcements
+- ↳ Off-topic
+- Game Development
+- ↳ Everything 2d/3d Graphics
+- ↳ Game Programming
+- ↳ Game Assets
+- Locked Forums
+- ↳ Irrlicht.NET

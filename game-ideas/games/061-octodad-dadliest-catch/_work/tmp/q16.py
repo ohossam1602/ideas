@@ -1,0 +1,7 @@
+exec(open("D:/Omar Games/games/061-octodad-dadliest-catch/_work/tmp/find.py", encoding="utf-8").read())
+rsearch(r"shed[^.]{0,80}tie|tie[^.]{0,80}shed|more than an hour|over an hour|a whole hour|1 hour.{0,20}tie", 8, 90)
+rsearch(r"\bmac\b[^.]{0,80}(left|right|mouse|invert|swap|mix)|(left|right)[^.]{0,40}(swap|mixed|reversed|inverted)", 6, 110)
+rsearch(r"scarlet", 8, 80)
+rsearch(r"\bson\b[^.]{0,60}(lame|forget)|tommy", 6, 90)
+rsearch(r"\b(100|all achievements|everything|platinum)\b[^.]{0,80}\b(\d+) ?(hours|hrs|h\b)|\b(\d+) ?(hours|hrs)\b[^.]{0,80}(100%|all achievements|platinum)", 10, 90)
+rsearch(r"childish|kid[' ]?s game|for kids|for babies|infantil|детск|幼稚", 8, 60, kind="negative")

@@ -1,0 +1,177 @@
+ADDRESS: https://www.pcgamingwiki.com/wiki/DEEEER_Simulator
+READ ON: 2026-12-25
+
+# DEEEER Simulator
+
+- Page
+- Discussion
+- Read
+- View source
+- View history
+
+# DEEEER Simulator
+
+From PCGamingWiki, the wiki about fixing PC games
+
+This page is a stub: it lacks content and/or basic article components. You can help to expand this page by adding an image or additional information.
+
+DEEEER Simulator
+
+| Developers
+| | Gibier Games
+| Publishers
+| | Playism
+| Engines
+| | Unity
+| Release dates
+| Windows | November 23, 2021
+| Taxonomy
+| Monetization | One-time game purchase
+| Modes | Singleplayer
+| Pacing | Real-time
+| Perspectives | Third-person
+| Controls | Direct control
+| Genres | Action
+| Themes | Comedy
+
+| ## Contents; 1 Availability; 2 Game data; 2.1 Configuration file(s) location; 2.2 Save game data location; 2.3 Save game cloud syncing; 3 Video; 4 Input; 5 Audio; 5.1 Localizations; 6 Other information; 6.1 API; 7 System requirements; 8 Notes; 9 References
+
+General information
+
+Steam Community Discussions
+
+## Availability
+| Source | DRM | Notes | Keys | OS
+| Microsoft Store | | Xbox Play Anywhere. | |
+| Steam | | | |
+
+## Game data
+
+### Configuration file(s) location
+| System | Location
+| Windows |
+| Microsoft Store |
+| Steam Play (Linux) | <SteamLibrary-folder>/steamapps/compatdata/1018800/pfx/[Note 1]
+
+### Save game data location
+| System | Location
+| Windows |
+| Microsoft Store |
+| Steam Play (Linux) | <SteamLibrary-folder>/steamapps/compatdata/1018800/pfx/[Note 1]
+
+### Save game cloud syncing
+| System | Native | Notes
+| Steam Cloud | |
+| Xbox Cloud | |
+
+## Video
+| Graphics feature | State | Notes
+| Widescreen resolution | |
+| Multi-monitor | |
+| Ultra-widescreen | | Locked to 16:9 resolutions.
+| 4K Ultra HD | |
+| Field of view (FOV) | |
+| Windowed | |
+| Borderless fullscreen windowed | |
+| Anisotropic filtering (AF) | | See the glossary page for potential workarounds.
+| Anti-aliasing (AA) | | See the glossary page for potential workarounds.
+| Vertical sync (Vsync) | | See the glossary page for potential workarounds.
+| 60 FPS and 120+ FPS | |
+| High dynamic range display (HDR) | | See the glossary page for potential alternatives.
+| Color blind mode | | See the glossary page for potential alternatives.
+
+The game engine may allow for manual configuration of the game via its variables. See the Unity page for more details.
+
+## Input
+| Keyboard and mouse | State | Notes
+| Remapping | |
+| Mouse sensitivity | |
+| Mouse acceleration | |
+| Mouse input in menus | |
+| Keyboard and mouse prompts | |
+| Mouse Y-axis inversion | |
+| Controller | |
+| Controller support | |
+| Full controller support | |
+| Controller remapping | |
+| Controller sensitivity | |
+| Controller Y-axis inversion | |
+| Controller types | |
+| XInput-compatible controllers | |
+| Xbox button prompts | |
+| Impulse Trigger support | |
+| DirectInput-compatible controllers | |
+| Directinput button prompts | |
+| PlayStation controllers | |
+| PlayStation button prompts | |
+| Motion sensors support | |
+| Light bar support | |
+| Adaptive trigger support | |
+| DualSense haptic feedback support | |
+| Connection modes |
+| Nintendo controllers | |
+| Nintendo button prompts | |
+| Face button layout support | |
+| Motion sensors support | |
+| Connection modes |
+| Other controller(s) | |
+| Peripheral devices support | |
+| Additional button prompts | |
+| Additional information | |
+| Controller hotplugging | |
+| Input prompt override | |
+| Haptic feedback | |
+| Simultaneous controller+KB/M | |
+
+## Audio
+| Audio feature | State | Notes
+| Separate volume controls | |
+| Surround sound | |
+| Subtitles | |
+| Closed captions | |
+| Mute on focus lost | |
+| Royalty free audio | |
+
+### Localizations
+| Language | UI | Audio | Sub | Notes
+| English | | | |
+
+## Other information
+
+### API
+| Technical specs | Supported | Notes
+| Direct3D | 11.4 |
+| Executable | 32-bit | 64-bit | Notes
+| Windows | | |
+
+## System requirements
+| Windows
+| | Minimum
+| Operating system (OS) | 7
+| Processor (CPU) | Intel Core i3-3120M
+| System memory (RAM) | 2 GB
+| Storage drive (HDD/SSD) | 1 GB
+| Video card (GPU) | Intel HD Graphics 4000 DirectX 9.0 compatible
+
+## Notes
+- ↑ 1.0 1.1 Notes regarding Steam Play (Linux) data:
+- File/folder structure within this directory reflects the path(s) listed for Windows and/or Steam game data.
+- Games with Steam Cloud support may also store data in ~/.steam/steam/userdata/<user-id>/1018800/.
+- Use Wine's registry editor to access any Windows registry paths.
+- The app ID (1018800) may differ in some cases.
+- Treat backslashes as forward slashes.
+- See the glossary page for details on Windows data paths.
+
+## References
+
+Categories:
+- Stubs
+- Windows
+- One-time game purchase
+- Singleplayer
+- Real-time
+- Third-person
+- Direct control
+- Action
+- Comedy
+- Games

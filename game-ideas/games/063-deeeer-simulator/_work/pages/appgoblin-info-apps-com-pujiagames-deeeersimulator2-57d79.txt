@@ -1,0 +1,160 @@
+ADDRESS: https://appgoblin.info/apps/com.pujiagames.deeeersimulator2
+READ ON: 2026-12-25
+
+# DEEEER Simulator: Future World Android Analytics
+
+# DEEEER Simulator: Future World
+
+Developer: 🇭🇰 Pujia8 LTD
+
+Add to Compare
+
+17.5M installs
+
+18K ratings
+
+225K monthly active users
+
+$10K+ monthly revenue est.
+
+IAP 75% · Ad 25%
+
+Install Trends
+
+Weekly +64K
+
+Trending
+
+Monthly +185K
+
+Trending
+
+## DEEEER Simulator: Future World Summary
+
+DEEEER Simulator: Future World is a free, ad-supported, with in-app purchases Android app in Simulation by Pujia8 LTD. It has about 17.5M+ installs and 18K ratings with a 4.22★ (good) average. Based on AppGoblin estimates, it reaches roughly 225K monthly active users and generates around $10K+ monthly revenue (75% IAP / 25% ads). Store last updated Aug 20, 2026
+
+Recent activity: 64K installs this week (185K over 4 weeks) showing strong growth , and 50 new ratings this week View trends →
+
+Advertising: AppGoblin detected 1.00 monetized ad creatives shown inside the app.
+
+SDK intelligence: AppGoblin detected 19 ad networks(e.g. Google), 10 development tools, 4 mediation, 4 analytics: attribution, 3 business tools,and 1 analytics: product integrated into DEEEER Simulator: Future World. View full SDK list →
+
+Data tracking: The app's network data flows (API traffic to/from the app and its SDKs) were last crawled on Jul 7, 2026.
+
+## DEEEER Simulator: Future World SDKs Summary
+
+DEEEER Simulator: Future World was last scanned for SDKs on 2026-08-10. Below is the overview of third-party companies detected in the app. The full list of SDKs, permissions and unknowns is available here.
+
+### DEEEER Simulator: Future World has 19 Ad Networks SDKs
+
+Google
+
+Facebook
+
+AppLovin
+
+Unity
+
+### DEEEER Simulator: Future World has 10 Development Tools SDKs
+
+Google
+
+Unity
+
+Square
+
+Kotlin
+
+### DEEEER Simulator: Future World has 4 Mediation SDKs
+
+AppLovin
+
+Unity
+
+AdMob
+
+Xiaomi
+
+### DEEEER Simulator: Future World has 4 Analytics: Attribution SDKs
+
+Tenjin
+
+Singular
+
+Yandex Metrica
+
+AppMetrica
+
+### DEEEER Simulator: Future World has 1 Analytics: Product SDKs
+
+Firebase
+
+### DEEEER Simulator: Future World has 3 Business Tools SDKs
+
+Volcengine
+
+Xiaomi
+
+HeyTap
+
+### App Details
+
+Store ID: com.pujiagames.deeeersimulator2
+
+First Released:
+
+Store Last Updated: 2026-08-20
+
+App Store Category: Games: Simulation
+
+In-App Purchases: Yes
+
+Ads: Yes
+
+Price: Free
+
+Website: gameapp.fly.dev
+
+### App Store
+
+Crawl Status: Success
+
+AppGoblin First Crawled: 2023-12-07
+
+AppGoblin Last Crawled: 2026-12-17
+
+### Ads & App-Ads.txt
+
+Ads.txt Last Crawled: 2025-10-17
+
+Ads.txt Crawl Status: Success
+
+4.22★
+
+Ratings: 18K
+
+5★
+
+4★
+
+3★
+
+2★
+
+1★
+
+#### Screenshots
+
+#### App Description
+
+Future World is on the way!
+
+Reborn as a DEEEER after losing consciousness for saving a deer!
+
+DEEEER Simulator: Future World is live! Continue your chaotic experience in the Future World!
+
+New enemies incoming! Human-shaped goats! Robotic bears! Enemies from the Modern World now have the powers you had never seen before!
+
+Is the DEEEER still able to have a nice and slow life in the future city?! Be the DEEEER in the Future World!
+
+Data also available via the AppGoblin MCP and API (/api/v1/apps/{store_id}).

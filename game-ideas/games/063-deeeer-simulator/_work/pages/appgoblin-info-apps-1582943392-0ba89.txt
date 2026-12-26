@@ -1,0 +1,66 @@
+ADDRESS: https://appgoblin.info/apps/1582943392
+READ ON: 2026-12-25
+
+# null iOS Analytics
+
+#
+
+Add to Compare
+
+⚠ This app was removed from the US App Store and is no longer live.
+
+## Summary
+
+is a mobile iOS app .
+
+## SDKs Summary
+
+App not yet scanned for SDKs.
+
+### App Details
+
+Store ID: 1582943392
+
+First Released:
+
+Store Last Updated:
+
+App Store Category:
+
+In-App Purchases: No
+
+Ads: No
+
+Price: Unknown
+
+### App Store
+
+Crawl Status: Failed
+
+AppGoblin First Crawled: 2025-02-12
+
+AppGoblin Last Crawled: 2026-12-10
+
+### Ads & App-Ads.txt
+
+App does not have ads.
+
+0★
+
+Ratings:
+
+5★
+
+4★
+
+3★
+
+2★
+
+1★
+
+#### Screenshots
+
+#### App Description
+
+Data also available via the AppGoblin MCP and API (/api/v1/apps/{store_id}).

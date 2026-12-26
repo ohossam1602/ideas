@@ -1,0 +1,8 @@
+exec(open("D:/Omar Games/games/061-octodad-dadliest-catch/_work/tmp/find.py", encoding="utf-8").read())
+rsearch(r"40 min|an hour (just )?(to|trying)|over an hour|hour[^.]{0,30}(shed|tie)", 6, 90)
+rsearch(r"2[.,]09|14 ?(€|eur|euro)", 4, 120)
+rsearch(r"through the floor|fell through|clipp?ed through", 4, 100)
+rsearch(r"trackpad|touchpad|macbook", 6, 90)
+rsearch(r"awful|forge?tt?able|trees and animals|feel pain", 6, 80)
+rsearch(r"childish|immature|детск\w+ (сюжет|игр)", 4, 80, kind="negative")
+rsearch(r"(6|six|8|eight|10|ten)[ -]?(to \d+ )?hours[^.]{0,60}(100|all|achiev|complet)|100%[^.]{0,60}hours", 6, 80)

@@ -1,0 +1,88 @@
+ADDRESS: https://store.steampowered.com/feeds/news/app/327890/
+READ ON: 2026-12-25
+
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated on Fri, 25 Dec 2026 00:28:30 -0800 -->
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <atom:link href="https://store.steampowered.com/news/app/327890/" rel="self" type="application/rss+xml" />
+    <title>327890 RSS Feed</title>
+    <link><![CDATA[https://store.steampowered.com/news/app/327890/]]></link>
+    <description><![CDATA[Events and Announcements for 327890]]></description>
+    <language>en-us</language>
+    <generator>Steam News RSS</generator>
+    <item>
+      <title>Wallpapers, get your wallpapers!</title>
+      <description>Just in-case you missed it, we wanted to create a post about the new wallpapers we've added for all owners of &lt;i&gt;I Am Bread&lt;/i&gt;, to celebrate the launch of &lt;i&gt;I Am Fish&lt;/i&gt;.&lt;br&gt;&lt;br&gt;All owners of &lt;i&gt;I Am Bread&lt;/i&gt; on Steam have received these wallpapers for free in an update that was released for the game last week. We hope you enjoy them!</description>
+      <link><![CDATA[https://store.steampowered.com/news/app/327890/view/5567001936046825080]]></link>
+      <pubDate>Tue, 21 Sep 2021 12:17:22 +0000</pubDate>
+      <guid isPermaLink="true">https://store.steampowered.com/news/app/327890/view/5567001936046825080</guid>
+      <enclosure url="https://clan.akamai.steamstatic.com/images/7254877/03db2c76a5f1d02fcd8ca68cb95d1e9797e6310b.jpg" length="0" type="image/jpeg" />
+    </item>
+    <item>
+      <title>The O-FISH-AL Sequel to I Am Bread Is Here!</title>
+      <description>&lt;i&gt;I Am Fish&lt;/i&gt;, the O-FISH-AL sequel to I Am Bread has finally arrived!&lt;br&gt;&lt;br&gt;&lt;img src=&quot;https://clan.akamai.steamstatic.com/images/7254877/28199c0610fd14bbb65c495e1a66439e3bc7fec8.jpg&quot; /&gt;&lt;br&gt;&lt;br&gt;A little less than 2 years ago, as part of a game jam, a handful of Bossians were exploring a flapping mechanic to navigate seagulls. Out of curiosity they applied it to a fish model and asked themselves:&lt;br&gt; &lt;br&gt;&lt;i&gt;Wouldn’t it be fun to navigate through the world this way from a fish’s perspective? Could we build bridges between I Am Bread and Surgeon Simulator and this game to create a wider universe...?&lt;/i&gt; &lt;br&gt;&lt;br&gt;A prototype (and a couple of playtests with our community) later, we knew that we had something at hand that could be as quirky and fun as lovable!&lt;br&gt;&lt;br&gt;In June 2020 we assembled a small team of 6 people to kick-off pre-production for what would become &lt;i&gt;I Am Fish&lt;/i&gt;. Over the course of one year, we grew the team up to 34 people across all disciplines, countries and timezones. The teams diversity and passion for the project made it possible to not only build the colorful game you are about to experience but also allowed us to bring in a broad variety of ideas with challenging puzzles and memorable moments!&lt;br&gt;&lt;br&gt;What's more, everyone who owns &lt;i&gt;I Am Bread&lt;/i&gt; on Steam will automatically receive some pretty damn &lt;i&gt;pretty&lt;/i&gt; desktop wallpapers, if we do say so ourselves!&lt;br&gt;&lt;br&gt;We truly believe that those of you who loved &lt;i&gt;I Am Bread&lt;/i&gt; for its zany physics and loaf-able puzzles will find just as much to love with &lt;i&gt;I Am Fish&lt;/i&gt;.&lt;br&gt;</description>
+      <link><![CDATA[https://store.steampowered.com/news/app/327890/view/2860338461985360063]]></link>
+      <pubDate>Thu, 16 Sep 2021 14:01:29 +0000</pubDate>
+      <guid isPermaLink="true">https://store.steampowered.com/news/app/327890/view/2860338461985360063</guid>
+      <enclosure url="https://clan.akamai.steamstatic.com/images/7254877/28199c0610fd14bbb65c495e1a66439e3bc7fec8.jpg" length="0" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Play Pigeon Simulator, I Am Fish and Trash Bandits FOR FREE with Bossa Presents</title>
+      <description>Hello Bread Loavers,&lt;br&gt;&lt;br&gt;At Bossa Studios we've just announced three new games: Pigeon Simulator, I Am Fish and Trash Bandits and you can &lt;b&gt;play all of them FOR FREE right now&lt;/b&gt;.&lt;br&gt;&lt;br&gt;Prototypes of these three games have been launched on our Bossa Presents site: &lt;a class=&quot;bb_link&quot; href=&quot;https://steamcommunity.com/linkfilter/?u=https%3A%2F%2Fwww.bossapresents.com%2F&quot; target=&quot;_blank&quot; rel=&quot; noopener&quot; &gt;https://www.bossapresents.com/&lt;/a&gt; so head on over and download the launcher.&lt;br&gt;&lt;br&gt;Play the games and let us know which one you’d like us to turn into a full-blown release. As we can’t make our minds up for love nor money.&lt;br&gt;&lt;br&gt;Check out the three prototypes in action!&lt;br&gt;&lt;br&gt;&lt;div onclick=&quot;javascript:ReplaceWithYouTubeEmbed( this );&quot; data-youtube=&quot;LIvqVkxntyc&quot; class=&quot;sharedFilePreviewYouTubeVideo sizeFull&quot;&gt;&lt;img class=&quot;sharedFilePreviewYouTubeVideo sizeFull&quot; src=&quot;https://steamcommunity.com/public/shared/images/responsive/youtube_16x9_placeholder.gif&quot;/&gt;&lt;iframe src=&quot;https://www.youtube-nocookie.com/embed/LIvqVkxntyc?fs=1&amp;modestbranding=1&amp;rel=0&quot; allowFullScreen=&quot;1&quot; frameBorder=&quot;0&quot;&gt;&lt;/iframe&gt;&lt;/div&gt;&lt;br&gt;&lt;br&gt;&lt;br&gt;&lt;img src=&quot;https://clan.akamai.steamstatic.com/images/4546314/6c200a5c5b6300f50c096cc0fbbcdd2e8f814679.jpg&quot; /&gt;&lt;br&gt;Pigeon Simulator sets players loose on an unsuspecting city to wreak feathery havoc solo or with up to 3 friends in local co-op. Steal food, poop on your enemies and build nests to raise the next generation.&lt;br&gt;&lt;br&gt;&lt;br&gt;&lt;br&gt;&lt;img src=&quot;https://clan.akamai.steamstatic.com/images/4546314/8c9ff9f2a60498e16a5f83986d15f69edfdbe0af.jpg&quot; /&gt;&lt;br&gt;&lt;b&gt;It's the Spiritual Successor to I Am Bread!&lt;/b&gt; I Am Fish sees players attempt to navigate one plucky goldfish through a series of traps, trials and tribulations in its epic journey back to the ocean. &lt;br&gt;&lt;br&gt;&lt;br&gt;&lt;br&gt;&lt;img src=&quot;https://clan.akamai.steamstatic.com/images/4546314/0049d002994ce7feeb3d050c49db5e0d5757951e.png&quot; /&gt;&lt;br&gt;Trash Bandits is a local co-op race against the clock to collect as much rubbish as possible. Load up the truck and race to the next pick-up spot, all the while outfoxing the competition! &lt;br&gt;&lt;br&gt;&lt;b&gt;Head on over to &lt;a class=&quot;bb_link&quot; href=&quot;https://steamcommunity.com/linkfilter/?u=https%3A%2F%2Fwww.bossapresents.com%2F&quot; target=&quot;_blank&quot; rel=&quot; noopener&quot; &gt;&lt;b&gt;Bossa Presents&lt;/b&gt;&lt;/a&gt;, start playing, and let us know what you think!&lt;/b&gt;&lt;br&gt;&lt;br&gt;</description>
+      <link><![CDATA[https://store.steampowered.com/news/app/327890/view/1649933278133194960]]></link>
+      <pubDate>Wed, 30 Oct 2019 18:19:20 +0000</pubDate>
+      <guid isPermaLink="true">https://store.steampowered.com/news/app/327890/view/1649933278133194960</guid>
+      <enclosure url="https://clan.akamai.steamstatic.com/images/7254877/272bacdd16275a372b275d56328627bbfab382ef.jpg" length="0" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Fancy Helping us Make Our Next Game?</title>
+      <description>&lt;img src=&quot;https://steamcdn-a.akamaihd.net/steamcommunity/public/images/clans/4546314/3eefdb70e6b5bf37e7fc84d2ca7191836d168b8e.png&quot; /&gt;&lt;br&gt;&lt;br&gt;Here at Bossa, we want to make games that you’ll enjoy. End of. Otherwise, what’s the point, right? So it makes sense that we get YOU to help make them with us. &lt;br&gt;&lt;br&gt;&lt;br&gt;Enter the &lt;b&gt;Creator Club&lt;/b&gt; - a group of like-minded and also &lt;i&gt;not&lt;/i&gt;-so-like-minded individuals who want to help us make the very best games we can… and &lt;b&gt;anyone can join! &lt;/b&gt;&lt;br&gt;&lt;br&gt;&lt;br&gt;From gaming surveys, to polls, to exclusive playtests, this is a chance to not only play upcoming games before &lt;i&gt;anyone &lt;/i&gt;else, but to truly help shape the vision of those games, too.&lt;br&gt;&lt;br&gt;&lt;br&gt;Sound good? Then click on the link below to sign up, and we’ll be in touch soon!&lt;br&gt;&lt;br&gt;Sign up here &gt;&gt;&gt; &lt;a class=&quot;bb_link&quot; href=&quot;https://steamcommunity.com/linkfilter/?u=https%3A%2F%2Fwww.bossastudios.com%2Fcreator-club%2F&quot; target=&quot;_blank&quot; rel=&quot; noopener&quot; &gt;https://www.bossastudios.com/creator-club/&lt;/a&gt;</description>
+      <link><![CDATA[https://store.steampowered.com/news/app/327890/view/4033492738904749467]]></link>
+      <pubDate>Tue, 12 Mar 2019 16:25:15 +0000</pubDate>
+      <guid isPermaLink="true">https://store.steampowered.com/news/app/327890/view/4033492738904749467</guid>
+    </item>
+    <item>
+      <title>Worlds Adrift - NEW FOUNDATIONS</title>
+      <description>&lt;img src=&quot;https://steamcdn-a.akamaihd.net/steamcommunity/public/images/clans/7254877/2f75dc5d3301cf94ca0a20aba9972891dbf1598b.jpg&quot; /&gt;&lt;br&gt;&lt;br&gt;OUT NOW, New Foundations not only introduces the long-requested PvE Server - allowing for a more exploration-based style of play - but marks the largest addition of new features (including cooking, expanded customisation, and Haven; a tutorial starting zone) since Worlds Adrift launched into Early Access last May!&lt;br&gt;&lt;br&gt;Experience the Community-Crafted MMO Now!!</description>
+      <link><![CDATA[https://store.steampowered.com/news/app/327890/view/4033492738904749554]]></link>
+      <pubDate>Mon, 15 Oct 2018 15:32:09 +0000</pubDate>
+      <guid isPermaLink="true">https://store.steampowered.com/news/app/327890/view/4033492738904749554</guid>
+    </item>
+    <item>
+      <title>NEW Surgeon Simulator CPR TRAILER!!</title>
+      <description>&lt;img src=&quot;https://steamcdn-a.akamaihd.net/steamcommunity/public/images/clans/7254877/f4741a788ef1f90d89d61dc3a462818ab390a340.png&quot; /&gt;&lt;br&gt;&lt;br&gt;Sit down. Buckle up. And grab that sick bag...&lt;br&gt;&lt;br&gt;As it’s all aboard for the brand-new Surgeon Simulator CPR Trailer, arriving this Autumn on Nintendo Switch!&lt;br&gt;&lt;br&gt;&lt;br&gt;Watch here 👉&lt;a class=&quot;bb_link&quot; href=&quot;https://www.youtube.com/watch?v=TFZJctZG7BM&quot; target=&quot;_blank&quot; rel=&quot;&quot; &gt;https://www.youtube.com/watch?v=TFZJctZG7BM&lt;/a&gt;&lt;br&gt;&lt;br&gt;...and for more info, check out the official site now 👉 &lt;a class=&quot;bb_link&quot; href=&quot;https://steamcommunity.com/linkfilter/?u=https%3A%2F%2Fwww.surgeonsim.com%2Fsurgeon-simulator-cpr&quot; target=&quot;_blank&quot; rel=&quot; noopener&quot; &gt;https://www.surgeonsim.com/surgeon-simulator-cpr&lt;/a&gt;</description>
+      <link><![CDATA[https://store.steampowered.com/news/app/327890/view/4033492738904749657]]></link>
+      <pubDate>Thu, 16 Aug 2018 13:14:55 +0000</pubDate>
+      <guid isPermaLink="true">https://store.steampowered.com/news/app/327890/view/4033492738904749657</guid>
+    </item>
+    <item>
+      <title>Surgeon Simulator - BONE-SHATTERING NEWS!!</title>
+      <description>&lt;img src=&quot;https://steamcdn-a.akamaihd.net/steamcommunity/public/images/clans/7254877/3fe1997c3d6d82a4e4a6d8038005c8f4ec104063.jpg&quot; /&gt;&lt;br&gt;&lt;br&gt;&lt;br&gt;Let us know when it... clicks.&lt;br&gt;&lt;br&gt;Watch now 👇&lt;br&gt;&lt;br&gt;&lt;a class=&quot;bb_link&quot; href=&quot;https://www.youtube.com/watch?v=D0OZgo7Bm6k&quot; target=&quot;_blank&quot; rel=&quot;&quot; &gt;https://www.youtube.com/watch?v=D0OZgo7Bm6k&lt;/a&gt;</description>
+      <link><![CDATA[https://store.steampowered.com/news/app/327890/view/4033492738904749752]]></link>
+      <pubDate>Fri, 06 Jul 2018 14:05:57 +0000</pubDate>
+      <guid isPermaLink="true">https://store.steampowered.com/news/app/327890/view/4033492738904749752</guid>
+    </item>
+    <item>
+      <title>WIN the ULTIMATE BOSSA BUNDLE for YOU &amp; THREE FRIENDS!!!</title>
+      <description>&lt;img src=&quot;https://steamcdn-a.akamaihd.net/steamcommunity/public/images/clans/7254877/4598ea704b4e8edac2df049a32682e34703493a9.png&quot; /&gt;&lt;br&gt;&lt;br&gt;HEADS UP: very exciting Surgeon Simulator news landing later TODAY!! 😬&lt;br&gt;&lt;br&gt;In the meantime, get on over to the game's official Twitter page for a chance to bag yo'self the ultimate Bossa bundle, including a copy of Surgeon Simulator, I am Bread &amp; Deep Dungeons of Doom, for YOU &amp; THREE mates! 💉🍞⚔️&lt;br&gt;&lt;br&gt;ENTER HERE 👉&lt;a class=&quot;bb_link&quot; href=&quot;https://twitter.com/surgeonsim/status/1014829995892457473&quot; target=&quot;_blank&quot; rel=&quot;&quot; &gt;https://twitter.com/surgeonsim/status/1014829995892457473&lt;/a&gt;</description>
+      <link><![CDATA[https://store.steampowered.com/news/app/327890/view/4033492738904749866]]></link>
+      <pubDate>Fri, 06 Jul 2018 08:10:53 +0000</pubDate>
+      <guid isPermaLink="true">https://store.steampowered.com/news/app/327890/view/4033492738904749866</guid>
+    </item>
+    <item>
+      <title>Worlds Adrift - Out Now in Early Access!</title>
+      <description>&lt;img src=&quot;https://i.imgur.com/LD9TQzM.gif&quot; /&gt;&lt;br&gt;&lt;br&gt;After four years of development, and a boatload of anticipation, the world’s first Community-Crafted MMO, Worlds Adrift, begins its journey into Early Access today!&lt;br&gt;&lt;br&gt;Created by Bossa Studios, the brains behind the acclaimed Surgeon Simulator and I am Bread, Worlds Adrift is our most ambitious game yet, offering an entirely user-generated environment, with a completely unscripted style of play. &lt;br&gt;&lt;br&gt;Previously in Closed Beta, Worlds Adrift today launches into Early Access and begins a new chapter in its development. &lt;br&gt;&lt;br&gt;To celebrate this milestone Worlds Adrift now includes a new culture - the Kioki Unity - and over 100 new islands from our Island Creator community.  For a quick preview of some of the new Kioki islands take a look at the GIF above!&lt;br&gt;&lt;br&gt;Worlds Adrift will continue to evolve throughout Early Access, based on the extensive feedback you, our loyal band of Travellers, continue to provide.  To follow progress and receive the latest updates sign up to our &lt;a class=&quot;bb_link&quot; href=&quot;https://steamcommunity.com/linkfilter/?u=https%3A%2F%2Fwww.worldsadrift.com%2F&quot; target=&quot;_blank&quot; rel=&quot; noopener&quot; &gt;newsletter&lt;/a&gt; and follow our &lt;a class=&quot;bb_link&quot; href=&quot;https://steamcommunity.com/linkfilter/?u=https%3A%2F%2Fwww.worldsadrift.com%2Froadmap%2F&quot; target=&quot;_blank&quot; rel=&quot; noopener&quot; &gt;Roadmap.&lt;/a&gt;&lt;br&gt;&lt;br&gt;See you in the Skies!&lt;br&gt;&lt;br&gt;&lt;b&gt;EXPLORE. BUILD. UNITE.&lt;/b&gt;&lt;br&gt;&lt;br&gt;Worlds Adrift  is launching with the latest build, 0.2.0, updates include:&lt;br&gt;&lt;ul class=&quot;bb_ul&quot;&gt;&lt;li&gt;Additional servers for both US and EU regions&lt;br&gt;&lt;/li&gt;&lt;li&gt;The world has been wiped, and will launch with a brand new layout with brand new islands&lt;br&gt;&lt;/li&gt;&lt;li&gt;The new world is now separated into two diverse cultural regions; Saborian and Kioki, the &lt;/li&gt;&lt;li&gt;latter bringing with it all-new music and assets&lt;br&gt;&lt;/li&gt;&lt;li&gt;Numerous new clothing items from Sabor, Bandinia, Ishgiru, Karem, Pin&lt;br&gt;&lt;/li&gt;&lt;li&gt;A brand new in-game feedback form&lt;br&gt;&lt;/li&gt;&lt;li&gt;Multiple bug fixes&lt;br&gt;&lt;/li&gt;&lt;li&gt;Probably new ones...&lt;br&gt;&lt;/li&gt;&lt;li&gt;VFX and SFX improvements&lt;/li&gt;&lt;/ul&gt;</description>
+      <link><![CDATA[https://store.steampowered.com/news/app/327890/view/4033492738904749982]]></link>
+      <pubDate>Thu, 17 May 2018 17:00:07 +0000</pubDate>
+      <guid isPermaLink="true">https://store.steampowered.com/news/app/327890/view/4033492738904749982</guid>
+    </item>
+    <item>
+      <title>Worlds Adrift EA Launch - World’s First Live Stream in the SKY!</title>
+      <description>&lt;img src=&quot;https://imgur.com/Ctwok5k.gif&quot; /&gt;&lt;br&gt;&lt;br&gt;Join the Worlds Adrift team and a group of brave explorers as we soar up to 150ft in the air for an exciting launch day stream from 12pm - 6pm BST... on the deck of a sky ship brought to life!&lt;br&gt;&lt;br&gt;In a World’s first (the real world that is), Bossa and friends will be celebrating the launch of Worlds Adrift by streaming the game suspended high over the beautiful London skyline.&lt;br&gt;Coming out of Closed Beta, Worlds Adrift launches into Early Access and begins a new chapter in its story. &lt;br&gt;&lt;br&gt;Watch here it LIVE here:  &lt;a class=&quot;bb_link&quot; href=&quot;https://steamcommunity.com/linkfilter/?u=https%3A%2F%2Fwww.twitch.tv%2Fbossastudios&quot; target=&quot;_blank&quot; rel=&quot; noopener&quot; &gt;https://www.twitch.tv/bossastudios&lt;/a&gt; &lt;br&gt;</description>
+      <link><![CDATA[https://store.steampowered.com/news/app/327890/view/4033492738904750084]]></link>
+      <pubDate>Thu, 17 May 2018 11:11:16 +0000</pubDate>
+      <guid isPermaLink="true">https://store.steampowered.com/news/app/327890/view/4033492738904750084</guid>
+    </item>
+  </channel>
+</rss>

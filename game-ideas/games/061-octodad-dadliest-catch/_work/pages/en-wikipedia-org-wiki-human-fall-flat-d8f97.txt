@@ -1,0 +1,174 @@
+ADDRESS: https://en.wikipedia.org/wiki/Human:_Fall_Flat
+READ ON: 2026-12-25
+
+# Human: Fall Flat - Wikipedia
+
+From Wikipedia, the free encyclopedia
+
+2016 video game
+
+2016 video game
+| Human: Fall Flat
+
+| Developer | No Brakes Games
+| Publishers | Curve Digital 505 Games (iOS, Android)
+| Director | Tomas Sakalauskas
+| Producer | Tomas Sakalauskas
+| Writer | Tomas Sakalauskas
+| Engine | Unity
+| Platforms | Windows macOS Linux PlayStation 4 Xbox One Nintendo Switch iOS Android Stadia Xbox Series X/S PlayStation 5 Nintendo Switch 2
+| Release | 22 July 2016; ; Windows, macOS, Linux; 22 July 2016; PlayStation 4; 9 May 2017; Xbox One; 12 May 2017; Nintendo Switch; 7 December 2017; iOS, Android; 26 June 2019; Stadia; 1 October 2020; Xbox Series X/S; 28 May 2021; PlayStation 5; 24 June 2021; Nintendo Switch 2; 19 March 2026
+| Genre | Puzzle-platform
+| Modes | Single-player, multiplayer
+
+Human: Fall Flat is a 2016 puzzle-platform game developed by Lithuanian studio No Brakes Games and published by Curve Digital. It was initially released for Microsoft Windows, macOS, and Linux in July 2016, and received ports for PlayStation 4, PlayStation 5, Xbox One, Xbox Series X/S, Nintendo Switch, Google Stadia, and iOS and Android over the next several years and also was released on the Nintendo Switch 2 on 19 March 2026.
+
+The game received mixed reviews from critics, though the replayability of the puzzles and comedic animations were praised. The game has sold more than 58 million copies as of December 2025, making it one of the best selling video games of all-time. A sequel, Human: Fall Flat 2, is in development.
+
+## Gameplay
+
+Human: Fall Flat is a physics puzzle game where players play a customizable human, referred to in-game as Bob. Players can make him grab objects and climb up ledges using both his arms and looking with his head.
+
+Bob interacting with a physics object
+
+Although Bob's standard appearance is a featureless, minimalist all-white human with a baseball cap, players are able to customize him to their liking, painting his body in a different array of colors and dressing him in a variety of costumes.
+
+The game is open-ended. Each level is themed differently, each containing multiple solutions to their unique puzzles. Various remotes hidden in the game's early levels cause instructional videos to appear, helping players learn the gameplay and ultimately solve the puzzles.
+
+## Development
+
+Human: Fall Flat was developed by Tomas Sakalauskas, founder of Lithuanian studio No Brakes Games. In 2012, Sakalauskas abandoned his work in IT to try video game development. Initially Sakalauskas concentrated on making mobile games although he ran out of money partway through; this, combined with him questioning the ethics of the freemium model of most mobile games, led him instead to turn development towards a PC game. Sakalauskas has stated that Human: Fall Flat was his "last shot at gaming".
+
+The game began life as a prototype for Intel's RealSense motion sensing camera, though Sakalauskas eventually realized that the game would work better with traditional control and transitioned away from the device. Sakalauskas set out to make the game in the vein of a puzzle game similar to Limbo or Portal, however, when playtesting the game with his son Sakalauskas noted that "he did everything possible not to solve puzzles", instead just having fun with the physics engine. This caused Sakalauskas to change his approach and make the puzzles "not really watertight". Initially the game was only single player. Although Sakalauskas received several requests for a multiplayer mode, he felt the physics involved would make online play impossible; however, he eventually formed a solution using technology from Nvidia, and in October 2017, an online multiplayer feature was added, allowing up to eight people to play online or by LAN.
+
+The game was released as a prototype on Itch.io after which many prominent streamers began promoting it, prompting Sakalauskas to release a Steam version nine months later. PlayStation 4 and Xbox One versions followed in May 2017 with a Nintendo Switch version that December. A port to mobile platforms developed by Codeglue and published by 505 Games supporting iOS and Android was released on 26 June 2019. A Stadia port by Lab42 released on 1 October 2020, followed by Xbox Series X/S and PlayStation 5 versions the following year. The game was released on the Nintendo Switch 2 on 19 March 2026.
+
+## Reception
+
+Reception
+
+Aggregate scores
+| Aggregator | Score
+| Metacritic | PC: 70/100 PS4: 67/100 XONE: 73/100 NS: 65/100
+| OpenCritic | 39% recommend
+
+Review scores
+| Publication | Score
+| Destructoid | 8/10
+| Hardcore Gamer | 3.5/5
+| IGN | 7.9/10
+| Nintendo Life | 7/10
+| Nintendo World Report | 8/10
+| Pocket Gamer | 3.5/5
+| Push Square | 6/10
+
+### Critical reception
+
+Human: Fall Flat received "mixed or average" reviews, according to review aggregator website Metacritic. Fellow review aggregator OpenCritic assessed that the game received fair approval, being recommended by 39% of critics. Dan Stapleton of IGN recommended the game for watching rather than actually playing, praising the slapstick controls, humorous animations, and character customization. Zack Furniss of Destructoid enjoyed the replayability of the puzzles and praised the multiple solutions each puzzle provided.
+
+### Sales
+
+By February 2018, more than 2 million copies of the game had been sold across all platforms. According to Curve, the sales of the game were boosted with the addition of online multiplayer in late 2017; by early January 2018, the game had broken over 1 million units sold on the Windows version, but within a month, had seen an additional 700,000 sales. By June 2018, the game achieved over 4 million sales across all platforms.
+
+Human: Fall Flat was the first video game released by Super Rare Games, which is a limited-print company that physically publishes Nintendo Switch games. 5,000 copies were made available to order in March 2018. In Japan, the Nintendo Switch version of Human Fall Flat released by Teyon Japan, a subsidiary of Teyon, was the fourteenth best-selling game during its first week of release, with 5,241 copies sold.
+
+As of February 2021, the game had sold more than 25 million copies; part of these sales included the popularity of the game in China over 2020 after being released there through XD Inc and 505 Games, in part due to the game's popularity during the COVID-19 pandemic.
+
+As of March 2023, Human: Fall Flat had sold more than 40 million copies. By January 2025, the game had sold more than 55 million copies. By December of the same year, it reached 58 million copies.
+
+### Accolades
+| Year | Award | Category | Result | Ref.
+| 2017 | Develop Awards | New Games IP | Nominated |
+| The Independent Game Developers' Association Awards | Casual/Social Game | Nominated |
+| LT Game Awards 2017 | Game of the Year | Won |
+| 2018 | The Independent Game Developers' Association Awards | Best Audio Design | Nominated |
+| Best Casual Game | Won
+
+## Sequel
+
+In June 2023, Human: Fall Flat 2 was announced to be in development; unlike its predecessor, it is being published by Devolver Digital. It is scheduled for release for Windows and Nintendo Switch 2.
+
+## References
+- 1 2 3 "Why 2m sales means the Human: Fall Flat developer never has to work in IT again". GamesIndustry.biz. 15 February 2018. Retrieved 19 December 2018.
+- 1 2 Romano, Sal (19 March 2026). "Human Fall Flat – Nintendo Switch 2 Edition now available". Gematsu. Retrieved 20 March 2026.
+- 1 2 3 Donnelly, Joe (26 July 2016). "Seven ways Human Fall Flat will make you smile". PC Gamer. Retrieved 22 November 2017.
+- 1 2 3 Furniss, Zack (6 August 2016). "Review: Human: Fall Flat". Destructoid. Archived from the original on 6 August 2016. Retrieved 22 November 2017.
+- 1 2 3 Stapleton, Dan (28 July 2016). "Human: Fall Flat Review". IGN. Retrieved 22 November 2017.
+- ↑ Minguez, Cindy. "Human Fall Flat Review". TrueAchievements. Retrieved 8 January 2019.
+- 1 2 Robinson, Martin (27 February 2018). "How Human: Fall Flat rose up to become a smash hit". Eurogamer. Retrieved 27 September 2021.
+- 1 2 Aubrey, Dave (11 February 2021). "Human Fall Flat Interview With Tomas Sakalauskas, CEO Of No Brakes Games". TheGamer. Retrieved 27 September 2021.
+- ↑ Walker, John (2 February 2018). "How Human: Fall Flat has kept its head held high". Rock Paper Shotgun. Retrieved 27 September 2021.
+- ↑ Donnelly, Joe (31 October 2017). "Human Fall Flat adds 8-person online multiplayer". PC Gamer. Retrieved 9 December 2017.
+- ↑ Phillips, Tom (11 August 2017). "The Flame in the Flood, Human: Fall Flat headed to Nintendo Switch". Eurogamer. Retrieved 22 November 2017.
+- ↑ Holt, Kris (20 June 2019). "'Human Fall Flat' lands on iOS and Android June 26th". Engadget. Retrieved 20 June 2019.
+- ↑ Sholtz, Matthew (20 June 2019). "Human: Fall Flat is coming to Android thanks to a partnership between 505 Games and Curve Digital". Android Police. Retrieved 27 June 2019.
+- ↑ "Games". lab42.games. Retrieved 21 October 2021.
+- ↑ "This Week on Stadia: Six new free games plus Risk of Rain 2". Stadia Community Blog. 29 September 2020. Archived from the original on 4 October 2020. Retrieved 29 September 2020.
+- ↑ Peppiatt, Dom (24 June 2021). "Human: Fall Flat lands on PS5 today, supports Haptic Feedback". VG247. Retrieved 24 June 2021.
+- 1 2 "Human: Fall Flat for PC Reviews". Metacritic. CBS Interactive. Retrieved 22 November 2017.
+- 1 2 "Human: Fall Flat for PlayStation 4 Reviews". Metacritic. CBS Interactive. Retrieved 22 November 2017.
+- 1 2 "Human: Fall Flat for Xbox One Reviews". Metacritic. CBS Interactive. Retrieved 13 February 2019.
+- 1 2 "Human: Fall Flat for Switch Reviews". Metacritic. CBS Interactive. Retrieved 13 February 2019.
+- 1 2 "Human: Fall Flat". OpenCritic. Retrieved 1 November 2025.
+- ↑ Whittaker, Matt (31 July 2016). "Review: Human: Fall Flat". Hardcore Gamer. Retrieved 24 February 2022.
+- ↑ McMahon, Conor (17 December 2017). "Human: Fall Flat Review (Switch eShop)". Nintendo Life. Nlife Media. Retrieved 13 February 2019.
+- ↑ Koopman, Daan (11 December 2017). "Human: Fall Flat Review". Nintendo World Report. Retrieved 13 February 2019.
+- ↑ Sowden, Emily (2 January 2018). "Human: Fall Flat review - Toddler simulator 2017?". Pocket Gamer. Steel Media Ltd. Retrieved 24 February 2022.
+- ↑ Fitzgerald, Simon (9 May 2017). "Human: Fall Flat Review (PS4)". Push Square. Retrieved 24 February 2022.
+- ↑ Calvin, Alex (8 January 2018). "Curve Digital's Human: Fall Flat surpasses 1m sales on Steam". PC Games Insider. Retrieved 17 February 2018.
+- ↑ Calvin, Alex (15 February 2018). "Human: Fall Flat hits 1.7m sales on PC". PC Games Insider. Retrieved 17 February 2018.
+- ↑ Bensen, Julian (20 February 2018). "Why Human: Fall Flat's success is "f***ing crazy"". PCGamesN. Retrieved 20 February 2018.
+- ↑ "Physics-based puzzle platformer Human: Fall Flat smashes sales charts with four million units sold". Plan of Attack. 19 June 2018. Retrieved 22 September 2018.
+- ↑ "Super Rare Games". Retrieved 21 April 2018.
+- ↑ Romano, Sal (2 July 2020). "Famitsu Sales: 6/22/20 – 6/28/20 [Update]". Gematsu. Retrieved 2 July 2020.
+- ↑ Peppiatt, Dom (11 February 2021). "Human: Fall Flat tops 25 million sales, gets Chinese New Year event to celebrate". VG247. Retrieved 11 February 2021.
+- ↑ Stanton, Rich (9 March 2023). "Remember Human: Fall Flat? Turns out over 40 million humans paid up". PC Gamer. Retrieved 11 May 2023.
+- ↑ Hore, Jamie (31 January 2025). "Indie platformer Human Fall Flat has sold a colossal 55 million copies". PCGamesN. Retrieved 31 January 2025.
+- ↑ "The Christmas Lobby is Here!". 1 December 2025. Retrieved 28 January 2026.
+- ↑ Cleaver, Sean (12 May 2017). "Develop Awards 2017: The Finalists". MCV. Retrieved 19 November 2018.
+- ↑ Cleaver, Sean (12 July 2017). "Guerrilla Games win Studio of the Year at the Develop Awards 2017". MCV. Retrieved 19 November 2018.
+- ↑ "2017 Winners". The Independent Game Developers' Association. 2 November 2017. Retrieved 22 September 2018.
+- ↑ "History 2017". Lithuanian Game Industry Awards. Retrieved 13 July 2024.
+- ↑ Stephenson, Suzi (19 September 2018). "TIGA Announces Games Industry Awards 2018 Finalists". The Independent Game Developers' Association. Retrieved 22 September 2018.
+- ↑ "2018 Winners". The Independent Game Developers' Association. 1 November 2018. Retrieved 2 November 2018.
+- ↑ Bankhurst, Adam (8 June 2023). "Devolver Direct 2023: Everything Announced". IGN. Archived from the original on 17 April 2025. Retrieved 17 April 2025.
+- ↑ Dompier, Miles (8 June 2023). "Human Fall Flat 2 is real, and we're here for it". Windows Central. Retrieved 8 June 2023.
+- ↑ Romano, Sal (2 April 2025). "Human Fall Flat 2 adds Switch 2 version". Gematsu. Archived from the original on 7 April 2025. Retrieved 17 April 2025.
+
+## External links
+- Official website
+
+Retrieved from "https://en.wikipedia.org/w/index.php?title=Human:_Fall_Flat&oldid=1387792401"
+
+Categories:
+- 2016 video games
+- 505 Games games
+- Android (operating system) games
+- Curve Games games
+- IOS games
+- Indie games
+- Lab42 games
+- Multiplayer and single-player video games
+- Nintendo Switch games
+- Nintendo Switch 2 games
+- Physics-based video games
+- PlayStation 4 Pro enhanced games
+- PlayStation 4 games
+- PlayStation 5 games
+- Puzzle-platformers
+- Split-screen multiplayer games
+- Stadia games
+- Teyon games
+- Video games developed in Lithuania
+- Windows games
+- Xbox Cloud Gaming games
+- Xbox One games
+- Xbox Series X and Series S games
+
+Hidden categories:
+- Articles with short description
+- Short description matches Wikidata
+- Use dmy dates from April 2025
+- Articles using Infobox video game using locally defined parameters
+- Articles using Wikidata infoboxes with locally defined images
+- Articles using Video game reviews template in single platform mode

@@ -1,0 +1,46 @@
+ADDRESS: https://steamspy.com/api.php?request=appdetails&appid=1018800
+READ ON: 2026-12-25
+
+{
+ "appid": 1018800,
+ "name": "DEEEER Simulator: Your Average Everyday Deer Game",
+ "developer": "Gibier Games",
+ "publisher": "PLAYISM",
+ "score_rank": 88,
+ "positive": 4154,
+ "negative": 333,
+ "userscore": 92,
+ "owners": "200,000 .. 500,000",
+ "average_forever": 144,
+ "average_2weeks": 0,
+ "median_forever": 143,
+ "median_2weeks": 0,
+ "price": "1499",
+ "initialprice": "1499",
+ "discount": "0",
+ "ccu": 5,
+ "languages": "English, Japanese, Simplified Chinese, Traditional Chinese, French, Italian, German, Spanish - Spain, Portuguese - Brazil, Russian, Korean",
+ "genre": "Action, Casual, Indie, Simulation",
+ "tags": {
+  "Exploration": 385,
+  "Sandbox": 378,
+  "Funny": 374,
+  "Physics": 373,
+  "Third Person": 358,
+  "Cute": 346,
+  "Parody ": 338,
+  "Surreal": 323,
+  "Open World": 318,
+  "Horses": 313,
+  "Simulation": 305,
+  "Action": 302,
+  "Comedy": 298,
+  "Memes": 291,
+  "Casual": 288,
+  "Fantasy": 287,
+  "Destruction": 283,
+  "Adventure": 283,
+  "Singleplayer": 276,
+  "Indie": 238
+ }
+}

@@ -1,0 +1,5 @@
+exec(open("D:/Omar Games/games/061-octodad-dadliest-catch/_work/tmp/find.py", encoding="utf-8").read())
+show("P162", r"领带|小时", 90)
+show("P887", r"shed|roof|tie|40|hour", 120)
+show("P893", r"rage", 120)
+psearch(r"(20|30|twenty|thirty)[- ]?(to (30|thirty)[- ])?min", "pages/*.txt", 8, 90)

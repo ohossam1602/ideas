@@ -1,0 +1,15 @@
+E=[
+('**How often:** about 150 of 310 (48%); even 235 of 992 happy players (24%) call it short.','**How often:** about 150 of 310 (48%); of the 992 happy players about 150 to 230 (15 to 23%) call it short or ask for more (estimate from word searches and 140 reviews read at random).'),
+('**How often:** about 90 (29%), plus 138 happy ones (14%) who say "wait for a sale".','**How often:** about 90 (29%), plus about 50 happy ones (5%) who advise buying it on sale (sale and full-price words searched in all languages, the hits read).'),
+('**How often:** at least 40 negative and 36 positive reviews use words like boring or repetitive (word search).','**How often:** at least 40 negative and about 20 happy reviews call it boring or repetitive (word search in all languages, the hits read).'),
+('**How often:** 35 (11%); of these nearly all call Goat Simulator the better one.','**How often:** 35 (11%); most of them, about 27, call Goat Simulator the better one.'),
+('**How often:** 17 (5%); seven of them stuck on choosing the language.','**How often:** at least 16 (5%); seven of them stuck on choosing the language.'),
+('**How often:** 16 (5%).','**How often:** at least 15 (5%).'),
+('**How often:** 9 (3%), and several fans.','**How often:** at least 10 (3%), and several fans.'),
+('### 12. The trailer shows more than the game\n\n**How often:** 10 (3%).','### 12. The trailer shows more than the game\n\n**How often:** at least 9 (3%).'),
+('**How often:** 11 (4%).','**How often:** at least 9 (3%).'),
+('### 14. Better to watch than to play\n\n**How often:** 10 (3%).','### 14. Better to watch than to play\n\n**How often:** at least 8 (3%).'),
+('**How often:** 7 (2%), and it is hidden in point 1','**How often:** at least 6 (2%), and it is hidden in point 1'),
+('Multiplayer or split screen (12 or more wishes, N255)','Multiplayer or split screen (about 8 wishes, N255)'),
+('Numbers are our own tallies; one review can count for several points.','Numbers are our own tallies, checked again with word searches in all languages and by reading hits; one review can count for several points. "At least" marks reviews found again one by one; there may be a few more in other words.'),
+]

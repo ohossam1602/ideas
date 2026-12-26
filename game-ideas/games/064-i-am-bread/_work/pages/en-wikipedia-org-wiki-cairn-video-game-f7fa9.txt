@@ -1,0 +1,212 @@
+ADDRESS: https://en.wikipedia.org/wiki/Cairn_(video_game)
+READ ON: 2026-12-25
+
+# Cairn (video game) - Wikipedia
+
+From Wikipedia, the free encyclopedia
+
+2026 video game
+
+2026 video game
+| Cairn
+
+| Developer | The Game Bakers
+| Publisher | The Game Bakers
+| Director | Emeric Thoa
+| Designer | Audrey Leprince
+| Artist | Mathieu Bablet
+| Writer | Mathieu Bablet
+| Composers | Martin Stig Andersen; Gildaa; The Toxic Avenger
+| Platforms | PlayStation 5; Windows; Nintendo Switch 2; Xbox Series X/S
+| Release | PS5, Windows 29 January 2026 Switch 2, Xbox Series X/S Early 2027
+| Genres | Simulation, adventure
+| Mode | Single-player
+
+Cairn is a 2026 simulation adventure video game developed and published by The Game Bakers. Players control Aava, a professional mountaineer who seeks to summit the mysterious Mount Kami. While her journey is mostly solitary, she encounters other climbers and inhabitants on the mountain and uncovers remnants of past expeditions along with a long-lost civilization. As a simulation game, players manually control each of Aava's limbs. The game also features elements commonly found in survival games, with players being tasked with managing Aava's hunger, thirst, and temperature. It also features a weather system and a day-night cycle, both of which affect gameplay difficulty.
+
+Development of the game started in 2020. Emeric Thoa served as its creative director, while comic book artist Mathieu Bablet was its art director and lead writer, and Martin Stig Andersen was its audio designer and co-composer. The Game Bakers described the game as a conclusion to its "trilogy on freedom", following Furi and Haven. The development team was inspired by climbing documentaries and the manga series The Summit of the Gods. They also consulted alpinists and visited Aiguille du Midi to learn about mountaineering. While The Game Bakers described it as a "survival climber" and compared Mount Kami to a long boss fight, the game was not designed to be punishing, with the team introducing various accessibility options. The game had a budget of €5 million.
+
+Announced in June 2024, the game was released on 29 January 2026 for PlayStation 5 and Windows. The game received generally positive reviews, with critics praising its simulation gameplay, story, and art direction, though Aava's characterization and the game's technical issues were criticized. The game sold over 200,000 copies in three days. The Game Bakers planned to support the game with free downloadable content packs under the banner "On the Trail", with the first update, "Deep Water", set to be released in mid 2026. The game is set to release on Nintendo Switch 2 and Xbox Series X/S in early 2027.
+
+## Gameplay
+
+In Cairn, players must manually position the limbs of a mountaineer as she attempts to summit a mountain.
+
+Cairn is a rock climbing simulation video game played from a third-person perspective. In the game, the player assumes control of Aava, a professional mountaineer who aspires to become the first person to reach the summit of the fictional Mount Kami.
+
+As Aava, players are tasked with reading the rock face and charting out their climbing routes. There are multiple pathways for players to reach the top. Players must manually position each of Aava's limbs on handholds and footholds as she climbs up the mountain. The game automatically selects which limb to move by default, though players can override this with manual control at any time. Pitons, which catch Aava when she falls, function as the game's checkpoints, and chalk can increase Aava's grip. Players have to be aware of Aava's posture and manage her stamina. If Aava is placed in an uncomfortable position for a sustained period, overextending or overexerting one limb, she may fall, partially resetting the player's progress. Players must observe Aava to gauge her level of exhaustion. If she is under extreme stress, she will breathe heavily and her limbs will tremble. Players can shake one of Aava's tired limbs or belay off a piton to regain some stamina. Aava's body language will also inform players that a hold is large enough for her to grab. Weather, time of day, and the composition of the rock wall will also alter the difficulty of an ascent. For instance, strong wind will disrupt Aava's balance, and heavy rain will cause rock faces to become slippery, while nighttime significantly lowers visibility.
+
+The game also features elements from survival games, as Aava needs to rest, eat, and drink to lower hunger and thirst. At regular intervals, players can rest at a bivouac shelter, which serves as a save point. It is a place where Aava can rest, bandage herself, cook food, and repair equipment. She is also accompanied by a robot named Climbot, which can recycle pitons and make new chalk for Aava. Aava has a backpack with a limited amount of space that she can use to store survival resources that she finds while exploring. Players also discover side objectives by collecting maps and letters, prompting them to explore optional areas to look for collectibles. As Aava progresses, she will gain new items and upgrades, such as indestructible pitons and a pinwheel, as well as additional recipes for food.
+
+Cairn is also an adventure game. Aava will uncover the hidden mysteries of the mountain and determine what sacrifices she must be willing to make in order to realize her deepest ambition. She will encounter other climbers attempting to summit the mountain, discover remnants of past expeditions and a long-lost troglodyte civilization. Her friends also leave messages for her through her Climbot. Through interactions with these non-playable characters and visiting locations of interest, players will understand more about Aava's motivations and background. Besides the story mode, the game also features a mode named Expedition, in which players can choose their playable avatar (Aava or Marco), select their climbing style (alpine or free solo), and share their results with other players. The game was also released with several accessibility options that make the experience easier. For instance, players can toggle "rewind", allowing them to turn back time before Aava falls. Players can also activate various assist modes, which turns off survival needs or increases the frequency of autosaves.
+
+## Development
+
+To prepare for the game's development and understand more about mountaineering, the team visited the Aiguille du Midi in the Mont Blanc massif.
+
+Cairn was developed by The Game Bakers. Development of the game started in 2020, and involved a team of 25 people. Emeric Thoa served as its creative director, while comic book artist Mathieu Bablet served as lead writer and art director.. It had a budget of €5 million.
+
+Cairn was described by the team as the conclusion of their "trilogy on freedom", following Furi and Haven. Thoa felt that alpinism stories captured a sense of "absolute freedom", and that Cairn was "a reflection on mountaineering itself, on what drives people to push themselves beyond their limits to climb mountains". Thoa was inspired by climbing documentaries and the manga The Summit of the Gods while creating the game. The game also explores the dangers and isolation associated with mountaineering. The team also found several similarities between playing a video game and mountaineering, as both had clearly defined rules and "instinctive success and failure consequences". The Game Bakers wanted the story to be "moving". Bablet described Aava as an individual who is demanding, a perfectionist, and highly disciplined, though her attachment to her ambitions sometimes inflicts a heavy toll on the surrounding people. Several side characters were introduced to reveal Aava's background and personal history. The team spent three years consulting alpinist Élisabeth Revol and Chamonix mountain guide Loan Giroud, who shared their mountaineering experience with the team. Mount Kami was inspired by the Himalayas, the Alps, and the Vercors Massif, and the team also attempted to ascend Aiguille du Midi themselves to know more about the mountineering.
+
+The Game Bakers described the game as a "survival climber". They compared summiting the game's mountain to a persistent boss battle, in which players use their skills and manage their resources in order to conquer it. Since the core theme of the game is freedom, players may chart their own path while climbing. The game initially did not have any save points, and the player character would die permanently if they fell, though they decided not to incorporate this idea after realizing that this increased difficulty would not appeal to all players, and instead turned it into a side mode. The team compared it to Death Stranding and the Dark Souls series, though Thoa stressed Cairn was not designed to induce rage, and that the game was designed to encourage players to persevere and come back from failure. Thoa further added that Cairn was about putting effort into conquering insurmountable odds and that players are encouraged to try, learn, and improve. To prevent players from being overwhelmed at the beginning of the game, the team also added many accessibility features. Each rock face and its handholds are handcrafted by the team. Thoa added that creating the game's mechanics was challenging, as the climbing movements were determined in real time using game physics and mathematical algorithms, meaning that a small adjustment to the level would bring about a cascade of other changes to other areas. The team took over three years to create and refine the climbing simulation.
+
+The team collaborated with Lukas Julian Lentz and Martin Stig Andersen for Cairn's audio. Andersen, alongside French DJ The Toxic Avenger and Franco-Brazilian singer Gildaa, composed the game's soundtrack. Gildaa also recorded the sounds made by Aava while she is climbing, including her breathing and screaming sounds. The team felt that screaming was a signature feature of mountaineering and that it helped create a "shared feeling of exasperation" between players and Aava. To create a contrast between the serenity of nature and the intensity of rock climbing, the audio team implemented a dynamic system called "mountain intimidation", which shifts the soundscape based on players' camera angle. Music plays primarily while players explore Mount Kami in safety; the team used these melodic cues to reinforce emotional moments without distracting players during the intensity of a climb. Sophia Eleni provided the voice for Aava, and Hyoie O’Grady, Adam Howden, Aaron Neil, Rebecca Benson, Alexandra Boulton, and Rich Keeble were featured in supporting roles.
+
+### Release
+
+The Game Bakers announced Cairn for PlayStation 5 and Windows during the Summer Game Fest in June 2024. A time-limited demo for the game was released through Steam in December 2024. More than 600,000 players tried the demo as of October 2025. The game was originally planned to be released on 5 November 2025, but it was delayed to 29 January 2026.
+
+The Game Bakers planned to support the game with a series of free downloadable content packs named "On the Trail", which sees the player character following the trail of a famous mountaineer. The first update, titled Deep Water, was released on 13 August 2026. It adds three new climbing locations, and introduces the option for players to play as Marco.
+
+## Reception
+
+Reception
+
+Aggregate scores
+| Aggregator | Score
+| Metacritic | (PC) 85/100 (PS5) 83/100
+| OpenCritic | 93% recommend[a]
+
+Review scores
+| Publication | Score
+| Game Informer | 9.25/10
+| GameSpot | 9/10
+| GamesRadar+ | 3.5/5
+| IGN | 9/10
+| PC Gamer (US) | 91/100
+| PCMag | 4/5
+| Push Square | 7/10
+| Shacknews | 9/10
+| TechRadar | 4/5
+| The Guardian | 4/5
+
+Cairn received "generally favorable" reviews, according to review aggregator website Metacritic. Fellow review aggregator OpenCritic assessed that the game received "mighty" approval, being recommended by 93% of critics.
+
+Will Borger from IGN wrote that summiting Kami was an "exhilarating" and "rewarding" experience, noting that players need to manage Aava's health and stamina, as well as her hunger and temperature, to succeed. Keza MacDonald from The Guardian wrote that Cairn is a "punishing, beautiful survival game that turns mountaineering into an intimate test of endurance, fixation and emotional resolve". She felt that climbing the mountain was a tense experience, and reaching a safe point provided relief that was "intoxicating". Matt Miller from Game Informer compared Mount Kami to a massive puzzle and a long boss fight, and praised the game for having many alternative paths for players to reach their objectives. Lewis Gordon from Eurogamer wrote that Cairn and Baby Steps, as opposed to combat-heavy games, provided a "kinder, more generous masocore" experience where arduous, incremental progress still yields euphoric satisfaction. Several critics remarked that the game had successfully captured the joy and the thrills of rock climbing. In a more negative review, Ali Jones from GamesRadar criticized the climbing mechanics for being "clumsy".
+
+The art direction and music were praised for elevating the gameplay. Zackery Cuevas from PCMag wrote that the game was "visually striking", commending how its stylized art is used to depict natural scenery. Several critics remarked that the game had a strong sense of place, noting that it is filled with unique locations of interest and stunning vistas. Shaun Prescott from PC Gamer described Cairn as "a game of strange encounters", noting its "surreal" and "meditative" qualities. Chance Townsend from Mashable, while praising the art direction by comparing it to graphic novels and minimalist animated films, criticized the climbing animations for being awkward at times, thus breaking players' immersion. Several reviewers also criticized the game's technical issues.
+
+The game's story received strong praise from critics. James Pickard from TechRadar commented that the story was well-written and that its characters were "compelling". Borger noted that the game's environmental storytelling was "moving" and remarked that the stories "recur and build on themselves" as players progress. Several critics praised the game's themes and how it explored the consequences of chasing ambitions and the human cost of mountaineering, and noted that it had a very memorable ending. Oli Welsh from Polygon added that the game had "interesting" pacing, praising how it balanced sections with difficult gameplay and more relaxed exploration. Some noted that the challenging gameplay further elevated the game's story and its messages. Townsend, however, felt that the narrative was "sparse". The character of Aava received a mixed response. Borger described Aava as a "complicated, complex, imperfect" character, while Moises Taveras from GameSpot also praised Aava for being a person with "real struggles and a real lack of answers". However, Jones called her "unrealistic" and "unsympathetic", while Stephen Tailby from Push Square criticized Aava's confrontational attitude towards other characters throughout the game, which resulted in a narrative that felt "frustrating".
+
+### Sales
+
+The Game Bakers estimated that the game would sell between 300,000 and 1 million units in its first year of sales. Over 200,000 copies were sold within the first three days of its launch. The game sold more than 300,000 copies a week after launch.
+
+### Awards
+| Year | Award | Category | Result | Ref.
+| 2026 | Develop:Star Awards 2026 | Best Game Design | Nominated |
+| Golden Joystick Awards | Best Game Trailer ("Launch Trailer") | Nominated |
+| Best Indie Game — Self-Published | Nominated
+| The Game Awards 2026 | Best Independent Game | Nominated |
+| Games for Impact | Nominated
+| 2027 | 16th New York Game Awards | Statue of Liberty Award for Best World | Pending |
+| Great White Way Award for Best Lead Actor in a Game (Sophia Eleni as Aava) | Pending
+| 25th Game Audio Network Guild Awards | Best Accessible Audio Design | Pending |
+| Best Dialogue for an Indie Game | Pending
+| Best Music for an Indie Game | Pending
+| Best New Original IP Audio | Pending
+| Best Sound Design for an Indie Game | Pending
+| Indie Audio of the Year | Pending
+| 23rd British Academy Games Awards | Animation | Longlisted |
+| Audio Achievement | Longlisted
+| Game Beyond Entertainment | Longlisted
+| Game Design | Longlisted
+| Narrative | Longlisted
+| New Intellectual Property | Longlisted
+
+## Notes
+- ↑ Based on 100 reviews
+
+## References
+- ↑ Luddy, Lex (30 August 2024). "Preview: Cairn PS5 Proves Much More Impressive Than Just a Realistic Version of Only Up". Push Square. Retrieved 15 March 2026.
+- 1 2 3 4 5 Romano, Sal (7 June 2024). "The Game Bakers announces survival climbing game Cairn for consoles, PC". Gematsu. Archived from the original on 23 September 2024. Retrieved 16 February 2025.
+- ↑ Morton, Lauren (6 December 2024). "'Survival-climber' Cairn just dropped a demo so you can go hands-on with the insurmountable Mount Kami". PC Gamer. Archived from the original on 17 January 2025. Retrieved 16 February 2025.
+- 1 2 Gordon, Lewis (29 January 2026). "The Thrill of Climbing From the Comfort of Your Couch". The New York Times. Archived from the original on 30 January 2026. Retrieved 9 February 2026.
+- ↑ Cairn Wants To Be 'The Dark Souls Of Climbing Games'. GameSpot. 23 August 2024. Archived from the original on 16 February 2025. Retrieved 16 February 2025.
+- ↑ Chandler, Sam (29 January 2026). "How to climb - Cairn". Shacknews. Archived from the original on 29 January 2026. Retrieved 17 February 2026.
+- 1 2 3 4 5 Hornshaw, Phil (29 January 2026). "Cairn — 8 advanced climbing tips to make it to the summit". PlayStation Blog. Archived from the original on 7 February 2026. Retrieved 8 February 2026.
+- ↑ Luddy, Lex (31 August 2025). "Preview: Cairn PS5 Proves Much More Impressive Than Just a Realistic Version of Only Up". Push Square. Archived from the original on 14 January 2025. Retrieved 16 February 2025.
+- ↑ Tucker, Jake (3 September 2024). "Cairn might be the best climbing game I've ever played, and I wish it was released already". PC Gamer. Archived from the original on 20 February 2025. Retrieved 16 February 2025.
+- 1 2 Gordon, Lewis (19 July 2024). "The Dark Souls of climbing games: Cairn leans into the challenge of mountaineering". The Guardian. Retrieved 16 February 2025.
+- 1 2 Watts, Rachel (8 January 2026). ""We wanted to explore that longing for absolute freedom": Cairn is a survival climbing game about human will, endurance, and sacrifice". GamesRadar. Archived from the original on 3 February 2026. Retrieved 9 February 2026.
+- 1 2 3 4 5 6 Townsend, Chance (29 January 2026). "'Cairn' review: It's 'Peak' for the real climbing freaks". Mashable. Archived from the original on 30 January 2026. Retrieved 9 February 2026.
+- 1 2 3 Kemp, Luke (12 January 2025). ""Climbing is in itself a game, with rules everybody knows": Cairn's tense, strategic ascents are making our palms sweat". GamesRadar. Archived from the original on 10 February 2025. Retrieved 16 February 2025.
+- 1 2 3 4 5 6 7 8 9 Borger, Will (29 January 2026). "Cairn Review". IGN. Archived from the original on 29 January 2026. Retrieved 29 January 2026.
+- 1 2 Koreis, Justin (7 January 2026). "Cairn Preview: Face Beauty and Danger Atop the World's Most Dangerous Mountain". IGN. Archived from the original on 12 January 2026. Retrieved 8 February 2026.
+- 1 2 3 4 5 6 7 8 9 Thwaites, Sarah (30 January 2026). "'Why do they climb mountains? Why do they sacrifice everything and take so many risks just to climb a rock – nobody asked them to?' — Cairn's creative director unpacks the studio's survival-climber". TechRadar. Archived from the original on 2 February 2026. Retrieved 8 February 2026.
+- 1 2 Francis, Bryant (3 October 2024). "Cairn's manual climbing system is like a 'vertical Death Stranding'". Game Developer. Retrieved 16 February 2025.{{cite web}}: CS1 maint: deprecated archival service (link)
+- 1 2 3 Trabuchet, Ludovic (29 January 2026). "Après le succès mondial de "Clair Obscur", un autre studio montpelliérain vise le sommet avec le jeu d'escalade "Cairn"". Midi Libre (in French). Archived from the original on 2 February 2026. Retrieved 9 February 2026.
+- 1 2 LeClair, Kyle (7 June 2024). "The Game Bakers Conclude a Trilogy With the Debut of Their Next Game, Cairn". Hardcore Gamer. Archived from the original on 24 November 2025. Retrieved 9 February 2026.
+- 1 2 Thoa, Emeric (4 December 2025). "Cairn: the climb of a lifetime starts January 29 2026". PlayStation Blog. Archived from the original on 9 December 2025. Retrieved 9 February 2026.
+- ↑ Pastor, Luiza (4 February 2026). "Escale uma montanha de 9.000 metros sem sair da poltrona". Folha de S.Paulo (in Portuguese). Archived from the original on 6 February 2026. Retrieved 9 February 2026.
+- ↑ Wood, Austin (26 August 2024). "I've never seen a survival game like this mountain climbing sim from the developers of Furi, one of my favorite boss rush games of all time". GamesRadar. Archived from the original on 19 September 2024. Retrieved 16 February 2025.
+- 1 2 3 Pieterse, Areille (28 January 2025). "Cairn Interview: Scaling Emotional And Physical Peaks". NAG. Archived from the original on 23 July 2025. Retrieved 16 February 2026.
+- ↑ Cauduro, Lauranne (26 May 2025). "The award winning team behind Cairn's music". The Game Bakers. Archived from the original on 21 August 2025. Retrieved 17 February 2026.
+- ↑ Cauduro, Lauranne (11 June 2025). "Cairn – meet the cast!". The Game Bakers. Archived from the original on 18 January 2026. Retrieved 17 February 2026.
+- ↑ Reuben, Nic (5 December 2024). "You can play the demo for heavy-breathing open world mountain climber Cairn now". Rock, Paper, Shotgun. Archived from the original on 16 January 2025. Retrieved 16 February 2025.
+- ↑ Hopley, Alex (1 October 2025). "Survival climbing game Cairn delayed to Q1 2026". Gamereactor. Archived from the original on 1 October 2025. Retrieved 16 February 2026.
+- ↑ Adam, Khayl (19 March 2025). "The 'Dark Souls of Climbing' Cairn Ascends PS5 in 2025". Push Square. Archived from the original on 19 March 2025. Retrieved 19 March 2025.
+- ↑ Thoa, Emeric (4 June 2025). "Survival climber Cairn ascends to PS5 November 5". PlayStation.Blog. Archived from the original on 4 June 2025. Retrieved 4 June 2025.
+- ↑ Wickens, Katie (4 December 2025). "Cairn finally has a release date, so get ready to scramble your way through this atmospheric climbing game". PC Gamer. Archived from the original on 8 December 2025. Retrieved 4 December 2025.
+- ↑ Harte, Charles (6 June 2026). "Cairn's Free On The Trail: Deep Water DLC Drops August 13". Game Informer. Retrieved 7 June 2026.
+- ↑ Lyons, Ben (10 April 2026). "Cairn's first free DLC will launch on PC and PS5 in the summer". Gamereactor. Retrieved 10 April 2026.
+- 1 2 "Cairn for PC Reviews". Metacritic. Archived from the original on 1 January 2026. Retrieved 29 January 2026.
+- 1 2 "Cairn for PlayStation 5 Reviews". Metacritic. Archived from the original on 12 February 2026. Retrieved 25 March 2026.
+- 1 2 "Cairn". OpenCritic. 29 January 2026. Archived from the original on 30 January 2026. Retrieved 17 May 2026.
+- 1 2 3 4 5 6 Miller, Matt (29 January 2026). "Cairn Review - The Price Of Persistence". Game Informer. Archived from the original on 29 January 2026. Retrieved 29 January 2026.
+- 1 2 3 Taveras, Moises (29 January 2026). "Cairn Review - An Uphill Battle Worth Taking On". GameSpot. Archived from the original on 30 January 2026. Retrieved 29 January 2026.
+- 1 2 Jones, Ali (29 January 2026). "Cairn review: "This climber has a grip on me – even when it loses its footing with awkward systems, the challenge remains surmountable"". GamesRadar. Archived from the original on 29 January 2026. Retrieved 29 January 2026.
+- 1 2 3 4 Prescott, Shaun (29 January 2026). "Cairn review". PC Gamer. Archived from the original on 29 January 2026. Retrieved 29 January 2026.
+- 1 2 Cuevas, Zackery (29 January 2026). Wilson, Jeffrey L. (ed.). "Cairn Review: Manual Climbing Meets Heart-Pounding Tension". PCMag. Retrieved 14 February 2026.
+- 1 2 3 Tailby, Stephen (29 January 2026). "Cairn Review (PS5)". Push Square. Archived from the original on 29 January 2026. Retrieved 29 January 2026.
+- 1 2 Chandler, Sam (29 January 2026). "Cairn review: Reaching for greatness". Shacknews. Archived from the original on 30 January 2026. Retrieved 9 February 2026.
+- 1 2 Pickard, James (29 January 2026). "Cairn's complete dedication to its arduous climb may turn off many, but I found it to be a fulfilling, gratifying, and thoughtful adventure". TechRadar. Archived from the original on 29 January 2026. Retrieved 29 January 2026.
+- 1 2 3 MacDonald, Keza (29 January 2026). "Cairn review – obsession, suffering and awe in a climbing game that hits exhausting new heights". The Guardian. Archived from the original on 29 January 2026. Retrieved 29 January 2026.
+- ↑ Gordon, Lewis (7 February 2026). "Difficulty done differently: Cairn and Baby Steps deliver kinder, more generous masocore". Eurogamer. Archived from the original on 8 February 2026. Retrieved 9 February 2026.
+- 1 2 3 Welsh, Oli (29 January 2026). "Cairn has no guns, no clock, no competition, but every second is completely intense". Polygon. Archived from the original on 6 February 2026. Retrieved 9 February 2026.
+- ↑ Ruiz, Fran (2 February 2026). "Indie critical darling Cairn climbs Steam charts, reaches 200k copies sold on PC and PS5 in first weekend". Eurogamer. Archived from the original on 7 February 2026. Retrieved 8 February 2026.
+- ↑ Harradence, Michael (9 February 2026). "The Game Bakers Confirms Cairn Has Now Sold 300,000 Units". PlayStation Universe. Archived from the original on 12 February 2026. Retrieved 9 February 2026.
+- ↑ Broughton, Matt (20 May 2026). "[Event news] Develop:Star Awards 2026: Clair Obscur: Expedition 33 and Ghost of Yōtei Lead Nominations Ahead of Industry Voting". Develop. Retrieved 20 November 2026.
+- ↑ McEvoy, Sophie (16 July 2026). "Clair Obscur: Expedition 33 wins Best Game at Develop:Star Awards 2026". Gameindustry.biz. Retrieved 20 November 2026.
+- ↑ Rowe, Willa (11 November 2026). "Here Are All the Golden Joystick Awards 2006 Winners". Polygon. Retrieved 11 November 2026.
+- ↑ Bouthyus, Darryn (17 November 2026). "All The Game Awards 2026 Nominees Revealed". GameSpot. Retrieved 18 November 2026.
+- ↑ Bankhurst, Adam (16 December 2026). "New York Game Awards 2027 Nominees Revealed Alongside Three New Categories". IGN. Retrieved 16 December 2026.
+- ↑ Fedak, Tanya (7 December 2026). "'Marvel's Wolverine' and 'Dispatch' Among Game Audio Network Guild Nominees". Variety. Retrieved 19 December 2026.
+- ↑ Spangler, Todd (9 December 2026). "'GTA 6' Tops 2027 BAFTA Game Awards Longlist With 12 Nods". Variety. Retrieved 9 December 2026.
+
+## External links
+- Official website
+| v; t; e The Game Bakers
+| Squids (2011); Furi (2016); Haven (2020); Cairn (2025)
+
+Portal:
+- Video games
+
+Retrieved from "https://en.wikipedia.org/w/index.php?title=Cairn_(video_game)&oldid=1392290583"
+
+Categories:
+- 2026 video games
+- Adventure games
+- Climbing and mountaineering video games
+- The Game Bakers games
+- Indie games
+- Nintendo Switch 2 games
+- PlayStation 5 games
+- Simulation video games
+- Single-player video games
+- Survival video games
+- Video games developed in France
+- Video games featuring female protagonists
+- Windows games
+
+Hidden categories:
+- Articles with short description
+- Short description is different from Wikidata
+- Good articles
+- Use dmy dates from November 2026
+- Articles using Infobox video game using locally defined parameters
+- Articles using Wikidata infoboxes with locally defined images
+- CS1 maint: deprecated archival service
+- CS1 French-language sources (fr)
+- CS1 Portuguese-language sources (pt)
+- Articles using Video game reviews template in single platform mode

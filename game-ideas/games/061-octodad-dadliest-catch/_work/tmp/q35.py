@@ -1,0 +1,5 @@
+exec(open("D:/Omar Games/games/061-octodad-dadliest-catch/_work/tmp/find.py", encoding="utf-8").read())
+psearch(r"animat", "pages/gamedeveloper-com-business-i-octodad*.txt", 4, 160)
+psearch(r"animat", "pages/gamedeveloper-com-business-how-i-octodad*.txt", 3, 160)
+psearch(r"Ma?cKinney", "pages/*.txt", 4, 60)
+psearch(r"Ma?cKinney", "steam/*.md", 2, 60)

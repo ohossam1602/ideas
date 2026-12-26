@@ -1,0 +1,5 @@
+exec(open("D:/Omar Games/games/061-octodad-dadliest-catch/_work/tmp/find.py", encoding="utf-8").read())
+psearch(r"7\"|7-inch|seven inch|record", "pages/younghorses*.txt", 3, 130)
+psearch(r"Devo\b", "pages/*.txt", 2, 150)
+psearch(r"MP3|mp3", "reviews/*.txt", 3, 90)
+psearch(r"cut (off )?short|overlap", "reviews/*.txt", 3, 90)

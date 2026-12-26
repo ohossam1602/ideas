@@ -1,0 +1,1 @@
+E=[('Shares show weight, not exact science.','Shares show weight, not exact science. Several were counted again later with word searches and samples; where a first tally did not hold, 08 and 09 give the newer figure and how it was counted.')]

@@ -1,0 +1,38 @@
+ADDRESS: https://web.archive.org/web/2016/http://www.younghorsesgames.com/workshop/index.php?title=Main_Page
+READ ON: 2026-12-25
+
+# Octodad Workshop
+
+From Octodad Workshop
+
+Jump to navigation Jump to search
+
+Octodad: Dadliest Catch Workshop Wiki
+
+Octodad: Dadliest Catch has the ability to create new levels with an external editor and then upload them to share via Steam Workshop.
+This editor was used in the creation of Octodad: Dadliest Catch and is better suited to more experienced modders or those comfortable with game development tools such as Unity or Unreal Engine.
+
+The editor is currently in beta and probably always will be. It is also limited to Windows Only.
+
+Browse Active Workshop Submissions
+
+Watch this tutorial video to get a basic understanding of the Editor and the different objects.
+
+Octodad Editor Tutorial Video
+
+## Getting started
+- How To Install & Start the Editor
+- Setting Up Your Level
+- Publishing To Steam Workshop
+- Hotkey Guide
+- Scene Object Types
+- Known Issues
+
+## Editor Components
+- Scene Tree
+
+## How-To Guides
+- Camera Creation Guide
+- Using External Sounds
+
+Retrieved from "http://www.younghorsesgames.com/workshop/index.php?title=Main_Page&oldid=92"

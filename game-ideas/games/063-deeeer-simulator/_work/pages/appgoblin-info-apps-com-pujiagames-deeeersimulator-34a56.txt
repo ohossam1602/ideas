@@ -1,0 +1,154 @@
+ADDRESS: https://appgoblin.info/apps/com.pujiagames.deeeersimulator
+READ ON: 2026-12-25
+
+# DEEEER Simulator: Modern World Android Analytics
+
+# DEEEER Simulator: Modern World
+
+Developer: 🇭🇰 Pujia8 LTD
+
+Add to Compare
+
+51.8M installs
+
+60K ratings
+
+239K monthly active users
+
+$50K+ monthly revenue est.
+
+IAP 83% · Ad 17%
+
+Install Trends
+
+Weekly +113K
+Steady
+
+Monthly +479K
+Steady
+
+## DEEEER Simulator: Modern World Summary
+
+DEEEER Simulator: Modern World is a free, ad-supported, with in-app purchases Android app in Action by Pujia8 LTD. It has about 51.8M+ installs and 60K ratings with a 3.97★ (average) average. Based on AppGoblin estimates, it reaches roughly 239K monthly active users and generates around $50K+ monthly revenue (83% IAP / 17% ads). Store last updated Oct 22, 2026
+
+Recent activity: 113K installs this week (479K over 4 weeks) showing above average growth , and 51 new ratings this week View trends →
+
+Advertising: AppGoblin detected 1.00 monetized ad creatives shown inside the app.
+
+SDK intelligence: AppGoblin detected 20 ad networks(e.g. Google), 5 development tools, 4 mediation, 3 business tools, 2 analytics: attribution,and 1 analytics: product integrated into DEEEER Simulator: Modern World. View full SDK list →
+
+Data tracking: The app's network data flows (API traffic to/from the app and its SDKs) were last crawled on Nov 7, 2026.
+
+## DEEEER Simulator: Modern World SDKs Summary
+
+DEEEER Simulator: Modern World was last scanned for SDKs on 2026-11-15. Below is the overview of third-party companies detected in the app. The full list of SDKs, permissions and unknowns is available here.
+
+### DEEEER Simulator: Modern World has 20 Ad Networks SDKs
+
+Google
+
+Facebook
+
+AppLovin
+
+Unity
+
+### DEEEER Simulator: Modern World has 5 Development Tools SDKs
+
+Google
+
+Unity
+
+Square
+
+Kotlin
+
+### DEEEER Simulator: Modern World has 4 Mediation SDKs
+
+AppLovin
+
+Unity
+
+AdMob
+
+Xiaomi
+
+### DEEEER Simulator: Modern World has 2 Analytics: Attribution SDKs
+
+Tenjin
+
+Singular
+
+### DEEEER Simulator: Modern World has 1 Analytics: Product SDKs
+
+Firebase
+
+### DEEEER Simulator: Modern World has 3 Business Tools SDKs
+
+Volcengine
+
+Xiaomi
+
+HeyTap
+
+### App Details
+
+Store ID: com.pujiagames.deeeersimulator
+
+First Released:
+
+Store Last Updated: 2026-10-22
+
+App Store Category: Games: Action
+
+In-App Purchases: Yes
+
+Ads: Yes
+
+Price: Free
+
+Website: gameapp.fly.dev
+
+### App Store
+
+Crawl Status: Success
+
+AppGoblin First Crawled: 2025-02-08
+
+AppGoblin Last Crawled: 2026-12-16
+
+### Ads & App-Ads.txt
+
+Ads.txt Last Crawled: 2025-10-17
+
+Ads.txt Crawl Status: Success
+
+3.97★
+
+Ratings: 60K
+
+5★
+
+4★
+
+3★
+
+2★
+
+1★
+
+#### Screenshots
+
+#### App Description
+
+Explore the world as a DEEEER!
+
+Explore the virtual world as a DEEEER!
+
+This DEEEER has a super flexible neck and an antler as the weapon! The unique DEEEERsonality is the signature! Marching on the street is how we roll!
+
+In short, DEEEER Simulator is a video game about a DEEEER wandering in a slow life city. Enjoy the good times with other animals or be a naughty prankster! Of course, don’t get caught for misbehaving. You will be punished!
+
+Join the daily life in this town and release the DEEEER power!
+
+Data also available via the AppGoblin MCP and API (/api/v1/apps/{store_id}).

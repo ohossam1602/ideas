@@ -1,0 +1,209 @@
+ADDRESS: https://en.wikipedia.org/wiki/Gorogoa
+READ ON: 2026-12-25
+
+# Gorogoa - Wikipedia
+
+From Wikipedia, the free encyclopedia
+
+2017 puzzle video game
+
+2017 video game
+| Gorogoa
+
+| Developer | Jason Roberts
+| Publisher | Annapurna Interactive
+| Composer | Joel Corelitz
+| Engine | Unity
+| Platforms | Microsoft Windows iOS Nintendo Switch PlayStation 4 Xbox One Android
+| Release | Microsoft Windows, iOS, Nintendo Switch 14 December 2017 PlayStation 4, Xbox One 22 May 2018 Android 19 June 2018
+| Genre | Puzzle
+| Mode | Single-player
+
+Gorogoa is a 2017 puzzle video game developed by Jason Roberts and published by Annapurna Interactive. The game was released for Microsoft Windows, Nintendo Switch, and iOS on 14 December 2017, PlayStation 4 and Xbox One on 22 May 2018, and shortly thereafter an Android and Kindle Fire release.
+
+Gorogoa has the player manipulate images placed in a two-by-two grid, exploring within each image as well as placing or stacking images relative to others, to solve puzzles. The game, solely developed by Roberts, started as a failed attempt at an interactive graphic novel, and took nearly six years to complete.
+
+## Gameplay
+
+Puzzles in Gorogoa involve manipulating the scenes within each of the panels, as well as moving the panels around themselves to connect them up and create new scenes.
+
+In Gorogoa players are presented with up to four images in a two-by-two grid. Most images can be manipulated on their own, such as zooming in or out from the image, or panning across the image. The player can also move the image to any of the other grid spaces. In some cases, the image presents a hole such as a doorway, so when moved onto a different image, the moved image becomes a mask to cover the existing image, creating a new image. Through this method, the player must stack, combine, and explore each image to find a connection between them in order to advance and open new areas. Players are not guided through the process, as the game contains no language, and must work out what they need to do to finish each level, though when the player has successfully completed a connection, the images will briefly animate on their own, showcasing their result to the player.
+
+The plot involves a boy seeking an encounter with a divine monster, exploring themes of spirituality and religion. The scenes in the game follow periods of time in the 19th and 20th centuries, including love, peace, war, and rebuilding, and the life of the boy as a survivor of war, living through the rebuilding, and then reflecting on his past as an old man.
+
+## Story
+
+Through the puzzles, the player guides a boy as they encounter a strange monster among a landscape that becomes war-ravaged and then rebuilt. The boy grows older and ends up as an old man reflecting on his past.
+
+## Development
+
+Roberts at the 2018 Game Developers Conference
+
+Jason Roberts began development of a card game inspired by interactive comics in his spare time while working full-time, but later decided the style was too complex. Roberts considered writing a graphic novel, but following the success of indie games such as Braid, he realised he could combine his love of art and interactive video games, despite knowing very little about how to develop them. Development on the game began in 2011, with Roberts quitting his full-time job to focus on the game. Originally planned for release in 2013, Roberts ran out of money two years after starting development. He was able to fund his work for another year through investment from Indie Fund, and in December 2016 Annapurna Pictures announced that it would begin publishing games as Annapurna Interactive, with Gorogoa being one of its first published games.
+
+Roberts adopted the title Gorogoa from a name he invented for an imaginary creature in his youth. He chose it for the game because it was not part of any existing language, wanting the game to be accessible to anyone, regardless of language, and therefore also choosing not to add any to the game.
+
+Gorogoa was originally written in a custom-built game engine created by Roberts in Java, but was ultimately ported to the Unity game engine by Wholesale Algorithms so that it could be more easily distributed on multiple platforms, including the Nintendo Switch. All illustrations are hand drawn by Roberts. Roberts cites David Roberts, Gustave Doré, Christopher Manson, and Chris Ware as influences to his art style. Roberts also stated that his illustration style was indirectly influenced by Byzantine art, due to travels to Istanbul and other similar locations. Roberts found such two-dimensional art challenged him of how to explore that within three dimensional spaces within his puzzles. Further, it helped to suggest a world with a similar history to the real world. The game's audio, for the first few years of development, was composed by Austin Wintory, until Roberts decided he wanted a different style and instead hired Joel Corelitz, who also composed the audio for 2012 video game The Unfinished Swan. Eduardo Ortiz Frau is the game's sound designer. The score is a composite of audio from each panel currently viewed by the player.
+
+The game was revealed at the 2012 IndieCade, with a demo version released shortly afterwards, and was released in full in December 2017. Roberts says the game took much longer to develop than he anticipated, in part because as his drawing skills grew he kept going back to re-draw earlier scenes. He also scrapped and recreated large completed sections of the game multiple times during development.
+
+## Reception
+
+Reception
+
+Aggregate scores
+| Aggregator | Score
+| Metacritic | PC: 84/100 NS: 83/100 iOS: 91/100 XONE: 80/100
+| OpenCritic | 91% recommend
+
+Review scores
+| Publication | Score
+| Destructoid | 9/10
+| Edge | 9/10
+| Game Informer | 6/10
+| GameSpot | 8/10
+| IGN | 8.5/10
+| Nintendo Life | 9/10
+| Nintendo World Report | 8.5/10
+| PlayStation Official Magazine – UK | 9/10
+| PC Gamer (US) | 85/100
+| Pocket Gamer | 5/5
+| TouchArcade | 5/5
+
+### Critical response
+
+Prior to release, Gorogoa won the Visual Design Award at the 2012 IndieCade, and in 2013 won the Good Game Club top prize. The game also won the 2014 Independent Games Festival Excellence in Visual Art award for which it also received honorable mentions in the Design and Narrative categories.
+
+Following the full release of the game, it received generally positive reviews from critics, holding a score of 84/100 on PC and 91/100 on iOS on Metacritic. Reviewers particularly praised Gorogoa's illustrations and graphics. Sam Machkovech of Ars Technica described the game as the "prettiest hand-drawn, hand-illustrated video game ever made", and Philippa Warr, writing for PC Gamer, called it "utterly beautiful".
+
+Writing for The Verge, Andrew Webster praised the game's lack of frustration, rarely finding himself stuck or unable to progress with a puzzle as a result of the game's design, a sentiment echoed by Warr. In VentureBeat's review, Stephanie Chan praised the game's accessibility and the satisfaction of completing the puzzles. Rob Kershaw at Jump Dash Roll agreed, writing that Gorogoa was "beautifully illustrated" and "a marvel of game design". Machkovech, though, found some annoyance with puzzles which didn't have a clear solution process.
+
+At two to three hours, the game's length was described as "short-and-sweet" by Machkovech, albeit wishing it was longer. Some reviewers, such as Warr, expressed a desire to play through the game multiple times to digest the story.
+
+### Awards and accolades
+
+Eurogamer ranked Gorogoa 49th on its list of the "Top 50 Games of 2017", while Polygon ranked it 35th on their list of the 50 best games of 2017. The game was nominated for "Best Mobile Game", "Best Puzzle Game", and "Most Innovative" in IGN's Best of 2017 Awards. Polygon named the game among the decade's best.
+| Year | Awards | Category | Result | Ref.
+| 2017 | Game Developers Choice Awards | Best Mobile Game | Won |
+| Innovation Award | Won
+| Best Debut | Nominated
+| 2018 | 21st Annual D.I.C.E. Awards | D.I.C.E. Sprite Award | Nominated |
+| Mobile Game of the Year | Nominated
+| Outstanding Achievement in Game Direction | Nominated
+| Outstanding Achievement in Game Design | Nominated
+| 17th Annual National Academy of Video Game Trade Reviewers Awards (NAVGTR Awards) | Game Design | Nominated |
+| New IP | Nominated
+| 14th British Academy Games Awards | Debut Game | Won |
+| Artistic Achievement | Nominated
+| Game Innovation | Nominated
+| Mobile Game | Nominated
+| Original Property | Nominated
+| Golden Joystick Awards | Best Storytelling | Nominated |
+| Best Visual Design | Nominated
+| Best Indie Game | Nominated
+| Mobile Game of the Year | Nominated
+| SXSW Gaming Awards | Excellence in Art | Nominated |
+| Mobile Game of the Year | Nominated
+
+## References
+- ↑ Cragg, Oliver (19 June 2018). "Gorgeous award-winning puzzler Gorogoa up for pre-registration on Play Store". Android Authority. Archived from the original on 5 June 2022. Retrieved 2 July 2018.
+- 1 2 Farokhmanesh, Megan (25 May 2013). "Puzzle in the picture: how Gorogoa brings art to life through mind-twisting challenges". Polygon. Archived from the original on 4 August 2018. Retrieved 2 January 2014.
+- ↑ Meer, Alec (12 October 2012). "Windows 2013: Gorogoa". Rock, Paper, Shotgun. Archived from the original on 4 July 2019. Retrieved 2 January 2013.
+- 1 2 3 4 Hernandez, Patricia (14 November 2012). "If You Like Comics Or Trippy Dreams, You'll Love This Game". Kotaku. Archived from the original on 5 July 2018. Retrieved 2 January 2014.
+- ↑ Smith, Graham (4 December 2013). "Hands On: Gorogoa, A Puzzle Game About Pictures". Rock, Paper, Shotgun. Archived from the original on 13 December 2017. Retrieved 2 January 2014.
+- 1 2 Matulef, Jeffrey (11 October 2012). "Brilliant hand-illustrated Indiecade finalist Gorogoa now has a demo which only includes the first of six chapters in the game". Eurogamer. Archived from the original on 20 February 2018.
+- 1 2 3 4 5 6 7 Kohler, Chris (14 December 2017). "The Puzzle Of A Lifetime". Kotaku. Archived from the original on 25 February 2018. Retrieved 23 December 2017.
+- ↑ Geraldi, Matt (11 January 2018). "Gorogoa wants to get you thinking about much more than its breathtaking puzzles". The A.V. Club. Archived from the original on 7 November 2019. Retrieved 7 November 2018.
+- 1 2 Campbell, Colin (27 January 2017). "The ineffable loveliness of Gorogoa". Polygon. Archived from the original on 20 February 2019. Retrieved 27 January 2017.
+- 1 2 3 Graft, Kris (18 February 2014). "Road to the IGF: Jason Roberts' Gorogoa". Gamasutra. Archived from the original on 25 February 2018. Retrieved 1 March 2014.
+- ↑ Regan, Tom (1 December 2016). "Movie studio Annapurna Pictures now makes games". Engadget. Archived from the original on 19 February 2019. Retrieved 1 December 2016.
+- ↑ "Official AMA with Jason Roberts, the developer of Gorogoa!". 19 December 2017.
+- ↑ Petitte, Omri (11 October 2012). "Gorogoa is a completely hand-drawn puzzler of Magritte-esque surrealism". PC Gamer. Archived from the original on 13 December 2013. Retrieved 2 January 2014.
+- ↑ Green, Holly (27 December 2017). "On the Byzantine Art of Gorogoa". Paste. Archived from the original on 3 March 2020. Retrieved 7 November 2018.
+- 1 2 Warr, Philippa (23 December 2013). "Gorogoa first look: a charming and beautiful illustrative puzzle game". PC Gamer. Archived from the original on 5 August 2014. Retrieved 2 January 2014.
+- ↑ Allin, Jack (11 October 2012). "Demo for Gorogoa opens window into unique new puzzler". Adventure Gamers. Archived from the original on 14 July 2016. Retrieved 2 January 2014.
+- ↑ Lumb, David (4 December 2017). "Long-awaited indie 'Gorogoa' arrives on iOS and PC December 14th". Engadget. Archived from the original on 9 November 2020. Retrieved 14 December 2017.
+- ↑ Walker, John (11 March 2014). "IGF Factor 2014: Gorogoa". Rock, Paper, Shotgun. Archived from the original on 5 January 2018. Retrieved 21 March 2014.
+- 1 2 "Gorogoa for PC Reviews". Metacritic. CBS Interactive. Archived from the original on 22 April 2021. Retrieved 10 June 2018.
+- ↑ "Gorogoa for Switch Reviews". Metacritic. CBS Interactive. Archived from the original on 19 August 2021. Retrieved 10 June 2018.
+- 1 2 "Gorogoa for iPhone/iPad Reviews". Metacritic. CBS Interactive. Archived from the original on 24 June 2020. Retrieved 10 June 2018.
+- ↑ "Gorogoa for Xbox One Reviews". Metacritic. CBS Interactive. Archived from the original on 5 September 2020. Retrieved 21 June 2018.
+- ↑ "Gorogoa Reviews". OpenCritic.
+- ↑ Andriessen, CJ. "Review: Gorogoa". Destructoid. Archived from the original on 16 June 2021. Retrieved 13 June 2021.
+- ↑ Hilliard, Kyle (12 December 2017). "Gorogoa At Least It's Short". Game Informer. Archived from the original on 24 January 2021. Retrieved 13 June 2021.
+- ↑ D'Aprile, Jason (14 December 2017). "Gorogoa Review". GameSpot. Archived from the original on 4 February 2021. Retrieved 13 June 2021.
+- ↑ Rad, Chloi (30 January 2018). "Gorogoa Review". IGN. Archived from the original on 14 June 2021. Retrieved 13 June 2021.
+- ↑ Craddock, Ryan (18 December 2017). "Gorogoa Review (Switch eShop)". Nintendo Life. Archived from the original on 14 June 2021. Retrieved 13 June 2021.
+- ↑ Ronaghan, Neal (21 December 2017). "Gorogoa (Switch) Review". Nintendo World Report. Archived from the original on 14 June 2021. Retrieved 13 June 2021.
+- ↑ Warr, Philippa (14 December 2017). "Gorogoa review". PC Gamer. Archived from the original on 4 March 2018. Retrieved 13 June 2021.
+- ↑ Valentin, Christian (19 December 2017). "Gorogoa review - A gorgeous masterpiece of a puzzle game". Pocket Gamer. Archived from the original on 14 April 2021. Retrieved 13 June 2021.
+- ↑ Lazarides, Tasos (13 December 2017). "'Gorogoa' Review – Picture Perfect". TouchArcade. Archived from the original on 10 February 2019. Retrieved 10 June 2018.
+- ↑ Conditt, Jessica (11 October 2013). "IndieCade 2012 winners get their crowns, IndieCade East in 2013". Engadget (Joystiq). Archived from the original on 13 December 2019. Retrieved 12 January 2018.
+- ↑ Conditt, Jessica (19 November 2013). "Good Game Club picks hand-drawn puzzler Gorogoa for top prize". Engadget (Joystiq). Archived from the original on 18 October 2018. Retrieved 12 January 2018.
+- 1 2 3 Machkovech, Sam (12 December 2017). "Gorogoa review: Beneath four panels hide gaming's most beautiful surprise". Ars Technica. Archived from the original on 25 February 2018. Retrieved 14 December 2017.
+- 1 2 3 Warr, Philippa (14 December 2017). "Gorogoa Review". PC Gamer. Archived from the original on 30 April 2018. Retrieved 14 December 2017.
+- ↑ Webster, Andrew (14 December 2017). "This soothing, intricate puzzle game will make you feel like a genius". The Verge. Archived from the original on 5 July 2018. Retrieved 14 December 2017.
+- ↑ Chan, Stephanie (13 December 2017). "Gorogoa review — a brief but beautiful foray into an otherworldly mystery". VentureBeat. Archived from the original on 11 March 2018. Retrieved 14 December 2017.
+- ↑ Kershaw, Rob. "Jump Dash Roll | Gorogoa Review". Jump Dash Roll. Archived from the original on 3 March 2020. Retrieved 19 March 2018.
+- ↑ Eurogamer staff (26 December 2017). "Eurogamer's Top 50 Games of 2017: 50-41". Eurogamer. Archived from the original on 27 March 2019. Retrieved 30 December 2017.
+- ↑ Polygon staff (18 December 2017). "The 50 best games of 2017". Polygon. Archived from the original on 31 March 2019. Retrieved 12 February 2018.
+- ↑ "Best of 2017 Awards: Best Mobile Game". IGN. 20 December 2017. Archived from the original on 20 March 2020. Retrieved 12 January 2018.
+- ↑ "Best of 2017 Awards: Best Puzzle Game". IGN. 20 December 2017. Archived from the original on 25 June 2020. Retrieved 12 January 2018.
+- ↑ "Best of 2017 Awards: Most Innovative". IGN. 20 December 2017. Archived from the original on 2 August 2020. Retrieved 12 January 2018.
+- ↑ "The 100 best games of the decade (2010–2019): 100–51". Polygon. 4 November 2019. Archived from the original on 2 January 2020. Retrieved 9 November 2019.
+- ↑ Gamasutra staff (5 January 2018). "Breath of the Wild & Horizon Zero Dawn lead GDC 2018 Choice Awards nominees!". Gamasutra. Archived from the original on 29 June 2020. Retrieved 12 January 2018.
+- ↑ Makuch, Eddie (21 March 2018). "Legend Of Zelda: Breath Of The Wild Wins Another Game Of The Year Award". GameSpot. Archived from the original on 2 May 2020. Retrieved 22 March 2018.
+- ↑ Makuch, Eddie (14 January 2018). "Game Of The Year Nominees Announced For DICE Awards". GameSpot. Archived from the original on 2 May 2020. Retrieved 20 January 2018.
+- ↑ "Nominee List for 2017". National Academy of Video Game Trade Reviewers. 9 February 2018. Retrieved 16 February 2018.{{cite web}}: CS1 maint: deprecated archival service (link)
+- ↑ "Horizon wins 7; Mario GOTY". National Academy of Video Game Trade Reviewers. 13 March 2018. Retrieved 14 March 2018.{{cite web}}: CS1 maint: deprecated archival service (link)
+- ↑ deAlessandri, Marie (15 March 2018). "Hellblade: Senua's Sacrifice at forefront of BAFTA Games Awards nominations". MCV. Archived from the original on 8 April 2022. Retrieved 15 March 2018.
+- ↑ Makedonski, Brett (12 April 2018). "BAFTA names What Remains of Edith Finch its best game of 2017". Destructoid. Archived from the original on 18 March 2022. Retrieved 13 April 2018.
+- ↑ Hoggins, Tom (24 September 2018). "Golden Joysticks 2018 nominees announced, voting open now". The Daily Telegraph. Archived from the original on 25 March 2022. Retrieved 6 October 2018.
+- ↑ Sheridan, Connor (16 November 2018). "Golden Joystick Awards 2018 winners: God of War wins big but Fortnite gets Victory Royale". GamesRadar+. Archived from the original on 21 March 2022. Retrieved 17 November 2018.
+- ↑ McNeill, Andrew (31 January 2018). "Here Are Your 2018 SXSW Gaming Awards Finalists!". SXSW. Archived from the original on 31 August 2020. Retrieved 1 February 2018.
+- ↑ IGN Studios (17 March 2018). "2018 SXSW Gaming Awards Winners Revealed". IGN. Archived from the original on 7 August 2020. Retrieved 18 March 2018.
+
+## Further reading
+- Gordon, Lewis (9 October 2019). "Indie game makers open up about the money they actually make". The Verge. Retrieved 12 October 2019.
+| v; t; e Annapurna Interactive
+| Games released | What Remains of Edith Finch (2017); Flower (2017); Gorogoa (2017); Florence (2018); Donut County (2018); Gone Home (2018); Ashen (2018); Outer Wilds (2019); Journey (2019); Telling Lies (2019); Sayonara Wild Hearts (2019); Wattam (2019); Kentucky Route Zero (2020); If Found... (2020); The Unfinished Swan (2020); I Am Dead (2020); Due Process (2020); The Pathless (2020); Maquette (2021); Last Stop (2021); Twelve Minutes (2021); The Artful Escape (2021); Solar Ash (2021); A Memoir Blue (2022); Neon White (2022); Stray (2022); Hohokum (2022); Hindsight (2022); Storyteller (2023); Mundaun (2023); Cocoon (2023); Thirsty Suitors (2023); Open Roads (2024); Lorelei and the Laser Eyes (2024); Flock (2024); Wanderstop (2025); Lushfoil Photography Sim (2025); To a T (2025); Wheel World (2025); Lego Voyagers (2025); Bounty Star (2025); Morsels (2025); People of Note (2026); Mixtape (2026); D-topia (2026); Silent Hill: Townfall (2026); Forever Ago (2026)
+| Upcoming | Demi and the Fractured Dream (2027); The Lost Wild (2027); Faraway (TBA); We Kill Monsters (TBA)
+| Related | Annapurna Pictures; Blade Runner 2033: Labyrinth (cancelled); Control Resonant (2026)
+
+Retrieved from "https://en.wikipedia.org/w/index.php?title=Gorogoa&oldid=1384586955"
+
+Categories:
+- 2017 video games
+- Android (operating system) games
+- Indie games
+- IOS games
+- MacOS games
+- Nintendo Switch games
+- Perspective video games
+- PlayStation 4 games
+- Puzzle video games
+- Video games developed in the United States
+- Windows games
+- Xbox One games
+- Single-player video games
+- Annapurna Interactive games
+- Video games about old age
+- Video games scored by Joel Corelitz
+- Video games set in the 20th century
+- British Academy Games Award for Debut Game winners
+- Independent Games Festival winners
+- IndieCade winners
+- Games financed by Indie Fund
+- Wholesale Algorithms games
+- Unity (game engine) games
+
+Hidden categories:
+- Articles with short description
+- Short description matches Wikidata
+- Use dmy dates from November 2018
+- Short description is different from Wikidata
+- Articles using Infobox video game using locally defined parameters
+- Articles using Wikidata infoboxes with locally defined images
+- CS1: unfit URL
+- Articles using Video game reviews template in single platform mode
+- CS1 maint: deprecated archival service

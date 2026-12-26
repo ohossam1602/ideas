@@ -1,0 +1,255 @@
+ADDRESS: https://www.pcgamingwiki.com/wiki/Octodad:_Dadliest_Catch
+READ ON: 2026-12-25
+
+# Octodad: Dadliest Catch
+
+- Page
+- Discussion
+- Read
+- View source
+- View history
+
+# Octodad: Dadliest Catch
+
+From PCGamingWiki, the wiki about fixing PC games
+
+Octodad: Dadliest Catch
+
+| Developers
+| | Young Horses
+| Engines
+| | Irrlicht Engine
+| Release dates
+| Windows | January 30, 2014
+| macOS (OS X) | January 30, 2014
+| Linux | January 30, 2014
+| Reception
+| Metacritic | 69
+| OpenCritic | 73
+| IGDB | 74
+| Taxonomy
+| Monetization | One-time game purchase
+| Microtransactions | None
+| Modes | Singleplayer
+| Pacing | Real-time
+| Perspectives | Third-person
+| Controls | Direct control
+| Genres | Immersive sim
+| Art styles | Cartoon
+| Themes | Comedy
+| Series | Octodad
+
+| Octodad
+| Octodad | 2010
+| Octodad: Dadliest Catch | 2014
+| ## Contents; 1 Availability; 2 Game data; 2.1 Configuration file(s) location; 2.2 Save game data location; 2.3 Save game cloud syncing; 3 Video; 4 Input; 5 Audio; 5.1 Localizations; 6 Network; 6.1 Multiplayer types; 7 Other information; 7.1 API; 7.2 Middleware; 8 System requirements; 9 References
+
+Octodad: Dadliest Catch is a singleplayer third-person immersive sim game in the Octodad series.
+
+General information
+
+GOG.com Community Discussions
+
+GOG.com Support Page
+
+Steam Community Discussions
+
+## Availability
+| Source | DRM | Notes | Keys | OS
+| GOG.com | | | |
+| Humble Store | | | |
+| itch.io | | | |
+| Steam | | | |
+
+## Game data
+
+### Configuration file(s) location
+| System | Location
+| Windows | %LOCALAPPDATA%\Octodad Dadliest Catch\OctodadConfig.xml
+| macOS (OS X) | $HOME/Library/Application Support/Octodad Dadliest Catch/OctodadConfig.xml
+| Linux | <path-to-game>\OctodadConfig.xml
+
+This game does not follow the XDG Base Directory Specification on Linux.
+
+### Save game data location
+| System | Location
+| Windows | %USERPROFILE%\Saved Games\Octodad Dadliest Catch\
+| macOS (OS X) | $HOME/Library/Application Support/Octodad Dadliest Catch/
+| Linux | <path-to-game>
+| Steam | <Steam-folder>/userdata/<user-id>/224480/remote/
+
+### Save game cloud syncing
+| System | Native | Notes
+| GOG Galaxy | |
+| Steam Cloud | |
+
+## Video
+
+Video settings
+| Graphics feature | State | WSGF | Notes
+| Widescreen resolution | | |
+| Multi-monitor | | |
+| Ultra-widescreen | | |
+| 4K Ultra HD | | |
+| Field of view (FOV) | |
+| Windowed | |
+| Borderless fullscreen windowed | |
+| Anisotropic filtering (AF) | | See the glossary page for potential workarounds.
+| Anti-aliasing (AA) | | Up to 16x.
+| Vertical sync (Vsync) | |
+| 60 FPS | |
+| 120+ FPS | | Frame rate is capped at 60 FPS. Developer may fix this in the future.
+| High dynamic range display (HDR) | | See the glossary page for potential alternatives.
+| Color blind mode | | See the glossary page for potential alternatives.
+
+## Input
+
+Input settings
+
+Playing with a controller allows simultaneous control of arms and legs. Playing with a mouse requires switching control between the two.
+| Keyboard, mouse, and touch | State | Notes
+| Remapping | |
+| Mouse sensitivity | |
+| Mouse acceleration | |
+| Mouse input in menus | |
+| Keyboard and mouse prompts | |
+| Mouse Y-axis inversion | |
+| Touchscreen support | |
+| Controller | |
+| Controller support | |
+| Full controller support | | Unknown controllers may require to be rebound before playing.
+| Controller remapping | |
+| Controller sensitivity | |
+| Controller Y-axis inversion | |
+| Controller types | |
+| XInput-compatible controllers | |
+| Xbox button prompts | |
+| Impulse Trigger support | |
+| DirectInput-compatible controllers | |
+| Directinput button prompts | |
+| PlayStation controllers | |
+| PlayStation button prompts | |
+| Motion sensors support | |
+| Light bar support | |
+| Adaptive trigger support | |
+| DualSense haptic feedback support | |
+| Connection modes |
+| Nintendo controllers | |
+| Nintendo button prompts | |
+| Face button layout support | |
+| Motion sensors support | |
+| Connection modes |
+| Other controller(s) | | DirectInput.
+| Peripheral devices support | |
+| Additional button prompts | |
+| Additional information | |
+| Controller hotplugging | |
+| Input prompt override | |
+| Haptic feedback | | XInput only.
+| Simultaneous controller+KB/M | |
+| Steam Input | |
+| Steam Input API support | | Official Steam Controller bindings only.
+| Steam Virtual Gamepad (Legacy mode/Hook input) | |
+| Steam Input prompt modes | |
+| Steam Deck button prompts | |
+| Steam Controller (1st gen) button prompts | |
+| Motion sensors support | |
+| Official controller preset(s) | |
+
+## Audio
+
+Audio settings
+| Audio feature | State | Notes
+| Separate volume controls | | Effects, music and voice.
+| Surround sound | | Up to 7.1.
+| Subtitles | |
+| Closed captions | |
+| Mute on focus lost | | Can be disabled.
+| Royalty free audio | |
+
+### Localizations
+| Language | UI | Audio | Sub | Notes
+| English | | | |
+| Simplified Chinese | | | |
+| French | | | |
+| German | | | |
+| Hungarian | | | |
+| Italian | | | |
+| Japanese | | | |
+| Korean | | | |
+| Polish | | | |
+| Romanian | | | |
+| Russian | | | |
+| Serbian | | | | Fan translation, download.
+| Spanish | | | |
+| Brazilian Portuguese | | | | Fan translation by Tribo Gamer; download.
+
+## Network
+
+### Multiplayer types
+| Type | Native | Players | Notes
+| Local play | | 4 | Co-op Each player controls one of Octadad's limbs.
+| LAN play | |
+| Online play | | See the Local play glossary page for potential workarounds.
+
+## Other information
+
+### API
+| Technical specs | Supported | Notes
+| Direct3D | 7, 9 |
+| OpenGL | |
+| Executable | 32-bit | 64-bit | Notes
+| Windows | | | 32-bit executables may need the LAA flag applied to work properly on modern machines.
+| macOS (OS X) | | |
+| Linux | | |
+
+### Middleware
+| | Middleware | Notes
+| Physics | PhysX |
+| Audio | FMOD |
+
+## System requirements
+| Windows | macOS (OS X) | Linux
+| Windows
+| | Minimum | Recommended
+| Operating system (OS) | XP SP3 | 7, 8
+| Processor (CPU) | Intel Core 2 Duo 2.4 GHz | Intel Core i5 2.8 GHz
+| System memory (RAM) | 2 GB | 4 GB
+| Storage drive (HDD/SSD) | 2 GB |
+| Video card (GPU) | Intel Core HD Graphics (3000/4000) Nvidia GeForce GT 330M ATI Radeon HD 4850 DirectX 9.0 compatible | Nvidia GeForce 400 AMD Radeon HD 5000
+| macOS (OS X)
+| | Minimum | Recommended
+| Operating system (OS) | 10.6.8 |
+| Processor (CPU) | Intel Core 2 Duo 2.8 GHz | Intel Core i5 2.8 GHz
+| System memory (RAM) | 3 GB | 4 GB
+| Storage drive (HDD/SSD) | 2 GB |
+| Video card (GPU) | Intel Core HD Graphics (3000/4000) Nvidia GeForce GT 330M ATI Radeon HD 4850 | Nvidia GeForce GT 650M AMD Radeon HD 6750M
+
+A 64-bit operating system is required.
+| Linux
+| | Minimum
+| Operating system (OS) | Ubuntu 12.04
+| Processor (CPU) | Intel Core 2 Duo 2.8 GHz
+| System memory (RAM) | 2 GB
+| Storage drive (HDD/SSD) | 2 GB
+| Video card (GPU) | Shader model 3.0 support
+
+## References
+- ↑ Uncap Frame Lock? :: Octodad: Dadliest Catch General Discussions - last accessed on May 2023
+
+Categories:
+- Windows
+- OS X
+- Linux
+- One-time game purchase
+- No microtransactions
+- Singleplayer
+- Real-time
+- Third-person
+- Direct control
+- Immersive sim
+- Cartoon
+- Comedy
+- Games
+- Pages needing references
+- Local multiplayer games

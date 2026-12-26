@@ -1,0 +1,12 @@
+exec(open("D:/Omar Games/games/061-octodad-dadliest-catch/_work/tmp/find.py", encoding="utf-8").read())
+W="pages/"
+psearch(r"C#|C sharp", W+"*.txt", 3, 100)
+psearch(r"11\.99[^.]{0,120}(Feb|6|launch|week)|February 6", W+"destructoid*.txt", 2, 120)
+psearch(r"PEGI[^.]{0,40}", W+"gamepressure*.txt", 2, 80)
+psearch(r"20,000|\$20k|goal", W+"gamedeveloper-com-game-platforms*.txt", 3, 100)
+psearch(r"July 10|10 July|August 10|July 2011", W+"*.txt", 3, 80)
+psearch(r"April 25|25 April|Apr 25, 2023|2023", W+"store-steampowered-com-app-2383860*.txt", 2, 80)
+psearch(r"routine|disorient|roulette", "reviews/positive-*.txt", 6, 100)
+psearch(r"blurberulb", W+"*.txt", 2, 120)
+psearch(r"red[^.]{0,30}front left|front left|back right", W+"gamerwalkthroughs*deep*.txt", 3, 150)
+psearch(r"drink(ing)? (some |the |your )?coffee|without (his )?coffee|until (he|you)[^.]{0,30}coffee|upper body|drag", W+"gamerwalkthroughs*home*.txt", 3, 150)

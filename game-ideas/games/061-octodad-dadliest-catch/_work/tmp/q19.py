@@ -1,0 +1,6 @@
+exec(open("D:/Omar Games/games/061-octodad-dadliest-catch/_work/tmp/find.py", encoding="utf-8").read())
+psearch(r"PEGI", "pages/*.txt", 4, 80)
+psearch(r"(PG|pegi|rating)[^.]{0,30}\b7\+", "pages/*.txt", 3, 80)
+psearch(r"coffee[^.]{0,120}(slump|floor|droop|drag|stand|wake|tired)|(slump|droop|drag|stand up|tired)[^.]{0,120}coffee", "pages/*.txt", 4, 140)
+rsearch(r"roulette", 8, 110)
+rsearch(r"coffee[^.]{0,80}(floor|drag|slump|stand)|drag[^.]{0,60}coffee", 4, 100)

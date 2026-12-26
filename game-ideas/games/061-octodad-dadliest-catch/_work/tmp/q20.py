@@ -1,0 +1,8 @@
+exec(open("D:/Omar Games/games/061-octodad-dadliest-catch/_work/tmp/find.py", encoding="utf-8").read())
+psearch(r"(arms?)[^.]{0,120}(slow|fall|disabl|turn(ed)? off)", "pages/artofthetitle*.txt", 3, 160)
+psearch(r"bouquet", "pages/younghorses*.txt", 3, 140)
+psearch(r"pizza|cafe|café|universit", "pages/younghorsesgames-com-time-travelling*.txt", 4, 120)
+psearch(r"pizza|cafe|café|universit", "pages/younghorsesgames-com-playtesting*.txt", 4, 120)
+psearch(r"reach[^.]{0,120}(shorter|reduced|first game)|shorten", "pages/younghorsesgames-com-p-1613*.txt", 2, 160)
+psearch(r"reappear|respawn|comes? back|return", "pages/playstationlifestyle*.txt", 2, 130)
+psearch(r"reappear|respawn", "pages/tvtropes*.txt", 2, 130)

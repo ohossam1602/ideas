@@ -1,0 +1,138 @@
+ADDRESS: https://en.wikipedia.org/wiki/QWOP
+READ ON: 2026-12-25
+
+# QWOP - Wikipedia
+
+From Wikipedia, the free encyclopedia
+
+2008 video game
+| QWOP
+| Developer | Bennett Foddy
+| Publisher | Bennett Foddy[a]
+| Designer | Bennett Foddy
+| Engine | Adobe Flash, HTML5
+| Platforms | Browser, iOS, Android
+| Release | Browser; November 2008 iOS; December 13, 2010 Android; July 4, 2013
+| Genre | Sports
+| Mode | Single-player
+
+QWOP (/kwɒp/) is a 2008 ragdoll-based browser video game developed by Bennett Foddy. The player controls an athlete named "Qwop" using the Q, W, O, and P keys.
+
+## Gameplay
+
+QWOP's title refers to the four keyboard keys used to move the muscles of the sprinter avatar.
+
+QWOP is a ragdoll-based video game. The player assumes in a role of an athlete named "Qwop", who is participating in a 100-meter event at the Olympic Games. The player must control the movement of the athlete's legs to make the character move forward to reach the finish line, while trying to avoid falling over.
+
+By using the Q, W, O and P keys on a keyboard, the player can command movement of the runner's thighs and calves, with each part of both limbs are being controlled individually. They can also restart their current attempt by pressing the R key.
+
+For the mobile versions the player controls QWOP's legs and arms by moving their thumbs around in the diamonds on the screen.
+
+## Development and release
+
+Bennett Foddy, QWOP's creator, at Fondation Brocher in October 2009
+
+QWOP was created and developed by Bennett Foddy, who had played video games since he got his first computer (a ZX Spectrum 48K) at age 5. Years later, he served as a deputy director and senior research fellow of the Programme on the Ethics of the New Biosciences, The Oxford Martin School, part of the University of Oxford. He taught himself to make games while he was procrastinating from finishing his dissertation in philosophy. Foddy stated that "One of the things I found with QWOP is that people like to set their own goals in a game. Some people would feel like winners if they ran 5 meters, and others would feel like winners if they inched all the way along the track over the course of an hour. If I had put a social leaderboard or par system in, those people would probably have all quit out of frustration, leaving only the most determined or masochistic players behind."
+
+The game was released in November 2008. The iOS was released in December 13, 2010. An Android version was announced in February 2013, and later released on July 4, 2013. That same year, this version was also added as a bundle for a limited-time promotion live service, "Humble Mobile Bundle 2" on October 9.
+
+## Reception
+
+Owen Good of Kotaku found the iOS version more difficult than the original game, multitouch and accelerometer controls. Michael McWhertor also from Kotaku, described that
+
+QWOP may not be fun in the traditional sense. It's wacky. It's challenging. But one can make the argument that, as video games go, this is a clumsy control scheme. As QWOP, “the local sporting hero of a prosperous country in the Scandinavian Alps,” even crossing the finish line isn't easy. Taking control of QWOP's legs and his sense of balance might test your patience—or even better the patience of your friends when you hand them this thing.
+
+Justin McElroy included QWOP among "Best of the Rest: Justin's Picks of 2009".
+
+The game helped Foddy's site (Foddy.net) reach 30 million hits, by August of 2011.
+
+## Legacy
+
+QWOP featured at the Museum of Modern Art in New York City in July 2011.
+
+On July 27, 2011, QWOP was featured at the Museum of Modern Art in New York City and was part of an event called "Arcade" hosted by the video game art and culture company Kill Screen. The game helped Foddy's site (Foddy.net) reach 30 million hits. The Guinness World Records awarded Chintamani resident Roshan Ramachandra for doing the fastest 100m run on the game on April 10, 2013, doing it in 51 seconds. QWOP also appeared on the season 9 premiere of the American sitcom The Office.
+
+### Sequel
+
+A sequel to QWOP named 2QWOP, was released in February 16, 2012, after being featured at an event in Austin named "The Foddy Winter Olympics" displaying a selection of Bennett Foddy's games, earlier that month. Serving as a 2-player multiplayer version of the original game, it features vertical splitscreen, automatically assigning one player's thighs and calves to the Q, W, E, and R keys, while the other player uses the U, I, O, and P keys.
+
+### Future games from Bennett Foddy
+
+The game's creator, Bennett Foddy, would later develop Getting Over It with Bennett Foddy, released in 2017.
+
+## See also
+- GIRP – a sequel to QWOP
+- CLOP – another sequel
+- Getting Over It with Bennett Foddy – another of Foddy's games
+
+## Notes
+- ↑ The Android version was published by Noodlecake Studios
+
+## References
+- 1 2 3 Strom, Steven (April 25, 2018). "QWOP was proof that games can be slapstick comedy". PC Gamer. Archived from the original on April 30, 2018. Retrieved June 26, 2026.
+- 1 2 3 4 5 6 W., Tim (November 7, 2008). "Browser Game Pick: QWOP (Benzido)". IndieGames. Archived from the original on December 11, 2010. Retrieved December 25, 2010.
+- ↑ Beckett, Stephen (September 30, 2015). "Intelligent Machines: Can an AI run like Usain Bolt?". BBC News. Archived from the original on October 1, 2015. Retrieved June 24, 2026.
+- 1 2 Benenson, Fred (August 2, 2011). "Meet Bennett Foddy: The man behind QWOP and GIRP". Wired UK. Archived from the original on October 6, 2011. Retrieved August 14, 2011.
+- ↑ Douglas, Ana (July 30, 2012). "This Could Be The Most Difficult Video Game In The World". Business Insider. Retrieved June 24, 2026.
+- 1 2 Brown, Mark (December 13, 2010). "Indie flash favourite QWOP sprints towards iPhone before Christmas". Pocket Gamer. Retrieved June 26, 2026.
+- 1 2 Slater, Harry (July 4, 2013). "Hilarious running simulator QWOP is finally available on Android". Pocket Gamer. Archived from the original on June 25, 2026. Retrieved June 25, 2026.
+- 1 2 Byford, Sam (July 4, 2013). "'QWOP' stumbles across the Android finish line over two years after iOS". The Verge. Archived from the original on July 6, 2013. Retrieved June 25, 2026.
+- ↑ Hodapp, Eli (January 6, 2011). "'QWOP for iOS' – Walking In Real Life Seems So Easy". TouchArcade. Archived from the original on January 9, 2011. Retrieved June 27, 2026.
+- 1 2 Wood, Austin (September 27, 2017). "Getting Over It is a brutal new game from the maker of QWOP". PC Gamer. Archived from the original on September 29, 2017. Retrieved June 24, 2026.
+- 1 2 Rose, Mike (February 13, 2012). "Road to the IGF: Bennett Foddy's GIRP". Game Developer. Archived from the original on August 27, 2021. Retrieved February 19, 2012.
+- ↑ Foddy, Bennett. "Bennett Foddy". The Oxford Centre for Neuroethics. Archived from the original on March 27, 2012. Retrieved March 13, 2012.
+- ↑ Foddy, Bennett. "Dr Bennett Foddy". Insititue for Science and Ethics. Archived from the original on September 27, 2012. Retrieved March 13, 2012.
+- ↑ Brown, Mark (March 2011). "Games work "neurological magic," says QWOP creator". Wired Magazine. Ars Technica. Retrieved February 21, 2012.
+- ↑ Gillen, Kieron (November 25, 2008). "Born To Run: QWOP". Rock, Paper, Shotgun. Retrieved June 25, 2026.
+- ↑ McWhertor, Michael (November 11, 2008). "QWOP: Why Rag Dolls Will Never Take Home The Gold". Kotaku. Archived from the original on July 21, 2019. Retrieved June 25, 2026.
+- ↑ Diener, Matthew (February 28, 2013). "The thigh's the limit: frustrating physics runner QWOP flailing over to Android soon". Pocket Gamer. Archived from the original on June 25, 2026. Retrieved June 25, 2026.
+- ↑ Farokhmanesh, Megan (July 3, 2013). "QWOP launching for Android devices July 4". Polygon.com. Retrieved June 26, 2026.
+- ↑ Sarkar, Samit (October 2, 2013). "QWOP, Karateka Classic and more added to Humble Mobile Bundle 2". Polygon.com. Retrieved June 26, 2026.
+- ↑ Good, Owen (December 23, 2010). "Oh, Great, QWOP Just Got 4000 Percent More Impossible". Kotaku. Retrieved March 21, 2012.
+- ↑ McWhertor, Michael (January 1, 2011). "QWOP For iPhone Is An Olympic Challenge For Thumbs". Kotaku. Retrieved March 21, 2012.
+- ↑ Justin, McElroy (January 3, 2010). "Best of the Rest: Justin's Picks of 2009". Joystiq. Archived from the original on March 9, 2012. Retrieved June 28, 2026.
+- ↑ Justin, McElroy (January 3, 2010). "Best of the Rest: Justin's Picks of 2009". Engadget. Retrieved June 28, 2026.
+- 1 2 Chai, Barbara (July 28, 2011). "Kill Screen Hosts Game Night at the Museum". The Wall Street Journal. Retrieved August 15, 2011.
+- ↑ Benenson, Fred (August 2, 2011). "Meet Bennett Foddy: The man behind QWOP and GIRP". Wired UK. Wired Magazine. Retrieved August 14, 2011.
+- ↑ "Fastest 100m run, QWOP (flash game)". Guinness World Record Challengers. Archived from the original on August 19, 2014. Retrieved December 10, 2019.
+- ↑ Purdom, Clayton (May 30, 2018). "QWOP turned failure into comedy and found viral immortality". AV Club. Archived from the original on May 31, 2018. Retrieved June 26, 2026.
+- ↑ Fletcher, JC (February 16, 2012). "Competitive bumbling now available in two-player QWOP". Joystiq. Archived from the original on February 20, 2012. Retrieved June 28, 2026.
+- ↑ Good, Owen (February 19, 2012). "The Sequel No One Wanted: 2QWOP". Kotaku. Archived from the original on February 23, 2012. Retrieved August 15, 2011.
+- ↑ Fletcher, JC (February 8, 2012). "Play GIRP on dance pads, two-player QWOP in Austin this weekend". Joystiq. Archived from the original on February 17, 2012. Retrieved June 28, 2026.
+- ↑ Kayatta, Mile (February 16, 2012). "QWOP Gets Awkward Multiplayer Mode". Escapist Magazine. Archived from the original on September 23, 2013. Retrieved February 19, 2012.
+- ↑ Zivalich, Nikole (February 16, 2012). "2QWOP: Multiplayer QWOP Is Now Available". G4tv. Archived from the original on January 13, 2013. Retrieved February 19, 2012.
+- ↑ Heller (February 16, 2012). "QWOP gets majorly awkward with split-screen support". MMGN. Archived from the original on January 29, 2013. Retrieved February 24, 2012.
+
+## External links
+- Official website
+| v; t; e Bennett Foddy
+| Games | QWOP (2008); GIRP (2011); CLOP (2012); Multibowl (2016); Getting Over It with Bennett Foddy (2017); Ape Out (2019); Airplane Mode (2020); Baby Steps (2025) |
+| Related | NYU Game Center; Cut Copy; LA Game Space
+
+Retrieved from "https://en.wikipedia.org/w/index.php?title=QWOP&oldid=1392346500"
+
+Categories:
+- 2008 video games
+- Android (operating system) games
+- Art games
+- Browser games
+- Flash games
+- Indie games
+- IOS games
+- Motor skills
+- Noodlecake Games games
+- Olympic video games
+- Parody video games
+- Single-player video games
+- Sport of athletics video games
+- Video game memes
+- Video games designed by Bennett Foddy
+- Video games developed in the United Kingdom
+
+Hidden categories:
+- Use mdy dates from April 2016
+- Articles with short description
+- Short description matches Wikidata
+- Pages using vgrelease without a region
+- Articles using Infobox video game using locally defined parameters
+- CS1: unfit URL

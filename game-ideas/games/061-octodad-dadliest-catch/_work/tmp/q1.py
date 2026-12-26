@@ -1,0 +1,6 @@
+exec(open("D:/Omar Games/games/061-octodad-dadliest-catch/_work/tmp/find.py", encoding="utf-8").read())
+show("N47", r"japan|white|caricature|sushi", 250)
+psearch(r"disabled|paraplegic", "pages/bit-tech*.txt", 3)
+psearch(r"all (the )?(characters|people)[^.]{0,40}(same|identical)", "pages/*.txt", 2)
+rsearch(r"(same|one) face|одно лицо|одинаков\w+ лиц|лица одинаков", 4, 120)
+rsearch(r"press (x|a)\b|one button to win|нажима\w+ одну кнопку|按一个", 6, 120)

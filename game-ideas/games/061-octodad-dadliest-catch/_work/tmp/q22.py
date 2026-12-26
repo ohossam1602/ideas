@@ -1,0 +1,7 @@
+exec(open("D:/Omar Games/games/061-octodad-dadliest-catch/_work/tmp/find.py", encoding="utf-8").read())
+psearch(r"shower", "pages/*.txt", 3, 130)
+psearch(r"key[^.]{0,80}(each time|every time|varies|random|different)", "pages/*.txt", 3, 130)
+psearch(r"limbo[^+]", "pages/tvtropes*.txt", 2, 140)
+psearch(r"limbo[^+]", "pages/gameinformer*.txt", 2, 140)
+psearch(r"(short|dlc|level)[^.]{0,60}(minutes|half.an.hour)", "pages/*.txt", 6, 90)
+rsearch(r"(shorts|extra (levels|stories)|dad romance|medical)[^.]{0,120}(min|hour)", 6, 110)

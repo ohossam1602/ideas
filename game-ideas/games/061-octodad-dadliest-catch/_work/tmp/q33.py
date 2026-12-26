@@ -1,0 +1,6 @@
+exec(open("D:/Omar Games/games/061-octodad-dadliest-catch/_work/tmp/find.py", encoding="utf-8").read())
+psearch(r"Esparza", "pages/*.txt", 3, 160)
+psearch(r"60 (fps|frames)|frame ?rate[^.]{0,40}(60|cap)|16x|MSAA", "pages/pcgamingwiki*.txt", 3, 100)
+psearch(r"urchin", "pages/destructoid*.txt", 2, 140)
+psearch(r"grass", "reviews/*.txt", 4, 110)
+psearch(r"popping with colou?r", "pages/godisageek*.txt", 1, 60)

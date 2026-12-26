@@ -1,0 +1,106 @@
+ADDRESS: https://appgoblin.info/apps/com.pujiagames.deeeersimulatorwild
+READ ON: 2026-12-25
+
+# DEEEER Simulator: Wild World Android Analytics
+
+# DEEEER Simulator: Wild World
+
+Developer: 🇭🇰 Pujia8 LTD
+
+Add to Compare
+
+438K installs
+
+960 ratings
+
+3.4K monthly active users
+
+$<10K monthly revenue est.
+
+IAP 61% · Ad 39%
+
+Install Trends
+
+Weekly +994
+Steady
+
+Monthly +3.9K
+Steady
+
+## DEEEER Simulator: Wild World Summary
+
+DEEEER Simulator: Wild World is a free, ad-supported, with in-app purchases Android app in Simulation by Pujia8 LTD. Released in Nov 2025 (1 year ago). It has about 438K+ installs and 960 ratings with a 2.88★ (poor) average. Based on AppGoblin estimates, it reaches roughly 3.4K monthly active users and generates around $<10K monthly revenue (61% IAP / 39% ads). Store last updated Nov 9, 2026
+
+Recent activity: 994 installs this week (3.9K over 4 weeks) showing steady growth , and 3.00 new ratings this week View trends →
+
+Advertising: AppGoblin has tracked 1.00 ad creatives this app uses for paid user acquisition across ad networks.
+
+## DEEEER Simulator: Wild World SDKs Summary
+
+App not yet scanned for SDKs.
+
+### App Details
+
+Store ID: com.pujiagames.deeeersimulatorwild
+
+First Released: 2025-11-07
+
+Store Last Updated: 2026-11-09
+
+App Store Category: Games: Simulation
+
+In-App Purchases: Yes
+
+Ads: Yes
+
+Price: Free
+
+Website: gameapp.fly.dev
+
+### App Store
+
+Crawl Status: Success
+
+AppGoblin First Crawled: 2025-08-18
+
+AppGoblin Last Crawled: 2026-12-17
+
+### Ads & App-Ads.txt
+
+Ads.txt Last Crawled: 2025-10-17
+
+Ads.txt Crawl Status: Success
+
+2.88★
+
+Ratings: 960
+
+5★
+
+4★
+
+3★
+
+2★
+
+1★
+
+#### Screenshots
+
+#### App Description
+
+Unleash the power of our DEEEER!
+
+Developed under the official IP license from DEEEER Simulator creator Gibier Games, this new sandbox survival adventure stars our DEEEER protagonist, now embarking on a unique wilderness survival journey.
+
+DEEEER Simulator: Wild World is a game about wandering through a slow-life forest, enjoying good times with other animals in the forest.
+
+By continuously gathering materials, DEEEER will build his own camp in this forest and become the ruler of the area.
+
+The wilderness holds many secrets: decaying city ruins, mysterious ancient temples, and abandoned car wrecks scattered everywhere...
+
+Where did the cities of the past disappear to? What new crises will old enemies bring?
+
+Join this brand-new wilderness survival adventure and unleash the power of our DEEEER!
+
+Data also available via the AppGoblin MCP and API (/api/v1/apps/{store_id}).

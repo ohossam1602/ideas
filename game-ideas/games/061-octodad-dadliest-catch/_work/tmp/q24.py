@@ -1,0 +1,7 @@
+exec(open("D:/Omar Games/games/061-octodad-dadliest-catch/_work/tmp/find.py", encoding="utf-8").read())
+rsearch(r"(stacy|daughter|girl)[^.]{0,80}(way|block|trip|stuck)|(block|trip|in the way)[^.]{0,60}(stacy|daughter)", 4, 100)
+psearch(r"(stacy|daughter)[^.]{0,80}(block|in (the|your) way|get in)", "pages/*.txt", 3, 100)
+rsearch(r"office|driving|holiday|school|vacation|hospital job|work(ing)? (day|at)", 6, 60)
+rsearch(r"(mac|mouse)", 1, 10)
+rsearch(r"(harder|hard mode|difficulty)[^.]{0,100}(break|broken|destro|count)", 4, 90)
+rsearch(r"(both arms|both legs|split|divide)[^.]{0,80}(co-?op|player|control)|(co-?op|two player)[^.]{0,90}(both arms|both legs|unfair|boring|waits)", 5, 110)

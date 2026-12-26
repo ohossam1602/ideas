@@ -1,0 +1,222 @@
+ADDRESS: https://en.wikipedia.org/wiki/Donut_County
+READ ON: 2026-12-25
+
+# Donut County - Wikipedia
+
+From Wikipedia, the free encyclopedia
+
+2018 video game
+
+2018 video game
+| Donut County
+
+| Developer | Ben Esposito
+| Publisher | Annapurna Interactive
+| Composers | Daniel Koestner; Ben Esposito
+| Engine | Unity
+| Platforms | iOS; macOS; Apple TV; Windows; PlayStation 4; Nintendo Switch; Xbox One; Android
+| Release | iOS, macOS, Apple TV, Windows, PS4; WW: August 28, 2018 Switch, Xbox One; WW: December 18, 2018 Android; WW: December 1, 2020
+| Genre | Puzzle
+| Mode | Single-player
+
+Donut County is a puzzle video game developed by American designer Ben Esposito and published by Annapurna Interactive in 2018. The player moves a hole to swallow objects, which makes the hole increase in size. The concept originated in a game jam based on pitches from a Twitter account parody of game designer Peter Molyneux and later added a mechanic similar to that of Katamari Damacy. Other inspirations for the game included Hopi figurines—a theme Esposito later relinquished—and locations from Bruce Springsteen songs. Donut County was released in August 2018 for iOS, macOS, PlayStation 4, and Microsoft Windows platforms, while versions for Xbox One and Nintendo Switch were released in December 2018. It was also released for Android in December 2020.
+
+## Gameplay
+
+In Donut County, the player controls a hole across several different levels, each of which is self-contained but has several areas that open up as they progress. The goal of the game is to swallow every object to essentially clear out the level. As the player moves the hole to swallow objects, the hole increases in size. There are some puzzle aspects to this: to swallow objects floating on top of water, the player may need to maneuver the hole to drain part of the water and then have that water consumed by a bird, repeating this until the water is drained. Later in the game, the player gains access to a catapult that fits at the top of the hole. This can be used to fling certain items swallowed by it, hit outcroppings to dislodge objects, or trigger switches.
+
+## Plot
+
+Human Mira works for her friend BK, a raccoon, at the local donut shop in Donut County. She finds BK more interested in a new mobile app, trying to earn enough points for a quadcopter drone, which he does by scheduling the delivery of donuts to the residents of Donut County. However, Mira discovers that it's not donuts being sent by the app, but actual holes that have been consuming the homes and residents of Donut County.
+
+BK refuses to acknowledge he did anything wrong, and when he receives his quadcopter, Mira purposely destroys it and then orders a donut to the shop, swallowing it up as well. They join the other residents trapped underground, and they all try to reason with BK that what he did was wrong. They come to learn that this was part of the plan of BK's boss, the Trash King, to acquire more trash. The Trash King and other raccoons developed the app to swallow all the trash they could find, ignoring the whims of the people that lived there.
+
+Mira and BK launch a mission to stop the Trash King. As Mira uses a hole to wreak havoc within the raccoon's facilities, BK tries to convince the Trash King to stop what he is doing. The Trash King tempts BK with a lucrative position, while sending the King Quadcopter to fight off Mira. BK rejects the offer and races out to help hack the quadcopter and destroy it, destroying the raccoons' facilities as well. BK agrees to help return all the people of Donut County back to the surface.
+
+## Development
+
+You play the role of a hole, you must move around an environment making certain elements fall into correct targets at the right time.
+
+— Peter Molydeux, a Peter Molyneux parody Twitter account, January 5, 2012
+
+Indie game developer Ben Esposito worked on Donut County in his free time while developing The Unfinished Swan. The core game concept was prompted by a game jam based on video game pitches from a Peter Molyneux parody Twitter account, Peter Molydeux. Esposito made a game called The Pits from a pitch wherein the player moves a hole around an environment. The game grew to work as a "reverse Katamari": instead of a ball that expands upon touching items, as in Katamari Damacy, the Donut County hole expands upon swallowing items. Esposito described the game as a "whimsical physics toy".
+
+Donut County was originally called Kachina, based on the Native American "spirit beings that personify nature". Esposito was inspired by the design of Hopi doll sculptures. Following a blog post that expressed criticism of his treatment of Hopi culture, and his subsequent effort to make an "authentic game" that incorporated the culture, he decided to change the title and abandon the theme. Donut County also took inspiration from indie game Windosill's art style, Los Angeles's high density of doughnut shops, and locations from Bruce Springsteen songs, such as Asbury Park and the New Jersey Turnpike.
+
+A demo of the game was featured at IndieCade in October 2012. Its goal was to knock the sun out of the sky by regurgitating objects once swallowed by the hole. Polygon's Michael McWherter noted that while some of its levels felt aimless or more like an "experiment" or "interactive toy", others "showed puzzle-like potential", including a level where chickens needed to cross a road. Rock, Paper, Shotgun reported that a presentation of the game at the GDC 2013 Experimental Gameplay Workshop made the audience "cheer and applaud in delight". The game was expected to show at the Austin, Texas, Fantastic Arcade event in September 2014. In March 2015, Esposito presented on the game's development at the 2015 GDC.
+
+Donut County was released on August 28, 2018, for iOS, macOS, PlayStation 4, and Windows platforms, and for Nintendo Switch and Xbox One on December 18, 2018. Annapurna Interactive has announced an upcoming physical edition of the game.
+
+## Reception
+| | This section needs expansion. You can help by adding missing information. (February 2019)
+
+Donut County
+
+Aggregate score
+| Aggregator | Score
+| Metacritic | (iOS) 83/100 (NS) 79/100 (PC) 77/100 (PS4) 75/100 (XONE) 87/100
+
+Review scores
+| Publication | Score
+| Destructoid | 8/10
+| Edge | 7/10
+| Electronic Gaming Monthly | 2/5
+| Game Informer | 7.5/10
+| GameRevolution | 4.5/5
+| GameSpot | 6/10
+| GamesRadar+ | 4/5
+| Gamezebo | 3/5
+| Hardcore Gamer | 4.5/5
+| IGN | 7.8/10
+| Nintendo Life | 6/10
+| Nintendo World Report | 7/10
+| PlayStation Official Magazine – UK | 7/10
+| PC Gamer (US) | 83/100
+| Pocket Gamer | 4.5/5
+| Push Square | 7/10
+| The Guardian | 3/5
+| TouchArcade | 5/5
+| USgamer | 4/5
+
+Donut County received "generally favorable reviews" according to review aggregator Metacritic on all platforms. Cam Shea, writing for IGN praised the charming narrative and world of the game. Ashley Oh of Polygon appreciated the novel challenges that each level brought to the table. Philippa Warr, writing for PC Gamer praised the world design and the game's Trashopedia.
+
+### Awards
+
+During development, the game was a 2015 Independent Games Festival finalist in the Excellence in Visual Art category, and an honorable mention in the Seumas McNally Grand Prize category.
+
+Donut County won Apple's app store "iPhone game of the year" for 2018.
+| Year | Award | Category | Result | Ref.
+| 2015 | Independent Games Festival Awards | Excellence in Visual Art | Nominated |
+| 2017 | Game Critics Awards | Best Independent Game | Nominated |
+| 2018 | Golden Joystick Awards | Mobile Game of the Year | Nominated |
+| The Game Awards 2018 | Best Mobile Game | Nominated |
+| Best Debut Indie Game | Nominated
+| Gamers' Choice Awards | Fan Favorite Indie Game | Nominated |
+| 2019 | New York Game Awards | Off Broadway Award for Best Indie Game | Nominated |
+| Guild of Music Supervisors Awards | Best Music Supervision in a Video Game | Nominated |
+| 22nd Annual D.I.C.E. Awards | Portable Game of the Year | Nominated |
+| SXSW Gaming Awards | Excellence in Design | Nominated |
+| Mobile Game of the Year | Won
+| Game Developers Choice Awards | Best Mobile Game | Nominated |
+| 15th British Academy Games Awards | Debut Game | Nominated |
+| Mobile Game | Nominated
+| Italian Video Game Awards | Best Mobile Game | Nominated |
+| 2019 Webby Awards | Best Game Design | Nominated |
+
+## Legacy
+
+French mobile game company Voodoo released Hole.io in 2018. Hole.io features many similar mechanics to Donut County, and Voodoo has been criticized for developing a "clone" of Donut County. Factors in Hole.io's similarities to Donut County were called into question when Hole.io hit #1 on the App Store, with Polygon directly calling Hole.io a "Donut County lookalike". Donut County creator Ben Esposito directly called Hole.io a "cheap clone" via Twitter, saying that Hole.io's "core mechanic" being stolen from Donut County trailers. In a statement to CBC, Voodoo said that "our developers, whether internal or external... freely interpret existing gameplays as it is the custom throughout the profession where all developers feed off each other's creations... for instance, Donut County and Hole.io are two games with similar gameplay but with different interpretations that each bring a unique game experience". Kotaku also criticized Voodoo for its surplus of "free mobile game(s) that ape the unique gameplay mechanics of a beloved indie", Hole.io included.
+
+## References
+- ↑ Esposito, Ben. "Ben Esposito on Twitter". Twitter. Retrieved August 14, 2022.
+- ↑ Rochefort, Simone de (June 16, 2017). "Donut County: How I learned to love being a hole". Polygon. Retrieved July 23, 2025.
+- ↑ Shea, Cam (December 18, 2018). "Donut County Review - IGN". Retrieved January 24, 2020.
+- 1 2 3 4 McWhertor, Michael (October 8, 2012). "IndieCade selection Kachina has shades of Katamari Damacy and one intriguing hole". Polygon. Archived from the original on August 16, 2014. Retrieved March 8, 2015.
+- 1 2 3 4 5 6 7 McWhertor, Michael (August 11, 2014). "Donut County is like a reverse Katamari inspired by Bruce Springsteen and fake Peter Molyneux". Polygon. Archived from the original on May 3, 2015. Retrieved March 8, 2015.
+- 1 2 3 Walker, John (March 4, 2015). "Hopi-less: How Kachina Became Donut County". Rock, Paper, Shotgun. Archived from the original on March 6, 2015. Retrieved March 8, 2015.
+- ↑ Oh, Ashley (July 31, 2018). "Donut County is finally coming this summer". Polygon. Archived from the original on August 19, 2020. Retrieved August 4, 2018.
+- ↑ Makedonski, Brett (December 18, 2018). "Donut County sprinkles its joy onto Switch and Xbox today". Destructoid. Archived from the original on January 16, 2021. Retrieved December 21, 2018.
+- ↑ "Donut County and Gorogoa gets a Limited Edition Physical Release for the Nintendo Switch". whatoplay.com. Archived from the original on August 17, 2019. Retrieved August 17, 2019.
+- ↑ "Donut County for iPhone/iPad Reviews". Metacritic. CBS Interactive. Retrieved September 21, 2018.
+- ↑ "Donut County for Nintendo Switch Reviews". Metacritic. CBS Interactive. Retrieved August 4, 2020.
+- ↑ "Donut County for PC Reviews". Metacritic. CBS Interactive. Retrieved September 21, 2018.
+- ↑ "Donut County for PlayStation 4 Reviews". Metacritic. CBS Interactive. Retrieved November 9, 2018.
+- ↑ "Donut County for Xbox One Reviews". Metacritic. CBS Interactive. Archived from the original on September 22, 2024. Retrieved February 14, 2019.
+- ↑ "Review: Donut County". Destructoid. Archived from the original on May 26, 2019. Retrieved August 4, 2020.
+- ↑ "Donut County". Edge. No. 324. Future Publishing. November 2018. p. 121.
+- ↑ "Donut County review". Electronic Gaming Monthly. September 5, 2018. Archived from the original on September 22, 2024. Retrieved August 4, 2020.
+- ↑ "Donut County Controlling A Compelling Nuisance". Game Informer. Archived from the original on August 30, 2018. Retrieved August 4, 2020.
+- ↑ "Donut County Review – A Hole Lot of Fun". Game Revolution. August 27, 2018. Retrieved August 4, 2020.
+- ↑ "Donut County Review: Pit Falls". GameSpot. Retrieved August 4, 2020.
+- ↑ "DONUT COUNTY: "JUST LIKE A REAL DONUT, IT'S FINISHED FAR TOO QUICKLY"". GamesRadar+. August 27, 2018. Retrieved August 4, 2020.
+- ↑ "Donut County Review – Totally nuts!". Gamezebo. September 2018. Retrieved August 4, 2020.
+- ↑ "Review: Donut County". Hardcore Gamer. September 10, 2018. Archived from the original on December 7, 2020. Retrieved August 4, 2020.
+- ↑ "Donut County Review". IGN. August 27, 2018. Retrieved August 4, 2020.
+- ↑ "Donut County Review (Switch eShop)". Nintendo Life. December 31, 2018. Archived from the original on August 6, 2020. Retrieved August 4, 2020.
+- ↑ "Donut County (Switch) Review". Nintendo World Report. Retrieved August 4, 2020.
+- ↑ "Donut County". PlayStation Official Magazine – UK. No. 154. Future plc. November 2018. p. 97.
+- ↑ "DONUT COUNTY REVIEW". PC Gamer. August 28, 2018. Retrieved August 4, 2020.
+- ↑ "Donut County review - "A silly, smart puzzler that will have you smiling from ear to ear"". Pocket Gamer. August 27, 2018. Archived from the original on October 10, 2019. Retrieved August 4, 2020.
+- ↑ "Donut County 2018". Push Square. August 27, 2018. Archived from the original on September 30, 2020. Retrieved August 4, 2020.
+- ↑ MacDonald, Keza (August 30, 2018). "Donut County review – a dastardly raccoon plot to take over a town". The Guardian. Archived from the original on September 22, 2024. Retrieved August 4, 2020.
+- ↑ Tylwalk, Nick (August 27, 2018). "'Donut County' Review: A Hole Lot of Fun". TouchArcade. Archived from the original on August 27, 2018. Retrieved August 28, 2018.
+- ↑ "Donut County Review". USgamer. Archived from the original on August 19, 2020. Retrieved August 4, 2020.
+- ↑ "Donut County for Nintendo Switch Reviews". Metacritic. Archived from the original on September 22, 2024. Retrieved January 26, 2022.
+- ↑ "Donut County for iPhone/iPad Reviews". Metacritic. Archived from the original on September 22, 2024. Retrieved January 26, 2022.
+- ↑ "Donut County for PC Reviews". Metacritic. Archived from the original on September 22, 2024. Retrieved January 26, 2022.
+- ↑ "Donut County for PlayStation 4 Reviews". Metacritic. Archived from the original on September 22, 2024. Retrieved January 26, 2022.
+- ↑ "Donut County for Xbox One Reviews". Metacritic. Archived from the original on September 22, 2024. Retrieved January 26, 2022.
+- ↑ Donut County Review - IGN, August 27, 2018, archived from the original on August 9, 2020, retrieved December 17, 2020
+- ↑ Oh, Ashley (August 27, 2018). "Donut County is the hole in my heart I never want filled". Polygon. Archived from the original on September 22, 2024. Retrieved December 17, 2020.
+- ↑ Warr, Philippa (August 28, 2018). "Donut County review". PC Gamer. Archived from the original on May 23, 2020. Retrieved December 17, 2020.
+- 1 2 Makuch, Eddie (January 7, 2015). "2015 Independent Games Festival Finalists Revealed". GameSpot. Archived from the original on February 23, 2015. Retrieved March 8, 2015.
+- ↑ "Best of 2018 - App Store - Apple Developer". developer.apple.com. Archived from the original on December 4, 2018. Retrieved December 13, 2018.
+- ↑ "Game Critics Awards: Best of E3 2017 (2017 Nominees)". Game Critics Awards. Archived from the original on September 5, 2018. Retrieved December 8, 2018.
+- ↑ Hoggins, Tom (September 24, 2018). "Golden Joysticks 2018 nominees announced, voting open now". The Daily Telegraph. Archived from the original on January 11, 2022. Retrieved December 8, 2018.
+- ↑ Grant, Christopher (December 6, 2018). "The Game Awards 2018: Here are all the winners". Polygon. Archived from the original on May 11, 2019. Retrieved December 8, 2018.
+- ↑ Glyer, Mike (November 19, 2018). "2018 Gamers' Choice Awards Nominees". File 770. Archived from the original on December 16, 2018. Retrieved January 6, 2019.
+- ↑ Keyes, Rob (January 3, 2019). "2018 New York Game Awards Nominees Revealed". Screen Rant. Archived from the original on August 12, 2020. Retrieved January 6, 2019.
+- ↑ THR staff (February 13, 2019). "2019 Guild of Music Supervisors Awards: Complete Winners List". The Hollywood Reporter. Archived from the original on February 14, 2019. Retrieved January 18, 2020.
+- ↑ Makuch, Eddie (January 10, 2019). "God Of War, Spider-Man Lead DICE Awards; Here's All The Nominees". GameSpot. Archived from the original on January 11, 2019. Retrieved January 14, 2019.
+- ↑ Trent, Logan (February 11, 2019). "Here Are Your 2019 SXSW Gaming Awards Finalists!". South by Southwest. Archived from the original on February 15, 2019. Retrieved February 15, 2019.
+- ↑ Khan, Zarmena (March 17, 2019). "God of War Takes Home 'Game of the Year' at SXSW 2019 Gaming Awards". PlayStation LifeStyle. Archived from the original on April 4, 2019. Retrieved March 17, 2019.
+- ↑ Good, Owen S. (January 4, 2019). "Red Dead Redemption 2 tops list of Game Developers Choice nominees". Polygon. Archived from the original on January 5, 2019. Retrieved January 6, 2019.
+- ↑ Fogel, Stefanie (March 14, 2019). "'God of War,' 'Red Dead 2' Lead BAFTA Game Awards Nominations". Variety. Archived from the original on August 12, 2020. Retrieved March 14, 2019.
+- ↑ "Italian Video Game Awards Nominees and Winners". Italian Video Game Awards. April 11, 2019. Archived from the original on April 12, 2019. Retrieved May 25, 2019.
+- ↑ "2019 Winners". The Webby Awards. April 22, 2019. Archived from the original on August 21, 2019. Retrieved April 25, 2019.
+- ↑ Radulovic, Petrana (June 25, 2018). "Donut County lookalike is number one on the App Store". Polygon. Archived from the original on August 26, 2019. Retrieved April 23, 2022.
+- ↑ Ore, Jonathan. "Maker of Donut County is shocked when a free knock-off beats his game to the market". CBC. Archived from the original on July 14, 2018.
+- ↑ "Indie Games Are Getting Cloned Before They're Even Out". Kotaku. June 25, 2018. Archived from the original on August 26, 2019. Retrieved April 24, 2022.
+
+## Further reading
+- Han, Karen (August 28, 2018). "Donut County, the year's cutest and most intuitive video game, explained by its creator". Vox. Archived from the original on September 22, 2024. Retrieved September 1, 2018.
+- Hudson, Laura (September 1, 2018). "Donut County is a game about swallowing Los Angeles and realizing you're an asshole". The Verge. Retrieved September 1, 2018.
+- Muncy, Julie (August 30, 2018). "Donut County Is the Most Delightfully Madcap Puzzle Game of 2018". Wired. ISSN 1059-1028. Archived from the original on August 30, 2018. Retrieved September 1, 2018.
+- Rochefort, Simone de (June 16, 2017). "Donut County: How I learned to love being a hole". Polygon. Archived from the original on April 19, 2020. Retrieved June 16, 2017.
+
+## External links
+- Official website
+
+Portal:
+- Video games
+| v; t; e Annapurna Interactive
+| Games released | What Remains of Edith Finch (2017); Flower (2017); Gorogoa (2017); Florence (2018); Donut County (2018); Gone Home (2018); Ashen (2018); Outer Wilds (2019); Journey (2019); Telling Lies (2019); Sayonara Wild Hearts (2019); Wattam (2019); Kentucky Route Zero (2020); If Found... (2020); The Unfinished Swan (2020); I Am Dead (2020); Due Process (2020); The Pathless (2020); Maquette (2021); Last Stop (2021); Twelve Minutes (2021); The Artful Escape (2021); Solar Ash (2021); A Memoir Blue (2022); Neon White (2022); Stray (2022); Hohokum (2022); Hindsight (2022); Storyteller (2023); Mundaun (2023); Cocoon (2023); Thirsty Suitors (2023); Open Roads (2024); Lorelei and the Laser Eyes (2024); Flock (2024); Wanderstop (2025); Lushfoil Photography Sim (2025); To a T (2025); Wheel World (2025); Lego Voyagers (2025); Bounty Star (2025); Morsels (2025); People of Note (2026); Mixtape (2026); D-topia (2026); Silent Hill: Townfall (2026); Forever Ago (2026)
+| Upcoming | Demi and the Fractured Dream (2027); The Lost Wild (2027); Faraway (TBA); We Kill Monsters (TBA)
+| Related | Annapurna Pictures; Blade Runner 2033: Labyrinth (cancelled); Control Resonant (2026)
+
+Retrieved from "https://en.wikipedia.org/w/index.php?title=Donut_County&oldid=1392298070"
+
+Categories:
+- 2018 video games
+- Android (operating system) games
+- Annapurna Interactive games
+- Game jam video games
+- Games financed by Indie Fund
+- Indie games
+- IndieCade winners
+- IOS games
+- MacOS games
+- Nintendo Switch games
+- PlayStation 4 games
+- Puzzle video games
+- Single-player video games
+- TvOS games
+- Video games about raccoons
+- Video games designed by Ben Esposito
+- Video games developed in the United States
+- Video games with cel-shaded animation
+- Windows games
+- Xbox Cloud Gaming games
+- Xbox One games
+
+Hidden categories:
+- Articles with short description
+- Short description is different from Wikidata
+- Use American English from March 2015
+- All Wikipedia articles written in American English
+- Use mdy dates from August 2018
+- Articles using Infobox video game using locally defined parameters
+- Articles using Wikidata infoboxes with locally defined images
+- Articles to be expanded from February 2019
+- All articles to be expanded
+- Articles using Video game reviews template in single platform mode

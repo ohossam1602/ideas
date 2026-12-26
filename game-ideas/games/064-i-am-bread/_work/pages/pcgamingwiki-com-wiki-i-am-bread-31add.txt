@@ -1,0 +1,204 @@
+ADDRESS: https://www.pcgamingwiki.com/wiki/I_Am_Bread
+READ ON: 2026-12-25
+
+# I Am Bread
+
+- Page
+- Discussion
+- Read
+- View source
+- View history
+
+# I Am Bread
+
+From PCGamingWiki, the wiki about fixing PC games
+
+I Am Bread
+
+| Developers
+| | Bossa Studios
+| Engines
+| | Unity 5[Note 1]
+| Release dates
+| Windows | April 9, 2015
+| macOS (OS X) | April 9, 2015
+| Reception
+| Metacritic | 60
+| OpenCritic | 57
+| IGDB | 54
+| Taxonomy
+| Monetization | One-time game purchase
+| Series | I Am
+
+| I Am
+| I Am Bread | 2015
+| I Am Fish | 2021
+| ## Contents; 1 Availability; 2 Game data; 2.1 Configuration file(s) location; 2.2 Save game data location; 2.3 Save game cloud syncing; 3 Video; 4 Input; 5 Audio; 5.1 Localizations; 6 Other information; 6.1 API; 6.2 Middleware; 7 System requirements; 8 Notes; 9 References
+
+General information
+
+Steam Community Discussions
+
+## Availability
+| Source | DRM | Notes | Keys | OS
+| GamersGate | | | |
+| Green Man Gaming | | | |
+| Humble Store | | | |
+| Steam | | | |
+
+All versions require Steam DRM.
+
+## Game data
+
+### Configuration file(s) location
+| System | Location
+| Windows | HKEY_CURRENT_USER\Software\Bossa Studios\I am Bread\
+| macOS (OS X) |
+| Steam Play (Linux) | <SteamLibrary-folder>/steamapps/compatdata/327890/pfx/[Note 2]
+
+### Save game data location
+| System | Location
+| Windows |
+| Steam | <Steam-folder>\userdata\<user-id>\327890\remote\save.dat
+| macOS (OS X) |
+| Steam Play (Linux) | <SteamLibrary-folder>/steamapps/compatdata/327890/pfx/[Note 2]
+
+### Save game cloud syncing
+| System | Native | Notes
+| Steam Cloud | |
+
+## Video
+
+In-game video settings.
+| Graphics feature | State | WSGF | Notes
+| Widescreen resolution | | |
+| Multi-monitor | | |
+| Ultra-widescreen | | |
+| 4K Ultra HD | | |
+| Field of view (FOV) | |
+| Windowed | |
+| Borderless fullscreen windowed | |
+| Anisotropic filtering (AF) | | See the glossary page for potential workarounds.
+| Anti-aliasing (AA) | | On/off toggle.
+| Vertical sync (Vsync) | |
+| 60 FPS and 120+ FPS | |
+| High dynamic range display (HDR) | | See the glossary page for potential alternatives.
+| Color blind mode | | See the glossary page for potential alternatives.
+
+The game engine may allow for manual configuration of the game via its variables. See the Unity page for more details.
+
+## Input
+
+In-game input settings.
+| Keyboard and mouse | State | Notes
+| Remapping | |
+| Mouse sensitivity | |
+| Mouse acceleration | |
+| Mouse input in menus | |
+| Keyboard and mouse prompts | |
+| Mouse Y-axis inversion | |
+| Controller | |
+| Controller support | |
+| Full controller support | |
+| Controller remapping | |
+| Controller sensitivity | |
+| Controller Y-axis inversion | | X-axis can be inverted separately.
+| Controller types | |
+| XInput-compatible controllers | |
+| Xbox button prompts | |
+| Impulse Trigger support | |
+| DirectInput-compatible controllers | |
+| Directinput button prompts | |
+| PlayStation controllers | |
+| PlayStation button prompts | |
+| Motion sensors support | |
+| Light bar support | |
+| Adaptive trigger support | |
+| DualSense haptic feedback support | |
+| Connection modes |
+| Nintendo controllers | |
+| Nintendo button prompts | |
+| Face button layout support | |
+| Motion sensors support | |
+| Connection modes |
+| Other controller(s) | |
+| Peripheral devices support | |
+| Additional button prompts | |
+| Additional information | |
+| Controller hotplugging | |
+| Input prompt override | |
+| Haptic feedback | |
+| Simultaneous controller+KB/M | |
+
+## Audio
+| Audio feature | State | Notes
+| Separate volume controls | | Music, Sound
+| Surround sound | |
+| Subtitles | |
+| Closed captions | |
+| Mute on focus lost | |
+| Royalty free audio | |
+
+### Localizations
+| Language | UI | Audio | Sub | Notes
+| English | | | |
+| French | | | |
+| German | | | |
+| Hungarian | | | | Fan translation by The_Reaper_CooL (TRC), download.
+| Italian | | | |
+| Japanese | | | |
+| Polish | | | |
+| Brazilian Portuguese | | | |
+| Russian | | | |
+| Spanish | | | |
+
+## Other information
+
+### API
+| Technical specs | Supported | Notes
+| Direct3D | 9.0c |
+| OpenGL | |
+| Executable | 32-bit | 64-bit | Notes
+| Windows | | | 32-bit executables may need the LAA flag applied to work properly on modern machines.
+| macOS (OS X) | | |
+
+### Middleware
+| | Middleware | Notes
+| Input | InControl |
+
+## System requirements
+| Windows | macOS (OS X)
+| Windows
+| | Minimum
+| Operating system (OS) | 7
+| Processor (CPU) | 2.4 GHz
+| System memory (RAM) | 2 GB
+| Storage drive (HDD/SSD) | 2.5 GB
+| Video card (GPU) | Nvidia GeForce GTS 450 DirectX 9.0 compatible
+| Sound (audio device) | DirectX 9.0 compatible
+| macOS (OS X)
+| | Minimum
+| Operating system (OS) | 10.7
+| Processor (CPU) | 2.3 GHz Quad Core
+| System memory (RAM) | 4 GB
+| Storage drive (HDD/SSD) | 2.5 GB
+| Video card (GPU) | Nvidia GeForce GT 650M
+
+## Notes
+- ↑ Unity engine build: 5.0.2f1
+- ↑ 2.0 2.1 Notes regarding Steam Play (Linux) data:
+- File/folder structure within this directory reflects the path(s) listed for Windows and/or Steam game data.
+- Games with Steam Cloud support may also store data in ~/.steam/steam/userdata/<user-id>/327890/.
+- Use Wine's registry editor to access any Windows registry paths.
+- The app ID (327890) may differ in some cases.
+- Treat backslashes as forward slashes.
+- See the glossary page for details on Windows data paths.
+
+## References
+- ↑ Verified by User:Vetle on 2018-01-27
+
+Categories:
+- Windows
+- OS X
+- One-time game purchase
+- Games

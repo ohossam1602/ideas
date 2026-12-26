@@ -1,0 +1,153 @@
+ADDRESS: https://vaporlens.app/app/2067050/squirrel_with_a_gun/stats/details
+READ ON: 2026-12-25
+
+# Squirrel with a Gun Stats Breakdown | VaporLens
+
+# Squirrel with a Gun Review Summary
+
+Last updated: 2026-04-02
+
+CardReview summary
+- Fun and enjoyable gameplay experience.
+- Hilarious and absurd humor style.
+- Cute and charming overall concept.
+- Poor controls and handling issues.
+- Terrible platforming mechanics implementation.
+- Boss fights are challenging and repetitive.
+
+## Categories
+
+3D PlatformerShooterExplorationCollectiblesHumor-driven GameplayPhysics-based GameplaySandboxThird-Person Perspective
+
+## Emotions
+
+## Archetypes
+
+Core metrics
+
+### Core business metrics
+
+Steam review mix, revenue model, and refund leakage.
+
+Steam review stats
+
+Steam rating
+
+Very Positive (8/10)
+
+Total reviews
+
+3,602
+
+Positive
+
+3,07385.3%
+
+Negative
+
+52914.7%
+
+Sales estimations
+
+Estimated sales count
+
+236,576
+
+Estimated revenue
+
+$4,729,154
+
+Game price
+
+$20
+
+Review → sale ratio
+
+Refund leakage
+
+Refund-intent reviews
+
+11211.72%
+
+Estimated copies lost
+
+7,356
+
+Estimated revenue lost
+
+$147,046
+
+Review pace
+
+### Statistical analysis
+
+Sentiment vs playtime and velocity signals.
+
+Sentiment × Playtime
+review counts
+| Bucket | Neg | Pos
+| ≤ 2h playtime | 11211.7% Avg playtime 0.6h | 656.8% Avg playtime 1h
+| > 2h playtime | 9810.3% Avg playtime 6.6h | 68171.2% Avg playtime 13.9h
+
+Velocity
+review pace
+| Avg/day | 1.6 rev/day
+| Last 30d | 3.1 rev/day
+| Quarterly | 82 rev/qtr
+| Days covered | 580.5 days
+
+Audience segments
+
+### Who is reviewing
+
+Buyer mixes, lifecycle phase, and Steam Deck signals.
+
+Buyer vs key activations
+
+Share of review volume
+
+956 total
+
+Organic purchasers66369.4%
+
+Voted up: 83%
+
+Key activations29330.6%
+
+Voted up: 68%
+
+Honeymoon vs endgame
+
+Based on hours played
+
+956 total
+
+First impression0-2h21622.6%
+
+Voted up: 48%
+
+Mid game2-10h49852.1%
+
+Voted up: 83%
+
+Late game10-20h16317.1%
+
+Voted up: 93%
+
+Endgame20h+798.26%
+
+Voted up: 99%
+
+Steam Deck monitor
+
+Deck vs global sentiment
+
+4.08% of reviews
+
+Deck satisfaction
+
+74.4%
+
+Global baseline 78.0%
+
+39 Steam Deck-tagged reviews out of 3,602 total.

@@ -1,0 +1,10 @@
+exec(open("D:/Omar Games/games/061-octodad-dadliest-catch/_work/tmp/find.py", encoding="utf-8").read())
+W="pages/gamerwalkthroughs*"
+psearch(r"shower", W+"sea-legs*.txt", 2, 110)
+psearch(r"(different|random)[^.]{0,60}(place|location|spot)|key[^.]{0,60}(random|different)", W+"silent*.txt", 2, 130)
+psearch(r"three (lights|spot)|number(ed)?[^.]{0,40}light|statue", W+"deep*.txt", 2, 130)
+psearch(r"vent|suck", W+"gervasons*.txt", 3, 100)
+psearch(r"40 (new )?objectives|20 breakable|breakable plates", "pages/*.txt", 3, 100)
+psearch(r"40 (new )?objectives|20 breakable|breakable plates", "steam/news.md", 3, 100)
+psearch(r"limbo", "pages/*.txt", 3, 130)
+rsearch(r"(dad romance|medical mess|shorts?)[^.]{0,80}(20|30|half an hour|minutes)|(20|30)[- ]?(min|minutes)[^.]{0,60}(each|short)", 6, 100)

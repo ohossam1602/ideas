@@ -1,0 +1,82 @@
+ADDRESS: https://en.wikipedia.org/wiki/Hole.io
+READ ON: 2026-12-25
+
+# Hole.io - Wikipedia
+
+From Wikipedia, the free encyclopedia
+
+2018 arcade physics puzzle video game
+
+2018 video game
+| Hole.io
+
+| Developer | Voodoo
+| Publisher | Voodoo
+| Platforms | Android; iOS; Web browser; Xbox One; Xbox Series X/S; PlayStation 4; PlayStation 5; Windows; Nintendo Switch
+| Release | 2018
+| Genre | Arcade
+| Mode | Single-player
+
+Hole.io is a 2018 physics puzzle game with battle royale mechanics created by French studio Voodoo for Android and iOS.
+
+Players control a hole in the ground that can move around the map. By consuming various objects, holes will increase in size, allowing players to consume larger objects as well as the smaller holes of other players.
+
+Critics praised the game when it debuted, and it took the top spot in the free apps section on the App Store and on Google Play. Some critics however, characterized the game as a clone of the 2018 independent game Donut County. It has also been criticized for being promoted as a multiplayer game when the other "players" are likely computer-controlled NPCs.
+
+## Gameplay
+
+Hole.io combines several gameplay mechanics. In Classic mode, the player's objective is to become the largest hole by the end of a two-minute round by traveling around the area and consuming trees, humans, cars, and other objects which fall into the hole if appropriately sized. Gradually the hole becomes larger and capable of sucking in buildings and smaller holes. If an object is too big, it will not fall in and might block the way, preventing other objects from going through. Players need to utilize the game's real-time physics to their advantage and optimize their path for effective growth. Other holes can consume the player's hole, resulting in "death" and respawning several seconds later.
+
+"Battle" mode is a battle royale mode that pits the player against multiple opponents with the goal of being the last hole standing. While players can still consume the environment, the goal is to eliminate all other holes.
+
+In both Classic and "Battle" modes, players compete against computer-controlled NPCs rather than real-time multiplayer. Additionally, a solo mode exists, which allows players to play alone with the goal of consuming as close to 100% of the city as possible within two minutes. The simple mechanics of the game put it in the hyper-casual genre.
+
+## Comparison to Donut County
+
+Donut County is a 2018 independent video game that was in development for at least six years before its release on 28 August 2018, sparking allegations by that game's developer that Voodoo copied his idea. Both games use the same mechanic of a hole in the ground swallowing objects to grow bigger; however, Donut County additionally features a storyline and a cast of characters which Hole.io lacks. Conversely, Hole.io adds a cityscape. According to Variety, Hole.io's developer Voodoo's entire range of games consists of clones of other games. Voodoo managed to secure a $200 million investment from Goldman Sachs shortly after releasing Hole.io.
+
+In an August 2018 interview, Donut County creator Ben Esposito remarked that developers like Voodoo who clone were on one side of the game making spectrum while he was on the other side coming up with new ideas.
+
+## Release and reception
+
+Soon after its release, Hole.io made it to the top of the free games section on the Apps Store and Google Play, receiving over 10 million downloads on Google Play alone.
+
+While some reviewers criticized it for copying core mechanics of Donut County, others characterized the game as being "oddly satisfying and addictive".
+
+In June 2024, the game was released on PlayStation 4, PlayStation 5, Nintendo Switch, Xbox Series X and S, Xbox One, and Windows.
+
+## References
+- ↑ Jungck, Johnathan (August 1, 2018). "Mobile Gaming: The Fake Multiplayer Epidemic". www.linkedin.com. Archived from the original on 2019-04-03. Retrieved 2019-04-03.
+- ↑ Brotherton, Laine (2021-04-09). "Are bots a threat to multiplayer games?". The Michigan Daily. Archived from the original on 2021-10-26. Retrieved 2021-10-14.
+- 1 2 3 4 5 6 7 Bhagat, Hitesh Raj (2018-08-11). "Hole.io review: Bright, colourful game; player with biggest black hole wins". The Economic Times. Archived from the original on 2018-08-12. Retrieved 2018-11-15.
+- ↑ "Hole.io Tips and Tricks". IGN. 2 July 2018. Archived from the original on 15 September 2018. Retrieved 13 October 2018.
+- ↑ "The monumental rise of hyper-casual games". Mobile Industry Eye. 28 March 2024. Archived from the original on 15 April 2019. Retrieved 15 April 2019.
+- 1 2 3 Ore, Jonathan (6 July 2018). "Maker of Donut County is shocked when a free knock-off beats his game to the market". CBC. Archived from the original on 14 July 2018. Retrieved 15 November 2018.
+- ↑ Futter, Michael (2018-07-06). "Goldman Sachs-Backed Cloner Uses War Chest, Ad Buys to Overshadow Original Games". Variety. Archived from the original on 2019-07-16. Retrieved 2018-11-15.
+- ↑ Shanley, Patrick (2018-08-28). "'Donut County' Creator Explains the Challenges Facing Indie Game Developers". The Hollywood Reporter. Retrieved 2022-04-23.
+- ↑ Radulovic, Petrana (6 July 2018). "Donut County lookalike is number one on the App Store". Polygon. Archived from the original on 26 August 2019. Retrieved 13 October 2018.
+- ↑ Taş, Yunus (18 July 2018). "Mobile App Success Story: Hole.io". AppSamurai.
+- ↑ "Hole.io on Google Play". IGN. 2 July 2018. Archived from the original on 7 February 2019. Retrieved 13 October 2018.
+- ↑ D'Anastasio, Cecilia (6 June 2018). "Indie Games Are Getting Cloned Before They're Even Out". Kotaku. Archived from the original on 26 August 2019. Retrieved 13 October 2018.
+- ↑ "Shove whole cities down your gob in Hole io on Xbox". The Xbox Hub. 21 June 2024. Archived from the original on 25 July 2024. Retrieved 10 October 2024.
+
+Retrieved from "https://en.wikipedia.org/w/index.php?title=Hole.io&oldid=1383439049"
+
+Categories:
+- 2018 video games
+- Android (operating system) games
+- IOS games
+- Puzzle video games
+- Battle royale games
+- Browser games
+- Video game clones
+- Video games developed in France
+- .io games
+- Single-player video games
+
+Hidden categories:
+- Articles with short description
+- Short description is different from Wikidata
+- Short description matches Wikidata
+- Articles using Infobox video game using locally defined parameters
+- Articles using Wikidata infoboxes with locally defined images

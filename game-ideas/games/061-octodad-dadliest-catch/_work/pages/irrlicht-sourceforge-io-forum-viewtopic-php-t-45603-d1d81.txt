@@ -1,0 +1,378 @@
+ADDRESS: https://irrlicht.sourceforge.io/forum/viewtopic.php?t=45603
+READ ON: 2026-12-25
+
+# Octodad 2 - Irrlicht Engine
+
+## Octodad 2
+
+Announce new projects or updates of Irrlicht Engine related tools, games, and applications.
+Also check the Wiki
+
+Post Reply
+- Print view
+
+32 posts
+- 1
+- 2
+- 3
+- Next
+
+PTibz
+
+Posts: 6
+
+Joined: Mon Jan 09, 2012 2:31 am
+
+### Octodad 2
+- Quote
+
+Post by PTibz » Wed Jan 11, 2012 3:59 am
+
+We posted about Octodad 1 here on the irrlicht forums so I figured it was about time we began showing off some of our work on Octodad 2! We're still using irrlicht and it's serving us well.
+
+If you happened to miss out on what the original Octodad was you can see the trailer here:
+http://www.youtube.com/watch?v=lVoSYDWX2Ig
+
+You can also download the first game for FREE here:
+http://www.octodadgame.com
+
+We started Octodad 2 development back around May of 2011 and have been building up to production since then. There were a lot of bugs and problems with our old technology that we really didn't have the time to fix for the first game because we were trying to hit the IGF deadline for the Student Competition, but this time around we're all about polish/pzazz. We've been looking into making suspicion a much more integral part of the gameplay and also polishing the controls to a point where they still have their desired affect of being frustrating, but don't cause people to quit. We really want them to be something you can master.
+
+More of a controlled chaos instead of just plain chaos is what we're really going for. We've also changed the look of the game to be a bit more cohesive while still trying to hold onto our zaniness. It's interesting because this is the first time we will have any sort of existing audience while creating a project. (No matter how small it may be.)
+
+Old Octodad:
+
+New Octodad:
+
+Here are some past articles that will get you up to speed (Chronological order down):
+
+Launched our Kickstarter for Octodad 2 - http://www.octodadgame.com/2011/07/11/k ... ng-horses/
+Let loose some of the early Octodad concept art - http://www.octodadgame.com/2011/07/17/o ... n-octodad/
+Got an "Office" - http://www.octodadgame.com/2011/08/01/w ... e-made-of/
+Bonus Octodad 1 Levels and Successful Kickstarter - http://www.octodadgame.com/2011/08/10/k ... he-future/
+
+Editor and Tech Fixes - http://www.octodadgame.com/2011/09/03/w ... echnology/
+Fan Art! - http://www.octodadgame.com/2011/09/07/o ... oull-blub/
+Short Time Line of Octodad 1 Development - http://www.octodadgame.com/2011/09/16/o ... ough-time/
+Mac Release for New Levels and Game - http://www.octodadgame.com/2011/09/18/o ... n-support/
+
+Fantastic Arcade Recap - http://www.octodadgame.com/2011/09/30/f ... ade-recap/
+Lead Designer of Octodad 2 Kevin Zuhn Made Another Game ISTBAR - http://www.octodadgame.com/2011/10/19/i ... -a-rock-2/
+Devon Paints - http://www.octodadgame.com/2011/10/23/p ... iss-daisy/
+We Went to MineCon - http://www.octodadgame.com/2011/11/28/t ... -the-wild/
+
+I'll be back with some more updates, but feel free to ask any questions you might have!
+
+Top
+
+aanderse
+
+Posts: 155
+
+Joined: Sun Aug 10, 2008 2:02 pm
+
+Location: Canada
+
+### Re: Octodad 2
+- Quote
+
+Post by aanderse » Wed Jan 11, 2012 5:33 am
+
+i'm really hoping this time you'll have some linux support!!
+
+looks awesome, can't wait to see what you come up with!
+
+Top
+
+Cube_
+
+Posts: 1010
+
+Joined: Mon Oct 24, 2011 10:03 pm
+
+Location: 0x45 61 72 74 68 2c 20 69 6e 20 74 68 65 20 73 6f 6c 20 73 79 73 74 65 6d
+
+### Re: Octodad 2
+- Quote
+
+Post by Cube_ » Wed Jan 11, 2012 8:09 am
+
+looks awesome.
+
+"this is not the bottleneck you are looking for"
+
+Top
+
+luthyr
+
+Posts: 69
+
+Joined: Wed Dec 30, 2009 5:47 pm
+
+### Re: Octodad 2
+- Quote
+
+Post by luthyr » Fri Jan 13, 2012 1:10 am
+
+We're planning on having PC/Mac/Linux support this time around.
+
+Top
+
+aanderse
+
+Posts: 155
+
+Joined: Sun Aug 10, 2008 2:02 pm
+
+Location: Canada
+
+### Re: Octodad 2
+- Quote
+
+Post by aanderse » Fri Jan 13, 2012 3:42 am
+
+luthyr wrote:We're planning on having PC/Mac/Linux support this time around.
+
+score!
+
+Top
+
+pera
+
+Posts: 460
+
+Joined: Wed May 14, 2008 1:05 pm
+
+Location: Novi Sad, Serbia
+
+Contact:
+Contact pera
+
+Website
+
+### Re: Octodad 2
+- Quote
+
+Post by pera » Fri Jan 13, 2012 10:44 am
+
+kudos!
+
+Top
+
+PTibz
+
+Posts: 6
+
+Joined: Mon Jan 09, 2012 2:31 am
+
+### Re: Octodad 2
+- Quote
+
+Post by PTibz » Fri Jan 13, 2012 8:29 pm
+
+Thank you for all the kind words guys! I'll be posting a bit more soon.
+
+Top
+
+PTibz
+
+Posts: 6
+
+Joined: Mon Jan 09, 2012 2:31 am
+
+### Re: Octodad 2
+- Quote
+
+Post by PTibz » Tue Jan 17, 2012 5:42 am
+
+Alright so I've taken a few screens from the reception hall of the church in the tutorial level. Note that these still aren't anywhere near final and don't have any real polish to them quite yet, but we were just excited to get some real models in there rather than a white walled blockout boring zone.
+
+Pre-Octodad Party
+
+Post-Octodad Party
+
+He knows how to throw a party.
+
+Top
+
+Virror
+
+Posts: 191
+
+Joined: Mon May 02, 2011 3:15 pm
+
+### Re: Octodad 2
+- Quote
+
+Post by Virror » Tue Jan 17, 2012 9:25 am
+
+Looks very, very nice!
+
+Top
+
+serengeor
+
+Posts: 1712
+
+Joined: Tue Jan 13, 2009 7:34 pm
+
+Location: Lithuania
+
+### Re: Octodad 2
+- Quote
+
+Post by serengeor » Tue Jan 17, 2012 2:16 pm
+
+PTibz wrote: Post-Octodad Party
+
+He knows how to throw a party.
+
+Nice one
+
+Working on game: Marrbles (Currently stopped).
+
+Top
+
+booe
+
+Posts: 76
+
+Joined: Thu Jul 29, 2010 2:12 pm
+
+### Re: Octodad 2
+- Quote
+
+Post by booe » Thu Jan 19, 2012 3:43 pm
+
+serengeor wrote:
+
+PTibz wrote: Post-Octodad Party
+
+He knows how to throw a party.
+
+Nice one
+
+I'm just wondering how would "post-sheepcutie party" look like.
+
+Top
+
+ent1ty
+
+Competition winner
+
+Posts: 1106
+
+Joined: Sun Nov 08, 2009 11:09 am
+
+### Re: Octodad 2
+- Quote
+
+Post by ent1ty » Fri Jan 20, 2012 8:58 pm
+
+This is a strange place
+
+The project looking very nice tho
+
+irrRenderer 1.0
+Height2Normal v. 2.1 - convert height maps to normal maps
+
+Step back! I have a void pointer, and I'm not afraid to use it!
+
+Top
+
+Virion
+
+Competition winner
+
+Posts: 2149
+
+Joined: Mon Dec 18, 2006 5:04 am
+
+### Re: Octodad 2
+- Quote
+
+Post by Virion » Sat Jan 21, 2012 9:06 am
+
+you should participate our monthly screenshot contest!
+
+My company: https://kloena.com
+My profile: https://zhieng.com
+My co-working space: https://deskspace.info
+My game engine: https://kemena3d.com
+
+Top
+
+PTibz
+
+Posts: 6
+
+Joined: Mon Jan 09, 2012 2:31 am
+
+### Re: Octodad 2
+- Quote
+
+Post by PTibz » Wed Feb 01, 2012 2:09 am
+
+When does the screenshot contest take place Virion?
+
+Thanks ent1ty!
+
+More updates!
+
+Octodad is probably the most important part of the game (obviously). Therefor there is a good amount of time spent towards making everything having to do with him interacting with the world as lively as possible
+
+This is why Octodad got a bit of a face-lift which allows us to activate some of his more interesting facial expressions at opportune times. That along with the fact that even his mustache is now a blend of physics and animation has lead to him feeling a bit more alive than before.
+
+Top
+
+Cube_
+
+Posts: 1010
+
+Joined: Mon Oct 24, 2011 10:03 pm
+
+Location: 0x45 61 72 74 68 2c 20 69 6e 20 74 68 65 20 73 6f 6c 20 73 79 73 74 65 6d
+
+### Re: Octodad 2
+- Quote
+
+Post by Cube_ » Wed Feb 01, 2012 11:16 am
+
+LMAO!
+Those are some AWESOME facial expressions! (I mean it, they will be stuck in my head for a loooooooooong time)
+
+"this is not the bottleneck you are looking for"
+
+Top
+
+Post Reply
+- Print view
+
+32 posts
+- 1
+- 2
+- 3
+- Next
+
+Return to “Project Announcements”
+
+Jump to
+- Irrlicht Help
+- ↳ Beginners Help
+- ↳ Advanced Help
+- ↳ FAQs, Tutorials, Howtos, and external tool lists
+- Irrlicht Programming
+- ↳ Code Snippets
+- ↳ Bug reports
+- ↳ Jirr
+- Other Irrlicht Stuff
+- ↳ Project Announcements
+- ↳ Competition Time!
+- ↳ Open Discussion and Dev Announcements
+- ↳ Off-topic
+- Game Development
+- ↳ Everything 2d/3d Graphics
+- ↳ Game Programming
+- ↳ Game Assets
+- Locked Forums
+- ↳ Irrlicht.NET
