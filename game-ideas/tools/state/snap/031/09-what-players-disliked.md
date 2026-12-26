@@ -8,9 +8,9 @@ About one in nine of the unhappy players had given the game back, 26% had played
 
 ### 1. Things fly away, sink, vanish, and the level is stuck
 
-- **What exactly:** loose bricks and planks push each other out of a pile, shoot over the map, fall through the ground or stick in a wall. A step does not count although it is done. A part that is lost cannot be bought again. Crashes and freezes.
+- **What exactly:** loose bricks and planks push each other out of a pile, shoot over the map, fall through the ground or stick in a wall. A step does not count although it is done. What the shop sells can be bought again, and that is most things (reviews, 2022 to 2025; answer, Feb 2025); since May 2024 the key F brings some things back. What only the level hands out cannot be ordered. It can lie ready again when you save, go to the main menu and load the level once more (reviews, July and Oct 2022, Dec 2024), but not always: sticks in the African level stayed away (Oct 2022), and in the Container House parts off the map or out of the crane's reach meant starting anew (Feb and June 2025). Crashes and freezes.
 - **How often:** about 274 of 486 (56%), pos. about 380 (22%). By far the first reason for a bad vote, in every year.
-- **The reason:** each piece is a loose object with its own physics, and the plan needs every single one. So a small fault becomes a dead level, and the only help is "restart".
+- **The reason:** each piece is a loose object with its own physics, and the plan needs every single one. So a small fault can become a dead level, and when neither the shop nor loading the level again brings the part back, the only help is "restart".
 - **Quotes:** "Oh boy do I love randomly flinging my materials all the way to the other side of the world!" - "the challenge comes from fighting this game to let you do so." - "This game takes a look at Sir Isaac Newton and punches him in the face."
 - **For a new game:** nothing the player needs may ever be lost. Pieces rest in stacks and wake up only when touched; whatever leaves the site comes back to a "lost and found" crate; every part can be had again for free; each step can be undone and repeated.
 
@@ -88,7 +88,7 @@ About one in nine of the unhappy players had given the game back, 26% had played
 
 ### 11. It runs badly
 
-- **What exactly:** 15 to 30 frames on some maps, sudden drops, long loading, hot Steam Deck.
+- **What exactly:** 15 to 30 frames on some maps, sudden drops, long loading, a Steam Deck that crashes while laying bricks.
 - **How often:** about 35 (7%), pos. about 25.
 - **The reason:** thousands of single loose objects (guess); settings that change little.
 - **Quotes:** "the game feels very stuttery and unoptimized like its 20-30 fps even tho my fps counter says 200+ fps."
@@ -104,15 +104,15 @@ About one in nine of the unhappy players had given the game back, 26% had played
 
 ### 13. Noise and the shouting voice
 
-- **What exactly:** a mixer louder than everything, a saw that goes on for ever, one tune on a loop, "Awesome!" after each step.
-- **How often:** about 15 (3%), pos. about 15.
+- **What exactly:** a mixer louder than everything (turned down in January 2026), a saw that goes on for ever, one tune on a loop, "Awesome!" after each step.
+- **How often:** about 22 (5%), pos. about 15 to 20.
 - **The reason:** the same sounds come back with each of hundreds of actions, and some are far louder than the rest: one player quit over the mixer, a German one names the message after each step (translated).
 - **Quotes:** "what is with the 600% volume on the concrete mixer?" - "gets REALLY OLD really fast."
 - **For a new game:** see 06, section 7.
 
 ### 14. Texts nobody understands
 
-- **What exactly:** machine-like translations, squares instead of Korean or Chinese letters, even the English is rough. The wrong word sends you to the wrong part.
+- **What exactly:** machine-like translations, squares instead of Korean or Chinese letters (Korean mended by patches of May and August 2024; Chinese still seen in April and October 2025), even the English is rough. The wrong word sends you to the wrong part.
 - **How often:** about 21 (4%), pos. about 35.
 - **The reason:** machine translation, and a font that lacks many characters, so they show as boxes (players writing in Spanish and Chinese, translated).
 - **Quotes:** "Poor translations can make things confusing."
@@ -158,7 +158,7 @@ About one in nine of the unhappy players had given the game back, 26% had played
 
 ### 20. A world without life
 
-- **What exactly:** stiff people with bad faces, passers-by stuck in planks, a dog you cannot stroke, invisible borders, maps four times too large.
+- **What exactly:** stiff people with bad faces, passers-by stuck in planks, a dog you cannot stroke, invisible borders, maps four times as large as the working area (one player).
 - **How often:** about 5 negative, pos. about 25.
 - **The reason:** people and animals are scenery; the work went into houses and tools (guess).
 - **Quotes:** "Frankenstein faces on the NPCs." - "You can't pet the dog. 0/10."
@@ -183,8 +183,8 @@ How often an update broke older things: two cases are proven by the studio's own
 ## Why people stopped
 
 1. **In the first hour:** sick from the camera, crash, ice cutting feels like a chore.
-2. **At house four** (3 to 6 hours): lorry instead of craft (reviews). PlayStation figures cannot place the loss exactly: 71% have the cabin's 20-log skill, 58% the skill for 200 of the 395 Japanese shingles, half the roof (platpursuit.com; 03, section 5).
-3. **When a level dies:** 40 minutes of work, one part gone, restart. Many write their review at exactly this moment.
+2. **At house four** (3 to 6 hours): lorry instead of craft (reviews). PlayStation figures cannot place the loss exactly: 71% have the cabin's 20-log skill, 58% the skill for 200 Japanese shingles, earned while the roof is laid (platpursuit.com; 03, section 5).
+3. **When a level dies:** a long piece of work, one part gone for good, restart. Many write their review at exactly this moment.
 4. **After the last house:** no reason to stay.
 
 ## The press (kept apart)

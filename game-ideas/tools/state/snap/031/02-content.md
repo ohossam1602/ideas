@@ -25,7 +25,7 @@ Sources in short: "news" = the game's own posts on Steam (298 posts, 2020 to 202
 | **House exchange and Steam Workshop** | 22 Nov 2022 and 16 Mar 2023 | Trade your sandbox house with others, load custom objects | as far as the posts tell only of use in the sandbox (guess) |
 | **Photo mode** | 22 Nov 2022 | Button at the bottom of the pause menu: free flying camera, F12 takes the picture | works |
 | **Decorating** | from the start, larger since 2025 | Buy plants, fences, furniture, pictures and set them round and in the house | only for the eye. The developer says it does not raise the price; one player believes it does |
-| **Season events** | every year | Hunt for hidden things, get decorations as a reward | see section 9 |
+| **Season events** | every year | Hunt for hidden things, get decorations as a reward | see section 10 |
 
 ## 3. All houses of the base game
 
@@ -36,7 +36,7 @@ The number in the first column is the order of release, not always the order of 
 | # | House | Place on the globe | How it is built | What is new or special |
 |---|---|---|---|---|
 | 1 | **Igloo** | Greenland, Arctic ice under a frozen waterfall | Cut ice blocks out of marked spots with a bone knife by drawing round a rectangle, carry them, set them ring by ring into a dome | The only level with danger: keep a fire burning or freeze. Sledge dog barks when the fire dies. Polar bear in the distance. Trains the first skills |
-| 2 | **Mud Hut** | jungle, "Africa" in the store text | Collect stones for the base, cut thin trees and palms, tie the frame with rope, mix earth and water in a trough, shape mud bricks in a mould, lay them, fire roof tiles in a furnace fed with wood | The "sense" that lights up resources; shaping and firing. 712 mud bricks in all (one player's count) |
+| 2 | **Mud Hut** | jungle, "Africa" in the store text | Collect stones for the base, cut thin trees and palms, tie the frame with rope, mix earth and water in a trough, shape mud bricks in a mould, lay them, fire roof tiles in a furnace fed with wood | The "sense" that lights up resources; shaping and firing. 712 mud bricks in all (the number the game asked one player for; review, Feb 2024) |
 | 3 | **Trapper's House** (log cabin) | forest; "Siberia" in the store text | Fell trees, strip the bark with a draw knife, measure, saw to length with a chainsaw, stack notched logs on stumps, cut boards on a saw machine and with a hand saw, roof with boards | Measuring and cutting to size. For many players the best level of the game. Fox and boar walk about. The last house without a shop |
 | 4 | **Japanese House** (tea house) | Japan, garden with pink trees and stone lanterns | Round stones as feet, ready beams with wood joints instead of nails, paper walls (washi), hundreds of wooden shingles | First shop. A man on a small raft brings the parts to the jetty |
 | 5 | **European House** (Brick House, "Masonry House") | field with grain and fence | Mow, dig, lay water pipes, foundation blocks, brick walls on two floors, lintels, ceiling of beams and hollow blocks, reinforcement and concrete, stairs, about 600 roof tiles | Concrete mixer, wheelbarrow, scaffold, longest list of trades. No order in finishing: walls stay raw inside |
@@ -96,7 +96,7 @@ Put together from a player who lists all seven (review, Nov 2021), a builder fro
 | **Cleaning The Pool** | 5 Jun 2024 | next to the Arabic House, opens after it | Clean a pool full of algae, small jobs around it. Made with the team of Pool Cleaning Simulator |
 | **Summer Cleaning** | 9 Jul 2026 | not named | Renovate a neglected house in five jobs, all open from the start (`064-summer-cleaning-dirty-house.jpg`): wash the walls, wash the roof from a scaffold, mow the lawn, change the windows, throw the rubbish into the bin |
 
-What is missing here: the exact number of building steps and pieces per house. News, press, reviews and stores give single numbers only (712 mud bricks, about 600 roof tiles, 395 shingles needed in Japan).
+What is missing here: the exact number of building steps and pieces per house. News, press, reviews and stores give single numbers only (712 mud bricks, about 600 roof tiles, 395 shingles for the first part of one roof, house not named).
 
 ## 4. Add-ons (DLC)
 
@@ -107,7 +107,7 @@ The column "Reviews" gives the count on the store pages (2026-12-25). Steam's re
 | Add-on | Date | Price | Reviews | Content | When it opens |
 |---|---|---|---|---|---|
 | **The Atomic Age** | 18 Apr 2024 | 5.99 USD | 69% of 26 | *Shelter House*: arched steel bunker in a garden pit with at least 90 cm of earth on top. *Nuke House*: rebuild a house in the Nevada test ground of 1951. *UFO House*: turn a fallen flying saucer into a home | at once; beginners who took it first were lost |
-| **Medieval** | 19 Jun 2024 | 4.99 USD | 90% of 11 | *Watermill*, *Blacksmith's house* with workshop, wooden *Windmill*. Points with sparks tell facts about the Middle Ages | after Castle Flipper House |
+| **Medieval** | 19 Jun 2024 | 4.99 USD | 90% of 11 | *Watermill*, *Blacksmith's house* with workshop, wooden *Windmill*. Points with sparks tell facts about the Middle Ages | after Castle Flipper House (store page, news); an answer of July 2024 says after the Japanese and the Scandinavian House |
 | **Garden** | 16 Sep 2024 | 4.99 USD | 6 reviews | *Greenhouse*, *Japanese garden* (paths, bridge, lanterns, pavilion), *Manor house garden* (pergola, fountain, pond, hedges) | after Japanese, European and Canadian House |
 | **Electric City Expansion Pack** | 30 Oct 2024 | 5.99 USD | 19% of 26 | Own program with own rules: jobs by letter, wires, sockets, switches, lamps, fuse box, fault finding, then putty and paint | at once, without the base game running |
 | **Deconstruction** | 20 Mar 2025 | 4.99 USD | 3 reviews | Take down *Manor House*, *Modern House*, *Roman House* and *Lighthouse*: move belongings out, take off windows, tiles and floors, then wrecking ball, excavator, explosives, battering ram, trebuchet or cannon | each opens when the story reaches the same house |
@@ -158,14 +158,14 @@ The temple of the Egyptian add-on is described by the store as a home of old god
 | Cleaning and garden | lawnmower, pressure washer, watering and planting | European and Canadian House, Garden, Summer Cleaning |
 | Seeing | "sense" (Z) that lights up the needed things; an icon like a compass in the first tool slot | all levels |
 
-Players count only two working movements for all hand tools, the drill and the axe; hammer and machete reuse the axe swing (review, 2024).
+One player counts only two working movements for all hand tools, the drill and the axe; hammer and machete reuse the axe swing (review, 2024).
 
 ## 6. Machines and vehicles
 
 | Machine | What it does | What to know |
 |---|---|---|
 | Hand cart, wheelbarrow | carry logs or wet concrete | wheelbarrow is filled at the mixer |
-| Concrete mixer | gauges for cement and sand, switch with F, pours grey concrete | famous for its noise; turned down twice by patches |
+| Concrete mixer | gauges for cement and sand, switch with F, pours grey concrete | famous for its noise; its sound was changed in April 2023 and turned down on 26 Jan 2026 (news) |
 | Scaffold on wheels, ladder | you do not climb a pushed one, you "drive" it into place | ladders got extra help texts because many players failed |
 | Tower crane | hooks prefabricated parts, swings them over the blue shape | mouse moves the arm, wheel raises the hook; skills add 5 hooks and a magnet |
 | Backhoe, bulldozer, excavator | tear down houses, dig | the most cheerful moments for many: driving through a house |
@@ -278,11 +278,11 @@ Every skill needs one kind of work. When the counter is full a banner appears an
 | Season | What is hidden | How you collect | Reward |
 |---|---|---|---|
 | Halloween (2022, 2024, 2025) | 2022 only shop decorations (pumpkins, candles, coffins); ghosts 2024; skulls 2025 | find them on the maps | decorations |
-| Christmas (2021 to 2026) | snowmen and Santa 2022 and 2023; flying stars 2024; flying gifts 2025; baubles 2026 | find, catch, or break with a hammer | money and decorations, "REWARD" button in the main menu |
+| Christmas (2021 to 2026) | 2021 only decorations in the shop; snowmen and Santa 2022 and 2023; flying stars 2024; flying gifts 2025; baubles 2026 | find, catch, or break (2026: break baubles; with what, the news does not say) | money and decorations, "REWARD" button in the main menu |
 | Valentine's Day 2026 | chocolates in balloons | pop them with the nail gun | money and items |
-| Easter 2026 | eggs, ten with a prize | crack them with a hammer | decorations |
-| Pyramid Mystery, 15 Sep 2025 | small pyramids | find them | tied to the Egyptian add-on |
-| Plumbing event, 13 Aug 2026 | ten golden pipes on ten levels | jump at them | a key for another game of the studio |
+| Easter 2026 | chocolate rabbits in eggs, ten eggs with a prize | crack them with a hammer | money and decorations |
+| Pyramid Mystery, 15 Sep 2025 | small pyramids | find them | Egyptian shop items and money, once all are found (they lie on maps of the main game) |
+| Plumbing event, 13 Aug 2026 | ten golden pipes on ten levels | find them: the pipe hops up and down, and near it you hear a sound | a key for another game of the studio, while keys last |
 
 Couples' and ghost themes: the Valentine's event is **not for ours**; a "neighbour's birthday" with hidden parcels does the same job.
 
@@ -300,7 +300,7 @@ New decorations Jan 2025, pictures May 2025, fences for every level Mar 2026, sh
 | Fox, boar | forest levels | scenery; do not attack |
 | Bears | Tree House | known from the trap you set and the skin you cut; one player feared to meet one at the Trapper's House, but no source tells of an attack (01, 2.10) |
 | Sheep, lambs, cow | Medieval add-on, Cowboy House | scenery |
-| Birds | many levels | fly over; one Polish player minds their noise so much that he turned the sound off |
+| Birds | many levels | fly over; one Polish player found the birds and the running mixer so tiring that the sound was off at times |
 | Hyenas, lions | African House | only the reason for the fence |
 | Delivery people | all levels with a shop | sit in the lorry, on the raft or on the donkey cart |
 | Passers-by, traffic | Canadian House | walk and drive by, get stuck in your frame |

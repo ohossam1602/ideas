@@ -15,7 +15,7 @@ You are a nameless builder, seen only as two hands. You travel the world and put
 - The main menu shows the Earth behind blueprint-like panels. In career you turn the planet by moving the cursor to the edge of the screen, or faster by holding the left button and dragging (answer, 2024).
 - Pins mark building sites. **Green pins** are career houses, they earn money. **Blueprint icons** are sandbox plots, they cost money and pay nothing back (review of a Korean player; the update text of 2022 speaks of paying clients there too).
 - A locked pin shows a short video of the house. At the start two pins are open, the Igloo and the Mud Hut, in either order (developer's list of houses; French Xbox review of July 2022; GameGrin saw two sites in Nov 2021).
-- Opening a pin costs points. Each finished house opens one or more new ones. Most houses open when earlier ones are finished, so the choice grows. The first three in the usual run (Igloo, Mud Hut, Trapper's House) are made by hand; the shop comes with the Japanese House.
+- Opening a pin costs points. Finished houses open new ones, and one pin can need several: the Eco House two, the Mars House seven (answers, May 2025 and May 2023; see 03, section 2). Most houses open when earlier ones are finished, so the choice grows. The first three in the usual run (Igloo, Mud Hut, Trapper's House) are made by hand; the shop comes with the Japanese House.
 - You may return to a finished house to take pictures, decorate or sell what is left over. You may also restart a level.
 - There is no list of all levels; some players lost a pin because it sat behind the globe or was hard to see.
 
@@ -34,11 +34,11 @@ You are a nameless builder, seen only as two hands. You travel the world and put
 
 | Level | Open at the same time | Source |
 |---|---|---|
-| Alabama Farmhouse | at 30%: the house roof, painting the barn, rebuilding the shed; four other jobs are already ticked | "nonlinear gameplay" with a to-do list (news 2022-04-14); `030-farmhouse-delivery-lorry-on-its-nose.jpg` |
+| Alabama Farmhouse | at 30%: the house roof, painting the barn, rebuilding the shed; four others are already ticked: clean the area, mow, rebuild the wind wheel, paint the house | "nonlinear gameplay" with a to-do list (news 2022-04-14); `030-farmhouse-delivery-lorry-on-its-nose.jpg` |
 | Summer Cleaning | all five jobs from the start | `064-summer-cleaning-dirty-house.jpg` |
 | Tree House | the house itself and the work with traps and skins | `034-tree-house-drying-skin.jpg` |
 | Add-ons | *Home from the plane*: five parts of the house at 0%. *Shelter House*, *Manor garden*, *Capsule houses*: two jobs each | `083-plane-house-full-screen-elements.jpg`, `069-shelter-house-steel-arches.jpg`, `076-manor-garden-hedge-arch-ghost.jpg`, `088-tiny-houses-crane-view.jpg` |
-| Treehouse in the Jungle, Straw House | named by the developer as examples of more freedom; what exactly is open there: not found | answers, Jan and Feb 2024 |
+| Treehouse in the Jungle | named by the developer ("Jungle House") as an example of more freedom; what exactly is open there: not found. The other example, the Straw House, is another kind of freedom: you leave the plot and fetch material from a farm | answers, Jan and Feb 2024; news 2024-01-15 |
 
 The studio says it for the farmhouse and speaks of "the freedom to do stages on certain levels" (answer, Jan 2024); for the other lists the free choice is read from the pictures (guess). Under each open job stands one instruction, so inside a job the steps seem to follow one another as everywhere (guess).
 
@@ -54,7 +54,7 @@ The studio says it for the farmhouse and speaks of "the freedom to do stages on 
 | **Order** | open the shop (key O), pay points, the goods come by lorry, raft or donkey cart to the edge of the site | from the Japanese House on |
 | **Mix** | shovel sand and carry cement into the mixer, switch it on, fill the wheelbarrow, pour | European House, Canadian House and later |
 
-Trees grow again quickly, logs at the campfire appear again and again. So material cannot run out.
+Trees grow again quickly, logs at the campfire appear again and again. So wood cannot run out there. What only lies about can: sticks ran short in the African level (review, Oct 2022), and four patches had to mend levels where stones, metal sheets or cardboard boxes did not suffice (news 2023-01-12, 2023-03-16, 2024-05-22, 2026-08-20).
 
 ### 2.4 Carrying
 
@@ -84,7 +84,7 @@ Key Z sends out a sense like that of an animal: the objects you need now light u
 
 ### 2.7 The skill tree
 
-Every kind of work has a counter. After a fixed number the banner "New skill available!" appears and you take the skill in the tree (key I). It costs no points (two reviews, July 2022 and March 2023), and you have no real say in which one you get (Xboxygen; review, Nov 2021). GamesHorizon tells it differently: "upgrades are automatic". Against that stand the banner with key I, still seen in a store picture of the Tiny Houses add-on (2026), the PS4 trophies ("unlock it in skill tree") and a player who saved the game before each choice of a skill, because it kept crashing (review, Dec 2023). Skills give the same three things again and again: **more per action** (2, 6, 15 ice blocks with one cut), **faster action** (saw 30, 50, 100% faster) and **hold instead of click** (bricks lay themselves in a row). The whole list with thresholds is in 02-content.md.
+Every kind of work has a counter. After a fixed number the banner "New skill available!" appears and you take the skill in the tree (key I). It costs no money (two reviews, July 2022 and March 2023), and you have no real say in which one you get (Xboxygen; review, Nov 2021). GamesHorizon tells it differently: "upgrades are automatic". Against that stand the banner with key I, still seen in a store picture of the Tiny Houses add-on (2026), the PS4 trophies ("unlock it in skill tree") and a player who saved the game before each choice of a skill, because it kept crashing (review, Dec 2023). Skills give the same three things again and again: **more per action** (2, 6, 15 ice blocks with one cut), **faster action** (saw 30, 50, 100% faster) and **hold instead of click** (bricks lay themselves in a row). The whole list with thresholds is in 02-content.md.
 
 Rules that matter:
 
@@ -104,12 +104,12 @@ Points stand at the top right beside the picture of a head with a network in it,
 - **Tower crane:** you see the site from above. Move the mouse to turn and extend the arm, roll the wheel to lift the hook, right button lets go. The load swings. No speed limit, so concrete walls whirl round. This is the most hated system of the game: about 100 of the reviews I read complain about it, 77 of them positive ones.
 - **Scaffold and ladder:** when you use a scaffold on wheels you turn into it and "drive" it. Many players never understood ladders, so in July 2026 the studio added a longer text.
 - **Lift** at the Lighthouse and the House on the Rock: takes goods along, but the player can slide off.
-- **Jetpack** on Mars: short jumps, not while carrying.
+- **Jetpack** on Mars: does not work while you hold something (review, Dec 2024); how far it carries you: not found.
 
 ### 2.10 Danger, winning and losing
 
 - **The only real danger is the cold in the Igloo.** A gauge with a flame stands at the right side. When the fire goes down, frost grows over the picture from the edges and the dog barks. Put logs on and it is over. If you wait too long you freeze and start again (Steam reviews). The French Xbox review says otherwise: the cold only blurs the view and there is no game over (Xboxygen, July 2022). Which is true of today's versions: not found.
-- **Everywhere else you cannot lose.** No source tells of an animal that attacks: the polar bear walks far off, fox and boar are scenery, bears are known from the trap and the skin of the Tree House, and hyenas and lions are only the reason for the fence of the African House (news 2022-08-23); no review has met one. One player likes "not being attack by the animal" (review, Sep 2025). Two early lines sound more dangerous, the demo post of February 2021 ("a dangerous bear") and a review of November 2021 ("watch out for bears"), but nobody describes an attack. Can the builder be hurt? One player finds that the figure "seems to be invincible" (review, Feb 2022); the player who finished all 29 houses says that a fall from a height takes money away. I could not settle this.
+- **Everywhere else you cannot lose.** No source tells of an animal that attacks: the polar bear walks far off, fox and boar are scenery, bears are known from the trap and the skin of the Tree House, and hyenas and lions are only the reason for the fence of the African House (news 2022-08-23); no review has met one. One player likes "not being attack by the animal" (review, Sep 2025). The advertising sounds more dangerous: the store page still warns "Be aware of dangerous fauna" (Steam, 2026-12-25), the demo post of February 2021 names "a dangerous bear", and a review of November 2021 says "watch out for bears". But nobody describes an attack, and GamesHorizon writes: "you don’t have to worry about the fauna". Can the builder be hurt? One player finds that the figure "seems to be invincible" (review, Feb 2022); the player who finished all 29 houses says that a fall from a height takes money away. I could not settle this.
 - **Walk too far** and you are set back into the middle of the map.
 - **The end:** a camera flight over the house, "Construction finished", time, metres walked, a number beside a hammer (probably the pieces placed, guess), points earned, five stars. All players who write about it always got five. Buttons: Stay here, Continue, Rate our game.
 - **Rating without meaning:** several players wondered how to get fewer than five stars, and nobody found a way.
@@ -199,7 +199,7 @@ Nobody reacts to your building. That is the biggest empty space in the design.
 
 - **The change at house four.** Until then you turn the place around you into a house. From then on you order, wait, carry and click. Press and players call this the point where the fun drops.
 - **Guessing amounts.** The counter shows only the pieces of the present step. The shop sells single pieces or packs. So people order 15 tiles, then 60, then 31.
-- **A blocked level.** If one needed part is gone and the shop does not sell it, only a restart helps.
+- **A blocked level.** If one needed part is gone and the shop does not sell it, the level stands still. First help: save, go to the main menu and load the level again. At least 15 reviews (Nov 2021 to Dec 2024) cured faults this way, and what lay ready at the start can come back. If that fails, a restart of the house is left, and the work in it is lost. (In the first months laid pipes or goods were sometimes gone after loading; reviews, Nov 2021 and Jan 2022.)
 - **Little to decide.** In a career house the place of each part is fixed and, in most houses, the order too (exceptions in 2.2), so there is nothing to plan or design there; only the sandbox and, by the studio's texts, some add-ons (2.14) leave choices. Decorating is for the eye.
 
 ## 8. Multiplayer

@@ -14,11 +14,11 @@ The game has two rewards. **Skills** are the real one: they come fast, make the 
 |---|---|---|
 | Start: two pins open, either order | Igloo and Mud Hut (developer's list of houses: "You have 2 houses on start"; GameGrin saw two sites in 2021; the French Xbox review names these two) | cutting, setting, fire; sense, collecting, mixing, firing |
 | Then | Trapper's House, the last house without a shop (one player came to it after the first two; review, Dec 2021) | felling, measuring, sawing |
-| Then | Japanese House and the houses after it (which pin opens which is not fully known) | the shop |
-| After that | each finished house opens one or more new pins, the order gets freer, but is still mostly a line (reviews, 2025 and 2026) | concrete, machines, crane, special ideas |
-| Extra | the pool job opens after the Arabic House; add-on houses open after a base house of the same region (see 02, section 4) | |
+| Then | Japanese House and the houses after it. Known from the developer: the Eco House needs the Alabama Farmhouse and the Half-Timbered House (answer, May 2025); the Mars House needs seven: Igloo, Mud Hut, Bamboo, Scandinavian, Tree House, Farmhouse and Eco House (answer, May 2023). The other conditions: not found | the shop |
+| After that | finished houses open new pins, and one pin can need several houses; the order gets freer, but is still mostly a line (reviews, 2025 and 2026) | concrete, machines, crane, special ideas |
+| Extra | the pool job opens after the Arabic House; add-on houses open at once or after one to three named base houses; for four add-ons it is not stated (see 02, section 4) | |
 
-- You need both: the house before must be finished **and** you must be able to pay the plot.
+- You need both: the house or houses it waits for must be finished **and** you must be able to pay the plot.
 - One player finished the base houses, opened add-on houses that way, did not finish them, and found the pins gone again (review, 2024; a bug).
 - One broken house can lock others: in August 2026 the Cardboard House could not be finished, and the next maps in North America stayed shut until a patch (news 2026-08-20).
 - There is no way to skip a house. Players ask for it.
@@ -40,14 +40,14 @@ The whole list with thresholds stands in 02, section 8. The rhythm is what matte
 
 (Trophy texts of the PS4 version, platpursuit.com; Steam achievement texts.)
 
-**What can be learned from the numbers:** in this table the first reward comes after 4 to 10 repeats, that is within the first minutes of each new job. The steps after it are uneven: from 1.5 to over 13 times the count before, and most (11 of the 18 steps) less than 3 times. The last skill comes long before the job is done: mud bricks at 250 of about 712 (about two thirds still to lay), Japanese shingles at 200 of 395 (half still to lay). So there is plenty of time to enjoy the new power. This is good craftsmanship.
+**What can be learned from the numbers:** in this table the first reward comes after 4 to 10 repeats, that is within the first minutes of each new job. The steps after it are uneven: from 1.5 to over 13 times the count before, and most (11 of the 18 steps) less than 3 times. The last skill comes long before the job is done: mud bricks at 250 of about 712 (about two thirds still to lay), Japanese shingles at 200 (how many the roof takes in all was not found; one player was asked for 395 for the first part of a shingle roof, house not named). So there is plenty of time to enjoy the new power. This is good craftsmanship.
 
 **What spoils it:**
 
 - 80% of the skills belong to one trade and are dead afterwards (a player's estimate). After the seventh house hardly any new ones come, although 22 more houses follow.
 - Skills only make things faster. None gives a new way of building or a choice. "Progression is a lie", writes one player.
 - Once taken they cannot be switched off. Some liked the slow work and lost it; two players advise leaving some skills untaken (reviews, Nov 2021). They even stay when you sell a house and build it again (review, 2021), so nobody can enjoy the first hours twice without wiping the whole game.
-- You cannot plan them: what you do is what you get. You take each skill in the tree yourself, in the demo of 2021 (news 2021-03-11) as in the game of today, and it costs no points, but there is nothing to choose between. Only GamesHorizon writes that "upgrades are automatic" (sources for both: 01, 2.7).
+- You cannot plan them: what you do is what you get. You take each skill in the tree yourself, in the demo of 2021 (news 2021-03-11) as in the game of today, and it costs no money, but there is nothing to choose between. Only GamesHorizon writes that "upgrades are automatic" (sources for both: 01, 2.7).
 
 ## 3. Points: where they come from
 
@@ -92,7 +92,7 @@ A complete price list was not found (looked in news, reviews, press, stores and 
 | Arabic House | 45 min | GamesHorizon |
 | Straw, Roman, Eco House | about 28 to 60 min | answer, October 2024 |
 | Raft House | 17 to 18 min | the same |
-| Base game | 10 h, everything 14.5 h (HowLongToBeat); "a good 20-30 hours of play" (developer, December 2024) | Deku Deals; answer |
+| Base game | 10 h, everything 14.5 h (HowLongToBeat); "a good 20-30 hours of play" (developer, December 2024), "around 30-35 hours of gameplay" (the same, September 2026) | Deku Deals; answer |
 
 **The curve has a break.** Houses 1 to 3 grow in depth. House 4 brings the shop and takes the craft away. From house 8 on every place has one new trick (trap, jetpack, lift, straw), but the basic work stays "order, carry, click". Players feel this as a fall: "The quality drops off SHARPLY after the first few houses."
 
@@ -103,12 +103,12 @@ A complete price list was not found (looked in news, reviews, press, stores and 
 | Igloo | Beginning Igloo Builder | 4 ice blocks: at the very start | 91.6% |
 | Mud Hut | Mud Bricking Beginner | 4 mud bricks: early in the brickwork | 81.7% |
 | Trapper's House | Faster Log Debarking | 20 logs: early | 71.2% |
-| Japanese House | Japan Shingle Expert, its only skill | 200 of 395 shingles: late, half-way through the roof | 58.0% |
+| Japanese House | Japan Shingle Expert, its only skill | 200 shingles: late, while the roof is laid (how far through it: not found) | 58.0% |
 | European House | Bricklayer Beginner | 6 foundation blocks: early | 54.6% |
 | Canadian House | screw, wool, drywall and siding skills | different points | about 48% to 53% |
 | Modern House | Multiple Hook Crane | 8 prefabricated walls | 41.3% |
 
-The share falls at every step. The 13 points between the cabin's 20th log and the 200th shingle cover the rest of the log cabin **and** most of the Japanese house, a longer stretch than between the other rows, so the figures cannot say where in it people stop, or that the shop is the reason. That the change to the shop disappoints is known from reviews (09, point 4), not from these numbers.
+The share falls at every step. The 13 points between the cabin's 20th log and the 200th shingle cover the rest of the log cabin **and** the Japanese house up to its roof, a longer stretch than between the other rows, so the figures cannot say where in it people stop, or that the shop is the reason. That the change to the shop disappoints is known from reviews (09, point 4), not from these numbers.
 
 **Hours at the moment of writing a review** (counted from the collected Steam reviews): half of the unhappy players wrote after less than 6.2 hours, half of the happy ones after less than 8.8 hours. 26% of the unhappy ones had played less than two hours; about one in nine had given the game back.
 
@@ -118,7 +118,7 @@ The share falls at every step. The 13 points between the cabin's 20th log and th
 |---|---|---|
 | Mud bricks in the Mud Hut | 712 | review |
 | Roof tiles, European House | about 600 | review |
-| Shingles, Japanese House | 395 needed, 405 used | review |
+| Shingles, first part of one roof (house not named; probably the Japanese one, guess) | 395 asked for, 405 used | review |
 | Boards with nails, Canadian House | "3200 clicks of the mouse" | review (translated) |
 | A whole house | 4,500 clicks for one building | review (translated from Russian) |
 | Paving stones, one step of a job | 1,426 still to lay at 0% (the counter shows only the present step) | picture `090-paving-stone-counter.jpg` |

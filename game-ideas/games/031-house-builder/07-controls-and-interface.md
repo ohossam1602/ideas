@@ -99,11 +99,11 @@ What is never explained: how much you can carry, when a thing goes into the tray
 ## 7. Saving
 
 - **Autosave** since 20 Nov 2021, nine days after the start of early access; before that a crash cost everything. You can also save by hand in the menu.
-- **One profile only.** Who wants to start again must wipe the old game; the "reset career" button works since a patch of January 2023.
+- **One profile only.** Who wants to start again must wipe the old game, or first copy the save files aside by hand (answer, May 2023); the "reset career" button works since a patch of January 2023.
 - **No Steam Cloud.** Announced in November 2022, still not in the list of features on 2026-12-25. New computer or new Windows means all houses are gone. One player built the igloo three times; his review has 104 helpful votes.
 - **Lost progress** by updates or crashes is reported again and again. Since April 2026 a system restores damaged saves (news 2026-04-24); before that Adam repaired files by hand and sent them back by e-mail.
 - **Loading stops at 89%:** the known sign that something is wrong, "like a blue screen in Windows" (news 2024-12-23): broken save, event fault or virus scanner.
-- **Stuck in a level?** First the menu "Reset position", which frees your figure. Then save, go to the main menu and load the level again: at least 15 reviews (Nov 2021 to Dec 2024) cured faults this way. Last of all restart the level and lose all of it. There is no "undo".
+- **Stuck in a level?** First the menu "Reset position", which frees your figure. Then save, go to the main menu and load the level again: at least 20 reviews (Nov 2021 to June 2025) cured faults this way. Last of all restart the level and lose all of it. There is no "undo"; only a water pipe just laid can be taken off again, and with trouble (three reviews, Nov 2022 to Feb 2023).
 
 ## 8. Comfort and accessibility
 

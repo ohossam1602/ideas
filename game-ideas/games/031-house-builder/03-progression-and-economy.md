@@ -14,7 +14,7 @@ The game has two rewards. **Skills** are the real one: they come fast, make the 
 |---|---|---|
 | Start: two pins open, either order | Igloo and Mud Hut (developer's list of houses: "You have 2 houses on start"; GameGrin saw two sites in 2021; the French Xbox review names these two) | cutting, setting, fire; sense, collecting, mixing, firing |
 | Then | Trapper's House, the last house without a shop (one player came to it after the first two; review, Dec 2021) | felling, measuring, sawing |
-| Then | Japanese House and the houses after it. Known from the developer: the Eco House needs the Alabama Farmhouse and the Half-Timbered House (answer, May 2025); the Mars House needs seven: Igloo, Mud Hut, Bamboo, Scandinavian, Tree House, Farmhouse and Eco House (answer, May 2023). The other conditions: not found | the shop |
+| Then | Japanese House and the houses after it. Known from the developer: the Eco House needs the Alabama Farmhouse and the Half-Timbered House (answer, May 2025); the Mars House needs seven: Igloo, Mud Hut, Bamboo, Scandinavian, Tree House, Alabama Farmhouse and Eco House (answer, May 2023). The other conditions: not found | the shop |
 | After that | finished houses open new pins, and one pin can need several houses; the order gets freer, but is still mostly a line (reviews, 2025 and 2026) | concrete, machines, crane, special ideas |
 | Extra | the pool job opens after the Arabic House; add-on houses open at once or after one to three named base houses; for four add-ons it is not stated (see 02, section 4) | |
 

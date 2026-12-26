@@ -40,7 +40,7 @@ Keys can be changed, but the help panel goes on showing the old ones, and changi
 - **Xbox:** no picture with button signs; layout not found. **Pad on the PC:** a small pad sign stands at the top right (`092-plumbing-manifold-pipes.jpg`, `093-shop-blueprint-scroll.jpg`); which button does what was not found.
 - **On the PC** it was missing at first ("ABSOLUTELY no controller support", April 2022). Since 2023 the game asks at the start of each level: "Press space to leave keyboard input, Press X to leave gamepad input" (news 2023-08-30). Players ask why it does not notice by itself.
 - Steam lists full controller support today. Opinions differ: "even works well with a controller" (Feb 2025); no setting for stick speed, one style of button signs (Aug 2025); with another pad one player could neither move in the menu nor use a tool (Aug 2026).
-- **Steam Deck:** mixed to bad. Runs hot, slows down, one crash of the whole device while laying bricks; one player could not start the game.
+- **Steam Deck:** bad in all four reviews that name it: the whole device crashed while laying bricks, with the processor over 10 watts (June 2023); fine at first, then too slow even on the lowest settings (Apr 2025); crashes all the time (Nov 2025); did not start (July 2026). The developer calls the game playable there, but not configured for it (answer, Sep 2024).
 
 ## 3. Special controls that cause trouble
 
@@ -99,11 +99,11 @@ What is never explained: how much you can carry, when a thing goes into the tray
 ## 7. Saving
 
 - **Autosave** since 20 Nov 2021, nine days after the start of early access; before that a crash cost everything. You can also save by hand in the menu.
-- **One profile only.** Who wants to start again must wipe the old game; a "reset career" button came in January 2023.
+- **One profile only.** Who wants to start again must wipe the old game; the "reset career" button works since a patch of January 2023.
 - **No Steam Cloud.** Announced in November 2022, still not in the list of features on 2026-12-25. New computer or new Windows means all houses are gone. One player built the igloo three times; his review has 104 helpful votes.
 - **Lost progress** by updates or crashes is reported again and again. Since April 2026 a system restores damaged saves (news 2026-04-24); before that Adam repaired files by hand and sent them back by e-mail.
 - **Loading stops at 89%:** the known sign that something is wrong, "like a blue screen in Windows" (news 2024-12-23): broken save, event fault or virus scanner.
-- **Stuck in a level?** Menu "Reset position", or restart the level and lose all of it. There is no step back.
+- **Stuck in a level?** First the menu "Reset position", which frees your figure. Then save, go to the main menu and load the level again: at least 15 reviews (Nov 2021 to Dec 2024) cured faults this way. Last of all restart the level and lose all of it. There is no "undo".
 
 ## 8. Comfort and accessibility
 
@@ -119,7 +119,7 @@ What is never explained: how much you can carry, when a thing goes into the tray
 **There is not:**
 
 - support for colour-blind players: ghosts are told apart by blue and green only;
-- a switch for the swinging of the camera that works for all: motion blur "off" still blurs (reviews 2021 and 2022);
+- a switch for the swinging of the camera that works for all: motion blur "off" still blurs (four reviews, 2021 to 2023);
 - holding instead of clicking from the beginning. It comes only with the skills, and nails always want many clicks. Players write about pain in the wrist;
 - a calm camera. About 21 negative and about as many positive reviews tell of nausea or headache, and one player with epilepsy had a seizure (99 helpful votes);
 - spoken instructions.

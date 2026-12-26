@@ -8,7 +8,7 @@ About one in nine of the unhappy players had given the game back, 26% had played
 
 ### 1. Things fly away, sink, vanish, and the level is stuck
 
-- **What exactly:** loose bricks and planks push each other out of a pile, shoot over the map, fall through the ground or stick in a wall. A step does not count although it is done. What the shop sells can be bought again, and that is most things (reviews, 2022 to 2025; answer, Feb 2025); since May 2024 the key F brings some things back. What only the level hands out cannot be ordered. It can lie ready again when you save, go to the main menu and load the level once more (reviews, July and Oct 2022, Dec 2024), but not always: sticks in the African level stayed away (Oct 2022), and in the Container House parts off the map or out of the crane's reach meant starting anew (Feb and June 2025). Crashes and freezes.
+- **What exactly:** loose bricks and planks push each other out of a pile, shoot over the map, fall through the ground or stick in a wall. A step does not count although it is done. What the shop sells can be bought again, and that is most things (reviews, 2022 to 2025; answer, Feb 2025); since May 2024 the key F brings some things back. What only the level hands out cannot be ordered. It can lie ready again when you save, go to the main menu and load the level once more (reviews, July and Oct 2022, Dec 2024), but not always: for two players sticks stayed away (Oct and Dec 2022; one names an African map, most likely the Mud Hut, guess), and in the Container House parts off the map or out of the crane's reach meant starting anew (Feb and June 2025). Crashes and freezes.
 - **How often:** about 274 of 486 (56%), pos. about 380 (22%). By far the first reason for a bad vote, in every year.
 - **The reason:** each piece is a loose object with its own physics, and the plan needs every single one. So a small fault can become a dead level, and when neither the shop nor loading the level again brings the part back, the only help is "restart".
 - **Quotes:** "Oh boy do I love randomly flinging my materials all the way to the other side of the world!" - "the challenge comes from fighting this game to let you do so." - "This game takes a look at Sir Isaac Newton and punches him in the face."
@@ -151,7 +151,7 @@ About one in nine of the unhappy players had given the game back, 26% had played
 ### 19. A sandbox that is none
 
 - **What exactly:** one wall, one window, one door, a size given by a client, crashes; walls that go only in one direction for one player.
-- **How often:** about 9 (2%), pos. about 12.
+- **How often:** about 16 (3%), pos. about 15.
 - **The reason:** it got few building parts and then no more work: after calling it much less popular (2023, translated), the studio wrote in Sep 2024 that it was "not developing this mode at the moment".
 - **Quotes:** "what is a house without walls?" - "Beautiful career,but CHEAP sandbox mode."
 - **For a new game:** no free mode before it is as good as the rest. Small choices in the main game do more.

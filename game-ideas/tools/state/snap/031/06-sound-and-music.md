@@ -4,7 +4,7 @@ I could not listen to the game: this file rests on 2,177 player reviews on Steam
 
 ## 1. In short
 
-The single sounds are fine, the way they are used is poor. One clear strength: the small knock and ping of success, many times in a row. Three clear faults: the same music on a loop, a voice that praises too much, a concrete mixer that drowns everything. Many players switch the music off and listen to a podcast instead, and the game is good for that.
+The single sounds are fine, the way they are used is poor. One clear strength: the small knock and ping of success, many times in a row. Three clear faults: the same music on a loop, a voice that praises too much, a concrete mixer that drowned everything until a patch of January 2026. Many players switch the music off and listen to a podcast instead, and the game is good for that.
 
 ## 2. Music
 
@@ -32,7 +32,7 @@ Instruments, number of pieces and composer: not found (looked in store, news, pr
 | **Ping after a finished task** | reward, end of a step | "satisfying pings" (TheXboxHub); one player hears "slot machine sounds", a colour that is **not for ours** (use wood blocks or a small bell) |
 | **Barking dog** | alarm: the fire is dying. The only sound you must react to | "frantically bark to get my attention" (GameGrin); one player tired of it: "dog barking more wood more ice" |
 | **Chainsaw, axe, saw machine** | weight and danger of the tool | the chainsaw sometimes goes on for ever after you put it down (reviews 2025, 2026) |
-| **Concrete mixer** | tells that it runs; stops when you put the wheelbarrow under it | the most hated sound: "what is with the 600% volume on the concrete mixer?" It "made me quit the game" |
+| **Concrete mixer** | tells that it runs; stops when you put the wheelbarrow under it | the most hated sound: "what is with the 600% volume on the concrete mixer?" It "made me quit the game" (8 Jan 2026). On 26 Jan 2026 the studio turned it down (news); no later review complains of it |
 | **Breaking wood and walls** | joy of demolition | toned down by a patch in April 2023 because it was too loud |
 | **Mower** | work rhythm | a sound engineer hears only a short loop of mowing in the background |
 | **Birds** | life in the place | in one Polish review the birds and the running mixer were so tiring that the player switched the sound off at times |
@@ -45,7 +45,7 @@ Instruments, number of pieces and composer: not found (looked in store, news, pr
 
 - **Opening speech** in English about the three things a man must do in life.
 - **The praising voice:** a man shouts "Awesome!", "Amazing!", "Congratulations!", "You did it!" after every single step. Players name his accent and loudness; "Casino Man" is one of the nicknames.
-- About 15 of the negative reviews and several positive ones complain about sound, about half of them about this voice: "gets REALLY OLD really fast."
+- About 22 of the 486 negative reviews and 15 to 20 positive ones complain about sound, 7 of the 22 about this voice: "gets REALLY OLD really fast."
 - The story of a switch: complaints from early 2022 at the latest; option in July 2023; again named as new in April 2024; it still turned itself on until a patch in March 2025. So a simple wish took about three years.
 - No talk with people. One player reports an "OK" from the raft man in Japan.
 - Films in the help panel: whether they have a voice was not found.
@@ -55,7 +55,7 @@ Instruments, number of pieces and composer: not found (looked in store, news, pr
 
 **It helps** when it carries news: dog = fire, ping = step done, rattle = skill works, motor = mixer runs.
 
-**It fails** when it repeats without news. The praise comes for tiny things as for great ones, so it means nothing. The mixer is louder than everything although nothing is at stake.
+**It fails** when it repeats without news. The praise comes for tiny things as for great ones, so it means nothing. The mixer was louder than everything until January 2026, although nothing was at stake.
 
 **It is absent** where it could guide: no sound tells you that a piece just flew out of your hand, that a part is missing, that the last blade of grass stands behind you, or that the lorry has come.
 

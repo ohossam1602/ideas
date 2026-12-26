@@ -54,7 +54,7 @@
 
 ### 7. Making the material with your own hands
 
-- **What exactly:** cut the ice, mix and shape the mud, fire the tiles, fell the tree, strip the bark, measure, saw to length. This is the first three houses; after that only single materials, for example the paper of the Japanese House, the bamboo and the straw of the Straw House.
+- **What exactly:** cut the ice, mix and shape the mud, fire the tiles, fell the tree, strip the bark, measure, saw to length. This is the first three houses; after that mostly single materials, for example the paper of the Japanese House, the bamboo of the Bamboo House, the sticks, leaves and skins of the Tree House and the straw of the Straw House.
 - **How often:** about 50 name it as the best part (key words), and it is the point the negative reviews miss most (see 09, point 4).
 - **The reason:** a brick you have formed yourself is yours. Measuring asks for a little thought and care, which clicking does not.
 - **Quotes:** "There's something that feels genuine in gathering dirt and water, mixing it in a mud ball you put in a mold, and then laying bricks one by one." (50 helpful votes) - "The Trapper Cabin is prob the best one, wish get more builds where need to measure and cut stuff." - "i actually started smelling the wood when i cut it."
