@@ -16,8 +16,8 @@ I could not listen to the game (no videos may be downloaded); this file is put t
 ## Music
 
 - **Before 20 August 2024 there was no music at all.** Players asked for it from the first week (P10, P53, P57, February-March 2024). Update 0.2.1 brought "a music player and speakers" (Steam news, 2024-08-20).
-- **How it works:** the player buys a speaker box in the furniture shop, hangs it on a wall and starts a track in the Music Player on the computer. One reviewer paid 750 dollars for the speakers in version 1.0 and at first thought the computer was broken, because the game was silent for hours (A-to-J Connections, 2025-07-18). Another put it off for a long time because everything else seemed more useful (Thumb Culture).
-- **Style:** press words are "relaxing and jazzy vibes", as if taken "from a free library online" (3rd-strike.com, 2025-07-13), "a mix of elevator and waiting room music" that fits the place (Sirus Gaming), "fancy elevator music" (Thumb Culture). The game jokes about it itself: the achievement for the first song is called **Elevator**; 17.5 % of all players have it (Steam, 2026-12-25), so more than four out of five players never heard the shop music.
+- **How it works:** the player buys a speaker box in the furniture shop, hangs it on a wall and starts a track in the Music Player on the computer. In version 1.0 the speakers cost 750 dollars. One reviewer did not want to spend that, got used to silence and played own music in the background; at first the silence of several hours had seemed to be a fault of the computer (A-to-J Connections, 2025-07-18). Another put it off for a long time because everything else seemed more useful (Thumb Culture).
+- **Style:** press words are "relaxing and jazzy vibes", as if taken "from a free library online" (3rd-strike.com, 2025-07-13), "a mix of elevator and waiting room music" that fits the place (Sirus Gaming), "fancy elevator music" (Thumb Culture). The game jokes about it itself: the achievement for the first song is called **Elevator**; 17.5 % of all players have it (Steam, 2026-12-25). That does not show how many ever heard the shop music, because the achievement came only on 1 May 2025, more than eight months after the music (02, section 11).
 - **Number and names of the tracks, composer:** not found (looked in patch notes, store pages, press, reviews). One player speaks of "just a few quirky selected ones" (N209).
 - **It has no effect on play.** Customers do not stay longer or buy more; several players expected that (N136, P658, P762).
 - **Faults:** the list does not repeat; when it ends, the player must walk to the computer and start it again (N1052, October 2026). A streamer had a claim on YouTube because of the music (P281, December 2024, translated).
@@ -66,7 +66,7 @@ I could not listen to the game (no videos may be downloaded); this file is put t
 
 ## What players say, in numbers
 
-Sound is seldom a reason to buy or to leave: only about 60 of 2,096 reviews mention it (own word search, 2026-12-25). Two thirds of these are wishes: own music, more tracks, music that repeats, a door bell, steps, livelier customers. In the popular tick-box reviews the sound is marked "good" or "not too bad".
+Sound is seldom a reason to buy or to leave: only about 70 of 2,096 reviews mention it (own word search, each hit looked at, 2026-12-26). A good third of these, about 25, are wishes or name something missing: music at all (before August 2024), own music, music that repeats, a volume control, steps, livelier customers. 14 only tick a box in a form, 11 of them "good" or "not too bad". About 15 praise the sounds, above all the beep of the scanner, and about 10 complain about noise, a fault or the claim on YouTube.
 
 ## What this means for ours
 

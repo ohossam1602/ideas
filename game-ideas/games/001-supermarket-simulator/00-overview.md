@@ -8,7 +8,7 @@ Read this first. All facts were read on 25 December 2026 unless another date is 
 |---|---|
 | **Title** | Supermarket Simulator (announced in October 2023 as "Market Simulator") |
 | **Year** | early access 20 February 2024; full version 1.0 on 19 June 2025 (Steam) |
-| **Developer** | Nokta Games, Turkey; made at first by one man, Yusuf "Cannias" Toptan, in four months (his own words, Steam news, 2025-06-19) |
+| **Developer** | Nokta Games, Turkey; founded in 2017 by two people, first a maker of phone games (Game World Observer, 2024-03-05). This game was made at first by one man, Yusuf "Cannias" Toptan, in four months (his own words, Steam news, 2025-06-19) |
 | **Team size** | one person at the start; four employees named by the Turkish press in March 2024 (Game World Observer, 2024-03-05); team built up afterwards, today's number not found |
 | **Publisher** | Nokta Games (PC, Mac); Naisu (Xbox); Gamedev.ist, with Silver Lining Interactive for the boxed editions (PS5, Switch 2) |
 | **Engine** | Unity (SteamDB, seen in a web search; also named by players, N140) |
@@ -19,7 +19,7 @@ Read this first. All facts were read on 25 December 2026 unless another date is 
 | **Players** | 1; up to 4 together online since 8 October 2025; no split screen |
 | **Age rating** | ESRB "Everyone 10+" (violent references, alcohol reference); IARC 3+ in Japan (Famitsu, 2026-02-24) |
 | **Languages** | 20 |
-| **Length** | no end; a day is 20 to 30 real minutes in a large shop; level 40 after about 40 hours; all 15 achievements between about 60 hours (one estimate, P466) and 192 (P780) |
+| **Length** | no end; a day is 20 to 30 real minutes in a large shop; level 40 after about 40 hours; all 15 achievements took 12 to about 480 hours (reports of seven players, see `03-progression-and-economy.md`, section 8) |
 | **Story** | none |
 | **Version described** | 1.7.4 (22 December 2026) |
 

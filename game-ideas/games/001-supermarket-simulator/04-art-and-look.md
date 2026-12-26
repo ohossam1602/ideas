@@ -13,7 +13,7 @@ A realistic, slightly plastic everyday world seen through one's own eyes. Real s
 | Area | Colours | Picture |
 |---|---|---|
 | Start room | mustard yellow wall (about #D6A53F), orange-brown boards (#B8692B), blue-grey ceiling (#8C989F), white shelves (#E6EAEC) | `011-early-shop-morning-sun.jpg` |
-| Signal colour of the whole game | lemon yellow (#FFE000) of every price label | `005-place-sugar-from-box.jpg` |
+| Signal colour of the whole game | yellow of every price label: lemon yellow (about #F9E611) in the first builds, a darker golden yellow (about #CDAF28) since 2025 | `005-place-sugar-from-box.jpg` |
 | Touchable things | bright green outline (#2BFF2B) | `009-cash-customer-at-till.jpg` |
 | Goods | full, clean colours: red, green, royal blue, pink, yellow; no two neighbours alike in the first licences | `052-bright-turquoise-late-shop.jpg` |
 | Late shops by players | pink and turquoise, black marble with pink, all red, all green, a wall stripe of many colours over black and white tiles | `049-pink-shop-black-floor.jpg`, `050-pastel-self-checkouts.jpg`, `074-coop-sharing-work.jpg`, `102-rainbow-shop-help-message.jpg` |
@@ -47,7 +47,7 @@ A realistic, slightly plastic everyday world seen through one's own eyes. Real s
 |---|---|---|
 | Cardboard box | brown, tape, arrows, umbrella and glass signs, a white "Instant Delivery" sticker with bar code | best object of the game: simple, true, a joke about fast delivery (`045-storage-hall-late.jpg`) |
 | Packs | printed boxes, bags with folds, clear bottles with coloured caps; invented brands that recall real ones | charming, readable from 3 metres (`092-everyday-essentials-shelf.jpg`) |
-| Small print on packs | partly nonsense letters | some players see machine-made pictures in it (P478) |
+| Small print on packs | partly nonsense letters | some players see machine-made pictures in it (P478, N603, N792); the maker says there are none in the game since version 1.0 (09-5) |
 | Wood floor | long boards with strong grain, shiny in the sun | warm; the same in all start shops |
 | Marble, terrazzo, tiles | large plates, reflections | gives late shops a "real supermarket" feeling |
 | Metal racks | grey or black, clean | plain |
@@ -96,7 +96,7 @@ A realistic, slightly plastic everyday world seen through one's own eyes. Real s
 
 ## 9. Camera
 
-Own eyes, free turning, a white dot in the middle. At the till and at the computer the view glides into a fixed place and shows everything needed (`013-checkout-whole-working-place.jpg`). Field of view 50 to 120 (PCGamingWiki). Driving: the scooter is ridden from the rider's own eyes, handlebar and mirrors in view (`098-scooter-rider-view.jpg`); one trailer picture shows a car from behind (`077-driving-with-fuel-gauge.jpg`), a player describes a first-person view (N687). Problems: a big box hides a third of the view; low shelves cannot be seen without crouching; dizziness for some (09-16).
+Own eyes, free turning, a white dot in the middle. At the till and at the computer the view glides into a fixed place and shows everything needed (`013-checkout-whole-working-place.jpg`). Field of view 50 to 120 (PCGamingWiki). Driving: the scooter is ridden from the rider's own eyes, handlebar and mirrors in view (`098-scooter-rider-view.jpg`); two pictures show the pickup from behind (`061-driving-pickup-with-boxes.jpg` from the shop page, `077-driving-with-fuel-gauge.jpg` from the trailer), a player describes a first-person view (N687). Problems: a big box hides a third of the view; low shelves cannot be seen without crouching; dizziness for some (09-16).
 
 ## 10. Effects, weather, mood
 
@@ -126,13 +126,13 @@ The first look had one strong accent (yellow edge) and more friendliness than th
 ## 13. Cover and first impression
 
 - First cover (`096-first-cover-machine-made.jpg`): a cosy wooden delicatessen that does not exist in the game, seen by many as machine-made. About 80 of 1,098 negative reviews name machine-made pictures (09-5); "It's tough, because the game is genuinely fun" (N184).
-- Second cover since June 2025 (`097-cover-since-2025.jpg`): three clear types and the cashier's view. Honest in content, still suspected.
+- Second cover since June 2025 (`097-cover-since-2025.jpg`): three clear types and the cashier's view. Honest in content. Players still take it for machine-made; the maker says there has been no such art in the game since version 1.0 (09-5).
 - **Lesson:** a player's own shop front in the evening sun would have been the best cover, and free.
 
 ## 14. Performance
 
 - Needs little on paper: GTX 1050 at least, "GTX 2070" recommended (Steam).
-- Large shops with hundreds of boxes and lamps stutter; heavy after the city update of March 2025 (about 77 of 178 negative reviews of that spring speak of crashes or stutter). Repairs in nearly every patch; since June 2025 far things are drawn simpler.
+- Large shops with hundreds of boxes and lamps stutter. That began before the bigger city and became worse with it: crashes or stutter stand in 16 of the 53 negative reviews written from 3 February 2025 until the city update of 13 March and in 61 of the 125 written from then to 15 June (09-2). Repairs in nearly every patch; since June 2025 far things are drawn simpler.
 - Xbox Series X: 4K with 60 pictures a second, no drops in 20 hours (Complete Xbox, 2025-10-14).
 
 ## 15. What looks dated, what stays good

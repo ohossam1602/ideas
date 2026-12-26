@@ -26,18 +26,18 @@ What this teaches: the calm game won without the threat. The night visitor would
 
 ## The world
 
-- **Place:** a nameless city in the style of old New York: red and yellow brick houses, iron fire escapes, small parks, a hotel sign, a barber, a dry cleaner, a petrol station (`060-autumn-side-street.jpg`, `059-town-wide-street-view.jpg`, `084-wall-of-boxes-idle-helpers.jpg`).
+- **Place:** a nameless city in the style of old New York: red and yellow brick houses, iron fire escapes, small parks, a hotel sign, a barber, a dry cleaner, a petrol station, a restaurant (the last one from Steam news, 2026-04-21; pictures: `060-autumn-side-street.jpg`, `059-town-wide-street-view.jpg`, `084-wall-of-boxes-idle-helpers.jpg`).
 - **Size:** at first one street with one crossing; since 13 March 2025 a much larger city with wide roads; since 3 April 2025 with shops the player can enter (Steam news).
 - **Time:** today. The clock on the shop computer even shows the real date (seen in `038-vending-machine-app.jpg`: 2026.02.20).
 - **Season:** always the same mild early autumn, green and golden trees side by side, leaves on the pavement. No weather, no holidays; players ask for both (P643, P703, P705, P711).
 - **A mixed homeland:** American streets and dollars, but the goods are friendly parodies of mostly French and other European brands with names such as Chokipik, Panzati, Lespieds or Bourlait, made by a Turkish studio. Nobody complains about the mix. Thumb Culture calls every item "a cute parody of a real product, which is a charming and fun touch"; a word search of the 2,096 reviews found none that praises the parodies (P945 only asks for humorous own-brand parodies as something new).
-- **Nobody lives there.** Cars drive without visible drivers (N674, N1000), windows are pictures, passers-by have no home or aim. "Town is bare bones" (N670).
+- **Nobody lives there.** Cars drive without visible drivers (N674, N1000), windows are pictures. Passers-by do have small errands: they visit a restaurant, sit down, and use vending machines (patch notes of 2026-04-21 and 2026-05-22). A home, a job or a name for them was not found. One player's view in October 2025: "Town is bare bones" (N670).
 
 ## Who is in it
 
 | Figure | Look | What they do | Name, voice, change |
 |---|---|---|---|
-| **The player** | not seen when playing alone; in co-op a figure with apron, optional cap, own hair and clothes (`073-four-friends-before-shop.jpg`) | everything | no name, no voice, no past |
+| **The player** | not seen when playing alone; in co-op one of several ready-made figures, all with aprons, two of the four in the picture with a cap (`073-four-friends-before-shop.jpg`). Four players from October 2025 to February 2026 ask to choose or dress theirs (P580, N715, P628, N793); no patch note since names such a choice | everything | no name, no voice, no past |
 | **Shoppers** | ordinary city people of all ages: men in suits, jumpers, old women in coats (`011-early-shop-morning-sun.jpg`, `068-shoppers-kneel-and-reach.jpg`). About ten models in August 2024 (N188), more since 14 November 2025 (Steam news) | walk to shelves, reach up or kneel, carry a paper bag, queue, pay, complain | no names, a handful of fixed lines (see 06) |
 | **Online customers** | same models | wait at a point in the town with a red pin and a first and last name above the head (`076-online-order-handover.jpg`) | the only ones who come with names (the player can name staff since 28 September 2026) |
 | **Shoplifters** | look like shoppers until noticed; then an orange hat-and-mask sign over the head (`064-thief-with-warning-icon.jpg`) | hide goods and run | no lines known |

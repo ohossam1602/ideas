@@ -23,9 +23,9 @@ Supermarket Simulator by Nokta Games, Steam number 2670630, https://store.steamp
 | Steam news interface (89 posts, 2023-11-03 to 2026-12-22, `_work/steam/news.md`) and https://store.steampowered.com/events/ajaxgetpartnereventspageable/ | every update, bug repair, apology, date; many pictures |
 | Steam achievements (`_work/steam/achievements.md`) | 15 achievements with share of players |
 | Steam review histogram (`_work/steam/review-history.tsv`) | mood by month |
-| Steam reviews (`_work/reviews/`, collected from Valve's own review interface) | **2,096 usable reviews, all read: 1,098 bad, 998 good**, in more than twenty languages, spread over ten equal periods from February 2024 to December 2026 |
+| Steam reviews (`_work/reviews/`, collected from Valve's own review interface) | **2,096 usable reviews, all read: 1,098 bad, 998 good**, in more than twenty languages, spread over ten equal periods from February 2024 to December 2026; with them came the maker's public answers (used: the answer to N641) |
 | https://steamcommunity.com/sharedfiles/filedetails/?id=3671962454 | a player's guide on Steam (April 2026, version 1.2.7): all 294 goods with licence, pieces per box and per shelf place, profit per piece when ordered and when fetched (the buying and market prices in 02 are calculated from these), town shops, bakery and ice cream |
-| https://steamcommunity.com/sharedfiles/filedetails/?id=3406587565 | a player's guide on Steam, "Tips & Tricks" (posted 14 January 2025; updated "1 Jan", shown without a year as Steam does for the current year, so 2026; begun for version 0.6, with later lines on 0.8 and 1.1.7): self-checkout 900 $, restocker habits, thieves, dirt, paint buckets, total cost of the shop |
+| https://steamcommunity.com/sharedfiles/filedetails/?id=3406587565 | a player's guide on Steam, "Tips & Tricks" (posted 14 January 2025; updated "1 Jan", shown without a year as Steam does for the current year, so 2026; begun for version 0.6, with later lines on 0.8 and 1.1.7): self-checkout 900 $, delivery fees and the limit of 50, extra price of coloured furniture, restocker habits, thieves, dirt, paint buckets, total cost of the shop |
 | Steam forum posts, seen only as extracts of a web search | price of the scooter, boxes in the car, a second mention of the self-checkout price |
 
 Codes: **N1 to N1098** are the bad reviews, **P1 to P998** the good ones (two of the 1,000 collected had no usable text). The numbers are the same as in `_work/reviews/raw.jsonl`. Names of reviewers were never stored. The counts in 08 and 09 are our own rough counts; one review can count several times. The sample holds the most helpful reviews of each period, so it shows what moved people, not the exact share of all buyers.
@@ -45,7 +45,7 @@ Codes: **N1 to N1098** are the bad reviews, **P1 to P998** the good ones (two of
 
 | Page | What came from it |
 |---|---|
-| https://gameworldobserver.com/2024/03/05/supermarket-simulator-viral-success-40k-ccu-turkish-devs | studio, team of four, 33,000 wish lists, Twitch numbers, first price |
+| https://gameworldobserver.com/2024/03/05/supermarket-simulator-viral-success-40k-ccu-turkish-devs | studio (founded in 2017, phone games before), team of four, 33,000 wish lists, Twitch numbers, first price |
 | https://www.gamespress.com/Supermarket-Simulator-Exits-Early-Access-and-Launches-V10-on-PC | full version, one developer who had been laid off |
 | https://www.gamespress.com/SUPERMARKET-SIMULATOR-PHENOMENON-SETS-DIGITAL-12-NOVEMBER-LAUNCH-DATE- | PS5 and Switch 2, boxed editions |
 | https://www.invenglobal.com/articles/28543/supermarket-simulator-launches-on-ps5-and-nintendo-switch-2-physical-edition-due-december-4th | the same, prices |
@@ -128,9 +128,12 @@ Codes: **N1 to N1098** are the bad reviews, **P1 to P998** the good ones (two of
 ## 10. What could not be found
 
 - Which key or click takes wrongly given change back, and whether there is a shout for it: patch notes, saved guides, PCGamingWiki's pictures and one web search (2026-12-25); the Steam discussions that search listed were not read (our limit there was used).
+- The names of the three achievements of early access and the day on which each of the other twelve was added: worked out from reviews and the patch note of 1 May 2025. The list of dates would be at https://steamcommunity.com/stats/2670630/achievements/ (could not be opened on 2026-12-26).
 - Exact prices of some shop sections (13, 14, 16, 17, 19, 21, 22 and the new ones after 23): only sums are known (`03`).
 - Prices of the skateboard, bicycle, car and pickup; wage of the courier and of the customer helper.
-- The exact formula for the number of guests a day and for the points per level.
+- The exact formula for the number of guests a day and for the points per level; the levels which the floor sections after the 23rd need.
+- When exactly a bankrupt shop gets the rescue loan and when it is lost (patch notes, reviews, saved guides).
+- Whether the town shops have ever needed a level or a licence, and how the game hands out the figures in co-op (patch notes, reviews, saved guides).
 - Today's number of people in the studio; official sales numbers.
 - Sharp pictures of the town map, the vehicle page, the growth page and the oven. Older news pictures of these are smaller than 600 pixels and were refused.
 - A long interview in writing with the developer. There is one spoken podcast in Turkish ("Developer Sessions", episode 4), found by search, not heard.

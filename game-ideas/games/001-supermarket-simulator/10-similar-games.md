@@ -156,7 +156,7 @@ Croissant Games, early access.
 DNA Army Gaming, 22 February 2021. An early first-person shop game with a town, three years before; 76 % of 734 English reviews positive; no longer sold.
 
 - **Better:** life around the shop came first here. **Worse:** rough, hardly known.
-- **Worth learning:** the idea was not new in 2024. What made Supermarket Simulator big was the clean, fast hand movement (scan, fill, coins), a cheap start price of 12.99 dollars and a free test version that streamers could show (Game World Observer, 2024-03-05).
+- **Worth learning:** the idea was not new in 2024. A cheap start price of 12.99 dollars and a free test version that streamers could show helped Supermarket Simulator to become big (Game World Observer, 2024-03-05); in our judgement the clean, fast hand movement (scan, fill, coins) did as much.
 
 ---
 

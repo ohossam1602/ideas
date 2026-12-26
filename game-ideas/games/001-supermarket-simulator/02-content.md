@@ -127,7 +127,7 @@ Bought in the computer, carried in as a box, placed freely, sold back at half pr
 | Piece | Price $ | Since | Remarks |
 |---|---|---|---|
 | Shelf | 200 | start | 2 x 4 places (`008-nearly-empty-shop-behind-till.jpg`) |
-| Shelves with colours, promotion shelves, inner and outer corner shelves | not found | 2024-06-27; corners named in the notes since 2026-07-30 | red and pastel in `056-red-offer-shelf-ends.jpg`, `048-coloured-furniture.jpg` |
+| Shelves with colours, promotion shelves, inner and outer corner shelves | coloured pieces 10 to 25 more than plain ones (player's Steam guide 3406587565); promotion and corner shelves not found | 2024-06-27; corners named in the notes since 2026-07-30 | red and pastel in `056-red-offer-shelf-ends.jpg`, `048-coloured-furniture.jpg`; on fridges only the sides take the colour (same guide) |
 | Fridge with one door / two doors | 200 / 375 | start | |
 | Freezer chest | 400 | start | open from above, glass lids |
 | Upright freezers, glass counters | not found | 2024-06-27 | `054-pastel-freezers-restockers.jpg`, `053-glass-counters-freezer-row.jpg` |
@@ -197,7 +197,7 @@ There are no levels in the usual sense; there is one shop that grows, its store 
 | **Store room** | own building next door with its own street door and the sign "Storage"; later an inner door; a metal stair leads down from the shop into a hall with steel racks to the ceiling, yellow number labels; the desk can stand here (`042-storage-building-street.jpg`, `043-locked-inner-door.jpg`, `045-storage-hall-late.jpg`) | boxes; no customers, quiet | from 800 $ |
 | **Pavement in front** | dashed delivery frame, bin, bicycle stand, lamp, trees (`003-first-delivery-on-pavement.jpg`) | delivery, meeting point of helpers | start |
 | **Your street** | brick houses with fire escapes, a crossing with traffic lights, hotel awnings, barber, dry cleaner, pharmacy (`040-shop-front-open-street.jpg`, `077-driving-with-fuel-gauge.jpg`) | view from the window; mood | start |
-| **The town** | wide roads with several lanes, rows of old houses, many trees, building sites with green fences, orange barriers and blue portable toilets (`059-town-wide-street-view.jpg`) | way to the wholesale shops and to online customers | since March 2025 |
+| **The town** | wide roads with several lanes, rows of old houses, many trees, a park and a restaurant that passers-by visit (both named in the patch notes of 2026-04-21), building sites with green fences, orange barriers and blue portable toilets (`059-town-wide-street-view.jpg`) | way to the wholesale shops and to online customers | since March 2025 |
 | **Five wholesale shops** | low hall, dark patterned floor, bare air ducts, black racks full of brown cartons, freezer chests, a purple price stand for each good; no staff in the picture (`058-wholesale-hall-inside.jpg`) | same goods for about half the price; pick up a box and carry it to the car | since April 2025 |
 | **Petrol station** | on the map with a red sign | fuel for scooter, car, pickup | since April 2025 |
 
@@ -239,7 +239,7 @@ The official full list was not found. These were read in pictures and posts, in 
 | CEO of Organization | place 3 category signs | 3.6 % |
 | They Know How To Count | hire 4 cashiers | 3.1 % |
 
-**Reading the numbers:** nine of ten finish 50 tills, but only three of ten ever own four licences (level 9). So most owners see the beginning only; the first two hours decide everything. Nothing in the list asks for anything funny, clever or beautiful; players asked for more goals (P694, N415).
+**Reading the numbers: with care.** Until 1 May 2025 the game had only three achievements (N388, N415, P700): the two for 50 and 100 tills (own conclusion, because P182 got two at the till in 2024) and the one for all expansions (P23 names it in February 2024). The others came with update 0.9 ("Added more achievements!", News, 2025-05-01), 14 months after the start. By the end of April 2025 already 65,370 of the 83,878 reviews in Steam's monthly table had been written (78 %, own sum), so most buyers may have passed four licences, played a song or painted a wall before it could be counted; one player got no credit for most of what was done before (N338). The low shares therefore do **not** show how far people came. Nothing in the list asks for anything funny, clever or beautiful; players asked for more goals (P694, N415).
 
 ## 12. Things that happen by themselves
 
@@ -284,4 +284,4 @@ The official full list was not found. These were read in pictures and posts, in 
 
 ## 14. What is missing in this list
 
-Not found, although searched on Steam, in guides, wikis and pictures: prices of the coloured shelves, upright freezers, signs, tablet, large rack and of four vehicles; numbers for customer helpers and couriers; the complete list of wall colours, floors and door styles; the full official list of tasks; names and number of customer models after November 2025. The Fandom wiki, Nexus Mods, TrueAchievements and SteamDB refuse programs and were therefore not opened.
+Not found, although searched on Steam, in guides, wikis and pictures: prices of the promotion and corner shelves, upright freezers, signs, tablet, large rack and of four vehicles; numbers for customer helpers and couriers; the complete list of wall colours, floors and door styles; the full official list of tasks; names and number of customer models after November 2025. The Fandom wiki, Nexus Mods, TrueAchievements and SteamDB refuse programs and were therefore not opened.

@@ -9,15 +9,15 @@
 | Rank | Point | How often (of 1,098 negative) | In one line |
 |---|---|---|---|
 | 1 | Restocking swallows everything | about 240 | more goods = the same work, only more of it |
-| 2 | Crashes, freezes, low frame rates | about 140 (77 of them February-June 2025) | the bigger city broke old computers and the Steam Deck |
+| 2 | Crashes, freezes, low frame rates | about 140 (77 of them February-June 2025) | there since 2024; the bigger city made it worse, also on the Steam Deck |
 | 3 | Seven paid packs | about 135 as main point; "DLC" stands in 179 | dearer together than the game, with everyday goods |
 | 4 | Slow, stuck staff | about 120 | the help you pay for stands before a shelf |
-| 5 | Machine-made cover pictures | about 80 | hurts trust more than looks |
+| 5 | Cover pictures that look machine-made | about 80 | hurts trust more than looks |
 | 6 | Friends lose the connection, the box, the save | about 80 (only since October 2025) | co-op came late and unfinished |
 | 7 | Lost saves and vanished goods | about 75 | hours gone, often after a patch |
 | 8 | Income stands still, prices explode | about 65 | 160,000 dollars for 4 x 4 metres |
 | 9 | Chores nobody asked for | about 55 | mop, scale, bat, courier |
-| 10 | Free rival is better | about 35 | same idea, free, with friends |
+| 10 | Free rival is better | about 40 | same idea, free, with friends |
 | 11 | Dead eyes, dead town | about 30 | nobody reacts to anything |
 | 12 | Waiting instead of playing | about 30 | the shop runs, the player looks on |
 | 13 | No overview, no advice | about 40 | lists and results are missing |
@@ -42,7 +42,7 @@ The order follows the counts down to rank 12. Below that it is a judgement of we
 ### 2. Crashes, freezes and low frame rates
 
 - **What exactly:** stutter, black screens, freezes, hot graphics cards; big shops with many loose boxes slow down; the Steam Deck and older laptops could no longer run it after the city grew.
-- **How often:** about 140 of 1,098. 77 of them in the 178 negative reviews from February to June 2025, right after the Map Update of 13 March 2025.
+- **How often:** about 140 of 1,098. 77 of them stand in the 178 negative reviews written from 3 February to 15 June 2025: 16 of the 53 from before the Map Update of 13 March 2025 (30 %) and 61 of the 125 from that day on (49 %; own recount). Four of the early ones blame the updates before the city (N391, N393, N403, N407). So the city made an existing fault worse; it did not start it.
 - **The reason behind it:** many lying boxes with physics, every product a separate object, a large city that is always drawn. Three hotfixes followed within a week (17, 19 and 20 March 2025, patch notes).
 - **Quotes:** one player with a very strong card saw drops and felt dizzy after two hours (N388). "is 6 whole lanes of traffic in front of my grocery store really necessary?" (N427, 108 helpful).
 - **For a new game:** set a budget before the first shelf is built: 60 frames on a five-year-old laptop and on the Steam Deck with 200 boxes, 60 customers and a full store. Never make an old computer pay for a new district.
@@ -63,10 +63,10 @@ The order follows the counts down to rank 12. Below that it is a judgement of we
 - **Quotes:** "tipping them $3 is enough to make them lightly jog about 0.05mph faster for 30 seconds" (N779, 477 hours). "Why do workers have to be given more money to work faster?" (N221).
 - **For a new game:** staff must be better than the player at one thing and visibly learn. When somebody is stuck, they must say why (*no room for milk*) and go on with something else. Test with a full store, not with ten shelves.
 
-### 5. Cover pictures made by a machine
+### 5. Cover pictures that look machine-made
 
-- **What exactly:** since March 2024 players point out that the cover and later the update pictures look machine-made: a till that shows a senseless "97", a chair standing alone, a shop that is not like the game (Automaton, 2024-03-15; gamepressure, 2024-03-18). On 7 May 2025 the maker wrote that the pictures would be replaced and that there had been bad luck with artists for months (Steam news); at version 1.0 new pictures of the same kind appeared.
-- **How often:** about 80 of 1,098; three of them are among the most helpful negative reviews (N542 273, N1007 272, N1067 302 votes).
+- **What exactly:** since March 2024 players point out that the cover and later the update pictures look machine-made: a till that shows a senseless "97", a chair standing alone, a shop that is not like the game (Automaton, 2024-03-15; gamepressure, 2024-03-18). On 7 May 2025 the maker admitted it: "Yes, we'll get rid of the AI art but we've been unlucky with the artists for months" (Steam news). The new cover of version 1.0 (19 June 2025) is taken for machine-made too (N620, N641; N669, translated). The maker denies it: "there has been no AI-generated art in the game since the full release" (answer to N641, 2025-09-10; it speaks of the game, not expressly of the cover). About a notice on the shop page the players differ: N550 and N559 found none in June 2025, N656 writes in October 2025 that it had been taken away. The shop page saved on 2026-12-25 shows none.
+- **How often:** about 80 of 1,098. This counts those who name pictures or art; about 100 complain about AI in some way. Since version 1.0 it is about 65 of 557, and about 45 of them name pictures or art (own count: every mention of AI read). Three are among the most helpful negative reviews (N542 273, N1007 272, N1067 302 votes).
 - **The reason behind it:** people suspect that care and honesty are missing elsewhere too, and artists among the buyers feel hurt. The success of the game makes it worse, because money is no excuse.
 - **Quotes:** "Clearly I enjoy it, but I can't give a positive review until the AI art is replaced." (N616, 139 hours, 174 helpful). "Either commission an artist or just use an in-game screenshot" (N198, 140 helpful).
 - **For a new game:** pay an illustrator before the shop page opens. It is the cheapest protection against bad reviews in this whole file.
@@ -82,14 +82,14 @@ The order follows the counts down to rank 12. Below that it is a judgement of we
 ### 7. Lost saves, vanished goods
 
 - **What exactly:** a day, a week or a whole shop is gone after a patch or a crash; shelves are doubled or empty; prices jump to 0 dollars and customers carry goods out for nothing (N708, N760, N787). For a long time there was a single save slot, and "New Game" stood above "Continue" and wiped it.
-- **How often:** about 75 of 1,098, plus many positive ones in March 2026. The maker answered on 31 March 2026 with a post named "We're Really Sorry!" and gave lost money back in the game (Steam news); one player got ten times what was lost and stayed (P757).
+- **How often:** about 75 of 1,098, plus many positive ones in March 2026. The maker answered on 31 March 2026 with a post named "We're Really Sorry!" and added some in-game money to the stores, "as a small gesture" (Steam news); one player says it was ten times what had been lost (P757).
 - **The reason behind it:** one save file, few safety copies, many goods and shelves written into it, and patches that change the format.
 - **Quotes:** "Absolutely stupid that the NEW GAME option is the 1st option" (N237). "I lose hours of saved progress every update." (N655, 118 helpful).
 - **For a new game:** at least three slots and five dated safety copies, a save at every morning and evening, a question with typing before anything is deleted, and a test of every patch with old saves of level 5, 30, 60 and 100.
 
 ### 8. The income stands still while prices explode
 
-- **What exactly:** the number of customers stops at about 105 to 130 a day (N338: 122; P810: 120 to 130; P816: 105 to 115), so profit stops at 2,500 to 5,000 dollars a day. The next piece of floor then costs 90,000, 160,000 and more. Many levels bring nothing new at all.
+- **What exactly:** the number of customers stops at about 105 to 130 a day (N338: 122; P810: 120 to 130; P816: 105 to 115; N630 only 90 to 100), so profit stops at 2,500 to 5,000 dollars a day. The next piece of floor then costs 90,000, 160,000 and more. Many levels bring nothing new at all.
 - **How often:** about 65 of 1,098 name the money, many more the "wall" between levels 40 and 90.
 - **The reason behind it:** each finished checkout gives the same 5 points whether one thing or twenty were bought (N573); new goods do not bring more customers or more money, only more things that can be missing; rent rises with every section. So the player works towards rooms that are not needed.
 - **Quotes:** "you buy all the product licenses and there's nothing new after that" (N779, 477 hours). One player calculated 426 more shop days, 177 hours, to buy the rest (N338).
@@ -106,7 +106,7 @@ The order follows the counts down to rank 12. Below that it is a judgement of we
 ### 10. A free game does it better
 
 - **What exactly:** Supermarket Together (free, up to 16 players, weekly updates, staff that learn, over 300 goods) is named again and again; since 2026 also Megastore Simulator and others.
-- **How often:** about 35 of 1,098.
+- **How often:** about 40 of 1,098 say that a free game gives the same or more (own recount, the hits read one by one).
 - **The reason behind it:** the idea is easy to copy, the same bought models appear in many games, and paid packs make the comparison sharper.
 - **Quotes:** "I'd recommend Supermarket Together, which gets weekly updates, has no paid DLCs, and delivers essentially the same experience—for free." (N962, 105 helpful).
 - **For a new game:** something must stand out that a free copy cannot follow: own art, characters, a town with memory. See 10 and 11.
@@ -173,6 +173,7 @@ The order follows the counts down to rank 12. Below that it is a judgement of we
 | Guest cannot let go of a box | since October 2025 | still reported in December 2026 (N1091) |
 | Putting a box in the trunk also starts the car (N636) | 2025 | not found whether fixed |
 | Boxes float, sink or lie outside the wall | always | partly fixed |
+| With the Electronics pack on sale, customers ask only for goods of the packs; online orders are blank (N1028, one voice) | October 2026 | not found whether fixed |
 
 ## Updates that made it worse
 
@@ -181,8 +182,8 @@ Share of positive reviews per month (Steam, 2026-12-25) beside what happened.
 | Month | Positive | What happened |
 |---|---|---|
 | June 2024 | 87 % (April: 94 %, May: 92 %) | three months of silence |
-| March-May 2025 | 91, 90, 88 % | bigger city: crashes and stutter |
-| June-July 2025 | 87, 88 % | version 1.0 felt rushed; new machine-made pictures; online orders |
+| March-May 2025 | 91, 90, 88 % | bigger city: more crashes and stutter than before (point 2) |
+| June-July 2025 | 87, 88 % | version 1.0 felt rushed; a new cover, again taken for machine-made by players (the maker denies it, point 5); online orders |
 | October 2025 | 85 % | co-op with many faults |
 | November 2025 | 96 % | more than twice as many reviews as the month before; the patch notes do not explain it (guess: autumn sale, repaired co-op, new store sections and people in v1.1.7 on 14 November) |
 | March 2026 | 62 % | seven paid packs, damaged saves, the hidden break-in |
@@ -197,7 +198,7 @@ Share of positive reviews per month (Steam, 2026-12-25) beside what happened.
 | Somebody who fills shelves | the most frequent wish of the first weeks | yes, 13 March 2024 |
 | Stock numbers on the computer | very often in 2024 | yes, 4 October 2024 |
 | Playing with friends | very often until October 2025 | yes, 8 October 2025 |
-| A courier for online orders | about 25 positive reviews | yes, 27 October 2026 |
+| A courier for online orders | about 35 positive reviews | yes, 27 October 2026 |
 | Automatic ordering | often, also in the press | no |
 | A trolley or carrying several boxes | often | only a crate for loose goods; the vehicles carry several |
 | Shopping list for the wholesaler | often | not found |

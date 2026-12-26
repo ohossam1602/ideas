@@ -1,6 +1,6 @@
 # Progress
 
-**Now:** 41 waiting, 0 researching, 26 checking, 27 repairing, 11 done, 0 stuck (2026-12-26 19:19)
+**Now:** 41 waiting, 0 researching, 25 checking, 27 repairing, 12 done, 0 stuck (2026-12-26 19:25)
 
 **How this run works** (after an interruption read `../START-HERE.md` and `CONTINUE-PROMPT.md` first; `START-HERE.md` wins, then `CONTINUE-PROMPT.md`, this file, `instructions.md`):
 1. Up to four people at once, each on a game of their own (`../START-HERE.md`); each has one teammate at a time, a fresh one for each step; whoever wrote or repaired a manual never checks it. Work only on the game you claimed; when it is `done` or `stuck`: push, tell the owner, then claim the next free one.
@@ -8,7 +8,7 @@
 
 | No. | Game | Folder | State | Teammate | Date | Notes |
 |---|---|---|---|---|---|---|
-| 001 | Supermarket Simulator | games/001-supermarket-simulator | checking | a4ecd2c0c0a50493b | 2026-12-25 | Steam 2670630; finished 25.12. 10:12, 2,096 reviews read; check round 1; check 1: 15 gaps; check 1: 15 gaps, all mended; next: check round 2; KEPT BACK, nobody works on it yet |
+| 001 | Supermarket Simulator | games/001-supermarket-simulator | done | zip-001 | 2026-12-26 | Steam 2670630; finished 25.12. 10:12, 2,096 reviews read; check 1: 15 gaps, all mended; came in twice by ZIP, each with checks 2 (12 and 8 gaps, all mended) and 3 (PASS, small corrections put in); the two joined into one, the joined text not checked again, see _work/second-version/README.md; web pages not reachable; done |
 | 002 | Schedule I | games/002-schedule-i | checking | af5adb5cbbc3ed97a | 2026-12-25 | Steam 3164500; finished 25.12. 09:48, 1,991 reviews read; check round 1; check 1: 14 gaps; check 1: 14 gaps, all mended; next: check round 2; KEPT BACK, nobody works on it yet |
 | 003 | PowerWash Simulator | games/003-powerwash-simulator | repairing | a9f4bc5610e70bdf2 | 2026-12-25 | Steam 1290000; finished 25.12. 10:41, 1,986 reviews read; check round 1; check 1: 11 gaps; KEPT BACK, nobody works on it yet |
 | 004 | House Flipper | games/004-house-flipper | repairing | a4022d6505939e533 | 2026-12-25 | Steam 613100; finished 25.12. 10:57, 1,990 reviews read; check round 1; check 1: 14 gaps; KEPT BACK, nobody works on it yet |

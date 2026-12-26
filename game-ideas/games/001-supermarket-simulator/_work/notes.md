@@ -413,3 +413,9 @@ New source: vaporlens.app pages (.md) for 2709570, 3819640, 3070070, 2274620, 13
 ## STATE 2026-12-25 10:12 (seventh round, finished)
 - Advisor asked once (pre-hand-in); all its points mended (guide conflicts, clock and queue rules, demand, helper unlock, early-picture row, driving keys, product locator, counts, two unproven claims cut or sourced).
 - check: form complete, 32,603 words, 100 pictures, 62 addresses. quotes: only on-screen texts read from pictures remain. MANUAL FINISHED; report sent.
+
+## STATE 2026-12-26 (checks 2 and 3, on another computer)
+- Check 2: 12 gaps, all mended in the second repair. Check 3: PASS; its 4 exact corrections are in the files. `gm check 001`: form complete. `gm quotes 001`: 9 left, all on-screen texts read from pictures.
+- No web page could be opened there, so everything was tested on the saved pages, patch notes, reviews and pictures. The review numbers behind the new counts stand in `checks/001-2.md` and `checks/001-3.md`.
+- Older notes above that no longer hold: hours for all achievements "60-192" (now 79 to 192, longest 478, 60 only an estimate); achievement shares as a sign of progress (12 of the 15 came only on 2025-05-01); sedan 2 boxes and pickup 8 (loads from before May 2025); the crash list (now 77: N367 out, N466, N488 and N489 in).
+- STILL NOT FOUND: the exact point at which a bankrupt shop is lost; the levels of the floor sections added since 2025-11-14; whether the town shops ever needed a level. Pages that could settle it: the Steam discussions on bankruptcy and vehicle loads, the game's Fandom wiki.

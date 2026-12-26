@@ -17,11 +17,13 @@
 | 7 | Bat, flying boxes and odd shoppers | about 35 | a calm world with small breakouts |
 | 8 | Together with friends | about 35 (only since October 2025) | the jobs split themselves naturally |
 | 9 | Fun to watch and to show | about 30 | understood in ten seconds |
-| 10 | Scanning, beeping, giving change | about 30 | rhythm, sound and a tiny skill |
+| 10 | Scanning, beeping, giving change | about 25 | rhythm, sound and a tiny skill |
 | 11 | Comfort tools that take away legwork | about 30 | the same shop with less walking |
 | 12 | Easy to learn | about 20 | everybody has been in a supermarket |
-| 13 | A good place for people who love order | about 15 | clear rules, repeated movements |
+| 13 | A good place for people who love order | about 10 | clear rules, repeated movements |
 | 14 | Room for your own story | about 10 | an empty stage and a name sign |
+
+The order follows the counts, except that point 10 (about 25 after a recount) stands before point 11 (about 30); the numbers stay because other files cite them as 08-N.
 
 ---
 
@@ -71,7 +73,7 @@
 
 - **What exactly:** goods jump into perfect rows by themselves; the player decides what stands where, sorts by colour or by kind, builds aisles, islands and a tidy storeroom, paints walls and floors.
 - **How often:** about 45 of 998.
-- **The reason behind it:** from open box to full shelf takes seconds, and the result looks clean without effort. The bright parody packaging makes even a messy shop pretty. Rearranging is optional and free.
+- **The reason behind it:** from open box to full shelf takes seconds, and the result looks clean without effort. The bright parody packaging makes even a messy shop pretty (our judgement from the pictures). Rearranging is optional and free.
 - **Quotes:** "there is something satisfying about a well organized storage room." (P262). "stocking sounds are very nice and there are endless ways to rearrange" (P846).
 - **For a new game:** automatic neat rows are the right choice; do not make people straighten goods by hand. Give order a visible quality (full, faced, matching) and let customers notice it, which this game never does (09-11).
 
@@ -102,7 +104,7 @@
 ### 10. The checkout: scan, beep, count
 
 - **What exactly:** customers put everything on the belt; the player clicks each item, it flies across the scanner with a beep, then types the card amount or counts coins and notes from an open drawer.
-- **How often:** about 30 of 998 name the till itself as the fun. Several are sad when staff take it over (P904, translated: scanning by hand was much more fun than letting the staff do it).
+- **How often:** about 25 of 998 name the till itself as the fun (own recount, the hits read one by one). Two regret that other work or the staff took them away from it (P474; P904, translated: scanning by hand was much more fun than letting the staff do it).
 - **The reason behind it:** a steady rhythm, a clear sound for every click, a small calculation, a clear end. It is a tiny skill at which people get better.
 - **Quotes:** "Why am I addicted to being a cashier?" (P299). A Japanese player finds the sound of the till healing (P369, translated).
 - **For a new game:** keep the best hand work worth doing for ever, for example faster or friendlier than any employee, instead of making it pointless.
@@ -110,7 +112,7 @@
 ### 11. Tools that took the legwork away
 
 - **What exactly:** the tablet with scanner (October 2024), price list for all goods, merging half-empty boxes, the crate for mixed goods (December 2024), grid and snapping (July 2026), bigger text and price presets (August 2026).
-- **How often:** about 30 of 998; often the reason why somebody came back.
+- **How often:** about 30 of 998 by the tally kept while reading, 22 clear ones in a recount; three players who had come back to the game praise them (P494, P774, P906).
 - **The reason behind it:** they remove walking and remembering without removing the shop.
 - **Quotes:** "The new placement grid in particular is a game changer." (P906, 290 hours, came back after a long break). One German player on the crate: "I LOVE it" (P156, translated).
 - **For a new game:** ship these on the first day: list of stock, order from the shelf, move goods between shelves, grid, merge boxes.
@@ -125,8 +127,8 @@
 
 ### 13. A good place for people who love order
 
-- **What exactly:** players who describe themselves as autistic, with ADHD or with a strong need for order say that the game suits them exactly.
-- **How often:** about 15 of 998, with many votes.
+- **What exactly:** four players who call themselves autistic (P33, P38, P728, P738) and one with OCD, a strong need for order (P309), say that the game suits or helps them. Others recommend it to such people, to people with ADHD or to perfectionists (P918, P962; P69, P209, translated).
+- **How often:** about 10 of 998: these nine and one who loves tidying and sorting (P767, translated). P33 (415) and P38 (253) have many helpful votes. Six more use the same words for a wish or a complaint: no grid for shelves and lamps, shelves left half full (P27, P81, P87, P111, P301, P346). The grid came on 20 July 2026.
 - **The reason behind it:** clear rules, repeated movements, no social demands, neat rows, free choice of pace.
 - **Quotes:** "Honestly fun and engaging. I have the perfect type of autism for this game." (P33, 415 helpful). "for some reason grocery stores" bring one player joy like nothing else (P728).
 - **For a new game:** keep rules reliable (the same action always gives the same result), let sounds, dirt, timers and crowds be turned down one by one, and offer a grid.
@@ -152,7 +154,7 @@ Kept apart from the players. Scores and dates as read on 2026-12-25.
 | TheXboxHub (Xbox, 17 Nov 2025) | 4/5 | no long introduction; the wish for "just one more shopping day" |
 | Complete Xbox (14 Oct 2025, 20+ hours) | 75 % | "possibly one of the deepest simulators" of its kind; sharp 4K at 60 frames on Series X; scanner chimes and rattling till |
 | GameSpew (Xbox, 3 Nov 2025) | 7/10 | revenge by coins: "Petty? Yes. Satisfying? Also yes."; tablet that scans shelf labels |
-| Thumb Culture (PC) | Gold award, 7/10 on OpenCritic | the cute parody products; the satisfying beeping |
+| Thumb Culture (PC) | Gold award, 7/10 on OpenCritic | the cute parody products; satisfying sound effects, if one can bear the constant beeping |
 | A-to-J Connections (PC, 18 July 2025) | no score, recommended | "surprisingly calming"; the crate for loose goods, which copies of the game lack; the game that started the wave of shop simulators |
 | GamesRadar (demo, February 2024) | no score | "relaxing, almost therapeutic"; patient customers |
 | Famitsu (column, 24 Feb 2026, translated) | no score | absorbing to make simple, repeated work more efficient; joy when goods sell |

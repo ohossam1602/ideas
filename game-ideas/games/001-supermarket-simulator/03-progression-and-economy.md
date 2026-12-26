@@ -8,7 +8,7 @@ Money and shop level are two separate gates, and nearly everything needs **both*
 
 - **Customers** bring money and 5 store points each. **Points** make levels.
 - **Level** gives the right to buy; **money** buys: licences, floor sections, store room sections, helpers.
-- More level brings more customers, up to a cap of about 105 to 130 a day (P810, P816, N338).
+- More level brings more customers, up to a cap of about 105 to 130 a day (P810, P816, N338; N630 saw it stop at 90 to 100).
 - More goods, floor and helpers bring more **daily cost**, for ever.
 
 "XP and money gain are way out of whack with one another", writes a player after 61 hours (N636): first you have the level and no money, then the money and no level, and it flips again and again.
@@ -18,7 +18,7 @@ Money and shop level are two separate gates, and nearly everything needs **both*
 | | |
 |---|---|
 | Money | 50 $ (`001-first-screen-computer.jpg`, `010-day-one-result-page.jpg`) |
-| Goods | 6 kinds can be ordered; one box of each costs 93.80 $ |
+| Goods | 6 kinds can be ordered; one box of each costs 93.80 $ (since April 2025 also 46.90 $ when fetched in town, 01, section 16) |
 | Furniture | 2 shelves, 1 till, 1 computer |
 | First delivery fee | 2 $ |
 | First day in a press example | 23 customers, 127.20 $ income, 63.64 $ goods, **63.56 $ profit** (Famitsu, version 0.1.2.1) |
@@ -81,11 +81,11 @@ Sources: licences Steam guide (April 2026) and bloxodes.com; sections and helper
 | Day 1 | 23 | 127 income, 64 profit | Famitsu |
 | about level 20 to 26 | about 40 (early 2024 build) | 2,500 to 3,000 turnover; profit 500 to 1,000 | P86, N212, N646 |
 | level 31 to 54 | | profit about 1,000 | N436, N585 |
-| level 82 to 100, all helpers | 105 to 130 | about 12,000 to 13,000 turnover; profit 2,600 to 5,000 | N338, N328, N569; P86 (April 2024, edited save: 125 customers, over 13,000) |
+| level 82 to 100, all helpers | 105 to 130 (N630: 90 to 100) | about 12,000 to 13,000 turnover; profit 2,600 to 5,000 | N338, N328, N569; P86 (April 2024, edited save: 125 customers, over 13,000) |
 
 - **Money per customer:** 5.50 on day 1, about 100 at the end (own calculation from N338: 12,291 turnover for 122 customers).
 - **The gap:** profit grows about forty times, the price of the next section four hundred times. Section 9 costs about 16 days of level 31, section 23 about 62 days of a complete shop, which is **26 real hours for 16 square metres** (own calculation with 25 minutes a day, N338).
-- After buying everything useful, a player at the top still had 1,099,854 $ to go = 426 days = 177 real hours (N338).
+- A player at the top still needed 1,099,854 $ for the last three licences, nine shop sections and three store room sections = 426 days = 177 real hours (N338).
 - "You only profit around 1k per day whether you're level 20 or level 40" (N646).
 
 ## 6. Why more goods do not make you rich
@@ -122,7 +122,7 @@ Own calculation with the Steam guide of April 2026: one box of every good of a l
 | Medium | 10 | 2,000 | 2,600 | 173.33 | 30 % |
 | Professional | 20 | 5,000 | 6,875 | 458.33 | 37.5 % |
 
-Source: `030-bank-loans.jpg` (24 February 2024) and a second picture of 28 March 2024 (GameLeap); term by slider. Larger loans since 14 November 2025; one of 100,000 made a shop bankrupt (N917). Guides and players agree: a loan slows you down. The highest loan is small beside the prices of growth (N569). Since November 2024 the game hands out a loan by itself when the shop is bankrupt.
+Source: `030-bank-loans.jpg` (24 February 2024) and a second picture of 28 March 2024 (GameLeap); term by slider. Larger loans since 14 November 2025; one of 100,000 made a shop bankrupt (N917). Guides and players agree: a loan slows you down. The highest loan is small beside the prices of growth (N569). Since November 2024 the game hands out a loan by itself when the shop is bankrupt, but that does not save every shop: N917, N1037 and N1097 lost theirs in 2026 (01, section 15).
 
 **Clean replacement with the same use** (a bridge when money is short): an advance without any extra charge from a neighbour or the wholesale trader (*take the flour now, pay on Friday, same price*), a pre-order club of regular customers who pay for next week's basket, or a partner who shares the profit and the loss of one department. Each can fail kindly: the partner simply gets his department back.
 
@@ -136,13 +136,15 @@ Source: `030-bank-loans.jpg` (24 February 2024) and a second picture of 28 March
 | level 54 to 59 | about 37 to 59 | N436, P691 |
 | level 75 | about 76 (near day 200) | N529 |
 | level 82 | about 90 to 117 | N328 |
-| all achievements | from about 60 (one estimate) to 192 (one player's count) | P466, P974, N1034, P780 |
+| all 15 achievements | 12, 14, 40, 79, 91, 192 and about 480 (the last without tricks, much of it idling); one estimate: about 60 | P850, N576, N1045, Vaporlens (an Italian review), N630, P780, N779; estimate P466 |
 
-Hours are the writer's Steam playtime when the review was written, not the total today.
+Hours are the writer's Steam playtime when the review was written, not the total today (the 79 hours are the figure given in the Italian review).
+
+- **All achievements, more exactly:** the "around 60 hours" of P466 are an estimate made after 22 hours of play. N1034 (147 hours) and P974 (102 hours) played for the achievements without saying that they have them all. Three players claim all of them after 12 to 40 hours (P850, N576, N1045); one of these calls the last one a grind only "if you choose to do it legit" (N576), so the price hole in section 12 is a likely way (guess). The achievement asks for all floor sections, and more sections were added on 14 November 2025; whether they count for it was not found.
 
 - A usual session is about 3 hours (Vaporlens, machine summary of reviews).
-- **The first ten hours** are often praised, also by players who later give up; "after that it devolves into meaningless repetition" (P756).
-- The achievement shares point the same way: only 30.4 % of owners have bought four licences and 4.8 % all sections (Steam, 2026-12-25).
+- **The first ten hours** are called the best part by players who later give up or tire (N328, N630, P756); "after that it devolves into meaningless repetition" (P756).
+- Only 4.8 % of owners have the achievement for all sections (Steam, 2026-12-25), one of the three that existed in early access. The 30.4 % for four licences say nothing about pace, because that achievement came only on 1 May 2025 (see `02-content.md`, section 11).
 
 ## 9. Daily costs
 
@@ -168,7 +170,7 @@ There are **no daily tasks, no daily log-in gift, no waiting time that can be pa
 |---|---|---|
 | Free Prologue on Steam | 0 | since 26 January 2024 |
 | Base game at the start of early access | 12.99 $ (with 20 % off at the start) | February 2024 (Game World Observer) |
-| Base game since the full version | 19.99 $, often 25 to 40 % off (11.99 $ on 2026-12-25) | Steam |
+| Base game since the end of the last early access sale on 12 May 2025 | 19.99 $, often 25 to 40 % off (11.99 $ on 2026-12-25) | Steam |
 | Seven packs | 1.99 to 6.99 $, together 26.93 $ | 2026-03-06 |
 | Game with all packs | 46.92 $ single, bundle with 15 % off; Xbox and PlayStation bundle 39.99 $ | 2026-12-25 |
 | Box edition "Fully Stocked" | 29.99 $ (PS5), 34.99 $ (Switch 2) | 2026-12-04 |
@@ -181,7 +183,7 @@ No advertising, no paid boxes, no game money for real money, no season pass.
 
 | Hole | Effect |
 |---|---|
-| Price very high, discount very high | online orders pay the full price (P460); profit without work (N730) |
+| Price very high, discount very high | online orders pay the full price (P460): much money, but the shop level still rises very slowly and refilling becomes the bottleneck (N730) |
 | Buying goods gives points (2 per piece, P756) | rich players buy levels by filling the store room |
 | Goods at half price in town | the best income is the dullest work (09-8) |
 | Price a little over market | fewer pieces, less carrying, three times the daily turnover in one test (P490) |

@@ -102,7 +102,7 @@ From the third product licence the player can buy a tablet with a scanner (added
 3. **Later tasks** pull the player to new systems: "Purchase a new section", "Buy a Tablet from market", "Purchase a paint from market and paint walls 0/8", cleaning, first thief, first fruit. (The tablet task was read from a candidate picture that is not among the 100.)
 4. Finished tutorials are not shown again in a new game (since 2024-11-04), although some players still had to repeat them (N620).
 
-**Gaps:** weighing fruit was hardly explained; a shop without a scale fills with customers who never pay (N565, P402). Online orders start "out of nowhere" (N926). Nobody tells that goods can be bought in town (N948), although they cost about half there (N636, P867). Nobody tells what a piece of furniture is good for (P762).
+**Gaps:** weighing fruit was hardly explained; a shop without a scale fills with customers who never pay (N565, P402). Online orders start "out of nowhere" (N926). Nobody tells that goods can be bought in town (N948), although they cost about half there (N636, P867) and can be fetched from the first day (a player's guide; 01, section 4). Nobody tells what a piece of furniture is good for (P762).
 
 ## Settings and accessibility
 
@@ -133,10 +133,10 @@ From the third product licence the player can buy a tablet with a scanner (added
 |---|---|
 | Save after every day by itself, plus a save button and backups | Steam news, 2024-03-29 |
 | Cloud saves | same |
-| Only one shop at first; "New Game" stood above "Continue" and wiped it | N237, P166, P278 |
-| Three places for saves since the co-op update | P570, 2025-10-12 |
+| Only one shop at first; "New Game" stood above "Continue" and wiped it; a safeguard came later (told in an undated addition to P166) | N237, P166, P278 |
+| Three places for saves since the co-op update; one player of 24 December 2026 could keep only one | P570, 2025-10-12, N703; N1097 |
 | Lost or damaged saves again in October 2025 and March 2026 | 09-7 |
-| Bankruptcy could delete the save (2024); since 2024-11-04 a rescue loan | N188, Steam news |
+| Bankruptcy deleted the save in 2024; since 2024-11-04 a rescue loan bridges some cases, but shops were still lost for good in 2026 (01, section 15) | N188, Steam news; N917, N1037, N1097 |
 
 ## Comfort and clumsiness
 

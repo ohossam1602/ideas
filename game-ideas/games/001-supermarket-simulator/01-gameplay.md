@@ -36,10 +36,10 @@ The game never pushes with a deadline. All pressure comes from customers who are
 
 1. Sit down at the computer, open Market (`020-market-app-start.jpg`). Each card shows picture, brand, price of one piece, pieces per box, own stock. Click the amount, "Add To Cart", "Purchase".
 2. Boxes fall onto the pavement in front of the shop **in the same second** (`003-first-delivery-on-pavement.jpg`). A white dashed frame marks the place; big orders grow to a wall (`086-delivery-zone-full.jpg`, `084-wall-of-boxes-idle-helpers.jpg`).
-3. **Delivery fee** by number of boxes: 1 to 3 cost 2 $, 4 to 6 cost 4 $, 7 and more 8 $ (gameplay.tips, March 2024; the 4 $ for four boxes also in `033-tablet-order-late.jpg`). So it pays to order in threes and sixes.
+3. **Delivery fee** by number of boxes: 1 to 3 cost 2 $, 4 to 6 cost 4 $, 7 and more 8 $ (gameplay.tips, March 2024; a player's Steam guide gives the same fees for orders of up to 50; the 4 $ for four boxes also in `033-tablet-order-late.jpg`). While an order held ten boxes at most, threes and sixes were cheapest: 0.67 $ a box. With today's limit of 50 (point 4) a large order is far cheaper: from 13 boxes on it beats threes and sixes, and 50 boxes for 8 $ cost 0.16 $ each (own calculation).
 4. **Cart limit:** 10 boxes in the first months, 50 since 2024-10-04 (News). Before that, players sent five orders in a row.
 5. Since 2024-10-04 also by **tablet**: aim at a shelf label, click, done (`033-tablet-order-late.jpg`). Needs three licences.
-6. **Cheaper sources in town** (since 2025-04-03): five shops sell the same goods for about half the price, but you must fetch them yourself (N636, P431; section 12).
+6. **Cheaper sources in town** (since 2025-04-03): five shops sell the same goods for about half the price, but you must fetch them yourself (N636, P431; section 12). By all we found they are open from the first day: a player's product guide of April 2026 recommends fetching everything there by hand on the very first day, "as you will be able to buy twice as much" (Steam guide 3671962454). One player writes "until you unlock the discount shops" (P431), but no patch note names a condition.
 7. **Bulk offers** (since 2025-03-13): now and then a window offers a large amount at a discount, or wants to buy a large amount from you at a small margin for quick cash. The offer window runs on a timer (News, 2025-10-10). A player's guide finds that the selling offers still pay well above market price; another player calls the offers almost always a bad deal (N170). Can be switched off since 2026-08-20.
 
 **What the player decides:** cheap and slow or comfortable and dear; many of one or one of many; buy goods or save for the next room.
@@ -48,7 +48,7 @@ Goods never spoil. There is no best-before date, no season, no shortage. A froze
 
 ## 5. Boxes, shelves and hands
 
-- **One box at a time.** The player carries it in front of his chest, open or closed. Running is possible. There is no trolley; this was a wish of the first week and is still open after 34 months (N15, N1004, N1086). Vehicles carry several boxes, but only on the street.
+- **One box at a time.** The player carries it in front of his chest, open or closed. Running is possible. There is no trolley; this was a wish of the first two weeks and is still open after 34 months (N22, N27, N1004, N1086). Vehicles carry several boxes, but only on the street.
 - **Filling:** aim at a shelf place, hold the button. Piece after piece flies from the box into tidy rows, faces to the front (`005-place-sugar-from-box.jpg`). The game does the lining-up; the player only chooses the place. This is the heart of the calm feeling (08-6).
 - **One shelf place = one kind of goods.** A place holds a fixed number: from 2 packs of toilet paper to 32 steaks (own count from the Steam guide 3671962454). The whole list is in `02-content.md`.
 - **Four kinds of holders:** shelf, fridge, freezer, and stall for fruit and vegetables. The goods decide where they may go (News 2023-11-10). Paid packs add bakery shelf, clothes rail, peg board.
@@ -74,7 +74,7 @@ Goods never spoil. There is no best-before date, no season, no shortage. A froze
 | marked down (since 2025-05-01) | label turns green, more customers come (News); even 1 % off sends clearly more buyers to that item, but 1 % off everything changes nothing (player's guide) |
 
 - **How much demand differs between goods: sources differ.** One player finds bleach bought as often as milk, three pieces at a time (N242), so that there would be no daily and no rare goods. A player's guide finds that essentials and bulky goods (toilet paper, potatoes, chicken) sell faster and candy or cake mix more slowly. Pricing slightly higher also means carrying less (P490).
-- **Holes in the rule:** price 99 $ with a discount to 9.90: online orders pay the full 99 (P460); price times 100 with 99 % discount attracts everybody (N730). Players enjoyed finding these, but they broke the economy.
+- **Holes in the rule:** price 99 $ with a discount to 9.90: online orders pay the full 99 (P460); price times 100 with 99 % discount brings a lot of money from online orders (N730). P460 passes the trick on as a tip; N730 finds that even so the shop level rises very slowly and refilling becomes the bottleneck.
 - **Problem:** setting 186 prices one by one, often daily, was a chore for two years. Steps by per cent for all goods at once came only on 2026-08-20 (09-13).
 
 ## 7. Customers
@@ -84,7 +84,7 @@ Goods never spoil. There is no best-before date, no season, no shortage. A froze
 | Situation | Reaction | Cost for the player |
 |---|---|---|
 | all found, right price, right change | goes away content | +5 store points, the money |
-| product missing | says what is missing, buys the rest | -1 point |
+| product missing | says what is missing, buys the rest. One player saw no such complaints any more in June 2026 (P810); patch 1.7.4 repaired the display of this line (News, 2026-12-22) | -1 point |
 | everything too dear | complains, leaves empty | -1 point |
 | too little change | angry line | -1 point |
 | queue long or till closed | waits and does not leave. On the rest sources differ: no anger, only wandering (N787); complaints, but no points lost (player's guide); long waits cost points (The Guide Hall); waits for ever (P703) | the day drags on |
@@ -94,13 +94,13 @@ Goods never spoil. There is no best-before date, no season, no shortage. A froze
 Points: P111 (June 2024); proved by the result page in `010-day-one-result-page.jpg`: 23 customers, 22 content, 1 "not found" = +114 = 23 x 5 - 1.
 
 - **The number of points does not depend on the basket**: one bun or twenty things, always 5 (N573). So growth in goods does not speed up growth in level.
-- **Number of customers** rises with shop level (since 2024-03-29) and then stops: 23 on day one, about 105 to 130 a day at the top in recent builds (N338, P810, P816). In a build of spring 2024 one player counted about 40 at level 26 and 51 to 53 at level 100 (seen in an edited save), and 125 after a later update (P86). A player who tested it says the size of the shop counts most (player's guide).
+- **Number of customers** rises with shop level (since 2024-03-29) and then stops: 23 on day one, about 105 to 130 a day at the top in recent builds (N338, P810, P816); one player saw it stop at 90 to 100 (N630, August 2025). In a build of spring 2024 one player counted about 40 at level 26 and 51 to 53 at level 100 (seen in an edited save), and 125 after a later update (P86). A player who tested it says the size of the shop counts most (player's guide).
 - **They ask only for goods whose licence you own** (since 2024-02-24). From the moment a licence is bought they do ask, so a licence bought without money for the goods creates complaints (The Guide Hall).
 - **Nobody knows you.** No names, no regulars, no memory of a bad day. "I'm never coming back" is said, but means nothing (GameSpew). In our judgement this is the greatest gap of the game (09-11).
 
 ## 8. The till
 
-The till is a small game of its own, and those who praise it say they love being the cashier (08-10: about 30 of 998 positive reviews, tenth of the 14 points in 08, behind for example growth of the shop, own layout and playing together).
+The till is a small game of its own, and those who praise it say they love being the cashier (08-10: about 25 of 998 positive reviews, point 10 of the 14 in 08, behind for example growth of the shop, own layout and playing together).
 
 1. Step behind the counter; the view locks (`013-checkout-whole-working-place.jpg`).
 2. Goods tumble onto the counter in a heap. Click each one: it flies over the scanner into the bag, *beep*, the sum rises (`012-scanning-goods.jpg`).
@@ -152,32 +152,32 @@ What the layout **does**: walking distance for oneself and the helpers, room for
 
 **Cleaning** (since 2024-12-21): stains on the floor, bags and paper, dusty windows. Tools from the wheel: mop, sponge, bare hand for rubbish. Hold the button; a ring fills; done (`079-window-cleaning-night.jpg`). A drop sign in the corner shows how dirty the shop is; a dirty shop loses store points every so often. Three cleaners can be hired since 2025-02-11. No switch against dirt was found in the patch notes. Players who wanted calm felt robbed: "I just want to stock my store!" (N294).
 
-**Thieves** (since 2025-01-17): look like customers, put things away and walk out. A camera at the ceiling or antennas at the door mark them: alarm and a sign over the head (`064-thief-with-warning-icon.jpg`, `071-guard-camera-antenna.jpg`). The player may run after them and hit them with a bat; they drop the goods. At least one a day (P431). No reward except the goods. **Can be switched off in the settings**, which was praised from the first day.
+**Thieves** (since 2025-01-17): look like customers, put things away and walk out. A camera at the ceiling or antennas at the door mark them: alarm and a sign over the head (`064-thief-with-warning-icon.jpg`, `071-guard-camera-antenna.jpg`). The player may run after them and hit them with a bat; they drop the goods, which can then be picked up only with the crate, not by hand (player's guide; the task box in `081-thrown-goods-shocked-customers.jpg` asks for the crate). At least one a day (P431). No reward except the goods. **Can be switched off in the settings**, which was praised from the first day.
 
 - **More from a player's guide:** thieves walk out without a paper bag; the guard needs an antenna at the door or a camera to work, and a camera sees only where it has been turned by hand; a customer hit by mistake may stay frozen in panic and block the queue.
 
-- The bat also works on honest customers, cashiers and friends, without any consequence; they hold their heads and drop everything (`081-thrown-goods-shocked-customers.jpg`). About 20 of 998 positive reviews speak of the bat or of hitting somebody, many of them as a joke (own recount; for example P135, P475, P824).
+- The bat also works on honest customers, cashiers and friends. No fine or loss of points for it was found in guides, patch notes and reviews; the one bad effect named is the frozen customer of the bullet above. Those who are hit hold their heads and drop everything (`081-thrown-goods-shocked-customers.jpg`). About 20 of 998 positive reviews speak of the bat or of hitting somebody, many of them as a joke (own recount; for example P135, P475, P824).
 - **For ours:** the wish behind it is to answer rudeness for once. Clean replacement without hitting people: a loud whistle, a wagging finger, a mop that makes the floor slippery, a water pistol for the plants, a foam box that bounces.
 
 ## 12. The town, vehicles, online orders
 
-- **Town** (large since 2025-03-13): brick streets, traffic, passers-by, petrol station, five shops for goods (`058-wholesale-hall-inside.jpg`). Map with M, small map in the corner. Players find nothing else to do there.
-- **Vehicles** (since 2025-04-03) are bought in the computer (Market, page "Vehicles", seen in `021-market-app-late.jpg`). One at a time (N620). A vehicle can also be sold (the game warns if goods are still in the boot; News, 2025-05-01), and a new one needs a free parking space (the game has a message for a taken space; a wrong one was repaired on 2026-03-06).
+- **Town** (large since 2025-03-13): brick streets, traffic, passers-by, a park, a restaurant that passers-by visit (News, 2026-04-21), petrol station, five shops for goods (`058-wholesale-hall-inside.jpg`). Map with M, small map in the corner. Players find nothing else to do there.
+- **Vehicles** (since 2025-04-03) are bought in the computer (Market, page "Vehicles", seen in `021-market-app-late.jpg`). One at a time (N620). A vehicle can also be sold (the game warns if goods are still in the boot; News, 2025-05-01), and a new one needs a free parking space (the game has a message for a taken space; a wrong one was repaired on 2026-03-06). The loads were changed on 2025-05-01 and, for the truck, once more on 2025-05-05 (News); older numbers no longer hold.
 
 | Vehicle | Load | Judgement of players |
 |---|---|---|
 | Skateboard | 1 box | about as fast as running, roads only; but you may pick up a box without getting off (P827) |
 | Bicycle | 1 box in the basket | slower than running (N569) |
 | Scooter | 1 box, needs fuel, about 4,000 $ (Steam forum) | about 50 km/h against 30 on foot (N684) |
-| Car (sedan) | about 2 boxes (Steam forum) | in between; goods in the boot in `078-loading-car-boot.jpg` |
-| Pickup | about 8 boxes (N1086) | "the only good option but it's expensive" (N776) |
+| Car (sedan) | at least 4 boxes (`078-loading-car-boot.jpg`, v1.0.2); before May 2025 only about 2 (Steam forum, N508) | in between; it "can't fit many items" (N776, January 2026) |
+| Pickup | about 8 (N1086, December 2026) to 40 boxes, depending on their size: 4 large and 8 small ones, or up to 40 small ones in one trip (N508, edited after the change) | "the only good option but it's expensive" (N776) |
 
-- **Fetching goods in town** is the best way to earn: half cost, double margin. It is also the dullest: drive, carry eight boxes one by one, drive back (N586: "the most profitable way to play is the most boring and tedious").
+- **Fetching goods in town** is the best way to earn: half the buying price, so about 70 % more profit on one box of every good (03, section 6). By the guide named in section 4 it works from the first day, then on foot and with one box at a time. It is also the dullest: go there, load the boxes one by one, go back, unload them one by one (N586: "the most profitable way to play is the most boring and tedious").
 - **Online orders** (since 2025-06-19): a bag sign appears; a card with name, several goods (four in the picture) and a clock of 5 to 6 minutes. Take a paper bag, collect from the **shelves** (not from storage), close, drive to the red pin, hand over (`076-online-order-handover.jpg`). Incomplete orders pay less. Two to five orders come at once (gamerblurb). The order clock stands still together with the day clock (N1000), and an order that is ignored has no consequence (player's guide). Could not be switched off for 14 months; switch since 2026-08-20; courier since 2026-10-27. This feature split the players like no other: "Sorry, you're uber eats, not a grocery store" (N604) against "driving in the wrong lane and jumping out of my car" (P780).
 
 ## 13. Fruit, vegetables and the paid extra counters
 
-- **Fruit and vegetables** (since 2025-02-11): own stall, sold **by weight**. A scale (150 $) must stand in the shop and somebody must serve it: the player types a four-digit code and sticks the bar code on the bag (N406; "fun to put the sticker on it", P447), or a customer helper does it. Customers never weigh by themselves (P356). The game did not explain it, and shops filled with waiting people who never paid (13 of the 178 negative reviews from February to June 2025).
+- **Fruit and vegetables** (since 2025-02-11): own stall, sold **by weight**. A scale (150 $) must stand in the shop and somebody must serve it: the player types a four-digit code and sticks the bar code on the bag (N406; "fun to put the sticker on it", P447), or a customer helper does it. Customers never weigh by themselves (P356). The game did not explain it, and a shop that sells fruit without a scale fills with waiting people who never pay (N565, P402). In the 178 negative reviews written from 3 February to 15 June 2025, 13 tell of customers who walk about and never pay, but only three of these name fruit or a scale (N421, N444, N469). That the missing scale also explains the other ten is a guess.
 - **Bakery pack:** frozen goods go into an oven, a whole box at a time; after a while they are ready and move to a glass shelf; they cannot burn (Steam guide 3671962454).
 - **Ice cream pack:** choose cone, one or two scoops, topping as ordered; hand over. The only counter where the player makes something with his hands.
 - **Vending machines pack:** 500 $ each, stand anywhere in town but not in the shop, take 27 kinds of small goods, sell alone, must be refilled; an app shows stock and income and orders new goods (`038-vending-machine-app.jpg`).
@@ -187,22 +187,25 @@ What the layout **does**: walking distance for oneself and the helpers, room for
 - **Store points** fill a bar: customers (+5), cleaning, buying goods (+2 per piece, P756), and also hiring and new licences (player's guide). The bar empties a little for mistakes. Level 1 to 100 and a little beyond (N340: level 101).
 - A level by itself gives nothing except the right to buy: licences, rooms, helpers. Between two licences lie up to 14 empty levels (42 to 56); that is where people stop (P437, N627).
 - **Objectives** in the corner teach the systems in order (section 16). After them no tasks are left.
-- **15 achievements** on Steam; the rest is self-made aims: every licence, every room, a shop in one colour, a shop that sells only bread (`051-only-bread-shop.jpg`).
+- **15 achievements** on Steam (only three until 1 May 2025; 02, section 11); the rest is self-made aims: every licence, every room, a shop in one colour, a shop that sells only bread (`051-only-bread-shop.jpg`).
 
 ## 15. Winning, losing, difficulty
 
-- **No win.** After the last licence (level 90) and the last room (level 99) the days simply go on. "I loved my first 20 hours of gameplay but the next 80+ hours was pure grinding" (P974).
-- **Losing:** if the money is below zero at the end of the day, the shop is bankrupt. In 2024 the save was then gone (N188: a large, well-running shop deleted at 100 $ below zero). Since 2024-11-04 the game gives a rescue loan (2,000 $ in one player's account, P957); for some the loan was wrongly 15,000 $ with a short term and drove them round in a circle (N945, N1022; repaired 2026-09-29).
+- **No win.** After the last licence (level 90) the days simply go on. Level 99 opened the last of the first 23 floor sections; more sections came on 2025-11-14 (News; one player names section 31, N916). Which levels they need was not found. The achievement for all rooms asks for the last level (P466). One player on the way to the achievements: "I loved my first 20 hours of gameplay but the next 80+ hours was pure grinding for achievements" (P974).
+- **Losing:** if the money is below zero at the end of the day, the shop is bankrupt. In 2024 the save was then gone (N188: a large, well-running shop deleted at 100 $ below zero; N162: a shop of nearly level 60). Since 2024-11-04 the game gives a rescue loan (2,000 $ in one player's account, P957); for some the loan was wrongly 15,000 $ with a short term and drove them round in a circle (N945, N1022; repaired 2026-09-29).
+- **A shop can still be lost for good.** N917 (June 2026) took the 100,000 $ loan, went bankrupt and had to start from nothing. N1097 (24 December 2026) could not pay the bills and lost a shop of level 81. N1037 (October 2026) lost the first shop to bankruptcy, after a fault had kept all customers from paying. The button that appears after a bankruptcy leads to a new game by default (P992, 23 December 2026). So the rescue loan bridges some cases, but not a shop that has a large loan running or cannot pay its bills (guess from these reviews). The exact limit was not found.
 - **No levels of difficulty**; the switches for thieves, online orders and bulk offers work as such.
 - **Real curve of difficulty:** at the start every dollar counts; "For the first 1-10 hours it's GREAT! Nearly EUPHORIC." (N630); then flat and slow.
 - **Mistakes that hurt beginners:** licence bought before there is money for the goods; fridge goods ordered without a fridge (P23); a hidden fee for renaming the shop pushes the balance below zero (N235); "New Game" pressed instead of "Continue" (N237).
 
 ## 16. The first 15 minutes
 
+The table shows the start with ordered goods only. Most of its pictures and figures come from the first versions (0.1, spring 2024), when there was no other way. Since 3 April 2025 there is a second one: in the town's Deli and Grocery one box of each of the six goods costs 46.90 $ together instead of 93.80 $ (own calculation from the Steam guide 3671962454), so the 50 $ reach for all six, carried home on foot one box at a time (section 4).
+
 | Minute | What the player sees and does |
 |---|---|
 | 0 | No film, no menu of characters. You stand in a bare room with wooden floor, two empty shelves, one till, a desk with a computer. 8:00 am, 50.00 $. A yellow "!" floats over the screen: "Use the computer to order goods" (translated; `001-first-screen-computer.jpg` shows it in Japanese) |
-| 1 | Six goods can be bought (`002-six-start-goods-with-prices.jpg`): flour 6.32 a box, pasta 7.92, bread 11.88, sugar 13.80, oil 18.00, cereal 35.88. Fifty dollars do not reach for all: first real decision |
+| 1 | Six goods can be bought (`002-six-start-goods-with-prices.jpg`): flour 6.32 a box, pasta 7.92, bread 11.88, sugar 13.80, oil 18.00, cereal 35.88. Fifty dollars do not reach for all when they are ordered (93.80 $): first real decision |
 | 2 | Boxes drop in front of the door. The "!" is now over them (`003-first-delivery-on-pavement.jpg`). Pick up, carry in |
 | 3 to 5 | Hold the button: the goods line up by themselves (cereal in `004-tutorial-stock-shelf.jpg`). The task box in the same picture asks, in Japanese, to throw the empty box into the bin outside. First little pride: a full shelf |
 | 6 | "Set the price of the product": for oil: own cost 1.50, market price 4.50 (`006-tutorial-set-price.jpg`, `007-price-window.jpg`) |
@@ -217,6 +220,7 @@ What the layout **does**: walking distance for oneself and the helpers, room for
 Since 2025-10-08 up to four players (Steam, 2026-12-25); not between Steam and other stores (News). One hosts and owns the save; the others join by room code, since 2026-12-22 also by Steam invitation.
 
 - Everybody can do everything: no fixed roles, common purse. Friends share out the work by talking: one till, one filling, one driving (`074-coop-sharing-work.jpg`).
+- Each player is seen as a ready-made figure; the four in `073-four-friends-before-shop.jpg` are two men and two women. Players cannot choose or dress theirs, as far as we found: four reviews from October 2025 to February 2026 ask for it (P580, N715, P628, N793), and no patch note since names a choice.
 - Fun comes from throwing boxes across the street and from the shared rush (P817, 08-8).
 - Faults: a guest holding a box can no longer click anything, in one case every 20 to 30 minutes (N1052); no return after a break-off, goods in different places for host and guest (09-6).
 - No split screen (Complete Xbox). No scaling of difficulty with the number of players was found in the notes.
