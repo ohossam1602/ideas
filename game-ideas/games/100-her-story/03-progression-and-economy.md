@@ -22,7 +22,7 @@ Our own order, put together from the retellings (guess):
 
 1. Simon is missing. 2. Simon is dead. 3. She had reasons. 4. Her habits change from day to day. 5. The name Eve comes up. 6. There may be two of them. 7. How they lived as one. 8. How Simon died. 9. Who watches: the daughter. 10. Was any of it true?
 
-Since nothing is locked, each player meets these in another order. P823 finds that this does no harm, because the other riddles (the parents' death, the birth, Simon's death, the lost child) keep going when one is solved. The bad reviews tell the opposite (09-1).
+Since nothing is locked, each player meets these in another order. P823 finds that this does no harm, because the other riddles (the parents' death, the birth, Simon's death, the lost child and the infertility) keep going when one is solved. The bad reviews tell the opposite (09-1).
 
 ## Pace
 
@@ -56,6 +56,7 @@ The only grind is the hunt for the last clips. Three ways to shorten it, none to
 | Price 2016 to May 2019 | 5.99 USD (N141, N246), 6 USD (P245, N384, P318), 4.99 GBP (P203, N261), 6 to 6.99 EUR (N288, P166) | Reviews |
 | Rise in 2019 | 7.99 GBP in August 2019 (P345), 10 USD from December 2019 on (P385, N477, P423, N653, N712, N731), 10 EUR (N925). That is about two thirds more, four years after release; Steam's news names no new content for it | Reviews, Steam news |
 | Sales | Half price on 2026-12-25. Reviews tell of 90% off (P977) and of 3 yuan (P400) | Steam, reviews |
+| Bundles | In a Humble Bundle at the start of June 2016 for 1 USD (N162). P152, in May 2017, tells of a Humble Bundle whose lowest step gave three games for 1 USD, and P185, in September 2017, also names 1 USD. 15 of the 988 bad reviews say that the game came from a bundle (N916 only supposes it, from a Humble set of filmed games) (N162, N164, N167, N171, N173, N188, N193, N194, N261, N291, N303, N307, N399, N510, N916), against 3 of the 1,000 good ones (P152, P185, P288). Eight of the 38 bad ones of June and July 2016 are among them. N307 and N510 had not bought the bundle for this game. So a bundle also brings players who never chose the game, and some of them leave a bad mark (our reading) | Reviews, all found with the word bundle and read |
 | Extra content, ads, purchases, daily tasks | None | Steam |
 | Trading cards | Yes | Steam |
 

@@ -51,7 +51,7 @@ All figures in the lines on how often a point comes up in 08 and 09 were counted
 | 08-12 | length: short, length, hours / price: price, sale, worth, cheap, dollars | 140 / 152 | 129 / 133 | none | keyword hits, not read |
 | 08-14 | learning or practising English, in many languages (all 1,988 reviews) | 4 | 20 | all 24 | 21 (2 bad, 19 good) |
 
-What was judged by a single line can be wrong in single cases; take each figure as good to within a few reviews. The other games in 10 were counted by their titles over all 1,988 reviews with the same script.
+What was judged by a single line can be wrong in single cases; take each figure as good to within a few reviews. Two texts stand twice in the sample, almost word for word: P866 repeats P338, and P655 repeats P2; this moves no figure by more than one. The other games in 10 were counted by their titles over all 1,988 reviews with the same script.
 
 ## Seen only as search results, page not opened (all 2026-12-27)
 
@@ -77,4 +77,4 @@ What was judged by a single line can be wrong in single cases; take each figure 
 | Picture sites | Settings, text files, chat window, reversi board, face in the glass, five of the seven outfits in clear view |
 | Shops for phones and consoles | Phone version in detail |
 
-Contradictions between reviews (number of first clips, when the chat comes, flood or fire, whose daughter Sarah is, hair on 2 July, which sister has the hotter temper, single or double quotation marks, whether SB can be called again after a no) are named in the text where they matter.
+Contradictions between reviews (number of first clips, when the chat comes, flood or fire, whose daughter Sarah is, hair on 2 July, which sister has the hotter temper, single or double quotation marks, whether SB can be called again after a no, whether a clip can be paused, what the knocking means, whether Eve's child was an accident) are named in the text where they matter.

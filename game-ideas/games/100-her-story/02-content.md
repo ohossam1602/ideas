@@ -38,7 +38,7 @@ June is filmed in a room marked MT-ROOM (002, 004), July in a room marked INT-RO
 | Family tale | Florence, the attic, the dolls' house, the parents' death | Builds the second mystery |
 | Fairy tale and picture | Rapunzel, princess in the tower | Mirrors the life of Eve (P149, P546, P924) |
 | Song | The murder ballad "The Wind and the Rain", with guitar | Two sisters, one kills the other. Find it with sister or guitar (P70, P206) |
-| Tapping | Two clips with a knock code | Decoded by P546: "LOVE U" from Hannah, "Bye, Hannah." from Eve. No effect on the game (P799) |
+| Tapping | Two clips with a knock code | Decoded by P546: "LOVE U" from Hannah, "Bye, Hannah." from Eve. N908 hears in it the confession to another murder instead. No effect on the game (N652, P799) |
 | Small talk | Asking for coffee, spilled coffee, thanks | Shows which sister it is; N377 and N614 call it filler |
 | Silence | The empty chair (004), long pauses | Mood |
 | Lie test | A run of clips with only yes or no, 3 July | Needs quotation marks (which kind: see 01); eight such clips by N966, seven or eight by N230 |
@@ -53,7 +53,7 @@ June is filmed in a room marked MT-ROOM (002, 004), July in a room marked INT-RO
 | Eight | Times and ages | P243 |
 | Florence | Five clips on the midwife and the birth | P135 |
 | Attic, pregnant | The hidden childhood; the two pregnancies | P243 |
-| Eve | The name itself, with a long silence before it | P149 |
+| Eve | The name itself, with a long silence before it. It gave P168 the last clip of 3 July within the first ten searches | P149, P168 |
 | Hair, wig | The way to the second woman; wig alone gave P566 the answer at 20% | P104, P566 |
 | Twins | The twist in one word | P192 |
 | Sister, guitar | The song | P70, P206 |
@@ -61,6 +61,8 @@ June is filmed in a room marked MT-ROOM (002, 004), July in a room marked INT-RO
 | Blood, lie, arrest | Police words that do not all hit | P243 |
 | "Yes", "No" | The lie test | P166 |
 | fennel | The word that ended the hunt for N46 | N46 |
+| Her story | The game's own title: by N820 this search leads straight to the end of the riddle | N820 |
+| Thank, a swear word | The clip in which she asks for coffee, the clip in which it is spilled; by N820 enough to guess the twins | N820 |
 | BLANK | All clips not yet tagged | N88, P57 |
 
 ## Things that matter in the story
@@ -109,7 +111,7 @@ Both are told in the credits, in a message that calls you Sarah (P135, P391). Th
 | Lucky Dip | Random Access | 25.1% |
 | Detective Chief Inspector | 100% of database accessed | 21.3% |
 | Score Draw | Not all games have winners and losers | 13.4% |
-| 8 hidden ones | Named in reviews: "More than a guest" for the unlock command (N138). P918 says three hang on the chat window and that the save had to be deleted to get them; N169 says some hang on rare clips such as the guitar | Shares not shown |
+| 8 hidden ones | Named in reviews: "More than a guest" for the unlock command (N138). P918 says three hang on the chat window and that the save had to be deleted to get them; N169 says some hang on rare clips such as the guitar. N284 got one for finishing the game | Shares not shown |
 
 The other hidden names were not found: looked in the Steam texts, all 1,988 reviews and one search (which named a StrategyWiki page that could not be opened).
 

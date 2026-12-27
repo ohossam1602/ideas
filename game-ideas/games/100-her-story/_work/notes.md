@@ -61,10 +61,17 @@ First repair done the same day (checks/100-1.md): all 11 gaps, small things, all
 - Why the deed was covered: for the child Sarah (P104, P338, P995; P199 even for the killing).
 - Glare filter takes the face away (P543); P546 says it can be switched off.
 - Contradiction is named in 4 reviews (N39, N260, N591, P379), not 7 and not 3.
+## Facts added in the second repair (2026-12-27, checks/100-2.md, no web search)
+- Hannah infertile after the loss: N163, N878, P338, P823. Third reading (one liar): P546, P786. Drowning, name Sarah, hospital in the north: P546.
+- Composer: Chris Zabriskie (P281 and the MobyGames title); P216's Greg is probably a slip. No longer open.
+- Bundles: word search "bundle" and other scripts, all hits read: 15 bad, 3 good got the game that way; N909 only supposes it; N239, N256, P665 speak of bundles in general.
+- Maker from Climax Studios: P80, P281, P737. Not "his first work on his own": Aisle (1999, P737) was earlier.
+- Pause: P65 (Japanese, 2015) also says yes, besides P43.
+- Real case claimed by P104 and P351, unproven; N542 is a joke.
 ## Problems and blockers
 - Network refuses all outside sites and pictures: no press, no Wikipedia, no PCGamingWiki, no interviews, no guides.
 - Only 5 candidate pictures (store). Nothing shows settings, chat, text files, board game, face in the glass.
 - The counts judge a review by the line around the first word found, not by the whole text; single ones can be wrong.
 - Not found: whether the glare filter also stops the flicker of the light; why the price rose in 2019; what the read-me files say word for word (only N223 quotes a line); team size, age rating, names of 7 hidden achievements, newer sales numbers, phone version in detail, Helen's part, where the body was hidden (P332 only says the murder was in the attic).
-- Contradictions left open and named: 4 or 5 first clips; chat window by number or by key clips; flood, fire or computer fault; Sarah daughter of Eve or Hannah; hair on 2 July; composer's first name (Greg in P216, Chris in a search title); when the two commands start to work; double or single quotation marks (P474, P534, N671 against P818); which sister has the hotter temper (P199 against P546); whether SB can be called again after a no (P135, P780 against N275, N681, N724, P918); which sister has the tattoo (P338 against P924).
+- Contradictions left open and named: 4 or 5 first clips; chat window by number or by key clips; flood, fire or computer fault; Sarah daughter of Eve or Hannah; hair on 2 July; when the two commands start to work; double or single quotation marks (P474, P534, N671 against P818); which sister has the hotter temper (P199 against P546); whether SB can be called again after a no (P135, P780 against N275, N681, N724, P918); which sister has the tattoo (P338 against P924); pause (ten reviews say no, P43 and P65 yes); the knocking (P546 against N908); Eve's child an accident (P546, N878) or for Hannah (P338).
 - Web searches: 8 of 12 used; titles only.

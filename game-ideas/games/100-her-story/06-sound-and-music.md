@@ -13,7 +13,7 @@ No sound could be heard for this manual. Everything here comes from reviews.
 | Matter | What reviews say |
 |---|---|
 | Style | Quiet, melancholy piano pieces (P216; N470 "soothing piano music") |
-| Origin | Not written for the game: licensed from an American musician whom P216 calls Greg Zabriskie. A search result shows a page for a Chris Zabriskie at MobyGames; page not opened, so the right first name is not proven |
+| Origin | Not written for the game: licensed from an American musician (P216): Chris Zabriskie (P281, and the title of a MobyGames page, not opened). P216 calls him Greg, probably a slip (guess) |
 | When it plays | On the desktop, between the searches. It stops when a clip plays (P76), so voice and music never fight |
 | Change | Moves with the progress of the search (P25, P149, P608) |
 | Aim | P673 quotes the maker: the music shows the gap between the false computer world and the fact that you play a game |
@@ -33,7 +33,7 @@ No sound could be heard for this manual. Everything here comes from reviews.
 | Seagulls | Outside | The place is by the sea (P216; the sea is a guess) |
 | Phones | Police station | You are not alone in the building (P45) |
 | Sound with the face in the glass | Key clips | Fright (N707) |
-| Knocking on the table | Two clips | A secret message (P546, P799) |
+| Knocking on the table | Two clips | A secret message (P546, P799; what it says: 02) |
 
 ## How sound helps the play
 1. Silence of the music tells you: now listen.

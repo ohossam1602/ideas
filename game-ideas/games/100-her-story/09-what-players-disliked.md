@@ -7,7 +7,7 @@
 ### 1. The answer comes much too early
 **What exactly:** everything is open from the start; one lucky word opens the clip that tells all. The rest is then only filling in.
 **How often:** 61 of 697 bad reviews hit words such as "in 20 minutes" or "too early"; all read, 41 mean it. 21 good reviews hit the words too.
-**Why:** The limit of five hides late clips only behind common words. A rare word such as wig or twins leads straight to 3 July (P149, P192, P566). The tag BLANK opens a second short way: 17 bad reviews hold the word, all read, 16 mean the trick that shows everything in order. N88 gave a bad review for this alone.
+**Why:** The limit of five hides late clips only behind common words. A rare word such as wig or twins leads straight to 3 July (P149, P192, P566), and so did the name Eve for P168. By N820 even the game's own title, typed as a search, gives the end away. The tag BLANK opens a second short way: 17 bad reviews hold the word, all read, 16 mean the trick that shows everything in order. N88 gave a bad review for this alone.
 **Quotes:** "I wound up figuring it all out within 20 minutes just by typing in a random word that she mentioned." (N9). "I just got there waaaaay too fast." (N7)
 **For a new game:** keep the free search, but let the key pieces need two or three facts that must be put together.
 
@@ -27,7 +27,7 @@
 
 ### 4. A button that deletes the game
 **What exactly:** "Delete Session Data" sounds as if it emptied the row of stored clips, which is called the user session. It wipes everything, without asking.
-**How often:** 21 of 697 hit; all read, 19 mean it; N441, N671, N727 say it in other words. Good reviews in English that tell of it: P86, P341, P653, P784, P940; in Chinese P20, P26, P57.
+**How often:** 21 of 697 hit; all read, 19 mean it; N441, N671, N727 say it in other words. Good reviews in English that tell of it: P86, P341, P653, P784, P940; in Chinese P20, P26, P57, P139, P917.
 **Why:** A wrong name, no question, no second save, and a list that cannot be emptied in another way, so people look for exactly this button (P86).
 **State:** promised to be fixed in 2015 (N402, N441, N610, N898). Never done: still reported in August 2025 (N890), January 2026 (N917) and March 2026 (P940).
 **A second way to lose all:** P955 typed an admin command before the credits, in April 2026, and "Without any confirmation it wiped my entire file." The button was left alone. A single case; nobody else reports it.
@@ -64,7 +64,7 @@
 **For a new game:** a limit that has a cause in the world, and that the player can widen by good work, not after the credits. Always say how many of the hits are new.
 
 ### 9. The clips do not play
-**What exactly:** black screen (N913), sound without picture (N57), missing video parts (N20, N136); on new Macs nothing works. Other faults of the program: crashes (N314, N573; N797 had to start it more than 30 times), after one crash no clip played any more (N73); stutter and freezing (N463); clips without sound until opened again (N16); a window dragged off the screen for good (N156); own tags that sometimes do not work (P799).
+**What exactly:** black screen (N913), sound without picture (N57), missing video parts (N20, N136); on new Macs nothing works. Other faults of the program: crashes (N314, N573; N797 had to start it more than 30 times), after one crash no clip played any more (N73); stutter and freezing (N463); clips without sound until opened again (N16); a window dragged off the screen for good (N156); own tags that sometimes do not work (P799). For N962, in July 2026, every clip showed the same woman in the dark doing nothing, and X or Escape closed the whole game.
 **How often:** 31 of 697 hit; all read, 21 report real faults of film or program; N36 and N899 say it in other words. The fault is as old as the game: 13 of the 21 were written before 2025, the first in June 2015 (N16, N20). Eight reviews speak of the Mac, all from September 2025 on: N899, N913, N920, N922, N937, N942, N952, N988.
 **Why:** The film needs video parts of the system (P562 had to set up the Windows media player, P196 names a free codec pack; for P414, on Windows 10, it was the other way round: the film ran only after all other codecs were removed). No update was ever announced on Steam.
 **State:** open. Windows 10 in November 2025 (N907), a system not named in February 2026 (N934), Mac in December 2026 (N988). P82 warned in March 2016 that it may not work on the Mac.
@@ -101,7 +101,7 @@
 
 ### 14. No pause, no notebook
 **What exactly:** a clip cannot be stopped to write something down; there is nowhere to write except in tags.
-**How often:** pause: N324, N664, N971 among the bad ones; P35, P216, P799, P966 among the good ones. Notebook: N223, N525, N588, N664, N977.
+**How often:** pause: N324, N664, N971 among the bad ones; P35, P91, P216, P289, P315, P799, P966 among the good ones. N812 and P936 looked for one and found none. Only P43 and P65 say that a clip can be paused. Notebook: N223, N525, N588, N664, N977.
 **Why:** The game wants notes but gives neither time nor place. N664 jumped out to another program again and again.
 **Quotes:** "The video playback has no pause or any video editing functionality" (N324)
 **For a new game:** space bar stops the film; a word in the subtitles can be tapped into the notebook.
@@ -129,7 +129,7 @@
 **For a new game:** make the way to the end a clear act of the player, always open, never sprung on them, with a plain word that it ends the case.
 
 ### 18. A sick mind as a twist
-**What exactly:** one of the two readings uses split personality.
+**What exactly:** one of the readings (05) uses split personality.
 **How often:** N384, N618, N684, N839.
 **Why:** People who live with it feel misused; others have seen it too often.
 **Quotes:** "not worth it if you're sick of mental health being a "twist"" (N684)

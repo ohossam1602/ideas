@@ -27,7 +27,7 @@
 ## What you do with a clip
 1. Open it. The small window shows the length, a box for user tags, "Add to Session" and "Play" (picture 001).
 2. Watch it full screen. The date, time and room are burnt into the picture (002). Subtitles are yellow and can be switched off.
-3. Move the bar at the top to go back or forward (003). There is **no pause** (N324, N664, P35, P216) and no way to write a tag while the clip runs (P216).
+3. Move the bar at the top to go back or forward (003). There is **no pause** by ten reviews (N324, N664, P35, P216 and others, see 07); only P43 and P65 say that a clip can be paused. There is also no way to write a tag while the clip runs (P216).
 4. Tag it with a word of your own if you want. The tag can then be searched.
 5. Put it into the user session, a row of stored clips. You can swap two of them, never insert, sort or remove (N74, N324, P86). One player hit a limit at 145 stored clips (N192).
 

@@ -7,7 +7,7 @@
 | Write a search word | Keyboard, Enter or the search button | P13, P979 |
 | Open clip, press buttons, move windows | Mouse | 001, N156 |
 | Go back or forward in a clip | Drag the bar at the top | 003, P35 |
-| Pause a clip | **Not possible** | N324, N664, P35, P216, P966 |
+| Pause a clip | **Not possible** by ten reviews; P315 of these is not quite sure any more. N812 and P936 found no button for it. Only P43 and P65, both of 2015, say that clips can be paused | N324, N664, N971, P35, P91, P216, P289, P315, P799, P966; against them P43, P65 |
 | Leave a clip | X beside the bar | 003 |
 | Leave the game | Escape twice goes straight to the main menu (N664). The game saves by itself | N664, P39 |
 | Controller | No support | N306, P429 |
