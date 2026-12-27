@@ -6,6 +6,8 @@
 - State: see "## Done" at the end.
 
 ## Problems and blockers
+- **State at the end (2026-12-27): done.** Check 1: 8 gaps, check 2: 5 gaps, all mended; check 3: PASS, its six small rows put in. No outside page could be opened: whoever works on a computer with open web access can close the points "not found" below and in 12-sources.md ("What is missing because of that").
+- For the table progress.md: the push of check 1 (bae20fb9, 17:23) left conflict marks and double lines for 101 and 102 in it for ten minutes; put right in 76bf06bf. No line of another game was lost.
 - First repair (2026-12-27): the network still refuses every outside website, so nothing could be opened; four WebSearch calls gave titles and addresses only. Still not found, with where it was searched: see "What is missing because of that" in 12-sources.md (above all the prices and names of the perks, numbers behind the DE levels, Lost Grove, Hollow Grove, what happens when Kuro sees Ori, the yellow crystal's name, 13 achievements, pictures of map, perk tree, options and DE).
 - For the next checker: N609 does NOT speak of finds in the flights ("学费点" there means places where you pay with deaths). N482's "dash that reflects bullets" probably means Bash, so it is not used as a perk of the DE. P659 and P948 played the first version; their "one life" is most probably its prize for a run without a death, not the DE level.
 - All outside websites refused by this computer's network (403): no wiki, no press, no PCGamingWiki, no `gm page`/`gm add`.

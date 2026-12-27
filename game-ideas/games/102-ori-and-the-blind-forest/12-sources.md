@@ -96,4 +96,4 @@ Wikipedia, the Ori wiki on Fandom, PCGamingWiki, Metacritic, OpenCritic, all pre
 
 ## How counts were made
 
-"Own count" means: while reading every review I noted its themes by number, then a small script added the numbers up (kept in `_work/tmp/tally.txt` for the bad and `tallyp.txt` for the good ones). One review can stand in several themes. Such counts carry an error of a few per hundred. In file 10 the counts are hits of the game's name.
+"Own count" means: while reading every review I noted its themes by number, then a small script added the numbers up (kept in `_work/tmp/tally.txt` for the bad and `tallyp.txt` for the good ones). One review can stand in several themes. Such counts carry an error: of 90 reviews that the three checks drew by chance from eight themes, seven did not fit their theme. In file 10 the counts are hits of the game's name.
