@@ -10,7 +10,7 @@ How to read the sources in this manual: N12 is a negative and P34 a positive Ste
 | Steam number | 368370 | Steam |
 | Release | 24 June 2015 | Steam |
 | Developer and publisher | Sam Barlow, both. The store calls him the creator of Silent Hill: Shattered Memories and Aisle. He came from Climax Studios, where he worked on Silent Hill: Origins and Shattered Memories (P80, P281), left it in 2014 (P737) and went on alone with this game (P80). He wrote and directed it (P53, P216, P737) | Steam, reviews |
-| Money behind it | Indie Fund backed the game | Steam news, 2015-05-29 |
+| Money behind it | Indie Fund backed the game. P737 says that a crowd paid for it; nothing else saved here says so | Steam news, 2015-05-29 |
 | Team size | Not found. One reviewer says the maker called himself a single developer (N898). The whole cast on screen is one person, Viva Seifert. N121, who lived there, says that it was filmed in Truro, Cornwall | N898, N121, Steam |
 | Engine | Unity, named by players who looked into the files or saw the start picture | N573, N664, N873 |
 | Platforms | Windows and Mac on Steam. P113 played it on iPad, N790 on Android; P664 lists Windows, OS X, iOS and Android. Search results show pages at the Apple App Store, GOG and Microsoft (pages not opened) | Steam, reviews, `12-sources.md` |

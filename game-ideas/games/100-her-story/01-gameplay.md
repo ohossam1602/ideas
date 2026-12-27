@@ -35,7 +35,7 @@
 Every clip starts with the tag BLANK. If you search for BLANK, open the five results and replace the tag, the next search for BLANK shows the next five, in order of time, until you have seen the whole film (N88, N168, P57, P82, P147, P404). Some use it to clean up at the end, some to skip the game. N603 recommends it to people who want to watch the story as a film. P411 warns that using it at once kills what is left of the detective work.
 
 ## The Database Checker
-A window with a grid of small cells, one for each clip, in order of time. Opened clips light up green; one cell in picture 001 is yellow, probably the clip opened last (guess; N17 and P753 say the grid shows where the current clip lies). It shows how much is left and where the holes are, but you cannot click a cell to open the clip (N811, P630). It also says "(1) Volume missing". P86 takes this to be the tapes with the questions of the police.
+A window with a grid of small cells, one for each clip, in order of time. Opened clips light up green; one cell in picture 001 is yellow, probably the clip opened last (guess; N17 and N811 say the grid shows where the current clip lies). It shows how much is left and where the holes are, but you cannot click a cell to open the clip (N811, P630). It also says "(1) Volume missing". P86 takes this to be the tapes with the questions of the police.
 
 ## How the game teaches itself
 - MURDER in the box and a flashing cursor teach the search in a few seconds.
