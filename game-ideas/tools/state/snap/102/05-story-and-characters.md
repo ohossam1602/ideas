@@ -29,7 +29,7 @@ A tree calls its lost child with a light that kills the children of an owl. The 
 | **17. Two mothers** | Naru runs out of the smoke, lifts Ori and holds the child, though she can do nothing against Kuro. Kuro remembers feeding her own. She sees the fire coming near her nest. | P174, P668, `062`, `063` |
 | **18. The gift** | Kuro takes Sein back to the tree herself. A burst of light puts out the fire. The light kills Kuro. | P248, P832 |
 | **19. After** | Rain. The forest grows. Naru takes the egg home and will raise it (P108; with Ori in P174, P832). On the rock is a painting of four: Kuro, Naru, Ori, Gumo. The shell begins to crack (P108, P430). | `064` to `066` |
-| **20. Last picture** | A white spirit stands before round lights in the roots of the tree. Who it is, no player explains. | `067` |
+| **20. Last picture** | A white spirit stands before round lights in the roots of the tree. Who it is, no player says of the picture. P263 and P765 tell that Ori returns to the tree in the end and quietly guards the forest; that this is Ori is therefore a guess. | `067` |
 
 **Not agreed:** Is Naru dead or in deep sleep? "Dies" say P174, P248, N46 and most; asleep from hunger or unconscious say P650 and P668. Is Kuro dead? Most say so; the game doesn't say it in words, and P168 reports a long quarrel about it. Who brings Naru back? Gumo with the vessel of light (P443 says: with the Water Vein); one player thought of Gumo's whole people (corrected by P263).
 

@@ -32,7 +32,7 @@ The pause menu shows exactly these six signs as "world events" (picture 068: bal
 | **Sorrow Pass** | cliffs, updraughts, thorns on both sides; sky at the top (picture 056) | keystones in the wind, then the Sunstone on the peak | long gliding, **Charge Jump** (guess) | hated by N491: only one of the eight abilities gained so far is of use. That fits Charge Jump as the ninth and last, found here or later (P54 gets the last one shortly before the end), but doesn't prove it. Closed later by a boulder in the first version (N547); in the DE a new ability breaks the boulder, or you travel in from well to well (N613, quoting the makers' answer). A door can be jumped with the help of an enemy shot (N773) |
 | **Mount Horu** | stone temple in a volcano, lava, chains, rings (pictures 058, 059) | open the inner gate by eight or nine rooms, wake the Warmth | each room one small puzzle (N960, N888) | first up to the top, then down floor by floor; no way back out in the first version (N771, P350); dead ends in N411, N741 |
 | **Way to the Spirit Tree** | burning forest (pictures 057, 061) | flight from Kuro | none | the end |
-| *Black Root Burrows* (DE) | cave in complete darkness at first (N843) | Naru's story, new abilities | **find a lamp, carry it to an altar, then the whole map is lit;** the lamp's light makes hidden things appear and visible ones vanish (P430; place: my reading, see 01). **Dash** and **Light Burst** (two trees, P564). Doors under which you must dash (P161) | first dark place in the game; a fall from the middle to the lower level leaves you only death (N100); looks like a late area, some leave it too long (N843), some get stuck in it early (P695; people known to P834 gave the game up there). Without Dash the last flight is very hard, and from the volcano you can't go back for it, says N691 |
+| *Black Root Burrows* (DE) | cave in complete darkness at first (N843) | Naru's story, new abilities | **find a lamp, carry it to an altar, then the whole map is lit;** the lamp's light makes hidden things appear and visible ones vanish (P430; place: my reading, see 01). Machines answer only to the light, and who carries it can hardly jump (N900; the same reading). **Dash** and **Light Burst** (two trees, P564). Doors under which you must dash (P161) | first dark place in the game; a fall from the middle to the lower level leaves you only death (N100); looks like a late area, some leave it too long (N843), some get stuck in it early (P695; people known to P834 gave the game up there). You can finish the game without this place: P161 remembered it only after the end and says that the two new abilities aren't needed for it, and for P247 the map changes nothing in the main story. But without Dash it is very hard to get away from Kuro near the volcano, and from there you can't go back for it, says N691 |
 | *Lost Grove°* (DE) | not described by any player | Naru's past (guess: the shop text promises "two brand new environments" for it, P572) | not found | N454, N689, P161 and P522 count two new places, N744, P672 and P779 one. The name stands only in the address of a guide page; that it is the second new place is a guess |
 
 **Missing:** exact borders, number of rooms, names of the wells, the proven name of the yellow crystal, anything about Hollow Grove and Lost Grove beyond the name.
@@ -73,7 +73,7 @@ Nine in the first version, two more in the DE: table in file 01.
 | **Map piece + Map Stone** | piece and standing stone | draw the area | one per area; number not found |
 | **Secrets** | covered side rooms | light or cells | 42 (N454, N701, P535). P595 says that three of them lie in the DE's new area, so that the first version can't be completed; N722 says the same of some energy cells. Against that, P213, P350 and P420 have completed the first version |
 
-**One hundred percent is a trap.** The percent on the map counts sub-areas, visited rooms and opened machines (N154) but not life, energy and ability cells (N658, N885). So people stand at 100 % and lack six secrets (N771) or at 41 of 42 (P535).
+**One hundred percent is a trap.** The percent on the map counts sub-areas, visited rooms and opened machines (N154) but not life, energy and ability cells (N658, N885). So people stand at 100 % and lack six secrets (N771) or at 41 of 42 (P535). In the first version the closed Ginso Tree doesn't count in the percent of the whole map, but the closed Forlorn Ruins do: N423 stays at 94 % there for ever.
 
 ## Enemies
 
@@ -106,7 +106,7 @@ Thorns in four colours (violet, brown, ice-blue, red), falling and turning block
 | Scene | Where | What happens |
 |---|---|---|
 | Prologue | start | partly to play (P111); many cry within the first ten minutes (P22, P62, P521); cutscenes can be left only through the pause menu (N256), others found no way to skip at all (N88, N640) |
-| Flight 1 "Great Water Escape" (N78) | Ginso Tree | up, with bash; about one to three minutes; finds beside the way that you get now or never |
+| Flight 1 "Great Water Escape" (N78) | Ginso Tree | up, with bash; about one to three minutes; finds beside the way, in the first version now or never, in the DE you can come back for them (N744, P350) |
 | Kuro at the top | after it | Ori breathes night air, Kuro strikes, Ori falls (pictures 037 to 039) |
 | Hiding | an ice lake (picture 046), in the wind part (P430); that there is more of it in the valley and before the nest is a guess | from cover to cover, so that Kuro can't find you |
 | Gumo among the frozen | Forlorn Ruins (picture 047) | the last of his people |
@@ -166,7 +166,9 @@ The other 24 are missing from the saved list, which shows only 26. Players tell 
 | name not told | all energy cells; P213 speaks of all cells | P359, P213 |
 | name not told | all three lines of perks full | P424. A page titled "Utility Master" exists on a site for achievements (title only); that it is one of these: guess |
 
-In the DE also **The Cycle** (Naru's story, P676), 50 kills with the thrown ball (N744) and the run on one life (P354). P398 stopped at 52 of 57. The tasks of the remaining 13 were not found.
+In the DE also **The Cycle** (comes after Naru's story, P676; what the name probably means stands in file 05, "The figures"), 50 kills with the thrown ball (N744) and the run on one life (P354). P398 stopped at 52 of 57. The tasks of the remaining 13 were not found.
+
+**Counters that don't count:** P814 needed three runs for the prize for all secrets, N773 found secrets that were not counted, P215 never got a prize whose name means about "soaring rage" (translated). Saving and loading again sometimes helps (P787).
 
 ## Easter eggs
 

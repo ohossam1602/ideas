@@ -75,7 +75,7 @@ Good: everything in one place at the bottom centre, near where the eye is; it gr
 
 | Kind | When | Problem |
 |---|---|---|
-| **Soul Link** | you, any time on safe ground, for energy | forgotten, or set at a bad place |
+| **Soul Link** | you, on safe ground, for energy, but not twice in quick succession (waiting time, N703; see 01) | forgotten, or set at a bad place |
 | **Spirit Well** | large save points, fill you up, free | few and far apart (N88) |
 | **By itself** | before great scenes and doors (P346, P86) | overwrites your own save in the same slot (N235, N613); after it no way back (N148) |
 | **Backup** | Up on the slot in the main menu | hardly known; gone after the end (N295) |
@@ -105,7 +105,7 @@ As listed by P86: size of the picture from 640x480 to 1920x1080, window or full 
 
 | Need | First version | DE |
 |---|---|---|
-| Difficulty levels | none | easy, normal, hard, one life; can be changed while playing (P788), also from the pause menu (P672). Told differences: how much thorns take away and how many mistakes a scene allows (P522, P242), save points in the flights and after finds (P398, N370); the table with deaths for each level stands in file 01. What the game itself writes beside the levels: not found |
+| Difficulty levels | none | easy, normal, hard, one life; can be changed while playing (P788), also from the pause menu (P672). Told differences: how much thorns take away and how many mistakes a scene allows (P522, P242), save points in the flights (on easy, P398; none on normal, P148) and after finds (N370); the table with deaths for each level stands in file 01. What the game itself writes beside the levels: not found |
 | Own keys | none | yes, perhaps only in a file (N749) |
 | Text size | not found | not found |
 | Colour help | not found; red thorns on red ground, green shots before green leaves | not found |
@@ -123,7 +123,7 @@ As listed by P86: size of the picture from 640x480 to 1920x1080, window or full 
 2. Stomp on "down": chains break (P393, N547, N764).
 3. Two ways to go up a wall, four ways to dash, each with its own key (N22, N64).
 4. Jump from the wall flips you backwards when you want over the edge (N19, N609, P848).
-5. Ability never explained again: the sideways Charge Jump is found out by accident or in a guide (N303, N609, N843, P795). With a pad it is worse: on the wall the move works in another way than the prompt on the screen shows (N898), nobody says that the trigger must be left alone there (N64), and for N843 the prompt came only after the move had been found without it.
+5. Ability never explained again: the sideways Charge Jump is found out by accident or in a guide (N303, N609, N843, P795). With a pad it is worse: the move works in another way than the prompt on the screen shows (N898, who names only the Charge Jump; that this means the wall is my reading), nobody says that the trigger must be left alone there (N64), and for N843 the prompt came only after the move had been found without it.
 6. In the gravity bubble "left" means clockwise (P938), and on the ceiling you must press the other way (N43).
 7. Short notices cover the way (N724) and come again at every find (P198).
 8. No quick map, no marks, no travel.

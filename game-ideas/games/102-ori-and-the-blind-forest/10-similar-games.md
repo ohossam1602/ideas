@@ -62,7 +62,7 @@
 
 **Better:** a map you may walk in many orders, tricks that let good players skip things (P157, N773); more life and fewer save points in place of small life and saves everywhere (P212 prefers this); more kinds of enemies and loot (P488, N110).
 **Worse:** old pictures; maps without help (N93).
-**Worth learning:** N773 finds only one place in Ori where a trick opens another way. Build in five of them on purpose: that is what fans speak about for years.
+**Worth learning:** N773 finds only one place in Ori where a trick opens another way as the makers meant it; runners who skip the chase after Gumo throw the story scenes into disorder. Build in five of them on purpose: that is what fans speak about for years.
 
 ### 9. Dust: An Elysian Tail and Guacamelee
 

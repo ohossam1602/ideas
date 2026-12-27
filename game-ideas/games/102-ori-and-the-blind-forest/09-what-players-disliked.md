@@ -37,7 +37,7 @@ So the newer anger is no longer about bugs but about a worse version still being
 
 **What exactly:** one to three minutes in one go; one mistake and all of it again. Water that speeds up when you are fast. And cells and points lie on the way, some against the direction of flight, that you get now or, in the first version, never.
 **How often:** 190 of 999 (+28 good ones). By far the most named scene is the Ginso Tree; N3, N7, N28, N151 stopped there or nearly. The finds on the way are named by nine reviews (N235, N719, N722, N764, N765, N968, P65, P300, P430; found by searching, not a full count).
-**Why:** everywhere else you may save at every step, here suddenly never; you see each new trap only by dying. The finds make it worse: whoever wants the whole list must take the harder way, in the one scene without a save (N722 died more than 100 times only for that).
+**Why:** everywhere else you may save nearly as often as you like, here suddenly never; you see each new trap only by dying. The finds make it worse: whoever wants the whole list must take the harder way, in the one scene without a save (N722 died more than 100 times only for that).
 **Quote:** "No checkpoints, you die (which you will) you start completely over and have to do the entire run again." (N7) "the better you are; the faster the water rises" (N70)
 **For a new game:** two or three hidden save points in each escape; a danger with honest speed; the third failure at one place makes the danger a little slower. No lasting find on a way that you run only once, or the way stays open afterwards.
 
@@ -91,7 +91,7 @@ So the newer anger is no longer about bugs but about a worse version still being
 
 ### 10. Saving by hand, with energy you don't have
 
-**What exactly:** you forget it and lose twenty minutes; you save with one life left before thorns; you have no energy; your slot is overwritten by the automatic save.
+**What exactly:** you forget it and lose twenty minutes; you save with one life left before thorns; you have no energy, or the waiting time after the last save is not over yet (N703); your slot is overwritten by the automatic save.
 **How often:** 98 of 999 (+22 good ones).
 **Why:** an old habit (the game saves for me) is broken without a reminder that fits; and safety costs most when you are weakest.
 **Quote:** "Ori features the most atrocious checkpoint system I've ever seen." (N356)
@@ -139,7 +139,7 @@ So the newer anger is no longer about bugs but about a worse version still being
 
 ### 16. Too little guidance
 
-**What exactly:** a word and a circle on the map, new moves without a clear explanation (gravity ball; the sideways Charge Jump, which with a pad works differently than the prompt shows, N898, N64), ways that look like background, a fork that shuts the other side.
+**What exactly:** a word and a circle on the map, new moves without a clear explanation (gravity ball; the Charge Jump, which with a pad works differently than the prompt shows, N898, and which nobody explains for the wall, N64), ways that look like background, a fork that shuts the other side.
 **How often:** 42 of 999, 37 of them Chinese (weak translation: P309, N100) (+11 good ones).
 **Why:** the game trusts pictures more than words, and pictures here are too full.
 **Quote:** "Ori lacks that guidance almost entirely, and I had to resort to looking up guides many times." (N295)

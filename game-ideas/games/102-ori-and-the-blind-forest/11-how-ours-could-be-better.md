@@ -58,7 +58,7 @@ If an area falls in, a side entrance opens afterwards. Before the last way there
 All keys and buttons can be changed; everything held can also be switched; Shift, Ctrl and Alt are not used as they come. Three ready layouts, one of them for the left hand alone. (answers 09-7, 09-15)
 
 ### 9. Help as single switches
-Not only easy, normal, hard, but five switches: slower danger, more life, wider reach for the throw, safe thorns (they push back and don't hurt), skip this scene after ten tries. They can be changed at any time and no achievement is lost. Beside each switch stands one plain sentence with a number, for example that thorns take one cell in place of two. The second version of Ori had four levels without such words, and its players still argue about what they change (file 01, "The four levels"). (answers 09-8, 09-1)
+Not only easy, normal, hard, but five switches: slower danger, more life, wider reach for the throw, safe thorns (they push back and don't hurt), skip this scene after ten tries. They can be changed at any time and no achievement is lost. Beside each switch stands one plain sentence with a number, for example that thorns take one cell in place of two. Players of Ori's second version disagree about what its four levels change; whether the game explained them was not found (file 01, "The four levels"). (answers 09-8, 09-1)
 
 ### 10. One version for all
 What mends or eases is free, for ever, for everyone, in all countries and languages. New places may cost money later, never repairs. (answers 09-9, 09-17)

@@ -19,7 +19,7 @@ All 1,997 reviews were read uncut. 648 of the 999 bad and 510 of the 998 good on
 
 ## Seen only as search result, page not opened
 
-Eleven searches were made. They show only titles and addresses. Only what stands in a title or address counts as found and is marked "(title only)" in the manual.
+Eleven searches were made for the first writing and four for the repair on the same day. They show only titles and addresses. Only what stands in a title or address counts as found and is marked "(title only)" in the manual.
 
 | Page | What its title or address says |
 |---|---|
@@ -41,6 +41,9 @@ Eleven searches were made. They show only titles and addresses. Only what stands
 | TheGamer | the makers of the second part built a remote team |
 | Speed Demos Archive, "Skills and Abilities"; GameRevolution, ability guide; Gamersky, guide of March 2015 | lists of abilities exist |
 | Fandom wiki, picture files | enemies called "Purple Vine Snapper" and "Mortar Worm" |
+| gamerwalkthroughs.com, guide in single pages: /hollow-grove/, /thornfelt-swamp/, /valley-of-the-wind/, /misty-woods/, /moon-grotto/, /sunken-glades/, /black-root-burrows/, /lost-grove/ | English names of these places. For the Valley of the Wind and Lost Grove the name stands only in the address |
+| Fandom wiki, discussion page "Lost Grove" | the same name for a place of the game |
+| trueachievements.com | pages titled "Utility Master" and "Phenom"; that they belong to this game is not said in the title |
 | Wikipedia, MobyGames (72146), OpenCritic (829), Metacritic, ESRB, Hardcore Gaming 101 | pages exist |
 
 ## Not opened, because the computer refuses all outside sites
@@ -54,10 +57,13 @@ Wikipedia, the Ori wiki on Fandom, PCGamingWiki, Metacritic, OpenCritic, all pre
 | Age rating | reviews (words for rating and age in seven languages), searches | ESRB, PEGI, Wikipedia |
 | Team size, budget | reviews, searches | postmortem at Game Developer, Edge |
 | Single press reviews and their reasons | searches | Metacritic, OpenCritic |
-| Names of 24 of the 50 achievements (some told by players, see 02) and the 7 of the DE | achievement file, reviews | Steam community, guides |
-| Name and look of the second new place of the DE | reviews in seven languages; many players know only one new area | wiki, shop page of the DE |
-| English names of the thorn swamp and the yellow crystal | reviews | wiki |
-| Names, prices and number of the single perks; light needed per point | reviews, pictures | wiki, guides |
+| Tasks of 13 and names of 17 of the 50 achievements (the rest of the hidden half is told by players, see 02); four of the 7 of the DE | achievement file, reviews | Steam community, guides |
+| Look, goal and rules of the second new place of the DE (its name is probably Lost Grove) | reviews in seven languages; many players know only one new area | wiki, shop page of the DE |
+| Anything about Hollow Grove beyond the name | reviews (the name in English, Chinese, German, Russian, Spanish, Japanese) | wiki, guide |
+| What the levels of the DE change in numbers, and the game's own words for them | reviews in twelve languages | wiki, PCGamingWiki |
+| What happens when Kuro sees Ori | reviews in eight languages | guide, video |
+| Proven name of the yellow crystal | reviews; one search with the name known from general knowledge brought no title that shows it | wiki |
+| Names, prices and full number of the single perks (some eighteen effects are told by players, see 03); light needed per point | reviews in ten languages, pictures | wiki, guides |
 | Number of keystones, Map Stones, Ability Cells, containers, wells | reviews | wiki, guides |
 | Names and life points of enemies | reviews, searches | wiki |
 | Pictures of world map, perks, options, English menus, DE | 89 candidates | PCGamingWiki, wiki |
@@ -70,9 +76,13 @@ Wikipedia, the Ori wiki on Fandom, PCGamingWiki, Metacritic, OpenCritic, all pre
 | Subject | Versions | In this manual |
 |---|---|---|
 | Save points in the flights of the DE | yes (N724, P420), on easy (P398, N370), none (N843) | yes on easy, on the other levels not agreed |
+| What the DE levels change | only save points after a find (N370); damage and room for mistakes (P522, P242); hardly felt (P35); easy mode made the game possible (P420) | all, table in 01 |
+| Which DE level the first version equals | normal (P350, P779 as a guess); hard (N269, N543, N722) | both, not decided |
+| Can the first version be completed? | no, three secrets and some energy cells only in the DE (P595, N722); yes, done (P213, P350, P420) | both; three players who did it weigh more (own judgement) |
+| Colour of the third line of perks | blue (N152, N449, P161, P378), green (P550) | blue |
 | Number of flights | three (most), four (N295, P140, P730) | four, with the reason |
 | Closed areas | Ginso, Forlorn, Horu (N613, P350); with Misty Woods (P511, P535); with Sorrow Pass (N547) | all named |
-| New places in the DE | one (N744, P672, P779), two (shop text in P572, P161) | two by the shop, one described |
+| New places in the DE | one (N744, P672, P779), two (shop text in P572, N454, N689, P161, P522) | two by the shop, one described |
 | Enough ability points? | half unused (P309) to too few (P677, N43) | both, table in 03 |
 | Backups for each slot | five (patch 1), ten (P511) | both |
 | Vibration | fine (N100, P433), none (N773) | both |

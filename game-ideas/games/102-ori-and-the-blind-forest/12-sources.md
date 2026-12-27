@@ -61,6 +61,8 @@ Wikipedia, the Ori wiki on Fandom, PCGamingWiki, Metacritic, OpenCritic, all pre
 | Look, goal and rules of the second new place of the DE (its name is probably Lost Grove) | reviews in seven languages; many players know only one new area | wiki, shop page of the DE |
 | Anything about Hollow Grove beyond the name | reviews (the name in English, Chinese, German, Russian, Spanish, Japanese) | wiki, guide |
 | What the levels of the DE change in numbers, and the game's own words for them | reviews in twelve languages | wiki, PCGamingWiki |
+| How long the wait between two Soul Links lasts | reviews in ten languages (only N703 names the wait at all) | wiki, guide |
+| Whether the flights of the DE save on the way on hard and on one life | reviews (N370 speaks of hard, my reading; nothing on one life) | wiki, guide, video |
 | What happens when Kuro sees Ori | reviews in eight languages | guide, video |
 | Proven name of the yellow crystal | reviews; one search with the name known from general knowledge brought no title that shows it | wiki |
 | Names, prices and full number of the single perks (some eighteen effects are told by players, see 03); light needed per point | reviews in ten languages, pictures | wiki, guides |
@@ -75,7 +77,7 @@ Wikipedia, the Ori wiki on Fandom, PCGamingWiki, Metacritic, OpenCritic, all pre
 
 | Subject | Versions | In this manual |
 |---|---|---|
-| Save points in the flights of the DE | yes (N724, P420), on easy (P398, N370), none (N843) | yes on easy, on the other levels not agreed |
+| Save points in the flights of the DE | yes on easy (P398, N370); yes, level not named (N724; P420 came for the easy one); none on normal (P148, and P398 before the change to easy); none, level not named (N843) | yes on easy, none on normal; hard probably none (N370, my reading); one life not told |
 | What the DE levels change | only save points after a find (N370); damage and room for mistakes (P522, P242); hardly felt (P35); easy mode made the game possible (P420) | all, table in 01 |
 | Which DE level the first version equals | normal (P350, P779 as a guess); hard (N269, N543, N722) | both, not decided |
 | Can the first version be completed? | no, three secrets and some energy cells only in the DE (P595, N722); yes, done (P213, P350, P420) | both; three players who did it weigh more (own judgement) |
