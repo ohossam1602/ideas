@@ -18,6 +18,7 @@ A full list of tracks could not be read.
 | Where | Sound | Source |
 |---|---|---|
 | Main menu and first rooms | calm jazz piano, like a lounge or a hotel lift | P27, P389, P985 |
+| Optical (chapter 2) | not described; one player says that the tune of "the second level" makes you want to learn it on the piano (translated) | P229 |
 | Small radios in some rooms | the station can be changed: the player picks the tune | N845, P70 |
 | Blackout | driving, dark electronic track; or silence, wind and noises far away | P829, N62, P389 |
 | Labyrinth and Whitespace | "Darklight Escape", "Indefinity" (P827). Intense, one feels one has to hurry (P565) | P827, P565 |

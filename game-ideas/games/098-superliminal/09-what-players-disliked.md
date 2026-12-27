@@ -1,6 +1,6 @@
 # Superliminal: what players disliked
 
-**Basis.** All 1,016 negative reviews with text from the sample were read (the game has 1,900 negative ones in all), and 999 positive ones, which often name faults too. Numbers are tallies made while reading, rounded, and therefore estimates; one review can count in several points. Press reviews could not be opened: players only. Most important first.
+**Basis.** All 1,016 negative reviews with text from the sample were read (the game has 1,900 negative ones in all), and 999 positive ones, which often name faults too. Numbers are tallies made while reading, rounded, and therefore estimates; one review can count in several points. Press reviews could not be opened: players only. The big figures were tested later with 200 negative reviews drawn by chance (74 name point 1, 70 point 2, 64 point 6, 47 point 4, 44 point 5, 40 to 42 point 3); points 2, 3 and 6 were corrected after that. Most important first, in our own judgement for a new game; by mere count point 6 would stand third, and points 3, 4 and 5 lie close together.
 
 ### 1. The great idea is used only for easy puzzles
 
@@ -13,7 +13,7 @@
 ### 2. Too short for the price
 
 - **What exactly:** 1.5 to 3 hours for 20 dollars.
-- **How often:** about 310 of 1,016 negative, about 215 of 999 positive (estimate).
+- **How often:** about 330 of 1,016 negative, about 215 of 999 positive (estimate).
 - **Why:** people count hours, and it asks for more than *Portal* or *The Stanley Parable* did (P96).
 - "Great concept. Ridiculously short." (N186) A typical piece of advice, in both camps: buy it on sale.
 - **For a new game:** a fair price (about 10 dollars is named again and again) or 6 to 8 hours without filler.
@@ -21,7 +21,7 @@
 ### 3. The second half is only walking
 
 - **What exactly:** from chapter 7 on corridors, falls, lights and speeches; the last 30 to 60 minutes hardly hold a puzzle.
-- **How often:** about 300 of 1,016 negative (estimate).
+- **How often:** about 230 of 1,016 negative (estimate; between 200 and 250: a word for walking stands in 228 of them, and most of those read mean it; about 40 of 200 drawn by chance say it).
 - **Why:** those who bought a puzzle game feel tricked; "walking simulator" is the most used pair of words.
 - "85% of gameplay is literally pressing the W and 15% is thinking lightly." (N612) "a pretentious walking simulator" is how the very first negative review ends its headline (N1).
 - **For a new game:** the show may grow, but one small act per minute must stay in the player's hand.
@@ -45,7 +45,7 @@
 ### 6. The story is thin and then preaches
 
 - **What exactly:** little happens, little is answered; at the end a long speech about failing and perspective.
-- **How often:** about 200 of 1,016 negative (estimate).
+- **How often:** about 325 of 1,016 negative (estimate; 64 of 200 drawn by chance call the story thin, the narrator weak or the end preaching).
 - **Why:** the rooms have already said it, and the hints from the start (room 208, "help") lead nowhere (N27).
 - "man i wanted to do block puzzles. leave me alone." (N101) "But the fact is, we WEREN'T off the intended path." (N538)
 - **For a new game:** one mystery that the player solves with the rule itself; no speech over one minute.
@@ -68,7 +68,7 @@
 
 ### 9. Collecting is work without joy
 
-- **What exactly:** 85 extinguishers, more alarms, few signs, no counter, no reward; one missing piece spoils the evening. A button without a question deletes everything.
+- **What exactly:** 85 extinguishers, many alarms, few signs, no counter, no reward; one missing piece spoils the evening. A button without a question deletes everything.
 - **How often:** about 15 of 1,016 negative (estimate), plus several positive ones (P752, P841, P388, P670).
 - **Why:** the finds are neither useful nor hinted at. A player saw "84 of 85" and nothing more (P896).
 - "Easter-egg hunts will very quickly cease to be fun once a reward is linked to them." (N586)

@@ -114,7 +114,7 @@ What is known: the original came to iPhone and Android in July 2024 (titles only
 ## Fresh ideas
 
 ### 1. The shadow is the thing
-A lamp and a wall: what the shadow shows becomes solid. A fork throws the shadow of a bridge; the lamp is carried and the bridge grows. Easy to build with plain walls, no sickness, works with one finger.
+A lamp and a wall: what the shadow shows becomes solid. A fork throws the shadow of a bridge; the lamp is carried and the bridge grows. Easy to build with plain walls, no sickness, works with one finger. The difference: *Superliminal* also has shadows one can walk into (N925; `01`, trick 15), but they are fixed parts of the room; here the player makes the shadow with lamp and object, and it bears weight.
 
 ### 2. The collector of distances
 You can pack a *distance* into a box: ten steps from the corridor are missing then, and you unpack them where a gap is too narrow. Not size but the space between things is the toy.

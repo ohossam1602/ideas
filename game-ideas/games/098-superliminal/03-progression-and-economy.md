@@ -23,7 +23,7 @@ There is **no growth of power**. A player who has learned the rule in room one c
 | Loss of control | 7 | short, but where most people get lost | riddles about behaviour, not about objects |
 | Show and message | 8, 9 | the last two take about 5:30 each in a fast run (P95) | almost only walking |
 
-How players feel this curve: the first hour is "great" even in angry reviews (N1), and the second half is the most common reason for a thumb down: about 300 of 1,016 negative reviews say that it turns into a walk (estimate). So the curve of *surprise* rises until about chapter 6, while the curve of *things to do* falls from chapter 7 on.
+How players feel this curve: the first hour is "great" even in angry reviews (N1), and the second half is one of the five most common reasons for a thumb down: about 230 of 1,016 negative reviews say that it turns into a walk (estimate). Only too easy puzzles (about 385), shortness or price (about 330) and the thin or preaching story (about 325) are named clearly more often; the repetition about as often (about 250; see `09`). So the curve of *surprise* rises until about chapter 6, while the curve of *things to do* falls from chapter 7 on.
 
 ## Rewards, in the order you meet them
 
@@ -36,7 +36,8 @@ How players feel this curve: the first hour is "great" even in angry reviews (N1
 | End of chapter | Lift, joke bar, next chapter open in the list | works |
 | Chapter 4, for the curious | Secret ending | loved by some, taken for the real end by others |
 | First ending | Challenge mode and commentary open | good: two reasons for a second run |
-| All hidden things | Trophy in the menu room, chess with the doctor's view (P896) | a warm present for very few: 2.7% have the trophy |
+| All chess pieces | A game of chess in the doctor's place, in a room built for it (P64, P276, P896, P829) | a warm present for very few |
+| After collecting (which finds are needed: not certain, see `02`) | A walk through the menu room and a trophy (P896) | 2.7% have the trophy |
 
 ## Numbers on how far people come
 
@@ -56,13 +57,13 @@ One reads: the extras are made for one owner in thirty.
 | Story once | 1.5 to 5, mostly 2 to 3 | about 7 to 10 dollars |
 | Story and all finds | 10 to 25 and more (P93, P609, P64, P625, P475) | 0.80 to 2 dollars |
 
-The price is the second most frequent complaint (about 310 of 1,016 negative, about 215 of 999 positive reviews name shortness or price; estimate). The advice "wait for a sale" stands in both camps. Known sales: 20% at the start, 30% in April 2021, 50% from November 2021 on, 60% on the day of reading (19.99 to 7.99).
+The price is, with the short length, the second most frequent complaint (about 330 of 1,016 negative, about 215 of 999 positive reviews name shortness or price; estimate). The advice "wait for a sale" stands in both camps. Known sales: 20% at the start, 30% in April 2021, 50% from November 2021 on, 66% in September 2024 (P615, Taiwan), 60% on the day of reading (19.99 to 7.99).
 
 ## The race mode's coins
 
 - *Dreamcoins* are earned by playing battle royale. Since 17 December 2021 the amount follows the highest number of players that were in the room at one time; who joins a running game gets a bonus (news 2021-12-17).
 - They buy clothes for the chess piece: mustache, hats, winter things, a knight figure as the expensive goal.
-- Nothing speaks of selling coins for real money, and no player mentions it. Prices of the clothes: not found.
+- Nothing speaks of selling coins for real money, and no player mentions it. Prices of the clothes: not found (searched: "Dreamcoins", "cosmetic", "skin" and the same words in Russian and Chinese, in the news and reviews; no review names them).
 - The weak point: with empty lobbies (N501, N761) the coins reward a mode that cannot be played. One achievement needs a room of another person (N877).
 
 **Not for ours:** nothing here is paid by chance. A coin system for clothes is clean as long as things have a fixed price and can be earned by all; keep it that way.

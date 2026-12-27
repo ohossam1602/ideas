@@ -20,7 +20,7 @@ Written on 2026-12-27. **No website could be opened from the computer on which t
 - Languages: negative 653 English, 129 simplified Chinese, 67 Russian, 34 French, 29 Korean, 25 Japanese, 14 German, 13 traditional Chinese and others; positive 375 English, 268 simplified Chinese, 112 Russian, 56 Spanish, 30 Brazilian Portuguese, 27 Japanese, 25 Turkish, 22 traditional Chinese and others.
 - 70 negative and 7 positive writers had given the game back.
 - N and P numbers stand for the reviews; names were never saved and are not used.
-- The figures "about 300 of 1,016" are tallies made while reading, portion by portion (kept in `_work/notes.md`), rounded, and marked as estimates. In `10` the figures are plain counts of names.
+- Figures such as *about 230 of 1,016* are tallies made while reading, portion by portion, rounded, and marked as estimates. During the first repair they were tested with 200 negative and 100 positive reviews drawn by chance and read for this; five were corrected (all this is kept in `_work/notes.md`). In `10` the figures are plain counts of names.
 - The makers answered none of the reviews in the sample.
 - Single voices are marked as such, for example the scrawled word on the walls (N853) and the name of the voice actor (P866).
 
@@ -31,9 +31,12 @@ Written on 2026-12-27. **No website could be opened from the computer on which t
 | The rule and its fine points | P160, P699, P93, P27, P324, N25, N781, N1001 |
 | Chapters and rooms | P68, P23, P34, P110, P127, P632, N925, N853, N850, P896 |
 | Chapter 4 and the secret ending | N386, N578, P818, P615, P139, P436, N72 |
-| Corridor of chapter 7 | N703, N625, N1011, N933 |
+| Corridor of chapter 7 | N703, N625, N1011, N86, P632, P161 |
+| Room not named, with an achievement taken out | N933 |
+| Places without a known chapter | P39, P127, P107, N433, N915 |
 | The last speech and other lines | P532 and P669 (English), P336 (chapter 8, Chinese), P282, P557, N959, P249, P99 |
-| Hidden things | P896, P226, P310, P64, P475, P625, P752, N925, P249 |
+| The moon | P23, P68, N625, N648, P592, P818 |
+| Hidden things | P896, P276, P226, P310, P64, P475, P625, P752, N925, P249 |
 | Co-op and battle royale | N202, N223, N308, N309, N545, P160, P233, P390, N877 |
 | Workshop | N952, N98, P124, P596, P881, P896 |
 | Technology and comfort | P31, P126, P44, P76, N414, N456, N326, N271, P563 |
@@ -41,12 +44,15 @@ Written on 2026-12-27. **No website could be opened from the computer on which t
 
 ## Seen only as search results, page not opened
 
-Twelve searches on 2026-12-27. Nothing was taken from them but the words of the title and the address.
+Twelve searches for the manual and four for the first repair, all on 2026-12-27. Nothing was taken from them but the words of the title and the address. No title tells how the moon opens the way, in which chapter the staircase breaks the floor, or what the trophy asks for.
 
 | Title or address | Address | What the title says |
 |---|---|---|
 | Wiki page on differences between versions | https://tcrf.net/Superliminal/Version_Differences/Environmental_Differences/Retrospect | the ninth chapter is called Retrospect |
 | Same wiki, "Platform Differences" | https://tcrf.net/Superliminal/Version_Differences/Platform_Differences | versions differ by platform |
+| Same wiki, pages "Cubism" and "Collectables" | https://tcrf.net/Superliminal/Version_Differences/Environmental_Differences/Cubism and https://tcrf.net/Superliminal/Version_Differences/Collectables | Cubism is the name of a chapter; hidden things differ by version |
+| "how to complete level 2 optical", "how to complete level 7 labyrinth" | https://diamondlobby.com/superliminal/how-to-complete-level-2-optical/ and https://diamondlobby.com/superliminal/how-to-complete-level-7-labyrinth/ | numbers of these two chapters |
+| Guides to the hidden things | https://gamepretty.com/superliminal-full-walkthrough-all-collectibles-guide/ and https://knoef.info/trophy-guides/ps4-guides/superliminal-trophy-guide/ (PlayStation 4) | exist |
 | "Level 1 - Induction" | https://www.trueachievements.com/game/Superliminal/walkthrough/3 | chapter 1 is Induction |
 | Walkthroughs of level 7 and 8 | https://intoindiegames.com/walkthroughs/superliminal-walkthrough-level-7/ and https://intoindiegames.com/walkthroughs/superliminal-walkthrough-level-8/ | exist |
 | "feeling-blue-achievement" | https://www.trueachievements.com/a302235/feeling-blue-achievement | name of an achievement (that it belongs to the blueprints is a guess) |
@@ -82,7 +88,8 @@ All websites, among them Steam itself, PCGamingWiki, the wikis, the press, YouTu
 - Sales figures, exact team size, making time, age rating for PC and consoles
 - Names of 3 of the 6 hidden achievements, and the certain use of the other 3
 - Total number of alarms, blueprints, chess pieces, constellations and eggs, and most of their places
-- The chapter of the moon hall and of some single rooms (marked where they stand)
+- The chapter of the moon hall, how the moon opens the way out, the chapter of the staircase that breaks the floor and of some single rooms (marked where they stand; list in `02`)
+- The exact condition for the menu room and its trophy
 - Pictures of menus, options, editor, battle royale rooms and challenge display
 - The jump key, button layouts of the controllers
 - What the console and phone versions contain

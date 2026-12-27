@@ -32,6 +32,7 @@ What follows from this:
 | No distance key | The mouse wheel does not change the distance; one player asks for exactly that | N781 |
 | No placing behind | An object can't be put behind another object | N439 |
 | Contact | Two objects that touch may push each other away; stacking is hard | N1001 |
+| **One object, one trick** | What can be copied or pulled can't be resized by carrying: "only one mechanic applies per actionable item". Where copying is the trick, a click on an object always makes a copy: "In some areas, all objects are duplicated when selected." This is one reason why the tricks are hardly ever combined (see 09-1) | N130; P99 |
 | Sizes jump | Some players find that a thing jumps from "somewhat large" to huge with nothing in between | N976 |
 | Doors that filter | Some passages let you through but not the object. A maker says in the commentary that otherwise one box would solve the whole game; for the player it means "leave everything here" | P22, P93, P360, N511 |
 | Too big for the door | A thing can only pass a door if it is small enough, the same goes for you | P139, P699 |
@@ -47,7 +48,7 @@ What follows from this:
 ### Saving, failing, starting again
 
 - **You cannot die and nothing hurts you** (P615, N514, P199). A fall either leads further or puts you back.
-- The game saves alone at checkpoints and when you quit (P143, P20). There are no save slots to choose (P143).
+- The game saves alone at checkpoints and when you quit (P143, P20). There are no save slots to choose (P143). The saves go into the Steam Cloud (Steam; P143).
 - The pause menu has **Reset To Checkpoint**; since 23 November 2020 it shows how long ago the last checkpoint was (news).
 - Finished chapters can be started again from a list; single rooms can't (P896). You can't walk back to earlier rooms inside a chapter (P297). The list also shows which hidden things you still miss (N133).
 - A mistake that locks a room (object lost, falling out of the map) is mended with the reset; in co-op it does not always restore everything, for example an alarm stays off (N308, N309).
@@ -67,9 +68,9 @@ The game is a string of rules that each live for a few rooms. "Each mechanic is 
 | 1 | **Growing and shrinking** | See above | from chapter 1, comes back everywhere |
 | 2 | **Ramp** | A wedge of cheese or a leaning sign becomes a slope | 1, 2 |
 | 3 | **Reaching through** | In a closed room you look through a gap in the wall and take things from outside; then you climb out | end of 1 (P34) |
-| 4 | **Painted pieces that line up** | Marks on walls, floor and furniture are nonsense until you stand on one spot; there they become a cube, a chess piece or a door and turn real. The game helps: near the right spot it moves the view into place by itself | 2 (P68; pictures `012`, `013`) |
+| 4 | **Painted pieces that line up** | Marks on walls, floor and furniture are nonsense until you stand on one spot; there they become a cube or a door (perhaps also a chess piece, picture `041`, guess) and turn real. The game helps: near the right spot it moves the view into place by itself | 2 for the cube on the trolley (by its pink hotel; pictures `012`, `013`); door of sticks and paint: chapter not named (P68) |
 | 5 | **Real thing turns into paint** | The other way round: a thing you put down is smeared flat over wall and floor | chapter not named (P139, N134) |
-| 6 | **The tool that breaks the floor** | A staircase is made large as learned before; it falls, breaks the floor, and you fall with it | 3 (N925, P127; chapter from the patch notes) |
+| 6 | **The tool that breaks the floor** | A staircase is made large as learned before; it falls, breaks the floor, and you fall with it | chapter not named (N925; a spiral staircase, P127). Two guesses: 3, the only chapter whose patch notes name a stairway, or 7, the only one whose patch notes name a breaking floor (news 2020-11-12, 2020-11-23) |
 | 7 | **Going into the dark** | The only exit is the corner you cannot see; a plank over a pit shows only as a black shape; a glowing exit sign is your lamp | 4 (P23, N115, N205) |
 | 8 | **Copying** | Each click leaves a copy of the thing at a fixed place in your view. Doors, apples and clocks pile up to stairs. The right mouse button removes all copies | 5 (P615) |
 | 9 | **Pulling a room apart** | Single wall parts such as an air vent can be drawn out like a drawer and walked on; used in one room only | "early on", chapter not named (N850, N853) |
@@ -101,6 +102,7 @@ Put together from pictures and reviews; the exact order of single rooms can diff
 - **Almost no text.** Key hints stand on things of the world: a cardboard box says how to turn, another hint says that the right mouse button removes copies (P615). Many players love that; others call new tricks unexplained (N853, P699, P615).
 - **One thing in the room.** Early rooms hold a single object and a single plate, so trying is enough.
 - **Expectation as teacher.** The game first makes you sure of a rule and then breaks it: after several real blocks and pieces comes a painted one (P68).
+- **A trap taken away.** In one room (not named) an achievement confused people even more, so the makers "disabled an achievement here until the second playthrough"; the player who tells this read it on the web after finishing (N933). Lesson: no joke achievement in a room whose rule is new.
 - **Radio lines as hints.** One player notes that a sentence on the radio tells you how to pass the chessboard room in chapter 8 (P810). In the last real puzzle a voice gives the solution after some minutes (N1).
 - **Sound and colour as hints.** Right and wrong sound different, and colour leads the eye (P360).
 - **Automatic help with lining up** (P68).
@@ -110,7 +112,8 @@ Put together from pictures and reviews; the exact order of single rooms can diff
 | Place | Why people get stuck | Reviews |
 |---|---|---|
 | Apple against the fan (5) | The fan blows the apple away. The solution uses the exact place in the view where a new copy appears, and the game never says a word about that; it only tells how to remove copies | P615, P592, P569, P730, N1011, N853, P475 |
-| Look-the-other-way corridor (7) | The hint "Perception is not reality" stands there once; those who miss it walk in circles for a long time. One player lost "AN HOUR" in a room that is probably this one (N933). The makers changed it on 23 November 2020: "Labyrinth - Dead-end Hallway puzzle tweak" (news 2020-11-23) | N933, N1011, N625, P632, P809, P356 |
+| Look-the-other-way corridor (7) | The hint "Perception is not reality" stands there once; those who miss it walk in circles for a long time. The makers changed it on 23 November 2020: "Labyrinth - Dead-end Hallway puzzle tweak" (news 2020-11-23) | N1011, N625, P632, P161, P809, P356 |
+| A room not named | One player needed "AN HOUR", because "i was imagining an entire puzzle that didn't even exist", and read later that the room had once been even more confusing (see "How it teaches", last point but three) | N933 |
 | The moon | Visible all over the hall, but it can only be grabbed from the right place; nothing says that it is a thing | N625, N648, P592 |
 | Lift maze (7) | Only the lit arrow counts; no earlier, easier version | N860, N897, P632 |
 | Inflatable castle in the pool (6) | One knows what to do, but the size has to be hit exactly, and jumping up fails | N781, N143, N583, N925, N446 |
@@ -141,10 +144,10 @@ The game counts the time itself. An hour is easy to reach, half an hour is tight
 
 ## Playing together
 
-**Co-op (since 17 December 2021, up to 4):** the whole story game. Friends can pick each other up, shrink, throw and copy each other (P390, P266). That is great fun and breaks most puzzles: "you can solve basically every puzzle in two steps grabbing each other" (N204). Rules one should know before buying: chapters must have been finished alone before they can be played together, progress and achievements are not kept, and after the last opened chapter you land at its start again (N202, N223). The update of 20 February 2023 mended the case where the host has no opened levels; whether the rule itself fell is not proven.
+**Co-op (since 17 December 2021, up to 4):** the whole story game. Friends can pick each other up, shrink, throw and copy each other (P390, P266). That is great fun and breaks most puzzles: "you can solve basically every puzzle in two steps grabbing each other" (N204). Rules one should know before buying: chapters must have been finished alone before they can be played together, progress and achievements are not kept, and after the last opened chapter you land at its start again (N202, N223). The update of 20 February 2023 mended the case where the host has no opened levels; whether the rule itself fell is not proven (no review after that day says it). That progress is thrown away was still told in December 2026 (N1012).
 
 **Battle royale "Group Therapy" (since 5 November 2021, up to 12):** a race through a random row of rooms to the exit sign, three rounds make a session. Everyone is a chess piece (picture `061`). Objects and other players can be grabbed; power-ups disturb the others (details in `02`). From 2022 on most write that nobody is there (N501, N761, P568, P290); a player in 2026 still found half an hour to an hour of fun before the rooms repeat (P896).
 
 ## Is there a second way through the story?
 
-One branch: at the end of chapter 4 the light comes back and a pawn peeps round the corner. If you follow it instead of walking on, you get a short secret ending with credits full of dogs (N386, P818, P720; picture `029`). It opens nothing and does not count as finishing the game (N578, P475). Several people took it for the real end: "I was ready to request a refund until I looked it up and discovered that no, it wasn't the "real" ending." (N967) Pressing Continue goes on with chapter 5 (N386, P897).
+One branch: at the end of chapter 4 the light comes back and a pawn peeps round the corner. If you follow it instead of walking on, you get a short secret ending with credits full of dogs (N386, P818, P720; picture `029`). The way there: switch on the generator and run straight back after the pawn (P424); one player got the same credits by going back against the way on purpose and jumping down into the abyss (P615). It opens nothing and does not count as finishing the game (N578, P475). Several people took it for the real end: "I was ready to request a refund until I looked it up and discovered that no, it wasn't the "real" ending." (N967) Pressing Continue goes on with chapter 5 (N386, P897).

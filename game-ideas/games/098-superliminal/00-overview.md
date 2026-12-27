@@ -8,24 +8,24 @@ All Steam figures were read on 2026-12-25. "N12" and "P34" are the numbers of th
 |---|---|---|
 | Title | Superliminal. It grew out of a tech demo called *Museum of Simulation Technology* | Steam; N136, N853 |
 | Developer and publisher | Pillow Castle (both) | Steam, 2026-12-25 |
-| Team size | "a very small team" in the makers' own words; one player writes that six students of the entertainment technology centre of Carnegie Mellon University began it. No exact number found | news 2020-12-11; P151, P609 |
+| Team size | "a very small team" in the makers' own words; one player writes that six students of the entertainment technology centre of Carnegie Mellon University began it. No exact number found; whoever plays with the commentary is surprised how many people worked on so short a game (P829) | news 2020-12-11; P151, P609, P829 |
 | People named | Logan (level designer), Ethan Lee (Mac and Linux version), Matt Christensen (music), 2 Mello (remixes), Max Howarth (voice, named by one player). Titles of articles also name Albert Shih (the demo) and Logan Fieth | news 2020-10-05, 2020-11-05, 2020-12-04; P866; titles only |
-| Engine | Unity (according to two players, not confirmed by the makers) | P76, P347 |
+| Engine | Unity (according to five players, not confirmed by the makers) | P76, P347, P739, P829, N293 |
 | First release | 2019, for one year only in the Epic Games Store | N235, N89, N984 |
 | Consoles | PlayStation 4, Xbox One and Switch, July 2020; also in Xbox Game Pass for some time | news 2020-10-05; one title names "July 7"; N156, P275, P681, P719 |
 | Steam release | 5 November 2020 | Steam, 2026-12-25 |
 | Phones | A version for iPhone and Android came out in July 2024; it could not be examined | titles only, see `11` and `12` |
-| Computer systems | Windows, macOS, Linux; "runs great" on the Steam Deck, say the makers | Steam; news 2022-02-21 |
-| Price | 19.99 US dollars; 7.99 on the day of reading. Launch week 15.99, later sales of 30% and 50% | Steam; news 2020-10-05, 2021-04-23, 2021-11-05 |
+| Computer systems | Windows, macOS, Linux; the Steam Deck "runs Superliminal great", say the makers. Asked for at least: Windows 7 (64 bit), 2.0 GHz, 4 GB of memory, GeForce GTX 750 with 3 GB, 12 GB of disk; recommended: Windows 10, 2.4 GHz, 8 GB, GeForce GTX 1070 with 4 GB | Steam; news 2022-02-21 |
+| Price | 19.99 US dollars; 7.99 on the day of reading. Launch week 15.99, later sales of 30%, 50% and (September 2024) 66% | Steam; news 2020-10-05, 2021-04-23, 2021-11-05; P615 |
 | Add-on | One: the Double-Album Soundtrack | Steam (app 1440610) |
 | Genre | Puzzle game in first person built on forced perspective and optical illusions (Steam itself files it under Action and Adventure) | Steam |
 | Camera | First person, no visible body, no reflection, no shadow of the player | P27 |
 | Players | 1; co-op online up to 4; battle royale online up to 12 | news 2021-11-05, 2021-12-17 |
 | Languages | 15 for texts and subtitles; the voices are English only | Steam |
-| Age rating | Not found for PC and consoles. The Apple store title carries the mark "9+" (title only) | searched: store.md, reviews, one web search |
+| Age rating | Not found for PC and consoles; two players tick "Kids", "Teens" and "Adults" alike in their lists (P349, P906). The Apple store title carries the mark "9+" (title only) | searched: store.md, one web search, the names of the rating boards and the words for children in the reviews |
 | Length | First run 1.5 to 5 hours, most often named: 2 to 3. All achievements: 10 (P93, P609), 15 (P64), 18 (P625) or more than 25 hours (P475) | reviews |
 | Shortest runs | Achievements for under 60 and under 30 minutes; one player reports 27:06 (after a mistake in the game let that player skip chapter 7), another had "only 5 seconds to spare" (P748) | achievements; P559, P748 |
-| Sales figures | Not found (searched: "copies", "sold", "million" in reviews and news) | – |
+| Sales figures | Not found (searched: "copies", "sold", "million" and the same words in ten other languages in the reviews; news) | – |
 | Prize | Finalist "Most Innovative Gameplay" in the Steam Awards 2020, say the makers. One player says that it won | news 2021-11-24; P883 |
 
 ## Review scores
@@ -36,7 +36,7 @@ All Steam figures were read on 2026-12-25. "N12" and "P34" are the numbers of th
 | Steam, by month | Between 91% and 96% in every single month from November 2020 to December 2026 | review history |
 | Press (Metacritic, OpenCritic) | Pages exist, but could not be opened; no score saved | 2026-12-27 |
 
-The mood never turned. The months with the most reviews were November 2020 (3,115 positive, 146 negative: the Steam start and a video by a very well known video maker, news 2020-11-23), December 2020 (1,437 and 84), January 2021 (1,288 and 70), November 2021 (916 and 38: multiplayer, half price), September 2021 (857 and 49: Humble Bundle, N151, N152) and September 2024 (703 and 33: cause not found).
+The mood never turned. The months with the most reviews were November 2020 (3,115 positive, 146 negative: the Steam start and a video by a very well known video maker, news 2020-11-23), December 2020 (1,437 and 84), January 2021 (1,288 and 70), November 2021 (916 and 38: multiplayer, half price), September 2021 (857 and 49: Humble Bundle, N151, N152), February 2021 (725 and 44: cause not found) and September 2024 (703 and 33: probably a sale; one player names 66% off, the lowest price up to then, P615, another 290 instead of 710 roubles, P629).
 
 **Sample read for this manual:** 2,015 reviews, all of them whole: 1,016 negative and 999 positive. Among the negative ones half of the writers had played less than 2.7 hours and 70 had given the game back. Among the positive ones half had played less than 3.9 hours; 7 had given it back.
 
@@ -69,7 +69,7 @@ The mood never turned. The months with the most reviews were November 2020 (3,11
 | Version | What is known to differ |
 |---|---|
 | Epic 2019 | First version. Commentary, challenge mode, Workshop and Mac/Linux were called new at the Steam start; owners on "other PC platforms" were promised these features too, "where compatible" (news 2020-10-05, 2020-11-05) |
-| Consoles 2020 | Own achievements since July 2020 (news 2020-10-05). Whether they have the Workshop, co-op or battle royale: not proven. A title names 21 achievements for Windows 10 and Xbox One, 24 for GOG, 27 for Steam (title only) |
+| Consoles 2020 | Own achievements since July 2020 (news 2020-10-05). One player used a guide written for the Xbox version for the challenge mode and the timed run (P791), so that version probably has both (guess). Whether they have the Workshop, co-op or battle royale: not found (searched: the names of all consoles in the reviews and news). A title names 21 achievements for Windows 10 and Xbox One, 24 for GOG, 27 for Steam (title only) |
 | Steam 2020 to 2023 | The fullest version; last game update found: 20 February 2023 |
 | Phones 2024 | Exists (titles only); content not known |
 

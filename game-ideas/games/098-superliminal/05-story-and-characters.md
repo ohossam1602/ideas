@@ -13,7 +13,7 @@ You doze in front of the television at three in the morning. An advert praises D
 | Before 1 | Television advert at 3 AM, "patent pending", beside the second overflow car park of the university medical centre. The screen flashes "help" | P160, N27 |
 | 1 | You sign a paper that frees the institute of all responsibility. Tests in padded rooms. You get out through a gap | P324, N804, P34 |
 | 2 | First view behind the scenery. The voice reports that the orientation is over and that nobody knows where you are; a net of lifts should wake you step by step (translated; P389 does not name the chapter) | P389, P23 |
-| 3 | Deeper: floors break. Dr. Pierce appears on every radio with the same greeting | P191, N126 |
+| 3 | Not found: no source tells what the story does in this chapter. (P93 praises a rounded story with some horror in "the third level", but probably means chapter 4; the doctor's greeting runs through the whole game) | P93; N184, N126 |
 | 4 | Power cut, red trail, the voice says you can't get out. It was only paint. A pawn watches you | N72, P34, N386 |
 | 5 | Museum of copies: a joke chapter after the fear | N134 |
 | 6 | You shrink and grow, carry the house you stand in into itself, and break the dream's own logic | P110 |
@@ -39,7 +39,7 @@ Side voices exist in the commentary mode, where the team speaks for itself (P866
 
 | Line | From | Purpose |
 |---|---|---|
-| "If you believe your mental state was compromised by SomnaSculpt, please provide a comprehensive and rational explanation in your post-procedural survey." | machine voice, picture `001` | office language as a joke, in the second minute |
+| "If you believe your mental state was compromised by SomnaSculpt, please provide a comprehensive and rational explanation in your post-procedural survey." | machine voice, picture `001` | office language as a joke, in an early test room |
 | "The worst thing you can do is focus on negativity. It won't spare you from the cage of death, the pain of disease, the cruelty of time, the cold shell of human nature, or the eventual loss of everything you've ever held dear." (P282) | Dr. Pierce, pool with the castle (`019`) | comfort that goes wrong. The Russian review adds the end: better to focus on something else (P557, translated) |
 | "Name is my Pierce Dr. Glenn" (P517) | Dr. Pierce, a message with all words mixed up but the usual tone | dream logic in language; the actor spoke it in one take (P748) |
 | "Perception is reality" / "Perception is not reality" | store text; sign in chapter 7 (N625) | first the rule, then its opposite as a key |
@@ -74,15 +74,15 @@ It lasts while you walk through the old rooms. The whole text stands in two revi
 | Ending | How | What you see | Counts? |
 |---|---|---|---|
 | True ending | finish chapter 9 | speech, all places, bed, clock at 8:00 AM, credits | *Wake Up* |
-| Pawn ending | in chapter 4, after the generator, follow the pawn back | a strange room, credits with dogs, main menu | no achievement (N578); Continue leads on |
+| Pawn ending | in chapter 4, after the generator, run back after the pawn (P424); one player got there by jumping back down into the abyss (P615) | a strange room, credits with dogs, main menu | no achievement (N578); Continue leads on |
 | Bug "ending" | falling out of the world | black emptiness; one player took it for the end (P205) | – |
-| After all finds | chess in the doctor's place, trophy in the menu room | extra, see `02` | achievements |
+| For collectors | all chess pieces: a game of chess in the doctor's place (P64, P276); trophy in the menu room: exact condition not found | extras, see `02` | achievements |
 
 ## Is it good? Both sides
 
-**For:** about 270 of 999 positive reviews praise the ending or the message (estimate). Some speak of tears (P435, P596, P872) and of real help: a review with 337 helpful votes says that the game gave the push to change jobs (P173); others played it in a bad time and felt lighter (P352, P486, P718).
+**For:** between 270 and 360 of 999 positive reviews praise the ending or the message (estimate, see `08`). Some speak of tears (P435, P596, P872) and of real help: a review with 337 helpful votes says that the game gave the push to change jobs (P173); others played it in a bad time and felt lighter (P352, P486, P718).
 
-**Against:** about 200 of 1,016 negative reviews call the story thin or preaching (estimate). The points:
+**Against:** about 325 of 1,016 negative reviews call the story thin, the narrator weak or the message preaching (estimate, see `09`). The points:
 
 - It says too late and too directly what the rooms had already shown (N420, N62, N820).
 - It praises you for thinking for yourself, though the way was fixed. "But the fact is, we WEREN'T off the intended path." (N538)

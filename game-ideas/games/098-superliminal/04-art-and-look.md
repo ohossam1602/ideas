@@ -65,7 +65,7 @@ The voices have faces only in small things: tape radios, the television advert, 
 
 ## Menus and writing
 
-The main menu shows a room of the clinic, which can be walked through once everything is found (P896). Subtitles stand white in a dark half see-through box (`001-first-test-room-button-and-block.jpg`, `019-bouncy-castle-held-in-hand.jpg`, `020-bouncy-castle-chinese-subtitles.jpg`, `036-museum-corridor-with-barrier-ropes.jpg`). The font of the logo is narrow and tall, a slanted wedge cuts through the letter M, so that one has to look twice (`029-false-ending-credits-with-dogs.jpg`). Several players see the lettering and look of *The Stanley Parable* in it (N115). No menu screen was among the pictures; the list of options is in `07`.
+The main menu shows a room of the clinic, which can be walked through after collecting (P896; which finds are needed is not certain, see `02`). Subtitles stand white in a dark half see-through box (`001-first-test-room-button-and-block.jpg`, `019-bouncy-castle-held-in-hand.jpg`, `020-bouncy-castle-chinese-subtitles.jpg`, `036-museum-corridor-with-barrier-ropes.jpg`). The font of the logo is narrow and tall, a slanted wedge cuts through the letter M, so that one has to look twice (`029-false-ending-credits-with-dogs.jpg`). Several players see the lettering and look of *The Stanley Parable* in it (N115). No menu screen was among the pictures; the list of options is in `07`.
 
 ## What the look costs the player
 
@@ -74,7 +74,7 @@ The main menu shows a room of the clinic, which can be walked through once every
 | Sore eyes or headache in the black and white part | N108, N145, P389 |
 | Flicker, blur and spinning at the end | N860, N578, N80 |
 | Jagged edges, weak smoothing | N456, P563, P324 |
-| Everything looks alike: corridors, stores, offices | N76, N917, P27, P285, P998 |
+| Everything looks alike: corridors, stores, offices | N76, P27, P285, P998 |
 | Sky edges visible in the empty car park | `047-test-room-in-an-empty-car-park.jpg` |
 
 ## What the player praises

@@ -7,12 +7,12 @@ Names of chapters 1 to 8 stand in the makers' patch notes. The name of chapter 9
 | No. | Name | Subject | Look | New here | Proof of number |
 |---|---|---|---|---|---|
 | 1 | Induction | Test course: size | beige padded rooms, green floor | grabbing, resizing, button, ramp, reaching through a gap | title "Level 1 - Induction"; P34 |
-| 2 | Optical | Painted things turn real | pink hotel, red carpet | lining up marks, exit sign as ramp, stage scenery seen from behind | N25 |
-| 3 | Cubism | Cubes and what they are made of (from the name; players describe this chapter least) | dice, a snowy picture (P127, chapter not named) | a stairway that breaks the floor, a portal at the end | order in P583; news 2020-11-12, 2021-04-24 |
+| 2 | Optical | Painted things turn real | pink hotel, red carpet | lining up marks, exit sign as ramp, stage scenery seen from behind | N25; title of a guide "level 2 optical" (title only) |
+| 3 | Cubism | Cubes and what they are made of (from the name; players describe this chapter least) | dice | a stairway with a ramp, a portal at the end | order in P583; news 2020-11-12, 2021-04-24 |
 | 4 | Blackout | Darkness | dark green kitchen, stores, red light | shadow and light, a hidden second ending | P15, P139, N386 |
 | 5 | Clone | Copies | orange museum, purple corridors | one click makes one copy | P15 |
 | 6 | Dollhouse | Your own size | yellow pool, turquoise rooms, little houses | linked doors of different size, house in the house | P896, N925 |
-| 7 | Labyrinth | Lost in loops | pink corridors, red brick, lifts | tipped rooms, look-the-other-way corridor, maze of lifts | N625, N703, P632 |
+| 7 | Labyrinth | Lost in loops | pink corridors, red brick, lifts | tipped rooms, look-the-other-way corridor, maze of lifts | N625, N703; title of a guide "level 7 labyrinth" (title only) |
 | 8 | Whitespace | Black and white only | pure black, pure white, one reception | holes that are floors, walk-in shadows, chessboard room | P802, P810, P896 |
 | 9 | Retrospect (title only) | Looking back | every earlier place, empty | almost nothing to solve, the final speech, waking up | N850, P583, P896 |
 
@@ -23,14 +23,14 @@ Every chapter starts in bed with a ringing alarm clock and ends in a lift (P27, 
 - Television, contract, bedroom (see `01`).
 - Rooms with letter blocks (the letters and numbers on them read C, 2, 0, B, 8, picture `002`), a pawn blocking the corridor, a floor button. One player found that the blocks carry the number of the hotel room, 208 (N27).
 - The wedge of cheese as a ramp (P68, P67).
-- The last room: closed on all sides, except for a gap in the wall; what lies behind can be grabbed (P34). One of the hardest tasks in challenge mode is to shrink a block and drop it on a button behind broken glass (P896, who adds that three tasks of chapter 1 were left unsolved).
+- The last room: closed on all sides, except for a gap in the wall; what lies behind can be grabbed (P34). One of the hardest tasks in challenge mode is to shrink a block and drop it on a button behind broken glass (P896, who solved 29 of the 32 tasks without a guide; the three others are in chapter 1).
 - First blueprint, on a spot that is hard to reach; nothing happens when you take it, which confuses people (P752).
 
 ### 2. Optical
 
 - Pink hotel lobby. Black and white marks on trolley, chair and pillar become a cube (`012`, `013`).
-- A large chess piece on a button that does not press it: it is only painted (P68).
-- Sticks on the wall and paint on the floor become a door (P68).
+- A large chess piece on a button that does not press it: it is only painted (P68; chapter not named, placed here because it fits the subject, guess).
+- Sticks on the wall and paint on the floor become a door (P68; chapter not named, the same guess).
 - **The room without an exit:** make a green exit sign so large that it serves as a ladder, climb over the wall, and see that the hotel was a set in a dark hall (P23, N25; `014`, `015`). High up on the walkways lies a hidden thing that again needs ramps of signs (N25).
 - "The nook": a hidden corner with its own achievement, *Please Use Other Door*, which 42.4% of owners have.
 
@@ -38,10 +38,12 @@ Every chapter starts in bed with a ringing alarm clock and ends in a lift (P27, 
 
 Players name this chapter least, so little is proven:
 
-- **The staircase:** you enlarge it as you have learned, it falls, breaks the floor and takes you down with it (N925; a spiral staircase, P127). The patch notes place a stairway with a ramp in this chapter (news 2020-11-12, 2020-11-23).
+- **A stairway with a ramp** (news 2020-11-12, 2020-11-23). What one does there: not found.
+- **The staircase that breaks the floor** (chapter not named): you enlarge it as you have learned, it falls, breaks the floor and takes you down with it (N925; a spiral staircase, P127). It may be the stairway of this chapter, or it may belong to chapter 7, the only one whose patch notes name a breaking floor ("Labyrinth - Adjusted floor break collision", news 2020-11-12). Both are guesses.
 - A portal at the end which once threw players into the air (news 2021-04-24).
 - Dice as objects (P226, N76). (Guess, from general knowledge, not proven here: the dice of this chapter can be flat, hollow or only a corner, so that one walks into them.)
 - A thing you put down can turn into a flat smear on wall and floor (P139, N134; chapter not named; `016`).
+- One player finds that "the third level" stands apart like a work of its own, with a rounded story and even some horror (P93, translated). All others put the horror into chapter 4, so the number is probably a slip (guess). Another writes that the sickness faded after chapter 3 and fear took its place in chapter 4 (P15).
 
 ### 4. Blackout
 
@@ -52,7 +54,7 @@ Players name this chapter least, so little is proven:
 - A dark corner as the only exit (P23). A plank over a red pit that is seen only as a black shape (N115, P127).
 - A door left ajar that slams when you come near (P569, P748, P701); the light fails once more (P724).
 - The generator, brand "IDEA": light, and one stands in a half painted dining hall (`028`).
-- **Branch:** a pawn peeps from behind. Follow it: secret ending. Go on: chapter 5 (N386).
+- **Branch:** a pawn peeps from behind. Turn round and follow it: secret ending (N386, P424); one player reached it by jumping back down into the abyss (P615). Go on: chapter 5 (N386).
 - Two blue chess pieces to find: on top of the highest pile of boxes in the dark; behind a window in front of the red dining hall (P436).
 
 ### 5. Clone
@@ -74,7 +76,7 @@ Players name this chapter least, so little is proven:
 
 ### 7. Labyrinth
 
-- Floors break, rooms tip, you fall sideways and land in the same red cellar several times (P110, P632, N1014).
+- Floors break, rooms tip, you fall sideways and land in the same red cellar several times (P110, P632, N1014). Perhaps the staircase that breaks the floor belongs here (guess, see chapter 3).
 - **Hall 01 to 06:** corridors with an arrow, "Perception is not reality". The side you look at becomes a wall of brick with the note "EXIT TEMPORARILY MOVED" (`049`). Look away from where you want to go. One player lists the halls seen on the way: 01, 02, 01, 01, 02, 03, 01, 01, 02 … 02, 03, 04, 05, 06 (N703): a mistake sends you back to 01.
 - **Maze of lifts:** lifts open into lifts (`052`). Go only through the door whose sign lights up (N897), follow the arrows you see at the start (P632).
 - A speech of about two minutes with a hidden short cut in the wall by the lift (P829).
@@ -82,7 +84,24 @@ Players name this chapter least, so little is proven:
 
 ### The moon hall° (chapter not named by any source)
 
-A pink hall with a glass roof, closed by a wooden wall (`043`). The moon above can be picked: in the hand it is a lamp the size of a ball (P68, P23). Picture `044` shows the same hall with a door that can be carried. Loved as a moment ("feeling almighty", P818, translated) and hated as a hunt (N648, N625). In the editor the moon is one of the standard objects (news 2020-12-11).
+A pink hall with a glass roof, closed by a wooden wall (`043`). One player finds no way on and nothing to use, until the moon turns out to be a thing: it can be taken down from the sky, and in the hand it is a round lamp the size of a ball (P23, P68). It can only be grabbed from the right place (N625). **How the moon opens the way out: not found** (the reviews were searched for the word in ten languages; P23, P68, P198, P424, P592, P818, N625, N648 and N820 speak of it, none tells the solution; web searches gave only titles that don't tell it either). Picture `044` shows, in the same hall, a loose piece of wall with an open door and an exit sign, and through the door another room; whether it has to do with the moon is not told. Loved as a moment ("feeling almighty", P818, translated) and hated as a hunt (N648, N625). In the editor the moon is one of the standard objects (news 2020-12-11).
+
+### Places whose chapter is not known
+
+No review and no patch note names the chapter of these places. The names are working names of my own (°); what is said about the look can be seen in the pictures.
+
+| Place | What is there | Source |
+|---|---|---|
+| Car park at night | A black plain without end, rows of street lamps, one blue light in the sky (`048`). In `047` a small room of wood stands in it, lit and propped up from outside: a test room seen from behind, as it seems. A lift door opens on a wide empty square, the most frightening moment for one player, who tells of it between chapter 5 and the last but one (P39, translated); another lists the "night scene with street lamps" and the "real street in the dream" among the places of fear (P127, translated). The race mode has a car park hallway too (news 2021-12-17) | `047`, `048`; P39, P127 |
+| Blue cinema | Curtains, a screen with moving clouds, armchair and footstool; two open doors, one with an exit sign | `053` |
+| Service tunnel | Long and dark, pairs of lamps on both sides, double doors, pallet trucks, yellow and black lines on the floor | `030` |
+| Window with clocks | A window with round corners in a beige wall, behind it a dark heap of alarm clocks, most at 12:05 AM; perhaps from the chapter of copies (guess) | `040`, `039` |
+| Chessboard room | You are as small as a pawn and stand on a board with black and white pieces; a green apple, a drink cup and a door stand behind it. That it belongs to chapter 6 or to the sentence on the radio in chapter 8 (P810) is not proven | `042` |
+| Hall with folding chairs | Dark, a desk with a clock at 3:00 AM, one lit door far away | `006` |
+| Room that falls away | The floor breaks as you come near; one player spent more than an hour to get in all the same | P107 |
+| Snowy mountain with a chess piece | named as an example of fear of huge things | P127 (translated) |
+| Snow field | in co-op, with big water bottles as things to handle | N433 (translated) |
+| A place in the rain | after a "geometric corridor" | N915 (translated) |
 
 ### 8. Whitespace
 
@@ -91,7 +110,7 @@ A pink hall with a glass roof, closed by a wooden wall (`043`). The moon above c
 - Corridors where only edges are drawn (`054`). Objects have almost the colour of the background; a few white marks show how a box lies (P34).
 - A chessboard field; a sentence on the radio is the key (P810).
 - Kaleidoscope corridor (N80, P127), a corridor whose pattern is the picture of your own camera (N860), storm of splinters (`055`). Which of these belong to 8 and which to 9 is not proven.
-- A house or a trampoline whose size must fit exactly (N947, P896 in challenge mode).
+- A little house whose size must fit exactly (N947; P896 hated the little house and the bouncy castle of chapters 6 and 8 in challenge mode).
 
 ### 9. Retrospect
 
@@ -104,16 +123,16 @@ A pink hall with a glass roof, closed by a wooden wall (`043`). The moon above c
 | Object | Use |
 |---|---|
 | Letter block, die | step, weight, sometimes only paint |
-| Chess piece | weight, obstacle, key for a hole of its own shape (`041`), hidden thing |
+| Chess piece | weight, obstacle, hidden thing. Picture `041` shows one in the hand before a wall hole of the same outline: either it is the key for the hole, or it was lifted out of a wall painting and left the hole behind, as in "plucking out the object out of the 2nd dimension into the 3rd" (N166); both are guesses |
 | Wedge of cheese / cheesecake (P64) | ramp, very popular |
 | Exit sign | ladder, ramp, lamp, arrow |
 | Door with frame | portal, change of size, exit to carry |
 | Apple | copies as stairs, weight for the fan button |
 | Alarm clock | start of each chapter; stairs of clocks |
-| Soda can | toy; one player used it as a step (P436, P827) |
-| Fan, vent, wall part | pulled out as a platform (N853) |
+| Soda can, tin of beans | toy; two players used one as a step (P436 a tin, P827 a can) |
+| Vent, wall part | pulled out as a platform (N853); a vent cover can also serve as a ramp (P896). The fan of chapter 5 is only an obstacle |
 | Little house, bouncy castle | portals of size |
-| Moon | lamp, way out |
+| Moon | a ball-sized lamp in the hand (P23, P68); how it opens the way: not found |
 | Paper, white boards, posters | jokes and background |
 | Banana | hidden, bounces and spins to the ground by itself (P748) |
 
@@ -124,16 +143,21 @@ A pink hall with a glass roof, closed by a wooden wall (`043`). The moon above c
 | Kind | How many | How to find | What for |
 |---|---|---|---|
 | Fire alarms | many; total not found | pull with a click; mostly in reach | *Fire Alarmist* 82.9%, *Expert Fire Alarmist* 58.7%, *Fire Safety Achieved* 2.4% |
-| Fire extinguishers | 85 (P896) | click, partly several times until empty (P752); partly behind things | *Fires Extinguished* 2.4% |
+| Fire extinguishers | 85 (P896) | click, partly several times until empty (P752); some are hidden (P475) | *Fires Extinguished* 2.4% |
 | Sodas | 7 sorts on the machine: Red, Green, Diet, Random, Baking, Mini, Water Soda (read from picture `056`) | press each button of a machine; every fifth can is said to bring a small surprise (N1011); one machine throws out tiny machines (P301) | *Soda Connaisseur* 16.8%, *Sugar Crash* 42.2% |
-| Blueprints | few (P475) | behind things, one in chapter 1, one in 6 (P752, news) | a hidden achievement; one title names "Feeling Blue" |
-| Chess pieces in colours | few | behind the kitchen window (P64), on boxes (P436), in the machine (N925), a queen in 7 | opens the chess room; one title names "Chess Master" |
-| Constellations | not found; named: cheese, drink machine (P606) | find the entrance to a star dome, then stand and look so that the stars form a figure (P310; `058` to `060`) | a hidden achievement |
+| Blueprints | few (P475) | well hidden (P475), sometimes simply behind your back (P829); one in chapter 1 (P752), one in 6 (news 2021-11-13) | a hidden achievement; one title names "Feeling Blue" |
+| Chess pieces in colours | few | behind the kitchen window (P64), on boxes (P436), in the machine (N925), a queen in 7 | all of them together open the chess room (P64, P276); one title names "Chess Master" |
+| Constellations | total not found; "the hidden constellation in the stars" of a level sounds like one for each level (N850); named: cheese, drink machine (P606) | find the entrance to a star dome, then stand and look so that the stars form a figure (P310; `058` to `060`) | a hidden achievement |
 | Eggs | not found | real eggs as Easter eggs (P44, P276); one had no effect (N648) | joke |
 | Film jokes on *Inception* | 4: loaded die, chess piece that falls slowly, poker chip that multiplies, spinning top that falls over in the last part (P249) | spread over the game | tells fans that you are awake |
 | Trophy | 1 | see below | *Polite Recognition* 2.7% |
 
-**What waits after everything is found** (P896): you may walk through the room behind the main menu and take a trophy there, and any mess you make stays; and in Whitespace the computer at reception leads into a room where you play chess against the machine as Dr. Pierce (also P829, P276, P64). Loading a chapter shows what is still missing (N133). A button "reset achievement objects" sits beside it and asks no second question; it wiped one player's finds (N877), while another was glad to be able to start over (P791).
+**What waits for collectors**
+
+- **The chess room: all chess pieces.** Find the chess pieces of every level, then go to a certain place (P64; "try to collect all the chess pieces to play with Dr. Pierce", P276). The place is the computer at the clinic's reception (`057`): it takes you to a game against the machine, which you play as Dr. Pierce himself (P896). The room was built for this alone (P829). A player who wiped the finds by mistake could no longer get the achievement for the chess game (N877), which also shows that it hangs on the finds.
+- **The menu room with the trophy: exact condition not found.** After collecting you may walk through the room behind the main menu and take a trophy there; any mess you make stays (P896). P896 says that *all* finds are needed. The shares speak against it: 2.7% have the trophy (*Polite Recognition*), but only 2.4% have all alarms and 2.4% all extinguishers. A web search for the condition gave only titles.
+
+Loading a chapter shows what is still missing (N133). A button "reset achievement objects" sits beside it and asks no second question; it wiped one player's finds (N877), while another was glad to be able to start over (P791).
 
 **Not for ours:** star figures are harmless as pictures in the sky; a new game should keep them free of any reading of fate.
 
@@ -213,7 +237,7 @@ How it feels: you walk through a hub in the game world and load dreams into a sm
 | Date | Main point |
 |---|---|
 | 5 Nov 2020 | Steam start: commentary, challenges, object import, Mac, Linux |
-| 12 and 23 Nov 2020 | Mouse speed up to twice as high; many wall mistakes; Blackout got "a little treat" (perhaps the pawn ending, guess: P160 noticed that this ending came by update); checkpoint clock; numbers on sliders |
+| 12 and 23 Nov 2020 | Mouse speed up to twice as high; many wall mistakes; Blackout got "a little treat" (perhaps the pawn ending, guess: P160 noticed that this ending came by update, and N233 speaks of "the secret ending they added"); checkpoint clock; numbers on sliders |
 | 4 and 11 Dec 2020 | Level editor |
 | 23 Apr 2021 | Arabic, inverted X axis, workshop repairs |
 | 5 Nov 2021 | Battle royale |

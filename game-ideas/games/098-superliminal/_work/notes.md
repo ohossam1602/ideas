@@ -5,6 +5,8 @@ State: started 2026-12-27 on a Linux computer without access to outside websites
 ## Problems and blockers
 - Outside websites can't be opened from this computer (network settings refuse them). No wiki, no guide, no press review, no developer page read. Only Steam material saved on 2026-12-25.
 - 6 of 27 achievements are hidden on the saved page; names must come from reviews or stay "not found".
+- First repair: still open, because no saved text and no search title tells it: how the moon opens the way out; the chapter of the staircase that breaks the floor (3 or 7); what picture 041 shows (key or lifted piece); what the menu trophy asks for; the chapters of ten places (list in 02); the jump key; totals of alarms, blueprints, chess pieces, stars, eggs. Any walkthrough page would answer most of it (addresses in 12), once websites can be opened.
+- First repair: the first tallies of "how often" were too low for the story and the message and too high for the walking and for Portal/Stanley as praise; corrected with samples drawn by chance.
 
 ## Reviews read (portion by portion; T = tallies are estimates made while reading)
 ### negative-01 (N1-N102, Nov 2020-Jun 2021), read whole (102)
@@ -89,3 +91,11 @@ POSITIVE: all 999 read. TOTAL READ: 2,015 (1,016 negative, 999 positive).
 - Chapter of the moon hall and of the single wall-part room not named in any saved text.
 - Pictures hold no menu, editor, battle royale room or challenge display.
 - gm reviews cuts very long reviews; whole texts were read from raw.jsonl with _work/tmp/tail.py.
+
+## First repair (27 December 2026)
+- Read again whole: all reviews the checker names; the Steam news, store facts, achievements, month table; pictures 030, 040-045, 047, 048, 053.
+- Control samples drawn by chance and read: 200 negative (of 1,016) and 100 positive (of 999) reviews. Hits in the negative 200: too easy or undeveloped 74, short or dear 70, story thin or preaching 64, repetition 47, copy of Portal or Stanley 44, second half only walking 40 (plus 2 doubtful), clicking everything 18, sick 18, bugs 16, co-op 9. In the positive 100: idea or surprise about 57, message or ending 36, mood 19, sick 18, short or dear 19, Portal or Stanley named 26 and meant as praise 14, music 14, fear 12, secrets 5.
+- So wrong in the first tallies: story (200, right about 325), walking (300, right about 230), message praised (270, rather 270 to 360), "Portal and Stanley as praise" (240, right about 150: only 226 positive reviews name one of the two at all).
+- Scripts: _work/tmp/rep1_*.py; samples: rep1_sample.txt, rep1_sample2.txt, rep1_sampleP.txt.
+- Searches in the first repair (WebSearch, titles only, 4 of 4 used): moon puzzle; level 3 stairs; Polite Recognition; number of collectables. New addresses are in 12-sources.md.
+- State: all 6 gaps, the exact corrections and the small things are worked in; `gm check 098` says the form is complete. What `gm quotes` still shows are texts read from pictures, a patch note and titles of search results.

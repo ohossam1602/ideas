@@ -1,22 +1,23 @@
 # Superliminal: similar games
 
-**How the list came about.** Not from memory: these are the games that players name themselves in the 2,015 reviews read. The number is a count of reviews in which the name stands ("keyword hits", not all opinions). What is said about a game is what players of *Superliminal* say, with review numbers; it is not a test of that game. Release years only where a review gives them. For *The Witness* and *Viewfinder* this collection has or gets manuals of its own (`099`, `101`), as for *Pools* (`048`).
+**How the list came about.** Not from memory: these are the games that players name themselves in the 2,015 reviews read. The number is a count of reviews in which the name stands, in Latin, Russian, Chinese, Japanese or Korean letters ("keyword hits", not all opinions). What is said about a game is what players of *Superliminal* say, with review numbers; it is not a test of that game. Release years only where a review gives them. For *The Witness* and *Viewfinder* this collection has or gets manuals of its own (`099`, `101`), as for *Pools* (`048`).
 
 | Game | Named in reviews | Year given by players |
 |---|---|---|
-| Portal and Portal 2 | 366 (220 bad, 146 good) | 2007 for the first (N89) |
-| The Stanley Parable | 249 (129, 120) | 2011 (N89) or 2013 (N205) |
-| Antichamber | 59 (42, 17) | 2013 (N89) |
+| Portal and Portal 2 | about 430 (246 bad, 186 good; some 70 of them write the name only in Chinese, Russian, Japanese or Korean letters; seven that only speak of portals inside this game are left out) | 2007 for the first (N89) |
+| The Stanley Parable | 255 (133, 122) | 2011 (N89) or 2013 (N205) |
+| Antichamber | 66 (48, 18) | 2013 (N89) |
 | The Witness | 40 (28, 12) | – |
-| The Talos Principle 1 and 2 | 25 (19, 6) | – |
+| The Talos Principle 1 and 2 | 26 (20, 6) | – |
 | Manifold Garden | 15 (12, 3) | 2019, a month before this game (N89) |
-| Viewfinder | 13 (10, 3) | about four years later (N984) |
+| Viewfinder | 14 (11, 3) | about four years later (N984) |
 | The Beginner's Guide | 12 (7, 5) | 2015 (N89) |
-| Gorogoa | 5 | – |
-| Monument Valley | 5 | – |
-| The Turing Test | 5 | – |
+| Gorogoa | 5 (4, 1) | – |
+| Monument Valley | 5 (1, 4) | – |
+| The Turing Test | 4 (4, 0) | – |
+| NaissanceE | 4 (3, 1: N69, N159, N977, P235) | – |
 | Quantum Conundrum, The Entropy Centre, Q.U.B.E. | 3 each | 2012 for the first (N89) |
-| NaissanceE, The Looker | 2 each | – |
+| The Looker | 2 | – |
 | Maquette | 1 | – |
 
 ### 1. Portal and Portal 2
@@ -84,15 +85,15 @@
 
 ### 10. Monument Valley
 
-- **Alike:** an optical illusion is true as soon as you see it (P388).
+- **Alike:** an optical illusion is true as soon as you see it (P388, P555); two call *Superliminal* a *Monument Valley* in three dimensions or in first person (P667, P997, translated).
 - **Better there:** made for a finger, calm colours, no sickness (guess, no review says it).
 - **Worse there:** small scenes seen from outside instead of being inside oneself (guess).
 - **Worth learning:** every scene is a picture one wants to keep.
 
 ### 11. NaissanceE
 
-- **Alike:** a person alone in huge empty architecture (N159).
-- **Better there:** greater emptiness, no winking (N159).
+- **Alike:** a person alone in huge empty architecture (N159); a riddle of spaces that can't exist, a little philosophy (P235).
+- **Better there:** greater emptiness, no winking (N159); two others put it above this game without saying why (N69, N977).
 - **Worse there:** not described.
 - **Worth learning:** size alone can carry a mood; no joke needed.
 

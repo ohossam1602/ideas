@@ -1,6 +1,6 @@
 # Superliminal: what players liked
 
-**Basis.** 999 positive Steam reviews (of 32,955) and 1,016 negative ones were read whole, collected on 2026-12-25 from ten periods since November 2020. A number such as *about 270 of 999* means: tallied while reading, portion by portion. All such numbers are estimates and rounded; one review can count in several points. Press reviews could not be opened, so this file holds players only. Most important first.
+**Basis.** 999 positive Steam reviews (of 32,955) and 1,016 negative ones were read whole, collected on 2026-12-25 from ten periods since November 2020. A number such as *about 270 of 999* means: tallied while reading, portion by portion. All such numbers are estimates and rounded; one review can count in several points. They were tested later with 100 positive reviews drawn by chance: most agree, points 3 and 4 were corrected. Press reviews could not be opened, so this file holds players only. Most important first.
 
 ### 1. The one idea: what you see becomes true
 
@@ -21,15 +21,15 @@
 ### 3. The ending and its message
 
 - **What exactly:** the slow walk back through all places with the doctor's speech, then waking up.
-- **How often:** about 270 of 999 (estimate), growing with the years; in every language.
+- **How often:** between 270 and 360 of 999 (estimate: about 270 in the first tally, 36 of 100 in the later sample), growing with the years; in every language.
 - **Why:** many people play it in a hard time, and the message arrives after they have *done* it for two hours, not before.
-- "when i feel lost, i come back to this game. and it reminds me that no matter what problems i currently face or what may lie ahead of me, there's always a way out even if the solution isn't in plain sight" (P547). The most helpful positive review read here (337 votes) tells of a change of career after playing (P173).
+- "when i feel lost, i come back to this game. and it reminds me that no matter what problems i currently face or what may lie ahead of me, there's always a way out even if the solution isn't in plain sight" (P547). The second most helpful positive review read here (337 votes; the first, P31 with 390, mainly gives settings against sickness) tells of a change of career after playing (P173).
 - **For a new game:** let the last room be made of all earlier rooms. Say the thought once, short.
 
 ### 4. It feels like Portal and The Stanley Parable had a child
 
 - **What exactly:** test rooms, a cold voice, a gentle joking voice, the way behind the scenery.
-- **How often:** about 240 of 999 use the comparison as praise (estimate).
+- **How often:** 226 of 999 name one of the two games (own count, all scripts); of 30 of these read at random 20 mean it as praise, so about 150 (estimate).
 - **Why:** few games of this kind exist, and people hunger for more of them.
 - "Portal and The Stanley Parable had a beautiful, beautiful baby." (P89, 71 votes)
 - **For a new game:** the hunger is real, but the same comparison is the sharpest stick of the critics (09-5).

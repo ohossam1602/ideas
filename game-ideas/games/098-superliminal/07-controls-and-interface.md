@@ -11,7 +11,7 @@ No picture of a menu was among the saved material and no settings page could be 
 | Grab, let go, press, pull, copy | left click | N194, P615 |
 | Turn the held object | **hold the right button** and move | picture `002` (cardboard box) |
 | Remove all copies (chapter 5) | right button | P615 |
-| Jump, pull oneself up | jump key (which one: not found; can be changed) | N286, P881 |
+| Jump, pull oneself up | jump key (which one: not found; no review names it, searched in nine languages; can be changed) | N286, P881 |
 | Run, crouch | do not exist | N102, N478 |
 | Distance of the held object | no key; only looking up, down, far, near | N781 |
 | Pause, reset to checkpoint, chapter list | menu key | news 2020-11-23 |
@@ -109,6 +109,7 @@ The shop page has no word about this; it stands only at the start of the game (N
 | Steam Deck | comfortable (P580, P856, P672) | 40 frames and hot in the last chapters (N605); small screen makes lining up harder (P672) |
 | Wide screens | many players' pictures are wide (`060`) | text cut off (N223); repaired in part in 2021 and 2023 |
 | Size | 12 GB asked for (Steam) | 15 GB, says one player (N796) |
+| Services | Steam Cloud for the saves, Remote Play on TV, captions, Family Sharing (Steam) | – |
 
 ## Help for people with disabilities
 
