@@ -1,3 +1,27 @@
+# House Builder: state, problems and blockers
+
+State on 2026-12-27: done. Check 6 passed. The owner took the game off the list on 26 December 2026; the finished manual is kept.
+
+- **Checks:** six. Check 3 found three small gaps, check 4 one (lost parts), check 5 one (material that can run out), check 6 none. Everything is mended. The four small corrections of check 6 were put in by the lead after a look at their sources; nobody else has read them since. Reports: `checks/031-1.md` to `checks/031-6.md`.
+- **Pictures:** every one of the 100 has been opened by a checker. 3 are narrower than 1280 px.
+
+## Problems and blockers
+
+1. **Web pages don't open on the cloud computer.** Its network settings refuse `store.steampowered.com` and `www.pcgamingwiki.com` (both tried once on 2026-12-26). Done instead: the second repair and checks 3 to 6 used the pages, news, reviews and pictures saved on 25 December 2026. Still open: whether prices, scores and player numbers have changed since.
+2. **The setup script runs on Windows only.** Done instead: a Linux copy of the tools outside the repository. Nothing of it was committed.
+3. **Check 6 was cut off once** by a usage limit on 26 December 2026 and was run again from the start on 27 December.
+
+## Still open
+
+- What exactly the player may choose freely in the Jungle House.
+- How many shingles the Japanese roof takes in all, and which houses open which others, apart from the Eco House and the Mars House.
+- Why Steam's store page and its review interface give different counts for two add-ons (Electric City 26 and 27, Deconstruction 3 and 5).
+- How often loading a level again really brings lost parts back today; whether the key F, which resets the position of some items, works in every level.
+- Which levels the two players mean who ran out of sticks (reviews N224 and N235).
+- `01-gameplay.md`, section 2.3, table: "Collect" and "Fell and cut" name too few houses. The palms of the Mud Hut, the bamboo and the sticks of the Tree House belong there too; `02-content.md` has them.
+
+---
+
 # Working notes: House Builder (031)
 
 (For me or a replacement. Facts with source, what is done, what is next.)
