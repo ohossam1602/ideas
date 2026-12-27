@@ -1,6 +1,6 @@
 # Progress
 
-**Now:** 28 waiting, 1 researching, 9 checking, 16 repairing, 14 done, 0 stuck (2026-12-27 16:23)
+**Now:** 28 waiting, 0 researching, 10 checking, 16 repairing, 14 done, 0 stuck (2026-12-27 16:35)
 
 **Taken off the list by the owner on 26 December 2026:** 47 games, listed at the top of `games.md`; 58 stay. State `removed` (the line above doesn't count it): nobody works on them. Their folders stay.
 
@@ -112,7 +112,7 @@
 | 100 | Her Story | games/100-her-story | waiting |  | 2026-12-25 | Steam 368370 |
 | 101 | Viewfinder | games/101-viewfinder | waiting |  | 2026-12-25 | Steam 1382070 |
 | 102 | Ori and the Blind Forest | games/102-ori-and-the-blind-forest | waiting |  | 2026-12-25 | Steam 261570 |
-| 103 | Firewatch | games/103-firewatch | researching | duet-103-w | 2026-12-27 | Steam 383870; began: writing |
+| 103 | Firewatch | games/103-firewatch | checking | duet-103-w | 2026-12-27 | Steam 383870; began: writing; written 27.12.: 1,996 reviews read, 7 pictures (web pages not reachable); next: check round 1 |
 | 104 | Sackboy: A Big Adventure | games/104-sackboy-a-big-adventure | removed |  | 2026-12-25 | Steam 1599660; taken off the list by the owner 2026-12-26 |
 | 105 | Stray | games/105-stray | waiting |  | 2026-12-25 | Steam 1332010 |
 

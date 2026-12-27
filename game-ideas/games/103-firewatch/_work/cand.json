@@ -8,7 +8,8 @@
   "title": "Steam store",
   "hash": 15015107745334490336,
   "sheet": 1,
-  "date": "2026-12-25"
+  "date": "2026-12-25",
+  "kept": "007-burnt-forest-red-sunset.jpg"
  },
  {
   "id": "c002",
@@ -19,7 +20,8 @@
   "title": "Steam store",
   "hash": 15641266337238334972,
   "sheet": 1,
-  "date": "2026-12-25"
+  "date": "2026-12-25",
+  "kept": "001-lookout-tower-day.jpg"
  },
  {
   "id": "c003",
@@ -30,7 +32,8 @@
   "title": "Steam store",
   "hash": 11808987306136957683,
   "sheet": 1,
-  "date": "2026-12-25"
+  "date": "2026-12-25",
+  "kept": "003-radio-in-hand-at-dusk.jpg"
  },
  {
   "id": "c004",
@@ -41,7 +44,8 @@
   "title": "Steam store",
   "hash": 10122246386720207346,
   "sheet": 1,
-  "date": "2026-12-25"
+  "date": "2026-12-25",
+  "kept": "004-aspen-grove-light-shaft.jpg"
  },
  {
   "id": "c005",
@@ -52,7 +56,8 @@
   "title": "Steam store",
   "hash": 17469568990610459671,
   "sheet": 1,
-  "date": "2026-12-25"
+  "date": "2026-12-25",
+  "kept": "002-map-and-compass-in-hands.jpg"
  },
  {
   "id": "c006",
@@ -63,7 +68,8 @@
   "title": "Steam store",
   "hash": 7260054322806837288,
   "sheet": 1,
-  "date": "2026-12-25"
+  "date": "2026-12-25",
+  "kept": "005-cave-mouth-with-radio.jpg"
  },
  {
   "id": "c007",
@@ -74,6 +80,7 @@
   "title": "Steam store",
   "hash": 14161622563693815981,
   "sheet": 2,
-  "date": "2026-12-25"
+  "date": "2026-12-25",
+  "kept": "006-burnt-forest-low-sun.jpg"
  }
 ]
