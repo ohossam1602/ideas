@@ -5,14 +5,14 @@
 ### 1. Gone Home (32)
 
 - **What it is to players:** a "walking simulator" indoors: you search a house and its small things tell of the people (N583). Its composer also wrote the music of Firewatch (Steam).
-- **Better:** more feeling. "I like Gone Home for example, and this game lacks those emotional layers." (N510) Several call its story stronger (N487, N476).
+- **Better:** more feeling. "I like Gone Home for example, and this game lacks those emotional layers." (N510) N487 calls its story more compelling, N476 the whole game better made.
 - **Worse:** it has no companion to talk to and no wide land (conclusion from N583); one Spanish-speaking player ranks Firewatch above it (P236).
 - **Worth learning:** let rooms and things carry a life. Firewatch's boxes would gain much from that.
 
 ### 2. What Remains of Edith Finch (14)
 
 - **What it is to players:** short story game in a house, where play itself changes with each tale (N355, N764).
-- **Better:** uses play for things that film and book can't do (N355); named most often as the better example of its kind (N437, N471, P345).
+- **Better:** uses play for things that film and book can't do (N355); named as the better example of its kind by N437, N471, N487, N695 and P345.
 - **Worse:** not found.
 - **Worth learning:** a new kind of doing for each important moment, in place of the same ledge fifty times.
 
@@ -53,7 +53,7 @@
 
 ### 8. SOMA (8)
 
-- **What it is to players:** a dark story game with weight; the comparison comes from people who expected fear (N64, N139).
+- **What it is to players:** a dark story game with weight; two of those who compare had expected a second SOMA (N64, N139).
 - **Better:** better work altogether (N104, N752), more varied places (N287).
 - **Worse:** less colourful (N752).
 - **Worth learning:** the great question must be put early and answered in full. The horror itself is nothing for our studio.

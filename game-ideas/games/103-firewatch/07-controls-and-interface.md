@@ -18,7 +18,7 @@ The key list below is put together from reviews; no picture of the options menu 
 | Read a note | Q | N808 |
 | Keep a thing | hold E | N808 |
 
-Keys can be changed, but some signs on the screen keep the old ones (N880). Several players find Shift for the radio and R for running the wrong way round and swap them: one advises to put running on Shift and the radio on R (P61, in own words).
+Keys can be changed, but some signs on the screen keep the old ones (N880). One player finds Shift for the radio and R for running the wrong way round and advises to swap them (P61, in own words); another only had to get used to Shift (N570). Since 12 February 2016 the Shift keys can be given another task too (patch notes).
 
 ## Controllers
 
@@ -27,7 +27,7 @@ Keys can be changed, but some signs on the screen keep the old ones (N880). Seve
 | Full controller support | Steam |
 | Since December 2021 recognised by themselves: DualShock 3 and 4, DualSense, Xbox 360, Xbox One, Xbox Series, Switch Pro (wireless only) | patch notes |
 | Signs on the screen change with the device you touch | patch notes |
-| Option "Ignore Other Input Devices" against drifting sticks | patch notes, February 2016 |
+| Option "Ignore Other Input Devices" on the page Keyboard Controls, for devices "that you would rather it ignore". That it was made against drifting sticks is a guess (N99 tells of such a fault) | patch notes, 12 February 2016 |
 | R2 uses things on a PlayStation pad | N966 |
 | Full layout for PlayStation, Xbox and Switch | not found; the consoles' manuals or GameFAQs would hold it |
 
@@ -39,13 +39,13 @@ Early on, the view drifted to the left with some Xbox One pads (N99); one review
 |---|---|---|
 | Small dot in the middle | Changes shape over things you can use; can be hidden | P617, patch notes |
 | Key names | Appear beside the object | N808 |
-| Answers | Usually three lines, with limited time | P430, P756 |
+| Answers | Usually three lines; "each response is on a timer" (N756) | P430, N756 |
 | Task | One line | N801 |
 | Map and compass | Held in the hands, no corner map | 002-map-and-compass-in-hands.jpg |
 | Radio | Held up in the left hand, red lamp | 003-radio-in-hand-at-dusk.jpg, 005-cave-mouth-with-radio.jpg |
 | Health, items, money | None | N562 |
 
-Players praise this: "clever use of diegetic UI" (P755), which means that the display is part of the world. The three pictures with hands show no written text at all.
+One player praises this as "clever use of diegetic UI" (P755), which means that the display is part of the world. The three pictures with hands show no written text at all.
 
 "Minimum HUD" (since September 2016) hides dot and signs. Whoever turns them off no longer learns that a note can be read or an object kept (N808).
 
@@ -85,6 +85,7 @@ About 35 to 40 of the 1,000 bad reviews name sickness (own count while reading).
 4. **Rules of the body don't fit.** "why this guy can climb up an 8 foot wall, but can't step over a 1 foot tall rock or bush" (N880).
 5. **Putting things down.** Objects fall to the floor instead of standing where you want them (N362).
 6. **A lock you must finish.** Once at the number lock you can only open it, not step back (N362).
+7. **Sent to bed by accident.** A key that skips forward to the bed can end a walk against your will (N698).
 
 ## What a new game can take from this
 

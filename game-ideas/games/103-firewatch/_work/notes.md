@@ -78,11 +78,51 @@ IMPORTANT: on this computer WebSearch gives ONLY page titles and addresses, no s
 - Day of the lake: P416 says day 2, P617, P557 and P922 say day 1. Free roam: Delilah's tower not reachable (P164), P497 only comes to the cliff opposite.
 - Fire finder in the tower is named but never used (N644, N933, N935).
 
+## First repair (27 December 2026)
+
+The checker's report `checks/103-1.md` had 15 gaps; all were looked up in `_work/reviews/raw.jsonl` and mended. Two WebSearch calls were made: age rating (title of the GOG shop: 17+; two ESRB pages without a rating in the title) and prizes (Game Developer: Inside, Overwatch and Firewatch lead the GDC 2017 nominations; no title says what Firewatch won). Nothing was fetched.
+
+### Word lists behind the keyword figures in 08 and 09
+Regular expressions, case ignored, searched in the whole text of the 1,000 bad and 996 good reviews. The first writer's lists were not kept, so the figures of points 08-4, 5, 6, 7, 9, 10, 14 and 09-4, 5, 8 were counted anew with these lists. The older figures for ending, length, choices, voices, look, music and dialogue are the first writer's and stand unchanged; their lists are lost.
+
+| Subject | Bad | Good | Pattern |
+|---|---|---|---|
+| atmosphere | 168 | 299 | `atmosph&#124;атмосф&#124;氛围&#124;氣氛&#124;气氛&#124;atmosf&#124;ambian&#124;ambient&#124;雰囲気&#124;immers&#124;погруж&#124;代入&#124;sumerg&#124;imers&#124;klimat` |
+| tension | 119 | 166 | `tension&#124;tense&#124;suspens&#124;suspense&#124;саспенс&#124;напряж&#124;紧张&#124;懸疑&#124;悬疑&#124;paranoi&#124;паранои&#124;creepy&#124;scary&#124;scared&#124;spann&#124;tensión&#124;suspenso&#124;gerilim&#124;惊悚&#124;恐怖` |
+| themes (escape, lonely, guilt) | 62 | 243 | `escap&#124;run(ning)? away&#124;ran away&#124;lonel&#124;solitud&#124;solid[aã]o&#124;soledad&#124;einsam&#124;fuir&#124;fuite&#124;huir&#124;fug[ai]&#124;одиноч&#124;сбежа&#124;убежа&#124;побег&#124;бегств&#124;逃避&#124;逃离&#124;孤独&#124;孤獨&#124;guilt&#124;вин[аы]\b&#124;kaç(ış&#124;mak)&#124;yalnız&#124;samotn&#124;uciecz&#124;flee&#124;flucht` |
+| opening | 120 | 110 | `prolog&#124;opening&#124;intro\b&#124;introduc&#124;beginning&#124;first (5&#124;10&#124;15&#124;ten&#124;five&#124;few) minutes&#124;пролог&#124;вступлен&#124;предыстор&#124;начал[оае]&#124;开头&#124;开场&#124;序章&#124;開頭&#124;anfang&#124;début&#124;comienzo&#124;principio&#124;początk` |
+| map, compass | 190 | 165 | `\bmap&#124;compass&#124;карт[аыуе]\b&#124;картой&#124;компас&#124;地图&#124;地圖&#124;指南针&#124;指南針&#124;mapa&#124;brújula&#124;bússola&#124;boussole&#124;\bcarte\b&#124;\bkarte\b&#124;kompass&#124;harita&#124;pusula&#124;迷路&#124;навига&#124;navigat` |
+| humour | 49 | 90 | `humou?r&#124;funny&#124;hilarious&#124;joke&#124;witty&#124;\bpun(s)?\b&#124;banter&#124;юмор&#124;шут&#124;幽默&#124;笑话&#124;搞笑&#124;humor&#124;drôle&#124;lustig&#124;witzig&#124;divertid&#124;gracios` |
+| additions (tour, free roam) | 17 | 39 | `free.?roam&#124;audio.?tour&#124;commentary&#124;自由行&#124;自由漫步&#124;原声之旅&#124;свободн\w+ (прогул&#124;режим&#124;игр&#124;блужд)&#124;комментари\w+ разраб&#124;modo libre&#124;modo livre&#124;开发者评论&#124;comentarios de los desarrolladores` |
+| flirting | 28 | 34 | `flirt&#124;флирт&#124;调情&#124;暧昧&#124;曖昧&#124;撩&#124;出轨&#124;affair\b&#124;cheat(ing&#124;s)? on&#124;infidel&#124;渣男` |
+| animals | 15 | 24 | `wildlife&#124;animals&#124;животн&#124;动物&#124;動物&#124;animales&#124;animais&#124;animaux&#124;\btiere\b&#124;zwierz` |
+| back and forth | 30 | 15 | `back.?and.?forth&#124;backtrack&#124;来回&#124;跑来跑去&#124;туда.?сюда&#124;туда.?обратно&#124;hin und her&#124;回头路&#124;ida y vuelta&#124;折返` |
+| walking simulator | 176 | 193 | `walking.?sim&#124;симулятор\w* ?ходьб&#124;ходилк&#124;бродилк&#124;步行模拟&#124;走路模拟&#124;步行模擬&#124;simulador de camin&#124;simulador de andar&#124;yürüme sim&#124;simulateur de marche&#124;laufsim` |
+| photos | 31 | 47 | `photo&#124;camera&#124;фото&#124;照片&#124;相机&#124;相機&#124;foto&#124;拍照` |
+
+(`&#124;` stands for the upright stroke, because of the table.)
+
+Read again by chance: themes 30 good hits (about 16 mean it); long walks 50 of 183 bad hits with a wider list (about 30 complain); all 53 bad hits for achievements (22 report faults, besides N41); all 28 bad hits for flirting (about 16 complain); all hits for the additions and all 47 good ones for photos.
+
+The wider list for long walks: `back.?and.?forth|backtrack|walk(ing|ed)? (back|from|for|all|across|so|around|the same|and walk)|long walk|walks|fast.?travel|来回|跑来跑去|跑路|赶路|走路|回头路|折返|туда.?сюда|туда.?обратно|ходить|бегать|hin und her|laufwege|ida y vuelta|trajet|aller.?retour|point a|tedious|slow|traver`
+
+### Choices and walking in the bad portions (keyword hits, not read again)
+The writer's notes had no such counts for the portions 02, 07 and 08. In order 01 to 08, words for choice, decision, linear, consequence: 28, 21, 36, 34, 28, 35, 28, 33. Words for long walks, back and forth, tedious ways: 12, 13, 18, 24, 14, 19, 9, 16.
+
+### Hours for one run
+A script took the first figure with the word hours (several languages) from each review: 363 reviews between 1 and 15 hours; 3 to under 4: 85, 4 to under 5: 114, 5 to under 6: 76, 6 to under 7: 34, 7 to under 8: 15. Not read one by one.
+
+### Corrected on the way, not named by the checker
+- N718 names no price; replaced by N720, P735, P738 (90 percent off, January 2024). P81 and P422 tell two different theories. P97 and P290: side street or main road is the choice for walking the dog after the robbery, not a way home.
+- "Asks them not to look for him" (Ned's tape), "gets out of the cave", "a lift in a car park", an age for Brian: no source, taken out.
+- N362 compares Ned with "two policemen"; it isn't clear if they belong to this game, so it was not used.
+
 ## Problems and blockers
-1. No outside website and no new picture could be opened on this computer (network settings). No wiki, guide, press review, developer blog, talk, key list or award page was read. gm page and gm add were not used.
-2. WebSearch gave only titles and addresses; all 12 calls are used. What stands in a title is marked as such; nothing was taken from a summary.
-3. Only 7 pictures (all from the Steam shop page). Missing: menus, options, dialogue choices on screen, tower inside, characters, caves inside, night, smoke of the last days, credits with photos.
+1. No outside website and no new picture could be opened on this computer (network settings refuse them all; final). No wiki, guide, press review, developer blog, talk, key list or award page was read. gm page and gm add were not used, neither for the manual nor for its first repair.
+2. WebSearch gave only titles and addresses. Fourteen calls in all: twelve for the manual, two for the repair (the checker made three of its own). What stands in a title is marked as such; nothing was taken from a summary.
+3. Only 7 pictures (all from the Steam shop page). Missing: menus, options, dialogue choices on screen, tower inside, characters, caves inside, night, smoke of the last days, credits with photos. `gm check` therefore still names one gap: 04 points to only 7 pictures. It can't be mended here.
 4. No press review opened, so no press quotes. Only score: Metacritic 81 as shown on Steam.
-5. Not found: age rating, scores of single magazines, names of the five hidden achievements, full list of caches, notes, books and tapes, contents of day 3, 9, 33 and others, console key layout, list of music tracks, sales after 1 million, film plans.
-6. Players disagree about the day of the lake scene and about the number of answers (3 or 4). Both stand in the manual.
-State: all 13 files written, quotes and check run on 2026-12-27; only gap left is the number of pictures (7). Next: check by a fresh teammate.
+5. Not found: rating of ESRB, PEGI and USK (GOG says 17+), scores of single magazines, which prizes were won, names of the five hidden achievements, full lists of caches, notes, books, tapes and animals, contents of days 3, 9 and 33, where the axe lies, console key layout, list of music tracks, sales after 1 million, film plans, snow.
+6. Players disagree about: day of the lake scene, size of the camera's film, tools in Free Roam, rain, Delilah's past, seat of the turtle, number of answers. All versions stand in the manual and in 12, "Where sources disagree".
+7. Whether the makers' photo service still works in 2026 is not known; in April 2022 it gave one player an error (P560).
+State: all 13 files written on 2026-12-27; first check found 15 gaps; first repair done the same day. Next: second check by a fresh teammate.
