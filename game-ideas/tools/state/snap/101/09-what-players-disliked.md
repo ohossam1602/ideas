@@ -46,7 +46,7 @@
 
 **How often:** 44 of 100 bad reviews, 19 of 100 good ones.
 
-**Why:** Placing pictures has nothing to do with saving the climate (N89, P803); the figures stay names (N191, P215); wrong science spoils belief (12 reviews, see 05).
+**Why:** Placing pictures has nothing to do with saving the climate (N89, P803); the figures stay names (N191, P215); wrong science spoils belief (13 reviews, see 05).
 
 > "A game mechanic in search of a story." (N394)
 
@@ -56,7 +56,7 @@
 
 **What exactly:** Jessie comments on everything, jokes in a serious world, gives answers away. Cait and Jessie praise the player for trifles.
 
-**How often:** 32 of 100 bad reviews, 7 of 100 good ones. Strongest in the first half hour; some gave the game back because of it (N9, N126, N256, N406).
+**How often:** 32 of 100 bad reviews, 7 of 100 good ones. Strongest in the first half hour; some gave the game back because of it (N9, N256, N406) or stopped (N126).
 
 **Why:** It breaks the quiet and treats the player like a child (N196, N494, N643). It can't be switched off person by person (09-12).
 
@@ -84,11 +84,11 @@
 
 **How often:** 14 of 100 bad reviews, 7 of 100 good ones. For several it is the only reason for the bad mark (N8, N37, N118, N143, N179).
 
-**Why:** The game was calm for five hours and now becomes another game (N122, N682); the rule of free rewinding is broken (N337, N394); learning the way by heart is no puzzle (N715, P587).
+**Why:** The game was calm for five hours and now becomes another game (N122, N682); the rule of free rewinding is broken (N337, N394); learning the way by heart is no puzzle (N715, P587); and whoever misses a thing on the way is stuck (N541, N635, N705).
 
 > "You are given a five-minute timer to rush through a dozen puzzles, rewinding does not reset the clock, and there are no checkpoints." (N682)
 
-**Changes since:** The clock could be switched off from the start (P32, P63 in July 2023), but many learn of it too late (N394, N440, N715). Still complained of in late 2026 (N705, N715, P972).
+**Changes since:** The clock could be switched off from the start (P32, P63 in July 2023), but some learn of it too late (N394, N440, N715). Still complained of in late 2026 (N705, N715, P972).
 
 **For a new game:** The finale must use the strengths that made people stay. If a clock, then with a stop after each puzzle.
 
@@ -144,7 +144,7 @@
 
 ### 12. Voices over voices, and one slider
 
-**What exactly:** Up to three speakers at once; muting one mutes all; phones ring on.
+**What exactly:** Up to three speakers at once; muting one mutes all; phones ring loudly and start again at each restart of the level (P53, N207, P800).
 
 **How often:** whole count: 11 reviews on overlapping (see 06); 3 on the shared slider (N246, N374, N404).
 
@@ -158,7 +158,7 @@
 
 ### 13. Collections without a word
 
-**What exactly:** Nobody tells you that there is something to collect, that it changes from chapter to chapter, or in which level something is missing. Now and then a find doesn't count.
+**What exactly:** Nobody tells you that there is something to collect, that it changes from chapter to chapter, or in which level something is missing. Now and then a find doesn't count. One collection made a game of 5 to 10 hours into one of more than 25 for a player who wanted no guide (P740).
 
 **How often:** single voices: N43, N282, N541, N685, P23, P90, P249, P412, P582, P953.
 
@@ -185,16 +185,32 @@
 | Fault | When | Source |
 |---|---|---|
 | Save lost, or wrong one deleted | June and November 2025 | N471, N575 |
-| Stuck in chapter 2 even after starting anew | February 2025 | N416 |
+| The game doesn't start at first, then stutters | January 2026 | N612 |
+| It must be started three times, each time one plays | November 2026 | N722 |
+| Rare crashes | July 2026 | P853 |
+| Stuck after chapter 2 with every level done, also after starting anew | February 2025 | N416 |
+| A level that can't be solved until one leaves it and enters again | August 2023 | P78 |
 | Film can't be copied | July 2023, mended August 2023 | N29; Steam news, 2023-08-08 |
-| Falling through the floor or thrown about when the last level changes its map | July 2023; the fall was mended in August 2023 | N55, P36; Steam news |
+| Falling through the floor or thrown about when the last level changes its map | July 2023; the fall in the last level was mended in August 2023, but in February 2025 one player fell through the floor of chapter 2 over and over and couldn't go on (N417) | N55, P36; Steam news |
 | Photos vanish, mended by restarting the level | April 2026 | N636 |
 | Stutter, slowness | 2023 to September 2026 | N612, N700, P36, P832 |
 | Shimmering surfaces with AMD cards | August 2025 | N513 |
 | Achievement "Nope Bridge" doesn't come | October 2025; its trigger was improved in November 2025 | N554; Steam news |
 | Some achievements can't be got | April 2026 | P800 |
 
-**How often:** 3 of 100 bad reviews name technical faults. **Why:** The world is cut anew all the time, which is heavy work (P319, N659; partly a guess). **For a new game:** test long sessions with very many placed pictures, and keep a second copy of every save.
+**How often:** 3 of 100 bad reviews name technical faults. Two more call the game buggy without saying how (N409, N607). Eight say on the contrary that they met no fault (P11, P14, P50, P115, P172, P244, N657) or almost none (P48). **Why:** The world is cut anew all the time, which is heavy work (P319, N659; partly a guess). **For a new game:** test long sessions with very many placed pictures, and keep a second copy of every save.
+
+### 16. Placing is fiddly
+
+**What exactly:** One knows the answer, but the picture won't sit right: the angle is a little off, the piece stands too far away, the edge is too steep to walk on. No outline shows how a carried thing will lie.
+
+**How often:** whole count: 12 of 1,732 reviews (N101, N208, N234, N464, N599, N659; P153, P176, P185, P587, P740, P970), found with words for fiddly, exact, angle, distance, lining up and jumping in English, Russian, Chinese, Japanese, German, French and Spanish; a complaint in other words may be missing. Others say the opposite: one needn't fit things exactly (P212), and it hardly ever feels clumsy (P818).
+
+**Why:** Distance is hard to judge from a flat picture (P185, P153); a trial costs film (N208); some levels want nearly perfect shots (N464); walking on crooked pieces means jumping until it works (P970, N101). With the clock at the end it frustrates one player even more (N599). A puzzle should be solved once the thought is right, says P587.
+
+> "these puzzles require fiddly execution, placing snapshots just so, even if you understand what you're supposed to be doing" (N659)
+
+**For a new game:** Show before placing where the piece will end, let near misses snap into place, make edges climbable, and give the film back at once.
 
 ### Smaller things
 
@@ -210,7 +226,8 @@
 | Point | Reason | Reviews |
 |---|---|---|
 | First half hour | voice, "that's all?", dizziness | N126, N256, N450, N479 |
-| Before two hours | too easy, money back | N66, N104, N377 |
+| Before two hours | too easy or too short, money back | N66, N104, N377 |
+| Chapter 2 | a fault in the program, no going on | N416, N417 |
 | Chapter 4 or 5 | bored, new rules feel wrong | N631, P685 |
 | Last level | clock | N8, N118, N122, N334, N338 |
 | Before the farewell | don't want to do it | N475 |

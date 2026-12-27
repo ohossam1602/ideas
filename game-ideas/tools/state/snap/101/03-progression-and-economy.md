@@ -37,7 +37,7 @@ The share that saw the end is not in the saved list. Many copies come from sales
 
 - New idea every three to four levels; each is dropped soon after (N3, N426, N606).
 - Chapter 3 is the longest and feels samey to some (P73, P129).
-- Chapter 1 and 2 are "tutorial" to several players (P736, P587, N197).
+- Chapter 1 and 2 are "tutorial" to three players (P736, P587, N197).
 - A steep step at the very end (N101, P19).
 
 | Player says | Time for the whole game |
@@ -60,9 +60,9 @@ The game saves by itself when you leave (P128). It remembers levels solved, not 
 | 29 December 2025 | free on Epic | search titles, 2026-12-27; P877 |
 
 - "Too short for the price" is the third most common complaint: 35 of 100 bad reviews and 15 of 100 good ones in our chance sample.
-- What players call fair: 5 dollars (N171, N251), 5 to 10 (N71), 10 to 15 (N154, P52), 15 to 20 (P158). Some pay the full price gladly (P5, P73, P163).
+- What players call fair: 5 dollars (N171, N258), 5 to 10 (N71), 10 to 15 (N154, P52), 15 to 20 (P158). Some pay the full price gladly (P5, P73, P163).
 - No add-ons for money were found, apart from the soundtrack (9.99). Players beg for more levels, also for money (P83, P191, P207).
-- 29 reviews hold the word "refund" in English (keyword hits, not all read). Several finished most of the game within Steam's two hours for giving back (N66, N104, N77).
+- 29 reviews hold the word "refund" in English (keyword hits, not all read). Some saw most of the game within Steam's two hours for giving back (N66, N104); N77 just missed them.
 
 ## Fair or unfair
 

@@ -29,7 +29,7 @@ Written on 2026-12-27. **No website could be opened from the computer on which t
 | Story and end | N41, N43, N57, N704, P877, P909, N647, P566 |
 | Names of the researchers | P816, N57, N337, P615 |
 | Styles and hidden pictures | P439, P62, P453, P314, P942 |
-| Last level | N337, N577, P587, P867, P128, P803 |
+| Last level | N337, N577, N541, N667, P37, P62, P244, P587, P867, P128, P803 |
 | Sound | P816, P412, P336, P74 |
 
 ## Seen only as search results, page not opened

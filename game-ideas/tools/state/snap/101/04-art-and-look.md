@@ -27,7 +27,7 @@ The islands have inner walls but hardly any outer ones, so sky is always in view
 | The real world | burning orange | one dead tree | bare rock | `039-orange-desert-dead-tree.jpg` |
 | Last room | black | none | thin white lines | `038-black-grid-room.jpg` |
 
-The shapes stay the same; plants and sky change colour, concrete stays pale. This is a cheap and strong way to make new worlds. Opinions differ: 25 of 100 good reviews in our chance sample praise the look, but some find every chapter after the first hard on the eyes (N615) or all places alike (N17, N151, N526).
+The shapes stay the same; plants and sky change colour, concrete stays pale. This is a cheap and strong way to make new worlds. Opinions differ: 25 of 100 good reviews in our chance sample praise the look, but some find every chapter after the first hard on the eyes (N615) or all places alike (N17, N151, N526). One calls the ordinary world "rubbery, overly clean, and sometimes oversaturated", a look that gives away the engine (P566); that is what may seem dated first (guess).
 
 **Red is the colour of use.** Teleporters (`021-teleporter-close-up-with-prompt.jpg`), fixed cameras (`019-fixed-camera-on-stand.jpg`) and the last way out are red in every world. Photos are the other sign: square and, in most pictures, grey (`002-black-white-bridge-photo-held.jpg`).
 
@@ -44,7 +44,7 @@ The shapes stay the same; plants and sky change colour, concrete stays pale. Thi
 | Pixel desktop | Windows as thin plates floating before a striped blue wall | `026-desktop-from-the-side.jpg` |
 | Black-and-white photo | The same world without colour, slightly grainy | `009-photo-merged-with-room.jpg`, `015-grey-teleporter-piece-in-pink-world.jpg` |
 
-The style stays on the pieces wherever they go, which players find the most astonishing part (P566, P737).
+The style stays on the pieces wherever they go, which impresses one reviewer more than anything else in the look (P566); another praises how flat drawings are turned into space (P737).
 
 ## Marks of placing
 
@@ -69,14 +69,14 @@ Almost nothing: a tiny ring as aiming point, the held photo, the camera with its
 
 ## Movement and effects
 
-The switch from flat to solid is smooth, and players name it as one of the best moments (N458, P432, P579). When the first world breaks, blocky picture noise comes, then the background peels off in sheets and shows a ball of screens around the player (P434, N704).
+The switch from flat to solid is smooth, and two players praise just that (P432, P579). When the first world breaks, blocky picture noise comes, then the background peels off in sheets and shows a ball of screens around the player (P434, N704).
 
 ## Performance
 
 | Date | What | Source |
 |---|---|---|
 | 2023-10-24 | "Verified" for Steam Deck | Steam news |
-| 2024 to 2026 | Steam Deck: "50-60 FPS" nearly always (N636, 2026-04), 60 with four hours of battery (P393, 2024), a steady 30 with dips in a lift between levels (P184, 2024) and at high settings (P846, 2026) | reviews |
+| 2024 to 2026 | Steam Deck: "50-60 FPS" nearly always (N636, 2026-04), 60 with four hours of battery (P393, 2024), a steady 30 with dips in a lift between levels (P184, 2024), dips at high settings (P846, 2026) | reviews |
 | 2025-11-12 | Faster placing of photos, "greatly" so in the last level; less memory | Steam news |
 | after that | Still reports: stutter (N612, 2026-01; N700, 2026-09), heavy slowdown from the middle of the game, cured by switching VSync off (P832, 2026-06), world slow after about ten photos (N659, 2026-06) | reviews |
 

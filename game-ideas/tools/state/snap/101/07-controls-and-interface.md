@@ -9,7 +9,7 @@ A full key list and pictures of the menus were not found: the Steam material hol
 | Walk | W A S D | `001-first-terrace-and-move-prompt.jpg` |
 | Look | mouse | P777 |
 | Use, pick up, pet, teleport | E | `021-teleporter-close-up-with-prompt.jpg`, `022-petting-prompt-and-log-player.jpg`, P13. One reviewer says F for petting (P65) |
-| Rewind | R, hold | P587 |
+| Rewind | R (whether pressed or held is not found) | P587 |
 | Jump, raise and turn a picture, take a photo | keys not found | |
 | Run | not in the game; a dead "run" entry was taken out of the key list in August 2023 | Steam news, 2023-08-08; N694 |
 
@@ -22,10 +22,10 @@ A full key list and pictures of the menus were not found: the Steam material hol
 
 | Good | Clumsy |
 |---|---|
-| Placing is quick, smooth and exact (N593, P432) | Lining up at a slant is fiddly: you know the answer and can't hit it (P587, N464) |
-| Rewinding saves every slip | No outline shows where a carried thing or a turned photo will end; film is wasted (N208) |
+| Placing is quick, smooth and exact (N593, P432) | Lining up is fiddly for some: you know the answer and can't hit it (P587, N464; twelve reviews, see 09-16) |
+| Rewinding saves every slip; one finds even that unhandy (P412) | No outline shows where a carried thing or a turned photo will end; film is wasted (N208) |
 | Few keys, small levels | Walking is slow and can't be sped up (N99, N233, N577, N694, P396) |
-| | Jumps need a little pull-up at edges (P73); you slide on slopes (N694); the body feels stiff or floating (P89, N599) |
+| | Jumps need a little pull-up at edges (P73); you slide on slopes (N694); the body feels stiff or floating (P89, N599); a Japanese player says of the last level that the controls can't be called good (N430) |
 
 ## On the screen while playing
 

@@ -36,7 +36,7 @@
 
 **How often:** 25 of 100 good reviews praise the look.
 
-**Why:** Quiet colours and corners that seem lived in; many take pictures as wallpaper (P65, P393). The styles keep their nature in depth, which amazes (P566, P737).
+**Why:** Quiet colours and corners that seem lived in; two find the views as pretty as wallpapers (P65, P393). The styles keep their nature in depth, which amazes (P566, P737).
 
 > "It makes being in them more precious and delightful." (P59)
 
@@ -46,7 +46,7 @@
 
 **What exactly:** The striped cat who waits in every level, speaks softly, can be petted and looks after you.
 
-**How often:** 15 of 100 good reviews. 20 of all 1,732 write the slogan "Justice for Cait" (word count).
+**How often:** 15 of 100 good reviews. 21 of all 1,732 write the slogan "Justice for Cait" (own count, see 05).
 
 **Why:** He takes away the loneliness of puzzle games (P975); his voice is warm (P909, N258); petting becomes a small habit after each level (P33, P59).
 
@@ -128,7 +128,7 @@
 
 ### 11. Winding back
 
-**What exactly:** Hold a key and undo as much as you want.
+**What exactly:** Press a key and undo as much as you want.
 
 **How often:** 2 of 100 good reviews name it; few write about it. Words for rewinding stand in 32 of 1,000 good and 18 of 732 bad reviews (keyword hits; of 12 looked at, five praise it).
 
