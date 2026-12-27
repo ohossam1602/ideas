@@ -1,0 +1,13 @@
+# Pictures
+
+For study only: never use these in a game, a shop page or anything public.
+
+| File | Kind | What it shows | What an artist or designer can learn | Source |
+|---|---|---|---|---|
+| 001-desktop-with-search-clip-and-database-checker.jpg | interface | The whole pretend desktop at work: icons for Log Off, two text files and the rubbish bin on teal wallpaper, the purple search window with MURDER typed in, one opened clip with length, user tag and two buttons, a row of stored clips, and the Database Checker grid with four coloured cells | One screen explains the whole game: ask, open, tag, store, and see how much is still hidden. Unseen results carry a yellow eye, so new and old are told apart at a glance | https://store.steampowered.com/app/368370/ |
+| 002-orange-top-loose-hair-first-evening.jpg | character | The woman in the third interview, 27/06/94 at 20:57:05, orange top, loose dark hair, arms on the table, plastic cup in front, looking off to the left; room plate MT-ROOM 3 and date plate top right | One fixed camera, one strong colour and the clock in the picture are enough to place a clip in time without any menu | https://store.steampowered.com/app/368370/ |
+| 003-white-shirt-subtitle-and-scrub-bar.jpg | play | The last interview, 03/07/94 at 12:05:15, INT-ROOM B: loose hair, pale shirt with rolled sleeves, folded hands, cold blue wall, the subtitle "Please.", and the blue play bar with an X along the top | New room, new colour, fewer things on the walls: the same person feels accused. The controls of the player are made of the same crude blocks as the old computer | https://store.steampowered.com/app/368370/ |
+| 004-empty-meeting-room-chair.jpg | place | The same meeting room at 20:57:36, half a minute later, with nobody in the picture: blue chair, empty shelves, cup on the table | A clip where nobody speaks still tells something. The empty room shows how little a set needs: a table, a chair, a shelf, a cup | https://store.steampowered.com/app/368370/ |
+| 005-orange-top-tied-hair-photo-and-jug.jpg | character | The same evening at 21:00:56: hair now tied back, hand at the neck, necklace, looking down at a photograph on the table, a water jug in front | Hair, jewellery and one new object on the table are clues without words; the change within four minutes makes the viewer look twice | https://store.steampowered.com/app/368370/ |
+
+Fewer than 50 because the store page holds only five pictures, the collector had found no others, and the network of this computer refuses every other source of pictures. Not shown anywhere here: the settings, the two text files, the chat window, the board game, the face in the glass, the credits.
