@@ -25,7 +25,8 @@ Keys can be changed, but some signs on the screen keep the old ones (N880). One 
 | Fact | Source |
 |---|---|
 | Full controller support | Steam |
-| Since December 2021 recognised by themselves: DualShock 3 and 4, DualSense, Xbox 360, Xbox One, Xbox Series, Switch Pro (wireless only) | patch notes |
+| DualShock 4 works on Windows without help since May 2018 | patch notes, 21 May 2018 |
+| Since December 2021 recognised by themselves, without programs by others: DualShock 3 and 4, DualSense, Xbox 360, Xbox One, Xbox Series, Switch Pro (wireless only) | patch notes |
 | Signs on the screen change with the device you touch | patch notes |
 | Option "Ignore Other Input Devices" on the page Keyboard Controls, for devices "that you would rather it ignore". That it was made against drifting sticks is a guess (N99 tells of such a fault) | patch notes, 12 February 2016 |
 | R2 uses things on a PlayStation pad | N966 |
@@ -40,7 +41,7 @@ Early on, the view drifted to the left with some Xbox One pads (N99); one review
 | Small dot in the middle | Changes shape over things you can use; can be hidden | P617, patch notes |
 | Key names | Appear beside the object | N808 |
 | Answers | Usually three lines; "each response is on a timer" (N756) | P430, N756 |
-| Task | One line | N801 |
+| Task | Appears with the compass when the map is opened (P96). N801 speaks of a "quest" message on the screen that never changed, a fault. The shop picture with the open map shows no such line | P96, N801, 002-map-and-compass-in-hands.jpg |
 | Map and compass | Held in the hands, no corner map | 002-map-and-compass-in-hands.jpg |
 | Radio | Held up in the left hand, red lamp | 003-radio-in-hand-at-dusk.jpg, 005-cave-mouth-with-radio.jpg |
 | Health, items, money | None | N562 |

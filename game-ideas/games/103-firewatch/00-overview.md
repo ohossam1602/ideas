@@ -23,7 +23,7 @@
 | Sales | More than one million copies by January 2017; 54 percent of them on PC (headlines only) | VideoGamer, GameSpot, GodisaGeek, DSOGaming as search results |
 | Critics | Metacritic 81 for the PC version | shown on Steam, 2026-12-25 |
 | Players' reviews | 91,049 good and 9,499 bad, that is 91 percent good | Steam, 2026-12-25 |
-| Awards | Prizes at the GDC Awards, according to a headline of 2017; another headline names it among the games that led the nominations there (articles not opened). Which prizes was not found, also not in a second and third search. One player speaks of "13 separate awards" (N622) | Looper and Game Developer, search results |
+| Awards | Prizes at the GDC Awards, according to a headline of 2017; another headline names it among the games that led the nominations there (articles not opened). Which prizes was not found, also not in a second and third search. One player speaks of "13 separate awards" (N622), another has heard of a nomination at The Game Awards 2016 (P385) | Looper and Game Developer, search results |
 | Achievements | 10 | Steam |
 
 The monthly share of good reviews fell twice for reasons to note. In February 2016 it was 82 percent; the bad reviews of those weeks speak mostly of the ending and the length. In September 2017 it dropped to 51 percent (1,176 good, 1,120 bad), not because of the game but because of a dispute between the studio's head and a famous video maker (see 09-10). In December 2026 it stood at 90 percent.

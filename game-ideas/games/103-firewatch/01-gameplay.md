@@ -8,12 +8,12 @@ Firewatch is a story walked through in the first person. There is no fighting, n
 
 | Question | Answer |
 |---|---|
-| Goal now | One written task at a time on the screen (review N801) |
+| Goal now | One task at a time; it appears together with the compass when you open the map (P96). N801 calls it the "current 'quest' message" on the screen, which stuck for them as a fault |
 | Goal of the game | Reach the end of the summer and learn who is watching |
 | Can you lose | No. Players say you can't die or fail (reviews N206, P879). Falls and blows happen only where the story wants them |
 | Difficulty levels | None found. The only setting that changes the challenge is hiding your own position on the map (reviews P15, P478, P481) |
 | Endings | One. If you don't take the rescuer's hand and wait about two minutes, the helicopter leaves without you; players call it a hidden second ending and are not sure if it is meant (reviews P290, P345) |
-| Do choices matter | They change what is said, some later remarks and small details, never the course of the story. The largest choice inside the story shows it: Delilah wants Henry to burn down the research camp (P803). You may do it or refuse, but whoever refuses sees it burn all the same: "If you don't, it'll coincidentally start anyway because reasons." (N23; also N926) |
+| Do choices matter | They change what is said, some later remarks and small details, never the course of the story. The largest choice inside the story shows it: Delilah wants Henry to burn down the research camp (P803). You may do it or refuse, but whoever refuses sees it burn all the same: "If you don't, it'll coincidentally start anyway because reasons." (N23; also N926). Two more choices come out the same way. Delilah asks whether to tell the police about the missing girls; even after a yes she doesn't do it (N799, N941). And when she sends Henry for something, apparently a new radio, he may go to find out who is watching them instead; the end stays the same (N843) |
 
 ## Systems
 
@@ -57,7 +57,7 @@ This is the heart of the game.
 
 - Small objects can be picked up, turned, zoomed, thrown or kept. Kept things later stand on the desk in your tower (reviews N37, N808). One player could not keep all: "i spent 2 hours collecting rocks and pinecones only to have them deleted from my home" (N844).
 - There is no list of belongings you can open (reviews N389, P617).
-- Few things have a use. Books show only covers, collecting brings no reward (review P557), the fishing rod can't fish (reviews N54, N225, N433), and the great Osborne Fire Finder in the middle of the tower is explained but never used (reviews N644, N933, N935).
+- Few things have a use. Books show only their covers, front and back, collecting brings no reward (review P557), the fishing rod can't fish (reviews N54, N225, N433), and the great Osborne Fire Finder in the middle of the tower is explained but never used (reviews N644, N933, N935).
 - The torch comes late and is hardly needed (reviews N28, N29).
 - Your wedding ring lies on the desk at the start of each new day (review N276); you may put it on before you go out (review P164).
 - Things with a small use of their own: the girls' stereo can be thrown into the lake (P167, P313) or carried about while it plays (P325). It is the clearest example of what the loose objects are for: pranks without a result. After the break-in you board up the windows of the tower (N33). In the boy's castle the fallen toys and five flags can be put back in their places, and nothing happens (N81).
@@ -78,7 +78,7 @@ The hour is fixed by the story, not by a clock. On a long day the light changes 
 
 ### 8. Physics
 
-Small things fall and roll, and you can throw them. That is all. Until December 2021 turtles and beer cans could fall through the ground (patch notes). On fast computers the hero's own movement breaks (see 09-6).
+Small things fall and roll, and you can throw them. That is all. Until December 2021 turtles and beer cans could fall through the ground (patch notes); one player still saw objects do so in October 2024 (N801). On fast computers the hero's own movement breaks (see 09-6).
 
 ## Behaviour of the others
 
@@ -128,7 +128,7 @@ Players disagree on the day count: P416 calls the lake "Day 2", P557 and P617 pl
 | Tension | Empty space, a sound cue and one thing out of place | Your tower ransacked and the sheets gone; a clipboard with your own words |
 | Tension | Your only friend can't help you, only listen | The fenced camp, where she urges you to leave quickly (review P52) and then shouts that you should burn it (P803) |
 | Fear without danger | You don't know that nothing can hurt you: "played it scared shitless, only for nothing to happen" (P725) | Night walks, the cave |
-| Laughter | You report nonsense and she takes it up | Naming the turtle, the raccoon tale, the name Pork Pond |
+| Laughter | You report nonsense and she takes it up | Naming the turtle, the raccoon tale, the name Pork Pond; Henry claims an emergency so that he may use the cable car, and Delilah plays along although she knows better (P7); he says that he is in a tornado and must be fetched (P313) |
 | Satisfaction | Reading the map right without a marker | "a map that doesn't show your direction, and a compass" (P25) |
 | Satisfaction | Tools reopen old paths | A felled tree as a bridge |
 | Sadness | Two people who like each other and don't meet | Her empty, tidy room on the last day |

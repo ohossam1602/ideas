@@ -96,7 +96,8 @@ First person, near the ground. You see your arms, and your body when you look do
 | Point | Finding | Source |
 |---|---|---|
 | Lowest demands | Intel Core i3 with 2 GHz, 6 GB memory, GeForce 450 with 1 GB, DirectX 11, 4 GB of disk | Steam |
-| Frame drops when looking at a thing you can use | Reported 2017 and 2018, mended in May 2018 | N201, N208, patch notes |
+| Frame drops when looking at a thing you can use | Reported in April 2018, mended in May 2018 | N201, patch notes |
+| Frame drops in general | Told from 2016 to 2022, also after the patch of May 2018 | before: N54, P33, N108; after: N208, N239, P264, N329, P370, N623 |
 | Stutter while new parts of the forest load | Still reported | P407, N610, N715 |
 | More than 60 frames per second | Breaks walking (09-6) | N715, N999 |
 | Texture faults near the station | Still seen in 2023 | N698 |

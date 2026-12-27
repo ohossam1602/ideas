@@ -24,6 +24,10 @@ The summer has 79 days, but only five to seven of them are played at length (rev
 | 77 | Raccoon in the old house; the receiver leads to a backpack with a cave key | tracking by beeps | P96, N409 |
 | 78 | Cave 452: somebody locks Henry in; then the boy's body in the depth | dark cave, truth | N415, N593 |
 | 79 | Smoke everywhere, the receiver leads to the father's hideout, long walk to the cable car, Delilah's empty tower, last talk, helicopter | end | P52, N138, P465 |
+| not found | The girls are reported missing, and Delilah asks whether to tell the police (N799, N941) | a choice that she undoes | N799, N941 |
+| not found | Henry picks up supplies and is to take only those dropped for him (N953) | a small task | N953 |
+| not found | Delilah says by radio that she sees him through her binoculars, but he isn't back at his tower yet (P483, see 05) | fear | P483 |
+| not found; after the axe by P422, so probably 76 or 77 (guess) | Delilah has put a new radio in the far south without meeting him (P81); Henry may fetch it or go to find out who is watching them instead (N843) | a fork in the road | P81, N843, P422 |
 
 ## Places
 
@@ -42,7 +46,7 @@ Names marked with a star are printed on the map in 002-map-and-compass-in-hands.
 | Pork Pond * | Small pond in the south; the name comes from a talk with Delilah | joke that becomes a map name |
 | Trail to Thorofare trailhead * | South-east edge | the way Henry came in |
 | Burnt forest | Dead trunks, young pines, pink flowers (006-burnt-forest-low-sun.jpg, 007-burnt-forest-red-sunset.jpg) | passage, mood |
-| Aspen grove | White trunks, green light (004-aspen-grove-light-shaft.jpg) | the tape of the song Ol' Shoshone belongs here, going by the achievement text "Cavorted among the aspens" |
+| Aspen grove | White trunks, green light (004-aspen-grove-light-shaft.jpg) | the tape of the song Ol' Shoshone belongs here, going by the achievement text "Cavorted among the aspens" (Steam). The tape lies on a small table (P992). P609 lists an archaeological study to be found among the hidden achievements, beside turtle, mailbox and raccoon; probably the same spot (guess) |
 | Cave 452 and other caves | Rocks, darkness, a gate (005-cave-mouth-with-radio.jpg shows a cave mouth) | climax |
 | Wapiti Station | Fence with a locked gate, tent, costly measuring and radio equipment for elk research | false trail |
 | Old ruined house | Fireplace with the raccoon | scare, achievement |
@@ -84,7 +88,8 @@ Names marked with a star are printed on the map in 002-map-and-compass-in-hands.
 | Nature | Pine cones, stones, antlers | Desk decoration |
 | Books | Detective novels; the row "Crime by the Numbers" has at least ten volumes (patch notes, February 2016) | Cover and back only |
 | Notes | Letters between Dave and Ron, search notice for the boy in a supply box (P159), letter in the scouts' area (N654), diary of the father (P168). Names are puns: a ranger is called Forrest Byrnes (P644) | Story beside the story |
-| Personal | Wedding ring, typewriter | Small choices |
+| Supplies | Dropped for the lookouts; take only your own | N953 sees no reason to take the others, since Henry needs neither food nor drink |
+| Personal | Wedding ring; typewriter, at which Henry sits down a few times (N404); pages that he writes, to be read almost every time a new day starts (P838) | The ring is a small choice; the pages are story beside the story |
 | Boy's things | Fantasy map where Two Forks is called "Two Orcs", mountains are volcanoes and caves are fortresses (P271); hints at an "off-brand Dungeons and Dragons" (N756; also P526); toys and flags; a climbing tool (N81) | Portrait of a child who isn't there. Role play with magic and dice is "not for ours", replace by a home-made map and adventure game with neither |
 | Food | Apple slices in Delilah's tower (P52, P146), granola bars (N223), others not named; some of it is spoiled, without any effect (P557) | Can be eaten; no use |
 | Posters | "You are in their country" about bears (P345), others not named | Report |
@@ -92,7 +97,7 @@ Names marked with a star are printed on the map in 002-map-and-compass-in-hands.
 
 Names that players mention: the turtle "Turt Reynolds" (P239, P415, P488, N524) or "bucket jr" (N612); the fire "June fire" (P146, P52, P379); the dog "Chaos" (P146) or, probably, "Bucket" and "Mayhem" (guess from N612 and P307, who speak of a junior).
 
-How many books, notes and boxes there are was not found. The guides named in 12 would hold it.
+There are "more than a dozen books", each with a cover of its own and a readable summary on the back (P596); the exact number was not found, nor how many notes and boxes there are. The guides named in 12 would hold it.
 
 ## Animals
 
@@ -127,7 +132,7 @@ These five visible ones were added later and are optional, so their shares don't
 
 ## Modes
 
-Story, restart of the current day, Audio Tour, Free Roam, Minimum HUD (a display setting). Rules in 01.
+Story, restart of the current day, Audio Tour, Free Roam, Minimum HUD (a display setting). Rules in 01. One player used a "VR Mod", so not a mode of the makers', and found it nice but below what it could be (N655).
 
 ## What is not in the game
 

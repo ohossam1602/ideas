@@ -1,6 +1,6 @@
 # Firewatch: story and characters
 
-This file tells everything, the end included. Sources are the shop page and the players' retellings, mainly P345, P159, P416, P52, P557, N409, N415 and P127; for the opening also P47, P97, P146, P290, P307 and N28, for the camp fire P803, N926 and N23. The files 01 and 02 tell the same matters from the side of play.
+This file tells everything, the end included. Sources are the shop page and the players' retellings, mainly P345, P159, P416, P52, P557, N409, N415 and P127, for single scenes P81, P283, P422, P483, N695, N799, N843 and N941; for the opening also P47, P97, P146, P290, P307 and N28, for the camp fire P803, N926 and N23. The files 01 and 02 tell the same matters from the side of play.
 
 ## World
 
@@ -16,7 +16,7 @@ Henry meets Julia in a bar in Boulder, Colorado. She teaches evolutionary biolog
 
 He arrives at Two Forks in the evening. Delilah, lookout of the next district and his boss, asks by radio what is wrong with him, because people only take this job to get away from something. Soon she sends him after fireworks at Jonesy Lake. He finds cans, clothes and two teenage girls who swim and call him a pervert. On the way home in the dusk a man shines a torch at him and is gone. The tower has been searched, his sheets are stolen.
 
-Then the telephone line lies cut on the ground, with beer cans beside it. The girls' camp is torn apart; a note there blames Henry, and his sheets lie in it. Later the girls are reported missing. Delilah hides from the authorities that Henry met them; she wants no trouble.
+Then the telephone line lies cut on the ground, with beer cans beside it. The girls' camp is torn apart; a note there blames Henry, and his sheets lie in it. Later the girls are reported missing. Delilah asks whether to tell the police. Even if the player says yes, she keeps silent that Henry met them (N799, N941); she wants neither trouble nor extra work (N695). The hidden watcher later tries to blackmail Henry with this silence (N941; P127 tells of the blackmail too).
 
 ### The summer
 
@@ -24,7 +24,11 @@ Weeks pass in a few scenes. Henry eats a sandwich in the evening sun. On the nig
 
 ### The conspiracy
 
-On day 76 she sends him to the lake because of a bear. He finds a clipboard with their own talks written down, and a radio marked with red tape. Somebody hits him from behind; when he wakes, both are gone. Behind a fence they find Wapiti Station: tents, costly equipment, a false report that makes them look like subjects of a trial and like criminals. Delilah loses her nerve and shouts that Henry should burn the camp down (P803). This is the largest choice inside the story: you do it or refuse. Whoever refuses sees it burn all the same (N23, N926), and it could be blamed on them (P127). Henry takes a receiver that shows the way to a hidden transmitter. It leads to a backpack with a key to cave 452.
+On day 76 she sends him to the lake because of a bear. He finds a clipboard with their own talks written down, and a radio marked with red tape. Somebody hits him from behind; when he wakes, both are gone. Now they know that somebody listens to them. Delilah puts a new radio in the far south; she crosses the whole map for it and doesn't meet him (P81). The player may fetch it or go to find out who is watching them instead (N843). Whoever goes to the research station right after getting the axe makes her angry at first (P422). The days of this were not found.
+
+One review opens with a talk that belongs somewhere in these weeks (P483, in own words; day not found): Delilah is glad that he is back so early today, she is looking at him through her binoculars. Henry answers that he isn't at the tower yet but a couple of kilometres away in the forest. So somebody else must be in his tower (conclusion).
+
+Behind a fence they find Wapiti Station: tents, costly equipment, a false report that makes them look like subjects of a trial and like criminals. Delilah loses her nerve and shouts that Henry should burn the camp down (P803). This is the largest choice inside the story: you do it or refuse. Whoever refuses sees it burn all the same (N23, N926), and it could be blamed on them (P127). Henry takes a receiver that shows the way to a hidden transmitter. It leads to a backpack with a key to cave 452.
 
 ### The truth
 
@@ -34,7 +38,7 @@ On the last day everything is full of smoke. The receiver leads to Ned's hideout
 
 ### The end
 
-The girls have turned up; they had stolen a tractor and were in jail (N593, P97). There was no great plan. Delilah is shaken by Brian's death, because she could have prevented it. Henry crosses the canyon in the cable car. She has already flown out. Her room is tidy: slippers, crosswords, tins, a drawing of Henry made from what he told her about himself. They speak a last time by headset. He can ask her to come with him or to meet; she declines gently and tells him to go and see Julia. A masked helper reaches out his hand, the helicopter lifts off, and your photos run beside the names.
+The girls have turned up; they had stolen a tractor and were in jail (N593, P97). There was no great plan. Delilah is shaken by Brian's death, because she could have prevented it. Henry crosses the canyon in the cable car. She has already flown out. Nobody made her go, it was her own wish (P52); her excuse is "I couldn't bring myself to see you in person" (N799). The player can say "Please" and hear her "Alright" (P283) or let her go (P803): the tower is empty either way. Her room is tidy: slippers, crosswords, tins, a drawing of Henry made from what he told her about himself. They speak a last time by headset. He can ask her to come with him or to meet; she declines gently and tells him to go and see Julia. A masked helper reaches out his hand, the helicopter lifts off, and your photos run beside the names.
 
 ### What stays open
 

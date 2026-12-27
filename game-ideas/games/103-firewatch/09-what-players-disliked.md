@@ -23,7 +23,7 @@
 **What exactly:** Many answers, one course. Some answers don't fit what the player wants to say.
 **How often:** Own count: roughly 270 of 1,000, together with complaints about the single path.
 **Why:** The form promises consequences, as in other story games. "Game gives you lots of different dialogue choices which seem like they might change the outcome of the story, but they don't." (N463)
-**The best proof:** The burning of the research camp, the largest choice inside the story: "if you refuse to set the surveillance camp on fire, then Ned just sets it on fire anyways" (N926). N23 calls it "the worst example": "If you don't, it'll coincidentally start anyway because reasons."
+**The best proof:** The burning of the research camp, the largest choice inside the story: "if you refuse to set the surveillance camp on fire, then Ned just sets it on fire anyways" (N926). N23 calls it "the worst example": "If you don't, it'll coincidentally start anyway because reasons." The second proof is the report on the missing girls: the player may say yes to it, but Delilah doesn't make it (N799, N941). N941: "when you make a choice, the writers undo it for you."
 **Quote:** "Umm... None of the above????" (N83)
 **For a new game:** Say early what choices are for, and show the effect soon, even if it is small.
 
@@ -101,11 +101,13 @@
 
 | Fault | State |
 |---|---|
-| Interrupting Delilah stopped the story; days 2, 76, 77 or 78 not ending | mended February and March 2016 |
+| Interrupting Delilah stopped the story; days 2, 76, 77 or 78 not ending | mended February and March 2016, but not for all. Later reports: day 2 can't be finished (N632, January 2023), day 79 must be done again (N833, January 2025), a day must be begun again to go on (N926, January 2026, day not named) |
+| Rope in the cave can't be used until the day is begun again | single report (N740, January 2024) |
+| Task on the screen doesn't change | one case on day 79 mended February 2016 (patch notes); still told in October 2024 (N801) |
 | Falling out of the world | loads the last save since February 2016; one case still told (N961) |
 | Locked in the cave | mended February 2016 |
-| Frame drops when looking at things | mended May 2018 |
-| Turtles and cans falling through the ground | mended December 2021 |
+| Frame drops when looking at things | mended May 2018; frame drops in general are still told of later (N208, N239, P264, N329, P370, N623) |
+| Turtles and cans falling through the ground | mended December 2021; still told by one player in October 2024 (N801) |
 | Movement stuck above 60 frames | open; VSync makes it milder (N999) |
 | Achievements not given | open. What helped single players: close the game completely and start it again (N732); restart it and load the save (P992); save before the event and repeat it (N933, three times); delete the game data and install them again (P747); a new save, though not at once (P967) |
 | The tape Ol' Shoshone gives no achievement, or tape and table are missing in the story | open. The tape is there in Free Roam (P747, P992). N654: switch the music on first, take the tape, drop it, take it again and keep it |

@@ -70,11 +70,12 @@ The log of the shared tool shows these as tried on 27 December 2026 without an a
 | Which prizes were won | GDC Awards, BAFTA, Wikipedia |
 | Names of the five hidden achievements | projectfirewatch.com, Steamvault |
 | Full lists of boxes, notes, books, tapes, animals, places | GamingBolt, GameFAQs, Speedrun; two guides on Steam by the writer of P203 (all books, all animals) |
-| Exact course of each day, days 3, 9 and 33; where the axe lies | Just Adventure, GameFAQs |
+| Exact course of each day, days 3, 9 and 33; the days of the new radio, of the binocular scene, of the supplies and of the question about the missing girls; where the axe lies | Just Adventure, GameFAQs |
 | Console key layout, full option menu | PCGamingWiki, GameFAQs |
 | How the sky, trees and level parts were made, in the makers' words | GDC talk, Campo Santo blog |
 | Pictures of menus, answers, tower inside, night, smoke, credits | press kit, press reviews, wikis |
 | Track list of the album | Discogs, Bandcamp |
+| Whether a film was planned (one player had heard so in April 2021, P481) | press, makers' statements |
 | Sales after January 2017 | press, makers' statements |
 
 ## Where sources disagree
@@ -82,6 +83,8 @@ The log of the shared tool shows these as tried on 27 December 2026 without an a
 | Subject | Versions | In this manual |
 |---|---|---|
 | Day of the lake scene | day 2 (P416; P771 speaks for it), day 1 (P617, P557) | both named |
+| Length of the summer | 79 days (P345, P557; the patch notes name a day 79), 78 (P96), 80 (P99, P385) | 79 |
+| Report on the missing girls | the player is asked, and a yes is ignored (N799, N941); "FORCED" not to tell the police the full truth (N184) | asked, but without effect |
 | Day of the evening on the cliff | day 8 (P588), day 9 (P307, a diary heading) | "8 or 9" |
 | Film of the camera | 18 (P385, P222), 24 (P164), a little more than two dozen (P334) | all three named |
 | Tools in Free Roam | kept (P497; P590, all but the camera), not kept (P807) | both named |
