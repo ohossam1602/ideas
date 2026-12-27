@@ -86,7 +86,7 @@
 ### 10. Monument Valley
 
 - **Alike:** an optical illusion is true as soon as you see it (P388, P555); two call *Superliminal* a *Monument Valley* in three dimensions or in first person (P667, P997, translated).
-- **Better there:** made for a finger, calm colours, no sickness (guess, no review says it).
+- **Better there:** one player finds that many levels here amaze less than that small game does (N446); made for a finger, calm colours, no sickness (guess, no review says so).
 - **Worse there:** small scenes seen from outside instead of being inside oneself (guess).
 - **Worth learning:** every scene is a picture one wants to keep.
 

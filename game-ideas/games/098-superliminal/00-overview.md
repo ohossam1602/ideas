@@ -8,7 +8,7 @@ All Steam figures were read on 2026-12-25. "N12" and "P34" are the numbers of th
 |---|---|---|
 | Title | Superliminal. It grew out of a tech demo called *Museum of Simulation Technology* | Steam; N136, N853 |
 | Developer and publisher | Pillow Castle (both) | Steam, 2026-12-25 |
-| Team size | "a very small team" in the makers' own words; one player writes that six students of the entertainment technology centre of Carnegie Mellon University began it. No exact number found; whoever plays with the commentary is surprised how many people worked on so short a game (P829) | news 2020-12-11; P151, P609, P829 |
+| Team size | "a very small team" in the makers' own words; one player writes that six students of the entertainment technology centre of Carnegie Mellon University began it. No exact number found; one player is surprised by the commentary, because so many people worked on so short a game (P829) | news 2020-12-11; P151, P609, P829 |
 | People named | Logan (level designer), Ethan Lee (Mac and Linux version), Matt Christensen (music), 2 Mello (remixes), Max Howarth (voice, named by one player). Titles of articles also name Albert Shih (the demo) and Logan Fieth | news 2020-10-05, 2020-11-05, 2020-12-04; P866; titles only |
 | Engine | Unity (according to five players, not confirmed by the makers) | P76, P347, P739, P829, N293 |
 | First release | 2019, for one year only in the Epic Games Store | N235, N89, N984 |

@@ -44,7 +44,7 @@ One player regrets that colours fade during the game until red has become brown,
 | Broken picture that closes | Checked marks over trolley, pillar and wall; from the door they already look like a cube | `012-broken-chess-cube-on-trolley.jpg`, `013-checked-shape-through-doorway.jpg` |
 | Smear | A whole corridor drawn over a small block | `016-corridor-smeared-over-a-small-block.jpg` |
 | Copy row | Door behind door, each smaller, in a curve like a feather | `031-copied-doors-in-a-curve.jpg`, `032-copied-doors-close-up.jpg` |
-| Window to elsewhere | The door in the carried wall shows another place | `044-carrying-a-door-through-the-hall.jpg` |
+| Window to elsewhere | The door in the loose wall piece shows another place | `044-carrying-a-door-through-the-hall.jpg` |
 | World turned small | Lockers like houses, chess pieces like towers | `021-locker-room-under-a-shaft.jpg`, `042-chessboard-seen-from-the-board.jpg` |
 | Only edges | A corridor of white lines on black | `054-black-corridor-with-white-lines.jpg` |
 | Point clouds | Stars that make a figure from one spot only | `058-constellation-dome-purple.jpg` |

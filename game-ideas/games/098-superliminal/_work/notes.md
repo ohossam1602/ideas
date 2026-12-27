@@ -3,6 +3,7 @@
 State: started 2026-12-27 on a Linux computer without access to outside websites. Order: reviews -> searches -> pictures -> files 00-12 -> check.
 
 ## Problems and blockers
+- **State at the end (2026-12-27): done.** Check 1: 6 gaps, all mended; check 2: PASS, its 14 exact corrections put in (the most important: the white staircase of chapter 8). No outside page could be opened. Whoever works with open web access can settle: how the moon opens the way out, which chapter the floor-breaking staircase belongs to, what the menu trophy asks for, the jump key, totals of the hidden things, press scores, sales, team size, age rating, contents of the console and phone versions.
 - Outside websites can't be opened from this computer (network settings refuse them). No wiki, no guide, no press review, no developer page read. Only Steam material saved on 2026-12-25.
 - 6 of 27 achievements are hidden on the saved page; names must come from reviews or stay "not found".
 - First repair: still open, because no saved text and no search title tells it: how the moon opens the way out; the chapter of the staircase that breaks the floor (3 or 7); what picture 041 shows (key or lifted piece); what the menu trophy asks for; the chapters of ten places (list in 02); the jump key; totals of alarms, blueprints, chess pieces, stars, eggs. Any walkthrough page would answer most of it (addresses in 12), once websites can be opened.

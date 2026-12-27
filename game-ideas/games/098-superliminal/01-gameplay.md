@@ -79,7 +79,7 @@ The game is a string of rules that each live for a few rooms. "Each mechanic is 
 | 12 | **Tipped world** | Floors become walls; you fall sideways through corridors | 7 |
 | 13 | **Look the other way** | A corridor with left and right end: the side you look at first is walled up. You must look where you do *not* want to go | 7 (N86, N1011, P524) |
 | 14 | **Follow the arrow** | A maze of lifts: go only where the exit sign or arrow is lit | 7 (N897, P632) |
-| 15 | **Black and white** | Black is hole or wall, white is floor, and then the reverse; a staircase of shadow has to be entered | 8 (N925, N289, P942) |
+| 15 | **Black and white** | Black is hole or wall, white is floor, and then the reverse; a white staircase has to be walked into and then climbed as a black one; in other places one walks into a shadow | 8 (N925, N289, P942) |
 | 16 | **Walking inside pictures** | Kaleidoscope corridors, the view fed back into itself, light storms: only walking | end of 8 and 9 (N80, N860) |
 
 ## The first fifteen minutes, step by step
@@ -120,7 +120,7 @@ Put together from pictures and reviews; the exact order of single rooms can diff
 | Keyhole room with two doors (6) | Doors must fit through a keyhole; objects slip away | N1001, N697 |
 | Plank over the pit (4) | The plank can only be seen as a black shape | N115 |
 
-Other ways to win exist: some solved the fan room with copies of the fire alarm or the extinguisher instead of the apple (P132, P569), one carried a can from the first drink machine through the whole of chapter 8 and built with it (P827), and piles of doors reach nearly every ledge (N134).
+Other ways to win exist: some solved the fan room with copies of the fire alarm or the extinguisher instead of the apple (P132, P569), one carried a can from the first drink machine through chapter 8 and used it in a late puzzle (P827), and piles of doors reach nearly every ledge (N134).
 
 ## Is there tension without danger?
 
@@ -133,7 +133,7 @@ Yes, and it is the most quoted surprise: "There is nothing in the game except yo
 
 ## Challenge mode
 
-Opens after the first ending. It uses the rooms you know, but each marked puzzle has a limit: so many grabs, so many jumps (news 2020-11-05; P748). There are 32 of them, says a player who solved 29 without help (P896); the level also counts time.
+Opens after the first ending. It uses the rooms you know, but each marked puzzle has a limit: so many grabs, so many jumps (news 2020-11-05; P748). There are 32 of them, says a player who solved 29 without help (P896), at least six of them in chapter 1 (N892); one player finds that whoever has done the timed run has already solved 95% of them as asked (P44); the level also counts time.
 
 - Good: it teaches fast solutions for the timed run (P748) and one needs only an evening.
 - Bad: not every room takes part, there is no jump from one challenge to the next, so you walk all the empty parts again, and "Only 1 (ONE) puzzle in the game had any actual changes made to it for the Challenge Mode." (N894). The reset key in the last chapter throws you back to the start of the level instead of the challenge (N615). Hitting exact sizes with few tries is luck, say others (P878, P896).

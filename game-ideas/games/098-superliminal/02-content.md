@@ -84,7 +84,7 @@ Players name this chapter least, so little is proven:
 
 ### The moon hall° (chapter not named by any source)
 
-A pink hall with a glass roof, closed by a wooden wall (`043`). One player finds no way on and nothing to use, until the moon turns out to be a thing: it can be taken down from the sky, and in the hand it is a round lamp the size of a ball (P23, P68). It can only be grabbed from the right place (N625). **How the moon opens the way out: not found** (the reviews were searched for the word in ten languages; P23, P68, P198, P424, P592, P818, N625, N648 and N820 speak of it, none tells the solution; web searches gave only titles that don't tell it either). Picture `044` shows, in the same hall, a loose piece of wall with an open door and an exit sign, and through the door another room; whether it has to do with the moon is not told. Loved as a moment ("feeling almighty", P818, translated) and hated as a hunt (N648, N625). In the editor the moon is one of the standard objects (news 2020-12-11).
+A pink hall with a glass roof, closed by a wooden wall (`043`). One player finds no way on and nothing to use, until the moon turns out to be a thing: it can be taken down from the sky, and in the hand it is a round lamp the size of a ball (P23, P68). It can only be grabbed from the right place (N625, who names the moon and "level 7" as two different levels, so it hardly belongs to chapter 7). **How the moon opens the way out: not found** (the reviews were searched for the word in ten languages; P23, P68, P198, P424, P592, P818, N625, N648 and N820 speak of it, none tells the solution; web searches gave only titles that don't tell it either). Picture `044` shows, in the same hall, a loose piece of wall with an open door and an exit sign, and through the door another room; whether it has to do with the moon is not told. Loved as a moment ("feeling almighty", P818, translated) and hated as a hunt (N648, N625). In the editor the moon is one of the standard objects (news 2020-12-11).
 
 ### Places whose chapter is not known
 
@@ -92,7 +92,7 @@ No review and no patch note names the chapter of these places. The names are wor
 
 | Place | What is there | Source |
 |---|---|---|
-| Car park at night | A black plain without end, rows of street lamps, one blue light in the sky (`048`). In `047` a small room of wood stands in it, lit and propped up from outside: a test room seen from behind, as it seems. A lift door opens on a wide empty square, the most frightening moment for one player, who tells of it between chapter 5 and the last but one (P39, translated); another lists the "night scene with street lamps" and the "real street in the dream" among the places of fear (P127, translated). The race mode has a car park hallway too (news 2021-12-17) | `047`, `048`; P39, P127 |
+| Car park at night | A black plain without end, rows of street lamps, one blue light in the sky (`048`). In `047` a small room of wood stands in it, lit and propped up from outside: a test room seen from behind, as it seems. A lift door opens on a wide empty square, a hair-raising moment for one player, who tells of it between chapter 5 and the last but one (P39, translated); another lists the "night scene with street lamps" and the "real street in the dream" among the places of fear (P127, translated). The race mode has a car park hallway too (news 2021-12-17) | `047`, `048`; P39, P127 |
 | Blue cinema | Curtains, a screen with moving clouds, armchair and footstool; two open doors, one with an exit sign | `053` |
 | Service tunnel | Long and dark, pairs of lamps on both sides, double doors, pallet trucks, yellow and black lines on the floor | `030` |
 | Window with clocks | A window with round corners in a beige wall, behind it a dark heap of alarm clocks, most at 12:05 AM; perhaps from the chapter of copies (guess) | `040`, `039` |
@@ -106,7 +106,7 @@ No review and no patch note names the chapter of these places. The names are wor
 ### 8. Whitespace
 
 - Begins at the clinic's reception with a drink machine (P827, P896; `056`, `057`).
-- White staircase in black space: go into its shadow, round it, and climb the black staircase in white space (N925).
+- White staircase in black space: walk *into* the staircase itself and round it; now you are in white space and climb the same staircase, which is black there (N925). In other places one has to walk into a shadow (N925); one player stood still for half an hour, because nothing says that a way lies in the shadow (N289).
 - Corridors where only edges are drawn (`054`). Objects have almost the colour of the background; a few white marks show how a box lies (P34).
 - A chessboard field; a sentence on the radio is the key (P810).
 - Kaleidoscope corridor (N80, P127), a corridor whose pattern is the picture of your own camera (N860), storm of splinters (`055`). Which of these belong to 8 and which to 9 is not proven.
@@ -129,7 +129,7 @@ No review and no patch note names the chapter of these places. The names are wor
 | Door with frame | portal, change of size, exit to carry |
 | Apple | copies as stairs, weight for the fan button |
 | Alarm clock | start of each chapter; stairs of clocks |
-| Soda can, tin of beans | toy; two players used one as a step (P436 a tin, P827 a can) |
+| Soda can, tin of beans | toy; one player jumped up from a tin (P436), another kept a can from the first machine of chapter 8 and used it in a late puzzle there (P827) |
 | Vent, wall part | pulled out as a platform (N853); a vent cover can also serve as a ramp (P896). The fan of chapter 5 is only an obstacle |
 | Little house, bouncy castle | portals of size |
 | Moon | a ball-sized lamp in the hand (P23, P68); how it opens the way: not found |
@@ -155,9 +155,9 @@ No review and no patch note names the chapter of these places. The names are wor
 **What waits for collectors**
 
 - **The chess room: all chess pieces.** Find the chess pieces of every level, then go to a certain place (P64; "try to collect all the chess pieces to play with Dr. Pierce", P276). The place is the computer at the clinic's reception (`057`): it takes you to a game against the machine, which you play as Dr. Pierce himself (P896). The room was built for this alone (P829). A player who wiped the finds by mistake could no longer get the achievement for the chess game (N877), which also shows that it hangs on the finds.
-- **The menu room with the trophy: exact condition not found.** After collecting you may walk through the room behind the main menu and take a trophy there; any mess you make stays (P896). P896 says that *all* finds are needed. The shares speak against it: 2.7% have the trophy (*Polite Recognition*), but only 2.4% have all alarms and 2.4% all extinguishers. A web search for the condition gave only titles.
+- **The menu room with the trophy: exact condition not found.** After collecting you may walk through the room behind the main menu and take a trophy there; any mess you make stays (P896). P896 says that *all* finds are needed, and N615 speaks of the little extra for collecting everything (translated). The shares speak against it: 2.7% have the trophy (*Polite Recognition*), but only 2.4% have all alarms and 2.4% all extinguishers. A web search for the condition gave only titles.
 
-Loading a chapter shows what is still missing (N133). A button "reset achievement objects" sits beside it and asks no second question; it wiped one player's finds (N877), while another was glad to be able to start over (P791).
+Most secret places are doorways that only lie in shadow, says one player (N27); some finds are reached on foot, others need the objects of the room (P226). Loading a chapter shows what is still missing (N133). A button "reset achievement objects" sits beside it and asks no second question; it wiped one player's finds (N877), while another was glad to be able to start over (P791).
 
 **Not for ours:** star figures are harmless as pictures in the sky; a new game should keep them free of any reading of fate.
 

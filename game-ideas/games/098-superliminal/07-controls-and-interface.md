@@ -37,7 +37,7 @@ Exists since July 2024 (titles only). Its controls could not be read.
 
 | Element | Description | Picture or source |
 |---|---|---|
-| Pointer | a tiny dot in the middle; becomes a hand over a usable thing | `003`, `019` |
+| Pointer | a tiny dot in the middle; becomes an open hand over a usable thing (`035`) and a closed hand while you hold it (`019`) | `003`, `019` |
 | Outline | white line round the held object | `041`, `019` |
 | Subtitles | white text, dark see-through box, bottom centre | `001`, `020` |
 | Key hints | printed on objects and walls | `002` |
