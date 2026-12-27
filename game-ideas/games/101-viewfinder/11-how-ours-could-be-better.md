@@ -61,7 +61,7 @@ The last place is large and has no clock. The player brings along ten favourite 
 
 ### 9. Kind to the stomach from the start
 
-View angle of 80 degrees at first, slow turning, a fixed ring, level floors, no tilted ground that must be walked on, a break note after thirty minutes. A first screen asks: do you get dizzy easily? (answers 09-8)
+The view angle is chosen on the first screen with a moving picture beside it, 80 degrees to begin with (a guess: some need it wider, see 09-8); slow turning, a fixed ring, level floors, no tilted ground that must be walked on, a break note after thirty minutes. A first screen asks: do you get dizzy easily? (answers 09-8)
 
 ### 10. A good end that must be earned, and no cruel one
 

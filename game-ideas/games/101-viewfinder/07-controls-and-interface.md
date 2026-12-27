@@ -22,7 +22,7 @@ A full key list and pictures of the menus were not found: the Steam material hol
 
 | Good | Clumsy |
 |---|---|
-| Placing is quick, smooth and exact (N593, P432) | Lining up is fiddly for some: you know the answer and can't hit it (P587, N464; twelve reviews, see 09-16) |
+| Placing is quick, smooth and exact (N593, P432) | Lining up is fiddly for some: you know the answer and can't hit it (P587, N464; thirteen reviews, see 09-16) |
 | Rewinding saves every slip; one finds even that unhandy (P412) | No outline shows where a carried thing or a turned photo will end; film is wasted (N208) |
 | Few keys, small levels | Walking is slow and can't be sped up (N99, N233, N577, N694, P396) |
 | | Jumps need a little pull-up at edges (P73); you slide on slopes (N694); the body feels stiff or floating (P89, N599); a Japanese player says of the last level that the controls can't be called good (N430) |
@@ -69,7 +69,7 @@ Teaching without words and the hint pages are described in 01. The hint notes th
 **Good:** clock off, big subtitles, keys to change, hints, no quick hands needed before the end, no way to lose.
 **Not good:**
 
-- **Dizziness** is the biggest barrier: 73 of 1,732 reviews report it or warn of it (own count, all read; 09-8). What helped some: field of view down to about 80 (P537, P582) or up to 105 (P331), slower turning, a cross in the middle, a small window (P23, P322), short sittings (P649). The new setting of 2025 helped one (P882) and not others (N569, P729, P976).
+- **Dizziness** is the biggest barrier: 73 of 1,732 reviews report it or warn of it (own count, all read; 09-8). What helped some: field of view down to about 80 (P537, P582), but also up to 105 (P331) or to the maximum (P23), slower turning, a cross in the middle, a small window (P23, P322), short sittings (P649). Changing the view angle did nothing for three (N145, N528; P455 had made it wider). The new setting of 2025 helped one (P882) and not others (N569, P729, P976).
 - A player with epilepsy reports a fit in the first hour in July 2024 (P248). The mode for sensitive eyes was improved in 2025.
 - Colour doors with quick changes of red, blue and white made one player ill (P621). Whether colour-blind people can solve them was not found.
 - One review (N221) says that the switch for the clock did nothing for the short countdown levels, against others who say it works (P128, P254).

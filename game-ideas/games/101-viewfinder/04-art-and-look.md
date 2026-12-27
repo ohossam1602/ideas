@@ -78,6 +78,6 @@ The switch from flat to solid is smooth, and two players praise just that (P432,
 | 2023-10-24 | "Verified" for Steam Deck | Steam news |
 | 2024 to 2026 | Steam Deck: "50-60 FPS" nearly always (N636, 2026-04), 60 with four hours of battery (P393, 2024), a steady 30 with dips in a lift between levels (P184, 2024), dips at high settings (P846, 2026) | reviews |
 | 2025-11-12 | Faster placing of photos, "greatly" so in the last level; less memory | Steam news |
-| after that | Still reports: stutter (N612, 2026-01; N700, 2026-09), heavy slowdown from the middle of the game, cured by switching VSync off (P832, 2026-06), world slow after about ten photos (N659, 2026-06) | reviews |
+| after that | Still reports: stutter (N612, 2026-01; N700, 2026-09), heavy slowdown from the middle of the game, cured by switching VSync off (P832, 2026-06), world slow after about ten photos (N659, 2026-06), 30 pictures a second at every quick turn of the view (P956, 2026-10-31, the latest report); before that frequent drops of the frame rate (N533, 2025-09) | reviews |
 
 Asked for: a GTX 970 and 8 GB of memory (Steam store). One player ran it in a very wide window of 5,120 by 1,440 without trouble (P609).

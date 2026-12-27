@@ -46,6 +46,7 @@ How to read this manual: "N41" and "P32" are numbers of saved Steam reviews (N =
 | Other scores | not found: the review pages of the press could not be opened | |
 | Awards | two BAFTA Games Awards in April 2024: British Game and New Intellectual Property. Two nominations at The Game Awards 2023: Best Independent Game, Best Debut Indie Game | Steam news, 2024-04-12 and 2023-11-14 |
 | Copies sold | not found (Steam texts, reviews, one web search) | |
+| A second game | nothing in the Steam news; one reviewer writes that the makers plan a new game in the same world, without saying where that is known from (not confirmed) | P909, 2026-09-05 |
 
 ## The game in five sentences
 

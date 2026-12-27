@@ -39,10 +39,11 @@ Motion sickness: pattern in 12 languages (tmp/ms.py), all hits read: 24 of 732 n
 
 ### First repair, 2026-12-27 (report: checks/101-1.md)
 - Sound-faster-than-light mistake, counted again with a wider search in six languages: 13 reviews (N35 N41 N337 N394 N426 N523 N579 N593 N598 N714 P288 P315 P851). Cait slogan in Latin letters: 21 (N284 P15 P150 P166 P172 P188 P276 P282 P287 P291 P328 P512 P593 P617 P659 P802 P816 P891 as "#justice4cait" P916 P954 P995); N43 and N647 only tell of it.
-- Placing is fiddly: 12 (N101 N208 N234 N464 N599 N659 P153 P176 P185 P587 P740 P970); against it P212, P818. Words for fiddly, exact, angle, distance, lining up, jumping in seven languages (tmp/s.py), hits read.
+- Placing is fiddly: 13 (N101 N208 N234 N344 N464 N599 N659 P153 P176 P185 P587 P740 P970); against it P212, P818. Words for fiddly, exact, angle, distance, lining up, jumping in seven languages (tmp/s.py), hits read.
 - Finale: tries 2 (N41), under 3 (P970), 5-6 at most (P244), about 10 (P615); without clock 12 min (N440), 28 min (P128). Stuck: N541 N635 N705 N568. The world is wiped between puzzles, photos stay (N659). Extra levels help (P244).
-- Faults: doesn't start (N612), three starts (N722), rare crashes (P853), level only solvable after entering again (P78), falling through the floor in chapter 2 (N417), stuck after chapter 2 (N416), "buggy" (N409 N607); none met: P11 P14 P50 P115 P172 P244 N657, almost none P48.
+- Faults: doesn't start (N612), three starts (N722), rare crashes (P853), level only solvable after entering again (P78), falling through the floor in chapter 2 (N417), stuck after chapter 2 (N416), "buggy" (N409 N607); frame drops N533, P956; train ride buggy N146, clipping N266; none met: P11 P14 P50 P77 P85 P115 P172 P244 N657, almost none or nothing serious P48 P129 P374 P402 N166 N635 (at least 15).
 - Number of chapters: at least fifteen reviews say five (among them N164 N308 N319 N424 N511 P32 P62 P90 P167 P439 P510 P534 P587 P601 P970 P942), three say four (N372 P78 P402).
+- Second repair, 2026-12-27 (report: checks/101-2.md): view angle: narrower helped P537 P582; wider felt better to P331 (105, with slower turning) and P23 (maximum, with a small window and music in one ear); no use N145 N528 P455 (wider). After a fall: N560 "force rewind", P319 a message, P587 and P921 only that rewinding saves you.
 - The rewind key: no saved review or Steam text says whether it is held or pressed (searched "hold", "held" and the same in Chinese, Russian, German, French).
 
 ## Problems and blockers
@@ -52,5 +53,5 @@ Motion sickness: pattern in 12 languages (tmp/ms.py), all hits read: 24 of 732 n
 - "How often" figures come from a chance sample of 100+100 reviews sorted by one person; whole counts were made only for dizziness, overlapping voices, the sound-faster-than-light mistake, the Cait slogan and fiddly placing.
 - Playing cards, mahjong tiles and charm beads in the game are marked "not for ours" with replacements.
 - Players' drawings (c016, c036, c040, c048, c051), doubles and weak views were left out: c017, c022 kept as second state of c002, c033, c034, c041, c043, c047, c056, c060, c062, c068, c073.
-- Still not found after the first repair: how the nine puzzles of the finale look, what the trick of level 9.1 is, whether the rewind key is held, which figures of the story are the couple of N509 and the woman of N653.
-Status 2026-12-27: all 13 files, 57 pictures and index written; first check found 13 gaps, first repair done the same day; check and quotes run again; ready for the second check.
+- Still not found after the second repair: how sound should mend the weather (story), whether the rewind starts by itself after a fall, whether each level has its own hint text; how the nine puzzles of the finale look, what the trick of level 9.1 is, whether the rewind key is held, which figures of the story are the couple of N509 and the woman of N653.
+Status 2026-12-27: all 13 files, 57 pictures and index written; first check found 13 gaps, first repair done the same day; check and quotes run again; second check found 8 gaps, second repair done the same day; ready for the third check.

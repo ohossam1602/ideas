@@ -21,7 +21,7 @@ Nothing could be listened to for this manual. All of it rests on reviews and Ste
 | Sound | What is known | Source |
 |---|---|---|
 | Steps in picture worlds | Change with the style: pencil on paper, crunched paper, beeps in pixel worlds, a jump sound as in an old game in the cartoon world | P439, P74, P453, P430, P314 |
-| Famous painting | The two men on the pier talk behind you | P439 |
+| Famous painting | The two figures at the end of the pier can be heard talking | P439, P74 |
 | Cait purring | The controller shakes along: "your controller VIBRATES when he PURRS" | P156 |
 | Rubber ducks | Squeak when touched | N502 |
 | Pet toy, old machines | Buttons play notes | `027-tomodatchi-watering-a-plant.jpg` shows a note on the first button; the sound itself is a guess |

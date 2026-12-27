@@ -25,7 +25,7 @@ Every hub belongs to one of the four researchers and shows their taste (P877, P8
 | Players who guessed | about 40 (N26), about 50 (N597, N659) | reviews |
 | Extra levels | one says only 8 (N186), others a "handful" (P640, N131), a third "a good number" (P970). At least one in chapter 2 (N416); in chapter 4 the watermelon, the straight bridge and level 9.1, whose trick is not hinted at and never comes again (N577); none in chapter 5 (N3) | review |
 
-Levels named by number in reviews and patch notes: 2.3 (P816), chapter 3: 4.2, 5.4, 6.2, 6.3; chapter 4: 1.1 (N631), 9.1 (Steam news 2023-08-08 and 2025-11-12; P620, P714, N577). The first figure is probably the station in the hub and the second the level inside it (guess).
+Levels named by number in reviews and patch notes: chapter 1: 2.3 (P816); chapter 3: 4.2, 5.4, 6.2, 6.3; chapter 4: 1.1 (N631), 9.1 (Steam news 2023-08-08 and 2025-11-12; P620, P714, N577). The first figure is probably the station in the hub and the second the level inside it (guess).
 
 ## Things that belong to the puzzles
 
@@ -54,7 +54,7 @@ Levels named by number in reviews and patch notes: 2.3 (P816), chapter 3: 4.2, 5
 | Cartoon desert, comic panel | Thick black outlines, cheerful music, a jump sound as in an old game; behind one panel stands hidden writing | P430, P453, P57 |
 | 8-bit and 16-bit game screens | Pixel castle and dungeon with gloomy music; steps that beep; a thing that lets you jump higher | P430, P453, P314, N344, `006-eight-bit-game-screen-placed.jpg` |
 | Screen like a well-known side-scrolling game | Can be explored | P78 |
-| Famous painting of a screaming man on a pier | Walk along the pier and hear the two men at its end talk; copied into an army by one player | P439, P74, P267 |
+| Famous painting of a screaming man on a pier | Walk along the pier and hear the two figures at its end talk; copied into an army by one player | P439, P74, P267 |
 | Starry night in the manner of a famous painter | named only | N32 |
 | Etching with impossible stairs | Leads nowhere | N590, `012-impossible-stairs-etching.jpg` |
 | Triangle that can't exist | Corridor with lonely table and chair, at its end a black square and a fall | P942, P65, P971 |

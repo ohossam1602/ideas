@@ -13,7 +13,7 @@ Only what the saved reviews of Viewfinder say about these games is used; none of
 
 - **What it is:** first-person puzzles with perspective: things grow or shrink by how you hold them (P940, P336).
 - **Better there:** tale and trick belong together (N336, N642); surprises up to the end (N163, N527); harder (P223); more variety and hidden jokes, says P782.
-- **Worse there:** shorter (N578, N590); its idea is dropped sooner (N578); N197 finds Viewfinder better in general, P396 "executed better", and puts Superliminal on a list of games not recommended.
+- **Worse there:** shorter (N578, N590); its idea is dropped sooner (N578); N197 finds Viewfinder better in general, P396 "executed better", and puts Superliminal on a list of games not recommended, "but you may want to consider".
 - **Worth learning:** the story grew from the trick itself, a dream; Viewfinder's did not.
 
 ### 2. Portal and Portal 2
@@ -41,13 +41,13 @@ Only what the saved reviews of Viewfinder say about these games is used; none of
 
 - **What it is:** a surreal game that bends space, with corridors that loop without a seam (N551, P940).
 - **Better there:** no chatter (N165, N259); a walk through surprises (N344); stranger (N551, N590).
-- **Worse there:** P396 recommends Viewfinder and puts Antichamber on a list of games not recommended; no reason is given.
+- **Worse there:** P396 recommends Viewfinder and puts Antichamber on a list of games not recommended, "but you may want to consider"; no reason is given.
 - **Worth learning:** let a few rooms be only for wonder.
 
 ### 6. The Entropy Centre
 
 - **What it is:** a game close to Portal with one unusual tool (N12).
-- **Better there:** more convincing to P341.
+- **Better there:** more convincing to P341; on the list of games P396 recommends.
 - **Worse there:** the same faults, say N12, N23 and N94: a fine idea with weak use and weak story. After one wrong step the whole set-up must be done again, while Viewfinder simply rewinds (P821).
 - **Worth learning:** a strong tool makes hard puzzles difficult to build (N244). Plan limits for the tool early. And undoing one step must never cost the whole set-up (P821).
 
@@ -55,7 +55,7 @@ Only what the saved reviews of Viewfinder say about these games is used; none of
 
 - **What it is:** an abstract first-person puzzle game (P95) in which cubes are carried (N23). More was not found.
 - **Better there:** harder and quieter (N717, N165).
-- **Worse there:** hides its finest extra challenge so well that nobody hears of it (N23); P396 puts it on a list of games not recommended.
+- **Worse there:** hides its finest extra challenge so well that nobody hears of it (N23); P396 puts it on the same list of games not recommended, "but you may want to consider".
 - **Worth learning:** a hidden hard way through the same levels for experts, but announce it.
 
 ### 8. Maquette

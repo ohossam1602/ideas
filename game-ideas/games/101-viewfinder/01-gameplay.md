@@ -6,7 +6,7 @@ You see through the eyes of a silent person who walks, jumps, picks up, carries,
 
 **Goal of a level:** reach the working teleporter and step into it. **Goal of the game:** find the "Weather Disruptor" of the researcher Mirren (N57, P995), then get out again.
 
-**You can't lose**, with one exception: the last level has a clock (below). If you fall off an island, the game winds time back by itself (N560, P319).
+**You can't lose**, with one exception: the last level has a clock (below). If you fall off an island, you wind time back and go on from before the fall (P587, P921): one player says that the game forces the rewind (N560), another that a message tells you to use it (P319).
 
 ## The main rule: a picture becomes a place
 
@@ -19,7 +19,7 @@ You see through the eyes of a silent person who walks, jumps, picks up, carries,
 | It replaces | Whatever stood in that block is cut away with clean edges and is gone | P39, P215, P803 |
 | Turning | The picture can be turned to any angle. A wall on its side is a bridge or ramp; a teleporter on the ceiling, turned by 180 degrees, stands on the floor | P128, P215, P434 |
 | Things fall | Loose things in a turned picture fall. Place a photo of a battery overhead and it drops onto the pad. Walls and floors don't fall: they hang where you put them, also upside down, and down is always down | P267, N691, P173, `014-upside-down-photo.jpg` |
-| Copies work | A copied battery gives power, a copied teleporter teleports | P39, P90 |
+| Copies work | A copied battery gives power, a copied teleporter teleports, and cameras can be copied too (P434) | P39, P90 |
 | Colours stay | A grey photo gives a grey place, a crayon drawing a crayon place, also after you carry a thing out of it | P566, `009-photo-merged-with-room.jpg` |
 | Photos of photos | A picture that shows itself can be used again and again and gives endless rows | P877, `010-chain-of-photos-in-sky.jpg`, `011-recursive-arches-and-easels.jpg`, `007-eight-bit-photo-of-photos.jpg` |
 | What must not be cut | The wire between switch and teleporter, and the teleporter itself. If they are broken, the game says so and offers the rewind. It doesn't notice every dead end: two players sat locked in a level without a word | P215, N578, P620, N327; achievement "No way out!" (Steam) |
@@ -27,13 +27,13 @@ You see through the eyes of a silent person who walks, jumps, picks up, carries,
 
 Walls are cut the same way. A photo of plain sky placed on a fence removes the fence (P434). One can take a slice out of a closed building to get at a battery inside (P55).
 
-A placed picture that lands badly may leave steep edges, so that jumping "until it works" is part of play (P970). How far away a piece will stand is hard to judge (P185, P153). Some players blame their hand and not their head: they know the answer but can't line it up (P587; more in 09-16).
+A placed picture that lands badly may leave steep edges, so that jumping "until it works" is part of play (P970). How far away a piece will stand is hard to judge (P185, P153, N344). Some players blame their hand and not their head: they know the answer but can't line it up (P587; more in 09-16).
 
 ## Winding time back
 
 - One key (R on the keyboard) takes you back to the last deed or a few seconds (P587); that it must be held is a guess. Marks show the important moments, such as a photo taken (N578).
 - It goes back a second, to the last deed or to the start of the level (P176), any number of times (P65).
-- It starts by itself after a fall (N560).
+- After a fall the game calls for it: by force (N560) or with a message (P319); which of the two is not certain.
 - It brings back pictures, film and things. It doesn't bring back time on the clock in the last level (N337, N577, P942); in earlier levels with a clock it does (N337).
 
 Players praise it as the thing that makes trying out free of fear (P176, P128, P737). One calls it a crutch that hides mistakes in the design (N29).
@@ -90,7 +90,7 @@ Nine small puzzles in a row, five minutes for all, ten shots for all (N101, P942
 | There are several right answers (P62); ten shots are more than enough, says one player (P942) | reviews |
 | It uses much of what earlier levels taught (N366, N191), and many tricks of the extra levels: whoever played those has it easier | P244 |
 | In the change from the eighth to the ninth puzzle one can step into the void or be put on a ladder or stairs; two players name this as a fault | N55, P36 |
-| Tries needed: two (N41), fewer than three (P970), five or six at most (P244), about ten (P615) | reviews |
+| Tries needed: two (N41), fewer than three (P970), three (N489), five or six at most (P244), about ten (P615); one gave up after about five (N101) | reviews |
 
 What each of the nine puzzles looks like was not found.
 
@@ -100,8 +100,8 @@ Views are split. For some it is the best puzzle of the game, dense and free (P57
 
 ## Hints and difficulty
 
-- There is a hint page in the pause menu for each level (P341, P417). One player found the hints too thin (P402).
-- The game notices that you stand still for long and asks whether you are stuck (N29). These notes can't be switched off (N29, P803, P776). One player saw them only in the last level (N643).
+- There is a hint section in the pause menu (P341, N578); it answered for more than one level (P116, P402), but whether each level has its own text is not found. After some time a hint appears there by itself (P940). One player found the hints too thin (P402).
+- The game notices that you stand still for long and asks whether you are stuck (N29). These notes can't be switched off (N29, P803, P776). Two players met them only in the last level (N643, P803).
 - The normal levels are easy: 52 of 100 bad reviews in our chance sample say too easy, but 6 of 100 good ones praise the ease. The extra levels are harder and mix older ideas (P94, P970).
 - There is no choice of difficulty (nothing found in Steam texts or reviews).
 
@@ -109,7 +109,7 @@ Views are split. For some it is the best puzzle of the game, dense and free (P57
 
 Put together from N251, P319, P336, N41, P877, N494 and the first picture; exact minutes are not known.
 
-1. A sunny terrace with two deck chairs. A line on top shows the keys for walking; the voice of Jessie wishes you a good trip (`001-first-terrace-and-move-prompt.jpg`).
+1. A sunny terrace with two deck chairs. A line on top shows the keys for walking; the voice of Jessie says that it is time to explore (translated) (`001-first-terrace-and-move-prompt.jpg`).
 2. You cross a small wooden bridge. It breaks, you fall. Jessie: are you all right? The rewind key appears and brings you back.
 3. You find the first photo: a stone bridge in black and white. You hold it over the gap, place it, walk across.
 4. Jessie is amazed at every step. (Some players switch the voices off here.)

@@ -98,13 +98,13 @@
 
 **How often:** whole count: 24 of 732 bad and 49 of 1,000 good reviews report it or warn of it. Most of them are written in Chinese or Japanese.
 
-**Why:** Wide view of 100 degrees, tilted pieces of world, tricks of the eye, no fixed point in open air (P314, P615, P537); fast turning with the mouse (P777, N419).
+**Why:** Wide view of 100 degrees (P537, P582; but two felt better with an even wider one, P331, P23), tilted pieces of world, tricks of the eye, no fixed point in open air (P314, P615, P537); fast turning with the mouse (P777, N419).
 
 > "I get motion sickness when I play it" (P455)
 
 **Changes since:** lower limit of the view angle in 2023, a setting against bobbing in 2025. Reports go on after it: P729 (January 2026) and P976 (December 2026) say that it doesn't help them; one says it does (P882).
 
-**For a new game:** Narrow view, slow turning, a fixed ring in the middle and level floors from the start, not as an option to be found.
+**For a new game:** Slow turning, a fixed ring in the middle and level floors from the start, not as an option to be found; and let the view angle be chosen on the first screen, because some need it narrower and some wider.
 
 ### 9. The end takes Cait away, without a choice
 
@@ -193,20 +193,20 @@
 | Film can't be copied | July 2023, mended August 2023 | N29; Steam news, 2023-08-08 |
 | Falling through the floor or thrown about when the last level changes its map | July 2023; the fall in the last level was mended in August 2023, but in February 2025 one player fell through the floor of chapter 2 over and over and couldn't go on (N417) | N55, P36; Steam news |
 | Photos vanish, mended by restarting the level | April 2026 | N636 |
-| Stutter, slowness | 2023 to September 2026 | N612, N700, P36, P832 |
+| Stutter, slowness | 2023 to October 2026 | N612, N700, P36, P832, N533 (frequent drops of the frame rate), P956 (30 pictures a second at every quick turn) |
 | Shimmering surfaces with AMD cards | August 2025 | N513 |
 | Achievement "Nope Bridge" doesn't come | October 2025; its trigger was improved in November 2025 | N554; Steam news |
 | Some achievements can't be got | April 2026 | P800 |
 
-**How often:** 3 of 100 bad reviews name technical faults. Two more call the game buggy without saying how (N409, N607). Eight say on the contrary that they met no fault (P11, P14, P50, P115, P172, P244, N657) or almost none (P48). **Why:** The world is cut anew all the time, which is heavy work (P319, N659; partly a guess). **For a new game:** test long sessions with very many placed pictures, and keep a second copy of every save.
+**How often:** 3 of 100 bad reviews name technical faults. Two more call the game buggy without saying how (N409, N607); one calls the train ride very buggy (N146), another saw objects pass through each other on some rides and wrong collisions in places (N266). At least fifteen say on the contrary that they met no fault (P11, P14, P50, P77, P85, P115, P172, P244, N657) or almost none (P48, P129, P374, N166, N635, P402). **Why:** The world is cut anew all the time, which is heavy work (P319, N659; partly a guess). **For a new game:** test long sessions with very many placed pictures, and keep a second copy of every save.
 
 ### 16. Placing is fiddly
 
 **What exactly:** One knows the answer, but the picture won't sit right: the angle is a little off, the piece stands too far away, the edge is too steep to walk on. No outline shows how a carried thing will lie.
 
-**How often:** whole count: 12 of 1,732 reviews (N101, N208, N234, N464, N599, N659; P153, P176, P185, P587, P740, P970), found with words for fiddly, exact, angle, distance, lining up and jumping in English, Russian, Chinese, Japanese, German, French and Spanish; a complaint in other words may be missing. Others say the opposite: one needn't fit things exactly (P212), and it hardly ever feels clumsy (P818).
+**How often:** whole count: 13 of 1,732 reviews (N101, N208, N234, N344, N464, N599, N659; P153, P176, P185, P587, P740, P970), found with words for fiddly, exact, angle, distance, lining up and jumping in English, Russian, Chinese, Japanese, German, French and Spanish; a complaint in other words may be missing. Others say the opposite: one needn't fit things exactly (P212), and it hardly ever feels clumsy (P818).
 
-**Why:** Distance is hard to judge from a flat picture (P185, P153); a trial costs film (N208); some levels want nearly perfect shots (N464); walking on crooked pieces means jumping until it works (P970, N101). With the clock at the end it frustrates one player even more (N599). A puzzle should be solved once the thought is right, says P587.
+**Why:** Distance is hard to judge from a flat picture (P185, P153, N344); a trial costs film (N208); some levels want nearly perfect shots (N464); walking on crooked pieces means jumping until it works (P970, N101). With the clock at the end it frustrates one player even more (N599). A puzzle should be solved once the thought is right, says P587.
 
 > "these puzzles require fiddly execution, placing snapshots just so, even if you understand what you're supposed to be doing" (N659)
 
