@@ -1,6 +1,6 @@
 # Progress
 
-**Now:** 25 waiting, 0 researching, 9 checking, 16 repairing, 18 done, 0 stuck (2026-12-27 18:12)
+**Now:** 24 waiting, 1 researching, 9 checking, 16 repairing, 18 done, 0 stuck (2026-12-27 18:12)
 
 **Taken off the list by the owner on 26 December 2026:** 47 games, listed at the top of `games.md`; 58 stay. State `removed` (the line above doesn't count it): nobody works on them. Their folders stay.
 
@@ -108,7 +108,7 @@
 | 096 | Papers, Please | games/096-papers-please | waiting |  | 2026-12-25 | Steam 239030 |
 | 097 | Outer Wilds | games/097-outer-wilds | waiting |  | 2026-12-25 | Steam 753640 |
 | 098 | Superliminal | games/098-superliminal | waiting |  | 2026-12-25 | Steam 1049410 |
-| 099 | The Witness | games/099-the-witness | waiting |  | 2026-12-25 | Steam 210970 |
+| 099 | The Witness | games/099-the-witness | researching | duet-099 | 2026-12-27 | Steam 210970; began: writing |
 | 100 | Her Story | games/100-her-story | done | duet-100 | 2026-12-27 | Steam 368370; began: writing; written 27.12.: 1,988 reviews read, 5 pictures (web pages not reachable); next: check round 1; check 1: 11 gaps; check 1: 11 gaps, all mended; next: check round 2; check 2: 5 gaps (second repair); check 2: 5 gaps, all mended; next: check round 3; check 3: PASS, small corrections put in; 5 pictures, web pages not reachable; open points in _work/notes.md; done |
 | 101 | Viewfinder | games/101-viewfinder | done | duet-101-w | 2026-12-27 | Steam 1382070; began: writing; written 27.12.: 1,732 reviews read, 57 pictures (web pages not reachable); next: check round 1; check 1: 13 gaps; check 1: 13 gaps, all mended; next: check round 2; check 2: 8 gaps (second repair); check 2: 8 gaps, all mended; next: check round 3; check 3: PASS, 3 small corrections put in; web pages not reachable, open points in _work/notes.md; done |
 | 102 | Ori and the Blind Forest | games/102-ori-and-the-blind-forest | done | duet-102-c3 | 2026-12-27 | Steam 261570; began: writing; written 27.12.: 1,997 reviews read, 68 pictures (web pages not reachable); next: check round 1; began: check 1; check 1: 8 gaps; check 1: 8 gaps, all mended; next: check round 2; check 2: 5 gaps (second repair); check 2: 5 gaps, all mended; next: check round 3; check 3: PASS, 6 small corrections put in; 68 pictures, no web pages, open points in _work/notes.md; done |
