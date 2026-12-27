@@ -17,14 +17,14 @@ You do not look at a game, you look at **a bulky old screen that shows a cheap p
 | Darkness | The room around the screen is pure black, so only the screen counts | 001 to 005 |
 | Your face | Shows in the glass for a moment after key clips, with flickering or police light. No picture could be had of it | P76, P104, P608 |
 
-The glare can be switched off. Then the picture is sharper (P608), but the hints in the glass are lost or hard to see (P39, P158, P543).
+The glare can be switched off. Then the picture is sharper (P608), but the hints in the glass are lost or hard to see (P39, P158), and the sudden face goes with them (P543).
 
 ## Layer 2: the computer desktop
 - **Colours (001):** flat teal wallpaper; red block letters in an arch that begin "SOUTH EA…"; deep purple program windows with pale violet title bars; pale violet boxes for text; one grey window. Green for good or seen, yellow for new or current, dark red for unseen.
 - **Shapes:** windows with a double line and rounded inner corners, large square buttons, flat, no shadows. Icons are small pictures of real things: an open door for Log Off, a lined sheet for text files, a filing cabinet, a metal bin.
 - **Lettering:** simple, smooth, white and well readable, more modern than a real machine of that time. In two places a slanted blue one (232mb Local Storage Used, Instant File Access).
 - **Badge:** a small white round police crest on the search window; the ring of letters around it seems to read South East Constabulary (very small, partly a guess).
-- **Which system it looks like:** players say Windows 3.1 (N49, N97) or Windows 95 (P13, P61, P76). It is none of them, but a mix that everybody knows at once.
+- **Which system it looks like:** players say Windows 3.1 (N49, N97) or Windows 95 (P13, P61, P76). It looks like a mix of both (own judgement).
 
 ## Layer 3: the tape
 
@@ -66,7 +66,7 @@ The glare can be switched off. Then the picture is sharper (P608), but the hints
 - The maker used the limits: one room, one person, one camera, bad tape. That look costs little and hides the small budget (guess).
 
 ## What looks dated today
-Very little, since it was meant to look dated in 2015. What does show its age is not the picture but the handling: no pause, no sorting, no volume control. N905 makes fun of "someone monologued at me in 240p", but most reviews of 2025 and 2026 still praise the look.
+Very little, since it was meant to look dated in 2015. What does show its age is not the picture but the handling: no pause, no sorting, no volume control. One review of November 2025 makes fun of it: "someone monologued at me in 240p" (N905), while P910, in December 2025, still praises the old desktop for its mood.
 
 ## Lessons for an artist
 1. Pick one frame and never leave it; then a cup of water becomes an event.

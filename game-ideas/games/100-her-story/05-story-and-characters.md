@@ -3,7 +3,7 @@
 Complete spoilers. The story is put together from players' retellings, mainly P104, P128, P199, P546, P619, P803, P924 and P995, and is **what the woman in the last interview says**. The game never confirms it. Where players tell it differently, that is said.
 
 ## World
-Britain, 1994. The police force is one of the south east, by the letters on the wallpaper and the crest (picture 001). All of it reaches us through one police computer, used years later. The archive was damaged by a flood in 1997 (P31, P977). P53 remembers a fire and P546 a computer fault instead; the flood is told by two and in most detail. The player got in with a request for freedom of information, helped by somebody (P977, P534).
+Britain, 1994. The police force is one of the south east, by the letters on the wallpaper and the crest (picture 001). All of it reaches us through one police computer, used years later. The archive was damaged by a flood (P31, P403, P977), in 1997 by P977. P403 adds that the department moved house. P53 remembers a fire and P546 a computer fault instead; the flood is told by three. The player got in with a request for freedom of information, helped by somebody (P977, P534).
 
 ## The story in the order of time
 
@@ -21,11 +21,11 @@ Britain, 1994. The police force is one of the south east, by the letters on the 
 | Eve alone | She wears a blonde wig, sings in a bar and tries to become pregnant too, with strangers, and catches a disease. **Not for ours** | P104, P128, P546 |
 | The loss | Hannah loses the child. Eve is relieved: they are alike again | P104, P546 |
 | The parents die | Doug and Eleanor die of poisonous mushrooms, though he knew mushrooms well. Whether Eve did it stays open | P192, P546, P619 |
-| Back home | Hannah and Simon move into the parents' house, Eve is still in the attic (P619). Hannah will not share Simon. After some months Eve leaves, takes a flat of her own and has a snake and an apple tattooed on her arm | P128, P546, P924 |
+| Back home | Hannah and Simon move into the parents' house, Eve is still in the attic (P619). Hannah will not share Simon. After some months Eve leaves, takes a flat of her own and has a snake and an apple tattooed on her arm (P338; P924 gives the tattoo to Hannah) | P128, P338, P546 |
 | The affair | Simon walks into the bar and meets a woman who looks like his wife. Eve becomes pregnant by him. She tells Hannah only that the father is a man from the bar. **Not for ours** as a love story | P104, P128, P546 |
-| The birthday | Hannah tells Simon that she has a sister, and sees in his face that he knows. She screams at him, throws him out, calls Eve; they fight | P546, P619 |
+| The birthday | Hannah tells Simon that she has a sister, and sees in his face that he knows. She screams at him, throws him out, calls Eve; they fight. P104 tells instead that Eve quarrelled with Simon; in P619 some quiet days pass between this fight and the death | P104, P546, P619 |
 | The night | Eve drives north to Glasgow. This becomes the alibi. Hannah puts on Eve's wig and waits. Simon takes her for Eve and gives her a mirror, the same "only one". She pulls off the wig. The mirror breaks, he hits her, she swings a shard and cuts his throat | P104, P546, P619 |
-| Afterwards | Eve comes back and finds them. She decides for her sister. They clean up, hide the body and plan who says what | P104, P546 |
+| Afterwards | Eve comes back and finds them. She stands by her sister, who matters more to her than Simon (P546, P995). **Why they do it:** P104, P338 and P995 name the child: Sarah shall be born, and into a clean family, and grow up safe. P104 says outright that the aim was not to protect Hannah. P199 goes further and gives the child as the reason for the killing itself. They clean up, hide the body and plan who says what | P104, P199, P338, P546, P995 |
 | 18 June to 3 July 1994 | The seven interviews. The sisters take turns on the chair. The police find the wig, fingerprints and contradictions (P199) | P187, P546 |
 | 3 July | Hannah is gone. Eve tells all this, says that the police have no weapon and no proof, only a story, and asks for a lawyer | P338, P546, P619 |
 | Years later | Sarah, her daughter, sits at the computer | P104, P135, P619 |
@@ -35,7 +35,7 @@ Her last words, as two players quote them: "And all these stories we’ve been t
 Where the body was hidden: not found in any review. P332 says that the husband was murdered in the attic; no other names the place. What became of Eve, Hannah and the trial: not told. N163 gives a court and a sentence, but the text is a joke.
 
 ## The last turn: who you are
-SB in the chat calls you Sarah and asks whether you understand why your mother did it. So the "police work" was a private search all along. Most say Eve is the mother (P104, P619, P924); P149 says Hannah. Since Hannah wanted to bring up the child as well, P995 sees two mothers. Who SB is stays open: the initials fit the maker, Sam Barlow (P351), or "somebody".
+SB in the chat asks whether you understand why your mother did it, and the message in the credits calls you Sarah (P135). The game gives no answer to the question. The one that players find: she covered up the deed so that you could be born (P104, P338). So the "police work" was a private search all along. Eve is the mother for P104, P546 and P619; P149 says Hannah, and P786 could not tell. P338 and P995 see two mothers, since both sisters want the child. After your answer SB asks you to switch off the computer and to meet outside (N475), for a coffee (N51). Who SB is stays open: the initials fit the maker, Sam Barlow (P351), or "somebody"; N475 takes SB for a policeman.
 
 ## The other reading
 Is it one woman with two selves? Players have argued about this since 2015.
@@ -44,7 +44,7 @@ Is it one woman with two selves? Players have argued about this since 2015.
 |---|---|
 | The tattoo is only on one arm; the bruise vanishes too fast (P104, P546) | We never see both at once; P757 found that the clothes always hide the arm when it would help |
 | Fingerprints of a second person in the room (P546) | The whole tale is told by a suspect who wants to go free (P842) |
-| The lie test moves only at the name (P135, P149, P786) | She has been hiding behind stories from the first day (N97, P135, P192) |
+| The lie test moves only at the name (P149, P786) | P135 reads the same test the other way round: one woman, two selves, and only the name is a lie. P192 finds the word twins early and begins to doubt it late in the game |
 | Different drinks, tempers and habits | Mirrors, water and windows stand wherever Eve appears (P135) |
 
 The maker has hinted that there is one truth and that he will not tell it (N97; the interview itself could not be opened). Some players with this condition in their own lives feel hurt by the second reading (N618), and others are tired of it (N384, N684).
@@ -53,14 +53,14 @@ The maker has hinted that there is one truth and that he will not tell it (N97; 
 
 | Name | Who | Looks and habits | What makes them stay |
 |---|---|---|---|
-| **Hannah Smith** | The known daughter, wife of Simon | Hair up, tea with sugar, quiet, careful, speaks of the family; bruise on the cheek; gave blood (P199, P546, P681) | Wants one thing for herself, and it breaks everything |
-| **Eve** | The hidden twin | Loose hair, black coffee, laughs more, impatient, plays with the police; tattoo; dislikes blood; sings (P104, P199, P546, P681) | Someone who had to steal a life in order to have one |
+| **Hannah Smith** | The known daughter, wife of Simon | Hair up, tea with sugar, likes to speak of the family but guards private matters; bruise on the cheek; gave blood (P199, P546, P681). Her temper is told in two ways: gentle, quiet and smiling more often (P199), or clearly the more hot-tempered one (P546) | Wants one thing for herself, and it breaks everything |
+| **Eve** | The hidden twin | Loose hair, black coffee, plays with the police; tattoo; dislikes blood; sings (P104, P199, P546, P681, P995). Her temper is told in two ways too: laughing, open and easy-going (P546), or impatient, moody and rash (P199) | Someone who had to steal a life in order to have one |
 | **Simon Smith** | Husband, glazier and mirror maker | Never seen on film. She brings a picture of him to the police and says that he is blond with a ginger beard (N730); a photo lies on the table in 005. Keeps his wallet in the back pocket (N470), wears glasses (N74) | The same present for two women |
 | **Florence** | Midwife, foster mother | Never seen. War widow | The first crime, done out of longing |
 | **Doug and Eleanor** | Parents | Never seen. He knows mushrooms | They lived for years below a second daughter and never knew |
 | **Eric and Diane** | Named by P166 beside the other two pairs; probably Simon's parents (guess) | Never seen | Hannah uses their first names (P546) |
 | **Carl** | Early boyfriend | Never seen | Shows how the sharing began |
-| **Helen** | Named by N664, N665 and P443; her part was not found | Never seen | |
+| **Helen** | Named by N664, N665 and P443; her part was not found. N115 speaks of "one of Hannah’s childhood friends", without the name; this may be Helen (guess) | Never seen | N115 typed that friend's name and landed on the twist five minutes in |
 | **Domino** | A cat that did or did not exist | | A tiny lie that nobody explains (P924) |
 | **Sarah** | You | A face in the glass | Your own reason to search |
 | **SB** | The helper in the chat | Text only | Asks the only question of the game |

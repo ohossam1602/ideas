@@ -39,9 +39,9 @@ June is filmed in a room marked MT-ROOM (002, 004), July in a room marked INT-RO
 | Fairy tale and picture | Rapunzel, princess in the tower | Mirrors the life of Eve (P149, P546, P924) |
 | Song | The murder ballad "The Wind and the Rain", with guitar | Two sisters, one kills the other. Find it with sister or guitar (P70, P206) |
 | Tapping | Two clips with a knock code | Decoded by P546: "LOVE U" from Hannah, "Bye, Hannah." from Eve. No effect on the game (P799) |
-| Small talk | Asking for coffee, spilled coffee, thanks | Shows which sister it is; many call it filler (N377, N614) |
+| Small talk | Asking for coffee, spilled coffee, thanks | Shows which sister it is; N377 and N614 call it filler |
 | Silence | The empty chair (004), long pauses | Mood |
-| Lie test | A run of clips with only yes or no, 3 July | Needs quotation marks; eight such clips by N966, seven or eight by N230 |
+| Lie test | A run of clips with only yes or no, 3 July | Needs quotation marks (which kind: see 01); eight such clips by N966, seven or eight by N230 |
 
 ## Search words that players name
 
@@ -71,7 +71,7 @@ June is filmed in a room marked MT-ROOM (002, 004), July in a room marked INT-RO
 | The blonde wig | Eve wears it to sing in the bar without being known as Hannah. Hannah puts it on to test Simon |
 | The dolls' house in the attic | Eve's hidden home |
 | The diaries | Florence's diary tells Eve who she is; the sisters' diaries keep both lives the same |
-| The tattoo | Snake and apple on Eve's arm; she wants to be somebody of her own (P924) |
+| The tattoo | Snake and apple on Eve's arm; she wants to be somebody of her own (P338). P924 gives the tattoo to Hannah |
 | The bruise | On one sister only |
 | Tea and coffee | Tea with sugar: Hannah. Black coffee: Eve (P546, P681) |
 | The guitar | Eve sings for money, and sings to the police |

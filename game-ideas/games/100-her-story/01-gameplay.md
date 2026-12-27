@@ -10,11 +10,12 @@
 
 | Rule | How it works | Source |
 |---|---|---|
-| What is searched | Every word the woman speaks in a clip, and the tags you added yourself | N324, P958 |
+| What is searched | Every word the woman speaks in a clip, and the tags you added yourself. A tag counts as a hit just like speech, and the machine cannot tell the two apart; so your own tags can push other clips out of the five | N22, N324, P958 |
 | How many are shown | Only the first five in order of time, oldest first. The machine does tell how many it found: 61 for a common word (N223), over 60 for Simon (P135) | N324, P86 |
+| What the machine does not tell | How many of the hits you have already seen. With 25 hits and five shown, you cannot know whether the other 20 are new (N519, N966); seen clips cannot be left out of a search (N470) | N470, N519, N966 |
 | What the limit does | July clips hide behind June clips, so late truths need rarer words. This is the only thing that keeps the solution back | N324, P149 |
 | Several words | A clip must hold all of them. This narrows a search that finds too much | N22, P86, P135 |
-| Quotation marks | Find an exact phrase. The words yes and no only work this way | P166, P474, P534, N671 |
+| Quotation marks | Find an exact phrase. The short clips with only yes or no need them. Which kind is not agreed: P474, P534 and N671 write double ones, P818 warns that only single ones work, N847 and P784 say "inverted commas" | P166, P474, P534, P784, P818, N671, N847 |
 | Wild cards, "or" | Do not exist | N22 |
 | Spelling | Must be exact; a wrong letter finds nothing | P402 |
 | New or old | A clip you have not opened carries a yellow eye | Picture 001, P166, P216 |
@@ -38,7 +39,7 @@ A window with a grid of small cells, one for each clip, in order of time. Opened
 
 ## How the game teaches itself
 - MURDER in the box and a flashing cursor teach the search in a few seconds.
-- Two files, `Readme.txt` and `REALLY Readme!!!.txt`, explain guest access, the five results, tags and session.
+- Two files, `Readme.txt` and `REALLY Readme!!!.txt`, tell how the search works (P262, P448, N368) and why so little is left (P53, P977). They also give the game's own reason for the short pieces: the interviews were "clipped into small fragments to allow tagging for easy submission to Court" (N223, quoting the file).
 - What the files do not tell clearly is told by the bad reviews: that "Delete Session Data" deletes the whole game, that quotation marks exist, and that the chat window is the way to the end.
 
 ## The first 15 minutes, step by step
@@ -48,7 +49,7 @@ A window with a grid of small cells, one for each clip, in order of time. Opened
 | 0:00 | A window with picture settings, then a wait of up to 30 to 45 seconds on some PCs (P562) |
 | 0:01 | You are at the old computer at once, with no opening film (P104). The case creaks, tubes buzz, the search program is open and MURDER is typed in |
 | 0:02 | Four clips. You learn that a man named Simon was killed and that the woman was asked about it (N444) |
-| 0:04 | Many read the text files now. You are a guest who was let in to see old footage (P977). The tapes of the police side were lost in a flood (P31, P977) |
+| 0:04 | A good moment for the two text files. You are a guest who was let in to see old footage (P977). Much of the archive was lost in a flood (P31, P403, P977); the questions of the police are missing (P546, P86) |
 | 0:06 | Search for Simon: more than 60 clips, five shown. You meet the limit and learn to be more exact |
 | 0:08 | You notice dates in the picture and that her clothes, hair and drink change |
 | 0:10 | You start to write on paper: names (Eleanor, Doug, Florence, Eve), dates, places |
@@ -79,20 +80,21 @@ The game does follow which clips you have opened:
 | Step | What happens | Source |
 |---|---|---|
 | 1 | A small chat window called Chit Chat appears at the top left. It is easy to overlook | P104, N783 |
-| 2 | When it comes is not clear. Some say after a certain number, about half of all clips (P135, P243, P391), others after key clips (N275, N693, P158, P250). Both may be true: guess | Reviews |
-| 3 | Someone called SB asks whether you are finished. You type short answers. No: you go on and can call again. Yes: next step | P135, P200 |
+| 2 | When it comes is not clear. Some say after a certain number, about half of all clips (P135, P243, P391), others after key clips (N275, N693, P158, P250). It can come before half of the clips are seen (N586, N610). For P26, P543 and N693 it did not come at all, though they had seen every clip. Both rules may be true: guess | Reviews |
+| 3 | Someone called SB asks whether you are finished. You type answers of one or two words. No: you go on (P135, P166, P250), and by P135 and P780 you can call SB again at any time. **But** for N275, N681, N724 and P918 the window or its button never came back; P918 deleted the whole save to get it again and advises to answer yes twice at once. Yes: next step | P135, P166, P200, P250, P780, N275, N681, N724, P918 |
 | 4 | SB asks if you understand why your mother did what she did. So you learn that **you are Sarah, the daughter** | P104, P135, P619 |
-| 5 | Yes and no both end the game. The credits roll | P135 |
+| 5 | Yes and no both end the game. The last thing SB does is ask you to switch off the computer and to meet outside (N475), for a coffee (N51). You log off and the credits roll | P135, N51, N475, N789, N965 |
 | 6 | The credits hold a last message with two commands for the search box | P135, P391, P753 |
 
 ## After the end
 - **ADMIN_UNLOCK**: 15 results instead of five (P135, P351, P753).
 - **ADMIN_RANDOM**: opens one random clip, mostly one you have not seen (P158, P351, P753).
+- **When they work:** after the credits (see 03). P955 typed an admin command before the credits and lost the whole save without being asked. Nobody else reports this, so it is a single case, but a reason not to try them early.
 - You keep your progress and can fill the grid.
-- There is no second ending and no other version of the story. Few see a reason to play again.
+- There is no second ending and no other version of the story. N284, P13 and P919 see nothing to play it again for.
 
 ## The hidden board game
-In the rubbish bin lies "Mirror Game", which is reversi: coloured pieces on a board, and pieces caught between two of yours turn over (P16, P45, P135). Most say you play against the computer (P135, P149); P534 says one person plays both sides. A draw gives the achievement Score Draw, and P61 lists all sixty moves for one. Its meaning is in the name: two sides that mirror each other.
+In the rubbish bin lies "Mirror Game", which is reversi: coloured pieces on a board, and pieces caught between two of yours turn over (P16, P45, P135). Most say you play against the computer (P135, P149); P534 says one person plays both sides. A draw gives the achievement Score Draw, and P57 and P61 each list the 58 moves of one. Its meaning is in the name: two sides that mirror each other.
 
 ## What creates tension, laughter or satisfaction
 | Feeling | Where it comes from |
@@ -105,7 +107,7 @@ In the rubbish bin lies "Mirror Game", which is reversi: coloured pieces on a bo
 | Frustration | The last 20% of the clips, some of them one second long (N506, N948, N966, P937) |
 
 ## Difficulty
-There is no setting. The difficulty is luck with words, good English and patience. Learners of English use the game as practice (19 reviews in all languages speak of it, mostly Chinese), and others give up because of it (09-12).
+There is no setting. The difficulty is luck with words, good English and patience. Learners of English use the game as practice (21 reviews in all languages say so, 17 of them Chinese), and others give up because of it (09-12).
 
 ## Playing together
-Not a mode, but a habit: one types, one writes, all argue. Of 50 English reviews in the sample that mention playing with a partner, friend or family, 45 describe it as part of the fun. P188 regrets having played alone.
+Not a mode, but a habit: one types, one writes, all argue. Of 49 good English reviews that hold words for a partner, friend or family, 40 tell of playing together or advise it. P188 regrets having played alone.

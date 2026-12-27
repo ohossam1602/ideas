@@ -23,7 +23,7 @@
 - player is Sarah, the daughter P857, P924; SB in chat P351, P786
 - awards: TGA 2015 best narrative + best performance P61
 - guitar song The Wind and Rain P189, P721, P917; knocking language P924, N908
-## Counts (tmp/c.py: English reviews only = 697 bad, 500 good; pattern hits, then hits read)
+## Counts of the first draft, OUT OF DATE since the first repair (search words were not written down; the valid figures are in 08, 09 and the table in 12, repeatable with _work/counts.py)
 - not a game: 74 bad hits (19 good); 25 read, 23 mean it
 - boring/repetitive/tedious: 184 bad (44 good); 25 read, 24 mean it
 - no real ending: 67 bad (36 good); 25 read, 20 mean it
@@ -36,7 +36,7 @@
 - filler / random words: 56 bad (22 good); 30 read, 23 mean it
 - five results: 60 bad (59 good); 25 read, 13 complain, the others describe
 - overrated: 49 bad (13 good); 25 read, 21 mean it
-## Counts, good reviews (500 English in the sample)
+## Counts of the first draft, good reviews, OUT OF DATE as well
 - acting praise 104 hits (69 in bad): 20 read, 18 mean it; unique idea 166 (99 bad): 20 read, 19 mean it; own detective work 109 (79): 25 read, about 14 mean it; playing together 50 hits all read, 45 mean it; pen and paper 59 (18): 20 read, 18; retro look 60 (34): 20 read, 9 clear praise; twist 126 (112): 20 read, 12; open to theories 70 (36): 20 read, 14; own path 61 (17): 20 read, 18; sound/music 35 (40): 25 read, 14; one sitting 62 (16): 20 read, 19; English practice 19 hits in all languages, 3 bad
 - solved too early: 43 bad hits all read, 37 mean it (16 good hits)
 - comparisons, reviews naming: Telling Lies 19, Immortality 19, Obra Dinn 13, Gone Home 9, Contradiction 7, LA Noire 6, Analogue 3, Lost Phone 3, Unheard 3, Golden Idol 3, Roottrees 4, Hypnospace 2
@@ -52,10 +52,19 @@
 8 of 12 searches used; stopped, since titles alone add little.
 ## Clips per interview (P753): 26, 31, 51, 46, 38, 9, 70 = 271
 ## State, 2026-12-27
-All 13 files written, 5 pictures kept, index done. Quotes tested (66 of 66 found). Check run: only gap is the small number of pictures. Done.
+All 13 files written, 5 pictures kept, index done. Check run: only gap is the small number of pictures.
+First repair done the same day (checks/100-1.md): all 11 gaps, small things, all counts made again. No web search used for it.
+## Facts added in the first repair
+- End: SB asks to switch off the computer and meet outside (N475), for coffee (N51); log off, then credits (N789, N965). Chat never came: N693, P26, P543; never came back: N275, N681, N724, P918; too early: N246, N586, N610, P250.
+- Admin command before the credits wiped the save (P955, single case).
+- Price: about 6 USD until May 2019 (P318), 7.99 GBP in August 2019 (P345), 10 USD from December 2019 (P385).
+- Why the deed was covered: for the child Sarah (P104, P338, P995; P199 even for the killing).
+- Glare filter takes the face away (P543); P546 says it can be switched off.
+- Contradiction is named in 4 reviews (N39, N260, N591, P379), not 7 and not 3.
 ## Problems and blockers
 - Network refuses all outside sites and pictures: no press, no Wikipedia, no PCGamingWiki, no interviews, no guides.
 - Only 5 candidate pictures (store). Nothing shows settings, chat, text files, board game, face in the glass.
-- Not found: team size, age rating, names of 7 hidden achievements, newer sales numbers, phone version in detail, Helen's part, where the body was hidden (P332 only says the murder was in the attic).
-- Contradictions left open and named: 4 or 5 first clips; chat window by number or by key clips; flood, fire or computer fault; Sarah daughter of Eve or Hannah; hair on 2 July; composer's first name (Greg in P216, Chris in a search title); when the two commands start to work.
+- The counts judge a review by the line around the first word found, not by the whole text; single ones can be wrong.
+- Not found: whether the glare filter also stops the flicker of the light; why the price rose in 2019; what the read-me files say word for word (only N223 quotes a line); team size, age rating, names of 7 hidden achievements, newer sales numbers, phone version in detail, Helen's part, where the body was hidden (P332 only says the murder was in the attic).
+- Contradictions left open and named: 4 or 5 first clips; chat window by number or by key clips; flood, fire or computer fault; Sarah daughter of Eve or Hannah; hair on 2 July; composer's first name (Greg in P216, Chris in a search title); when the two commands start to work; double or single quotation marks (P474, P534, N671 against P818); which sister has the hotter temper (P199 against P546); whether SB can be called again after a no (P135, P780 against N275, N681, N724, P918); which sister has the tattoo (P338 against P924).
 - Web searches: 8 of 12 used; titles only.
