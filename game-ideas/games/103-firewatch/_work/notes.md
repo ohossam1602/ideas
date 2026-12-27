@@ -128,4 +128,4 @@ A script took the first figure with the word hours (several languages) from each
 8. Second check (checks/103-2.md) named a title of Twinfinite on the best new developers of 2016 ("Second Runner Up: Campo Santo (Firewatch)"). It was the checker's own search and could not be looked up again here, so it is not in the manual. A later writer with web access may prove it and add it to 00, "Awards".
 9. P483's talk about the binoculars is given without comment in the review; that somebody else is in Henry's tower is a conclusion. P81 and N843 are the only sources for the new radio, and N843 says only "apparently".
 10. `gm reviews` prints long reviews shortened, without saying so; the whole text is in `_work/reviews/raw.jsonl` (example: P345 names day 79 only there).
-State: all 13 files written on 2026-12-27; first check 15 gaps, second check 7 gaps, both repaired the same day. Next: third check by a fresh teammate.
+State: all 13 files written on 2026-12-27; first check 15 gaps, second check 7 gaps, both repaired the same day. Third check (checks/103-3.md): PASS, its five small corrections are in. Done; the points above stay open until web pages can be opened.

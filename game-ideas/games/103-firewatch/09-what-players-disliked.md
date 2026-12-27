@@ -101,7 +101,7 @@
 
 | Fault | State |
 |---|---|
-| Interrupting Delilah stopped the story; days 2, 76, 77 or 78 not ending | mended February and March 2016, but not for all. Later reports: day 2 can't be finished (N632, January 2023), day 79 must be done again (N833, January 2025), a day must be begun again to go on (N926, January 2026, day not named) |
+| Interrupting Delilah stopped the story; days 2, 76, 77 or 78 not ending | mended February 2016, but not for all. Later reports: day 2 can't be finished (N632, January 2023), day 79 must be done again (N833, January 2025), a day must be begun again to go on (N926, January 2026, day not named) |
 | Rope in the cave can't be used until the day is begun again | single report (N740, January 2024) |
 | Task on the screen doesn't change | one case on day 79 mended February 2016 (patch notes); still told in October 2024 (N801) |
 | Falling out of the world | loads the last save since February 2016; one case still told (N961) |

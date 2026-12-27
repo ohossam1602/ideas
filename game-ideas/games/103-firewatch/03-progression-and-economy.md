@@ -64,7 +64,7 @@ One million copies at that price were reported after about eleven months (headli
 - **Free additions.** Two whole modes in the first nine months for nothing.
 - **No missable goals any more.** Since Free Roam, forgotten achievements can be collected afterwards (P202, P771), as long as the achievement bug doesn't strike. It strikes in Free Roam too; the remedies players found stand in 09-6.
 - **Short but full.** "3-4 hours was enough to stay engaged the whole time" (P908).
-- **On sale.** "it is worth it if you can get it for $5" (N590).
+- **On sale.** "At $5 or below, I would recommend the game" (N926); N108 names the same limit. N590 first wrote the same, then took it back a few days later and no longer recommends the game at all.
 
 ## What players find unfair
 

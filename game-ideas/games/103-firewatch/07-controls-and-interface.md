@@ -32,7 +32,7 @@ Keys can be changed, but some signs on the screen keep the old ones (N880). One 
 | R2 uses things on a PlayStation pad | N966 |
 | Full layout for PlayStation, Xbox and Switch | not found; the consoles' manuals or GameFAQs would hold it |
 
-Early on, the view drifted to the left with some Xbox One pads (N99); one review of the PC version calls support for that pad unreliable (P437).
+In February 2017 the left stick of an Xbox One pad was read as pushed to the left all the time; the same player had no luck with a PS4 and an Xbox 360 pad either, and the makers' thread on the fault had then run for a year without a cure (N99); one review of the PC version calls support for that pad unreliable (P437).
 
 ## On the screen
 

@@ -24,7 +24,7 @@ Weeks pass in a few scenes. Henry eats a sandwich in the evening sun. On the nig
 
 ### The conspiracy
 
-On day 76 she sends him to the lake because of a bear. He finds a clipboard with their own talks written down, and a radio marked with red tape. Somebody hits him from behind; when he wakes, both are gone. Now they know that somebody listens to them. Delilah puts a new radio in the far south; she crosses the whole map for it and doesn't meet him (P81). The player may fetch it or go to find out who is watching them instead (N843). Whoever goes to the research station right after getting the axe makes her angry at first (P422). The days of this were not found.
+On day 76 she sends him to the lake because of a bear. He finds a clipboard with their own talks written down, and a radio marked with red tape. Somebody hits him from behind; when he wakes, both are gone. Now they know that somebody listens to them. Delilah puts a new radio in the far south; she crosses the whole map for it and doesn't meet him (P81). The player may fetch it or go to a radio tower instead, to find out who is watching them (N843). Whoever goes to the research station right after getting the axe makes her angry at first (P422). The days of this were not found.
 
 One review opens with a talk that belongs somewhere in these weeks (P483, in own words; day not found): Delilah is glad that he is back so early today, she is looking at him through her binoculars. Henry answers that he isn't at the tower yet but a couple of kilometres away in the forest. So somebody else must be in his tower (conclusion).
 

@@ -27,7 +27,7 @@ The summer has 79 days, but only five to seven of them are played at length (rev
 | not found | The girls are reported missing, and Delilah asks whether to tell the police (N799, N941) | a choice that she undoes | N799, N941 |
 | not found | Henry picks up supplies and is to take only those dropped for him (N953) | a small task | N953 |
 | not found | Delilah says by radio that she sees him through her binoculars, but he isn't back at his tower yet (P483, see 05) | fear | P483 |
-| not found; after the axe by P422, so probably 76 or 77 (guess) | Delilah has put a new radio in the far south without meeting him (P81); Henry may fetch it or go to find out who is watching them instead (N843) | a fork in the road | P81, N843, P422 |
+| not found; after the axe by P422, so probably 76 or 77 (guess) | Delilah has put a new radio in the far south without meeting him (P81); Henry may fetch it or go to a radio tower instead, to find out who is watching them (N843; no other source names such a tower) | a fork in the road | P81, N843, P422 |
 
 ## Places
 
