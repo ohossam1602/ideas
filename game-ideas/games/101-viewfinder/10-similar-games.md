@@ -1,6 +1,6 @@
 # Viewfinder: similar games
 
-Only what the saved reviews of Viewfinder say about these games is used; none of the other games was looked at. "Named" is a word count over all 1,732 reviews (hits not all read), so it shows how often players think of a game, not what they think of it.
+Only what the saved reviews of Viewfinder say about these games is used; none of the other games was looked at. "Named" is a word count over all 1,732 reviews (hits not all read; for Portal and The Talos Principle only the Latin spelling is counted: with the Chinese and Russian spellings it is about 83 bad and 135 good ones for Portal, 26 and 18 for Talos), so it shows how often players think of a game, not what they think of it.
 
 | Game | Named in bad reviews (of 732) | Named in good reviews (of 1,000) |
 |---|---|---|

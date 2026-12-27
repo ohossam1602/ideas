@@ -96,7 +96,7 @@
 
 **What exactly:** Feeling sick, headache, sometimes after ten minutes; also in people who never have it with other games (N245, N696, P729).
 
-**How often:** whole count: 24 of 732 bad and 49 of 1,000 good reviews report it or warn of it. Most of them are written in Chinese or Japanese.
+**How often:** whole count: 24 of 732 bad and 50 of 1,000 good reviews report it or warn of it. Most of them are written in Chinese or Japanese.
 
 **Why:** Wide view of 100 degrees (P537, P582; but two felt better with an even wider one, P331, P23), tilted pieces of world, tricks of the eye, no fixed point in open air (P314, P615, P537); fast turning with the mouse (P777, N419).
 
