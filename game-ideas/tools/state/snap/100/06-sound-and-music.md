@@ -44,7 +44,7 @@ No sound could be heard for this manual. Everything here comes from reviews.
 
 | View | Count and basis |
 |---|---|
-| Praise for sound or music | 35 of 500 English good reviews hit the words; of 25 read, about 14 mean praise |
+| Praise for sound or music | 39 of 500 English good reviews hit the words (listed in 12); all read, 21 mean praise |
 | No way to turn anything down | N185, N262, N389, N443, N549, N746. No sound options at all |
 | "monotonous music" | N549 left after five minutes; N746 speaks of a ten-second loop that makes anxious |
 | Buzz | N262 finds it "constant and irritating" |

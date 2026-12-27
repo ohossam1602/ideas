@@ -32,10 +32,10 @@ Search, **compare** and **confront**. Compare: lay two statements side by side a
 At the end you build the night of the crime from your own cards: who, where, with what, why, in what order. The game plays it back as a scene with your version. Facts are judged, motives are not, so there is still something to argue about (builds on 08-9).
 
 ### 4. An end you choose with open eyes (answers 09-17)
-A folder with the words "Close the case" lies on the desk all the time. It shows what you are sure of and what is open. No small window in a corner.
+A folder with the words "Close the case" lies on the desk all the time. It shows what you are sure of and what is open. It says plainly that opening it leads to the end, and a no only closes the folder. Nothing springs up in the middle of the search, nobody tells you who you are before you ask, and it cannot get lost, because it is a thing on the desk and not a window.
 
 ### 5. No way to lose your work (answers 09-4)
-Three save slots, a copy before every large step, a question before deleting that names what will be lost, such as the hours played and the number of notes. Emptying a list and starting anew are two buttons in two places.
+Three save slots, a copy before every large step, no hidden command that can wipe a save, a question before deleting that names what will be lost, such as the hours played and the number of notes. Emptying a list and starting anew are two buttons in two places.
 
 ### 6. A real pin board (answers 09-5)
 Free placing, strings, colours, sorting by time, by person or by place with one press, undo, and folders per day. Everything opened lands there by itself, in its place in time.
@@ -47,7 +47,7 @@ A 30-second film of real play: search, mark, compare, tell. Length and price sta
 Rule for writers: each piece adds a fact, turns a fact round or shows character. Yes and no answers are joined into one scene. For the last tenth, empty places on the timeline give a hint, first small, then clear.
 
 ### 9. A limit with a reason (answers 09-8)
-In ours each listening costs something that belongs to the world, such as battery of an old recorder or the patience of an archive keeper, and good finds give more of it. The limit widens during play, not after the credits.
+In ours each listening costs something that belongs to the world, such as battery of an old recorder or the patience of an archive keeper, and good finds give more of it. The limit widens during play, not after the credits. Every answer says how much of it is new, for example 61 found, 48 already heard.
 
 ### 10. Film that always runs (answers 09-9)
 Our own player inside the game, one open video format, a test at the first start with a clear message, tests on every new system, and a promise on the shop page to take a platform down when we can no longer keep it alive.
@@ -68,7 +68,7 @@ Voice, music and room apart. A quiet mode without hum. Subtitles for sounds that
 Space stops the film. A tap on a word in the subtitles puts it into the notebook with time and picture. The notebook makes a clean list of names by itself, but never says which one matters.
 
 ### 16. Fear that grows instead of jumping (answers 09-15)
-The reflection in our screen gets a little clearer with every important find. No sudden noise. A switch turns it off, and then a light on the desk gives the same hint, so nothing is lost.
+The reflection in our screen gets a little clearer with every important find. No sudden noise. A switch with a plain name turns it off, and then a light on the desk gives the same hint, so nothing is lost.
 
 ### 17. A second evening that is worth it (answers 09-16)
 After the end, play again as the one who hid the truth: you choose which three pieces to remove from the archive, and a friend must still solve it.

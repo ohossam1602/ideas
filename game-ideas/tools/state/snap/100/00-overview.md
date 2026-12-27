@@ -15,13 +15,13 @@ How to read the sources in this manual: N12 is a negative and P34 a positive Ste
 | Engine | Unity, named by players who looked into the files or saw the start picture | N573, N664, N873 |
 | Platforms | Windows and Mac on Steam. P113 played it on iPad, N790 on Android; P664 lists Windows, OS X, iOS and Android. Search results show pages at the Apple App Store, GOG and Microsoft (pages not opened) | Steam, reviews, `12-sources.md` |
 | State on Mac | Eight reviews from September 2025 to December 2026 say the clips do not play or the game does not run (N899, N913, N920, N922, N937, N942, N952, N988) | Reviews |
-| Price | 9.99 USD; 4.99 on the day of reading. About 6 USD or 5 EUR at launch (N7, P318) | Steam, 2026-12-25; reviews |
+| Price | 9.99 USD; 4.99 on the day of reading. It was about 5 to 6 USD or 5 EUR in June and July 2015 (P20, P25, N7, N8, N36), still 6 USD in May 2019 (P318), and 10 USD by December 2019 (P385). See 03 | Steam, 2026-12-25; reviews |
 | Genre | Steam: Adventure, Casual, Indie, Simulation. In plain words: a detective story told with filmed clips and a search box | Steam |
 | Camera | Fixed. The player looks straight at an old computer screen; every clip is filmed from one still police camera | Pictures 001 to 005 |
-| Players | One. Many play it with a second person at the same keyboard (see 08-5) | Steam, reviews |
+| Players | One. In 40 of 500 good English reviews it was played with a second person, or that is advised (08-5) | Steam, reviews |
 | Languages | English voice. Japanese subtitles and menus since 24 November 2016. No other official language; players made French, Spanish, Russian, Chinese, Korean and Portuguese ones | Steam news, reviews |
 | Age rating | Not found (store page, reviews, one search). Steam's content note: "Verbal description of sex acts, violence and homicide. Some profanity." | Steam |
-| Length | Ending reached in anything from 20 minutes to about 3 hours; all 271 clips in about 3 to 6 hours. All film together: 1 h 34 min 48 s (P61) or 1 h 37 min (P18) | Reviews |
+| Length | Ending reached in anything from 25 minutes (P240) to about 3.5 hours (P13); all 271 clips in about 3 to 6 hours for most who name a time, 24 hours for one who did it without help (P918). All film together: 1 h 34 min 48 s (P61) or 1 h 37 min (P18) | Reviews |
 | Sales | Over 100,000 copies in little more than a month, by the titles of several news pages (seen only as search results). Newer numbers: not found | `12-sources.md` |
 | Critics | Metacritic 86 | Steam, 2026-12-25 |
 | Steam players | 9,375 positive and 1,125 negative reviews, 89% positive | Steam, 2026-12-25 |
@@ -34,7 +34,7 @@ How to read the sources in this manual: N12 is a negative and P34 a positive Ste
 2. A British woman talks to the police about her missing husband Simon; the questions of the police are not on the tapes.
 3. You type a word, and the machine shows the clips in which she says it, but never more than the first five in order of time.
 4. From what she says, you pick the next word, and piece by piece you find out that two women, not one, sat on that chair.
-5. When you have seen enough, somebody in a chat window asks whether you are done, and you learn who you are.
+5. When you have seen enough, somebody in a chat window asks whether you are done, you learn who you are, and you log off.
 
 ## What makes it special
 - **The search box is the whole game.** There is no map, no choice list and no score. What you think of is what you find.

@@ -18,7 +18,7 @@ The judgements come from reviews of Her Story in the saved sample that compare t
 | Worse | Long-winded (P944); Her Story is simpler and stays with one story (P725); N946 calls it the same trick again |
 | Worth learning | The picture itself can be the search word |
 
-### 3. Return of the Obra Dinn (named in 13 reviews)
+### 3. Return of the Obra Dinn (named in 14 reviews)
 | | |
 |---|---|
 | Better | It makes you say who, how and why, and checks it (N615, P487) |
@@ -39,10 +39,10 @@ The judgements come from reviews of Her Story in the saved sample that compare t
 | Worse | It gives a to-do list; P798 finds it stronger that Her Story has none |
 | Worth learning | A solution with blanks to fill as a middle way |
 
-### 6. Contradiction: Spot the Liar! (named in 7 reviews, some of them only the word)
+### 6. Contradiction: Spot the Liar! (named in 4 reviews: N39, N260, N591, P379)
 | | |
 |---|---|
-| Better | Also filmed, but with several people, places and clues, and a clear end (N39, N591); P379 calls it a must |
+| Better | Also filmed, but with several people, places and clues, (N39); N260 and N591 send players there instead; P379 calls it a must |
 | Worse | Not found in the reviews |
 | Worth learning | Let the player catch the person in a lie |
 
@@ -90,8 +90,8 @@ The judgements come from reviews of Her Story in the saved sample that compare t
 | Worth learning | A game that watches you quietly. P256 sees the same idea at work in both |
 
 ## Others named
-L.A. Noire (6), Dear Esther (6), the film Memento (6), Emily is Away (4), Serial Experiments Lain (4), Aisle (3, the maker's early one-move text game), Device 6 (3, P247), The Infectious Madness of Doctor Dekker (2, N586), Stories Untold (P318), Do Not Feed the Monkeys (P786), TR-49 (N966).
+L.A. Noire (6), Dear Esther (6), the film Memento (8), Emily is Away (4), Serial Experiments Lain (4), Aisle (3, the maker's early one-move text game), Device 6 (3, P247), The Infectious Madness of Doctor Dekker (2, N586), Stories Untold (P318), Do Not Feed the Monkeys (P786), TR-49 (N966).
 
 ## What this list shows
 - Players who come from Obra Dinn, Golden Idol and Roottrees want to be **checked**. Players who come from story games want to be **left alone**. Nobody serves both yet, as far as these reviews tell.
-- The maker's later games added people, places and film. What players still praise most in the first one is short clips and speed.
+- The maker's later games added people, places and film. What P944 and P725 still prefer in the first one is its speed and its single, simple story.
