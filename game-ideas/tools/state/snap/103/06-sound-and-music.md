@@ -11,7 +11,7 @@ No recording could be heard for this manual. All statements come from the shop p
 
 English only. Texts exist in six more languages. A Chinese version with Chinese voices exists on another shop, WeGame, and players moved it over to Steam by hand (P171, P172).
 
-The voices carry the game. In the first portion of good reviews about 25 of 51 praise them (own count), and 151 of all 996 good ones contain a word for voice (keyword hits, not all read as praise). Even bad reviews do it: "Music is awesome, voice actors did a brilliant job." (N570) A strong statement is "This game has the best voice acting I've ever heard in a game." (P447)
+The voices carry the game. In the first portion of good reviews about 25 of 51 praise them (own count), and 151 of all 996 good ones contain a word for voice (keyword hits, not all read as praise). Even bad reviews do it: "Music is awesome, voice actors did a brilliant job." (N570) One player writes "This game has the best voice acting I've ever heard in a game." (P447)
 
 Why it works, according to players:
 
@@ -37,7 +37,7 @@ Musical turns the players remember:
 3. The song on the hidden tape in the aspens, a reward for looking around.
 4. In Free Roam a tape happens to end just where the boy lay (P193). That was chance, and shows how much a single piece can carry.
 
-Some would like more: "Not a lot of music, mostly ambient stuff." (P511)
+One good review notes it soberly: "Not a lot of music, mostly ambient stuff." (P511) Two bad ones wanted more (N320, N813).
 
 ## Sounds of the forest
 
@@ -55,14 +55,14 @@ A technical note: sound runs on WWise (patch notes, February 2016), a common too
 
 ## Faults
 
-- Sound breaking off for some at the start in 2016 to 2019 (N289).
-- Subtitles have to be switched on (N531), the makers' spoken tour has none (N369, N404).
+- Sound that breaks off: one player, February 2019 (N289).
+- Subtitles have to be switched on (N531), the makers' spoken tour has none (N369, N404). At the end the helicopter's crew hands over one more tape; without subtitles N369 did not understand it.
 - A remark from the friend can come at a moment when the map is open, and then you can't answer (N756, N768).
 
 ## What a new game can take from this
 
 1. Two excellent voices are worth more than ten rooms. Cast them before building.
-2. Record many short reactions to small things; that is what players remember.
+2. Record many short reactions to small things; players quote and retell just those (08-1, 08-10).
 3. Keep music rare, and let each piece mark one change.
 4. Tie a sound to every tool, so that it can be used with eyes on the landscape.
 5. Give everything subtitles from the first day, on by default.

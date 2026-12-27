@@ -1,6 +1,6 @@
 # Firewatch: story and characters
 
-This file tells everything, the end included. Sources are the shop page and the players' retellings, mainly P345, P159, P416, P52, P557, N409, N415 and P127.
+This file tells everything, the end included. Sources are the shop page and the players' retellings, mainly P345, P159, P416, P52, P557, N409, N415 and P127; for the opening also P47, P97, P146, P290, P307 and N28, for the camp fire P803, N926 and N23. The files 01 and 02 tell the same matters from the side of play.
 
 ## World
 
@@ -10,7 +10,7 @@ Shoshone National Forest in Wyoming, summer 1989. The year before, the great Yel
 
 ### Before: 1975 to 1989
 
-Henry meets Julia in a bar in Boulder, Colorado. She teaches evolutionary biology; he is drunk and tells her that she is pretty; she orders him a cheeseburger. They move into a flat with a view of the mountains and get a dog, whose breed and name you influence. They talk about children and put it off. A robber attacks them, Henry beats him and cries afterwards. Yale offers her a post; he doesn't want to move, so she flies home a few times each term. Around forty she begins to forget: a book, a lecture, the way home, then him. She is sent on leave. You choose how to keep her safe at night and whether she goes into a home, but both ways end badly. Henry drinks in the bar and is caught driving drunk. Her parents fetch her to Australia. In the paper he finds an advert for a fire lookout.
+Henry meets Julia in a bar in Boulder, Colorado. She teaches evolutionary biology; he is drunk and tells her that she is pretty; she orders him a cheeseburger. They move into a flat with a view of the mountains and get a dog: shepherd, Doberman or beagle (P146, P290, P307), whose name you choose too (P146). She draws, most of all him (P345, P100), and you decide how he poses (N28). They talk about children; you choose between children and life as a couple (P290), but none come. A robber attacks them, Henry beats him and cries afterwards; then you choose the side street or the main road for walking the dog (P97, P290). Yale offers her a post; he doesn't want to move, so she flies home three times each term (P345). At about forty (under 40 in P345, 41 in P505) she begins to forget: a book, a lecture, the way home, then him. She is sent on leave. When he wants to go out drinking, you choose between barring the door with a chair and trusting that she won't leave; staying at home is not offered (P47). A nurse advises a home (P345). Every way ends badly. Henry drinks in the bar and is caught driving drunk. Her parents fetch her to Australia. In the paper he finds an advert for a fire lookout.
 
 ### The first days
 
@@ -24,27 +24,27 @@ Weeks pass in a few scenes. Henry eats a sandwich in the evening sun. On the nig
 
 ### The conspiracy
 
-On day 76 she sends him to the lake because of a bear. He finds a clipboard with their own talks written down, and a radio marked with red tape. Somebody hits him from behind; when he wakes, both are gone. Behind a fence they find Wapiti Station: tents, costly equipment, a false report that makes them look like subjects of a trial and like criminals. While they still guess, the camp burns, and it could be blamed on them. Henry takes a receiver that shows the way to a hidden transmitter. It leads to a backpack with a key to cave 452.
+On day 76 she sends him to the lake because of a bear. He finds a clipboard with their own talks written down, and a radio marked with red tape. Somebody hits him from behind; when he wakes, both are gone. Behind a fence they find Wapiti Station: tents, costly equipment, a false report that makes them look like subjects of a trial and like criminals. Delilah loses her nerve and shouts that Henry should burn the camp down (P803). This is the largest choice inside the story: you do it or refuse. Whoever refuses sees it burn all the same (N23, N926), and it could be blamed on them (P127). Henry takes a receiver that shows the way to a hidden transmitter. It leads to a backpack with a key to cave 452.
 
 ### The truth
 
-In the cave somebody shuts the gate behind him. He gets out of it and finds in the depth the body of a boy: Brian Goodwin. Three years ago Brian lived in Henry's tower with his father Ned, a former soldier with a war trauma. Children weren't allowed there; Delilah liked the boy and kept quiet about it. Ned took him climbing, a hook failed, the boy fell. Ned could not face it and stayed in the forest. He listened to the radio, first out of loneliness, then out of fear. When Henry came close, he used the empty elk station to invent a conspiracy that should drive him away.
+In the cave somebody shuts the gate behind him. (How he gets out again no saved source tells.) In the depth he finds the body of a boy: Brian Goodwin. Three years ago Brian lived in Henry's tower with his father Ned, a former soldier with a war trauma. Children weren't allowed there; Delilah liked the boy and kept quiet about it. Ned took him climbing, the boy had not set a hook properly, as Ned says on his tape, and fell (P159). Ned could not face it and stayed in the forest. He listened to the radio, first out of loneliness, then out of fear. When Henry came close, he used the empty elk station to invent a conspiracy that should drive him away.
 
-On the last day everything is full of smoke. The receiver leads to Ned's hideout and to his tape, in which he explains himself and asks them not to look for him.
+On the last day everything is full of smoke. The receiver leads to Ned's hideout and to his tape, in which he explains himself: nobody knows how hard it is to bring up a child, and he did not kill him (P159).
 
 ### The end
 
-The girls have turned up; they had stolen a tractor. There was no great plan. Delilah is shaken by Brian's death, because she could have prevented it. Henry crosses the canyon in the cable car. She has already flown out. Her room is tidy: slippers, crosswords, tins, a drawing of Henry made from what he told her about himself. They speak a last time by headset. He can ask her to come with him or to meet; she declines gently and tells him to go and see Julia. A masked helper reaches out his hand, the helicopter lifts off, and your photos run beside the names.
+The girls have turned up; they had stolen a tractor and were in jail (N593, P97). There was no great plan. Delilah is shaken by Brian's death, because she could have prevented it. Henry crosses the canyon in the cable car. She has already flown out. Her room is tidy: slippers, crosswords, tins, a drawing of Henry made from what he told her about himself. They speak a last time by headset. He can ask her to come with him or to meet; she declines gently and tells him to go and see Julia. A masked helper reaches out his hand, the helicopter lifts off, and your photos run beside the names.
 
 ### What stays open
 
 | Question | State |
 |---|---|
 | Does Henry go to Julia? | open |
-| With whom did Delilah speak in the call that Henry overhears? | open; a fan theory makes her Ned's helper (P81, P422) |
-| Who lit the fires? | Players take it that Ned lit the station fire; not proven here |
-| What did the elk researchers do and why did they leave their things? | hardly explained, one of the most common complaints (for example N388, N562, N654) |
-| What becomes of Ned? | open; a player assumes that he dies in the fire (N593) |
+| With whom did Delilah speak in the call that Henry overhears? | open; one fan theory makes her Ned's partner and helper (P422), another says that the observation was real and that she belonged to it (P81) |
+| Who lit the fires? | The station: Henry, if the player wants it; if not, Ned, which N926 states as a fact and P422 as part of a theory. The great fire: N501 takes it that Ned lit it. No source shows him doing it |
+| What did the elk researchers do and why did they leave their things? | hardly explained; players complain of it (for example N237, N388, N562, N654, N998) |
+| What becomes of Ned? | open; three players take it that he dies in the fire (N593, P159, P295) |
 
 ## Themes
 
@@ -56,8 +56,8 @@ Running away. Henry flees his wife's illness, Delilah a failed love, Ned his gui
 
 | | |
 |---|---|
-| Looks | Big, bearded, with a belly, shorts, wedding ring; you see arms, legs and trunk, and his face only on a photo in the credits (N25, N68) |
-| Age | 39 according to several players (P287, P408), others say in his forties |
+| Looks | Big and bearded (P123), with a belly (P271), in shorts (P197), wedding ring; you see arms, legs and trunk (N25), and his face only in the end credits (N68) |
+| Age | 39 according to P287 and P408, forty according to P271, in his forties according to N512 |
 | Voice | Rich Sommer (Steam) |
 | Nature | Friendly, joking, quick to anger, avoids what hurts |
 | Role | You. The player colours him: open, dry, tender or silent |
@@ -70,22 +70,22 @@ Running away. Henry flees his wife's illness, Delilah a failed love, Ned his gui
 | Looks | Never seen. Everybody has "his/her very own image of Delilah" (P26) |
 | Voice | Cissy Jones (Steam) |
 | Nature | Witty, curious, bends rules, drinks, tells the truth late |
-| Habits | Crosswords, drawing, cold drinks in a stream, puns |
-| Past | Thirteen summers on her tower (N409). Her partner left her because she wasn't there for him when somebody in his family died (P97, N695); one player gives his name as Javier (P422) |
+| Habits | Crosswords (P52), drawing and drinks cooled in a stream (P345), puns (N851), stealing a signpost she likes (P52, P164). Her middle name is June (P146) |
+| Past | Thirteen summers on her tower (N409). About her love life players tell different versions: her long-time boyfriend left her because she wasn't there for him when somebody in his family died (P97); she walked out on him when disaster struck his family (N695); she was married once and it failed (P159). To P345 she says that she has just been left and doesn't want to marry. One player calls the partner Javier, inside a theory of their own (P422) |
 | Role | Boss, guide, only friend, sometimes suspect |
 | Memorable | She reacts to nearly everything you find; she can be wrong and cowardly |
 
 ### Ned Goodwin
 
-Looks: only an outline with a torch. Voice: on a tape. A strict, lonely former soldier who took his son into a life that wasn't the boy's. He is no villain with a plan but a father who hides. Players who wanted a strong enemy were disappointed; others find him the most real person of all.
+Looks: only an outline with a torch, and a picture with his son at the end of the credits (P398). Voice: on a tape. A silent former soldier with a war trauma (P345, P159) who took his son along although it was forbidden. He is no villain with a plan but a father who hides. Many of those who dislike the ending wanted a stronger answer (09-1); one player feels closer to him than to Henry (P832).
 
 ### Brian Goodwin
 
-Never alive in the game. You know him from his fantasy map, his secret castle, dice games and climbing gear he didn't like. He was about twelve (guess; no age stands in the sources). His things are funny first and heavy later, because you know them before you find him.
+Never alive in the game. You know him from his fantasy map (P271), his secret castle with toys and flags (N81) and hints at an "off-brand Dungeons and Dragons" (N756; also P526). He is lively and cheerful, because his grandmother brought him up, and Delilah was very fond of him (P345). His age was not found. His things are funny first and heavy later, because you know them before you find him.
 
 ### Julia
 
-Clever, warm, funny; a scientist who draws. She exists in the opening text and in one strange night call. Many players feel that the game forgets her in the middle (09-8).
+Clever, warm, funny; a scientist who draws. She exists in the opening text and in one strange night call. Some players miss her after the opening (N276, N562, N593; see 09-8).
 
 ### Others
 
@@ -93,7 +93,7 @@ Clever, warm, funny; a scientist who draws. She exists in the opening text and i
 |---|---|
 | Dave and Ron | Two rangers who write each other notes in the supply boxes; a small comedy with a real friendship |
 | Two girls | Loud, rude; false trail |
-| Sheila | Barmaid in the opening text |
+| Sheila | Barmaid in the opening text (P345) |
 | Rescuer | The only person seen close, masked |
 | The man of the raccoon tale | A ghost story of Delilah's |
 
@@ -108,7 +108,8 @@ Dry, quick, adult. Jokes come in the worst moments and make people human. When H
 | Flirting and near love affair of a married man | romance, unfaithful | A growing friendship between two colleagues, or between a grandparent and a grandchild on two towers |
 | Two girls bathing without clothes, underwear on the path | nudity | Two teenagers with loud music and fireworks at a camp fire |
 | Whiskey, beer and tequila as comfort and joke | alcohol shown as pleasant | Tea, lemonade, a jar of pickles that nobody dares to open |
-| A poster with a drawn nude (N258) | nudity | Funny old safety posters |
+| A drawn nude in the first half hour (N258); by N28 a sketch of Henry whose pose the player chooses in the opening | nudity | A funny portrait: the player chooses the hat and the silly thing he holds |
+| The boy's fantasy role play in the manner of Dungeons and Dragons (P271, N756, P526) | a game of magic and dice | A home-made map and adventure game without magic or dice, for example searching for an island |
 | Heavy swearing | | Invented mild curses with a character of their own |
 
 Illness, guilt and a child's death are serious, not unclean. They can stay if they are told with respect, or be made softer (a lost dog, a lost notebook).

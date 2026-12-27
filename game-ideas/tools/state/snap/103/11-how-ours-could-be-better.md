@@ -41,7 +41,7 @@ The course stays one, but what the player found out decides how much is said and
 In the end the companion is seen, at least from afar: a figure that waves from the other boat, a shadow in a lit window that lifts the hand. (answers 09-9)
 
 ### 5. Choices with a visible small echo
-Whoever promises something gets a reminder two days later. A name given to a hill stands on the map and is used by others. After an important answer the companion takes it up within ten minutes. (answers 09-3)
+Never offer a large choice that comes out the same both ways, as Firewatch does with the burning of the camp. Whoever promises something gets a reminder two days later. A name given to a hill stands on the map and is used by others. After an important answer the companion takes it up within ten minutes. (answers 09-3)
 
 ### 6. An answer that is always free
 Besides the written lines there is always one more: the hero simply names the thing in view. So nobody is forced into words that don't fit. (answers 09-3)
@@ -53,7 +53,7 @@ Each way back is changed: other light, a new track, a fallen tree, somebody's ha
 Low steps are simply walked over. Only great walls have a scene, and from the third time on it is half as long. (answers 09-4 and 09-6)
 
 ### 9. Every box a small present
-In each box a clue, a tool or a joke of a third person whose story grows from box to box. The lock number differs and can be found near by. (answers 09-5)
+(In the free walk too, with all tools in the bag from the start: 09-5, P807.) In each box a clue, a tool or a joke of a third person whose story grows from box to box. The lock number differs and can be found near by. (answers 09-5)
 
 ### 10. A real job
 Each day begins with one honest task of the post: read the weather, sight smoke with a turning ring and two bearings, repair a line, count birds. Those tasks give the reason to walk. The unused fire finder shows how much players wait for this. (answers 09-5)
@@ -111,7 +111,7 @@ One page in plain words: who may show the game, earn with it, and what is never 
 | Control | Keyboard, mouse and pad with free key choice, signs follow the choice |
 | Picture | Any width, free frame rate with fixed movement beat |
 | Small computers | A handheld at 40 to 60 pictures a second as the measure |
-| Extras | Photo mode with film limit off, album as a file on the own disk, no server needed |
+| Extras | Photo mode with film limit off, album as a file on the own disk, no server needed (in Firewatch the way over the makers' site gave an error in 2022, and the pictures were found in a folder of the game, P560) |
 | Release | A free first day as a trial, so that people with sickness find out before they buy |
 
 ## Fresh ideas

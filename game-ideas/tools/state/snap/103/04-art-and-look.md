@@ -4,7 +4,7 @@ Seven pictures could be kept, all from the Steam shop page. What stands on them 
 
 ## The style in one paragraph
 
-A real American forest, drawn like a printed poster. Shapes are large, hard and simple, surfaces nearly plain, colours strong and few at a time. The depth comes from haze: near things have detail, middle things turn into soft masses, far things into flat single-coloured outlines. The objects in the hand, however, are made with great care. Players call it "Rather than chasing realism, the game leans into a stylized art direction with bold colors, clean shapes, and painterly lighting." (P879)
+A real American forest, drawn like a printed poster. Shapes are large, hard and simple, surfaces nearly plain, colours strong and few at a time. The depth comes from haze: near things have detail, middle things turn into soft masses, far things into flat single-coloured outlines. The objects in the hand, however, are made with great care. One player puts it so: "Rather than chasing realism, the game leans into a stylized art direction with bold colors, clean shapes, and painterly lighting." (P879)
 
 ## Shapes and proportions
 
@@ -37,7 +37,7 @@ Each place and hour has a small family of colours. Near and far are parted by wa
 | Night | Dark green and blue, according to players (P557, P879) | | no picture |
 | Last days | Grey and orange smoke, according to players (P52, P193) | | no picture |
 
-One player writes down the order: morning pink-green, noon close to the natural colours, dusk deep orange, night ink green, so that the same lake looks new each time (P557). Another says that colours follow the mood of the scene (P505).
+One player writes down the order: morning pink-green, noon close to the natural colours, dusk deep orange, night ink green, so that the same lake looks new each time (P557). Another passes on that, by the makers' own words, the colours were chosen for the mood of each scene (P505; the makers' text was not seen).
 
 Not everybody likes it: "I may have the color ORANGE burned into my retina" (N251); one finds "everything has this weird yellowish-orange colour tone" (N720), another speaks of too much glow and too strong colour (N54).
 
@@ -63,14 +63,14 @@ This is also cheap: details may be left out where haze covers them. P557 suspect
 
 ## Camera
 
-First person, near the ground. You see your arms, and your body when you look down (N25). Default field of view is 55 degrees, very narrow (P151). That makes the landscape look large and picture-like, and makes some players sick (09-7). When climbing, the camera is taken over and turned to the rock (N712).
+First person, near the ground. You see your arms, and your body when you look down (N25). Default field of view is 55 degrees, less than in many first-person games (P151, N107). That makes the landscape look large and picture-like, and makes some players sick (09-7). When climbing, the camera is taken over and turned to the rock (N712).
 
 ## Animation
 
-- Hands lift map, compass and radio with weight; one maker was hired for first-person movement only (James Benson, named on Steam).
+- Hands lift map, compass and radio with weight; the shop page names a maker for it: "Fluid first-person animation by James Benson".
 - Climbing, sliding, roping and pushing through bushes are fixed movements of some seconds.
 - The two girls and the stranger are only outlines; the rescuer wears a mask. No face has to move in the whole game. That saves a great amount of work and fits the theme of distance.
-- Players who look closely call the rescuer's figure crude (P571).
+- One player calls the rescuer's figure badly made and takes that for the reason why nobody else is shown (P571).
 
 ## Effects and weather
 
@@ -81,7 +81,8 @@ First person, near the ground. You see your arms, and your body when you look do
 | Drifting leaves | 004-aspen-grove-light-shaft.jpg (single leaf in the air) |
 | Smoke, glow of fire, ash light | last days, players only: "fog, smoke and fire looks fantastic" (P202) |
 | Stars | night, players only (P306) |
-| Rain or snow | not found |
+| Rain, mist, storm | Players disagree. P739 names rains and mists among the sights, P970 a storm in the first days, P228 changing weather, P247 mist. P238 saw neither thunderstorms nor rain and misses them. No picture shows rain |
+| Snow | not found: no picture, no review |
 
 ## How the look carries the mood
 
@@ -99,13 +100,13 @@ First person, near the ground. You see your arms, and your body when you look do
 | Stutter while new parts of the forest load | Still reported | P407, N610, N715 |
 | More than 60 frames per second | Breaks walking (09-6) | N715, N999 |
 | Texture faults near the station | Still seen in 2023 | N698 |
-| Trees and grass that appear suddenly | Reported | N838 |
-| Steam Deck | Good for most, stutters for some | P756, P767, N889 |
+| Things that appear suddenly, grass that comes and goes | Reported by one player in 2025 | N838 |
+| Steam Deck | Good for three players who judge it ("Ran nearly flawlessly on Steam Deck", N951; no issues, P994; works perfectly, P756), stutters and lost frames for one (N889) | N951, P994, P756, N889 |
 
 ## What looks dated today
 
 - Hardly anything in the landscape: "The art style is not just attractive, it defines the identity of the game and ensures it will never really look dated." (P879)
-- Dated are: narrow view, stiff climbing, feet that stand beside the rock, hands floating over stone (P430), plain grass and simple shadows close up, the empty forest.
+- Dated are: narrow view, stiff climbing, feet that sink into rock or ground (N838, N216), hands floating over stone (P430), plain grass and simple shadows close up, the empty forest.
 
 ## Rules for our artists (own conclusions)
 
