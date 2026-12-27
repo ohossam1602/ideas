@@ -11,7 +11,7 @@ How to read this manual: "N41" and "P32" are numbers of saved Steam reviews (N =
 | Other platforms | PlayStation on the same day (title of a press release: "Is Out Today On PC, Playstation"); Xbox Series on 12 August 2025; Nintendo Switch on 3 December 2025 | titles of search results only, pages not opened, 2026-12-27 |
 | Other PC shops | Epic Games Store and GOG have pages; Epic gave the game away on 29 December 2025 | titles of search results only, 2026-12-27; players mention the gift (P724, P739, P877, P952) |
 | Handheld | Steam Deck "Verified" since 24 October 2023 | Steam news, 2023-10-24 |
-| Developer | Sad Owl Studios, first game | Steam store; first game: P62, P183 |
+| Developer | Sad Owl Studios, a Scottish studio (P130, P233, P707), first game | Steam store; first game: P62, P183 |
 | Publisher | Thunderful Publishing | Steam store |
 | Team size | not found (Steam texts, all reviews and 10 web searches looked through) | |
 | Making time | "more than four years" | Steam news "Behind the Lens #1", 2023-07-12 |
@@ -33,7 +33,7 @@ How to read this manual: "N41" and "P32" are numbers of saved Steam reviews (N =
 
 - The makers before release: puzzles alone 3 to 5 hours, with the story 5 to 7 hours; "5 hubs, and more than 70 puzzles" (Steam news, 2023-07-12).
 - Play time shown beside the 1,000 positive reviews at the moment of writing: half lie between 4.2 and 7.6 hours, the middle one at 5.6 hours (own count; the figure says nothing about whether the game was finished).
-- Everything found and all 46 achievements: 5 to 8 hours for many (N49, N282, N523, P62, P970), about 12 for slow players (P50, P216).
+- Everything found and all 46 achievements: 5 to 8 hours for five players (N49, N282, N523, P62, P970), about 12 for two slow ones (P50, P216).
 
 ## Reception and numbers
 
@@ -62,7 +62,7 @@ How to read this manual: "N41" and "P32" are numbers of saved Steam reviews (N =
 - **No fear of mistakes**: rewinding has no limit and costs nothing (P176, P128).
 - **A calm place to be**, with a cat to pet and a seat at every good view (P65, P90, `043-terrace-over-mountains.jpg`).
 
-Its weak sides, just as clear: it is easy, it is short for its price, it drops each new idea after a few levels, much of the talk grates, and it ends with a race against the clock (see 09).
+Its weak sides, just as clear: it is easy, it is short for its price, it drops each new idea after a few levels, much of the talk grates, placing is fiddly to a few, and it ends with a race against the clock (see 09).
 
 ## The loops
 

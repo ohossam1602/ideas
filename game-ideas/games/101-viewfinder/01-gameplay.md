@@ -27,11 +27,11 @@ You see through the eyes of a silent person who walks, jumps, picks up, carries,
 
 Walls are cut the same way. A photo of plain sky placed on a fence removes the fence (P434). One can take a slice out of a closed building to get at a battery inside (P55).
 
-A placed picture that lands badly may leave steep edges, so that jumping "until it works" is part of play (P970). Some players blame their hand and not their head: they know the answer but can't line it up (P587).
+A placed picture that lands badly may leave steep edges, so that jumping "until it works" is part of play (P970). How far away a piece will stand is hard to judge (P185, P153). Some players blame their hand and not their head: they know the answer but can't line it up (P587; more in 09-16).
 
 ## Winding time back
 
-- One key (R on the keyboard, P587) runs time backwards as long as it is held. It stops wherever you like; marks show the important moments, such as a photo taken (N578).
+- One key (R on the keyboard) takes you back to the last deed or a few seconds (P587); that it must be held is a guess. Marks show the important moments, such as a photo taken (N578).
 - It goes back a second, to the last deed or to the start of the level (P176), any number of times (P65).
 - It starts by itself after a fall (N560).
 - It brings back pictures, film and things. It doesn't bring back time on the clock in the last level (N337, N577, P942); in earlier levels with a clock it does (N337).
@@ -73,22 +73,35 @@ Players praise it as the thing that makes trying out free of fear (P176, P128, P
 | Tricks of the eye (chapter 3) | Flat photos of the place itself hang in the way and look like the way; invisible bridges like in an old adventure film. One level is made to fool you twice | P32, P970, P511; achievement "Fool me twice" |
 | Red wall maze | named by one player who got stuck there on the second stop | N502 |
 | Watermelon (extra level of chapter 4) | The scales need two melons, you have one. The fixed camera looks at a slope where the melon rolls away. Answer: cut the melon with a photo so that it has a flat side, let it stand, photograph it, place the copy | P65, P439, N197 |
-| Straight bridge (extra level, chapter 4) | Disliked for its fiddly aim | P412 |
+| Straight bridge (extra level, chapter 4) | Build a straight bridge; the idea was not to one player's taste | P412 |
+| Chapter 4, level 9.1 (extra level) | Small. Its trick lies in quite another direction than all before, is not hinted at and never comes again; what it is, the player doesn't say. An answer the makers had not meant was closed in August 2023 | N577; Steam news, 2023-08-08 |
 | Chapter 3, level 6.3 | Can be locked from the start if you miss one thing; the game doesn't say so | P620 |
 | Portals | A few levels of the last chapter use doors that lead elsewhere | P39, N292 |
 
 ## The last level
 
-Nine small puzzles in a row, five minutes for all, ten shots for all (N101, P942). You must pull nine levers (P877). Placed and unused pictures go with you from one puzzle to the next, which is new here (P39, N523). Time does not come back when you rewind. At zero you are back at the start without a word (N304).
+Nine small puzzles in a row, five minutes for all, ten shots for all (N101, P942). You must pull nine levers (P877). As soon as one puzzle is done, the place changes round you where you stand (N55): the old pieces are gone, but the photos in your hand go with you to the next puzzle, which is new here (P39, N523, N659). So the puzzles share one stock of pictures, and what you photographed in one can open another. Time does not come back when you rewind. At zero you stand in the hub again without a word (N304) and begin with the first puzzle again (N337, N704).
 
-Helps: after the first failure a note points to the hints in the menu, after the second a hint covers the screen (N578, P803). After some failures the game offers to switch the clock off; you can do that yourself in the accessibility settings (P867, P128). Without the clock one player took a quiet 28 minutes (P128).
+| How one gets through, or not | Source |
+|---|---|
+| One photo of a long straight piece, used again and again, passes most of the puzzles; much of it is building bridges | N667, P37 |
+| Spare photos of important things, such as batteries, save time later | P37 |
+| Some things must be photographed or done on the way; without them one is stuck and must begin anew. One player names a music box, another says that there is a spot one simply has to know | N541, N635, N705, N568 |
+| There are several right answers (P62); ten shots are more than enough, says one player (P942) | reviews |
+| It uses much of what earlier levels taught (N366, N191), and many tricks of the extra levels: whoever played those has it easier | P244 |
+| In the change from the eighth to the ninth puzzle one can step into the void or be put on a ladder or stairs; two players name this as a fault | N55, P36 |
+| Tries needed: two (N41), fewer than three (P970), five or six at most (P244), about ten (P615) | reviews |
+
+What each of the nine puzzles looks like was not found.
+
+Helps: after the first failure a note points to the hints in the menu, after the second a hint covers the screen (N578, P803). After some failures the game offers to switch the clock off; you can do that yourself in the accessibility settings (P867, P128). Without the clock one player took 12 minutes (N440), another a quiet 28 (P128).
 
 Views are split. For some it is the best puzzle of the game, dense and free (P57, N523, P975); for many a break of the promise (see 09-7).
 
 ## Hints and difficulty
 
 - There is a hint page in the pause menu for each level (P341, P417). One player found the hints too thin (P402).
-- The game notices that you stand still for long and asks whether you are stuck (N29). These notes can't be switched off (N29, P803, P776).
+- The game notices that you stand still for long and asks whether you are stuck (N29). These notes can't be switched off (N29, P803, P776). One player saw them only in the last level (N643).
 - The normal levels are easy: 52 of 100 bad reviews in our chance sample say too easy, but 6 of 100 good ones praise the ease. The extra levels are harder and mix older ideas (P94, P970).
 - There is no choice of difficulty (nothing found in Steam texts or reviews).
 
@@ -99,7 +112,7 @@ Put together from N251, P319, P336, N41, P877, N494 and the first picture; exact
 1. A sunny terrace with two deck chairs. A line on top shows the keys for walking; the voice of Jessie wishes you a good trip (`001-first-terrace-and-move-prompt.jpg`).
 2. You cross a small wooden bridge. It breaks, you fall. Jessie: are you all right? The rewind key appears and brings you back.
 3. You find the first photo: a stone bridge in black and white. You hold it over the gap, place it, walk across.
-4. Jessie is amazed at every step. (Many players switch the voices off here.)
+4. Jessie is amazed at every step. (Some players switch the voices off here.)
 5. A pit can be left only by rewinding or with the photo that lies in it (N494; Steam news, 2023-08-08).
 6. The first battery. In early trials people forgot that it came out of a picture; now it stands on a pedestal, whose emptiness reminds them (Steam news, 2023-07-17).
 7. The first teleporter, then the first hub, with rubber ducks to collect. Early on, also the photocopier, with several harmless pictures beside it, so that nobody wastes the important one (the same; the exact order of these steps is a guess).

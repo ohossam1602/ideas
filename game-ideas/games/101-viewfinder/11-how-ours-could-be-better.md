@@ -97,7 +97,7 @@ Three copies in a circle, a check at each start, deleting only after typing the 
 
 ### 18. A ghost of what will be
 
-Before placing, the edges of the new piece glow softly, and wires that would be cut turn red. This saves film and annoyance at slanting angles. (answers the clumsy points in 07 and 09-6)
+Before placing, the edges of the new piece glow softly, and wires that would be cut turn red. A near miss snaps to the edge, and a small step up is climbed without a jump. This saves film and annoyance at slanting angles. (answers 09-16)
 
 ## On phones
 

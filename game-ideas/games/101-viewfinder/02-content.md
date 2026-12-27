@@ -1,10 +1,10 @@
 # Viewfinder: content
 
-What could be counted: 5 chapters, about 72 levels, 46 achievements (all named by Steam as a number, 28 known by name here, 18 missing), 4 collections, 8 kinds of level tools, 10 or so drawing styles. A full list of all levels with names was not found; the levels have numbers and no names in the saved material.
+What could be counted: 5 chapters, about 72 levels, 46 achievements (all named by Steam as a number, 28 known by name here, 18 missing), 4 collections, eleven tools and things (table in 01), about ten drawing styles or fewer (N10). A full list of all levels with names was not found; the levels have numbers and no names in the saved material.
 
 ## Chapters
 
-The five chapters are named with numbers. (Some players speak of four worlds, one for each researcher, N372, P78, P402; the achievements, patch notes and most reviews say five.) The look of each chapter is read from pictures, and which picture belongs to which chapter is partly a guess (camera in hand means chapter 3 or later; blue sky is the start).
+The five chapters are named with numbers. (Some players speak of four worlds, one for each researcher, N372, P78, P402; the makers and at least fifteen reviews that give a number say five.) The look of each chapter is read from pictures, and which picture belongs to which chapter is partly a guess (camera in hand means chapter 3 or later; blue sky is the start).
 
 | Chapter | New idea | Look | Collection | Pictures |
 |---|---|---|---|---|
@@ -23,9 +23,9 @@ Every hub belongs to one of the four researchers and shows their taste (P877, P8
 | Makers | "5 hubs, and more than 70 puzzles" | Steam news, 2023-07-12 |
 | Players who counted | 72 with the extra ones (N492); 72 (P522); 73 (N573) | reviews |
 | Players who guessed | about 40 (N26), about 50 (N597, N659) | reviews |
-| Extra levels | one says only 8 (N186); not counted elsewhere | review |
+| Extra levels | one says only 8 (N186), others a "handful" (P640, N131), a third "a good number" (P970). At least one in chapter 2 (N416); in chapter 4 the watermelon, the straight bridge and level 9.1, whose trick is not hinted at and never comes again (N577); none in chapter 5 (N3) | review |
 
-Levels named by number in reviews and patch notes: 2.3 (P816), chapter 3: 4.2, 5.4, 6.2, 6.3; chapter 4: 1.1 (N631), 9.1 (Steam news 2023-08-08 and 2025-11-12; P620, P714, N577).
+Levels named by number in reviews and patch notes: 2.3 (P816), chapter 3: 4.2, 5.4, 6.2, 6.3; chapter 4: 1.1 (N631), 9.1 (Steam news 2023-08-08 and 2025-11-12; P620, P714, N577). The first figure is probably the station in the hub and the second the level inside it (guess).
 
 ## Things that belong to the puzzles
 
@@ -41,6 +41,7 @@ Levels named by number in reviews and patch notes: 2.3 (P816), chapter 3: 4.2, 5
 | Hand camera and film | see 01 |
 | Colour door (also called filter mirror) | Changes the colour of the world and with it what is there (P78, N282, P290) |
 | Watermelon | Can be cut, rolls, weighs |
+| Balls, a hanging bridge | Each in one level only, says one player, who counts them among the hidden extras, like the robots and the higher jump (N255); more was not found |
 | Music box | In the last level one should have taken a photo of it, says one player (N705) |
 
 ## Pictures one can walk into
@@ -73,7 +74,7 @@ One player counts fewer than ten truly different styles, each with its own sound
 
 ## Camera filters
 
-The look of your own photos can be changed at machines in the hubs (N597, N606). Named are grey, sepia, rainbow, watermelon, blueprint, "painting", negative, and more odd ones (P402, P65, N615, P415). They change only the look, not the rules (N17). Most say they are won by the extra levels (P32, P40, N697); one says by achievements (P693). A full list was not found.
+The look of your own photos can be changed at machines in the hubs (N597, N606). Named are grey, sepia, rainbow, watermelon, blueprint, "painting", negative, and more odd ones (P402, P65, N615, P415). They change only the look, not the rules (N17). Three say that they are won by the extra levels (P32, P40, N697); one says by achievements (P693). A full list was not found.
 
 ## Things to collect
 
