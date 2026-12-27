@@ -15,7 +15,7 @@ You bring three elements back to the forest of Nibel: the Waters in the Ginso Tr
 | Life back | green pieces from enemies, wells, a perk that gives 2 cells at every save (N152). No slow healing | N343, P938 |
 | Soul Link (save point) | costs 1 energy, only on firm, safe ground and not close to an enemy. There is one per save slot; the next one overwrites it | N154, P38, P672 |
 | Level up | Spirit Light (orbs and enemies) fills the dial; a full ring gives 1 ability point and fills energy up completely (P11; that life is filled too: guess) | P11, P40; dial in pictures 026, 030, 059 |
-| Coming back | with the life you had when you saved: who saves with one cell lives on with one cell | N357, P607 |
+| Coming back | with the life you had when you saved: who saves with one cell lives on with one cell. So some die on purpose to get a better state back (N310), or because there is no key for a new start (P157); P749 counts about 500 such deaths among 2,000 | N357, P607 |
 | Damage | thorns take 2 to 3 cells early and 4 to 5 late, enemies 3, 4, even 5: "always about three hits", however strong you are (translated) | N491, N523, P938, P927 |
 | Dead at once | lasers, lava, crushing blocks, bottomless falls, the water in the escape | N634, P161, N239 |
 
@@ -35,9 +35,9 @@ The pause menu shows nine abilities in a ring (picture 068). Read clockwise from
 | **Stomp** | straight down with force: breaks floors and wedges, kills strong enemies, costs nothing | with a pad simply "down" in the air, so it happens by mistake (P393, N764, N915); most damage for no price (N319, P140) |
 | **Glide** (Kuro's feather) | hold: float on a dark feather; upward winds lift you | pictures 043, 044, 057, 060; steering in narrow winds is the hardest use (N491, N774) |
 | **Climb** | hold: stay on walls, go up and down | shares its key with gliding (N865, N877) |
-| **Charge Jump** | charge, then shoot up high; from a wall sideways like an arrow | last to come; most hidden things need it, so a last round over the whole map follows (P54). Keyboard: hold Shift on the wall, hold away, then Space (P795) |
+| **Charge Jump** | charge, then shoot up high; from a wall sideways like an arrow | last to come; most hidden things need it, so a last round over the whole map follows (P54). From the wall you do it differently than on the ground. Keyboard: hold Shift on the wall, hold away, then Space (P795). Pad: hold the stick away from the wall, then jump, **without** the trigger (N64, N295) |
 | *Dash* (DE only) | quick push on the ground and in the air | Ctrl on the keyboard (N609); makes many passages easy (P676, P668) |
-| *Light Burst* (DE only) | throws a ball of light in an arc; lights lamp switches; you can bash off your own ball | two balls thrown high, one after the other, give two extra jumps (P964, N454, P668) |
+| *Light Burst* (DE only) | throws a ball of light in an arc; lights lamp switches, in the old areas too (N744); used mostly to open doors (P676); you can bash off your own ball | two balls thrown high, one after the other, give two extra jumps (P964, N454, P668) |
 
 **Swimming.** Ori paddles on the surface and dives freely in all directions (N310, P700). Air runs out below (P618, P700) until you buy the perk for breathing. There are only about five water places (N320), nearly all of them in the first third, so many get the perk when it is no longer needed (N22, P200).
 
@@ -58,9 +58,10 @@ You are near an enemy, a shot or a hanging lamp and press the key: time stands s
 | | Water | Wind | Warmth | Last flight |
 |---|---|---|---|---|
 | Place | Ginso Tree, up | Forlorn Ruins, sideways and down (guess) | Mount Horu | from the volcano to the Spirit Tree |
-| Danger behind you | rising water | falling icicles, rolling stones, collapsing ice | lava wave and fire | Kuro dives at you |
+| Danger behind you | rising water | falling icicles that hurt and boulders that kill at once, hard to tell apart (N592), jets of water (P745), rolling stones, collapsing ice | lava wave and fire | Kuro dives at you |
 | What you need | Bash from shot to shot and from lamp to lamp, to the top of the tree; the last three hanging lamps lead out (P700) | jumping, bashing between blocks; screen shakes hard (N592, P745) | gliding (picture 060), stomping, grabbing falling pieces to climb them (N453), dive into water, fly up, go through a hole (N960) | exact stomps in the air (N601) |
 | Saving | none | none | none | none |
+| Finds on the way | yes: cells and points (N235, N719, N722, N765, P65) | not told for this one alone | not told for this one alone | not told |
 | Deaths told | 20 (N70) to 600 (N517); one player 40 minutes in one go (P544), one three hours (N74) | few up to several dozen | 10 (P263) to 50 and more (P424), one 250 in the whole last area (N512) | 60 to 70 (P436) |
 
 Most players count three flights; four are named by N295, P140 and P730 (a run after each of three elements, and one more from the last boss). The two parts at Mount Horu run into each other, so the number depends on where you cut (guess).
@@ -69,7 +70,11 @@ Most players count three flights; four are named by N295, P140 and P730 (a run a
 - The water follows by a rule and not by nature: it slows down for slow players and catches up with fast ones: "the better you are; the faster the water rises" (N70). N178 and N388 say the same.
 - The music does not stop when you die (P334, N239). That is why many don't notice the tries.
 
-**Hiding from Kuro.** Between the areas there are quiet scenes: Kuro sits in the background and searches, you run from block to block and freeze behind cover (picture 046; P180, P195, P430). To be seen is to be dead. Nothing to learn, no meter, a large eye is enough.
+**Finds inside the flights.** Cells and points lie on the way of the flights, some against the direction in which you must run (N764), some on an extra side way (N968). In the first version they are gone for good afterwards, because the tree and the ruins close behind you. Nine reviews speak of it (found by searching, not a full count): N722 died more than 100 times in the first flight only to get them all; N765 died 60 times there and had no eye left for the great scene; N719 names them among what makes it too much; N235 got nearly all after more than ten deaths and then saw on the map that one was left behind; P65 gave up one orb and with it the 100 %; P300 asks why anything is hidden where you can neither save nor return. P430 puts the rule in one sentence: leave them and the flight may be simple, take them and it is easy to miss and die. In the DE you can go back for them (N744, P350).
+
+So a flight has a hidden second difficulty: run for your life, or run for the list. The game never says which of the two it wants (own judgement).
+
+**Hiding from Kuro.** Some chapters also hold a hiding scene toward their end (P180): Kuro sits in the background and you go from cover to cover so that she can't find you (picture 046; P430 puts the first meeting of this kind into the wind part). What happens when she sees you is not told in plain words. N322 speaks of her dives that kill in one blow, and P242 counts, where the big bird hunts, about two mistakes on the DE's normal and none on hard. That being seen means death, and that there is no meter, is a guess: picture 046 shows no meter, but no display of any kind either. What the picture does show: a huge owl with white eyes in the background, and one dark block in front that covers Ori.
 
 ## The world and its machines
 
@@ -87,11 +92,12 @@ One map without loading breaks (P484, P530). Each area has one idea of its own t
 | **Portals** | Ginso Tree | go in here, come out there; shots go through too (N343, P180) |
 | **Fog and light** | Misty Woods | the way changes when you look away; doors close behind you; no map of it at first (N576, N248, P430) |
 | **Ball of light and gravity** | Forlorn Ruins | carry a glowing ball (Light Vessel): round it the ground pulls differently, you walk round stones and on ceilings; no double jump while carrying (N70, N43, pictures 048, 049) |
-| **Upward wind** | Valley of the Wind, Sorrow Pass | glide between thorns, collect keystones on the way (N491) |
+| **Upward wind** | Sorrow Pass (N491); Valley of the Wind (guess) | glide between thorns, collect keystones on the way (N491) |
 | **Lava rooms** | Mount Horu | eight or nine doors, behind each a small task: stone plates over lava, levers against time, blocks (N960, N888, N411) |
-| **Darkness** | DE, Black Root Burrows | carry or throw light; a fall in the dark is a death (N100, N843) |
+| **Darkness** | DE, Black Root Burrows | first find the lamp, then carry it to an altar: only then is the whole map lit, before that you hardly see the way. The lamp's light makes hidden things appear, and things that were visible vanish in it (P430; the review doesn't name the place, but tells Naru's childhood, which only the DE has: my reading). Who falls from the middle to the lower level in the dark can only die and start again (N100) |
+| **Lamp switches** | DE, new and old areas | throw a ball of light at them; some replace a post or switch of the first version (N744, P310, P359) |
 
-**The world changes for good.** After the water comes back the dirty lakes are clear (picture 040) and open new ways; after the wind the updraughts blow. "One place, three looks" (P180, translated). Some ways back differ from the way in (P406).
+**The world changes for good.** After the water comes back the dirty lakes are clear (picture 040) and open new ways. After the wind new ways open too: each element makes parts of the map easy to reach that were hard or impossible before (P279). That upward winds do this is a guess; only Sorrow Pass is proven to have them (N491). "One place, three looks" (P180, translated). Some ways back differ from the way in (P406).
 
 ## Enemies: what they notice and do
 
@@ -116,8 +122,27 @@ One level only in the first version (N71, N37). Death counts of finished runs as
 
 - Hardest point: the Ginso Tree, in the **first third** of the game (P393, P489, P56). Only 40.2 % of all owners on Steam have cleansed its heart (Steam achievements, 2026-12-25), a scene nobody can pass without.
 - How far owners come: end of the prologue 70.4 %, meeting the "Ancient Being" 63.5 % (the Spirit Tree: guess), into the Ginso Tree 43.1 %, winds restored 31.1 %, into Mount Horu 28.5 %, "Fan the flames" 27.3 %. So more than one in four of all owners stop between the end of the prologue and the entrance of the tree.
+- **How many finish:** there is a prize for the end of the game (N130). About one owner in four had it in January 2016 (N71), "20-odd" % in November 2018 (N309, translated; which version is not told), about 29 % in January 2021 (N494). The saved list of today doesn't show it; it can hardly stand above the 27.3 % of "Rekindle", because Mount Horu comes before the end (guess).
 - A minority calls it easy: N270, N453, N447, P198, P457.
 - Way to make it harder yourself: leave the perks (there is an achievement for that), don't save (P279, P42).
+
+### The four levels of the Definitive Edition
+
+No saved source shows the game's own words for the levels. This is put together from players of the DE:
+
+| Level | What it changes for those who played it | Deaths in one run |
+|---|---|---|
+| **Easy** | a fall on thorns costs life, but you survive it (P522). After the change from normal to easy the game saved about half way through the Ginso flight (P398) | 550 with everything found (P215); nearly 1,000, for this player "easy mode" is an empty word (P964, translated); about 1,000 (P483, version not named) |
+| **Normal** | where the big bird hunts, about two mistakes are allowed (P242) | 620 (P148), 730 (P516), 876 (N176), 1,000 (P443), 1,200 (P298); about 100 for one who knew the first version (N177) |
+| **Hard** | one touch of thorns nearly kills (P522); where the big bird hunts, no mistake is allowed (P242) | 340 with every secret (P783), over 350 (P211), over 700 (N609), over 800 (P522) |
+| **One life** | one slip and the whole run is lost (P484). Players copy their save again and again to get through (P753); P964 came as far as the volcano and then took a cheat program | 0.5 % of owners had finished it in May 2019 (P354) |
+
+- **Changing:** up and down at any time while playing (P788). Whether you can leave one life too is not told. N901 went from hard to normal to easy and gave up all the same: after each death the film, the locks and the way had to be done again.
+- **Not agreed how much it changes.** N370 sees only one difference between easy and hard: a save point in the jumping parts after each find. P522 and P242 describe different damage. P35 hardly feels the levels at all; P224 finds the step from hard to one life a jump. For P420 the easy level and fast travel turned a game given up twice into one that could be managed. Numbers for damage, enemies or speed at each level: not found (reviews searched in twelve languages).
+- The death counts don't rise with the level: strong players choose the hard one (guess).
+- **Which level the first version equals** is not agreed: normal (P350, who finished both with all prizes; P779 guesses so) or hard (N269, N543, N722).
+- The first version has no one-life level (N740), but a prize for a run without a death. There it is enough to leave to the menu at the moment of death (P327, P753). "it is the hardest one I have ever earned" (P948) and the 38 hours of P659 most probably mean this prize, since those hours were played in the first version (my reading).
+- **For a designer:** four names without an explanation leave people guessing for years. Say for each level what it changes: damage, save points, speed of the danger. And don't expect the easy level to help where the scene itself must be learned by heart.
 
 ## The first fifteen minutes
 

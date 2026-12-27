@@ -33,7 +33,8 @@
 | Critics' average | 88 of 100 | Metacritic as shown on Steam, 2026-12-25. Single press reviews could not be opened |
 | Money | profit within one week of release | MCV and GameWatcher, October 2015 (titles only) |
 | Copies | "around 10 million" for the series, later "over 15 million" | Gamereactor, GamingBolt, VGChartz (titles only); one site puts the 10 million on the first game alone (GamesRadar, title only), so the share of each part is not proven |
-| Prizes | Best Art Direction at The Game Awards 2015 (P93, P263; Twinfinite, title only); Golden Joystick 2015 for best audio (P128; GamesRadar, title only) and best Xbox game (P128); BAFTA for artistic achievement (P248; the BAFTA page for 2016 exists, title doesn't name the winner) | as named |
+| Prizes | Best Art Direction at The Game Awards 2015 (P93, P263; Twinfinite, title only), nominated there in four classes: music, art direction, independent game, action/adventure (P263); Golden Joystick 2015 for best audio (P128; GamesRadar, title only) and best Xbox game (P128); BAFTA for artistic achievement (P248; the BAFTA page for 2016 exists, title doesn't name the winner) | as named |
+| Players who finished it | about one owner in four in January 2016, about 29 % in January 2021; today's saved list doesn't show this prize (see 01, "Difficulty in numbers") | N71, N494 |
 
 **Mood by year on Steam** (share of good reviews of the first version, Steam, 2026-12-25): 2015 97 % · 2016 96 % · 2017 96 % · 2018 94 % · 2019 95 % · 2020 94 % · 2021 94 % · 2022 93 % · 2023 88 % · 2024 88 % · 2025 84 % · 2026 81 %. The game did not change after October 2015. What changed is the comparison: players now know the easier second part (March 2020) and learn too late that the DE has fast travel and re-opened areas. The largest number of reviews in one year is 2020, when the second part came out (12,297).
 
@@ -62,15 +63,16 @@ Ori, a small white spirit, falls as a leaf from the Spirit Tree in a storm and i
 
 | | First version (2015) | Definitive Edition (2016) |
 |---|---|---|
-| Difficulty | one, felt like DE's normal (P350) | easy, normal, hard, one life (N547, P350); can be changed while playing (P788) |
+| Difficulty | one. Which DE level it equals is not agreed: normal (P350; P779 guesses so) or hard (N269, N543, N722) | easy, normal, hard, one life (N547, P350), up and down at any time (P788). What each level does stands in file 01, "The four levels" |
 | Travel | on foot only | jump between Spirit Wells (P572) |
 | Closed areas | Ginso Tree, Forlorn Ruins, Mount Horu and more stay shut (see 09) | can be entered again (N744, P350) |
 | After the end | save is locked as "completed" | save goes on before the last flight (N547, N744) |
-| New places | none | Black Root Burrows and a second place; the shop text speaks of "two brand new environments" (P572) |
+| New places | none | Black Root Burrows and a second place: the shop text speaks of "two brand new environments" (P572), and N454, N689, P161 and P522 count two as well. The second is probably Lost Grove° (name from the address of a guide page; that it is this place: guess) |
+| Old places | - | changed a little: some old switches became lamp switches for the thrown ball (N744, P310, P359); a new ability breaks the boulder that shuts an area (N613; Sorrow Pass by patch 3 and N547); the map was altered so that a secret missed in the Ginso Tree can be fetched (P671) |
 | New abilities | nine in all (picture 068) | eleven: Dash and Light Burst added (P672, P572) |
 | Story | Naru is only the mother | Naru's childhood, her father, her home (P430, P450) |
-| Escapes | in one go (N295, N909) | checkpoints on the way (N724, P420), at least on easy: the save came about half way (P398); one player says that is the whole difference between easy and hard (N370), another found none at all in the DE (N843) |
-| Extras | six cutscenes to watch again (N617) | making-of films, early designs, concept art, all cutscenes, trailers, new music (P161, P445, N740) |
+| Escapes | in one go (N295, N909) | checkpoints on the way (N724, P420), at least on easy: the save came about half way (P398); one player says that save points are the whole difference between easy and hard (N370; P522 and P242 also name the damage), another found none at all in the DE (N843) |
+| Extras | six cutscenes to watch again (N617) | making-of films, early designs, concept art, all cutscenes, trailers, new music (P161, P445, N740); a debug mode (P112) |
 | Technique | up to 1920x1080 (P86) | very wide 21:9 screens (N145, N171), more stable for some (N100, N782), stutters for others (N843, P815) |
 | Keys | fixed | can be changed (N42, N708); N749 speaks of doing it in a file |
 | Chinese text | yes, official | missing for years on PC; not sold in China (N412, P359) |

@@ -40,7 +40,7 @@ Three gentle areas, then a first small escape of 20 seconds, then 40, then 60. N
 The jump still counts a tenth of a second after the edge; a key pressed a tenth early is kept; a ledge missed by a hair pulls the hero up; on a narrow post the hero stops without sliding. Nobody sees these rules, everybody feels them. (answers 09-2, keeps 08-4)
 
 ### 3. Escapes in chapters
-Each escape has three to five safe breaths: a door falls shut, a branch holds the water back for a moment. There the game saves by itself. Whoever wants may choose "in one go" and gets a mark for it. (answers 09-3, keeps 08-7)
+Each escape has three to five safe breaths: a door falls shut, a branch holds the water back for a moment. There the game saves by itself. Whoever wants may choose "in one go" and gets a mark for it. **Nothing that counts for good lies on a way you run only once:** either the escape is free of finds, or the way stays open afterwards and the finds wait there in peace. In Ori one player died more than a hundred times only for these finds (N722). (answers 09-3, 09-6, keeps 08-7)
 
 ### 4. A danger that plays fair
 Water, sand or storm move at a fixed speed that is shown. After three failures at the same place it grows five percent slower, down to a floor, and a small sign tells you so. It never grows faster because somebody is good. (answers 09-3)
@@ -58,7 +58,7 @@ If an area falls in, a side entrance opens afterwards. Before the last way there
 All keys and buttons can be changed; everything held can also be switched; Shift, Ctrl and Alt are not used as they come. Three ready layouts, one of them for the left hand alone. (answers 09-7, 09-15)
 
 ### 9. Help as single switches
-Not only easy, normal, hard, but five switches: slower danger, more life, wider reach for the throw, safe thorns (they push back and don't hurt), skip this scene after ten tries. They can be changed at any time and no achievement is lost. (answers 09-8, 09-1)
+Not only easy, normal, hard, but five switches: slower danger, more life, wider reach for the throw, safe thorns (they push back and don't hurt), skip this scene after ten tries. They can be changed at any time and no achievement is lost. Beside each switch stands one plain sentence with a number, for example that thorns take one cell in place of two. The second version of Ori had four levels without such words, and its players still argue about what they change (file 01, "The four levels"). (answers 09-8, 09-1)
 
 ### 10. One version for all
 What mends or eases is free, for ever, for everyone, in all countries and languages. New places may cost money later, never repairs. (answers 09-9, 09-17)
@@ -85,13 +85,13 @@ Who caused the harm is known by the middle at latest, says so in plain words and
 In each area one helper with a small wish and three sentences. They remember the hero's lost friend, so that the first ten minutes echo through the whole game. (answers 09-14, 09-16, keeps 08-3)
 
 ### 18. Help in three steps
-Stuck for five minutes: a bird looks the right way. Ten minutes: the helper says one sentence. Fifteen: a short picture shows the move. The map marks doors that you can open now, and you can set own signs. (answers 09-16)
+Stuck for five minutes: a bird looks the right way. Ten minutes: the helper says one sentence. Fifteen: a short picture shows the move. The map marks doors that you can open now, and you can set own signs. A prompt always shows the very movement for the device in the hand and for the place where the hero is (wall or ground), and it comes before the move is needed, not after it. (answers 09-16)
 
 ### 19. One new verb in each area
 Push, throw, float, dig, blow, balance. The verb comes in the first third of the area and is used in three ways: move, open, protect. The best verb comes within the first 30 minutes and not after a third of the game. (answers 09-18, 09-1; see 03 on Bash)
 
 ### 20. Growth one can feel
-In place of points in three lines: twelve tools, each found or given, each changes something visible. Nothing can be chosen wrongly, since all of them can be exchanged at a resting place. (answers 09-18; faults of the perks in 03)
+In place of points in three lines: twelve tools, each found or given, each changes something visible. Nothing can be chosen wrongly, since all of them can be exchanged at a resting place, and nothing is offered before the move that it improves has been learned (N843, P230). (answers 09-18; faults of the perks in 03)
 
 ### 21. An honest list
 One page for each area shows what is still missing: two of five seeds, one of three pictures. The same count opens the achievement. (answers 09-21, 09-6)

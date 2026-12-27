@@ -6,6 +6,8 @@
 - State: see "## Done" at the end.
 
 ## Problems and blockers
+- First repair (2026-12-27): the network still refuses every outside website, so nothing could be opened; four WebSearch calls gave titles and addresses only. Still not found, with where it was searched: see "What is missing because of that" in 12-sources.md (above all the prices and names of the perks, numbers behind the DE levels, Lost Grove, Hollow Grove, what happens when Kuro sees Ori, the yellow crystal's name, 13 achievements, pictures of map, perk tree, options and DE).
+- For the next checker: N609 does NOT speak of finds in the flights ("学费点" there means places where you pay with deaths). N482's "dash that reflects bullets" probably means Bash, so it is not used as a perk of the DE. P659 and P948 played the first version; their "one life" is most probably its prize for a run without a death, not the DE level.
 - All outside websites refused by this computer's network (403): no wiki, no press, no PCGamingWiki, no `gm page`/`gm add`.
 - Because of that not found: age rating, team size, press reviews, names of 24 achievements, second new place of the DE, perk names and prices, numbers of keystones/map stones/ability cells, pictures of map, perks, options and DE (list in 12-sources.md).
 
@@ -320,3 +322,8 @@ Ring in 068 clockwise from top: shot of light, wall, burst, tail-arrow (double j
 - Last gm check: form complete. Last gm quotes: 0 to look at.
 
 ## NEXT: nothing open that can be done without the outside web. A checker finds what is missing in 12-sources.md ("What is missing because of that").
+
+## First repair, 2026-12-27 (after checks/102-1.md): done
+- WebSearch, four calls (titles and addresses only): (1) guide gamerwalkthroughs.com with pages "Hollow Grove", "Thornfelt Swamp" (titles), /valley-of-the-wind/, /sunken-glades/ (addresses); (2) "Black Root Burrows" (title), /lost-grove/ (address), Fandom "Talk:Lost_Grove"; (3) trueachievements.com "utility master achievement", "phenom achievement"; (4) search for the yellow crystal's name: no title shows it.
+- New facts from the reviews, now in the manual: levels of the DE with deaths (P522, P242, P398, P964, P215, P211, N609, P783, P148, P516, N176, P443, P298, N177, P484, P753, P354, P35, N370, P420, P224, N901); finds inside the flights (N235, N719, N722, N764, N765, N968, P65, P300, P430); single perks (N152, N449, P161, P246, P346, P86, N320, P671, N744, P852, N843); order of the lines (N696, P263, P93); how many finish (N71, N309, N494); lamp and altar in the dark area (P430), fall there (N100); changes in the old areas (N744, P310, P359, P671, N613); Charge Jump from the wall with a pad (N64, N295, N898); Kuro's dive kills in one blow (N322); each element opens parts of the map (P279); Ori returns to the tree in the end (P263, P765).
+- Checked against the source and taken out: N463 (Hollow Grove), P195 (hiding; Kuro's sudden attacks).

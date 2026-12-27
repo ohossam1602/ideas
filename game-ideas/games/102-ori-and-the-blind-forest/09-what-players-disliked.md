@@ -35,11 +35,11 @@ So the newer anger is no longer about bugs but about a worse version still being
 
 ### 3. Escapes without a save point
 
-**What exactly:** one to three minutes in one go; one mistake and all of it again. Water that speeds up when you are fast.
-**How often:** 190 of 999 (+28 good ones). By far the most named scene is the Ginso Tree; N3, N7, N28, N151 stopped there or nearly.
-**Why:** everywhere else you may save at every step, here suddenly never; you see each new trap only by dying.
+**What exactly:** one to three minutes in one go; one mistake and all of it again. Water that speeds up when you are fast. And cells and points lie on the way, some against the direction of flight, that you get now or, in the first version, never.
+**How often:** 190 of 999 (+28 good ones). By far the most named scene is the Ginso Tree; N3, N7, N28, N151 stopped there or nearly. The finds on the way are named by nine reviews (N235, N719, N722, N764, N765, N968, P65, P300, P430; found by searching, not a full count).
+**Why:** everywhere else you may save at every step, here suddenly never; you see each new trap only by dying. The finds make it worse: whoever wants the whole list must take the harder way, in the one scene without a save (N722 died more than 100 times only for that).
 **Quote:** "No checkpoints, you die (which you will) you start completely over and have to do the entire run again." (N7) "the better you are; the faster the water rises" (N70)
-**For a new game:** two or three hidden save points in each escape; a danger with honest speed; the third failure at one place makes the danger a little slower.
+**For a new game:** two or three hidden save points in each escape; a danger with honest speed; the third failure at one place makes the danger a little slower. No lasting find on a way that you run only once, or the way stays open afterwards.
 
 ### 4. No fast travel
 
@@ -59,7 +59,7 @@ So the newer anger is no longer about bugs but about a worse version still being
 
 ### 6. Areas that close for ever, without a word
 
-**What exactly:** Ginso Tree, Forlorn Ruins, Misty Woods, Mount Horu, for some Sorrow Pass (behind a boulder): once through, never again. A missed cell costs four or five achievements.
+**What exactly:** Ginso Tree, Forlorn Ruins, Misty Woods, Mount Horu, for some Sorrow Pass (behind a boulder): once through, never again. A missed cell costs four or five achievements. Hardest where cells lie inside the flights themselves (point 3): P65 left one there and with it the 100 %. The DE mended it: you can travel in by well, and a new ability breaks the boulder; N613 quotes this answer of the makers and is angry that the cure costs the game a second time, N137 is too.
 **How often:** 92 of 999, together with locked saves 112 good ones, the most frequent complaint of the friends.
 **Why:** the game teaches you to come back later and then breaks its own promise.
 **Quote:** "You say - ok i will come back later ....Good luck....Those maps are locked forever." (N613)
@@ -75,11 +75,11 @@ So the newer anger is no longer about bugs but about a worse version still being
 
 ### 8. No choice of difficulty
 
-**What exactly:** one level for all.
+**What exactly:** one level for all; players of the DE call it as hard as that version's normal (P350) or its hard level (N269, N722).
 **How often:** 43 of 999.
-**Why:** many came for the story and never saw the end.
+**Why:** many came for the story and never saw the end. The DE brought four levels a year later (what they do: file 01), but the easy one is no easy game: 550 deaths (P215), nearly 1,000 (P964), and P35 hardly feels a difference.
 **Quote:** "Let us noobs enjoy the story and atmosphere!" (N63)
-**For a new game:** three levels that can be changed at any time, and single helps to switch on (more life, slower danger).
+**For a new game:** three levels that can be changed at any time, each with a plain sentence about what it changes, and single helps to switch on (more life, slower danger, save points inside hard scenes).
 
 ### 9. Paying twice, and a worse version in the shop
 
@@ -139,7 +139,7 @@ So the newer anger is no longer about bugs but about a worse version still being
 
 ### 16. Too little guidance
 
-**What exactly:** a word and a circle on the map, new moves without a clear explanation (sideways Charge Jump, gravity ball), ways that look like background, a fork that shuts the other side.
+**What exactly:** a word and a circle on the map, new moves without a clear explanation (gravity ball; the sideways Charge Jump, which with a pad works differently than the prompt shows, N898, N64), ways that look like background, a fork that shuts the other side.
 **How often:** 42 of 999, 37 of them Chinese (weak translation: P309, N100) (+11 good ones).
 **Why:** the game trusts pictures more than words, and pictures here are too full.
 **Quote:** "Ori lacks that guidance almost entirely, and I had to resort to looking up guides many times." (N295)

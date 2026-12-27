@@ -9,7 +9,7 @@ I could only read about the sound, not hear it: the reviews describe it, and no 
 | Composer | Gareth Coker (P1, P12, P158, P804) |
 | Played by | an orchestra ("fully orchestrated score", Steam; P268, P409) with a wordless woman's voice. The voice is that of the actor who also speaks Sein (P161) |
 | Length | 33 pieces on the album (P130) |
-| Prize | Golden Joystick 2015 for the best audio (P128; GamesRadar, title only); nominated for best music at The Game Awards 2015 (P93, P263) |
+| Prize | Golden Joystick 2015 for the best audio (P128; GamesRadar, title only); nominated for best music at The Game Awards 2015 (P93, P263), one of four nominations there |
 | Buying | album sold on its own (N103); part of a boxed edition (P161) |
 | DE | some more pieces, a new main theme for the title (P157, P450, N740), a film about the recording (P161, P445) |
 
@@ -35,12 +35,14 @@ Nearly every piece is a change of **one main melody** (P25, P409, N792). You hea
 
 ## Every place has its own sound
 
+(° = name not proven in English, see file 02.)
+
 | Place | How players hear it |
 |---|---|
-| Thorn swamp | dark and deep, a bit creepy (P99) |
+| Thornfelt Swamp° | dark and deep, a bit creepy (P99, who writes "thorn bush") |
 | Moon Grotto | sad (P369) |
 | Ginso Tree | lively, then storm of drums and strings (P369, P586, P913) |
-| Valley of the Wind | flute, reminds of East Asia (P586) |
+| Valley of the Wind° | flute, reminds of East Asia (P586) |
 | Misty Woods | strange, uneasy (P369) |
 | Forlorn Ruins | tense, stubborn (P369) |
 | Sorrow Pass | airy, thin (P369) |
@@ -63,7 +65,7 @@ Nearly every piece is a change of **one main melody** (P25, P409, N792). You hea
 | Spirit Tree | very deep man's voice in an invented language. "Wonderful bass" (P82, translated). N374 finds it odd, N14 pompous |
 | Sein | high voice in the same language, short hints chosen by chance (P161). For some sweet, for others squeaky and annoying "until the end" (P82, translated; N92, N14) |
 | Ori, Naru, Gumo | sounds only, all made by one and the same actor (P161). Gumo grunts and mumbles (P381) |
-| Kuro | no words; her sudden attacks make people jump (N312, P195) |
+| Kuro | no words. Sudden attacks out of nowhere make people jump (N312, P195; that they mean Kuro is a guess) |
 
 Because nobody speaks a real language, only the subtitles had to be translated: cheap, and it sounds like a fairy tale. N78 and N103 would rather have had English.
 

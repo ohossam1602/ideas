@@ -13,10 +13,11 @@ No picture of the option menus, the map, the perk lines or an English menu could
 | Jump | Space; hold = higher | A | N309, N421, P93 |
 | Spirit Flame | left mouse button, or X | X | N260, P198, P938, N724 |
 | Charge Flame | hold the same key | hold X * | guess from the name and N449 |
-| Bash | right mouse button *, or C | Y | N260 (C), P298 (Y); mouse aims (P275) |
+| Bash | right mouse button *, or C | hold Y | N260 (C), P298 (Y), P198 (held); mouse aims (P275) |
 | Stomp | S or arrow down in the air | down in the air | N547, N845, P393 |
 | Glide and Climb | hold Shift, one key for both | right trigger * (N295: two things on it) | N26, N303, N865, N877 |
-| Charge Jump | hold W or up *, or Shift on a wall, hold away, then Space | hold left trigger, then A | N300, P795; N609 needed Z on the wall |
+| Charge Jump from the ground | hold W or up *, then Space | hold left trigger, then A | N300 |
+| Charge Jump from a wall | hang on with Shift, hold the arrow away from the wall, then Space | hang on the wall, push the stick **away** from it and hold, then A, **without** the left trigger | P795, N64; N295 says the same (stick on the wall, another button on the ground); N310 names the stick too. N609 needed Z on the keyboard |
 | Soul Link (save) | hold E | hold B * | P414, P668; B from the button code in P161 |
 | Dash (DE) | Ctrl | right shoulder button * | N609, P161 |
 | Travel between wells (DE) | right mouse button at a well | not found | P247 |
@@ -58,7 +59,7 @@ Pictures `026`, `027`, `029` to `034`, `042`, `048`, `059`.
 | Green balls right | life; the first carries a tree; half ones exist |
 | Damage numbers | can be switched off (P86) |
 
-Good: everything in one place at the bottom centre, near where the eye is; it grows with you, so you see your progress. Bad: life and energy are small and far from Ori in a fight, and the notes of help cover what you should see: they can't be switched off (N724), and N295 is told to save again and again.
+Good: everything in one place at the bottom centre, near where the eye is; it grows with you, so you see your progress. Bad: life and energy are small and far from Ori in a fight, and the notes of help cover what you should see: they can't be switched off (N724), N295 is told to save again and again, and what a cell is gets explained anew at every single find (P198).
 
 **Marks in the world instead of the display:** arrow round Ori for Bash, thin line of a shot (`032-spider-and-hanging-web-block.jpg`), glow of things you can use, blue flame at the last save.
 
@@ -104,7 +105,7 @@ As listed by P86: size of the picture from 640x480 to 1920x1080, window or full 
 
 | Need | First version | DE |
 |---|---|---|
-| Difficulty levels | none | easy, normal, hard, one life; can be changed while playing (P788) |
+| Difficulty levels | none | easy, normal, hard, one life; can be changed while playing (P788), also from the pause menu (P672). Told differences: how much thorns take away and how many mistakes a scene allows (P522, P242), save points in the flights and after finds (P398, N370); the table with deaths for each level stands in file 01. What the game itself writes beside the levels: not found |
 | Own keys | none | yes, perhaps only in a file (N749) |
 | Text size | not found | not found |
 | Colour help | not found; red thorns on red ground, green shots before green leaves | not found |
@@ -122,9 +123,9 @@ As listed by P86: size of the picture from 640x480 to 1920x1080, window or full 
 2. Stomp on "down": chains break (P393, N547, N764).
 3. Two ways to go up a wall, four ways to dash, each with its own key (N22, N64).
 4. Jump from the wall flips you backwards when you want over the edge (N19, N609, P848).
-5. Ability never explained again: the sideways Charge Jump is found out by accident or in a guide (N303, N609, N843, P795).
+5. Ability never explained again: the sideways Charge Jump is found out by accident or in a guide (N303, N609, N843, P795). With a pad it is worse: on the wall the move works in another way than the prompt on the screen shows (N898), nobody says that the trigger must be left alone there (N64), and for N843 the prompt came only after the move had been found without it.
 6. In the gravity bubble "left" means clockwise (P938), and on the ceiling you must press the other way (N43).
-7. Short notices cover the way (N724).
+7. Short notices cover the way (N724) and come again at every find (P198).
 8. No quick map, no marks, no travel.
 
 ## What is good
