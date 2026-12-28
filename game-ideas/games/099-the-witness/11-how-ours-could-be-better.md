@@ -24,7 +24,7 @@ Own conclusions, built on 08 (liked) and 09 (disliked). Nothing here copies a pa
 | Flicker, spinning and blotted panels | 09-10, 09-12 |
 | Wiping the game at the end | 09-5 |
 | An hour of waiting | 09-17 |
-| A must-win race with chance | 09-14 |
+| A must-win race with chance, as at the two doors in the mountain | 09-14 |
 | Noise put in to disturb | 09-10 |
 | Bare statues | Clean game |
 | Hundreds of screens on poles | 09-1, 09-13 |
@@ -41,7 +41,7 @@ A well fills, a bridge opens, birds come back, a lamp burns. Nothing is only a s
 Who lived here, why they left, how you bring them back. Each area closes with a scene of half a minute. Answers 09-2.
 
 ### 4. A trap for wrong ideas
-In each row one step is built so that the common wrong idea fails there, and the game shows which sign was broken. Answers 09-3.
+In each row one step is built so that the common wrong idea fails there, and the game shows which sign was broken, in the last task as well as in the first (07, part 3). Answers 09-3.
 
 ### 5. Closed doors point to their lesson
 A door that needs a rule you have not met shows a small picture of the place that teaches it. Answers 09-3, 09-15.
@@ -74,7 +74,7 @@ A wrong try stays as a pale line, nothing is switched off, nothing must be redra
 The game checks rules, not one stored line. Where the scenery gives the answer, it says so with a clear sign. Answers 09-19.
 
 ### 15. A map and notebook that fill themselves
-Seen places, open tasks, learned rules in pictures; photos can be pinned to it. Answers 09-15.
+Seen places, open tasks, learned rules in pictures; texts once found can be heard again there; photos can be pinned to it. After a pause it shows in three pictures what you knew and where you stood. Answers 09-15, 09-4.
 
 ### 16. A soft snap to the right spot
 Near a viewing point the figure slides gently into place, with a small sound. Answers 09-11.
@@ -86,7 +86,7 @@ Quiet music per area; separate loudness for music, world, voice, signals. Answer
 A slow clock, pause allowed, start again at the last step. Its prize is something pretty, never part of the whole. Answers 09-14.
 
 ### 19. An honest shop page and a fair price
-Say plainly what the game is; the first area free. Answers 09-7, 09-2.
+Say plainly what the game is, and promise nothing that a tired player can throw back at you, as here the "precious" time (09-6); the first area free. Answers 09-7, 09-2.
 
 ### 20. Made for two
 A second finger or pad can point and draw; one sees what the other does not. Builds on 08-12.

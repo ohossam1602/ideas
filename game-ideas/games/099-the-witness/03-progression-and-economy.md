@@ -31,7 +31,7 @@ Nothing on the figure grows: no level, no tool, no coin, no item in the hand (P5
 | Six sheets | Six films under the windmill | P173, P824 |
 | A last line, at the first gate | The second ending; can be done at any time | P824, P703, N405 |
 
-**The weak spot:** the signs which open most doors are taught in the two most remote places. The tree houses are reached by a boat that lies behind panels which already use stars (N350, P893, N438).
+**The weak spot:** the signs which open most doors are taught in the two most remote places. The tree houses are reached by a boat that lies behind panels which already use stars (N350, P893, N438), and once there you meet a large star panel before the one that introduces the rule (N646).
 
 ## 3. Pace
 
@@ -53,13 +53,13 @@ Middle play time at the moment of writing: 9.9 hours for the 1,000 saved negativ
 - Inside a row it climbs smoothly, and often one panel is built so that a wrong idea of the rule fails there (P95).
 - Several players solved all teaching panels with a wrong idea and only later found out (N498, N914, N925).
 - Between areas there is no curve: the town, right at the start, is the final exam (P388, P550, P559).
-- In the mountain it gets harder by disturbing the eye rather than by better thoughts (P550, N12, P893).
+- In the mountain it gets harder by disturbing the eye and, at two doors, by a clock, rather than by better thoughts (P550, N12, P893, N487).
 
 ## 5. Saving
 
 - It saves by itself; you may choose an older save, there is no save button (P546, N921). One player found that opening "Load a Game" in the menu also saves the place where you stand (P857).
 - Saved when you quit; one player lost a session by entering the last house before a save was made (N921). Others found a save from just before the last lift (P95, P272, N579, N587, P198). For some it lay further back (P294, N614). N490 found the last save deleted and had to do several hard tasks again; for N970 all was gone.
-- After the first ending a new, empty game is the current one (N579, P824).
+- After the first ending a new, empty game is the current one (N579, P824). Nobody tells you that older saves can be loaded, so some never learn it (P172).
 
 ## 6. Money
 

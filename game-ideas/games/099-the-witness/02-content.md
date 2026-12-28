@@ -86,9 +86,10 @@ Sources: P715 (areas and rules), P523 (places), P964, P824, P409, N591, N498, P9
 | Two floors at once | A green panel on the upper floor and a blue one on the lower belong together | P550 |
 | Light bridges | The line you draw becomes the floor you walk on. One path has to be drawn three times, each line in the right order; N266 found no hint for that | P173, P893, N266 |
 | Row of six, then the big floor | The lines of small panels together make up the picture on a large floor panel | P798, P715 |
+| Two doors with a clock | Panels made by chance; a new one appears after about 20 seconds or after a mistake (01, part 8) | N487, N742, N408, P715 |
 | Pillars | Round panels before the last door; the third on the right is feared | P409, P760 |
 | Sea at the bottom | You walk on water; a stone path and a white cage rise | P824 |
-| Cave | Opens with a triangle panel in front of a sitting stone man, when all 11 beams shine; 40 to 50 panels with the hardest form of all rules; short cuts to everywhere; the record player | P852, P824, N922, `043` |
+| Cave | Opens with a triangle panel in front of a sitting stone man, when all 11 beams shine; 40 to 50 panels with the hardest form of all rules, among them squares whose colour changes step by step and which then count as one colour (P172); short cuts to everywhere; the record player | P852, P824, N922, `043` |
 
 ## 3. Symbols
 
@@ -102,8 +103,9 @@ Dots, coloured squares, block shapes (solid, hollow, tilted), eight-pointed star
 | Sun, sky, clouds | Clouds with a gap of the right shape; a dark cloud over the town that must first be turned white by a beam | P703, P345, P153 |
 | Flowers | Red and purple flowers in front of the castle; flowers with the red lamp of the container in the town | P703, P907 |
 | Water and mirror image | Shapes with their reflection on a bank | P871, P907 |
-| Moving things | Boat, lift, platforms in the marsh, sails of the windmill | P907, N591, N691 |
-| Films | Lines across the picture in the cinema, one of 57 minutes | P907, P173, P166 |
+| Moving things | Boat, lift, platforms in the marsh, sails of the windmill; parts of the line join only during the ride, which is why these things move slowly (P335, N126) | P907, N591, N691 |
+| Your own shadow | One puzzle needs it; which one is not told | P158 |
+| Films | Lines across the picture in the cinema, one of 57 minutes. The film with the candle holds one at its very end: the picture draws back, and a broken wall and the damage of the screen join (P66). Some films can be wound forward to their line, the long one not (P324) | P907, P173, P166 |
 | Building parts | A curtain-like metal wall lowered in the temple forms a cup | P964 |
 
 A list of all 135 was not found in the saved material.
@@ -123,7 +125,7 @@ The codes are drawings on sheets in locked rooms and in a briefcase (P186, P824,
 
 ## 6. Recordings
 
-49 according to one player (N992). Spoken by actors; most run some minutes, the longest named 8 minutes (N129, N13). Text and place belong together: this is what makes them work for those who like them (08-5). "P964" is a player of 104 hours who wrote down authors and places.
+49 according to one player (N992). Spoken by actors; most run some minutes, the longest named 8 minutes (N129, N13). Text and place belong together: this is what makes them work for those who like them (08-5). The length is not shown before the start, and a text can be heard only at its place (N969). "P964" is a player of 104 hours who wrote down authors and places.
 
 | No. | Who | What it says, in short | Where it lies | Source |
 |---|---|---|---|---|
@@ -134,7 +136,7 @@ The codes are drawings on sheets in locked rooms and in a briefcase (P186, P824,
 | 5 | Eddington | A joke that is taken apart is no longer funny | Where the praying woman can be seen | P964 |
 | 6 | Eddington | Blue eyes are poetry, green ones only another wave length | Greenhouse, in the green light | P964, P173 |
 | 7 | Nicholas of Cusa | A wall of names keeps us from seeing God | Beside the kneeling man with the cup | P964 |
-| 8 | Nicholas of Cusa | God can and cannot be seen | Symmetry island, by the fading line | P964 |
+| 8 | Nicholas of Cusa | God can and cannot be seen | Symmetry island, by the fading line; so the text is also a hint for the panel (N329) | P964, N329 |
 | 9 | Arabi | A thin veil falls; behind it is nothing | Temple, where one looks through screens | P964, P173 |
 | 10 | Douglas Hofstadter | Man takes himself for the centre: his own hangnail matters most | Castle, pressure floors, behind the king | P964, P173 |
 | 11 | W. K. Clifford | An owner lets a ship sail that was not repaired, and trusts in God | Shore in sight of the wreck | P964, P173 |
@@ -182,7 +184,8 @@ P523 also names a Zen text in the bamboo jungle (perhaps number 19). Number 23 m
 | Two carps, which P444 reads as yin and yang | Mirror image of roots (P798) or rocks (P444); symmetry island by P964 | P798, P444, P964 |
 | Old woman in a black trunk | Tree houses | P45 |
 | Face in a dry tree; bush made of butterflies | Dunes; autumn wood | P824 |
-| Turtle rock | By the waterfall | P151 |
+| Turtle rock: a plain rock from the other sides | By the waterfall | P151, P26 |
+| A bird in flight, made of branches | Not told | P26 |
 | Cats, dogs, pigeons; places to sit | Various | P371 |
 | Sleeping deer of stone | In ferns | `028` |
 | Your shadow hand in hand with a black figure | Not told | `011` |
@@ -220,4 +223,4 @@ No new areas, panels or paid additions were ever announced there.
 - Panels: 523 exist, only the kinds are described, not each one.
 - Landscape lines: about 15 of 135 are described.
 - Recordings: 28 of 49 can be told apart, 23 of them with the place where they lie; one or two may be the same.
-- Statues and hidden pictures: 23 finds, the full number is unknown.
+- Statues and hidden pictures: 24 finds, the full number is unknown.

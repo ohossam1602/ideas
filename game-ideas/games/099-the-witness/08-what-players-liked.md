@@ -1,6 +1,6 @@
 # The Witness: what players liked
 
-**Basis.** 2,000 saved Steam reviews (1,000 recommended, 1,000 not recommended, January 2016 to December 2026). "How often" comes from 100 recommended reviews picked by chance, all read to their last word and sorted by hand: "36 of 100" means that 36 of these praise the point. The review numbers behind each figure stand in `_work/notes.md`. It is one reader's judgement and may be off by about 10 either way. Of the other long reviews many were read only in their first part (12, part 2). N and P with a number are the reviews.
+**Basis.** 2,000 saved Steam reviews (1,000 recommended, 1,000 not recommended, January 2016 to December 2026). "How often" comes from 100 recommended reviews picked by chance, all read to their last word and sorted by hand: "36 of 100" means that 36 of these praise the point. The review numbers behind each figure stand in `_work/notes.md`. It is one reader's judgement and may be off by about 10 either way. The other reviews were read whole too, the long ones in two halves (12, part 2). N and P with a number are the reviews.
 
 **Press.** No press review could be opened. Known is only the Metacritic mark of 87 on the Steam page. So everything below is from players.
 
@@ -32,12 +32,12 @@
 - **How often:** 35 of 100 praise the secrets, hidden pictures or this second game.
 - **Why:** it changes how you see places you have walked through for hours.
 - **Quote:** "Once you start getting into the environmental puzzles, The Witness transcends itself and becomes a spiritual experience." (P640)
-- **For ours:** one large, late surprise that makes the known world new.
+- **For ours:** one large, late surprise that makes the known world new, placed so that nobody can miss it: here N335 found it almost at the end and P610 not at all in a first try.
 
 ### 5. It gives you something to think about
 - **What:** texts, films and statues on seeing and knowing; some call the whole game a work of art (P173, P964, P523, P896).
 - **How often:** 27 of 100.
-- **Why:** the texts fit the place where they lie and the puzzle beside it (P173, P523, P842): a saying about a veil in the temple where you look through screens, about beauty at the breaking waves, about the use of emptiness at the round pond. 02, part 6 lists the pairs.
+- **Why:** the texts fit the place where they lie and the puzzle beside it (P173, P523, P842): a saying about a veil in the temple where you look through screens, about beauty at the breaking waves, about the use of emptiness at the round pond. Now and then the text even helps with the panel, as the one on the seen and unseen God beside the line that fades (N329). 02, part 6 lists the pairs.
 - **Quote:** "It's concept is so ingenious and unusual that it is a masterpiece and a piece of art in and of itself." (P526)
 - **For ours:** small true thoughts, short, by choice, and each one laid where the place itself shows what it says.
 
@@ -51,7 +51,7 @@
 ### 7. Stuck? Walk away
 - **What:** every area is open; you may leave a hard one and come back wiser (P23, P649, P671).
 - **How often:** 20 of 100.
-- **Why:** no wall ever stops the whole game; sleep solves a lot (P839).
+- **Why:** no wall ever stops the whole game; sleep solves a lot (P839); and a task with a place of its own is easy to remember and to find again (P428).
 - **Quote:** "Whenever it gets too tough or even boring, you can just walk away and come back later!" (P549)
 - **For ours:** always three open tasks of different kinds.
 
@@ -92,7 +92,7 @@
 
 ### 13. You want to forget it and start again
 - **What:** knowledge is the only key, so the first time cannot come back (P96, P365, P566, P714).
-- **How often:** 1 of 100 in the sample (P232). A search for such words, each hit read, finds 17 of the 1,000 good reviews (P96, P196, P232, P280, P353, P365, P377, P384, P385, P483, P513, P566, P606, P714, P773, P782, P944).
+- **How often:** 1 of 100 in the sample (P232). A search for such words, each hit read, and the later reading found 19 of the 1,000 good reviews (P44, P96, P196, P232, P280, P325, P353, P365, P377, P384, P385, P483, P513, P566, P606, P714, P773, P782, P944).
 - **Why:** each find happens once (P232, P96).
 - **Quote:** "I wish I could experience this game for the first time again." (P365)
 - **For ours:** changing tasks, so that a second visit has new finds.

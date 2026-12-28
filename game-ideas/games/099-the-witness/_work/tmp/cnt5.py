@@ -1,0 +1,6 @@
+exec(open('/home/claude/gmwork/games/099-the-witness/_work/tmp/cnt.py').read().split("c(r'prec")[0])
+c(r'diamond sutra|金刚经|金剛經|金剛経|Алмазн',90)
+c(r'offline|off-line|офлайн|离线|without steam',90)
+c(r'randomi[sz]er|\bmods?\b|мод[ыа]?\b',60)
+c(r'(low|lowest|minimum|minimal) (graphic|setting|quality|shadow)|graphics? (setting|option)|画质|низк\w+ настро|düşük grafik',80)
+c(r'(first|earlier|teaching|tutorial).{0,80}(show|highlight|red).{0,40}(wrong|error|mistake|rule)|which rules? (was|were|is|are) (violat|broken|break)|blink|变红|標紅|标红|赤く|красн\w+ (подсве|миг)',90)

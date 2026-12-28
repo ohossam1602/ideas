@@ -26,18 +26,19 @@ What is there, in small pieces: an island made by people, for a purpose that you
 | 6. Summit | Snow, stone climbers; a panel whose shape is the river below | Many miss the hint | Aim at the river and draw: the second game opens (P824, P173) |
 | 7. Mountain opens | With 7 beams; stairs lead down past screens that show the island | Rules you never learned are asked here (N925) | Go back out and learn them |
 | 8. Down through the mountain | Spinning, flickering, cut panels; light bridges; six at once; the big floor picture | The flashing panel makes people ill (N558, N958, P388) | Look away, take a photo of it, solve on paper (N266: most players take a photo or draw it there) |
-| 9. Pillars | Eight round panels, the hardest to picture (P760) | The third on the right stopped P409 | Walk round it and sketch |
-| 10. Water and cage | A door opens to the sea; you can walk on it; a stone path and a white cage rise | **Stepping in ends this game** (N226) | Before it, finish what you want to finish, quit once so that the game saves (N921), then go in |
+| 9. Two doors with a clock | Panels made by chance, a new one after about 20 seconds or a mistake (N487, N408) | N172 gave up at timed panels near the end | Know the signs of block and square well, let a bad panel pass and wait for an easy one (own advice) |
+| 10. Pillars | Eight round panels, the hardest to picture (P760) | The third on the right stopped P409 | Walk round it and sketch |
+| 11. Water and cage | A door opens to the sea; you can walk on it; a stone path and a white cage rise | **Stepping in ends this game** (N226) | Before it, finish what you want to finish, quit once so that the game saves (N921), then go in |
 
 ## 4. First ending
 
 **Trigger:** 7 beams, all panels in the mountain, step into the cage.
 
-The cage lifts off and flies slowly round the island. You can turn your head only a little (N349). A voice speaks. The frame of the cage fades away, and you glide through gaps far too narrow for it (N349, P824). Below, one panel after the other goes dark, as if you had never been here (P824). The voice ends with: "A star at dawn, a bubble in a stream, a flash of lightning in a summer cloud, a flickering lamp, a phantom, and a dream." (N235). You are back at the castle where all began. Then the program closes itself (P824, N349).
+The cage lifts off and flies slowly round the island. You can turn your head only a little (N349). A voice speaks. The frame of the cage fades away, and you glide through gaps far too narrow for it (N349, P824). Below, one panel after the other goes dark, as if you had never been here (P824). The voice ends with: "A star at dawn, a bubble in a stream, a flash of lightning in a summer cloud, a flickering lamp, a phantom, and a dream." (N235). P309 names the Diamond Sutra, a Buddhist text, as the source. You are back at the castle where all began. Then the program closes itself (P824, N349).
 
 **After it:** the game starts from nothing. Mouse speed and field of view are reset too (N399, P160). Some think that it has crashed (N421, N590). Which save is left differs from player to player: from just before the lift (N579, P95, N587, P198), from further back, so that the last panels must be done again (N614, P294), or the last one deleted, with several hard tasks to do again (N490), or none at all (N970). N921 lost all that was done since the program was started. There are no credits (N79).
 
-**How players take it:** many are angry (21 of 100 bad reviews name the ending), some moved: "it was all just a dream" is a common summary (N399); P173 and P964 read it as a Buddhist thought on letting go.
+**How players take it:** many are angry (21 of 100 bad reviews name the ending), some moved: "it was all just a dream" is a common summary (N399); P173 and P964 read it as a Buddhist thought on letting go. P20 sees a hint in the return to the start: the panels were only practice, and sun and gate, the first line of the second game, now stand right before you.
 
 ## 5. The deep part
 
@@ -89,4 +90,4 @@ Looking closely; science beside belief; knowing beside seeing; pictures that dep
 
 ## 10. Not found
 
-The full words of the closing voice, the text of the recordings, the exact number of statues and any official word on the meaning.
+The full words of the closing voice (only the last lines are quoted), the text of the recordings, the exact number of statues and any official word on the meaning.
