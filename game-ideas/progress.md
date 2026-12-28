@@ -1,6 +1,6 @@
 # Progress
 
-**Now:** 19 waiting, 0 researching, 9 checking, 15 repairing, 25 done, 0 stuck (2026-12-28 22:37)
+**Now:** 18 waiting, 1 researching, 9 checking, 15 repairing, 25 done, 0 stuck (2026-12-28 22:37)
 
 **Taken off the list by the owner on 26 December 2026:** 47 games, listed at the top of `games.md`; 58 stay. State `removed` (the line above doesn't count it): nobody works on them. Their folders stay.
 
@@ -100,7 +100,7 @@
 | 088 | Sons of the Forest | games/088-sons-of-the-forest | waiting |  | 2026-12-25 | Steam 1326470 |
 | 089 | Green Hell | games/089-green-hell | waiting |  | 2026-12-25 | Steam 815370 |
 | 090 | The Long Dark | games/090-the-long-dark | waiting |  | 2026-12-25 | Steam 305620 |
-| 091 | Grounded | games/091-grounded | waiting |  | 2026-12-25 | Steam 962130 |
+| 091 | Grounded | games/091-grounded | researching | duet-091-w | 2026-12-28 | Steam 962130; began: writing |
 | 092 | Survival: Fountain of Youth | games/092-survival-fountain-of-youth | removed |  | 2026-12-25 | Steam 1967630; taken off the list by the owner 2026-12-26 |
 | 093 | Dying Light | games/093-dying-light | waiting |  | 2026-12-25 | Steam 239140 |
 | 094 | This War of Mine | games/094-this-war-of-mine | checking | duet-094 | 2026-12-28 | Steam 282070; began: writing; written 28.12.: 1,997 reviews read whole, 59 pictures (web pages not reachable); next: check round 1 |
