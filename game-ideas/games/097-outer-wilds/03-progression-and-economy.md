@@ -44,7 +44,7 @@ Order that one full guide recommends: Giant's Deep first, then Ember Twin or Bri
 | Tourism | 2 to 6 | a wonder on each planet | boredom; one says the first five hours are hard (P856) |
 | The net closes | 6 to 15 | a new link every loop | dead ends, same flight again |
 | Last hard doors | 15 to 25 | few cards left, all difficult | waiting, repeating; many read a guide here (N668, N276) |
-| Final loop | half an hour | fear, then calm | falling into a fish after 20 minutes of preparation (N22, N153) |
+| Final loop | half an hour | fear, then calm | failing at the fish in the last stretch; each try costs at least five minutes (N153). One gave up at the steering there and watched the end as a video (N22) |
 
 A Japanese player describes the curve well: because the order is free, only the hard riddles are left at the end, and the way there brings more pain than joy (N668, summed up in own words).
 
@@ -73,6 +73,8 @@ A Japanese player describes the curve well: because the order is free, only the 
 No in-game shop, no season pass, no online duty. Steam lists two extra products: the add-on and one more number (1286760), whose name isn't in the saved facts; probably the soundtrack (guess).
 
 **Value for money in reviews:** 15 to 30 hours for 25 dollars is seldom criticised. What is criticised: that it can be played only once (P76, P118) and that you can't judge it within Steam's two hours of refund time, because the good part comes later (N240, N209, P997). 60 of the 1,000 negative reviews are marked as refunded (reviews readme).
+
+**A rare touch:** the purchase of the add-on is explained inside the game, as money for repairing the Radio Tower and for building up the museum (P950). Paying becomes a small deed in the story instead of a foreign body.
 
 ## 7. After the end
 

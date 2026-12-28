@@ -17,7 +17,7 @@ Composer: Andrew Prahlow (P387, P437, P441; also in titles of interviews in file
 | Riebeck | banjo |
 | Gabbro | flute, recorded and then changed with a trumpet mute, so that it sounds as if somebody blew over a bottle (P531) |
 | Feldspar | harmonica |
-| Solanum | piano (P177, P467) |
+| Solanum | piano (P177, P467, P554) |
 | The Prisoner | bass-like sliding string sound; one calls it a slide guitar (P852), another a theremin (P467) |
 
 **Lesson:** a melody that is a map, a clue, a comfort and in the end the story itself. No word is needed.
@@ -31,7 +31,9 @@ Composer: Andrew Prahlow (P387, P437, P441; also in titles of interviews in file
 | End Times | the last minutes of every loop | The end is near: players stop what they do and look up, or run (P11, P88, P575) |
 | Final Voyage | after the core is taken out | A variation of the end music; from here on it is serious (P42, P88, P360). One review names End Times here (P852), another tells of a muted version of it while drifting through Dark Bramble (P299) |
 | 14.3 Billion Years | credits | Calm (P11) |
-| Travelers' Encore | outside the game, on the record | The whole band as a song (P950, P476) |
+| Travelers' Encore | outside the game, on the record | The whole band as a song (P950, P476); in the middle the instruments fall silent one by one, as if the blue wave reached planet after planet (P950) |
+| Space | between the planets | Few notice it; almost relaxing, reminds you that you may stop and breathe (P970) |
+| Music of the raft ride | The Stranger, add-on | With a kind of backing choir; one player's favourite (P532; its name isn't given) |
 
 There are records on vinyl, one for the game and one for the add-on (news 2024-11-23), and a collection "Lost Reels" (P441). One player says that a new pressing was sold out in five minutes (P425).
 
@@ -46,10 +48,11 @@ There are records on vinyl, one for the game and one for the add-on (news 2024-1
 ## 4. Sounds
 
 - **Tools sound heavy.** Putting on the suit or taking out a tool "feel like a big deal" (P40).
-- **Signals have voices:** quantum things crackle, distress calls beep, the Eye hums (guess for the exact sound; the reviews only say that they can be heard).
+- **Signals can be heard,** not only seen: travellers, quantum things, distress calls, the hidden children (P353, P539, news 2018-10-18). What each sounds like isn't told in the saved reviews.
+- **Crackling** marks the two poles of the game: the camp fire beside you at the very first moment (P224), and the ball of electricity round the core of Giant's Deep (P182).
 - **Quiet in space:** when Gabbro's island is thrown up, thunder and rain fade, and only the flute is left (P531).
 - **Noise is a danger:** engines wake the anglerfish. The player hears with the ears of the monster.
-- **Add-on:** new music and effects in patch 1.1.9 (news 2021-09-28); bells and alarm clocks are part of the puzzles (N828).
+- **Add-on:** new music and effects in patch 1.1.9 (news 2021-09-28); alarm clocks are part of the puzzles; hiding the lantern stops them (N828).
 - **Pad rumble:** present in the engines, called part of the feeling (P842, P62); mended by a hotfix for several pads (news 2021-09-28).
 - **Attention sounds:** things worth looking at usually make a noise (P28).
 

@@ -8,17 +8,17 @@ The whole inventory: places, clues, dangers, texts, endings, achievements. The b
 |---|---|---|---|---|
 | Sun | Grows, turns red, collapses, explodes after 22 minutes | Clock and executioner | nobody | pulls you in |
 | Sun Station | Nomai machine very close to the sun | Swallowed after about 5 minutes (P539) | nobody | - |
-| Ember Twin and Ash Twin (the Hourglass Twins) | Two small planets circling each other | Sand runs from Ash Twin to Ember Twin through a pillar | Chert (Ember Twin) | - |
+| Ember Twin and Ash Twin (the Hourglass Twins) | Two small planets circling each other, the first red, the second yellow (pictures 050, 051) | Sand runs from Ash Twin to Ember Twin through a pillar | Chert (Ember Twin) | - |
 | Timber Hearth | Your home: a small wooded planet with a village crater, geysers, a mine | Quiet, the safe place | the Hearthians | 1.0x |
 | Attlerock | Its small grey moon | circles home | Esker | 0.4x |
 | Brittle Hollow | A hollow ball of crust with a black hole in the middle | Crumbles under meteors | Riebeck | 0.7 to 0.8x, near the hole up to 1.7x |
 | Hollow's Lantern | Its volcanic moon | Throws lava rocks at Brittle Hollow | nobody | - |
 | Giant's Deep | Green stormy ocean planet | Cyclones throw four islands into space and back | Gabbro | about double (P868) |
-| Orbital Probe Cannon° | Nomai cannon in orbit of Giant's Deep | Fires and breaks at 0:00 | nobody | none |
+| Orbital Probe Cannon (English name: title only) | Nomai cannon in orbit of Giant's Deep | Fires and breaks at 0:00 | nobody | none |
 | Dark Bramble | A planet burst by giant thorny vines (P989, P53); far bigger inside than outside | Space folds: doors of light lead from room to room, the same ones in every loop (N831) | Feldspar, the anglerfish | - |
 | Interloper | A comet of ice | Opens near the sun | nobody | 0.4x |
 | Quantum Moon | Grey moon that sits now at one planet, now at another | Moves when nobody looks | Solanum | 0.4x |
-| White hole and its station | Where the black hole spits everything out | Collects the ruins of Brittle Hollow | nobody | none |
+| White hole and its station | Where the black hole spits everything out | Collects the ruins of Brittle Hollow | nobody | 0.8x on the drifting Nomai ruins (pictures 025, 026) |
 | The Eye of the Universe | The goal, far outside | quantum storm | (the end) | too strong to fly off again (P852) |
 | Hearthian Deep Space Satellite | Added with patch 1.1.8 | Part of the way into the add-on (guess) | nobody | none |
 | The Stranger | Ring-shaped ship of the owl-elk, only with the add-on | River, dam, flood | the owl-elk | 1.2x |
@@ -31,14 +31,15 @@ Sizes and distances: planets measure two to three kilometres (P28), one walk alo
 |---|---|---|---|
 | First campfire | Start of every loop, Slate, launch tower with lift | - | Giant's Deep overhead is the first lead (P339) |
 | Village | About 18 people (N192), wooden houses, geysers, waterfall | Fall into the crater can kill (P868) | Optional lessons (file 01, section 7) |
-| Observatory and museum | Codes from Hornfels, Hal, anglerfish, Nomai statue | - | Ghost matter, supernova, quantum things |
+| Observatory and museum (outside: pictures 004, 052) | Codes from Hornfels, Hal, anglerfish, Nomai statue; a photograph of Feldspar, the first on Attlerock, planting a flag there (P465); a panel that names Chert as the one who found out that the sun will die some day (P767) | - | Ghost matter, supernova, quantum things |
 | Zero-g cave | Three repairs on a satellite in free fall (N685) | Hard for newcomers (P289) | Movement in space |
 | Dark Bramble seed° | A crashed seed in a smoking pit. Feldspar's harmonica comes out of it | Shoot the scout inside: its signal then comes from Dark Bramble (P539, P182) | Dark Bramble is bigger inside; Feldspar lives |
 | Quantum Grove° | A wood with a quantum shard; identify its signal with the signalscope | Ghost matter near (P539) | First natural quantum lesson |
 | Nomai mine° | Find the glowing pattern on the surface, pass the waterfall, climb; or drop in from the highest opening. Dark. A geyser blows you out again (P539) | Fall, dark water | The Nomai dug ore here, saw four-eyed water creatures and moved the mine so as not to harm them (P231, P852). In a dark underwater cave stands their good wish for these creatures (P55, P107) |
 | Radio Tower and new campsite | Added with patch 1.1.8; photos of space, a printer low on black and yellow ink (P950) | - | Starting point of the add-on (P950, title of a guide) |
-| Attlerock: Esker's camp° | Trees, fire, rocking chair | - | Sends you to the lookouts |
+| Attlerock: Esker's camp° | House on stilts, trees, fire, rocking chair; Esker is asleep in it when you come (P108; pictures 011, 051) | - | Sends you to the lookouts |
 | Attlerock: three lunar lookouts° | Aim the signalscope at each planet and hear its musician (P539) | - | Where the travellers are |
+| Attlerock: Feldspar's flag | The flag from the photograph in the museum still stands here and can be found (P465) | Where exactly isn't told | None: a small reward for people who looked at the museum |
 | Attlerock: Eye signal locator° | Round ruin at the blue south pole with three rings | Red is north, blue is south; one player lost much time by mixing them up (P849) | It finds the sun, Giant's Deep, Brittle Hollow, but turns forever when set to the Eye (P852) |
 
 ## 3. The Hourglass Twins
@@ -68,7 +69,7 @@ At the start all is under sand. Then towers come out, each shaped like its targe
 | Brittle Hollow tower | Black Hole Forge | First lift the forge from below in the Hanging City |
 | Giant's Deep tower | Statue workshop | - |
 | Twin towers: the higher one | Ember Twin (P231) | - |
-| Twin towers: the lower one with the broken roof | **Ash Twin Project** | The hardest door of the game. Wait beside the plate under cover, because the sand pillar would lift you through the broken roof. Step on it in the one or two seconds after (or just while) the pillar passes (P539, N965, N112). One player came a second too early, thought the idea was wrong and went away (P654) |
+| Twin towers: the lower one with the broken roof | **Ash Twin Project** | The hardest door of the game. Wait beside the plate under cover, because the sand pillar would lift you through the broken roof. Step on it in the one or two seconds after (or just while) the pillar passes (P539, N965, N112). A sign for the right second: from cover, fire the scout onto the plate; when you see the black hole, go in (P539). One player came a second too early, thought the idea was wrong and went away (P654) |
 
 **Ash Twin Project:** a hollow shell in the middle of the planet, made of ore from Timber Hearth. Nomai masks hang on its wall, one for each statue; in the centre sits the advanced warp core under a black hole. Taking the core out switches everything off (P852, P720).
 
@@ -100,16 +101,16 @@ One player fell in a dozen times without ever noticing the station (P667), other
 | Place | How, and dangers | Which clue it gives |
 |---|---|---|
 | Gabbro's Island° | Trees, hammock, fire, some ghost matter | Gabbro is in the loop too and teaches meditation |
-| Statue Island° | Workshop is entered under water; warp plate from Ash Twin (P539) | Statues store memories; one in the museum came from here |
+| Statue Island° | The workshop (English name "Statue Workshop": title only) is entered under water; warp plate from Ash Twin (P539) | Statues store memories; one in the museum came from here |
 | Construction Yard° | Several big rings | Here the cannon was built; one part went down instead of up |
-| Bramble Island° | Black vines; from here you can see jellyfish (P539) | Feldspar's notes: somebody has already been at the core |
+| Bramble Island° | Black vines; a frozen jellyfish can be seen here (P539) | Feldspar's notes: somebody has already been at the core |
 | Tower of Quantum Trials° | Inside a giant cyclone. Fly in from space through the top; find it by its quantum signal (P539) | The rule of imaging, with test rooms: once you must look at a photo instead of the thing (P868) |
 | The deep | Clouds, sea, then a current that no swimmer or slow ship passes. The one cyclone that turns the other way carries you down (P182, P539). Other ways: a very fast ship (an achievement) or an island falling on you (P950) | - |
 | The core | Electric shell. Find a jellyfish near it, leave the ship, swim up into its body between the tentacles and sink with it (P539, P182) | **Probe Tracking Module°**: coordinates of the Eye, found by probe number 9,318,054 (P88, P852) |
 | Cannon: control module° | Enter from inside the station; move the ball and wait some seconds for the text (N965) | The launch module is badly damaged; the cannon breaks at every shot (P31) |
 | Cannon: launch module° | Open to space | The tracking module lies in an ocean with an electric shell |
 
-Rain, lightning, waves, and darkness below make it the planet that fear-prone players avoid most (N626, P675).
+Rain, lightning, waves, and darkness below make it the place where fear of the deep sea stops people: it kept one player out of what they call the richest part of the game (N626), and another tells of pure panic there, worse than in any horror game (P531).
 
 ## 6. Dark Bramble
 
@@ -162,17 +163,20 @@ Many details of this add-on are thin in the saved material: about 147 of 1,997 r
 
 | Point | What the sources say |
 |---|---|
-| Way in | A new exhibit in the museum and the Radio Tower on Timber Hearth, a photo satellite (news 2021-09-28, P950). Guides have titles such as "how to start". Some buyers never found the entrance (N502) or took it for an odd rumour (N475) |
+| Way in | A new exhibit in the museum and the Radio Tower on Timber Hearth, a photo satellite (news 2021-09-28, P950). Guides have titles such as "how to start". Some buyers never found the entrance (N502) or took it for an odd rumour (N475). The trailer on the shop page of the add-on gives a hint where it is (P531); finding the way in is a riddle of its own (P260) |
 | The place | **The Stranger**: a ring-shaped ship with a river, islands and wooden villages on the inside (picture 035). "Like Rendezvous with Rama" says one player (P531) (translated) |
-| Travel | By raft on the river; one likens it to a ride in an amusement park (N962). Your own ship stays outside; the log can be read only there (N439) |
+| Travel | By raft on the river; one likens it to a water ride in an amusement park, until the dam burst and the flood turned the raft over and killed them (N962). A Japanese player names the music of the raft ride, with its backing choir, as a favourite (P532). Your own ship stays outside; the log can be read only there (N439) |
 | Clock | The dam bursts late and the flood changes the way (N962). Same 22 minutes |
 | Story material | Slide reels and projectors (P449, N962), paintings, vision staff |
 | Main tool | A lantern with a flame. Beside a fire that differs from a campfire only in its colour (P720) you fall asleep and wake up in another world at night (P852, N828, pictures 036 to 038) |
-| The dream world | A simulation: dark, with houses, lifts, candles, bells. The lost home planet hangs in the sky (P852, picture 036). Water puts your flame out (N919) |
+| The dream world | A simulation: dark, with houses, lifts, candles, alarm clocks (N828, P970). The lost home planet hangs in the sky (P852, picture 036). Water is deadly: you melt as soon as you enter it (N919) |
+| The hidden way | That the water melts you is itself the hint: in the dark tunnel jump off the raft into the water (N919, who calls the hint far too thin). Where the way leads isn't told |
 | The owl-elk | Walk in the dark, see your light. They catch you and blow out your flame: thrown out (N828, N962). One player was caught more than ten times |
 | Place names | The Stranger (N530), Endless Canyon (P970), Starlit Village (news, patch 14); in titles of guides: Hidden Gorge, Abandoned Temple, three Forbidden Archives, Sealed Vault (title only) |
 | Rules you learn | Three revelations, named only by keyword: leaving the lantern behind, the black loading screen, and dying into the dream (P950) |
 | Puzzles | Signs of five symbols to remember, a hidden path that must be walked, a certain spot to stand on (N439); cutting the power opens ways, hiding the lantern stops an alarm clock, candles are blown out (N828; that critic saw no logic in it); lift trick in Endless Canyon: go down, put out the lights, step in from the lift (P970) |
+| Seen only in patch notes | Peepholes with an eyelid, lights on the raft that you can switch, objects that go back to their shelves when you leave certain dark rooms, barriers that pursuers can't pass (news 2023-09-26, 2025-05-06) |
+| Buying it, told inside the game | The purchase of the add-on is explained in the world: as money for repairing the Radio Tower and for the museum (P950) |
 | Goal | Open the sealed prison and meet **the Prisoner** (P720, P360) |
 | Effect on the base ending | One more friend at the fire (P360, P852). Play the main ending again after the add-on (P148) |
 | Fear setting | An option that weakens the frights, without changing the story (P148, P531) |
@@ -184,14 +188,15 @@ Many details of this add-on are thin in the saved material: about 147 of 1,997 r
 |---|---|---|
 | The true end | Core, Vessel, Eye, campfire | all |
 | The same with the Prisoner | Finish the add-on first | P360, P852 |
-| "YOU ARE DEAD" | A screen that one player met after a wrong button (N773). By the rules it fits when no loop catches you: before the statue has looked at you (P868) or after the core has been taken out (P88) | N773, P868, P88 |
-| "YOU DESTROYED THE FABRIC OF SPACETIME" | In the High Energy Lab shoot the scout into the black hole; when it comes out of the white one, pull the core before the first scout has gone in: two scouts exist (P539). Or meet yourself in the Ash Twin Project and leave the circle open (P950, P738) | picture 046 |
+| "YOU ARE DEAD" | A screen that one player met after a wrong button (N773). A second one finished with "a single 3 worded message on the screen", then the game ended (N889); a third saw the credits roll five minutes after the start (P271). By the rules it fits when no loop catches you: before the statue has looked at you (P868) or after the core has been taken out (P88) | N773, P868, P88 |
+| "YOU DESTROYED THE FABRIC OF SPACETIME" | In the High Energy Lab shoot the scout into the black hole; when it comes out of the white one, pull the core before the first scout has gone in: two scouts exist (P539). Or meet yourself in the Ash Twin Project and leave the circle open (P950, P738). Another player also counts two ways to break time (P79) | picture 046 |
 | Meeting yourself | Jump into the black hole of the project at the end; in the next loop you stand there twice and can talk (P476) | not an end, but a door to one |
-| Others | Players count "six" (N704, P160) or simply several (P87, N386). Which ones make six is not listed; surviving the sun far away or staying somewhere safe without a loop is likely among them (guess) | - |
+| One that comes with an achievement | An "alternative" ending tied to an achievement; worse than the main one, says the only review that names it (N914). Which ending it is isn't told | N914 |
+| Others | Players count "six" (N704, P160, P79) or simply several (P87, N386). Some can be reached much earlier than the true one, "but they aren't good endings" (P591). In patch 16 meditation can bring the credits in more situations than before (news 2025-05-06). Which ones make six is not listed; surviving the sun far away or staying somewhere safe without a loop is likely among them (guess) | - |
 
 ## 12. Achievements
 
-| Name | What to do | Steam players who have it | Source |
+| Name | What to do | Steam players who have it (all with a share belong to the base game) | Source |
 |---|---|---|---|
 | Gone In 60 Seconds | Die within 60 seconds of waking up | 34.7 % | achievements |
 | Cutting it Close | Use the suit's oxygen in an ill-advised manner | 33.3 % | achievements |
@@ -200,17 +205,17 @@ Many details of this add-on are thin in the saved material: about 147 of 1,997 r
 | From the Hearth to the Moon | Land the model rocket on Attlerock | 8.2 % | achievements |
 | Die Hard | End a loop alive after more than 1,000 damage taken and healed | 4.2 % | achievements |
 | Archaeologist | Complete the ship log | 3.9 % | achievements |
-| Beginner's Luck | Reach the end within one single loop (P738, N876) | hidden | P738, name also (title only) |
-| Hotshot | Fly to the Sun Station by hand (P309, P852, P868) | hidden | name (title only) and N451 |
-| Tubular ("管式流动") | Hidden and hated: "half a day" of flying for each try (N736) (translated). What exactly to do isn't told | hidden | N736, P148 |
-| (name not found) | Eat ten burnt marshmallows (P744) | hidden | P744 |
-| (name not found) | Break through the current of Giant's Deep by pure speed (P950) | hidden | P950 |
+| Beginner's Luck | Reach the end within one single loop (P738, N876) | hidden; base game | P738, name also (title only) |
+| Hotshot | Fly to the Sun Station by hand (P309, P852, P868) | hidden; base game (P148) | name (title only) and N451 |
+| Tubular ("管式流动") | Very likely the add-on's surfing achievement, which P148 calls the hardest one there. That both are the same is a guess: "tubular" is surfers' slang, and riding the flood on the raft would fit. How hard it is, is disputed: N736 failed dozens of times, with one try per loop after a long flight, and finds it worse than Hotshot; P148 had the surfing one after about an hour and finds it far easier than Hotshot | hidden; add-on (guess) | N736, P148 |
+| (name not found) | Eat ten burnt marshmallows (P744) | hidden; base game (got after six hours, P744) | P744 |
+| (name not found) | Break through the current of Giant's Deep by pure speed (P950) | hidden; base game (guess, since the place is there) | P950 |
 
-That is 12 of 31. The base game has 17 (10 of them hidden), the add-on 14, all hidden. Two need stealth in full darkness (P79). Nothing can be missed for good (P651). One player praises that normal progress gives no pop-up at all, only odd ideas do (P831).
+That is 12 of 31. The base game has 17 (10 of them hidden), the add-on 14, all hidden. So of the base game's hidden ones four are known here, two of them with a name; of the add-on's fourteen only Tubular, and that by a guess. Two of the add-on's need stealth in full darkness and make Hotshot look easy (P79). Nothing can be missed for good (P651). One player praises that normal progress gives no pop-up at all, only odd ideas do (P831).
 
 ## 13. Texts and things to read
 
-- Nomai wall spirals, scrolls, tablets, ring computers, recorders (P852). They are chats: a branch is an answer, and names show who speaks. Grown-ups and children write differently (P950). Fewer than 20 book pages in all, says one player (P511); others felt it was hours of reading (N83).
+- Nomai wall spirals, scrolls, tablets, ring computers, recorders (P852). They are chats: a branch is an answer, and names show who speaks. Grown-ups and children write differently (P950). They wrote by knocking on the stone with a staff, not by drawing the spiral (P807). Fewer than 20 book pages in all, says one player (P511); others felt it was hours of reading (N83).
 - Notes by the travellers, among them Feldspar's; paper guides in the ship (P950).
 - Museum signs; at the Eye the same signs again, changed (P88).
 - Pictures: murals in the cities, slide reels in the add-on.
@@ -218,3 +223,20 @@ That is 12 of 31. The base game has 17 (10 of them hidden), the add-on 14, all h
 ## 14. What players added
 
 Mods through a mod manager by players: a time loop of any length, no loop, teleport, frozen fish, immortality, brighter dark, third-person view, co-op, new stories such as "The Outsider", and a VR version with motion controls (N359, N417, N576, N937, N913, P507, P278, P343, P603, P109, P442). The makers support this with an old version for mods (news 2021-09-27) and code changes "for the modding community" (news, patch 14).
+
+## 15. Things to carry
+
+There is no bag. One object fits in the hand (N11; patch 16 closed a gap that let you hold two, news 2025-05-06). The list holds what the saved texts prove; it is surely not complete.
+
+| Object | Where | What for | Source |
+|---|---|---|---|
+| Nomai scroll | Lies somewhere near its wall | Find it, find where to put it, then read the text on the wall. In the place you can only enter after the planet has fallen apart (by the description the Tower of Quantum Knowledge) all this happens in weightlessness and in about five minutes. One player searched long for a last scroll they had missed | N783, N346 |
+| Projection stone | For example at the north pole of Brittle Hollow | Shows text; probably laid on a Nomai viewing platform to see another place (guess) | news 2025-05-06, 2021-09-28 |
+| Word stones | With Solanum, sixth location | Put two together, she answers in writing | P539, P852 |
+| Warp core | High Energy Lab | Pull it out at the right moment and spacetime breaks (section 11) | P539 |
+| Advanced warp core | Centre of the Ash Twin Project | Taking it ends the loop; in the Vessel it takes the place of the broken one | P539, P852, P720 |
+| Lantern (add-on) | On The Stranger; one player found it only after a long search | Take it to the odd fire and fall asleep; in the dream it is light, danger and life at once. That it may be left behind is one of the three great discoveries | N962, P852, P950, picture 037 |
+| Slide reel (add-on) | Scattered over the whole map, says N962 | Carry it to a projector and watch | N962, P449 |
+| Vision staff (add-on) | With the Prisoner | Two people show each other what they remember | P720 |
+
+At the end of the loop every object is back in its old place (rule in file 01, section 1); N783 had to look for the scroll again in each new loop. What was read stays in the log. In the add-on some objects also return to their shelves when you leave certain dark rooms (news 2025-05-06), and until patch 14 something left on "a certain craft" could disappear (news 2023-09-26).

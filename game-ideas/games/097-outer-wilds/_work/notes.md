@@ -339,11 +339,22 @@ The "x of 10 meant it" figures are rough readings of random samples (two samples
 
 ## Problems and blockers
 - No website can be opened from this computer (network refuses all), so no wiki, guide, interview, press review or PCGamingWiki page was read. 11 of 12 searches used; only titles and addresses count, marked "(title only)".
-- Only 62 candidate pictures were collected; 49 kept. Missing: both Twins, map screen, options, model rocket, Sun Station, Vessel, Ash Twin Project (list in images/index.md).
+- Only 62 candidate pictures were collected; 49 kept by the first writer, 52 after the first repair (050 to 052 added: eclipse with all small worlds, Esker's camp with both Twins, observatory and ship from below). Missing: the ground of both Twins, map screen, options, model rocket, Sun Station, Vessel, Ash Twin Project (list in images/index.md).
 - 035 is the only inside view of The Stranger and has colours changed by the player.
-- Hidden achievements: only 5 of 24 could be proven from reviews.
+- Hidden achievements: only 5 of 24 could be proven from reviews; what "Tubular" asks for stands nowhere (P148 speaks of a surfing achievement in the add-on: that both are the same is a guess).
 - The add-on is thinly covered in the saved material (about 147 of 1,997 reviews name it, few describe it).
 - About 25 English place names stand only in a Chinese walkthrough; translated and marked with °.
 - Reviews contradict each other on: turning direction of the special cyclone, music after the core is taken, time at which the tower falls, first release 28 or 29 May 2019.
 - News posts were saved shortened; the end of patch 16 and of three posts from 2018 is cut.
 STATE: files 00-12 written, saved with savepart, checked with gm check and gm quotes, reread, mended (small mends after the last save: 01, 02, 05, 09). Finished 2026-12-28.
+
+## First repair (2026-12-28, after check 097-1)
+Read again whole: P31, P42 (parts), P43, P62, P70 (part), P79, P88, P104, P107, P108, P139, P148, P151, P182, P231, P256 (start), P353, P360, P465, P476, P505, P511, P531, P532, P537, P539, P574, P591, P651, P667, P720, P738, P744, P767, P807, P852, P860, P868, P950, P970, P989, P997; N11, N22, N24, N63, N153, N154, N161, N165, N190, N201, N244, N266, N309, N312, N315, N371, N439, N626, N704, N727, N736, N768, N773, N783, N826, N828, N853, N889, N914, N916, N919, N937, N962, N965, N995 and the crash reports.
+- All 12 gaps were real; mended everywhere they come up. Found besides: N161 was cited as a player content with keys, but gave up at the ship after two hours; on Bramble Island P539 speaks of a frozen jellyfish; N11 proves that there is no bag and only one object in the hand; N727 had map and autopilot fail on the pad.
+- Searched again in the reviews in several languages and still without a find: right stick, boost, map, lock-on and landing camera on the pad; team size; price of the add-on alone; the sound of the signals; the six endings; the Prisoner's words at the last fire; name of the extra product 1286760.
+- Four searches used (achievements, place names, mouse and hidden file, endings): titles only, listed in 12.
+
+### Problems and blockers of the repair
+- No website could be opened, so names marked ° stay translations; only "Orbital Probe Cannon" and "Statue Workshop" were seen in addresses.
+- The names of the small bodies in picture 050 beside the Twins and behind the comet are not certain; the thin bright line in 051 is not explained.
+- P88's two counter numbers stand in one single review.

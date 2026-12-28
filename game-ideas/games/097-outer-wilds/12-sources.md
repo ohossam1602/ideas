@@ -11,7 +11,7 @@ This computer can open no website (its network refuses all of them; tested by th
 | https://steamcommunity.com/achievements/753640 | 2026-12-25 | 31 achievements, 7 open ones with shares | 02 |
 | https://store.steampowered.com/news/app/753640/ | 2026-12-25 | All 11 posts of the makers from 2018 to 2026: patches 1.1.8 to 1.1.10, 14 and 16, old version for mods, Steam Deck, village, Brittle Hollow, effects of Giant's Deep, fan articles. Long posts were saved shortened | all |
 | https://api.steampowered.com/IUserReviewsService/GetAppReviews/v1/ | 2026-12-25 | Totals; 1,000 negative and 1,000 positive reviews from ten equal periods | all |
-| 49 pictures: 5 from the store page, 44 from players on Steam | collected 2026-12-25 | Look, keys, display, menus, texts on the screen. Single addresses in `images/index.md` | 01, 02, 04, 07 |
+| 52 pictures: 5 from the store page, 47 from players on Steam | collected 2026-12-25 | Look, keys, display, menus, texts on the screen. Single addresses in `images/index.md` | 01, 02, 04, 07 |
 
 ## Reviews read
 
@@ -22,6 +22,8 @@ This computer can open no website (its network refuses all of them; tested by th
 | P539 (Chinese) | Walk through every place with way in and dangers |
 | P852, P88 (Chinese) | Whole story with the end, P852 also with the add-on |
 | P231 (Chinese) | Time line of the Nomai |
+| P574, P108, P465, P537 (Chinese, Russian) | The travellers as persons |
+| P151 (Spanish), P505, P532 (Japanese) | Flying: a routine that helps, pad and thrust by degrees |
 | P182 (English) | Chain of clues to the core of Giant's Deep |
 | P950 (Chinese) | Design in detail, small finds, add-on, translation |
 | P531 (Chinese) | How the game was made; retold talks of the makers |
@@ -31,7 +33,7 @@ This computer can open no website (its network refuses all of them; tested by th
 | N965 (Chinese), N82, N831, N962 | Exact criticism of single riddles and of the add-on |
 | P32, P292, P773, P840 | Hidden settings file |
 
-Players can be wrong. Where two differ, both are named: which way the special cyclone turns (P539, P950), what music plays after the core is taken (P42, P88, P360, P852, P299), when the tower falls (N25, N112, N689), when to play the add-on, first release on 28 or 29 May 2019 (P313, P1).
+Players can be wrong. Where two differ, both are named: which way the special cyclone turns (P539, P950), if the game can be finished with mouse and keys (P532 against P43, P446, P807), how hard the achievement Tubular is (N736, P148), what music plays after the core is taken (P42, P88, P360, P852, P299), when the tower falls (N25, N112, N689, N783), when to play the add-on, first release on 28 or 29 May 2019 (P313, P1).
 
 ## Seen only as search result, page not opened (searched 2026-12-28)
 
@@ -43,16 +45,19 @@ Players can be wrong. Where two differ, both are named: which way the special cy
 | Editions | gematsu: Archaeologist Edition for Switch launches December 7 (address 2023/11); engadget and videogameschronicle: PS5 and Xbox Series X/S on September 15th (address 2022); famitsu: Japanese boxed version on 10/24 (address 2024-10); vandal: boxed version for Switch and PS5; store.epicgames.com/p/outerwilds |
 | Music | spin.com 2020-06; gamedeveloper: mesmerizing musical legacy; primagames interview; wshu.org 2019-06-27; filmmusiccentral; en.wikipedia.org/wiki/Andrew_Prahlow |
 | Press reviews | pcgamer.com/outer-wilds-review; PC Gamer Best Adventure 2019; gameinformer.com/review/outer-wilds/wonder-and-frustration-intertwined; gamereactor.eu; tomsguide; dualshockers; gamerevolution; opencritic.com/game/7815/outer-wilds/reviews; Metacritic lists; Edge in pressreader 2019-01-04 and 2021-11-04 |
+| Names and endings (repair, 2026-12-28) | outerwilds.gamepedia.com/Statue_Workshop; outerwilds.fandom.com/wiki/File:Orbital-probe-cannon.png; outerwilds.fandom.com/wiki/Endings; thegamer.com/outer-wilds-all-endings; gamersdecide.com: best ending, all endings reviewed; wiki.biligame.com/outerwilds (page on the ship log). No title names the endings or tells what Tubular asks for |
+| Controls and mouse (repair, 2026-12-28) | outerwildsmods.com/mods/mousefix; outerwildsmods.com/mods/secretsettings; mobiusdigitalgames.com/supportforum.html (Support and Troubleshooting Tips); magicgameworld.com: PC keyboard controls guide; outer-wilds.fandom.com/wiki/Gamepads; familygamingdatabase.com/accessibility/Outer+Wilds |
 | Other | en.wikipedia.org/wiki/Outer_Wilds; technical.city; gamesystemrequirements.com |
 
-A page of PCGamingWiki did not appear in the results.
+A page of PCGamingWiki did not appear in the results, not even when its name was in the search (one try, 2026-12-28).
 
 ## What is missing because of this
 
-- Names of six or seven hidden achievements of the base game and all 14 of the add-on.
+- Names of eight hidden achievements of the base game (for two of these eight the deed is known) and of 13 or all 14 of the add-on (Tubular very likely belongs there).
+- Which endings make up the six that players count, and which of them carries an achievement.
 - Exact inside map, rules and riddles of the add-on; names of its places come mostly from titles.
 - The complete option menu and the full key list for PlayStation and Switch.
 - English names of about 25 places (marked ° in the text).
 - Text of press reviews and interviews, team size, sold copies from the makers.
 - Official times of the loop events.
-- Pictures of Ember and Ash Twin, the map, the model rocket, Sun Station, Vessel and others (list in `images/index.md`).
+- Pictures from the ground of Ember and Ash Twin (from afar they are in 050 to 052), of the map, the model rocket, Sun Station, Vessel and others (list in `images/index.md`).

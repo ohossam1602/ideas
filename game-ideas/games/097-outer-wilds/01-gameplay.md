@@ -24,7 +24,7 @@
 | all the time | A sand pillar runs from Ash Twin to Ember Twin; the towers of Ash Twin come out one by one. About 15 minutes until the sand there is low, says one player (N783) | P539, N783 |
 | all the time | Meteors from Hollow's Lantern knock pieces out of Brittle Hollow; roads and bridges fall into the black hole | news 2018-08-06, P539 |
 | when it is near the sun | The ice of the comet opens and lets you in | P362, P539 |
-| late | The Tower of Quantum Knowledge falls into the black hole. One player waited 15 minutes for it (N112), another 7 (N689); a third says about three minutes before the end (N25) | sources differ |
+| late | The Tower of Quantum Knowledge falls into the black hole. Two players waited 15 minutes for it (N112; N783 without the name), another 7 (N689); a third says about three minutes before the end (N25) | sources differ |
 | from about 18 | The inside of the Ash Twin Project can be reached, says one player (N283); another waited five minutes and then seven more (N103) | reviews |
 | about 20 | Sad music, red giant sun, stars going out all around | N25, P11, P575 |
 | 22 | Supernova | all |
@@ -38,6 +38,9 @@
 - **Oxygen** lasts about five minutes without a refill (N783). It fills up beside trees, in air, and in the ship (P539, P160, N299).
 - **Health** is a body outline that turns red (picture 045). It heals in the ship, and by eating a marshmallow: a golden one heals fully (P353).
 - **Without the suit** you can't jet, and away from home you can't breathe. The suit hangs in the ship and must be put on in every loop. Forgetting it is a famous silly death (N93, N995, P744). Without it you can't run either (N593).
+- **From world to world on foot:** some bodies are so near each other that you can jump from one to the other without the ship (P860).
+- **You can push the sky:** moons and satellites can be moved off their course (P860). Patch 16 mended one case of it: a scout left on a body could pull that body out of its orbit (news 2025-05-06).
+- **One thing in the hand.** There is no bag and no inventory; you can pick up one object and carry it (N11; patch 16 closed a gap that let you hold two in the add-on, news 2025-05-06). Which objects there are: file 02, section 15.
 - **What kills or hurts:** falling, being buried in sand, drowning without a suit, geysers, crashing, ghost matter, no air, the sun, electric jellyfish, cactus thorns, meteors, fish, and an island that lands on you (P624, N234, P950).
 
 ## 3. The ship
@@ -45,9 +48,10 @@
 - One small wooden ship; air and fuel inside are unlimited (N783, P169, P465). It is home, refill station, workshop and notebook.
 - **Flight follows Newton:** you give acceleration, not speed. Whoever pushes forward for five seconds must brake for five seconds (N644, P353).
 - **Lock on** to a planet or thing, then **match velocity**: the ship removes every movement against the target by itself. The lock shows distance and closing speed (P353). Fans call this pair the key to flying; many who gave up never found it.
-- **Autopilot** flies to the locked target and brakes. It doesn't look where it is going: it flies through the sun if the sun stands in between (N2, N20, N25). It also stays on when you step out, so the ship leaves alone (P278). Interrupting it shortly before the goal causes crashes (P353).
+- **Autopilot** flies to the locked target and brakes. It doesn't look where it is going: it flies through the sun if the sun stands in between (N2, N20, N25). It also stays on when you step out, so the ship leaves alone (P278). Interrupting it shortly before the goal causes crashes (P353). Switched on right after take-off, it kills the climbing speed and the ship falls back onto the planet (N995).
 - **Landing camera** looks down between the legs, with a planet globe at the left and an altimeter at the right (P353, P28). Since patch 14 the ship aligns better to the ground in this mode.
-- **Damage by part:** signalscope, gravity floor, reactor, autopilot, headlights, landing camera, electric system, hull, legs (picture 019). Outside damage is repaired in the suit by holding or tapping a button at the place; it costs only time (N192, P950). The front can break off completely and there is a red **eject** button.
+- **A routine that turned one frustrated player into a fan:** take off, lock the target, autopilot, landing camera, and match velocity (A on the Xbox pad). The player had given up after four hours, came back a year later, found this order, and from then on could fly reliably (P151).
+- **Damage by part:** signalscope, gravity floor, reactor, autopilot, headlights, landing camera, electric system, hull, legs (damage screen in pictures 029 and 042, where broken legs are red; the last two parts are drawn without a name). Outside damage is repaired in the suit by holding or tapping a button at the place; it costs only time (N192, P950). The front can break off completely and there is a red **eject** button.
 - Hard landings usually work, so experienced players simply crash and jump out (P950).
 - **The ship doesn't stay by itself.** On bodies with little gravity it can slide off into space; on the Quantum Moon one jump at the wrong moment and ship and moon are both gone (N341). On Brittle Hollow the ground under it may fall (P868).
 - In the next loop the ship is whole again, so nobody needs to take care of it (N42).
@@ -80,7 +84,7 @@ Players must discover these laws. Each of them is told in texts, shown in an exh
    - *Imaging:* a quantum thing stays where it is while someone looks at it, and a photo counts as looking.
    - *Entanglement:* if you stand on (or in) a quantum thing and nobody can see anything, because it is dark, you travel with it.
    - *Sixth location:* the Quantum Moon visits the five planets and one more place. To get there you must be in its shrine at the moon's north pole.
-9. **Ghost matter** kills at a touch and is invisible to the eye; the camera shows it. The big crystals can be stepped on, the mist between them can't (N373). It dissolves or stays harmless in water, says the story (P88, P852).
+9. **Ghost matter** kills at a touch and is invisible to the eye; the camera shows it. The big crystals can be stepped on, the mist between them can't (N373). It doesn't dissolve in water, so what lived under water was safe from it, says the story (P852; P88 with a "perhaps").
 10. **Gravity crystals and floors** let you walk on walls. On Giant's Deep they also hold you to the island when it flies up (P108).
 11. **Nomai machines** obey a ball that you move by looking at it (N965, P321). At the cannon you must wait some seconds after each position until the ring of text appears; who leaves too early gets "more to explore" in the log and doesn't know why (N965).
 12. **Dark Bramble keeps its plan.** The doors lead to the same rooms in every loop, but the game never says so; one player learned it only outside the game (N831).
@@ -100,14 +104,14 @@ Players must discover these laws. Each of them is told in texts, shown in an exh
 2. **Slate**, who built the ship, sits by the fire: roast a marshmallow, then fetch the launch codes from Hornfels in the observatory and say goodbye (P256, news 2018-10-18).
 3. The lift to the ship won't work without the codes (P997). So you walk through the village: about 18 people (N192).
 4. On the way stand small optional lessons, without text boxes (P313): fly Mica's **model rocket**, repair a satellite in the **zero-g cave** with Gossan, play **hide and seek** with the children Tephra and Galena and so learn the signalscope, look at **ghost matter** with the camera, try the scout launcher (news 2018-10-18, P28, N685).
-5. The **museum** under the observatory explains the background in about ten exhibits (N682), among them a living anglerfish (N174) and a new Nomai statue (P182, P256). Talks and things on the way already show the thought cat of quantum physics, stones that change gravity, and the ship's steering (P72).
+5. The **museum** under the observatory explains the background in about ten exhibits (N682), among them a living anglerfish (N174), a photograph of Feldspar planting the first flag on Attlerock (P465) and a new Nomai statue (P182, P256). Talks and things on the way already show the thought cat of quantum physics, stones that change gravity, and the ship's steering (P72).
 6. **Hornfels** gives you the codes.
 7. When you leave, the statue turns its eyes on you, light comes out of them, and pictures of what you did rush by (P256, P88). Nobody explains it.
 8. Lift, suit, take-off. You may go anywhere. Most people crash.
 9. At the latest after 22 minutes you die. Some don't even see why: one player had played for a week before learning that the sun explodes every time (N719).
 10. The same campfire, the same words. Now the game has begun.
 
-Players take from 20 minutes to three hours for the village (P985, P852). Two of the lessons, model rocket and zero-g cave, are harder than most of what follows and are not needed; one player tells newcomers to skip them (P289, P807).
+One player needed more than an hour in the village just to get the launch codes (P852), another spent three hours there (P985). Two of the lessons, model rocket and zero-g cave, are harder than most of what follows and are not needed. One player tells newcomers to skip them (P289); another tells them to learn every tool there well, because afterwards weightlessness feels like level ground (P807).
 
 ## 8. How it teaches
 
@@ -133,7 +137,7 @@ At first there is no button; you quit to the title or fly into the sun (N25, N71
 - Your ship can't come with you into the ring world; the log can only be read in the ship (N439). Air is breathable inside, there is a river, and you travel by raft (N962).
 - Less text: the story is told with slide reels, projectors and painted pictures (P449, picture 040).
 - Light is the main tool: you shine on switches and carry a lantern. Hold one key to focus the beam, another to conceal it (pictures 037, 038).
-- In the dark places people walk who blow out your flame when they catch you; then you are thrown out and must come back (N828, N962). Defenders say that clever ways round these chases exist; a critic answers that whoever plays in the logical order meets the hardest chase before learning them (N828).
+- In the dark places people walk who blow out your flame when they catch you; then you are thrown out and must come back (N828, N962). Water in this dream world is deadly too: you melt as soon as you enter it (N919). Defenders say that clever ways round these chases exist; a critic answers that whoever plays in the logical order meets the hardest chase before learning them (N828).
 - The dam breaks late in the loop and the flood changes the valley (N962).
 - It asks you to reason backwards from results, while the base game follows steps forward (P531). Players call it more linear (P950, N704) and darker (N828, P148).
 - An option weakens the fear (P148, P531). Details in file 02, section 10.
