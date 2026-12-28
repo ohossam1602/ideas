@@ -137,7 +137,10 @@ Searched in the text of all 1,999 reviews, large and small letters alike.
 | When the audit is told | four days before the end (N495), day 30 (P178) | both named |
 | First attack after Sergiu's arrival | the next day (P364), the same day (P250, N905) | both named |
 | Rent at the start | 20, more after a few days (N813); 20 still on day 17 (`007`) | open |
-| The pimp's papers | perfect (P338, N743), a fault in them (P23, P39) | both named |
+| The pimp's papers | perfect (P338, N743, P107), a fault in them (P23, P39) | both named |
 | What the wife of day 5 lacks | entry permit (P8, P23, P39), valid passport (P27), any passport (P557) | all named |
 | Real bullets when the darts are gone | P148; P214 and P569 tell of a second, deadly rifle later on (day 23) | named as one voice |
+| Person names another purpose or length of stay than the paper | must be asked, refusing brings a citation (N352, N532, N475); "you MUST ask or reject them" (P326) | ask first |
+| Matching fingerprints, but two names | not enough without a former name on record (P468, P809); let in and got a citation (N532, N563) | the former name must be there |
+| Length of a working day | about ten real minutes (N142, P28, N782), about five (P707) | ten, five named |
 | Number of tasks | five (P530), seven favours (P813) | five that count |

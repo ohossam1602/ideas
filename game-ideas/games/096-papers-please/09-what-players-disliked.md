@@ -57,7 +57,7 @@
 ### 7. Badly explained, stuck on day 3
 
 - **Why:** The most important gesture, joining a rule with an empty counter to point out that the passport is missing, is told once in small print.
-- **What exactly:** A man stands at the window without papers, no stamp works, the queue is blocked. Many think it is a bug. Also unclear: how to search (N158, N807, N843), how to refuse a bribe (N12), which dates count (N366).
+- **What exactly:** A man stands at the window without papers, no stamp works, the queue is blocked. Many think it is a bug. Also unclear: how to search (N158, N561, N807, N843; the way stands in 01, "Inspect mode"), how to refuse a bribe (N12), which dates count (N366).
 - **How often:** 69 of 999 name poor explanation; half of these had played one hour or less. At least 8 describe the blocked queue: N95, N329, N335, N340, N502, N689, N811, N966 (2014 to 2026, so never really mended).
 - **Quotes:** "Completely and utterly unhelpful tutorial on how to play the game." (N707). "I had to google how to tell a man that he needed a passport" (N95).
 - **For a new game:** Lead the first case by hand. If somebody is stuck for 20 seconds, show the gesture.
@@ -114,7 +114,7 @@
 
 - **Why:** Partly real rule quirks, partly things the player overlooked; the slip doesn't show the place.
 - **How often:** 33 of 999 (2013 to 2026). How many are true faults can't be proved.
-- **What exactly:** Outdated passports refused and still fined (N172, N205), wrong picture but right fingerprints (P473), solved doubt and still a slip (N918). The Jorji case on day 29 can't be done without a slip (N895), and one forced card also spoils a clean run (P873). Whoever is arrested on the days of seizing must lose the passport into the drawer first; if the guards take it along, there is a fine (P275).
+- **What exactly:** Outdated passports refused and still fined (N172, N205), matching fingerprints but two names (N532, N563), people refused because they named another purpose or length of stay than their paper (N352, N475, N532), wrong picture but right fingerprints (P473, N407), solved doubt and still a slip (N918). The Jorji case on day 29 can't be done without a slip (N895), and one forced card also spoils a clean run (P873). Whoever is arrested on the days of seizing must lose the passport into the drawer first; if the guards take it along, there is a fine (P275).
 - **Quotes:** "You pass a imigrant with 100% matching info, than receive a violation." (N179).
 - **For a new game:** Show the exact place of the mistake, with both papers side by side.
 

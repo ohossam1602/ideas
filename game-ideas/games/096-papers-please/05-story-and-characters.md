@@ -14,7 +14,7 @@ The player's character has no name and no face. They live in a village until the
 
 **Days 4 and 5: the first pity.** A mother has not seen her son for six years, and her paper is out of date. Letting her in costs a warning and brings a token (P813). It is the moment when one player first understood what the game is about (N711). The next day a husband with perfect papers asks you to be kind to the wife behind him; her papers are not in order (the entry permit is missing for P23, P39 and P8, who adds that it wasn't needed the day before; the passport has expired for P27; for P557 she has none) and she fears for her life at home (P23, P27).
 
-**Days 6 to 10: the state and its enemy.** A guard proposes to share what he gets for arrested people, then keeps the money because his family needed medicine (P178). A club owner leaves cards to hand to women (P76). A frightened young woman warns you of the man who comes later in the queue and means to sell her. His papers are perfect for P338 and N743; P23 and P39 remember a fault in them. He offers ten credits. You can turn him away at the price of a mistake, and one player says he can be detained in no lawful way (N743).
+**Days 6 to 10: the state and its enemy.** A guard proposes to share what he gets for arrested people, then keeps the money because his family needed medicine (P178). A club owner leaves cards to hand to women (P76). A frightened young woman warns you of the man who comes later in the queue and means to sell her. His papers are perfect for P338, N743 and P107 (who remembers him as her violent boyfriend); P23 and P39 remember a fault in them. He offers ten credits. You can turn him away at the price of a mistake, and one player says he can be detained in no lawful way (N743).
 Then a man in a hood brings a coded sheet: names to let in. He speaks for EZIC, "the Order", which wants to end the rule of the state. On day 10 the supervisor in his red cap comes with a plaque and little praise: your work could be better (`003`, P76).
 
 **Days 11 to 14: too much money.** Bombs and a ban on all Kolechians. The first agent passes. Somebody brings 1,000 credits; burn them and 2,000 follow. Whoever keeps it is reported by the neighbours, and the money is seized (P214, P178, P704). An investigator called Vonel asks what you know. The honest citizen who hands him the coded papers is arrested for having had them: ending 3, "Too Honest" (P813, N898, P901). We think it the game's meanest and best joke on obedience.
@@ -56,7 +56,7 @@ The flight has the loveliest turn (our judgement). Your life was finding forged 
 | Dimitri, the supervisor | Order for others, exceptions for himself | Same rules, spoken by a man who breaks them. Tall red cap, moustache, red coat (`003`) |
 | Vonel | Names | Harsh and frightening (N672): moustache and dark glasses (N787), round ones for P338, black hat (P351, not named there, our reading) |
 | Calensk | Money | Wants to sell the bomb for parts (P99); if he is also the guard of day 8 (guess), he makes arrest a business |
-| The hooded man | Your help, never your opinion | He wears a mask (P214, P557). P953 finds that he talks as if one had always belonged to his group, and one can't object |
+| The hooded man | Your help, never your opinion | He wears a mask (P214, P557), of metal for P368, with an asterisk for an eye (N60). P953 finds that he talks as if one had always belonged to his group, and one can't object; N125 and N269 miss a way to have his people arrested |
 | The father | Revenge | The law says arrest, he says let him in: neither feels right (our reading) |
 | The family | Food and heat | They don't: four round badges. "They are just a difficulty multiplier" (N876) |
 
@@ -64,7 +64,7 @@ The flight has the loveliest turn (our judgement). Your life was finding forged 
 
 | Meeting | Source |
 |---|---|
-| A fan of the national team without an ID card offers his pennant for the way in; hung on the wall it brings a fine | P139, P205 |
+| A fan of the national team without an ID card offers his pennant for the way in; hung on the wall a football banner brings a fine of 20 credits. The team is called "Arstkickers", if P139 remembers rightly (P625 has the same text word for word) | P139, P205 |
 | Two spies want the same file, each says the other is the bad one; you choose which copy to hand over | P107 |
 | A forger's customer pushes over two passports, alike but for the name | P8 |
 | Reporters try to enter with only a press card | P51, P633 |
@@ -75,7 +75,7 @@ The flight has the loveliest turn (our judgement). Your life was finding forged 
 | The supervisor's lady wants to be rid of him herself, and yet has you punished through him if you arrest her | P530 |
 | One of the engineers who should get a card has a fault in a paper; pointed out to him, he can explain it | P967 |
 | A sick woman without the right paper is refused and calls you an executioner | P493 |
-| An athlete is accused of murder; a newspaper matters | N200 (told in half a sentence, course not found) |
+| An athlete is accused of murder | N200 (told in half a sentence, course not found) |
 | A guest praises the family picture to distract you | P117 |
 | A person let in with a wrong weight blows himself up in the yard, and the next paper reports it | P51 |
 
@@ -89,7 +89,7 @@ Obedience, small power, and what a paper is worth against a face. 58 good and 30
 2. **The bad liar.** Drawn passport, "MEN" as a sex, a state nobody knows (`011`).
 3. **Denial.** "A passport is required." "Arstotzka so great, passport not required." (P99)
 4. **The everyday next to horror.** A guard who wants to sell the bomb for parts.
-5. **The wall.** Travellers give their opinion on a child's drawing: "My dog can do better" (P786).
+5. **The wall.** Travellers give their opinion on a child's drawing: "My dog can do better" (P786, day 25). Under arrest the mocker takes it back: "Picture Should Be in Museum!" (P129)
 6. **Player jokes.** "Why doesn't the guy issuing me citations just do my job if he's so fucking smart" (P670). At least 14 reviews make this same joke.
 
 ## Weak spots

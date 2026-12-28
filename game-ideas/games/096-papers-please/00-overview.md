@@ -10,7 +10,7 @@ Numbers like N12 or P34 are saved player reviews (N = thumbs down, P = thumbs up
 | Subtitle used by the maker | "A Dystopian Document Thriller" | named by players, P297, P984; the store text saved here doesn't show it |
 | Developer | Lucas Pope, one person | Steam; "one person" from many players, e.g. P54, P343 |
 | Where the idea came from | The maker's own journeys abroad (P343); "in Asia" says P849; checked at a customs desk, as P468 has heard | players, not checked at a primary source |
-| On the way to Steam | A free early version on his own site (P9, November 2013); chosen by players on Steam Greenlight on 1 May 2013 (P343); names and persons of the travellers mostly thought up by the Steam community (P343) | players |
+| On the way to Steam | A free early version on his own site (P9; the review is dated November 2013, but its text speaks of February 2014); chosen by players on Steam Greenlight on 1 May 2013 (P343); names and persons of the travellers mostly thought up by the Steam community (P343) | players |
 | His earlier work | Naughty Dog, on the Uncharted games, until 2010 | players P154, P423 (not checked at a primary source) |
 | Publisher | 3909 (his own company, P721) | Steam |
 | Release on Steam | 8 August 2013 | Steam |
@@ -26,7 +26,7 @@ Numbers like N12 or P34 are saved player reviews (N = thumbs down, P = thumbs up
 | Camera | One fixed screen in three parts: the yard from above, the booth window, the desk | pictures 002 to 013 |
 | Players | One. Leaderboards for the endless mode | Steam |
 | Age rating | Not found. Steam's own note: "brief pixel-art violence and pixel-art nudity", "mature themes related to crime, smuggling, immigration, and border control". One App Store result is titled "17+" (page not opened) | Steam; 12 |
-| Languages | 15, among them Simplified Chinese (added around autumn 2020, P530, P534), Ukrainian (2022), Korean, Turkish and Czech (2023) | Steam; Steam news |
+| Languages | 15, among them Japanese (12 February 2014, translated by the maker himself, who had lived in Japan for ten years, P9), Simplified Chinese (added around autumn 2020, P530, P534), Ukrainian (2022), Korean, Turkish and Czech (2023) | Steam; Steam news |
 | Size | About 100 MB | Steam requirements |
 | Needs | 64-bit PC, 1.5 GHz Core2Duo, 2 GB memory, OpenGL 1.4, a screen of at least 1280 x 720 | Steam |
 | Length | One run of 31 days: 3 to 7 hours in most accounts (P155 and P781 3 h, P494 4 h, P953 7 h). Everything: 10 to 24 hours (P649 10 h, P707 12 h, P923 24 h) | reviews |
@@ -61,7 +61,7 @@ You are an ordinary citizen of the invented state Arstotzka, and a labour lotter
 
 ### Ten minutes
 
-One working day, about ten real minutes (N142, P28): newspaper, walk to work, bulletin with today's new rule, 8 to 15 people, perhaps an attack that ends the day early, then the money page and the choice between food, heat and medicine (`007-end-of-day-budget.jpg`).
+One working day, about ten real minutes (N142, P28, N782; about five for P707): newspaper, walk to work, bulletin with today's new rule, 8 to 15 people, perhaps an attack that ends the day early, then the money page and the choice between food, heat and medicine (`007-end-of-day-budget.jpg`).
 
 ### The whole game
 

@@ -32,11 +32,11 @@ Collected from N22, N53, P85, P343, P537, P557 and the pictures.
 |---|---|---|
 | A paper is missing | The rule of the day | You must click the rule and the empty counter, then interrogate (P66) |
 | Expired date | The calendar at the bottom left | Players forget this one most (P530) |
-| Face | The passport picture | Hard: the picture is tiny and hair may differ (N12, N523). Fingerprints settle it |
+| Face | The passport picture | Hard: the picture is tiny and hair may differ (N12, N523). Fingerprints tell who it is, but not always the verdict: with confirmed prints P473 had to let in a diplomat with a wrong photo, but not a citizen whose passport photo was wrong and ID card photo right. N407 was punished too for letting in somebody with matching prints and a wrong photo |
 | Sex | The person | Settled by the body search; see "not for ours" below |
 | Height | Scale behind the person | For men hair counts, for women not, says N931 |
 | Weight | Display on the counter | Heavier than the paper says means something is hidden |
-| Name | All papers | Sometimes one letter differs. An alias can be proved by fingerprints |
+| Name | All papers | Sometimes one letter differs. A second name counts only if it stands in the government's record of former names that is checked together with the fingerprints (P468). Matching prints without such a name are not enough: often the prints agree and no former name is there (P809), and letting the person in brings a citation (N532, N563) |
 | Number | All papers | |
 | City of issue | Map in the rulebook | Every state has a few valid cities |
 | District | Map of Arstotzka | For the ID card of citizens; only one or two wrong ones a day, so some skip it (P57) |
@@ -59,7 +59,7 @@ Press the red button: the screen darkens. Click one thing, then another. If they
 - a confession or a bribe;
 - a new button: **Search**, **Fingerprint** or **Detain**.
 
-Without this step there is no detaining and no search, and many beginners never find it (see 09-7).
+Without this step there is no detaining and no search, and many beginners never find it (see 09-7). **A search on order needs no fault.** When the rule of the day says that everyone from one state is to be searched: drag the rulebook onto the desk first (once inspect mode is on, it can't be laid there any more), switch on inspect mode, click the rule in the book, then the person's face; now the Search button comes (N158; N475 describes the same pairing of a rule and the thing it speaks of). **A slip of the tongue must be asked about.** If the person names another purpose or length of stay than the paper, join the two and interrogate: they say sorry, give the right answer, and the matter is settled (N352, P326; played through in the dialogue of P187). Whoever refuses them at once gets a citation (N352, N532, N475). P326 writes "you MUST ask or reject them", so refusing may have worked there (see 12).
 
 ## Tools and when they come
 
@@ -97,7 +97,7 @@ The evening page (`007`) is the engine behind all the hurry. Rent has no tick bo
 | Medicine, 5 credits a head | The sick get worse and die, one after the other | P475, P494, P549, P585; price P151 |
 | All of them dead | The game is over: the state has no use for a man alone and takes the job away | P475, P85, P585 |
 
-Four round badges show how each one is (`007` shows "OK"; the other words are not in a picture). With food one day and heat the next the family lives; usually only the son falls ill (P57), and his medicine is the one cost that stays (P530). How many days without food or heat a person lasts is not found: P549 lost first the others and then the wife after a few poor days, N147 had cut everything from the start and was out on day 4.
+Four round badges show how each one is (`007` shows "OK"; the other words are not in a picture). With food one day and heat the next the family lives; usually only the son falls ill (P57), and his medicine is the one cost that stays (P530). How many days without food or heat a person lasts is not told exactly: N53 lost the family in three days, N352 three of the four by day 3 or 4, P549 lost first the others and then the wife after a few poor days, N147 had cut everything from the start and was out on day 4.
 
 ## An attack, step by step
 
@@ -135,13 +135,13 @@ Two kinds of people stand in the queue, and that explains why reviews contradict
 - **Scripted people** come on fixed days with fixed words (P60, P494): the guard's love, the supervisor's friend, the old smuggler, the murderer and the father.
 - **Random people** get their face, name and faults from chance (P343, P649). N759 never met one with two faults at once and so stopped searching after the first. After a new rule comes in, faults against it are frequent for a day or two and old faults fade; after day 20 wrong cities are almost gone (N157, N200).
 
-They speak in short lines, sometimes correct themselves, insult you, beg, thank you. They notice the booth: with the ministry's plaque on the wall the sick man no longer dares to offer a bribe (P530), a family picture is talked about by one passer-by (P117), and a child's drawing gets "My dog can do better" (P786). The man who insults the drawing says sorry if he is let in and rages if he is not (P530); P117 never found a fault in his papers. The next morning's newspaper reacts to what one did (P117, P343): P51 and P261 read about people they had let in.
+They speak in short lines, sometimes correct themselves, insult you, beg, thank you. They notice the booth: with the ministry's plaque on the wall the sick man no longer dares to offer a bribe (P530), a family picture is talked about by one passer-by (P117), and a child's drawing gets "My dog can do better" (P786). The traveller who insults the drawing (a woman for P129) says sorry when let in and rages when refused (P530); P117 never found a fault in those papers. The next morning's newspaper reacts to what one did (P117, P343): P51 and P261 read about people they had let in.
 
 Guards shoot by themselves but badly (P51, N909). Since attacks are scripted, refusing everybody does not prevent them (N116, N200). An attack closes the booth and cuts the day's income (N860, P85).
 
 ## Timing and difficulty
 
-- A shift runs from 6 to 18 o'clock (P585) in about ten real minutes (N142, P28).
+- A shift runs from 6 to 18 o'clock (P585) in about ten real minutes (N142, P28, N782; P707 says about five).
 - The clock doesn't stop while people talk, which punishes reading the story (N116, N160).
 - Usual numbers per day: 5 to 6 for the careful beginner (N731), 8 to 12 for most (P468), 13 to 15 for the trained (P530), 18 to 20 as a boast (P208, P771).
 - **Easy mode** in the options gives 20 credits more a day (N272, P151, P210, P468; P813 says 25). It changes nothing else (N963), and all achievements stay possible (P781).
@@ -166,7 +166,7 @@ Guards shoot by themselves but badly (P51, N909). Since attacks are scripted, re
 - One rule a day, told by the bulletin, then met at once in the queue (P143, P696: "cleverly allows the player to understand how to read/check each document before allowing the player to fail").
 - The rulebook always holds the truth, so nothing must be learnt by heart, only looked up slowly.
 - The citation names the kind of fault, so errors teach. It doesn't show *where* the fault was, and one player asks for a list of errors (P873).
-- What is not taught: that a missing paper is a pair to be joined, that Search appears only after a proven doubt, how a bribe is refused (N12 asks; no review explains it).
+- What is not taught: that a missing paper is a pair to be joined, how a search is started (see "Inspect mode"), that a person who misspeaks must be asked and not refused, how a bribe is refused (N12 asks; no review explains it).
 
 ## Where tension and laughter come from
 

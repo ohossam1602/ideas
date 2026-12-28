@@ -32,7 +32,7 @@ Main sources: P178 (a diary day by day), P214 and P722 (endings with days), P530
 | 22 | 14 Dec | | Class 5 flat offered (as above, P813) |
 | 23 | 15 Dec | Sniper rifle (P214) | The man in red; the watch is fetched; at the earliest now Elisa arrives, and three attackers after her (counted from P364, see below) |
 | 24 | 16 Dec | Vaccination paper in use (P178) | |
-| 25 | 17 Dec | | The supervisor's lady comes (P214); the love letter (P813); an attack in the yard (`013`, dated 17 December) |
+| 25 | 17 Dec | | The supervisor's lady comes (P214); the love letter (P813); an attack in the yard (`013`, dated 17 December); a traveller mocks the son's drawing if it hangs on the wall (P786) |
 | 26 | 18 Dec | Five papers and sheets at once (`010`) | Arrest if she was turned away or detained |
 | 27 | 19 Dec | | The Kolechian diplomat (P530) |
 | 28 | 20 Dec | | The smuggler shows the way out (P178) |
@@ -52,7 +52,7 @@ Not dated in any source: the meeting of Sergiu and Elisa (P364: met on 17, attac
 | Endless: Perfection | "Game over at first penalty. Earn dwindling points." | `012` |
 | Endless: Endurance | "Play until balance goes negative. Avoid penalties." | `012` |
 
-Each endless mode has four sets of papers of rising number, so twelve boards with online ranking. Under the sets stand numbers (14, 20, 17 and 6 in `012`); what they mean is not found (perhaps the best result so far; guess). Endless opens with a code given by ending 20 (P138, P214); players pass the code around, and it is the same for all (P563, P600). Travellers there are pure chance, without stories (P557, P649). The first page of the ranking was full of cheaters in one report (P435).
+Each endless mode has four sets of papers of rising number (P206: the harder the set, the further it lies from the first working day of the story), so twelve boards with online ranking. Under the sets stand numbers (14, 20, 17 and 6 in `012`); what they mean is not found (perhaps the best result so far; guess). Endless opens with a code given by ending 20 (P138, P214); players pass the code around, and it is the same for all (P563, P600). Travellers there are pure chance, without stories (P557, P649). The first page of the ranking was full of cheaters in one report (P435).
 
 ## Papers
 
@@ -60,7 +60,7 @@ Each endless mode has four sets of papers of rising number, so twelve boards wit
 |---|---|---|---|
 | Passport | Everybody | Picture, sex, birth, city of issue, expiry, number | Seven kinds, own colour, crest and layout each (P343); table below |
 | Entry ticket | Foreigners, first days | Date | Not in a picture; soon replaced (P85) |
-| Entry permit | Foreigners | Name, number, purpose, length, enter-by date, seal | Green, wavy edge (`005`) |
+| Entry permit | Foreigners | Name, number, purpose (visit `010`, work `005`, transit P187, P225), length, enter-by date, seal | Green, wavy edge (`005`) |
 | Work pass | Workers | Name, field, end date, seal of the Ministry of Labor | Pink, violet hammer seal (`005`) |
 | Diplomatic authorization | Diplomats | Name, number, list of states, seal; "This document has no expiry" stands on it | Pale blue, orange star seal, "Council of Nations - Seven Member Forum" up the side (`015`) |
 | ID card | Citizens | Name, district, birth, height, weight, picture | Violet in the menu picture (`012`) |
@@ -156,7 +156,7 @@ Written lists agree with each other (P214, P722).
 | 8 | Shoot a guard, dart | from 16 |
 | 9 | Shoot the man in red, sniper rifle | 23 |
 | 10 | Shoot the man in red, dart | 23 |
-| 11 | Wrong things on the wall at the second and third visit. Way out: hang things up or take them down while the supervisor is still walking up (P214, P722) | 30 |
+| 11 | Wrong things on the wall at the second and third visit. Way out: hang things up or take them down while the supervisor is still walking up (P214, P722). Before that, P205 paid a fine of 20 credits for a football banner | 30 |
 | 12 | Detain the supervisor's lover (P507: refusing was enough) | 26 |
 | 13 | Fewer than four tasks; wall blown up; only one attacker stopped | 31 |
 | 14 | Four tasks or more, but the attackers are stopped and the wall stands | 31 |

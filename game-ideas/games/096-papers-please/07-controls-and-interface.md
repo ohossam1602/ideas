@@ -26,7 +26,7 @@ Loudspeaker, drag passport, drag other papers, open stamp bar, move passport und
 
 - **Good:** one colour per paper, date and weight always in the same corner, the thing to be compared lit up (`006`), the counter of people, one page for money (`007`).
 - **Bad:** the desk is too narrow for the late game (N905, N255, N782, P837); the yard takes the upper third though it is rarely needed (N523, P326); the rulebook must be leafed through while the clock runs (P783).
-- **Hidden:** search and fingerprints have no button until a doubt is proven (N158, N843).
+- **Hidden:** search and fingerprints have no button of their own. A search is started in inspect mode by joining the rule in the book with the person's face (N158; N561, N807 and N843 didn't find it), fingerprints after a doubt about face or name (P468; N744 complains that this is not explained).
 
 97 of 999 unhappy reviews complain about handling or screen, and 33 more about citations they think were wrong.
 
