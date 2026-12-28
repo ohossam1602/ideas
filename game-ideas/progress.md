@@ -1,6 +1,6 @@
 # Progress
 
-**Now:** 18 waiting, 1 researching, 9 checking, 15 repairing, 25 done, 0 stuck (2026-12-28 22:37)
+**Now:** 17 waiting, 2 researching, 9 checking, 15 repairing, 25 done, 0 stuck (2026-12-28 22:41)
 
 **Taken off the list by the owner on 26 December 2026:** 47 games, listed at the top of `games.md`; 58 stay. State `removed` (the line above doesn't count it): nobody works on them. Their folders stay.
 
@@ -114,7 +114,7 @@
 | 102 | Ori and the Blind Forest | games/102-ori-and-the-blind-forest | done | duet-102-c3 | 2026-12-27 | Steam 261570; began: writing; written 27.12.: 1,997 reviews read, 68 pictures (web pages not reachable); next: check round 1; began: check 1; check 1: 8 gaps; check 1: 8 gaps, all mended; next: check round 2; check 2: 5 gaps (second repair); check 2: 5 gaps, all mended; next: check round 3; check 3: PASS, 6 small corrections put in; 68 pictures, no web pages, open points in _work/notes.md; done |
 | 103 | Firewatch | games/103-firewatch | done | duet-103-w | 2026-12-27 | Steam 383870; began: writing; written 27.12.: 1,996 reviews read, 7 pictures (web pages not reachable); next: check round 1; check 1: 15 gaps; check 1: 15 gaps, all mended; next: check round 2; check 2: 7 gaps (second repair); check 2: 7 gaps, all mended; next: check round 3; check 3: PASS, 5 small corrections put in; 7 pictures and no web pages, open points in _work/notes.md; done |
 | 104 | Sackboy: A Big Adventure | games/104-sackboy-a-big-adventure | removed |  | 2026-12-25 | Steam 1599660; taken off the list by the owner 2026-12-26 |
-| 105 | Stray | games/105-stray | waiting |  | 2026-12-25 | Steam 1332010 |
+| 105 | Stray | games/105-stray | researching |  | 2026-12-28 | Steam 1332010; claimed 26.12., began: writing |
 
 ## Questions for the owner
 
