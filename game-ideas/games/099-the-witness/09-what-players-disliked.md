@@ -42,7 +42,7 @@
 - **For ours:** the end must give: a party, a finished world, free play afterwards. Save by itself before every point of no return, and say so.
 
 ### 6. Slow machines and long ways
-- **What:** platforms, lifts, bridges, windmill, boat slower than walking; no quick travel; run key must be held (N622, N591, N740, N516, P650). Times told: 7 seconds before a light beam starts and 12 for one short platform (N891), 30 for another (N547), 30 for a lift that goes down after each mistake (N193), 40 to 60 for some ways to open (N516), a minute and a half for a platform over a narrow water (N575). Unseen walls at every edge and no jump make ways longer still (N513, N828, N219).
+- **What:** platforms, lifts, bridges, windmill, boat slower than walking; no quick travel; run key must be held (N622, N591, N740, N516, P650). Times told: 7 seconds before a light beam starts and 12 for one short platform (N891), 30 for another (N547), 30 for a lift that goes down after each mistake (N193), 40 to 60 for some ways to open (N516), a minute and a half for a platform over a narrow water (N575). In the "underground pyramid" (the desert ruin) the lift to the surface runs only when the last panel is solved, so whoever is stuck there has to walk back (N504). Unseen walls at every edge and no jump make ways longer still (N513, N828, N219).
 - **How often:** 18 of 100. Over all reviews 29 bad and 3 good ones hold one sentence of the shop page against the game, that it "treats your time as precious" (numbers in 12, part 3).
 - **Why:** each wrong try costs the whole trip again (N222). There is a reason for the slowness: many landscape lines join only while a machine moves (P335, N126, P489). But it stays slow for those who know nothing of these lines, and after they are found (N126).
 - **Quote:** "It lacks fast travel and every mechanical thing you interact with is controlled with a puzzle and moves at snail speed." (N591)
@@ -86,7 +86,7 @@
 ### 12. Danger for light-sensitive people, without a warning
 - **What:** a must-solve panel near the end flashes in several colours; one player who liked the game had to stop there for good (P529), another could not finish (N958).
 - **How often:** 6 of the 9 in point 10 name the flashing (N84, N165, N390, N766, N974, N996). Over all, 54 bad and 35 good of 2,000 contain words for flashing or seizures.
-- **Why:** late panels are made harder by covering them with light (N940, P529); nothing warns of it, and it cannot be switched off (N958, N563).
+- **Why:** late panels are made harder by covering them with light (N940, P529); the game itself does not warn of it (N958 found the warning hidden in the FAQ), and it cannot be switched off (N958, N563).
 - **Quote:** "I am saying I do not recommend it because there is no Epilepsy warning in the beginning of the game" (N958)
 - **For ours:** no flashing at all.
 
@@ -105,7 +105,7 @@
 - **For ours:** races only by choice, with a gentle clock.
 
 ### 15. Lost without a map
-- **What:** no map, no names, no list of open tasks or heard recordings, no sign of how many are left (N10, N349, N476, N884, N264, P357). N519 and N742 each looked half an hour for the first panel of an area. After a longer pause players no longer know the rules or where they stood, and nothing reminds them (N256, N816, N898, P285, P417).
+- **What:** no map, no names, no list of open tasks or heard recordings, no sign of how many are left (N10, N349, N476, N884, N264, P357). N519 and N742 each looked half an hour for the first panel of an area. After a longer pause players no longer know the rules or where they stood, and nothing reminds them (N256, N816, N898, P285, P417). One pillar shows five or six lines that lie in the last part of the game, without saying so; N832 searched the whole island for them.
 - **How often:** 4 of 100 (N701, N811, N961, N991); words for map and getting lost stand in 89 bad and 80 good reviews of the 2,000, not all as a complaint.
 - **Why:** areas and open tasks have to be kept in the head for days (N10, N476).
 - **Quote:** "There should be a map accessible to the player." (N884)
@@ -146,13 +146,14 @@
 | Crashes with AMD cards, a save lost (N23) | February 2016 | Mended (Steam news 2016-02-04) |
 | Saves vanished after an update | February 2016 | Taken back and mended (Steam news 2016-02-15 to 17) |
 | Stutter, crackling sound | early 2016 | Worked on (Steam news 2016-04-02) |
-| Stuck on a platform or at a turning bridge in the marsh | 2023 to 2026 (N643, N757, N932, N966); N643 had to begin the whole game again, as it had been saved after the bridge moved | Steam news 2017-12-21 mended one such place; later reviews still tell of others |
+| Stuck on a platform or at a turning bridge in the marsh | 2016 (N66, area not named, who began a new game) and 2023 to 2026 (N643, N757, N932, N966); N643 had to begin the whole game again, as it had been saved after the bridge moved | Steam news 2017-12-21 mended one such place; later reviews still tell of others |
 | Last save deleted (N490) or all of them gone (N970) after the first ending | 2021, 2026 | not known; others found one (point 5) |
 | A panel in the last area could not be solved for one player | 2024 (N727) | not known |
 | Wrong sound played | 2021 (N473), 2022 (N591) | not known |
 | A landscape line that never closes, though the place is right | 2025 (N902) | not known |
 | Low frame rate in some directions, short freezes | 2017 to 2026 (N96, N198, N693, N859, N953, N992) | still told |
 | Does not start while the computer is offline | February 2016 (N29) | not known; others played offline (P246, N215) |
+| Now and then does not start, reason unknown | January 2020 (P345) | not known |
 | One panel in the bamboo jungle "utterly broken" | 2017 (N163) | not known |
 | Achievement not given | 2016 (P76) | not known |
 | Key layout for French keyboards | 2016 (P36, N55) | Keys can be changed since 2017-12-21; N183 (2018) says that this setting does not work |

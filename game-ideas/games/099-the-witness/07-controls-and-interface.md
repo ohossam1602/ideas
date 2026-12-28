@@ -12,7 +12,7 @@ N and P with a number are saved Steam reviews. Menus are not in the saved pictur
 | Start drawing mode | Left mouse button (N109) | Button | P385, P546 |
 | Draw | Hold on to the start circle by a click, pull with the mouse, click at the end | Stick | P403, P388 |
 | Leave | Other mouse button (P546: two buttons are all) | Button | P546 |
-| Click to walk | Since 2017-12-21, as on touch screens | no | Steam news |
+| Click to walk | Since 2017-12-21 a second scheme that "Mimics the touch controls from the iOS version": left click walks, double click runs, left drag looks round, right click goes in and out of drawing mode, middle button or Alt held steps sideways. Under Pause Menu, Controls, Mouse Control | no | Steam news 2017-12-21 |
 
 - No jump, no crouch, no hand that takes things (P36).
 - You must keep Shift pressed; no switch for steady running (P546, P255).
@@ -67,14 +67,14 @@ Sickness from moving is the most common bodily complaint: 13 of 100 bad reviews 
 | Wider view, 95 to 110 | P97, P293, P555, N789 |
 | A mark in the middle | N133, P445, N789 |
 | Slower mouse; full screen | P32, P779 |
-| V-sync: on (P97) or off (N789, P32) | as named |
+| V-sync: on (P97) or off (N789, P32). Off by default on NVIDIA and AMD cards since 2016-04-02, against tiny stutters | as named; Steam news 2016-04-02 |
 | Smoothing of the view changed until turning no longer makes dizzy | P976 |
 | Breaks; look at a far tree | P32 |
 | For some nothing helps | N599, N182, N139 |
 
 P871 did better with a narrower view of 80, and writes that it had stood at its widest at first, against N388 (80) and N182 (84). The start value may have been changed between 2018 and 2025 (guess). People differ, and the slider is what counts.
 
-**Light:** flickering and flashing panels near the end, no warning at the start (N958, N844, N441, P388).
+**Light:** flickering and flashing panels near the end, no warning at the start, by N958 only one hidden in the FAQ (N958, N844, N441, P388).
 
 ## 7. Who is shut out
 
@@ -97,7 +97,7 @@ P871 did better with a narrower view of 80, and writes that it had stood at its 
 | Steam Deck | Works (P856); held at 45 pictures a second for one player (N924) |
 | Linux | Runs well through Proton (P555); not from an exFAT disk (P926) |
 | VR glasses | A hidden test mode lets you walk, but the drawing point is not seen (P248, P223); mirrors in the water are wrong for two eyes (P602) |
-| Phone and tablet of Apple | Sold for about 10 dollars (P255, N712); no saved review tells how it handles there |
+| Phone and tablet of Apple | Sold for about 10 dollars (P255, N712). Its touch controls can be read from the mouse scheme that copies them (part 1): tap to walk, double tap to run, drag to look round, and a switch into and out of drawing mode (Steam news 2017-12-21; which touch makes the switch is not told). P606 played it on a tablet first, but no saved review says how it feels there |
 | Consoles | PS4 (N739, P174), Xbox (P385, P816) |
 
 ## 9. For ours

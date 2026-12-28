@@ -64,7 +64,7 @@ No map could be opened. This plan joins what players tell with picture `006`, wh
 | Autumn wood (shady trees) | Red and gold maples | Shadows of branches | yes | `001`, `015` |
 | Temple / monastery | Eastern temple with openwork windows to look through | Things in the way draw the line; one twig lies on the floor | yes | `007` perhaps |
 | Marsh | Pale willows, red huts, walkways, floating and turning platforms, a room below ground | Block shapes | yes | `002`, `049` |
-| Tree houses | Huts high in big trees; bridges unfold as you solve; one door closes again after a time (P149); first reached by boat | Eight-pointed stars | yes | `036` |
+| Tree houses | Huts high in big trees; bridges unfold as you solve; a timed door, which P149 names right after them; first reached by boat | Eight-pointed stars | yes | `036` |
 | Castle with gardens | Four hedge mazes in front, stone scenes and pressure floors behind | Walk the line | yes | `045` |
 | Bamboo jungle | Loudspeakers with bird song | High and low notes | yes | none sure |
 | Greenhouse bunker | Concrete rooms with plant tables, coloured glass, a lift with coloured light | Coloured light | yes | `032`, `046` |
@@ -106,9 +106,11 @@ Dots, coloured squares, block shapes (solid, hollow, tilted), eight-pointed star
 | Moving things | Boat, lift, platforms in the marsh, sails of the windmill; parts of the line join only during the ride, which is why these things move slowly (P335, N126) | P907, N591, N691 |
 | Your own shadow | One puzzle needs it; which one is not told | P158 |
 | Films | Lines across the picture in the cinema, one of 57 minutes. The film with the candle holds one at its very end: the picture draws back, and a broken wall and the damage of the screen join (P66). Some films can be wound forward to their line, the long one not (P324) | P907, P173, P166 |
-| Building parts | A curtain-like metal wall lowered in the temple forms a cup | P964 |
+| Building parts | A curtain-like metal wall lowered in the temple forms a cup; the hedge mazes of the castle can be solved as landscape lines too | P964, N278 |
 
 A list of all 135 was not found in the saved material.
+
+**A trap in the pillars:** five or six lines of one pillar lie in the last part of the game, but their outlines stand in the middle of the pillar's pictures, not at the end. N832 searched the whole island for them in vain and calls it a major design flaw.
 
 ## 5. Films in the cinema
 
@@ -179,8 +181,8 @@ P523 also names a Zen text in the bamboo jungle (perhaps number 19). Number 23 m
 | Angel with the claws of a bird | not told | P964 |
 | Girl in the maple leaves | Autumn wood | P964 |
 | A face of God that looks down | Roof, told with the quarry | P964 |
-| Mermaid | Rock by the glass works | P45, P151 |
-| Man, flute player, flute player with wings | One statue and its shadow | P151, `017`, `027` |
+| Mermaid | Rock by the glass works. Her long hair is seen from the boat, flowing to the entrance of the little island (P45). P444, who writes only of a statue on the shore, says that the ore in the cliff wall makes the hair, seen from one angle | P45, P151, P444 |
+| Man, flute player, flute player with the wings of an angel | Temple / monastery: three pictures of one man (P151), made by a statue and its shadow (own reading of the pictures) | P151, `017`, `027` |
 | Two carps, which P444 reads as yin and yang | Mirror image of roots (P798) or rocks (P444); symmetry island by P964 | P798, P444, P964 |
 | Old woman in a black trunk | Tree houses | P45 |
 | Face in a dry tree; bush made of butterflies | Dunes; autumn wood | P824 |

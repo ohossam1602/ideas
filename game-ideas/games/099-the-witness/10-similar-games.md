@@ -19,7 +19,7 @@
 
 ### 1. The Talos Principle
 - **Does better:** a story that pulls you on, thoughts that belong to it, a real close (N432, N614, N498, N235); tasks done with the hands: beams and boxes (P957, P455).
-- **Does worse:** its puzzles use known parts such as beams and boxes, and are cut off from the place (P455, P957); no island that is itself a puzzle.
+- **Does worse:** its puzzles use known parts such as beams and boxes, and are cut off from the story, says P957; no island that is itself a puzzle.
 - **Worth learning:** give each hard task a small piece of story as pay.
 
 ### 2. Braid
@@ -29,7 +29,7 @@
 
 ### 3. Myst and Riven
 - **Does better:** things to touch, turn and combine; riddles grown out of place and story (P957, N74, P652).
-- **Does worse:** riddles are obscure, and each works in its own way, so nothing is learned for the next (P140, P957).
+- **Does worse:** riddles are obscure (P957), with little or no instruction (P140).
 - **Worth learning:** machines in the world in place of screens on poles.
 
 ### 4. Portal
@@ -38,33 +38,33 @@
 - **Worth learning:** show what a thing does the first time it is touched.
 
 ### 5. Sudoku and puzzle books
-- **Does better:** cheap, rules known, no sickness, played anywhere (N413, N187).
+- **Does better:** cheaper and less self-important (N413); at hand on the phone (N187).
 - **Does worse:** no place, no discovery, always the same rule (N68, N76 use them as a word for dull repetition).
 - **Worth learning:** a daily small task that can be done in five minutes.
 
 ### 6. The Looker
 - **What it is:** a free game that pokes fun at The Witness (N644, N766).
-- **Does better:** short, funny, relaxed, no sickness (N588, N644, N766).
+- **Does better:** short (N680, P905), funny, relaxed, no sickness (N588, N644, N766).
 - **Does worse:** needs the big one to be fully understood (N691, N838); small.
 - **Worth learning:** humour; a line-drawing game may laugh about itself.
 
 ### 7. Outer Wilds
-- **Does better:** knowledge is the key here too, but each find tells a bit of a story and leads on; likeable people; flying (N978, N503, P862).
+- **Does better:** knowledge is the key here too (P862), but exploring and putting pieces together feels rewarded (N978); likeable people, flying (N503).
 - **Does worse:** not told in the saved reviews.
 - **Worth learning:** a log which keeps what you know, and a question that each find answers (the log is not from the reviews but our own idea).
 
 ### 8. Antichamber
-- **Does better:** room by room teaching of each new thing (P184); surprises with space (N956).
+- **Does better:** room by room teaching of each new thing (P184); extremely creative puzzles that did not feel repetitive (N956).
 - **Does worse:** it too just closes at the end (N79).
 - **Worth learning:** a surprise in every room.
 
 ### 9. The Room
-- **Does better:** things feel good to the finger; a small frame of story is enough (N351, N74, N723).
+- **Does better:** you handle interesting things in the scene itself (N74); a brief setting is enough to hold interest (N351); it kept N723 entertained for hours.
 - **Does worse:** no open place to stroll in (N256 praises that in The Witness).
 - **Worth learning:** drawers, wheels and locks that feel real, above all on a phone.
 
 ### 10. Fez
-- **Does better:** many layers of secrets (P117, N233, N242).
+- **Does better:** layers of play that are found as you go on (P117); a mysterious world with many riddles round one idea (N233).
 - **Does worse:** not told.
 - **Worth learning:** a first layer that all can finish, deeper ones for those who want.
 
@@ -74,7 +74,7 @@
 - **Worth learning:** keep rooms short.
 
 ### 12. Quern
-- **Does better:** items to use, world to act on (P652, N217).
+- **Does better:** items to use, a world to act on (P652); N217 recommends it to puzzle players.
 - **Does worse:** not told.
 - **Worth learning:** let players carry and use a few things.
 

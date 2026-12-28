@@ -44,11 +44,11 @@ Of 100 bad reviews picked by chance, 10 complain of sound or colour. Players who
 
 | Where | What | Source |
 |---|---|---|
-| Challenge, first part | A calm piece, name not told in the saved reviews | P491, P852 |
+| Challenge, first part | A first piece; its name and character are not told in the saved reviews | P491, P852 |
 | Challenge, second part | "In the Hall of the Mountain King" by Grieg, faster and faster; it is the clock | P491, N922, N651 |
 | Film 4 | Bach, The Art of Fugue | P173 |
 
-The idea is good: the player hears how much time is left. Many get to hate it after dozens of tries (P764, P605).
+The idea is good: the player hears how much time is left. After many tries it follows players around: P764 jokes of a trauma from it, P605 hears the mountain king in dreams, and N922, after more than an hour, calls it ever faster and unnerving.
 
 ## 7. What the silence does
 

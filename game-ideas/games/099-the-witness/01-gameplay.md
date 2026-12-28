@@ -24,7 +24,7 @@ You wake on an island with nobody on it and walk about in first person. Everywhe
 - **First ending.** At least 7 of the 11 beams open the mountain (N622, N925, P409). One player says 7 of 12 (P696); the others agree on 11.
 - **Second depth.** All 11 beams open one more panel on the summit, and after that a cave under the mountain (P824, P376, P409).
 - **Losing.** You cannot die and nothing hunts you (P546: no weapons, no enemies). A wrong line costs time only. In some rows the panel goes dark and you must first redraw the one before it (N498, N502, N511).
-- **Panels against a clock stand at two places only** (P235; a door in the tree houses also closes again, P149): at two doors near the end of the mountain, which everybody has to pass, and in the timed challenge in the cave. Both are in part 8.
+- **Panels against a clock stand at two places only** (P235; P149 also names a timed door, right after the tree houses): at two doors near the end of the mountain, which everybody has to pass, and in the timed challenge in the cave. Both are in part 8.
 - **Everything goes at the end.** The first ending puts all panels back and closes the program. An older save usually stays (P95, N579, N587, P198), but it may lie far back (P294, N614), the last one may have been deleted (N490), and one player tells that all was gone (N970). See 05 and 09.
 
 ## 4. All rules of the panels
@@ -69,10 +69,10 @@ Some facts that go beyond the table:
 
 | Where | What stops you | What solves it | Judgement | Source |
 |---|---|---|---|---|
-| A house near the start | A panel on the back door without any sign | The plan of the house itself is the answer | Good: you stand in the solution | N26 |
+| A house, found after about an hour | A panel on the back door | The plan of the house itself is the answer | Good: you stand in the solution | N26 |
 | First small house outside the castle | A hard panel right on its door | Leave; the lessons stand a little further on | Good, once you know that leaving is allowed | N346, P149 |
-| Tree houses | A door that closes again after a time | Run, or come back when the way is shorter | Fair | P149 |
-| Marsh | A platform carries you to a place without a way out | Solve the panel on the platform in another way | Good | P3 |
+| Tree houses (P149 names it right after them) | A timed door; P149 could not run through in time | Not told. Coming back once the way is shorter is our guess | Not judged | P149 |
+| Not named; perhaps the marsh (guess) | A platform carries you to a place that seems to have no way out | Solve the panel on the platform in another way | Good | P3 |
 | Marsh, last panel | It looks like a trap that shuts you in | Go in all the same: only there stands a hidden second copy of the panel | Half good: "WOULD have been great", says N591 | N591 |
 | Marsh, a bridge | Solve it before the panel in front of it and you cannot get back; the game saves in that state | One player had to begin again from the start | Bad, a fault | N643 |
 | One panel | Nothing on the front helps | It has a sliding switch on its back; another switch is hidden behind a pillar | Bad: hardly any other panel has one | N591, N980 |
@@ -141,9 +141,9 @@ It waits deep in the cave and brings the hidden achievement (P852). The way in: 
 - Pause stops the attempt (P852, N922). A mistake sends you back one panel (N922); N832 says to the very start.
 - Players give the time as 5 (P605, N832), about 6 (P812), 6:40 (P764), 6.5 (N587), 7 (P703) or 8 minutes (N438). The exact figure was **not found**.
 - The second piece is "In the Hall of the Mountain King" (P491, N922).
-- It can be done with time to spare: P852 was finished just as the first of the two pieces ended, with luck; P680 needed less than 3 minutes, with easy panels.
+- It can be done with time to spare: P852 was finished just as the first of the two pieces ended, with luck. (P680 also tells of panels against the clock done in less than 3 minutes, with easy ones by chance, but most likely means the two doors above: the review tells it with the panels inside the mountain, before the first ending.)
 - Tries needed: one (N591), about 10 (P779), 12 (P740), more than ten (P907), nearly 20 (N346), four hours (N182), or given up after an hour and a half (N922).
-- Tricks: begin again at once if the maze or a pillar comes out bad, and learn the runs by heart (P907, P779); practise triangle panels first (P907). On the PS4 there was a way round it, until a patch closed it (N825).
+- Tricks: begin again at once if the maze or a pillar comes out bad, and learn the runs by heart (P907, P779); practise triangle panels first (P907). On the PS4 there was a way round it, until a patch closed it (N825). Two players of the Steam version speak of using a bug as well: P376 (2020) points to a video of it, and N846 (2025) thinks the challenge hardly possible without a cheat or a bug.
 - Players made a mod with a harder challenge (P871) and a "randomizer mod" with an expert step (P525), which by its name shuffles the panels.
 - Prize: the code of the fourth film (P403, P173).
 

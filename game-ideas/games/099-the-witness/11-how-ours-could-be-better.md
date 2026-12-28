@@ -74,7 +74,7 @@ A wrong try stays as a pale line, nothing is switched off, nothing must be redra
 The game checks rules, not one stored line. Where the scenery gives the answer, it says so with a clear sign. Answers 09-19.
 
 ### 15. A map and notebook that fill themselves
-Seen places, open tasks, learned rules in pictures; texts once found can be heard again there; photos can be pinned to it. After a pause it shows in three pictures what you knew and where you stood. Answers 09-15, 09-4.
+Seen places, open tasks, learned rules in pictures; texts once found can be heard again there; photos can be pinned to it. After a pause it shows in three pictures what you knew and where you stood. A find that can only be made later is marked as such, so that nobody searches for it in vain. Answers 09-15, 09-4.
 
 ### 16. A soft snap to the right spot
 Near a viewing point the figure slides gently into place, with a small sound. Answers 09-11.
@@ -93,7 +93,7 @@ A second finger or pad can point and draw; one sees what the other does not. Bui
 
 ## On phones
 
-- Camera from above or from the side, no free turning in first person (09-8).
+- Camera from above or from the side, no free turning in first person (09-8). The phone version of The Witness has touches for walking, running and looking, plus a switch into drawing mode (07, parts 1 and 8); with a fixed camera that switch can fall away.
 - A line follows the finger, with the point shown a little above it so that the finger hides nothing.
 - Tasks of one to three minutes; the game saves at every line.
 - One hand, upright or across; big start spots.

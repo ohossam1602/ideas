@@ -32,7 +32,7 @@
 - **How often:** 35 of 100 praise the secrets, hidden pictures or this second game.
 - **Why:** it changes how you see places you have walked through for hours.
 - **Quote:** "Once you start getting into the environmental puzzles, The Witness transcends itself and becomes a spiritual experience." (P640)
-- **For ours:** one large, late surprise that makes the known world new, placed so that nobody can miss it: here N335 found it almost at the end and P610 not at all in a first try.
+- **For ours:** one large, late surprise that makes the known world new, placed so that nobody can miss it: here N335 found it almost at the end and P610 not at all in a first try. And show which finds belong to a later part: N832 searched the whole island for five or six that lie at the end (02, part 4).
 
 ### 5. It gives you something to think about
 - **What:** texts, films and statues on seeing and knowing; some call the whole game a work of art (P173, P964, P523, P896).
