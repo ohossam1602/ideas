@@ -79,7 +79,7 @@ A table for each cause and job says what it covers and what not, with a picture.
 Speech is written with speaker mark, accent and direction; sounds are written too. Every voice clue has a second clue for the eye. (answers 09-12 and 07)
 
 ### 17. Tools taught where they help
-Zoom at the first badge, bookmark at the second meeting with a person, return at the first doubt. Each hint can be read again in the book. (answers 09-13)
+Zoom at the first badge, bookmark at the second meeting with a person, return at the first doubt. Each hint can be read again in the book. Who has no scene of their own is announced at once, with the number of the missing and the hint to look for them at the edges of the scenes, instead of on a page that opens at the end of a chapter. (answers 09-13 and 09-4)
 
 ### 18. Sliders for voices, music, sounds
 On second visits music is soft by itself. (answers 09-14)

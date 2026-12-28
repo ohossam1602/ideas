@@ -7,7 +7,7 @@ No picture of the options could be found. What stands here comes from players' r
 | Action | Key | Source |
 |---|---|---|
 | Walk, look | usual walking keys and mouse (keys not named by anyone) | – |
-| Use the watch, choose | left mouse button | N750 |
+| Use the watch, choose | left mouse button; the space bar works too | N590, N750; P299, N9 |
 | Zoom, look at one person | hold E or the right mouse button | N693, N654, N912 |
 | Go from that person to the book | zoom and Tab | N654, N750, N905 |
 | Open and close the book | Tab | N57, N627 |
@@ -47,7 +47,7 @@ While walking there is nothing on the screen: no map, no goal, no cross. Signs c
 | See in which scenes a person appears | click the face, set a bookmark | Strong tool; often discovered late (N624, P924) |
 | Look up the crew list | Q, turn page, click | Three steps for something needed a hundred times (N612) |
 | Find a body again | page of the scene, small plan, remember, close, walk | The most hated way in the game (09, point 1) |
-| Find the page for lost people | end of each chapter, once all scenes of it are known (P694) | Often overlooked |
+| Fill in the people who vanished | their own page at the end of the chapter, once all scenes of it are known (P694; rules in 01, "People who vanish") | Nobody tells you that they count too (N112) |
 
 There are links between names, faces and pages. The list can't be sorted or filtered (N348). When someone new is focused, the book turns pages by itself and loses the place (N983). The button for bookmarks vanished at times (N304).
 
@@ -62,7 +62,7 @@ P493 finds the lesson clear, P107 finds the tools well explained in the first ha
 
 ## Saving
 
-It saves by itself, right after important steps; there is no saving by hand (P522). In the main menu a save can be copied (P293, P723, P893). Since April 2019 the game keeps safety copies (patch notes). Steam keeps the save online too. Still, saves were lost: N243 (2020), N762, N942 (2026); N657 was stuck with a broken one (2024).
+It saves by itself, right after important steps; there is no saving by hand (P522). In the main menu a save can be copied (P293, P723, P893). Since April 2019 the game keeps safety copies (patch notes). Steam keeps the save online too. Still, saves were lost: N243 (2020), N762 (2025), N942 (2026); N657 was stuck with a broken one (2024).
 
 After an ending with gaps you can go back to the moment before leaving (P90, P270, P893).
 
@@ -72,10 +72,10 @@ After an ending with gaps you can go back to the moment before leaving (P90, P27
 |---|---|---|
 | Hearing | Text of all speech, foreign lines translated | Sounds, speaker, accent, direction (N629, N653, N741, P453) |
 | Eyes | Six pairs of colours, two ways of drawing | Contrast, larger writing, marks for clue objects; number plates are tiny (N250, P185) |
-| Sickness | Slow view, smaller picture | Wider view, no swaying, no forced camera. 94 bad and 62 good reviews name sickness (own count) |
-| Memory and face blindness | Book fills itself | Notes. 74 bad and 90 good reviews name notes (own count); P843 names trouble with faces and names |
+| Sickness | Slow view, smaller picture | Wider view, no swaying, no forced camera. About 80 bad and 40 good reviews name sickness as a trouble (83 and 49 hits of a strict word list; 15 of 16 and 23 of 30 read mean it) |
+| Memory and face blindness | Book fills itself | Notes. 74 bad and 90 good reviews have a word for notes (word hits). Of 20 read on each side, 10 bad ones miss a place for them or dislike having to keep them; 13 good ones speak of their own notes on paper, two of them (P324, P859) miss them in the game. P843 names trouble with faces and names |
 | Languages | 14 | Right words in the list of causes; see 09, point 11 |
-| Fear | Still pictures, no sudden attack (P275) | A warning about giant spiders (N620) |
+| Fear | Still pictures, nothing attacks you (P583, P740) | A warning about giant spiders (N620). What startles is the sound: violins with a sudden skeleton (N977), a cymbal (P740), the two notes at each find (P290) |
 
 **What players found helpful against sickness:** low mouse speed (P199, P314, P454), sharp output, IBM, Zenith or blue Commodore look, LCD (P885), a smaller window (N330), a controller (P690), short sessions (P285, P872), a mod named AntiMotionSickness (P984, P998).
 

@@ -1,6 +1,6 @@
 # Return of the Obra Dinn: story and characters
 
-**The whole story is told here, with the ending.** N and P numbers are saved Steam reviews. Names marked ° were turned into Latin letters by the writer of this manual from a Chinese or Russian review; the spelling inside the game may differ. No crew list and no transcript could be opened, so everything below is put together from what players tell. Where two of them tell it differently, both are named.
+**The whole story is told here, with the ending.** N and P numbers are saved Steam reviews. Names marked ° were turned into Latin letters by the writer of this manual from a Chinese or Russian review; the spelling inside the game may differ. In the English game the people from Formosa are written after their Taiwanese sound (P98), so Xie Yiming° and Liu Fusheng° surely look different there; N112 calls one of them "Beng", probably the old man (guess). No crew list and no transcript could be opened, so everything below is put together from what players tell. Where two of them tell it differently, both are named.
 
 ## The frame: 1807
 
@@ -14,7 +14,7 @@ There is a second client. A parcel has come to the inspector with a book and a p
 
 ### Setting out
 
-The ship leaves London in 1802 with more than 200 tons of goods. She carries the captain, 51 crew and 8 passengers. Four of the passengers come from Formosa: a young woman of rank, an old man and two guards. They bring a chest that nobody may touch (P327, P958). The captain has his wife Abigail with him.
+The ship leaves London in 1802 with more than 200 tons of goods. She carries the captain, 51 crew and 8 passengers. Four of the passengers come from Formosa: a young woman of rank, an old man and two guards. They bring a chest and a shell and guard them (N658, N755, P88). The captain has his wife Abigail with him.
 
 ### I. Loose Cargo
 
@@ -32,17 +32,19 @@ The ship's artist drew the condemned man with a sack over his head and called th
 
 ### IV. The Calling
 
-Nichols goes further. With his steward and a few sailors he takes the young woman, Bun-Lan Lim, the old man and the chest, and rows off. On the way they fight: a Dane is clubbed to death, a steward is stabbed by the guard (P375). Then the shell in the chest calls. Mermaids rise from the sea and kill one sailor after the other with spikes and teeth. A man begs his officer to fire. Nichols lies in the bottom of the boat with his arms over his head and lets his people die (P454).
+Nichols goes further. With his steward and a few sailors he takes the young woman, Bun-Lan Lim, the old man and the chest, and rows off (P820, P958). In the boat a servant is knifed by "a Chinese man" who sat beside him (translated, P375); who that is, isn't said: the old man, if only he and the young woman were taken along, or one of the Chinese sailors (guess). Then mermaids rise from the sea and kill one after the other. An Asian man falls after a brave fight (P375). A mermaid takes the young woman by the neck; she bleeds, but the book wants "strangled" or "clawed" (N345, N769, P83). A man begs his officer to fire. Nichols lies in the bottom of the boat with his arms over his head and lets his people die (P454).
 
-The old man, Xie Yiming°, opens the chest and reaches into something shining, quicksilver as chapter VIII suggests (P860, P958). It kills him: the arm is burnt, the face twisted (P375). The mermaids come back to the ship as prisoners, so the light has probably stopped them (guess: no review says it).
+The old man, Xie Yiming°, opens the chest and reaches into something shining, quicksilver as chapter VIII suggests (P860, P958). It kills him: the arm is burnt, the face twisted with fear (P375), and in the end the arm is gone (P860). The mermaids come back to the ship as prisoners, so the light has probably stopped them (guess: no review says it).
 
 ### V. Unholy Captives
 
-The boat comes back to the ship with dead men, the chest and living sea creatures. Nichols offers treasure for his life. Chioh Tan, the last guard, shoots him (P820, P958). It is the end that players wished for: "the second mate is bad to the bone" is the sense of P958, P979 and P454.
+The boat comes back to the ship with dead men, the chest and living sea creatures, rowed by a single man, which N391 finds hard to believe. Nichols offers treasure for his life. Chioh Tan, the last guard, shoots him (P820, P958). It is the end that players wished for: "the second mate is bad to the bone" is the sense of P958, P979 and P454.
 
-The crew brings the creatures below deck. The cook jokes what a fine meal they would make (N266); one blow of a tail kills him (P207). A Swede shouts "you fools" at the others (P429).
+The crew brings the creatures below deck. The cook jokes what a fine meal they would make (N266); one blow of a tail kills him (P207). A Swede shouts "you fools" at the others (translated, P429). For P958 he is the man who lies tied up there, the captain's steward.
 
 ### VI. Soldiers of the Sea
+
+(The scenes of the three cadets here and in the chapters VII and IX follow P609, who says that this is the film their own head made of four or five still pictures. P958 confirms the lamp, the burning monster, the powder, the attempt to pull Peter back and the stab. The rope round the waist, thoughts and faces are only in P609.)
 
 The sea answers. Two riders on giant crabs climb aboard and break into the lower deck, right among sleeping quarters and stores. You see the first one through a slit in the wall (P285, P601). Almost everybody who fights here is no soldier (P96):
 
@@ -53,22 +55,24 @@ The sea answers. Two riders on giant crabs climb aboard and break into the lower
 
 ### VII. The Doom
 
-A storm, and out of it the arms of a kraken. This is the great disaster, and for many the best music of the game (see 06).
+A storm, and out of it the arms of a kraken. This is the great disaster, and its music is among the best remembered (P162, P391, P778; see 06).
 
 - The artist Edward Spratt dies early in the chapter, almost ridiculously (P67, P820).
-- The captain's wife is crushed by falling rigging; the third mate tries to save her (P242, P820).
-- A cannon with a burning fuse is turned round by an arm and shoots two of the crew (N98).
+- The captain's wife is crushed by falling rigging; the third mate tries to save her (P242, P820). His own steward is crushed by a cannon, and he can't save him either (P820).
+- A cannon with a burning fuse is turned round by an arm and shoots two of the crew (N98). The gunner may be one of them (guess, see 02).
+- An arm seizes the helmsman and a topman; crushed or thrown into the sea, N96 couldn't tell.
 - The topman Maba is torn in two, the bosun's mate as well; the bosun loses an arm (N103, N18).
 - The cadets Peter and Thomas carry a powder charge on deck. Peter ties a rope round his waist and climbs the rail, Thomas is to pull him back. The kraken takes him, and the charge explodes in the air (P609).
-- Three men who have fled in a boat are flung high and drown (P958).
+- Some leave by boat. Three men are flung high into the air with it and drown (P958). They are probably the three whom N87 saw row off after one of them had killed a fourth, and the dead one is probably the Dane, clubbed at a boat (P375). That this belongs into chapter VII is a guess; he still shouts in chapter VI (P429, P540).
+- Several people simply vanish: N386 speaks of seven drowned in one scene. How the player learns of them stands in 01, "People who vanish".
 
 ### VIII. The Bargain
 
 This chapter is missing from the book until the end. The sender knows that it is missing and asks for it (N519).
 
-The captain goes down to the locked room where the creatures are kept. He understands that they call the kraken. Through holes he kills them one after another, until the last one calls the monster off (N672, N983, P100). The ship is saved, but at a terrible price.
+The captain goes down to the locked room where the creatures are kept. He understands that they call the kraken. Through holes he kills them one after another, until the last one calls the monster off (N672, N983, P100). Two players tell it otherwise: for P820 the third mate had the shell given back to the sea creatures and so made the kraken withdraw, and P88 sums the whole solution up as giving back the shell. The ship is saved, but at a terrible price.
 
-Later somebody else comes down (N884 places the whole chapter between the kraken and the mutiny): Martin Perrott, the third mate, already hurt to death. He opens the cage of the last mermaid. His last words are in two reviews: lock the door when you leave; in return this ship, the Obra Dinn, can go home (P320, P954). People at the hatch put the creature and its shell into the sea (N672, N755). It keeps its word, but at its own pace. It takes four (P393) or five years (N672).
+Later somebody else comes down (N884 places the whole chapter between the kraken and the mutiny): Martin Perrott, the third mate. He opens the cage of the last mermaid and reaches for it without a warning, as N672 scolds, and that probably costs him his life (guess: no review says who wounds him; P723 and P954 say that he paid for the way home with it). His last words are in two reviews: lock the door when you leave; in return this ship, the Obra Dinn, can go home (P320, P954). Others put the creature and its shell into the sea (N672); N755 names the surgeon and the two women. It keeps its word, but at its own pace. It takes four (P393) or five years (N672).
 
 ### IX. Escape
 
@@ -78,7 +82,7 @@ The sea is quiet, but trust is gone.
 - First mate, fourth mate and gunner's mate plan to seize ship, creatures and treasure (P958, N755).
 - Thomas, the last cadet, hears it and shouts the alarm. The gunner's mate stabs him in the back. He crawls to the cadets' cabin. The first mate, a mutineer himself, finds him, calls for Brennan and the medicine chest and comforts him (P609, P872). "Tell Peter's mother I tried" is what remains (own translation from P609, P810).
 - The surgeon ties a rope to the foot of his tame monkey and shoots it (N694). He calls it a sin himself (P872). The sense shows years later: the parcel for a perfect report holds a monkey's paw (N11, P893), and with it the watch shows the locked room. P820, who counts the scene to chapter VIII, reads the shot as a sacrifice for the truth; that the rope was to pull the paw back out of the room is a guess. P893 found this point unclear.
-- The surgeon, two women and a steward get away by boat (P207, P820).
+- The surgeon, two women and a steward get away by boat (P207, P820). One of the women may have shot a man before: N949 remembers her with a gun, and P958 entered Emily by chance as the killer of a man called Luoni° and was right (guess).
 
 ### X. The End
 
@@ -148,6 +152,7 @@ What players say against it is collected in 09, points 9 and 10: the plot is a c
 | Question | What reviews say |
 |---|---|
 | Why does the guard confess? | Asked by N755, answered by nobody |
+| What made the kraken go? | The killing of the captives (N672, N983, P100) or the shell given back (P820, P88) |
 | Where does the watch come from? | Not told (N11). Chapter VIII shows its use, not its origin (P67) |
 | Why does the ship need so long? | N672 makes fun of it; no answer |
 | What is the glint on the sea? | The shell, still shining and waiting (P327, P990); without function (P90) |

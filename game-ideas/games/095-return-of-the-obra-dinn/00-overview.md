@@ -1,6 +1,6 @@
 # Return of the Obra Dinn: overview
 
-Numbers like N103 and P958 are the saved Steam reviews (N = not recommended, P = recommended), see 12-sources.md. Names marked ° were turned into Latin letters by the writer of this manual from a Chinese or Russian review; the spelling inside the game may differ.
+Numbers like N103 and P958 are the saved Steam reviews (N = not recommended, P = recommended), see 12-sources.md. Names marked ° were turned into Latin letters by the writer of this manual from a Chinese or Russian review; the spelling inside the game may differ. The English list writes the people from Formosa (today's Taiwan) after their Taiwanese sound, such as Bun-Lan Lim and Chioh Tan (P98).
 
 ## Facts
 
@@ -56,7 +56,7 @@ It is 1807, and you are an insurance inspector of the East India Company who is 
 | Playable places | 1 ship with 4 decks, plus rowing boats beside it in some scenes | N57, N147, P411 |
 | People | 60 on the list: the captain, 51 crew and 8 passengers | notice in 001-lost-at-sea-notice-1803.jpg; P781 counts 52 and 8 |
 | Chapters | 10 | P32, P242, P946 |
-| Frozen scenes | 44 to 49; players count differently | N329 (44), N890 (45), P511 (49) |
+| Frozen scenes | 44 to 49; players count differently. That is fewer than 60 fates, because about ten people vanish without a scene of their own (see 01, "People who vanish") | N329 (44), N890 (45), P511 (49), N878 |
 | Fates confirmed at once | 3 | nearly all reviews |
 | Buttons needed | walk, look, use, zoom, book | see 07 |
 | Colours on screen | 2 | measured in 001-lost-at-sea-notice-1803.jpg |

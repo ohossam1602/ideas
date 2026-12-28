@@ -95,11 +95,11 @@ How the maker keeps the dots calm when the head turns is not proven here: articl
 
 ## What players think
 
-Of the bad reviews 416 of 989 name the look, of the good ones 432 of 999 (own count with search words). Two camps, and often the same person stands in both.
+Of the bad reviews 416 of 989 have a word for the look, of the good ones 432 of 999 (word hits: they show how much it is talked about, not what is said). Two camps, and often the same person stands in both.
 
 | For | Against |
 |---|---|
-| Beautiful and unlike anything (P24, P34, P60) | Eyes hurt, head aches (169 bad and 122 good reviews, own count) |
+| Beautiful and unlike anything (P24, P34, P60) | Eyes hurt, head aches (about 85 bad and 30 good reviews by a strict word list; 39 of 40 hits read mean it, see 12) |
 | Fits an old story and an old print (N324, N825, P113) | Hides the clues: numbers, faces, knife or sword (N18, N588, N852) |
 | Leaves room for imagination, softens the blood (P219) | A puzzle of looking needs a picture that can be seen (P689, N417, N658) |
 | Doesn't age | The same setting in colour would have been stronger (N417, N658) |

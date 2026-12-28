@@ -2,7 +2,8 @@
 
 ## State (what is done, what is next)
 - 2026-12-28: all 989 bad and 999 good reviews read whole, 14 pictures kept, files 00 to 12 written, checked with `gm check` and `gm quotes`, own reading for contradictions done.
-- Next: a check by somebody else; see Problems for what only the net can give.
+- 2026-12-28, first repair (report 095-1, 11 gaps): all gaps, exact corrections and small things mended, every one looked up in the reviews first; all "how often" figures in 03, 04, 06, 07, 08, 09 looked at again by reading samples of the hits; every "not found", "guess" and ° searched once more in all languages; `gm check` and `gm quotes` run at the end.
+- Next: second check by somebody else; see Problems for what only the net can give.
 
 ## Problems and blockers
 - This computer cannot open websites: no wiki, no PCGamingWiki, no press reviews, no developer blog could be read. Main source = saved Steam reviews.
@@ -14,6 +15,16 @@
 - Reviews contradict each other on several points; all are listed in 12, "Where sources disagree".
 - WebSearch showed only titles; prizes, console dates and the Steam record of 2025 rest on titles alone.
 - The tallies per portion in this file are rough; the figures in 08, 09 and 12 come from the word lists at the end.
+
+Met in the first repair (2026-12-28):
+- Still no website could be opened. Three more WebSearch calls (14 in all), titles and addresses only; the new titles stand in 12-sources.md.
+- Not in any saved review, searched again in all languages: names of the first and the fourth mate, the gunner, helmsman, cook, purser, carpenter and stewards; who the about ten vanished people are; in which chapter the Dane is clubbed; who knifes the servant in the boat; who wounds Martin Perrott; why Liu Fusheng confesses. 02 and 05 say so or mark a guess.
+- Word hits had been given as opinions in more places than the report names. Now each "how often" line says how many of the hits read mean it. The samples are small (mostly 14 to 20 hits), so the shares are rough.
+- Five old counts (told backwards, detail, book, tutorial, one maker) couldn't be repeated with the lists noted below; they were counted again. Three lists caught wrong words and got stricter ones: price (Russian "сцена", Spanish "escena", Polish "scena" = scene), one maker (Chinese "第一人称" = first person), sickness ("ad nauseam").
+- Wrong citations found by the repairer and mended: N463 instead of N464 (The Captain Did It, 03 and one more place), P275 for "Fear" in 07 (now P583, P740), P962 instead of P963 (only one captain, 01). All cited reviews of 330 characters or fewer were compared with the sentence that cites them; the longer ones only where a passage was mended.
+- Slips of the report 095-1: percussion and drums are named in reviews (P88, P519), so they stay in 06; "P755" for the guarded chest and shell should be N755 (P755 is a joke about amnesia); N87 doesn't say that seven vanished "in one chapter" (N386 speaks of seven drowned by the kraken in one scene).
+- "It-Beng Sia" and similar spellings in this file (beside P958) stand in no saved review: they came from the first writer's memory and are not used in the manual. The Chinese text has 谢一明 (Xie Yiming°), N112 has "Beng", P98 has "Bun-Lan Lim" and "Chioh Tan".
+- Players disagree on how the kraken leaves (captain kills the captives: N672, N983, P100; the shell is given back: P820, P88) and on the cause of Bun-Lan Lim's death (strangled N345, N769; clawed P83, N769). Both versions stand in 02, 05 and 12.
 
 ## Pictures seen (contact sheets)
 - c001 lost-at-sea poster; c002 watch over skeleton on deck; c003 book title page "A Catalogue of Adventure & Tragedy 1807"; c004 deck with cages/chests; c005 sketches with magnifier ("Formosan Royalty", "Justice at Sea"); c006 corridor, kneeling figures, wrapped body; c007 man falling with rifle, cow lying; c008 bent man, sketch crew behind, one face lit up (who is this); c009 storm, falling man; c010 fate dialog "This unknown soul was shot with a gun by an unknown attacker. 1 Memory" book pages 225/226, Part 1, X. The End; c011 pistol shot; c012 view up from a boat; c013 map magnifier Europe/Azores/Madeira/Canary; c014 cabin with bunks.
@@ -307,7 +318,7 @@ Facts:
 - P901(ja) cook's cause hardest; similar game "ギルド探求団へようこそ!" P912 crossword. P927(fr) "Projectile - arrow" vs "Impaled"/spiked correct.
 - P919 bunk tags seen only at end. P924(zht) map needs TAB -> place -> scroll; X = the dead one speaks; didn't know use of bookmarks.
 - P946 KEY: ten chapters each 2-8 scenes; first view ~half a minute; watch shows chapter + scene number; X on log marks the dead person's words. P955 two endings (three with captain).
-- P958(zh) KEY plot: Peter blown up; surgeon among four survivors; other three-men flight group fails: the three are in the air at the sea monster, all drowned; Emily (killed? "Ronnie killed"?), four female names in list; captain in confession says wife's name: Abigail; Miss = Bun-Lan Lim (林文兰); "Uncle Ming" = It-Beng Sia (谢一明), poisoned/killed by mercury in chest; ch. IX part 1: mate + Frenchman -> Charles Miner; victim says German word -> bosun Austrian; gunner's mate & fourth mate present; ch. IX part 6 seaman outside door = Brennan; ch. V part 4 Swedish + steward -> tied man = captain's steward? ; John on the ground; Thomas overhears gunner's mate and fourth mate; second mate kills Nunzio (努兹奥), blames Liu Fusheng (刘福生 = Formosan), kidnaps Sia and Lim, sea monsters; brought monster aboard -> crabs + kraken; shot by Chen Shi (陈石 = Chioh Tan); third mate buys return of the ship with last living creature.
+- P958(zh) KEY plot: Peter blown up; surgeon among four survivors; other three-men flight group fails: the three are in the air at the sea monster, all drowned; Emily (killed? "Ronnie killed"?), four female names in list; captain in confession says wife's name: Abigail; Miss = Bun-Lan Lim (林文兰); "Uncle Ming" = 谢一明 (Xie Yiming°; the spelling "It-Beng Sia" that stood here is in no review), poisoned/killed by mercury in chest; ch. IX part 1: mate + Frenchman -> Charles Miner; victim says German word -> bosun Austrian; gunner's mate & fourth mate present; ch. IX part 6 seaman outside door = Brennan; ch. V part 4 Swedish + steward -> tied man = captain's steward? ; John on the ground; Thomas overhears gunner's mate and fourth mate; second mate kills Nunzio (努兹奥), blames Liu Fusheng (刘福生 = Formosan), kidnaps Sia and Lim, sea monsters; brought monster aboard -> crabs + kraken; shot by Chen Shi (陈石 = Chioh Tan); third mate buys return of the ship with last living creature.
 - P960 KEY friendly fire: man thought spiked really shot; bullet hole in wall; projectile traces visible. Similar: Seance of Blake Manor, Blue Prince, Roottrees, Chants of Sennaar, Strange Antiquities/Horticulture.
 - P962/P963; P969 "Two Maybes and a Chinese Guy". P978(ja) followers; slow until ~5 h. P980 too many bald men. P981 Alt+Enter window + anti-sickness mod.
 - P984(zh) mods: teleport, refined Chinese, AntiMotionSickness by Jobus0. "Rigging" mistranslated as "lock".
@@ -356,4 +367,20 @@ L={
 }
 ```
 
-Further lists (counted for 08, 09, 12): one maker: one (man|person|guy|dude)|solo dev|single.?hand|一个人|一人|Lucas Pope|卢卡斯|один человек|1인 -> N 42 P 175; book: book|journal|logbook|日志|手记|журнал -> N 133 P 87; details: detail|细节|細節|детал -> N 157 P 230; backwards: revers(e|ed) (order|chrono)|backwards|non.?linear|out of order|倒叙 -> N 22 P 53; tutorial: tutorial|教程|引导|обучени -> N 28 P 22.
+Short lists, counted again in the first repair (`_work/tmp/samp.py`; the numbers that stood here before, book 133/87, detail 157/230, backwards 22/53, tutorial 28/22, maker 42/175, couldn't be repeated):
+```
+'book':r'book|journal|logbook|日志|手记|журнал'                                     N 146 P 90
+'detail':r'detail|细节|細節|детал'                                                N 142 P 203
+'backwards':r'revers(e|ed) (order|chrono)|backwards|non.?linear|out of order|倒叙'  N 17 P 35
+'tutorial':r'tutorial|教程|引导|обучени'                                          N 25 P 20
+```
+
+Strict lists of the first repair (`_work/tmp/strict.py`), used in place of U, M, part of L and the old list for one maker:
+```
+'price' (N 73 P 54):r'\bprice|pricey|expensive|overpriced|\$ ?\d|\d ?(\$|€|£|dollars|euros|usd|gbp)\b|\d ?[€£$]|on sale\b|\bdiscount|价格|價格|原价|原價|打折|史低|折扣|特价|(?<![а-яё])цен[аыуеойм]\w{0,2}\b(?!т)|скидк|распродаж|\bprix\b|\bpreis|\bprecio|\bpreço|가격|세일|할인|\bfiyat|\bcenę\b|\bceny\b|\bprezzo|値段|セール|価格|\bsaldi\b|\bpromoç'
+'sore eyes, headache' (N 85 P 31):r'eye.?strain|(hurt|strain|hard|rough|tir|tax|sore|harsh|kill|pain|burn|bleed|fatigu|bother|tough|rest)\w{0,4}.{0,25}\beyes?\b|\beyes? (hurt|ache|strain|fatigue|bleed|tired|sore|were|are (hurt|tired))|headache|migraine|眼睛.{0,12}(痛|疼|累|难受|難受|瞎|花|酸|受不了|疲)|(伤|傷|费|刺|辣|累|晃|闪瞎|瞎).{0,2}眼|眼瞎|目が(疲|痛|つか|チカ)|目に(悪|優しくな)|глаз\w{0,3}.{0,25}(устал|устаю|бол|вытек|режет|слез)|(устал|устаю|бол|вытек|режет|выжиг|вырвиглаз)\w{0,4}.{0,20}глаз|вырвиглаз|голов\w{0,3}.{0,12}бол|mal (aux|de) (yeux|tête)|(dolor|cansa|duel)\w{0,4}.{0,25}(ojos|cabeza)|(dor|cansa|dói)\w{0,4}.{0,25}(olhos|cabeça)|augen.{0,20}(weh|schmerz|anstreng|müde)|kopfschmerz|눈이.{0,8}(아|피|침|빠)|눈 ?(아|피|뽕)|두통|göz.{0,15}(yor|ağr|acı)|baş ağrı|(bol|męcz)\w{0,4}.{0,15}oczy|oczy.{0,15}(bol|męcz)|mal di testa|occhi.{0,15}(stanc|male)'
+'one maker' (N 34 P 173):r'Lucas Pope|\bPope\b|卢卡斯|卢卡|盧卡斯|Поуп|Поуп|ルーカス|루카스|one[- ]man\b|solo.?dev|single.?hand|\b(by|from) (just |only )?(one|a single) (man|person|guy|dude|dev|developer)|one (man|person|guy|dude) (made|develop|creat|did|team|fulfil)|single (developer|person)|一个人(就)?(制作|开发|完成|做|独立)|一人(制作|独立|完成|开发)|独自|(один|одним|одного) (человек|разработчик)|1인 ?(개발|제작)|혼자|一人で(作|制作|開発)|une seule personne|une personne|un solo|um[a]? (só|única) pessoa|einem (einzigen|mann)|jedn(a|ą|ej) osob|tek (kişi|başına)|una sola persona'
+'sickness' (N 83 P 49):r'motion.?sick|nauseous|nauseat|\bnausea\b|\bdizz|vertigo|vomit|(sea|simulation|3d).?sick|(feel|felt|feeling|get|got|me).{0,10}\bsick\b|晕 ?3|3d ?(眩)?晕|3d ?(眩)?暈|3d.{0,4}眩晕|暈 ?3|头晕|頭暈|眩晕|暈眩|晕(得|的)|晕船|晕上加晕|(好|很|太|会|有点|越玩越|不行.{0,4}|真)晕|防晕|укачи|тошнот|тошнит|стошн|mal de mer|nausée|mareo|mare(a|é|ado)\b|enjoo|enjoad|멀미|어지러|어지럽|酔|übelkeit|\bübel\b|mdłoś|mide bul|mal di mare|nausea'
+```
+
+How the samples were drawn: `samp.py WIDTH BAD GOOD KEY...` takes hits by chance with seed 95, `strict.py` with seed 7; each shown hit was read in its context and judged by hand. The results stand in the table of 12-sources.md, column "Hits read, and how many mean it".

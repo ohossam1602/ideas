@@ -1,11 +1,11 @@
 # Return of the Obra Dinn: what players disliked
 
-**Basis.** 989 bad and 999 good reviews from Steam (October 2018 to December 2026) were read completely; the bad ones are about four fifths of all 1,222, the good ones a small selection. "Word hits" are reviews that contain a word for the subject in several languages; they are no opinions. "Estimate" is a rough own count made while reading the 989 bad reviews. 78 of the 989 are marked by Steam as refunded. No press review could be opened. Remember the size: only 3 in 100 Steam reviews are bad.
+**Basis.** 989 bad and 999 good reviews from Steam (October 2018 to December 2026) were read completely; the bad ones are about four fifths of all 1,222, the good ones a small selection. "Word hits" are reviews that contain a word for the subject in several languages; they are no opinions. For every list some hits were read, and the lines below say how many of these mean the complaint; the whole table stands in 12-sources.md. "Estimate" is a rough own count made while reading the 989 bad reviews. 78 of the 989 are marked by Steam as refunded. No press review could be opened. Remember the size: only 3 in 100 Steam reviews are bad.
 
 ### 1. No way from the book to the scene
 
 **What exactly:** Every scene stands in the book, but you can't enter it from there. You must remember the body, close the book, walk over four decks, and often go through two or three other scenes first.
-**How often:** Word hits: 114 of 989 bad, 54 of 999 good. Estimate: about 245 bad ones. The most agreed fault; fans name it too (P24, P420, P527).
+**How often:** Word hits: 114 of 989 bad (16 of 16 read mean it), 54 of 999 good (9 of 16). Estimate: about 245 bad ones. The most agreed fault; fans name it too (P24, P420, P527).
 **Why:** In the second half you check one detail after another. A question of three seconds costs three minutes (N823).
 **Quote:** "You have to physically walk back to the memory, activate it, then go through the memory again until you find the spot you want." (N272)
 **The other side:** The maker's reason, as players report it: the watch moves through time and not through space, and people would lose the feeling of being there (N154, N340, P659). P448 and P880 agree in the end.
@@ -14,7 +14,7 @@
 ### 2. Forced waiting
 
 **What exactly:** Four things: the scene that can't be left before its music ends, the scene that ends too early, the wisp that takes the long way round, the walk made twice.
-**How often:** Word hits: 167 bad, 83 good. Estimate: about 363 bad ones, more than one in three.
+**How often:** Word hits: 167 bad (13 of 16 read mean it), 83 good (7 of 16). Estimate: about 363 bad ones, more than one in three.
 **Why:** The wait is always the same and comes about fifty times. It disturbs exactly when the head is busy.
 **Quote:** "Knowing I had to sit through at least 60 of those unskippable scenes was absolutely tortuous." (N151)
 **The other side:** P600 first found the slow changes too long and at the end wished they were slower, because the game was nearly over.
@@ -23,7 +23,7 @@
 ### 3. The look hides the clues
 
 **What exactly:** Hammock numbers, shoes, faces, knife or sword, a rope on a foot are hard to see in two colours. Eyes tire.
-**How often:** Word hits for eyes and hard to see: 169 bad, 122 good. Estimate: about 409 bad ones, the most frequent complaint together with boredom.
+**How often:** Word hits for eyes and hard to see: 169 bad (15 of 20 read mean it), 122 good (only 6 of 20). By a stricter list about 85 bad and 30 good ones name sore eyes or headache. Estimate: about 409 bad ones, the most frequent complaint together with boredom.
 **Why:** The game asks you to look closely and gives you a picture that is not made for it.
 **Quote:** "Four of the people can only be discerned because they wear different shoes, and on my screen their shoes look identical." (N694)
 **The other side:** P61 points out that the game makes important things sharper on purpose; P315 and P411 change to "Sharp" and see better.
@@ -32,16 +32,17 @@
 ### 4. Guessing instead of thinking
 
 **What exactly:** Towards the end people change names until three fall into place. Russians, Chinese topmen, two women, stewards and seamen are tried out.
-**How often:** Word hits: 192 bad, 206 good. Estimate: about 277 bad ones.
+**How often:** Word hits: 192 bad (12 of 16 read mean it as a fault), 206 good (8 of 16 tell of guessing, mostly without anger). Estimate: about 277 bad ones.
 **Why:** The three-at-once rule pays for trying, a wrong answer costs nothing, and the game itself says that you may have to guess (N411).
 **Quote:** "It goes smoothly at first when you still have some clues but guessing the last dozen is just a tedious process of picking different combinations." (N63)
-**The other side:** P90, P225, P748 and P801 insist that everyone can be found by thought. N672 and N949 grant it, but a player can't know this while playing.
+**Worst with the vanished:** About ten people have no scene (01, "People who vanish"). Nobody tells you that they must be solved too, and most of them did not escape but died beside the ship (N112). What killed them stays a guess for N87, N828 and P83, and several "drowned" ones for N197.
+**The other side:** P90, P225, P748 and P801 insist that everyone can be found by thought; P600 took a pleasure of its own in the vanished ones, because their clues are spread wider. N672 and N949 grant it, but a player can't know this while playing.
 **For a new game:** Give each person two separate ways to be found, and say honestly which answers are certain and which are lucky.
 
 ### 5. The same thing sixty times
 
 **What exactly:** Body, sound, scene, book, wisp, body. New rules never come.
-**How often:** Word hits: 295 bad, 47 good. Estimate: about 368 bad ones.
+**How often:** Word hits: 295 bad (16 of 16 read mean it), 47 good (6 of 16). Estimate: about 368 bad ones.
 **Why:** After two hours all scenes are known; what follows is table work.
 **Quote:** "After 5th attempt to re-visit the death scenes all joy has evaporated and became a tedious detail mix/miss/matching." (N66)
 **The other side:** For others just this half is the game (P67, P510).
@@ -50,7 +51,7 @@
 ### 6. Sickness
 
 **What exactly:** Narrow view, swaying walk, sharp turning dots, camera that moves by itself at doors and bodies.
-**How often:** Word hits: 94 bad, 62 good.
+**How often:** By a strict word list 83 bad and 49 good hits; 15 of 16 and 23 of 30 read mean it, so about 80 bad and 40 good ones.
 **Why:** No setting for view angle or swaying (N129, N247, N634).
 **Quote:** "I really wanted to love this game, because the gameplay is truely unique and interesting, but I spent it with terrible motion sickness, which ruined the experience." (N255)
 **What helped some:** see 07, comfort.
@@ -59,7 +60,7 @@
 ### 7. A book without a pencil
 
 **What exactly:** You can't write a word, mark a guess as sure or unsure, name a face "man with the pipe", sort the list, or see who is left.
-**How often:** Word hits for notes: 74 bad, 90 good (many good ones like using real paper). Estimate: about 89 bad ones miss them.
+**How often:** Word hits for notes: 74 bad (10 of 20 read miss them or dislike having to take them), 90 good (13 of 20 tell of their own paper notes, two of these miss them in the game). Estimate: about 89 bad ones miss them.
 **Why:** The head has to hold sixty faces; after a week's break all is gone (N827, P872).
 **Quote:** "It would have been nice, for example, if the game would let you write in your own notes." (N231)
 **For a new game:** One free line for each face, and a sign for "sure" and "maybe".
@@ -67,7 +68,7 @@
 ### 8. Which word do they want?
 
 **What exactly:** Speared, spiked, stabbed, clawed, crushed, strangled, torn, drowned, fell overboard: you saw it and still don't know what to choose.
-**How often:** Word hits: 57 bad, 105 good. Estimate: about 80 bad ones from 2021 on.
+**How often:** Word hits: 57 bad (9 of 16 read mean it), 105 good (6 of 16). Estimate: about 80 bad ones from 2021 on.
 **Why:** The game accepts several answers, but tells nobody that it does; and in a few cases it doesn't (P453, P852).
 **Quote:** "Bad: - the modes of death are way too ambiguous -- speared versus spiked versus stabbed with a tail..." (N439)
 **For a new game:** Fewer words, each with a small picture. If two are accepted, say so.
@@ -83,8 +84,8 @@
 
 ### 10. The locked chapter is no reward
 
-**What exactly:** After 58 solved fates two short scenes in one room and a book on a shelf.
-**How often:** Word hits with a strict list: 16 bad, 7 good.
+**What exactly:** After 58 solved fates a few short scenes in one room (N924 counts five, N983 finds two of them nearly the same) and a book on a shelf.
+**How often:** Word hits with a strict list: 16 bad, 7 good; all were read, 14 and 6 mean it. More say it in other words (N298, N672, N945, P100, P575).
 **Why:** It is announced from the first minute and answers little; the two people in it hardly matter to many.
 **Quote:** "The ending reveals very little and is not worth the effort." (N298)
 **The other side:** P510, P723, P954 and P979 are moved by Martin's last act.
@@ -93,7 +94,7 @@
 ### 11. Lost in translation
 
 **What exactly:** "Sword" and "knife", "speared" and "spiked" mean other things in Chinese, Korean, Polish or Spanish. In the Simplified Chinese text rigging became a lock, "Come on, boss" a call to the monster, carpenter and mate were exchanged in one hint, and Charlie doesn't match Charles.
-**How often:** Word hits: 15 bad, 59 good, mostly Chinese.
+**How often:** Word hits: 15 bad (14 complain, all read), 59 good (9 of 16 read complain, three praise the translation); mostly Chinese.
 **Why:** The answer hangs on one word; a small mistake makes a riddle unsolvable.
 **Quote:** "If you know that someone was stabbed with a sabre and choose the knife, you are wrong, because the sabre has been translated as sword" (shortened and translated from Chinese, N755).
 **Reviews:** N212, N339, N356, N755, N790, P441, P480, P511, P600, P773, P852, P860, P984. P88 and P98 find the Chinese good; P454 and P624 advise the Traditional Chinese text.
@@ -102,7 +103,7 @@
 ### 12. You need to know things from outside
 
 **What exactly:** Accents, tattoos, uniforms, names of countries; a Frenchman in a striped shirt.
-**How often:** Word hits: 75 bad, 98 good. Estimate: about 99 bad ones complain.
+**How often:** Word hits: 75 bad (12 of 16 read complain), 98 good (3 of 16; most of the others like the accents as clues). Estimate: about 99 bad ones complain.
 **Why:** Shuts out people with another mother tongue, with weak hearing or without the background, and it feels like sorting by race.
 **Quote:** "I figured out 90% of the solutions using casual racism that this game expects you to know." (N204)
 **The other side:** P406, with a degree in maritime history, could not find a mistake; P931 finds the needed knowledge very small.
@@ -110,8 +111,8 @@
 
 ### 13. Nobody explains the tools
 
-**What exactly:** Panels that come only after a click, keys shown only in the options, a trunk that can't be lifted, bookmarks nobody understands.
-**How often:** Word hits for tutorial: 28 bad, 22 good. Estimate for tools and controls together: about 187 bad ones.
+**What exactly:** Panels that come only after a click, keys shown only in the options, a trunk that can't be lifted, bookmarks that are hard to understand, a page for vanished people whose meaning nobody explains (N112).
+**How often:** Word hits for tutorial: 25 bad, 20 good; all were read, 16 and 5 miss explanations. Estimate for tools and controls together: about 187 bad ones.
 **Why:** The game wants to stay an object and not a program.
 **Quote:** "As it was, I felt like I was fighting the controls in order to play the game." (N119)
 **For a new game:** Teach zoom, mark and return in the first quarter of an hour, each at a body where it helps.
@@ -119,7 +120,7 @@
 ### 14. Loud, short, again and again
 
 **What exactly:** One slider for music and voices; the same few themes over many hours.
-**How often:** Word hits: 34 bad, 5 good.
+**How often:** At least 26 bad and 4 good reviews (34 and 5 word hits, all read).
 **Why:** Each visit starts the piece from the beginning.
 **Quote:** "You get one slider and your choice is either painfully loud music or frustratingly quiet voices." (N543)
 **For a new game:** Three sliders. On a second visit, play the music softly.
@@ -127,7 +128,7 @@
 ### 15. An achievement that costs a second run
 
 **What exactly:** "The Captain Did It" wants a full book with a wrong killer everywhere, and nothing confirmed by chance. All scenes must be seen again, about two hours, without a skip.
-**How often:** Word hits: 15 bad, 18 good.
+**How often:** 14 bad and 14 good reviews (15 and 18 word hits, all read).
 **Why:** Nobody tells you before, and the joke is paid with the dullest part of the game. Many use a save from the community (N612, P568, P642, P686).
 **Quote:** "One of the game's achievements requires you to replay through the whole game." (N612)
 **For a new game:** Jokes must be possible at the end of the first run.
@@ -135,7 +136,7 @@
 ### 16. Too dear for the time
 
 **What exactly:** 20 dollars for one run of 8 to 12 hours, a part of it waiting.
-**How often:** Word hits for price: 94 bad, 97 good. Estimate: about 66 bad ones find it too dear.
+**How often:** By a strict word list 73 bad and 54 good hits speak of the price. Of 20 bad ones read, 14 find it too dear; of 20 good ones only P846 calls it a bit steep, and still worth it. Estimate: about 66 bad ones find it too dear.
 **Why:** Those who feel the length was stretched look at the price twice.
 **Quote:** "I would not recommend this game as it is now for more than $10." (N15)
 **For a new game:** Better six dense hours than ten with pauses.

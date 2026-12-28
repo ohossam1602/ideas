@@ -34,7 +34,7 @@ Spoken language is English, with the foreign lines in the speakers' own language
 
 ## Music
 
-One maker wrote it all (P237, P656). Style: a small dark orchestra; strings lead, with drums, brass, bells and an old-fashioned harpsichord (P60, P453, P778, P41). P237 took it for Michael Nyman's.
+One maker wrote it all (P237, P656). Style: a small dark orchestra; cello and violin (P60, P338, N977, P895), percussion (the leading part for P88; P519 remembers drums at each find), brass and an old-fashioned harpsichord (P778), bells (P41, P252, P391) and a gong (P436). P237 took it for Michael Nyman's.
 
 | Point | Finding | Source |
 |---|---|---|
@@ -42,20 +42,20 @@ One maker wrote it all (P237, P656). Style: a small dark orchestra; strings lead
 | Length | A piece lasts as long as the first visit to a scene | N147, P453 |
 | Changes | It grows more tense when the game wants you to go on | P848 |
 | Pauses | It stops when the book is opened or another window is chosen | P401, N637 |
-| Best known pieces | The Doom, The Escape and The End for P162; The Doom also for P488 | reviews |
-| Sea monsters | Harpsichord and brass, heavy and hasty | P778 |
-| Crab riders | A "haunting melody" at the full view (P285); after this game bells make P813 think of horrors of the sea | reviews |
+| Best known pieces | Soldiers of the Sea is named most often (five reviews: P252, P391, P555, P751, P833); The Doom, The Escape and The End for P162; The Doom and Murder also for P391 | reviews |
+| Sea monsters | Harpsichord and brass, heavy and hasty; the pieces P778 likes best | P778 |
+| Crab riders | A "haunting melody" at the full view (P285). Soldiers of the Sea lives on little bells (P252, P391); after this game bells make P813 think of horrors of the sea | reviews |
 | Right answers | A deep string note, called a cello by P510 | P26, P510 |
 | Report at the end | A short tune that repeats too often | P62 |
-| Outside the game | Sold as a record (title only: Light in the Attic); not on streaming services in 2019 (N165) | see 12 |
+| Outside the game | Sold as a record (title only: Light in the Attic); not on streaming services in 2019 (N165), on Spotify by June 2023 (P570) | see 12 |
 
-Music, sound or voices are named by 272 of 999 good reviews and 147 of 989 bad ones (own count with search words). Most of the bad ones praise it too.
+272 of 999 good reviews and 147 of 989 bad ones have a word for music or sound, 119 and 79 one for voices or accents (word hits, not opinions). Of 14 bad ones read, 10 praise the music or the sound.
 
 ## Faults
 
 1. **One slider for everything.** Its steps have funny names: "very loud", "slightly below very loud", "comfortably loud" (as N543 remembers them). Nobody can turn down music and keep voices (N246, N260, N322, N872). For a game in which accents are evidence this is a real fault.
 2. **Voices drown.** Music covers speech in scenes (N130, P453); loudness differs from voice to voice (N828).
-3. **Loud and repeated.** 34 bad and 5 good reviews complain of loud or repeating music (own count with search words). Examples stand in 09, point 14.
+3. **Loud and repeated.** At least 26 bad and 4 good reviews complain of loud, drowning or repeated music or sounds (34 and 5 word hits, all read; one of the others, P552, says that the repeated music is not annoying). Examples stand in 09, point 14.
 4. **No second hearing.** To hear a line again you must walk to the body and start the whole scene (N130, N884, P74).
 5. **No captions for people who can't hear.** Only speech is written; screams, shots, the direction of a voice and the accent are not (N583, N629, N653, N741, P453).
 

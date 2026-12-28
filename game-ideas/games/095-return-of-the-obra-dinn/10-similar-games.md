@@ -14,13 +14,13 @@
 - **What it is to players:** a drawn detective game about a row of murder scenes, in which you fill words into sentences; P694 counts it among the games that followed Obra Dinn.
 - **Better:** more satisfying end and more interesting cases (N557), better in story and rules (N637), pleasanter to look at (N571, N619).
 - **Worse:** not found. P568 and P645 love both. N562 warns that the two are not alike at all.
-- **Worth learning:** all clues stand on one screen, so checking again costs nothing.
+- **Worth learning:** each death is one single picture, and what was seen once can be opened again from the notes (N899); you flip easily between notes and earlier cases, in the add-on even between moments of a case (N871). So checking again costs almost nothing.
 
 ### 3. The Roottrees Are Dead (8)
 
 - **What it is to players:** you name the members of a family by searching an old internet from your room; three right names are confirmed together, as here (N951). Its credits name Obra Dinn as a source, according to P380.
-- **Better:** everything is within reach in one room, no walking back (N881); does this kind of riddle better altogether (N884).
-- **Worse:** P380 finds it more regret than surprise next to Obra Dinn. The strong single scenes are missing (own conclusion from N951's description).
+- **Better:** everything is within reach in one room, no walking back (N881); does this kind of riddle better altogether (N884); handier to use (N957).
+- **Worse:** P380 finds it more regret than surprise next to Obra Dinn. For P944 it is nearly all text and imagination, and Obra Dinn is ahead in deduction, look, sound and detail.
 - **Worth learning:** the rule of three works without ship, death and three dimensions.
 
 ### 4. Type Help (2)
@@ -34,15 +34,15 @@
 
 - **What it is to players:** exploring small planets; only knowledge opens the way. Often named in one breath with Obra Dinn, since both can be played only once (P548, N799).
 - **Better:** deeper story and stronger end (N389, N568, N918), you must also find out what the question is (P683).
-- **Worse:** not found. P683 and P912 call the two very different.
+- **Worse:** its riddles are easier by N924's comparison, but moving about is harder (walking, climbing, flying). P411 sees it the other way round: Outer Wilds is the harder one, since it gives neither direction nor goal. P683 and P912 call the two very different, P763 feels Obra Dinn as its successor in spirit.
 - **Worth learning:** free choice of direction. In Obra Dinn the first tour is led by the hand.
 
-### 6. Chants of Sennaar (5)
+### 6. Chants of Sennaar (6)
 
 - **What it is to players:** you work out unknown written languages; the nearest relative for P683.
-- **Better:** not said outright; P683 promises that who likes one will love the other, P946 recommends it as well.
+- **Better:** you can write your own notes in it, which N769 misses in Obra Dinn. P683 promises that who likes one will love the other; P946, P960 and P988 name it as kin too.
 - **Worse:** not found.
-- **Worth learning:** guesses may be written beside each sign and are confirmed in groups (guess, from general knowledge, not proven here). Free notes in the game are the point that Obra Dinn's players miss.
+- **Worth learning:** it confirms answers in groups in the same way, to stop blind trying (P860), and lets you write notes yourself (N769). That the notes stand beside each sign is a guess from general knowledge, not proven here. Free notes in the game are the point that Obra Dinn's players miss.
 
 ### 7. Her Story (10)
 
@@ -65,11 +65,11 @@
 - **Worse:** joins ideas that were prepared for you (P356). For P853 Obra Dinn is more Sherlock Holmes than the series.
 - **Worth learning:** the moral choice at the end of a case.
 
-### 10. Unheard (6)
+### 10. Unheard (5)
 
-- **What it is to players:** you walk through a plan of a house and listen to talks that go on at the same time (guess, from general knowledge, not proven here).
-- **Better:** more fun at a quarter of the price for N158; as original and "actually entertaining" for N280.
-- **Worse:** not found.
+- **What it is to players:** a detective game that works by listening back to the scene (P615); of the same kind for N273, the nearest of all for P849. That you walk through the plan of a house while several talks go on at once is a guess from general knowledge, not proven here.
+- **Better:** more fun at a quarter of the price for N158; as original and "actually entertaining" for N280; handier, and old information is found again more easily (N273).
+- **Worse:** for P615 the listening in Obra Dinn is cleverer, closer to life and harder.
 - **Worth learning:** sound alone can place people in rooms. The dark seconds of Obra Dinn could be that rich.
 
 ### 11. Ghost Trick (4)

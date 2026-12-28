@@ -1,0 +1,30 @@
+exec(open('/home/user/gmwork/games/095-return-of-the-obra-dinn/_work/tmp/edit.py',encoding='utf-8').read())
+edit('06-sound-and-music.md',[
+("strings lead, with drums, brass, bells and an old-fashioned harpsichord (P60, P453, P778, P41).",
+ "cello and violin (P60, P338, N977, P895), percussion (the leading part for P88; P519 remembers drums at each find), brass and an old-fashioned harpsichord (P778), bells (P41, P252, P391) and a gong (P436)."),
+("| Best known pieces | The Doom, The Escape and The End for P162; The Doom also for P488 | reviews |",
+ "| Best known pieces | Soldiers of the Sea is named most often (five reviews: P252, P391, P555, P751, P833); The Doom, The Escape and The End for P162; The Doom and Murder also for P391 | reviews |"),
+("| Sea monsters | Harpsichord and brass, heavy and hasty | P778 |",
+ "| Sea monsters | Harpsichord and brass, heavy and hasty; the pieces P778 likes best | P778 |"),
+("| Crab riders | A \"haunting melody\" at the full view (P285); after this game bells make P813 think of horrors of the sea | reviews |",
+ "| Crab riders | A \"haunting melody\" at the full view (P285). Soldiers of the Sea lives on little bells (P252, P391); after this game bells make P813 think of horrors of the sea | reviews |"),
+("not on streaming services in 2019 (N165) | see 12 |",
+ "not on streaming services in 2019 (N165), on Spotify by June 2023 (P570) | see 12 |"),
+("Music, sound or voices are named by 272 of 999 good reviews and 147 of 989 bad ones (own count with search words). Most of the bad ones praise it too.",
+ "272 of 999 good reviews and 147 of 989 bad ones have a word for music or sound, 119 and 79 one for voices or accents (word hits, not opinions). Of 14 bad ones read, 10 praise the music or the sound."),
+("34 bad and 5 good reviews complain of loud or repeating music (own count with search words).",
+ "At least 26 bad and 4 good reviews complain of loud, drowning or repeated music or sounds (34 and 5 word hits, all read; one of the others, P552, says that the repeated music is not annoying)."),
+])
+edit('07-controls-and-interface.md',[
+("| Use the watch, choose | left mouse button | N750 |",
+ "| Use the watch, choose | left mouse button; the space bar works too | N590, N750; P299, N9 |"),
+("N243 (2020), N762, N942 (2026);", "N243 (2020), N762 (2025), N942 (2026);"),
+("| Find the page for lost people | end of each chapter, once all scenes of it are known (P694) | Often overlooked |",
+ "| Fill in the people who vanished | their own page at the end of the chapter, once all scenes of it are known (P694; rules in 01, \"People who vanish\") | Nobody tells you that they count too (N112) |"),
+("94 bad and 62 good reviews name sickness (own count) |",
+ "About 80 bad and 40 good reviews name sickness as a trouble (83 and 49 hits of a strict word list; 15 of 16 and 23 of 30 read mean it) |"),
+("Notes. 74 bad and 90 good reviews name notes (own count); P843 names trouble with faces and names |",
+ "Notes. 74 bad and 90 good reviews have a word for notes (word hits). Of 20 read on each side, 10 bad ones miss a place for them or dislike having to keep them; 13 good ones speak of their own notes on paper, two of them (P324, P859) miss them in the game. P843 names trouble with faces and names |"),
+("| Fear | Still pictures, no sudden attack (P275) | A warning about giant spiders (N620) |",
+ "| Fear | Still pictures, no sudden attack (P275, P583) | A warning about giant spiders (N620). What startles is the sound: violins with a sudden skeleton (N977), a cymbal (P740), the two notes at each find (P290) |"),
+])

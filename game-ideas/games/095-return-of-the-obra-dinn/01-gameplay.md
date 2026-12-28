@@ -41,7 +41,7 @@ The watch is called Memento Mortem (P141, P183). A skull sits on its face.
 | How you know | It comes into the hand by itself and trembles; flies circle over remains that are hard to see | N71, P455, P10 |
 | What the hands show | Chapter and part: at 7:20 you are in chapter VII, part 4 | P265, P946 |
 | What happens | Black screen with the sounds and lines of the last seconds, shown as text without names; then the frozen moment with music | P272, P299 |
-| How large the scene is | Mostly a room or part of a deck, closed by walls, doors or an invisible border; some scenes cover several decks, and the best clue may be a floor below the death | P280, P67 |
+| How large the scene is | Mostly a room or part of a deck, closed by walls, doors or an invisible border; some scenes cover several decks, and the best clue may be a floor below the death. The borders are uneven: in one scene you can walk on the water, in another you can't pass a person; now and then you can walk through an object | P280, P67, N250, P43 |
 | Bodies inside a scene | If another body lies in the frozen moment, the watch works on it too and leads one death further back | N57, P74 |
 | How to leave | Walk through a door of light | N79, N587, P493 |
 
@@ -60,22 +60,39 @@ The book is the menu, the map, the notepad and the judge.
 | Foreword | Written by the sender: Henry Evans, once the ship's surgeon, one of the 60. He asks you to fill in the book and to send it to an office for French affairs in Morocco. Both facts are clues (P162, P207, P242, P781, N532) |
 | Sea map | The voyage from England past Madeira and the Canary Islands, with a diamond at each event and a line that turns back (003-voyage-map-with-magnifier.jpg) |
 | Plan of the ship | All decks with the names of the rooms; crosses for found remains; in the page of one scene the way of the people (N322, N672, P607) |
-| Crew list | 60 numbered names with rank and country (N103, P264). The numbers are also the numbers of the hammocks |
+| Crew list | 60 numbered names with rank and country (N103, P264). The numbers are also the numbers of the hammocks, with one strange exception (see "Kinds of clues") |
 | Drawings | Three group pictures by the ship's artist: life at sea, "Justice at Sea" and "Formosan Royalty" (004-sketches-of-the-people-aboard.jpg; N266, P893). Together they show every face |
 | Word list | Sailors' words, for instance what a topman or a steward is (P56, P769) |
 | Ten chapters | Two pages for each scene, empty until found |
+| Page of the vanished | At the end of a chapter out of which people have disappeared (P242, P694); see "People who vanish" |
 
 **A page of one scene** shows the place on the plan, the spoken lines, the portrait of the dead, and the big drawing in which everyone who was near is lit up (P26, N234, N805). A cross before a line means that the dying person said it (P265, P924, P946, P984). Foreign lines are given in the original and in translation (P70, P583).
 
-**What the game fills in by itself:** the place, the words, the number and faces of the people present, and in which scenes each person appears.
+**What the game fills in by itself:** the place, the words, the number and faces of the people present, and in which scenes each person appears. The number is a clue too: when ten people are present and two of them fly through the air, too far off to be zoomed in on, P583 names the other eight and so has fewer left to choose from.
 
-**What you fill in:** the name, the fate and the doer. You may also set a place-holder such as "this seaman", "unknown officer" or "unknown passenger" (N345, P265, P600, P880). A place-holder is only your own note, never a right answer. There is no place-holder for a nation such as "a Russian" (N345).
+**What you fill in:** the name, the fate and the doer. You may also set a place-holder such as "this seaman", "unknown officer" or "unknown passenger" (N345, P265, P600, P880). A place-holder is only your own note, never a right answer. There is no place-holder for a nation such as "a Russian" (N345). A dead person whom you see in somebody else's scene can't be filled in before that person's own scene has been found (N45, N980).
 
 **Faces.** Zoom in on somebody and the drawing comes up with that person's face lit (014-person-linked-to-crew-drawing.jpg). Until the game thinks you have seen enough, the portrait stays blurred. When it turns sharp, you can solve it with what you have already seen (N223, P55, P90, P446). That is the game's only hint. If many faces are sharp and nameless, you have overlooked something.
 
 **Difficulty marks.** Each person has one to three small marks for how hard the name is to find. Players call them diamonds (N223), triangles (N627) and arrows (N738). One mark is not always easy (N738, N769), and some of the three-mark persons can be found only by ruling out the others (P300).
 
-**Bookmarks.** You can mark one person, and all pages with that person get a ribbon (N147, N398, P107). It is the best tool for part two, and many never understood it (N624, P924).
+**Bookmarks.** You can mark one person, and all pages with that person get a ribbon (N147, N398, P107). It is the best tool for part two, and N624 and P924 understood it late or never.
+
+## People who vanish
+
+Not everybody has a scene. 60 people stand against 44 to 49 scenes: about ten leave no body on board and are never the dead person of a scene (N878; also N513). They have to be solved all the same, by rules of their own.
+
+| Rule | Detail | Source |
+|---|---|---|
+| Where they stand | On a page of their own at the end of the chapter. It says how many are missing, for instance: four stray souls vanished during the events of this chapter, their fates are described here (translated from Polish). One player was told of seven, another speaks of seven drowned by the kraken in one scene | P242, P694, N87, N386 |
+| When it can be filled in | Only when all scenes of the chapter have been seen. So you must take notes or come back | P694 |
+| Where the proof is | At the edge of other people's scenes: a boat thrown up in the distance, somebody falling from the rigging, an arm of the kraken close to a man, two people in the air who can't be zoomed in on | P13, N112, N828, P583 |
+| Or in what others say | The bosun asks for "his Frenchman" and hears that he was torn apart; no scene shows it | N103, N18 |
+| What to enter | A beast, drowned or alive somewhere is right nine times out of ten by P723's guess, a murder hardly ever; P639 first enters "drowned" for everybody who disappears without reason. The game is lenient with them (P723) | P723, P639 |
+| Boats | Several groups leave by boat. For one of them the book tells where they are now; for the others the answer that they fell into the sea was accepted | N115, P207 |
+| What can go wrong | "Devoured" was wrong where "drowned" was right (N422); one man had "fallen overboard" and his neighbour had "drowned" (P453) | N422, P453 |
+
+The game doesn't say that these people must be solved too, nor that most of them did not escape but died beside the ship (N112). For N828 and P83 it stays guessing. P600 found them a nuisance at first and later a pleasure of their own, because their clues are spread wider than those of a normal scene.
 
 ## The answer: one sentence
 
@@ -83,7 +100,7 @@ A fate is a sentence with up to three gaps.
 
 - **Who.** One of 60 names.
 - **What.** A list over three pages with about 30 to 50 kinds of death (P61, P405, N236, N428), plus "alive" with about ten places to pick from (N428). A fate may also stay "unknown" (P335).
-- **By whom.** A person, a beast or an enemy; some fates, such as drowning, have no doer (N332).
+- **By whom.** A person, a beast or an enemy; some fates, such as drowning, need no doer (N332), though a beast may stand there too (N422).
 
 The weapon is part of the answer: a shot from a hand gun is another choice than a shot from a cannon. Knife means every short blade, sword every long one, also a cutlass (P164, P185, P297). Only the weapon counts and not whether the wound is a stab or a cut (P90).
 
@@ -107,14 +124,14 @@ Near the end fewer than three may be left, and then fewer are needed (N949, P518
 
 | Kind | Example | Source |
 |---|---|---|
-| Name spoken aloud | A boy is called by name as he dies; "John" is the only John on the list | P391, P609 |
-| Rank spoken aloud | "Captain!" and there is only one captain | P962 |
+| Name spoken aloud | A cadet is called by name as he dies (P609); a man is called "John", and there is only one John on the list (P391). Whether that is the John Davies of P240 is a guess, see 02 | P391, P609 |
+| Rank spoken aloud | "Captain!" and there is only one captain | P963 |
 | Nickname | Nick stands for Nichols, Charlie for Charles, Peter may be in the list only as a first name while "Peters" is a family | P860, P762 |
 | Family | A sailor says that his brother was crushed: two sailors with the same family name; there are two pairs of relatives | P27, P392, P762, N663 |
 | Language | Three men play cards and speak Russian, and there are three Russians aboard | N490, P429 |
 | Accent | The only Scot; the German word of an Austrian | N86, P958 |
 | "My Frenchman" | A dying man asks where his Frenchman is. The only Frenchman is the bosun's mate, so the man is the bosun | N103 |
-| Hammock number | An arm with a tattoo hangs out of hammock 37; the crew list says who number 37 is | P207 |
+| Hammock number | An arm with a tattoo hangs out of hammock 37; the crew list says who number 37 is. One exception: a hammock is marked "X" and belongs to number 52. N130 took the X for a ten, P600 puzzled over it too, and nobody explains it | P207, N130, P600 |
 | Empty hammock | Hammocks of the dead are taken down, so a gap also tells something | N738, N955, P225, P651 |
 | Tattoo | The man with rings on his skin comes from New Guinea | N103, P860 |
 | Shoes | Four Chinese topmen look alike, but each wears other shoes; one scene shows shoes sticking out of the beds | N446, N633, P467, P531, P581 |
@@ -123,7 +140,7 @@ Near the end fewer than three may be left, and then fewer are needed (N949, P518
 | Room | The man who hides in the purser's office is the purser | N878, P454 |
 | Company | A steward stands beside the officer he serves; the assistant beside the surgeon | P7, P207, P298 |
 | Place in the drawing | Stewards, officers, topmen and seamen stand in groups | P244, P417, P958 |
-| Wedding ring | One of two women wears a ring, the other is listed as "Miss" | N358, P393 |
+| The two women | One wears a wedding ring, the other is listed as "Miss" (P393, N358); one holds a gun in a scene (N949); the list gives married women with their maiden names (N823) | N358, N823, N949, P393 |
 | Line of a bullet | Four men shoot at a condemned man, only one line of air ends in his body | P334, P960 |
 | Direction of a voice | With headphones you hear from which side somebody speaks | P411, P453 |
 | The book itself | The foreword and the address in Morocco tell where four people live now | P67, P207 |
@@ -138,6 +155,11 @@ A good example of the whole chain is told by P207: a topman who is dead in one c
 | After the first tour | 6 (N4), about 15 (P510, P769), about 20 (P55, P370) | "This is impossible" |
 | Names, ranks and languages used | 30 to 40 | The best hours; each solved person makes others easier |
 | The last 10 to 20 | sailors, topmen, stewards, two women | Pride for those who found the hammocks and shoes, trial and error for the others |
+
+**Two key scenes.** Two scenes matter more than all others, because the crew's hammocks with their numbers can be seen in them (P67):
+
+1. Chapter II, part 1: two sick Indian seamen, and around them a Russian with a pipe, a tattooed arm, the Chinese with their different shoes.
+2. Chapter VII, part 2: the artist dies above, and a whole deck below him, which has nothing to do with his death, shows who sleeps where. Who looks only at the dead man misses it.
 
 Whether all 60 can be deduced is an old quarrel. Yes, say P90, P225, P748, P801 and many more, and some explain it person by person. No, say N103, N130, P420 and P556: some pairs come down to a coin. The game itself says that some answers must be drawn from incomplete information (N411, P748).
 
