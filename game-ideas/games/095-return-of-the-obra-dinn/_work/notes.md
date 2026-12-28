@@ -306,3 +306,14 @@ Facts:
 - P962/P963; P969 "Two Maybes and a Chinese Guy". P978(ja) followers; slow until ~5 h. P980 too many bald men. P981 Alt+Enter window + anti-sickness mod.
 - P984(zh) mods: teleport, refined Chinese, AntiMotionSickness by Jobus0. "Rigging" mistranslated as "lock".
 - P986 on sale only 2-3 times per year, rarely in seasonal sales. P990 flash in the distance when boarding = mermaid's shell?; carpenter dies pulling trigger. P991 officer killed by cannon misfire: shot by cannon or explosion? pusher or lighter? P999 wants adjustable number of confirmations.
+## WebSearch, 11 calls (2026-12-28; titles/addresses only, no page opened)
+- Consoles: Engadget 2019-10-04 "'Return of the Obra Dinn' comes to consoles on October 18th"; Gematsu "for PS4, Xbox One, and Switch launches October 18"; GameSpot 1100-6470293 "One Of 2018's Best Games Comes To PS4, Xbox One, And Switch This Month".
+- IGF: pcgamer "takes grand prize at the IGF Awards"; GlobeNewswire 2019-03-21 "Wins the Seumas McNally Grand Prize at the 21st Annual Independent Games Festival Awards"; gamedeveloper (20 March 2019).
+- BAFTA 2019: gamesradar "nominations are in: God of War and Obra Dinn lead the pack"; bafta.org nominations-winners-2019 (title "ARTISTIC ACHIEVEMENT", winner not in title). MIT media "leads the 2019 IGF nominations".
+- TGA 2018: only general winner lists; no title names Obra Dinn. (reviews P61, P116, P514, P723: best art direction)
+- Sales: levvvel "How many copies did ... sell?" (no number); PCGamesN "Seven years after release, my favorite detective game of all time just set a new Steam record out of nowhere" (steam-sale-2025); gamedeveloper "Why Lucas Pope didn't market..".
+- pcgamer "Everything changed between Return of the Obra Dinn's demo and launch"; pcgamer "Lucas Pope on the challenge of creating Obra Dinn's 1-bit aesthetic"; blog.playstation.com 2019-10-17 "How Lucas Pope created the unique 1-bit art style"; gamedeveloper "For Lucas Pope, Obra Dinn was a bunch of appealing design problems", "The trials and technical triumphs of Obra Dinn"; "Lucas Pope and the rise of the 1-bit 'dither-punk' aesthetic".
+- ESRB page https://www.esrb.org/ratings/37213/return-of-the-obra-dinn/ exists, rating not in title. GOG shop page exists.
+- Soundtrack: lightintheattic "return of the obra dinn original game soundtrack"; vgmdb album 101705.
+- Collector's Edition: Limited Run #355 (PS4), Switch Limited Run #78; limitedgamenews 2020-07-23.
+- TV Tropes headscratchers title: "How did Nichols' group manage to steal both the passengers and the chest without confronting the second bodyguard?" ; guides: gameranx, commonsensegamer, ludo.guide crew list, gameplay.tips.
