@@ -20,7 +20,7 @@ No money, no shop in the game, no experience points, no crafting, no upgrades (P
 
 - **The log is the level bar.** Cards appear in colours by topic; question marks and orange stars show what is still open (P705, picture 016). It is the best-liked single tool (file 08, point 7).
 - **Skill grows too.** In the first hours players crash at each landing; later they land by hand on the Sun Station "for fun" (P309, P852).
-- **Places come back in a new light.** A thing seen in hour one (cacti, a broken roof, a cyclone) turns out to be a door in hour fifteen (P997).
+- **Places come back in a new light.** A thing seen in hour one (cacti, a broken roof, a cyclone) can turn out to be a door many hours later (P997); another player saw the whole picture only about 15 hours after the start (P856).
 - **Fear turns into knowledge.** Players who hated the fish drift past them calmly once they know the rule (P852, P353).
 
 ## 3. Order and gates
@@ -38,13 +38,13 @@ Order that one full guide recommends: Giant's Deep first, then Ember Twin or Bri
 
 ## 4. Pace
 
-| Phase | Hours (typical) | Feeling | Risk |
+| Phase | Hours (rough estimate from the reviews) | Feeling | Risk |
 |---|---|---|---|
 | Village and first flights | 0 to 2 | funny, clumsy | nausea, no idea what to do; a quarter of the negative reviews come from under 3.0 hours |
 | Tourism | 2 to 6 | a wonder on each planet | boredom; one says the first five hours are hard (P856) |
 | The net closes | 6 to 15 | a new link every loop | dead ends, same flight again |
 | Last hard doors | 15 to 25 | few cards left, all difficult | waiting, repeating; many read a guide here (N668, N276) |
-| Final loop | half an hour | fear, then calm | failing at the fish in the last stretch; each try costs at least five minutes (N153). One gave up at the steering there and watched the end as a video (N22) |
+| Final loop | at most 22 minutes to the jump, then the scenes at the Eye (about half an hour in all is a guess) | fear, then calm | failing at the fish in the last stretch; each try costs at least five minutes (N153). One gave up at the steering there and watched the end as a video (N22) |
 
 A Japanese player describes the curve well: because the order is free, only the hard riddles are left at the end, and the way there brings more pain than joy (N668, summed up in own words).
 

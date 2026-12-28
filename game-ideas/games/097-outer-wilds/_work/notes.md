@@ -338,6 +338,7 @@ STATE: next = write files 00-12.
 The "x of 10 meant it" figures are rough readings of random samples (two samples gave slightly different results); in file 08 they are given as ranges.
 
 ## Problems and blockers
+- **State at the end (2026-12-28): done.** Check 1: 12 gaps, check 2: 4 gaps, all mended; check 3: PASS, its three rows put in. No outside page could be opened. Whoever works with open web access can settle: the exact minute the Ash Twin Project opens, where the Prisoner's words are spoken, the name of the quicksand chamber, what the achievement Tubular asks for and which endings make up the six, the hidden achievements, pad buttons on PlayStation and Switch, the options menu, team size, sales, the add-on's own price, and the English names marked with a ring.
 - No website can be opened from this computer (network refuses all), so no wiki, guide, interview, press review or PCGamingWiki page was read. 11 of 12 searches used; only titles and addresses count, marked "(title only)".
 - Only 62 candidate pictures were collected; 49 kept by the first writer, 52 after the first repair (050 to 052 added: eclipse with all small worlds, Esker's camp with both Twins, observatory and ship from below). Missing: the ground of both Twins, map screen, options, model rocket, Sun Station, Vessel, Ash Twin Project (list in images/index.md).
 - 035 is the only inside view of The Stranger and has colours changed by the player.
