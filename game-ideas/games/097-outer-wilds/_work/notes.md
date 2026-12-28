@@ -333,3 +333,17 @@ Keys seen in pictures: keyboard: right mouse scout launcher, Y signalscope, F fl
 ## Searches (11 of 12 used; only titles seen): see 12-sources.md. Done 2026-12-28.
 Titles that carry facts: Switch "Archaeologist Edition for Switch launches December 7" (gematsu, address 2023/11); PS5/Xbox Series upgrade "September 15th" (engadget, address 2022); Japan retail "本日(10/24)発売" (famitsu, address 202410); DLC words in gameranx titles: "Hidden Gorge", "Abandoned Temple code", "all three Forbidden Archives", "Hidden World", "Sealed Vault"; "Hotshot" and "Beginner's Luck", "Archaeologist" achievement pages (trueachievements).
 STATE: next = write files 00-12.
+
+## Theme counts, corrected wording
+The "x of 10 meant it" figures are rough readings of random samples (two samples gave slightly different results); in file 08 they are given as ranges.
+
+## Problems and blockers
+- No website can be opened from this computer (network refuses all), so no wiki, guide, interview, press review or PCGamingWiki page was read. 11 of 12 searches used; only titles and addresses count, marked "(title only)".
+- Only 62 candidate pictures were collected; 49 kept. Missing: both Twins, map screen, options, model rocket, Sun Station, Vessel, Ash Twin Project (list in images/index.md).
+- 035 is the only inside view of The Stranger and has colours changed by the player.
+- Hidden achievements: only 5 of 24 could be proven from reviews.
+- The add-on is thinly covered in the saved material (about 147 of 1,997 reviews name it, few describe it).
+- About 25 English place names stand only in a Chinese walkthrough; translated and marked with °.
+- Reviews contradict each other on: turning direction of the special cyclone, music after the core is taken, time at which the tower falls, first release 28 or 29 May 2019.
+- News posts were saved shortened; the end of patch 16 and of three posts from 2018 is cut.
+STATE: files 00-12 written; next: savepart, reread for contradictions, final report.

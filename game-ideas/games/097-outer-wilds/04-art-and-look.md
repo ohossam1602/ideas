@@ -74,3 +74,57 @@ The add-on tells its past in slides and visions painted by hand, with ragged rou
 | Few colours per place | Memory: players say each world is a memory anchor (P574) | Lamp flicker, black parts | Eyes get tired (N782) |
 | Violet = readable | You never search for the use button | Read text glows again in each loop | You can't see what is new (N74, N652, P654) |
 | Things that look functional and are | Wires and pipes really lead somewhere (P531) | Symbols of the moon locator | Hard to see (N775) |
+
+## 9. Technique, and what looks dated
+
+- Made with Unity (P28). The whole system is lit and moved in real time; there are no prepared pictures for the sky (P53, P531).
+- Pictures per second: fixed at 60 unless a hidden file is changed (file 07). Good cards reach 75 to 100 and more at 1440p (P152, P522); weak chips with shared memory 20 to 35 (P313). Giant's Deep with its clouds and sea is the heaviest place (N965).
+- Dated today: blurry grass and ground close up (P313), stiff faces (P443), hard edges and small gaps between rocks, items that float or stick in each other; patch 14 and 16 mended many of them (news). The Switch version is softer still (P625).
+- Timeless: outlines, colours, light and the clockwork in the sky.
+
+## 10. Which picture shows what
+
+The short numbers above stand for these files.
+
+| File | Look here for |
+|---|---|
+| `001-waking-at-the-first-campfire.jpg` | first fire, one warm light in the blue-green night |
+| `004-village-crater-and-observatory.jpg` | village bowl, curved ground, low sun |
+| `005-villager-in-a-deck-chair-dialogue.jpg` | patched clothes, big hands, flat bright scarf |
+| `006-hearthian-face-through-the-signalscope.jpg` | face from near: spots, four orange-rimmed eyes |
+| `007-painted-hearthian-in-a-vision.jpg` | painted vision with ragged edge |
+| `009-inside-the-ship.jpg` | cabin: wood, straps, tape, every tool in its place |
+| `010-ship-parked-on-a-nomai.jpg` | grey fog of the Quantum Moon, ship's leg, green coat of Solanum |
+| `011-esker-at-the-lunar-outpost.jpg` | house on stilts, chair, planet before the swollen sun |
+| `012-riebeck-playing-the-banjo.jpg` | heavy suit, banjo, violet crystals |
+| `015-translating-nomai-spirals.jpg` | translator box, violet-blue spirals, read line grey |
+| `016-ship-log-in-rumour-mode.jpg` | log as a net of coloured cards |
+| `017-cockpit-far-outside-the-system.jpg` | cockpit, target ring in green and red |
+| `018-pause-menu-under-water.jpg` | orange pause menu over the dark sea |
+| `020-warning-using-oxygen-as-propellant.jpg` | turquoise display, red giant, lava moon |
+| `021-snowfield-under-the-dying-sun.jpg` | white field, pink sun mirrored on the ground |
+| `022-southern-observatory-cyclone-models.jpg` | two cyclone models in the ice hall |
+| `023-above-the-black-hole-of-brittle-hollow.jpg` | black circle below the boots |
+| `024-hanging-city-spire-and-the-black-hole.jpg` | spire of violet rock pointing at the black hole |
+| `025-nomai-building-at-the-white-hole.jpg` | white hole with floating ruins |
+| `026-red-sun-and-comet-from-a-drifting-roof.jpg` | three colours: black, red, violet |
+| `027-gabbro-floating-over-the-hammock.jpg` | Gabbro in the air above the hammock |
+| `028-anglerfish-in-the-fog.jpg` | anglerfish with trees in its mouth |
+| `029-anglerfish-beside-the-cockpit.jpg` | fish at the window, red door light ahead |
+| `030-between-two-sets-of-teeth.jpg` | between two jaws |
+| `031-interloper-close-to-the-sun.jpg` | comet beside the sun |
+| `032-on-the-comet-with-its-tail.jpg` | blue tail over the ice |
+| `033-nomai-skeleton-before-the-sun.jpg` | Nomai skeleton with skull horns before the sun |
+| `034-cross-shaped-machine-with-white-light.jpg` | cross-shaped machine of the third people |
+| `035-the-stranger-ring-world-inside.jpg` | ring world, land between two windows |
+| `036-ringed-planet-over-the-dream-world.jpg` | ringed planet in the dream sky |
+| `037-owl-elk-caught-in-the-beam.jpg` | owl-elk in stripes, green lantern with blue flame |
+| `038-owl-elk-before-the-fireplace.jpg` | black outline with white eyes before a fireplace |
+| `040-own-shadow-in-the-projector-light.jpg` | own shadow on a projector picture |
+| `041-supernova-from-the-cockpit.jpg` | supernova as a white ball with a blue front |
+| `042-supernova-front-hits-the-ship.jpg` | the front fills the window |
+| `043-sun-as-a-ball-of-sparks.jpg` | star as a ball of sparks |
+| `044-remains-of-the-sun-with-esker-still-playing.jpg` | only a cloud of sparks is left |
+| `045-last-campfire-with-everyone.jpg` | last fire, ball of smoke with a new sky |
+| `048-painted-solar-system-over-the-woods.jpg` | title painting |
+| `049-painted-solar-system-with-the-owl-elk.jpg` | title painting with an owl-elk |
