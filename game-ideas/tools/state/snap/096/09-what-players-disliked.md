@@ -1,10 +1,10 @@
 # Papers, Please: what players disliked
 
-**How this was made.** 999 thumbs-down reviews with text were read whole (the game has 2,196 on Steam; this is the most helpful part from ten periods, 2013 to 2026). Each got letters for its complaints, often several. "n of 999" is the number with that letter. 97 are only jokes, slogans or no real complaint. Named besides are drawbacks from the 1,000 thumbs-up reviews (155 name at least one). Half of the unhappy players had less than 2.2 hours when they wrote, 268 less than one hour, 71 took their money back.
+**How this was made.** 999 thumbs-down reviews with text were read whole (the game has 2,196 on Steam; this is the most helpful part from ten periods, 2013 to 2026). Each got letters for its complaints, often several. "n of 999" is the number with that letter. 97 are only jokes, slogans or no real complaint. Named besides are drawbacks from the 1,000 thumbs-up reviews (about 155 name at least one). Half of the unhappy players had less than 2.2 hours when they wrote, 268 less than one hour, 71 took their money back.
 
 **Press.** No press review could be opened, so this file holds players only.
 
-**The mood over time** never broke: 92 to 100% positive in every month since August 2013 (Steam review history). The faults below are steady, not the work of one bad update.
+**The mood over time** never broke: 91 to 100% positive in every month since August 2013 (Steam review history). The faults below are steady, not the work of one bad update.
 
 ### 1. Boring and repetitive
 
@@ -49,7 +49,7 @@
 ### 6. Shortcuts for sale
 
 - **Why:** Comfort that belongs to every program is sold as progress. And it is the only thing for sale in the booth.
-- **What exactly:** Space, Tab and bookmark cost credits; the double click is a nuisance and can't be undone (N586, N810).
+- **What exactly:** Space, Tab and bookmark cost credits; the double click is a nuisance and can't be undone (N586).
 - **How often:** Not coded on its own; found in at least 9 reviews: N95, N158, N186, N268, N489, N732, N931, N955, P114.
 - **Quotes:** "Keyboard shortcuts that you don't have to pay for!" (N268).
 - **For a new game:** Shortcuts free from the start; sell new abilities and beauty.
@@ -97,7 +97,7 @@
 ### 12. Too much to keep in the head
 
 - **Why:** Dozens of cities, districts and seals, with a rulebook that must be leafed through.
-- **How often:** 43 of 999. Many good players print lists (P263, P783, P911, N131).
+- **How often:** 43 of 999. Players who go on write or print their own lists (P263, P783, P911, N131).
 - **What exactly:** From 10 to 20 points a person (N196, N495).
 - **Quotes:** "impossible to remember all potential issues" (N679). "it is entrely a matter of memorisation" is how N262 sees it.
 - **For a new game:** A self-made pin board inside the game: what you look up often stays at hand.
@@ -114,7 +114,7 @@
 
 - **Why:** Partly real rule quirks, partly things the player overlooked; the slip doesn't show the place.
 - **How often:** 33 of 999 (2013 to 2026). How many are true faults can't be proved.
-- **What exactly:** Outdated passports refused and still fined (N172, N205), wrong picture but right fingerprints (P473), solved doubt and still a slip (N918). The Jorji case on day 29 can't be done without a slip (N895), and one forced card also spoils a clean run (P873).
+- **What exactly:** Outdated passports refused and still fined (N172, N205), wrong picture but right fingerprints (P473), solved doubt and still a slip (N918). The Jorji case on day 29 can't be done without a slip (N895), and one forced card also spoils a clean run (P873). Whoever is arrested on the days of seizing must lose the passport into the drawer first; if the guards take it along, there is a fine (P275).
 - **Quotes:** "You pass a imigrant with 100% matching info, than receive a violation." (N179).
 - **For a new game:** Show the exact place of the mistake, with both papers side by side.
 

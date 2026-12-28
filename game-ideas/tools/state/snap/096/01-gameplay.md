@@ -9,7 +9,8 @@ The screen never changes (`002-day-1-empty-booth.jpg`):
 | Top | The yard from above: the black queue at the left, your booth, the way through, guards and the wall at the right | Shows who leaves, who is led away, and attacks |
 | Bottom left | The window with a height scale, the counter, clock and date, loudspeaker, slots for bulletin and rulebook, weight display, a counter of people | Here papers arrive and go back |
 | Bottom right | The desk, "Drag documents here" | Papers grow to full size and can be read |
-| Right edge | The stamp bar; later the drawers for seized passports and weapons | Pulled out with the mouse |
+| Right edge | The stamp bar; during an attack, and only then, the drawers of the two rifles (`013`, P151) | Pulled out with the mouse |
+| Bottom edge of the desk, late in the game | The drawer for seized passports. Its frame shows in `008`, `010` and `013` and is not there on days 4 to 14 (our reading of the pictures) | Passports are dropped in |
 | Bottom right corner | The red button | Switches inspect mode on and off |
 
 One player measures the usable play area as about half the screen (P326), another counts room for three papers before they overlap (N782).
@@ -68,12 +69,12 @@ Without this step there is no detaining and no search, and many beginners never 
 | Inspect mode | Day 2 | P143, P343 |
 | Page of valid seals, for the permits | About day 4 | rulebook page of seals open in `011` (day 4) |
 | Detaining, with a share from the guard | Offered by the guard on day 8 in one diary | P178 |
-| Search picture | After attacks by Kolechians; day 9 in one report | P85, N843 |
+| Search picture | After attacks by Kolechians (two of them, says N782); day 9 in one report | P85, N782, N843 |
 | Fingerprints | Later in the game; day not found | P85 |
-| Wanted sheet | Seen on about day 13 | `006` |
+| Wanted sheet | Seen on day 14 (the picture is dated 6 December) | `006` |
 | Dart rifle (gold key) | Day 15 or 16 | P178, P214 |
 | Sniper rifle (silver key) | Day 23 | P214, P722 |
-| Drawer for seized passports | When confiscation begins | P151, Steam news 2022-11-27 |
+| Drawer for seized passports | Its frame is there on day 25 (`013`), so before the general seizure of day 29 (our reading) | P151, Steam news 2022-11-27 |
 
 ## Pay, fines, errors
 
@@ -81,7 +82,36 @@ Without this step there is no detaining and no search, and many beginners never 
 - First and second mistake of a day: only a warning. The third costs 5. After that sources differ: 5, 5, 10, 15, 20 (P50) or five more each time (P494, P813). The fine grows in both.
 - Both kinds of error count: letting in someone wrong and refusing someone right (P304).
 - From some point detaining pays: 5 credits for every two people, handed over by the guard (P50). So the wise player arrests instead of refusing (P530), and several find that bad for the story (N200).
-- A good shot at a runner pays; N860 names 20 credits for a hit and 10 for a miss.
+- A good shot at a runner pays; N860 names 20 credits for a hit and 10 for a miss. P932 fired into the air on purpose to collect it.
+- **Seize first, then detain.** On the days when passports must be seized, the passport of a person you detain has to go into your drawer before the guards come. Otherwise there is a fine, although the guards take the paper along with the person (P275).
+
+## Rent, food, heat, medicine
+
+The evening page (`007`) is the engine behind all the hurry. Rent has no tick box, food and heat have one.
+
+| Left out | What follows | Source |
+|---|---|---|
+| Rent | Can't be left out. Who can't pay it ends in debt and in prison | P475, P494 |
+| Heat | The family is cold, then falls ill | P85, P475, P494 |
+| Food | Hungry, then ill (after two days for N736), in the end dead | P85, P475, P537, N736 |
+| Medicine, 5 credits a head | The sick get worse and die, one after the other | P475, P494, P549, P585; price P151 |
+| All of them dead | The game is over: the state has no use for a man alone and takes the job away | P475, P85, P585 |
+
+Four round badges show how each one is (`007` shows "OK"; the other words are not in a picture). With food one day and heat the next the family lives; usually only the son falls ill (P57), and his medicine is the one cost that stays (P530). How many days without food or heat a person lasts is not found: P549 lost first the others and then the wife after a few poor days, N147 had cut everything from the start and was out on day 4.
+
+## An attack, step by step
+
+Attacks come on fixed days (N200) and end the working day. Put together from `013` and the reviews named:
+
+1. **Alarm.** Somebody jumps the border and runs through the yard (P120, P250). The window is barred by slats, desk and booth go dark, only the yard stays light (`013`).
+2. **The weapon box.** Only now does it appear at the right (P151). Each rifle has its own drawer and lock: the gold key fits the dart rifle, the silver one the sniper rifle (P214). In `013` the gold key is in its lock and the lower drawer, with a small rifle on it, is still shut.
+3. **The key** has been given to you before (P151) and lies on the desk among the papers. It must be dragged to the lock with the mouse. That went wrong for N379 and N513, whose key would not follow the pointer or dropped to the far left. P57 advises to keep it at the right side of the desk.
+4. **Aiming.** A black square with fine cross lines moves over the yard (`013`), over runner, guards and queue alike: hitting a guard or a traveller is an ending of its own (02). Which button fires is not told (the mouse button; guess).
+5. **Ammunition.** Three darts lie in the drawer (`013`). P76 had none left when three attackers came. P148 says that real bullets can be used once the darts are gone. P569 tells only that a deadly weapon follows the sleeping darts later, so P148 may mean the second rifle (guess).
+6. **Speed.** The shot has to come before the throw. The figure at the window reacts slowly, says N931; whoever is deep in papers misses the moment (N860); N939 aims ahead of the runner, never hits and starts the day anew after each miss. N759 finds that the shooting doesn't fit the game at all.
+7. **Too late.** The grenade falls among the guards. P250 and P364 lost three guards or the whole group, among them the friend (05). Then the page of the evening comes with the little that was earned.
+
+Before day 15 there is no rifle, and one can only watch the guards, who fired too late for P120 and N909.
 
 ## Ways to lose
 
@@ -103,11 +133,11 @@ There is no point of no return: any earlier day can be loaded (P643). Winning me
 Two kinds of people stand in the queue, and that explains why reviews contradict each other:
 
 - **Scripted people** come on fixed days with fixed words (P60, P494): the guard's love, the supervisor's friend, the old smuggler, the murderer and the father.
-- **Random people** get their face, name and faults from chance (P343, P649). After a new rule comes in, faults against it are frequent for a day or two and old faults fade; after day 20 wrong cities are almost gone (N157, N200).
+- **Random people** get their face, name and faults from chance (P343, P649). N759 never met one with two faults at once and so stopped searching after the first. After a new rule comes in, faults against it are frequent for a day or two and old faults fade; after day 20 wrong cities are almost gone (N157, N200).
 
-They speak in short lines, sometimes correct themselves, insult you, beg, thank you. They notice the booth: with the ministry's plaque on the wall the sick man no longer dares to offer a bribe (P530), a family picture is talked about by one passer-by (P117), and a child's drawing gets "My dog can do better" (P786).
+They speak in short lines, sometimes correct themselves, insult you, beg, thank you. They notice the booth: with the ministry's plaque on the wall the sick man no longer dares to offer a bribe (P530), a family picture is talked about by one passer-by (P117), and a child's drawing gets "My dog can do better" (P786). The man who insults the drawing says sorry if he is let in and rages if he is not (P530); P117 never found a fault in his papers. The next morning's newspaper reacts to what one did (P117, P343): P51 and P261 read about people they had let in.
 
-Guards shoot by themselves but badly. Since attacks are scripted, refusing everybody does not prevent them (N116, N200). An attack closes the booth and cuts the day's income (N860, P85).
+Guards shoot by themselves but badly (P51, N909). Since attacks are scripted, refusing everybody does not prevent them (N116, N200). An attack closes the booth and cuts the day's income (N860, P85).
 
 ## Timing and difficulty
 
@@ -125,7 +155,7 @@ Guards shoot by themselves but badly. Since attacks are scripted, refusing every
 4. **1:10** Empty booth, one bulletin of four pages: stamp and return; citizens only; "Deny all foreigners" (`002`).
 5. **1:40** First traveller. Nothing to check but the country on the passport. A beginner may not find the loudspeaker or the stamp bar; the text at the desk only says "Drag documents here" (N523).
 6. **about 6 to 10** First evening page. Money is short at once; the player learns that food and heat cannot be paid every day.
-7. **Day 2** The bulletin introduces inspect mode; foreigners may enter with a passport. This is where 69 of 999 unhappy reviews see too little explanation.
+7. **Day 2** The bulletin introduces inspect mode; foreigners may enter with a passport. Near the end of the shift comes the first attack, a grenade among the guards (P120). This is where 69 of 999 unhappy reviews see too little explanation.
 8. **Day 3** Entry tickets. An old man comes with no passport at all: "Arstotzka so great, passport not required." (P99). To send him off you must point at the rule and the empty counter. At least eight players thought the game was broken here (09-7).
 9. **Day 4** The old man is back with a passport drawn by hand (`011`). By now the player knows enough to laugh.
 
@@ -136,13 +166,13 @@ Guards shoot by themselves but badly. Since attacks are scripted, refusing every
 - One rule a day, told by the bulletin, then met at once in the queue (P143, P696: "cleverly allows the player to understand how to read/check each document before allowing the player to fail").
 - The rulebook always holds the truth, so nothing must be learnt by heart, only looked up slowly.
 - The citation names the kind of fault, so errors teach. It doesn't show *where* the fault was, and one player asks for a list of errors (P873).
-- What is not taught: that a missing paper is a pair to be joined, that Search appears only after a proven doubt, that a bribe is refused by ignoring it (N12, N158).
+- What is not taught: that a missing paper is a pair to be joined, that Search appears only after a proven doubt, how a bribe is refused (N12 asks; no review explains it).
 
 ## Where tension and laughter come from
 
-**Tension.** The two seconds after each stamp. Players write about the printer sound again and again (P587, P807, P837, P947, P968). Then the money page, where a red line per need has to be ticked or dropped. Then the free mistakes: is this person worth one?
+**Tension.** The two seconds after each stamp. At least ten reviews write about the printer's sound (08-12), such as P587, P807, P837, P947 and P968. Then the money page, where a red line per need has to be ticked or dropped. Then the free mistakes: is this person worth one?
 
-**Laughter.** The old smuggler's cheer after each arrest; the gap between a state's grand words and a rubber stamp; people who are caught and still deny it; travellers' comments on the wall. At least 136 of 1,000 good reviews praise humour or characters.
+**Laughter.** The old smuggler, who stays friendly after every arrest (P76); the gap between a state's grand words and a rubber stamp; people who are caught and still deny it; travellers' comments on the wall. At least 136 of 1,000 good reviews praise humour or characters.
 
 **Unease.** You catch yourself becoming what you mock. A Korean player notices refusing people simply out of dislike (P943); another writes "Went from feeling terrible for denying people, to developing a system to try and do it as quickly and efficiently as possible." (P872).
 

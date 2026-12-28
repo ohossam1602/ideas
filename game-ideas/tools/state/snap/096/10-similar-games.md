@@ -25,13 +25,13 @@ No page about another game could be opened from here. So this file says only wha
 ### 2. Return of the Obra Dinn
 
 - **What it is:** The maker's next big game.
-- **Better:** For most who name it. "I found the game to be very tedious and difficult in a less engaging way than Obra Dinn." (N588). "Go play Obra Dinn. it's a much better game." (N667).
-- **Worse:** Nobody in the sample says so.
+- **Better:** For ten of the twelve unhappy players who name it (all but N70 and N912, by reading). "I found the game to be very tedious and difficult in a less engaging way than Obra Dinn." (N588). "Go play Obra Dinn. it's a much better game." (N667).
+- **Worse:** Nobody in the sample says so; N912 gave both back.
 - **Worth learning:** The reviewers love the same skill, comparing and concluding, once the clock and the daily grind are gone (our reading; guess).
 
 ### 3. This War of Mine
 
-- **What it is:** A game about need in a war (P414, N298).
+- **What it is:** By its title about a war; how it plays is not told. P414 counts it among games that are art, N298 finds it shows the dark side of the world better.
 - **Better:** Decisions have results that are shown; against it this one "just felt a bit hollow" (N283). N310 paid less and got more.
 - **Worse:** N683 dislikes both for the same gloom.
 - **Worth learning:** Show what became of the person you helped or sent away.
@@ -53,7 +53,7 @@ No page about another game could be opened from here. So this file says only wha
 ### 6. This Is the Police
 
 - **What it is:** Running a police station with hard decisions (P967).
-- **Better:** A friendlier look, says P351, who was frightened by the supervisor's face.
+- **Better:** A friendlier look, says P351, who was frightened by the inspector in the black hat.
 - **Worse:** Not found.
 - **Worth learning:** Staff and city as a wider stage for the same moral question.
 

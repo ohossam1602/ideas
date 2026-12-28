@@ -12,7 +12,7 @@ No recording could be played or seen here; everything rests on what players writ
 | Last endings 18 to 20 | A light "victory" piece | P827 |
 | All in all | About three pieces | P224 |
 
-Written by Lucas Pope himself (P794). In the sample 99 of 1,000 good reviews praise music or sound. Several wish for more tracks (P827). 12 of 999 unhappy reviews name sound as a reason, mostly because the same few noises grate after an hour: "Some of the sounds just tend to grate after a while" (N510), also N4 and N973.
+Written by Lucas Pope himself (P794). In the sample 99 of 1,000 good reviews praise music or sound. P827 wishes for more tracks, P762 finds the music limited. 12 of 999 unhappy reviews name sound as a reason. An example is that the same few noises grate after a while: "Some of the sounds just tend to grate after a while" (N510), also N4 and N973.
 
 ## Sounds of the booth
 

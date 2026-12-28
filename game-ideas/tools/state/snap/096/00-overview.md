@@ -9,6 +9,8 @@ Numbers like N12 or P34 are saved player reviews (N = thumbs down, P = thumbs up
 | Title | Papers, Please | Steam, 2026-12-25 |
 | Subtitle used by the maker | "A Dystopian Document Thriller" | named by players, P297, P984; the store text saved here doesn't show it |
 | Developer | Lucas Pope, one person | Steam; "one person" from many players, e.g. P54, P343 |
+| Where the idea came from | The maker's own journeys abroad (P343); "in Asia" says P849; checked at a customs desk, as P468 has heard | players, not checked at a primary source |
+| On the way to Steam | A free early version on his own site (P9, November 2013); chosen by players on Steam Greenlight on 1 May 2013 (P343); names and persons of the travellers mostly thought up by the Steam community (P343) | players |
 | His earlier work | Naughty Dog, on the Uncharted games, until 2010 | players P154, P423 (not checked at a primary source) |
 | Publisher | 3909 (his own company, P721) | Steam |
 | Release on Steam | 8 August 2013 | Steam |
@@ -17,6 +19,9 @@ Numbers like N12 or P34 are saved player reviews (N = thumbs down, P = thumbs up
 | Engine | At first Haxe with OpenFL, since version 1.4.9 (7 March 2023) Haxe with Unity | patch notes, Steam news |
 | Platforms on Steam | Windows, Mac, Linux; Remote Play on phone and tablet | Steam |
 | Price in the US | 9.99 USD, on sale at 4.99 USD on the day of reading; 1.99 USD in the August 2023 sale | Steam; Steam news 2023-08-09 |
+| Box | "Papers, Please - Gamers Edition", March 2015: a one-off, made only if enough people paid in advance. Game key, rulebook, Arstotzkan passport and papers, Approved and Denied stamps with ink pad, a set of Arstotzkan stamps, key ring, pin, poster, a Department of Labor suitcase | Steam news 2015-03-19 |
+| Later small game | "LCD, Please", free, August 2023, for the tenth birthday; with it shirts, posters and the music on streaming services | Steam news 2023-08-09 |
+| Film | "Papers, Please - The Short Film", live action, 11 minutes, by Liliya Tkach and Nikita Ordynskiy (P524, P316); free on Steam (P509, P515). At least 23 good and 3 bad reviews name it (12); P769 came to the game through it | players; date February 2018 from a search title (12) |
 | Genre | Steam says Adventure, Indie. In practice: a puzzle of comparing papers, a time-pressure job game and a branching story in one | Steam; own reading of the reviews |
 | Camera | One fixed screen in three parts: the yard from above, the booth window, the desk | pictures 002 to 013 |
 | Players | One. Leaderboards for the endless mode | Steam |
@@ -63,5 +68,7 @@ One working day, about ten real minutes (N142, P28): newspaper, walk to work, bu
 31 days in five waves: learn the papers (days 1 to 7), the order and the guards appear (8 to 14), weapon, bomb and friends (15 to 20), pressure from every side (21 to 27), then confiscated passports, an audit and the last attack (28 to 31). After an ending, go back to a day in the tree and try another way. The loyal ending opens the endless mode.
 
 ## Our own judgement
+
+The box and the film show what such a small game can become: its props (stamps, passport, rulebook) are so clear that they can be sold as things, and one booth with one queue is enough for a film.
 
 For a new game the worth lies in four things: the free mistakes, stories told through objects, growing by adding one paper at a time, and the day tree. The faults are just as clear: the middle part wears people out, the clock robs them of the story, some rules are not explained, and the family stays a table. Some of the subject (undressed search pictures, the club and its cards, the love story, drug smuggling as a joke) is **not for ours**; 09 and 11 say what to do instead.
