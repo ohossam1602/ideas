@@ -32,13 +32,13 @@ There is no music while you walk (P56, P378, P526, P901). You hear your steps, w
 | Shipwreck | A tune hidden in drops and creaks | Said to be the hardest of all, even with good ears (N845, P491) |
 | Town | One panel gives the sound answer also as dots | Praised as a fair way (N441) |
 
-Of 100 bad reviews picked by chance, 8 complain of sound or colour. Players who hear badly cannot solve these without a guide (N298, N845). In one place several panels sound at once when they stand close together (N734), and two report a wrong or missing sound (N473, N591).
+Of 100 bad reviews picked by chance, 10 complain of sound or colour. Players who hear badly cannot solve these without a guide (N298, N845). In one place several panels sound at once when they stand close together (N734), and two report a wrong or missing sound (N473, N591).
 
 ## 5. Voices
 
 - Actors read each recording. Players name Ashley Johnson (N645, P442).
 - Full voice in English only; subtitles in 14 more languages (Steam). Subtitles exist for speech and are off at first (P293); one player never saw them work (N946).
-- Speech runs up to several minutes and cannot be sped up (guess: nobody mentions it).
+- Speech runs up to 8 minutes (N129, N13) and cannot be sped up (guess: nobody mentions it).
 
 ## 6. Music
 

@@ -46,17 +46,17 @@ Sources in 02.
 
 ## 4. The loop
 
-See a panel, try, understand, open the way, light the beam, look for the next place. Alone, without clock, enemy or goods. Details in 01.
+See a panel, try, understand, open the way, light the beam, look for the next place. Alone, without enemy or goods; a clock runs only at two places, late in the mountain and in the cave. Details in 01.
 
 ## 5. Why it is worth studying
 
 | Strong | Weak |
 |---|---|
 | Teaching without words (08-2) | Lessons lie far from the doors that need them (09-3) |
-| One of the most beautiful small worlds (08-1) | Makes many people sick (09-7) |
+| One of the most beautiful small worlds (08-1) | Makes many people sick (09-8) |
 | The late discovery that the island is a puzzle (08-4) | Hundreds of tasks of one kind (09-1) |
-| Freedom to leave and return (08-6) | No story, no pay-off, an end that takes all away (09-2, 09-5) |
-| Calm (08-10) | Slow machines, waits, a race at the end (09-6, 09-12, 09-15) |
+| Freedom to leave and return (08-7) | No story, no pay-off, an end that takes all away (09-2, 09-5) |
+| Calm (08-9) | Slow machines, waits, two races against the clock at the end (09-6, 09-14, 09-17) |
 
 ## 6. For whom
 
@@ -64,7 +64,7 @@ Patient people from the teens on who love logic puzzles, take notes and need no 
 
 ## 7. Not for ours
 
-Marked in the files where it comes up, with a clean replacement: sermons and films of religious teachers, a temple, the thought that the world is a dream, a remark in praise of wine, bare statues, flashing panels, the wiped save (01 part 11, 05 part 9, 11 "Drop"). There is no violence, no romance, no gambling and no chance purchase in the saved material.
+Marked in the files where it comes up, with a clean replacement: sermons and films of religious teachers, a temple, the thought that the world is a dream, a recording that praises wine, bare statues, flashing panels, the wiped save (01 part 11, 05 part 9, 11 "Drop"). There is no violence, no romance, no gambling and no chance purchase in the saved material.
 
 ## 8. The files
 
@@ -85,4 +85,4 @@ Marked in the files where it comes up, with a clean replacement: sermons and fil
 
 ## 9. How sure this manual is
 
-It rests on Steam's own pages, 2,000 player reviews and 55 pictures. No press text, wiki, guide or maker's page could be opened. Where players disagree, all versions are given.
+It rests on Steam's own pages, 2,000 player reviews and 55 pictures. All reviews have been read to their last word, the long ones in two halves (12, part 2). No press text, wiki, guide or maker's page could be opened. Where players disagree, all versions are given.

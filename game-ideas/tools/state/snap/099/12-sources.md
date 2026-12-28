@@ -17,8 +17,8 @@ These pages were fetched by the collector; the writer read the saved copies. Not
 
 - **Total on Steam:** 18,522 good, 3,446 bad, 84 % (2026-12-25).
 - **Saved sample:** 1,000 bad (N1 to N1000) and 1,000 good (P1 to P1000), the most helpful ones of each of ten equal periods between January 2016 and December 2026 (so long, thoughtful reviews are more common here than among all). Bad ones: 741 English, 73 Simplified Chinese, 39 Russian, 33 French, 30 Japanese, 26 German, 21 Korean, rest others. Good ones: 474 English, 225 Simplified Chinese, 97 Russian, 48 Japanese, rest others.
-- **How they were read:** two writers worked one after the other. The first noted N1 to N1000 and P1 to P622 portion by portion; 20 claims from those notes were tested against the full text and were right except for two small wordings. The second read P623 to P1000 the same way, about 250 rich reviews in full, and two chance samples of 100. Long reviews are cut in the portions; so for the first 1,622 not every long text was read to its end, except where it is cited.
-- **"How often" in 08 and 09:** 100 bad and 100 good reviews picked by chance (random seed 99), read and sorted by hand. The review numbers for each complaint and each merit stand in `_work/notes.md`. One reader's judgement: about 10 either way.
+- **How they were read, plainly:** the reading portions show only the first 300 characters of a long review (1,300 of the most helpful ones). 1,351 of the 2,000 are shortened there. Two writers worked one after the other. The first read N1 to N1000 and P1 to P622 in these portions and was stopped early; the second read P623 to P1000 the same way and did not read the first 16 portions again, but tested 20 claims from the notes (right except for two small wordings). In the repair of 2026-12-28 both chance samples and all reviews that were cited then were read to the last word: with the 649 that had never been shortened 1,069 whole reviews. **The cut-off ends of the other 931 (about 814,000 characters) were read last, on the same day, by one more teammate**, in 15 portions; what they added is listed in `_work/notes.md`. So every review has been read to its end, but these 931 in two halves by two different readers, and their beginnings only by one of the two writers, in the portions.
+- **"How often" in 08 and 09:** 100 bad and 100 good reviews picked by chance (random seed 99), read to the last word and sorted by hand. A first count had rested on shortened texts and came out too low. The review numbers for each complaint and each merit stand in `_work/notes.md`. One reader's judgement: about 10 either way.
 - **Middle play time** (at the time of writing): 9.9 hours bad, 25.2 hours good; longest 806.4 hours. 41 of the bad and 4 of the good ones gave the game back.
 
 ## 3. Word lists used for counts
@@ -47,6 +47,15 @@ Counts of reviews in which one of the words stands, capital letters ignored. **T
 | Phone game | 34 | 15 | `phone game / mobile (game / app) / tablet / iphone / ipad / 手机 / スマホ / мобил / téléphone / Handy(spiel)?\b / 핸드폰 / 모바일` |
 | Guide used | 182 | 185 | `guide / walkthrough / look(ed / ing)? (it )?up / youtube / 攻略 / гайд / прохожден / Lösung im / 공략` |
 | The maker | 61 | 113 | `jonathan / johnathan / \bblow\b / 吹哥 / ブロウ / Блоу / 블로우` |
+
+**Read hits.** The wish to forget the game and begin again (08-13): searched with `forget / erase / wipe / delete with memory / first time again / olvidar / 消除记忆 / 失忆 / 忘记 / 忘掉 / забыть / 記憶を消 / oublier`, then read; 17 good reviews really say it; the reading of the ends added P44 and P325; all 19 are named in 08-13.
+
+The sentence of the shop page, "treats your time as precious" (09-6): searched with `precious / kostbar / précieu / value (your / my) time / respects? (your / the player's) time`, each hit read, counted only where it speaks of the shop's or the game's own promise: N43 N45 N55 N76 N98 N100 N126 N138 N176 N180 N201 N257 N271 N281 N322 N328 N341 N374 N438 N456 N470 N531 N575 N578 N591 N733 N856 N989 N998, P140 P208 P314.
+
+A line that keeps the rules is refused (09-19): found with `only accept / only one (solution / answer / works) / multiple solutions / won't accept / одно решение / LA solution` and by reading: N65 N153 N279 N282 N424 N510 N583 N585 N708 N757 N785 N792 N827 N884 N887 N904 N910 N947, P152. Players who misread a rule can be among them.
+
+Rules forgotten after a pause (09-15): found by reading, five reviews, named there; surely not all.
+
 ### Other games named
 
 | Game | Bad | Good | Search words |
@@ -109,4 +118,4 @@ Eleven web searches, 2026-12-28. The network refuses these pages; only title and
 | Videos and sound | not possible here | Own judgement of sound, timing and motion |
 | Press kit | same | Clean pictures of menus and logo |
 
-**Doubtful or told in more than one way:** time limit of the challenge (5 to 8 minutes), start value of the view (80 or 84), number of years of work (6 to 8), size of the team ("almost 11 people", one player, P432, translated), P223 names Unreal Engine 4 while P3, P286 and P403 speak of the maker's own engine.
+**Doubtful or told in more than one way:** time limit of the challenge (5 to 8 minutes), start value of the view (80 or 84), picture step that the game proposes at the start (N153 the highest, N349 a low one), time at the two doors in the mountain (20 seconds, one player), fewest panels for the first ending (fewer than 150, one player), number of years of work (6 to 8), size of the team ("almost 11 people", one player, P432, translated), P223 names Unreal Engine 4 while P3, P286 and P403 speak of the maker's own engine.

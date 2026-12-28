@@ -4,7 +4,7 @@ Each statement names the picture in `images/` where it can be seen. All pictures
 
 ## 1. The look in one paragraph
 
-A painted, bright world of simple lumps. Rocks have flat faces, tree crowns are soft clouds of one colour, walls are plain and clean; there is almost no fine grain, no dirt and no writing. The light does the rest: strong sun, clear shadows, deep blue sky, a slight darkening in the corners of the picture. Players call the style "low poly" and cartoon-like (P151, P173, P797). 40 of 100 good reviews picked by chance praise the beauty first; it is the most named merit, and it stands in many bad reviews too.
+A painted, bright world of simple lumps. Rocks have flat faces, tree crowns are soft clouds of one colour, walls are plain and clean; there is almost no fine grain, no dirt and no writing. The light does the rest: strong sun, clear shadows, deep blue sky, a slight darkening in the corners of the picture. Players call the style "low poly" and cartoon-like (P151, P173, P797). 43 of 100 good reviews picked by chance praise the beauty; it is the most named merit, and 43 of 100 bad ones praise it too.
 
 ## 2. Colour
 
@@ -48,7 +48,7 @@ In spite of this many get lost, since no map shows names or a goal (N622, P357, 
 
 ## 6. Hidden pictures
 
-Things far apart form one picture from one spot: a cloud as crown of a bare tree (`014-bare-tree-with-cloud-crown.jpg`), a shadow with wings (`017-winged-shadow-in-window-light.jpg`), your own shadow hand in hand with a black figure (`011-two-shadows-hand-in-hand.jpg`). More are told in 02, part 7. They cost little, give no points and are loved: "secrets" stand in 24 of 100 good reviews picked by chance.
+Things far apart form one picture from one spot: a cloud as crown of a bare tree (`014-bare-tree-with-cloud-crown.jpg`), a shadow with wings (`017-winged-shadow-in-window-light.jpg`), your own shadow hand in hand with a black figure (`011-two-shadows-hand-in-hand.jpg`). More are told in 02, part 7. They cost little, give no points and are loved: 35 of 100 good reviews picked by chance praise these pictures, the secrets or the hidden lines.
 
 ## 7. People and animals
 
@@ -57,7 +57,7 @@ No living person, no animal that moves is told of; the bird song comes from spea
 ## 8. Inside the mountain and after
 
 - A workshop with models, saws and drawings of the island's own buildings: `037-mountain-workshop-with-drawings.jpg`. Half of the room is bare grey wall: a set that is not finished.
-- A drawing of a heart whose vessels branch like twigs: `047-drawing-of-heart-and-branches.jpg`.
+- A drawing of a heart whose vessels branch like twigs, on a table in sun and leaf shadow, so hardly inside the mountain; where it stands is not told: `047-drawing-of-heart-and-branches.jpg`.
 - The hotel lobby of the second ending is warm, real and modern, against all the rest: `022-hotel-lobby.jpg`.
 
 ## 9. Effects

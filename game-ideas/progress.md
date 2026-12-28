@@ -1,6 +1,6 @@
 # Progress
 
-**Now:** 22 waiting, 0 researching, 10 checking, 15 repairing, 21 done, 0 stuck (2026-12-28 21:19)
+**Now:** 22 waiting, 0 researching, 9 checking, 16 repairing, 21 done, 0 stuck (2026-12-28 21:22)
 
 **Taken off the list by the owner on 26 December 2026:** 47 games, listed at the top of `games.md`; 58 stay. State `removed` (the line above doesn't count it): nobody works on them. Their folders stay.
 
@@ -108,7 +108,7 @@
 | 096 | Papers, Please | games/096-papers-please | waiting |  | 2026-12-25 | Steam 239030 |
 | 097 | Outer Wilds | games/097-outer-wilds | checking | duet-097-r1 | 2026-12-28 | Steam 753640; began: writing; written 28.12.: 1,997 reviews read, 49 pictures (web pages not reachable); next: check round 1; check 1: 12 gaps; check 1: 12 gaps, all mended, 52 pictures; next: check round 2 |
 | 098 | Superliminal | games/098-superliminal | done | duet-098-c2 | 2026-12-27 | Steam 1049410; began: writing; written 27.12.: 2,015 reviews read, 62 pictures (web pages not reachable); next: check round 1; check 1: 6 gaps; check 1: 6 gaps, all mended; next: check round 2; check 2: PASS, 14 small corrections put in; 62 pictures, no web pages, open points in _work/notes.md; done |
-| 099 | The Witness | games/099-the-witness | checking | duet-099 | 2026-12-28 | Steam 210970; began: writing; written 28.12.: 2,000 reviews saved, read by two writers one after the other; 55 pictures (web pages not reachable); next: check round 1; check 1: 13 gaps; check 1: 13 gaps, all mended; next: check round 2 |
+| 099 | The Witness | games/099-the-witness | repairing | duet-099 | 2026-12-28 | Steam 210970; began: writing; written 28.12.: 2,000 reviews saved, read by two writers one after the other; 55 pictures (web pages not reachable); next: check round 1; check 1: 13 gaps; check 1: 13 gaps, all mended; next: check round 2; check 2: 5 gaps (second repair) |
 | 100 | Her Story | games/100-her-story | done | duet-100 | 2026-12-27 | Steam 368370; began: writing; written 27.12.: 1,988 reviews read, 5 pictures (web pages not reachable); next: check round 1; check 1: 11 gaps; check 1: 11 gaps, all mended; next: check round 2; check 2: 5 gaps (second repair); check 2: 5 gaps, all mended; next: check round 3; check 3: PASS, small corrections put in; 5 pictures, web pages not reachable; open points in _work/notes.md; done |
 | 101 | Viewfinder | games/101-viewfinder | done | duet-101-w | 2026-12-27 | Steam 1382070; began: writing; written 27.12.: 1,732 reviews read, 57 pictures (web pages not reachable); next: check round 1; check 1: 13 gaps; check 1: 13 gaps, all mended; next: check round 2; check 2: 8 gaps (second repair); check 2: 8 gaps, all mended; next: check round 3; check 3: PASS, 3 small corrections put in; web pages not reachable, open points in _work/notes.md; done |
 | 102 | Ori and the Blind Forest | games/102-ori-and-the-blind-forest | done | duet-102-c3 | 2026-12-27 | Steam 261570; began: writing; written 27.12.: 1,997 reviews read, 68 pictures (web pages not reachable); next: check round 1; began: check 1; check 1: 8 gaps; check 1: 8 gaps, all mended; next: check round 2; check 2: 5 gaps (second repair); check 2: 5 gaps, all mended; next: check round 3; check 3: PASS, 6 small corrections put in; 68 pictures, no web pages, open points in _work/notes.md; done |
