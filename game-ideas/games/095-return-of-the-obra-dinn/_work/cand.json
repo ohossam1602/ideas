@@ -8,7 +8,8 @@
   "title": "Steam store",
   "hash": 14757395224609737960,
   "sheet": 1,
-  "date": "2026-12-25"
+  "date": "2026-12-25",
+  "kept": "001-lost-at-sea-notice-1803.jpg"
  },
  {
   "id": "c002",
@@ -19,7 +20,8 @@
   "title": "Steam store",
   "hash": 17623028032068111299,
   "sheet": 1,
-  "date": "2026-12-25"
+  "date": "2026-12-25",
+  "kept": "006-watch-over-first-skeleton.jpg"
  },
  {
   "id": "c003",
@@ -30,7 +32,8 @@
   "title": "Steam store",
   "hash": 16493488763455202500,
   "sheet": 1,
-  "date": "2026-12-25"
+  "date": "2026-12-25",
+  "kept": "002-book-title-page.jpg"
  },
  {
   "id": "c004",
@@ -41,7 +44,8 @@
   "title": "Steam store",
   "hash": 14898719906516357320,
   "sheet": 1,
-  "date": "2026-12-25"
+  "date": "2026-12-25",
+  "kept": "008-animal-cages-and-chests-below-deck.jpg"
  },
  {
   "id": "c005",
@@ -52,7 +56,8 @@
   "title": "Steam store",
   "hash": 15480761811326900966,
   "sheet": 1,
-  "date": "2026-12-25"
+  "date": "2026-12-25",
+  "kept": "004-sketches-of-the-people-aboard.jpg"
  },
  {
   "id": "c006",
@@ -63,7 +68,8 @@
   "title": "Steam store",
   "hash": 5486708391791705609,
   "sheet": 1,
-  "date": "2026-12-25"
+  "date": "2026-12-25",
+  "kept": "010-wrapped-body-in-the-passage.jpg"
  },
  {
   "id": "c007",
@@ -74,7 +80,8 @@
   "title": "Steam store",
   "hash": 12800892357309361608,
   "sheet": 2,
-  "date": "2026-12-25"
+  "date": "2026-12-25",
+  "kept": "013-fight-below-deck-with-long-gun.jpg"
  },
  {
   "id": "c008",
@@ -85,7 +92,8 @@
   "title": "Steam store",
   "hash": 17354806761651239152,
   "sheet": 2,
-  "date": "2026-12-25"
+  "date": "2026-12-25",
+  "kept": "014-person-linked-to-crew-drawing.jpg"
  },
  {
   "id": "c009",
@@ -96,7 +104,8 @@
   "title": "Steam store",
   "hash": 13320687372447285392,
   "sheet": 2,
-  "date": "2026-12-25"
+  "date": "2026-12-25",
+  "kept": "011-storm-and-rain-on-deck.jpg"
  },
  {
   "id": "c010",
@@ -107,7 +116,8 @@
   "title": "Steam store",
   "hash": 9847350188875885196,
   "sheet": 2,
-  "date": "2026-12-25"
+  "date": "2026-12-25",
+  "kept": "005-fate-window-unknown-soul.jpg"
  },
  {
   "id": "c011",
@@ -118,7 +128,8 @@
   "title": "Steam store",
   "hash": 11118911146886647755,
   "sheet": 2,
-  "date": "2026-12-25"
+  "date": "2026-12-25",
+  "kept": "012-pistol-shot-muzzle-flash.jpg"
  },
  {
   "id": "c012",
@@ -129,7 +140,8 @@
   "title": "Steam store",
   "hash": 302075914914473638,
   "sheet": 2,
-  "date": "2026-12-25"
+  "date": "2026-12-25",
+  "kept": "007-view-up-to-the-ship-rail.jpg"
  },
  {
   "id": "c013",
@@ -140,7 +152,8 @@
   "title": "Steam store",
   "hash": 5665168622800271484,
   "sheet": 3,
-  "date": "2026-12-25"
+  "date": "2026-12-25",
+  "kept": "003-voyage-map-with-magnifier.jpg"
  },
  {
   "id": "c014",
@@ -151,6 +164,7 @@
   "title": "Steam store",
   "hash": 12873786825732823192,
   "sheet": 3,
-  "date": "2026-12-25"
+  "date": "2026-12-25",
+  "kept": "009-cabin-with-bunks.jpg"
  }
 ]
