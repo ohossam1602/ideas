@@ -13,12 +13,12 @@ The game has no growth in numbers: no points, levels, skills, shops with prices 
 | Chapter 3 | B-12: bag, light, talk, locks, hints, memories | from here on, with gaps (end of 8, start of 9, first half of 11) |
 | Chapter 4 | Trade, showing things to people, side tasks, first badge | side tasks only in 4, 6, 9 and 10 |
 | Chapter 5 | Luring and shutting in Zurks | 5 only |
-| Chapter 7 | Defluxor | until the end of 8, less than an hour |
+| Chapter 7 | Defluxor | until the end of 8, less than an hour (guess) |
 | Chapter 10 | Boxes against Sentinels, being carried | 10 |
 | Chapter 11 | Locking in Sentinels | 11 |
 | Chapter 12 | Nothing new: walking over keys, scratching, carrying B-12 | - |
 
-So there is **no skill that the player builds up**. New things replace old ones. Fans like the change (08, point 21: P 66), others miss a thing to get better at (09, point 3: N 253).
+So there is **no skill that the player builds up**. New things replace old ones. Fans like the change (08, point 21: P 66), others miss a thing to get better at (part of 09, point 3: N 252).
 
 ## Length and pace
 
@@ -37,7 +37,7 @@ The rhythm of the chapters (loud = pursued or sneaking):
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | quiet, then a fall | climbing, then loud | quiet riddle | **quiet, open** | loud | quiet | loud | loudest, ugly | **quiet, sad** | open, then sneaking | sneaking, loud | quiet, sad, bright |
 
-The two quarters hold the greatest share of the time and nearly all side tasks. A chapter takes a player 17 to 36 minutes in N750's count, Midtown longer.
+The two quarters hold the greatest share of the time and nearly all side tasks.
 
 ## Things to earn
 
@@ -61,7 +61,7 @@ The two quarters hold the greatest share of the time and nearly all side tasks. 
 | Music that somebody plays | A pack colour for the last minutes (N160, P649) |
 | Nothing is lost for good, thanks to the chapter menu | One has to replay up to half an hour for one badge (N265, P813) |
 | Hidden jokes behind awards | The award for the first chase depends partly on luck (N270, P986) |
-| Short, without padding (P147) | The full price for five hours (09, point 2: N 266, P 221) |
+| Short, without padding (P147) | The full price for five hours (09, point 2: N 269, P 222) |
 
 ## How the game earns money
 

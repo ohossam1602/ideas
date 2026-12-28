@@ -20,7 +20,7 @@ Read on 28 December 2026 unless another date stands beside a figure. Full addres
 | Voices and languages | No spoken words, text boxes only; 16 text languages | PCGamingWiki, Steam |
 | Price | 29.99 US dollars since release; 14.99 on Steam and on every console store at the end of December 2026 | Steam, Deku Deals |
 | Size | 10 GB asked for on the store; players see about 6 GB (P295, P640) | Steam, players |
-| Age rating | ESRB: Everyone 10+, for animated blood and fantasy violence. The European rating was not looked up | ESRB |
+| Age rating | ESRB: Everyone 10+, for animated blood and fantasy violence. PEGI 12, for moderate violence | ESRB, PlayStation (UK) |
 
 ## Platforms and dates
 
@@ -48,7 +48,7 @@ P378 speaks of 2.5 million copies in the first month and names two sources; we c
 
 **Scores.** Metacritic 82 (PC), 83 (PS5, Xbox Series), 80 (Switch); OpenCritic 84, 85 % of critics recommend it (Wikipedia, NamuWiki). Single papers: The Guardian 5/5, Video Games Chronicle 5/5, TheGamer 5/5, GameSpot 9/10, Inverse 9/10, PCGamesN 9/10, IGN 8/10, Push Square 8/10, Game Informer 8/10, PC Gamer 82/100, EGM 4/5, Famitsu 36/40, Jeuxvideo.com 15/20.
 
-**Awards.** The Game Awards 2022: best independent game and best debut (nominated for game of the year). Steam Awards 2022: most innovative gameplay. Game Developers Choice Awards: best debut. Golden Joystick: PlayStation game of the year. Game Audio Network Guild: best sound design for an indie game. BAFTA: nine nominations, no prize (all Wikipedia).
+**Awards.** The Game Awards 2022: best independent game and best debut (nominated for game of the year). Steam Awards 2022: most innovative gameplay. Game Developers Choice Awards: best debut. Golden Joystick: PlayStation game of the year. Game Audio Network Guild: best sound design for an indie game. BAFTA: nine nominations, no prize. D.I.C.E. Awards: three nominations, no prize (all Wikipedia).
 
 **Film.** Annapurna Animation announced an animated film on 5 September 2023, a comedy about two friends, cat and robot. It was at an early stage; we found neither a date nor a cast (PC Gamer 2023, Destructoid). NamuWiki links Chris Wedge to it, but Cartoon Brew's headline names another film of his.
 
@@ -63,7 +63,7 @@ A ginger cat falls out of the green ruins where it lives with three other cats i
 1. **The body of the hero.** Everything is built to the size of a cat: a window grille is a door, an air conditioner is a stair, a robot's belly is a bed (`023-napping-on-a-robots-lap.jpg`). The movements were drawn by hand by one animator over years, without motion capture (Inverse, Wireframe, TechRadar).
 2. **Useless deeds with a key of their own.** Meow, scratch, rub, sleep, push things down. The world answers most of them.
 3. **A dense city instead of a wide one.** Inspired by the Kowloon Walled City; whatever the artists add is a possible path (Wireframe).
-4. **Robots with plain screens for faces.** They were chosen because good human figures were too dear for a small team (Inverse), and became what players love most after the cat.
+4. **Robots with plain screens for faces.** They were chosen because good human figures were too dear for a small team (Inverse), and became one of the things players love most: 28 % of the positive reviews praise the robots and their world, sixth among the points in 08.
 5. **Hardly anything on the screen.** No bar, no map, no arrow. Light, signs and one line of B-12 lead the way.
 6. **A light picture with a serious story behind it.** Half of the positive reviews we read praise the story (08, point 2), and it is also what negative reviews blame most (09, point 1).
 

@@ -6,19 +6,19 @@
 
 | # | Point | N of 999 | P of 998 | Mended? |
 |---|---|---|---|---|
-| 1 | Thin story, flat people | 288 (29 %) | 34 (3 %) | no |
-| 2 | Too short for the price | 266 (27 %) | 221 (22 %) | price lowered in sales; nothing was added |
-| 3 | Hardly any game in it | 253 (25 %) | 45 (5 %) | no |
+| 1 | Thin story, flat people | 288 (29 %) | 33 (3 %) | no |
+| 2 | Too short for the price | 269 (27 %) | 222 (22 %) | price lowered in sales; nothing was added |
+| 3 | Hardly any game in it | 252 (25 %) | 44 (4 %) | no |
 | 4 | Boring | 243 (24 %) | 11 (1 %) | no |
-| 5 | Overrated, undeserved awards | 224 (22 %) | 9 (1 %) | - |
+| 5 | Overrated, undeserved awards | 225 (23 %) | 9 (1 %) | - |
 | 6 | Jumping only on a prompt, little to touch | 179 (18 %) | 36 (4 %) | no |
-| 7 | Chases and stealth | 173 (17 %) | 25 (3 %) | switches against rapid tapping (Patch 4); no difficulty choice, no skip |
+| 7 | Chases and stealth | 174 (17 %) | 25 (3 %) | switches against rapid tapping (Patch 4); no difficulty choice, no skip |
 | 8 | Puzzles too easy or dull | 164 (16 %) | 59 (6 %) | no |
 | 9 | One fixed path, few open areas | 153 (15 %) | 39 (4 %) | no |
 | 10 | Bugs and crashes | 144 (14 %) | 53 (5 %) | many falls and crashes mended in 2022 and 2023; five named faults still reported in 2026 |
 | 11 | Errands and repetition | 140 (14 %) | 18 (2 %) | no |
 | 12 | Controls and camera | 138 (14 %) | 25 (3 %) | partly (Patches 3 and 4) |
-| 13 | The cat is only a skin | 132 (13 %) | 8 (1 %) | no |
+| 13 | The cat is only a skin | 130 (13 %) | 8 (1 %) | no |
 | 14 | Lost without a map | 96 (10 %) | 32 (3 %) | no |
 | 15 | Collecting, achievements, no second run | 87 (9 %) | 46 (5 %) | a scratch trophy that did not count with mouse and keyboard (Hotfix 2) |
 | 16 | The ending and the lost family | 81 (8 %) | 46 (5 %) | no |
@@ -29,13 +29,13 @@
 | 21 | Disgust, fright and gloom | 58 (6 %) | 38 (4 %) | no |
 | 22 | Stutter and low frame rate | 57 (6 %) | 25 (3 %) | one cause (Patch 4); still reported in 2026 |
 | 23 | Strong start, then downhill | 44 (4 %) | 3 (0 %) | no |
-| 24 | Holes in the logic | 30 (3 %) | 7 (1 %) | no |
-| 25 | The cat's dying | 23 (2 %) | 16 (2 %) | switch to hide the cat's death (Patch 4) |
+| 24 | Holes in the logic | 33 (3 %) | 7 (1 %) | no |
+| 25 | The cat's dying | 25 (3 %) | 16 (2 %) | switch to hide the cat's death (Patch 4) |
 
-**The two groups agree on one thing: the length.** "Too short for the price" is second among N and first among P. Next among P come the easy or dull puzzles (59), then the bugs (53). What sets the groups apart is whether the cat, the city and the story carry a game with little play in it: the four other points at the top of the N list (thin story, hardly any game, boring, overrated) are named by 34, 45, 11 and 9 of the 998 positive reviews. 459 of the 999 negative reviews also praise something, above all the look of the city (287) and the cat itself (168). 559 of the 998 positive reviews name none of the 25 points.
+**The two groups agree on one thing: the length.** "Too short for the price" is second among N and first among P. Next among P come the easy or dull puzzles (59), then the bugs (53). What sets the groups apart is whether the cat, the city and the story carry a game with little play in it: the four other points at the top of the N list (thin story, hardly any game, boring, overrated) are named by 33, 44, 11 and 9 of the 998 positive reviews. 458 of the 999 negative reviews also praise something, above all the look of the city (289) and the cat itself (168). 560 of the 998 positive reviews name none of the 25 points.
 
 ### 1. Thin story, flat people
-**What.** N 288 (29 %), P 34 (3 %). 260 N reviews call the story thin, cheap, predictable or confused; 94 say that the people are flat or repeat one line. The usual course of the complaint: the cat falls into a closed city and wants to get back to its family, and then the plot turns to B-12's lost memories, robots who dream of the outside and a people that died out. Players who came for the cat feel moved to another story; players who read much science fiction find it known. The robots in the street answer with one or two lines, and the friends (Momo, Doc, Clementine, Seamus) are left behind after a short stay.
+**What.** N 288 (29 %), P 33 (3 %). 260 N reviews call the story thin, cheap, predictable or confused; 94 say that the people are flat or repeat one line. The usual course of the complaint: the cat falls into a closed city and wants to get back to its family, and then the plot turns to B-12's lost memories, robots who dream of the outside and a people that died out. Players who came for the cat feel moved to another story; players who read much science fiction find it known. The robots in the street answer with one or two lines, and the friends (Momo, Doc, Clementine, Seamus) are left behind after a short stay.
 
 **How often.** The share rises with the time played: 14 % of the N reviews under 2 hours, 25 % at 2 to 5, 35 % at 5 to 10, 36 % at 10 and more. It is the complaint of people who saw much of the game. Russian reviews name it far more often than others (English 28 %, Chinese 25 %, Russian 49 %).
 
@@ -48,9 +48,9 @@
 **For our game.** Decide whose story it is and end that one. Give each of the four or five main people a wish, a change and a second meeting. Let street people say something new after each step of the plot; three lines per person and stage are cheap. Put what everybody needs to understand on the main road and only the extras into hidden finds.
 
 ### 2. Too short for the price
-**What.** N 266 (27 %), P 221 (22 %). 156 N and 194 P reviews say that it is short, 217 N and 71 P that it costs too much, is worth buying in a sale only, or was wasted money. Players give 4 to 6 hours for the story alone, 7 to 10 with much looking around, 10 to 12 for everything.
+**What.** N 269 (27 %), P 222 (22 %). 156 N and 196 P reviews say that it is short, 220 N and 70 P that it costs too much, is worth buying in a sale only, or was wasted money. Players give 4 to 6 hours for the story alone, 7 to 10 with much looking around, 10 to 12 for everything.
 
-**How often.** By hours: 17 % of the N reviews under 2 hours, 18 % at 2 to 5, 35 % at 5 to 10, 31 % at 10 and more. By year the N share falls (38 % in 2022, 30 % in 2023, 24 % in 2024, 27 % in 2025, 19 % in 2026). The full price stayed at about 30 dollars; on 25 December 2026 it stood at 14.99 dollars, half price. Players quote 40 Canadian dollars (N12), 22 pounds (N19), 27 euros (N433) and about 95 yuan (N10).
+**How often.** By hours: 18 % of the N reviews under 2 hours, 19 % at 2 to 5, 35 % at 5 to 10, 31 % at 10 and more. By year the N share falls (39 % in 2022, 30 % in 2023, 25 % in 2024, 27 % in 2025, 19 % in 2026). The full price stayed at about 30 dollars; on 25 December 2026 it stood at 14.99 dollars, half price. Players quote 40 Canadian dollars (N12), 22 pounds (N19), 27 euros (N433) and about 95 yuan (N10).
 
 **Why.** Buyers divide the price by the hours. In the positive reviews the same fact is often a wish ("I want more"): 101 P reviews ask for a longer game, an add-on or a second part. 74 P reviews find the length just right (08, point 19) and 88 call it worth the money (08, point 16).
 
@@ -62,9 +62,9 @@
 **For our game.** For five to seven hours ask clearly less than 30 dollars, or say the length openly on the store page. Give people who want to stay a reason that costs little to build: a free walk through the finished world (point 9), and tasks that open after the end.
 
 ### 3. Hardly any game in it
-**What.** N 253 (25 %), P 45 (5 %). The complaint is not that a part is bad, but that there is too little to do: walk, press the button at the marked spot, talk, carry, watch. Several call it a walking simulator, a film or a screensaver, and mean it as blame.
+**What.** N 252 (25 %), P 44 (4 %). The complaint is not that a part is bad, but that there is too little to do: walk, press the button at the marked spot, talk, carry, watch. Several call it a walking simulator, a film or a screensaver, and mean it as blame.
 
-**How often.** It comes early and late alike: 30 % of the N reviews under 2 hours, 19 % at 2 to 5, 26 % at 5 to 10, 29 % at 10 and more. Among the refunded N reviews it is named by 11 of 70 (16 %).
+**How often.** It comes early and late alike: 30 % of the N reviews under 2 hours, 19 % at 2 to 5, 26 % at 5 to 10, 28 % at 10 and more. Among the refunded N reviews it is named by 11 of 70 (16 %).
 
 **Why.** Nearly every action hangs on one key at a marked place, no action can be done better or worse, and what is new (a bucket in the mouth, the light gun, trapping Zurks) is dropped again after a scene or two (6 N reviews name just that; N8, N30, N234).
 
@@ -89,9 +89,9 @@
 **For our game.** Test the first two hours apart from the rest: Steam gives the money back within them. In that time the player should have met a person to care for, learned the main skill and solved one riddle alone.
 
 ### 5. Overrated, undeserved awards
-**What.** N 224 (22 %), P 9 (1 %). 201 N reviews say that it is praised beyond its worth, often because the hero is a cat; 49 say that an award was not deserved. Named are above all Steam's prize for the most innovative gameplay and the prize for the best independent game of 2022 (both are right: Steam Awards 2022 and The Game Awards 2022, where it also won best debut; Wikipedia).
+**What.** N 225 (23 %), P 9 (1 %). 202 N reviews say that it is praised beyond its worth, often because the hero is a cat; 49 say that an award was not deserved. Named are above all Steam's prize for the most innovative gameplay and the prize for the best independent game of 2022 (both are right: Steam Awards 2022 and The Game Awards 2022, where it also won best debut; Wikipedia).
 
-**How often.** It fades: 37 % in 2022, 28 % in 2023, 21 % in 2024, 16 % in 2025, 16 % in 2026. Part of the fall comes from shorter texts (see "By year"), but it is steeper than that of the other large points, together with point 6 and point 13.
+**How often.** It fades: 37 % in 2022, 28 % in 2023, 21 % in 2024, 17 % in 2025, 16 % in 2026. Part of the fall comes from shorter texts (see "By year"), but it is steeper than that of the other large points, together with point 6 and point 13.
 
 **Why.** Expectation (guess from the comparisons players draw): the pictures promise a free cat in an open city, and the high praise promises a great game. N302 and N502 hold it against better games of the same year that got less.
 
@@ -117,9 +117,9 @@
 **For our game.** Offer both: a free jump with a soft magnet towards good ledges, and a switch "help me jump" for those who want the prompts. Whatever looks reachable must be reachable or clearly blocked. Let every carpet, sofa and shelf react in the same way; a rule that holds everywhere is worth more than ten special spots.
 
 ### 7. Chases and stealth
-**What.** N 173 (17 %), P 25 (3 %). 149 N reviews blame the chases and swarms of Zurks (small round creatures that cling to the cat until it is shaken off), 37 the stealth part with the flying Sentinels. The place named most is the chase that opens the chapter "Dead End" (chapter 7, as N858 counts too; at least 16 N reviews name it), not the easier first one in Dead City (chapter 2): N129 stopped counting at 105 tries, N249 needed 30 to 40, N787 has been stuck there for months. In the first chase it is the trophy that hurts: N665 spent 2 hours 40 minutes on one minute of running. Next come the waves of Zurks while the cat waits for a lift (N816 failed ten times; N388 lost three hours to a swarm in chapter 5) and the stealth in the last third, where one mistake means starting the part again (N8, N760).
+**What.** N 174 (17 %), P 25 (3 %). 150 N reviews blame the chases and swarms of Zurks (small round creatures that cling to the cat until it is shaken off), 38 the stealth part with the flying Sentinels. The place named most is the chase that opens the chapter "Dead End" (chapter 7, as N858 counts too; at least 16 N reviews name it), not the easier first one in Dead City (chapter 2): N129 stopped counting at 105 tries, N249 needed 30 to 40, N787 has been stuck there for months. In the first chase it is the trophy that hurts: N665 spent 2 hours 40 minutes on one minute of running. Next come the waves of Zurks while the cat waits for a lift (N816 failed ten times; N388 lost three hours to a swarm in chapter 5) and the stealth in the last third, where one mistake means starting the part again (N8, N760).
 
-**How often.** By hours: 7 % of the N reviews under 2 hours, 26 % at 2 to 5, 17 % at 5 to 10, 18 % at 10 and more. The peak lies between 2 and 5 hours, about where "Dead End" comes for a player who takes things in order (guess from the lengths players give). English reviews name it far more often than Chinese or Russian ones (English 23 %, Chinese 11 %, Russian 5 %). The share did not fall after Patch 4 (11 % in 2022, 19 % in 2023, 20 % in 2024, 14 % in 2025, 19 % in 2026).
+**How often.** By hours: 7 % of the N reviews under 2 hours, 26 % at 2 to 5, 17 % at 5 to 10, 19 % at 10 and more. The peak lies between 2 and 5 hours, about where "Dead End" comes for a player who takes things in order (guess from the lengths players give). English reviews name it far more often than Chinese or Russian ones (English 23 %, Chinese 11 %, Russian 5 %). The share did not fall after Patch 4 (11 % in 2022, 19 % in 2023, 20 % in 2024, 15 % in 2025, 19 % in 2026).
 
 **Why.** Four reasons recur: the calm game changes its rules without warning; there is no choice of difficulty and no way to skip; after a death the run begins again from its start; and with mouse and keyboard the view does not turn in the chase (point 12). Some who could play the rest had to hand the pad to somebody else or gave up (N649, N321, N701, N787).
 
@@ -129,7 +129,7 @@
 - "the game would be better without those sections altogether" (P356, 5 h, February 2024, 35 helpful)
 - "I think there should be a skip built in for games like this." (N701, 8 h, August 2025)
 
-**Patches.** Patch 4 added switches for running, light gun and shaking off Zurks, so that nobody has to hammer or hold a key. No difficulty choice and no skip came with it, and 132 of the 149 N reviews on chases are younger than that patch.
+**Patches.** Patch 4 added switches for running, light gun and shaking off Zurks, so that nobody has to hammer or hold a key. No difficulty choice and no skip came with it, and 133 of the 150 N reviews on chases are younger than that patch.
 
 **For our game.** If the promise is calm, keep the danger calm too, or say it on the store page. After three failures offer slower pursuers, after five a skip; take no achievement away for it. Put a checkpoint in every bend. Try each chase with ten people who seldom play, on mouse and keyboard.
 
@@ -167,7 +167,7 @@
 |---|---|---|
 | **Pictures in Seamus's flat (Slums)** | N 22, P 1. N reviews from July 2022 to December 2026, 21 of 22 after Patch 4 | Behind a picture hides a keypad. When it falls the cat starts back, slips through wall or floor and falls for ever. Players name a high or unlimited frame rate as the cause; a cap at 60 or v-sync cures it (N898, N995, P365, P551). N889 fell "dozens of times", N815 tried for an hour and a half. Patch 3 mended a different fault with Seamus (getting stuck when giving him the tracker) |
 | **Antvillage: fall out of the world** | N 5, P 0. N reviews from June 2025 to July 2026, 5 of 5 after Patch 4 | In the talk with Zbaltazar or at the flowers; a cap at 60 helps (N645, N898) |
-| Other falls out of the world | N 13, P 2. N reviews from July 2022 to December 2026, 10 of 13 after Patch 4 | Hotfix 1, Hotfix 2 and Patch 3 each mended such falls (gutters, barrels, others); reports go on |
+| Other falls out of the world | N 14, P 2. N reviews from July 2022 to December 2026, 11 of 14 after Patch 4 | Hotfix 1, Hotfix 2 and Patch 3 each mended such falls (gutters, barrels, others); reports go on |
 | **Light gun (Defluxor) or another needed item dead** | N 12, P 0. N reviews from February 2023 to November 2026, 9 of 12 after Patch 4 | Right after Doc hands the gun over it does not fire, and the way on stays shut (N418, N559, N973; this is chapter 7; N483 calls it 5). Restarting the chapter cures it, but wipes sheet music and things collected (N559, N711). N973 says in November 2026 that it has been so "for 4 years" (translated). No news post names it |
 | **Mouse steering dead in the chase of "Dead End"** | N 15, P 0. N reviews from October 2022 to July 2026, 10 of 15 after Patch 4 | In the chase of "Dead End" the view stays fixed and the mouse no longer turns the cat (N156, N364, N381, N595, N906, N907); the earlier chase is not named for it. A gamepad is the way out. Patch 3 bettered the camera with keyboard and mouse at low frame rates; the reports go on. Some of these reviews are counted under controls (point 12) |
 | Stuck, blocked, a person or task does not go on | N 32, P 2. N reviews from July 2022 to November 2026, 23 of 32 after Patch 4 | The pipe with the sewer memory, where an invisible wall holds the cat (N170, N297, N869, P378: a cap at 30 or about half a minute of running against it helps); Momo missing from the bar (N80); a robot who should open the way does not come (N691); tasks shown as open again (N693). Reloading the checkpoint or the chapter helps in part |
@@ -215,9 +215,9 @@ Beside these: the saved game lost or broken (point 18), no sound over headphones
 **For our game.** Play every scene through on mouse and keyboard before it counts as finished. Never take the camera away while the player has to steer. Raise the camera a little when an animal hero walks in open streets.
 
 ### 13. The cat is only a skin
-**What.** N 132 (13 %), P 8 (1 %). 101 N reviews say that any other hero, or none, would do; 51 that B-12 and the robots push the cat aside; 3 miss other cats to meet. The turn comes with B-12: he translates, opens doors, holds things and talks, and from then on the cat does what a person would do.
+**What.** N 130 (13 %), P 8 (1 %). 100 N reviews say that any other hero, or none, would do; 50 that B-12 and the robots push the cat aside; 3 miss other cats to meet. The turn comes with B-12: he translates, opens doors, holds things and talks, and from then on the cat does what a person would do.
 
-**How often.** By hours: 12 % of the N reviews under 2 hours, 8 % at 2 to 5, 15 % at 5 to 10, 18 % at 10 and more; by year: 27 % in 2022, 14 % in 2023, 11 % in 2024, 9 % in 2025, 11 % in 2026.
+**How often.** By hours: 12 % of the N reviews under 2 hours, 7 % at 2 to 5, 15 % at 5 to 10, 18 % at 10 and more; by year: 27 % in 2022, 14 % in 2023, 11 % in 2024, 8 % in 2025, 11 % in 2026.
 
 **Why.** The first twenty minutes promise something else: four cats who play, wash, call each other and sleep in a heap.
 
@@ -258,7 +258,7 @@ Beside these: the saved game lost or broken (point 18), no sound over headphones
 **For our game.** Reward with something used at once: a new sleeping place, a new trick, a person who greets the hero. Show at the end of each chapter what was left behind and let the player jump to that spot. Leave out achievements that need luck.
 
 ### 16. The ending and the lost family
-**What.** N 81 (8 %), P 46 (5 %). **Spoiler.** B-12 gives itself up to open the roof, sunlight destroys Zurks and Sentinels, the cat walks out alone, and the film ends. 68 N and 42 P reviews call this abrupt or unsatisfying; 25 N and 6 P miss the cat's family. The friends left in the city are not shown again either (N716), and the open air that the whole journey aims at cannot be walked in (P612, N798).
+**What.** N 81 (8 %), P 46 (5 %). **Spoiler.** B-12 gives itself up to open the roof, sunlight destroys Zurks and Sentinels, the cat walks out alone, and the film ends. 68 N and 42 P reviews call this abrupt or unsatisfying; 27 N and 6 P miss the cat's family. The friends left in the city are not shown again either (N716), and the open air that the whole journey aims at cannot be walked in (P612, N798).
 
 **How often.** It is a matter of those who finished: 1 % of the N reviews under 2 hours, 4 % at 2 to 5, 13 % at 5 to 10, 13 % at 10 and more. English reviews name it more often (English 11 %, Chinese 6 %, Russian 5 %).
 
@@ -299,7 +299,7 @@ Beside these: the saved game lost or broken (point 18), no sound over headphones
 **For our game.** Save each find at once and the place on leaving. Keep three older saves in the background, so that a broken file costs ten minutes and not the game.
 
 ### 19. The look of the cat and the picture
-**What.** N 61 (6 %), P 14 (1 %). Against the 287 N reviews that praise the look, these dislike it: the edge of the cat's fur breaks into small squares, its face looks odd in close-up, textures are blurred near by, the picture is soft in full HD.
+**What.** N 61 (6 %), P 14 (1 %). Against the 289 N reviews that praise the look, these dislike it: the edge of the cat's fur breaks into small squares, its face looks odd in close-up, textures are blurred near by, the picture is soft in full HD.
 
 **How often.** By language: English 3 %, Chinese 14 %, Russian 12 %. By year: 14 % in 2022, 5 % in 2023, 9 % in 2024, 3 % in 2025, 3 % in 2026.
 
@@ -364,7 +364,7 @@ Beside these: the saved game lost or broken (point 18), no sound over headphones
 **For our game.** Whatever the first ten minutes teach the player to love must come back in every chapter. If other cats are the best part, other cats must return.
 
 ### 24. Holes in the logic
-**What.** N 30 (3 %), P 7 (1 %). Robots are cold and want blankets (N336); a cat understands errands and works machines; paper and carpets outlast mankind (P993); the eyes in the sewer are never explained (N41, N915); the cat walks away from its friend's body although it can carry things (N158).
+**What.** N 33 (3 %), P 7 (1 %). Robots are cold and want blankets (N336); a cat understands errands and works machines; paper and carpets outlast mankind (P993); the eyes in the sewer are never explained (N41, N915); the cat walks away from its friend's body although it can carry things (N158).
 
 **Why.** The story needs a hero who understands errands and robots who live like people, and it seldom explains either (guess). N41 waited to the end for a word on the eyes in the sewer and got none.
 
@@ -375,9 +375,9 @@ Beside these: the saved game lost or broken (point 18), no sound over headphones
 **For our game.** Strange things are welcome if one person in the game finds them strange too. One line is enough.
 
 ### 25. The cat's dying
-**What.** N 23 (2 %), P 16 (2 %). The cat falls, limps, is bitten and dies in chases, up to dozens of times; people who love cats cannot bear it, some stopped within the first minutes (N761).
+**What.** N 25 (3 %), P 16 (2 %). The cat falls, limps, is bitten and dies in chases, up to dozens of times; people who love cats cannot bear it, some stopped within the first minutes (N761).
 
-**How often.** Rare, but heavy for those concerned. Patch 4 answered with the switch "hide cat death"; the reviews still name the injuries, the fear and the repeated failing (16 of the 23 N reviews are younger than the patch).
+**How often.** Rare, but heavy for those concerned. Patch 4 answered with the switch "hide cat death"; the reviews still name the injuries, the fear and the repeated failing (17 of the 25 N reviews are younger than the patch).
 
 - "the cat die a lot and got hurt a lot, just why?" (N585, 5 h, March 2025)
 - "a good chunk of the game is watching the cat get "realistically" injured or killed" (N760, 12 h, December 2025, 12 helpful)
@@ -389,10 +389,10 @@ Beside these: the saved game lost or broken (point 18), no sound over headphones
 
 | Complaint | N | P | In more detail |
 |---|---|---|---|
-| Slow robots, waiting, scenes that cannot be skipped | 21 | 0 | walking behind a robot who strolls (N946), waiting around (N6), a slow beginning (N901) |
+| Slow robots, waiting, scenes that cannot be skipped | 22 | 0 | walking behind a robot who strolls (N946), waiting around (N6), a slow beginning (N901) |
 | Sound or music disliked | 20 | 2 | soundtrack "annoying" (N116), the robots' babble (N230) |
-| Light gun out of place, or taken away again | 17 | 3 | it comes late, overheats and breaks after one stretch (N59, N99, N915) |
-| No spoken voices, much reading | 16 | 2 | "a wall of text every 5 seconds" (N668); others love that nobody speaks (P231) |
+| Light gun out of place, or taken away again | 19 | 3 | it comes late, overheats and breaks after one stretch (N59, N99, N915) |
+| No spoken voices, much reading | 17 | 2 | "a wall of text every 5 seconds" (N668); others love that nobody speaks (P231) |
 | Language missing or badly translated | 3 | 8 | Ukrainian is missing (N801, N832); fans made a translation (P255). Hotfix 2, Patch 3 and Patch 4 mended German, Polish, French and other texts |
 | Makers or publisher | 4 | 0 | the publisher's staff left in 2024 (N337, player's words) |
 | Politics read into it | 3 | 0 | rainbow lights in the city (N302) |
@@ -404,18 +404,18 @@ A review does not say for certain that somebody stopped, so this table shows wha
 | Point | under 2 hours (196) | 2 to 5 (247) | 5 to 10 (409) | 10 and more (147) |
 |---|---|---|---|---|
 | 1. Thin story, flat people | 14 % | 25 % | 35 % | 36 % |
-| 2. Too short for the price | 17 % | 18 % | 35 % | 31 % |
-| 3. Hardly any game in it | 30 % | 19 % | 26 % | 29 % |
+| 2. Too short for the price | 18 % | 19 % | 35 % | 31 % |
+| 3. Hardly any game in it | 30 % | 19 % | 26 % | 28 % |
 | 4. Boring | 33 % | 25 % | 22 % | 17 % |
 | 5. Overrated, undeserved awards | 19 % | 20 % | 25 % | 22 % |
 | 6. Jumping only on a prompt, little to touch | 20 % | 17 % | 15 % | 23 % |
-| 7. Chases and stealth | 7 % | 26 % | 17 % | 18 % |
+| 7. Chases and stealth | 7 % | 26 % | 17 % | 19 % |
 | 8. Puzzles too easy or dull | 9 % | 10 % | 21 % | 25 % |
 | 9. One fixed path, few open areas | 14 % | 12 % | 17 % | 18 % |
 | 10. Bugs and crashes | 13 % | 17 % | 13 % | 16 % |
 | 11. Errands and repetition | 8 % | 13 % | 19 % | 12 % |
 | 12. Controls and camera | 13 % | 17 % | 11 % | 15 % |
-| 13. The cat is only a skin | 12 % | 8 % | 15 % | 18 % |
+| 13. The cat is only a skin | 12 % | 7 % | 15 % | 18 % |
 | 14. Lost without a map | 9 % | 12 % | 11 % | 4 % |
 | 15. Collecting, achievements, no second run | 3 % | 5 % | 10 % | 18 % |
 | 16. The ending and the lost family | 1 % | 4 % | 13 % | 13 % |
@@ -439,29 +439,29 @@ A review does not say for certain that somebody stopped, so this table shows wha
 | Point | 2022 (115) | 2023 (221) | 2024 (221) | 2025 (211) | 2026 (231) |
 |---|---|---|---|---|---|
 | 1. Thin story, flat people | 39 % | 32 % | 29 % | 28 % | 22 % |
-| 2. Too short for the price | 38 % | 30 % | 24 % | 27 % | 19 % |
-| 3. Hardly any game in it | 34 % | 28 % | 27 % | 24 % | 19 % |
+| 2. Too short for the price | 39 % | 30 % | 25 % | 27 % | 19 % |
+| 3. Hardly any game in it | 34 % | 28 % | 27 % | 24 % | 18 % |
 | 4. Boring | 32 % | 25 % | 23 % | 21 % | 24 % |
-| 5. Overrated, undeserved awards | 37 % | 28 % | 21 % | 16 % | 16 % |
+| 5. Overrated, undeserved awards | 37 % | 28 % | 21 % | 17 % | 16 % |
 | 6. Jumping only on a prompt, little to touch | 35 % | 20 % | 16 % | 10 % | 16 % |
-| 7. Chases and stealth | 11 % | 19 % | 20 % | 14 % | 19 % |
+| 7. Chases and stealth | 11 % | 19 % | 20 % | 15 % | 19 % |
 | 8. Puzzles too easy or dull | 23 % | 16 % | 17 % | 13 % | 16 % |
 | 9. One fixed path, few open areas | 23 % | 17 % | 10 % | 15 % | 16 % |
 | 10. Bugs and crashes | 9 % | 10 % | 17 % | 16 % | 17 % |
 | 11. Errands and repetition | 22 % | 14 % | 14 % | 11 % | 13 % |
 | 12. Controls and camera | 14 % | 16 % | 16 % | 10 % | 13 % |
-| 13. The cat is only a skin | 27 % | 14 % | 11 % | 9 % | 11 % |
+| 13. The cat is only a skin | 27 % | 14 % | 11 % | 8 % | 11 % |
 | 18. Saving | 3 % | 4 % | 7 % | 10 % | 6 % |
 | 22. Stutter and low frame rate | 7 % | 4 % | 6 % | 5 % | 7 % |
 
-Read this with care: the negative texts became shorter (median length 449 signs in 2022, then 301, 268, 259 and 225 in 2026), so each review names fewer points and nearly all shares sink. Against that current, bugs and saving rose, and chases rose from 2022 to 2023 and stayed at 14 to 20 %. Overrated, jumping on a prompt and *the cat is only a skin* fell by more than half: the quarrel about the hype has cooled, the faults have not.
+Read this with care: the negative texts became shorter (median length 449 signs in 2022, then 301, 268, 259 and 225 in 2026), so each review names fewer points and nearly all shares sink. Against that current, bugs and saving rose, and chases rose from 2022 to 2023 and stayed at 15 to 20 %. Overrated, jumping on a prompt and *the cat is only a skin* fell by more than half: the quarrel about the hype has cooled, the faults have not.
 
 ## By language
 
 | Point | English (499) | Chinese (234) | Russian (92) |
 |---|---|---|---|
 | 1. Thin story, flat people | 28 % | 25 % | 49 % |
-| 2. Too short for the price | 28 % | 24 % | 32 % |
+| 2. Too short for the price | 28 % | 24 % | 33 % |
 | 4. Boring | 22 % | 22 % | 42 % |
 | 5. Overrated, undeserved awards | 19 % | 24 % | 39 % |
 | 7. Chases and stealth | 23 % | 11 % | 5 % |

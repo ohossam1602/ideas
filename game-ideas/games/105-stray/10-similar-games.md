@@ -1,6 +1,6 @@
 # Stray: similar games
 
-First the games that players and papers name beside Stray, then what each does better and worse and what is worth learning. How often a game is named was not counted; the review numbers are examples. Facts on the other games come from the pages named; statements without a page are players' words with their number or our guess.
+First the games that players and papers name beside Stray, then what each does better and worse and what is worth learning. How often a game is named was only counted by a search for words (N and P reviews): Half-Life 13 and 16, NieR 7 and 12, Little Kitty 3 and 4, Assassin's Creed 4 and 3, Journey 3 and 7. The review numbers are examples. Facts on the other games come from the pages named; statements without a page are players' words with their number or our guess.
 
 | Game | Year | Score | Hero | Shares with Stray |
 |---|---|---|---|---|
@@ -12,7 +12,7 @@ First the games that players and papers name beside Stray, then what each does b
 | NieR: Automata | 2017 | Metacritic 84 to 90 | androids | robots who play people |
 | INSIDE | 2016 | OpenCritic 91 | boy | silent flight, one path |
 | A Plague Tale: Innocence | 2019 | Metacritic 81 to 83 | girl and brother | swarms that fear light |
-| Half-Life 2 | 2004 (from memory, not looked up) | not looked up | man | change of rules by chapter |
+| Half-Life 2 | 2004 | Metacritic 96 | man | change of rules by chapter |
 
 ### 1. Little Kitty, Big City
 Double Dagger Studio; Switch, PC and Xbox in May 2024, PlayStation a year later, phones in September 2026 (Wikipedia). A cat has fallen from its window and wants home.
@@ -52,7 +52,7 @@ PlatinumGames; over ten million copies by February 2026 (Wikipedia).
 
 ### 7. INSIDE
 Playdead.
-- **Better:** a whole game told without words, with riddles that IGN and Polygon praise as part of the dark tale (OpenCritic). Enemies are understood by looking (from memory, not looked up).
+- **Better:** a whole game told without words, with riddles that IGN and Polygon praise as part of the dark tale (OpenCritic). Guards with lamps, dogs and machines are understood by looking, without a word (Wikipedia; the second half is a guess).
 - **Worse:** side view, no freedom, darker; PC Gamer says its ideas are "spread too thin", Rock Paper Shotgun finds riddles repeated.
 - **Learn:** pursuit without a hammering key: distance, timing and one wrong step. N185 and P30 feel related moods. Stray's first quarter of an hour is as silent as this game; then come the text boxes (N507).
 

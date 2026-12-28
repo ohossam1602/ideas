@@ -26,7 +26,7 @@ The rule behind it, in the producer's words: "The idea of contrast is something 
 
 **How the light is made.** It is baked: calculated beforehand and stored in the rooms. Co-founder Viv: "The possibility of pre-baking the complex lighting was absolutely fundamental for us" (Unreal Engine interview). It gives soft indirect light and high detail on small machines. The price: lamps and time of day cannot change. Moving light is left to B-12's torch, the violet beam and the cones of the drones. Hidden ray tracing can be forced on PC by a start option; it brings faults and single-digit frame rates (N158, PCGamingWiki).
 
-**Light as a guide.** The way on is where the odd colour is: a red sign in the blue yard (`006-dead-city-help-sign.jpg`), an orange lamp behind the black rubble (`029-round-tunnel-with-rubble.jpg`), a white shaft behind the roofs (`002-cat-on-pipe-before-light-shaft.jpg`), an arrow of neon (`012-cat-behind-red-neon-arrow.jpg`). P587 praises this as "no yellow paint" (translated).
+**Light as a guide.** The way on is where the odd colour is: a red sign in the blue yard (`006-dead-city-help-sign.jpg`), an orange lamp behind the black rubble (`029-round-tunnel-with-rubble.jpg`), a white shaft behind the roofs (`002-cat-on-pipe-before-light-shaft.jpg`). In Dead City neon arrows do the same (TallyMan Gaming; no picture of ours). The arrow in `012-cat-behind-red-neon-arrow.jpg` is only a wall lamp in a room, the one of `049-portrait-red-room.jpg`. P587 praises this as "no yellow paint" (translated).
 
 ## Shapes and building
 

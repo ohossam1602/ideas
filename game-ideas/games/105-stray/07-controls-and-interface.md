@@ -1,6 +1,6 @@
 # Stray: controls and interface
 
-Keys from Magic Game World (pads), EIP Gaming (keyboard) and PowerPyx (PlayStation); options from PCGamesN, PCGamingWiki, gamepressure, the patch notes on Steam and players. We had no picture of the menus, so names of options are those of the sources.
+Keys from Magic Game World (pads), EIP Gaming, Gamenguides and Mejoress (keyboard) and PowerPyx (PlayStation); options from PCGamesN, PCGamingWiki, gamepressure, the patch notes on Steam and players. We had no picture of the menus, so names of options are those of the sources.
 
 ## Keys
 
@@ -13,13 +13,13 @@ Keys from Magic Game World (pads), EIP Gaming (keyboard) and PowerPyx (PlayStati
 | Meow; shake off Zurks; end a talk | left Alt | B | circle |
 | Do something at a thing, scratch, rub | Q | Y; scratch with LT and RT in turn | triangle; scratch with L2 and R2 in turn |
 | Talk, show a thing, next page | E | X | square |
-| Look closer | not found | LT | L2 |
+| Look closer | right mouse button | LT | L2 |
 | Defluxor | left mouse button, hold or switch | LB | L1 |
 | Bag and memories | Tab | cross up | cross up |
 | B-12, help | 1 | cross down | cross down |
 | Torch | 2 | cross left | cross left |
-| Pages in the bag | not found | LB, RB | L1, R1 |
-| Camera behind the cat | not found | hold right stick | R3 |
+| Pages in the bag | 1, 2 | LB, RB | L1, R1 |
+| Camera behind the cat | middle mouse button | press right stick | R3 |
 | Pause | not found | not listed | Options |
 
 On Switch the keys were not found in any page we opened; the picture of Switch 2 can also be turned with a Joy-Con 2 used as a mouse (CGMagazine).

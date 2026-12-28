@@ -30,7 +30,7 @@ How the game works, rule by rule. Lists of places and things are in 02, keys and
 
 | Deed | Where it works | What the world answers | Is it of use? |
 |---|---|---|---|
-| Meow | Nearly everywhere, in scenes too (P650) | Robots look up, cameras nod (P245), Zurks and Sentinels come (PowerPyx, N477) | Yes: lure enemies, make a paint thrower miss, set off a bar lift, 100 times for an award |
+| Meow | Nearly everywhere, in scenes too (P650) | Robots look up, cameras nod (P245), Zurks and Sentinels come (PowerPyx, N477) | Yes: lamps, screens and signs flash and show the way (P255, P289), lure enemies, make a paint thrower miss, set off a bar lift, 100 times for an award |
 | Scratch | Marked carpets, sofas, doors, trees, wires; both triggers in turn, on the keyboard the keys of the prompt | The thing tears; a robot opens the door; a panel opens | Yes: doors, fuses in the control room, one spot in each chapter for an award |
 | Push down | Marked pots, cans, books, bottles, boxes | They fall and break; paint spills, glass bursts | Yes: many small riddles |
 | Rub against legs | Robots with a sign | A heart appears on the face screen (Laced Records interview) | No, but five robots give an award |
@@ -83,11 +83,11 @@ Fetching chains join them (09, point 11). The longest in the Slums: paint falls 
 
 Pale round animals the size of a rat with one glowing eye (`008-zurks-chase-in-the-alley.jpg`), once bacteria made to eat rubbish.
 
-- **What they do.** They come at a meow or when the cat is near, run in swarms, leap and cling. While they cling, the screen turns red (TV Tropes); many at once kill it. How many can cling and the exact seconds stand in no source we found.
+- **What they do.** They come at a meow or when the cat is near, run in swarms, leap and cling. While they cling, the screen turns red (TV Tropes); many at once kill it, and the more cling, the faster it goes (Gamer Guides). How many can cling and the exact seconds stand in no source we found.
 - **How to get rid of them.** Press the shake key quickly: the same key as meow (circle, B, Alt). Since Patch 4 it may be a switch. The cat gets well again by itself in a short time (gamepressure).
 - **What stops them.** Height, water (they cannot swim: TV Tropes), fences and light. They run in lines, so swinging from side to side beats running straight (all guides).
 - **They cannot be killed by the cat.** In chapter 5 one traps them, in chapter 7 a runaway cart rolls over some, and with the Defluxor they burst.
-- **Eggs.** Pale sacs in the Sewers (`052-wall-of-eyes-sewers.jpg`). They hatch when the cat comes near; keeping away keeps them shut (gamepressure).
+- **Eggs.** Pale sacs in the Sewers (`052-wall-of-eyes-sewers.jpg`). They hatch when the cat comes near; keeping away keeps them shut (gamepressure). Under the violet beam they burst and let a Zurk out (Gamer Guides).
 - **The large eyes** in the walls follow the cat. They do not hurt it, but by NamuWiki and a player's retelling (TallyMan Gaming) they seem to call the swarms. The game itself never explains them (09, point 24).
 
 **The four chases.** (1) Dead City: about one minute down an alley, the hardest award is to get through without being touched. (2) Dead End: down a drain, with branches left, middle and right, ending on a cart; it is the one that fails with mouse and keyboard (09, point 10). (3) The lift on the roof in chapter 5: run in circles until it comes. (4) The last flight in the Sewers with B-12 asleep in the bag. PowerPyx finds the second easier than the first, many players on mouse and keyboard the other way round.
@@ -104,16 +104,16 @@ An ultraviolet lamp, made by Doc and built into B-12 in chapter 7.
 | Use | Clear a fence, protect Doc while he opens a door, burn egg sacs and paths in the Sewers |
 | Leaving it alone | The award "Pacifist": through the Sewers without killing one Zurk with it. So the whole chapter can be done by running |
 
-It gives the cat strength for less than an hour and is then taken away. 17 N reviews find that wrong (09, smaller complaints); the producer calls it a means to change the rhythm between calm and fast (Nintendo Life).
+It gives the cat strength for less than an hour (guess from the lengths of the two chapters) and is then taken away. 19 N reviews find that wrong (09, smaller complaints); the producer calls it a means to change the rhythm between calm and fast (Nintendo Life).
 
 ## 8. Sentinels
 
 Flying police drones from chapter 10 on.
 
-- **Sight.** A cone of light on the floor shows what they see. Blue means calm; if the cat stays in it, it turns yellow, then red, and the drone shoots (PowerPyx, gamerguides, P741). The times are not given anywhere.
+- **Sight.** A cone of light on the floor shows what they see. Blue means calm; if the cat stays in it, it turns yellow and the drone goes to where it last saw the cat; then red, and it chases and shoots (PowerPyx, Gamer Guides, P741). The outermost edge of the blue light does not count (Gamer Guides). The times are not given anywhere.
 - **Hearing.** They turn to a meow (N477) and to boxes the cat brushes against (P413).
 - **Paths.** They fly fixed lines or turn on the spot, so the riddle is to read the rhythm.
-- **Pursuit.** Seen, they follow and fire slowly; one or two hits kill (P10). Behind a corner or in a box one is safe; they search the last place they saw, then go back (gamepressure). A player saw them stay away from their round for good (N477).
+- **Pursuit.** Seen, they follow and fire slowly; one hit kills by Gamer Guides, one or two by a player (P10). Behind a corner or in a box one is safe; they search the last place they saw, then go back (gamepressure). A player saw them stay away from their round for good (N477).
 - **They cannot be destroyed.** In the Jail they can be locked in: be seen, run into the cell, round the block or through high grass, out, throw the lock. One, then two at a time.
 - **In the first hall of the prison** being seen does no harm (PowerPyx): the story needs the cat to run.
 - **Checkpoints.** In the factory there are two, the second at the way out (P741).
@@ -153,7 +153,7 @@ Then follows a climb without enemies to a flat with a glowing computer. The firs
 
 - **A key is shown at the thing itself**, the first time and every time. There is no tutorial page.
 - **Each means appears first without danger**: barrels, buckets and fans in the quiet part of Dead City, the light on the generator while Doc does the shooting.
-- **Light leads.** Neon arrows, single lamps, coloured signs and cables (P587: "no yellow paint", translated). Orange doorways are safe, cold empty light is not (guess from the pictures).
+- **Light leads.** A meow makes screens and lamps that lie on the way light up (P255, P289). Neon arrows, single lamps, coloured signs and cables (P587: "no yellow paint", translated). Orange doorways are safe, cold empty light is not (guess from the pictures).
 - **Sound leads.** Drips and air conditioners always sound the same at the same place, so that one finds the way (A Sound Effect).
 - **B-12 repeats** the aim.
 - **Where it fails:** nobody says that music lures the clothes seller (P324), that one must walk close behind Momo or he stands still (PowerPyx), that brushing boxes makes noise (P413), or which badges are missing (N750).

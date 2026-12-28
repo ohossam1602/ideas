@@ -6,9 +6,9 @@
 
 | # | What is liked | P of 998 | N of 999 |
 |---|---|---|---|
-| 1 | The look of the city | 519 (52 %) | 287 (29 %) |
-| 2 | The story | 507 (51 %) | 50 (5 %) |
-| 3 | Being a cat that moves like a cat | 426 (43 %) | 168 (17 %) |
+| 1 | The look of the city | 519 (52 %) | 289 (29 %) |
+| 2 | The story | 508 (51 %) | 52 (5 %) |
+| 3 | Being a cat that moves like a cat | 423 (42 %) | 168 (17 %) |
 | 4 | It moves people | 339 (34 %) | 6 (1 %) |
 | 5 | Atmosphere | 327 (33 %) | 61 (6 %) |
 | 6 | A world of robots with lives of their own | 282 (28 %) | 46 (5 %) |
@@ -17,7 +17,7 @@
 | 9 | What a cat may do | 196 (20 %) | 28 (3 %) |
 | 10 | Poking around | 167 (17 %) | 23 (2 %) |
 | 11 | Calm | 149 (15 %) | 4 (0 %) |
-| 12 | The idea | 145 (15 %) | 58 (6 %) |
+| 12 | The idea | 145 (15 %) | 60 (6 %) |
 | 13 | The meow and the purr | 145 (15 %) | 11 (1 %) |
 | 14 | Puzzles | 109 (11 %) | 12 (1 %) |
 | 15 | B-12 | 90 (9 %) | 3 (0 %) |
@@ -29,13 +29,13 @@
 | 21 | Change of pace | 66 (7 %) | 0 (0 %) |
 | 22 | The own cat | 61 (6 %) | 1 (0 %) |
 | 23 | The ending | 44 (4 %) | 3 (0 %) |
-| 24 | Chases, stealth and the light gun | 36 (4 %) | 2 (0 %) |
+| 24 | Chases, stealth and the light gun | 37 (4 %) | 2 (0 %) |
 | 25 | For partners, children, beginners | 33 (3 %) | 2 (0 %) |
 
-Another way to read the table: **what even the disappointed leave standing.** 459 of the 999 negative reviews praise something. They name the look of the city (287), the cat (168), the atmosphere (61), the idea (58) and then the story (50) and the music (49). The story is second among those who like the game and first among the complaints of those who don't (09, point 1), so it is the point that divides them. 393 P reviews also praise the game as a whole (best game, masterpiece, 10 of 10) without that counting as a point here.
+Another way to read the table: **what even the disappointed leave standing.** 458 of the 999 negative reviews praise something. They name the look of the city (289), the cat (168), the atmosphere (61), the idea (60) and then the story (52) and the music (49). The story is second among those who like the game and first among the complaints of those who don't (09, point 1), so it is the point that divides them. 393 P reviews also praise the game as a whole (best game, masterpiece, 10 of 10) without that counting as a point here.
 
 ### 1. The look of the city
-**What.** P 519 (52 %), N 287 (29 %). It leads both groups by far. Praised are the light (neon signs, lamps in puddles, dust in the sun), the narrow streets piled up into the height, the plants in the ruins of the beginning, and the cat's coat and movement as part of the picture. Several players recognise Kowloon, the walled quarter of Hong Kong that was torn down (P101, P622, P645).
+**What.** P 519 (52 %), N 289 (29 %). It leads by far among the N reviews and just before the story among the P reviews. Praised are the light (neon signs, lamps in puddles, dust in the sun), the narrow streets piled up into the height, the plants in the ruins of the beginning, and the cat's coat and movement as part of the picture. Several players recognise Kowloon, the walled quarter of Hong Kong that was torn down (P101, P622, P645).
 
 **Why.** Each area has its own colours: P41 names fear, curiosity and shelter as what they carry. The cat's low eye level makes a small quarter look huge (P581). And lights show the way, so the beauty has a use: "no yellow paint", as P587 puts it (translated).
 
@@ -46,7 +46,7 @@ Another way to read the table: **what even the disappointed leave standing.** 45
 **For our game.** One dense quarter in several storeys gives more than a wide map. Give each area one main colour and one feeling, and lead by light instead of arrows. Put a large part of the art budget here: it is what even those who dislike the game go on praising.
 
 ### 2. The story
-**What.** P 507 (51 %), N 50 (5 %). Players speak of a story about freedom, friendship and loss: a cat helps robots who have waited for generations to see the sky. Its praise grows with the hours (17 % of the P reviews under 2 hours, 45 % at 2 to 5, 50 % at 5 to 10, 56 % at 10 and more) and over the years (42 % in 2022, 40 % in 2023, 51 % in 2024, 58 % in 2025, 59 % in 2026).
+**What.** P 508 (51 %), N 52 (5 %). Players speak of a story about freedom, friendship and loss: a cat helps robots who have waited for generations to see the sky. Its praise grows with the hours (17 % of the P reviews under 2 hours, 45 % at 2 to 5, 50 % at 5 to 10, 57 % at 10 and more) and over the years (42 % in 2022, 40 % in 2023, 52 % in 2024, 58 % in 2025, 59 % in 2026).
 
 **Why.** People expected a cute cat and got a serious story; this surprise is told again and again (P803, P545, P888). It is told with little: short lines, things left lying about, and 27 memories that put the past together piece by piece.
 
@@ -57,9 +57,9 @@ Another way to read the table: **what even the disappointed leave standing.** 45
 **For our game.** Hide a serious question behind a light first picture. One clear wish that a child can say in a sentence (they want to see the sky) carries five hours. But finish the hero's own story as well (09, point 16).
 
 ### 3. Being a cat that moves like a cat
-**What.** P 426 (43 %), N 168 (17 %). Players praise how the cat walks, stretches, creeps under things, crouches before a leap, shakes its paws and flops over when the harness is put on it for the first time.
+**What.** P 423 (42 %), N 168 (17 %). The count holds every praise of the cat as hero: that it is one, that it is sweet, and how it moves. In 39 of these P reviews read again, about 16 spoke of the moves and habits: how the cat walks, stretches, creeps under things, crouches before a leap, shakes its paws and flops over when the harness is put on it for the first time.
 
-**Why.** Cat owners know every movement by heart and check it. The movements are not only shown, they are answered: robots stumble over the cat, paint keeps its paw prints (P58), keyboards type nonsense when it walks over them. The praise is about equal in all groups of hours (40 % of the P reviews under 2 hours, 35 % at 2 to 5, 42 % at 5 to 10, 46 % at 10 and more), so it does not wear off.
+**Why.** Cat owners know every movement by heart and check it. The movements are not only shown, they are answered: robots stumble over the cat, paint keeps its paw prints (P58), keyboards type nonsense when it walks over them. The praise is about equal in all groups of hours (40 % of the P reviews under 2 hours, 34 % at 2 to 5, 42 % at 5 to 10, 45 % at 10 and more), so it does not wear off.
 
 - "a videogame where you don't play it like a human. You play it like a cat." (P395, 11 h, April 2024, 30 helpful)
 - "the developers spared no expense to capture exactly what it means to be a cat." (P46, 23 h, July 2022, 1,181 helpful)
@@ -91,7 +91,7 @@ Another way to read the table: **what even the disappointed leave standing.** 45
 ### 6. A world of robots with lives of their own
 **What.** P 282 (28 %), N 46 (5 %). 187 P reviews praise the world and its ideas (machines that copy the people who are gone, classes from the bottom of the city to the top, a police that shoots), 154 the robots as persons.
 
-**Why.** Their faces are plain screens with a few signs on them, so every mood can be read at once and costs little to make (P704, P710). They wear clothes, have trades and small worries: a programmer who freezes, an old woman who knits from cables, a musician without sheet music, a barman. Of the friends, Doc, the guitar player Morusque and Clementine are named most (word search in the 998 P reviews: 16, 11 and 9; B-12: 116).
+**Why.** Their faces are plain screens with a few signs on them, so every mood can be read at once (P92, P186); that they cost little to make is a guess. They wear clothes, have trades and small worries: a programmer who freezes, an old woman who knits from cables, a musician without sheet music, a barman. Of the friends, Doc, the guitar player Morusque and Clementine are named most (word search in the 998 P reviews: 16, 11 and 9; B-12: 116).
 
 - "The robots feel more human than the actual humans in many other games" (P30, 11 h, July 2022, 316 helpful)
 - "Every part of this world feels lived in." (P452, 8 h, July 2024, 284 helpful)
@@ -156,7 +156,7 @@ Another way to read the table: **what even the disappointed leave standing.** 45
 **For our game.** Calm is a reason to buy. If the game is calm, say so on the store page and keep to it from the first to the last hour.
 
 ### 12. The idea
-**What.** P 145 (15 %), N 58 (6 %). A cat as a hero in a robot city: simple to say, simple to picture, not seen before by these players.
+**What.** P 145 (15 %), N 60 (6 %). A cat as a hero in a robot city: simple to say, simple to picture, not seen before by these players.
 
 **Why.** Two things that many people love apart, cats and neon cities, meet and explain each other. P19 sees the true invention in that: a cat is the best body for a stroll through such a city.
 
@@ -200,7 +200,7 @@ Another way to read the table: **what even the disappointed leave standing.** 45
 **For our game.** Join the tool for the menus, the light, the bag and the interpreter in one person who wants something. Let the player find that person's story piece by piece, on the main road.
 
 ### 16. Worth the money
-**What.** P 88 (9 %), N 0 (0 %). They call the price fair, some at full price, others in a sale. The share falls over the years (16 % in 2022, 12 % in 2023, 8 % in 2024, 4 % in 2025, 7 % in 2026). 221 P reviews say that the game is short or dear (09, point 2).
+**What.** P 88 (9 %), N 0 (0 %). They call the price fair, some at full price, others in a sale. The share falls over the years (16 % in 2022, 12 % in 2023, 8 % in 2024, 4 % in 2025, 7 % in 2026). 222 P reviews say that the game is short or dear (09, point 2).
 
 - "I think it is a steal at its base price of 30." (P147, 12 h, February 2023, 92 helpful)
 - "Well worth the time, but quite short" (P325, 5 h, December 2023, 235 helpful)
@@ -288,9 +288,9 @@ Another way to read the table: **what even the disappointed leave standing.** 45
 **For our game.** Let the last scene change every place the player knows. Then let them walk in it.
 
 ### 24. Chases, stealth and the light gun
-**What.** P 36 (4 %), N 2 (0 %). 26 P reviews like the tension of the chases, 13 the gun or the stealth, for example shutting a Sentinel into a cell (P25).
+**What.** P 37 (4 %), N 2 (0 %). 26 P reviews like the tension of the chases, 14 the gun or the stealth, for example shutting a Sentinel into a cell (P25).
 
-**Why.** They break the calm and make the cat feel small. Against these stand 173 N reviews (09, point 7).
+**Why.** They break the calm and make the cat feel small. Against these stand 174 N reviews (09, point 7).
 
 - "I'm not usually a fan of stealth but actually had fun with it in Stray" (P572, 11 h, January 2025, 72 helpful)
 - "The best gameplay by far occurs in the stealth sections" (P766, 9 h, December 2025, 39 helpful)
@@ -321,8 +321,8 @@ By hours played, share of the P reviews of each column:
 | Point | under 2 hours (52) | 2 to 5 (77) | 5 to 10 (452) | 10 and more (417) |
 |---|---|---|---|---|
 | 1. The look of the city | 40 % | 44 % | 52 % | 55 % |
-| 2. The story | 17 % | 45 % | 50 % | 56 % |
-| 3. Being a cat that moves like a cat | 40 % | 35 % | 42 % | 46 % |
+| 2. The story | 17 % | 45 % | 50 % | 57 % |
+| 3. Being a cat that moves like a cat | 40 % | 34 % | 42 % | 45 % |
 | 4. It moves people | 12 % | 30 % | 33 % | 38 % |
 | 5. Atmosphere | 27 % | 26 % | 29 % | 39 % |
 | 6. A world of robots with lives of their own | 12 % | 22 % | 28 % | 32 % |
@@ -342,8 +342,8 @@ By year, share of the P reviews of each year:
 | Point | 2022 (106) | 2023 (227) | 2024 (220) | 2025 (226) | 2026 (219) |
 |---|---|---|---|---|---|
 | 1. The look of the city | 52 % | 48 % | 54 % | 50 % | 57 % |
-| 2. The story | 42 % | 40 % | 51 % | 58 % | 59 % |
-| 3. Being a cat that moves like a cat | 41 % | 38 % | 37 % | 48 % | 49 % |
+| 2. The story | 42 % | 40 % | 52 % | 58 % | 59 % |
+| 3. Being a cat that moves like a cat | 41 % | 38 % | 37 % | 48 % | 47 % |
 | 4. It moves people | 23 % | 24 % | 29 % | 42 % | 47 % |
 | 5. Atmosphere | 32 % | 28 % | 23 % | 39 % | 42 % |
 | 6. A world of robots with lives of their own | 20 % | 27 % | 23 % | 36 % | 31 % |

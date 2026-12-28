@@ -13,7 +13,7 @@ Everything the game holds, as lists. Spoilers. Places and ways come from the cha
 | Note books of the Outsiders | 4 | the Slums |
 | Badges | 6 | chapters 4, 7, 9 and 10 (three) |
 | Places to scratch that count | at least one in each of the 12 chapters | below |
-| Robots to rub against | 4 in the Slums, 6 in Midtown (PowerPyx) | 5 are enough for the award |
+| Robots to rub against | 4 in the Slums (Guardian, two at the burning barrel left of the bar, Grandma), 6 in Midtown (right of the bookshelf; behind the lift; the one in a white jacket before the shop; two at the restaurant tables; the police robot who looks at a car) (PowerPyx) | 5 are enough for the award |
 | Codes | 4 | 3, 4, 6, 10 |
 | Achievements | 24 on Steam; PlayStation adds the platinum "All Done" | below |
 | Kinds of enemies | 2: Zurks and Sentinels | 01, points 6 and 8 |
@@ -172,7 +172,7 @@ Shares of all owners on Steam, 25 December 2026. Steam hides eleven of them; for
 | Cat-a-strophe | Try to play mahjong with the robots | 35.1 % |
 | Cat's best friend | Nuzzle up against 5 robots | 25.6 % |
 | Meowlody | Bring all the music sheets to Morusque | 20.4 % |
-| Boom Chat Kalaka | Dunk the basketball: roll it down the steps in the Slums into the bin | 15.2 % |
+| Boom Chat Kalaka | Dunk the basketball: roll it down the slope in the Slums into the bin | 15.2 % |
 | Télé à chat | Browse through all TV channels (press the remote seven times) | 14.7 % |
 | Productive Day | Sleep for more than one hour, in one go | 5.5 % |
 | Badges | Collect all badges | 5.5 % |
@@ -211,7 +211,7 @@ Bucket on a rope (ends of chapters 3 and 5, way out of the factory), barrel, raf
 
 ## Words in the world
 
-The robots' writing is English with other signs for the letters, as the Internet found out within days. A shop sign says "store", a bag says "best bag", many signs are nonsense; nothing important is hidden there (PC Gamer). In plain English one reads slogans: "Enjoy the world's safest city", "Metro is closed due to pandemic restriction." (`010-midtown-crossing-neon.jpg`, TallyMan Gaming). A calendar shows 11 October (P184, P560). Clocks have sixteen numbers (TV Tropes).
+The robots' writing is English with other signs for the letters, as players found out (PC Gamer). A shop sign says "store", a bag says "best bag", many signs are nonsense; nothing important is hidden there (PC Gamer). In plain English one reads slogans: "Enjoy the world's safest city", "Metro is closed due to pandemic restriction." (`010-midtown-crossing-neon.jpg`, TallyMan Gaming). A calendar shows 11 October (P184, P560). Clocks have sixteen numbers (TV Tropes).
 
 ## Not for ours
 

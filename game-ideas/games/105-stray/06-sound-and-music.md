@@ -21,7 +21,7 @@ Main sources: two talks with the makers of the sound (A Sound Effect; Laced Reco
 | "Rikonium" | Steady running patterns, like somebody thinking over a riddle |
 | "Outlaws" | Built on scales of the Indonesian gamelan; left over from a temple that was cut |
 | "Petite Valse", "Ballad of the Lonely Robot", "The Way You Compute Tonight" and five more | Morusque's pieces for the eight sheets (02) |
-| First chase | Tense and strange (P147). Several tracks tied to one tempo; the hardest thing to build: "The tunes would go out of sync, and sometimes we didn't understand why." |
+| Chases | Tense and strange (P147). The composer starts from a tune "that is not necessarily fast-paced"; the team often asked for more action. Several tracks are tied to one tempo, and that gave trouble: "The tunes would go out of sync, and sometimes we didn't understand why." (Laced Records) |
 | Club | Pieces that were ready before, because the club was added late |
 
 **How it follows the play**
@@ -38,7 +38,7 @@ The album holds 70 pieces, a good two hours by the interview; P25 measures 3 hou
 ## The cat
 
 - **Meow.** About fifteen kinds (grumpy, inviting, quiet ...); the game picks one by the situation. Most often one hears the cat of the French game maker Eric Chahi. Own recordings were hard ("It was tricky"), so sound libraries fill the gaps; pitch, length and tone were matched to make one voice.
-- **Steps, leaps, landings** were recorded on 28 grounds. Puddles, metal, piano keys and computer keys can be told apart by ear (P12). Scratching has its own sound for each material.
+- **Steps, leaps, landings** were recorded on 28 grounds, among them concrete, dirt, carpet, water, wood, tile, plastic and metal (A Sound Effect). Puddles, metal, piano keys and computer keys can be told apart by ear (P12). Scratching has its own sound for each material.
 - **Purring** when it sleeps, on the loading picture too (P39), on PS5 with a gentle trembling in the pad.
 - **Never too close.** The cat is one sound among others and not mixed as if one sat in its head.
 - When it falls it cries with pain (P458). For cat lovers this is the hardest sound of the game (09, point 25).
@@ -66,7 +66,7 @@ Players like the babble (P231, P957 thinks of *Animal Crossing*) or call it a wa
 | Drips and machines | Where one is |
 | Radio, cassette | In Midtown sound is a tool: the loud cassette draws the clothes seller away |
 
-What the ear hears before a swarm, from the light gun or while the lift comes, no source describes.
+B-12 and the Sentinels are made of hums and glitches: a ghost detector, a dying synthesizer of the 1970s, badly earthed circuit boards (A Sound Effect). What the ear hears before a swarm, from the light gun or while the lift comes, no source describes.
 
 ## What players and papers say
 

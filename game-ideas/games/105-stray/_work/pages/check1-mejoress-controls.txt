@@ -1,0 +1,6 @@
+ADDRESS: https://www.mejoress.com/en/stray-controls-pc-xbox-playstation/
+READ ON: 2026-12-28 (as given back by WebFetch, not the raw page)
+
+Keyboard and mouse: WASD move, Shift run, Space jump, Q interact, Left Alt meow, E use/talk, Tab menu, 2 light, 1 help, left mouse button Defluxor, right mouse button First Person (look closer), middle mouse button Recenter camera / Mirror. In menus: R validate, Tab exit, E next/show, 1 and 2 previous and next category.
+Xbox: RT run, A jump, Y interact, B meow, X use/talk, D-pad up, left, down, LB, LT, R3 recenter, RB. PlayStation: the equivalents (L2 observe).
+Switch keys are not given.
