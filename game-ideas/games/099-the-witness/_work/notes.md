@@ -173,3 +173,5 @@ All 15 portions (931 ends) read.
 - 10: the reviews behind all twelve games read again; six more points that their sources didn't hold were put right (Talos, Myst, Sudoku, Outer Wilds, Fez, Quern).
 - Still not told anywhere: how the phone version feels, which touch switches the drawing mode, the first piece of the challenge.
 - Scripts: tmp/ctx.py, ten.py (passages), ed11.py (changes), before4/ (files as they were).
+
+Final state 2026-12-28: third check (checks/099-3.md) PASS, its small rows are in. Done. The points above stay open until web pages can be opened.

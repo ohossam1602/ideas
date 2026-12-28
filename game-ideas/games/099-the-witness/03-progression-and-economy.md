@@ -85,7 +85,7 @@ Middle play time at the moment of writing: 9.9 hours for the 1,000 saved negativ
 | Release, January and February 2016 | 85 to 86 % |
 | November sales 2016 to 2018 | 95 to 98 % |
 | Most months | 80 to 89 % |
-| Low months | 63 % (April 2019), 71 % (August 2019), 72 % (January 2019), 73 % (May 2023, October 2025), 74 % (July 2025), 75 % (January and July 2018, May and October 2019), 76 % (December 2026, so far) |
+| Low months | 63 % (April 2019), 71 % (August 2019), 72 % (January 2019), 73 % (May 2023, October 2025), 74 % (July 2025), 75 % (January and July 2018, May and October 2019), 76 % (August 2017; December 2026, so far) |
 
 2019 was the weak year: five of the ten months with 75 % or less lie in it. They hold few reviews, though, 28 to 99 each, so a few angry ones count for much. What caused the low months is not told anywhere in the saved material. April 2019 falls together with the free copies at Epic (guess: no proof of a link; January was low before them).
 

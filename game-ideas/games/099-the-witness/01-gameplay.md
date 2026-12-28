@@ -13,7 +13,7 @@ You wake on an island with nobody on it and walk about in first person. Everywhe
 | Walk and look | Eleven areas and the mountain, in any order; no map in the hand | P56, P357 |
 | Stop at a lit panel | One click puts you into drawing mode, you press the start circle and pull the line | P385, P403 |
 | Guess the rule | The first panel of a row has almost no wrong answer; each next one kills a wrong idea | P95, N498 |
-| Test | A wrong line goes out and the symbols that were broken glow red (picture `055-wrong-answer-on-a-square-panel.jpg`) | N914 |
+| Test | A wrong line goes out; on some panels, mostly those that teach, the symbols that were broken glow red, later ones often just say no (picture `055-wrong-answer-on-a-square-panel.jpg`) | N914 |
 | Follow the cable | It leads to the next task (`021-symmetry-island-with-lit-cable.jpg`) | N106, P409 |
 | Leave | When stuck, go elsewhere and come back with a new rule | P550, P797 |
 | End an area | Last panel, yellow box, beam to the summit | N622, P824 |

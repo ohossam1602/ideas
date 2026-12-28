@@ -44,7 +44,7 @@ Of 100 bad reviews picked by chance, 10 complain of sound or colour. Players who
 
 | Where | What | Source |
 |---|---|---|
-| Challenge, first part | A first piece; its name and character are not told in the saved reviews | P491, P852 |
+| Challenge, first part | A first piece; its name is not told in the saved reviews, but P354 speaks of "2 classical symphonies" (translated) for the two | P491, P852 |
 | Challenge, second part | "In the Hall of the Mountain King" by Grieg, faster and faster; it is the clock | P491, N922, N651 |
 | Film 4 | Bach, The Art of Fugue | P173 |
 
