@@ -133,7 +133,7 @@ One of the stewards lives: P820 counts one among the survivors.
 | O'Hagen | not found | not found | "O'Hagen, are you still breathing?" is not said to the man you'd think | N130 |
 | Syed | India | Dies of illness in chapter II | "Syed, get up, drink something" (translated) | P429, P820 |
 | A second Indian seaman | India | Dies of illness in chapter II | lies beside Syed | P820, P958 |
-| Three Russians | Russia | not found | cards, language, a pipe | N490, N913, P67, P958 |
+| Three Russians; Leonid Volkov, a name from the list, is probably one of them (guess) | Russia | not found | cards, language, a pipe | N490, N913, P67, P958, N425 |
 | A Dane | Denmark | Clubbed to death at the boat, chapter IV | "En dæmon!" and others call him by his country | P375, P429, P540 |
 | A Swede | Sweden | not found | "Era dårar" | P429 |
 | A man from Persia | Persia | not found | curved sabre | P290 |
