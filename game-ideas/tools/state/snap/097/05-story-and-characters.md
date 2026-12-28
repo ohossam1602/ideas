@@ -12,7 +12,7 @@ The player finds these pieces in any order. This is the true order.
 
 | When | What |
 |---|---|
-| Before everything | At the edge of the system drifts something older than the universe itself (guess for "older"), later called the **Eye of the Universe**. It sends a signal |
+| Before everything | At the edge of the system drifts something older than the universe itself (P107, P574), later called the **Eye of the Universe**. It sends a signal |
 | Long ago | **The owl-elk** hear the signal first. Full of longing they use up their home world to build a great ring ship, the Stranger, and travel here (P360, P720, P767). When they look closely, they see that the Eye brings the end of everything (P360, P767). They are horrified, block the signal, and flee into a dream world that looks like their lost home |
 | A moment | One of them, later the **Prisoner**, secretly wakes and switches the blocking off, only for a short time. The others stop it, sink its body in the water and lock its mind up forever (P720, P139) |
 | That same signal | Far away the **Nomai**, travelling scholars in families, catch it. One family (Escall°) jumps at once and loses contact with all others (P88, P997, P852) |
@@ -27,7 +27,9 @@ The player finds these pieces in any order. This is the true order.
 | The end of the Nomai, 281,042 years ago | A comet, the **Interloper**, comes into the system. Pye and Poke go to look (P738, P909). In its core lies ghost matter under pressure. Pye sends Poke to warn the others. It bursts. All Nomai in the system die in one moment (P852, P738) |
 | The one exception | **Solanum** is on her pilgrimage on the Quantum Moon. In five of its places she dies, in the sixth she lives (P42, P720) |
 | Long after | Water keeps ghost matter away; the small water creatures survive and in time become the Hearthians (P88, P852) |
-| Today | The sun is old and explodes by itself. That gives the forgotten machine its energy (P88, P852). The cannon shoots. Probe 9,318,054 finds the Eye. The statues look for somebody to link with: Gabbro, and you |
+| Today | The sun is old and explodes by itself. That gives the forgotten machine its energy (P88, P852). The cannon shoots. Probe 9,318,054 finds the Eye (P852, P231). The statues link with the nearest living being, not only with a Nomai, as one player puts it (P997): Gabbro, and you |
+
+**Two numbers explained.** *The counter:* when P88 read the result, the cannon had already fired 9,318,067 times, and shot 9,318,054 was the one that found the Eye. So the find lies 13 shots back, just before this player's first loop, and the counter quietly shows how many loops one has lived since (my conclusion). *Why just 22 minutes:* P88 supposes that a probe needs about that long to the edge of the system (a player's guess).
 
 Several players point out the irony that nobody planned anything of what happens to you: the machine is dead people's work, the energy is an accident, and the signal was a single act of courage (P139, P973).
 
@@ -39,7 +41,7 @@ Several players point out the irony that nobody planned anything of what happens
 4. **Traces.** You learn to read the Nomai: scholars who tease each other, argue, love, raise children, and never stop asking. You know that they are all dead and see how calmly they lived.
 5. **The big plan.** You understand with a shock that they meant to blow up the sun, and with a second one that they would have hurt nobody (P268, P88).
 6. **The sun.** It isn't their fault. The sun is dying because it is old, and all stars around are going out as well. Chert sees it too. There is nothing to repair.
-7. **Solanum.** At the sixth place you meet one living Nomai. You can't speak each other's language; she writes, you lay word stones. As a child she feared that the Eye was hostile. Now she thinks it may have no will of its own (P852, P88). She gives you the sentence many players keep: to seek and to understand is the meaning of our life (P268, P989, translated).
+7. **Solanum.** At the sixth place you meet one living Nomai. You can't speak each other's language; she writes, you lay word stones. As a child she feared that the Eye was hostile. Now she thinks it may have no will of its own (P852, P88). She gives you the sentence many players keep: to seek and to understand is the meaning of our life (P268, P989, translated). And she says that she would like to think of you as a friend, and hopes you don't mind (P738, P667, in own words): for both players a high point of the whole journey.
 8. **The choice.** In the core of Ash Twin hangs the warp core with a warning: removing it will switch the project off (P720). Whoever takes it gives up all further lives. The music changes.
 9. **The flight** through the fish to the Vessel. New core, coordinates, jump.
 
@@ -62,7 +64,20 @@ Several players point out the irony that nobody planned anything of what happens
 | Solanum | Skeletons of Nomai stare at the sky round a tree stump. Each time you look up and down again, one more stands on another's shoulders, until the ladder of the dead becomes a ship. In it floats her mask |
 | The Prisoner (only after the add-on) | A grave under a tree, a hidden way with pictures of the three peoples, candles; at the fourth candle the Prisoner stands behind you. Back at the fire you must invite this guest to join |
 
-- All sit round the fire. Ask each to begin. The instruments come in one after the other until the one melody is complete. Then the fire goes out.
+- All sit round the fire. Each says a few words of farewell:
+
+| Friend | What they say at the last fire (P88; translated from Chinese, shortened) |
+|---|---|
+| Esker | How long is it since we last played together round a fire? Glad that all are together again |
+| Riebeck | "The past is past, but now... you know, it's all right!" (translated) And: nobody can foresee the future, but it is always built on the past |
+| Chert | Finds the stars beautiful, even though one of them will be the death of us all; at least Chert has learned enough |
+| Gabbro | Had a good time, and was glad to help you with something cool, the kind that makes you stop and smell the pines on the way |
+| Feldspar | "I hope that there are *small* animals in the next world." (translated) |
+| Solanum | This is the end of the journey; what is left is to let the countless possibilities before us collapse. She admires your thirst for knowledge: "Let us go and look together." (translated) |
+| The Prisoner | Not found in the saved reviews |
+
+- Each line fits only the one who says it, and none explains the ending (own judgement). With Riebeck's thought one player closes a long review of the whole game (P997).
+- Then you ask each to begin. The instruments come in one after the other until the one melody is complete. Then the fire goes out.
 - Above it hangs a ball of smoke, and in it all kinds of things flicker (picture 045). You step into it. Everything rushes away. A bang, light, your visor cracks.
 - **14.3 billion years later:** a new universe, a new night, new small beings round a fire, roasting something. A little scout flies across the sky (P88).
 
@@ -95,13 +110,15 @@ Several players point out the irony that nobody planned anything of what happens
 
 ### The five travellers
 
+They went into space in this order: Feldspar, Esker, Chert, Riebeck, Gabbro (P231). By this count you are the sixth.
+
 | Name | Place | Instrument | Character | What to learn from them |
 |---|---|---|---|---|
-| Esker | Attlerock | whistling | Alone at the lunar outpost, glad of a visit (picture 011) | First guide to the signalscope (P539) |
-| Chert | Ember Twin | drums | Astronomer, cheerful at first; then counts the dying stars and breaks down (P511, P868) | You see a person understand the end in real time |
-| Riebeck | Brittle Hollow | banjo | Archaeologist, clumsy, afraid of space, goes all the same (P511; the fear of space: guess from memory) | Old broken things have worth |
-| Gabbro | Giant's Deep | flute | Perfectly calm in the storm, in the loop like you (P511, P531) | Meditation; cyclones |
-| Feldspar | Dark Bramble | harmonica | Reckless pioneer, lives in a fish skeleton, writes notes such as: don't eat the jellyfish (P511, P476) | Courage; jellyfish |
+| Esker | Attlerock | whistling | The lookout for the whole people, alone up there: trims the plants, stares into the fire, and is asleep in the rocking chair when you come (P108; pictures 011, 051). "A watcher on the moon whom nobody knows of", one player calls them (P574, translated) | First guide to the signalscope: sends you to the lookouts (P539) |
+| Chert | Ember Twin | drums | Astronomer, draws star charts (P574), cheerful at first; then counts the dying stars and breaks down: all the research, a whole life's work, for nothing (P511, P868, P997) | You see a person understand the end in real time |
+| Riebeck | Brittle Hollow | banjo | Archaeologist, clumsy (P511) and afraid of space, says it openly and doesn't understand how they ended up here (P537). Would love to meet a living Nomai; one player is sure that Riebeck would in the end talk themself into going to the Quantum Moon (P574) | Old broken things have worth |
+| Gabbro | Giant's Deep | flute | Perfectly calm in the storm, in the loop like you (P511, P531); writes poems of four lines (P574); asks you if you have ever stared at a cyclone until it hypnotised you (P950) | Meditation; cyclones |
+| Feldspar | Dark Bramble | harmonica | Reckless pioneer, one of the four founders (P767), the first on Attlerock, where the flag still stands (P465); had been at the core of Giant's Deep long before you (P182, P539); lives in a fish skeleton, writes notes such as: don't eat the jellyfish (P511, P476) | Courage; jellyfish |
 
 All five play their own voice of the same tune. From far outside, or when they stand in one line, you hear them together (P21, P338). There is an achievement for it.
 

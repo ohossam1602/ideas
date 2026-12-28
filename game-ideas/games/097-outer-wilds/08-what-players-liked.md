@@ -63,8 +63,8 @@
 - **What:** sand, falling crust, flying islands, a comet that melts; true physics everywhere.
 - **How often:** 129 of 997 name physics, clockwork or living system (93); about eight of ten.
 - **Quotes:** "And the way it is essentially all simulated physics - not pre-scripted events - just feels wonderful to play." (P175) "Every planet is hand crafted, completely unique, and each offers totally different gameplay mechanics to mess around with and eventually overcome." (P503)
-- **Why:** the world can be understood, therefore trusted. Crazy ideas often work: catch the probe, sling round a hole, ram through a current (P42, P268, P950).
-- **For a new game:** few bodies, each with one big rule.
+- **Why:** the world can be understood, therefore trusted. Crazy ideas often work: catch the probe, sling round a hole, ram through a current (P42, P268, P950). One such idea even stands in a text of the world, where others take it for a joke, and it is rewarded only after you have done it: flying to the Sun Station by hand (P309; file 02, section 3).
+- **For a new game:** few bodies, each with one big rule. And one daring idea that somebody in the world calls a joke, that the rules allow all the same, and whose reward shows afterwards that the makers had thought of it.
 
 ### 9. The ending
 

@@ -28,12 +28,14 @@ This computer can open no website (its network refuses all of them; tested by th
 | P950 (Chinese) | Design in detail, small finds, add-on, translation |
 | P531 (Chinese) | How the game was made; retold talks of the makers |
 | P353 (Chinese), P705 (English) | Keys, display, log, meditation |
-| P720, P360 (Chinese) | Owl-elk and the Prisoner |
+| P720, P360, P139 (Chinese) | Owl-elk and the Prisoner; P139 with the Prisoner's words |
+| P309 (Chinese) | The Nomai text about flying to the Sun Station, and the flight itself |
+| P299, N544, N475, N103 (English, French) | How late in the loop the last run can begin |
 | P476, P738, P767, P997 (Chinese) | Eye, texts, names, achievements |
 | N965 (Chinese), N82, N831, N962 | Exact criticism of single riddles and of the add-on |
 | P32, P292, P773, P840 | Hidden settings file |
 
-Players can be wrong. Where two differ, both are named: which way the special cyclone turns (P539, P950), if the game can be finished with mouse and keys (P532 against P43, P446, P807), how hard the achievement Tubular is (N736, P148), what music plays after the core is taken (P42, P88, P360, P852, P299), when the tower falls (N25, N112, N689, N783), when to play the add-on, first release on 28 or 29 May 2019 (P313, P1).
+Players can be wrong. Where two differ, both are named: which way the special cyclone turns (P539, P950), if the game can be finished with mouse and keys (P532 against P43, P446, N381), how hard the achievement Tubular is (N736, P148), what music plays after the core is taken (P42, P88, P360, P852, P299), when the tower falls (N25, N112, N689, N783), when to play the add-on, first release on 28 or 29 May 2019 (P313, P1).
 
 ## Seen only as search result, page not opened (searched 2026-12-28)
 

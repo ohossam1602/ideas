@@ -71,7 +71,8 @@
 
 | Problem | When | State |
 |---|---|---|
-| Pad axes turned round, jump dead | 2020 (N12, N47, N53, N59, N66, N71, N72, N78) | input rebuilt in patch 8, 2021; single reports up to 2024 (N609, N645) |
+| Pad axes turned round, jump dead | 2020 (N12, N47, N53, N59, N66, N71, N72, N78) | input rebuilt in patch 8, 2021; but jump dead again in 2022 (N292, N343) and 2024 (N609), pad not found in 2024 (N645) |
+| Changing the keys kills the jump (N110, N381), or keys must be set anew at each start (N201) | 2021-03, 2022-12, 2021-10 | news 2021-09-28 names bug fixes for changing keys, but two of the three reports are later; details in file 07, section 1 |
 | "Resume expedition" gone, log empty | 2020 to 2022 (N193, N210, N228, N307) | not known as solved |
 | Save broken by a crash | N233, N246, N470; cloud loss after 25 hours in 2026 (N879) | open |
 | 60 pictures per second fixed, stutter on fast screens | all years (N141, N231, N315, P637) | hidden file helps (file 07) |
@@ -105,7 +106,7 @@
 
 ### 10. Waiting
 
-- **What exactly:** too early is as bad as too late: standing beside a tower until sand sinks, 5 minutes and then 7 more (N103), a tower that falls after 15 (N112).
+- **What exactly:** too early is as bad as too late: standing about before the last run can begin, 5 minutes and after a reset 7 more (N103), or 8 before every new try (N475), a tower that falls after 15 (N112).
 - **How often:** the word for waiting stands in 110 of 1,000 negatives (52 positives).
 - **Quote:** "Lots of waiting and backtracking." (N181)
 - **Why:** dozing exists only at fires, and those often are not where you wait. One long review wishes fires at the poles of the Twins, in the Sunless City and at the White Hole Station (N965).
@@ -124,7 +125,7 @@
 - The memory film after each death can't be skipped, 20 to 30 seconds (N82, N336, N898, N969, N990).
 - Read texts shine as new in every loop (N74, N652, P654, P665).
 - The way out of a hopeless loop is hidden behind a talk (N2, N82, N710).
-- The log can only be read in the ship (P595).
+- The log can only be read in the ship (P595). Some entries promise more where nothing is left (N887), and after Attlerock it leads newcomers to one of the hard places (N831).
 - The autopilot flies into the sun (N2, N20, N25, N74, N542): 29 negatives name the autopilot.
 - "New expedition" deletes the save (N632, N667).
 - **How often:** each in a handful of reviews; the death film in about ten, the autopilot in 29 (word count).

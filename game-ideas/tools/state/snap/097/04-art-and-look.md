@@ -24,11 +24,11 @@ Eyes are a sign too: Hearthians have four, Nomai three, owl-elk two, and the Eye
 
 | Place | Main colours | Idea |
 |---|---|---|
-| Timber Hearth | blue-green night, orange fire | home, warm, small (001, 004) |
+| Timber Hearth | blue-green night, orange fire | home, warm, small (001, 004; from below 052, colours changed by the player) |
 | Attlerock | grey, black sky, orange fire | first moon, funny houses on stilts (011) |
 | Brittle Hollow | outside white and dark; inside violet and blue crystals | a geode: poor shell, rich inside; a black circle always below you (023, 024) |
 | Giant's Deep | green, grey, foam | looking up from the sea to the cyclones (018, 027) |
-| Ember and Ash Twin | red rock, yellow sand | hourglass (no picture) |
+| Ember and Ash Twin | red rock, yellow sand | hourglass: two balls joined by a pale thread of sand, readable even when tiny (050, 051) |
 | Dark Bramble | grey-white fog, thorns, small yellow lights | you see shapes too late (028, 029, 030) |
 | Interloper | white-blue ice | tail over the horizon (031, 032) |
 | Quantum Moon | grey smoke | nothing to hold on to (010) |
@@ -40,7 +40,7 @@ Rocks were built from a kit: seven size sets with about eight rocks each, over 5
 ## 4. Light and weather
 
 - **Time is told by light.** The sun starts yellow, swells, turns orange and red (011, 020, 021, 026), collapses, bursts as a white ball (041), and the blue front comes (042). Nothing on the screen has to say "two minutes left".
-- **Eclipses and sunsets come by themselves**, because planets, moon and sun are really there (011, P28).
+- **Eclipses and sunsets come by themselves**, because planets, moon and sun are really there (011, P28). `050-eclipse-with-the-small-worlds-around.jpg` shows one from far outside, with half the solar system round it.
 - **Giant's Deep** was the test place for effects: several cloud layers, lightning inside the clouds, cyclones built of joints that swing like a sand pendulum, sea that is pulled up into the cyclone, rain drops on the visor that run differently when you look up, down or dive (news 2018-06-22).
 - **Darkness** is a rule for quantum places and the soul of the add-on.
 - **The end of the star** as a ball of blue sparks (043, 044) is more flower than fire.
@@ -74,6 +74,7 @@ The add-on tells its past in slides and visions painted by hand, with ragged rou
 | Few colours per place | Memory: players say each world is a memory anchor (P574) | Lamp flicker, black parts | Eyes get tired (N782) |
 | Violet = readable | You never search for the use button | Read text glows again in each loop | You can't see what is new (N74, N652, P654) |
 | Things that look functional and are | Wires and pipes really lead somewhere (P531) | Symbols of the moon locator | Hard to see (N775) |
+| One colour for walls and floors that hold you: violet | You read them at once from afar (own judgement) | The strong pattern on these walls rushes past close to the eye | It makes the sickness worse; a plain, nearly one-coloured surface would do (N965) |
 
 ## 9. Technique, and what looks dated
 
@@ -128,3 +129,6 @@ The short numbers above stand for these files.
 | `045-last-campfire-with-everyone.jpg` | last fire, ball of smoke with a new sky |
 | `048-painted-solar-system-over-the-woods.jpg` | title painting |
 | `049-painted-solar-system-with-the-owl-elk.jpg` | title painting with an owl-elk |
+| `050-eclipse-with-the-small-worlds-around.jpg` | eclipse from far outside: Twins with sand, Dark Bramble, comet, all tiny |
+| `051-esker-camp-with-the-hourglass-twins.jpg` | Esker's house from the front, big sun, both Twins joined by sand at the right edge |
+| `052-observatory-and-ship-from-below.jpg` | observatory and ship on its platform from the crater floor (colours changed) |

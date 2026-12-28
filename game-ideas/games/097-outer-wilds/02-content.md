@@ -51,7 +51,7 @@ Sizes and distances: planets measure two to three kilometres (P28), one walk alo
 | Chert's camp° (north pole) | Trees, fire, drums | Chert counts dying stars; late in the loop Chert understands and despairs (P42, P868) |
 | Escape Pod 2 | Blue light, distress signal | One of two pods that got away; marks lead to the city |
 | Gravity Cannon | Round cage; can call back a parked Nomai shuttle (P539) | Shuttle on the comet; an achievement for shooting off your own ship |
-| Quantum Moon Locator° (south pole) | Big disc near the cannon | The moon can be at five planets, or at none of them |
+| Quantum Moon Locator° (south pole) | Big disc near the cannon; it turns all the time. Bring four things into one line: the mark at the sign of the planet, the frame, the body in the sky and your own eye. A switch chooses the body it follows (P738, who doesn't name the instrument, but says that it stands near the sun and also finds bodies that come and go) | The moon can be at five planets, or at none of them |
 | Quantum Caves° | Gate of yellow pillars near Chert | Way into the deep caves |
 | Lakebed Cave | Go at once at the start. Hole at the bottom of the canyon, a maze, run up against the sand stream over stones, through a waterfall of sand. Quantum cacti block the way: switch the light off and on until they stand elsewhere. In the last room call back the scout, put out the lamp, stand on the quantum rock, switch off the flashlight: it takes you into a closed room (P539, P476) | The rule of entanglement. Not needed for the ending (N581) |
 | Sunless City | From Pod 2 along the marks; short cut through a hole in the cliff near the Gravity Cannon: keep right, at the left waits ghost matter (P539). Closes with sand | Home of the Nomai of Pod 2; like all their shelters, schools, shrines and labs full of skeletons (P738); way to the fossil and to the lab |
@@ -69,11 +69,11 @@ At the start all is under sand. Then towers come out, each shaped like its targe
 | Brittle Hollow tower | Black Hole Forge | First lift the forge from below in the Hanging City |
 | Giant's Deep tower | Statue workshop | - |
 | Twin towers: the higher one | Ember Twin (P231) | - |
-| Twin towers: the lower one with the broken roof | **Ash Twin Project** | The hardest door of the game. Wait beside the plate under cover, because the sand pillar would lift you through the broken roof. Step on it in the one or two seconds after (or just while) the pillar passes (P539, N965, N112). A sign for the right second: from cover, fire the scout onto the plate; when you see the black hole, go in (P539). One player came a second too early, thought the idea was wrong and went away (P654) |
+| Twin towers: the lower one with the broken roof | **Ash Twin Project** | The hardest door of the game. By the players' clocks it can be passed about 8 to 10 minutes after waking (P299 held the core at about ten; N544 and N475 speak of eight minutes of waiting before the last run, but don't name the place). Wait beside the plate under cover, because the sand pillar would lift you through the broken roof. Step on it in the one or two seconds after (or just while) the pillar passes (P539, N965, N112). A sign for the right second: from cover, fire the scout onto the plate; when you see the black hole, go in (P539). One player came a second too early, thought the idea was wrong and went away (P654) |
 
 **Ash Twin Project:** a hollow shell in the middle of the planet, made of ore from Timber Hearth. Nomai masks hang on its wall, one for each statue; in the centre sits the advanced warp core under a black hole. Taking the core out switches everything off (P852, P720).
 
-**Sun Station:** two parts. Open the escape door and jump to the other part through empty space with a turning obstacle between; the way back is another jump (P539). Text there: the sun could not be made to explode; it dies of old age now (N701, P88). Skilled players land by hand, in the ship or only in the suit (P309, P852, N914).
+**Sun Station:** two parts. Open the escape door and jump to the other part through empty space with a turning obstacle between; the way back is another jump (P539). Text there: the sun could not be made to explode; it dies of old age now (N701, P88). Skilled players land by hand, in the ship or only in the suit (P309, P852, N914). A text in the world names this idea first, as a joke: in a quicksand chamber at the deepest point of Ember Twin (P309 gives no name for it) the Nomai write that one of them wanted to fly to the station by orbit, and those around took it for a joke; even they only got there by warp. P309 did it by hand after an afternoon of trying, in a wooden ship; only then did an achievement appear, and none of the many this player has earned shook them more (all in own words).
 
 ## 4. Brittle Hollow
 
@@ -118,7 +118,7 @@ A maze of foggy rooms; each light in the fog is either a door or the lamp of an 
 
 | Place | How, and dangers | Which clue it gives |
 |---|---|---|
-| Anglerfish | Most of the white lights. Blind; they hear engines (P539). If you flee into the next room, fish there attack at once (N854) | - |
+| Anglerfish | Most of the white lights. Blind; they hear engines (P539). If you flee into the next room, fish there attack at once (N854). For short ways you can also leave the ship and fly past them in the suit (P539) | - |
 | Feldspar's camp° | Follow the harmonica through two white doors; camp in the skeleton of an anglerfish. Shoot the scout first: some doors are too small for the ship | Feldspar has been to the core of Giant's Deep |
 | Frozen jellyfish° | From the camp to the blue light, past the wrecked ship, through the hollow vine to the outside, up over the ice | A note: they taste horrible, but keep electricity out (P182) |
 | Escape Pod 3 | Distress signal, two doors | It never got away; dead people float around it, "sad" says P667 |
@@ -151,7 +151,7 @@ With a pad you can thrust so softly that the fish don't hear it; keyboard player
 | Why are they all dead? | Skeletons everywhere, calm at their work | Shuttle on the comet | Ruptured core |
 | Who is out there? | Signalscope | One musician per planet | Last campfire |
 
-**Last loop** (P539, P88): coordinates once from the core of Giant's Deep, they stay in the log; Ash Twin, project, take out the core; fly to Dark Bramble with it, drift, put it into the Vessel; enter the coordinates; warp. The coordinates stand only as a picture in the log (P654).
+**Last loop** (P539, P88): coordinates once from the core of Giant's Deep, they stay in the log; Ash Twin, project, take out the core about ten minutes after waking (P299); not much more than ten minutes are left then (P767); fly to Dark Bramble with it, drift, put it into the Vessel; enter the coordinates; warp. The coordinates stand only as a picture in the log (P654).
 
 ## 9. Dangers
 
@@ -203,15 +203,15 @@ Many details of this add-on are thin in the saved material: about 147 of 1,997 r
 | Harmonic Convergence | All travellers' instruments at once in the signalscope | 30.0 % | achievements |
 | Pchooooooo! | Launch your ship with a gravity cannon | 17.2 % | achievements |
 | From the Hearth to the Moon | Land the model rocket on Attlerock | 8.2 % | achievements |
-| Die Hard | End a loop alive after more than 1,000 damage taken and healed | 4.2 % | achievements |
+| Die Hard | End a loop alive after more than 1,000 damage taken and healed. Since patch 14 damage "received only in your mind" doesn't count (news 2023-09-26) | 4.2 % | achievements |
 | Archaeologist | Complete the ship log | 3.9 % | achievements |
 | Beginner's Luck | Reach the end within one single loop (P738, N876) | hidden; base game | P738, name also (title only) |
-| Hotshot | Fly to the Sun Station by hand (P309, P852, P868) | hidden; base game (P148) | name (title only) and N451 |
+| Hotshot | Fly to the Sun Station by hand (P309, P852, P868); a Nomai text deep in Ember Twin tells of the idea as a joke (P309, section 3) | hidden; base game (P148) | name (title only) and N451 |
 | Tubular ("管式流动") | Very likely the add-on's surfing achievement, which P148 calls the hardest one there. That both are the same is a guess: "tubular" is surfers' slang, and riding the flood on the raft would fit. How hard it is, is disputed: N736 failed dozens of times, with one try per loop after a long flight, and finds it worse than Hotshot; P148 had the surfing one after about an hour and finds it far easier than Hotshot | hidden; add-on (guess) | N736, P148 |
 | (name not found) | Eat ten burnt marshmallows (P744) | hidden; base game (got after six hours, P744) | P744 |
 | (name not found) | Break through the current of Giant's Deep by pure speed (P950) | hidden; base game (guess, since the place is there) | P950 |
 
-That is 12 of 31. The base game has 17 (10 of them hidden), the add-on 14, all hidden. So of the base game's hidden ones four are known here, two of them with a name; of the add-on's fourteen only Tubular, and that by a guess. Two of the add-on's need stealth in full darkness and make Hotshot look easy (P79). Nothing can be missed for good (P651). One player praises that normal progress gives no pop-up at all, only odd ideas do (P831).
+That is 12 of 31. The base game has 17 (10 of them hidden), the add-on 14, all hidden. So of the base game's hidden ones four are known here, two of them with a name; of the add-on's fourteen only Tubular, and that by a guess. Two of the add-on's need stealth in full darkness and make Hotshot look easy (P79). Nothing can be missed for good (P651). One player praises that normal progress gives no pop-up at all, only odd ideas do (P831). The flight to the Sun Station is such a case (P309). Who just plays to the end gets about 3 of the 31 (N730; P169 had 3 as well); one player had the whole set of the base game after 28 hours (P868).
 
 ## 13. Texts and things to read
 
@@ -230,7 +230,7 @@ There is no bag. One object fits in the hand (N11; patch 16 closed a gap that le
 
 | Object | Where | What for | Source |
 |---|---|---|---|
-| Nomai scroll | Lies somewhere near its wall | Find it, find where to put it, then read the text on the wall. In the place you can only enter after the planet has fallen apart (by the description the Tower of Quantum Knowledge) all this happens in weightlessness and in about five minutes. One player searched long for a last scroll they had missed | N783, N346 |
+| Nomai scroll | Has to be searched for; how far from its wall it lies isn't told | Find it, find where to put it, then read the text on the wall. In the place you can only enter after the planet has fallen apart (by the description the Tower of Quantum Knowledge) all this happens in weightlessness and in about five minutes. One player searched long for a last scroll they had missed | N783, N346 |
 | Projection stone | For example at the north pole of Brittle Hollow | Shows text; probably laid on a Nomai viewing platform to see another place (guess) | news 2025-05-06, 2021-09-28 |
 | Word stones | With Solanum, sixth location | Put two together, she answers in writing | P539, P852 |
 | Warp core | High Energy Lab | Pull it out at the right moment and spacetime breaks (section 11) | P539 |
@@ -240,3 +240,5 @@ There is no bag. One object fits in the hand (N11; patch 16 closed a gap that le
 | Vision staff (add-on) | With the Prisoner | Two people show each other what they remember | P720 |
 
 At the end of the loop every object is back in its old place (rule in file 01, section 1); N783 had to look for the scroll again in each new loop. What was read stays in the log. In the add-on some objects also return to their shelves when you leave certain dark rooms (news 2025-05-06), and until patch 14 something left on "a certain craft" could disappear (news 2023-09-26).
+
+Two small extras came with patches, and the notes don't say where they are: "A hidden treasure was added" (hotfix 1.1.10, news 2021-09-28) and "A can of marshmallows somewhere" (patch 14, news 2023-09-26).

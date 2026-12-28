@@ -43,7 +43,7 @@ It is not The Outer Worlds. That is a different game with a similar name.
 | Base story | mostly 20 to 30 hours (P417, P148, P517); one needed about 15 (P481) | reviews |
 | Add-on | 12 to 15 hours more, for some longer (P256: 12; P481: 15; P304: "15+") | reviews |
 | Both together | 35 to 49 hours (P446, P532) | reviews |
-| All achievements | 36 to 100 hours (P684, P574, P204) | reviews |
+| All achievements | 36 to 100 hours (P684, P574, P204); those of the base game alone 28 (P868) | reviews |
 | If you know the way | 10 to 20 minutes (N103, N218, P758) | reviews |
 
 ## Players, sales and scores

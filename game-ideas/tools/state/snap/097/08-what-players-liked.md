@@ -71,7 +71,7 @@
 - **What:** the last fire, the band, the new universe.
 - **How often:** 76 of 997 speak of crying or tears (14); nearly all ten.
 - **Quotes:** "I sat in front of my computer and cried at the end." (P86) "The game isn't only a pleasure for the deductive center of the brain; it's full of emotion, too" (P354).
-- **Why:** everything you learned and everyone you met comes back, and you play it yourself instead of watching.
+- **Why:** everything you learned and everyone you met comes back, and you play it yourself instead of watching. Each friend says goodbye in one or two plain sentences that fit only that friend (P88; list in file 05, section 4).
 - **For a new game:** let the last scene use the game's own verbs.
 
 ### 10. The look: small, warm, strange

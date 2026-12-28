@@ -24,8 +24,9 @@
 | all the time | A sand pillar runs from Ash Twin to Ember Twin; the towers of Ash Twin come out one by one. About 15 minutes until the sand there is low, says one player (N783) | P539, N783 |
 | all the time | Meteors from Hollow's Lantern knock pieces out of Brittle Hollow; roads and bridges fall into the black hole | news 2018-08-06, P539 |
 | when it is near the sun | The ice of the comet opens and lets you in | P362, P539 |
+| from about 8 to 10 | The inside of the Ash Twin Project can be reached: one player held its core "like 10 minutes into the loop" (P299). Three more tell only how long they had to wait before the last run, not where: eight minutes (N544, N475), five and, after a reset, seven more (N103) | reviews |
 | late | The Tower of Quantum Knowledge falls into the black hole. Two players waited 15 minutes for it (N112; N783 without the name), another 7 (N689); a third says about three minutes before the end (N25) | sources differ |
-| from about 18 | The inside of the Ash Twin Project can be reached, says one player (N283); another waited five minutes and then seven more (N103) | reviews |
+| about 18 | Some riddles only start now and leave about four minutes, says one player, who names none of them (N283) | one review |
 | about 20 | Sad music, red giant sun, stars going out all around | N25, P11, P575 |
 | 22 | Supernova | all |
 
@@ -47,7 +48,7 @@
 
 - One small wooden ship; air and fuel inside are unlimited (N783, P169, P465). It is home, refill station, workshop and notebook.
 - **Flight follows Newton:** you give acceleration, not speed. Whoever pushes forward for five seconds must brake for five seconds (N644, P353).
-- **Lock on** to a planet or thing, then **match velocity**: the ship removes every movement against the target by itself. The lock shows distance and closing speed (P353). Fans call this pair the key to flying; many who gave up never found it.
+- **Lock on** to a planet or thing, then **match velocity**: the ship removes every movement against the target by itself. The lock shows distance and relative speed: a positive number means that you are closing in, a negative one that you are moving away (P353). If you stand on a planet and have locked nothing, you match the speed of that planet (P353). Fans call this pair the key to flying; many who gave up never found it.
 - **Autopilot** flies to the locked target and brakes. It doesn't look where it is going: it flies through the sun if the sun stands in between (N2, N20, N25). It also stays on when you step out, so the ship leaves alone (P278). Interrupting it shortly before the goal causes crashes (P353). Switched on right after take-off, it kills the climbing speed and the ship falls back onto the planet (N995).
 - **Landing camera** looks down between the legs, with a planet globe at the left and an altimeter at the right (P353, P28). Since patch 14 the ship aligns better to the ground in this mode.
 - **A routine that turned one frustrated player into a fan:** take off, lock the target, autopilot, landing camera, and match velocity (A on the Xbox pad). The player had given up after four hours, came back a year later, found this order, and from then on could fly reliably (P151).
@@ -96,6 +97,7 @@ Players must discover these laws. Each of them is told in texts, shown in an exh
 - The lines can be opened: they say why one place leads to the other (P353).
 - One key puts a marker for that place on your display (P353, N553).
 - It never says what you must do. It only repeats what you know (P122).
+- It can mislead: some entries went on saying that there was more to find where nothing was left (N887, who calls it a bug). And after Attlerock it leads newcomers to Brittle Hollow and its Southern Observatory, a hard way so early; one player got there worn out and soon gave up the first attempt (N831).
 - It hangs in the ship. On foot you can't look anything up; one fan wishes for a pocket version (P595).
 
 ## 7. The first fifteen minutes, step by step

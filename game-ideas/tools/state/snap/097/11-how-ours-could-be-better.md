@@ -36,10 +36,10 @@ Time runs by itself, but in any safe place the player may turn it forward, fast,
 Normal, long, or a day that waits, for people who want to look and read. The story explains all three. Nobody is called weak for it. Answers 09-1 and 09-15.
 
 ### 4. The right idea at the wrong moment gets its own answer
-The world answers near-hits differently: a deeper hum, a light that nearly closes, a line in the notebook that it almost worked. A wrong idea gets another sound. Answers 09-6.
+The world answers near-hits differently: a deeper hum, a light that nearly closes, a line in the notebook that it almost worked. A wrong idea gets another sound. Who has shown 95 % of the thought (N965) gets the last step made easy: the window stays open a few seconds longer at each further try. Answers 09-6.
 
 ### 5. Steering that is won in three minutes
-The first flight or walk teaches the one helper that makes everything easy (hold still against the thing you look at), by a small game that can't be lost. Until this is mastered, the helper is on by itself. Answers 09-2.
+The first flight or walk teaches the one helper that makes everything easy (hold still against the thing you look at), by a small game that can't be lost. Until this is mastered, the helper is on by itself. After that a fixed order of four or five steps, shown as small pictures at the edge, leads from start to landing; one player found such an order alone after a year's break, and the frustration was gone (P151). Answers 09-2.
 
 ### 6. Soft thrust on every device
 Keys and touch get a slow and a normal step, by tapping or by a slider. Every place is tested with every input before it is allowed to be needed. Answers 09-2 and 09-14.
@@ -63,7 +63,7 @@ The living are the second voice of the story. Show them a find and their day cha
 Old writings carry a small picture or colour for each writer and can be played as shadows of people at that spot. Short lines, never more than three at a time. Answers 09-3.
 
 ### 13. Comfort first in the menu
-Before the first scene: a calm frame, fixed horizon, slow turning, no shaking, field of view, large text, one-hand play. Each with a moving example, so nobody has to feel sick to find the right one. Answers 09-8.
+Before the first scene: a calm frame, fixed horizon, slow turning, no shaking, field of view, large text, one-hand play, mouse without acceleration and with its own speed for up and down (09-7). Each with a moving example, so nobody has to feel sick to find the right one. And a rule for the artists: surfaces that pass close to the eye are plain and calm; a pattern belongs in the distance (N965). Answers 09-8.
 
 ### 14. A frights switch that changes the scene
 Hunters become watchers who only send you back a few steps; darkness becomes dusk; the story stays whole. Say so on the shop page. Answers 09-11.
@@ -111,8 +111,8 @@ One tune, split among people and places. If the player brings two of them near e
 ### 1. The town that forgets one thing a day
 Not you, but the others lose a piece of memory each evening: first a name, then a road, then what the bell is for. You alone keep it, and you decide what to remind them of. The world gets smaller where nobody remembers. The riddle: what was forgotten first, and who wanted it so?
 
-### 2. Rounds that leave a shadow
-Every finished round stays as a pale shape that repeats your way. With five of your own shadows you play a piece of music, carry a bridge, open a gate from two sides. Mistakes become helpers: the round in which you fell shows exactly where not to step.
+### 2. Your old opinions walk about
+At the end of each round you write one sentence in the notebook: what I believe now. In the next round somebody walks through the world who looks like you and believes exactly that. This figure doesn't repeat your way; it argues, shows you the places that speak for its sentence, and avoids those that speak against it. A door opens only when two of your old selves meet there and no longer contradict each other. So an error is not wiped out but somebody whom you convince, kindly, with a find in your hand. (That no similar game has this is a guess from general knowledge.)
 
 ### 3. Rules on loan
 Every place has one law (here things fall toward light; there water remembers its shape). Once you understand a law, you may borrow it and take it to another place, one at a time. The whole game is the question which law belongs where. Nothing is collected but laws.

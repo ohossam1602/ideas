@@ -50,9 +50,9 @@ Several players point out the irony that nobody planned anything of what happens
 (P88, P852, P476, P268, P989)
 
 - You leave the Vessel by a plate and stand on dark ground in a storm. Nothing is stable: between two flashes trees, stones and shards come and go. The weight is too great to fly back.
-- A shaft opens like the pole of the Quantum Moon. You jump. You fall for a long time.
+- A shaft opens like the pole of the Quantum Moon. You jump. You fall for a long time, through a closed violet room full of columns that are joined above and below (P852).
 - You stand in your home museum. The signs have changed; they now tell your own journey: the Nomai never saw the Eye with their own eyes, but thanks to their work a Hearthian has come here (P88, in own words). On the upper floor you look at the model of the solar system, and the view flies out, to the galaxy, to the whole universe.
-- A dark wood. Little lights hang between the trees. Each is a galaxy. They go out, one after the other. Then it is dark.
+- A dark wood. Little lights hang between the trees. Each is a galaxy. They go out, one after the other. Among the trees you also meet yourself and see a grown tree turn back into a sapling (P476; P989 tells of meeting oneself too, without the place). Then it is dark.
 - You light a campfire. When you turn round, Esker sits there and whistles, and asks if you hear music too. By the signalscope you look for the others. Each stands for the thing you remember of them:
 
 | Friend | Where you find the instrument |
@@ -66,7 +66,7 @@ Several players point out the irony that nobody planned anything of what happens
 
 - All sit round the fire. Each says a few words of farewell:
 
-| Friend | What they say at the last fire (P88; translated from Chinese, shortened) |
+| Friend | What they say at the last fire (P88, where nothing else is named; translated from Chinese, shortened) |
 |---|---|
 | Esker | How long is it since we last played together round a fire? Glad that all are together again |
 | Riebeck | "The past is past, but now... you know, it's all right!" (translated) And: nobody can foresee the future, but it is always built on the past |
@@ -74,7 +74,7 @@ Several players point out the irony that nobody planned anything of what happens
 | Gabbro | Had a good time, and was glad to help you with something cool, the kind that makes you stop and smell the pines on the way |
 | Feldspar | "I hope that there are *small* animals in the next world." (translated) |
 | Solanum | This is the end of the journey; what is left is to let the countless possibilities before us collapse. She admires your thirst for knowledge: "Let us go and look together." (translated) |
-| The Prisoner | Not found in the saved reviews |
+| The Prisoner | There was only that one short moment; never thought that anybody could really receive the signal of the Eye (P139, who tells it as indirect speech). P139 doesn't say where this is spoken. That it is at this fire is a guess: behind the last lock P720 tells of shown memories and a cry, but of no words, while at the fire you talk with each other (P852) |
 
 - Each line fits only the one who says it, and none explains the ending (own judgement). With Riebeck's thought one player closes a long review of the whole game (P997).
 - Then you ask each to begin. The instruments come in one after the other until the one melody is complete. Then the fire goes out.
@@ -88,7 +88,7 @@ Several players point out the irony that nobody planned anything of what happens
 - **You find** the ring ship. No text, only pictures, slides and fear.
 - **You learn** that its builders came for the Eye before anyone else, gave up a whole world for it, saw what it means, shut its signal away (P360, P852), and now live on only in a simulated night (P720).
 - **They are not evil.** They are afraid. First they frighten you, then you pity them (P950).
-- **The Prisoner** sits behind the last lock for some 280,000 years without knowing if the one brave act helped anybody (P720). With a staff you show each other what you remember: signal, Nomai, plan, Hearthians, you. The Prisoner cries out, bows, leaves you a last picture of the two of you travelling together, and walks into the water, where the flame goes out (P720, P360).
+- **The Prisoner** sits behind the last lock for some 280,000 years without knowing if the one brave act helped anybody (P720). With a staff you show each other what you remember: signal, Nomai, plan, Hearthians, you. The Prisoner cries out, bows, leaves you a last picture of the two of you travelling together, and walks into the water, where the flame goes out (P720, P360). The words that P139 reports answer the long doubt: it was only one short moment, and yet somebody heard it (section 4). This ties the add-on to the main story: one small act of courage brought the Nomai here, and in the end you (own judgement).
 - **Theme:** three peoples in front of the same truth. One flees, one searches, one simply goes and looks. The add-on asks whether somebody who has seen the worst can still be curious (P973).
 
 ## 6. Characters
@@ -116,7 +116,7 @@ They went into space in this order: Feldspar, Esker, Chert, Riebeck, Gabbro (P23
 |---|---|---|---|---|
 | Esker | Attlerock | whistling | The lookout for the whole people, alone up there: trims the plants, stares into the fire, and is asleep in the rocking chair when you come (P108; pictures 011, 051). "A watcher on the moon whom nobody knows of", one player calls them (P574, translated) | First guide to the signalscope: sends you to the lookouts (P539) |
 | Chert | Ember Twin | drums | Astronomer, draws star charts (P574), cheerful at first; then counts the dying stars and breaks down: all the research, a whole life's work, for nothing (P511, P868, P997) | You see a person understand the end in real time |
-| Riebeck | Brittle Hollow | banjo | Archaeologist, clumsy (P511) and afraid of space, says it openly and doesn't understand how they ended up here (P537). Would love to meet a living Nomai; one player is sure that Riebeck would in the end talk themself into going to the Quantum Moon (P574) | Old broken things have worth |
+| Riebeck | Brittle Hollow | banjo | Archaeologist, clumsy (P511) and afraid of space, says it openly and doesn't understand how they ended up here (P537). Would love to meet a living Nomai; one player thinks that Riebeck, given time, would probably talk themself into going to the Quantum Moon (P574) | Old broken things have worth |
 | Gabbro | Giant's Deep | flute | Perfectly calm in the storm, in the loop like you (P511, P531); writes poems of four lines (P574); asks you if you have ever stared at a cyclone until it hypnotised you (P950) | Meditation; cyclones |
 | Feldspar | Dark Bramble | harmonica | Reckless pioneer, one of the four founders (P767), the first on Attlerock, where the flag still stands (P465); had been at the core of Giant's Deep long before you (P182, P539); lives in a fish skeleton, writes notes such as: don't eat the jellyfish (P511, P476) | Courage; jellyfish |
 

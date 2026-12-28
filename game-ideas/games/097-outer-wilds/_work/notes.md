@@ -351,10 +351,19 @@ STATE: files 00-12 written, saved with savepart, checked with gm check and gm qu
 ## First repair (2026-12-28, after check 097-1)
 Read again whole: P31, P42 (parts), P43, P62, P70 (part), P79, P88, P104, P107, P108, P139, P148, P151, P182, P231, P256 (start), P353, P360, P465, P476, P505, P511, P531, P532, P537, P539, P574, P591, P651, P667, P720, P738, P744, P767, P807, P852, P860, P868, P950, P970, P989, P997; N11, N22, N24, N63, N153, N154, N161, N165, N190, N201, N244, N266, N309, N312, N315, N371, N439, N626, N704, N727, N736, N768, N773, N783, N826, N828, N853, N889, N914, N916, N919, N937, N962, N965, N995 and the crash reports.
 - All 12 gaps were real; mended everywhere they come up. Found besides: N161 was cited as a player content with keys, but gave up at the ship after two hours; on Bramble Island P539 speaks of a frozen jellyfish; N11 proves that there is no bag and only one object in the hand; N727 had map and autopilot fail on the pad.
-- Searched again in the reviews in several languages and still without a find: right stick, boost, map, lock-on and landing camera on the pad; team size; price of the add-on alone; the sound of the signals; the six endings; the Prisoner's words at the last fire; name of the extra product 1286760.
+- Searched again in the reviews in several languages and still without a find: right stick, boost, map, lock-on and landing camera on the pad; team size; price of the add-on alone; the sound of the signals; the six endings; name of the extra product 1286760. (Corrected in the second repair: the Prisoner's words are there, in P139, as indirect speech and without the place.)
 - Four searches used (achievements, place names, mouse and hidden file, endings): titles only, listed in 12.
 
 ### Problems and blockers of the repair
 - No website could be opened, so names marked ° stay translations; only "Orbital Probe Cannon" and "Statue Workshop" were seen in addresses.
 - The names of the small bodies in picture 050 beside the Twins and behind the comet are not certain; the thin bright line in 051 is not explained.
 - P88's two counter numbers stand in one single review.
+
+## Second repair (2026-12-28, after check 097-2)
+Read again whole or in the passage: P43, P139, P299, P309, P353, P446, P476, P539, P574, P720, P738, P767, P807, P852, P868, P989, P169; N103, N110, N112, N170, N199, N201, N283, N292, N343, N381, N473, N475, N544, N609, N645, N680, N730, N783, N831, N887, N937; picture 022.
+- All four gaps were real. Found besides: N103 names no tower (file 09, point 10 had said so); N475 is a third witness for eight minutes of waiting before the last run; N381 finished with mouse and keys, but died dozens of times in the last sequence; P446 played with keys, but advises the pad.
+
+### Problems and blockers of the second repair
+- Only P299 joins the clock (about ten minutes) with the core of the Ash Twin Project; the others name the wait, not the place. The exact minute at which the door opens stands in no saved review.
+- P139 reports the Prisoner's words as indirect speech and doesn't say where they are spoken; the last fire is a guess.
+- The name of the quicksand chamber with the text about the Sun Station isn't in the saved reviews (P309 only describes it).

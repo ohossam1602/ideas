@@ -31,8 +31,8 @@
 - **How often:** about 267 of 1,000. In the positives the word appears in 108, but only about three of ten there complain.
 - **Quotes:** "I really wanted to like this game but the controls are unbearable." (N61) "Gamepad users have an advantage by inputting light thrust controls" (N82).
 - **Why:** real physics is new to most people and the two helpers, lock-on and match velocity, are not taught clearly enough.
-- **Other side:** one long review calls it a hard-core kind of space flight that the helpers make easy, and says that hard landings are fine (P950, in own words).
-- **For a new game:** teach the helper in the first flight and let the player win with it. Never build a needed place that one kind of input does worse.
+- **Other side:** one long review calls it a hard-core kind of space flight that the helpers make easy, and says that hard landings are fine (P950, in own words). Another gave up after four hours, came back a year later and found a fixed order of steps against the frustration: take off, lock the target, autopilot, landing camera, match velocity (P151).
+- **For a new game:** the order that P151 had to find alone is a lesson the game could give in five minutes. Teach the helper in the first flight and let the player win with it. Never build a needed place that one kind of input does worse.
 
 ### 3. Story, text and characters stay flat
 
@@ -55,7 +55,7 @@
 - **What exactly:** many reviews only say that it is a masterpiece and that one should buy it and read nothing. Buyers who don't like reading, loops or free flight find out after the refund time.
 - **How often:** about 165 of the 811 negatives from N190 on.
 - **Quotes:** "Nobody wants to write about the game so as not to spoil it, but it's not for everyone." (N190) "Not a bad game but terribly over-hyped in the steam reviews." (N186)
-- **Why:** fans fear spoilers so much that they don't even say what kind of game it is (N190, N162, N244).
+- **Why:** fans fear spoilers so much that they don't even say what kind of game it is (N190, N162, N312, N371, N965).
 - **For a new game:** say honestly on the shop page what one does in it: read, fly, try, die, repeat. That can be done without telling secrets.
 
 ### 6. Riddles too hard, too hidden or too exact
@@ -63,7 +63,7 @@
 - **What exactly:** the door to the Ash Twin Project, the path to the Southern Observatory, the Sun Tower, quantum pole, jellyfish. Often the idea is right, but the second is wrong, and the game doesn't say which (N962, P654, P527).
 - **How often:** about 113 of 1,000 as a main point. Words like guide, walkthrough or video stand in 149 negatives and in 135 of 997 positives.
 - **Quotes:** "The puzzles range from brilliant, to smart but extremely fiddly, to overbearing and obtuse." (N2) "There were a few times in which I reached for a walkthrough because the alternative was to rage-quit." (N260)
-- **Why:** the right thought and the wrong second look the same from outside, so players give up the right thought (N962, P654).
+- **Why:** the right thought and the wrong second look the same from outside, so players give up the right thought (N962, P654). The sharpest text on it is N965: a theory that is 95 % right gets the same answer as a wrong one. The same player adds that mastering a place cuts the way there only from about eight minutes to six, and that looking up what you know should cost nothing, since knowledge is all you own here (all in own words).
 - **Note:** a fan reports that the designer once said sorry for the Ash Twin riddle in an interview (P182).
 - **For a new game:** a wrong try at the right idea must answer differently from a wrong idea.
 
@@ -75,10 +75,11 @@
 | "Resume expedition" gone, log empty | 2020 to 2022 (N193, N210, N228, N307) | not known as solved |
 | Save broken by a crash | N233, N246, N470; cloud loss after 25 hours in 2026 (N879) | open |
 | 60 pictures per second fixed, stutter on fast screens | all years (N141, N231, N315, P637) | hidden file helps (file 07) |
-| Crash at start, on putting on the suit, at the same scene | N129, N158, N183, N788 | open |
+| Crashes and freezes: while loading (N129, N313), on putting on the suit (N158), when changing keys (N305), at the same point of the opening (N788), often or all the time (N183, N184, N243, N253, N440, N613), others (N193, N233, N307) | 14 bad reviews, May 2021 to August 2025; in good ones about eight crashes (P100) and more than ten freezes in the first two hours, better on the lowest settings (P42) | open; after one crash the lines of the main menu were gone (N193) |
+| Mouse: forced acceleration or smoothing, delay, too fast at the lowest speed | 2020 to 2022 (N63, N165, N266, N309, N315) | no repair named in the news; details in file 07, section 1 |
 | Black planets on Nvidia | 2022 (N352, N353) | driver 528.02, patch 14 |
 | Keys fail after clicking out of the window | up to 2025 | patch 16 |
-| Stuck in ground or ship | N270, N280, N299, N844 | partly patched |
+| Stuck in ground or ship | N270, N280, N299, N768 (six restarts), N844; P104 four or five times in 25 hours | partly patched |
 
 - **How often:** about 92 of 1,000.
 - **Quote:** "Save files can be easily corrupted if the game crashes." (N233)
@@ -90,7 +91,7 @@
 - **What exactly:** turning in all directions, view bent at the edges, stutter, small planets that roll under you.
 - **How often:** about 80 of 1,000 negatives, and 40 of 997 positives play in spite of it.
 - **Quotes:** "Game gave me horrible motion sickness just from moving around on the planets." (N95) "I got bad motion sickness when playing and I'm an elite dangerous vet so thats unusual for me." (N538)
-- **Why:** six directions, quick changes of what is "down", and few options at the start (N58, N965).
+- **Why:** six directions, quick changes of what is "down", and few options at the start (N58, N965). The violet gravity walls add to it: their strong pattern rushes past close to the eye, where a plain surface would do (N965).
 - **For a new game:** see "On phones" in file 11: fixed horizon mode, calm frame, slow turning, all in the first menu.
 
 ### 9. The ending disappoints

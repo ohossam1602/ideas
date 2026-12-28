@@ -30,7 +30,7 @@ You may go anywhere at once. What holds you back is one of four things:
 | Gate | Example | How many reviews complain |
 |---|---|---|
 | You don't know a rule | Quantum Moon, jellyfish, core of the Ash Twin | about 113 of 1,000 negatives find puzzles too hard or obscure |
-| It is the wrong minute | Sand caves, sun tower, falling tower | part of about 490 on loop and time |
+| It is the wrong minute | Sand caves, sun tower, falling tower, door to the Ash Twin Project (clock in file 01, section 1) | part of about 490 on loop and time |
 | Your hands fail | Southern Observatory path, Sun Station jump, forge | about 267 on controls |
 | You are afraid | Dark Bramble, sea, add-on | about 12 plainly say so; more in the positives |
 
@@ -55,14 +55,14 @@ A Japanese player describes the curve well: because the order is free, only the 
 - No difficulty levels. Relief in the options: time stops while reading; larger field of view; weaker frights in the add-on; large text (files 07 and 09).
 - Death has no price except the way back. For patient players that means no penalty at all (P807, P665); others speak of an "unreasonable cost of mistakes" (N9) or were worn down by it although they loved the end (P989).
 - The rules hold for everybody: fish, sand and gravity never cheat (P156, P950). Critics find single doors unfair because the solution looks like a mistake: wait under a roof until the sand pillar passes (N962, N965, P654).
-- Brave ways are allowed and sometimes rewarded with an achievement: land on the Sun Station by hand, break through the current with speed (P42, P950).
+- Brave ways are allowed and sometimes rewarded with an achievement: land on the Sun Station by hand, break through the current with speed (P42, P950). For the first one a Nomai text calls the idea a joke beforehand (P309; file 02, section 3).
 - **Unequal inputs:** pad users can thrust gently, keyboard users can't. In Dark Bramble this makes the same task harder (N82, N145, N153, P705).
 
 ## 6. What it costs
 
 | Item | Price | Source |
 |---|---|---|
-| Game | 24.99 dollars, often half price | Steam facts |
+| Game | 24.99 dollars; 12.49 on sale on 2026-12-25 | Steam facts |
 | Game in euros | about 22 to 23 | N500, N628 |
 | Brazil | 47.49 real, later 67.99; on sale 28.49 | P161, P176 |
 | Game and add-on in Ukraine | about 400 hryvnia | N286 |

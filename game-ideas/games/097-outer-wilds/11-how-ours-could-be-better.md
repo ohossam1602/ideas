@@ -6,6 +6,7 @@ All of this is our own proposal, built on what players praise and complain about
 
 - **Understanding as the only key** (08-1). The door stands open; the player learns to see it.
 - **One small world, few places, one big law each** (08-8). Better six handmade places than sixty similar ones.
+- **A daring idea that the world laughs at and the rules allow,** with a reward only after the deed (08-8).
 - **A world that goes on by itself** (08-8). The clock is told by light, sound and nature, not by a number.
 - **A notebook that writes itself and shows questions, not orders** (08-7).
 - **Warm islands in a cold world:** a fire, a friend, a tune (08-5, 08-6).
@@ -99,7 +100,7 @@ One tune, split among people and places. If the player brings two of them near e
 
 ## On PC
 
-- Mouse and keyboard equal to the pad, all keys free to change, both usable at once.
+- Mouse and keyboard equal to the pad, all keys free to change without any change breaking another key (09-7), both usable at once.
 - Any frame rate from the start; physics independent of the picture (09-7).
 - Second screen or window for the notebook.
 - A calm "watcher's view" for people who play for friends or an audience: clean picture, no spoilers in menus, chapter marks (08-4).
