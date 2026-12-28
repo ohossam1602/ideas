@@ -197,3 +197,124 @@ READ negatives all: 1000 of 1000.
 - P175.. P171: platforms PS4, Switch, Xbox One, Steam, Epic (P171). P174 list of fears; mods help.
 - P195: advises DLC after base game. P148: DLC reduce fear option.
 - P190: horror tag needed.
+
+### r-P05 end, r-P06 (P232-P329) facts  [second worker, 2026-12-28]
+- P243 (German, 7.5/10): Ember Twin and Brittle Hollow tough and tiring on repeat visits, Dark Bramble and Giant's Deep great but little used; jetpack control on small planets "Mario-Galaxy-like", good; solar system really small.
+- P256 (Turkish): base 22 h + DLC 12 h; start: Slate (ship engineer) at the campfire, sends you for launch codes and to say goodbye; observatory = museum; Hal (inventor of the translator) and the newly found Nomai statue; leaving, the statue turns its eyes on you, short blackout; next wake-up with Slate as if nothing happened.
+- P264: "pinnacle of metroidbrainias"; P302, P266: knowledge as progression. P287: no voice acting, no quest markers, no combat, no upgrades; finished in 20 minutes if you know how.
+- P268: Nomai plan would have blown the sun up early; statue plan keeps memory without real time travel; if it had worked, no one would be hurt. Hearthians = evolved small water creatures the Nomai saw. Eye: museum shows a summary of your own journey; 5/6 dead Solanum = five skeletons pointing to the sky, stacking into a ship. Slingshot around gravity to the Tower of Quantum Knowledge; fly to Sun Station in the suit; falling to White Hole Station again and again at the Southern Observatory. Fun: fly far out and listen to all travellers with the signalscope until the end.
+- P271: first ending seen: credits rolling 5 minutes after the start; 20 of 24 h fighting fear; list of deaths: autopilot, black hole, sun, fish; waiting 15 min; two Chinese mistranslations.
+- P278: autopilot stays on after repairing the ship outside -> ship leaves alone; third-person mod (Outer Wilds Mod Manager) cured nausea; played with kids aged 8 and 10; wishes fast-forward of time.
+- P289 (Japanese): model rocket and zero-g satellite repair are harder than the game itself and not needed; newcomers should skip them (but there is an achievement for the model rocket on Attlerock, see achievements.md).
+- P292, P32: game feels locked at 60 physics steps; secretsettings.txt with PhysicsRate=144 in AppData\LocalLow\Mobius Digital\Outer Wilds.
+- P299: Hourglass Twins: Ember Twin caves close as sand comes, Ash Twin shows more; Giant's Deep clouds, currents, islands flung out; Black Hole Forge sequence annoying; only 2-3 puzzles annoyed.
+- P309: deepest quicksand room of Ember Twin: Nomai text about one who wants to fly to the Sun Station by orbit, others laugh; player did it by hand in one afternoon, others with only the suit from Timber Hearth.
+- P304: DLC 15+ h; P308: finish DLC right before the main ending; P253: DLC after base game.
+- P313: first release 28 May 2019 (other: 29 May, P1); grass textures blurry; ship too quick when taking off, odd collisions with moving things; Ryzen 3 3200G integrated: 20-35 fps because the whole system runs at once; tutorials without text on screen, optional.
+- P321: Nomai doors opened by looking - same idea as the quantum rule; Attlerock circles Timber Hearth.
+- P236: Korean translation bad, fan patch. P242, P278, P327: motion sickness even among positives.
+
+### r-P07, r-P08 (P330-P498) facts
+- P353 (Chinese, best beginner's guide): FOV slider 65-70 cured nausea (below 65 the ship's panel is cut off); PEGI 7; 11-year-old finished it. Signalscope: key Y; message "unknown signal nearby"; go within 10 m to identify it, a new one also gives its frequency; keys 1 and 4 change frequency / scout's photo mode. Signal ring white = under 1,000 m away, red = more. Lock on with left mouse button, hold Space = match velocity (without lock: matches the planet you are on); lock shows two numbers: distance and relative speed (minus = moving away). Scout: sticks, shows its position, tests dangers, lights; photo also in the hand without launching; R in flight = picture backwards. HUD: top left fuel/oxygen/health, bottom left gravity and small globe (red = north pole, blue = south pole, ring = equator). Landing camera looks down; left globe, right altimeter. Pad better for flying, keyboard/mouse better on foot. Logos at the start skipped with E. Talk to travellers again and again, Gabbro above all, also Chert. Roll R, look around in the cockpit with Alt. Marshmallow above the fire; golden = one bite full health. Nomai text spirals: read along the line, branches in order. Autopilot is safe only if nothing stands between. "Rumor mode" of the log shows the net of clues. No invisible walls.
+- P330: landed on the Sun Station by hand after 3-4 h; pad advised; DLC: stealth, darkness, ship only needed to get there; notes help less there.
+- P338: falling out of the system: with the signalscope hears all travellers at once from outside; oxygen runs out.
+- P339: White Hole Station = way out; autosave only begins once the loop has started; first thing seen on waking is Giant's Deep and that is the first lead in the log.
+- P360: story of three peoples: owl-elk people caught the Eye's signal first, gave up their home moon/world to build The Stranger; saw what the Eye does, feared it, hid the signal; one (the Prisoner) let it out; Nomai heard it. Core taken: music becomes Final Voyage; no more loops. Prisoner joins the last song after DLC.
+- P362: planets: walk round the equator in about one minute; Interloper can be entered only near the sun when its ice melts.
+- P385: waking: a far explosion in the sky; P476: something shot from Giant's Deep's orbit.
+- P387: no jump scares in the base game (says player); composer Andrew Prahlow.
+- P397: quote Alex Beachum "a story that only a video game could tell" (translated).
+- P413: pirated it, then bought it. P425: soundtrack vinyl reprint sold out in 5 minutes.
+- P438 (French): did not know the option "time stops while reading"; it does not work once a "certain" music plays (End Times). Gave up at 15 h, still thumbs up.
+- P442: VR mod: motion controls, stick movement, 90 fps on RTX 4080, worked on 2080 Ti.
+- P443: faces of characters don't move, looks like PS2 Jak & Daxter; empathy more with the Nomai's texts than with travellers; ending open.
+- P446: base + DLC 37-40 h (49 h if you lose your way); P481: 15 h + 15 h; P417: about 20 h; P449: DLC tells with slides only.
+- P465: End Times music at the end; Shift up, Space..., belt/seat in ship; ship fuel unlimited; suit stand and refill in ship; log computer.
+- P467: instruments: banjo, whistling, harmonica, flute, drums, piano, "theremin" (player's word for the DLC instrument).
+- P473: concept ready in 2012; a Nomai's duty: pilgrimage to the Quantum Moon.
+- P476: villagers brew and fish; Quantum rock ride in the Lakebed Cave: take scout back, put out the torch, stand on the quantum stone, switch off the flashlight -> it carries you into a closed room. Nomai on Timber Hearth stopped mining much when they saw life there. Jump into the Ash Twin Project's black hole -> next loop you meet yourself. Eye: Riebeck's banjo behind walls, Feldspar's harmonica in an anglerfish's mouth, Chert's drums among stars, Gabbro's flute in a tree, Solanum's mask in the ship the Nomai lift up.
+- P453: looking up one guide killed a whole chain (Giant's Deep core).
+- P268, P360, P402 etc: 280,000 years, 22 minutes.
+- P243, P438, P480 lukewarm positives.
+
+### r-P09, r-P10 (P499-P613) facts
+- **P539 = complete Chinese walkthrough by place (read in full, tmp/full.py P539).** Use it as the spine for 02. Order advised: Giant's Deep -> Ember Twin/Ash Twin or Brittle Hollow -> Dark Bramble; Timber Hearth and Attlerock any time.
+  Timber Hearth: Dark Bramble seed (smoking pit; shoot scout into it); Quantum Grove (wood, quantum shard; scan with signalscope; also ghost matter "quantum ghost"= ghost matter near); Nomai mine (glowing pattern on surface, waterfall then up the mountain, or drop in from the highest opening; dark, scout as lamp; leave by geyser).
+  Attlerock: Esker's camp (trees, fire; sends you to the lookouts); 3 lunar lookouts (signalscope: music); Eye signal locator = round ruin at the blue south pole.
+  Giant's Deep: 4 islands: Gabbro's Island, Statue Island (warp pad from Ash Twin; workshop entered under water), Construction Yard (rings), Bramble Island (black vines, frozen jellyfish, Feldspar's notes); Tower of Quantum Trials inside a huge tornado: enter from space at the top, teaches quantum imaging; the deep: current stops you; one tornado turning the other way (counter-clockwise) pushes you down; core inside electric field; go up into a jellyfish from below between its tentacles.
+  Orbital Probe Cannon: Control Module, Launch Module (damaged, open to space), Probe Tracking Module fell into the core -> Eye coordinates.
+  Ember Twin: Chert's Camp (north pole, blue on map [says]), Escape Pod 2 (blue light, distress signal), Gravity Cannon (recalls a Nomai shuttle), Quantum Moon Locator (south pole, big disc), Quantum Caves (yellow pillar gate near Chert), Lakebed Cave (go at the start; bottom of canyon, maze, run up the sand flow, stones, waterfall; quantum cacti vanish with light off/on; stand on quantum rock and switch light off/on = entanglement), Sunless City (from pod 2 follow marks; shortcut = cave in the cliff near the gravity cannon, keep right, left has ghost matter), Anglerfish Fossil (from Anglerfish Overlook in the middle of the city, look up), High Energy Lab (surface door broken; from the bottom of the city follow the cable; wait until the sand just covers the cacti; skip second gravity lift: ghost matter).
+  Easter-egg ending: in the High Energy Lab shoot scout into the black hole; it comes out of the white hole before it goes in; take the core out before it enters = two scouts = "you broke the fabric of space-time".
+  Ash Twin: 5 warp towers' targets: Sun, Hourglass Twins, Timber Hearth, Brittle Hollow, Giant's Deep; tower's shape matches the target; works only when target stands right above the tower. Sun tower: door broken, side entrance full of cacti; fly there at once, stand by when sand column passes and a gap opens, walk on the sand. After ~5 minutes Sun Station eaten by the sun; open escape door, jump to the second part, rotating obstacle between. Timber Hearth tower has trees (oxygen). Brittle Hollow tower -> Black Hole Forge (first raise the forge from the Hanging City). Hourglass Twins: two towers; the lower one with the broken roof leads to the Ash Twin Project: wait in safety for the sand column, go in 1-2 seconds after it passes.
+  Brittle Hollow: White Hole Station (go to the lower floor, start the rotation, stand on warp pad, wait until planet stands overhead); Northern Glacier (warp arrival, two icebergs); Escape Pod 1; Old Settlement (down from the pod); Tower of Quantum Knowledge (gravity floor fallen; wait until it falls through the black hole, enter in zero-g at the white hole); Gravity Cannon; Southern Observatory (dome, surface door broken; gravity path from cannon or the tower, path crumbles); Crossroads; Riebeck's Camp (lowest level of the Crossroads); Hanging City; Black Hole Forge (top of the Hanging City).
+  Hollow's Lantern: Volcanic Testing Site in the largest crater: Nomai tested the ore's strength there for the ATP.
+  Dark Bramble: anglerfish (most white lights), blind; drift; or go by suit when short; Feldspar's Camp after two white nodes; Frozen Jellyfish near (blue light, wrecked ship, through the vine to the outside, up); Escape Pod 3 (after two nodes); Nomai Grave (follow the lamps; small seed, dead Nomai); Vessel (send scout into that small seed to mark it; red seed; don't move at all inside; from the eggs on you may thrust).
+  Interloper: Frozen Nomai shuttle on back; Ruptured Core: ice melts when near the sun, enter by the crack on the sun side; many ghost matter holes, scout ahead.
+  Quantum Moon: no name shown when locked; vanishes in the fog; photo with scout; land at south pole; land slower than 50 m/s; shrine: shut door, light off/on, wall shows position; sixth location: reach north pole: from Giant's Deep walk to the north, then change to Brittle Hollow, go to pole, shrine, repeat until sixth. Solanum at the south pole; talk by combining stones two by two.
+  End: coordinates (once is enough, stays in log) -> ATP core out -> Vessel in Dark Bramble, put core in, enter coordinates -> Eye.
+- P504: scout uses: research terrain, light, pictures, find ghost matter, mark places, measure distance; log has two views: by place and by rumour chain; one key switches; music quiet in normal play, swells at key moments; characters' names.
+- P505: start picture tells pad advised; text of that picture missing in Japanese version; meditation learned from Gabbro -> entry in the pause menu, next loop at once with all knowledge.
+- P502: 2023-09 patch 14: gamma screen blocked at first start for some (press E with pointer on button).
+- P507: DLC very dark; brightness mod.
+- P511: no more than 20 pages of text; several endings; character sketches Riebeck clumsy archaeologist, Chert astronomer, Gabbro calm.
+- P517: finished in 77 loops = 28 h; what surprised: supernova, tower, white hole station, quantum shards, High Energy Lab, Quantum Moon.
+- P521..; P522: 1440p Ultra 75 fps with RTX 3080; Steam Deck and pad tested, fine; wishes voices.
+- P527: got stuck: right idea, not the exact thing the game wanted.
+- P529: Hearthians have no sexes; four eyes, blue skin, three fingers.
+- P531 (Chinese, development): began in a world-building class at USC; jetpack design asked NASA; 8 years; IGF Excellence in Design 2015; investors, publisher, crowdfunding; Kelsey Beachum's fear while writing the end; Gabbro's flute sound = flute processed with a trumpet mute; DLC: seeming "Rendezvous with Rama" (ring world); option "reduced frights" doesn't change story; DLC puzzles ask to reason backwards.
+- P532 (Japanese): whole journey between farthest planets by autopilot about 1 min; thrust has steps 0-6, mouse/keyboard only 0 or 1; nothing unreachable except the sun; base + DLC under 35 h; controls shown top right during play.
+- P537: afraid of space, gave up twice, finished at the third try. P561: two reasons not to buy: motion sickness, no liking to read.
+- P574: all achievements 65.7 h. P575: flying away: signals of travellers go silent one by one as the supernova reaches them: drums, whistle, banjo/flute, harmonica last.
+- P585.., P589: original Steam Deck fine. P595: wishes a hand-held log; dizzy though not in Apex. P603: mod "The Outsider" adds mysteries, changes the end.
+- P582: lukewarm: hyped, "Extremely overhyped"; lists for whom.
+- P531 rest (GDC talk by Kelsey Beachum, retold): clues have three layers: surface (easy, points to middle), middle (enough of them make a net), hidden (the eureka); every player may start a chain in the middle. In the DLC: base player = pupil following steps, DLC player = scholar reasoning backwards from results. Everything seen in the sky happens in real time, no cutscene. Small infrastructure (cables, pipes, signal towers) placed even where nobody goes. Gabbro and island are thrown into space by a cyclone while you talk; flute goes on in the silence.
+- P532 rest: suicide button = meditation from Gabbro; before that quit to title or fly into something; option stops time while reading; controls hints top right.
+
+### r-P11 (P614-P695) facts
+- P624: list of 19 deaths/mishaps: fall, drown in a 2 m pool, geyser, tree, ship crash, "radioactive pebbles" (ghost matter), black hole, white hole 40 km from the ship, no air, island lifted by tornado, sun, comet left behind, jellyfish, cactus, buried in sand, no suit, blind fish. About 30 h.
+- P625: Switch version: some stutter and blurred edges (press-like text, sponsored group).
+- P627: tips: log first, lock target + match velocity, talk to everyone; story mods by players exist.
+- P637, P661, N883: locked 60 fps. P693: fan patch.
+- P651: nothing missable, two achievements among the hardest; P684: all achievements 36.1 h, can be done after the story.
+- P654: knew the solution to the Ash Twin core but came 1-2 s too early, took it for wrong; coordinates only as a picture in the log, no hint in the Vessel; wants already translated text not lit up again.
+- P665: translated text lit again = part of the loop, not liked; awkward jump.
+- P667: fell a dozen times into the black hole without ever entering the White Hole Station; long stuck at Observatory, both towers, workshop, forge; Escape Pod 3 = floating bodies, sad; new game is said to be in the making (also news 2025-05).
+- P673: Archaeologist Edition bundle = base + DLC with discount. P674: thought finished after an early ending.
+- P685: did not know the refill in the ship for 10 h. P649 (Japanese, critical positive): passing a place possible once per loop for some ten seconds; instant deaths; hard jumps with drift.
+- P692: designer Loan Verneau, Noclip documentary 2020.
+- P652, P674: reddit community gives spoiler-free hints.
+
+### r-P12, r-P13 (P696-P858) facts
+- P705 (guide): meditation: first talk to Gabbro (Giant's Deep) in one loop, come back on or after the 3rd loop and ask how Gabbro stays calm facing repeated death -> "meditate until next loop" in pause menu. Pad advised; one section in Dark Bramble needs it. Globe on the left of the HUD in landing mode and in the suit. 10 tips; unknown frequency: go near with signalscope out.
+- P702, P343: co-op mod stable. P828, P442: NomaiVR.
+- P720 (story incl. DLC): Prisoner secretly woke, switched off the signal blocker for a moment; body drowned / sunk, mind locked in the simulation; player shares memories with the staff (vision torch); the Prisoner cries out. Note at core: "Warning: removing the core will switch off the Ash Twin Project". The Eye, owl-elk, Nomai, Hearthians = 1?,2,3,4 eyes (player's reading).
+- P738: warp towers: stand at the spot, wait for planet overhead; log records; looking glass "observatory"; 1/9318054; meet yourself, destroy space-time endings; "Pye" the Nomai in the comet's core: "The more we know about this alien matter, the better our chances of survival" (translated).
+- P741: changed to Steam Deck because keyboard flight failed.
+- P744: two achievements only after 6 h: 10 burnt marshmallows, dead within 60 s.
+- P753: bought because of the music. P745: ugly graphics first.
+- P773 (Japanese): secretsettings.txt now exists, line 7 "//PhysicsRate=120": take the // away; use 60, 120, 180, 240; helps against nausea. P840 same: create file; multiples of 60.
+- P758: achievement for reaching the end under 20 minutes. P831: achievements only for things outside of the normal path; no pop-ups for normal progress (except Archaeologist) = immersion.
+- P820: press estimates over 2 million sold (secondhand; developer never published) - 2025-10.
+- P842: rumble of pad part of immersion. P807: tutorial harder than game; Nomai write with a staff touching stone; talk is addressed to companions; no death penalty.
+- P849: north = red, south = blue: lost much time on the moon by this.
+- **P852 = whole story incl. ending and DLC (read in full).** Extra facts: 5 planets; 10 km from Timber Hearth to Brittle Hollow; Nomai wrote on walls, ring computers, scrolls, tablets, "recorders"; Attlerock locator aligned with Sun, Giant's Deep, Brittle Hollow; turned at random for the Eye; bigger one in the Southern Observatory; White Hole Station for people fallen into the black hole; arrival 0.000001 s before departure; High Energy Lab: more energy = more gap; ATP; statues pair with a conscious being at start; masks store memory; Hearthians' fish lived in water, ghost matter not soluble; 281,042 years; probe no. 9,318,054; the core of the Vessel broken; after taking the core music End Times [P42, P88, P360 say Final Voyage]; entering Eye: warp pad out of the Vessel, too heavy to fly back; quantum surface; jump into vortex; museum with changed texts; upstairs solar system model -> camera pulls out to the whole universe; forest, lights = galaxies going out; campfire; Esker in rocking chair: "do you hear music?"; Riebeck's banjo in a ruin; Chert's drum near a red giant; Gabbro's flute in a hammock in a tree; Feldspar's harmonica after an anglerfish scare; 4 Nomai skeletons, stump, look up and down -> pile -> ship -> Solanum's mask. With DLC done: signal at a tree = owl-elk grave, mechanism behind you, dug-out way, portraits of the three peoples, blow out the 4th candle, Prisoner behind you turns into the instrument; persuade the Prisoner by the fire. All play; fire goes out; smoke ball; jump in; blast; visor cracks; 14.3 billion years later.
+- P855 "Kerbal + Sexy Brutale + Psychonauts" comparisons. P849..: P856 first 5 h hard.
+- P790, P718: runs on weak PCs.
+- P691.. "watch others play" = big theme.
+
+### r-P14, r-P15 (P859-P997) facts
+- P868 (Chinese; 28 h, all base achievements): you can fall to your death at the village bridge before the loop has begun: then the run ends (no loop yet); loop starts after the statue. Giant's Deep has about double gravity, ship cannot be repaired there easily; ship parked on Brittle Hollow falls/hangs. Achievement for flying to the Sun Station by hand. Chert despairs. "photo = looking" stuck 10 minutes at the door.
+- P860: one can jump from one planet to the other of the twins on foot.
+- P891: top achievement only 35 % (Steam list 34.7 %).
+- P893, P353: nausea help: blur off, effects low, FOV 60, v-sync.
+- P909: Poke and Pye died in the Interloper; Poke re-made the warp core; order of discovery changes feeling.
+- P923: PC switches off at every supernova (one player).
+- P948 (Japanese, critical positive): timed climbing with long way back; too hard quizzes; characters' talk feels like hints by the makers.
+- P947: no flags between loops: nothing opens because of an earlier talk (exception: meditation dialogue; launch codes known).
+- P950 (long design analysis; read in full below).
+- P970: DLC "Endless Canyon": go down with the lift, put lights out, enter from the lift = skip.
+- P978: stuck for months without a spoiler-free answer.
+- P985: 3 hours only in the village first.
+- P997: Slate stops you at the lift in the first loop; statue binds to the nearest being; Nomai clan's name [Chinese "Aisike'er"= Escall family]; quote in English "Does the Eye desire something from us? Could it need us in some way?" / "Maybe it doesn't have to be us."; ship mostly wood; Travelers melody became a meme in China.
+- P942 "One called it. Two hid it. Three found it. Four met it" (eyes count).
+READ positives all: 997 of 997 with usable text (3 without).
