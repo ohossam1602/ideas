@@ -40,7 +40,7 @@ Nothing on the figure grows: no level, no tool, no coin, no item in the hand (P5
 | 2 hours | about 70 panels | P10 |
 | 12 hours | 238 | P32 |
 | 12 to 16 hours | Fast players or players with a guide see the first ending | P451, P641, N349 |
-| 20 to 30 hours | Most first endings told | P519, P550, P798 |
+| 20 to 30 hours | Most first endings told | P519, P559, P798 |
 | about 20 to 40 hours | Both achievements | P735, P409, P376 |
 | 32 to 58 hours | Every panel and landscape line | P907, P735 |
 
@@ -58,7 +58,7 @@ Middle play time at the moment of writing: 9.9 hours for the 1,000 saved negativ
 ## 5. Saving
 
 - It saves by itself; you may choose an older save, there is no save button (P546, N921). One player found that opening "Load a Game" in the menu also saves the place where you stand (P857).
-- Saved when you quit; one player lost a session by entering the last house before a save was made (N921). Others found a save from just before the last lift (P95, P272, N579).
+- Saved when you quit; one player lost a session by entering the last house before a save was made (N921). Others found a save from just before the last lift (P95, P272, N579, N587, P198). For some it lay further back (P294, N614). N490 found the last save deleted and had to do several hard tasks again; for N970 all was gone.
 - After the first ending a new, empty game is the current one (N579, P824).
 
 ## 6. Money
@@ -69,11 +69,12 @@ Middle play time at the moment of writing: 9.9 hours for the 1,000 saved negativ
 | 2017-04 | Mac release, half price for a week; in the same month in the Humble Monthly bundle | Steam news, N122, N127 |
 | 2017-09-20 | Phone and tablet of Apple: 9.99 USD | headline at toucharcade.com, page not opened; N712, P255 |
 | 2019-04 | Free in the Epic shop until April 18 | headline at shacknews.com, page not opened; N303, P546 |
+| not told | Free for Xbox owners with Live Gold; free for PlayStation owners in the "Play at Home" campaign; in the Humble Freedom Bundle | P816; N559; N1 |
 | 2024-07-06 | 75 % off, bundle with Braid | Steam news |
 | 2026-12-25 | 9.99 USD (winter sale), full price still 39.99 USD | Steam |
 
 - One payment. No adverts, no shop inside, no paid additions (Steam lists none).
-- **What people say of the price:** of 100 negative reviews picked by chance, 10 complain of it. One points out that it costs 10 dollars on a phone (N712).
+- **What people say of the price:** of 100 negative reviews picked by chance, 15 complain of it. One points out that it costs 10 dollars on a phone (N712).
 - Income: over 5 million dollars in the first week, more than 100,000 copies, by the headlines of pcgamer.com and godisageek.com (2016); the pages were not opened. Cost: about 6 million dollars, says one player (P255).
 - Later sales figures were not found. A rough idea: 21,968 Steam reviews (18,522 good, 3,446 bad; Steam, 2026-12-25).
 
@@ -82,11 +83,11 @@ Middle play time at the moment of writing: 9.9 hours for the 1,000 saved negativ
 | Time | Share of good reviews (Steam history) |
 |---|---|
 | Release, January and February 2016 | 85 to 86 % |
-| November sales 2016 to 2018 | 97 to 98 % |
+| November sales 2016 to 2018 | 95 to 98 % |
 | Most months | 80 to 89 % |
-| Low months | 63 % (April 2019), 73 % (May 2023, October 2025), 76 % (December 2026, so far) |
+| Low months | 63 % (April 2019), 71 % (August 2019), 72 % (January 2019), 73 % (May 2023, October 2025), 74 % (July 2025), 75 % (January and July 2018, May and October 2019), 76 % (December 2026, so far) |
 
-What caused the low months is not told anywhere in the saved material; April 2019 falls together with the free copies at Epic (guess: no proof of a link).
+2019 was the weak year: five of the ten months with 75 % or less lie in it. They hold few reviews, though, 28 to 99 each, so a few angry ones count for much. What caused the low months is not told anywhere in the saved material. April 2019 falls together with the free copies at Epic (guess: no proof of a link; January was low before them).
 
 ## 8. What is worth keeping
 

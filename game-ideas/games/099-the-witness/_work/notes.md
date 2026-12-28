@@ -57,9 +57,45 @@ Facts: P661 west autumn, east summer, north winter?; P680 11 lasers, 135 environ
 - Accessibility: N844 N441 N591 N902?; P902 no options; N476 no volume sliders; N546? P546 no run toggle, saves when it likes and on exit, several slots.
 - Fan things: The Looker, a harder mod for the challenge (P871), Noclip documentary (N691 P707?).
 - Next: searches per theme, counts, then keep.txt and the files.
-## Counts from two chance samples (tmp/sample.py, seed 99; 100 negative + 100 positive read for this; own judgement)
-**Negative, of 100:** repeats one kind of puzzle / far too many 37 (N6 N44 N53 N83 N84 N89 N140 N147 N156 N176 N203 N205 N218 N222 N258 N276 N318 N324 N347 N372 N383 N473 N486 N516 N542 N544 N572 N581 N603 N614 N699 N701 N747 N808 N812 N922 N961); no story / no pay-off / no reason to go on 31 (N6 N24 N38 N44 N53 N83 N84 N85 N89 N137 N156 N184 N258 N318 N338 N383 N390 N398 N432 N453 N486 N548 N572 N581 N614 N718 N740 N883 N924 N939 N961); rules not explained, guessing 30 (N8 N53 N89 N92 N113 N133 N137 N181 N182 N205 N222 N236 N255 N383 N414 N436 N473 N502 N532 N552 N581 N621 N639 N699 N701 N734 N747 N811 N840 N843); pretentious 23 (N24 N53 N90 N137 N181 N222 N318 N390 N393 N398 N413 N430 N432 N481 N614 N694 N740 N840 N871 N924 N962 N974 N986); ending 19 (N24 N38 N84 N85 N218 N258 N390 N391 N393 N398 N432 N453 N473 N581 N614 N628 N740 N812 N924); slow / wastes time 16 (N85 N147 N176 N222 N414 N516 N633 N648 N694 N733 N740 N747 N812 N843 N974 N998); sickness or headache 11 (N133 N165 N391 N474 N502 N766 N779 N944 N974 N996 N998); price 10 (N165 N218 N258 N413 N430 N481 N486 N532 N610 N628); sound or colour 8 (N113 N222 N393 N398 N473 N648 N734 N974); broken, spinning, flashing panels 7 (N165 N318 N391 N766 N974 N996 N998); "a phone game" 7 (N6 N176 N209 N347 N486 N542 N694); timed challenge 4 (N182 N603 N734 N922); failure sends back 2 (N502 N812); the maker as a person 3 (N677 N840 N962); no music 1 (N137).
-**Positive, of 100:** beauty of the island 40; learning rules without words, aha 35 (P39 P49 P95 P99 P121 P128 P148 P191 P213 P232 P264 P295 P345 P387 P396 P409 P419 P425 P514 P536 P548 P559 P656 P736 P738 P757 P766 P818 P853 P867 P878 P902 P922 P984 P264); the island itself is the puzzle, secrets 24; so much out of one line 19; freedom, go elsewhere when stuck 17; thoughts and art, more than a game 17; pride after a hard one 13; stays in the head, seen in real life 11; calm and silence 10; played with others 3 (P232 P295 P371).
+## Counts from the two chance samples (tmp/sort2.py, seed 99; 100 negative + 100 positive), sorted again on the WHOLE text, 2026-12-28
+The first sort (tmp/sample.py) had cut each review at 1,300 characters (500 for Chinese, Japanese, Korean); 62 of the 200 were seen only in part. These lists replace it. One reader's judgement; several points per review. Point numbers are the new ones in 08 and 09.
+
+**Negative, of 100:**
+- repeats one kind of puzzle / far too many (09-1): **39** (N6 N44 N53 N83 N84 N89 N90 N140 N147 N156 N176 N182 N203 N205 N218 N258 N276 N318 N324 N347 N372 N383 N413 N453 N473 N486 N516 N542 N544 N572 N581 N603 N614 N699 N701 N747 N808 N922 N961)
+- no story / no pay-off / no reason to go on (09-2): **38** (N6 N24 N38 N44 N53 N83 N84 N85 N89 N137 N156 N181 N182 N184 N236 N258 N318 N338 N383 N390 N393 N398 N432 N453 N486 N548 N572 N581 N614 N628 N699 N701 N718 N740 N883 N924 N939 N961)
+- rules not explained, guessing, lessons elsewhere (09-3): **31** (N8 N53 N89 N92 N113 N133 N137 N140 N181 N182 N205 N222 N236 N255 N324 N383 N390 N414 N436 N502 N532 N581 N621 N699 N701 N734 N747 N811 N840 N843 N871)
+- pretentious, tiresome texts (09-4): **26** (N24 N44 N53 N90 N137 N181 N222 N236 N318 N390 N393 N398 N413 N430 N432 N481 N502 N614 N694 N740 N840 N871 N924 N962 N974 N986)
+- ending (09-5): **21** (N24 N38 N84 N85 N182 N218 N222 N258 N390 N391 N393 N398 N432 N453 N473 N581 N614 N628 N740 N812 N924)
+- slow machines, long ways, waiting, "wastes my time" (09-6): **18** (N85 N90 N92 N147 N176 N222 N414 N516 N633 N648 N694 N733 N740 N747 N812 N843 N974 N998)
+- price, not worth the money (09-7): **15** (N53 N84 N90 N165 N203 N218 N236 N258 N413 N430 N481 N486 N532 N610 N628)
+- sickness, headache, dizziness (09-8): **13** (N133 N165 N182 N436 N474 N502 N766 N779 N922 N944 N974 N996 N998)
+- sound or colour tasks (09-9): **10** (N113 N222 N391 N393 N398 N473 N648 N734 N740 N974)
+- broken, spinning, flashing panels (09-10): **9** (N84 N90 N165 N318 N390 N391 N766 N974 N996)
+- exact spot, pixel hunting (09-11): **9** (N85 N113 N222 N390 N473 N552 N639 N871 N974)
+- like a phone game (09-13): **8** (N6 N84 N176 N209 N347 N486 N542 N694)
+- no music (09-16): **4** (N44 N137 N701 N766)
+- timed challenge (09-14): **4** (N182 N603 N734 N922)
+- lost, no map, no idea where to go (09-15): **4** (N701 N811 N961 N991)
+- an hour of waiting (09-17): **3** (N648 N740 N871)
+- the maker as a person: **3** (N677 N840 N962)
+- failure sends back (09-18): **2** (N502 N812)
+
+**Positive, of 100:**
+- beauty of the island (08-1): **43** (P39 P49 P99 P121 P122 P148 P150 P155 P232 P236 P295 P319 P327 P345 P363 P380 P387 P416 P419 P425 P454 P512 P514 P536 P559 P575 P623 P671 P695 P739 P766 P790 P845 P853 P875 P896 P901 P902 P911 P932 P945 P947 P964)
+- learning rules without words, aha (08-2, 08-3): **36** (P39 P49 P95 P99 P109 P121 P128 P191 P213 P232 P264 P295 P327 P363 P387 P396 P409 P419 P425 P454 P536 P548 P656 P736 P738 P757 P766 P845 P853 P867 P875 P878 P902 P922 P964 P984)
+- secrets, hidden pictures, lines in the landscape (08-4): **35** (P58 P99 P109 P130 P148 P150 P155 P182 P186 P232 P240 P295 P345 P363 P371 P380 P416 P536 P548 P559 P623 P656 P671 P695 P766 P783 P798 P807 P845 P853 P901 P902 P917 P932 P964)
+- thoughts, texts, a work of art (08-5): **27** (P49 P57 P95 P109 P128 P191 P295 P304 P363 P380 P396 P409 P559 P575 P615 P656 P670 P712 P783 P832 P853 P896 P902 P917 P932 P947 P964)
+- freedom, go elsewhere when stuck (08-7): **20** (P12 P58 P128 P148 P155 P182 P295 P319 P363 P380 P396 P409 P416 P548 P656 P712 P845 P902 P911 P928)
+- so much out of one line (08-6): **20** (P39 P58 P99 P121 P122 P182 P264 P304 P363 P380 P512 P514 P670 P695 P736 P818 P853 P911 P932 P984)
+- pride, "genius" (08-8): **14** (P39 P57 P95 P128 P148 P213 P232 P345 P346 P363 P409 P419 P420 P514)
+- calm, silence, relaxing (08-9): **13** (P295 P363 P371 P387 P416 P575 P845 P901 P911 P932 P945 P947 P964)
+- stays in the head, lines in real life (08-10): **12** (P121 P363 P419 P514 P536 P832 P878 P902 P917 P922 P945 P984)
+- played with others (08-12): **4** (P232 P295 P371 P845)
+- wants to forget it and begin again (08-13): **1** (P232)
+
+Decisions: N391 writes that he has no 3D sickness and "threw up" from such tasks: taken as a figure of speech, not counted as sick. N222 went from "repeats" to "slow" (its "tedium" means running about and waiting). N473, N552 and N639 went from "rules" to "exact spot". Flashing is named in N84 N165 N390 N766 N974 N996. Nobody in the sample complains of a refused right answer.
+Bad reviews of the sample that praise the look (43): N24 N44 N53 N89 N113 N137 N140 N147 N156 N176 N182 N184 N209 N218 N236 N258 N276 N338 N347 N372 N390 N398 N413 N432 N436 N473 N502 N542 N548 N628 N694 N701 N733 N734 N740 N747 N766 N811 N922 N924 N939 N961 N962.
+Good reviews of the sample that tell or warn of sickness (7): P95 P222 P236 P414 P488 P623 P736.
 Key-word counts (all 2,000, tmp/themes.py count): repeat 251 neg; story 296; pretent 132; sick 120 neg / 116 pos; slow 107; ending 253; redo 69; colour 36/37; sound 67/81; flash 54/35; price 132/80; challenge 57/69; Talos 112/51; mobile 34/15; guide 182/185.
 ### Further reviews read whole (tmp/p1-p3) and searches (tmp/f.py)
 - N222, N662: secret ending = credits read aloud in a floating dark place, then live film: man wakes from VR, looks at hands, knocks things over, eats a cookie (N662), lies outside. N662: found it at once, 25 min. P7, P405, P840, P880 too.
@@ -94,5 +130,11 @@ Key-word counts (all 2,000, tmp/themes.py count): repeat 251 neg; story 296; pre
 - Network settings refuse every outside page and picture: no press review, wiki, guide, PCGamingWiki, maker's blog, video or sound. 11 of 12 web searches used; they give titles and addresses only (12, part 4).
 - Therefore missing: critics' views (08, 09), list of the 49 recordings and the 135 landscape lines, official place names, exact time of the challenge (players say 5 to 8 minutes), age mark, later sales, exact team size, official text of the hidden achievement.
 - No pictures of menus, boat map, cinema, marsh platforms or flickering panels among the candidates. Two images rest on open guesses: where 007 and 011 stand on the island is not told anywhere.
-- Reading of reviews: portions neg 01-09 and pos 01-07 were read by the first writer, whose work was stopped early; the second writer tested 20 of those notes (right but for two wordings), read pos 08-11, about 250 rich reviews in full and two chance samples of 100, but did not read the first 16 portions again from end to end. A checker may want to test more of them.
-- "How often" numbers are one reader's sorting of 100 + 100 reviews. The sample itself holds the most helpful reviews of each period, not a plain chance pick of all.
+- Reading of reviews: the portions cut long reviews (1,351 of 2,000). Portions neg 01-09 and pos 01-07 were read by the first writer, who was stopped early; the second writer read pos 08-11 and tested 20 of the older notes. After the first repair 1,069 reviews are read whole (649 never cut, 420 long ones, among them both samples of 100 and every review the manual cites). 931 long ones are read only in their beginning (list: `_work/tmp/rest.txt`); their ends were searched for words only.
+- "How often" numbers are one reader's sorting of 100 + 100 reviews, since 2026-12-28 on the whole text. The sample itself holds the most helpful reviews of each period, not a plain chance pick of all.
+- The bamboo jungle's place on the island, the marks of five recordings' places and the titles of 21 recordings are not told in what was read.
+
+## First repair, 2026-12-28 (from checks/099-1.md)
+- 08 and 09 have a new order. Old number -> new number in 08: 5->6, 6->7, 7->5, 9->10, 10->9. In 09: 7->8, 8->7, 11->12, 12->14, 14->18, 15->17, 16->19, 17->15, 18->16, 19->11. All references in 00, 08 and 11 were moved with them. Older notes above still use the old numbers.
+- Wine: the checker saw only the image by Abbad. P964 also tells of a Feynman recording below the marsh: one can see the universe in wine, but it is there to make people glad. So "praises wine" is right and stays, now with its place.
+- No web search used, no page fetched. Small scripts: tmp/s2.py (samples whole), sort2.py (sorting), cov.py (what was read whole), ed1.py to ed6.py (changes), before/ (files as they were).

@@ -1,0 +1,55 @@
+c001 | place | autumn-wood-by-the-water | A gold and red wood on a shore, with a ruined tower showing between the trees. | One strong season colour per area lets a player know the place at a glance.
+c002 | place | marsh-path-and-red-huts | A path runs through pale willows to red huts at the marsh. | Red is kept for man-made things here, so the eye finds the goal in all the soft green.
+c003 | character | stone-man-on-the-snowy-summit | A stone man leans on a black post on the snowy mountain top. | A frozen pose tells a small story without any animation cost.
+c004 | place | blossom-orchard-with-hut | Pink blossom trees stand round a small hut. | Whole tree crowns are treated as simple lumps of colour and still read as blossom.
+c005 | place | palm-beach-with-buoy | A beach with palms and a red and white buoy in the water. | A single striped object gives scale and a target in an empty view.
+c006 | place | island-from-above | The whole island seen from the air, each area in its own colours. | The map is the colour plan: no two neighbours share a palette.
+c007 | effect | light-shapes-on-the-floor | Sunlight falls on a wooden floor through a curved white frame and forms a round shape with a stripe, the player's shadow inside it. | Light and shadow alone can draw a game sign, so scenery and rule become the same thing.
+c008 | place | town-square-with-statue | The town square with a stone figure holding up its hands. | A central figure makes a square easy to remember and to find again.
+c009 | place | panorama-mountain-and-bay | A wide view: mountain, giant stone woman reaching up, autumn wood, tower, mangroves and a red wreck. | The landmarks have different outlines and heights, so the player can find the way without a map.
+c010 | effect | twig-shadow-on-desert-rock | A dry twig and its shadow on orange desert rock. | One crisp shadow on a plain surface pulls the eye like a drawing.
+c011 | character | two-shadows-hand-in-hand | The player's grey shadow seems to hold the hand of a black painted figure with a wooden tub for a head. | The player's own shadow becomes part of the picture; a joke that needs no word.
+c012 | place | beach-with-driftwood | A quiet beach with big clouds and driftwood. | An empty place between busy ones gives the eyes a rest.
+c013 | place | windmill-with-panel-door | The windmill, with a green panel on its door. | A lit panel in a calm wall says "here" without an arrow.
+c014 | effect | bare-tree-with-cloud-crown | A bare tree; from this spot a cloud sits on it like a crown of leaves. | Things far apart can form one picture from the right place, which rewards slow looking.
+c016 | place | autumn-wood-with-yellow-box | An iron gate in the red and gold wood, with a yellow laser box behind it. | The goal is shown early behind a gate, so the player knows what the work is for.
+c017 | place | courtyard-with-orange-cushions | A sunny courtyard with a sofa and orange cushions. | Seats to rest on make a still place feel lived in.
+c018 | effect | winged-shadow-in-window-light | A shadow of a man with wings in the light of an arched window. | A shadow picture can tell more than the thing which makes it.
+c020 | play | row-of-panels-by-the-poplars | A row of nine panels stands before tall trees; only the first is lit. | Dark screens show how long the lesson is, and the lit one shows where to begin.
+c021 | character | summit-statue-with-yellow-pack | A stone figure with a yellow pack on the summit beside a light beam. | One coloured part on a grey figure marks it as important.
+c022 | place | windmill-lasers-and-ruined-village | View over the windmill, light beams and the ground walls of a ruined village. | Beams crossing the sky show progress from everywhere on the island.
+c023 | place | symmetry-island-with-lit-cable | An island and its mirror image in still water, with a lit green cable along the rock. | The place itself shows the rule of its puzzles, mirror pictures, before any panel does.
+c024 | late | hotel-lobby | A hotel lobby with a reception desk and a golden fan of leaves on the wall, very unlike the island. | A sharp change of style tells the player that this is another layer of the world.
+c025 | place | sun-temple-steps | Steps up to a white ruin in yellow sand, with a sun disc and lines on the ground which all lead to the door. | Lines in the floor steer the walk and hint that the sun matters.
+c026 | place | harbour-town-and-mountain-mirrored | The harbour with the town and the mountain, mirrored in calm water. | Still water doubles a picture for little cost and gives calm.
+c027 | light | many-lasers-to-the-summit | Many light beams meet on the mountain top, mirrored in water. | The state of the whole game is readable in one look at the sky.
+c028 | place | lone-tree-on-white-rock | One tree on a pale rock. | A plain ground makes even a small tree a landmark.
+c029 | character | broken-winged-statue | A broken stone figure with wings, the maker of a shadow on the wall. | Picture and cause are kept apart, so the player can discover the link.
+c030 | character | stone-deer-in-the-ferns | A deer of stone sleeps among ferns in green light. | A find off the path with no use but joy makes strolling worthwhile.
+c032 | start | orchard-path-with-branching-panel | A path between pink trees and gold grass; a green panel shows lines that branch like the trees. | Panel and tree share one shape, so the scenery explains the puzzle.
+c033 | place | mangroves-and-red-wreck | Mangroves with bare roots and a rusty red wreck in shallow water. | Rust red against leaf green gives the strongest contrast of the whole coast.
+c034 | place | open-sea-horizon | Open sea under clouds. | The sea is the border of the world, so no wall is needed.
+c037 | light | red-lit-plant-room | A room with plant tables in deep red light. | Coloured light changes every other colour, which here is also the rule of the puzzles.
+c039 | place | town-street-with-flower-wall | A town street with roses, a grey tower with stairs and a wall of red, orange and green flowers. | Blocks of flower colour form a pattern that could be a picture or a hint; keep it clear which one it is.
+c040 | place | bay-with-panels-and-palms | A row of blue panels on a rock by a bay, desert and white ruins behind. | Path, next stop and far goal stand in one frame.
+c041 | place | shore-tree-and-sea | A tree at the shore with the sea behind it. | Few colours, soft leaves and one trunk are enough for a full picture.
+c043 | place | view-from-the-mountain-ledge | From a dark ledge the island lies in the light, with small wooden houses in a tree and a model windmill in front. | A dark frame makes the bright world outside look brighter.
+c044 | late | mountain-workshop-with-drawings | Inside the mountain: a workbench with models, saws and drawings of buildings, then plain grey walls with panels. | Showing how the world was made is a story told with furniture alone.
+c045 | place | rock-stack-in-the-sea | A stack of rock stands in the sea. | A lone outline in the water gives the boat trip something to pass.
+c046 | place | rusty-door-in-the-hill | A grey door with a small panel in a rust red wall under a grassy hill, reached by a red path. | One colour ties path and door together, and the tiny panel makes one curious.
+c047 | place | courtyard-with-purple-flowers | A courtyard under hanging purple flowers. | Flowers from above turn bare walls into a friendly room.
+c048 | place | white-quarry-works | The white stone works of the quarry. | Nearly white places need strong shadow edges to stay readable.
+c049 | character | stone-woman-in-the-lily-pond | A stone woman with a lantern rises from a pond between water lilies; church and beams behind. | One bright small light in a hand becomes the centre of a big picture.
+c050 | character | cave-thinker-with-panel | A stone man sits on a cave floor over a dark panel, pen in hand, paper scraps round him. | The statue does just what the player does at that moment, which makes a person smile.
+c053 | place | blossoms-close-up | Pink blossoms seen from close by. | Flat, painted leaves hold up even near the eye if the colours vary a little.
+c054 | place | hedge-mazes-and-mountain | Two hedge mazes seen from the castle wall, with beams running to the mountain. | From above a maze is readable, on foot it is not: height becomes a tool of the player.
+c055 | effect | hidden-line-solved-with-sparks | A yellow line has been drawn over a waterfall and a row of bushes; golden sparks fly away over the mountain. | The reward shows where to go next: the sparks fly to the place that counts the finds.
+c056 | place | drawing-of-heart-and-branches | Old paper on a table: a heart with vessels that branch like the twigs on the sheet beside it. | One shape in tree, body and puzzle binds the theme together.
+c057 | start | start-tunnel-with-first-panel | The first view of the game: a round grey tunnel and at its end a door with one yellow panel, a single straight line. | All lines lead to the first task, so nobody needs to be told what to do.
+c059 | place | marsh-walkway-and-red-panel | A marsh with lilies, a walkway and a red panel. | A panel colour for each area helps to tell where one is.
+c060 | place | stairs-to-the-gate | Stone steps between yellow trees lead to a gate which stands open. | An open gate in the middle of the picture is an invitation.
+c061 | place | desert-with-lasers | The desert with beams in the sky. | Bright sand and deep blue sky make thin beams easy to see.
+c062 | place | dark-forest-waterfall | A narrow waterfall in a dark green gorge. | A dark place right beside the bright ones feels like a secret.
+c063 | place | harbour-from-the-castle-wall | The harbour seen from the wall. | High places give a view and a plan for the next walk.
+c065 | place | symmetry-island-through-the-window | The mirrored island framed by a dark window, a lit cable at the side. | A window works as a picture frame and tells the player: stop here and look.
+c066 | interface | wrong-answer-on-a-square-panel | A blue panel with black and white squares after a wrong try: the line has gone dark and five squares glow red; the solved panel to the left shows a light blue line. | The mistake is shown by the symbols which broke the rule, not by words; the solved example stays in view beside it.

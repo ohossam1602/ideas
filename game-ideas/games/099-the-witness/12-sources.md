@@ -17,8 +17,8 @@ These pages were fetched by the collector; the writer read the saved copies. Not
 
 - **Total on Steam:** 18,522 good, 3,446 bad, 84 % (2026-12-25).
 - **Saved sample:** 1,000 bad (N1 to N1000) and 1,000 good (P1 to P1000), the most helpful ones of each of ten equal periods between January 2016 and December 2026 (so long, thoughtful reviews are more common here than among all). Bad ones: 741 English, 73 Simplified Chinese, 39 Russian, 33 French, 30 Japanese, 26 German, 21 Korean, rest others. Good ones: 474 English, 225 Simplified Chinese, 97 Russian, 48 Japanese, rest others.
-- **How they were read:** two writers worked one after the other. The first noted N1 to N1000 and P1 to P622 portion by portion; 20 claims from those notes were tested against the full text and were right except for two small wordings. The second read P623 to P1000 the same way, about 250 rich reviews in full, and two chance samples of 100. Long reviews are cut in the portions; so for the first 1,622 not every long text was read to its end, except where it is cited.
-- **"How often" in 08 and 09:** 100 bad and 100 good reviews picked by chance (random seed 99), read and sorted by hand. The review numbers for each complaint and each merit stand in `_work/notes.md`. One reader's judgement: about 10 either way.
+- **How they were read, plainly:** the reading portions show only the first 300 characters of a long review (1,300 of the most helpful ones). 1,351 of the 2,000 are shortened there. Two writers worked one after the other. The first read N1 to N1000 and P1 to P622 in these portions and was stopped early; the second read P623 to P1000 the same way and did not read the first 16 portions again, but tested 20 claims from the notes (right except for two small wordings). Since the repair of 2026-12-28 both chance samples and every review that this manual cites have been read to the last word, by one or the other. So today 1,069 reviews are read whole: 649 that were never shortened and 420 long ones. **Of 931 long reviews only the beginning was read**; their ends (about 814,000 characters) were only searched for words. A place, a fault or a thought that stands only there can be missing.
+- **"How often" in 08 and 09:** 100 bad and 100 good reviews picked by chance (random seed 99), read to the last word and sorted by hand. A first count had rested on shortened texts and came out too low. The review numbers for each complaint and each merit stand in `_work/notes.md`. One reader's judgement: about 10 either way.
 - **Middle play time** (at the time of writing): 9.9 hours bad, 25.2 hours good; longest 806.4 hours. 41 of the bad and 4 of the good ones gave the game back.
 
 ## 3. Word lists used for counts
@@ -47,6 +47,9 @@ Counts of reviews in which one of the words stands, capital letters ignored. **T
 | Phone game | 34 | 15 | `phone game / mobile (game / app) / tablet / iphone / ipad / 手机 / スマホ / мобил / téléphone / Handy(spiel)?\b / 핸드폰 / 모바일` |
 | Guide used | 182 | 185 | `guide / walkthrough / look(ed / ing)? (it )?up / youtube / 攻略 / гайд / прохожден / Lösung im / 공략` |
 | The maker | 61 | 113 | `jonathan / johnathan / \bblow\b / 吹哥 / ブロウ / Блоу / 블로우` |
+
+**Read hits.** The wish to forget the game and begin again (08-13): searched with `forget / erase / wipe / delete with memory / first time again / olvidar / 消除记忆 / 失忆 / 忘记 / 忘掉 / забыть / 記憶を消 / oublier`, then read; 17 good reviews really say it, named in 08-13.
+
 ### Other games named
 
 | Game | Bad | Good | Search words |

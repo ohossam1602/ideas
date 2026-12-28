@@ -60,7 +60,7 @@ The pause menu is black with outlines, one player says (N798).
 
 ## 6. Comfort
 
-Sickness from moving is the most common bodily complaint: 11 of 100 bad reviews picked by chance name sickness or headache; words for it stand in 120 bad and 116 good reviews of the 2,000.
+Sickness from moving is the most common bodily complaint: 13 of 100 bad reviews picked by chance name sickness or headache; words for it stand in 120 bad and 116 good reviews of the 2,000.
 
 | What helped players | Source |
 |---|---|
@@ -71,7 +71,7 @@ Sickness from moving is the most common bodily complaint: 11 of 100 bad reviews 
 | Breaks; look at a far tree | P32 |
 | For some nothing helps | N599, N182, N139 |
 
-P871 did better with a narrower view of 80; so people differ and the slider is what counts.
+P871 did better with a narrower view of 80, and writes that it had stood at its widest at first, against N388 (80) and N182 (84). The start value may have been changed between 2018 and 2025 (guess). People differ, and the slider is what counts.
 
 **Light:** flickering and flashing panels near the end, no warning at the start (N958, N844, N441, P388).
 

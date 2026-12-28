@@ -44,12 +44,12 @@ c050 | character | cave-thinker-with-panel | A stone man sits on a cave floor ov
 c053 | place | blossoms-close-up | Pink blossoms seen from close by. | Flat, painted leaves hold up even near the eye if the colours vary a little.
 c054 | place | hedge-mazes-and-mountain | Two hedge mazes seen from the castle wall, with beams running to the mountain. | From above a maze is readable, on foot it is not: height becomes a tool of the player.
 c055 | effect | hidden-line-solved-with-sparks | A yellow line has been drawn over a waterfall and a row of bushes; golden sparks fly away over the mountain. | The reward shows where to go next: the sparks fly to the place that counts the finds.
-c056 | place | drawing-of-heart-and-branches | Old paper on a table: a heart with vessels that branch like the twigs on the sheet beside it. | One shape in tree, body and puzzle binds the theme together.
+c056 | place | drawing-of-heart-and-branches | Old paper on a table in sun and leaf shadow: a heart with vessels that branch like the twigs on the sheet beside it. | One shape in tree, body and puzzle binds the theme together.
 c057 | start | start-tunnel-with-first-panel | The first view of the game: a round grey tunnel and at its end a door with one yellow panel, a single straight line. | All lines lead to the first task, so nobody needs to be told what to do.
 c059 | place | marsh-walkway-and-red-panel | A marsh with lilies, a walkway and a red panel. | A panel colour for each area helps to tell where one is.
 c060 | place | stairs-to-the-gate | Stone steps between yellow trees lead to a gate which stands open. | An open gate in the middle of the picture is an invitation.
 c061 | place | desert-with-lasers | The desert with beams in the sky. | Bright sand and deep blue sky make thin beams easy to see.
 c062 | place | dark-forest-waterfall | A narrow waterfall in a dark green gorge. | A dark place right beside the bright ones feels like a secret.
-c063 | place | harbour-from-the-castle-wall | The harbour seen from the wall. | High places give a view and a plan for the next walk.
+c063 | place | harbour-from-the-castle-wall | The harbour bay with its quay, seen from the wall of the castle where the game starts. | High places give a view and a plan for the next walk.
 c065 | place | symmetry-island-through-the-window | The mirrored island framed by a dark window, a lit cable at the side. | A window works as a picture frame and tells the player: stop here and look.
 c066 | interface | wrong-answer-on-a-square-panel | A blue panel with black and white squares after a wrong try: the line has gone dark and five squares glow red; the solved panel to the left shows a light blue line. | The mistake is shown by the symbols which broke the rule, not by words; the solved example stays in view beside it.

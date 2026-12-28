@@ -12,7 +12,7 @@ You wake on an island with nobody on it and walk about in first person. Everywhe
 |---|---|---|
 | Walk and look | Eleven areas and the mountain, in any order; no map in the hand | P56, P357 |
 | Stop at a lit panel | One click puts you into drawing mode, you press the start circle and pull the line | P385, P403 |
-| Guess the rule | The first panel of a row has almost no wrong answer; each next one kills a wrong idea | P95, P10 |
+| Guess the rule | The first panel of a row has almost no wrong answer; each next one kills a wrong idea | P95, N498 |
 | Test | A wrong line goes out and the symbols that were broken glow red (picture `055-wrong-answer-on-a-square-panel.jpg`) | N914 |
 | Follow the cable | It leads to the next task (`021-symmetry-island-with-lit-cable.jpg`) | N106, P409 |
 | Leave | When stuck, go elsewhere and come back with a new rule | P550, P797 |
@@ -25,7 +25,7 @@ You wake on an island with nobody on it and walk about in first person. Everywhe
 - **Second depth.** All 11 beams open one more panel on the summit, and after that a cave under the mountain (P824, P376, P409).
 - **Losing.** You cannot die and nothing hunts you (P546: no weapons, no enemies). A wrong line costs time only. In some rows the panel goes dark and you must first redraw the one before it (N498, N502, N511).
 - **The one real loss** is the timed challenge in the cave, see part 8.
-- **Everything goes at the end.** The first ending puts all panels back and closes the program. The save made before it stays (P95, N579, N587). See 05 and 09.
+- **Everything goes at the end.** The first ending puts all panels back and closes the program. An older save usually stays (P95, N579, N587, P198), but it may lie far back (P294, N614), the last one may have been deleted (N490), and one player tells that all was gone (N970). See 05 and 09.
 
 ## 4. All rules of the panels
 
@@ -63,6 +63,23 @@ Some facts that go beyond the table:
 - In places the state of the panel itself is the hint: loose screws show how it hung before (P523).
 - Symbols of every kind can be cancelled by the three-armed sign (P715).
 
+### Single obstacles that players still tell of
+
+"Good" and "bad" are our own judgement: good is what a watchful player can find, bad is what only luck or a guide finds.
+
+| Where | What stops you | What solves it | Judgement | Source |
+|---|---|---|---|---|
+| A house near the start | A panel on the back door without any sign | The plan of the house itself is the answer | Good: you stand in the solution | N26 |
+| First small house outside the castle | A hard panel right on its door | Leave; the lessons stand a little further on | Good, once you know that leaving is allowed | N346, P149 |
+| Tree houses | A door that closes again after a time | Run, or come back when the way is shorter | Fair | P149 |
+| Marsh | A platform carries you to a place without a way out | Solve the panel on the platform in another way | Good | P3 |
+| Marsh, last panel | It looks like a trap that shuts you in | Go in all the same: only there stands a hidden second copy of the panel | Half good: "WOULD have been great", says N591 | N591 |
+| Marsh, a bridge | Solve it before the panel in front of it and you cannot get back; the game saves in that state | One player had to begin again from the start | Bad, a fault | N643 |
+| One panel | Nothing on the front helps | It has a sliding switch on its back; another switch is hidden behind a pillar | Bad: hardly any other panel has one | N591, N980 |
+| Some panels | The view locks straight in front of them, and the hint cannot be seen | Start the line from farther off | Bad: nobody tells you | N591 |
+| Orchard, temple | The hint is missing | A branch is broken off, or a twig lies on the floor | Bad, say all three | N591, N552, N980 |
+| Quarry | Two ways in. The short one is shut by two panels, which stopped P204 for six hours; the second door needs a sign taught elsewhere | Learn elsewhere and come back | Bad: a door that looks like a lesson | P204, N498, P491 |
+
 ## 5. The hidden second game: lines in the landscape
 
 A round shape with a strip leading away from it, seen from the right place, can be drawn on exactly like a panel. It booms, and golden sparks fly to a black six-sided pillar whose sides show the outlines of all finds near it (P824, P907, `046-hidden-line-solved-with-sparks.jpg`).
@@ -77,11 +94,11 @@ A round shape with a strip leading away from it, seen from the right place, can 
 
 | Thing | What it does | Source |
 |---|---|---|
-| Walking and running | Free; no jump; low steps can stop you | P36, N476 |
-| Boat | Sails a fixed way round the island at five speeds; carries the only map, with the symbols of the areas on it | P403, P56, P140, N622 |
+| Walking and running | Free; no jump; low steps can stop you. You cannot fall off a cliff, drown or be hurt (P363). The two farthest points are 3 minutes on foot apart (P546) | P36, N476 |
+| Boat | You stand at a landing stage and call it, and it comes over the sea (P613, P995). It sails a fixed way round the island at five speeds and lands only at stages that you have switched on (N100). There are stages at the edges of the areas (P56), one at the quarry (N350). It carries the only map, with the symbols of the areas on it. N705 never reached the tree houses, for want of the right slide on the boat | P403, P56, P140, N622 |
 | Bridges, lifts, floating platforms | Driven by panels; slow, some half a minute a trip | N622, N591 |
 | Shortcut doors | Opened from inside; the cave joins many areas | N922, P852 |
-| Pond in the middle | A small copy of the island; objects in it show what you have done | P357, P824, P964, P735 |
+| Pond in the middle | A small copy of the island; objects in it show what you have done, also which of the loose triangle panels are still missing (P735) | P357, P824, P964, P735 |
 | Recorders | Play a spoken text when touched | N349, P385 |
 | Cinema under the windmill | Drawing a six-sided code from a sheet starts a film | P824, P204 |
 | Paper and phone | Not in the game: players sketch and take photos to solve panels | P32, N97, N476 |
@@ -90,7 +107,7 @@ There is no list of tasks, no hint, no skip, no compass and no notebook (N925, N
 
 ## 7. The first 15 minutes, step by step
 
-1. **Black, then a round grey tunnel.** No menu, no name. A straight strip in the floor leads to a door with one yellow panel, one straight line on it (P2, `048-start-tunnel-with-first-panel.jpg`).
+1. **Black, then a round grey tunnel.** You cannot turn back, only walk on (P2). A straight strip in the floor leads to a door with one yellow panel, one straight line on it (P2, `048-start-tunnel-with-first-panel.jpg`).
 2. **Two short texts** appear, the only ones in the world: how to walk and how to start a line (P385, P403).
 3. **The door opens into light:** a garden in a walled castle yard with plain mazes, each a little longer; cables run from one to the next (N106, P385).
 4. **The gate** to the island is closed by a field of force; the panels of the yard switch it off (Steam news 2016-08-22 names the "force field"; P385).
@@ -101,7 +118,7 @@ There is no list of tasks, no hint, no skip, no compass and no notebook (N925, N
 
 ## 8. The timed challenge
 
-It waits deep in the cave and brings the hidden achievement (P852). You put on a record; when the music ends, all is lost.
+It waits deep in the cave and brings the hidden achievement (P852). The way in: a red panel with green signs opens the door behind it. There stand the record player, the hint for the second ending and the short cuts to other places (P852). You put on a record; when the music ends, all is lost.
 
 | Part | What it asks | Source |
 |---|---|---|
@@ -111,18 +128,21 @@ It waits deep in the cave and brings the hidden achievement (P852). You put on a
 | Maze | 5 x 5 pillars; an earlier yellow panel with orange dots shows the paths and the places of two triangle panels | N922, P852, P703 |
 | Finale | Two round pillars | P491, N922 |
 
-- All panels are made anew each time (N235, P852).
-- Pause stops the attempt (P852, N922). A mistake sends you back one panel (N922).
+- 14 panels (P764, N832), or about 20 (P703, P354), all made anew each time (N235, P852). The first ten are easy ones as at the start of the game, the last four are the hard part (N832).
+- Pause stops the attempt (P852, N922). A mistake sends you back one panel (N922); N832 says to the very start.
 - Players give the time as 5 (P605, N832), about 6 (P812), 6:40 (P764), 6.5 (N587), 7 (P703) or 8 minutes (N438). The exact figure was **not found**.
 - The second piece is "In the Hall of the Mountain King" (P491, N922).
-- Tries needed: about 10 (P779), 12 (P740), more than ten (P907), one (N591), or given up after an hour and a half (N922).
+- It can be done with time to spare: P852 was finished just as the first of the two pieces ended, with luck.
+- Tries needed: one (N591), about 10 (P779), 12 (P740), more than ten (P907), nearly 20 (N346), four hours (N182), or given up after an hour and a half (N922).
+- Tricks: begin again at once if the maze or a pillar comes out bad, and learn the runs by heart (P907, P779); practise triangle panels first (P907). On the PS4 there was a way round it, until a patch closed it (N825).
+- Players made a mod with a harder challenge (P871).
 - Prize: the code of the fourth film (P403, P173).
 
 ## 9. How hard it is
 
 - No choice of difficulty and no help mode (N563, N925).
 - Within an area it climbs evenly; between areas it jumps, because you may walk into the last lesson first (N498, P893).
-- About 400 to 440 panels are solved at a first ending: 389 (P519), 399 (P777), 404 (N391), 417 (N642), 426 (P272), 441 (P798).
+- About 370 to 440 panels are solved at a first ending: about 370 with nine areas (N266), 389 (P519), 399 (P777), 404 (N391), 417 (N642), 426 (P272), 430 with all 11 beams in 26.5 hours (P19), 441 (P798).
 - Hours for a first ending: 12.2 (P451), 13 (P641), 16 with a guide (N349), 22.7 (P798), 24 (P559). For all things 32 (P907) to 58 (P735). The maker is said to have named 80 hours (P115, P468).
 
 ## 10. What makes tension, smiles and joy
@@ -142,7 +162,7 @@ It waits deep in the cave and brings the hidden achievement (P852). You put on a
 | In the game | Clean replacement |
 |---|---|
 | Recordings and films of religious teachers, a temple, talk of gods and dreams as truth (P173, P964) | Short plain facts about nature, light and building, told by a cheerful helper |
-| One recording praises wine (P964) | Leave out |
+| One recording (Feynman, below the marsh) says that wine is there to make people glad; another uses glass and wine as an image of unity (both P964) | Leave out |
 | Bare stone figures | Dressed statues or animals |
 | Flicker and spinning panels | Never |
 | The end that calls it all a dream | A real, lasting result |
