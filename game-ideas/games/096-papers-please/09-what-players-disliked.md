@@ -153,7 +153,7 @@
 ### 18. Steam Deck: "Verified" but not good
 
 - **Why:** The game is made for a mouse; the pads are slow, the letters tiny.
-- **How often:** 14 reviews name the Deck, 11 of them thumbs down, August 2023 to June 2026.
+- **How often:** 15 reviews name the Deck, 11 of them thumbs down, August 2023 to June 2026.
 - **What exactly:** Cursor sticks in a corner (N838), wrong picture size (N766, N804), no buttons (P853).
 - **Quotes:** "the steam deck controls don't work at all and yet the game is falsely listed as deck verified" (N947).
 - **For a new game:** Design for touch and for a pad from the first day.

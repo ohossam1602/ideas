@@ -114,7 +114,7 @@ Searched in the text of all 1,999 reviews, large and small letters alike.
 | Used for | Words | Reviews |
 |---|---|---|
 | Jorji (05, 08-9) | jorji, jorgi, jorgie, йорджи, жорж, джорджи, costava, kostava | 57 (8 down, 49 up) |
-| Steam Deck (07, 09-18) | steam deck, steamdeck | 14 (11 down, 3 up) |
+| Steam Deck (07, 09-18) | steam deck, steamdeck; P781 ("on deck") added by reading | 15 (11 down, 4 up) |
 | Beholder (10) | beholder | 17 (10 down, 7 up) |
 | Return of the Obra Dinn (10) | obra dinn, 奥伯拉丁, オブラディン | 16 (12 down, 4 up) |
 | This War of Mine (10) | this war of mine; N310 added by reading | 6 and 1 |

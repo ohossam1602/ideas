@@ -49,7 +49,7 @@ Language, date format (P151), full screen or window, nudity on or off (P494, P58
 | After the engine change (March 2023) | Slow animation at very high frame rates (N733), mended in 1.4.11 | Steam news |
 | Mac | Old version stopped on new systems (N464 in 2019, N529 in 2020, N690 in 2022); newer one runs, trackpad poor (N803, 2024) | reviews |
 | Linux | Achievements didn't work in the native version (P508, 2020); fine in 2024 (P824) | reviews |
-| Steam Deck | Marked "Verified", but 11 of the 14 reviews that name it are negative (2023 to 2026): cursor stuck, no real buttons, tiny text (N766, N804, N838, N913, N947, N954). Runs well for P795 and P880, only by touch for P853, playable but worse than with a mouse for P781 | reviews |
+| Steam Deck | Marked "Verified", but 11 of the 15 reviews that name it are negative (2023 to 2026): cursor stuck, no real buttons, tiny text (N766, N804, N838, N913, N947, N954). Runs well for P795 and P880, only by touch for P853, playable but worse than with a mouse for P781 | reviews |
 | Phones | Own version since 2022; the maker wrote about "Cramming 'Papers, Please' Onto Phones" (title of a search result, page not opened) | 12 |
 
 ## Accessibility

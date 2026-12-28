@@ -118,7 +118,7 @@ Bulletin, rulebook (basic rules, map, booth, documents, later confiscation, P343
 | Corman Drex | Receives the first card | P530 |
 | Mikhail Saratov, Stepheni Graire, Marie Escalli | Agents to let in | P530, P813 |
 | Khaled Istom | To be poisoned | P530, P813 |
-| Kordon Kallo | Kolechian diplomat, day 27 | P813 |
+| Kordon Kallo | Kolechian diplomat, day 27 | P813, P530 |
 | The man in red | To be shot, day 23 | P214 |
 | Messof Anegovych | Seeks engineers | P813 |
 | Danic Lorun | The man with the watch | P813 |

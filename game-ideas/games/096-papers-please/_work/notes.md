@@ -216,3 +216,5 @@
 10 "games like ..." -> thegamer.com/games-like-papers-please/; eneba.com/hub/games/games-like-paper-please; pocketgamer.com/papers-please/games-like; readysteadycut.com/2023/06/03/games-like-papers-please/; beatcopgame.com/games-like-papers-please/ (no lists visible)
 11 "accessibility easy mode colorblind" -> familygamingdatabase.com/accessibility/Papers+Please (title only)
 ## Calendar from pictures: bulletin of day 1 is 1982.11.23, so day n = 22 Nov + n. Check: supervisor's visit in c003 is 1982.12.02 = day 10 (agrees with P214); Jorji's Cobrastan passport in c011 is 1982.11.26 = day 4 (agrees with P99); day 31 = 1982.12.23. c008 1983.03.02 = far beyond day 31 (endless mode, guess).
+
+Final state 2026-12-28: third check (checks/096-3.md) PASS, its small rows are in. Done. The points above stay open until web pages can be opened.
