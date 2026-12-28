@@ -15,11 +15,16 @@ The person sends you the same prompt every time, word for word. **Each prompt me
 
 1. **Is a game of yours still open?** If you began one earlier here and haven't handed over its ZIP, go on with that one, in the folder where it lies. Take no new one.
 2. **Otherwise start afresh.** Download the repository anew (below), even if you have an older copy: claims, progress and these rules may have changed. Leave older folders and ZIPs as they are.
-3. You work **from the top to the bottom of the list: 001, 002, 003 and so on.** Take the **lowest** number that fits. A game fits if all three are true:
-   - it has no file `claims/NNN.md`, or that file begins with `Kept for the one Claude without GitHub`;
-   - `game-ideas/progress.md` doesn't show it as `done`, `stuck` or `removed` (the owner took 47 games off the list on 26 December 2026);
-   - you haven't handed it over already: it isn't in `DELIVERED.txt`, there is no `NNN-result.zip` of yours, and you didn't deliver it earlier in this chat. (`DELIVERED.txt` is your own list and lies beside the download folders, not in them. Make it if it is missing. GitHub shows your games as `done` only some time after the ZIP.)
-4. Those with GitHub access work from 105 backwards (104, 103 ...) towards you. A game with any other file in `claims/` is theirs: leave it out, even if it seems to stand still. If no game fits, say so and stop.
+3. **Draw your game at random. Never simply take the lowest number:** several people use this same prompt at the same time and can't see each other, so all of them would make the same game. The games kept for you are the files in `claims/` that begin with `Kept for the Claudes without GitHub`. Let the computer draw, don't choose yourself. In the download folder:
+
+```
+grep -l "^Kept for the Claudes without GitHub" claims/*.md | shuf -n 1          # Linux, or Git Bash on Windows
+grep -l "^Kept for the Claudes without GitHub" claims/*.md | sort -R | head -1    # Mac
+Select-String -List -Path claims\*.md -Pattern "^Kept for the Claudes without GitHub" | Get-Random | % Filename     # PowerShell
+```
+
+   Take the number it prints. Draw again only if `game-ideas/progress.md` shows that game as `done`, `stuck` or `removed`, or if you have handed it over already: it stands in `DELIVERED.txt`, there is a `NNN-result.zip` of yours, or you delivered it earlier in this chat. (`DELIVERED.txt` is your own list and lies beside the download folders, not in them. Make it if it is missing. GitHub shows your games as `done` only some time after the ZIP.)
+4. Every other game belongs to those with GitHub access: leave it out, even if it seems to stand still. If no kept game is left, say so and stop.
 
 If the person named a number in their message, take that game instead.
 

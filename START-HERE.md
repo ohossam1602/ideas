@@ -8,7 +8,7 @@ Read this first, then `game-ideas/CONTINUE-PROMPT.md`. Where the two differ, **t
 
 ## The games
 
-**Every game's work folder (`_work`) is here now.** With GitHub access you work **from the bottom to the top: 105, 104, 103 and so on.** Always take the highest number that is free. One Claude without GitHub works from the top of the list (001, 002, 003 ...) at the same time, so the two sides don't meet. This order replaces section 6 of `CONTINUE-PROMPT.md` and every older order.
+**Every game's work folder (`_work`) is here now.** With GitHub access you work **from the bottom to the top: 105, 104, 103 and so on.** Always take the highest number that is free. Several Claudes without GitHub work on the games kept for them in `claims/`; those are not free, so leave them out. If only those are left, tell the owner so and stop. This order replaces section 6 of `CONTINUE-PROMPT.md` and every older order.
 
 Games from 065 on aren't written yet: their first step is writing, from what is collected in `_work`.
 
