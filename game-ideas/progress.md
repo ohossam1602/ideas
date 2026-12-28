@@ -1,6 +1,6 @@
 # Progress
 
-**Now:** 19 waiting, 0 researching, 10 checking, 15 repairing, 24 done, 0 stuck (2026-12-28 22:34)
+**Now:** 19 waiting, 0 researching, 9 checking, 15 repairing, 25 done, 0 stuck (2026-12-28 22:37)
 
 **Taken off the list by the owner on 26 December 2026:** 47 games, listed at the top of `games.md`; 58 stay. State `removed` (the line above doesn't count it): nobody works on them. Their folders stay.
 
@@ -104,7 +104,7 @@
 | 092 | Survival: Fountain of Youth | games/092-survival-fountain-of-youth | removed |  | 2026-12-25 | Steam 1967630; taken off the list by the owner 2026-12-26 |
 | 093 | Dying Light | games/093-dying-light | waiting |  | 2026-12-25 | Steam 239140 |
 | 094 | This War of Mine | games/094-this-war-of-mine | checking | duet-094 | 2026-12-28 | Steam 282070; began: writing; written 28.12.: 1,997 reviews read whole, 59 pictures (web pages not reachable); next: check round 1 |
-| 095 | Return of the Obra Dinn | games/095-return-of-the-obra-dinn | checking | duet-095-r1 | 2026-12-28 | Steam 653530; began: writing; written 28.12.: 1,988 reviews read, 14 pictures (web pages not reachable); next: check round 1; check 1: 11 gaps; check 1: 11 gaps, all mended; next: check round 2 |
+| 095 | Return of the Obra Dinn | games/095-return-of-the-obra-dinn | done | duet-095-c2 | 2026-12-28 | Steam 653530; began: writing; written 28.12.: 1,988 reviews read, 14 pictures (web pages not reachable); next: check round 1; check 1: 11 gaps; check 1: 11 gaps, all mended; next: check round 2; check 2: PASS, 9 small corrections put in; 14 pictures, no web pages, open points in _work/notes.md; done |
 | 096 | Papers, Please | games/096-papers-please | done | duet-096 | 2026-12-28 | Steam 239030; began: writing; written 28.12.: 1,999 reviews read whole, 15 pictures (web pages not reachable); next: check round 1; check 1: 12 gaps; check 1: 12 gaps, all mended; next: check round 2; check 2: 5 gaps (second repair); check 2: 5 gaps, all mended; next: check round 3; check 3: PASS, small corrections put in; 15 pictures, web pages not reachable; open points in _work/notes.md; done |
 | 097 | Outer Wilds | games/097-outer-wilds | done | duet-097-c3 | 2026-12-28 | Steam 753640; began: writing; written 28.12.: 1,997 reviews read, 49 pictures (web pages not reachable); next: check round 1; check 1: 12 gaps; check 1: 12 gaps, all mended, 52 pictures; next: check round 2; check 2: 4 gaps (second repair); check 2: 4 gaps, all mended; next: check round 3; check 3: PASS, 3 small corrections put in; 52 pictures, no web pages, open points in _work/notes.md; done |
 | 098 | Superliminal | games/098-superliminal | done | duet-098-c2 | 2026-12-27 | Steam 1049410; began: writing; written 27.12.: 2,015 reviews read, 62 pictures (web pages not reachable); next: check round 1; check 1: 6 gaps; check 1: 6 gaps, all mended; next: check round 2; check 2: PASS, 14 small corrections put in; 62 pictures, no web pages, open points in _work/notes.md; done |

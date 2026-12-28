@@ -6,6 +6,7 @@
 - Next: second check by somebody else; see Problems for what only the net can give.
 
 ## Problems and blockers
+- **State at the end (2026-12-28): done.** Check 1: 11 gaps, all mended; check 2: PASS, its nine rows put in. No outside page could be opened, and only 14 pictures had been collected. Whoever works with open web access can settle: the full crew list of 60 (first and fourth mate, gunner, helmsman, cook, purser, carpenter, stewards), who the vanished are, the chapter of the Dane's death, the scene list per chapter, a deck plan, the lists of causes and places, the third hidden achievement, age ratings, press reviews, sales, option menu, console keys, and pictures of the kraken, crab riders, mermaids and final report.
 - This computer cannot open websites: no wiki, no PCGamingWiki, no press reviews, no developer blog could be read. Main source = saved Steam reviews.
 - Only 14 candidate pictures (all from the Steam store); no pictures of the option menu.
 - Achievements page hides the names of 3 of 16 achievements. Two are named by players (Obra Done, The Captain Did It), the third (leaving early) stays without a name.

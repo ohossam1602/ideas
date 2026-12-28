@@ -26,7 +26,7 @@ The numbers follow the calendar of the voyage. The player meets them in another 
 
 | No. | Name | What happens | Languages heard besides English |
 |---|---|---|---|
-| I | Loose Cargo | An accident while loading: cargo falls and crushes a sailor whose brother stands near it. P240 remembers him as the "barrel" man | none named |
+| I | Loose Cargo | An accident while loading: cargo falls and crushes a sailor whose brother serves on the same ship. P240 remembers him as the "barrel" man | none named |
 | II | A Bitter Cold | Illness. Two Indian seamen die. Around them the crew sleeps or sits: three Russians at cards, four Chinese in the hammocks, a tattooed arm hanging down. The key chapter for names, together with part 2 of chapter VII (P67, P856) | Russian, Hindi |
 | III | Murder | The second mate stabs an Italian, Nunzio°. A guard from Formosa, Liu Fusheng°, takes the blame and is shot by a line of four men. Only one bullet hits | Italian, one word |
 | IV | The Calling | The second mate's men row away with two Formosan passengers, the chest and the shell. A servant is knifed in the boat, then mermaids climb out of the sea; they also kill the young woman. An old man puts his arm into the glowing chest | Russian |
@@ -96,7 +96,7 @@ A cow that is slaughtered while three cadets watch and one of them is sick (P609
 | Person | Origin | Fate | Who did it | Clue | Source |
 |---|---|---|---|---|---|
 | Bosun Alfred Klestil | Austria | An arm is torn off in the storm; dies of it in chapter IX | the kraken | "Where is my Frenchman?" and a German curse | N103, N18, P958 |
-| Bosun's mate Charles Miner | France, the only one | Torn apart by the kraken | the kraken | striped shirt; "my Frenchman" | P240, N18, N878, P958 |
+| Bosun's mate Charles, family name probably Miner (guess: P240 gives the full name without a job, and one cadet is a Charles too) | France, the only one | Torn apart by the kraken | the kraken | striped shirt; "my Frenchman" | P240, N18, N878, P958 |
 | Gunner, name not found | Austria | Not certain. N96 tells of a gunner, "or whatever he is called" (translated), who is killed by his own cannon because of the monster, and of a bald man beside him who leaves no body; P991 tells of an officer killed when a cannon goes off. That one of them is this man is a guess: by P609 he still stands by when Peter dies | the kraken, or whoever pushed or lit the gun (P991 asks which) | the other Austrian; the carpenter asks him for a gun in chapter VI; stands beside his mate in the drawing | N96, N103, P609, P820, P958, P991 |
 | Gunner's mate, name not found | not found | Stabs Thomas; own fate not found | – | stands by the gunner | P609, P958 |
 | Carpenter, a black man, name not found | not found | Wounded, takes a gun and dies with the last crab monster, chapter VI | beast | comes out of the carpenter's room | P96, P820, P958, P990 |
@@ -129,11 +129,11 @@ One of the stewards lives: P820 counts one among the survivors.
 | Person | Origin | Fate | Clue | Source |
 |---|---|---|---|---|
 | Maba, topman | New Guinea | Torn in two by the kraken | rings on his skin | N103, P240, P860 |
-| Timothy Butement°, topman | not found | Dies; how isn't said. Only P207 puts it into chapter III, and no other review knows a topman among the dead of that chapter | tattooed arm at hammock 37 in chapter II | P207 |
+| Timothy Butement°, topman (蒂莫西·比门 in P207; the Chinese form doesn't lead to this English spelling, so it is a guess) | not found | Dies; how isn't said. Only P207 puts it into chapter III, and no other review knows a topman among the dead of that chapter | tattooed arm at hammock 37 in chapter II | P207 |
 | Wei Lee and three more topmen | China | several fates; one eats near hammock 41 | shoes; the names tell nothing | N130, N835, P392 |
 | Two brothers Peters, seamen | England | One is crushed by the cargo in chapter I; the other dies later and says that he is the crushed man's brother | "my brother"; chapters II and VII compared | P67, P392, P510 |
 | Henry Brennan, seaman | not found | Fires the only bullet that hits at the execution; stands outside the door in chapter IX; own fate not found | line of the bullet | P284, N264, P334, P958 |
-| John Davies | not found | Not found, job not said. The name stands only in P240, in a joke about elderly mates. A man called John is killed, and there is only one John on the list (P391, with the line "John, I'll shoot you for those words", translated). A John lies on the ground in chapter V, part 4 (P958). That all three are one man is a guess | "John" | P240, P391, P958 |
+| John Davies | not found | Not found, job not said. The name stands only in P240, in a joke about elderly mates. A man called John is killed, and there is only one John on the list (P391, who counts this among the first easy tasks of the game, so perhaps in chapter X, guess; with the line "John, I'll shoot you for those words", translated). A John lies on the ground in chapter V, part 4 (P958). That all three are one man is a guess | "John" | P240, P391, P958 |
 | O'Hagen | not found | not found | "O'Hagen, are you still breathing?" is not said to the man you'd think | N130 |
 | Syed | India | Dies of illness in chapter II | "Syed, get up, drink something" (translated) | P429, P820 |
 | A second Indian seaman | India | Dies of illness in chapter II | lies beside Syed | P820, P958 |
@@ -183,7 +183,7 @@ Taken together from the reviews. The list in the game is longer; many choices ar
 | Struck by a beast's tail | The cook | P207, N767 |
 | Fell ill | Two Indians | P820 |
 | Name of the fate unclear | A man slips, and the handle of a stretcher goes through his neck: fall, spear, blow or beheading? P44 asks and doesn't say what was right | P44 |
-| Alive | With a place, such as Africa | N878, P67 |
+| Alive | With a place, such as Africa; N898 also wavers between Europe and the Azores | N878, P67 |
 | Never needed | Kicked by a hoof, frozen, old age, eaten | N266, P240 |
 
 ## Things to see and use

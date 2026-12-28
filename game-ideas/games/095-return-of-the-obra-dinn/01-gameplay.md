@@ -126,12 +126,12 @@ Near the end fewer than three may be left, and then fewer are needed (N949, P518
 |---|---|---|
 | Name spoken aloud | A cadet is called by name as he dies (P609); a man is called "John", and there is only one John on the list (P391). Whether that is the John Davies of P240 is a guess, see 02 | P391, P609 |
 | Rank spoken aloud | "Captain!" and there is only one captain | P963 |
-| Nickname | Nick stands for Nichols, Charlie for Charles, Peter may be in the list only as a first name while "Peters" is a family | P860, P762 |
+| Nickname | Nick stands for Nichols, Charlie for Charles, and somebody with the family name "Peters" may be called "Peter" | P860, P762 |
 | Family | A sailor says that his brother was crushed: two sailors with the same family name; there are two pairs of relatives | P27, P392, P762, N663 |
 | Language | Three men play cards and speak Russian, and there are three Russians aboard | N490, P429 |
 | Accent | The only Scot; the German word of an Austrian | N86, P958 |
 | "My Frenchman" | A dying man asks where his Frenchman is. The only Frenchman is the bosun's mate, so the man is the bosun | N103 |
-| Hammock number | An arm with a tattoo hangs out of hammock 37; the crew list says who number 37 is. One exception: a hammock is marked "X" and belongs to number 52. N130 took the X for a ten, P600 puzzled over it too, and nobody explains it | P207, N130, P600 |
+| Hammock number | An arm with a tattoo hangs out of hammock 37; the crew list says who number 37 is. Men who are awake can be named by their place too: whoever plays cards under a numbered hammock (N122) or eats beside one (Wei Lee near 41, N130) is taken for the man with that number. N122, N130 and N828 find this link too weak. One exception: a hammock is marked "X" and belongs to number 52. N130 took the X for a ten, P600 puzzled over it too, and nobody explains it | P207, N130, P600 |
 | Empty hammock | Hammocks of the dead are taken down, so a gap also tells something | N738, N955, P225, P651 |
 | Tattoo | The man with rings on his skin comes from New Guinea | N103, P860 |
 | Shoes | Four Chinese topmen look alike, but each wears other shoes; one scene shows shoes sticking out of the beds | N446, N633, P467, P531, P581 |
@@ -143,7 +143,7 @@ Near the end fewer than three may be left, and then fewer are needed (N949, P518
 | The two women | One wears a wedding ring, the other is listed as "Miss" (P393, N358); one holds a gun in a scene (N949); the list gives married women with their maiden names (N823) | N358, N823, N949, P393 |
 | Line of a bullet | Four men shoot at a condemned man, only one line of air ends in his body | P334, P960 |
 | Direction of a voice | With headphones you hear from which side somebody speaks | P411, P453 |
-| The book itself | The foreword and the address in Morocco tell where four people live now | P67, P207 |
+| The book itself | The foreword and the address in Morocco tell where four people live now | N532, P207, P958 |
 | Ruling out | Whoever is left when all others are known | everywhere |
 
 A good example of the whole chain is told by P207: a topman who is dead in one chapter is known by a tattoo; the tattoo hangs out of a hammock in another chapter; the hammock has a number; the number stands in the list. Three plain facts on three pages, and no line of dialogue.
