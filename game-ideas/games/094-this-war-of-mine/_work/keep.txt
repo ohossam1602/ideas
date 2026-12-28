@@ -1,0 +1,59 @@
+c001 | start | shelter-day-1-winter | A whole wooden house in section on day 1, 08:50, +8 degrees, in snow; round icons mark doors, a bed, a heater, workshops and stores; Anja ("Orphan") is chosen | One screen can show house, clock, temperature, all stations and the chosen person; black walls frame the lit rooms
+c002 | place | ruined-blocks-courtyard | Two cut-open apartment blocks with a burning courtyard between them, empty of icons | Lit rooms against black walls; the red fire is the only strong colour
+c003 | interface | simple-workshop-menu | The simple workshop: household items, workshops and consumables as white icons, the rainwater collector chosen: it needs 15 components, 5 wood and 3 mechanical parts, 1.0 h of work; the line reads "15/21, 5/16, 3/4", that is needed/owned | Recipe, need, stock and time stand on one torn card; but the order needed/owned confuses players (N676)
+c004 | place | bakery-house-night-3 | Night 3, 10:20 pm: Zlata ("Bolsters Spirits", slept poorly, hungry) before a boarded door in a house with a bakery sign; two people stand in the kitchen above | The night screen swaps temperature for ammunition and adds backpack, "run to exit" and an orange action bar
+c005 | place | old-street-warm-dusk | An old street with a burning car in warm brown haze, an arcade with bullet marks on the right | The same city can be brown and warm instead of grey: each place gets one main tint
+c006 | start | first-story-card | The opening card of a group: three photos (Katia, Pavle, Bruno) and two paragraphs on the siege and how they met | Goal, place and people are set up in about ninety words
+c007 | start | shelter-day-2-pregnant-livia | Day 2, 09:20, +21 degrees: Livia, cook, pregnant, slept poorly, hungry, says "It's bad for my child if I don't sleep in bed."; an orange ring shows somebody clearing rubble | The complaint is said by the person, in the place where the bed is missing
+c008 | place | stone-bridge-moonlight | A stone bridge between rocks and fir trees under a blue moon | Landscape places break up the many houses; depth by three layers of dark shapes
+c009 | effect | we-lost-katia | The card for a dead person: a photo with closed eyes, "We lost Katia", "If only we'd had some antibiotics..." | Death is told in one picture and one line that names the cause
+c010 | place | supermarket-looters-night-2 | Night 2: Marko (skilled scavenger) crouches outside a shop while armed people inside talk: "Igor, you take the upstairs and the roof." | You see and overhear strangers before you must decide to go in
+c011 | place | grand-staircase-hall | A pregnant person in a ruined hall with a broken staircase, high windows, a ladder and a line to the unborn child | A former fine house tells what was lost without a word
+c012 | character | livia-bio-card | Livia's biography card: half photo, half text, "Good Cook", "Abstinent"; text in the first person | A person fits on one card: skill, habit, two lines of past
+c013 | art | key-art-both-sides-of-the-wall | Key art: a person holding a wounded one behind a wall, soldiers fighting on the other side | The whole idea of the game in one picture
+c014 | place | wrecked-boat-moon | A rusty, broken boat in dark blue water, moon and smoke | A single big shape and one colour carry a place
+c015 | place | port-at-night | A wide port: wreck on the left, a lit ship with a searchlight on the right, fires behind | Lamps show where people are; the wreck is the quiet part
+c016 | place | six-storey-block-help-pogoren | A tall ruined block in section with a tiny figure; a banner says "Help Pogoren now"; a Ferris wheel in the mist | Size: one figure in more than thirty rooms; every flat has its own lamp colour
+c017 | place | hospital-doctor | A doctor in a stained shirt beside a person bent over a table, a treatment chair under a lamp, a wheelchair on the floor below | Almost no colour; the white tiles say "hospital" at once
+c018 | play | inside-the-ruined-block | A figure walks through a lit room; arrow and shadows on the wall, burning courtyard to the right | How much of the screen one person fills in ruins
+c019 | place | radio-studio-at-work | A radio studio in section, someone sits at the microphone under a lamp, an "On air" sign, records and tapes around | One warm lamp makes the one safe room (from The Last Broadcast, see 05)
+c020 | effect | falling-stairwell-fire | A stairwell torn open by shelling, embers, rain | Damage is drawn as shape: the outline of the house is eaten away
+c021 | late | epilogue-forget-celebrations | The end texts for Katia, Bruno, Marin and Pavle, each with a small photo, in handwriting; the player says it is the second ending of the new DLC | The end speaks about each person, good and bad mixed
+c022 | art | retail-box-art | The upright box art with the title, the line "In war, not everyone is a soldier" and the marks of 11 bit studios and Deep Silver | The title is set in broken block letters over the same picture
+c023 | late | family-looks-back-at-city | A man, a child and a woman with backpacks look over a lake to the smoking city at sunrise | The only wide, bright picture is kept for the end (guess)
+c026 | play | shelter-day-6 | Day 6 in the first shelter (German text), 07:00, +16 degrees: Katia hungry and very tired; workshop, metal shop, bed and stores in place | What a shelter looks like after five nights
+c027 | place | first-shelter-from-outside | The first shelter from the side, almost black and white, with street lamps, a playground frame and faint towers | Three grey layers make mist and distance
+c028 | place | city-blocks-at-night | Tower blocks at night with single lit windows, small fires and a searchlight on a path | Many dark windows and a few lit ones: a city where somebody still lives
+c029 | place | tree-house-in-snow | A tree house with toys, a kite and a tyre swing in a snowy garden | Children's things in a cold place, without any text
+c030 | place | blocked-bridge-cars-trams | A bridge blocked with cars, a bus and trams, a crane behind; a tiny figure at the lower right | Wreckage as a wall that you must cross
+c031 | late | the-war-is-over | Black screen with the words "The war is over." (Russian text) | The biggest news comes as four quiet words
+c032 | character | comforting-pavle | Day 13: a housemate kneels beside Pavle, who sits on the floor: "Pavle... You know you're not alone in this."; Katia is "sad (talking)" | Care is an action with its own time, icon and words
+c034 | effect | soldiers-in-the-studio | Two armed soldiers point their guns at the person at the microphone in the radio studio | The safe room from picture 019 turned into a trap by two figures
+c035 | place | square-with-peace-sign | A square with a broken statue, a peace sign painted on its base, wrecked trams and a crouching figure | A landmark plus one painted sign tells who was here
+c036 | place | church-tower-rain | Rain over roofs, a church tower before the moon, all in green grey | Weather as drawing: rain and pencil lines run the same way
+c037 | light | only-the-seen-room-is-sharp | Two men in a dark house: the room with the player is sharp, all other rooms are blurred | Blur shows what you cannot know
+c038 | place | iron-gate-green-lamps | A figure bends in a rainy lane before a lit gate, all in green | Two lamps lead the eye to the way in
+c039 | light | rooftop-in-the-rain | A small figure on a roof in heavy rain, almost everything black | How dark the game dares to be; the one light spot is the person
+c041 | place | factory-yard-chimney | A broken chimney, pipes and brick halls in brown dark | Heavy industry shapes read well even in very low light
+c043 | place | ferris-wheel-over-ruins | A still Ferris wheel in the mist behind a broken wall | One big shape of peace time in the background
+c044 | place | hotel-front-in-fog | A figure crouches on the steps of a big building with a broken neon sign; a kiosk and a round flower bed in fog | Broken signs give a place a name and a past
+c045 | interface | day-card-crime-wave | The card between days: "Day 11", below it "Outbreak of crime" (Ukrainian text), hands with a rifle behind | A change of rules is told in two words between two days
+c046 | interface | found-note-to-do-list | A found note (Ukrainian): a to-do list of a strict group, with a joke about who leaves drink behind the toilet | Notes give strangers a voice, here with dry humour
+c047 | interface | found-note-buried-gun | A found note (Ukrainian): somebody shot the robbers who killed the girls of the family, broke the gun and buried it in the backyard | The note is a sad story and at the same time a hint where to dig
+c048 | place | burning-shopping-street | A shopping street with burning houses, trams, a pharmacy sign and a figure on a tram roof | Two warm lamps and one fire order a very full picture
+c049 | start | hemingway-quote | The opening words by Ernest Hemingway on a black screen (Russian text; Esquire, 1935) | Black screen and one sentence set the tone before the first menu
+c051 | interface | childs-drawing | A child's drawing of two parents and a child, the mother in grey under a black cloud | The one bright drawing in a grey game says who is missing
+c052 | place | village-in-the-snow | Broken wooden sheds and fir trees in heavy snow | Winter changes the whole colour of a place to white and blue
+c053 | play | climbing-the-block-by-the-banner | The block of picture 016 seen close: ladder, lit flat, banner, a crouching figure below | The same place close and far: how the camera zoom works
+c054 | interface | supermarket-night-31-winter | The shop of picture 010 again on night 31 in snow (Russian text): Katia, calm, with a knife; the strangers say the same line | Same place and same scene at another time of year: reuse with new weather
+c055 | place | roof-aerial-in-winter | Snowy roofs with a tall aerial over a broken roof | A clear sky and the aerial as a goal seen from far (guess: part of The Last Broadcast)
+c056 | place | broken-river-bridge | A broken stone bridge with a truck, a red flare on one side and lit houses on the other | Danger is red, home is yellow
+c057 | place | toy-shop-and-fire | A figure outside a toy shop with a torn awning; a burning house behind a black tree | Child world and fire in one picture
+c059 | effect | burning-hall-meeting | Two people talk before a building in full fire; a third stands at a truck under a bridge | Fire as a lamp for a scene of talk
+c062 | late | day-50-card | The day card for day 50 (Chinese text) | The number is the only score the game shows
+c063 | character | man-in-wheelchair-and-visitor | A man in a wheelchair in a lit living room with a standing visitor; the other rooms are blurred | A person's home told by a stand, books and a lamp
+c065 | place | first-shelter-in-snow | The first shelter again, now in snow with frozen trees | Compare with 027: same drawing, other season
+c066 | late | shelter-day-38-running-well | Day 38, 4 pm, +18 degrees in the radio house (Russian text): four people, two heaters, still, rain collector, garden and traps; somebody plays the guitar | What a rich, late shelter looks like: nearly every icon is in use
+c067 | late | epilogue-good-ending-classic | Good end texts (Russian) for Bruno, Katia, Marko and Pavle | Compare with 021: the same people, other fates
+c068 | art | adult-and-child-in-the-park | An adult leads a small child along a dark park path, drawn like a torn picture | Story pictures are painted freely, with a torn edge
+c069 | play | crouching-in-the-dark-cellar | A crouching figure and a second one at a ladder in an almost black cellar | Hiding: the level is dark, only the near room is seen
