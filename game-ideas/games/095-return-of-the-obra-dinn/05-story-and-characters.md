@@ -6,7 +6,7 @@
 
 On the morning of 14 October 1807 a ship drifts into the harbour of Falmouth. Her sails are torn, nobody is on deck. She is the Obra Dinn, a merchant ship of the East India Company, given up as lost since 1803. The London office sends its chief insurance inspector, the player, to work out the damage (shop page; P539).
 
-The inspector has no name and no face. The game picks a man or a woman by chance at the start, which changes only a few spoken lines (P12, P56, P280, P621, P624). You hear the voice twice: at the beginning in the boat and at the end.
+The inspector has no name and no face. The game picks a man or a woman by chance at the start, which changes only a few spoken lines (P12, P56, P280, P621, P624). The voice is heard in the boat at the beginning (P26).
 
 There is a second client. A parcel has come to the inspector with a book and a pocket watch. The book has a title page, a preface and empty chapters. The sender asks for the book to be filled in and sent back to an office for French affairs in Morocco (P207, P242, P781). He is Doctor Henry Evans. Whoever reads the crew list closely finds his name there: the ship's surgeon. So one of the sixty is alive and wants to know what became of the others (P162, P207, N532).
 
@@ -26,7 +26,7 @@ Cold and illness. In the lower deck the crew sleeps in rows of hammocks. Three R
 
 ### III. Murder
 
-The second mate, Nichols, wants the chest of the Formosans. When the Italian passenger Nunzio° gets in his way, he stabs him (P958, P429). The blame falls on Liu Fusheng°, one of the two guards. He confesses, although he didn't do it; N755 can't understand why, and no review gives the reason. A Chinese sailor translates for the captain, badly (P98). The captain has the man shot. Four sailors stand in a line and fire, and only one of them hits: Henry Brennan (P334, N264). The scene is also a small lesson in guilt: who has killed here, the four, the one, or the captain (N949)?
+The second mate, Nichols, wants the chest of the Formosans. He stabs the Italian Nunzio° (P958, P429). The blame falls on Liu Fusheng°, one of the two guards. He confesses, although he didn't do it; N755 can't understand why, and no review gives the reason. A Chinese sailor translates for the captain, badly (P98, who doesn't name the chapter). The captain has the man shot. Four sailors stand in a line and fire, and only one of them hits: Henry Brennan (P334, N264). The scene is also a small lesson in guilt: who has killed here, the four, the one, or the captain (N949)?
 
 The ship's artist drew the condemned man with a sack over his head and called the picture "Justice at Sea" (004-sketches-of-the-people-aboard.jpg).
 
@@ -66,7 +66,7 @@ A storm, and out of it the arms of a kraken. This is the great disaster, and for
 
 This chapter is missing from the book until the end. The sender knows that it is missing and asks for it (N519).
 
-The captain goes down into the storeroom at the stern where the creatures are locked in. He understands that they call the kraken. Through holes he kills them one after another, until the last one calls the monster off (N672, N983, P100). The ship is saved, but at a terrible price.
+The captain goes down to the locked room where the creatures are kept. He understands that they call the kraken. Through holes he kills them one after another, until the last one calls the monster off (N672, N983, P100). The ship is saved, but at a terrible price.
 
 Later somebody else comes down (N884 places the whole chapter between the kraken and the mutiny): Martin Perrott, the third mate, already hurt to death. He opens the cage of the last mermaid. His last words are in two reviews: lock the door when you leave; in return this ship, the Obra Dinn, can go home (P320, P954). People at the hatch put the creature and its shell into the sea (N672, N755). It keeps its word, but at its own pace. It takes four (P393) or five years (N672).
 
@@ -77,7 +77,7 @@ The sea is quiet, but trust is gone.
 - The bosun dies of his wound. He asks for "his Frenchman", who was torn apart long before (N103, P958).
 - First mate, fourth mate and gunner's mate plan to seize ship, creatures and treasure (P958, N755).
 - Thomas, the last cadet, hears it and shouts the alarm. The gunner's mate stabs him in the back. He crawls to the cadets' cabin. The first mate, a mutineer himself, finds him, calls for Brennan and the medicine chest and comforts him (P609, P872). "Tell Peter's mother I tried" is what remains (own translation from P609, P810).
-- The surgeon ties a rope to the foot of his tame monkey, lets it into the locked storeroom and shoots it (N694). It sounds cruel, and he calls it a sin himself (P872). The sense shows five years later: with the paw the watch can look into the locked room. That he planned it so is the reading of P820, who counts the scene to chapter VIII; P893 found this point unclear.
+- The surgeon ties a rope to the foot of his tame monkey and shoots it (N694). He calls it a sin himself (P872). The sense shows years later: the parcel for a perfect report holds a monkey's paw (N11, P893), and with it the watch shows the locked room. P820, who counts the scene to chapter VIII, reads the shot as a sacrifice for the truth; that the rope was to pull the paw back out of the room is a guess. P893 found this point unclear.
 - The surgeon, two women and a steward get away by boat (P207, P820).
 
 ### X. The End

@@ -85,7 +85,7 @@ Dark frame, light page, page edges at the side (002-book-title-page.jpg). Three 
 
 ## Movement on the screen
 
-- The wisp from the watch, a loose cloud of dots (P60, N11).
+- The wisp from the watch, a small cloud (N11, N41).
 - Flies over remains (P10, P455).
 - Water glitter and dust in the sun on the real ship (P24).
 - Screens that go dark from the edge, pages that are drawn as if by a pen (P509).

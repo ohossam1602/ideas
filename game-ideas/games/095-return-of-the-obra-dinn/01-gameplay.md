@@ -37,7 +37,7 @@ The watch is called Memento Mortem (P141, P183). A skull sits on its face.
 
 | Rule | Detail | Source |
 |---|---|---|
-| Where it works | At a dead body, at bones, at a single bone or limb, at a stain of blood, also at dead animals and monsters | P104, P172, P280, N211 |
+| Where it works | At a dead body, at bones, at a single bone or limb, at a stain of blood, also at dead animals | P104, P172, P280, N211, P69 |
 | How you know | It comes into the hand by itself and trembles; flies circle over remains that are hard to see | N71, P455, P10 |
 | What the hands show | Chapter and part: at 7:20 you are in chapter VII, part 4 | P265, P946 |
 | What happens | Black screen with the sounds and lines of the last seconds, shown as text without names; then the frozen moment with music | P272, P299 |

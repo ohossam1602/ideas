@@ -1,13 +1,19 @@
 # Notes, game 095 Return of the Obra Dinn
 
 ## State (what is done, what is next)
-- 2026-12-28: read order, brief, lead notes, instructions 4,5,7; Steam facts, news, achievements, 3 contact sheets (14 pictures) seen.
-- Next: read negative-01..08, then positive-01..10.
+- 2026-12-28: all 989 bad and 999 good reviews read whole, 14 pictures kept, files 00 to 12 written, checked with `gm check` and `gm quotes`, own reading for contradictions done.
+- Next: a check by somebody else; see Problems for what only the net can give.
 
 ## Problems and blockers
 - This computer cannot open websites: no wiki, no PCGamingWiki, no press reviews, no developer blog could be read. Main source = saved Steam reviews.
 - Only 14 candidate pictures (all from the Steam store); no pictures of the option menu.
-- Achievements page hides the names of 3 of 16 achievements.
+- Achievements page hides the names of 3 of 16 achievements. Two are named by players (Obra Done, The Captain Did It), the third (leaving early) stays without a name.
+- No crew list, no list of scenes, no transcript could be opened: 02 and 05 hold only the people, fates and scenes that reviews name; names of first and fourth mate, gunner, cook, purser, carpenter, surgeon's mate and stewards are missing. My own memory of the game was not used as a source.
+- Names from Chinese reviews had to be put into Latin letters by me (mark °): Nunzio, Liu Fusheng, Xie Yiming, Timothy Butement, Lanke.
+- Which room lies on which deck, and that the locked room is the lazarette, are guesses and marked so.
+- Reviews contradict each other on several points; all are listed in 12, "Where sources disagree".
+- WebSearch showed only titles; prizes, console dates and the Steam record of 2025 rest on titles alone.
+- The tallies per portion in this file are rough; the figures in 08, 09 and 12 come from the word lists at the end.
 
 ## Pictures seen (contact sheets)
 - c001 lost-at-sea poster; c002 watch over skeleton on deck; c003 book title page "A Catalogue of Adventure & Tragedy 1807"; c004 deck with cages/chests; c005 sketches with magnifier ("Formosan Royalty", "Justice at Sea"); c006 corridor, kneeling figures, wrapped body; c007 man falling with rifle, cow lying; c008 bent man, sketch crew behind, one face lit up (who is this); c009 storm, falling man; c010 fate dialog "This unknown soul was shot with a gun by an unknown attacker. 1 Memory" book pages 225/226, Part 1, X. The End; c011 pistol shot; c012 view up from a boat; c013 map magnifier Europe/Azores/Madeira/Canary; c014 cabin with bunks.

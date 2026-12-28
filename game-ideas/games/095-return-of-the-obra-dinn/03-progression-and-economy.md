@@ -57,7 +57,7 @@ There is no new game plus. Scenes can't be skipped in a second run either: about
 | Other countries, as players name them | 71.99 zł (P15), 70 yuan (P299, N393), 20.48 lira on sale (P348), about 26 dollars, currency not said (N720, N721) | reviews |
 | Paid extra | One add-on on Steam; what it holds was not saved, probably the soundtrack (guess) | Steam |
 | Boxed edition | A collector's edition for PlayStation 4 and Switch in small numbers | Limited Run Games (title only) |
-| Free additions | Six languages after release, a system that keeps copies of the save, a new engine version | patch notes 2019 and 2022 |
+| Free additions | Five languages after release, a system that keeps copies of the save, a new engine version | patch notes 2019 and 2022 |
 | Advertising, boxes of chance, purchases inside the game | None found | Steam, reviews |
 
 **How it sold over time.** The strongest months by number of new Steam reviews are January 2026 with 927, November 2018 with 903, October 2025 with 853 and the month of release with 700. So seven years later the game had its best month. It needed no new content for it: sales, word of mouth and newer games that players trace back to it (P380, P694) keep it alive. That last sentence is an own conclusion.

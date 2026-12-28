@@ -28,14 +28,16 @@ The numbers follow the calendar of the voyage. The player meets them in another 
 |---|---|---|---|
 | I | Loose Cargo | An accident while loading: cargo falls and crushes a sailor whose brother stands near it. P240 remembers him as the "barrel" man | none named |
 | II | A Bitter Cold | Illness. Two Indian seamen die. Around them the crew sleeps or sits: three Russians at cards, four Chinese in the hammocks, a tattooed arm hanging down. The key chapter for names (P67, P856) | Russian, Hindi |
-| III | Murder | The second mate stabs a passenger from Italy, Nunzio°, by the chest. A guard from Formosa, Liu Fusheng°, takes the blame and is shot by a line of four men. Only one bullet hits | Italian, one word |
-| IV | The Calling | The second mate's men row away with two Formosan passengers, the chest and the shell. Fights in the boat, then mermaids climb out of the sea. An old man puts his arm into the glowing chest | Russian, Formosan (Taiwanese) |
+| III | Murder | The second mate stabs an Italian, Nunzio°. A guard from Formosa, Liu Fusheng°, takes the blame and is shot by a line of four men. Only one bullet hits | Italian, one word |
+| IV | The Calling | The second mate's men row away with two Formosan passengers, the chest and the shell. Fights in the boat, then mermaids climb out of the sea. An old man puts his arm into the glowing chest | Russian |
 | V | Unholy Captives | The boat comes back with caught mermaids. The second mate is shot. A blow of a tail kills the cook | Swedish |
 | VI | Soldiers of the Sea | Two riders on giant crabs break into the lower deck. The crew fights in the dark with guns, blades and an oil lamp | Danish |
 | VII | The Doom | Storm, lightning and a kraken. The longest list of dead: torn, crushed, drowned, blown up, shot by a cannon | none named |
-| VIII | The Bargain | In the locked storeroom below, the captain kills caught mermaids until the kraken lets go; later the dying third mate frees the last one, who brings the ship home | none named |
+| VIII | The Bargain | In the locked room below, the captain kills caught mermaids until the kraken lets go; later the dying third mate frees the last one, who brings the ship home | none named |
 | IX | Escape | Some plan a mutiny, some flee. A cadet shouts the alarm and is stabbed. Four people reach a boat and live | German |
 | X | The End | The last mutineers break down the captain's door. He kills three of them, then himself | none named |
+
+Taiwanese is spoken by the Formosans and by a Chinese interpreter (P98, P379); no review names the chapter.
 
 Sources: I P240, P392, N663; II P429, P820, P958; III P334, P429, P958; IV P375, P429, P454, P958; V P207, P429, P820, P958; VI P285, P609, P820, P960; VII P67, P98, P242, P609, N98, N103; VIII N672, P327, P723; IX P207, P609, P958; X P105, N658.
 
@@ -45,16 +47,16 @@ Sources: I P240, P392, N663; II P429, P820, P958; III P334, P429, P958; IV P375,
 
 ## The ship, deck by deck
 
-Four decks lie on top of each other. A new part opens when the scene that explains it was seen (P31, P61, N915).
+Four decks lie on top of each other. A new part opens when the scene that explains it was seen (P31, P61, N915). No deck plan could be opened, so which room lies on which deck is partly a guess from the scenes that players describe.
 
 | Deck | Places named by the saved material | What happens there |
 |---|---|---|
 | Main deck, open to the sky | Rail, masts and rigging, gratings, steering wheel, raised part at the back, doors to the captain's rooms (006-watch-over-first-skeleton.jpg, 007-view-up-to-the-ship-rail.jpg) | First body, storm, kraken, execution, end of the fight |
 | Captain's rooms | Bed, couch, overturned table (N32) | Chapter X |
 | Gun deck | Cannons on wheels with ropes, officers' cabins, passengers' cabins, cages for animals nearby (008-animal-cages-and-chests-below-deck.jpg) | Two men shot by a cannon that the kraken moves (N98); the third mate's window with a leg outside (P169, N590) |
-| Lower deck | The crew's hammocks with small number plates, tables tied to the hull, food hung from the ceiling against rats (P436), the cadets' cabin, the purser's office with a small window to the side passage (P454), the carpenter's room (P83), the surgeon's room (P958), the ship's stairs | Chapter II, the crab riders, the death of the cadet Thomas |
+| Lower deck | The crew's hammocks with small number plates, tables tied to the hull, food hung from the ceiling against rats (P436), the cadets' cabin, the purser's office with a small window to the side passage (P454), the carpenter's room (P83), the surgeon's room (P958) | Chapter II, the crab riders, the death of the cadet Thomas |
 | Hold | Barrels, chests, grain, animals; hidden corners (N196) | Chapter I |
-| Storeroom at the very back, the lazarette | Locked. The door can't be opened; in the end you get in with the watch (N672, N694) | Chapter VIII |
+| The locked room | The door can't be opened while you are aboard; its dead are seen only in the last chapter (N377). A lazarette, the store at the very back, is on the ship (N168); that it is this room is a guess | Chapter VIII |
 
 One review says that the maker took a real ship of 1780, HMS Leopard, as model for the decks (P570). The ship itself belongs to the East India Company and carries more than 200 tons of goods (P110, P172).
 
@@ -62,15 +64,15 @@ One review says that the maker took a real ship of 1780, HMS Leopard, as model f
 
 ## Animals
 
-A cow that is slaughtered while three cadets watch and one of them is sick (P609, P958), animals in cages (008-animal-cages-and-chests-below-deck.jpg), and the surgeon's monkey. The watch works on dead animals too (P104, N211).
+A cow that is slaughtered while three cadets watch and one of them is sick (P609, P958), animals in cages (008-animal-cages-and-chests-below-deck.jpg), and the surgeon's monkey, which sits on the surgeon's shoulder (P872) and is seen from chapter II on (P510). The watch works on dead animals too (P69, P280).
 
 ## The monsters
 
 | Monster | Look | How it kills | End |
 |---|---|---|---|
-| Mermaids | Women's bodies with spikes and tails; bare breasts (P521). One review calls them sirens (P67) | Throw or shoot spikes, bite or strangle, strike with the tail (P207, N345) | Three or more are caught in the boat; most are killed in the storeroom, the last goes free (P958, N672) |
+| Mermaids | Women's bodies with spikes and tails; bare breasts (P521). One review calls them sirens (P67) | Throw spears or spikes, strangle, strike with the tail (N8, N345, P207) | Several are caught in the boat; most are killed in the locked room, the last goes free (P958, N672) |
 | Crab riders | Giant crabs or spiders with long legs; on each sits a rider, "balls of moss on king crabs" for one Korean player (translated, N658). Players argue whether the rider counts as beast or as enemy (N755, P846) | Pincers, spears and thrown spikes (P164, N823) | One is burned by the cadet Charles, the last falls to the carpenter (P609, P96) |
-| Kraken | Only arms are seen, thicker than a mast | Pulls men into the sea, tears them apart, crushes, breaks the rigging, turns a loaded cannon | Swims off when the captain kills the captives (N672, P259) |
+| Kraken | Only its arms are named (P7, P735, N96) | Pulls men into the sea, tears them apart, crushes, breaks the rigging, turns a loaded cannon | Swims off when the captain kills the captives (N672, P259) |
 
 ## The people
 
@@ -151,7 +153,7 @@ Players don't agree on numbers: three Russians (N490, N913, P958) or two (P392),
 | An old man, called uncle, Xie Yiming° | Formosa | Reaches into the shining chest, chapter IV; burned, electrocuted and poisoned are all accepted | "uncle" | N345, P860, P958 |
 | Liu Fusheng°, guard | Formosa | Shot by order of the captain for a murder he didn't do, chapter III | no name spoken; dress | N755, P609, P958 |
 | Chioh Tan, guard | Formosa | Shoots the second mate; own fate not found | – | P98, P958 |
-| Nunzio° | Italy | Stabbed by the second mate, chapter III | "Signor" | P429, P958 |
+| Nunzio°, by counting the eighth passenger (guess) | Italy | Stabbed by the second mate, chapter III | "Signor" | P429, P958 |
 
 **The four who live** (P327, P487, P530, P958): the surgeon, two women and one officer's steward (N755, P820). A letter speaks of three who are still alive in 1807 (P320), so one of the four has died since. Three other men who fled by boat fly through the air in the kraken scene and drown (P958). N878 counts four people thrown out of a boat who are nevertheless "alive in Africa"; the two reviews disagree on who was in which boat.
 
@@ -214,6 +216,20 @@ Taken together from the reviews. The list in the game is longer; many choices ar
 | Third hidden one, name not found | leave the ship with open fates | about 20 % (N983) |
 
 The numbers fall only from 52 to 45 percent between chapter II and the last fates. Whoever gets past fifteen people mostly stays to the end.
+
+## Languages and updates
+
+| Date | What came |
+|---|---|
+| About 2014 (P46) | A free trial version with the beginning of the game (N31). At that time the maker thought that the question would be how each one died; after the trial it became clear that who they were mattered more (P659) |
+| 18 October 2018 | Release, spoken English, with texts in nine languages: English, French, Italian, German, Spanish, Japanese, Polish, Brazilian Portuguese, Russian (all of today's list that no later update names) |
+| 18 April 2019, version 1.1.108 | Korean, Simplified and Traditional Chinese, small repairs. The maker had planned them for the weeks after release |
+| 24 April 2019, version 1.1.110 | Better Korean, repairs in the Simplified Chinese text, safety copies of saves |
+| 18 October 2019 | PlayStation 4, Xbox One, Switch (titles only) |
+| 14 September 2022, version 1.2.120 | Unity 2017 in place of Unity 5; Ukrainian and Arabic with writing from right to left |
+| Not dated | Faster walking (P67, January 2019 and later) |
+
+Nothing newer was found; the shop page and the reviews up to December 2026 name no later version.
 
 ## Endings
 
