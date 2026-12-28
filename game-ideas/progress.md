@@ -1,6 +1,6 @@
 # Progress
 
-**Now:** 20 waiting, 2 researching, 8 checking, 15 repairing, 23 done, 0 stuck (2026-12-28 21:35)
+**Now:** 20 waiting, 1 researching, 9 checking, 15 repairing, 23 done, 0 stuck (2026-12-28 21:45)
 
 **Taken off the list by the owner on 26 December 2026:** 47 games, listed at the top of `games.md`; 58 stay. State `removed` (the line above doesn't count it): nobody works on them. Their folders stay.
 
@@ -105,7 +105,7 @@
 | 093 | Dying Light | games/093-dying-light | waiting |  | 2026-12-25 | Steam 239140 |
 | 094 | This War of Mine | games/094-this-war-of-mine | waiting |  | 2026-12-25 | Steam 282070 |
 | 095 | Return of the Obra Dinn | games/095-return-of-the-obra-dinn | researching | duet-095-w | 2026-12-28 | Steam 653530; began: writing |
-| 096 | Papers, Please | games/096-papers-please | researching | duet-096 | 2026-12-28 | Steam 239030; began: writing |
+| 096 | Papers, Please | games/096-papers-please | checking | duet-096 | 2026-12-28 | Steam 239030; began: writing; written 28.12.: 1,999 reviews read whole, 15 pictures (web pages not reachable); next: check round 1 |
 | 097 | Outer Wilds | games/097-outer-wilds | done | duet-097-c3 | 2026-12-28 | Steam 753640; began: writing; written 28.12.: 1,997 reviews read, 49 pictures (web pages not reachable); next: check round 1; check 1: 12 gaps; check 1: 12 gaps, all mended, 52 pictures; next: check round 2; check 2: 4 gaps (second repair); check 2: 4 gaps, all mended; next: check round 3; check 3: PASS, 3 small corrections put in; 52 pictures, no web pages, open points in _work/notes.md; done |
 | 098 | Superliminal | games/098-superliminal | done | duet-098-c2 | 2026-12-27 | Steam 1049410; began: writing; written 27.12.: 2,015 reviews read, 62 pictures (web pages not reachable); next: check round 1; check 1: 6 gaps; check 1: 6 gaps, all mended; next: check round 2; check 2: PASS, 14 small corrections put in; 62 pictures, no web pages, open points in _work/notes.md; done |
 | 099 | The Witness | games/099-the-witness | done | duet-099 | 2026-12-28 | Steam 210970; began: writing; written 28.12.: 2,000 reviews saved, read by two writers one after the other; 55 pictures (web pages not reachable); next: check round 1; check 1: 13 gaps; check 1: 13 gaps, all mended; next: check round 2; check 2: 5 gaps (second repair); check 2: 5 gaps, all mended; next: check round 3; check 3: PASS, small corrections put in; 55 pictures, web pages not reachable; open points in _work/notes.md; done |

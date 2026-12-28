@@ -8,7 +8,8 @@
   "title": "Steam store",
   "hash": 3616390953393270788,
   "sheet": 1,
-  "date": "2026-12-25"
+  "date": "2026-12-25",
+  "kept": "001-title-screen.jpg"
  },
  {
   "id": "c002",
@@ -19,7 +20,8 @@
   "title": "Steam store",
   "hash": 16457954478270877828,
   "sheet": 1,
-  "date": "2026-12-25"
+  "date": "2026-12-25",
+  "kept": "002-day-1-empty-booth.jpg"
  },
  {
   "id": "c003",
@@ -30,7 +32,8 @@
   "title": "Steam store",
   "hash": 10557143973591691396,
   "sheet": 1,
-  "date": "2026-12-25"
+  "date": "2026-12-25",
+  "kept": "003-supervisor-visit-day-10.jpg"
  },
  {
   "id": "c004",
@@ -41,7 +44,8 @@
   "title": "Steam store",
   "hash": 1184702788634208368,
   "sheet": 1,
-  "date": "2026-12-25"
+  "date": "2026-12-25",
+  "kept": "004-newspaper-day-1.jpg"
  },
  {
   "id": "c005",
@@ -52,7 +56,8 @@
   "title": "Steam store",
   "hash": 10558283205311639684,
   "sheet": 1,
-  "date": "2026-12-25"
+  "date": "2026-12-25",
+  "kept": "005-four-papers-on-the-desk.jpg"
  },
  {
   "id": "c006",
@@ -63,7 +68,8 @@
   "title": "Steam store",
   "hash": 10274561032992239748,
   "sheet": 1,
-  "date": "2026-12-25"
+  "date": "2026-12-25",
+  "kept": "006-inspect-mode-discrepancy.jpg"
  },
  {
   "id": "c007",
@@ -74,7 +80,8 @@
   "title": "Steam store",
   "hash": 9234251337905123504,
   "sheet": 2,
-  "date": "2026-12-25"
+  "date": "2026-12-25",
+  "kept": "007-end-of-day-budget.jpg"
  },
  {
   "id": "c008",
@@ -85,7 +92,8 @@
   "title": "Steam store",
   "hash": 9700360636211572868,
   "sheet": 2,
-  "date": "2026-12-25"
+  "date": "2026-12-25",
+  "kept": "008-access-permit-and-search-photo.jpg"
  },
  {
   "id": "c009",
@@ -96,7 +104,8 @@
   "title": "Steam store",
   "hash": 1211715043107365120,
   "sheet": 2,
-  "date": "2026-12-25"
+  "date": "2026-12-25",
+  "kept": "009-arrest-ending.jpg"
  },
  {
   "id": "c010",
@@ -107,7 +116,8 @@
   "title": "Steam store",
   "hash": 6963324591342268580,
   "sheet": 2,
-  "date": "2026-12-25"
+  "date": "2026-12-25",
+  "kept": "010-six-papers-late-day.jpg"
  },
  {
   "id": "c011",
@@ -118,7 +128,8 @@
   "title": "Steam store",
   "hash": 11140386617064329380,
   "sheet": 2,
-  "date": "2026-12-25"
+  "date": "2026-12-25",
+  "kept": "011-jorji-drawn-passport.jpg"
  },
  {
   "id": "c012",
@@ -129,7 +140,8 @@
   "title": "Steam store",
   "hash": 5765127320726941744,
   "sheet": 2,
-  "date": "2026-12-25"
+  "date": "2026-12-25",
+  "kept": "012-endless-mode-menu.jpg"
  },
  {
   "id": "c013",
@@ -140,7 +152,8 @@
   "title": "Steam store",
   "hash": 10821656012567777420,
   "sheet": 3,
-  "date": "2026-12-25"
+  "date": "2026-12-25",
+  "kept": "013-wall-runner-attack.jpg"
  },
  {
   "id": "c014",
@@ -151,7 +164,8 @@
   "title": "Steam store",
   "hash": 1211727855150575616,
   "sheet": 3,
-  "date": "2026-12-25"
+  "date": "2026-12-25",
+  "kept": "014-labour-lottery-intro.jpg"
  },
  {
   "id": "c015",
@@ -162,6 +176,7 @@
   "title": "Steam store",
   "hash": 14898702354710048900,
   "sheet": 3,
-  "date": "2026-12-25"
+  "date": "2026-12-25",
+  "kept": "015-diplomat-with-authorisation.jpg"
  }
 ]
