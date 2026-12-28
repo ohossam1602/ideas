@@ -7,7 +7,7 @@
 ### 1. Kindness has a price
 
 - **Why:** The choice is made with the same stamp as the work, and it costs money your family needs. No menu says "good" or "bad".
-- **What exactly:** The wife without a permit, the mother and her son, the victim and the pimp, the father and the murderer, orders of the superior, the secret order.
+- **What exactly:** The wife without a permit, the mother and her son, the victim and the pimp, the father and the murderer, orders of the superior, the secret order. Kindness can also be wrong: in P580 the woman let in out of pity blows herself up and kills three.
 - **How often:** 310 of 1,000, the most named reason.
 - **Quotes:** "Do you let through a person needing medical treatment but missing papers, or do you reject her in order to feed your family." (P577). "It’s a game that challenges you not just as a player, but as a person" (P815).
 - **For a new game:** Put choices into the everyday action. A cost in time or money makes them real; a speech does not.
@@ -71,7 +71,7 @@
 ### 9. Jorji and the black humour
 
 - **Why:** In a hard world one person is always in good mood. He gives the player a friend and the days a running joke.
-- **What exactly:** Drawn passport, cheerful arrests, help at the end; also excuses of the caught and remarks about the wall.
+- **What exactly:** Drawn passport, no grudge after an arrest (P76), help at the end; also excuses of the caught and remarks about the wall.
 - **How often:** 136 of 1,000 praise humour or characters. At least 49 thumbs-up and 8 thumbs-down reviews name him (word search in Latin and Cyrillic letters; other scripts not counted).
 - **Quotes:** "Jorji is best, Jorji is family" (P881). "one of the characters, Jorji, is a light in an otherwise bleak world and it made me smile" (N100, a thumbs-down).
 - **For a new game:** One returning guest who fails with charm is worth more than ten plot lines.
@@ -118,4 +118,4 @@
 
 ## What even the critics liked
 
-Thumbs-down reviews often praise first: the idea, the style, the title music, Jorji (N100, N495, N581, N732). The core complaint is nearly always the doing, not the world. That tells where a better game must work.
+Thumbs-down reviews may well praise first: the idea, the style, the title music, Jorji (N100, N495, N581, N732). The two biggest complaints, boredom and work (09-1, 09-2), are about the doing, not the world. That tells where a better game must work.

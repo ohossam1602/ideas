@@ -17,18 +17,19 @@ A dirty old office computer of the eighties, painted with few dark colours, in w
 | Where | Colours | Effect | Picture |
 |---|---|---|---|
 | Title | Black, white, dark red, dark green | Flag and threat | `001-title-screen.jpg` |
-| Yard | Cold greys, dark blue guards, one green guard later | Concrete, winter | `003-supervisor-visit-day-10.jpg`, `008-access-permit-and-search-photo.jpg`, `010-five-papers-late-day.jpg` |
+| Yard | Cold greys, dark blue guards, later one green guard, the friend Sergiu (05) | Concrete, winter | `003-supervisor-visit-day-10.jpg`, `008-access-permit-and-search-photo.jpg`, `010-five-papers-late-day.jpg` |
 | Booth | Black-brown, dull olive counter, copper loudspeaker | Worn metal | `002-day-1-empty-booth.jpg` |
 | Faces | Two or three tones of one odd colour: green, blue, rust | Strange, tired, no two alike | `003-supervisor-visit-day-10.jpg`, `005-four-papers-on-the-desk.jpg`, `010-five-papers-late-day.jpg` |
 | Papers | One light colour per kind | Found at a glance | `005-four-papers-on-the-desk.jpg`, `010-five-papers-late-day.jpg`, `015-diplomat-with-authorisation.jpg` |
 | Alarm | Pure red for the button, seals, minus lines | Always means "careful" | `006-inspect-mode-discrepancy.jpg`, `007-end-of-day-budget.jpg` |
 | Night page | Black, white, dark red, dark green | Emptiness | `007-end-of-day-budget.jpg` |
 
-The colour of a face says nothing about race or health; it is a stage light. That lets the game make many people from few parts.
+The colour of a face seems to say nothing about race or health; it works like a stage light, and helps to make many people from few parts (our reading).
 
 ## Shapes that tell
 
 - **Papers.** Edge and layout do the work: wavy edge = permit, straight pink = work pass, punched hole = supplement, dashed yellow rim = vaccination, blue sheet with a strip of small print at the side = diplomat (`005-four-papers-on-the-desk.jpg`, `010-five-papers-late-day.jpg`, `015-diplomat-with-authorisation.jpg`). A corner is enough to find each one in a pile.
+- **Passports.** Every state has its own frame colour and mark: plum with two spears (`006-inspect-mode-discrepancy.jpg`, `015-diplomat-with-authorisation.jpg`), red with a bird and the photo at the right (`005-four-papers-on-the-desk.jpg`), dark blue with a crest between bars (`010-five-papers-late-day.jpg`). The table stands in 02.
 - **Seals.** Round and square red shields for the Ministry of Admission, violet with a hammer for Labor, orange star for the council (`011-jorji-drawn-passport.jpg`, `005-four-papers-on-the-desk.jpg`, `015-diplomat-with-authorisation.jpg`).
 - **The supervisor.** A tall red cap, a moustache, eyes in shadow: power by hat (`003-supervisor-visit-day-10.jpg`).
 - **The smuggler.** Bald head, white stubble, red pullover, half a smile (`011-jorji-drawn-passport.jpg`).
@@ -37,7 +38,7 @@ The colour of a face says nothing about race or health; it is a stage light. Tha
 
 ## Movement and effects
 
-Seen in pictures: inspect mode darkens everything and puts light frames around the two things (`006-inspect-mode-discrepancy.jpg`); an attack darkens the desk and leaves only the yard and the weapon drawer (`013-wall-runner-attack.jpg`); muzzle flash is a white dash (`013-wall-runner-attack.jpg`). From words only: shutter, passports sliding over the counter, travellers walking away through the yard, guards leading people off, people embracing at the barrier (P364).
+Seen in pictures: inspect mode darkens everything and puts light frames around the two things (`006-inspect-mode-discrepancy.jpg`); an attack darkens the desk and leaves only the yard, the open drawer with dart rifle and three darts, and the closed one of the second rifle; a black square with cross lines is the aim (`013-wall-runner-attack.jpg`); muzzle flash is a white dash (`013-wall-runner-attack.jpg`). From words only: shutter, passports sliding over the counter, travellers walking away through the yard, guards leading people off, people embracing at the barrier (P364).
 
 ## Camera, proportions, materials, light
 
@@ -65,7 +66,7 @@ Several pixel letters: plain for bulletins, thin and tall for headings, typewrit
 | Money page | One column, red minus lines, round OK badges for people | `007-end-of-day-budget.jpg` |
 | Endless menu | Three words, three lines, difficulty as piles of paper | `012-endless-mode-menu.jpg` |
 | Ending | One drawing, one sentence, "Next" | `009-arrest-ending.jpg` |
-| Lottery card | Poster with fist, hammer and rays | `014-labour-lottery-intro.jpg` |
+| Lottery card | Round emblem: black fist with a hammer on an orange disc, the words in a ring around it | `014-labour-lottery-intro.jpg` |
 
 ## Not for ours
 

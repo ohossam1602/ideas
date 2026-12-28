@@ -3,12 +3,13 @@
 ## State
 - 2026-12-28: finished by the writer. All 1,999 review texts read whole and coded, 15 pictures kept, 11 searches made, files 00 to 12 written, `gm check` clean, `gm quotes` looked through (what is left are texts read from picture 012 and one title of a search result).
 - Codes per review: review-codes-negative.txt, review-codes-positive.txt (letter key in line 1 of each and in 12).
-- Not yet checked by a second person.
+- Check 1 (2026-12-28): 12 gaps, report in checks/096-1.md. First repair the same day: all 12 mended, small things too; no web search used, no page opened. 31 exact rows put in, the rest by hand after reading about 100 reviews again (most of them whole) and 11 pictures. Not yet checked a second time.
+- Found in the repair beyond the report: first attack at the end of day 2 (P120); the pimp's papers perfect for P338 and N743, faulty for P23 and P39; better flat = higher rent (P625); good home for the family in ending 19 (P721); Sergiu's attack on the day he arrives (P250, N905); short film named in 26 reviews; Obra Dinn preferred by 10 of 12.
 
 ## Problems and blockers
 - No outside website can be opened from this computer (network settings): no wiki, guide, press review, interview, video or further picture. Only 15 pictures, all from the Steam store.
 - Store text saved by the collector is cut after the minimum system requirements (recommended ones missing). Six hidden achievements have no name in the saved list; their names come from one player (P813).
-- Not found: prices of three booth shortcuts, rents of the better flats, rent before day 4, full city lists, age rating, exact days of some events (list in 12).
+- Not found: prices of three booth shortcuts, rents of the better flats, rent before day 4, rent at the start for certain (N813 says 20), full city lists (six names known, table in 02), looks of the Antegrian, Imporian and Republian passport, how a bribe is refused, how many days without food or heat a person lasts, which button fires the rifle, what "x4" in picture 007 and the numbers in 012 mean, the audit's result in ending 20, age rating, exact days of some events (list in 12).
 - Worth doing when websites are allowed: compare the calendar and endings tables in 02 with a wiki, add press opinions to 08 and 09, look for pictures of the day tree, bomb, fingerprints and endings.
 
 ## Facts from the reviews (number = review)

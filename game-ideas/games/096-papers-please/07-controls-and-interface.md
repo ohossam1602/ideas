@@ -11,7 +11,9 @@ Everything can be done with one mouse button: click and drag (P85, P537).
 | Inspect mode | Red button | Space, after buying | `007` |
 | Stamp bar | Handle at the right edge | Tab, after buying | `007` |
 | Rulebook page | Click tabs or headings | bookmark, after buying | `003` |
-| Double click for inspect | | after buying | Starts by accident, can't be switched off (N810, N586) |
+| Double click for inspect | | after buying | Starts by accident, can't be switched off (N586) |
+| Weapon, only in an attack | Drag the key to its lock at the right edge, then aim in the yard with the mouse | none found | The key would not follow for N379 and N513; steps in 01 |
+| Seize a passport | Drop it into the drawer at the bottom edge of the desk | none | Its catching area was made larger in the 2022 test version (Steam news 2022-11-27) |
 | Pause and options | | Esc | P588 |
 
 Keys cannot be changed; one player keeps mixing up Tab and Space (N92). In the patch of March 2023 the time for a double click was raised from 0.15 to 0.2 seconds.
@@ -47,7 +49,7 @@ Language, date format (P151), full screen or window, nudity on or off (P494, P58
 | After the engine change (March 2023) | Slow animation at very high frame rates (N733), mended in 1.4.11 | Steam news |
 | Mac | Old version stopped on new systems (N464 in 2019, N529 in 2020, N690 in 2022); newer one runs, trackpad poor (N803, 2024) | reviews |
 | Linux | Achievements didn't work in the native version (P508, 2020); fine in 2024 (P824) | reviews |
-| Steam Deck | Marked "Verified", but 11 of the 14 reviews that name it are negative (2023 to 2026): cursor stuck, no real buttons, tiny text (N766, N804, N838, N913, N947, N954). Works by touch (P853) or for the patient (P781, P795, P880) | reviews |
+| Steam Deck | Marked "Verified", but 11 of the 14 reviews that name it are negative (2023 to 2026): cursor stuck, no real buttons, tiny text (N766, N804, N838, N913, N947, N954). Runs well for P795 and P880, only by touch for P853, playable but worse than with a mouse for P781 | reviews |
 | Phones | Own version since 2022; the maker wrote about "Cramming 'Papers, Please' Onto Phones" (title of a search result, page not opened) | 12 |
 
 ## Accessibility

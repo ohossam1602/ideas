@@ -45,9 +45,9 @@ The network settings of this computer refuse every website but the saved Steam m
 |---|---|
 | Press opinions apart from the figure 85 | Steam, reviews |
 | Pictures beyond 15; none of the day tree, bomb, fingerprints, map, endings of flight and order | Steam |
-| Exact day for some rules (fingerprints, supplement, Altan passports, Impor ban, Sergiu's reunion) | reviews, all days searched |
-| Full lists of cities, districts, random names | reviews name only a few |
-| Prices of three booth shortcuts, rents of better flats, rent before day 4 | reviews, pictures, patch notes |
+| Exact day for some rules (fingerprints, supplement, Altan passports, Impor ban, Sergiu's reunion, the woman with the bomb of P580) | reviews, all days searched |
+| Full lists of cities, districts, random names | reviews and pictures name only a few: East and West Grestin, Vedor (`006`), Shingleton (`010`), Tsunkeido (P394, state not told), one Arstotzkan city in Chinese letters (P783), the districts Altan and Nirsk (P76, P364); the table of passports in 02 holds them |
+| Prices of three booth shortcuts, rents of better flats, rent before day 4 for certain (N813 says 20) | reviews, pictures, patch notes |
 | Wording of the endings beyond a few lines | reviews |
 | Age rating, length of development, budget | Steam, reviews, search titles |
 | How the phone version is laid out | only the title of the maker's article |
@@ -105,7 +105,7 @@ The network settings of this computer refuse every website but the saved Steam m
 | V, U | Look 113, music and sound 99 | | 08-8 |
 | P | Price, one maker | 29 | 08-13 |
 
-Drawbacks named inside thumbs-up reviews: repetitive 71, stress or time 42, like work 31, handling 14, hard to read 14, short 11, faults 4; together 155 reviews name at least one.
+Drawbacks named inside thumbs-up reviews: repetitive 71, stress or time 42, like work 31, handling 14, hard to read 14, short 11, faults 4; together about 155 reviews name at least one (153 to 157 in the code file, depending on which of the small letters are counted).
 
 ### Word searches used for a count
 
@@ -118,6 +118,7 @@ Searched in the text of all 1,999 reviews, large and small letters alike.
 | Beholder (10) | beholder | 17 (10 down, 7 up) |
 | Return of the Obra Dinn (10) | obra dinn, 奥伯拉丁, オブラディン | 16 (12 down, 4 up) |
 | This War of Mine (10) | this war of mine; N310 added by reading | 6 and 1 |
+| Short film (00) | short film, short movie, and the words for it in Russian, Chinese, Japanese, Korean, Polish, Portuguese, German, French, Spanish, Turkish; each hit read | 26 (3 down, 23 up): N523, N916, N979, P201, P234, P249, P316, P352, P353, P355, P358, P366, P423, P452, P490, P498, P509, P515, P524, P569, P580, P600, P695, P766, P769, P840 |
 | Politics (05) | politic, propaganda, communis | 88 (30 down, 58 up) |
 
 ## Where sources disagree
@@ -132,5 +133,11 @@ Searched in the text of all 1,999 reviews, large and small letters alike.
 | The supervisor's lover | arrest if detained (P214, P530), also if refused (P507) | both named |
 | Length of the story | 30 days (N92, P68), 31 (N495, P52, P214 and others) | 31 |
 | First message of the order | day 7 (P178), day 8 (P214, P530) | both named |
-| Meeting of Sergiu and Elisa | day 16 (N793), some days after 17 (P364) | not dated |
+| Meeting of Sergiu and Elisa | day 16 (N793), day 23 at the earliest by the count in P364 | about day 23 |
+| When the audit is told | four days before the end (N495), day 30 (P178) | both named |
+| First attack after Sergiu's arrival | the next day (P364), the same day (P250, N905) | both named |
+| Rent at the start | 20, more after a few days (N813); 20 still on day 17 (`007`) | open |
+| The pimp's papers | perfect (P338, N743), a fault in them (P23, P39) | both named |
+| What the wife of day 5 lacks | entry permit (P8, P23, P39), valid passport (P27), any passport (P557) | all named |
+| Real bullets when the darts are gone | P148; P214 and P569 tell of a second, deadly rifle later on (day 23) | named as one voice |
 | Number of tasks | five (P530), seven favours (P813) | five that count |

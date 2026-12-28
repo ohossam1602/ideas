@@ -24,7 +24,7 @@ The money page of day 17 is the only exact proof (`007-end-of-day-budget.jpg`): 
 | **All needs** | **50** |
 | Medicine for one sick person | 5 (P151) |
 
-At 5 credits a person that means **10 people a day** just to stand still, without fines. A player works out the same number (N813). The rent goes up once on day 4 (Steam news 2023-03-12); how much it was before is not found. The rents of better flats are not found either.
+At 5 credits a person that means **10 people a day** just to stand still, without fines. A player works out the same number, and 11 once the rent has gone up (N813). The rent goes up once on day 4 (Steam news 2023-03-12). How much it was before is unclear: N813, who never got past day 7, counts 20 for rent at the start and more after a few days, while `007` shows 20 on day 17 in a class 8 flat, and P343 names 20 for the poorest flat. Better flats cost more (P625); how much is not found. Who can't pay the higher rent moves back to the first flat (P250).
 
 | Player | People a day | Result by this sum (guess) |
 |---|---|---|
@@ -35,7 +35,7 @@ At 5 credits a person that means **10 people a day** just to stand still, withou
 
 ## The great trick: every other day
 
-Food one day, heat the next; medicine at once. Nearly every tip list in the reviews says it (P57, P151, P468, P530, P813, P879, P967, P995). Nobody dies, and need falls from 50 to about 35 a day. As a rule for a game this is a weak point: the feared choice between hunger and cold turns into a timetable. "En el momento en que entendes que alimentar a tu familia todos los dias es opcional la vida se hace mas sencilla" (P830; "once you see that feeding your family every day is optional, life gets simpler", translated).
+Food one day, heat the next; medicine at once. At least eight reviews give it as a tip (P57, P151, P468, P530, P813, P879, P967, P995). The family gets through, though usually the son falls ill now and then (P57, P530), so 5 credits for medicine come on top; need falls from 50 to about 35 a day. What happens to those who leave out more stands in 01, "Rent, food, heat, medicine". As a rule for a game this is a weak point: the feared choice between hunger and cold turns into a timetable. "En el momento en que entendes que alimentar a tu familia todos los dias es opcional la vida se hace mas sencilla" (P830; "once you see that feeding your family every day is optional, life gets simpler", translated).
 
 A darker trick: fewer mouths cost less. "the game never rewards you for protecting more than one family member, and you're better off letting everyone die early" (P835). For the flight, though, everybody left alive must be paid for.
 
@@ -44,20 +44,21 @@ A darker trick: fewer mouths cost less. "the game never rewards you for protecti
 | Source | Amount | When | Risk |
 |---|---|---|---|
 | Arrests | 5 for each two | from about day 8 | The guard pays late (P178) |
-| Good shots | 20, or 10 for a miss | from day 15 | N860 |
-| Bribes | 5 to 10, watch | all the time | Uses up a free mistake |
+| Good shots | 20, or 10 for a miss (N860) | from day 15 | An attack ends the day early |
+| Bribes | 5 to 10, once 20 (P499), a watch | all the time | Uses up a free mistake |
 | The order's gift | 1,000, then 2,000 if burnt | day 11 on | Neighbours report you, the money is taken; arrest on day 15 if you refuse the helper (P214) |
 | Cards for engineers | not found | day 16 | None |
 | Niece's savings | not found | after she is taken in | 40 to pay first |
+| Sergiu and Elisa, both alive until they have met | not found; a sure gain for P468, a lot for N891 | about day 23 (02) | A citation for her missing papers; three attackers the same day (P813, P364) |
 | Bomb parts | not found | day 15 | A share is promised (P99) |
 | The smuggler | $40 | last days | None (P173) |
 | Easy mode | 20 a day | always | None |
 
 ## Spending that matters and spending that doesn't
 
-- **Shortcuts** for the booth: the first ones save real seconds; the last one is called useless by three players and can't be switched off (P530, P114, N810). Many dislike that comfort must be bought at all (N95, N158, N955, 09-6).
-- **Flats**: 100 credits each step. Seen from the story's end a waste. N495: "spent a large sum on a housing upgrade that I later read online was pointless or even detrimental". The only gain found is an achievement (P50, P813).
-- **The flight**: the true use of savings, told only four days before the end (N495). About 25 credits a head; 150 for six people (P173); plus a seized Obristan passport for each, and each seizure costs a citation (N495).
+- **Shortcuts** for the booth: the first ones save real seconds; the last one is of little or no use to two players (P530, P114) and a nuisance to a third, who can't switch it off (N586). At least nine reviews dislike that comfort must be bought at all (09-6), such as N95, N158 and N955.
+- **Flats**: 100 credits each step, offered only to those with more than 20 credits (P813), and then more rent (P625). Seen from the story's end a waste. N495: "spent a large sum on a housing upgrade that I later read online was pointless or even detrimental". The only gain found is an achievement (P50, P813).
+- **The flight**: the true use of savings, told only four days before the end (N495). About 25 credits a head; 150 for the whole family with the niece (P173; that makes six people by our count); plus a seized Obristan passport for each, and each seizure costs a citation (N495).
 
 ## How the days raise the load
 

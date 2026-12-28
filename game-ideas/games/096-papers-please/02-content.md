@@ -1,6 +1,6 @@
 # Papers, Please: everything in it
 
-The outside guides could not be opened, so these tables are built from player reviews, patch notes, Steam and the 15 pictures. Where sources disagree both are named. The calendar is firm: the first bulletin is dated 23 November 1982 (`002`), so day n is 22 November plus n. Three pictures with known days agree (`011` day 4, `015` day 8, `003` day 10).
+The outside guides could not be opened, so these tables are built from player reviews, patch notes, Steam and the 15 pictures. Where sources disagree both are named. The calendar is firm: the first bulletin is dated 23 November 1982 (`002`), so day n is 22 November plus n. Three pictures with known days agree (`011` day 4, `015` day 8, `003` day 10); so `006` is day 14, `013` day 25 and `010` day 26.
 
 ## Calendar of the 31 days
 
@@ -9,8 +9,8 @@ Main sources: P178 (a diary day by day), P214 and P722 (endings with days), P530
 | Day | Date | New rule or paper | Story |
 |---|---|---|---|
 | 1 | 23 Nov | Only citizens of Arstotzka | The border opens after six years of war and closure |
-| 2 | 24 Nov | Foreigners with a passport; inspect mode (P143) | |
-| 3 | 25 Nov | Entry ticket (P537) | The old smuggler comes without a passport (P99) |
+| 2 | 24 Nov | Foreigners with a passport; inspect mode (P143) | Near the end of the shift a man jumps the border and throws a grenade at the guards (P120; the day is our reading, the ticket comes the next morning) |
+| 3 | 25 Nov | Entry ticket (P537), more guards in the yard (P120) | The old smuggler comes without a passport (P99) |
 | 4 | 26 Nov | Entry permit instead of ticket, seals (about) | His hand-drawn passport; a mother who hasn't seen her son for six years (P813, N711); rent goes up (Steam news 2023-03-12) |
 | 5 | 27 Nov | | A husband with good papers, his wife behind him with bad ones (P813) |
 | 6 | 28 Nov | Work pass in use (`005`) | The night club card (`005`) |
@@ -18,29 +18,29 @@ Main sources: P178 (a diary day by day), P214 and P722 (endings with days), P530
 | 8 | 30 Nov | Diplomatic authorization in use (`015`) | Hooded man: card for Corman Drex (P530); the guard offers a share for arrests (P178) |
 | 9 | 1 Dec | Search of everyone from one state (N843) | More papers from the order (P214) |
 | 10 | 2 Dec | | First visit of the supervisor, first plaque (`003`, P214) |
-| 11 | 3 Dec | About now all Kolechians refused (P178) | Attack; agent 1; gift of 1,000 credits; the smuggler comes with good papers (P530, P214, P813) |
-| 12 | 4 Dec | | The investigator asks about the order (P214); an engineer's boss leaves cards (P813); class 7 flat offered |
-| 13 | 5 Dec | Wanted sheet in use about now (`006`) | |
-| 14 | 6 Dec | | Agent 2 (P530); the ministry of income takes unexplained money (P178) |
-| 15 | 7 Dec | Dart rifle (P178) | A bomb on the desk (P99, P214; P369 says 14); the sister is arrested, the niece needs a home (P178) |
+| 11 | 3 Dec | About now all Kolechians refused (P178) | Attack (P178; in P120 the grenade falls beside the smuggler, who has just been let in); agent 1; gift of 1,000 credits; the smuggler comes with good papers (P530, P214, P813) |
+| 12 | 4 Dec | | The investigator asks about the order (P214); an engineer's boss leaves cards (P813); class 7 flat offered to those with more than 20 credits (P813) |
+| 13 | 5 Dec | Nothing found | Nothing found |
+| 14 | 6 Dec | Wanted sheet in use (`006`, dated 6 December) | Agent 2 (P530); the ministry of income takes unexplained money (P178) |
+| 15 | 7 Dec | Dart rifle (P178) | More attacks (P178); a bomb on the desk (P99, P214; P369 says 14); the sister is arrested, the niece needs a home (P178) |
 | 16 | 8 Dec | | The engineer's boss pays (P813) |
-| 17 | 9 Dec | United Federation refused, epidemic (P178) | Agent 3; the new guard Sergiu (P364); class 6 flat offered |
-| 18 | 10 Dec | Kolechians allowed again (P178) | |
+| 17 | 9 Dec | United Federation refused, epidemic (P178) | Agent 3; the new guard Sergiu (P364), who can die in an attack on this very day (P250, N905); class 6 flat offered (as above) |
+| 18 | 10 Dec | Kolechians allowed again (P178) | An attack the day after Sergiu's arrival (P364) |
 | 19 | 11 Dec | | The son's birthday (`007` says "in 2 days" on day 17) |
 | 20 | 12 Dec | | Second visit of the supervisor, who asks a favour for a lady; poison task (P214, P530) |
 | 21 | 13 Dec | United Federation allowed again; Kolechians searched (P178) | A man leaves a watch (P813); an attack that can kill the player (P214) |
-| 22 | 14 Dec | | Class 5 flat offered (P813) |
-| 23 | 15 Dec | Sniper rifle (P214) | The man in red; the watch is fetched |
+| 22 | 14 Dec | | Class 5 flat offered (as above, P813) |
+| 23 | 15 Dec | Sniper rifle (P214) | The man in red; the watch is fetched; at the earliest now Elisa arrives, and three attackers after her (counted from P364, see below) |
 | 24 | 16 Dec | Vaccination paper in use (P178) | |
-| 25 | 17 Dec | | The supervisor's lady comes (P214); the love letter (P813) |
+| 25 | 17 Dec | | The supervisor's lady comes (P214); the love letter (P813); an attack in the yard (`013`, dated 17 December) |
 | 26 | 18 Dec | Five papers and sheets at once (`010`) | Arrest if she was turned away or detained |
 | 27 | 19 Dec | | The Kolechian diplomat (P530) |
 | 28 | 20 Dec | | The smuggler shows the way out (P178) |
-| 29 | 21 Dec | Passports of all citizens are seized, the player's too (P178) | The child-murderer and the father (P813); flight possible until day 31 |
-| 30 | 22 Dec | | Third visit of the supervisor; the audit is announced (P178) |
+| 29 | 21 Dec | Passports of all citizens are seized, the player's too (P178) | The serial killer and the father (P813); flight possible until day 31 |
+| 30 | 22 Dec | | Third visit of the supervisor; the audit is announced for the next day (P178; N495 heard of it four days before the end) |
 | 31 | 23 Dec | | The last attack; endings 13 to 20 |
 
-Not dated in any source: the meeting of Sergiu and Elisa (a few days after day 17 in P364, day 16 in N793), the seizure of passports from the Altan district (before the general one, P76), the trade ban on Impor (one day, P475, P478), fingerprints, the identity supplement.
+Not dated in any source: the meeting of Sergiu and Elisa (P364: met on 17, attack on 18, thanks on 19, "the next few days" quiet, another attack, two days later her arrival; if that second attack is the one of day 21, she comes on day 23, hardly earlier; N793 says day 16, which doesn't fit), the seizure of passports from the Altan district (before the general one, P76; the drawer for them stands in the picture of day 25, `013`, and not yet in that of day 14, `006`, so it began between the two: our reading), the trade ban on Impor (one day, P475, P478), fingerprints, the identity supplement.
 
 ## Modes
 
@@ -52,23 +52,39 @@ Not dated in any source: the meeting of Sergiu and Elisa (a few days after day 1
 | Endless: Perfection | "Game over at first penalty. Earn dwindling points." | `012` |
 | Endless: Endurance | "Play until balance goes negative. Avoid penalties." | `012` |
 
-Each endless mode has four sets of papers of rising number, so twelve boards with online ranking. Endless opens with a code given by ending 20 (P138, P214); players pass the code around, and it is the same for all (P563, P600). Travellers there are pure chance, without stories (P557, P649). The first page of the ranking was full of cheaters in one report (P435).
+Each endless mode has four sets of papers of rising number, so twelve boards with online ranking. Under the sets stand numbers (14, 20, 17 and 6 in `012`); what they mean is not found (perhaps the best result so far; guess). Endless opens with a code given by ending 20 (P138, P214); players pass the code around, and it is the same for all (P563, P600). Travellers there are pure chance, without stories (P557, P649). The first page of the ranking was full of cheaters in one report (P435).
 
 ## Papers
 
 | Paper | Who | What to check | Look |
 |---|---|---|---|
-| Passport | Everybody | Picture, sex, birth, city of issue, expiry, number | Seven kinds, own colour, crest and layout each (P343) |
+| Passport | Everybody | Picture, sex, birth, city of issue, expiry, number | Seven kinds, own colour, crest and layout each (P343); table below |
 | Entry ticket | Foreigners, first days | Date | Not in a picture; soon replaced (P85) |
 | Entry permit | Foreigners | Name, number, purpose, length, enter-by date, seal | Green, wavy edge (`005`) |
 | Work pass | Workers | Name, field, end date, seal of the Ministry of Labor | Pink, violet hammer seal (`005`) |
-| Diplomatic authorization | Diplomats | Name, number, list of states, seal | Pale blue, orange seal (`015`) |
+| Diplomatic authorization | Diplomats | Name, number, list of states, seal; "This document has no expiry" stands on it | Pale blue, orange star seal, "Council of Nations - Seven Member Forum" up the side (`015`) |
 | ID card | Citizens | Name, district, birth, height, weight, picture | Violet in the menu picture (`012`) |
 | Identity supplement | Foreigners, later | Height, weight, description, thumb print, expiry | Beige with a punched hole (`010`) |
 | Vaccination certificate | From the epidemic on | Name, number, kind (polio, N157), date | Yellow (`010`) |
 | Access permit | Very late | Joins permit and supplement: nationality, height, weight, appearance, enter-by date | Pale green (`008`, dated 2 March 1983, so probably endless mode; guess) |
 | Asylum paper | Refugees | Named only in passing | P151 |
 | Press pass | Journalists | Not valid for entry; they try anyway | P51 |
+
+### The passports that can be seen
+
+Each opens upwards: a blank field "Entry visa" for the stamp above, the holder's data below.
+
+| State | Frame | Marks | Picture of the holder | Cities named | Source |
+|---|---|---|---|---|---|
+| Kolechia | Plum | A spear at each side of the visa field; state's name at the right under the fold | Left | Vedor, West Grestin | `006`, `008`, `015` |
+| Obristan | Red | A white bird above the visa field; state's name on a dark bar | **Right** | Not readable | `005` |
+| United Federation | Dark blue | Crest between bars above the visa field; name in the middle between bars | Left | Shingleton | `010` |
+| Arstotzka | Dark green cover with a pale winged crest | Inside not in a picture | | East Grestin is its half of the town (Steam); one more city only in Chinese letters (P783) | sign in `007` |
+| Antegria | Not in a picture | Its name stands at the bottom, as with no other (P887) | | Not found | P887 |
+| Impor, Republia | Not in a picture | Not found | | Not found | |
+| "Cobrastan" | Red, drawn by hand | "Stamp here", "MEN" | Left | "Bestburg" | `011` |
+
+The dark blue cover with a white crest on the counter in `013` looks like the United Federation's (our reading). Tsunkeido is one more city, state not told (P394). On the evening page of day 17 the green passport stands with "x4" beside it (`007`); what it counts is not said (guess: the passports of the four relatives).
 
 ## Other sheets and things on the desk
 
@@ -79,7 +95,7 @@ Bulletin, rulebook (basic rules, map, booth, documents, later confiscation, P343
 | State | What reviews say |
 |---|---|
 | Arstotzka | Own state; citizens need an ID card; districts Altan and Nirsk are named (P76, P364). Capital not found |
-| Kolechia | Enemy of the Six-Year War, other half of Grestin; attackers come from there; refused, then searched |
+| Kolechia | Enemy of the Six-Year War, other half of Grestin (West Grestin, `015`); attackers come from there; refused, then searched |
 | Obristan | Cold land to the north, reached by train (P550); goal of the flight; its slogan is as loud as the old one (P530, P655) |
 | Antegria | Its passport has the name at the bottom (P887) |
 | Impor | Trade quarrel, one-day ban |
@@ -92,13 +108,13 @@ Bulletin, rulebook (basic rules, map, booth, documents, later confiscation, P343
 | Name | Role | Source |
 |---|---|---|
 | Jorji Costava | The smuggler who always comes back | `011`, P99, P530 |
-| Calensk | Guard; shares the arrest money, handles the bomb | P99 |
-| Sergiu | New guard from the player's home district | P364 |
+| Calensk | Guard who handles the bomb; perhaps the same one who shares the arrest money (guess, no review names that one) | P99 |
+| Sergiu | New guard from the player's home district, dressed in green | P364, P873, N891 |
 | Elisa | His love from Kolechia | P364, P76 |
 | Dimitri | The supervisor in red | N672, P932, `003` |
 | Shae Piersovska | His lover | P214 |
 | Vonel | Investigator who hunts the order | N672, P813, P583 |
-| The hooded man | Messenger of EZIC | P530 |
+| The hooded man | Masked messenger of EZIC | P530, P214, P557 |
 | Corman Drex | Receives the first card | P530 |
 | Mikhail Saratov, Stepheni Graire, Marie Escalli | Agents to let in | P530, P813 |
 | Khaled Istom | To be poisoned | P530, P813 |
@@ -130,7 +146,7 @@ Written lists agree with each other (P214, P722).
 
 | No. | How | Day |
 |---|---|---|
-| 1 | Debt | 1 to 31 |
+| 1 | Debt; the most frequent end, says P316 | 1 to 31 |
 | 2 | Whole family dead | 4 to 31 |
 | 3 | Give the investigator all papers of the order | 12 |
 | 4 | Keep the gift, then refuse the order's helper | 15 |
@@ -140,7 +156,7 @@ Written lists agree with each other (P214, P722).
 | 8 | Shoot a guard, dart | from 16 |
 | 9 | Shoot the man in red, sniper rifle | 23 |
 | 10 | Shoot the man in red, dart | 23 |
-| 11 | Wrong things on the wall at the second and third visit | 30 |
+| 11 | Wrong things on the wall at the second and third visit. Way out: hang things up or take them down while the supervisor is still walking up (P214, P722) | 30 |
 | 12 | Detain the supervisor's lover (P507: refusing was enough) | 26 |
 | 13 | Fewer than four tasks; wall blown up; only one attacker stopped | 31 |
 | 14 | Four tasks or more, but the attackers are stopped and the wall stands | 31 |
@@ -176,8 +192,8 @@ The other six achievements are hidden on Steam; P813 names them: Too Honest (end
 | Booth: Space key for inspect mode | Not found | Shortcut | `007`, N92 |
 | Booth: Tab key for the stamp bar | Not found | Shortcut | `007`, N92 |
 | Booth: bookmark for the rulebook | Not found | Jump to a page | `007` |
-| Booth: double click for inspect mode | 5 credits | Called useless or a nuisance | P530, P114, N810, N586 |
-| Flat class 7, 6, 5 | 100 each | Higher rent; one achievement; nothing else found | P813, P50 |
+| Booth: double click for inspect mode | 5 credits | Called useless or a nuisance | P530, P114, N586 |
+| Flat class 7, 6, 5 | 100 each | Offered from day 12, 17 and 22 on, each only once more than 20 credits are saved (P813); a better flat costs more rent (P625); who can't pay that falls back to the first flat (P250); one achievement; nothing else found | P813, P625, P250, P50 |
 | Medicine | 5 | Heals one sick person | P151 |
 | Crayons for the son | 25 | A drawing the next morning | P205 |
 | Taking in the niece | 40 | One more mouth, but she brings her mother's savings | P646, P813 |
@@ -185,7 +201,7 @@ The other six achievements are hidden on Steam; P813 names them: Too Honest (end
 
 ## Money offered
 
-Guard's share, 10 from a pimp (P23, P39), a watch and 5 (P161), the watch man's fee, cards for women from a club owner (P76), 1,000 and then 2,000 from the order (P214), the smuggler's small notes and $40 near the end (P173).
+Guard's share, 10 from a pimp (P23, P39), once 20 (P499), a watch and 5 (P161), the watch man's fee, cards for women from a club owner (P76), 1,000 and then 2,000 from the order (P214), the smuggler's small notes and $40 near the end (P173), a thank-you from Sergiu and Elisa (P813; "so much money", N891, translated).
 
 ## Not for ours
 
