@@ -1,0 +1,5 @@
+ADDRESS: https://www.pcgamesn.com/stray/best-settings-performance-benchmarks
+READ ON: 2026-12-28 (as given back by WebFetch, not the raw page)
+
+Graphics tab: Resolution scale (100% / Deck 80%), Max frame rate (Uncapped / 45 on Deck), V-Sync, Motion blur (slider), Sharpness, Effects, Shadows, Textures, Mesh (Low/Medium/High), Gamma slider. No preset dropdown, no benchmark tool, no accessibility tab. Control section: controller vibration off, look sensitivity, key rebind tool. Gameplay tab: aim reticule.
+RTX 3070: 4K High above 60 fps. Effects medium up to 24% more, low up to 30%. Shadows medium about 16%. Textures medium about 10%. Mesh medium about 6%, low about 12%. Steam Deck Verified; cannot hold 60 fps, cap at 45. Minimum named here: GTX 970 (Steam lists GTX 650 Ti today).

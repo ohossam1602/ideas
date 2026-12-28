@@ -7,7 +7,10 @@
 - `notes.md`: what players state as facts, in reading order, with review numbers. The groups at the start of each line say which file they are for: 00 overview, 01 play, 02 content, 03 progress and price, 04 look, 05 story, 06 sound, 07 controls and options, 09 bugs, 10 games compared.
 - `tmp/r2/scheme.md`: the rules of coding and how the scripts belong together. **08 and 09 are written by `build.py` from `08.tpl` and `09.tpl`.** Correct them by hand if you like, but don't run build.py afterwards, or make the change in the .tpl.
 
-## What is open for you
+## Status 2026-12-28, evening
+All 13 files, 59 pictures and images/index.md are written. What stayed open stands in notes.md under `## Open points and blockers`. The lists below are the first reader's and are kept for reference.
+
+## What was open for the writer
 1. The other eleven files, the pictures (candidates lie in `cand/`, none was looked at) and `images/index.md`.
 2. In 08 and 09 the last section, `## The press`, holds one line only. Fill it from press reviews; keep press and players apart.
 3. Four things in 08 and 09 are players' words or guesses and want a look at a source: the number of the chapter in which the light gun fails (N483 says 5; Doc gives it in or after "Dead End", which N858 calls chapter 7); the names of the prizes (09, point 5); the money for cat charities (08, smaller praise); the bar and the night club (is a drink really offered as something good?).

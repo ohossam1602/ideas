@@ -100,7 +100,7 @@ Another way to read the table: **what even the disappointed leave standing.** 45
 **For our game.** A screen, a mask or a lamp as a face saves the whole expense of lips and wrinkles and is read faster. Give every person in the street one trade, one worry and one thing they react to.
 
 ### 7. Music and sound
-**What.** P 249 (25 %), N 49 (5 %). Electronic, quiet, sometimes strange music that changes with the place; steps that sound different on tin, carpet, puddles and piano keys (P12); robots who speak in a babble of their own.
+**What.** P 249 (25 %), N 49 (5 %). Electronic, quiet, sometimes strange music that changes with the place; steps that sound different on metal, puddles, piano keys and computer keys (P12); robots who speak in a babble of their own.
 
 **Why.** Music is also a thing in the world: a guitar player plays each sheet of music the cat brings him, and the cat may sleep beside him while he plays. Collecting thus ends in a song.
 
@@ -311,7 +311,7 @@ Another way to read the table: **what even the disappointed leave standing.** 45
 ## Smaller praise and wishes
 
 - **Wish for more:** 101 P reviews ask for a longer game, an add-on or a second part. P22 and P40 want a mode without a story, only strolling with other cats; P672 wants to walk through the city after the end.
-- **Good cause:** a few P reviews mention money for cat charities (P27, P161; players' words, the writer checks it).
+- **Good cause:** a few P reviews mention money for cat charities (P27, P161). It is true in a small way: the Nebraska Humane Society gave out copies for gifts of 5 dollars and took in about 8,000 dollars, and the publisher paid for a charity walk that brought 6,500 (GamesRadar, January 2023).
 - **Fans' own additions:** coats of the players' own cats (P79, P498), a photo mode (P649), VR (P563).
 
 ## How the praise changes
@@ -362,8 +362,25 @@ The positive texts did not grow longer over the years (median 512 signs in 2022,
 
 ## Not for ours
 
-- **Mahjong table** in the robots' street, with an achievement for spoiling the game ("Cat-a-strophe", 35.1 %). Dice and card games and the like are not for ours. Replacement: robots sorting screws or laying a jigsaw puzzle, and the cat sweeps it off.
-- **Bar and night club** (P911, P81). Alcohol as something good is not for ours. Replacement: a tea house, a soup kitchen, a dance hall with juice. What players love there is the musician, the lamp and the sleeping place, and all three move with ease.
+- **Mahjong table** in Antvillage (chapter 9), with an achievement for spoiling the game ("Cat-a-strophe", 35.1 %). Dice and card games and the like are not for ours. Replacement: robots sorting screws or laying a jigsaw puzzle, and the cat sweeps it off.
+- **Bar and night club** (P911, P81). The robots there cannot drink, but the rooms are bars, a robot sleeps off its evening and a "Strange Drink" opens a way (chapter 10). Alcohol as something good is not for ours. Replacement: a tea house, a soup kitchen, a dance hall with juice. What players love there is the musician, the lamp and the sleeping place, and all three move with ease.
 
 ## The press
-To be filled by the writer.
+
+Read by us in December 2026: Video Games Chronicle, PC Gamer, Push Square, GamesRadar, Inverse, Empire, NME, EGM, TheGamer, Nintendo Life and Shacknews (Switch), CGMagazine (Switch 2). By way of a list at GameSpot or of Wikipedia: GameSpot, The Guardian, IGN, Destructoid, VG247, Polygon, The Washington Post, Ars Technica, Kotaku, The Verge, Rock Paper Shotgun, Escapist. Scores stand in 00.
+
+| What papers praise | Who | Compare with players |
+|---|---|---|
+| **The cat's movement.** "The cat animations in Stray are so good I think a cat made them" (GamesRadar); "Throughout, playing a cat never stops being a joy." (PC Gamer); "he's 100% pure kitty." (Empire) | nearly all that we read | point 3 |
+| **The city and its light.** "Stray has one of the most beautifully designed worlds we've ever seen in a game." (Video Games Chronicle). GamesRadar names lamps and smog, NME the "rich" world, Shacknews its detail | nearly all | point 1 |
+| **Seeing the world with a cat's eyes.** "Stray's ultimate strength is how well its overall design embodies the unique perspective and capabilities of its protagonist" (GameSpot) | GameSpot, Digital Trends, TheGamer | points 3 and 12 |
+| **Leaps that cannot fail.** "It's not possible to miss a jump, as you automatically connect with whichever platform you leap towards." (Inverse, as praise). Video Games Chronicle and Nintendo Life are glad of it too | Inverse, Video Games Chronicle, Nintendo Life, TheGamer | point 17; blamed in 09, point 6 |
+| **Robots and story.** "At times, it can be emotional without saying a word." (Destructoid); "a touching tale of loss, loneliness, environmental destruction, and what it means to be human." (VG247) | Destructoid, VG247, GamesRadar, The Verge, Hardcore Gamer | points 2, 4 and 6 |
+| **Music** that turns from wonder to unease | Video Games Chronicle, NME, Kotaku, Ars Technica, Inverse | point 7 |
+| **Small quarters full of side tasks**, above all the Slums | Push Square, EGM, Nintendo Life | point 10 |
+| **The meow.** "But by far, my favorite cat feature is being able to meow on command." (Inverse) | Inverse, Empire | point 13 |
+| **B-12** as a means that brings change | Video Games Chronicle, TheGamer | point 15 |
+| **The horror of the Sewers**, by the Escapist (Wikipedia) | one | blamed by players, 09, point 21 |
+| **The Switch version**: "superbly optimised and absolutely delivers" (Nintendo Life); Switch 2 "absolutely the cat's meow" (CGMagazine) | Nintendo Life, Shacknews, CGMagazine | not in the Steam reviews |
+
+**Where press and players differ.** Papers put the movement first, players the city. The feelings at the end, named by a third of the positive reviews, are weaker in the papers, some of which wrote before knowing how the game would be remembered (guess). Papers seldom count the hours against the price; players do it all the time (09, point 2).

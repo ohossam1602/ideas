@@ -1,0 +1,5 @@
+ADDRESS: https://www.gamepressure.com/stray-1/controls/z210089
+READ ON: 2026-12-28 (as given back by WebFetch, not the raw page)
+
+PS4/PS5 only; button icons not in the text. Actions: move, look, center camera, jump (only to ledges close enough; also confirms with B-12), meow (also cancels), use/conversation, interaction, observe, run (stamina unlimited), Defluxor (unlocked in chapter 7, unavailable after chapter 8), inventory and memories menu, help (B-12 tips for the current objective), flashlight.
+Additional settings: camera rotation sensitivity, invert vertical or horizontal separately, reassign actions to other buttons.

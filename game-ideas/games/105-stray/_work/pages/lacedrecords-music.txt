@@ -1,0 +1,11 @@
+ADDRESS: https://lacedrecords.co/blogs/news/stray-notes-yann-van-der-cruyssen-on-composing-soundscapes-beyond-human-trespass
+READ ON: 2026-12-28 (as given back by WebFetch, not the raw page)
+
+- One robot burns incense and admits it lacks sensors to smell it. CRT monitor faces; snuggling shows a heart-shaped sprite.
+- Morusque: robot street musician, guitar made from an oil canister; in-game avatar of the composer, who used the name Morusque for earlier games. Late addition, suggested by co-founder Vivien Mermet-Guyenet; every developer gets a character in the game. Tracks: "Petite Valse," "Ballad of the Lonely Robot," "The Way You Compute Tonight". "I tried to imitate music that humans used to do." The robots' music "a bit rusty,".
+- Two styles: conventional synth compositions and noisy, partly algorithmic pieces. "Even when there are actual instruments, like a violin, they are very processed."
+- "Guardian" theme: drum machine, analog synths, "very unstable." "Outlaws": gamelan scales on synths. "Rikonium": fixed arpeggios like reasoning through a puzzle. "Raft": melodic, during dialogue or discoveries.
+- No middleware, Unreal Engine 4. Action: several tracks synchronised to a shared tempo: "The tunes would go out of sync, and sometimes we didn't understand why." Slums and Midtown: "Two different players will not necessarily hear the same music at the same time." Sometimes the game chooses silence. Radios in Midtown.
+- Resting spots trigger hidden tracks. Plan of a one-hour rest for a hidden track became the "Productive Day" trophy.
+- Sewers: lab scene with a soft tune after playtesting. "I think music is allowed to speak about the environment." Asian temple location was cut. Midtown: clothing store with a cassette player to distract the shopkeeper.
+- First submission over three hours; the Steam release just over two hours; full soundtrack about five hours. Speedrun record just under an hour.

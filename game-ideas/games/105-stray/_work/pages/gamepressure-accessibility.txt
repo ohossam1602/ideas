@@ -1,0 +1,4 @@
+ADDRESS: https://www.gamepressure.com/stray-1/accessibility/z2100a0
+READ ON: 2026-12-28 (as given back by WebFetch, not the raw page)
+
+No separate accessibility tab. Vibration: can be turned off. Show Reticule: off by default; small center-screen reticle. Look Sensitivity: can be lowered. Gamma: can be raised. Motion Blur: on and at maximum by default; can be reduced or turned off.

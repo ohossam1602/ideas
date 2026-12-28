@@ -271,3 +271,29 @@ Numbers N.. and P.. are reviews in `_work/reviews/raw.jsonl`. Facts below are wh
 
 ## Closing note of the reader (2026-12-28)
 All 1,997 numbered reviews are read and coded; 08, 09, counts.md and handover.md are written. No blocker. Chapter mix-up of "Dead City" and "Dead End" in the first notes is mended.
+
+## C. Facts from the web (writer, 2026-12-28)
+All pages lie in `_work/pages/` (one file each, list in `12-sources.md`). Where they settle a player's claim: Defluxor is handed over in chapter 7 (N483's "5" is wrong); no motion capture (P732, P830 wrong); B-12 was a human scientist (right); prizes: Steam Awards most innovative gameplay, The Game Awards best independent and best debut (right); cat charities: small sums, right; 60,000 at once: right (62,963); 2.5 million in a month: not confirmed; mahjong stands in Antvillage, not in the Slums.
+
+## Open points and blockers
+
+| What could not be found | Where we looked |
+|---|---|
+| Wording of B-12's 27 memories; contents of 4, 16, 18, 21, 22, 23; contents of 3, 6, 7, 8 only guessed | 9 guides, TV Tropes, NamuWiki, two GDC papers, TallyMan Gaming entries 4 to 14, a Steam discussion. The Fandom wiki has pages for it, but refuses programs; neoseeker.com bars programs |
+| Exact rules of Zurks: how many may cling, seconds until death, seconds of shaking | gamepressure, PowerPyx, TV Tropes, reviews |
+| Exact rules of Sentinels: size of the cone, time from blue to red, number of shots | gamepressure, PowerPyx, Gamer Guides, reviews (P10: 1 to 2 hits) |
+| Defluxor: seconds of use and cooling (only N160: about 5 s) | the same |
+| Longest stretch between two save points; number of save files (P224: 3, P131 and N760: 1) | guides, PCGamingWiki |
+| Pictures of the option menus, exact names and order of options, field of view | PCGamingWiki, PCGamesN, gamepressure, Overclock3D (texts only); no new pictures could be fetched |
+| Keys on Switch; some keys on the keyboard (look closer, pages, camera) | Magic Game World, EIP Gaming, Nintendo Life |
+| Real number of copies sold | Wikipedia (none), Steam Page Analyzer (estimate), levvvel.com (nothing) |
+| History of the Steam price, deepest sale on Steam itself | steambase.io led to a foreign site, Deku Deals knows today's price and lows of the consoles |
+| Map of the Slums and of Midtown | gamepressure names a page, not opened; the game has none |
+| Why the makers left the family out of the end | interviews at Destructoid, Nintendo Life, Unreal Engine: only that they show possibilities |
+| Any answer of the studio on the pictures in Seamus's flat, the dead light gun, the mouse in "Dead End" | Steam news: none; the Steam forum was not searched |
+| Measured frame rates of PS4, PS5, Xbox | Eurogamer / Digital Foundry refuses programs |
+| Achievement shares of the eleven hidden ones | Steam's page hides them; two are known from N915 |
+| Pictures of a Sentinel, Doc, Clementine, Guardian, Antvillage, factory, menus | not among the 66 candidates |
+| Edge's interview (2021) and essay (2022) | paid magazine, not opened |
+
+Blockers: `gm page`, `gm add` and `gm sources` cannot get online on this computer; pages were read by WebFetch (a small model's retelling), so wording from pages is only safe where it stands in quotation marks. More pages were read than the 60 that were meant (about 110), because the memories were spread over many.

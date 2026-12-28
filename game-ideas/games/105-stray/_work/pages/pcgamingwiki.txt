@@ -1,0 +1,9 @@
+ADDRESS: https://www.pcgamingwiki.com/wiki/Stray
+READ ON: 2026-12-28 (as given back by WebFetch, not the raw page)
+
+Windows 19 July 2022; macOS 5 December 2023 (Apple Silicon only, macOS 13 or later); Linux by Proton. Unreal Engine 4, build 4.27.2.
+Config: %LOCALAPPDATA%\Hk_project\Saved\Config\WindowsNoEditor\ ; saves: %LOCALAPPDATA%\Hk_project\Saved\SaveGames\
+Video: widescreen, 4K; cutscenes pre-rendered and pillarboxed. Field of view listed, no details given back. Frame rate 30, 60 or unlimited. Borderless by unchecking Fullscreen. Forces TAA; can be disabled through Engine.ini. Render Resolution up to 200%. Ray tracing forced with -dx12 and r.RayTracing=1: bugs, heavy drop.
+Input: sensitivity, invert X and Y; controllers full; DualShock 4, DualSense (Steam Input must be on; adaptive triggers and haptics work wired only; reviews in our notes contradict this for 2022). Haptics can be turned off. Prompts switch with the last device.
+Audio: sliders Master, Music, SFX. No spoken dialogue, text only. Closed captions listed. Mutes on focus loss.
+Shader stutter: shader preloading in Engine.ini. Direct3D 11 by default. VR not native.

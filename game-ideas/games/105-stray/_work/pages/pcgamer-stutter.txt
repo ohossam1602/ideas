@@ -1,0 +1,4 @@
+ADDRESS: https://www.pcgamer.com/how-to-fix-stuttering-in-stray
+READ ON: 2026-12-28 (as given back by WebFetch, not the raw page)
+
+Stutter comes from shader compilation in the PC version; the developers confirmed the issue. RTX 2070: from about 100 to 50 fps on the zipline. Fixes: drivers; lock the frame rate (default cap 60; 30 on older cards); shader cache; high priority; effects and mesh quality to medium, effects low removes many reflections; avoid lowering shadows and textures (too cartoonish).

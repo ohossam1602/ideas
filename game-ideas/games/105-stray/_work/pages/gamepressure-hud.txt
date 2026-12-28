@@ -1,0 +1,4 @@
+ADDRESS: https://www.gamepressure.com/stray-1/hud-can-it-be-turned-off/z110097
+READ ON: 2026-12-28 (as given back by WebFetch, not the raw page)
+
+Gameplay tab: "Show Reticule": disabled by default, small dot in the center. "Show HUD": enabled by default; off removes the HUD completely. "Show Jump Prompt": enabled by default; jump button icon next to ledges. No map, mission objective indicator or health bar in the default interface. Turning off HUD or prompt can cause you to miss interactions.

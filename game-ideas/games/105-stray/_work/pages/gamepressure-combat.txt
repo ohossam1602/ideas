@@ -1,0 +1,8 @@
+ADDRESS: https://www.gamepressure.com/stray-1/combat-and-stealth/zc1009b
+READ ON: 2026-12-28 (as given back by WebFetch, not the raw page)
+
+Zurks: escape along a set route or to a spot they can't reach (ledge, far side of a pit). Straight running is risky, zigzag helps. When they latch on press Circle quickly. Several at once can kill you, but the cat recovers fairly quickly afterward.
+In most situations you can't kill them. The Defluxor, a UV lamp used in part of Chapters 7 and 8, can. Overheating it causes a long shutdown. A scripted cart ride kills them once. Some areas require trapping Zurks behind a fence.
+No standard sneaking in Zurk areas. In the sewers keep your distance from their eggs: more Zurks hatch if they sense the cat nearby.
+Sentinels: flying drones guard restricted zones, starting in Chapter 10. They hover, rotate, patrol. The game displays their field of view. If they spot you they chase and may shoot. To lose them run zigzag and hide behind an obstacle or in a box. They search where they last saw the cat, then return to their default position. You can't destroy them. Chapter 11: trap some: let them see you, run to a side room, sneak out, lock the room with B-12.
+No health numbers on the page.

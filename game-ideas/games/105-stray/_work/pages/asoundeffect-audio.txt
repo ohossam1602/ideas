@@ -1,0 +1,10 @@
+ADDRESS: https://asoundeffect.com/stray-game-audio/
+READ ON: 2026-12-28 (as given back by WebFetch, not the raw page)
+
+Yann van der Cruyssen (YC), sound designer/composer; Raphael Monnin (RM), sound designer at BlueTwelve.
+CAT. Real recordings plus soundbanks: "It was tricky. Later, we used cats from soundbanks in addition to those recordings." About fifteen categories of meow (grumpy, engaging, discreet ...), the game picks one by the situation. The meows heard most came from a cat belonging to French developer Eric Chahi. The cat is one element among others in the mix, not loud and close. RM performed some idle and cinematic sounds: "we wanted the player to really feel connected with the cat,". Cat movement foley recorded: footsteps, jumps, landings on 28 surfaces, scratches on various materials.
+ROBOT VOICES. Early: "modem-like" sounds, Pure Data patches. Final: recorded speech, incl. his and his parents', cut into small chunks, synthesis chain. B-12's voice made with other generative methods. Most robots generic, notable characters unique samples. Droid reactions with random pitch and volume.
+ZURKS. Physical modeling, suction cup manipulations, layers. Logic decides where, when, which sounds spawn, "without overloading the concurrency slots."
+AMBIENCE. Recorded in Japan, Korea, France, incl. the 2020 lockdown. No stereo loops because they would rotate with the camera; objects scan the level at startup and play localized sources. Drips and air conditioners always use the same asset, pitch, volume to help players navigate.
+MUSIC. In the two open zones several playlists with conditions, timers, priorities; tracks tied to actions or fade in after silence; keep their playhead position. The club chapter was added late and reused existing music. Truck pursuit in Chapter 11 difficult.
+TOOLS. No Wwise or FMOD, Unreal's audio with own tools. Purring and haptics not mentioned.

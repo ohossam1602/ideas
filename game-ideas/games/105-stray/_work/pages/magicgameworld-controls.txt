@@ -1,0 +1,19 @@
+ADDRESS: https://www.magicgameworld.com/controls-for-stray/
+READ ON: 2026-12-28 (as given back by WebFetch, not the raw page)
+
+Action | Xbox | PlayStation
+Movement | Left Stick | Left Stick
+Camera | Right Stick | Right Stick
+Jump | A | X
+Meow | B | Circle
+Interact | Y | Triangle
+Inventory | D-Pad Up | D-Pad Up
+Light | D-Pad Left | D-Pad Left
+Help | D-Pad Down | D-Pad Down
+Sprint | RT (hold) | R2 (hold)
+Observe | LT (hold) | L2 (hold)
+Defluxor | LB | L1
+Previous/Next Category | LB/RB | L1/R1
+Recenter | Right Stick (Hold) | R3
+Pause | not listed | Options
+Validate | A | X ; Exit | B | Circle ; Next | X | Square

@@ -1,0 +1,24 @@
+ADDRESS: https://www.unrealengine.com/developer-interviews/28-people-and-two-cats-inside-the-making-of-stray
+READ ON: 2026-12-28 (as given back by WebFetch, not the raw page)
+
+Interview by Brian Crecente, August 24, 2022, "28 people and two cats".
+- BlueTwelve is based in Montpellier, southern France. Koola and Viv founded it in 2016.
+- At the time of the interview the team had 18 people and 2 cats. Peak production reached about 27 to 28 people.
+- Viv and Koola met at Ubisoft Montpellier in 2007. Koola: rendering; Viv: generalist 3D artist, later three years at Wild Sheep Studio.
+- The studio name is a joke: "Blue" stands for the last seven digits of Pi, "Twelve" for the fingers on one hand.
+- The project began as HK_Project. One month to produce a first image that blended their two visions. Posting it online brought encouragement and led to early prototypes. Koola handled programming in Blueprint, Viv animations and sound.
+- Early GIFs suggested a more finished game than existed; this exposure led to Annapurna Interactive's interest about six months later. Nathan Gary was the contact at Annapurna.
+- Kowloon Walled City inspired the game. While building environments of that type Viv realized a cat would make the perfect protagonist; they wanted players to feel lost in the world.
+- Viv created an alphabet for the city's inhabitants. This led to B-12, a small flying drone that translates the language for the player; many mechanics grew from that character.
+- Influences: Blade Runner and Blood Sport (filmed in Kowloon), Arc the Lad 2, Parasite Eve, Metal Gear Solid. Visual references of the city are rare.
+- Art direction: a mix of the founders' visions, strong sense of place and atmosphere. Pre-baked complex lighting was central; allowed high detail and good performance on consoles.
+- The story is simple, the journey matters more than the destination.
+- The team moved away from Mario-style platforming early, because missed jumps and constant close calls weren't appealing. They aimed for efficient movement, such as reaching a building's top in about 20 seconds.
+- Miko (animator) and Remi (programmer) spent years iterating on the cat's basic movement.
+- Originally planned as a more open, Metroidvania-style experience; became more linear to fit a small team's limits.
+- Martin-Raget, the producer: the engine's cross-platform support was valuable for a small team with limited programming resources.
+- COVID-19 made remote work hard. Stray is BlueTwelve's first game.
+Word for word:
+"The quick and easy prototyping that Blueprints allow was very helpful for a team of initially just two artists" (Viv, co-founder, creative and design director)
+"The possibility of pre-baking the complex lighting was absolutely fundamental for us" (Viv)
+"the game is really all about the journey that the cat will have to go through." (Viv)

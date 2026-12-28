@@ -39,7 +39,7 @@
 
 **How often.** The share rises with the time played: 14 % of the N reviews under 2 hours, 25 % at 2 to 5, 35 % at 5 to 10, 36 % at 10 and more. It is the complaint of people who saw much of the game. Russian reviews name it far more often than others (English 28 %, Chinese 25 %, Russian 49 %).
 
-**Why.** Text boxes carry nearly all of the story, much of the background is hidden in 27 memories that can be missed, and each friend gets one chapter (from the reviews; N46, N26, N610).
+**Why.** Text boxes carry nearly all of the story, much of the background is hidden in 27 memories that can be missed, and each friend gets a chapter or two (from the reviews; N46, N26, N610).
 
 - "none of them have more than one or two personality traits" (N46, 11 h, July 2022, 22 helpful)
 - "It's weak and poorly-written, and that's putting it mildly." (N8, 7 h, July 2022, 472 helpful)
@@ -89,7 +89,7 @@
 **For our game.** Test the first two hours apart from the rest: Steam gives the money back within them. In that time the player should have met a person to care for, learned the main skill and solved one riddle alone.
 
 ### 5. Overrated, undeserved awards
-**What.** N 224 (22 %), P 9 (1 %). 201 N reviews say that it is praised beyond its worth, often because the hero is a cat; 49 say that an award was not deserved. Named are above all Steam's prize for the most innovative gameplay and the prize for the best independent game of 2022 (players' words, not checked here).
+**What.** N 224 (22 %), P 9 (1 %). 201 N reviews say that it is praised beyond its worth, often because the hero is a cat; 49 say that an award was not deserved. Named are above all Steam's prize for the most innovative gameplay and the prize for the best independent game of 2022 (both are right: Steam Awards 2022 and The Game Awards 2022, where it also won best debut; Wikipedia).
 
 **How often.** It fades: 37 % in 2022, 28 % in 2023, 21 % in 2024, 16 % in 2025, 16 % in 2026. Part of the fall comes from shorter texts (see "By year"), but it is steeper than that of the other large points, together with point 6 and point 13.
 
@@ -117,7 +117,7 @@
 **For our game.** Offer both: a free jump with a soft magnet towards good ledges, and a switch "help me jump" for those who want the prompts. Whatever looks reachable must be reachable or clearly blocked. Let every carpet, sofa and shelf react in the same way; a rule that holds everywhere is worth more than ten special spots.
 
 ### 7. Chases and stealth
-**What.** N 173 (17 %), P 25 (3 %). 149 N reviews blame the chases and swarms of Zurks (small round creatures that cling to the cat until it is shaken off), 37 the stealth part with the flying Sentinels. The place named most is the chase that opens the chapter "Dead End" (chapter 7 by N858's count; at least 16 N reviews name it), not the easier first one in Dead City (chapter 2): N129 stopped counting at 105 tries, N249 needed 30 to 40, N787 has been stuck there for months. In the first chase it is the trophy that hurts: N665 spent 2 hours 40 minutes on one minute of running. Next come the waves of Zurks while the cat waits for a lift (N816 failed ten times; N388 lost three hours to a swarm in chapter 5) and the stealth in the last third, where one mistake means starting the part again (N8, N760).
+**What.** N 173 (17 %), P 25 (3 %). 149 N reviews blame the chases and swarms of Zurks (small round creatures that cling to the cat until it is shaken off), 37 the stealth part with the flying Sentinels. The place named most is the chase that opens the chapter "Dead End" (chapter 7, as N858 counts too; at least 16 N reviews name it), not the easier first one in Dead City (chapter 2): N129 stopped counting at 105 tries, N249 needed 30 to 40, N787 has been stuck there for months. In the first chase it is the trophy that hurts: N665 spent 2 hours 40 minutes on one minute of running. Next come the waves of Zurks while the cat waits for a lift (N816 failed ten times; N388 lost three hours to a swarm in chapter 5) and the stealth in the last third, where one mistake means starting the part again (N8, N760).
 
 **How often.** By hours: 7 % of the N reviews under 2 hours, 26 % at 2 to 5, 17 % at 5 to 10, 18 % at 10 and more. The peak lies between 2 and 5 hours, about where "Dead End" comes for a player who takes things in order (guess from the lengths players give). English reviews name it far more often than Chinese or Russian ones (English 23 %, Chinese 11 %, Russian 5 %). The share did not fall after Patch 4 (11 % in 2022, 19 % in 2023, 20 % in 2024, 14 % in 2025, 19 % in 2026).
 
@@ -168,7 +168,7 @@
 | **Pictures in Seamus's flat (Slums)** | N 22, P 1. N reviews from July 2022 to December 2026, 21 of 22 after Patch 4 | Behind a picture hides a keypad. When it falls the cat starts back, slips through wall or floor and falls for ever. Players name a high or unlimited frame rate as the cause; a cap at 60 or v-sync cures it (N898, N995, P365, P551). N889 fell "dozens of times", N815 tried for an hour and a half. Patch 3 mended a different fault with Seamus (getting stuck when giving him the tracker) |
 | **Antvillage: fall out of the world** | N 5, P 0. N reviews from June 2025 to July 2026, 5 of 5 after Patch 4 | In the talk with Zbaltazar or at the flowers; a cap at 60 helps (N645, N898) |
 | Other falls out of the world | N 13, P 2. N reviews from July 2022 to December 2026, 10 of 13 after Patch 4 | Hotfix 1, Hotfix 2 and Patch 3 each mended such falls (gutters, barrels, others); reports go on |
-| **Light gun (Defluxor) or another needed item dead** | N 12, P 0. N reviews from February 2023 to November 2026, 9 of 12 after Patch 4 | Right after Doc hands the gun over it does not fire, and the way on stays shut (N418, N559, N973; N483 counts this as chapter 5, the writer checks the number). Restarting the chapter cures it, but wipes sheet music and things collected (N559, N711). N973 says in November 2026 that it has been so "for 4 years" (translated). No news post names it |
+| **Light gun (Defluxor) or another needed item dead** | N 12, P 0. N reviews from February 2023 to November 2026, 9 of 12 after Patch 4 | Right after Doc hands the gun over it does not fire, and the way on stays shut (N418, N559, N973; this is chapter 7; N483 calls it 5). Restarting the chapter cures it, but wipes sheet music and things collected (N559, N711). N973 says in November 2026 that it has been so "for 4 years" (translated). No news post names it |
 | **Mouse steering dead in the chase of "Dead End"** | N 15, P 0. N reviews from October 2022 to July 2026, 10 of 15 after Patch 4 | In the chase of "Dead End" the view stays fixed and the mouse no longer turns the cat (N156, N364, N381, N595, N906, N907); the earlier chase is not named for it. A gamepad is the way out. Patch 3 bettered the camera with keyboard and mouse at low frame rates; the reports go on. Some of these reviews are counted under controls (point 12) |
 | Stuck, blocked, a person or task does not go on | N 32, P 2. N reviews from July 2022 to November 2026, 23 of 32 after Patch 4 | The pipe with the sewer memory, where an invisible wall holds the cat (N170, N297, N869, P378: a cap at 30 or about half a minute of running against it helps); Momo missing from the bar (N80); a robot who should open the way does not come (N691); tasks shown as open again (N693). Reloading the checkpoint or the chapter helps in part |
 | Crash, black screen, no start | N 22, P 3 | On Mac again in the same zone (N581) or at the start (N482); full memory after minutes (N980, P981). The start option -dx11 cured it for P447. Hotfix 2, Patch 3 and Patch 4 each name crash fixes |
@@ -476,7 +476,27 @@ The groups "Russian" (92) and "Chinese" (234, both scripts) are small, so a few 
 ## Not for ours
 
 - **Mahjong table with an achievement** ("Cat-a-strophe", 35.1 % of all players have it: the cat jumps on the robots' game). Dice and card games and the like are not for ours. Replacement: a table where robots sort tiny screws or lay a jigsaw puzzle, and the cat sweeps it off.
-- **Bar in the Slums, bar and night club in Midtown** (N80, N921, P911). Alcohol as something good is not for ours. Replacement: a tea house or soup kitchen, and a dance hall for music with juice; the record that the cat can scratch works there just as well.
+- **Bar in the Slums, bar and night club in Midtown** (N80, N921, P911). The robots cannot drink, but the rooms are bars, one robot sleeps drunk at a table and a "Strange Drink" from the club opens a way (02, chapter 10). Alcohol as something good is not for ours. Replacement: a tea house or soup kitchen, and a dance hall for music with juice; the record that the cat can scratch works there just as well.
 
 ## The press
-To be filled by the writer.
+
+The same papers as in 08. Their scores are high (Metacritic 80 to 83), and yet the complaints are nearly those of the players.
+
+| What papers blame | Who | Point above |
+|---|---|---|
+| **Fights, chases, sneaking** as strange bodies in a calm game. "Pointless, frustrating enemies" (NME); PC Gamer finds the fights with the swarms generic and led by the drone; TheGamer felt torn out of the mood; The Verge and The Washington Post call them uneven; Vice finds the stealth "ranging from fine to frustrating." Game Informer: monotonous, but rare | NME, PC Gamer, EGM, TheGamer, The Verge, Vice, Washington Post, Game Informer | 7 |
+| **Simple riddles and climbing.** "To a degree, this simplicity is a weakness" (PC Gamer). "there's not a great deal of variety to the game." (Empire) | PC Gamer, Empire, TheGamer, PCMag, A.V. Club | 3, 8 |
+| **Leaps only where the sign stands** | PC Gamer, Push Square ("fiddly"), PCMag | 6 |
+| **Corridors** after the open Slums. "the game quickly proceeds to close back up" (EGM) | EGM, Push Square, NME, TheGamer | 9 |
+| **Tasks of a person, not of a cat.** The chain of aims "feels distinctly uncatlike"; steering B-12 breaks the illusion (EGM) | EGM | 11, 13 |
+| **Too short.** "It's sadly over all too soon" (Video Games Chronicle, which gives full marks) | Video Games Chronicle | 2 |
+| **Story** of known parts, threads left lying | NME, Push Square, A.V. Club ("Lego stack of ready-made video game tropes.") | 1 |
+| **Camera** in narrow rooms | GamesRadar | 12 |
+| **No warning** when a quarter closes and side tasks are lost for now | GamesRadar | 9, 15 |
+| **Small faults:** a frozen robot, a drone turning on the spot, things flying off | Push Square, Ars Technica, PC Gamer | 10 |
+| **The hero's death.** "What I'll never be happy with is watching our hero die." (GamesRadar) | GamesRadar | 25 |
+| **Few options for the picture, no HDR** | Shacknews, Video Games Chronicle | 20 |
+| **Switch:** long loading after each death, no saving at will; its second reviewer calls it a great step down from PS5 (Nintendo Life). **Switch 2:** 30 frames are "Disappointing," fur edges rough (CGMagazine) | Nintendo Life, Shacknews, CGMagazine | 18, 19, 22 |
+| **Picture of Asia.** Kotaku calls the city an example of a cliché; Polygon reads it as a word on Hong Kong (Wikipedia) | Kotaku, Polygon | hardly named by players (N791 on the straw hats) |
+
+**What the papers hardly say and the players say loudly:** motion sickness (point 17), the lost family (point 16), getting lost (point 14), saving (point 18), and the bugs with high frame rates, which showed only later (point 10).

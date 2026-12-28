@@ -1,0 +1,5 @@
+ADDRESS: https://overclock3d.net/reviews/software/stray_pc_performance_review_and_optimisation_guide/5/
+READ ON: 2026-12-28 (as given back by WebFetch, not the raw page)
+
+Page 2: frame rate caps 30 and 60 FPS (reviewer wished for 90 or 120). High-end GPUs: framerates "can vary wildly", another bottleneck; cap at 60 suggested. RX 480 and GTX 1060 above 60 FPS at 1080p with the changes of page 5.
+Page 5: presets Low, Medium, High for Effects, Shadows, Textures, Meshes; resolution scaling. Everything Medium: +44.8% on an RX 6800 at 4K. Effects High to Medium alone about +45%. Shadows, Textures, Meshes: little effect.
