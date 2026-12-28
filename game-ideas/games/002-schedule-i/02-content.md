@@ -178,14 +178,14 @@ One step goes like this (calculator site; schedule1.tools/how-it-works):
 
 Example: OG Kush (Calming) + Banana: Calming becomes Sneaky, Gingeritis is added. + Cuke: Sneaky becomes Paranoia, Gingeritis becomes Thought-Provoking, Energizing is added. + Banana: Paranoia becomes Jennerising, Gingeritis is added. Result: Jennerising, Thought-Provoking, Energizing, Gingeritis; 35 x 2.28 = 80.
 
-Where the swaps come from: Gamers Heroes, "Schedule 1 Mixer Guide" (2025-03-30, from a Steam player's table). The game does not show them, and XGamingServer says they are not publicly listed. **Our check** (2026-12-25): we ran the list against the mixes of 8b. Two swaps the printed mixes need were missing and are added (the calculator site's blog also names Smelly to Anti-Gravity). Bold: without this swap at least one printed mix of 8b no longer comes out (49 of the 108 swaps, and 1 of the 5 second results: in an OG Kush mix of 172, Mega bean turns both Calming and Sneaky into Glowing). The rest rest on the one list, and later patches may have changed some.
+Where the swaps come from: Gamers Heroes, "Schedule 1 Mixer Guide" (2025-03-30, from a Steam player's table). The game does not show them, and XGamingServer says they are not publicly listed. **Our check** (2026-12-25, again on 2026-12-28): we ran the list against the mixes of 8b. Two swaps the printed mixes need were missing and are added (the calculator site's blog also names Smelly to Anti-Gravity). Bold: without this swap at least one printed mix of 8b no longer comes out (50 of the 108 swaps, and 1 of the 5 second results: in an OG Kush mix of 172, Mega bean turns both Calming and Sneaky into Glowing; the 50th swap, Calorie-Dense to Explosive, rests on a player's word, P200). The rest rest on the one list, and later patches may have changed some.
 
 | Ingredient | Adds | Turns old effect into new (bold: a printed mix needs it) | Second result, if the first is already there |
 |---|---|---|---|
 | Cuke | Energizing | **Toxic → Euphoric**; **Slippery → Munchies**; **Sneaky → Paranoia**; **Foggy → Cyclopean**; **Gingeritis → Thought-Provoking**; Munchies → Athletic; **Euphoric → Laxative** | Slippery → Athletic |
 | Banana | Gingeritis | **Energizing → Thought-Provoking**; **Calming → Sneaky**; Toxic → Smelly; Long Faced → Refreshing; Cyclopean → Thought-Provoking; Disorienting → Focused; Focused → Seizure-Inducing; **Paranoia → Jennerising**; **Smelly → Anti-Gravity** (added by us) | - |
 | Paracetamol | Sneaky | **Energizing → Paranoia**; **Calming → Slippery**; **Toxic → Tropic Thunder**; Spicy → Bright-Eyed; Glowing → Toxic; **Foggy → Calming**; **Munchies → Anti-Gravity**; **Paranoia → Balding**; **Electrifying → Athletic** | - |
-| Donut | Calorie-Dense | **Balding → Sneaky**; Anti-Gravity → Slippery; **Jennerising → Gingeritis**; Focused → Euphoric; Shrinking → Energizing; Calorie-Dense → Explosive | - |
+| Donut | Calorie-Dense | **Balding → Sneaky**; Anti-Gravity → Slippery; **Jennerising → Gingeritis**; Focused → Euphoric; Shrinking → Energizing; **Calorie-Dense → Explosive** | - |
 | Viagor | Tropic Thunder | Athletic → Sneaky; **Euphoric → Bright-Eyed**; Laxative → Calming; Disorienting → Toxic | - |
 | Mouth wash | Balding | **Calming → Anti-Gravity**; **Calorie-Dense → Sneaky**; Explosive → Sedating; Focused → Jennerising | - |
 | Flu medicine | Sedating | Calming → Bright-Eyed; Athletic → Munchies; Thought-Provoking → Gingeritis; Cyclopean → Foggy; Munchies → Slippery; Laxative → Euphoric; Euphoric → Toxic; Focused → Calming; Electrifying → Refreshing; Shrinking → Paranoia | - |
@@ -203,22 +203,45 @@ The list also adds "not if" conditions: Banana does not turn Energizing if Cyclo
 
 ## 8b. Known mixes by product (NFO)
 
-59 different mixes. **Missing:** the calculator site counts 2,627 community recipes (2026-12-25), so about 2,570 are not here, and the possible chains are far more. Price = game dollars for one piece. Source letters: G = PC Gamer's recipe guide (49 rows, 46 different mixes), B = BisectHosting, 2025-04-15 (7 more), M = PC Gamer's walkthrough of the first mixing mission (price only), S = GamerBlurb's mushroom guide, 2026-04-06 (rough price, no effects). "(our run)" = the source names no effects, we worked them out with 8a. Of the 53 mixes with printed effects, 50 come out exactly by 8a; the three others are marked.
+80 different mixes. **Missing:** the calculator site counts 2,627 community recipes (2026-12-25), so about 2,550 are not here, and the possible chains are far more. Price = game dollars for one piece. "(our run)" behind effects or a price = the source does not give them, we worked them out with 8a.
 
-**Plants: OG Kush (plain 38, Calming)**: 17 mixes
+| Letter | Source | New mixes from it | What it gives |
+|---|---|---|---|
+| G | PC Gamer's recipe guide (49 rows) | 46 | order, effects, price |
+| B | BisectHosting, 2025-04-15 | 7 | order, effects, price |
+| M | PC Gamer's walkthrough of the first mixing mission | 4 | order, price |
+| D | PC Gamer's dealer guide, 2025-04-03 | 11 | order only; for whom they are meant: chapter 19 |
+| S | GamerBlurb's mushroom guide, 2026-04-06 | 3 | order, for two a rough price |
+| K | the calculator site's blog (2025-04-12) and customers page | 4 | order, for two some effects, for two a price |
+| Z | GamerBlurb's zombie guide, 28 March | 2 | order, one effect each |
+| H | Gamers Heroes, 2025-03-30 | 2 | order only |
+| P215 | a player's review, 2025-08-06 | 1 | order only |
+
+**Do they come out with 8a?** Of the 53 mixes with all effects printed in G and B, 50 come out exactly; the three others are marked. Of the 21 mixes added on 2026-12-28, seven can be tested: six agree with what is said of them (four with the effects named, one with its price of about 74, one with the word of a player, P200, that OG Kush with two donuts makes people explode). One does **not** come out: the calculator site's Sour Diesel chain of eight steps "valued at over $200" gives 105 in our run. The fault is probably in the site's text, since its own front page shows 171 as the dearest Sour Diesel mix, and by the price rule no plant can go above 183. For the other 14 the sources print only the order, so nothing there proves our effects and prices.
+
+**Plants: OG Kush (plain 38, Calming)**: 26 mixes
 
 | Ingredients, in this order | Effects on the finished piece | Price | Source |
 |---|---|---|---|
+| Cuke | Calming, Energizing | 46 (our run) | K |
+| Donut, Donut | Calming, Explosive, Calorie-Dense (our run; P200 confirms Explosive) | 48 (our run) | D |
+| Banana | Sneaky, Gingeritis (our run; the source names only Sneaky) | 50 (our run) | K |
+| Energy drink | Calming, Athletic (our run) | 50 (our run) | D |
+| Viagor | Calming, Tropic Thunder (our run) | 55 (our run) | D |
+| Cuke, Gasoline, Donut | Calming, Euphoric, Toxic, Calorie-Dense (our run) | 55 (our run) | D |
 | Mouth wash | Anti-Gravity, Balding (our run) | 64 | M |
 | Mega bean | Glowing, Foggy (our run) | 64 | M |
+| Mouth wash, Flu medicine | Anti-Gravity, Balding, Sedating (our run) | about 74 | K |
 | Banana, Cuke, Banana | Jennerising, Thought-Provoking, Energizing, Gingeritis | 80 | G |
 | Mouth wash, Viagor | Anti-Gravity, Balding, Tropic Thunder | 81 | B |
 | Cuke, Mega bean | Glowing, Cyclopean, Foggy | 84 | B |
+| Paracetamol, Donut, Cuke, Cuke, Banana | Athletic, Jennerising, Calorie-Dense, Thought-Provoking, Gingeritis (our run) | 93 (our run) | H |
 | Cuke, Horse semen, Mega bean | Glowing, Cyclopean, Long Faced, Foggy | 102 | B |
 | Mouth wash, Cuke, Viagor, Banana | Anti-Gravity, Balding, Thought-Provoking, Tropic Thunder, Gingeritis | 103 | G |
 | Paracetamol, Viagor, Chili, Horse semen | Slippery, Bright-Eyed, Tropic Thunder, Spicy, Long Faced | 109 | G |
 | Gasoline, Cuke, Battery, Mega bean | Glowing, Zombifying, Cyclopean, Bright-Eyed, Foggy | 118 | B |
 | Donut, Mouth wash, Cuke, Banana, Viagor | Anti-Gravity, Jennerising, Balding, Thought-Provoking, Gingeritis, Tropic Thunder | 118 | G |
+| Addy, Horse semen, Energy drink, Paracetamol, Addy | Slippery, Electrifying, Long Faced, Athletic, Sneaky, Thought-Provoking (our run) | 118 (our run) | D |
 | Donut, Mouth wash, Cuke, Banana, Viagor, Flu medicine | Anti-Gravity, Jennerising, Balding, Thought-Provoking, Gingeritis, Tropic Thunder, Sedating | 127 | G |
 | Viagor, Gasoline, Cuke, Mega bean, Battery | Glowing, Tropic Thunder, Zombifying, Cyclopean, Foggy, Bright-Eyed | 134 | B |
 | Paracetamol, Viagor, Donut, Banana, Cuke, Paracetamol, Banana | Anti-Gravity, Jennerising, Tropic Thunder, Calorie-Dense, Thought-Provoking, Balding, Sneaky, Gingeritis | 136 | G |
@@ -227,7 +250,7 @@ The list also adds "not if" conditions: Banana does not turn Energizing if Cyclo
 | Horse semen, Paracetamol, Gasoline, Cuke, Mega bean, Paracetamol, Mega bean, Battery | Anti-Gravity, Long Faced, Tropic Thunder, Zombifying, Cyclopean, Glowing, Foggy, Bright-Eyed | 172 | G |
 | Banana, Iodine, Mega bean, Motor oil, Cuke, Battery, Horse semen, Mega bean | Glowing, Electrifying, Anti-Gravity, Zombifying, Tropic Thunder, Cyclopean, Bright-Eyed, Long Faced | 176 | B |
 
-**Plants: Sour Diesel (plain 40, Refreshing)**: 8 mixes
+**Plants: Sour Diesel (plain 40, Refreshing)**: 10 mixes
 
 | Ingredients, in this order | Effects on the finished piece | Price | Source |
 |---|---|---|---|
@@ -235,41 +258,51 @@ The list also adds "not if" conditions: Banana does not turn Energizing if Cyclo
 | Viagor, Flu medicine, Donut | Refreshing, Tropic Thunder, Sedating, Calorie-Dense | 75 | G |
 | Cuke, Flu medicine, Mega bean | Refreshing, Cyclopean, Sedating, Foggy | 81 | G |
 | Iodine, Horse semen | Electrifying, Jennerising, Long Faced | 85 | G |
+| Gasoline, Cuke, Paracetamol, Mega bean, Motor oil, Viagor | Refreshing, Sedating, Anti-Gravity, Calming, Toxic, Slippery, Tropic Thunder (our run) | 99 (our run) | D |
 | Cuke, Flu medicine, Donut, Mega bean, Battery | Refreshing, Glowing, Sedating, Calorie-Dense, Foggy, Bright-Eyed | 102 | G |
 | Paracetamol, Energy drink, Cuke, Motor oil, Cuke, Battery, Energy drink | Refreshing, Anti-Gravity, Athletic, Sneaky, Slippery, Energizing, Bright-Eyed | 112 | G |
 | Mouth wash, Donut, Cuke, Flu medicine, Energy drink, Banana, Paracetamol | Refreshing, Jennerising, Calorie-Dense, Thought-Provoking, Anti-Gravity, Athletic, Gingeritis, Sneaky | 125 | G |
 | Iodine, Paracetamol, Chili, Viagor, Paracetamol, Cuke, Motor oil | Thought-Provoking, Jennerising, Bright-Eyed, Spicy, Tropic Thunder, Anti-Gravity, Munchies, Slippery | 144 | G |
+| Flu medicine, Energy drink, Chili, Flu medicine, Mouth wash, Banana, Iodine, Horse semen | Electrifying, Smelly, Seizure-Inducing, Spicy, Sedating, Balding, Refreshing, Jennerising (our run) [the price does not come out: ours is 105] | over 200 | K |
 
-**Plants: Green Crack (plain 43, Energizing)**: 9 mixes
+**Plants: Green Crack (plain 43, Energizing)**: 14 mixes
 
 | Ingredients, in this order | Effects on the finished piece | Price | Source |
 |---|---|---|---|
+| Gasoline | Euphoric, Toxic (our run; the source names only Euphoric) | 41 (our run) | Z |
 | Gasoline, Viagor | Bright-Eyed, Toxic, Tropic Thunder | 65 | G |
 | Mega bean | Cyclopean, Foggy (our run) | 67 | M |
+| Gasoline, Battery | Zombifying, Toxic, Bright-Eyed (our run; the source names only Zombifying) | 69 (our run) | Z |
+| Motor oil, Motor oil, Viagor, Donut, Donut | Schizophrenic, Slippery, Tropic Thunder, Explosive, Calorie-Dense (our run) | 73 (our run) | D |
 | Viagor, Horse semen | Energizing, Tropic Thunder, Long Faced | 77 | G |
 | Viagor, Mega bean | Cyclopean, Tropic Thunder, Foggy | 83 | G |
+| Banana, Horse semen, Gasoline, Banana, Cuke | Focused, Refreshing, Long Faced, Smelly, Thought-Provoking, Energizing (our run) | 87 (our run) | D |
+| Gasoline, Donut, Cuke, Flu medicine, Energy drink, Banana | Euphoric, Smelly, Calorie-Dense, Thought-Provoking, Munchies, Athletic, Gingeritis (our run) | 89 (our run) | D |
 | Paracetamol, Cuke, Banana, Viagor, Donut | Jennerising, Sneaky, Thought-Provoking, Gingeritis, Tropic Thunder, Calorie-Dense | 106 | G |
 | Addy, Battery, Chili, Iodine, Viagor | Energizing, Thought-Provoking, Bright-Eyed, Spicy, Jennerising, Tropic Thunder | 116 | G |
 | Donut, Flu medicine, Viagor, Battery, Addy, Iodine | Energizing, Calorie-Dense, Gingeritis, Tropic Thunder, Bright-Eyed, Thought-Provoking, Jennerising | 120 | G |
 | Gasoline, Paracetamol, Cuke, Banana, Gasoline, Cuke, Viagor, Banana | Cyclopean, Tropic Thunder, Jennerising, Thought-Provoking, Anti-Gravity, Bright-Eyed, Energizing, Gingeritis | 148 | G |
 | Energy drink, Paracetamol, Gasoline, Cuke, Battery, Mega bean, Chili | Glowing, Long Faced, Tropic Thunder, Zombifying, Cyclopean, Bright-Eyed, Foggy, Spicy | 166 | G |
 
-**Plants: Granddaddy Purple (plain 44, Sedating)**: 7 mixes
+**Plants: Granddaddy Purple (plain 44, Sedating)**: 9 mixes
 
 | Ingredients, in this order | Effects on the finished piece | Price | Source |
 |---|---|---|---|
 | Viagor | Sedating, Tropic Thunder (our run) | 60 | M |
+| Horse semen | Sedating, Long Faced (our run) | 62 (our run) | D |
 | Energy drink, Paracetamol | Anti-Gravity, Athletic, Sneaky | 74 | G |
 | Viagor, Cuke, Mega bean | Sedating, Tropic Thunder, Cyclopean, Foggy | 92 | G |
 | Addy, Battery, Mega bean, Flu medicine, Cuke | Thought-Provoking, Energizing, Bright-Eyed, Cyclopean, Sedating | 101 | G |
+| Banana, Horse semen, Iodine, Motor oil, Chili | Sedating, Thought-Provoking, Long Faced, Jennerising, Slippery, Spicy (our run) | 118 (our run) | D |
 | Viagor, Paracetamol, Energy drink, Cuke, Banana, Paracetamol, Motor oil | Anti-Gravity, Tropic Thunder, Jennerising, Athletic, Thought-Provoking, Gingeritis, Sneaky, Slippery | 139 | G |
 | Paracetamol, Cuke, Paracetamol, Gasoline, Cuke, Mega bean, Battery | Sedating, Glowing, Balding, Tropic Thunder, Zombifying, Cyclopean, Foggy, Bright-Eyed | 154 | G |
 | Banana, Cuke, Paracetamol, Gasoline, Cuke, Battery, Horse semen, Mega bean | Sedating, Electrifying, Glowing, Tropic Thunder, Zombifying, Cyclopean, Bright-Eyed, Long Faced | 167 | G |
 
-**Mushrooms (plain about 65, no effect)**: 7 mixes
+**Mushrooms (plain about 65, no effect)**: 8 mixes
 
 | Ingredients, in this order | Effects on the finished piece | Price | Source |
 |---|---|---|---|
+| Viagor | Tropic Thunder (our run) | 95 (our run) | S |
 | Addy, Cuke, Motor oil, Motor oil | Slippery, Schizophrenic, Thought-Provoking | 116 | G |
 | Energy drink, Chili, Mega bean, Viagor | Athletic, Spicy, Foggy, Tropic Thunder [misprint: the price fits Bright-Eyed in place of Athletic] | 169 | G |
 | Mega bean, Cuke, Addy, Horse semen | Energizing, Thought-Provoking, Cyclopean, Long Faced [misprint: the price fits Electrifying in place of Thought-Provoking] | 182 | G |
@@ -278,16 +311,18 @@ The list also adds "not if" conditions: Banana does not turn Energizing if Cyclo
 | Viagor, Chili, Addy, Horse semen, Cuke, Mouth wash, Iodine | Balding, Spicy, Tropic Thunder, Electrifying, Jennerising, Long Faced [our run keeps Energizing as well and gives 247] | 233 | G |
 | Motor oil, Cuke, Paracetamol, Gasoline, Cuke, Battery, Horse semen, Mega bean | Anti-Gravity, Glowing, Tropic Thunder, Zombifying, Cyclopean, Bright-Eyed, Long Faced, Foggy (our run) | 300 or more | S |
 
-**Crystal line (plain 70, no effect)**: 6 mixes
+**Crystal line (plain 70, no effect)**: 8 mixes
 
 | Ingredients, in this order | Effects on the finished piece | Price | Source |
 |---|---|---|---|
 | Paracetamol, Cuke, Banana | Jennerising, Thought-Provoking, Gingeritis | 144 | G |
 | Cuke, Viagor, Mega bean | Cyclopean, Tropic Thunder, Foggy | 167 | G |
 | Energy drink, Mouth wash, Battery, Horse semen | Athletic, Balding, Bright-Eyed, Long Faced | 178 | G |
+| Addy, Motor oil, Battery, Horse semen | Electrifying, Slippery, Bright-Eyed, Long Faced (our run) | 193 (our run) | P215 |
 | Gasoline, Cuke, Battery, Mega bean | Zombifying, Cyclopean, Bright-Eyed, Foggy | 203 | G |
 | Addy, Battery, Horse semen, Chili, Mouth wash, Viagor, Paracetamol, Motor oil | Athletic, Bright-Eyed, Long Faced, Spicy, Balding, Tropic Thunder, Sneaky, Slippery | 277 | G |
 | Banana, Cuke, Paracetamol, Gasoline, Cuke, Battery, Horse semen, Mega bean | Electrifying, Glowing, Tropic Thunder, Zombifying, Cyclopean, Bright-Eyed, Long Faced, Foggy | 340 | G |
+| Motor oil, Cuke, Paracetamol, Gasoline, Cuke, Battery, Horse semen, Mega bean | Anti-Gravity, Glowing, Tropic Thunder, Zombifying, Cyclopean, Bright-Eyed, Long Faced, Foggy (our run) | 343 (our run) | H |
 
 **Powder line (plain 150, no effect)**: 5 mixes
 
@@ -299,7 +334,9 @@ The list also adds "not if" conditions: Banana does not turn Energizing if Cyclo
 | Banana, Cuke, Paracetamol, Gasoline, Cuke, Battery, Horse semen, Mega bean | Electrifying, Glowing, Tropic Thunder, Zombifying, Cyclopean, Bright-Eyed, Long Faced, Foggy | 729 | G |
 | Motor oil, Cuke, Paracetamol, Gasoline, Cuke, Battery, Horse semen, Mega bean | Anti-Gravity, Glowing, Tropic Thunder, Zombifying, Cyclopean, Bright-Eyed, Long Faced, Foggy | 735 | G |
 
-What a designer should notice: mushrooms, crystal and powder start with no effect and take the same swaps, so only the base price differs (GamerBlurb, 2026-04-06, on mushrooms; our run). The best known chain for one (Motor oil, Cuke, Paracetamol, Gasoline, Cuke, Battery, Horse semen, Mega bean) is the best known for all three; only the plant types need their own. Once found, one recipe serves three lines.
+What a designer should notice: mushrooms, crystal and powder start with no effect and take the same swaps, so only the base price differs (GamerBlurb, 2026-04-06, on mushrooms; our run). One chain (Motor oil, Cuke, Paracetamol, Gasoline, Cuke, Battery, Horse semen, Mega bean; +390%) is the dearest of those printed with their ingredients in the guides we read, for all three lines; only the plant types need their own. Once found, one recipe serves three lines.
+
+It is **not** the best there is. The calculator site's front page shows a powder mix of 777 (that is +418%, additions 62) but not its ingredients. And our own run of the rules of 8a finds chains of nine steps with +404%, 756 for powder (for example Cuke, Paracetamol, Mega bean, Motor oil, Cuke, Battery, Addy, Horse semen, Mega bean); with eight steps or fewer it found nothing above +390% (a shortened search, no proof). The ceiling of the price rule is the sum of the eight dearest effects, +424%: 183 for a plant, 786 for powder (our sum).
 
 ## 9. Growing goods
 
@@ -323,7 +360,7 @@ What a designer should notice: mushrooms, crystal and powder start with no effec
 | Spray bottle, mushroom bed | 15, 200 | Downtown | Keep the earth wet; flat box to grow in (PC Gamer, 2026-01-08) |
 | Air conditioner | 1,800 | with the mushrooms | Heats or cools an area; mushrooms need under 15 °C; warm air makes plants grow about 30% faster (ScreenHype, own measurement) |
 
-How long a plant takes: one guide gives 6.25 game hours for a tent and 3.45 for an air pot with the best lamp (GamerBlurb, 2025-08-31); a demo patch note says 9. So a plant is ready after about 3.5 to 6.25 real minutes (9 in the demo): always while you are out on a delivery.
+How long a plant takes: one guide gives 6.25 game hours for a tent, 3.45 for an air pot with the best lamp and about 2.2 for the best lamp with speed additive (GamerBlurb, 2025-08-31); a demo patch note says 9. So a plant is ready after about 2.2 to 6.25 real minutes (9 in the demo): always while you are out on a delivery. The guide does not add up air pot, best lamp and speed additive together (half of 3.45 would be about 1.7, our sum), nor the warm air.
 
 **Quality** has five steps: Trash, Poor, Standard, Premium, Heavenly. Plants are Standard by themselves, Premium with fertilizer only, Heavenly only through the drying rack (one step per 12 game hours). Crystal has the quality of the raw tablets for ever. A batch takes the quality of its worst part. Quality does not raise the listed price; it raises the success of samples and trust, and since 2025 customers pay a bonus when their wish is exceeded.
 
@@ -333,8 +370,8 @@ How long a plant takes: one guide gives 6.25 game hours for a tent and 3.45 for 
 |---|---|---|---|
 | Packaging station | 100 | start | Bags and jars by hand; can also unpack |
 | Packaging station Mk II | 750 | Hoodlum V | Turning wheel with a nozzle, seals by itself |
-| Mixing station | 500 | Hoodlum I | One product and one ingredient |
-| Mixing station Mk II | 2,000 | Peddler II | Takes goods in by itself, faster, 20 at once |
+| Mixing station | 500 | Hoodlum I | One product and one ingredient, up to 10 of each per run; 60 game minutes, about one real minute (calculator site's blog, 2025-04-12) |
+| Mixing station Mk II | 2,000 | Peddler II | Takes goods in by itself, faster (time not found), 20 at once (Steam news, 2025-02-08) |
 | Drying rack | 250 | Hustler III | One quality step per 12 game hours; warmth speeds it up (0.4.3) |
 | Chemistry station | 1,000 | second product | Crystal line, first half |
 | Lab oven | 1,000 | second product | Crystal and powder line, second half |
@@ -405,10 +442,27 @@ Source: PC Gamer, 2025, and patches. Each comes with a name and a photo (the not
 | Molly Presley | Westville | Brown apartment block, room 1 | 1,000 (one site: 100) | George Greene, Charles Rowland, Jerry Montero |
 | Brad Crosby | Downtown | Tent in the parking garage | 2,000 | Randy Caulfield, Greg Figgle, Eugene Buckley |
 | Jane Lucero | Docks | Camper van | 3,000 | Melissa Wood, Billy Kramer |
-| Wei Long | Suburbia | Shack behind Hyland Auto | not found | Jackie Stevenson, Jeremy Wilkinson, Harold Colt |
+| Wei Long | Suburbia | Shack behind Hyland Auto | 4,000 (BisectHosting, schedule1wiki.org) | Jackie Stevenson, Jeremy Wilkinson, Harold Colt |
 | Leo Rivers | Uptown | Shipping container by the church | 5,000 (PC Gamer) | Ray Hoffman, Michael Boog |
 
 All take 20% of what they sell and serve up to 10 customers each (8 before February 2026). They book two deals per time window (patch 0.4.3). They do not mind about quality. A gun in their pocket keeps robbers away, even without bullets (P950).
+
+### Which mix for which buyers (NFO)
+
+PC Gamer's dealer guide (2025-04-03) gives each dealer eight buyers, one cheap good that is quick to make and one costly speciality, chosen by the buyers' wishes and not by the highest price. We ran the goods through 8a and compared them with the favourites in chapter 21. "6 of 8" = six of the eight buyers who have a favourite find at least one in the goods; buyers without a favourite only look at quality and are left out.
+
+| Dealer | The eight buyers | Cheap good: wishes met | Costly good: wishes met |
+|---|---|---|---|
+| Benji Coleman | Austin Steiner, Donna Martin, Kathy Henderson, Ludwig Meyer, Melissa Wood, Peggy Myers, Peter File, Philip Wentworth | Sour Diesel, plain (40): 6 of 8, all by Refreshing | Green Crack + Banana, Horse semen, Gasoline, Banana, Cuke (87): 7 of 8, by Refreshing, Energizing, Focused; not Austin |
+| Molly Presley | Billy Kramer, Charles Rowland, George Greene, Joyce Ball, Kevin Oakley, Mac Cooper, Marco Barone, Meg Cooley | Granddaddy Purple + Horse semen (62): 4 of 7, by Long Faced and Sedating | Granddaddy Purple + Banana, Horse semen, Iodine, Motor oil, Chili (118): 7 of 7, by Long Faced, Thought-Provoking, Spicy, Sedating, Slippery |
+| Brad Crosby | Elizabeth Homley, Eugene Buckley, Geraldine Poon, Jeff Gilmore, Kevin Oakley, Lucy Pennington, Randy Caulfield, Sam Thompson | OG Kush + Cuke, Gasoline, Donut (55): 3 of 6, by Toxic, Calming, Euphoric, Calorie-Dense | Green Crack + Gasoline, Donut, Cuke, Flu medicine, Energy drink, Banana (89): 2 of 6, only Lucy and Sam |
+| Jane Lucero | Anna Chesterfield, Cranky Frank, Doris Lubbin, Eugene Buckley, Greg Figgle, Jennifer Rivera, Keith Wagner, Lisa Gardener | OG Kush + Viagor (55): 5 of 8, by Tropic Thunder and Calming (6 with XGamingServer's list for Anna) | Sour Diesel + Gasoline, Cuke, Paracetamol, Mega bean, Motor oil, Viagor (99): 8 of 8, by Tropic Thunder, Toxic, Slippery, Refreshing, Calming, Anti-Gravity |
+| Wei Long | Alison Knight, Carl Bundy, Chris Sullivan, Dennis Kennedy, Hank Stevenson, Jack Knight, Jackie Stevenson, Karen Kennedy | OG Kush + Energy drink (50): 2 of 5, by Athletic | OG Kush + Addy, Horse semen, Energy drink, Paracetamol, Addy (118): 5 of 5, by Athletic, Sneaky, Electrifying, Thought-Provoking |
+| Leo Rivers | Fiona Hancock, Herbert Bleuball, Jen Heard, Lily Turner, Michael Boog, Pearl Moore, Ray Hoffman, Walter Cussler | OG Kush + Donut, Donut (48): 4 of 6, by Explosive and Calming | Green Crack + Motor oil, Motor oil, Viagor, Donut, Donut (73): 5 of 6, by Schizophrenic, Explosive, Slippery, Tropic Thunder; not Jen |
+
+(Prices and effects are our run; names as in chapter 21, the guide spells a few of them differently. Since 0.4.3 a dealer takes ten buyers, so two places are free.)
+
+How such a match is made, step by step: write down the favourites of the eight, look for effects that several share, then look for the chain that puts one wish of each buyer on **one** piece. All six costly goods together meet 34 of 40 places on these lists, the cheap ones 24 (Eugene Buckley stands on two lists, Brad's and Jane's, and is counted twice; Kevin Oakley stands on two as well). **For a designer:** effects worth nothing in the price rule (Explosive, Schizophrenic, Toxic) are worth something here, because somebody in town wants them; so mixing has a second goal beside the price. The guide advises to keep the dearest goods and the biggest spenders for yourself. Brad's costly good fits badly in our run; a wrong swap in the list or a slip in the guide may be the reason (guess).
 
 ## 20. Suppliers
 
@@ -421,7 +475,7 @@ All take 20% of what they sell and serve up to 10 customers each (8 before Febru
 
 ## 21. The 66 regular customers
 
-Numbers: basic weekly money. Effects: the three favourites; "none" = only quality counts. Looks where a source gives them. (Patch Crazy, XGamingServer and the calculator site, read 2026-12-25; where they differ, two against one.)
+Numbers: basic weekly money. Effects: the three favourites; "none" = only quality counts. Looks where a source gives them. (Patch Crazy, XGamingServer and the calculator site, read 2026-12-25; where they differ, two against one. Update 0.4.2 changed "a few existing customers preferences to favour shrooms" (Steam news, 2025-12-26) without naming them, so some favourites may be out of date.)
 
 ### Northtown (low wishes)
 | Name | Money | Favourites | Look |
@@ -520,7 +574,7 @@ Order after GamerBlurb (2025-08-31), contents after ScalaCube.
 
 ## 25. Random events
 
-Body searches; desperate buyers; ambush by the family; dealer robbed; hidden parcel emptied; rival dealer meets your buyer; rivals spray a wall; weather change, lightning; a buyer recommends a friend; travelling group arrives.
+Body searches; desperate buyers; ambush by the family; dealer robbed; hidden parcel emptied; rival dealer meets your buyer; rivals spray a wall (interrupt them: less influence for them, rank points for you); weather change, lightning; a buyer recommends a friend; travelling group arrives.
 
 Source: the makers' update notes on Steam (0.4.0 rival family: ambushes, dealers robbed, parcels stolen, deals with your buyers; 0.4.3 rivals spraying walls; 0.4.4 weather and lightning; 0.4.7 travelling groups; desperate buyers and recommendations in earlier notes).
 
@@ -542,7 +596,7 @@ Source: the makers' update notes on Steam (0.4.0 rival family: ambushes, dealers
 | Magnate | Worth 10,000,000 | 5.7% |
 | hidden: Finishing the Job | End of the rival family | not shown |
 
-What this tells: nearly nine of ten players get the first dealer, but only one in eight gets rich. Most stop in the middle.
+What this tells: 88.0% took on a first dealer, and 12.8%, about one in eight, reached a worth of 1,000,000. The shares do **not** show how far players came in the story: nobody has to be worth that much, spray 25 walls or buy the golden board to go on (one player finished the whole story with 150,000 earned in all, P746), the opening can be skipped, and the share of the one that marks the end, Finishing the Job, is hidden.
 
 ## 27. Phone apps
 
@@ -550,7 +604,7 @@ Messages · Contacts (net of people, trust, influence of the rival) · Map · Jo
 
 ## 28. Street objects
 
-**You can use:** cash machines and cola machines (can also be smashed for money; repaired after one sleep), green recyclers that pay for rubbish, phone booths (story calls), dumpsters you can climb into and close, taps, ladders, manholes, two petrol shops with a loading place. **You can pick up and throw:** crates, liquid drums, gas bottles, basketballs, rubbish; post boxes fall over. **Only to look at:** bus stops with joke adverts, statue of Nixon, a huge curfew warning sign by the pawn shop, decorative parked cars, trees and bushes. **Walls to spray:** marked with a white outline: 46 in August 2025 (Northtown 8, Westville 9, Downtown 10, Docks 7, Suburbia 3, Uptown 9), five more in November 2025 and one on the bungalow roof in February 2026, so 52 known. Residents carry boom boxes (P799) and, since March 2026, umbrellas.
+**You can use:** cash machines and cola machines (can also be smashed for money; repaired after one sleep, since 2025-04-20), green recyclers that pay for rubbish, phone booths (story calls), dumpsters you can climb into and close, taps, ladders, manholes, two petrol shops with a loading place. **You can pick up and throw:** crates, liquid drums, gas bottles, basketballs, rubbish; post boxes fall over. **Only to look at:** bus stops with joke adverts, statue of Nixon, a huge curfew warning sign by the pawn shop, decorative parked cars, trees and bushes. **Walls to spray:** marked with a white outline: 46 in August 2025 (Northtown 8, Westville 9, Downtown 10, Docks 7, Suburbia 3, Uptown 9), five more in November 2025 and one on the bungalow roof in February 2026, so 52 known. Residents carry boom boxes (P799) and, since March 2026, umbrellas.
 
 **Hidden parcels** (about 26): behind Dan's Hardware, grocery shop, motel office, Top Tattoo, Randy's bait shop, laundry, Slop Shop, auto shop, casino, Crimson Canary, medical practice, fire station, bank, fountain, Gas-Mart, builder's yard, church; walls of the arcade, taco shop, pawn shop, warehouse, skate park; under the west bridge; gazebo; grey building at the docks; central canal.
 
@@ -581,4 +635,4 @@ One clean setting for all of it (worked out in `11-how-ours-could-be-better.md`)
 
 ## 32. What we could not find
 
-The two wikis (Fandom and wiki.gg) refuse programs, so these lists stay open: tattoos, base hair styles, full furniture prices of the 2025 and 2026 updates, prices of the storage closets, big sprinkler, golden pistol, sewer office and medical centre, Wei Long's fee, favourites of the four customers of 0.4.2, damage values, exact fines (only 50 dollars for graffiti is known), chance values for weather, batch size of the crystal line. Of the mixes only 59 are given (8b) out of the 2,627 the calculator site counts; the game publishes no list of swaps (8a is a community list with two additions, one printed mix does not come out with it, and two name a wrong effect). We looked in the store page, all 75 patch notes, press guides, two calculators and two map sites.
+The two wikis (Fandom and wiki.gg) refuse programs, so these lists stay open: tattoos, base hair styles, full furniture prices of the 2025 and 2026 updates, prices of the storage closets, big sprinkler, golden pistol, sewer office and medical centre, favourites of the four customers of 0.4.2, damage values, exact fines (only 50 dollars for graffiti is known), chance values for weather, batch size of the crystal line. Of the mixes only 80 are given (8b), while the calculator site counts 2,627; the game publishes no list of swaps (8a is a community list with two additions, two printed mixes do not come out with it, and two name a wrong effect). We looked in the store page, all 75 patch notes, press guides, two calculators and two map sites.

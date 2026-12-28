@@ -51,7 +51,7 @@ Money buys rooms and machines. **Rank** (experience points) allows you to buy th
 | Knocking out a rival or an officer | 20 |
 | Picking a pocket | 5 |
 | Missions | "varies, often large bonuses" |
-| Inventing a new mix (since 0.4.3), spraying a wall (since 0.4.0) | amount not found |
+| Inventing a new mix (since 0.4.3), spraying a wall (since 0.4.0), interrupting a rival who sprays one (since 0.4.3) | amount not found |
 
 (GamerBlurb, 2025-08-31.) The day's points are counted when you go to bed; good players make 500 to 1,000 a day (same). At that speed the way to Kingpin takes 57 to 114 game days, that is 23 to 46 real hours (our sum).
 
@@ -91,14 +91,14 @@ Money buys rooms and machines. **Rank** (experience points) allows you to buy th
 | First plant type, plain | 38 | 0 | start |
 | OG Kush + mouth wash (gives Anti-Gravity, Balding) or + mega bean (Glowing, Foggy) | 64 | 4 to 7 | first mixing mission, which asks for a mix worth 60 (PC Gamer); effects worked out by 02, 8a |
 | OG Kush + banana, cola, banana (Jennerising, Thought-Provoking, Energizing, Gingeritis) | 80 | 6 | PC Gamer |
-| Best plant mixes | 165 to 171 | 31 to 39 | calculator site |
+| Dearest plant mixes we found | 165 to 176 | 31 to 49 | calculator site (165 to 171), PC Gamer (172), BisectHosting (176); "over $200" in one blog breaks the price rule (02, 8b) |
 | Crystal line, plain | 70 | | |
-| Best crystal mixes | 340 to 342 | 33 to 38 | PC Gamer, calculator site |
-| Best mushroom mixes | 233 (PC Gamer), over 300 (GamerBlurb) | | |
+| Dearest crystal mixes we found | 340 to 342 | 33 to 38 | PC Gamer, calculator site |
+| Dearest mushroom mixes we found | 233 (PC Gamer), over 300 (GamerBlurb) | | |
 | Powder line, plain | 150 | | |
-| Best powder mixes | 735 to 777 | 42 to 62 | PC Gamer, calculator site |
+| Dearest powder mixes we found | 735 to 777 | 42 to 62 | PC Gamer (735); calculator site (777, its front page names no ingredients) |
 
-Ingredients, order and effects of 59 mixes: `02-content.md`, 8b.
+Ingredients, order and effects of 80 mixes: `02-content.md`, 8b; which mix suits which buyers: 02, chapter 19.
 
 One cheap ingredient for 4 dollars nearly doubles the price of a piece. That is the strongest single "aha" in the economy, and it comes in the first evening.
 
@@ -137,14 +137,14 @@ Because each buyer has a **money** limit and not a **piece** limit, a dearer mix
 | Businesses | 84,000 | 4,000 + 10,000 + 20,000 + 50,000; medical centre unknown |
 | Vehicles, one of each | 136,000 | nobody needs more than one |
 | Skateboards | 4,325 | the golden one for 1,500 is the first dream |
-| Dealers | about 11,500 and one unknown | 500, 1,000, 2,000, 3,000, 5,000; Wei Long not found |
+| Dealers | 15,500 | 500, 1,000, 2,000, 3,000, 4,000, 5,000 (BisectHosting, schedule1wiki.org) |
 | Weapons | 11,400 and the golden pistol | |
 | Fancy goods | single pieces up to 10,000 | a gold bar, watches, chains, a clock, paintings |
 | Wages, example barn | 1,700 a day | 1 cleaner, 2 growers, 2 cooks, 3 carriers (set-up of PC Gamer); hiring them costs 12,500 once |
 
 **Costs do not bite.** One grower costs 200 a day and looks after eight pots. Two harvests a day are 192 pieces, plain worth 7,300 dollars (our sum). There is no rent, no tax, no repair, no spoiled stock.
 
-**Money runs out of meaning.** All large things together cost about 580,000 dollars, and a finished network can earn that in two to three game weeks, six to eight real hours (our sum). Players feel exactly this: "What is the point of making hundreds of thousands of dollars when there is nothing to buy?" (N86); "There is no upper limit money sink." (N997); a player with 10,000 or 50,000 in hand feels no difference (P551).
+**Money runs out of meaning.** All large things together cost about 590,000 dollars, and a finished network can earn that in two to three game weeks, six to eight real hours (our sum). Players feel exactly this: "What is the point of making hundreds of thousands of dollars when there is nothing to buy?" (N86); "There is no upper limit money sink." (N997); a player with 10,000 or 50,000 in hand feels no difference (P551).
 
 ## 5. Two purses and the narrow bridge between them
 
@@ -184,7 +184,7 @@ The late-game version of the same day, in a player's words (P920, summed up by u
 
 **Good pace, first third**
 - In the first evenings something new opens about every half hour (our estimate from the rank table and PC Gamer's 15 hours to Bagman V).
-- Waiting is always filled: while a plant grows (3.5 to 6.25 real minutes; 9 in the demo) you make two or three deliveries.
+- Waiting is always filled: while a plant grows (about 2.2 to 6.25 real minutes; 9 in the demo) you make two or three deliveries.
 - The hand task gets old just before the tool that ends it arrives. Multiplayer.it (2025-05-22, translated): the game is "perfectly aware when one of its mechanics starts to bore".
 
 **Bad pace, last third**
@@ -192,7 +192,7 @@ The late-game version of the same day, in a player's words (P920, summed up by u
 - Bottleneck moves from *making* to *carrying*: "you end up spending almost all your time running errands and supplies around" (N494).
 - The largest building has only two or three loading bays, one van per bay.
 - Laundering waits 24 minutes of real time and needs you in person.
-- The influence bar can stop you for good if you did things in the wrong order (N372, N446).
+- The influence bar can stop you if you did things in the wrong order (N372, N446, late 2025). Since 0.4.3 (2026-02-02) you can also lower it by interrupting rivals who spray walls, a source that comes again; still, N534 (March 2026) and N775 (August 2026) saw no way on but console commands.
 - The last achievement (10 million) is "a bit tedious with just giving your dealers product and waiting for them to sell", about a week of playing (P851).
 
 **Numbers from our 1,991 reviews:** repetition or boredom is the most frequent complaint: about 207 of 1,000 negative reviews, and about 94 of 991 positive ones say it too.
@@ -204,7 +204,7 @@ The late-game version of the same day, in a player's words (P920, summed up by u
 | 2025-06 (0.3.6) | Workers can move between houses, shelves get filters | Less rebuilding |
 | 2025-08 (0.4.0) | Districts open by pushing down a rival instead of by rank | Mood falls from 95-96% to 92% in two weeks (Steam review history); later eased |
 | 2025-12 (0.4.2) | Rival's bar in the second district halved to 500; cleaners take 6 bins instead of 3; bush gives 12 leaves instead of 9 | Fewer dead ends |
-| 2026-02 (0.4.3) | Dealers carry 10 buyers instead of 8, but only 2 deals per part of the day instead of 3; points for new mixes | More variety, less flood |
+| 2026-02 (0.4.3) | Dealers carry 10 buyers instead of 8, but only 2 deals per part of the day instead of 3; points for new mixes; rivals spray walls, and stopping them lowers their bar | More variety, less flood; one more way to lower it |
 | 2026-03 (0.4.5) | Reorder button for deliveries; option to shuffle the mixing rules | Less menu work, new reason for a second round |
 | 2026-10 (0.4.7) | Travelling groups who buy in bulk; laundering 25 to 50% higher; one more business | A use for large stock |
 

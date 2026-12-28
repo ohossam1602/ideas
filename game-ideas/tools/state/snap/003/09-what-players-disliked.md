@@ -1,8 +1,8 @@
 # PowerWash Simulator: what players disliked
 
-**Base:** 987 negative Steam reviews with text (May 2021 to December 2026) plus all complaints inside the 999 positive ones; all read (long reviews, about a third, in shortened form). Half of the negative writers had stopped before hour 12; 83 of 1,000 had taken their money back. Counts are my own rough count; one review can count several times. "N533" and "P486" are my review numbers. Translated quotes are marked. The press stands at the end.
+**Base:** 987 negative Steam reviews with text (May 2021 to December 2026) plus all complaints inside the 999 positive ones; all read (long reviews, about a third, in shortened form). Half of the negative writers had played under 12 hours **when they wrote**, but many went on afterwards: up to the day of reading only 40 percent had stayed under 12 hours, and the middle one had 21.6 hours (`_work/reviews/raw.jsonl`, hours then and in total). 83 of 1,000 had taken their money back. Counts are my own rough count; one review can count several times. "N533" and "P486" are my review numbers. Translated quotes are marked. The press stands at the end.
 
-| Rank | Point | Negative (of 987) | Inside positive (of 999) |
+| No. | Point | Negative (of 987) | Inside positive (of 999) |
 |---|---|---|---|
 | 1 | The last one percent | 145 | 75 |
 | 2 | The same work for 40 hours | 174 | some |
@@ -17,7 +17,14 @@
 | 11 | Pain in hand and wrist | 8 | 20 |
 | 12 | Small upgrades, slow money | 10 | few |
 | 13 | Controls that fight the player | 15 | few |
-| 14 | Ladders, gaps, places out of reach | 15 | few |
+| 14 | Ladders, gaps, places out of reach | 30 | few |
+| 15 | Silence | 7 | 9 |
+| 16 | Water and dirt do not behave like water and dirt | 8 | 3 |
+| 17 | Missing: workshop or mods (the most wished thing) | 11 | 10 |
+| 18 | Trust: data question 14, staff posts 10 | 24 | few |
+| 19 | Messages that break in; story that leaves cold | 12 | none found |
+
+From place 9 on the order is loose; the numbers stay as they are because other files point to them.
 
 The last one percent stands first because fans and haters name it alike and because it spoils **every** job.
 
@@ -54,6 +61,7 @@ The last one percent stands first because fans and haters name it alike and beca
 **What exactly:** only the host gets stars, tools and the whole pay. The helper has the host's washer, buys nothing and gets 25 percent, before May 2022 nothing.
 **How often:** about 143, together with connection trouble.
 **Quotes:** "This game outright punishes your co-op partner by making them do four times the work" (N609). "In a nutshell you only help the host and spend hours for nothing" (N171).
+**Why:** the evening leaves no trace in the helper's own game: hardly any money, no stars, no tools, so the same jobs must be done once more alone. Players take it as an insult to their time: "insulting to my partner's time and enjoyment" (N609).
 **Further points:** connection breaks, dirt that is clean for one and dirty for the other (seconds to 30 minutes late), "'downloading dirt' taking 5 full mins to download 2.8mb of data" (N418); no search for strangers; no split screen; PlayStation and Switch cut off from the others; career for two only: "if youre 3 people you arent ALLOWED to play a map for the first time" (N846).
 **Answer in part 2:** money and progress for all, split screen, four players. It is what reviewers praise first.
 **For a new game:** both progress fully, in both games, from any device; join in the middle within seconds.
@@ -79,6 +87,7 @@ The last one percent stands first because fans and haters name it alike and beca
 **What exactly:** van, garden, whole house, playground: within three hours the job is ten times as large and the tool still the same. In the last third come 3 to 4 hours of tiles.
 **How often:** about 35 say it in so many words; it stands behind point 2.
 **Quotes:** "I felt the challenge increased only using scale. The first mission was a van, then a backyard, then A HOUSE" (N206, 26 votes, money back). In the subway "it becomes an exercise in tedium" (N388).
+**Why:** the job grows, the hand does not. On the largest places "not even the best washer with soap seems to make quick work of" the walls and ceilings (N388), and people go on only for the next tool: "I found myself forcing myself to clean a big house only because I wanted to see what the next powerwasher was like" (N206).
 **Good against it:** vehicles and things with many small parts are loved by the same people (N47).
 **Proof in numbers:** 82 percent of owners finish the van, 44 percent reach about job 10, 20 percent the end (Steam).
 **For a new game:** grow in **strangeness**, not in square metres. No job over 60 to 90 minutes without a natural break.
@@ -88,6 +97,8 @@ The last one percent stands first because fans and haters name it alike and beca
 **What exactly:** 24.99 US dollars, 72.93 with all packs. At the full release in July 2022 the price in Turkey rose from 32 to 200 lira (N163, N207 with 106 votes), in Argentina from about 200 to 1,400 pesos (N204).
 **Closed:** players in Russia could not load or play what they had bought (2021 to 2022), and in October 2025 the same with part 2: a wave of bad reviews on part 1 (N780, N784).
 **How often:** price about 35, countries about 15.
+**Why:** the same game cost several times as much from one day to the next: good for relaxing, writes a player from Argentina, but not worth such a sum (N204, translated). And who has paid wants to play: a Russian player thanks the studio bitterly for the chance to buy the game and no chance to play it (N784, translated).
+**Quotes:** "I think it's too expensive for the price. Wait for a sale if you want to get it" (N211).
 **For a new game:** tell of price steps weeks before; check local prices by hand; never sell where people cannot play.
 
 ### 9. Parts finish by themselves at the wrong moment
@@ -110,6 +121,7 @@ The last one percent stands first because fans and haters name it alike and beca
 
 **What exactly:** the same small movement for hours, a finger on a button.
 **How often:** about 8 negative, 20 positive; Asian players name it often.
+**Why:** the stroke is always the same and nothing in the game does it for you; one player wishes for "preset repeatable move options" (N928), another has only a sore trigger finger (P367). Large jobs give no pause for hours (N726, translated).
 **Quotes:** "I feel like I'm shredding my wrist with the back and forth motions" (N928). "Be careful not to give yourself RSI" (P469).
 **For a new game:** spraying that stays on is the normal setting; stroke help that finishes a straight line; a kind word after 45 minutes.
 
@@ -129,21 +141,31 @@ The last one percent stands first because fans and haters name it alike and beca
 ### 14. Ladders, gaps, places out of reach
 
 **What exactly:** getting stuck on slopes (N883, translated), jumps from ladders, spots "where you just... can't hit it... at all" (N706), no way to crawl under the dinosaur (N631), a body too wide for narrow places (N411, translated).
-**How often:** about 15.
+**How often:** about 30 of 987 (own count by word search, hits read; an earlier count said 15).
+**Why:** the body is wide and the jet switches itself off when you stand too close, so you see the spot and cannot hit it (N411, translated); "Stair is too large for small space and cannot be rotated" (N773); "Some stages don't even have ladders or scaffolds" (N661). One gave up for this alone, for getting stuck so often (N852).
 **For a new game:** each part must be reachable from one comfortable place; test it with a machine for every part.
 
 ### 15. Silence
 
-About ten reviews and a part of the press miss music; see `06-sound-and-music.md`, section 5. **For a new game:** a radio, off if you like.
+**What exactly:** no music while you work, only water, bell and a thin background.
+**How often:** about 16 of 1,986 miss music (7 negative, 9 positive), and a part of the press; see `06-sound-and-music.md`, section 5.
+**Why:** without a podcast of your own only the water is left, and it wears people out: a German player had enough of the constant noise after half an hour (N597, translated), another speaks of "the ominous silence" that makes every map "empty and soulless" (N831).
+**Quotes:** "Desperately needs couch coop and background music" (N450).
+**For a new game:** a radio, off if you like.
 
 ### 16. Water and dirt do not behave like water and dirt
 
 **What exactly:** water does not run down, dirt vanishes instead of flowing, nothing gets wet or dirty again.
-**How often:** a small but steady voice. A Japanese player: if you wash from below, the dirt from above should run over it (N528, translated); a Chinese one wants the dirty water to soil clean places again (P335, translated, 58 votes).
+**How often:** about 11 of 1,986 (8 negative, 3 positive; hits read).
+**Why:** the name promises a simulator: "it should realistically feature accurate water physics, but it falls short in this regard" (N746). For a Chinese player it is without running dirty water only a colouring game (N212, translated).
+**What they imagine:** a Japanese player: if you wash from below, the dirt from above should run over it (N528, translated); a Chinese one wants the dirty water to soil clean places again (P335, translated, 58 votes).
 **Careful:** others love exactly that "water instantly evaporates" (P681).
 **For a new game:** run-off that is beautiful to see and never harmful.
 
 ### 17. Things that were missing
+
+**How often:** a workshop or mods about 21 of 1,986 (11 negative, 10 positive), a split screen about 5; the others one to three voices each.
+**Why:** those who love the game most run out of places: "I've powerwashed nearly every level" more than ten times, writes a player with 1,320 hours who wishes for levels made by others (P204). Others suspect a business reason: "They refuse to add steam workshop support because they want to charge for every single map" (N356).
 
 | Wish | Voices |
 |---|---|
@@ -157,6 +179,8 @@ About ten reviews and a part of the press miss music; see `06-sound-and-music.md
 
 ### 18. Trust
 
+**Why:** the terms change after the purchase. One player came back to a game they had loved and read that the price paid was "no longer good enough" without personal data as well (N405). None of this touches the washing itself, but it spoils the good will that point 08-12 has built (guess).
+
 - **Data consent:** about 14 reviews. The question at the start offers only "accept" or leave: "This game doesn't even have a button to say no" (N944, 31 votes).
 - **Advert for part 2** at the start of the game in October 2025, which could not be skipped and made the start slow; the advert was removed (N743).
 - **Private posts of a staff member** about a political killing in the USA in September 2025: about 10 reviews, several with 13 to 39 votes. Nothing to do with the game, but it probably pulled the month down to 83 percent.
@@ -165,6 +189,14 @@ About ten reviews and a part of the press miss music; see `06-sound-and-music.md
 - **"Just get the sequel"** (N938): since October 2025 the first game stands in the shadow of its better sister.
 
 **For a new game:** ask for data with a clear "no" of the same size, or do not ask.
+
+### 19. Messages that break in and cannot be switched off
+
+**What exactly:** at the start, at every star and at the end client messages slide over the picture while both hands are at work. There is no setting for later or never (N161, N211, N939; the option lists of the wiki name none).
+**How often:** about 12 of 987 negative reviews complain about messages or story (own count, hits read): four that the messages interrupt or cannot be turned off (N161, N211, N557, N939), four that they are dull, unfunny or do not fit (N49, N136, N703, N831), four that the story leaves them cold (N188, N267, N719, N955). In co-op the guest gets no texts at all, which one player misses (N360). Against this stand about 72 of 999 positive ones who love the story (08-5), two of them because it can be ignored so easily (P143, P428).
+**Why:** people come to switch their head off, and a message looks like the telephone they want to forget: "these interruptions are like having a phone stuck in your field of view constantly getting notifications" (N557).
+**Quotes:** "There needs to be an option to turn off messages mid-game, and wait until the job is complete to see them" (N161). "There is no way to turn off the in-game super-annoying pop-ups" (N211).
+**For a new game:** words wait until the hands rest: a small lamp in the world, a letter at the end of the job, or a voice; and one switch that turns all of it off.
 
 ## When the mood fell
 
@@ -181,18 +213,24 @@ All other 62 months lie between 92 and 99 percent (`_work/steam/review-history.t
 
 ## Why people stopped playing
 
-1. Before hour 2: sickness, "this is work", controller trouble. They take the money back.
-2. Hours 2 to 10: the first house or the playground: too large with a weak tool.
-3. Hours 10 to 25: nothing new; the tools are bought.
-4. Hours 25 to 40: the subway. One player with 102 hours starts again and again and will "just... lose the desire to continue once I reach the subway level" (P739).
-5. After the end: only packs to buy, and hunters of achievements who are angry.
+The hours are measured (`raw.jsonl`, 987 negative reviews with text, hours at the moment of writing). The words are counted hits, mostly for English words and not read one by one. What follows from them is my own reading, so take the last column as a **guess**.
+
+| Hours when writing | Reviews | Words that stand out | Probably why they stop (guess) |
+|---|---|---|---|
+| under 2 | 234, among them 76 of the 83 who took the money back | boring or tedious 35, sickness 25, house or garden 15 | sickness; "this is work"; a plugged-in controller that blocks everything (N209, 0.2 hours) |
+| 2 to 10 | 231 | boring or tedious 29, sickness 22, house or garden 12 | the first house or the playground: too large for a weak tool (N206 and N631 stopped at 1.9 hours, just at this step) |
+| 10 to 25 | 156 | achievements or packs 27, boring or tedious 16 | nothing new to do |
+| 25 to 40 | 93 | achievements or packs 22, boring or tedious 13 | the long last third. One player with 102 hours starts again and again and will "just... lose the desire to continue once I reach the subway level" (P739) |
+| over 40 | 273 | achievements or packs 148 | the game is done; only packs are left to buy, and hunters of achievements are angry |
+
+In total hours, up to the day of reading, 19 percent stayed under 2 hours, 18 percent at 2 to 10, 16 percent at 10 to 25, 9 percent at 25 to 40, and 37 percent went over 40: most critics know the game well.
 
 ## What the press disliked
 
 | Who | Point |
 |---|---|
 | TechRaptor, 5 of 10 | "next to no evolution throughout its entire adventure"; "The scale increases, but your output doesn't, and a 50-hour playtime seems more like a threat than a gift"; only the host progresses |
-| DualShockers, 6 of 10 | "an absolute bore and a chore", and still he could not stop |
+| DualShockers, 6 of 10 | "an absolute bore and a chore", and still the reviewer could not stop |
 | Gameblog, 6 of 10 | "only varies its environments, and is not a technical showcase" |
 | Everyeye, 7.3 | long levels grow monotonous and "break the zen formula" |
 | Nintendo Life, 7 of 10 | no motion control, stiff sticks (motion control came in August 2023) |

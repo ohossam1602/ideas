@@ -1,5 +1,7 @@
 # Handover: game 002, Schedule I
 
+**State on 2026-12-28: checks 1, 2 and 3 are made (check 3: PASS), all gaps are mended and check 3's three exact corrections are in. What stayed "not found" stands in `12-sources.md`; `checks/002-3.md` lists a few small things. All below is old history.**
+
 **State at hand-back (2026-12-25, later teammate): all 13 files, 100 pictures and images/index.md are written; the corrections to 05 listed below are made; gm check 002 passes. Everything below is old history.**
 
 Written by the lead from the records of the teammate before you, which was stopped in the night of 2026-12-25 (about 02:24) by the account's limit. These are that teammate's own notes to itself, not orders to you: your orders are the brief and instructions.md. Something listed here as still open may already be done, so look at the files first. Where it says "I", it means the teammate before you.
@@ -11,7 +13,7 @@ Summary:
 
 I am a subagent (one of 105 teammates working at once). The agent that launched me gave this task (user-role prompt, verbatim):
 
-> "Make the complete manual for ONE game: Schedule I (game 002). First read your whole brief, D:\Omar Games\briefs\002-schedule-i.md, and carry it out from start to end; it holds the task, the rules and the tools. Your folder: D:\Omar Games\games\002-schedule-i (write only there). Work independently and at your very best: all 13 files, 50 to 100 pictures with index.md, every collected review read, nothing invented. If the folder already holds work, go on from it. End with at most ten lines, as the brief says."
+> "Make the complete manual for ONE game: Schedule I (game 002). First read your whole brief, <project>\briefs\002-schedule-i.md, and carry it out from start to end; it holds the task, the rules and the tools. Your folder: <project>\games\002-schedule-i (write only there). Work independently and at your very best: all 13 files, 50 to 100 pictures with index.md, every collected review read, nothing invented. If the folder already holds work, go on from it. End with at most ten lines, as the brief says."
 
 The final report goes through **SubagentHandback({message: <full report>})**. That call ends the run, so it comes last. Plain text at the end is not delivered; no SendMessage. The report has at most ten lines: what is done, how many pictures, how many reviews were really read, what could not be found.
 
@@ -21,7 +23,7 @@ The final report goes through **SubagentHandback({message: <full report>})**. Th
 1. Identify the game. 2. Collect sources. 3. Read the player reviews. 4. Collect pictures. 5. Write the files one after the other, saving each at once. 6. Reread as a designer who has never played, and research what is still missing. 7. Go through the finished-list and mend.
 Don't stop before all 13 files, the pictures and `images/index.md` are finished and `gm check 002` shows no gaps that can still be mended.
 
-### The 13 files (in D:\Omar Games\games\002-schedule-i\)
+### The 13 files (in <project>\games\002-schedule-i\)
 Each starts with `# Schedule I: <subject of the file>`.
 - **00-overview.md, 01-gameplay.md, 02-content.md, 03-progression-and-economy.md: written and corrected. 05-story-and-characters.md: written, needs the small corrections in section 7.**
 - **04-art-and-look.md**: style in words an artist can work from (shapes, proportions, colours, light, materials, detail, camera, animation, effects, weather, how characters and places are built, mood, performance, what looks dated); point to pictures by file name for each statement.
@@ -41,7 +43,7 @@ Each starts with `# Schedule I: <subject of the file>`.
 - "Write only inside this folder. You work alone and don't start other agents."
 - "Fetch **every** web page and picture with the shared tool `gm`. It makes all of you together keep to one request a second per site, obeys robots.txt and stops where a site refuses. Never fetch with curl, wget, Python, PowerShell or a web-fetch agent: 105 at once would get this PC blocked everywhere."
 - "Use only: the Bash tool (for `gm`), Read, Write, Edit, Grep, Glob, and WebSearch for finding pages (load it with ToolSearch `select:WebSearch`; mode `standard`, and `extended` only when standard finds too little). Not the Chrome browser, not connectors such as Canva, Miro, Drive or Shopify, no published artifacts, no memory files."
-- "One command at a time, nothing in the background, install nothing, download no videos or programs. Don't change anything in `D:\Omar Games\tools`."
+- "One command at a time, nothing in the background, install nothing, download no videos or programs. Don't change anything in `<project>\tools`."
 - "If `gm` says a site refused: that is final. Use another source and note it for `12-sources.md`. If it says a site has a queue or a pause: do other work and come back."
 - "**Respect the sites:** follow robots.txt and the terms, one request a second, no sign-ins, no paid pages, no going round a block. If a site refuses, don't try another way in: use another source and note it in `12-sources.md`. IGN, Eurogamer, Fandom wikis, GOG, StrategyWiki and YouTube are known to refuse programs."
 - "**Quotes:** short, at most two sentences. Never copy whole articles or guides. Never keep the names of reviewers."
@@ -59,7 +61,7 @@ Each starts with `# Schedule I: <subject of the file>`.
 ## 2. Key Technical Concepts
 
 - Today's date in the session: 2026-12-25.
-- **gm tool** (`GM="D:/Omar Games/tools/gm"`, Bash, path in quotes, timeout 178000, prefix `timeout 170`, one gm command per message):
+- **gm tool** (`GM="<project>/tools/gm"`, Bash, path in quotes, timeout 178000, prefix `timeout 170`, one gm command per message):
   - `"$GM" status 002`; `"$GM" page 002 "URL" --max N | --find "regex" | --links "word" | --images` (whole text saved in `_work/pages/`, readable again with Read)
   - `"$GM" add 002 "PAGE-URL" "PICTURE-URL" ...`, `"$GM" sheets 002`, `"$GM" keep 002`, `"$GM" drop 002 012 013`, `"$GM" sources 002`, `"$GM" check 002` (**check and sources not run yet**)
 - **Reviews:** full texts in `_work/reviews/raw.jsonl` (line = N-number for negative; 1000 + P-number for positive; Read with offset and limit 1). Portion files `negative-01..07.txt`, `positive-01..06.txt` can be searched with Grep.
@@ -68,12 +70,12 @@ Each starts with `# Schedule I: <subject of the file>`.
 
 ## 3. Files and Code Sections
 
-- **`D:\Omar Games\games\002-schedule-i\00-overview.md`** — written; this session the paragraph on the day was corrected (24 real minutes, one minute per game hour, GamerBlurb 2025-08-31; saving by hand at an intercom).
+- **`<project>\games\002-schedule-i\00-overview.md`** — written; this session the paragraph on the day was corrected (24 real minutes, one minute per game hour, GamerBlurb 2025-08-31; saving by hand at an intercom).
 - **`...\01-gameplay.md`** — written (25 sections) and corrected this session: console commands (`setlawintensity` 0–10, `setdayduration`), length of the day and late-night orders until 6:00, plant table, mushroom/powder/brick steps, new table "What a pot gives", quality rules, mixing-station limit (20 belongs to Mk II, first station "not found"), counter-offer (about twice accepted), handover/bonus/asking price, trust bar (five colours, 0–5; only "Friendly" and "Loyal" known), delivery 200 dollars, 2 h vs 6 h, body search, arrest (only 50 dollars for graffiti known), influence table, breaking the deal, graffiti, pickpocketing, saving contradictions.
 - **`...\02-content.md`** — written and corrected this session: sewers (8 entrances; key 1,000 Jen Heard, 1,500 Oscar, about 50 places), boutique prices, workers' notice board, truce mission, phone apps, planned things (first map expansion; store quote), new **chapter 31 "Everything marked NFO and its clean replacement"** (table), chapter 32 "What we could not find". Dealer paragraph verified (two deals per window: news.md 783; gun tip P950).
 - **`...\03-progression-and-economy.md`** — WRITTEN this session, 11 sections: climb table, two ladders (ranks with cumulative points, what gives points, what opens when), money in, money out, two purses, a day and a week, pace, changes by the makers, how the game earns money, fair/unfair, lessons. Own sums used there (re-checked): ranks cumulative 0 / 1,000 / 3,000 / 6,125 / 10,250 / 15,375 / 21,625 / 28,875 / 37,250 / 46,625 / 57,000 (Kingpin I); 57–114 game days = 23–46 real hours at 500–1,000 points a day; about 20 of 55 steps open something, 16 of them in the first 18 steps = 80% of novelties in 14% of the ladder; first workshop costs 273, first harvest brings 304; basic weekly money of the 62 listed buyers 65,000 (10,300 / 7,700 / 8,000 / 9,000 / 12,000 / 18,000), times 4 at top rank = 260,000; everything big in the game costs about 580,000 (rooms 335,875; businesses 84,000; vehicles 136,000; skateboards 4,325; dealers 11,500; weapons 11,400) = two to three game weeks = six to eight real hours; laundering 27,000 a day; barn example hiring 12,500, wages 1,700 a day. **Still to add in its section 9:** first official merchandise (see below).
 - **`...\05-story-and-characters.md`** — WRITTEN this session, 8 sections (world, story, main characters, residents table, groups, humour table, endings, what a clean story can take). Corrections open, see section 7.
-- **`...\_work\keep.txt`** (98 lines) and **`...\images\`** (98 pictures + `index.md`) — done. I read index.md in full this session (kind, what it shows, what can be learnt for each picture); **read it again before writing 04** (`D:\Omar Games\games\002-schedule-i\images\index.md`, 104 lines). File names (all .jpg):
+- **`...\_work\keep.txt`** (98 lines) and **`...\images\`** (98 pictures + `index.md`) — done. I read index.md in full this session (kind, what it shows, what can be learnt for each picture); **read it again before writing 04** (`<project>\games\002-schedule-i\images\index.md`, 104 lines). File names (all .jpg):
   001-grower-under-purple-lamps, 002-rival-men-in-rain-at-night, 003-town-overview-in-haze, 004-car-chase-with-police-at-night, 005-customer-waiting-at-canal, 006-lab-seen-from-above, 007-four-products-on-a-table, 008-pouring-at-the-lab-table, 009-rainy-crossroads-at-night, 010-old-computer-for-the-books, 011-petrol-station-at-sunset, 012-phone-message-with-offer, 013-crossing-under-the-motorway, 014-police-officer-body-search, 015-motel-at-night, 016-for-hire-notice-board, 017-dark-warehouse-with-lamp-cones, 018-taco-shop-for-sale, 019-uncles-ranch-in-the-desert, 020-camper-van-inside, 021-night-screen-with-curfew-lines, 022-estate-agent-poster-and-mission-list, 023-heap-of-rubbish-before-police-station, 024-wall-drawing-screen, 025-hand-drawn-wall-portrait, 026-two-friends-at-home-in-the-morning, 027-drive-through-the-desert-at-sunset, 028-electric-and-burning-heads, 029-fight-beside-burning-barrel, 030-small-flat-turned-into-lab, 031-lab-worker-in-yellow-suit, 032-low-poly-plant-in-pot, 033-bungalow-outside, 034-bungalow-with-row-of-tents, 035-cleaner-in-dungarees, 036-clipboard-with-route-arrows, 037-clipboard-page-of-a-worker, 038-new-mix-found-with-name, 039-mushroom-bed-with-watching-woman, 040-handover-of-goods-and-note, 041-workers-on-the-loading-bay, 042-hiring-talk-in-dark-office, 043-violet-plant-and-warm-barn, 044-barn-with-packers-and-mixers, 045-lab-corner-in-lamp-light, 046-man-with-mohawk-under-motorway, 047-first-mix-screen, 048-barn-outside-by-day, 049-barn-long-view-by-day, 050-two-residents-in-daylight, 051-dealer-app-with-customers, 052-contacts-web-with-rival-influence, 053-old-shopkeeper-with-tired-eyes, 054-pour-earth-into-the-bed, 055-spray-water-on-the-target, 056-cut-the-mushrooms, 057-barber-and-laundromat, 058-casino-outside, 059-hardware-shop-under-the-bridge, 060-car-showroom-with-curfew-sign, 061-haggling-with-temper-bar, 062-skateboard-shop-in-container, 063-clothes-shop-screen, 064-rain-umbrella-and-lightning, 065-party-guest-and-biker, 066-heat-map-while-building, 067-whole-town-map-with-marks, 068-northtown-from-above, 069-westville-from-above, 070-docks-from-above, 071-downtown-from-above, 072-suburbia-from-above, 073-uptown-from-above, 074-call-from-the-uncle, 075-manor-of-the-rival-family, 076-skateboarding-on-the-quay, 077-weapon-seller-in-container, 078-placing-a-table-on-the-grid, 079-customer-page-with-wishes, 080-hide-your-goods-during-search, 081-save-button-on-the-wall, 082-first-shop-with-starter-goods, 083-keep-the-heat-in-the-green, 084-supplier-with-lantern-at-night, 085-drop-the-seed-into-the-pot, 086-character-page-with-saucepan-hat, 087-town-map-on-the-phone, 088-uncle-in-wheelchair-on-the-porch, 089-order-supplies-by-message, 090-settings-menu, 091-painted-wall-with-spray-can, 092-resident-with-umbrella-by-day, 093-head-of-the-rival-family-in-car, 094-sewer-lid-at-night, 095-answers-that-are-not-yet-possible, 096-pickpocket-timing-bar, 097-journal-with-one-task, 098-young-plants-with-progress-text.
   Missing kinds, say so honestly if needed: main menu, character creator, product price app, deliveries app, inside of the sewers, finale.
 - **`...\_work\notes.md`** — main fact store (about 307 lines). State lines updated this session (00–03 ticked; "still to write: 05, 06, 07, 08, 09, 10, 11, 04, 12"; 05 now also written, tick it). Rough line ranges: state 3–13; store ~15–21; review mood ~23; patch facts ~26–44; guides ~46–78; prices ~79–89; item descriptions ~91–97; press ~99–111; Xbox/rating/sales ~113–118; quests ~120–145; finale ~147–150; controls ~151–152; police ~154–158; sewers ~159; special customers ~160; curfew/search/save ~162–165; casino ~166; roadmap ~167; critics and legal ~169–176; weather ~178; AC ~179; clipboard ~180; similar games ~183–189; credits/sources ~191–195; negative review portions with counts and quotes ~197–243; positive portions ~245–275; late facts ~276–286; "MORE FACTS (session 5)" ~288–306; last line = totals over 991 positive reviews.
@@ -88,7 +90,7 @@ Each starts with `# Schedule I: <subject of the file>`.
 - **v0.4.1f12:** hint in the truce quest how to break it; actions against the cartel lower influence "a bit faster, making it less tedious". v0.4.1: ladders on buildings, sewers "without having to worry about police and cartel members, but it isn't without it's risks", 10–15% faster, trash crown, garbage throne, sewer king and sewer goblin (patch note says nothing about what they do).
 - **SOUND facts for 06 (news.md lines):** composer KAESUL, friend of the developer (2025-02-15: new afternoon ambient track, "has also composed the rest of the Schedule I OST"); jukebox 1,500 with 19 OST tracks + 8 new jukebox tracks, shuffle, repeat, volume (2025-05-08; Gameranx: "full-size retro Jukebox. Can play a variety of groovy songs", no limit on number); different knock sound for metal doors (1716); impact sounds of rubbish, basketball bounce, plastic bag (2086, 2135, 2189); sound when a new mix is named (2162); louder pouring at the mixing station (2168, 2174); body-search fail sound (1785); ambient arguing around the map (2226); filter on police radio chatter (2281); voices: more unique voice lines (2276), Chloe pitched up (2231), voice volume reduced (2170), separate dialogue volume (2111), better NPC responses (2188); weather greetings (642); water steps (1000); vehicle sounds (967); inside/outside blending in rain (512); audio format and memory work (99, 522); bugs: notification twice (675), spray sound cutting out (1135), jukebox volume (671). Voices: Kaesul and Cody To plus five others (Digitec, 2025-03-31); English voices only. Curfew siren: "Purge-esque siren" (PC Gamer co-op article); N782 "This game has a siren that is almost identical to air-raid sirens. This absolutely scares me."; police notice = sound cue + question mark; skateboard noise draws police; "Sneaky" effect = quieter steps. Player quotes on music: P7 "the music has no business being this good" (1,194 helpful); P20 "the soundtrack is bangin'"; P28 "Music slaps"; P613 "the music REALLY makes this game for me" (162); P717 "making product and suddenly the music hits", "never felt this peacful" (90); P857 "the tracks on this game are pretty fantastic" (77); P989; P952 (pt) music in this game is therapy; P605 (es) relaxing music; P226 good music; N698 (ru) music 10/10 even in a bad review; N128 "a lot of charm in its video and audio design"; P822 "him and his drunk friend who voice the game"; P117 plays with audiobooks; P195 (ja) best moment morning with music and rubbish bag; P799 (ru) no portable radio, walking in silence. Critic Oyun Günlüğü 8/10: "KAESUL's soundtrack is already one of 2025's best". Track titles: not found.
 - **More player quotes for 08/09 (seen this session):** N73 after 10 hours "Every day felt exactly the same"; N80 "you spend 20 euros and then do nothing"; N125 "I'd do ten bucks"; N147 never relaxing, plants grow too fast, people order too often; N168 like Roblox "without the microtransactions"; N212 "GETS BORING VERY QUICK AND THERE IS NO UPDATES"; N282 dealers robbed "not a single cartel dude in sight"; N337 "boring grind to lvl"; N343 20 euros too much, updates slow; N414 "Buy on sale"; N429; N439 50 hours deleted, backup folder gone; N471 "maybe $5"; N476 late game needs "some type of waves from cartel/police"; N483 soft-lock; N517 complex recipes make you the delivery boy; N523 "feels like a mobile farm game"; N545 Benzies "attacked twice" in the whole war; N560 stuck delivery quest; N635 fun for 15–25 hours, not for 100%; N659 influence jumped back after sleeping; N703 lag on a new top PC; N740 (it) spectacular until the barn, then finished; N771 boring after the Benzies; N783 single player quickly a grind; N935 (0.8 h) caught by police in the opening and thrown back into the burning van; N954 "feels like a job"; N999 boring after the finale. P72 (es, 227 helpful) "Benji is the best"; P95 "wonderful balance between relaxing and stressful", "Don't do drugs kids, or you'll end up like Jessi!" (492); P314 "Benji is the man lol"; P531 "definitely worth the $20 for my playtime" (189 h); P550; P569 interactions with customers and Benzies great; P774/P775 grind is fun, coziness; P851 last achievement tedious, a week; P915 (co-op) "organized chaos".
-- **PC Gamer articles read again:** "rando" article (April 2025): charm would be lost "by making everything look too real"; "textureless world and cast who'd fit right into an Adult Swim animation"; without the softness "you get those Drug Dealer Simulator games ... which look so generic that my eyes scroll right past them"; list of systems (schedules, employee programming, melee, guns, decorating, skateboarding, time management, stealth, pickpocketing, driving, real estate, bartering, gambling), half of them "rough to functional"; players love small developers. Co-op article: one grows and mixes, the other sells, "We each play to our own strengths", "offering us both what we need without compromise", nobody wants to clean. Morgan Park on crafting (31 March 2025): "Every step … is hands-on. It's busywork, but chores don't feel like chores when you turn them into minigames."; "Nothing kills my buzz faster in a simulator than when most of the 'simulating' happens in menus."; favourite toy = improved packing table, least favourite = mixing station; wonders whether the charm holds once automated. Wikipedia: popularity through Twitch and TikTok. Digitec: "rudimentary graphics", colleague "eye-offending", "GTA vibes", detailed though sparse town.
+- **PC Gamer articles read again:** "rando" article (April 2025): charm would be lost "by making everything look too real"; "textureless world and cast who'd fit right into an Adult Swim animation"; without the softness "you get those Drug Dealer Simulator games ... which look so generic that my eyes scroll right past them"; list of systems (schedules, employee programming, melee, guns, decorating, skateboarding, time management, stealth, pickpocketing, driving, real estate, bartering, gambling), half of them "rough to functional"; players love small developers. Co-op article: one grows and mixes, the other sells, "We each play to our own strengths", "offering us both what we need without compromise", nobody wants to clean. PC Gamer on crafting (31 March 2025): "Every step … is hands-on. It's busywork, but chores don't feel like chores when you turn them into minigames."; "Nothing kills my buzz faster in a simulator than when most of the 'simulating' happens in menus."; favourite toy = improved packing table, least favourite = mixing station; wonders whether the charm holds once automated. Wikipedia: popularity through Twitch and TikTok. Digitec: "rudimentary graphics", colleague "eye-offending", "GTA vibes", detailed though sparse town.
 - **Steam page 2026-12-25:** leaving Early Access Q4 2027; English reviews 207,103 = 97% positive, recent 3,019 = 96%; all languages 318,958 / 7,270 = 98%.
 - **Shop tabs/headers seen:** Dan's tabs All, Furniture, Storage, Packaging, Ingredients, Agriculture, Tools, Lights; Thrifty Threads tabs All, Top, Bottom, Outerwear, Head, Eyes, Hands, Waist, Feet; headers Dan blue, Oscar red-orange, Thrifty Threads green, Boutique blue. Oscar's prices seen: halogen 40, LED 80, full spectrum 200, sprinkler 200, soil pourer 300, drying rack 250, bed 150, packing station 100, Mk II 750, brick press 800, mixing 500, Mk II 2,000, chemistry 1,000, oven 1,000, cauldron 3,000, sewer key 1,500. Business board and hire board as in 02.
 - **Interface details seen (for 07):** compass strip at top; blue line "It is 4AM - go to sleep to progress to tomorrow", red line "Police curfew in effect until 5AM"; road sign "Curfew tonight 9PM - 5AM"; missions/deals at left with "Expires in 4 hrs"/"Begins in 6 hrs"; 8 slots + clipboard slot + cash (green) + bank card (blue); quality star on item picture (blue, green, yellow, pink), amount in yellow; "Discard" red field bottom right when the bag is open; key hints bottom left (Move All, Move Custom Amount, Shift Quick Move, Tab Close, Esc Back); Phone/Character tabs; character page with 10 clothing slots and turning slider; phone turned sideways for map/contacts/journal; contact page: trust bar with 5 colour steps, dependency percent, standards, three favourite effects, "Show on map"; district tabs with lock; bar "Cartel influence in Downtown 100/1000"; dealer app: cash, cut 20%, stock, customers 8/8; dealer's bag 5 slots; journal app (orange header); search game "Click and hold items to conceal", Space "Speed Up Search"; pickpocket "Stop the arrow in the green area to unlock item", 5 slots; pawn shop "Insert items for appraisal (legal items only)", range such as 7–29 dollars, steps ±1/10/100, bar "Mick's Temper"; tattoo menu face, chest, left arm, right arm; settings tabs Game, Display, Graphics, Audio, Controls, console switch "Press ~ (tilde) to toggle", "View Commands"; order form of a supplier with order limit, debt and item limit 10, locked goods with rank; wall drawing: 8 colours, can percent, clear button; save intercom "Save game"; pots show "17% grown" and a blue water bar; task texts "Insert syringe into grain bag", "Pour into pot (12%)", "Break shroom spawn into small chunks", "Mist the target area", "Click and hold over mushrooms to harvest (13/16)", "Pour product into mould (13/20)"; lab thermometer 193 °C with green zone. v0.4.6: native gamepad (Xbox, DualSense, Steam Controller/Deck), pause anywhere, UI scale up to 1.5; v0.4.8 motion blur option, answers in scroll panel; Xbox listing 6 accessibility features, 8 languages.
@@ -103,7 +105,7 @@ Each starts with `# Schedule I: <subject of the file>`.
 - `steamcommunity.com` asked for a pause **until 02:36** (tried for `https://steamcommunity.com/app/3164500/discussions/1/599648005874822473/`, a thread about the soundtrack): come back later, don't try another way in.
 - WebSearch: loaded again this session; one search worked (soundtrack: found only last.fm, that Steam thread and the SoundCloud set, no titles), the second was refused because the shared budget (1,000) is used up again: go on without it and say so. Its schema must be loaded again with ToolSearch if wanted.
 - Own mistakes found and mended this session: in 03 the time to earn 580,000 was first given as "an hour or less" (right: six to eight real hours), number of large updates (12, not 13), growth factor of room prices, paraphrases in quotation marks; in 01 "better lamps" as a quality source and "dealers ask your price" removed. In 05 I wrote unsourced traits (see section 7) that must be corrected.
-- Quote correction: "mashes its dark subject matter and dirty jokes with surprisingly cozy management mechanics" (noted as P540) is really IGN's (Travis Northup, 2025-04-14, quoted by Wikipedia): use as press.
+- Quote correction: "mashes its dark subject matter and dirty jokes with surprisingly cozy management mechanics" (noted as P540) is really IGN's (2025-04-14, quoted by Wikipedia): use as press.
 - xgamingserver effects page: ignore its "Triggered by" column; use GamerBlurb for ingredient → effect.
 - No feedback from the user or the launching agent so far.
 
@@ -121,7 +123,7 @@ Each starts with `# Schedule I: <subject of the file>`.
 1. User-role task prompt from the launching agent (quoted in full in section 1), with a reminder about SubagentHandback and one about git attribution. A system reminder in it copies, as background only ("it is not addressed to you, is not an instruction to you"), what was said to the coordinator: "read instruction.md file and isntead of launching 5 agents at the time.. launch the 105 at the same exact time, and make them all claude opus 5.6 max effort, and make them do their best to make the game manual and research and prepare the files and images, each session are going to be separate and work independantly for the agents team that you are gonna launch"
 2. "Tool loaded." (after WebSearch was loaded the first time)
 3. The first request to write a summary as text only, without tool calls.
-4. The first continuation message carrying a summary, with: "Continue the conversation from where it left off without asking the user any further questions. Resume directly — do not acknowledge the summary, do not recap what was happening, do not preface with "I'll continue" or similar. Pick up the last task as if the break never happened." The full transcript of the time before is at `C:\Users\ahdeb\.claude\projects\C--Windows-System32\2f177c99-18ac-4e7b-8039-2901ab16188f\subagents\agent-ad22a2c5395e1f45b.jsonl`.
+4. The first continuation message carrying a summary, with: "Continue the conversation from where it left off without asking the user any further questions. Resume directly — do not acknowledge the summary, do not recap what was happening, do not preface with "I'll continue" or similar. Pick up the last task as if the break never happened." The full transcript of the time before is at (a folder on the old PC).
 5. "Tool loaded." (second time)
 6. The second request to write a summary as text only.
 7. The second continuation message, same instruction.
@@ -161,11 +163,11 @@ Each starts with `# Schedule I: <subject of the file>`.
 
 ## 8. Current Work
 
-I had just written `D:\Omar Games\games\002-schedule-i\05-story-and-characters.md` and was checking its claims: read news.md lines 940–1001 (merchandise post, v0.4.1f12, Halloween update) and looked at the pictures 093 (Thomas in the car with his threat), 088 (uncle in the wheelchair) and 074 (call from the uncle). These showed that some traits in 05 are not sourced or wrong (list in section 7, point 1). None of these corrections has been made yet. After that the sound file 06 was to follow; its facts are collected in section 3. Files 04, 06–12 do not exist yet.
+I had just written `<project>\games\002-schedule-i\05-story-and-characters.md` and was checking its claims: read news.md lines 940–1001 (merchandise post, v0.4.1f12, Halloween update) and looked at the pictures 093 (Thomas in the car with his threat), 088 (uncle in the wheelchair) and 074 (call from the uncle). These showed that some traits in 05 are not sourced or wrong (list in section 7, point 1). None of these corrections has been made yet. After that the sound file 06 was to follow; its facts are collected in section 3. Files 04, 06–12 do not exist yet.
 
 ## 9. Optional Next Step
 
-Correct `05-story-and-characters.md` with Edit as listed in section 7 point 1, add the merchandise fact to 05 and to section 9 of 03, tick 05 in `_work\notes.md`, then write `D:\Omar Games\games\002-schedule-i\06-sound-and-music.md` from the sound facts in section 3, and after it 07, 08, 09, 10, 11, 04 and 12, saving each at once; at the end run `gm sources 002` and `gm check 002`, mend, and hand back. This follows the task directly: "carry it out from start to end; it holds the task, the rules and the tools" and "all 13 files, 50 to 100 pictures with index.md, every collected review read, nothing invented. If the folder already holds work, go on from it."
+Correct `05-story-and-characters.md` with Edit as listed in section 7 point 1, add the merchandise fact to 05 and to section 9 of 03, tick 05 in `_work\notes.md`, then write `<project>\games\002-schedule-i\06-sound-and-music.md` from the sound facts in section 3, and after it 07, 08, 09, 10, 11, 04 and 12, saving each at once; at the end run `gm sources 002` and `gm check 002`, mend, and hand back. This follows the task directly: "carry it out from start to end; it holds the task, the rules and the tools" and "all 13 files, 50 to 100 pictures with index.md, every collected review read, nothing invented. If the folder already holds work, go on from it."
 
 ## What it did after that summary (oldest first)
 
@@ -173,10 +175,10 @@ Correct `05-story-and-characters.md` with Edit as listed in section 7 point 1, a
 - edit: 07-controls-and-interface.md
 - edit: 07-controls-and-interface.md
 - edit: 05-story-and-characters.md
-- Read: D:\Omar Games\games\002-schedule-i\05-story-and-characters.md
+- Read: <project>\games\002-schedule-i\05-story-and-characters.md
 - edit: notes.md
 - edit: 05-story-and-characters.md
-- Read: D:\Omar Games\games\002-schedule-i\05-story-and-characters.md
+- Read: <project>\games\002-schedule-i\05-story-and-characters.md
 - edit: notes.md
 - edit: 05-story-and-characters.md
 - Grep: 
@@ -220,34 +222,34 @@ Correct `05-story-and-characters.md` with Edit as listed in section 7 point 1, a
 - Grep: 
 - Grep: 
 - Grep: 
-- Read: D:\Omar Games\games\002-schedule-i\_work\reviews\positive-01.txt
-- Read: D:\Omar Games\games\002-schedule-i\_work\reviews\positive-01.txt
-- Read: D:\Omar Games\games\002-schedule-i\_work\reviews\positive-01.txt
-- Read: D:\Omar Games\games\002-schedule-i\_work\reviews\positive-01.txt
-- Read: D:\Omar Games\games\002-schedule-i\_work\reviews\positive-05.txt
-- Read: D:\Omar Games\games\002-schedule-i\_work\reviews\positive-02.txt
-- Read: D:\Omar Games\games\002-schedule-i\_work\pages\pcgamer-com-uk-games-sim-schedule-1-is-great-because-it-knows-crafting-sucks-unless-you-tu-e8580.txt
-- Read: D:\Omar Games\games\002-schedule-i\_work\pages\multiplayer-it-articoli-schedule-1-abbiamo-provato-il-breaking-bad-simulator-che-da-dipend-52f48.txt
-- Read: D:\Omar Games\games\002-schedule-i\_work\reviews\positive-01.txt
-- Read: D:\Omar Games\games\002-schedule-i\_work\reviews\positive-01.txt
-- Read: D:\Omar Games\games\002-schedule-i\_work\reviews\positive-01.txt
-- Read: D:\Omar Games\games\002-schedule-i\_work\reviews\positive-01.txt
-- Read: D:\Omar Games\games\002-schedule-i\_work\reviews\positive-05.txt
-- Read: D:\Omar Games\games\002-schedule-i\_work\reviews\positive-02.txt
-- Read: D:\Omar Games\games\002-schedule-i\_work\pages\pcgamer-com-uk-games-sim-schedule-1-is-great-because-it-knows-crafting-sucks-unless-you-tu-e8580.txt
-- Read: D:\Omar Games\games\002-schedule-i\_work\pages\multiplayer-it-articoli-schedule-1-abbiamo-provato-il-breaking-bad-simulator-che-da-dipend-52f48.txt
+- Read: <project>\games\002-schedule-i\_work\reviews\positive-01.txt
+- Read: <project>\games\002-schedule-i\_work\reviews\positive-01.txt
+- Read: <project>\games\002-schedule-i\_work\reviews\positive-01.txt
+- Read: <project>\games\002-schedule-i\_work\reviews\positive-01.txt
+- Read: <project>\games\002-schedule-i\_work\reviews\positive-05.txt
+- Read: <project>\games\002-schedule-i\_work\reviews\positive-02.txt
+- Read: <project>\games\002-schedule-i\_work\pages\pcgamer-com-uk-games-sim-schedule-1-is-great-because-it-knows-crafting-sucks-unless-you-tu-e8580.txt
+- Read: <project>\games\002-schedule-i\_work\pages\multiplayer-it-articoli-schedule-1-abbiamo-provato-il-breaking-bad-simulator-che-da-dipend-52f48.txt
+- Read: <project>\games\002-schedule-i\_work\reviews\positive-01.txt
+- Read: <project>\games\002-schedule-i\_work\reviews\positive-01.txt
+- Read: <project>\games\002-schedule-i\_work\reviews\positive-01.txt
+- Read: <project>\games\002-schedule-i\_work\reviews\positive-01.txt
+- Read: <project>\games\002-schedule-i\_work\reviews\positive-05.txt
+- Read: <project>\games\002-schedule-i\_work\reviews\positive-02.txt
+- Read: <project>\games\002-schedule-i\_work\pages\pcgamer-com-uk-games-sim-schedule-1-is-great-because-it-knows-crafting-sucks-unless-you-tu-e8580.txt
+- Read: <project>\games\002-schedule-i\_work\pages\multiplayer-it-articoli-schedule-1-abbiamo-provato-il-breaking-bad-simulator-che-da-dipend-52f48.txt
 - Grep: 
 - Grep: 
 - Grep: 
 - Grep: 
-- Read: D:\Omar Games\games\002-schedule-i\_work\reviews\negative-01.txt
+- Read: <project>\games\002-schedule-i\_work\reviews\negative-01.txt
 - Grep: 
 - Grep: 
 - Grep: 
 - Grep: 
 - Grep: 
 - Grep: 
-- Read: D:\Omar Games\games\002-schedule-i\_work\reviews\negative-01.txt
+- Read: <project>\games\002-schedule-i\_work\reviews\negative-01.txt
 - Grep: 
 - Grep: 
 - Grep: 
@@ -255,7 +257,7 @@ Correct `05-story-and-characters.md` with Edit as listed in section 7 point 1, a
 - Grep: 
 - Grep: 
 - write: 08-what-players-liked.md
-- Read: D:\Omar Games\games\002-schedule-i\_work\reviews\README.md
+- Read: <project>\games\002-schedule-i\_work\reviews\README.md
 - Grep: 
-- Read: D:\Omar Games\games\002-schedule-i\_work\reviews\README.md
+- Read: <project>\games\002-schedule-i\_work\reviews\README.md
 - Grep: 

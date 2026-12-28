@@ -77,7 +77,7 @@ All facts were read on 2026-12-25 unless another date is given. Full addresses a
 - **The "ding".** The bell for each finished part was only a placeholder sound; later the even spread of dings became the base of every level (futurlab.co.uk, 2023-04-26). The whole game holds about 15,000 of them (Steam news, 2025-05-29).
 - **Safe co-op.** "Players can only ever contribute to but never hinder progress" (Dan Chequer in Pocket Tactics, 2025-11-17).
 - **A real story hidden in a cleaning game.** Many players write that they expected none and were close to tears at the credits.
-- **It is good for people, measured.** An Oxford University study with a special research version followed 8,695 players in 39 countries: 72 percent are expected to feel better during play, most of it in the first 15 minutes (Steam news, 2024-09-26).
+- **It is good for people, measured.** An Oxford University study with a special research version followed 8,695 players in 39 countries: 72 percent are expected to feel better during play, and the mood is already higher after the first 15 minutes (Steam news, 2024-09-26).
 
 ## 7. The loops
 

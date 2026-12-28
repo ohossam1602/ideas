@@ -1,6 +1,6 @@
 # PowerWash Simulator: controls and interface
 
-Sources: official FAQ (2025-09-23), Apple Arcade FAQ (2025-12-04), patch notes on Steam, guides by Kotaku, GamesRadar, GameRant and TheGamer, PCGamingWiki, my pictures; all read 2026-12-25. A full official key list was not found; the table is put together from these.
+Sources: official FAQ (2025-09-23), Apple Arcade FAQ (2025-12-04), patch notes on Steam, guides by Kotaku, GamesRadar, GameRant and TheGamer, PCGamingWiki, my pictures; all read 2026-12-25. A full official key list was not found (the wiki's Controls page is empty, the one of gamenguides.com was gone); the table is put together from these.
 
 ## 1. The idea of the controls
 
@@ -17,11 +17,12 @@ It is a first-person shooting game with water: walk, look, aim, hold a trigger. 
 | Change nozzle | 2 or mouse wheel | not found | |
 | Change lance | 1 | not found | |
 | Choose soap | 3 opens a wheel (`019-soap-wheel-menu.jpg`) | in the equipment window | |
-| Equipment window | E | B or menu button | washers, skins, clothes |
+| Equipment window ("Equip") | E | cross pad up (wiki: Shop, Clothing, Power Washers); the FAQ says B or menu button | washers, skins, clothes |
 | Show dirt | Tab | right on the cross pad | dirt glows, default orange-yellow |
 | Stand, crouch, lie | Ctrl | press the right stick | hold or tap, your choice |
 | Aim mode | C | button not found | camera stands still, only the washer moves |
-| Carry a ladder, gnome or button | F | button not found | the screen labels it Pick Up / Place Object (seen in a guide picture of TheGamer) |
+| Pick up and place a ladder, stool, gnome or ball; press a button; open a door, hatch or flap | F | cross pad down (wiki: Carousel, Ferris Wheel, Mini Golf, Maze, Airbuster) | the wiki calls it the equipment/object interaction key; the screen labels it Pick Up / Place Object (seen in a guide picture of TheGamer) |
+| Motion control on or off | none | hold L1 for a moment (PS5; God is a Geek, 2023-09); works together with the sticks | also on Switch since update 1.4; there the button would be L (guess) |
 | Tablet: jobs, list, shop, options | Esc | button not found | |
 
 Keys can be changed since September 2021 (update 0.5); at that time some could not, and the signs on the screen did not follow.
@@ -33,7 +34,7 @@ Keys can be changed since September 2021 (update 0.5); at that time some could n
 | PC | mouse is the best tool for this game; up to 240 pictures a second; ultra-wide screens | no motion control; a plugged-in controller can block mouse and keys (about 15 negative reviews, e.g. N209, N275, N303) |
 | Steam Deck | verified; "pick up and play right where you left off" (P294) | |
 | Xbox | crossplay with PC; Game Pass; cloud play and PC cross-buy ("Play Anywhere") by the Xbox store page | at the start of 1.0 it crashed when you looked at the sun (Kotaku) |
-| PlayStation 5 | since update 1.4 (August 2023) motion control, resistance in the trigger like a real washer, fine vibration, bell from the controller's loudspeaker; up to 6 players online with PS Plus (PlayStation store) | at the start Push Square missed all of this and found the controls fiddly |
+| PlayStation 5 | since update 1.4 (August 2023) motion control (long press on L1), resistance in the trigger like a real washer, fine vibration, bell from the controller's loudspeaker; up to 6 players online with PS Plus (PlayStation store) | at the start Push Square missed all of this and found the controls fiddly |
 | Switch | plays well in the hand; motion control since 1.4; TV, table and handheld mode, 4.5 GB (Nintendo store) | small letters "on the cusp" (Siliconera); stiff sticks (Nintendo Life, through OpenCritic) |
 | VR (Quest, stopped) | real hand movement, two hands, tablet on the wrist, belt with tools, sitting mode, left-handed mode (`098-vr-two-hands-and-wrist.jpg`) | tired arms, flat picture |
 | Apple | see section 8 | touch looks "horrid" to one App Store reviewer: no looking round without spraying |
@@ -88,7 +89,7 @@ Push Square and one player (N332) complain about too little teaching. The Apple 
 | Motion sickness | aim mode; view 60 to 100 degrees; dot always visible; higher frame rate; rides can be stopped | 2021 to 2022 |
 | Weak colour sight | dirt in 7 colours, shown for 0.9 to 5 seconds | autumn 2024 |
 | Hands | continuous spray, crouch by hold or tap, free keys, vibration off | 2021 to 2022 |
-| Hearing | nothing is told only by sound except the bell, which also flashes | start |
+| Hearing | nothing is told only by sound: even the bell comes together with a white flash | start |
 | Sound tolerance | tone and echo of the water | 2021 |
 | Time | stops anywhere, saves by itself | start |
 | Reading | 12 languages (14 on Apple) | 2022, 2025 |
@@ -96,7 +97,7 @@ Push Square and one player (N332) complain about too little teaching. The Apple 
 
 **The options menu** (independent wiki; some of its lists are older). Camera: field of view 60 to 100 degrees, 70 at the start. Crosshair: always, hidden while spraying ("dynamic") or never. Dirt names: up to three at the top left, and the name of the top layer beside the crosshair, each can be switched off. Stance button (default left Ctrl): either cycles standing, crouching, lying, or crouches on a press and lies down on a hold. Graphics: a "legacy" washing mode for old hardware, and a trail of wetness that can be switched off. Sound: separate sliders for water loudness, echo and pitch, for tool clicks, background loudness and pitch, footsteps and music. Saving: automatic saving can be switched off; a button clears all progress.
 
-**Aim mode is the star.** The camera stands still and the washer moves alone; when the dot reaches the edge of the picture the view turns with it. Made against sickness, it became the normal way to play even for many in the studio (Dev Log 47). A Japanese player: much less sickness (P297, translated); a Chinese one tells everybody to use it from the first minute (P386, 82 found it helpful). But you must find the C key yourself: one player lay on the sofa sick for half an hour before he read the key list (N389, translated).
+**Aim mode is the star.** The camera stands still and the washer moves alone; when the dot reaches the edge of the picture the view turns with it. Made against sickness, it became the normal way to play even for many in the studio (Dev Log 47). A Japanese player: much less sickness (P297, translated); a Chinese one tells everybody to use it from the first minute (P386, 82 found it helpful). But you must find the C key yourself: one player lay on the sofa sick for half an hour before they read the key list (N389, translated).
 
 **Motion sickness was the "biggest barrier"** (studio, update 0.9). Cause: the view is glued to the washer, and the washer swings from side to side for hours. The change of view angle cost them a rebuild of the whole camera, because the water is one unbroken stream and not single shots (Dev Log 34).
 
@@ -135,9 +136,9 @@ Start a job, switch on "co-op", give a room code or invite a friend. Only one ca
 3. A controller that is only plugged in takes over (09-13).
 4. R turns the nozzle and also refills soap: two meanings for one key.
 5. Three separate tools to manage (washer, lance, nozzle) plus six soaps: many changes per minute. "The constant nozzle-switching annoyed me" (N474).
-6. Ladders and scaffolds must be carried and turned; how to turn them stands only on a loading picture.
+6. Ladders and scaffolds are picked up from any distance, but must be placed and turned by hand again and again; how to turn them stands only on a loading picture.
 7. You cannot stand close to walls; a wide body keeps you about 20 cm away (N411, translated).
-8. Messages open over the picture and cannot be silenced.
+8. Messages open over the picture and cannot be silenced (09-19).
 
 ## 12. What to keep and what to do better
 

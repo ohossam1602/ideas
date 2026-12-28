@@ -29,7 +29,7 @@ All tools together cost 17,090 dollars. The career pays 23,385. So careful playe
 
 **One player's buying route** (player sheet, tab Career Mode Route: "This is currently the most optimal route as far as I know."): Urban X U2 at 900 dollars near the end of the Bungalow (job 4), Prime Vista 3000 after the Shoe House (job 8), the PRO at 5,000 dollars during the Mansion (job 20), then its lances and soap nozzle one by one, and the triple tip after the Ancient Statue (job 33). So the best washer arrives halfway, the last new tool with five jobs left.
 
-**The hole in the middle.** From job 21 to job 38 lies 65 percent of all the pay (15,250 dollars) and roughly as much of the playing time. In this whole half there is only one new tool, and it comes at job 33. The jobs get bigger, the hand stays the same. This explains the largest group of negative reviews better than any other number (see 09-2, 09-7, 09-12).
+**The hole in the middle.** From job 21 to job 38 lies 65 percent of all the pay (15,250 dollars) and roughly as much of the playing time. In this whole half there is only one tool that does something new, the triple tip, and it comes at job 33. What the route above still buys here, the PRO's lances and soap nozzle, only repeats what the earlier washers already had. The jobs get bigger, the hand stays the same. This explains the largest group of negative reviews better than any other number (see 09-2, 09-7, 09-12).
 
 ## 3. How jobs are chained
 
@@ -48,7 +48,7 @@ All tools together cost 17,090 dollars. The career pays 23,385. So careful playe
 | Jobs 29 to 38 | 930 dollars |
 
 - Pay follows size. Smallest: Penny Farthing 10. Biggest: Lost City Palace 2,250, Subway 2,000, Tree House 1,550.
-- The bonus for 100 percent is 50 to 300 dollars in the first half and nearly nothing in the second (0 for Frolic Boat, saucer and palace). The push to do the last percent therefore gets weaker exactly where the last percent gets harder.
+- The bonus for 100 percent shrinks. Jobs 1 to 20: 1 to 300 dollars, 109 on average, together 2,176 = 27 percent of all pay there. Jobs 21 to 38: 0 to 150 dollars, 62 on average, together 1,125 = 7 percent of the pay (15 of these 18 jobs still pay 25 to 150; Frolic Boat, saucer and palace pay none). My sums from the table in `02-content.md`, section 7. The push to do the last percent therefore gets weaker exactly where the last percent gets harder.
 - Within a job each kind of part has a fixed sum, shared equally by its pieces: five fence tops 10 dollars, two trellises 20 dollars. Fiddly parts pay more for their size.
 - Best pay for time: vehicles and large flat areas (GameRant).
 
@@ -62,7 +62,7 @@ All tools together cost 17,090 dollars. The career pays 23,385. So careful playe
 | July 2021 | stronger, 30 percent longer, must fit the material, limited stock per job, refill only when empty | nobody is ruined, but few use it |
 | 2025, part 2 | free, refills itself after a short time, one soap for all, clings as foam | praised by players and press |
 
-Bought first the soap nozzle costs 75, 375, 600 and 900 dollars. Many guides say plainly: do not buy.
+Before any soap can be used, the soap nozzle must be bought, once for each washer: 75, 375, 600 and 900 dollars. Three guides advise to leave soap alone at first: GameRant ("Refilling soap is expensive"), TheGamer ("Save up for Power Washers, not Soap") and Kotaku; players agree (09-10).
 
 ## 6. The pace, measured
 

@@ -1,6 +1,6 @@
 # Progress
 
-**Now:** 22 waiting, 2 researching, 9 checking, 16 repairing, 19 done, 0 stuck (2026-12-27 18:57)
+**Now:** 22 waiting, 2 researching, 8 checking, 15 repairing, 21 done, 0 stuck (2026-12-28 20:39)
 
 **Taken off the list by the owner on 26 December 2026:** 47 games, listed at the top of `games.md`; 58 stay. State `removed` (the line above doesn't count it): nobody works on them. Their folders stay.
 
@@ -11,8 +11,8 @@
 | No. | Game | Folder | State | Teammate | Date | Notes |
 |---|---|---|---|---|---|---|
 | 001 | Supermarket Simulator | games/001-supermarket-simulator | done | zip-001 | 2026-12-26 | Steam 2670630; finished 25.12. 10:12, 2,096 reviews read; check 1: 15 gaps, all mended; came in twice by ZIP, each with checks 2 (12 and 8 gaps, all mended) and 3 (PASS, small corrections put in); the two joined into one, the joined text not checked again, see _work/second-version/README.md; web pages not reachable; done |
-| 002 | Schedule I | games/002-schedule-i | checking | af5adb5cbbc3ed97a | 2026-12-25 | Steam 3164500; finished 25.12. 09:48, 1,991 reviews read; check round 1; check 1: 14 gaps; check 1: 14 gaps, all mended; next: check round 2; KEPT BACK, nobody works on it yet |
-| 003 | PowerWash Simulator | games/003-powerwash-simulator | repairing | a9f4bc5610e70bdf2 | 2026-12-25 | Steam 1290000; finished 25.12. 10:41, 1,986 reviews read; check round 1; check 1: 11 gaps; KEPT BACK, nobody works on it yet |
+| 002 | Schedule I | games/002-schedule-i | done | zip-002 | 2026-12-28 | Steam 3164500; finished 25.12. 09:48, 1,991 reviews read; check 1: 14 gaps, all mended; check 2: 12 gaps, all mended; check 3: PASS, 3 small corrections put in; web pages not reachable for checks 2 and 3; came in three times by ZIP, the other two versions are being joined in |
+| 003 | PowerWash Simulator | games/003-powerwash-simulator | done | zip-003 | 2026-12-27 | Steam 1290000; finished 25.12. 10:41, 1,986 reviews read; check 1: 11 gaps, all mended; check 2: 4 gaps, all mended; check 3 (saved pages only): PASS, 5 small corrections put in and looked over; web pages not reachable, see notes.md; done |
 | 004 | House Flipper | games/004-house-flipper | repairing | a4022d6505939e533 | 2026-12-25 | Steam 613100; finished 25.12. 10:57, 1,990 reviews read; check round 1; check 1: 14 gaps; KEPT BACK, nobody works on it yet |
 | 005 | Contraband Police | games/005-contraband-police | repairing | a8cfaa6e43459bf86 | 2026-12-25 | Steam 756800; finished 25.12. 10:45, 1,958 reviews read; check round 1; check 1: 9 gaps; KEPT BACK, nobody works on it yet |
 | 006 | Gas Station Simulator | games/006-gas-station-simulator | removed | a70dd90aa2b0b2cb9 | 2026-12-25 | Steam 1149620; finished 25.12. 10:48, 1,997 reviews read; check round 1; check 1: 14 gaps, some large (missions, add-on stories); KEPT BACK, nobody works on it yet; taken off the list by the owner 2026-12-26 |

@@ -136,7 +136,7 @@ Public house rules, criticism welcome; no platform is dropped without a season's
 
 ## Fresh ideas
 
-None of these is in any of the ten games of file 10.
+As far as our sources show, none of these is in any of the ten games of file 10.
 
 ### 1. Teach by doing
 The player does a task once while a new helper watches; the game records the motion and speed, and the helper repeats it. A neat pour makes a neat helper, a clumsy one spills. Giving work away becomes something done with the hands (answers 09-7).

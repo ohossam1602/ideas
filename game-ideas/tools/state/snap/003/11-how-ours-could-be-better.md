@@ -2,7 +2,7 @@
 
 **How to read this file.** "08-3" means point 3 in `08-what-players-liked.md`, "09-1" point 1 in `09-what-players-disliked.md`, "10-2" game 2 in `10-similar-games.md`. Everything here is our own proposal. Numbers in *italics* are starting values to be tested, not facts about any game. Facts about PowerWash Simulator are in 00 to 09.
 
-**The thought in three sentences.** PowerWash Simulator proved that one calm action with a visible result can hold people for 40 hours. It lost four of five buyers on the way, because the action never changed, the work only grew, and the last minute of every job was its worst. Ours keeps the calm and gives it variety, a purpose and a beautiful end.
+**The thought in three sentences.** PowerWash Simulator proved that one calm action with a visible result can hold people for 40 hours. Four of five buyers never saw its end; as we read the reviews, mainly because the action never changed, the work only grew, and the last minute of every job was its worst (our conclusion from 09-1, 09-2 and 09-7, not a proven cause). Ours keeps the calm and gives it variety, a purpose and a beautiful end.
 
 ## Keep as an idea
 
@@ -34,12 +34,12 @@ These are principles that belong to nobody. Take the principle, never the form.
 | Helper as unpaid servant | improvement 7 | 09-4 |
 | Four hours of tiles | chapters | 09-7 |
 | Achievements of paid packs in the main list; tasks that set an order of cleaning | separate lists, playful tasks | 09-3 |
-| Texts popping up while hands are at work | messages that wait | 05, 09 |
+| Texts popping up while hands are at work | messages that wait | 09-19 |
 | View tied to the nozzle as the standard | calm camera first | 09-5 |
 | Consent box without "no", adverts at the start | see improvement 22 | 09-18 |
 | Fortune teller, magic, bar and drinks | see `05`, section 11 (**not for ours**) | instructions, section 7 |
 
-**Stay clear of the form.** To be sure that nothing looks borrowed, ours has: no power washing firm in a small town, no phone messages as the main voice, no cat as a mascot, no gnomes, no volcano, no time travel, no blue suit with yellow gloves and a mirror mask, no green, yellow, red and white spray angles as tools, no two-tone "ding" that sounds like theirs, no van as the first job and no list design like theirs.
+**Stay clear of the form.** To be sure that nothing looks borrowed, ours has: no power washing firm in a small town, no phone messages as the main voice, no cat as a mascot, no gnomes, no volcano, no time travel, no blue suit with yellow gloves and a mirror mask, no green, yellow, red and white spray angles as tools, no copy of their bell, no van as the first job and no list design like theirs.
 
 ## Improvements
 
@@ -58,7 +58,7 @@ These are principles that belong to nobody. Take the principle, never the form.
 | 11 | Dirt that is always visible | look | 09-1, 08-10 | yes |
 | 12 | Dirt with a reason | look, story | 09-2 | yes |
 | 13 | The film belongs to the player | look | 08-11 | yes |
-| 14 | Things tell the story, the first great scene comes early | story | 08-5 | yes |
+| 14 | Things tell the story, the first great scene comes early | story | 08-5, 09-19 | yes |
 | 15 | People who come and go | characters | 08-5, 09-2 | yes, 3 people |
 | 16 | One question about comfort | comfort | 09-5, 08-14 | yes |
 | 17 | Hands that can rest | comfort | 09-11 | yes |
@@ -136,7 +136,7 @@ Water runs down and carries colour with it. It may leave a light trace on what l
 
 **Answers 09-10 and 09-12.** The original has four washers, each with own extras. Ours: about *12* purchases in the whole game, each changes what you can do. The first one after *15 minutes*.
 Foam, steam, cloth: free and endless; what limits them is only the *few seconds* they need, which is a rhythm and not a price. Foam throws a shadow or has a tint, so that it shows on white walls (a complaint about part 2, 10-1).
-Pay: *half* for the parts, *half* at the end of a chapter, so that the hardest stretch pays best (in the original the end bonus shrinks to nearly nothing in the second half, see 03).
+Pay: *half* for the parts, *half* at the end of a chapter, so that the hardest stretch pays best (in the original the end bonus shrinks from about a quarter of the pay in the first 20 jobs to 7 percent in the last 18, see 03).
 What else money buys: things for the shared place (a longer bench, lamps, a tea kettle), so that saving has a face.
 
 ### 9. Restart, several saves, a photo of before
@@ -162,7 +162,7 @@ Checks for every place: readable in shades of grey; readable for the three kinds
 
 ### 14. Things tell the story, and the first great scene comes early
 
-**Answers the finding in 03 and 09-7 that only 20 percent of owners see the end; builds on 08-5.**
+**Answers 09-19 and the finding in 03 and 09-7 that only 20 percent of owners see the end; builds on 08-5.**
 - Three acts, each with an end that satisfies alone: after *3, 10 and 25 hours*. If somebody stops after ten hours, they have finished something.
 - The story lies **in the things**: a name on a school desk, the same handwriting in the bakery, a ring of keys that fits a door nine jobs later.
 - One clue runs through all places, as players loved it here (08-5), but it can be washed, not only read.
@@ -188,7 +188,7 @@ Checks for every place: readable in shades of grey; readable for the three kinds
 
 ### 18. Reach everything without a fight
 
-**Answers 09-14.** No ladders to carry. A platform that travels along the wall and always stops at a good height; a long arm; and for small things: they come to you, on a table that turns.
+**Answers 09-14.** No ladders to place and turn. A platform that travels along the wall and always stops at a good height; a long arm; and for small things: they come to you, on a table that turns.
 **Rule for builders:** every part must be reachable from *two* standing places, checked by a program each night that tries to wash every job completely. No part smaller than *2 cm* counts for the end.
 
 ### 19. Signals that make a melody, and a radio in the world

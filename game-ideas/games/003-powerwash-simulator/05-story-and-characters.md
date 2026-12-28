@@ -14,7 +14,7 @@ The writer's plan: "stories that start small and gradually get bigger"; players 
 |---|---|
 | Muckingham | The town. "Muck" = dirt. Quiet streets, one-storey houses, a fair, a fire station, an old subway. Looks North American; the people write British English (dev logs; TV Tropes) |
 | Around it | Great River County National Park (forest), Mauka Aitu Desert, Crab Bay (harbour), High Fallooting Aerodrome, the airport of Blake Thrust, the Pacific Ocean |
-| Neighbour towns | All named after dirt and washing: Pumpton, Detergento, Power Falls, Fumarole, Lubri City, Suds East, Sparkleton (train timetable, `078-subway-train-inside-with-adverts.jpg`) |
+| Neighbour towns | Nearly all named after dirt and washing: Pumpton, Detergento, Power Falls, Fumerole, Washingham, Bucketon, Spongely, Lubri City, Suds East, Sparkleton (timetable "Muckingham Line" on the wall of the Subway Train, in a Steam store picture of that free job, store.steampowered.com/app/3202510; not among our kept pictures) |
 | Mount Rushless | The volcano over the town. "Rushless" = without hurry; it is also the clock of the story: a little smoke at the start, a black sky at the end |
 | Why all is dirty | Soot and ash of the volcano, plus one silly reason per job: a whirlwind that rained manure on a temple, a slide tower that fell from a lorry and rolled down a muddy hill |
 | Tone | Friendly, absurd, dry British jokes. Nobody dies. Dirt is the only enemy |
@@ -32,7 +32,7 @@ Small signs: an orange cat asleep on a shed; Jenny Pebbles writes that she saw a
 
 **Act 4: the old people (jobs 33 to 36).** Earthquakes have uncovered a giant bust in the desert. At 80 percent clean, Cal writes that the volcano will break out now and that you should run. You finish. A stone in the forehead fires a beam and the volcano calms down, for a while. Harper notices that the statue is your own likeness, with a face under the mask (TV Tropes). A "Timmy Timmerson I" at the airfield is happy to meet you "for the very first time ever" and signs JJXIV: it is the mayor. A giant stone hand points to the sea. At the harbour all the cats of the town have gathered, because something out there smells of fish.
 
-**Act 5: the truth (jobs 37 and 38).** A message from Harper's old number asks you to wash a green camper again, this time in the desert. But Harper had lost that telephone, and the message sounds strange. The camper shimmers and becomes a flying saucer: a time machine. Ceruleon Skye, a scientist from the year 2278 (Wikipedia), explains: Thrust's mine hit the magma of Mount Rushless; its eruption would set off all volcanoes of the Pacific and end nearly all life. So the time travellers went back 8,000 years to the Pacifists, a peaceful people of the sea, and told them about you. They turned their palace into a machine that stops the volcano, if somebody washes it well enough. The palace has now risen from the sea. Its walls show pictures of all your jobs. Four old clients watch from their vehicles. When the last stone is clean, a gem appears on the top; wash it, and it fires. Thrust attacks with his jet, the saucer shoots him down, the volcano sleeps.
+**Act 5: the truth (jobs 37 and 38).** A message from Harper's old number asks you to wash a green camper again, this time in the desert. But Harper had lost that telephone, and the message sounds strange. The camper shimmers and becomes a flying saucer: a time machine. Ceruleon Skye, a scientist from the year 2278 (Wikipedia), explains: Thrust had shot down their ship and stolen some of its technology, and this upset the course of time (Wikipedia); his mine hit the magma of Mount Rushless; its eruption would set off all volcanoes of the Pacific and end nearly all life. So the time travellers went back 8,000 years to the Pacifists, a peaceful people of the sea, and told them about you. They turned their palace into a machine that stops the volcano, if somebody washes it well enough. The palace has now risen from the sea. Its walls show pictures of all your jobs. Four old clients watch from their vehicles. When the last stone is clean, a gem appears on the top; wash it, and it fires. Thrust attacks with his jet, the saucer shoots him down, the volcano sleeps.
 
 **Credits.** The names run next to the time-lapse films of every job you did, in your own order and with your own mistakes. Then you open the back doors of the van: Ulysses lies in a box, with two kittens. He is a she. Last messages of thanks pop up, some of them wrong numbers.
 
@@ -42,7 +42,7 @@ Small signs: an orange cat asleep on a shed; Jenny Pebbles writes that she saw a
 
 | Means | How it works | Good | Weak |
 |---|---|---|---|
-| Text messages | A set arrives at each fifth of a job; they slide in at the right and are kept in the tablet (`092-message-pop-up-in-the-mushroom-wood.jpg`) | The story is also a reward for progress; no waiting, no scenes to skip | They cover the view, cannot be switched off (N939), and must be read while the hands work |
+| Text messages | A set arrives at each fifth of a job; they slide in at the right and are kept in the tablet (`092-message-pop-up-in-the-mushroom-wood.jpg`) | The story is also a reward for progress; no waiting, no scenes to skip | They cover the view, cannot be switched off (N161, N211, N939; see 09-19), and must be read while the hands work |
 | Things in the dirt | paw prints, boot prints, writing, graffiti (`029-cat-paw-prints-in-the-dirt.jpg`) | You find it yourself, and then you wash it away | Many never notice |
 | Places that remember | rides you cleaned stay at the fair; the fire truck stands at the station; posters in the subway show older jobs | The town feels like yours | |
 | The sky | more smoke from job to job (`025-bungalow-with-smoking-volcano.jpg`) | You feel danger without a word | |
@@ -109,6 +109,8 @@ Bonus jobs add more small portraits: Devon King, who pays in his own "MuckCoin" 
 | Shrek | yourself (knight's armour) | the villains tell you their plans, which every fan knows will fail |
 | Wallace & Gromit | the robot WASH LAD | the dog answers in little faces; Wallace starts the same machine again at once |
 
+What happens in each of the 41 jobs, and who asks for it, stands in `02-content.md`, section 10.
+
 They show that the frame is strong: a cleaner who gets messages works in any world.
 
 ## 9. Humour: how it is made
@@ -123,7 +125,7 @@ They show that the frame is strong: a cleaner who gets messages works in any wor
 
 ## 10. What players say
 
-About 72 of 999 positive reviews praise story, jokes or ending; among 987 negative ones I noted only four complaints about the texts (N49, N136, N267, N939; own rough count).
+About 72 of 999 positive reviews praise story, jokes or ending; among 987 negative ones about 13 complain about texts or story (own count: words for message, text, pop-up, story, plot, joke and humour searched in several languages, the hits read). Four say that the messages interrupt or cannot be switched off (N161, N211, N557, N939), four that they are dull, unfunny or do not fit (N49, N136, N703, N831), five that the story itself leaves them cold or annoys them (N188, N267, N719, N910, N955). See 09-19.
 
 | For | Against |
 |---|---|
@@ -144,7 +146,8 @@ A Japanese player loves that every job ends with a thank-you (P665).
 | In this game | Replace with |
 |---|---|
 | Fortune Teller's Wagon with crystal ball and cards | a travelling photographer or map maker whose cleaned glass plates show a place you will visit later |
-| Bar "Seventh Heaven" (pack); the washroom nightclub plan (only soft drinks since version 0.7, harmless) | a juice stand, a small public bath, a library |
+| Two dice and five playing cards on the tables of the Mad Tea Party; playing cards, dominoes and card-shaped arches in the Queen of Hearts' Court (pack; only props, nobody plays) | sewing things: buttons, spools, a thimble as big as a chair; in the garden seed packets and arches shaped like leaves |
+| Bar "Seventh Heaven" (pack); the tavern in Duloc (Shrek pack, only its outside is washed); the washroom nightclub plan (only soft drinks since version 0.7, harmless) | a juice stand, a tea room, a small public bath, a library |
 | Fairy Godmother's potion factory, spells in the Alice and Shrek packs, the witch's house of the Halloween job | a paint or perfume factory with wrong mixtures; a lighthouse keeper's cottage on a stormy autumn night |
 | Gem that heals a volcano by near-magic | an old water machine: channels, valves and mirrors that work again once they are clean |
 | MuckCoin | fine as satire; or a client who wants to pay in home-made jam |

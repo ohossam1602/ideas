@@ -44,7 +44,7 @@ You see the town through the eyes of your figure: two big cartoon hands, a bar w
 
 Times of shops from the interactive map page (read 2026-12-25) and patch notes.
 
-**Length of a day:** one game hour is one real minute (GamerBlurb, 2025-08-31: "12 in-game hours (12 real minutes)"). So a full day is 24 real minutes, and from getting up to the stop at 4:00 there are about 21 minutes. Everything in this manual that is given in game hours can be read as real minutes: a laundering job of 24 hours is 24 minutes, a plant about 3.5 to 6.25 minutes (9 in the demo), a curfew 8 minutes.
+**Length of a day:** one game hour is one real minute (GamerBlurb, 2025-08-31: "12 in-game hours (12 real minutes)"). So a full day is 24 real minutes, and from getting up to the stop at 4:00 there are about 21 minutes. Everything in this manual that is given in game hours can be read as real minutes: a laundering job of 24 hours is 24 minutes, a plant about 2.2 to 6.25 minutes (9 in the demo; section 4), a curfew 8 minutes.
 
 Why the stop at 4:00 matters: it takes away the fear of not having finished. One player calls the quiet hour for looking over the whole business "a really great feature" (P301). Others abuse it: orders for the last part of the night stay open until 6:00, and since the clock stands still they never run out, so a clever player does everything in the frozen night, with the curfew bonus on top (GamerBlurb, 2025-04-07; N722, P746).
 
@@ -62,7 +62,7 @@ Each line is a chain of short tasks at a table. You step up to the station, the 
 | Sow | Drop the seed in the hole, push soil over it | Grower |
 | Water | Hold the can and move it until the marks are wet | Pot sprinkler (200), big sprinkler for several pots (since 0.4.5) |
 | Feed | Pour one of three additives | Grower, set on the pot |
-| Wait | About 6 game hours in the tent, down to 3.5 in the best set-up (GamerBlurb, 2025-08-31); the demo notes of 2024-12-20 said 9 | Better lamps, better pots, warmth and additives shorten it |
+| Wait | 6.25 game hours in the tent, 3.45 with the air pot and the best lamp, about 2.2 with the best lamp and the speed additive, which costs one step of quality (GamerBlurb, 2025-08-31; warm air not counted); the demo notes of 2024-12-20 said 9 | Better lamps, better pots, warmth and additives shorten it |
 | Cut | Snip every single bud, one click each (tent 8 per plant, pot 12, more with the yield additive) | Electric trimmers (50): hold and sweep |
 | Dry (optional) | Hang goods in a rack; one step of quality up per 12 game hours | Grower |
 | Pack | Drop one piece into a bag, close it; five into a jar | Packing table Mk II (750): one key turns the empty bags round, another shoots the goods in; then a packer |
@@ -77,7 +77,7 @@ Prepare a grain bag at a small table, pour earth into a bed, crumble the grown b
 
 ### Powder line (late)
 
-Grow a bush (12 leaves, 18 with the yield additive), drag 20 leaves one after another into a big cauldron, add one can of fuel, wait 6 game hours (about 6 minutes of play), then oven. A leaf that falls beside the pot forces you to start again (N722). Players name this one as painful for the wrist (N7, N722). A cook can do it later.
+Grow a bush (12 leaves, 18 with the yield additive), drag 20 leaves one after another into a big cauldron, add one can of fuel, wait 6 game hours, about 6 real minutes (the guide says "6 minutes of in-game cook time"; reading it as game hours is ours), then oven. A leaf that falls beside the pot forces you to start again (N722). Players name this one as painful for the wrist (N7, N722). A cook can do it later.
 
 **Bricks:** a press squeezes 20 units into one brick, which saves room in stock (unit sizes: bag 1, jar 5, brick 20; 20 bricks per pocket). You tilt a tub over the mould until the counter says 20, then drag the big handle round.
 
@@ -89,7 +89,7 @@ Grow a bush (12 leaves, 18 with the yield additive), drag 20 leaves one after an
 | Any pot | 12 (bush leaves: 9, since 0.4.2 12) | depends on lamp and pot | same; Steam news, 2025-12 |
 | Best lamp and air pot | 12 | 3.45, that is 3.5 pieces per hour against 1.3 in the tent | same |
 | With yield additive | plant line +33%, bush +77%, quality one step down | | same |
-| With speed additive | jumps half the way at once, quality one step down | | same |
+| With speed additive | jumps half the way at once, quality one step down | about 2.2 with the best lamp | same |
 | With fertilizer | quality one step up | | same |
 
 Lamps: the first one is the base, LED 15% faster, full spectrum 30% faster; the air pot adds 15% but dries out sooner. Warm air makes plants about 30% faster (measured by ScreenHype, 2025-12-29).
@@ -115,7 +115,8 @@ What it is good for: it does **not** raise the price. It raises the chance that 
 
 ## 6. Mixing: the toy in the middle
 
-- You need a **mixing station** (500 dollars, from rank Hoodlum I). Put in some pieces of one loose product and the same number of one grocery item, throw both into the bowl, press, wait. The result can be mixed again. The better station (Mk II, 2,000 dollars) feeds itself and takes 20 pieces at a time (patch notes of the demo). The limit of the first one: not found.
+- You need a **mixing station** (500 dollars, from rank Hoodlum I). Put in one loose product and one grocery item (the two amounts may differ: 20 and 14 in picture `047-first-mix-screen.jpg`), throw both into the bowl, press, wait. The result can be mixed again.
+- **Amount and time:** one run of the first station takes up to **10** pieces of each and lasts **60 game minutes**, about one real minute (the calculator site's blog, 2025-04-12, our only source for both). So a chain of eight ingredients keeps one station busy for about eight real minutes per 10 pieces, without the loading by hand (our sum). The better station (Mk II, 2,000 dollars) feeds itself, mixes faster and takes 20 at once (Steam news, 2025-02-08); its time: not found. One player writes that for a dear mix "a single 20-piece batch can take total in-game day" (N709, June 2026), so in practice a long chain is probably slower than our sum (guess).
 - 16 groceries, 35 effect names (one database lists 34, leaving out Zombifying), at most **8 effects** on one product.
 - **Rule of change:** the new ingredient first turns effects that are already there into others by fixed rules (if A is there and B is not, A becomes B), and only then adds its own effect if there is room (calculator site). So the order counts, and bad effects can be stepping stones.
 - **Price rule:** base price x (1 + sum of the effect values). Example: base 35 with effects worth +60%, +58% and +56% gives 35 x 2.74 = 95.9 (Clawsomegamer).
@@ -129,7 +130,7 @@ What it gives the player: a cheap, safe experiment with a visible, silly result,
 ### Using your own goods (not for ours)
 
 - You can use the goods yourself. Patch notes show it: the third-person view (key V) was added "to observe the physical effects of consumed products" (2024-12-12), bagged goods have their own use animation (a fault in it was fixed in 0.4.1f12), and the opening blocks "consuming product" so that nobody gets stuck (0.4.8).
-- **Input:** a drink is used by holding it in the hand and holding the left mouse button (Gameranx, said of cola). For your own goods no source we read names the button (looked: key lists of Dexerto, GamerBlurb and bo3.gg, patch notes, two searches); probably the same (guess).
+- **Input:** a drink is used by holding it in the hand and holding the left mouse button (Gameranx, said of cola). For your own goods no source we read names the button (looked: key lists of Dexerto, GamerBlurb and bo3.gg, patch notes, two searches); probably the same (guess; Dexerto's key list gives one line for "Attack / Use / Drag": left click).
 - **What it does:** you wear the product's effects for a third of the time a townsperson does (0.4.5). A guide suggests anti-gravity goods to get onto roofs, away from the police (TheGameSlayer).
 - Cola heals and gives Energizing (0.3.6f4). The energy drink gives Athletic (0.3.6f4) and was made to clear all drug effects (patch of 2024-12-14). Helpers use any bagged goods left in their pockets (0.4.5).
 - Clean replacement: taste your own sweets to try a recipe before you sell it.
@@ -179,7 +180,7 @@ Why they work: the first dealer is the moment a job becomes a business. Why they
 | Shops | You walk there and carry it; pockets are few |
 | Dead drop | Text the supplier, choose goods on credit, get a hint such as behind the motel office; a parcel waits in a hidden box. Pay later in cash into the supplier's stash box |
 | Meeting | Later the supplier waits for six hours at a marked place with no limit on amounts, cash only (Gameranx, 2025) |
-| Delivery app | A van brings shop goods to a loading bay of your building for 200 dollars per order. Time: two game hours (GamerBlurb, March 2025) or six (P790, 2026). Reorder button since 0.4.5. You unload the van yourself, workers can't (N709) |
+| Delivery app | A van brings shop goods to a loading bay of your building for 200 dollars per order. Time: two game hours (GamerBlurb, March 2025) or six (P790, 2026); it seems to vary, for 0.4.5 mended "delivery duration always being 6 hours" for guests in co-op. Reorder button since 0.4.5. You unload the van yourself, workers can't (N709) |
 
 ## 10. Money
 
@@ -204,7 +205,7 @@ Four kinds, hired from a man in the warehouse office, each with a name and a dai
 | Packer/carrier | Packs; up to 5 routes from A to B | Can't unload vans; can't drive |
 | Cook | Up to 4 stations: mixing, crystal steps, cauldron | Does not fetch ingredients; no recipe of several steps, so you must chain one station per ingredient |
 
-They need no sleep or food, never quit, and stand outside staring at you when unpaid (PC Gamer). Some players report that they stop while you are far away (P171). Automation is the point where opinions split most: see `09-what-players-disliked.md`.
+They need no sleep or food, never quit, and stand outside staring at you when unpaid (PC Gamer). One player found all five workers of a house standing idle in front of it on arriving after a while away, but adds that they do produce while that place is not loaded (P171, July 2025). We found no review that says workers stop at a distance. Automation is the point where opinions split most: see `09-what-players-disliked.md`.
 
 ## 12. Police
 
@@ -223,7 +224,7 @@ What players say: frightening for three hours, then background. "The cops pose n
 
 1. You have five buyers in the second district and finished the mixing task: the family's head, Thomas, texts you and asks you into a black car.
 2. **Deal:** you deliver a set amount regularly for about 65% of the value and stay out of the other districts. **Refusal:** open fight.
-3. Every district has an **influence** bar (0 to 1,000; second district capped at 500 since 0.4.2). It must fall under a mark before the next district opens.
+3. Every district has an **influence** bar (0 to 1,000; second district capped at 500 since 0.4.2). It must fall "to a certain level" before the next district opens (Steam news, 2025-08-27). The mark itself: not found (looked in all patch notes, the guides of GamerBlurb, Gameranx, TheGameSlayer and Patch Crazy, and our reviews).
 4. What the family does: ambushes by 3 to 6 people (black jackets, green vests) in alleys or right after a deal, robs your dealers, empties hidden parcels, sends its own dealers to your buyers around midnight, sprays walls (since 0.4.3). Its men take smoke breaks in the open since 0.4.2, so that you can find and beat them more easily.
 5. What lowers the bar:
 
@@ -233,11 +234,14 @@ What players say: frightening for three hours, then background. "The cops pose n
 | Knocking out one of their dealers | -50 | GamerBlurb |
 | A wall of your own | -50, only after you have met Thomas; one can of paint per rank-up; 52 walls in all | GamerBlurb; Steam news |
 | Winning a new buyer | some, amount not found | Steam news, 2025-08-27 |
+| Interrupting the family's men while they spray a wall (since 0.4.3); gives rank points too | some, amount not found | Steam news, 2026-02-02 |
+
+The last one matters because it comes again: the family sprays "occasionally" at random places, while walls and new buyers run out. How often is not said; one player saw its sprayers or its deals about three times in several runs (N722, July 2026).
 
 6. All districts open: last mission, see `05-story-and-characters.md`.
 7. **Breaking the deal later** is possible and brings the war back. The game first hid that (a hint was added in 0.4.1).
 
-The idea (a rival who pushes back) was the most wanted; the way it was built is one of the most disliked things (about 50 of our 1,000 negative reviews): the bar can get stuck when you have already won all buyers and used up the walls (N372, N446, N722).
+The idea (a rival who pushes back) was the most wanted; the way it was built is one of the most disliked things (about 50 of our 1,000 negative reviews): the bar could get stuck when you had already won all buyers and used up the walls (N371, N372, N446, all from late 2025). Since 0.4.3 the sprayers are a way out in principle, but four later reviews still complain: only console commands help (N534, March 2026; N775, August 2026, after unlocking contacts too early), too few meetings with the family to lower the bar (N546, March 2026), the bar back up after a night of sleep (N659, May 2026).
 
 ## 14. Fighting, health, death
 
@@ -261,7 +265,7 @@ The idea (a rival who pushes back) was the most wanted; the way it was built is 
 - **Rubbish:** bottles, cans, cigarette ends lie everywhere and pile up around your work. Grabber (20 dollars), bags, bins, and bright green recycling machines that pay cents. It is the honest job at the start when you have nothing, and rich players still do it out of habit (P378).
 - **Graffiti:** marked walls; draw with eight colours and four brush sizes, undo since 0.4.3, clear button, the can runs empty; lowers the rival's influence; police fine you 50 dollars for it (picture `024-wall-drawing-screen.jpg`). It is a free drawing sheet, and people paint portraits with it (`025-hand-drawn-wall-portrait.jpg`).
 - **Pickpocketing:** crouch behind someone, five pockets open, an arrow runs along a bar, "Stop the arrow in the green area to unlock item" (picture `096-pickpocket-timing-bar.jpg`); rarer goods have a smaller zone. Players love to discover it: "YOU CAN PICKPOCKET IN THIS GAME!! WHAT?!!" (P716).
-- **Smashing machines:** cash machines and vending machines give money when hit with a bat; broken for days.
+- **Smashing machines:** cash machines and vending machines give money when hit with a bat; repaired after one sleep (two days before 0.3.4f8; Steam news, 2025-04-20).
 - **Pawn shop:** haggle by typing a price; the owner gets angry if you ask too much (P944).
 - **Dress and decorate:** clothes, hair, tattoos; furniture, paintings, rugs, golden toilet, jukebox with 27 tracks, a TV with Snake.
 - **Casino:** blackjack, slot machines, a card guessing game. **Not for ours.** Clean replacement: a small arcade hall with skill games (ring toss, stacking, pinball) for stickers.
@@ -339,8 +343,8 @@ After that: motel room for 75 dollars, grow tent, soil, can, seeds from a hidden
 |---|---|
 | Sell a big load, knock the buyer out, take it back, sell again | N859, P647; the game even gives an achievement for a small version of it |
 | Stop the clock at 4:00 and work without end | N722, P746 |
-| Take guns from officers on day one and sell them at the pawn shop | N709, N944 |
+| Take guns from officers on day one and sell them at the pawn shop | N709, N722 |
 | Smash cash machines again and again | N944 |
-| Win every buyer first, then the influence bar can't fall any more | N372, N446 |
+| Win every buyer first, then the influence bar hardly falls any more (still reported in August 2026, although rival sprayers can be interrupted since 0.4.3) | N372, N446, N775 |
 | Refuse to choose: the simplest product wins the whole town ("just spamming OG Kush", P579) | P579 |
 | Load an old save after a bad hour at the casino | BisectHosting, 2025 |

@@ -399,3 +399,16 @@ Others: c151 shop liquids 2021; c152 soap radial; c154 gloves shop; c158 Forest 
 - DONE 10:30: all errors above mended; 01/02 challenge limits, clothes, soap totals, extension ranges, per-job tables (38 career, 12 bonus+seasonal, 41 pack; tmp/table14*.md); 05 subway/Timmy/nicknames; 07 options + stuck-99 help; 11 open ideas a-i; 12 sources updated; quote check 0 open; gm check complete.
 - handover fixes a-g verified done. Next: advisor (turn via gm), then hand in.
 - DONE (advisor round): pack pages give washer, soap, climbing aids and gnomes (02 section 14 and 10; wiki-equip.json); nine pack part tables are really empty; counts re-checked on full texts (bell 30, sickness +40 pos); long reviews noted as read in shortened form; voices, face drawing, monument finger, buying route, not-for-ours marks mended; handover closed.
+
+## FIRST REPAIR (2026-12-27)
+- All 11 gaps of checks/003-1.md mended from saved pages and reviews: 41 pack jobs described, 60 pack achievements named, pack washers named, bonus and playing-time figures corrected, new point 09-19 (messages that break in), missing reasons and counts added. Pictures 043, 046, 048, 051 dropped for 101 to 104.
+- PROBLEM: web pages could not be opened here (network settings), web search gave titles only. Still "not found": dirt and part lists of nine pack jobs, climbing aids and soap of the SpongeBob and Warhammer jobs, controller buttons for aim mode, nozzle, lance and tablet, a picture of the Mermalair, larger originals for 26 pictures.
+- Pages that would help: trueachievements.com walkthrough of the game, page 5; kotaku.com "Patrick's ID card location"; reviews of the Warhammer pack on xboxera.com, starburstmagazine.com, keengamer.com; controls guide on gamenguides.com.
+
+## SECOND REPAIR (2026-12-27)
+- All 4 gaps and all small things of checks/003-2.md mended from saved reviews, wiki pages and pictures (01, 02, 04, 05, 07, 08, 09, 11); only the 26 pictures under 1,280 pixels stay as they are. No web page could be opened here, so the "not found" list of the first repair still stands.
+- New finds: N443 is a true witness for stopping at the playground (4.3 hours); P848 ranks Alice high although its maps are large too, so size alone is not the fault.
+
+## AFTER THE LAST CHECK (2026-12-27)
+- checks/003-3.md: PASS. Its 5 exact corrections are in (00, 08, 09 twice, images/index.md). Counted again and put right: silence 20 (9 negative, 11 positive), data question 12. A further fresh helper looked over all these places.
+- Still open (needs web pages or the game): the "not found" points named under FIRST REPAIR, and larger originals for 26 pictures under 1,280 pixels.

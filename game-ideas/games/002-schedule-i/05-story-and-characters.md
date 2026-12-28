@@ -29,7 +29,7 @@ This file contains **all spoilers**. The story is thin on purpose: it is a threa
 - **Refuse:** his people in black jackets and green vests attack you, rob your dealers, empty your hidden parcels and sell to your customers.
 - You can break the peace later, by missing deliveries.
 
-**The war.** District after district you push the family's influence down: win customers, knock out its dealers, survive ambushes, paint your own pictures over its walls.
+**The war.** District after district you push the family's influence down: win customers, knock out its dealers, survive ambushes, paint your own pictures on the walls, and since 0.4.3 stop its men when they spray theirs.
 
 **The end, "Finishing the Job".** The last district opens, you sleep, the uncle calls: he wants the family gone. Sam from the builder's yard digs a tunnel overnight for 10,000 dollars. Billy from the chemical plant gives explosives for 20 units of powder. Stan the weapon seller builds the bomb, but first you must beat a thief who steals from him, at night behind a container at the docks. You walk through the tunnel into the vault under the mansion, put the bomb down and have 45 seconds to run. The house on the hill falls, Thomas and his family are dead. Some days later the estate agent offers you the rebuilt mansion for 250,000 dollars. There is no farewell scene and no word about what comes next.
 

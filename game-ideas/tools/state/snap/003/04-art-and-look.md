@@ -11,7 +11,7 @@ A player put it well: "Clean, good texture quality, great colors, and no overuse
 ## 2. Shapes and proportions
 
 - **Real proportions, simplified details.** A van looks like a van of the 1970s, but the door gaps are wide, the lamps large, the edges rounded (`003-van-first-job-white-nozzle.jpg`).
-- **One strong outline per level.** Design director Dan Chequer asks for a "unique silhouette" and an "iconic, relatable concept" for each job (Pocket Tactics, 2025-11-17). A boot, a pointing hand, a cat truck, a spiral cone, a pyramid can each be drawn with five lines (`030-shoe-house-with-scaffolding.jpg`, `059-ancient-monument-stone-hand.jpg`, `051-monster-truck-dirty.jpg`, `041-drill-with-spiral-nose.jpg`).
+- **One strong outline per level.** Design director Dan Chequer asks for a "unique silhouette" and an "iconic, relatable concept" for each job (Pocket Tactics, 2025-11-17). A boot, a pointing hand, a cat truck, a spiral cone, a pyramid can each be drawn with five lines (`030-shoe-house-with-scaffolding.jpg`, `059-ancient-monument-stone-hand.jpg`, `053-monster-truck-clean.jpg`, `041-drill-with-spiral-nose.jpg`).
 - **Big plain faces next to small parts.** The Ferris Wheel first had too many thin beams; the team filled its centre with a star to get large washable faces (Dev Log 36, `054-ferris-wheel-sign-lying-down.jpg`).
 - **Made for walking.** The mayor's boat is wider than a real one so that you can stand on its sides; the cat figure at the bow has a flat head as a step (Dev Log 30, `050-frolic-boat-on-trailer.jpg`).
 - **Repeated modules**: fence panels, steps, tiles, horses. They give rhythm for the eye and series of bells for the ear.
@@ -47,12 +47,12 @@ Dirt is the real main character. It is a second picture on top of each surface, 
 |---|---|---|---|
 | Grime, soot | black to dark olive | cloudy, runs down in stripes from edges, window sills and gutters | walls, roofs (`025-bungalow-with-smoking-volcano.jpg`) |
 | Mud | light to red-brown | thick patches with splashes round wheels | vehicles (`037-recreation-vehicle-mud.jpg`) |
-| Dust, sand | grey, orange | even, thin, light | car, statue |
+| Dust, sand | grey, orange | even, thin, light | statue (`057-ancient-statue-10-percent.jpg`, orange over blue stone), time train (`088-time-train-dirty.jpg`, sand-brown); the grey dust of the Vintage Car is in no kept picture |
 | Moss, algae | bright to dark green | soft cushions at the bottom, on north sides and gaps | boot, tree house, `035-grandpa-miller-car-with-moss.jpg` |
-| Mould | yellow-green with dark dots | spotted | washroom |
+| Mould | dark, greenish brown | dots that run together into clouds | washroom (`045-washroom-half-clean.jpg`, wall at the upper left; grime lies beside it, so which spot is which is a guess) |
 | Rust | orange-brown | rough, exactly on metal parts, edges, screws | `036-penny-farthing-rusty.jpg` |
 | Egg, paint, graffiti | yellow, blue, white, red, green | hard splash shapes, letters, little drawings | `038-mayors-mansion-eggs-and-graffiti.jpg`, `071-paintball-arena-colour-splashes.jpg` |
-| Oil | shining brown-black | drops and runs | jet, truck, plane |
+| Oil | shining, red-brown to black | drops and runs | Stunt Plane, Monster Truck, Steam Locomotive, subway (dirt lists of the wiki); `058-stunt-plane-with-egg-and-paint.jpg`, nose and wheel covers (which dark layer is the oil is a guess) |
 | Footprints | lighter than the dirt | cats, boots, big feet | `029-cat-paw-prints-in-the-dirt.jpg` |
 
 **Lessons the team learned**
@@ -73,15 +73,15 @@ Dirt is the real main character. It is a second picture on top of each surface, 
 
 ## 6. The jet and its effects
 
-| Element | How it looks |
-|---|---|
-| Jet | a flat, half see-through fan or a thin white line, bright at the nozzle, fading to the edge; one unbroken stream, not single drops (Dev Log 34) |
-| Hit point | a white, foaming spot in the shape of the nozzle: line, bar or circle; it glows a little |
-| Spray | fine mist cloud and a few drops around the hit point, gone in under a second (guess from pictures) |
-| Dirt leaving | no fade: the edge jumps, ragged like torn paper; with a weak tool the dirt gets thinner in steps |
-| Triple tip | three thin lines, three white points (`096-gingerbread-cottage-triple-nozzle.jpg`) |
-| Soap | light foam film; in part 1 nearly invisible, in part 2 thick and hanging, which people like far better |
-| No | run-off, puddles, wet ground around, splashes on the camera |
+| Element | How it looks | Picture |
+|---|---|---|
+| Jet | a flat, half see-through fan or a thin white line, bright at the nozzle, fading to the edge; one unbroken stream, not single drops (Dev Log 34) | broad fan `022-challenge-time-limit-back-garden.jpg`, narrow fan `005-clean-edge-on-fence-panel.jpg`, line `004-red-nozzle-line-on-van.jpg` |
+| Hit point | a white, foaming spot in the shape of the nozzle: a star for the line, a bar for the fan; it glows a little | star `004-red-nozzle-line-on-van.jpg`, bar `005-clean-edge-on-fence-panel.jpg` |
+| Spray | fine mist cloud and a few drops around the hit point, gone in under a second (guess from pictures) | `055-subway-platform-zero-percent.jpg` |
+| Dirt leaving | no fade: the edge jumps, ragged like torn paper; with a weak tool the dirt gets thinner in steps | `101-obstacle-course-and-red-war-machine.jpg` (left half), `102-burger-car-and-clean-restaurant.jpg` |
+| Triple tip | three thin lines, three white points | `096-gingerbread-cottage-triple-nozzle.jpg`, `097-moon-rocket-triple-nozzle.jpg` |
+| Soap | light foam film; in part 1 nearly invisible, in part 2 thick and hanging, which people like far better | nozzle, bottle and the wide dotted ring in `063-palace-dirt-labels-and-soap.jpg`; none of the kept pictures shows the foam itself |
+| No | run-off, puddles, wet ground around, splashes on the camera | dry ground right under the jet in `022-challenge-time-limit-back-garden.jpg` |
 
 **The "done" moment** (`006-finished-part-flashes-white.jpg`): the finished part turns pure white for a moment, together with the bell and the money. It works because the whole shape lights up, not a small icon.
 
@@ -91,9 +91,9 @@ Dirt is the real main character. It is a second picture on top of each surface, 
 
 - Each area has one fixed light. Nothing changes during a job: calm, and cheap.
 - Outside the sun stands high and shadows are clear and blue. The fair has a constant sunset, the desert heat haze, the Ice Rink and one film car a night (`084-ice-rink-clean.jpg`, `087-time-machine-at-night.jpg`).
-- Halls with glass roofs throw hard bright squares on the floor and put the object on a stage (`048-private-jet-dirty.jpg`).
+- Halls with glass roofs throw hard bright squares on the floor and put the object on a stage (`049-private-jet-clean.jpg`).
 - Special mood by light alone: red sky and yellow windows for Halloween (`082-haunted-house-red-sky.jpg`), another planet with a yellow haze (`066-mars-rover-clean.jpg`).
-- The volcano in the background is the only weather: smoke first thin, later a black wall across the sky.
+- The volcano in the background is the only weather: smoke first thin and white (`025-bungalow-with-smoking-volcano.jpg`), then a dark plume over the street (`065-street-of-muckingham.jpg`), at the end a black wall with a red glow across the sky (`062-lost-city-palace-dirty.jpg`).
 - Too bright spots were a complaint: glare on the boat job hurt eyes (N225); the highlight is hard to see in sunlight (TechRaptor).
 
 ## 8. Camera, hands, tools
@@ -101,8 +101,8 @@ Dirt is the real main character. It is a second picture on top of each surface, 
 - First person, eye height of an adult; width of view 60 to 100 degrees since December 2021 (before that fixed and narrow, a cause of sickness).
 - The washer sits big at the lower right and fills up to a quarter of the picture; with a lance fitted a gloved hand comes into view and the lance reaches far into the picture (`007-show-dirt-last-traces-on-fence.jpg` shows the bare tool). It moves with the aim, bobs when walking and kicks a little when spraying (Dev Log 2).
 - Nozzle rings carry the colour code red, yellow, green, white; these real-world colours are used on object, menu and in talk alike.
-- The washers tell their class by design: dark tool with a cyan label, black and red "street" machine, heavy slate block. The best one is not bigger again but finer: white, chrome and blue, modelled on "sleek modern white coloured appliances" such as phones (Dev Log 35).
-- Gloves come into view whenever a lance is fitted, so they are the cheapest decoration that the player sees while working.
+- The washers tell their class by design: dark tool with a cyan label (`005-clean-edge-on-fence-panel.jpg`), black and red "street" machine (`017-shop-washer-page-with-strength-bars.jpg`), heavy slate block with big raised letters (`049-private-jet-clean.jpg`). The best one is not bigger again but finer: white, chrome and blue (`055-subway-platform-zero-percent.jpg`), modelled on "sleek modern white coloured appliances" such as phones (Dev Log 35).
+- Gloves come into view whenever a lance is fitted (`024-detached-house-35-percent.jpg`), so they are the cheapest decoration that the player sees while working.
 
 ## 9. Characters
 
@@ -110,8 +110,8 @@ There are nearly none, and this is a style decision and a saving at the same tim
 
 - **The washer**: a slim adult in a one-piece shiny suit, blue unless another colour is bought, with drop sign, belt, tablet at the hip, rubber boots with rolled trousers, blue water tank on the back, hood and a breathing mask with a large mirror visor (`001-key-art-washer-van-half-clean-house.jpg`, `073-aquarium-three-washers.jpg`). No face, sex, age or skin: everybody can be this person. Friends are told apart by full suit colours (`052-six-washers-in-co-op.jpg`). Winter suits, robes of the forge world, a knight or a robot replace the suit in special jobs (`083-ice-rink-washers-in-winter-suits.jpg`).
 - **Clients** are only a coloured circle with initials and a voice in text (`013-job-page-overview-with-message.jpg`).
-- **Gnomes**: classic garden gnomes, red hat, white beard, always staring at you. The mascot of the game.
-- **Cats**: soft, simple, orange or white, asleep on roofs.
+- **Gnomes**: classic garden gnomes, red hat, white beard, always staring at you (`068-gnome-fountain-dirty.jpg`, stone gnomes under grime and moss). The mascot of the game.
+- **Cats**: soft, simple, orange or white, asleep on roofs (`022-challenge-time-limit-back-garden.jpg`, on the shed; `001-key-art-washer-van-half-clean-house.jpg`).
 
 ## 10. The world around the job
 
@@ -134,7 +134,18 @@ There are nearly none, and this is a style decision and a saving at the same tim
 
 ## 12. Guest worlds
 
-Each pack keeps the guest's own style and only lays the same realistic dirt over it. That contrast is funny in itself: outlines and hand-painted colour under water (`086-cartoon-street-under-water.jpg`), black iron and candles (`090-giant-walker-dirty.jpg`, `091-giant-walker-clean.jpg`), everything too big and crooked (`093-giant-tea-party.jpg`), glitter as dirt on a brown hut (`094-swamp-with-glitter-dirt.jpg`), flower wallpaper in a rocket (`097-moon-rocket-triple-nozzle.jpg`).
+Each pack keeps the guest's own style and only lays the same realistic dirt over it. That contrast is funny in itself. Places and layouts of all 41 jobs: `02-content.md`, section 10.
+
+| Pack | Shapes and colours | Light | Pictures |
+|---|---|---|---|
+| Tomb Raider | red brick, pale stone battlements, plain light wood; the game's normal style | clear noon | `101-obstacle-course-and-red-war-machine.jpg` (left) |
+| Midgar | a dark brown bar with neon signs; a hall in blue-green with one red machine | lamps and neon only | `085-seventh-heaven-bar-dark.jpg`, `101-obstacle-course-and-red-war-machine.jpg` (right) |
+| SpongeBob | dark outlines, flat strong colours, hand-painted surfaces, big flower shapes in the "sky" | turquoise water; orange evening at the Patty Wagon | `086-cartoon-street-under-water.jpg`, `102-burger-car-and-clean-restaurant.jpg` |
+| Back to the Future | realistic, close to the main game: wet asphalt, silver car, black and red engine | misty night, then clear day | `087-time-machine-at-night.jpg`, `088-time-train-dirty.jpg`, `089-time-train-clean-and-flying.jpg` |
+| Warhammer 40,000 | church-like iron hall with pipes; the machine nearly black until it is washed | dim copper glow, candles | `090-giant-walker-dirty.jpg`, `091-giant-walker-clean.jpg` |
+| Alice | bent lines, all things too big, pink, orange and violet against each other | green or yellow sky | `092-message-pop-up-in-the-mushroom-wood.jpg`, `093-giant-tea-party.jpg`, `103-rabbit-house-with-clock-wall.jpg` |
+| Shrek | soft fairy-tale wood, crooked brown huts, the town of Duloc in white and blue (store picture); glitter in pink and turquoise as the dirt | sun between trees | `094-swamp-with-glitter-dirt.jpg`, `095-swamp-clean.jpg`, `096-gingerbread-cottage-triple-nozzle.jpg` |
+| Wallace & Gromit | brick terraces, flower wallpaper, round brass machines; some dirt shows fingerprints as in clay (TV Tropes) | clear day | `097-moon-rocket-triple-nozzle.jpg`, `104-inventor-garden-with-kennel.jpg` |
 
 ## 13. Interface look
 

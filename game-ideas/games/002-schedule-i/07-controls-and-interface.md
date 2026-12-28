@@ -59,7 +59,7 @@ We have no picture of either menu; this is what the sources hold.
 
 | Start menu | Since, source |
 |---|---|
-| Save slots, with import and export of a save (that these sit in the start menu is our guess) | 0.3.5 (Steam news, 2025-05-08) |
+| Save slots, with import and export of a save | 0.3.5 (Steam news, 2025-05-08); "You can use the export/import buttons in the main menu" (Steam news, 2025-05-22) |
 | Community vote panel: choose the next big update, read what each choice means, see the result | votes of June 2025, September 2025 and April 2026 (Steam news) |
 | Its own music, later turned down a little | 2024-12-11 (Steam news) |
 | Button prompts; a pop-up with information | 2024-12-13 and 0.4.6f12 (Steam news) |
@@ -198,7 +198,7 @@ Settings have five tabs: Game, Display, Graphics, Audio, Controls (`090-settings
 ## 14. Saving
 
 - Press "Save game" on the box beside the door in any of your rooms (`081-save-button-on-the-wall.jpg`). Only the host can do it.
-- The slot list, import and export are in the main menu (since 0.3.5); a copy is made when a new version starts (since 0.4.0).
+- The slot list, import and export are in the main menu (since 0.3.5; Steam news, 2025-05-22); a copy is made when a save is first loaded on a new version (since 0.4.0; on by default, can be switched off in Settings, Other).
 - The game also seems to save by itself when sleep ends a day: players say so (N193, N633, N798), and Gameranx's guide on health speaks of "the automatic save at the beginning of each day". Some sources say there is no autosave (GamesFuze, 2025-03-30; N578). So between two nights only the hand save protects the player.
 - "Restarted my pc one time, loaded up my game and my entire save corrupted. 43 hours gone to waste." (N48) About 165 of 1,000 negative reviews tell such stories. For a game of 40 hours nothing in this file is more important.
 

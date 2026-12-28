@@ -2,7 +2,7 @@
 
 **Base:** 999 positive Steam reviews with text from May 2021 to December 2026, all read (long ones, about a third, in shortened form), in 18 languages; half of the writers had played over 34 hours. All in all Steam counts 57,024 positive and 2,141 negative reviews = 96 percent (2026-12-25). Counts below are my own rough count over the 999; one review can count for several points. "P606" is my number of the review in `_work/reviews/`. Quotes from other languages are translated and marked. The press stands apart at the end.
 
-| Rank | Point | About how many of 999 |
+| No. | Point | About how many of 999 |
 |---|---|---|
 | 1 | It calms | 385 |
 | 2 | Dirt goes, a clean surface comes | 165 |
@@ -11,18 +11,23 @@
 | 5 | Story, jokes and ending | 72 |
 | 6 | Together with friends or partner | 70 |
 | 7 | Helps in hard times | 55 |
-| 8 | No pressure, stop at any moment | not counted alone, in very many |
+| 8 | No pressure, stop at any moment | 40 |
 | 9 | The bell | 30 |
 | 10 | Clear, bright look | 20 |
 | 11 | Time-lapse film and credits | 12 |
 | 12 | Free new jobs, a studio that cares | 12 |
+| 13 | You never know what comes next | 32 |
+| 14 | Many small helps | 26 |
+| 15 | To walk through worlds you love | 27 |
+
+The numbers of points 8 and 13 to 15 were found by searching words in several languages and then reading the hits one by one; whoever said it in other words is missing, so they are lower limits. Points 13 to 15 stand last because they hang on the packs and on later updates, not because fewer people name them.
 
 ### 1. It calms
 
 **What exactly:** You need no plan, no quick hand, no memory. Eye and hand are busy, the head is free. People play it after work, before sleep, between hard matches of other games.
 **How often:** by far the most named point: about 4 of 10 positive reviews.
 **Reason:** one simple movement that repeats, steady water noise, no enemy, a clear end. The Oxford study with 8,695 players measured it: 72 percent of them were predicted to feel better during play, most of it within the first 15 minutes (Steam news, 2024-09-26).
-**Quotes:** "This is the video game you play when you're not in the mood to play video games" (P902). "as a person who routinely suffers from anxiety, I find the game almost like my ''happy place''" (P220, 190 helpful votes).
+**Quotes:** "This is the video game you play when you're not in the mood to play video games" (P902). "as a person who routinely suffers from anxiety, I find the game almost like my 'happy place'" (P220, 190 helpful votes).
 **For a new game:** calm is the product. Each new feature must pass the question: does the shoulder stay down?
 
 ### 2. The dirt goes and something beautiful comes
@@ -46,7 +51,7 @@
 **What exactly:** percent, bars, money and bell for each small part; "one more fence" until two in the morning.
 **How often:** about 120 name lost time or the pull to go on.
 **Reason:** a huge task is cut into hundreds of tiny ones, each closed within seconds or minutes. The writer calls this "breaking down something that initially appears overwhelming into smaller, manageable units" (Dev Log 64).
-**Quotes:** "Task is simple, but takes a long time. I can take as long as I want to finish Task. When Task is done I feel accomplished" (P606, 465 votes). "They took the sense of progression and accomplishment that many games struggle to properly convey and distilled it down to it's core" (P417).
+**Quotes:** "Task is simple, but takes a long time. I can take as long as I want to finish Task" (P606, 465 votes). "They took the sense of progression and accomplishment that many games struggle to properly convey and distilled it down to it's core" (P417).
 **For a new game:** cut everything into parts of 5 to 60 seconds. Mix short and long ones.
 
 ### 5. The story, the jokes and the ending
@@ -76,6 +81,7 @@
 ### 8. No pressure, and you can stop at any moment
 
 **What exactly:** no time, no loss, no fall damage, water without end, a save at any second.
+**How often:** about 40 of 999 say it in so many words (no clock, no enemy, no way to lose, own pace, stop and go on whenever you like).
 **Quotes:** "No way to lose. Obvious and immediate progress / reward" (P532, 143 votes). "No enemies, no time limit. Just me and my powerwasher" (P991).
 **Reason:** the studio refused the wishes of two publishers: things that break, more sandbox, and cars that make a clean place dirty again (DualShockers after gamesindustry.biz, 2022).
 **Who likes it most:** parents, people with work, people of 40 to 70. One is 68 and had "never played video games" before (P494, 175 votes).
@@ -109,26 +115,31 @@
 **What exactly:** 21 free extra jobs in four years, votes about new ones, levels rebuilt after a survey with over 3,000 answers.
 **How often:** about 12.
 **Quotes:** "they take it a step further by continuing to support this game with new locations and themed packs" (P446). "The developers of this game took an utterly mundane concept and made it both fun and relaxing" (same).
+**Why:** people feel that somebody listens. A Japanese player lists frequent updates, a place chosen by the players' vote and the guest worlds, and says that this wins the makers sympathy (P445, translated); another finds the free places so good that they outshine the paid ones (P505, translated).
 **For a new game:** a public list of what players asked for and what became of it buys more trust than any advert.
 
 ### 13. You never know what comes next
 
 **What exactly:** van, garden, house; then a boot, a carousel, a toilet, a jet, a cat truck, a flying saucer.
-**How often:** in most long positive reviews; "ridiculous escalation of the things i was being asked to clean" (P950).
+**How often:** about 32 of 999 praise the variety of places and things.
+**Quotes:** "ridiculous escalation of the things i was being asked to clean" (P950). "The levels are pretty varied, and never really felt repetitive to me" (P696).
 **Reason:** each job is one step stranger than the last, never two.
 **For a new game:** plan the list of places like a joke with a good end.
 
 ### 14. Many small helps
 
 **What exactly:** continuous spray, aim mode, colour of the dirt light, tone of the water, tools that can be fetched from any distance, runs on Steam Deck.
+**How often:** about 26 of 999: 12 recommend aim mode against sickness, 9 praise the Steam Deck, 5 name spraying that stays on or the options.
+**Why:** each help takes away one small pain of work that lasts for hours: the swinging view, the tired finger, the lost place. A Chinese player gives as the first two rules: always switch on automatic spray, always switch on aim mode (P460, translated).
 **Quotes:** "Imagine if quality-of-life features were their own game" (P143). "pick up and play right where you left off", about the Steam Deck (P294, 34 votes).
-**Sickness solved:** one player gave the game back because he felt sick, and bought it again after the view slider came (P122).
+**Sickness solved:** one player gave the game back because they felt sick, and bought it again after the view slider came (P122).
 **For a new game:** all this belongs into the first version, not into the third year.
 
 ### 15. To walk through worlds you love
 
 **What exactly:** Croft Manor, Bikini Bottom, the time machine: places known from the screen can suddenly be touched, climbed and read up close.
-**How often:** a few dozen, mostly fans. One Japanese player had always wanted to wash a giant cake and could do so in the Alice pack (P505, translated).
+**How often:** about 27 of 999 praise one of the guest worlds; about 5 are disappointed by one (P82, P337, P418, P688, P723).
+**Quotes:** "Like seriously, I get to clean the Krusty Krab?" (P944). "The Tomb Raider one was incredibly nostalgic for me" (P530). One Japanese player had wanted to wash a giant cake and could do so in the Alice pack (P505, translated).
 **Reason:** washing makes you look at each corner. No tour is as thorough.
 **For a new game:** own worlds can do the same if people get to know them before: let a place be seen from afar long before it is washed.
 
@@ -155,4 +166,4 @@ Average of 57 critics on OpenCritic: 77 of 100, while players stand at 96 percen
 2. The moment "part done" must please eye, ear and purse at once.
 3. Free ears make a game part of daily life for hundreds of hours.
 4. A kind world with odd people turns a tool into a memory.
-5. Give the player his own work back as a film.
+5. Give players their own work back as a film.

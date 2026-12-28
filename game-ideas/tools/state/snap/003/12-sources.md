@@ -271,3 +271,8 @@ IGN, Eurogamer, Fandom wikis, GOG, StrategyWiki and YouTube are known to refuse 
 | Causes of the weaker months January, August and September 2026 | reviews and posts of those months |
 | Exact budget of the game | interviews |
 | Rivals on Android | Google Play refuses |
+| Controller buttons for aim mode, change of nozzle and lance, tablet | FAQ, wiki, GamesRadar, Kotaku, GameRant, TheGamer, SteamInputDB |
+| Layout of the Mermalair in a picture; dirt kinds of the Mermalair, the Clocktower, the Holomax Theater, the Time Train and all Warhammer jobs; climbing aids and soap of the last three Back to the Future jobs and of the SpongeBob and Warhammer jobs | wiki job pages (these fields are empty), store pictures, trophy guide |
+| The real client messages of the Imperial Knight Paladin | the wiki page shows those of the Back Garden by mistake |
+
+**First repair, 2026-12-27.** No new web page was opened (the network of that computer refuses game sites); all additions come from the pages, reviews and pictures saved on 2026-12-25. Three web searches gave titles only. These pages were found by name and could close the gaps above: https://www.trueachievements.com/game/PowerWash-Simulator/walkthrough/5 (SpongeBob pack), https://kotaku.com/powerwash-simulator-spongebob-patricks-id-card-location-1851773703 (Mermalair), https://xboxera.com/2024/02/27/review-powerwash-simulator-warhammer-40000-special-pack , https://www.starburstmagazine.com/reviews/powerwash-warhammer/ and https://www.keengamer.com/articles/reviews/pc-reviews/powerwash-simulators-warhammer-40000-dlc-review-narrowly-passed-its-skill-check-pc (Warhammer pack), https://www.gamenguides.com/powerwash-simulator-controls-and-shortcuts-guide (key list; gone when tried on 2026-12-25).

@@ -45,7 +45,7 @@ About 30 of 999 positive reviews name the bell of their own accord (own count). 
 - The sound changes with the angle of the jet and with the material it hits. A Japanese player praises this: even the sound of the hit changes with nozzle and material (P788, translated).
 - In the options you can change not only its loudness but also its **tone** and its **echo**. "I also really love how you can change the sound tone of the water" (P404). Rare and clever: the sound you hear for 40 hours can be made darker or lighter.
 - Praise: "O barulhinho do jato d'água ... é tão satisfatório" = the little noise of the jet is so satisfying (P93). An Italian player gives the sound 10 of 10 and says the water puts you in a trance (P96, translated).
-- Against: "The powerwashing noise gets kinda obnoxious after you have been playing for a while" (N64). For one player it causes headaches, so he plays without sound (P464).
+- Against: "The powerwashing noise gets kinda obnoxious after you have been playing for a while" (N64). For one player it causes headaches, so they play without sound (P464).
 
 **Meaning:** any sound that runs for hours must change a little all the time and must be adjustable. A continuous spray setting makes this even more important, because then the water never stops.
 
@@ -60,7 +60,7 @@ About 30 of 999 positive reviews name the bell of their own accord (own count). 
 
 **Good for many.** About 122 of 999 positive reviews say they play beside a podcast, audiobook, music or series (own count). "This is what I call a podcast game" (P718, 112 found it helpful). "I finished a whole audio book while playing through the campaign" (P677, 105). The game leaves the ears free, and this makes it part of the daily life of its players. No other choice in the sound brings so much love.
 
-**Bad for some.** About ten reviews of the 1,986 miss music (for example N156, N258, N312, N450, P393, P711). The press sees it more sharply: for GameSpew the lack of music is "the only thing that detracts a little"; COGconnected calls the game "hurt" by it.
+**Bad for some.** About 20 reviews of the 1,986 miss music, 9 negative and 11 positive ones (N156, N258, N312, N365, N450, N597, N698, N772, N831; P48, P125, P223, P239, P393, P470, P506, P557, P626, P711, P914; own count by word search, hits read). The press sees it more sharply: for GameSpew the lack of music is "the only thing that detracts a little"; COGconnected calls the game "hurt" by it.
 
 **Why both are right:** people with their own sound do not need any. People who sit down without headphones and without a podcast get a very empty room. The game never tells them that it was made to be played with their own music.
 
@@ -79,7 +79,7 @@ Eleven settings: far more than usual, and made for people who love quiet sounds.
 
 - March 2022: the sound could not be turned off (patch notes 0.8).
 - June 2023: after each start the settings fell back to the defaults although the menu showed something else (known issues of the SpongeBob update; mended later).
-- 2024 and 2025: a guest in co-op heard all sounds of the job one after the other when he joined (Shrek pack; mended).
+- 2024 and 2025: a guest in co-op heard all sounds of the job one after the other when joining (Shrek pack; mended).
 - TechRaptor (Xbox One, 2022): "Sound design tends to be buggy".
 - There is no word of a sound that helps blind or weak-sighted players, and none that leads to the last dirt.
 

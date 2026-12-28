@@ -2,7 +2,7 @@
 
 Counted by the official FAQ (2025-09-23): 38 career jobs + 17 bonus jobs + 4 seasonal jobs + 41 jobs in 8 packs = **100 jobs**, about 15,000 parts that ring a bell, 100 achievements. Two packs (10 jobs) can no longer be got since 2026-05-19.
 
-Complete here: all 100 jobs by name, all washers, nozzles, lances, soaps, dirt levels, all 100 achievements, the gnome places of the career and of ten bonus jobs, all clothes and washer skins with prices, all challenge limits (section 1), for 82 jobs the number of parts and the dirt; climbing aids for the career, bonus, two seasonal and 30 pack jobs, and washer and soap bottles for those same bonus, seasonal and pack jobs (section 14). Missing: part lists of the Aquarium, the Submarine, the five later bonus jobs, Halloween House, Ice Rink and nine pack jobs; pay and gnome places of the later bonus jobs. Places searched for these: Steam pages, patch notes, the independent wiki (wiki.gg), bloxodes wiki, GameRant, TheGamer, a player's sheet.
+Complete here: all 100 jobs by name, each of the 41 pack jobs with place, layout, reason and what is new (section 10), all washers with those of the packs, nozzles, lances, soaps, dirt levels, all 100 achievements by name with what they need (section 11), the gnome places of the career, of ten bonus jobs and of the Tomb Raider pack, all clothes and washer skins with prices, all challenge limits (section 1), for 82 jobs the number of parts and the dirt; climbing aids for the career, bonus, two seasonal and 27 pack jobs, and washer and soap bottles for those same bonus, seasonal and pack jobs (section 14). Missing: part lists of the Aquarium, the Submarine, the five later bonus jobs, Halloween House, Ice Rink and nine pack jobs; pay and gnome places of the later bonus jobs. Places searched for these: Steam pages, patch notes, the independent wiki (wiki.gg), bloxodes wiki, GameRant, TheGamer, a player's sheet.
 
 ## 1. Modes
 
@@ -39,6 +39,17 @@ Complete here: all 100 jobs by name, all washers, nozzles, lances, soaps, dirt l
 | Prime Vista PRO | professional | 5,000 | 90 stars | everything, alone good against oil | white, chrome and blue, smooth "like phones" (Dev Log 35) |
 
 Prices in the game's dollars (bloxodes, player sheet, both read 2026-12-25).
+
+**Washers that belong to a pack.** They can't be bought; the job puts them into your hand.
+
+| Washer | Pack | Works like | Look (picture) |
+|---|---|---|---|
+| Deep Cleaner 4000 | SpongeBob SquarePants, "the only Power Washer that can be used" (wiki, six job pages) | the PRO, but without the triple tip (TV Tropes; P723) | pale blue riveted tube with a blue hand wheel, a pressure dial and an orange ring, drawn with dark outlines (`086-cartoon-street-under-water.jpg`) |
+| MKII Aqua-Santica Arquebus | Warhammer 40,000 (Steam store text of the pack) | the PRO, but without the triple tip (TV Tropes; P723) | copper-coloured rifle with ribs and a thick hose (`090-giant-walker-dirty.jpg`) |
+| Muxcalibur | Shrek (wiki) | the PRO with all lances and the triple tip | sword grip: golden cross-guard, blue wound handle (`096-gingerbread-cottage-triple-nozzle.jpg`) |
+| Jetwash 5000 | Wallace & Gromit (wiki) | the PRO with all lances and the triple tip | round riveted brass boiler with a dial and a ring sight (`097-moon-rocket-triple-nozzle.jpg`) |
+
+Tomb Raider, Midgar, Back to the Future and Alice hand you the normal Prime Vista PRO; the Alice pack brings only a colourful skin for it (Steam news, 2024-07-02).
 
 ## 3. Attachments, bought again for each washer
 
@@ -175,19 +186,106 @@ Votes: Gnome Fountain 2,920 against School Bus 846; Aquarium 3,125 against Cryst
 | Pack | Date, price | Jobs | Special |
 |---|---|---|---|
 | Tomb Raider | 2023-01-31, free, withdrawn 2026-05-19 | Croft Manor; Obstacle Course and Quad Bike; Jeep and Motorboat; Maze; Treasure Room | 10 to 15 hours by the test team; globe that opens on a gnome |
-| Midgar (Final Fantasy VII) | 2023-03-02, free, withdrawn 2026-05-19 | Hardy-Daytona and Shinra Hauler; Scorpion Sentinel; Seventh Heaven; Mako Energy Exhibit; Airbuster | own dirt "bio-residue"; messages by the heroes; no gnomes, no achievements; Seventh Heaven is a bar, not for ours (see `05`, section 11) |
+| Midgar (Final Fantasy VII) | 2023-03-02, free, withdrawn 2026-05-19 | Hardy-Daytona and Shinra Hauler; Scorpion Sentinel; Seventh Heaven; Mako Energy Exhibit; Airbuster | own dirt "bio-residue"; messages mostly from the enemies' side, one job for the heroes; no gnomes, no achievements; Seventh Heaven is a bar, not for ours (see `05`, section 11) |
 | SpongeBob SquarePants | 2023-06-29, 7.99 dollars | Conch Street; Bikini Bottom Bus; Krusty Krab; Patty Wagon; Invisible Boatmobile; Mermalair | hand-painted textures; an invisible car you see only by its dirt |
 | Back to the Future | 2023-11-16, 7.99 | Doc Brown's Van; Time Machine; Hill Valley Clocktower; Holomax Theater; Doc's Time Train | night job; finished vehicles drive off or fly |
 | Warhammer 40,000 | 2024-02-27, 7.99 | Land Raider; Redemptor Dreadnought; Imperial Knight Paladin; Rogal Dorn Battle Tank; Thunderhawk | dark forge hall, only machines |
 | Alice's Adventures | 2024-07-02, 7.99 | Wonderland's Entrance Hall; White Rabbit's House; Caterpillar's Mushroom; Mad Tea Party; Queen of Hearts' Court | everything too big, "wonk" on purpose |
-| Shrek | 2024-10-10, 7.99 | Duloc; Hansel's Honeymoon Hideaway; Shrek's Swamp; Fairy Godmother's Potion Factory; Dragon's Lair | glitter as dirt; potion factory not for ours |
+| Shrek | 2024-10-10, 7.99 | Duloc; Hansel's Honeymoon Hideaway; Shrek's Swamp; Fairy Godmother's Potion Factory; Dragon's Lair | glitter as dirt; potion factory and the tavern front in Duloc not for ours |
 | Wallace & Gromit | 2025-03-04, 7.99 | Dining Room and Kitchen; the House; Knit-O-Matic; Vehicles; Moon Rocket | you are the robot WASH LAD; finger marks as in clay |
 
-Set tools (wiki, section 14): Tomb Raider, Final Fantasy VII, Back to the Future and Alice hand you the Prime Vista PRO with all extensions and the triple tip; Shrek its own Muxcalibur; Wallace & Gromit the Jetwash 5000. SpongeBob and Warhammer give a washer much like the best one but without the triple tip (TV Tropes). Three bonus jobs give weaker washers: Mars Rover the Prime Vista 1500, Gnome Fountain the Urban X U2, Mini Golf the Prime Vista 3000 (TV Tropes: the first three bonus jobs force low-level washers). One player, sorry that some packs take the best washer away, was glad to have it in Alice (P505).
+Set tools (wiki, section 14): Tomb Raider, Final Fantasy VII, Back to the Future and Alice hand you the Prime Vista PRO with all extensions and the triple tip; Shrek its own Muxcalibur; Wallace & Gromit the Jetwash 5000. SpongeBob gives the Deep Cleaner 4000 and Warhammer the MKII Aqua-Santica Arquebus, both much like the best one but without the triple tip (TV Tropes; section 2). Three bonus jobs give weaker washers: Mars Rover the Prime Vista 1500, Gnome Fountain the Urban X U2, Mini Golf the Prime Vista 3000 (TV Tropes: the first three bonus jobs force low-level washers). One player, sorry that some packs take the best washer away, was glad to have it in Alice (P505).
 
-Gnomes in the packs (wiki): each of the five Tomb Raider jobs hides one, for example inside the globe of the Treasure Room; Final Fantasy VII and Back to the Future have none.
+Gnomes in the packs (wiki): each of the five Tomb Raider jobs hides one (places in the table below); Final Fantasy VII and Back to the Future have none; for the other packs the wiki names none.
 
 Ranking by one player who has all: SpongeBob and Alice first, then Wallace & Gromit, Back to the Future, far behind Warhammer and Shrek (P848). TheGamer put SpongeBob first and Back to the Future last (before the later four came out).
+
+### The 41 pack jobs, one by one
+
+The goal is the same everywhere: every named part clean, five stars. So the table says what differs: the place, how it is laid out, the story's reason for the dirt, and what is new in this job. Sources: the wiki page of each job (client letter, part list, messages, all told here in my own words), the store texts, TV Tropes (marked T), the trophy guide of nerdburglars (marked N) and pictures (file name, or "store picture" for one that was looked at but not kept). Pay, parts, dirt kinds and aids of each job stand in section 14. The first job of a pack is open at once; each other one opens with 5 stars in the job before it, unless the table says otherwise (wiki).
+
+**Tomb Raider: around Croft Manor, England.** One estate, washed from the front gate to the most private room.
+
+| Job | Place and layout | Why it is dirty, who wants what | New in this job |
+|---|---|---|---|
+| 1 Croft Manor | Front of a large manor with battlements, two towers and 14 windows; before it a big fountain with statue and four lanterns | Butler Winston is too old to finish the scrubbing; the house must shine for Lara's charity evening. The roof is new and needs no washing | A country house you may walk up to, unlike the Mayor's Mansion (T). Cherub gnome on the corner of the tall hedge and the outer wall |
+| 2 Obstacle Course and Quad Bike | Behind the house: twelve numbered stations of wooden boxes, nets, beams, platforms, a tunnel with a pool and a zip line; beyond them her quad bike (`101-obstacle-course-and-red-war-machine.jpg`) | Years of rain on the course, years of Lara on the bike; she wants to train again | Every part carries the number of its station, so the list is also a map. Opens with 5 stars in job 1. Gnome on the manor's balcony near stations nine and ten |
+| 3 Jeep and Motorboat | The courtyard with two vehicles: an open desert jeep with cargo bed, a small boat with cockpit, deck and jet drive | Sand, shells and rust from her travels; she calls them friends and tells how she got the jeep | Two vehicles in one job; both jeep doors open and shut. Opens with only 3 stars in job 2. Gnome above the manor's entrance |
+| 4 The Maze | Hedge maze with seven corners named by flower colour, each with a bench, pots, an arch, a pergola or a small fountain, and a raised centre with two statues | Mud and lichen could spoil the evening clothes of the guests | You have to find the way: two hatches and a short tunnel lead to the closed centre. No ladder, no stool. Golden gnome on the pedestal in the centre |
+| 5 The Treasure Room | One closed hall: arched ceiling, bookcases, fireplace, glass cases with finds, armour on a dummy, and a whole Tyrannosaurus in the middle | Thick dust, because she lets nobody in, not even the butler | An indoor room full of exhibits; at each star Lara tells the story of one piece. A globe opens, with the golden gnome inside; a button on the wall only makes a sound (T: a false trail). Opens with 5 stars in jobs 2 and 4 |
+
+**Midgar (Final Fantasy VII Remake).** You work for the power company Shinra, and once for its enemies.
+
+| Job | Place and layout | Why it is dirty, who wants what | New in this job |
+|---|---|---|---|
+| 1 Hardy-Daytona and Shinra Hauler | A hall in the Shinra Building with a heavy motorbike (eleven ramming spikes) and a three-wheeled pick-up truck | Both come out of storage under old dust, cobwebs and flaking paint; city planner Reeve needs them for a motor show | A calm start: two vehicles side by side, no climbing at all |
+| 2 Scorpion Sentinel | A warehouse with one tall war machine: six legs, claws, cannons, a long tail of rings (`101-obstacle-course-and-red-war-machine.jpg`) | Slime and scars from a test against laboratory beasts; security chief Heidegger wants proof that they did not scratch it | The machine is switched on: eye, scanner and tail claws move while you wash, and a key raises and lowers its arms |
+| 3 Seventh Heaven | A bar with guest room, counter, open kitchen corner, back room and lift; pinball tables, jukebox, neon signs (`085-seventh-heaven-bar-dark.jpg`) | Thugs ordered the whole menu and threw it about; owner Tifa wants the place fit for a child again | A complete interior with 122 kinds of parts; the weapons of two heroes lie about in it and want washing too. Opens after a single star in job 2. **Not for ours:** a bar (see `05`, section 11) |
+| 4 Mako Energy Exhibit | A museum floor: a round model of the city, cut into eight sectors with plate, wall, reactor and lamps, the company tower in the middle | An escaped test creature left slime on it; Reeve asks for silence | You wash a whole city as a model. At four stars a distant explosion is heard: the story of the guest game begins (T). Opens with 5 stars in jobs 2 and 3 |
+| 5 Airbuster | The warehouse again, with a flying battle robot: huge hands, cannons on the back, a floating base ringed with plates | Concrete dust, soot and mako from hard tests | Flaps on the cannon and doors on the chest open by key and hide more parts; head and waist keep turning. What you clean will be sent against the heroes |
+
+**SpongeBob SquarePants: Bikini Bottom, under water.** One detective story: who dirties the whole town?
+
+| Job | Place and layout | Why it is dirty, who wants what | New in this job |
+|---|---|---|---|
+| 1 Conch Street | Three houses in a row on the sea floor: pineapple, stone head and rock, with a sales stand in front (`086-cartoon-street-under-water.jpg`) | A surprise party, and in the morning all is filthy; the neighbour threatens trouble. Washed from outside only (P802 would rather have gone in) | Outlines and hand-painted colours of the series; sea dirt such as snail trail, sea fungus and shells |
+| 2 Bikini Bottom Bus | A bus station in the deep with one bus: ten portholes, a propeller, a tail, six wheels | It fell down a cliff into deep-sea sludge, because the driver let go of the wheel to cover his ears while Squidward tried out jokes | Two kinds of deep-sea dirt; the client tells one bad joke after the other as you go on |
+| 3 Krusty Krab | Two rival restaurants opposite each other: the wooden Krusty Krab with flags and shell sign, and the Chum Bucket, a giant steel bucket with a glove (store pictures) | Pink fish mash, mayonnaise and scribbling; each owner blames the other | Two buildings of two enemies in one job, and the enemy writes to you too |
+| 4 Patty Wagon | A car built like a burger, with buns, lettuce, cheese and a deep fryer for an engine, in front of the now clean restaurant under an evening sky (`102-burger-car-and-clean-restaurant.jpg`) | The unknown muck-spreader struck again; Sandy looks for clues while you wash them away | A vehicle made of food; the job before stands clean behind it |
+| 5 The Invisible Boatmobile | An open boat on wheels in a field of jellyfish | The Dirty Bubble swallowed the boat's two heroes, and they had to fight their way out | You see the boat only by its dirt: it vanishes as you wash. N advises to follow the outline of the dirt light. The smallest pay of the pack (40), 33 parts |
+| 6 The Mermalair | The heroes' cave: costumes, a wall of gadgets, machines on raised platforms, a tank of brine as a prison (messages; N) | The heroes accuse the caught Dirty Bubble; SpongeBob suspects years without cleaning | The only job of the pack in a closed space; the culprit himself sits there to be seen (T) |
+
+**Back to the Future: film sets.** You are hired by a producer; the intern Alex tells you the films without having read the script.
+
+| Job | Place and layout | Why it is dirty, who wants what | New in this job |
+|---|---|---|---|
+| 1 Doc Brown's Van | Car park of a shopping mall, with one box lorry: cab, high box body, loading door with ramps, many roof lamps | It was lent to another production and came back filthy | A film crew as client: the thing is only a prop, and yet it gets the full wash |
+| 2 The Time Machine | The same car park at night, wet and misty, with the silver car (`087-time-machine-at-night.jpg`) | Ice from the journey through time, as the props team imagines it | Ice as dirt; 124 tiny parts with invented technical names on one car; the doors stay locked. When it is done, the car shoots off, vanishes and comes back (N) |
+| 3 Hill Valley Clocktower | Town square with a brick courthouse: broad steps, tall columns, a gable with the clock between two big cats (store picture) | The film's lightning scene has blackened it | The front doors stand open and stairs inside lead up to the ledge and the bell, which rings when you hit it (N). The intern retells the scene that was shot on this very ledge |
+| 4 The Holomax Theater | The same square made up as the year 2015: cinema with arcade, corner tower and curved sign, half-built fences around it (store picture) | The set must be ready for the next day of shooting (from the messages; the wiki lacks the letter) | Stand on the marked X, look up, and a drawn shark jumps at you as a hologram (T) |
+| 5 Doc's Time Train | A railway line in the open country with a steam engine and its wagon, brown with dust (`088-time-train-dirty.jpg`) | It has to shine for the last scene of the three films (from the messages) | The biggest vehicle of the pack; at 100 percent it lifts off the rails with fire and blue light (`089-time-train-clean-and-flying.jpg`) |
+
+**Warhammer 40,000: one forge hall on Mars.** You are a machine priest. The hall is dark, with pipes, candles and tall arches; only the machine changes. The wiki names no dirt kinds here and has a part list only for job 1.
+
+| Job | Place and layout | Why it is dirty, who wants what | New in this job |
+|---|---|---|---|
+| 1 Land Raider | A long blue battle tank: two tracks, twin cannons at the sides, hatches, a plaque (store picture) | Dirt of a lost first battle; it is to be examined as evidence | Commands in a machine's language, with the secret words blacked out |
+| 2 Redemptor Dreadnought | A pale walking war machine with a cannon arm and a fist arm (store picture) | It returns to the front | Somebody lives in it: the old warrior inside was put to sleep for the wash (T: the coffin has a window) |
+| 3 Imperial Knight Paladin | A walking machine as high as the hall, with chain blade, cannon and a shield with seals; scaffolds on both sides (`090-giant-walker-dirty.jpg`, `091-giant-walker-clean.jpg`) | It shall lead the attack that draws the enemy away. (The wiki shows the messages of another job here by mistake, so they are not used) | Height: you stand at its feet and work upwards |
+| 4 Rogal Dorn Battle Tank | A heavy tank with a long gun and tools strapped to the hull, half under sand-coloured dirt (store picture) | Its commander wants it flawless | The client insults you and threatens you with the front; a simple soldier breaks into the line to defend his regiment |
+| 5 Thunderhawk | An armoured aircraft that fills the hall, red under grey dirt, with wings, engines and guns (store picture) | It brings a prize home from the battle | The best paid job of the pack (475). While you wash, recordings of the battle come in, and three of the machines you washed before fight in it (walker, knight, tank) |
+
+**Alice's Adventures: Wonderland.** Everything is too large and crooked; the whole land complains about one girl.
+
+| Job | Place and layout | Why it is dirty, who wants what | New in this job |
+|---|---|---|---|
+| 1 Entrance Hall | At the foot of the rabbit hole: a hall with twelve melting doors, then a room with doors of all sizes, stairs, tea machine and a window roof (store picture) | Algae, salt and mould; the White Rabbit expects guests at eleven | Walls and doors that melt and bend; you can put a ladder under the hole and try to get out (N) |
+| 2 White Rabbit's House | One house round a tree trunk: lounge with 24 clocks and a carpet like a dial, carrot kitchen, stairs to a bedroom, coloured glass in the roof (`103-rabbit-house-with-clock-wall.jpg`) | The neighbours threw cakes to lure the giant girl out; Bill the Lizard tells it in broad dialect | Cake as dirt, pink on wood; a whole furnished home with 106 kinds of parts |
+| 3 Caterpillar's Mushroom | A mushroom as big as a house in the wood, with two bridges, ten shelves of fungus, a washing line with socks (`092-message-pop-up-in-the-mushroom-wood.jpg`) | Millipedes marched over it; spores and moss. The caterpillar waits in its cocoon until home and thoughts are clear | Work upwards round one stalk, with two ladders and two scaffolds; the client hangs as a part in his own level |
+| 4 Mad Tea Party | Three laid tables in a garden, and you are no bigger than a cup: stacks of cups, a cake tree, hats, sewing things, a gramophone (`093-giant-tea-party.jpg`) | Jam, tea and cake; the Hatter only ever moves on by one seat | The size is turned round: crockery is architecture, with four ladders and two stools. Two dice and five playing cards lie about as props (see `05`, section 11) |
+| 5 Queen of Hearts' Court | Palace garden with rose beds, a statue of the queen, a croquet lawn, large chess figures, bridge, courtroom and throne (store picture) | A trial broke up when the girl grew far too tall; paint in red, white and black everywhere | Washing gives a secret away: the red roses were only painted. A ball can be rolled through the course with the jet (N) |
+
+**Shrek: far, far away.** You are a knight with a sword that sprays.
+
+| Job | Place and layout | Why it is dirty, who wants what | New in this job |
+|---|---|---|---|
+| 1 Duloc | A whole small town inside high walls: turnstiles, information stand, square with trees, half-timbered shops (bakery, dairy, forge, barber, souvenir shop) and a tavern (store pictures; the last two from the wiki's part list) | Knights who lost the contest threw eggs and scribbled; Lord Farquaad wants it spotless for his wedding | The longest part list of all packs: 438 parts, 60 of them puppets. A lever starts the puppet show. Soap without limit. **Not for ours:** the tavern, though only its outside is washed (walls, door, windows, awning, sign; 35 parts); a tea room in its place (see `05`, section 11) |
+| 2 Hansel's Honeymoon Hideaway | A gingerbread house in the wood with sugar icing, candy canes and a deck; beside it the onion carriage (`096-gingerbread-cottage-triple-nozzle.jpg`) | A honeymoon of two ogres: icing, snot, fairy dust; she is ashamed, he is not | You can sit in the carriage. Opens with only 2 stars in Duloc |
+| 3 Shrek's Swamp | A tree-stump house with bed, table and fireplace, porch, outhouse, log bridge and warning signs (`094-swamp-with-glitter-dirt.jpg`, `095-swamp-clean.jpg`) | Donkey's party left glitter and petals; it must be gone before the owner is back | Pretty dirt on an ugly place; the client gets afraid that it becomes **too** clean |
+| 4 Fairy Godmother's Potion Factory | A hall of machines: conveyor belts, a big centrifuge, a gripping arm, generators with wheels, bottles | Burglars spilled potions; the owner plans her revenge aloud while you work | You can climb into a big running wheel and run in it (N). Best paid pack job of all (650). **Not for ours:** magic potions (see `05`, section 11) |
+| 5 Dragon's Lair | A ruined keep: a gallery on pillars with six tapestries, and a vault with heaps of treasure, swords and 81 small gems (store picture) | Soot and fire damage; Donkey wants to let the place to holiday guests | Little glittering things against big black walls; Donkey counts his riches while you wash them free. Opens with only 2 stars in the factory |
+
+**Wallace & Gromit: 62 West Wallaby Street.** You are the washing robot, and the inventor types his orders to you, politely.
+
+| Job | Place and layout | Why it is dirty, who wants what | New in this job |
+|---|---|---|---|
+| 1 Dining Room & Kitchen | Two rooms of a small brick house, joined by a hatch: laid table, breakfast machines, cupboards, a toy railway (store picture) | The breakfast machine had a fault: egg, porridge, jam and milk on the wallpaper | Six kinds of food as dirt; a toy train that you can start; 136 kinds of parts, down to three little rockets on the wall |
+| 2 The House | Brick front with bay windows, garage, small garden with pond, two gnomes, furnished kennel, and three inventions standing about (`104-inventor-garden-with-kennel.jpg`) | The shopping machine and the football machine went mad: mud and cheese | House, garden and machines in one job; a football can be rolled under the pond |
+| 3 The Knit-O-Matic | The brick cellar with a line of machines: bath for sheep, dryer, knitting machine, control seat; dye barrels, drawing board (store picture) | The machine is in a tangle; dye, paint and suds | Dye and paint in red, blue and yellow as dirt; the bath can be started by its control |
+| 4 The Vehicles | The street front with a bakery van, a small aeroplane with a foam cannon, a snowman machine and the walking trousers | Flour, jam, salt and ice; a fine day to wash them | Four quite different machines in one job; one is a pair of trousers |
+| 5 The Moon Rocket | On the Moon: a rocket with three fins and a ladder, a picnic blanket and a cooker on wheels; inside a living room with flower wallpaper (`097-moon-rocket-triple-nozzle.jpg`) | Cracker crumbs, cheese dust and soot; Wallace is out collecting cheese | Outside another world, inside a parlour; the last job goes from the hull to the armchairs |
+
+**What the packs teach.** (My reading.) The best rows have one sentence that could not stand in another row: the boat that vanishes, the roses that were painted, the city as a model, the swamp that gets too clean. The weakest are those where only the vehicle changes (Warhammer). Three positive reviews name that pack as their disappointment (P686, P688 and, with "tedious and a lil boring", P944); another calls it eye candy, but "tedious in parts" (P590); two negative ones agree: no map to wash, only vehicles (N48); "so miserably bad and unsatisfying" (N978). Others bought the game for it (P499, P533) or recommend it (P557). For the player who ranks all six paid packs, sheer size is worse still: Shrek stands last, below Warhammer, because its places are too large, "pure suffering" (P848, translated). Yet the same player puts Alice near the top and says that its maps are large as well: a brightly coloured fairy tale carries you through them. So a large place needs more to look at, or it must be cut up (see 09-7).
 
 ## 11. Achievements
 
@@ -238,16 +336,85 @@ Ranking by one player who has all: SpongeBob and Alice first, then Wallace & Gro
 
 PlayStation adds "Pressure's Off" (all others), owned by 1.4 percent there; the career end by 5.4 percent (nerdburglars.net, 2026-12-14).
 
-**The 60 of the packs.** Five or six of each ten are simply "finish this job". The rest:
+**The 60 of the packs.** In each pack five of the ten (six for SpongeBob) are simply "finish this job"; the other 29 ask for something special. Names and conditions: nerdburglars.net (trophy list, last checked there on 2026-12-14); the wiki's job pages name the same ones for five packs. PS = share of players on PlayStation 5 who have it, also from there; the Steam page does not show these shares without sign-in.
 
-| Pack | The special ones |
-|---|---|
-| SpongeBob | Patrick's rock last; Chum Bucket first; pickles first; Patrick's identity card first |
-| Back to the Future | watch the car return; ring the tower bell; start the shark hologram; grid wall first; flux capacitor first |
-| Warhammer | one plaque first; Dreadnought only with yellow; shield and seals first; shovel first; retro thrusters first |
-| Alice | try to climb out of the rabbit hole; wall clocks first; cocoon last; stand on the strawberry for 10 seconds; roll the pink ball to the heart |
-| Shrek | outhouse door first; pull the information lever; wait in the onion carriage for 30 seconds; run in the wheel for 20 seconds; tapestries last |
-| Wallace & Gromit | start the toy train; roll the football under the pond; start the automatic bath; Techno Trousers first; cabin paintings first |
+| SpongeBob SquarePants: name | What it needs | PS |
+|---|---|---|
+| Naughty Nautical Neighbors | finish Conch Street | 2.3% |
+| Bus is here! | finish the Bikini Bottom Bus | 2.2% |
+| Employee of the Month | finish the Krusty Krab | 2.0% |
+| Feast Your Eyes... | finish the Patty Wagon | 1.9% |
+| It's Supposed to be Invisible! | finish the Invisible Boatmobile | 1.9% |
+| Mermaidman and Barnacleboy Unite! | finish the Mermalair | 1.6% |
+| It's not a Boulder, It's a Rock! | Conch Street: Patrick's rock, its hinge and its underside last | 0.8% |
+| Bucket Sweet Bucket | Krusty Krab: the Chum Bucket first | 0.9% |
+| I've Come for Your Pickle | Patty Wagon: the pickles first | 0.9% |
+| It's Not My Wallet | Mermalair: Patrick's identity card first | 0.9% |
+
+| Back to the Future: name | What it needs | PS |
+|---|---|---|
+| Great Scott! | finish Doc Brown's Van | 1.7% |
+| OUTAGRIME | finish the Time Machine | 1.6% |
+| Save the Clocktower! | finish the Clocktower | 1.4% |
+| 2015? You Mean We're in the Future? | finish the Holomax Theater | 1.3% |
+| Your Future is Whatever You Make it | finish Doc's Time Train | 1.3% |
+| 88 Miles Per Hour! | stay after the Time Machine is done and watch it come back | 0.9% |
+| May it Stand for All Time! | Clocktower: ring the bell | 1.2% |
+| Shark Still Looks Fake | Holomax Theater: start the shark hologram | 1.1% |
+| Back to the Theater | Holomax Theater: the grid wall first | 0.7% |
+| This is What Makes Time Travel Possible | Time Train: flux capacitor and its particle colliders first | 0.7% |
+
+| Warhammer 40,000: name | What it needs | PS |
+|---|---|---|
+| Courage and Honor! | finish the Land Raider | 1.2% |
+| Eternal Service | finish the Redemptor Dreadnought | 1.1% |
+| Cadia Stands! | finish the Rogal Dorn Battle Tank | 1.1% |
+| Sacristan's Duty | finish the Imperial Knight Paladin | 1.0% |
+| Sanguinius Would Be Proud | finish the Thunderhawk | 0.8% |
+| We March for Macragge! | Land Raider: the plaque "Ultramarines II" first | 0.6% |
+| Degrees of Redemption | Dreadnought: only the yellow nozzle | 0.8% |
+| The Emperor Protects | Imperial Knight: tilt shield and its purity seals first | 0.6% |
+| Astra Militarum's Secret Weapon | Rogal Dorn: the stowed shovel first | 0.6% |
+| Descend into Shadow, Rise into Light | Thunderhawk: the retro thrusters first | 0.6% |
+
+| Alice's Adventures: name | What it needs | PS |
+|---|---|---|
+| Down the Rabbit-Hole | finish the Entrance Hall | 1.2% |
+| The Rabbit Sends in a Little Bill | finish the White Rabbit's House | 1.1% |
+| Advice from a Caterpillar | finish the Caterpillar's Mushroom | 1.1% |
+| A Mad Tea-Party | finish the Mad Tea Party | 1.0% |
+| Who Stole the Tarts? | finish the Queen of Hearts' Court | 1.0% |
+| I Really Must be Getting Home | Entrance Hall: try to climb out of the rabbit hole with a ladder | 0.8% |
+| Oh My Ears and Whiskers, How Late it's Getting! | White Rabbit's House: all clocks on the clock wall first | 0.6% |
+| I Cannot Make You Understand This Metamorphosis | Caterpillar's Mushroom: the cocoon last | 0.6% |
+| Like a Tea Tray in the Sky | Mad Tea Party: stand 10 seconds on the strawberry of the topmost cake | 0.7% |
+| Such a Curious Croquet-ground | Queen's Court: roll the pink croquet ball onto the finishing heart | 0.6% |
+
+| Shrek: name | What it needs | PS |
+|---|---|---|
+| A Sacrifice I am Willing to Make | finish Duloc | 1.3% |
+| Honeymoon!? With Whom? | finish Hansel's Honeymoon Hideaway | 1.3% |
+| Get Out Of My Swamp! | finish Shrek's Swamp | 1.3% |
+| Working Hard or Hardly Working? | finish the Potion Factory | 1.1% |
+| That'll do, Donkey | finish the Dragon's Lair | 1.1% |
+| Somebody Once Told Me... | Shrek's Swamp: outhouse door and its handle first | 0.6% |
+| Welcome to Duloc... | Duloc: pull the lever of the information stand | 1.4% |
+| Are We There Yet? | Hansel's Hideaway: wait 30 seconds in the onion carriage | 1.2% |
+| Look At Me Shrek, I'm Trotting | Potion Factory: run 20 seconds in the running wheel | 1.2% |
+| Like That's Ever Gonna Happen... | Dragon's Lair: the gallery tapestries last | 0.6% |
+
+| Wallace & Gromit: name | What it needs | PS |
+|---|---|---|
+| Home Sweet Home | finish the Dining Room & Kitchen | 1.0% |
+| Right house proud | finish the House | 1.0% |
+| All knitted up! | finish the Knit-O-Matic | 0.9% |
+| Now we're motoring! | finish the Vehicles | 0.9% |
+| We have touchdown! | finish the Moon Rocket | 0.9% |
+| All aboard! | Dining Room & Kitchen: start the toy train | 1.0% |
+| Pond possession! | House: roll the football under the pond | 0.5% |
+| Baaath time! | Knit-O-Matic: start the Auto-Wash | 0.9% |
+| Squeaky-clean strides! | Vehicles: the Techno Trousers first | 0.5% |
+| The Art of Cleaning | Moon Rocket: the paintings inside first | 0.5% |
 
 Players like the playful ones (gnome on the wheel, ball up the slide) and dislike tasks that set an order (clean this first, that last), because they forbid free washing (N667, N775); some also find odd tasks such as the stegosaurus ball beside the point (N765).
 
@@ -330,7 +497,7 @@ Parts are the single pieces that each ring a bell (in brackets: kinds of parts).
 
 A career job has on average 104 parts and pays about 5 dollars for each (my calculation: 20,084 dollars of part pay over 3,968 parts; the bonuses add 3,301).
 
-**Pack jobs.** Pay is what the job's wiki page states. In most lists the part values add up to exactly that pay, so packs seem to give no finishing bonus (my conclusion). In ten lists they do not quite add up (Airbuster, Krusty Krab, The Time Machine, White Rabbit's House, Mad Tea Party, Queen of Hearts' Court, Shrek's Swamp, Fairy Godmother's Potion Factory, Wallace & Gromit's House, The Knit-O-Matic; at most 5 percent off), so their part counts are approximate. The washer of each pack is named beside it where the wiki states it; every pack with a stated washer also gives all three extensions. "-" means that the wiki's part table is empty.
+**Pack jobs.** Pay is what the job's wiki page states. Packs give no finishing bonus: all 41 pages state "Completion $0.00". In most lists the part values add up to exactly the stated pay. In ten lists they do not quite add up (Airbuster, Krusty Krab, The Time Machine, White Rabbit's House, Mad Tea Party, Queen of Hearts' Court, Shrek's Swamp, Fairy Godmother's Potion Factory, Wallace & Gromit's House, The Knit-O-Matic; at most 5 percent off), so their part counts are approximate. The washer of each pack is named beside it (Warhammer's from the Steam store text, the others from the wiki); the six packs whose "Equipment" the wiki lists also give all three extensions. "-" means that the wiki's part table is empty.
 
 | Pack job | Client, pay | Parts (kinds) | Largest groups | Dirt kinds | Climbing aids | Soap given (litres) |
 |---|---|---|---|---|---|---|
@@ -346,7 +513,7 @@ A career job has on average 104 parts and pays about 5 dollars for each (my calc
 | Seventh Heaven | Tifa Lockhart, 350 | 276 (122) | 13 wall beams, 13 wall columns, 13 lower walls | bio residue, bubblegum, chalk, dirt streaks, dried stains, dust, grease, grime, hot sauce, mould, mud splats, rust | ladder 1 | multi-purpose 3, wood 3 |
 | Mako Energy Exhibit | Reeve Tuesti, 225 | 193 (66) | 28 shinra building piping, 24 base walls, 18 base wall small dividers | bio residue, mako residue, soot | none | metal 4 |
 | Airbuster | Heidegger, 150 | 138 (62) | 12 base side plates, 8 fingers, 8 finger beam muzzles | battle damage, concrete dust, mako residue, oil, soot | stool 1, ladder 1, scaffold 1 | metal 3, multi-purpose 1 |
-| **SpongeBob** | | | | | | |
+| **SpongeBob** (washer: Deep Cleaner 4000) | | | | | | |
 | Conch Street | SpongeBob SquarePants, 125 | - | - | algae, barnacle shells, grime, mud, rust, sand, sea fungus, snail trail | not stated | not stated |
 | Bikini Bottom Bus | Squidward Tentacles, 65 | 73 (19) | 10 porthole frames, 10 porthole windows, 6 tail tip panels | deep sea grime, deep sea sludge, grime stains, rust | not stated | not stated |
 | Krusty Krab | Mr. Krabs, 300 | 120 (42) | 16 krusty crab: nails, 13 krusty crab: roof planks, 13 krusty crab: sign letters | chum, graffiti, grime, grime stains, mayo, mud, rust, sand, sea fungus | not stated | not stated |
@@ -356,10 +523,10 @@ A career job has on average 104 parts and pays about 5 dollars for each (my calc
 | **Back to the Future** (washer: PRO) | | | | | | |
 | Doc Brown's Van | Film Producer, 45 | 74 (34) | 7 roof reflectors, 6 rear lights, 6 roof spotlights | flaky paint, grime, mud splats, slimey moss | none | metal 2 |
 | The Time Machine | Film Producer, 60 | 124 (68) | 7 flux cables, 6 steam release pipes, 4 headlights | ice, ice chunks, icy grime, mud | none | metal 1 |
-| Hill Valley Clocktower | Film Producer, 375 | - | - | not named | none | none |
-| The Holomax Theater | Film Producer, 250 | - | - | not named | none | none |
-| Doc's Time Train | Film Producer, 350 | - | - | not named | none | none |
-| **Warhammer** | | | | | | |
+| Hill Valley Clocktower | Film Producer, 375 | - | - | not named | not stated; a player's picture shows a ladder | not stated |
+| The Holomax Theater | Film Producer, 250 | - | - | not named | not stated; a player's picture shows stool and ladders | not stated |
+| Doc's Time Train | Film Producer, 350 | - | - | not named (sand-brown dust in picture `088`) | not stated; a step stool stands in picture `089` | not stated |
+| **Warhammer** (washer: MKII Aqua-Santica Arquebus) | | | | | | |
 | Land Raider | Magos Pertinax Pius, 200 | 77 (47) | 4 engine pipes, 4 exhaust stacks, 4 lascannons | not named | not stated | not stated |
 | Redemptor Dreadnought | Magos Pertinax Pius, 100 | - | - | not named | not stated | not stated |
 | Imperial Knight Paladin | Magos Pertinax Pius, 250 | - | - | not named | not stated | not stated |

@@ -48,7 +48,7 @@ Points 4 and 5, and 8 and 9, are level within the accuracy of the count.
 ### 4. Nothing to buy or do at the end
 - **What exactly:** rooms, cars and gear are bought and money piles up; washing it is a waiting timer; the rival family falls to one explosion and after that nothing happens.
 - **How often:** about 96 of 1,000.
-- **Why:** money was the goal and stops being one. By our sum in file 03, all the large things for sale cost about 580,000 dollars, which top-rank buyers pay in two to three game weeks.
+- **Why:** money was the goal and stops being one. By our sum in file 03, all the large things for sale cost about 590,000 dollars, which top-rank buyers pay in two to three game weeks.
 - **Quotes:** "there is ZERO end game or challenge" (N46, 150 helpful). "What is the point of making hundreds of thousands of dollars when there is nothing to buy?" (N86, 64 helpful). "There is no upper limit money sink." (N997). "the ending is just one explosion, nothing else" (N808).
 - **For a new game:** money always has a next use that shows in the world (rooms to fit out, streets to light, a festival to pay for, a collection), and the ending is played, not watched.
 
@@ -80,7 +80,7 @@ Points 4 and 5, and 8 and 9, are level within the accuracy of the count.
 - **How often:** about 50 of 1,000, the most experienced group (53.8 hours).
 - **Why:** it changed the rules of running saves, and losses happen out of sight.
 - **Quotes:** "It's bad game design to present a choice that locks you out significant parts of the game." (N303). "if you convert all your customers you can no longer get rid of the cartel and unlock the next area" (N372). "not a single cartel dude in sight" (N282, about his dealer reported robbed while standing in view).
-- **Effect:** the week of 2025-09-08 was the worst of the whole run, 92% positive (Steam review history). Later patches added a hint on how to break the truce, made influence drop faster (0.4.1f12) and limited Westville's bar to half (0.4.2).
+- **Effect:** the week of 2025-09-08 was the worst of the whole run, 92% positive (Steam review history). Later patches added a hint on how to break the truce, made influence drop faster (0.4.1f12), limited Westville's bar to half (0.4.2) and added a source that comes again: the family sprays walls now and then, and interrupting it lowers the bar (0.4.3, 2026-02-02). That did not end the complaints: we found four later ones about a bar that will not go down (N534, N546, N659, N775, March to August 2026).
 - **For a new game:** never put a wall into a game people play to unwind. A conflict is chosen or readable, its losses happen on screen, and no state is a dead end.
 
 ### 9. Nothing is at risk
@@ -113,9 +113,9 @@ Points 4 and 5, and 8 and 9, are level within the accuracy of the count.
 - **For a new game:** good work must open something only good work opens: new buyers, a sight in town, a story.
 
 ### 13. Things without a use
-- **What exactly:** the skateboard beats every car; weapons had no use before the rival family came; the large manor is empty.
+- **What exactly:** by players' word the skateboard beats every car; weapons had no use before the rival family came; the large manor is empty.
 - **How often:** about 10 (estimate).
-- **Why:** the skateboard is faster than any car and there is little left to buy, so the purchase brings nothing new (N105, N667).
+- **Why:** players find the skateboard faster than the cars, or as fast (N139; no source gives a board's speed), and there is little left to buy, so the purchase brings nothing new (N105, N667).
 - **Quotes:** "Cars are pointless, skateboard is fun, but makes cars obsolete." (N105). "cars are somewhat useless as the skateboard is way faster" (N667).
 - **For a new game:** every purchase opens a new action; cut what opens none.
 
@@ -210,7 +210,7 @@ The playtime column above shows the order: repetition drives people away first (
 
 | Source | Fault |
 |---|---|
-| PC Gamer, Andrea Shearon, August 2025 | after 50 hours she "fell off hard": "there is no friction" |
+| PC Gamer, August 2025 | the writer and friends "fell off hard" after almost 50 hours: "there is no friction" |
 | PC Gamer on the workers' clipboard | "The management clipboard is by far the most egregious tool" |
 | Indie Games Devel, 7/10 | "an occasionally overwhelming volume of information and sporadic dips in performance" |
 | Oyun Günlüğü (Turkish), 8/10 | the workers' behaviour needs work |

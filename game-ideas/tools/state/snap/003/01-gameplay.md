@@ -74,7 +74,7 @@ Which nozzle still works on which dirt, for each washer, is tabled in `02-conten
 |---|---|
 | Walking, jumping | Normal first-person movement. No fall damage, a high jump, steering in the air, steep faces can be walked. Sloping roofs were made "more sticky" on purpose (Dev Log 52) |
 | Stance | Stand, crouch, lie flat (one key); needed for car floors, benches, roof edges from above |
-| Step stool, ladder, long ladder | Pick up from any distance, no carrying. Ladders snap to prepared places on roofs; you leave them by turning sideways, jumping or pushing off (Dev Log 7 and 40) |
+| Step stool, ladder, long ladder | Picked up from any distance, then placed where you point; no need to walk there and fetch them (P191). Ladders snap to prepared places on roofs; you leave them by turning sideways, jumping or pushing off (Dev Log 7 and 40) |
 | Scaffold | Blocks that you place and climb, and "mega scaffolds" beside tall buildings (picture `030-shoe-house-with-scaffolding.jpg`) |
 | Which aids a job gives | Fixed per job: most small jobs one step stool; tall ones add one ladder and one scaffold; Tree House 1 stool, 1 ladder, 3 scaffolds; Temple 2 ladders; Washroom, Mansion, Fishing Boat and Ancient Monument none (wiki; table in `02-content.md`, section 14) |
 | Built-in paths | Boats, trucks, trees and rides are built so that you can walk on them; the mayor's boat was made wider than real for this (Dev Log 30) |
@@ -113,7 +113,7 @@ Gold limits run from 4.00 litres or 1:10 minutes (Dirt Bike) to 95 litres (Bunga
 ## 9. Playing together
 
 - **The host owns everything**: save, money, stars, tools. The helper may use only the host's washers, no soap in career, and earns a quarter of the part pay in their own save (since update 0.9). In six-player free play everybody sprays with own clothes.
-- **Joining** by friend list or room code; a friend can come in the middle of a job, but then the state of the dirt has to be sent first, which took players from seconds to 20 minutes on big jobs.
+- **Joining** by friend list or room code; a friend can come in the middle of a job, but then the state of the dirt has to be sent first, which can take minutes: "5 full mins" for 2.8 megabytes (N418), 12 percent after five minutes of a 45-megabyte load (N360). Once inside, the two pictures can lag behind each other, for one group by up to 20 minutes (N530).
 - **Limits**: online only; PC and Xbox can meet, PlayStation and Switch only their own kind; each player needs the paid pack; a job must be finished alone or by two before three or more may play it.
 - **Safety by design**: nobody can hinder anybody. "Players can only ever contribute to but never hinder progress" (Dan Chequer, 2025). That makes it a game for a parent with a child, or for somebody who has never played.
 - **What people do in it**: divide a place without words, talk about something else, draw in the dirt, push each other off roofs.
@@ -199,4 +199,5 @@ The Back Garden is already many times bigger (even the gold time in challenge mo
 
 - **Fortune Teller's Wagon**: client with cards, crystal ball and prophecies. Clean replacement: a travelling puppet stage or an old weather station whose owner "predicts" rain with funny instruments.
 - The **Seventh Heaven** pack level is a bar. Clean replacement: a juice stand or a tea room. (The Washroom client's nightclub had cocktail jokes at first; since version 0.7 the texts speak only of soft drinks, which is fine; wiki.)
+- **Dice and playing cards** lie about as giant props in two Alice jobs (two dice and five cards in the Mad Tea Party; cards, dominoes and card arches in the Queen of Hearts' Court). Nobody plays with them. Clean replacement: sewing things, seed packets, leaf-shaped arches.
 - **Potion factory, fairy glitter, haunted objects** in packs and the **witch's house** of the Halloween job: replace magic with odd machines, a film studio with props, a stormy lighthouse.

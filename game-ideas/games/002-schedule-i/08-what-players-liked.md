@@ -25,9 +25,9 @@ Overall mood: 98% of all reviews are positive; the lowest week was 92% in Septem
 | 13 | People and jokes of the town | about 15 | |
 | 14 | Machines that run by themselves | about 30, inside point 3 | |
 | 15 | Things you find by yourself | about 10 | |
-| 16 | A plain look with character | about 15 | |
+| 16 | A plain look with character | 24, or 37 with those who call it simple and do not mind | |
 
-Points 6, 7, 11 to 16 were not counted one by one while reading; their numbers are estimates.
+Points 6, 7, 11 to 15 were not counted one by one while reading; their numbers are estimates. Point 16 was counted afterwards over all reviews (04, chapter 15); by that number it would stand beside points 10 and 11.
 
 ### 1. You can't stop: always one more task
 - **What exactly:** At every moment three small things are nearly finished: a plant ripe in two minutes, a buyer waiting till six, 40 dollars missing for the next lamp. There is no good point to stop, and the day in the game is short (24 real minutes).
@@ -136,7 +136,7 @@ Points 6, 7, 11 to 16 were not counted one by one while reading; their numbers a
 
 ### 16. A plain look with character
 - **What exactly:** simple shapes, no realism, strong faces, warm light. It runs on modest computers for most.
-- **How often:** about 15; often in the sense of ugly at first, then loved.
+- **How often:** 24 of 991 like the style, and 13 more find it simple but do not mind (counted over all reviews, 04, chapter 15); some of them in the sense of ugly at first, then loved (P93).
 - **Why it works:** the style makes a dark theme light and is recognised at once in a small video.
 - **Quotes:** "Art style is trippy" (P28, 492 helpful). "so simple graphically but so addictive" (P262, translated).
 - **For a new game:** put the budget into faces, light and movement, not into detail. See `04-art-and-look.md`.

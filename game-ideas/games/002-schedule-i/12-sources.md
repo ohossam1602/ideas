@@ -27,13 +27,13 @@
 | Address | What came from it |
 |---|---|
 | https://schedule-1-calculator.com/ | mixing rules, community recipes and their prices |
-| https://schedule-1-calculator.com/customers | residents, standards, spending |
+| https://schedule-1-calculator.com/customers | residents, standards, spending; one mix (02, 8b) |
 | https://schedule-1-calculator.com/schedule-1-maps/hyland-point | town layout, places, pictures of districts from above |
 | https://www.wand.com/maps/schedule-i/hyland-point/checklist (and /mission/main-mission) | places, mission names |
 | https://xgamingserver.com/tools/schedule-1/effects and /mixer, /map, /customers | effect multipliers (its "triggered by" column is wrong and was not used), map points |
-| https://www.gamersheroes.com/game-guides/schedule-1-mixer-guide/ (read 2026-12-25) | the swap rules of every ingredient, from a Steam player's table (02, 8a) |
+| https://www.gamersheroes.com/game-guides/schedule-1-mixer-guide/ (read 2026-12-25) | the swap rules of every ingredient, from a Steam player's table (02, 8a); two further mixes (02, 8b) |
 | https://schedule1.tools/how-it-works (read 2026-12-25) | order of one mixing step, price formula, base prices of all lines |
-| https://schedule-1-calculator.com/blog/mastering-the-mixing-in-schedule-1 (read 2026-12-25) | the swap Smelly to Anti-Gravity |
+| https://schedule-1-calculator.com/blog/mastering-the-mixing-in-schedule-1 (read 2026-12-25) | the swap Smelly to Anti-Gravity; amount and time of one run of the first mixing station; three mixes (02, 8b) |
 | https://www.schedule1wiki.org/dealers (read 2026-12-25) | dealer homes and fees; no looks |
 | https://gameranx.com/features/id/539192/article/schedule-1-how-to-access-warehouse-products-out-of-hours/ (read 2026-12-25) | the knock-out trick (the picture of Oscar is from Gameranx's dealer guide, /534387/) |
 | https://www.bisecthosting.com/blog/schedule-1-drug-dealers-unlock-regions-how-to-get (read 2026-12-25) | dealers' homes, buy-ins, unlock ranks |
@@ -54,7 +54,7 @@
 | https://gamerblurb.com/articles/schedule-1-controls-guide, how-to-play-schedule-1-with-a-controller, schedule-1-controller-support-does-it-work | controls, gamepad before August 2026 |
 | https://gamerblurb.com/articles/schedule-1-quality-levels, -yield-per-plant-guide, -xp-farm-guide, -asking-price-explained, -cauldron-guide, -best-mushroom-recipe-for-profit | day length, quality, yields, experience, prices, cauldron, mushrooms |
 | https://gamerblurb.com/articles/schedule-1-benzies-family-guide, -cartel-ambush-locations-map-how-they-work, -how-to-start-cartel-content, -spray-paint-guide-locations | rival family, influence, ambushes, wall drawings |
-| https://gamerblurb.com/articles/schedule-1-tips-and-tricks-guide, -game-secrets-thatll-save-you-time-cash-and-trouble, -employee-limit-guide, -sewer-key-how-to-get-and-all-locations, -best-skateboard-golden-vs-offroad, -zombie-product-guide | secrets, worker limits, sewers, skateboards, a special product |
+| https://gamerblurb.com/articles/schedule-1-tips-and-tricks-guide, -game-secrets-thatll-save-you-time-cash-and-trouble, -employee-limit-guide, -sewer-key-how-to-get-and-all-locations, -best-skateboard-golden-vs-offroad, -zombie-product-guide | secrets, worker limits, sewers, skateboards, a special product (two mixes, 02, 8b) |
 | https://gamerblurb.com/articles/tag/Schedule%20I | list of their guides |
 | https://gameranx.com/features/id/536541/, /534398/, /534022/, /534006/, /535244/, /548537/, /548868/, /535092/, /543518/ (each /article/...) | vehicles, weapons, police, pickpocketing, health, shotgun, Hotbox, skateboards |
 | https://gameranx.com/features/id/550349/, /550382/, /550392/, /550454/, /550482/ | rival family, influence, its dealers, the manor, wall drawings |
@@ -76,7 +76,7 @@
 | https://thebackdash.com/?p=26070 | launch price list |
 | https://bo3.gg/games/articles/schedule-1-controls-explained | keys (partly; page needs JavaScript) |
 | https://gamesfuze.com/guides/schedule-1-best-starter-guide/ | first hours, pictures |
-| https://www.pcgamer.com/games/sim/schedule-1-... (best-schedule-1-mixing-recipes-guide, employees-workers, mixing-mania, management-clipboard, bungalow-setup, barn-setup-best, dealers-best-customers) | recipes, workers, clipboard, room plans, dealers, pictures |
+| https://www.pcgamer.com/games/sim/schedule-1-... (best-schedule-1-mixing-recipes-guide, employees-workers, mixing-mania, management-clipboard, bungalow-setup, barn-setup-best, dealers-best-customers) | recipes, workers, clipboard, room plans, dealers with their buyers and two goods each (02, 8b and 19), pictures |
 | https://www.pcgamer.com/uk/games/sim/schedule-1-how-to-get-shrooms/, -brick-press/, -change-clothes-get/, -mayors-house-location/, -money-laundering/, -pseudo-get-use/, -drop-items/, -pawn-shop-location/, -cheats-console-commands/ | mushroom steps, brick press, clothes, places, laundering, console |
 
 ## Press, interviews, critics
@@ -151,6 +151,6 @@
 | https://steamcommunity.com/app/3164500/guides/ and /discussions/1/599648005874822473/ | asked us to wait | player guides and a thread on the music |
 | https://en.wikipedia.org/wiki/TCG_Card_Shop_Simulator and /wiki/Weedcraft_Inc | no such page | nothing (other sources used) |
 
-**Searches:** the shared search budget ran out during the night of 2026-12-25; later pages were found by links, and four searches were used for file 10. The repair of the same day used six more (swap rules, using your own goods, dealers).
+**Searches:** the shared search budget ran out during the night of 2026-12-25; later pages were found by links, and four searches were used for file 10. The repair of the same day used six more (swap rules, using your own goods, dealers). The second repair (2026-12-28) used two and could open no web page; pages that may hold what is still missing: https://gamerblurb.com/articles/schedule-1-how-to-reduce-cartel-influence, https://primagames.com/tips/how-does-the-cartel-work-in-schedule-1 and https://www.screenhype.co.uk/how-to-lower-cartel-influence-in-schedule-1-cartel-dealer-map-locations/ (the influence mark), https://scalacube.com/blog/schedule-1/schedule-1-mixing-guide (stations and mixes).
 
-**Still not found anywhere:** an official sales number, an official play length, the price of the sewer office and of the medical centre with its capacity, the fee of the dealer Wei Long, the gamepad button map, the names of the voice actors, the titles of the music, weapon damage, arrest fines other than the 50 dollars for wall drawing, prices of the storage closets, the lists of tattoos and base hair styles, the batch size of the crystal line, the item limit of the first mixing station, the names of the lower trust steps, the exact delivery windows, the points given for new mixes and wall drawings, the full list of mixing recipes (59 of the 2,627 counted by the calculator site are in 02, 8b), an official list of the swap rules of mixing (the one in 02, 8a is a community list), the button for using your own goods, the looks of the dealers Jane Lucero, Wei Long and Leo Rivers, what the warehouse figure Igor does, and the layout of the start and pause menus.
+**Still not found anywhere:** an official sales number, an official play length, the price of the sewer office and of the medical centre with its capacity, the gamepad button map, the names of the voice actors, the titles of the music, weapon damage, arrest fines other than the 50 dollars for wall drawing, prices of the storage closets, the lists of tattoos and base hair styles, the batch size of the crystal line, the time of one run of the Mk II mixing station, the mark to which the rival's influence must fall before the next district opens, the names of the lower trust steps, the exact delivery windows, the points given for new mixes, wall drawings and stopped rival sprayers, the full list of mixing recipes (80 are in 02, 8b; the calculator site counts 2,627), an official list of the swap rules of mixing (the one in 02, 8a is a community list), the button for using your own goods, the looks of the dealers Jane Lucero, Wei Long and Leo Rivers, what the warehouse figure Igor does, and the layout of the start and pause menus.
