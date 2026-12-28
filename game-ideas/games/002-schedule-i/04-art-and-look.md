@@ -88,7 +88,7 @@ Three things only: **shape of hair or hat + lids and brows + one garment**.
 |---|---|---|
 | Northtown | Low corner shops with loud signs, crossings, sea behind | `068-northtown-from-above.jpg` |
 | Westville | Asphalt, iron fences, flat dark boxes, petrol station | `069-westville-from-above.jpg` |
-| Downtown | Brick town hall with columns, fountain, lawn, two white towers, green restaurant with red-white awnings | `071-downtown-from-above.jpg` |
+| Downtown | Brick town hall with columns, fountain, lawn, two white towers, green and white corner building with red-white awnings | `071-downtown-from-above.jpg` |
 | Docks | Steel quay wall, green hall, blue barrels, dark water | `070-docks-from-above.jpg` |
 | Suburbia | Straight road between firs, coloured wooden houses (lime green, black, yellow) | `072-suburbia-from-above.jpg` |
 | Uptown | Clean modern fronts, wide pavement, white church tower | `073-uptown-from-above.jpg` |
@@ -154,7 +154,7 @@ What an artist can read from it:
 - **Evening:** a soft gradient from orange to violet, a plain white-yellow disc as sun, silhouettes without detail, a row of lit lanterns (`105-sunset-over-the-bay.jpg`).
 - **Night:** red MOTEL letters, a yellow window here and there, an orange cola machine, one cone of street light (`015-motel-at-night.jpg`). Police lights paint the ground red and blue (`004-car-chase-with-police-at-night.jpg`).
 - **Light tells the story:** in the raid of the opening one side of the picture is warm porch light, the other red on black, and you look out of the black window frame of the camper (`099-police-raid-at-the-ranch.jpg`). In the market hall the only lit thing is the seller's table (`017-dark-warehouse-with-lamp-cones.jpg`). Your supplier stands behind one lantern (`084-supplier-with-lantern-at-night.jpg`).
-- **Rain** (since March 2026): thin lines, glossy dark road, people with umbrellas or torches (`009-rainy-crossroads-at-night.jpg`); lightning with a fireball (`064-rain-umbrella-and-lightning.jpg`). Overcast days have flat grey light and weak shadows (`092-resident-with-umbrella-by-day.jpg`). There is also fog.
+- **Rain** (since March 2026): thin lines, glossy dark road, people with umbrellas or torches (`009-rainy-crossroads-at-night.jpg`); lightning with a fireball (`064-rain-umbrella-and-lightning.jpg`). Overcast days have a grey sky and dull colours, yet poles and people still throw clear shadows (`092-resident-with-umbrella-by-day.jpg`). There is also fog.
 
 ## 9. Close-ups: how the hand games look
 
@@ -215,7 +215,7 @@ Useful for our own team; all from Steam news.
 
 The makers name the gain of each large update: 10-15% (November 2025), 5-10% (March 2026), 20-30% (August 2026), 10-15% (December 2026). Together that is about 1.5 to 1.9 times (our sum).
 
-**And still it is one of the complaints.** About 80 of our 1,000 negative reviews name low speed or crashes. The anger is bigger *because* the look is simple: "horrible CPU/GPU/RAM usage for game with such low graphics and textures" (N741); a player who buys small games because they run on old machines feels misled by the look, "performance cannot be accurately gauged by graphical appearance alone" (N759). What costs speed is not the picture but the **amount of moving things**: hundreds of pieces of rubbish (`102-wanted-line-and-litter.jpg`), many workers and residents finding their way. The developer added a command to delete rubbish (2025-04-03). Others have no trouble: it "runs better than AAA released titles" (P28, 492 helpful votes, first week).
+**And still it is the fourth most frequent complaint.** About 155 of our 1,000 negative reviews name crashes or low speed, about 100 of them a crash or a freeze (09-4). The anger is bigger *because* the look is simple: "horrible CPU/GPU/RAM usage for game with such low graphics and textures" (N741); a player who buys small games because they run on old machines feels misled by the look, "performance cannot be accurately gauged by graphical appearance alone" (N759). What may cost speed is the **amount of moving things** (our guess): hundreds of pieces of rubbish (`102-wanted-line-and-litter.jpg`), many workers and residents finding their way. The developer added a command to delete rubbish (2025-04-03). Others have no trouble: it "runs better than AAA released titles" (P28, 492 helpful votes, first week).
 
 ## 15. What players and critics say about the look
 

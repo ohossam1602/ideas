@@ -43,7 +43,7 @@ The lead's facts (title, Steam number, group Tactile Job, Food, Renovation, Anim
 | All achievements | about 100 hours | one long player review (P799) |
 | When people review it | half had played under about 31 hours when they wrote, and under 44 hours in total when we read them | our sample of 1,991 Steam reviews, about half of them negative on purpose (negative ones are only 2% of all) |
 | When the fun drops, according to players | often between about 10 and 25 hours, when bigger rooms and workers arrive; those who call it repetitive had played 24 hours (median) | reviews, see `09-what-players-disliked.md` |
-| A press example | 50 hours in a couple of weekends, then she "fell off hard" | PC Gamer, 2025-08-30 |
+| A press example | almost 50 hours, a good part of them within a couple of weekends in spring 2025; then the writer and friends "fell off hard" | PC Gamer, 2025-08-30 |
 
 ## Sales and players
 

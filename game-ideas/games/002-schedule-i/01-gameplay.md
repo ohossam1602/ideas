@@ -156,7 +156,7 @@ About 66 regular buyers live in six districts, plus 31 visitors in four travelli
 - Missed orders cost trust. Goods more than ordered raise it.
 
 ### Trust
-A bar per person in five colours, from 0 to 5 in the console (picture `079-customer-page-with-wishes.jpg`). The upper two steps are called "Friendly" and "Loyal"; the names of the others were not found in the pages read. "Friendly" with certain buyers opens a dealer, "Loyal" (or friendly, sources differ) with certain others opens a supplier. Hitting a buyer means no orders for 72 hours, nothing more. You can knock a buyer out and take the goods back, and he will still buy again: funny for some (P444, P647), a hole for others (N859).
+A bar per person in five colours, from 0 to 5 in the console (picture `079-customer-page-with-wishes.jpg`). The middle, grey step is called "Neutral" (read in the phone picture of BisectHosting's dealer guide), the upper two "Friendly" and "Loyal"; the names of the red and the orange step were not found. "Friendly" with certain buyers opens a dealer, "Loyal" (or friendly, sources differ) with certain others opens a supplier. Hitting a buyer means no orders for 72 hours, nothing more. You can knock a buyer out and take the goods back, and he will still buy again: funny for some (P444, P647), a hole for others (N859).
 
 ### Buying habit (not for ours)
 Products carry a "habit" value from 0 to 100%. High values make people less picky, pay more and turn up unasked. **Clean replacement:** a favourite of the week, or a craving for a taste that soon passes.
@@ -225,23 +225,38 @@ What players say: frightening for three hours, then background. "The cops pose n
 1. You have five buyers in the second district and finished the mixing task: the family's head, Thomas, texts you and asks you into a black car.
 2. **Deal:** you deliver a set amount regularly for about 65% of the value and stay out of the other districts. **Refusal:** open fight.
 3. Every district has an **influence** bar (0 to 1,000; second district capped at 500 since 0.4.2). It must fall "to a certain level" before the next district opens (Steam news, 2025-08-27). The mark itself: not found (looked in all patch notes, the guides of GamerBlurb, Gameranx, TheGameSlayer and Patch Crazy, and our reviews).
-4. What the family does: ambushes by 3 to 6 people (black jackets, green vests) in alleys or right after a deal, robs your dealers, empties hidden parcels, sends its own dealers to your buyers around midnight, sprays walls (since 0.4.3). Its men take smoke breaks in the open since 0.4.2, so that you can find and beat them more easily.
+4. What the family does: ambushes by 3 to 6 people (black jackets, green vests), either right after a deal or at fixed points of the map; robs your dealers, empties hidden parcels, sends its own dealers to buyers around midnight, sprays walls (since 0.4.3). Its dealers take smoke breaks since 0.4.2, so that you can find and beat them more easily.
+
+   **Where the family's dealers live:** one house in each district except the first (Gameranx and GamerBlurb, both 2025-08-31).
+
+   | District | House |
+   |---|---|
+   | Westville | the boarded-up building next to the tattoo shop |
+   | Downtown | the apartment opposite the laundry (Gameranx); "between the Diner and Canal" (GamerBlurb). That both mean the same house is our reading (the laundry stands in the Docks row of `02-content.md`, section 2; the borders are not sharp) |
+   | Docks | Billy's house, by the police checkpoint near the big warehouse |
+   | Suburbia | the building next to Jane's camper van |
+   | Uptown | the "Crimson Canary" |
+
+   Players wait at these doors around midnight (P333, P344), because the dealer only steps out for a moment (P333, P303). It appears that a dealer has nobody left to sell to once you have won every buyer of the district (Gameranx, N446).
+
+   **Where ambushes wait:** the points are fixed, and walking into one sets the fight off, so you can look for it on purpose (GamerBlurb, 2025-08-31). Most lie in alleys, side streets and other narrow ways; named are the surroundings of Jane's camper van (Suburbia), the diner and the canal (Downtown) and the tattoo shop (Westville). The guide shows the full list only as a map picture, so the other points are not found. Two players call ambushes rare all the same (P344; "once in a blue moon", N446).
+
 5. What lowers the bar:
 
-| Deed | Influence | Source |
-|---|---|---|
-| Winning an ambush | -75, later -100 | GamerBlurb, 2025-08-31; N446 |
-| Knocking out one of their dealers | -50 | GamerBlurb |
-| A wall of your own | -50, only after you have met Thomas; one can of paint per rank-up; 52 walls in all | GamerBlurb; Steam news |
-| Winning a new buyer | some, amount not found | Steam news, 2025-08-27 |
-| Interrupting the family's men while they spray a wall (since 0.4.3); gives rank points too | some, amount not found | Steam news, 2026-02-02 |
+   | Deed | Influence | Source |
+   |---|---|---|
+   | Winning an ambush | -75, later -100 | GamerBlurb, 2025-08-31; N446 |
+   | Knocking out one of their dealers | -50 | GamerBlurb |
+   | A wall of your own | -50, only after you have met Thomas; one can of paint per rank-up; 52 walls in all | GamerBlurb; Steam news |
+   | Winning a new buyer | some, amount not found | Steam news, 2025-08-27 |
+   | Interrupting the family's men while they spray a wall (since 0.4.3); gives rank points too | some, amount not found | Steam news, 2026-02-02 |
 
-The last one matters because it comes again: the family sprays "occasionally" at random places, while walls and new buyers run out. How often is not said; one player saw its sprayers or its deals about three times in several runs (N722, July 2026).
+   The last one matters because it comes again: the family sprays "occasionally" at random places, while walls and new buyers run out. How often is not said; one player saw its sprayers or its deals about three times in several runs (N722, July 2026).
 
 6. All districts open: last mission, see `05-story-and-characters.md`.
 7. **Breaking the deal later** is possible and brings the war back. The game first hid that (a hint was added in 0.4.1).
 
-The idea (a rival who pushes back) was the most wanted; the way it was built is one of the most disliked things (about 50 of our 1,000 negative reviews): the bar could get stuck when you had already won all buyers and used up the walls (N371, N372, N446, all from late 2025). Since 0.4.3 the sprayers are a way out in principle, but four later reviews still complain: only console commands help (N534, March 2026; N775, August 2026, after unlocking contacts too early), too few meetings with the family to lower the bar (N546, March 2026), the bar back up after a night of sleep (N659, May 2026).
+The idea (a rival who pushes back) was the most wanted; the way it was built angered mostly long-time players (about 50 of our 1,000 negative reviews, middle playtime 55.8 hours): the bar could get stuck when you had already won all buyers and used up the walls (N371, N372, N446, all from late 2025). Since 0.4.3 the sprayers are a way out in principle, but four later reviews still complain: only console commands help (N534, March 2026; N775, August 2026, after unlocking contacts too early), too few meetings with the family to lower the bar (N546, March 2026), the bar back up after a night of sleep (N659, May 2026).
 
 ## 14. Fighting, health, death
 
@@ -256,7 +271,7 @@ The idea (a rival who pushes back) was the most wanted; the way it was built is 
 |---|---|---|
 | Walking, sprinting, crouching, jumping | Everywhere | Stamina bar |
 | Skateboard (75 to 1,500 dollars) | The best way; takes a pocket; fits through nooks and road blocks | Jump by holding space; golden board = first big dream |
-| Car or van (5,000 to 40,000 dollars) | Moving stock; you can hand over from the car next to you | Many meeting points can't be reached; players call cars pointless (N711, P551) |
+| Car or van (5,000 to 40,000 dollars) | Moving stock; you can hand over from the car next to you | Many meeting points can't be reached (P551); one player calls cars pointless (N105), another sees no goal in them because they aren't fun to drive (N711) |
 | Ladders and roofs (since 0.4.1) | Shortcuts, hiding | |
 | Sewers (since 0.4.1) | A second road net without police | Needs a key; a goblin lives there |
 
@@ -298,7 +313,7 @@ Goods, bottles, crates, balls and people are loose bodies. You throw crates at p
 
 ## 21. Saving
 
-An intercom box on the wall of each of your rooms saves the game (hold E, picture `081-save-button-on-the-wall.jpg`). The game also seems to save by itself when sleep ends a day: Gameranx (2025) speaks of an automatic save at the beginning of each day, and players say the same (N193, N633, N798). Not all agree: GamesFuze (2025-03-30) warns that there is no autosave, and a player of early 2026 says "Since only the host can save, and only manually it is super easy to forget" (N578). Since 0.4.0 the game makes a copy of the save when a new version starts; saves can be exported and imported. Still, lost saves are the third most frequent complaint (about 165 of 1,000).
+An intercom box on the wall of each of your rooms saves the game (hold E, picture `081-save-button-on-the-wall.jpg`). The game also seems to save by itself when sleep ends a day: Gameranx (2025) speaks of an automatic save at the beginning of each day, and players say the same (N193, N633, N798). Not all agree: GamesFuze (2025-03-30) warns that there is no autosave, and a player of early 2026 says "Since only the host can save, and only manually it is super easy to forget" (N578). Since 0.4.0 the game makes a copy when a save is first loaded on a new version. Saves can be exported and imported from the main menu (Steam news, 2025-05-22). Still, lost saves are the third most frequent complaint (about 165 of 1,000).
 
 ## 22. The first 15 minutes
 
@@ -341,10 +356,10 @@ After that: motel room for 75 dollars, grow tent, soil, can, seeds from a hidden
 
 | Hole | Source |
 |---|---|
-| Sell a big load, knock the buyer out, take it back, sell again | N859, P647; the game even gives an achievement for a small version of it |
+| Sell a big load, knock the buyer out, take it back, sell again | N859, P647; the game gives an achievement for selling something and pickpocketing it back (02, chapter 26) |
 | Stop the clock at 4:00 and work without end | N722, P746 |
 | Take guns from officers on day one and sell them at the pawn shop | N709, N722 |
-| Smash cash machines again and again | N944 |
-| Win every buyer first, then the influence bar hardly falls any more (still reported in August 2026, although rival sprayers can be interrupted since 0.4.3) | N372, N446, N775 |
+| Smash cash machines again and again: they work again after one sleep | N944; patch 0.3.4f8 |
+| Win every buyer first, then the influence bar hardly falls any more: only walls, rare ambushes, a midnight wait at the rival dealer's door and, since 0.4.3, rival sprayers are left (still reported in August 2026) | N372, N446, N775, P344 |
 | Refuse to choose: the simplest product wins the whole town ("just spamming OG Kush", P579) | P579 |
 | Load an old save after a bad hour at the casino | BisectHosting, 2025 |

@@ -36,7 +36,7 @@ Further places: **the barn** outside the town; **Hyland Manor** on a hill in the
 
 **How districts open.** Second district: rank Hoodlum I. The others: first by rank alone (Hustler I, Enforcer I, Block Boss I, Baron I; version 0.3), since 0.4.0 by pushing down the family's influence in the district before.
 
-**The sewers (0.4.1):** round tunnels with water, ladders, gates; 8 entrances (manholes, round gates, doors; picture `094-sewer-lid-at-night.jpg`). You need a key: buy it for 1,000 dollars from Jen Heard when she likes you, or for 1,500 from Oscar in the warehouse; take it from a person who carries it (different in each save, Oscar gives hints); or find it lying about at one of some 50 places (TheGameSlayer, November 2025; GamerBlurb, 2026-04-06). Each entrance you open stays open. Inside: wild mushrooms, a "sewer goblin" that attacks, a "sewer king", a room you can buy. Neither police nor the rival family come down there.
+**The sewers (0.4.1):** round tunnels with water, ladders, gates; 8 entrances (manholes, round gates, doors; picture `094-sewer-lid-at-night.jpg`). You need a key: buy it for 1,000 dollars from Jen Heard once her trust is high (one guide: at its highest step), or for 1,500 from Oscar in the warehouse; take it from a person who carries it (different in each save, Oscar gives hints); or find it lying about at one of some 50 places (TheGameSlayer, November 2025; GamerBlurb, 2026-04-06). Each entrance you open stays open. Inside: wild mushrooms, a "sewer goblin" that attacks, a "sewer king", a room you can buy. Neither police nor the rival family come down there.
 
 ## 3. Properties
 
@@ -85,7 +85,7 @@ Clean replacement: small shops that really sell your goods, each with its own op
 | Ray's Real Estate | 6 to 18 | card | Houses, businesses |
 | Casino (NFO) | 16 to 5 | cash | Blackjack, slot machines, card guessing |
 
-Places without a shop function in any source we read: supermarket, bank, fire station, courthouse, pharmacy ("Pillville"), "Slop Shop", "Crimson Canary", "Bud's Bar", arcade, French restaurant, "Hyland Range". They serve as meeting points, hiding places and jokes. The chemical plant and the builder's yard only matter in the last mission.
+Places without a shop function in any source we read: supermarket, bank, fire station, courthouse, pharmacy ("Pillville"), "Slop Shop", "Bud's Bar", arcade, French restaurant, "Hyland Range". They serve as meeting points, hiding places and jokes. The "Crimson Canary" in Uptown sells nothing either, but it is the house of the rival family's dealer there (Gameranx, GamerBlurb, 2025-08-31; all five houses: `01-gameplay.md`, section 13). The chemical plant and the builder's yard only matter in the last mission.
 
 ## 6. Products (NFO)
 
@@ -93,7 +93,7 @@ Places without a shop function in any source we read: supermarket, bank, fire st
 |---|---|---|---|---|
 | Plants | 35 | OG Kush (38, calming), Sour Diesel (40, refreshing), Green Crack (43, energizing), Granddaddy Purple (44, sedating) | 8 per tent, 12 per pot; +33% with PGR | tent or pot, lamp |
 | Crystal | 70 | three grades of raw tablets | not found | chemistry station, lab oven |
-| Mushrooms (0.4.2) | about 65 (our calculation from five prices in PC Gamer's mixing guide) | one | not found | spawn station, mushroom bed, air conditioner |
+| Mushrooms (0.4.2) | 65 (schedule1.tools; our calculation from five prices in PC Gamer's mixing guide gives about the same) | one | not found | spawn station, mushroom bed, air conditioner |
 | Powder | 150 | one bush | 12 leaves, 18 with PGR (0.4.2); 20 leaves and one can of fuel make one batch | pot, cauldron, lab oven |
 
 Units: loose piece, bag of 1, jar of 5, brick of 20. How long an effect lasts on townspeople: 9 hours for the first two, 12 for mushrooms, 6 for powder; on you one third of that (patch 0.4.5).
@@ -172,13 +172,16 @@ The whole mixing system makes goods that stand for drugs: **not for ours**. Thes
 
 One step goes like this (calculator site; schedule1.tools/how-it-works):
 
-1. Every swap rule of the chosen ingredient is tried: if the old effect is on the product and the new one is not, the old one becomes the new one. All swaps look at the effects as they were before the step; then the rules are tried once more, in case a swap has freed an effect name. Five swaps have a second result (last column of the table): it is used when the first result is already on the product at the start of the step, and two swaps that land on the same effect give it once.
-2. Then the ingredient adds its own effect, if it is not there yet and the product has fewer than 8.
-3. Price = base x (1 + sum of the effect values in section 8), rounded. Base: each plant type 35 (the plain price already counts its own effect), mushrooms 65, crystal 70, powder 150 (schedule1.tools).
+1. **First try.** Every swap rule of the chosen ingredient looks at the effects as they were at the start of the step: if the old effect was there and the new one was not, the old one becomes the new one. Two swaps that land on the same effect give it once. Five swaps have a second result (last column of the table): it is used instead when the first result was already on the product at the start and the second was not.
+2. **Second try,** only for old effects that are still unchanged because their target was on the product at the start: if the first try has turned that target into something else, its name is free and the swap works now. **An effect that was only made in this step is not changed again in the same step.**
+3. Then the ingredient adds its own effect, if it is not there yet and the product has fewer than 8.
+4. Price = base x (1 + sum of the effect values in section 8), rounded. Base: each plant type 35 (the plain price already counts its own effect), mushrooms 65, crystal 70, powder 150 (schedule1.tools).
 
 Example: OG Kush (Calming) + Banana: Calming becomes Sneaky, Gingeritis is added. + Cuke: Sneaky becomes Paranoia, Gingeritis becomes Thought-Provoking, Energizing is added. + Banana: Paranoia becomes Jennerising, Gingeritis is added. Result: Jennerising, Thought-Provoking, Energizing, Gingeritis; 35 x 2.28 = 80.
 
-Where the swaps come from: Gamers Heroes, "Schedule 1 Mixer Guide" (2025-03-30, from a Steam player's table). The game does not show them, and XGamingServer says they are not publicly listed. **Our check** (2026-12-25, again on 2026-12-28): we ran the list against the mixes of 8b. Two swaps the printed mixes need were missing and are added (the calculator site's blog also names Smelly to Anti-Gravity). Bold: without this swap at least one printed mix of 8b no longer comes out (50 of the 108 swaps, and 1 of the 5 second results: in an OG Kush mix of 172, Mega bean turns both Calming and Sneaky into Glowing; the 50th swap, Calorie-Dense to Explosive, rests on a player's word, P200). The rest rest on the one list, and later patches may have changed some.
+Two examples of the second try: with Toxic and Euphoric already on the product, Cuke first turns Euphoric into Laxative. Toxic can then become Euphoric. With only Toxic on the product, Cuke turns it into Euphoric, which stays for the rest of this step.
+
+Where the swaps come from: Gamers Heroes, "Schedule 1 Mixer Guide" (2025-03-30, from a Steam player's table). The game does not show them, and XGamingServer says they are not publicly listed. **Our check** (2026-12-25, again on 2026-12-28): we ran the list against the mixes of 8b. Two swaps the printed mixes need were missing and are added (the calculator site's blog also names Smelly to Anti-Gravity). Bold: without this swap at least one printed mix of 8b no longer comes out (50 of the 108 swaps, and 1 of the 5 second results: in an OG Kush mix of 172, Mega bean turns both Calming and Sneaky into Glowing; the 50th swap, Calorie-Dense to Explosive, rests on a player's word, P200). The others rest on the one list, and later patches may have changed some. A last run over all 80 rows (2026-12-28), with rules 1 to 4 word for word as above: 77 rows come out with the effects given in 8b, and the other three are marked there. If fresh effects could change again in the same step, only 51 would.
 
 | Ingredient | Adds | Turns old effect into new (bold: a printed mix needs it) | Second result, if the first is already there |
 |---|---|---|---|
@@ -298,7 +301,7 @@ The list also adds "not if" conditions: Banana does not turn Energizing if Cyclo
 | Paracetamol, Cuke, Paracetamol, Gasoline, Cuke, Mega bean, Battery | Sedating, Glowing, Balding, Tropic Thunder, Zombifying, Cyclopean, Foggy, Bright-Eyed | 154 | G |
 | Banana, Cuke, Paracetamol, Gasoline, Cuke, Battery, Horse semen, Mega bean | Sedating, Electrifying, Glowing, Tropic Thunder, Zombifying, Cyclopean, Bright-Eyed, Long Faced | 167 | G |
 
-**Mushrooms (plain about 65, no effect)**: 8 mixes
+**Mushrooms (plain 65, no effect)**: 8 mixes
 
 | Ingredients, in this order | Effects on the finished piece | Price | Source |
 |---|---|---|---|
@@ -409,7 +412,7 @@ Jukebox 1,500 (19 game tracks and 8 of its own); six paintings (three seen in th
 | Hotbox (0.4.0), off-road | 30,000 | not found | 85 km/h | not found |
 | Cheetah, sports car | 40,000 | 4 | 93 km/h | 1.8 s |
 
-No fuel costs, no repairs, no insurance. Repaint at the mechanic.
+No source we read mentions paying for fuel, repairs or insurance, so we take it that there are no such costs (our reading; BisectHosting writes that all vehicles "consume the same amount of fuel", but names no price and no filling up). Repaint at the mechanic.
 
 ## 15. Skateboards
 
@@ -519,7 +522,7 @@ Anna Chesterfield (Refreshing, Euphoric, Thought-Provoking; XGamingServer lists 
 Chris Sullivan (Electrifying, Euphoric, Sneaky) · Karen Kennedy (none) · Hank Stevenson (Schizophrenic, Sneaky, Toxic) · Jackie Stevenson (none) · Dennis Kennedy (Bright-Eyed, Athletic, Focused) · Jack Knight (Lethal, Shrinking, Thought-Provoking) · Carl Bundy (Glowing, Disorienting, Athletic) · Harold Colt (Spicy, Jennerising, Foggy) · Jeremy Wilkinson (Calorie-Dense, Balding, Slippery; car dealer, guess) · Alison Knight (none)
 
 ### Uptown (high, 2,000 each)
-Lily Turner (none) · Fiona Hancock (Tropic Thunder, Lethal, Thought-Provoking; clothes shop, guess) · Ray Hoffman (none; estate agent) · Jen Heard (Disorienting, Sneaky, Energizing; sells the sewer key) · Walter Cussler (Calming, Schizophrenic, Balding) · Herbert Bleuball (Foggy, Explosive, Slippery; boutique, guess) · Michael Boog (Jennerising, Schizophrenic, Calming) · Tobas Wentworth (Disorienting, Spicy, Lethal) · Pearl Moore (Gingeritis, Explosive, Schizophrenic) · Irene Meadows (0.4.2, favourites not found)
+Lily Turner (none) · Fiona Hancock (Tropic Thunder, Lethal, Thought-Provoking; clothes shop, guess) · Ray Hoffman (none; estate agent) · Jen Heard (Disorienting, Sneaky, Energizing; sells the sewer key; red hair, light blue shirt, brown trousers: `095-answers-that-are-not-yet-possible.jpg`) · Walter Cussler (Calming, Schizophrenic, Balding) · Herbert Bleuball (Foggy, Explosive, Slippery; boutique, guess) · Michael Boog (Jennerising, Schizophrenic, Calming) · Tobas Wentworth (Disorienting, Spicy, Lethal) · Pearl Moore (Gingeritis, Explosive, Schizophrenic) · Irene Meadows (0.4.2, favourites not found)
 
 **Shopkeepers are customers too.** Certain: Mick (pawn shop), Mrs. Ming (landlady), Ray Hoffman (estate agent). Matched by us through the first name, so a guess: Fiona Hancock (clothes), Jeff Gilmore (skateboards), Jeremy Wilkinson (cars), Marco Barone (mechanic), Herbert Bleuball (boutique), Randy Caulfield (bait shop), Philip Wentworth (stands in front of the casino), Jennifer Rivera and Melissa Wood (deal cards there), Billy Kramer (chemical plant). **Useful for our own town:** every shop visit is also a visit to a buyer, and every buyer has a second meaning.
 
@@ -540,7 +543,7 @@ New behaviours made for them: talking on the phone, using a laptop, sitting on t
 
 ## 23. Other people
 
-Uncle Nelson (teacher by phone) · Oscar, Stan, Manny, Igor (warehouse; of Igor only the name is known, from patch 0.4.6f13, beside Manny) · Mick (pawn shop) · Dan and Hank (hardware) · Thomas Benzies and his family (rivals) · the motel manager · police officers · casino staff Philip, Melissa, Jennifer (NFO) · sewer king and sewer goblin · Andy, Doug, Joe and Chelsey (buyers of the opening) · the mayor (house only).
+Uncle Nelson (teacher by phone) · Oscar, Stan, Manny, Igor (warehouse; of Igor only the name is known, from patch 0.4.6f13, beside Manny) · Mick (pawn shop) · Dan and Hank (hardware) · Sam of Thompson Construction & Demo, the builder's yard (digs the tunnel of the last mission; probably the customer Sam Thompson, guess) · Thomas Benzies and his family (rivals) · the motel manager · police officers · casino staff Philip, Melissa, Jennifer (NFO) · sewer king and sewer goblin · Andy, Doug, Joe and Chelsey (buyers of the opening) · the mayor (house only).
 
 ## 24. Missions
 
@@ -568,7 +571,7 @@ Uncle Nelson (teacher by phone) · Oscar, Stan, Manny, Igor (warehouse; of Igor 
 | 23 | Finishing the Job | End of the rival family |
 | extra | Unfavourable Agreements | First meeting with Thomas (0.4.0) |
 | extra | Deal for the Benzies | If you accept the truce: bring a large load to the letter box right of the manor gate, then click the box again for the money (TheGameSlayer). How often: every week, at a price below the market (GamerBlurb, two guides) |
-| extra | Vibin' on the 'Cybin | Mushroom line (0.4.2) |
+| extra | Vibin' on the 'Cybin (name as it stands in the mission list of `104-closet-climate-machine-and-dizzy-grower.jpg`) | Mushroom line (0.4.2) |
 
 Order after GamerBlurb (2025-08-31), contents after ScalaCube.
 
@@ -635,4 +638,4 @@ One clean setting for all of it (worked out in `11-how-ours-could-be-better.md`)
 
 ## 32. What we could not find
 
-The two wikis (Fandom and wiki.gg) refuse programs, so these lists stay open: tattoos, base hair styles, full furniture prices of the 2025 and 2026 updates, prices of the storage closets, big sprinkler, golden pistol, sewer office and medical centre, favourites of the four customers of 0.4.2, damage values, exact fines (only 50 dollars for graffiti is known), chance values for weather, batch size of the crystal line. Of the mixes only 80 are given (8b), while the calculator site counts 2,627; the game publishes no list of swaps (8a is a community list with two additions, two printed mixes do not come out with it, and two name a wrong effect). We looked in the store page, all 75 patch notes, press guides, two calculators and two map sites.
+The two wikis (Fandom and wiki.gg) refuse programs, so these lists stay open: tattoos, base hair styles, full furniture prices of the 2025 and 2026 updates, prices of the storage closets, big sprinkler, golden pistol, sewer office and medical centre, favourites of the four customers of 0.4.2, damage values, exact fines (only 50 dollars for graffiti is known), chance values for weather, batch size of the crystal line. Of the mixes only 80 are given (8b), while the calculator site counts 2,627; the game publishes no list of swaps (8a is a community list with two additions; 8b marks where the printed effects or prices differ from our run). We looked in the store page, all 75 patch notes, press guides, two calculators and two map sites.

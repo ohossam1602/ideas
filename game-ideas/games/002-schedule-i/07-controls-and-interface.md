@@ -7,7 +7,7 @@ The interface has one good idea and one bad one. Good: nearly everything is a th
 | Platform | Since | Input | Notes |
 |---|---|---|---|
 | Windows PC (Steam) | 2025-03-24 | Keyboard and mouse; gamepad since 0.4.6 (2026-08-01) | Main version. English voices, 8 text languages since 2026-12-24 |
-| Steam Deck, Linux | works, at times | Community layouts before 0.4.6, own support since | Players say a Linux version was withdrawn in February 2026 (N508, N528, N533); in May 2026 some Deck owners could not start the game (N642, N647, N669). The patch notes we have don't mention it. Later it ran again through Steam's own translation layer (N533) |
+| Steam Deck, Linux | works, at times | Community layouts before 0.4.6, own support since | Players say a Linux version was withdrawn in February 2026 (N508, N528, N533); in May 2026 some Deck owners could not start the game (N642, N647, N669). The patch notes we have don't mention it. Later it could be played on Linux again (N533, who does not say how; N528 names Steam's translation layer Proton) |
 | Xbox Series X, Series S, cloud, Windows app | 2026-12-10 | Gamepad | Xbox lists 6 accessibility features without naming them on the page we could read, handheld mode, cloud saves, play between Xbox devices |
 | PlayStation, Switch, phones | not released | | Asked for since April 2025; fakes in the PlayStation shop were not by the studio (Gameranx, 2025-04-11) |
 
@@ -24,7 +24,7 @@ Tested gamepads: Xbox, DualSense (PS5), Steam Controller and Steam Deck; others 
 | E | Use, talk, open, pick up. Hold near rubbish to sweep up everything around |
 | Left mouse | Hit, use, drag in hand tasks; holds the skateboard ride; held with a drink in the hand, drinks it (Gameranx) |
 | Right mouse, hold | Pick up furniture; in hand tasks take a handful of pieces at once |
-| 1 to 8 | Pockets; 9 clipboard; 0 cash |
+| 1 to 8 | Pockets; 9 clipboard; 0 cash. Before the first worker there is no clipboard and cash is on 9 (`100-investigating-seen-from-a-dumpster.jpg`) |
 | Tab | Phone and character page |
 | M, T, J | Map, texts, journal directly |
 | F | Phone torch |
@@ -59,7 +59,7 @@ We have no picture of either menu; this is what the sources hold.
 
 | Start menu | Since, source |
 |---|---|
-| Save slots, with import and export of a save | 0.3.5 (Steam news, 2025-05-08); "You can use the export/import buttons in the main menu" (Steam news, 2025-05-22) |
+| Import and export of saves. P824 says there are four save slots. We think the slot list is here too. | 0.3.5 (Steam news, 2025-05-08); "You can use the export/import buttons in the main menu" (Steam news, 2025-05-22) |
 | Community vote panel: choose the next big update, read what each choice means, see the result | votes of June 2025, September 2025 and April 2026 (Steam news) |
 | Its own music, later turned down a little | 2024-12-11 (Steam news) |
 | Button prompts; a pop-up with information | 2024-12-13 and 0.4.6f12 (Steam news) |
@@ -67,7 +67,7 @@ We have no picture of either menu; this is what the sources hold.
 | A plus button at the top right to invite friends | 2025-01-09 (Steam news) |
 | On a new save a box "Skip Prologue" | GamesFuze, 2025-03-30 |
 
-**Pause menu** (Esc): settings, the same plus button for invites, "I'm stuck" to be moved to a free spot (2025-01-05) and the name of your organisation (0.4.6). Layout and other buttons: not found.
+**Pause menu** (Esc): settings, the same plus button for invites, "I'm stuck" to be moved to a free spot (2025-01-05) and the name of your organisation (0.4.6). PC Gamer speaks of exporting the save "from the in-game menu" (2025-08-30); whether that means the start menu or a second button here: not found. Layout and other buttons: not found.
 
 ## 4. The screen while playing
 
@@ -80,7 +80,7 @@ Picture to look at: `021-night-screen-with-curfew-lines.jpg`, `051-dealer-app-wi
 | Top left | Green message symbol with red dot | Small app icon |
 | Left middle | List of tasks and orders. Yellow star = mission, green handshake = order with product, amount, place and time left, blue = parcel to fetch | White text without box; time in green |
 | Right top | One hint at a time, "Dismiss: Enter" | Dark small box, key word in blue |
-| Bottom middle | 8 pockets, a line, clipboard (9), cash (green, 0), bank card (blue) | Rounded see-through squares |
+| Bottom middle | 8 pockets, a line, clipboard (9; only with workers), cash (green, 0; without the clipboard 9), bank card (blue) | Rounded see-through squares |
 | On each item picture | Star for quality top left (blue = middle quality, since the wish "Moderate" has the same blue star in `079`; green, yellow and pink stars are also seen, which step they stand for was not found in words), amount bottom right in yellow, litres or percent for tools | |
 | Bottom left | The two or three keys that work now ("Tab Close", "Esc Back", "Shift Quick Move") | Key caps with word |
 | Middle | A dot, and "E Pick up" at the object | Text sits on the thing itself |
@@ -102,7 +102,7 @@ The phone is held in the hand; the world behind goes out of focus but does not s
 | Journal | List left, one sentence and part goals right, green button "Show on map" (`097`) | One screen, no scrolling | |
 | Products | List of goods, on/off for sale, your price, recipe with hints | One price for everybody, quick | Names of recipes are hard to find in a long list (P282); a name can't be changed later (N722) |
 | Deliveries | Shop, goods, building, loading bay; reorder button and arrival notice since 0.4.5 | Reorder saved the late game | Before that, "repeating phone orders without a reorder button" (N148, translated) |
-| Dealers | Choose the dealer, cash, cut 20%, stock, buyers 8 of 8 with cross to remove (`051`); since 0.4.3 a drop-down list, district and wishes | Everything about one person on one page | Goods and cash must still be carried by hand; no page with all dealers at once (P430) |
+| Dealers | Choose the dealer, cash, cut 20%, stock, buyers 8 of 8 with cross to remove (`051`); since 0.4.3 a drop-down list, district and wishes | Everything about one person on one page | Goods and cash must still be carried by hand; one player wishes for one central place for supplies and pay late in the game (P430) |
 
 Critics differ: "sleek, intuitive smartphone" (Indie Games Devel, 2025-09-22) against "Intuitive isn't the word I'd use to describe Schedule 1, in large part thanks to its odd controls and menus" (PC Gamer, 2025).
 
@@ -140,7 +140,7 @@ Worker orders are given with a clipboard in pocket 9 (`036-clipboard-with-route-
 
 **How it works:** look at a worker, click; the page has three questions: locker, supplies, work places. Click a line, walk to the thing, click it. Dotted white arrows then show the way between the things. Pots have their own page with seed and additives. Carriers need one route per pair of shelf and machine, five at most.
 
-**Why it is disliked** (about 72 of our 1,000 negative reviews name workers or their set-up):
+**Why it is disliked** (about 105 of our 1,000 negative reviews name the workers, their set-up or the supplying that stays with the player):
 
 | Complaint | Proof | Mended? |
 |---|---|---|
@@ -198,7 +198,7 @@ Settings have five tabs: Game, Display, Graphics, Audio, Controls (`090-settings
 ## 14. Saving
 
 - Press "Save game" on the box beside the door in any of your rooms (`081-save-button-on-the-wall.jpg`). Only the host can do it.
-- The slot list, import and export are in the main menu (since 0.3.5; Steam news, 2025-05-22); a copy is made when a save is first loaded on a new version (since 0.4.0; on by default, can be switched off in Settings, Other).
+- Import and export are in the main menu (since 0.3.5; Steam news, 2025-05-22). A copy is made when a save is first loaded on a new version (since 0.4.0; on by default, can be switched off in Settings, Other).
 - The game also seems to save by itself when sleep ends a day: players say so (N193, N633, N798), and Gameranx's guide on health speaks of "the automatic save at the beginning of each day". Some sources say there is no autosave (GamesFuze, 2025-03-30; N578). So between two nights only the hand save protects the player.
 - "Restarted my pc one time, loaded up my game and my entire save corrupted. 43 hours gone to waste." (N48) About 165 of 1,000 negative reviews tell such stories. For a game of 40 hours nothing in this file is more important.
 

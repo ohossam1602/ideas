@@ -74,13 +74,15 @@ All have a home, a fee and a cut; none has missions or a story of its own, and h
 
 | Dealer and home | Looks | Habits, what makes them memorable |
 |---|---|---|
-| **Molly Presley**, brown apartment block | red cap or headband, large aviator glasses with gold rims, tanned face (her small portrait in the contacts app, pictured in PC Gamer's dealer guide) | not found |
-| **Brad Crosby**, tent in the parking garage | black hair, dark glasses with a white frame (`052-contacts-web-with-rival-influence.jpg`) | not found |
-| **Jane Lucero**, camper van at the docks | not found | not found |
-| **Wei Long**, shack behind the car dealer | not found | not found |
-| **Leo Rivers**, container beside the church | not found | not found |
+| **Molly Presley**, brown apartment block | red cap or headband, large aviator glasses with gold rims, tanned face (her small portrait in the contacts app, pictured in PC Gamer's dealer guide) | at home in the local party crowd |
+| **Brad Crosby**, tent in the parking garage | black hair, dark glasses with a white frame (`052-contacts-web-with-rival-influence.jpg`) | once a bouncer, known among night-club guests |
+| **Jane Lucero**, camper van at the docks | not found | knows the dock workers and the ship crews |
+| **Wei Long**, shack behind the car dealer | not found | has office people as customers |
+| **Leo Rivers**, container beside the church | not found | the dearest of the six; hides the trade behind the events of the church |
 
-Where we looked: the dealer guides of Gameranx, PC Gamer, BisectHosting and GamesFuze (homes and fees only), our pictures, schedule1wiki.org (a line each, no looks) and two web searches; the two large wikis with a page for every resident refuse programs.
+The right column is the description of **one** fan site (schedule1wiki.org, a line each), in our own words; no other source we read confirms it, and we saw nothing of it in our pictures. The trade itself is **not for ours**; the clean replacement is a courier for each district who is known by the circle he or she comes from (choir, harbour, offices).
+
+Where we looked: the dealer guides of Gameranx, PC Gamer, BisectHosting and GamesFuze (homes and fees only), our pictures, schedule1wiki.org (no looks) and two web searches; the two large wikis with a page for every resident refuse programs.
 
 ### The night market
 - **Oscar**, the merchant: short black hair, big tired eyes with dark rings, mustard-brown sleeveless vest over a blue T-shirt, black trousers, tan slip-on shoes (Gameranx's picture of him outside the warehouse). He greets with "Evenin' there, what can I do for ya?", sells pots, stations and raw goods from 6 in the evening and knows who carries the sewer key. Memorable: players knock him out and carry him outside; he wakes where they left him and sells at any hour (Gameranx, 2025).

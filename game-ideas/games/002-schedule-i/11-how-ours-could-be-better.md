@@ -38,9 +38,9 @@ A new skin on the same structure would be a copy. These are the changes of struc
 | Casino, laundering as crime, alcohol and tobacco on tables | our rules | arcade skill games; a coin counter; rare soda bottles |
 | Sexual jokes, rude names, jokes at real groups | our rules and 09-15 | puns a child may read aloud |
 | Knocking buyers down to rob them | violence against neighbours, and a money exploit (N859) | swap the parcel, sneeze powder |
-| A bar of territory that can lock the map | 09-8 | streets that always have one more way to win them |
+| A bar of territory that can lock the map | 09-9 | streets that always have one more way to win them |
 | Saving by hand at one spot; by itself only at night | 09-3 | saving that the player never thinks about |
-| Money with no use after the last house | 09-4 | the town fund |
+| Money with no use after the last house | 09-6 | the town fund |
 | Orders to helpers by clicking object after object | 09-7 | routes drawn on the floor plan |
 
 ## Improvements
@@ -60,16 +60,16 @@ Save after every sale, purchase, built object and room change; keep the last ten
 ### 5. Co-op first, content second (answers 09-2)
 The shared town is tested on bad connections from the first playable. A guest who drops finds himself where he was. A failed join gives the reason and one button. Guests own their coins and recipes and may take them home.
 
-### 6. The town fund (answers 09-4)
+### 6. The town fund (answers 09-6)
 From the second week, any sum can be put into a visible project: relight a square, reopen the fountain, rebuild the pier, pay for a feast. Each project changes the map and what neighbours say. It takes any amount and has no last item: the final ones can be repeated as yearly feasts.
 
-### 7. An ending that is played (answers 09-4)
+### 7. An ending that is played (answers 09-6)
 The ban falls on a day the player runs: cook under time for the whole town, place friends at stalls, win the council over with the recipes each member secretly loves. Everybody ever served comes to the square wearing the effects given to them. Then the town stays open, with feasts.
 
-### 8. Inspectors who grow with your fame (answers 09-9)
+### 8. Inspectors who grow with your fame (answers 09-8)
 Patrols take new ways each day. The more streets love you, the better they look: first they sniff, then they check bags, then they visit kitchens with notice. Getting caught costs goods and a day, never a save. Three settings at the start: calm (no searches), normal, tense.
 
-### 9. A rival who competes and never walls (answers 09-8)
+### 9. A rival who competes and never walls (answers 09-9)
 The soda company opens stalls, lowers prices, hires your best neighbour and puts up posters. The player answers with taste, service and favours, and sees every move happen in the street. No move of the rival can close a district or take goods while nobody is there.
 
 ### 10. Better work opens doors (answers 09-12)
@@ -87,13 +87,13 @@ Pockets, satchel, basket on the back, handcart, delivery bike. Each is seen on t
 ### 14. Neighbours who remember (answers 09-1 and 08-13)
 They talk about what you sold them (that the lemon one made them sing at work), change their route because of it, and recommend you to a flatmate. A player asked for exactly this: a town that changes through what you sell (N156).
 
-### 15. Story that lasts past the first hour (answers 09-4)
+### 15. Story that lasts past the first hour (answers 09-6)
 Every street has a short chain: why the baker sided with the council, why the twins do not speak. The grandmother calls from the bench opposite and sometimes is wrong. A scene every two or three play hours, skippable, never blocking the work.
 
 ### 16. Our own people and a town that changes (answers 08-16)
 Keep the principle, not the face: one body kit for all, seen by hair, hat and one garment; big readable faces with loud effects. Use our own shapes (short, round, pear-shaped people whose cheeks and noses change with taste) and warm paint that returns to each street you win, so that progress can be seen from the roof. Put the effort into light, faces and movement, as 04 chapter 17 says.
 
-### 17. A frame budget for the last week of the game (answers 09-6)
+### 17. A frame budget for the last week of the game (answers 09-4)
 Set the target on the largest kitchen with all helpers, full streets and effects, on the oldest supported machine, and test it every week. Litter and dropped goods are gathered into one pile after a day.
 
 ### 18. Small updates with safe dates (answers 09-5)

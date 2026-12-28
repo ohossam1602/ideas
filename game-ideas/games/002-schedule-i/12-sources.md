@@ -1,6 +1,6 @@
 # Schedule I: sources
 
-**Every page below was read on 2026-12-25.** Pages were fetched with the studio's shared tool, which keeps to one request a second per site, obeys robots.txt and stops at a refusal. Where sources disagree, the files say so.
+**Every page below was read on 2026-12-25, unless its row says otherwise.** Pages were fetched with the studio's shared tool, which keeps to one request a second per site, obeys robots.txt and stops at a refusal. Where sources disagree, the files say so.
 
 ## Steam, collected by the studio's collector
 
@@ -34,9 +34,9 @@
 | https://www.gamersheroes.com/game-guides/schedule-1-mixer-guide/ (read 2026-12-25) | the swap rules of every ingredient, from a Steam player's table (02, 8a); two further mixes (02, 8b) |
 | https://schedule1.tools/how-it-works (read 2026-12-25) | order of one mixing step, price formula, base prices of all lines |
 | https://schedule-1-calculator.com/blog/mastering-the-mixing-in-schedule-1 (read 2026-12-25) | the swap Smelly to Anti-Gravity; amount and time of one run of the first mixing station; three mixes (02, 8b) |
-| https://www.schedule1wiki.org/dealers (read 2026-12-25) | dealer homes and fees; no looks |
+| https://www.schedule1wiki.org/dealers (read 2026-12-25) | dealer homes, all six fees and one line on each dealer; no looks |
 | https://gameranx.com/features/id/539192/article/schedule-1-how-to-access-warehouse-products-out-of-hours/ (read 2026-12-25) | the knock-out trick (the picture of Oscar is from Gameranx's dealer guide, /534387/) |
-| https://www.bisecthosting.com/blog/schedule-1-drug-dealers-unlock-regions-how-to-get (read 2026-12-25) | dealers' homes, buy-ins, unlock ranks |
+| https://www.bisecthosting.com/blog/schedule-1-drug-dealers-unlock-regions-how-to-get (read 2026-12-25) | dealers' homes, buy-ins (Wei Long 4,000), unlock ranks; "Neutral" as the name of the middle trust step (in its phone picture) |
 | https://gamesfuze.com/guides/how-to-unlock-all-dealers-and-suppliers-in-schedule-1/ (read 2026-12-25) | first dealer and supplier |
 | https://vaporlens.app/app/3164500/schedule_i | summary of player opinions, names of similar games |
 | https://raijin.gg/app/3164500/Schedule_I | sales estimate, monthly player peaks |
@@ -67,6 +67,7 @@
 | https://thegameslayer.com/guides/schedule-1/ and /tag/schedule-i/ (two pages) | list of their guides |
 | https://thegameslayer.com/guides/we-need-to-cook-full-quest-walkthrough-schedule-i/, /schedule-1-how-to-unlock-hayland-manor-finishing-the-job-quest/, /how-to-avoid-getting-caught-during-curfew-in-schedule-i/ | quest steps, finale, curfew |
 | https://thegameslayer.com/guides/how-to-get-the-sewer-key-in-schedule-i/, /how-to-get-money-from-benzies-deal-in-schedule-i/, /all-graffiti-drawing-locations-in-schedule-1/, /schedule-i-how-to-unlock-hotbox-vehicle/, /schedule-i-air-pots-or-moisture-pots-which-to-use/ | sewers, truce deal, drawing spots, vehicle, pots |
+| https://www.destructoid.com/how-to-complete-vibin-on-the-cybin-in-schedule-1-mushrooms-quest/ and https://patchcrazy.co.uk/vibin-on-the-cybin-full-quest-getting-shrooms-schedule-1/ | **not opened.** Only their titles and addresses in a web search (2026-12-28) give the name of the mushroom mission, in small letters and without apostrophes; the exact spelling in 02 is read from the mission list in picture `104-closet-climate-machine-and-dizzy-grower.jpg` (enlarged, 2026-12-28) |
 | https://scalacube.com/blog/schedule-1/all-quests-in-schedule-1 and /how-to-escape-the-police-in-schedule-1 | quest contents, police |
 | https://screenhype.co.uk/schedule-1-weather-guide, /schedule-1-ac-unit-guide, /schedule-1-special-customers-guide | weather, cooling, travelling groups |
 | https://www.bisecthosting.com/blog/schedule-1-vehicles-prices-storage-space-stats, /schedule-1-casino-location-games-npcs-money-winning-methods, /schedule-1-best-og-kush-combinations-recipes-mixes-ingredients-prices-ranks | vehicles, casino, recipes |
@@ -91,7 +92,7 @@
 | https://www.pcgamer.com/uk/games/sim/schedule-1-is-my-favourite-co-op-game-of-the-year-because-it-lets-me-bully-my-friends-into-doing-the-hard-parts-for-me/ | co-op |
 | https://www.pcgamer.com/uk/games/sim/schedule-1-player-follows-npcs-around-for-a-week-to-reveal-their-surprisingly-thoughtful-dynamic-lives/ | residents' days |
 | https://www.pcgamer.com/uk/games/sim/players-are-breaking-the-physics-of-schedule-1-to-escape-the-cops-and-explore-the-sky/ | physics tricks |
-| https://tech.yahoo.com/gaming/articles/schedule-1s-rival-cartel-solves-221613208.html | PC Gamer on the rival update ("no friction") |
+| https://tech.yahoo.com/gaming/articles/schedule-1s-rival-cartel-solves-221613208.html | PC Gamer on the rival update ("no friction"); export of saves |
 | https://www.pcgamer.com/games/sim/schedule-1-roadmap-future-plans-for-the-drug-dealing-sim-include-a-classic-fishing-minigame-plus-parkour-and-heroin | plans |
 | https://www.pcgamer.com/games/life-sim/schedule-1-developer-tvgs-is-an-actual-game-studio-now-with-an-office-desks-and-a-new-guy-named-rob-by-the-end-of-the-year-there-will-likely-be-4-people-working-on-schedule-1 | the studio in 2026, the developer on dates |
 | https://www.pcgamer.com/games/sim/months-before-schedule-1-was-a-steam-top-seller-its-solo-dev-was-worried-he-was-kneecapping-himself-by-not-putting-drug-in-the-title | the name |
@@ -153,4 +154,4 @@
 
 **Searches:** the shared search budget ran out during the night of 2026-12-25; later pages were found by links, and four searches were used for file 10. The repair of the same day used six more (swap rules, using your own goods, dealers). The second repair (2026-12-28) used two and could open no web page; pages that may hold what is still missing: https://gamerblurb.com/articles/schedule-1-how-to-reduce-cartel-influence, https://primagames.com/tips/how-does-the-cartel-work-in-schedule-1 and https://www.screenhype.co.uk/how-to-lower-cartel-influence-in-schedule-1-cartel-dealer-map-locations/ (the influence mark), https://scalacube.com/blog/schedule-1/schedule-1-mixing-guide (stations and mixes).
 
-**Still not found anywhere:** an official sales number, an official play length, the price of the sewer office and of the medical centre with its capacity, the gamepad button map, the names of the voice actors, the titles of the music, weapon damage, arrest fines other than the 50 dollars for wall drawing, prices of the storage closets, the lists of tattoos and base hair styles, the batch size of the crystal line, the time of one run of the Mk II mixing station, the mark to which the rival's influence must fall before the next district opens, the names of the lower trust steps, the exact delivery windows, the points given for new mixes, wall drawings and stopped rival sprayers, the full list of mixing recipes (80 are in 02, 8b; the calculator site counts 2,627), an official list of the swap rules of mixing (the one in 02, 8a is a community list), the button for using your own goods, the looks of the dealers Jane Lucero, Wei Long and Leo Rivers, what the warehouse figure Igor does, and the layout of the start and pause menus.
+**Still not found anywhere:** an official sales number, an official play length, the price of the sewer office and of the medical centre with its capacity, the gamepad button map, the names of the voice actors, the titles of the music, weapon damage, arrest fines other than the 50 dollars for wall drawing, prices of the storage closets, the lists of tattoos and base hair styles, the batch size of the crystal line, the time of one run of the Mk II mixing station, the mark to which the rival's influence must fall before the next district opens, the names of the two lowest trust steps (red and orange), the exact delivery windows, the points given for new mixes, wall drawings and stopped rival sprayers, the full list of mixing recipes (80 are in 02, 8b; the calculator site counts 2,627), an official list of the swap rules of mixing (the one in 02, 8a is a community list), the button for using your own goods, the looks of the dealers Jane Lucero, Wei Long and Leo Rivers, what the warehouse figure Igor does, the full list of the family's ambush points (GamerBlurb shows it only as a map picture), and the layout of the start and pause menus.

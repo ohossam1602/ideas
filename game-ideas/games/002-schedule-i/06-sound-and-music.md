@@ -18,7 +18,7 @@ Sound is the quiet strength of this game. Music is named by about 20 of our 991 
 | Main menu | its own music, made a little quieter one day after the demo came out | Steam news, 2024-12-11 |
 
 ### What it does for the player
-1. **It makes the work feel like a hobby.** The theme is hard, the hands are busy, the music says "take your time". Best moment of one Japanese player: walking down the stairs in the morning with yesterday's rubbish bag, which "together with the background music" moves him most (P195, translated).
+1. **It makes the work feel like a hobby.** The theme is hard, the hands are busy, the music says "take your time". Best moment of one Japanese player: walking down the stairs in the morning with yesterday's rubbish bag, which "together with the background music" moves the writer most (P195, translated).
 2. **It rewards presence.** Because it comes and goes, each start is felt as a small present. Music that never stops would be switched off by hour ten (our opinion).
 3. **It fits long sessions.** "the music REALLY makes this game for me", and the "definitive sprinkles on top of this cupcake, is KAESUL's soundtrack" (P613, 162 helpful votes). "I have never felt this peacful during playing a game before" (P717, 90 helpful votes).
 
@@ -83,7 +83,7 @@ Guess (we could not listen, and no source says so): a finished plant, an empty s
 ## 6. Technical notes for the team
 
 - Compressed sounds were the reason for short freezes; the format was changed so that less is unpacked while playing (0.4.6). Memory use of sounds was cut again in 0.4.8.
-- Music must stop on the loading screen; this was broken until November 2025.
+- All sounds of the game must go quiet while the loading screen is up; this failed until the patch of 2025-11-18.
 - In co-op, one player's sounds came through for all (messages, shotgun fired several times); each sound needs a clear owner.
 - Separate volume sliders are listed as a feature on the store page: music, talk, and since 0.4.4 a slider of its own for the weather. A rain slider sounds small, but rain is the one sound that covers all others for minutes.
 
@@ -107,7 +107,7 @@ Complaints about music: none in our 1,991 reviews. Complaints about sound: the s
 1. Music that comes and goes beats music that loops.
 2. Tie tracks to times of day; give the first morning track special care, because players hear it more than any other.
 3. Put a third of the sound budget into the hands: pour, snip, tick, crack.
-4. One composer with one taste, from the start of the project. Here he is a friend, not a service.
+4. One composer with one taste, from the start of the project. Here the composer is a friend, not a service.
 5. Amateur voices with pitch tricks are fine for a comic town.
 6. Offer calm alternatives for alarming sounds (siren, alarm).
 7. Sell music as furniture inside the game, for game money.

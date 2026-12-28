@@ -58,7 +58,7 @@ Points 6, 7, 11 to 15 were not counted one by one while reading; their numbers a
 - **For a new game:** loose bodies for everything, no punishment that lasts longer than a day, and residents who snore, hop and sulk. Violence against friends is not needed: slipping, sticking and floating give the same laugh.
 
 ### 5. One developer, a fair price, no shop inside
-- **What exactly:** 20 dollars, a free demo, free updates, votes on the next update, no purchases in the game. Written by one student; people feel they support a person.
+- **What exactly:** 20 dollars, a free demo, free updates, votes on the next update, no purchases in the game. Written by one person, who was still sitting university exams while finishing version 0.4.0 (his own words, Steam news, 2025-08-27); people feel they support a person.
 - **How often:** about 65 of 991, and many of the most helpful ones.
 - **Why it works:** everybody compares with 70-dollar games that disappoint. It turns buyers into defenders.
 - **Quotes:** "First time I buy a game and feel like I'm the one who robbed the devs." (P51, 4,052 helpful, the third most helpful review of our sample). "the best part there is no microtransactions" (P13, 781 helpful). "never played an early access game with community voting for the next update" (P300).
@@ -104,7 +104,7 @@ Points 6, 7, 11 to 15 were not counted one by one while reading; their numbers a
 - **How often:** about 20 in positive reviews; also praised inside bad ones.
 - **Why it works:** you have little, so everything counts. Both the loss (goods) and the way out (dumpster, roof) are clear.
 - **Quotes:** "I was legit proud when I pulled off a perfect run without blowing my cover." (P25). Even a refusal says: "The first few hours are a masterpiece of tension." (N676).
-- **For a new game:** the feeling is worth more than the rule. It dies when the player gets rich and the police stay the same (see 09-9), so the watcher has to grow with the player.
+- **For a new game:** the feeling is worth more than the rule. It dies when the player gets rich and the police stay the same (see 09-8), so the watcher has to grow with the player.
 
 ### 12. It explains little and respects you
 - **What exactly:** short missions, a teacher you call when you want, no arrows over everything, freedom to ignore the story.

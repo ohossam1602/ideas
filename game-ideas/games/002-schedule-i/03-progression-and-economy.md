@@ -108,7 +108,7 @@ Tent 100, soil 10, can 15, seed 30, trimmers 10, packing table 100, eight bags 8
 
 ### How much the town can spend
 
-| District | Buyers in the list | Basic money per week | 
+| District | Buyers in the list | Basic money per week |
 |---|---|---|
 | Northtown | 14 | 10,300 |
 | Westville | 10 | 7,700 |
@@ -142,7 +142,7 @@ Because each buyer has a **money** limit and not a **piece** limit, a dearer mix
 | Fancy goods | single pieces up to 10,000 | a gold bar, watches, chains, a clock, paintings |
 | Wages, example barn | 1,700 a day | 1 cleaner, 2 growers, 2 cooks, 3 carriers (set-up of PC Gamer); hiring them costs 12,500 once |
 
-**Costs do not bite.** One grower costs 200 a day and looks after eight pots. Two harvests a day are 192 pieces, plain worth 7,300 dollars (our sum). There is no rent, no tax, no repair, no spoiled stock.
+**Costs do not bite.** One grower costs 200 a day and looks after eight pots. Two harvests a day are 192 pieces, plain worth 7,300 dollars (our sum). No source we read mentions rent, tax, repairs or spoiled stock, so we take it that there are none.
 
 **Money runs out of meaning.** All large things together cost about 590,000 dollars, and a finished network can earn that in two to three game weeks, six to eight real hours (our sum). Players feel exactly this: "What is the point of making hundreds of thousands of dollars when there is nothing to buy?" (N86); "There is no upper limit money sink." (N997); a player with 10,000 or 50,000 in hand feels no difference (P551).
 
@@ -193,7 +193,7 @@ The late-game version of the same day, in a player's words (P920, summed up by u
 - The largest building has only two or three loading bays, one van per bay.
 - Laundering waits 24 minutes of real time and needs you in person.
 - The influence bar can stop you if you did things in the wrong order (N372, N446, late 2025). Since 0.4.3 (2026-02-02) you can also lower it by interrupting rivals who spray walls, a source that comes again; still, N534 (March 2026) and N775 (August 2026) saw no way on but console commands.
-- The last achievement (10 million) is "a bit tedious with just giving your dealers product and waiting for them to sell", about a week of playing (P851).
+- The 10 million achievement (Magnate) is "a bit tedious with just giving your dealers product and waiting for them to sell", about a week of playing (P851).
 
 **Numbers from our 1,991 reviews:** repetition or boredom is the most frequent complaint: about 207 of 1,000 negative reviews, and about 94 of 991 positive ones say it too.
 
@@ -227,7 +227,7 @@ The developer's own aim for the rival family was "more of a mid-to-late-game cha
 
 **What carries it:** a price at which groups of friends buy it together (our reading of about 140 co-op reviews), a demo that shows the best hours, a look and subject that make good clips, and updates that bring lapsed players back (monthly peak October 2026 with the groups update: 25,717 against 19,818 in September; Raijin).
 
-**What costs it trust:** slow or thin updates are named in about 97 of 1,000 negative reviews: "GETS BORING VERY QUICK AND THERE IS NO UPDATES" (N212), often with a guess at the millions earned. A game that sold millions is judged by a big studio's speed, even with two developers.
+**What costs it trust:** slow or thin updates are named in about 140 of 1,000 negative reviews: "GETS BORING VERY QUICK AND THERE IS NO UPDATES" (N212), often with a guess at the millions earned. A game that sold millions is judged by a big studio's speed, even with two developers.
 
 **On price, players split:** many call it worth it ("definitely worth the $20 for my playtime", P531, 189 hours); about 36 of 1,000 negative reviews say too dear for the content ("I'd do ten bucks", N125; "you could easily find on roblox", N471).
 

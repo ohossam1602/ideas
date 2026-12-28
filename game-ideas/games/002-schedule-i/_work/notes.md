@@ -324,3 +324,8 @@ TOTAL counts over 991 positive (sum of portion estimates): joke retellings ~285;
 - MIXES: 21 added in 02, 8b (80 now): PC Gamer dealer guide 11, calculator site 4, GamerBlurb 3, Gamers Heroes 2 (at the foot of its swap list), review P215 1. P200 proves Calorie-Dense to Explosive (OG Kush, donut, donut). The calculator blog's Sour Diesel chain "over $200" gives 105 in our run; no plant can pass 183 (+424%). Nine-step chains reach +404% (756 powder) in our run; the calculator's 777 is +418%.
 - DEALER GOODS against the favourites in 02, 21: costly goods meet 34 of 40 buyers, cheap ones 24; Brad Crosby's costly good only 2 of 6.
 - P171 says workers do produce while the place is not loaded; no review found that says they stop at a distance. Achievement shares do not show story progress (P746 finished with 150,000 earned).
+
+## JOINED 2026-12-28 (three versions, one manual)
+- 002 came in three times by ZIP. All three are joined; `second-version/README.md` says what came from where. All 80 mixes calculated again with the joined rule.
+- The joined text was checked by one more fresh reader: PASS, small repairs put in (`joined-check.md`). Raw reviews and pictures weren't opened again in that check.
+- STILL NOT FOUND, for an hour in the game or a PC with open web pages: the time of one run of the Mk II station, the influence mark for the next district, the full map of ambush places, the two lowest trust steps, the looks of three dealers, whether the pause menu exports saves too.
