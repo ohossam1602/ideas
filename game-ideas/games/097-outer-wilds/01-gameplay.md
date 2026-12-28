@@ -12,7 +12,7 @@
 | When the loop begins | Only after the statue in the museum has looked at you. If you fall to your death at the village before that, the run simply ends | P868, N201 |
 | Real time | Everything seen in the sky happens there and then; there are no cutscenes for it (P531). Islands thrown up by a cyclone really are in space for a moment (picture 027) | reviews |
 | Time stops | In menus. While reading and talking only if you switch it on in the options (N434, N652, N737); with the music of the end that switch no longer works (P438) | reviews |
-| Time runs faster | Dozing at a campfire; about one real minute is ten game minutes (P169). You can stop whenever you want, but no clock tells you when (N179, N439) | reviews |
+| Time runs faster | Dozing at a campfire; about one real minute is ten game minutes (P169). You can stop whenever you want. A timer counts how long you have slept (N439), but nothing says how late it is in the loop (N179) | reviews |
 
 **A loop by the minute** (pieced together from many reviews; the times are players' times, not official):
 
@@ -20,11 +20,11 @@
 |---|---|---|
 | 0:00 | You open your eyes under Giant's Deep; in its orbit something flashes: the Nomai cannon has just fired its probe and broken itself | P385, P476, P539, picture 003 |
 | 0 to 5 | The Sun Station can still be reached; after about five minutes the swelling sun swallows it | P539, N341 |
-| 0 to 8 | The deep caves of Ember Twin are open (Lakebed Cave, way to the Sunless City); then sand closes them | P539, P182, N214 |
-| first third | Sand pillar runs from Ash Twin to Ember Twin; the towers of Ash Twin come out one by one | P539 |
+| first minutes | The deep caves of Ember Twin are open (Lakebed Cave, way to the Sunless City); then sand closes them | P539, P182, N214 |
+| all the time | A sand pillar runs from Ash Twin to Ember Twin; the towers of Ash Twin come out one by one. About 15 minutes until the sand there is low, says one player (N783) | P539, N783 |
 | all the time | Meteors from Hollow's Lantern knock pieces out of Brittle Hollow; roads and bridges fall into the black hole | news 2018-08-06, P539 |
 | when it is near the sun | The ice of the comet opens and lets you in | P362, P539 |
-| late | The Tower of Quantum Knowledge falls into the black hole; one player waited 15 minutes for it (N112), another says about three minutes before the end (N25), a third speaks of 7 minutes (N689) | sources differ |
+| late | The Tower of Quantum Knowledge falls into the black hole. One player waited 15 minutes for it (N112), another 7 (N689); a third says about three minutes before the end (N25) | sources differ |
 | from about 18 | The inside of the Ash Twin Project can be reached, says one player (N283); another waited five minutes and then seven more (N103) | reviews |
 | about 20 | Sad music, red giant sun, stars going out all around | N25, P11, P575 |
 | 22 | Supernova | all |
@@ -49,6 +49,7 @@
 - **Landing camera** looks down between the legs, with a planet globe at the left and an altimeter at the right (P353, P28). Since patch 14 the ship aligns better to the ground in this mode.
 - **Damage by part:** signalscope, gravity floor, reactor, autopilot, headlights, landing camera, electric system, hull, legs (picture 019). Outside damage is repaired in the suit by holding or tapping a button at the place; it costs only time (N192, P950). The front can break off completely and there is a red **eject** button.
 - Hard landings usually work, so experienced players simply crash and jump out (P950).
+- **The ship doesn't stay by itself.** On bodies with little gravity it can slide off into space; on the Quantum Moon one jump at the wrong moment and ship and moon are both gone (N341). On Brittle Hollow the ground under it may fall (P868).
 - In the next loop the ship is whole again, so nobody needs to take care of it (N42).
 
 ## 4. The tools
@@ -57,7 +58,7 @@ You have all of them after the first ten minutes, and nothing is ever added (P42
 
 | Tool | What it does | Less obvious uses |
 |---|---|---|
-| **Scout launcher** ("Little Scout") | Fires a small camera ball that sticks where it lands, gives light, sends photos, can be called back from any distance | Shows ghost matter as sparkling crystals; marks a place on the display with its distance; tests if a hole is safe; a photo "holds" a quantum thing in place; shows where the doors in Dark Bramble lead (P353, P504, P539). A photo can also be taken without firing (P353) |
+| **Scout launcher** ("Little Scout") | Fires a small camera ball that sticks where it lands, gives light, sends photos, can be called back from any distance | Shows ghost matter, which the eye can't see (N373, N168); marks a place on the display with its distance; tests if a hole is safe; a photo "holds" a quantum thing in place; shows where the doors in Dark Bramble lead (P353, P504, P539). A photo can also be taken without firing (P353) |
 | **Signalscope** | Telescope that hears signals by direction and zooms from 1x to 7x | Finds the travellers' music, distress calls, quantum fluctuations; a white ring means less than 1,000 metres, a red one farther (P353); going within about ten metres identifies an unknown signal and saves its name (P353, P705) |
 | **Translator** | Reads Nomai spirals, scrolls and computers | First of its kind, made by you and Hal (news 2018-10-18); auto-equip can be switched off (news, patch 14) |
 | **Flashlight** | Light on the suit | Darkness is a rule too: with the light off, quantum things may move (P476, P539) |
@@ -81,7 +82,8 @@ Players must discover these laws. Each of them is told in texts, shown in an exh
    - *Sixth location:* the Quantum Moon visits the five planets and one more place. To get there you must be in its shrine at the moon's north pole.
 9. **Ghost matter** kills at a touch and is invisible to the eye; the camera shows it. The big crystals can be stepped on, the mist between them can't (N373). It dissolves or stays harmless in water, says the story (P88, P852).
 10. **Gravity crystals and floors** let you walk on walls. On Giant's Deep they also hold you to the island when it flies up (P108).
-11. **Nomai machines** obey a ball that you move by looking at it (N965, P321).
+11. **Nomai machines** obey a ball that you move by looking at it (N965, P321). At the cannon you must wait some seconds after each position until the ring of text appears; who leaves too early gets "more to explore" in the log and doesn't know why (N965).
+12. **Dark Bramble keeps its plan.** The doors lead to the same rooms in every loop, but the game never says so; one player learned it only outside the game (N831).
 
 ## 6. The ship's log
 
@@ -131,7 +133,7 @@ At first there is no button; you quit to the title or fly into the sun (N25, N71
 - Your ship can't come with you into the ring world; the log can only be read in the ship (N439). Air is breathable inside, there is a river, and you travel by raft (N962).
 - Less text: the story is told with slide reels, projectors and painted pictures (P449, picture 040).
 - Light is the main tool: you shine on switches and carry a lantern. Hold one key to focus the beam, another to conceal it (pictures 037, 038).
-- In the dark places people walk who blow out your flame when they catch you; then you are thrown out and must come back (N828, N962).
+- In the dark places people walk who blow out your flame when they catch you; then you are thrown out and must come back (N828, N962). Defenders say that clever ways round these chases exist; a critic answers that whoever plays in the logical order meets the hardest chase before learning them (N828).
 - The dam breaks late in the loop and the flood changes the valley (N962).
 - It asks you to reason backwards from results, while the base game follows steps forward (P531). Players call it more linear (P950, N704) and darker (N828, P148).
 - An option weakens the fear (P148, P531). Details in file 02, section 10.

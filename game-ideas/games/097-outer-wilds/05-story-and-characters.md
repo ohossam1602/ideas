@@ -110,7 +110,7 @@ All five play their own voice of the same tune. From far outside, or when they s
 Known only by their writings, with name before every line. You learn who works with whom, who loves whom, who jokes (P738).
 
 - **Solanum:** you read her notes from childhood to pilgrimage before you ever meet her (P950).
-- **Poke and Pye:** engineer and researcher, die in the comet. Pye's last words: "The more we know about this alien matter, the better our chances of survival" (P738, translated).
+- **Poke and Pye:** one fan describes Poke as a gifted scientist, half afraid, half brave, who made the long-lost strong warp core again and even improved it, and calls her "she" (P909, in own words). Both die in the comet; who goes there late in the game already knows them, who goes there early meets two strangers. Pye's last words: "The more we know about this alien matter, the better our chances of survival" (P738, translated).
 - **Bur** and many others argue about moon, sun and sand (picture 015).
 - The question that leads over to the end: "Does the Eye desire something from us? Could it need us in some way?" and the answer "Maybe it doesn't have to be us." (P997)
 

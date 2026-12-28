@@ -132,7 +132,7 @@
 
 ### 13. Money
 
-Price is hardly a topic: some call 25 dollars too much for a game they left after three hours (N52), others too much for a game to be played once. Linux and Mac promised to the backers never came (N1, N3). The year only on Epic made early fans angry (N1, N3, N4, N25).
+Price is hardly a topic: one calls the full price too much for what soon becomes waiting (N52), others for a game to be played once (P76). Linux and Mac promised to the backers never came (N1, N3). The year only on Epic made early fans angry (N1, N3, N4, N25).
 
 - **How often:** about five of the first 93 negatives name Epic or the crowdfunding; later hardly anybody.
 - **Why:** a promise was changed after people had paid.

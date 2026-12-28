@@ -346,4 +346,4 @@ The "x of 10 meant it" figures are rough readings of random samples (two samples
 - About 25 English place names stand only in a Chinese walkthrough; translated and marked with °.
 - Reviews contradict each other on: turning direction of the special cyclone, music after the core is taken, time at which the tower falls, first release 28 or 29 May 2019.
 - News posts were saved shortened; the end of patch 16 and of three posts from 2018 is cut.
-STATE: files 00-12 written; next: savepart, reread for contradictions, final report.
+STATE: files 00-12 written, saved with savepart, checked with gm check and gm quotes, reread, mended (small mends after the last save: 01, 02, 05, 09). Finished 2026-12-28.

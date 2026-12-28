@@ -15,7 +15,7 @@ The whole inventory: places, clues, dangers, texts, endings, achievements. The b
 | Hollow's Lantern | Its volcanic moon | Throws lava rocks at Brittle Hollow | nobody | - |
 | Giant's Deep | Green stormy ocean planet | Cyclones throw four islands into space and back | Gabbro | about double (P868) |
 | Orbital Probe Cannon° | Nomai cannon in orbit of Giant's Deep | Fires and breaks at 0:00 | nobody | none |
-| Dark Bramble | A burst ice planet full of giant thorny vines; far bigger inside than outside | Space folds: doors of light lead from room to room | Feldspar, the anglerfish | - |
+| Dark Bramble | A planet burst by giant thorny vines (P989, P53); far bigger inside than outside | Space folds: doors of light lead from room to room, the same ones in every loop (N831) | Feldspar, the anglerfish | - |
 | Interloper | A comet of ice | Opens near the sun | nobody | 0.4x |
 | Quantum Moon | Grey moon that sits now at one planet, now at another | Moves when nobody looks | Solanum | 0.4x |
 | White hole and its station | Where the black hole spits everything out | Collects the ruins of Brittle Hollow | nobody | none |
@@ -35,7 +35,7 @@ Sizes and distances: planets measure two to three kilometres (P28), one walk alo
 | Zero-g cave | Three repairs on a satellite in free fall (N685) | Hard for newcomers (P289) | Movement in space |
 | Dark Bramble seed° | A crashed seed in a smoking pit. Feldspar's harmonica comes out of it | Shoot the scout inside: its signal then comes from Dark Bramble (P539, P182) | Dark Bramble is bigger inside; Feldspar lives |
 | Quantum Grove° | A wood with a quantum shard; identify its signal with the signalscope | Ghost matter near (P539) | First natural quantum lesson |
-| Nomai mine° | Find the glowing pattern on the surface, pass the waterfall, climb; or drop in from the highest opening. Dark. A geyser blows you out again (P539) | Fall, dark water | The Nomai dug ore here, saw four-eyed water creatures and moved the mine so as not to harm them (P231, P852). In a dark water cave stands their blessing for us (P55) |
+| Nomai mine° | Find the glowing pattern on the surface, pass the waterfall, climb; or drop in from the highest opening. Dark. A geyser blows you out again (P539) | Fall, dark water | The Nomai dug ore here, saw four-eyed water creatures and moved the mine so as not to harm them (P231, P852). In a dark underwater cave stands their good wish for these creatures (P55, P107) |
 | Radio Tower and new campsite | Added with patch 1.1.8; photos of space, a printer low on black and yellow ink (P950) | - | Starting point of the add-on (P950, title of a guide) |
 | Attlerock: Esker's camp° | Trees, fire, rocking chair | - | Sends you to the lookouts |
 | Attlerock: three lunar lookouts° | Aim the signalscope at each planet and hear its musician (P539) | - | Where the travellers are |
@@ -63,7 +63,7 @@ At the start all is under sand. Then towers come out, each shaped like its targe
 
 | Tower | Leads to | Trick |
 |---|---|---|
-| Sun Tower | Sun Station | Door broken, side entrance full of cacti. Fly there at once; when the sand pillar passes, a gap opens and you walk in on the sand, above the thorns (P539, N321, N965) |
+| Sun Tower | Sun Station | Door broken, side entrance full of cacti. Fly there at once; when the sand pillar passes, a gap opens and you walk in on the sand while it just covers the thorns (P539, N321, N965) |
 | Timber Hearth tower | The mine | Trees inside: oxygen |
 | Brittle Hollow tower | Black Hole Forge | First lift the forge from below in the Hanging City |
 | Giant's Deep tower | Statue workshop | - |
@@ -106,7 +106,7 @@ One player fell in a dozen times without ever noticing the station (P667), other
 | Tower of Quantum Trials° | Inside a giant cyclone. Fly in from space through the top; find it by its quantum signal (P539) | The rule of imaging, with test rooms: once you must look at a photo instead of the thing (P868) |
 | The deep | Clouds, sea, then a current that no swimmer or slow ship passes. The one cyclone that turns the other way carries you down (P182, P539). Other ways: a very fast ship (an achievement) or an island falling on you (P950) | - |
 | The core | Electric shell. Find a jellyfish near it, leave the ship, swim up into its body between the tentacles and sink with it (P539, P182) | **Probe Tracking Module°**: coordinates of the Eye, found by probe number 9,318,054 (P88, P852) |
-| Cannon: control module° | Enter from inside the station | The launch module is badly damaged; the cannon breaks at every shot (P31) |
+| Cannon: control module° | Enter from inside the station; move the ball and wait some seconds for the text (N965) | The launch module is badly damaged; the cannon breaks at every shot (P31) |
 | Cannon: launch module° | Open to space | The tracking module lies in an ocean with an electric shell |
 
 Rain, lightning, waves, and darkness below make it the planet that fear-prone players avoid most (N626, P675).
@@ -123,6 +123,8 @@ A maze of foggy rooms; each light in the fog is either a door or the lamp of an 
 | Escape Pod 3 | Distress signal, two doors | It never got away; dead people float around it, "sad" says P667 |
 | Nomai Grave° | From the pod along the lights | A small seed; dead Nomai round it; the ship they wanted to reach lies behind a door too small for them |
 | Vessel | Shoot the scout into that small seed: now its signal leads you. Through the red door. Then don't touch any thruster: drift between the fish until the eggs, after that you may steer (P539) | Mother ship. Its warp core broke long ago. Needs core and coordinates. Must be visited twice by most players (N458) |
+
+One player saw a church with dead people through a root in there, tried for ages to get in, and read later that it is only an Easter egg (P534).
 
 With a pad you can thrust so softly that the fish don't hear it; keyboard players have only on or off (N82, N145, P705).
 
@@ -152,7 +154,7 @@ With a pad you can thrust so softly that the fish don't hear it; keyboard player
 
 ## 9. Dangers
 
-Sun, supernova; no air; fall; collision; black hole (long way back); sand that crushes; cactus thorns; cyclones, falling islands; current and depth; electricity; ghost matter; anglerfish; lava and meteors; geyser; own autopilot; own forgetfulness (P624, N976, N260). In the add-on also the dam's flood and the owl-elk.
+Sun, supernova; no air; fall; collision; black hole (long way back); sand that crushes; cactus thorns; cyclones, falling islands; current and depth; electricity; ghost matter; anglerfish; lava and meteors; geyser; a ship that slides away (N341); own autopilot; own forgetfulness (P624, N976, N260). In the add-on also the dam's flood and the owl-elk.
 
 ## 10. Echoes of the Eye
 
@@ -170,7 +172,7 @@ Many details of this add-on are thin in the saved material: about 147 of 1,997 r
 | The owl-elk | Walk in the dark, see your light. They catch you and blow out your flame: thrown out (N828, N962). One player was caught more than ten times |
 | Place names | The Stranger (N530), Endless Canyon (P970), Starlit Village (news, patch 14); in titles of guides: Hidden Gorge, Abandoned Temple, three Forbidden Archives, Sealed Vault (title only) |
 | Rules you learn | Three revelations, named only by keyword: leaving the lantern behind, the black loading screen, and dying into the dream (P950) |
-| Puzzles | Signs of five symbols to remember, a hidden path that must be walked, a certain spot to stand on (N439); lights and doors that follow power and bells (N828); lift trick in Endless Canyon: go down, put out the lights, step in from the lift (P970) |
+| Puzzles | Signs of five symbols to remember, a hidden path that must be walked, a certain spot to stand on (N439); cutting the power opens ways, hiding the lantern stops an alarm clock, candles are blown out (N828; that critic saw no logic in it); lift trick in Endless Canyon: go down, put out the lights, step in from the lift (P970) |
 | Goal | Open the sealed prison and meet **the Prisoner** (P720, P360) |
 | Effect on the base ending | One more friend at the fire (P360, P852). Play the main ending again after the add-on (P148) |
 | Fear setting | An option that weakens the frights, without changing the story (P148, P531) |
@@ -182,7 +184,7 @@ Many details of this add-on are thin in the saved material: about 147 of 1,997 r
 |---|---|---|
 | The true end | Core, Vessel, Eye, campfire | all |
 | The same with the Prisoner | Finish the add-on first | P360, P852 |
-| "YOU ARE DEAD" | Die after the core has been taken out | N773 (the player says it differently), P88 |
+| "YOU ARE DEAD" | A screen that one player met after a wrong button (N773). By the rules it fits when no loop catches you: before the statue has looked at you (P868) or after the core has been taken out (P88) | N773, P868, P88 |
 | "YOU DESTROYED THE FABRIC OF SPACETIME" | In the High Energy Lab shoot the scout into the black hole; when it comes out of the white one, pull the core before the first scout has gone in: two scouts exist (P539). Or meet yourself in the Ash Twin Project and leave the circle open (P950, P738) | picture 046 |
 | Meeting yourself | Jump into the black hole of the project at the end; in the next loop you stand there twice and can talk (P476) | not an end, but a door to one |
 | Others | Players count "six" (N704, P160) or simply several (P87, N386). Which ones make six is not listed; surviving the sun far away or staying somewhere safe without a loop is likely among them (guess) | - |
