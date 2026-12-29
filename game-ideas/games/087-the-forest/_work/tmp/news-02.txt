@@ -1,0 +1,408 @@
+For enemies, we’ve increased the chance of enemies investigating large player built bases, fixed them sometimes not being able to climb structures built over water, and stopped them from being able to see players through built walls. We also re-worked all the enemy shading and textures, making them all look more consistent, higher resolution and improving how the skin shading looks (and also drastically improved how burnt enemies appear)
+We fixed a bunch of issues with the quick select feature that was introduced last patch, you can no longer equip weapons or use consumables whilst swimming underwater, the state of your quick select items will now be remembered when you respawn and regather your backpack in multiplayer and now only equipment items will show on backpack and in shadow of character. You can now also assign regular sticks, rocks, the pouch and the repair tool to quick select slots.
+For caves we’ve added some new skull and bone pile art, fixed a bunch of places where you could fall out of caves into nothingness and fixed some sync issues between blown up walls or doors not being correctly synced for multiplayer.
+For multiplayer, we fixed a bunch of sync issues, fixed positions of tray items, fixed snow rabbits appearing incorrectly for clients, added in a missing stand up when revived animation, fixed some issues with clothing variations and more.
+This patch also includes a ton of other bug fixes and tweaks, for the full list visit: http://survivetheforest.com and https://www.facebook.com/SKSgames/posts/1598018806878890
+### 2017-02-23  V0.55c - hotfix
+Here’s a small fix for an issue with flashlights we found since the last 0.55b release
+- Fixed saving game with flashlight equipped and ignitable item in hotkey breaking lighter on load
+- Fixed saving with flashlight equipped whilst also holding an ignitable item breaking lighter on load
+### 2017-02-16  V0.55b - hotfix
+Here are some small fixes to this mornings patch release
+- Fixed some usable items such as meds or armor being infinite if added to hot select slots
+- Fixed issues with hot key items being visible whilst swimming or climbing ropes
+### 2017-02-16  V0.55
+This patch adds hotkey item selection. You can now place your backpack onto the crafting mat, and assign weapons or items to one of four slots outside of backpack which can be used for quick selection.
+For multiplayer, we improved chat visibility, and added 3 new vest and 3 new hoodie clothing variations
+We added a new late game cannibal type, these are more powerful than the regular cannibals and wear masks made from skin of plane passengers. We also added more cannibals to the villages around the world, and added a new check box for creative mode which will allow you to turn on/off enemies whenever you want.
+Along with this we fixed a bunch of bugs, especially with regards to how traps work, Added in a new bone arrow type, Improved some animations for multiplayer characters, made items in inventory easier to select by improving their collision and lots more, for the full list visit: http://survivetheforest.com and https://www.facebook.com/SKSgames/posts/1574820145865423
+### 2017-02-16  V0.55 - update
+The 0.55 patch will release early tomorrow instead of tonight due to some issues with one of the new features we’ve added.
+### 2017-02-02  V0.54b
+Here’s a small fix to the 0.54 patch we released earlier today
+- Fixed bug with some caves not loading in saved games for clients
+### 2017-02-01  v0.54
+For this patch we’ve added a new late game tribe who are harder to kill and can do more damage to the player. These are recognizable by the crosses painted on them. We’ve also given skinny enemies the ability to carry and use sticks as weapons, and regular enemies can now use any of the crafted primitive weapons in the game to attack player.
+For single player hard mode, we’ve removed inventory pausing, so you will need to get to a safe area before taking meds, or crafting items.
+In multiplayer we’ve made some big memory optimizations for clients, fixed birds not syncing correctly between players and fixed a bunch of other bugs including issues with destroyed cave walls respawning for clients and clients having issues saving and loading in caves or in the sinkhole.
+We’ve revamped the cold damage system. You will now take cold damage if freezing and standing still for 8 consecutive seconds. If you keep moving you’ll warm up slightly and won't suffer any damage. To make this clearer we have a full screen frost effect when the damage occurs, and to show visually you’re cold you’re skin will turn slightly blue and you will visibly shake. We also tweaked booze to now give you a temporary warmth boost offsetting the cold damage and frost timers.
+For bow and arrows, when the bow is fully drawn visibly the arrow will now be at full power, previously you would have to hold the arrow drawn for a longer period of time to be at full strength. We also made reloading slightly faster and added ability to light fire arrows directly from standing fires.
+Caves 1 and 3 have had a bunch of extra details added to them, and we’ve done a pass on enemy layouts and pacing in these caves. We also added some floating suitcases and floating planks to some of the water areas.
+Along with this we fixed a ton of bugs, added new art for the stealth armor and for the leaf shelter, finally actually turned on rabbits breeding in cages and lots more, for the full list check: http://survivetheforest.com and https://www.facebook.com/SKSgames/posts/1558226510858120
+### 2017-01-20  V0.53c
+Here’s another small hotfix to an issue that came up in this morning's 0.53 patch release.
+- Fixed some climbing walls not being climbable
+### 2017-01-19  V0.53b
+Here are some small fixes to the 0.53 patch we released earlier this morning.
+- Fixed repair hammer remaining visible on crafting mat if you closed inventory without removing it first
+- Fixed save game ui issue where single player games would say they were multiplayer saves (had no effect on saves themselves, only the ui text)
+- Fixed crafting recipe list only showing closest 3 valid recipes. Will now list closest 7
+- Fixed changing Steam user in the save slot window in game not properly refreshing in single player
+### 2017-01-19  V0.53
+This patch introduces the new repair hammer. Previously you would simply press E to repair damaged structures, this now requires you to first craft the repair hammer, and then hammer away at structures to repair them.
+Arrows will now consistently stick into enemies and also should hit more accurately now. Once enemies are knocked down you are able to retrieve the arrows from them. Seeing arrows stuck in some of the bigger creatures will also give you a better idea of how damaged they are.
+In hard mode, we’ve increased the chance of distorted enemies coming out and also added a new system that will allow the distorted to travel in groups, either with regulars or other distorted. This should enable more encounters where multiple strategies are needed at the same time to deal with the different enemy types. We also increased the health on leader cannibals in both normal and hard modes
+For multiplayer we’ve fixed a ton of bugs, allowed all weapons to now be shared with sharing tray, improved animations on other players and added a new leather jacket clothing variation.
+We’ve fixed some issues with cave collision and specifically with players being pushed out of the world. We’ve also added some subtle coordinates to the pause menu. If you mention the coordinate numbers when giving any bug reports about specific locations in the game world it will allow us to instantly find the area.
+For save games, we’ve added the option to view other saves on the same pc, as we have had some reports of save files missing which we hope this solves.
+Along with this there are a ton more tweaks and bug fixes, the full list can be viewed at:
+http://survivetheforest.com and https://www.facebook.com/SKSgames/posts/1543022515711853
+### 2017-01-19  V0.53 -  update
+Tonights planned 0.53 patch will release early tomorrow instead of tonight due to some last minute issues
+### 2016-12-21   V0.52b
+Here’s a small fix for a couple issues that popped up in the v0.52 release.
+- Fixed end game characters using excessive motion blur memory
+- (multiplayer) Fixed game seeming to crash/take a long time loading for clients during loading of particular scene
+### 2016-12-20  V0.52
+For this patch we’ve focused on fixing some of the bugs that have been popping up over the last few days since the 0.51 release.
+We also added a new clothing type for MP characters and a new game mode, both of which become available after completing the ending. If you’ve already completed the ending you’ll need to run through the end again to unlock these.
+We also switched the re-grow cheat mode into a checkbox that you can select from the game options menu, making it more accessible to people who don’t know the cheat exists. Ticking this will cause tree’s to slowly grow back for you whilst you sleep in game. We also made one of the distorted creatures more resistant to molotov attacks, and fixed some multiplayer issues with restarting the game after finishing the story mode, along with a few other fixes. The full list is included below.
+- A new game mode now gets unlocked at the end of the epilogue
+- A new clothing option is available in mp for players who complete the game
+- Fixed snow falling into some areas it shouldn’t
+- (multiplayer) Fix for an enemy turning invisible during transformation
+- (multiplayer) Fixed players overlapping each other in a cutscene
+- Lighter can no longer be equipped during a particular cutscene
+- (multiplayer) Fixed clients seeing additional dropped bodies
+- (multiplayer) Fixed some dropped bodies not being visible for clients
+- Fixed water source trigger appearing to not respond if trying to interact with it before the end of the re-use delay
+- Some texture memory optimizations
+- Ghost wall type switch is no longer concurrent with the regular ghost interaction trigger (both can be used at the same time, regardless of holding log or not)
+- (Multiplayer) Fixed a case of story progression getting blocked if client left the game at the wrong time
+- New gameplay option: Regrowing Trees On/Off (replaces the regrow mode cheat)
+- Added latest story items to notes chapter of book
+- Optimized memory usage of some end game animations
+- Fixed keycard doors not retaining unlocked state
+- Made boss creature more resistant to molotov attacks
+- (Multiplayer) Fixed restarting a new game lobby not working after finishing the story as host
+- (multiplayer) Fixed other player weapons sometimes being held in wrong pose when first joining a game
+### 2016-12-19  V0.52 - update
+Tonights planned 0.52 version will release early tomorrow instead of tonight due to some last minute issues.
+### 2016-12-16  V0.51b
+Here’s a small hotfix to some issues that came up in last night's patch release:
+- Fixed a case of allowing saving in one of the rooms beyond the door (a proper saving system will be added soon for this area)
+- Fixed case of some buttons not working until entering and then exiting the trigger
+- Fixed an issue with item sync on the big old hell doors
+- Fixed case of music not playing in epilogue
+Improved sync in epilogue
+- Fixed action icon staying visible during the re-use delay after using one of the new props
+- Fixed a bug with some cave rocks not appearing in some sections of caves
+- Fixed a co-op bug where players could get stuck holding a body or have held body vanish
+- Fixed a bug with using ropes to enter/exit caves that was caused by some of the new cave memory optimizations
+### 2016-12-15  V0.51
+For this patch we focused on opening up the door at the bottom of the sinkhole cave. The door is locked and you’ll need to find the keycard in order to get inside.
+Additionally, some new story items have been placed around the world, particularly in locations where you can find red paint.
+Our plan was to originally have the door be openable only once the game was fully complete however the feedback and help we’ve gotten from the community has been invaluable throughout the development of the game and so we wanted to have everyone involved in this part of the process also. Keep in mind, you should expect some bugs and possibly other issues, and may prefer to wait for a final release to play this part of the game.
+Note: You can’t currently save in areas past the door.
+We’ve also fixed some small bugs related to the other aspects of the game, the full list of which can be found at: http://survivetheforest.com and https://www.facebook.com/SKSgames/posts/1499239776756794
+### 2016-12-15  V0.51 - update
+Tonights 0.51 release is coming! We are delaying the release by 2-3 hours as we fix a last minute issue.
+If anything changes we will let everyone know as soon as possible.
+### 2016-11-18  V0.50c - hotfix
+Here’s another small hotfix to the patch released earlier in the week, this time fixing an issue with water holders.
+- Fixed old pot and water skins not being able to hold water
+### 2016-11-17  V0.50b - hotfix
+Here’s a small hotfix, fixing some issues with clients loading into multiplayer games.
+- (Multiplayer) Fixed bug when attempting to load and play an old saved game with more than 20 holes in a floor
+- (Multiplayer) Fixed a specific race condition when launching game causing client to fail to joining saved games
+### 2016-11-14  V0.50 -  Balance and bug fixing
+For this patch we’ve focused on bug fixing and some balance tweaks. It’s a small patch as most of the team is working on the bigger December 14 story update
+For hard mode we’ve made animals less common, leader mutants and pales tougher, and drastically reduced chance of knock down from heavy weapon swings. Fire damage has been lowered considerably and more so on the big mutated creatures which should make them more challenging to defeat in this mode.
+We’ve also fixed a bunch of bugs, made the explosive holder work the same as the other holders in the game, added some limits to some inventory items for balance, fixed some save/load issues, made animals run from players more consistently and lots more, for the full list visit: http://survivetheforest.com and https://www.facebook.com/SKSgames/posts/1460042754009830
+### 2016-11-04  V0.49b - hotfix
+Here’s a small fix to yesterday's patch release
+- Fixed skin rack not functioning in multiplayer games
+- Fix drying rack items remaining selectable even when player moved away from rack
+- Removed red crosses from overhead map (found photos should show location to explodable caches)
+- Fixed bug with some enemy types hits not registering
+### 2016-11-03   V0.49 - New difficulty mode, wearable paint, new weapon type, improved caches and more
+For this patch we’ve added a new weapon type. It’s in parts and constructable by finding the pieces in hidden caches around the world. We’ve also added new photo pickups to help you find these locations. You can find the photo’s hidden in caves and other areas around the forest.
+Findable red paint can now be worn by players. Whilst worn enemies may act differently towards you however rain or going into water will wash this off. We’ve also added some cave paintings to help explain why enemies might be doing this.
+We’ve added a new hard difficulty mode, and an option to choose from peaceful, normal or hard mode from the title screen. Hard mode is experimental, and we are hoping to get feedback from players if it’s too hard, or still too easy. Along with harder enemies that do more damage and will be around more often, this mode will increase the chance of the larger distorted creatures coming out, as well as making some basic survival aspects harder.
+We’ve improved more of the storage this patch, it is now possible to add items to the weapon rack without going into your inventory, and snack and medicine cabinets can now use either meds or snacks. Note - medicine and snack cupboards built in old saves won’t have this functionality, but newly built cabinets even in old saves will.
+There are also a bunch of other bug fixes, some balance tweaks and lots more, for the full list check: http://survivetheforest.com and https://www.facebook.com/SKSgames/posts/1447794908567948
+A couple weeks ago we mentioned progress on the story, but today want to give a date for the release of that content. The door at the bottom of the sinkhole cave will be openable next month, on December 14th.
+### 2016-11-02  V0.49 - Update
+The planned 0.49 patch will be released early tomorrow instead of tonight due to some last minute issues.
+### 2016-10-21  Story Update
+We wanted to give a quick update on the story progression, as we haven’t included many new story items for the last few patches.
+We have been working on the end game in the background for the last few months, however in the last few weeks it has been moved forward in priority as we try and push towards opening the door and letting players through. The team has also expanded with new animators and artists who are working solely on this section of the game.
+The original ending was planned as extremely simple and basic, however with the support we’ve received during the alpha period from players, we’ve been encouraged to expand the ending into something much larger than originally intended. It’s really important to us that the ending is special and memorable, and also ties up all those loose ends - the family on the yacht, the red man, the missing children, the mutants, the missionaries and most importantly the players missing son.
+The new content does take a lot of time to create, but we’re all really excited to share what we’ve been working on with everyone soon
+### 2016-10-20  V0.48b hotfix
+Here’s a small hotfix to this mornings patch release.
+- Fixed player bodies in multiplayer games sometimes being invisible
+- Fixed small trees appearing red/without textures or invisible on some graphics cards
+### 2016-10-20   V048 - Custom wall angle snapping, Improved multiplayer combat, New large raft, bug fixing and lots more
+For this patch we’ve fixed a lot of animation timings in multiplayer, which should make combat and a.i. reactions a lot more consistent between host and client. Previously there were delays between animation states, now the timings and transitions are much closer to what you see in singleplayer, which should result in enemies and other players looking smoother and generally more responsive.
+We also fixed a bunch of the more visible multiplayer bugs, such as players spawning in the wrong pose on the plane or still seeing other players walking around in the wrong perspective in the dead screen. We also fixed trees cut down far away from clients causing sync issues and fixed weapon upgrades not always visible to other players.
+We added a large raft model to the survival book. This larger boat has two rowing sections, designed to work in coop with multiple players where players will have to co-ordinate well to keep the boat moving fast and straight
+For building systems, we’ve added a corner snap to walls, fences, stairs and foundations. When selecting the position of a second wall piece, you’ll notice a subtle stickiness when the wall is within 45 degree angle of the previously placed wall part. You can now also snap ghost walls to previously constructed wall sections.
+We’ve improved how storage works for the drying rack, you can now add items without having to take each out of the inventory manually, and can switch which item is added by pressing the cycle item button. If you like to manually take items out however and place them, this will still work as the default item will be what you currently have in your hand. We’ve transferred this system to the fire cooking system also.
+Along with this we’ve improved the look of some plants, further improved enemy a.i pathfinding, fixed a bunch of bugs and lots more all listed at: http://survivetheforest.com and https://www.facebook.com/SKSgames/posts/1432911573389615
+### 2016-10-19  V0.48 - update
+The 0.48 patch will release tomorrow around 2pm PDT instead of tonight, due to a last minute issue with some of the new a.i fixes.
+### 2016-09-23  V0.47d - hotfix
+Here’s another small hotfix, this time solving some issues with saving and loading the new procedural vertical walls.
+- Fixed newly placed autofill walls not always saving correctly
+- Added fail safe to attempt recovering data loss in wrongly saved autofill wall chunks - Note: some walls will need to be rebuilt in game to function correctly
+### 2016-09-23  V0.47c - hotfix
+Here’s another small hotfix for last nights patch, this time fixing a save load issue.
+- Fixed bug with some save games not loading
+- Fixed plant pot showing wrong icon
+### 2016-09-22  V0.47b - hotfix
+Here’s a small hotfix for a few issues that came up overnight in the 0.47 patch.
+- Fixed cases of camera locking vertically when attempting to eat meat whilst cold
+- Fixed unlocking all ghost foundation points leaving a floating ghost behind
+- Fixed issue preventing to use manual floor & roofs placement to function as expected in some cases
+- Improved procedural wall terrain detection which was in some cases not switching to manual placement
+### 2016-09-21  V0.47 - Improved custom building, combat/a.i improvements, bug fixing and more
+For this patch we’ve made a bunch of improvements to the custom building systems. Visual feedback when placing custom foundations or walls should now be much clearer. For custom walls we have also removed the minimum length requirement and walls will place vertical logs if below the length to place horizontally.
+Advanced building of custom floors and roofs has had a total re-work and the new gizmos should make it much easier to build advanced structures. We’ve also improved how hole cutter works, both visually and allowing it to remove items placed above what you are cutting out.
+For combat we've made enemies more agile with the ability to dodge away and then counterattack immediately after getting hit by players. Parrying enemy attacks is more reliable to pull off now, and parried enemies stagger for longer to give more time for a follow up attack. Clients in multiplayer sessions can now parry enemy attacks as well. Large axes now also have a heavy attack that can cause smaller enemies to be knocked to the ground in one hit.
+We’ve also added a new profile button to the multiplayer player list so players can see each others steam profiles, added some new particles, fixed a bunch of bugs and lots more, all listed at: http://survivetheforest.com and https://www.facebook.com/SKSgames/posts/1403507076330065
+### 2016-09-09  V0.46c - hotfix
+Here is another small hotfix to yesterday's v0.46 patch release fixing some issues with upgrading and some player animation issues.
+- Fixed skinning animal animation not resetting if player is on fire
+- Fixed sitting on bench animation getting stuck if player sits whilst attacking
+- Fixed stick + cloth upgrade recipe not working when not owning bow
+- Fixed items hard to interact with in inventory at low FPS
+- Fixed twinberries pink on the crafting mat
+### 2016-09-08  V0.46b - hotfix
+Here’s a small hotfix for a couple issues in today's patch release.
+- Added option to use legacy controller system to game options menu (free move cursor)
+- Fixed some items being impossible to select in inventory with new snap controller system in old saves
+- Fixed bone & arrow baskets inverted in book
+- Player now returns to their original position when exiting chair/bench - should fix issue of players stuck in chairs built too close to tables
+- Reduced trigger range on chair so players can’t teleport across room to sitting position
+### 2016-09-08  V0.46 - Animal skinning, improved controller support, Co-op passenger plane seats, bug fixes and lots more
+For this patch we’ve added a new skin animal animation. Now instead of the skin magically popping off, you’ll see the player cutting and then retrieving either skin or meat depending on the animal type.
+For co-op players, you’ll now start the plane crash in your own seat. Host will see the same cutscene as in single player, however client players will be able to see this from a different angle.
+We’ve tried to balance gaining weight too fast by adding a calorie burning stat to the eating system. Regular exercise, including carrying logs around will increase the amount of calories you burn per day.
+For players using controllers, we’ve tried to make navigating the inventory and book easier. Using a snap system, you can flick across to choose either a weapon or book button, versus having to manually guide the pointer.
+Additionally we’ve fixed a bunch of bugs, set enemies to drown if underwater for too long, added new table and chair buildable items. We’ve also added water running over terrain when raining sounds, improved some a.i. performance and some navmesh issues as well as improved the look of some plants and lots more all listed at: http://survivetheforest.com and https://www.facebook.com/SKSgames/posts/1390939540920152
+### 2016-09-07  V0.46 - update
+Tonight's planned v0.46 build will release early tomorrow around 2pm PDT instead of tonight due to some last minute issues with one of the new features we’ve added.
+### 2016-08-19  V0.45b - hotfix
+Here is a small fix for tonight’s 0.45 release.
+- Fixed navmesh generation which was missing trees and rocks, causing enemies and animals to run through these more often.
+- Fixed bright purple stick visible in ghost rockpit
+### 2016-08-18  V0.45 - Armor mannequin, improved animal navigation, carryable dried meat, new story pickups, bug fixes and more
+This patch adds a new armor mannequin, making it possible to store different armor types for retrieval later. We also added a new alternate log and rock holder which can be toggled by hitting the R key, these store double the amount of each item.
+Dried meat can now either be eaten directly off drying rack by holding the eat key, or taken into inventory by tapping the key. This allows you to carry dried meat with you and eat it when you like.
+We worked on improving animal a.i. navigation, so deer should hopefully not run through rocks anymore. We also fixed some enemy navigation issues that should reduce cases of enemies running against walls and rocks endlessly.
+Almost every item you can hold in your right hand can now be used as a weapon! So if you want to hit someone with raw meat you now can. We also added a tiny amount of damage to thrown rocks, so if you want to throw them at each other in coop games you’ll now do a point or so of damage.
+We did a bunch of improvements to controller usage especially in menus, making it much easier to select options, start games and more using just a controller.
+Climbing axe can now be used on outside world cliffs again! There are a couple new bits of art added, including new gore models for caves, new mud models for after it rains and new mud on arm textures which should look more realistic. Items should no longer fly up into the sky when player approaches them! Some new story items and pickups have been added, along with this we also fixed a ton of bugs and more all listed at: http://survivetheforest.com and https://www.facebook.com/SKSgames/posts/1371443266203113
+### 2016-08-05  V0.44c - hotfix
+Here’s another small fix to last nights 0.44 release. Fixing a couple small bugs that came up overnight
+V0.44c:
+- Fixed dropping meat leaving a broken unusable view in inventory
+- (Multiplayer) Fixed swapping ghost tree structure as client causing it to be grabbed by host even if far away
+### 2016-08-05  V0.44b - hotfix
+Here’s a small hotfix to tonight's 0.44 build, fixing an issue with animals in vegan mode, some small controller fixes and a bug that stopped cave climbing axe from functioning.
+V.44b
+- Fixed animals not spawning in vegan mode
+- Fixed selecting ghost in book with a gamepad using “Build” or “Take” action instead of “Fire1” wrongly placing ghost even if not meeting requirements, allowing for example to place rope on ground
+- Fixed bug preventing to change gamepad input mappings
+- Fixed cave climbing axe not functioning
+### 2016-08-04  V0.44 - AI improvements, memory reductions, building improvements, skin holding racks, bug fixes and more
+For this patch we’ve done a bunch of a.i. and pathfinding improvements. Enemies will now attempt to climb structures you build, and if inside a structure, break down through the ceiling to get to you. The new pathfinding improvements also fix a bunch of issues with enemies having troubles on certain floors of custom buildings and on certain structures- along with this we’ve managed to lower memory by a few hundred megabytes for the a.i. which should result in less instances of the game crashing especially on lower memory pc’s
+For building, we’ve re-worked how anchor connections work, they should now be much easier to attach and should act more consistently. We also added the option to choose if you want elevated structures to include a rope or not -- this enables you to build bridges between tree houses and opens up a lot of possibilities for more complex tree structures. There’s also a new connected rope model, so ropes no longer just float in the air in front of structures. Building autofill feature has also had several improvements to simplify its use - it will now memorize the last setting used and prevent blocking placement when building on terrain in wrong mode.
+We also added ability for players to remove all upgrades from a weapon, as we found people could get stuck with a bunch of upgrades they didn’t want. We found and fixed a save game issue that could wipe save games both locally and on the cloud, added a new skin rack building type that allows you to store lizard, deer and rabbit skins. Added some new audio, fixed a bunch of multiplayer and single player bugs and more, the full list of changes can be viewed at:http://survivetheforest.com and https://www.facebook.com/SKSgames/posts/1359557464058360
+### 2016-07-22  V0.43c - hotfix
+Here’s another small fix for an issue with auto fill/manual placement of walls which could have issues when building over lakes or other triggers
+- Toggling between autofill and manual placement for walls, floors and roofs is now done with a simple press of the "Craft" button (instead of hold), fixes issues with other trigger breaking the toggling such as drink trigger when building over a lake
+### 2016-07-21  V0.43b - hotfix
+Here’s a small hotfix to last night's patch release, fixing an issue with the new rock and stick bags and saving/loading.
+- Fixed max amount bonus from having stick or rock bag in inventory stacking up each time a saved game is loaded
+### 2016-07-20  V0.43 - Stick and rock bags, super meds, building improvements, bug fixing and more
+For this patch we’ve added new craftable stick and rock bags. Once crafted, these will increase the amount of rocks and sticks you can carry in your inventory. Along with this we’ve also added new craftable super meds, which will restore more health and stamina than regular meds. Recipes for these can be found in the survival book.
+We’ve added autofill preview to procedural walls so they work similar to placing floors. Responsiveness when building on top of platforms/floors has been improved, and should result in less cases of structures snapping underneath you instead of on platform. On foundations, walls will now attempt to auto fill the entire floor area, not just the foundation shape as was previously the case.
+For mutant a.i. we’ve added the ability for them to attempt to eat food from drying racks, or if there is no more food hanging to destroy these racks. We also fixed some issues with a.i. running to targets they couldn’t get to and animal a.i. spawning inside player structures.
+Along with this we added some new sounds, more props to cave camp sites, fixed a ton of bugs for both single and multiplayer and more, the full list can be viewed at: http://survivetheforest.com and https://www.facebook.com/SKSgames/posts/1348570671823706
+### 2016-07-10  V0.42c
+Here’s another small hotfix, this time fixing some performance issues with some quality presets
+Note: If finding low performance on a custom preset, check the ssao value is set to off
+- Fixed some incorrect quality presets causing lower than expected performance on quality levels lower than highest
+### 2016-07-10  V0.42b
+Everyone,
+Here’s a small hotfix for a couple issues that came up in friday's patch
+- Fixed some bugs with regrow mode in multiplayer games that could cause regrown trees to vanish for client and be uncuttable for host in some cases
+- Fixed a case of player weapon getting stuck unable to swing during combat
+- Fixed player sometimes gliding when running up slopes and other objects
+### 2016-07-08  V0.42 - Tree regrow mode, multiplayer hole cutting, meat eating animations, bug fixing and more
+This patch introduces a new game mode, where trees will grow back overtime as you sleep. Type: regrowmode in the title scene to activate this mode. With it enabled, a percent of trees will grow back each time you sleep at a shelter. Sleep enough times without cutting down any trees and eventually the entire forest will be repopulated. Note - to keep a tree from regrowing in this mode, remove both the tree and the stump so that they don’t grow back inside your base.
+For multiplayer we fixed some issues where enemy a.i. would often prioritize the host player over any clients if both were nearby, and have finally gotten hole cutting working for structures in multiplayer games, it’s actually even possible to cut holes right out from under other players. We’ve blocked this action for clients if iron forest mode is enabled by host to stop unwanted renovations to your buildings by other players.
+A new meat eating animation has been added to help with immersion, and a new poison system for enemies has been added - now when hit with a poisoned arrow instead of simply taking damage they will move much slower for a short period of time - this is especially helpful for some of the game’s faster enemies.
+Sticks can now be stored in and transported in the log sled, a ton of bugs have been fixed including one where it would make it impossible to open your inventory upon loading if you had saved without the plane axe in your inventory, there have been some a.i. Improvements especially with pathfinding around villages, some new particle effects added, and lots more tweaks and fixes all listed at: http://survivetheforest.com and https://www.facebook.com/SKSgames/posts/1339380919409348
+### 2016-07-07  V0.42 - update
+Tonight's planned 0.42 release has been pushed to early tomorrow (before 1pm PDT) due to a last minute game breaking crafting bug.
+### 2016-06-23  V0.41b - hotfix
+Here’s a small hotfix fixing some of the issues that came up after yesterday's patch release
+V0.41b - hotfix
+- Fixed completing ghost tree structure causing trees of this type to keep the cut leaves when pooled/reused across the world
+- Calibrated floor & foundation floor log cost with new log size to match old cost for a given area coverage
+- Fixed loading saves with buildings ghost past ingredient requirements, it now automatically completes it (to fix rare cases of this occurring)
+- Fixed blocking while in hanging cut scene breaking animation
+- Updated navmesh in cave 2 to improve enemy pathfinding
+- Fixed boats not properly undocking when dock gets destroyed
+- Floor hole cutter now only cuts structure within the visible white rectangle area and no longer those that have been targeted and are above or below
+- Fixed roof hole breaking height calculation, causing roof shape to change when applying the cut
+- Fixed roof not calculating height properly depending on alignment with world
+- (Multiplayer) Further increased damage distortion of regular (not procedural) buildings for clients
+- (Multiplayer) Fixed bombs exploding over a foundation floor not distorting for client
+### 2016-06-22  V0.41 - Improved building visuals, Ragdoll enemies, Fish trap, Floating logs, Bug fixes and more
+For this patch we’ve remade the basic log and half log art used for custom building, we’ve kept the basic shape but improved texture look and shading. We’ve also added variations of the half log so floors no longer have a visible repeating tile and will instead pick from one of the random variations when created.
+Floor hole cutting has been massively improved, we’ve made the cut appear as a ghost outline above your built floor which makes it visually easier to see the cut and also fixes frame rate issues with cutting the colliders in real time for the preview. Floor cutter can now also be used to cut through multiple buildings at the same time.
+The survival book has had a pass on layout and readability. We’ve added color coding to the different sections to make it easier to jump to a tab based on color and to more easily identify the different buildable items. Custom building is now in blue, fires in yellow etc
+Enemies finally have ragdolls! They should now fall against rocks and cave walls in a more realistic way. (but expect some bugs)
+We’ve also added buoyancy to logs, now when they are dropped in water they will float instead of sinking to the bottom. The rabbit trap can now be converted into a fish trap if placed in water. We redid the houseboat to use the new half log art and set it up so it can now be moored at the dock. We fixed an issue with HBAO on ATI cards, improved the fire arrow system to be clearer when switching between arrows and made it so they require cloth to craft, fixed a bug where snow trees turned into normal trees when cut, along with lots more bug fixes and tweaks all listed at: http://survivetheforest.com and https://www.facebook.com/SKSgames/posts/1328295917184515
+### 2016-06-09  V.40 - Permanent death mode, Multiplayer houseboat, New building type, book bestiary and item pages, bug fixes and more
+For this patch we’ve filled out more of the survival book. The new bestiary section will contain information on the enemies as you encounter them in game giving some descriptions to make dealing with them a little easier. A New items section lists the animals and plants you find in the gameworld and ticks them off as they are discovered.
+For the houseboat we’ve added a paddle to control it’s movement. Combined with the new dock building type getting in and out of the houseboat and raft should be a lot smoother. This is now buildable and working in multiplayer also!
+A new permanent death cheat mode has been added, to play this type: rawmeatmode in title screen - this mode will permanently delete your current save game when you die and only allow you to save that game in one slot! Only recommended for those who want a much harder game.
+Enemy A.I. has seen some improvements this patch and we’ve hopefully fixed all cases of enemies being able to get into your base through solid walls although they can still leap in via trees or by jumping over rocks.
+We’ve done some cpu optimization this patch mostly related to the hud interface and how some of the lods were set up which should help those with slower processors. We also added some new audio, fixed a bunch of bugs and lots more all listed at: http://survivetheforest.com and https://www.facebook.com/SKSgames/posts/1319438061403634
+### 2016-06-08  v0.40 - Update
+Tonight's planned v0.40 build will release around 2pm tomorrow PDT (probably earlier) instead of this evening due to some last minute game breaking issues.
+### 2016-05-24  V0.39b - hotfix
+Here’s a small hotfix, fixing some small bugs that missed yesterday's patch
+- Fixed reticle for dynamite and flares shaking in distance
+- (multiplayer)Fixed explosives thrown via thrower sometimes kicking clients
+### 2016-05-23  V0.39 - Multiplayer and Single Player bug fixing, balance, tweaks and more
+For this patch we’ve focused on bug fixing and tweaks along with some small balance changes. We’ve fixed (hopefully) all cases of enemies being able to attack without actually playing an animation, fixed enemies sometimes applying double damage making the combat harder than it should be and fixed a bunch of small and big bugs with gardens, sharing tray, rain in caves, time not synced correctly for host/client, missing audio in multiplayer, and lots more all listed at : http://survivetheforest.com and https://www.facebook.com/SKSgames/posts/1307874245893349
+### 2016-05-12  V0.38b - hotfix
+Here’s a small hotfix for some issues that came up in last night's patch, as always, please continue to post your bug reports and feedback in the Discussions area of the Community Hub
+V0.38b hotfix:
+- Fixed enemy clubs duplicating when picked up
+- Fixed wall door not being respawned correctly when wall was repaired
+- Fixed missing louis crate in caves, and made breakable - now contains cloth inside and made new model/textures
+### 2016-05-11  v0.38 - Rock paths, Improved roof building, Cave balance tweaks, Moon cycles, bug fixes and lots more
+For this patch we’ve merged the floor with the wooden path, so instead of them needing to be two separate items, they will instead act differently depending on how used. Place the floor directly on the terrain and it will act like the wooden path, place it on a foundation and it will act like procedural floors. With wooden path removed, we’ve added in a new buildable procedural rock path in its place.
+Cave’s have seen some major balance tweaks this patch, from enemy placement to the location of some key items. In addition to this we’ve improved a bunch of cave collision issues, fixed a lot of pickups, improved some cave lighting, and added in some new distant cave groans/sounds
+Stars had been missing for awhile due to a conflict with the ssao, however this has now been fixed and along with this we have added moon cycles, some new animations were added to the opening plane crash, a new story item hidden deep in one of the caves, lots of balance tweaks, bug fixes and more all listed at: http://survivetheforest.com and https://www.facebook.com/SKSgames/posts/1299956030018504
+### 2016-04-28  V0.37 - New particle effects, Custom weapon upgrading, Balance tweaks, Bug fixes and lots more
+This patch introduces custom weapon upgrading - Now instead of applying tree sap and teeth to your weapon and having the items randomly placed, you are able to control completely where items go to make the weapon look how you like.
+One of the big focuses of this patch was getting in new particle effects. Blood when you hit enemies has been improved and will now show several different blood effects depending on hit. Water drips have been added to the (outside) waterfalls, and fire effects for the standing fire, basic fire and rock fire pit have all been completely redone. Snow will now fall in the upper cold parts of the map, lighter flame has been redone and the molotov cocktail now has both a liquid effect inside and a unique flame effect that moves with velocity of player.
+We’ve added some shader updates this patch. Moss will eventually grow on the plane over time. Rocks around the beach and some lakes now appear wet around the base where they meet water and our new particle shader allows effects to blend depending on viewing angle fixing lots of issues with texture sheet particle animation.
+For caves, some new passengers (lawyers) have been added to depths of Cave 6 - The Door revealed last patch has had improved textures added. We finally fixed animals vanishing for clients in multiplayer games, a bunch of audio tweaks were done and some new sounds added, along with this a ton of bug fixes and gameplay tweaks have been made, all listed at: http://survivetheforest.com and https://www.facebook.com/SKSgames/posts/1290802530933854
+### 2016-04-27  V0.37 - Patch release update
+Tonight's planned 0.37 release will release around 2pm PDT tomorrow (probably earlier) Due to a last minute bug with controller support.
+### 2016-04-06   V0.36b - hotfix
+Here’s a small hotfix for some issues with last night's patch, mostly related to the new platform building.
+- Fixed issue with some partially built platform meshes rendering on top of everything else
+- (multiplayer)Fixed platform cost being higher than it should be in some circumstances depending where placed on terrain
+- Fixed platforms red tint when not placeable
+- Fixed issue with body drop sound effect erroring causing slight stutter and missing sound
+- Fixed some issues with placement of platform breaking under some cases
+### 2016-04-06  V0.36 - New cave, Unblocked sinkhole, Side platform building, Improved options menu, New Timmy drawings, Rock thrower converted to multi-item thrower, bug fixing and lots more.
+This patch unblocks the hole at bottom of sinkhole, allowing access into a new cave below. We’ve also removed all the blocking collision from sinkhole, so you’re now free to jump down to your death, or alternatively try building a staircase downwards, or platforms using the new side platform building which can attach to cliffs without needing a foundation built.
+The rock thrower has been converted to the multi-thrower and can now throw many more items, including explosives and molotovs!
+Timmy drawings found in caves can now be collected and will be stored in inventory. After equipping them you can place them on built walls as decorations.
+We’ve also added a new multiplayer standup revive animation, smoothed out some jerky mp animations, added some new audio, fixed a ton of bugs and lots more, for the full list view: http://survivetheforest.com and https://www.facebook.com/SKSgames/posts/1274634562550651
+### 2016-03-25  v0.35d - hotfix
+Here’s another small fix for an issue with the hud disappearing when dying within a cave in single player.
+- Fix for dying inside a cave in singleplayer causing hud to vanish
+### 2016-03-25  v0.35c - hotfix
+Here’s another small hotfix for yesterday's patch, fixing some of the issues that have come up overnight.
+- Fixed issue where getting out of water after swimming could be sometimes be difficult/impossible
+- Fixed issue with virginia and possibly some other ragdolls moving around violently when killed and tanking fps
+- Blocked players from opening book whilst using catapult
+- (multiplayer)Fixed issue with invites send outside game not appearing on title screen
+- (multiplayer)Fixed dead screen not displaying correctly in co-op games
+### 2016-03-24  V0.35b - hotfix
+Here is a small fix for Bone Armor not being craftable.
+- Fixed bone armor broken in patch 0.35
+### 2016-03-24  v0.35
+This patch introduces the new defensive structure, the mini-catapult. It works best built up high and used against attacking forces, but can be built on anything. Currently it accepts rocks as ammo but by next patch should accept almost any item so if you’ve ever wanted to fire a dead fish at approaching enemies you should be able to soon.
+For big save games we’ve started optimizing how buildings are handled from a distance. Walls are the first big part of this and will now convert to a 2d textured quad from a distance improving memory and performance in large bases.
+For multiplayer, we found an issue with the display of public games in the steam lobby. Players should now see lots more public games available. We also fixed a bunch of multiplayer bugs including an issue with the item database that could drastically lower frame rate for host if host and client entered a cave together.
+Small animals such as birds and squirrels now provide small generic meat pickups when killed. Bone fence building has been improved, we’ve re-done the title screen and dead screens, made more audio tweaks, remodeled and textured the fig tree and fixed a massive list of bugs big and small. The full list can be seen at: http://survivetheforest.com and https://www.facebook.com/SKSgames/posts/1262736113740496
+### 2016-03-24  v0.35 - release update
+Tonight's planned 0.35 update will be released tomorrow at around 2pm PDT instead of this evening due to some last minute bugs.
+### 2016-03-17  Cloud saving size increased
+We’ve just increased cloud saving capacity as we were getting some reports people were running out of room with larger bases. You should now have 1gb of cloud space to save games to. This change is on the Steamworks side of things and doesn’t require an update, however you will need to restart Steam to see this change.
+### 2016-03-08  v0.34 - Defensive gate, Incendiary spears, Better sharks, deadlier Virginia, improved gardens and seed system, bug fixes and lots more.
+This patch adds the option to create a gate in the defensive wall. You can create either a half gate, or convert two chunks into one larger gate. Unlike regular doors the gates are large enough to push items such as the log sled through.
+For enemies, we’ve added a new system where they will attempt to avoid your attacks more by ducking and rolling. We’ve also changed how spawning in caves works, previously when returning to a cave all previously killed enemies would be respawned - we now save and keep track of who you have killed making it possible to totally clear out entire cave systems.
+We’ve also done a pass at improving gardens, instead of having no choice on what you can plant in the side wall planter or garden, You can now toggle which seed gets used.
+Sharks were re-worked this patch to be more deadly and giving them the ability to swim at different depths. They are also now killable. Along with this a new player die in water and tread water animations have been added.
+For multiplayer we’ve fixed a bunch of small bugs. Clients are now able to share items amongst themselves and not just with host, and we’ve fixed a bunch of issues with client item duplication.
+Our audio team is back after a short period away and has been hard at work implementing new sounds and balancing the current audio.
+Along with this we’ve also fixed a bunch of bugs, added some new art (new plane bathroom!) a new craftable item - the incendiary spear and lots more all listed at: http://survivetheforest.com and https://www.facebook.com/SKSgames/posts/1249136915100416
+### 2016-02-19  0.33d - hotfix
+Here’s another small fix for yesterday's patch, fixing an issue with the log sled in MP games.
+- (multiplayer)Fixed log sled not working correctly for host player
+### 2016-02-19  v0.33c - hotfix
+We had some reports of massive performance drops in some save games due to yesterday's patch. It turned out to be two separate issues, one with the rabbit fur boots sound dampening, and another where fires were throwing errors which can tank cpu performance. Thanks again everyone for sending us save games to help figure out the issue!
+We also fixed a couple other small issues, listed below.
+- Fixed performance issues in save games where players had rabbit fur boots.
+- Fixed clients getting kicked when foundation with fire on top is destroyed by an explosive
+- Fixed an issue with armor values for new armor system
+- Added compatibility with new system to previously equipped armor pieces
+### 2016-02-19  v0.33b - Hotfix
+Here’s a small hotfix, fixing an issue some players were having with cutting down trees in multiplayer save games after today’s patch. Thanks to everyone who provided us save games so quickly so we could find the issue!
+- Fixed issue with cutting down trees in some multiplayer save games
+### 2016-02-18  v0.33 - Bone armor, More structures destroyable, Multiplayer player name hiding, Balance, Bug fixing and lots more
+For this patch we’ve added a new armor type for players, made from cloth and bones it provides double the protection of lizard armor and looks cooler. It does have the side effect of being louder when worn so won’t be as effective for stealth.
+We’ve also gone through and made almost all buildable items destroyable. Rock walls, the log sled and raft are currently the only things you can build that can’t be destroyed (yet). Note: This only applies to newly created structures. Old saved game structures won’t be destructible.
+In multiplayer games we’ve added a new system to hide player names when players are crouching. This allows you to hide from the other players if you like to sneak around. We’re really interested to see what everyone thinks of this and how it changes players interacting with each other.
+Along with this we have added some new player hit animations for multiplayer, put in a new armor formula and balanced some systems including fire weapons and player weight. along with a bunch of single and multiplayer bug fixes and tweaks all listed at: http://survivetheforest.com and https://www.facebook.com/SKSgames/posts/1236225269724914
+### 2016-02-05  v0.32 - Lockable doors, Craftable quiver, Fur boots, Poison arrows, Improved multiplayer animations, Bug fixes and more
+For this patch we’ve added two new craftable items, the quiver which will allow you to hold more arrows and the new rabbit fur boots that will keep you warmer and lower the amount of sound you make when moving.
+Doors have had a major rework and should no longer vibrate violently when intersecting other objects. We also added door locks! These can be locked from the inside - To build a door with a lock, cycle through the wall types until the lock is facing the way you like. For custom buildings we’ve also improved the fire warmth system. Fire should now warm your entire custom home instead of just the small area around fire.
+We’ve also improved the look of the multiplayer character spine rotation and added in some better crouch animations.
+A new system has been added to improve look of weapons when pressed near surfaces. Instead of poking through collision, held weapons will now be animated away from surfaces when touching them.
+For multiplayer, we’ve been working on making the client experience feel as close to single player as possible. This patch fixes a brief flash when clients chop down a tree, fixes some glitches when dropping bodies, stops clients seeing enemies slide around occasionally when they hit the ground, and also finally found and fixed an issue with the plane crash location which in some games could stop clients being able to join at all.
+Along with this there are also a bunch of bug fixes and lots more all listed at:
+http://survivetheforest.com and https://www.facebook.com/SKSgames/posts/1227855733895201
+### 2016-02-05  v0.32 - release update
+The v0.32 build will release tomorrow around 1pm PST instead of tonight due to some last minute issues.
+### 2016-01-22  v0.31b  hotfix
+Here’s a small fix for wednesdays patch. This patch temporarily removes meat pickups from dead birds until we can better solve birds killing themselves in fires.
+We also fixed a small issue with log sled in multiplayer games.
+v0.31b hotfix:
+- (Multiplayer) Fixed bug with sled where additional logs past 8 would appear to hover in the air until log sled was released
+- Dead birds no longer provide meat
+### 2016-01-21  v0.31 - New multiplayer clothing variations, player dynamic blood!
+For this patch we’ve made more of the world's animals interactable and edible. If you’re able to kill a crocodile, you’ll now be able to gather its skin and some meat. Smaller animals such as birds and squirrels can now also be harvested for food.
+We’ve also added the ability to chop stumps! Previously you would have to use explosives to remove them and in the process probably blew yourself or half your base up.
+Visual feedback in combat has been improved by pushing further the dynamic blood feature, including in multiplayer where you can now see damage taken by your teammates. It should now be a lot clearer how injured a player character or enemy is by the amount of blood visible on them.
+On the multiplayer side we’ve added new player clothing variations, fixed an issue with blood not syncing on enemy corpses, and also implemented a sleep system. Sleep works basically the same as single player, only all players need to go to sleep at the same time.
+Along with this we’ve also made the bone fence look more unique as previously it used same formation as stick fence. We added a new ability to cut holes in roofs which should allow for even more freedom in construction, flies are now attracted to dead cannibals, we also fixed a bunch of bugs, added some new art and animation and lots more all listed at: http://survivetheforest.com and https://www.facebook.com/SKSgames/posts/1218181804862594
+### 2015-12-24  v0.30b - hotfix
+We found out that the newly released nvidia drivers were causing an issue on night sky rendering, and so this is a small fix for that issue.
+Version 0.30b hotfix:
+- Fixed bug introduced in latest nvidia drivers which could turn entire sky white at night time
+### 2015-12-23  Nvidia driver update
+The new nvidia drivers (v361.43) released on the 21st of this month, are causing a conflict with our sky shading. We’re currently working on a fix, and will let you know as soon as we have a solution.
+### 2015-12-22  v0.30 - Burnable corpses, bone fences, dynamic blood, improved snow area, new explorable yacht, multiplayer item sharing system, wall weapon decoration, enemy balance, player strength balance tweaks and lots more
+This patch makes the yacht finally explorable, and instead of having its items laid out on the deck, they are now collectable from inside.
+It’s now possible to burn enemy corpses by dropping them onto fires. After a while the bodies will turn to bone, and these bones can be used to build the new ‘Bone Fence’ building type. Or alternatively stored in the new ‘Bone basket’.
+We’ve added dynamic blood to the enemy skin shader, to give better feedback when fighting enemies and a clearer idea of when you were actually damaging them, this was especially an issue on the larger enemies where it was never really clear if all the hits you were applying were effective.
+Snow area of world has seen some big improvements, we’ve added more trees, new snowy maple, and bare maple tree variations, added new snow grass textures, more snow covered porps and improved the lighting in snow to be a little brighter.
+For multiplayer, we needed a way to share items easily between players. Building a snack cupboard or medicine cabinet isn’t the easiest system, and so we have added a new pickup to the back of the plane. The metal food tray can now be collected. In inventory combine whatever items you want to share, and equip. You can now give meds, soda, chocolate bars and some other select items to a friend in need.
+We’ve also revised the multiplayer death system. Previously your body would contain a random selection of items on death instead of the actual items you died with. We’ve changed this so the corpse is now a more accurate representation of what you died with.
+For pacing, we’ve fixed some issues where enemies could still find you regardless of if you had fires lit or not or if you were making too much noise. Find your base being attacked too often? Try putting out the fires and turning off your lighter.
+Along with this there are also a load of other fixes, changes, gameplay balance and small art tweaks, for the full list check out: http://survivetheforest.com and https://www.facebook.com/SKSgames/posts/1199992326681542
+### 2015-12-22  V0.30 - release update
+V0.30 update will release around 1pm PDT tomorrow due to some last minute fixes.
+### 2015-12-11  v0.29c - hotfix
+Here’s another small hotfix, fixing some bugs in older save games as well as a small controller bug,
+v0.29c:
+- Fixed issue with some walls or fences appearing unfinished in older save games even if they were previously completed
+- Fixed a bug with stealth icon not operating correctly in some old save games
+- Fixed hand icon not showing in book when using a gamepad
+### 2015-12-11  v0.29b - hotfix
+We found one of the last changes we did for today’s 0.29 patch had a negative effect on old save games and could break player's ability to build/finish structures in some old save games. This hotfix solves this issue.
+We also fixed an issue where some players were being swarmed by too many skinnies.
+Also as a lot was changed in v0.29 we do recommend starting a fresh game, especially if you see any strange issues.
+V0.29b:
+- Fixed some issues with some save games conflicting with latest todo list save system
+- Fixed amount of skinny enemies in some games.
+### 2015-12-10   v0.29 - Improved cave entrances, gameplay and pacing balance, book to do list and stats pages added, new bird type, player weight, strength and athleticism simulation added.
+For this patch we’re introducing a more complex version of the player survival systems. Eat too much for too long? you’ll start to put on weight and stats such as athleticism will go down. Eat too little and exercise too much, strength will eventually begin to go down. It’s important now to keep an eye on how you are eating and your energy levels as they have more gameplay impact. These new stats are available in the new ‘Stat’ page of the survival book.
+Also new to the survival book is the To Do list. The player character will write down notes for things that seem important to do as the game progresses, early on functioning as a mini tutorial - build a camp, find food, and later giving more focus to cave exploration
+Gameplay balance has had an overhaul pass this patch. We’ve made skinny cannibals weaker, giving players more chance of surviving against them early on. We’ve added a stealth visibility icon whilst crouched to help players understand when visible to enemies, and also to make clear that hiding in a bush is a perfectly fine alternative to combat.
+We’ve also tweaked how enemies find you in the world. Previously they would seem to always find you no matter what you did or where you hid. Now, there is a lower chance overall of them finding your base, however lit fires at night, or making lots of noise (such as chopping down trees) can alert enemies to your presence. If you’re finding swarms of enemies attacking your base - try putting out the fires or making less noise.

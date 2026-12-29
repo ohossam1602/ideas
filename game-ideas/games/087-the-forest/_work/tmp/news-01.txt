@@ -1,0 +1,448 @@
+### 2018-06-08  Patch 1.08
+This patch fixes an issue where some PC’s could hang for a long time on starting a new game. We also fixed an issue where some dedicated servers wouldn’t be visible to all players, as well as a bug with hard survival in multiplayer save games that would set clients to normal instead of hard, and a fix for an issue with stashing burning weapons.
+NOTE: Our dedicated servers are not compatible with Oxide. If you have this installed on your server, or your hosting company does the game may not function correctly.
+V1.08
+- Fixed issue where some PC’s could get stuck on R to load in Forest due to shader warm-up taking an extremely long time
+- DS - In game browser, fixed server request timing out before fetching all available servers (decoupled server data fetching from UI element creation, improved time to create UI elements, lowered refresh rate of the UI grid when adding new rows)
+- Fixed stashing a weapon while lighting it on fire possibly breaking the burning upgrade and also possibly leaving lighter in a state it cannot light any weapon on fire anymore
+- DS - Fixed issues with config file parameter
+- (Multiplayer) Fixed difficulty not properly synced with clients after loading a saved game
+- (Multiplayer) Discovered passengers are now preserved after dying
+### 2018-05-29  VR beta patch 2
+This patch implements some of the suggestions and ideas we’ve received since releasing the VR beta version last week. We also fixed an issue where the resolution was being applied incorrectly in VR making the game look like it was rendering lower res than it was.
+- Fixed game outputting at lower resolution than it was rendering at
+- Added VR laser pointer to interact with menus
+- New movement option added, controller based direction (direction is controlled by position of left hand) - off by default, can be set in vr option menu
+- Added physical crouching option - off by default, can be set in VR option menu
+- Added visuals for controllers in options menu and title scene
+- Hold to take items such as eating food now have a visual to give clearer idea how long you need to press (same as the 2d version)
+- Can now drop animal heads the same way as dropping bodies and logs, with trigger
+- Blocked opening inventory while holding log sled
+- Improved feel of nocking arrows
+- You can now light fires by moving your held lighter to them
+- Fire arrows can now be lit from fire stands
+- Replaced keybindings window in VR with a VR options menu
+- Fixed entire napkin not selecting the item when there’s only one on it making it easier to take items off mat (same as 2d version)
+- Added new option for auto run
+- Right hand trigger press now clicks the currently targeted UI element in menus
+- Tweaked axe swinging, you now need to swing further to damage structures
+- Now using left trigger to press buttons in book
+- Fixed adding resources to structures input sometimes not responding
+- Improved readability of options menu in game
+### 2018-05-22  VR beta hotfix 1
+Here is a patch for some of the issues that have come up in today’s VR beta release. We also saw people asking for smooth rotation and so added that option in, and changed how to drop logs/bodies.
+- Fixed VR gameplay option darkening not working correctly and setting reversed values
+- Fixed in game options screen breaking on lower quality settings due to a layer distance issue
+- Fixed issue with being unable to save game on lower quality settings
+- Fixed repair hammer not repairing structures
+- Switched drop from press downwards to trigger button when holding a body or log
+- VR - setting VR snap option to 0% now enabled free rotation using X sensitivity instead of snap
+Note: Some users have been experiencing issues with their controls not working when running the SteamVR Beta. Rolling back to the public version of SteamVR should correct this issue. We are looking into a fix.
+### 2018-05-22  The Forest VR Beta
+The Forest VR Beta
+This release adds a first pass of VR Support to The Forest. This release supports both Vive and Oculus Rift.
+Some of the highlights of the VR version include: Full bow aiming. Throwing flares by breaking the tops off them. Lighting molotovs with your lighter, full 3d inventory, and 3d book, and of course chopping down trees with touch controls, but our favourite part of this release are the caves. The caves feel claustrophobic and terrifying and the creatures at scale take on a new life.
+We’re releasing this as beta as we see VR as something really exciting but also very new. We’re trying a ton of ideas with how selection works, with how cutscenes work, with our inventory and want everyone’s ideas and feedback so we can make this the best VR experience possible.
+As it is beta, expect some bugs and technical issues. We’ll be updating this branch regularly.
+Note: First release does not have multiplayer support but that’s coming soon.
+Note: Some users have been experiencing issues with their controls not working when running the SteamVR Beta. Rolling back to the public version of SteamVR should correct this issue.
+### 2018-05-17  V1.07
+This patch fixes an issue with crashing that could occur when building tree based structures.
+Based on discussions with some hosting companies, we’ve also made some improvements to the dedicated server.
+V1.07 changelog
+- Fixed intermittent bug where birds looking for spots on high areas such as tree platforms or tree houses could get stuck in a loop and crash the game
+- Player survival stats (ie fullness) no longer update until loading in a game is completely over
+- ds - Added possibility to define a custom folder for saves, either add -savefolderpath <path> as command line parameter or use the "saveFolderPath" entry of the config file
+- ds - Added fps limiting options, set “targetFpsActive” and “targetFpsIdle” in the config file to define desired values when server has players or not
+### 2018-05-14  V1.06
+Today’s patch fixes some more issues that have come up since release. We also added an option in the gameplay tab for hosts of multiplayer games. This option gives hosts the ability to allow or block developer cheats on their servers. This doesn’t yet work with Modapi and other methods of cheating but we are planning on implementing that as a next step.
+This patch should also improve stability overall, and also updates the dedicated server fixing an issue where time calculation could get broken over time.
+V1.06 changelog
+- Fixed mouse losing focus on some multi-monitor setups
+- Fixed held map looking partially transparent when outside if using unity ssao
+- Fixed area in Cave 9 where you could climb out of cave
+- Item tooltip now accounts for item properties such as decay state to force a refresh when hovering between different inventory views of a specific item (ie: hovering from a fresh rabbit to a spoilt rabbit will properly refresh the UI)
+- Fixed bug where you could fall out of cave entrance near end of game if crouching when entering
+- Fixed bug where players couldn’t pick up new outfits if they had already previously filled up all their clothing spots
+- Fixed saving when holding the sharing tray causing issues with deleting items
+- Fixed cancelling some ghost structures with a single log added dropping 2 pickups to the ground
+- Fixed missing number amount in rabbit skin item tooltip
+- (Multiplayer) Host can now choose whether clients are allowed or not to use the built in debug console
+- DS - Fixed interval timer counting time while no player is connected
+- DS - Fixed time calculation precision issue causing time to no longer getting properly accounted for at some point
+- DS - It is now possible to choose whether clients are allowed or not to use the built in debug console, either with the "allowcheats <on|off>" entry in the config file or "-allowcheats" command line parameter
+- Fixed typo on one of the story pickups
+- Fixed issue with stealth armor value sometimes incorrect when loading a save
+- Fixed ponds and lakes appearing totally black if material quality was set to lowest
+- Fixed camcorder videos not playing correctly on 32bit machines
+Edit: Added a small additional fix
+V1.06b
+- Fixed bug with creative mode in single player not working correctly
+### 2018-05-08  V1.05
+Here’s an update, addressing some of the bugs that have come up recently and also adding in new brightness and contrast sliders.
+- Increased draw distance of target and some other small structures
+- Added new brightness/contrast sliders
+- Added in option to use legacy eye adaptation instead of dx11 eye adaptation
+- Fixed bug where disassembled upgraded stick would no longer work with cloth
+- Fixed issue with disassembling upgraded enemy club
+- Fixed upgrades on modern axe disappearing on load
+- Fixed dx9 tone mapping too dark in inventory
+- Fixed lake in snow glowing blue at night
+- Fixed drying rack showing log icon instead of stick icon in book
+- Fixed items in world placed in holders such as bones or chocolate bars visible over inventory in some rare cases depending on where player saved
+### 2018-04-30  V1.0
+Today The Forest moves from early access into a full release. It’s been a crazy ride, made possible only by the players who have supported us for the last four years. To the team here it feels like a game we all made together, us and the community. Your input suggestions and feedback has been invaluable to us.
+This version of the game adds a bunch of new stuff, from a craftable warmsuit, significant re-work of the endgame and a new alternate ending. Along with this there is a ton of cave re-work and polish and many many improvements and fixes.
+There is a lot we still want to do, and plan on heavily supporting the game moving forward. Some other big items we hope to implement soon are proper cheat controls in multiplayer and fixes to the issues that will likely come up in this release.
+Today we are also announcing our first major update to the game. The VR version of The Forest will release for free to all players of the game, on May 22. It’s the full game, with your hud on a smart watch, a full 3d inventory, and tree cutting using motion controls. We think it’s the most fun vr game we’ve ever played and can’t wait to share it with everyone.
+We know there are a couple reports of crashing and keyboard related issues that came up in the last 2 days and will aim to get fixes for those as soon as we can.
+Edit: Added a possible fix for keyboard issue & Fixed missing 32 bit build
+Edit - We just uploaded a small hotfix, fixing an issue with some players keyboards.
+Edit: Here are a few small fixes for some issues that came up since yesterday's release:
+- Effigies now unlock when sanity drops below 90 instead of below 50
+- Fixed some issues with enemies not reacting to players
+- Fixed drawn compass rose oriented wrong on map
+- Slightly altered speed from max athleticism
+- Fixed some additional keybinding issues and re-added ability to bind walkie talkie and survival book
+Edit: Added a small hotfix, improving some visual issues.
+- Fixed cases of icons in center of screen possibly overlapping in some conditions
+- Fixed draw distance setting resetting to high when previously set to very high
+- Increased sky contrast slightly, to look less washed out
+- Unity ambient occlusion type now works in backpack view
+- Fixed fire on boss monster using old fire effect
+- Fixed unity AO not darkening grass/terrain in light
+- Fixed background mountains looking blurry and low resolution at high FOV setting
+- Fallback tone mapping on cards below dx11 should now look exactly like old tonemapping from patches pre-73
+https://endnightgames.com/updates/v10
+### 2018-04-30  Pre-release patch 04
+Here’s a fix for some issues that came up last night.
+Put back in launcher to make switching resolutions easier and switching which monitor launches
+Fixed tree houses turning invisible when repaired
+Added back in a loading optimization that should speed up loading save games (should fix players getting stuck on R when loading - if issue persists let us know and send us the save games if possible)
+Options are now slightly pushed back and repositioned to properly fit in ratios other than 16/9
+Fixed issue with screen being overly bright on some machines as multiple tone mapping was applied
+Should fix some log sled issues in old saves
+Fixed range of skull light hanging
+Added back the visuals for active cheats in title screen
+Fixed missing waterskin and old pot water content status and %
+### 2018-04-30  Pre-release patch 03
+Here’s another pre-release patch fixing some issues that have come up since this mornings patch release along with some key binding and other fixes and improvements
+### 2018-04-29  Pre-Release Patch 02
+Here’s another pre-release update fixing some issues that came up in yesterday's patch.
+- Fixed some issues with repairing some structures
+- Fixed some translation issues
+- Fixed some medium presets that were incorrect and were setting the wrong quality values
+- Increased draw distance of skull light lamps
+- Fixed not being able to craft flashlight on bow
+Also, we are looking into some performance issues that were reported by some players yesterday, it would be really helpful if you could let us know your specs, graphic card and which play settings you use in the comments below so we can help fix the issue.
+### 2018-04-28  Pre-release patch
+This is our first pre-release patch, expect a few more in lead up to release as we try and fix up the last remaining issues.
+This patch contains a ton of fixes, changes, optimizations, new items, new story elements, some new buildables, and a ton of surprises we don’t want to spoil via changelog. We’ll release the full list of changes on Monday along with release.
+Oh and there’s now a locked door on the yacht.
+### 2018-04-05  V1.0 release date
+Today we are officially announcing April 30 as the release date of the PC version of ‘The Forest’
+It’s been a long journey and we’re really excited to show everyone what we have in store.
+### 2018-02-01  V0.73 and release plans
+We wanted to share our plans for moving The Forest out of early access and into a full v1.0 release. We’re aiming for a release date towards the end of April. We’ll have an exact date when we are a bit closer. On release of v1.0 the price will increase from $14.99 USD to $19.99 USD
+There are a bunch of new features we’ve been working on for v1.0, and want to give everyone an idea as to what we’re planning on shipping with. Languages and controller support will be improved and officially supported. We’re going to be adding new reasons and resources for killing the creepies. There will be a rethinking of the cold and warmth system, including a new warm suit. New buildables will be added. There will be some big performance optimizations especially for late game saves. Changes and improvements to how multiplayer save games work and along with this a bunch of dedicated server improvements. The multiplayer clothing system is being improved and expanded, with a new system to allow you to switch outfits. We’ll also give some details about a VR game mode when we are closer to release. Along with a bunch more we don’t have room to include here, we have some really crazy and fun surprises in store, especially regarding the ending and are really excited to see what people think.
+To focus on pushing this out we’re going to stop doing the smaller timed patches. To keep everyone involved in the process leading up to launch and to help ensure the release is as good as it can be, we will be putting out release candidates as we get closer to our first final.
+V0.73 patch
+Todays v0.73 patch includes a new icon grouping system. This will group icons together based on distance. Large games with lots of structures and in progress buildings will benefit the most.
+In addition there are a ton of UI fixes and improvements, and a bunch more bug fixes and tweaks, for the full list visit: http://survivetheforest.com and https://www.facebook.com/SKSgames/posts/2010519405628826
+Edit: A small hotfix v0.73b has been just been released that fixes some issues with arrows and the log sled since this patch.
+Edit: A small fix has also just been released for the Dedicated Server. This fixing an issue with autosave not functioning.
+### 2018-01-19  V0.72b - hotfix
+Here’s a hotfix to address to some issues that came up in last nights v0.72 release.
+http://steamcommunity.com/games/242760/announcements/detail/1645371339827259064
+- Fixed missing plane axe speed upgrade
+- Fixed water collector's water not visible
+- Fixed an issue with robot toy crafting
+- Fixed save system not always initializing correctly, possibly causing some player made structures to go missing such as log holders
+- Fixed players sometimes being removed from the game if rafts are destroyed while being used
+- Fixed an issue with having multiple ghost basic walls in game causing parts of the game to not work correctly
+### 2018-01-19  V0.72
+For this patch we focused on bug fixing and polish, as well as adding in a couple long requested tweaks (the log sled can now carry a full 12 logs!)
+In addition to over 100 bug fixes, we added an audio slider in options to tweak the volume of the walky talky, improved accuracy of building placement by using camera position to allow fine tuning of positions, improved the look of a bunch of buildings that were still using old logs, and added new cargo pant player variations in multiplayer.
+It’s been a long journey since our first v0.01 release on Steam. In the next few weeks we will be announcing our plan for moving the game out of early access into a v1.0 release including some hints as to some of the new features you can expect! Stay tuned.
+### 2017-12-19  V0.71b hotfix
+Here are some fixes and improvements to last weeks v0.71 release. Including some balance of the new calorie system.
+- Fixed dying with toggle crouch on causing issues in hanging cutscene
+- Fixed old saves resetting the strength stat value (if not saved over)
+- Calories system balance pass, should make weight and strength more manageable
+- Fixed dried meat eaten from inventory having the calories applied twice
+- Added calories display in stats page
+- Fixed blue berries, soda, fish, generic meat and oysters yielding wrong calories amount or having wrong displayed amount
+- Fixed crafting recipes with overlapping ingredients and different costs not completable before having done the recipes will fewer ingredients. It will now check all valid recipes and pick the completed one with highest amount of ingredients, completing ones with fewer ingredients can be achieved by having less ingredients on the crafting mat than other recipes require (ie: it is now possible to make rabbit fur boots before the small rock bag)
+- Fixed shoes vanishing when on turtle shell sled
+- Fixed colliders on tennis players being too large
+### 2017-12-15  V0.71
+This patch adds a new electrical tape pickup item. With electrical tape you can now craft the new slingshot weapon type, which uses the small rocks in world as ammo.
+Electrical tape can also be used to tape certain items together, such as taping the flashlight to the flintlock, or to the bows or chainsaw to help make those weapons more effective in caves. This crafting ingredient is also now needed for making explosives.
+To simplify crafting, you can now put more ingredients than needed on the crafting mat and they will simply be left over afterwards, instead of stopping you from crafting. This can be used to speed up crafting multiple items of the same type, for example to make molotovs, you can now add all your booze and cloth at once and fast craft as many as you have the resources for.
+We did an almost total re-work of the strength and stats system. Calories are now displayed in the inventory for each food item when you hover over them, and gaining strength, or weight or improving athleticism should seem more natural. Previously you could become overweight and it would take many in game days of barely eating to get back to a reasonable weight.
+The player base clothing models have been redone at much higher detail. This includes new t-shirt variations, and much better looking pant, shoe and shirt models along with new textures.
+The new modern arrows can be found in caves and in some of the modern yellow cases in the world. These arrows give more damage to the bows when equipped. For best use, combine with the modern bow.
+There are also a bunch of smaller fixes and improvements for the full list visit: http://survivetheforest.com and https://www.facebook.com/SKSgames/posts/1949589921721775
+It’s been a really busy month for us, in addition to the patch, we showed a ps4 version of the game at playstation experience this past weekend. It was really great to meet some fans of the game, and lots of people who played the PC version came by our booth to say hi. We announced at PSX that we will be releasing on playstation in 2018. We are currently working out the exact release date for a version 1.0 of the PC release and will announce that date in the new year.
+### 2017-11-21  V0.70c hotfix
+Here is another hotfix for last weeks v.070 release fixing an issue with exiting caves in save games.
+http://steamcommunity.com/games/242760/announcements/detail/2668808741600299074
+- Improved performance of bone chandelier
+- Fixed some cases of terrain collision not loading correctly if game was saved inside a cave
+### 2017-11-21  V0.70b hotfix
+Here is a small hotfix for some issues that came up in Friday’s v0.70 patch release.
+http://steamcommunity.com/games/242760/announcements/detail/2668808741600299074
+- Fixed drinking boiled water from pot not providing hydration
+- Fixed draw distance on lizards and rabbits being too close causing them to pop on
+- (Multiplayer)Fixed a case of enemies sometimes not spawning in caves for clients
+- (Multiplayer)Fixed a case of enemies not drowning when underwater
+- (Multiplayer)Fixed a case of in cave status staying on for clients if they exited a climbing exit whilst climbing very close behind another player
+### 2017-11-18  V0.70
+This patch adds new recipes to the stew system. Now the combination of items added to the stews has a greater effect on the bonuses they give, for example, meat cooked with herbs but without water will give more fullness, whereas mushrooms with herbs cooked in water will give a health and energy boost but only a small amount of fullness.
+We added a new animation for swimming into and out of caves. We’re hoping this fixes all issues of the game still thinking you are in a cave when exiting a swim entrance at the wrong angle which was causing lighting and tree issues as a result.
+Gamepad controls have been drastically improved. We added rumble to a bunch of the weapons (make sure xinput is on in the controller options and game is restarted to use this feature) Additionally aiming with weapons on controller has been improved, there is now more precise aiming on bows when aiming slowly compared to when aiming fast. We also re-worked the book to work better on a controller, making the selection easier and clearer and with new icons. For inventory we switched selection to left stick by default, added a new selection cursor and removed the old snap option that made selecting some items difficult.
+Some of the frustrating aspects of hard survival mode such as fullness yields and meat decay duration were set back to normal values. In this mode we reduced the amount of birds and turtles significantly to match the lower spawn rate of other animals and added a new thirst penalty to eating dried meat.
+We focused a lot on LODS, and performance this patch, moving the calculations of where trees and items are to it’s own thread which should help on CPU limited systems. We’re hoping these changes give a performance boost for most players when in the overworld. For caves we made some major improvements to how lights and props are rendered and this should provide a substantial framerate increase for most systems when inside caves.
+There are now less throwable rocks spawned in the world, and to fix an issue with players accidently picking them up when they don't want to, small rocks now take half a second to take.
+You can now fill waterskin with water from pots! We’ve also tried to make dying of thirst less annoying, with changes to both damage amounts and timing of when you take damage.
+We added new animations to the flashlight. Previously when finding a story item in a cave it would sometimes be too dark to see what it was, now the player will aim the torch at held story items. There’s also a new animation to make clearer when the torch is out of battery instead of it just returning to your inventory.
+For enemies we've tweaked their A.I. so that when the player is already surrounded by a group of enemies, other enemies that enter the area will tend to keep their distance or run away, helping to prevent cases of players being swarmed by too many cannibals especially in late game.
+The thin mushroom stump in the world can now be destroyed. Poison chunks will now be visible when applied to a melee weapons. There is some new dialogue for the end game cutscene, and we made a bunch of fixes to traps. Along with this we fixed a ton of long standing bugs in both single and multiplayer, for the full list visit: http://survivetheforest.com and https://www.facebook.com/SKSgames/posts/1914776378536463
+A
+### 2017-11-17  V0.70 update
+The v0.70 patch will release tomorrow instead of tonight, as we found a few issues right before release.
+### 2017-10-22  V0.69b hotfix
+http://steamcommunity.com/games/242760/announcements/detail/2972799169576674124
+Additionally here is a fix for some issues that came up since last night's release.
+- Fire lit weapons not setting enemies alight
+- Fixed missing arrow + jack mushroom = poison arrow recipe
+- Fixed weird visual on the held poisoned plane axe
+- Fixed stew being usable from distance when it completes if not targeting it
+- Fixed boss disappearing if player died and respawned during fight
+- (multiplayer)Fixed boss monster sometimes causing players to lock into place depending on connection issues
+### 2017-10-20  V0.69
+This patch adds a new modern bow. It’s hidden pretty deep in one of the cave systems. This bow will shoot longer and further than the crafted bow, and with more damage. To keep the crafted bow useful we’ve made it fire faster than the modern bow, but with shorter range and with less damage impact.
+The cooking pot can now cook stews, making it possible to combine meat, mushrooms and berries or any combination. Each food item has it’s plus and minuses and so experimenting with the best recipes is encouraged. A lizard stew with mushroom for example will give an energy boost whilst also filling your stomach.
+We added a new hard survival difficulty level. This mode will have less animals spawned, harsher penalties for eating poison, standing in fire, or being infected along with less suitcase spawns and some additional changes to make things harder to survive. This mode is a work in progress so let us know any suggestions you have on how we can make this more challenging for experienced players.
+We worked further on performance this patch, especially on CPU limited machines. Previously when moving through the world or rotating the camera there would be a cpu hit based on how the inventory was parented to player. We also improved the cost on gpu of certain times of day when the sun was at it’s most extreme angles causing a higher shadow rendering cost, lowered the animator cost in a bunch of places and improved performance of enemies when offscreen. For large save games we’ve begun optimizing physics and rendering to get larger bases running faster.
+We also fixed an issue with skin mask enemies appearing invisible, fixed some trap issues, improved some audio, added a first pass of blade weapon poisoning, replaced the old rusty axe art and more for the full list visit: http://survivetheforest.com and https://www.facebook.com/SKSgames/posts/1879662392047862
+### 2017-10-20  V0.69 - update
+The v0.69 update will release tomorrow instead of tonight due to a last minute issue with a new weapon we’ve added.
+### 2017-10-10  V0.68d
+Here is a hotfix to a couple new issues that were reported yesterday.
+- Fixed issues with dropping items when maximum were already held
+- Fixed some issues with items not appearing correctly on weapon racks or holders or in the catapult
+- Fixed hotkeyed items not appearing in player shadow
+### 2017-10-09  V0.68c
+Here is a hotfix to a few additional issues that came up in last weeks v0.68 release
+- Fixed weapon drifting away over time as it gets stashed and equipped back multiple times
+- Fixed reset trap filling icon still not showing up sometimes
+### 2017-10-06  V0.68b hotfix
+http://steamcommunity.com/games/242760/announcements/detail/1466343908051727513
+Additionally here is a hotfix for some issues that came up since last night's release.
+- Fixed chainsaw not working after loading a save if it was equipped while saving
+- Fixed dig ground for coins no longer working
+- Fixed killing held live rabbit not working correctly
+- Fixed passenger task not crossed off upon finding the 43rd passenger
+- Fixed repair tool continuously playing the repair complete sfx when hitting a perfectly sane foundation based structure
+- Fixed reset trap missing filling icon fail safe not working until player gets close to the trigger
+### 2017-10-06  V0.68
+This patch includes some tweaks to how armor displays. We now assign a color to each armor swatch based on the type worn. Additionally as you add more armor it now gets placed from bottom up, meaning you can easily place stronger armor like bone armor above weaker deer armor for the best defence.
+We made some tweaks to late game a.i. pacing. To counteract some players who have made it many days in, we’ve changed the way enemies explore the map to hopefully reduce instances of players getting swarmed by enemies over and over again even after having just killed a large amount of them.
+The stats page has seen some additional work, to make the stats clearer we’ve added a decimal point to strength and athleticism making it easier to see what exactly the value is at. New trending up and down arrows were added to make clearer which direction your stats are heading in. Along with this there are new UI elements for dying of thirst and hunger, these have been moved to the side of the screen instead of in the center.
+We’ve made some CPU performance improvements by removing unused right hand items from the player hierarchy at runtime. We also made the low setting for shadows in options menu disable shadow casting from the flashlight which should help on some systems.
+Nitrogen tanks in the end game part of the world can now be destroyed. These will explode and can be a handy way to help kill big enemies faster.
+We added some new art this patch, for story reasons the clothing and model of the red man has been improved, he is no longer using a generic cannibal model, but instead has his own unique assets. We also improved the look of the bloody katana, improved the textures on the sharks, and made a new front piece for the rebreather so it looks better in first person view.
+We got through a large amount of tweaks and bugs this patch, some of the highlights include a fix for not being able to finish the find passengers achievement, fixes for crocodiles not swimming, fixed issues with some animals not appearing on fire for clients in multiplayer games, switched log sled to use the storage system other structures use, made small cannibal benches and chairs breakable, Improved drinking from ponds and filling water in pots, and a fixed a ton of other small bugs, for the full list visit: http://survivetheforest.com and https://www.facebook.com/SKSgames/posts/1862637050417063
+Note: We found an issue right before release, some old traps won’t appear to be resetting, however if you hold down the reset key for 3 seconds they will reset and the new reset UI will appear.
+### 2017-09-25  V0.67c - hotfix
+Here is a hotfix to a few issues that came up in the 0.67 release last thursday.
+- Fixed strength always displayed as 1 in the stats page (underlying value was not affected)
+- Fixed camera position sometimes becoming offset if skinning an animal on an angle
+- Fixed an issue with cold armor having the possible side effect of leaving the frost effect active fullscreen
+- Fixed a specific case of toggling quickly between book and inventory that could leave the hud invisible
+### 2017-09-22  V0.67b hotfix
+http://steamcommunity.com/games/242760/announcements/detail/1473097867082161532
+In addition, here is a small hotfix for an issue that was found tonight:
+Fixed issue with players being unable to let go of log sled unless hit or taking damage.
+### 2017-09-22  V0.67
+This patch adds a new weapon holder type. This can be built by placing the weapon display structure on the ground instead of on a wall, and once built can be used to show off your favourite weapon.
+For the turtle shell sled introduced last patch, we improved the 3d model and textures, and also added proper sound design including audio for when airborne.
+In multiplayer we’ve fixed the missing sharks, as well as fixed a bunch of sync issues, including some materials not showing correctly, and some items like speared fish or fired arrows not correctly appearing for clients.
+The stats page has been worked on further based on feedback from last patch. The bars now match closer to how the hud displays values and the tutorial pages were re-done to match the new style of the rest of the book. The books tabs were also improved to better match the redesign.
+For dedicated servers, we fixed tree regrow not working, fixed water collectors not functioning and also added working ban, unban and kick options for admins of dedicated servers.
+We’ve improved the animation transitions when equipping various items and weapons, so there should be less cases of held objects overlapping when quickly switching between items.
+All fire types are now destroyable without having to be lit first, Explosive traps can now be triggered by projectile weapons, the deadfall trap has been re-worked to be wider so that it will kill more consistently. We Improved enemy textures to include more spec, some plant textures and models were improved, a new pot model was added replacing the old placeholder one, and we fixed a massive amount of bugs including an issue where killed lizards would tank the frame rate and a major crash issue that could occur in caves and on the way to the sinkhole, for the full list visit: http://survivetheforest.com and https://www.facebook.com/SKSgames/posts/1847481718599263
+### 2017-09-08  V0.66
+This patch includes an almost total redesign of the survival book. We’ve added color bands across sections to make it easier to know which section you are currently in, and also matched the hover over buttons to use this same color. Along with this the stats page has been redesigned, it should now be both easier to read and give more context to how stats relate to the HUD elements.
+A similar re-work was done across the HUD itself. We’ve kept the same basic ideas everyone is familiar with but cleaned up the look visually, with subtle gradients added to make the bars easier to understand, and cleaned up shapes that retain the same basic ideas whilst looking visually cleaner.
+The build/item tracker has been reworked to feel less jarring. Items now smoothly animate in and out instead of popping visually. We wanted to make this feel like a mental checklist players are thinking of, and so have added a strike out line as each item has its requirements filled, as if you're striking them off a list.
+We’ve changed a bunch of stuff with how collision works, and how mouse movement feels. We also added some new mouse smoothing options giving players the ability to alter this to how they prefer or turn it off completely. Along with this there has been a re-work of the cave collision making it more accurate to the 3d rendered geometry, and also how multiplayer collision works - previously clients would rely on hosts collision for ragdolls and a.i. meaning dropped bodies for clients could fall through rocks unless client was very close to host.
+Along with the collision changes, we added new head shot damage to enemies. A good projectile shot to the head of a humanoid enemy will now do much more damage than a body shot.
+Animal A.I. was improved, We made deer run further and longer from players instead of forgetting instantly they were almost just killed. We also fixed some long standing issues with animals getting stuck on walls, and some animals not catching on fire when they should. To make being killed by either a crocodile or shark clearer, we now animate the player spinning around to show what just killed them.
+It is now possible to add logs to ziplines, which should make this a useful way to transport logs across long distances. This is a first pass, we’re planning a lot more polish on this especially in multiplayer.
+You can now collect mushrooms using your pouch, and even plant them in gardens you build in caves. Poison mushrooms can now be used similar to poison berries in inventory.
+We did a pass on water collection, now pot will be properly held and also animate to scoop water up, it should also look better when placed on a fire.
+We added a new ability to turtle shells, you can now use these as makeshift sleds. This system works most effectively in the snow, and can be used as a way to make a quick exit if surrounded by enemies.
+Along with this we added some new cannibal village props, fixed some issues with loading games with an insane amount of buildings in 64 bit (over 10,000 structures!) Started in on some slow enemy CPU optimizations, balanced chainsaw weapon, improved how previous weapon selection works, improved hud performance, Improved the hole cutter to allow it to remove more items including paths and some decorations, and also prepared project for a switch to a newer unity version (which didn’t make it into this patch) and more, for the full list visit: http://survivetheforest.com and https://www.facebook.c
+### 2017-09-07   V0.66 update
+Today’s planned v0.66 patch will release tomorrow instead of tonight due to some last minute issues.
+### 2017-08-11  V0.65b
+Here’s a small hotfix fixing two issues in yesterday's 0.65 patch release.
+- Fixed defensive wall gate not buildable
+- Fixed end boss enemy spin attack not damaging clients
+### 2017-08-09  V0.65
+This patch includes a new 64 bit launcher. This will allow you to use as much ram as your hardware allows, which should be especially helpful for players with large bases, or those hosting games and running low on memory. A 32 bit exe is also still included for players on 32 bit systems.
+The flare gun now has new reload animations and sound effects, as well as an aim down sights mode. Held flare also has new sounds and animation, and flare will now be visibly sparked before being lit.
+Animals now get bloody when you hit them, with the damage being location based. This helps makes it much clearer when you have actually shot one with an arrow or have partially injured one. We also added this same system to the stewardess and some of the dead hanging bodies in the world.
+There are a ton of new props around the cannibal villages and inside some of the beach huts. New buckets, bed mats, benches, plates and chairs in an effort to make those locations feel more lived in.
+The endgame boss has had a pass at making it more difficult to fight, including being faster and attacking more often and with more variety of attacks, as well as being more aggressive in chasing down players attempting to keep their distance. In co-op mode the boss health will increase based on the amount of players in the room. In addition to these difficulty changes, the player can now re-spawn in the bed in front of the room instead of making you traverse all the way back there if you die during this encounter.
+Along with this we did some sound effect polish including lowering the volume of the chainsaw, improved textures on the skinned animals, made some fixes to the achievements we released last patch, improved controller support and lots more for the full list visit: http://survivetheforest.com and https://www.facebook.com/SKSgames/posts/1800123293335106
+### 2017-07-20  V0.64
+For this patch we added a first pass of achievements, this includes 45 so far. These should all be unlockable currently in single player, however a couple may not be fully activated in multiplayer games just yet.
+The camcorder introduced last patch now has 6 vhs tapes you can find in the world. These tapes can be watched to learn more about what might have happened before you crash landed
+The crane building now has a new rope added to it’s base. You can use this rope to bring the platform either up or down. The new machete can now be upgraded like other weapons, and has also been balanced to be more powerful against small bushes, and can even chop down trees, although it’s not the best tool for that job
+There were a couple big bugs since v0.63 that have been fixed, these include numerous issues with the logsleds, issues with spears vanishing and thirst and hunger texts getting stuck on screen.
+Localization has been improved for German, Spanish, Portuguese, Russian, Korean, Chinese and Japanese. We also added language support for Czech, Italian, Polish, Finnish, Swedish and Turkish
+Along with this we added some new audio, fixed some settings in ds games not working correctly such as enemies on/off, trees regrowing and building destruction, and fixed a bunch of small and large bugs, for the full list visit: http://survivetheforest.com and https://www.facebook.com/SKSgames/posts/1775569612457141
+### 2017-07-07   V0.63b - hotfix
+Additionally this is a small hotfix to a new issue we introduced in last night's v0.63 release.
+V0.63b hotfix
+- Fixed a bug with some languages causing P2P servers to be stuck on creating lobby screen
+- Fixed player clothing variations missing correct motion blur setting
+### 2017-07-07  V0.63 update - languages and p2p hosting
+We found an issue tonight with our experimental language settings and the v0.63 build. If you are attempting to host a p2p game, you will need to use the default english language setting.
+We will release a fix for this early tomorrow that will allow all language settings to host p2p games.
+### 2017-07-06  V0.63
+This patch adds a bunch of new buildable items, a new weapon, an improved flashlight, along with a ton of bug fixes and some big memory improvements.
+For buildings, we’ve added two types of ziplines - one that can be attached tree to tree, or tree to ground and another more complicated version that works by placing two large gates apart from each other, with the rope being procedurally created between them.
+We also added a crane type structure, which will be useful for transporting logs and other items higher up into your base or you can place this in the middle of your buildings as an elevator type system.
+A new birdhouse structure can be attached to trees, and if in an area with birds should attract birds, leaving you feathers when they fly off.
+The new custom garden, replaces the regular garden. It works the same however you can now decide the size and shape as you layout the ghost. The amount of available grow spots increases with the bigger you make it.
+We added a bunch of new small buildings also, mostly decorative, a new fireplace model, a bone chair, a chandelier, picture frames, wooden couch and a new small table
+We found a big issue with memory use and defensive walls which was causing each wall built to add substantially to the overall memory and was causing major issues in larger save games. We also found and fixed similar issues on some smaller items that were repeated frequently enough to cause memory to rise.
+For translations, we added a bunch more missing translation keys, fixed a bunch of formatting and capitalization issues, and added a first pass of spanish and simplified chinese as well as updating the portuguese translation.
+Along with this we added an aim down sight system for the flintlock, a new tactical flashlight, which replaced the old flashlight and provides way more light, added an option to change the color and opacity of ghost objects in game, added a new weapon type, and a new surprise story item pickup that will become a much bigger part of next patch. There are also a ton of bug fixes, and tweaks for the full list check: http://survivetheforest.com and https://www.facebook.com/SKSgames/posts/1757102524303850
+### 2017-06-08  V0.62
+This patch was focused on a ton of bug fixes, polish, optimizations and some anticipated dedicated server features.
+For memory, we’ve switched a bunch of items to use asset bundles. This should lower overall runtime memory, keeping unique items out of memory until needed. This should also speed up load times and help prevent out of memory crashes.
+We’ve done a ton of polish work on caves 1,2 and 4, fixing small holes, gaps you can get stuck in, floating items, and also cleaned up a bunch of item placements.
+For the UI we have continued the re-work of the options menus, reworked the assign buttons menu, added in the new style MP menu’s and added better dark backing to ingame options to make items easier to see. Additionally we made some large performance improvements on the ingame UI tutorial display which were previously using a bunch of CPU just to display message updates.
+For audio, we added in a new system that will change how things sound depending on if you are inside a built structure or outside, making the audio feel way more immersive. This is especially noticeable if you are inside a structure whilst it’s raining outside!
+We added gibbing to all animals, so now if you blow them up you get a pretty gory result. We also improved the boar and crocodile a.i. Which should make them more aggressive and dangerous. We fixed some cases of birds flying underground, and fixed all animals not reacting to thrown rocks or low damage weapons.
+Some of the building improvements include ability to now place baskets on top of built tables! Weapon racks now spawning the held weapons if the rack is destroyed, and the catapult now using the same item placement system as all other systems (you no longer need to be holding an item to place it in the thrower)
+We’ve made more progress on languages, adding partial support for Japanese, Korean and Portuguese, as well as adding full support for Chinese, German and Russian. Note: languages should still be considered experimental and there are some bugs where some keys may still appear in english at times but we hope to fix these issues soon.
+For multiplayer, we fixed a bug where suitcases would disappear if host went into a cave whilst client was outside a cave, synced sleep time to all players in a multiplayer game and added new hair variations for one of the character types.
+For dedicated servers we added the ability to launch using any existing cheats or game options, such as vegetarian mode, tree re-growing on/off etc
+Along with this there are a bunch more bug fixes and tweaks, for the full list visit:
+http://survivetheforest.com and https://www.facebook.com/SKSgames/posts/1717625421584894
+### 2017-06-07  V0.62 patch update
+The v0.62 patch will release early tomorrow instead of tonight as we found some last minute issues.
+### 2017-05-19  V0.61C Hotfix
+This hotfix should fix all the issues from today's 0.61 patch. MP games and save games should all be back to normal. Issues such as not being able to chop trees, or not seeing items in MP games should all be fixed with this update.
+- Fixed a host of issues in some MP games that had rope traps built in them, including some item holders not working and trees not being cuttable.
+NOTE: The dedicated server tool has also been updated. If you are running a dedicated server, make sure you update it to have these fixes available to players on your server
+### 2017-05-19  V0.61 - fix update
+We found a major issue that is causing problems with people's games in MP. We thought the 61B hotfix would solve it, however any games that still have rope traps in them can still have this bug.
+We are running out a new fix for this and will release in the next hour or so.
+Once this new fix is out, all old save games should work normally again.
+### 2017-05-19  v0.61B
+Here is a small patch that fixes some issues in today's 0.61 release.
+- Fixed issue with regrowing trees in MP games causes them in some saves to not be cuttable on load
+- Fixed issue with foundation ghosts not working correctly for clients
+- Fixed some issues with storage and water holders for clients in some saves
+- Fixed a bunch of MP related issue due to a bug with itemID numbers that broke in the 0.61 patch release
+### 2017-05-18  V0.61
+This patch focuses on bug fixing and polish of a bunch of existing systems. We also made some big memory improvements, and continued fixes for dedicated servers. You’ll need to get the latest dedicated server build in order for games to be compatible with this release.
+Dedicated servers now use Steam server authentication. This allows you to now see the number of players in each server before joining. We fixed a bunch of issues with repairing structures in dedicated servers, and also some issues with running a server and client on the same machine.
+For the translations introduced last patch, we have fixed a bunch of positioning issues, and added a first pass at a way to translate the survival book itself. We’ve also behind the scenes been preparing for a switch to new font types per language, so that all languages will be possible. Once the new font system is in, we have a bunch of translations ready to release.
+For user interface, we continued replacing old icons with the newly designed icons for a bunch of in-world objects. We also made progress on a redesign of the title screen, and options menu’s. We also now show the day on saved game, so when saving you have a better idea which file you are updating.
+For balance, one issue we’ve had since adding hot key items, is the possibility for players to spam healing items whilst in combat. We’ve added in a healing slow down to this. Take a med, it will now instantly show you how much it will heal, but the actual healing will crawl up to the full amount. In hard mode we have made this speed significantly slower. Chainsaw was made a lot more powerful against enemies, and we fixed some fuel exploits. For traps, we increased the chances of enemies being caught by both the deadfall and happy birthday traps! As they would often just run past them or avoid them making them not very useful against regular cannibals.
+For multiplayer, we’ve added 4 new hair variations for one of the character types and smoothed out the movement of animals for coop client players.
+There are also a bunch of bug fixes, new hair models for the female cannibal, a bunch of small polish fixes for building placement and lots more, for the full list please visit: http://survivetheforest.com and https://www.facebook.com/SKSgames/posts/1690691184278318
+We’ve set the next patch to around 20 days from now, as we’re planning v0.62 to be a pretty big patch release!
+### 2017-05-18  v0.61 - Patch update
+Tonights patch (v61) will release early tomorrow instead of tonight as we found a major animation issue with some of our new memory optimizations right before hitting release.
+Release should be pretty early tomorrow, will keep everyone updated if that changes.
+### 2017-05-04  v0.60b - hotfix
+Here’s a small fix to last nights patch release, fixing an issue where buildings in saved games would appear to need repairs even if they were not damaged.
+There is also an update to the dedicated server tool, which will need to be updated for this fix to work on dedicated servers.
+Note: the Defensive wall and water collectors have higher HP now than previously, so if you have a save with them you’ll still need to repair them to their new higher HP.
+- Prevented repair system from wrongly prompting player for repair in the event of having deprecated HP data in old saves
+### 2017-05-04  V0.60
+This patch we’ve added a major new weapon/tool! You’ll find it hidden in one of the caves.
+We’ve also added new loading screens, and the first pass of localization. This should be considered experimental for now, as it only contains french language and is not yet complete.
+For multiplayer - this patch adds a bunch of new clothing variations. An open hood, new shirts, a new jacket variation and new toques to randomly add variation to the different players.
+You can now run dedicated servers without needing the steam client, a guide for this can be found at: http://steamcommunity.com/sharedfiles/filedetails/?id=907906289 We also fixed some additional issues with dedicated servers, and improved how saving works in larger games. You’ll need to restart your servers with the latest version to be compatible with this patch release.
+### 2017-04-20  V0.59b hotfix
+Here’s a small hotfix, addressing some issues with dedicated servers and also fixing an issue with some furniture and buildings disappearing when saving/loading. The fix for vanishing structures isn’t retroactive, but will stop it occurring if you rebuild those items.
+If you have a dedicated server up currently, it will be necessary to update both the dedicated server tool and your game build to the latest and restart the server.
+- Fixed a bug where some structures would vanish on loading games
+- DS - Added a version check to servers. This will inform players if the dedicated server they are attempting to join is from a different release than the current build they are using. Players who see this message should make sure their game is up to date, or alternatively try a different server as server may not be up to date
+- DS - Connecting to a dedicated server now shows a client connecting message during the initial stages
+- DS - When attempting to connect to a server that is not configured correctly, players will now receive an error message and be returned to title screen
+- DS - Join server button on dedicated server has been renamed from ‘new’ to ‘join’
+- DS - Fixed basic fires not lightable by clients after loading into games
+- DS - Prevented dedicated server from saving quality presets
+- DS - Player list in game now shows amount of players in game
+### 2017-04-18  V0.59 - dedicated server update
+The dedicated server tool should now be visible from the tools menu in steam. For instructions on how to set up a dedicated server, there is a guide at: http://steamcommunity.com/sharedfiles/filedetails/?id=907906289
+For your launched dedicated server to work, a valid configuration is mandatory, default setup will not work.
+We are currently working through lots of issues with dedicated servers and so still recommend most players continue to play regular P2P multiplayer whilst the issues are ironed out. In particular clients may experience black screens when attempting to join servers that are not correctly configured and player counts are not currently available.
+### 2017-04-18   V0.59 Update
+There seems to be an issue with the dedicated server tool we have just released being visible and available for download for players. We are currently looking into the issue and will update everyone when we have more information.
+### 2017-04-18  V0.59
+This is a small patch release adding support for players to create their own dedicated servers. We’ve set the dedicated server tool to release at 6pm PDT, however the patch of the main game to work with the tool should be released now.
+As this is a first pass, it should be considered highly experimental. For the majority of players we recommend continuing to play the game in peer 2 peer mode whilst the final issues with dedicated server functionality are ironed out.
+For detailed information about how to set up your own server, visit: http://steamcommunity.com/sharedfiles/filedetails/?id=907906289
+V0.59
+- Added experimental support for players to host their own dedicated servers
+- Added new dedicated server tool (downloadable via tools menu in steam)
+- Fixed grabbing a sled partially in water sometimes resulting in all following interactions no longer working
+### 2017-04-13  V0.58b hotfix
+Here’s a small fix to a couple issues that came up in yesterday's 0.58 release
+- Optimized rain collision settings
+- Fixed issues where players could end up in sky when climbing ropes
+- Fixed an issue with item duplication which would also cause issues with hud
+### 2017-04-12  V0.58
+This patch continues the icon re-work introduced a few patches ago. Building construction icons have now been replaced with 3d versions that appear at location you enter a structures trigger. These changes also include clearer icons for rotating structures, better looking custom building icons and more. Stealth icon was also re-worked, now the eye will appear either unfilled or filled when you are visible/out in the open. We also adjusted stealth values, being in a bush should now make you more hidden than before and being in the open with a light source out will make you more visible. Enemy a.i. Has also been modified to now see your flashlight at night.
+For cave’s we’ve added new drip particle effects, there are also new rain particles using a refractive shader and a few other missing particle effects have been added
+The placeholder boar model has been replaced with a newly made model/texture! We also added some new multiplayer hair variations in. Along with this we fixed a bunch of player, multiplayer and enemy bugs for the full list go to: http://survivetheforest.com and https://www.facebook.com/SKSgames/posts/1642575039089933
+We planned to include dedicated server support this patch, but had some last minute issues. We have set next patch to be much shorter than our usual 2 week cycle and plan to release a first pass of dedicated server support then.
+### 2017-04-11  v0.58 - update
+Tonights planned 0.58 release will be out early tomorrow instead of tonight as we fix up some last minute issues
+### 2017-03-27  V0.57c hotfix
+Here’s a small hotfix for some issues that came up in last weeks 0.57 release
+- Fixed crocodiles duplicating when killed
+- Fixed first flight attendent spoken line missing
+- Fixed garden not showing any UI when owning a single seed type
+- Fixed distorted enemies continuously duplicating in traps
+- Fixed rabbits not takable from traps
+- Large traps now all damage creepies
+### 2017-03-23  V0.57b hotfix
+Here are some small fixes for this morning's patch release.
+- (multiplayer)Fixed skinny females appearing without color detail for clients in some cases
+- Improved distance noose trap and fixed a bug with duplicating bodies on the noose trap
+- Fixed metal door weight not considering the max amount bonus of craftable bags and thus preventing to gather back sticks and rocks past the base limit of each item
+### 2017-03-23  V0.57
+For this patch we’ve re-worked the UI interface for all fires, gardens and item holders. You can now cycle through these by pressing R and see the items that are coming up next. This change includes new pickup icons for most of the items in the game.
+For home icons, we’ve added the ability to change their color, and also the ability to turn each off individually. If you have a lot of buildings with lots of shelters or beds built you can now toggle which display an icon and what color they show.
+For multiplayer characters, we’ve added a new cloth blood shader, which allows blood to visibly seep through extra worn clothing such as jackets or the suit. Random selection of player characters has been altered to ensure players see more variety in types when respawning, and a new hair shader has been added to one of the multiplayer character types, along with new hair models and textures.
+We improved the enemy ai around player built structures. They can now spot you through windows, and if they see you run inside a structure they will more often attempt to break down the door to get to you.
+For tree cutting, we matched all cut models to the actual tree, so instead of seeing cut sections appear separate from the main tree model, it should now look mostly seamless.
+We did some audio polish, adding in some missing sounds for crows, mixing the opening plane crash audio to play in surround sound, added a new skin animal sound effect, and balanced lots of the audio in different parts of the world.
+There are some new particles added for cave waterfalls, and also for underwater particular matter. Along with this we improved the look of some of the particles we introduced last patch and also added new snow dust when you hit a plant in the snowy area.
+Along with this there are also a bunch of bug fixes, for the full list visit:http://survivetheforest.com and https://www.facebook.com/SKSgames/posts/1616130421734395
+### 2017-03-22  V0.57 - update
+Tonights planned 0.57 patch will release early tomorrow instead of tonight due to some last minute issues
+### 2017-03-13  V56c - hotfix
+Here is another small memory fix. This time lowering the amount of memory used by initializing the save game screen.
+As a result of this change, old save games will no longer display the difficulty text, until you open and re-save them.
+- Fixed excessive memory when opening save menu which could often result in out of memory crashes when saving.
+### 2017-03-13  V56b - hotfix
+Here’s a small hotfix, improving some memory usage in the 0.56 release
+- Some texture/memory optimizations
+- Optimized building construction icons management
+- Removed some enemy script logging
+### 2017-03-08  V0.56
+This patch adds a bunch of new particle FX to the game. Feet will now kick up dust, sand, snow or leaves when you walk on those surfaces. Rabbits and squirrels will kick up snow when they run. We also added some new particles for when cutting trees, and redid the flare, dynamite and lit stick particle effects. We also fixed a long standing bug with how particles are rendered, which was previously stopping most particles from receiving color grading and glow effects.

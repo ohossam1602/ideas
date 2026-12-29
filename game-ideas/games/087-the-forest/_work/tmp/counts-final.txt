@@ -1,0 +1,34 @@
+== D01 swarms: 44 of 1000 = 4% (early access 10); other side 38
+== D02 base useless or smashed: 45 of 1000 = 4% (early access 5); other side 23
+== D03 caves dark, maze, too much of it: 59 of 1000 = 6% (early access 2); other side 53
+== D04 no guidance: 60 of 1000 = 6% (early access 12); other side 44
+== D05 bugs and crashes: 372 of 1000 = 37% (early access 117); other side 255
+== D06 save or progress lost: 52 of 1000 = 5% (early access 13); other side 12
+== D07 other players: cheats, kicks, griefing: 27 of 1000 = 3% (early access 4); other side 20
+== D08 connection and co-op faults: 72 of 1000 = 7% (early access 20); other side 36
+== D09 unfinished, slow or dropped: 77 of 1000 = 8% (early access 24); other side 34
+== D10 boring, repetitive or empty: 186 of 1000 = 19% (early access 48); other side 62
+== D11 combat: 52 of 1000 = 5% (early access 5); other side 12
+== D12 grind: logs, sticks, carry limits: 41 of 1000 = 4% (early access 9); other side 65
+== D13 controls, inventory, interface: 33 of 1000 = 3% (early access 2); other side 5
+== D14 performance: 86 of 1000 = 9% (early access 33); other side 67
+== D15 survival too easy, no stakes: 28 of 1000 = 3% (early access 6); other side 20
+== D16 story or ending: 69 of 1000 = 7% (early access 13); other side 51
+== D17 death costs too much, far respawn: 26 of 1000 = 3% (early access 5); other side 12
+== D18 VR: 16 of 1000 = 2% (early access 0); other side 12
+== D19 price or regional price: 30 of 1000 = 3% (early access 10); other side 14
+== D20 motion sickness, eye strain: 12 of 1000 = 1% (early access 1); other side 19
+== L01 better with friends: 443 of 987 = 45% (early access 135); other side 389
+== L02 fear and atmosphere: 369 of 987 = 37% (early access 128); other side 182
+== L03 enemy behaviour: 62 of 987 = 6% (early access 25); other side 16
+== L04 building freedom: 106 of 987 = 11% (early access 36); other side 77
+== L05 looks: 231 of 987 = 23% (early access 81); other side 133
+== L06 story and ending: 121 of 987 = 12% (early access 24); other side 79
+== L07 caves and exploring: 347 of 987 = 35% (early access 126); other side 278
+== L08 crafting, bag and book: 218 of 987 = 22% (early access 94); other side 180
+== L09 price: 155 of 987 = 16% (early access 41); other side 87
+== L10 makers and updates: 196 of 987 = 20% (early access 110); other side 205
+== L11 felling trees: 123 of 987 = 12% (early access 45); other side 62
+== L12 sound and music: 146 of 987 = 15% (early access 42); other side 48
+== L13 dark humour: eating cannibals, forgetting the son: 161 of 987 = 16% (early access 47); other side 51
+== L14 memories, played over years: 49 of 987 = 5% (early access 7); other side 17

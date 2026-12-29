@@ -1,0 +1,590 @@
+Additionally there’s some new art, some new plane audio during crash, and lots of other improvements, fixes and additions all listed at:
+http://survivetheforest.com and https://www.facebook.com/SKSgames/posts/1193312384016203
+Although previous save games should all continue to work fine, we recommend starting a fresh game this patch release due to the balance changes made.
+### 2015-12-09  V0.29 patch update
+The 0.29 patch release is pretty massive! It’s going to be releasing tomorrow at 2pm PST instead of tonight due to some last minute fixes we’re working on getting in.
+### 2015-11-29  v0.28d - hotfix
+Over the last few days we’ve been reading feedback about the new dynamite enemy type as well as playtesting here and finding that he really isn't fair or fun in his current state. This hotfix removes him until we can work out how to make him fun/challenging but not frustrating.
+We also reduced chance of fire enemy type spawning.
+V0.28d:
+- Disabled dynamite mutant spawning
+- Lowered chance of fire mutant spawning
+### 2015-11-25  v0.28 - hotfix
+Here’s another small hotfix to last night's v0.28 release, this time fixing some saving/loading issues with map and manifest and improving balance on new dynamite cannibal (Sorry guys if he destroyed your bases!!)
+v0.28c - hotfix:
+- (balance)Fixed rate of dynamite cannibal type spawning.
+- (balance)Lowered amount of ammo and frequency of dynamite man attacks
+- Fixed cave map not loading correctly when save was done in the outside world
+- Fixed passenger manifest not loading correctly with saves done in previous versions
+### 2015-11-25  v0.28b - hotfix
+Here’s a small hotfix for two issues that turned up in last night's v0.28 release
+v0.28b - hotfix:
+- (multiplayer) Fixed bug where after dying in a loaded game and being revived you would be unable to interact with some world items
+- Fixed plane missing collision in save games
+### 2015-11-24  V0.28 - Removable stumps! new leaf fire trap, new molotov trap, new passenger manifest system (find the missing passengers), dynamite enemy type, arrow basket, rock fall tree trap, cave fixes, hanging cave bats and lots more!
+This patch finally allows players to remove leftover tree stumps. Simply place a bomb on a stump and stand back.
+We’re also introducing the passenger manifest system. Once collected this can be used to keep track of the missing plane passengers you find in the world. This is a first pass at this system - currently some bodies may not register correctly
+Additionally 3 new traps, an arrow basket, a new enemy type, cave bats, new improved looking tree trunks and lots more, all listed at:
+http://survivetheforest.com and https://www.facebook.com/SKSgames/posts/1184948778185897
+### 2015-11-12  V0.27 - New cave Map,  Animal head trophies, Balance, Improved mp combat, New decorations, Tennis racket weapon, Better ambient lighting, Fixed windows 10 audio bug and more
+This patch introduces a new version of the cave map - this should make exploring caves a lot clearer, and help you keep track of which caves have been uncovered.
+Along with some new home decorations, is a new head mount building type. Want to kill a deer and mount its head on your wall? Now you can.
+We have also added a bunch of balance tweaks, getting hungry will take slightly longer, reviving a friend in multiplayer no longer requires you have medicine, axes are a little bit stronger and we added some tweaks to how low player health is handled. Check the full changelog for more information on this, along with the other fixes/changes we made this patch which include some new art, new spherical harmonics ambient lighting, Improvements to performance of large multiplayer saved games, new sounds, and lots more at: http://survivetheforest.com and https://www.facebook.com/SKSgames/posts/1178367575510684
+### 2015-10-27  v0.26d - balance pass
+Here’s another small patch, mostly focused on improving some balance issues, along with fixing some bugs.
+v0.26d:
+- (multiplayer - balance)In general you will now see smaller groups of enemies early on, with size of groups increasing overtime
+- (multiplayer) Lowered chance of enemies finding players straight after plane crash
+- (multiplayer) Fixed some bugs with enemy spawn amounts, all types of mutants should appear after enough time has passed
+- (multiplayer)Fixed player_net faces looking too shiny and some arms not matching look of face
+- (balance) Slightly lowered how much damage enemies do to player
+- (balance) Old food that’s still edible now gives some health instead of none (previously only fresh food gave any health)
+- Increased custom effigy base range and per limb and torso bonus range
+- Fixed some glitches in enemy effigy effect reactions
+- Slightly higher damage from fire to all mutants
+- Fixed player sometimes losing armor even when blocking
+- Reduced overall block damage amount slightly
+- Fixed a case of save with bridge not loading
+- Fixed some bark having incorrectly scaled textures/and overly broken moss look
+- Fixed large missing piece in cave1
+- Fixed case of partially built treehouses causing issue on loaded games/inability to add items to them or complete them due to them using the old stairs ghost model
+### 2015-10-27  v0.26c - hotfix
+here’s another small hotfix, this time fixing a small issue introduced in previous hotfix!
+v0.26c:
+- Fixed issue with saving a game if no previous save game existed
+- Fixed ghost building rotation speed really high when using a gamepad
+### 2015-10-26  v0.26b - Fix for missing mp kick menu
+Here’s a small fix for the missing multiplayer host menu, which allows host to kick/ban players and which got lost in last update!
+We also improved how rock wall building works, and fixed some issues with multiplayer save games.
+v0.26b Hotfix
+- Fixed invisible buttons in MP player list stopping hosts from being able to kick/ban players
+- Each ghost rock fence visible model now costs 1 rock and no longer fills the whole chunk at once
+- Fixed all ghost walls and fences first locked point position being offset from placing model
+- Fixed following area not available message not showing up in sinkhole
+- (multiplayer) Fixed loading save file with custom rope sometimes breaking loading
+- (multiplayer) Fixed loading save file with fires erroring
+- Fixed energy mix staying on crafting mat when closing inventory without removing it first
+- Empty save slot can no longer be clicked to load from
+### 2015-10-23  V0.26 -  Improved gardens, co-op rafts, multiplayer improvements and lots more
+For this patch we’ve totally re-done how enemy and player animations are synced in multiplayer which should both improve animation accuracy and lower cpu usage. We’ve also fixed some issues with enemy combat in multiplayer games being too easy compared to single player, and worked on some enemy balance which should make things more challenging with multiple players.
+We’ve taken a pass at overhauling the garden system. Planting should now make much more sense as little dirt piles appear for each seed you plant. Plants now grow in size over time, so leaving plants for awhile before harvesting is a good idea.
+The snow area of the world has had some improvements, including some new snow covered props, snow rabbits and some gameplay tweaks to when you get cold.
+All trees now work with the new wind system, new sound effects have been added for some of the creepy mutants, a bunch of multiplayer and single player bugs were fixed, some new props, some new animations and more for the full changelog view:
+http://survivetheforest.com and https://www.facebook.com/SKSgames/posts/1169112883102820
+### 2015-10-22  v0.26 patch update!
+Tonight's planned update will release Tomorrow at 3pm PDT due to some last minute fixes we’re working on getting in.
+### 2015-10-09  v0.25b part 2 - hotfix
+Here’s another small hotfix, this time (hopefully) completely fixing the issue some cards were having with new ocean causing game to crash. All cards should now be able to turn on Wave Displacement quality mode in options settings. (although slower cards may want to keep to flat for performance reasons)
+It turned out to be a texture format (R8) we were using for the ocean that wasn’t supported by all models of cards!
+Additionally, whilst testing we found the sharks had been missing this patch, so also fixed them.
+Version 0.25b part 2 hotfix:
+- Fixed issue with new ocean crashing on some model cards (older ati cards, some integrated laptop cards), let us know if this still happens for anyone
+- Fixed sharks missing from ocean!
+### 2015-10-08   v0.25b - hotfix
+Here’s a small fix to properly switch ocean types at start of game for some players who were having crashes on integrated graphics cards/low spec machines. As well as some other small fixes listed below.
+Version 0.25b hotfix:
+- Changed how new ocean behaves at start of game. New ocean will no longer be active at start if ocean is set to ‘Flat’ from title options screen. If playing on an integrated graphics card or having any crashes when starting the game, set ocean quality to ‘Flat’ in options menu. (temporary solution until we find a better fix)
+- Possible fix for some players having invisible ponds/lakes
+- Fixed issue with scale/blend weight of dead enemies sometimes not applying on client
+- Fixed issue with props on mutants sometimes popping in after death for client
+- Fixed intermittent issue that could be preventing saving in SP
+### 2015-10-07  v0.25 - Custom effigy building! Multiplayer improvements, New fish types, new ocean! Fixes, balance, audio improvements and more
+We’ve thought for a long time that effigies are cool. It’s really fun to kill an enemy, chop him up and make some art out of his body parts on the beach. However it’s been limited to preset designs - we thought giving people total freedom in what they can construct would be a great feature, especially in multiplayer where you and a friend can create something unique together. So this patch we’re introducing Custom effigy building! To start, select the Custom Effigy, it replaced the old Simple Effigy *(prebuilt effigies are still available for those not interested in designing their own) Once the basic custom effigy is constructed, find an enemy, chop his limbs off and bring the parts over to start building. Note - Even torsos work with this new system, and you can use sticks to further increase size of effigy.
+This patch also introduces our new ocean. It’s based on a new unity asset store plugin, however the creator has joined the team here and has been customizing it and helping us implement it. For those with lower end pc’s we’ve included a ‘Flat’ ocean type in options menu which will let you switch to the simpler looking old ocean.
+Audio has seen some more improvements and additions, most objects now react and have sounds when pushed.
+For multiplayer we’ve changed the network interpolation delay and tweaked packet settings to (hopefully) smooth out the multiplayer experience. We’ve also fixed some additional bugs. Suitcases are much smoother to push as client, the metal doors are now working in mp, and breakable crates should now sync between players.
+Enemies now have lod’s added to them and we’ve improved how they use motion blur hopefully improving performance drops caused by enemies being near by.
+Along with this there are also a load of other fixes, changes, gameplay balance and small art tweaks, for the full list check out: http://survivetheforest.com and https://www.facebook.com/SKSgames/posts/1161386663875442
+### 2015-10-06  v0.25 release update
+Today's planned update will be releasing tomorrow at 4PM PDT instead of today due to some last minute issues.
+It’s a really cool update - includes fully custom buildable effigies, a brand new ocean system, multiplayer improvements and lots more.
+### 2015-09-18  v0.24b - hotfix
+Here’s a small hotfix to last night's patch, fixing some small bugs found last night/this morning.
+- Fixed bug where logs could not be added to sled unless you were also carrying a rock along with some other issues related to this and also issues related to sled and saving/loading
+- (multiplayer) Fixed issue with lighter behaving strangely if other players had molotovs out
+- Fixed new laptop art missing rigidbody and not able to be pushed around
+(multiplayer) Fixed dropped decaying meat missing reference on rabbit
+- Fixed small bug with deer decoration rendering on top of inventory
+- Fixed arrow getting consumed on crafting mat when used with bow to set ammo type (it now properly goes back in the arrow stack)
+- Fixed issue with lighting arrows when having more than 12 arrows in a saved game
+### 2015-09-18  V0.24 - Multiplayer ban/kick menu, Clearer weapon upgrading, Improved tree cutting and more
+We’ve had lots of requests for a Kick/Ban menu in multiplayer and so have implemented a first version of this. Kick is temporary and players are able to rejoin instantly, ban is set by the server host and can be for as long as you want. Press TAB to bring this menu up.
+For weapon upgrading, it was never really clear how much faster or deadlier a weapon was getting when you stuck teeth and feathers to it, so we’ve changed the display of the tool tip when you hover over weapon items. We now also display more information when placing items on the crafting mat about what effects the upgrade will have on the weapon stats.
+Axes will now align much better to cut point on tree, hopefully improving feel of tree cutting.
+You can now put out lit fires by hitting them, added new player animation for opening book, we finally added option to lower texture resolution (this means we will eventually enable much higher resolution textures, but for now the option to go lower is available).
+We’ve also fixed a bunch of bugs, added ability to place rocks in log sled, more balancing and cave layout/fixes, added some new art (some new cave wall types, club models), some new hidden story pickups, A bunch of new audio and way more fixes and tweaks all listed at:
+http://survivetheforest.com and https://www.facebook.com/SKSgames/posts/1151231624890946
+### 2015-09-18  v0.24 - Update
+Today’s patch (v0.24) will release at roughly 7pm PDT.
+### 2015-09-02  V0.23D Hotfix
+3 hotfixes this morning! This one fixes an issue with holding a fire arrow for too long (over 30 seconds) and then firing it causes clients to be kicked from multiplayer games
+- Fix for burning arrows kicking clients
+### 2015-09-02  V0.23C Hotfix
+Here’s another small issue we found with wall upgrades. When destroyed they could kick all clients from multiplayer game.
+- Fixed bug where upgraded walls could kick players when destroyed
+### 2015-09-02  V0.23B Hotfix
+Here’s a small hotfix, fixing some of the issues that were reported overnight:
+v0.23b
+- Fixed tutorials being off when underwater breaking picking up items underwater and causing their pickup or can’t carry anymore messages to stay on screen permanently
+- Fixed bug where most oyster spawners were placed too far below sea level and set to wrong terrain texture - making them extremely rare. Also fixed issue where they wouldn't be visible, only the pickup icon in rare case they were found
+- (multiplayer)Fixed issue where clients couldn't break wood planks open in some parts of caves
+- Fixed bug with arms and legs not spawning bones correctly when overcooked on fire
+- Added more protections against rare cases of axe not swinging (if anyone is still getting this, let us know the exact steps and we’ll make a fix)
+### 2015-09-02  v0.23 - Stick fences, rock walls (experimental), better fire, passive skills, gameplay balance, improved audio, oysters.
+We’ve added a bunch of gameplay tweaks and improvements this patch, including a first pass at passive skills that improve over time - run a lot and you’ll be able to run slightly further without running out of stamina, dive underwater a lot and your breath will last longer.
+Two new building types have been added - a first pass at rock walls (although currently requires probably way too many rocks) and a new procedural stick fence!
+More cave work has been done. For the overworld, a bunch of improvements including little paths, better ground textures and details. There’s also been a ton of new audio improvements/additions including the new ‘Player burning to death’ sounds.
+We’ve also added oysters to the game, but so far no one on the team has been able to find them.
+There are also more visual tweaks, multiplayer fixes, and lots more, check out the full list at: http://survivetheforest.com and https://www.facebook.com/SKSgames/posts/1141135115900597
+Note! We’ve changed how molotovs work slightly. You now have to light the molotov by pressing L. However you can also throw unlit molotovs at enemies, dousing them in flammable liquid and increasing the damage further lit molotovs do to them! Let us know what you think of this and the other new changes and As always, please continue to post your bug reports and feedback in the Discussions area of the Community Hub
+### 2015-09-01  v0.23 - Update
+Tonight's build (v0.23) will release at (roughly) 6pm PDT
+### 2015-08-14  V0.22- Improved multiplayer, Better audio, smoother player movement, better visuals and more
+This patch cleans up a lot of the multiplayer combat, fighting enemies as a client character should now feel a lot smoother and react better.
+Player movement has also been improved, as we found the positioning of the player camera was causing some additional stutter as the player moved.
+Visually we’ve replaced our bloom (again) with a new faster better looking physical bloom, replaced tone mapping and camera adaptation, and added some new effects. This includes a pretty amazing looking depth of field that isn’t quite ready to be used yet (currently blurs player and weapon) but we’ve left the option in in case anyone wants to play around with it.
+We’ve also fixed a bunch more bugs, added new audio, added a new moss/grass shader which allows moss to grow on rocks and cliffs, and added more animation to the opening plane sequence along with lots more all listed at : http://survivetheforest.com and https://www.facebook.com/SKSgames/posts/1130624213618354
+### 2015-07-29  V0.21c hotfix
+Here’s another small hotfix solving some issues players were having with old saved games. Thanks to everyone who sent us save games to help solve these issues!
+v0.21c hotfix:
+- Fixed bug where some old saved games wouldn’t load
+- Fixed bug where equipping some items in left hand in old saved games could break items/cause items to vanish
+- Fixed bug when equipping battery based left hand item while out of battery
+- Fixed bug where climbing down rope player hands would be offset
+- (multiplayer)Fixed issue where players could be teleported to log sled across map in some cases
+- Fixed flags/markers action icon visible by default
+### 2015-07-29  v0.21b hotfix
+We found some users had issues moving (at all!) with the update released a couple hours ago. Here is a fix for anyone experiencing that.
+- Small fix for users with some peripheral configurations who were unable to move in tonight's update
+Let us know if this issue is still occurring for anyone and if so we’ll try an alternate fix
+### 2015-07-29  V0.21
+This patch has a ton of new sounds, gameplay tweaks, balance tweaks, a couple new buildings (procedural defensive walls, floor hole cutting!!), improved AI for the new cowman mutant, a bunch of multiplayer and single player bug fixes, some improved caves and lots more for full list visit: ( http://survivetheforest.com and https://www.facebook.com/SKSgames/posts/1121143191233123 )
+We’ve also changed how repairing works. Now you’ll actually need to replace some of the lost logs instead of being able to just use tree sap for more heavily damaged structures. Let us know what you think about this change, and if it makes things too hard, or is still too easy and should be pushed further (To avoid destruction all together, use the cheat mode by typing ‘ironforest’ in title screen.)
+Note: To eat berries/food/ or drink at lakes, press and HOLD the action key.
+### 2015-07-28  V0.21 Update
+Today's 0.21 patch release is on schedule and will release around 5pm! PDT (about an hour from now)
+### 2015-07-16  v0.20 b
+Here’s a hotfix for last nights 0.20 update, fixing some issues that were found overnight and during playtesting today.
+Please continue to post your bug reports and feedback in the Discussions area of the Community Hub
+Version 0.20b :
+- Fixed raft not working in single player!
+- (multiplayer)Fixed an issue that could cause abnormally long save times or crash game
+- (multiplayer)Fixed error where thrown bombs would spam errors and lower framerate for host/client
+- (multiplayer)Fixed bug in mutant a.i. where half of the enemies would stop finding player after exiting a cave
+- (multiplayer)Fixed issues with building on top of platforms which could break mp completely or just not work
+- (multiplayer)Fixed possible drastic performance drop if player was cold as host and loaded a saved game (possibly only relating to 0.19 saves)
+- (multiplayer) fixed an issue where half-built bridges would not properly replicate to clients
+- (multiplayer) fixed an issue where if you attached a bridge to a tree platform, neither of them would replicate out to clients after loading a save
+- (multiplayer) fixed two smaller issues with large traps and standing fire pits on client/server
+- Possible fix for issues with logs not visible in lod sled or log holder for older save games (not able to reproduce here, let us know if its still happening)
+- Fixed batteries in suitcases having torch icon
+- Fixed suitcase spawned items not visible always (folded jumpers, batteries etc)
+- Fixed regular spear turning into upgraded spear when thrown and picked up again
+- Fixed bug where it wasn't possible to pull out lighter (or other left hand item) when carrying a log
+### 2015-07-15  V0.20- Throwable spears, new breakable objects, new story clue, new weapons, new distorted creature and lots more!
+For this patch we’ve added some new weapons, a new distorted creature, some new breakable objects, Improved cave combat/layout and look, added a bunch of multiplayer fixes, some new improved audio, some new player animations (look down at your feet when you turn!)along with spear throwing, the ability to upgrade spears and a bunch of bug fixes and improvements check out the full list at:
+Known issue: V-sync has been disabled for now from in game options menu. Use title screen options menu to enable this!
+We can’t post this change log here as it’s too long for a single post.
+Please go to our website or facebook page for the full list. ( http://survivetheforest.com and https://www.facebook.com/SKSgames/posts/1113027112044731)
+### 2015-07-14  v0.20 Update
+Tonights update will release at 6PM PDT (two hours from now)
+Update includes throwable spears, new weapons an awesome new creature, and lots lots more.
+### 2015-07-01  v0.19C Hotfix
+Here’s another small hotfix. Thanks to everyone on the hub for finding this and for sending the saved game file to us!
+- Fix issue where multiplayer save game issues would occur if a tree with a tree platform and connecting bridge was partially cut before saving.
+### 2015-07-01  v0.19b hotfix
+- Fixed issue with saved games for players using a fresh install of game.
+- Fixed missing modern axe pickup! (check main cannibal village dead tree)
+- Fixed some issues of player not being able to swing axe after dying
+### 2015-06-26  v0.19
+Inspired by community feedback this patch introduces a tiered destruction system, so now only certain types of enemies can destroy certain structures. Sick of cannibals breaking through your base? Defensive walls are now a lot more secure and only destroyable by the larger distorted creatures.
+Save slots have been added! so you’re no longer limited to a single save file. We also added some cool new usable items (Compass, torn map!) Balanced caves with a new variation of enemy (skinny pale) Added new art, new underwater visuals, fixed a bunch of multiplayer and single player bugs and much more.
+We can’t post this change log here as it’s too long for a single post.
+Please go to our website or facebook page for the full list.( http://survivetheforest.com and https://www.facebook.com/SKSgames/posts/1102252269788882)
+### 2015-06-25  V0.19 Update
+Todays update will release at 8PM PDT and includes a load of fixes/improvements, new items (Compass!) and much more.
+### 2015-06-09  v0.18c
+Here’s another small patch release for v0.18 - focusing on fixing some of the multiplayer bugs - invisible bodies when carried, log sled issues, along with some other small fixes and a few bits of new art (new modern axe, plane wings and new sinkhole model!)
+We’ve also done a big pass on enemy pacing based on feedback received throughout this last week!
+Version 0.18c Changelog:
+- (multiplayer) Bodies carried by players are now visible to other players!
+- (multiplayer) Fixed client players not getting hungry, thirsty or cold
+- (multiplayer) Distorted creatures will now pay attention to client players
+- (multiplayer) Fixed rain not following players after respawning
+- (multiplayer) Fixed player dead body sliding down slopes forever
+- (multiplayer) Fixed clients not getting sticks & rocks from cancelling ghosts buildings
+- (multiplayer) Fixed fire erroring when targeted by player before being attached to network system
+- (multiplayer) Fixed FireStand not properly working
+- (multiplayer) New Steal (or Share) feature for food items, hold any of cod/rabbit/lizard/generic meat/arm/leg and other players can grab it from you !
+- Metal door now saves items on scale properly (not retro active)
+- Metal door now has a trigger on the other side that completely opens the door once crossed (to fix issue if anyone saved behind it)
+- Fixed rope climbing not using player input mapping
+- Fixed place Timed Bomb icon being active before finding a matching surface
+- Slight fill light added when holding torch (should make held items better visible in caves)
+- Improved items flying up into air on spawn
+- Improved pop in on some items
+- New sinkhole art!
+- New rocks added around sinkhole perimeter
+- New modern axe art added!
+- Fixed water looking bad/noisy at distance
+- Fixed procedural floor having items spawning on top
+- Fixed Ex Wall being offset downwards when using the auto-fill feature to place it on a Foundation + Floor, causing doors to be hard to open (not retro active)
+- Fixed cold tutorial staying up when near a fire in the mountain area
+- Fixed error when cancelling a ghost building that doesn't have “built” renderers for each ingredient (cancelling raft with stick and log added no longer gives infinite amount of logs ;)
+- Plane wing model added!
+- Fix bug where moving far away from noose trap with a mutant caught could cause it to glitch
+- Fixed some issues with removing dead mutants from noose trap
+- Added mourning encounters back in. Groups of mutants can be seen mourning dead family members at times
+- Higher chance of seeing enemies pray/feed/mourn/place art near villages and cave entrances
+- Better animation when transitioning into praying/mourning
+- Further enemy balance tweaks/pacing
+- Improved water trigger validation to prevent cases of swimming in random location in cave after having a lag spike when exiting water
+- (audio) Lowered amount of voices played at one time to improve cpu performance/fix audio break up
+- Fixed bug with raft if player attempted to ride it whilst it was flipped upside down
+- Fixed player camera sometimes offset when exiting raft
+- Fixed loading a saved game with a plastic torch equipped getting stuck
+### 2015-06-04  v0.18B - Procedural building in multiplayer added along with enemy tweaks
+Here’s a small update to last nights patch, finally adding custom building to multiplayer! You can now build procedural stairs, procedural walls, bridges, floors, foundations etc with friends!
+With the building changes we’ve made today we recommend starting a fresh game, especially for multiplayer games.
+We also tweaked enemy pacing a bit as last nights build had enemy encounters turned up pretty high. We’ve also fixed an issue where distorted mutants would appear in the world within the first few days and find player almost instantly.
+v0.18B
+- Custom buildings (experimental walls, bridges, procedural stairs, roofs, floors, foundations) now all work in multiplayer!
+- (multiplayer)Fixed bug where crocodiles would sometimes appear as other animals to client
+- Increased time until distorted mutants come out, and at first will only come out at night
+- Improved enemy pacing, less chance of being found when hidden, less skinnies active in world and less patrolling enemies.
+Improved positioning on some offset pond drink triggers
+- Fixed box rendering around explosives on low quality settings
+- Fixed bug where anchors on foundations could cause issues and break save games!
+- Fixed old plane seat models loaded after loading a saved game
+### 2015-06-04  V0.18 - Destructible buildings, controller support, more of world opened up and much more!
+For this patch we’ve focused on our new building destruction system. It’s now possible to destroy buildings you’ve made, either with hand weapons or explosives. Enemies can now also try and bring structures down, so its more important than ever to lay out traps and defenses to stop them getting in.
+Previously built structures won't be destroyed correctly so we recommend starting a new save game for this patch. Experimental walls have also changed and loading a saved game with these built may cause additional issues.
+As further balance may be needed, we’ve also added a cheat mode that will make structures indestructible - type ‘ironforest’ in title scene to enable this cheat mode.
+We’ve finally opened up more of the world, added in new caves, new story pickups, fixed a bunch of multiplayer bugs, added in new enemy audio, new art, some new structures (procedural Stairs!) and lots more.
+We really wanted to get custom building in for this patch, and its 99% working but due to a last minute issue with multiplayer saved games that we haven't been able to solve yet, we’ve had to disable this for tonight. We’ve set the in game countdown timer to 4 days, but expect a hotfix in the next day or two as we’re pretty certain of the solution.
+*note - new ssao is a bit slow, we recommend keeping it off for now until we further optimize it
+We can’t post this change log here as it’s too long for a single post.
+Please go to our website or facebook page for the full list. ( http://survivetheforest.com and https://www.facebook.com/SKSgames/posts/1087847631229346 )
+### 2015-06-03  V0.18 - update part 2!
+Just a quick update - due to last minute issues with foundations in multiplayer, the patch will go live at 8PM today instead of the promised 4PM.
+### 2015-06-02  V0.18 Patch update!
+V0.18 patch will be releasing tomorrow at 4PM PDT! We were hoping to get it out today, but due to some last minute fixes are going to be later than the ingame timer.
+The new patch is pretty massive, as the list is too long to fit in to this post check either Facebook or our website for the full list. ( http://survivetheforest.com and https://www.facebook.com/SKSgames/posts/1087195087961267)
+### 2015-05-04  V0.17B - Small performance improvement, enemy pacing tweaks and some other small fixes
+Here’s a small patch with a few quick fixes to issues that have been found over the last few days.
+- Changed fullscreen behaviour from full screen window to exclusive mode (should provide some performance benefits)
+- Fixed icons not visible for lower shelves of snack holder
+- Fixed loading a game that was saved inside a cave (not retroactive)
+- Slightly increased rate enemies populate world as days pass
+- (multiplayer) Fixed clients not being able to add fuel (leaves/Cash) to fire
+- (multiplayer) Fixed issue where clients would sometimes swim in caves
+- (multiplayer) Fixed arrows shot by clients not affecting animals/enemies
+### 2015-05-01  V0.17
+Here’s our latest update. We’ve focused on improving the player control, It’s now way easier to navigate in caves without player collider getting stuck on everything. We’ve also fixed the issue where you could jump climb trees! (sorry!)
+We’ve tweaked a bunch of visual elements also, adding in an adaptive tonemapper now based on histograms. Ocean has seen its first round of improvements
+View distance of trees has been improved, and we’ve also improved performance of distant tree rendering. If you see trees popping in too closely, try setting the draw distance in options menu to high, very high or ultra
+We’ve also fixed a bunch of small bugs, added a new player attack, improved swimming and underwater vision and lots more, all listed below!
+Version 0.17 Changelog:
+- Fixed volumetric lighting not shadowing through leaves
+- New low tree lod added when draw distance is High/Very High/Ultra High, increasing range before trees turn to billboards in distance
+- Fixed lake and pond drink locations sometimes having icon in wrong place
+- Fixed water not showing up in pot until inventory has been opened once
+- Increased minimum fog distance and maximum fog distances and balanced light scattering, and increased time it takes to randomly change fog value (making things less foggy/washed out)
+- Fixed beach rocks popping off too soon
+- Fixed custom wall being on wrong layer and being culled too soon
+- New art added: Small waterfall model
+- More cliffs added/re-worked
+- Improved shading on some plants
+- Arms & legs can now be dried on the drying rack !
+- New eye adaptation based on GPU generated histogram
+- New filmic tonemapper
+- Greeble Zones toggle distance now scales up accordingly with LOD ranges when Draw Distance quality setting is Very High or Ultra
+- Improved greebles spawning performance and reduced pop-in
+- Increased terrain mip map sharpness (won’t blur as soon)
+- Fixed missing normal maps on pickup items
+- Fixed distant calls from mutants not audible
+- Fixed/polished water vision level - now turns on correctly and smoothly
+- New art added: Cave in model (used to block dead ends in caves)
+- Fixed player death anim not always playing after fall
+- Fixed issues with standing up again after a fall
+- Fixed camera not locking correctly on player death
+- Fixed weapon sometimes becoming unresponsive after heavy axe swing
+- Lowered player height in water whilst swimming
+- Smoothed transition between swimming and diving
+- You now need to tilt camera further down to transition from swimming to diving and added more slack to system to prevent jittering between the two states
+- Fixed pine tree leaf texture cut off early
+- Tuned rabbit, lizard, squirrel and raccoon audio and added new lizard fast run sounds
+- Increased cave ambient leak in lights, and added extra ambient lights to caves
+- Less shiny/distracting tarp in inventory
+- New art added: Tree stump roots (replaces old half tree log)
+- Cave lighting tweaked/improved
+- Improved character controller! No longer can climb up trees by jumping smoother walking over rocks, and a bunch of other small tweaks to make player feel better. Added “air control” to jumping, making it easier to make accurate jumps.
+- Swimming upwards is now faster than swimming down. Added more drifty movement when swimming to feel more like being in water. Improved swim/dive speeds. Can now jump properly
+### 2015-04-30  v0.17 Update
+Todays patch will release at 7PM PDT!!
+### 2015-04-16  v0.16b - hotfix
+here’s a small hot fix to last nights build, fixing missing volumetric lighting on windows 32bit machines, the missing underwater blur swimming effect and a few other small tweaks.
+Version 0.16b Changelog:
+- Fixed bug where all volumetric lighting would turn off if windows 32bit was detected
+- Fixed water blur vision not turning on when player goes underwater (still a bit buggy in waves, but should work well again in flat water)
+- Fixed bug where cave props could stream into scene multiple times if you quickly went in/out of a cave
+- Fixed sparkly disco looking cave floors if bloom was enabled
+- Fixed rock type in cave with no textures
+- Increased grass draw distance at highest settings
+- Set high preset to use ‘very high’ level of detail setting (lower this to high or medium if you find it impacts performance)
+### 2015-04-16  v0.16 - The Forest Unity 5 update!
+Wow this was a big one! This patch switches The Forest over to Unity 5. Replacing all the old shaders with new PBR materials and textures. We also went and replaced almost all our tree models, implemented a new billboarding system, and put in a first version of our new ocean shader.
+Plant shaders now have sub surface scattering, our skin shaders have been rewritten, and many other visual tweaks and improvements have been made to the look of the world, we’re really excited to hear what you think.
+For multiplayer we’ve introduced a new network prioritization algorithm to provide more relevant updates of remote entities to players. This means smoother multiplayer gameplay and although the lag isn't completely removed, we’re confident we can continue to tune in the coming weeks.
+Some new graphics options should help those with slower computers get the game running faster, including a new level of detail setting which will allow you to raise or lower the view distance of most elements from Ultra all the way down to Ultra low. Across the board everyone should see some performance improvements.
+Sick of dying in a cave and having no idea how you got there? We added a drag away by cannibals system! You’ll now see yourself carried off through world.
+New bendable grass means you can see it part slightly as rabbits run through it, making them easier to track.
+Some major animal improvements mean geese can now fly from lake to lake, and if you like you can follow them and watch how they spend their days. Plus, Deer now no longer run headfirst into trees!
+Player audio has been partially implemented, along with a new take on the female skinny audio.
+Due to the massive re-working of some of the environment and terrain we’ve had to wipe save games this patch!
+Btw: Sorry we’re late today! We had a last minute game breaking bug that felt impossible to solve .
+Version 0.16 Changelog:
+- New options menu setting ‘Render Type’ will allow you to switch between new deferred renderer(recommended for modern computers) and Legacy renderer (recommended for older computers)
+- Full pbr shaders on all items. Reworked most textures to fit new lighting.
+- Reflection probes added.
+- New ocean shader (work in progress)
+- Better bow aiming - sight added to bow. bow tracks better with camera view when aiming up and down. Looks better now when viewed by another player
+- Animals will now attempt to dodge trees, obstacles and other animals
+- Fixed rebreather’s air resetting to 0 after loading a saved game
+- (Multiplayer) Reworked the network prioritization algorithm to provide more relevant updates of remote entities to players (Smoother, less jittery enemies)
+- Upgrade balance: Inverted bonus curve, it now goes from small (10%) to big (100%)
+- Fixed booze upgrades still not showing up for some weapons
+- Added a small outline to chat text to make it visible in bright lighting conditions
+- Fixed issue preventing to lock floors/roofs on multiple walls on the same height level
+- Grabber system now turned off when in in inventory/book/pause menu or while placing a building (ie, placing a building near water will no longer trigger drinking)
+- New snapping grid gizmo to help with manual placing of experimental floors & roofs (tip shows the current lock position and is big enough to be seen from either side of a wall)
+- Experimental Roofs now snap bac
+### 2015-04-14  v0.16 patch update
+Due to some last minute bugs with saving, today’s 0.16 patch release has to be delayed by 24hrs! We will release tomorrow at 3PM PDT instead of today. (please ignore ingame timer which still lists the patch as coming later today)
+(BTW : The update is AWESOME)
+### 2015-03-18  hotfix v0.15b
+Here’s is a tiny hotfix for some issues with the new boars, and a small drowning fix.
+- Lowered amount of boar in world
+- Boar ragdolls now correctly turn off after time
+- Killing an animal causes a delay before animal is respawned into world
+- Additional visual/performance optimizations to deer and boar ragdolls
+- Fixed bug where dying from drowning would be instant instead of gradual
+### 2015-03-17  v0.15: Wild pigs, Rock climbing axe, wall decorations, new art, buildable beds, better bow, buildable archery targets, and more
+We have a slightly smaller patch this week, as in the background we’ve also been getting The Forest up and running in Unity 5!
+Upgrading to Unity 5 will provide a massive visual and performance increase for everyone, We’re really excited for you guys to see how the world looks with the better deferred renderer, and improved lighting/shading. We’re planning on officially switching to unity 5 for this next upcoming patch (0.16) which will be out in 28 days!
+For this current patch we’ve introduced a new aggressive animal to the world (wild pig) along with some new buildings, improved bow and arrow, a first pass at wall decorations and numerous other fixes and improvements all listed below.
+Also, weapon upgrade saving now works!
+This patch is compatible with old saves, however if you notice anything extra strange start a fresh game to make sure everything is up to date
+Version 0.15 Changelog:
+- Fixed bug where raft would no longer float
+- Fixed bug where arm effigy wouldn’t be lightable
+- Lowered damage drinking polluted water does to players
+- Added hint text to dying screen about finding pots at camp sites
+- Added sheen highlight to pot pickup to make it easier to find
+- Turtle Shell now fits in backpack !
+- Holding pot while it rains now fills it with water
+- Enemy bodies can now be transported via the log holder! (SP only)
+- Fixed bug where player could sometimes climb down rope out of world if tree house was placed on a slope
+- Spider lady a.i. improvements and additional animations added. Now has more attacks, can jump attack, can dodge players. Will react to explosions and can be killed with 2-3 bombs now.
+- Fixed FMOD bug that would cause memory to climb up over time
+- Animal footstep sound effects added!
+- Fixed held plane axe upgrade visuals positioning
+- Fixed booze upgrade visuals
+- Fixed loading upgrades from saved games (not retro-active)
+- There is now a limit to the total amount of upgrades per item (currently set to 30 for all weapons. You can choose to have either 30 teeth or 10 teeth + 20 Feathers, or 10 teeth + 10 Feathers + 10 booze etc)
+- Visual added to show item upgrades distribution when crafting upgrade recipes
+- Bonus per upgrade now decays as you use a single upgrade type
+- Dying no longer resets fullness to zero
+- Collision fixes/improvements for caves
+- New item/weapon added: Climbing axe! (check caves!)
+- New climbable (with climbing axe) cliff rock added to overworld (currently limited to only 1 type of cliff rock)
+- New climbable area added to cave 2
+- Fixed bugs that would sometimes cause log sled to fall through world. log sled should now collide with boulders and cliffs. Fixed log sled audio playing drop noise when in its trigger or being pushed. Log sled now casts a shadow
+- New art added: Hanging skull lamp
+- New art added: Skull floor pile
+- New art added: terrified skeletons (check deep caves)
+- New art added: (removed*SPOILER* - Check deep caves)
+- New art added: Eerie tribal fishing stands
+- New art added: Cannibal village props (small cages, fire pits)
+- (multiplayer) Fixed sitting on bench not lining up correctly
+- Tree sap, skulls, blue and orange paints are now part of the construction system
+- New buildable item: Skull lamp
+- New buildable item: Deer Skin Decoration (as floor carpet or hanging on walls)
+- New buildable item: Skull wall Decoration
+- New buildable ite
+### 2015-02-25  V0.14 Performance improvements! Underwater diving, trip wire trap, better custom building (including roofs!) Starvation! Thirst! and more
+For this patch we’ve added a bunch of performance improvements for both the multiplayer and single player modes. All of our tests machines here (both NVIDIA and AMD) are seeing big improvements. We hope to have also drastically improved lag overtime issues in both multiplayer and single player.
+We’ve also added a first pass at some more indepth survival mechanics. Thirst has been added, and eating has been made more important as it will not only affect your energy levels, but will eventually kill you. Stay cold enough for long enough and you will eventually freeze to death. Dive too long underwater and you’ll drown.
+As well as lots more stuff all listed below - most importantly though, rabbits now scream when you kill them, and you can finally kill cook and eat the turtles! *(and take their shell to use as a shield/weapon)
+Version 0.14 Changelog:
+- (Custom Building)Procedural foundations now auto fill with experimental floor making structures simpler to build.
+- (Custom Building)Added valid angle & distance gizmo to Foundations, Floors, Walls and Roofs
+- (Custom Building)Added option to auto fill points of walls, and roofs from in snapping range (press C)
+- (Custom Building)Added no wall option to experimental walls segment rotation
+- (Custom Building)New buildable item: Experimental Roof! Once placed aim upwards to select height. This means it is now possible to build complete structures!
+- Reduced log cost of foundations for all buildings
+- Added monitoring system to alert players if their save game has been corrupted beyond repair
+- Save script now uses the grabber system (adding items to item holder next to a shelter no longer saves the game unexpectedly)
+- Fix for vanishing items in weapon/explosive rack when picking up items while already having the max amount
+- Fixed white log with missing texture in world
+- Fixed bug where breaking apart coneflower would spawn a broken chicory plant
+- Cave stalagmites now have collision
+- Lethal starvation system ! Be aware of your food supplies as staying hungry too long will eventually cause you harm.
+- Lethal thirst system ! Stay hydrated and healthy by finding a clear water source every day, failing this may result in death.
+- Lethal frost system ! Cold will now eventually kill you. When you feel yourself shaking and the screen frosting over, build a fire!
+- New buildable item: Rain Water collector. Requires 4 sticks, 1 turtle shell.
+- New item: Carryable pot. Found at campsites around world. Can be used to boil dirty water.
+- Can now drink at ponds and lakes. Ponds can be polluted and thus require water to be boiled.
+- Blue berries now give small amount of water
+- Fixed bug that would block an explosive holder slot when attempting to place a small rock/tennis ball on it
+- Fixed bug that caused the full screen to turn frozen after having a lag spike or pressing alt-tab while being cold
+- (audio) Added timeout before re-triggering ‘Sighted by enemy’ sfx to avoid issue where it’s called dozens of times in a row as new enemies see you
+- (audio)Startle, hit and die sounds added for deer, rabbits, raccoons and squirrels
+- (audio)Advanced tree wind effect added! Tree leaves will rustle as you move past them.
+- Fov slider added to options menu!
+- Dead mutants will sometimes have loot (meds, chocolate bars, soda)
+- Fixed bug where explosives wouldn’t affect distorted enemi
+### 2015-02-25  v0.14 patch update!
+We accidentally set the patch release time to 2AM PST Vancouver time! The 0.14 release is really exciting, it has a big bash of performance improvements, new sounds for animals, a rebreather and underwater diving, as well as adding the new thirst gameplay system along with starvation and improved cold systems- however the time it should be set to release is 2PM on the 25th! (tomorrow afternoon) Not 2AM! as it’s currently set. So the in game counter will be off by a few hours.
+We’ve added an extra fix to the clock to stop this happening again in future, sorry to anyone who was expecting it at 2AM. (or waiting up for it!)
+The Team at Endnight
+### 2015-02-11  v0.13b Hotfix
+Fix for broken saved games (dark shadows, no time
+passing, sleeping at shelters broken and lots of other bugs in corrupt save games, along with low performance due to error spam)
+Note: Any new saved games started last night or early this morning will possibly be corrupted. If you notice dark shadows, no ambient light or other weird glitches, start a fresh save to make sure your game is up to date.
+We’ve also had some reports of lag increasing over time in multiplayer games, however we think it may somewhat be related to this save load issue. If you are still experiencing this after this patch, please let us know at Discussions area of the Community Hub
+### 2015-02-11  v0.13 - patch hotfix update
+We’ve just noticed an issue with save games due to the last nights patch.
+We’re working on a hotfix.
+### 2015-02-11  v0.13: Cuttable corpses! Weapon rack storage, Snack storage, improved multiplayer performance and much more
+This patch gives players the ability to chop up bodies into individual parts - no more bodies exploding when you hit them!
+We’ve also done a major pass at multiplayer optimization. Enemies should be less jittery for clients and both clients and servers should have a much smoother experience. Our microphone system has been revamped to use almost no cpu and also not cause those annoying memory stutters every few seconds.
+New buildable items have been added to the survival book: a weapon rack, snack cupboard, bomb holder and medicine holder. In single player you can store your items at your base. In multiplayer you can use these holders to trade items with other players.
+Caves this month have seen a lot of work, and Dead Cave in particular has seen a major overhaul. More interesting areas to explore, more items to find.
+Finally, we’ve added a first pass at procedural floors. Along with procedural walls, and foundations these will eventually provide the building blocks to allow you to build any type of structure you want. Next patch will finally include custom ceilings!
+There’s also a lot more added, all listed below.
+Old save games should continue to work, however if you notice anything strange (stranger than normal!) start a fresh game to make sure you are fully up to date.
+Version 0.13 Changelog:
+- Armsy combat improvements - can now turn around quickly, attack to left and right and attack from further away. Will swipe at trees more often. Will react to explosions by staggering backwards.
+- Armsy will knock down walls and other structures near player, and will now interact better with dynamic logs/props pushing them away
+- Lowered throw force on bomb timed and added friction to rigidbody to reduce hockey puck feel
+- Added distance based camera shake when bombs explode!
+- Improved look of wood plank barriers - better textures, better break apart chunks
+- Wooden planks now have a health value and will take longer to be broken down by a stick versus an axe
+- (multiplayer)Added two new player character model variations
+- (optimization) Improved Experimental Foundations & Walls memory footprint
+- (building) Removed Manual Foundations 4 edges limit, improved visual feedback
+- (building) Added closure snapping to manual foundations
+- Improved log sled pushing - less jitter and glitches when pushing sled close to other objects
+- Changed gazebo floor collider so items can be built on top of it.
+- Player can no longer jump while pushing the sled
+- Lowered damage from un-upgraded rock weapon
+- Added extra checks to stop player falling through world when climbing ropes
+- Lowered damage amount molotovs do to Armsy. Setting Armsy on fire will cause him to become enraged, running around or attacking the player
+- New dying sound distortion added when player is in grey-zone state
+- (audio)rope climbing sound effects added
+- (audio)Falling Leaves sound effects added and tuned
+- (audio)Fixed bug where bush rustle sound effect would sometimes not play if player was running full speed and at an angle
+- Fixed a rare bug that caused the game to get stuck halfway in the loading process
+- Fixed trees initializing after black screen removal when loading a saved game
+- Slightly larger hit colliders on birds and stick weapon, makes it easier to kill grounded birds with a stick
+- Enemy bodies no longer explode when you hit the body aft
+### 2015-02-10  v0.13 patch update
+Todays patch will release at 9PM pst tonight as we sort out some last minute issues!
+### 2015-01-15  v0.12 - Steam multiplayer integration, craftable paint, stealth armour, building inside caves, improved crafting and more.
+This patch introduces proper Steam multiplayer support. You no longer need to open ports or give people your ip address. Simply click and invite friends or make a public server. Hint: make games private if you don’t want anyone who you haven’t invited to join.
+We’ve also improved crafting, added paint, a craftable berry pouch, fixed a bunch of bugs and lots more, all listed below.
+Old save games should continue to work, however if you notice anything weird start from a new game to ensure everything is up to date.
+Version 0.12 Changelog:
+- Steam multiplayer! No more manual ip entering or having to open ports! You can now invite friends to play and they can easily join your game through steam!
+- MP Client loading added - will now keep client player stats and inventory when client continues a multiplayer game (buildings are still saved on server)
+- Improved craft item multiview placement on crafting mat
+- New item added: Rabbit skin
+- New item added: Rabbit Pouch (can be crafted with 2 rabbit skins)
+- New items added: Collectable blueberries, snowberries and twinberries (approach bushes whilst holding rabbit pouch to collect)
+- New item added: Blue Paint (can be crafted by combining 2x blueberries with tree sap)
+- New item added: Orange Paint (can be crafted by combining 2x Marigold with tree sap)
+- New upgrade recipes: Stick/Upgraded Stick + Blue/Orange paint
+- New upgrade recipes: Rock/Upgraded Rock + Blue/Orange paint
+- New upgrade recipes: Plane Axe + Blue/Orange paint
+- New upgrade recipe: LizardSkin + tree sap + 15 Leaves = Stealth armour!
+- (audio)New leaf wind rustle and ambient wind sounds zones added
+- (performance) Optimized collision on cave wall chunks
+- (performance) Added some optimizations to distant enemies, disabling physics checks etc
+- (performance) Improved material memory usage in inventory
+- (performance)Improved memory usage over time
+- Added some small streams to world
+- Entering water in caves will now make player cold. (Hint: Build a fire to warm up)
+- Entering water at night will also make players cold
+- (audio)New cave 2 waterfall sounds added
+- Fixed cassette player overlapping pedometer in inventory making it unselectable
+- Fixed tree houses not falling when tree is cut down after loading
+- Fixed bug where you could build structures in trees which already have something built
+- Fixed crash clearing not removing trees on loading a save game (fixing issue where trees would sometimes block exit from plane or from home you’ve built near crash site)
+- Fixed bug that caused inventory to stay up when dying while in inventory
+- Fixed bug that allowed players to craft items for free after closing inventory while having a valid recipe ready on the crafting mat
+- Fixed missing material cave dead ground
+- Fixed energy mix inventory info
+- Fixed generic meat floating above fire
+- Fixed some a.i. issues where enemies would find players almost instantly
+- Fixed bug where building would sometimes break near standing fires
+- Rock and stick pickups added to caves, along with some new body parts
+- Crafting progress bar! You can now see if the items you are adding to the crafting mat are building towards something.
+- Crafting recipe output images! You can now see what item you are building towards on crafting mat
+- Fixed overbright moon
+- Enemies will now att
+### 2014-12-21  v0.11c - save/load hotfix
+Here’s a small fix to some save/load issues we’ve found since the last patch. Corrupt save games from either 0.11 or 0.11a should now be fixed. (We also fixed traps in multiplayer!)
+- Fixed error with multiplayer save games sometimes breaking due to racing condition with data fetching in gui.
+- Fixed issues with traps (noose, spiked wall, happy birthday) not being buildable in multiplayer games.
+- Fixed some issues with single and multiplayer save games when a large amount of buildings were built.
+### 2014-12-18  V0.11a - Audio Hotfix
+Here’s a small hotfix for some issues with audio.
+- Fixed issue where cave reverb would continue to distort sounds after dying and starting a new game
+- Fixed issue where fire sounds wouldn’t fade off correctly
+### 2014-12-18  v0.11- Custom foundations, new wall building system, multiplayer host saving, squirrels!! And more...
+This patch introduces our new experimental walls and custom foundations, you can find them deeper in the custom building section of the survival manual. These are a work in progress so haven’t fully replaced the old systems just yet. The new wall system gives you complete control over angle and position of walls, is massively faster to place, conforms to terrain and gives you the option to change from wall/doorway/window whilst in blueprint mode. We’re really excited to hear what you all think of these, and to see how this changes the bases you construct, as well as which improvements you’d like to see.
+Other additions include a new animal type, multiplayer host save/load system, gameplay balance, new textures, more grass! and a bunch more stuff, all listed below
+Save files from 0.10 should continue to work fine in this update! but if you notice anything weird start a new game to ensure everything is up to date
+Version 0.11 Changelog:
+- New buildable item: Experimental walls! (single player)
+- New buildable item: Custom foundations!(single player)
+- Multiplayer save/load added Note: Currently limited to server being able to load the savegame, clients will start game fresh each time but still be able to enter a previously saved hosts game. Server/host will be able to save state of game world/structures.
+- Steamworks saving to cloud added - Regular save/load still works however it will now try and load from cloud first and pick most recent file (We’ve just hit the checkbox to enable this, it should be available soon)
+- Improved bridge snapping to be more responsive and less chance of it snapping to wrong position and improved visual feedback
+- Fixed wooden path blueprint not saving
+- You can now use the walkman as a distraction device. Stick it to a tree, confuse your enemies! Attach to a trap and lure them to it.
+- Re-worked title screen and cleaned up button animations
+- New options menu, with more organized layout
+- Added grass density slider to options menu - newer graphics cards can turn this up for better looking grass.
+- Player can now attack whilst crouched improving stealth kills
+- New animal added: Squirrells
+- Fixed bug where some animals wouldn’t show up
+- Improved look of ponds
+- Deer now have more health and will attempt to flee if you hit them
+- Killing deer will now attract skinny mutants who may attempt to feed on the carcass
+- Skin from deer can now be collected and worn
+- Deer skin will keep players warm if worn, can mix/match lizard skin and deer skin
+- New item added: Generic meat (can be sourced from deer or raccoons)
+- New item added : Wrist watch (can be found in luggage, or on some dead passengers) - use as crafting ingredient (such as on timed explosive)
+- Changed recipe for timed explosive to include watch
+- Audio - new cave sound effects added
+- Audio - Improved cave ambient audio fade out zones
+- Audio - Fixed audio slider in options menu not working correctly
+- Audio - Reverb added to cave sound effects
+- Audio - All sound effects now fade out on player death
+- Audio - Tuned levels of weapons, footsteps
+- Audio - Made frog sounds quieter,less frequent and less annoying
+- Audio - Lowered chance to cave combat music playing
+- Audio-Fixed suitcase open sound using flesh hit sound effect
+- Skinny enemies - increased speed, added in some missin
+### 2014-12-17  V0.11  Release update
+Todays v0.11 update will be releasing at 6 pm PST as we test the last few issues with multiplayer server saving!
+### 2014-12-01  v0.010 - Building foundations, a new creature, climbing, walkie talkies and more!
+This latest update introduces auto foundations to some building types (log cabin, platform, gazebo) giving players ability to choose how high buildings are placed, and having them auto conform to terrain with our new procedural foundation system. (future updates will include ability to manually place these foundations yourself)
+Adding the ability to climb rope has opened up a lot of possibilities with caves - and as such we’ve blocked off some of the beach cave entrances, replacing them with holes in the ground with some old rope dangling in. Combined with our new experimental tree bridges and platforms, rope gives everyone a new way to traverse the world.
+Multiplayer has seen a bunch of fixes and improvements, but most importantly voice chat! Press Q to bring up your walky talky and communicate with friends. (for those without microphones, we’ve fixed a bunch of issues with the ingame chat)
+There’s also a bunch more stuff, new art, bug fixes, balance improvements, new animated plane passengers and more, all listed below
+NOTE: Due to the changes to some of the systems, old save games won't work with this patch - we’re hopeful that the new saving improvements we’ve made to the saving serializer (listed below) will alleviate this for future patches and make occurrences of updates breaking save games much rarer.
+Version 0.10 Changelog:
+- Platforms! Place the log cabin on a slope and procedural platform will be constructed underneath to give it support. No more cabins on side of hills.
