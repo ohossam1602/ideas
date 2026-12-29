@@ -16,28 +16,39 @@ Everything the game holds, as lists. Spoilers. Places and ways come from the cha
 | Robots to rub against | 4 in the Slums (Guardian, two at the burning barrel left of the bar, Grandma), 6 in Midtown (right of the bookshelf; behind the lift; the one in a white jacket before the shop; two at the restaurant tables; the police robot who looks at a car) (PowerPyx) | 5 are enough for the award |
 | Codes | 4 | 3, 4, 6, 10 |
 | Achievements | 24 on Steam; PlayStation adds the platinum "All Done" | below |
-| Kinds of enemies | 2: Zurks and Sentinels | 01, points 6 and 8 |
+| Kinds of enemies | 2: Zurks and Sentinels | places below, rules in 01, points 6 and 8 |
 
 ## The 12 chapters
 
 | No. | Name | Place and look | What one has to do | New here |
 |---|---|---|---|---|
-| 1 | Inside the Wall | Overgrown ruins of concrete in daylight, huge pipes, waterfalls (`022-cat-looking-into-the-green-shaft.jpg`, `048-waterfall-from-the-pipe.jpg`) | Play with the three cats, sleep, follow them; fall | Walking, jump sign, rubbing, scratching, drinking |
-| 2 | Dead City | Empty night streets, blue haze, single lamps, neon arrows (`054-dead-city-first-street.jpg`, `006-dead-city-help-sign.jpg`) | Climb house by house towards a lit flat; stop two fans, roll a barrel, tip boards; first swarm | Bucket, fan, paint can, barrel, tipping boards, Zurks |
+| 1 | Inside the Wall | Overgrown ruins of concrete in daylight, huge pipes, waterfalls | Play with the three cats, sleep, follow them; fall | Walking, jump sign, rubbing, scratching, drinking |
+| 2 | Dead City | Empty night streets, blue haze, single lamps, neon arrows | Climb house by house towards a lit flat; stop two fans, roll a barrel, tip boards; first swarm | Bucket, fan, paint can, barrel, tipping boards, Zurks |
 | 3 | The Flat | A dark flat full of old screens and cables, a hidden laboratory with a white capsule for a robot's body | Answer the computer by walking on its keys; four batteries; open the bookcase; put the drone's body together; out by code 3748; ride down in a bucket to the picture of a beach | B-12, bag, light, talk, codes, memories, riding in a bucket |
-| 4 | The Slums | A quarter of piled up houses round a broken lift; red and orange lamps, plants, washing, shops, roofs with string lights (`001-slums-main-street-red-neon.jpg`, `021-slums-square-with-balcony-robot.jpg`, `033-slums-rooftops-with-lanterns.jpg`) | Calm the frightened robots; show the postcard; find Momo; bring him the three note books of his friends; free: music, cans, poncho | An open quarter, trade, showing things, sleeping places, side tasks |
+| 4 | The Slums | A quarter of piled up houses round a broken lift; red and orange lamps, plants, washing, shops, roofs with string lights | Calm the frightened robots; show the postcard; find Momo; bring him the three note books of his friends; free: music, cans, poncho | An open quarter, trade, showing things, sleeping places, side tasks |
 | 5 | Rooftops | Shaky roofs, cranes, a half-built tower full of red growth, a radio mast | Carry the transceiver to the top: lead swarms astray, shut them in, roll barrels, survive until the lift comes, plug in | Luring by meow, gates, turning beams, waiting among enemies |
 | 6 | The Slums, part 2 | The same quarter, new scenes | Meet Momo in the bar; hear Zbaltazar by radio; open Seamus's secret room (2511); have the tracker mended by Elliot; go out by the great door with Seamus | People have moved and talk anew; nothing new to collect (PowerPyx) |
 | 7 | Dead End | A drain, flooded yards, a lonely house in the dark | Slide, flee, ride a cart; find Doc; light the generator with a fuse; burn the way home side by side with him; father and son meet | The Defluxor, a partner who fights along |
-| 8 | The Sewers | Round tunnels in lamplight, then halls of flesh with egg sacs and eyes (`007-momo-raft-sewer-tunnel.jpg`, `052-wall-of-eyes-sewers.jpg`) | Raft with Momo; open the water gate; Momo holds a door and stays; through nests, two switches, alarm; B-12 burns out; carry him and run | Eggs, body horror, carrying the friend; the weapon is lost |
+| 8 | The Sewers | Round tunnels in lamplight, then halls of flesh with egg sacs and eyes | Raft with Momo; open the water gate; Momo holds a door and stays; through nests, two switches, alarm; B-12 burns out; carry him and run | Eggs, body horror, carrying the friend; the weapon is lost |
 | 9 | Antvillage | A village in rings round a huge pillar in a round shaft, water falling, vines, soft light | B-12 remembers that he was human and is silent for a while; climb to Zbaltazar at the top; free: three plants for Malo | A place almost without danger, the great turn of the story |
-| 10 | Midtown | A metro station, then a shining shopping street with a turning hologram, police gates, a block of flats, a factory, a club (`038-midtown-entrance-with-lanterns.jpg`, `010-midtown-crossing-neon.jpg`, `013-midtown-nightclub-bar.jpg`) | Find Clementine; worker's jacket and helmet for Blazer; steal the atomic battery; sneak back into her sealed flat; read her four clues; get into the club and up to the VIP room; be betrayed | Sentinels, cones of light, boxes as cover, disguise by a helper. The longest chapter |
-| 11 | Jail | A decayed prison with galleries, a yard with cells and grass, sky on faulty screens (`036-jail-stairwell-cat-looks-up.jpg`) | Swing the cage open; bring Clementine her keys; free B-12 behind lasers; lock drones into cells; flee in a truck; start the metro alone | Playing without B-12, trapping Sentinels, a chase by truck |
-| 12 | Control Room | White, clean, empty like an airport; silent robots who clean | Open the door together; wake the screens by walking over the keys; scratch free three consoles; carry B-12 to the last panel; go out | No enemy; everything learned comes back once |
+| 10 | Midtown | A metro station, then a shining shopping street with a turning hologram, police gates, a block of flats, a factory, a club | Find Clementine; worker's jacket and helmet for Blazer; steal the atomic battery; sneak back into her sealed flat; read her four clues; get into the club and up to the VIP room; be betrayed | Sentinels, cones of light, boxes as cover, disguise by a helper. The longest chapter |
+| 11 | Jail | A decayed prison with galleries, a yard with cells and grass, sky on faulty screens | Swing the cage open; bring Clementine her keys; free B-12 behind lasers; lock drones into cells; flee in a truck; start the metro alone | Playing without B-12, trapping Sentinels, a chase by truck |
+| 12 | Control Room | White, clean, empty like an airport; silent robots who clean | Open the door together; wake the screens by walking over the keys; scratch free three consoles; carry B-12 to the last panel; go out | No enemy; scratching, walking over keys, pushing down and carrying come back once more |
 
-The look of chapters 3, 5, 9 and 12 is told from texts; we have no picture that surely shows them, except the cat beside B-12 in chapter 12 (`015-cat-lying-beside-broken-b12.jpg`).
+The look of each place in detail, and which of them we know from pictures: 04.
 
 **Which places connect.** Chapters 4, 6 and the end of 7 are the same quarter. The great door by the burning barrel leads to Dead End, the door past Morusque to the Sewers. Everything else is a one-way journey upwards. How large the places are: NamuWiki gives about 450 metres across for the whole city; a map does not exist in the game, and guides made by others draw one (gamepressure names a page, not opened).
+
+### Dangers
+
+| Chapter | Enemies | What one has to know |
+|---|---|---|
+| 2 Dead City | Zurks, first chase | About one minute down an alley. For the award one must come through untouched (09, point 15) |
+| 5 Rooftops | Zurks on the way up and on the roof | To be lured and shut in; at the end run in circles until the lift comes |
+| 7 Dead End | Zurks, second chase; later around Doc's house | Down a drain with a way left, middle and right, ending on a cart. It is the one that fails with mouse and keyboard (09, point 10). PowerPyx finds it easier than the first, many players the other way round |
+| 8 The Sewers | Eggs, eyes, swarms; last chase | On the last flight the cat carries B-12, who is switched off; the bag, the lamp and the weapon are out of use. After it no Zurk comes again |
+| 10 Midtown | Sentinels in the factory, then in the Residence; Peacemakers at the gates | Nothing hunts in the streets. The factory has two checkpoints, the second at the way out (P741) |
+| 11 Jail | Sentinels, up to two at a time; truck chase | In the first hall being seen does no harm (PowerPyx); guess: the story needs the cat to run |
 
 ### The Slums, place by place
 
@@ -51,7 +62,7 @@ The look of chapters 3, 5, 9 and 12 is told from texts; we have no picture that 
 | Grandma's shop | At the end of the alley past the bar |
 | Elliot Programming | Door with Nestor, scratch to be let in; Elliot upstairs |
 | Momo's flat | Highest neon sign; in by the window. Workshop, television, bed behind a curtain, a store that was a bathroom |
-| Clementine's old flat | Blue wall, photographs, desk; note book, sheet 6 |
+| Clementine's old flat | In by a window from the bar's roof, beside a painted sign and a red lantern; a broken door, a shelf by a bed (sheet 6), a desk (note book) |
 | The library, Doc's flat | Books to the ceiling, piano, safe, a dead robot at the table; note book, sheet 7 |
 | Zbaltazar's old flat | In by the ventilator shaft; boxes; note book |
 | Seamus's flat | Beside the laundry; four clocks, a picture before the keypad, Doc's laboratory |
@@ -64,7 +75,7 @@ The look of chapters 3, 5, 9 and 12 is told from texts; we have no picture that 
 |---|---|
 | Metro station and book corner | Train that will be needed later; memory, first robot to rub |
 | Main street and round square | Turning blue hologram of a police robot; shops, food stalls, sofa with a sleeping robot; closed lift with the warning "Organic Life Hazards" |
-| Shop with cat things (white robot in front) | Safe 8542 with the badge of the cat |
+| Shop on the right as one comes from the metro (robot dressed in white in front) | Safe 8542 with the badge of the cat |
 | Food shop with yellow sign (Mattbee's) and barber | Memories above the ceilings |
 | Clothes shop | Jacket on a dummy; cassette player in the changing room |
 | Hat shop | Hator; nobody may enter while goods come in. Delivery robot with boxes in front |
@@ -87,7 +98,7 @@ A blue shimmer of small squares marks the thing (Push Square). The contents come
 | 5 | Slums: poster of a video game ("Back Home 2") in Momo's bedroom | Played this game with the scientist; he misses him |
 | 6 | Slums: writing "RIP Humans" on a wall by a can machine | Probably that all people are dead and the robots went on with their habits (guess) |
 | 7 | Slums: painted robot over the air conditioners near Morusque | Probably how helpers turned into Companions (guess) |
-| 8 | Slums: plant in a toilet bowl, upstairs at Elliot's | Probably how people bred plants that grow without sun (guess) |
+| 8 | Slums: plant in a toilet bowl, upstairs at Elliot's | People found ways "to survive underground, like developing plants that can survive without sunlight." (TallyMan Gaming; that it belongs to this thing is our guess) |
 | 9 | Rooftops: flickering red neon sign | Current was rationed. Somebody lit forbidden rainbow lamps and was taken away; others followed with neon at home, to see colours as outside |
 | 10 | Rooftops: broken sign of Neco Corp in the red growth | The company bred bacteria against the rubbish. After the people were gone they changed: the Zurks |
 | 11 | Rooftops: when the transceiver is plugged in (by itself) | The stars are lamps on a sealed roof. "I have to open the city" |
@@ -215,9 +226,11 @@ The robots' writing is English with other signs for the letters, as players foun
 
 ## Not for ours
 
+The robots cannot drink, but the rooms are bars and one of them sleeps off its evening (named in N80, N921, P81, P911).
+
 | In Stray | Replacement for our game |
 |---|---|
 | **Mahjong table** in Antvillage (chapter 9) with an award for jumping on it | Robots who sort the smallest screws by size, or lay a huge jigsaw puzzle; the cat walks through it and they begin again with a sigh |
-| **Dufer Bar** in the Slums, bar and night club in Midtown, sleeping drunk robot | A soup kitchen or tea house; a robot asleep because its battery is low, whom one wakes by pushing it to the socket; a dance hall where a musician needs a new record |
+| **Dufer Bar** in the Slums, bar and night club in Midtown, sleeping drunk robot | A soup kitchen or tea house; a robot asleep because its battery is low, whom one wakes by pushing it to the socket; a dance hall with juice where a musician needs a new record. What players love in these rooms is the musician, the lamp and the sleeping place, and all three move with ease |
 | **"Strange Drink"** traded for a lever | A bottle of machine oil or a cold lemonade for the one who works the stage |
 | **Smoking incense and stick held like a cigar** (`057-two-robots-on-the-kerb.jpg`, guess) | A kettle that steams, a toy whistle in the robot's hand |

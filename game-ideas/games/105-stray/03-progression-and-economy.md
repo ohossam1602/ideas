@@ -28,7 +28,7 @@ So there is **no skill that the player builds up**. New things replace old ones.
 | PowerPyx | - | 4 to 6 h | - |
 | Video Games Chronicle | under 5 h | - | roughly double |
 | PC Gamer / Push Square / GamesRadar | 6 to 8 h / 7 to 10 h / 6 to 10 h, by how much one looks around | | |
-| Players | 4 to 6 h | 7 to 10 h | 10 to 12 h (09, point 2) |
+| Players' reviews | 4 to 6 h | 7 to 10 h | 10 to 12 h |
 | In one go | under 2 h for the award; 1 h 20 to 1 h 50 in reviews (P371, P72, P986); 1 h 45 (TrueAchievements); records just under 1 h (Laced Records) | | |
 
 The rhythm of the chapters (loud = pursued or sneaking):
@@ -49,7 +49,7 @@ The two quarters hold the greatest share of the time and nearly all side tasks.
 | Badge (6) | Side tasks or climbing | A small sign on the harness | Yes, but nobody in the city speaks of it (guess; no source tells of a line) |
 | Achievement (24) | See 02 | A name on the account | - |
 
-**Losing and catching up.** Finds are written down only at the next save point (N188, P633). A closed quarter is reached again only by the chapter menu, which always starts the chapter at its beginning (P899). Guides agree that all collected things stay on the same save, so nothing is lost for good (PowerPyx, GamesRadar). Players who had to restart a chapter because of the dead light gun tell otherwise: sheets, codes and things were gone (N559, N711, P380). A list shows how many memories are missing in each chapter, but nothing shows badges or places to scratch (N750, PowerPyx).
+**Losing and catching up.** How the game saves: 07. A closed quarter is reached again only by the chapter menu, which always starts the chapter at its beginning (P899). Guides agree that all collected things stay on the same save, so nothing is lost for good (PowerPyx, GamesRadar). Players who had to restart a chapter because of the dead light gun tell otherwise: sheets, codes and things were gone (N559, N711, P380). A list shows how many memories are missing in each chapter, but nothing shows badges or places to scratch (N750, PowerPyx).
 
 **Two runs for everything.** Most need one slow run with collecting and one new fast run (P103, P258). Rare awards by share of owners: under two hours 2.6 %, scratch in each chapter 4.4 %, all badges and one hour of sleep 5.5 % each (Steam, 25 December 2026).
 
@@ -71,9 +71,9 @@ The two quarters hold the greatest share of the time and nearly all side tasks.
 | Sales | Half price (14.99) on Steam, PlayStation, Xbox and both Switch shops at the end of 2026; Deku Deals knows no lower price on a console; a Steam key cost 11.39 at another dealer. We found no full history of the Steam price | Deku Deals, 28 December 2026 |
 | Subscriptions | PlayStation Plus Extra and Premium from day one until July 2023; monthly game for all PlayStation Plus members in November 2025 | Wikipedia, VGC |
 | Boxed copies | PS5 in September 2022 with six art cards; a special edition in December 2022 with poster and patch; Xbox 2023; Switch; Switch 2 at 49.99 dollars | Wikipedia, Gematsu, Deku Deals |
-| Music | Soundtrack on Steam (70 pieces) and vinyl in May 2023 | SteamDB, Wikipedia |
+| Music | Soundtrack on Steam (70 pieces, see 06) and vinyl in May 2023 | SteamDB, Wikipedia |
 | Upgrade | Switch to Switch 2: free | CGMagazine |
-| Film rights | Animated film announced in 2023 | PC Gamer |
+| Film rights | An animated film, see 00 | PC Gamer |
 | Advertising, purchases in the game | none | Steam |
 
 **What the subscription did.** Stray had more players than any other title in the first twelve months of the new PlayStation Plus (GAMINGbible quoting GamesIndustry.biz, June 2023), and at the same time the best start of its publisher on Steam (62,963 at once, VGC). So being included on one system did not harm the sale on the other (guess: it helped, because everybody spoke of the cat).
@@ -82,9 +82,4 @@ The two quarters hold the greatest share of the time and nearly all side tasks.
 
 ## What it means for our game
 
-- Ask less than 30 dollars for five to seven hours, or say the length on the page (09, point 2).
-- Keep the four-can economy: a currency with exactly as many coins as wares needs no balancing and no grind. But show how many there are.
-- Every find should change something at once that one can see and use (09, point 15).
-- Save each find at once (09, point 18).
-- One ability should grow over the whole game (09, point 3).
-- Add an open city after the end: it lengthens the game with rooms that already exist (09, points 2 and 9).
+One thing that 11 does not say: keep the four-can economy. A currency with exactly as many coins as wares needs no balancing and no grind. But show how many there are. Price, finds, saving, a skill that grows and an open city after the end: 11, numbers 22, 14, 16, 2 and 10.

@@ -18,7 +18,7 @@ Keys from Magic Game World (pads), EIP Gaming, Gamenguides and Mejoress (keyboar
 | Bag and memories | Tab | cross up | cross up |
 | B-12, help | 1 | cross down | cross down |
 | Torch | 2 | cross left | cross left |
-| Pages in the bag | 1, 2 | LB, RB | L1, R1 |
+| Pages in the bag; choose; leave | 1, 2; R; Tab | LB, RB; rest not given | L1, R1; rest not given |
 | Camera behind the cat | middle mouse button | press right stick | R3 |
 | Pause | not found | not listed | Options |
 
@@ -34,7 +34,7 @@ On Switch the keys were not found in any page we opened; the picture of Switch 2
 |---|---|---|
 | Graphics | Screen, size, full screen | Real full screen since Hotfix 2; without the tick a window without a border |
 | | Render resolution | Up to 200 % (PCGamingWiki) |
-| | Highest frame rate | 30, 60, unlimited. **60 is the safe choice**: above it cats fall through walls (09, point 10) |
+| | Highest frame rate | 30, 60 (as delivered, PC Gamer), unlimited. **60 is the safe choice**: above it cats fall through walls (09, point 10) |
 | | Wait for the picture (V-sync) | on, off |
 | | Effects, shadows, textures, mesh | low, medium, high. No ready-made sets |
 | | Motion blur | slider; full by default. gamepressure says that it can be turned off, N517 that it can only be lowered |
@@ -59,7 +59,7 @@ On Switch the keys were not found in any page we opened; the picture of Switch 2
 |---|---|---|
 | Nothing | Most of the time | - |
 | Button sign (can be switched off) | On a ledge, a thing, a robot's leg | Small and round, on the thing itself (`003-grandma-dialogue-box.jpg` shows the style: "NEXT" with a round key) |
-| Text box | In talks | Stands in the room beside the head. White head line with name for robots, orange for B-12 (`005-b12-goal-dialogue-box.jpg`); dark blue ground, thin light letters, names of aims in yellow |
+| Text box | In talks | Stands in the room beside the head, a little tilted and glowing, as if B-12 projected it. White head line with name for robots, orange for B-12 (`005-b12-goal-dialogue-box.jpg`); dark blue ground, thin light letters, names of aims in yellow |
 | Gauge of the Defluxor | Chapters 7 and 8 | Beside B-12 in the air |
 | Cones of light | From chapter 10 | Blue, yellow, red on the floor: display and light in one |
 | Name of the chapter | At its start | In robot writing with a line of plain text (PC Gamer names it as the key to the cipher) |
@@ -73,8 +73,8 @@ No tutorial pages. Keys are shown at the first use and always after that. B-12 r
 
 ## Saving
 
-- The game saves by itself at set points of the story and at some deeds, such as handing over a sheet of music (N532, one player). Not by hand, not at each find (N188, P823).
-- The longest stretch between two points: not found as a number. Players lost half an hour of collecting (P633). The Neco factory has only two points (P741).
+- The game saves by itself at set points of the story and at some deeds, such as handing over a sheet of music (N532, one player). Not by hand, not at each find (N188, P823), so finds since the last point are lost on dying or leaving (N188, P633).
+- The longest stretch between two points: not found as a number. Players lost half an hour of collecting (P633).
 - Several files: P224 counts three, P131 and N760 one. The start of a new game for the 2-hour award asks for a new file (PowerPyx, TrueAchievements), so more than one must be possible; the number stays open.
 - Chapter menu: any reached chapter, always from its start. Collected things stay, the bag of the running story does not (N663).
 - After a death a short loading time on PC and PlayStation, a long one on Switch (Nintendo Life, Shacknews).
@@ -92,7 +92,7 @@ No tutorial pages. Keys are shown at the first use and always after that. B-12 r
 
 ## What is clumsy
 
-1. **Mouse and keyboard in chases.** The view leads by itself, and in "Dead End" the mouse stops steering for some (15 N reviews; 09, point 10). The game itself advises a pad at the start (P631).
+1. **Mouse and keyboard in chases** (09, points 10 and 12).
 2. **Small steps need the jump key too** (N989).
 3. **One key, three meanings:** meow, shake off, leave the talk.
 4. **Talk boxes stand in the world,** so they can lie outside the view (N654).
@@ -102,8 +102,8 @@ No tutorial pages. Keys are shown at the first use and always after that. B-12 r
 
 ## For our game
 
-- First start: ask *mouse or pad?* and *do you get sick easily?* and set camera, blur, view and dot from the answer (09, points 12 and 17).
+Beside what 11 says (numbers 7, 8, 16, 17, 23):
+
+- Ask at the first start: *mouse or pad?*, and set camera and signs from the answer.
 - Every hold and every hammering as a switch from the first day.
-- Text size, contrast and a second sign besides colour for danger.
-- Save each find at once, the place on leaving (09, point 18).
-- A gauge for finds of every kind, by quarter (09, point 15).
+- A second sign besides colour for danger.

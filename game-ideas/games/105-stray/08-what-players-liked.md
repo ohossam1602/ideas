@@ -1,6 +1,6 @@
 # Stray: What players liked
 
-**Basis.** 1,997 Steam reviews with text, all read in full, in every language, and coded one by one (26 to 28 December 2026): 998 positive ones (**P**) and 999 negative ones (**N**). Two more that hold only one word (M1, "boring") or a cat face with "meow" (MP1) are counted apart. **Both groups are samples**: 1,000 of the 177,026 positive and 1,000 of the 5,075 negative reviews, the most helpful of ten equal periods from July 2022 to December 2026. A figure therefore says how often a point stands in these reviews, not in all. P and N are never added up. One review can stand in several points. Every count with its review numbers is in `_work/counts.md`, the rules are in `_work/tmp/r2/scheme.md`.
+**Basis.** 1,997 Steam reviews with text, all read in full, in every language, and coded one by one (26 to 28 December 2026): 998 positive ones (**P**) and 999 negative ones (**N**). Two more that hold only one word (M1, "boring") or a cat face with "meow" (MP1) are counted apart. **Both groups are samples**: 1,000 of the 177,026 positive and 1,000 of the 5,075 negative reviews, the most helpful of ten equal periods from July 2022 to December 2026. A figure therefore says how often a point stands in these reviews, not in all. P and N are never added up. One review can stand in several points. A second reader coded a sample of 323 again: about 3 % of the codes were wrong and 1 to 2 % missing, so a share here and in 09 can be off by about three points in a hundred. Every count with its review numbers is in `_work/counts.md`, the rules are in `_work/tmp/r2/scheme.md`.
 
 "P340" and "N9" are our own review numbers. Hours are hours played when the review was written, "helpful" is the number of votes for it, "(translated)" marks words from another language.
 
@@ -9,10 +9,10 @@
 | 1 | The look of the city | 519 (52 %) | 289 (29 %) |
 | 2 | The story | 508 (51 %) | 52 (5 %) |
 | 3 | Being a cat that moves like a cat | 423 (42 %) | 168 (17 %) |
-| 4 | It moves people | 339 (34 %) | 6 (1 %) |
-| 5 | Atmosphere | 327 (33 %) | 61 (6 %) |
+| 4 | It moves people | 342 (34 %) | 11 (1 %) |
+| 5 | Atmosphere | 327 (33 %) | 62 (6 %) |
 | 6 | A world of robots with lives of their own | 282 (28 %) | 46 (5 %) |
-| 7 | Music and sound | 249 (25 %) | 49 (5 %) |
+| 7 | Music and sound | 251 (25 %) | 50 (5 %) |
 | 8 | Small details, made with love | 228 (23 %) | 6 (1 %) |
 | 9 | What a cat may do | 196 (20 %) | 28 (3 %) |
 | 10 | Poking around | 167 (17 %) | 23 (2 %) |
@@ -32,7 +32,7 @@
 | 24 | Chases, stealth and the light gun | 37 (4 %) | 2 (0 %) |
 | 25 | For partners, children, beginners | 33 (3 %) | 2 (0 %) |
 
-Another way to read the table: **what even the disappointed leave standing.** 458 of the 999 negative reviews praise something. They name the look of the city (289), the cat (168), the atmosphere (61), the idea (60) and then the story (52) and the music (49). The story is second among those who like the game and first among the complaints of those who don't (09, point 1), so it is the point that divides them. 393 P reviews also praise the game as a whole (best game, masterpiece, 10 of 10) without that counting as a point here.
+Another way to read the table: **what even the disappointed leave standing.** 459 of the 999 negative reviews praise something. They name the look of the city (289), the cat (168), the atmosphere (62), the idea (60) and then the story (52) and the music (50). The story is second here and first among the complaints (09, point 1), so it divides the players. 393 P reviews also praise the game as a whole (best game, masterpiece, 10 of 10) without that counting as a point here.
 
 ### 1. The look of the city
 **What.** P 519 (52 %), N 289 (29 %). It leads by far among the N reviews and just before the story among the P reviews. Praised are the light (neon signs, lamps in puddles, dust in the sun), the narrow streets piled up into the height, the plants in the ruins of the beginning, and the cat's coat and movement as part of the picture. Several players recognise Kowloon, the walled quarter of Hong Kong that was torn down (P101, P622, P645).
@@ -46,7 +46,7 @@ Another way to read the table: **what even the disappointed leave standing.** 45
 **For our game.** One dense quarter in several storeys gives more than a wide map. Give each area one main colour and one feeling, and lead by light instead of arrows. Put a large part of the art budget here: it is what even those who dislike the game go on praising.
 
 ### 2. The story
-**What.** P 508 (51 %), N 52 (5 %). Players speak of a story about freedom, friendship and loss: a cat helps robots who have waited for generations to see the sky. Its praise grows with the hours (17 % of the P reviews under 2 hours, 45 % at 2 to 5, 50 % at 5 to 10, 57 % at 10 and more) and over the years (42 % in 2022, 40 % in 2023, 52 % in 2024, 58 % in 2025, 59 % in 2026).
+**What.** P 508 (51 %), N 52 (5 %). Players speak of a story about freedom, friendship and loss: a cat helps robots who have waited for generations to see the sky. Its praise grows with the hours and over the years (tables at the end).
 
 **Why.** People expected a cute cat and got a serious story; this surprise is told again and again (P803, P545, P888). It is told with little: short lines, things left lying about, and 27 memories that put the past together piece by piece.
 
@@ -59,7 +59,7 @@ Another way to read the table: **what even the disappointed leave standing.** 45
 ### 3. Being a cat that moves like a cat
 **What.** P 423 (42 %), N 168 (17 %). The count holds every praise of the cat as hero: that it is one, that it is sweet, and how it moves. In 39 of these P reviews read again, about 16 spoke of the moves and habits: how the cat walks, stretches, creeps under things, crouches before a leap, shakes its paws and flops over when the harness is put on it for the first time.
 
-**Why.** Cat owners know every movement by heart and check it. The movements are not only shown, they are answered: robots stumble over the cat, paint keeps its paw prints (P58), keyboards type nonsense when it walks over them. The praise is about equal in all groups of hours (40 % of the P reviews under 2 hours, 34 % at 2 to 5, 42 % at 5 to 10, 45 % at 10 and more), so it does not wear off.
+**Why.** Cat owners know every movement by heart and check it. The movements are not only shown, they are answered: robots stumble over the cat, paint keeps its paw prints (P58), keyboards type nonsense when it walks over them. The praise is about equal in all groups of hours, so it does not wear off.
 
 - "a videogame where you don't play it like a human. You play it like a cat." (P395, 11 h, April 2024, 30 helpful)
 - "the developers spared no expense to capture exactly what it means to be a cat." (P46, 23 h, July 2022, 1,181 helpful)
@@ -68,7 +68,7 @@ Another way to read the table: **what even the disappointed leave standing.** 45
 **For our game.** Choose a hero whose body players know, and study the real animal until owners nod. Small useless movements (stretching, sneezing, turning round before lying down) count for more than a further skill.
 
 ### 4. It moves people
-**What.** P 339 (34 %), N 6 (1 %). They wept, were near tears or call it moving and sad; what B-12 does at the end is named again and again. By year: 23 % in 2022, 24 % in 2023, 29 % in 2024, 42 % in 2025, 47 % in 2026. After the story it is the point with the widest gap between the two groups: 6 N reviews say so.
+**What.** P 342 (34 %), N 11 (1 %). They wept, were near tears or call it moving and sad; what B-12 does at the end is named again and again. The share doubles from 2022 to 2026. After the story it is the point with the widest gap between the two groups: 11 N reviews say so.
 
 **Why.** The cat cannot speak and cannot mourn in words, so the player does it. Friends stay behind one after the other, each with one short sentence. A helpless animal in danger does the rest.
 
@@ -79,7 +79,7 @@ Another way to read the table: **what even the disappointed leave standing.** 45
 **For our game.** Let the hero say nothing at the saddest moment, and give the player one small thing to do in it: lie down beside the friend, or carry something of it along (P441 and P955 wish for that). Take farewells one at a time and keep them short.
 
 ### 5. Atmosphere
-**What.** P 327 (33 %), N 61 (6 %). The word stands for the mixture of ruin and warmth: a dying city in which somebody still plays the guitar.
+**What.** P 327 (33 %), N 62 (6 %). The word stands for the mixture of ruin and warmth: a dying city in which somebody still plays the guitar.
 
 **Why.** Sound, light and pace pull the same way, and there is nothing on the screen but the picture (P46). P298 finds the best word for it: "oppressive cosiness" (translated).
 
@@ -91,7 +91,7 @@ Another way to read the table: **what even the disappointed leave standing.** 45
 ### 6. A world of robots with lives of their own
 **What.** P 282 (28 %), N 46 (5 %). 187 P reviews praise the world and its ideas (machines that copy the people who are gone, classes from the bottom of the city to the top, a police that shoots), 154 the robots as persons.
 
-**Why.** Their faces are plain screens with a few signs on them, so every mood can be read at once (P92, P186); that they cost little to make is a guess. They wear clothes, have trades and small worries: a programmer who freezes, an old woman who knits from cables, a musician without sheet music, a barman. Of the friends, Doc, the guitar player Morusque and Clementine are named most (word search in the 998 P reviews: 16, 11 and 9; B-12: 116).
+**Why.** Their faces are plain screens with a few signs on them, so every mood can be read at once (P92, P186); P710 calls them "visually unique, easy to read, and efficient from a development standpoint". They wear clothes, have trades and small worries: a programmer who freezes, an old woman who knits from cables, a musician without sheet music, a barman. Of the friends, Doc, the guitar player Morusque and Clementine are named most (word search in the 998 P reviews: 16, 11 and 9; B-12: 116).
 
 - "The robots feel more human than the actual humans in many other games" (P30, 11 h, July 2022, 316 helpful)
 - "Every part of this world feels lived in." (P452, 8 h, July 2024, 284 helpful)
@@ -100,7 +100,7 @@ Another way to read the table: **what even the disappointed leave standing.** 45
 **For our game.** A screen, a mask or a lamp as a face saves the whole expense of lips and wrinkles and is read faster. Give every person in the street one trade, one worry and one thing they react to.
 
 ### 7. Music and sound
-**What.** P 249 (25 %), N 49 (5 %). Electronic, quiet, sometimes strange music that changes with the place; steps that sound different on metal, puddles, piano keys and computer keys (P12); robots who speak in a babble of their own.
+**What.** P 251 (25 %), N 50 (5 %). Electronic, quiet, sometimes strange music that changes with the place; steps that sound different on metal, puddles, piano keys and computer keys (P12); robots who speak in a babble of their own.
 
 **Why.** Music is also a thing in the world: a guitar player plays each sheet of music the cat brings him, and the cat may sleep beside him while he plays. Collecting thus ends in a song.
 
@@ -145,7 +145,7 @@ Another way to read the table: **what even the disappointed leave standing.** 45
 **For our game.** Build each street three times: on the ground, at window height and on the roofs. Put something at the end of every dead end, if only a funny line.
 
 ### 11. Calm
-**What.** P 149 (15 %), N 4 (0 %). A game to come down with after work, without a clock, without points. The share doubles over the years: 9 % in 2022, 9 % in 2023, 14 % in 2024, 19 % in 2025, 21 % in 2026.
+**What.** P 149 (15 %), N 4 (0 %). A game to come down with after work, without a clock, without points. The share more than doubles over the years.
 
 **Why.** No scores, no levels, no loss of things; the player sets the pace, and there are places to do nothing. The chases are short islands in it, which some wish away (09, point 7).
 
@@ -200,7 +200,7 @@ Another way to read the table: **what even the disappointed leave standing.** 45
 **For our game.** Join the tool for the menus, the light, the bag and the interpreter in one person who wants something. Let the player find that person's story piece by piece, on the main road.
 
 ### 16. Worth the money
-**What.** P 88 (9 %), N 0 (0 %). They call the price fair, some at full price, others in a sale. The share falls over the years (16 % in 2022, 12 % in 2023, 8 % in 2024, 4 % in 2025, 7 % in 2026). 222 P reviews say that the game is short or dear (09, point 2).
+**What.** P 88 (9 %), N 0 (0 %). They call the price fair, some at full price, others in a sale. The share falls over the years. 222 P reviews say that the game is short or dear (09, point 2).
 
 - "I think it is a steal at its base price of 30." (P147, 12 h, February 2023, 92 helpful)
 - "Well worth the time, but quite short" (P325, 5 h, December 2023, 235 helpful)
@@ -244,7 +244,7 @@ Another way to read the table: **what even the disappointed leave standing.** 45
 **For our game.** Six dense hours are enough if the price fits. Cut the weakest chapter.
 
 ### 20. Achievements, collecting, a second run
-**What.** P 66 (7 %), N 0 (0 %). It is a point of those who stay: 0 % of the P reviews under 2 hours, 4 % at 2 to 5, 2 % at 5 to 10, 13 % at 10 and more.
+**What.** P 66 (7 %), N 0 (0 %). It is a point of those who stay: hardly anybody names it before 10 hours.
 
 **Why.** Many achievements are jokes on cats (sleep an hour, sink a ball, scratch in every chapter) and invite play instead of work. The run in under two hours gives a second journey another meaning.
 
@@ -277,7 +277,7 @@ Another way to read the table: **what even the disappointed leave standing.** 45
 **For our game.** Leave the animal without a name and let players choose its coat. Treat its danger with care, because some people play in mourning.
 
 ### 23. The ending
-**What.** P 44 (4 %), N 3 (0 %). The roof opens, light falls into every street, and the friend is gone. Praised as sad and right.
+**What.** P 44 (4 %), N 3 (0 %). Praised as sad and right (what happens: 05, chapter 12).
 
 **Why.** Somebody pays for the wish of all, and the player sees the result at once: the whole city in daylight. In the same sample 46 P reviews find it abrupt or miss the family (09, point 16), so it divides even those who love the game.
 
@@ -323,10 +323,10 @@ By hours played, share of the P reviews of each column:
 | 1. The look of the city | 40 % | 44 % | 52 % | 55 % |
 | 2. The story | 17 % | 45 % | 50 % | 57 % |
 | 3. Being a cat that moves like a cat | 40 % | 34 % | 42 % | 45 % |
-| 4. It moves people | 12 % | 30 % | 33 % | 38 % |
+| 4. It moves people | 12 % | 30 % | 34 % | 38 % |
 | 5. Atmosphere | 27 % | 26 % | 29 % | 39 % |
 | 6. A world of robots with lives of their own | 12 % | 22 % | 28 % | 32 % |
-| 7. Music and sound | 21 % | 16 % | 23 % | 29 % |
+| 7. Music and sound | 21 % | 17 % | 23 % | 29 % |
 | 8. Small details, made with love | 23 % | 18 % | 20 % | 27 % |
 | 9. What a cat may do | 29 % | 19 % | 16 % | 23 % |
 | 10. Poking around | 12 % | 16 % | 15 % | 20 % |
@@ -344,10 +344,10 @@ By year, share of the P reviews of each year:
 | 1. The look of the city | 52 % | 48 % | 54 % | 50 % | 57 % |
 | 2. The story | 42 % | 40 % | 52 % | 58 % | 59 % |
 | 3. Being a cat that moves like a cat | 41 % | 38 % | 37 % | 48 % | 47 % |
-| 4. It moves people | 23 % | 24 % | 29 % | 42 % | 47 % |
+| 4. It moves people | 23 % | 24 % | 29 % | 43 % | 47 % |
 | 5. Atmosphere | 32 % | 28 % | 23 % | 39 % | 42 % |
 | 6. A world of robots with lives of their own | 20 % | 27 % | 23 % | 36 % | 31 % |
-| 7. Music and sound | 34 % | 26 % | 17 % | 27 % | 26 % |
+| 7. Music and sound | 36 % | 26 % | 17 % | 27 % | 26 % |
 | 8. Small details, made with love | 29 % | 15 % | 19 % | 23 % | 32 % |
 | 9. What a cat may do | 23 % | 15 % | 20 % | 18 % | 26 % |
 | 10. Poking around | 16 % | 17 % | 14 % | 15 % | 21 % |
@@ -359,11 +359,6 @@ By year, share of the P reviews of each year:
 | 16. Worth the money | 16 % | 12 % | 8 % | 4 % | 7 % |
 
 The positive texts did not grow longer over the years (median 512 signs in 2022, then 385, 428, 367 and 405), so longer texts do not explain the rise of the story, the feelings and the calm. Later players come without the quarrel about awards and price, and write about how it felt (guess). "Worth the money" falls, although sales became deeper.
-
-## Not for ours
-
-- **Mahjong table** in Antvillage (chapter 9), with an achievement for spoiling the game ("Cat-a-strophe", 35.1 %). Dice and card games and the like are not for ours. Replacement: robots sorting screws or laying a jigsaw puzzle, and the cat sweeps it off.
-- **Bar and night club** (P911, P81). The robots there cannot drink, but the rooms are bars, a robot sleeps off its evening and a "Strange Drink" opens a way (chapter 10). Alcohol as something good is not for ours. Replacement: a tea house, a soup kitchen, a dance hall with juice. What players love there is the musician, the lamp and the sleeping place, and all three move with ease.
 
 ## The press
 

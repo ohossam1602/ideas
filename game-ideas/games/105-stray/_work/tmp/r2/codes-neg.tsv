@@ -54,7 +54,7 @@ N53	hy
 N54	sk hy ju in li lo ch pe ax lk +s
 N55	ju sk bt ch fe pz hy pr rp
 N56	ju in
-N57	ga hy +a +g
+N57	ga hy +g
 N58	bo ch fe +g +c pr
 N59	cam ju li lk gu ch sn bu so fa st fe op dw bo lg +g sl
 N60	fa +g
@@ -86,11 +86,11 @@ N85	ga bo ju li +c +g
 N86	sh pr ga ju ea
 N87	sk ga bo
 N88	hy +c
-N89	rp bo sa +g +t +s
+N89	rp bo sa +g +t +s +y
 N90	li cu ga sk
 N91	bo aw pz
 N92	ga bo pz hy aw +a +i
-N93	bo st ea
+N93	bo st
 N94	aw hy
 N95	bo st pz zu ju ho lg ch ms aw sh lk rp en rw
 N96	zu co op
@@ -193,7 +193,7 @@ N192	fe +s
 N193	sh pr ho re hy lo +c
 N194	st bo fe
 N195	pr st sa
-N196	bo ga en hy +g +t
+N196	bo ga en +g +t
 N197	sn zu sh
 N198	bo lo dk +g +u
 N199	fa en
@@ -223,7 +223,7 @@ N222	cr
 N223	ms op +c +i +w
 N224	sh pz fe ho dw sk en pr hy +g
 N225	zu ju dw
-N226	li sk st fe hy +r +g
+N226	li sk st fe hy +r +g +y
 N227	co bu b6
 N228	co
 N229	ju in fe st +g +a bo
@@ -238,7 +238,7 @@ N237	dw st
 N238	sk
 N239	zu op
 N240	co zu b6 cd
-N241	sh pr re rp hy +w +s +q
+N241	sh pr re rp hy +w +s +q pz
 N242	ms op cam
 N243	ac +g +s
 N244	ms cam op
@@ -368,7 +368,7 @@ N367	st bo ga +c +g
 N368	op pr
 N369	bo fe ch
 N370	sh ga pz in ju fe ch zu st en pr hy +c +g
-N371	bo pr ea
+N371	bo pr +u
 N372	li ga re in +i
 N373	sh li en aw pr hy +g +w
 N374	pr ju
@@ -397,11 +397,11 @@ N396	ga st en sh pr re +g +i
 N397	cr bu sa
 N398	lo op zu ju ga st +g +x +i
 N399	ga lk ms pr
-N400	bo pz ch st ju ga +g
+N400	bo pz ch st ga +g
 N401	hy bo zu +g
 N402	cr +g
 N403	ms ga rp lo +g +c
-N404	co zu ju +i +a
+N404	co zu ju +i
 N405	co zu
 N406	zu pe
 N407	sh pr +g
@@ -469,13 +469,13 @@ N468	pe sa lo sh pr
 N469	zu ho op co dx +i +g +z +t
 N470	ga pz ea st bt +g +a
 N471	pz pr
-N472	st ga zu ho +c +w
+N472	st ga zu ho +c +w +a
 N473	sa zu
 N474	sh re pr
 N475	ga pz fe bo +g +c
 N476	bu b4
 N477	ju ga sn bu sk bt st fe ch in rp sh lk
-N478	zu +g +w +s +V
+N478	zu +g +w +s +V +y
 N479	co
 N480	st co sn pz sh pr hy +g
 N481	st bo fe in li lk bu sa pr +k b3 b4
@@ -485,7 +485,7 @@ N484	ga ju +i
 N485	bo ga hb +c
 N486	sh +g
 N487	hy aw ch st lg in rw +g +w +t
-N488	ga st lk hy +c
+N488	ga st lk +c
 N489	sh pr +i
 N490	bo hy pr
 N491	li fe ga
@@ -507,7 +507,7 @@ N506	sk st zu lk +g +u ga
 N507	bt dw en vo sk +g +t +c +i
 N508	bo hy
 N509	0
-N510	hy pe co bo +s
+N510	hy pe co bo +s +y
 N511	st pr li hb cam co sa bu re sh
 N512	ms cam ga ju
 N513	ac
@@ -542,7 +542,7 @@ N541	hy rp pz ch +c +m
 N542	fe bo pr
 N543	bu +g +s
 N544	li ju ga
-N545	st so cam rp +c +w +x bu
+N545	st so cam rp +c +w +x bu +a
 N546	bu pe
 N547	ea st +g lg sh
 N548	sk li hb bt lg st +g +w
@@ -681,7 +681,7 @@ N680	pr sh ac ga
 N681	sh pr
 N682	ms bo
 N683	st pz +c
-N684	bo ju pz st ea sk pr +g
+N684	bo pz st ea sk pr +g
 N685	ga li pr
 N686	en sh bo cam pr
 N687	bo +g +w
@@ -804,7 +804,7 @@ N803	bu sa pe b3
 N804	co
 N805	pz ga +g
 N806	ga bo pz fe li ea hy +g
-N807	zu sa hy pr dw ac +g +a +u
+N807	zu sa hy pr dw ac +g +a +u +y
 N808	bo rw st vo pz pr dw +o +g +t sh hb
 N809	ga ju pz ea sn +g +a +i li
 N810	ho
@@ -844,7 +844,7 @@ N843	dw bo
 N844	pe bo
 N845	hy li ju pz ga +g
 N846	st +g hy
-N847	+c +k +w +r +g +b +y
+N847	+c +k +w +r +g +b +y ea
 N848	ac ho
 N849	lo sk
 N850	lo
@@ -876,7 +876,7 @@ N875	co zu cam b6
 N876	li ch dk +u +e in
 N877	ms +w +g +u +L +c
 N878	lo pr
-N879	bo pe +a
+N879	bo pe +a hy
 N880	co lo in zu b6
 N881	sh fa
 N882	zu sn sa dw fe +w +g +x +l pr en
@@ -975,8 +975,8 @@ N974	bu
 N975	bu
 N976	bo ga st +g
 N977	hy rp so
-N978	st fa ga ju li ch pr hy bo fe +g +u +c
-N979	sh re pz bt ch st ju +c
+N978	st fa ga ju li ch pr hy bo fe +g +u +c +a
+N979	sh re pz bt ch st +c
 N980	cr pe li bo
 N981	bu b1
 N982	zu

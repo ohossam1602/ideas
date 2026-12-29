@@ -279,13 +279,17 @@ All pages lie in `_work/pages/` (one file each, list in `12-sources.md`). Where 
 
 | What could not be found | Where we looked |
 |---|---|
-| Wording of B-12's 27 memories; contents of 4, 16, 18, 21, 22, 23; contents of 3, 6, 7, 8 only guessed | 9 guides, TV Tropes, NamuWiki, two GDC papers, TallyMan Gaming entries 4 to 14, a Steam discussion. The Fandom wiki has pages for it, but refuses programs; neoseeker.com bars programs |
-| Exact rules of Zurks: how many may cling, seconds until death, seconds of shaking | gamepressure, PowerPyx, TV Tropes, reviews |
-| Exact rules of Sentinels: size of the cone, time from blue to red, number of shots | gamepressure, PowerPyx, Gamer Guides, reviews (P10: 1 to 2 hits) |
+| Wording of B-12's 27 memories; contents of 4, 16, 18, 21, 22, 23; contents of 3, 6, 7 only guessed (8: told by TallyMan Gaming, but not for which thing) | 9 guides, TV Tropes, NamuWiki, two GDC papers, TallyMan Gaming entries 4 to 14, a Steam discussion. The Fandom wiki has pages for it, but refuses programs; neoseeker.com bars programs |
+| Exact rules of Zurks: how many may cling, seconds until death, seconds of shaking | gamepressure (also its page on healing), PowerPyx, Gamer Guides, TV Tropes, reviews |
+| Exact rules of Sentinels: size of the cone, time from blue to red, number of shots | gamepressure, PowerPyx, Gamer Guides (one hit; no times), reviews (P10: 1 to 2 hits) |
 | Defluxor: seconds of use and cooling (only N160: about 5 s) | the same |
 | Longest stretch between two save points; number of save files (P224: 3, P131 and N760: 1) | guides, PCGamingWiki |
 | Pictures of the option menus, exact names and order of options, field of view | PCGamingWiki, PCGamesN, gamepressure, Overclock3D (texts only); no new pictures could be fetched |
-| Keys on Switch; some keys on the keyboard (look closer, pages, camera) | Magic Game World, EIP Gaming, Nintendo Life |
+| Keys on Switch; the pause key of the keyboard | Magic Game World, EIP Gaming, Gamenguides, Mejoress, Nintendo Life |
+| Sound: a Zurk alone and a warning before the swarm, the violet beam, a Sentinel at blue, yellow and red, eggs, the alarm; the loudness of music under a talk | A Sound Effect (read three times), Laced Records (two pages), TechRaptor, TallyMan Gaming 3 to 14 (a story, so only a hint), word search in all reviews. To be heard only in the game |
+| Which piece plays in which scene | VGMdb gives all 70 titles; laid to the chapters by title and order, marked (g) in 06. "Roberto is Out" fits nowhere. Laced Records, Gamer Reverie, Sputnikmusic name no scenes |
+| Look of chapters 3, 5, 7, 9, the factory and the metro | No picture; 04 rests on TallyMan Gaming, PowerPyx, TheGamer, Kotaku, and says so. Colours of Doc's house, the factory halls and the laboratory of chapter 3 are named nowhere |
+| Chapters of pictures 012, 029, 049, 050, 053, 058 | Neither picture nor player's title says it |
 | Real number of copies sold | Wikipedia (none), Steam Page Analyzer (estimate), levvvel.com (nothing) |
 | History of the Steam price, deepest sale on Steam itself | steambase.io led to a foreign site, Deku Deals knows today's price and lows of the consoles |
 | Map of the Slums and of Midtown | gamepressure names a page, not opened; the game has none |
@@ -296,4 +300,4 @@ All pages lie in `_work/pages/` (one file each, list in `12-sources.md`). Where 
 | Pictures of a Sentinel, Doc, Clementine, Guardian, Antvillage, factory, menus | not among the 66 candidates |
 | Edge's interview (2021) and essay (2022) | paid magazine, not opened |
 
-Blockers: `gm page`, `gm add` and `gm sources` cannot get online on this computer; pages were read by WebFetch (a small model's retelling), so wording from pages is only safe where it stands in quotation marks. More pages were read than the 60 that were meant (about 110), because the memories were spread over many.
+Blockers: `gm page`, `gm add` and `gm sources` cannot get online on this computer; pages were read by WebFetch (a small model's retelling), so wording from pages is only safe where it stands in quotation marks. More pages were read than the 60 that were meant (about 150 with check 1 and its repair), because the memories were spread over many. Files `_work/pages/tallyman-*-look.txt` are second readings for look and sound.

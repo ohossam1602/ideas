@@ -32,7 +32,7 @@ Read on 28 December 2026 unless another date stands beside a figure. Full addres
 | Nintendo Switch | 19 November 2024 | 30 frames a second, long loading after each death, simple vibration (Nintendo Life, Shacknews) |
 | Nintendo Switch 2 | 28 May 2026 | Free upgrade for owners of the Switch version, 4K, still 30 frames, steering the camera with the controller as a mouse (CGMagazine) |
 
-It left PlayStation Plus in July 2023 and came back as a monthly game in November 2025 (Wikipedia, VGC). Boxed versions exist for PS4, PS5, Xbox and both Switch consoles. The soundtrack is the one add-on on Steam (number 2086160): 70 pieces by Yann van der Cruyssen (SteamDB). No add-on with new play has come out.
+The soundtrack is the one add-on on Steam (number 2086160, SteamDB); no add-on with new play has come out. Subscriptions, boxed versions and prices: 03.
 
 ## Success
 
@@ -79,4 +79,4 @@ A ginger cat falls out of the green ruins where it lives with three other cats i
 
 - **Best idea to learn from:** an animal's body as the measure of a whole city, and small deeds without a purpose that the world answers.
 - **Biggest complaints:** a thin or unfinished story, too short for the price, hardly any game in it (09, points 1 to 3); the jump works only at marked places (point 6).
-- **Not for ours, with a replacement in 02:** the mahjong table, the bars and the drink that wakes or bribes robots, the stick a robot on the kerb holds like a cigar (guess, `057-two-robots-on-the-kerb.jpg`).
+- **Not for ours:** four things (a board game, bars, a drink, smoke); list and replacements in 02.

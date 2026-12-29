@@ -8,7 +8,7 @@ First the games that players and papers name beside Stray, then what each does b
 | Untitled Goose Game | 2019 | Metacritic 79 to 81 | goose | animal as a nuisance |
 | Spirit of the North | 2019 | OpenCritic 63 | fox | animal, no words |
 | The Last Guardian | 2016 | Metacritic 82 | boy and beast | friendship, animal's body |
-| Rain World | 2017 | not looked up | slugcat | small prey in ruins |
+| Rain World | 2017 | OpenCritic 67 | slugcat | small prey in ruins |
 | NieR: Automata | 2017 | Metacritic 84 to 90 | androids | robots who play people |
 | INSIDE | 2016 | OpenCritic 91 | boy | silent flight, one path |
 | A Plague Tale: Innocence | 2019 | Metacritic 81 to 83 | girl and brother | swarms that fear light |
@@ -46,13 +46,13 @@ Hunted and hunter in a ruined, foreign world (PCGamesN).
 
 ### 6. NieR: Automata
 PlatinumGames; over ten million copies by February 2026 (Wikipedia).
-- **Better:** machines who copy people without understanding them, and who are changed by it: Pascal's village of peaceful machines has children, and it is destroyed in the course of the story. The play itself (fast fights, five main endings) says something about the theme.
+- **Better:** machines who copy people without understanding them, and who are changed by it: Pascal's village of peaceful machines has children, and it is destroyed in the course of the story; the children flee and then kill themselves out of fear (Kotaku). The play itself (fast fights, five main endings) says something about the theme.
 - **Worse:** long, loud, not for beginners; Stray's city is denser and warmer (guess).
 - **Learn:** the robots' village is named beside Antvillage again and again (P67, P134, P585, DualShockers; NME finds that Stray does not reach it). What makes Pascal's machines matter is that something happens to them because of the player.
 
 ### 7. INSIDE
 Playdead.
-- **Better:** a whole game told without words, with riddles that IGN and Polygon praise as part of the dark tale (OpenCritic). Guards with lamps, dogs and machines are understood by looking, without a word (Wikipedia; the second half is a guess).
+- **Better:** a whole game told without words, and 9.5 to 10 of 10 from Polygon and IGN (Wikipedia). Guards with lamps, dogs and machines are understood by looking, without a word (Wikipedia; the second half is a guess).
 - **Worse:** side view, no freedom, darker; PC Gamer says its ideas are "spread too thin", Rock Paper Shotgun finds riddles repeated.
 - **Learn:** pursuit without a hammering key: distance, timing and one wrong step. N185 and P30 feel related moods. Stray's first quarter of an hour is as silent as this game; then come the text boxes (N507).
 

@@ -8,7 +8,7 @@
 - `tmp/r2/scheme.md`: the rules of coding and how the scripts belong together. **08 and 09 are written by `build.py` from `08.tpl` and `09.tpl`.** Correct them by hand if you like, but don't run build.py afterwards, or make the change in the .tpl.
 
 ## Status 2026-12-28, evening
-All 13 files, 59 pictures and images/index.md are written. What stayed open stands in notes.md under `## Open points and blockers`. The lists below are the first reader's and are kept for reference.
+All 13 files, 59 pictures and images/index.md are written. Check 1 and its repair are done (29 December): new are the table of places in 04, the album by chapter and the table of events in 06, the table of dangers in 02; shares by hours, year and language stand only in the tables at the end of 08 and 09. What stayed open stands in notes.md under `## Open points and blockers`. The lists below are the first reader's and are kept for reference.
 
 ## What was open for the writer
 1. The other eleven files, the pictures (candidates lie in `cand/`, none was looked at) and `images/index.md`.

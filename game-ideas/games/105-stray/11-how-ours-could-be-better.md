@@ -38,7 +38,7 @@
 A jump key that always does something. Near a good ledge the leap bends towards it by up to half a body's length. A miss is never death: the otter slides, splashes, shakes itself. An option *help me jump* shows signs and always hits. (answers 09-6, keeps 08-17)
 
 ### 2. One skill that grows to the last chapter
-Swimming: paddle, dive, use currents, leap out of the water, pull somebody along. Each new kind is used at least three times, each time in another sense. No tool is taken away again. (answers 09-3)
+Swimming: paddle, dive, use currents, leap out of the water, pull somebody along. Each new kind is used at least three times, each time in another sense; balance and speed grow with it. No tool is taken away again. (answers 09-3)
 
 ### 3. Rules that hold everywhere
 Every cloth can be clawed, every loose thing pushed, every box entered. Ten rules in the whole town instead of a hundred marked spots. What is out of reach looks out of reach. (answers 09-6)
@@ -59,7 +59,8 @@ No fixed view while one steers. In a pursuit the camera only leans ahead; a touc
 One question at the start: do you get sick easily? Yes sets a wider view, more distance, no blur, slow turning, a dot in the middle. All five can be changed singly. (answers 09-17, 09-20)
 
 ### 9. Two solutions in one room
-The plain one opens the way. The clever one, for those who look twice, opens a window with a view, a new nap place or a joke. Nobody needs to know there was a second. (answers 09-8)
+The plain one opens the way. The clever one, for those who look twice, opens a window with a view, a new nap place or a joke. Nobody needs to know there was a second.
+Example: a baker's store behind a locked hatch, the baker asleep on a sack beside it, the key on a string round their neck. *Plain:* push the tin tray off the shelf; the baker wakes, scolds, opens the hatch to see what fell, and one slips in. *Clever:* the oven is still warm; close its flap with the tail, and the smell of burning bread brings the baker to open hatch and shutters wide. Both lead on, but only now is there a warm window sill over the canal to sleep on, with the baker humming below. (answers 09-8)
 
 ### 10. Three open quarters, and all of them open at the end
 Corridors join them. After the last scene the water has fallen: one may walk everywhere for as long as one likes, people live in the streets again, new small tasks wait. The rooms exist already, so it is cheap length. (answers 09-9, 09-2, 09-16)
