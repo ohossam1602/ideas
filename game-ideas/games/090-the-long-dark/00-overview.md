@@ -29,7 +29,7 @@ A flash in the sky has put out all electricity, and you stand alone in the snow 
 ## What makes it special
 
 1. **The weather is the foe.** Not a crowd of enemies but air temperature, wind and light. The cold can kill in five game hours, a wolf only if you let it come.
-2. **Every act has a price in time and calories**, shown before you do it. So each step is a decision, and players feel that their own mistake killed them: the third most praised point (24 % of satisfied reviews, 08).
+2. **Every act has a price in time and calories**, shown before you do it. So each step is a decision, and players feel that their own mistake killed them: the fourth most praised point (24 % of satisfied reviews, 08).
 3. **Silence and being alone.** In survival mode there is no living person. For 18 % that is the heart of it, for 3 to 8 % the thing they can't bear (08, 09).
 4. **A painted look:** flat colours, long shadows, dawns and northern lights in broad strokes, which also runs on old laptops (04).
 5. **One hand-made land that never changes**, so that knowledge of the place is the true growth, while things, weather and beasts are dealt anew.
@@ -61,7 +61,7 @@ What the studio plans for the base game in 2027: 03, section 8.
 
 ## How it was received, in short
 
-Survival Mode is praised for atmosphere (31 % of satisfied reviews), look (28 %) and hard fairness (24 %), and 80 of 998 disappointed reviews set it above the story. The story divides: waiting for it (43 % of disappointed reviews), its plot, people and talk (28 %), the last episode (17 %). The third fault line is money: a paid add-on before the story was finished (21 %). The fourth is trust, by number the second largest complaint of all: 32 % blame the way the studio treats its players. Figures in 08 and 09.
+Survival Mode is praised for atmosphere (31 % of satisfied reviews), look (28 %), weather and cold (28 %) and hard fairness (24 %), and 80 of 998 disappointed reviews set it above the story. The story divides: waiting for it (43 % of disappointed reviews), its plot, people and talk (28 %), the last episode (17 %). The third fault line is money: a paid add-on before the story was finished (21 %). The fourth is trust, by number the second largest complaint of all: 32 % blame the way the studio treats its players. Figures in 08 and 09.
 
 ## What this game shows a designer
 

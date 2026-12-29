@@ -11,11 +11,11 @@
 | 1 | Waiting for the story | 428 (43 %) | 51 (5 %) | the last episode came on 31 March 2026, more than eight years after the first two |
 | 2 | The story, its people and its talk | 275 (28 %) | 38 (4 %) | Episodes One and Two were made anew (December 2018); the rest stands |
 | 3 | Bugs and lost progress | 250 (25 %) | 40 (4 %) | many fixes; vanishing sledges and one jammed door still reported in 2025 and 2026 |
-| 4 | How the studio treats its players | 317 (32 %) | 26 (3 %) | one apology (December 2022), one animal taken back (June 2024) |
+| 4 | How the studio treats its players | 319 (32 %) | 26 (3 %) | one apology (December 2022), one animal taken back (June 2024) |
 | 5 | Paid add-ons before the end was there | 208 (21 %) | 9 (1 %) | the add-on was completed on 2 December 2024, two years after its start |
 | 6 | Boring and always the same | 176 (18 %) | 37 (4 %) | partly: new regions, tales and tools |
 | 7 | Episode Five and the ending | 174 (17 %) | 11 (1 %) | bugs yes (April 2026), the story no |
-| 8 | Not enough to do, nothing left later | 145 (15 %) | 42 (4 %) | partly: base decorating, trader, camera (December 2024) |
+| 8 | Not enough to do, nothing left later | 146 (15 %) | 42 (4 %) | partly: base decorating, trader, camera (December 2024) |
 | 9 | Walking and carrying | 128 (13 %) | 40 (4 %) | walking by itself (May 2020), a sledge in the paid add-on (December 2023) |
 | 10 | Wolves and the fight with them | 118 (12 %) | 24 (2 %) | the choice of weapon in the fight (June 2017); wolves changed again and again |
 | 11 | Errands in the story | 103 (10 %) | 20 (2 %) | only in Episodes One and Two (December 2018) |
@@ -37,7 +37,7 @@
 | 27 | Things wear out too fast | 36 (4 %) | 9 (1 %) | partly (April 2016) |
 | 28 | Alone without wanting it | 34 (3 %) | 83 (8 %) | not in this game; planned for the sequel |
 
-**Where the two groups part.** Satisfied players hardly blame the studio (26 of 996), the price (5) or the add-ons (9); of the disappointed 317, 103 and 208 do. What both name is the long wait, too little to do, the same round of work, the slow walk and the bugs, each by about 4 to 5 in a hundred P reviews. One point is named more often by P than by N: being alone. For most of those 83 it is a wish for company in a game they like. 667 of the 996 P reviews name none of the 28 points, and 417 of the 998 N reviews praise something (08).
+**Where the two groups part.** Satisfied players hardly blame the studio (26 of 996), the price (5) or the add-ons (9); of the disappointed 319, 103 and 208 do. What both name is the long wait, too little to do, the same round of work, the slow walk and the bugs, each by about 4 to 5 in a hundred P reviews. One point is named more often by P than by N: being alone. For most of those 83 it is a wish for company in a game they like. 667 of the 996 P reviews name none of the 28 points, and 417 of the 998 N reviews praise something (08).
 
 **Three waves of anger** stand behind the figures: spring and summer 2017 (countdown, price, first two episodes), December 2022 (paid add-on, split into two programs, survival games wiped) and April 2026 (Episode Five).
 
@@ -84,9 +84,9 @@
 **For our game.** Three rotating saves, an "I am stuck" button, a box for lost things (11, improvement 16), and a test of each release in every language of Windows.
 
 ### 4. How the studio treats its players
-**What.** N 317 (32 %), P 26 (3 %). 284 N reviews speak of broken promises, greed, arrogance or slow work, 81 of deleted threads and bans in the forums. Of the 284, 168 also blame the wait, 92 the add-on, and 88 call the game unfinished. Counted is only who blames the makers themselves, not who merely regrets a delay. Among the 25 P reviews of this kind are mild ones that only find the work slow (P799, P829, P844).
+**What.** N 319 (32 %), P 26 (3 %). 286 N reviews speak of broken promises, greed, arrogance or slow work, 81 of deleted threads and bans in the forums. Of the 286, 168 also blame the wait, 110 the add-ons (point 5), and 89 call the game unfinished. Counted is only who blames the makers themselves, not who merely regrets a delay. Among the 25 P reviews of this kind are mild ones that only find the work slow (P799, P829, P844).
 
-**When.** Only 9 % of those with under 5 hours, 54 % of those with 300 and more: it is the anger of regulars. It was there from the first years (24 to 31 % until 2019) and stands at half of all N reviews since 2024. Bans are named by 17 % in 2024-25.
+**When.** Only 9 % of those with under 5 hours, 55 % of those with 300 and more: it is the anger of regulars. It was there from the first years (24 to 32 % until 2019) and stands at half of all N reviews since 2024. Bans are named by 17 % in 2024-25.
 
 **Why.** Players who had waited for years asked about it and were shut out (N898, N908, N922). Others trust no further promise and say that they will not buy the studio's next game on one (N297, N363, N985). A third group feels mocked: the studio says how well it treats its staff, and they are the ones who wait (N369, N690); or they take the last episode as contempt for those who had bought early (N441). Under N772, N773 and N774 (May 2024) the studio itself answers that the writer was caught up in "a clean-up of the community forums, where several chronically abusive and toxic members had to be removed" (answer under N774). N785 quotes the studio's founder on the last episode: some don't like it, he does, and there will be no second version.
 
@@ -140,9 +140,9 @@
 **For our game.** The last week asks for what was learned, with the player's own kit (11, improvement 20).
 
 ### 8. Not enough to do, nothing left later
-**What.** N 145 (15 %), P 42 (4 %). 83 N reviews find too little to do, 48 nothing left once equipped, 37 miss an aim or a sense, 14 find the houses empty.
+**What.** N 146 (15 %), P 42 (4 %). 84 N reviews find too little to do, 48 nothing left once equipped, 37 miss an aim or a sense, 14 find the houses empty.
 
-**When.** Mostly early access: 72 of 240 (30 %) then, 73 of 758 (10 %) since. In the first winter there were one or two regions and few tools (N40). Of the 48 reviews on the empty late game 29 are from 2015 to 2017.
+**When.** Mostly early access: 72 of 240 (30 %) then, 74 of 758 (10 %) since. In the first winter there were one or two regions and few tools (N40). Of the 48 reviews on the empty late game 29 are from 2015 to 2017.
 
 **Why.** Survival has no end but death, so the player has to bring the aim along. Who plays for a goal runs dry between day 20 and day 100 (N193, N255, P791).
 
@@ -255,7 +255,7 @@
 - "Announcing the sequel before finishing the game is not a good look." (N893, 17 h, September 2025, 76 helpful)
 - "You have to have a special type of ego to happily announce the sequel of an unfinished game, 10 years later." (N851, 135 h, March 2025, 105 helpful)
 
-**Patches.** None. On 16 December 2026 the studio showed the sequel being played for the first time.
+**Patches.** None.
 
 **For our game.** Not a word about a second game before the first is whole (11, improvement 29).
 
@@ -407,7 +407,7 @@
 - "This game is perfect for multiplayer and it would be so much fun to play this with your friends but they are not going to add a multiplayer so..." (N138, 38 h, May 2016)
 - "Real life is already so hard, why look for loneliness in a game?" (N499, translated from Chinese, 2 h, November 2020)
 
-**Patches.** None. The sequel is to have play for several (post of 13 December 2024).
+**Patches.** None. The sequel is to have it (00).
 
 **For our game.** Keep the loneliness that others praise (08, point 5) and add a dog (11, improvement 25). Six reviews ask for just that (P31, P187, P190, P193, P428, P616).
 
@@ -471,11 +471,11 @@ A review does not say for certain that somebody stopped, so this table shows wha
 | 1. Waiting for the story | 14 % | 30 % | 49 % | 53 % | 49 % |
 | 2. The story, its people and its talk | 4 % | 19 % | 29 % | 34 % | 38 % |
 | 3. Bugs and lost progress | 23 % | 15 % | 20 % | 27 % | 41 % |
-| 4. How the studio treats its players | 9 % | 16 % | 26 % | 44 % | 54 % |
+| 4. How the studio treats its players | 9 % | 17 % | 26 % | 44 % | 55 % |
 | 5. Paid add-ons before the end was there | 9 % | 13 % | 19 % | 28 % | 28 % |
 | 6. Boring and always the same | 29 % | 31 % | 16 % | 13 % | 8 % |
 | 7. Episode Five and the ending | 0 % | 0 % | 12 % | 30 % | 36 % |
-| 8. Not enough to do, nothing left later | 22 % | 23 % | 12 % | 13 % | 9 % |
+| 8. Not enough to do, nothing left later | 22 % | 24 % | 12 % | 13 % | 9 % |
 | 9. Walking and carrying | 6 % | 24 % | 16 % | 8 % | 7 % |
 | 10. Wolves and the fight with them | 11 % | 16 % | 13 % | 9 % | 10 % |
 | 11. Errands in the story | 2 % | 15 % | 14 % | 10 % | 6 % |
@@ -513,11 +513,11 @@ A review does not say for certain that somebody stopped, so this table shows wha
 | 1. Waiting for the story | 34 % | 40 % | 43 % | 34 % | 28 % | 40 % | 66 % | 64 % |
 | 2. The story, its people and its talk | 21 % | 25 % | 27 % | 35 % | 35 % | 15 % | 12 % | 61 % |
 | 3. Bugs and lost progress | 17 % | 19 % | 24 % | 26 % | 34 % | 33 % | 14 % | 30 % |
-| 4. How the studio treats its players | 24 % | 31 % | 27 % | 26 % | 20 % | 30 % | 50 % | 51 % |
+| 4. How the studio treats its players | 24 % | 32 % | 27 % | 26 % | 20 % | 30 % | 50 % | 51 % |
 | 5. Paid add-ons before the end was there | 10 % | 9 % | 6 % | 9 % | 9 % | 42 % | 48 % | 18 % |
 | 6. Boring and always the same | 35 % | 28 % | 24 % | 25 % | 11 % | 7 % | 12 % | 9 % |
 | 7. Episode Five and the ending | 6 % | 18 % | 2 % | 21 % | 18 % | 8 % | 6 % | 72 % |
-| 8. Not enough to do, nothing left later | 34 % | 25 % | 24 % | 13 % | 8 % | 5 % | 12 % | 9 % |
+| 8. Not enough to do, nothing left later | 34 % | 25 % | 24 % | 13 % | 9 % | 5 % | 12 % | 9 % |
 | 9. Walking and carrying | 7 % | 9 % | 6 % | 14 % | 18 % | 17 % | 12 % | 9 % |
 | 10. Wolves and the fight with them | 23 % | 16 % | 13 % | 14 % | 12 % | 9 % | 6 % | 7 % |
 | 11. Errands in the story | 3 % | 2 % | 17 % | 15 % | 14 % | 9 % | 6 % | 14 % |
@@ -548,7 +548,7 @@ Beside the wait, which is blamed in every period, the weight moves: in 2014 to 2
 | 1. Waiting for the story | 42 % | 43 % |
 | 2. The story, its people and its talk | 20 % | 30 % |
 | 3. Bugs and lost progress | 18 % | 27 % |
-| 4. How the studio treats its players | 29 % | 33 % |
+| 4. How the studio treats its players | 30 % | 33 % |
 | 5. Paid add-ons before the end was there | 9 % | 25 % |
 | 6. Boring and always the same | 30 % | 14 % |
 | 7. Episode Five and the ending | 9 % | 20 % |
@@ -581,7 +581,7 @@ Beside the wait, which is blamed in every period, the weight moves: in 2014 to 2
 | 1. Waiting for the story | 45 % | 39 % | 49 % | 29 % | 42 % |
 | 2. The story, its people and its talk | 26 % | 28 % | 42 % | 14 % | 23 % |
 | 3. Bugs and lost progress | 18 % | 30 % | 30 % | 61 % | 23 % |
-| 4. How the studio treats its players | 35 % | 35 % | 38 % | 10 % | 19 % |
+| 4. How the studio treats its players | 35 % | 35 % | 38 % | 10 % | 20 % |
 | 5. Paid add-ons before the end was there | 24 % | 13 % | 26 % | 12 % | 20 % |
 | 6. Boring and always the same | 22 % | 11 % | 14 % | 4 % | 22 % |
 | 7. Episode Five and the ending | 13 % | 20 % | 33 % | 8 % | 17 % |
@@ -636,4 +636,4 @@ As in 08, critics stand apart from players. This table holds what they blame; da
 - "feels more tedious than tense" (Cubed3, on the survival mode)
 - "kind of dull, and it's definitely longer than it needs to be." (GameIndustry.com, on the explaining film)
 
-**Press and players side by side.** On the story, the errands, the wolves and the faults they agree. The heaviest complaints of the players are missing in the reviews of 2017, since most of them concern what came after: the years between the episodes (1), the add-ons (5), the sequel (16) and the forum (4). On Episode Five they part: the two reviews we found are friendly or mixed, while 72 % of the N reviews of 2026 blame it. A third article, by Aftermath (10 April 2026), stands behind a pay wall and was not read.
+**Press and players side by side.** On the story, the errands, the wolves and the faults they agree. The heaviest complaints of the players are missing in the reviews of 2017, since most of them concern what came after: the years between the episodes (1), the add-ons (5), the sequel (16) and the forum (4). On Episode Five they part: the two reviews we found are friendly or mixed, while 72 % of the N reviews of 2026 blame it.

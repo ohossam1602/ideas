@@ -102,7 +102,7 @@ So a player has 31 minutes of survival music in 2017, "10+ more minutes" in 2019
 | Crows | something dead | cawing (N315) | one crow for small, many for large |
 | Wolf far, growl, attack | seen, hunted, too late | howl, growl; echo by place | a growl that comes from the true side; N817 hears all beasts right behind the ear |
 | Timberwolves | a pack gathers | howls (01, section 12) | answers from three sides |
-| Bear, moose, cougar | leave | roar (P130), snort (01) | the cougar: nothing at all, then stones rolling |
+| Bear, moose, cougar | leave | roar (P130), snort (01); for the cougar the music outside changes and cries are heard near by (namu) | the cougar: nothing at all, then stones rolling |
 | Shot | hit or miss, far heard | reworked in May 2015, echo of the valley; fired indoors the ears ring (P66) | dull hit against sharp miss |
 | Aurora begins | electricity, glowing wolves | radios play, lamps and cables | a deep hum below hearing, one lamp clicking on |
 | Skill rises, feat won | praise | small signal since 23 June 2016 (news) | one plucked string |

@@ -45,7 +45,7 @@
 
 ## Web pages
 
-127 addresses, all read on 29 December 2026. The number in brackets is the file they serve.
+129 addresses, all read on 29 December 2026. The number in brackets is the file they serve.
 
 ### Official pages of the studio
 
@@ -121,6 +121,8 @@
 | https://landofgames.ru/articles/walkthroughs/3725-prohozhdenie-the-long-dark.html | Russian guide to the first version of Episodes One and Two (05) |
 | https://truesteamachievements.com/a3018995/goods-and-services-achievement | How trust with the trader rises (02) |
 | https://www.whisperofthehouse.com/the-long-dark-iron-road | Iron Road (02, 05) |
+| https://www.whisperofthehouse.com/the-long-dark-iron-road/fulmar-boat | What the voyage to Cauldron Island uses up, at the start (02) |
+| https://www.gamingdeputy.com/france/the-long-dark-iron-road-bateau-fulmar-fournitures/ | The same, and the way back (02) |
 | https://www.theclick.gg/the-long-dark-iron-road-dlc/ | Iron Road (02, 05) |
 | https://bloxodes.com/articles/the-long-dark-december-2026-update | Update of December 2026, plans for 2027 (02, 03) |
 | https://bloxodes.com/articles/blackfrost-long-dark-2-first-gameplay-details | First film of the sequel in play (10) |
@@ -229,7 +231,7 @@
 - Prices and dates of the season pass that the studio announced for 2027.
 - Voices of Molly, Jace, Atwood and Donner; date and length of the second album.
 - When and by what players die; a source for the layoffs that players claim.
-- Pictures of menus, pack, map, radial menu and crafting; of moose, cougar and living deer; of the four regions of *Tales* and of Iron Road.
+- Pictures of many screens, animals and regions: the list stands at the end of `images/index.md`.
 
 ## Where sources differ
 

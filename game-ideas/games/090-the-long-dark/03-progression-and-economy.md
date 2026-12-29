@@ -50,7 +50,7 @@ There is **no money, no shop, no level gate**. Bank notes are tinder. Value is w
 3. **To the next number:** days lived, skill levels, feats.
 4. **To the last white spot on the map:** 16 regions, bunkers, vistas, notes.
 5. **To a rule of one's own:** no home, no guns, only one region, 1,000 days.
-6. **To a new beginning.** Death ends each story and gives a new one; 15 % of the satisfied praise coming back for years (08, point 12), the longest of them with 12,023 hours.
+6. **To a new beginning.** Death ends each story and gives a new one; 16 % of the satisfied praise coming back for years (08, point 12), the longest of them with 12,023 hours.
 
 **Grind.** Some 200 hours for all achievements is one player's figure (N249); howlongtobeat says 247.6 for everything (00). Long feats and "1,000 days" can be got by sleeping and starving in a hut (P123, N980), so they measure patience, not skill.
 
@@ -121,7 +121,7 @@ Owners from before the split kept both halves. *Tales* took two years instead of
 | 2 April 2026 | 14,878 at once on Steam, the record; "over 500,000 new Steam players" in the month of the 90 % sale | news |
 | 25 December 2026 | 3,490 at that moment; 126,591 Steam reviews, 89 % positive | store data |
 
-Team: 00, by the studio's posts; 40 is a player's figure for 2024 (N817). Layoffs are claimed by players; no source for them was found.
+The size of the team by the studio's posts stands in 00; 40 is a player's figure for 2024 (N817). Layoffs are claimed by players; no source for them was found.
 
 ## 8. Updates as a way of living
 

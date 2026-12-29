@@ -140,7 +140,7 @@ N139	po +l +G
 N140	wa e5 st dv
 N141	fb dv +G
 N142	tm
-N143	+G +a +E +d +t dl bu sl rp wk st en
+N143	+G +a +E +d +t dl bu sl rp wk st en dv
 N144	bu jp rn e5 en sc st dv
 N145	dv cg ui dd
 N146	hd wf +g +h
@@ -467,7 +467,7 @@ N466	rd af ur wo wf rl dv fb
 N467	bo rp jp wk tm +r +g rn
 N468	wk tm co ex +a +u +g +w
 N469	+S mo un dv dd st e5 ch ft
-N470	dl un
+N470	dl un dv
 N471	dl bu dv pr
 N472	up af cg bu dd st +a +w +p +m wk rd
 N473	sc ft wk st bo +l rp
@@ -563,7 +563,7 @@ N562	wa
 N563	hd
 N564	e5 sc be dl st sp wo po dv
 N565	wa st +G
-N566	wk st jp +g
+N566	wk st jp +g co
 N567	jp st sc bu dv ex
 N568	wk rl dk rd wg af
 N569	wa pr
