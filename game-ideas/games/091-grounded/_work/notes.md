@@ -78,3 +78,48 @@
 - N860: region EU/USA can't play together w/o VPN (Feb 2026), N869 Kazakhstan multiplayer cut; N748, N854.
 - N974, N975 developer answers (Nov 2026) mention Grounded 2 patch 0.6.0.5 (answers about wrong game).
 - N979: "only 8 % got Go Big"; N820 "7 %" ending.
+
+## POSITIVE reviews
+### positive-01 (P1–P79, July–Dec 2020) + tails-pos-01 (to P48) read
+- Themes: world/setting/graphics (childhood film feeling "Honey, I Shrunk the Kids") most; scary spiders as fun ~20; co-op ~15; building ~12; exploration/finds ~12; arachnophobia option ~6; hopes: taming/riding, house interior, weather.
+- Facts: P13 game text: box with 5 places in human shape at start (one missing) ; 4 fixed teens differ in looks & lines; only 2 tiers at start of EA; P4 distances shown in cm (500 cm); ants track food and steal from open storage; P36 (tips): one laser blocked by grass, one cable bitten by a bug (Mysterious Machine quest); floor etc. from BURG.L, pick up disk in front of him.
+- P42: baseball = film nod, toad swamp statue of iconic figure; attack a worker ant and let it escape → ant invasion; food in open boxes → ants wreck base; roasting food attracts spiders; build high up (lamp by oak, juice box, water). EA story end reached in 6 minutes.
+- P45: base on big rock NW safe. P41: cave with remains of shrunken man and a dozen ant heads on sticks. P23: ant hill food chamber; quartzite; P10 torches can't be put on ground.
+- P48 plays: relaxing piano music; i3-8100/GTX1650 60 fps full HD high. P25: float on dandelion, smoothies, climb garden lights, hop clover to grass.
+- P16 "You literally log in once and it remembers you". P22 clean for children, no cursing. P66 family of dad, niece, nephew.
+### positive-02 (P80–P205, Dec 2020 – Nov 2021) + tails to P136 read
+- Themes same; "childhood dream" (Chinese, Russian: Arthur and the Minimoys; "Honey I Shrunk the Kids" everywhere; Arrietty). Spiders frightening but loved; co-op; price; slow updates.
+- Facts: P124: suitcase with 5 human cut-outs with breathing apparatus, only 4 present; daily quests pay 100–500 raw science, ladder recipe 3,500 RS (2021). P87: tapes across the world; no climbing; "Give Up" to respawn; scanner beeps for raw science. P95: Raw-science gadget sound warns; fear mode for spiders "new phobia" (blob with red eyes); water spiders; mosquitoes follow blood. P94: laptop 4 bars: health, stamina, thirst, hunger. P55 tips: T2 tools first; Mint hammer T3; base at baseball + Mysterious Machine: near centre; mini-bases; Smoothie Gastro Goo only vs gas; Worker's Comp carries 2 more planks once; blueprints can hold structure virtually; markers. P51 1.0: wants house, electricity, taming; "Mossy Key" hard to find; after story nothing deep. P75 raw science all over; 3-4 spiders at berries; biodome in pond lab lets you watch the pond.
+- P162/P148 famous Chinese joke texts: wolf spider death loop (P148, 1,828 helpful). P180 joke: gas mask needs stinkbug parts which need a gas mask.
+- P130 solo: same benefits as multiplayer wanted.
+- P109, P100 humour.
+### tails-pos-03/04 (P137–P293) read
+- P142 (EA French summary, July 2021): creature behaviour classes: passive (aphid, gnat, weevil, crow, worms, tadpoles); neutral until disturbed (bees, fireflies, ladybugs, worker ants); aggressive on sight (spiders, wolf spiders, stinkbugs, mosquitoes, soldier ants, mites, larvae, koi, bombardier beetles, water fleas); some insects more aggressive at night. 7 biomes, 4 open then: grasslands, haze, hedge, pond. Synthwave 80s music mixing horror, retro and sci-fi. Chipsleuth riddles per chip.
+- P151: 3 analyses then meter refills; 3 quests a day; any player can analyse; soldier ants don't attack until you attack (EA).
+- P187: combo damage 50/100/150 % order; bugs jump now; 0.12+. N210 says 50 %.
+- P222/P223: hunger/thirst rate adjustable; stack sizes from midgame.
+- P288 (Chinese): 0.13 cut weapon damage: mint hammer 8.5→5.5, antlion greatsword 8.5→5.5; no tutorial about faction revenge; food "0.11: picnic table, sandbox, haze update, trash heap + weakness system".
+- P290 (1.0): "Pete with the sorting hat" (staff users: exploding fire staff), Ant-Man style; "not Tully's fault (except for his family)"; sobbing at the end.
+- P281: never discounted in EA, 1 free weekend per year; price rose to R$200 at 1.0. P287: peak 32,000 players (EA start).
+- P264 difficulty settings; koi scarier than spiders. P260 sounds matter: music changes in combat, near creatures. P235 base on hill near first field station quiet. P231 bean spider = "two olives".
+- P252 furniture: framed pictures, lounge chairs, trampolines, basketball hoops.
+- P277 no public search for players.
+### positive-03 (P206–P349, Nov 2021 – Nov 2022) + tails to P376 read
+- P347 (summary review 1.0, 70 h for two, Standard, all bosses): story: "After Dr. Wendell Tully discovers a technology that allows resizing people"; armour/weapons enhanced up to +8?; death = lose inventory except armour & few; mutations e.g. "Ant-Nihilator" bonus vs ants; MIX.R sieges; data card weaknesses; optional bosses "very obscure"; "Raw Science" buys recipes. Upper/lower yard.
+- P340 (118 h): no scaling solo/group; mint etc; shields never repaired with glue; greatsword weakest, shields and bows strong; tick: two-shot; 8 spiders with boss; "Standard".
+- P277 map takes 8–10 minutes to sprint across. P365. P315 (2,262 helpful) friend joke. P326 (1,691 helpful): Engine.ini lines to switch depth of field/motion blur off: path ...AppData\Local\Maine\Saved\Config\WindowsNoEditor. P336 launch option -d3d11. P345 lag: ants in ant hill lower left piled thousands of food items; clear & wall it.
+- P302 tips: wolf spider dies in water (EA) ; press U to change perspective; P318 build at stump by the oak pond / big rock.
+- P337: cave near second lab with ant totems and notes by a former person ("mad"); in first picture case has four hollows (P124 says five) -> check picture. "robot was meant for cooking, became assistant" ; blackboards with fake theory.
+- P367: "if you don't build strongest structures in last part you can't pass". P372 Steam Deck runs perfectly single player (cloud save). P375: can move buildings, craft from nearby containers, hot deposit, builds switchable. P306 ladybug drowned; red eyes at night.
+- P297: static world without wind; insects don't climb; 3 analyses then wait; lanterns reduce fps; only 4 quality presets.
+- P298: raids rare if you kill slowly; equipped gear stays on you.
+- P316 no weather; bonuses shown w/o percentages.
+- P269 love story text; P280 humour.
+- P288: 1.0 QoL: water dispensers in labs, equipped gear not lost, respawn choice lab or bed.
+### positive-04 (P350–P471, Nov 2022 – Aug 2023) + tails to P423 read
+- **P415 (3,848 h, best overview, written to 1.4)**: 16 unique biomes + tunnels, dungeons, anthills, spider nests, ruins of tiny human activity; story: player reactivates the Mysterious Machine to grow back → fails, explosion damages oak and robot BURG.L ("Acting Science Manager for Dr Wendell Tully"), memory banks corrupted, backups on Super Chips across the yard; bring them back; find where Wendell went. Optional: MIX.Rs; "past adventurers from Ominent" (documents); four big bug bosses to lure ("Mouldy Hoagie"); building tiers grass/weed stem → mushroom brick & "cement"; coziness buffs; wall trophies = attack buff vs that creature; stuffed statues = extra chance of rare loot; Petal Bed = Comfy Stamina + Comfy Defense for next day; 2 main story bosses + 5 optional; every boss gives a mutation; NG+ via REMIX.R: random, Tier IV weapons, stackable; Playgrounds 1.3; no mod support (consoles); late creatures = reskins with one new attack.
+- P404 (co-op, hard): mutation for crit without wiki hard; boss lure recipes hidden; field station respawn picks nearest; half of bugs reskin. P403 "topple the shovel and climb the table", "ending lazy". P418 handyman gnat; staffs; "full refund when recycling" (P419: full resources returned; N115: huge losses in EA) → conflict/ version.
+- P390: 25 h extra for the 100 % report card; Wasp Queen easier than Infected Broodmother (15 attempts); friendly fire; NG+1 infused broodmother phase 3 kills in 5 s.
+- P394: 530 h all achievements; dandelion tufts last shorter; wasps raids.
+- P406 long: story computers chips; anything can be set; "Brainpower level", faction system. P427 (28?), P429 stat upgrade limits raised in 1.2. P441 tape: turning in a tape plays main plot for everyone; sleeping plays dreams w/o warning. P452 skeleton in sand vanished. P433: hot deposit sorted. P389 sets: ant set carries, bee set for bows, spider poison.
+- P381 (family story, 626 helpful). P423 whole map connected by shortcuts. P416 joke under oak tree. P447 community Ukrainian translation. P430 text joke.
