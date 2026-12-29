@@ -24,7 +24,7 @@ The studio itself names four things: explore, build, survive, together (Steam). 
 6. The big machine by the way does not run: of its three lasers one is blocked by grass, one has its cable bitten through by an insect, so both must be mended (P36). One starts it, it fails, something explodes under the oak (P415).
 7. In the burning lab under the oak sits BURG.L, a burger-robot with a wiped memory. From here the main quest runs: find his Super Chips (P415).
 
-In July 2020 this was all the story there was: 15 to 60 minutes (N12, N6; 09).
+In July 2020 this was all the story there was: 15 to 60 minutes (N12, N6, N24, N25; 09); one ran through it in six (P42).
 
 ## 3. Needs
 
@@ -33,7 +33,7 @@ In July 2020 this was all the story there was: 15 to 60 minutes (N12, N6; 09).
 | Health | bow round the wrist device | hits, poison, gas, heat, thirst and hunger at zero | bandages, smoothies, cooked food, cosy base (slow healing), life steal of some gear |
 | Stamina | second bow | running, each stroke (already at its start since 0.9), blocking | standing still; light armour starts the refilling sooner, heavy later (since 0.11) |
 | Hunger | small ring | a full stomach lasts about ten minutes in EA (N221); players of later years call it mild after the start (N630, P427) | 02, food |
-| Thirst | small ring | not during talks (news, 2022-10-05) | dew on grass blades in the morning, drops from juice boxes and cans, water container, canteen |
+| Thirst | small ring | not during talks (news, 2022-10-05) | dew on grass blades in the morning, drops from juice boxes and cans, water container, canteen; water dispensers in the labs since 1.0 (P288) |
 | Air | under water only | (P735, N931) | gear and lamps for diving, 02 |
 | Heat ("sizzle") | in the sandbox by day and near the spilled coals | (news, 2021-10-20, 2022-02-01) | shade, antlion suit, a trinket (Insulating Larva Spike), "Fresh" gear |
 | Gas | in the haze and round stinkbugs | (N554, P589) | gas mask; later one can plug the leaking can with chewing gum and the gas is gone for good (P427) |
@@ -62,7 +62,7 @@ Dirty puddle water can be drunk at need, but it costs a lot of the hunger bar (P
 | Zip line | below | after a shop unlock |
 | ZIP.R | below | after the black ant lab |
 | Telepotty | teleporter; in the normal game only as a building from loop 2 of New Game+, that is the third playthrough (P735, P844; section 16); always in Playgrounds (news, 2023-12-11) | New Game+ 2 |
-| Riding | none (P844, N745) | – |
+| Riding | none (P844, N745); but one can climb on a peaceful ladybug and be carried about, without steering (P94, P147, both 2021) | – |
 
 A runner needs 8 to 10 minutes from one end of the yard to the other (P277). There is no fast travel in the first playthrough; "running" is one of the common complaints (09).
 
@@ -162,7 +162,7 @@ Kinds of play that players describe: shield and spear (P427), two-handed hammer 
 2. Bring the material: planks on the shoulder, or from pallets and chests near by.
 3. Fill from the ground up: a part in the air can only be finished when the part that bears it is finished (since 0.3; P654).
 4. Each part is borne by its neighbour, and in the normal game one foot bears any number of parts. If the only foot is broken, everything above falls (P654). **The game does show what bears what:** a part one looks at tells whether it is borne (P170); a foot on which the rest hangs says that it supports the whole base (two posts repair cases where it said so wrongly: news, 2023-12-14, 2024-04-29); and before one removes a part the game says how many would fall (news, 2020-09-30). But that notice can come late, when the house is nearly ready (N939), and where one builds on something other than the ground the load may hang on an odd part, a ladder or even a ghost that is not built yet (N883). So whole bases have come down (N290, who can't say whether by rule or by fault; N939). **Weight** as a limit for each support is an option of its own, "structure integrity"; it is off at the start (N630).
-5. A part can be moved with all it holds, for example a full chest or a pallet (at the latest since December 2022; P474, P579), changed into another material in its place (P579), copied, turned over (since 0.10), and taken apart. Early players lost most of the material by that (N115); later all comes back (P418, P419).
+5. A part can be moved with all it holds, for example a full chest or a pallet (at the latest since December 2022; P474, P579), changed into another material in its place (P579), copied, turned over (since 0.10), and taken apart. In the early years a part of the material was lost by that (P102, March 2021; "huge material losses", N115); in 2023 all comes back (P418, P419).
 6. Not possible in a fight, in boss rooms ("No Land Rights": news, 2024-06-18; N630) and at some other places (P827, N931).
 
 ![Ghost blueprint of a tower](images/011-ghost-blueprint-of-a-tower.jpg)

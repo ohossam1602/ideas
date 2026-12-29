@@ -48,7 +48,7 @@ What stands here about the other games comes from players who compare them with 
 ### 5. Minecraft
 
 - **Link:** parents and children on one screen or two.
-- **Better there:** endless building, half the price (N18, N109). Choice of three enchantments instead of blind luck (N752).
+- **Better there:** endless building (N18), and cheaper: 25 dollars against 30 in 2021 (N109). Choice of three enchantments instead of blind luck (N752).
 - **Better here:** leads one on (N155); for a parent who finds pure building dull it is the answer (P746).
 - **Lesson:** a common sandbox needs a goal for the grown-up and a peaceful corner for the child in the same world.
 

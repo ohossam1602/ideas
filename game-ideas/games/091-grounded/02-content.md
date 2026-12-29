@@ -109,7 +109,7 @@ What drops from an animal is only written where a source says so; most give a "c
 | Water flea, spiny water flea | hunters | puddles, pond | since 0.2.1 they stay in the water | ? | news 2020-08-26, 2020-09-04, 2022-12-08 |
 | Koi | hunter | pond | one giant fish; swallows creatures and people; pushes plants aside | scales for a suit and chairs; for some worse than spiders (P264) | news 2020-12-16; 054 |
 | Antlion | hunter | sandbox | hides under the sand, springs out | suit against heat, greatsword | news 2021-10-20; N248 |
-| Roly-poly | not said | not said | rolls up (guess) | Crusty Roly Poly suit | news 2021-10-20 |
+| Roly-poly | not said | comes with the waves of a Super MIX.R (N831) | rolls at people like a truck (N831) | Crusty Roly Poly suit | news 2021-10-20; N831 |
 | Termite worker, soldier | hunters | wood pile, undershed | fight in the dark of their den, with acid (P794) | parts for the best axe (guess from P625) | news 2022-02-01; P427 |
 | Termite King | not said | the den (guess) | the "unexpected royal guest" of the update (guess) | pipe organ for the base | news 2022-02-01, 2024-04-16 |
 | Black ox beetle | hunter | upper yard | slow tank: over 100 arrows (P427) | hammer, crossbow | news 2022-02-01; P415 |
@@ -169,7 +169,7 @@ Insect Axe and Insect Hammer come from P55; that weed stems can also be won from
 | Staff | mint, spicy, fire ant, Blaster of the Moldy Matriarch | below |
 | Shield | Weevil Shield (first), Fire Ant Shield (blocking eats the attacker's armour), others | can't be raised with glue (P340), no mutation for it (N592) |
 | Bone weapons | existed in January 2021 (news); names not given | – |
-| Bare hands | mutation Lil Fist; a mechanical arm for him who has held all MIX.Rs (P560) | – |
+| Bare hands | mutation Lil Fist; a mechanical arm for those who have held all MIX.Rs (P560) | – |
 | Thrown | pebbles, pollen, Bratburst and Splatburst bombs from fungus | open cracked walls |
 | Rotten things | lie in the yard for free, wear out twice as fast (P843); analysed, they give the real recipe (news, 2021-01-28) | – |
 
@@ -184,7 +184,7 @@ Candy and salt in the yard give the weapons a taste; that is the game's own form
 | Fresh | "Ice Cap" mints | cold | against hot places and beasts |
 | Spicy | red candy, coals | heat | edible animals drop roasted meat at once (P735) |
 | Salty | salt | – | morning star |
-| Sour | sour candy (guess) | – | battle axe; can no longer damage lab machines (news, 2023-05-03) |
+| Sour | sour candy (P611: all four tastes come from candies and salt crystals) | – | battle axe; can no longer damage lab machines (news, 2023-05-03) |
 
 Since 1.0 or before, a weapon is either made stronger without taste ("Mighty") or with one of the four (03).
 
@@ -200,9 +200,9 @@ Three pieces: head, body, legs. Each piece has an own effect; all three of a kin
 | Ladybug | blocking heals; good for the whole game (N728) | heavy (guess from N684) | P427, N728 |
 | Bee | better with bows | ? | P389 |
 | Spider | poison; its bonus raised in 1.2.2 | ? | P389; news 2023-05-03 |
-| Koi | longer moment for the perfect block; the target loses defence | tier 2 | P498; news 2024-10-28 |
+| Koi | longer moment for the perfect block; the target loses defence | tier 2, light (N684) | P498, N684; news 2024-10-28 |
 | Antlion | no heat; faster reloading of bow and crossbow in a fight | ? | news 2021-10-20 |
-| Crusty Roly Poly | every block fills the stun bar; chance to mend the shield | heavy (guess) | news 2021-10-20 |
+| Crusty Roly Poly | every block fills the stun bar; chance to mend the shield | tier 3; heavy (guess). For P492 it is all one needs up to the end | news 2021-10-20; P492 |
 | Black ant | all blows stun more; throws back a part of the damage | ? | news 2021-10-20 |
 | Fire ant | effect not named in our sources (the news speaks of the Fire Ant Shield) | ? | news 2023-05-10 |
 | Black widow | strong poison; one of four suits that still serve in New Game+ | heavy | N684 |
@@ -279,7 +279,7 @@ All fresh food spoils, slower on Mild (news, 2020-09-30, 2021-11-08).
 | Group | Parts proven |
 |---|---|
 | Walls | grass, weed stem, clover, acorn, mushroom brick; half walls, curved walls, windows, crenels that form by themselves, palisade |
-| Floors, bases | grass, stem, burr (since 0.12), pebble foundation, scaffold, "cement" steps (P415) |
+| Floors, bases | grass, stem, burr (since 0.12), pebble foundation, scaffold, blocks of ash° (P611), "cement" steps (P415) |
 | Roofs | grass, pine cone, others; corners, chimneys |
 | Stairs | straight, spiral (can be mirrored), corner and half-corner stairs (since 1.2) in grass, acorn, mushroom |
 | Ladders | since 0.9; sprint upwards since 0.10 |
@@ -293,7 +293,7 @@ All fresh food spoils, slower on Mild (news, 2020-09-30, 2021-11-08).
 | Holidays | Holiday Tree with presents at night in December, wreath, Scarecrow (October), Jack-o'-Lantern on the porch |
 | For the new colonies | twelve ant queen pieces |
 
-**Turrets** (Pebblet and Pollen Turret) do not work by themselves: a player gets in, aims and shoots (news, 2022-10-28, 2025-04-09; "no automated defenses", N541); in 2022 one also loaded them by hand, with acorns (N297). A pollen shot stuns nearly every raider and slows him by 70 % for 20 seconds; raiders take three times the damage from turrets and are stunned more easily and for longer (since 0.13.1). **Burr trap:** twice the range since then, also on walls and ceilings. **Lure trap:** since 1.4.7 it draws all land creatures except stinkbugs and green shield bugs.
+**Turrets** (Pebblet and Pollen Turret) do not work by themselves: a player gets in, aims and shoots (news, 2022-10-28, 2025-04-09; "no automated defenses", N541); one also has to load them by hand, with acorns (N297). A pollen shot stuns nearly every raider and slows him by 70 % for 20 seconds; raiders take three times the damage from turrets and are stunned more easily and for longer (since 0.13.1). **Burr trap:** twice the range since then, also on walls and ceilings. **Lure trap:** since 1.4.7 it draws all land creatures except stinkbugs and green shield bugs.
 
 **Strength of walls:** grass is the weakest, mushroom brick the best. In 0.10 the studio called the brick "the current sturdiest defense" (news, 2021-06-30).
 
@@ -342,7 +342,7 @@ Resources come back after days; some players sleep only for that (P442). A few n
 | Golden ("mega") molars | 45 (P490) | bigger stacks |
 | SCA.Bs | 52 (P490) | colour schemes for screen and wrist device; no list in the game (N750) |
 | Notes, tapes, pictures | over 100 (P490) | story, recipes, boss lures |
-| BURG.L chips | number not found | shop goods |
+| BURG.L chips | number not found; one lies in the red anthill, one hangs on a riddle task "Grave Robbery" (title only) | shop goods; what each opens: 03, section 3 |
 | Duper Discs | not found | Super Duper |
 | Whetstones, style and tough nuggets | don't come back | upgrades |
 | Keys and chests | several; e.g. "Mossy Key" (P51), a key in gum on a wall° (P777) | trinkets, gear |

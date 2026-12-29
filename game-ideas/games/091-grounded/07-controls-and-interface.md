@@ -14,7 +14,7 @@ Sources: players' reviews (numbers), the studio's posts ("news"), and two pictur
 | Take the animal into the card file while looking | left click (P498); E since 1.0.1 | right bumper | news 2022-10-05 |
 | First or third person | U | – | P302, P611 |
 | Put all into chests near by | N | – | P636, P648 |
-| Take all from a chest | W in the open window; a trap, since W is also "walk" | – | N684, N995 |
+| Take all from a chest | Q and W in the open window (N995; N684 names W for the bag of a pet); a trap, since W is also "walk" | – | N684, N995 |
 | Mutation sets | T | cross right | news 2023-04-05 |
 | Unknown | V, shown at the left end of the bar (perhaps "look" or "other bar": guess) | – | picture 013 |
 | Bar at the bottom | 1 to 8 | wheel; or put on the cross by oneself | picture 013; P704 |
@@ -65,7 +65,7 @@ The numbers are centimetres: 500 cm feel like a long walk (P4). A small thing, a
 | Building | wheel with groups and a list; parts sorted by kind since 0.9 | few parts on a page, much leafing (N115) |
 | Data | tapes, notes, cards of creatures, landmarks, mutations | no list of molars, colour schemes, trinkets (N750, N630) |
 | Map | page; places appear when seen; survey layer shows materials | flat map for a yard of many floors: one doesn't know which level a mark means (N750); markers vanish after loading (N918, a fault) |
-| Chests | names since 0.13; "all to chests" | signs or icons on chests wanted (P549) |
+| Chests | own name or a coloured sign for each (names since 0.13; P549 praises it, P302 tells of own pictures on chests in July 2022); "all to chests" | a chest can't be made larger (P302) |
 | Loading, saving | by playthrough, with picture and name | one player sees only the newest one (N918) |
 | Death | bed, station, last save | – |
 | Report card | marks, statistics, tip | only after the end; until then no progress (N435, N750) |
@@ -92,11 +92,11 @@ The numbers are centimetres: 500 cm feel like a long walk (P4). A small thing, a
 | Graphics | four presets only (low to epic), no single switches (N190, N728, P297); resolution slider; AMD FSR yes, DLSS no (P938) | players |
 | Field of view | can be set | N115 |
 | Head bob off | no (N927) | – |
-| Depth blur, motion blur off | only in a file: folder `AppData\Local\Maine\Saved\Config\WindowsNoEditor`, file `Engine.ini`, lines `r.DepthOfFieldQuality=0` and `r.DefaultFeature.MotionBlur=0` | P326, P648 |
+| Depth blur, motion blur off | motion blur: a player names a switch in the options (P302, July 2022); depth blur only in a file: folder `AppData\Local\Maine\Saved\Config\WindowsNoEditor`, file `Engine.ini`, lines `r.DepthOfFieldQuality=0` and `r.DefaultFeature.MotionBlur=0` | P326, P648 |
 | Distance on name tags of friends | yes (0.5) | news 2020-12-16 |
 | Own game switches | 01, section 14 | – |
 
-Motion sickness is named by seven players (N115, N156, N306, N927, P326, P957, P985); third person helped one (P968).
+Motion sickness is named by nine players (N156, N306, N676, P302, P441, P957, P968, P985; N927 can hardly play because of the bobbing). Reasons they give: blur (N156), a view that is too near (N306), the climbing in one lab (N676). Third person is the advice of three (P302, P957, P968); P985 still felt sick after an hour with it. P302 adds: a window instead of the full screen, more frames, a brighter picture, a slower mouse.
 
 ## Building by hand
 

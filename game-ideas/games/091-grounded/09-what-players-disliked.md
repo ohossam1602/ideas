@@ -112,7 +112,7 @@ No article could be opened. The headline of GameSpot's final test, "Mountains ou
 
 **How often:** about 70, two thirds of them in early access.
 
-**What they say:** 30 dollars for a story of 15 to 60 minutes (N6, N12). "Grounded is like having the very best pringle ever created with perfect flavor and texture, but there's only one in the can." (N24, 2,029 thumbs). N18 (2,852 thumbs, the most helpful bad review): content 3 of 10, replay 2 of 10. Slow updates with "more spiders" (N210). Later the advice is to wait for a sale (N742 and 30 good ones).
+**What they say:** 30 dollars for a story of 15 to 60 minutes (N6, N12, N24, N25). "Grounded is like having the very best pringle ever created with perfect flavor and texture, but there's only one in the can." (N24, 2,029 thumbs). N18 (2,852 thumbs, the most helpful bad review): content 3 of 10, replay 2 of 10. Slow updates with "more spiders" (N210). Later the advice is to wait for a sale (N742 and 30 good ones).
 
 **Why:** early access at nearly full price, with a big name behind it.
 
@@ -196,7 +196,7 @@ No article could be opened. The headline of GameSpot's final test, "Mountains ou
 
 **How often:** about 14; in good ones about 8 (P524, P618, P646, P680).
 
-**What they say:** eight kinds of weapons for eight kinds of weakness, but no room for them (P510, N684). Home after each quarter of an hour (N632). More room only by golden molars, which are hidden (N897).
+**What they say:** eight kinds of weapons for eight kinds of weakness, but no room for them (P510, N684). One must go home again and again to empty the bag (N632). More room only by golden molars, which are hidden (N897).
 
 **Why:** the bag is a brake for the length of trips; comfort and content pull against each other.
 
@@ -207,7 +207,7 @@ No article could be opened. The headline of GameSpot's final test, "Mountains ou
 
 ### 14. Own settings cost the achievements
 
-**How often:** 9 in all (N10, N541, N631, P498, P549, P562, P563, P660).
+**How often:** 7 name it outright (N10, N541, N631; in good ones P498, P562, P563, P660); two more plan their play round it (P706, P930).
 
 **What they say:** who only wants to switch off raids, friendly fire or falling wear loses all achievements.
 
@@ -273,7 +273,7 @@ No article could be opened. The headline of GameSpot's final test, "Mountains ou
 
 ### 19. Pets in the way
 
-**How often:** 5 bad ones that are mainly about it (N675, N684, N709, N729), about 6 in good ones (P680, P699, P844, P930).
+**How often:** 7 bad ones: pushed or blocked (N675, N684, N828), vanished (N709, N729), named among other faults (N410, N525); 5 good ones (P588, P680, P699, P844, P930). N684 wrote its bad review for the pets alone.
 
 **What they say:** they push builders off bridges, kick booty through the room, stand in the door, open their bag at the wrong moment, vanish with everything in it.
 
@@ -352,7 +352,7 @@ No article could be opened. The headline of GameSpot's final test, "Mountains ou
 | Going into the house | P9, P51 |
 | Ukrainian, other languages in the early years | P447 and others |
 | Making an own figure | N2, N10, N201 |
-| Peaceful creatures in the normal game, with achievements | P549 |
+| A calm way through the normal game, without being killed all the time, achievements kept | N541, P170 |
 | Trading by hand | N617 |
 | More after the end; the last update was the last | N705, P290 |
 
@@ -360,9 +360,9 @@ No article could be opened. The headline of GameSpot's final test, "Mountains ou
 
 | Update | What people were angry about |
 |---|---|
-| 0.8, March 2021 | repair with parts of the same animal, higher cost (N96, N98, N100, N113) |
+| 0.7, February 2021 (the update is our conclusion from the dates of the reviews) | repair with parts of the same animal, higher cost (N96, N100, N113) |
 | 0.12, February 2022 | first blow halved, more spiders (N210) |
-| 0.13, May 2022 | raids without a switch, weapons weaker, armour "tissue paper" (N98, N257, N265, N282) |
+| 0.13, May 2022 | raids without a switch (N282), armour "tissue paper" and weapons weaker (N98, whose text is of 2022; N257), saves that don't load (N257, N265) |
 | 1.0, September 2022 | story starts anew, login fails on Linux and Steam Deck, black screens (N311, N407) |
 | 1.2 to 1.2.5, 2023 | every trick against the Infected Broodmother closed (P579) |
 | September 2023 | login broken again (N491) |

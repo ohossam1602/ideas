@@ -18,7 +18,7 @@ About 1990 (P773, P408). Teenagers vanish from a small town. Four of them wake u
 | **Dr Wendell Tully** | inventor of the shrinking technique. Speaks from tapes for most of the game, first full of plans, later falling apart (the first half is our guess); one follows "his breakdown" with interest (N858). When he is found he is a very strange sight: only a head is left of him (N567; P445 jokes about it). Work has cost him his family (P427, P290) | Zachary Levi |
 | **Director Schmector** | head of the project at the firm; steers insects by the mind, has children kidnapped; reason: money (N858) | not named |
 | **Ominent** | the firm. Its people were once sent small into the garden to watch Wendell and to write down his research (P415) | – |
-| **The ant-man ("Mant")** | half man, half ant; once a human of the experiments (guess from his look, picture `030-ant-human-boss.jpg`). Forced fight before the scientist's door | – |
+| **The ant-man ("Mant")** | half man, half ant (picture `030-ant-human-boss.jpg`), "a mutated ant-man" (translated, P498); that he was once a human of the experiments is a guess. Forced fight before the scientist's door | – |
 | **The Assistant Manager** | robot, BURG.L's rival in rank in the black anthill | – |
 | **The ant queens** | three rulers with whom one deals by gifts (since 1.4) | – |
 | **The fifth one** | the case has a fifth mould (P124, P13), though another player counts four (P337). Players joke about "that fifth kid" (P673); the good ending speaks of five families (P427), so the fifth is perhaps the Tully family itself (guess) | – |
@@ -40,7 +40,7 @@ Michael Chu, known from "Overwatch", helped to write the story (news, 2020-07-25
 | 6. Upper yard | chips from the termite den (P625), a stump and the wasps (P940) and other places; the heat of the coals | one learns where Wendell hides |
 | 7. Below the shed | Dark run past termites, mites, spiders; Black Widow; ant-man; then Wendell, alive, a head in a machine (P427, N567; "in a machine" is a guess) | he is no villain but the first victim |
 | 8. Side road that nobody points out | A lab in the north-east, the rooms of Schmector. Beat him (P427, P944) | who does it gets the good ending |
-| 9. The way home | Bring Wendell to the machine called SPAC.R (N525). Mix the growing drink in the Javamatic while the swarm comes (N750, N858) | last defence |
+| 9. The way home | A tape named "Goodbye" comes from Wendell's own wrist device (news, 2022-10-28; that it belongs here is a guess, the post only says late in the game). Bring Wendell to the machine called SPAC.R (N525). Mix the growing drink in the Javamatic while the swarm comes (N750, N858) | last defence |
 | 10. Go big | Drink, grow, short closing film (N858) | – |
 
 ## The endings

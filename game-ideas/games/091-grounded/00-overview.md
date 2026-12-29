@@ -9,7 +9,7 @@ The mark ° behind a name means: we translated it from a review in another langu
 | Subject | Fact | Source |
 |---|---|---|
 | Title | Grounded | Steam, number 962130 |
-| Developer | Obsidian Entertainment. "a small team" in its own words; the head count was not found | Steam; news, 2020-11-10, 2021-05-28 |
+| Developer | Obsidian Entertainment. "a small team" in its own words; the head count was not found; a player has heard of only a handful of people (P288) | Steam; news, 2020-11-10, 2021-05-28; P288 |
 | Publisher | Xbox Game Studios | Steam |
 | Lead people | Game Director Adam Brennecke; narrative with help of Michael Chu ("Overwatch") | news, 2022-02-10, 2020-07-25 |
 | Helpers | Double Eleven for version 1.4 and the new consoles | news, 2024-04-05 |
@@ -31,7 +31,7 @@ The mark ° behind a name means: we translated it from a review in another langu
 
 | Platform | Date | Notes |
 |---|---|---|
-| Windows (Steam, Microsoft Store, Game Pass) | Early access 28 July 2020, version 1.0 on 27 September 2022 | One player tells how he carried his save from Game Pass to Steam (P775). Runs well on Steam Deck for one player (P372, P472, P806), with trouble in a group from 2023 to 2026: login (N407, N718) and connection (N917, N923); Linux: works for P865, did not for N311 in 2022 |
+| Windows (Steam, Microsoft Store, Game Pass) | Early access 28 July 2020, version 1.0 on 27 September 2022 | One player tells how a save can be carried from Game Pass to Steam (P775). Runs well on Steam Deck for one player (P372, P472, P806), with trouble in a group from 2023 to 2026: login (N407, N718) and connection (N917, N923); Linux: works for P865, did not for N311 in 2022 |
 | Xbox One, Xbox Series | same days | The old Xbox One had out-of-memory crashes, treated in many patches (news, 2022-06-08, 2023-07-12, 2024-06-18) |
 | PlayStation 4, PlayStation 5, Nintendo Switch | 16 April 2024, together with 1.4 | news, 2024-04-05; day and PS4 also in a headline of Gematsu (title only) |
 
@@ -74,7 +74,7 @@ Cross-play works between all of them (news, 2024-04-05), with a Microsoft accoun
 | Everything once (100 % on the report card) | 100 to 180 hours; one says 25 hours more after the end (P390) | players |
 | All achievements | before 1.4: 283 hours (P579), about 520 (P394). Since 1.4 one round of New Game+ belongs to it: about 70 hours from a fresh start for one who had 30 hours of practice (P710), about 170 (P762) | players |
 | New Game+ | no time named by anyone; creatures grow stronger up to the ninth playthrough at most, P680 believes (loop 8, December 2024); but P677 has heard of players at loop 20, and since 1.4.7 the menu shows levels past 10 (news, 2025-04-17) | players |
-| The story of July 2020 | 15 to 60 minutes (N12, N6) | players |
+| The story of July 2020 | 15 to 60 minutes (N12, N6, N24, N25); in a hurry 6 (P42) | players |
 
 ## Business model
 

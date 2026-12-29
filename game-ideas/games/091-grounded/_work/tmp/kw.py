@@ -1,17 +1,9 @@
-import json,re,sys
-base='/home/user/gmwork/games/091-grounded/_work/'
-R=[]
-for l in open(base+'reviews/raw.jsonl',encoding='utf8'):
-    d=json.loads(l); t=re.sub(r'\s+',' ',d.get('text') or d.get('review') or '')
-    R.append((d['n'],t))
-w=int(sys.argv[1]); mx=int(sys.argv[2])
-for pat in sys.argv[3:]:
-    rx=re.compile(pat,re.I); hits=[];c=0
-    for n,t in R:
-        m=list(rx.finditer(t))
-        if m:
-            c+=1
-            x=m[0]; hits.append(f'{n}: …{t[max(0,x.start()-w):x.end()+w]}…')
-    print(f'## {pat}: {c} reviews')
-    step=max(1,len(hits)//mx) if mx else 1
-    for h in hits[::step][:mx]: print('  ',h)
+import re,sys
+t=open('/home/user/gmwork/games/091-grounded/_work/tmp/f5.txt',encoding='utf-8').read()
+parts=re.split(r'(?m)^(?=\[[NP]\d+ )',t)
+d={re.match(r'\[([NP]\d+)',p).group(1):p.replace('\n',' / ') for p in parts if p.startswith('[')}
+n=sys.argv[1]; w=int(sys.argv[2])
+last=-1
+for m in re.finditer(sys.argv[3],d[n],re.I):
+    if m.start()<last: continue
+    print(n,'..',d[n][max(0,m.start()-w):m.end()+w]); last=m.end()+w

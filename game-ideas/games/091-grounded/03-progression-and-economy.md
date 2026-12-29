@@ -110,6 +110,9 @@ Passive helps, switched on and off at will; two at the start, five at most; thre
 | Reliable Friend | helps up faster; no use alone | news 2020-09-30; N858 |
 | Dazzling Riposte | after a perfect block the enemy's defence falls | news 2020-12-16 |
 | Lil Fist | strong bare hands, sure second blow at the top step | news 2023-05-03 |
+| Blade Master° | fight much with swords, then swords hit harder | P703 |
+| One for critical hits, no name given | hard to find out without a wiki | P404 |
+| One for kills with a staff, no name given | – | news 2022-10-05 |
 | Mom Genes | calls own spiderlings, more poison (Broodmother) | news 2023-05-03 |
 | Apex Predator | strengthens boss weapons (Bard's Bow calls wasps) | news 2023-05-03, 2025-04-17 |
 | Hauling Hero | useful for building; carrying (guess from the name) | news 2023-04-25, 2023-05-10 |
@@ -186,8 +189,8 @@ Whether that is too much divides people more than anything else inside the game:
 | 0.4, 10 Nov 2020 | **Koi Pond** | studio says larger, rarer updates from now on | news 2020-11-10 |
 | 0.5, 16 Dec 2020 | pond rebuilt: caves, outposts, puzzles, sprouts; five more languages | koi eats people; attacks at uneven times; blocking slows stamina | news 2020-12-16 |
 | 0.6, 28 Jan 2021 | **flying things**: mosquito, firefly, bee; their gear | worn gear leaves the bag and stays at death; wolf spiders hear farther | news 2021-01-28 |
-| 0.7, 26 Feb 2021 | comfort, new things to make | survival values | news 2021-02-26 (list only on the web) |
-| 0.8, 30 Mar 2021 | **photo mode**, passwords | repair costs rose, much anger (N96, N98, N100) | news 2021-03-30 |
+| 0.7, 26 Feb 2021 | comfort, new things to make | "a few changes made to the overall survival aspect"; most likely the new repair rule belongs here: parts of the same animal instead of quartzite for all (first complaints on 10 and 18 March, before 0.8: N96, N100; told in full by N113) | news 2021-02-26 (list only on the web) |
+| 0.8, 30 Mar 2021 | **photo mode**, passwords | shared screens in a group changed, some animals changed; list only on the web | news 2021-03-30 |
 | 0.9, 27 Apr 2021 | ladders, curved walls, Creative with Bugs | strokes can be broken off into a block; stamina is paid at the start | news 2021-04-27 |
 | 0.10, 30 June 2021 | **first boss** (Broodmother), mushroom bricks, Grinder, Oven, garden, crossbow, robot ARC.R, pets, sitting, Haze Lab door | – | news 2021-06-30 |
 | 0.11, 20 Oct 2021 | **Hot and Hazy**: sandbox, black anthill, picnic table, trash heap, haze rebuilt, infected creatures, three suits, milk molars as a way to grow (P288) | weak points and damage kinds; light and heavy armour | news 2021-10-20; P288 |

@@ -108,7 +108,7 @@ Six states of one animal (01, section 14) with the same skeleton of attacks: fou
 
 ## Effects
 
-Short and coloured by meaning: ice splinters for mint (`068-ice-staff-at-night.jpg`), embers for spicy (`069-burning-blade-pose.jpg`), yellow gas, green poison, violet energy of the labs (`063-lab-with-violet-core.jpg`). The perfect block is told by sparks, very small ones in third person (N895); players find the sign too weak for eye and ear (N230; 06). One player had to dig out settings to switch off depth blur and motion blur, because the soft focus made him sick (P326; 07).
+Short and coloured by meaning: ice splinters for mint (`068-ice-staff-at-night.jpg`), embers for spicy (`069-burning-blade-pose.jpg`), yellow gas, green poison, violet energy of the labs (`063-lab-with-violet-core.jpg`). The perfect block is told by sparks, very small ones in third person (N895); players find the sign too weak for eye and ear (N230; 06). The soft focus is too strong for some: one shows how to switch depth blur and motion blur off in a file (P326; 07), another got so sick from it in 2021 that 15 to 20 minutes were the limit, and asked for a switch (N156).
 
 ## Signs of the time
 

@@ -46,9 +46,9 @@ Pages could not be opened; only headlines are proven, no arguments and marks.
 
 **How often:** counted 123 of 525; "friend" in 286 of 996; son, daughter, wife, husband in about 115 (word search, some doubles).
 
-**What they say:** mum, dad, son of 11, daughter of 9: "the best video game I have ever played through" (P705). A son writes about the evenings with his father who has died since (P823). Granddaughters of 8 and 10 swim in the pond with peaceful insects (P987). One recommends it although the girlfriend is gone (P763).
+**What they say:** mum, dad, son of 11, daughter of 9: "the best video game I have ever played through" (P705). One writes about the evenings with a father who has died since (P823). Granddaughters of 8 and 10 swim in the pond with peaceful insects (P987). One recommends it although the girlfriend is gone (P763).
 
-**Why:** tasks for all skills at once (build, cook, fight, look for things), no blood, settings that let weak players in (P746), and fear is funnier in a group (P567 is even a bad review that tells it). Four fits one family.
+**Why:** tasks for all skills at once (build, cook, fight, look for things), no blood, settings that let weak players in (P746), and fear is funnier in a group (even a bad review tells it: N567). Four fits one family.
 
 - "It's easy enough for kids to play, and it's complex and challenging enough for adults to enjoy." (P66, 95 h)
 
@@ -141,7 +141,7 @@ Pages could not be opened; only headlines are proven, no arguments and marks.
 
 ### 11. Food and water that don't nag
 
-**How often:** about 15 (P427, P630 in a bad review, P705, P951, P560 for later).
+**How often:** about 15 (P427, N630 in a bad review, P705, P951, P560 for later).
 
 **What they say:** dew on each blade, mushrooms on each stone; "The survival aspects were light enough that it wasn't a burden" (P705).
 
@@ -227,7 +227,7 @@ Pages could not be opened; only headlines are proven, no arguments and marks.
 
 ### 18. Small animals to love
 
-**How often:** about 15 (P262, P270, P285, P619, P720, P938).
+**How often:** about 15 (P270, P285, P418, P619, P720, P938).
 
 **What they say:** weevils and aphids "are cute"; one names a baby ant after a dog (P938).
 
@@ -241,7 +241,7 @@ Pages could not be opened; only headlines are proven, no arguments and marks.
 
 **How often:** about 15 (P22, P66, P381, P705, P746, P800, P802, P812, P987).
 
-**What they say:** no swearing, no blood (P22); a father calls it the answer for a child who wants to play Minecraft with him (P746); the creature cards teach a little about real insects; one read Fabre's classic book on insects beside the game (P560).
+**What they say:** no swearing, no blood (P22); a parent calls it the answer for a child who wants company in Minecraft (P746); the creature cards teach a little about real insects; one read Fabre's classic book on insects beside the game (P560).
 
 **Why:** a grown-up is not bored and a child not left out.
 

@@ -10,6 +10,15 @@
 - Own misreading found while checking: "tick" as a creature (P340 speaks only of enemies that kill in two hits); row removed from 02. P394 played 519.5 h (not 530).
 - cnt.py broke on two records without a number; mended.
 - Folders 084, 085, 087, 088 had no finished manual to compare with (2026-12-29).
+- First repair, 2026-12-29:
+  - Steam keeps the first date when a review is changed later, and raw.jsonl has no date of change. `_work/tmp/upd.py` lists the suspects (flag "early_access": false before 27 Sept 2022, or words such as "Grounded 2", "Update"). Because of that the higher repair costs stood under 0.8 (30 March 2021), though N96 and N100 complain on 10 and 18 March: now under 0.7, marked as our conclusion. N98's text is of 2022, N297's of after November 2023.
+  - Numbers with the wrong letter: P567 was N567, P630 was N630 (08). Cites that didn't hold the sentence: P326 (never got sick), P549 (praises chest signs, says nothing on achievements), N265 (lost saves, not raids), N632 (no quarter of an hour), N18 and N109 (Minecraft isn't half the price), P262 (only wants to ride). All mended after a pass over every cite of 01 to 10 with `todo.py` and `todo2.py`.
+  - Month shares had been cut off, not rounded (November 2020: 95.96 % stood as 95 %); all recalculated from review-history.tsv.
+  - Row of the check that I put in with other words: P680 says the ninth playthrough AT MOST, not at least.
+  - Chinese, Japanese and Korean reviews count playthroughs, others loops: always turn the number into loops (01, section 16).
+  - Three more web searches (chips, mutations, composer) gave titles only: no number of chips, no list, no composer. One search of the four allowed is unused.
+  - The search tool grep breaks here on Chinese or Cyrillic text with patterns like `.{0,80}`; use `_work/tmp/s.py` or `kw.py`.
+  - Searched in all languages and in the posts, still nothing: number of chips and Duper Discs, full list of chip goods, mutations and switches, Termite King, effect of the Fire Ant and Infected Broodmother suits, whether Creative and Playgrounds give achievements, key of the map, what V does, composer, head count, copies sold.
 
 ## Steam facts read (store.md, achievements.md, review-history.tsv, news.md: all 87 posts read 2026-12-28)
 - news.md stays the source; line numbers of the posts: `grep -n "^### " steam/news.md`. Many long posts are cut in the file (~4,000 characters), so patch lists there are incomplete.
@@ -171,3 +180,7 @@
 
 ## State 2026-12-29 (second session)
 - All 13 files written, quote-checked, reread; gm check: form complete, no gaps. savepart run at all six points.
+
+## State 2026-12-29 (first repair)
+- All 15 gaps and 61 rows of `checks/091-1.md` worked in, the three pieces to be written too (01 sections 10 and 16, 03 section 3 table "What opens what"). savepart run once, in the middle ("saved on GitHub").
+- Next: second check. The places marked "(guess" and "not found" were all searched once more; web pages would be needed for the rest.
