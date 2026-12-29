@@ -31,13 +31,13 @@ The mark ° behind a name means: we translated it from a review in another langu
 
 | Platform | Date | Notes |
 |---|---|---|
-| Windows (Steam, Microsoft Store, Game Pass) | Early access 28 July 2020, version 1.0 on 27 September 2022 | One player tells how a save can be carried from Game Pass to Steam (P775). Runs well on Steam Deck for one player (P372, P472, P806), with trouble in a group from 2023 to 2026: login (N407, N718) and connection (N917, N923); Linux: works for P865, did not for N311 in 2022 |
+| Windows (Steam, Microsoft Store, Game Pass) | Early access 28 July 2020, version 1.0 on 27 September 2022 | One player tells that progress and achievements came along from Game Pass to Steam (P775). Runs well on Steam Deck for one player (P372, P472, P806), with trouble in a group from 2023 to 2026: login (N407, N718) and connection (N917, N923); Linux: works for P865, did not for N311 in 2022 |
 | Xbox One, Xbox Series | same days | The old Xbox One had out-of-memory crashes, treated in many patches (news, 2022-06-08, 2023-07-12, 2024-06-18) |
 | PlayStation 4, PlayStation 5, Nintendo Switch | 16 April 2024, together with 1.4 | news, 2024-04-05; day and PS4 also in a headline of Gematsu (title only) |
 
 Cross-play works between all of them (news, 2024-04-05), with a Microsoft account. There was also a boxed collector's edition (headline of Windows Central, title only); the edition with everything is named "Fully Yoked Edition" (address at the ESRB, title only).
 
-**System asked for on PC:** at least Core i3-3225, 4 GB memory, GTX 650 Ti, Windows 10; better Core i7-7700K or Ryzen 5 1600, 8 GB, GTX 1060 6 GB or RX 470 (Steam). What players measured stands in 07.
+**System asked for on PC:** at least Core i3-3225, 4 GB memory, GTX 650 Ti, Windows 10; better Windows 11, Core i7-7700K or Ryzen 5 1600, 8 GB, GTX 1060 6 GB or RX 470 (Steam). What players measured stands in 07.
 
 ## Success
 
@@ -49,7 +49,7 @@ Cross-play works between all of them (news, 2024-04-05), with a Microsoft accoun
 | Metacritic | 83, as the Steam page shows it | Steam |
 | In the game at one moment | 2,378 (25 December 2026, 00:30); a player names 32,000 as the peak at the start of early access (P287) | Steam; P287 |
 | Best months on Steam | November 2020: 96 %; November 2022: 94 %; four more months with 93 % (03, section 11) | review history, Steam |
-| Worst months | 82 to 84 % in July 2020, August and September 2021, April and October 2022 and December 2026 | review history, Steam |
+| Worst months | 82 to 84 % in July 2020, August and September 2021, April, May and October 2022 and December 2026 | review history, Steam |
 | Reached the end | "Go Big": 8.4 % of owners on Steam | Steam, 2026-12-25 |
 
 ## What it is, in ten sentences

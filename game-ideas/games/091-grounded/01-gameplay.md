@@ -84,7 +84,7 @@ A runner needs 8 to 10 minutes from one end of the yard to the other (P277). The
 - **PEEP.R** (since 0.12): zoom without an item. One marks places on the map for all. On an animal it opens its **creature card**: strong and weak points, soft spots, health, tier, number killed, one joke (since 0.13). A golden card comes by chance when cutting up that animal.
 - **Analyser** at field stations: put in a thing, get recipes, Raw Science and Brainpower. Three charges, then it refills (N201, P151; about 15 minutes, N221).
 - **Resource survey** (since 0.12): in the field station choose one known material, the map shows where it lies in explored places. Only one material at a time for the whole group (N742).
-- **Detectors** for Raw Science and molars beep and point; they don't react to chips, discs and keys, which one player misses (P944), and in New Game+ molars lie elsewhere and one says they are not found by it (N572).
+- **Detectors** for Raw Science and molars: a flash and a beep that did not show the direction in January 2021 (P87; later not said); they don't react to chips, discs and keys, which one player misses (P944), and in New Game+ molars lie elsewhere and one says they are not found by it (N572).
 - **Map**: opens as a page; shows the own direction; own markers with icons and colours; trail markers and flags to build. No small map, no compass, no clock on the screen (N137, N159, N745).
 - **Audio tapes, notes, computers** tell the story and hide recipes for the lures of bosses (P498).
 
@@ -112,6 +112,7 @@ A runner needs 8 to 10 minutes from one end of the yard to the other (P277). The
 | Stamina | each stroke costs at its start; at zero one is exhausted and slow | news, 2021-04-27 |
 | Block | with a weapon stops a part (by weapon kind) and lets poison and the like through; with a shield all of it, until the block bar is full, then one is stunned; explosions too, again since 1.4.2 | P735; news, 2020-12-16, 2024-05-09 |
 | Shield in hand | own damage 20 % lower | P735 |
+| Second hand | holds a shield or a torch. A weapon for two hands needs both, so with it one has neither; since 0.6 the thing it pushed out comes back with the next one-handed weapon. Light beside a two-handed weapon comes only from a head lamp, and that costs the suit's bonus for three pieces (N828). In February 2026 one still complains that shield and torch keep falling out of the hand (N864) | N828, N864, P10; news, 2021-01-28, 2022-12-13 |
 | Perfect block | block at the very moment of the hit: no damage, no wear, the attacker's stun bar fills. Mashing the key does not help (since 0.2) | news, 2020-08-26 |
 | Cancel | a stroke can be broken off into a block at any time (since 0.9) | news, 2021-04-27 |
 | Dodge | none | P735, N895 |
@@ -134,6 +135,7 @@ Kinds of play that players describe: shield and spear (P427), two-handed hammer 
 - If they can't reach a player on a high stone, they circle, flee, heal in seconds and come back (N2, N144, N150). Players still shoot from roots and rocks: a wolf spider dies by about 80 arrows from the roots of the oak (P427).
 - Two kinds can be led into each other so that they fight (P680, N115). Others find that too rare: creatures attack the player, not each other (N242, N248).
 - They get stuck in or strike through rocks and walls (N115, P573).
+- Land animals drown: a ladybug that ran off a stone into the pond (P306), and wolf spiders, which one player lures into a small puddle as a trap (P302; both July 2022). In early access one wrote the reverse, that spiders dive after the swimmer (P95, February 2021).
 
 ### Death
 
@@ -162,7 +164,7 @@ Kinds of play that players describe: shield and spear (P427), two-handed hammer 
 2. Bring the material: planks on the shoulder, or from pallets and chests near by.
 3. Fill from the ground up: a part in the air can only be finished when the part that bears it is finished (since 0.3; P654).
 4. Each part is borne by its neighbour, and in the normal game one foot bears any number of parts. If the only foot is broken, everything above falls (P654). **The game does show what bears what:** a part one looks at tells whether it is borne (P170); a foot on which the rest hangs says that it supports the whole base (two posts repair cases where it said so wrongly: news, 2023-12-14, 2024-04-29); and before one removes a part the game says how many would fall (news, 2020-09-30). But that notice can come late, when the house is nearly ready (N939), and where one builds on something other than the ground the load may hang on an odd part, a ladder or even a ghost that is not built yet (N883). So whole bases have come down (N290, who can't say whether by rule or by fault; N939). **Weight** as a limit for each support is an option of its own, "structure integrity"; it is off at the start (N630).
-5. A part can be moved with all it holds, for example a full chest or a pallet (at the latest since December 2022; P474, P579), changed into another material in its place (P579), copied, turned over (since 0.10), and taken apart. In the early years a part of the material was lost by that (P102, March 2021; "huge material losses", N115); in 2023 all comes back (P418, P419).
+5. A part can be moved with all it holds, for example a full chest or a pallet (moving: at the latest since December 2022, P375; with its load: P579, P654, P703), changed into another material in its place (P579), copied, turned over (since 0.10), and taken apart. In the early years a part of the material was lost by that (P102, March 2021; "huge material losses", N115); in 2023 all comes back (P418, P419).
 6. Not possible in a fight, in boss rooms ("No Land Rights": news, 2024-06-18; N630) and at some other places (P827, N931).
 
 ![Ghost blueprint of a tower](images/011-ghost-blueprint-of-a-tower.jpg)
@@ -265,7 +267,7 @@ After it: drink and go big, or stay. One can return to the save, with hints what
 
 ## 16. New Game+ ("REMIX.D yard")
 
-**How loops are counted here:** the first game is no loop. Loop 1 (New Game+ 1) is the second playthrough, loop 2 the third, loop 4 the fifth; so count the studio ("REMIX.D+4"), P735 and N684. Reviews in Chinese, Japanese and Korean mostly count playthroughs, so their number is one higher: the "fifth playthrough" (translated) of P600 is loop 4. In N628, who got the infused weapons at "4", the word can mean either; loop 4 agrees with P600, P735, P781 and N684.
+**How loops are counted here:** the first game is no loop. Loop 1 (New Game+ 1) is the second playthrough, loop 2 the third, loop 4 the fifth; so count the studio ("REMIX.D+4"), P735 and N684. Reviews in Chinese, Japanese and Korean mostly count playthroughs, so their number is one higher: the "fifth playthrough" (translated) of P600 is loop 4. In N628, who got the infused weapons at "4", the word can mean either; loop 4 agrees with P600, P735, P781 and N684. N629 (July 2024) speaks of weapons and also armour of tier 4 after the second run of New Game+; a word search through all reviews and posts found nobody else who names such armour.
 
 | Point | Rule | Source |
 |---|---|---|

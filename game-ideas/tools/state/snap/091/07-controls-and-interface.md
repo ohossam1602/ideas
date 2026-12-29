@@ -14,13 +14,16 @@ Sources: players' reviews (numbers), the studio's posts ("news"), and two pictur
 | Take the animal into the card file while looking | left click (P498); E since 1.0.1 | right bumper | news 2022-10-05 |
 | First or third person | U | – | P302, P611 |
 | Put all into chests near by | N | – | P636, P648 |
-| Take all from a chest | W in the open window; a trap, since W is also "walk" | – | N684, N995 |
+| Take all from a chest | Q and W in the open window (N995; N684 names W for the bag of a pet); a trap, since W is also "walk" | – | N684, N995 |
 | Mutation sets | T | cross right | news 2023-04-05 |
+| Unknown | V, shown at the left end of the bar (perhaps "look" or "other bar": guess) | – | picture 013 |
 | Bar at the bottom | 1 to 8 | wheel; or put on the cross by oneself | picture 013; P704 |
 | Change the row of the bar | mouse wheel | in the wheel of the bar | news 2022-11-16 |
 | Pet: open bag | same key as "pick up" | – | N684, P680 |
-| Walk, jump, run, crouch | WASD, space, shift, ctrl (guess) | sticks (guess) | – |
-| Map, bag, making | own keys, not proven | – | – |
+| Run | shift | – | P147 |
+| Walk, jump, crouch | W proven (N684), the rest A, S, D, space, ctrl (guess) | sticks (guess) | – |
+| Bag, making, data and the other pages | Tab; it opens the page one had last, not always the bag | – | N208, N864 |
+| Map | own key, not proven | – | – |
 
 All keys can be changed; one with the left hand is grateful (P900). In 2020 to 2021 the menu for it was clumsy: B could not be put on "jump" because it also meant "back" (P159). Crouch and sprint can be held or switched (news, 2020-07-26).
 
@@ -31,10 +34,10 @@ All keys can be changed; one with the left hand is grateful (P900). In 2020 to 2
 | Place | What stands there |
 |---|---|
 | Bottom left | a round wrist device ("SCA.B"): in the middle two small rings for water and food, round it bows for health and stamina; on top a mark for Raw Science; beside it small signs for worn armour; below it the active mutations |
-| Bottom middle | eight places of the bar, with number and wear |
-| Bottom right | the weapon in hand with its tier (III), keys for hit, throw, block, second hand |
+| Bottom middle | eight places of the bar, with number and wear; at its left end the key V, at its right three dots for the three rows and the sign of the mouse wheel |
+| Bottom right | the tool in hand (here a wrench) with its tier (III), keys for "use", throw, block; above them the sign of the second hand (a shield) |
 | In the world | own markers with distance in centimetres |
-| Top left | the pinned task (cut off after 70 letters since 1.4.3) |
+| Top left | the pinned task (place: guess, picture 013 shows none; cut off after 70 letters since 1.4.3) |
 | Lower left | messages: new things, angry insects (N750) |
 
 The numbers are centimetres: 500 cm feel like a long walk (P4). A small thing, and yet the best joke of the interface.
@@ -62,7 +65,7 @@ The numbers are centimetres: 500 cm feel like a long walk (P4). A small thing, a
 | Building | wheel with groups and a list; parts sorted by kind since 0.9 | few parts on a page, much leafing (N115) |
 | Data | tapes, notes, cards of creatures, landmarks, mutations | no list of molars, colour schemes, trinkets (N750, N630) |
 | Map | page; places appear when seen; survey layer shows materials | flat map for a yard of many floors: one doesn't know which level a mark means (N750); markers vanish after loading (N918, a fault) |
-| Chests | names since 0.13; "all to chests" | signs or icons on chests wanted (P549) |
+| Chests | own name or a coloured sign for each (names since 0.13; P549 praises it, P302 tells of own pictures on chests in July 2022); "all to chests" | a chest can't be made larger (P302) |
 | Loading, saving | by playthrough, with picture and name | one player sees only the newest one (N918) |
 | Death | bed, station, last save | – |
 | Report card | marks, statistics, tip | only after the end; until then no progress (N435, N750) |
@@ -89,11 +92,11 @@ The numbers are centimetres: 500 cm feel like a long walk (P4). A small thing, a
 | Graphics | four presets only (low to epic), no single switches (N190, N728, P297); resolution slider; AMD FSR yes, DLSS no (P938) | players |
 | Field of view | can be set | N115 |
 | Head bob off | no (N927) | – |
-| Depth blur, motion blur off | only in a file: folder `AppData\Local\Maine\Saved\Config\WindowsNoEditor`, file `Engine.ini`, lines `r.DepthOfFieldQuality=0` and `r.DefaultFeature.MotionBlur=0` | P326, P648 |
+| Depth blur, motion blur off | motion blur: a player names a switch in the options (P302, July 2022); depth blur only in a file: folder `AppData\Local\Maine\Saved\Config\WindowsNoEditor`, file `Engine.ini`, lines `r.DepthOfFieldQuality=0` and `r.DefaultFeature.MotionBlur=0` | P326, P648 |
 | Distance on name tags of friends | yes (0.5) | news 2020-12-16 |
 | Own game switches | 01, section 14 | – |
 
-Motion sickness is named by seven players (N115, N156, N306, N927, P326, P957, P985); third person helped one (P968).
+Motion sickness is named by nine players (N156, N306, N676, P302, P441, P957, P968, P985; N927 can hardly play because of the bobbing). Reasons they give: blur (N156), a view that is too near (N306), the climbing in one lab (N676). Third person is the advice of three (P302, P957, P968); P985 still felt sick after an hour with it. P302 adds: a window instead of the full screen, more frames, a brighter picture, a slower mouse.
 
 ## Building by hand
 
@@ -119,7 +122,7 @@ One can't hand a thing directly to a friend, only drop it (N617).
 | 9950X3D, RTX 5080 | over 220, high | P865 |
 | RTX 3070 Ti | under ten in the fight with the mantis before 1.0.5 | N323 |
 | RX 7800 XT | 20 in a menu | N671 |
-| Steam Deck | good alone | P372, P472, P806 |
+| Steam Deck | good alone (in a group trouble with login and connection, still in 2026: N718, N917, N923) | P372, P472, P806 |
 | PlayStation 5 | 60 "more consistently" since 1.4.3 | news 2024-06-18 |
 
 Brakes: very large bases, many lamps (P297), piles of food in anthills (P345; cleaned in 1.0.5 and 1.4.3).

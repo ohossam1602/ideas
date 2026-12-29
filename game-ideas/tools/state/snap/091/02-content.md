@@ -17,7 +17,7 @@ One map, made by hand, the same for everybody and always. It has a lower yard (o
 | Baseball | ball as high as a house, a favourite base place in the middle of the map; nod to the film with the shrunk children | – | start | P55, P42 |
 | Koi pond | clear and murky water, water plants, caves, lab outposts, a glass dome in which one sits and watches the fish; in the deep the Pond Lab | air, dark, diving bell spiders, water fleas, the koi who can swallow people | 0.4, larger in 0.5 | news 2020-11-10, 2020-12-16; P75; 054 to 057 |
 | Hedge | dark bush of twigs with berries, a climbing course high up to the Hedge Lab; zip lines inside; a flying disc ("Flingman") marks the lair of the Hedge Broodmother | falls; several spiders by the berries (P75) | start, new in 0.3 | news 2020-09-30, 2021-06-30; 016, 059, 060 |
-| Haze | yellow fog of leaking weed killer, dead grass, grey fungus that explodes with a sound before it bursts; Haze Lab; deep below the den of the Infected Broodmother | gas mask; infected mites, larvae, ladybugs, gnats, wolf spiders. Plug the can with chewing gum and the gas is gone (P427) | gas zone at start, full in 0.11 | news 2021-10-20, 2022-10-05; 026, 027, 058 |
+| Haze | yellow fog of leaking weed killer, dead grass, grey fungus that explodes with a sound before it bursts; Haze Lab; deep below the den of the Infected Broodmother | gas mask; infected larvae, ladybugs, gnats, wolf spiders; mites in the lab (N895). Plug the can with chewing gum and the gas is gone (P427) | gas zone at start, full in 0.11 | news 2021-10-20, 2022-10-05; 026, 027, 058 |
 | Flooded area, "Toad Swamp" | puddles in the south-east corner; a muscle frog toy lies in the mud | water fleas | start, changed in 0.2 | news 2020-08-26; P42; 048 |
 | Dry grass | tall yellow blades, hard to see through | wolf spiders | start | news 2022-10-05; 021 |
 | Flowerbed | flowers with nectar and bees | bees when hit; since 0.13.1 merely being there no longer angers them | start; bees 0.6 | news 2022-05-18 |
@@ -48,7 +48,7 @@ One map, made by hand, the same for everybody and always. It has a lower yard (o
 
 | Lab | Test inside | What one brings home | Source |
 |---|---|---|---|
-| Oak Lab | easy doors, buttons, robots (TAYZ.T) | BURG.L, the shop, later the Super Duper and the ZIP.R room | P427; news 2023-04-25 |
+| Oak Lab | doors that open as the story goes on (news, 2020-08-07); what is tested there is not described in our sources | BURG.L, the shop, later the Super Duper and the ZIP.R room | P427; news 2023-04-25 |
 | Hedge Lab | climbing and jumping on twigs, zip lines; a fall is death (N750) | chip; collect many berries here, they grow nowhere else (P427, N541) | P427 |
 | Pond Lab | diving, air, dark tubes, several outposts; a dark wooden chest whose key lies in an algae-lit cave (N941); console rooms | chip | news 2020-12-16; N931 |
 | Haze Lab | gas, fungus bombs, an ambush by two larvae, twelve mites and an infected ladybug (N958) | chip, mushroom brick, Grinder, Oven | news 2021-06-30; P427 |
@@ -89,7 +89,7 @@ What drops from an animal is only written where a source says so; most give a "c
 | Black worker and soldier ant | as the red ones, stronger | west, sandbox edge | pile up at the edge of the sand by an error (N630) | Black Ant suit | news 2021-10-20; 036, 037 |
 | Fire ant, worker and soldier | hunters (guess) | upper yard | acid eats armour | club, shield, suit, staff; used for nothing else (P615) | news 2023-05-10; P615; 033 |
 | Ladybug | neutral | grass | trots along; angry it kills in two hits (N2) and is a terror at night (P306) | Ladybug suit | P142, P427 |
-| Ladybird and larva | not said | upper yard | cousin of the ladybug | ? | news 2022-02-01 |
+| Ladybird and its larva | adult: walks by (N227, 2022); larva: hunter | upper yard | cousin of the ladybug; the larvae come in numbers, are much hated, and one took a base apart (N230, N649) | in 2022 the same parts as the ladybug (N210) | news 2022-02-01; N210, N227, N230, N649 |
 | Bee | neutral, hunter at the hive | flowerbed, picnic table | flies, stings; mostly without a stinger to take (one in five: N541) | Bee suit, Stinger Spear | news 2021-01-28; 043 |
 | Firefly | neutral | night | light in the dark | head lamp | news 2021-01-28 |
 | Moth | neutral until hit (P516) | not said | an own way of fighting (N941) | ? | news 2022-12-08 |
@@ -109,14 +109,14 @@ What drops from an animal is only written where a source says so; most give a "c
 | Water flea, spiny water flea | hunters | puddles, pond | since 0.2.1 they stay in the water | ? | news 2020-08-26, 2020-09-04, 2022-12-08 |
 | Koi | hunter | pond | one giant fish; swallows creatures and people; pushes plants aside | scales for a suit and chairs; for some worse than spiders (P264) | news 2020-12-16; 054 |
 | Antlion | hunter | sandbox | hides under the sand, springs out | suit against heat, greatsword | news 2021-10-20; N248 |
-| Roly-poly | not said | not said | rolls up (guess) | Crusty Roly Poly suit | news 2021-10-20 |
-| Termite worker, soldier | hunters | wood pile, undershed | fight in the dark of their den | parts for the best axe (guess from P625) | news 2022-02-01; P427 |
+| Roly-poly | not said | comes with the waves of a Super MIX.R (N831) | rolls at people like a truck (N831) | Crusty Roly Poly suit | news 2021-10-20; N831 |
+| Termite worker, soldier | hunters | wood pile, undershed | fight in the dark of their den, with acid (P794) | parts for the best axe (guess from P625) | news 2022-02-01; P427 |
 | Termite King | not said | the den (guess) | the "unexpected royal guest" of the update (guess) | pipe organ for the base | news 2022-02-01, 2024-04-16 |
 | Black ox beetle | hunter | upper yard | slow tank: over 100 arrows (P427) | hammer, crossbow | news 2022-02-01; P415 |
 | Scarab | not said | upper yard | "shiny" | ? | news 2022-02-01 |
-| Wasp, wasp drone | hunters | eastern upper yard | fly most of the time; drones heal the others (less since 1.2.2) and shout | ? | news 2023-04-25, 2023-05-03; N557, N831; 031 |
-| Infected mite, larva, ladybug, gnat, wolf spider | hunters | haze | "unique attacks" that fit the illness; the ladybug fights in a truly new way (N931) | fungal growths for bombs | news 2021-10-20, 2022-05-18 |
-| Earthworm, slug | background | – | named in one list (P142 "worms") | – | P142 |
+| Wasp, wasp drone | hunters | eastern upper yard | fly most of the time; drones heal the others (less since 1.2.2) and shout; wasps can be poisoned since 1.2.2 | ? | news 2023-04-25, 2023-05-03; N557, N831; 031 |
+| Infected larva, ladybug, gnat, wolf spider | hunters | haze | "unique attacks" that fit the illness; the ladybug fights in a truly new way (N931) | fungal growths for bombs | news 2021-10-20, 2022-05-18 |
+| Worms | background | – | named in one list ("vers", P142); perhaps grubs (guess) | – | P142 |
 | TAYZ.T, ARC.R, RUZ.T | hunters | labs | robots: shock, balls of static; the last ones of their kind in the yard give a golden card for sure | only cards and Brainpower, no material (P938) | news 2021-06-30, 2022-05-18 |
 
 About half of the later kinds are new coats of early ones with one more attack (P415, P404; 09).
@@ -133,15 +133,15 @@ Seven bosses in the first run (P415: two in the story, five free), plus a big Bl
 |---|---|---|---|---|---|
 | Assistant Manager (robot) | Black Ant Lab | way of the story | turning lasers; siren lights | easy: 1 of 10 (P498) | keycard to ZIP.R and other doors; chip |
 | Hedge Broodmother | den near the flying disc in the hedge | "Broodmother BLT", a snack from the oven | bites, jumps, roars (can be parried since 1.4.2), calls young | 5 of 10 (P498) | helm, chest and greaves "of the Mother Demon"; mutation Mom Genes: own spiderlings, more poison. Parts serve for the next lures (P693); 024 |
-| Mantis (orchid mantis) | own arena among flowers | lure of rare parts, recipe in a hidden note | fast arms, leap, scream that weakens (can be parried since 1.4.7) | 10 of 10 (P498) | not named in our sources; 029 |
-| Wasp Queen (since 1.2) | below the wasp box | no lure: destroy three to five nests, get the message that the wasps are angry, sleep; a dream shows the way (P944, N750) | 90 % of the time in the air, calls drones that heal her, bombs, poison shots; takes less damage the weaker she is (N557) | 8 of 10 (P498); easier than the infected one (P390) | chunks and heads; perhaps the "Bard's Bow", which calls wasps (guess from news, 2023-05-03) |
-| Infected Broodmother (since 1.2.2) | bottom of the haze | needs parts of the first three bosses (P693) | three lives, mines and eggs, fog; each hit takes away more of the player's armour and healing for the rest of the fight and heals her (P735, N934) | 10 of 10 (P498); fifteen tries (P390) | "Blaster of the Moldy Matriarch", suit, trinket, throne, wall mount |
+| Mantis (orchid mantis) | own arena among flowers | lure that needs parts of the Hedge Broodmother (P693), recipe in a hidden note (P498) | fast arms, leap, scream that weakens (can be parried since 1.4.7) | 10 of 10 (P498) | gear made of the parts, a chest piece at least (P804), for which one must win several times (P693); 029 |
+| Wasp Queen (since 1.2) | below the wasp box | no lure: destroy three to five nests, get the message that the wasps are angry, sleep; a dream shows the way (P944, N750). In the second playthrough this did not work for N750 | 90 % of the time in the air, calls drones that heal her, bombs, poison shots; takes less damage the weaker she is (N557) | 8 of 10 (P498); easier than the infected one (P390) | chunks and heads; perhaps the "Bard's Bow", which calls wasps (guess from news, 2023-05-03) |
+| Infected Broodmother (since 1.2.2) | bottom of the haze | a lure that needs parts of the first three bosses (P693); perhaps the "Mouldy Haogie" that P415 names as a boss lure (guess: the studio calls this boss the Moldy Matriarch) | three lives, mines and eggs, fog; each hit takes away more of the player's armour and healing for the rest of the fight and heals her (P735, N934) | 10 of 10 (P498); fifteen tries (P390) | "Blaster of the Moldy Matriarch" (news, 2023-05-10), suit, trinket, an endless bomb° (P560), throne, brazier, stuffed one, wall mount |
 | Mant, the ant-man | Undershed Lab | way of the story | double blow, bombs, slam, calls ants, blows himself up | 0 of 10 (P498) | the way to the scientist; 030 |
 | Director Schmector | north-east lab | find the lab | like the Assistant Manager, lasers go up and down | 0 of 10 (P498) | good ending; last defence far easier (N858) |
 | Black Widow (large) | undershed | on the way, can be passed | see above | easy to read (P427) | Widow suit |
 | Ant queens (since 1.4) | bottom of each hill | gift, no fight | 01, section 12 | – | baby ant, twelve pieces of furniture |
 
-The studio changed the lair of the Infected Broodmother several times so that nobody can win from a safe corner (news, 2023-05-10, 2023-07-12); one player with 283 hours is sour about it (P579). In New Game+ all of them come back stronger; in the third loop one met two mantises at once (P639).
+The studio changed the lair of the Infected Broodmother several times so that nobody can win from a safe corner (news, 2023-05-10, 2023-07-12); one player with 283 hours is sour about it (P579). In New Game+ all of them come back stronger; in the third playthrough, that is loop 2, a second mantis came while the first was half beaten (P639); the posts know a "Mini Mantis" in the remixed yards: 3,000 Raw Science, and it does not count for the REMIX.R (news, 2025-04-17).
 
 ## 4. Tools, weapons, armour
 
@@ -168,7 +168,8 @@ Insect Axe and Insect Hammer come from P55; that weed stems can also be won from
 | Crossbow | two; one from the black ox | slow, very strong (N684) |
 | Staff | mint, spicy, fire ant, Blaster of the Moldy Matriarch | below |
 | Shield | Weevil Shield (first), Fire Ant Shield (blocking eats the attacker's armour), others | can't be raised with glue (P340), no mutation for it (N592) |
-| Bare hands | mutation Lil Fist; a mechanical arm for him who has held all MIX.Rs (P560) | – |
+| Bone weapons | existed in January 2021 (news); names not given | – |
+| Bare hands | mutation Lil Fist; a mechanical arm for those who have held all MIX.Rs (P560) | – |
 | Thrown | pebbles, pollen, Bratburst and Splatburst bombs from fungus | open cracked walls |
 | Rotten things | lie in the yard for free, wear out twice as fast (P843); analysed, they give the real recipe (news, 2021-01-28) | – |
 
@@ -183,7 +184,7 @@ Candy and salt in the yard give the weapons a taste; that is the game's own form
 | Fresh | "Ice Cap" mints | cold | against hot places and beasts |
 | Spicy | red candy, coals | heat | edible animals drop roasted meat at once (P735) |
 | Salty | salt | – | morning star |
-| Sour | sour candy (guess) | – | battle axe; can no longer damage lab machines (news, 2023-05-03) |
+| Sour | sour candy (P611: all four tastes come from candies and salt crystals) | – | battle axe; can no longer damage lab machines (news, 2023-05-03) |
 
 Since 1.0 or before, a weapon is either made stronger without taste ("Mighty") or with one of the four (03).
 
@@ -199,22 +200,22 @@ Three pieces: head, body, legs. Each piece has an own effect; all three of a kin
 | Ladybug | blocking heals; good for the whole game (N728) | heavy (guess from N684) | P427, N728 |
 | Bee | better with bows | ? | P389 |
 | Spider | poison; its bonus raised in 1.2.2 | ? | P389; news 2023-05-03 |
-| Koi | longer moment for the perfect block; the target loses defence | tier 2 | P498; news 2024-10-28 |
+| Koi | longer moment for the perfect block; the target loses defence | tier 2, light (N684) | P498, N684; news 2024-10-28 |
 | Antlion | no heat; faster reloading of bow and crossbow in a fight | ? | news 2021-10-20 |
-| Crusty Roly Poly | every block fills the stun bar; chance to mend the shield | heavy (guess) | news 2021-10-20 |
+| Crusty Roly Poly | every block fills the stun bar; chance to mend the shield | tier 3; heavy (guess). For P492 it is all one needs up to the end | news 2021-10-20; P492 |
 | Black ant | all blows stun more; throws back a part of the damage | ? | news 2021-10-20 |
-| Fire ant | acid that eats armour | ? | news 2023-05-10 |
+| Fire ant | effect not named in our sources (the news speaks of the Fire Ant Shield) | ? | news 2023-05-10 |
 | Black widow | strong poison; one of four suits that still serve in New Game+ | heavy | N684 |
 | Broodmother ("Mother Demon") | poison on blows, bursts of poison | ? | news 2022-10-28, 2023-05-03 |
-| Infected Broodmother | endless bombs (P560) | ? | P560 |
+| Infected Broodmother | effect not named in our sources; the "endless bomb" of P560 is a thing made from her parts, not the suit | ? | P560 |
 | Red Strategist | thorns: 25 % chance per piece (before 1.4.2: 50 %) | ? | news 2024-05-09 |
-| Moth or feather suit for archers | light bow shots stun flying foes with 75 % chance, "useless" (N684, translated) | ? | N684 |
+| A suit for archers, no name given | light bow shots add to the stun bar with 75 % chance; made against flyers, but these are up again a second after they fall (N684) | ? | N684 |
 
 **Single pieces:** gas mask; Eyepatch (more damage, less since 0.2); Fin Flops (swim faster); bubble helmet and goggles for diving (picture 054, 055); Firefly Head Lamp; Aphid Slippers (speed outside fights); hats of crow, pupa and bard° (N684); Broodmother Helm (poison).
 
 ### Trinkets
 
-One slot, shared with the dandelion tuft since 1.0. They lie in chests, drop rarely, or are given by bosses.
+One slot, shared with the dandelion tuft since 1.0. They lie in chests, drop rarely, or are given by bosses. Others not in the table: some mend weapons (news, 2022-10-05), one saves the dandelion tuft, one of later loops takes away the damage by falling (P930).
 
 | Trinket | Effect | Source |
 |---|---|---|
@@ -278,7 +279,7 @@ All fresh food spoils, slower on Mild (news, 2020-09-30, 2021-11-08).
 | Group | Parts proven |
 |---|---|
 | Walls | grass, weed stem, clover, acorn, mushroom brick; half walls, curved walls, windows, crenels that form by themselves, palisade |
-| Floors, bases | grass, stem, burr (since 0.12), pebble foundation, scaffold, "cement" steps (P415) |
+| Floors, bases | grass, stem, burr (since 0.12), pebble foundation, scaffold, blocks of ash° (P611), "cement" steps (P415) |
 | Roofs | grass, pine cone, others; corners, chimneys |
 | Stairs | straight, spiral (can be mirrored), corner and half-corner stairs (since 1.2) in grass, acorn, mushroom |
 | Ladders | since 0.9; sprint upwards since 0.10 |
@@ -292,7 +293,7 @@ All fresh food spoils, slower on Mild (news, 2020-09-30, 2021-11-08).
 | Holidays | Holiday Tree with presents at night in December, wreath, Scarecrow (October), Jack-o'-Lantern on the porch |
 | For the new colonies | twelve ant queen pieces |
 
-**Turrets:** shoot pebbles and other ammunition. A pollen shot stuns nearly every raider and slows him by 70 % for 20 seconds; raiders take three times the damage from turrets (since 0.13.1). **Burr trap:** twice the range since then, also on walls and ceilings.
+**Turrets** (Pebblet and Pollen Turret) do not work by themselves: a player gets in, aims and shoots (news, 2022-10-28, 2025-04-09; "no automated defenses", N541); one also has to load them by hand, with acorns (N297). A pollen shot stuns nearly every raider and slows him by 70 % for 20 seconds; raiders take three times the damage from turrets and are stunned more easily and for longer (since 0.13.1). **Burr trap:** twice the range since then, also on walls and ceilings. **Lure trap:** since 1.4.7 it draws all land creatures except stinkbugs and green shield bugs.
 
 **Strength of walls:** grass is the weakest, mushroom brick the best. In 0.10 the studio called the brick "the current sturdiest defense" (news, 2021-06-30).
 
@@ -305,7 +306,7 @@ All fresh food spoils, slower on Mild (news, 2020-09-30, 2021-11-08).
 | Aphid (0.10) | food from the grinder | sprinting costs 30 % less stamina, 15 % faster (since 1.4.7) | 10 places |
 | Weevil (0.10) | food from the grinder | half hunger, half thirst (since 1.4.7) | 10 |
 | Gnat (0.14) | "Rotten Meat Slurry" | tuft wears half as fast (P971) | 10 |
-| Baby red ant (1.4) | befriend the queen | carry 15 more (since 1.4.6; P971 writes 15 %) | 20 |
+| Baby red ant (1.4) | befriend the queen; since 1.4.2 she gives a new one when the old is dead or lost | carry 15 more (since 1.4.6; P971 writes 15 %) | 20 |
 | Baby black ant (1.4) | same | takes half of the damage away | 20 |
 | Baby fire ant (1.4) | same | 25 % more damage | 20 |
 
@@ -341,7 +342,7 @@ Resources come back after days; some players sleep only for that (P442). A few n
 | Golden ("mega") molars | 45 (P490) | bigger stacks |
 | SCA.Bs | 52 (P490) | colour schemes for screen and wrist device; no list in the game (N750) |
 | Notes, tapes, pictures | over 100 (P490) | story, recipes, boss lures |
-| BURG.L chips | number not found | shop goods |
+| BURG.L chips | number not found; one lies in the red anthill, one hangs on a riddle task "Grave Robbery" (title only) | shop goods; what each opens: 03, section 3 |
 | Duper Discs | not found | Super Duper |
 | Whetstones, style and tough nuggets | don't come back | upgrades |
 | Keys and chests | several; e.g. "Mossy Key" (P51), a key in gum on a wall° (P777) | trinkets, gear |
@@ -383,4 +384,4 @@ Resources come back after days; some players sleep only for that (P442). A few n
 | Royal Arrangements | all ant queens | 4.9 % |
 | Mini Mix-a-lot | all MIX.Rs and Super MIX.Rs | 4.2 % |
 
-Known from elsewhere: "Did I Do That?" (New Game+; news, 2024-06-18), one for the Infected Broodmother (news, 2023-05-03), four new ones with 1.4. The number on other systems differs a little: 46 trophies and 37 on Xbox stand in two headlines (title only). They are lost in a custom game. Some reported that they did not fire on Steam (N684, P973).
+Known from elsewhere: "Did I Do That?" (New Game+; news, 2024-06-18), one for the Infected Broodmother (news, 2023-05-03), four new ones with 1.4. The number on other systems differs a little: 46 trophies and 37 on Xbox stand in two headlines (title only). Since 1.4 one needs at least one round of New Game+ for all of them (P710, P762, P930); the full mark on the report card should be earned before one starts it (P706). They are lost in a custom game. Some reported that they did not fire on Steam (N684, P973).

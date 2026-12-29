@@ -124,7 +124,7 @@ No article could be opened. The headline of GameSpot's final test, "Mountains ou
 
 **How often:** about 56; about 28 good reviews name guides or the word "wiki".
 
-**What they say:** "Want all the Milk Molars? Google." (N630). Which animal gives which part, which wall needs which axe, how to climb the picnic table, how to wake the Wasp Queen, that there is a good ending at all: nothing in the game says it (N750, P944). A switch in one lab opens a door in another without a word (N750). No compass (N137, N745).
+**What they say:** "Want all the Milk Molars? Google." (N630). Which gear a place asks for (P625), which animal gives which part, which wall needs which axe, how to climb the picnic table, how to wake the Wasp Queen, that there is a good ending at all: nothing in the game says it (N750, P944). A switch in one lab opens a door in another without a word (N750). No compass (N137, N745).
 
 **Why:** the makers trust in curiosity, but the hints are one-time notes that a group overhears. A key thing for the main road lies in a black chest under water that one sees only with a lamp (N941).
 
@@ -247,8 +247,9 @@ No article could be opened. The headline of GameSpot's final test, "Mountains ou
 | Foe | Why | Players |
 |---|---|---|
 | Infected Broodmother | three lives; each hit lowers healing and armour for the rest of the fight; fog hides her; heals herself; the hiding places were closed by updates | N557, N856, N880, N904, N934, P579 |
-| Wasps and drones | nearly always in the air, heal each other, poison | N557, N776, N831 |
-| Mosquitoes | fast, drink health, follow for ever | P270, P762, P782, P858 |
+| Wasps and drones | nearly always in the air, heal each other, poison | N557, N776, N831, P762, P782 |
+| Black Widow | throws out spiderlings without end and eats them, which heals her and makes her faster; web; blows in quick chains (some of which can't be blocked, writes N622). P427 finds her easy to read | N557, N622, N814, N828, N897 |
+| Mosquitoes | fast, drink health, follow for ever | P95, P270, P306, P858, N541, N642 |
 | Ambush in the Haze Lab | twelve mites, two larvae, one exploding ladybug in a small room | N895, N958 |
 
 **Why:** each breaks the rule that the game has taught: wait, block, hit. Flyers don't come near, stacks of weakness punish learning.

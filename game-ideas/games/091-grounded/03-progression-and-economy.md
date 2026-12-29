@@ -14,7 +14,7 @@ How the player grows, what is paid with what, and how the game itself grew from 
 | Mutations | doing one thing often | free passive help | no |
 | Base | planks | safety, comfort, speed | can be torn down |
 
-No experience level, no skill tree: what one does is what one becomes. Several players name that as the best part of the growth (P654, P433).
+No experience level, no skill tree: what one does is what one becomes. Two players like that part of the growth (P654, P703), though P703 finds the balance of the mutations not ideal.
 
 ## 2. Raw Science: the money
 
@@ -60,6 +60,7 @@ No experience level, no skill tree: what one does is what one becomes. Several p
 | Zip line | shop, 7,500 Raw Science in 2021 | N190 |
 | Super Duper | the first Duper Disc switches it on, further discs open the higher tiers | news, 2023-04-25 |
 | ZIP.R | keycard of the Assistant Manager opens its room in the Oak Lab | news, 2022-12-08 |
+| Door of the stump lab | a switch in the Pond Lab, behind a door for the manager's keycard; nothing says which door it has opened | N750 |
 | Up to five mutations at once | milk molars, spent at the shop terminal | news, 2023-04-05 |
 | Mutation Daredevil | bought | news, 2020-10-09 |
 | Decorations, emotes, mutation Hauling Hero | the five levels of coziness | news, 2023-04-25, 2023-05-10 |
@@ -67,6 +68,7 @@ No experience level, no skill tree: what one does is what one becomes. Several p
 | Yoking Station, teleporter, last weapons | shop in New Game+ (section 9) | news, 2024-04-05; P735, P706 |
 
 - One player brought home the chip of the wood pile and got no recipe for it: a fault or a gap that nothing on the screen explains (N852, January 2026).
+- The game does not say beforehand what bars a way (P625). What players name: diving gear for the Pond Lab and a gas mask for the haze (P625 finds these two easy to guess), a bomb for the stone before the Black Ant Lab, clothes against heat for the upper yard, an axe of tier 3 for the chip of the termites (all P625), the manager's keycard for the switch of the stump lab (N750), a tier 2 hammer for many molars (N554), a lure for three of the seven bosses (02, section 3). Other side: P498 finds such bars very few; who has enough material builds stairs to nearly every place.
 - The game does not say where the missing part grows. The recipe shows names of parts, but an unknown animal is only a name. So people look into guides (09).
 
 ## 4. Milk molars
@@ -117,7 +119,7 @@ Passive helps, switched on and off at will; two at the start, five at most; thre
 | Apex Predator | strengthens boss weapons (Bard's Bow calls wasps) | news 2023-05-03, 2025-04-17 |
 | Hauling Hero | useful for building; carrying (guess from the name) | news 2023-04-25, 2023-05-10 |
 | Shocking Dismissal | not said; P427 used it with poison resistance against the Black Widow | news 2025-05-12; P427 |
-| Antbassador | ants stay calm | news 2024-06-18 |
+| Antbassador | ants leave one alone (guess: the post only mends that water fleas and diving bell spiders did so too) | news 2024-06-18 |
 
 13 "perks" came with 0.2 (August 2020); the final number was not found. One review says no mutation is for shields (N592).
 
@@ -146,6 +148,7 @@ The smithy comes only after several labs, one complains, though the animals have
 | Repair in a normal evening | a third of the time | N230 |
 | Grinding for repairs and upgrades | "95% of my time" | N98 |
 | Stinger from a bee | about one in five | N541 |
+| A plant for healing drinks in the garden | an hour; N880 calls it cabbage, probably Muscle Sprouts | N880 |
 | One stronger animal | 3 to 4 full chains, 20 to 30 seconds; three or four come at once | N541 |
 | Boss with a bow | 80 arrows, each picked up again | N684 |
 | All weapon mutations | 1,600 kills | N725 |
@@ -160,11 +163,11 @@ Whether that is too much divides people more than anything else inside the game:
 | First 5 hours | helpless; ants, mites, one wolf spider mean death (P390, P560: "three days of starving", translated) |
 | 5 to 20 hours | tier 2 tools, first suit, parry learnt; fear turns into hunting |
 | 20 to 40 hours | tasted weapons, labs, zip lines; strong in the lower yard (P390: "slightly overpowered") |
-| Upper yard | jump up again: groups of large animals (N858, N629) |
+| Upper yard | P625 could get in only with clothes against heat (section 3); then a jump up again: groups of large animals (N858, N629) |
 | Last defence | a wall for one person alone (09) |
 | Bosses of choice | hard, fair, need study |
 | New Game+ 1 | fresh and liked (P735, P811) |
-| New Game+ 2 and more | numbers grow faster than the player; few armours still counted before 1.4.7 (N684). After it, in June 2025, three or four blows still kill in heavy armour (P762) |
+| New Game+ 2 and more | numbers grow faster than the player; only four suits and a few single pieces still counted before 1.4.7 (N684, December 2024; list in 02, section 4). After it, in June 2025, three or four blows still kill in heavy armour (P762) |
 
 ## 9. New Game+ economy
 
@@ -173,7 +176,7 @@ Whether that is too much divides people more than anything else inside the game:
 | Random traits | trinkets and boss weapons draw one to three from a pool: creature damage +30 %, damage resist +50 %, block strength +100, health +100, stamina +100, bow attack 10, 25 or 50 % (names minor, major, best), healing 2 points in ten seconds and others (news, 2024-05-09) |
 | Chance | a player's sum: 115 traits, some 15 useful; three wished ones on one trinket about 1 in 1.47 million; two about 2 % or, by another, under 1 in 10,000 (N684, N752) |
 | Unneeded trinkets | melted to jelly, jelly to crystals for the Yoking Station (P781) |
-| Infused weapons | from loop 4, that is the fifth playthrough (P600, P735, P781, N684; the "4" of N628 can mean either count) |
+| Infused weapons | from loop 4, that is the fifth playthrough (P600, P735, P781, N684; the "4" of N628 can mean either count). N629 names armour of tier 4 too, after the second run of New Game+, alone with that |
 | Teleporters | from loop 2, that is the third playthrough (P735, P844) |
 | Shop | the last goods only in the fourth playthrough, that is loop 3 (P706); N831 complains of the same |
 
@@ -219,5 +222,5 @@ About once a year came a free weekend (00); May has allergy signs, October a sca
 
 1. Doing gives strength, not points: remember for our own design (08-7).
 2. The best comforts (building from chests, uphill zip lines, more bag) came after version 1.0. They could have been there on the first day (guess).
-3. The best months on Steam: November 2020 (96 %, Koi Pond), November 2022 (94 %, the month after 1.0), November 2023 (93 %, Playgrounds), and with 93 % also November 2024, June and July 2025, which had no large addition. So additions help, but they don't explain all; four times it is November, the month of the autumn sale (link is a guess; for 2022 the sale is proven: news, 2022-11-22). The weak ones: July 2020 (82 %, first days), August and September 2021 and April 2022 (83 %, long waits between updates), October 2022 (84 %, release, when many new players met the login fault: guess) and December 2026 (84 %). (Steam history, our rounding.)
+3. The best months on Steam: November 2020 (96 %, Koi Pond), November 2022 (94 %, the month after 1.0), November 2023 (93 %, Playgrounds), and with 93 % also November 2024, June and July 2025, which had no large addition. So additions help, but they don't explain all; four times it is November, the month of the autumn sale (link is a guess; for 2022 the sale is proven: news, 2022-11-22). The weak ones: July 2020 (82 %, first days), August and September 2021 and April 2022 (83 %, long waits between updates), May 2022 (84 %, the month of the raids and of weaker weapons: 09), October 2022 (84 %, release, when many new players met the login fault: guess) and December 2026 (84 %). (Steam history, our rounding.)
 4. After the last loop with new things, growth is only multiplication. Four loops had content; the numbers go on past ten.

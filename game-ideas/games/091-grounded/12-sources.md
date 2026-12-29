@@ -98,10 +98,14 @@
 | Material back after tearing down | a part is lost: P102 (March 2021); great loss: N115 (first written in 2021, changed after 1.0) | all: P418, P419 (2023) | change by version, 01 |
 | Highest gear level before New Game+ | 8: P347 | 9: N104, N432, N634 | 9, note in 03 |
 | Teleporter | from loop 2, the third playthrough: P735; "after the third playthrough" (translated): P844 | from the second playthrough: N745, who had only read it on the web | loop 2, 01 and 03 |
-| "4" for the infused weapons | loop 4, the fifth playthrough: P600, P735, P781, N684 | "4", either count: N628 | loop 4, 01 and 03 |
+| "4" for the infused weapons | loop 4, the fifth playthrough: P600, P735, P781, N684 | "4", either count: N628; weapons and armour of tier 4 after the second run of New Game+: N629 | loop 4, 01 and 03 |
 | Last loop that grows | the ninth playthrough: P680 | loop 20 seen: P677; levels past 10 shown: news, 2025-04-17 | open, 01 |
 | Does the game show what bears a house? | yes: P170, news 2023-12-14, 2024-04-29 | too late or on an odd part: N939, N883 | both, 01 and 09 |
 | Baby red ant | 15 more pieces: news, 2024-10-28 | 15 %: P971 | both, 02 |
 | Wasp or infected mother harder? | infected: P390, P498, N557, P940 | – | infected |
+| Black Widow | easy to read: P427 | among the worst: N557, N622, N814, N828, N897 | both, 02 and 09 |
+| Robots as bosses | easy: P498, P940 | hard: P938, N836 (which robot is our guess) | both, 02 |
+| Do spiders drown? | yes: P302 (July 2022), a ladybug too: P306 | they dive after the swimmer: P95 (February 2021) | both, 01 |
+| Is one barred without the right gear? | yes, and the game doesn't say so: P625, N750, N554 | seldom, stairs lead nearly everywhere: P498 | both, 03 |
 | Repainted foes | dull: N941, P415 | felt different: N592, N931 | both, 09 |
 | Can the heroes' voices be switched off? | yes: N10 | no: N881 | both, 06 |

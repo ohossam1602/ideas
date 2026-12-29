@@ -3,8 +3,8 @@
 ## How this was read
 
 - **Steam's own data** (store page, 87 news posts, achievements, review history, reviews) were collected on 25 December 2026 and lie in `_work/steam/` and `_work/reviews/`. All 87 posts were read twice, on 28 and 29 December 2026. The copy cuts each post after about 4,000 characters, so the long patch lists (0.10 to 0.14, 1.0 to 1.4) are only known as far as their first pages. For 0.7 and 0.8 the full list stood only on the studio's website.
-- **Players:** 1,993 Steam reviews with text (997 bad, 996 good), all read whole between 28 and 29 December 2026, long ones from the raw file. Numbers: N1 to N997, P1 to P996. Languages: about 713 in English, 664 in simplified Chinese, 150 in Russian, the rest in some twenty others; translations are ours.
-- **Web pages:** none could be opened; the network of this computer refuses all of them. Twelve web searches were made; they show only titles and addresses. What comes from a title is marked "(title only)" in the text and listed below. Nothing beyond such a title is taken from these pages.
+- **Players:** 1,993 Steam reviews with text (997 bad, 996 good), all read whole between 28 and 29 December 2026, long ones from the raw file. Numbers: N1 to N997, P1 to P996. Languages: about 713 in English, 664 in simplified Chinese, 150 in Russian, the rest in some twenty others; translations are ours. **Dates:** Steam keeps the day of the first writing when somebody changes a review later, and the copy has no date of change. So a date beside a review tells only when it was begun. Proven to be later in text: N1 (names Grounded 2), N10 and N115 (after 1.0), N98 (2022, not March 2021), N297 (after Playgrounds, November 2023), P34, P45, P51, P288 (parts of 2023).
+- **Web pages:** none could be opened; the network of this computer refuses all of them. Fifteen web searches were made; they show only titles and addresses. What comes from a title is marked "(title only)" in the text and listed below. Nothing beyond such a title is taken from these pages.
 - **Pictures:** 72 of 78 collected ones: shop pictures of the studio and players' public screenshots; the address of each stands in `images/index.md`. Seen first on 13 overview sheets, about 27 of them opened singly to read text on the screen.
 - **What memory says** was left out or stands as "(guess)".
 
@@ -70,6 +70,8 @@
 | gamerguides.com; vgtimes.com; psnprofiles.com guide 20427 | "46 trophies"; "37 achievements (Xbox)"; trophy guide | 02 |
 | https://grounded.fandom.com/wiki/Sites_%26_Wonders, itemlevel.net, gamesradar.com on the order of the labs, thenerdstash.com on bosses, digitaltrends.com on armour | guides | – |
 | https://en.wikipedia.org/wiki/Grounded_(video_game) | article | – |
+| https://www.shacknews.com/article/119581, https://www.shacknews.com/article/120204 | "All BURG.L chip locations", "All mutations and perks" | – (no number in the title) |
+| guided.news; gamerguides.com | a BURG.L chip in the red anthill (German title); riddle task "Grave Robbery" | 02 |
 
 ## What is missing, and where it could be found
 
@@ -93,9 +95,12 @@
 | Does the difficulty grow with the number of players? | no: N393, N518, P340, N858 | yes: P827, P905; the studio says so for base raids only (news, 2022-05-18) | both, 01 |
 | Moulds in the case | five: P124, P13 | four: P337 | both, 05 |
 | Dedicated servers | once there, then removed: N884 | never: N10, N243 | both, 01 |
-| Material back after tearing down | great loss: N115 (2021) | all: P418, P419 (2023) | change by version, 01 |
+| Material back after tearing down | a part is lost: P102 (March 2021); great loss: N115 (first written in 2021, changed after 1.0) | all: P418, P419 (2023) | change by version, 01 |
 | Highest gear level before New Game+ | 8: P347 | 9: N104, N432, N634 | 9, note in 03 |
-| Teleporter | from loop 2: P735 | after loop 3: P844 | both, 03 |
+| Teleporter | from loop 2, the third playthrough: P735; "after the third playthrough" (translated): P844 | from the second playthrough: N745, who had only read it on the web | loop 2, 01 and 03 |
+| "4" for the infused weapons | loop 4, the fifth playthrough: P600, P735, P781, N684 | "4", either count: N628 | loop 4, 01 and 03 |
+| Last loop that grows | the ninth playthrough: P680 | loop 20 seen: P677; levels past 10 shown: news, 2025-04-17 | open, 01 |
+| Does the game show what bears a house? | yes: P170, news 2023-12-14, 2024-04-29 | too late or on an odd part: N939, N883 | both, 01 and 09 |
 | Baby red ant | 15 more pieces: news, 2024-10-28 | 15 %: P971 | both, 02 |
 | Wasp or infected mother harder? | infected: P390, P498, N557, P940 | – | infected |
 | Repainted foes | dull: N941, P415 | felt different: N592, N931 | both, 09 |

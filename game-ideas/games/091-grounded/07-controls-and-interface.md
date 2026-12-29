@@ -53,6 +53,7 @@ The numbers are centimetres: 500 cm feel like a long walk (P4). A small thing, a
 | No sign that an attack is coming; sounds and movements are alike | N225 |
 | Effects without numbers ("more damage", not how much) | P316, P498, P930 |
 | One hand or two hands: not said in the list of weapons | P944 |
+| Second hand: taking another weapon keeps throwing shield or torch out of it (rule in 01, section 8) | N864 |
 | Set bonus of a suit not said | P498 |
 
 ## Menus
@@ -75,7 +76,7 @@ The numbers are centimetres: 500 cm feel like a long walk (P4). A small thing, a
 ## Teaching
 
 - First tasks one after the other explain drink, hut, analyser, bed (N221, N895: "very fine", own words). After about one evening the game goes silent.
-- What is not explained: anger of insects and raids (P288), how to stun, weak points, what mutations ask for, set bonus, where the good axe comes from, that ant clothes calm ants (N554), how to lure bosses, that Schmector exists.
+- What is not explained: anger of insects and raids (P288), what gear a place asks for (P625), how to stun, weak points, what mutations ask for, set bonus, where the good axe comes from, that ant clothes calm ants (N554), how to lure bosses, that Schmector exists.
 - About 56 bad reviews name missing guidance; "Google" is their word for it (N630).
 - The list of recipes behind each material and the creature cards are the good half of the answer.
 

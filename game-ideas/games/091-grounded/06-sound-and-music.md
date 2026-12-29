@@ -4,18 +4,18 @@ We could not hear anything ourselves (no video, no page could be opened). What s
 
 ## In short
 
-Sound is a tool in this game, not only mood: the player hears danger before the grass lets him see it. The music is a synthesizer score in the manner of the 1980s, soft and dreamy by day, uneasy in caves, hard in fights. Players praise both; 45 of our 1,993 reviews mention the music, about a hundred contain a word for sound (word search in several languages, not all of them praise).
+Sound is a tool in this game, not only mood: the player hears danger before the grass lets him see it. The music is a synthesizer score in the manner of the 1980s, soft and nostalgic (P951), calm at the base, tense in the fight with a spider (P703). Players praise both; 45 of our 1,993 reviews mention the music, about a hundred contain a word for sound (word search in several languages, not all of them praise).
 
 ## Music
 
 | When | How it is described | Source |
 |---|---|---|
-| By day in the yard | gentle, nostalgic, thoughtful, "as if one had again the amazed eyes of the child in the garden" (translated, P951) | P951, P830 |
+| In the yard as a whole | gentle, nostalgic, thoughtful, "as if one had again the amazed eyes of the child in the garden" (translated, P951) | P951 |
 | First version | relaxing piano, which one remembers fondly | P48 |
 | General manner | a mix of horror, retro and science fiction, synthwave of the 1980s (P142, own words) | P142 |
-| At the base by night | an own calm "night base music", plays from a certain size of base on | news 2022-10-17 |
+| At the base | calm and relaxing (P703); by night an own calm "night base music", plays from a certain size of base on | P703; news 2022-10-17 |
 | Weak foes (mites, spiderlings, water fleas) | own light fight music since 0.9 | news 2021-04-27 |
-| Strong foes | the music changes as soon as a fight starts; the ear knows before the eye | P260, P611 |
+| Strong foes | the music changes as soon as a fight starts; the ear knows before the eye | P260, P611, P703 |
 | Bosses | "an amazing boss soundtrack" (P707); each has an own piece, that of the Wasp Queen runs in a loop since a repair | P707, N629; news 2023-05-03 |
 | Berry lab in the hedge | bows to an old game with fighting toads | P938 |
 | The end | song of Marc Rebillet in the credits, "a completely unexpected cherry on top" | P705 |
@@ -32,8 +32,8 @@ Sound is a tool in this game, not only mood: the player hears danger before the 
 | Web spider coming near | a sting of sound that made one think of a horror game° | P270 |
 | Rustling of grass | something large is on the way at night | P41 |
 | Buzz | mosquito: which side it comes from (guess); hated and feared | P95, P270 |
-| Beep of the wrist device | Raw Science or a molar is near | P87, P95 |
-| Fungus in the haze | hisses before it bursts (since 1.0.1) | news 2022-10-05 |
+| Beep of the wrist device | Raw Science (P87) or a molar (N572) is near; in early access also that a danger was found (P95) | P87, N572, P95 |
+| Fungus in the haze | gives a warning sound before it bursts (since 1.0.1) | news 2022-10-05 |
 | Chirp of an aphid in fear | something hunts near; gets on the nerves when one is stuck beside the base | N525 |
 | Deposit | own little sound when all goes into the chests (since 1.0.1) | news 2022-10-05 |
 | Egg hatching | crack and sight (since 0.9) | news 2021-04-27 |

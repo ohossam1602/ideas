@@ -15,7 +15,7 @@ Sound is a tool in this game, not only mood: the player hears danger before the 
 | General manner | a mix of horror, retro and science fiction, synthwave of the 1980s (P142, own words) | P142 |
 | At the base by night | an own calm "night base music", plays from a certain size of base on | news 2022-10-17 |
 | Weak foes (mites, spiderlings, water fleas) | own light fight music since 0.9 | news 2021-04-27 |
-| Strong foes | the music changes as soon as a fight starts; the ear knows before the eye | P260 |
+| Strong foes | the music changes as soon as a fight starts; the ear knows before the eye | P260, P611 |
 | Bosses | "an amazing boss soundtrack" (P707); each has an own piece, that of the Wasp Queen runs in a loop since a repair | P707, N629; news 2023-05-03 |
 | Berry lab in the hedge | bows to an old game with fighting toads | P938 |
 | The end | song of Marc Rebillet in the credits, "a completely unexpected cherry on top" | P705 |
@@ -29,7 +29,7 @@ Sound is a tool in this game, not only mood: the player hears danger before the 
 | Sound | What it tells | Source |
 |---|---|---|
 | Steps and snoring of spiders | one lies near; asleep or awake (snoring means one can creep past) | P170, P41 |
-| Web spider coming near | a sting of sound that made one believe he was in a horror game° | P270 |
+| Web spider coming near | a sting of sound that made one think of a horror game° | P270 |
 | Rustling of grass | something large is on the way at night | P41 |
 | Buzz | mosquito: which side it comes from (guess); hated and feared | P95, P270 |
 | Beep of the wrist device | Raw Science or a molar is near | P87, P95 |

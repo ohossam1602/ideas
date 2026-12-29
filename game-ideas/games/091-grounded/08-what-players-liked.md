@@ -119,7 +119,7 @@ Pages could not be opened; only headlines are proven, no arguments and marks.
 
 **How often:** counted within the 70 above; about 25 name one of these by name.
 
-**What they say:** making and building straight from the chests, one key that sorts all booty into the right chests, moving a full chest or a station without tearing down (P433, P474, P478, P579, P636, P742: the last one is a bad review that says others should steal it). "Grounded's biggest achievement is managing to streamline the actual crafting to the point where its never tedious" (P433).
+**What they say:** making and building straight from the chests, one key that sorts all booty into the right chests, moving a full chest or a station without tearing down (P433, P474, P478, P579, P636, N742: the last one is a bad review that says every game of the kind should learn from it). "Grounded's biggest achievement is managing to streamline the actual crafting to the point where its never tedious" (P433).
 
 **Why:** the dull middle part between two good parts is gone.
 
