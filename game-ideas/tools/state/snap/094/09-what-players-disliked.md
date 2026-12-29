@@ -37,10 +37,10 @@ Same way as in 08: 1,997 reviews read whole, marks set by hand by one reader, ea
 - **For a new game:** let new kinds of trouble arrive in the second half, not only more of the first; change rooms and rules between runs; end a run while it is still tense.
 
 ### 2. Bugs, crashes, black screen
-- **What exactly:** crash while scavenging, black screen at start, freeze on Alt+Tab, people stuck at ladders or in talk, goods gone, good deeds counted as theft, neighbours hostile without reason on a second visit (N512, P423), missions that cannot be finished (N139, N343).
+- **What exactly:** crash while scavenging, black screen at start, freeze on Alt+Tab, people stuck at ladders or in talk, goods gone, good deeds counted as theft, neighbours hostile without reason on a second visit (N512, P423), missions that cannot be finished (N139, N343). Worst at the end: people freeze in a warm house just before the war stops (N55, N68; also N935, P423), and a person lent out on the last day is missing from the final list (P399); see 01, "The last days".
 - **How often:** 291 of 998 negative, 29 of 999 positive.
 - **Why:** many set-ups, an engine of their own, years of additions. Reports rise after the Final Cut of November 2019 (39 marks in 2019, 26 the year before).
-- **Not mended:** the makers patched often, but reports of crashes go on through all of 2026 (N926 January, N936 March, N958 June, N981 October, N992 November). One player says that it runs smoothly again since the update of February 2026 (P932).
+- **Not mended:** the makers patched often, but reports of crashes go on through all of 2026 (N926 January, N936 March, N958 June, N981 October, N992 November). The freezing was reported in 2015 and 2016 (N55, N68, N156) and again in March 2026 (N935, over 15 degrees), although the makers named mended temperature bugs in December 2018 and December 2019. One player says that it runs smoothly again since the update of February 2026 (P932).
 - **Quotes:** "Always crash after 10 hours playtime. Great concept but whats the point if the game keeps crashing" (N992)
 - **For a new game:** a crash with one save a day costs the whole day. Save more often than you think.
 
@@ -108,9 +108,9 @@ Same way as in 08: 1,997 reviews read whole, marks set by hand by one reader, ea
 - **For a new game:** large targets, a question before you destroy something, keys for people.
 
 ### 12. Unfair raids that you never see
-- **What exactly:** in the morning a text says that goods are gone and people hurt, in spite of guards, boards and guns.
+- **What exactly:** in the morning a text says that goods are gone and people hurt, in spite of guards, boards and guns (N48, N559, N580). Others say that a closed house with one tool in hand cannot be robbed (P696, N294), so the rule is a riddle.
 - **How often:** 71 of 998 negative, 2 of 999 positive.
-- **Why:** you cannot act, watch or learn from it; the roll is hidden.
+- **Why:** you cannot act, watch or learn from it; the roll is hidden, and the same night played again ends differently (N311).
 - **Quotes:** "Others raiding your camp should be a major event of a game and a situation of life or death for all your companions." (N14) "Every night you get robbed, even if all windows are boarded up, often they take all food or high value items, no way to hide anything." (N580)
 - **For a new game:** let the player prepare, choose and see the result, or say clearly why it went wrong.
 
@@ -155,7 +155,7 @@ Same way as in 08: 1,997 reviews read whole, marks set by hand by one reader, ea
   - **Price** (16 and 0): "the $20 is too high for the limited amount of content provided" (N56); hardly named after 2017.
   - **Interface and text size** (13 and 10), see 07.
   - **Dull enemies** (16 and 3): "limited AI in the game made many of the NPCs less believable" (N54).
-  - **Sudden end** (5 and 2): the war ends while you still have plans (P513).
+  - **Sudden end** (5 and 2): the war ends while you still have plans (P513). Players also lost all or one of their people in the last days, by raid, grief, cold or a needless trip (P143, P249, P432, P457, P877), and P286's run counted as lost because only a child was left on the last day.
 - **Why:** old texts and menus were made for few languages and big screens, and the war's end comes without a last task (guess from these reviews).
 - **For a new game:** test type size, translations and the last day with players before the start.
 

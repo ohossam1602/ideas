@@ -1,6 +1,6 @@
 # This War of Mine: Content
 
-Everything that the saved reviews, Steam texts and pictures name. Players count "around 20" places in the first years (P167), 23 in 2016 (N95) and 24 today (P659, P93). The official full lists of places, items and achievements could not be opened, so single entries may be missing.
+Everything that the saved reviews, Steam texts and pictures name. Players count "around 20" places in the first years (P167), 24 in 2015, 2017 and 2018 (P93, N223, P293), 23 in 2016 (N95) and 24 in the base game (P659). After the Final Cut one player had 32 in a story of the player's own (P426). The official full lists of places, items and achievements could not be opened, so single entries may be missing.
 
 ## Modes and packs
 
@@ -43,11 +43,11 @@ You cannot choose the house in your own scenario, say P283 and N748. Built thing
 | Supermarket | much food | A: a drunk soldier threatens a girl; you may shoot, stab from behind, distract him or look away; next day a neighbour woman thanks you. B: three scavengers, friendly if you do not show arms | P91, P174, P296, N18, P349 |
 | St. Mary's Church | cellar, much wood | A: the priest and his people trade; stores behind are private. In A a woman from the cellar who sees you digging or in the wrong place turns everybody hostile (N181, N204, N225). B: armed men have killed the priest; if you must enter by a ladder it is this one | N117, P133, P167, P349 |
 | Garage | son (guarding his ill father) trades, pays well for medicine; private cellar | go into the private part and he shoots; helping cheers everybody up | P107, P238, P840, N601 |
-| City Hospital | doctors treat wounds and illness free; wood and parts; medicine is stored | giving food or medicine cheers up; robbing it shocks; the free treatment ends if you kill there | P57, P840, N117, P349 |
+| City Hospital | doctors treat wounds and illness free; wood and parts; medicine is stored | giving food or medicine cheers up; robbing it shocks; the free treatment is lost if you kill people, wherever it is (P349) | P57, P840, N117, P349 |
 | Shelled School | homeless people in the ruin; toys and ammunition in lockers | A: homeless without weapons; B: rebels hold it | P86, N54, P662, N912 |
 | Decrepit Squat | a starving man | give him food: he shows a hidden diamond | N311, P238 |
 | Semi-detached House, Villa | rich house with armed residents or deserters | a woman shoots, a friend mourns her; good loot in the villa | N54, P140, P455, N600 |
-| Apartment block | armed young man, parents who mourn | many players' first murder | P57, P840 |
+| Apartment block | armed young man, parents who mourn | for P57 the first murder; P877 and P993 killed him too | P57, P877, P993 |
 | Hotel | armed men with a hostage | kill the leader, free the hostage: the mood rises | P238, P514, N65, P349 |
 | Brothel ("not for ours") | armed men who hold women captive; one of them trades | open the locked door and free the women, trade, or fight | P167, P520, P477, N5 |
 | Warehouse | three bandits who robbed an aid convoy; much medicine | they shoot on sight; stealth in the dark parts | N18, P349, P304 |
@@ -56,7 +56,7 @@ You cannot choose the house in your own scenario, say P283 and N748. Built thing
 | Military Outpost | eight soldiers, weapons, ammunition | trade alcohol and cigarettes, steal while the trader walks off, or fight from the tower; two letters of a soldier to his brother lie beside him (P506) | P337, P349, N270, P238 |
 | Airport | soldier on the right, food and medicine on the left; a man cheated by smugglers | the left two thirds are nearly safe | P349, N494, N677 |
 | Port | wreck and ship; the smuggler | leave the city for 8 diamonds | P349, P993, N494; `015-port-at-night.jpg` |
-| Central Square | market: trade | medicine is worth several times its food price | P106, news 2014-11-26 |
+| Central Square | market: trade | bring medicine and buy food with it, as with every trader | P349, news 2014-11-26 |
 | Old Town | ruined houses, signs to an infirmary, chalk warnings of a sniper | added April 2015 | P244, news |
 | Looted Gas Station | small, near, quiet; a woman's last note and five diamonds | added April 2015 | P29, P327, news |
 | Bakery | a family or brother and sister; thugs come | warn the family first; kill the thugs without warning and they take you for an enemy | N512, P696, P993 |
@@ -85,7 +85,7 @@ Twelve in the base set (N12, P137), six more with The Little Ones (P375), one wi
 | Anton | mathematician, about 70 | traps and medicine work better | small | no vice (P375, P18) |
 | Cveta | teacher or carer | good with children | 8 | weak in all else (P375, P875) |
 | Zlata | musician | lifts spirits, guitar | 10 to 12 | no vice (P375, P382) |
-| Emilia | lawyer | talks people out of sadness, says one; another sees no use | small | smokes; cool (P375, P119) |
+| Emilia | lawyer | talks people out of sadness (P375, P393), another sees no use (P119); unusually good with rat traps, which the game does not tell (P382, N389) | small | smokes; cool (P375, P119) |
 | Livia | cook, pregnant, father of the child gone | needs a bed and food; drinks no alcohol ("Abstinent") | not found | guess: the new person of the Final Cut, since no review before November 2019 names a pregnant housemate and several after it do (N417, N946) (`007-shelter-day-2-pregnant-livia.jpg`, `012-livia-bio-card.jpg`) |
 | Christo and Iskra | father and little daughter | he does not break while she lives | | The Little Ones (P295, N783) |
 | Misha, Kalina and other children | | play, cry, learn | none | The Little Ones (P192, P662, P286) |
@@ -103,14 +103,14 @@ Where a cell says "10 to 12", players give no single figure. In the character ed
 | Group | Items | Notes |
 |---|---|---|
 | Building | wood, components, mechanical parts, electrical parts, weapon parts | wood 2 per slot, components 4 (P875); electrical parts are scarce late (P993) |
-| Fuel | fuel, broken furniture, books | 15 to 20 fuel from the furniture of the house with a hatchet (P230) |
+| Fuel | fuel, broken furniture, books | 15 to 20 fuel from the furniture of the house with a hatchet (P230); one cupboard gives 7 to 8 wood (P426) |
 | Food | raw meat, vegetables, canned food, cooked meal, water, sugar | raw food with vegetables equals a meal since update 1.2.0 |
 | Health | herbs, herbal medicine, medicine, bandages | medicine is the dearest good (P238) |
 | Vices ("not for ours" as reward) | tobacco, rolled and good cigarettes, moonshine, pure alcohol, coffee | all kinds of cigarettes calm alike (P238); strong trade goods |
 | Tools | crowbar, shovel, lockpick, saw blade, hatchet | see 01 |
 | Weapons | knife, hatchet, pistol, shotgun, assault rifle, scoped rifle, ammunition | one ammunition for all (P375) |
 | Protection | helmet, bulletproof vest | each fills a slot even when worn (N148 names the helmet) |
-| Comfort | books, guitar, broken toys, jump rope | the guitar needs someone who can play (N389) |
+| Comfort | books, guitar, broken toys, jump rope | the guitar needs someone who can play (N389): Arica, Zlata, Katia, Pavle (P375; see 06) |
 | Valuables | diamonds, jewelry | 8 diamonds for the boat |
 | Notes and diaries | letters, warnings, hints to buried goods | P993, `041`, `042` |
 
@@ -121,14 +121,14 @@ Costs are shown only for the few that sources name.
 | Thing | Use | Cost or number |
 |---|---|---|
 | Simple workshop, up to level 3 | furniture, collectors, traps, boards | there from the start; level 3 for the garden (P238) |
-| Metal workshop | crowbar, shovel, knife, lockpick, weapons; level 2 hatchet | first purchase of most veterans; hatchet 5 weapon parts and 5 wood (P238) |
-| Stove, level 2 | meals, moonshine | 5 wood (P375); level 2 cooks more with less |
+| Metal workshop | crowbar, shovel, knife, lockpick, weapons; level 2 hatchet | among the first things that veterans build (N294, P375, P993); knife 4 weapon parts (N682); hatchet 5 weapon parts and 5 wood (P238) |
+| Stove, level 2 | meals, moonshine | 5 wood (P375); level 2 cooks more with less; one meal takes 5 water, two meals 6 water but also vegetables (N274) |
 | Bed | sleep | people minus one is enough (N294, P514) |
 | Rainwater collector | filtered water | 15 components, 5 wood, 3 mechanical parts, 1 hour (`003-simple-workshop-menu.jpg`; the menu shows needed/owned) |
-| Heater, level 2 | warmth | 2 are common (P514) |
-| Rat trap | 1 bait gives 2 meat | bait: canned food, fertiliser or raw meat (P158); two traps at most (N144, N177) |
+| Heater, level 2 | warmth | one or two: P514 finds it enough to upgrade one of two; N6 found that a second one adds no warmth and only burns twice the wood |
+| Rat trap | 1 bait gives 2 meat | bait: canned food, fertiliser or raw meat (P158); 10 mechanical parts (P426). Most say that the game allows only two (N6, N144, N177, N413, N562); P290 and N294 advise two or three, and P393 ended with three |
 | Herbal workshop | cigarettes, herbal medicine; later real medicine, bandages | P1 |
-| Vegetable or herb garden | food or herbs | 30 wood (P375) |
+| Vegetable or herb garden | food or herbs | 30 wood (P375, P426) |
 | Still | moonshine from sugar and water, then pure alcohol | the stable trade economy (P230, P290) |
 | Radio | weather, prices, news, music | cheap and useful (P514) |
 | Armchair, chair | smoking, coffee, reading | one is enough (P514) |
@@ -138,4 +138,4 @@ Costs are shown only for the few that sources name.
 
 ## Achievements
 
-59 on Steam, 38 of them rare; Steam shows all as hidden, so names and shares cannot be listed (Steam, 2026-12-25). In 2016 there were 30 (N158). Names that players mention: "Epilogue: All the way..." (five different epilogues, N547), "Helping Children" (reported as not working, N872), one for the street art (P226), "No more tears" (a child, P192), "Our playground" (toys for a child, P662). One player needed over 10 runs and all add-ons for everything (N547); the last ones belong to packs outside the Complete Edition (P908).
+59 on Steam, 38 of them rare; Steam shows all as hidden, so names and shares cannot be listed from its page (Steam, 2026-12-25). In 2016 there were 30 (N158). Names that players mention: "Epilogue: All the way..." (five different epilogues, N547), "Helping Children" (reported as not working, N872), one for the street art (P226), "No more tears" (a child, P192), "Our playground" (toys for a child; 8.3% had it in October 2022, P662). One player needed over 10 runs and all add-ons for everything (N547); the last ones belong to packs outside the Complete Edition (P908).

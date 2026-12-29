@@ -15,7 +15,7 @@
 | Days | What the player lacks | What happens | Source |
 |---|---|---|---|
 | 1 to 5 | everything: beds, crowbar, stove | clear the house, two or three safe places, first hunger about day 3 to 5 | P349, P238 |
-| 5 to 15 | medicine, weapons, boards | first raids about day 8; crime wave about day 10; first new housemate about day 10 to 15 | P375, N56, P238 |
+| 5 to 15 | medicine, weapons, boards | first raids between day 2 and day 9; crime wave about day 10, in one game only after day 30; first new housemate about day 10 to 15 | P337, P29, P605, P66, P375, P18, N56, P233, P238 |
 | 15 to 25 | food before traps and garden pay | safe places are empty; you turn to dangerous or private ones (N1 dates this at about 20 days) | N1, P877 |
 | 20 to 35 | fuel in winter | winter, fighting; the well-run house now feeds itself | N204, N223, P294 |
 | 35 to 45 | nothing, for a good player | waiting for the end, trading, giving away | P311, P155, P616 |
@@ -24,7 +24,7 @@ So the need falls in one long slope from the first week on, while the game's rul
 
 ## The three circles of supply
 
-1. **Food:** rat trap (1 bait gives 2 meat, P158) and garden, with fertiliser as link between them. Two or three traps and a garden feed the group without end (P393, P91).
+1. **Food:** rat trap (1 bait gives 2 meat, P158) and garden, with fertiliser as link between them. Two traps and a garden feed the group without end (P91); P393 did it with three, though most say that a third cannot be built (N6, N144, N177, N413, N562).
 2. **Water:** a collector and filters made of components. "With 2 rain water collectors, you can collect 16 water per day for the price of 12 scrap." (N223)
 3. **Trade goods:** water and sugar become moonshine, moonshine becomes alcohol, herbs and tobacco become cigarettes; these buy components, wood and food (P230, P290, P696). "Not for ours", see 11.
 
@@ -49,6 +49,10 @@ From about day 20 a skilled player needs no more scavenging (N204, N223, P155).
 | Stacks | wood 2, components 4, cigarettes 15, ammunition 20 per slot | P875, N223 |
 | Filter | 3 components for 4 water (one guide); 12 for 16 water per day (another) | P349, N223 |
 | Costs | stove 5 wood, guitar 10 wood, garden 30 wood | P375 |
+| | rat trap 10 mechanical parts | P426 |
+| | hatchet 5 weapon parts and 5 wood; knife 4 weapon parts, made at the metal workshop | P238, N682 |
+| Water for cooking | one meal 5, two meals 6 but with vegetables | N274 |
+| Wood from a cupboard | 7 to 8, with the hatchet | P426 |
 | Rainwater collector | 15 components, 5 wood, 3 mechanical parts | `003-simple-workshop-menu.jpg` |
 | Emptying one place | 3 to 5 nights | N6 |
 | Upgrades | one can cost 3 to 5 trips | P934 |

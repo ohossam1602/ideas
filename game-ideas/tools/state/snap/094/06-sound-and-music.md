@@ -32,7 +32,7 @@ You build it, tune it by hand and get news, weather and prices (N55, P230). Musi
 
 ## The guitar
 
-It must be found or built (10 wood, P375) and needs somebody who can play. Zlata plays best and cheers the most; you can hear who plays well and who does not (P238). P44 was touched to see her play by the fire. Weak point: nothing says who can play, and it must be played long to help (N389).
+It must be found or built (10 wood, P375) and needs somebody who can play. Zlata plays best and cheers the most; you can hear who plays well and who does not (P238). P44 was touched to see her play by the fire. Weak point: the game does not say who can play, and it must be played long to help (N389). Players name Zlata, Arica, Katia and Pavle (P375; Pavle also P201 and P233); in P376's group only Katia played well, and Emilia cannot play (P100).
 
 ## Voices
 

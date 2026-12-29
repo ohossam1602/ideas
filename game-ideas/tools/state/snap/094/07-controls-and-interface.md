@@ -22,7 +22,7 @@ Steam says "Partial Controller Support" (Steam, 2026-12-25). In fact opinions di
 
 ## Phones and tablets
 
-The same point-and-click play exists on Android and iOS. Players see the touch idea in the PC version: controls are "really touch-friendly, maybe too much for PC standards" (P110); N4 speaks of a "lazy port from a tablet game". Many Chinese and Turkish players met the game on a phone first (P133, P864, P905). One found touching too fiddly on the small screen (N264).
+The same point-and-click play exists on Android and iOS. Players see the touch idea in the PC version: controls are "really touch-friendly, maybe too much for PC standards" (P110); N4 speaks of a "lazy port from a tablet game". Three players tell that they met the game on a phone first (P133 Turkish, P864 Chinese, P905 Russian). One found touching too fiddly on the small screen (N264).
 
 ## What is on the screen
 
@@ -54,7 +54,7 @@ The same point-and-click play exists on Android and iOS. Players see the touch i
 | No queue | each person must be told each step; two people need two rounds of clicks for a meal | P875, N342 |
 | No speed button | only "End day" | N356, N541, P696 |
 | Ladders | one after the other; people get stuck | P875, N935 |
-| Needed and owned | the workshop shows "15/21" as needed/owned; many read it the other way | N676, `003` |
+| Needed and owned | the workshop shows "15/21" as needed/owned; one player read it the other way | N676, `003` |
 | Unclear skills | "Mathematician", "Talented lawyer", "Bolsters spirits" are not explained | P167, N83 |
 | Small type | on small or low-resolution screens, Steam Deck, Switch; also in Chinese and Japanese | N117, N129, N234, P934, P920, N680 |
 | Icon crowd | a full house is covered with icons | P14, `056-shelter-day-38-running-well.jpg` |
@@ -63,13 +63,13 @@ The same point-and-click play exists on Android and iOS. Players see the touch i
 ## Learning the game
 
 - No tutorial and no help pages (N5, N58, N274). 86 of 998 negative and 25 of 999 positive reviews name it.
-- Four things nobody finds out in time, by the players' words: how to run and switch to fighting (N69); that a stab needs the orange icon (P9); that you may end the day while people sleep (P514); that leaving is safe only at dawn (N720).
+- Four things that players found out too late: how to run and switch to fighting (N69); that a stab needs the orange icon (P9); that you may end the day while people sleep (P514); that leaving is safe only at dawn (N720).
 - The main menu does not say what to play first, the survival groups or the stories (P875, N780).
 
 ## Saving
 
 - One save, written once a day at dawn; one slot (N601, N684, N971).
-- If you leave during the day or night, you start that day again (P93 and N251 describe it).
+- If you leave during the day or night, you start that day again (P226 and N251 describe it).
 - The result of the night is rolled after saving, so a restart can change it (N434, P167). Players use it to undo deaths (P354, P437); P280 asks the makers to take the reload away, because anybody can be perfect with it.
 - The save folder is `userdata`, your number, `282070` in the Steam folder; players copy it by hand (N117).
 - Starting a Workshop scenario overwrote the running game of P689 without a warning.
